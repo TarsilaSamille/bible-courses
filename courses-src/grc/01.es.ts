@@ -52,7 +52,7 @@ La misma palabra cambia de sentido según su posición respecto al artículo —
 
 **C · Genitiva** ocurre entre dos sustantivos unidos por el genitivo: el segundo modifica al primero. Fíjate en que {τοῦ θεοῦ} está en genitivo — es la misma terminación del artículo genitivo de la Tabla 1.
 
-**D · Vocativa** es el trato, y aquí el griego es estricto: el sustantivo tiene vocativo propio solo para {θέ} (masculino), {ή} (femenino) y {τό} (neutro). Todas las demás formas «vocativas» son en realidad nominativos o formas alternativas de nominativo — como {ὁ θεός} en Hb 1.8, «oh Dios».
+**D · Vocativa** es la llamada directa: el artículo no tiene forma propia de vocativo (se usa la interjección {ὦ}, «oh», o el mismo nominativo), y en la mayoría de los sustantivos el nominativo también funciona como vocativo — como {ὁ θεός} en Hb 1.8, «oh Dios» (mientras que el masculino singular de la 2ª declinación termina en {-ε}, como {θεέ} o {κύριε}).
 
 ## Cuando el inglés suelta el artículo.
 
@@ -110,7 +110,7 @@ No todos los artículos griegos se convierten en artículos en inglés.Con nombr
         { a: 'τοῦ', b: 'genitivo' },
         { a: 'τῷ', b: 'dativo' },
         { a: 'τῆς', b: 'genitivo fem.' },
-        { a: 'τούς', b: 'acusativo pl. masc.' },
+        { a: 'τόν', b: 'acusativo masc.' },
       ],
       answer: [
         { 0: '0', 1: '-', 2: '0' },

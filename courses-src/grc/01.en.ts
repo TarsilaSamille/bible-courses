@@ -52,7 +52,7 @@ The same word changes meaning according to its position relative to the article 
 
 **C · Genitive** happens between two nouns joined by the genitive: the second modifies the first. Note that {τοῦ θεοῦ} is genitive — the very ending of the genitive article in Table 1.
 
-**D · Vocative** is address, and Greek is strict here: a noun has a true vocative only for {θέ} (masculine), {ή} (feminine) and {τό} (neuter). Every other "vocative" shape is in fact a nominative or an alternative nominative form — as with {ὁ θεός} in Heb 1.8, "O God".
+**D · Vocative** is direct address: the article has no dedicated vocative form (Greek uses the interjection {ὦ}, "O", or the nominative itself), and for most nouns the nominative also serves as vocative — as with {ὁ θεός} in Heb 1.8, "O God" (while 2nd-declension masculine singular nouns take {-ε}, like {θεέ} or {κύριε}).
 
 ## When English drops the article
 
@@ -110,7 +110,7 @@ Not every Greek article becomes an English article. With proper names we usually
         { a: 'τοῦ', b: 'genitivo' },
         { a: 'τῷ', b: 'dativo' },
         { a: 'τῆς', b: 'genitivo fem.' },
-        { a: 'τούς', b: 'acusativo pl. masc.' },
+        { a: 'τόν', b: 'acusativo masc.' },
       ],
       answer: [
         { 0: '0', 1: '-', 2: '0' },

@@ -52,7 +52,7 @@ A mesma palavra muda de sentido conforme a posição em relação ao artigo — 
 
 **C · Genitiva** acontece entre dois substantivos ligados pelo genitivo: o segundo modifica o primeiro. Repare que {τοῦ θεοῦ} está em genitivo — é a mesma terminação do artigo genitivo da Tabela 1.
 
-**D · Vocativa** é o chamado, e aqui o grego éStrictamente limitado: o substantivo tem vocativo próprio só para {θέ} (masculino), {ή} (feminino) e {τό} (neutro). Todas as outras formas «vocativas» são na verdade nominativos ou formas alternativas de nominativo — como {ὁ θεός} em Hb 1.8, «ó Deus».
+**D · Vocativa** é o chamado: o artigo não tem forma própria de vocativo (usa-se a interjeição {ὦ}, «ó», ou o próprio nominativo), e na maioria das palavras o nominativo também serve de vocativo — como {ὁ θεός} em Hb 1.8, «ó Deus» (enquanto o masculino singular da 2ª declinação tem vocativo em {-ε}, como {θεέ} ou {κύριε}).
 
 ## Quando o português dispensa o artigo
 
@@ -110,7 +110,7 @@ Nem todo artigo grego vira artigo em português. Com nomes próprios, normalment
         { a: 'τοῦ', b: 'genitivo' },
         { a: 'τῷ', b: 'dativo' },
         { a: 'τῆς', b: 'genitivo fem.' },
-        { a: 'τούς', b: 'acusativo pl. masc.' },
+        { a: 'τόν', b: 'acusativo masc.' },
       ],
       answer: [
         { 0: '0', 1: '-', 2: '0' },
@@ -218,7 +218,7 @@ Nem todo artigo grego vira artigo em português. Com nomes próprios, normalment
         [
           T('Dativo'),
           T('a quem?'),
-          T('a, para — to — a (somevez omitido)'),
+          T('a, para — to — a (às vezes omitido)'),
           '{λόγος τῷ θεῷ} «a palavra a Deus / the word to God / la palabra a Dios»',
         ],
         [
