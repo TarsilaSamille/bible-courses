@@ -15,7 +15,7 @@ The past is formed by adding vowels and a person suffix. Compare {كَتَبَ} 
 
 ## Epenthetic vowels
 
-The past vowels are not arbitrary: {كَتَبَ} carries {ا} after the first consonant, and the second consonant takes {َ}. In roots whose last consonant is weak, {ِ} appears beneath it: {قَالَ}. This rule is what lets you tell a triconsonantal root from a weak one, the subject of lesson 8.
+The past vowels are not arbitrary: {كَتَبَ} carries {ا} after the first consonant, and the second consonant takes {ـَ}. In roots whose last consonant is weak, {ـِ} appears beneath it: {قَالَ}. This rule is what lets you tell a triconsonantal root from a weak one, the subject of lesson 8.
 
 ## Tense in the sentence
 

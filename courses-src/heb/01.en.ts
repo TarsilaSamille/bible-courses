@@ -13,21 +13,21 @@ The definite noun takes the article most of the time, but an adjective usually r
 
 ## The standard shape: {הַ} + strong dagesh
 
-The rule is mechanical: the article {הַ} with {ַ} (patah) triggers a strong dagesh in the following consonant. The dot inside the {ב} of {הַבַּיִת} is that dagesh — and the same holds in {הַמֶּלֶךְ}, {הַיּוֹם}, {הַסּוּס}. Memorize the pair as one block: {הַ} + doubled consonant.
+The rule is mechanical: the article {הַ} (short vowel *patah*) triggers a strong dagesh in the following consonant. The dot inside the {ב} of {הַבַּיִת} is that dagesh — and the same holds in {הַמֶּלֶךְ}, {הַיּוֹם}, {הַסּוּס}. Memorize the pair as one block: {הַ} + doubled consonant.
 
 ## When the article lengthens: {הָ}
 
-After four of the five gutturals — {א} {ח} {ע} {ה} — and also after {ר}, the article loses its short vowel and takes {ָ} (qamats): {הָאָרֶץ}, {הָאִשָּׁה}, {הָהָר}, {הָרָאשִׁ֑י}. The reason is phonetic: those consonants do not tolerate strong dagesh well, and [a] is preferred.
+Before four of the five gutturals — {א} {ח} {ע} {ה} — and also before {ר}, the article cannot double the following consonant and usually lengthens to *qamats* ({הָ}): {הָאָרֶץ}, {הָאִשָּׁה}, {הָהָר}, {הָרָאשִׁי}. The reason is phonetic: those consonants do not tolerate a strong dagesh.
 
-An important exception: before a word-initial {ה}, the {הַ} normally drops entirely: {הַהָר} → {הָהָר}, {הַהֵם} → {הֵם} «the man». Spotting that loss keeps you from reading two letters where there is one.
+Important case: before a word beginning with {ה}, the article also rejects dagesh — it lengthens to {הָ} before {הָר} ({הָהָר} «the mountain») or keeps {הַ} with virtual doubling before unaccented syllables like {הַהֵיכָל} «the temple». The article never drops because of initial {ה}.
 
 ## The article in the construct state
 
-In the construct state (ch. 7) the article also disappears: {הַמֶּלֶךְ} + {יִשְׂרָאֵל} → {מֶלֶךְ־יִשְׂרָאֵל}, not {הַמֶּלֶךְ־יִשְׂרָאֵל}. The {הַ} returns only when the noun goes back to the absolute state: {הַבַּיִת} «the house» → {בֵּית־לֶחֶם} «house of bread» → {הַבֵּית־לֶחֶם} «the house of bread» again.
+In the construct state (ch. 7) the governing noun never takes the article: {הַמֶּלֶךְ} + {יִשְׂרָאֵל} → {מֶלֶךְ־יִשְׂרָאֵל}, not {הַמֶּלֶךְ־יִשְׂרָאֵל}. When the whole chain is definite, the {הַ} stands only on the second term: {בַּיִת} «house» → {בֵּית הַמֶּלֶךְ} «the king's house» (while {בֵּית־לֶחֶם} «Bethlehem / house of bread» is a proper name without the article).
 
 ## What the article does (and does not do)
 
-The {הַ} does **not** mark case: {הַמֶּלֶךְ} is nominative, {לַמֶּלֶךְ} is «to the king». It also does **not** mark plural: {הַסּוּסִים} is «the horses» with the same {הַ} as the singular. And it is never translated on its own: in {הַבַּיִת} it is the preposition {בְּ} that carries the case.
+The {הַ} does **not** mark case: {הַמֶּלֶךְ} is «the king», {לַמֶּלֶךְ} is «to the king» (contraction of the preposition {לְ} with the article). It also does **not** mark plural: {הַסּוּסִים} is «the horses» with the same {הַ} as the singular. In forms with inseparable prepositions such as {בַּבַּיִת} «in the house», the preposition {בְּ} replaces the {ה} of the article while preserving its vowel and dagesh.
 
 Words to fix: {יוֹם} «day» → {הַיּוֹם} «the day» · {מֶלֶךְ} «king» → {הַמֶּלֶךְ} «the king» · {אֶרֶץ} «earth» → {הָאָרֶץ} «the land».`),
   vocab: [
@@ -40,7 +40,7 @@ Words to fix: {יוֹם} «day» → {הַיּוֹם} «the day» · {מֶלֶך
     V('מֶלֶךְ', 'מֶלֶךְ', 'king'),
     V('הַמֶּלֶךְ', 'מֶלֶךְ', 'the king'),
     V('הָאָרֶץ', 'אֶרֶץ', 'the land'),
-    V('הֵם', 'הֵם', 'the man (article elided)'),
+    V('הָהָר', 'הַר', 'the mountain (before guttural)'),
     V('יוֹם', 'יוֹם', 'day'),
     V('הַיּוֹם', 'יוֹם', 'the day'),
     V('כָּל', 'כָּל', 'all, every'),
@@ -55,23 +55,23 @@ Words to fix: {יוֹם} «day» → {הַיּוֹם} «the day» · {מֶלֶך
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Write the correct definite article (long form) for {אָרֶץ} «land».'),
+      prompt: T('Write the correct definite article (long form) for {אֶרֶץ} «land».'),
       answer: 'הָאָרֶץ',
       hint: T(
-        'The word begins with the guttural {א}: the article takes {ָ} (qamats) and no dagesh.',
+        'The word begins with the guttural {א}: the article lengthens to {הָ} (qamats) with no dagesh.',
       ),
     },
     {
       kind: 'choose',
-      prompt: T('In «{הֵם}» (the man), what happened to the {הַ}?'),
+      prompt: T('What is the correct form for «the mountain» ({הַר} with the definite article)?'),
       options: [
-        T('It changed {ַ} for {ָ}'),
-        T('It dropped before the initial {ה}'),
-        T('It became {ל} (a preposition)'),
-        T('It swapped dagesh for sheva'),
+        T('{הַהַר}'),
+        T('{הָהָר}'),
+        T('{הַר}'),
+        T('{מָהָר}'),
       ],
       answer: 1,
-      hint: T('Rule §4: two {ה} in a row are too much for Hebrew.'),
+      hint: T('Rule §2: before the guttural {ה}, the article rejects strong dagesh and lengthens to {הָ}.'),
     },
     {
       kind: 'match',
@@ -79,7 +79,7 @@ Words to fix: {יוֹם} «day» → {הַיּוֹם} «the day» · {מֶלֶך
       pairs: [
         { a: '{הָאָרֶץ}', b: T('long article (guttural)') },
         { a: '{הַמֶּלֶךְ}', b: T('short article + dagesh') },
-        { a: '{הֵם}', b: T('elided article') },
+        { a: '{הָהָר}', b: T('article before guttural {ה}') },
         { a: '{מֶלֶךְ־יִשְׂרָאֵל}', b: T('construct without article') },
       ],
       answer: [0, 1, 2, 3],
@@ -89,38 +89,38 @@ Words to fix: {יוֹם} «day» → {הַיּוֹם} «the day» · {מֶלֶך
       prompt: T('Which of the following cannot take the article {הַ} with a strong dagesh?'),
       options: [T('{הַמֶּלֶךְ}'), T('{הַסּוּס}'), T('{הָאָרֶץ}'), T('{הַיּוֹם}')],
       answer: 2,
-      hint: T('After gutturals the article changes its vowel: {הָ}, not {הַ}.'),
+      hint: T('Before gutturals the article changes its vowel: {הָ}, not {הַ}.'),
     },
   ],
   rules: [
     {
       n: '1',
       text: T(
-        'The Hebrew article is {הַ} (patah) and sticks to the word; there is no indefinite article and no contraction with prepositions: {בַּיִת} and {הַבַּיִת} mean the same thing.',
+        'The Hebrew article is {הַ} and attaches to the front of the word: {בַּיִת} means «a house» (indefinite) and {הַבַּיִת} means «the house» (definite). There is no indefinite article.',
       ),
     },
     {
       n: '2',
       text: T(
-        'After {א} {ח} {ע} {ה} and {ר} the article takes {ָ} (qamats): {הָאָרֶץ}, {הָאִשָּׁה}, {הָרָאשִׁ֑י}.',
+        'Before {א} {ח} {ע} {ה} and {ר}, which reject strong dagesh, the article usually takes {הָ} (qamats): {הָאָרֶץ}, {הָאִשָּׁה}, {הָרָאשִׁי}.',
       ),
     },
     {
       n: '3',
       text: T(
-        'The article marks neither case nor number: {הַמֶּלֶךְ} and {הַמֶּלֶךְ} are identical, and the preposition is what says the case ({לַמֶּלֶךְ} «to the king»).',
+        'The article marks neither case nor number: both singular ({הַסּוּס} «the horse») and plural ({הַסּוּסִים} «the horses») take the same {הַ}, and prepositions express grammatical relations.',
       ),
     },
     {
       n: '4',
       text: T(
-        'Before word-initial {ה} and in the construct state the {הַ} drops out: {הַהֵם} → {הֵם}, {הַמֶּלֶךְ} + {יִשְׂרָאֵל} → {מֶלֶךְ־יִשְׂרָאֵל}.',
+        'Before initial {ה} the article does not drop ({הַר} → {הָהָר}); it is omitted only on the governing noun of a construct chain ({הַמֶּלֶךְ} + {יִשְׂרָאֵל} → {מֶלֶךְ־יִשְׂרָאֵל}).',
       ),
     },
     {
       n: '5',
       text: T(
-        'When a preposition governs the noun, it may itself trigger the strong dagesh: {כַּל־הָעָם} «all the people» = {כָּל} + {הָעָם}.',
+        'Inseparable prepositions ({בְּ}, {כְּ}, {לְ}) contract with the article, replacing the {ה} while preserving its vowel and dagesh: {בְּ} + {הַבַּיִת} → {בַּבַּיִת} «in the house», {לְ} + {הַמֶּלֶךְ} → {לַמֶּלֶךְ} «to the king».',
       ),
     },
   ],
@@ -134,7 +134,7 @@ Words to fix: {יוֹם} «day» → {הַיּוֹם} «the day» · {מֶלֶך
     {
       label: T('Note:'),
       text: T(
-        "The word {בֵּית} «house» almost never takes the article in the Bible: Portuguese and Spanish translations write «the house», but Hebrew writes only {בֵּית}. It is the best proof that the {הַ} does not always survive translation — and that this course's grammar widget counts words, not translations.",
+        "The form {בֵּית} is the construct state of {בַּיִת} «house» and means «house of...» (as in {בֵּית־לֶחֶם} «House of Bread»). Because a construct noun does not carry {הַ}, definiteness is marked only on the following noun: {בֵּית הַמֶּלֶךְ} «the king's house».",
       ),
     },
   ],
@@ -143,22 +143,22 @@ Words to fix: {יוֹם} «day» → {הַיּוֹם} «the day» · {מֶלֶך
     { text: '{הָ}', gloss: T('the — long form before a guttural or {ר}') },
     { text: '{הַסּוּס}', gloss: T('the horse ({סוּס} + strong dagesh)') },
     { text: '{הַבַּיִת}', gloss: T('the house ({ב} with strong dagesh)') },
-    { text: '{הַמֶּלֶךְ}', gloss: T('the king — {הַ} + strong {מ} + {ֶ}') },
-    { text: '{הַיּוֹם}', gloss: T('the day — dagesh may drop under {ו}') },
+    { text: '{הַמֶּלֶךְ}', gloss: T('the king — {הַ} + {מ} with strong dagesh') },
+    { text: '{הַיּוֹם}', gloss: T('the day — {הַ} + {י} with strong dagesh') },
     { text: '{הָאָרֶץ}', gloss: T('the land — {הָ} because of the guttural {א}') },
-    { text: '{הֵם}', gloss: T('the man — {הַהֵם} with the {הַ} elided') },
-    { text: '{כַּל־הָעָם}', gloss: T('all the people — {כָּל} «all» + {הָעָם}') },
-    { text: '{הַבֵּית־לֶחֶם}', gloss: T('the house of bread — article on the construct (ch. 7)') },
+    { text: '{הָהָר}', gloss: T('the mountain — {הָ} before the guttural {ה}') },
+    { text: '{כָּל־הָעָם}', gloss: T('all the people — {כָּל} «all» joined by maqqef to {הָעָם}') },
+    { text: '{בֵּית הַמֶּלֶךְ}', gloss: T('the house of the king — in construct, the article goes only on the second noun (ch. 7)') },
   ],
   tables: [
     {
       caption: T("Table 1 — The article according to the noun's first letter"),
       head: [T('Initial'), T('Form'), T('Example'), T('Gloss')],
       rows: [
-        [T('B, D, G, K, L, M, N, P, S, T, Z'), '{הַ} + dagesh', '{הַמֶּלֶךְ}', T('the king')],
+        [T('Regular consonants'), T('{הַ} + dagesh'), '{הַמֶּלֶךְ}', T('the king')],
         [T('Gutturals {א} {ח} {ע}'), '{הָ}', '{הָאָרֶץ}', T('the land')],
-        [T('Guttural {ה}'), T('the {הַ} drops'), '{הֵם}', T('the man')],
-        [T('{ר}'), '{הָ} (às vezes {הַ})', '{הָרָאשִׁי}', T('the first')],
+        [T('Guttural {ה}'), T('no dagesh ({הָ} or {הַ})'), '{הָהָר}', T('the mountain')],
+        [T('{ר}'), T('{הָ} (rarely {הַ})'), '{הָרָאשִׁי}', T('the first')],
         [T('Construct noun'), T('no article'), '{מֶלֶךְ־יִשְׂרָאֵל}', T('the king of Israel')],
       ],
     },
@@ -170,7 +170,7 @@ Words to fix: {יוֹם} «day» → {הַיּוֹם} «the day» · {מֶלֶך
         ['{מֶלֶךְ}', '{הַמֶּלֶךְ}', T('a king / the king')],
         ['{יוֹם}', '{הַיּוֹם}', T('a day / the day')],
         ['{דָּבָר}', '{הַדָּבָר}', T('a word / the word')],
-        [T('Class / category'), T('Class / category'), T('Humanity / creation')],
+        ['{אָדָם}', '{הָאָדָם}', T('a human being / humanity, humankind')],
       ],
     },
   ],

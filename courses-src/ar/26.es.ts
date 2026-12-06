@@ -31,7 +31,7 @@ Y hay dos partículas para las que el español no tiene una sola palabra. {يَ�
 
 ## Criterio de lectura
 
-El síntoma más corto es la shadda. Una {إِنّ} con {ّ} nunca es condición, es énfasis, y "ciertamente" o "en verdad" siempre cabe donde aparece. En {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} la partícula ya entrega el sentido de toda la cláusula, y quien lee {إِنْ} sin shadda traduce "si Dios está con los pacientes", que es lo contrario de lo que escribió el autor.
+El síntoma más corto es la shadda. Una {إِنّ} con {ـّ} nunca es condición, es énfasis, y "ciertamente" o "en verdad" siempre cabe donde aparece. En {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} la partícula ya entrega el sentido de toda la cláusula, y quien lee {إِنْ} sin shadda traduce "si Dios está con los pacientes", que es lo contrario de lo que escribió el autor.
 
 El segundo síntoma es la terminación del verbo. Cuando la negación es {لَمْ}, el verbo está en jussivo, y la caída de la vocal final es lo que separa {لَمْ يَكُنْ} de {لَمْ يَكُونَ}. Cuando la negación es {لَنْ}, el verbo está en subjuntivo, y es la terminación del pronombre la que dice sobre quién cae la negación.`),
   vocab: [

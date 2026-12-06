@@ -19,7 +19,7 @@ A estrutura se inverte: a unidade vem primeiro, a dezena depois, e o substantivo
 
 ## Acima de cem
 
-{mِائَة} e {أَلْف} são indeclináveis e não exigem mudança de gênero. A partir de duzentos, a concordência volta: {مِائَتَانِ} é dual, {مِائَةٌ وَثَلَاثُونَ} mantém a unidade e a dezena separadas.
+{مِائَة} e {أَلْف} são indeclináveis e não exigem mudança de gênero. A partir de duzentos, a concordência volta: {مِائَتَانِ} é dual, {مِائَةٌ وَثَلَاثُونَ} mantém a unidade e a dezena separadas.
 
 ## Critério de leitura
 

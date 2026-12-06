@@ -63,7 +63,7 @@ En {فِي بَدْءِ خَلْقِ السَّمَاوَاتِ وَالْأَر
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Complete el nombre del signo que indica consonante doble: ___َدَّة'),
+      prompt: T('Complete el nombre del signo que indica consonante doble: ___ـَدَّة'),
       answer: 'شَ',
       hint: T('Es el signo con forma de w, encima de la consonante.'),
     },

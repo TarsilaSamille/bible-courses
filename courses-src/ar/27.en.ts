@@ -63,7 +63,7 @@ A five-word clause with two voices and a purpose, and the rendering "and God sai
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Complete the perfect pattern of the i class: {عِلِمَ} follows ___ِعِلَ.'),
+      prompt: T('Complete the perfect pattern of the i class: {عِلِمَ} follows ___ـِعِلَ.'),
       answer: 'فَ',
       hint: T('It is the {فَعِلَ} pattern.'),
     },
@@ -103,7 +103,7 @@ A five-word clause with two voices and a purpose, and the rendering "and God sai
     {
       n: '3',
       text: T(
-        'The third vowel of the perfect ({َ}, {ِ}, {ُ}) classes the root and predicts which prepositions the verb takes.',
+        'The third vowel of the perfect ({ـَ}, {ـِ}, {ـُ}) classes the root and predicts which prepositions the verb takes.',
       ),
     },
     {

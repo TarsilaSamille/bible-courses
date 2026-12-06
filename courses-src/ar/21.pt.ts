@@ -71,7 +71,7 @@ Antes de traduzir um verbo, olhe o substantivo e procure a {ة}. Em {جَاءَ 
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Complete o feminino de {مَلِكٌ}: ___ِكَة'),
+      prompt: T('Complete o feminino de {مَلِكٌ}: ___ـِكَة'),
       answer: 'مَ',
       hint: T('A letra inicial do masculino, com a terminação do feminino.'),
     },

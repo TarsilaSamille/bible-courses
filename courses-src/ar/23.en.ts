@@ -29,7 +29,7 @@ The regular feminine plural hides the case. {مُعَلِّمَاتٌ} is nomina
 
 The same happens with the {أَفْعَال} plural: {رِجَالٌ}, {رِجَالٍ}, {رِجَالٍ}. And with the regular masculine plural, which at least tells the nominative {ـُونَ} from the rest.
 
-The shortest list belongs to the diptotes. There are few words, nearly all proper nouns or names of places: {أَحْمَدٌ}, {مَسْجِدٌ}, {هِنْدٌ}, {دِينَارٌ}. They swap the final vowel for {ٍ} in the genitive and drop it in the accusative: {رَأَيْتُ أَحْمَدٍ}, {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}. Anyone who does not know the list exists will read {فِي مَسَاجِدَ} as a copying error.
+The shortest list belongs to the diptotes. There are few words, nearly all proper nouns or names of places: {أَحْمَدٌ}, {مَسْجِدٌ}, {هِنْدٌ}, {دِينَارٌ}. They swap the final vowel for {ـٍ} in the genitive and drop it in the accusative: {رَأَيْتُ أَحْمَدٍ}, {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}. Anyone who does not know the list exists will read {فِي مَسَاجِدَ} as a copying error.
 
 ## Reading criterion
 
@@ -115,7 +115,7 @@ Start at the verb and work outwards from it. In {كَذَا بَحُبُّ ال�
     {
       n: '5',
       text: T(
-        'Diptotes swap the genitive vowel for {ٍ} and drop it in the accusative: {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}.',
+        'Diptotes swap the genitive vowel for {ـٍ} and drop it in the accusative: {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}.',
       ),
     },
   ],

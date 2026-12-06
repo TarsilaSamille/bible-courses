@@ -63,7 +63,7 @@ Una frase de cinco palabras con dos voces y una finalidad, y la traducción que 
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Completa el patrón del perfecto de la clase i: {عِلِمَ} sigue ___ِعِلَ.'),
+      prompt: T('Completa el patrón del perfecto de la clase i: {عِلِمَ} sigue ___ـِعِلَ.'),
       answer: 'فَ',
       hint: T('Es el patrón {فَعِلَ}.'),
     },
@@ -103,7 +103,7 @@ Una frase de cinco palabras con dos voces y una finalidad, y la traducción que 
     {
       n: '3',
       text: T(
-        'La tercera vocal del perfecto ({َ}, {ِ}, {ُ}) clasifica la raíz y predice qué preposiciones acepta el verbo.',
+        'La tercera vocal del perfecto ({ـَ}, {ـِ}, {ـُ}) clasifica la raíz y predice qué preposiciones acepta el verbo.',
       ),
     },
     {

@@ -91,7 +91,7 @@ Read the consonantal skeleton of the word first, then the vowels. On meeting {ق
   rules: [
     { n: '1', text: T('Reading runs from right to left.') },
     { n: '2', text: T('Six letters — ا د ذ ر ز و — join only to the preceding letter.') },
-    { n: '3', text: T('Short vowels are written with fatha َ, kasra ِ, and ḍamma ُ.') },
+    { n: '3', text: T('Short vowels are written with fatha ـَ, kasra ـِ, and ḍamma ـُ.') },
   ],
   notes: [
     { label: T('Pronunciation'), text: T('Vowels are clear; consonant articulation is implied.') },
@@ -106,13 +106,13 @@ Read the consonantal skeleton of the word first, then the vowels. On meeting {ق
       caption: T('Letters and sounds'),
       head: [T('Group'), T('Letters'), T('Notes')],
       rows: [
-        ['alif, wāw, yāʾ', 'ا و ي', 'Não formam por si só sílaba aberta'],
+        ['alif, wāw, yāʾ', 'ا و ي', T('Do not form an open syllable on their own')],
         [
-          'consonantes aspiradas',
+          T('consonants'),
           'ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه',
-          'Permitem sílabas fechadas',
+          T('Allow closed syllables'),
         ],
-        ['hamza', 'ء أ إ ؤ ئ', 'Indica som de vogal ou consoante glotal'],
+        ['hamza', 'ء أ إ ؤ ئ', T('Indicates a glottal stop or vowel onset')],
       ],
     },
   ],

@@ -4,7 +4,7 @@ export default {
   id: 3,
   section: T('O verbo'),
   title: T('Os verbos essenciais'),
-  subtitle: T('ذَهَبَ go, جَاءَ come, كَانَ be: os verbos que sustentam os verbos do texto bíblico'),
+  subtitle: T('ذَهَبَ ir, جَاءَ vir, كَانَ ser/estar: os verbos essenciais do texto bíblico'),
   body: C(`## Dez verbos, e dois que não têm sujeito
 
 Um verbo árabe regular flexiona pelo modelo: em {كَتَبَ}, {كَتَبْتَ}, {كَتَبُوا}, o molde {كَتَبَ} é constante, só muda o final. Os essenciais fogem do modelo: {كَانَ}, {جَاءَ}, {ذَهَبَ}, {أَكَلَ}, {شَرِبَ}, {لَبِسَ}, {رَأَى}, {سَمِعَ}, {قَالَ}, {قَرَأَ}, {أَعْطَى}, {أَخَذَ} são formas que nenhuma regra repete, e são o que se lê em toda página.

@@ -23,7 +23,7 @@ El recorrido fue de la letra al sistema: alfabeto y vocales (1), artículo y gé
 
 ## Criterio de lectura
 
-Al encontrar una forma con {مُ} inicial, {ِ} bajo la primera consonante o {ُ} final, trátala como pasiva antes de buscar agente. Después vuelve a la raíz y comprueba si el sentido lo permite: no todo verbo tiene pasiva natural en todos los tiempos.`),
+Al encontrar una forma con {مُ} inicial, {ـِ} bajo la primera consonante o {ـُ} final, trátala como pasiva antes de buscar agente. Después vuelve a la raíz y comprueba si el sentido lo permite: no todo verbo tiene pasiva natural en todos los tiempos.`),
   vocab: [
     V('كُتِبَ', 'كتب', 'fue escrito'),
     V('خُلِقَ', 'خلق', 'fue creado'),

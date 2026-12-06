@@ -15,7 +15,7 @@ A III {فَاعَلَ} sugere oposição ou participação: {شَارَكَ} é 
 
 ## O que não é tradução literal
 
-Nenhuma dessas formas se traduz por cálculo. Uma raiz pode gerar verbos cujo sentido exato é preciso memorizar, e a vogalização {َ} {ِ} {ُ} {ْ} faz parte do padrão, não é ornamento. Por isso o contexto e a lista de formas são mais seguros que a tentativa de adivinhar pelo sentido da raiz.
+Nenhuma dessas formas se traduz por cálculo. Uma raiz pode gerar verbos cujo sentido exato é preciso memorizar, e a vogalização {ـَ} {ـِ} {ـُ} {ـْ} faz parte do padrão, não é ornamento. Por isso o contexto e a lista de formas são mais seguros que a tentativa de adivinhar pelo sentido da raiz.
 
 ## Critério de leitura
 

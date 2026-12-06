@@ -63,7 +63,7 @@ Em {فِي بَدْءِ خَلْقِ السَّمَاوَاتِ وَالْأَر
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Complete o nome do sinal que indica consoante dobrada: ___َدَّة'),
+      prompt: T('Complete o nome do sinal que indica consoante dobrada: ___ـَدَّة'),
       answer: 'شَ',
       hint: T('É o sinal em forma de w, acima da consoante.'),
     },

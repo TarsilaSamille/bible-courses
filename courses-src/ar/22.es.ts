@@ -69,7 +69,7 @@ Busque {ـانِ} y {ـين} antes de traducir cualquier sustantivo. En {أَخ�
     {
       kind: 'fill',
       prompt: T('Completa el dual en el nominativo: "dos libros" es {كِتَاب___}'),
-      answer: 'َانِ',
+      answer: 'ـَانِ',
       hint: T('El dual añade dos letras al sustantivo.'),
     },
     {

@@ -91,7 +91,7 @@ Lee primero el esqueleto consonántico de la palabra y después las vocales. Al 
   rules: [
     { n: '1', text: T('La lectura va de derecha a izquierda.') },
     { n: '2', text: T('Seis letras — ا د ذ ر ز و — solo se enlazan con la letra anterior.') },
-    { n: '3', text: T('Las vocales breves se escriben con fatha َ, kasra ِ y ḍamma ُ.') },
+    { n: '3', text: T('Las vocales breves se escriben con fatha ـَ, kasra ـِ y ḍamma ـُ.') },
   ],
   notes: [
     {
@@ -106,16 +106,16 @@ Lee primero el esqueleto consonántico de la palabra y después las vocales. Al 
   ],
   tables: [
     {
-      caption: T('Letras e sons'),
+      caption: T('Letras y sonidos'),
       head: [T('Grupo'), T('Letras'), T('Notas')],
       rows: [
-        ['alif, wāw, yāʾ', 'ا و ي', 'Não formam por si só sílaba aberta'],
+        ['alif, wāw, yāʾ', 'ا و ي', T('No forman por sí solas sílaba abierta')],
         [
-          'consonantes aspiradas',
+          T('consonantes'),
           'ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه',
-          'Permitem sílabas fechadas',
+          T('Permiten sílabas cerradas'),
         ],
-        ['hamza', 'ء أ إ ؤ ئ', 'Indica som de vogal ou consoante glotal'],
+        ['hamza', 'ء أ إ ؤ ئ', T('Indica oclusiva glotal o inicio vocálico')],
       ],
     },
   ],

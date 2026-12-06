@@ -63,7 +63,7 @@ Uma frase de cinco palavras que contém duas vozes e uma finalidade, e a traduç
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Complete o molde do perfeito da classe i: {عِلِمَ} segue ___ِعِلَ.'),
+      prompt: T('Complete o molde do perfeito da classe i: {عِلِمَ} segue ___ـِعِلَ.'),
       answer: 'فَ',
       hint: T('É o molde {فَعِلَ}.'),
     },
@@ -100,7 +100,7 @@ Uma frase de cinco palavras que contém duas vozes e uma finalidade, e a traduç
     {
       n: '3',
       text: T(
-        'A terceira vogal do perfeito ({َ}, {ِ}, {ُ}) classifica a raiz e prevê quais preposições o verbo aceita.',
+        'A terceira vogal do perfeito ({ـَ}, {ـِ}, {ـُ}) classifica a raiz e prevê quais preposições o verbo aceita.',
       ),
     },
     {
@@ -129,15 +129,15 @@ Uma frase de cinco palavras que contém duas vozes e uma finalidade, e a traduç
     },
   ],
   examples: [
-    { text: 'وَقَالَ', gloss: T('he said; perfect') },
-    { text: 'لِيَكُنْ نُورٌ', gloss: T('let there be light; jussive after {لِـ}') },
-    { text: 'فَكَانَ نُورٌ', gloss: T('and there was light; perfect') },
-    { text: 'كَتَبَ', gloss: T('he wrote; perfect') },
-    { text: 'يَكْتُبُ', gloss: T('he writes; imperfect') },
-    { text: 'سَيَكْتُبُ', gloss: T('he will write; future') },
-    { text: 'اُكْتُبْ', gloss: T('write!; command') },
-    { text: 'عِلِمَ', gloss: T('he knew; the i class') },
-    { text: 'نَصَرَ', gloss: T('he looked; the u class') },
+    { text: 'وَقَالَ', gloss: T('ele disse; perfeito') },
+    { text: 'لِيَكُنْ نُورٌ', gloss: T('haja luz; jussivo após {لِـ}') },
+    { text: 'فَكَانَ نُورٌ', gloss: T('e houve luz; perfeito') },
+    { text: 'كَتَبَ', gloss: T('ele escreveu; perfeito') },
+    { text: 'يَكْتُبُ', gloss: T('ele escreve; imperfeito') },
+    { text: 'سَيَكْتُبُ', gloss: T('ele escreverá; futuro') },
+    { text: 'اُكْتُبْ', gloss: T('escreve!; imperativo') },
+    { text: 'عِلِمَ', gloss: T('ele soube; classe i') },
+    { text: 'نَصَرَ', gloss: T('ele ajudou; classe u') },
   ],
   tables: [
     {

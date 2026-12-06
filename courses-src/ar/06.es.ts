@@ -15,7 +15,7 @@ La III {فَاعَلَ} sugiere oposición o participación: {شَارَكَ} es
 
 ## Lo que no es traducción literal
 
-Ninguna de estas formas se traduce por cálculo. Una raíz puede generar verbos cuyo sentido exacto hay que memorizar, y la vocalización {َ} {ِ} {ُ} {ْ} pertenece al patrón y no es adorno. Por eso el contexto y la lista de formas son más seguros que adivinar por el sentido de la raíz.
+Ninguna de estas formas se traduce por cálculo. Una raíz puede generar verbos cuyo sentido exacto hay que memorizar, y la vocalización {ـَ} {ـِ} {ـُ} {ـْ} pertenece al patrón y no es adorno. Por eso el contexto y la lista de formas son más seguros que adivinar por el sentido de la raíz.
 
 ## Criterio de lectura
 

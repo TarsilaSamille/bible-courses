@@ -31,7 +31,7 @@ And there are two particles Portuguese has no single word for. {يَا} is the v
 
 ## Reading criterion
 
-The shortest symptom is the shadda. An {إِنّ} with a {ّ} is never a condition, it is emphasis, and "indeed" or "in fact" always fits where it appears. In {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} the particle alone carries the sense of the whole clause, and anyone who reads {إِنْ} without the shadda translates "if God is with the patient", which is the opposite of what the author wrote.
+The shortest symptom is the shadda. An {إِنّ} with a {ـّ} is never a condition, it is emphasis, and "indeed" or "in fact" always fits where it appears. In {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} the particle alone carries the sense of the whole clause, and anyone who reads {إِنْ} without the shadda translates "if God is with the patient", which is the opposite of what the author wrote.
 
 The second symptom is the ending of the verb. When the negation is {لَمْ}, the verb is in the jussive, and the dropped final vowel is what separates {لَمْ يَكُنْ} from {لَمْ يَكُونَ}. When the negation is {لَنْ}, the verb is in the subjunctive, and the ending of the pronoun is what says who the negation lands on.`),
   vocab: [

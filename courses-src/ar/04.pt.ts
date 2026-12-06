@@ -15,7 +15,7 @@ O passado se forma acrescentando vogais e um sufixo de pessoa. Compare {كَتَ
 
 ## Vogais epentéticos
 
-As vogais do passado não são arbitrárias: {كَتَبَ} traz {ا} após a primeira consoante, e a segunda consoante recebe {َ}. Em raízes que terminam em consoante média, aparece {ِ} sob a última: {قَالَ}. É essa regra que permite distinguir uma raiz triconsonantal de uma fraca, tema da lição 8.
+As vogais do passado não são arbitrárias: {كَتَبَ} traz {ا} após a primeira consoante, e a segunda consoante recebe {ـَ}. Em raízes que terminam em consoante média, aparece {ـِ} sob a última: {قَالَ}. É essa regra que permite distinguir uma raiz triconsonantal de uma fraca, tema da lição 8.
 
 ## O tempo na frase
 

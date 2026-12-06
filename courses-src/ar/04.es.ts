@@ -15,7 +15,7 @@ El pasado se forma añadiendo vocales y un sufijo de persona. Compara {كَتَ�
 
 ## Vocales epentéticas
 
-Las vocales del pasado no son arbitrarias: {كَتَبَ} lleva {ا} tras la primera consonante, y la segunda recibe {َ}. En raíces cuya última consonante es débil, aparece {ِ} debajo: {قَالَ}. Esta regla es la que permite distinguir una raíz triconsonantal de una débil, tema de la lección 8.
+Las vocales del pasado no son arbitrarias: {كَتَبَ} lleva {ا} tras la primera consonante, y la segunda recibe {ـَ}. En raíces cuya última consonante es débil, aparece {ـِ} debajo: {قَالَ}. Esta regla es la que permite distinguir una raíz triconsonantal de una débil, tema de la lección 8.
 
 ## El tiempo en la frase
 

@@ -15,7 +15,7 @@ The noun loses the indefinite form and takes the genitive, visible both in a com
 
 ## {مَعَ} and pronouns
 
-{mَعَ} means "with", but with pronouns it takes two forms: {مَعَنَا}, {مَعَهُ} (accusative) and {مَعِى}, {مَعَهُ} (genitive) depending on position. Treat {مَعَ} as two distinct prepositions and the analysis becomes safe. The same holds for {حَاشَا} and {خِلَافَ}, which require the genitive.
+{مَعَ} means "with", but with pronouns it takes two forms: {مَعَنَا}, {مَعَهُ} (accusative) and {مَعِى}, {مَعَهُ} (genitive) depending on position. Treat {مَعَ} as two distinct prepositions and the analysis becomes safe. The same holds for {حَاشَا} and {خِلَافَ}, which require the genitive.
 
 ## Reading criterion
 

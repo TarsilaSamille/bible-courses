@@ -23,7 +23,7 @@ The path ran from the letter to the system: alphabet and vowels (1), article and
 
 ## Reading criterion
 
-On meeting a form with an initial {مُ}, a {ِ} under the first consonant or a final {ُ}, treat it as passive before hunting for an agent. Then go back to the root and check whether the sense allows it: not every verb has a natural passive in every tense.`),
+On meeting a form with an initial {مُ}, a {ـِ} under the first consonant or a final {ـُ}, treat it as passive before hunting for an agent. Then go back to the root and check whether the sense allows it: not every verb has a natural passive in every tense.`),
   vocab: [
     V('كُتِبَ', 'كتب', 'was written'),
     V('خُلِقَ', 'خلق', 'was created'),

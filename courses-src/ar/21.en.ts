@@ -71,7 +71,7 @@ Before translating a verb, look at the noun and look for {ة}. In {جَاءَ ا
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Complete the feminine of {مَلِكٌ}: ___ِكَة'),
+      prompt: T('Complete the feminine of {مَلِكٌ}: ___ـِكَة'),
       answer: 'مَ',
       hint: T('The initial letter of the masculine, with the feminine ending.'),
     },

@@ -69,7 +69,7 @@ Procure o {ـانِ} e o {ـين} antes de traduzir qualquer substantivo. Em {أ
     {
       kind: 'fill',
       prompt: T('Complete o dual no nominativo: “dois livros” é {كِتَاب___}'),
-      answer: 'َانِ',
+      answer: 'ـَانِ',
       hint: T('O dual acrescenta duas letras ao substantivo.'),
     },
     {
@@ -111,7 +111,7 @@ Procure o {ـانِ} e o {ـين} antes de traduzir qualquer substantivo. Em {أ
     {
       n: '2',
       text: T(
-        '**The dual of the noun is {ـانِ} in the nominative and {ـين} elsewhere**, with {ت} added in the feminine.',
+        '**O dual do substantivo leva {ـانِ} no nominativo e {ـيْنِ} nos demais casos**, com {ت} antes no feminino.',
       ),
     },
     {

@@ -23,7 +23,7 @@ O percurso foi da letra ao sistema: alfabeto e vogais (1), artigo e gênero (2),
 
 ## Critério de leitura
 
-Ao encontrar uma forma com {مُ} inicial, {ِ} sob a primeira consoante ou sufixo {ُ} no final, trate-a como passiva antes de procurar agente. Depois volte à raiz e confira se o sentido permite: nem todo verbo tem passiva natural em todos os tempos.`),
+Ao encontrar uma forma com {مُ} inicial, {ـِ} sob a primeira consoante ou sufixo {ـُ} no final, trate-a como passiva antes de procurar agente. Depois volte à raiz e confira se o sentido permite: nem todo verbo tem passiva natural em todos os tempos.`),
   vocab: [
     V('كُتِبَ', 'كتب', 'foi escrito'),
     V('خُلِقَ', 'خلق', 'foi criado'),
@@ -69,17 +69,17 @@ Ao encontrar uma forma com {مُ} inicial, {ِ} sob a primeira consoante ou sufi
     },
   ],
   rules: [
-    { n: '1', text: T('A passiva Arab emphasizes resultado and dispenses o agente.') },
+    { n: '1', text: T('A voz passiva árabe enfatiza o resultado e dispensa o agente.') },
     {
       n: '2',
       text: T(
-        'A transformação das vogais é systematic: fatha inicial → ḍamma; kasra da segunda → fatha.',
+        'A mudança das vogais é sistemática: fatha inicial → ḍamma; kasra ou fatha da segunda → kasra no perfeito e fatha no imperfeito.',
       ),
     },
     {
       n: '3',
       text: T(
-        'Não confunda partícipio {مَكْتُوب} com perfect passivo {كُتِبَ}: um descreve, o outro relata processo.',
+        'Não confunda particípio {مَكْتُوب} com perfeito passivo {كُتِبَ}: um descreve, o outro relata o processo.',
       ),
     },
   ],
@@ -87,7 +87,7 @@ Ao encontrar uma forma com {مُ} inicial, {ِ} sob a primeira consoante ou sufi
     {
       label: T('Síntese'),
       text: T(
-        'Do {ال} ao credo, a leitura bíblica cresce:Direction, Roots, suffixes, and prefixes let you continue with any passage.',
+        'Do {ال} ao credo, a leitura bíblica cresce: direção da escrita, raízes, sufixos e prefixos permitem seguir qualquer passagem.',
       ),
     },
   ],

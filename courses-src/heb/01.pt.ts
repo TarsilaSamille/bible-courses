@@ -13,21 +13,21 @@ Quem mais usa o artigo é o substantivo determinado, mas o adjetivo, quando o no
 
 ## A forma padrão: {הַ} + dagesh forte
 
-A regra é mecânica: o artigo {הַ} com {ַ} (patah) provoca um dagesh forte na consoante seguinte. O ponto dentro da letra {ב} de {הַבַּיִת} é o dagesh — e o mesmo vale em {הַמֶּלֶךְ}, {הַיּוֹם}, {הַסּוּס}. Decore o par como um bloco: {הַ} + consoante duplicada.
+A regra é mecânica: o artigo {הַ} (vogal breve *patah*) provoca um dagesh forte na consoante seguinte. O ponto dentro da letra {ב} de {הַבַּיִת} é o dagesh — e o mesmo vale em {הַמֶּלֶךְ}, {הַיּוֹם}, {הַסּוּס}. Decore o par como um bloco: {הַ} + consoante duplicada.
 
 ## Quando o artigo se alonga: {הָ}
 
-Depois de quatro das cinco guturais — {א} {ח} {ע} {ה} — e também depois de {ר}, o artigo perde a vogal curta e recebe {ָ} (qamats): {הָאָרֶץ}, {הָאִשָּׁה}, {הָהָר}, {הָרָאשִׁ֑י}. A razão é fonética: essas consoantes não toleram bem o dageš forte e a vogal [a] curta.
+Antes de quatro das cinco guturais — {א} {ח} {ע} {ה} — e também antes de {ר}, o artigo não duplica a consoante seguinte e em geral alonga a vogal para *qamats* ({הָ}): {הָאָרֶץ}, {הָאִשָּׁה}, {הָהָר}, {הָרָאשִׁי}. A razão é fonética: essas consoantes não toleram dagesh forte.
 
-Exceção importante: antes de {ה} que é início de palavra, o {הַ} costuma cair por completo: {הַהָר} → {הָהָר}, {הַהֵם} → {הֵם} «o homem». Reconhecer esse desaparecimento evita ler duas letras onde há uma só.
+Caso importante: antes de palavra iniciada por {ה}, o artigo também não recebe dagesh — ele se alonga para {הָ} diante de {הָר} ({הָהָר} «o monte») ou mantém {הַ} com duplicação virtual diante de letras não acentuadas como {הַהֵיכָל} «o templo». O artigo nunca desaparece por causa da {ה} inicial.
 
 ## Artigo em constructo
 
-No estado constructo (cap. 7) o artigo também desaparece: {הַמֶּלֶךְ} + {יִשְׂרָאֵל} → {מֶלֶךְ־יִשְׂרָאֵל}, não {הַמֶּלֶךְ־יִשְׂרָאֵל}. O {הַ} volta apenas quando o nome volta ao estado absoluto: {הַבַּיִת} «a casa» → {בֵּית־לֶחֶם} «casa do pão» → de novo {הַבֵּית־לֶחֶם} «a casa do pão».
+No estado constructo (cap. 7) o substantivo regente nunca leva artigo: {הַמֶּלֶךְ} + {יִשְׂרָאֵל} → {מֶלֶךְ־יִשְׂרָאֵל}, não {הַמֶּלֶךְ־יִשְׂרָאֵל}. Quando a expressão inteira é definida, o {הַ} aparece apenas no segundo termo: {בַּיִת} «casa» → {בֵּית הַמֶּלֶךְ} «a casa do rei» (e {בֵּית־לֶחֶם} «Belém / casa do pão», nome próprio sem artigo).
 
 ## O que o artigo faz (e o que não faz)
 
-O {הַ} **não** indica o caso nem o genitivo: {הַמֶּלֶךְ} é nominativo, {לַמֶּלֶךְ} é «para o rei». Ele também **não** marca plural: {הַסּוּסִים} é «os cavalos» com o mesmo {הַ} do singular. E **não** se traduz sozinho: em {הַבַּיִת}, a preposição {בְּ} é que carrega o caso.
+O {הַ} **não** indica o caso nem contrai com substantivos: {הַמֶּלֶךְ} é nominativo, {לַמֶּלֶךְ} é «para o rei» (fusão da preposição {לְ} com o artigo). Ele também **não** marca plural: {הַסּוּסִים} é «os cavalos» com o mesmo {הַ} do singular. Em formas com preposição inseparável como {בַּבַּיִת} «na casa», a preposição {בְּ} substitui o {ה} do artigo, mas conserva a vogal e o dagesh dele.
 
 Palavras para fixar: {יוֹם} «dia» → {הַיּוֹם} «o dia» · {מֶלֶךְ} «rei» → {הַמֶּלֶךְ} «o rei» · {אֶרֶץ} «terra» → {הָאָרֶץ} «a terra».`),
   vocab: [
@@ -40,7 +40,7 @@ Palavras para fixar: {יוֹם} «dia» → {הַיּוֹם} «o dia» · {מֶ�
     V('מֶלֶךְ', 'מֶלֶךְ', 'rei'),
     V('הַמֶּלֶךְ', 'מֶלֶךְ', 'o rei'),
     V('הָאָרֶץ', 'אֶרֶץ', 'a terra'),
-    V('הֵם', 'הֵם', 'o homem (art. elidido)'),
+    V('הָהָר', 'הַר', 'o monte (antes de gutural)'),
     V('יוֹם', 'יוֹם', 'dia'),
     V('הַיּוֹם', 'יוֹם', 'o dia'),
     V('כָּל', 'כָּל', 'todo, cada'),
@@ -55,21 +55,21 @@ Palavras para fixar: {יוֹם} «dia» → {הַיּוֹם} «o dia» · {מֶ�
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Escreva o artigo definido correto (forma longa) para {אָרֶץ} «terra».'),
+      prompt: T('Escreva o artigo definido correto (forma longa) para {אֶרֶץ} «terra».'),
       answer: 'הָאָרֶץ',
-      hint: T('A palavra começa pela gutural {א}: o artigo ganha {ָ} (qamats) e nenhum dagesh.'),
+      hint: T('A palavra começa pela gutural {א}: o artigo alonga para {הָ} (qamats) e não leva dagesh.'),
     },
     {
       kind: 'choose',
-      prompt: T('Em «{הֵם}» (o homem), o que aconteceu ao {הַ}?'),
+      prompt: T('Qual é a forma correta de «o monte» ({הַר} com o artigo definido)?'),
       options: [
-        T('Trocou {ַ} por {ָ}'),
-        T('Desapareceu antes da {ה} inicial'),
-        T('Virou {ל} (preposição)'),
-        T('Trocou o dagesh por sheva'),
+        T('{הַהַר}'),
+        T('{הָהָר}'),
+        T('{הַר}'),
+        T('{מָהָר}'),
       ],
       answer: 1,
-      hint: T('Regra §4: duas letras {ה} seguidas são demais para o hebraico.'),
+      hint: T('Regra §2: antes da gutural {ה}, o artigo rejeita o dagesh forte e alonga para {הָ}.'),
     },
     {
       kind: 'match',
@@ -77,7 +77,7 @@ Palavras para fixar: {יוֹם} «dia» → {הַיּוֹם} «o dia» · {מֶ�
       pairs: [
         { a: '{הָאָרֶץ}', b: T('artigo longo (gutural)') },
         { a: '{הַמֶּלֶךְ}', b: T('artigo curto + dagesh') },
-        { a: '{הֵם}', b: T('artigo elidido') },
+        { a: '{הָהָר}', b: T('artigo antes da gutural {ה}') },
         { a: '{מֶלֶךְ־יִשְׂרָאֵל}', b: T('constructo sem artigo') },
       ],
       answer: [0, 1, 2, 3],
@@ -87,38 +87,38 @@ Palavras para fixar: {יוֹם} «dia» → {הַיּוֹם} «o dia» · {מֶ�
       prompt: T('Qual das formas NÃO pode levar o artigo {הַ} com dagesh forte?'),
       options: [T('{הַמֶּלֶךְ}'), T('{הַסּוּס}'), T('{הָאָרֶץ}'), T('{הַיּוֹם}')],
       answer: 2,
-      hint: T('Depois das guturais o artigo muda de vogal: {הָ}, não {הַ}.'),
+      hint: T('Antes das guturais o artigo muda de vogal: {הָ}, não {הַ}.'),
     },
   ],
   rules: [
     {
       n: '1',
       text: T(
-        'O artigo hebraico é {הַ} (patah) e se cola à palavra; não existe artigo indefinido nem contração com preposição: {בַּיִת} e {הַבַּיִת} significam a mesma coisa.',
+        'O artigo hebraico é {הַ} e se cola ao início da palavra: {בַּיִת} significa «uma casa» (indefinido) e {הַבַּיִת} significa «a casa» (definido). Não existe artigo indefinido.',
       ),
     },
     {
       n: '2',
       text: T(
-        'Depois de {א} {ח} {ע} {ה} e {ר} o artigo assume {ָ} (qamats): {הָאָרֶץ}, {הָאִשָּׁה}, {הָרָאשִׁ֑י}.',
+        'Antes de {א} {ח} {ע} {ה} e {ר}, que rejeitam dagesh forte, o artigo normalmente assume {הָ} (qamats): {הָאָרֶץ}, {הָאִשָּׁה}, {הָרָאשִׁי}.',
       ),
     },
     {
       n: '3',
       text: T(
-        'O artigo não marca caso nem número: {הַמֶּלֶךְ} e {הַמֶּלֶךְ} são idênticos, e é a preposição que diz o caso ({לַמֶּלֶךְ} «para o rei»).',
+        'O artigo não marca caso nem número: tanto no singular ({הַסּוּס} «o cavalo») quanto no plural ({הַסּוּסִים} «os cavalos») usa-se o mesmo {הַ}, e é a preposição que indica a função.',
       ),
     },
     {
       n: '4',
       text: T(
-        'Antes de {ה} inicial e em estado constructo o {הַ} desaparece: {הַהֵם} → {הֵם}, {הַמֶּלֶךְ} + {יִשְׂרָאֵל} → {מֶלֶךְ־יִשְׂרָאֵל}.',
+        'Antes de {ה} inicial o artigo não desaparece ({הַר} → {הָהָר}); ele é omitido apenas no substantivo regente do estado constructo ({הַמֶּלֶךְ} + {יִשְׂרָאֵל} → {מֶלֶךְ־יִשְׂרָאֵל}).',
       ),
     },
     {
       n: '5',
       text: T(
-        'Quando uma preposição governa o substantivo, ela mesma pode antecipar o dagesh forte: {כַּל־הָעָם} «todo o povo» = {כָּל} + {הָעָם}.',
+        'As preposições inseparáveis ({בְּ}, {כְּ}, {לְ}) contraem com o artigo, substituindo o {ה} e mantendo a vogal e o dagesh dele: {בְּ} + {הַבַּיִת} → {בַּבַּיִת} «na casa», {לְ} + {הַמֶּלֶךְ} → {לַמֶּלֶךְ} «para o rei».',
       ),
     },
   ],
@@ -132,7 +132,7 @@ Palavras para fixar: {יוֹם} «dia» → {הַיּוֹם} «o dia» · {מֶ�
     {
       label: T('Curiosidade:'),
       text: T(
-        'O nome {בֵּית} «casa» quase nunca recebe o artigo na Bíblia: as traduções portuguesas e espanholas escrevem «a casa», mas o hebraico escreve apenas {בֵּית}. É o melhor exemplo de que o {הַ} nem sempre sobrevive à tradução — e de que o widget de gramática deste curso conta as palavras, não as traduções.',
+        'A forma {בֵּית} é o estado constructo de {בַּיִת} «casa» e significa «casa de...» (como em {בֵּית־לֶחֶם} «Casa do Pão»). Como o substantivo em constructo não leva {הַ}, a definitude da expressão aparece apenas no segundo termo: {בֵּית הַמֶּלֶךְ} «a casa do rei».',
       ),
     },
   ],
@@ -141,22 +141,22 @@ Palavras para fixar: {יוֹם} «dia» → {הַיּוֹם} «o dia» · {מֶ�
     { text: '{הָ}', gloss: T('o, a — forma longa antes de gutural ou {ר}') },
     { text: '{הַסּוּס}', gloss: T('o cavalo ({סוּס} + dagesh forte)') },
     { text: '{הַבַּיִת}', gloss: T('a casa ({ב} com dagesh forte)') },
-    { text: '{הַמֶּלֶךְ}', gloss: T('o rei — {הַ} + {מ} forte + {ֶ}') },
-    { text: '{הַיּוֹם}', gloss: T('o dia — o dagesh pode cair sob {ו}') },
+    { text: '{הַמֶּלֶךְ}', gloss: T('o rei — {הַ} + {מ} com dagesh forte') },
+    { text: '{הַיּוֹם}', gloss: T('o dia — {הַ} + {י} com dagesh forte') },
     { text: '{הָאָרֶץ}', gloss: T('a terra — {הָ} por causa da gutural {א}') },
-    { text: '{הֵם}', gloss: T('o homem — {הַהֵם} com o {הַ} eliminado') },
-    { text: '{כַּל־הָעָם}', gloss: T('todo o povo — {כָּל} «todo» + {הָעָם}') },
-    { text: '{הַבֵּית־לֶחֶם}', gloss: T('a casa do pão — artigo sobre o constructo (cap. 7)') },
+    { text: '{הָהָר}', gloss: T('o monte — {הָ} antes da gutural {ה}') },
+    { text: '{כָּל־הָעָם}', gloss: T('todo o povo — {כָּל} «todo» ligado por maqqef a {הָעָם}') },
+    { text: '{בֵּית הַמֶּלֶךְ}', gloss: T('a casa do rei — no constructo, o artigo vai só no segundo termo (cap. 7)') },
   ],
   tables: [
     {
       caption: T('Tabela 1 — O artigo segundo a inicial do substantivo'),
       head: [T('Inicial'), T('Forma'), T('Exemplo'), T('Glosa')],
       rows: [
-        [T('B, D, G, K, L, M, N, P, S, T, Z'), '{הַ} + dagesh', '{הַמֶּלֶךְ}', T('o rei')],
+        [T('Consoantes regulares'), T('{הַ} + dagesh'), '{הַמֶּלֶךְ}', T('o rei')],
         [T('Guturais {א} {ח} {ע}'), '{הָ}', '{הָאָרֶץ}', T('a terra')],
-        [T('Gutural {ה}'), T('o {הַ} cai'), '{הֵם}', T('o homem')],
-        [T('{ר}'), '{הָ} (às vezes {הַ})', '{הָרָאשִׁי}', T('o primeiro')],
+        [T('Gutural {ה}'), T('sem dagesh ({הָ} ou {הַ})'), '{הָהָר}', T('o monte')],
+        [T('{ר}'), T('{הָ} (raramente {הַ})'), '{הָרָאשִׁי}', T('o primeiro')],
         [T('Nome em constructo'), T('sem artigo'), '{מֶלֶךְ־יִשְׂרָאֵל}', T('o rei de Israel')],
       ],
     },
@@ -168,7 +168,7 @@ Palavras para fixar: {יוֹם} «dia» → {הַיּוֹם} «o dia» · {מֶ�
         ['{מֶלֶךְ}', '{הַמֶּלֶךְ}', T('um rei / o rei')],
         ['{יוֹם}', '{הַיּוֹם}', T('um dia / o dia')],
         ['{דָּבָר}', '{הַדָּבָר}', T('uma palavra / a palavra')],
-        [T('Classe / categoria'), T('Classe / categoria'), T('Humanidade / criação')],
+        ['{אָדָם}', '{הָאָדָם}', T('um ser humano / o homem, a humanidade')],
       ],
     },
   ],

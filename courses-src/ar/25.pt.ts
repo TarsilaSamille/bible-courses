@@ -13,7 +13,7 @@ O terceiro uso é o que interessa a quem lê. **{لِـ} mais um nome verbal ind
 
 O uso de posse tem uma forma abreviada que é a origem de todos os pronomes anexos. Onde o nome está escrito, a frase diz {كِتَابُ لَهُ}; onde o nome não está, ela diz só {كِتَابُهُ}, e o {لَهُ} virou sufixo. Quem vê {رَأْسُهُ} está vendo um nome sem nome.
 
-## Bَيْنَ, ضِدّ, دُونَ, عِنْدَ, نَحْوَ
+## بَيْنَ, ضِدّ, دُونَ, عِنْدَ, نَحْوَ
 
 As cinco vizinhas fazem trabalho mais especial, e cada uma tem o complemento que a define.
 
@@ -38,18 +38,18 @@ Em {لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأ
 O que o leitor ganha aqui é o hábito de separar. {وَ} liga, {لِـ} possuí, {فِي} localiza, {بَـ} instrumenta. Cada uma tem uma terminação que a denuncia, e uma frase em que as quatro aparecem é uma frase em que quatro relações estão escritas.`),
   vocab: [
     V('لِـ', 'إلى', 'partícula de posse e de destino'),
-    V('لَهُ', 'له', 'dele; ele has'),
-    V('لَكَ', 'لك', 'for you'),
-    V('لِشُكْرِكَ', 'شكر', 'in order to thank you'),
-    V('وَ', 'و', 'and; and also'),
-    V('بَيْنَ', 'بين', 'between; among'),
-    V('يَدَيْهِ', 'يد', 'his two hands; "between his hands"'),
-    V('ضِدّ', 'ضد', 'against'),
-    V('دُونَ', 'دون', 'without; below'),
-    V('عِنْدَ', 'عند', 'with; in the presence of'),
-    V('نَحْوَ', 'نحو', 'towards; about'),
+    V('لَهُ', 'له', 'dele; ele tem'),
+    V('لَكَ', 'لك', 'para você'),
+    V('لِشُكْرِكَ', 'شكر', 'para agradecer-te'),
+    V('وَ', 'و', 'e; além disso'),
+    V('بَيْنَ', 'بين', 'entre; no meio de'),
+    V('يَدَيْهِ', 'يد', 'suas duas mãos; "entre suas mãos"'),
+    V('ضِدّ', 'ضد', 'contra'),
+    V('دُونَ', 'دون', 'sem; abaixo de'),
+    V('عِنْدَ', 'عند', 'junto a; na presença de'),
+    V('نَحْوَ', 'نحو', 'em direção a; cerca de'),
     V('بِـ', 'في', 'por; instrumento'),
-    V('مَعَنَا', 'نحن', 'with us'),
+    V('مَعَنَا', 'نحن', 'conosco'),
     V('السَّمَاوَات', 'سماوات', 'os céus'),
     V('مِلَكُوت', 'ملكوت', 'reino'),
   ],
@@ -122,15 +122,15 @@ O que o leitor ganha aqui é o hábito de separar. {وَ} liga, {لِـ} possuí
     },
   ],
   examples: [
-    { text: 'لَهُ', gloss: T('dele; he has') },
-    { text: 'لَكَ', gloss: T('for you') },
-    { text: 'لِشُكْرِكَ', gloss: T('in order to thank you') },
-    { text: 'بَيْنَ يَدَيْهِ', gloss: T('between his two hands; before him') },
-    { text: 'ضَدَّ الظَّالِمِينَ', gloss: T('against the oppressors') },
-    { text: 'دُونَ أَبَاءٍ', gloss: T('without parents; below parents') },
-    { text: 'عِنْدَ اللهِ', gloss: T('with God; in his presence') },
-    { text: 'نَحْوَ سِتَّةِ', gloss: T('about six') },
-    { text: 'مَعَنَا', gloss: T('with us') },
+    { text: 'لَهُ', gloss: T('dele; ele tem') },
+    { text: 'لَكَ', gloss: T('para você') },
+    { text: 'لِشُكْرِكَ', gloss: T('para agradecer-te') },
+    { text: 'بَيْنَ يَدَيْهِ', gloss: T('entre suas duas mãos; diante dele') },
+    { text: 'ضَدَّ الظَّالِمِينَ', gloss: T('contra os opressores') },
+    { text: 'دُونَ أَبَاءٍ', gloss: T('sem pais; abaixo de pais') },
+    { text: 'عِنْدَ اللهِ', gloss: T('com Deus; em sua presença') },
+    { text: 'نَحْوَ سِتَّةِ', gloss: T('cerca de seis') },
+    { text: 'مَعَنَا', gloss: T('conosco') },
   ],
   tables: [
     {

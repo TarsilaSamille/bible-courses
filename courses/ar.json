@@ -292,7 +292,7 @@
           },
           "answer": "ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي",
           "hint": {
-            "pt": "Comemce por ا e termine por ي.",
+            "pt": "Comece por ا e termine por ي.",
             "en": "Start with ا and end with ي.",
             "es": "Empieza por ا y termina en ي."
           }
@@ -351,7 +351,7 @@
         {
           "kind": "choose",
           "prompt": {
-            "pt": "Qual sinal indica a vocal i?",
+            "pt": "Qual sinal indica a vogal i?",
             "en": "Which mark indicates i?",
             "es": "¿Qué signo indica la vocal i?"
           },
@@ -400,9 +400,9 @@
         {
           "n": "3",
           "text": {
-            "pt": "As vogais breves se escrevem com fatha َ, kasra ِ e ḍamma ُ.",
-            "en": "Short vowels are written with fatha َ, kasra ِ, and ḍamma ُ.",
-            "es": "Las vocales breves se escriben con fatha َ, kasra ِ y ḍamma ُ."
+            "pt": "As vogais breves se escrevem com fatha ـَ, kasra ـِ e ḍamma ـُ.",
+            "en": "Short vowels are written with fatha ـَ, kasra ـِ, and ḍamma ـُ.",
+            "es": "Las vocales breves se escriben con fatha ـَ, kasra ـِ y ḍamma ـُ."
           }
         }
       ],
@@ -451,7 +451,7 @@
           "caption": {
             "pt": "Letras e sons",
             "en": "Letters and sounds",
-            "es": "Letras e sons"
+            "es": "Letras y sonidos"
           },
           "head": [
             {
@@ -474,17 +474,33 @@
             [
               "alif, wāw, yāʾ",
               "ا و ي",
-              "Não formam por si só sílaba aberta"
+              {
+                "pt": "Não formam por si só sílaba aberta",
+                "en": "Do not form an open syllable on their own",
+                "es": "No forman por sí solas sílaba abierta"
+              }
             ],
             [
-              "consonantes aspiradas",
+              {
+                "pt": "consoantes",
+                "en": "consonants",
+                "es": "consonantes"
+              },
               "ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه",
-              "Permitem sílabas fechadas"
+              {
+                "pt": "Permitem sílabas fechadas",
+                "en": "Allow closed syllables",
+                "es": "Permiten sílabas cerradas"
+              }
             ],
             [
               "hamza",
               "ء أ إ ؤ ئ",
-              "Indica som de vogal ou consoante glotal"
+              {
+                "pt": "Indica som de vogal ou consoante glotal",
+                "en": "Indicates a glottal stop or vowel onset",
+                "es": "Indica oclusiva glotal o inicio vocálico"
+              }
             ]
           ]
         }
@@ -903,7 +919,7 @@
         "es": "Los verbos esenciales"
       },
       "subtitle": {
-        "pt": "ذَهَبَ go, جَاءَ come, كَانَ be: os verbos que sustentam os verbos do texto bíblico",
+        "pt": "ذَهَبَ ir, جَاءَ vir, كَانَ ser/estar: os verbos essenciais do texto bíblico",
         "en": "ذَهَبَ go, جَاءَ come, كَانَ be: the verbs that carry the verbs of the biblical text",
         "es": "ذَهَبَ ir, جَاءَ venir, كَانَ ser: los verbos que sostienen los verbos del texto bíblico"
       },
@@ -1633,9 +1649,9 @@
         "es": "El verbo"
       },
       "body": {
-        "pt": "## A raiz triconsonantal\n\nCada verbo árabe nasce de uma raiz de três consoantes, e é ela que carrega o significado. {ك-ت-ب} significa escrever; {ق-و-ل} dizer; {خ-ل-ق} criar. A raiz não é uma palavra: é um padrão de três consoantes ao qual se encaixam vogais e sufixos. Por isso dois verbos da mesma raiz se reconhecem mesmo sem nenhuma semelhança de forma.\n\n## O passado\n\nO passado se forma acrescentando vogais e um sufixo de pessoa. Compare {كَتَبَ} (ele), {كَتَبَتْ} (ela), {كَتَبْتَ} (tu), {كَتَبْتُ} (eu), {كَتَبْنَا} (nós) e {كَتَبُوا} (eles). O final {وا} é a marca do plural masculino; {نا}, a do plural comum. Quem termina em {ت} é a segunda pessoa ou a terceira feminina — é o contexto que separa as duas.\n\n## Vogais epentéticos\n\nAs vogais do passado não são arbitrárias: {كَتَبَ} traz {ا} após a primeira consoante, e a segunda consoante recebe {َ}. Em raízes que terminam em consoante média, aparece {ِ} sob a última: {قَالَ}. É essa regra que permite distinguir uma raiz triconsonantal de uma fraca, tema da lição 8.\n\n## O tempo na frase\n\nEm Gênesis 1:3, {وَقَالَ اللهُ: لِيَكُنْ نُورٌ} a estrutura é verbo no passado seguido de ordem no jussivo. O passado de {ق-و-ل} narrou; o {لِيَكُنْ} ordena. O verbo {خَلَقَ} aparece em seguida, e é a forma que a tradução corrente diz \"houve luz\" — o português genérico esconde a distinção que o árabe mantém.\n\n## Critério de leitura\n\nAo encontrar um verbo no texto, retire primeiro a raiz de três consoantes, depois identifique o sufixo de pessoa e só então interprete o tempo. A raiz é o que permite a pesquisa no dicionário.",
-        "en": "## The triconsonantal root\n\nEvery Arabic verb grows from a root of three consonants, and the root carries the meaning. {ك-ت-ب} means write; {ق-و-ل} say; {خ-ل-ق} create. The root is not a word: it is a pattern of three consonants into which vowels and suffixes are fitted. That is why two verbs from the same root are recognisable even when they share no shape at all.\n\n## The past\n\nThe past is formed by adding vowels and a person suffix. Compare {كَتَبَ} (he), {كَتَبَتْ} (she), {كَتَبْتَ} (you), {كَتَبْتُ} (I), {كَتَبْنَا} (we) and {كَتَبُوا} (they). The ending {وا} marks the masculine plural, {نا} the common plural. An ending in {ت} is either the second person or the third feminine — context tells them apart.\n\n## Epenthetic vowels\n\nThe past vowels are not arbitrary: {كَتَبَ} carries {ا} after the first consonant, and the second consonant takes {َ}. In roots whose last consonant is weak, {ِ} appears beneath it: {قَالَ}. This rule is what lets you tell a triconsonantal root from a weak one, the subject of lesson 8.\n\n## Tense in the sentence\n\nIn Genesis 1:3, {وَقَالَ اللهُ: لِيَكُنْ نُورٌ}, the structure is a past verb followed by a jussive order. The perfect of {ق-و-ل} narrated; {لِيَكُنْ} commands. The verb {خَلَقَ} comes next, and it is the form a plain translation renders as \"there was light\" — generic Portuguese hides the distinction Arabic keeps.\n\n## Reading criterion\n\nWhen you meet a verb in the text, first strip out the three-consonant root, then identify the person suffix, and only then read the tense. The root is what makes dictionary lookup possible.",
-        "es": "## La raíz triconsonantal\n\nCada verbo árabe nace de una raíz de tres consonantes, y es la raíz la que carga el significado. {ك-ت-ب} significa escribir; {ق-و-ل} decir; {خ-ل-ق} crear. La raíz no es una palabra: es un patrón de tres consonantes al que se ajustan vocales y sufijos. Por eso dos verbos de la misma raíz se reconocen aunque no compartan forma alguna.\n\n## El pasado\n\nEl pasado se forma añadiendo vocales y un sufijo de persona. Compara {كَتَبَ} (él), {كَتَبَتْ} (ella), {كَتَبْتَ} (tú), {كَتَبْتُ} (yo), {كَتَبْنَا} (nosotros) y {كَتَبُوا} (ellos). La terminación {وا} marca el plural masculino, {نا} el plural común. Una terminación en {ت} es la segunda persona o la tercera femenina — el contexto las distingue.\n\n## Vocales epentéticas\n\nLas vocales del pasado no son arbitrarias: {كَتَبَ} lleva {ا} tras la primera consonante, y la segunda recibe {َ}. En raíces cuya última consonante es débil, aparece {ِ} debajo: {قَالَ}. Esta regla es la que permite distinguir una raíz triconsonantal de una débil, tema de la lección 8.\n\n## El tiempo en la frase\n\nEn Génesis 1:3, {وَقَالَ اللهُ: لِيَكُنْ نُورٌ}, la estructura es un verbo en pasado seguido de una orden en jussivo. El perfecto de {ق-و-ل} narra; {لِيَكُنْ} ordena. El verbo {خَلَقَ} viene después, y es la forma que una traducción corriente vuelve «hubo luz» — el portugués genérico esconde la distinción que el árabe mantiene.\n\n## Criterio de lectura\n\nAl encontrar un verbo en el texto, retira primero la raíz de tres consonantes, luego identifica el sufijo de persona y solo entonces interpreta el tiempo. La raíz es lo que hace posible buscar en el diccionario."
+        "pt": "## A raiz triconsonantal\n\nCada verbo árabe nasce de uma raiz de três consoantes, e é ela que carrega o significado. {ك-ت-ب} significa escrever; {ق-و-ل} dizer; {خ-ل-ق} criar. A raiz não é uma palavra: é um padrão de três consoantes ao qual se encaixam vogais e sufixos. Por isso dois verbos da mesma raiz se reconhecem mesmo sem nenhuma semelhança de forma.\n\n## O passado\n\nO passado se forma acrescentando vogais e um sufixo de pessoa. Compare {كَتَبَ} (ele), {كَتَبَتْ} (ela), {كَتَبْتَ} (tu), {كَتَبْتُ} (eu), {كَتَبْنَا} (nós) e {كَتَبُوا} (eles). O final {وا} é a marca do plural masculino; {نا}, a do plural comum. Quem termina em {ت} é a segunda pessoa ou a terceira feminina — é o contexto que separa as duas.\n\n## Vogais epentéticos\n\nAs vogais do passado não são arbitrárias: {كَتَبَ} traz {ا} após a primeira consoante, e a segunda consoante recebe {ـَ}. Em raízes que terminam em consoante média, aparece {ـِ} sob a última: {قَالَ}. É essa regra que permite distinguir uma raiz triconsonantal de uma fraca, tema da lição 8.\n\n## O tempo na frase\n\nEm Gênesis 1:3, {وَقَالَ اللهُ: لِيَكُنْ نُورٌ} a estrutura é verbo no passado seguido de ordem no jussivo. O passado de {ق-و-ل} narrou; o {لِيَكُنْ} ordena. O verbo {خَلَقَ} aparece em seguida, e é a forma que a tradução corrente diz \"houve luz\" — o português genérico esconde a distinção que o árabe mantém.\n\n## Critério de leitura\n\nAo encontrar um verbo no texto, retire primeiro a raiz de três consoantes, depois identifique o sufixo de pessoa e só então interprete o tempo. A raiz é o que permite a pesquisa no dicionário.",
+        "en": "## The triconsonantal root\n\nEvery Arabic verb grows from a root of three consonants, and the root carries the meaning. {ك-ت-ب} means write; {ق-و-ل} say; {خ-ل-ق} create. The root is not a word: it is a pattern of three consonants into which vowels and suffixes are fitted. That is why two verbs from the same root are recognisable even when they share no shape at all.\n\n## The past\n\nThe past is formed by adding vowels and a person suffix. Compare {كَتَبَ} (he), {كَتَبَتْ} (she), {كَتَبْتَ} (you), {كَتَبْتُ} (I), {كَتَبْنَا} (we) and {كَتَبُوا} (they). The ending {وا} marks the masculine plural, {نا} the common plural. An ending in {ت} is either the second person or the third feminine — context tells them apart.\n\n## Epenthetic vowels\n\nThe past vowels are not arbitrary: {كَتَبَ} carries {ا} after the first consonant, and the second consonant takes {ـَ}. In roots whose last consonant is weak, {ـِ} appears beneath it: {قَالَ}. This rule is what lets you tell a triconsonantal root from a weak one, the subject of lesson 8.\n\n## Tense in the sentence\n\nIn Genesis 1:3, {وَقَالَ اللهُ: لِيَكُنْ نُورٌ}, the structure is a past verb followed by a jussive order. The perfect of {ق-و-ل} narrated; {لِيَكُنْ} commands. The verb {خَلَقَ} comes next, and it is the form a plain translation renders as \"there was light\" — generic Portuguese hides the distinction Arabic keeps.\n\n## Reading criterion\n\nWhen you meet a verb in the text, first strip out the three-consonant root, then identify the person suffix, and only then read the tense. The root is what makes dictionary lookup possible.",
+        "es": "## La raíz triconsonantal\n\nCada verbo árabe nace de una raíz de tres consonantes, y es la raíz la que carga el significado. {ك-ت-ب} significa escribir; {ق-و-ل} decir; {خ-ل-ق} crear. La raíz no es una palabra: es un patrón de tres consonantes al que se ajustan vocales y sufijos. Por eso dos verbos de la misma raíz se reconocen aunque no compartan forma alguna.\n\n## El pasado\n\nEl pasado se forma añadiendo vocales y un sufijo de persona. Compara {كَتَبَ} (él), {كَتَبَتْ} (ella), {كَتَبْتَ} (tú), {كَتَبْتُ} (yo), {كَتَبْنَا} (nosotros) y {كَتَبُوا} (ellos). La terminación {وا} marca el plural masculino, {نا} el plural común. Una terminación en {ت} es la segunda persona o la tercera femenina — el contexto las distingue.\n\n## Vocales epentéticas\n\nLas vocales del pasado no son arbitrarias: {كَتَبَ} lleva {ا} tras la primera consonante, y la segunda recibe {ـَ}. En raíces cuya última consonante es débil, aparece {ـِ} debajo: {قَالَ}. Esta regla es la que permite distinguir una raíz triconsonantal de una débil, tema de la lección 8.\n\n## El tiempo en la frase\n\nEn Génesis 1:3, {وَقَالَ اللهُ: لِيَكُنْ نُورٌ}, la estructura es un verbo en pasado seguido de una orden en jussivo. El perfecto de {ق-و-ل} narra; {لِيَكُنْ} ordena. El verbo {خَلَقَ} viene después, y es la forma que una traducción corriente vuelve «hubo luz» — el portugués genérico esconde la distinción que el árabe mantiene.\n\n## Criterio de lectura\n\nAl encontrar un verbo en el texto, retira primero la raíz de tres consonantes, luego identifica el sufijo de persona y solo entonces interpreta el tiempo. La raíz es lo que hace posible buscar en el diccionario."
       },
       "vocab": [
         {
@@ -2204,7 +2220,7 @@
         {
           "kind": "choose",
           "prompt": {
-            "pt": "Em {الْكَلِمَةُ كَانَ اللهَ}, qual word é o sujeito?",
+            "pt": "Em {الْكَلِمَةُ كَانَ اللهَ}, qual palavra é o sujeito?",
             "en": "In {الْكَلِمَةُ كَانَ اللهَ}, which word is the subject?",
             "es": "En {الْكَلِمَةُ كَانَ اللهَ}, ¿qué palabra es sujeto?"
           },
@@ -2366,9 +2382,9 @@
         "es": "El verbo"
       },
       "body": {
-        "pt": "## Uma raiz, muitos verbos\n\nA mesma raiz triconsonantal pode gerar verbos de sentidos diferentes, e o padrão de vogais é o que organiza essa família. Com a raiz {علم}, a forma I é neutra; a II {عَلَّمَ} intensify: {عَلَّمَ} é \"ensinou\" em vez de \"soube\". A II costuma ter prefixo {ف} para o factitivo, como {فَعَّلَ}.\n\n## As formas e o que significam\n\nA III {فَاعَلَ} sugere oposição ou participação: {شَارَكَ} é \"participou\". A IV {أَفْعَلَ} e a X {اِسْتَفْعَلَ} indicam resultado ou ação dirigida — {أَرْسَلَ} \"enviou\", {أَنْزَلَ} \"fez descer\" — e a X sugere pedido ou tentativa: {اِسْتَغْفَرَ} \"pediu perdão\". A V {تَفَعَّلَ} sugere intensidade ou resultado: {تَعَلَّمَ} \"aprendeu\", {اِجْتَمَعَ} \"reuniu-se\".\n\n## O que não é tradução literal\n\nNenhuma dessas formas se traduz por cálculo. Uma raiz pode gerar verbos cujo sentido exato é preciso memorizar, e a vogalização {َ} {ِ} {ُ} {ْ} faz parte do padrão, não é ornamento. Por isso o contexto e a lista de formas são mais seguros que a tentativa de adivinhar pelo sentido da raiz.\n\n## Critério de leitura\n\nAo reconhecer uma raiz conhecida, pergunte primeiro qual forma derivada aparece — a II, a V ou a X — e só depois procure o sentido. A forma carrega informação que o dicionário em português não transmite.",
-        "en": "## One root, many verbs\n\nThe same triconsonantal root can generate verbs of different senses, and the vowel pattern is what organises that family. With the root {علم}, form I is neutral; form II {عَلَّمَ} is intensive: {عَلَّمَ} is \"he taught\" rather than \"he knew\". Form II often takes the {ف} prefix for factitive meaning, as in {فَعَّلَ}.\n\n## The forms and what they mean\n\nForm III {فَاعَلَ} suggests opposition or participation: {شَارَكَ} is \"he shared\". Forms IV {أَفْعَلَ} and X {اِسْتَفْعَلَ} point at result or directed action — {أَرْسَلَ} \"he sent\", {أَنْزَلَ} \"he brought down\" — and X suggests request or attempt: {اِسْتَغْفَرَ} \"he asked forgiveness\". Form V {تَفَعَّلَ} suggests intensity or result: {تَعَلَّمَ} \"he learned\", {اِجْتَمَعَ} \"they gathered\".\n\n## What is not literal translation\n\nNone of these forms is rendered by calculation. One root can generate verbs whose exact sense has to be memorised, and the vocalisation {َ} {ِ} {ُ} {ْ} belongs to the pattern rather than being ornament. That is why context and the full list of forms are safer than guessing from the root's meaning.\n\n## Reading criterion\n\nWhen you recognise a known root, first ask which derived form appears — II, V or X — and only then look for the sense. The form carries information a Portuguese dictionary does not convey.",
-        "es": "## Una raíz, muchos verbos\n\nLa misma raíz triconsonantal puede generar verbos de sentidos distintos, y es el patrón vocálico lo que organiza esa familia. Con la raíz {علم}, la forma I es neutra; la II {عَلَّمَ} es intensiva: {عَلَّمَ} es «enseñó» y no «supo». La II suele llevar el prefijo {ف} para el factitivo, como en {فَعَّلَ}.\n\n## Las formas y lo que significan\n\nLa III {فَاعَلَ} sugiere oposición o participación: {شَارَكَ} es «participó». Las formas IV {أَفْعَلَ} y X {اِسْتَفْعَلَ} apuntan a resultado o acción dirigida — {أَرْسَلَ} «envió», {أَنْزَلَ} «hizo bajar» — y la X sugiere petición o intento: {اِسْتَغْفَرَ} «pidió perdón». La V {تَفَعَّلَ} sugiere intensidad o resultado: {تَعَلَّمَ} «aprendió», {اِجْتَمَعَ} «se reunieron».\n\n## Lo que no es traducción literal\n\nNinguna de estas formas se traduce por cálculo. Una raíz puede generar verbos cuyo sentido exacto hay que memorizar, y la vocalización {َ} {ِ} {ُ} {ْ} pertenece al patrón y no es adorno. Por eso el contexto y la lista de formas son más seguros que adivinar por el sentido de la raíz.\n\n## Criterio de lectura\n\nAl reconocer una raíz conocida, pregunta primero qué forma derivada aparece — II, V o X — y solo después busca el sentido. La forma carga información que un diccionario en portugués no transmite."
+        "pt": "## Uma raiz, muitos verbos\n\nA mesma raiz triconsonantal pode gerar verbos de sentidos diferentes, e o padrão de vogais é o que organiza essa família. Com a raiz {علم}, a forma I é neutra; a II {عَلَّمَ} intensify: {عَلَّمَ} é \"ensinou\" em vez de \"soube\". A II costuma ter prefixo {ف} para o factitivo, como {فَعَّلَ}.\n\n## As formas e o que significam\n\nA III {فَاعَلَ} sugere oposição ou participação: {شَارَكَ} é \"participou\". A IV {أَفْعَلَ} e a X {اِسْتَفْعَلَ} indicam resultado ou ação dirigida — {أَرْسَلَ} \"enviou\", {أَنْزَلَ} \"fez descer\" — e a X sugere pedido ou tentativa: {اِسْتَغْفَرَ} \"pediu perdão\". A V {تَفَعَّلَ} sugere intensidade ou resultado: {تَعَلَّمَ} \"aprendeu\", {اِجْتَمَعَ} \"reuniu-se\".\n\n## O que não é tradução literal\n\nNenhuma dessas formas se traduz por cálculo. Uma raiz pode gerar verbos cujo sentido exato é preciso memorizar, e a vogalização {ـَ} {ـِ} {ـُ} {ـْ} faz parte do padrão, não é ornamento. Por isso o contexto e a lista de formas são mais seguros que a tentativa de adivinhar pelo sentido da raiz.\n\n## Critério de leitura\n\nAo reconhecer uma raiz conhecida, pergunte primeiro qual forma derivada aparece — a II, a V ou a X — e só depois procure o sentido. A forma carrega informação que o dicionário em português não transmite.",
+        "en": "## One root, many verbs\n\nThe same triconsonantal root can generate verbs of different senses, and the vowel pattern is what organises that family. With the root {علم}, form I is neutral; form II {عَلَّمَ} is intensive: {عَلَّمَ} is \"he taught\" rather than \"he knew\". Form II often takes the {ف} prefix for factitive meaning, as in {فَعَّلَ}.\n\n## The forms and what they mean\n\nForm III {فَاعَلَ} suggests opposition or participation: {شَارَكَ} is \"he shared\". Forms IV {أَفْعَلَ} and X {اِسْتَفْعَلَ} point at result or directed action — {أَرْسَلَ} \"he sent\", {أَنْزَلَ} \"he brought down\" — and X suggests request or attempt: {اِسْتَغْفَرَ} \"he asked forgiveness\". Form V {تَفَعَّلَ} suggests intensity or result: {تَعَلَّمَ} \"he learned\", {اِجْتَمَعَ} \"they gathered\".\n\n## What is not literal translation\n\nNone of these forms is rendered by calculation. One root can generate verbs whose exact sense has to be memorised, and the vocalisation {ـَ} {ـِ} {ـُ} {ـْ} belongs to the pattern rather than being ornament. That is why context and the full list of forms are safer than guessing from the root's meaning.\n\n## Reading criterion\n\nWhen you recognise a known root, first ask which derived form appears — II, V or X — and only then look for the sense. The form carries information a Portuguese dictionary does not convey.",
+        "es": "## Una raíz, muchos verbos\n\nLa misma raíz triconsonantal puede generar verbos de sentidos distintos, y es el patrón vocálico lo que organiza esa familia. Con la raíz {علم}, la forma I es neutra; la II {عَلَّمَ} es intensiva: {عَلَّمَ} es «enseñó» y no «supo». La II suele llevar el prefijo {ف} para el factitivo, como en {فَعَّلَ}.\n\n## Las formas y lo que significan\n\nLa III {فَاعَلَ} sugiere oposición o participación: {شَارَكَ} es «participó». Las formas IV {أَفْعَلَ} y X {اِسْتَفْعَلَ} apuntan a resultado o acción dirigida — {أَرْسَلَ} «envió», {أَنْزَلَ} «hizo bajar» — y la X sugiere petición o intento: {اِسْتَغْفَرَ} «pidió perdón». La V {تَفَعَّلَ} sugiere intensidad o resultado: {تَعَلَّمَ} «aprendió», {اِجْتَمَعَ} «se reunieron».\n\n## Lo que no es traducción literal\n\nNinguna de estas formas se traduce por cálculo. Una raíz puede generar verbos cuyo sentido exacto hay que memorizar, y la vocalización {ـَ} {ـِ} {ـُ} {ـْ} pertenece al patrón y no es adorno. Por eso el contexto y la lista de formas son más seguros que adivinar por el sentido de la raíz.\n\n## Criterio de lectura\n\nAl reconocer una raíz conocida, pregunta primero qué forma derivada aparece — II, V o X — y solo después busca el sentido. La forma carga información que un diccionario en portugués no transmite."
       },
       "vocab": [
         {
@@ -3846,9 +3862,9 @@
         "es": "El verbo"
       },
       "body": {
-        "pt": "## Três derivados, três funções\n\nA raiz {ك-ت-ب} produz formas nominais que se distinguem pela vogaliação, não pelo sentido bruto. {كَاتِب} tem vogal longa e é o **particípio ativo**: \"quem escreve\". {مَكْتُوب} começa por {م} e é o **particípio passivo**: \"o que foi escrito\". {كِتَابَة} termina em {ة} e é o **nome verbal**: \"a escrita\", sem agente nem paciente definido.\n\n## O particípio descreve ou nomeia\n\n{kَاتِب} seguido de artigo e concordância funciona como substantivo: {الكَاتِبُ} é \"o escritor\". Seguido de um substantivo, funciona como adjetivo: {كَاتِبٌ عَالِمٌ} é \"escritor sábio\". O mesmo vale para {مَكْتُوب} em {كَلِمَةٌ مَكْتُوبَةٌ} e {عِلْمٌ عَمِيقٌ}.\n\n## O tempo que o particípio não tem\n\nO particípio não tem tempo próprio: quem diz {مَكْتُوب} não afirma nem que a escrita ocorreu nem que ocorrerá. O tempo vem do verbo que o acompanha, se houver. Por isso uma tradução que faz do particípio um passado ou um futuro acrescenta algo que o árabe não disse.\n\n## Critério de leitura\n\nIdentifique a vogalização do derivado: {ـاتِب} ativo, {مَـتُوب} passivo, {ـتَابَة} nome verbal. Depois confira se há artigo: com artigo é nome, sem artigo é descrição. Essa checagem decide a tradução em 1 Coríntios e nos Salmos.",
-        "en": "## Three derivatives, three functions\n\nThe root {ك-ت-ب} produces nominal forms distinguished by vocalisation rather than by raw sense. {كَاتِب} has a long vowel and is the **active participle**: \"whoever writes\". {مَكْتُوب} begins with {م} and is the **passive participle**: \"what was written\". {كِتَابَة} ends in {ة} and is the **verbal noun**: \"the writing\", with no defined agent or patient.\n\n## Whether a participle describes or names\n\n{kَاتِب} followed by an article and agreement works as a noun: {الكَاتِبُ} is \"the scribe\". Followed by a noun, it works as an adjective: {كَاتِبٌ عَالِمٌ} is \"a learned scribe\". The same holds for {مَكْتُوب} in {كَلِمَةٌ مَكْتُوبَةٌ} and for {عِلْمٌ عَمِيقٌ}.\n\n## The tense a participle does not have\n\nA participle has no tense of its own: saying {مَكْتُوب} asserts neither that the writing happened nor that it will. Tense comes from the verb accompanying it, if any. A translation that turns a participle into a past or a future adds something Arabic never said.\n\n## Reading criterion\n\nIdentify the vocalisation of the derivative: {ـاتِب} active, {مَـتُوب} passive, {ـتَابَة} verbal noun. Then check for the article: with an article it names, without one it describes. That check settles the translation in 1 Corinthians and the Psalms.",
-        "es": "## Tres derivados, tres funciones\n\nLa raíz {ك-ت-ب} produce formas nominales que se distinguen por la vocalización y no por el sentido bruto. {كَاتِب} lleva vocal larga y es el **participio activo**: «quien escribe». {مَكْتُوب} empieza por {م} y es el **participio pasivo**: «lo que fue escrito». {كِتَابَة} termina en {ة} y es el **nombre verbal**: «la escritura», sin agente ni paciente definido.\n\n## Si el participio describe o nombra\n\n{kَاتِب} seguido de artículo y concordancia funciona como sustantivo: {الكَاتِبُ} es «el escriba». Seguido de un sustantivo, funciona como adjetivo: {كَاتِبٌ عَالِمٌ} es «escriba sabio». Lo mismo vale para {مَكْتُوب} en {كَلِمَةٌ مَكْتُوبَةٌ} y para {عِلْمٌ عَمِيقٌ}.\n\n## El tiempo que el participio no tiene\n\nEl participio no tiene tiempo propio: decir {مَكْتُوب} no afirma ni que la escritura ocurrió ni que ocurrirá. El tiempo viene del verbo que lo acompaña, si lo hay. Una traducción que convierte un participio en pasado o en futuro añade algo que el árabe no dijo.\n\n## Criterio de lectura\n\nIdentifica la vocalización del derivado: {ـاتِب} activo, {مَـتُوب} pasivo, {ـتَابَة} nombre verbal. Después comprueba si hay artículo: con artículo nombra, sin él describe. Esa comprobación decide la traducción en 1 Corintios y en los Salmos."
+        "pt": "## Três derivados, três funções\n\nA raiz {ك-ت-ب} produz formas nominais que se distinguem pela vogaliação, não pelo sentido bruto. {كَاتِب} tem vogal longa e é o **particípio ativo**: \"quem escreve\". {مَكْتُوب} começa por {م} e é o **particípio passivo**: \"o que foi escrito\". {كِتَابَة} termina em {ة} e é o **nome verbal**: \"a escrita\", sem agente nem paciente definido.\n\n## O particípio descreve ou nomeia\n\n{كَاتِب} seguido de artigo e concordância funciona como substantivo: {الكَاتِبُ} é \"o escritor\". Seguido de um substantivo, funciona como adjetivo: {كَاتِبٌ عَالِمٌ} é \"escritor sábio\". O mesmo vale para {مَكْتُوب} em {كَلِمَةٌ مَكْتُوبَةٌ} e {عِلْمٌ عَمِيقٌ}.\n\n## O tempo que o particípio não tem\n\nO particípio não tem tempo próprio: quem diz {مَكْتُوب} não afirma nem que a escrita ocorreu nem que ocorrerá. O tempo vem do verbo que o acompanha, se houver. Por isso uma tradução que faz do particípio um passado ou um futuro acrescenta algo que o árabe não disse.\n\n## Critério de leitura\n\nIdentifique a vogalização do derivado: {ـاتِب} ativo, {مَـتُوب} passivo, {ـتَابَة} nome verbal. Depois confira se há artigo: com artigo é nome, sem artigo é descrição. Essa checagem decide a tradução em 1 Coríntios e nos Salmos.",
+        "en": "## Three derivatives, three functions\n\nThe root {ك-ت-ب} produces nominal forms distinguished by vocalisation rather than by raw sense. {كَاتِب} has a long vowel and is the **active participle**: \"whoever writes\". {مَكْتُوب} begins with {م} and is the **passive participle**: \"what was written\". {كِتَابَة} ends in {ة} and is the **verbal noun**: \"the writing\", with no defined agent or patient.\n\n## Whether a participle describes or names\n\n{كَاتِب} followed by an article and agreement works as a noun: {الكَاتِبُ} is \"the scribe\". Followed by a noun, it works as an adjective: {كَاتِبٌ عَالِمٌ} is \"a learned scribe\". The same holds for {مَكْتُوب} in {كَلِمَةٌ مَكْتُوبَةٌ} and for {عِلْمٌ عَمِيقٌ}.\n\n## The tense a participle does not have\n\nA participle has no tense of its own: saying {مَكْتُوب} asserts neither that the writing happened nor that it will. Tense comes from the verb accompanying it, if any. A translation that turns a participle into a past or a future adds something Arabic never said.\n\n## Reading criterion\n\nIdentify the vocalisation of the derivative: {ـاتِب} active, {مَـتُوب} passive, {ـتَابَة} verbal noun. Then check for the article: with an article it names, without one it describes. That check settles the translation in 1 Corinthians and the Psalms.",
+        "es": "## Tres derivados, tres funciones\n\nLa raíz {ك-ت-ب} produce formas nominales que se distinguen por la vocalización y no por el sentido bruto. {كَاتِب} lleva vocal larga y es el **participio activo**: «quien escribe». {مَكْتُوب} empieza por {م} y es el **participio pasivo**: «lo que fue escrito». {كِتَابَة} termina en {ة} y es el **nombre verbal**: «la escritura», sin agente ni paciente definido.\n\n## Si el participio describe o nombra\n\n{كَاتِب} seguido de artículo y concordancia funciona como sustantivo: {الكَاتِبُ} es «el escriba». Seguido de un sustantivo, funciona como adjetivo: {كَاتِبٌ عَالِمٌ} es «escriba sabio». Lo mismo vale para {مَكْتُوب} en {كَلِمَةٌ مَكْتُوبَةٌ} y para {عِلْمٌ عَمِيقٌ}.\n\n## El tiempo que el participio no tiene\n\nEl participio no tiene tiempo propio: decir {مَكْتُوب} no afirma ni que la escritura ocurrió ni que ocurrirá. El tiempo viene del verbo que lo acompaña, si lo hay. Una traducción que convierte un participio en pasado o en futuro añade algo que el árabe no dijo.\n\n## Criterio de lectura\n\nIdentifica la vocalización del derivado: {ـاتِب} activo, {مَـتُوب} pasivo, {ـتَابَة} nombre verbal. Después comprueba si hay artículo: con artículo nombra, sin él describe. Esa comprobación decide la traducción en 1 Corintios y en los Salmos."
       },
       "vocab": [
         {
@@ -4565,9 +4581,9 @@
         "es": "El nombre"
       },
       "body": {
-        "pt": "## A preposição governa o caso\n\nUma partícula preposicional não é só \"para\": ela determina o caso do substantivo que vem depois. {فِي الْبَدْءِ} põe o substantivo no genitivo, e a terminação {ـِ} é a prova. {إِلَى النُّورِ} faz o mesmo. {عَلَى السَّمَاءِ} também. A terminação do substantivo regido é o marcador mais confiável que existe: leia a palavra, não a preposição.\n\n## A marca da regência\n\nO substantivo perde a forma indefinida e recebe o genitivo, visível tanto no substantivo comum ({الْبَدْءِ}) quanto nos pronomes: {مِنْهُ}, {إِلَيْهِ}, {عَلَيْهِ}. Quando a terminação é ambígua, a preposição seguinte desempata — é por isso que o texto bíblico repete preposições e nomes.\n\n## {مَعَ} e os pronomes\n\n{mَعَ} significa \"com\", mas com pronomes admite duas formas: {مَعَنَا}, {مَعَهُ} (acusativo) e {مَعِى}, {مَعَهُ} (genitivo) conforme a posição. Trate {مَعَ} como duas preposições distintas e a análise fica segura. O mesmo vale para {حَاشَا} e {خِلَافَ}, que pedem o genitivo.\n\n## Critério de leitura\n\nComece pelo substantivo, identifique o caso pela terminação e só então associe a preposição. Se a terminação indicar genitivo, traduza a relação e não repita a preposição como se fosse um \"de\" genérico — em {مِنَ اللهِ} a preposição já está na palavra.",
-        "en": "## The preposition governs the case\n\nA prepositional particle is not merely \"to\": it determines the case of the noun that follows. {فِي الْبَدْءِ} puts the noun in the genitive, and the ending {ـِ} is the proof. So does {إِلَى النُّورِ}. So does {عَلَى السَّمَاءِ}. The ending of the governed noun is the most reliable marker there is: read the word, not the preposition.\n\n## The mark of government\n\nThe noun loses the indefinite form and takes the genitive, visible both in a common noun ({الْبَدْءِ}) and in pronouns: {مِنْهُ}, {إِلَيْهِ}, {عَلَيْهِ}. When the ending is ambiguous, the following preposition breaks the tie — which is why biblical text repeats prepositions and names.\n\n## {مَعَ} and pronouns\n\n{mَعَ} means \"with\", but with pronouns it takes two forms: {مَعَنَا}, {مَعَهُ} (accusative) and {مَعِى}, {مَعَهُ} (genitive) depending on position. Treat {مَعَ} as two distinct prepositions and the analysis becomes safe. The same holds for {حَاشَا} and {خِلَافَ}, which require the genitive.\n\n## Reading criterion\n\nStart from the noun, identify the case from the ending, and only then attach the preposition. If the ending shows a genitive, translate the relation instead of repeating the preposition as a generic \"of\" — in {مِنَ اللهِ} the preposition is already inside the word.",
-        "es": "## La preposición rige el caso\n\nUna partícula preposicional no es solo «a»: determina el caso del sustantivo que viene después. {فِي الْبَدْءِ} pone el sustantivo en genitivo, y la terminación {ـِ} es la prueba. También {إِلَى النُّورِ}. También {عَلَى السَّمَاءِ}. La terminación del sustantivo regido es el marcador más fiable que existe: lee la palabra, no la preposición.\n\n## La marca de la regencia\n\nEl sustantivo pierde la forma indefinida y toma el genitivo, visible tanto en un sustantivo común ({الْبَدْءِ}) como en los pronombres: {مِنْهُ}, {إِلَيْهِ}, {عَلَيْهِ}. Cuando la terminación es ambigua, la preposición que sigue desempata — por eso el texto bíblico repite preposiciones y nombres.\n\n## {مَعَ} y los pronombres\n\n{mَعَ} significa «con», pero con pronombres admite dos formas: {مَعَنَا}, {مَعَهُ} (acusativo) y {مَعِى}, {مَعَهُ} (genitivo) según la posición. Trata {مَعَ} como dos preposiciones distintas y el análisis queda seguro. Lo mismo vale para {حَاشَا} y {خِلَافَ}, que exigen genitivo.\n\n## Criterio de lectura\n\nEmpieza por el sustantivo, identifica el caso por la terminación y solo entonces asocia la preposición. Si la terminación indica genitivo, traduce la relación y no repitas la preposición como si fuera un «de» genérico — en {مِنَ اللهِ} la preposición ya está en la palabra."
+        "pt": "## A preposição governa o caso\n\nUma partícula preposicional não é só \"para\": ela determina o caso do substantivo que vem depois. {فِي الْبَدْءِ} põe o substantivo no genitivo, e a terminação {ـِ} é a prova. {إِلَى النُّورِ} faz o mesmo. {عَلَى السَّمَاءِ} também. A terminação do substantivo regido é o marcador mais confiável que existe: leia a palavra, não a preposição.\n\n## A marca da regência\n\nO substantivo perde a forma indefinida e recebe o genitivo, visível tanto no substantivo comum ({الْبَدْءِ}) quanto nos pronomes: {مِنْهُ}, {إِلَيْهِ}, {عَلَيْهِ}. Quando a terminação é ambígua, a preposição seguinte desempata — é por isso que o texto bíblico repete preposições e nomes.\n\n## {مَعَ} e os pronomes\n\n{مَعَ} significa \"com\", mas com pronomes admite duas formas: {مَعَنَا}, {مَعَهُ} (acusativo) e {مَعِى}, {مَعَهُ} (genitivo) conforme a posição. Trate {مَعَ} como duas preposições distintas e a análise fica segura. O mesmo vale para {حَاشَا} e {خِلَافَ}, que pedem o genitivo.\n\n## Critério de leitura\n\nComece pelo substantivo, identifique o caso pela terminação e só então associe a preposição. Se a terminação indicar genitivo, traduza a relação e não repita a preposição como se fosse um \"de\" genérico — em {مِنَ اللهِ} a preposição já está na palavra.",
+        "en": "## The preposition governs the case\n\nA prepositional particle is not merely \"to\": it determines the case of the noun that follows. {فِي الْبَدْءِ} puts the noun in the genitive, and the ending {ـِ} is the proof. So does {إِلَى النُّورِ}. So does {عَلَى السَّمَاءِ}. The ending of the governed noun is the most reliable marker there is: read the word, not the preposition.\n\n## The mark of government\n\nThe noun loses the indefinite form and takes the genitive, visible both in a common noun ({الْبَدْءِ}) and in pronouns: {مِنْهُ}, {إِلَيْهِ}, {عَلَيْهِ}. When the ending is ambiguous, the following preposition breaks the tie — which is why biblical text repeats prepositions and names.\n\n## {مَعَ} and pronouns\n\n{مَعَ} means \"with\", but with pronouns it takes two forms: {مَعَنَا}, {مَعَهُ} (accusative) and {مَعِى}, {مَعَهُ} (genitive) depending on position. Treat {مَعَ} as two distinct prepositions and the analysis becomes safe. The same holds for {حَاشَا} and {خِلَافَ}, which require the genitive.\n\n## Reading criterion\n\nStart from the noun, identify the case from the ending, and only then attach the preposition. If the ending shows a genitive, translate the relation instead of repeating the preposition as a generic \"of\" — in {مِنَ اللهِ} the preposition is already inside the word.",
+        "es": "## La preposición rige el caso\n\nUna partícula preposicional no es solo «a»: determina el caso del sustantivo que viene después. {فِي الْبَدْءِ} pone el sustantivo en genitivo, y la terminación {ـِ} es la prueba. También {إِلَى النُّورِ}. También {عَلَى السَّمَاءِ}. La terminación del sustantivo regido es el marcador más fiable que existe: lee la palabra, no la preposición.\n\n## La marca de la regencia\n\nEl sustantivo pierde la forma indefinida y toma el genitivo, visible tanto en un sustantivo común ({الْبَدْءِ}) como en los pronombres: {مِنْهُ}, {إِلَيْهِ}, {عَلَيْهِ}. Cuando la terminación es ambigua, la preposición que sigue desempata — por eso el texto bíblico repite preposiciones y nombres.\n\n## {مَعَ} y los pronombres\n\n{مَعَ} significa «con», pero con pronombres admite dos formas: {مَعَنَا}, {مَعَهُ} (acusativo) y {مَعِى}, {مَعَهُ} (genitivo) según la posición. Trata {مَعَ} como dos preposiciones distintas y el análisis queda seguro. Lo mismo vale para {حَاشَا} y {خِلَافَ}, que exigen genitivo.\n\n## Criterio de lectura\n\nEmpieza por el sustantivo, identifica el caso por la terminación y solo entonces asocia la preposición. Si la terminación indica genitivo, traduce la relación y no repitas la preposición como si fuera un «de» genérico — en {مِنَ اللهِ} la preposición ya está en la palabra."
       },
       "vocab": [
         {
@@ -4934,9 +4950,9 @@
         "es": "El nombre"
       },
       "body": {
-        "pt": "## De 3 a 10, o numeral é feminino\n\nDe {ثَلَاثَة} a {عَشَرَة}, o numeral aparece na forma feminina mesmo diante de um substantivo masculino: {ثَلَاثَةُ أَيَّامٍ} é \"três dias\", e não \"três livro\". Não é erro, é herança de uma regra antiga em que o substantivo contável era tratado como feminino. O numeral {اثْنَانِ} é o único que concorda normalmente.\n\n## O substantivo vai para o genitivo\n\nO substantivo contado perde a nunação e recebe o genitivo, visível em {أَيَّامٍ}. O numeral fica no caso que o resto da oração pedir. Por isso a tradução tem de manter a ideia de contagem: em português basta dizer \"três dias\", mas o genitivo está lá e some na tradução.\n\n## De 11 a 99 muda tudo\n\nA estrutura se inverte: a unidade vem primeiro, a dezena depois, e o substantivo continua no plural. {إِحْدَى عَشَرَةَ} é \"onze\" (unidadefemem + dezena) e {ثَلَاثَةَ عَشَرَ} é \"treze\" (unidade masculina + dezena). A inversão entre 13 e 19 em relação a 11 e 12 é uma das características clássicas do sistema.\n\n## Acima de cem\n\n{mِائَة} e {أَلْف} são indeclináveis e não exigem mudança de gênero. A partir de duzentos, a concordência volta: {مِائَتَانِ} é dual, {مِائَةٌ وَثَلَاثُونَ} mantém a unidade e a dezena separadas.\n\n## Critério de leitura\n\nConte de 3 a 20 até o padrão ser automático. Depois, em qualquer versículo com numeral, verifique três coisas: o gênero do numeral, o caso do substantivo e a posição da unidade em relação à dezena.",
-        "en": "## From 3 to 10 the numeral is feminine\n\nFrom {ثَلَاثَة} to {عَشَرَة}, the numeral takes the feminine form even before a masculine noun: {ثَلَاثَةُ أَيَّامٍ} is \"three days\", not \"three book\". This is not an error but the inheritance of an old rule that treated the counted noun as feminine. {اِثْنَانِ} is the only numeral that agrees normally.\n\n## The noun goes genitive\n\nThe counted noun loses nunation and takes the genitive, visible in {أَيَّامٍ}. The numeral stays in whatever case the rest of the clause requires. Translation therefore has to preserve the idea of counting: Portuguese simply says \"three days\", and the genitive disappears in translation.\n\n## From 11 to 99 it changes\n\nThe structure reverses: the unit comes first, the ten after, and the noun stays plural. {إِحْدَى عَشَرَةَ} is \"eleven\" (feminine unit + ten) and {ثَلَاثَةَ عَشَرَ} is \"thirteen\" (masculine unit + ten). This reversal between 13 and 19, against 11 and 12, is one of the system's classic features.\n\n## Above a hundred\n\n{mِائَة} and {أَلْف} are indeclinable and require no gender change. From two hundred on, agreement returns: {مِائَتَانِ} is the dual, and {مِائَةٌ وَثَلَاثُونَ} keeps unit and ten apart.\n\n## Reading criterion\n\nCount from 3 to 20 until the pattern is automatic. Then, in any verse with a numeral, check three things: the gender of the numeral, the case of the noun, and the position of the unit relative to the ten.",
-        "es": "## Del 3 al 10 el numeral es femenino\n\nDe {ثَلَاثَة} a {عَشَرَة}, el numeral aparece en forma femenina incluso ante un sustantivo masculino: {ثَلَاثَةُ أَيَّامٍ} es «tres días», y no «tres libro». No es un error, es la herencia de una regla antigua que trataba el sustantivo contado como femenino. {اِثْنَانِ} es el único numeral que concuerda con normalidad.\n\n## El sustantivo va a genitivo\n\nEl sustantivo contado pierde la nunación y toma el genitivo, visible en {أَيَّامٍ}. El numeral queda en el caso que pida el resto de la cláusula. Por eso la traducción debe conservar la idea de recuento: en português basta decir «tres días», y el genitivo desaparece por el camino.\n\n## Del 11 al 99 cambia todo\n\nLa estructura se invierte: la unidad va primero, la decena después, y el sustantivo sigue en plural. {إِحْدَى عَشَرَةَ} es «once» (unidad femenina + decena) y {ثَلَاثَةَ عَشَرَ} es «trece» (unidad masculina + decena). Esa inversión entre 13 y 19, frente a 11 y 12, es una de las características clásicas del sistema.\n\n## Por encima de cien\n\n{mِائَة} y {أَلْف} son indeclinables y no exigen cambio de género. Desde doscientos vuelve la concordancia: {مِائَتَانِ} es el dual, y {مِائَةٌ وَثَلَاثُونَ} mantiene unidad y decena separadas.\n\n## Criterio de lectura\n\nCuenta del 3 al 20 hasta que el patrón sea automático. Después, en cualquier versículo con numeral, comprueba tres cosas: el género del numeral, el caso del sustantivo y la posición de la unidad respecto de la decena."
+        "pt": "## De 3 a 10, o numeral é feminino\n\nDe {ثَلَاثَة} a {عَشَرَة}, o numeral aparece na forma feminina mesmo diante de um substantivo masculino: {ثَلَاثَةُ أَيَّامٍ} é \"três dias\", e não \"três livro\". Não é erro, é herança de uma regra antiga em que o substantivo contável era tratado como feminino. O numeral {اثْنَانِ} é o único que concorda normalmente.\n\n## O substantivo vai para o genitivo\n\nO substantivo contado perde a nunação e recebe o genitivo, visível em {أَيَّامٍ}. O numeral fica no caso que o resto da oração pedir. Por isso a tradução tem de manter a ideia de contagem: em português basta dizer \"três dias\", mas o genitivo está lá e some na tradução.\n\n## De 11 a 99 muda tudo\n\nA estrutura se inverte: a unidade vem primeiro, a dezena depois, e o substantivo continua no plural. {إِحْدَى عَشَرَةَ} é \"onze\" (unidadefemem + dezena) e {ثَلَاثَةَ عَشَرَ} é \"treze\" (unidade masculina + dezena). A inversão entre 13 e 19 em relação a 11 e 12 é uma das características clássicas do sistema.\n\n## Acima de cem\n\n{مِائَة} e {أَلْف} são indeclináveis e não exigem mudança de gênero. A partir de duzentos, a concordência volta: {مِائَتَانِ} é dual, {مِائَةٌ وَثَلَاثُونَ} mantém a unidade e a dezena separadas.\n\n## Critério de leitura\n\nConte de 3 a 20 até o padrão ser automático. Depois, em qualquer versículo com numeral, verifique três coisas: o gênero do numeral, o caso do substantivo e a posição da unidade em relação à dezena.",
+        "en": "## From 3 to 10 the numeral is feminine\n\nFrom {ثَلَاثَة} to {عَشَرَة}, the numeral takes the feminine form even before a masculine noun: {ثَلَاثَةُ أَيَّامٍ} is \"three days\", not \"three book\". This is not an error but the inheritance of an old rule that treated the counted noun as feminine. {اِثْنَانِ} is the only numeral that agrees normally.\n\n## The noun goes genitive\n\nThe counted noun loses nunation and takes the genitive, visible in {أَيَّامٍ}. The numeral stays in whatever case the rest of the clause requires. Translation therefore has to preserve the idea of counting: Portuguese simply says \"three days\", and the genitive disappears in translation.\n\n## From 11 to 99 it changes\n\nThe structure reverses: the unit comes first, the ten after, and the noun stays plural. {إِحْدَى عَشَرَةَ} is \"eleven\" (feminine unit + ten) and {ثَلَاثَةَ عَشَرَ} is \"thirteen\" (masculine unit + ten). This reversal between 13 and 19, against 11 and 12, is one of the system's classic features.\n\n## Above a hundred\n\n{مِائَة} and {أَلْف} are indeclinable and require no gender change. From two hundred on, agreement returns: {مِائَتَانِ} is the dual, and {مِائَةٌ وَثَلَاثُونَ} keeps unit and ten apart.\n\n## Reading criterion\n\nCount from 3 to 20 until the pattern is automatic. Then, in any verse with a numeral, check three things: the gender of the numeral, the case of the noun, and the position of the unit relative to the ten.",
+        "es": "## Del 3 al 10 el numeral es femenino\n\nDe {ثَلَاثَة} a {عَشَرَة}, el numeral aparece en forma femenina incluso ante un sustantivo masculino: {ثَلَاثَةُ أَيَّامٍ} es «tres días», y no «tres libro». No es un error, es la herencia de una regla antigua que trataba el sustantivo contado como femenino. {اِثْنَانِ} es el único numeral que concuerda con normalidad.\n\n## El sustantivo va a genitivo\n\nEl sustantivo contado pierde la nunación y toma el genitivo, visible en {أَيَّامٍ}. El numeral queda en el caso que pida el resto de la cláusula. Por eso la traducción debe conservar la idea de recuento: en português basta decir «tres días», y el genitivo desaparece por el camino.\n\n## Del 11 al 99 cambia todo\n\nLa estructura se invierte: la unidad va primero, la decena después, y el sustantivo sigue en plural. {إِحْدَى عَشَرَةَ} es «once» (unidad femenina + decena) y {ثَلَاثَةَ عَشَرَ} es «trece» (unidad masculina + decena). Esa inversión entre 13 y 19, frente a 11 y 12, es una de las características clásicas del sistema.\n\n## Por encima de cien\n\n{مِائَة} y {أَلْف} son indeclinables y no exigen cambio de género. Desde doscientos vuelve la concordancia: {مِائَتَانِ} es el dual, y {مِائَةٌ وَثَلَاثُونَ} mantiene unidad y decena separadas.\n\n## Criterio de lectura\n\nCuenta del 3 al 20 hasta que el patrón sea automático. Después, en cualquier versículo con numeral, comprueba tres cosas: el género del numeral, el caso del sustantivo y la posición de la unidad respecto de la decena."
       },
       "vocab": [
         {
@@ -5667,9 +5683,9 @@
         "es": "Síntesis del curso"
       },
       "body": {
-        "pt": "## O que a passiva faz\n\nA passiva arábica destaca o resultado ou o estado e normalmente **omite o agente**. Não é uma transformação vazia de estilo: quando o agente é irrelevante ou já conhecido, apagá-lo libera a estrutura. Em {كُتِبَ} \"foi escrito\", não se diz quem escreveu — e em {خُلِقَ} \"foi criado\", o agente é Deus, que o texto não precisa nomear.\n\n## Mudança de vogaliação\n\nNo passado, {كَتَبَ} vira {كُتِبَ}: as vogais se invertem. No imperfeito, {يَكْتُبُ} vira {يُكْتَبُ}. Com raízes fracas a vogaliação acompanha a raiz, não a terminação: {قَالَ} → {قِيلَ} e {وَلَدَ} → {وُلِدَ}. Perceba que {قِيلَ} não parece com {قَالَ} nem com {يَقُولُ} — é o único jeito de reconhecer a forma.\n\n## Agente explícito\n\nQuando o autor precisa nomear o agente, usa {مِنْ قِبَلِ} ou {بِـ} mais a forma verbal. {مِنْ قِبَلِ} é literalmente \"da parte de\" e aparece em {كُتِبَ مِنْ قِبَلِ}. Um leitor que traduz apenas a passiva perde a informação do agente explícito, que é justamente a informação nova.\n\n## O que este capítulo fecha\n\nO percurso foi da letra ao sistema: alfabeto e vogais (1), artigo e gênero (2), raiz e passado (3), leitura aplicada (4), formas derivadas (5), iḍāfa (6), modos e tempo (7), raízes fracas (8), participos (9), adjetivos (10), preposições (11), numerais (12), perguntas e condicionais (13). A passiva (14) junta tudo, porque usa raiz, vogaliação, tempo e agente na mesma forma.\n\n## Critério de leitura\n\nAo encontrar uma forma com {مُ} inicial, {ِ} sob a primeira consoante ou sufixo {ُ} no final, trate-a como passiva antes de procurar agente. Depois volte à raiz e confira se o sentido permite: nem todo verbo tem passiva natural em todos os tempos.",
-        "en": "## What the passive does\n\nThe Arabic passive foregrounds the result or the state and normally **omits the agent**. It is not an empty stylistic transformation: when the agent is irrelevant or already known, dropping it frees the structure. In {كُتِبَ} \"it was written\", no one says who wrote it — and in {خُلِقَ} \"it was created\" the agent is God, whom the text need not name.\n\n## The change of vocalisation\n\nIn the perfect, {كَتَبَ} becomes {كُتِبَ}: the vowels invert. In the imperfect, {يَكْتُبُ} becomes {يُكْتَبُ}. With weak roots the vocalisation follows the root, not the ending: {قَالَ} → {قِيلَ} and {وَلَدَ} → {وُلِدَ}. Notice that {قِيلَ} resembles neither {قَالَ} nor {يَقُولُ} — that is the only way to recognise the form.\n\n## Explicit agent\n\nWhen the author needs to name the agent, {مِنْ قِبَلِ} or {بِـ} plus the verbal form are used. {مِنْ قِبَلِ} is literally \"from the part of\" and appears in {كُتِبَ مِنْ قِبَلِ}. A reader who translates only the passive loses the explicit agent, which is precisely the new information.\n\n## What this chapter closes\n\nThe path ran from the letter to the system: alphabet and vowels (1), article and gender (2), root and perfect (3), applied reading (4), derived forms (5), iḍāfa (6), moods and tense (7), weak roots (8), participles (9), adjectives (10), prepositions (11), numerals (12), questions and conditionals (13). The passive (14) ties it all together, because it uses root, vocalisation, tense and agent in a single form.\n\n## Reading criterion\n\nOn meeting a form with an initial {مُ}, a {ِ} under the first consonant or a final {ُ}, treat it as passive before hunting for an agent. Then go back to the root and check whether the sense allows it: not every verb has a natural passive in every tense.",
-        "es": "## Qué hace la pasiva\n\nLa pasiva árabe destaca el resultado o el estado y normalmente **omite el agente**. No es una transformación vacía de estilo: cuando el agente es irrelevante o ya conocido, suprimirlo libera la estructura. En {كُتِبَ} «fue escrito» no se dice quién escribió — y en {خُلِقَ} «fue creado» el agente es Dios, a quien el texto no necesita nombrar.\n\n## El cambio de vocalización\n\nEn el perfecto, {كَتَبَ} se convierte en {كُتِبَ}: las vocales se invierten. En el imperfecto, {يَكْتُبُ} se convierte en {يُكْتَبُ}. Con raíces débiles la vocalización sigue a la raíz, no a la terminación: {قَالَ} → {قِيلَ} y {وَلَدَ} → {وُلِدَ}. Fíjate en que {قِيلَ} no se parece ni a {قَالَ} ni a {يَقُولُ} — es la única forma de reconocerla.\n\n## Agente explícito\n\nCuando el autor necesita nombrar al agente, se usa {مِنْ قِبَلِ} o {بِـ} más la forma verbal. {مِنْ قِبَلِ} es literalmente «de parte de» y aparece en {كُتِبَ مِنْ قِبَلِ}. Quien traduzca solo la pasiva pierde el agente explícito, que es justamente la información nueva.\n\n## Lo que cierra este capítulo\n\nEl recorrido fue de la letra al sistema: alfabeto y vocales (1), artículo y género (2), raíz y perfecto (3), lectura aplicada (4), formas derivadas (5), iḍāfa (6), modos y tiempo (7), raíces débiles (8), participios (9), adjetivos (10), preposiciones (11), numerales (12), preguntas y condicionales (13). La pasiva (14) lo ata todo, porque usa raíz, vocalización, tiempo y agente en una sola forma.\n\n## Criterio de lectura\n\nAl encontrar una forma con {مُ} inicial, {ِ} bajo la primera consonante o {ُ} final, trátala como pasiva antes de buscar agente. Después vuelve a la raíz y comprueba si el sentido lo permite: no todo verbo tiene pasiva natural en todos los tiempos."
+        "pt": "## O que a passiva faz\n\nA passiva arábica destaca o resultado ou o estado e normalmente **omite o agente**. Não é uma transformação vazia de estilo: quando o agente é irrelevante ou já conhecido, apagá-lo libera a estrutura. Em {كُتِبَ} \"foi escrito\", não se diz quem escreveu — e em {خُلِقَ} \"foi criado\", o agente é Deus, que o texto não precisa nomear.\n\n## Mudança de vogaliação\n\nNo passado, {كَتَبَ} vira {كُتِبَ}: as vogais se invertem. No imperfeito, {يَكْتُبُ} vira {يُكْتَبُ}. Com raízes fracas a vogaliação acompanha a raiz, não a terminação: {قَالَ} → {قِيلَ} e {وَلَدَ} → {وُلِدَ}. Perceba que {قِيلَ} não parece com {قَالَ} nem com {يَقُولُ} — é o único jeito de reconhecer a forma.\n\n## Agente explícito\n\nQuando o autor precisa nomear o agente, usa {مِنْ قِبَلِ} ou {بِـ} mais a forma verbal. {مِنْ قِبَلِ} é literalmente \"da parte de\" e aparece em {كُتِبَ مِنْ قِبَلِ}. Um leitor que traduz apenas a passiva perde a informação do agente explícito, que é justamente a informação nova.\n\n## O que este capítulo fecha\n\nO percurso foi da letra ao sistema: alfabeto e vogais (1), artigo e gênero (2), raiz e passado (3), leitura aplicada (4), formas derivadas (5), iḍāfa (6), modos e tempo (7), raízes fracas (8), participos (9), adjetivos (10), preposições (11), numerais (12), perguntas e condicionais (13). A passiva (14) junta tudo, porque usa raiz, vogaliação, tempo e agente na mesma forma.\n\n## Critério de leitura\n\nAo encontrar uma forma com {مُ} inicial, {ـِ} sob a primeira consoante ou sufixo {ـُ} no final, trate-a como passiva antes de procurar agente. Depois volte à raiz e confira se o sentido permite: nem todo verbo tem passiva natural em todos os tempos.",
+        "en": "## What the passive does\n\nThe Arabic passive foregrounds the result or the state and normally **omits the agent**. It is not an empty stylistic transformation: when the agent is irrelevant or already known, dropping it frees the structure. In {كُتِبَ} \"it was written\", no one says who wrote it — and in {خُلِقَ} \"it was created\" the agent is God, whom the text need not name.\n\n## The change of vocalisation\n\nIn the perfect, {كَتَبَ} becomes {كُتِبَ}: the vowels invert. In the imperfect, {يَكْتُبُ} becomes {يُكْتَبُ}. With weak roots the vocalisation follows the root, not the ending: {قَالَ} → {قِيلَ} and {وَلَدَ} → {وُلِدَ}. Notice that {قِيلَ} resembles neither {قَالَ} nor {يَقُولُ} — that is the only way to recognise the form.\n\n## Explicit agent\n\nWhen the author needs to name the agent, {مِنْ قِبَلِ} or {بِـ} plus the verbal form are used. {مِنْ قِبَلِ} is literally \"from the part of\" and appears in {كُتِبَ مِنْ قِبَلِ}. A reader who translates only the passive loses the explicit agent, which is precisely the new information.\n\n## What this chapter closes\n\nThe path ran from the letter to the system: alphabet and vowels (1), article and gender (2), root and perfect (3), applied reading (4), derived forms (5), iḍāfa (6), moods and tense (7), weak roots (8), participles (9), adjectives (10), prepositions (11), numerals (12), questions and conditionals (13). The passive (14) ties it all together, because it uses root, vocalisation, tense and agent in a single form.\n\n## Reading criterion\n\nOn meeting a form with an initial {مُ}, a {ـِ} under the first consonant or a final {ـُ}, treat it as passive before hunting for an agent. Then go back to the root and check whether the sense allows it: not every verb has a natural passive in every tense.",
+        "es": "## Qué hace la pasiva\n\nLa pasiva árabe destaca el resultado o el estado y normalmente **omite el agente**. No es una transformación vacía de estilo: cuando el agente es irrelevante o ya conocido, suprimirlo libera la estructura. En {كُتِبَ} «fue escrito» no se dice quién escribió — y en {خُلِقَ} «fue creado» el agente es Dios, a quien el texto no necesita nombrar.\n\n## El cambio de vocalización\n\nEn el perfecto, {كَتَبَ} se convierte en {كُتِبَ}: las vocales se invierten. En el imperfecto, {يَكْتُبُ} se convierte en {يُكْتَبُ}. Con raíces débiles la vocalización sigue a la raíz, no a la terminación: {قَالَ} → {قِيلَ} y {وَلَدَ} → {وُلِدَ}. Fíjate en que {قِيلَ} no se parece ni a {قَالَ} ni a {يَقُولُ} — es la única forma de reconocerla.\n\n## Agente explícito\n\nCuando el autor necesita nombrar al agente, se usa {مِنْ قِبَلِ} o {بِـ} más la forma verbal. {مِنْ قِبَلِ} es literalmente «de parte de» y aparece en {كُتِبَ مِنْ قِبَلِ}. Quien traduzca solo la pasiva pierde el agente explícito, que es justamente la información nueva.\n\n## Lo que cierra este capítulo\n\nEl recorrido fue de la letra al sistema: alfabeto y vocales (1), artículo y género (2), raíz y perfecto (3), lectura aplicada (4), formas derivadas (5), iḍāfa (6), modos y tiempo (7), raíces débiles (8), participios (9), adjetivos (10), preposiciones (11), numerales (12), preguntas y condicionales (13). La pasiva (14) lo ata todo, porque usa raíz, vocalización, tiempo y agente en una sola forma.\n\n## Criterio de lectura\n\nAl encontrar una forma con {مُ} inicial, {ـِ} bajo la primera consonante o {ـُ} final, trátala como pasiva antes de buscar agente. Después vuelve a la raíz y comprueba si el sentido lo permite: no todo verbo tiene pasiva natural en todos los tiempos."
       },
       "vocab": [
         {
@@ -5902,7 +5918,7 @@
         {
           "n": "1",
           "text": {
-            "pt": "A passiva Arab emphasizes resultado and dispenses o agente.",
+            "pt": "A voz passiva árabe enfatiza o resultado e dispensa o agente.",
             "en": "Arabic passive emphasizes result and dispenses with the agent.",
             "es": "La pasiva árabe enfatiza el resultado y prescinde del agente."
           }
@@ -5910,7 +5926,7 @@
         {
           "n": "2",
           "text": {
-            "pt": "A transformação das vogais é systematic: fatha inicial → ḍamma; kasra da segunda → fatha.",
+            "pt": "A mudança das vogais é sistemática: fatha inicial → ḍamma; kasra ou fatha da segunda → kasra no perfeito e fatha no imperfeito.",
             "en": "The vowel transformation is systematic: initial fatha → ḍamma; second-vowel kasra → fatha.",
             "es": "La transformación vocálica es sistemática: fatha inicial → ḍamma; kasra de la segunda vocal → fatha."
           }
@@ -5918,7 +5934,7 @@
         {
           "n": "3",
           "text": {
-            "pt": "Não confunda partícipio {مَكْتُوب} com perfect passivo {كُتِبَ}: um descreve, o outro relata processo.",
+            "pt": "Não confunda particípio {مَكْتُوب} com perfeito passivo {كُتِبَ}: um descreve, o outro relata o processo.",
             "en": "Do not confuse participle {مَكْتُوب} with perfect passive {كُتِبَ}: one describes, the other reports a process.",
             "es": "No confundas participio {مَكْتُوب} con perfecto pasivo {كُتِبَ}: uno describe, el otro relata un proceso."
           }
@@ -5932,7 +5948,7 @@
             "es": "Síntesis"
           },
           "text": {
-            "pt": "Do {ال} ao credo, a leitura bíblica cresce:Direction, Roots, suffixes, and prefixes let you continue with any passage.",
+            "pt": "Do {ال} ao credo, a leitura bíblica cresce: direção da escrita, raízes, sufixos e prefixos permitem seguir qualquer passagem.",
             "en": "From {ال} to the creed, biblical reading grows: direction, roots, suffixes, and prefixes prepare you for further passages.",
             "es": "De {ال} al credo, la lectura bíblica crece: dirección, raíces, sufijos y prefijos permiten continuar con otros pasajes."
           }
@@ -6972,9 +6988,9 @@
         {
           "kind": "fill",
           "prompt": {
-            "pt": "Complete o nome do sinal que indica consoante dobrada: ___َدَّة",
-            "en": "Complete the name of the mark for a doubled consonant: ___َدَّة",
-            "es": "Complete el nombre del signo que indica consonante doble: ___َدَّة"
+            "pt": "Complete o nome do sinal que indica consoante dobrada: ___ـَدَّة",
+            "en": "Complete the name of the mark for a doubled consonant: ___ـَدَّة",
+            "es": "Complete el nombre del signo que indica consonante doble: ___ـَدَّة"
           },
           "answer": "شَ",
           "hint": {
@@ -9778,9 +9794,9 @@
         {
           "kind": "fill",
           "prompt": {
-            "pt": "Complete o feminino de {مَلِكٌ}: ___ِكَة",
-            "en": "Complete the feminine of {مَلِكٌ}: ___ِكَة",
-            "es": "Completa el femenino de {مَلِكٌ}: ___ِكَة"
+            "pt": "Complete o feminino de {مَلِكٌ}: ___ـِكَة",
+            "en": "Complete the feminine of {مَلِكٌ}: ___ـِكَة",
+            "es": "Completa el femenino de {مَلِكٌ}: ___ـِكَة"
           },
           "answer": "مَ",
           "hint": {
@@ -10472,7 +10488,7 @@
             "en": "Complete the dual in the nominative: \"two books\" is {كِتَاب___}",
             "es": "Completa el dual en el nominativo: \"dos libros\" es {كِتَاب___}"
           },
-          "answer": "َانِ",
+          "answer": "ـَانِ",
           "hint": {
             "pt": "O dual acrescenta duas letras ao substantivo.",
             "en": "The dual adds two letters to the noun.",
@@ -10618,7 +10634,7 @@
         {
           "n": "2",
           "text": {
-            "pt": "**The dual of the noun is {ـانِ} in the nominative and {ـين} elsewhere**, with {ت} added in the feminine.",
+            "pt": "**O dual do substantivo leva {ـانِ} no nominativo e {ـيْنِ} nos demais casos**, com {ت} antes no feminino.",
             "en": "**The dual of the noun is {ـانِ} in the nominative and {ـين} elsewhere**, with {ت} added in the feminine.",
             "es": "**El dual del sustantivo es {ـانِ} en el nominativo y {ـين} en los demás casos**, con {ت} en el femenino."
           }
@@ -11035,9 +11051,9 @@
         "es": "Sustantivos"
       },
       "body": {
-        "pt": "## Três terminações e uma pergunta\n\nO latim tinha três casos e perdeu dois no caminho até o português. O português guardou um vestígio, e ele está dentro das preposições: \"de mim\", \"para Deus\", \"a ele\". O árabe guardou os três, e a marca está no substantivo, não na preposição.\n\nSão {ـُ} no nominativo, {ـَ} no acusativo e {ـِ} no genitivo: {كِتَابٌ}, {كِتَابًا}, {كِتَابٍ}. A pergunta que decide é uma só, e é sobre o nome: **o que este nome faz nesta oração?** Se é sujeito, nominativo. Se é objeto direto de verbo transitivo, acusativo. Se está depois de uma preposição, genitivo.\n\nÉ por isso que a terminação é a informação mais barata que a frase oferece. Um leitor que traduz a partir da preposição vai errar meio tempo, porque {بِـ} e {لِـ} pedem genitivo e {كَتَبَ} pede acusativo, e as duas coisas estão na mesma linha.\n\n## Quem decide o caso\n\nO caso vem da função, e as funções são poucas. O sujeito de qualquer verbo vai no nominativo: {جَاءَ الرَّجُلُ}. O objeto direto de um verbo transitivo vai no acusativo: {كَتَبَ رِسَالَةً}. O complemento de uma preposição vai no genitivo: {فِي الْبَيْتِ}.\n\nHá um caso que não vem de nenhuma dessas fontes e que aparece o tempo todo: **o segundo elemento de uma iḍāafa é sempre genitivo**. {بَيْتُ اللهِ} não tem preposição nenhuma à vista, e mesmo assim {اللهِ} está no genitivo, porque é a segunda peça de um conjunto. É o único contexto em que o genitivo aparece sem preposição, e por isso é o que mais engana quem está começando.\n\nO verbo {كَانَ} tem um comportamento próprio que precisa ser isolado. O sujeito dele é nominativo, como sempre: {كَانَ الْمَلِكُ}. O que vem depois é predicativo, e o predicativo vai no acusativo: {كَانَ الْمَلِكُ عَالِمًا}. Traduzir isso como nominativo produz uma frase que ninguém diz.\n\n## Onde o caso não aparece\n\nE aqui está a exceção, que ocupa mais que a regra porque é onde o leitor erra.\n\nO plural feminino regular esconde o caso. {مُعَلِّمَاتٌ} é nominativo e {مُعَلِّمَاتٍ} é acusativo ou genitivo, mas a vogal final some e as duas formas ficam idênticas quando a {ة} não se escreve. Um dicionário dirá que são a mesma palavra, e o texto biblical está cheio de casos em que o caso só se sabe pela preposição que vem antes.\n\nO mesmo acontece com o plural de {أَفْعَال}: {رِجَالٌ}, {رِجَالٍ}, {رِجَالٍ}. E com o plural masculino regular, que ao menos distingue o nominativo {ـُونَ} dos outros.\n\nA lista mais curta é a dos diptotos. São poucas palavras, quase todas nome próprio ou nome de lugar: {أَحْمَدٌ}, {مَسْجِدٌ}, {هِنْدٌ}, {دِينَارٌ}. Elas trocam a vogal final por {ٍ} no genitivo e a suprimem no acusativo: {رَأَيْتُ أَحْمَدٍ}, {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}. Quem não souber que a lista existe vai ler {فِي مَسَاجِدَ} como erro de escrita.\n\n## Critério de leitura\n\nComece pelo verbo e siga a partir dele. Em {كَذَا بَحُبُّ اللَّهُ الْعَالَمَ حَتَّى بَذَلَ ابْنَهُ} há duas construções de acusativo: {الْعَالَمَ} é objeto de {بَحُبّ}, {ابْنَهُ} é objeto de {بَذَلَ}, e a fatha final de cada um diz isso sem ajuda nenhuma. Um leitor que traduz a terminação final como nominativo chega ao fim com a frase inteira errada, e o erro é invisível se ele não olhar para o substantivo.",
-        "en": "## Three endings and one question\n\nLatin had three cases and lost two of them on the way to Portuguese. Portuguese kept a trace, and the trace sits inside the prepositions: \"of me\", \"to God\", \"to him\". Arabic kept all three, and the mark sits on the noun, not on the preposition.\n\nThey are {ـُ} in the nominative, {ـَ} in the accusative and {ـِ} in the genitive: {كِتَابٌ}, {كِتَابًا}, {كِتَابٍ}. One question decides among them, and the question is about the noun: **what is this noun doing in this clause?** If it is the subject, nominative. If it is the direct object of a transitive verb, accusative. If it follows a preposition, genitive.\n\nThat is why the ending is the cheapest information the sentence offers. A reader who translates from the preposition goes wrong half the time, because {بِـ} and {لِـ} take the genitive while {كَتَبَ} takes the accusative, and both are on the same line.\n\n## What decides the case\n\nCase comes from the role, and the roles are few. The subject of any verb goes nominative: {جَاءَ الرَّجُلُ}. The direct object of a transitive verb goes accusative: {كَتَبَ رِسَالَةً}. The complement of a preposition goes genitive: {فِي الْبَيْتِ}.\n\nThere is one case that comes from none of these and that shows up all the time: **the second element of an iḍāafa is always genitive**. {بَيْتُ اللهِ} shows no preposition at all, and {اللهِ} is genitive anyway, because it closes a unit. It is the only context where the genitive appears without a preposition, and that is why it misleads beginners.\n\nThe verb {كَانَ} has a behaviour of its own that is worth isolating now. Its subject is nominative, as always: {كَانَ الْمَلِكُ}. What follows is a predicate, and the predicate goes accusative: {كَانَ الْمَلِكُ عَالِمًا}. Rendering that as nominative produces a sentence nobody says.\n\n## Where the case does not show\n\nHere is the exception, and it takes more room than the rule because that is where readers go wrong.\n\nThe regular feminine plural hides the case. {مُعَلِّمَاتٌ} is nominative and {مُعَلِّمَاتٍ} is accusative or genitive, but the final vowel disappears and the two shapes end up identical once the {ة} is not written. A dictionary will tell you they are one word, and biblical text is full of places where the case is known only from the preposition that came before.\n\nThe same happens with the {أَفْعَال} plural: {رِجَالٌ}, {رِجَالٍ}, {رِجَالٍ}. And with the regular masculine plural, which at least tells the nominative {ـُونَ} from the rest.\n\nThe shortest list belongs to the diptotes. There are few words, nearly all proper nouns or names of places: {أَحْمَدٌ}, {مَسْجِدٌ}, {هِنْدٌ}, {دِينَارٌ}. They swap the final vowel for {ٍ} in the genitive and drop it in the accusative: {رَأَيْتُ أَحْمَدٍ}, {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}. Anyone who does not know the list exists will read {فِي مَسَاجِدَ} as a copying error.\n\n## Reading criterion\n\nStart at the verb and work outwards from it. In {كَذَا بَحُبُّ اللَّهُ الْعَالَمَ حَتَّى بَذَلَ ابْنَهُ} there are two accusative constructions: {الْعَالَمَ} is the object of {بَحُبّ}, {ابْنَهُ} is the object of {بَذَلَ}, and the final fatha of each says so with no help at all. A reader who renders the final ending as nominative arrives at the end with the whole clause wrong, and the mistake stays invisible if he never looked at the noun.",
-        "es": "## Tres terminaciones y una pregunta\n\nEl latín tenía tres casos y perdió dos por el camino hacia el español. El español conservó un resto, y el resto está dentro de las preposiciones: \"de mí\", \"a Dios\", \"a él\". El árabe conservó los tres, y la marca está en el sustantivo, no en la preposición.\n\nSon {ـُ} en el nominativo, {ـَ} en el acusativo y {ـِ} en el genitivo: {كِتَابٌ}, {كِتَابًا}, {كِتَابٍ}. Una sola pregunta decide entre ellos, y la pregunta es sobre el sustantivo: **¿qué está haciendo este sustantivo en esta cláusula?** Si es sujeto, nominativo. Si es objeto directo de un verbo transitivo, acusativo. Si va detrás de una preposición, genitivo.\n\nPor eso la terminación es la información más barata que ofrece la frase. Quien traduzca a partir de la preposición se equivoca la mitad de las veces, porque {بِـ} y {لِـ} piden genitivo y {كَتَبَ} pide acusativo, y las dos cosas están en la misma línea.\n\n## Qué decide el caso\n\nEl caso viene de la función, y las funciones son pocas. El sujeto de cualquier verbo va en nominativo: {جَاءَ الرَّجُلُ}. El objeto directo de un verbo transitivo va en acusativo: {كَتَبَ رِسَالَةً}. El complemento de una preposición va en genitivo: {فِي الْبَيْتِ}.\n\nHay un caso que no viene de ninguna de esas fuentes y que aparece todo el tiempo: **el segundo elemento de una iḍāafa es siempre genitivo**. {بَيْتُ اللهِ} no enseña ninguna preposición, y {اللهِ} está en genitivo igualmente, porque cierra una unidad. Es el único contexto en que el genitivo aparece sin preposición, y por eso desconcierta a quien empieza.\n\nEl verbo {كَانَ} tiene un comportamiento propio que conviene aislar ahora. Su sujeto es nominativo, como siempre: {كَانَ الْمَلِكُ}. Lo que sigue es un predicado, y el predicado va en acusativo: {كَانَ الْمَلِكُ عَالِمًا}. Traducir eso como nominativo produce una frase que nadie dice.\n\n## Donde el caso no aparece\n\nY aquí está la excepción, que ocupa más que la regla porque es donde el lector se equivoca.\n\nEl plural regular femenino esconde el caso. {مُعَلِّمَاتٌ} es nominativo y {مُعَلِّمَاتٍ} es acusativo o genitivo, pero la vocal final desaparece y las dos formas quedan idénticas cuando la {ة} no se escribe. Un diccionario dirá que son la misma palabra, y el texto bíblico está lleno de puntos donde el caso solo se sabe por la preposición que venía antes.\n\nLo mismo pasa con el plural de {أَفْعَال}: {رِجَالٌ}, {رِجَالٍ}, {رِجَالٍ}. Y con el plural regular masculino, que al menos distingue el nominativo {ـُونَ} del resto.\n\nLa lista más corta es la de los diptotos. Son pocas palabras, casi todas nombre propio o nombre de lugar: {أَحْمَدٌ}, {مَسْجِدٌ}, {هِنْدٌ}, {دِينَارٌ}. Cambian la vocal final por {ٍ} en el genitivo y la suprimen en el acusativo: {رَأَيْتُ أَحْمَدٍ}, {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}. Quien no sepa que la lista existe va a leer {فِي مَسَاجِدَ} como un error de copia.\n\n## Criterio de lectura\n\nEmpiece por el verbo y siga desde ahí. En {كَذَا بَحُبُّ اللَّهُ الْعَالَمَ حَتَّى بَذَلَ ابْنَهُ} hay dos construcciones de acusativo: {الْعَالَمَ} es objeto de {بَحُبّ}, {ابْنَهُ} es objeto de {بَذَلَ}, y la fatha final de cada uno lo dice sin ninguna ayuda. Quien traduce la terminación final como nominativo llega al final con toda la cláusula equivocada, y el error queda invisible si nunca miró el sustantivo."
+        "pt": "## Três terminações e uma pergunta\n\nO latim tinha três casos e perdeu dois no caminho até o português. O português guardou um vestígio, e ele está dentro das preposições: \"de mim\", \"para Deus\", \"a ele\". O árabe guardou os três, e a marca está no substantivo, não na preposição.\n\nSão {ـُ} no nominativo, {ـَ} no acusativo e {ـِ} no genitivo: {كِتَابٌ}, {كِتَابًا}, {كِتَابٍ}. A pergunta que decide é uma só, e é sobre o nome: **o que este nome faz nesta oração?** Se é sujeito, nominativo. Se é objeto direto de verbo transitivo, acusativo. Se está depois de uma preposição, genitivo.\n\nÉ por isso que a terminação é a informação mais barata que a frase oferece. Um leitor que traduz a partir da preposição vai errar meio tempo, porque {بِـ} e {لِـ} pedem genitivo e {كَتَبَ} pede acusativo, e as duas coisas estão na mesma linha.\n\n## Quem decide o caso\n\nO caso vem da função, e as funções são poucas. O sujeito de qualquer verbo vai no nominativo: {جَاءَ الرَّجُلُ}. O objeto direto de um verbo transitivo vai no acusativo: {كَتَبَ رِسَالَةً}. O complemento de uma preposição vai no genitivo: {فِي الْبَيْتِ}.\n\nHá um caso que não vem de nenhuma dessas fontes e que aparece o tempo todo: **o segundo elemento de uma iḍāafa é sempre genitivo**. {بَيْتُ اللهِ} não tem preposição nenhuma à vista, e mesmo assim {اللهِ} está no genitivo, porque é a segunda peça de um conjunto. É o único contexto em que o genitivo aparece sem preposição, e por isso é o que mais engana quem está começando.\n\nO verbo {كَانَ} tem um comportamento próprio que precisa ser isolado. O sujeito dele é nominativo, como sempre: {كَانَ الْمَلِكُ}. O que vem depois é predicativo, e o predicativo vai no acusativo: {كَانَ الْمَلِكُ عَالِمًا}. Traduzir isso como nominativo produz uma frase que ninguém diz.\n\n## Onde o caso não aparece\n\nE aqui está a exceção, que ocupa mais que a regra porque é onde o leitor erra.\n\nO plural feminino regular esconde o caso. {مُعَلِّمَاتٌ} é nominativo e {مُعَلِّمَاتٍ} é acusativo ou genitivo, mas a vogal final some e as duas formas ficam idênticas quando a {ة} não se escreve. Um dicionário dirá que são a mesma palavra, e o texto biblical está cheio de casos em que o caso só se sabe pela preposição que vem antes.\n\nO mesmo acontece com o plural de {أَفْعَال}: {رِجَالٌ}, {رِجَالٍ}, {رِجَالٍ}. E com o plural masculino regular, que ao menos distingue o nominativo {ـُونَ} dos outros.\n\nA lista mais curta é a dos diptotos. São poucas palavras, quase todas nome próprio ou nome de lugar: {أَحْمَدٌ}, {مَسْجِدٌ}, {هِنْدٌ}, {دِينَارٌ}. Elas trocam a vogal final por {ـٍ} no genitivo e a suprimem no acusativo: {رَأَيْتُ أَحْمَدٍ}, {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}. Quem não souber que a lista existe vai ler {فِي مَسَاجِدَ} como erro de escrita.\n\n## Critério de leitura\n\nComece pelo verbo e siga a partir dele. Em {كَذَا بَحُبُّ اللَّهُ الْعَالَمَ حَتَّى بَذَلَ ابْنَهُ} há duas construções de acusativo: {الْعَالَمَ} é objeto de {بَحُبّ}, {ابْنَهُ} é objeto de {بَذَلَ}, e a fatha final de cada um diz isso sem ajuda nenhuma. Um leitor que traduz a terminação final como nominativo chega ao fim com a frase inteira errada, e o erro é invisível se ele não olhar para o substantivo.",
+        "en": "## Three endings and one question\n\nLatin had three cases and lost two of them on the way to Portuguese. Portuguese kept a trace, and the trace sits inside the prepositions: \"of me\", \"to God\", \"to him\". Arabic kept all three, and the mark sits on the noun, not on the preposition.\n\nThey are {ـُ} in the nominative, {ـَ} in the accusative and {ـِ} in the genitive: {كِتَابٌ}, {كِتَابًا}, {كِتَابٍ}. One question decides among them, and the question is about the noun: **what is this noun doing in this clause?** If it is the subject, nominative. If it is the direct object of a transitive verb, accusative. If it follows a preposition, genitive.\n\nThat is why the ending is the cheapest information the sentence offers. A reader who translates from the preposition goes wrong half the time, because {بِـ} and {لِـ} take the genitive while {كَتَبَ} takes the accusative, and both are on the same line.\n\n## What decides the case\n\nCase comes from the role, and the roles are few. The subject of any verb goes nominative: {جَاءَ الرَّجُلُ}. The direct object of a transitive verb goes accusative: {كَتَبَ رِسَالَةً}. The complement of a preposition goes genitive: {فِي الْبَيْتِ}.\n\nThere is one case that comes from none of these and that shows up all the time: **the second element of an iḍāafa is always genitive**. {بَيْتُ اللهِ} shows no preposition at all, and {اللهِ} is genitive anyway, because it closes a unit. It is the only context where the genitive appears without a preposition, and that is why it misleads beginners.\n\nThe verb {كَانَ} has a behaviour of its own that is worth isolating now. Its subject is nominative, as always: {كَانَ الْمَلِكُ}. What follows is a predicate, and the predicate goes accusative: {كَانَ الْمَلِكُ عَالِمًا}. Rendering that as nominative produces a sentence nobody says.\n\n## Where the case does not show\n\nHere is the exception, and it takes more room than the rule because that is where readers go wrong.\n\nThe regular feminine plural hides the case. {مُعَلِّمَاتٌ} is nominative and {مُعَلِّمَاتٍ} is accusative or genitive, but the final vowel disappears and the two shapes end up identical once the {ة} is not written. A dictionary will tell you they are one word, and biblical text is full of places where the case is known only from the preposition that came before.\n\nThe same happens with the {أَفْعَال} plural: {رِجَالٌ}, {رِجَالٍ}, {رِجَالٍ}. And with the regular masculine plural, which at least tells the nominative {ـُونَ} from the rest.\n\nThe shortest list belongs to the diptotes. There are few words, nearly all proper nouns or names of places: {أَحْمَدٌ}, {مَسْجِدٌ}, {هِنْدٌ}, {دِينَارٌ}. They swap the final vowel for {ـٍ} in the genitive and drop it in the accusative: {رَأَيْتُ أَحْمَدٍ}, {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}. Anyone who does not know the list exists will read {فِي مَسَاجِدَ} as a copying error.\n\n## Reading criterion\n\nStart at the verb and work outwards from it. In {كَذَا بَحُبُّ اللَّهُ الْعَالَمَ حَتَّى بَذَلَ ابْنَهُ} there are two accusative constructions: {الْعَالَمَ} is the object of {بَحُبّ}, {ابْنَهُ} is the object of {بَذَلَ}, and the final fatha of each says so with no help at all. A reader who renders the final ending as nominative arrives at the end with the whole clause wrong, and the mistake stays invisible if he never looked at the noun.",
+        "es": "## Tres terminaciones y una pregunta\n\nEl latín tenía tres casos y perdió dos por el camino hacia el español. El español conservó un resto, y el resto está dentro de las preposiciones: \"de mí\", \"a Dios\", \"a él\". El árabe conservó los tres, y la marca está en el sustantivo, no en la preposición.\n\nSon {ـُ} en el nominativo, {ـَ} en el acusativo y {ـِ} en el genitivo: {كِتَابٌ}, {كِتَابًا}, {كِتَابٍ}. Una sola pregunta decide entre ellos, y la pregunta es sobre el sustantivo: **¿qué está haciendo este sustantivo en esta cláusula?** Si es sujeto, nominativo. Si es objeto directo de un verbo transitivo, acusativo. Si va detrás de una preposición, genitivo.\n\nPor eso la terminación es la información más barata que ofrece la frase. Quien traduzca a partir de la preposición se equivoca la mitad de las veces, porque {بِـ} y {لِـ} piden genitivo y {كَتَبَ} pide acusativo, y las dos cosas están en la misma línea.\n\n## Qué decide el caso\n\nEl caso viene de la función, y las funciones son pocas. El sujeto de cualquier verbo va en nominativo: {جَاءَ الرَّجُلُ}. El objeto directo de un verbo transitivo va en acusativo: {كَتَبَ رِسَالَةً}. El complemento de una preposición va en genitivo: {فِي الْبَيْتِ}.\n\nHay un caso que no viene de ninguna de esas fuentes y que aparece todo el tiempo: **el segundo elemento de una iḍāafa es siempre genitivo**. {بَيْتُ اللهِ} no enseña ninguna preposición, y {اللهِ} está en genitivo igualmente, porque cierra una unidad. Es el único contexto en que el genitivo aparece sin preposición, y por eso desconcierta a quien empieza.\n\nEl verbo {كَانَ} tiene un comportamiento propio que conviene aislar ahora. Su sujeto es nominativo, como siempre: {كَانَ الْمَلِكُ}. Lo que sigue es un predicado, y el predicado va en acusativo: {كَانَ الْمَلِكُ عَالِمًا}. Traducir eso como nominativo produce una frase que nadie dice.\n\n## Donde el caso no aparece\n\nY aquí está la excepción, que ocupa más que la regla porque es donde el lector se equivoca.\n\nEl plural regular femenino esconde el caso. {مُعَلِّمَاتٌ} es nominativo y {مُعَلِّمَاتٍ} es acusativo o genitivo, pero la vocal final desaparece y las dos formas quedan idénticas cuando la {ة} no se escribe. Un diccionario dirá que son la misma palabra, y el texto bíblico está lleno de puntos donde el caso solo se sabe por la preposición que venía antes.\n\nLo mismo pasa con el plural de {أَفْعَال}: {رِجَالٌ}, {رِجَالٍ}, {رِجَالٍ}. Y con el plural regular masculino, que al menos distingue el nominativo {ـُونَ} del resto.\n\nLa lista más corta es la de los diptotos. Son pocas palabras, casi todas nombre propio o nombre de lugar: {أَحْمَدٌ}, {مَسْجِدٌ}, {هِنْدٌ}, {دِينَارٌ}. Cambian la vocal final por {ـٍ} en el genitivo y la suprimen en el acusativo: {رَأَيْتُ أَحْمَدٍ}, {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}. Quien no sepa que la lista existe va a leer {فِي مَسَاجِدَ} como un error de copia.\n\n## Criterio de lectura\n\nEmpiece por el verbo y siga desde ahí. En {كَذَا بَحُبُّ اللَّهُ الْعَالَمَ حَتَّى بَذَلَ ابْنَهُ} hay dos construcciones de acusativo: {الْعَالَمَ} es objeto de {بَحُبّ}, {ابْنَهُ} es objeto de {بَذَلَ}, y la fatha final de cada uno lo dice sin ninguna ayuda. Quien traduce la terminación final como nominativo llega al final con toda la cláusula equivocada, y el error queda invisible si nunca miró el sustantivo."
       },
       "vocab": [
         {
@@ -11370,9 +11386,9 @@
         {
           "n": "5",
           "text": {
-            "pt": "Os diptotos trocam a vogal final por {ٍ} no genitivo e a suprimem no acusativo: {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}.",
-            "en": "Diptotes swap the genitive vowel for {ٍ} and drop it in the accusative: {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}.",
-            "es": "Los diptotos cambian la vocal final por {ٍ} en el genitivo y la suprimen en el acusativo: {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}."
+            "pt": "Os diptotos trocam a vogal final por {ـٍ} no genitivo e a suprimem no acusativo: {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}.",
+            "en": "Diptotes swap the genitive vowel for {ـٍ} and drop it in the accusative: {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}.",
+            "es": "Los diptotos cambian la vocal final por {ـٍ} en el genitivo y la suprimen en el acusativo: {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}."
           }
         }
       ],
@@ -12527,7 +12543,7 @@
         "es": "Partículas"
       },
       "body": {
-        "pt": "## A partícula que faz três coisas\n\n{لِـ} é a partícula mais flexível do sistema, e ela se separa em três usos antes de olhar para as outras. Com um substantivo ela é de posse: {لَهُ} quer dizer \"dele\" e também \"ele tem\". Com um substantivo que nomeia uma pessoa ela é de destino: {لَكَ} é \"para você\".\n\nO terceiro uso é o que interessa a quem lê. **{لِـ} mais um nome verbal indica finalidade.** {لِشُكْرِكَ} é \"para agradecer-te\", {لِقَوْلِهِ} é \"para dizer\". O português resolve isso com \"para\" mais um infinitivo, e o árabe resolve com uma partícula mais um substantivo, e é por isso que essas formas aparecem tanto no texto bíblico.\n\nO uso de posse tem uma forma abreviada que é a origem de todos os pronomes anexos. Onde o nome está escrito, a frase diz {كِتَابُ لَهُ}; onde o nome não está, ela diz só {كِتَابُهُ}, e o {لَهُ} virou sufixo. Quem vê {رَأْسُهُ} está vendo um nome sem nome.\n\n## Bَيْنَ, ضِدّ, دُونَ, عِنْدَ, نَحْوَ\n\nAs cinco vizinhas fazem trabalho mais especial, e cada uma tem o complemento que a define.\n\n{بَيْنَ} é \"entre\", e o complemento é um lugar ou um grupo. A sua construção mais famosa é {بَيْنَ يَدَيْهِ}, que literalmente significa \"entre as duas mãos dele\" e é traduzido por \"diante dele\": as mãos são o que está à frente. {بَيْنَكُمْ} significa \"entre vocês\", e {مِنْ بَيْنِكُمْ} significa \"de entre vocês\".\n\n{ضِدّ} é \"contra\", e exige alguém ou alguma força: {ضَدَّ الظَّالِمِينَ}. {دُونَ} estabelece um limite e não uma separação: {دُونَ أَبَاءٍ} é literalmente \"abaixo de pais\" e vale \"sem pais\". A diferença entre {مِنْ} e {دُونَ} é a diferença entre cortar e medir.\n\n{عِنْدَ} é \"junto a\" e, quando o complemento é um preço, vira \"por\": {عِنْدَ دِينَارِ} é \"por um dinar\". {نَحْوَ} é \"em direção a\" quando o complemento é um lugar e \"cerca de\" quando é um número: {نَحْوَ سِتَّةِ}.\n\n## {وَ} não é uma partícula\n\nA {وَ} é conjunção, e a diferença não é de nome, é de função. Uma partícula governa o caso do nome que vem depois; a conjunção não governa nada. {وَ} liga palavras, liga orações e pode ainda suprir um elemento que foi omitido.\n\nEm {جَاءَ مُوسَى وَهَارُونُ} a {وَ} liga dois sujeitos. Em {كَانَ الرَّجُلُ فِي الْبَيْتِ وَالْمَرْأَةُ فِي الْبَيْتِ} ela repete o verbo omitido na segunda oração, e o verbo omitido é {كَانَتْ}. Em {وَالْمَلَكُ وَالْقَارِنُ} ela retoma o que ficou subentendido.\n\nE junto dela vivem três partículas que parecem com ela e não têm nada a ver: {بِـ}, {لِـ} e {كَـ}. Todas três ligam um verbo a um nome, todas três regem genitivo, e todas três têm uma forma que só aparece na fala. {وَ} não liga verbo a nome nenhum: ela liga nome a nome.\n\n## Critério de leitura\n\nEm {لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ} há uma partícula, duas preposições e uma conjunção, e as quatro fazem trabalhos diferentes. {لَهُ} é posse ou destino, e a terminação {ـُ} mostra que o nome que vem depois está no genitivo por causa da partícula. {فِي} e {مَا} se repetem, e a repetição é o que dá o parallelismo. {وَ} liga as duas metades e não se traduz por nada em português além do \"e\" que já está na palavra \"e\" da segunda metade.\n\nO que o leitor ganha aqui é o hábito de separar. {وَ} liga, {لِـ} possuí, {فِي} localiza, {بَـ} instrumenta. Cada uma tem uma terminação que a denuncia, e uma frase em que as quatro aparecem é uma frase em que quatro relações estão escritas.",
+        "pt": "## A partícula que faz três coisas\n\n{لِـ} é a partícula mais flexível do sistema, e ela se separa em três usos antes de olhar para as outras. Com um substantivo ela é de posse: {لَهُ} quer dizer \"dele\" e também \"ele tem\". Com um substantivo que nomeia uma pessoa ela é de destino: {لَكَ} é \"para você\".\n\nO terceiro uso é o que interessa a quem lê. **{لِـ} mais um nome verbal indica finalidade.** {لِشُكْرِكَ} é \"para agradecer-te\", {لِقَوْلِهِ} é \"para dizer\". O português resolve isso com \"para\" mais um infinitivo, e o árabe resolve com uma partícula mais um substantivo, e é por isso que essas formas aparecem tanto no texto bíblico.\n\nO uso de posse tem uma forma abreviada que é a origem de todos os pronomes anexos. Onde o nome está escrito, a frase diz {كِتَابُ لَهُ}; onde o nome não está, ela diz só {كِتَابُهُ}, e o {لَهُ} virou sufixo. Quem vê {رَأْسُهُ} está vendo um nome sem nome.\n\n## بَيْنَ, ضِدّ, دُونَ, عِنْدَ, نَحْوَ\n\nAs cinco vizinhas fazem trabalho mais especial, e cada uma tem o complemento que a define.\n\n{بَيْنَ} é \"entre\", e o complemento é um lugar ou um grupo. A sua construção mais famosa é {بَيْنَ يَدَيْهِ}, que literalmente significa \"entre as duas mãos dele\" e é traduzido por \"diante dele\": as mãos são o que está à frente. {بَيْنَكُمْ} significa \"entre vocês\", e {مِنْ بَيْنِكُمْ} significa \"de entre vocês\".\n\n{ضِدّ} é \"contra\", e exige alguém ou alguma força: {ضَدَّ الظَّالِمِينَ}. {دُونَ} estabelece um limite e não uma separação: {دُونَ أَبَاءٍ} é literalmente \"abaixo de pais\" e vale \"sem pais\". A diferença entre {مِنْ} e {دُونَ} é a diferença entre cortar e medir.\n\n{عِنْدَ} é \"junto a\" e, quando o complemento é um preço, vira \"por\": {عِنْدَ دِينَارِ} é \"por um dinar\". {نَحْوَ} é \"em direção a\" quando o complemento é um lugar e \"cerca de\" quando é um número: {نَحْوَ سِتَّةِ}.\n\n## {وَ} não é uma partícula\n\nA {وَ} é conjunção, e a diferença não é de nome, é de função. Uma partícula governa o caso do nome que vem depois; a conjunção não governa nada. {وَ} liga palavras, liga orações e pode ainda suprir um elemento que foi omitido.\n\nEm {جَاءَ مُوسَى وَهَارُونُ} a {وَ} liga dois sujeitos. Em {كَانَ الرَّجُلُ فِي الْبَيْتِ وَالْمَرْأَةُ فِي الْبَيْتِ} ela repete o verbo omitido na segunda oração, e o verbo omitido é {كَانَتْ}. Em {وَالْمَلَكُ وَالْقَارِنُ} ela retoma o que ficou subentendido.\n\nE junto dela vivem três partículas que parecem com ela e não têm nada a ver: {بِـ}, {لِـ} e {كَـ}. Todas três ligam um verbo a um nome, todas três regem genitivo, e todas três têm uma forma que só aparece na fala. {وَ} não liga verbo a nome nenhum: ela liga nome a nome.\n\n## Critério de leitura\n\nEm {لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ} há uma partícula, duas preposições e uma conjunção, e as quatro fazem trabalhos diferentes. {لَهُ} é posse ou destino, e a terminação {ـُ} mostra que o nome que vem depois está no genitivo por causa da partícula. {فِي} e {مَا} se repetem, e a repetição é o que dá o parallelismo. {وَ} liga as duas metades e não se traduz por nada em português além do \"e\" que já está na palavra \"e\" da segunda metade.\n\nO que o leitor ganha aqui é o hábito de separar. {وَ} liga, {لِـ} possuí, {فِي} localiza, {بَـ} instrumenta. Cada uma tem uma terminação que a denuncia, e uma frase em que as quatro aparecem é uma frase em que quatro relações estão escritas.",
         "en": "## The particle that does three things\n\n{لِـ} is the most flexible particle in the system, and it pays to split it into three uses before looking at the others. With a noun it is of possession: {لَهُ} means \"of him\" and also \"he has\". With a noun naming a person it is of destination: {لَكَ} is \"for you\".\n\nThe third use is the one that matters for reading. **{لِـ} plus a verbal noun marks purpose.** {لِشُكْرِكَ} is \"in order to thank you\", {لِقَوْلِهِ} is \"in order to say\". Portuguese handles this with \"to\" plus an infinitive, and Arabic handles it with a particle plus a noun, which is why these shapes are so common in biblical text.\n\nThe possessive use has a shortened form that is the origin of every attached pronoun. Where the noun is written, the clause says {كِتَابُ لَهُ}; where it is not, it says only {كِتَابُهُ}, and {لَهُ} has become a suffix. Anyone who sees {رَأْسُهُ} is seeing a noun with no noun in it.\n\n## بَيْنَ, ضِدّ, دُونَ, عِنْدَ, نَحْوَ\n\nThe five neighbours do more specialised work, and each one has the complement that defines it.\n\n{بَيْنَ} is \"between\", and the complement is a place or a group. Its best-known construction is {بَيْنَ يَدَيْهِ}, which literally means \"between his two hands\" and is rendered \"before him\": the hands are what is in front. {بَيْنَكُمْ} means \"among you\", and {مِنْ بَيْنِكُمْ} means \"from among you\".\n\n{ضِدّ} is \"against\", and it wants a person or a force: {ضَدَّ الظَّالِمِينَ}. {دُونَ} sets a limit rather than a separation: {دُونَ أَبَاءٍ} is literally \"below parents\" and means \"without parents\". The difference between {مِنْ} and {دُونَ} is the difference between cutting and measuring.\n\n{عِنْدَ} is \"with\" and, when the complement is a price, turns into \"for\": {عِنْدَ دِينَارِ} is \"for a dinar\". {نَحْوَ} is \"towards\" when the complement is a place and \"about\" when it is a number: {نَحْوَ سِتَّةِ}.\n\n## {وَ} is not a particle\n\n{وَ} is a conjunction, and the difference is not the name but the function. A particle governs the case of the noun that follows; a conjunction governs nothing. {وَ} joins words, joins clauses, and can still supply an element that was left out.\n\nIn {جَاءَ مُوسَى وَهَارُونُ} the {وَ} joins two subjects. In {كَانَ الرَّجُلُ فِي الْبَيْتِ وَالْمَرْأَةُ فِي الْبَيْتِ} it supplies the verb that was dropped in the second clause, and the dropped verb is {كَانَتْ}. In {وَالْمَلَكُ وَالْقَارِنُ} it takes up what was understood.\n\nAnd next to it live three particles that look like it and have nothing to do with it: {بِـ}, {لِـ} and {كَـ}. All three link a verb to a noun, all three govern the genitive, and all three have a shape that only shows up in speech. {وَ} links no verb to any noun: it links noun to noun.\n\n## Reading criterion\n\nIn {لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ} there is one particle, two prepositions and a conjunction, and the four do different jobs. {لَهُ} is possession or destination, and the ending {ـُ} shows that the noun after it is genitive because of the particle. {فِي} and {مَا} repeat, and the repetition is what produces the parallelism. {وَ} joins the two halves and translates into nothing in Portuguese beyond the \"and\" that already sits inside the second half.\n\nWhat a reader gains here is a habit of separating. {وَ} joins, {لِـ} owns, {فِي} locates, {بِـ} instruments. Each one has an ending that betrays it, and a clause where all four appear is a clause where four relations are written down.",
         "es": "## La partícula que hace tres cosas\n\n{لِـ} es la partícula más flexible del sistema, y conviene separarla en tres usos antes de mirar las demás. Con un sustantivo es de posesión: {لَهُ} significa \"de él\" y también \"él tiene\". Con un sustantivo que nombra a una persona es de destino: {لَكَ} es \"para ti\".\n\nEl tercer uso es el que le importa a quien lee. **{لِـ} más un nombre verbal indica finalidad.** {لِشُكْرِكَ} es \"para agradecerte\", {لِقَوْلِهِ} es \"para decir\". El español resuelve esto con \"para\" más un infinitivo, y el árabe con una partícula más un sustantivo, y por eso esas formas aparecen tanto en el texto bíblico.\n\nEl uso de posesión tiene una forma abreviada que es el origen de todos los pronombresPEGados. Donde el sustantivo está escrito, la cláusula dice {كِتَابُ لَهُ}; donde no lo está, dice solo {كِتَابُهُ}, y {لَهُ} se ha vuelto sufijo. Quien ve {رَأْسُهُ} está viendo un sustantivo sin sustantivo dentro.\n\n## بَيْنَ, ضِدّ, دُونَ, عِنْدَ, نَحْوَ\n\nLas cinco vecinas hacen un trabajo más especial, y cada una tiene el complemento que la define.\n\n{بَيْنَ} es \"entre\", y el complemento es un lugar o un grupo. Su construcción más famosa es {بَيْنَ يَدَيْهِ}, que significa literalmente \"entre sus dos manos\" y se traduce \"delante de él\": las manos son lo que está delante. {بَيْنَكُمْ} significa \"entre vosotros\", y {مِنْ بَيْنِكُمْ} significa \"de entre vosotros\".\n\n{ضِدّ} es \"contra\", y exige una persona o una fuerza: {ضَدَّ الظَّالِمِينَ}. {دُونَ} fija un límite y no una separación: {دُونَ أَبَاءٍ} es literalmente \"bajo padres\" y vale \"sin padres\". La diferencia entre {مِنْ} y {دُونَ} es la diferencia entre cortar y medir.\n\n{عِنْدَ} es \"junto a\" y, cuando el complemento es un precio, se vuelve \"por\": {عِنْدَ دِينَارِ} es \"por un dinar\". {نَحْوَ} es \"hacia\" cuando el complemento es un lugar y \"cerca de\" cuando es un número: {نَحْوَ سِتَّةِ}.\n\n## {وَ} no es una partícula\n\n{وَ} es conjunción, y la diferencia no es el nombre sino la función. Una partícula rige el caso del sustantivo que viene después; una conjunción no rige nada. {وَ} une palabras, une cláusulas y además puede suplir un elemento que se omitió.\n\nEn {جَاءَ مُوسَى وَهَارُونُ} la {وَ} une dos sujetos. En {كَانَ الرَّجُلُ فِي الْبَيْتِ وَالْمَرْأَةُ فِي الْبَيْتِ} suple el verbo omitido en la segunda cláusula, y el verbo omitido es {كَانَتْ}. En {وَالْمَلَكُ وَالْقَارِنُ} retoma lo que estaba sobreentendido.\n\nY junto a ella viven tres partículas que se le parecen y no tienen nada que ver: {بِـ}, {لِـ} y {كَـ}. Las tres unen un verbo a un sustantivo, las tres rigen el genitivo y las tres tienen una forma que solo aparece en el habla. {وَ} no une ningún verbo a ningún sustantivo: une sustantivo con sustantivo.\n\n## Criterio de lectura\n\nEn {لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ} hay una partícula, dos preposiciones y una conjunción, y las cuatro hacen trabajos distintos. {لَهُ} es posesión o destino, y la terminación {ـُ} muestra que el sustantivo que viene detrás está en genitivo por causa de la partícula. {فِي} y {مَا} se repiten, y la repetición es lo que produce el paralelismo. {وَ} une las dos mitades y no se traduce por nada en español además de la \"y\" que ya está dentro de la segunda mitad.\n\nLo que el lector gana aquí es una costumbre de separar. {وَ} une, {لِـ} posee, {فِي} localiza, {بِـ} instrumenta. Cada una tiene una terminación que la delata, y una frase donde aparecen las cuatro es una frase donde están escritas cuatro relaciones."
       },
@@ -12544,7 +12560,7 @@
           "form": "لَهُ",
           "lemma": "له",
           "lang": "ar",
-          "pt": "dele; ele has",
+          "pt": "dele; ele tem",
           "en": "of him; he has",
           "es": "de él; él tiene"
         },
@@ -12552,7 +12568,7 @@
           "form": "لَكَ",
           "lemma": "لك",
           "lang": "ar",
-          "pt": "for you",
+          "pt": "para você",
           "en": "for you",
           "es": "para ti"
         },
@@ -12560,7 +12576,7 @@
           "form": "لِشُكْرِكَ",
           "lemma": "شكر",
           "lang": "ar",
-          "pt": "in order to thank you",
+          "pt": "para agradecer-te",
           "en": "in order to thank you",
           "es": "para agradecerte"
         },
@@ -12568,7 +12584,7 @@
           "form": "وَ",
           "lemma": "و",
           "lang": "ar",
-          "pt": "and; and also",
+          "pt": "e; além disso",
           "en": "and; and also",
           "es": "y; y también"
         },
@@ -12576,7 +12592,7 @@
           "form": "بَيْنَ",
           "lemma": "بين",
           "lang": "ar",
-          "pt": "between; among",
+          "pt": "entre; no meio de",
           "en": "between; among",
           "es": "entre; en medio de"
         },
@@ -12584,7 +12600,7 @@
           "form": "يَدَيْهِ",
           "lemma": "يد",
           "lang": "ar",
-          "pt": "his two hands; \"between his hands\"",
+          "pt": "suas duas mãos; \"entre suas mãos\"",
           "en": "his two hands",
           "es": "sus dos manos"
         },
@@ -12592,7 +12608,7 @@
           "form": "ضِدّ",
           "lemma": "ضد",
           "lang": "ar",
-          "pt": "against",
+          "pt": "contra",
           "en": "against",
           "es": "contra"
         },
@@ -12600,7 +12616,7 @@
           "form": "دُونَ",
           "lemma": "دون",
           "lang": "ar",
-          "pt": "without; below",
+          "pt": "sem; abaixo de",
           "en": "without; below",
           "es": "sin; por debajo de"
         },
@@ -12608,7 +12624,7 @@
           "form": "عِنْدَ",
           "lemma": "عند",
           "lang": "ar",
-          "pt": "with; in the presence of",
+          "pt": "junto a; na presença de",
           "en": "with; in the presence of",
           "es": "junto a; en presencia de"
         },
@@ -12616,7 +12632,7 @@
           "form": "نَحْوَ",
           "lemma": "نحو",
           "lang": "ar",
-          "pt": "towards; about",
+          "pt": "em direção a; cerca de",
           "en": "towards; about",
           "es": "hacia; cerca de"
         },
@@ -12632,7 +12648,7 @@
           "form": "مَعَنَا",
           "lemma": "نحن",
           "lang": "ar",
-          "pt": "with us",
+          "pt": "conosco",
           "en": "with us",
           "es": "con nosotros"
         },
@@ -12898,7 +12914,7 @@
         {
           "text": "لَهُ",
           "gloss": {
-            "pt": "dele; he has",
+            "pt": "dele; ele tem",
             "en": "of him; he has",
             "es": "de él; él tiene"
           }
@@ -12906,7 +12922,7 @@
         {
           "text": "لَكَ",
           "gloss": {
-            "pt": "for you",
+            "pt": "para você",
             "en": "for you",
             "es": "para ti"
           }
@@ -12914,7 +12930,7 @@
         {
           "text": "لِشُكْرِكَ",
           "gloss": {
-            "pt": "in order to thank you",
+            "pt": "para agradecer-te",
             "en": "in order to thank you",
             "es": "para agradecerte"
           }
@@ -12922,7 +12938,7 @@
         {
           "text": "بَيْنَ يَدَيْهِ",
           "gloss": {
-            "pt": "between his two hands; before him",
+            "pt": "entre suas duas mãos; diante dele",
             "en": "between his two hands; before him",
             "es": "entre sus dos manos; delante de él"
           }
@@ -12930,7 +12946,7 @@
         {
           "text": "ضَدَّ الظَّالِمِينَ",
           "gloss": {
-            "pt": "against the oppressors",
+            "pt": "contra os opressores",
             "en": "against the oppressors",
             "es": "contra los opresores"
           }
@@ -12938,7 +12954,7 @@
         {
           "text": "دُونَ أَبَاءٍ",
           "gloss": {
-            "pt": "without parents; below parents",
+            "pt": "sem pais; abaixo de pais",
             "en": "without parents; below parents",
             "es": "sin padres; por debajo de padres"
           }
@@ -12946,7 +12962,7 @@
         {
           "text": "عِنْدَ اللهِ",
           "gloss": {
-            "pt": "with God; in his presence",
+            "pt": "com Deus; em sua presença",
             "en": "with God; in his presence",
             "es": "junto a Dios; en su presencia"
           }
@@ -12954,7 +12970,7 @@
         {
           "text": "نَحْوَ سِتَّةِ",
           "gloss": {
-            "pt": "about six",
+            "pt": "cerca de seis",
             "en": "about six",
             "es": "cerca de seis"
           }
@@ -12962,7 +12978,7 @@
         {
           "text": "مَعَنَا",
           "gloss": {
-            "pt": "with us",
+            "pt": "conosco",
             "en": "with us",
             "es": "con nosotros"
           }
@@ -13280,16 +13296,16 @@
         "es": "Partículas"
       },
       "body": {
-        "pt": "## Duas partículas que se confundem à primeira vista\n\n{أَنْ} e {إِنْ} são as duas partículas que vivem na fronteira do verbo, e elas se confundem à primeira vista porque se parecem, ocupam a mesma posição e pedem a mesma coisa: um verbo no subjuntivo.\n\nA diferença é o sentido. {أَنْ} apresenta um fato como conteúdo de outro fato: {أَنْ يَأْتِيَ الرَّجُلُ} é \"que o homem venha\", e o fato principal está em outra parte. {إِنْ} apresenta uma condição: {إِنْ جَاءَ الرَّجُلُ} é \"se o homem vier\". Uma é subordinada, a outra é hipótese.\n\nAgora a shadda, que resolve o resto. **Uma shadda sobre a {ن} transforma as duas em partículas de ênfase**: {إِنَّ} é \"certamente\", e {أَنَّ} é \"certamente que\". {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} não é uma condição, é uma afirmação reforçada. E {أَنَّهُ صَدِيقٌ} não é uma hipótese, é uma certeza sobre o que se sabe do sujeito.\n\n## {لا} faz dois trabalhos\n\nA partícula negadora é uma só, e o que muda é o modo do verbo que vem depois. **Proibição é {لا} mais verbo no jussivo; negação do presente é {لا} mais verbo no indicativo.** {لا تَقْتَلُوا} é \"não mateis\", e a vogal final do verbo caiu: é o jussivo. {لا يَقْتُلُ} é \"ele não mata\", e a vogal está lá: é o indicativo.\n\nO passado negativo tem formas próprias, e são três. {لَمْ} mais verbo é o mais comum: {لَمْ يَكُنْ} é \"não estava\". {لَمَا} mais verbo é o mesmo sentido com foco no momento: {لَمَّا جَاءَ}. {مَا} mais verbo é a negação sem referência de tempo: {مَا كَانَ}, \"não era\".\n\nO futuro negativo é {لَنْ}: {لَنْ يَهْلِكَ} é \"não perecerá\". E {لَنْ} com verbo no jussivo é \"não quero que\": {لَنْ أَسْمَحَ} é o começo de uma oração de reproducção.\n\n## As que abrem e fecham a oração\n\nDepois dessas vêm as que ligam, e elas formam um conjunto pequeno e fixo, o que faz delas as mais fáceis de decorar do curso inteiro.\n\n{إِذْ} é \"quando\" e também \"se\", e no segundo sentido vem seguido de jussivo: {إِذَا جَاءَ} é \"se ele vier\", com {إِذَا} em vez de {إِنْ}. {لَمَّا} é \"quando\" com sentido de início. {فَ} é \"então\" ou \"pois\", e é a partícula mais frequente do texto bíblico depois de {وَ}. {أَمْ} é a alternativa: {أَمْ حُمْرٌ أَمْ بَيْضَ}. {لَكِنْ} é \"mas\". {إِنَّمَا} é \"somente\" e nega o que vem depois do verbo: {إِنَّمَا بِالْحَقِّ}.\n\nE há as duas partículas que não têm nome em português. {يَا} é o vocativo, e precede um nome próprio ou um substantivo para chamar alguém: {يَا دَاوُدُ}. {مَا} com substantivo é a partícula restritiva, e significa \"aquilo que\", oposta a {مَا} com verbo: {مَا فَوْقَكُمْ}.\n\n## Critério de leitura\n\nO sintoma mais curto é a shadda. Um {إِنّ} com {ّ} nunca é condição, é ênfase, e a tradução de \"certamente\" ou \"de fato\" sempre cabe onde aparece. Em {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} a partícula já entrega o sentido da oração inteira, e quem lê {إِنْ} sem shadda traduz \"se Deus está com os pacientes\", que é o oposto do que o autor escreveu.\n\nO segundo sintoma é a terminação do verbo. Quando a negação é {لَمْ}, o verbo está no jussivo, e a queda da vogal final é o que separa {لَمْ يَكُنْ} de {لَمْ يَكُونَ}. Quando a negação é {لَنْ}, o verbo está no subjuntivo, e é a terminação do pronome que diz quem é o alvo da negação.",
-        "en": "## Two particles that are confused at first sight\n\n{أَنْ} and {إِنْ} are the two particles that sit on the boundary of the verb, and they get confused at first sight because they look alike, occupy the same place and ask for the same thing: a verb in the subjunctive.\n\nThe difference is sense. {أَنْ} presents a fact as the content of another fact: {أَنْ يَأْتِيَ الرَّجُلُ} is \"that the man come\", and the main fact is elsewhere. {إِنْ} presents a condition: {إِنْ جَاءَ الرَّجُلُ} is \"if the man come\". One is subordination, the other is hypothesis.\n\nNow the shadda, which settles the rest. **A shadda over the {ن} turns both into particles of emphasis**: {إِنَّ} is \"indeed\", and {أَنَّ} is \"indeed that\". {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} is not a condition, it is a reinforced assertion. And {أَنَّهُ صَدِيقٌ} is not a hypothesis, it is a certainty about what is known of the subject.\n\n## {لا} does two jobs\n\nThe negating particle is one, and what changes is the mood of the verb that follows. **Prohibition is {لا} plus a verb in the jussive; negation of the present is {لا} plus a verb in the indicative.** {لا تَقْتَلُوا} is \"do not kill\", and the final vowel of the verb has dropped: that is the jussive. {لا يَقْتُلُ} is \"he does not kill\", and the vowel is there: that is the indicative.\n\nThe negative past has shapes of its own, and there are three. {لَمْ} plus a verb is the commonest: {لَمْ يَكُنْ} is \"he was not\". {لَمَّا} plus a verb is the same sense with the focus on the moment: {لَمَّا جَاءَ}. {مَا} plus a verb is negation with no reference to time: {مَا كَانَ}, \"it was not\".\n\nThe negative future is {لَنْ}: {لَنْ يَهْلِكَ} is \"he shall not perish\". And {لَنْ} with a verb in the jussive is \"I do not want\": {لَنْ أَسْمَحَ} opens a clause of refusal.\n\n## The ones that open and close the clause\n\nAfter those come the connectors, and they form a small fixed set, which makes them the easiest thing in the course to memorise.\n\n{إِذْ} is \"when\" and also \"if\", and in the second sense it takes the jussive: {إِذَا جَاءَ} is \"if he comes\", with {إِذَا} instead of {إِنْ}. {لَمَّا} is \"when\" with a sense of beginning. {فَ} is \"then\" or \"so\", and it is the commonest particle in biblical text after {وَ}. {أَمْ} is the alternative: {أَمْ حُمْرٌ أَمْ بَيْضَ}. {لَكِنْ} is \"but\". {إِنَّمَا} is \"only\", and it denies what follows the verb: {إِنَّمَا بِالْحَقِّ}.\n\nAnd there are two particles Portuguese has no single word for. {يَا} is the vocative, and it precedes a proper noun or a noun in order to call someone: {يَا دَاوُدُ}. {مَا} with a noun is the restrictive particle, and it means \"that which\", opposite to {مَا} with a verb: {مَا فَوْقَكُمْ}.\n\n## Reading criterion\n\nThe shortest symptom is the shadda. An {إِنّ} with a {ّ} is never a condition, it is emphasis, and \"indeed\" or \"in fact\" always fits where it appears. In {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} the particle alone carries the sense of the whole clause, and anyone who reads {إِنْ} without the shadda translates \"if God is with the patient\", which is the opposite of what the author wrote.\n\nThe second symptom is the ending of the verb. When the negation is {لَمْ}, the verb is in the jussive, and the dropped final vowel is what separates {لَمْ يَكُنْ} from {لَمْ يَكُونَ}. When the negation is {لَنْ}, the verb is in the subjunctive, and the ending of the pronoun is what says who the negation lands on.",
-        "es": "## Dos partículas que se confunden a primera vista\n\n{أَنْ} y {إِنْ} son las dos partículas que están en la frontera del verbo, y se confunden a primera vista porque se parecen, ocupan el mismo sitio y piden lo mismo: un verbo en subjuntivo.\n\nLa diferencia está en el sentido. {أَنْ} presenta un hecho como contenido de otro hecho: {أَنْ يَأْتِيَ الرَّجُلُ} es \"que venga el hombre\", y el hecho principal está en otra parte. {إِنْ} presenta una condición: {إِنْ جَاءَ الرَّجُلُ} es \"si viene el hombre\". Una es subordinación y la otra es hipótesis.\n\nAhora la shadda, que resuelve el resto. **Una shadda sobre la {ن} convierte las dos en partículas de énfasis**: {إِنَّ} es \"ciertamente\", y {أَنَّ} es \"ciertamente que\". {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} no es una condición, es una afirmación reforzada. Y {أَنَّهُ صَدِيقٌ} no es una hipótesis, es una certeza sobre lo que se sabe del sujeto.\n\n## {لا} hace dos trabajos\n\nLa partícula negadora es una, y lo que cambia es el modo del verbo que viene detrás. **La prohibición es {لا} más verbo en jussivo; la negación del presente es {لا} más verbo en indicativo.** {لا تَقْتَلُوا} es \"no matéis\", y la vocal final del verbo ha caído: es el jussivo. {لا يَقْتُلُ} es \"no mata\", y la vocal está: es el indicativo.\n\nEl pasado negativo tiene formas propias, y son tres. {لَمْ} más verbo es la más común: {لَمْ يَكُنْ} es \"no estaba\". {لَمَّا} más verbo es el mismo sentido con el foco en el momento: {لَمَّا جَاءَ}. {مَا} más verbo es la negación sin referencia de tiempo: {مَا كَانَ}, \"no era\".\n\nEl futuro negativo es {لَنْ}: {لَنْ يَهْلِكَ} es \"no perecerá\". Y {لَنْ} con verbo en jussivo es \"no quiero que\": {لَنْ أَسْمَحَ} abre una cláusula de rechazo.\n\n## Las que abren y cierran la cláusula\n\nDespués de esas vienen las que conectan, y forman un conjunto pequeño y fijo, lo que las convierte en lo más fácil de memorizar del curso.\n\n{إِذْ} es \"cuando\" y también \"si\", y en el segundo sentido lleva jussivo: {إِذَا جَاءَ} es \"si viene\", con {إِذَا} en lugar de {إِنْ}. {لَمَّا} es \"cuando\" con sentido de comienzo. {فَ} es \"entonces\" o \"pues\", y es la partícula más frecuente del texto bíblico después de {وَ}. {أَمْ} es la alternativa: {أَمْ حُمْرٌ أَمْ بَيْضَ}. {لَكِنْ} es \"pero\". {إِنَّمَا} es \"solamente\", y niega lo que sigue al verbo: {إِنَّمَا بِالْحَقِّ}.\n\nY hay dos partículas para las que el español no tiene una sola palabra. {يَا} es el vocativo, y precede a un nombre propio o a un sustantivo para llamar a alguien: {يَا دَاوُدُ}. {مَا} con sustantivo es la partícula restrictiva, y significa \"aquello que\", al contrario de {مَا} con verbo: {مَا فَوْقَكُمْ}.\n\n## Criterio de lectura\n\nEl síntoma más corto es la shadda. Una {إِنّ} con {ّ} nunca es condición, es énfasis, y \"ciertamente\" o \"en verdad\" siempre cabe donde aparece. En {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} la partícula ya entrega el sentido de toda la cláusula, y quien lee {إِنْ} sin shadda traduce \"si Dios está con los pacientes\", que es lo contrario de lo que escribió el autor.\n\nEl segundo síntoma es la terminación del verbo. Cuando la negación es {لَمْ}, el verbo está en jussivo, y la caída de la vocal final es lo que separa {لَمْ يَكُنْ} de {لَمْ يَكُونَ}. Cuando la negación es {لَنْ}, el verbo está en subjuntivo, y es la terminación del pronombre la que dice sobre quién cae la negación."
+        "pt": "## Duas partículas que se confundem à primeira vista\n\n{أَنْ} e {إِنْ} são as duas partículas que vivem na fronteira do verbo, e elas se confundem à primeira vista porque se parecem, ocupam a mesma posição e pedem a mesma coisa: um verbo no subjuntivo.\n\nA diferença é o sentido. {أَنْ} apresenta um fato como conteúdo de outro fato: {أَنْ يَأْتِيَ الرَّجُلُ} é \"que o homem venha\", e o fato principal está em outra parte. {إِنْ} apresenta uma condição: {إِنْ جَاءَ الرَّجُلُ} é \"se o homem vier\". Uma é subordinada, a outra é hipótese.\n\nAgora a shadda, que resolve o resto. **Uma shadda sobre a {ن} transforma as duas em partículas de ênfase**: {إِنَّ} é \"certamente\", e {أَنَّ} é \"certamente que\". {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} não é uma condição, é uma afirmação reforçada. E {أَنَّهُ صَدِيقٌ} não é uma hipótese, é uma certeza sobre o que se sabe do sujeito.\n\n## {لا} faz dois trabalhos\n\nA partícula negadora é uma só, e o que muda é o modo do verbo que vem depois. **Proibição é {لا} mais verbo no jussivo; negação do presente é {لا} mais verbo no indicativo.** {لا تَقْتَلُوا} é \"não mateis\", e a vogal final do verbo caiu: é o jussivo. {لا يَقْتُلُ} é \"ele não mata\", e a vogal está lá: é o indicativo.\n\nO passado negativo tem formas próprias, e são três. {لَمْ} mais verbo é o mais comum: {لَمْ يَكُنْ} é \"não estava\". {لَمَا} mais verbo é o mesmo sentido com foco no momento: {لَمَّا جَاءَ}. {مَا} mais verbo é a negação sem referência de tempo: {مَا كَانَ}, \"não era\".\n\nO futuro negativo é {لَنْ}: {لَنْ يَهْلِكَ} é \"não perecerá\". E {لَنْ} com verbo no jussivo é \"não quero que\": {لَنْ أَسْمَحَ} é o começo de uma oração de reproducção.\n\n## As que abrem e fecham a oração\n\nDepois dessas vêm as que ligam, e elas formam um conjunto pequeno e fixo, o que faz delas as mais fáceis de decorar do curso inteiro.\n\n{إِذْ} é \"quando\" e também \"se\", e no segundo sentido vem seguido de jussivo: {إِذَا جَاءَ} é \"se ele vier\", com {إِذَا} em vez de {إِنْ}. {لَمَّا} é \"quando\" com sentido de início. {فَ} é \"então\" ou \"pois\", e é a partícula mais frequente do texto bíblico depois de {وَ}. {أَمْ} é a alternativa: {أَمْ حُمْرٌ أَمْ بَيْضَ}. {لَكِنْ} é \"mas\". {إِنَّمَا} é \"somente\" e nega o que vem depois do verbo: {إِنَّمَا بِالْحَقِّ}.\n\nE há as duas partículas que não têm nome em português. {يَا} é o vocativo, e precede um nome próprio ou um substantivo para chamar alguém: {يَا دَاوُدُ}. {مَا} com substantivo é a partícula restritiva, e significa \"aquilo que\", oposta a {مَا} com verbo: {مَا فَوْقَكُمْ}.\n\n## Critério de leitura\n\nO sintoma mais curto é a shadda. Um {إِنّ} com {ـّ} nunca é condição, é ênfase, e a tradução de \"certamente\" ou \"de fato\" sempre cabe onde aparece. Em {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} a partícula já entrega o sentido da oração inteira, e quem lê {إِنْ} sem shadda traduz \"se Deus está com os pacientes\", que é o oposto do que o autor escreveu.\n\nO segundo sintoma é a terminação do verbo. Quando a negação é {لَمْ}, o verbo está no jussivo, e a queda da vogal final é o que separa {لَمْ يَكُنْ} de {لَمْ يَكُونَ}. Quando a negação é {لَنْ}, o verbo está no subjuntivo, e é a terminação do pronome que diz quem é o alvo da negação.",
+        "en": "## Two particles that are confused at first sight\n\n{أَنْ} and {إِنْ} are the two particles that sit on the boundary of the verb, and they get confused at first sight because they look alike, occupy the same place and ask for the same thing: a verb in the subjunctive.\n\nThe difference is sense. {أَنْ} presents a fact as the content of another fact: {أَنْ يَأْتِيَ الرَّجُلُ} is \"that the man come\", and the main fact is elsewhere. {إِنْ} presents a condition: {إِنْ جَاءَ الرَّجُلُ} is \"if the man come\". One is subordination, the other is hypothesis.\n\nNow the shadda, which settles the rest. **A shadda over the {ن} turns both into particles of emphasis**: {إِنَّ} is \"indeed\", and {أَنَّ} is \"indeed that\". {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} is not a condition, it is a reinforced assertion. And {أَنَّهُ صَدِيقٌ} is not a hypothesis, it is a certainty about what is known of the subject.\n\n## {لا} does two jobs\n\nThe negating particle is one, and what changes is the mood of the verb that follows. **Prohibition is {لا} plus a verb in the jussive; negation of the present is {لا} plus a verb in the indicative.** {لا تَقْتَلُوا} is \"do not kill\", and the final vowel of the verb has dropped: that is the jussive. {لا يَقْتُلُ} is \"he does not kill\", and the vowel is there: that is the indicative.\n\nThe negative past has shapes of its own, and there are three. {لَمْ} plus a verb is the commonest: {لَمْ يَكُنْ} is \"he was not\". {لَمَّا} plus a verb is the same sense with the focus on the moment: {لَمَّا جَاءَ}. {مَا} plus a verb is negation with no reference to time: {مَا كَانَ}, \"it was not\".\n\nThe negative future is {لَنْ}: {لَنْ يَهْلِكَ} is \"he shall not perish\". And {لَنْ} with a verb in the jussive is \"I do not want\": {لَنْ أَسْمَحَ} opens a clause of refusal.\n\n## The ones that open and close the clause\n\nAfter those come the connectors, and they form a small fixed set, which makes them the easiest thing in the course to memorise.\n\n{إِذْ} is \"when\" and also \"if\", and in the second sense it takes the jussive: {إِذَا جَاءَ} is \"if he comes\", with {إِذَا} instead of {إِنْ}. {لَمَّا} is \"when\" with a sense of beginning. {فَ} is \"then\" or \"so\", and it is the commonest particle in biblical text after {وَ}. {أَمْ} is the alternative: {أَمْ حُمْرٌ أَمْ بَيْضَ}. {لَكِنْ} is \"but\". {إِنَّمَا} is \"only\", and it denies what follows the verb: {إِنَّمَا بِالْحَقِّ}.\n\nAnd there are two particles Portuguese has no single word for. {يَا} is the vocative, and it precedes a proper noun or a noun in order to call someone: {يَا دَاوُدُ}. {مَا} with a noun is the restrictive particle, and it means \"that which\", opposite to {مَا} with a verb: {مَا فَوْقَكُمْ}.\n\n## Reading criterion\n\nThe shortest symptom is the shadda. An {إِنّ} with a {ـّ} is never a condition, it is emphasis, and \"indeed\" or \"in fact\" always fits where it appears. In {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} the particle alone carries the sense of the whole clause, and anyone who reads {إِنْ} without the shadda translates \"if God is with the patient\", which is the opposite of what the author wrote.\n\nThe second symptom is the ending of the verb. When the negation is {لَمْ}, the verb is in the jussive, and the dropped final vowel is what separates {لَمْ يَكُنْ} from {لَمْ يَكُونَ}. When the negation is {لَنْ}, the verb is in the subjunctive, and the ending of the pronoun is what says who the negation lands on.",
+        "es": "## Dos partículas que se confunden a primera vista\n\n{أَنْ} y {إِنْ} son las dos partículas que están en la frontera del verbo, y se confunden a primera vista porque se parecen, ocupan el mismo sitio y piden lo mismo: un verbo en subjuntivo.\n\nLa diferencia está en el sentido. {أَنْ} presenta un hecho como contenido de otro hecho: {أَنْ يَأْتِيَ الرَّجُلُ} es \"que venga el hombre\", y el hecho principal está en otra parte. {إِنْ} presenta una condición: {إِنْ جَاءَ الرَّجُلُ} es \"si viene el hombre\". Una es subordinación y la otra es hipótesis.\n\nAhora la shadda, que resuelve el resto. **Una shadda sobre la {ن} convierte las dos en partículas de énfasis**: {إِنَّ} es \"ciertamente\", y {أَنَّ} es \"ciertamente que\". {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} no es una condición, es una afirmación reforzada. Y {أَنَّهُ صَدِيقٌ} no es una hipótesis, es una certeza sobre lo que se sabe del sujeto.\n\n## {لا} hace dos trabajos\n\nLa partícula negadora es una, y lo que cambia es el modo del verbo que viene detrás. **La prohibición es {لا} más verbo en jussivo; la negación del presente es {لا} más verbo en indicativo.** {لا تَقْتَلُوا} es \"no matéis\", y la vocal final del verbo ha caído: es el jussivo. {لا يَقْتُلُ} es \"no mata\", y la vocal está: es el indicativo.\n\nEl pasado negativo tiene formas propias, y son tres. {لَمْ} más verbo es la más común: {لَمْ يَكُنْ} es \"no estaba\". {لَمَّا} más verbo es el mismo sentido con el foco en el momento: {لَمَّا جَاءَ}. {مَا} más verbo es la negación sin referencia de tiempo: {مَا كَانَ}, \"no era\".\n\nEl futuro negativo es {لَنْ}: {لَنْ يَهْلِكَ} es \"no perecerá\". Y {لَنْ} con verbo en jussivo es \"no quiero que\": {لَنْ أَسْمَحَ} abre una cláusula de rechazo.\n\n## Las que abren y cierran la cláusula\n\nDespués de esas vienen las que conectan, y forman un conjunto pequeño y fijo, lo que las convierte en lo más fácil de memorizar del curso.\n\n{إِذْ} es \"cuando\" y también \"si\", y en el segundo sentido lleva jussivo: {إِذَا جَاءَ} es \"si viene\", con {إِذَا} en lugar de {إِنْ}. {لَمَّا} es \"cuando\" con sentido de comienzo. {فَ} es \"entonces\" o \"pues\", y es la partícula más frecuente del texto bíblico después de {وَ}. {أَمْ} es la alternativa: {أَمْ حُمْرٌ أَمْ بَيْضَ}. {لَكِنْ} es \"pero\". {إِنَّمَا} es \"solamente\", y niega lo que sigue al verbo: {إِنَّمَا بِالْحَقِّ}.\n\nY hay dos partículas para las que el español no tiene una sola palabra. {يَا} es el vocativo, y precede a un nombre propio o a un sustantivo para llamar a alguien: {يَا دَاوُدُ}. {مَا} con sustantivo es la partícula restrictiva, y significa \"aquello que\", al contrario de {مَا} con verbo: {مَا فَوْقَكُمْ}.\n\n## Criterio de lectura\n\nEl síntoma más corto es la shadda. Una {إِنّ} con {ـّ} nunca es condición, es énfasis, y \"ciertamente\" o \"en verdad\" siempre cabe donde aparece. En {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} la partícula ya entrega el sentido de toda la cláusula, y quien lee {إِنْ} sin shadda traduce \"si Dios está con los pacientes\", que es lo contrario de lo que escribió el autor.\n\nEl segundo síntoma es la terminación del verbo. Cuando la negación es {لَمْ}, el verbo está en jussivo, y la caída de la vocal final es lo que separa {لَمْ يَكُنْ} de {لَمْ يَكُونَ}. Cuando la negación es {لَنْ}, el verbo está en subjuntivo, y es la terminación del pronombre la que dice sobre quién cae la negación."
       },
       "vocab": [
         {
           "form": "أَنْ",
           "lemma": "أن",
           "lang": "ar",
-          "pt": "que; conjunction of a subordinate clause",
+          "pt": "que; conjunção de oração subordinada",
           "en": "that; subordinate conjunction",
           "es": "que; conjunción subordinante"
         },
@@ -13297,7 +13313,7 @@
           "form": "إِنْ",
           "lemma": "إن",
           "lang": "ar",
-          "pt": "if",
+          "pt": "se",
           "en": "if",
           "es": "si"
         },
@@ -13305,7 +13321,7 @@
           "form": "إِنَّ",
           "lemma": "إن",
           "lang": "ar",
-          "pt": "indeed; with the shadda",
+          "pt": "certamente; com shadda",
           "en": "indeed; with the shadda",
           "es": "ciertamente; con la shadda"
         },
@@ -13313,7 +13329,7 @@
           "form": "أَنَّ",
           "lemma": "أن",
           "lang": "ar",
-          "pt": "that; with the shadda",
+          "pt": "que; com shadda",
           "en": "that; with the shadda",
           "es": "que; con la shadda"
         },
@@ -13321,7 +13337,7 @@
           "form": "كَأَنَّ",
           "lemma": "أن",
           "lang": "ar",
-          "pt": "as if",
+          "pt": "como se",
           "en": "as if",
           "es": "como si"
         },
@@ -13329,7 +13345,7 @@
           "form": "لا",
           "lemma": "لا",
           "lang": "ar",
-          "pt": "not; never",
+          "pt": "não; nunca",
           "en": "not; never",
           "es": "no; nunca"
         },
@@ -13337,7 +13353,7 @@
           "form": "لَمْ",
           "lemma": "لم",
           "lang": "ar",
-          "pt": "not; the negative perfect",
+          "pt": "não; negação do perfeito",
           "en": "not; the negative perfect",
           "es": "no; pasado negativo"
         },
@@ -13345,7 +13361,7 @@
           "form": "لَنْ",
           "lemma": "لن",
           "lang": "ar",
-          "pt": "not; the negative future",
+          "pt": "não; negação do futuro",
           "en": "not; the negative future",
           "es": "no; futuro negativo"
         },
@@ -13353,7 +13369,7 @@
           "form": "مَا",
           "lemma": "ما",
           "lang": "ar",
-          "pt": "not; restrictive particle",
+          "pt": "não; partícula restritiva",
           "en": "not; restrictive particle",
           "es": "no; partícula restrictiva"
         },
@@ -13361,7 +13377,7 @@
           "form": "إِذَا",
           "lemma": "إذا",
           "lang": "ar",
-          "pt": "if; when",
+          "pt": "se; quando",
           "en": "if; when",
           "es": "si; cuando"
         },
@@ -13369,7 +13385,7 @@
           "form": "إِذْ",
           "lemma": "إذ",
           "lang": "ar",
-          "pt": "when",
+          "pt": "quando",
           "en": "when",
           "es": "cuando"
         },
@@ -13377,7 +13393,7 @@
           "form": "فَ",
           "lemma": "ف",
           "lang": "ar",
-          "pt": "then; so",
+          "pt": "então; pois",
           "en": "then; so",
           "es": "entonces; pues"
         },
@@ -13385,7 +13401,7 @@
           "form": "أَمْ",
           "lemma": "أم",
           "lang": "ar",
-          "pt": "or",
+          "pt": "ou",
           "en": "or",
           "es": "o"
         },
@@ -13393,7 +13409,7 @@
           "form": "لَكِنْ",
           "lemma": "لكن",
           "lang": "ar",
-          "pt": "but",
+          "pt": "mas",
           "en": "but",
           "es": "pero"
         },
@@ -13401,7 +13417,7 @@
           "form": "ثُمَّ",
           "lemma": "ثم",
           "lang": "ar",
-          "pt": "then; afterwards",
+          "pt": "então; depois",
           "en": "then; afterwards",
           "es": "entonces; después"
         },
@@ -13409,7 +13425,7 @@
           "form": "الصَّابِرُونَ",
           "lemma": "صبر",
           "lang": "ar",
-          "pt": "the patient ones",
+          "pt": "os pacientes",
           "en": "the patient ones",
           "es": "los pacientes"
         }
@@ -14278,9 +14294,9 @@
         {
           "kind": "fill",
           "prompt": {
-            "pt": "Complete o molde do perfeito da classe i: {عِلِمَ} segue ___ِعِلَ.",
-            "en": "Complete the perfect pattern of the i class: {عِلِمَ} follows ___ِعِلَ.",
-            "es": "Completa el patrón del perfecto de la clase i: {عِلِمَ} sigue ___ِعِلَ."
+            "pt": "Complete o molde do perfeito da classe i: {عِلِمَ} segue ___ـِعِلَ.",
+            "en": "Complete the perfect pattern of the i class: {عِلِمَ} follows ___ـِعِلَ.",
+            "es": "Completa el patrón del perfecto de la clase i: {عِلِمَ} sigue ___ـِعِلَ."
           },
           "answer": "فَ",
           "hint": {
@@ -14436,9 +14452,9 @@
         {
           "n": "3",
           "text": {
-            "pt": "A terceira vogal do perfeito ({َ}, {ِ}, {ُ}) classifica a raiz e prevê quais preposições o verbo aceita.",
-            "en": "The third vowel of the perfect ({َ}, {ِ}, {ُ}) classes the root and predicts which prepositions the verb takes.",
-            "es": "La tercera vocal del perfecto ({َ}, {ِ}, {ُ}) clasifica la raíz y predice qué preposiciones acepta el verbo."
+            "pt": "A terceira vogal do perfeito ({ـَ}, {ـِ}, {ـُ}) classifica a raiz e prevê quais preposições o verbo aceita.",
+            "en": "The third vowel of the perfect ({ـَ}, {ـِ}, {ـُ}) classes the root and predicts which prepositions the verb takes.",
+            "es": "La tercera vocal del perfecto ({ـَ}, {ـِ}, {ـُ}) clasifica la raíz y predice qué preposiciones acepta el verbo."
           }
         },
         {
@@ -14488,7 +14504,7 @@
         {
           "text": "وَقَالَ",
           "gloss": {
-            "pt": "he said; perfect",
+            "pt": "ele disse; perfeito",
             "en": "he said; perfect",
             "es": "dijo; perfecto"
           }
@@ -14496,7 +14512,7 @@
         {
           "text": "لِيَكُنْ نُورٌ",
           "gloss": {
-            "pt": "let there be light; jussive after {لِـ}",
+            "pt": "haja luz; jussivo após {لِـ}",
             "en": "let there be light; jussive after {لِـ}",
             "es": "que haya luz; jussivo tras {لِـ}"
           }
@@ -14504,7 +14520,7 @@
         {
           "text": "فَكَانَ نُورٌ",
           "gloss": {
-            "pt": "and there was light; perfect",
+            "pt": "e houve luz; perfeito",
             "en": "and there was light; perfect",
             "es": "y hubo luz; perfecto"
           }
@@ -14512,7 +14528,7 @@
         {
           "text": "كَتَبَ",
           "gloss": {
-            "pt": "he wrote; perfect",
+            "pt": "ele escreveu; perfeito",
             "en": "he wrote; perfect",
             "es": "escribió; perfecto"
           }
@@ -14520,7 +14536,7 @@
         {
           "text": "يَكْتُبُ",
           "gloss": {
-            "pt": "he writes; imperfect",
+            "pt": "ele escreve; imperfeito",
             "en": "he writes; imperfect",
             "es": "escribe; imperfecto"
           }
@@ -14528,7 +14544,7 @@
         {
           "text": "سَيَكْتُبُ",
           "gloss": {
-            "pt": "he will write; future",
+            "pt": "ele escreverá; futuro",
             "en": "he will write; future",
             "es": "escribirá; futuro"
           }
@@ -14536,7 +14552,7 @@
         {
           "text": "اُكْتُبْ",
           "gloss": {
-            "pt": "write!; command",
+            "pt": "escreve!; imperativo",
             "en": "write!; command",
             "es": "¡escribe!; orden"
           }
@@ -14544,7 +14560,7 @@
         {
           "text": "عِلِمَ",
           "gloss": {
-            "pt": "he knew; the i class",
+            "pt": "ele soube; classe i",
             "en": "he knew; the i class",
             "es": "supo; la clase i"
           }
@@ -14552,7 +14568,7 @@
         {
           "text": "نَصَرَ",
           "gloss": {
-            "pt": "he looked; the u class",
+            "pt": "ele ajudou; classe u",
             "en": "he looked; the u class",
             "es": "miró; la clase u"
           }

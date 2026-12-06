@@ -64,7 +64,7 @@ Marque cada oração e identifique primeiro o verbo, depois o sujeito, e só ent
     },
     {
       kind: 'choose',
-      prompt: T('Em {الْكَلِمَةُ كَانَ اللهَ}, qual word é o sujeito?'),
+      prompt: T('Em {الْكَلِمَةُ كَانَ اللهَ}, qual palavra é o sujeito?'),
       options: [T('اللهَ'), T('الْكَلِمَةُ'), T('كَانَ'), T('و')],
       answer: 1,
     },

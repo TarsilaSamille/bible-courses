@@ -11,7 +11,7 @@ A raiz {ك-ت-ب} produz formas nominais que se distinguem pela vogaliação, n�
 
 ## O particípio descreve ou nomeia
 
-{kَاتِب} seguido de artigo e concordância funciona como substantivo: {الكَاتِبُ} é "o escritor". Seguido de um substantivo, funciona como adjetivo: {كَاتِبٌ عَالِمٌ} é "escritor sábio". O mesmo vale para {مَكْتُوب} em {كَلِمَةٌ مَكْتُوبَةٌ} e {عِلْمٌ عَمِيقٌ}.
+{كَاتِب} seguido de artigo e concordância funciona como substantivo: {الكَاتِبُ} é "o escritor". Seguido de um substantivo, funciona como adjetivo: {كَاتِبٌ عَالِمٌ} é "escritor sábio". O mesmo vale para {مَكْتُوب} em {كَلِمَةٌ مَكْتُوبَةٌ} e {عِلْمٌ عَمِيقٌ}.
 
 ## O tempo que o particípio não tem
 

@@ -31,26 +31,26 @@ E há as duas partículas que não têm nome em português. {يَا} é o vocati
 
 ## Critério de leitura
 
-O sintoma mais curto é a shadda. Um {إِنّ} com {ّ} nunca é condição, é ênfase, e a tradução de "certamente" ou "de fato" sempre cabe onde aparece. Em {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} a partícula já entrega o sentido da oração inteira, e quem lê {إِنْ} sem shadda traduz "se Deus está com os pacientes", que é o oposto do que o autor escreveu.
+O sintoma mais curto é a shadda. Um {إِنّ} com {ـّ} nunca é condição, é ênfase, e a tradução de "certamente" ou "de fato" sempre cabe onde aparece. Em {إِنَّ اللَّهَ مَعَ الصَّابِرِينَ} a partícula já entrega o sentido da oração inteira, e quem lê {إِنْ} sem shadda traduz "se Deus está com os pacientes", que é o oposto do que o autor escreveu.
 
 O segundo sintoma é a terminação do verbo. Quando a negação é {لَمْ}, o verbo está no jussivo, e a queda da vogal final é o que separa {لَمْ يَكُنْ} de {لَمْ يَكُونَ}. Quando a negação é {لَنْ}, o verbo está no subjuntivo, e é a terminação do pronome que diz quem é o alvo da negação.`),
   vocab: [
-    V('أَنْ', 'أن', 'que; conjunction of a subordinate clause'),
-    V('إِنْ', 'إن', 'if'),
-    V('إِنَّ', 'إن', 'indeed; with the shadda'),
-    V('أَنَّ', 'أن', 'that; with the shadda'),
-    V('كَأَنَّ', 'أن', 'as if'),
-    V('لا', 'لا', 'not; never'),
-    V('لَمْ', 'لم', 'not; the negative perfect'),
-    V('لَنْ', 'لن', 'not; the negative future'),
-    V('مَا', 'ما', 'not; restrictive particle'),
-    V('إِذَا', 'إذا', 'if; when'),
-    V('إِذْ', 'إذ', 'when'),
-    V('فَ', 'ف', 'then; so'),
-    V('أَمْ', 'أم', 'or'),
-    V('لَكِنْ', 'لكن', 'but'),
-    V('ثُمَّ', 'ثم', 'then; afterwards'),
-    V('الصَّابِرُونَ', 'صبر', 'the patient ones'),
+    V('أَنْ', 'أن', 'que; conjunção de oração subordinada'),
+    V('إِنْ', 'إن', 'se'),
+    V('إِنَّ', 'إن', 'certamente; com shadda'),
+    V('أَنَّ', 'أن', 'que; com shadda'),
+    V('كَأَنَّ', 'أن', 'como se'),
+    V('لا', 'لا', 'não; nunca'),
+    V('لَمْ', 'لم', 'não; negação do perfeito'),
+    V('لَنْ', 'لن', 'não; negação do futuro'),
+    V('مَا', 'ما', 'não; partícula restritiva'),
+    V('إِذَا', 'إذا', 'se; quando'),
+    V('إِذْ', 'إذ', 'quando'),
+    V('فَ', 'ف', 'então; pois'),
+    V('أَمْ', 'أم', 'ou'),
+    V('لَكِنْ', 'لكن', 'mas'),
+    V('ثُمَّ', 'ثم', 'então; depois'),
+    V('الصَّابِرُونَ', 'صبر', 'os pacientes'),
   ],
   exercise: {
     kind: 'choose',

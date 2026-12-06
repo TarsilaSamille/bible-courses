@@ -19,7 +19,7 @@ La estructura se invierte: la unidad va primero, la decena después, y el sustan
 
 ## Por encima de cien
 
-{mِائَة} y {أَلْف} son indeclinables y no exigen cambio de género. Desde doscientos vuelve la concordancia: {مِائَتَانِ} es el dual, y {مِائَةٌ وَثَلَاثُونَ} mantiene unidad y decena separadas.
+{مِائَة} y {أَلْف} son indeclinables y no exigen cambio de género. Desde doscientos vuelve la concordancia: {مِائَتَانِ} es el dual, y {مِائَةٌ وَثَلَاثُونَ} mantiene unidad y decena separadas.
 
 ## Criterio de lectura
 

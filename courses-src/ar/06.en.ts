@@ -15,7 +15,7 @@ Form III {فَاعَلَ} suggests opposition or participation: {شَارَكَ}
 
 ## What is not literal translation
 
-None of these forms is rendered by calculation. One root can generate verbs whose exact sense has to be memorised, and the vocalisation {َ} {ِ} {ُ} {ْ} belongs to the pattern rather than being ornament. That is why context and the full list of forms are safer than guessing from the root's meaning.
+None of these forms is rendered by calculation. One root can generate verbs whose exact sense has to be memorised, and the vocalisation {ـَ} {ـِ} {ـُ} {ـْ} belongs to the pattern rather than being ornament. That is why context and the full list of forms are safer than guessing from the root's meaning.
 
 ## Reading criterion
 

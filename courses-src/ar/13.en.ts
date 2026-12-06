@@ -19,7 +19,7 @@ The structure reverses: the unit comes first, the ten after, and the noun stays 
 
 ## Above a hundred
 
-{mِائَة} and {أَلْف} are indeclinable and require no gender change. From two hundred on, agreement returns: {مِائَتَانِ} is the dual, and {مِائَةٌ وَثَلَاثُونَ} keeps unit and ten apart.
+{مِائَة} and {أَلْف} are indeclinable and require no gender change. From two hundred on, agreement returns: {مِائَتَانِ} is the dual, and {مِائَةٌ وَثَلَاثُونَ} keeps unit and ten apart.
 
 ## Reading criterion
 

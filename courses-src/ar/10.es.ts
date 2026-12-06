@@ -11,7 +11,7 @@ La raíz {ك-ت-ب} produce formas nominales que se distinguen por la vocalizaci
 
 ## Si el participio describe o nombra
 
-{kَاتِب} seguido de artículo y concordancia funciona como sustantivo: {الكَاتِبُ} es «el escriba». Seguido de un sustantivo, funciona como adjetivo: {كَاتِبٌ عَالِمٌ} es «escriba sabio». Lo mismo vale para {مَكْتُوب} en {كَلِمَةٌ مَكْتُوبَةٌ} y para {عِلْمٌ عَمِيقٌ}.
+{كَاتِب} seguido de artículo y concordancia funciona como sustantivo: {الكَاتِبُ} es «el escriba». Seguido de un sustantivo, funciona como adjetivo: {كَاتِبٌ عَالِمٌ} es «escriba sabio». Lo mismo vale para {مَكْتُوب} en {كَلِمَةٌ مَكْتُوبَةٌ} y para {عِلْمٌ عَمِيقٌ}.
 
 ## El tiempo que el participio no tiene
 

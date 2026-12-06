@@ -29,7 +29,7 @@ El plural regular femenino esconde el caso. {مُعَلِّمَاتٌ} es nomina
 
 Lo mismo pasa con el plural de {أَفْعَال}: {رِجَالٌ}, {رِجَالٍ}, {رِجَالٍ}. Y con el plural regular masculino, que al menos distingue el nominativo {ـُونَ} del resto.
 
-La lista más corta es la de los diptotos. Son pocas palabras, casi todas nombre propio o nombre de lugar: {أَحْمَدٌ}, {مَسْجِدٌ}, {هِنْدٌ}, {دِينَارٌ}. Cambian la vocal final por {ٍ} en el genitivo y la suprimen en el acusativo: {رَأَيْتُ أَحْمَدٍ}, {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}. Quien no sepa que la lista existe va a leer {فِي مَسَاجِدَ} como un error de copia.
+La lista más corta es la de los diptotos. Son pocas palabras, casi todas nombre propio o nombre de lugar: {أَحْمَدٌ}, {مَسْجِدٌ}, {هِنْدٌ}, {دِينَارٌ}. Cambian la vocal final por {ـٍ} en el genitivo y la suprimen en el acusativo: {رَأَيْتُ أَحْمَدٍ}, {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}. Quien no sepa que la lista existe va a leer {فِي مَسَاجِدَ} como un error de copia.
 
 ## Criterio de lectura
 
@@ -117,7 +117,7 @@ Empiece por el verbo y siga desde ahí. En {كَذَا بَحُبُّ اللَّ
     {
       n: '5',
       text: T(
-        'Los diptotos cambian la vocal final por {ٍ} en el genitivo y la suprimen en el acusativo: {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}.',
+        'Los diptotos cambian la vocal final por {ـٍ} en el genitivo y la suprimen en el acusativo: {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}.',
       ),
     },
   ],

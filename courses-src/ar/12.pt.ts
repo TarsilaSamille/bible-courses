@@ -15,7 +15,7 @@ O substantivo perde a forma indefinida e recebe o genitivo, visível tanto no su
 
 ## {مَعَ} e os pronomes
 
-{mَعَ} significa "com", mas com pronomes admite duas formas: {مَعَنَا}, {مَعَهُ} (acusativo) e {مَعِى}, {مَعَهُ} (genitivo) conforme a posição. Trate {مَعَ} como duas preposições distintas e a análise fica segura. O mesmo vale para {حَاشَا} e {خِلَافَ}, que pedem o genitivo.
+{مَعَ} significa "com", mas com pronomes admite duas formas: {مَعَنَا}, {مَعَهُ} (acusativo) e {مَعِى}, {مَعَهُ} (genitivo) conforme a posição. Trate {مَعَ} como duas preposições distintas e a análise fica segura. O mesmo vale para {حَاشَا} e {خِلَافَ}, que pedem o genitivo.
 
 ## Critério de leitura
 

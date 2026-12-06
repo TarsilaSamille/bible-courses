@@ -63,7 +63,7 @@ In {فِي بَدْءِ خَلْقِ السَّمَاوَاتِ وَالْأَر
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Complete the name of the mark for a doubled consonant: ___َدَّة'),
+      prompt: T('Complete the name of the mark for a doubled consonant: ___ـَدَّة'),
       answer: 'شَ',
       hint: T('It is the w-shaped sign placed above the consonant.'),
     },

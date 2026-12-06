@@ -69,7 +69,7 @@ Look for {ـانِ} and {ـين} before translating any noun. In {أَخَاهُ
     {
       kind: 'fill',
       prompt: T('Complete the dual in the nominative: "two books" is {كِتَاب___}'),
-      answer: 'َانِ',
+      answer: 'ـَانِ',
       hint: T('The dual adds two letters to the noun.'),
     },
     {

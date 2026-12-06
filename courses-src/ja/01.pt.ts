@@ -16,7 +16,7 @@ Uma página de japonês parece um muro de caracteres, mas não é: quase todo o 
 
 ## O que a caligrafia esconde
 
-Um kanji é uma palavra, como no mandarim, e a diferença é que aqui ele carrega a etymologia à vista. {水} é "água" e também o componente de qualquer palavra que tenha a ver com água ou com rio. Reconhecer o componente é o que faz o vocabulário crescer.
+Um kanji é uma palavra, como no mandarim, e a diferença é que aqui ele carrega a etimologia à vista. {水} é "água" e também o componente de qualquer palavra que tenha a ver com água ou com rio. Reconhecer o componente é o que faz o vocabulário crescer.
 
 E o kanji guarda a parte gramatical: {食} significa "comer" e vira sufixo que significa "refeição", como {朝食} "café da manhã" e {昼食} "almoço". Um leitor que conhece {食} adivinha as duas palavras.
 
@@ -51,7 +51,7 @@ A pontuação japonesa também é outra. O japonês usa {、} e {。}, e muitos 
     {
       n: '3',
       text: T(
-        'Kanji é palavra com a etymologia à vista: {水} "água" reaparece em tudo que tem água.',
+        'Kanji é palavra com a etimologia à vista: {水} "água" reaparece em tudo que tem água.',
       ),
     },
     {
@@ -89,7 +89,7 @@ A pontuação japonesa também é outra. O japonês usa {、} e {。}, e muitos 
       rows: [
         [T('hiragana'), T('{の}'), T('gramática e tudo que é comum')],
         [T('katakana'), T('{ノ}'), T('estrangeiro, nome próprio, ênfase')],
-        [T('kanji'), T('{水}'), T('o conteúdo, e a etymologia à vista')],
+        [T('kanji'), T('{水}'), T('o conteúdo, e a etimologia à vista')],
       ],
     },
     {

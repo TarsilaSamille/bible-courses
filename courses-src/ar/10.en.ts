@@ -11,7 +11,7 @@ The root {ك-ت-ب} produces nominal forms distinguished by vocalisation rather 
 
 ## Whether a participle describes or names
 
-{kَاتِب} followed by an article and agreement works as a noun: {الكَاتِبُ} is "the scribe". Followed by a noun, it works as an adjective: {كَاتِبٌ عَالِمٌ} is "a learned scribe". The same holds for {مَكْتُوب} in {كَلِمَةٌ مَكْتُوبَةٌ} and for {عِلْمٌ عَمِيقٌ}.
+{كَاتِب} followed by an article and agreement works as a noun: {الكَاتِبُ} is "the scribe". Followed by a noun, it works as an adjective: {كَاتِبٌ عَالِمٌ} is "a learned scribe". The same holds for {مَكْتُوب} in {كَلِمَةٌ مَكْتُوبَةٌ} and for {عِلْمٌ عَمِيقٌ}.
 
 ## The tense a participle does not have
 

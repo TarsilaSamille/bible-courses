@@ -69,7 +69,7 @@ Leia primeiro o esqueleto consonantal da palavra e depois as vogais. Ao encontra
       kind: 'fill',
       prompt: T('Escreva as 28 letras fundamentais na ordem padrão.'),
       answer: 'ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي',
-      hint: T('Comemce por ا e termine por ي.'),
+      hint: T('Comece por ا e termine por ي.'),
     },
     {
       kind: 'match',
@@ -83,7 +83,7 @@ Leia primeiro o esqueleto consonantal da palavra e depois as vogais. Ao encontra
     },
     {
       kind: 'choose',
-      prompt: T('Qual sinal indica a vocal i?'),
+      prompt: T('Qual sinal indica a vogal i?'),
       options: [T('fatha'), T('kasra'), T('ḍamma'), T('sukūn')],
       answer: 1,
     },
@@ -91,7 +91,7 @@ Leia primeiro o esqueleto consonantal da palavra e depois as vogais. Ao encontra
   rules: [
     { n: '1', text: T('A direção de leitura é da direita para a esquerda.') },
     { n: '2', text: T('Seis letras — ا د ذ ر ز و — só se ligam à letra precedente.') },
-    { n: '3', text: T('As vogais breves se escrevem com fatha َ, kasra ِ e ḍamma ُ.') },
+    { n: '3', text: T('As vogais breves se escrevem com fatha ـَ, kasra ـِ e ḍamma ـُ.') },
   ],
   notes: [
     {
@@ -109,13 +109,13 @@ Leia primeiro o esqueleto consonantal da palavra e depois as vogais. Ao encontra
       caption: T('Letras e sons'),
       head: [T('Grupo'), T('Letras'), T('Notas')],
       rows: [
-        ['alif, wāw, yāʾ', 'ا و ي', 'Não formam por si só sílaba aberta'],
+        ['alif, wāw, yāʾ', 'ا و ي', T('Não formam por si só sílaba aberta')],
         [
-          'consonantes aspiradas',
+          T('consoantes'),
           'ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه',
-          'Permitem sílabas fechadas',
+          T('Permitem sílabas fechadas'),
         ],
-        ['hamza', 'ء أ إ ؤ ئ', 'Indica som de vogal ou consoante glotal'],
+        ['hamza', 'ء أ إ ؤ ئ', T('Indica som de vogal ou consoante glotal')],
       ],
     },
   ],
