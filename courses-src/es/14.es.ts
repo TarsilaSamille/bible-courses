@@ -34,11 +34,10 @@ export default {
   vocab: [
     V('soy', 'ser', 'soy (¡esencia!)'),
     V('estoy', 'estar', 'estoy (¡estado!)'),
-    V('es', 'ser', 'es (¡esencia!)'),
+    V('es', 'ser', 'es (¡esencia!; 1 Jn 4:8)'),
     V('está', 'estar', 'está (¡estado!)'),
     V('Son las tres', 'ser', 'son las tres'),
     V('están orando', 'estar', 'están orando (¡gerundio!)'),
-    V('es', 'ser', 'es (1 Jn 4.8)'),
   ],
   exercise: {
     kind: 'choose',
@@ -101,7 +100,7 @@ export default {
   examples: [
     { text: '{Dios es amor}', gloss: T('Dios es amor (¡esencia! 1 Jn 4.8).') },
     { text: '{Dios está con nosotros}', gloss: T('Dios está con nosotros (¡presencia!)') },
-    { text: '¿Dónde estás?}', gloss: T('¿Dónde estás? (Gn 3.9)') },
+    { text: '{¿Dónde estás?}', gloss: T('¿Dónde estás? (Gn 3.9)') },
     { text: '{Están orando}', gloss: T('Están orando (acción en curso).') },
   ],
   tables: [

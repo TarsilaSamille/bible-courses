@@ -79,7 +79,7 @@ El adverbio es la forma que no se flexiona; se forma borrando la terminación de
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Convierte el adjetivo en adverbio: {Die Tür ist ___ (offen).'),
+      prompt: T('Convierte el adjetivo en adverbio: {Die Tür ist ___ (offen)}'),
       answer: 'offen',
       hint: T('El adverbio pierde la terminación: {offen} se queda {offen}, sin la {e} final.'),
     },

@@ -4600,9 +4600,9 @@
           "form": "مِنْ",
           "lemma": "من",
           "lang": "ar",
-          "pt": "de; desde",
-          "en": "from; of",
-          "es": "de; desde"
+          "pt": "de; desde; a partir de",
+          "en": "from; of; starting from",
+          "es": "de; desde; a partir de"
         },
         {
           "form": "إِلَى",
@@ -4619,14 +4619,6 @@
           "pt": "sobre; sobre",
           "en": "on; upon",
           "es": "sobre; sobre"
-        },
-        {
-          "form": "مِنْ",
-          "lemma": "من",
-          "lang": "ar",
-          "pt": "apartir de",
-          "en": "from",
-          "es": "a partir de"
         },
         {
           "form": "بِاسْمِ",
@@ -18194,5 +18186,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g79dda3c4"
+  "contentVersion": "1.0.0+g68866d8c"
 }

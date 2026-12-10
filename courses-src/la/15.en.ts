@@ -62,7 +62,7 @@ The genitive relative is so productive that the Vulgate uses it in fixed express
 
 ## Reading
 
-{Ecce {agnus Dei} — or {Ecce {agnus Dei, qui {tollit} peccata mundi}} «Behold the Lamb of God, who takes away the sin of the world» (John 1:29) — the relative {qui} repeats the masculine gender of {agnus}, and its accusative {tollit} is the object of the verb. The whole second clause, {qui tollit peccata mundi}, is what can be deleted: John’s scene works without the relative.
+{Ecce {agnus Dei} — or {Ecce {agnus Dei, qui {tollit} peccata mundi}}} «Behold the Lamb of God, who takes away the sin of the world» (John 1:29) — the relative {qui} repeats the masculine gender of {agnus}, and its accusative {tollit} is the object of the verb. The whole second clause, {qui tollit peccata mundi}, is what can be deleted: John’s scene works without the relative.
 
 {Unus {ex} vobis} «one of you» — {ex} plus the genitive {vobīs} «of you» is the formula of choice, and {ex} plus ablative is origin: {ex {Domīnō}} «from the Lord».
 

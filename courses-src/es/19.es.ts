@@ -111,7 +111,7 @@ Ej.: {Ven y sígueme} «ven y sígueme» (Mt 19.21) · {Sea la luz} «sea la luz
     {
       label: T('El tú de cortesía'),
       text: T(
-        'Tras un sustantivo, {tú} deja de sonar directo y pasa a tratamiento: {Jesús te ama, dirigido a Dios en el Padrenuestro. El imperativo con usted es siempre de {tú}.',
+        'Tras un sustantivo, {tú} deja de sonar directo y pasa a tratamiento: {Jesús te ama}, dirigido a Dios en el Padrenuestro. El imperativo con usted es siempre de {tú}.',
       ),
     },
   ],

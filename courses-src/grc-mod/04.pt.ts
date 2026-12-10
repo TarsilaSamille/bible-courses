@@ -15,10 +15,9 @@ No confundas έχω con εἰμί del koiné: ambos proceden de verbos distintos
   vocab: [
     V('είμαι', 'είμαι', 'sou; estou'),
     V('είσαι', 'είμαι', 'és; estás'),
-    V('είναι', 'είμαι', 'é; está'),
+    V('είναι', 'είμαι', 'é; está; são; estão'),
     V('είμαστε', 'είμαι', 'somos; estamos'),
     V('είστε', 'είμαι', 'sois; estais'),
-    V('είναι', 'είμαι', 'são; estão'),
     V('έχω', 'έχω', 'tenho'),
     V('έχει', 'έχω', 'tem'),
     V('έχουν', 'έχω', 'têm'),

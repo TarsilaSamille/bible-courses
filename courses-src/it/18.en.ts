@@ -13,7 +13,7 @@ Then there is the other group, the ones that look irregular and are not: {cameri
 
 ## Where the plural does not change at all
 
-Some nouns accept no plural at all, and the form stays the same forever: {la città} → **le città**, {la specie} → **le specie**, {la serie} → **le serie**, {il bar} → **i bar**, {il cor} → **i cor}, which also admits the more literary {i cuori}. None of them gives the gender away in the ending, because there is no new ending: whoever sees {le città} knows it is feminine from the article, and whoever sees {i bar} knows it is masculine for the same reason.
+Some nouns accept no plural at all, and the form stays the same forever: {la città} → **le città**, {la specie} → **le specie**, {la serie} → **le serie**, {il bar} → **i bar**, {il cor} → **{i cor}**, which also admits the more literary {i cuori}. None of them gives the gender away in the ending, because there is no new ending: whoever sees {le città} knows it is feminine from the article, and whoever sees {i bar} knows it is masculine for the same reason.
 
 ## In the Bible
 

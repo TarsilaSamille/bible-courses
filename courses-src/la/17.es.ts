@@ -183,7 +183,7 @@ El latín no usa «que»: usa AcI. Después de un verbo de decir, saber, querer 
   notes: [
     {
       label: T('El AcI no es una oración, es la ausencia de una oración.'),
-      text: T(`Fíjate en lo que el latín **no** hace: no repite el sujeto. En {Dīcit {Petrus} {Paulus} {venīre}}, tienes {Petrus} y {Paulus} en acusativo porque ambos hacen el verbo. Un sustantivo que ejecuta el infinitivo es el sujeto — y eso vale incluso cuando el sustantivo está dentro del AcI: {putāre {sē} {sapientem esse} «pensar que él es sabio».
+      text: T(`Fíjate en lo que el latín **no** hace: no repite el sujeto. En {Dīcit {Petrus} {Paulus} {venīre}}, tienes {Petrus} y {Paulus} en acusativo porque ambos hacen el verbo. Un sustantivo que ejecuta el infinitivo es el sujeto — y eso vale incluso cuando el sustantivo está dentro del AcI: {putāre {sē} {sapientem esse}} «pensar que él es sabio».
 
 Eso explica por qué el latín prácticamente no tiene oraciones indirectas con sujeto propio. La Vulgata casi siempre escribe {ut} más subjuntivo cuando hace falta el sujeto, y reserva el AcI para cuando el sujeto ya está en acusativo por otro motivo. El griego, en cambio, tiene oraciones de infinitivo con sujeto expreso, y por eso traducir del griego al latín exige una decisión en casi cada oración.`),
     },

@@ -7,7 +7,7 @@ export default {
   section: T('Primeiros textos e partículas'),
   body: C(`## A possessed phrase em duas letras
 
-O hebraico não tem {de} nem pronomes possessivos}: cola um **sufixo** no fim da palavra (Gesenius §91-103). Em {סוּסִי} «meu cavalo», o {־ִי} final é o pronome eu. A vantagem é a brevidade — duas letras em vez de uma palavra inteira —; a vantagem estatística é enorme: cerca de um terço das palavras do Tanakh termina assim.
+O hebraico não tem {de} nem {pronomes possessivos}: cola um **sufixo** no fim da palavra (Gesenius §91-103). Em {סוּסִי} «meu cavalo», o {־ִי} final é o pronome eu. A vantagem é a brevidade — duas letras em vez de uma palavra inteira —; a vantagem estatística é enorme: cerca de um terço das palavras do Tanakh termina assim.
 
 Os sufixos se juntam a três coisas: ao **substantivo** (posse), ao **verbo** (objeto direto) e à **preposição** (também objeto). São os mesmos dez.
 

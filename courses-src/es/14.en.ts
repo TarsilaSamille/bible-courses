@@ -36,11 +36,10 @@ Ex.: {¿Dónde estás?} "where art thou?" (Gen 3:9).`),
   vocab: [
     V('soy', 'ser', 'I am (essence!)'),
     V('estoy', 'estar', 'I am (state!)'),
-    V('es', 'ser', 'is (essence!)'),
+    V('es', 'ser', 'is (essence; 1 John 4:8)'),
     V('está', 'estar', 'is (state!)'),
     V('Son las tres', 'ser', "it's three o'clock"),
     V('están orando', 'estar', 'they are praying (gerund!)'),
-    V('es', 'ser', 'is (1 John 4:8)'),
   ],
   exercise: {
     kind: 'choose',
@@ -103,7 +102,7 @@ Ex.: {¿Dónde estás?} "where art thou?" (Gen 3:9).`),
   examples: [
     { text: '{Dios es amor}', gloss: T('God is love — essence! (1 John 4:8).') },
     { text: '{Dios está con nosotros}', gloss: T('God is with us — presence!') },
-    { text: '¿Dónde estás?}', gloss: T('Where art thou? (Gen 3:9).') },
+    { text: '{¿Dónde estás?}', gloss: T('Where art thou? (Gen 3:9).') },
     { text: '{Están orando}', gloss: T('They are praying (action in progress).') },
   ],
   tables: [

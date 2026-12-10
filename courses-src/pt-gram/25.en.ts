@@ -174,8 +174,8 @@ export default {
       caption: T('Registers and what each one expects'),
       head: [T('Registro'), T('Pessoa'), T('Tratamento'), T('Exemplo')],
       rows: [
-        [T('{coloquial}'), T('intima'), T('{tu}'), T('Ei, vem cá}')],
-        [T('{familiar}'), T('família'), T('{você}'), T('Vemhere,}')],
+        [T('{colloquial}'), T('intimate'), T('{tu}'), T('{Ei, vem cá!}')],
+        [T('{familiar}'), T('family'), T('{você}'), T('{Vem aqui!}')],
         [T('{formal}'), T('instituição'), T('{você}'), T('Solicito a presença')],
         [T('{literário}'), T('texto antigo'), T('{tu} ou {vós}'), T('Amigo, chamado Senhor')],
       ],

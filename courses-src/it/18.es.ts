@@ -13,7 +13,7 @@ Después está el otro grupo, el de los que parecen irregulares y no lo son: {ca
 
 ## Donde el plural no cambia absolutamente nada
 
-Hay sustantivos que no aceptan plural ninguno, y la forma se queda igual para siempre: {la città} → **le città**, {la specie} → **le specie**, {la serie} → **le serie**, {il bar} → **i bar**, {il cor} → **i cor}, que también admite la forma más culto {i cuori}. Ninguno denuncia el género en la terminación, porque no hay terminación nueva: quien ve {le città} sabe que es femenino por el artículo, y quien ve {i bar} sabe que es masculino por lo mismo.
+Hay sustantivos que no aceptan plural ninguno, y la forma se queda igual para siempre: {la città} → **le città**, {la specie} → **le specie**, {la serie} → **le serie**, {il bar} → **i bar**, {il cor} → **{i cor}**, que también admite la forma más culto {i cuori}. Ninguno denuncia el género en la terminación, porque no hay terminación nueva: quien ve {le città} sabe que es femenino por el artículo, y quien ve {i bar} sabe que es masculino por lo mismo.
 
 ## En la Biblia
 

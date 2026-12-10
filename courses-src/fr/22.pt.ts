@@ -57,7 +57,7 @@ E há uma sutileza histórica: o passé simple é a terminação de um tempo que
 
 ## Aplicação: o texto
 
-Leia {Le Verbe s’est fait chair} «O Verbo se fez carne» (João 1:14): passiva de {se faire}, com {est} no presente. Leia {Il a été jeté dans la prison} «foi jogado na prisão}: passé composé passiva com {été} + participio. Leia {La parole est devenue chair}: presente com sentido de fato consumado
+Leia {Le Verbe s’est fait chair} «O Verbo se fez carne» (João 1:14): passiva de {se faire}, com {est} no presente. Leia {Il a été jeté dans la prison} «foi jogado na prisão»: passé composé passiva com {été} + participio. Leia {La parole est devenue chair}: presente com sentido de fato consumado
 
 A Escritura francesa antiga prefere sistematicamente o **passado** para os fatos consumados: {Il est ressuscité}, {Il a été crucifié}, {Elle a été prise}. O presente French ({est ressuscité}) é uma leitura comodista de cada génération para o presente.`),
   vocab: [

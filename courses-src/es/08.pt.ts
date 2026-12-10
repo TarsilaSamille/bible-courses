@@ -102,7 +102,7 @@ Bíblico: {buenas nuevas} «boas-novas» (o evangelho) · {gran mandamiento} «o
     {
       label: T('Concordância dupla'),
       text: T(
-        'Quando o substantivo é plural, o adjetivo concorde em gênero e número com cada elemento: {las casas blancas}. Com dois adjetivos de classes diferentes, o primeiro fica no singular e o segundo no plural: {veja o padrão na lição 22.',
+        'Quando o substantivo é plural, o adjetivo concorde em gênero e número com cada elemento: {las casas blancas}. Com dois adjetivos de classes diferentes, o primeiro fica no singular e o segundo no plural: {veja o padrão na lição 22}.',
       ),
     },
   ],

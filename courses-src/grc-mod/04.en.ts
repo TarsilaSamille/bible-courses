@@ -15,10 +15,9 @@ Do not confuse έχω with Koine εἰμί: they come from different verbs, even
   vocab: [
     V('είμαι', 'είμαι', 'I am'),
     V('είσαι', 'είμαι', 'you are'),
-    V('είναι', 'είμαι', 'is; is'),
+    V('είναι', 'είμαι', 'is; are'),
     V('είμαστε', 'είμαι', 'we are'),
     V('είστε', 'είμαι', 'you are'),
-    V('είναι', 'είμαι', 'they are'),
     V('έχω', 'έχω', 'I have'),
     V('έχει', 'έχω', 'he/she has'),
     V('έχουν', 'έχω', 'they have'),

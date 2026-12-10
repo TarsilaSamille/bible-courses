@@ -117,7 +117,7 @@ Ej.: {Salió de Galilea} «salió de Galilea» — el demostrativo geográfico q
     { text: '{Este es mi Hijo, el amado}', gloss: T('Este es mi Hijo, el amado (Mt 3.17).') },
     { text: '{en esto conoced}', gloss: T('En esto conoced (1 Jn 4.2 — esto = medio).') },
     { text: '{por eso}', gloss: T('Por eso (neutro corto).') },
-    { text: '¿Qué es esto?}', gloss: T('¿Qué es esto? (Gn 3.9)') },
+    { text: '{¿Qué es esto?}', gloss: T('¿Qué es esto? (Gn 3.9)') },
   ],
   tables: [
     {

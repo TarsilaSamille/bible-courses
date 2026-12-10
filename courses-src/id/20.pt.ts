@@ -101,7 +101,7 @@ A passagem da multiplicação em {Matius 14:19} acrescenta o que faltava: o verb
     {
       label: T('Numeral nominalizado'),
       text: T(
-        'Com {-nya} o numeral deixa de contar e passa a retomar o conjunto: {doanya} «os dois», {seribunya» «os mil». É a forma mais curta que existe para dizer «quantos» e ao mesmo tempo «todos eles».',
+        'Com {-nya} o numeral deixa de contar e passa a retomar o conjunto: {doanya} «os dois», {seribunya}» «os mil». É a forma mais curta que existe para dizer «quantos» e ao mesmo tempo «todos eles».',
       ),
     },
     {

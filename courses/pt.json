@@ -4452,7 +4452,7 @@
             "es": "El griego también tiene futuro"
           },
           "text": {
-            "pt": "O grego tem {μέλλω} mais infinitivo ({μέλλω λέγειν}, “está para dizer”) e um futuro verbal próprio ({λέψω). O português biblical prefere o futuro sintético ({digo}, {farei}) onde o grego usava {μέλλω}.",
+            "pt": "O grego tem {μέλλω} mais infinitivo ({μέλλω λέγειν}, “está para dizer”) e um futuro verbal próprio ({λέψω}). O português biblical prefere o futuro sintético ({digo}, {farei}) onde o grego usava {μέλλω}.",
             "en": "Greek has {μέλλω} plus infinitive ({μέλλω λέγειν}, “is about to say”) and its own verbal future ({λέψω}). Biblical Portuguese prefers the synthetic future ({digo}, {farei}) where Greek used {μέλλω}.",
             "es": "El griego tiene {μέλλω} más infinitivo ({μέλλω λέγειν}, «está para decir») y un futuro verbal propio ({λέψω}). El portugués bíblico prefiere el futuro sintético ({digo}, {farei}) donde el griego usaba {μέλλω}."
           }
@@ -16140,5 +16140,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g7929e0fa"
+  "contentVersion": "1.0.0+g2b4a71c7"
 }

@@ -190,7 +190,7 @@ O Credo é uma demonstração de que o francês pode carregar peso teológico se
   notes: [
     {
       label: T('O Credo em três línguas'),
-      text: T(`A fórmula latina *{credo in unum Deum, Patrem omnipotentem, creatorem caeli et terrae}* deixou pegado o padrão que todas as línguas ocidentais copiam: **verbo de crer + preposição + artigo + substantivo**. O português diz «creio em um só Deus»; o espanhol «creo en un solo Dios»; o francês diz {Je crois en Dieu} — e a preposição {en} vem, literalmente, do {«}in»} latino.
+      text: T(`A fórmula latina *{credo in unum Deum, Patrem omnipotentem, creatorem caeli et terrae}* deixou pegado o padrão que todas as línguas ocidentais copiam: **verbo de crer + preposição + artigo + substantivo**. O português diz «creio em um só Deus»; o espanhol «creo en un solo Dios»; o francês diz {Je crois en Dieu} — e a preposição {en} vem, literalmente, do «in» latino.
 
 A tradução francesa do Credo adotado é Niceia-Constantinopla (381 d.C.), e por isso mantém {descendu aux enfers} e {la rémission des péchés} — que o Credo de Niceia original não tinha, e que a Igreja do Ocidente acrescentou no Concílio de Constança.`),
     },

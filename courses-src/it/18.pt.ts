@@ -13,7 +13,7 @@ Depois há o outro grupo, o dos que parecem irregulares e não são: {cameriere}
 
 ## Onde o plural não muda absolutamente nada
 
-Há substantivos que não aceitam plural nenhum, e a forma fica igual para sempre: {la città} → {le città}, {la specie} → {le specie}, {la serie} → {le serie}, {il bar} → {i bar}, {il cor} → **i cor}, que também admite a forma mais culto {i cuori}. Nenhum deles denuncia o gênero na terminação, porque não há terminação nova: quem vê {le città} sabe que é feminino pelo artigo, e quem vê {i bar} sabe que é masculino pelo mesmo motivo.
+Há substantivos que não aceitam plural nenhum, e a forma fica igual para sempre: {la città} → {le città}, {la specie} → {le specie}, {la serie} → {le serie}, {il bar} → {i bar}, {il cor} → **{i cor}**, que também admite a forma mais culto {i cuori}. Nenhum deles denuncia o gênero na terminação, porque não há terminação nova: quem vê {le città} sabe que é feminino pelo artigo, e quem vê {i bar} sabe que é masculino pelo mesmo motivo.
 
 ## Na Bíblia
 

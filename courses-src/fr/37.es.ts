@@ -52,7 +52,7 @@ La Segond dice {près des eaux paisibles}; la versión literal dice **{auprès d
 
 ## {à cause de son nom}
 
-La preposición compuesta {à cause de} es un **todo fijo}: *à cause du nom* no se dice nunca. Y la {de} queda congelada dentro de la locución, como en {au lieu de}, {en faveur de}, {à la suite de}. Todas admiten un sintagma entero detrás: {à cause de son nom}, {au lieu de la mort}.
+La preposición compuesta {à cause de} es un **{todo fijo}**: *à cause du nom* no se dice nunca. Y la {de} queda congelada dentro de la locución, como en {au lieu de}, {en faveur de}, {à la suite de}. Todas admiten un sintagma entero detrás: {à cause de son nom}, {au lieu de la mort}.
 
 ## {Si je marche dans la vallée de l'ombre de la mort}
 

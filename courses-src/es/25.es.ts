@@ -97,8 +97,8 @@ Ej.: {Dios le bendiga} «Dios le bendiga» (formal) frente a {Dios te bendiga} �
     },
   ],
   examples: [
-    { text: '¿Cómo estás?}', gloss: T('¿Cómo estás? (informal, entre amigos).') },
-    { text: '¿Cómo está usted?}', gloss: T('¿Cómo está usted? (formal).') },
+    { text: '{¿Cómo estás?}', gloss: T('¿Cómo estás? (informal, entre amigos).') },
+    { text: '{¿Cómo está usted?}', gloss: T('¿Cómo está usted? (formal).') },
     { text: '{Dios le bendiga}', gloss: T('Dios le bendiga (formal — le).') },
     { text: '{vos hablás}', gloss: T('Vos hablás (voseo rioplatense).') },
   ],

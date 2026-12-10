@@ -57,7 +57,7 @@ The rest of the verse uses {akan} plus a verb, and the text settles the last par
 And the clause just before it, {Janganlah kamu cemas tentang hidup}, has the same construction. Two prohibitions, two {janganlah}, and not one ordinary negation on the way. A reader who knows the system reads both sentences without effort; one who does not looks for the word "not" and does not find it.`),
   vocab: [
     V('tidak', 'tidak', 'not (verb)'),
-    V('bukan', 'bukan', 'not (copula, noun)'),
+    V('bukan', 'bukan', 'not (with a noun, including questions)'),
     V('jangan', 'jangan', 'do not (prohibition)'),
     V('belum', 'belum', 'not yet'),
     V('sudah', 'sudah', 'already'),
@@ -72,7 +72,6 @@ And the clause just before it, {Janganlah kamu cemas tentang hidup}, has the sam
     V('banyak', 'banyak', 'many'),
     V('sulit', 'sulit', 'difficult'),
     V('benar', 'benar', 'true'),
-    V('bukan', 'bukan', 'not (in a question)'),
     V('datang', 'datang', 'to come'),
   ],
   rules: [

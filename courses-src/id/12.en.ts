@@ -9,7 +9,7 @@ export default {
 
 DIRECT → INDIRECT
 {Isa berkata: “Saya akan datang”} → {Isa berkata bahwa saya akan datang}.
-{Overt {akan} continues to express future time relative to the narrative situation, not necessarily relative to the moment of speech. Spanish may use «dijo que vendría» or «dijo: “vendré”» according to context and viewpoint.
+Overt {akan} continues to express future time relative to the narrative situation, not necessarily relative to the moment of speech. Spanish may use «dijo que vendría» or «dijo: “vendré”» according to context and viewpoint.
 
 {Konon} means “it is said/people say” and introduces unconfirmed report. {Kata orang} “people say” and {kata-kata mereka} “their words” leave content in the background.
 

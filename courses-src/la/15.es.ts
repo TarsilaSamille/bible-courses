@@ -62,7 +62,7 @@ El relativo en genitivo es tan productivo que la Vulgata lo usa en expresiones f
 
 ## Lectura
 
-{Ecce {agnus Dei} — o {Ecce {agnus Dei, qui {tollit} peccata mundi}} «He aquí el Cordero de Dios, que quita el pecado del mundo» (Jn 1:29) — el relativo {qui} repite el género masculino de {agnus}, y su acusativo {tollit} es objeto del verbo. Toda la segunda oración, {qui tollit peccata mundi}, es lo que se puede borrar: la escena de Juan funciona sin el relativo.
+{Ecce {agnus Dei} — o {Ecce {agnus Dei, qui {tollit} peccata mundi}}} «He aquí el Cordero de Dios, que quita el pecado del mundo» (Jn 1:29) — el relativo {qui} repite el género masculino de {agnus}, y su acusativo {tollit} es objeto del verbo. Toda la segunda oración, {qui tollit peccata mundi}, es lo que se puede borrar: la escena de Juan funciona sin el relativo.
 
 {Unus {ex} vobis} «uno de vosotros» — {ex} más el genitivo {vobīs} «de vosotros» es la fórmula de elección, y {ex} más ablativo es procedencia: {ex {Domīnō}} «del Señor».
 

@@ -183,7 +183,7 @@ El Credo demuestra que el francés puede sostener peso teológico sin adjetivos.
     {
       n: '5',
       text: T(
-        'Los sustantivos derivados de verbo por **-eur} son nombres de agente y varían en género: {créateur}, {créatrice}, {blanc}, {blanche}.',
+        'Los sustantivos derivados de verbo por **{-eur}** son nombres de agente y varían en género: {créateur}, {créatrice}, {blanc}, {blanche}.',
       ),
     },
   ],

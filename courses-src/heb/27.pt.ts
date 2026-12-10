@@ -41,7 +41,7 @@ A negação grega também se reparte em duas, como a hebraica: {οὐ} nega o in
 
 Um exemplo para fechar: {וְאַתָּה לֹא יָדַעְתָּ} «e tu não sabes», no fim da resposta que Deus dá a Jeremias depois que o profeta clama. O hebraico tem {לֹא} e o verbo {יָדַעְתָּ}, que é um qatal de 2.ª pessoa. Quem traduz literalmente escreve «e tu não soubeste», e a frase muda de sentido: o latim tardio e o português põem o passado no lugar certo, e a ameaça continua sendo ameaça.`),
   vocab: [
-    V('לֹא', 'לֹא', 'não (com verbo)'),
+    V('לֹא', 'לֹא', 'não (com verbo; a repetição dá ênfase)'),
     V('אֵין', 'אֵין', 'não há, não existe'),
     V('אֵין־לוֹ', 'אֵין', 'ele não tem'),
     V('אֵין־לִי', 'אֵין', 'não tenho'),
@@ -54,7 +54,6 @@ Um exemplo para fechar: {וְאַתָּה לֹא יָדַעְתָּ} «e tu não
     V('אֵין מִשְׁתַּחֲוֶה', 'שׁחה', 'não há quem se curve'),
     V('וְאַתָּה לֹא יָדַעְתָּ', 'ידע', 'e tu não sabes (Jr 33.3)'),
     V('וְהָאָרֶץ הָיְתָה תֹהוּ', 'היה', 'a terra era sem forma (Gn 1.2)'),
-    V('לֹא', 'לֹא', 'não (repetido: negação enfática)'),
   ],
   exercise: {
     kind: 'choose',

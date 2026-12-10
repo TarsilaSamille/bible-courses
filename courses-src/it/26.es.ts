@@ -128,7 +128,7 @@ Clasifica cada palabra por lo que viene detrás: si viene un sustantivo, es {non
     {
       label: T('Cuando la subordinada va primero'),
       text: T(
-        'En «{benché piovesse}, {andammo}», la subordinada ocupa el lugar del sujeto y el verbo principal va en plural, concordando con el sujeto que viene después. Quien escribe «benché piovesse}, {andò}» ha traducido del português palabra por palabra y ha producido una frase que el italiano no tiene.',
+        'En «{benché piovesse}, {andammo}», la subordinada ocupa el lugar del sujeto y el verbo principal va en plural, concordando con el sujeto que viene después. Quien escribe «{benché piovesse}, {andò}» ha traducido del português palabra por palabra y ha producido una frase que el italiano no tiene.',
       ),
     },
   ],

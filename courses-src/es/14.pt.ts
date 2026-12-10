@@ -36,11 +36,10 @@ Ex.: {¿Dónde estás?} «onde estás?» (Gn 3:9 — Deus procura Adão!).`),
   vocab: [
     V('soy', 'ser', 'sou (essência!)'),
     V('estoy', 'estar', 'estou (estado!)'),
-    V('es', 'ser', 'é (essência!)'),
+    V('es', 'ser', 'é (essência; 1 Jo 4:8)'),
     V('está', 'estar', 'está (estado!)'),
     V('Son las tres', 'ser', 'são três horas'),
     V('están orando', 'estar', 'estão orando (gerúndio!)'),
-    V('es', 'ser', 'é (1 Jn 4.8)'),
   ],
   exercise: {
     kind: 'choose',
@@ -103,7 +102,7 @@ Ex.: {¿Dónde estás?} «onde estás?» (Gn 3:9 — Deus procura Adão!).`),
   examples: [
     { text: '{Dios es amor}', gloss: T('Deus é amor — essência! (1 Jn 4.8).') },
     { text: '{Dios está con nosotros}', gloss: T('Deus está conosco — presença!') },
-    { text: '¿Dónde estás?}', gloss: T('Onde estás? (Gn 3:9).') },
+    { text: '{¿Dónde estás?}', gloss: T('Onde estás? (Gn 3:9).') },
     { text: '{Están orando}', gloss: T('Estão orando (ação em curso).') },
   ],
   tables: [

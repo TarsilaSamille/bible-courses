@@ -111,8 +111,8 @@ El marco es idéntico. Cambia el vocabulario: España usa {vosotros} en las preg
     },
   ],
   examples: [
-    { text: '¿Dónde moras?}', gloss: T('¿Dónde moras? (Jn 1.38)') },
-    { text: '¿Qué es la verdad?}', gloss: T('¿Qué es la verdad? (Jn 18.38 — Pilato)') },
+    { text: '{¿Dónde moras?}', gloss: T('¿Dónde moras? (Jn 1.38)') },
+    { text: '{¿Qué es la verdad?}', gloss: T('¿Qué es la verdad? (Jn 18.38 — Pilato)') },
     { text: '{¿Quién dices que soy?}', gloss: T('¿Quién dices que soy? (Mt 16.15)') },
     { text: '{porque Dios lo hizo así}', gloss: T('Porque Dios lo hizo así (¡respuesta, junto!)') },
   ],

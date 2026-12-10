@@ -57,7 +57,7 @@ El resto del versículo usa {akan} más verbo, y el texto resuelve la parte fina
 Y la cláusula inmediatamente anterior, {Janganlah kamu cemas tentang hidup}, tiene la misma construcción. Dos prohibiciones, dos {janganlah}, y ni una negación corriente por el camino. Quien conoce el sistema lee las dos oraciones sin esfuerzo; quien no lo conoce busca la palabra «no» y no la encuentra.`),
   vocab: [
     V('tidak', 'tidak', 'no (verbo)'),
-    V('bukan', 'bukan', 'no (cópula, sustantivo)'),
+    V('bukan', 'bukan', 'no (con sustantivo, también en preguntas)'),
     V('jangan', 'jangan', 'no (prohibición)'),
     V('belum', 'belum', 'todavía no'),
     V('sudah', 'sudah', 'ya'),
@@ -72,7 +72,6 @@ Y la cláusula inmediatamente anterior, {Janganlah kamu cemas tentang hidup}, ti
     V('banyak', 'banyak', 'muchos'),
     V('sulit', 'sulit', 'difícil'),
     V('benar', 'benar', 'cierto'),
-    V('bukan', 'bukan', 'no (en pregunta)'),
     V('datang', 'datang', 'venir'),
   ],
   rules: [

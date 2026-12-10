@@ -56,9 +56,9 @@ Em 1 Timóteo 2,4, qui vult omnes hominēs salvōs fieri et ad cognitionem vēri
 | Forma | Categoria | Sinopse | Exemplo |
 |---|---|---|---|
 | \`{amāre}\` | infinitivo | amar | \`{amāre volō}\` «quero amar» |
-| \`{amandī}\` | gerúndio | de amar | \`{amandī mē miserēre\` |
+| \`{amandī}\` | gerúndio | de amar | \`{amandī mē miserēre}\` |
 | \`{amāns}\` | particípio presente | amando | \`{amāns legit}\` «lendo» |
-| \`{amandus}\` | gerundivo | que deve ser amado | \`{amanda esse\` |
+| \`{amandus}\` | gerundivo | que deve ser amado | \`{amanda esse}\` |
 
 O gerúndio é a peça mais flexível do sistema: substitui um AcI (§16), nomeia a finalidade e, no ablativo absoluto (§17), chega a fazer o papel de predicado de uma oração inteira.`),
   vocab: [

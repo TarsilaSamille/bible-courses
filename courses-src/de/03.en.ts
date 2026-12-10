@@ -14,12 +14,11 @@ It is the ending of the article that reveals the function, not the word order. I
 After a preposition the noun may appear without an article: nach Berlin, bei Maria, zu Hause. In that case the case is marked by the preposition: nach requires the dative, so nach dem Mann and nach dem Kind agree in form although the nouns have different genders.`),
   vocab: [
     V('der', 'der', 'the (masc. nom. sing.)'),
-    V('die', 'die', 'the (fem. nom. sing.)'),
+    V('die', 'die', 'the (fem. nom. sing.; plural, all genders)'),
     V('das', 'das', 'the (neut. nom. sing.)'),
     V('den', 'der', 'the (masc. acc. sing.)'),
     V('dem', 'der', 'to the (masc./neut. dat. sing.)'),
     V('des', 'der', 'of the (masc./neut. gen. sing.)'),
-    V('die', 'die', 'the (plural, all genders)'),
     V('den', 'die', 'the (plural, acc. and dat.)'),
     V('der Vater', 'Vater', 'the father'),
     V('die Mutter', 'Mutter', 'the mother'),

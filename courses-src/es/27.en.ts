@@ -112,7 +112,7 @@ Ex.: {Salió de Galilea} "he came out of Galilee" — the geographical demonstra
     { text: '{Este es mi Hijo, el amado}', gloss: T('This is my Son, the beloved (Matt 3:17).') },
     { text: '{en esto conoced}', gloss: T('Hereby know ye (1 John 4:2 — esto = means).') },
     { text: '{por eso}', gloss: T('Therefore (short neuter).') },
-    { text: '¿Qué es esto?}', gloss: T('What is this? (Gen 3:9).') },
+    { text: '{¿Qué es esto?}', gloss: T('What is this? (Gen 3:9).') },
   ],
   tables: [
     {

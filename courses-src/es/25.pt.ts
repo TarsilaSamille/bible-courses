@@ -97,8 +97,8 @@ Ex.: {Dios le bendiga} «Deus o abençoe» (formal) × {Dios te bendiga} «Deus 
     },
   ],
   examples: [
-    { text: '¿Cómo estás?}', gloss: T('Como estás? (informal, entre amigos).') },
-    { text: '¿Cómo está usted?}', gloss: T('Como está? (formal).') },
+    { text: '{¿Cómo estás?}', gloss: T('Como estás? (informal, entre amigos).') },
+    { text: '{¿Cómo está usted?}', gloss: T('Como está? (formal).') },
     { text: '{Dios le bendiga}', gloss: T('Deus o abençoe (formal — {le}).') },
     { text: '{vos hablás}', gloss: T('Tu falas (voseo rioplatense).') },
   ],

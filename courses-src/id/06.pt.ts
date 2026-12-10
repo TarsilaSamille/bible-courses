@@ -13,7 +13,7 @@ export default {
 
 Redupicação da raiz indica plural ou distributividade: {buku-buku} «livros», {anak-anak} «crianças». Em {berjalan-jalan} «passear» e {berbicara-bicara} «conversar», o efeito é distributivo. Para número diverso, há formas completas: {berbagai-bagi} «variados» e {mana-mana} «todos/todos os tipos».
 
-Comparação: {lebih + adjetivo + daripada} = «mais … que» ({lebih besar daripada» = «maior que»); {paling + adjetivo} = «o mais»; {terbaik} é lexical ou superlativo elícito.`),
+Comparação: {lebih + adjetivo + daripada} = «mais … que» ({lebih besar daripada}» = «maior que»); {paling + adjetivo} = «o mais»; {terbaik} é lexical ou superlativo elícito.`),
   vocab: [
     V('membacakan', 'baca', 'ler para alguém'),
     V('memberikan', 'beri', 'dar'),

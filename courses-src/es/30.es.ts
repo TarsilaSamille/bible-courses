@@ -43,13 +43,12 @@ Varios indefinidos pierden la vocal final ante el sustantivo masculino singular:
 Ej.: {He aquí, yo estoy a la puerta; si alguien oye mi voz y abre la puerta, entraré} «He aquí, yo estoy a la puerta; si alguien oye mi voz y abre la puerta, entraré» (Ap 3.20).`),
   vocab: [
     V('alguien', 'alguien', 'alguien'),
-    V('nadie', 'nadie', 'nadie'),
     V('nada', 'nada', 'nada'),
+    V('nadie', 'nadie', 'nadie (¡negativo absoluto!)'),
     V('todo', 'todo', 'todo'),
     V('algún día', 'alguno', 'algún día (¡apocopla!)'),
     V('cada uno', 'uno', 'cada uno'),
     V('el mismo', 'mismo', 'el mismo'),
-    V('nadie', 'nadie', 'nadie (¡negativo absoluto!)'),
   ],
   exercise: {
     kind: 'choose',

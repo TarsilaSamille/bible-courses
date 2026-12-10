@@ -79,7 +79,7 @@ An adverb is the non-declining form; you make one by deleting the ending of the 
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Turn the adjective into an adverb: {Die Tür ist ___ (offen).'),
+      prompt: T('Turn the adjective into an adverb: {Die Tür ist ___ (offen)}'),
       answer: 'offen',
       hint: T('The adverb drops the ending: {offen} stays {offen}, without the final {e}.'),
     },

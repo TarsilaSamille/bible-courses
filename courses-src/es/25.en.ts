@@ -102,8 +102,8 @@ Ex.: {Dios le bendiga} "God bless you" (formal) vs {Dios te bendiga} (intimate).
     },
   ],
   examples: [
-    { text: '¿Cómo estás?}', gloss: T('How are you? (informal, with friends).') },
-    { text: '¿Cómo está usted?}', gloss: T('How are you? (formal).') },
+    { text: '{¿Cómo estás?}', gloss: T('How are you? (informal, with friends).') },
+    { text: '{¿Cómo está usted?}', gloss: T('How are you? (formal).') },
     { text: '{Dios le bendiga}', gloss: T('God bless you (formal — le).') },
     { text: '{vos hablás}', gloss: T('You speak (Rioplatense voseo).') },
   ],

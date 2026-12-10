@@ -36,7 +36,7 @@ A oração francesa não usa {vous} com Deus. O Padre nosso abre com **{Notre P�
 
 Isso não é arbitrário. O texto bíblico traduz o hebraico do tratamento dirigido a Deus, que é categórico: a posição de tratamento é sempre de 2.ª pessoa. Um **{vous}** em oração soaria estranho, e por isso o leitor francês não o faz.
 
-O interessante acontece nos textos de **narração**, em 3.ª pessoa: **{il leur a parlé}** «ele lhes falou», **{il les a vus}** «ele os viu**. Ali {les} e {leur} são objeto direto e indireto, e confundi-los com {leurs}, o possessivo, é o erro mais comum de quem aprende.
+O interessante acontece nos textos de **narração**, em 3.ª pessoa: **{il leur a parlé}** «ele lhes falou», **{il les a vus}** «ele os viu. Ali {les} e {leur} são objeto direto e indireto, e confundi-los com {leurs}, o possessivo, é o erro mais comum de quem aprende.
 
 ## O essencial
 

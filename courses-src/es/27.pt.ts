@@ -115,7 +115,7 @@ Ex.: {Salió de Galilea} «Saiu da Galiléia» — demoninativo geográfico impl
     { text: '{Este es mi Hijo, el amado}', gloss: T('Este é meu Filho, o amado (Mt 3:17).') },
     { text: '{en esto conoced}', gloss: T('Nisto conhecei (1Jo 4:2 — {esto} = meio).') },
     { text: '{por eso}', gloss: T('Por isso (neutro curto).') },
-    { text: '¿Qué es esto?}', gloss: T('O que é isto? (Gn 3:9).') },
+    { text: '{¿Qué es esto?}', gloss: T('O que é isto? (Gn 3:9).') },
   ],
   tables: [
     {

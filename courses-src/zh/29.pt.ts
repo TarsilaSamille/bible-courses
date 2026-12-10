@@ -30,7 +30,7 @@ Por que o {yī} volta nos centos e não nos dezenas? Porque {shí} como casa nã
 
 A fração do Mandarin é uma palavra só, feita de três peças: o total, {fēn} e a preposição {zhī}. A regra é de ordem, não de sentido.
 
-**O total vem antes e a parte depois: {sān} {fēn} {zhī} {èr} são dois terços.** {sān fēn zhī èr} são dois terços, e não um terço.**
+**O total vem antes e a parte depois: {sān} {fēn} {zhī} {èr} são dois terços.** {sān fēn zhī èr} são dois terços, e não um terço.
 
 A ordem é a mesma da frase inglesa "três partes, das quais duas", e o oposto da do português. O substantivo da parte é {fèn}, e {bàn} é a metade. O que o Mandarin faz com frequência é repetir o total em vez de usar a fração: "metade" é {yī bàn}, não {èr fēn zhī yī}.
 

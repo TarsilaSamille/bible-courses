@@ -19,7 +19,7 @@ Isso significa que a presença de {να} é o sinal, e a ausência é o padrão.
 
 ## να é a única coisa que o aprendiz precisa
 
-{να} introduz a oração que não é fato: {θέλω να μιλήσω}, «quero falar», {πρέπει να φύγω», «tenho de sair». O verbo que segue é o subjuntivo, e a forma é a mesma do futuro sem {θα}: {μιλήσω}, {φύγω}.
+{να} introduz a oração que não é fato: {θέλω να μιλήσω}, «quero falar», {πρέπει να φύγω}», «tenho de sair». O verbo que segue é o subjuntivo, e a forma é a mesma do futuro sem {θα}: {μιλήσω}, {φύγω}.
 
 Duas regras resolvem quase tudo — e a segunda resolve mais que a primeira. A primeira: {να} aparece depois de verbo de vontade, de necessidade e de possibilidade, e a lista é curta. A segunda: o verbo depois de {να} é o aoristo, mesmo quando o verbo principal está no passado, {θέλω να έρθει}, «quero que venha».
 

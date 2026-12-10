@@ -22,7 +22,7 @@ São sete pedidos, e a gramática French distribui-se entre eles: três **subjun
 
 ## {Notre Père qui êtes aux cieux}
 
-Duas coisas num só sintagma. **{Notre}** é um possessivo que age como artigo: não traduz «nosso pai» mas **«o pai que é nosso»**, «o Pai nosso». E **{qui êtes aux cieux}** é uma **oração relativa: o antecedente é {Père} (masculino singular), o relativo {qui} é sujeito de {êtes}, e o verbo sobe para 2.ª pessoa do plural, com o {vous} de Paris — é o único lugar do texto em que a forma de cortesia se cruza com o singular. O efeito é bonito: «Pai que é o nosso, lá em cima».
+Duas coisas num só sintagma. **{Notre}** é um possessivo que age como artigo: não traduz «nosso pai» mas **«o pai que é nosso»**, «o Pai nosso». E **{qui êtes aux cieux}** é uma **oração relativa**: o antecedente é {Père} (masculino singular), o relativo {qui} é sujeito de {êtes}, e o verbo sobe para 2.ª pessoa do plural, com o {vous} de Paris — é o único lugar do texto em que a forma de cortesia se cruza com o singular. O efeito é bonito: «Pai que é o nosso, lá em cima».
 
 {aux cieux} usa {à} + substantivo sem artigo: {à Rome}, {à la maison}, {aux enfants}. A ausência de artigo é obrigatória depois de {à} nas preposições de lugar estático.
 

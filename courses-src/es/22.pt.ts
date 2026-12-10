@@ -16,7 +16,7 @@ export default {
 • Meio: {por Cristo} «por Cristo» · {por la fe} «pela fé».
 • Troca: {por dos denarios} «por dois denários» · {por mí} «por mim».
 • Nome de quem faz a ação, **no sentido de «em nome de»**: {Por Cristo} «por Cristo» (Hb 13:8).
-• Tempo aproximado: {por la mañana} «de manhã» · {por dos años» «durante dois anos».
+• Tempo aproximado: {por la mañana} «de manhã» · {por dos años} «durante dois anos».
 • Movimento atravessado: {por el camino} «pelo caminho».
 
 ## {para} em detalhe

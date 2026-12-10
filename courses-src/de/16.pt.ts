@@ -79,7 +79,7 @@ O advérbio é a forma não flexionada; você o forma apagando a terminação do
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Transforme o adjetivo em advérbio: {Die Tür ist ___ (offen).'),
+      prompt: T('Transforme o adjetivo em advérbio: {Die Tür ist ___ (offen)}'),
       answer: 'offen',
       hint: T('O advérbio perde a terminação: {offen} fica {offen}, sem o {e} final.'),
     },

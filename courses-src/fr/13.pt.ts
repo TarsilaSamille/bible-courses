@@ -63,7 +63,7 @@ Alguns verbos têm um presente próprio, e é preciso aprendê-lo como bloco, se
 
 ## A negação, de uma vez
 
-O {ne} entra antes do verbo e o {pas} depois, involve o verbo inteiro, e o advérbio fica fora: {Je ne comprends pas}, {Je ne parle pas bien français}, {Je n'ai pas compris}, {Il ne voit pas.
+O {ne} entra antes do verbo e o {pas} depois, involve o verbo inteiro, e o advérbio fica fora: {Je ne comprends pas}, {Je ne parle pas bien français}, {Je n'ai pas compris}, {Il ne voit pas}.
 
 Quando o verbo termina em *-s* ou *-x*, o *-s* some no {ne}: {tu ne sais pas} soa [ty ne se pas]. Fora da negação, a forma é {tu sais} [tu se]. O som é o mesmo; muda quem fala.
 
@@ -119,7 +119,7 @@ Três grupos, seis pessoas, uma regra: tire o infinitivo, olhe a terminação, a
     },
     {
       kind: 'choose',
-      prompt: T('Em «{vous dites», o que acontece com o *-s* final?'),
+      prompt: T('Em «{vous dites}» o que acontece com o *-s* final?'),
       options: [
         T('Fala normalmente, como em {nous disons}'),
         T('Cala, por causa da liaison antes de consoante'),

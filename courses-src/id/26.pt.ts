@@ -57,7 +57,7 @@ O resto do versículo usa {akan} mais verbo. A TB resolve a parte final com {aka
 E a frase imediatamente anterior, {Janganlah kamu cemas tentang hidup}, tem a mesma construção. Duas proibições, dois {janganlah}, e nenhuma negação comum pelo caminho. Quem sabe o sistema lê as duas frases sem esforço; quem não sabe procura a palavra «não» e não a encontra.`),
   vocab: [
     V('tidak', 'tidak', 'não (verbo)'),
-    V('bukan', 'bukan', 'não (cópula, nome)'),
+    V('bukan', 'bukan', 'não (com nome, inclusive em perguntas)'),
     V('jangan', 'jangan', 'não (proibição)'),
     V('belum', 'belum', 'ainda não'),
     V('sudah', 'sudah', 'já'),
@@ -72,7 +72,6 @@ E a frase imediatamente anterior, {Janganlah kamu cemas tentang hidup}, tem a me
     V('banyak', 'banyak', 'muitos'),
     V('sulit', 'sulit', 'difícil'),
     V('benar', 'benar', 'verdade'),
-    V('bukan', 'bukan', 'não (na pergunta)'),
     V('datang', 'datang', 'vir'),
   ],
   rules: [

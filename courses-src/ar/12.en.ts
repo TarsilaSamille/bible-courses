@@ -22,10 +22,9 @@ The noun loses the indefinite form and takes the genitive, visible both in a com
 Start from the noun, identify the case from the ending, and only then attach the preposition. If the ending shows a genitive, translate the relation instead of repeating the preposition as a generic "of" — in {مِنَ اللهِ} the preposition is already inside the word.`),
   vocab: [
     V('فِي', 'في', 'in; within'),
-    V('مِنْ', 'من', 'from; of'),
+    V('مِنْ', 'من', 'from; of; starting from'),
     V('إِلَى', 'إلى', 'to; until'),
     V('عَلَى', 'على', 'on; upon'),
-    V('مِنْ', 'من', 'from'),
     V('بِاسْمِ', 'اسم', 'in the name of'),
     V('مَعَ', 'مع', 'with'),
     V('عِنْدَ', 'عند', 'at; with'),

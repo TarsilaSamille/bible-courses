@@ -43,13 +43,12 @@ Vários indefinidos perdem a o final diante de substantivo masculino singular:
 Ex.: {He aquí, yo estoy a la puerta; si alguien oye mi voz y abre la puerta, entraré} «Eis que estou à porta; se alguém ouvir a minha voz e abrir a porta, entrarei» (Ap 3:20).`),
   vocab: [
     V('alguien', 'alguien', 'alguém'),
-    V('nadie', 'nadie', 'ninguém'),
     V('nada', 'nada', 'nada'),
+    V('nadie', 'nadie', 'ninguém (negativo absoluto!)'),
     V('todo', 'todo', 'todo'),
     V('algún día', 'alguno', 'algum dia (apócope!)'),
     V('cada uno', 'uno', 'cada um'),
     V('el mismo', 'mismo', 'o mesmo'),
-    V('nadie', 'nadie', 'ninguém (negativo absoluto!)'),
   ],
   exercise: {
     kind: 'choose',

@@ -138,7 +138,7 @@ Cuando no hay comparación, solo grado: {très grand} «muy grande», {bien meil
     {
       n: '2',
       text: T(
-        "La igualdad se construye con aussi … que: {aussi belle qu'elle} «tan bella como ella». Con que inicial pasa a pour … que: {aussi belle qu'elle pour les yeux». Para la proporción use si … que o tel … que.",
+        "La igualdad se construye con aussi … que: {aussi belle qu'elle} «tan bella como ella». Con que inicial pasa a pour … que: {aussi belle qu'elle pour les yeux}». Para la proporción use si … que o tel … que.",
       ),
     },
     {

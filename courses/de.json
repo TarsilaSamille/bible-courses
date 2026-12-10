@@ -1018,9 +1018,9 @@
           "form": "die",
           "lemma": "die",
           "lang": "de",
-          "pt": "a (fem. nom. sing.)",
-          "en": "the (fem. nom. sing.)",
-          "es": "la (fem. nom. sing.)"
+          "pt": "a (fem. nom. sing.); os/as (plural, todos os gêneros)",
+          "en": "the (fem. nom. sing.; plural, all genders)",
+          "es": "la (fem. nom. sing.); los/las (plural, todos los géneros)"
         },
         {
           "form": "das",
@@ -1053,14 +1053,6 @@
           "pt": "do (masc./neut. gen. sing.)",
           "en": "of the (masc./neut. gen. sing.)",
           "es": "del (masc./neut. gen. sing.)"
-        },
-        {
-          "form": "die",
-          "lemma": "die",
-          "lang": "de",
-          "pt": "os/as (plural, todos os gêneres)",
-          "en": "the (plural, all genders)",
-          "es": "los/las (plural, todos los géneros)"
         },
         {
           "form": "den",
@@ -7936,9 +7928,9 @@
         {
           "kind": "fill",
           "prompt": {
-            "pt": "Transforme o adjetivo em advérbio: {Die Tür ist ___ (offen).",
-            "en": "Turn the adjective into an adverb: {Die Tür ist ___ (offen).",
-            "es": "Convierte el adjetivo en adverbio: {Die Tür ist ___ (offen)."
+            "pt": "Transforme o adjetivo em advérbio: {Die Tür ist ___ (offen)}",
+            "en": "Turn the adjective into an adverb: {Die Tür ist ___ (offen)}",
+            "es": "Convierte el adjetivo en adverbio: {Die Tür ist ___ (offen)}"
           },
           "answer": "offen",
           "hint": {
@@ -20979,5 +20971,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g002a8934"
+  "contentVersion": "1.0.0+g44e5ea08"
 }

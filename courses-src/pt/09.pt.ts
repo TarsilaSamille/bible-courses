@@ -114,7 +114,7 @@ Sempre que ver um verbo no futuro, pergunte: é previsão ou hipótese? Se for h
     {
       label: T('O grego também tem futuro'),
       text: T(
-        'O grego tem {μέλλω} mais infinitivo ({μέλλω λέγειν}, “está para dizer”) e um futuro verbal próprio ({λέψω). O português biblical prefere o futuro sintético ({digo}, {farei}) onde o grego usava {μέλλω}.',
+        'O grego tem {μέλλω} mais infinitivo ({μέλλω λέγειν}, “está para dizer”) e um futuro verbal próprio ({λέψω}). O português biblical prefere o futuro sintético ({digo}, {farei}) onde o grego usava {μέλλω}.',
       ),
     },
   ],

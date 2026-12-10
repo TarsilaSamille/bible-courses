@@ -33,7 +33,7 @@ O {ë} é mais raro, mas segue a mesma lógica: {ë} = [ɛ] aberto, como {è}, e
 
 ## O acento que não é acento: {i} tremido
 
-Não espere encontrar {í} marcando tonicidade. Quando {i} aparece em posição tônica precedida por vogal, os frenchês escrevem {y}: {exil} [ɛɡzil], {pays} [pei] «país», {guyan**e**» [ɡɥijɛn]. A regra é: **vogal + {i} tônico = {y}**. Por isso {vrai} [vʁɛ], {essai} [ɛsɛ], {travail} [tʁavaj], {détail} [deta(j)], {soleil} [sɔlɛj] — e daí, por retroflexão practiced, *«il»* → *«il»* → *«ill»*.
+Não espere encontrar {í} marcando tonicidade. Quando {i} aparece em posição tônica precedida por vogal, os frenchês escrevem {y}: {exil} [ɛɡzil], {pays} [pei] «país», {guyan**e**} [ɡɥijɛn]. A regra é: **vogal + {i} tônico = {y}**. Por isso {vrai} [vʁɛ], {essai} [ɛsɛ], {travail} [tʁavaj], {détail} [deta(j)], {soleil} [sɔlɛj] — e daí, por retroflexão practiced, *«il»* → *«il»* → *«ill»*.
 
 O nome dessa regra é muta cum liquida, e vale para mais que o {i}: em {travail} o {ai} funciona como uma unidade, em {vraiment} o {ai} idem, em {father}…ops, em {faut} o {au} também. Quando dois sons se juntam numa sílaba, o contorno delas desaparece e nasce um som novo.
 

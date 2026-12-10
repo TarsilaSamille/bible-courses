@@ -22,10 +22,9 @@ O substantivo perde a forma indefinida e recebe o genitivo, visível tanto no su
 Comece pelo substantivo, identifique o caso pela terminação e só então associe a preposição. Se a terminação indicar genitivo, traduza a relação e não repita a preposição como se fosse um "de" genérico — em {مِنَ اللهِ} a preposição já está na palavra.`),
   vocab: [
     V('فِي', 'في', 'em; dentro de'),
-    V('مِنْ', 'من', 'de; desde'),
+    V('مِنْ', 'من', 'de; desde; a partir de'),
     V('إِلَى', 'إلى', 'a; até'),
     V('عَلَى', 'على', 'sobre; sobre'),
-    V('مِنْ', 'من', 'apartir de'),
     V('بِاسْمِ', 'اسم', 'em nome de'),
     V('مَعَ', 'مع', 'com'),
     V('عِنْدَ', 'عند', 'junto a'),

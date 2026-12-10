@@ -157,7 +157,7 @@ O essencial: onde o português e o espanhol usam o gerúndio, o hebraico prefere
     {
       label: T('Curiosidade:'),
       text: T(
-        'Não existe gerúndio em hebraico. Onde o português escreve «estou escrevendo», o hebraico escreve ou {אֲנִי כֹּתֵב} (participio + pronome) ou {אֲנִי כּוֹתֵב} (infinitivo + pronome). As línguas romanceiras, ao contrário,converteram o antigo participio em forma verbal composta («estou loving»), e foi por isso que o {{er}} português e o {{ando} español acabaram fazendo o trabalho que o hebraio entregava ao participio simples.',
+        'Não existe gerúndio em hebraico. Onde o português escreve «estou escrevendo», o hebraico escreve ou {אֲנִי כֹּתֵב} (participio + pronome) ou {אֲנִי כּוֹתֵב} (infinitivo + pronome). As línguas romanceiras, ao contrário,converteram o antigo participio em forma verbal composta («estou loving»), e foi por isso que o {-er} português e o {-ando} espanhol acabaram fazendo o trabalho que o hebraio entregava ao participio simples.',
       ),
     },
   ],

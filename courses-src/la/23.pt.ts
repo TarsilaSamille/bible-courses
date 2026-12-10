@@ -17,7 +17,7 @@ O primeiro é o começo de Lucas 1:28; o segundo, o cântico de Lucas 1:46-55. N
 
 | Forma | Análise | Valor |
 |---|---|---|
-| {ave} | interjeição, de {āvē | salve |
+| {ave} | interjeição, de {āvē} | salve |
 | {grātiā plēna} | Ablativo de qualidade, sem preposição | «cheia de graça» |
 | {Dominus} | Nominativo, sujeito de {adest} implícito | «o Senhor» |
 | {tecum} | pronome + {cum} | «contigo» |

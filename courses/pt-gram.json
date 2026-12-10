@@ -20808,13 +20808,13 @@
             [
               {
                 "pt": "{coloquial}",
-                "en": "{coloquial}",
+                "en": "{colloquial}",
                 "es": "{coloquial}"
               },
               {
-                "pt": "intima",
-                "en": "intima",
-                "es": "intima"
+                "pt": "íntima",
+                "en": "intimate",
+                "es": "íntima"
               },
               {
                 "pt": "{tu}",
@@ -20822,9 +20822,9 @@
                 "es": "{tu}"
               },
               {
-                "pt": "Ei, vem cá}",
-                "en": "Ei, vem cá}",
-                "es": "Ei, vem cá}"
+                "pt": "{Ei, vem cá!}",
+                "en": "{Ei, vem cá!}",
+                "es": "{Ei, vem cá!}"
               }
             ],
             [
@@ -20835,8 +20835,8 @@
               },
               {
                 "pt": "família",
-                "en": "família",
-                "es": "família"
+                "en": "family",
+                "es": "familia"
               },
               {
                 "pt": "{você}",
@@ -20844,9 +20844,9 @@
                 "es": "{você}"
               },
               {
-                "pt": "Vemhere,}",
-                "en": "Vemhere,}",
-                "es": "Vemhere,}"
+                "pt": "{Vem aqui!}",
+                "en": "{Vem aqui!}",
+                "es": "{Vem aqui!}"
               }
             ],
             [
@@ -26437,5 +26437,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g025775e9"
+  "contentVersion": "1.0.0+g92bff96d"
 }

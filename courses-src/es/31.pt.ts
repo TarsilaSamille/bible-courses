@@ -106,8 +106,8 @@ A estrutura é idêntica. Muda o vocabulário: Espanha {vosotros} nas perguntas 
     },
   ],
   examples: [
-    { text: '¿Dónde moras?}', gloss: T('Onde moras? (Jo 1:38).') },
-    { text: '¿Qué es la verdad?}', gloss: T('O que é a verdade? (Jo 18:38 — Pilatos).') },
+    { text: '{¿Dónde moras?}', gloss: T('Onde moras? (Jo 1:38).') },
+    { text: '{¿Qué es la verdad?}', gloss: T('O que é a verdade? (Jo 18:38 — Pilatos).') },
     { text: '{¿Quién dices que soy?}', gloss: T('Quem dizes que eu sou? (Mt 16:15).') },
     { text: '{porque Dios lo hizo así}', gloss: T('Porque Deus o fez assim (resposta, junto!).') },
   ],

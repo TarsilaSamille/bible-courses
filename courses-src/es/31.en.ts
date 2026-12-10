@@ -111,8 +111,8 @@ The frame is identical. What changes is vocabulary: Spain uses {vosotros} in plu
     },
   ],
   examples: [
-    { text: '¿Dónde moras?}', gloss: T('Where do you dwell? (John 1:38).') },
-    { text: '¿Qué es la verdad?}', gloss: T('What is truth? (John 18:38 — Pilate).') },
+    { text: '{¿Dónde moras?}', gloss: T('Where do you dwell? (John 1:38).') },
+    { text: '{¿Qué es la verdad?}', gloss: T('What is truth? (John 18:38 — Pilate).') },
     { text: '{¿Quién dices que soy?}', gloss: T('Whom do you say that I am? (Matt 16:15).') },
     { text: '{porque Dios lo hizo así}', gloss: T('Because God did it so (answer, joined!).') },
   ],

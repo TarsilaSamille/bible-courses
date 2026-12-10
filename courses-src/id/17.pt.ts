@@ -17,7 +17,7 @@ Quem não conhece {-nya} lê {rumahnya} como se fosse um substantivo novo. Quem 
 
 O português põe o possuidor depois da preposição: {o livro de Maria}. O indonésio põe o possessor **antes** do substantivo, colado: {buku Maria}. Não há preposição, não há artigo, e a ordem é invertida em relação ao português.
 
-Isso vale para pronome e para nome. {rumah saya} «a minha casa», {buku Petrus» «o livro de Pedro», {nama Tuhan» «o nome de Deus».
+Isso vale para pronome e para nome. {rumah saya} «a minha casa», {buku Petrus}» «o livro de Pedro», {nama Tuhan}» «o nome de Deus».
 
 E há uma segunda via, que é o clítico. Em vez de um possessor separado, {-nya} vira {-ku}, {-mu} ou {-nya} e se cola diretamente ao substantivo: {rumahku} «a minha casa», {namamu} «o teu nome», {kitabnya} «o livro dele». O {-nya} de terceira pessoa é idêntico ao sufixo nominal, e é por isso que {kitabnya} pode ser tanto «o livro dele» quanto «o livro» de que a frase fala.
 

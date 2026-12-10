@@ -771,7 +771,7 @@
           }
         },
         {
-          "text": "¿Qué es la verdad?}",
+          "text": "{¿Qué es la verdad?}",
           "gloss": {
             "pt": "O que é a verdade? (Jo 18:38 — interrogativa com acento gráfico!).",
             "en": "What is truth? (John 18:38 — question with a graphic accent!).",
@@ -3303,7 +3303,7 @@
             "es": "Concordancia doble"
           },
           "text": {
-            "pt": "Quando o substantivo é plural, o adjetivo concorde em gênero e número com cada elemento: {las casas blancas}. Com dois adjetivos de classes diferentes, o primeiro fica no singular e o segundo no plural: {veja o padrão na lição 22.",
+            "pt": "Quando o substantivo é plural, o adjetivo concorde em gênero e número com cada elemento: {las casas blancas}. Com dois adjetivos de classes diferentes, o primeiro fica no singular e o segundo no plural: {veja o padrão na lição 22}.",
             "en": "When the noun is plural, the adjective agrees in gender and number with every element: {las casas blancas}. With two adjectives of different classes the first stays singular and the second plural — see the pattern in lesson 22.",
             "es": "Cuando el sustantivo es plural, el adjetivo concuerda en género y número con cada elemento: {las casas blancas}. Con dos adjetivos de clases distintas el primero queda en singular y el segundo en plural; el patrón está en la lección 22."
           }
@@ -5880,9 +5880,9 @@
           "form": "es",
           "lemma": "ser",
           "lang": "es",
-          "pt": "é (essência!)",
-          "en": "is (essence!)",
-          "es": "es (¡esencia!)"
+          "pt": "é (essência; 1 Jo 4:8)",
+          "en": "is (essence; 1 John 4:8)",
+          "es": "es (¡esencia!; 1 Jn 4:8)"
         },
         {
           "form": "está",
@@ -5907,14 +5907,6 @@
           "pt": "estão orando (gerúndio!)",
           "en": "they are praying (gerund!)",
           "es": "están orando (¡gerundio!)"
-        },
-        {
-          "form": "es",
-          "lemma": "ser",
-          "lang": "es",
-          "pt": "é (1 Jn 4.8)",
-          "en": "is (1 John 4:8)",
-          "es": "es (1 Jn 4.8)"
         }
       ],
       "exercise": {
@@ -6122,7 +6114,7 @@
           }
         },
         {
-          "text": "¿Dónde estás?}",
+          "text": "{¿Dónde estás?}",
           "gloss": {
             "pt": "Onde estás? (Gn 3:9).",
             "en": "Where art thou? (Gen 3:9).",
@@ -8280,7 +8272,7 @@
           "text": {
             "pt": "Depois de um substantivo, {tú} deixa de soar direto e vira tratamento: {Jesús te ama}, dirigido a Deus na oração do Pai-Nosso Prayer. O imperativo com você é sempre de {tú}.",
             "en": "After a noun, {tú} stops sounding direct and becomes address: {Jesús te ama}, addressed to God in the \"tu\" Prayer. The imperative with you is always {tú}.",
-            "es": "Tras un sustantivo, {tú} deja de sonar directo y pasa a tratamiento: {Jesús te ama, dirigido a Dios en el Padrenuestro. El imperativo con usted es siempre de {tú}."
+            "es": "Tras un sustantivo, {tú} deja de sonar directo y pasa a tratamiento: {Jesús te ama}, dirigido a Dios en el Padrenuestro. El imperativo con usted es siempre de {tú}."
           }
         }
       ],
@@ -9269,7 +9261,7 @@
         "es": "Las preposiciones"
       },
       "body": {
-        "pt": "## A regra de bolso\n\n{por} responde a **por quê, por meio de, por troca, em nome, durante**.\n{para} responde a **para quê, para quem, para onde, para quando**.\n\n## {por} em detalhe\n\n• Causa: {por amor} «por amor» · {por miedo} «por medo» · {gracias por} «por causa de».\n• Meio: {por Cristo} «por Cristo» · {por la fe} «pela fé».\n• Troca: {por dos denarios} «por dois denários» · {por mí} «por mim».\n• Nome de quem faz a ação, **no sentido de «em nome de»**: {Por Cristo} «por Cristo» (Hb 13:8).\n• Tempo aproximado: {por la mañana} «de manhã» · {por dos años» «durante dois anos».\n• Movimento atravessado: {por el camino} «pelo caminho».\n\n## {para} em detalhe\n\n• Finalidade: {para orar} «para orar» · {para siempre} «para sempre».\n• Destinatário: {para ti} «para ti» · {para Dios} «para Deus».\n• Direção: {para allá} «para lá» · {para el cielo} «para o céu».\n• Prazo: {para mañana} «para amanhã» · {para el fin del año}.\n• Opinião: {Para mí, sí} «Para mim, sim».\n\n## A pergunta que desarma\n\nFaça a pergunta em português: **«por quê?»** → use {por}. **«para quê?»** → use {para}.\n\n• {¿Por qué murió Cristo?} «por que morreu Cristo?» → {Cristo murió **por** nosotros} (Rm 5:8: preço, substituição).\n• {¿Para qué viniste?} «para que vieste?» → {para dar testimonio} «para dar testemunho» (Jo 18:37), finalidade.\n\n## O par que mais se erra\n\n{por} + substantivo = causa ({por gracia} «pela graça»);\n{para} + verbo = finalidade ({para glorificar} «para glorificar»).\n\nEx.: {El Hijo de Dios murió por nosotros} «o Filho de Deus morreu por nós» · {Todo lo hizo por amor} «fiz tudo por amor» · {Viene para salvar} «vem para salvar».",
+        "pt": "## A regra de bolso\n\n{por} responde a **por quê, por meio de, por troca, em nome, durante**.\n{para} responde a **para quê, para quem, para onde, para quando**.\n\n## {por} em detalhe\n\n• Causa: {por amor} «por amor» · {por miedo} «por medo» · {gracias por} «por causa de».\n• Meio: {por Cristo} «por Cristo» · {por la fe} «pela fé».\n• Troca: {por dos denarios} «por dois denários» · {por mí} «por mim».\n• Nome de quem faz a ação, **no sentido de «em nome de»**: {Por Cristo} «por Cristo» (Hb 13:8).\n• Tempo aproximado: {por la mañana} «de manhã» · {por dos años} «durante dois anos».\n• Movimento atravessado: {por el camino} «pelo caminho».\n\n## {para} em detalhe\n\n• Finalidade: {para orar} «para orar» · {para siempre} «para sempre».\n• Destinatário: {para ti} «para ti» · {para Dios} «para Deus».\n• Direção: {para allá} «para lá» · {para el cielo} «para o céu».\n• Prazo: {para mañana} «para amanhã» · {para el fin del año}.\n• Opinião: {Para mí, sí} «Para mim, sim».\n\n## A pergunta que desarma\n\nFaça a pergunta em português: **«por quê?»** → use {por}. **«para quê?»** → use {para}.\n\n• {¿Por qué murió Cristo?} «por que morreu Cristo?» → {Cristo murió **por** nosotros} (Rm 5:8: preço, substituição).\n• {¿Para qué viniste?} «para que vieste?» → {para dar testimonio} «para dar testemunho» (Jo 18:37), finalidade.\n\n## O par que mais se erra\n\n{por} + substantivo = causa ({por gracia} «pela graça»);\n{para} + verbo = finalidade ({para glorificar} «para glorificar»).\n\nEx.: {El Hijo de Dios murió por nosotros} «o Filho de Deus morreu por nós» · {Todo lo hizo por amor} «fiz tudo por amor» · {Viene para salvar} «vem para salvar».",
         "en": "## The pocket rule\n\n{por} answers **why, by what means, in exchange for, on behalf of, during**.\n{para} answers **for what, for whom, where to, by when**.\n\n## {por} in detail\n\n• Cause: {por amor} · {por miedo} · {gracias por}.\n• Means: {por Cristo} · {por la fe}.\n• Exchange: {por dos denarios} · {por mí}.\n• The doer's name in the sense **\"on behalf of\"**: {Por Cristo} (Heb 13:8).\n• Approximate time: {por la mañana} · {por dos años} \"for two years\".\n• Motion through: {por el camino}.\n\n## {para} in detail\n\n• Purpose: {para orar} · {para siempre}.\n• Recipient: {para ti} · {para Dios}.\n• Direction: {para allá} · {para el cielo}.\n• Deadline: {para mañana}.\n• Opinion: {Para mí, sí}.\n\n## The question that settles it\n\nAsk the question in Portuguese: **\"why?\"** → use {por}. **\"what for?\"** → use {para}.\n\n• {¿Por qué murió Cristo?} → {Cristo murió **por** nosotros} (Rom 5:8: price, substitution).\n• {¿Para qué viniste?} → {para dar testimonio} (John 18:37), purpose.\n\n## The easy-to-miss pair\n\n{por} + noun = cause ({por gracia}); {para} + verb = purpose ({para glorificar}).\n\nEx.: {El Hijo de Dios murió por nosotros} · {Todo lo hizo por amor} · {Viene para salvar}.",
         "es": "## La regla de bolsillo\n\n{por} responde a **por qué, por medio de, a cambio de, en nombre de, durante**.\n{para} responde a **para qué, para quién, hacia dónde, para cuándo**.\n\n## {por} en detalle\n\n• Causa: {por amor} · {por miedo} · {gracias por} «gracias por».\n• Medio: {por Cristo} · {por la fe}.\n• Cambio: {por dos denarios} · {por mí}.\n• El nombre de quien ejecuta la acción, en sentido **«en nombre de»**: {Por Cristo} «por Cristo» (Hb 13.8).\n• Tiempo aproximado: {por la mañana} · {por dos años} «durante dos años».\n• Movimiento a través: {por el camino} «por el camino».\n\n## {para} en detalle\n\n• Finalidad: {para orar} · {para siempre}.\n• Destinatario: {para ti} · {para Dios}.\n• Dirección: {para allá} · {para el cielo}.\n• Plazo: {para mañana}.\n• Opinión: {Para mí, sí} «para mí, sí».\n\n## La pregunta que resuelve\n\nHaz la pregunta en portugués: **«¿por qué?»** → usa {por}. **«¿para qué?»** → usa {para}.\n\n• {¿Por qué murió Cristo?} → {Cristo murió **por** nosotros} (Rm 5.8: precio, sustitución).\n• {¿Para qué viniste?} → {para dar testimonio} «para dar testimonio» (Jn 18.37), finalidad.\n\n## El par que más se confunde\n\n{por} + sustantivo = causa ({por gracia} «por gracia»);\n{para} + verbo = finalidad ({para glorificar} «para glorificar»).\n\nEj.: {El Hijo de Dios murió por nosotros} «el Hijo de Dios murió por nosotros» · {Todo lo hizo por amor} «todo lo hizo por amor» · {Viene para salvar} «viene para salvar»."
       },
@@ -10964,7 +10956,7 @@
       ],
       "examples": [
         {
-          "text": "¿Cómo estás?}",
+          "text": "{¿Cómo estás?}",
           "gloss": {
             "pt": "Como estás? (informal, entre amigos).",
             "en": "How are you? (informal, with friends).",
@@ -10972,7 +10964,7 @@
           }
         },
         {
-          "text": "¿Cómo está usted?}",
+          "text": "{¿Cómo está usted?}",
           "gloss": {
             "pt": "Como está? (formal).",
             "en": "How are you? (formal).",
@@ -11867,7 +11859,7 @@
           }
         },
         {
-          "text": "¿Qué es esto?}",
+          "text": "{¿Qué es esto?}",
           "gloss": {
             "pt": "O que é isto? (Gn 3:9).",
             "en": "What is this? (Gen 3:9).",
@@ -12934,20 +12926,20 @@
           "es": "alguien"
         },
         {
-          "form": "nadie",
-          "lemma": "nadie",
-          "lang": "es",
-          "pt": "ninguém",
-          "en": "no one",
-          "es": "nadie"
-        },
-        {
           "form": "nada",
           "lemma": "nada",
           "lang": "es",
           "pt": "nada",
           "en": "nothing",
           "es": "nada"
+        },
+        {
+          "form": "nadie",
+          "lemma": "nadie",
+          "lang": "es",
+          "pt": "ninguém (negativo absoluto!)",
+          "en": "no one (absolute negative!)",
+          "es": "nadie (¡negativo absoluto!)"
         },
         {
           "form": "todo",
@@ -12980,14 +12972,6 @@
           "pt": "o mesmo",
           "en": "the same",
           "es": "el mismo"
-        },
-        {
-          "form": "nadie",
-          "lemma": "nadie",
-          "lang": "es",
-          "pt": "ninguém (negativo absoluto!)",
-          "en": "no one (absolute negative!)",
-          "es": "nadie (¡negativo absoluto!)"
         }
       ],
       "exercise": {
@@ -13606,7 +13590,7 @@
       ],
       "examples": [
         {
-          "text": "¿Dónde moras?}",
+          "text": "{¿Dónde moras?}",
           "gloss": {
             "pt": "Onde moras? (Jo 1:38).",
             "en": "Where do you dwell? (John 1:38).",
@@ -13614,7 +13598,7 @@
           }
         },
         {
-          "text": "¿Qué es la verdad?}",
+          "text": "{¿Qué es la verdad?}",
           "gloss": {
             "pt": "O que é a verdade? (Jo 18:38 — Pilatos).",
             "en": "What is truth? (John 18:38 — Pilate).",
@@ -15937,5 +15921,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gd65626a3"
+  "contentVersion": "1.0.0+gd02ffcd4"
 }

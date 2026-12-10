@@ -43,13 +43,12 @@ Several indefinites drop their final vowel before a masculine singular noun:
 Ex.: {He aquí, yo estoy a la puerta; si alguien oye mi voz y abre la puerta, entraré} (Rev 3:20).`),
   vocab: [
     V('alguien', 'alguien', 'someone'),
-    V('nadie', 'nadie', 'no one'),
     V('nada', 'nada', 'nothing'),
+    V('nadie', 'nadie', 'no one (absolute negative!)'),
     V('todo', 'todo', 'all'),
     V('algún día', 'alguno', 'some day (apocope!)'),
     V('cada uno', 'uno', 'each one'),
     V('el mismo', 'mismo', 'the same'),
-    V('nadie', 'nadie', 'no one (absolute negative!)'),
   ],
   exercise: {
     kind: 'choose',

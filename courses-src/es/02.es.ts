@@ -117,7 +117,7 @@ Ej.: {¿Hablas español?} «¿Hablas español?» — lectura bíblica: {¿Qué e
     { text: '{Jesús}', gloss: T('Jesús (¡aguda en -s!).') },
     { text: '{música}', gloss: T('Música (esdrújula: ¡acento obligatorio!).') },
     {
-      text: '¿Qué es la verdad?}',
+      text: '{¿Qué es la verdad?}',
       gloss: T('¿Qué es la verdad? (Jn 18.38 — ¡interrogativa con acento gráfico!)'),
     },
   ],

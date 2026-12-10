@@ -25,12 +25,12 @@ O verbo também tem uma posição estável no meio. Em grego o verbo conjugado a
 
 Os dois casos em que a tradução muda de verdade são o tempo e a negação. {Δεν έγραψα το βιβλίο} e {Το βιβλίο δεν έγραψα} querem dizer a mesma coisa no português. Em grego a segunda põe o livro como assunto e diz que o problema é o livro, não a escrita.
 
-Com advérbio é o mesmo: {Σήμερα έρχομαι}, «hoje venho», e {Έρχομαι σήμερα», que é neutro. Se o advérbio abre a frase, ele é o foco: {Σήμερα πάμε}, «hoje é que vamos».
+Com advérbio é o mesmo: {Σήμερα έρχομαι}, «hoje venho», e {Έρχομαι σήμερα}», que é neutro. Se o advérbio abre a frase, ele é o foco: {Σήμερα πάμε}, «hoje é que vamos».
 
 E {δέ} faz o mesmo trabalho que o mas: {Έγραψα, δεν έφαγα}, «escrevi, não comi». O segundo item da lista ganha destaque porque vem logo depois da conjunção.
 É preciso dizer isto, porque quem traduz o Novo Testamento vai esbarrar com ele. O grego antigo organiza a oração em duas posições: o verbo ocupa a segunda, e tudo o que vem antes é o tema.
 
-{Καὶ ἐποίησεν ἄριτον καὶ ἐπεδίδου αὐτῷ» significa que o verbo {ἐποίησεν} está na segunda posição da oração. Quem entende grego moderno e lê grego antigo vai procurar o verbo antes do objeto, e o texto parece estar fora de ordem.
+{Καὶ ἐποίησεν ἄριτον καὶ ἐπεδίδου αὐτῷ}» significa que o verbo {ἐποίησεν} está na segunda posição da oração. Quem entende grego moderno e lê grego antigo vai procurar o verbo antes do objeto, e o texto parece estar fora de ordem.
 
 A diferença é real e tem consequência: em grego antigo a ordem é informação sobre o que é tema, e em grego moderno a ordem é informação sobre o que é foco. A pergunta muda de pergunta.
 

@@ -17,7 +17,7 @@ The first is the opening of Luke 1:28; the second is the song of Luke 1:46-55. N
 
 | Form | Analysis | Value |
 |---|---|---|
-| {ave} | interjection, from {āvē | hail |
+| {ave} | interjection, from {āvē} | hail |
 | {grātiā plēna} | ablative of quality, no preposition | «full of grace» |
 | {Dominus} | nominative, subject of an implied {adest} | «the Lord» |
 | {tecum} | pronoun + {cum} | «with you» |

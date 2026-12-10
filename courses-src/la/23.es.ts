@@ -17,7 +17,7 @@ El primero es el comienzo de Lucas 1:28; el segundo, el cántico de Lucas 1:46-5
 
 | Forma | Análisis | Valor |
 |---|---|---|
-| {ave} | interjección, de {āvē | salud |
+| {ave} | interjección, de {āvē} | salud |
 | {grātiā plēna} | ablativo de calidad, sin preposición | «llena de gracia» |
 | {Dominus} | nominativo, sujeto de {adest} implícito | «el Señor» |
 | {tecum} | pronombre + {cum} | «contigo» |

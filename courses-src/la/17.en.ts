@@ -183,7 +183,7 @@ Latin does not use «that»: it uses the AcI. After a verb of saying, knowing, w
   notes: [
     {
       label: T('The AcI is not a clause, it is the absence of one.'),
-      text: T(`Look at what Latin does **not** do: it does not repeat the subject. In {Dīcit {Petrus} {Paulus} {venīre}}, you have {Petrus} and {Paulus} in the accusative because both do the verb. A noun that performs the infinitive is the subject — and that holds even when the noun sits inside the AcI: {putāre {sē} {sapientem esse} «to think that he is wise».
+      text: T(`Look at what Latin does **not** do: it does not repeat the subject. In {Dīcit {Petrus} {Paulus} {venīre}}, you have {Petrus} and {Paulus} in the accusative because both do the verb. A noun that performs the infinitive is the subject — and that holds even when the noun sits inside the AcI: {putāre {sē} {sapientem esse}} «to think that he is wise».
 
 That explains why Latin practically has no indirect statements with an expressed subject. The Vulgate almost always writes {ut} plus subjunctive when the subject is needed, and reserves the AcI for when the subject is already accusative for another reason. Greek, by contrast, has infinitive clauses with expressed subjects, which is why translating from Greek into Latin requires a decision in almost every sentence.`),
     },

@@ -14,12 +14,11 @@ Cada caso tem um sufixo próprio. No nominativo nada muda. No acusativo, o mascu
 Depois de uma preposição, o substantivo pode aparecer sem artigo: nach Berlin, bei Maria, zu Hause. Nesse caso o caso vem marcado pela preposição: nach exige dativo, por isso nach dem Mann e nach dem Kind concordam em forma, embora os substantivos sejam de gêneros diferentes.`),
   vocab: [
     V('der', 'der', 'o (masc. nom. sing.)'),
-    V('die', 'die', 'a (fem. nom. sing.)'),
+    V('die', 'die', 'a (fem. nom. sing.); os/as (plural, todos os gêneros)'),
     V('das', 'das', 'o (neut. nom. sing.)'),
     V('den', 'der', 'o (masc. acc. sing.)'),
     V('dem', 'der', 'ao (masc./neut. dat. sing.)'),
     V('des', 'der', 'do (masc./neut. gen. sing.)'),
-    V('die', 'die', 'os/as (plural, todos os gêneres)'),
     V('den', 'die', 'os/as (plural, acc. e dat.)'),
     V('der Vater', 'Vater', 'o pai'),
     V('die Mutter', 'Mutter', 'a mãe'),

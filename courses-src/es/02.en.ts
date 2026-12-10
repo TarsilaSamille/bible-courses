@@ -117,7 +117,7 @@ Ex.: {¿Hablas español?} "Do you speak Spanish?" — biblical reading: {¿Qué 
     { text: '{Jesús}', gloss: T('Jesus (stressed S-ending!).') },
     { text: '{música}', gloss: T('Music (proparoxytone: accent obligatory!).') },
     {
-      text: '¿Qué es la verdad?}',
+      text: '{¿Qué es la verdad?}',
       gloss: T('What is truth? (John 18:38 — question with a graphic accent!).'),
     },
   ],

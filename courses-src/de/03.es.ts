@@ -14,12 +14,11 @@ Es la terminación del artículo lo que revela la función, no el orden de las p
 Tras una preposición el sustantivo puede aparecer sin artículo: nach Berlin, bei Maria, zu Hause. En ese caso el caso lo marca la preposición: nach exige dativo, por lo que nach dem Mann y nach dem Kind coinciden en forma aunque los sustantivos sean de distinto género.`),
   vocab: [
     V('der', 'der', 'el (masc. nom. sing.)'),
-    V('die', 'die', 'la (fem. nom. sing.)'),
+    V('die', 'die', 'la (fem. nom. sing.); los/las (plural, todos los géneros)'),
     V('das', 'das', 'el (neut. nom. sing.)'),
     V('den', 'der', 'el (masc. acc. sing.)'),
     V('dem', 'der', 'al (masc./neut. dat. sing.)'),
     V('des', 'der', 'del (masc./neut. gen. sing.)'),
-    V('die', 'die', 'los/las (plural, todos los géneros)'),
     V('den', 'die', 'los/las (plural, acc. y dat.)'),
     V('der Vater', 'Vater', 'el padre'),
     V('die Mutter', 'Mutter', 'la madre'),

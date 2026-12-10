@@ -27,7 +27,7 @@ Repare numa coisa importante: em {j’ai eu peur} o {avoir} é auxiliar e o {eu}
 O auxiliar **não** é escolhido pelo sujeito nem pelo objeto: é escolhido pelo **verbo principal**. A regra prática:
 
 - {avoir} na maioria esmagadora dos casos;
-- {être} com verbos de **deslocação** e de **mudança de estado}: {aller, venir, arriver, partir, sortir, entrer, monter, descendre, rester, tomber, naître, mourir, passer};
+- {être} com verbos de **deslocação** e de **{mudança de estado}**: {aller, venir, arriver, partir, sortir, entrer, monter, descendre, rester, tomber, naître, mourir, passer};
 - {être} com **todos os verbos pronominais**: {se lever, s’appeler, se tromper, se méfier}.
 
 A lista com {être} tem um mnemônico em francês: **devenir, revenir, monter, rester, sortir, venir, aller, naître, descendre, entrer, retourner, tomber, rentrer, arriver, mourir, partir**. São dezesseis verbos, quase todos da 3.ª conjugação — {partir, sortir, entrer, monter, descendre, rester, tomber, revenir, devenir, rentrer, retourner} — mais {aller, venir, naître, mourir, arriver}. O padrão salta aos olhos: a maioria é de deslocação, e os poucos que não são são de mudança de estado.

@@ -37,7 +37,7 @@ A vogal {ֵ} no lugar do {ַ} normal mostra o que o sufixo {־נִי} faz ao ver
 
 {עַל־מֵי מְנֻחוֹת} traz três coisas num versículo: maqaf unindo {עַל} «sobre» a {מֵי} «águas» (constructo de {מַיִם}, cap. 7); e {מְנֻחוֹת}, plural de {מְנוּחָה} «descanso» com {־וֹת} no lugar do {־ִים} porque o substantivo é feminino (cap. 3).
 
-{יְנַהֲלֵנִי} é hiphil de {נהל} «guiar» + {־נִי}. {
+{יְנַהֲלֵנִי} é hiphil de {נהל} «guiar» + {־נִי}.
 
 Mais adiante, no mesmo versículo, {יְשׁוֹבֵב} é **piel** de {שׁוב} «voltar»: o pele do verbo significa «trazer de volta» = «restaurar». Note a diferença: {נהל} em hiphil é «conduzir» (ação), {שׁוב} em piel é «restaurar» (transformação do objeto).
 

@@ -50,7 +50,7 @@ di- forma una acción no agentiva: {di- + baca} → {dibaca} «ser leído»; {di
     {
       n: '1',
       text: T(
-        'La {e} de {meN-} puede realizarse [ə], [i] o [e}: {menulis} [məˈnulis], {membaca} [məmˈbatʃa], {menang} [məˈnaŋ].',
+        'La {e} de {meN-} puede realizarse [ə], [i] o [e]: {menulis} [məˈnulis], {membaca} [məmˈbatʃa], {menang} [məˈnaŋ].',
       ),
     },
     {

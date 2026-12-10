@@ -41,7 +41,7 @@ Greek negation also splits in two, as Hebrew does: {οὐ} negates the indicativ
 
 One example to close with: {וְאַתָּה לֹא יָדַעְתָּ} «and you do not know», at the end of God's answer to Jeremiah after the prophet calls out. Hebrew has {לֹא} and the verb {יָדַעְתָּ}, which is a qatal of the 2nd person. A literal rendering writes «and you did not know», and the clause changes sense: late Latin and Portuguese put the past in the right place, and the threat stays a threat.`),
   vocab: [
-    V('לֹא', 'לֹא', 'not (with a verb)'),
+    V('לֹא', 'לֹא', 'not (with a verb; repetition adds emphasis)'),
     V('אֵין', 'אֵין', 'there is not, does not exist'),
     V('אֵין־לוֹ', 'אֵין', 'he has not'),
     V('אֵין־לִי', 'אֵין', 'I have not'),
@@ -54,7 +54,6 @@ One example to close with: {וְאַתָּה לֹא יָדַעְתָּ} «and yo
     V('אֵין מִשְׁתַּחֲוֶה', 'שׁחה', 'there is none who bows'),
     V('וְאַתָּה לֹא יָדַעְתָּ', 'ידע', 'and you do not know (Jer 33.3)'),
     V('וְהָאָרֶץ הָיְתָה תֹהוּ', 'היה', 'the earth was formless (Gen 1.2)'),
-    V('לֹא', 'לֹא', 'not (repeated: emphatic negation)'),
   ],
   exercise: {
     kind: 'choose',
