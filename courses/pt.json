@@ -4,11 +4,13 @@
   "lang": "pt",
   "title": {
     "pt": "Português Bíblico",
-    "en": "Biblical Portuguese"
+    "en": "Biblical Portuguese",
+    "es": "Portugués bíblico"
   },
   "description": {
     "pt": "Português da Almeida em 30 capítulos: nome, pronome, advérbio, numeral, adjetivo, verbo, conjunções e leitura de Marcos 4.",
-    "en": "Almeida Portuguese in 30 chapters: nouns, pronouns, adverbs, numerals, adjectives, verbs, conjunctions and a reading of Mark 4."
+    "en": "Almeida Portuguese in 30 chapters: nouns, pronouns, adverbs, numerals, adjectives, verbs, conjunctions and a reading of Mark 4.",
+    "es": "Portugués de Almeida en 30 capítulos: sustantivos, pronombres, adverbios, numerales, adjetivos, verbos, conjunciones y una lectura de Marcos 4."
   },
   "lessons": [
     {
@@ -16138,5 +16140,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+ga7ad7352"
+  "contentVersion": "1.0.0+g7929e0fa"
 }

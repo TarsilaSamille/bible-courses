@@ -137,7 +137,7 @@ O Perfekt não é um passado distante: é um passado **encerrado** visto do pres
     {
       label: T('Leitura em Lutero'),
       text: T(
-        'Nas páginas de Lutero, o Perfekt aparece sempre que o narrador volta do narrado para o ouvinte: *und lehret sie halten alles, was ich euch geboten habe* (Mateus 28:20), *und ich habe euch gesagt* (João 24:25). O *Präteritum* empurra o ouvinte para dentro da cena; o *Perfekt*, com o seu auxiliar na segunda posição, puxa-o de volta para aí no *agora* da narração. É um recurso de teólogo, não de cronista.',
+        'Nas páginas de Lutero, o Perfekt aparece sempre que o narrador volta do narrado para o ouvinte: *und lehret sie halten alles, was ich euch geboten habe* (Mateus 28:20), *und ich habe euch gesagt* (João 14:25). O *Präteritum* empurra o ouvinte para dentro da cena; o *Perfekt*, com o seu auxiliar na segunda posição, puxa-o de volta para aí no *agora* da narração. É um recurso de teólogo, não de cronista.',
       ),
     },
   ],

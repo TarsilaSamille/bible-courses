@@ -152,7 +152,7 @@ En la práctica, {φημί} importa menos por la frecuencia que por el patrón: 
     },
     { text: '{φησὶν αὐτοῖς}', gloss: T('les dice (presente histórico de φημί)') },
     { text: '{ἔφη αὐτῷ}', gloss: T('le dijo (imperfecto; Marcos 1:41)') },
-    { text: '{ἔστω ναὶ ναί}', gloss: T('sea ​​sí, sí (3er sg. imperativo; Mateo 5:37)') },
+    { text: '{ἔστω ναὶ ναί}', gloss: T('sea sí, sí (3er sg. imperativo; Mateo 5:37)') },
     { text: '{ὢν υἱός}', gloss: T('siendo Hijo (participio; Heb 5:8)') },
     { text: '{εἰσὶν οἱ λέγοντες}', gloss: T('son los que dicen (perifrástico con participio)') },
   ],

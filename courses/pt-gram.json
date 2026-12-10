@@ -4,11 +4,13 @@
   "lang": "pt",
   "title": {
     "pt": "Gramática Portuguesa",
-    "en": "Portuguese Grammar"
+    "en": "Portuguese Grammar",
+    "es": "Gramática portuguesa"
   },
   "description": {
     "pt": "Gramática normativa em 28 capítulos: morfologia, sintaxe, concordância e regência.",
-    "en": "Normative grammar in 28 chapters: morphology, syntax, agreement and government."
+    "en": "Normative grammar in 28 chapters: morphology, syntax, agreement and government.",
+    "es": "Gramática normativa en 28 capítulos: morfología, sintaxis, concordancia y régimen."
   },
   "lessons": [
     {
@@ -26435,5 +26437,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+ga8745c99"
+  "contentVersion": "1.0.0+g025775e9"
 }

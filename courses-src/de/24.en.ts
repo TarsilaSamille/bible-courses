@@ -137,7 +137,7 @@ The Perfekt is not a distant past: it is a **closed** past seen from the present
     {
       label: T('Reading Luther'),
       text: T(
-        "In Luther's pages the Perfekt always appears when the narrator steps out of the story and back to the listener: *und lehret sie halten alles, was ich euch geboten habe* (Matthew 28:20), *und ich habe euch gesagt* (John 24:25). The Präteritum pushes the listener into the scene; the Perfekt, with its auxiliary in second position, pulls him back out to the *now* of the telling. It is a theologian's device, not a chronicler's.",
+        "In Luther's pages the Perfekt always appears when the narrator steps out of the story and back to the listener: *und lehret sie halten alles, was ich euch geboten habe* (Matthew 28:20), *und ich habe euch gesagt* (John 14:25). The Präteritum pushes the listener into the scene; the Perfekt, with its auxiliary in second position, pulls him back out to the *now* of the telling. It is a theologian's device, not a chronicler's.",
       ),
     },
   ],

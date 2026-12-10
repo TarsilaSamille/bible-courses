@@ -17,7 +17,7 @@ Some nouns accept no plural at all, and the form stays the same forever: {la cit
 
 ## In the Bible
 
-Mark 21:9 has a plural that a reader coming from Portuguese memorises without noticing: «Osanna al Figlio di Davide», preceded by {i figli di Gerusalemme}, by {le Palme}, by {cantanti} and by {i bambini}. Four nouns and three irregular plurals in a single sentence.
+Matthew 21:9 has a plural that a reader coming from Portuguese memorises without noticing: «Osanna al Figlio di Davide», preceded by {i figli di Gerusalemme}, by {le Palme}, by {cantanti} and by {i bambini}. Four nouns and three irregular plurals in a single sentence.
 
 The most instructive is {i figli}: in modern Italian it is {figli}, without the Latin {-o}. Someone who writes {i figlios} is rendering a liturgical and archaic form, not making a mistake; but in a running text, {i figli} is what you should expect.
 

@@ -4,11 +4,13 @@
   "lang": "de",
   "title": {
     "pt": "Alemão",
-    "en": "German"
+    "en": "German",
+    "es": "Alemán"
   },
   "description": {
     "pt": "Gramática alemã em 37 capítulos: do alfabeto à sintaxe.",
-    "en": "German grammar in 37 chapters: from alphabet to syntax."
+    "en": "German grammar in 37 chapters: from alphabet to syntax.",
+    "es": "Gramática alemana en 37 capítulos: del alfabeto a la sintaxis."
   },
   "lessons": [
     {
@@ -13024,9 +13026,9 @@
             "es": "Lectura en Lutero"
           },
           "text": {
-            "pt": "Nas páginas de Lutero, o Perfekt aparece sempre que o narrador volta do narrado para o ouvinte: *und lehret sie halten alles, was ich euch geboten habe* (Mateus 28:20), *und ich habe euch gesagt* (João 24:25). O *Präteritum* empurra o ouvinte para dentro da cena; o *Perfekt*, com o seu auxiliar na segunda posição, puxa-o de volta para aí no *agora* da narração. É um recurso de teólogo, não de cronista.",
-            "en": "In Luther's pages the Perfekt always appears when the narrator steps out of the story and back to the listener: *und lehret sie halten alles, was ich euch geboten habe* (Matthew 28:20), *und ich habe euch gesagt* (John 24:25). The Präteritum pushes the listener into the scene; the Perfekt, with its auxiliary in second position, pulls him back out to the *now* of the telling. It is a theologian's device, not a chronicler's.",
-            "es": "En las páginas de Lutero, el Perfekt aparece siempre que el narrador sale del narrado y vuelve al oyente: *und lehret sie halten alles, was ich euch geboten habe* (Mt 28:20), *und ich habe euch gesagt* (Jn 24:25). El Präteritum mete al oyente dentro de la escena; el Perfekt, con su auxiliar en segunda posición, lo devuelve al *ahora* de la narración. Es un recurso de teólogo, no de cronista."
+            "pt": "Nas páginas de Lutero, o Perfekt aparece sempre que o narrador volta do narrado para o ouvinte: *und lehret sie halten alles, was ich euch geboten habe* (Mateus 28:20), *und ich habe euch gesagt* (João 14:25). O *Präteritum* empurra o ouvinte para dentro da cena; o *Perfekt*, com o seu auxiliar na segunda posição, puxa-o de volta para aí no *agora* da narração. É um recurso de teólogo, não de cronista.",
+            "en": "In Luther's pages the Perfekt always appears when the narrator steps out of the story and back to the listener: *und lehret sie halten alles, was ich euch geboten habe* (Matthew 28:20), *und ich habe euch gesagt* (John 14:25). The Präteritum pushes the listener into the scene; the Perfekt, with its auxiliary in second position, pulls him back out to the *now* of the telling. It is a theologian's device, not a chronicler's.",
+            "es": "En las páginas de Lutero, el Perfekt aparece siempre que el narrador sale del narrado y vuelve al oyente: *und lehret sie halten alles, was ich euch geboten habe* (Mt 28:20), *und ich habe euch gesagt* (Jn 14:25). El Präteritum mete al oyente dentro de la escena; el Perfekt, con su auxiliar en segunda posición, lo devuelve al *ahora* de la narración. Es un recurso de teólogo, no de cronista."
           }
         }
       ],
@@ -20977,5 +20979,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g08819aa9"
+  "contentVersion": "1.0.0+g002a8934"
 }

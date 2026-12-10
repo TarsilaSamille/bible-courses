@@ -116,7 +116,7 @@ En la lectura, {εἶδον} y {ἔλαβεν} aparecen cientos de veces (Cena: 
     {
       label: T('Triple λέγω:'),
       text: T(
-        '{λέγω} tiene tres pasados ​​en uso: imperfecto {ἔλεγεν} ("seguía diciendo"), segundo aoristo {εἶπον} ("dijo") y perfecto {εἴρηκα} ("he dicho").Tres raíces ({λεγ-}, {ἐπ-}, {ἐρ-}) para un verbo: suplementación en estado puro.',
+        '{λέγω} tiene tres pasados en uso: imperfecto {ἔλεγεν} ("seguía diciendo"), segundo aoristo {εἶπον} ("dijo") y perfecto {εἴρηκα} ("he dicho").Tres raíces ({λεγ-}, {ἐπ-}, {ἐρ-}) para un verbo: suplementación en estado puro.',
       ),
     },
     {

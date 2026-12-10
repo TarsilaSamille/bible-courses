@@ -4,11 +4,13 @@
   "lang": "en",
   "title": {
     "pt": "Inglês",
-    "en": "English"
+    "en": "English",
+    "es": "Inglés"
   },
   "description": {
     "pt": "Inglês da King James: artigos, presente, passado e João 1:1 (KJV).",
-    "en": "King James English: articles, present, past and John 1:1 (KJV)."
+    "en": "King James English: articles, present, past and John 1:1 (KJV).",
+    "es": "Inglés de la Biblia King James: artículos, presente, pasado y Juan 1:1 (KJV)."
   },
   "lessons": [
     {
@@ -16716,5 +16718,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gf95ec8c7"
+  "contentVersion": "1.0.0+g026a68fd"
 }

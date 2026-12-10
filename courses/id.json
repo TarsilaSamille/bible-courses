@@ -4,11 +4,13 @@
   "lang": "id",
   "title": {
     "pt": "Indonésio",
-    "en": "Indonesian"
+    "en": "Indonesian",
+    "es": "Indonesio"
   },
   "description": {
     "pt": "Indonésio sem conjugação: pronomes, afixos, tempo e Yohanes 1:1 (TB).",
-    "en": "Conjugation-free Indonesian: pronouns, affixes, tense and Yohanes 1:1 (TB)."
+    "en": "Conjugation-free Indonesian: pronouns, affixes, tense and Yohanes 1:1 (TB).",
+    "es": "Indonesio sin conjugación: pronombres, afijos, tiempo verbal y Juan 1:1 (TB)."
   },
   "lessons": [
     {
@@ -15213,5 +15215,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g6d53901e"
+  "contentVersion": "1.0.0+gb5cd5118"
 }

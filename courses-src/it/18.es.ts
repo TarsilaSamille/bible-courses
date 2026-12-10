@@ -17,7 +17,7 @@ Hay sustantivos que no aceptan plural ninguno, y la forma se queda igual para si
 
 ## En la Biblia
 
-Mc 21:9 tiene un plural que el lector de português memoriza sin advertirlo: «Osanna al Figlio di Davide», precedido de {i figli di Gerusalemme}, de {le Palme}, de {cantanti} y de {i bambini}. Cuatro sustantivos y tres plurales irregulares en una sola frase.
+Mt 21:9 tiene un plural que el lector de portugués memoriza sin advertirlo: «Osanna al Figlio di Davide», precedido de {i figli di Gerusalemme}, de {le Palme}, de {cantanti} y de {i bambini}. Cuatro sustantivos y tres plurales irregulares en una sola frase.
 
 Lo más instructivo es {i figli}: en italiano moderno es {figli}, sin la {-o} del latín. Quien escribe {i figlios} está vertiendo una forma litúrgica y arcaica, no equivocándose; pero en un texto corrido, {i figli} es lo que hay que esperar.
 

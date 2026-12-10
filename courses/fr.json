@@ -4,11 +4,13 @@
   "lang": "fr",
   "title": {
     "pt": "Francês",
-    "en": "French"
+    "en": "French",
+    "es": "Francés"
   },
   "description": {
     "pt": "Gramática francesa em 36 capítulos: do alfabeto à sintaxe.",
-    "en": "French grammar in 36 chapters: from alphabet to syntax."
+    "en": "French grammar in 36 chapters: from alphabet to syntax.",
+    "es": "Gramática francesa en 36 capítulos: del alfabeto a la sintaxis."
   },
   "lessons": [
     {
@@ -24302,5 +24304,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g9a1d0106"
+  "contentVersion": "1.0.0+gbec733b9"
 }

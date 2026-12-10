@@ -4,11 +4,13 @@
   "lang": "ar",
   "title": {
     "pt": "Árabe",
-    "en": "Arabic"
+    "en": "Arabic",
+    "es": "Árabe"
   },
   "description": {
     "pt": "Árabe do alfabeto ao texto bíblico: letras, artigo ال, verbos e João 1:1 (Van Dyck).",
-    "en": "Arabic from alphabet to biblical text: letters, ال article, verbs and John 1:1 (Van Dyck)."
+    "en": "Arabic from alphabet to biblical text: letters, ال article, verbs and John 1:1 (Van Dyck).",
+    "es": "Árabe del alfabeto al texto bíblico: letras, artículo ال, verbos y Juan 1:1 (Van Dyck)."
   },
   "lessons": [
     {
@@ -18192,5 +18194,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g860730b2"
+  "contentVersion": "1.0.0+g79dda3c4"
 }

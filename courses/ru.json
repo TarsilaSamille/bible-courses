@@ -4,11 +4,13 @@
   "lang": "ru",
   "title": {
     "pt": "Russo",
-    "en": "Russian"
+    "en": "Russian",
+    "es": "Ruso"
   },
   "description": {
     "pt": "Russo do cirílico ao texto bíblico: alfabeto, casos, verbos e João 1:1 (Sinodal).",
-    "en": "Russian from Cyrillic to biblical text: alphabet, cases, verbs and John 1:1 (Synodal)."
+    "en": "Russian from Cyrillic to biblical text: alphabet, cases, verbs and John 1:1 (Synodal).",
+    "es": "Ruso del cirílico al texto bíblico: alfabeto, casos, verbos y Juan 1:1 (Biblia Sinodal)."
   },
   "lessons": [
     {
@@ -18867,5 +18869,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g2f97dab6"
+  "contentVersion": "1.0.0+g541a0ce7"
 }
