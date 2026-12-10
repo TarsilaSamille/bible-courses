@@ -13,7 +13,7 @@ export default {
 
 **Rule 3.** With a {collective subject}, the verb may be singular or plural according to the sense: in {o povo saiu} the whole acts, in {o povo saíram} the parts act.
 
-**Rule 4.** Nominal agreement goes with the {noun}: in {os mesmos platforms}, {mesmos} is masculine plural because of {platforms}, and not because of {os}.
+**Rule 4.** Nominal agreement goes with the {noun}: in Portuguese {as mesmas plataformas} (“the same platforms”), {mesmas} is feminine plural because of {plataformas}, not because of the article {as}.
 
 **Application.** In {Muitos dos que estavam ouvindo diziam uns aos outros}, the subject {Muitos} is **indeterminate** and the verb {diziam} is plural, which is allowed because the real subject is {os que estavam ouvindo}. In Greek, {πάντες} (all) with a plural noun requires the plural verb ({εἶδαν}), and it is the stricter Greek agreement that removes the ambiguity Portuguese leaves.
 
@@ -58,7 +58,7 @@ export default {
     {
       n: '§5',
       text: T(
-        'Nominal agreement goes with the {noun}: in {os mesmos platforms}, {mesmos} is masculine plural because of {platforms}, and not because of {os}.',
+        'Nominal agreement goes with the {noun}: in Portuguese {as mesmas plataformas} (“the same platforms”), {mesmas} is feminine plural because of {plataformas}, not because of the article {as}.',
       ),
     },
   ],

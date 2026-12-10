@@ -13,7 +13,7 @@ export default {
 
 **Regra 3.** Com sujeito {coletivo}, o verbo pode ir ao singular ou ao plural conforme o sentido: em {o povo saiu} age o todo, em {o povo saíram} agem as partes.
 
-**Regra 4.** A concordância nominal vai com o {nome}: em {os mesmos platforms}, {mesmos} é masculino plural por causa de {platforms}, e não por causa de {os}.
+**Regra 4.** A concordância nominal vai com o {nome}: em {as mesmas plataformas}, {mesmas} é feminino plural por causa de {plataformas}, e não por causa do artigo {as}.
 
 **Aplicação.** Em {Muitos dos que estavam ouvindo diziam uns aos outros}, o sujeito {Muitos} é **indeterminado** e o verbo {diziam} está no plural, o que é permitido porque o sujeito real é {os que estavam ouvindo}. Em grego, {πάντες} (todos) com substantivo no plural exige o verbo no plural ({εἶδαν}), e é a concordância grega, mais rígida, que impede a ambiguidade que o português deixa.
 
@@ -58,7 +58,7 @@ export default {
     {
       n: '§5',
       text: T(
-        'A concordância nominal vai com o {nome}: em {os mesmos platforms}, {mesmos} é masculino plural por causa de {platforms}, e não por causa de {os}.',
+        'A concordância nominal vai com o {nome}: em {as mesmas plataformas}, {mesmas} é feminino plural por causa de {plataformas}, e não por causa do artigo {as}.',
       ),
     },
   ],

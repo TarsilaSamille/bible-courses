@@ -13,11 +13,11 @@ export default {
 
 **Regla 3.** Con sujeto {colectivo}, el verbo puede ir en singular o en plural según el sentido: en {el pueblo salió} actúa el todo, en {el pueblo salieron} actúan las partes.
 
-**Regla 4.** La concordancia nominal va con el {nombre}: en {los mismos platforms}, {mismos} es masculino plural por causa de {platforms}, y no por causa de {los}.
+**Regla 4.** La concordancia nominal va con el {nombre}: en portugués {as mesmas plataformas} («las mismas plataformas»), {mesmas} es femenino plural por concordar con {plataformas}, no con el artículo {as}.
 
 **Aplicación.** En {Muchos de los que estaban oyendo decían unos a otros}, el sujeto {Muchos} es **indeterminado** y el verbo {decían} está en plural, lo que se permite porque el sujeto real es {los que estaban oyendo}. En griego, {πάντες} (todos) con sustantivo en plural exige el verbo en plural ({εἶδαν}), y es la concordancia griega, más rígida, la que elimina la ambigüedad que el portugués deja.
 
-**Verificación.** Para cualquier verbo, pregunta: ¿cuál es el **sujeito** y es **simple**, **compuesto** o **colectivo**? Si es compuesto, ¿hay {y} o {ni}? Si es colectivo, ¿actúa el **todo** o la **parte**? Y ¿el verbo está en plural por un sujeto {indeterminado} u {oracional}? Para el adjetivo basta una pregunta: ¿con qué concuerda, con el **nombre** o con el **artículo**? Siempre con el nombre.`),
+**Verificación.** Para cualquier verbo, pregunta: ¿cuál es el **sujeto** y es **simple**, **compuesto** o **colectivo**? Si es compuesto, ¿hay {y} o {ni}? Si es colectivo, ¿actúa el **todo** o la **parte**? Y ¿el verbo está en plural por un sujeto {indeterminado} u {oracional}? Para el adjetivo basta una pregunta: ¿con qué concuerda, con el **nombre** o con el **artículo**? Siempre con el nombre.`),
   vocab: [
     V('impessoal', 'impessoal', 'verbo sin sujeto identificable'),
     V('haver', 'haver', 'verbo cuya concordancia cambia con el sentido'),
@@ -58,7 +58,7 @@ export default {
     {
       n: '§5',
       text: T(
-        'La concordancia nominal va con el {nombre}: en {los mismos platforms}, {mismos} es masculino plural por causa de {platforms}, y no por causa de {los}.',
+        'La concordancia nominal va con el {nombre}: en portugués {as mesmas plataformas} («las mismas plataformas»), {mesmas} es femenino plural por concordar con {plataformas}, no con el artículo {as}.',
       ),
     },
   ],
