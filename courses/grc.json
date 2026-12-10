@@ -138,7 +138,7 @@
           "lang": "grc",
           "pt": "luz",
           "en": "light",
-          "es": "light"
+          "es": "luz"
         },
         {
           "form": "υἱός",
@@ -227,7 +227,7 @@
             {
               "pt": "Atributiva: «a boa palavra»",
               "en": "Attributive: \"the good word\"",
-              "es": "Attributive: \"the good word\""
+              "es": "Atributivo: \"la buena palabra\""
             },
             {
               "pt": "Predicativa: «a palavra é boa»",
@@ -704,7 +704,7 @@
       "title": {
         "pt": "1ª declinação — femininos",
         "en": "1st declension — feminines",
-        "es": "1st declension — feminines"
+        "es": "1.ª declinación — femeninos"
       },
       "subtitle": {
         "pt": "ἀλήθεια, δόξα, ὥρα: o genitivo entrega o grupo",
@@ -824,7 +824,7 @@
           "lang": "grc",
           "pt": "discípulo",
           "en": "disciple",
-          "es": "disciple"
+          "es": "discípulo"
         },
         {
           "form": "μαθητοῦ",
@@ -832,7 +832,7 @@
           "lang": "grc",
           "pt": "do discípulo (gen.)",
           "en": "of the disciple (gen.)",
-          "es": "of the disciple (gen.)"
+          "es": "del discípulo (gen.)"
         },
         {
           "form": "προφήτης",
@@ -913,17 +913,17 @@
             {
               "pt": "ὥρα tem alfa puro",
               "en": "ὥρα has pure alpha",
-              "es": "ὥρα has pure alpha"
+              "es": "ὥρα tiene alfa pura"
             },
             {
               "pt": "ὥρα tem alfa impuro (após ω)",
               "en": "ὥρα has impure alpha (after ω)",
-              "es": "ὥρα has impure alpha (after ω)"
+              "es": "ὥρα tiene alfa impura (después de ω)"
             },
             {
               "pt": "ὥρα é masculina",
               "en": "ὥρα is masculine",
-              "es": "ὥρα is masculine"
+              "es": "ὥρα es masculino"
             },
             {
               "pt": "ὥρα é da 2ª declinação",
@@ -1017,7 +1017,7 @@
           "text": {
             "pt": "Masculinos em {-ας}/{-ης} fazem genitivo em {-ου} ({μαθητοῦ}, {προφήτου}) e plural igual ao das femininas.",
             "en": "Masculines in {-ας}/{-ης} make the genitive in {-ου} ({μαθητοῦ}, {προφήτου}) and a plural identical to the feminines'.",
-            "es": "Masculines in {-ας}/{-ης} make the genitive in {-ου} ({μαθητοῦ}, {προφήτου}) and a plural identical to the feminines'."
+            "es": "Los masculinos en {-ας}/{-ης} forman el genitivo en {-ου} ({μαθητοῦ}, {προφήτου}) y un plural idéntico al de los femeninos."
           }
         },
         {
@@ -1109,7 +1109,7 @@
           "gloss": {
             "pt": "o discípulo vê (nominativo singular masculino)",
             "en": "the disciple sees (masculine nominative singular)",
-            "es": "the disciple sees (masculine nominative singular)"
+            "es": "el discípulo ve (nominativo masculino singular)"
           }
         },
         {
@@ -1117,7 +1117,7 @@
           "gloss": {
             "pt": "os profetas dizem (nominativo plural)",
             "en": "the prophets say (nominative plural)",
-            "es": "the prophets say (nominative plural)"
+            "es": "los profetas dicen (nominativo plural)"
           }
         },
         {
@@ -1142,7 +1142,7 @@
           "caption": {
             "pt": "Tabela 1 — Feminino em -η: ἡ ἀλήθεια",
             "en": "Table 1 — Feminine in -η: ἡ ἀλήθεια",
-            "es": "Table 1 — Feminine in -η: ἡ ἀλήθεια"
+            "es": "Tabla 1 — Femenino en -η: ἡ ἀλήθεια"
           },
           "head": [
             {
@@ -1204,7 +1204,7 @@
           "caption": {
             "pt": "Tabela 2 — Feminino em -α: ἡ δόξα e ἡ ὥρα",
             "en": "Table 2 — Feminine in -α: ἡ δόξα and ἡ ὥρα",
-            "es": "Table 2 — Feminine in -α: ἡ δόξα and ἡ ὥρα"
+            "es": "Tabla 2 — Femenino en -α: ἡ δόξα y ἡ ὥρα"
           },
           "head": [
             {
@@ -1357,7 +1357,7 @@
       "subtitle": {
         "pt": "λόγος e ἔργον: masculinos em -ος, neutros em -ον",
         "en": "λόγος and ἔργον: masculines in -ος, neuters in -ον",
-        "es": "λόγος and ἔργον: masculines in -ος, neuters in -ον"
+        "es": "λόγος y ἔργον: masculinos en -ος, neutros en -ον"
       },
       "section": {
         "pt": "O substantivo",
@@ -1400,7 +1400,7 @@
           "lang": "grc",
           "pt": "ser humano",
           "en": "human being",
-          "es": "human being"
+          "es": "ser humano"
         },
         {
           "form": "θεός",
@@ -1472,7 +1472,7 @@
           "lang": "grc",
           "pt": "filho, criança",
           "en": "child",
-          "es": "child"
+          "es": "niño"
         },
         {
           "form": "δῶρον",
@@ -1525,17 +1525,17 @@
             {
               "pt": "Nominativo ou acusativo plural",
               "en": "Nominative or accusative plural",
-              "es": "Nominative or accusative plural"
+              "es": "Nominativo o acusativo plural"
             },
             {
               "pt": "Genitivo singular",
               "en": "Genitive singular",
-              "es": "Genitive singular"
+              "es": "Genitivo singular"
             },
             {
               "pt": "Dativo plural",
               "en": "Dative plural",
-              "es": "Dative plural"
+              "es": "Dativo plural"
             },
             {
               "pt": "Vocativo singular",
@@ -1703,7 +1703,7 @@
           "gloss": {
             "pt": "bem-aventurados os pobres (Mt 5.3)",
             "en": "blessed are the poor (Matt 5:3)",
-            "es": "blessed are the poor (Matt 5:3)"
+            "es": "bienaventurados los pobres (Mt 5:3)"
           }
         },
         {
@@ -1759,7 +1759,7 @@
           "gloss": {
             "pt": "dizem-lhe (verbo + dativo; repare o ν móvel)",
             "en": "they say to him (verb + dative; note the movable ν)",
-            "es": "they say to him (verb + dative; note the movable ν)"
+            "es": "le dicen (verbo + dativo; nótese la ν móvil)"
           }
         }
       ],
@@ -1768,7 +1768,7 @@
           "caption": {
             "pt": "Tabela 1 — Masculino: ὁ λόγος",
             "en": "Table 1 — Masculine: ὁ λόγος",
-            "es": "Table 1 — Masculine: ὁ λόγος"
+            "es": "Tabla 1 — Masculino: ὁ λόγος"
           },
           "head": [
             {
@@ -1830,7 +1830,7 @@
           "caption": {
             "pt": "Tabela 2 — Neutro: τὸ ἔργον",
             "en": "Table 2 — Neuter: τὸ ἔργον",
-            "es": "Table 2 — Neuter: τὸ ἔργον"
+            "es": "Tabla 2 — Neutro: τὸ ἔργον"
           },
           "head": [
             {
@@ -1927,7 +1927,7 @@
           "lang": "grc",
           "pt": "boa (fem.)",
           "en": "good (fem.)",
-          "es": "good (fem.)"
+          "es": "buena (fem.)"
         },
         {
           "form": "ἀγαθόν",
@@ -1935,7 +1935,7 @@
           "lang": "grc",
           "pt": "bom (neut.)",
           "en": "good (neut.)",
-          "es": "good (neut.)"
+          "es": "bueno (neut.)"
         },
         {
           "form": "ἅγιος",
@@ -1943,7 +1943,7 @@
           "lang": "grc",
           "pt": "santo (masc.)",
           "en": "holy (masc.)",
-          "es": "holy (masc.)"
+          "es": "santo (masc.)"
         },
         {
           "form": "ἁγία",
@@ -1951,7 +1951,7 @@
           "lang": "grc",
           "pt": "santa (fem.)",
           "en": "holy (fem.)",
-          "es": "holy (fem.)"
+          "es": "santa (fem.)"
         },
         {
           "form": "δίκαιος",
@@ -1975,7 +1975,7 @@
           "lang": "grc",
           "pt": "belo, bom",
           "en": "beautiful, good",
-          "es": "beautiful, good"
+          "es": "hermoso, bueno"
         },
         {
           "form": "μικρός",
@@ -1983,7 +1983,7 @@
           "lang": "grc",
           "pt": "pequeno",
           "en": "small",
-          "es": "small"
+          "es": "pequeño"
         },
         {
           "form": "πονηρός",
@@ -1991,7 +1991,7 @@
           "lang": "grc",
           "pt": "mau, maligno",
           "en": "evil, wicked",
-          "es": "evil, wicked"
+          "es": "malo, malvado"
         },
         {
           "form": "νεκρός",
@@ -2015,7 +2015,7 @@
           "lang": "grc",
           "pt": "bem-aventurado",
           "en": "blessed",
-          "es": "blessed"
+          "es": "bienaventurado"
         },
         {
           "form": "ἄλλος",
@@ -2247,7 +2247,7 @@
           "gloss": {
             "pt": "o bom servo (atributivo; Mt 25.21)",
             "en": "the good servant (attributive; Matt 25:21)",
-            "es": "the good servant (attributive; Matt 25:21)"
+            "es": "el buen siervo (atributivo; Mt 25:21)"
           }
         },
         {
@@ -2263,7 +2263,7 @@
           "gloss": {
             "pt": "bem-aventurados os pobres (adjetivo substantivado)",
             "en": "blessed are the poor (substantivized adjective)",
-            "es": "blessed are the poor (substantivized adjective)"
+            "es": "bienaventurados los pobres (adjetivo sustantivado)"
           }
         },
         {
@@ -2312,7 +2312,7 @@
           "caption": {
             "pt": "Tabela 1 — ἀγαθός no singular",
             "en": "Table 1 — ἀγαθός, singular",
-            "es": "Table 1 — ἀγαθός, singular"
+            "es": "Tabla 1 — ἀγαθός, singular"
           },
           "head": [
             {
@@ -2454,7 +2454,7 @@
           "caption": {
             "pt": "Tabela 3 — Feminino em -α: δικαία",
             "en": "Table 3 — Feminine in -α: δικαία",
-            "es": "Table 3 — Feminine in -α: δικαία"
+            "es": "Tabla 3 — Femenino en -α: δικαία"
           },
           "head": [
             {
@@ -3291,7 +3291,7 @@
           "lang": "grc",
           "pt": "nós libertamos",
           "en": "we loose",
-          "es": "we loose"
+          "es": "desatamos"
         },
         {
           "form": "λύετε",
@@ -3603,7 +3603,7 @@
           "gloss": {
             "pt": "temos paz (1ª pl.; Rm 5.1)",
             "en": "we have peace (1st pl.; Rom 5:1)",
-            "es": "we have peace (1st pl.; Rom 5:1)"
+            "es": "tenemos paz (1.ª pl.; Rom 5:1)"
           }
         },
         {
@@ -3619,7 +3619,7 @@
           "gloss": {
             "pt": "dizem-lhe (3ª pl. com ν móvel)",
             "en": "they say to him (3rd pl. with movable ν)",
-            "es": "they say to him (3rd pl. with movable ν)"
+            "es": "le dicen (3.ª pl. con ν móvil)"
           }
         },
         {
@@ -3660,7 +3660,7 @@
           "caption": {
             "pt": "Tabela 1 — Presente ativo de λύω",
             "en": "Table 1 — Present active of λύω",
-            "es": "Table 1 — Present active of λύω"
+            "es": "Tabla 1 — Presente activo de λύω"
           },
           "head": [
             {
@@ -4377,7 +4377,7 @@
           "lang": "grc",
           "pt": "eu/eles libertava(m) (impf.)",
           "en": "I/they was/were loosing (impf.)",
-          "es": "I/they was/were loosing (impf.)"
+          "es": "yo desataba / ellos desataban (impf.)"
         },
         {
           "form": "ἔλυες",
@@ -4425,7 +4425,7 @@
           "lang": "grc",
           "pt": "nós libertamos (aor.)",
           "en": "we loosed (aor.)",
-          "es": "we loosed (aor.)"
+          "es": "desatamos (aor.)"
         },
         {
           "form": "ἔλυσαν",
@@ -4433,7 +4433,7 @@
           "lang": "grc",
           "pt": "eles libertaram (aor.)",
           "en": "they loosed (aor.)",
-          "es": "they loosed (aor.)"
+          "es": "desataron (aor.)"
         },
         {
           "form": "ἐδίδασκεν",
@@ -4489,7 +4489,7 @@
           "lang": "grc",
           "pt": "creram (aor.)",
           "en": "they believed (aor.)",
-          "es": "they believed (aor.)"
+          "es": "creyeron (aor.)"
         },
         {
           "form": "ἦλθεν",
@@ -4511,7 +4511,7 @@
           {
             "pt": "Imperfeito (tema do presente)",
             "en": "Imperfect (present stem)",
-            "es": "Imperfect (present stem)"
+            "es": "Imperfecto (tema de presente)"
           },
           {
             "pt": "Aoristo (sigma entre tema e terminação)",
@@ -4526,14 +4526,14 @@
           {
             "pt": "Perfeito sem reduplicação",
             "en": "Perfect without reduplication",
-            "es": "Perfect without reduplication"
+            "es": "Perfecto sin reduplicación"
           }
         ],
         "answer": 1,
         "hint": {
           "pt": "Procure o σ: ἔ-λυ-σ-αν.",
           "en": "Look for the σ: ἔ-λυ-σ-αν.",
-          "es": "Look for the σ: ἔ-λυ-σ-αν."
+          "es": "Busca la σ: ἔ-λυ-σ-αν."
         }
       },
       "exercises": [
@@ -4572,7 +4572,7 @@
             {
               "pt": "Ativo × passivo",
               "en": "Active vs passive",
-              "es": "Active vs passive"
+              "es": "Activa frente a pasiva"
             },
             {
               "pt": "Ordem × descrição",
@@ -4758,7 +4758,7 @@
           "gloss": {
             "pt": "ouviram a voz (aumento temporal; At 9.7)",
             "en": "they heard the voice (temporal augment; Acts 9:7)",
-            "es": "they heard the voice (temporal augment; Acts 9:7)"
+            "es": "oyeron la voz (aumento temporal; Hch 9:7)"
           }
         },
         {
@@ -4791,7 +4791,7 @@
           "caption": {
             "pt": "Tabela 1 — Imperfeito ativo de λύω",
             "en": "Table 1 — Active imperfect of λύω",
-            "es": "Table 1 — Active imperfect of λύω"
+            "es": "Tabla 1 — Imperfecto activo de λύω"
           },
           "head": [
             {
@@ -5162,7 +5162,7 @@
           "hint": {
             "pt": "Optativo + μή: o modo do desejo — regra §5.",
             "en": "Optative + μή: the mood of wishing — rule §5.",
-            "es": "Optative + μή: the mood of wishing — rule §5."
+            "es": "Optativo + μή: el modo del deseo — regla §5."
           }
         },
         {
@@ -5540,7 +5540,7 @@
       "title": {
         "pt": "Imperativo",
         "en": "Imperative",
-        "es": "Imperative"
+        "es": "Imperativo"
       },
       "subtitle": {
         "pt": "λῦε × λῦσον: ordenar em processo ou em ato",
@@ -5687,7 +5687,7 @@
           {
             "pt": "O aoristo não existe para esse verbo",
             "en": "The aorist does not exist for this verb",
-            "es": "The aorist does not exist for this verb"
+            "es": "El aoristo no existe para este verbo"
           },
           {
             "pt": "É ordem dada só aos apóstolos",
@@ -6162,7 +6162,7 @@
           "lang": "grc",
           "pt": "o que liberta",
           "en": "the one loosing",
-          "es": "the one loosing"
+          "es": "el que desata"
         },
         {
           "form": "λύσας",
@@ -6250,7 +6250,7 @@
           {
             "pt": "Genitivo absoluto",
             "en": "Genitive absolute",
-            "es": "Genitive absolute"
+            "es": "Genitivo absoluto"
           },
           {
             "pt": "Complemento de θέλω",
@@ -6291,12 +6291,12 @@
             {
               "pt": "Anterior à principal («tendo ouvido»)",
               "en": "Prior to the main one (\"having heard\")",
-              "es": "Prior to the main one (\"having heard\")"
+              "es": "Anterior a la acción principal (\"habiendo oído\")"
             },
             {
               "pt": "Simultânea («ouvindo»)",
               "en": "Simultaneous (\"hearing\")",
-              "es": "Simultaneous (\"hearing\")"
+              "es": "Simultánea (\"oyendo\")"
             },
             {
               "pt": "Posterior («para ouvir»)",
@@ -6371,7 +6371,7 @@
           "text": {
             "pt": "Infinitivo = verbo-substantivo (sem pessoa/número). Particípio = verbo-adjetivo (com gênero/número/caso).",
             "en": "Infinitive = verb-noun (no person/number). Participle = verb-adjective (with gender/number/case).",
-            "es": "Infinitive = verb-noun (no person/number). Participle = verb-adjective (with gender/number/case)."
+            "es": "Infinitivo = verbo-sustantivo (sin persona ni número). Participio = verbo-adjetivo (con género, número y caso)."
           }
         },
         {
@@ -6417,7 +6417,7 @@
           "text": {
             "pt": "Os caps. 21–22 destrincham cada particípio com paradigmas completos e os oito usos circunstanciais. Aqui basta reconhecer as formas e a lógica dono-da-ação.",
             "en": "Chapters 21–22 dissect each participle with full paradigms and the eight circumstantial uses. Here, recognizing the forms and the action-owner logic suffices.",
-            "es": "Chapters 21–22 dissect each participle with full paradigms and the eight circumstantial uses. Here, recognizing the forms and the action-owner logic suffices."
+            "es": "Los capítulos 21–22 analizan cada participio con paradigmas completos y los ocho usos circunstanciales. Aquí basta reconocer las formas y la lógica del sujeto de la acción."
           }
         },
         {
@@ -6455,7 +6455,7 @@
           "gloss": {
             "pt": "de modo que cressem (resultado)",
             "en": "so that they believed (result)",
-            "es": "so that they believed (result)"
+            "es": "de modo que creyeron (resultado)"
           }
         },
         {
@@ -6471,7 +6471,7 @@
           "gloss": {
             "pt": "os que creem (plural substantivado)",
             "en": "those who believe (substantivized plural)",
-            "es": "those who believe (substantivized plural)"
+            "es": "los que creen (plural sustantivado)"
           }
         },
         {
@@ -6676,7 +6676,7 @@
           "lang": "grc",
           "pt": "somos",
           "en": "we are",
-          "es": "we are"
+          "es": "somos"
         },
         {
           "form": "εἰσίν",
@@ -6684,7 +6684,7 @@
           "lang": "grc",
           "pt": "são",
           "en": "they are",
-          "es": "they are"
+          "es": "son"
         },
         {
           "form": "ἤμην",
@@ -7009,7 +7009,7 @@
           "gloss": {
             "pt": "serão dois (futuro; Mt 19.5)",
             "en": "they shall be two (future; Matt 19:5)",
-            "es": "they shall be two (future; Matt 19:5)"
+            "es": "serán dos (futuro; Mt 19:5)"
           }
         },
         {
@@ -7130,7 +7130,7 @@
           "caption": {
             "pt": "Tabela 2 — Imperfeito de εἰμί",
             "en": "Table 2 — Imperfect of εἰμί",
-            "es": "Table 2 — Imperfect of εἰμί"
+            "es": "Tabla 2 — Imperfecto de εἰμί"
           },
           "head": [
             {
@@ -7284,7 +7284,7 @@
           "lang": "grc",
           "pt": "dou",
           "en": "I give",
-          "es": "I give"
+          "es": "doy"
         },
         {
           "form": "δίδως",
@@ -7292,7 +7292,7 @@
           "lang": "grc",
           "pt": "dás",
           "en": "you give",
-          "es": "you give"
+          "es": "das"
         },
         {
           "form": "δίδωσι",
@@ -7300,7 +7300,7 @@
           "lang": "grc",
           "pt": "dá",
           "en": "he gives",
-          "es": "he gives"
+          "es": "da"
         },
         {
           "form": "ἔδωκα",
@@ -7308,7 +7308,7 @@
           "lang": "grc",
           "pt": "dei",
           "en": "I gave",
-          "es": "I gave"
+          "es": "di"
         },
         {
           "form": "ἔδωκεν",
@@ -7316,7 +7316,7 @@
           "lang": "grc",
           "pt": "deu",
           "en": "he gave",
-          "es": "he gave"
+          "es": "dio"
         },
         {
           "form": "τίθημι",
@@ -7324,7 +7324,7 @@
           "lang": "grc",
           "pt": "ponho",
           "en": "I put",
-          "es": "I put"
+          "es": "pongo"
         },
         {
           "form": "τίθησι",
@@ -7332,7 +7332,7 @@
           "lang": "grc",
           "pt": "põe",
           "en": "he puts",
-          "es": "he puts"
+          "es": "pone"
         },
         {
           "form": "ἔθηκα",
@@ -7340,7 +7340,7 @@
           "lang": "grc",
           "pt": "pus",
           "en": "I put (aor.)",
-          "es": "I put (aor.)"
+          "es": "puse (aor.)"
         },
         {
           "form": "ἵστημι",
@@ -7348,7 +7348,7 @@
           "lang": "grc",
           "pt": "ponho de pé",
           "en": "I set up",
-          "es": "I set up"
+          "es": "coloco, pongo en pie"
         },
         {
           "form": "ἔστησα",
@@ -7356,7 +7356,7 @@
           "lang": "grc",
           "pt": "pus de pé",
           "en": "I set up (aor.)",
-          "es": "I set up (aor.)"
+          "es": "coloqué, puse en pie (aor.)"
         },
         {
           "form": "ἔστη",
@@ -7364,7 +7364,7 @@
           "lang": "grc",
           "pt": "pôs-se de pé",
           "en": "he stood (aor.)",
-          "es": "he stood (aor.)"
+          "es": "se puso en pie (aor.)"
         },
         {
           "form": "ἕστηκα",
@@ -7372,7 +7372,7 @@
           "lang": "grc",
           "pt": "estou de pé",
           "en": "I stand (perf.)",
-          "es": "I stand (perf.)"
+          "es": "estoy en pie (perf.)"
         },
         {
           "form": "δείκνυμι",
@@ -7380,7 +7380,7 @@
           "lang": "grc",
           "pt": "mostro",
           "en": "I show",
-          "es": "I show"
+          "es": "muestro"
         },
         {
           "form": "ἔδειξα",
@@ -7388,7 +7388,7 @@
           "lang": "grc",
           "pt": "mostrei",
           "en": "I showed",
-          "es": "I showed"
+          "es": "mostré"
         },
         {
           "form": "ἀπόλλυμι",
@@ -7396,7 +7396,7 @@
           "lang": "grc",
           "pt": "destruo, perco",
           "en": "I destroy, lose",
-          "es": "I destroy, lose"
+          "es": "destruyo, pierdo"
         }
       ],
       "exercise": {
@@ -7410,12 +7410,12 @@
           {
             "pt": "δίδωμι (aoristo em -κα)",
             "en": "δίδωμι (-κα aorist)",
-            "es": "δίδωμι (-κα aorist)"
+            "es": "δίδωμι (aoristo en -κα)"
           },
           {
             "pt": "λύω (aoristo sigmático)",
             "en": "λύω (sigmatic aorist)",
-            "es": "λύω (sigmatic aorist)"
+            "es": "λύω (aoristo sigmático)"
           },
           {
             "pt": "τίθημι",
@@ -7455,28 +7455,28 @@
           "prompt": {
             "pt": "«ἔστη» (Lc 1.11) é transitivo ou intransitivo?",
             "en": "\"ἔστη\" (Luke 1:11) is transitive or intransitive?",
-            "es": "\"ἔστη\" (Luke 1:11) is transitive or intransitive?"
+            "es": "\"ἔστη\" (Lc 1:11) ¿es transitivo o intransitivo?"
           },
           "options": [
             {
               "pt": "Intransitivo: «pôs-se de pé» (aoristo 2º)",
               "en": "Intransitive: \"he stood\" (2nd aorist)",
-              "es": "Intransitive: \"he stood\" (2nd aorist)"
+              "es": "Intransitivo: \"se puso en pie\" (2.º aoristo)"
             },
             {
               "pt": "Transitivo: «pô-lo de pé»",
               "en": "Transitive: \"he set him up\"",
-              "es": "Transitive: \"he set him up\""
+              "es": "Transitivo: \"lo colocó\""
             },
             {
               "pt": "Passivo: «foi posto»",
               "en": "Passive: \"he was set\"",
-              "es": "Passive: \"he was set\""
+              "es": "Pasivo: \"fue colocado\""
             },
             {
               "pt": "Imperativo: «põe-te!»",
               "en": "Imperative: \"stand!\"",
-              "es": "Imperative: \"stand!\""
+              "es": "Imperativo: \"¡ponte en pie!\""
             }
           ],
           "answer": 0,
@@ -7582,7 +7582,7 @@
           "label": {
             "pt": "Limpeza:",
             "en": "Cleanup:",
-            "es": "Cleanup:"
+            "es": "Depuración:"
           },
           "text": {
             "pt": "{ἀπόλλυμι} «destruir» aparece no presente médio {ἀπόλλυται} «perece» (Jo 3.16: {ἵνα μὴ ἀπόληται}) e no aoristo regular {ἀπώλεσα}. É o -νυμι mais frequente do Novo Testamento.",
@@ -7594,7 +7594,7 @@
           "label": {
             "pt": "Frequência:",
             "en": "Frequency:",
-            "es": "Frequency:"
+            "es": "Frecuencia:"
           },
           "text": {
             "pt": "{δίδωμι} e {τίθημι} estão entre os 20 verbos mais frequentes do Novo Testamento. O esforço deste capítulo se paga em toda página.",
@@ -7609,7 +7609,7 @@
           "gloss": {
             "pt": "dá-lhes (3ª sg.; Mc 6.41)",
             "en": "he gives to them (3rd sg.; Mark 6:41)",
-            "es": "he gives to them (3rd sg.; Mark 6:41)"
+            "es": "les da (3.ª sg.; Mc 6:41)"
           }
         },
         {
@@ -7617,7 +7617,7 @@
           "gloss": {
             "pt": "deu-lhes autoridade (aoristo; Mc 6.7)",
             "en": "he gave them authority (aorist; Mark 6:7)",
-            "es": "he gave them authority (aorist; Mark 6:7)"
+            "es": "les dio autoridad (aoristo; Mc 6:7)"
           }
         },
         {
@@ -7625,7 +7625,7 @@
           "gloss": {
             "pt": "dá a vida (Jo 10.11; lit. «põe a alma»)",
             "en": "he lays down his life (John 10:11; lit. \"puts the soul\")",
-            "es": "he lays down his life (John 10:11; lit. \"puts the soul\")"
+            "es": "da su vida (Jn 10:11; lit. \"pone el alma\")"
           }
         },
         {
@@ -7633,7 +7633,7 @@
           "gloss": {
             "pt": "pô-lo (aoristo; Mc 15.46)",
             "en": "he laid him (aorist; Mark 15:46)",
-            "es": "he laid him (aorist; Mark 15:46)"
+            "es": "lo puso (aoristo; Mc 15:46)"
           }
         },
         {
@@ -7641,7 +7641,7 @@
           "gloss": {
             "pt": "pô-lo de pé (transitivo)",
             "en": "he set him up (transitive)",
-            "es": "he set him up (transitive)"
+            "es": "lo colocó (transitivo)"
           }
         },
         {
@@ -7649,7 +7649,7 @@
           "gloss": {
             "pt": "pôs-se diante (intransitivo; Lc 1.11)",
             "en": "he stood before (intransitive; Luke 1:11)",
-            "es": "he stood before (intransitive; Luke 1:11)"
+            "es": "se presentó delante (intransitivo; Lc 1:11)"
           }
         },
         {
@@ -7657,7 +7657,7 @@
           "gloss": {
             "pt": "estou de pé diante (perfeito; At 26.16)",
             "en": "I stand before (perfect; Acts 26:16)",
-            "es": "I stand before (perfect; Acts 26:16)"
+            "es": "estoy ante (perfecto; Hch 26:16)"
           }
         },
         {
@@ -7665,7 +7665,7 @@
           "gloss": {
             "pt": "mostra-nos (aoristo de δείκνυμι; Jo 14.8)",
             "en": "show us (aorist of δείκνυμι; John 14:8)",
-            "es": "show us (aorist of δείκνυμι; John 14:8)"
+            "es": "muéstranos (aoristo de δείκνυμι; Jn 14:8)"
           }
         },
         {
@@ -7673,7 +7673,7 @@
           "gloss": {
             "pt": "dão dons (3ª pl.; Mt 7.11)",
             "en": "they give gifts (3rd pl.; Matt 7:11)",
-            "es": "they give gifts (3rd pl.; Matt 7:11)"
+            "es": "dan dones (3.ª pl.; Mt 7:11)"
           }
         }
       ],
@@ -7682,7 +7682,7 @@
           "caption": {
             "pt": "Tabela 1 — Presente ativo de δίδωμι",
             "en": "Table 1 — Present active of δίδωμι",
-            "es": "Table 1 — Present active of δίδωμι"
+            "es": "Tabla 1 — Presente activo de δίδωμι"
           },
           "head": [
             {
@@ -7800,7 +7800,7 @@
           "caption": {
             "pt": "Tabela 3 — ἵστημι: transitivo × intransitivo",
             "en": "Table 3 — ἵστημι: transitive vs intransitive",
-            "es": "Table 3 — ἵστημι: transitive vs intransitive"
+            "es": "Tabla 3 — ἵστημι: transitivo frente a intransitivo"
           },
           "head": [
             {
@@ -7873,7 +7873,7 @@
           "lang": "grc",
           "pt": "carne",
           "en": "flesh",
-          "es": "flesh"
+          "es": "carne"
         },
         {
           "form": "σαρκός",
@@ -7881,7 +7881,7 @@
           "lang": "grc",
           "pt": "da carne",
           "en": "of flesh",
-          "es": "of flesh"
+          "es": "de carne"
         },
         {
           "form": "σαρκί",
@@ -7889,7 +7889,7 @@
           "lang": "grc",
           "pt": "em carne",
           "en": "in flesh",
-          "es": "in flesh"
+          "es": "en carne"
         },
         {
           "form": "σάρκες",
@@ -7897,7 +7897,7 @@
           "lang": "grc",
           "pt": "carnes (pl.)",
           "en": "fleshes (pl.)",
-          "es": "fleshes (pl.)"
+          "es": "carnes (pl.)"
         },
         {
           "form": "πνεῦμα",
@@ -7905,7 +7905,7 @@
           "lang": "grc",
           "pt": "espírito",
           "en": "spirit",
-          "es": "spirit"
+          "es": "espíritu"
         },
         {
           "form": "πνεύματος",
@@ -7913,7 +7913,7 @@
           "lang": "grc",
           "pt": "do espírito",
           "en": "of the spirit",
-          "es": "of the spirit"
+          "es": "del espíritu"
         },
         {
           "form": "πνεύματι",
@@ -7921,7 +7921,7 @@
           "lang": "grc",
           "pt": "em espírito",
           "en": "in spirit",
-          "es": "in spirit"
+          "es": "en espíritu"
         },
         {
           "form": "σῶμα",
@@ -7945,7 +7945,7 @@
           "lang": "grc",
           "pt": "sangue",
           "en": "blood",
-          "es": "blood"
+          "es": "sangre"
         },
         {
           "form": "πατήρ",
@@ -7953,7 +7953,7 @@
           "lang": "grc",
           "pt": "pai",
           "en": "father",
-          "es": "father"
+          "es": "padre"
         },
         {
           "form": "πατρός",
@@ -7961,7 +7961,7 @@
           "lang": "grc",
           "pt": "do pai",
           "en": "of the father",
-          "es": "of the father"
+          "es": "del padre"
         },
         {
           "form": "Πάτερ",
@@ -7969,7 +7969,7 @@
           "lang": "grc",
           "pt": "Pai! (voc.)",
           "en": "Father! (voc.)",
-          "es": "Father! (voc.)"
+          "es": "¡Padre! (voc.)"
         },
         {
           "form": "μήτηρ",
@@ -7977,7 +7977,7 @@
           "lang": "grc",
           "pt": "mãe",
           "en": "mother",
-          "es": "mother"
+          "es": "madre"
         },
         {
           "form": "γυνή",
@@ -7985,7 +7985,7 @@
           "lang": "grc",
           "pt": "mulher",
           "en": "woman",
-          "es": "woman"
+          "es": "mujer"
         },
         {
           "form": "ἀνήρ",
@@ -7993,7 +7993,7 @@
           "lang": "grc",
           "pt": "homem, marido",
           "en": "man, husband",
-          "es": "man, husband"
+          "es": "hombre, esposo"
         }
       ],
       "exercise": {
@@ -8007,22 +8007,22 @@
           {
             "pt": "σαρκ-, tirando -ος do genitivo σαρκός",
             "en": "σαρκ-, dropping -ος from genitive σαρκός",
-            "es": "σαρκ-, dropping -ος from genitive σαρκός"
+            "es": "σαρκ-, quitando -ος del genitivo σαρκός"
           },
           {
             "pt": "σαρ-, tirando -ξ do nominativo",
             "en": "σαρ-, dropping -ξ from the nominative",
-            "es": "σαρ-, dropping -ξ from the nominative"
+            "es": "σαρ-, quitando -ξ del nominativo"
           },
           {
             "pt": "σαρκς-, somando nominativo e genitivo",
             "en": "σαρκς-, adding nominative and genitive",
-            "es": "σαρκς-, adding nominative and genitive"
+            "es": "σαρκς-, sumando nominativo y genitivo"
           },
           {
             "pt": "σα-, primeira sílaba",
             "en": "σα-, first syllable",
-            "es": "σα-, first syllable"
+            "es": "σα-, primera sílaba"
           }
         ],
         "answer": 0,
@@ -8058,22 +8058,22 @@
             {
               "pt": "Nominativo ou acusativo plural (neutro em -α)",
               "en": "Nominative or accusative plural (neuter in -α)",
-              "es": "Nominative or accusative plural (neuter in -α)"
+              "es": "Nominativo o acusativo plural (neutro en -α)"
             },
             {
               "pt": "Genitivo singular",
               "en": "Genitive singular",
-              "es": "Genitive singular"
+              "es": "Genitivo singular"
             },
             {
               "pt": "Dativo plural",
               "en": "Dative plural",
-              "es": "Dative plural"
+              "es": "Dativo plural"
             },
             {
               "pt": "Vocativo singular",
               "en": "Vocative singular",
-              "es": "Vocative singular"
+              "es": "Vocativo singular"
             }
           ],
           "answer": 0,
@@ -8179,7 +8179,7 @@
           "label": {
             "pt": "Como analisar:",
             "en": "How to parse:",
-            "es": "How to parse:"
+            "es": "Cómo analizar:"
           },
           "text": {
             "pt": "Diante de forma desconhecida, remova a terminação candidata (-ος, -ι, -α, -ες, -ῶν, -σι) e teste o resto como tema: {νυκτ-} + {-ός} = {νυκτός} → {νύξ} «noite». Três segundos de teste evitam três minutos de dicionário.",
@@ -8206,7 +8206,7 @@
           "gloss": {
             "pt": "vindo em carne (dativo; 1Jo 4.2)",
             "en": "come in flesh (dative; 1 John 4:2)",
-            "es": "come in flesh (dative; 1 John 4:2)"
+            "es": "venido en carne (dativo; 1 Jn 4:2)"
           }
         },
         {
@@ -8214,7 +8214,7 @@
           "gloss": {
             "pt": "o meu espírito (Lc 1.47)",
             "en": "my spirit (Luke 1:47)",
-            "es": "my spirit (Luke 1:47)"
+            "es": "mi espíritu (Lc 1:47)"
           }
         },
         {
@@ -8222,7 +8222,7 @@
           "gloss": {
             "pt": "Pai nosso (vocativo; Mt 6.9)",
             "en": "our Father (vocative; Matt 6:9)",
-            "es": "our Father (vocative; Matt 6:9)"
+            "es": "Padre nuestro (vocativo; Mt 6:9)"
           }
         },
         {
@@ -8230,7 +8230,7 @@
           "gloss": {
             "pt": "em espírito (dativo de esfera)",
             "en": "in spirit (dative of sphere)",
-            "es": "in spirit (dative of sphere)"
+            "es": "en espíritu (dativo de esfera)"
           }
         },
         {
@@ -8238,7 +8238,7 @@
           "gloss": {
             "pt": "as palavras ditas (neutro plural)",
             "en": "the spoken words (neuter plural)",
-            "es": "the spoken words (neuter plural)"
+            "es": "las palabras dichas (neutro plural)"
           }
         },
         {
@@ -8246,7 +8246,7 @@
           "gloss": {
             "pt": "por meio do sangue (genitivo; Hb 9.12)",
             "en": "through the blood (genitive; Heb 9:12)",
-            "es": "through the blood (genitive; Heb 9:12)"
+            "es": "por medio de la sangre (genitivo; Heb 9:12)"
           }
         },
         {
@@ -8254,7 +8254,7 @@
           "gloss": {
             "pt": "irmãos! (vocativo plural; At 2.29)",
             "en": "brothers! (plural vocative; Acts 2:29)",
-            "es": "brothers! (plural vocative; Acts 2:29)"
+            "es": "¡hermanos! (vocativo plural; Hch 2:29)"
           }
         },
         {
@@ -8262,7 +8262,7 @@
           "gloss": {
             "pt": "à mulher (dativo; Jo 4.27)",
             "en": "to the woman (dative; John 4:27)",
-            "es": "to the woman (dative; John 4:27)"
+            "es": "a la mujer (dativo; Jn 4:27)"
           }
         },
         {
@@ -8270,7 +8270,7 @@
           "gloss": {
             "pt": "sobre mãos (acusativo plural de χείρ)",
             "en": "onto hands (accusative plural of χείρ)",
-            "es": "onto hands (accusative plural of χείρ)"
+            "es": "sobre las manos (acusativo plural de χείρ)"
           }
         },
         {
@@ -8278,7 +8278,7 @@
           "gloss": {
             "pt": "a todos os homens (dativo plural; 1Tm 2.4)",
             "en": "to all men (dative plural; 1 Tim 2:4)",
-            "es": "to all men (dative plural; 1 Tim 2:4)"
+            "es": "a todos los hombres (dativo plural; 1 Tim 2:4)"
           }
         }
       ],
@@ -8512,7 +8512,7 @@
           "lang": "grc",
           "pt": "eu (ênfase)",
           "en": "I (emphatic)",
-          "es": "I (emphatic)"
+          "es": "yo (enfático)"
         },
         {
           "form": "ἐμοῦ",
@@ -8520,7 +8520,7 @@
           "lang": "grc",
           "pt": "de mim (tônica)",
           "en": "of me (stressed)",
-          "es": "of me (stressed)"
+          "es": "de mí (tónico)"
         },
         {
           "form": "μου",
@@ -8552,7 +8552,7 @@
           "lang": "grc",
           "pt": "nosso, de nós",
           "en": "our, of us",
-          "es": "our, of us"
+          "es": "nuestro, de nosotros"
         },
         {
           "form": "σύ",
@@ -8560,7 +8560,7 @@
           "lang": "grc",
           "pt": "tu (ênfase)",
           "en": "you (emphatic)",
-          "es": "you (emphatic)"
+          "es": "tú (enfático)"
         },
         {
           "form": "σοῦ",
@@ -8568,7 +8568,7 @@
           "lang": "grc",
           "pt": "de ti (tônica)",
           "en": "of you (stressed)",
-          "es": "of you (stressed)"
+          "es": "de ti (tónico)"
         },
         {
           "form": "σου",
@@ -8576,7 +8576,7 @@
           "lang": "grc",
           "pt": "teu, te",
           "en": "your, you",
-          "es": "your, you"
+          "es": "tu, te"
         },
         {
           "form": "σοι",
@@ -8584,7 +8584,7 @@
           "lang": "grc",
           "pt": "a ti",
           "en": "to you",
-          "es": "to you"
+          "es": "a ti"
         },
         {
           "form": "αὐτός",
@@ -8592,7 +8592,7 @@
           "lang": "grc",
           "pt": "o próprio, mesmo",
           "en": "himself, same",
-          "es": "himself, same"
+          "es": "él mismo, el mismo"
         },
         {
           "form": "αὐτόν",
@@ -8608,7 +8608,7 @@
           "lang": "grc",
           "pt": "deles",
           "en": "their, of them",
-          "es": "their, of them"
+          "es": "su, de ellos"
         },
         {
           "form": "ἑαυτόν",
@@ -8616,7 +8616,7 @@
           "lang": "grc",
           "pt": "a si mesmo",
           "en": "himself",
-          "es": "himself"
+          "es": "a sí mismo"
         }
       ],
       "exercise": {
@@ -8630,22 +8630,22 @@
           {
             "pt": "Ênfase solene («TU és»)",
             "en": "Solemn emphasis (\"YOU are\")",
-            "es": "Solemn emphasis (\"YOU are\")"
+            "es": "Énfasis solemne (\"TÚ eres\")"
           },
           {
             "pt": "Erro de concordância",
             "en": "Agreement error",
-            "es": "Agreement error"
+            "es": "Error de concordancia"
           },
           {
             "pt": "Plural majestático",
             "en": "Majestic plural",
-            "es": "Majestic plural"
+            "es": "Plural mayestático"
           },
           {
             "pt": "Sujeito indeterminado",
             "en": "Indefinite subject",
-            "es": "Indefinite subject"
+            "es": "Sujeto indefinido"
           }
         ],
         "answer": 0,
@@ -8681,22 +8681,22 @@
             {
               "pt": "A mesma palavra",
               "en": "The same word",
-              "es": "The same word"
+              "es": "La misma palabra"
             },
             {
               "pt": "A própria palavra (intensivo)",
               "en": "The word itself (intensive)",
-              "es": "The word itself (intensive)"
+              "es": "La palabra misma (intensivo)"
             },
             {
               "pt": "Ele disse a palavra",
               "en": "He said the word",
-              "es": "He said the word"
+              "es": "Él dijo la palabra"
             },
             {
               "pt": "A palavra dele",
               "en": "His word",
-              "es": "His word"
+              "es": "Su palabra"
             }
           ],
           "answer": 0,
@@ -8802,7 +8802,7 @@
           "label": {
             "pt": "Fonética:",
             "en": "Phonetics:",
-            "es": "Phonetics:"
+            "es": "Fonética:"
           },
           "text": {
             "pt": "Enclíticas ganham acento quando a palavra anterior é oxítona ou quando duas enclíticas se empilham ({ἄκουσόν μου} «ouve-me»). Os editores marcam esses acentos — não os confunda com formas tônicas.",
@@ -8814,7 +8814,7 @@
           "label": {
             "pt": "Reflexivo:",
             "en": "Reflexive:",
-            "es": "Reflexive:"
+            "es": "Reflexivo:"
           },
           "text": {
             "pt": "Para «a si mesmo», o grego compõe {ἑαυτόν} (αὐτός + prefixo reflexivo): {ἑαυτὸν ἐταπείνωσεν} «humilhou-se a si mesmo» (Fp 2.8). O cap. 26 (demonstrativos) completa o quadro pronominal.",
@@ -8829,7 +8829,7 @@
           "gloss": {
             "pt": "tu és o meu filho (ênfase; Mc 1.11)",
             "en": "you are my Son (emphasis; Mark 1:11)",
-            "es": "you are my Son (emphasis; Mark 1:11)"
+            "es": "tú eres mi Hijo (énfasis; Mc 1:11)"
           }
         },
         {
@@ -8837,7 +8837,7 @@
           "gloss": {
             "pt": "EU SOU (Jo 8.58; fórmula divina)",
             "en": "I AM (John 8:58; divine formula)",
-            "es": "I AM (John 8:58; divine formula)"
+            "es": "YO SOY (Jn 8:58; fórmula divina)"
           }
         },
         {
@@ -8845,7 +8845,7 @@
           "gloss": {
             "pt": "vós sois o sal (contraste; Mt 5.13)",
             "en": "you are the salt (contrast; Matt 5:13)",
-            "es": "you are the salt (contrast; Matt 5:13)"
+            "es": "vosotros sois la sal (contraste; Mt 5:13)"
           }
         },
         {
@@ -8853,7 +8853,7 @@
           "gloss": {
             "pt": "o meu filho (enclítica possessiva)",
             "en": "my son (possessive enclitic)",
-            "es": "my son (possessive enclitic)"
+            "es": "mi hijo (enclítico posesivo)"
           }
         },
         {
@@ -8861,7 +8861,7 @@
           "gloss": {
             "pt": "digo-te (objeto enclítico)",
             "en": "I tell you (enclitic object)",
-            "es": "I tell you (enclitic object)"
+            "es": "te digo (objeto enclítico)"
           }
         },
         {
@@ -8869,7 +8869,7 @@
           "gloss": {
             "pt": "o próprio Senhor (intensivo; 1Ts 4.16)",
             "en": "the Lord himself (intensive; 1 Thess 4:16)",
-            "es": "the Lord himself (intensive; 1 Thess 4:16)"
+            "es": "el Señor mismo (intensivo; 1 Tes 4:16)"
           }
         },
         {
@@ -8877,7 +8877,7 @@
           "gloss": {
             "pt": "viu-o (pronome oblíquo)",
             "en": "he saw him (oblique pronoun)",
-            "es": "he saw him (oblique pronoun)"
+            "es": "lo vio (pronombre oblicuo)"
           }
         },
         {
@@ -8885,7 +8885,7 @@
           "gloss": {
             "pt": "com eles (genitivo plural)",
             "en": "with them (genitive plural)",
-            "es": "with them (genitive plural)"
+            "es": "con ellos (genitivo plural)"
           }
         },
         {
@@ -8893,7 +8893,7 @@
           "gloss": {
             "pt": "digais a mesma coisa (1Co 1.10)",
             "en": "say the same thing (1 Cor 1:10)",
-            "es": "say the same thing (1 Cor 1:10)"
+            "es": "hablad una misma cosa (1 Cor 1:10)"
           }
         },
         {
@@ -8901,7 +8901,7 @@
           "gloss": {
             "pt": "juntos, no mesmo lugar (At 2.1)",
             "en": "together, in the same place (Acts 2:1)",
-            "es": "together, in the same place (Acts 2:1)"
+            "es": "juntos, en un mismo lugar (Hch 2:1)"
           }
         }
       ],
@@ -9184,7 +9184,7 @@
           "lang": "grc",
           "pt": "tenho libertado",
           "en": "I have loosed",
-          "es": "I have loosed"
+          "es": "he desatado"
         },
         {
           "form": "λέλυκε",
@@ -9192,7 +9192,7 @@
           "lang": "grc",
           "pt": "tem libertado",
           "en": "he has loosed",
-          "es": "he has loosed"
+          "es": "ha desatado"
         },
         {
           "form": "λέλυμαι",
@@ -9200,7 +9200,7 @@
           "lang": "grc",
           "pt": "estou liberto",
           "en": "I stand loosed",
-          "es": "I stand loosed"
+          "es": "estoy desatado"
         },
         {
           "form": "λέλυται",
@@ -9208,7 +9208,7 @@
           "lang": "grc",
           "pt": "está liberto",
           "en": "it stands loosed",
-          "es": "it stands loosed"
+          "es": "está desatado"
         },
         {
           "form": "λελυκώς",
@@ -9216,7 +9216,7 @@
           "lang": "grc",
           "pt": "tendo libertado",
           "en": "having loosed",
-          "es": "having loosed"
+          "es": "habiendo desatado"
         },
         {
           "form": "γέγραπται",
@@ -9224,7 +9224,7 @@
           "lang": "grc",
           "pt": "está escrito",
           "en": "it stands written",
-          "es": "it stands written"
+          "es": "está escrito"
         },
         {
           "form": "γέγραφα",
@@ -9232,7 +9232,7 @@
           "lang": "grc",
           "pt": "tenho escrito",
           "en": "I have written",
-          "es": "I have written"
+          "es": "he escrito"
         },
         {
           "form": "πεπίστευκα",
@@ -9240,7 +9240,7 @@
           "lang": "grc",
           "pt": "tenho crido",
           "en": "I have believed",
-          "es": "I have believed"
+          "es": "he creído"
         },
         {
           "form": "ἕστηκα",
@@ -9248,7 +9248,7 @@
           "lang": "grc",
           "pt": "estou de pé",
           "en": "I stand",
-          "es": "I stand"
+          "es": "estoy en pie"
         },
         {
           "form": "πέποιθα",
@@ -9256,7 +9256,7 @@
           "lang": "grc",
           "pt": "confio",
           "en": "I trust",
-          "es": "I trust"
+          "es": "confío"
         },
         {
           "form": "γέγονα",
@@ -9264,7 +9264,7 @@
           "lang": "grc",
           "pt": "tenho-me tornado",
           "en": "I have become",
-          "es": "I have become"
+          "es": "he llegado a ser"
         },
         {
           "form": "οἶδα",
@@ -9272,7 +9272,7 @@
           "lang": "grc",
           "pt": "sei",
           "en": "I know",
-          "es": "I know"
+          "es": "sé, conozco"
         },
         {
           "form": "τετέλεσται",
@@ -9280,7 +9280,7 @@
           "lang": "grc",
           "pt": "está consumado",
           "en": "it is finished",
-          "es": "it is finished"
+          "es": "consumado es"
         },
         {
           "form": "πεπλήρωται",
@@ -9288,7 +9288,7 @@
           "lang": "grc",
           "pt": "está cumprido",
           "en": "it stands fulfilled",
-          "es": "it stands fulfilled"
+          "es": "está cumplido"
         }
       ],
       "exercise": {
@@ -9302,22 +9302,22 @@
           {
             "pt": "«Está escrito» (estado presente)",
             "en": "\"It stands written\" (present state)",
-            "es": "\"It stands written\" (present state)"
+            "es": "\"Está escrito\" (estado presente)"
           },
           {
             "pt": "«Escreveram» (ato passado)",
             "en": "\"They wrote\" (past act)",
-            "es": "\"They wrote\" (past act)"
+            "es": "\"Escribieron\" (acto pasado)"
           },
           {
             "pt": "«Escreverão» (futuro)",
             "en": "\"They will write\" (future)",
-            "es": "\"They will write\" (future)"
+            "es": "\"Escribirán\" (futuro)"
           },
           {
             "pt": "«Escrevei!» (ordem)",
             "en": "\"Write!\" (command)",
-            "es": "\"Write!\" (command)"
+            "es": "\"¡Escribe!\" (mandato)"
           }
         ],
         "answer": 0,
@@ -9353,22 +9353,22 @@
             {
               "pt": "γε- (consoante + ε)",
               "en": "γε- (consonant + ε)",
-              "es": "γε- (consonant + ε)"
+              "es": "γε- (consonante + ε)"
             },
             {
               "pt": "γη- (alongamento)",
               "en": "γη- (lengthening)",
-              "es": "γη- (lengthening)"
+              "es": "γη- (alargamiento)"
             },
             {
               "pt": "ἐ-γε (aumento duplo)",
               "en": "ἐ-γε (double augment)",
-              "es": "ἐ-γε (double augment)"
+              "es": "ἐ-γε (doble aumento)"
             },
             {
               "pt": "Não há reduplicação",
               "en": "There is no reduplication",
-              "es": "There is no reduplication"
+              "es": "No hay reduplicación"
             }
           ],
           "answer": 0,
@@ -9474,7 +9474,7 @@
           "label": {
             "pt": "Tradução:",
             "en": "Translation:",
-            "es": "Translation:"
+            "es": "Traducción:"
           },
           "text": {
             "pt": "O português raramente tem «está escrito» para {γέγραπται} sem soar bíblico — e é exatamente esse o registro: fórmula solene de citação. Mantenha a solenidade; «foi escrito» apaga o efeito.",
@@ -9486,7 +9486,7 @@
           "label": {
             "pt": "Intensivo:",
             "en": "Intensive:",
-            "es": "Intensive:"
+            "es": "Intensivo:"
           },
           "text": {
             "pt": "O perfeito com advérbios de intensidade pinta estados consumados: {τετέλεσται} «está consumado!» (Jo 19.30) — a última palavra da cruz, em perfeito passivo. O tempo é a teologia.",
@@ -9501,7 +9501,7 @@
           "gloss": {
             "pt": "está escrito (Mt 4.4; fórmula de autoridade)",
             "en": "it stands written (Matt 4:4; authority formula)",
-            "es": "it stands written (Matt 4:4; authority formula)"
+            "es": "está escrito (Mt 4:4; fórmula de autoridad)"
           }
         },
         {
@@ -9509,7 +9509,7 @@
           "gloss": {
             "pt": "tenho-vos dito (Jo 14.25; palavra selada)",
             "en": "I have told you (John 14:25; sealed word)",
-            "es": "I have told you (John 14:25; sealed word)"
+            "es": "os he dicho (Jn 14:25; palabra sellada)"
           }
         },
         {
@@ -9517,7 +9517,7 @@
           "gloss": {
             "pt": "tenho crido e creio (Jo 6.69)",
             "en": "I have believed and believe (John 6:69)",
-            "es": "I have believed and believe (John 6:69)"
+            "es": "hemos creído y creemos (Jn 6:69)"
           }
         },
         {
@@ -9525,7 +9525,7 @@
           "gloss": {
             "pt": "estou de pé diante (At 26.16)",
             "en": "I stand before (Acts 26:16)",
-            "es": "I stand before (Acts 26:16)"
+            "es": "estoy delante (Hch 26:16)"
           }
         },
         {
@@ -9533,7 +9533,7 @@
           "gloss": {
             "pt": "confio no Senhor (Fp 2.24)",
             "en": "I trust in the Lord (Phil 2:24)",
-            "es": "I trust in the Lord (Phil 2:24)"
+            "es": "confío en el Señor (Flp 2:24)"
           }
         },
         {
@@ -9541,7 +9541,7 @@
           "gloss": {
             "pt": "tenho-me feito judeu (1Co 9.20)",
             "en": "I have become a Jew (1 Cor 9:20)",
-            "es": "I have become a Jew (1 Cor 9:20)"
+            "es": "me he hecho judío (1 Cor 9:20)"
           }
         },
         {
@@ -9549,7 +9549,7 @@
           "gloss": {
             "pt": "cumpriu-se o tempo (Mc 1.15)",
             "en": "the time stands fulfilled (Mark 1:15)",
-            "es": "the time stands fulfilled (Mark 1:15)"
+            "es": "el tiempo se ha cumplido (Mc 1:15)"
           }
         },
         {
@@ -9557,7 +9557,7 @@
           "gloss": {
             "pt": "permanece (de μένω; Jo 8.31)",
             "en": "it abides (from μένω; John 8:31)",
-            "es": "it abides (from μένω; John 8:31)"
+            "es": "permanece (de μένω; Jn 8:31)"
           }
         },
         {
@@ -9565,7 +9565,7 @@
           "gloss": {
             "pt": "conheciam-no (mais-que-perfeito; Lc 24.16)",
             "en": "they knew him (pluperfect; Luke 24:16)",
-            "es": "they knew him (pluperfect; Luke 24:16)"
+            "es": "lo conocían (pluscuamperfecto; Lc 24:16)"
           }
         },
         {
@@ -9573,7 +9573,7 @@
           "gloss": {
             "pt": "de pé à direita (particípio; At 7.55)",
             "en": "standing at the right (participle; Acts 7:55)",
-            "es": "standing at the right (participle; Acts 7:55)"
+            "es": "estando de pie a la diestra (participio; Hch 7:55)"
           }
         }
       ],
@@ -9582,7 +9582,7 @@
           "caption": {
             "pt": "Tabela 1 — Perfeito ativo de λύω",
             "en": "Table 1 — Active perfect of λύω",
-            "es": "Table 1 — Active perfect of λύω"
+            "es": "Tabla 1 — Perfecto activo de λύω"
           },
           "head": [
             {
@@ -9762,7 +9762,7 @@
           "lang": "grc",
           "pt": "maior",
           "en": "greater",
-          "es": "greater"
+          "es": "mayor"
         },
         {
           "form": "μέγιστος",
@@ -9770,7 +9770,7 @@
           "lang": "grc",
           "pt": "máximo",
           "en": "greatest",
-          "es": "greatest"
+          "es": "el mayor, grandísimo"
         },
         {
           "form": "πλείων",
@@ -9786,7 +9786,7 @@
           "lang": "grc",
           "pt": "melhor",
           "en": "better",
-          "es": "better"
+          "es": "mejor"
         },
         {
           "form": "χείρων",
@@ -9794,7 +9794,7 @@
           "lang": "grc",
           "pt": "pior",
           "en": "worse",
-          "es": "worse"
+          "es": "peor"
         },
         {
           "form": "ἐλάττων",
@@ -9802,7 +9802,7 @@
           "lang": "grc",
           "pt": "menor",
           "en": "lesser",
-          "es": "lesser"
+          "es": "menor"
         },
         {
           "form": "μικρότερος",
@@ -9810,7 +9810,7 @@
           "lang": "grc",
           "pt": "menor (reg.)",
           "en": "smaller (reg.)",
-          "es": "smaller (reg.)"
+          "es": "más pequeño (reg.)"
         },
         {
           "form": "ἤ",
@@ -9818,7 +9818,7 @@
           "lang": "grc",
           "pt": "do que, ou",
           "en": "than, or",
-          "es": "than, or"
+          "es": "que, o"
         },
         {
           "form": "Ἰδοὺ",
@@ -9826,7 +9826,7 @@
           "lang": "grc",
           "pt": "eis!",
           "en": "behold!",
-          "es": "behold!"
+          "es": "¡he aquí!"
         },
         {
           "form": "ἄγγελος",
@@ -9834,7 +9834,7 @@
           "lang": "grc",
           "pt": "mensageiro, anjo",
           "en": "messenger, angel",
-          "es": "messenger, angel"
+          "es": "mensajero, ángel"
         },
         {
           "form": "ἔρημος",
@@ -9842,7 +9842,7 @@
           "lang": "grc",
           "pt": "deserto",
           "en": "wilderness",
-          "es": "wilderness"
+          "es": "desierto"
         },
         {
           "form": "βοάω",
@@ -9850,7 +9850,7 @@
           "lang": "grc",
           "pt": "clamar",
           "en": "to cry out",
-          "es": "to cry out"
+          "es": "clamar"
         },
         {
           "form": "ἑτοιμάζω",
@@ -9858,7 +9858,7 @@
           "lang": "grc",
           "pt": "preparar",
           "en": "to prepare",
-          "es": "to prepare"
+          "es": "preparar"
         },
         {
           "form": "ἀγαπητός",
@@ -9866,7 +9866,7 @@
           "lang": "grc",
           "pt": "amado",
           "en": "beloved",
-          "es": "beloved"
+          "es": "amado"
         }
       ],
       "exercise": {
@@ -9880,22 +9880,22 @@
           {
             "pt": "É genitivo de comparação (segundo termo)",
             "en": "It is genitive of comparison (second term)",
-            "es": "It is genitive of comparison (second term)"
+            "es": "Es genitivo de comparación (segundo término)"
           },
           {
             "pt": "Todo comparativo rege genitivo possessivo",
             "en": "Every comparative governs possessive genitive",
-            "es": "Every comparative governs possessive genitive"
+            "es": "Todo comparativo rige genitivo posesivo"
           },
           {
             "pt": "μου é sempre genitivo",
             "en": "μου is always genitive",
-            "es": "μου is always genitive"
+            "es": "μου es siempre genitivo"
           },
           {
             "pt": "É dativo de interesse",
             "en": "It is dative of interest",
-            "es": "It is dative of interest"
+            "es": "Es dativo de interés"
           }
         ],
         "answer": 0,
@@ -9917,22 +9917,22 @@
             {
               "pt": "Vocativo superlativo (título honorífico)",
               "en": "Superlative vocative (honorific title)",
-              "es": "Superlative vocative (honorific title)"
+              "es": "Vocativo superlativo (título honorífico)"
             },
             {
               "pt": "Nominativo comparativo",
               "en": "Comparative nominative",
-              "es": "Comparative nominative"
+              "es": "Nominativo comparativo"
             },
             {
               "pt": "Genitivo de comparação",
               "en": "Genitive of comparison",
-              "es": "Genitive of comparison"
+              "es": "Genitivo de comparación"
             },
             {
               "pt": "Acusativo de duração",
               "en": "Accusative of duration",
-              "es": "Accusative of duration"
+              "es": "Acusativo de duración"
             }
           ],
           "answer": 0,
@@ -10044,7 +10044,7 @@
           "label": {
             "pt": "Método de leitura:",
             "en": "Reading method:",
-            "es": "Reading method:"
+            "es": "Método de lectura:"
           },
           "text": {
             "pt": "Na primeira leitura corrida, sublinhe apenas o que reconhece (artigos, casos, tempos) e chute o resto pelo contexto. Na segunda, confira o vocabulário. Ler grego é reconnaître d'abord, traduire ensuite.",
@@ -10071,7 +10071,7 @@
           "gloss": {
             "pt": "maior do que eu (genitivo de comparação)",
             "en": "greater than I (genitive of comparison)",
-            "es": "greater than I (genitive of comparison)"
+            "es": "mayor que yo (genitivo de comparación)"
           }
         },
         {
@@ -10079,7 +10079,7 @@
           "gloss": {
             "pt": "meu Pai é maior do que eu (Jo 14.28)",
             "en": "my Father is greater than I (John 14:28)",
-            "es": "my Father is greater than I (John 14:28)"
+            "es": "mi Padre es mayor que yo (Jn 14:28)"
           }
         },
         {
@@ -10087,7 +10087,7 @@
           "gloss": {
             "pt": "ó excelentíssimo Teófilo (vocativo; Lc 1.3)",
             "en": "most excellent Theophilus (vocative; Luke 1:3)",
-            "es": "most excellent Theophilus (vocative; Luke 1:3)"
+            "es": "excelentísimo Teófilo (vocativo; Lc 1:3)"
           }
         },
         {
@@ -10095,7 +10095,7 @@
           "gloss": {
             "pt": "mais (neutro substantivado; Mt 5.20)",
             "en": "more (substantivized neuter; Matt 5:20)",
-            "es": "more (substantivized neuter; Matt 5:20)"
+            "es": "más (neutro sustantivado; Mt 5:20)"
           }
         },
         {
@@ -10103,7 +10103,7 @@
           "gloss": {
             "pt": "para pior (2Tm 3.13)",
             "en": "from bad to worse (2 Tim 3:13)",
-            "es": "from bad to worse (2 Tim 3:13)"
+            "es": "de mal en peor (2 Tim 3:13)"
           }
         },
         {
@@ -10111,7 +10111,7 @@
           "gloss": {
             "pt": "eis que envio (presente futurístico; Mc 1.2)",
             "en": "behold, I send (futuristic present; Mark 1:2)",
-            "es": "behold, I send (futuristic present; Mark 1:2)"
+            "es": "he aquí, yo envío (presente futurístico; Mc 1:2)"
           }
         },
         {
@@ -10119,7 +10119,7 @@
           "gloss": {
             "pt": "voz do que clama (particípio; Mc 1.3)",
             "en": "voice of one crying (participle; Mark 1:3)",
-            "es": "voice of one crying (participle; Mark 1:3)"
+            "es": "voz del que clama (participio; Mc 1:3)"
           }
         },
         {
@@ -10127,7 +10127,7 @@
           "gloss": {
             "pt": "preparai! (imperativo aoristo; Mc 1.3)",
             "en": "prepare! (aorist imperative; Mark 1:3)",
-            "es": "prepare! (aorist imperative; Mark 1:3)"
+            "es": "¡preparad! (imperativo aoristo; Mc 1:3)"
           }
         },
         {
@@ -10135,7 +10135,7 @@
           "gloss": {
             "pt": "apareceu João (aoristo médio; Mc 1.4)",
             "en": "John appeared (middle aorist; Mark 1:4)",
-            "es": "John appeared (middle aorist; Mark 1:4)"
+            "es": "apareció Juan (aoristo medio; Mc 1:4)"
           }
         },
         {
@@ -10143,7 +10143,7 @@
           "gloss": {
             "pt": "tu és o meu Filho (Mc 1.11)",
             "en": "you are my Son (Mark 1:11)",
-            "es": "you are my Son (Mark 1:11)"
+            "es": "tú eres mi Hijo (Mc 1:11)"
           }
         }
       ],
@@ -10271,7 +10271,7 @@
           "lang": "grc",
           "pt": "libertarei",
           "en": "I shall loose",
-          "es": "I shall loose"
+          "es": "desataré"
         },
         {
           "form": "λύσει",
@@ -10279,7 +10279,7 @@
           "lang": "grc",
           "pt": "libertará",
           "en": "he shall loose",
-          "es": "he shall loose"
+          "es": "desatará"
         },
         {
           "form": "λύσομαι",
@@ -10287,7 +10287,7 @@
           "lang": "grc",
           "pt": "libertar-me-ei",
           "en": "I shall loose (mid.)",
-          "es": "I shall loose (mid.)"
+          "es": "desataré (med.)"
         },
         {
           "form": "λύσεται",
@@ -10295,7 +10295,7 @@
           "lang": "grc",
           "pt": "libertar-se-á",
           "en": "he shall loose (mid.)",
-          "es": "he shall loose (mid.)"
+          "es": "desatará (med.)"
         },
         {
           "form": "σώσει",
@@ -10303,7 +10303,7 @@
           "lang": "grc",
           "pt": "salvará",
           "en": "he shall save",
-          "es": "he shall save"
+          "es": "salvará"
         },
         {
           "form": "δώσω",
@@ -10311,7 +10311,7 @@
           "lang": "grc",
           "pt": "darei",
           "en": "I shall give",
-          "es": "I shall give"
+          "es": "daré"
         },
         {
           "form": "ἐλεύσομαι",
@@ -10319,7 +10319,7 @@
           "lang": "grc",
           "pt": "virei",
           "en": "I shall come",
-          "es": "I shall come"
+          "es": "vendré"
         },
         {
           "form": "λήμψομαι",
@@ -10327,7 +10327,7 @@
           "lang": "grc",
           "pt": "tomarei",
           "en": "I shall take",
-          "es": "I shall take"
+          "es": "tomaré"
         },
         {
           "form": "γενήσεται",
@@ -10335,7 +10335,7 @@
           "lang": "grc",
           "pt": "acontecerá",
           "en": "it shall happen",
-          "es": "it shall happen"
+          "es": "sucederá"
         },
         {
           "form": "μενῶ",
@@ -10343,7 +10343,7 @@
           "lang": "grc",
           "pt": "permanecerei",
           "en": "I shall remain",
-          "es": "I shall remain"
+          "es": "permaneceré"
         },
         {
           "form": "ἀγγελῶ",
@@ -10351,7 +10351,7 @@
           "lang": "grc",
           "pt": "anunciarei",
           "en": "I shall announce",
-          "es": "I shall announce"
+          "es": "anunciaré"
         },
         {
           "form": "κρινῶ",
@@ -10359,7 +10359,7 @@
           "lang": "grc",
           "pt": "julgarei",
           "en": "I shall judge",
-          "es": "I shall judge"
+          "es": "juzgaré"
         },
         {
           "form": "ἔσται",
@@ -10367,7 +10367,7 @@
           "lang": "grc",
           "pt": "será, haverá",
           "en": "he shall be, there shall be",
-          "es": "he shall be, there shall be"
+          "es": "será, habrá"
         },
         {
           "form": "ἔσονται",
@@ -10375,7 +10375,7 @@
           "lang": "grc",
           "pt": "serão",
           "en": "they shall be",
-          "es": "they shall be"
+          "es": "serán"
         }
       ],
       "exercise": {
@@ -10389,22 +10389,22 @@
           {
             "pt": "Tem σ e não tem aumento",
             "en": "It has σ and no augment",
-            "es": "It has σ and no augment"
+            "es": "Tiene σ y no lleva aumento"
           },
           {
             "pt": "Termina em -ουσι",
             "en": "It ends in -ουσι",
-            "es": "It ends in -ουσι"
+            "es": "Termina en -ουσι"
           },
           {
             "pt": "Vem depois de ἵνα",
             "en": "It follows ἵνα",
-            "es": "It follows ἵνα"
+            "es": "Sigue a ἵνα"
           },
           {
             "pt": "É forma contraída",
             "en": "It is a contracted form",
-            "es": "It is a contracted form"
+            "es": "Es una forma contracta"
           }
         ],
         "answer": 0,
@@ -10440,22 +10440,22 @@
             {
               "pt": "É futuro depoente: forma média, sentido ativo",
               "en": "It is deponent future: middle form, active sense",
-              "es": "It is deponent future: middle form, active sense"
+              "es": "Es futuro deponente: forma media, sentido activo"
             },
             {
               "pt": "O sujeito é plural",
               "en": "The subject is plural",
-              "es": "The subject is plural"
+              "es": "El sujeto es plural"
             },
             {
               "pt": "Falta o aumento",
               "en": "The augment is missing",
-              "es": "The augment is missing"
+              "es": "Falta el aumento"
             },
             {
               "pt": "É aoristo, não futuro",
               "en": "It is aorist, not future",
-              "es": "It is aorist, not future"
+              "es": "Es aoristo, no futuro"
             }
           ],
           "answer": 0,
@@ -10561,7 +10561,7 @@
           "label": {
             "pt": "Distinção fina:",
             "en": "Fine distinction:",
-            "es": "Fine distinction:"
+            "es": "Distinción fina:"
           },
           "text": {
             "pt": "{λύσει} (futuro, «libertará») × {λῦσαι} (infinitivo aoristo, «ter libertado») × {λύσῃ} (subjuntivo/futuro médio). O ditongo e o contexto decidem — leia a frase inteira antes de classificar.",
@@ -10573,7 +10573,7 @@
           "label": {
             "pt": "Voz média plena:",
             "en": "Full middle voice:",
-            "es": "Full middle voice:"
+            "es": "Voz media completa:"
           },
           "text": {
             "pt": "Este capítulo abre a voz média pelo futuro; o presente e o imperfeito médios usam as mesmas desinências ({λύομαι, ἐλυόμην}). O sistema completo médio-passivo fecha nos caps. 19–20.",
@@ -10588,7 +10588,7 @@
           "gloss": {
             "pt": "salvará o povo (Mt 1.21; futuro de σῴζω)",
             "en": "he shall save the people (Matt 1:21; future of σῴζω)",
-            "es": "he shall save the people (Matt 1:21; future of σῴζω)"
+            "es": "salvará al pueblo (Mt 1:21; futuro de σῴζω)"
           }
         },
         {
@@ -10596,7 +10596,7 @@
           "gloss": {
             "pt": "crerão (3ª pl.; Mc 16.17)",
             "en": "they shall believe (3rd pl.; Mark 16:17)",
-            "es": "they shall believe (3rd pl.; Mark 16:17)"
+            "es": "creerán (3.ª pl.; Mc 16:17)"
           }
         },
         {
@@ -10604,7 +10604,7 @@
           "gloss": {
             "pt": "amarás (futuro-imperativo; Mt 22.37)",
             "en": "you shall love (future-imperative; Matt 22:37)",
-            "es": "you shall love (future-imperative; Matt 22:37)"
+            "es": "amarás (futuro imperativo; Mt 22:37)"
           }
         },
         {
@@ -10612,7 +10612,7 @@
           "gloss": {
             "pt": "os primeiros serão últimos (Mt 19.30)",
             "en": "the first shall be last (Matt 19:30)",
-            "es": "the first shall be last (Matt 19:30)"
+            "es": "los primeros serán postreros (Mt 19:30)"
           }
         },
         {
@@ -10620,7 +10620,7 @@
           "gloss": {
             "pt": "virei ter convosco (futuro depoente)",
             "en": "I shall come to you (deponent future)",
-            "es": "I shall come to you (deponent future)"
+            "es": "vendré a ti (futuro deponente)"
           }
         },
         {
@@ -10628,7 +10628,7 @@
           "gloss": {
             "pt": "receberá recompensa (Mt 10.41)",
             "en": "he shall receive a reward (Matt 10:41)",
-            "es": "he shall receive a reward (Matt 10:41)"
+            "es": "recibirá recompensa (Mt 10:41)"
           }
         },
         {
@@ -10636,7 +10636,7 @@
           "gloss": {
             "pt": "permanecerei convosco (futuro contraído)",
             "en": "I shall remain with you (contracted future)",
-            "es": "I shall remain with you (contracted future)"
+            "es": "permaneceré con vosotros (futuro contracto)"
           }
         },
         {
@@ -10644,7 +10644,7 @@
           "gloss": {
             "pt": "julgarei vivos (futuro de κρίνω)",
             "en": "I shall judge the living (future of κρίνω)",
-            "es": "I shall judge the living (future of κρίνω)"
+            "es": "juzgaré a los vivos (futuro de κρίνω)"
           }
         },
         {
@@ -10652,7 +10652,7 @@
           "gloss": {
             "pt": "acontecerá (futuro médio de γίνομαι)",
             "en": "it shall happen (middle future of γίνομαι)",
-            "es": "it shall happen (middle future of γίνομαι)"
+            "es": "sucederá (futuro medio de γίνομαι)"
           }
         },
         {
@@ -10660,7 +10660,7 @@
           "gloss": {
             "pt": "dar-te-ei (futuro; Mt 16.19)",
             "en": "I shall give you (future; Matt 16:19)",
-            "es": "I shall give you (future; Matt 16:19)"
+            "es": "te daré (futuro; Mt 16:19)"
           }
         }
       ],
@@ -10854,7 +10854,7 @@
           "lang": "grc",
           "pt": "deixei",
           "en": "I left",
-          "es": "I left"
+          "es": "dejé"
         },
         {
           "form": "εἶδον",
@@ -10862,7 +10862,7 @@
           "lang": "grc",
           "pt": "vi",
           "en": "I saw",
-          "es": "I saw"
+          "es": "vi"
         },
         {
           "form": "ἔγνων",
@@ -10870,7 +10870,7 @@
           "lang": "grc",
           "pt": "conheci",
           "en": "I knew",
-          "es": "I knew"
+          "es": "conocí"
         },
         {
           "form": "ἔσχον",
@@ -10878,7 +10878,7 @@
           "lang": "grc",
           "pt": "tive",
           "en": "I had",
-          "es": "I had"
+          "es": "tuve"
         },
         {
           "form": "ἔλαβον",
@@ -10886,7 +10886,7 @@
           "lang": "grc",
           "pt": "tomei",
           "en": "I took",
-          "es": "I took"
+          "es": "tomé"
         },
         {
           "form": "ἔπαθον",
@@ -10894,7 +10894,7 @@
           "lang": "grc",
           "pt": "sofri",
           "en": "I suffered",
-          "es": "I suffered"
+          "es": "padecí"
         },
         {
           "form": "εἶπον",
@@ -10902,7 +10902,7 @@
           "lang": "grc",
           "pt": "disse",
           "en": "I said",
-          "es": "I said"
+          "es": "dije"
         },
         {
           "form": "ἤνεγκον",
@@ -10910,7 +10910,7 @@
           "lang": "grc",
           "pt": "trouxe",
           "en": "I brought",
-          "es": "I brought"
+          "es": "traje"
         },
         {
           "form": "ἔφαγον",
@@ -10918,7 +10918,7 @@
           "lang": "grc",
           "pt": "comi",
           "en": "I ate",
-          "es": "I ate"
+          "es": "comí"
         },
         {
           "form": "ἔπιον",
@@ -10926,7 +10926,7 @@
           "lang": "grc",
           "pt": "bebi",
           "en": "I drank",
-          "es": "I drank"
+          "es": "bebí"
         },
         {
           "form": "ἔπεσον",
@@ -10934,7 +10934,7 @@
           "lang": "grc",
           "pt": "caí",
           "en": "I fell",
-          "es": "I fell"
+          "es": "caí"
         },
         {
           "form": "εὗρον",
@@ -10942,7 +10942,7 @@
           "lang": "grc",
           "pt": "achei",
           "en": "I found",
-          "es": "I found"
+          "es": "hallé"
         },
         {
           "form": "λαβών",
@@ -10950,7 +10950,7 @@
           "lang": "grc",
           "pt": "tendo tomado",
           "en": "having taken",
-          "es": "having taken"
+          "es": "habiendo tomado"
         },
         {
           "form": "ἰδών",
@@ -10958,7 +10958,7 @@
           "lang": "grc",
           "pt": "tendo visto",
           "en": "having seen",
-          "es": "having seen"
+          "es": "habiendo visto"
         }
       ],
       "exercise": {
@@ -10972,22 +10972,22 @@
           {
             "pt": "Usa outro tema (λαβ-) que o presente (λαμβαν-)",
             "en": "It uses another stem (λαβ-) than the present (λαμβαν-)",
-            "es": "It uses another stem (λαβ-) than the present (λαμβαν-)"
+            "es": "Usa un tema distinto (λαβ-) al del presente (λαμβαν-)"
           },
           {
             "pt": "Tem sigma",
             "en": "It has sigma",
-            "es": "It has sigma"
+            "es": "Tiene sigma"
           },
           {
             "pt": "Não tem aumento",
             "en": "It lacks augment",
-            "es": "It lacks augment"
+            "es": "Carece de aumento"
           },
           {
             "pt": "Termina em -ον",
             "en": "It ends in -ον",
-            "es": "It ends in -ον"
+            "es": "Termina en -ον"
           }
         ],
         "answer": 0,
@@ -11023,22 +11023,22 @@
             {
               "pt": "Aoristo 2º de ὁράω",
               "en": "2nd aorist of ὁράω",
-              "es": "2nd aorist of ὁράω"
+              "es": "2.º aoristo de ὁράω"
             },
             {
               "pt": "Imperfeito de βλέπω",
               "en": "Imperfect of βλέπω",
-              "es": "Imperfect of βλέπω"
+              "es": "Imperfecto de βλέπω"
             },
             {
               "pt": "Aoristo 1º de ὁράω",
               "en": "1st aorist of ὁράω",
-              "es": "1st aorist of ὁράω"
+              "es": "1.er aoristo de ὁράω"
             },
             {
               "pt": "Perfeito de βλέπω",
               "en": "Perfect of βλέπω",
-              "es": "Perfect of βλέπω"
+              "es": "Perfecto de βλέπω"
             }
           ],
           "answer": 0,
@@ -11163,7 +11163,7 @@
           "gloss": {
             "pt": "vi o Senhor (Jo 20.25)",
             "en": "I have seen the Lord (John 20:25)",
-            "es": "I have seen the Lord (John 20:25)"
+            "es": "he visto al Señor (Jn 20:25)"
           }
         },
         {
@@ -11171,7 +11171,7 @@
           "gloss": {
             "pt": "tendo tomado pão (Mt 26.26)",
             "en": "having taken bread (Matt 26:26)",
-            "es": "having taken bread (Matt 26:26)"
+            "es": "habiendo tomado pan (Mt 26:26)"
           }
         },
         {
@@ -11179,7 +11179,7 @@
           "gloss": {
             "pt": "sofreu por vós (1Pe 2.21)",
             "en": "he suffered for you (1 Pet 2:21)",
-            "es": "he suffered for you (1 Pet 2:21)"
+            "es": "padeció por vosotros (1 Pe 2:21)"
           }
         },
         {
@@ -11187,7 +11187,7 @@
           "gloss": {
             "pt": "tive alegria (3Jo 4)",
             "en": "I had joy (3 John 4)",
-            "es": "I had joy (3 John 4)"
+            "es": "tuve gozo (3 Jn 4)"
           }
         },
         {
@@ -11195,7 +11195,7 @@
           "gloss": {
             "pt": "conheceu-o (Jo 1.10)",
             "en": "he knew him (John 1:10)",
-            "es": "he knew him (John 1:10)"
+            "es": "lo conoció (Jn 1:10)"
           }
         },
         {
@@ -11203,7 +11203,7 @@
           "gloss": {
             "pt": "trouxeram-lhe (de φέρω; Mc 1.32)",
             "en": "they brought to him (from φέρω; Mark 1:32)",
-            "es": "they brought to him (from φέρω; Mark 1:32)"
+            "es": "le trajeron (de φέρω; Mc 1:32)"
           }
         },
         {
@@ -11211,7 +11211,7 @@
           "gloss": {
             "pt": "comeram e fartaram-se (Mc 6.42)",
             "en": "they ate and were filled (Mark 6:42)",
-            "es": "they ate and were filled (Mark 6:42)"
+            "es": "comieron y se saciaron (Mc 6:42)"
           }
         },
         {
@@ -11219,7 +11219,7 @@
           "gloss": {
             "pt": "caiu sobre o rosto (Mt 26.39)",
             "en": "he fell on his face (Matt 26:39)",
-            "es": "he fell on his face (Matt 26:39)"
+            "es": "cayó sobre su rostro (Mt 26:39)"
           }
         },
         {
@@ -11227,7 +11227,7 @@
           "gloss": {
             "pt": "acharam o menino (Mt 2.11)",
             "en": "they found the child (Matt 2:11)",
-            "es": "they found the child (Matt 2:11)"
+            "es": "hallaron al niño (Mt 2:11)"
           }
         },
         {
@@ -11235,7 +11235,7 @@
           "gloss": {
             "pt": "eis o Cordeiro! (imperativo; Jo 1.29)",
             "en": "behold the Lamb! (imperative; John 1:29)",
-            "es": "behold the Lamb! (imperative; John 1:29)"
+            "es": "¡he aquí el Cordero! (imperativo; Jn 1:29)"
           }
         }
       ],
@@ -11300,7 +11300,7 @@
           "caption": {
             "pt": "Tabela 2 — Os gigantes e seus temas",
             "en": "Table 2 — The giants and their stems",
-            "es": "Table 2 — The giants and their stems"
+            "es": "Tabla 2 — Los gigantes y sus temas"
           },
           "head": [
             {
@@ -11431,7 +11431,7 @@
           "lang": "grc",
           "pt": "fui libertado",
           "en": "I was loosed",
-          "es": "I was loosed"
+          "es": "fui desatado"
         },
         {
           "form": "ἐλύθη",
@@ -11439,7 +11439,7 @@
           "lang": "grc",
           "pt": "foi libertado",
           "en": "he was loosed",
-          "es": "he was loosed"
+          "es": "fue desatado"
         },
         {
           "form": "ἐλύθησαν",
@@ -11447,7 +11447,7 @@
           "lang": "grc",
           "pt": "foram libertados",
           "en": "they were loosed",
-          "es": "they were loosed"
+          "es": "fueron desatados"
         },
         {
           "form": "ἤγγειλα",
@@ -11455,7 +11455,7 @@
           "lang": "grc",
           "pt": "anunciei",
           "en": "I announced",
-          "es": "I announced"
+          "es": "anuncié"
         },
         {
           "form": "ἔμεινα",
@@ -11463,7 +11463,7 @@
           "lang": "grc",
           "pt": "permaneci",
           "en": "I remained",
-          "es": "I remained"
+          "es": "permanecí"
         },
         {
           "form": "ἔσπειρα",
@@ -11471,7 +11471,7 @@
           "lang": "grc",
           "pt": "semeei",
           "en": "I sowed",
-          "es": "I sowed"
+          "es": "sembré"
         },
         {
           "form": "ἔκρινα",
@@ -11479,7 +11479,7 @@
           "lang": "grc",
           "pt": "julguei",
           "en": "I judged",
-          "es": "I judged"
+          "es": "juzgué"
         },
         {
           "form": "ἐγεννήθη",
@@ -11487,7 +11487,7 @@
           "lang": "grc",
           "pt": "foi gerado, nasceu",
           "en": "he was born",
-          "es": "he was born"
+          "es": "nació"
         },
         {
           "form": "ἐγράφη",
@@ -11495,7 +11495,7 @@
           "lang": "grc",
           "pt": "foi escrito",
           "en": "it was written",
-          "es": "it was written"
+          "es": "fue escrito"
         },
         {
           "form": "ἠγέρθη",
@@ -11503,7 +11503,7 @@
           "lang": "grc",
           "pt": "ressuscitou",
           "en": "he rose",
-          "es": "he rose"
+          "es": "resucitó"
         },
         {
           "form": "ἐσώθη",
@@ -11511,7 +11511,7 @@
           "lang": "grc",
           "pt": "foi salvo",
           "en": "he was saved",
-          "es": "he was saved"
+          "es": "fue salvo"
         },
         {
           "form": "ἐβαπτίσθη",
@@ -11519,7 +11519,7 @@
           "lang": "grc",
           "pt": "foi batizado",
           "en": "he was baptized",
-          "es": "he was baptized"
+          "es": "fue bautizado"
         },
         {
           "form": "ἀπεκρίθη",
@@ -11527,7 +11527,7 @@
           "lang": "grc",
           "pt": "respondeu",
           "en": "he answered",
-          "es": "he answered"
+          "es": "respondió"
         },
         {
           "form": "ἐφάνη",
@@ -11535,7 +11535,7 @@
           "lang": "grc",
           "pt": "apareceu",
           "en": "he appeared",
-          "es": "he appeared"
+          "es": "apareció"
         },
         {
           "form": "ὑπό",
@@ -11543,7 +11543,7 @@
           "lang": "grc",
           "pt": "por (agente)",
           "en": "by (agent)",
-          "es": "by (agent)"
+          "es": "por (agente)"
         }
       ],
       "exercise": {
@@ -11557,22 +11557,22 @@
           {
             "pt": "Aoristo passivo, 3ª pl.",
             "en": "Aorist passive, 3rd pl.",
-            "es": "Aorist passive, 3rd pl."
+            "es": "Aoristo pasivo, 3.ª pl."
           },
           {
             "pt": "Aoristo ativo, 3ª pl.",
             "en": "Active aorist, 3rd pl.",
-            "es": "Active aorist, 3rd pl."
+            "es": "Aoristo activo, 3.ª pl."
           },
           {
             "pt": "Imperfeito médio",
             "en": "Middle imperfect",
-            "es": "Middle imperfect"
+            "es": "Imperfecto medio"
           },
           {
             "pt": "Perfeito ativo",
             "en": "Active perfect",
-            "es": "Active perfect"
+            "es": "Perfecto activo"
           }
         ],
         "answer": 0,
@@ -11608,22 +11608,22 @@
             {
               "pt": "É verbo líquido: alonga em vez de sigmatizar",
               "en": "It is a liquid verb: it lengthens instead of sigmatizing",
-              "es": "It is a liquid verb: it lengthens instead of sigmatizing"
+              "es": "Es un verbo líquido: alarga la vocal en lugar de tomar sigma"
             },
             {
               "pt": "É aoristo 2º",
               "en": "It is 2nd aorist",
-              "es": "It is 2nd aorist"
+              "es": "Es 2.º aoristo"
             },
             {
               "pt": "É presente histórico",
               "en": "It is historical present",
-              "es": "It is historical present"
+              "es": "Es presente histórico"
             },
             {
               "pt": "Perdeu o σ por erro",
               "en": "It lost σ by error",
-              "es": "It lost σ by error"
+              "es": "Perdió la σ por error"
             }
           ],
           "answer": 0,
@@ -11720,7 +11720,7 @@
           "text": {
             "pt": "{ἠγέρθη} cobre «ressuscitou» e «foi ressuscitado»: a ambiguidade é teológica, não gramatical — guarde as duas.",
             "en": "{ἠγέρθη} covers \"he rose\" and \"he was raised\": the ambiguity is theological, not grammatical — keep both.",
-            "es": "{ἠγέρθη} covers \"he rose\" and \"he was raised\": the ambiguity is theological, not grammatical — keep both."
+            "es": "{ἠγέρθη} abarca «resucitó» y «fue resucitado»: la ambigüedad es teológica, no gramatical — conserva ambas."
           }
         }
       ],
@@ -11729,7 +11729,7 @@
           "label": {
             "pt": "Deponência:",
             "en": "Deponency:",
-            "es": "Deponency:"
+            "es": "Deponencia:"
           },
           "text": {
             "pt": "Verbos depoentes usam formas passivas com sentido ativo: {ἀπεκρίθη} «respondeu», {ἐφοβήθη} «temeu», {ἠρνήσατο} «negou». O aoristo passivo é a porta de entrada da deponência — cap. 20 aprofunda.",
@@ -11756,7 +11756,7 @@
           "gloss": {
             "pt": "ressuscitou dentre os mortos (Mt 28.6)",
             "en": "he rose from the dead (Matt 28:6)",
-            "es": "he rose from the dead (Matt 28:6)"
+            "es": "resucitó de entre los muertos (Mt 28:6)"
           }
         },
         {
@@ -11764,7 +11764,7 @@
           "gloss": {
             "pt": "nasceu em Belém (Mt 2.1)",
             "en": "he was born in Bethlehem (Matt 2:1)",
-            "es": "he was born in Bethlehem (Matt 2:1)"
+            "es": "nació en Belén (Mt 2:1)"
           }
         },
         {
@@ -11772,7 +11772,7 @@
           "gloss": {
             "pt": "foi escrito para testemunho (Jo 20.31)",
             "en": "it was written for testimony (John 20:31)",
-            "es": "it was written for testimony (John 20:31)"
+            "es": "fue escrito para testimonio (Jn 20:31)"
           }
         },
         {
@@ -11780,7 +11780,7 @@
           "gloss": {
             "pt": "foi batizado por João (Mc 1.9; agente com ὑπό)",
             "en": "he was baptized by John (Mark 1:9; ὑπό agent)",
-            "es": "he was baptized by John (Mark 1:9; ὑπό agent)"
+            "es": "fue bautizado por Juan (Mc 1:9; agente ὑπό)"
           }
         },
         {
@@ -11788,7 +11788,7 @@
           "gloss": {
             "pt": "foi salvo dos inimigos",
             "en": "he was saved from enemies",
-            "es": "he was saved from enemies"
+            "es": "fue salvado de los enemigos"
           }
         },
         {
@@ -11796,7 +11796,7 @@
           "gloss": {
             "pt": "anunciaram-lhes (aoristo líquido)",
             "en": "they announced to them (liquid aorist)",
-            "es": "they announced to them (liquid aorist)"
+            "es": "les anunciaron (aoristo líquido)"
           }
         },
         {
@@ -11804,7 +11804,7 @@
           "gloss": {
             "pt": "permaneceu com eles (Jo 1.39)",
             "en": "he remained with them (John 1:39)",
-            "es": "he remained with them (John 1:39)"
+            "es": "permaneció con ellos (Jn 1:39)"
           }
         },
         {
@@ -11812,7 +11812,7 @@
           "gloss": {
             "pt": "fui enviado (passivo 2º; Jo 5.36)",
             "en": "I was sent (2nd passive; John 5:36)",
-            "es": "I was sent (2nd passive; John 5:36)"
+            "es": "fui enviado (2.ª pasiva; Jn 5:36)"
           }
         },
         {
@@ -11820,7 +11820,7 @@
           "gloss": {
             "pt": "apareceu-lhes (Mc 16.12)",
             "en": "he appeared to them (Mark 16:12)",
-            "es": "he appeared to them (Mark 16:12)"
+            "es": "se les apareció (Mc 16:12)"
           }
         },
         {
@@ -11828,7 +11828,7 @@
           "gloss": {
             "pt": "foi semeado entre espinhos (Mt 13.7)",
             "en": "it was sown among thorns (Matt 13:7)",
-            "es": "it was sown among thorns (Matt 13:7)"
+            "es": "fue sembrado entre espinos (Mt 13:7)"
           }
         }
       ],
@@ -11837,7 +11837,7 @@
           "caption": {
             "pt": "Tabela 1 — Aoristo passivo de λύω",
             "en": "Table 1 — Aorist passive of λύω",
-            "es": "Table 1 — Aorist passive of λύω"
+            "es": "Tabla 1 — Aoristo pasivo de λύω"
           },
           "head": [
             {
@@ -12022,7 +12022,7 @@
           "lang": "grc",
           "pt": "estou liberto",
           "en": "I stand loosed",
-          "es": "I stand loosed"
+          "es": "estoy desatado"
         },
         {
           "form": "λέλυται",
@@ -12030,7 +12030,7 @@
           "lang": "grc",
           "pt": "está liberto",
           "en": "it stands loosed",
-          "es": "it stands loosed"
+          "es": "está desatado"
         },
         {
           "form": "λέλυνται",
@@ -12038,7 +12038,7 @@
           "lang": "grc",
           "pt": "estão libertos",
           "en": "they stand loosed",
-          "es": "they stand loosed"
+          "es": "están desatados"
         },
         {
           "form": "λυθήσομαι",
@@ -12046,7 +12046,7 @@
           "lang": "grc",
           "pt": "serei libertado",
           "en": "I shall be loosed",
-          "es": "I shall be loosed"
+          "es": "seré desatado"
         },
         {
           "form": "λυθήσεται",
@@ -12054,7 +12054,7 @@
           "lang": "grc",
           "pt": "será libertado",
           "en": "he shall be loosed",
-          "es": "he shall be loosed"
+          "es": "será desatado"
         },
         {
           "form": "σωθήσῃ",
@@ -12062,7 +12062,7 @@
           "lang": "grc",
           "pt": "serás salvo",
           "en": "you shall be saved",
-          "es": "you shall be saved"
+          "es": "serás salvo"
         },
         {
           "form": "δοθήσεται",
@@ -12070,7 +12070,7 @@
           "lang": "grc",
           "pt": "será dado",
           "en": "it shall be given",
-          "es": "it shall be given"
+          "es": "será dado"
         },
         {
           "form": "ἀπεκρίθη",
@@ -12078,7 +12078,7 @@
           "lang": "grc",
           "pt": "respondeu",
           "en": "he answered",
-          "es": "he answered"
+          "es": "respondió"
         },
         {
           "form": "ἐφοβήθη",
@@ -12086,7 +12086,7 @@
           "lang": "grc",
           "pt": "temeu",
           "en": "he feared",
-          "es": "he feared"
+          "es": "temió"
         },
         {
           "form": "ἐγενόμην",
@@ -12094,7 +12094,7 @@
           "lang": "grc",
           "pt": "tornei-me",
           "en": "I became",
-          "es": "I became"
+          "es": "llegué a ser"
         },
         {
           "form": "ἐπορεύθη",
@@ -12102,7 +12102,7 @@
           "lang": "grc",
           "pt": "foi",
           "en": "he went",
-          "es": "he went"
+          "es": "fue, marchó"
         },
         {
           "form": "ἐδεξάμην",
@@ -12110,7 +12110,7 @@
           "lang": "grc",
           "pt": "recebi",
           "en": "I received",
-          "es": "I received"
+          "es": "recibí"
         },
         {
           "form": "ἠρνησάμην",
@@ -12118,7 +12118,7 @@
           "lang": "grc",
           "pt": "neguei",
           "en": "I denied",
-          "es": "I denied"
+          "es": "negué"
         },
         {
           "form": "γέγραμμαι",
@@ -12126,7 +12126,7 @@
           "lang": "grc",
           "pt": "tenho escrito (assim.)",
           "en": "I have written (assim.)",
-          "es": "I have written (assim.)"
+          "es": "he escrito (asim.)"
         }
       ],
       "exercise": {
@@ -12140,29 +12140,29 @@
           {
             "pt": "ἀποκρίνομαι é depoente: forma passiva, sentido ativo",
             "en": "ἀποκρίνομαι is deponent: passive form, active sense",
-            "es": "ἀποκρίνομαι is deponent: passive form, active sense"
+            "es": "ἀποκρίνομαι es deponente: forma pasiva, sentido activo"
           },
           {
             "pt": "Falta o agente com ὑπό",
             "en": "The ὑπό agent is missing",
-            "es": "The ὑπό agent is missing"
+            "es": "Falta el agente ὑπό"
           },
           {
             "pt": "É aoristo 2º, não passivo",
             "en": "It is 2nd aorist, not passive",
-            "es": "It is 2nd aorist, not passive"
+            "es": "Es 2.º aoristo, no pasivo"
           },
           {
             "pt": "O contexto é futuro",
             "en": "The context is future",
-            "es": "The context is future"
+            "es": "El contexto es futuro"
           }
         ],
         "answer": 0,
         "hint": {
           "pt": "Depoentes nunca se traduzem em passivo — regra §4.",
           "en": "Deponents never translate passive — rule §4.",
-          "es": "Deponents never translate passive — rule §4."
+          "es": "Los deponentes nunca se traducen en pasiva — regla §4."
         }
       },
       "exercises": [
@@ -12185,28 +12185,28 @@
           "prompt": {
             "pt": "«ἐδικαιώθησαν» (Rm 5.1) ilustra o…",
             "en": "\"ἐδικαιώθησαν\" (Rom 5:1) illustrates the…",
-            "es": "\"ἐδικαιώθησαν\" (Rom 5:1) illustrates the…"
+            "es": "\"ἐδικαιώθησαν\" (Rom 5:1) ilustra el…"
           },
           "options": [
             {
               "pt": "Passivo divino (agente: Deus, implícito)",
               "en": "Divine passive (agent: God, implicit)",
-              "es": "Divine passive (agent: God, implicit)"
+              "es": "Pasivo divino (agente: Dios, implícito)"
             },
             {
               "pt": "Aoristo 2º ativo",
               "en": "Active 2nd aorist",
-              "es": "Active 2nd aorist"
+              "es": "2.º aoristo activo"
             },
             {
               "pt": "Perfeito médio",
               "en": "Middle perfect",
-              "es": "Middle perfect"
+              "es": "Perfecto medio"
             },
             {
               "pt": "Futuro contraído",
               "en": "Contracted future",
-              "es": "Contracted future"
+              "es": "Futuro contracto"
             }
           ],
           "answer": 0,
@@ -12312,7 +12312,7 @@
           "label": {
             "pt": "Sistema completo:",
             "en": "Complete system:",
-            "es": "Complete system:"
+            "es": "Sistema completo:"
           },
           "text": {
             "pt": "Com este capítulo, o indicativo regular está completo: presente, imperfeito, futuro, aoristo (1º, 2º, passivo), perfeito e mais-que-perfeito, nas três vozes. O que falta (caps. 21–27) é sintaxe — usar o que você já sabe.",
@@ -12324,7 +12324,7 @@
           "label": {
             "pt": "θ em cadeia:",
             "en": "θ chain:",
-            "es": "θ chain:"
+            "es": "Cadena de θ:"
           },
           "text": {
             "pt": "{λυ-θ-ή-σο-μαι}: tema + θ (passivo) + η (aoristo) + σ (futuro) + desinência média. Cada consoante conta uma história — leia o verbo como arqueologia.",
@@ -12339,7 +12339,7 @@
           "gloss": {
             "pt": "serás salvo (futuro passivo; Rm 10.9)",
             "en": "you shall be saved (future passive; Rom 10:9)",
-            "es": "you shall be saved (future passive; Rom 10:9)"
+            "es": "serás salvo (futuro pasivo; Rom 10:9)"
           }
         },
         {
@@ -12347,7 +12347,7 @@
           "gloss": {
             "pt": "ser-vos-á dado (Mt 7.7)",
             "en": "it shall be given to you (Matt 7:7)",
-            "es": "it shall be given to you (Matt 7:7)"
+            "es": "se os dará (Mt 7:7)"
           }
         },
         {
@@ -12355,7 +12355,7 @@
           "gloss": {
             "pt": "será pregado (Mt 24.14)",
             "en": "it shall be preached (Matt 24:14)",
-            "es": "it shall be preached (Matt 24:14)"
+            "es": "será predicado (Mt 24:14)"
           }
         },
         {
@@ -12363,7 +12363,7 @@
           "gloss": {
             "pt": "respondeu Jesus (depoente; Jo 18.20)",
             "en": "Jesus answered (deponent; John 18:20)",
-            "es": "Jesus answered (deponent; John 18:20)"
+            "es": "Jesús respondió (deponente; Jn 18:20)"
           }
         },
         {
@@ -12371,7 +12371,7 @@
           "gloss": {
             "pt": "temeram com temor (Mc 4.41)",
             "en": "they feared greatly (Mark 4:41)",
-            "es": "they feared greatly (Mark 4:41)"
+            "es": "temieron con gran temor (Mc 4:41)"
           }
         },
         {
@@ -12379,7 +12379,7 @@
           "gloss": {
             "pt": "tornei-me (depoente; 1Co 9.20)",
             "en": "I became (deponent; 1 Cor 9:20)",
-            "es": "I became (deponent; 1 Cor 9:20)"
+            "es": "me hice (deponente; 1 Cor 9:20)"
           }
         },
         {
@@ -12387,7 +12387,7 @@
           "gloss": {
             "pt": "foi, partiu (Lc 1.39)",
             "en": "he went (Luke 1:39)",
-            "es": "he went (Luke 1:39)"
+            "es": "fue (Lc 1:39)"
           }
         },
         {
@@ -12395,7 +12395,7 @@
           "gloss": {
             "pt": "negou (depoente; Mt 26.70)",
             "en": "he denied (deponent; Matt 26:70)",
-            "es": "he denied (deponent; Matt 26:70)"
+            "es": "negó (deponente; Mt 26:70)"
           }
         },
         {
@@ -12403,7 +12403,7 @@
           "gloss": {
             "pt": "tenho escrito (assimilação φ+μ=μμ)",
             "en": "I have written (assimilation φ+μ=μμ)",
-            "es": "I have written (assimilation φ+μ=μμ)"
+            "es": "he escrito (asimilación φ+μ=μμ)"
           }
         },
         {
@@ -12411,7 +12411,7 @@
           "gloss": {
             "pt": "amados (particípio perfeito; Rm 1.7)",
             "en": "beloved (perfect participle; Rom 1:7)",
-            "es": "beloved (perfect participle; Rom 1:7)"
+            "es": "amados (participio perfecto; Rom 1:7)"
           }
         }
       ],
@@ -12615,7 +12615,7 @@
           "lang": "grc",
           "pt": "o que liberta",
           "en": "the one loosing",
-          "es": "the one loosing"
+          "es": "el que desata"
         },
         {
           "form": "λύουσα",
@@ -12623,7 +12623,7 @@
           "lang": "grc",
           "pt": "a que liberta",
           "en": "she loosing",
-          "es": "she loosing"
+          "es": "ella desatando"
         },
         {
           "form": "λῦον",
@@ -12631,7 +12631,7 @@
           "lang": "grc",
           "pt": "o que liberta (neut.)",
           "en": "the thing loosing",
-          "es": "the thing loosing"
+          "es": "lo que desata"
         },
         {
           "form": "λύοντος",
@@ -12639,7 +12639,7 @@
           "lang": "grc",
           "pt": "do que liberta",
           "en": "of the one loosing",
-          "es": "of the one loosing"
+          "es": "del que desata"
         },
         {
           "form": "λύοντες",
@@ -12647,7 +12647,7 @@
           "lang": "grc",
           "pt": "os que libertam",
           "en": "those loosing",
-          "es": "those loosing"
+          "es": "los que desatan"
         },
         {
           "form": "λυόμενος",
@@ -12655,7 +12655,7 @@
           "lang": "grc",
           "pt": "libertando-se",
           "en": "loosing oneself",
-          "es": "loosing oneself"
+          "es": "desatándose"
         },
         {
           "form": "πιστεύων",
@@ -12663,7 +12663,7 @@
           "lang": "grc",
           "pt": "o que crê",
           "en": "whoever believes",
-          "es": "whoever believes"
+          "es": "todo el que cree"
         },
         {
           "form": "ἀκούοντες",
@@ -12671,7 +12671,7 @@
           "lang": "grc",
           "pt": "os que ouvem",
           "en": "those who hear",
-          "es": "those who hear"
+          "es": "los que oyen"
         },
         {
           "form": "λέγων",
@@ -12679,7 +12679,7 @@
           "lang": "grc",
           "pt": "dizendo",
           "en": "saying",
-          "es": "saying"
+          "es": "diciendo"
         },
         {
           "form": "ὤν",
@@ -12687,7 +12687,7 @@
           "lang": "grc",
           "pt": "sendo",
           "en": "being",
-          "es": "being"
+          "es": "siendo"
         },
         {
           "form": "ὄντος",
@@ -12695,7 +12695,7 @@
           "lang": "grc",
           "pt": "de sendo",
           "en": "of being",
-          "es": "of being"
+          "es": "de ser / del que es"
         },
         {
           "form": "ἐρχόμενος",
@@ -12703,7 +12703,7 @@
           "lang": "grc",
           "pt": "vindo",
           "en": "coming",
-          "es": "coming"
+          "es": "viniendo"
         },
         {
           "form": "μένων",
@@ -12711,7 +12711,7 @@
           "lang": "grc",
           "pt": "permanecendo",
           "en": "abiding",
-          "es": "abiding"
+          "es": "permaneciendo"
         },
         {
           "form": "κηρύσσων",
@@ -12719,7 +12719,7 @@
           "lang": "grc",
           "pt": "pregando",
           "en": "preaching",
-          "es": "preaching"
+          "es": "predicando"
         }
       ],
       "exercise": {
@@ -12733,22 +12733,22 @@
           {
             "pt": "Genitivo (tema -ντ- da 3ª declinação)",
             "en": "Genitive (-ντ- stem, 3rd declension)",
-            "es": "Genitive (-ντ- stem, 3rd declension)"
+            "es": "Genitivo (tema en -ντ-, 3.ª declinación)"
           },
           {
             "pt": "Dativo (iota subscrito)",
             "en": "Dative (iota subscript)",
-            "es": "Dative (iota subscript)"
+            "es": "Dativo (iota suscrita)"
           },
           {
             "pt": "Acusativo plural",
             "en": "Accusative plural",
-            "es": "Accusative plural"
+            "es": "Acusativo plural"
           },
           {
             "pt": "Nominativo feminino",
             "en": "Feminine nominative",
-            "es": "Feminine nominative"
+            "es": "Nominativo femenino"
           }
         ],
         "answer": 0,
@@ -12784,22 +12784,22 @@
             {
               "pt": "Circunstancial concomitante («veio pregando»)",
               "en": "Attendant circumstance (\"he came preaching\")",
-              "es": "Attendant circumstance (\"he came preaching\")"
+              "es": "Circunstancia concomitante (\"vino predicando\")"
             },
             {
               "pt": "Genitivo absoluto",
               "en": "Genitive absolute",
-              "es": "Genitive absolute"
+              "es": "Genitivo absoluto"
             },
             {
               "pt": "Substantivado",
               "en": "Substantivized",
-              "es": "Substantivized"
+              "es": "Sustantivado"
             },
             {
               "pt": "Predicativo do objeto",
               "en": "Object predicate",
-              "es": "Object predicate"
+              "es": "Predicativo del objeto"
             }
           ],
           "answer": 0,
@@ -12905,7 +12905,7 @@
           "label": {
             "pt": "Genitivo absoluto:",
             "en": "Genitive absolute:",
-            "es": "Genitive absolute:"
+            "es": "Genitivo absoluto:"
           },
           "text": {
             "pt": "Se o dono da ação do particípio NÃO é o sujeito da oração, ele vem em genitivo absoluto — construção do próximo capítulo. {λύοντος αὐτοῦ} «enquanto ele libertava».",
@@ -12917,7 +12917,7 @@
           "label": {
             "pt": "ὤν onipresente:",
             "en": "Ubiquitous ὤν:",
-            "es": "Ubiquitous ὤν:"
+            "es": "El ubicuo ὤν:"
           },
           "text": {
             "pt": "O particípio de {εἰμί} ({ὤν, οὖσα, ὄν}, gen. {ὄντος}) aparece em fórmulas como {τὰ ὄντα} «as coisas existentes» (Rm 4.17) e {ὁ ὢν} «o que é» (Ap 1.4). Decore o paradigma inteiro.",
@@ -12932,7 +12932,7 @@
           "gloss": {
             "pt": "o que crê (substantivado; Jo 3.16)",
             "en": "whoever believes (substantivized; John 3:16)",
-            "es": "whoever believes (substantivized; John 3:16)"
+            "es": "todo aquel que cree (sustantivado; Jn 3:16)"
           }
         },
         {
@@ -12940,7 +12940,7 @@
           "gloss": {
             "pt": "os que ouvem (plural substantivado)",
             "en": "those who hear (substantivized plural)",
-            "es": "those who hear (substantivized plural)"
+            "es": "los que oyen (plural sustantivado)"
           }
         },
         {
@@ -12948,7 +12948,7 @@
           "gloss": {
             "pt": "veio pregando (concomitante; Mc 1.39)",
             "en": "he came preaching (attendant; Mark 1:39)",
-            "es": "he came preaching (attendant; Mark 1:39)"
+            "es": "vino predicando (concomitante; Mc 1:39)"
           }
         },
         {
@@ -12956,7 +12956,7 @@
           "gloss": {
             "pt": "vendo, não veem (Mt 13.13)",
             "en": "seeing, they do not see (Matt 13:13)",
-            "es": "seeing, they do not see (Matt 13:13)"
+            "es": "viendo no ven (Mt 13:13)"
           }
         },
         {
@@ -12964,7 +12964,7 @@
           "gloss": {
             "pt": "quem crê tem (simultâneo; Jo 3.36)",
             "en": "whoever believes has (simultaneous; John 3:36)",
-            "es": "whoever believes has (simultaneous; John 3:36)"
+            "es": "el que cree tiene (simultáneo; Jn 3:36)"
           }
         },
         {
@@ -12972,7 +12972,7 @@
           "gloss": {
             "pt": "sendo Filho (concessivo; Hb 5.8)",
             "en": "being Son (concessive; Heb 5:8)",
-            "es": "being Son (concessive; Heb 5:8)"
+            "es": "siendo Hijo (concesivo; Heb 5:8)"
           }
         },
         {
@@ -12980,7 +12980,7 @@
           "gloss": {
             "pt": "a palavra que permanece (adjetival; Jo 5.38)",
             "en": "the abiding word (adjectival; John 5:38)",
-            "es": "the abiding word (adjectival; John 5:38)"
+            "es": "la palabra que permanece (adjetival; Jn 5:38)"
           }
         },
         {
@@ -12988,7 +12988,7 @@
           "gloss": {
             "pt": "indo, pregavam (temporal; Mc 16.20)",
             "en": "going, they preached (temporal; Mark 16:20)",
-            "es": "going, they preached (temporal; Mark 16:20)"
+            "es": "saliendo, predicaron (temporal; Mc 16:20)"
           }
         },
         {
@@ -12996,7 +12996,7 @@
           "gloss": {
             "pt": "dizendo-lhes (transição narrativa)",
             "en": "saying to them (narrative transition)",
-            "es": "saying to them (narrative transition)"
+            "es": "diciéndoles (transición narrativa)"
           }
         },
         {
@@ -13004,7 +13004,7 @@
           "gloss": {
             "pt": "vindo ter com ele (depoente; Jo 3.2)",
             "en": "coming to him (deponent; John 3:2)",
-            "es": "coming to him (deponent; John 3:2)"
+            "es": "viniendo a él (deponente; Jn 3:2)"
           }
         }
       ],
@@ -13172,7 +13172,7 @@
           "lang": "grc",
           "pt": "tendo libertado",
           "en": "having loosed",
-          "es": "having loosed"
+          "es": "habiendo desatado"
         },
         {
           "form": "λύσαντος",
@@ -13180,7 +13180,7 @@
           "lang": "grc",
           "pt": "de tendo libertado",
           "en": "of having loosed",
-          "es": "of having loosed"
+          "es": "de haber desatado"
         },
         {
           "form": "λιπών",
@@ -13188,7 +13188,7 @@
           "lang": "grc",
           "pt": "tendo deixado",
           "en": "having left",
-          "es": "having left"
+          "es": "habiendo dejado"
         },
         {
           "form": "ἰδών",
@@ -13196,7 +13196,7 @@
           "lang": "grc",
           "pt": "tendo visto",
           "en": "having seen",
-          "es": "having seen"
+          "es": "habiendo visto"
         },
         {
           "form": "λαβών",
@@ -13204,7 +13204,7 @@
           "lang": "grc",
           "pt": "tendo tomado",
           "en": "having taken",
-          "es": "having taken"
+          "es": "habiendo tomado"
         },
         {
           "form": "ἀκούσας",
@@ -13212,7 +13212,7 @@
           "lang": "grc",
           "pt": "tendo ouvido",
           "en": "having heard",
-          "es": "having heard"
+          "es": "habiendo oído"
         },
         {
           "form": "ἐλθών",
@@ -13220,7 +13220,7 @@
           "lang": "grc",
           "pt": "tendo vindo",
           "en": "having come",
-          "es": "having come"
+          "es": "habiendo venido"
         },
         {
           "form": "ἀποκριθείς",
@@ -13228,7 +13228,7 @@
           "lang": "grc",
           "pt": "tendo respondido",
           "en": "having answered",
-          "es": "having answered"
+          "es": "habiendo respondido"
         },
         {
           "form": "λυθείς",
@@ -13236,7 +13236,7 @@
           "lang": "grc",
           "pt": "tendo sido libertado",
           "en": "having been loosed",
-          "es": "having been loosed"
+          "es": "habiendo sido desatado"
         },
         {
           "form": "λυθέντος",
@@ -13244,7 +13244,7 @@
           "lang": "grc",
           "pt": "de tendo sido libertado",
           "en": "of having been loosed",
-          "es": "of having been loosed"
+          "es": "de haber sido desatado"
         },
         {
           "form": "λελυκώς",
@@ -13252,7 +13252,7 @@
           "lang": "grc",
           "pt": "tendo libertado (perf.)",
           "en": "having loosed (perf.)",
-          "es": "having loosed (perf.)"
+          "es": "habiendo desatado (perf.)"
         },
         {
           "form": "ἑστώς",
@@ -13260,7 +13260,7 @@
           "lang": "grc",
           "pt": "de pé",
           "en": "standing",
-          "es": "standing"
+          "es": "estando en pie"
         },
         {
           "form": "ἀναστάς",
@@ -13268,7 +13268,7 @@
           "lang": "grc",
           "pt": "tendo-se levantado",
           "en": "having risen",
-          "es": "having risen"
+          "es": "habiendo resucitado"
         },
         {
           "form": "πεπληρωμένη",
@@ -13290,22 +13290,22 @@
           {
             "pt": "Tomou primeiro, abençoou depois (anterioridade)",
             "en": "He took first, blessed after (priority)",
-            "es": "He took first, blessed after (priority)"
+            "es": "Primero tomó, después bendijo (anterioridad)"
           },
           {
             "pt": "Abençoou enquanto tomava (simultâneo)",
             "en": "He blessed while taking (simultaneous)",
-            "es": "He blessed while taking (simultaneous)"
+            "es": "Bendijo mientras tomaba (simultáneo)"
           },
           {
             "pt": "Tomará depois de abençoar (posterior)",
             "en": "He will take after blessing (later)",
-            "es": "He will take after blessing (later)"
+            "es": "Tomará después de bendecir (posterior)"
           },
           {
             "pt": "As ações são idênticas",
             "en": "The actions are identical",
-            "es": "The actions are identical"
+            "es": "Las acciones son idénticas"
           }
         ],
         "answer": 0,
@@ -13341,22 +13341,22 @@
             {
               "pt": "Aoristo passivo («tendo sido libertado»)",
               "en": "Aorist passive (\"having been loosed\")",
-              "es": "Aorist passive (\"having been loosed\")"
+              "es": "Aoristo pasivo (\"habiendo sido desatado\")"
             },
             {
               "pt": "Presente ativo",
               "en": "Present active",
-              "es": "Present active"
+              "es": "Presente activo"
             },
             {
               "pt": "Perfeito ativo",
               "en": "Active perfect",
-              "es": "Active perfect"
+              "es": "Perfecto activo"
             },
             {
               "pt": "Futuro médio",
               "en": "Middle future",
-              "es": "Middle future"
+              "es": "Futuro medio"
             }
           ],
           "answer": 0,
@@ -13454,7 +13454,7 @@
           "label": {
             "pt": "Aoristo × presente:",
             "en": "Aorist vs present:",
-            "es": "Aorist vs present:"
+            "es": "Aoristo frente a presente:"
           },
           "text": {
             "pt": "{ἀκούσας} (anterior: ouviu, depois agiu) × {ἀκούων} (simultâneo: ouvindo, ao mesmo tempo). Trocar um pelo outro muda a cronologia — o autor escolheu de propósito.",
@@ -13466,7 +13466,7 @@
           "label": {
             "pt": "Genitivo dos particípios:",
             "en": "Participle genitives:",
-            "es": "Participle genitives:"
+            "es": "Genitivos de participio:"
           },
           "text": {
             "pt": "{λύσαντος}, {λυθέντος}, {λελυκότος}, {λιπόντος}: o genitivo revela o tema em -ντ- e prepara o genitivo absoluto do cap. 23. Decore um de cada.",
@@ -13481,7 +13481,7 @@
           "gloss": {
             "pt": "tendo tomado pão, abençoou (Mt 26.26)",
             "en": "having taken bread, he blessed (Matt 26:26)",
-            "es": "having taken bread, he blessed (Matt 26:26)"
+            "es": "habiendo tomado pan, bendijo (Mt 26:26)"
           }
         },
         {
@@ -13489,7 +13489,7 @@
           "gloss": {
             "pt": "tendo ouvido, admirou-se (Mt 8.10)",
             "en": "having heard, he marveled (Matt 8:10)",
-            "es": "having heard, he marveled (Matt 8:10)"
+            "es": "habiendo oído, se maravilló (Mt 8:10)"
           }
         },
         {
@@ -13497,7 +13497,7 @@
           "gloss": {
             "pt": "tendo visto, creu (Jo 20.8)",
             "en": "having seen, he believed (John 20:8)",
-            "es": "having seen, he believed (John 20:8)"
+            "es": "habiendo visto, creyó (Jn 20:8)"
           }
         },
         {
@@ -13505,7 +13505,7 @@
           "gloss": {
             "pt": "respondendo, disse (fórmula)",
             "en": "answering, he said (formula)",
-            "es": "answering, he said (formula)"
+            "es": "respondiendo, dijo (fórmula)"
           }
         },
         {
@@ -13513,7 +13513,7 @@
           "gloss": {
             "pt": "vindo, prostrou-se (Mt 8.2)",
             "en": "having come, he worshiped (Matt 8:2)",
-            "es": "having come, he worshiped (Matt 8:2)"
+            "es": "habiendo venido, adoró (Mt 8:2)"
           }
         },
         {
@@ -13521,7 +13521,7 @@
           "gloss": {
             "pt": "levantando-se, andava (Mc 2.12)",
             "en": "rising, he walked (Mark 2:12)",
-            "es": "rising, he walked (Mark 2:12)"
+            "es": "levantándose, anduvo (Mc 2:12)"
           }
         },
         {
@@ -13529,7 +13529,7 @@
           "gloss": {
             "pt": "de pé à direita (At 7.55)",
             "en": "standing at the right (Acts 7:55)",
-            "es": "standing at the right (Acts 7:55)"
+            "es": "estando en pie a la diestra (Hch 7:55)"
           }
         },
         {
@@ -13537,7 +13537,7 @@
           "gloss": {
             "pt": "cheia de graça (Lc 1.28)",
             "en": "full of grace (Luke 1:28)",
-            "es": "full of grace (Luke 1:28)"
+            "es": "llena de gracia (Lc 1:28)"
           }
         },
         {
@@ -13545,7 +13545,7 @@
           "gloss": {
             "pt": "tomando, agradecendo, partiu (cadeia tripla; Mc 14.22)",
             "en": "taking, thanking, he broke (triple chain; Mark 14:22)",
-            "es": "taking, thanking, he broke (triple chain; Mark 14:22)"
+            "es": "tomando, dando gracias, partió (cadena triple; Mc 14:22)"
           }
         },
         {
@@ -13553,7 +13553,7 @@
           "gloss": {
             "pt": "tendo sido solto, partiu (passivo anterior)",
             "en": "having been loosed, he departed (prior passive)",
-            "es": "having been loosed, he departed (prior passive)"
+            "es": "habiendo sido desatado, partió (pasivo anterior)"
           }
         }
       ],
@@ -13728,7 +13728,7 @@
           "lang": "grc",
           "pt": "de falando",
           "en": "of speaking",
-          "es": "of speaking"
+          "es": "de hablar"
         },
         {
           "form": "λαλοῦντος αὐτοῦ",
@@ -13736,7 +13736,7 @@
           "lang": "grc",
           "pt": "enquanto ele falava",
           "en": "while he was speaking",
-          "es": "while he was speaking"
+          "es": "mientras él hablaba"
         },
         {
           "form": "γενομένης",
@@ -13744,7 +13744,7 @@
           "lang": "grc",
           "pt": "tendo chegado (fem.)",
           "en": "having come (fem.)",
-          "es": "having come (fem.)"
+          "es": "habiendo llegado (fem.)"
         },
         {
           "form": "ὀψίας",
@@ -13752,7 +13752,7 @@
           "lang": "grc",
           "pt": "tardia, da tarde",
           "en": "late, of evening",
-          "es": "late, of evening"
+          "es": "tarde, al atardecer"
         },
         {
           "form": "τοῦ λῦσαι",
@@ -13760,7 +13760,7 @@
           "lang": "grc",
           "pt": "para libertar",
           "en": "in order to loose",
-          "es": "in order to loose"
+          "es": "para desatar"
         },
         {
           "form": "τοῦ πιστεῦσαι",
@@ -13768,7 +13768,7 @@
           "lang": "grc",
           "pt": "para crer",
           "en": "in order to believe",
-          "es": "in order to believe"
+          "es": "para creer"
         },
         {
           "form": "βαπτισθῆναι",
@@ -13776,7 +13776,7 @@
           "lang": "grc",
           "pt": "ser batizado",
           "en": "to be baptized",
-          "es": "to be baptized"
+          "es": "para ser bautizado"
         },
         {
           "form": "σπείρειν",
@@ -13784,7 +13784,7 @@
           "lang": "grc",
           "pt": "semear",
           "en": "to sow",
-          "es": "to sow"
+          "es": "sembrar"
         },
         {
           "form": "ἀνατείλαντος",
@@ -13792,7 +13792,7 @@
           "lang": "grc",
           "pt": "de tendo nascido",
           "en": "of having risen",
-          "es": "of having risen"
+          "es": "de haber salido / resucitado"
         },
         {
           "form": "ἥλιος",
@@ -13808,7 +13808,7 @@
           "lang": "grc",
           "pt": "cedo, de manhã",
           "en": "early, in the morning",
-          "es": "early, in the morning"
+          "es": "temprano, por la mañana"
         },
         {
           "form": "ἔτι",
@@ -13816,7 +13816,7 @@
           "lang": "grc",
           "pt": "ainda",
           "en": "still, yet",
-          "es": "still, yet"
+          "es": "todavía, aún"
         },
         {
           "form": "ὅτε",
@@ -13832,7 +13832,7 @@
           "lang": "grc",
           "pt": "depois, com",
           "en": "after, with",
-          "es": "after, with"
+          "es": "después de, con"
         }
       ],
       "exercise": {
@@ -13846,22 +13846,22 @@
           {
             "pt": "Particípio em genitivo com sujeito próprio, desligado da oração",
             "en": "Genitive participle with own subject, detached from the clause",
-            "es": "Genitive participle with own subject, detached from the clause"
+            "es": "Participio en genitivo con sujeto propio, desligado de la oración"
           },
           {
             "pt": "É objeto direto do verbo",
             "en": "It is the verb's direct object",
-            "es": "It is the verb's direct object"
+            "es": "Es el objeto directo del verbo"
           },
           {
             "pt": "Concorda com o sujeito da oração",
             "en": "It agrees with the clause subject",
-            "es": "It agrees with the clause subject"
+            "es": "Concuerda con el sujeto de la oración"
           },
           {
             "pt": "É infinitivo com artigo",
             "en": "It is an articular infinitive",
-            "es": "It is an articular infinitive"
+            "es": "Es un infinitivo articular"
           }
         ],
         "answer": 0,
@@ -13897,22 +13897,22 @@
             {
               "pt": "Ao semear / quando semeava",
               "en": "In sowing / as he sowed",
-              "es": "In sowing / as he sowed"
+              "es": "Al sembrar / mientras sembraba"
             },
             {
               "pt": "Para nunca semear",
               "en": "In order never to sow",
-              "es": "In order never to sow"
+              "es": "Para nunca sembrar"
             },
             {
               "pt": "Depois de ter semeado",
               "en": "After having sown",
-              "es": "After having sown"
+              "es": "Después de haber sembrado"
             },
             {
               "pt": "Sem semear",
               "en": "Without sowing",
-              "es": "Without sowing"
+              "es": "Sin sembrar"
             }
           ],
           "answer": 0,
@@ -14010,7 +14010,7 @@
           "label": {
             "pt": "Acusativo com infinitivo:",
             "en": "Accusative with infinitive:",
-            "es": "Accusative with infinitive:"
+            "es": "Acusativo con infinitivo:"
           },
           "text": {
             "pt": "Com preposições como {διά} e {μετά}, o infinitivo leva sujeito próprio em acusativo: {διὰ τὸ αὐτὸν ἀκούειν} «por ele ouvir». É a exceção que confirma a lógica dono-da-ação.",
@@ -14022,7 +14022,7 @@
           "label": {
             "pt": "Versículo inteiro:",
             "en": "Whole verse:",
-            "es": "Whole verse:"
+            "es": "Versículo completo:"
           },
           "text": {
             "pt": "Mc 1.32 combina tudo: {ὀψίας δὲ γενομένης, ὅτε ἔδυ ὁ ἥλιος} «tendo chegado a tarde, quando o sol se pôs» — absoluto + temporal com {ὅτε} na mesma frase. Leia em voz alta.",
@@ -14037,7 +14037,7 @@
           "gloss": {
             "pt": "estando ele ainda a falar (Mt 26.47)",
             "en": "while he was still speaking (Matt 26:47)",
-            "es": "while he was still speaking (Matt 26:47)"
+            "es": "mientras él aún hablaba (Mt 26:47)"
           }
         },
         {
@@ -14045,7 +14045,7 @@
           "gloss": {
             "pt": "tendo chegado a tarde (Mc 1.32)",
             "en": "when evening had come (Mark 1:32)",
-            "es": "when evening had come (Mark 1:32)"
+            "es": "cuando llegó la noche (Mc 1:32)"
           }
         },
         {
@@ -14053,7 +14053,7 @@
           "gloss": {
             "pt": "tendo nascido o sol (Mc 16.2)",
             "en": "when the sun had risen (Mark 16:2)",
-            "es": "when the sun had risen (Mark 16:2)"
+            "es": "ya salido el sol (Mc 16:2)"
           }
         },
         {
@@ -14061,7 +14061,7 @@
           "gloss": {
             "pt": "veio para ser batizado (Mt 3.13)",
             "en": "he came to be baptized (Matt 3:13)",
-            "es": "he came to be baptized (Matt 3:13)"
+            "es": "vino para ser bautizado (Mt 3:13)"
           }
         },
         {
@@ -14069,7 +14069,7 @@
           "gloss": {
             "pt": "ao semear (Mt 13.4)",
             "en": "in sowing (Matt 13:4)",
-            "es": "in sowing (Matt 13:4)"
+            "es": "al sembrar (Mt 13:4)"
           }
         },
         {
@@ -14077,7 +14077,7 @@
           "gloss": {
             "pt": "para serem lembradas (At 10.4)",
             "en": "to be remembered (Acts 10:4)",
-            "es": "to be remembered (Acts 10:4)"
+            "es": "para memoria (Hch 10:4)"
           }
         },
         {
@@ -14085,7 +14085,7 @@
           "gloss": {
             "pt": "estando Saulo… (absoluto com nome próprio)",
             "en": "Saul being… (absolute with proper name)",
-            "es": "Saul being… (absolute with proper name)"
+            "es": "estando Saulo… (absoluto con nombre propio)"
           }
         },
         {
@@ -14093,7 +14093,7 @@
           "gloss": {
             "pt": "para andar / do andar (genitivo)",
             "en": "for walking / of walking (genitive)",
-            "es": "for walking / of walking (genitive)"
+            "es": "para andar / de andar (genitivo)"
           }
         },
         {
@@ -14101,7 +14101,7 @@
           "gloss": {
             "pt": "por ele ouvir (acusativo com sujeito próprio!)",
             "en": "because of his hearing (accusative with own subject!)",
-            "es": "because of his hearing (accusative with own subject!)"
+            "es": "por haber oído él (¡acusativo con sujeto propio!)"
           }
         },
         {
@@ -14109,7 +14109,7 @@
           "gloss": {
             "pt": "depois de ressuscitar (Mt 26.32)",
             "en": "after rising (Matt 26:32)",
-            "es": "after rising (Matt 26:32)"
+            "es": "después de haber resucitado (Mt 26:32)"
           }
         }
       ],
@@ -14237,7 +14237,7 @@
           "lang": "grc",
           "pt": "se (eventual)",
           "en": "if (eventual)",
-          "es": "if (eventual)"
+          "es": "si (eventual)"
         },
         {
           "form": "εἰ",
@@ -14245,7 +14245,7 @@
           "lang": "grc",
           "pt": "se (real)",
           "en": "if (real)",
-          "es": "if (real)"
+          "es": "si (real)"
         },
         {
           "form": "ἄν",
@@ -14253,7 +14253,7 @@
           "lang": "grc",
           "pt": "partícula potencial",
           "en": "potential particle",
-          "es": "potential particle"
+          "es": "partícula potencial"
         },
         {
           "form": "ὁμολογῶμεν",
@@ -14261,7 +14261,7 @@
           "lang": "grc",
           "pt": "confessemos",
           "en": "we confess",
-          "es": "we confess"
+          "es": "confesamos"
         },
         {
           "form": "περιπατῶμεν",
@@ -14269,7 +14269,7 @@
           "lang": "grc",
           "pt": "andemos",
           "en": "we walk",
-          "es": "we walk"
+          "es": "andamos"
         },
         {
           "form": "ἀγαπᾶτε",
@@ -14277,7 +14277,7 @@
           "lang": "grc",
           "pt": "ameis",
           "en": "you love",
-          "es": "you love"
+          "es": "amas"
         },
         {
           "form": "θέλῃς",
@@ -14285,7 +14285,7 @@
           "lang": "grc",
           "pt": "quiseres",
           "en": "you wish",
-          "es": "you wish"
+          "es": "quieres"
         },
         {
           "form": "εἴπῃς",
@@ -14293,7 +14293,7 @@
           "lang": "grc",
           "pt": "disseres",
           "en": "you say",
-          "es": "you say"
+          "es": "dices"
         },
         {
           "form": "νίψω",
@@ -14301,7 +14301,7 @@
           "lang": "grc",
           "pt": "lavar",
           "en": "I wash",
-          "es": "I wash"
+          "es": "lavo"
         },
         {
           "form": "ᾔδειτε",
@@ -14309,7 +14309,7 @@
           "lang": "grc",
           "pt": "tivésseis sabido",
           "en": "you had known",
-          "es": "you had known"
+          "es": "hubierais conocido"
         },
         {
           "form": "ὑπέρ",
@@ -14317,7 +14317,7 @@
           "lang": "grc",
           "pt": "por, em favor de",
           "en": "for, on behalf of",
-          "es": "for, on behalf of"
+          "es": "por, en favor de"
         },
         {
           "form": "φῶς",
@@ -14325,7 +14325,7 @@
           "lang": "grc",
           "pt": "luz",
           "en": "light",
-          "es": "light"
+          "es": "luz"
         }
       ],
       "exercise": {
@@ -14339,22 +14339,22 @@
           {
             "pt": "Eventual (ἐάν + subjuntivo)",
             "en": "Eventual (ἐάν + subjunctive)",
-            "es": "Eventual (ἐάν + subjunctive)"
+            "es": "Eventual (ἐάν + subjuntivo)"
           },
           {
             "pt": "Real (εἰ + indicativo)",
             "en": "Real (εἰ + indicative)",
-            "es": "Real (εἰ + indicative)"
+            "es": "Real (εἰ + indicativo)"
           },
           {
             "pt": "Irreal passada",
             "en": "Past unreal",
-            "es": "Past unreal"
+            "es": "Irreal pasado"
           },
           {
             "pt": "Potencial remota",
             "en": "Remote potential",
-            "es": "Remote potential"
+            "es": "Potencial remoto"
           }
         ],
         "answer": 0,
@@ -14376,7 +14376,7 @@
           "hint": {
             "pt": "Real = εἰ + indicativo.",
             "en": "Real = εἰ + indicative.",
-            "es": "Real = εἰ + indicative."
+            "es": "Real = εἰ + indicativo."
           }
         },
         {
@@ -14390,22 +14390,22 @@
             {
               "pt": "Fato passado, não lamento («se sabíeis»)",
               "en": "Past fact, not regret (\"if you knew [as fact]\")",
-              "es": "Past fact, not regret (\"if you knew [as fact]\")"
+              "es": "Hecho pasado, no lamento (\"si sabías [como hecho]\")"
             },
             {
               "pt": "Irreal do mesmo jeito",
               "en": "Unreal just the same",
-              "es": "Unreal just the same"
+              "es": "Irreal igualmente"
             },
             {
               "pt": "Eventual futura",
               "en": "Future eventual",
-              "es": "Future eventual"
+              "es": "Futuro eventual"
             },
             {
               "pt": "Ordem direta",
               "en": "Direct command",
-              "es": "Direct command"
+              "es": "Mandato directo"
             }
           ],
           "answer": 0,
@@ -14515,7 +14515,7 @@
           "label": {
             "pt": "João e o eventual:",
             "en": "John and the eventual:",
-            "es": "John and the eventual:"
+            "es": "Juan y el eventual:"
           },
           "text": {
             "pt": "1 João é a carta do {ἐάν}: 1.7, 1.9, 2.1, 3.21 — testes de comunhão em condição eventual («se andarmos…», «se confessarmos…»). Ler 1Jo depois deste capítulo é colher o plantado.",
@@ -14530,7 +14530,7 @@
           "gloss": {
             "pt": "se confessarmos (1Jo 1.9)",
             "en": "if we confess (1 John 1:9)",
-            "es": "if we confess (1 John 1:9)"
+            "es": "si confesamos (1 Jn 1:9)"
           }
         },
         {
@@ -14538,7 +14538,7 @@
           "gloss": {
             "pt": "se andarmos na luz (1Jo 1.7)",
             "en": "if we walk in the light (1 John 1:7)",
-            "es": "if we walk in the light (1 John 1:7)"
+            "es": "si andamos en luz (1 Jn 1:7)"
           }
         },
         {
@@ -14546,7 +14546,7 @@
           "gloss": {
             "pt": "se me amardes (Jo 14.15)",
             "en": "if you love me (John 14:15)",
-            "es": "if you love me (John 14:15)"
+            "es": "si me amáis (Jn 14:15)"
           }
         },
         {
@@ -14554,7 +14554,7 @@
           "gloss": {
             "pt": "se Deus é por nós (Rm 8.31)",
             "en": "if God is for us (Rom 8:31)",
-            "es": "if God is for us (Rom 8:31)"
+            "es": "si Dios es por nosotros (Rom 8:31)"
           }
         },
         {
@@ -14562,7 +14562,7 @@
           "gloss": {
             "pt": "se fôsseis (irreal; Jo 8.39)",
             "en": "if you were (unreal; John 8:39)",
-            "es": "if you were (unreal; John 8:39)"
+            "es": "si fuerais (irreal; Jn 8:39)"
           }
         },
         {
@@ -14570,7 +14570,7 @@
           "gloss": {
             "pt": "se tivésseis sabido (irreal passado)",
             "en": "if you had known (past unreal)",
-            "es": "if you had known (past unreal)"
+            "es": "si hubierais conocido (irreal pasado)"
           }
         },
         {
@@ -14578,7 +14578,7 @@
           "gloss": {
             "pt": "quem quiser (eventual genérica; Mc 8.34)",
             "en": "whoever wishes (generic eventual; Mark 8:34)",
-            "es": "whoever wishes (generic eventual; Mark 8:34)"
+            "es": "el que quiera (eventual genérico; Mc 8:34)"
           }
         },
         {
@@ -14586,7 +14586,7 @@
           "gloss": {
             "pt": "se disseres (futuro incerto)",
             "en": "if you say (uncertain future)",
-            "es": "if you say (uncertain future)"
+            "es": "si dices (futuro incierto)"
           }
         },
         {
@@ -14594,7 +14594,7 @@
           "gloss": {
             "pt": "se crês (hipótese aberta)",
             "en": "if you believe (open hypothesis)",
-            "es": "if you believe (open hypothesis)"
+            "es": "si crees (hipótesis abierta)"
           }
         },
         {
@@ -14602,7 +14602,7 @@
           "gloss": {
             "pt": "se eu não lavar (Jo 13.8; eventual negativa)",
             "en": "unless I wash (John 13:8; negative eventual)",
-            "es": "unless I wash (John 13:8; negative eventual)"
+            "es": "si no te lavo (Jn 13:8; eventual negativo)"
           }
         }
       ],
@@ -14611,7 +14611,7 @@
           "caption": {
             "pt": "Tabela 1 — As três condicionais",
             "en": "Table 1 — The three conditionals",
-            "es": "Table 1 — The three conditionals"
+            "es": "Tabla 1 — Las tres condicionales"
           },
           "head": [
             {
@@ -14716,7 +14716,7 @@
       "body": {
         "pt": "## Contar o que foi dito\n\nO grego reporta falas de dois jeitos. O direto cita ipsis litteris. O indireto usa {ὅτι} «que» + o MESMO tempo e modo do direto — sem a dança de tempos do português («disse que viera»): {λέγει ὅτι πιστεύει} «diz que crê»; {εἶπεν ὅτι ἦλθεν} «disse que viera/vinha» (o imperfeito se mantém!). Essa manutenção simplifica: copie o verbo do direto para o indireto.\n\nO segundo caminho é o infinitivo: {ἔφη λῦσαι} «disse ter libertado», {νομίζουσιν εἶναι} «pensam ser». Com sujeito próprio, o infinitivo o põe em acusativo: {λέγουσιν αὐτὸν εἶναι} «dizem ser ele…». O cap. 10 deu a base; aqui o uso reportativo.\n\n## Perguntar em grego\n\nAs interrogativas cobrem o essencial: {τίς;} «quem?» (pessoa), {τί;} «que?» (coisa), {ποῦ;} «onde?», {πότε;} «quando?», {πῶς;} «como?», {διὰ τί;} e {τί;} + genitivo «por quê?» ({τί ποιήσω;} «que farei?», Lc 18.18; {ποῦ μένεις;} «onde moras?», Jo 1.38 — a primeira pergunta dos discípulos).\n\nNão confunda interrogativo com relativo (cap. 26): {τίς} pergunta («quem?»), {ὅς} liga («o qual»). O acento ajuda: interrogativos são oxítonos persistentes ({τίς, τί}); o relativo {ὅς} é proclítico na prática dos editores.\n\n## Perguntas que já trazem a resposta\n\nO grego marca a expectativa da resposta. {ἆρα} (ou {οὐχί} na prática) + indicativo espera «sim»: {οὐχὶ καὶ ὑμεῖς;} «acaso não vós também?…» esperando confirmação. {μήτι} + indicativo espera «não»: {μήτι ἐγώ εἰμι, κύριε;} «acaso sou eu, Senhor?» (Mt 26.22) — cada discípulo perguntou esperando ouvir «não és tu».\n\nEssa nuance ilumina a Última Ceia: onze perguntas {μήτι} em sequência, cada uma um suspiro de alívio antecipado — até o {σὺ εἶπας} «tu o disseste» (Mt 26.25) responder a Judas. Gramática e drama na mesma partícula.",
         "en": "## Reporting what was said\n\nGreek reports speech two ways. Direct quotes verbatim. Indirect uses {ὅτι} \"that\" + the SAME tense and mood as the direct — none of English's backshifting (\"he said he had come\"): {λέγει ὅτι πιστεύει} \"he says that he believes\"; {εἶπεν ὅτι ἦλθεν} \"he said that he had come\" (the imperfect stays put!). This preservation simplifies: copy the direct verb into the indirect.\n\nThe second path is the infinitive: {ἔφη λῦσαι} \"he said he had loosed\", {νομίζουσιν εἶναι} \"they think they are\". With its own subject, the infinitive puts it in the accusative: {λέγουσιν αὐτὸν εἶναι} \"they say that he is…\". Ch. 10 laid the base; here the reporting use.\n\n## Asking in Greek\n\nInterrogatives cover the essentials: {τίς;} \"who?\" (person), {τί;} \"what?\" (thing), {ποῦ;} \"where?\", {πότε;} \"when?\", {πῶς;} \"how?\", {διὰ τί;} and {τί;} + genitive \"why?\" ({τί ποιήσω;} \"what shall I do?\", Luke 18:18; {ποῦ μένεις;} \"where are you staying?\", John 1:38 — the disciples' first question).\n\nDo not confuse interrogative with relative (ch. 26): {τίς} asks (\"who?\"), {ὅς} links (\"who/which\"). Accent helps: interrogatives are stubborn oxytones ({τίς, τί}); relative {ὅς} is proclitic in editors' practice.\n\n## Questions carrying their answer\n\nGreek marks the expected answer. {ἆρα} (or {οὐχί} in practice) + indicative expects \"yes\": questions anticipating confirmation. {μήτι} + indicative expects \"no\": {μήτι ἐγώ εἰμι, κύριε;} \"surely not I, Lord?\" (Matt 26:22) — each disciple asked expecting to hear \"not you\".\n\nThis nuance lights up the Last Supper: eleven {μήτι} questions in sequence, each an anticipated sigh of relief — until {σὺ εἶπας} \"you have said it\" (Matt 26:25) answers Judas. Grammar and drama in one particle.",
-        "es": "## Contar lo que se dijo\n\nElGreek presenta un discurso de dos maneras. El directo cita ipsis litteris. El indirecto usa {ὅτι} «que» + el MISMO tiempo y modo que el directo — sin el retroceso de tiempos del español («dijo que había venido»): {λέγει ὅτι πιστεύει} «dice que cree»; {εἶπεν ὅτι ἦλθεν} «dijo que había venido» (¡el imperfecto se mantiene!). Esa conservación simplifica: copie el verbo del directo al indirecto.\n\nEl segundo camino es el infinitivo: {ἔφη λῦσαι} «dijo haber liberado», {νομίζουσιν εἶναι} «creen que son». Con sujeto propio, el infinitivo lo pone en acusativo: {λέγουσιν αὐτὸν εἶναι} «dicen que él es…». El cap. 10 puso la base; aquí el uso reportativo.\n\n## Preguntar en griego\n\nLos interrogativos cubren lo esencial: {τίς;} «¿quién?» (persona), {τί;} «¿qué?» (cosa), {ποῦ;} «¿dónde?», {πότε;} «¿cuándo?», {πῶς;} «¿cómo?», {διὰ τί;} y {τί;} + genitivo «¿por qué?» ({τί ποιήσω;} «¿qué haré?», Lc 18.18; {ποῦ μένεις;} «¿dónde te quedas?», Jo 1.38 — la primera pregunta de los discípulos).\n\nNo confunda el interrogativo con el relativo (cap. 26): {τίς} pregunta («¿quién?»), {ὅς} enlaza («el cual»). El acento ayuda: los interrogativos son oxitonos tenaces ({τίς, τί}); el relativo {ὅς} es proclítico en la práctica de los editores.\n\n## Preguntas que ya traen la respuesta\n\nEl griego marca la expectativa de la respuesta. {ἆρα} (o {οὐχί} en la práctica) + indicativo espera «sí»: {οὐχὶ καὶ ὑμεῖς;} «¿acaso no vosotros también?…», a la espera de una confirmación. {μήτι} + indicativo espera «no»: {μήτι ἐγώ εἰμι, κύριε;} «¿acaso soy yo, Señor?» (Mt 26.22) — cada discípulo preguntó esperando oír «no eres tú».\n\nEse matiz ilumina la Última Cena: once preguntas con {μήτι} seguidas, cada una un suspiro de alivio anticipado — hasta que {σὺ εἶπας} «tú lo has dicho» (Mt 26.25) responde a Judas. Gramática y drama en la misma partícula."
+        "es": "## Contar lo que se dijo\n\nEl griego presenta un discurso de dos maneras. El directo cita ipsis litteris. El indirecto usa {ὅτι} «que» + el MISMO tiempo y modo que el directo — sin el retroceso de tiempos del español («dijo que había venido»): {λέγει ὅτι πιστεύει} «dice que cree»; {εἶπεν ὅτι ἦλθεν} «dijo que había venido» (¡el imperfecto se mantiene!). Esa conservación simplifica: copie el verbo del directo al indirecto.\n\nEl segundo camino es el infinitivo: {ἔφη λῦσαι} «dijo haber liberado», {νομίζουσιν εἶναι} «creen que son». Con sujeto propio, el infinitivo lo pone en acusativo: {λέγουσιν αὐτὸν εἶναι} «dicen que él es…». El cap. 10 puso la base; aquí el uso reportativo.\n\n## Preguntar en griego\n\nLos interrogativos cubren lo esencial: {τίς;} «¿quién?» (persona), {τί;} «¿qué?» (cosa), {ποῦ;} «¿dónde?», {πότε;} «¿cuándo?», {πῶς;} «¿cómo?», {διὰ τί;} y {τί;} + genitivo «¿por qué?» ({τί ποιήσω;} «¿qué haré?», Lc 18.18; {ποῦ μένεις;} «¿dónde te quedas?», Jo 1.38 — la primera pregunta de los discípulos).\n\nNo confunda el interrogativo con el relativo (cap. 26): {τίς} pregunta («¿quién?»), {ὅς} enlaza («el cual»). El acento ayuda: los interrogativos son oxitonos tenaces ({τίς, τί}); el relativo {ὅς} es proclítico en la práctica de los editores.\n\n## Preguntas que ya traen la respuesta\n\nEl griego marca la expectativa de la respuesta. {ἆρα} (o {οὐχί} en la práctica) + indicativo espera «sí»: {οὐχὶ καὶ ὑμεῖς;} «¿acaso no vosotros también?…», a la espera de una confirmación. {μήτι} + indicativo espera «no»: {μήτι ἐγώ εἰμι, κύριε;} «¿acaso soy yo, Señor?» (Mt 26.22) — cada discípulo preguntó esperando oír «no eres tú».\n\nEse matiz ilumina la Última Cena: once preguntas con {μήτι} seguidas, cada una un suspiro de alivio anticipado — hasta que {σὺ εἶπας} «tú lo has dicho» (Mt 26.25) responde a Judas. Gramática y drama en la misma partícula."
       },
       "vocab": [
         {
