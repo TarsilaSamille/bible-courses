@@ -635,9 +635,9 @@
                 "es": "¿quién hace la acción?"
               },
               {
-                "pt": "o/a de sujeito — the (subject) — el/la (sujeto)",
-                "en": "o/a de sujeito — the (subject) — el/la (sujeto)",
-                "es": "o/a de sujeito — the (subject) — el/la (sujeto)"
+                "pt": "o/a de sujeito",
+                "en": "the (subject)",
+                "es": "el/la (sujeto)"
               },
               "{ὁ λόγος} «a palavra / the Word / la Palabra»"
             ],
@@ -653,9 +653,9 @@
                 "es": "¿de quién?"
               },
               {
-                "pt": "de — of — de",
-                "en": "de — of — de",
-                "es": "de — of — de"
+                "pt": "de",
+                "en": "of",
+                "es": "de"
               },
               "{λόγος τοῦ θεοῦ} «a palavra de Deus / the word of God / la palabra de Dios»"
             ],
@@ -689,9 +689,9 @@
                 "es": "¿qué? (objeto directo)"
               },
               {
-                "pt": "o/a de objeto direto — the (object) — el/la (objeto)",
-                "en": "o/a de objeto direto — the (object) — el/la (objeto)",
-                "es": "o/a de objeto directo — the (object) — el/la (objeto)"
+                "pt": "o/a de objeto direto",
+                "en": "the (object)",
+                "es": "el/la (objeto directo)"
               },
               "{τὸν λόγον} «eu vejo a palavra / I see the word / veo la palabra»"
             ]
