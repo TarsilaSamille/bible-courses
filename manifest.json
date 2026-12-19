@@ -166,11 +166,11 @@
       "id": "id",
       "lang": "id",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g12fad994",
+      "contentVersion": "1.0.0+g89ff9256",
       "lessons": 31,
       "file": "courses/id.json",
-      "bytes": 801381,
-      "sha256": "8a66554038a101fa"
+      "bytes": 784385,
+      "sha256": "c9cc23dc001b7839"
     }
   ]
 }

@@ -4,177 +4,160 @@ export default {
   id: 30,
   section: T('Reading'),
   title: T('Reading: Philippians 2'),
-  subtitle: T('the hymn to Christ in prose, made of adverbs and particles'),
-  body: C(`## Twenty words
+  subtitle: T('the hymn to Christ: verbs that go down and up'),
+  body: C(`## A hymn in prose
 
-{Philippians 2}, in verses 6 to 11, holds a text that touches the centre of the New Testament: the descent of Christ and the exaltation that follows. The Greek text is a hymn, with parallel lines and a chain of participles that grammarians have argued about for centuries. The translation into almost every European language became the favourite for singing in hymnbooks.
+{Philippians 2:6-11} is one of the best-known passages of the New Testament: Christ, who was in the form of God, goes down as far as death on the cross, and God exalts him above every name. The TB renders the passage as running prose, but the movement of the hymn is still there, and the verbs carry it.
 
-The text does the opposite. Where Greek has lines that rhyme and a rhythm, Indonesian has twenty words of plain prose. There is no metre, no refrain, and nothing to sing.
+Read the passage in your Bible in three passes. First: underline the verbs with {meN-} and {-kan}. Second: mark the linking words ({yang}, {walaupun}, {melainkan}, {sebagai}, {supaya}). Third: look for the capitalised {-Nya}.
 
-What is left is grammar, and grammar is what matters here. Twenty words of Indonesian prose are almost all noun, adverb and particle. It is the summary of everything the course has reached.
+## Four verbs with meN-…-kan
 
-Read the chapter in three passes. First: which are the nouns. Second: where are the adverbs. Third: how many times does {yang} appear.
+The suffix {-kan} on an adjective or noun root means "make it so". The hymn uses four verbs of this kind, and they trace the descent and the rise:
 
-## The five you already know
+- {mengosongkan} comes from {kosong} "empty": "to empty". In {mengosongkan diri-Nya sendiri}, Christ empties himself (v. 7).
+- {merendahkan} comes from {rendah} "low": "to lower, to humble". In {merendahkan diri-Nya}, he humbles himself (v. 8).
+- {meninggikan} comes from {tinggi} "high": "to raise, to exalt". In {Allah sangat meninggikan Dia}, God highly exalts him (v. 9).
+- {mengaruniakan} comes from {karunia} "gift, grace": "to grant". God grants him {nama di atas segala nama} (v. 9).
 
-What the text brings in this chapter is not new. It is {yang}, {sebagai}, {-nya}, {akan} and {sudah}, and each one appears doing exactly what has been described.
+Notice that the prefix changes with the first letter of the root: {meng-} before a vowel and before k (which drops: {kosong} → {mengosongkan}), {me-} before r ({merendahkan}), {men-} before t (which drops: {tinggi} → {meninggikan}). It is the same rule as in lesson 2.
 
-{1} {Yang}. It appears many times, and in both jobs. At the start of a clause it is the relative that ties a noun to a verb: the passage that says that Christ {mengosongkan} himself uses a noun followed by {yang} followed by a verb. In the middle it is the nominalisation: the abstract noun where Greek writes a participle, Indonesian writes {yang} plus a verb or a plain noun.
+## The capitalised -Nya
 
-{2} {Sebagai}. It appears more than once, and it does the work of the Greek instrumental. Greek says "having the form of God", and the text says {sebagai} plus a noun. A reader who knows {sebagai} as an adverb reads it wrong: it is a preposition, and what follows it is a noun.
+{-Nya} is the pronoun "he, his" attached to the word. The TB capitalises it when it refers to God or to Christ: {diri-Nya}, {kepada-Nya}. It is only a mark of respect; the grammar is that of lower-case {-nya}.
 
-{3} {-nya}. Possession appears here in two shapes. The attached possessor, {diriNya}, which is third person and points back to the subject of the clause; and the nominalised possessor, where the verb becomes an abstract noun with {-nya} and the sentence starts talking about an event.
+{diri-Nya sendiri} is the reflexive: {diri} "self" + {-Nya} "his" + {sendiri} "own". When the action falls back on the one who does it, Indonesian uses {diri}.
 
-{4} {Akan}. It appears when the text looks forward, and it is the future of the language. Where Greek had the tense in the ending, the text has {akan} plus a verb. A reader hunting for inflection finds nothing that changes and concludes that the passage repeats itself.
+## The linking words
 
-{5} {Sudah}. It appears in the same slot, looking backwards, and it is the past of the language. The pair {akan} and {sudah} is the whole clock of the chapter, and it is spread across different verses.
+The passage is one long sentence stitched together by a few words:
 
-What {yang} does in {diriNya} deserves a second look, because it is the one place where a reflexive pronoun appears: Greek has {heauton} and Indonesian has {-Nya}. Greek marks reflexivity in the ending and Indonesian in the suffix, and both say that the action falls on the subject.
+- {yang} opens v. 6 and picks up "Christ Jesus" from v. 5: "who".
+- {walaupun} "although": {walaupun dalam rupa Allah}.
+- {melainkan} "but rather", after a negative: he did not cling, {melainkan} he emptied himself.
+- {sebagai} "as, in the state of", always before a noun: {dalam keadaan sebagai manusia}.
+- {sampai} "until, as far as": {taat sampai mati}.
+- {itulah sebabnya} "that is why" (v. 9): {itu} + emphatic {-lah} + {sebab} "cause" + {-nya}.
+- {supaya} "so that" (v. 10).
 
-## Where Greek presses and Indonesian does not
+## telah and tense
 
-The Greek of the chapter is hard for one specific reason: it stacks participles. A typical verse brings three or four participles in a chain, each modifying the one before, and the reader has to unpick the chain to know what is the subject.
-
-Indonesian does not stack, because it has no participial syntax. Where Greek has {being}, the text has {sedang} plus a verb. Where Greek has {having been}, the text has {sudah} plus a verb. Where Greek has an absolute participle, the text has a clause with {yang}.
-
-The result is a text that is easier and poorer. Easier because each step is a verb with an adverb in front. Poorer because the layering of participles is a device of style, and style is lost when it is traded for grammar.
-
-And there is one thing Indonesian does not do here and Greek does twice: anaphora. In Greek the pronouns of the following lines pick up the first clause. In Indonesian, {diriNya} and {itu} do the same work with a suffix and a demonstrative, and they follow a thread that Greek spelled out without saying so.
-
-The reading rule for a passage like this is one line: **look for adverbs before you look for syntax.** If you do not follow the passage, look at {akan}, {sudah}, {sebagai} and {yang}. There are four words, and almost all the difficulty of an Indonesian verse lives in them.
-
-## What to do when a verse does not make sense
-
-A verse that seems to make no sense in Indonesian almost always has one of these four problems, and none of them is vocabulary.
-
-The first is a misread {yang}. The reader looks for a noun behind it and finds none, because the {yang} is the nominalisation. The second is {sebagai} read as an adverb. The third is an aspect adverb translated as if it were a tense: {sudah} is the past and not the future, and a sentence with {sudah} is not an unfinished sentence, it is a sentence about a result.
-
-And the fourth is the absence of inflection. The Greek verse has information in the verb that Indonesian puts somewhere else, and the reader looks in the wrong place.
-
-That is why this chapter is good reading even without the Greek. Anyone who reads it and understands every adverb has understood more of Philippians 2 than someone who read it in a hurry and caught the refrain.`),
+Indonesian does not mark tense on the verb. {telah} is the written, formal version of {sudah}: it says the action is complete. In {telah mengosongkan}, the TB presents the emptying as an accomplished fact. English chooses the past tense from context; Indonesian only needs {telah}.`),
   vocab: [
-    V('yang', 'yang', 'that, which, who'),
-    V('sebagai', 'sebagai', 'as, in the capacity of'),
-    V('diriNya', 'diri', 'himself'),
-    V('akan', 'akan', 'will'),
-    V('sudah', 'sudah', 'already'),
-    V('itu', 'itu', 'that, those'),
-    V('sedang', 'sedang', 'be in the middle of'),
     V('mengosongkan', 'kosong', 'to empty'),
-    V('tidak', 'tidak', 'not'),
-    V('seperti', 'seperti', 'as, like'),
-    V('Allah', 'Allah', 'God'),
+    V('merendahkan', 'rendah', 'to humble, to lower'),
+    V('meninggikan', 'tinggi', 'to exalt, to raise'),
+    V('mengaruniakan', 'karunia', 'to grant, to bestow'),
+    V('diri', 'diri', 'self'),
+    V('sendiri', 'sendiri', 'own, oneself'),
+    V('rupa', 'rupa', 'form, appearance'),
+    V('hamba', 'hamba', 'servant'),
+    V('walaupun', 'walaupun', 'although'),
+    V('melainkan', 'melainkan', 'but rather (after a negative)'),
+    V('sebagai', 'sebagai', 'as, in the state of'),
+    V('taat', 'taat', 'obedient'),
+    V('sampai', 'sampai', 'until, as far as'),
+    V('salib', 'salib', 'cross'),
+    V('segala', 'segala', 'all, every'),
+    V('supaya', 'supaya', 'so that'),
+    V('telah', 'telah', 'already (completed action, formal)'),
     V('Tuhan', 'Tuhan', 'Lord'),
-    V('nama', 'nama', 'name'),
-    V('menerima', 'terima', 'to receive'),
-    V('melihat', 'lihat', 'to see'),
-    V('kita', 'kita', 'we'),
-    V('gereja', 'gereja', 'church'),
   ],
   rules: [
     {
       n: '1',
-      text: T(
-        'In this chapter, {yang} is relative at the start of clauses and nominalising in the middle.',
-      ),
+      text: T('{meN-} + adjective or noun root + {-kan} = "make it so": {kosong} → {mengosongkan}, {tinggi} → {meninggikan}.'),
     },
-    { n: '2', text: T('{sebagai} is a preposition and not an adverb: what follows it is a noun.') },
+    {
+      n: '2',
+      text: T('The prefix adjusts to the first letter of the root: k and t drop ({mengosongkan}, {meninggikan}); before r it stays {me-} ({merendahkan}).'),
+    },
     {
       n: '3',
-      text: T(
-        '{-Nya} in {diriNya} marks reflexivity: the action falls on the subject of the clause.',
-      ),
+      text: T('Capitalised {-Nya} refers to God or to Christ; {diri-Nya sendiri} = "himself".'),
     },
     {
       n: '4',
-      text: T(
-        '{akan} and {sudah} are the clock of the chapter: the first looks forward, the second back.',
-      ),
+      text: T('{sebagai} always comes before a noun: "as, in the state of".'),
     },
     {
       n: '5',
-      text: T(
-        'When a verse does not make sense, look for aspect adverbs and {yang} before looking at syntax.',
-      ),
+      text: T('{telah} is the written form of {sudah}: it marks a completed action, not past tense.'),
     },
   ],
   notes: [
     {
-      label: T('What the edition does'),
-      text: T(
-        'The exact wording of any translation varies between editions and between printings, and in a passage as much sung as Philippians 2 alternative forms are common. The forms this chapter uses with stability are {yang}, {sebagai}, {-nya}, {akan} and {sudah}; if your copy differs in one isolated word, the sense has not changed.',
-      ),
+      label: T('TB editions'),
+      text: T('The wording of the TB can vary a little between editions. If your copy has a different word at some point, the verbs and links studied here stay the same.'),
     },
     {
-      label: T('Where to start reading James'),
-      text: T(
-        'Philippians 2 has one advantage: every verse carries one idea and the vocabulary repeats. James has the opposite, and that is why it is better reading for someone who has already read this one.',
-      ),
+      label: T('Watch out'),
+      text: T('{meninggikan} is not "to be high"; it is "to make someone or something high". Something that is high takes plain {tinggi}, with no affix.'),
     },
   ],
   examples: [
-    { text: 'Ia sendiri mengosongkan diriNya.', gloss: T('He himself emptied himself.') },
-    { text: 'Sebab itu Allah yang exaltou dia.', gloss: T('Therefore God exalted him.') },
-    { text: 'Yang kamu baca itu buku.', gloss: T('What you are reading is a book.') },
-    { text: 'Dia berbicara sebagai wakil.', gloss: T('He spoke as a representative.') },
-    { text: 'Surat itu sudah ditulis.', gloss: T('The letter has already been written.') },
-    { text: 'Surat itu akan ditulis.', gloss: T('The letter will be written.') },
-    { text: 'Namanya adalah Allah.', gloss: T('His name is God.') },
-    { text: 'Maka Allah yang exaltasi dia.', gloss: T('Therefore God exalted him.') },
-    { text: 'Saudara, aku mencintaimu.', gloss: T('Brother, I love you.') },
-    { text: 'Sebab Allah mengasihi kita.', gloss: T('Because God loves us.') },
+    { text: 'Ia mengosongkan diri-Nya sendiri.', gloss: T('He emptied himself.') },
+    { text: 'Ia merendahkan diri-Nya.', gloss: T('He humbled himself.') },
+    { text: 'Allah meninggikan Dia.', gloss: T('God exalted him.') },
+    { text: 'Gelas itu kosong.', gloss: T('The glass is empty.') },
+    { text: 'Saya mengosongkan gelas itu.', gloss: T('I emptied the glass.') },
+    { text: 'Dia datang sebagai hamba.', gloss: T('He came as a servant.') },
+    { text: 'Walaupun hujan, mereka pergi.', gloss: T('Although it was raining, they went.') },
+    { text: 'Ia taat sampai mati.', gloss: T('He was obedient to the point of death.') },
+    { text: 'Surat itu telah ditulis.', gloss: T('The letter has been written.') },
+    { text: 'Yesus Kristus adalah Tuhan.', gloss: T('Jesus Christ is Lord.') },
   ],
   tables: [
     {
-      caption: T('Os cinco elementos do capítulo'),
-      head: ['Forma', 'Trabalho no texto', 'Exemplo de função', 'O que Replace em PT'],
+      caption: T('Root and verb with meN-…-kan'),
+      head: [T('Root'), T('Meaning'), T('Verb'), T('Meaning of the verb')],
       rows: [
-        ['yang', 'relativo e nominalização', 'nome + yang + verbo', 'que, o que'],
-        ['sebagai', 'instrumental grego', 'sebagai + substantivo', 'como, a título de'],
-        ['-Nya', 'reflexivo e genitivo', 'diriNya', 'a si mesmo'],
-        ['akan', 'futuro', 'akan + verbo', 'vai, fut.'],
-        ['sudah', 'passado', 'sudah + verbo', 'já, pass.'],
+        ['kosong', T('empty'), 'mengosongkan', T('to empty')],
+        ['rendah', T('low'), 'merendahkan', T('to humble, to lower')],
+        ['tinggi', T('high'), 'meninggikan', T('to exalt, to raise')],
+        ['karunia', T('gift, grace'), 'mengaruniakan', T('to grant')],
       ],
     },
     {
-      caption: T('Grego contra indonésio no mesmo trecho'),
-      head: ['Grego', 'Papel', 'Indonésio', 'Perda ou ganho'],
+      caption: T('Linking words in the passage'),
+      head: [T('Word'), T('Meaning'), T('Where')],
       rows: [
-        ['particípio', 'voz e tempo juntos', 'sedang + verbo', 'mais simples'],
-        ['particípio perfeito', 'ação prévia', 'sudah + verbo', 'mais simples'],
-        ['particípio absoluto', 'ação independente', 'oração com yang', 'mais longa'],
-        ['instrumental', 'meio ou forma', 'sebagai + nome', 'uma palavra'],
-        ['anáfora', 'fio do texto', 'diriNya, itu', 'mais discreta'],
+        ['yang', T('who, which'), T('v. 6')],
+        ['walaupun', T('although'), T('v. 6')],
+        ['melainkan', T('but rather'), T('v. 7')],
+        ['sebagai', T('as'), T('vv. 6 and 8')],
+        ['itulah sebabnya', T('that is why'), T('v. 9')],
+        ['supaya', T('so that'), T('v. 10')],
       ],
     },
   ],
   exercise: {
     kind: 'choose',
-    prompt: T('In {Ia sendiri mengosongkan diriNya}, what does {-Nya} mark?'),
-    options: [T('reflexivity: himself'), T('plural'), T('negation'), T('future')],
+    prompt: T('In {mengosongkan diri-Nya sendiri}, which root does the verb come from?'),
+    options: [T('kosong "empty"'), T('sendiri "own"'), T('diri "self"'), T('tinggi "high"')],
     answer: 0,
   },
   exercises: [
     {
       kind: 'fill',
-      prompt: T('Fill in: he has already written = Dia ___ menulis surat.'),
-      answer: 'sudah',
-      hint: T('The adverb that looks back.'),
+      prompt: T('Fill in: "God exalted him" = Allah ___ Dia.'),
+      answer: 'meninggikan',
+      hint: T('meN- + tinggi + -kan, with the t dropped.'),
     },
     {
       kind: 'choose',
-      prompt: T('Which word in the chapter is a preposition and not an adverb?'),
-      options: [T('sebagai'), T('akan'), T('sudah'), T('itu')],
+      prompt: T('Which word always comes before a noun and means "as, in the state of"?'),
+      options: [T('sebagai'), T('walaupun'), T('telah'), T('supaya')],
       answer: 0,
     },
     {
       kind: 'match',
-      prompt: T('Match the form to its function in the text'),
+      prompt: T('Match the verb to its meaning'),
       pairs: [
-        { a: T('{yang}'), b: T('relative or nominalising') },
-        { a: T('{sebagai}'), b: T('form, means') },
-        { a: T('{akan}'), b: T('future') },
-        { a: T('{sudah}'), b: T('past') },
+        { a: T('{mengosongkan}'), b: T('to empty') },
+        { a: T('{merendahkan}'), b: T('to humble') },
+        { a: T('{meninggikan}'), b: T('to exalt') },
+        { a: T('{mengaruniakan}'), b: T('to grant') },
       ],
       answer: [0, 1, 2, 3],
     },
