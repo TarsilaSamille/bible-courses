@@ -4,7 +4,7 @@ export default {
   id: 31,
   section: T('Reading'),
   title: T('The letter of James'),
-  subtitle: T('the hardest Greek in the New Testament and the language that flattens it'),
+  subtitle: T('a direct letter and how the TB makes it even simpler'),
   body: C(`## The hardest text and the lightest translation
 
 {James} is the hardest of the New Testament to translate out of Greek into any European language, and the reason is historical rather than grammatical. James writes in a Greek that imitates Semitic style, with clauses that have no main verb, with lists that pile up, and without the Greek device of the subordinate clause. A translator out of Greek into Portuguese gets stuck on every sentence and asks where it comes from.

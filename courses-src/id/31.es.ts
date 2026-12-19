@@ -4,7 +4,7 @@ export default {
   id: 31,
   section: T('Lectura'),
   title: T('La carta de Santiago'),
-  subtitle: T('el griego más duro del Nuevo Testamento y la lengua que lo aplana'),
+  subtitle: T('una carta directa y cómo la TB la vuelve aún más sencilla'),
   body: C(`## El texto más difícil y la traducción más ligera
 
 {Santiago} es el texto más difícil de traducir del griego a cualquier lengua europea, y la razón es histórica más que gramatical. Santiago escribe en un griego que imita el estilo semítico, con oraciones que no tienen verbo principal, con enumeraciones que se acumulan y sin el recurso griego de la subordinada. Un traductor del griego al portugués se atasca en cada frase y pregunta de dónde sale.

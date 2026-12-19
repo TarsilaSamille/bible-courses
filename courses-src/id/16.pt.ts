@@ -4,7 +4,7 @@ export default {
   id: 16,
   section: T('Partícula'),
   title: T('Os quantificadores'),
-  subtitle: T('ada, adalah, banyak, semua, lebih, paling: o par que mais trava a leitura'),
+  subtitle: T('ada, adalah, banyak, semua, lebih, paling: as palavras que mais travam a leitura'),
   body: C(`## Existir e ser
 
 Dois verbos que o português traduz com um, e que não fazem a mesma coisa.

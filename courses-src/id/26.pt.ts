@@ -3,8 +3,8 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 26,
   section: T('Verbo'),
-  title: T('Negação e pró-hibição'),
-  subtitle: T('tidak, bukan, jangan, belum: três negativas e uma estrutura'),
+  title: T('Negação e proibição'),
+  subtitle: T('tidak, bukan, jangan, belum: três negativas e uma proibição'),
   body: C(`## Três negativas, três alvos
 
 O português tem uma negação só e a coloca em três posições: {não vem}, {não é bom}, {não venha}. O indonésio tem três palavras, e cada uma tem um alvo. Errar aqui é o erro mais visível que um falante de português comete, porque a frase continua parecendo correta.

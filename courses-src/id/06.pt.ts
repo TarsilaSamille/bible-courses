@@ -2,7 +2,7 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
-  title: T('Sufixos -kan, -i e redupicação'),
+  title: T('Sufixos -kan, -i e reduplicação'),
   subtitle: T('membacakan, mendengarkan, anak-anak'),
   section: T('O nome'),
   body: C(`Os verbos formados por prefixo podem receber sufixos que alteram o participante, a direção ou a intensidade.
@@ -63,7 +63,7 @@ Comparação: {lebih + adjetivo + daripada} = «mais … que» ({lebih besar dar
     {
       n: '2',
       text: T(
-        'A redupicação parcial repete a sílaba inicial; a total repete toda a raiz: {buku-buku} e {anak-anak}.',
+        'A reduplicação parcial repete a sílaba inicial; a total repete toda a raiz: {buku-buku} e {anak-anak}.',
       ),
     },
     {

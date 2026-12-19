@@ -4,10 +4,10 @@ export default {
   id: 30,
   section: T('Lectura'),
   title: T('Lectura: Filipenses 2'),
-  subtitle: T('el capítulo más corto del Nuevo Testamento, hecho de adverbios y partículas'),
+  subtitle: T('el himno de Cristo en prosa, hecho de adverbios y partículas'),
   body: C(`## Veinte palabras
 
-{Filipenses 2} tiene cinco versículos que rodean el centro del Nuevo Testamento: la descenso de Cristo y la exaltación que viene después. El texto griego es un himno, con versos paralelos y una construcción de participios que los gramáticos discuten hace mil años. La traducción a casi todas las lenguas de Europa se volvió la favorita para cantarse en los himnarios.
+{Filipenses 2} trae, en los versículos 6 a 11, un texto que toca el centro del Nuevo Testamento: el descenso de Cristo y la exaltación que viene después. El texto griego es un himno, con versos paralelos y una construcción de participios que los gramáticos discuten desde hace siglos. La traducción a casi todas las lenguas de Europa se volvió la favorita para cantarse en los himnarios.
 
 El texto hace lo contrario. Donde el griego tiene versos que riman y un ritmo, el indonesio tiene veinte palabras de prosa corriente. No hay metro, no hay estribillo, y no hay nada que cantar.
 

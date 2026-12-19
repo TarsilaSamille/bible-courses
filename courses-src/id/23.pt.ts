@@ -3,7 +3,7 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 23,
   section: T('Verbo'),
-  title: T('Causativo e benefactive'),
+  title: T('Causativo e benefactivo'),
   subtitle: T('mengirimi, membelikan: o -kan que faz o verbo indireto'),
   body: C(`## O -kan não é uma coisa só
 
@@ -146,8 +146,8 @@ A frase seguinte da TB, sobre {menerima}, mostra o outro lado: receber também n
       rows: [
         ['causativo', 'o que é afetado', 'membesarkan anak', 'criar uma criança'],
         ['causativo', 'o que é afetado', 'memperpanjang jalan', 'prolongar a rua'],
-        ['benefactive', 'quem se beneficia', 'membelikan buku', 'comprar um livro'],
-        ['benefactive', 'quem recebe', 'mengirimi surat', 'enviar uma carta'],
+        [T('benefactivo'), 'quem se beneficia', 'membelikan buku', 'comprar um livro'],
+        [T('benefactivo'), 'quem recebe', 'mengirimi surat', 'enviar uma carta'],
         ['aplicativo', 'o lugar', 'memasukkan surat', 'pôr dentro uma carta'],
         ['lexicalizado', 'nenhum', 'mengatakan rahasia', 'dizer um segredo'],
       ],

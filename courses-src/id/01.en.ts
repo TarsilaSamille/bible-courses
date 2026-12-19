@@ -11,17 +11,17 @@ PRONUNCIATION
 • {c} is /tʃ/, as in {cinta} “love”.
 • {j} is /dʒ/, as in {jalan} “road”.
 • {y} is /j/, as in {yakin} “firm”.
-• {ng} is /ŋ/, as in {nyanyi} “to sing”.
-• {kh} is /x/, as in {khotbah} “sermon”; {g} before {e/i} is /ɡ/, but before {a/u} it is /ɣ/, as in {gembira} “happy”.
+• {ng} is /ŋ/, as in {dengan} “with”; {ny} is /ɲ/, as in {nyanyi} “to sing”.
+• {kh} is /x/, as in {khotbah} “sermon”; {g} is always /ɡ/, as in {gembira} “happy” and {guru} “teacher”.
 • Final vowels in {sebut}, {saya}, and {buku} are greatly reduced in everyday speech; spelling preserves the final vowel.
 
-The written accent {–} is uncommon: the usual penultimate stress is predictable, as in {membaca} [memˈbatʃa] and {bermuka} [bərˈmuka].`),
+Indonesian has no written accents. Stress usually falls on the second-to-last syllable, as in {membaca} [məmˈbatʃa] and {bermuka} [bərˈmuka].`),
   vocab: [
     V('saya', 'saya', 'I (formal or neutral)'),
     V('aku', 'aku', 'I (intimate)'),
     V('kamu', 'kamu', 'you (informal)'),
     V('Anda', 'Anda', 'you (formal)'),
-    V('dia', 'dia', 'he, she, it'),
+    V('dia', 'dia', 'he, she'),
     V('kami', 'kami', 'we (excluding you)'),
     V('kita', 'kita', 'we (including you)'),
     V('mereka', 'mereka', 'they'),
@@ -61,7 +61,7 @@ The written accent {–} is uncommon: the usual penultimate stress is predictabl
         '{kami} excludes the addressee; {kita} includes the addressee. The choice does not depend on who is physically present.',
       ),
     },
-    { n: '3', text: T('{dia} can also mean “it”; context resolves the reference.') },
+    { n: '3', text: T('{dia} covers both “he” and “she”; for things, Indonesian uses {itu} “that”.') },
   ],
   notes: [
     {
@@ -77,12 +77,12 @@ The written accent {–} is uncommon: the usual penultimate stress is predictabl
   tables: [
     {
       caption: T('Personal pronouns'),
-      head: ['Função', 'PT', 'ES'],
+      head: [T('Function'), T('Indonesian'), T('Meaning')],
       rows: [
-        ['1ª pessoa', T('saya / aku'), T('formal I / intimate I')],
-        ['2ª pessoa', T('kamu / Anda'), T('informal / formal')],
-        ['3ª pessoa', T('dia / mereka'), T('he or she / they')],
-        ['Nós', T('kami / kita'), T('exclusive / inclusive')],
+        [T('1st person'), T('saya / aku'), T('formal I / intimate I')],
+        [T('2nd person'), T('kamu / Anda'), T('informal / formal')],
+        [T('3rd person'), T('dia / mereka'), T('he or she / they')],
+        [T('We'), T('kami / kita'), T('exclusive / inclusive')],
       ],
     },
   ],

@@ -4,7 +4,7 @@ export default {
   id: 26,
   section: T('Verbo'),
   title: T('Negación y prohibición'),
-  subtitle: T('tidak, bukan, jangan, belum: tres negativas y una estructura'),
+  subtitle: T('tidak, bukan, jangan, belum: tres negativas y una prohibición'),
   body: C(`## Tres negativas, tres blancos
 
 El portugués tiene una negación y la pone en tres sitios: «no viene», «no es bueno», «no vengas». El indonesio tiene tres palabras, y cada una tiene un blanco. Fallar aquí es el error más visible de un hablante de portugués, porque la oración sigue pareciendo correcta.

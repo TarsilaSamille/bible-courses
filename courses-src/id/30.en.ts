@@ -4,10 +4,10 @@ export default {
   id: 30,
   section: T('Reading'),
   title: T('Reading: Philippians 2'),
-  subtitle: T('the shortest chapter of the New Testament, made of adverbs and particles'),
+  subtitle: T('the hymn to Christ in prose, made of adverbs and particles'),
   body: C(`## Twenty words
 
-{Philippians 2} has five verses that circle the centre of the New Testament: the descent of Christ and the exaltation that follows. The Greek text is a hymn, with parallel lines and a build of participles that grammarians have argued about for a thousand years. The translation into almost every European language became the favourite for singing in hymnbooks.
+{Philippians 2}, in verses 6 to 11, holds a text that touches the centre of the New Testament: the descent of Christ and the exaltation that follows. The Greek text is a hymn, with parallel lines and a chain of participles that grammarians have argued about for centuries. The translation into almost every European language became the favourite for singing in hymnbooks.
 
 The text does the opposite. Where Greek has lines that rhyme and a rhythm, Indonesian has twenty words of plain prose. There is no metre, no refrain, and nothing to sing.
 

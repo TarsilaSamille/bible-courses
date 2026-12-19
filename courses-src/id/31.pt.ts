@@ -4,7 +4,7 @@ export default {
   id: 31,
   section: T('Leitura'),
   title: T('A carta de Tiago'),
-  subtitle: T('o grego mais duro do Novo Testamento e a língua que o achata'),
+  subtitle: T('uma carta direta e como a TB a deixa ainda mais simples'),
   body: C(`## O texto mais difícil e a tradução mais leve
 
 {Tiago} é o texto mais difícil de traduzir do grego para qualquer língua europeia, e o motivo é histórico e não gramatical. Tiago escreve num grego que imita o estilo semítico, com frases sem verbo principal, com enumerações que se acumulam e sem o artifício grego da subordinada. Um tradutor de grego para o português trava em cada frase e pergunta de onde vem.

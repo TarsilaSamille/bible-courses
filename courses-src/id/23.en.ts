@@ -137,8 +137,8 @@ The next clause, about receiving, shows the other side: {terima} takes no {-kan}
       rows: [
         ['causativo', 'o que é afetado', 'membesarkan anak', 'criar uma criança'],
         ['causativo', 'o que é afetado', 'memperpanjang jalan', 'prolongar a rua'],
-        ['benefactive', 'quem se beneficia', 'membelikan buku', 'comprar um livro'],
-        ['benefactive', 'quem recebe', 'mengirimi surat', 'enviar uma carta'],
+        [T('benefactive'), 'quem se beneficia', 'membelikan buku', 'comprar um livro'],
+        [T('benefactive'), 'quem recebe', 'mengirimi surat', 'enviar uma carta'],
         ['aplicativo', 'o lugar', 'memasukkan surat', 'pôr dentro uma carta'],
         ['lexicalizado', 'nenhum', 'mengatakan rahasia', 'dizer um segredo'],
       ],

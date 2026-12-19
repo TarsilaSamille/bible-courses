@@ -11,17 +11,17 @@ PRONÚNCIA
 • {c} representa /tʃ/, como em {cinta} «amor».
 • {j} representa /dʒ/, como em {jalan} «caminho».
 • {y} representa /j/, como em {yakin} «firme».
-• {ng} representa /ŋ/, como em {nyanyi} «cantar».
-• {kh} representa /x/, como em {khotbah} «sermão»; {g} ante {e/i} é /ɡ/, mas ante {a/u} é /ɣ/, como em {gembira} «alegre».
+• {ng} representa /ŋ/, como em {dengan} «com»; {ny} representa /ɲ/, como em {nyanyi} «cantar».
+• {kh} representa /x/, como em {khotbah} «sermão»; {g} é sempre /ɡ/, como em {gembira} «alegre» e {guru} «mestre».
 • As vogais finais em {sebut}, {saya} e {buku} se reduzem muito na fala cotidiana; a forma escrita preserva a vogal final.
 
-O acento escrito {–} raramente aparece: o acento antepenúltimo é omitido na escrita, como em {membaca} [memˈbatʃa] y {bermuka} [bərˈmuka].`),
+O indonésio não usa acento gráfico. A sílaba tônica costuma ser a penúltima, como em {membaca} [məmˈbatʃa] e {bermuka} [bərˈmuka].`),
   vocab: [
     V('saya', 'saya', 'eu (formal ou neutro)'),
     V('aku', 'aku', 'eu (íntimo)'),
     V('kamu', 'kamu', 'você informal'),
     V('Anda', 'Anda', 'você formal'),
-    V('dia', 'dia', 'ele, ela, aquilo'),
+    V('dia', 'dia', 'ele, ela'),
     V('kami', 'kami', 'nós (sem o ouvinte)'),
     V('kita', 'kita', 'nós (com o ouvinte)'),
     V('mereka', 'mereka', 'eles, elas'),
@@ -52,7 +52,7 @@ O acento escrito {–} raramente aparece: o acento antepenúltimo é omitido na 
     {
       n: '1',
       text: T(
-        'O verbo não muda com a pessoa nem com o número: {dia membaca} = «ele lê»; {mereka membaca} = «eles lêem».',
+        'O verbo não muda com a pessoa nem com o número: {dia membaca} = «ele lê»; {mereka membaca} = «eles leem».',
       ),
     },
     {
@@ -61,7 +61,7 @@ O acento escrito {–} raramente aparece: o acento antepenúltimo é omitido na 
         '{kami} exclui a pessoa a quem se fala; {kita} a inclui. A escolha não depende de haver duas pessoas presentes.',
       ),
     },
-    { n: '3', text: T('{dia} também pode significar «aquilo»; o contexto resolve a referência.') },
+    { n: '3', text: T('{dia} vale para «ele» e para «ela»; para coisas usa-se {itu} «isso, aquilo».') },
   ],
   notes: [
     {
@@ -77,12 +77,12 @@ O acento escrito {–} raramente aparece: o acento antepenúltimo é omitido na 
   tables: [
     {
       caption: T('Pronomes pessoais'),
-      head: ['Função', 'PT', 'ES'],
+      head: [T('Função'), T('Indonésio'), T('Sentido')],
       rows: [
-        ['1ª pessoa', T('saya / aku'), T('eu formal / íntimo')],
-        ['2ª pessoa', T('kamu / Anda'), T('informal / formal')],
-        ['3ª pessoa', T('dia / mereka'), T('ele ou ela / eles')],
-        ['Nós', T('kami / kita'), T('exclusivo / inclusivo')],
+        [T('1ª pessoa'), T('saya / aku'), T('eu formal / íntimo')],
+        [T('2ª pessoa'), T('kamu / Anda'), T('informal / formal')],
+        [T('3ª pessoa'), T('dia / mereka'), T('ele ou ela / eles')],
+        [T('Nós'), T('kami / kita'), T('exclusivo / inclusivo')],
       ],
     },
   ],

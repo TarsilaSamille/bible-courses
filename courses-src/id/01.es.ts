@@ -11,17 +11,17 @@ PRONUNCIACIÓN
 • {c} representa /tʃ/, como en {cinta} «amor».
 • {j} representa /dʒ/, como en {jalan} «camino».
 • {y} representa /j/, como en {yakin} «firme».
-• {ng} representa /ŋ/, como en {nyanyi} «cantar».
-• {kh} representa /x/, como en {khotbah} «sermón»; {g} ante {e/i} es /ɡ/, pero ante {a/u} es /ɣ/, como en {gembira} «alegre».
+• {ng} representa /ŋ/, como en {dengan} «con»; {ny} representa /ɲ/ (como la ñ), como en {nyanyi} «cantar».
+• {kh} representa /x/, como en {khotbah} «sermón»; {g} es siempre /ɡ/, como en {gembira} «alegre» y {guru} «maestro».
 • Las vocales finales de {sebut}, {saya} y {buku} se reducen mucho en el habla cotidiana; la ortografía conserva la vocal final.
 
-El acento escrito {–} es raro: el acento antepenúltimo suele ser elícito, como en {membaca} [memˈbatʃa] y {bermuka} [bərˈmuka].`),
+El indonesio no usa tilde. La sílaba tónica suele ser la penúltima, como en {membaca} [məmˈbatʃa] y {bermuka} [bərˈmuka].`),
   vocab: [
     V('saya', 'saya', 'yo (formal o neutro)'),
     V('aku', 'aku', 'yo (íntimo)'),
     V('kamu', 'kamu', 'tú informal'),
     V('Anda', 'Anda', 'usted formal'),
-    V('dia', 'dia', 'él, ella, aquello'),
+    V('dia', 'dia', 'él, ella'),
     V('kami', 'kami', 'nosotros (sin el oyente)'),
     V('kita', 'kita', 'nosotros (con el oyente)'),
     V('mereka', 'mereka', 'ellos, ellas'),
@@ -63,7 +63,7 @@ El acento escrito {–} es raro: el acento antepenúltimo suele ser elícito, co
     },
     {
       n: '3',
-      text: T('{dia} también puede significar «eso»; el contexto resuelve la referencia.'),
+      text: T('{dia} sirve para «él» y para «ella»; para cosas se usa {itu} «eso, aquello».'),
     },
   ],
   notes: [
@@ -80,12 +80,12 @@ El acento escrito {–} es raro: el acento antepenúltimo suele ser elícito, co
   tables: [
     {
       caption: T('Pronombres personales'),
-      head: ['Função', 'PT', 'ES'],
+      head: [T('Función'), T('Indonesio'), T('Sentido')],
       rows: [
-        ['1ª pessoa', T('saya / aku'), T('yo formal / íntimo')],
-        ['2ª pessoa', T('kamu / Anda'), T('informal / formal')],
-        ['3ª pessoa', T('dia / mereka'), T('él o ella / ellos')],
-        ['Nós', T('kami / kita'), T('exclusivo / inclusivo')],
+        [T('1ª persona'), T('saya / aku'), T('yo formal / íntimo')],
+        [T('2ª persona'), T('kamu / Anda'), T('informal / formal')],
+        [T('3ª persona'), T('dia / mereka'), T('él o ella / ellos')],
+        [T('Nosotros'), T('kami / kita'), T('exclusivo / inclusivo')],
       ],
     },
   ],

@@ -4,7 +4,7 @@ export default {
   id: 26,
   section: T('Verb'),
   title: T('Negation and prohibition'),
-  subtitle: T('tidak, bukan, jangan, belum: three negatives and one structure'),
+  subtitle: T('tidak, bukan, jangan, belum: three negatives and one prohibition'),
   body: C(`## Three negatives, three targets
 
 Portuguese has one negation and puts it in three places: "does not come", "is not good", "do not come". Indonesian has three words, and each one has a target. Getting this wrong is the most visible mistake a Portuguese speaker makes, because the sentence still looks correct.

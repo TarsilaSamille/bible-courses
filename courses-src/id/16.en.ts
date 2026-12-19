@@ -4,7 +4,7 @@ export default {
   id: 16,
   section: T('Particle'),
   title: T('Quantifiers'),
-  subtitle: T('ada, adalah, banyak, semua, lebih, paling: the pair that blocks reading most'),
+  subtitle: T('ada, adalah, banyak, semua, lebih, paling: the words that most often stall reading'),
   body: C(`## To exist and to be
 
 Two verbs that Portuguese renders with one, and that do not do the same thing.
