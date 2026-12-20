@@ -1,0 +1,40 @@
+name: CI courses
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-courses-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.4
+
+      # Checagens bloqueantes (100% verdes na main hoje).
+      - name: Verificar escrita misturada
+        run: bun run check:script
+
+      - name: Verificar símbolos nativos (CJK)
+        run: bun run check:simbolos
+
+      # Checagens informativas até corrigir a deriva pré-existente em main
+      # (manifest sha256 de heb.json e fontes de de/grc/pt-gram).
+      - name: Verificar integridade (manifest sha256)
+        continue-on-error: true
+        run: bun run check:integrity
+
+      - name: Verificar sincronia fontes -> JSON
+        continue-on-error: true
+        run: bun run check:sources
