@@ -3,7 +3,7 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 25,
   title: T('Capstone: Salmo 110:1'),
-  subtitle: T('נְאֻם יְהוָה — o oráculo que resumo o curso'),
+  subtitle: T('נְאֻם יְהוָה — o oráculo que resume o curso'),
   section: T('Leitura e capstone'),
   body: C(`## O texto
 
