@@ -174,7 +174,7 @@ export default {
           T('a preposição aparece'),
         ],
         [T('pronome oblíquo'), T('{lhe}, {them}, {nós}'), T('{falou-lhe}'), T('a preposição some')],
-        [T('pronominal'), T('{me}, {te}, {se}'), T('{falou-me}'), T('o pronome vira {}')],
+        [T('pronominal'), T('{me}, {te}, {se}'), T('{falou-me}'), T('el pronombre se vuelve clítico')],
         [
           T('crase obrigatória'),
           T('{a} + artigo {a}'),

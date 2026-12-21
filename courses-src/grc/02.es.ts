@@ -2,7 +2,7 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 2,
-  title: T('1st declension — feminines'),
+  title: T('1.ª declinación — femeninos'),
   subtitle: T('ἀλήθεια, δόξα, ὥρα: el genitivo revela el grupo'),
   section: T('El sustantivo'),
   body: C(`## Tres declinaciones, un punto de partida
@@ -37,8 +37,8 @@ Algunos masculinos usan terminaciones de primera declinación: las de {-ας} ({
     V('ὥρα', 'ὥρα', 'hora'),
     V('εἰρήνη', 'εἰρήνη', 'paz'),
     V('ψυχή', 'ψυχή', 'alma, vida'),
-    V('μαθητής', 'μαθητής', 'disciple'),
-    V('μαθητοῦ', 'μαθητής', 'of the disciple (gen.)'),
+    V('μαθητής', 'μαθητής', 'discípulo'),
+    V('μαθητοῦ', 'μαθητής', 'del discípulo (gen.)'),
     V('προφήτης', 'προφήτης', 'profeta'),
     V('νεανίας', 'νεανίας', 'joven'),
   ],
@@ -60,9 +60,9 @@ Algunos masculinos usan terminaciones de primera declinación: las de {-ας} ({
       kind: 'choose',
       prompt: T('"ὥρας" (de ὥρα) es un genitivo en -ας porque…'),
       options: [
-        T('ὥρα has pure alpha'),
-        T('ὥρα has impure alpha (after ω)'),
-        T('ὥρα is masculine'),
+        T('ὥρα tiene alfa pura'),
+        T('ὥρα tiene alfa impura (después de ω)'),
+        T('ὥρα es masculino'),
         T('ὥρα es la 2da declinación'),
       ],
       answer: 1,
@@ -107,7 +107,7 @@ Algunos masculinos usan terminaciones de primera declinación: las de {-ας} ({
     {
       n: '4',
       text: T(
-        "Masculines in {-ας}/{-ης} make the genitive in {-ου} ({μαθητοῦ}, {προφήτου}) and a plural identical to the feminines'.",
+        "Los masculinos en {-ας}/{-ης} forman el genitivo en {-ου} ({μαθητοῦ}, {προφήτου}) y un plural idéntico al de los femeninos.",
       ),
     },
     {
@@ -138,14 +138,14 @@ Algunos masculinos usan terminaciones de primera declinación: las de {-ας} ({
     { text: '{ἡμέραν καὶ νύκτα}', gloss: T('día y noche (acusativo de duración)') },
     { text: '{σὺν τῇ ἐκκλησίᾳ}', gloss: T('con la iglesia (dativo con subíndice iota)') },
     { text: '{φωνὴ βοῶντος}', gloss: T('voz del que clama (genitivo de la fuente; Marcos 1:3)') },
-    { text: '{ὁ μαθητὴς βλέπει}', gloss: T('the disciple sees (masculine nominative singular)') },
-    { text: '{οἱ προφῆται λέγουσιν}', gloss: T('the prophets say (nominative plural)') },
+    { text: '{ὁ μαθητὴς βλέπει}', gloss: T('el discípulo ve (nominativo masculino singular)') },
+    { text: '{οἱ προφῆται λέγουσιν}', gloss: T('los profetas dicen (nominativo plural)') },
     { text: '{ταῖς ψυχαῖς}', gloss: T('a las almas (dativo femenino plural)') },
     { text: '{τὴν εἰρήνην}', gloss: T('paz (acusativo: {εἰρήνη, -ης})') },
   ],
   tables: [
     {
-      caption: T('Table 1 — Feminine in -η: ἡ ἀλήθεια'),
+      caption: T('Tabla 1 — Femenino en -η: ἡ ἀλήθεια'),
       head: [T('Caso'), T('Singular'), T('Plural')],
       rows: [
         [T('Nominativo'), '{ἡ ἀλήθεια}', '{αἱ ἀλήθειαι}'],
@@ -155,7 +155,7 @@ Algunos masculinos usan terminaciones de primera declinación: las de {-ας} ({
       ],
     },
     {
-      caption: T('Table 2 — Feminine in -α: ἡ δόξα and ἡ ὥρα'),
+      caption: T('Tabla 2 — Femenino en -α: ἡ δόξα y ἡ ὥρα'),
       head: [
         T('Caso'),
         {

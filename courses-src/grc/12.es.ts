@@ -32,8 +32,8 @@ En la práctica, {φημί} importa menos por la frecuencia que por el patrón: 
     V('εἰμί', 'εἰμί', 'Soy'),
     V('εἶ', 'εἰμί', 'eres'),
     V('ἐστίν', 'εἰμί', 'él es'),
-    V('ἐσμέν', 'εἰμί', 'we are'),
-    V('εἰσίν', 'εἰμί', 'they are'),
+    V('ἐσμέν', 'εἰμί', 'somos'),
+    V('εἰσίν', 'εἰμί', 'son'),
     V('ἤμην', 'εἰμί', 'Era'),
     V('ἦν', 'εἰμί', 'el era'),
     V('ἦσαν', 'εἰμί', 'Ellos eran'),
@@ -144,7 +144,7 @@ En la práctica, {φημί} importa menos por la frecuencia que por el patrón: 
   examples: [
     { text: '{ἐν ἀρχῇ ἦν ὁ λόγος}', gloss: T('en el principio era el Verbo (Juan 1:1)') },
     { text: '{ἐγώ εἰμι ἡ ζωή}', gloss: T('Yo soy la vida (Juan 14:6; énfasis en ἐγώ)') },
-    { text: '{ἔσονται δύο}', gloss: T('they shall be two (future; Matt 19:5)') },
+    { text: '{ἔσονται δύο}', gloss: T('serán dos (futuro; Mt 19:5)') },
     { text: '{οἴδατε τὴν ὥραν}', gloss: T('sabes la hora (2ยบ pl.; Mateo 24:42)') },
     {
       text: '{ᾔδει τί ἔμελλεν}',
@@ -170,7 +170,7 @@ En la práctica, {φημί} importa menos por la frecuencia que por el patrón: 
       ],
     },
     {
-      caption: T('Table 2 — Imperfect of εἰμί'),
+      caption: T('Tabla 2 — Imperfecto de εἰμί'),
       head: [T('Persona'), T('Forma'), T('Traducción')],
       rows: [
         ['1ª sg.', '{ἤμην}', 'eu era'],

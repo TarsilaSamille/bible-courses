@@ -71,7 +71,7 @@ En lectura, basta el reconocimiento: {εἴη} (optativo de {εἰμί}), {γέ�
         T('Narración pasada'),
       ],
       answer: 1,
-      hint: T('Optative + μή: the mood of wishing — rule §5.'),
+      hint: T('Optativo + μή: el modo del deseo — regla §5.'),
     },
     {
       kind: 'match',

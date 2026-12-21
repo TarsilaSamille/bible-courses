@@ -2,7 +2,7 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('Imperative'),
+  title: T('Imperativo'),
   subtitle: T('λῦε vs λῦσον: proceso o acto de mando'),
   section: T('El verbo'),
   body: C(`## Comando con aspecto
@@ -43,7 +43,7 @@ El par resume la lógica del aspecto incluso en la negación: dejar de hacer (pr
     prompt: T('"μετανοεῖτε" (Marcos 1:15) está en el presente porque...'),
     options: [
       T('El arrepentimiento es un estado a mantener, no un solo acto.'),
-      T('The aorist does not exist for this verb'),
+      T('El aoristo no existe para este verbo'),
       T('Es una orden dada sólo a los apóstoles.'),
       T('Presente y aoristo son intercambiables.'),
     ],

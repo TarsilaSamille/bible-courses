@@ -24,18 +24,18 @@ Todo lo que dijo el capítulo 1 sobre el artículo vale para los adjetivos: con 
 Y sin sustantivo alguno, el adjetivo más artículo se convierte en sustantivo: {οἱ ἀγαθοί} "el bueno", {τὸ ἀγαθόν} "lo bueno (cosa)", {οἱ πτωχοί} "el pobre" (Mateo 5:3).Este uso sustantivo es sumamente frecuente: {ὁ δίκαιος} "el justo", {τὰ κρυπτά} "las cosas ocultas".Siempre que veas artículo + adjetivo sin ningún sustantivo cerca, tradúcelo como sustantivo.`),
   vocab: [
     V('ἀγαθός', 'ἀγαθός', 'good'),
-    V('ἀγαθή', 'ἀγαθός', 'good (fem.)'),
-    V('ἀγαθόν', 'ἀγαθός', 'good (neut.)'),
-    V('ἅγιος', 'ἅγιος', 'holy (masc.)'),
-    V('ἁγία', 'ἅγιος', 'holy (fem.)'),
+    V('ἀγαθή', 'ἀγαθός', 'buena (fem.)'),
+    V('ἀγαθόν', 'ἀγαθός', 'bueno (neut.)'),
+    V('ἅγιος', 'ἅγιος', 'santo (masc.)'),
+    V('ἁγία', 'ἅγιος', 'santa (fem.)'),
     V('δίκαιος', 'δίκαιος', 'justo, justo'),
     V('δικαία', 'δίκαιος', 'sólo (fem.)'),
-    V('καλός', 'καλός', 'beautiful, good'),
-    V('μικρός', 'μικρός', 'small'),
-    V('πονηρός', 'πονηρός', 'evil, wicked'),
+    V('καλός', 'καλός', 'hermoso, bueno'),
+    V('μικρός', 'μικρός', 'pequeño'),
+    V('πονηρός', 'πονηρός', 'malo, malvado'),
     V('νεκρός', 'νεκρός', 'dead'),
     V('πιστός', 'πιστός', 'fiel'),
-    V('μακάριος', 'μακάριος', 'blessed'),
+    V('μακάριος', 'μακάριος', 'bienaventurado'),
     V('ἄλλος', 'ἄλλος', 'otro, otro'),
   ],
   exercise: {
@@ -131,9 +131,9 @@ Y sin sustantivo alguno, el adjetivo más artículo se convierte en sustantivo: 
   examples: [
     { text: '{ἅγιον ὄνομα}', gloss: T('santo nombre (sg. neutro)') },
     { text: '{ἡ ἁγία γραφή}', gloss: T('la sagrada Escritura (fem. con alfa puro)') },
-    { text: '{ὁ δοῦλος ὁ ἀγαθός}', gloss: T('the good servant (attributive; Matt 25:21)') },
+    { text: '{ὁ δοῦλος ὁ ἀγαθός}', gloss: T('el buen siervo (atributivo; Mt 25:21)') },
     { text: '{πιστὸς ὁ λόγος}', gloss: T('fiel es la palabra (predicado; 1 Tim 1:15)') },
-    { text: '{μακάριοι οἱ πτωχοί}', gloss: T('blessed are the poor (substantivized adjective)') },
+    { text: '{μακάριοι οἱ πτωχοί}', gloss: T('bienaventurados los pobres (adjetivo sustantivado)') },
     { text: '{τὰ κρυπτὰ φανερά}', gloss: T('las cosas ocultas [son] manifiestas (Marcos 4:22)') },
     { text: '{ἀγαθὴ συνείδησις}', gloss: T('buena conciencia (fem. sg.; 1 Tim 1:5)') },
     { text: '{δικαίᾳ κρίσει}', gloss: T('con juicio justo (fem. dativo; Juan 7:24)') },
@@ -142,7 +142,7 @@ Y sin sustantivo alguno, el adjetivo más artículo se convierte en sustantivo: 
   ],
   tables: [
     {
-      caption: T('Table 1 — ἀγαθός, singular'),
+      caption: T('Tabla 1 — ἀγαθός, singular'),
       head: [T('Caso'), T('Masc.'), T('Fem.'), T('Neutro')],
       rows: [
         [T('Nominativo'), '{ἀγαθός}', '{ἀγαθή}', '{ἀγαθόν}'],
@@ -162,7 +162,7 @@ Y sin sustantivo alguno, el adjetivo más artículo se convierte en sustantivo: 
       ],
     },
     {
-      caption: T('Table 3 — Feminine in -α: δικαία'),
+      caption: T('Tabla 3 — Femenino en -α: δικαία'),
       head: [T('Caso'), T('Singular'), T('Plural')],
       rows: [
         [T('Nominativo'), '{δικαία}', '{δίκαιαι}'],

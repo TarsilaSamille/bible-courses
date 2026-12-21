@@ -209,13 +209,13 @@ Not every Greek article becomes an English article. With proper names we usually
         [
           T('Nominative'),
           T('who does the action?'),
-          T('o/a de sujeito — the (subject) — el/la (sujeto)'),
+          T('the (subject)'),
           '{ὁ λόγος} «a palavra / the Word / la Palabra»',
         ],
         [
           T('Genitive'),
           T('of whom?'),
-          T('de — of — de'),
+          T('of'),
           '{λόγος τοῦ θεοῦ} «a palavra de Deus / the word of God / la palabra de Dios»',
         ],
         [
@@ -227,7 +227,7 @@ Not every Greek article becomes an English article. With proper names we usually
         [
           T('Accusative'),
           T('what? (direct object)'),
-          T('o/a de objeto direto — the (object) — el/la (objeto)'),
+          T('the (object)'),
           '{τὸν λόγον} «eu vejo a palavra / I see the word / veo la palabra»',
         ],
       ],
