@@ -3,7 +3,7 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 3,
   title: T('2da declinación'),
-  subtitle: T('λόγος and ἔργον: masculines in -ος, neuters in -ον'),
+  subtitle: T('λόγος y ἔργον: masculinos en -ος, neutros en -ον'),
   section: T('El sustantivo'),
   body: C(`## La declinación de los sustantivos -ος
 
@@ -30,7 +30,7 @@ Ciertas palabras obtienen un final móvil {ν} (nu eufónico) antes de una vocal
     V('λόγος', 'λόγος', 'palabra'),
     V('λόγου', 'λόγος', 'de la palabra (gen.)'),
     V('λόγον', 'λόγος', 'la palabra (acc.)'),
-    V('ἄνθρωπος', 'ἄνθρωπος', 'human being'),
+    V('ἄνθρωπος', 'ἄνθρωπος', 'ser humano'),
     V('θεός', 'θεός', 'Dios'),
     V('κόσμος', 'κόσμος', 'mundo'),
     V('οὐρανός', 'οὐρανός', 'cielo'),
@@ -39,7 +39,7 @@ Ciertas palabras obtienen un final móvil {ν} (nu eufónico) antes de una vocal
     V('δοῦλος', 'δοῦλος', 'sirviente, esclavo'),
     V('ἔργον', 'ἔργον', 'trabajo, hecho'),
     V('ἔργα', 'ἔργον', 'obras (pl.)'),
-    V('τέκνον', 'τέκνον', 'child'),
+    V('τέκνον', 'τέκνον', 'niño'),
     V('δῶρον', 'δῶρον', 'regalo'),
     V('ἱερόν', 'ἱερόν', 'templo'),
     V('οἶκος', 'οἶκος', 'casa'),
@@ -55,9 +55,9 @@ Ciertas palabras obtienen un final móvil {ν} (nu eufónico) antes de una vocal
       kind: 'choose',
       prompt: T('¿"τὰ ἔργα" es en qué caso y número?'),
       options: [
-        T('Nominative or accusative plural'),
-        T('Genitive singular'),
-        T('Dative plural'),
+        T('Nominativo o acusativo plural'),
+        T('Genitivo singular'),
+        T('Dativo plural'),
         T('Vocativo singular'),
       ],
       answer: 0,
@@ -135,18 +135,18 @@ Ciertas palabras obtienen un final móvil {ν} (nu eufónico) antes de una vocal
   examples: [
     { text: '{ἐν ἀρχῇ ἦν ὁ λόγος}', gloss: T('en el principio era el Verbo (Juan 1:1)') },
     { text: '{ὁ θεὸς ἀγαπᾷ τὸν κόσμον}', gloss: T('Dios ama al mundo (acusativo como objeto)') },
-    { text: '{μακάριοι οἱ πτωχοί}', gloss: T('blessed are the poor (Matt 5:3)') },
+    { text: '{μακάριοι οἱ πτωχοί}', gloss: T('bienaventurados los pobres (Mt 5:3)') },
     { text: '{τὰ τέκνα τοῦ θεοῦ}', gloss: T('los hijos de Dios (plural neutro + genitivo)') },
     { text: '{ἐκ τῶν ἔργων}', gloss: T('por los hechos (genitivo neutro plural)') },
     { text: '{τοῖς ἀνθρώποις}', gloss: T('a los hombres (dativo plural)') },
     { text: '{οἱ οὐρανοὶ καὶ ἡ γῆ}', gloss: T('los cielos y la tierra (sujeto compuesto)') },
     { text: '{τὸν ἄρτον ἡμῶν}', gloss: T('nuestro pan (acusativo + posesivo; Mateo 6:11)') },
     { text: '{διὰ τοῦ νόμου}', gloss: T('a través de la ley (preposición + genitivo)') },
-    { text: '{λέγουσιν αὐτῷ}', gloss: T('they say to him (verb + dative; note the movable ν)') },
+    { text: '{λέγουσιν αὐτῷ}', gloss: T('le dicen (verbo + dativo; nótese la ν móvil)') },
   ],
   tables: [
     {
-      caption: T('Table 1 — Masculine: ὁ λόγος'),
+      caption: T('Tabla 1 — Masculino: ὁ λόγος'),
       head: [T('Caso'), T('Singular'), T('Plural')],
       rows: [
         [T('Nominativo'), '{ὁ λόγος}', '{οἱ λόγοι}'],
@@ -156,7 +156,7 @@ Ciertas palabras obtienen un final móvil {ν} (nu eufónico) antes de una vocal
       ],
     },
     {
-      caption: T('Table 2 — Neuter: τὸ ἔργον'),
+      caption: T('Tabla 2 — Neutro: τὸ ἔργον'),
       head: [T('Caso'), T('Singular'), T('Plural')],
       rows: [
         [T('Nominativo'), '{τὸ ἔργον}', '{τὰ ἔργα}'],

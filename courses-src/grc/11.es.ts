@@ -32,7 +32,7 @@ Si el sujeto del participio difiere del de la cláusula principal, viene en geni
     V('λῦσαι', 'λύω', 'haber desatado (aor. inf.)'),
     V('λυθῆναι', 'λύω', 'haber sido soltado'),
     V('λελυκέναι', 'λύω', 'haber soltado (perf.)'),
-    V('λύων', 'λύω', 'the one loosing'),
+    V('λύων', 'λύω', 'el que desata'),
     V('λύσας', 'λύω', 'habiendo soltado'),
     V('λυθείς', 'λύω', 'haber sido liberado'),
     V('πιστεύων', 'πιστεύω', 'quien crea'),
@@ -48,7 +48,7 @@ Si el sujeto del participio difiere del de la cláusula principal, viene en geni
     options: [
       T('Sustantivizado: "el que cree"'),
       T('circunstancial temporal'),
-      T('Genitive absolute'),
+      T('Genitivo absoluto'),
       T('Complemento de θέλω'),
     ],
     answer: 0,
@@ -65,8 +65,8 @@ Si el sujeto del participio difiere del de la cláusula principal, viene en geni
       kind: 'choose',
       prompt: T('"ἀκούσας ἐθαύμασεν" (Mateo 8:10): el participio aoristo señala acción…'),
       options: [
-        T('Prior to the main one ("having heard")'),
-        T('Simultaneous ("hearing")'),
+        T('Anterior a la acción principal ("habiendo oído")'),
+        T('Simultánea ("oyendo")'),
         T('Más tarde ("escuchar")'),
         T('Habitual ("solía escuchar")'),
       ],
@@ -94,7 +94,7 @@ Si el sujeto del participio difiere del de la cláusula principal, viene en geni
     {
       n: '1',
       text: T(
-        'Infinitive = verb-noun (no person/number). Participle = verb-adjective (with gender/number/case).',
+        'Infinitivo = verbo-sustantivo (sin persona ni número). Participio = verbo-adjetivo (con género, número y caso).',
       ),
     },
     {
@@ -126,7 +126,7 @@ Si el sujeto del participio difiere del de la cláusula principal, viene en geni
     {
       label: T('Avance:'),
       text: T(
-        'Chapters 21–22 dissect each participle with full paradigms and the eight circumstantial uses. Here, recognizing the forms and the action-owner logic suffices.',
+        'Los capítulos 21–22 analizan cada participio con paradigmas completos y los ocho usos circunstanciales. Aquí basta reconocer las formas y la lógica del sujeto de la acción.',
       ),
     },
     {
@@ -139,9 +139,9 @@ Si el sujeto del participio difiere del de la cláusula principal, viene en geni
   examples: [
     { text: '{θέλω λύειν}', gloss: T('Deseo perder (complementar)') },
     { text: '{τὸ πιστεύειν}', gloss: T('creyendo (infinitivo sustantivizado)') },
-    { text: '{ὥστε πιστεῦσαι}', gloss: T('so that they believed (result)') },
+    { text: '{ὥστε πιστεῦσαι}', gloss: T('de modo que creyeron (resultado)') },
     { text: '{ὁ πιστεύων}', gloss: T('el que cree (Juan 3:16)') },
-    { text: '{οἱ πιστεύοντες}', gloss: T('those who believe (substantivized plural)') },
+    { text: '{οἱ πιστεύοντες}', gloss: T('los que creen (plural sustantivado)') },
     { text: '{λέγων αὐτοῖς}', gloss: T('diciéndoles (modal circunstancial)') },
     { text: '{ἀκούσας ἐθαύμασεν}', gloss: T('Al oírlo, se maravilló (antes; Mateo 8:10)') },
     { text: '{ἀποκριθεὶς εἶπεν}', gloss: T('respondiendo, dijo (fórmula narrativa)') },

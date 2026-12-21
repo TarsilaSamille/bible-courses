@@ -70,7 +70,7 @@ No todos los artículos griegos se convierten en artículos en inglés.Con nombr
     V('λόγος', 'λόγος', 'palabra, discurso'),
     V('βασιλεία', 'βασιλεία', 'reino'),
     V('ζωή', 'ζωή', 'vida'),
-    V('φῶς', 'φῶς', 'light'),
+    V('φῶς', 'φῶς', 'luz'),
     V('υἱός', 'υἱός', 'hijo'),
     V('πνεῦμα', 'πνεῦμα', 'espíritu, viento'),
     V('κόσμος', 'κόσμος', 'mundo'),
@@ -95,7 +95,7 @@ No todos los artículos griegos se convierten en artículos en inglés.Con nombr
       kind: 'choose',
       prompt: T('En "ὁ λόγος ἀγαθός", la construcción es…'),
       options: [
-        T('Attributive: "the good word"'),
+        T('Atributivo: "la buena palabra"'),
         T('Predicado: "la palabra es buena"'),
         T('Genitivo: "de la buena palabra"'),
         T('Vocativo: "Oh buena palabra"'),
@@ -209,13 +209,13 @@ No todos los artículos griegos se convierten en artículos en inglés.Con nombr
         [
           T('Nominativo'),
           T('¿quién hace la acción?'),
-          T('o/a de sujeito — the (subject) — el/la (sujeto)'),
+          T('el/la (sujeto)'),
           '{ὁ λόγος} «a palavra / the Word / la Palabra»',
         ],
         [
           T('Genitivo'),
           T('¿de quién?'),
-          T('de — of — de'),
+          T('de'),
           '{λόγος τοῦ θεοῦ} «a palavra de Deus / the word of God / la palabra de Dios»',
         ],
         [
@@ -227,7 +227,7 @@ No todos los artículos griegos se convierten en artículos en inglés.Con nombr
         [
           T('Acusativo'),
           T('¿qué? (objeto directo)'),
-          T('o/a de objeto directo — the (object) — el/la (objeto)'),
+          T('el/la (objeto directo)'),
           '{τὸν λόγον} «eu vejo a palavra / I see the word / veo la palabra»',
         ],
       ],

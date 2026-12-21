@@ -62,7 +62,7 @@ La metáfora es de luz y sombra: lo que emite la luz va primero en el orden sint
 
 La última cláusula invierte otra vez: sujeto {die Finsternis} primero, verbo {hat} segundo, {es} tercero. {es} es el pronombre **acaso** y sustituye a {das Licht}: «la oscuridad no lo recibió». El verbo {aufnehmen} está en **perfecto** ({hat … aufgenommen}, formado con {haben} + participio, porque el verbo es transitivo.
 
-La oración usa el mismo pronombre dos veces con papeles distintos: {die Finsternis} como sujeto y {es} como objeto. Distinguirlos es la última prueba de caso de los capítulos anteriores: si sabes decir quién actúa y quién<IAction la acción, el texto está resuelto.
+La oración usa el mismo pronombre dos veces con papeles distintos: {die Finsternis} como sujeto y {es} como objeto. Distinguirlos es la última prueba de caso de los capítulos anteriores: si sabes decir quién actúa y quién recibe la acción, el texto está resuelto.
 
 ## Lo esencial
 

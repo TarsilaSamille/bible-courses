@@ -29,34 +29,34 @@ El contraste aparece en pares mínimos del propio Nuevo Testamento: {ἔλεγε
 
 Cuidado con el falso contraste: el aoristo NO necesariamente significa acción rápida o instantánea; significa acción vista como completa.{ἐβασίλευσεν} "reinó" puede abarcar cuarenta años;El punto es que el autor los presenta como un bloque terminado.`),
   vocab: [
-    V('ἔλυον', 'λύω', 'I/they was/were loosing (impf.)'),
+    V('ἔλυον', 'λύω', 'yo desataba / ellos desataban (impf.)'),
     V('ἔλυες', 'λύω', 'estabas perdiendo (impf.)'),
     V('ἔλυε', 'λύω', 'estaba perdiendo (impf.)'),
     V('ἔλυσα', 'λύω', 'solté (aor.)'),
     V('ἔλυσας', 'λύω', 'soltaste (aor.)'),
     V('ἔλυσε', 'λύω', 'soltó (aor.)'),
-    V('ἐλύσαμεν', 'λύω', 'we loosed (aor.)'),
-    V('ἔλυσαν', 'λύω', 'they loosed (aor.)'),
+    V('ἐλύσαμεν', 'λύω', 'desatamos (aor.)'),
+    V('ἔλυσαν', 'λύω', 'desataron (aor.)'),
     V('ἐδίδασκεν', 'διδάσκω', 'él estaba enseñando (impf.)'),
     V('ἔλεγεν', 'λέγω', 'estaba diciendo (impf.)'),
     V('εἶπεν', 'λέγω', 'dijo (aor.)'),
     V('ἐβάπτιζεν', 'βαπτίζω', 'estaba bautizando (impf.)'),
     V('ἐβάπτισεν', 'βαπτίζω', 'él bautizó (aor.)'),
     V('ἤκουσεν', 'ἀκούω', 'escuchó (aor.)'),
-    V('ἐπίστευσαν', 'πιστεύω', 'they believed (aor.)'),
+    V('ἐπίστευσαν', 'πιστεύω', 'creyeron (aor.)'),
     V('ἦλθεν', 'ἔρχομαι', 'él vino (aor.)'),
   ],
   exercise: {
     kind: 'choose',
     prompt: T('"ἔλυσαν" es imperfecto o aoristo, ¿y por qué?'),
     options: [
-      T('Imperfect (present stem)'),
+      T('Imperfecto (tema de presente)'),
       T('Aoristo (sigma entre raíz y terminación)'),
       T('Presente histórico'),
-      T('Perfect without reduplication'),
+      T('Perfecto sin reduplicación'),
     ],
     answer: 1,
-    hint: T('Look for the σ: ἔ-λυ-σ-αν.'),
+    hint: T('Busca la σ: ἔ-λυ-σ-αν.'),
   },
   exercises: [
     {
@@ -73,7 +73,7 @@ Cuidado con el falso contraste: el aoristo NO necesariamente significa acción r
       options: [
         T('Hábito duradero vs acto puntual'),
         T('Futuro vs pasado'),
-        T('Active vs passive'),
+        T('Activa frente a pasiva'),
         T('Comando vs descripción'),
       ],
       answer: 0,
@@ -155,7 +155,7 @@ Cuidado con el falso contraste: el aoristo NO necesariamente significa acción r
       gloss: T('estaba bautizando en el desierto (hábito; Marcos 1:4)'),
     },
     { text: '{ἐβάπτισεν αὐτόν}', gloss: T('lo bautizó (hecho; Marcos 1:9)') },
-    { text: '{ἤκουσαν τὴν φωνήν}', gloss: T('they heard the voice (temporal augment; Acts 9:7)') },
+    { text: '{ἤκουσαν τὴν φωνήν}', gloss: T('oyeron la voz (aumento temporal; Hch 9:7)') },
     { text: '{ἐζήτουν αὐτὸν}', gloss: T('lo buscaban (intento en curso)') },
     { text: '{εὗρον τὸ παιδίον}', gloss: T('encontraron al niño (resultado; Mateo 2:11)') },
     {
@@ -165,7 +165,7 @@ Cuidado con el falso contraste: el aoristo NO necesariamente significa acción r
   ],
   tables: [
     {
-      caption: T('Table 1 — Active imperfect of λύω'),
+      caption: T('Tabla 1 — Imperfecto activo de λύω'),
       head: [T('Persona'), T('Forma'), T('Traducción')],
       rows: [
         ['1ª sg.', '{ἔλυον}', 'eu libertava'],

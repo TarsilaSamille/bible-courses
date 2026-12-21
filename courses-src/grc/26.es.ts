@@ -7,7 +7,7 @@ export default {
   section: T('Sintaxis'),
   body: C(`## Contar lo que se dijo
 
-ElGreek presenta un discurso de dos maneras. El directo cita ipsis litteris. El indirecto usa {ὅτι} «que» + el MISMO tiempo y modo que el directo — sin el retroceso de tiempos del español («dijo que había venido»): {λέγει ὅτι πιστεύει} «dice que cree»; {εἶπεν ὅτι ἦλθεν} «dijo que había venido» (¡el imperfecto se mantiene!). Esa conservación simplifica: copie el verbo del directo al indirecto.
+El griego presenta un discurso de dos maneras. El directo cita ipsis litteris. El indirecto usa {ὅτι} «que» + el MISMO tiempo y modo que el directo — sin el retroceso de tiempos del español («dijo que había venido»): {λέγει ὅτι πιστεύει} «dice que cree»; {εἶπεν ὅτι ἦλθεν} «dijo que había venido» (¡el imperfecto se mantiene!). Esa conservación simplifica: copie el verbo del directo al indirecto.
 
 El segundo camino es el infinitivo: {ἔφη λῦσαι} «dijo haber liberado», {νομίζουσιν εἶναι} «creen que son». Con sujeto propio, el infinitivo lo pone en acusativo: {λέγουσιν αὐτὸν εἶναι} «dicen que él es…». El cap. 10 puso la base; aquí el uso reportativo.
 

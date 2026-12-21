@@ -32,7 +32,5 @@ jobs:
       - name: Verificar integridade (manifest sha256)
         run: bun run check:integrity
 
-      # Checagem informativa até corrigir a deriva pré-existente nos fontes de de/grc/pt-gram.
       - name: Verificar sincronia fontes -> JSON
-        continue-on-error: true
         run: bun run check:sources

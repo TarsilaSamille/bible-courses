@@ -206,13 +206,13 @@ Nem todo artigo grego vira artigo em português. Com nomes próprios, normalment
         [
           T('Nominativo'),
           T('quem faz a ação?'),
-          T('o/a de sujeito — the (subject) — el/la (sujeto)'),
+          T('o/a de sujeito'),
           '{ὁ λόγος} «a palavra / the Word / la Palabra»',
         ],
         [
           T('Genitivo'),
           T('de quem?'),
-          T('de — of — de'),
+          T('de'),
           '{λόγος τοῦ θεοῦ} «a palavra de Deus / the word of God / la palabra de Dios»',
         ],
         [
@@ -224,7 +224,7 @@ Nem todo artigo grego vira artigo em português. Com nomes próprios, normalment
         [
           T('Acusativo'),
           T('o quê? (objeto direto)'),
-          T('o/a de objeto direto — the (object) — el/la (objeto)'),
+          T('o/a de objeto direto'),
           '{τὸν λόγον} «eu vejo a palavra / I see the word / veo la palabra»',
         ],
       ],

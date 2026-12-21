@@ -30,7 +30,7 @@ El diccionario enumera el verbo por el primer presente singular ({λύω}, {πι
     V('λύω', 'λύω', 'soltar, desatar'),
     V('λύεις', 'λύω', 'tu pierdes'),
     V('λύει', 'λύω', 'el pierde'),
-    V('λύομεν', 'λύω', 'we loose'),
+    V('λύομεν', 'λύω', 'desatamos'),
     V('λύετε', 'λύω', 'tú (pl.) suelto'),
     V('λύουσι', 'λύω', 'ellos pierden'),
     V('λέγω', 'λέγω', 'decir'),
@@ -134,9 +134,9 @@ El diccionario enumera el verbo por el primer presente singular ({λύω}, {πι
     { text: '{βλέπω τὸ φῶς}', gloss: T('Veo la luz (1er sg.)') },
     { text: '{πιστεύεις εἰς τὸν υἱόν}', gloss: T('Â¿Crees en el Hijo?(2do sg.; Juan 9:35)') },
     { text: '{ὁ κύριος γινώσκει}', gloss: T('el Señor lo sabe (3er sg.)') },
-    { text: '{ἔχομεν εἰρήνην}', gloss: T('we have peace (1st pl.; Rom 5:1)') },
+    { text: '{ἔχομεν εἰρήνην}', gloss: T('tenemos paz (1.ª pl.; Rom 5:1)') },
     { text: '{τί ζητεῖτε}', gloss: T('¿Qué estás buscando?(2do pl.; Juan 1:38)') },
-    { text: '{λέγουσιν αὐτῷ}', gloss: T('they say to him (3rd pl. with movable ν)') },
+    { text: '{λέγουσιν αὐτῷ}', gloss: T('le dicen (3.ª pl. con ν móvil)') },
     { text: '{καὶ λέγει αὐτῷ}', gloss: T('y le dice (presente histórico; Marcos 1:40)') },
     { text: '{ἔρχομαι πρὸς ὑμᾶς}', gloss: T('Voy hacia ti (presente con fuerza futura)') },
     {
@@ -147,7 +147,7 @@ El diccionario enumera el verbo por el primer presente singular ({λύω}, {πι
   ],
   tables: [
     {
-      caption: T('Table 1 — Present active of λύω'),
+      caption: T('Tabla 1 — Presente activo de λύω'),
       head: [T('Persona'), T('Forma'), T('Traducción')],
       rows: [
         ['1ª sg.', '{λύω}', 'eu liberto'],
