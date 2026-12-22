@@ -3,99 +3,56 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 9,
   title: T('Registro y tratamiento'),
-  subtitle: T('Anda, kamu, engkau; dia, beliau'),
-  section: T('Registro y discurso'),
-  body: C(`El sistema indonesio es relacional, no simplemente formal o informal. La elección depende de quién es el interlocutor y del contexto.
+  subtitle: T('engkau, Anda, Bapak, Ibu, beliau'),
+  section: T('Sonidos y pronombres'),
+  bibleRef: ['JHN.21.15', 'MAT.6.13'],
+  body: C(`Elegir el «tú» correcto es parte de la gramática, porque muestra respeto.
 
-{kamu} es el tratamiento común, familiar o respetuoso en muchas situaciones cotidianas. {Anda} es formal/distante y se usa con desconocidos; puede sonar distante o irónico cuando no procede. {Kau} es más íntimo y coloquial, normalmente en forma clítica: {aku cinta kau}; la forma completa {engkau} es enfática, bíblica o literaria.
+## En la calle
 
-{Mu} es clítico de segunda persona: {nama-Mu} «tu nombre». {Anda} suele aparecer como pronombre independiente; {mu} acompaña normalmente al familiar {kamu}: {rumahmu} «tu casa».
+Con adultos lo más seguro es no usar pronombre, sino {Bapak} «señor, padre» o {Ibu} «señora, madre»: {Ibu mau minum?} «¿quiere beber, señora?». {Anda} es formal y algo frío: aparece en anuncios y formularios. {kamu} es para amigos y niños.
 
-{Beliau} es una referencia respetuosa de tercera persona, sobre todo en documentos o ambientes públicos; {dia} es ordinario. {Saudara} funciona como vocativo: «hermano» puede incluir hombres y mujeres; {saudara-saudara} «queridos hermanos» es común en las cartas paulinas.
+## En la Biblia
 
-El registro depende del contexto. {Santap} es un verbo cuidado o refinado para «comer»; {makan} es normal, no «bruto». {Meninggal} describe una muerte y puede ser cortés; {mati} es directo y puede resultar brusco en contextos sensibles. {Wafat} pertenece al uso formal o eclesial.`),
+La Terjemahan Baru usa {engkau} para «tú», también al hablar con Dios, y {kamu} para «vosotros». {Engkau} y {Aku} con mayúscula indican a Dios o a Jesús.
+
+## Hablar de alguien con respeto
+
+{beliau} es el «él, ella» de respeto, para un pastor, un profesor o una autoridad. Para Dios la Biblia usa {Ia} y {Dia}, no {beliau}.
+
+## Hermanos
+
+{saudara} es «hermano, hermana» y sirve de tratamiento en la iglesia: {saudara-saudara} «hermanos».`),
   vocab: [
-    V('Anda', 'Anda', 'usted formal; tú'),
-    V('kamu', 'kamu', 'tú informal'),
-    V('kau', 'kau', 'tú íntimo'),
-    V('engkau', 'engkau', 'tú enfático/literario'),
-    V('-mu', 'mu', 'tu, su'),
-    V('dia', 'dia', 'él, ella'),
-    V('beliau', 'beliau', 'él/ella respetuoso'),
-    V('saudara', 'saudara', 'hermano, fellow'),
-    V('saudara-saudara', 'saudara', 'hermanos; hermanos en Cristo'),
-    V('rumah', 'rumah', 'casa'),
-    V('rumahmu', 'rumah', 'tu casa'),
-    V('makan', 'makan', 'comer'),
-    V('santap', 'santap', 'comer (cuidado/refinado)'),
-    V('meninggal', 'meninggal', 'morir, fallecer'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué frase es más natural al conocer a un desconocido?'),
-    options: [
-      T('¿Cómo se llama usted?'),
-      T('¿Cómo te llamas?'),
-      T('¿Tú quién eres?'),
-      T('¿Padre quién?'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa: «rumah___» = «tu casa» (con {kamu}).'),
-      answer: 'mu',
-      hint: T('Clítico de segunda persona unido a la base.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué verbo es más directo para «morir»?'),
-      options: [T('mati'), T('meninggal'), T('santap'), T('tidur')],
-      answer: 0,
-    },
+    V('engkau', 'engkau', 'tú (bíblico, íntimo)'),
+    V('Bapak', 'bapak', 'señor, padre'),
+    V('Ibu', 'ibu', 'señora, madre'),
+    V('beliau', 'beliau', 'él, ella (respeto)'),
+    V('saudara', 'saudara', 'hermano, hermana'),
+    V('guru', 'guru', 'maestro'),
+    V('apakah', 'apakah', '¿acaso? (abre pregunta)'),
+    V('mengasihi', 'kasih', 'amar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{Anda} se escribe con mayúscula porque sustituye un nombre propio; {kamu} y {dia} normalmente van en minúscula.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'El clítico {mu} se une a la base y la {ny} final suele pronunciarse [ɲ]: {nama-Mu} ≈ [ˈnama mu].',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'No elijas {Anda} solo porque alguien sea mayor: importan el contexto, la edad, el estatus y la distancia social.',
-      ),
-    },
+    { n: '1', text: T('Con adultos, prefiere {Bapak} o {Ibu} al pronombre.') },
+    { n: '2', text: T('En la TB, {engkau} es singular y {kamu} es plural.') },
+    { n: '3', text: T('{beliau} es para personas respetadas; para Dios, {Ia} o {Dia}.') },
   ],
   notes: [
-    {
-      label: T('Variación'),
-      text: T('El par {santap/makan} es estilístico, no una oposición Brutal/educada absoluta.'),
-    },
+    { label: T('Preguntar con apakah'), text: T('{apakah} al comienzo hace una pregunta de sí o no; el orden de la frase no cambia.') },
   ],
   examples: [
-    { text: 'Saudara, marilah kita belajar.', gloss: T('Hermano, aprendamos.') },
-    { text: 'Aku menyanyikan lagu untukmu.', gloss: T('Canto una canción para ti.') },
-    { text: 'Beliau tinggal di Jakarta.', gloss: T('Él vive en Yakarta (registro respetuoso).') },
+    { text: 'apakah engkau mengasihi Aku', gloss: T('¿Me amas?') },
+    { text: 'Engkau tahu, bahwa aku mengasihi Engkau', gloss: T('Tú sabes que te amo.') },
+    { text: 'Selamat pagi, Bapak.', gloss: T('Buenos días, señor.') },
   ],
   tables: [
-    {
-      caption: T('Formas de tratamiento'),
-      head: ['Forma', 'PT', 'ES'],
-      rows: [
-        ['kamu', T('común/informal'), '{kamu + -mu}'],
-        ['Anda', T('formal/distante'), '{Anda}'],
-        ['kau', T('íntimo/clítico'), '{mencintamu} «te quiero»'],
-        ['engkau', T('enfático/literario'), '{Engkau Allahku}'],
-      ],
-    },
+    { caption: T('Qué «tú» usar'), head: [T('Forma'), T('Con quién')], rows: [['kamu', T('amigos, niños; «vosotros» en la Biblia')], ['Anda', T('texto formal, anuncios')], ['Bapak, Ibu', T('adultos, autoridades')], ['engkau', T('Dios, poesía, Biblia')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Hablas con una señora desconocida. Lo mejor es:'), options: [T('Ibu'), T('kamu'), T('engkau')], answer: 0, explanation: T('{Ibu} muestra respeto. {kamu} sonaría demasiado íntimo.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa la pregunta de Jesús: «Apakah ___ mengasihi Aku?»'), answer: 'engkau', hint: T('El «tú» de la Biblia.'), explanation: T('Jesús habla solo con Pedro, y el singular de la TB es {engkau}.') },
+    { kind: 'choose', prompt: T('Para hablar de un pastor con respeto se usa:'), options: [T('beliau'), T('kamu'), T('mereka')], answer: 0, explanation: T('{beliau} es la tercera persona de respeto, en singular.') },
+    { kind: 'match', prompt: T('Une la palabra con su sentido.'), pairs: [{ a: 'guru', b: T('maestro') }, { a: 'saudara', b: T('hermano') }, { a: 'Bapak', b: T('señor') }, { a: 'Ibu', b: T('señora') }], answer: [0, 1, 2, 3], explanation: T('Las cuatro sirven también para llamar a la persona.') },
   ],
 };

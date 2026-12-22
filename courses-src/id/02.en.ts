@@ -2,92 +2,57 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 2,
-  title: T('Nouns and meN-, ber-, di- prefixes'),
-  subtitle: T('meN- + verb; ber- + noun; di- + verb'),
-  section: T('The noun'),
-  body: C(`With meN-, the {e} vowel and the nasal consonant of {meng-} may fuse, yielding a new initial shape. In {mempersembahkan}, the root {sembah} begins with /s/ and receives [p] from {per-}; the root-initial consonant is not lost. The common allomorph is {meng-}: {meng- + baca} → {membaca}; before {r}, it remains {men-}: {men- + dengar} → {mendengar}.
+  title: T('The simple sentence and word order'),
+  subtitle: T('subject, verb, object; adalah'),
+  section: T('The sentence'),
+  bibleRef: ['GEN.1.1', 'GEN.1.4', 'MAT.5.14'],
+  body: C(`The normal order is the same as in English: subject, verb, object. {Allah menciptakan langit} is "God created the sky".
 
-meN- marks an action viewed from its participant: {me- + baca} → {membaca} “to read”; {men- + dengar} → {mendengar} “to hear”; {meng- + kasih + -i} → {mengasihi} “to love”. Noun plurals commonly reduce with meN-: {murid} → {memurid} “the disciples.”
+## What is missing
 
-ber- forms states, abilities, positions, or possession: {ber- + doa} → {berdoa} “to pray”; {ber- + jalan} → {berjalan} “to walk”; {ber- + hasil} → {berhasil} “to succeed”. Its object may follow: {berdoa kepada Allah}.
+There is no article, no gender and no conjugation. {buku} can be "book", "a book" or "the book"; the context decides. The verb stays the same for every person and every tense.
 
-di- forms a non-agentive action: {di- + baca} → {dibaca} “to be read”; {di- + salib + -kan} → {disalibkan} “to be crucified”. For plural reference, {para murid} becomes {para-murid}; to include both sexes, use {mereka} or {para murid laki-laki dan perempuan}.`),
+## Sentences without "to be"
+
+With an adjective, nothing goes in between: {terang itu baik} is, word for word, "light that good", that is, "the light is good". Between two nouns you may add {adalah} "is": {Yesus adalah Tuhan} "Jesus is Lord". In conversation {adalah} is often dropped.
+
+## The noun first, then its description
+
+Adjective, owner and demonstrative follow the noun: {rumah besar} "big house", {rumah saya} "my house", {rumah ini} "this house", {rumah itu} "that house". {itu} also does the job of "the" when the thing is already known.`),
   vocab: [
-    V('murid', 'murid', 'disciple, student'),
-    V('baca', 'baca', 'to read'),
-    V('membaca', 'baca', 'to read; be reading'),
-    V('mendengar', 'dengar', 'to hear'),
-    V('berdoa', 'doa', 'to pray'),
-    V('berjalan', 'jalan', 'to walk'),
-    V('berhasil', 'hasil', 'to succeed'),
-    V('mengasihi', 'kasih', 'to love'),
-    V('dibaca', 'baca', 'to be read'),
-    V('disalibkan', 'salib', 'to be crucified'),
-    V('Alkitab', 'Alkitab', 'Bible'),
-    V('Firman', 'firman', 'Word, word of God'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which prefix forms “to pray” from {doa}?'),
-    options: [T('ber-'), T('di-'), T('pe-'), T('ke-')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: “Allah ___ dunia” = “God loves the world” (John 3:16).'),
-      answer: 'mengasihi',
-      hint: T('Use meN- + kasih + -i.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In “The Word is read by the disciple,” what does {oleh} introduce?'),
-      options: [T('place'), T('the agent of the passive'), T('time'), T('negation')],
-      answer: 1,
-    },
+    V('Allah', 'allah', 'God'),
+    V('menciptakan', 'cipta', 'to create'),
+    V('langit', 'langit', 'sky, heaven'),
+    V('bumi', 'bumi', 'earth'),
+    V('terang', 'terang', 'light'),
+    V('baik', 'baik', 'good'),
+    V('adalah', 'adalah', 'is (between nouns)'),
+    V('rumah', 'rumah', 'house'),
+    V('besar', 'besar', 'big'),
+    V('ini', 'ini', 'this'),
+    V('itu', 'itu', 'that; the'),
+    V('buku', 'buku', 'book'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The {e} in {meN-} may surface as [ə], [i], or [e]: {menulis} [məˈnulis], {membaca} [məmˈbatʃa], {menang} [məˈnaŋ].',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'With {ber-}, a verb usually expresses a state or activity, not an action transferred to an object: {berjalan}, not “to walk something”.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Reduplicated {memurid} means “the disciples.” {Para murid} is also a definite plural, but it does not naturally combine with {meN-}.',
-      ),
-    },
+    { n: '1', text: T('Order: subject, verb, object.') },
+    { n: '2', text: T('What describes comes after: noun + adjective + {ini} or {itu}.') },
+    { n: '3', text: T('{adalah} links two nouns; it is not used before an adjective.') },
   ],
   notes: [
-    {
-      label: T('Note'),
-      text: T(
-        '{Membaca} can express ability (“know how to read”) or an action in progress when combined with {sedang}.',
-      ),
-    },
+    { label: T('Allah and Tuhan'), text: T('Indonesian Bibles use {Allah} for "God" and {Tuhan} for "Lord". Both are everyday words among Christians there.') },
   ],
   examples: [
-    { text: 'Murid-murid membaca Alkitab.', gloss: T('The disciples read the Bible.') },
-    { text: 'Saya berdoa kepada Allah.', gloss: T('I pray to God.') },
-    { text: 'Firman itu dibaca oleh murid.', gloss: T('The Word is read by the disciple.') },
+    { text: 'Pada mulanya Allah menciptakan langit dan bumi.', gloss: T('In the beginning God created the heavens and the earth.') },
+    { text: 'Allah melihat bahwa terang itu baik', gloss: T('God saw that the light was good.') },
+    { text: 'Rumah saya besar.', gloss: T('My house is big.') },
   ],
   tables: [
-    {
-      caption: T('Three core verb families'),
-      head: ['Padrão', 'Função', 'ES'],
-      rows: [
-        ['meN- + V', T('participant action'), '{membaca} «leer»'],
-        ['ber- + N', T('state or ability'), '{berjalan} «caminar»'],
-        ['di- + V', T('non-agentive action'), '{dibaca} «ser leído»'],
-      ],
-    },
+    { caption: T('After the noun'), head: [T('Indonesian'), T('Meaning')], rows: [['rumah besar', T('big house')], ['rumah saya', T('my house')], ['rumah ini', T('this house')], ['rumah besar itu', T('that big house')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you say "this book"?'), options: [T('ini buku'), T('buku adalah ini'), T('buku ini')], answer: 2, explanation: T('The demonstrative follows the noun. {ini buku} is a sentence: "this is a book".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Allah ___ langit dan bumi" ("God created the heavens and the earth").'), answer: 'menciptakan', hint: T('It is the verb of Genesis 1:1.'), explanation: T('The verb stands between subject and object and has no past marking.') },
+    { kind: 'choose', prompt: T('Which sentence does not take {adalah}?'), options: [T('"Jesus is the Lord"'), T('"David is a king"'), T('"The house is big"')], answer: 2, explanation: T('"Big" is an adjective: {rumah itu besar}. {adalah} only links noun to noun.') },
+    { kind: 'match', prompt: T('Match the word with its meaning.'), pairs: [{ a: 'langit', b: T('sky') }, { a: 'bumi', b: T('earth') }, { a: 'terang', b: T('light') }, { a: 'rumah', b: T('house') }], answer: [0, 1, 2, 3], explanation: T('The first three appear in Genesis 1.') },
   ],
 };

@@ -2,102 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
-  title: T('Sufijos -kan, -i y reduplicación'),
-  subtitle: T('membacakan, mendengarkan, anak-anak'),
+  title: T('El plural y la repetición'),
+  subtitle: T('anak-anak, para murid, tiga anak'),
   section: T('El nombre'),
-  body: C(`Los verbos formados con prefijo pueden recibir sufijos que cambian el participante, la dirección o la intensidad.
+  bibleRef: ['MAT.5.9', 'MAT.28.19'],
+  body: C(`El nombre no tiene plural obligatorio. {murid} puede ser «discípulo» o «discípulos».
 
-{-kan} suele hacer que el objeto de la acción sea el beneficiario: {membaca} «leer» → {membacakan} «leer a alguien». {Memberikan} significa «dar»; {menjadikan} «convertir algo en algo» o «considerar algo como»; {melepaskan} «liberar». El sentido exacto depende de la raíz, por lo que conviene memorizar la forma léxica completa.
+## Repetir el nombre
 
-{-i} aparece sobre todo con meN- y suele indicar acción deliberada, repetida o intensificada: {mendengar} «oír» → {mendengarkan} «escuchar atentamente»; {membaca} → {membaci} «leer de cierta manera»; {menaiki} «subir a»; {memakai} «usar»; {memenuhi} «cumplir/llenar».
+Para dejar claro que son varios se repite la palabra entera, con guion: {murid-murid} «discípulos», {anak-anak} «niños, hijos», {buku-buku} «libros». Eso se llama reduplicación.
 
-La reduplicación de la raíz indica plural o distribución: {buku-buku} «libros», {anak-anak} «niños». En {berjalan-jalan} «pasear» y {berbicara-bicara} «conversar», produce un valor distributivo. Para variedad existen formas completas: {berbagai-bagi} «variados» y {mana-mana} «de toda clase».
+## Con número, sin repetición
 
-Comparación: {lebih + adjetivo + daripada} = «más … que»; {paling + adjetivo} = «el más»; {terbaik} es léxico o un superlativo elidido.`),
+Si un número ya dice cuántos son, el nombre queda simple: {tiga anak} «tres hijos», {banyak orang} «mucha gente». Repetirlo ahí es un error, y repetirlo después de {semua} «todos» suena pesado.
+
+## Grupos de personas
+
+{para} antes del nombre forma un grupo de personas: {para murid} «los discípulos», {para nabi} «los profetas». Solo vale para gente y sustituye a la repetición.
+
+## Otras repeticiones
+
+Con verbos, la repetición muestra una acción sin prisa o sin meta: {jalan-jalan} «pasear», de {jalan}. Y hay palabras que ya nacen dobles, como {kupu-kupu} «mariposa».`),
   vocab: [
-    V('membacakan', 'baca', 'leer a alguien'),
-    V('memberikan', 'beri', 'dar'),
-    V('menjadikan', 'jadi', 'convertir, considerar como'),
-    V('mendengarkan', 'dengar', 'escuchar atentamente'),
-    V('melepaskan', 'lepas', 'liberar, soltar'),
-    V('menaiki', 'naik', 'subir a, montar'),
-    V('memakai', 'pakai', 'usar, llevar puesto'),
-    V('memenuhi', 'penuh', 'cumplir, llenar'),
-    V('buku-buku', 'buku', 'libros'),
-    V('anak-anak', 'anak', 'niños'),
-    V('berjalan-jalan', 'jalan', 'pasear'),
-    V('berbagai-bagi', 'berbagai', 'variados'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué diferencia es más precisa?'),
-    options: [
-      T('{mendengar} = oír; {mendengarkan} = escuchar atentamente a propósito'),
-      T('La primera es pasada y la segunda futura'),
-      T('La primera es formal y la segunda informal'),
-      T('Son sinónimos exactos en este contexto'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa: «tiga anak-___» = «tres niños».'),
-      answer: 'anak',
-      hint: T('Repite la raíz entera.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál es la estructura natural de «más amoroso que»?'),
-      options: [T('mejor que'), T('pada kasih lebih'), T('kasih daripada lebih')],
-      answer: 0,
-    },
+    V('murid', 'murid', 'discípulo, alumno'),
+    V('anak', 'anak', 'hijo, niño'),
+    V('anak-anak', 'anak', 'niños, hijos'),
+    V('orang', 'orang', 'persona'),
+    V('para', 'para', 'los (grupo de personas)'),
+    V('semua', 'semua', 'todos'),
+    V('banyak', 'banyak', 'mucho, muchos'),
+    V('tiga', 'tiga', 'tres'),
+    V('bangsa', 'bangsa', 'pueblo, nación'),
+    V('jalan-jalan', 'jalan', 'pasear'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'No toda raíz acepta libremente -kan ni -i. El diccionario y el uso SINCRÓNICO muestran la estructura; no inventes combinaciones.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'La reduplicación parcial repite la sílaba inicial; la total repite toda la raíz: {buku-buku} y {anak-anak}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'En {berjalan-jalan} y {berbicara-bicara}, también se reduplica {ber-}, reforzando el valor distributivo.',
-      ),
-    },
+    { n: '1', text: T('Plural claro: repite el nombre entero con guion.') },
+    { n: '2', text: T('Con número o {banyak}, no repitas.') },
+    { n: '3', text: T('{para} vale solo para personas y no se junta con la repetición.') },
   ],
   notes: [
-    {
-      label: T('Consejo'),
-      text: T(
-        'Aprende cada verbo completo con un ejemplo: {memberikan}, no solo {beri}; los afijos cambian el significado.',
-      ),
-    },
+    { label: T('Pronombres'), text: T('{mereka} «ellos» ya es plural, por eso no se repite.') },
   ],
   examples: [
-    { text: 'Ibu membacakan cerita kepada anak.', gloss: T('La madre lee un cuento al niño.') },
-    {
-      text: 'Saudara mendengarkan Firman.',
-      gloss: T('El hermano escucha atentamente la Palabra.'),
-    },
-    { text: 'Allah memberi kasih karunia kepada kita.', gloss: T('Dios nos da gracia.') },
+    { text: 'mereka akan disebut anak-anak Allah', gloss: T('Serán llamados hijos de Dios.') },
+    { text: 'jadikanlah semua bangsa murid-Ku', gloss: T('Haced discípulos de todas las naciones.') },
+    { text: 'Saya punya tiga anak.', gloss: T('Tengo tres hijos.') },
   ],
   tables: [
-    {
-      caption: T('Pares con cambio de valor'),
-      head: ['Base', 'Derivado', 'ES'],
-      rows: [
-        ['mendengar', 'mendengarkan', T('oír × escuchar atentamente')],
-        ['memberi', 'memberikan', T('dar algo a alguien')],
-        ['naik', 'menaiki', T('subir × subir a algo')],
-      ],
-    },
+    { caption: T('Cómo mostrar el plural'), head: [T('Forma'), T('Ejemplo'), T('Sentido')], rows: [[T('repetición'), 'buku-buku', T('libros')], [T('número'), 'tiga buku', T('tres libros')], ['para', 'para nabi', T('los profetas')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cómo se dice «tres hijos»?'), options: [T('tiga anak'), T('tiga anak-anak'), T('para tiga anak')], answer: 0, explanation: T('El número ya muestra el plural, así que {anak} no se repite.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe «discípulos» repitiendo {murid}: ___'), answer: 'murid-murid', hint: T('Usa guion.'), explanation: T('La palabra entera se repite, con un guion en medio.') },
+    { kind: 'choose', prompt: T('¿Dónde está bien {para}?'), options: [T('para nabi'), T('para buku'), T('para rumah')], answer: 0, explanation: T('{para} solo forma grupos de personas, y los libros y las casas no lo son.') },
+    { kind: 'match', prompt: T('Une la expresión con su sentido.'), pairs: [{ a: 'banyak orang', b: T('mucha gente') }, { a: 'semua bangsa', b: T('todas las naciones') }, { a: 'para murid', b: T('los discípulos') }], answer: [0, 1, 2], explanation: T('En las tres el nombre queda sin repetición.') },
   ],
 };

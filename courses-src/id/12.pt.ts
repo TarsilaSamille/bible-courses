@@ -2,117 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 12,
-  title: T('Discurso indireto com bahwa'),
-  subtitle: T('berkata bahwa, apakah, supaya'),
-  section: T('Registro e discurso'),
-  body: C(`A oração indireta é introduzida por {bahwa} «que». Em geral, o tempo e o aspecto visíveis permanecem iguais.
+  title: T('O prefixo ber-'),
+  subtitle: T('berdoa, berjalan, berkata'),
+  section: T('Prefixos e sufixos'),
+  bibleRef: ['PSA.23.4', 'MAT.6.9'],
+  body: C(`{ber-} forma verbos que não passam a ação a um objeto. Muitas vezes o sentido é «ter» ou «fazer» o que a raiz diz.
 
-DIRECT → INDIRECTO
-{Isa berkata: «Saya akan datang»} → {Isa berkata bahwa saya akan datang}.
-O {akan} continua expressando futuro relativo à situação do relato, não obrigatoriamente em relação ao momento da fala. A tradução espanhola pode variar entre «dijo que vendría» e «dijo: «vendré»» segundo o contexto e o ponto de vista.
+## Com nomes
 
-{konon} significa «se dice/dicen que» e introduz relato no confirmado. {kata orang} «dicen» e {kata-kata mereka} «sus palabras» deixam o contenido en segundo plano.
+{doa} «oração» dá {berdoa} «orar». {kata} «palavra» dá {berkata} «dizer». {buah} «fruto» dá {berbuah} «dar fruto». {dosa} «pecado» dá {berdosa} «pecar» ou «ser pecador».
 
-{berkata apakah…} = «preguntó si…»:
-{Dia bertanya apakah saya datang} = «Preguntou si yo vendría/iba a ir».
-Para uma pergunta direta sobre lugar, use a expressão interrogativa:
-{Di mana saya tinggal?} → {Dia bertanya di mana saya tinggal} = «Preguntó dónde vivo».
+## Com ações
 
-Ordem e tentativa:
-{menyuruh + verbo} = «mandar que»: {Isa menyuruh mereka pergi} «mandó que se fueran».
-{meminta supaya + verbo} = «pedir que»: {Isa meminta supaya mereka berdoa} «pidió que oraran».
-{suruh} sozinho pode expressar um pedido ou uma ordem, conforme quem fala.
+{jalan} dá {berjalan} «andar», {diri} dá {berdiri} «ficar de pé», {henti} dá {berhenti} «parar».
 
-{kata-Nya} é 3.ª pessoa formal/elevada «suas palavras», com pronominalização: {Firman} → {Nya} = «él». Assim, {kata-Nya} literalmente «suas palavras/dijo Ele» conserva o referente divino.`),
+## Raízes especiais
+
+O r some quando a raiz começa com r ou tem «er» na primeira sílaba: {kerja} dá {bekerja} «trabalhar». E {ajar} dá {belajar} «estudar, aprender».
+
+## ber- e meN-
+
+Compare {belajar} «aprender» com {mengajar} «ensinar», da mesma raiz. {ber-} fica no sujeito; {meN-} vai até outra pessoa ou coisa.`),
   vocab: [
-    V('bahwa', 'bahwa', 'que (oração completiva)'),
-    V('berkata', 'kata', 'dizer, falar'),
-    V('apakah', 'apakah', 'se, si (pergunta)'),
-    V('bertanya', 'tanya', 'perguntar'),
-    V('supaya', 'supaya', 'para que'),
-    V('meminta', 'minta', 'pedir'),
-    V('menyuruh', 'suruh', 'mandar, ordenar'),
-    V('suruh', 'suruh', 'mandar; pedir'),
-    V('konon', 'konon', 'diz-se'),
-    V('kata orang', 'kata', 'dizem; as pessoas dizem'),
-    V('kata-kata mereka', 'kata', 'suas palavras'),
-    V('kata-Nya', 'kata', 'suas palavras; disse Ele'),
-    V('datang', 'datang', 'vir'),
-    V('tinggal', 'tinggal', 'morar, ficar'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Como se forma «ele perguntou onde eu moro»?'),
-    options: [
-      T('Dia bertanya di mana saya tinggal'),
-      T('Dia bertanya apakah saya tinggal'),
-      T('Dia bertanya bahwa saya tinggal'),
-      T('Dia bertanya supaya saya tinggal'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: «Isa berkata ___ saya akan datang» = «Jesus disse que eu viria».'),
-      answer: 'bahwa',
-      hint: T('Conector completivo neutro.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual traduz corretamente {konon kabarnya}?'),
-      options: [
-        T('Dizem que o boato é…'),
-        T('Se confirma imediatamente que…'),
-        T('Perguntaram se…'),
-        T('Foi ordenado que…'),
-      ],
-      answer: 0,
-    },
+    V('berkata', 'kata', 'dizer'),
+    V('berjalan', 'jalan', 'andar'),
+    V('berdiri', 'diri', 'ficar de pé'),
+    V('berhenti', 'henti', 'parar'),
+    V('berbuah', 'buah', 'dar fruto'),
+    V('berdosa', 'dosa', 'pecar'),
+    V('bekerja', 'kerja', 'trabalhar'),
+    V('belajar', 'ajar', 'estudar, aprender'),
+    V('mengajar', 'ajar', 'ensinar'),
+    V('lembah', 'lembah', 'vale'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Na sequência direta → indireta, pronomes e demonstrativos podem ser convertidos ao padrão 3.ª pessoa: {saya} → {saya} quando o referente permanece claro; a pronominalização de {Firman} em {Nya} depende do registro.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Perguntas indiretas não usam {apakah} quando conservam uma palavra interrogativa como {di mana}; {apakah} aparece com sim/não ou ao final da oração.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Traduza o tempo pela função discursiva, não por uma mudança automática de conjugação.',
-      ),
-    },
+    { n: '1', text: T('{ber-} + raiz: verbo sem objeto direto.') },
+    { n: '2', text: T('{ber-} vira {be-} antes de r e em {bekerja}; com {ajar} é {bel-}.') },
+    { n: '3', text: T('A pessoa atingida entra com preposição: {berkata kepada dia} «dizer a ele».') },
   ],
   notes: [
-    {
-      label: T('Criterio'),
-      text: T(
-        'Não há uma regra categórica de “não se muda o tempo”. O relato indireto preserva, reinterpreta ou converte o aspecto conforme o ponto de vista narrativo.',
-      ),
-    },
+    { label: T('ber- com roupas e idade'), text: T('{ber-} também diz o que alguém traz ou tem: {berbaju putih} «de roupa branca», {berumur dua belas tahun} «ter doze anos».') },
   ],
   examples: [
-    { text: 'Isa berkata bahwa ia akan datang.', gloss: T('Jesus disse que viria.') },
-    { text: 'Dia bertanya apakah saya datang.', gloss: T('Perguntou se eu viria.') },
-    { text: 'Isa meminta supaya mereka berdoa.', gloss: T('Jesus pediu que orassem.') },
+    { text: 'Sekalipun aku berjalan dalam lembah kekelaman', gloss: T('Ainda que eu ande pelo vale da sombra') },
+    { text: 'Karena itu berdoalah demikian', gloss: T('Portanto, orai assim.') },
+    { text: 'Kami belajar bahasa Indonesia.', gloss: T('Nós estudamos indonésio.') },
   ],
   tables: [
-    {
-      caption: T('Perguntas e ordens indiretas'),
-      head: ['Padrão', 'PT', 'ES'],
-      rows: [
-        ['berkata bahwa', T('disse que'), '{berkata bahwa saya datang}'],
-        ['bertanya apakah', T('perguntou se'), '{bertanya apakah saya datang}'],
-        ['menyuruh + V', T('mandou que'), '{menyuruh mereka pergi}'],
-        ['meminta supaya + V', T('pediu que'), '{meminta supaya mereka berdoa}'],
-      ],
-    },
+    { caption: T('Mesma raiz, dois verbos'), head: [T('Raiz'), 'ber-', 'meN-'], rows: [['ajar', T('belajar (aprender)'), T('mengajar (ensinar)')], ['henti', T('berhenti (parar)'), T('menghentikan (fazer parar)')], ['buah', T('berbuah (dar fruto)'), T('membuahkan (produzir)')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«O professor ensina» pede qual verbo?'), options: [T('mengajar'), T('belajar'), T('berajar')], answer: 0, explanation: T('{mengajar} leva a ação a outra pessoa. {belajar} é o que faz o aluno.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Forme «trabalhar» a partir de {kerja}: ___'), answer: 'bekerja', hint: T('O r do prefixo some.'), explanation: T('A primeira sílaba de {kerja} já tem «er», então {ber-} perde o r.') },
+    { kind: 'choose', prompt: T('{berbuah} significa:'), options: [T('dar fruto'), T('colher fruto'), T('comer fruto')], answer: 0, explanation: T('{ber-} + nome é, em geral, «ter» ou «produzir» aquilo.') },
+    { kind: 'match', prompt: T('Ligue o verbo ao sentido.'), pairs: [{ a: 'berdiri', b: T('ficar de pé') }, { a: 'berhenti', b: T('parar') }, { a: 'berkata', b: T('dizer') }, { a: 'berdosa', b: T('pecar') }], answer: [0, 1, 2, 3], explanation: T('Nenhum deles pede objeto direto.') },
   ],
 };

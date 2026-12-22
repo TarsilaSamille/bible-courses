@@ -2,115 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 12,
-  title: T('Indirect speech with bahwa'),
-  subtitle: T('berkata bahwa, apakah, supaya'),
-  section: T('Register and discourse'),
-  body: C(`An indirect clause is introduced by {bahwa} “that.” In general, overt time and aspect remain the same.
+  title: T('The prefix ber-'),
+  subtitle: T('berdoa, berjalan, berkata'),
+  section: T('Prefixes and suffixes'),
+  bibleRef: ['PSA.23.4', 'MAT.6.9'],
+  body: C(`{ber-} forms verbs that do not pass the action on to an object. The meaning is often "have" or "do" what the root says.
 
-DIRECT → INDIRECT
-{Isa berkata: “Saya akan datang”} → {Isa berkata bahwa saya akan datang}.
-Overt {akan} continues to express future time relative to the narrative situation, not necessarily relative to the moment of speech. Spanish may use «dijo que vendría» or «dijo: “vendré”» according to context and viewpoint.
+## With nouns
 
-{Konon} means “it is said/people say” and introduces unconfirmed report. {Kata orang} “people say” and {kata-kata mereka} “their words” leave content in the background.
+{doa} "prayer" gives {berdoa} "pray". {kata} "word" gives {berkata} "say". {buah} "fruit" gives {berbuah} "bear fruit". {dosa} "sin" gives {berdosa} "to sin" or "to be sinful".
 
-{Berkata apakah…} = “asked whether…”:
-{Dia bertanya apakah saya datang} = “He asked whether I was coming.”
-For an embedded question about place, use the original question word:
-{Di mana saya tinggal?} → {Dia bertanya di mana saya tinggal} = “He asked where I lived.”
+## With actions
 
-Orders and requests:
-{Menyuruh + verb} = “to order that”: {Isa menyuruh mereka pergi} “he ordered them to go.”
-{Meminta supaya + verb} = “to ask that”: {Isa meminta supaya mereka berdoa} “he asked them to pray.”
-{Suruh} alone can express a request or an order, depending on the speaker.
+{jalan} gives {berjalan} "walk", {diri} gives {berdiri} "stand", {henti} gives {berhenti} "stop".
 
-{Kata-Nya} is the formal/elevated third person “his word”; it pronominalizes {Firman} as {Nya} = “he.” Thus, {kata-Nya} literally means “His words/said He” and retains the divine referent.`),
+## Special roots
+
+The r disappears when the root begins with r or has "er" in its first syllable: {kerja} gives {bekerja} "work". And {ajar} gives {belajar} "study, learn".
+
+## ber- and meN-
+
+Compare {belajar} "learn" with {mengajar} "teach", from the same root. {ber-} stays with the subject; {meN-} reaches another person or thing.`),
   vocab: [
-    V('bahwa', 'bahwa', 'that (complement clause)'),
-    V('berkata', 'kata', 'to say, tell'),
-    V('apakah', 'apakah', 'whether'),
-    V('bertanya', 'tanya', 'to ask'),
-    V('supaya', 'supaya', 'so that'),
-    V('meminta', 'minta', 'to request'),
-    V('menyuruh', 'suruh', 'to order'),
-    V('suruh', 'suruh', 'to order; ask'),
-    V('konon', 'konon', 'it is said'),
-    V('kata orang', 'kata', 'people say'),
-    V('kata-kata mereka', 'kata', 'their words'),
-    V('kata-Nya', 'kata', 'his words; said He'),
-    V('datang', 'datang', 'to come'),
-    V('tinggal', 'tinggal', 'to live, stay'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('How do you form “he asked where I live”?'),
-    options: [
-      T('Dia bertanya di mana saya tinggal'),
-      T('Dia bertanya apakah saya tinggal'),
-      T('Dia bertanya bahwa saya tinggal'),
-      T('Dia bertanya supaya saya tinggal'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: “Isa berkata ___ saya akan datang” = “Jesus said that I would come.”'),
-      answer: 'bahwa',
-      hint: T('Neutral complement connector.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which correctly translates {konon kabarnya}?'),
-      options: [
-        T('They say the rumor is…'),
-        T('It is immediately confirmed that…'),
-        T('They asked whether…'),
-        T('It was ordered that…'),
-      ],
-      answer: 0,
-    },
+    V('berkata', 'kata', 'to say'),
+    V('berjalan', 'jalan', 'to walk'),
+    V('berdiri', 'diri', 'to stand'),
+    V('berhenti', 'henti', 'to stop'),
+    V('berbuah', 'buah', 'to bear fruit'),
+    V('berdosa', 'dosa', 'to sin'),
+    V('bekerja', 'kerja', 'to work'),
+    V('belajar', 'ajar', 'to study, to learn'),
+    V('mengajar', 'ajar', 'to teach'),
+    V('lembah', 'lembah', 'valley'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'In direct-to-indirect sequences, pronouns and demonstratives may shift to third-person forms; {saya} stays {saya} when its referent is clear. Pronominalizing {Firman} as {Nya} depends on register.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Indirect questions do not use {apakah} when retaining a question word such as {di mana}; {apakah} appears with yes/no questions or clause-finally.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('Translate tense by discourse function, not by an automatic conjugation shift.'),
-    },
+    { n: '1', text: T('{ber-} + root: verb with no direct object.') },
+    { n: '2', text: T('{ber-} becomes {be-} before r and in {bekerja}; with {ajar} it is {bel-}.') },
+    { n: '3', text: T('The person reached takes a preposition: {berkata kepada dia} "say to him".') },
   ],
   notes: [
-    {
-      label: T('Principle'),
-      text: T(
-        'There is no absolute rule that “tense never changes.” Indirect report preserves, reinterprets, or shifts aspect according to narrative viewpoint.',
-      ),
-    },
+    { label: T('ber- with clothes and age'), text: T('{ber-} also tells what someone wears or has: {berbaju putih} "dressed in white", {berumur dua belas tahun} "to be twelve years old".') },
   ],
   examples: [
-    { text: 'Isa berkata bahwa ia akan datang.', gloss: T('Jesus said that he would come.') },
-    { text: 'Dia bertanya apakah saya datang.', gloss: T('He asked whether I was coming.') },
-    { text: 'Isa meminta supaya mereka berdoa.', gloss: T('Jesus asked them to pray.') },
+    { text: 'Sekalipun aku berjalan dalam lembah kekelaman', gloss: T('Even though I walk through the dark valley') },
+    { text: 'Karena itu berdoalah demikian', gloss: T('Pray, then, like this.') },
+    { text: 'Kami belajar bahasa Indonesia.', gloss: T('We study Indonesian.') },
   ],
   tables: [
-    {
-      caption: T('Indirect questions and commands'),
-      head: ['Padrão', 'PT', 'ES'],
-      rows: [
-        ['berkata bahwa', T('said that'), '{berkata bahwa saya datang}'],
-        ['bertanya apakah', T('asked whether'), '{bertanya apakah saya datang}'],
-        ['menyuruh + V', T('ordered that'), '{menyuruh mereka pergi}'],
-        ['meminta supaya + V', T('asked that'), '{meminta supaya mereka berdoa}'],
-      ],
-    },
+    { caption: T('Same root, two verbs'), head: [T('Root'), 'ber-', 'meN-'], rows: [['ajar', T('belajar (learn)'), T('mengajar (teach)')], ['henti', T('berhenti (stop)'), T('menghentikan (make stop)')], ['buah', T('berbuah (bear fruit)'), T('membuahkan (produce)')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which verb does "the teacher teaches" need?'), options: [T('mengajar'), T('belajar'), T('berajar')], answer: 0, explanation: T('{mengajar} carries the action to someone else. {belajar} is what the student does.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Form "work" from {kerja}: ___'), answer: 'bekerja', hint: T('The prefix loses its r.'), explanation: T('The first syllable of {kerja} already has "er", so {ber-} loses its r.') },
+    { kind: 'choose', prompt: T('{berbuah} means:'), options: [T('to bear fruit'), T('to pick fruit'), T('to eat fruit')], answer: 0, explanation: T('{ber-} + noun usually means "have" or "produce" it.') },
+    { kind: 'match', prompt: T('Match the verb with its meaning.'), pairs: [{ a: 'berdiri', b: T('to stand') }, { a: 'berhenti', b: T('to stop') }, { a: 'berkata', b: T('to say') }, { a: 'berdosa', b: T('to sin') }], answer: [0, 1, 2, 3], explanation: T('None of them takes a direct object.') },
   ],
 };

@@ -2,104 +2,54 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  title: T('Lectura: Juan 1:1 (TB)'),
+  title: T('Lectura: Juan 1:1'),
   subtitle: T('Pada mulanya adalah Firman'),
   section: T('Lecturas'),
-  body: C(`Lee el texto en tres pasadas. Primero, identifica las cláusulas con {yang}: son relativas y añaden información sobre un sustantivo. Segundo, observa la progresión: {adalah Firman} → {bersama-sama dengan Allah} → {adalah Allah}. La repetición de {Firman itu} crea paralelismo, un recurso retórico del versículo.
+  bibleRef: ['JHN.1.1', 'JHN.1.4', 'JHN.1.14'],
+  body: C(`El versículo tiene tres frases cortas, y las tres giran en torno a {Firman}, la «Palabra».
 
-TEXTO
-{Pada mulanya adalah Firman; Firman itu bersama-sama dengan Allah dan Firman itu adalah Allah.}
+## Palabra por palabra
 
-ANÁLISIS
-• {Pada mulanya}: {pada} «en», {mula} «comienzo» y {-nya}, forma definida: «al comienzo».
-• {adalah}: «es»; en narración puede traducirse «era». A diferencia de {ada} («hay/existe»), {adalah} normalmente clasifica o identifica.
-• {Firman}: «Palabra». La mayúscula de TB señala el Logos, Cristo. El nombre puede sustituirse por un pronombre: en Juan 1:14, {dia} = «él», retomando {Firman}.
-• {bersama-sama dengan Allah}: {bersama} + {-sama} = «junto con»; {dengan} «con».
-• {adalah Allah}: «es Dios». No conviertas automáticamente la cópula en «era»; TB conserva el paralelismo y el valor presentativo.
+{Pada mulanya}: {pada} es «en», {mula} es «comienzo» y {-nya} lo hace definido: «en el comienzo». {adalah} hace el papel de «era», porque el verbo no muestra tiempo. La primera frase dice «en el principio era la Palabra».
 
-Juan 1:14: {Firman itu telah menjadi manusia}. {Telah} completa el evento ({telah menjadi}); {manusia} indica naturaleza humana, no solo apariencia.
+En la segunda, {itu} retoma lo ya dicho: {Firman itu}, «esa Palabra», que en español pasa a «la Palabra». {bersama-sama dengan} es «junto con».
 
-La nota 1 de algunas ediciones explica que {monotes} significa «único». En Juan 1:14, {penuh kasih karunia dan kebenaran} combina naturaleza divina y misión.`),
+En la tercera, {adalah} une dos nombres: {Firman itu adalah Allah}, «la Palabra era Dios».
+
+## Por qué Firman
+
+{firman} es el habla de Dios. El habla de las personas es {kata} o {perkataan}. La misma raíz da el verbo {berfirman}, que se usa solo cuando habla Dios. Con mayúscula, {Firman} es Cristo, y Juan 1:14 lo confirma: la Palabra «se hizo hombre», {menjadi manusia}.`),
   vocab: [
-    V('pada', 'pada', 'en, durante, en'),
+    V('pada', 'pada', 'en (tiempo)'),
     V('mula', 'mula', 'comienzo'),
-    V('adalah', 'adalah', 'ser, es (identidad)'),
-    V('Firman', 'firman', 'Palabra, Verbo'),
-    V('itu', 'itu', 'ese, aquel'),
-    V('bersama-sama', 'sama', 'junto con'),
-    V('dengan', 'dengan', 'con'),
-    V('menjadi', 'jadi', 'llegar a ser, convertirse'),
-    V('manusia', 'manusia', 'ser humano, humanidad'),
-    V('monotes', 'monotes', 'único'),
-    V('kasih karunia', 'kasih karunia', 'gracia'),
-    V('kebenaran', 'benar', 'verdad, fidelidad'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En la segunda cláusula, ¿qué retoma {itu}?'),
-    options: [T('Allah'), T('Firman'), T('mulanya'), T('manusia')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa la última línea: «Firman itu adalah ___».'),
-      answer: 'Allah',
-      hint: T('Nombre propio; conserva mayúscula.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cómo se traduce naturalmente {Firman itu telah menjadi manusia}?'),
-      options: [
-        T('La Palabra se hizo humana.'),
-        T('La Palabra está a punto de hacerse humana.'),
-        T('La Palabra se parece a un ser humano.'),
-        T('La Palabra se está haciendo humana.'),
-      ],
-      answer: 0,
-    },
+    V('Firman', 'firman', 'Palabra (de Dios)'),
+    V('bersama-sama', 'sama', 'junto'),
+    V('kata', 'kata', 'palabra'),
+    V('menjadi', 'jadi', 'llegar a ser'),
+    V('manusia', 'manusia', 'ser humano'),
+    V('hidup', 'hidup', 'vida; vivir'),
+    V('berfirman', 'firman', 'hablar (Dios)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{yang} puede introducir una oración sustantiva («lo que») o relativa; aquí es relativa: {Firman itu} = «aquella Palabra».',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{Itu} remite a algo ya mencionado. Va antepuesto al núcleo nominal: {Firman} {itu} = «aquella Palabra».',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{-nya} puede formar un sintagma nominal definido: {mula} → {mulanya}. Aquí el español natural es «al comienzo».',
-      ),
-    },
+    { n: '1', text: T('Nombre + {itu} retoma a alguien o algo ya mencionado.') },
+    { n: '2', text: T('{firman} es habla de Dios; {kata} es habla humana.') },
+    { n: '3', text: T('{pada} sirve para el tiempo: {pada mulanya}, {pada hari ini}.') },
   ],
   notes: [
-    {
-      label: T('Etiquetas de traducción'),
-      text: T(
-        'TB significa Terjemahan Baru, una traducción moderna de la Biblia al indonesio. La redacción exacta puede variar según la edición.',
-      ),
-    },
+    { label: T('La traducción usada'), text: T('Los ejemplos bíblicos del curso vienen de la Terjemahan Baru (TB), la versión más leída en las iglesias de Indonesia.') },
   ],
   examples: [
-    { text: 'Pada mulanya adalah Firman.', gloss: T('Al principio era la Palabra.') },
-    { text: 'Firman itu bersama-sama dengan Allah.', gloss: T('La Palabra estaba con Dios.') },
-    { text: 'Firman itu adalah Allah.', gloss: T('La Palabra era Dios.') },
+    { text: 'Pada mulanya adalah Firman', gloss: T('En el principio era la Palabra.') },
+    { text: 'Firman itu adalah Allah', gloss: T('La Palabra era Dios.') },
+    { text: 'hidup itu adalah terang manusia', gloss: T('La vida era la luz de los hombres.') },
   ],
   tables: [
-    {
-      caption: T('El paralelismo de Juan 1:1'),
-      head: ['Progressão', 'PT', 'ES'],
-      rows: [
-        ['1', T('La Palabra era'), T('con Dios')],
-        ['2', T('La Palabra era'), T('Dios')],
-      ],
-    },
+    { caption: T('Las tres frases de Juan 1:1'), head: [T('Indonesio'), T('Sentido')], rows: [['Pada mulanya adalah Firman', T('en el principio era la Palabra')], ['Firman itu bersama-sama dengan Allah', T('la Palabra estaba con Dios')], ['Firman itu adalah Allah', T('la Palabra era Dios')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué hace {itu} en {Firman itu}?'), options: [T('niega la frase'), T('marca el plural'), T('retoma la Palabra ya citada')], answer: 2, explanation: T('{itu} después del nombre señala lo ya conocido, como nuestro artículo definido.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Pada mulanya adalah ___».'), answer: 'Firman', hint: T('«Palabra», cuando es de Dios.'), explanation: T('Es la primera frase de Juan 1:1.') },
+    { kind: 'choose', prompt: T('¿Quién es el sujeto de {berfirman}?'), options: [T('cualquier persona'), T('solo los profetas'), T('Dios')], answer: 2, explanation: T('{berfirman} se reserva a Dios. Las personas usan {berkata}.') },
+    { kind: 'match', prompt: T('Une la expresión con su sentido.'), pairs: [{ a: 'pada mulanya', b: T('en el principio') }, { a: 'dengan Allah', b: T('con Dios') }, { a: 'menjadi manusia', b: T('hacerse hombre') }], answer: [0, 1, 2], explanation: T('Las tres están en Juan 1.') },
   ],
 };

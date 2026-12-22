@@ -2,100 +2,55 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
-  title: T('Leitura: Pai-Nosso e Salmo 22'),
+  title: T('Leitura: o Pai-Nosso'),
   subtitle: T('Bapa kami yang di sorga'),
   section: T('Leituras'),
-  body: C(`O Pai-Nosso reúne nomes, pronomes, orações relativas, passivas e imperativos. O TB diz {Bapa kami yang di sorga, dikuduskanlah nama-Mu}, ou seja, «Pai nosso que está no céu, seja santificado o teu nome».
+  bibleRef: ['MAT.6.9-13'],
+  body: C(`A oração começa com {Bapa kami yang di sorga}: «Pai nosso que estás no céu». {kami} é o «nosso» que não inclui Deus, e {yang} é o nosso «que».
 
-ANÁLISE
-• {Bapa}: «pai»
-• {kami}: sujeito possessivo «nosso»; a oração inteira exerce o papel de sujeito de {dikuduskanlah}.
-• {yang di sorga}: relativo passivo: «que está no céu».
-• {nama-Mu}: «teu nome»; {Mu} sufixo de segunda pessoa formal/possessivo, que se funde à base.
-• {dikuduskanlah}: {di-} + {kuduskan} + {-lah}; passiva («seja santificado») com valor enfático de ordem.
+## Três pedidos com -lah
 
-Continue: {Datanglah kerajaan-Mu, jadilah kehendak-Mu}. {Datanglah} pode ter valor desiderativo: «venha»; {jadilah} «seja feito». O uso de {kerajaan-Mu} com {datang} gera a imagem bíblica da chegada do reino.
+{dikuduskanlah nama-Mu} «santificado seja o teu nome». {datanglah Kerajaan-Mu} «venha o teu reino». {jadilah kehendak-Mu} «faça-se a tua vontade». Em todos, {-lah} transforma a palavra em pedido solene, e ela vem na frente.
 
-{Berikanlah kami pada hari ini makanan kami yang secukupnya}. {Berikanlah} combina {beri} + {kan} + {lah}; é mais natural que {berilah kami}. O pronome {kami} é o beneficiário; {yang secukupnya} é relativo e significa «que sea suficiente».
+## O -Mu com maiúscula
 
-Em {Ampunilah kami akan kesalahan kami}, {akan} é NOMINALIZADOR postposicional, «de/por». Não é o futuro {akan}. {Kesalahan} significa «erros» ou «dívidas».
+{-mu} colado ao nome é «teu, seu». A maiúscula em {-Mu} mostra que o dono é Deus: {nama-Mu} «teu nome», {Kerajaan-Mu} «teu reino».
 
-No Salmo 22:2, {Allahku, Allahku} = «Meu Deus, meu Deus» ({ku}, primeira pessoa). {Mengapa} introduz uma pergunta: «por quê». {meninggalkan} = {meN- + tinggal + kan} = «abandonar». {Aku} é enfático no registro bíblico.`),
+## Pão e perdão
+
+{Berikanlah kami} «dá-nos» vem de {beri} «dar». {pada hari ini} é «neste dia», «hoje». {makanan} é «comida», de {makan} «comer». Depois, {ampunilah kami akan kesalahan kami}: «perdoa-nos os nossos erros». Aqui {akan} não é futuro: é uma preposição, «quanto a», «de».`),
   vocab: [
-    V('Bapa', 'bapa', 'pai'),
-    V('sorga', 'sorga', 'céu'),
-    V('kuduskan', 'kudus', 'santificar'),
-    V('dikuduskanlah', 'kudus', 'seja santificado!'),
-    V('nama-Mu', 'nama', 'teu nome'),
+    V('Bapa', 'bapa', 'Pai'),
+    V('sorga', 'sorga', 'céu (morada de Deus)'),
+    V('nama', 'nama', 'nome'),
     V('kerajaan', 'raja', 'reino'),
-    V('kehendak', 'hendak', 'vontade, querer'),
-    V('Berikanlah', 'beri', 'dá!'),
-    V('secukupnya', 'cukup', 'que seja suficiente'),
-    V('Ampunilah', 'ampun', 'perdoe!'),
-    V('akan', 'akan', 'de; por (nominalizador)'),
-    V('kesalahan', 'salah', 'erro, dívida'),
-    V('meninggalkan', 'tinggal', 'abandonar'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('O que {-lah} faz em {dikuduskanlah}?'),
-    options: [
-      T('Marca o passado'),
-      T('Dá força de ordem ou desejo à passiva'),
-      T('Cria o plural'),
-      T('Nega o verbo'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: «___lah nama-Mu» = «seja santificado o teu nome».'),
-      answer: 'dikuduskan',
-      hint: T('Começa com di- e contém kata kudus.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em «akan kesalahan», que função tem {akan}?'),
-      options: [T('Futuro'), T('Nominalizador, «de»'), T('Pronome'), T('Negação')],
-      answer: 1,
-    },
+    V('kehendak', 'kehendak', 'vontade'),
+    V('beri', 'beri', 'dar'),
+    V('makanan', 'makan', 'comida'),
+    V('ampunilah', 'ampun', 'perdoa!'),
+    V('kesalahan', 'salah', 'erro, falta'),
+    V('hari', 'hari', 'dia'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'A oração nominal inteira {Bapa kami yang di sorga} é sujeito de {dikuduskanlah}; não leia apenas {kami} como sujeito.',
-      ),
-    },
-    { n: '2', text: T('{-lah} pode criar valor de orden owish ou deseo, mas não cria passado.') },
-    {
-      n: '3',
-      text: T(
-        'TB usa minúsculas para nomes divinos; em texto normal, capitalize {Allah}, {Tuhan} e {Yesus} conforme convenção da edição.',
-      ),
-    },
+    { n: '1', text: T('Verbo + {-lah} no começo da frase é pedido ou ordem solene.') },
+    { n: '2', text: T('{-mu} é «teu»; {-Mu} com maiúscula se refere a Deus.') },
+    { n: '3', text: T('{akan} antes de verbo é futuro; antes de nome é «de», «quanto a».') },
   ],
   notes: [
-    {
-      label: T('Pronúncia'),
-      text: T('{sorga} se pronuncia aproximadamente [ˈsɔrɡa], con vocal velar abierta.'),
-    },
+    { label: T('langit e sorga'), text: T('{langit} é o céu que se vê; {sorga} é a morada de Deus. Hoje também se escreve {surga}.') },
   ],
   examples: [
-    { text: 'Bapa kami yang di sorga.', gloss: T('Pai nosso que está no céu.') },
-    { text: 'Datanglah kerajaan-Mu.', gloss: T('Venha o teu reino.') },
-    { text: 'Ampunilah kami akan kesalahan kami.', gloss: T('Perdoa os nossos débitos.') },
+    { text: 'Bapa kami yang di sorga', gloss: T('Pai nosso que estás no céu') },
+    { text: 'datanglah Kerajaan-Mu', gloss: T('Venha o teu reino.') },
+    { text: 'lepaskanlah kami dari pada yang jahat', gloss: T('Livra-nos do mal.') },
   ],
   tables: [
-    {
-      caption: T('Estruturas do Pai-Nosso'),
-      head: ['Estrutura', 'PT', 'ES'],
-      rows: [
-        ['yang + passiva', T('oração relativa'), '{yang di sorga} = «que está en el cielo»'],
-        ['-Mu', T('posesivo de 2ª pessoa'), '{nama-Mu} = «tu nombre»'],
-        ['akan + N', T('nominalizador'), '{akan kesalahan} = «de los errores»'],
-      ],
-    },
+    { caption: T('Pedidos do Pai-Nosso'), head: [T('Indonésio'), T('Raiz'), T('Sentido')], rows: [['dikuduskanlah', T('kudus (santo)'), T('seja santificado')], ['berikanlah', T('beri (dar)'), T('dá')], ['ampunilah', T('ampun (perdão)'), T('perdoa')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Por que a oração usa {kami} e não {kita}?'), options: [T('porque é mais educado'), T('porque quem ouve é Deus'), T('porque é singular')], answer: 1, explanation: T('{kami} deixa de fora quem ouve, e quem ouve a oração é Deus.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «datanglah ___-Mu» («venha o teu reino»).'), answer: 'Kerajaan', hint: T('Vem de raja, «rei».'), explanation: T('{kerajaan} é «reino», formado de {raja} «rei».') },
+    { kind: 'choose', prompt: T('Em {akan kesalahan kami}, {akan} significa:'), options: [T('vai (futuro)'), T('quanto a'), T('não')], answer: 1, explanation: T('Depois dele vem um nome, {kesalahan}, e não um verbo. Por isso não é futuro.') },
+    { kind: 'match', prompt: T('Ligue a palavra à sua raiz.'), pairs: [{ a: 'makanan', b: 'makan' }, { a: 'kerajaan', b: 'raja' }, { a: 'kesalahan', b: 'salah' }, { a: 'berikanlah', b: 'beri' }], answer: [0, 1, 2, 3], explanation: T('Tirando prefixos e sufixos se acha a raiz, que é o que o dicionário traz.') },
   ],
 };

@@ -2,106 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('Classificadores e quantidade'),
-  subtitle: T('seorang, seekor, sebiji, sebuah'),
+  title: T('Números e classificadores'),
+  subtitle: T('satu, dua, tiga; seorang, seekor, sebuah'),
   section: T('O nome'),
-  body: C(`Ao contar entidades, o indonésio pode inserir um classificador: {tiga orang murid} = «três pessoas [que são] discípulos» = «três discípulos». Ele indica a categoria e não faz flexão de gênero.
+  bibleRef: ['LUK.15.11', 'JHN.3.16'],
+  body: C(`De um a dez: {satu}, {dua}, {tiga}, {empat}, {lima}, {enam}, {tujuh}, {delapan}, {sembilan}, {sepuluh}.
 
-CLASSIFICADORES
-• {orang} pessoas: {seorang murid}, {dua orang guru}.
-• {ekor} animais menores ou domésticos: {seekor domba}, {dua ekor ayam}.
-• {biji} grãos e frutos pequenos: {sebiji sesawi}, {dua biji batu}.
-• {buah} objetos de contorno ou categoria geral: {sebuah roti}, {dua buah bola}. Para instrumentos, prefira {bilah} para uma extensão de paisagem, {gelas} para uma taça e {lembar} para uma folha.
+## O prefixo se-
 
-{se-} + classificador = «um»: {seorang} «uma pessoa», {seekor} «um animal», {sebiji} «um grão», {sebuah} «um objeto». No plural normal, use o número natural: {tiga orang}, {dua ekor}, {tiga biji}; o classificador não é obrigatório.
+{se-} quer dizer «um»: {sepuluh} «dez», {sebelas} «onze», {seratus} «cem», {seribu} «mil». Os outros se montam: {dua belas} «doze», {dua puluh} «vinte», {dua puluh tiga} «vinte e três», {tiga ratus} «trezentos».
 
-{para} + nome pode formar plural definido: {para murid} «os discípulos», {para rasul} «os apóstolos». Em contexto, {murid} pode significar «aluno» ou «discípulo».
+## Contar coisas
 
-{Semua} = «todos/todo»; {semua orang} = «toda a gente». {Banyak} = «muitos», antes do nome: {banyak ikan} «muitos peixes». Para indicar «um do grupo», use as formas estabelecidas {seorang}, {seekor} e {satu}.`),
+Entre o número e o nome costuma entrar uma palavra que diz o tipo de coisa. {orang} é para pessoas, {ekor} «cauda» para animais, {buah} «fruta» para objetos em geral: {tiga orang murid} «três discípulos», {dua ekor domba} «duas ovelhas», {lima buah buku} «cinco livros».
+
+Com «um», {se-} se cola: {seorang}, {seekor}, {sebuah}. Muitas vezes isso equivale ao artigo «um, uma»: {seorang nabi} «um profeta».
+
+## Ordinais
+
+{ke-} faz o ordinal: {kedua} «segundo», {ketiga} «terceiro». «Primeiro» é {pertama}.`),
   vocab: [
-    V('orang', 'orang', 'pessoa; classificador de pessoas'),
-    V('ekor', 'ekor', 'classificador de animais'),
-    V('biji', 'biji', 'classificador de grãos'),
-    V('buah', 'buah', 'classificador geral; fruto'),
-    V('seorang', 'orang', 'uma pessoa'),
-    V('seekor', 'ekor', 'um animal'),
-    V('sebiji', 'biji', 'um grão'),
-    V('sebuah', 'buah', 'um objeto, uma peça'),
-    V('guru', 'guru', 'mestre, professor'),
+    V('satu', 'satu', 'um'),
+    V('dua', 'dua', 'dois'),
+    V('sepuluh', 'puluh', 'dez'),
+    V('seratus', 'ratus', 'cem'),
+    V('seribu', 'ribu', 'mil'),
+    V('seorang', 'orang', 'um, uma (pessoa)'),
+    V('seekor', 'ekor', 'um, uma (animal)'),
+    V('sebuah', 'buah', 'um, uma (objeto)'),
     V('domba', 'domba', 'ovelha'),
-    V('sesawi', 'sesawi', 'mostarda'),
-    V('semua', 'semua', 'todos, todo'),
-    V('banyak', 'banyak', 'muitos'),
-    V('para murid', 'murid', 'os discípulos'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Complete: «seekor ___» = «uma ovelha».'),
-    options: [T('domba'), T('orang'), T('biji'), T('banyak')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: «tiga ___ murid» = «três discípulos».'),
-      answer: 'orang',
-      hint: T('Classificador de pessoas.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual é o mais natural para «muitos peixes»?'),
-      options: [
-        T('banyak ikan'),
-        T('banyak ikan-ikan'),
-        T('semua ikan seekor'),
-        T('banyak seekor ikan'),
-      ],
-      answer: 0,
-    },
+    V('kedua', 'dua', 'segundo'),
+    V('pertama', 'pertama', 'primeiro'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O classificador pode ser omitido: {tiga murid} = «três discípulos» é mais comum que a forma longa.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{seekor} contém {se-} + {ekor}, mas {se-} não aparece como elemento separado em {tiga ekor}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'O plural {ikan} não muda; {banyak ikan} significa «muitos peixes», mesmo sem REDUÇÃO.',
-      ),
-    },
+    { n: '1', text: T('Ordem: número + classificador + nome.') },
+    { n: '2', text: T('Pessoas: {orang}. Animais: {ekor}. Objetos: {buah}.') },
+    { n: '3', text: T('Ordinal: {ke-} + número, menos {pertama} «primeiro».') },
   ],
   notes: [
-    {
-      label: T('Precisão'),
-      text: T(
-        'O classificador {ekor} também pode ser usado irônicamente para pessoas; nesse efeito, o contexto é indispensável.',
-      ),
-    },
+    { label: T('Um classificador de lâminas'), text: T('Há classificadores mais específicos. {bilah} é para lâminas: {sebilah pedang} «uma espada».') },
   ],
   examples: [
-    { text: 'Tiga orang murid membaca.', gloss: T('Três discípulos leem.') },
-    { text: 'Yesus melihat seekor domba.', gloss: T('Jesus vê uma ovelha.') },
-    { text: 'Iman sebesar biji sesawi.', gloss: T('A fé do tamanho de um grão de mostarda.') },
+    { text: 'Ada seorang mempunyai dua anak laki-laki.', gloss: T('Um homem tinha dois filhos.') },
+    { text: 'Ia telah mengaruniakan Anak-Nya yang tunggal', gloss: T('Ele deu o seu Filho único.') },
+    { text: 'Dia punya dua ekor domba.', gloss: T('Ele tem duas ovelhas.') },
   ],
   tables: [
-    {
-      caption: T('Classificadores comuns'),
-      head: ['Classificador', 'Categoria', 'ES'],
-      rows: [
-        ['seorang', T('pessoa'), '{seorang murid}'],
-        ['seekor', T('animal'), '{seekor domba}'],
-        ['sebiji', T('grão/pequeno fruto'), '{sebiji sesawi}'],
-        ['sebuah', T('objeto/peça'), '{sebuah roti}'],
-      ],
-    },
+    { caption: T('Classificadores'), head: [T('Forma'), T('Para'), T('Exemplo')], rows: [['orang', T('pessoas'), 'tiga orang nabi'], ['ekor', T('animais'), 'seekor domba'], ['buah', T('objetos'), 'dua buah rumah']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Como se diz «uma ovelha»?'), options: [T('seorang domba'), T('seekor domba'), T('sebuah domba')], answer: 1, explanation: T('Ovelha é animal, e animais se contam com {ekor}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escreva «cem» em uma palavra: ___'), answer: 'seratus', hint: T('«Um» + «centena».'), explanation: T('{se-} vale «um», e {ratus} é «centena».') },
+    { kind: 'choose', prompt: T('«Segundo» se diz:'), options: [T('dua'), T('kedua'), T('sedua')], answer: 1, explanation: T('O ordinal se forma com {ke-}: {kedua}, {ketiga}, {keempat}.') },
+    { kind: 'match', prompt: T('Ligue o número ao valor.'), pairs: [{ a: 'sebelas', b: '11' }, { a: 'dua puluh', b: '20' }, { a: 'tiga ratus', b: '300' }, { a: 'seribu', b: '1000' }], answer: [0, 1, 2, 3], explanation: T('{belas} faz de 11 a 19, {puluh} as dezenas, {ratus} as centenas.') },
   ],
 };

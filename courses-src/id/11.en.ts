@@ -2,105 +2,55 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 11,
-  title: T('Passive voice: di- and ter-'),
-  subtitle: T('dibaca, tertulis, terjadi'),
-  section: T('Tense and verb'),
-  body: C(`The actional passive foregrounds the object:
+  title: T('The prefix meN-'),
+  subtitle: T('tulis → menulis, pukul → memukul'),
+  section: T('Prefixes and suffixes'),
+  bibleRef: ['GEN.1.1', 'JHN.21.15'],
+  body: C(`{meN-} forms the active verb, the one whose subject does the action: {tulis} "writing, write" gives {menulis} "write". The capital N is not a letter. It warns you that the nasal sound changes with the start of the root.
 
-{di- + baca} → {dibaca} “to be read”;
-{di- + salib + -kan} → {disalibkan} “to be crucified”;
-{di- + buat} → {dibuat} “to be made”;
-{di- + tentang} → {dibahas} “to be discussed.”
+## When the root loses its first letter
 
-Aspect can come from {sudah}, {sedang}, or {akan}: {sudah dibaca}, {sedang dibaca}, {akan dibaca}. The agent {oleh} normally follows: {dibaca oleh murid}. With a pronominal agent, a clitic is used: {kubaca} “read by me,” {kaubaca} “read by you.”
+With {p}, {t}, {k} and {s}, the nasal takes the letter's place: {pukul} becomes {memukul} "hit", {tulis} becomes {menulis}, {kirim} becomes {mengirim} "send", {sapu} becomes {menyapu} "sweep".
 
-{Ter-} expresses a RESULTING STATE, an involuntary condition, capacity, or surface: {tertulis} “to be written” (John 19:19), {terbuka} “to be open,” {tersembunyi} “to be hidden,” {terlihat} “to be visible,” {terangkat} “to be raised.” In Biblical idiom, {terbuka} may suggest an open door.
+## When the root stays whole
 
-{Terjadi} “to happen” is lexicalized and should be learned as a whole; not every ter- form is fully compositional.
+With {b}, use {mem-}: {baca}, {membaca}. With {d}, {c} and {j}, use {men-}: {dengar}, {mendengar} "hear"; {cari}, {mencari} "look for". With a vowel, {g} and {h}, use {meng-}: {ambil}, {mengambil} "take". With {l}, {m}, {n}, {r}, {w} and {y}, just {me-}: {lihat}, {melihat} "see"; {rasa}, {merasa} "feel".
 
-Compare:
-• {Alkitab itu dibaca} = “The Bible is being read” (an action; someone reads it).
-• {Alkitab itu tertulis} = “It is written in the Bible” or “The Bible says” (state/result).
+## In the dictionary
 
-Choose according to the question: if the text receives an action, prefer {dibaca}; if the available information is the point, use {tertulis}.`),
+Look up the root. Faced with {menulis}, think: the nasal n may be hiding a t. The root is {tulis}.`),
   vocab: [
-    V('dibaca', 'baca', 'to be read'),
-    V('dibuat', 'buat', 'to be made'),
-    V('dibahas', 'bahas', 'to be discussed'),
-    V('disalibkan', 'salib', 'to be crucified'),
-    V('tertulis', 'tulis', 'to be written'),
-    V('terbuka', 'buka', 'to be open'),
-    V('tersembunyi', 'sembunyi', 'to be hidden'),
-    V('terlihat', 'lihat', 'to be visible, appear'),
-    V('terjadi', 'jadi', 'to happen, occur'),
-    V('kubaca', 'baca', 'read by me'),
-    V('kaubaca', 'baca', 'read by you'),
-    V('oleh', 'oleh', 'by (agent)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which form means “is written” as a resulting state?'),
-    options: [T('tertulis'), T('dibaca'), T('ditulis'), T('menulis')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: “___ oleh murid” = “is read by the disciple.”'),
-      answer: 'dibaca',
-      hint: T('Use di- + baca.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In “We read the Word,” which passive expresses the action?'),
-      options: [
-        T('Firman dibaca kami'),
-        T('The Word is interpreted'),
-        T('Kami dibaca'),
-        T('Membaca Firman'),
-      ],
-      answer: 0,
-    },
+    V('menulis', 'tulis', 'to write'),
+    V('mengirim', 'kirim', 'to send'),
+    V('memukul', 'pukul', 'to hit'),
+    V('menyapu', 'sapu', 'to sweep'),
+    V('mendengar', 'dengar', 'to hear'),
+    V('mencari', 'cari', 'to look for'),
+    V('mengambil', 'ambil', 'to take'),
+    V('melihat', 'lihat', 'to see'),
+    V('merasa', 'rasa', 'to feel'),
+    V('surat', 'surat', 'letter'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'di- prefers rounded vowels but has allomorphs: di- + -kan → {di-kan}; {di- + baca} → {dibaca}.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{Oleh} introduces the agent, but it also means “mark” in other uses. Do not automatically treat it as the Spanish causal “por.”',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{Ter-} does not simply mean “to be -ed”: it can indicate result, involuntariness, capacity, or a visible surface.',
-      ),
-    },
+    { n: '1', text: T('p, t, k, s drop and the nasal replaces them: {mem-}, {men-}, {meng-}, {meny-}.') },
+    { n: '2', text: T('Before l, m, n, r, w, y the prefix is just {me-}.') },
+    { n: '3', text: T('A verb with {meN-} has a subject that acts.') },
   ],
   notes: [
-    {
-      label: T('Register'),
-      text: T('{Terlihat} can mean “seem/obvious” as well as “be visible.”'),
-    },
+    { label: T('One-syllable roots'), text: T('Very short roots take {menge-}: {cek} "check" gives {mengecek}.') },
   ],
   examples: [
-    { text: 'Surat itu ditulis oleh Petrus.', gloss: T('The letter is written by Peter.') },
-    { text: 'Ia tertulis di atas salib.', gloss: T('It is written above the cross.') },
-    { text: 'Pintu terbuka.', gloss: T('The door is open.') },
+    { text: 'Allah melihat bahwa terang itu baik', gloss: T('God saw that the light was good.') },
+    { text: 'Lalu aku mendengar suara yang nyaring', gloss: T('Then I heard a loud voice.') },
+    { text: 'Paulus menulis surat.', gloss: T('Paul writes a letter.') },
   ],
   tables: [
-    {
-      caption: T('di- and ter-'),
-      head: ['Padrão', 'Valor', 'ES'],
-      rows: [
-        ['di- + V', T('passive action; object foregrounded'), '{dibaca}'],
-        ['ter- + V', T('state/result'), '{tertulis}'],
-      ],
-    },
+    { caption: T('meN- and the start of the root'), head: [T('Start'), T('Prefix'), T('Example')], rows: [[T('p (drops)'), 'mem-', 'pukul → memukul'], [T('t (drops)'), 'men-', 'tulis → menulis'], [T('k (drops)'), 'meng-', 'kirim → mengirim'], [T('s (drops)'), 'meny-', 'sapu → menyapu'], ['b', 'mem-', 'baca → membaca'], ['d, c, j', 'men-', 'dengar → mendengar'], [T('vowel, g, h'), 'meng-', 'ambil → mengambil'], ['l, m, n, r, w, y', 'me-', 'lihat → melihat']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What is the root of {mengirim}?'), options: [T('girim'), T('irim'), T('kirim')], answer: 2, explanation: T('The k drops before {meng-}. That is why the dictionary lists {kirim}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Form the active verb of {tulis}: ___'), answer: 'menulis', hint: T('The t disappears.'), explanation: T('With t, the nasal n takes the consonant\'s place.') },
+    { kind: 'choose', prompt: T('In which root does the first letter NOT drop?'), options: [T('pukul'), T('sapu'), T('baca')], answer: 2, explanation: T('Only p, t, k and s drop. The b of {baca} stays: {membaca}.') },
+    { kind: 'match', prompt: T('Match the root with its active verb.'), pairs: [{ a: 'lihat', b: 'melihat' }, { a: 'ambil', b: 'mengambil' }, { a: 'cari', b: 'mencari' }, { a: 'sapu', b: 'menyapu' }], answer: [0, 1, 2, 3], explanation: T('Each root beginning calls for its own form of the prefix.') },
   ],
 };

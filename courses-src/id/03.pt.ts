@@ -2,169 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  section: T('Tempo e verbo'),
-  title: T('Os verbos essenciais'),
-  subtitle: T(
-    'makan, minum, pergi, datang, lihat, dengar: os verbos que sustentam quase toda frase',
-  ),
-  body: C(`## O verbo que não se conjuga
+  title: T('Verbos do dia a dia'),
+  subtitle: T('makan, minum, pergi, datang, tidur'),
+  section: T('O verbo'),
+  bibleRef: ['JHN.11.35', 'MRK.4.39'],
+  body: C(`Alguns verbos se usam na forma simples, sem prefixo: {makan} «comer», {minum} «beber», {pergi} «ir», {datang} «vir», {tidur} «dormir», {duduk} «sentar», {tahu} «saber», {mau} «querer».
 
-O verbo indonésio não muda de forma para dizer quem fala nem quando. {makan} é «comer» na primeira pessoa e na terceira, no presente e no passado: {saya makan}, {dia makan}, {kemarin dia makan}. O que muda de sentido não está no verbo, está na palavra que o acompanha.
+## Uma forma só
 
-Isso muda o que «verbo essencial» quer dizer. Em português, essencial é o verbo que se conjuga em toda frase. Em indonésio, é o que carrega o sentido e recebe os afixos: {makan} comer, {minum} beber, {pergi} ir, {datang} vir, {lihat} ver, {dengar} ouvir, {tahu} saber, {mau} querer, {ada} haver, {bilang} dizer, {tidur} dormir, {baca} ler, {tulis} escrever, {beri} dar, {ambil} tomar, {kerja} trabalhar cobrem quase tudo o que se diz num capítulo de Evangelho.
+{saya makan} é «eu como», «eu comi» ou «estou comendo». {dia makan} é «ele come» ou «ela comeu». Quem quer deixar o tempo claro acrescenta uma palavra: {kemarin} «ontem», {sekarang} «agora», {besok} «amanhã».
 
-## meN-: o prefixo que muda a voz
+## Dois verbos seguidos
 
-O verbo ganha o prefixo {meN-} quando é ativo e tem objeto: {makan} vira {memakan}, {lihat} vira {melihat}, {dengar} vira {mendengar}, {tulis} vira {menulis}, {baca} vira {membaca}, {beri} vira {memberi}, {ambil} vira {mengambil}. O {N} não é uma letra: é a assimilação ao primeiro som da raiz. Diante de {p}, {t}, {k} e {s} o som cai e a raiz perde a consoante, como em {tulis} e {ambil}.
+{mau}, {bisa} «poder, conseguir» e {harus} «dever» vêm antes do outro verbo, sem nada no meio: {saya mau minum} «quero beber», {dia harus pergi} «ele tem de ir».
 
-Sem {meN-} o verbo fica como está, e a frase muda de voz sem mudar de palavras. {Saya makan nasi} é «eu como arroz»; {nasi itu dimakan} é «esse arroz é comido», com {di-}, que é o {meN-} do passivo.
+## Mandar
 
-## sudah, sedang, akan, belum: onde mora o tempo
-
-Como o verbo não flexiona, o tempo vem de quatro palavras que ficam antes dele. {sudah} marca o acabado: {saya sudah makan}, «eu já comi». {sedang} marca o que está em curso: {saya sedang makan}, «estou comendo». {akan} marca o que vem: {saya akan makan}, «vou comer». E {belum} marca o que ainda não aconteceu: {saya belum makan}, «ainda não comi».
-
-O quarto é o que o português não tem com essa precisão. {belum} não é «não»: é «ainda não», e implica que vai acontecer. {tidak} nega o verbo, {bukan} nega o substantivo, e {belum} nega só o tempo.
-
-## Na Bíblia
-
-João 1:1 abre com {ada}: {Pada mulanya adalah Firman}. {adalah} é {ada} com o sufixo {lah}, e o indonésio diz «havia a Palavra» onde o grego diz {ἦν ὁ λόγος}. O verbo da existência é o mesmo em toda a Bíblia, e é a primeira palavra do versículo.
-
-Marcos 4:39 traz duas ordens sem sujeito e sem tempo: {Diam! Tenanglah!} «Cala-te! Acalma-te!». O indonésio não precisa flexionar para mandar: o verbo fica nu e o {lah} fecha a ordem. E João 3:16 usa {mengaruniakan}, de {karunia} «dádiva», com {meN-} e {-kan}: «deu» no sentido de dar como presente.`),
+O verbo simples já serve de ordem. O sufixo {-lah} suaviza e deixa a frase mais solene: {datanglah} «venha». É a forma preferida da Bíblia.`),
   vocab: [
     V('makan', 'makan', 'comer'),
-    V('memakan', 'makan', 'comer (ativo)'),
     V('minum', 'minum', 'beber'),
     V('pergi', 'pergi', 'ir'),
     V('datang', 'datang', 'vir'),
-    V('lihat', 'lihat', 'ver'),
-    V('melihat', 'lihat', 'ver (ativo)'),
-    V('dengar', 'dengar', 'ouvir'),
-    V('mendengar', 'dengar', 'ouvir (ativo)'),
+    V('tidur', 'tidur', 'dormir'),
+    V('duduk', 'duduk', 'sentar-se'),
     V('tahu', 'tahu', 'saber'),
     V('mau', 'mau', 'querer'),
-    V('ada', 'ada', 'haver, existir'),
-    V('adalah', 'ada', 'é (existencial)'),
-    V('sudah', 'sudah', 'já'),
-    V('sedang', 'sedang', 'estar fazendo'),
-    V('akan', 'akan', 'ir (futuro)'),
-    V('belum', 'belum', 'ainda não'),
-    V('berkata', 'kata', 'dizer'),
-    V('tinggal', 'tinggal', 'morar, ficar'),
+    V('bisa', 'bisa', 'poder, conseguir'),
+    V('harus', 'harus', 'ter de, dever'),
+    V('kemarin', 'kemarin', 'ontem'),
+    V('sekarang', 'sekarang', 'agora'),
+    V('besok', 'besok', 'amanhã'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'O verbo não flexiona: {saya makan}, {dia makan}, {kemarin dia makan} têm a mesma forma.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{meN-} é o ativo com objeto: {makan} → {memakan}, {lihat} → {melihat}, {dengar} → {mendengar}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'Diante de {p}, {t}, {k} e {s} o som do prefixo cai: {tulis} → {menulis}, {ambil} → {mengambil}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        '{sudah} «já», {sedang} «em curso», {akan} «futuro», {belum} «ainda não»: o tempo fica antes do verbo.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T('{belum} não é {tidak}: nega só o tempo, e implica que ainda vai acontecer.'),
-    },
+    { n: '1', text: T('O verbo tem uma forma só para todas as pessoas e tempos.') },
+    { n: '2', text: T('{mau}, {bisa} e {harus} vêm logo antes do verbo principal.') },
+    { n: '3', text: T('Verbo + {-lah} é ordem ou convite solene.') },
   ],
   notes: [
-    {
-      label: T('O ada que não é «ter»'),
-      text: T(
-        '{ada} é existência, não posse. «Eu tenho um livro» é {saya punya buku}, com {punya}, e {ada buku} é só «há um livro». Quem traduz {ada} por «ter» inverte a frase.',
-      ),
-    },
-    {
-      label: T('O imperativo sem forma própria'),
-      text: T(
-        'O indonésio não tem imperativo flexionado: o verbo nu já é ordem, e {lah} reforça. {Diam!} é «cala-te» sem desinência, sem pessoa e sem sujeito.',
-      ),
-    },
+    { label: T('-lah também dá destaque'), text: T('Fora das ordens, {-lah} põe foco na palavra: {menangislah Yesus} é «Jesus chorou», com peso no verbo. Não marca passado.') },
   ],
   examples: [
-    {
-      text: 'Pada mulanya adalah Firman',
-      gloss: T('Jo 1:1 — {adalah} é {ada} com {lah}: a Palavra existia.'),
-    },
-    { text: 'Diam! Tenanglah!', gloss: T('Mc 4:39 — duas ordens sem sujeito nem tempo.') },
-    {
-      text: 'Ia telah mengaruniakan Anak-Nya',
-      gloss: T('Jo 3:16 — {mengaruniakan}, de {karunia}: deu como dádiva.'),
-    },
-    { text: 'saya sudah makan', gloss: T('{sudah} antes do verbo: comi.') },
-    { text: 'saya sedang makan', gloss: T('{sedang} antes do verbo: estou comendo.') },
-    { text: 'saya belum makan', gloss: T('{belum} nega o tempo, não o fato.') },
-    { text: 'nasi itu dimakan', gloss: T('{di-} faz o passivo sem mudar o verbo.') },
-    { text: 'saya punya buku', gloss: T('{punya} é «ter»; {ada} seria «há».') },
-    { text: 'dia menulis surat', gloss: T('{tulis} → {menulis}: o {t} cai diante de {meN-}.') },
+    { text: 'Maka menangislah Yesus.', gloss: T('E Jesus chorou.') },
+    { text: 'Diam! Tenanglah!', gloss: T('Cala-te! Acalma-te!') },
+    { text: 'Saya mau makan sekarang.', gloss: T('Quero comer agora.') },
+    { text: 'Dia tidur kemarin.', gloss: T('Ele dormiu ontem.') },
   ],
   tables: [
-    {
-      caption: T('Os essenciais, com e sem meN-'),
-      head: [T('Raiz'), T('Ativo'), T('Passivo'), T('Sentido')],
-      rows: [
-        [T('{makan}'), '{memakan}', '{dimakan}', T('comer')],
-        [T('{lihat}'), '{melihat}', '{dilihat}', T('ver')],
-        [T('{dengar}'), '{mendengar}', '{didengar}', T('ouvir')],
-        [T('{tulis}'), '{menulis}', '{ditulis}', T('escrever')],
-        [T('{baca}'), '{membaca}', '{dibaca}', T('ler')],
-        [T('{beri}'), '{memberi}', '{diberi}', T('dar')],
-        [T('{ambil}'), '{mengambil}', '{diambil}', T('tomar')],
-      ],
-    },
-    {
-      caption: T('As quatro marcas de tempo'),
-      head: [T('Marca'), T('Sentido'), T('Exemplo')],
-      rows: [
-        [T('{sudah}'), T('acabado'), '{saya sudah makan}'],
-        [T('{sedang}'), T('em curso'), '{saya sedang makan}'],
-        [T('{akan}'), T('futuro'), '{saya akan makan}'],
-        [T('{belum}'), T('ainda não'), '{saya belum makan}'],
-      ],
-    },
+    { caption: T('Antes do verbo'), head: [T('Palavra'), T('Exemplo'), T('Sentido')], rows: [['mau', 'saya mau tidur', T('quero dormir')], ['bisa', 'saya bisa datang', T('posso vir')], ['harus', 'saya harus pergi', T('tenho de ir')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {Pada mulanya adalah Firman}, de que verbo vem {adalah}?'),
-    options: [T('{ada}'), T('{adalah}'), T('{punya}'), T('{makan}')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('«Dia makan kemarin» significa:'), options: [T('ele comeu ontem'), T('ele come agora'), T('ele vai comer amanhã')], answer: 0, explanation: T('O passado vem de {kemarin}; o verbo {makan} não muda.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "Diam! ___!" com a ordem de acalmar (raiz {tenang}).'),
-      answer: 'Tenanglah',
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o verbo ao seu ativo com meN-.'),
-      pairs: [
-        { a: T('{tulis}'), b: T('{menulis}') },
-        { a: T('{lihat}'), b: T('{melihat}') },
-        { a: T('{ambil}'), b: T('{mengambil}') },
-        { a: T('{dengar}'), b: T('{mendengar}') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual marca diz «ainda não, mas vai acontecer»?'),
-      options: [T('{tidak}'), T('{belum}'), T('{bukan}'), T('{sudah}')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Complete com «dever»: «Kamu ___ pergi» («você tem de ir»).'), answer: 'harus', hint: T('Vem antes do verbo principal.'), explanation: T('{harus} vem direto antes de {pergi}, sem outra palavra.') },
+    { kind: 'choose', prompt: T('O que {-lah} faz em {Tenanglah!}?'), options: [T('reforça a ordem'), T('marca o passado'), T('nega o verbo')], answer: 0, explanation: T('{-lah} dá peso e solenidade à ordem. Ele nunca indica passado.') },
+    { kind: 'match', prompt: T('Ligue o verbo ao sentido.'), pairs: [{ a: 'datang', b: T('vir') }, { a: 'pergi', b: T('ir') }, { a: 'duduk', b: T('sentar-se') }, { a: 'tahu', b: T('saber') }], answer: [0, 1, 2, 3], explanation: T('{datang} e {pergi} são opostos: um chega, o outro sai.') },
   ],
 };

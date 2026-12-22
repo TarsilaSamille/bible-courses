@@ -2,102 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
-  title: T('-kan, -i suffixes and reduplication'),
-  subtitle: T('membacakan, mendengarkan, anak-anak'),
+  title: T('Plurals and repetition'),
+  subtitle: T('anak-anak, para murid, tiga anak'),
   section: T('The noun'),
-  body: C(`Prefix-formed verbs can take suffixes that change the participant, direction, or intensity.
+  bibleRef: ['MAT.5.9', 'MAT.28.19'],
+  body: C(`Nouns have no compulsory plural. {murid} can be "disciple" or "disciples".
 
-{-kan} often makes the object a beneficiary: {membaca} “to read” → {membacakan} “to read to someone.” {Memberikan} means “to give”; {menjadikan} “to make something something” or “to consider something as”; {melepaskan} “to release.” Exact sense depends on the root, so learn the full lexical form.
+## Repeating the noun
 
-{-i} mainly occurs with meN- and often marks deliberate, repeated, or intensified action: {mendengar} “to hear” → {mendengarkan} “to listen attentively”; {membaca} → {membaci} “to read in a certain way”; {menaiki} “to climb onto”; {memakai} “to use”; {memenuhi} “to fulfill/fill.”
+To make it clear there are several, repeat the whole word with a hyphen: {murid-murid} "disciples", {anak-anak} "children", {buku-buku} "books". This is called reduplication.
 
-Root reduplication marks plurality or distribution: {buku-buku} “books,” {anak-anak} “children.” In {berjalan-jalan} “to stroll” and {berbicara-bicara} “to converse,” the effect is distributive. For variety, use the full forms {berbagai-bagi} “various” and {mana-mana} “all kinds of.”
+## With a number, no repetition
 
-Comparison: {lebih + adjective + daripada} = “more … than”; {paling + adjective} = “most”; {terbaik} is lexical or elided superlative.`),
+If a number already says how many, the noun stays simple: {tiga anak} "three children", {banyak orang} "many people". Repeating it there is a mistake, and repeating it after {semua} "all" sounds heavy.
+
+## Groups of people
+
+{para} before a noun makes a group of people: {para murid} "the disciples", {para nabi} "the prophets". It works only for people, and it replaces the repetition.
+
+## Other repetitions
+
+With verbs, repetition shows an unhurried or aimless action: {jalan-jalan} "go for a stroll", from {jalan}. And some words are double by nature, such as {kupu-kupu} "butterfly".`),
   vocab: [
-    V('membacakan', 'baca', 'to read to someone'),
-    V('memberikan', 'beri', 'to give'),
-    V('menjadikan', 'jadi', 'to make, consider as'),
-    V('mendengarkan', 'dengar', 'to listen attentively'),
-    V('melepaskan', 'lepas', 'to release'),
-    V('menaiki', 'naik', 'to climb onto, mount'),
-    V('memakai', 'pakai', 'to use, wear'),
-    V('memenuhi', 'penuh', 'to fulfill, fill'),
-    V('buku-buku', 'buku', 'books'),
+    V('murid', 'murid', 'disciple, student'),
+    V('anak', 'anak', 'child'),
     V('anak-anak', 'anak', 'children'),
-    V('berjalan-jalan', 'jalan', 'to stroll'),
-    V('berbagai-bagi', 'berbagai', 'various'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which difference is most accurate?'),
-    options: [
-      T('{mendengar} = hear; {mendengarkan} = listen attentively on purpose'),
-      T('The first is past and the second future'),
-      T('The first is formal and the second informal'),
-      T('They are exact synonyms in this context'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: “tiga anak-___” = “three children.”'),
-      answer: 'anak',
-      hint: T('Repeat the whole root.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('What is the natural structure for “more loving than”?'),
-      options: [T('better than'), T('pada kasih lebih'), T('kasih daripada lebih')],
-      answer: 0,
-    },
+    V('orang', 'orang', 'person'),
+    V('para', 'para', 'the (group of people)'),
+    V('semua', 'semua', 'all'),
+    V('banyak', 'banyak', 'many, much'),
+    V('tiga', 'tiga', 'three'),
+    V('bangsa', 'bangsa', 'people, nation'),
+    V('jalan-jalan', 'jalan', 'to go for a stroll'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Not every root freely accepts -kan and -i. The dictionary and attested usage reveal the structure; do not invent combinations.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Partial reduplication repeats the initial syllable; full reduplication repeats the whole root: {buku-buku} and {anak-anak}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'In {berjalan-jalan} and {berbicara-bicara}, {ber-} also reduplicates, strengthening the distributive value.',
-      ),
-    },
+    { n: '1', text: T('Clear plural: repeat the whole noun with a hyphen.') },
+    { n: '2', text: T('With a number or {banyak}, do not repeat.') },
+    { n: '3', text: T('{para} is only for people and is not combined with repetition.') },
   ],
   notes: [
-    {
-      label: T('Learning tip'),
-      text: T(
-        'Learn each complete verb with an example: {memberikan}, not just {beri}; affixes change meaning.',
-      ),
-    },
+    { label: T('Pronouns'), text: T('{mereka} "they" is already plural, so it is not repeated.') },
   ],
   examples: [
-    { text: 'Ibu membacakan cerita kepada anak.', gloss: T('Mother reads a story to the child.') },
-    {
-      text: 'Saudara mendengarkan Firman.',
-      gloss: T('The brother listens attentively to the Word.'),
-    },
-    { text: 'Allah memberi kasih karunia kepada kita.', gloss: T('God gives us grace.') },
+    { text: 'mereka akan disebut anak-anak Allah', gloss: T('They will be called children of God.') },
+    { text: 'jadikanlah semua bangsa murid-Ku', gloss: T('Make disciples of all nations.') },
+    { text: 'Saya punya tiga anak.', gloss: T('I have three children.') },
   ],
   tables: [
-    {
-      caption: T('Pairs with shifted meaning'),
-      head: ['Base', 'Derivado', 'ES'],
-      rows: [
-        ['mendengar', 'mendengarkan', T('hear × listen attentively')],
-        ['memberi', 'memberikan', T('give something to someone')],
-        ['naik', 'menaiki', T('go up × climb onto something')],
-      ],
-    },
+    { caption: T('How to show the plural'), head: [T('Form'), T('Example'), T('Meaning')], rows: [[T('repetition'), 'buku-buku', T('books')], [T('number'), 'tiga buku', T('three books')], ['para', 'para nabi', T('the prophets')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you say "three children"?'), options: [T('tiga anak'), T('tiga anak-anak'), T('para tiga anak')], answer: 0, explanation: T('The number already shows the plural, so {anak} is not repeated.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write "disciples" by repeating {murid}: ___'), answer: 'murid-murid', hint: T('Use a hyphen.'), explanation: T('The whole word is repeated, with a hyphen in between.') },
+    { kind: 'choose', prompt: T('Where is {para} correct?'), options: [T('para nabi'), T('para buku'), T('para rumah')], answer: 0, explanation: T('{para} only makes groups of people, and books and houses are not people.') },
+    { kind: 'match', prompt: T('Match the phrase with its meaning.'), pairs: [{ a: 'banyak orang', b: T('many people') }, { a: 'semua bangsa', b: T('all nations') }, { a: 'para murid', b: T('the disciples') }], answer: [0, 1, 2], explanation: T('In all three the noun is not repeated.') },
   ],
 };

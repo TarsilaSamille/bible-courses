@@ -2,109 +2,54 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  title: T('Time, aspect, and negation'),
+  title: T('Time and negation'),
   subtitle: T('sudah, sedang, akan, belum; tidak, bukan'),
-  section: T('Tense and verb'),
-  body: C(`Verbs are not conjugated: the verbal event itself may carry no overt time marker. Time and aspect enter through markers.
+  section: T('The verb'),
+  bibleRef: ['JHN.1.14', 'MAT.5.8', 'JHN.19.30'],
+  body: C(`Four words placed before the verb show at what point the action is.
 
-{sudah} presents an event as complete: “it has happened” — {Allah sudah berfirman}. {telah} is formal/Biblical and can carry special emphasis: {Ia telah datang}. {sedang} marks an ongoing process: {Dia sedang berdoa}. {akan} places the event after the reference point: {Ia akan datang}. {belum} means “not yet”: {Ia belum datang}.
+{sudah} says it has already happened: {dia sudah datang} "he has already come". {telah} is the same in written and biblical style. {sedang} says it is happening: {dia sedang berdoa} "he is praying". {akan} points to the future: {dia akan datang} "he will come".
 
-To compare the reference time:
-• {Dia sudah datang} = “he has arrived.”
-• {Dia sedang datang} = “he is coming” (ongoing aspect).
-• {Dia akan datang} = “he will come.”
-• {Dia belum datang} = “he has not arrived yet.”
+## Saying no
 
-Negation
-{tidak} negates verbs and adjectives: {tidak percaya}, {tidak baik}. {bukan} negates or identifies nouns: {Dia bukan nabi} = “He is not a prophet”; {Ini bukan Allah} = “This is not God”. {bukanlah} adds emphasis: “certainly not”.
+{tidak} negates verbs and adjectives: {dia tidak datang} "he did not come", {tidak baik} "not good". {bukan} negates nouns: {dia bukan nabi} "he is not a prophet". Swapping the two is the most common beginner's mistake.
 
-The suffix {-lah} makes the main verb emphatic and in coordinated bipolar clauses also highlights the second element: {Berfirmanlah Allah, jadilah terang}. In {Datanglah!}, it marks an emphatic imperative.`),
+## Not yet
+
+The opposite of {sudah} is {belum} "not yet": {dia belum datang} "he has not come yet". {belum} already contains the negation, so {tidak} is not combined with {sudah}. To the question "have you eaten?" you answer {sudah} or {belum}.`),
   vocab: [
-    V('sudah', 'sudah', 'already; completed event'),
-    V('telah', 'telah', 'already (formal/Biblical)'),
-    V('sedang', 'sedang', 'be ongoing'),
-    V('akan', 'akan', 'will; in the future'),
+    V('sudah', 'sudah', 'already'),
+    V('telah', 'telah', 'already (written, biblical)'),
+    V('sedang', 'sedang', 'to be doing'),
+    V('akan', 'akan', 'will'),
     V('belum', 'belum', 'not yet'),
-    V('tidak', 'tidak', 'not (verb/adjective)'),
-    V('bukan', 'bukan', 'not (noun/identity)'),
-    V('berfirman', 'firman', 'to speak, declare'),
-    V('datang', 'datang', 'to come'),
-    V('berfirmanlah', 'firman', 'speak!; emphatically said'),
-    V('terang', 'terang', 'light, bright'),
-    V('gelap', 'gelap', 'dark, darkness'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('How do you form “he has not arrived yet”?'),
-    options: [
-      T('Dia belum datang'),
-      T('Dia tidak datang'),
-      T('Dia bukan datang'),
-      T('Datang belum dia'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: “Dia ___ berdoa” = “he is praying”.'),
-      answer: 'sedang',
-      hint: T('Ongoing-aspect marker.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence correctly uses {bukan}?'),
-      options: [
-        T('Dia bukan nabi.'),
-        T('Dia tidak nabi.'),
-        T('Bukan dia percaya.'),
-        T('Dia bukan percaya.'),
-      ],
-      answer: 0,
-    },
+    V('tidak', 'tidak', 'not (verb, adjective)'),
+    V('bukan', 'bukan', 'not (noun)'),
+    V('berdoa', 'doa', 'to pray'),
+    V('nabi', 'nabi', 'prophet'),
+    V('selesai', 'selesai', 'finished'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'In neutral sentences, context can supply the time: {Dia datang} may be habitual present or narrative past.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{sudah} and {telah} mark completion; {belum} negates an expected completion and implies a reference time.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Use {tidak} before a verb/adjective; use {bukan} before a noun, pronoun, or to explain identity.',
-      ),
-    },
+    { n: '1', text: T('Verb or adjective: {tidak}. Noun or pronoun: {bukan}.') },
+    { n: '2', text: T('"Not yet" is {belum}, on its own.') },
+    { n: '3', text: T('Time markers come right before the verb.') },
   ],
   notes: [
-    {
-      label: T('Do not confuse'),
-      text: T('{sudah} means “already,” while {belum} means “not yet.”'),
-    },
+    { label: T('Only when needed'), text: T('If the context already gives the time, the marker is unnecessary: {kemarin dia datang} "yesterday he came".') },
   ],
   examples: [
-    { text: 'Allah sudah berfirman.', gloss: T('God has spoken.') },
-    { text: 'Dia sedang berdoa.', gloss: T('He is praying.') },
-    { text: 'Ini bukan Firman.', gloss: T('This is not the Word.') },
-    { text: 'Dia belum percaya.', gloss: T('He has not believed yet.') },
+    { text: 'Firman itu telah menjadi manusia', gloss: T('The Word became man.') },
+    { text: 'mereka akan melihat Allah', gloss: T('They will see God.') },
+    { text: 'Sudah selesai.', gloss: T('It is finished.') },
+    { text: 'Dia belum percaya.', gloss: T('He does not believe yet.') },
   ],
   tables: [
-    {
-      caption: T('Time and aspect markers'),
-      head: ['Marcador', 'PT', 'ES'],
-      rows: [
-        ['sudah', T('already / completed'), '{Dia sudah datang}'],
-        ['sedang', T('ongoing'), '{Dia sedang datang}'],
-        ['akan', T('later than reference'), '{Dia akan datang}'],
-        ['belum', T('not yet'), '{Dia belum datang}'],
-      ],
-    },
+    { caption: T('Before the verb'), head: [T('Word'), T('Meaning'), T('Example')], rows: [['sudah', T('already'), 'dia sudah datang'], ['sedang', T('in progress'), 'dia sedang datang'], ['akan', T('future'), 'dia akan datang'], ['belum', T('not yet'), 'dia belum datang']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you say "he is not a prophet"?'), options: [T('Dia tidak nabi'), T('Dia bukan nabi'), T('Dia belum tidak nabi')], answer: 1, explanation: T('{nabi} is a noun, and nouns are negated with {bukan}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Dia ___ berdoa" ("he is praying").'), answer: 'sedang', hint: T('It marks an action in progress.'), explanation: T('{sedang} shows that the action is taking place at that moment.') },
+    { kind: 'choose', prompt: T('Which is the right way to say "he has not arrived yet"?'), options: [T('Dia tidak sudah datang'), T('Dia belum datang'), T('Dia bukan datang')], answer: 1, explanation: T('{belum} already means "not yet". The combination of {tidak} with {sudah} is not used.') },
+    { kind: 'match', prompt: T('Match the marker with its meaning.'), pairs: [{ a: 'sudah', b: T('already') }, { a: 'akan', b: T('future') }, { a: 'belum', b: T('not yet') }, { a: 'sedang', b: T('in progress') }], answer: [0, 1, 2, 3], explanation: T('All of them go before the verb, which does not change.') },
   ],
 };

@@ -1,0 +1,845 @@
+# O prefixo meN- | The prefix meN- | El prefijo meN-
+~ tulis → menulis, pukul → memukul
+@ afixo
+% GEN.1.1, JHN.21.15
+<pt
+{meN-} forma o verbo ativo, aquele em que o sujeito faz a ação: {tulis} «escrita, escrever» dá {menulis} «escrever». O N maiúsculo não é uma letra. Ele avisa que o som nasal muda conforme o começo da raiz.
+
+## Quando a raiz perde a primeira letra
+
+Com {p}, {t}, {k} e {s}, a nasal entra no lugar da letra: {pukul} vira {memukul} «bater», {tulis} vira {menulis}, {kirim} vira {mengirim} «enviar», {sapu} vira {menyapu} «varrer».
+
+## Quando a raiz fica inteira
+
+Com {b}, usa-se {mem-}: {baca}, {membaca}. Com {d}, {c} e {j}, usa-se {men-}: {dengar}, {mendengar} «ouvir»; {cari}, {mencari} «procurar». Com vogal, {g} e {h}, usa-se {meng-}: {ambil}, {mengambil} «pegar». Com {l}, {m}, {n}, {r}, {w} e {y}, só {me-}: {lihat}, {melihat} «ver»; {rasa}, {merasa} «sentir».
+
+## No dicionário
+
+Procure pela raiz. Diante de {menulis}, pense: a nasal n pode esconder um t. A raiz é {tulis}.
+>
+<en
+{meN-} forms the active verb, the one whose subject does the action: {tulis} "writing, write" gives {menulis} "write". The capital N is not a letter. It warns you that the nasal sound changes with the start of the root.
+
+## When the root loses its first letter
+
+With {p}, {t}, {k} and {s}, the nasal takes the letter's place: {pukul} becomes {memukul} "hit", {tulis} becomes {menulis}, {kirim} becomes {mengirim} "send", {sapu} becomes {menyapu} "sweep".
+
+## When the root stays whole
+
+With {b}, use {mem-}: {baca}, {membaca}. With {d}, {c} and {j}, use {men-}: {dengar}, {mendengar} "hear"; {cari}, {mencari} "look for". With a vowel, {g} and {h}, use {meng-}: {ambil}, {mengambil} "take". With {l}, {m}, {n}, {r}, {w} and {y}, just {me-}: {lihat}, {melihat} "see"; {rasa}, {merasa} "feel".
+
+## In the dictionary
+
+Look up the root. Faced with {menulis}, think: the nasal n may be hiding a t. The root is {tulis}.
+>
+<es
+{meN-} forma el verbo activo, aquel cuyo sujeto hace la acción: {tulis} «escritura, escribir» da {menulis} «escribir». La N mayúscula no es una letra. Avisa que el sonido nasal cambia según el comienzo de la raíz.
+
+## Cuando la raíz pierde la primera letra
+
+Con {p}, {t}, {k} y {s}, la nasal ocupa el lugar de la letra: {pukul} pasa a {memukul} «golpear», {tulis} a {menulis}, {kirim} a {mengirim} «enviar», {sapu} a {menyapu} «barrer».
+
+## Cuando la raíz queda entera
+
+Con {b} se usa {mem-}: {baca}, {membaca}. Con {d}, {c} y {j}, {men-}: {dengar}, {mendengar} «oír»; {cari}, {mencari} «buscar». Con vocal, {g} y {h}, {meng-}: {ambil}, {mengambil} «tomar». Con {l}, {m}, {n}, {r}, {w} e {y}, solo {me-}: {lihat}, {melihat} «ver»; {rasa}, {merasa} «sentir».
+
+## En el diccionario
+
+Busca la raíz. Ante {menulis}, piensa: la nasal n puede esconder una t. La raíz es {tulis}.
+>
+v menulis=tulis: escrever | to write | escribir
+v mengirim=kirim: enviar | to send | enviar
+v memukul=pukul: bater | to hit | golpear
+v menyapu=sapu: varrer | to sweep | barrer
+v mendengar=dengar: ouvir | to hear | oír
+v mencari=cari: procurar | to look for | buscar
+v mengambil=ambil: pegar, tomar | to take | tomar
+v melihat=lihat: ver | to see | ver
+v merasa=rasa: sentir | to feel | sentir
+v surat: carta | letter | carta
+r p, t, k, s caem e a nasal fica no lugar: {mem-}, {men-}, {meng-}, {meny-}. | p, t, k, s drop and the nasal replaces them: {mem-}, {men-}, {meng-}, {meny-}. | p, t, k, s caen y la nasal las sustituye: {mem-}, {men-}, {meng-}, {meny-}.
+r Antes de l, m, n, r, w, y o prefixo é só {me-}. | Before l, m, n, r, w, y the prefix is just {me-}. | Ante l, m, n, r, w, y el prefijo es solo {me-}.
+r Verbo com {meN-} tem sujeito que age. | A verb with {meN-} has a subject that acts. | El verbo con {meN-} tiene un sujeto que actúa.
+n Raízes de uma sílaba | One-syllable roots | Raíces de una sílaba :: Raízes muito curtas recebem {menge-}: {cek} «conferir» dá {mengecek}. | Very short roots take {menge-}: {cek} "check" gives {mengecek}. | Las raíces muy cortas toman {menge-}: {cek} «revisar» da {mengecek}.
+x Allah melihat bahwa terang itu baik [GEN.1.4] :: Deus viu que a luz era boa. | God saw that the light was good. | Vio Dios que la luz era buena.
+x Lalu aku mendengar suara yang nyaring [REV.21.3] :: Então ouvi uma voz forte. | Then I heard a loud voice. | Entonces oí una voz fuerte.
+x Paulus menulis surat. :: Paulo escreve uma carta. | Paul writes a letter. | Pablo escribe una carta.
+t meN- e o começo da raiz | meN- and the start of the root | meN- y el comienzo de la raíz
+h Começo | Start | Comienzo || Prefixo | Prefix | Prefijo || Exemplo | Example | Ejemplo
+- p (cai) | p (drops) | p (cae) || mem- || pukul → memukul
+- t (cai) | t (drops) | t (cae) || men- || tulis → menulis
+- k (cai) | k (drops) | k (cae) || meng- || kirim → mengirim
+- s (cai) | s (drops) | s (cae) || meny- || sapu → menyapu
+- b || mem- || baca → membaca
+- d, c, j || men- || dengar → mendengar
+- vogal, g, h | vowel, g, h | vocal, g, h || meng- || ambil → mengambil
+- l, m, n, r, w, y || me- || lihat → melihat
+? Qual é a raiz de {mengirim}? | What is the root of {mengirim}? | ¿Cuál es la raíz de {mengirim}? :: kirim ;; girim ;; irim :: O k cai diante de {meng-}. Por isso o dicionário traz {kirim}. | The k drops before {meng-}. That is why the dictionary lists {kirim}. | La k cae ante {meng-}. Por eso el diccionario trae {kirim}.
+_ Forme o verbo ativo de {tulis}: ___ | Form the active verb of {tulis}: ___ | Forma el verbo activo de {tulis}: ___ :: menulis :: O t desaparece. | The t disappears. | La t desaparece. :: Com t, a nasal n toma o lugar da consoante. | With t, the nasal n takes the consonant's place. | Con t, la nasal n ocupa el lugar de la consonante.
+? Em qual raiz a primeira letra NÃO cai? | In which root does the first letter NOT drop? | ¿En qué raíz NO cae la primera letra? :: baca ;; pukul ;; sapu :: Só p, t, k e s caem. O b de {baca} fica: {membaca}. | Only p, t, k and s drop. The b of {baca} stays: {membaca}. | Solo caen p, t, k y s. La b de {baca} queda: {membaca}.
+& Ligue a raiz ao verbo ativo. | Match the root with its active verb. | Une la raíz con su verbo activo. :: lihat = melihat ;; ambil = mengambil ;; cari = mencari ;; sapu = menyapu :: Cada começo de raiz pede sua forma do prefixo. | Each root beginning calls for its own form of the prefix. | Cada comienzo de raíz pide su forma del prefijo.
+
+# O prefixo ber- | The prefix ber- | El prefijo ber-
+~ berdoa, berjalan, berkata
+@ afixo
+% PSA.23.4, MAT.6.9
+<pt
+{ber-} forma verbos que não passam a ação a um objeto. Muitas vezes o sentido é «ter» ou «fazer» o que a raiz diz.
+
+## Com nomes
+
+{doa} «oração» dá {berdoa} «orar». {kata} «palavra» dá {berkata} «dizer». {buah} «fruto» dá {berbuah} «dar fruto». {dosa} «pecado» dá {berdosa} «pecar» ou «ser pecador».
+
+## Com ações
+
+{jalan} dá {berjalan} «andar», {diri} dá {berdiri} «ficar de pé», {henti} dá {berhenti} «parar».
+
+## Raízes especiais
+
+O r some quando a raiz começa com r ou tem «er» na primeira sílaba: {kerja} dá {bekerja} «trabalhar». E {ajar} dá {belajar} «estudar, aprender».
+
+## ber- e meN-
+
+Compare {belajar} «aprender» com {mengajar} «ensinar», da mesma raiz. {ber-} fica no sujeito; {meN-} vai até outra pessoa ou coisa.
+>
+<en
+{ber-} forms verbs that do not pass the action on to an object. The meaning is often "have" or "do" what the root says.
+
+## With nouns
+
+{doa} "prayer" gives {berdoa} "pray". {kata} "word" gives {berkata} "say". {buah} "fruit" gives {berbuah} "bear fruit". {dosa} "sin" gives {berdosa} "to sin" or "to be sinful".
+
+## With actions
+
+{jalan} gives {berjalan} "walk", {diri} gives {berdiri} "stand", {henti} gives {berhenti} "stop".
+
+## Special roots
+
+The r disappears when the root begins with r or has "er" in its first syllable: {kerja} gives {bekerja} "work". And {ajar} gives {belajar} "study, learn".
+
+## ber- and meN-
+
+Compare {belajar} "learn" with {mengajar} "teach", from the same root. {ber-} stays with the subject; {meN-} reaches another person or thing.
+>
+<es
+{ber-} forma verbos que no pasan la acción a un objeto. Muchas veces el sentido es «tener» o «hacer» lo que dice la raíz.
+
+## Con nombres
+
+{doa} «oración» da {berdoa} «orar». {kata} «palabra» da {berkata} «decir». {buah} «fruto» da {berbuah} «dar fruto». {dosa} «pecado» da {berdosa} «pecar» o «ser pecador».
+
+## Con acciones
+
+{jalan} da {berjalan} «andar», {diri} da {berdiri} «estar de pie», {henti} da {berhenti} «parar».
+
+## Raíces especiales
+
+La r desaparece cuando la raíz empieza con r o tiene «er» en la primera sílaba: {kerja} da {bekerja} «trabajar». Y {ajar} da {belajar} «estudiar, aprender».
+
+## ber- y meN-
+
+Compara {belajar} «aprender» con {mengajar} «enseñar», de la misma raíz. {ber-} se queda en el sujeto; {meN-} llega a otra persona o cosa.
+>
+v berkata=kata: dizer | to say | decir
+v berjalan=jalan: andar | to walk | andar
+v berdiri=diri: ficar de pé | to stand | estar de pie
+v berhenti=henti: parar | to stop | parar
+v berbuah=buah: dar fruto | to bear fruit | dar fruto
+v berdosa=dosa: pecar | to sin | pecar
+v bekerja=kerja: trabalhar | to work | trabajar
+v belajar=ajar: estudar, aprender | to study, to learn | estudiar, aprender
+v mengajar=ajar: ensinar | to teach | enseñar
+v lembah: vale | valley | valle
+r {ber-} + raiz: verbo sem objeto direto. | {ber-} + root: verb with no direct object. | {ber-} + raíz: verbo sin objeto directo.
+r {ber-} vira {be-} antes de r e em {bekerja}; com {ajar} é {bel-}. | {ber-} becomes {be-} before r and in {bekerja}; with {ajar} it is {bel-}. | {ber-} pasa a {be-} ante r y en {bekerja}; con {ajar} es {bel-}.
+r A pessoa atingida entra com preposição: {berkata kepada dia} «dizer a ele». | The person reached takes a preposition: {berkata kepada dia} "say to him". | La persona alcanzada entra con preposición: {berkata kepada dia} «decirle a él».
+n ber- com roupas e idade | ber- with clothes and age | ber- con ropa y edad :: {ber-} também diz o que alguém traz ou tem: {berbaju putih} «de roupa branca», {berumur dua belas tahun} «ter doze anos». | {ber-} also tells what someone wears or has: {berbaju putih} "dressed in white", {berumur dua belas tahun} "to be twelve years old". | {ber-} también dice lo que alguien lleva o tiene: {berbaju putih} «vestido de blanco», {berumur dua belas tahun} «tener doce años».
+x Sekalipun aku berjalan dalam lembah kekelaman [PSA.23.4] :: Ainda que eu ande pelo vale da sombra | Even though I walk through the dark valley | Aunque ande por el valle de sombra
+x Karena itu berdoalah demikian [MAT.6.9] :: Portanto, orai assim. | Pray, then, like this. | Oren, pues, así.
+x Kami belajar bahasa Indonesia. :: Nós estudamos indonésio. | We study Indonesian. | Estudiamos indonesio.
+t Mesma raiz, dois verbos | Same root, two verbs | Misma raíz, dos verbos
+h Raiz | Root | Raíz || ber- || meN-
+- ajar || belajar (aprender) | belajar (learn) | belajar (aprender) || mengajar (ensinar) | mengajar (teach) | mengajar (enseñar)
+- henti || berhenti (parar) | berhenti (stop) | berhenti (parar) || menghentikan (fazer parar) | menghentikan (make stop) | menghentikan (hacer parar)
+- buah || berbuah (dar fruto) | berbuah (bear fruit) | berbuah (dar fruto) || membuahkan (produzir) | membuahkan (produce) | membuahkan (producir)
+? «O professor ensina» pede qual verbo? | Which verb does "the teacher teaches" need? | ¿Qué verbo pide «el maestro enseña»? :: mengajar ;; belajar ;; berajar :: {mengajar} leva a ação a outra pessoa. {belajar} é o que faz o aluno. | {mengajar} carries the action to someone else. {belajar} is what the student does. | {mengajar} lleva la acción a otra persona. {belajar} es lo que hace el alumno.
+_ Forme «trabalhar» a partir de {kerja}: ___ | Form "work" from {kerja}: ___ | Forma «trabajar» a partir de {kerja}: ___ :: bekerja :: O r do prefixo some. | The prefix loses its r. | La r del prefijo desaparece. :: A primeira sílaba de {kerja} já tem «er», então {ber-} perde o r. | The first syllable of {kerja} already has "er", so {ber-} loses its r. | La primera sílaba de {kerja} ya tiene «er», así que {ber-} pierde la r.
+? {berbuah} significa: | {berbuah} means: | {berbuah} significa: :: dar fruto | to bear fruit | dar fruto ;; colher fruto | to pick fruit | recoger fruto ;; comer fruto | to eat fruit | comer fruto :: {ber-} + nome é, em geral, «ter» ou «produzir» aquilo. | {ber-} + noun usually means "have" or "produce" it. | {ber-} + nombre suele ser «tener» o «producir» eso.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: berdiri = ficar de pé | to stand | estar de pie ;; berhenti = parar | to stop | parar ;; berkata = dizer | to say | decir ;; berdosa = pecar | to sin | pecar :: Nenhum deles pede objeto direto. | None of them takes a direct object. | Ninguno pide objeto directo.
+
+# A voz passiva: di- | The passive: di- | La voz pasiva: di-
+~ dibaca, ditulis oleh, kubaca
+@ verbo
+% JHN.1.3, MAT.7.7, MAT.5.4
+<pt
+O indonésio usa muito mais a passiva do que o português. Troca-se {meN-} por {di-} e a raiz aparece inteira: {membaca} «ler», {dibaca} «ser lido»; {menulis} «escrever», {ditulis} «ser escrito».
+
+## Quem fez
+
+O autor vem depois, com {oleh} «por», que pode faltar: {surat itu ditulis oleh Paulus} «a carta foi escrita por Paulo».
+
+## Quando quem fez é «eu» ou «você»
+
+Aí {di-} não se usa. O pronome vai colado ou logo antes da raiz: {kubaca} «lido por mim», {kaubaca} «lido por ti», {buku itu saya baca} «esse livro, eu li». Em português traduz-se quase sempre pela ativa.
+
+## Por que ela é tão comum
+
+A passiva põe na frente aquilo de que se fala. Na Bíblia, também evita dizer quem age quando é Deus: {mereka akan dihibur} «serão consolados».
+
+Não confunda com {di} «em», que se escreve separado: {di rumah} «em casa».
+>
+<en
+Indonesian uses the passive far more than English. Replace {meN-} with {di-} and the root shows up whole: {membaca} "read", {dibaca} "be read"; {menulis} "write", {ditulis} "be written".
+
+## Who did it
+
+The doer comes later, with {oleh} "by", which may be left out: {surat itu ditulis oleh Paulus} "the letter was written by Paul".
+
+## When the doer is "I" or "you"
+
+Then {di-} is not used. The pronoun is attached to the root or placed right before it: {kubaca} "read by me", {kaubaca} "read by you", {buku itu saya baca} "that book, I read it". English almost always uses the active here.
+
+## Why it is so common
+
+The passive puts first the thing being talked about. In the Bible it also avoids saying who acts when it is God: {mereka akan dihibur} "they will be comforted".
+
+Do not confuse it with {di} "in, at", which is written separately: {di rumah} "at home".
+>
+<es
+El indonesio usa la pasiva mucho más que el español. Se cambia {meN-} por {di-} y la raíz aparece entera: {membaca} «leer», {dibaca} «ser leído»; {menulis} «escribir», {ditulis} «ser escrito».
+
+## Quién lo hizo
+
+El autor va después, con {oleh} «por», que puede faltar: {surat itu ditulis oleh Paulus} «la carta fue escrita por Pablo».
+
+## Cuando el autor es «yo» o «tú»
+
+Entonces no se usa {di-}. El pronombre va unido a la raíz o justo antes: {kubaca} «leído por mí», {kaubaca} «leído por ti», {buku itu saya baca} «ese libro lo leí yo». En español se traduce casi siempre en activa.
+
+## Por qué es tan común
+
+La pasiva pone delante aquello de lo que se habla. En la Biblia también evita decir quién actúa cuando es Dios: {mereka akan dihibur} «serán consolados».
+
+No la confundas con {di} «en», que se escribe separado: {di rumah} «en casa».
+>
+v dibaca=baca: ser lido | to be read | ser leído
+v ditulis=tulis: ser escrito | to be written | ser escrito
+v oleh: por (quem fez) | by (the doer) | por (quien lo hizo)
+v kubaca=baca: lido por mim | read by me | leído por mí
+v dihibur=hibur: ser consolado | to be comforted | ser consolado
+v dijadikan=jadi: ser feito, ser criado | to be made | ser hecho
+v diberikan=beri: ser dado | to be given | ser dado
+v di: em (lugar) | in, at (place) | en (lugar)
+v surat: carta | letter | carta
+r Passiva: {di-} + raiz inteira. | Passive: {di-} + whole root. | Pasiva: {di-} + raíz entera.
+r Com «eu» e «tu»: {ku-} e {kau-} no lugar de {di-}. | With "I" and "you": {ku-} and {kau-} instead of {di-}. | Con «yo» y «tú»: {ku-} y {kau-} en lugar de {di-}.
+r {di-} junto é passiva; {di} separado é «em». | Attached {di-} is passive; separate {di} is "in". | {di-} unido es pasiva; {di} separado es «en».
+n A raiz reaparece | The root comes back | La raíz reaparece :: Na passiva a letra que caiu volta: {menulis}, mas {ditulis}. É um bom jeito de descobrir a raiz. | In the passive the dropped letter returns: {menulis}, but {ditulis}. It is a good way to find the root. | En la pasiva vuelve la letra que cayó: {menulis}, pero {ditulis}. Es una buena manera de hallar la raíz.
+x Segala sesuatu dijadikan oleh Dia [JHN.1.3] :: Todas as coisas foram feitas por ele. | All things were made by him. | Todas las cosas fueron hechas por él.
+x maka akan diberikan kepadamu [MAT.7.7] :: E vos será dado. | And it will be given to you. | Y se os dará.
+x karena mereka akan dihibur [MAT.5.4] :: Porque serão consolados. | For they will be comforted. | Porque serán consolados.
+x Buku itu sudah kubaca. :: Esse livro eu já li. | That book, I have already read. | Ese libro ya lo leí.
+t Ativa e passiva | Active and passive | Activa y pasiva
+h Raiz | Root | Raíz || Ativa | Active | Activa || Passiva | Passive | Pasiva
+- tulis || menulis || ditulis
+- kirim || mengirim || dikirim
+- ambil || mengambil || diambil
+- lihat || melihat || dilihat
+? Qual é a passiva de {mengirim}? | What is the passive of {mengirim}? | ¿Cuál es la pasiva de {mengirim}? :: dikirim ;; dingirim ;; dimengirim :: Tira-se {meN-} e o k da raiz volta: {kirim}, {dikirim}. | Remove {meN-} and the k of the root returns: {kirim}, {dikirim}. | Se quita {meN-} y vuelve la k de la raíz: {kirim}, {dikirim}.
+_ Complete: «Surat itu ditulis ___ Paulus» («a carta foi escrita por Paulo»). | Fill in: "Surat itu ditulis ___ Paulus" ("the letter was written by Paul"). | Completa: «Surat itu ditulis ___ Paulus» («la carta fue escrita por Pablo»). :: oleh :: É o nosso «por». | It is "by". | Es nuestro «por». :: {oleh} apresenta quem praticou a ação na passiva. | {oleh} introduces the doer in the passive. | {oleh} presenta a quien hizo la acción en la pasiva.
+? Em qual frase «di» quer dizer «em»? | In which sentence does "di" mean "in, at"? | ¿En qué frase «di» quiere decir «en»? :: Dia di rumah ;; Surat itu dibaca ;; Pintu itu dibuka :: Separado do que vem depois, {di} é lugar. Junto do verbo, é passiva. | Separate from what follows, {di} is a place word. Joined to a verb, it is passive. | Separado de lo que sigue, {di} es lugar. Unido al verbo, es pasiva.
+& Ligue a ativa à passiva. | Match the active with the passive. | Une la activa con la pasiva. :: memukul = dipukul ;; mencari = dicari ;; menulis = ditulis ;; mendengar = didengar :: Na passiva a raiz sempre aparece completa. | In the passive the root always appears in full. | En la pasiva la raíz siempre aparece completa.
+
+# O prefixo ter- | The prefix ter- | El prefijo ter-
+~ tertulis, terbuka, terbesar
+@ afixo
+% ROM.8.28, 1CO.13.13
+<pt
+{ter-} tem três usos principais, mais um com {tidak}; o contexto separa um do outro.
+
+## O estado que ficou
+
+{tertulis} «está escrito», {terbuka} «está aberto», {terkenal} «conhecido». Aqui não interessa quem fez, só o resultado. Compare: {pintu dibuka} «a porta foi aberta (por alguém)», {pintu terbuka} «a porta está aberta».
+
+## Sem querer
+
+{tertidur} «cair no sono», {terjatuh} «cair sem querer». A ação aconteceu sem intenção.
+
+## O mais
+
+Com adjetivo, {ter-} é o superlativo: {besar} «grande», {terbesar} «o maior»; {baik} «bom», {terbaik} «o melhor». Também se diz {paling besar}, com o mesmo sentido.
+
+## Não conseguir
+
+{tidak ter-} indica o que não se consegue: {tidak terhitung} «incontável», {tidak terlihat} «invisível».
+>
+<en
+{ter-} has three main uses, plus one with {tidak}; the context tells them apart.
+
+## The state that remains
+
+{tertulis} "it is written", {terbuka} "it is open", {terkenal} "well known". Here the doer does not matter, only the result. Compare: {pintu dibuka} "the door was opened (by someone)", {pintu terbuka} "the door is open".
+
+## By accident
+
+{tertidur} "fall asleep", {terjatuh} "fall by accident". The action happened without intention.
+
+## The most
+
+With an adjective, {ter-} is the superlative: {besar} "big", {terbesar} "the biggest"; {baik} "good", {terbaik} "the best". You can also say {paling besar}, with the same meaning.
+
+## Cannot be done
+
+{tidak ter-} shows what cannot be done: {tidak terhitung} "countless", {tidak terlihat} "invisible".
+>
+<es
+{ter-} tiene tres usos principales, más uno con {tidak}; el contexto los distingue.
+
+## El estado que quedó
+
+{tertulis} «está escrito», {terbuka} «está abierto», {terkenal} «conocido». Aquí no importa quién lo hizo, solo el resultado. Compara: {pintu dibuka} «la puerta fue abierta (por alguien)», {pintu terbuka} «la puerta está abierta».
+
+## Sin querer
+
+{tertidur} «quedarse dormido», {terjatuh} «caerse sin querer». La acción ocurrió sin intención.
+
+## El más
+
+Con un adjetivo, {ter-} es el superlativo: {besar} «grande», {terbesar} «el más grande»; {baik} «bueno», {terbaik} «el mejor». También se dice {paling besar}, con el mismo sentido.
+
+## No se puede
+
+{tidak ter-} indica lo que no se puede hacer: {tidak terhitung} «incontable», {tidak terlihat} «invisible».
+>
+v tertulis=tulis: está escrito | it is written | está escrito
+v terbuka=buka: aberto | open | abierto
+v tertidur=tidur: cair no sono | to fall asleep | quedarse dormido
+v terbesar=besar: o maior | the biggest | el más grande
+v terbaik=baik: o melhor | the best | el mejor
+v terpanggil=panggil: chamado | called | llamado
+v paling: o mais | the most | el más
+v terjadi=jadi: acontecer | to happen | suceder
+r {di-} conta a ação; {ter-} mostra o resultado. | {di-} reports the action; {ter-} shows the result. | {di-} cuenta la acción; {ter-} muestra el resultado.
+r {ter-} + adjetivo = «o mais», igual a {paling}. | {ter-} + adjective = "the most", same as {paling}. | {ter-} + adjetivo = «el más», igual que {paling}.
+r {tidak ter-} = o que não se consegue fazer. | {tidak ter-} = what cannot be done. | {tidak ter-} = lo que no se puede hacer.
+n Terjadi | Terjadi | Terjadi :: {terjadi} «acontecer» se aprende como palavra pronta, sem ideia de acaso. | {terjadi} "happen" is best learned as a ready-made word, with no idea of accident. | {terjadi} «suceder» se aprende como palabra hecha, sin idea de casualidad.
+x bagi mereka yang terpanggil [ROM.8.28] :: Para os que são chamados | for those who are called | para los que son llamados
+x yang paling besar di antaranya ialah kasih [1CO.13.13] :: O maior deles é o amor. | The greatest of these is love. | El mayor de ellos es el amor.
+x Pintu itu terbuka. :: A porta está aberta. | The door is open. | La puerta está abierta.
+t Os usos de ter- | The uses of ter- | Los usos de ter-
+h Uso | Use | Uso || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
+- estado | state | estado || tertulis || está escrito | it is written | está escrito
+- sem querer | by accident | sin querer || terjatuh || cair sem querer | fall by accident | caerse sin querer
+- superlativo | superlative | superlativo || terbaik || o melhor | the best | el mejor
+? «Está escrito», falando do texto pronto, é: | "It is written", speaking of the finished text, is: | «Está escrito», hablando del texto ya hecho, es: :: tertulis ;; menulis ;; ditulis oleh :: {ter-} mostra o estado final, sem pensar em quem escreveu. | {ter-} shows the final state, without thinking of who wrote it. | {ter-} muestra el estado final, sin pensar en quién escribió.
+_ Forme «o maior» com {ter-} e {besar}: ___ | Form "the biggest" with {ter-} and {besar}: ___ | Forma «el más grande» con {ter-} y {besar}: ___ :: terbesar :: Junte as duas partes. | Join the two parts. | Une las dos partes. :: Com adjetivo, {ter-} faz o superlativo. | With an adjective, {ter-} makes the superlative. | Con un adjetivo, {ter-} hace el superlativo.
+? {tertidur} indica que a pessoa: | {tertidur} indicates that the person: | {tertidur} indica que la persona: :: dormiu sem querer | fell asleep without meaning to | se durmió sin querer ;; foi dormir cedo | went to bed early | se acostó temprano ;; é a que mais dorme | sleeps the most | es la que más duerme :: Com verbo de ação, {ter-} tira a intenção. | With an action verb, {ter-} removes the intention. | Con un verbo de acción, {ter-} quita la intención.
+& Ligue as formas ao sentido. | Match the forms with their meaning. | Une las formas con su sentido. :: dibuka = foi aberto | was opened | fue abierto ;; terbuka = está aberto | is open | está abierto ;; membuka = abrir | to open | abrir :: A raiz {buka} é uma só; o prefixo muda o ponto de vista. | The root {buka} is the same; the prefix changes the point of view. | La raíz {buka} es una sola; el prefijo cambia el punto de vista.
+
+# Os sufixos -kan e -i | The suffixes -kan and -i | Los sufijos -kan e -i
+~ membersihkan, memberikan, mengasihi
+@ afixo
+% MAT.22.39, JHN.3.16, MAT.5.6
+<pt
+Os dois sufixos trabalham junto com {meN-} ou {di-} e mudam quem ou o que recebe a ação.
+
+## -kan: fazer ficar, fazer acontecer
+
+{bersih} «limpo» dá {membersihkan} «limpar». {hidup} «viver» dá {menghidupkan} «dar vida». {selamat} «salvo» dá {menyelamatkan} «salvar».
+
+## -kan: para alguém
+
+{membeli} «comprar» dá {membelikan} «comprar para»: {ibu membelikan anak buku} «a mãe compra um livro para o filho».
+
+## -i: o alvo é uma pessoa ou lugar
+
+{kasih} «amor» dá {mengasihi} «amar alguém». {datang} dá {mendatangi} «ir até alguém». {naik} «subir» dá {menaiki} «subir em».
+
+## O par
+
+Com «dar»: {memberikan buku kepada dia} põe o livro primeiro; {memberi dia buku} põe a pessoa (aqui o i é da raiz {beri}, não o sufixo). Com «enviar»: {mengirimkan surat} tem a carta como objeto; {mengirimi dia surat} tem a pessoa.
+>
+<en
+Both suffixes work together with {meN-} or {di-} and change who or what receives the action.
+
+## -kan: make it so
+
+{bersih} "clean" gives {membersihkan} "to clean". {hidup} "live" gives {menghidupkan} "give life to". {selamat} "safe" gives {menyelamatkan} "save".
+
+## -kan: for someone
+
+{membeli} "buy" gives {membelikan} "buy for": {ibu membelikan anak buku} "mother buys the child a book".
+
+## -i: the target is a person or place
+
+{kasih} "love" gives {mengasihi} "love someone". {datang} gives {mendatangi} "go up to someone". {naik} "go up" gives {menaiki} "climb onto".
+
+## The pair
+
+With "give": {memberikan buku kepada dia} puts the book first; {memberi dia buku} puts the person first (here the i belongs to the root {beri}; it is not the suffix). With "send": {mengirimkan surat} takes the letter as its object; {mengirimi dia surat} takes the person.
+>
+<es
+Los dos sufijos trabajan junto con {meN-} o {di-} y cambian quién o qué recibe la acción.
+
+## -kan: hacer que sea así
+
+{bersih} «limpio» da {membersihkan} «limpiar». {hidup} «vivir» da {menghidupkan} «dar vida». {selamat} «a salvo» da {menyelamatkan} «salvar».
+
+## -kan: para alguien
+
+{membeli} «comprar» da {membelikan} «comprar para»: {ibu membelikan anak buku} «la madre compra un libro para el hijo».
+
+## -i: la meta es una persona o un lugar
+
+{kasih} «amor» da {mengasihi} «amar a alguien». {datang} da {mendatangi} «ir hasta alguien». {naik} «subir» da {menaiki} «subirse a».
+
+## La pareja
+
+Con «dar»: {memberikan buku kepada dia} pone primero el libro; {memberi dia buku} pone a la persona (aquí la i es de la raíz {beri}, no el sufijo). Con «enviar»: {mengirimkan surat} tiene la carta como objeto; {mengirimi dia surat} tiene a la persona.
+>
+v membersihkan=bersih: limpar | to clean | limpiar
+v menghidupkan=hidup: dar vida | to give life to | dar vida
+v menyelamatkan=selamat: salvar | to save | salvar
+v membelikan=beli: comprar para alguém | to buy for someone | comprar para alguien
+v memberikan=beri: dar (algo) | to give (something) | dar (algo)
+v mengasihi=kasih: amar | to love | amar
+v menaiki=naik: subir em | to climb onto | subirse a
+v mengirimi=kirim: enviar a (alguém) | to send (someone) | enviar a (alguien)
+v kasihilah=kasih: ama! | love! | ¡ama!
+v dipuaskan=puas: ser saciado | to be satisfied | ser saciado
+r {-kan} com adjetivo ou estado = causar esse estado. | {-kan} with an adjective or state = cause that state. | {-kan} con adjetivo o estado = causar ese estado.
+r {-kan} com verbo que já tem objeto pode ser «fazer para alguém»: {membelikan}. | {-kan} with a verb that already has an object can mean "do it for someone": {membelikan}. | {-kan} con un verbo que ya tiene objeto puede ser «hacerlo para alguien»: {membelikan}.
+r {-i} faz da pessoa ou do lugar o objeto direto. | {-i} makes the person or place the direct object. | {-i} hace de la persona o del lugar el objeto directo.
+n Nem toda raiz aceita | Not every root takes them | No toda raíz los acepta :: Use {-kan} e {-i} com os verbos que você já viu. {mendengarkan} «escutar com atenção» tem {-kan}, sem ideia de causa. | Use {-kan} and {-i} with verbs you have already met. {mendengarkan} "listen to" has {-kan} with no idea of causing. | Usa {-kan} e {-i} con los verbos que ya viste. {mendengarkan} «escuchar con atención» tiene {-kan}, sin idea de causa.
+x Kasihilah sesamamu manusia seperti dirimu sendiri. [MAT.22.39] :: Ama o teu próximo como a ti mesmo. | Love your neighbor as yourself. | Ama a tu prójimo como a ti mismo.
+x melainkan untuk menyelamatkannya [JHN.3.17] :: Mas para salvá-lo | but to save it | sino para salvarlo
+x karena mereka akan dipuaskan [MAT.5.6] :: Porque serão saciados. | For they will be satisfied. | Porque serán saciados.
+t -kan e -i com a mesma raiz | -kan and -i with the same root | -kan e -i con la misma raíz
+h Raiz | Root | Raíz || -kan || -i
+- kirim || mengirimkan surat (enviar a carta) | mengirimkan surat (send the letter) | mengirimkan surat (enviar la carta) || mengirimi dia (enviar a ele) | mengirimi dia (send him) | mengirimi dia (enviarle a él)
+- datang || mendatangkan (trazer) | mendatangkan (bring) | mendatangkan (traer) || mendatangi (ir até) | mendatangi (go up to) | mendatangi (ir hasta)
+- naik || menaikkan (levantar) | menaikkan (raise) | menaikkan (levantar) || menaiki (subir em) | menaiki (climb onto) | menaiki (subirse a)
+? {bersih} é «limpo». «Limpar» é: | {bersih} is "clean". "To clean" is: | {bersih} es «limpio». «Limpiar» es: :: membersihkan ;; berbersih ;; terbersih :: {-kan} faz a coisa ficar no estado que o adjetivo diz. | {-kan} brings the thing into the state the adjective names. | {-kan} lleva la cosa al estado que dice el adjetivo.
+_ Forme «amar» com {meN-} + {kasih} + {-i}: ___ | Form "love" with {meN-} + {kasih} + {-i}: ___ | Forma «amar» con {meN-} + {kasih} + {-i}: ___ :: mengasihi :: O k cai. | The k drops. | La k cae. :: {meN-} apaga o k, e {-i} põe a pessoa amada como objeto. | {meN-} removes the k, and {-i} makes the loved person the object. | {meN-} borra la k, y {-i} pone a la persona amada como objeto.
+? «Ibu membelikan anak buku»: para quem é o livro? | "Ibu membelikan anak buku": who is the book for? | «Ibu membelikan anak buku»: ¿para quién es el libro? :: para o filho | for the child | para el hijo ;; para a mãe | for the mother | para la madre ;; para o vendedor | for the seller | para el vendedor :: {-kan} aqui quer dizer «para alguém», e quem vem logo depois do verbo é o beneficiado. | Here {-kan} means "for someone", and whoever follows the verb is the one who benefits. | Aquí {-kan} quiere decir «para alguien», y quien va tras el verbo es el beneficiado.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: menyelamatkan = salvar | to save | salvar ;; menghidupkan = dar vida | to give life | dar vida ;; menaiki = subir em | to climb onto | subirse a ;; mengasihi = amar | to love | amar :: Os dois primeiros causam um estado; os dois últimos têm um alvo. | The first two cause a state; the last two have a target. | Los dos primeros causan un estado; los dos últimos tienen una meta.
+
+# Nomes com ke-…-an, pe- e -an | Nouns with ke-…-an, pe- and -an | Nombres con ke-…-an, pe- y -an
+~ kebenaran, pekerja, makanan
+@ afixo
+% JHN.8.32, JHN.11.25
+<pt
+Quatro moldes fazem nomes a partir de verbos e adjetivos. Quem os reconhece adivinha metade do vocabulário da Bíblia.
+
+## ke-…-an: a ideia
+
+{benar} «verdadeiro» dá {kebenaran} «verdade». {bangkit} «levantar-se» dá {kebangkitan} «ressurreição». {raja} «rei» dá {kerajaan} «reino». {baik} dá {kebaikan} «bondade».
+
+## pe-: quem faz
+
+{kerja} dá {pekerja} «trabalhador». Quando o verbo usa {meN-}, a nasal aparece também aqui: {menulis}, {penulis} «escritor»; {membaca}, {pembaca} «leitor».
+
+## peN-…-an e per-…-an: a ação
+
+{mengampuni} «perdoar» dá {pengampunan} «perdão». {berjanji} «prometer» dá {perjanjian} «promessa, aliança», como em {Perjanjian Baru} «Novo Testamento».
+
+## -an: a coisa
+
+{makan} dá {makanan} «comida», {minum} dá {minuman} «bebida», {tulis} dá {tulisan} «texto escrito».
+>
+<en
+Four patterns turn verbs and adjectives into nouns. If you recognize them you can guess half the vocabulary of the Bible.
+
+## ke-…-an: the idea
+
+{benar} "true" gives {kebenaran} "truth". {bangkit} "rise" gives {kebangkitan} "resurrection". {raja} "king" gives {kerajaan} "kingdom". {baik} gives {kebaikan} "goodness".
+
+## pe-: the doer
+
+{kerja} gives {pekerja} "worker". When the verb uses {meN-}, the nasal shows up here too: {menulis}, {penulis} "writer"; {membaca}, {pembaca} "reader".
+
+## peN-…-an and per-…-an: the action
+
+{mengampuni} "forgive" gives {pengampunan} "forgiveness". {berjanji} "promise" gives {perjanjian} "promise, covenant", as in {Perjanjian Baru} "New Testament".
+
+## -an: the thing
+
+{makan} gives {makanan} "food", {minum} gives {minuman} "drink", {tulis} gives {tulisan} "written text".
+>
+<es
+Cuatro moldes hacen nombres a partir de verbos y adjetivos. Quien los reconoce adivina la mitad del vocabulario de la Biblia.
+
+## ke-…-an: la idea
+
+{benar} «verdadero» da {kebenaran} «verdad». {bangkit} «levantarse» da {kebangkitan} «resurrección». {raja} «rey» da {kerajaan} «reino». {baik} da {kebaikan} «bondad».
+
+## pe-: quien hace
+
+{kerja} da {pekerja} «trabajador». Cuando el verbo usa {meN-}, la nasal aparece también aquí: {menulis}, {penulis} «escritor»; {membaca}, {pembaca} «lector».
+
+## peN-…-an y per-…-an: la acción
+
+{mengampuni} «perdonar» da {pengampunan} «perdón». {berjanji} «prometer» da {perjanjian} «promesa, pacto», como en {Perjanjian Baru} «Nuevo Testamento».
+
+## -an: la cosa
+
+{makan} da {makanan} «comida», {minum} da {minuman} «bebida», {tulis} da {tulisan} «texto escrito».
+>
+v kebenaran=benar: verdade, justiça | truth, righteousness | verdad, justicia
+v kebangkitan=bangkit: ressurreição | resurrection | resurrección
+v kebaikan=baik: bondade, bem | goodness | bondad, bien
+v pekerja=kerja: trabalhador | worker | trabajador
+v penulis=tulis: escritor | writer | escritor
+v pengampunan=ampun: perdão | forgiveness | perdón
+v perjanjian=janji: aliança, testamento | covenant, testament | pacto, testamento
+v minuman=minum: bebida | drink | bebida
+v tulisan=tulis: escrito | writing | escrito
+v raja: rei | king | rey
+r {ke-…-an}: ideia ou qualidade. | {ke-…-an}: idea or quality. | {ke-…-an}: idea o cualidad.
+r {pe-} ou {peN-}: quem faz. | {pe-} or {peN-}: the doer. | {pe-} o {peN-}: quien hace.
+r {-an}: a coisa que resulta. | {-an}: the thing that results. | {-an}: la cosa que resulta.
+n Nem tudo que começa com ke- | Not everything with ke- | No todo lo que empieza con ke- :: O {ke-} de {kedua} «segundo» faz ordinais, e {ke} separado é «para». São três coisas diferentes. | The {ke-} of {kedua} "second" makes ordinals, and separate {ke} is "to". They are three different things. | El {ke-} de {kedua} «segundo» hace ordinales, y {ke} separado es «a». Son tres cosas distintas.
+x dan kebenaran itu akan memerdekakan kamu [JHN.8.32] :: E a verdade vos libertará. | And the truth will set you free. | Y la verdad os hará libres.
+x Akulah kebangkitan dan hidup [JHN.11.25] :: Eu sou a ressurreição e a vida. | I am the resurrection and the life. | Yo soy la resurrección y la vida.
+x Lukas adalah penulis. :: Lucas é escritor. | Luke is a writer. | Lucas es escritor.
+t Da raiz ao nome | From root to noun | De la raíz al nombre
+h Molde | Pattern | Molde || Raiz | Root | Raíz || Nome | Noun | Nombre
+- ke-…-an || benar || kebenaran (verdade) | kebenaran (truth) | kebenaran (verdad)
+- peN- || tulis || penulis (escritor) | penulis (writer) | penulis (escritor)
+- per-…-an || janji || perjanjian (aliança) | perjanjian (covenant) | perjanjian (pacto)
+- -an || makan || makanan (comida) | makanan (food) | makanan (comida)
+? {baca} é «ler». «Leitor» é: | {baca} is "read". "Reader" is: | {baca} es «leer». «Lector» es: :: pembaca ;; bacaan ;; kebacaan :: {peN-} forma quem faz, com a mesma nasal de {membaca}. {bacaan} é o que se lê. | {peN-} forms the doer, with the same nasal as {membaca}. {bacaan} is what you read. | {peN-} forma a quien hace, con la misma nasal de {membaca}. {bacaan} es lo que se lee.
+_ Forme «verdade» a partir de {benar}: ___ | Form "truth" from {benar}: ___ | Forma «verdad» a partir de {benar}: ___ :: kebenaran :: Use ke-…-an. | Use ke-…-an. | Usa ke-…-an. :: {ke-…-an} transforma o adjetivo em ideia. | {ke-…-an} turns the adjective into an idea. | {ke-…-an} convierte el adjetivo en idea.
+? {minuman} é: | {minuman} is: | {minuman} es: :: bebida | a drink | bebida ;; quem bebe | the drinker | quien bebe ;; o ato de beber | the act of drinking | el acto de beber :: {-an} dá a coisa. Quem bebe seria {peminum}. | {-an} gives the thing. The drinker would be {peminum}. | {-an} da la cosa. Quien bebe sería {peminum}.
+& Ligue o nome à raiz. | Match the noun with its root. | Une el nombre con su raíz. :: kebangkitan = bangkit ;; pengampunan = ampun ;; pekerja = kerja ;; tulisan = tulis :: Tire o começo e o fim, e sobra a palavra do dicionário. | Take off the beginning and the end, and the dictionary word is left. | Quita el comienzo y el final, y queda la palabra del diccionario.
+
+# A palavra yang | The word yang | La palabra yang
+~ orang yang percaya, yang baru, yang kedua
+@ frase
+% JHN.3.16, MAT.5.3
+<pt
+{yang} liga um nome à frase que o descreve, como o nosso «que»: {orang yang percaya} «a pessoa que crê».
+
+## Uma forma para tudo
+
+{yang} não muda para gente, coisa, singular ou plural, e vale por «que», «quem» e «o qual».
+
+## Com adjetivo
+
+Um adjetivo só dispensa {yang}: {rumah besar}. Com {yang}, a qualidade ganha destaque e separa uma coisa das outras: {rumah yang besar} «a casa que é grande». Com duas qualidades, ele é quase obrigatório: {suara yang besar dan nyaring}.
+
+## Sem nome antes
+
+Sozinho, {yang} é «o que, aquele que»: {yang baru} «o novo», {yang kedua} «o segundo», {yang percaya} «quem crê».
+
+## O que não pode
+
+A frase depois de {yang} fala do nome como sujeito. Por isso «o livro que eu li» usa a passiva: {buku yang saya baca}, e não a forma com {meN-}.
+>
+<en
+{yang} links a noun to the clause that describes it, like "who", "which" or "that": {orang yang percaya} "the person who believes".
+
+## One form for everything
+
+{yang} does not change for people, things, singular or plural.
+
+## With an adjective
+
+A single adjective does without {yang}: {rumah besar}. With {yang}, the quality stands out and sets one thing apart from others: {rumah yang besar} "the house that is big". With two qualities it is almost compulsory: {suara yang besar dan nyaring}.
+
+## With no noun before it
+
+On its own, {yang} is "the one that": {yang baru} "the new one", {yang kedua} "the second one", {yang percaya} "whoever believes".
+
+## What is not possible
+
+The clause after {yang} treats the noun as its subject. So "the book that I read" uses the passive: {buku yang saya baca}, not the form with {meN-}.
+>
+<es
+{yang} une un nombre con la frase que lo describe, como nuestro «que»: {orang yang percaya} «la persona que cree».
+
+## Una forma para todo
+
+{yang} no cambia para gente, cosa, singular o plural, y vale por «que», «quien» y «el cual».
+
+## Con adjetivo
+
+Un solo adjetivo prescinde de {yang}: {rumah besar}. Con {yang} la cualidad se destaca y separa una cosa de las otras: {rumah yang besar} «la casa que es grande». Con dos cualidades es casi obligatorio: {suara yang besar dan nyaring}.
+
+## Sin nombre delante
+
+Solo, {yang} es «el que, lo que»: {yang baru} «el nuevo», {yang kedua} «el segundo», {yang percaya} «quien cree».
+
+## Lo que no se puede
+
+La frase tras {yang} trata al nombre como sujeto. Por eso «el libro que leí» usa la pasiva: {buku yang saya baca}, y no la forma con {meN-}.
+>
+v yang: que, o que | who, which, that | que, el que
+v percaya: crer | to believe | creer
+v setiap: todo, cada | every, each | todo, cada
+v baru: novo | new | nuevo
+v nyaring: forte, sonoro | loud | fuerte, sonoro
+v miskin: pobre | poor | pobre
+v berbahagialah=bahagia: felizes, bem-aventurados | blessed, happy | dichosos, bienaventurados
+v kekal: eterno | eternal | eterno
+r Nome + {yang} + frase que descreve. | Noun + {yang} + describing clause. | Nombre + {yang} + frase que describe.
+r {yang} sem nome antes = «aquele que», «o que». | {yang} with no noun before it = "the one that". | {yang} sin nombre delante = «el que», «lo que».
+r Se o nome é o objeto da frase, use a passiva depois de {yang}. | If the noun is the object of the clause, use the passive after {yang}. | Si el nombre es el objeto de la frase, usa la pasiva tras {yang}.
+n O ordinal | The ordinal | El ordinal :: «O segundo» é {yang kedua}, com {ke-}. {dua} sem {ke-} é só «dois». | "The second" is {yang kedua}, with {ke-}. {dua} without {ke-} is just "two". | «El segundo» es {yang kedua}, con {ke-}. {dua} sin {ke-} es solo «dos».
+x supaya setiap orang yang percaya kepada-Nya tidak binasa [JHN.3.16] :: Para que todo o que nele crê não pereça | so that everyone who believes in him may not perish | para que todo el que cree en él no se pierda
+x Berbahagialah orang yang membawa damai [MAT.5.9] :: Felizes os que promovem a paz. | Blessed are the peacemakers. | Dichosos los que trabajan por la paz.
+x Buku yang saya baca itu baik. :: O livro que eu li é bom. | The book that I read is good. | El libro que leí es bueno.
+t yang em uso | yang in use | yang en uso
+h Indonésio | Indonesian | Indonesio || Sentido | Meaning | Sentido
+- orang yang miskin || a pessoa que é pobre | the person who is poor | la persona que es pobre
+- yang percaya || quem crê | whoever believes | quien cree
+- hidup yang kekal || a vida eterna | eternal life | la vida eterna
+- buku yang saya baca || o livro que eu li | the book that I read | el libro que leí
+? Como se diz «o livro que eu li»? | How do you say "the book that I read"? | ¿Cómo se dice «el libro que leí»? :: buku yang saya baca ;; buku yang saya membaca ;; yang buku saya baca :: O livro é lido, então a raiz fica sem {meN-}: {saya baca}. | The book is what gets read, so the root goes without {meN-}: {saya baca}. | El libro es lo leído, así que la raíz va sin {meN-}: {saya baca}.
+_ Complete: «hidup ___ kekal» («a vida eterna»). | Fill in: "hidup ___ kekal" ("eternal life"). | Completa: «hidup ___ kekal» («la vida eterna»). :: yang :: Liga o nome à qualidade. | It links the noun to the quality. | Une el nombre con la cualidad. :: {yang} destaca a qualidade: a vida que é eterna. | {yang} highlights the quality: the life that is eternal. | {yang} destaca la cualidad: la vida que es eterna.
+? «O segundo» é: | "The second one" is: | «El segundo» es: :: yang kedua ;; yang dua ;; dua yang :: O ordinal precisa de {ke-}: {kedua}, {ketiga}. | The ordinal needs {ke-}: {kedua}, {ketiga}. | El ordinal necesita {ke-}: {kedua}, {ketiga}.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: yang baru = o novo | the new one | el nuevo ;; yang percaya = quem crê | whoever believes | quien cree ;; setiap orang = cada pessoa | every person | cada persona :: Nas duas primeiras, {yang} faz o papel do nome que falta. | In the first two, {yang} stands in for the missing noun. | En las dos primeras, {yang} hace el papel del nombre que falta.
+
+# Haver, muito e comparar | There is, much and comparing | Haber, mucho y comparar
+~ ada, banyak, lebih … daripada, paling
+@ frase
+% JHN.1.4, JHN.21.15, REV.21.4
+<pt
+{ada} é «haver, existir, estar»: {ada masalah} «há um problema», {dia ada di rumah} «ele está em casa». O contrário é {tidak ada} «não há».
+
+## ada e adalah
+
+Parecem irmãs, mas fazem trabalhos diferentes. {ada} diz que algo existe ou está num lugar. {adalah} liga dois nomes: «A é B». {adalah} se nega com {bukan}.
+
+## Quantidade
+
+{banyak} «muito, muitos», {sedikit} «pouco», {beberapa} «alguns», {semua} e {segala} «todo, todos». Todos vêm antes do nome: {banyak orang}, {beberapa hari}.
+
+## Mais, menos, igual
+
+{lebih besar daripada} «maior que», {kurang besar} «menos grande», {paling besar} «o maior». Para igualdade, {se-} cola no adjetivo: {sebesar rumah} «do tamanho de uma casa». Com «muito» de intensidade, use {sangat} antes ou {sekali} depois: {sangat baik}, {baik sekali}.
+>
+<en
+{ada} is "there is, exist, be somewhere": {ada masalah} "there is a problem", {dia ada di rumah} "he is at home". The opposite is {tidak ada} "there is not".
+
+## ada and adalah
+
+They look like sisters but do different jobs. {ada} says that something exists or is in a place. {adalah} links two nouns: "A is B". {adalah} is negated with {bukan}.
+
+## Quantity
+
+{banyak} "many, much", {sedikit} "few, little", {beberapa} "some", {semua} and {segala} "all". They all come before the noun: {banyak orang}, {beberapa hari}.
+
+## More, less, equal
+
+{lebih besar daripada} "bigger than", {kurang besar} "less big", {paling besar} "the biggest". For equality, {se-} attaches to the adjective: {sebesar rumah} "as big as a house". For "very", use {sangat} before or {sekali} after: {sangat baik}, {baik sekali}.
+>
+<es
+{ada} es «haber, existir, estar»: {ada masalah} «hay un problema», {dia ada di rumah} «él está en casa». Lo contrario es {tidak ada} «no hay».
+
+## ada y adalah
+
+Parecen hermanas, pero hacen trabajos distintos. {ada} dice que algo existe o está en un lugar. {adalah} une dos nombres: «A es B». {adalah} se niega con {bukan}.
+
+## Cantidad
+
+{banyak} «mucho, muchos», {sedikit} «poco», {beberapa} «algunos», {semua} y {segala} «todo, todos». Todos van antes del nombre: {banyak orang}, {beberapa hari}.
+
+## Más, menos, igual
+
+{lebih besar daripada} «más grande que», {kurang besar} «menos grande», {paling besar} «el más grande». Para la igualdad, {se-} se une al adjetivo: {sebesar rumah} «del tamaño de una casa». Para «muy», usa {sangat} antes o {sekali} después: {sangat baik}, {baik sekali}.
+>
+v ada: haver, existir, estar | there is, to exist, to be (somewhere) | haber, existir, estar
+v sedikit: pouco | little, few | poco
+v beberapa: alguns | some | algunos
+v segala: todo, todos | all | todo, todos
+v lebih: mais | more | más
+v daripada: do que | than | que (comparación)
+v kurang: menos | less | menos
+v sangat: muito (antes) | very (before) | muy (antes)
+v sekali: muito (depois) | very (after) | muy (después)
+v masalah: problema | problem | problema
+r {ada} = existe ou está; {adalah} = é, entre nomes. | {ada} = exists or is somewhere; {adalah} = is, between nouns. | {ada} = existe o está; {adalah} = es, entre nombres.
+r «Não há» é sempre {tidak ada}. | "There is not" is always {tidak ada}. | «No hay» es siempre {tidak ada}.
+r Comparar: {lebih} + adjetivo + {daripada}. | Comparing: {lebih} + adjective + {daripada}. | Comparar: {lebih} + adjetivo + {daripada}.
+n Dari pada na Bíblia | Dari pada in the Bible | Dari pada en la Biblia :: A Terjemahan Baru escreve {dari pada} separado. A ortografia atual junta: {daripada}. | The Terjemahan Baru writes {dari pada} as two words. Current spelling joins them: {daripada}. | La Terjemahan Baru escribe {dari pada} separado. La ortografía actual lo une: {daripada}.
+x Dalam Dia ada hidup [JHN.1.4] :: Nele estava a vida. | In him was life. | En él estaba la vida.
+x lebih dari pada mereka ini [JHN.21.15] :: Mais do que estes | more than these | más que estos
+x maut tidak akan ada lagi [REV.21.4] :: Não haverá mais morte. | There will be no more death. | Ya no habrá muerte.
+t Comparar | Comparing | Comparar
+h Grau | Degree | Grado || Forma | Form | Forma || Sentido | Meaning | Sentido
+- mais | more | más || lebih besar daripada || maior que | bigger than | más grande que
+- igual | equal | igual || sebesar || tão grande quanto | as big as | tan grande como
+- o mais | the most | el más || paling besar, terbesar || o maior | the biggest | el más grande
+- muito | very | muy || sangat besar, besar sekali || muito grande | very big | muy grande
+? «Não há pão» começa com: | "There is no bread" begins with: | «No hay pan» empieza con: :: tidak ada ;; bukan ada ;; tidak adalah :: {ada} é verbo, e verbo se nega com {tidak}. | {ada} is a verb, and verbs are negated with {tidak}. | {ada} es verbo, y los verbos se niegan con {tidak}.
+_ Complete: «Langit ___ besar daripada bumi» («o céu é maior que a terra»). | Fill in: "Langit ___ besar daripada bumi" ("the sky is bigger than the earth"). | Completa: «Langit ___ besar daripada bumi» («el cielo es más grande que la tierra»). :: lebih :: «Mais». | "More". | «Más». :: {lebih} vem antes do adjetivo e {daripada} antes do segundo termo. | {lebih} comes before the adjective and {daripada} before the second term. | {lebih} va antes del adjetivo y {daripada} antes del segundo término.
+? Onde está a intensidade em {baik sekali}? | What gives the intensity in {baik sekali}? | ¿Dónde está la intensidad en {baik sekali}? :: em {sekali}, depois do adjetivo | {sekali}, after the adjective | en {sekali}, después del adjetivo ;; em {baik}, antes | {baik}, before | en {baik}, antes ;; não há intensidade | there is none | no hay intensidad :: {sekali} vem depois; {sangat} faz o mesmo papel, mas vem antes. | {sekali} comes after; {sangat} does the same job but comes before. | {sekali} va después; {sangat} hace lo mismo, pero va antes.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: banyak = muitos | many | muchos ;; sedikit = pouco | little, few | poco ;; beberapa = alguns | some | algunos ;; semua = todos | all | todos :: Todas ficam antes do nome. | They all go before the noun. | Todas van antes del nombre.
+
+# Dizer como: o advérbio | Saying how: the adverb | Decir cómo: el adverbio
+~ dengan cepat, perlahan-lahan, sering
+@ frase
+% PRO.3.5, MAT.28.20
+<pt
+O adjetivo já serve de advérbio, sem terminação: {dia berjalan cepat} «ele anda rápido».
+
+## Três maneiras de deixar claro
+
+A mais comum é {dengan} + adjetivo ou nome: {dengan cepat} «com rapidez, rapidamente», {dengan segenap hati} «de todo o coração». A segunda é {secara}, em textos formais: {secara rohani} «espiritualmente». A terceira é repetir: {perlahan-lahan} «devagarinho», {baik-baik} «direitinho».
+
+## Com que frequência
+
+{selalu} «sempre», {sering} «muitas vezes», {kadang-kadang} «às vezes», {jarang} «raramente», {tidak pernah} «nunca». Esses vêm antes do verbo: {dia selalu berdoa} «ele sempre ora».
+
+## Onde fica
+
+O advérbio de modo vai depois do verbo e do objeto. O de frequência, antes. E {hanya} «só» fica logo antes daquilo que limita: {hanya Allah} «só Deus».
+>
+<en
+The adjective already works as an adverb, with no ending: {dia berjalan cepat} "he walks fast".
+
+## Three ways to make it clear
+
+The most common is {dengan} + adjective or noun: {dengan cepat} "quickly", {dengan segenap hati} "with all one's heart". The second is {secara}, in formal texts: {secara rohani} "spiritually". The third is repetition: {perlahan-lahan} "slowly", {baik-baik} "properly".
+
+## How often
+
+{selalu} "always", {sering} "often", {kadang-kadang} "sometimes", {jarang} "rarely", {tidak pernah} "never". These come before the verb: {dia selalu berdoa} "he always prays".
+
+## Where it goes
+
+The adverb of manner goes after the verb and the object. The adverb of frequency goes before. And {hanya} "only" stands right before what it limits: {hanya Allah} "only God".
+>
+<es
+El adjetivo ya sirve de adverbio, sin terminación: {dia berjalan cepat} «él camina rápido».
+
+## Tres maneras de dejarlo claro
+
+La más común es {dengan} + adjetivo o nombre: {dengan cepat} «rápidamente», {dengan segenap hati} «de todo corazón». La segunda es {secara}, en textos formales: {secara rohani} «espiritualmente». La tercera es repetir: {perlahan-lahan} «despacito», {baik-baik} «como es debido».
+
+## Con qué frecuencia
+
+{selalu} «siempre», {sering} «a menudo», {kadang-kadang} «a veces», {jarang} «rara vez», {tidak pernah} «nunca». Estos van antes del verbo: {dia selalu berdoa} «él siempre ora».
+
+## Dónde va
+
+El adverbio de modo va después del verbo y del objeto. El de frecuencia, antes. Y {hanya} «solo» va justo antes de lo que limita: {hanya Allah} «solo Dios».
+>
+v cepat: rápido | fast | rápido
+v dengan cepat=cepat: rapidamente | quickly | rápidamente
+v perlahan-lahan=perlahan: devagar | slowly | despacio
+v selalu: sempre | always | siempre
+v sering: muitas vezes | often | a menudo
+v kadang-kadang=kadang: às vezes | sometimes | a veces
+v jarang: raramente | rarely | rara vez
+v pernah: já alguma vez | ever | alguna vez
+v hanya: só | only | solo
+v segenap: todo, inteiro | whole, all | todo, entero
+r Modo: {dengan} + adjetivo, depois do verbo. | Manner: {dengan} + adjective, after the verb. | Modo: {dengan} + adjetivo, después del verbo.
+r Frequência: antes do verbo. Na Bíblia, {senantiasa} «sempre» também pode vir depois. | Frequency: before the verb. In the Bible, {senantiasa} "always" may also come after. | Frecuencia: antes del verbo. En la Biblia, {senantiasa} «siempre» también puede ir después.
+r «Nunca» é {tidak pernah}. | "Never" is {tidak pernah}. | «Nunca» es {tidak pernah}.
+n Cepatnya não é «rapidamente» | Cepatnya is not "quickly" | Cepatnya no es «rápidamente» :: {cepatnya} é «a rapidez dele» ou «que rápido!». E {secepatnya} é «o mais rápido possível». | {cepatnya} is "its speed" or "how fast!". And {secepatnya} is "as fast as possible". | {cepatnya} es «su rapidez» o «¡qué rápido!». Y {secepatnya} es «lo más rápido posible».
+x Percayalah kepada Tuhan dengan segenap hatimu [PRO.3.5] :: Confia no Senhor de todo o teu coração. | Trust in the Lord with all your heart. | Confía en el Señor con todo tu corazón.
+x Aku menyertai kamu senantiasa [MAT.28.20] :: Estou sempre convosco. | I am with you always. | Yo estoy con vosotros siempre.
+x Dia tidak pernah datang. :: Ele nunca veio. | He never came. | Él nunca vino.
+t Com que frequência | How often | Con qué frecuencia
+h Palavra | Word | Palabra || Sentido | Meaning | Sentido
+- selalu || sempre | always | siempre
+- sering || muitas vezes | often | a menudo
+- kadang-kadang || às vezes | sometimes | a veces
+- jarang || raramente | rarely | rara vez
+- tidak pernah || nunca | never | nunca
+? «Rapidamente» se diz: | "Quickly" is: | «Rápidamente» se dice: :: dengan cepat ;; cepatnya ;; tercepat :: {dengan} + adjetivo faz o advérbio. {tercepat} é «o mais rápido». | {dengan} + adjective makes the adverb. {tercepat} is "the fastest". | {dengan} + adjetivo hace el adverbio. {tercepat} es «el más rápido».
+_ Complete: «Dia ___ berdoa» («ele sempre ora»). | Fill in: "Dia ___ berdoa" ("he always prays"). | Completa: «Dia ___ berdoa» («él siempre ora»). :: selalu :: Frequência máxima. | The highest frequency. | Frecuencia máxima. :: Advérbio de frequência vem antes do verbo. | An adverb of frequency goes before the verb. | El adverbio de frecuencia va antes del verbo.
+? Qual frase diz «ele nunca bebe»? | Which sentence says "he never drinks"? | ¿Qué frase dice «él nunca bebe»? :: Dia tidak pernah minum ;; Dia pernah minum ;; Dia belum minum :: {pernah} é «alguma vez»; com {tidak} vira «nunca». {belum} seria «ainda não». | {pernah} is "ever"; with {tidak} it becomes "never". {belum} would be "not yet". | {pernah} es «alguna vez»; con {tidak} pasa a «nunca». {belum} sería «todavía no».
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: hanya = só | only | solo ;; jarang = raramente | rarely | rara vez ;; perlahan-lahan = devagar | slowly | despacio ;; cepat = rápido | fast | rápido :: {jarang} é o contrário de {sering}; {cepat}, de {perlahan-lahan}. | {jarang} is the opposite of {sering}; {cepat}, of {perlahan-lahan}. | {jarang} es lo contrario de {sering}; {cepat}, de {perlahan-lahan}.
+
+# Ordens, pedidos e proibições | Commands, requests and prohibitions | Órdenes, peticiones y prohibiciones
+~ datanglah, tolong, jangan, janganlah
+@ verbo
+% LUK.2.10, MAT.11.28, MAT.7.7, ROM.12.2
+<pt
+Para mandar, basta o verbo. Verbos com {meN-} perdem o prefixo quando têm objeto: {membaca} vira {baca buku ini!} «leia este livro!». Verbos com {ber-} ficam inteiros: {berdoalah!} «ore!».
+
+## Pedir com educação
+
+{tolong} «por favor» pede ajuda: {tolong buka pintu} «abra a porta, por favor». {silakan} convida: {silakan duduk} «sente-se, por favor». {mari} chama para fazer junto: {mari kita berdoa} «vamos orar».
+
+## Proibir
+
+{jangan} antes do verbo é «não faça»: {jangan takut} «não tenha medo». No tom solene, {-lah} se cola em {jangan}, não no verbo: {janganlah gelisah}.
+
+## tidak ou jangan
+
+{tidak} informa: {dia tidak takut} «ele não tem medo». {jangan} manda: {jangan takut!} «não tema!».
+
+## Deve
+
+{hendaklah} é «que se faça, deve», comum nas cartas do Novo Testamento.
+>
+<en
+To give an order the verb is enough. Verbs with {meN-} lose the prefix when they have an object: {membaca} becomes {baca buku ini!} "read this book!". Verbs with {ber-} stay whole: {berdoalah!} "pray!".
+
+## Asking politely
+
+{tolong} "please" asks for help: {tolong buka pintu} "please open the door". {silakan} invites: {silakan duduk} "please have a seat". {mari} calls people to do something together: {mari kita berdoa} "let us pray".
+
+## Forbidding
+
+{jangan} before the verb is "do not": {jangan takut} "do not be afraid". In solemn style {-lah} attaches to {jangan}, not to the verb: {janganlah gelisah}.
+
+## tidak or jangan
+
+{tidak} informs: {dia tidak takut} "he is not afraid". {jangan} commands: {jangan takut!} "do not fear!".
+
+## Should
+
+{hendaklah} is "let it be done, should", common in the New Testament letters.
+>
+<es
+Para mandar basta el verbo. Los verbos con {meN-} pierden el prefijo cuando tienen objeto: {membaca} pasa a {baca buku ini!} «¡lee este libro!». Los verbos con {ber-} quedan enteros: {berdoalah!} «¡ora!».
+
+## Pedir con cortesía
+
+{tolong} «por favor» pide ayuda: {tolong buka pintu} «abre la puerta, por favor». {silakan} invita: {silakan duduk} «siéntese, por favor». {mari} llama a hacer algo juntos: {mari kita berdoa} «oremos».
+
+## Prohibir
+
+{jangan} antes del verbo es «no hagas»: {jangan takut} «no temas». En tono solemne {-lah} se une a {jangan}, no al verbo: {janganlah gelisah}.
+
+## tidak o jangan
+
+{tidak} informa: {dia tidak takut} «él no tiene miedo». {jangan} manda: {jangan takut!} «¡no temas!».
+
+## Debe
+
+{hendaklah} es «que se haga, debe», común en las cartas del Nuevo Testamento.
+>
+v jangan: não (proibição) | do not | no (prohibición)
+v takut: ter medo | to be afraid | tener miedo
+v tolong: por favor (ajuda) | please (help) | por favor (ayuda)
+v silakan: por favor (convite) | please (invitation) | por favor (invitación)
+v mari: vamos | let us | vamos
+v buka: abrir | to open | abrir
+v hendaklah=hendak: deve, que se faça | should, let it be | debe, que se haga
+v mintalah=minta: pedi! | ask! | ¡pedid!
+v carilah=cari: buscai! | seek! | ¡buscad!
+r Ordem: verbo simples, com ou sem {-lah}. | Command: plain verb, with or without {-lah}. | Orden: verbo simple, con o sin {-lah}.
+r Proibição: {jangan} + verbo; solene, {janganlah} + verbo. | Prohibition: {jangan} + verb; solemn, {janganlah} + verb. | Prohibición: {jangan} + verbo; solemne, {janganlah} + verbo.
+r {tolong} pede ajuda; {silakan} oferece ou convida. | {tolong} asks for help; {silakan} offers or invites. | {tolong} pide ayuda; {silakan} ofrece o invita.
+n Marilah | Marilah | Marilah :: {marilah} é o {mari} da Bíblia: «vinde». Com {kita} depois, é «façamos». | {marilah} is the Bible's {mari}: "come". With {kita} after it, it is "let us". | {marilah} es el {mari} de la Biblia: «venid». Con {kita} detrás, es «hagamos».
+x Jangan takut [LUK.2.10] :: Não tenham medo. | Do not be afraid. | No temáis.
+x Marilah kepada-Ku [MAT.11.28] :: Vinde a mim. | Come to me. | Venid a mí.
+x Janganlah kamu menjadi serupa dengan dunia ini [ROM.12.2] :: Não vos conformeis com este mundo. | Do not be conformed to this world. | No os conforméis a este mundo.
+x Tolong buka pintu. :: Abra a porta, por favor. | Please open the door. | Abre la puerta, por favor.
+t Mandar, pedir, proibir | Command, ask, forbid | Mandar, pedir, prohibir
+h Função | Function | Función || Palavra | Word | Palabra || Exemplo | Example | Ejemplo
+- ordem | command | orden || -lah || datanglah!
+- pedido | request | petición || tolong || tolong baca ini
+- convite | invitation | invitación || silakan || silakan masuk
+- proibição | prohibition | prohibición || jangan || jangan pergi!
+? «Não tenha medo!» é: | "Do not be afraid!" is: | «¡No tengas miedo!» es: :: Jangan takut! ;; Tidak takut! ;; Bukan takut! :: É uma proibição, e proibição pede {jangan}. | It is a prohibition, and that calls for {jangan}. | Es una prohibición, y eso pide {jangan}.
+_ Deixe solene: «___ gelisah» («não vos aflijais»). | Make it solemn: "___ gelisah" ("do not be troubled"). | Hazlo solemne: «___ gelisah» («no os turbéis»). :: Janganlah :: A palavra que proíbe, com a partícula solene. | The word that forbids, with the solemn particle. | La palabra que prohíbe, con la partícula solemne. :: {-lah} se cola à palavra que proíbe, não ao verbo. | {-lah} attaches to the word that forbids, not to the verb. | {-lah} se une a la palabra que prohíbe, no al verbo.
+? Você oferece uma cadeira. Diz: | You are offering a chair. You say: | Ofreces una silla. Dices: :: Silakan duduk ;; Tolong duduk ;; Jangan duduk :: {silakan} convida. {tolong} pareceria um pedido de favor. | {silakan} invites. {tolong} would sound like asking a favor. | {silakan} invita. {tolong} parecería pedir un favor.
+& Ligue a ordem ao sentido. | Match the command with its meaning. | Une la orden con su sentido. :: Mintalah! = Pedi! | Ask! | ¡Pedid! ;; Carilah! = Buscai! | Seek! | ¡Buscad! ;; Pergilah! = Ide! | Go! | ¡Id! ;; Datanglah! = Vinde! | Come! | ¡Venid! :: As duas primeiras abrem Mateus 7:7. | The first two open Matthew 7:7. | Las dos primeras abren Mateo 7:7.

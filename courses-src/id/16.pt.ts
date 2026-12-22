@@ -2,198 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 16,
-  section: T('Partícula'),
-  title: T('Os quantificadores'),
-  subtitle: T('ada, adalah, banyak, semua, lebih, paling: as palavras que mais travam a leitura'),
-  body: C(`## Existir e ser
+  title: T('Nomes com ke-…-an, pe- e -an'),
+  subtitle: T('kebenaran, pekerja, makanan'),
+  section: T('Prefixos e sufixos'),
+  bibleRef: ['JHN.8.32', 'JHN.11.25'],
+  body: C(`Quatro moldes fazem nomes a partir de verbos e adjetivos. Quem os reconhece adivinha metade do vocabulário da Bíblia.
 
-Dois verbos que o português traduz com um, e que não fazem a mesma coisa.
+## ke-…-an: a ideia
 
-{ada} responde {existe?}. {Ada masalah} é «há um problema», {Ada tiga buku di meja} é «há três livros na mesa», {Ada orang di pintu} é «há alguém na porta». O sujeito de {ada} não é identificado: a frase diz que a coisa está ali, e não diz qual é. Por isso {ada} é ao mesmo tempo verbo de existir e quantificador existencial, e é o segundo uso que aparece o tempo todo: {ada} sozinho, no sentido de «algum», é mais natural do que qualquer palavra feita para isso.
+{benar} «verdadeiro» dá {kebenaran} «verdade». {bangkit} «levantar-se» dá {kebangkitan} «ressurreição». {raja} «rei» dá {kerajaan} «reino». {baik} dá {kebaikan} «bondade».
 
-{adalah} responde {o que é?}. {Ini adalah buku} é «isto é um livro», {Buku itu adalah milikku} é «aquele livro é meu». O sujeito é identificado ou classificado, e nunca desaparece: em quase toda frase com {adalah} dá para perguntar «qual?».
+## pe-: quem faz
 
-A confusão entre os dois é o erro mais caro que existe em indonésio para quem lê. Uma frase que o leitor traduz por «é» pode ser {ada} no original, e o resultado é uma Tradução que afirma uma identidade que o texto não afirma.
+{kerja} dá {pekerja} «trabalhador». Quando o verbo usa {meN-}, a nasal aparece também aqui: {menulis}, {penulis} «escritor»; {membaca}, {pembaca} «leitor».
 
-## O teste que separa as duas
+## peN-…-an e per-…-an: a ação
 
-Uma pergunta resolve: **a frase responde a «existe?» ou a «o que é?»**.
+{mengampuni} «perdoar» dá {pengampunan} «perdão». {berjanji} «prometer» dá {perjanjian} «promessa, aliança», como em {Perjanjian Baru} «Novo Testamento».
 
-{Ada buku baru di toko.} Responde «existe?». Há um livro novo, e a frase não diz nada sobre ele além disso. Português: «Há um livro novo na loja».
+## -an: a coisa
 
-{Buku itu adalah buku baru.} Responde «o que é?». Identifica o livro. Português: «Aquele livro é um livro novo».
-
-{Hanya ada satu jalan ke kota.} Responde «existe?». Um caminho, e só um. {Jalannya adalah satu-satunya jalan.} Responde «o que é?».
-
-O par {ada} e {adalah} tem ainda uma assimetria que pega: {ada} pode ser negado por {tidak} ({tidak ada}, «não há») e por {bukan} ({bukan ada}, «não existe»); {adalah} é negado por {bukan} ({bukan benar}, «não é verdadeiro») e por {tidak} em perguntas ({tidak apakah...}). E a resposta a {adalah} negativo é sempre {bukan}, nunca {tidak}: {Ini bukan buku}, não {Ini tidak buku}.
-
-Um caso especial: com pronombre como sujeito, {adalah} às vezes cai na fala corrente. {Saya murid} «sou estudante» é coloquial e enfático; {Saya adalah murid} é a forma completa e é a que aparece nos textos.
-
-## Quantificadores: quanto, qual, o mais
-
-O grupo inteiro responde a perguntas diferentes, e o lugar dele é o mesmo: antes do substantivo.
-
-{banyak} é o mais comum e significa «muitos». {sedikit} é o oposto, «poucos», e com substantivos contáveis significa «poucos» e não «pequeno». {beberapa} é «alguns», normalmente entre dois e quatro, e é mais formal que {sedikit}. {semua} é «todos», {seluruh} é «todo, inteiro», e os dois se distinguem pouco na prática.
-
-{cukup} é «o bastante», e pode vir antes do nome ({cukup waktu} «tempo bastante») ou depois do verbo ({sudah cukup} «já chega»). {agak} é «um pouco», {banyak} com verbo é «muito»: {banyak bekerja} «trabalha muito».
-
-A parte que o português resolve com flexão é a comparação. **{lebih} mais adjetivo é o comparativo, {paling} mais adjetivo é o superlativo.** {lebih besar} «maior», {paling besar} «o maior», {kurang baik} «pior», {sebanyak} «tanto quanto».
-
-O superlativo de {paling} não se traduz por «mais»: é a mesma palavra com sentido de grau máximo, e quem escreve {yang paling lebih baik} repetiu o grau duas vezes.
-
-E há um quantificador que não quantifica nada: {itu}, que já apareceu como demonstrativo. {buku itu} é «aquele livro», não «o livro todo».
-
-## O que existe no mundo
-
-{1 João 2:15} é um versículo feito quase só de quantificadores, e por isso é um bom teste de leitura: a TB pede que o leitor não ame {dunia} nem {apa yang ada di dalam dunia}, e o segundo {yang} é a nominalização do verbo {ada}.
-
-O contraste está em {ada}, e é um contraste de escopo. O versículo fala de duas coisas: o que existe e o que está dentro disso. O português resolve com «o mundo e tudo o que nele há», que é uma construção pesada que parece um romance. O indonésio repete a mesma palavra: {dunia}, e depois {apa yang ada di dalam dunia}. O leitor que conhece {ada} como «ser» vai ler «o mundo e o que está no mundo», que é o mesmo sentido com uma ligação errada; o leitor que conhece {ada} como «haver» chega lá sem esforço.
-
-É esse o motivo de a lição existir. Um par de palavras decide se a pessoa entende um versículo, e ninguém ensina o par por ele ser pequeno.`),
+{makan} dá {makanan} «comida», {minum} dá {minuman} «bebida», {tulis} dá {tulisan} «texto escrito».`),
   vocab: [
-    V('ada', 'ada', 'haver, existir; alguns'),
-    V('adalah', 'adalah', 'ser, é (identifica)'),
-    V('banyak', 'banyak', 'muitos; muito'),
-    V('sedikit', 'sedikit', 'poucos; pouco'),
-    V('beberapa', 'beberapa', 'alguns'),
-    V('semua', 'semua', 'todos'),
-    V('seluruh', 'seluruh', 'todo, inteiro'),
-    V('cukup', 'cukup', 'o bastante'),
-    V('agak', 'agak', 'um pouco'),
-    V('lebih', 'lebih', 'mais (comparativo)'),
-    V('paling', 'paling', 'o mais (superlativo)'),
-    V('kurang', 'kurang', 'menos; pior'),
-    V('masalah', 'masalah', 'problema'),
-    V('toko', 'toko', 'loja'),
-    V('dunia', 'dunia', 'mundo'),
-    V('bukan', 'bukan', 'não (verbo de cópula e de nome)'),
-    V('tidak', 'tidak', 'não (verbo)'),
+    V('kebenaran', 'benar', 'verdade, justiça'),
+    V('kebangkitan', 'bangkit', 'ressurreição'),
+    V('kebaikan', 'baik', 'bondade, bem'),
+    V('pekerja', 'kerja', 'trabalhador'),
+    V('penulis', 'tulis', 'escritor'),
+    V('pengampunan', 'ampun', 'perdão'),
+    V('perjanjian', 'janji', 'aliança, testamento'),
+    V('minuman', 'minum', 'bebida'),
+    V('tulisan', 'tulis', 'escrito'),
+    V('raja', 'raja', 'rei'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{ada} responde «existe?»; {adalah} responde «o que é?». O sujeito de {ada} não é identificado.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'O singular de {ada} no sentido de «algum» é {ada} sozinho; {adanya} é a forma nominalizada.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'A resposta a {adalah} negativo é sempre {bukan}: {ini bukan buku}, nunca {ini tidak buku}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{lebih} mais adjetivo é comparativo e {paling} mais adjetivo é superlativo; {kurang} é «menos» e «pior».',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Quantificadores como {banyak}, {sedikit}, {semua} e {cukup} vêm antes do substantivo.',
-      ),
-    },
+    { n: '1', text: T('{ke-…-an}: ideia ou qualidade.') },
+    { n: '2', text: T('{pe-} ou {peN-}: quem faz.') },
+    { n: '3', text: T('{-an}: a coisa que resulta.') },
   ],
   notes: [
-    {
-      label: T('Ter e existir'),
-      text: T(
-        'Em português «ter» e «haver» quase se fundiram. Em indonésio não: existir é {ada}, ter é {punya} ou {milik}. {Saya punya rumah} é «tenho uma casa», {ada rumah} é «há uma casa». Confundir os dois inverte a direção da posse.',
-      ),
-    },
-    {
-      label: T('O escopo de ada'),
-      text: T(
-        '{ada} cobre a frase inteira como quantificador existencial, e é por isso que o escopo dele é amplo: {ada yang benar} é «há algo certo», não «existe o que é verdadeiro» em sentido restrito.',
-      ),
-    },
+    { label: T('Nem tudo que começa com ke-'), text: T('O {ke-} de {kedua} «segundo» faz ordinais, e {ke} separado é «para». São três coisas diferentes.') },
   ],
   examples: [
-    { text: 'Ada masalah besar di sini.', gloss: T('Há um grande problema aqui.') },
-    { text: 'Ada tiga buku di meja.', gloss: T('Há três livros na mesa.') },
-    { text: 'Buku itu adalah buku baru.', gloss: T('Aquele livro é um livro novo.') },
-    { text: 'Ini bukan buku.', gloss: T('Isto não é um livro.') },
-    { text: 'Banyak orang datang hari itu.', gloss: T('Muitas pessoas vieram naquele dia.') },
-    { text: 'Sedikit waktu tersisa.', gloss: T('Resta pouco tempo.') },
-    { text: 'Semua kitab kudus.', gloss: T('Toda a Escritura.') },
-    { text: 'Rumah ini lebih besar dari itu.', gloss: T('Esta casa es maior que aquela.') },
-    { text: 'Inilah yang paling penting.', gloss: T('Esto es lo más importante.') },
-    { text: 'Hanya ada satu jalan ke kota.', gloss: T('Há apenas un camino hacia la ciudad.') },
+    { text: 'dan kebenaran itu akan memerdekakan kamu', gloss: T('E a verdade vos libertará.') },
+    { text: 'Akulah kebangkitan dan hidup', gloss: T('Eu sou a ressurreição e a vida.') },
+    { text: 'Lukas adalah penulis.', gloss: T('Lucas é escritor.') },
   ],
   tables: [
-    {
-      caption: T('O teste entre ada dan adalah'),
-      head: ['Pergunta', 'Verbo', 'Frase', 'Leia como'],
-      rows: [
-        ['existe?', 'ada', 'Ada masalah di sini.', 'Há um problema aqui'],
-        ['existe?', 'ada', 'Ada orang di pintu.', 'Há alguém na porta'],
-        ['existe?', 'ada', 'Ada tiga buku.', 'Há três livros'],
-        ['o que é?', 'adalah', 'Ini adalah buku.', 'Isto é um livro'],
-        ['o que é?', 'adalah', 'Buku itu milikku.', 'Aquele livro é meu'],
-        ['o que é?', 'adalah', 'Dia adalah guru.', 'Ele é professor'],
-      ],
-    },
-    {
-      caption: T('Os quantificadores e o que respondem'),
-      head: ['Palavra', 'Pergunta', 'Exemplo', 'Leia como'],
-      rows: [
-        ['ada', 'existe?', 'ada masalah', 'há um problema'],
-        ['banyak', 'quanto?', 'banyak buku', 'muitos livros'],
-        ['sedikit', 'quanto?', 'sedikit waktu', 'pouco tempo'],
-        ['beberapa', 'quanto?', 'beberapa hari', 'algunos días'],
-        ['semua', 'qual?', 'semua orang', 'toda la gente'],
-        ['cukup', 'quanto basta?', 'cukup waktu', 'tiempo bastante'],
-        ['lebih', 'comparação', 'lebih besar', 'mayor'],
-        ['paling', 'grau máximo', 'paling besar', 'el mayor'],
-      ],
-    },
+    { caption: T('Da raiz ao nome'), head: [T('Molde'), T('Raiz'), T('Nome')], rows: [['ke-…-an', 'benar', T('kebenaran (verdade)')], ['peN-', 'tulis', T('penulis (escritor)')], ['per-…-an', 'janji', T('perjanjian (aliança)')], ['-an', 'makan', T('makanan (comida)')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {Ada dua orang di depan pintu}, quantos são e o que a frase afirma?'),
-    options: [
-      T('dois; que duas pessoas estão lá'),
-      T('dois; que a porta é azul'),
-      T('não se sabe; que há alguém'),
-      T('dois; que são irmãos'),
-    ],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('{baca} é «ler». «Leitor» é:'), options: [T('bacaan'), T('pembaca'), T('kebacaan')], answer: 1, explanation: T('{peN-} forma quem faz, com a mesma nasal de {membaca}. {bacaan} é o que se lê.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Preencha o verbo de identificação: «Isto é um livro» = Ini ___ buku.'),
-      answer: 'adalah',
-      hint: T('O verbo que responde «o que é?».'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Como se diz «a mais importante de todas»?'),
-      options: [
-        T('paling penting dari semua'),
-        T('lebih penting'),
-        T('paling lebih penting'),
-        T('lebih paling penting'),
-      ],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o quantificador ao seu valor'),
-      pairs: [
-        { a: T('{ada}'), b: T('existe') },
-        { a: T('{semua}'), b: T('todo') },
-        { a: T('{lebih besar}'), b: T('maior') },
-        { a: T('{paling besar}'), b: T('o maior') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Forme «verdade» a partir de {benar}: ___'), answer: 'kebenaran', hint: T('Use ke-…-an.'), explanation: T('{ke-…-an} transforma o adjetivo em ideia.') },
+    { kind: 'choose', prompt: T('{minuman} é:'), options: [T('quem bebe'), T('bebida'), T('o ato de beber')], answer: 1, explanation: T('{-an} dá a coisa. Quem bebe seria {peminum}.') },
+    { kind: 'match', prompt: T('Ligue o nome à raiz.'), pairs: [{ a: 'kebangkitan', b: 'bangkit' }, { a: 'pengampunan', b: 'ampun' }, { a: 'pekerja', b: 'kerja' }, { a: 'tulisan', b: 'tulis' }], answer: [0, 1, 2, 3], explanation: T('Tire o começo e o fim, e sobra a palavra do dicionário.') },
   ],
 };

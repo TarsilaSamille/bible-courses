@@ -1,0 +1,910 @@
+# Horas, dias e datas | Hours, days and dates | Horas, días y fechas
+~ hari Minggu, pukul tujuh, tahun 2026
+@ frase
+% GEN.1.5, LUK.2.11
+<pt
+Os dias da semana levam {hari} na frente: {hari Senin} «segunda», {hari Selasa} «terça», {hari Rabu} «quarta», {hari Kamis} «quinta», {hari Jumat} «sexta», {hari Sabtu} «sábado», {hari Minggu} «domingo». {Minggu} vem do português «domingo».
+
+## Horas
+
+{pukul} ou {jam} diz a hora: {pukul tujuh pagi} «sete da manhã». O dia se divide em {pagi} «manhã», {siang} «meio do dia», {sore} «fim da tarde» e {malam} «noite». As saudações usam as mesmas palavras: {selamat pagi}, {selamat malam}.
+
+## Duração ou relógio
+
+A ordem muda o sentido: {jam dua} «duas horas (no relógio)», {dua jam} «duas horas (de duração)».
+
+## Datas
+
+Dia, mês, ano: {tanggal 25 Desember 2026}. Para o tempo passado, {yang lalu}: {dua tahun yang lalu} «há dois anos». Para o que vem, {depan}: {minggu depan} «semana que vem». Com minúscula, {minggu} é «semana».
+>
+<en
+The days of the week take {hari} in front: {hari Senin} "Monday", {hari Selasa} "Tuesday", {hari Rabu} "Wednesday", {hari Kamis} "Thursday", {hari Jumat} "Friday", {hari Sabtu} "Saturday", {hari Minggu} "Sunday". {Minggu} comes from the Portuguese "domingo".
+
+## Hours
+
+{pukul} or {jam} gives the hour: {pukul tujuh pagi} "seven in the morning". The day is divided into {pagi} "morning", {siang} "midday", {sore} "late afternoon" and {malam} "night". Greetings use the same words: {selamat pagi}, {selamat malam}.
+
+## Duration or clock
+
+Word order changes the meaning: {jam dua} "two o'clock", {dua jam} "two hours".
+
+## Dates
+
+Day, month, year: {tanggal 25 Desember 2026}. For the past, {yang lalu}: {dua tahun yang lalu} "two years ago". For what is coming, {depan}: {minggu depan} "next week". In lower case, {minggu} is "week".
+>
+<es
+Los días de la semana llevan {hari} delante: {hari Senin} «lunes», {hari Selasa} «martes», {hari Rabu} «miércoles», {hari Kamis} «jueves», {hari Jumat} «viernes», {hari Sabtu} «sábado», {hari Minggu} «domingo». {Minggu} viene del portugués «domingo».
+
+## Horas
+
+{pukul} o {jam} dice la hora: {pukul tujuh pagi} «las siete de la mañana». El día se divide en {pagi} «mañana», {siang} «mediodía», {sore} «final de la tarde» y {malam} «noche». Los saludos usan las mismas palabras: {selamat pagi}, {selamat malam}.
+
+## Duración o reloj
+
+El orden cambia el sentido: {jam dua} «las dos», {dua jam} «dos horas».
+
+## Fechas
+
+Día, mes, año: {tanggal 25 Desember 2026}. Para el pasado, {yang lalu}: {dua tahun yang lalu} «hace dos años». Para lo que viene, {depan}: {minggu depan} «la semana que viene». Con minúscula, {minggu} es «semana».
+>
+v hari Minggu=minggu: domingo | Sunday | domingo
+v minggu: semana | week | semana
+v pukul: hora (no relógio) | o'clock | hora (en el reloj)
+v jam: hora | hour | hora
+v pagi: manhã | morning | mañana
+v siang: meio do dia; dia claro | midday; daytime | mediodía; día claro
+v malam: noite | night | noche
+v petang: tarde, anoitecer | evening | tarde, atardecer
+v tahun: ano | year | año
+v bulan: mês, lua | month, moon | mes, luna
+v lalu: passado; então | past; then | pasado; entonces
+r {jam} + número = hora do relógio; número + {jam} = duração. | {jam} + number = clock time; number + {jam} = duration. | {jam} + número = hora del reloj; número + {jam} = duración.
+r «Há dois dias» é {dua hari yang lalu}. | "Two days ago" is {dua hari yang lalu}. | «Hace dos días» es {dua hari yang lalu}.
+r Data: dia, mês, ano. | Date: day, month, year. | Fecha: día, mes, año.
+n O dia começa à tarde | The day begins in the evening | El día empieza por la tarde :: Em Gênesis 1, {petang} vem antes de {pagi}: o dia bíblico começa ao anoitecer. | In Genesis 1, {petang} comes before {pagi}: the biblical day begins at nightfall. | En Génesis 1, {petang} va antes de {pagi}: el día bíblico empieza al anochecer.
+x Jadilah petang dan jadilah pagi, itulah hari pertama. [GEN.1.5] :: Houve tarde e manhã, o primeiro dia. | There was evening and morning, the first day. | Fue la tarde y la mañana, el primer día.
+x Hari ini telah lahir bagimu Juruselamat [LUK.2.11] :: Hoje vos nasceu o Salvador. | Today a Savior has been born to you. | Hoy os ha nacido un Salvador.
+x Kami berdoa pukul tujuh pagi. :: Oramos às sete da manhã. | We pray at seven in the morning. | Oramos a las siete de la mañana.
+t Partes do dia | Parts of the day | Partes del día
+h Palavra | Word | Palabra || Horário | Time | Horario || Saudação | Greeting | Saludo
+- pagi || até umas 10h | until about 10 | hasta las 10 || selamat pagi
+- siang || das 10h às 15h | 10 to 3 | de 10 a 15 h || selamat siang
+- sore || das 15h às 18h | 3 to 6 | de 15 a 18 h || selamat sore
+- malam || depois das 18h | after 6 | después de las 18 h || selamat malam
+? «Duas horas de duração» é: | "Two hours long" is: | «Dos horas de duración» es: :: dua jam ;; jam dua ;; pukul dua :: O número antes conta horas. Depois, diz a hora do relógio. | A number before counts hours. After, it tells the time. | El número antes cuenta horas. Después, dice la hora del reloj.
+_ Complete: «Selamat ___!» («Bom dia!», às 7h). | Fill in: "Selamat ___!" ("Good morning!", at 7). | Completa: «Selamat ___!» («¡Buenos días!», a las 7). :: pagi :: A parte da manhã. | The morning part. | La parte de la mañana. :: De manhã cedo a saudação usa {pagi}. | Early in the morning the greeting uses {pagi}. | Por la mañana temprano el saludo usa {pagi}.
+? {minggu depan} é: | {minggu depan} is: | {minggu depan} es: :: semana que vem | next week | la semana que viene ;; domingo passado | last Sunday | el domingo pasado ;; há uma semana | a week ago | hace una semana :: {depan} é «à frente», e com minúscula {minggu} é «semana». | {depan} is "ahead", and in lower case {minggu} is "week". | {depan} es «delante», y con minúscula {minggu} es «semana».
+& Ligue o dia ao sentido. | Match the day with its meaning. | Une el día con su sentido. :: hari Senin = segunda-feira | Monday | lunes ;; hari Jumat = sexta-feira | Friday | viernes ;; hari Sabtu = sábado | Saturday | sábado ;; hari Minggu = domingo | Sunday | domingo :: {Sabtu} vem da mesma palavra hebraica que deu «sábado». | {Sabtu} comes from the same Hebrew word as "Sabbath". | {Sabtu} viene de la misma palabra hebrea que dio «sábado».
+
+# Preposições | Prepositions | Preposiciones
+~ di, ke, dari, pada, kepada, untuk, dengan
+@ frase
+% PSA.23.2, MAT.28.19, JHN.14.6
+<pt
+Três preposições cuidam do lugar: {di} «em», {ke} «para», {dari} «de, vindo de». {di rumah} «em casa», {ke rumah} «para casa», {dari rumah} «de casa».
+
+## Com pessoas e com tempo
+
+Para pessoas, {ke} vira {kepada}: {kepada Allah} «a Deus». Para tempo e ideias, usa-se {pada}: {pada hari ini} «neste dia».
+
+## Para, com, por
+
+{untuk} «para (finalidade)», {bagi} «para, em favor de», {dengan} «com», {tanpa} «sem», {oleh} «por», {tentang} «sobre (assunto)».
+
+## Dentro, em cima, entre
+
+Junta-se {di}, {ke} ou {dari} a uma palavra de posição: {di dalam} «dentro de», {di atas} «em cima de», {di bawah} «debaixo de», {di antara} «entre», {di depan} «na frente de». {ke dalam} é «para dentro», {dari atas} é «de cima».
+
+Todas se escrevem separadas do nome.
+>
+<en
+Three prepositions take care of place: {di} "in, at", {ke} "to", {dari} "from". {di rumah} "at home", {ke rumah} "to the house", {dari rumah} "from home".
+
+## With people and with time
+
+For people, {ke} becomes {kepada}: {kepada Allah} "to God". For time and ideas use {pada}: {pada hari ini} "on this day".
+
+## For, with, by
+
+{untuk} "for (purpose)", {bagi} "for, on behalf of", {dengan} "with", {tanpa} "without", {oleh} "by", {tentang} "about".
+
+## Inside, on top, between
+
+Join {di}, {ke} or {dari} to a position word: {di dalam} "inside", {di atas} "on top of", {di bawah} "under", {di antara} "between, among", {di depan} "in front of". {ke dalam} is "into", {dari atas} is "from above".
+
+All of them are written separately from the noun.
+>
+<es
+Tres preposiciones se ocupan del lugar: {di} «en», {ke} «a», {dari} «de, desde». {di rumah} «en casa», {ke rumah} «a casa», {dari rumah} «de casa».
+
+## Con personas y con tiempo
+
+Para personas, {ke} pasa a {kepada}: {kepada Allah} «a Dios». Para tiempo e ideas se usa {pada}: {pada hari ini} «en este día».
+
+## Para, con, por
+
+{untuk} «para (finalidad)», {bagi} «para, en favor de», {dengan} «con», {tanpa} «sin», {oleh} «por», {tentang} «sobre (tema)».
+
+## Dentro, encima, entre
+
+Se une {di}, {ke} o {dari} a una palabra de posición: {di dalam} «dentro de», {di atas} «encima de», {di bawah} «debajo de», {di antara} «entre», {di depan} «delante de». {ke dalam} es «hacia dentro», {dari atas} es «desde arriba».
+
+Todas se escriben separadas del nombre.
+>
+v ke: para (lugar) | to (place) | a (lugar)
+v dari: de, vindo de | from | de, desde
+v kepada: a, para (pessoa) | to (a person) | a (persona)
+v untuk: para (finalidade) | for (purpose) | para (finalidad)
+v bagi: para, em favor de | for | para, en favor de
+v tanpa: sem | without | sin
+v tentang: sobre (assunto) | about | sobre (tema)
+v dalam: dentro, em | in, inside | dentro, en
+v atas: cima | top, above | arriba
+v antara: entre | between, among | entre
+v bawah: baixo | below, under | abajo
+r Lugar: {di} parado, {ke} indo, {dari} vindo. | Place: {di} staying, {ke} going, {dari} coming. | Lugar: {di} quieto, {ke} yendo, {dari} viniendo.
+r Pessoa: {kepada}, não {ke}. | Person: {kepada}, not {ke}. | Persona: {kepada}, no {ke}.
+r Preposição se escreve separada; prefixo {di-} se escreve junto. | Prepositions are written apart; the prefix {di-} is attached. | La preposición va separada; el prefijo {di-} va unido.
+n Daripada | Daripada | Daripada :: {daripada} junta {dari} e {pada} e hoje serve para comparar: «do que». Para origem, use {dari}. | {daripada} joins {dari} and {pada} and today is used to compare: "than". For origin, use {dari}. | {daripada} junta {dari} y {pada} y hoy sirve para comparar: «que». Para origen, usa {dari}.
+x Ia membimbing aku ke air yang tenang [PSA.23.2] :: Guia-me a águas tranquilas. | He leads me to quiet waters. | Me conduce a aguas tranquilas.
+x baptislah mereka dalam nama Bapa dan Anak dan Roh Kudus [MAT.28.19] :: Batizai-os em nome do Pai, do Filho e do Espírito Santo. | Baptize them in the name of the Father, the Son and the Holy Spirit. | Bautizadlos en el nombre del Padre, del Hijo y del Espíritu Santo.
+x Buku itu di atas meja. :: O livro está em cima da mesa. | The book is on the table. | El libro está encima de la mesa.
+t Lugar em três direções | Place in three directions | Lugar en tres direcciones
+h Posição | Position | Posición || Onde | Where | Dónde || Para onde | Where to | Adónde || De onde | Where from | De dónde
+- casa | house | casa || di rumah || ke rumah || dari rumah
+- dentro | inside | dentro || di dalam || ke dalam || dari dalam
+- cima | top | arriba || di atas || ke atas || dari atas
+? «Orar a Deus» é: | "To pray to God" is: | «Orar a Dios» es: :: berdoa kepada Allah ;; berdoa ke Allah ;; berdoa di Allah :: Deus é pessoa, e com pessoas {ke} vira {kepada}. | God is a person, and with people {ke} becomes {kepada}. | Dios es persona, y con personas {ke} pasa a {kepada}.
+_ Complete: «Yesus pergi ___ Yerusalem» («Jesus foi para Jerusalém»). | Fill in: "Yesus pergi ___ Yerusalem" ("Jesus went to Jerusalem"). | Completa: «Yesus pergi ___ Yerusalem» («Jesús fue a Jerusalén»). :: ke :: Lugar, em movimento. | A place, with movement. | Lugar, con movimiento. :: {ke} marca o destino quando é um lugar. | {ke} marks the destination when it is a place. | {ke} marca el destino cuando es un lugar.
+? Qual está escrito certo? | Which one is spelled correctly? | ¿Cuál está bien escrito? :: di rumah ;; dirumah ;; di-rumah :: {di} de lugar fica separado. Só o prefixo da passiva se junta. | Place {di} stays separate. Only the passive prefix is attached. | El {di} de lugar va separado. Solo el prefijo de la pasiva se une.
+& Ligue a preposição ao sentido. | Match the preposition with its meaning. | Une la preposición con su sentido. :: tanpa = sem | without | sin ;; tentang = sobre (assunto) | about | sobre (tema) ;; di antara = entre | among | entre ;; di bawah = debaixo de | under | debajo de :: As duas últimas são {di} mais uma palavra de posição. | The last two are {di} plus a position word. | Las dos últimas son {di} más una palabra de posición.
+
+# Juntar frases: conjunções | Joining sentences: conjunctions | Unir frases: conjunciones
+~ dan, tetapi, karena, kalau, supaya, walaupun
+@ frase
+% JHN.3.16, JHN.11.25, MAT.5.3
+<pt
+As de uso diário são {dan} «e», {atau} «ou», {tetapi} «mas», {karena} e {sebab} «porque».
+
+## Mas, de duas formas
+
+{tetapi} é o «mas» comum: {tidak kaya, tetapi baik} «não é rico, mas é bom». {melainkan} vem depois de {bukan} ou {tidak} quando a segunda parte corrige a primeira: {tidak binasa, melainkan beroleh hidup} «não pereça, mas tenha vida». É o nosso «e sim».
+
+## Condição e finalidade
+
+{kalau} e {jika} são «se»; {jika} é mais formal. {supaya} e {agar} são «para que»: {supaya setiap orang percaya}.
+
+## Embora
+
+{walaupun}, {meskipun} e {sekalipun} querem dizer «embora, ainda que». A segunda parte costuma trazer {tetapi} ou nada.
+
+## Tempo
+
+{ketika} «quando», {sebelum} «antes de», {sesudah} e {setelah} «depois de», {sampai} «até».
+>
+<en
+The everyday ones are {dan} "and", {atau} "or", {tetapi} "but", {karena} and {sebab} "because".
+
+## Two kinds of "but"
+
+{tetapi} is the plain "but": {tidak kaya, tetapi baik} "not rich, but good". {melainkan} follows {bukan} or {tidak} when the second part corrects the first: {tidak binasa, melainkan beroleh hidup} "not perish but have life". It is "but rather".
+
+## Condition and purpose
+
+{kalau} and {jika} are "if"; {jika} is more formal. {supaya} and {agar} are "so that": {supaya setiap orang percaya}.
+
+## Although
+
+{walaupun}, {meskipun} and {sekalipun} mean "although, even though". The second part often has {tetapi} or nothing.
+
+## Time
+
+{ketika} "when", {sebelum} "before", {sesudah} and {setelah} "after", {sampai} "until".
+>
+<es
+Las de uso diario son {dan} «y», {atau} «o», {tetapi} «pero», {karena} y {sebab} «porque».
+
+## Dos clases de «pero»
+
+{tetapi} es el «pero» común: {tidak kaya, tetapi baik} «no es rico, pero es bueno». {melainkan} va tras {bukan} o {tidak} cuando la segunda parte corrige a la primera: {tidak binasa, melainkan beroleh hidup} «no se pierda, sino que tenga vida». Es nuestro «sino».
+
+## Condición y finalidad
+
+{kalau} y {jika} son «si»; {jika} es más formal. {supaya} y {agar} son «para que»: {supaya setiap orang percaya}.
+
+## Aunque
+
+{walaupun}, {meskipun} y {sekalipun} quieren decir «aunque». La segunda parte suele llevar {tetapi} o nada.
+
+## Tiempo
+
+{ketika} «cuando», {sebelum} «antes de», {sesudah} y {setelah} «después de», {sampai} «hasta».
+>
+v dan: e | and | y
+v atau: ou | or | o
+v tetapi: mas | but | pero
+v melainkan: e sim, mas sim | but rather | sino
+v karena: porque | because | porque
+v sebab: pois, porque | for, because | pues, porque
+v jika: se | if | si
+v supaya: para que | so that | para que
+v walaupun: embora | although | aunque
+v ketika: quando | when | cuando
+v sesudah: depois de | after | después de
+v sampai: até | until | hasta
+r {tetapi} opõe; {melainkan} corrige o que foi negado. | {tetapi} contrasts; {melainkan} corrects what was denied. | {tetapi} opone; {melainkan} corrige lo negado.
+r {supaya} e {agar} levam à finalidade. | {supaya} and {agar} lead to the purpose. | {supaya} y {agar} llevan a la finalidad.
+r A ordem das palavras não muda depois da conjunção. | Word order does not change after a conjunction. | El orden de las palabras no cambia tras la conjunción.
+n Maka | Maka | Maka :: {maka} abre a consequência: «então». É muito frequente nas narrativas da Bíblia e muitas vezes nem se traduz. | {maka} opens the consequence: "then". It is very frequent in Bible narrative and often goes untranslated. | {maka} abre la consecuencia: «entonces». Es muy frecuente en las narraciones de la Biblia y a menudo no se traduce.
+x tidak binasa, melainkan beroleh hidup yang kekal [JHN.3.16] :: Não pereça, mas tenha a vida eterna. | not perish but have eternal life | no se pierda, sino que tenga vida eterna
+x ia akan hidup walaupun ia sudah mati [JHN.11.25] :: Ele viverá, ainda que tenha morrido. | He will live, even though he has died. | Vivirá, aunque haya muerto.
+x karena mereka akan melihat Allah [MAT.5.8] :: Porque verão a Deus. | For they will see God. | Porque verán a Dios.
+t Conjunções por função | Conjunctions by function | Conjunciones por función
+h Função | Function | Función || Palavras | Words | Palabras || Sentido | Meaning | Sentido
+- causa | cause | causa || karena, sebab || porque | because | porque
+- finalidade | purpose | finalidad || supaya, agar || para que | so that | para que
+- condição | condition | condición || jika, kalau || se | if | si
+- concessão | concession | concesión || walaupun, meskipun || embora | although | aunque
+? «Não o corpo, e sim o espírito»: «Bukan tubuh, ___ roh». | "Not the body but the spirit": "Bukan tubuh, ___ roh". | «No el cuerpo, sino el espíritu»: «Bukan tubuh, ___ roh». :: melainkan ;; karena ;; supaya :: A segunda parte corrige a negação da primeira, e isso é {melainkan}. | The second part corrects the denial in the first, and that is {melainkan}. | La segunda parte corrige la negación de la primera, y eso es {melainkan}.
+_ Complete: «Dia menangis ___ sahabatnya mati» («chorou porque o amigo morreu»). | Fill in: "Dia menangis ___ sahabatnya mati" ("he wept because his friend died"). | Completa: «Dia menangis ___ sahabatnya mati» («lloró porque su amigo murió»). :: karena :: Causa; começa com k (não é sebab). | Cause; it begins with k (not sebab). | Causa; empieza con k (no es sebab). :: {karena} dá o motivo. | {karena} gives the reason. | {karena} da el motivo.
+? {sebelum makan} significa: | {sebelum makan} means: | {sebelum makan} significa: :: antes de comer | before eating | antes de comer ;; depois de comer | after eating | después de comer ;; até comer | until eating | hasta comer :: {sebelum} tem {belum} «ainda não» dentro: quando ainda não aconteceu. | {sebelum} contains {belum} "not yet": when it has not happened yet. | {sebelum} lleva dentro {belum} «todavía no»: cuando aún no ocurrió.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: walaupun = embora | although | aunque ;; jika = se | if | si ;; ketika = quando | when | cuando ;; atau = ou | or | o :: {jika} fala de condição; {ketika}, de tempo. | {jika} is about condition; {ketika}, about time. | {jika} habla de condición; {ketika}, de tiempo.
+
+# Contar o que alguém disse | Reporting what someone said | Contar lo que alguien dijo
+~ berkata bahwa, bertanya apakah, menyuruh
+@ frase
+% ROM.8.28, GEN.1.4, JHN.19.30
+<pt
+{bahwa} é o «que» de «dizer que, saber que»: {dia berkata bahwa dia lapar} «ele disse que está com fome». Não troque com {yang}, que descreve um nome.
+
+## O tempo não muda
+
+Em português, «estou» vira «estava» quando se conta depois. Em indonésio nada muda: a frase citada fica como foi dita. Só os pronomes se ajustam.
+
+## Perguntas
+
+A pergunta de sim ou não entra com {apakah}: {dia bertanya apakah saya percaya} «perguntou se eu creio». As outras usam a própria palavra de pergunta: {siapa} «quem», {apa} «o quê», {di mana} «onde», {kapan} «quando», {mengapa} «por quê», {bagaimana} «como».
+
+## Ordens
+
+{menyuruh} «mandar» leva a pessoa e o verbo: {dia menyuruh saya pergi} «ele me mandou ir».
+>
+<en
+{bahwa} is the "that" of "say that, know that": {dia berkata bahwa dia lapar} "he said that he is hungry". Do not swap it with {yang}, which describes a noun.
+
+## The tense does not change
+
+In English, "am" becomes "was" when reported later. In Indonesian nothing changes: the reported clause stays as it was said. Only the pronouns adjust.
+
+## Questions
+
+A yes-or-no question comes in with {apakah}: {dia bertanya apakah saya percaya} "he asked whether I believe". The others use the question word itself: {siapa} "who", {apa} "what", {di mana} "where", {kapan} "when", {mengapa} "why", {bagaimana} "how".
+
+## Orders
+
+{menyuruh} "order" takes the person and the verb: {dia menyuruh saya pergi} "he told me to go".
+>
+<es
+{bahwa} es el «que» de «decir que, saber que»: {dia berkata bahwa dia lapar} «él dijo que tiene hambre». No lo confundas con {yang}, que describe un nombre.
+
+## El tiempo no cambia
+
+En español, «estoy» pasa a «estaba» cuando se cuenta después. En indonesio no cambia nada: la frase citada queda como se dijo. Solo se ajustan los pronombres.
+
+## Preguntas
+
+La pregunta de sí o no entra con {apakah}: {dia bertanya apakah saya percaya} «preguntó si creo». Las demás usan su propia palabra: {siapa} «quién», {apa} «qué», {di mana} «dónde», {kapan} «cuándo», {mengapa} «por qué», {bagaimana} «cómo».
+
+## Órdenes
+
+{menyuruh} «mandar» lleva a la persona y el verbo: {dia menyuruh saya pergi} «él me mandó ir».
+>
+v bahwa: que (dizer que) | that (say that) | que (decir que)
+v lapar: com fome | hungry | con hambre
+v bertanya=tanya: perguntar | to ask | preguntar
+v menjawab=jawab: responder | to answer | responder
+v menyuruh=suruh: mandar | to order, to tell | mandar
+v siapa: quem | who | quién
+v apa: o quê | what | qué
+v mengapa: por quê | why | por qué
+v kapan: quando? | when? | ¿cuándo?
+v bagaimana: como | how | cómo
+r {bahwa} depois de dizer, saber, ver, crer. | {bahwa} after say, know, see, believe. | {bahwa} después de decir, saber, ver, creer.
+r Pergunta indireta de sim ou não: {apakah}. | Indirect yes-or-no question: {apakah}. | Pregunta indirecta de sí o no: {apakah}.
+r O verbo citado não muda de tempo. | The reported verb does not change tense. | El verbo citado no cambia de tiempo.
+n Kata Yesus | Kata Yesus | Kata Yesus :: Nos Evangelhos a fala direta vem com {kata Yesus} «disse Jesus» ou {jawab Yesus} «respondeu Jesus», só com a raiz. | In the Gospels direct speech comes with {kata Yesus} "Jesus said" or {jawab Yesus} "Jesus answered", using just the root. | En los Evangelios el habla directa viene con {kata Yesus} «dijo Jesús» o {jawab Yesus} «respondió Jesús», solo con la raíz.
+x Kita tahu sekarang, bahwa Allah turut bekerja dalam segala sesuatu [ROM.8.28] :: Sabemos que Deus age em todas as coisas. | We know that God works in all things. | Sabemos que Dios obra en todas las cosas.
+x Allah melihat bahwa terang itu baik [GEN.1.4] :: Deus viu que a luz era boa. | God saw that the light was good. | Vio Dios que la luz era buena.
+x Dia bertanya siapa Yesus. :: Ele perguntou quem é Jesus. | He asked who Jesus is. | Preguntó quién es Jesús.
+t Do direto ao indireto | From direct to indirect | De directo a indirecto
+h Tipo | Type | Tipo || Ligação | Link | Enlace || Exemplo | Example | Ejemplo
+- afirmação | statement | afirmación || bahwa || dia berkata bahwa…
+- sim ou não | yes or no | sí o no || apakah || dia bertanya apakah…
+- outra pergunta | other question | otra pregunta || siapa, apa, mengapa || dia bertanya mengapa…
+- ordem | order | orden || menyuruh || dia menyuruh saya…
+? «Eu sei que ele vem» é: | "I know that he is coming" is: | «Sé que él viene» es: :: Saya tahu bahwa dia datang ;; Saya tahu yang dia datang ;; Saya tahu apakah dia datang :: Depois de «saber», o «que» é {bahwa}. Com {apakah} seria «sei se ele vem». | After "know", "that" is {bahwa}. With {apakah} it would be "I know whether". | Tras «saber», el «que» es {bahwa}. Con {apakah} sería «sé si él viene».
+_ Complete: «Dia bertanya ___ saya lapar» («perguntou se estou com fome»). | Fill in: "Dia bertanya ___ saya lapar" ("he asked whether I am hungry"). | Completa: «Dia bertanya ___ saya lapar» («preguntó si tengo hambre»). :: apakah :: Pergunta de sim ou não. | A yes-or-no question. | Pregunta de sí o no. :: {apakah} abre tanto a pergunta direta quanto a indireta. | {apakah} opens both direct and indirect questions. | {apakah} abre tanto la pregunta directa como la indirecta.
+? «Kata Yesus» quer dizer: | "Kata Yesus" means: | «Kata Yesus» quiere decir: :: disse Jesus | Jesus said | dijo Jesús ;; a Palavra é Jesus | the Word is Jesus | la Palabra es Jesús ;; Jesus perguntou | Jesus asked | Jesús preguntó :: Diante de uma fala, {kata} é «disse». | Before a quotation, {kata} is "said". | Ante una cita, {kata} es «dijo».
+& Ligue a pergunta ao sentido. | Match the question word with its meaning. | Une la pregunta con su sentido. :: siapa = quem | who | quién ;; mengapa = por quê | why | por qué ;; kapan = quando | when | cuándo ;; bagaimana = como | how | cómo :: {kapan} pergunta; {ketika} liga frases. | {kapan} asks; {ketika} joins clauses. | {kapan} pregunta; {ketika} une frases.
+
+# Mudar a ordem para dar destaque | Changing the order for emphasis | Cambiar el orden para destacar
+~ Akulah jalan; menangislah Yesus; -nya, pun
+@ frase
+% JHN.8.12, JHN.11.35, GEN.1.3
+<pt
+Sujeito, verbo, objeto é a ordem neutra. Mas o indonésio põe na frente aquilo que quer destacar.
+
+## O predicado na frente
+
+Na narrativa, o verbo pode vir antes do sujeito, com {-lah}: {menangislah Yesus} «Jesus chorou», {berfirmanlah Allah} «disse Deus». É estilo de contar história.
+
+## -lah no pronome
+
+{Akulah} é «sou eu que»: {Akulah terang dunia} não é só «sou a luz», e sim «eu é que sou a luz do mundo». As imagens de João, como «eu sou o pão, a luz, a porta, o caminho», usam essa forma.
+
+## O assunto na frente
+
+Pode-se anunciar o assunto e depois falar dele com {-nya}: {orang itu, namanya Yohanes} «aquele homem, o nome dele é João».
+
+## Também
+
+{juga} «também» vem depois da palavra: {saya juga} «eu também». {pun} faz parecido, em estilo escrito: {Ia pun bangun} «então ele se levantou».
+>
+<en
+Subject, verb, object is the neutral order. But Indonesian moves to the front whatever it wants to highlight.
+
+## The predicate first
+
+In narrative the verb may come before the subject, with {-lah}: {menangislah Yesus} "Jesus wept", {berfirmanlah Allah} "God said". It is storytelling style.
+
+## -lah on the pronoun
+
+{Akulah} is "it is I who": {Akulah terang dunia} is not just "I am a light", but "I am the one who is the light of the world". The images in John, such as "I am the bread, the light, the door, the way", use this form.
+
+## The topic first
+
+You can announce the topic and then speak about it with {-nya}: {orang itu, namanya Yohanes} "that man, his name is John".
+
+## Also
+
+{juga} "also" comes after the word: {saya juga} "me too". {pun} is similar, in written style: {Ia pun bangun} "then he got up".
+>
+<es
+Sujeto, verbo, objeto es el orden neutro. Pero el indonesio pone delante lo que quiere destacar.
+
+## El predicado delante
+
+En la narración el verbo puede ir antes del sujeto, con {-lah}: {menangislah Yesus} «Jesús lloró», {berfirmanlah Allah} «dijo Dios». Es estilo de contar historias.
+
+## -lah en el pronombre
+
+{Akulah} es «soy yo quien»: {Akulah terang dunia} no es solo «soy luz», sino «yo soy la luz del mundo», con peso en «yo». Las imágenes de Juan, como «yo soy el pan, la luz, la puerta, el camino», usan esta forma.
+
+## El tema delante
+
+Se puede anunciar el tema y luego hablar de él con {-nya}: {orang itu, namanya Yohanes} «aquel hombre, su nombre es Juan».
+
+## También
+
+{juga} «también» va después de la palabra: {saya juga} «yo también». {pun} es parecido, en estilo escrito: {Ia pun bangun} «entonces él se levantó».
+>
+v menangislah=tangis: chorou (com destaque) | wept (highlighted) | lloró (con énfasis)
+v berfirmanlah=firman: disse (Deus) | said (God) | dijo (Dios)
+v Akulah=aku: sou eu que | it is I who | soy yo quien
+v dunia: mundo | world | mundo
+v juga: também | also | también
+v pun: também; então | too; then | también; entonces
+v bangun: levantar-se, acordar | to get up, to wake | levantarse, despertar
+v orang itu=orang: aquela pessoa | that person | aquella persona
+r Ordem neutra: sujeito, verbo, objeto. | Neutral order: subject, verb, object. | Orden neutro: sujeto, verbo, objeto.
+r O que vem primeiro com {-lah} é o que se destaca. | What comes first with {-lah} is what is highlighted. | Lo que va primero con {-lah} es lo que se destaca.
+r {juga} e {pun} seguem a palavra a que se referem. | {juga} and {pun} follow the word they refer to. | {juga} y {pun} siguen a la palabra a la que se refieren.
+n Ingin | Ingin | Ingin :: Nem todo final é sufixo. {ingin} «desejar» é uma palavra inteira, e {dan}, {makan}, {jalan} não têm {-an}. | Not every ending is a suffix. {ingin} "wish" is a whole word, and {dan}, {makan}, {jalan} do not contain {-an}. | No todo final es sufijo. {ingin} «desear» es una palabra entera, y {dan}, {makan}, {jalan} no llevan {-an}.
+x Akulah terang dunia [JHN.8.12] :: Eu sou a luz do mundo. | I am the light of the world. | Yo soy la luz del mundo.
+x Maka menangislah Yesus. [JHN.11.35] :: E Jesus chorou. | And Jesus wept. | Y Jesús lloró.
+x Berfirmanlah Allah: “Jadilah terang.” [GEN.1.3] :: Disse Deus: «Haja luz». | God said, "Let there be light". | Dijo Dios: «Sea la luz».
+t Neutro e com destaque | Neutral and highlighted | Neutro y con énfasis
+h Neutro | Neutral | Neutro || Com destaque | Highlighted | Con énfasis
+- Yesus menangis || menangislah Yesus
+- Allah berfirman || berfirmanlah Allah
+- Aku adalah terang || Akulah terang
+? Em {Akulah terang dunia}, o destaque está em: | In {Akulah terang dunia}, the emphasis falls on: | En {Akulah terang dunia}, el énfasis está en: :: «eu» | "I" | «yo» ;; «luz» | "light" | «luz» ;; «mundo» | "world" | «mundo» :: {-lah} se cola à palavra destacada, aqui {Aku}. | {-lah} attaches to the highlighted word, here {Aku}. | {-lah} se une a la palabra destacada, aquí {Aku}.
+_ Destaque o verbo: «Maka ___ Yesus» («e Jesus chorou», raiz com meN-: menangis). | Highlight the verb: "Maka ___ Yesus" ("and Jesus wept", from menangis). | Destaca el verbo: «Maka ___ Yesus» («y Jesús lloró», de menangis). :: menangislah :: Junte -lah ao verbo. | Attach -lah to the verb. | Une -lah al verbo. :: O verbo vai para a frente e recebe {-lah}. É João 11:35. | The verb moves to the front and takes {-lah}. It is John 11:35. | El verbo pasa delante y recibe {-lah}. Es Juan 11:35.
+? «Eu também» é: | "Me too" is: | «Yo también» es: :: saya juga ;; juga saya itu ;; saya dan :: {juga} vem depois da palavra que acompanha. | {juga} comes after the word it goes with. | {juga} va después de la palabra que acompaña.
+& Ligue a frase neutra à destacada. | Match the neutral sentence with the highlighted one. | Une la frase neutra con la destacada. :: Yesus menangis = menangislah Yesus ;; Allah berfirman = berfirmanlah Allah ;; hari datang = datanglah hari :: Nas três, o verbo passou para a frente com {-lah}. | In all three the verb moved to the front with {-lah}. | En las tres el verbo pasó delante con {-lah}.
+
+# Leitura: Gênesis 1:1-5 | Reading: Genesis 1:1-5 | Lectura: Génesis 1:1-5
+~ Jadilah terang
+@ leit
+% GEN.1.1-5
+<pt
+O começo da Bíblia usa quase tudo o que o curso já mostrou.
+
+## Versículo 1
+
+{menciptakan} «criar» vem de {cipta}, com {meN-} e {-kan}. {langit dan bumi} é «céu e terra».
+
+## Versículo 2
+
+{belum berbentuk} é «ainda sem forma»: {belum}, porque a forma viria. {kosong} é «vazia». {Roh Allah} é «o Espírito de Deus», com o dono depois.
+
+## Versículo 3
+
+{Berfirmanlah Allah}: verbo na frente com {-lah}, estilo de narrativa. {Jadilah terang} é «haja luz». E o resultado: {lalu terang itu jadi} «então a luz surgiu», com {itu} porque a luz já foi citada.
+
+## Versículos 4 e 5
+
+{dipisahkan-Nyalah} «separou ele»: passiva com {di-}, {-Nya} como autor e {-lah} de destaque. {menamai} «dar nome a» vem de {nama}, com {-i}. No fim, {hari pertama} «o primeiro dia».
+>
+<en
+The opening of the Bible uses almost everything the course has shown.
+
+## Verse 1
+
+{menciptakan} "create" comes from {cipta}, with {meN-} and {-kan}. {langit dan bumi} is "sky and earth".
+
+## Verse 2
+
+{belum berbentuk} is "not yet formed": {belum}, because the form was still to come. {kosong} is "empty". {Roh Allah} is "the Spirit of God", with the owner second.
+
+## Verse 3
+
+{Berfirmanlah Allah}: verb first with {-lah}, narrative style. {Jadilah terang} is "let there be light". And the result: {lalu terang itu jadi} "then the light came to be", with {itu} because light was already mentioned.
+
+## Verses 4 and 5
+
+{dipisahkan-Nyalah} "he separated": passive with {di-}, {-Nya} as the doer and {-lah} for emphasis. {menamai} "to name" comes from {nama}, with {-i}. At the end, {hari pertama} "the first day".
+>
+<es
+El comienzo de la Biblia usa casi todo lo que el curso ya mostró.
+
+## Versículo 1
+
+{menciptakan} «crear» viene de {cipta}, con {meN-} y {-kan}. {langit dan bumi} es «cielo y tierra».
+
+## Versículo 2
+
+{belum berbentuk} es «todavía sin forma»: {belum}, porque la forma iba a llegar. {kosong} es «vacía». {Roh Allah} es «el Espíritu de Dios», con el dueño después.
+
+## Versículo 3
+
+{Berfirmanlah Allah}: verbo delante con {-lah}, estilo de narración. {Jadilah terang} es «sea la luz». Y el resultado: {lalu terang itu jadi} «entonces surgió la luz», con {itu} porque la luz ya se había mencionado.
+
+## Versículos 4 y 5
+
+{dipisahkan-Nyalah} «él separó»: pasiva con {di-}, {-Nya} como autor y {-lah} de énfasis. {menamai} «dar nombre a» viene de {nama}, con {-i}. Al final, {hari pertama} «el primer día».
+>
+v berbentuk=bentuk: ter forma | to have form | tener forma
+v kosong: vazio | empty | vacío
+v gelap: escuro, trevas | dark, darkness | oscuro, tinieblas
+v Roh=roh: Espírito | Spirit | Espíritu
+v air: água | water | agua
+v jadi: surgir, tornar-se | to come to be | surgir, llegar a ser
+v dipisahkan=pisah: ser separado | to be separated | ser separado
+v menamai=nama: dar nome a | to name | dar nombre a
+v menutupi=tutup: cobrir | to cover | cubrir
+r {-Nya} depois de {di-} é o autor: «por ele». | {-Nya} after {di-} is the doer: "by him". | {-Nya} después de {di-} es el autor: «por él».
+r A narrativa bíblica muitas vezes põe o verbo na frente com {-lah}. | Bible narrative often puts the verb first with {-lah}. | La narración bíblica pone muchas veces el verbo delante con {-lah}.
+r {lalu} e {maka} encadeiam os fatos: «então». | {lalu} and {maka} chain events: "then". | {lalu} y {maka} encadenan los hechos: «entonces».
+n Jadilah | Jadilah | Jadilah :: A mesma palavra {jadilah} é «haja», em Gênesis, e «faça-se», no Pai-Nosso. | The same word {jadilah} is "let there be" in Genesis and "be done" in the Lord's Prayer. | La misma palabra {jadilah} es «sea, haya» en Génesis y «hágase» en el Padrenuestro.
+x Bumi belum berbentuk dan kosong [GEN.1.2] :: A terra era sem forma e vazia. | The earth was formless and empty. | La tierra estaba desordenada y vacía.
+x Lalu terang itu jadi. [GEN.1.3] :: E houve luz. | And there was light. | Y hubo luz.
+x Dan Allah menamai terang itu siang [GEN.1.5] :: Deus chamou à luz dia. | God called the light day. | Llamó Dios a la luz día.
+t Verbos de Gênesis 1 | Verbs in Genesis 1 | Verbos de Génesis 1
+h Forma | Form | Forma || Raiz | Root | Raíz || Partes | Parts | Partes
+- menciptakan || cipta || meN- + -kan
+- menutupi || tutup || meN- + -i
+- dipisahkan || pisah || di- + -kan
+- menamai || nama || meN- + -i
+? Por que {belum} em {belum berbentuk}? | Why {belum} in {belum berbentuk}? | ¿Por qué {belum} en {belum berbentuk}? :: porque a forma ainda viria | because the form was still to come | porque la forma aún iba a llegar ;; porque é proibição | because it is a prohibition | porque es prohibición ;; porque nega um nome | because it negates a noun | porque niega un nombre :: {belum} é «ainda não», e espera que aconteça depois. | {belum} is "not yet", and it expects the thing to happen later. | {belum} es «todavía no», y espera que ocurra después.
+_ Complete: «___ terang» («haja luz»). | Fill in: "___ terang" ("let there be light"). | Completa: «___ terang» («sea la luz»). :: Jadilah :: «Surgir», em forma de ordem solene. | "Come to be", as a solemn command. | «Surgir», en forma de orden solemne. :: É a ordem de {jadi} «surgir», com {-lah}. | It is the command of {jadi} "come to be", with {-lah}. | Es la orden de {jadi} «surgir», con {-lah}.
+? Quem é o autor em {dipisahkan-Nya}? | Who is the doer in {dipisahkan-Nya}? | ¿Quién es el autor en {dipisahkan-Nya}? :: Deus | God | Dios ;; a luz | the light | la luz ;; a escuridão | the darkness | la oscuridad :: {-Nya} com maiúscula aponta para Deus como quem separou. | Capitalized {-Nya} points to God as the one who separated. | {-Nya} con mayúscula señala a Dios como quien separó.
+& Ligue os opostos do capítulo. | Match the opposites in the chapter. | Une los opuestos del capítulo. :: terang = gelap ;; siang = malam ;; langit = bumi ;; petang = pagi :: O capítulo inteiro se constrói sobre pares. | The whole chapter is built on pairs. | Todo el capítulo se construye sobre pares.
+
+# Leitura: Salmo 23 | Reading: Psalm 23 | Lectura: Salmo 23
+~ Tuhan adalah gembalaku
+@ leit
+% PSA.23.1-6
+<pt
+O salmo é curto e cheio de {-ku}: {gembalaku} «meu pastor», {jiwaku} «minha alma», {kepalaku} «minha cabeça».
+
+## O que Deus faz
+
+Os verbos têm {meN-} ou outra forma ativa, com {Ia} como sujeito: {Ia membaringkan aku} «ele me faz deitar», {Ia membimbing aku} «ele me guia», {Ia menyegarkan jiwaku} «ele renova a minha alma». Dois deles têm {-kan}, que aqui causa um estado: {baring} «deitar», {segar} «fresco».
+
+## De «ele» para «tu»
+
+No versículo 4 o salmista deixa de falar sobre Deus e passa a falar com ele: {Engkau besertaku} «tu estás comigo». {gada-Mu} e {tongkat-Mu} são «a tua vara» e «o teu cajado».
+
+## takkan
+
+{takkan} é a forma curta de {tidak akan}: {takkan kekurangan aku} «nada me faltará». {kekurangan} vem de {kurang} «faltar, menos».
+>
+<en
+The psalm is short and full of {-ku}: {gembalaku} "my shepherd", {jiwaku} "my soul", {kepalaku} "my head".
+
+## What God does
+
+The verbs have {meN-} or another active form, with {Ia} as subject: {Ia membaringkan aku} "he makes me lie down", {Ia membimbing aku} "he guides me", {Ia menyegarkan jiwaku} "he refreshes my soul". Two of them have {-kan}, which here causes a state: {baring} "lie down", {segar} "fresh".
+
+## From "he" to "you"
+
+In verse 4 the psalmist stops speaking about God and starts speaking to him: {Engkau besertaku} "you are with me". {gada-Mu} and {tongkat-Mu} are "your rod" and "your staff".
+
+## takkan
+
+{takkan} is the short form of {tidak akan}: {takkan kekurangan aku} "I shall not want". {kekurangan} comes from {kurang} "lack, less".
+>
+<es
+El salmo es corto y está lleno de {-ku}: {gembalaku} «mi pastor», {jiwaku} «mi alma», {kepalaku} «mi cabeza».
+
+## Lo que hace Dios
+
+Los verbos llevan {meN-} u otra forma activa, con {Ia} como sujeto: {Ia membaringkan aku} «él me hace recostar», {Ia membimbing aku} «él me guía», {Ia menyegarkan jiwaku} «él renueva mi alma». Dos de ellos tienen {-kan}, que aquí causa un estado: {baring} «acostarse», {segar} «fresco».
+
+## De «él» a «tú»
+
+En el versículo 4 el salmista deja de hablar sobre Dios y pasa a hablar con él: {Engkau besertaku} «tú estás conmigo». {gada-Mu} y {tongkat-Mu} son «tu vara» y «tu cayado».
+
+## takkan
+
+{takkan} es la forma corta de {tidak akan}: {takkan kekurangan aku} «nada me faltará». {kekurangan} viene de {kurang} «faltar, menos».
+>
+v gembalaku=gembala: meu pastor | my shepherd | mi pastor
+v jiwaku=jiwa: minha alma | my soul | mi alma
+v membaringkan=baring: fazer deitar | to make lie down | hacer recostar
+v membimbing=bimbing: guiar | to guide | guiar
+v menyegarkan=segar: renovar, refrescar | to refresh | renovar, refrescar
+v menuntun=tuntun: conduzir | to lead | conducir
+v bahaya: perigo | danger | peligro
+v tongkat: cajado | staff | cayado
+v takkan: não vai | will not | no va a
+v minyak: óleo | oil | aceite
+r {-ku} se cola ao que é meu. | {-ku} attaches to what is mine. | {-ku} se une a lo que es mío.
+r {-kan} com estado: fazer ficar assim. | {-kan} with a state: make it so. | {-kan} con estado: hacer que quede así.
+r {takkan} = {tidak akan}, em estilo literário. | {takkan} = {tidak akan}, in literary style. | {takkan} = {tidak akan}, en estilo literario.
+n Beserta | Beserta | Beserta :: {beserta} é «junto com», e {besertaku} é «comigo». Na fala de hoje se diz {bersama saya}. | {beserta} is "together with", and {besertaku} is "with me". In today's speech people say {bersama saya}. | {beserta} es «junto con», y {besertaku} es «conmigo». En el habla de hoy se dice {bersama saya}.
+x Ia menyegarkan jiwaku. [PSA.23.3] :: Ele renova a minha alma. | He refreshes my soul. | Él renueva mi alma.
+x aku tidak takut bahaya, sebab Engkau besertaku [PSA.23.4] :: Não temo o perigo, porque tu estás comigo. | I fear no danger, for you are with me. | No temo peligro, porque tú estás conmigo.
+x aku akan diam dalam rumah Tuhan sepanjang masa [PSA.23.6] :: Habitarei na casa do Senhor para sempre. | I will dwell in the house of the Lord forever. | Habitaré en la casa del Señor para siempre.
+t Verbos do salmo | Verbs in the psalm | Verbos del salmo
+h Forma | Form | Forma || Raiz | Root | Raíz || Sentido | Meaning | Sentido
+- membaringkan || baring || fazer deitar | make lie down | hacer recostar
+- membimbing || bimbing || guiar | guide | guiar
+- menyegarkan || segar || renovar | refresh | renovar
+- menuntun || tuntun || conduzir | lead | conducir
+? Qual é a raiz de {menuntun}? | What is the root of {menuntun}? | ¿Cuál es la raíz de {menuntun}? :: tuntun ;; nuntun ;; untun :: O t cai depois de {meN-}, então a raiz começa com t. | The t drops after {meN-}, so the root begins with t. | La t cae tras {meN-}, así que la raíz empieza con t.
+_ Complete: «Ia menyegarkan jiwa___» («ele renova a minha alma»). | Fill in: "Ia menyegarkan jiwa___" ("he refreshes my soul"). | Completa: «Ia menyegarkan jiwa___» («él renueva mi alma»). :: ku :: «Meu, minha». | "My". | «Mi». :: {-ku} se junta à palavra: {jiwaku}. | {-ku} joins the word: {jiwaku}. | {-ku} se une a la palabra: {jiwaku}.
+? O que muda no versículo 4? | What changes in verse 4? | ¿Qué cambia en el versículo 4? :: o salmista passa a falar com Deus | the psalmist starts speaking to God | el salmista pasa a hablar con Dios ;; Deus passa a falar | God starts speaking | Dios empieza a hablar ;; o salmista fala com o inimigo | the psalmist speaks to the enemy | el salmista habla con el enemigo :: {Ia} «ele» dá lugar a {Engkau} «tu». | {Ia} "he" gives way to {Engkau} "you". | {Ia} «él» deja paso a {Engkau} «tú».
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: jiwaku = minha alma | my soul | mi alma ;; kepalaku = minha cabeça | my head | mi cabeza ;; tongkat-Mu = teu cajado | your staff | tu cayado ;; nama-Nya = o nome dele | his name | su nombre :: O fim da palavra diz de quem é. | The end of the word tells whose it is. | El final de la palabra dice de quién es.
+
+# Leitura: as bem-aventuranças | Reading: the Beatitudes | Lectura: las bienaventuranzas
+~ Berbahagialah orang yang…
+@ leit
+% MAT.5.3-10
+<pt
+Oito versículos que começam igual: {Berbahagialah orang yang …}. Em seis deles (5:4-9) segue {karena mereka akan …}; o primeiro e o último terminam com {karena merekalah yang empunya Kerajaan Sorga} «porque deles é o Reino dos céus».
+
+## A primeira metade
+
+{berbahagialah} vem de {bahagia} «feliz», com {ber-} e {-lah}, e abre a frase para dar destaque: «felizes são». {orang yang} é «os que»: sem plural marcado, porque o contexto basta.
+
+## A segunda metade
+
+{karena} «porque» e depois {mereka akan} «eles vão». Em três delas o verbo é passivo: {dihibur} «ser consolados», {dipuaskan} «ser saciados», {disebut} «ser chamados». Quem age é Deus, e o texto deixa isso no ar, como faz o grego.
+
+## Expressões
+
+{lemah lembut} «manso»: duas palavras parecidas que juntas formam uma ideia. {murah hati} «misericordioso» é, ao pé da letra, «de coração generoso»; {suci hati} é «de coração puro».
+>
+<en
+Eight verses that begin the same way: {Berbahagialah orang yang …}. In six of them (5:4-9) {karena mereka akan …} follows; the first and the last end with {karena merekalah yang empunya Kerajaan Sorga} "for theirs is the kingdom of heaven".
+
+## The first half
+
+{berbahagialah} comes from {bahagia} "happy", with {ber-} and {-lah}, and opens the sentence for emphasis: "blessed are". {orang yang} is "those who": no plural marking, because the context is enough.
+
+## The second half
+
+{karena} "because" and then {mereka akan} "they will". In three of them the verb is passive: {dihibur} "be comforted", {dipuaskan} "be satisfied", {disebut} "be called". The one who acts is God, and the text leaves that unsaid, as the Greek does.
+
+## Expressions
+
+{lemah lembut} "meek": two similar words that together make one idea. {murah hati} "merciful" is literally "generous of heart"; {suci hati} is "pure of heart".
+>
+<es
+Ocho versículos que empiezan igual: {Berbahagialah orang yang …}. En seis de ellos (5:4-9) sigue {karena mereka akan …}; el primero y el último terminan con {karena merekalah yang empunya Kerajaan Sorga} «porque de ellos es el reino de los cielos».
+
+## La primera mitad
+
+{berbahagialah} viene de {bahagia} «feliz», con {ber-} y {-lah}, y abre la frase para destacar: «dichosos son». {orang yang} es «los que»: sin plural marcado, porque basta el contexto.
+
+## La segunda mitad
+
+{karena} «porque» y luego {mereka akan} «ellos van a». En tres de ellas el verbo es pasivo: {dihibur} «ser consolados», {dipuaskan} «ser saciados», {disebut} «ser llamados». Quien actúa es Dios, y el texto lo deja sin decir, como hace el griego.
+
+## Expresiones
+
+{lemah lembut} «manso»: dos palabras parecidas que juntas forman una idea. {murah hati} «misericordioso» es, literalmente, «de corazón generoso»; {suci hati} es «de corazón puro».
+>
+v bahagia: feliz | happy | feliz
+v berdukacita=dukacita: estar de luto, sofrer | to mourn | estar de duelo
+v lemah lembut=lembut: manso | meek, gentle | manso
+v haus: com sede | thirsty | con sed
+v murah hati=murah: misericordioso | merciful | misericordioso
+v suci: puro, santo | pure, holy | puro, santo
+v damai: paz | peace | paz
+v disebut=sebut: ser chamado | to be called | ser llamado
+v memiliki=milik: possuir | to possess | poseer
+v beroleh=oleh: obter | to obtain | obtener
+r {orang yang} + verbo ou adjetivo = «os que, quem». | {orang yang} + verb or adjective = "those who". | {orang yang} + verbo o adjetivo = «los que, quien».
+r Passiva sem {oleh}: o autor fica subentendido. | Passive without {oleh}: the doer is understood. | Pasiva sin {oleh}: el autor se sobrentiende.
+r {akan} antes do verbo mantém a promessa no futuro. | {akan} before the verb keeps the promise in the future. | {akan} antes del verbo mantiene la promesa en el futuro.
+n Hati em expressões | Hati in expressions | Hati en expresiones :: {hati} «coração» entra em muitas: {rendah hati} «humilde», {sakit hati} «magoado», {hati-hati} «cuidado!». | {hati} "heart" appears in many: {rendah hati} "humble", {sakit hati} "hurt, offended", {hati-hati} "be careful!". | {hati} «corazón» entra en muchas: {rendah hati} «humilde», {sakit hati} «dolido», {hati-hati} «¡cuidado!».
+x Berbahagialah orang yang berdukacita, karena mereka akan dihibur. [MAT.5.4] :: Felizes os que choram, porque serão consolados. | Blessed are those who mourn, for they will be comforted. | Dichosos los que lloran, porque serán consolados.
+x Berbahagialah orang yang lemah lembut [MAT.5.5] :: Felizes os mansos | Blessed are the meek | Dichosos los mansos
+x karena mereka akan melihat Allah [MAT.5.8] :: Porque verão a Deus. | For they will see God. | Porque verán a Dios.
+t As promessas | The promises | Las promesas
+h Quem | Who | Quién || Promessa | Promise | Promesa || Voz | Voice | Voz
+- yang berdukacita || akan dihibur || passiva | passive | pasiva
+- yang lemah lembut || akan memiliki bumi || ativa | active | activa
+- yang lapar dan haus || akan dipuaskan || passiva | passive | pasiva
+- yang suci hatinya || akan melihat Allah || ativa | active | activa
+? Em {mereka akan dihibur}, quem consola? | In {mereka akan dihibur}, who comforts? | En {mereka akan dihibur}, ¿quién consuela? :: Deus, sem ser citado | God, without being named | Dios, sin ser nombrado ;; eles mesmos | they themselves | ellos mismos ;; os discípulos | the disciples | los discípulos :: A passiva sem {oleh} esconde o autor, e na Bíblia isso costuma apontar para Deus. | A passive without {oleh} hides the doer, and in the Bible this usually points to God. | La pasiva sin {oleh} esconde al autor, y en la Biblia eso suele señalar a Dios.
+_ Complete: «Berbahagialah ___ yang membawa damai». | Fill in: "Berbahagialah ___ yang membawa damai". | Completa: «Berbahagialah ___ yang membawa damai». :: orang :: «Pessoa». | "Person". | «Persona». :: {orang yang} é «os que», o molde de todas as bem-aventuranças. | {orang yang} is "those who", the pattern of all the Beatitudes. | {orang yang} es «los que», el molde de todas las bienaventuranzas.
+? {murah hati} é: | {murah hati} is: | {murah hati} es: :: misericordioso | merciful | misericordioso ;; triste | sad | triste ;; barato | cheap | barato :: {murah} sozinho pode ser «barato», mas com {hati} é «generoso de coração». | {murah} alone can be "cheap", but with {hati} it is "generous of heart". | {murah} solo puede ser «barato», pero con {hati} es «generoso de corazón».
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: lapar = com fome | hungry | con hambre ;; haus = com sede | thirsty | con sed ;; damai = paz | peace | paz ;; suci = puro | pure | puro :: As quatro estão em Mateus 5:6-9. | All four are in Matthew 5:6-9. | Las cuatro están en Mateo 5:6-9.
+
+# Leitura: 1 Coríntios 13 | Reading: 1 Corinthians 13 | Lectura: 1 Corintios 13
+~ Kasih itu sabar
+@ leit
+% 1CO.13.4-7, 1CO.13.13
+<pt
+O capítulo do amor treina a frase sem verbo «ser» e a negação.
+
+## Kasih itu sabar
+
+{kasih} é «amor», o amor que se dá. {itu} o apresenta como assunto: «o amor é paciente». Entre {kasih itu} e {sabar} não entra nada.
+
+## A lista do que ele não é
+
+O versículo 4 segue com {tidak}, porque depois vêm verbos e adjetivos: {tidak cemburu} «não tem ciúme», {tidak sombong} «não é orgulhoso». {memegahkan diri} é «gabar-se»; {diri} é «si mesmo».
+
+## Os três que ficam
+
+O versículo 13 conta: {iman, pengharapan dan kasih}. {iman} é «fé». {pengharapan} é «esperança», de {harap} «esperar» com {peN-…-an}. E a comparação final usa {paling besar} «o maior», com {ialah} «é», primo de {adalah}.
+
+## kasih e cinta
+
+{cinta} é amor em geral, inclusive o romântico. {kasih} é o mais usado na Bíblia para o amor de Deus e ao próximo.
+>
+<en
+The love chapter practices the sentence without "to be" and negation.
+
+## Kasih itu sabar
+
+{kasih} is "love", the love that gives itself. {itu} presents it as the topic: "love is patient". Nothing goes between {kasih itu} and {sabar}.
+
+## The list of what it is not
+
+Verse 4 continues with {tidak}, because verbs and adjectives follow: {tidak cemburu} "is not jealous", {tidak sombong} "is not proud". {memegahkan diri} is "boast"; {diri} is "oneself".
+
+## The three that remain
+
+Verse 13 counts them: {iman, pengharapan dan kasih}. {iman} is "faith". {pengharapan} is "hope", from {harap} "hope" with {peN-…-an}. And the final comparison uses {paling besar} "the greatest", with {ialah} "is", a cousin of {adalah}.
+
+## kasih and cinta
+
+{cinta} is love in general, including romantic love. {kasih} is the Bible's usual word for God's love and love for one's neighbor.
+>
+<es
+El capítulo del amor practica la frase sin verbo «ser» y la negación.
+
+## Kasih itu sabar
+
+{kasih} es «amor», el amor que se da. {itu} lo presenta como tema: «el amor es paciente». Entre {kasih itu} y {sabar} no entra nada.
+
+## La lista de lo que no es
+
+El versículo 4 sigue con {tidak}, porque después vienen verbos y adjetivos: {tidak cemburu} «no es celoso», {tidak sombong} «no es orgulloso». {memegahkan diri} es «jactarse»; {diri} es «uno mismo».
+
+## Los tres que quedan
+
+El versículo 13 los cuenta: {iman, pengharapan dan kasih}. {iman} es «fe». {pengharapan} es «esperanza», de {harap} «esperar» con {peN-…-an}. Y la comparación final usa {paling besar} «el mayor», con {ialah} «es», primo de {adalah}.
+
+## kasih y cinta
+
+{cinta} es amor en general, también el romántico. {kasih} es el más usado en la Biblia para el amor de Dios y al prójimo.
+>
+v kasih: amor (que se dá) | love (self-giving) | amor (que se da)
+v sabar: paciente | patient | paciente
+v cemburu: ter ciúme | jealous | celoso
+v sombong: orgulhoso | proud | orgulloso
+v diri: si mesmo | oneself | uno mismo
+v iman: fé | faith | fe
+v pengharapan=harap: esperança | hope | esperanza
+v ialah: é | is | es
+v yaitu: isto é, a saber | namely | es decir
+r Nome + {itu} + adjetivo: frase completa, sem «é». | Noun + {itu} + adjective: a full sentence, with no "is". | Nombre + {itu} + adjetivo: frase completa, sin «es».
+r Adjetivo se nega com {tidak}. | Adjectives are negated with {tidak}. | El adjetivo se niega con {tidak}.
+r {ialah} liga dois nomes, como {adalah}. | {ialah} links two nouns, like {adalah}. | {ialah} une dos nombres, como {adalah}.
+n Diri | Diri | Diri :: {diri} faz o reflexivo: {diri sendiri} «si mesmo», {dirimu} «ti mesmo», como em «ama o próximo como a ti mesmo». | {diri} makes the reflexive: {diri sendiri} "oneself", {dirimu} "yourself", as in "love your neighbor as yourself". | {diri} hace el reflexivo: {diri sendiri} «uno mismo», {dirimu} «ti mismo», como en «ama a tu prójimo como a ti mismo».
+x Kasih itu sabar; kasih itu murah hati [1CO.13.4] :: O amor é paciente, o amor é bondoso. | Love is patient, love is kind. | El amor es paciente, es bondadoso.
+x yaitu iman, pengharapan dan kasih [1CO.13.13] :: A fé, a esperança e o amor | faith, hope and love | la fe, la esperanza y el amor
+x Allah adalah kasih. :: Deus é amor. | God is love. | Dios es amor.
+t O amor é, o amor não é | Love is, love is not | El amor es, el amor no es
+h É | Is | Es || Não é | Is not | No es
+- sabar (paciente) | sabar (patient) | sabar (paciente) || tidak cemburu (sem ciúme) | tidak cemburu (not jealous) | tidak cemburu (no celoso)
+- murah hati (bondoso) | murah hati (kind) | murah hati (bondadoso) || tidak sombong (sem orgulho) | tidak sombong (not proud) | tidak sombong (no orgulloso)
+? «O amor é paciente»: qual está certa? | "Love is patient": which is right? | «El amor es paciente»: ¿cuál es correcta? :: Kasih itu sabar ;; Kasih adalah sabar ;; Kasih bukan sabar :: Diante de adjetivo não se usa {adalah}. | {adalah} is not used before an adjective. | Ante un adjetivo no se usa {adalah}.
+_ Complete: «Kasih itu ___ sombong» («o amor não é orgulhoso»). | Fill in: "Kasih itu ___ sombong" ("love is not proud"). | Completa: «Kasih itu ___ sombong» («el amor no es orgulloso»). :: tidak :: {sombong} é adjetivo. | {sombong} is an adjective. | {sombong} es adjetivo. :: Adjetivos e verbos se negam com {tidak}. | Adjectives and verbs are negated with {tidak}. | Los adjetivos y los verbos se niegan con {tidak}.
+? {pengharapan} vem de: | {pengharapan} comes from: | {pengharapan} viene de: :: harap ;; harapan ;; hara :: O molde é {peN-…-an}, e a raiz fica no meio. | The pattern is {peN-…-an}, and the root is in the middle. | El molde es {peN-…-an}, y la raíz queda en medio.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: iman = fé | faith | fe ;; pengharapan = esperança | hope | esperanza ;; kasih = amor | love | amor ;; sabar = paciente | patient | paciente :: As três primeiras são as que permanecem, no versículo 13. | The first three are the ones that remain, in verse 13. | Las tres primeras son las que permanecen, en el versículo 13.
+
+# Leitura: Filipenses 2 | Reading: Philippians 2 | Lectura: Filipenses 2
+~ mengosongkan diri, merendahkan diri
+@ leit
+% PHP.2.5-11
+<pt
+O hino de Cristo desce e depois sobe, e os verbos mostram o movimento.
+
+## Descer
+
+{mengosongkan diri-Nya} «esvaziou-se»: de {kosong} «vazio», com {meN-} e {-kan}. O k de {kosong} caiu. {merendahkan diri-Nya} «humilhou-se»: de {rendah} «baixo». {taat sampai mati} é «obediente até a morte».
+
+O objeto dos dois é {diri-Nya} «a si mesmo». Ele não foi esvaziado por outro: a voz é ativa.
+
+## Subir
+
+No versículo 9 o sujeito muda: agora é {Allah}. {sangat meninggikan Dia} «o exaltou muito», de {tinggi} «alto». {mengaruniakan} «conceder de graça» vem de {karunia} «dom».
+
+## O final
+
+{supaya} «para que» abre a finalidade: que todo joelho se dobre e {segala lidah mengaku} «toda língua confesse». O que ela confessa vem com {adalah}: {Yesus Kristus adalah Tuhan}.
+>
+<en
+The hymn of Christ goes down and then up, and the verbs show the movement.
+
+## Going down
+
+{mengosongkan diri-Nya} "emptied himself": from {kosong} "empty", with {meN-} and {-kan}. The k of {kosong} dropped. {merendahkan diri-Nya} "humbled himself": from {rendah} "low". {taat sampai mati} is "obedient unto death".
+
+The object of both is {diri-Nya} "himself". He was not emptied by someone else: the voice is active.
+
+## Going up
+
+In verse 9 the subject changes: now it is {Allah}. {sangat meninggikan Dia} "highly exalted him", from {tinggi} "high". {mengaruniakan} "grant freely" comes from {karunia} "gift".
+
+## The ending
+
+{supaya} "so that" opens the purpose: that every knee should bow and {segala lidah mengaku} "every tongue confess". What it confesses comes with {adalah}: {Yesus Kristus adalah Tuhan}.
+>
+<es
+El himno de Cristo baja y luego sube, y los verbos muestran el movimiento.
+
+## Bajar
+
+{mengosongkan diri-Nya} «se vació»: de {kosong} «vacío», con {meN-} y {-kan}. La k de {kosong} cayó. {merendahkan diri-Nya} «se humilló»: de {rendah} «bajo». {taat sampai mati} es «obediente hasta la muerte».
+
+El objeto de los dos es {diri-Nya} «a sí mismo». No lo vació otro: la voz es activa.
+
+## Subir
+
+En el versículo 9 cambia el sujeto: ahora es {Allah}. {sangat meninggikan Dia} «lo exaltó mucho», de {tinggi} «alto». {mengaruniakan} «conceder de gracia» viene de {karunia} «don».
+
+## El final
+
+{supaya} «para que» abre la finalidad: que toda rodilla se doble y {segala lidah mengaku} «toda lengua confiese». Lo que confiesa viene con {adalah}: {Yesus Kristus adalah Tuhan}.
+>
+v mengosongkan=kosong: esvaziar | to empty | vaciar
+v merendahkan=rendah: rebaixar, humilhar | to humble, to lower | humillar, rebajar
+v taat: obediente | obedient | obediente
+v mati: morrer, morto | to die, dead | morir, muerto
+v meninggikan=tinggi: exaltar | to exalt | exaltar
+v mengaruniakan=karunia: conceder de graça | to grant freely | conceder de gracia
+v lidah: língua | tongue | lengua
+v mengaku=aku: confessar | to confess | confesar
+v hamba: servo | servant | siervo
+r Adjetivo + {meN-…-kan} = levar a esse estado. | Adjective + {meN-…-kan} = bring to that state. | Adjetivo + {meN-…-kan} = llevar a ese estado.
+r {diri} + {-Nya} = «a si mesmo», referido a Cristo. | {diri} + {-Nya} = "himself", referring to Christ. | {diri} + {-Nya} = «a sí mismo», referido a Cristo.
+r {supaya} introduz a finalidade de tudo o que veio antes. | {supaya} introduces the purpose of all that came before. | {supaya} introduce la finalidad de todo lo anterior.
+n Mengaku | Mengaku | Mengaku :: {mengaku} vem de {aku} «eu»: é dizer «sou eu», assumir, confessar. | {mengaku} comes from {aku} "I": to say "it is I", to own up, to confess. | {mengaku} viene de {aku} «yo»: es decir «soy yo», reconocer, confesar.
+x dan taat sampai mati [PHP.2.8] :: Obediente até a morte | obedient to the point of death | obediente hasta la muerte
+x Allah sangat meninggikan Dia [PHP.2.9] :: Deus o exaltou soberanamente. | God highly exalted him. | Dios lo exaltó hasta lo sumo.
+x Yesus Kristus adalah Tuhan [PHP.2.11] :: Jesus Cristo é o Senhor. | Jesus Christ is Lord. | Jesucristo es el Señor.
+t Os verbos do hino | The verbs of the hymn | Los verbos del himno
+h Verbo | Verb | Verbo || Raiz | Root | Raíz || Direção | Direction | Dirección
+- mengosongkan || kosong (vazio) | kosong (empty) | kosong (vacío) || desce | down | baja
+- merendahkan || rendah (baixo) | rendah (low) | rendah (bajo) || desce | down | baja
+- meninggikan || tinggi (alto) | tinggi (high) | tinggi (alto) || sobe | up | sube
+? Quem é o sujeito de {meninggikan}? | Who is the subject of {meninggikan}? | ¿Quién es el sujeto de {meninggikan}? :: Allah ;; Yesus ;; segala lidah :: Cristo desce por si mesmo, mas quem o exalta é Deus. | Christ goes down by himself, but it is God who exalts him. | Cristo baja por sí mismo, pero quien lo exalta es Dios.
+_ Forme «exaltar» com {meN-…-kan} e {tinggi}: ___ | Form "exalt" with {meN-…-kan} and {tinggi}: ___ | Forma «exaltar» con {meN-…-kan} y {tinggi}: ___ :: meninggikan :: O t cai. | The t drops. | La t cae. :: {tinggi} é «alto»; com {-kan}, «tornar alto». O t some diante de {men-}. | {tinggi} is "high"; with {-kan}, "make high". The t disappears before {men-}. | {tinggi} es «alto»; con {-kan}, «hacer alto». La t desaparece ante {men-}.
+? {diri-Nya} em {mengosongkan diri-Nya} é: | {diri-Nya} in {mengosongkan diri-Nya} is: | {diri-Nya} en {mengosongkan diri-Nya} es: :: a si mesmo | himself | a sí mismo ;; o trono dele | his throne | su trono ;; por eles | for them | por ellos :: {diri} faz o reflexivo, e {-Nya} diz de quem se fala. | {diri} makes the reflexive, and {-Nya} says who is meant. | {diri} hace el reflexivo, y {-Nya} dice de quién se habla.
+& Ligue o verbo à raiz. | Match the verb with its root. | Une el verbo con su raíz. :: mengosongkan = kosong ;; merendahkan = rendah ;; mengaku = aku ;; mengaruniakan = karunia :: O k caiu em {kosong} e em {karunia}; {aku} e {rendah} ficaram inteiros. | The k dropped in {kosong} and {karunia}; {aku} and {rendah} stayed whole. | La k cayó en {kosong} y en {karunia}; {aku} y {rendah} quedaron enteros.
+
+# Leitura: a carta de Tiago | Reading: the letter of James | Lectura: la carta de Santiago
+~ hendaklah, janganlah, iman dan perbuatan
+@ leit
+% JAS.1.2-3, JAS.1.19, JAS.1.22, JAS.2.17
+<pt
+Tiago dá conselhos, e por isso reúne todas as formas de mandar.
+
+## Convite com -lah
+
+{anggaplah sebagai suatu kebahagiaan} «considerai motivo de alegria». {anggap} é «considerar», sem {meN-} porque é ordem. {berbagai-bagai} «de vários tipos» é uma forma repetida.
+
+## hendaklah
+
+Em 1:19, {hendaklah} é «que seja, deve»: cada um deve ser {cepat untuk mendengar} «pronto para ouvir» e {lambat untuk berkata-kata} «lento para falar». {untuk} liga o adjetivo ao verbo.
+
+## Fazer, e não só ouvir
+
+Em 1:22 o conselho é {hendaklah kamu menjadi pelaku firman} «sede praticantes da palavra». {pelaku} é «quem faz», de {laku}, com {pe-}. A oposição vem com {hanya} «só».
+
+## Fé e obras
+
+{iman} é «fé» e {perbuatan} é «obra», de {buat} «fazer», com {per-…-an}. O curso termina onde Tiago insiste: saber a regra é bom, usar é melhor. Abra um capítulo na Terjemahan Baru e leia.
+>
+<en
+James gives advice, so he brings together every way of giving orders.
+
+## Invitation with -lah
+
+{anggaplah sebagai suatu kebahagiaan} "consider it a joy". {anggap} is "consider", without {meN-} because it is a command. {berbagai-bagai} "of various kinds" is a repeated form.
+
+## hendaklah
+
+In 1:19, {hendaklah} is "let it be, should": everyone should be {cepat untuk mendengar} "quick to hear" and {lambat untuk berkata-kata} "slow to speak". {untuk} links the adjective to the verb.
+
+## Doing, not just hearing
+
+In 1:22 the advice is {hendaklah kamu menjadi pelaku firman} "be doers of the word". {pelaku} is "doer", from {laku}, with {pe-}. The contrast comes with {hanya} "only".
+
+## Faith and works
+
+{iman} is "faith" and {perbuatan} is "deed", from {buat} "do", with {per-…-an}. The course ends where James insists: knowing the rule is good, using it is better. Open a chapter in the Terjemahan Baru and read.
+>
+<es
+Santiago da consejos, y por eso reúne todas las formas de mandar.
+
+## Invitación con -lah
+
+{anggaplah sebagai suatu kebahagiaan} «consideradlo motivo de alegría». {anggap} es «considerar», sin {meN-} porque es orden. {berbagai-bagai} «de varias clases» es una forma repetida.
+
+## hendaklah
+
+En 1:19, {hendaklah} es «que sea, debe»: cada uno debe ser {cepat untuk mendengar} «pronto para oír» y {lambat untuk berkata-kata} «lento para hablar». {untuk} une el adjetivo con el verbo.
+
+## Hacer, y no solo oír
+
+En 1:22 el consejo es {hendaklah kamu menjadi pelaku firman} «sed hacedores de la palabra». {pelaku} es «quien hace», de {laku}, con {pe-}. La oposición viene con {hanya} «solo».
+
+## Fe y obras
+
+{iman} es «fe» y {perbuatan} es «obra», de {buat} «hacer», con {per-…-an}. El curso termina donde Santiago insiste: saber la regla es bueno, usarla es mejor. Abre un capítulo en la Terjemahan Baru y lee.
+>
+v anggaplah=anggap: considerai! | consider! | ¡considerad!
+v kebahagiaan=bahagia: felicidade, alegria | happiness, joy | felicidad, alegría
+v pencobaan=coba: provação, tentação | trial, temptation | prueba, tentación
+v ketekunan=tekun: perseverança | perseverance | perseverancia
+v lambat: lento | slow | lento
+v pelaku=laku: quem faz, praticante | doer | quien hace, hacedor
+v perbuatan=buat: obra, ação | deed, work | obra, acción
+v ujian=uji: prova | test | prueba
+v menghasilkan=hasil: produzir | to produce | producir
+r Ordem com objeto: raiz + {-lah}, sem {meN-}. | Command with an object: root + {-lah}, no {meN-}. | Orden con objeto: raíz + {-lah}, sin {meN-}.
+r {hendaklah} aconselha; {janganlah} proíbe. | {hendaklah} advises; {janganlah} forbids. | {hendaklah} aconseja; {janganlah} prohíbe.
+r Adjetivo + {untuk} + verbo: «pronto para ouvir». | Adjective + {untuk} + verb: "quick to hear". | Adjetivo + {untuk} + verbo: «pronto para oír».
+n Continue lendo | Keep reading | Sigue leyendo :: Escolha textos com frases curtas, como João, 1 João e os Salmos. Procure a raiz de cada palavra nova no dicionário. | Choose texts with short sentences, such as John, 1 John and the Psalms. Look up the root of each new word in the dictionary. | Elige textos de frases cortas, como Juan, 1 Juan y los Salmos. Busca en el diccionario la raíz de cada palabra nueva.
+x ujian terhadap imanmu itu menghasilkan ketekunan [JAS.1.3] :: A prova da vossa fé produz perseverança. | The testing of your faith produces perseverance. | La prueba de vuestra fe produce perseverancia.
+x anggaplah sebagai suatu kebahagiaan [JAS.1.2] :: Considerai motivo de alegria. | Consider it a joy. | Consideradlo motivo de alegría.
+x Hendaklah kita saling mengasihi. :: Amemo-nos uns aos outros. | Let us love one another. | Amémonos unos a otros.
+t Formas de mandar em Tiago | Ways of commanding in James | Formas de mandar en Santiago
+h Forma | Form | Forma || Força | Force | Fuerza || Exemplo | Example | Ejemplo
+- -lah || ordem ou convite | command or invitation | orden o invitación || anggaplah
+- hendaklah || conselho | advice | consejo || hendaklah cepat untuk mendengar
+- janganlah || proibição | prohibition | prohibición || janganlah bersumpah
+? Por que se diz {anggaplah} e não a forma com {meN-}? | Why {anggaplah} and not the form with {meN-}? | ¿Por qué se dice {anggaplah} y no la forma con {meN-}? :: porque é uma ordem com objeto | because it is a command with an object | porque es una orden con objeto ;; porque é passado | because it is past | porque es pasado ;; porque é um nome | because it is a noun | porque es un nombre :: Na ordem com objeto, o verbo perde {meN-}. | In a command with an object, the verb loses {meN-}. | En la orden con objeto, el verbo pierde {meN-}.
+_ Complete com a forma em -lah de Tiago 1:19: «setiap orang ___ cepat untuk mendengar» («cada um deve ser pronto para ouvir»). | Fill in the -lah form from James 1:19: "setiap orang ___ cepat untuk mendengar" ("everyone should be quick to hear"). | Completa con la forma en -lah de Santiago 1:19: «setiap orang ___ cepat untuk mendengar» («cada uno debe ser pronto para oír»). :: hendaklah :: «Que seja, deve». | "Let it be, should". | «Que sea, debe». :: {hendaklah} aconselha com seriedade, sem o tom seco da ordem. | {hendaklah} gives serious advice without the bluntness of a command. | {hendaklah} aconseja con seriedad, sin el tono seco de la orden.
+? {perbuatan} é: | {perbuatan} is: | {perbuatan} es: :: obra, o que se faz | deed, what is done | obra, lo que se hace ;; quem faz | the doer | quien hace ;; fé | faith | fe :: {per-…-an} dá a ação ou o resultado. Quem faz é {pelaku}. | {per-…-an} gives the action or result. The doer is {pelaku}. | {per-…-an} da la acción o el resultado. Quien hace es {pelaku}.
+& Ligue o nome à raiz. | Match the noun with its root. | Une el nombre con su raíz. :: pencobaan = coba ;; ketekunan = tekun ;; perbuatan = buat ;; kebahagiaan = bahagia :: Reconhecer o molde é o caminho mais curto até o dicionário. | Recognizing the pattern is the shortest way to the dictionary. | Reconocer el molde es el camino más corto al diccionario.

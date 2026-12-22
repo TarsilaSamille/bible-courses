@@ -2,164 +2,56 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 30,
-  section: T('Lectura'),
   title: T('Lectura: Filipenses 2'),
-  subtitle: T('el himno de Cristo: verbos que bajan y suben'),
-  body: C(`## Un himno en prosa
+  subtitle: T('mengosongkan diri, merendahkan diri'),
+  section: T('Lecturas'),
+  bibleRef: ['PHP.2.5-11'],
+  body: C(`El himno de Cristo baja y luego sube, y los verbos muestran el movimiento.
 
-{Filipenses 2:6-11} es uno de los pasajes más conocidos del Nuevo Testamento: Cristo, que estaba en forma de Dios, baja hasta la muerte en la cruz, y Dios lo exalta por encima de todo nombre. La TB traduce el pasaje en prosa corrida, pero el movimiento del himno sigue ahí, y quienes lo llevan son los verbos.
+## Bajar
 
-Lea el pasaje en su Biblia en tres pasadas. Primera: subraye los verbos con {meN-} y {-kan}. Segunda: marque las palabras de enlace ({yang}, {walaupun}, {melainkan}, {sebagai}, {supaya}). Tercera: busque el {-Nya} con mayúscula.
+{mengosongkan diri-Nya} «se vació»: de {kosong} «vacío», con {meN-} y {-kan}. La k de {kosong} cayó. {merendahkan diri-Nya} «se humilló»: de {rendah} «bajo». {taat sampai mati} es «obediente hasta la muerte».
 
-## Cuatro verbos con meN-…-kan
+El objeto de los dos es {diri-Nya} «a sí mismo». No lo vació otro: la voz es activa.
 
-El sufijo {-kan} sobre una raíz de adjetivo o de sustantivo quiere decir «hacer que quede así». El himno usa cuatro verbos de este tipo, y dibujan la bajada y la subida:
+## Subir
 
-- {mengosongkan} viene de {kosong} «vacío»: «vaciar». En {mengosongkan diri-Nya sendiri}, Cristo se vacía a sí mismo (v. 7).
-- {merendahkan} viene de {rendah} «bajo»: «bajar, humillar». En {merendahkan diri-Nya}, se humilla (v. 8).
-- {meninggikan} viene de {tinggi} «alto»: «elevar, exaltar». En {Allah sangat meninggikan Dia}, Dios lo exalta en gran manera (v. 9).
-- {mengaruniakan} viene de {karunia} «don, gracia»: «conceder». Dios le concede {nama di atas segala nama} (v. 9).
+En el versículo 9 cambia el sujeto: ahora es {Allah}. {sangat meninggikan Dia} «lo exaltó mucho», de {tinggi} «alto». {mengaruniakan} «conceder de gracia» viene de {karunia} «don».
 
-Fíjese en que el prefijo cambia según la primera letra de la raíz: {meng-} ante vocal y ante k (que cae: {kosong} → {mengosongkan}), {me-} ante r ({merendahkan}), {men-} ante t (que cae: {tinggi} → {meninggikan}). Es la misma regla de la lección 2.
+## El final
 
-## El -Nya con mayúscula
-
-{-Nya} es el pronombre «él, de él» pegado a la palabra. La TB lo escribe con mayúscula cuando se refiere a Dios o a Cristo: {diri-Nya}, {kepada-Nya}. Es solo una convención de respeto; la gramática es la misma del {-nya} minúsculo.
-
-{diri-Nya sendiri} es el reflexivo: {diri} «el propio ser» + {-Nya} «de él» + {sendiri} «mismo». Cuando la acción recae sobre quien la hace, el indonesio usa {diri}.
-
-## Las palabras de enlace
-
-El pasaje es una frase larga cosida con pocas palabras:
-
-- {yang} abre el v. 6 y retoma «Cristo Jesús» del v. 5: «el cual».
-- {walaupun} «aunque»: {walaupun dalam rupa Allah}.
-- {melainkan} «sino», después de una negación: no se aferró, {melainkan} se vació.
-- {sebagai} «como, en condición de», siempre ante un sustantivo: {dalam keadaan sebagai manusia}.
-- {sampai} «hasta»: {taat sampai mati}.
-- {itulah sebabnya} «por eso» (v. 9): {itu} + {-lah} de énfasis + {sebab} «causa» + {-nya}.
-- {supaya} «para que» (v. 10).
-
-## telah y el tiempo
-
-El indonesio no marca tiempo en el verbo. {telah} es la versión escrita y formal de {sudah}: dice que la acción está terminada. En {telah mengosongkan}, la TB marca el vaciamiento como hecho cumplido. El español elige el pretérito por el contexto; el indonesio solo necesita {telah}.`),
+{supaya} «para que» abre la finalidad: que toda rodilla se doble y {segala lidah mengaku} «toda lengua confiese». Lo que confiesa viene con {adalah}: {Yesus Kristus adalah Tuhan}.`),
   vocab: [
     V('mengosongkan', 'kosong', 'vaciar'),
-    V('merendahkan', 'rendah', 'humillar, bajar'),
-    V('meninggikan', 'tinggi', 'exaltar, elevar'),
-    V('mengaruniakan', 'karunia', 'conceder'),
-    V('diri', 'diri', 'sí mismo, el propio ser'),
-    V('sendiri', 'sendiri', 'mismo, propio'),
-    V('rupa', 'rupa', 'forma, apariencia'),
-    V('hamba', 'hamba', 'siervo'),
-    V('walaupun', 'walaupun', 'aunque'),
-    V('melainkan', 'melainkan', 'sino (después de negación)'),
-    V('sebagai', 'sebagai', 'como, en condición de'),
+    V('merendahkan', 'rendah', 'humillar, rebajar'),
     V('taat', 'taat', 'obediente'),
-    V('sampai', 'sampai', 'hasta'),
-    V('salib', 'salib', 'cruz'),
-    V('segala', 'segala', 'todo, todos'),
-    V('supaya', 'supaya', 'para que'),
-    V('telah', 'telah', 'ya (acción terminada, formal)'),
-    V('Tuhan', 'Tuhan', 'Señor'),
+    V('mati', 'mati', 'morir, muerto'),
+    V('meninggikan', 'tinggi', 'exaltar'),
+    V('mengaruniakan', 'karunia', 'conceder de gracia'),
+    V('lidah', 'lidah', 'lengua'),
+    V('mengaku', 'aku', 'confesar'),
+    V('hamba', 'hamba', 'siervo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('{meN-} + raíz de adjetivo o sustantivo + {-kan} = «hacer que quede así»: {kosong} → {mengosongkan}, {tinggi} → {meninggikan}.'),
-    },
-    {
-      n: '2',
-      text: T('El prefijo se ajusta a la primera letra de la raíz: k y t caen ({mengosongkan}, {meninggikan}); ante r queda {me-} ({merendahkan}).'),
-    },
-    {
-      n: '3',
-      text: T('{-Nya} con mayúscula se refiere a Dios o a Cristo; {diri-Nya sendiri} = «a sí mismo».'),
-    },
-    {
-      n: '4',
-      text: T('{sebagai} va siempre antes de un sustantivo: «como, en condición de».'),
-    },
-    {
-      n: '5',
-      text: T('{telah} es la forma escrita de {sudah}: marca acción terminada, no tiempo pasado.'),
-    },
+    { n: '1', text: T('Adjetivo + {meN-…-kan} = llevar a ese estado.') },
+    { n: '2', text: T('{diri} + {-Nya} = «a sí mismo», referido a Cristo.') },
+    { n: '3', text: T('{supaya} introduce la finalidad de todo lo anterior.') },
   ],
   notes: [
-    {
-      label: T('Ediciones de la TB'),
-      text: T('La redacción de la TB puede variar un poco entre ediciones. Si su copia trae otra palabra en un punto aislado, los verbos y los enlaces estudiados aquí siguen siendo los mismos.'),
-    },
-    {
-      label: T('Cuidado'),
-      text: T('{meninggikan} no es «ponerse alto»; es «hacer alto» a alguien o algo. Quien está alto es sujeto de {tinggi}, sin afijo.'),
-    },
+    { label: T('Mengaku'), text: T('{mengaku} viene de {aku} «yo»: es decir «soy yo», reconocer, confesar.') },
   ],
   examples: [
-    { text: 'Ia mengosongkan diri-Nya sendiri.', gloss: T('Él se vació a sí mismo.') },
-    { text: 'Ia merendahkan diri-Nya.', gloss: T('Él se humilló.') },
-    { text: 'Allah meninggikan Dia.', gloss: T('Dios lo exaltó.') },
-    { text: 'Gelas itu kosong.', gloss: T('El vaso está vacío.') },
-    { text: 'Saya mengosongkan gelas itu.', gloss: T('Vacié el vaso.') },
-    { text: 'Dia datang sebagai hamba.', gloss: T('Vino como siervo.') },
-    { text: 'Walaupun hujan, mereka pergi.', gloss: T('Aunque llovía, se fueron.') },
-    { text: 'Ia taat sampai mati.', gloss: T('Fue obediente hasta la muerte.') },
-    { text: 'Surat itu telah ditulis.', gloss: T('La carta ya fue escrita.') },
-    { text: 'Yesus Kristus adalah Tuhan.', gloss: T('Jesucristo es Señor.') },
+    { text: 'dan taat sampai mati', gloss: T('obediente hasta la muerte') },
+    { text: 'Allah sangat meninggikan Dia', gloss: T('Dios lo exaltó hasta lo sumo.') },
+    { text: 'Yesus Kristus adalah Tuhan', gloss: T('Jesucristo es el Señor.') },
   ],
   tables: [
-    {
-      caption: T('Raíz y verbo con meN-…-kan'),
-      head: [T('Raíz'), T('Sentido'), T('Verbo'), T('Sentido del verbo')],
-      rows: [
-        ['kosong', T('vacío'), 'mengosongkan', T('vaciar')],
-        ['rendah', T('bajo'), 'merendahkan', T('humillar, bajar')],
-        ['tinggi', T('alto'), 'meninggikan', T('exaltar, elevar')],
-        ['karunia', T('don, gracia'), 'mengaruniakan', T('conceder')],
-      ],
-    },
-    {
-      caption: T('Palabras de enlace del pasaje'),
-      head: [T('Palabra'), T('Sentido'), T('Dónde')],
-      rows: [
-        ['yang', T('el cual, que'), T('v. 6')],
-        ['walaupun', T('aunque'), T('v. 6')],
-        ['melainkan', T('sino'), T('v. 7')],
-        ['sebagai', T('como, en condición de'), T('v. 6 y 8')],
-        ['itulah sebabnya', T('por eso'), T('v. 9')],
-        ['supaya', T('para que'), T('v. 10')],
-      ],
-    },
+    { caption: T('Los verbos del himno'), head: [T('Verbo'), T('Raíz'), T('Dirección')], rows: [['mengosongkan', T('kosong (vacío)'), T('baja')], ['merendahkan', T('rendah (bajo)'), T('baja')], ['meninggikan', T('tinggi (alto)'), T('sube')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {mengosongkan diri-Nya sendiri}, ¿de qué raíz viene el verbo?'),
-    options: [T('kosong «vacío»'), T('sendiri «mismo»'), T('diri «sí mismo»'), T('tinggi «alto»')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('¿Quién es el sujeto de {meninggikan}?'), options: [T('Allah'), T('Yesus'), T('segala lidah')], answer: 0, explanation: T('Cristo baja por sí mismo, pero quien lo exalta es Dios.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: «Dios lo exaltó» = Allah ___ Dia.'),
-      answer: 'meninggikan',
-      hint: T('meN- + tinggi + -kan, con la t que cae.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué palabra va siempre antes de un sustantivo y quiere decir «como, en condición de»?'),
-      options: [T('sebagai'), T('walaupun'), T('telah'), T('supaya')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Una el verbo con su sentido'),
-      pairs: [
-        { a: T('{mengosongkan}'), b: T('vaciar') },
-        { a: T('{merendahkan}'), b: T('humillar') },
-        { a: T('{meninggikan}'), b: T('exaltar') },
-        { a: T('{mengaruniakan}'), b: T('conceder') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Forma «exaltar» con {meN-…-kan} y {tinggi}: ___'), answer: 'meninggikan', hint: T('La t cae.'), explanation: T('{tinggi} es «alto»; con {-kan}, «hacer alto». La t desaparece ante {men-}.') },
+    { kind: 'choose', prompt: T('{diri-Nya} en {mengosongkan diri-Nya} es:'), options: [T('a sí mismo'), T('su trono'), T('por ellos')], answer: 0, explanation: T('{diri} hace el reflexivo, y {-Nya} dice de quién se habla.') },
+    { kind: 'match', prompt: T('Une el verbo con su raíz.'), pairs: [{ a: 'mengosongkan', b: 'kosong' }, { a: 'merendahkan', b: 'rendah' }, { a: 'mengaku', b: 'aku' }, { a: 'mengaruniakan', b: 'karunia' }], answer: [0, 1, 2, 3], explanation: T('La k cayó en {kosong} y en {karunia}; {aku} y {rendah} quedaron enteros.') },
   ],
 };

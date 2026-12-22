@@ -2,92 +2,57 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 2,
-  title: T('Sustantivos y prefijos meN-, ber- y di-'),
-  subtitle: T('meN- + verbo; ber- + sustantivo; di- + verbo'),
-  section: T('El nombre'),
-  body: C(`Con meN-, la vocal {e} y la consonante nasal de {meng-} pueden fusionarse y producir una forma inicial nueva. En {mempersembahkan}, la raíz {sembah} empieza por /s/ y recibe [p] de {per-}; la consonante inicial de la raíz no se pierde. El alomorfo común es {meng-}: {meng- + baca} → {membaca}; delante de {r} se mantiene {men-}: {men- + dengar} → {mendengar}.
+  title: T('La frase simple y el orden'),
+  subtitle: T('sujeto, verbo, objeto; adalah'),
+  section: T('La frase'),
+  bibleRef: ['GEN.1.1', 'GEN.1.4', 'MAT.5.14'],
+  body: C(`El orden normal es como en español: sujeto, verbo, objeto. {Allah menciptakan langit} es «Dios creó el cielo».
 
-meN- indica una acción vista desde el participante: {me- + baca} → {membaca} «leer»; {men- + dengar} → {mendengar} «oír»; {meng- + kasih + -i} → {mengasihi} «amar». Los plurales nominales suelen reducirse con meN-: {murid} → {memurid} «los discípulos».
+## Lo que no existe
 
-ber- forma estados, capacidades, posiciones o posesión: {ber- + doa} → {berdoa} «orar»; {ber- + jalan} → {berjalan} «caminar»; {ber- + hasil} → {berhasil} «tener éxito». Su objeto puede ir después: {berdoa kepada Allah}.
+No hay artículo, género ni conjugación. {buku} puede ser «libro», «un libro» o «el libro»; decide el contexto. El verbo queda igual para todas las personas y todos los tiempos.
 
-di- forma una acción no agentiva: {di- + baca} → {dibaca} «ser leído»; {di- + salib + -kan} → {disalibkan} «ser crucificado». Para el plural, {para murid} se convierte en {para-murid}; para incluir ambos sexos, se usa {mereka} o {para murid laki-laki dan perempuan}.`),
+## Frases sin verbo «ser»
+
+Con un adjetivo no se pone nada en medio: {terang itu baik} es, palabra por palabra, «luz esa buena», es decir, «la luz es buena». Entre dos nombres se puede poner {adalah} «es»: {Yesus adalah Tuhan} «Jesús es el Señor». En la conversación {adalah} suele omitirse.
+
+## Primero el nombre, después lo que lo describe
+
+El adjetivo, el dueño y el demostrativo van después del nombre: {rumah besar} «casa grande», {rumah saya} «mi casa», {rumah ini} «esta casa», {rumah itu} «aquella casa». {itu} también hace el papel de nuestro artículo «el» cuando la cosa ya es conocida.`),
   vocab: [
-    V('murid', 'murid', 'discípulo, alumno'),
-    V('baca', 'baca', 'leer'),
-    V('membaca', 'baca', 'leer; estar leyendo'),
-    V('mendengar', 'dengar', 'oír'),
-    V('berdoa', 'doa', 'orar'),
-    V('berjalan', 'jalan', 'caminar'),
-    V('berhasil', 'hasil', 'tener éxito'),
-    V('mengasihi', 'kasih', 'amar'),
-    V('dibaca', 'baca', 'ser leído'),
-    V('disalibkan', 'salib', 'ser crucificado'),
-    V('Alkitab', 'Alkitab', 'Biblia'),
-    V('Firman', 'firman', 'Palabra, palabra de Dios'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué prefijo forma «orar» a partir de {doa}?'),
-    options: [T('ber-'), T('di-'), T('pe-'), T('ke-')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa: «Allah ___ dunia» = «Dios ama al mundo» (Juan 3:16).'),
-      answer: 'mengasihi',
-      hint: T('Usa meN- + kasih + -i.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «La Palabra es leída por el discípulo», ¿qué introduce {oleh}?'),
-      options: [T('el lugar'), T('el agente de la pasiva'), T('el tiempo'), T('la negación')],
-      answer: 1,
-    },
+    V('Allah', 'allah', 'Dios'),
+    V('menciptakan', 'cipta', 'crear'),
+    V('langit', 'langit', 'cielo'),
+    V('bumi', 'bumi', 'tierra'),
+    V('terang', 'terang', 'luz'),
+    V('baik', 'baik', 'bueno'),
+    V('adalah', 'adalah', 'es (entre nombres)'),
+    V('rumah', 'rumah', 'casa'),
+    V('besar', 'besar', 'grande'),
+    V('ini', 'ini', 'este, esto'),
+    V('itu', 'itu', 'ese, aquel; el'),
+    V('buku', 'buku', 'libro'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'La {e} de {meN-} puede realizarse [ə], [i] o [e]: {menulis} [məˈnulis], {membaca} [məmˈbatʃa], {menang} [məˈnaŋ].',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Con {ber-}, el verbo suele expresar estado o actividad, no una acción transferida a un objeto: {berjalan}, no «andar algo».',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'La forma reducida {memurid} significa «los discípulos». {Para murid} también es plural definido, pero no se combina naturalmente con {meN-}.',
-      ),
-    },
+    { n: '1', text: T('Orden: sujeto, verbo, objeto.') },
+    { n: '2', text: T('Lo que describe va después: nombre + adjetivo + {ini} o {itu}.') },
+    { n: '3', text: T('{adalah} une dos nombres; no se usa ante un adjetivo.') },
   ],
   notes: [
-    {
-      label: T('Nota'),
-      text: T(
-        '{Membaca} puede expresar capacidad («saber leer») o una acción en curso si se combina con {sedang}.',
-      ),
-    },
+    { label: T('Allah y Tuhan'), text: T('Las Biblias indonesias usan {Allah} para «Dios» y {Tuhan} para «Señor». Ambas son palabras corrientes entre los cristianos del país.') },
   ],
   examples: [
-    { text: 'Murid-murid membaca Alkitab.', gloss: T('Los discípulos leen la Biblia.') },
-    { text: 'Saya berdoa kepada Allah.', gloss: T('Yo oro a Dios.') },
-    { text: 'Firman itu dibaca oleh murid.', gloss: T('La Palabra es leída por el discípulo.') },
+    { text: 'Pada mulanya Allah menciptakan langit dan bumi.', gloss: T('En el principio creó Dios los cielos y la tierra.') },
+    { text: 'Allah melihat bahwa terang itu baik', gloss: T('Vio Dios que la luz era buena.') },
+    { text: 'Rumah saya besar.', gloss: T('Mi casa es grande.') },
   ],
   tables: [
-    {
-      caption: T('Tres familias verbales básicas'),
-      head: ['Padrão', 'Função', 'ES'],
-      rows: [
-        ['meN- + V', T('acción del participante'), '{membaca} «leer»'],
-        ['ber- + N', T('estado o capacidad'), '{berjalan} «caminar»'],
-        ['di- + V', T('acción no agentiva'), '{dibaca} «ser leído»'],
-      ],
-    },
+    { caption: T('Después del nombre'), head: [T('Indonesio'), T('Sentido')], rows: [['rumah besar', T('casa grande')], ['rumah saya', T('mi casa')], ['rumah ini', T('esta casa')], ['rumah besar itu', T('aquella casa grande')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cómo se dice «este libro»?'), options: [T('ini buku'), T('buku adalah ini'), T('buku ini')], answer: 2, explanation: T('El demostrativo va después del nombre. {ini buku} es una frase: «esto es un libro».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Allah ___ langit dan bumi» («Dios creó los cielos y la tierra»).'), answer: 'menciptakan', hint: T('Es el verbo de Génesis 1:1.'), explanation: T('El verbo va entre el sujeto y el objeto y no lleva marca de pasado.') },
+    { kind: 'choose', prompt: T('¿Qué frase no lleva {adalah}?'), options: [T('«Jesús es el Señor»'), T('«David es rey»'), T('«La casa es grande»')], answer: 2, explanation: T('«Grande» es adjetivo: {rumah itu besar}. {adalah} solo une nombre con nombre.') },
+    { kind: 'match', prompt: T('Une la palabra con su sentido.'), pairs: [{ a: 'langit', b: T('cielo') }, { a: 'bumi', b: T('tierra') }, { a: 'terang', b: T('luz') }, { a: 'rumah', b: T('casa') }], answer: [0, 1, 2, 3], explanation: T('Las tres primeras aparecen en Génesis 1.') },
   ],
 };

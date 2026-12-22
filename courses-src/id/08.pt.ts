@@ -2,98 +2,54 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Prefixos per- e ke-; sufixo -an'),
-  subtitle: T('pergi, kehendak, makanan'),
+  title: T('Posse e -nya'),
+  subtitle: T('buku Maria, hatiku, hatimu, hatinya'),
   section: T('O nome'),
-  body: C(`Estes três padrões ampliam nomes e verbos, mas seus valores não são intercambiáveis.
+  bibleRef: ['PRO.3.5', 'JHN.14.1', 'PSA.23.1'],
+  body: C(`Quem possui vem depois do que é possuído, sem «de»: {buku Maria} «o livro de Maria», {Anak Allah} «o Filho de Deus».
 
-per- + verbo, muitas vezes com -kan, exprime afastamento ou conclusão de um processo: {pergi} «ir», {perjalanan} «viagem», {berpisah} «separar-se». {per-…-kan} pode expressar ação prolongada e também causação: {menjalankan} faz CORRER; {memperlihatkan} «fazer ver»; {mempersembahkan} «oferecer/apresentar». O elemento {kan} não significa PASSADO.
+## Três formas coladas
 
-ke- + substantivo + -an indica resultado, domínio ou coleção: {ke- + behem → keberadaan}, {ke- + hendak + -an → kehendak}, {ke- + raja + -an → kerajaan}. A ditongia {ea} reflete um processo histórico, não uma regra geral aplicável a todo ke-an.
+{-ku} é «meu», {-mu} é «teu, seu (de você)» e {-nya} é «dele, dela». Com {hati} «coração»: {hatiku} «meu coração», {hatimu} «teu coração», {hatinya} «o coração dele». Para «nosso» e «deles» usa-se o pronome solto: {hati kami}, {hati mereka}.
 
-O substantivo {kebenaran} pode ser analisado historically como {ke- + benar + -an}, mas significa «verdade, justiça, fidelidade» conforme o contexto. {Kerajaan} significa «reino» e pode operar metaforicamente: {Kerajaan Allah} «Reino de Deus».
+## O -nya que é «o»
 
-{-an} como sufixo nominal forma ferramenta, produto, atividade ou domínio: {-an + makan → makanan} «comida» (literalmente «o que é comido»); {-an + tulis → tulisan} «escrito»; {-an + baca → bacaan} «leitura». Não toda forma em -an contém ke-.`),
+{-nya} também aponta para algo conhecido, sem dono: {pintunya} pode ser «a porta dele» ou só «a porta». Em {pada mulanya} «no princípio» é esse segundo uso.
+
+## Ter
+
+«Ter» se diz com {punya} na conversa e com {mempunyai} no texto cuidado: {saya punya buku} «tenho um livro».`),
   vocab: [
-    V('pergi', 'pergi', 'ir, partir'),
-    V('perjalanan', 'jalan', 'viagem'),
-    V('berpisah', 'pisah', 'separar-se'),
-    V('menjalankan', 'jalan', 'fazer correr; executar'),
-    V('memperlihatkan', 'lihat', 'mostrar'),
-    V('mempersembahkan', 'sembah', 'oferecer, apresentar'),
-    V('kehendak', 'hendak', 'vontade, querer'),
-    V('kerajaan', 'raja', 'reino'),
-    V('kebenaran', 'benar', 'verdade, justiça, fidelidade'),
-    V('makanan', 'makan', 'comida'),
-    V('minuman', 'minum', 'bebida'),
-    V('tulisan', 'tulis', 'escrito, escrita'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual é a melhor análise de {kerajaan}?'),
-    options: [
-      T('ke- + raja + -an, «reino»'),
-      T('ke- = passado + -an = plural'),
-      T('ke- = negação + -an = objeto'),
-      T('ke- = lugar + -an = futuro'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: «Allah ___ kami» = «Deus alcança a nós».'),
-      answer: 'mencapai',
-      hint: T('Verbo: meN- + capai.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual exemplo é um substantivo abstrato com -an?'),
-      options: [T('kebenaran'), T('buku'), T('kamu'), T('saya')],
-      answer: 0,
-    },
+    V('hati', 'hati', 'coração'),
+    V('hatiku', 'hati', 'meu coração'),
+    V('hatimu', 'hati', 'teu coração'),
+    V('hatinya', 'hati', 'o coração dele, dela'),
+    V('pintu', 'pintu', 'porta'),
+    V('punya', 'punya', 'ter'),
+    V('mempunyai', 'punya', 'ter, possuir'),
+    V('gembala', 'gembala', 'pastor'),
+    V('gelisah', 'gelisah', 'aflito, inquieto'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('{ke-} costuma mudar a vogal da raiz: {raja} → {kerajaan}, {hendak} → {kehendak}.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'A cominação de {per-}, {ke-} e {-an} não é inteiramente livre. As formas estabelecidas não se derivam apenas por regras mecânicas.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Em {mempersembahkan}, {per-} destaca a realização da ação e {-kan} destaca o objeto ou resultado; não traduza literalmente o pacote de afixos.',
-      ),
-    },
+    { n: '1', text: T('O dono vem depois: coisa + dono.') },
+    { n: '2', text: T('{-ku} meu, {-mu} teu (na Bíblia também «vosso»), {-nya} dele ou dela, sempre colados ao nome.') },
+    { n: '3', text: T('{-nya} sem dono à vista equivale a «o, a».') },
   ],
   notes: [
-    {
-      label: T('Etimologia'),
-      text: T(
-        '{ke-} é o mesmo prefixo que aparece em {kedua} «dois» e {kepada} «a/para»; {-an} também aparece sem ke-.',
-      ),
-    },
+    { label: T('Hífen com maiúscula'), text: T('Quando o dono é Deus, a forma leva maiúscula e hífen: {nama-Nya} «o nome dele», {murid-Ku} «meus discípulos».') },
   ],
   examples: [
-    { text: 'Yesus pergi ke bukit.', gloss: T('Jesus foi para o monte.') },
-    { text: 'Jadilah kehendak-Mu.', gloss: T('Seja feita a tua vontade.') },
-    { text: 'Matius menerima makanan.', gloss: T('Mateus recebe comida.') },
+    { text: 'Janganlah gelisah hatimu', gloss: T('Não se turbe o vosso coração.') },
+    { text: 'Tuhan adalah gembalaku', gloss: T('O Senhor é o meu pastor.') },
+    { text: 'Percayalah kepada Tuhan dengan segenap hatimu', gloss: T('Confia no Senhor de todo o teu coração.') },
   ],
   tables: [
-    {
-      caption: T('Padrões e valores'),
-      head: ['Padrão', 'Valor', 'ES'],
-      rows: [
-        ['per- + V', T('ir, afastar-se, completar'), '{pergi} «irse»'],
-        ['per-…-kan', T('fazer/realizar plenamente'), '{menjalankan} «hacer correr»'],
-        ['ke-…-an', T('resultado, domínio, coleção'), '{kerajaan} «reino»'],
-        ['-an', T('produto, instrumento, atividade'), '{makanan} «comida»'],
-      ],
-    },
+    { caption: T('De quem é'), head: [T('Forma'), T('Com nama (nome)'), T('Sentido')], rows: [['-ku', 'namaku', T('meu nome')], ['-mu', 'namamu', T('teu nome')], ['-nya', 'namanya', T('o nome dele, dela')], ['kami', 'nama kami', T('nosso nome')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('O que significa {hatimu}?'), options: [T('meu coração'), T('o coração dele'), T('teu coração')], answer: 2, explanation: T('{-mu} é da segunda pessoa. «Meu coração» é {hatiku}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Tuhan adalah gembala___» («o Senhor é o meu pastor»).'), answer: 'ku', hint: T('É a forma colada de aku.'), explanation: T('{-ku} se cola ao nome: {gembalaku}.') },
+    { kind: 'choose', prompt: T('Como se diz «o livro de Maria»?'), options: [T('Maria buku'), T('buku dari Maria'), T('buku Maria')], answer: 2, explanation: T('Basta pôr a dona depois da coisa. {buku dari Maria} seria «um livro vindo de Maria».') },
+    { kind: 'match', prompt: T('Ligue a forma ao sentido.'), pairs: [{ a: 'namaku', b: T('meu nome') }, { a: 'namamu', b: T('teu nome') }, { a: 'namanya', b: T('o nome dele') }, { a: 'nama mereka', b: T('o nome deles') }], answer: [0, 1, 2, 3], explanation: T('Só {-ku}, {-mu} e {-nya} se colam; os outros ficam soltos.') },
   ],
 };

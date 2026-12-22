@@ -2,98 +2,54 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('per- and ke- prefixes; -an suffix'),
-  subtitle: T('pergi, kehendak, makanan'),
+  title: T('Possession and -nya'),
+  subtitle: T('buku Maria, hatiku, hatimu, hatinya'),
   section: T('The noun'),
-  body: C(`These three patterns expand nouns and verbs, but their values are not interchangeable.
+  bibleRef: ['PRO.3.5', 'JHN.14.1', 'PSA.23.1'],
+  body: C(`The owner comes after what is owned, with no "of": {buku Maria} "Maria's book", {Anak Allah} "the Son of God".
 
-per- + verb, often with -kan, expresses separation or completion of a process: {pergi} “to go,” {perjalanan} “journey,” {berpisah} “to separate.” {per-…-kan} may express prolonged action and causation: {menjalankan} “to make run”; {memperlihatkan} “to show”; {mempersembahkan} “to offer/present.” The element {kan} does not mean past.
+## Three attached forms
 
-ke- + noun + -an indicates a result, domain, totality, or collection: {ke- + behem → keberadaan}, {ke- + hendak + -an → kehendak}, {ke- + raja + -an → kerajaan}. The {ea} sequence in these nouns reflects a historical process and is not a rule that every ke-an follows.
+{-ku} is "my", {-mu} is "your" and {-nya} is "his, her". With {hati} "heart": {hatiku} "my heart", {hatimu} "your heart", {hatinya} "his heart". For "our" and "their" use the separate pronoun: {hati kami}, {hati mereka}.
 
-Historically, {kebenaran} can be analyzed as {ke- + benar + -an}, but it means “truth, righteousness, faithfulness” according to context. {Kerajaan} means “kingdom” and can work metaphorically: {Kerajaan Allah} “Kingdom of God.”
+## The -nya that means "the"
 
-Nominal -an forms a tool, product, action/instance, or domain: {-an + makan → makanan} “food” (literally “that which is eaten”); {-an + tulis → tulisan} “writing”; {-an + baca → bacaan} “reading.” Not every -an form contains ke-.`),
+{-nya} also points to something known, with no owner: {pintunya} can be "his door" or just "the door". In {pada mulanya} "in the beginning" it is this second use.
+
+## To have
+
+"Have" is {punya} in conversation and {mempunyai} in careful writing: {saya punya buku} "I have a book".`),
   vocab: [
-    V('pergi', 'pergi', 'to go, leave'),
-    V('perjalanan', 'jalan', 'journey, travel'),
-    V('berpisah', 'pisah', 'to separate, part'),
-    V('menjalankan', 'jalan', 'to make run; run'),
-    V('memperlihatkan', 'lihat', 'to show'),
-    V('mempersembahkan', 'sembah', 'to offer, present'),
-    V('kehendak', 'hendak', 'will, desire'),
-    V('kerajaan', 'raja', 'kingdom'),
-    V('kebenaran', 'benar', 'truth, righteousness, faithfulness'),
-    V('makanan', 'makan', 'food'),
-    V('minuman', 'minum', 'drink'),
-    V('tulisan', 'tulis', 'writing'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What is the best analysis of {kerajaan}?'),
-    options: [
-      T('ke- + raja + -an, “kingdom”'),
-      T('ke- = past + -an = plural'),
-      T('ke- = negation + -an = object'),
-      T('ke- = place + -an = futuro'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: “Allah ___ kami” = “God reaches us” .'),
-      answer: 'mencapai',
-      hint: T('Verb: meN- + capai.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which is an abstract noun with -an?'),
-      options: [T('kebenaran'), T('buku'), T('kamu'), T('saya')],
-      answer: 0,
-    },
+    V('hati', 'hati', 'heart'),
+    V('hatiku', 'hati', 'my heart'),
+    V('hatimu', 'hati', 'your heart'),
+    V('hatinya', 'hati', 'his, her heart'),
+    V('pintu', 'pintu', 'door'),
+    V('punya', 'punya', 'to have'),
+    V('mempunyai', 'punya', 'to have, to own'),
+    V('gembala', 'gembala', 'shepherd'),
+    V('gelisah', 'gelisah', 'troubled, restless'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('{Ke-} commonly changes the root vowel: {raja} → {kerajaan}, {hendak} → {kehendak}.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'Combination of {per-}, {ke-}, and {-an} is not fully free. Established forms cannot be derived by mechanical rules alone.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'In {mempersembahkan}, {per-} foregrounds completion of the action and {-kan} highlights the object or result; do not literally translate the affix bundle.',
-      ),
-    },
+    { n: '1', text: T('The owner comes after: thing + owner.') },
+    { n: '2', text: T('{-ku} my, {-mu} your (in the Bible also plural), {-nya} his or her, always attached to the noun.') },
+    { n: '3', text: T('{-nya} with no owner in sight amounts to "the".') },
   ],
   notes: [
-    {
-      label: T('Etymology'),
-      text: T(
-        '{Ke-} is the same prefix seen in {kedua} “two” and {kepada} “to”; {-an} also occurs without ke-.',
-      ),
-    },
+    { label: T('Hyphen with a capital'), text: T('When the owner is God, the form takes a capital and a hyphen: {nama-Nya} "his name", {murid-Ku} "my disciples".') },
   ],
   examples: [
-    { text: 'Yesus pergi ke bukit.', gloss: T('Jesus went to the hill.') },
-    { text: 'Jadilah kehendak-Mu.', gloss: T('May your will be done.') },
-    { text: 'Matius menerima makanan.', gloss: T('Matthew receives food.') },
+    { text: 'Janganlah gelisah hatimu', gloss: T('Let not your heart be troubled.') },
+    { text: 'Tuhan adalah gembalaku', gloss: T('The Lord is my shepherd.') },
+    { text: 'Percayalah kepada Tuhan dengan segenap hatimu', gloss: T('Trust in the Lord with all your heart.') },
   ],
   tables: [
-    {
-      caption: T('Patterns and values'),
-      head: ['Padrão', 'Valor', 'ES'],
-      rows: [
-        ['per- + V', T('go, separate, complete'), '{pergi} «irse»'],
-        ['per-…-kan', T('make/do fully'), '{menjalankan} «hacer correr»'],
-        ['ke-…-an', T('result, domain, collection'), '{kerajaan} «reino»'],
-        ['-an', T('product, tool, activity'), '{makanan} «comida»'],
-      ],
-    },
+    { caption: T('Whose it is'), head: [T('Form'), T('With nama (name)'), T('Meaning')], rows: [['-ku', 'namaku', T('my name')], ['-mu', 'namamu', T('your name')], ['-nya', 'namanya', T('his, her name')], ['kami', 'nama kami', T('our name')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What does {hatimu} mean?'), options: [T('my heart'), T('his heart'), T('your heart')], answer: 2, explanation: T('{-mu} is second person. "My heart" is {hatiku}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Tuhan adalah gembala___" ("the Lord is my shepherd").'), answer: 'ku', hint: T('It is the attached form of aku.'), explanation: T('{-ku} attaches to the noun: {gembalaku}.') },
+    { kind: 'choose', prompt: T('How do you say "Maria\'s book"?'), options: [T('Maria buku'), T('buku dari Maria'), T('buku Maria')], answer: 2, explanation: T('Just put the owner after the thing. {buku dari Maria} would be "a book that comes from Maria".') },
+    { kind: 'match', prompt: T('Match the form with its meaning.'), pairs: [{ a: 'namaku', b: T('my name') }, { a: 'namamu', b: T('your name') }, { a: 'namanya', b: T('his name') }, { a: 'nama mereka', b: T('their name') }], answer: [0, 1, 2, 3], explanation: T('Only {-ku}, {-mu} and {-nya} attach; the others stay separate.') },
   ],
 };

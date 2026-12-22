@@ -1,0 +1,796 @@
+@@ fon Sons e pronomes | Sounds and pronouns | Sonidos y pronombres
+@@ nome O nome | The noun | El nombre
+@@ verbo O verbo | The verb | El verbo
+@@ afixo Prefixos e sufixos | Prefixes and suffixes | Prefijos y sufijos
+@@ frase A frase | The sentence | La frase
+@@ leit Leituras | Readings | Lecturas
+
+# Pronúncia e pronomes | Pronunciation and pronouns | Pronunciación y pronombres
+~ saya, aku, kamu, Anda, dia
+@ fon
+% JHN.14.6
+<pt
+O indonésio se escreve com o alfabeto latino e quase sempre como se fala. Não há acentos gráficos. A sílaba forte costuma ser a penúltima: {membaca} soa mem-BA-tcha.
+
+## Letras que mudam de som
+
+O {c} é sempre «tch», como em {cinta} «amor». O {j} é «dj», como em {jalan} «caminho». O {g} é sempre duro, como em «gato». O par {ng} é um som só, o do inglês «sing»: {dengan} «com». O par {ny} é o nosso «nh»: {nyanyi} «cantar». O {h} se pronuncia, e o {r} é vibrado.
+
+## Os pronomes
+
+O verbo não muda de pessoa para pessoa, então o pronome é que diz quem age. Para «eu», {saya} é neutro e educado, {aku} é íntimo e é o único «eu» da Bíblia, até quando alguém fala com Deus. Para «você», {kamu} é informal e {Anda} é formal. {dia} serve para «ele» e «ela».
+
+Há dois «nós»: {kita} inclui a pessoa com quem se fala, {kami} a deixa de fora. Quem ora a Deus diz {kami}.
+>
+<en
+Indonesian uses the Latin alphabet and is written almost exactly as it sounds. There are no accent marks. The stress usually falls on the second-to-last syllable: {membaca} sounds like mem-BA-cha.
+
+## Letters with a different sound
+
+{c} is always "ch", as in {cinta} "love". {j} is the "j" of "jam", as in {jalan} "road". {g} is always hard, as in "go". {ng} is a single sound, the one in "sing": {dengan} "with". {ny} is like the "ny" of "canyon": {nyanyi} "sing". {h} is pronounced and {r} is rolled.
+
+## Pronouns
+
+The verb does not change for person, so the pronoun tells you who acts. For "I", {saya} is neutral and polite; {aku} is intimate, and it is the only "I" in the Bible, even when someone speaks to God. For "you", {kamu} is informal and {Anda} is formal. {dia} covers both "he" and "she".
+
+There are two words for "we": {kita} includes the person you are talking to, {kami} leaves that person out. Someone praying to God says {kami}.
+>
+<es
+El indonesio usa el alfabeto latino y se escribe casi siempre como se pronuncia. No lleva tildes. La sílaba fuerte suele ser la penúltima: {membaca} suena mem-BA-cha.
+
+## Letras con otro sonido
+
+La {c} siempre suena «ch», como en {cinta} «amor». La {j} suena como la «j» inglesa de «jam»: {jalan} «camino». La {g} es siempre fuerte, como en «gato». El par {ng} es un solo sonido, el del inglés «sing»: {dengan} «con». El par {ny} es nuestra «ñ»: {nyanyi} «cantar». La {h} se pronuncia y la {r} vibra.
+
+## Los pronombres
+
+El verbo no cambia con la persona, así que el pronombre dice quién actúa. Para «yo», {saya} es neutro y cortés; {aku} es íntimo, y es el único «yo» de la Biblia, incluso cuando alguien habla con Dios. Para «tú», {kamu} es informal y {Anda} es formal, «usted». {dia} vale para «él» y «ella».
+
+Hay dos «nosotros»: {kita} incluye a la persona con quien se habla, {kami} la deja fuera. Quien ora a Dios dice {kami}.
+>
+v saya: eu (neutro, educado) | I (neutral, polite) | yo (neutro, cortés)
+v aku: eu (íntimo) | I (intimate) | yo (íntimo)
+v kamu: você (informal) | you (informal) | tú
+v Anda=anda: você (formal) | you (formal) | usted
+v dia: ele, ela | he, she | él, ella
+v kami: nós (sem você) | we (not you) | nosotros (sin ti)
+v kita: nós (com você) | we (you included) | nosotros (contigo)
+v mereka: eles, elas | they | ellos, ellas
+v cinta: amor | love | amor
+v jalan: caminho | road, way | camino
+v dengan: com | with | con
+v membaca=baca: ler | to read | leer
+r {saya} não muda de forma: é «eu», «me» e, depois do nome, «meu». | {saya} never changes form: it is "I", "me" and, after a noun, "my". | {saya} no cambia de forma: es «yo», «me» y, tras el nombre, «mi».
+r {kita} inclui quem ouve; {kami} exclui quem ouve. | {kita} includes the listener; {kami} excludes the listener. | {kita} incluye a quien escucha; {kami} lo excluye.
+r {dia} não distingue homem de mulher. | {dia} does not distinguish man from woman. | {dia} no distingue hombre de mujer.
+n Ia e dia | Ia and dia | Ia y dia :: {ia} é uma variante de {dia} usada como sujeito. Na Bíblia, {Ia} e {Dia} com maiúscula se referem a Deus ou a Jesus. | {ia} is a variant of {dia} used as a subject. In the Bible, capitalized {Ia} and {Dia} refer to God or Jesus. | {ia} es una variante de {dia} usada como sujeto. En la Biblia, {Ia} y {Dia} con mayúscula se refieren a Dios o a Jesús.
+x Akulah jalan dan kebenaran dan hidup. [JHN.14.6] :: Eu sou o caminho, a verdade e a vida. | I am the way, the truth and the life. | Yo soy el camino, la verdad y la vida.
+x Saya membaca Alkitab. :: Eu leio a Bíblia. | I read the Bible. | Yo leo la Biblia.
+x Kita bernyanyi bersama. :: Nós cantamos juntos (você também). | We sing together (you too). | Cantamos juntos (tú también).
+t Pronomes pessoais | Personal pronouns | Pronombres personales
+h Pessoa | Person | Persona || Forma | Form | Forma || Uso | Use | Uso
+- eu | I | yo || saya, aku || neutro, íntimo | neutral, intimate | neutro, íntimo
+- você | you | tú, usted || kamu, Anda || informal, formal
+- ele, ela | he, she | él, ella || dia, ia || sem gênero | no gender | sin género
+- nós | we | nosotros || kita, kami || com você, sem você | with you, without you | contigo, sin ti
+- eles | they | ellos || mereka || só pessoas | people only | solo personas
+? Numa oração dirigida a Deus, qual é o «nós» certo? | In a prayer addressed to God, which "we" is right? | En una oración dirigida a Dios, ¿cuál es el «nosotros» correcto? :: kami ;; kita ;; mereka :: Deus é quem ouve, e {kami} deixa de fora quem ouve. {kita} incluiria Deus no grupo. | God is the listener, and {kami} leaves the listener out. {kita} would include God in the group. | Dios es quien escucha, y {kami} deja fuera a quien escucha. {kita} incluiría a Dios en el grupo.
+_ Complete com o «eu» neutro e educado: «___ membaca Alkitab». | Fill in the neutral, polite "I": "___ membaca Alkitab". | Completa con el «yo» neutro y cortés: «___ membaca Alkitab». :: Saya :: Não é o pronome íntimo. | It is not the intimate pronoun. | No es el pronombre íntimo. :: {saya} serve em qualquer situação; {aku} é para intimidade. | {saya} works in any situation; {aku} is for intimacy. | {saya} sirve en cualquier situación; {aku} es para la intimidad.
+? Como soa o c de {cinta}? | How does the c of {cinta} sound? | ¿Cómo suena la c de {cinta}? :: «tch» | like "ch" in "church" | «ch» ;; «k» | like "k" | «k» ;; «s» | like "s" | «s» :: Em indonésio a letra c tem um som só, em qualquer posição. | In Indonesian the letter c has only one sound, in any position. | En indonesio la letra c tiene un solo sonido en cualquier posición.
+& Ligue o pronome ao sentido. | Match the pronoun with its meaning. | Une el pronombre con su sentido. :: dia = ele, ela | he, she | él, ella ;; mereka = eles, elas | they | ellos, ellas ;; Anda = você (formal) | you (formal) | usted ;; aku = eu (íntimo) | I (intimate) | yo (íntimo) :: O verbo fica igual com qualquer um deles. | The verb stays the same with any of them. | El verbo queda igual con cualquiera de ellos.
+
+# A frase simples e a ordem | The simple sentence and word order | La frase simple y el orden
+~ sujeito, verbo, objeto; adalah | subject, verb, object; adalah | sujeto, verbo, objeto; adalah
+@ frase
+% GEN.1.1, GEN.1.4, MAT.5.14
+<pt
+A ordem normal é a do português: sujeito, verbo, objeto. {Allah menciptakan langit} é «Deus criou o céu».
+
+## O que não existe
+
+Não há artigo, gênero nem conjugação. {buku} pode ser «livro», «um livro» ou «o livro»; o contexto decide. O verbo fica igual para todas as pessoas e todos os tempos.
+
+## Frases sem verbo «ser»
+
+Com adjetivo, nada entra no meio: {terang itu baik} é, palavra por palavra, «luz essa boa», ou seja, «a luz é boa». Entre dois nomes se pode pôr {adalah} «é»: {Yesus adalah Tuhan} «Jesus é o Senhor». Na conversa, {adalah} some com facilidade.
+
+## Primeiro o nome, depois o que o descreve
+
+Adjetivo, dono e demonstrativo vêm depois do nome: {rumah besar} «casa grande», {rumah saya} «minha casa», {rumah ini} «esta casa», {rumah itu} «aquela casa». {itu} também faz o papel do nosso artigo «o», quando a coisa já é conhecida.
+>
+<en
+The normal order is the same as in English: subject, verb, object. {Allah menciptakan langit} is "God created the sky".
+
+## What is missing
+
+There is no article, no gender and no conjugation. {buku} can be "book", "a book" or "the book"; the context decides. The verb stays the same for every person and every tense.
+
+## Sentences without "to be"
+
+With an adjective, nothing goes in between: {terang itu baik} is, word for word, "light that good", that is, "the light is good". Between two nouns you may add {adalah} "is": {Yesus adalah Tuhan} "Jesus is Lord". In conversation {adalah} is often dropped.
+
+## The noun first, then its description
+
+Adjective, owner and demonstrative follow the noun: {rumah besar} "big house", {rumah saya} "my house", {rumah ini} "this house", {rumah itu} "that house". {itu} also does the job of "the" when the thing is already known.
+>
+<es
+El orden normal es como en español: sujeto, verbo, objeto. {Allah menciptakan langit} es «Dios creó el cielo».
+
+## Lo que no existe
+
+No hay artículo, género ni conjugación. {buku} puede ser «libro», «un libro» o «el libro»; decide el contexto. El verbo queda igual para todas las personas y todos los tiempos.
+
+## Frases sin verbo «ser»
+
+Con un adjetivo no se pone nada en medio: {terang itu baik} es, palabra por palabra, «luz esa buena», es decir, «la luz es buena». Entre dos nombres se puede poner {adalah} «es»: {Yesus adalah Tuhan} «Jesús es el Señor». En la conversación {adalah} suele omitirse.
+
+## Primero el nombre, después lo que lo describe
+
+El adjetivo, el dueño y el demostrativo van después del nombre: {rumah besar} «casa grande», {rumah saya} «mi casa», {rumah ini} «esta casa», {rumah itu} «aquella casa». {itu} también hace el papel de nuestro artículo «el» cuando la cosa ya es conocida.
+>
+v Allah=allah: Deus | God | Dios
+v menciptakan=cipta: criar | to create | crear
+v langit: céu | sky, heaven | cielo
+v bumi: terra | earth | tierra
+v terang: luz | light | luz
+v baik: bom | good | bueno
+v adalah: é (entre nomes) | is (between nouns) | es (entre nombres)
+v rumah: casa | house | casa
+v besar: grande | big | grande
+v ini: este, isto | this | este, esto
+v itu: esse, aquele; o | that; the | ese, aquel; el
+v buku: livro | book | libro
+r Ordem: sujeito, verbo, objeto. | Order: subject, verb, object. | Orden: sujeto, verbo, objeto.
+r O que descreve vem depois: nome + adjetivo + {ini} ou {itu}. | What describes comes after: noun + adjective + {ini} or {itu}. | Lo que describe va después: nombre + adjetivo + {ini} o {itu}.
+r {adalah} liga dois nomes; diante de adjetivo não se usa. | {adalah} links two nouns; it is not used before an adjective. | {adalah} une dos nombres; no se usa ante un adjetivo.
+n Allah e Tuhan | Allah and Tuhan | Allah y Tuhan :: As Bíblias indonésias usam {Allah} para «Deus» e {Tuhan} para «Senhor». As duas são palavras comuns entre os cristãos do país. | Indonesian Bibles use {Allah} for "God" and {Tuhan} for "Lord". Both are everyday words among Christians there. | Las Biblias indonesias usan {Allah} para «Dios» y {Tuhan} para «Señor». Ambas son palabras corrientes entre los cristianos del país.
+x Pada mulanya Allah menciptakan langit dan bumi. [GEN.1.1] :: No princípio Deus criou os céus e a terra. | In the beginning God created the heavens and the earth. | En el principio creó Dios los cielos y la tierra.
+x Allah melihat bahwa terang itu baik [GEN.1.4] :: Deus viu que a luz era boa. | God saw that the light was good. | Vio Dios que la luz era buena.
+x Rumah saya besar. :: Minha casa é grande. | My house is big. | Mi casa es grande.
+t Depois do nome | After the noun | Después del nombre
+h Indonésio | Indonesian | Indonesio || Sentido | Meaning | Sentido
+- rumah besar || casa grande | big house | casa grande
+- rumah saya || minha casa | my house | mi casa
+- rumah ini || esta casa | this house | esta casa
+- rumah besar itu || aquela casa grande | that big house | aquella casa grande
+? Como se diz «este livro»? | How do you say "this book"? | ¿Cómo se dice «este libro»? :: buku ini ;; ini buku ;; buku adalah ini :: O demonstrativo vem depois do nome. {ini buku} é uma frase: «isto é um livro». | The demonstrative follows the noun. {ini buku} is a sentence: "this is a book". | El demostrativo va después del nombre. {ini buku} es una frase: «esto es un libro».
+_ Complete: «Allah ___ langit dan bumi» («Deus criou os céus e a terra»). | Fill in: "Allah ___ langit dan bumi" ("God created the heavens and the earth"). | Completa: «Allah ___ langit dan bumi» («Dios creó los cielos y la tierra»). :: menciptakan :: É o verbo de Gênesis 1:1. | It is the verb of Genesis 1:1. | Es el verbo de Génesis 1:1. :: O verbo fica entre o sujeito e o objeto, e não tem marca de passado. | The verb stands between subject and object and has no past marking. | El verbo va entre el sujeto y el objeto y no lleva marca de pasado.
+? Qual frase dispensa {adalah}? | Which sentence does not take {adalah}? | ¿Qué frase no lleva {adalah}? :: «A casa é grande» | "The house is big" | «La casa es grande» ;; «Jesus é o Senhor» | "Jesus is the Lord" | «Jesús es el Señor» ;; «Davi é rei» | "David is a king" | «David es rey» :: «Grande» é adjetivo: {rumah itu besar}. {adalah} só liga nome com nome. | "Big" is an adjective: {rumah itu besar}. {adalah} only links noun to noun. | «Grande» es adjetivo: {rumah itu besar}. {adalah} solo une nombre con nombre.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: langit = céu | sky | cielo ;; bumi = terra | earth | tierra ;; terang = luz | light | luz ;; rumah = casa | house | casa :: As três primeiras aparecem em Gênesis 1. | The first three appear in Genesis 1. | Las tres primeras aparecen en Génesis 1.
+
+# Verbos do dia a dia | Everyday verbs | Verbos de cada día
+~ makan, minum, pergi, datang, tidur
+@ verbo
+% JHN.11.35, MRK.4.39
+<pt
+Alguns verbos se usam na forma simples, sem prefixo: {makan} «comer», {minum} «beber», {pergi} «ir», {datang} «vir», {tidur} «dormir», {duduk} «sentar», {tahu} «saber», {mau} «querer».
+
+## Uma forma só
+
+{saya makan} é «eu como», «eu comi» ou «estou comendo». {dia makan} é «ele come» ou «ela comeu». Quem quer deixar o tempo claro acrescenta uma palavra: {kemarin} «ontem», {sekarang} «agora», {besok} «amanhã».
+
+## Dois verbos seguidos
+
+{mau}, {bisa} «poder, conseguir» e {harus} «dever» vêm antes do outro verbo, sem nada no meio: {saya mau minum} «quero beber», {dia harus pergi} «ele tem de ir».
+
+## Mandar
+
+O verbo simples já serve de ordem. O sufixo {-lah} suaviza e deixa a frase mais solene: {datanglah} «venha». É a forma preferida da Bíblia.
+>
+<en
+Some verbs are used in their plain form, with no prefix: {makan} "eat", {minum} "drink", {pergi} "go", {datang} "come", {tidur} "sleep", {duduk} "sit", {tahu} "know", {mau} "want".
+
+## Only one form
+
+{saya makan} is "I eat", "I ate" or "I am eating". {dia makan} is "he eats" or "she ate". To make the time clear, add a word: {kemarin} "yesterday", {sekarang} "now", {besok} "tomorrow".
+
+## Two verbs in a row
+
+{mau}, {bisa} "can" and {harus} "must" go before the other verb with nothing in between: {saya mau minum} "I want to drink", {dia harus pergi} "he has to go".
+
+## Giving orders
+
+The plain verb already works as a command. The suffix {-lah} softens it and makes it more solemn: {datanglah} "come". It is the form the Bible prefers.
+>
+<es
+Algunos verbos se usan en su forma simple, sin prefijo: {makan} «comer», {minum} «beber», {pergi} «ir», {datang} «venir», {tidur} «dormir», {duduk} «sentarse», {tahu} «saber», {mau} «querer».
+
+## Una sola forma
+
+{saya makan} es «como», «comí» o «estoy comiendo». {dia makan} es «él come» o «ella comió». Para aclarar el tiempo se añade una palabra: {kemarin} «ayer», {sekarang} «ahora», {besok} «mañana».
+
+## Dos verbos seguidos
+
+{mau}, {bisa} «poder» y {harus} «deber» van antes del otro verbo, sin nada en medio: {saya mau minum} «quiero beber», {dia harus pergi} «él tiene que ir».
+
+## Dar órdenes
+
+El verbo simple ya sirve de orden. El sufijo {-lah} la suaviza y la hace más solemne: {datanglah} «ven». Es la forma preferida de la Biblia.
+>
+v makan: comer | to eat | comer
+v minum: beber | to drink | beber
+v pergi: ir | to go | ir
+v datang: vir | to come | venir
+v tidur: dormir | to sleep | dormir
+v duduk: sentar-se | to sit | sentarse
+v tahu: saber | to know | saber
+v mau: querer | to want | querer
+v bisa: poder, conseguir | can, to be able | poder
+v harus: ter de, dever | must | deber
+v kemarin: ontem | yesterday | ayer
+v sekarang: agora | now | ahora
+v besok: amanhã | tomorrow | mañana
+r O verbo tem uma forma só para todas as pessoas e tempos. | The verb has one form for all persons and tenses. | El verbo tiene una sola forma para todas las personas y tiempos.
+r {mau}, {bisa} e {harus} vêm logo antes do verbo principal. | {mau}, {bisa} and {harus} come right before the main verb. | {mau}, {bisa} y {harus} van justo antes del verbo principal.
+r Verbo + {-lah} é ordem ou convite solene. | Verb + {-lah} is a solemn command or invitation. | Verbo + {-lah} es una orden o invitación solemne.
+n -lah também dá destaque | -lah also highlights | -lah también destaca :: Fora das ordens, {-lah} põe foco na palavra: {menangislah Yesus} é «Jesus chorou», com peso no verbo. Não marca passado. | Outside commands, {-lah} puts focus on the word: {menangislah Yesus} is "Jesus wept", with weight on the verb. It does not mark the past. | Fuera de las órdenes, {-lah} pone el foco en la palabra: {menangislah Yesus} es «Jesús lloró», con peso en el verbo. No marca pasado.
+x Maka menangislah Yesus. [JHN.11.35] :: E Jesus chorou. | And Jesus wept. | Y Jesús lloró.
+x Diam! Tenanglah! [MRK.4.39] :: Cala-te! Acalma-te! | Be quiet! Be still! | ¡Calla! ¡Cálmate!
+x Saya mau makan sekarang. :: Quero comer agora. | I want to eat now. | Quiero comer ahora.
+x Dia tidur kemarin. :: Ele dormiu ontem. | He slept yesterday. | Él durmió ayer.
+t Antes do verbo | Before the verb | Antes del verbo
+h Palavra | Word | Palabra || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
+- mau || saya mau tidur || quero dormir | I want to sleep | quiero dormir
+- bisa || saya bisa datang || posso vir | I can come | puedo venir
+- harus || saya harus pergi || tenho de ir | I must go | tengo que ir
+? «Dia makan kemarin» significa: | "Dia makan kemarin" means: | «Dia makan kemarin» significa: :: ele comeu ontem | he ate yesterday | él comió ayer ;; ele come agora | he is eating now | él come ahora ;; ele vai comer amanhã | he will eat tomorrow | él comerá mañana :: O passado vem de {kemarin}; o verbo {makan} não muda. | The past comes from {kemarin}; the verb {makan} does not change. | El pasado viene de {kemarin}; el verbo {makan} no cambia.
+_ Complete com «dever»: «Kamu ___ pergi» («você tem de ir»). | Fill in "must": "Kamu ___ pergi" ("you must go"). | Completa con «deber»: «Kamu ___ pergi» («tienes que ir»). :: harus :: Vem antes do verbo principal. | It goes before the main verb. | Va antes del verbo principal. :: {harus} vem direto antes de {pergi}, sem outra palavra. | {harus} goes right before {pergi}, with no other word. | {harus} va directamente antes de {pergi}, sin otra palabra.
+? O que {-lah} faz em {Tenanglah!}? | What does {-lah} do in {Tenanglah!}? | ¿Qué hace {-lah} en {Tenanglah!}? :: reforça a ordem | strengthens the command | refuerza la orden ;; marca o passado | marks the past | marca el pasado ;; nega o verbo | negates the verb | niega el verbo :: {-lah} dá peso e solenidade à ordem. Ele nunca indica passado. | {-lah} adds weight and solemnity to the command. It never indicates past. | {-lah} da peso y solemnidad a la orden. Nunca indica pasado.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: datang = vir | to come | venir ;; pergi = ir | to go | ir ;; duduk = sentar-se | to sit | sentarse ;; tahu = saber | to know | saber :: {datang} e {pergi} são opostos: um chega, o outro sai. | {datang} and {pergi} are opposites: one arrives, the other leaves. | {datang} y {pergi} son opuestos: uno llega, el otro se va.
+
+# Tempo e negação | Time and negation | Tiempo y negación
+~ sudah, sedang, akan, belum; tidak, bukan
+@ verbo
+% JHN.1.14, MAT.5.8, JHN.19.30
+<pt
+Quatro palavras antes do verbo mostram em que ponto está a ação.
+
+{sudah} diz que já aconteceu: {dia sudah datang} «ele já chegou». {telah} é o mesmo, em estilo escrito e bíblico. {sedang} diz que está acontecendo: {dia sedang berdoa} «ele está orando». {akan} aponta para o futuro: {dia akan datang} «ele virá».
+
+## Dizer não
+
+{tidak} nega verbos e adjetivos: {dia tidak datang} «ele não veio», {tidak baik} «não é bom». {bukan} nega nomes: {dia bukan nabi} «ele não é profeta». Trocar os dois é o erro mais comum de quem começa.
+
+## Ainda não
+
+O contrário de {sudah} é {belum} «ainda não»: {dia belum datang} «ele ainda não chegou». {belum} já contém a negação, por isso não se junta {tidak} com {sudah}. À pergunta «já comeu?» responde-se {sudah} ou {belum}.
+>
+<en
+Four words placed before the verb show at what point the action is.
+
+{sudah} says it has already happened: {dia sudah datang} "he has already come". {telah} is the same in written and biblical style. {sedang} says it is happening: {dia sedang berdoa} "he is praying". {akan} points to the future: {dia akan datang} "he will come".
+
+## Saying no
+
+{tidak} negates verbs and adjectives: {dia tidak datang} "he did not come", {tidak baik} "not good". {bukan} negates nouns: {dia bukan nabi} "he is not a prophet". Swapping the two is the most common beginner's mistake.
+
+## Not yet
+
+The opposite of {sudah} is {belum} "not yet": {dia belum datang} "he has not come yet". {belum} already contains the negation, so {tidak} is not combined with {sudah}. To the question "have you eaten?" you answer {sudah} or {belum}.
+>
+<es
+Cuatro palabras antes del verbo muestran en qué punto está la acción.
+
+{sudah} dice que ya ocurrió: {dia sudah datang} «él ya llegó». {telah} es lo mismo en estilo escrito y bíblico. {sedang} dice que está ocurriendo: {dia sedang berdoa} «él está orando». {akan} apunta al futuro: {dia akan datang} «él vendrá».
+
+## Decir no
+
+{tidak} niega verbos y adjetivos: {dia tidak datang} «él no vino», {tidak baik} «no es bueno». {bukan} niega nombres: {dia bukan nabi} «él no es profeta». Confundirlos es el error más común de quien empieza.
+
+## Todavía no
+
+Lo contrario de {sudah} es {belum} «todavía no»: {dia belum datang} «él todavía no llegó». {belum} ya contiene la negación, por eso no se junta {tidak} con {sudah}. A la pregunta «¿ya comiste?» se responde {sudah} o {belum}.
+>
+v sudah: já | already | ya
+v telah: já (escrito, bíblico) | already (written, biblical) | ya (escrito, bíblico)
+v sedang: estar fazendo | to be doing | estar haciendo
+v akan: vai (futuro) | will | va a (futuro)
+v belum: ainda não | not yet | todavía no
+v tidak: não (verbo, adjetivo) | not (verb, adjective) | no (verbo, adjetivo)
+v bukan: não (nome) | not (noun) | no (nombre)
+v berdoa=doa: orar | to pray | orar
+v nabi: profeta | prophet | profeta
+v selesai: terminado | finished | terminado
+r Verbo ou adjetivo: {tidak}. Nome ou pronome: {bukan}. | Verb or adjective: {tidak}. Noun or pronoun: {bukan}. | Verbo o adjetivo: {tidak}. Nombre o pronombre: {bukan}.
+r «Ainda não» é {belum}, sozinho. | "Not yet" is {belum}, on its own. | «Todavía no» es {belum}, solo.
+r As marcas de tempo vêm logo antes do verbo. | Time markers come right before the verb. | Las marcas de tiempo van justo antes del verbo.
+n Só quando faz falta | Only when needed | Solo cuando hace falta :: Se o contexto já diz o tempo, a marca é dispensável: {kemarin dia datang} «ontem ele veio». | If the context already gives the time, the marker is unnecessary: {kemarin dia datang} "yesterday he came". | Si el contexto ya da el tiempo, la marca sobra: {kemarin dia datang} «ayer vino».
+x Firman itu telah menjadi manusia [JHN.1.14] :: A Palavra se tornou homem. | The Word became man. | La Palabra se hizo hombre.
+x mereka akan melihat Allah [MAT.5.8] :: Eles verão a Deus. | They will see God. | Ellos verán a Dios.
+x Sudah selesai. [JHN.19.30] :: Está consumado. | It is finished. | Consumado es.
+x Dia belum percaya. :: Ele ainda não crê. | He does not believe yet. | Él todavía no cree.
+t Antes do verbo | Before the verb | Antes del verbo
+h Palavra | Word | Palabra || Sentido | Meaning | Sentido || Exemplo | Example | Ejemplo
+- sudah || já | already | ya || dia sudah datang
+- sedang || em curso | in progress | en curso || dia sedang datang
+- akan || futuro | future | futuro || dia akan datang
+- belum || ainda não | not yet | todavía no || dia belum datang
+? Como se diz «ele não é profeta»? | How do you say "he is not a prophet"? | ¿Cómo se dice «él no es profeta»? :: Dia bukan nabi ;; Dia tidak nabi ;; Dia belum tidak nabi :: {nabi} é nome, e nome se nega com {bukan}. | {nabi} is a noun, and nouns are negated with {bukan}. | {nabi} es un nombre, y los nombres se niegan con {bukan}.
+_ Complete: «Dia ___ berdoa» («ele está orando»). | Fill in: "Dia ___ berdoa" ("he is praying"). | Completa: «Dia ___ berdoa» («él está orando»). :: sedang :: Marca a ação em curso. | It marks an action in progress. | Marca la acción en curso. :: {sedang} mostra que a ação acontece naquele momento. | {sedang} shows that the action is taking place at that moment. | {sedang} muestra que la acción ocurre en ese momento.
+? Qual é a forma certa de «ele ainda não chegou»? | Which is the right way to say "he has not arrived yet"? | ¿Cuál es la forma correcta de «él todavía no llegó»? :: Dia belum datang ;; Dia tidak sudah datang ;; Dia bukan datang :: {belum} já quer dizer «ainda não». A combinação de {tidak} com {sudah} não se usa. | {belum} already means "not yet". The combination of {tidak} with {sudah} is not used. | {belum} ya significa «todavía no». La combinación de {tidak} con {sudah} no se usa.
+& Ligue a marca ao sentido. | Match the marker with its meaning. | Une la marca con su sentido. :: sudah = já | already | ya ;; akan = futuro | future | futuro ;; belum = ainda não | not yet | todavía no ;; sedang = em curso | in progress | en curso :: Todas ficam antes do verbo, que não muda. | All of them go before the verb, which does not change. | Todas van antes del verbo, que no cambia.
+
+# Leitura: João 1:1 | Reading: John 1:1 | Lectura: Juan 1:1
+~ Pada mulanya adalah Firman
+@ leit
+% JHN.1.1, JHN.1.4, JHN.1.14
+<pt
+O versículo tem três frases curtas, e as três giram em torno de {Firman}, a «Palavra».
+
+## Palavra por palavra
+
+{Pada mulanya}: {pada} é «em», {mula} é «começo» e {-nya} o torna definido: «no começo». {adalah} faz o papel de «era», porque o verbo não mostra tempo. A primeira frase diz «no princípio era a Palavra».
+
+Na segunda, {itu} retoma o que já foi dito: {Firman itu}, «essa Palavra», que em português vira «a Palavra». {bersama-sama dengan} é «junto com».
+
+Na terceira, {adalah} liga dois nomes: {Firman itu adalah Allah}, «a Palavra era Deus».
+
+## Por que Firman
+
+{firman} é a fala de Deus. A fala das pessoas é {kata} ou {perkataan}. A mesma raiz dá o verbo {berfirman}, usado só quando Deus fala. Com maiúscula, {Firman} é Cristo, e João 1:14 o confirma: a Palavra «se tornou homem», {menjadi manusia}.
+>
+<en
+The verse has three short clauses, and all three turn on {Firman}, the "Word".
+
+## Word by word
+
+{Pada mulanya}: {pada} is "in", {mula} is "beginning" and {-nya} makes it definite: "in the beginning". {adalah} stands for "was", since the verb shows no tense. The first clause says "in the beginning was the Word".
+
+In the second, {itu} picks up what was just mentioned: {Firman itu}, "that Word", which English turns into "the Word". {bersama-sama dengan} is "together with".
+
+In the third, {adalah} links two nouns: {Firman itu adalah Allah}, "the Word was God".
+
+## Why Firman
+
+{firman} is God's speech. Human speech is {kata} or {perkataan}. The same root gives the verb {berfirman}, used only when God speaks. Capitalized, {Firman} is Christ, and John 1:14 confirms it: the Word "became man", {menjadi manusia}.
+>
+<es
+El versículo tiene tres frases cortas, y las tres giran en torno a {Firman}, la «Palabra».
+
+## Palabra por palabra
+
+{Pada mulanya}: {pada} es «en», {mula} es «comienzo» y {-nya} lo hace definido: «en el comienzo». {adalah} hace el papel de «era», porque el verbo no muestra tiempo. La primera frase dice «en el principio era la Palabra».
+
+En la segunda, {itu} retoma lo ya dicho: {Firman itu}, «esa Palabra», que en español pasa a «la Palabra». {bersama-sama dengan} es «junto con».
+
+En la tercera, {adalah} une dos nombres: {Firman itu adalah Allah}, «la Palabra era Dios».
+
+## Por qué Firman
+
+{firman} es el habla de Dios. El habla de las personas es {kata} o {perkataan}. La misma raíz da el verbo {berfirman}, que se usa solo cuando habla Dios. Con mayúscula, {Firman} es Cristo, y Juan 1:14 lo confirma: la Palabra «se hizo hombre», {menjadi manusia}.
+>
+v pada: em (tempo) | in, at (time) | en (tiempo)
+v mula: começo | beginning | comienzo
+v Firman=firman: Palavra (de Deus) | Word (of God) | Palabra (de Dios)
+v bersama-sama=sama: junto | together | junto
+v kata: palavra | word | palabra
+v menjadi=jadi: tornar-se | to become | llegar a ser
+v manusia: ser humano | human being | ser humano
+v hidup: vida; viver | life; to live | vida; vivir
+v berfirman=firman: falar (Deus) | to speak (God) | hablar (Dios)
+r Nome + {itu} retoma alguém ou algo já citado. | Noun + {itu} picks up someone or something already mentioned. | Nombre + {itu} retoma a alguien o algo ya mencionado.
+r {firman} é fala de Deus; {kata} é fala humana. | {firman} is God's speech; {kata} is human speech. | {firman} es habla de Dios; {kata} es habla humana.
+r {pada} serve para tempo: {pada mulanya}, {pada hari ini}. | {pada} is used for time: {pada mulanya}, {pada hari ini}. | {pada} sirve para el tiempo: {pada mulanya}, {pada hari ini}.
+n A tradução usada | The translation used | La traducción usada :: Os exemplos bíblicos do curso vêm da Terjemahan Baru (TB), a versão mais lida nas igrejas da Indonésia. | The biblical examples in this course come from the Terjemahan Baru (TB), the version most read in Indonesian churches. | Los ejemplos bíblicos del curso vienen de la Terjemahan Baru (TB), la versión más leída en las iglesias de Indonesia.
+x Pada mulanya adalah Firman [JHN.1.1] :: No princípio era a Palavra. | In the beginning was the Word. | En el principio era la Palabra.
+x Firman itu adalah Allah [JHN.1.1] :: A Palavra era Deus. | The Word was God. | La Palabra era Dios.
+x hidup itu adalah terang manusia [JHN.1.4] :: A vida era a luz dos homens. | The life was the light of men. | La vida era la luz de los hombres.
+t As três frases de João 1:1 | The three clauses of John 1:1 | Las tres frases de Juan 1:1
+h Indonésio | Indonesian | Indonesio || Sentido | Meaning | Sentido
+- Pada mulanya adalah Firman || no princípio era a Palavra | in the beginning was the Word | en el principio era la Palabra
+- Firman itu bersama-sama dengan Allah || a Palavra estava com Deus | the Word was with God | la Palabra estaba con Dios
+- Firman itu adalah Allah || a Palavra era Deus | the Word was God | la Palabra era Dios
+? O que faz {itu} em {Firman itu}? | What does {itu} do in {Firman itu}? | ¿Qué hace {itu} en {Firman itu}? :: retoma a Palavra já citada | picks up the Word already mentioned | retoma la Palabra ya citada ;; nega a frase | negates the clause | niega la frase ;; marca o plural | marks the plural | marca el plural :: {itu} depois do nome aponta para o que já se conhece, como o nosso artigo definido. | {itu} after a noun points to what is already known, like the English "the". | {itu} después del nombre señala lo ya conocido, como nuestro artículo definido.
+_ Complete: «Pada mulanya adalah ___». | Fill in: "Pada mulanya adalah ___". | Completa: «Pada mulanya adalah ___». :: Firman :: «Palavra», quando é de Deus. | "Word", when it is God's. | «Palabra», cuando es de Dios. :: É a primeira frase de João 1:1. | It is the first clause of John 1:1. | Es la primera frase de Juan 1:1.
+? Quem é o sujeito de {berfirman}? | Who is the subject of {berfirman}? | ¿Quién es el sujeto de {berfirman}? :: Deus | God | Dios ;; qualquer pessoa | anyone | cualquier persona ;; só os profetas | only prophets | solo los profetas :: {berfirman} é reservado a Deus. Pessoas usam {berkata}. | {berfirman} is reserved for God. People use {berkata}. | {berfirman} se reserva a Dios. Las personas usan {berkata}.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: pada mulanya = no princípio | in the beginning | en el principio ;; dengan Allah = com Deus | with God | con Dios ;; menjadi manusia = tornar-se homem | to become man | hacerse hombre :: As três estão em João 1. | All three are in John 1. | Las tres están en Juan 1.
+
+# O plural e a repetição | Plurals and repetition | El plural y la repetición
+~ anak-anak, para murid, tiga anak
+@ nome
+% MAT.5.9, MAT.28.19
+<pt
+O nome não tem plural obrigatório. {murid} pode ser «discípulo» ou «discípulos».
+
+## Repetir o nome
+
+Para deixar claro que são vários, repete-se a palavra inteira, com hífen: {murid-murid} «discípulos», {anak-anak} «crianças, filhos», {buku-buku} «livros». Isso se chama reduplicação.
+
+## Com número, sem repetição
+
+Se um número já diz quantos são, o nome fica simples: {tiga anak} «três filhos», {banyak orang} «muita gente». Repetir nesse caso é erro, e repetir depois de {semua} «todos» soa pesado.
+
+## Grupos de pessoas
+
+{para} antes do nome forma um grupo de pessoas: {para murid} «os discípulos», {para nabi} «os profetas». Só vale para gente, e dispensa a repetição.
+
+## Outras repetições
+
+Com verbos, a repetição mostra ação sem pressa ou sem alvo: {jalan-jalan} «passear», de {jalan}. E há palavras que já nascem dobradas, como {kupu-kupu} «borboleta».
+>
+<en
+Nouns have no compulsory plural. {murid} can be "disciple" or "disciples".
+
+## Repeating the noun
+
+To make it clear there are several, repeat the whole word with a hyphen: {murid-murid} "disciples", {anak-anak} "children", {buku-buku} "books". This is called reduplication.
+
+## With a number, no repetition
+
+If a number already says how many, the noun stays simple: {tiga anak} "three children", {banyak orang} "many people". Repeating it there is a mistake, and repeating it after {semua} "all" sounds heavy.
+
+## Groups of people
+
+{para} before a noun makes a group of people: {para murid} "the disciples", {para nabi} "the prophets". It works only for people, and it replaces the repetition.
+
+## Other repetitions
+
+With verbs, repetition shows an unhurried or aimless action: {jalan-jalan} "go for a stroll", from {jalan}. And some words are double by nature, such as {kupu-kupu} "butterfly".
+>
+<es
+El nombre no tiene plural obligatorio. {murid} puede ser «discípulo» o «discípulos».
+
+## Repetir el nombre
+
+Para dejar claro que son varios se repite la palabra entera, con guion: {murid-murid} «discípulos», {anak-anak} «niños, hijos», {buku-buku} «libros». Eso se llama reduplicación.
+
+## Con número, sin repetición
+
+Si un número ya dice cuántos son, el nombre queda simple: {tiga anak} «tres hijos», {banyak orang} «mucha gente». Repetirlo ahí es un error, y repetirlo después de {semua} «todos» suena pesado.
+
+## Grupos de personas
+
+{para} antes del nombre forma un grupo de personas: {para murid} «los discípulos», {para nabi} «los profetas». Solo vale para gente y sustituye a la repetición.
+
+## Otras repeticiones
+
+Con verbos, la repetición muestra una acción sin prisa o sin meta: {jalan-jalan} «pasear», de {jalan}. Y hay palabras que ya nacen dobles, como {kupu-kupu} «mariposa».
+>
+v murid: discípulo, aluno | disciple, student | discípulo, alumno
+v anak: filho, criança | child | hijo, niño
+v anak-anak=anak: crianças, filhos | children | niños, hijos
+v orang: pessoa | person | persona
+v para: os (grupo de pessoas) | the (group of people) | los (grupo de personas)
+v semua: todos | all | todos
+v banyak: muito, muitos | many, much | mucho, muchos
+v tiga: três | three | tres
+v bangsa: povo, nação | people, nation | pueblo, nación
+v jalan-jalan=jalan: passear | to go for a stroll | pasear
+r Plural claro: repita o nome inteiro com hífen. | Clear plural: repeat the whole noun with a hyphen. | Plural claro: repite el nombre entero con guion.
+r Com número ou {banyak}, não repita. | With a number or {banyak}, do not repeat. | Con número o {banyak}, no repitas.
+r {para} vale só para pessoas e não se junta à repetição. | {para} is only for people and is not combined with repetition. | {para} vale solo para personas y no se junta con la repetición.
+n Pronomes | Pronouns | Pronombres :: {mereka} «eles» já é plural, por isso não se repete. | {mereka} "they" is already plural, so it is not repeated. | {mereka} «ellos» ya es plural, por eso no se repite.
+x mereka akan disebut anak-anak Allah [MAT.5.9] :: Serão chamados filhos de Deus. | They will be called children of God. | Serán llamados hijos de Dios.
+x jadikanlah semua bangsa murid-Ku [MAT.28.19] :: Fazei discípulos de todas as nações. | Make disciples of all nations. | Haced discípulos de todas las naciones.
+x Saya punya tiga anak. :: Tenho três filhos. | I have three children. | Tengo tres hijos.
+t Como mostrar o plural | How to show the plural | Cómo mostrar el plural
+h Forma | Form | Forma || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
+- repetição | repetition | repetición || buku-buku || livros | books | libros
+- número | number | número || tiga buku || três livros | three books | tres libros
+- para || para nabi || os profetas | the prophets | los profetas
+? Como se diz «três filhos»? | How do you say "three children"? | ¿Cómo se dice «tres hijos»? :: tiga anak ;; tiga anak-anak ;; para tiga anak :: O número já mostra o plural, então {anak} não se repete. | The number already shows the plural, so {anak} is not repeated. | El número ya muestra el plural, así que {anak} no se repite.
+_ Escreva «discípulos» pela repetição de {murid}: ___ | Write "disciples" by repeating {murid}: ___ | Escribe «discípulos» repitiendo {murid}: ___ :: murid-murid :: Use hífen. | Use a hyphen. | Usa guion. :: A palavra inteira se repete, com hífen no meio. | The whole word is repeated, with a hyphen in between. | La palabra entera se repite, con un guion en medio.
+? Onde {para} está certo? | Where is {para} correct? | ¿Dónde está bien {para}? :: para nabi ;; para buku ;; para rumah :: {para} só forma grupo de pessoas, e livros e casas não são pessoas. | {para} only makes groups of people, and books and houses are not people. | {para} solo forma grupos de personas, y los libros y las casas no lo son.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: banyak orang = muita gente | many people | mucha gente ;; semua bangsa = todas as nações | all nations | todas las naciones ;; para murid = os discípulos | the disciples | los discípulos :: Nas três o nome fica sem repetição. | In all three the noun is not repeated. | En las tres el nombre queda sin repetición.
+
+# Leitura: o Pai-Nosso | Reading: the Lord's Prayer | Lectura: el Padrenuestro
+~ Bapa kami yang di sorga
+@ leit
+% MAT.6.9-13
+<pt
+A oração começa com {Bapa kami yang di sorga}: «Pai nosso que estás no céu». {kami} é o «nosso» que não inclui Deus, e {yang} é o nosso «que».
+
+## Três pedidos com -lah
+
+{dikuduskanlah nama-Mu} «santificado seja o teu nome». {datanglah Kerajaan-Mu} «venha o teu reino». {jadilah kehendak-Mu} «faça-se a tua vontade». Em todos, {-lah} transforma a palavra em pedido solene, e ela vem na frente.
+
+## O -Mu com maiúscula
+
+{-mu} colado ao nome é «teu, seu». A maiúscula em {-Mu} mostra que o dono é Deus: {nama-Mu} «teu nome», {Kerajaan-Mu} «teu reino».
+
+## Pão e perdão
+
+{Berikanlah kami} «dá-nos» vem de {beri} «dar». {pada hari ini} é «neste dia», «hoje». {makanan} é «comida», de {makan} «comer». Depois, {ampunilah kami akan kesalahan kami}: «perdoa-nos os nossos erros». Aqui {akan} não é futuro: é uma preposição, «quanto a», «de».
+>
+<en
+The prayer opens with {Bapa kami yang di sorga}: "our Father who is in heaven". {kami} is the "our" that does not include God, and {yang} is "who".
+
+## Three requests with -lah
+
+{dikuduskanlah nama-Mu} "hallowed be your name". {datanglah Kerajaan-Mu} "your kingdom come". {jadilah kehendak-Mu} "your will be done". In each, {-lah} turns the word into a solemn request, and that word comes first.
+
+## Capital -Mu
+
+{-mu} attached to a noun is "your". The capital in {-Mu} shows that the owner is God: {nama-Mu} "your name", {Kerajaan-Mu} "your kingdom".
+
+## Bread and forgiveness
+
+{Berikanlah kami} "give us" comes from {beri} "give". {pada hari ini} is "on this day", "today". {makanan} is "food", from {makan} "eat". Then {ampunilah kami akan kesalahan kami}: "forgive us our wrongs". Here {akan} is not the future: it is a preposition, "for", "regarding".
+>
+<es
+La oración empieza con {Bapa kami yang di sorga}: «Padre nuestro que estás en el cielo». {kami} es el «nuestro» que no incluye a Dios, y {yang} es nuestro «que».
+
+## Tres peticiones con -lah
+
+{dikuduskanlah nama-Mu} «santificado sea tu nombre». {datanglah Kerajaan-Mu} «venga tu reino». {jadilah kehendak-Mu} «hágase tu voluntad». En todas, {-lah} convierte la palabra en petición solemne, y esa palabra va delante.
+
+## El -Mu con mayúscula
+
+{-mu} unido al nombre es «tu». La mayúscula en {-Mu} muestra que el dueño es Dios: {nama-Mu} «tu nombre», {Kerajaan-Mu} «tu reino».
+
+## Pan y perdón
+
+{Berikanlah kami} «danos» viene de {beri} «dar». {pada hari ini} es «en este día», «hoy». {makanan} es «comida», de {makan} «comer». Después, {ampunilah kami akan kesalahan kami}: «perdónanos nuestras faltas». Aquí {akan} no es futuro: es una preposición, «en cuanto a», «de».
+>
+v Bapa=bapa: Pai | Father | Padre
+v sorga: céu (morada de Deus) | heaven | cielo (morada de Dios)
+v nama: nome | name | nombre
+v kerajaan=raja: reino | kingdom | reino
+v kehendak: vontade | will | voluntad
+v beri: dar | to give | dar
+v makanan=makan: comida | food | comida
+v ampunilah=ampun: perdoa! | forgive! | ¡perdona!
+v kesalahan=salah: erro, falta | wrong, fault | falta, error
+v hari: dia | day | día
+r Verbo + {-lah} no começo da frase é pedido ou ordem solene. | Verb + {-lah} at the start of the sentence is a solemn request or command. | Verbo + {-lah} al comienzo de la frase es petición u orden solemne.
+r {-mu} é «teu»; {-Mu} com maiúscula se refere a Deus. | {-mu} is "your"; {-Mu} with a capital refers to God. | {-mu} es «tu»; {-Mu} con mayúscula se refiere a Dios.
+r {akan} antes de verbo é futuro; antes de nome é «de», «quanto a». | {akan} before a verb is future; before a noun it is "for", "regarding". | {akan} ante un verbo es futuro; ante un nombre es «de», «en cuanto a».
+n langit e sorga | langit and sorga | langit y sorga :: {langit} é o céu que se vê; {sorga} é a morada de Deus. Hoje também se escreve {surga}. | {langit} is the sky you see; {sorga} is God's dwelling. Today it is also spelled {surga}. | {langit} es el cielo que se ve; {sorga} es la morada de Dios. Hoy también se escribe {surga}.
+x Bapa kami yang di sorga [MAT.6.9] :: Pai nosso que estás no céu | Our Father in heaven | Padre nuestro que estás en el cielo
+x datanglah Kerajaan-Mu [MAT.6.10] :: Venha o teu reino. | Your kingdom come. | Venga tu reino.
+x lepaskanlah kami dari pada yang jahat [MAT.6.13] :: Livra-nos do mal. | Deliver us from evil. | Líbranos del mal.
+t Pedidos do Pai-Nosso | Requests in the Lord's Prayer | Peticiones del Padrenuestro
+h Indonésio | Indonesian | Indonesio || Raiz | Root | Raíz || Sentido | Meaning | Sentido
+- dikuduskanlah || kudus (santo) | kudus (holy) | kudus (santo) || seja santificado | be hallowed | sea santificado
+- berikanlah || beri (dar) | beri (give) | beri (dar) || dá | give | da
+- ampunilah || ampun (perdão) | ampun (pardon) | ampun (perdón) || perdoa | forgive | perdona
+? Por que a oração usa {kami} e não {kita}? | Why does the prayer use {kami} and not {kita}? | ¿Por qué la oración usa {kami} y no {kita}? :: porque quem ouve é Deus | because God is the listener | porque quien escucha es Dios ;; porque é mais educado | because it is more polite | porque es más cortés ;; porque é singular | because it is singular | porque es singular :: {kami} deixa de fora quem ouve, e quem ouve a oração é Deus. | {kami} leaves out the listener, and the listener of the prayer is God. | {kami} deja fuera a quien escucha, y quien escucha la oración es Dios.
+_ Complete: «datanglah ___-Mu» («venha o teu reino»). | Fill in: "datanglah ___-Mu" ("your kingdom come"). | Completa: «datanglah ___-Mu» («venga tu reino»). :: Kerajaan :: Vem de raja, «rei». | It comes from raja, "king". | Viene de raja, «rey». :: {kerajaan} é «reino», formado de {raja} «rei». | {kerajaan} is "kingdom", formed from {raja} "king". | {kerajaan} es «reino», formado de {raja} «rey».
+? Em {akan kesalahan kami}, {akan} significa: | In {akan kesalahan kami}, {akan} means: | En {akan kesalahan kami}, {akan} significa: :: quanto a | regarding | en cuanto a ;; vai (futuro) | will | va a (futuro) ;; não | not | no :: Depois dele vem um nome, {kesalahan}, e não um verbo. Por isso não é futuro. | What follows is a noun, {kesalahan}, not a verb. So it is not the future. | Le sigue un nombre, {kesalahan}, y no un verbo. Por eso no es futuro.
+& Ligue a palavra à sua raiz. | Match the word with its root. | Une la palabra con su raíz. :: makanan = makan ;; kerajaan = raja ;; kesalahan = salah ;; berikanlah = beri :: Tirando prefixos e sufixos se acha a raiz, que é o que o dicionário traz. | Remove prefixes and suffixes and you find the root, which is what the dictionary lists. | Al quitar prefijos y sufijos aparece la raíz, que es lo que trae el diccionario.
+
+# Posse e -nya | Possession and -nya | Posesión y -nya
+~ buku Maria, hatiku, hatimu, hatinya
+@ nome
+% PRO.3.5, JHN.14.1, PSA.23.1
+<pt
+Quem possui vem depois do que é possuído, sem «de»: {buku Maria} «o livro de Maria», {Anak Allah} «o Filho de Deus».
+
+## Três formas coladas
+
+{-ku} é «meu», {-mu} é «teu, seu (de você)» e {-nya} é «dele, dela». Com {hati} «coração»: {hatiku} «meu coração», {hatimu} «teu coração», {hatinya} «o coração dele». Para «nosso» e «deles» usa-se o pronome solto: {hati kami}, {hati mereka}.
+
+## O -nya que é «o»
+
+{-nya} também aponta para algo conhecido, sem dono: {pintunya} pode ser «a porta dele» ou só «a porta». Em {pada mulanya} «no princípio» é esse segundo uso.
+
+## Ter
+
+«Ter» se diz com {punya} na conversa e com {mempunyai} no texto cuidado: {saya punya buku} «tenho um livro».
+>
+<en
+The owner comes after what is owned, with no "of": {buku Maria} "Maria's book", {Anak Allah} "the Son of God".
+
+## Three attached forms
+
+{-ku} is "my", {-mu} is "your" and {-nya} is "his, her". With {hati} "heart": {hatiku} "my heart", {hatimu} "your heart", {hatinya} "his heart". For "our" and "their" use the separate pronoun: {hati kami}, {hati mereka}.
+
+## The -nya that means "the"
+
+{-nya} also points to something known, with no owner: {pintunya} can be "his door" or just "the door". In {pada mulanya} "in the beginning" it is this second use.
+
+## To have
+
+"Have" is {punya} in conversation and {mempunyai} in careful writing: {saya punya buku} "I have a book".
+>
+<es
+Quien posee va después de lo poseído, sin «de»: {buku Maria} «el libro de María», {Anak Allah} «el Hijo de Dios».
+
+## Tres formas unidas
+
+{-ku} es «mi», {-mu} es «tu» y {-nya} es «su (de él, de ella)». Con {hati} «corazón»: {hatiku} «mi corazón», {hatimu} «tu corazón», {hatinya} «su corazón». Para «nuestro» y «de ellos» se usa el pronombre suelto: {hati kami}, {hati mereka}.
+
+## El -nya que es «el»
+
+{-nya} también señala algo conocido, sin dueño: {pintunya} puede ser «su puerta» o solo «la puerta». En {pada mulanya} «en el principio» es este segundo uso.
+
+## Tener
+
+«Tener» se dice con {punya} en la conversación y con {mempunyai} en el texto cuidado: {saya punya buku} «tengo un libro».
+>
+v hati: coração | heart | corazón
+v hatiku=hati: meu coração | my heart | mi corazón
+v hatimu=hati: teu coração | your heart | tu corazón
+v hatinya=hati: o coração dele, dela | his, her heart | su corazón
+v pintu: porta | door | puerta
+v punya: ter | to have | tener
+v mempunyai=punya: ter, possuir | to have, to own | tener, poseer
+v gembala: pastor | shepherd | pastor
+v gelisah: aflito, inquieto | troubled, restless | inquieto, turbado
+r O dono vem depois: coisa + dono. | The owner comes after: thing + owner. | El dueño va después: cosa + dueño.
+r {-ku} meu, {-mu} teu (na Bíblia também «vosso»), {-nya} dele ou dela, sempre colados ao nome. | {-ku} my, {-mu} your (in the Bible also plural), {-nya} his or her, always attached to the noun. | {-ku} mi, {-mu} tu (en la Biblia también «vuestro»), {-nya} su, siempre unidos al nombre.
+r {-nya} sem dono à vista equivale a «o, a». | {-nya} with no owner in sight amounts to "the". | {-nya} sin dueño a la vista equivale a «el, la».
+n Hífen com maiúscula | Hyphen with a capital | Guion con mayúscula :: Quando o dono é Deus, a forma leva maiúscula e hífen: {nama-Nya} «o nome dele», {murid-Ku} «meus discípulos». | When the owner is God, the form takes a capital and a hyphen: {nama-Nya} "his name", {murid-Ku} "my disciples". | Cuando el dueño es Dios, la forma lleva mayúscula y guion: {nama-Nya} «su nombre», {murid-Ku} «mis discípulos».
+x Janganlah gelisah hatimu [JHN.14.1] :: Não se turbe o vosso coração. | Let not your heart be troubled. | No se turbe vuestro corazón.
+x Tuhan adalah gembalaku [PSA.23.1] :: O Senhor é o meu pastor. | The Lord is my shepherd. | El Señor es mi pastor.
+x Percayalah kepada Tuhan dengan segenap hatimu [PRO.3.5] :: Confia no Senhor de todo o teu coração. | Trust in the Lord with all your heart. | Confía en el Señor con todo tu corazón.
+t De quem é | Whose it is | De quién es
+h Forma | Form | Forma || Com nama (nome) | With nama (name) | Con nama (nombre) || Sentido | Meaning | Sentido
+- -ku || namaku || meu nome | my name | mi nombre
+- -mu || namamu || teu nome | your name | tu nombre
+- -nya || namanya || o nome dele, dela | his, her name | su nombre
+- kami || nama kami || nosso nome | our name | nuestro nombre
+? O que significa {hatimu}? | What does {hatimu} mean? | ¿Qué significa {hatimu}? :: teu coração | your heart | tu corazón ;; meu coração | my heart | mi corazón ;; o coração dele | his heart | el corazón de él :: {-mu} é da segunda pessoa. «Meu coração» é {hatiku}. | {-mu} is second person. "My heart" is {hatiku}. | {-mu} es de segunda persona. «Mi corazón» es {hatiku}.
+_ Complete: «Tuhan adalah gembala___» («o Senhor é o meu pastor»). | Fill in: "Tuhan adalah gembala___" ("the Lord is my shepherd"). | Completa: «Tuhan adalah gembala___» («el Señor es mi pastor»). :: ku :: É a forma colada de aku. | It is the attached form of aku. | Es la forma unida de aku. :: {-ku} se cola ao nome: {gembalaku}. | {-ku} attaches to the noun: {gembalaku}. | {-ku} se une al nombre: {gembalaku}.
+? Como se diz «o livro de Maria»? | How do you say "Maria's book"? | ¿Cómo se dice «el libro de María»? :: buku Maria ;; Maria buku ;; buku dari Maria :: Basta pôr a dona depois da coisa. {buku dari Maria} seria «um livro vindo de Maria». | Just put the owner after the thing. {buku dari Maria} would be "a book that comes from Maria". | Basta poner a la dueña después de la cosa. {buku dari Maria} sería «un libro que viene de María».
+& Ligue a forma ao sentido. | Match the form with its meaning. | Une la forma con su sentido. :: namaku = meu nome | my name | mi nombre ;; namamu = teu nome | your name | tu nombre ;; namanya = o nome dele | his name | su nombre ;; nama mereka = o nome deles | their name | el nombre de ellos :: Só {-ku}, {-mu} e {-nya} se colam; os outros ficam soltos. | Only {-ku}, {-mu} and {-nya} attach; the others stay separate. | Solo {-ku}, {-mu} y {-nya} se unen; los demás van sueltos.
+
+# Registro e tratamento | Register and forms of address | Registro y tratamiento
+~ engkau, Anda, Bapak, Ibu, beliau
+@ fon
+% JHN.21.15, MAT.6.13
+<pt
+Escolher o «você» certo é parte da gramática, porque mostra respeito.
+
+## Na rua
+
+Com adultos, o mais seguro é não usar pronome, e sim {Bapak} «senhor, pai» ou {Ibu} «senhora, mãe»: {Ibu mau minum?} «a senhora quer beber?». {Anda} é formal e um pouco frio: aparece em anúncios e formulários. {kamu} é para amigos e crianças.
+
+## Na Bíblia
+
+A Terjemahan Baru usa {engkau} para «tu», inclusive ao falar com Deus, e {kamu} para «vós». {Engkau} e {Aku} com maiúscula indicam Deus ou Jesus.
+
+## Falar de alguém com respeito
+
+{beliau} é o «ele, ela» de respeito, para um pastor, um professor ou uma autoridade. Para Deus a Bíblia usa {Ia} e {Dia}, não {beliau}.
+
+## Irmãos
+
+{saudara} é «irmão, irmã» e serve de tratamento na igreja: {saudara-saudara} «irmãos».
+>
+<en
+Choosing the right "you" is part of the grammar, because it shows respect.
+
+## In the street
+
+With adults the safest choice is not a pronoun but {Bapak} "sir, father" or {Ibu} "madam, mother": {Ibu mau minum?} "would you like a drink, ma'am?". {Anda} is formal and a little cold: it appears in adverts and forms. {kamu} is for friends and children.
+
+## In the Bible
+
+The Terjemahan Baru uses {engkau} for singular "you", even when speaking to God, and {kamu} for plural "you". Capitalized {Engkau} and {Aku} refer to God or Jesus.
+
+## Speaking about someone with respect
+
+{beliau} is the respectful "he, she", for a pastor, a teacher or an authority. For God the Bible uses {Ia} and {Dia}, not {beliau}.
+
+## Brothers and sisters
+
+{saudara} is "brother, sister" and is a form of address in church: {saudara-saudara} "brothers and sisters".
+>
+<es
+Elegir el «tú» correcto es parte de la gramática, porque muestra respeto.
+
+## En la calle
+
+Con adultos lo más seguro es no usar pronombre, sino {Bapak} «señor, padre» o {Ibu} «señora, madre»: {Ibu mau minum?} «¿quiere beber, señora?». {Anda} es formal y algo frío: aparece en anuncios y formularios. {kamu} es para amigos y niños.
+
+## En la Biblia
+
+La Terjemahan Baru usa {engkau} para «tú», también al hablar con Dios, y {kamu} para «vosotros». {Engkau} y {Aku} con mayúscula indican a Dios o a Jesús.
+
+## Hablar de alguien con respeto
+
+{beliau} es el «él, ella» de respeto, para un pastor, un profesor o una autoridad. Para Dios la Biblia usa {Ia} y {Dia}, no {beliau}.
+
+## Hermanos
+
+{saudara} es «hermano, hermana» y sirve de tratamiento en la iglesia: {saudara-saudara} «hermanos».
+>
+v engkau: tu (bíblico, íntimo) | you, singular (biblical) | tú (bíblico, íntimo)
+v Bapak=bapak: senhor, pai | sir, father | señor, padre
+v Ibu=ibu: senhora, mãe | madam, mother | señora, madre
+v beliau: ele, ela (respeito) | he, she (respectful) | él, ella (respeto)
+v saudara: irmão, irmã | brother, sister | hermano, hermana
+v guru: professor, mestre | teacher | maestro
+v apakah: será que? (abre pergunta) | question word (is it that?) | ¿acaso? (abre pregunta)
+v mengasihi=kasih: amar | to love | amar
+r Com adultos, prefira {Bapak} ou {Ibu} ao pronome. | With adults, prefer {Bapak} or {Ibu} to a pronoun. | Con adultos, prefiere {Bapak} o {Ibu} al pronombre.
+r Na TB, {engkau} é singular e {kamu} é plural. | In the TB, {engkau} is singular and {kamu} is plural. | En la TB, {engkau} es singular y {kamu} es plural.
+r {beliau} é para pessoas respeitadas; para Deus, {Ia} ou {Dia}. | {beliau} is for respected people; for God, {Ia} or {Dia}. | {beliau} es para personas respetadas; para Dios, {Ia} o {Dia}.
+n Perguntar com apakah | Asking with apakah | Preguntar con apakah :: {apakah} no começo faz uma pergunta de sim ou não; a ordem da frase não muda. | {apakah} at the start makes a yes-or-no question; the word order does not change. | {apakah} al comienzo hace una pregunta de sí o no; el orden de la frase no cambia.
+x apakah engkau mengasihi Aku [JHN.21.16] :: Tu me amas? | Do you love me? | ¿Me amas?
+x Engkau tahu, bahwa aku mengasihi Engkau [JHN.21.15] :: Tu sabes que eu te amo. | You know that I love you. | Tú sabes que te amo.
+x Selamat pagi, Bapak. :: Bom dia, senhor. | Good morning, sir. | Buenos días, señor.
+t Qual «você» usar | Which "you" to use | Qué «tú» usar
+h Forma | Form | Forma || Com quem | With whom | Con quién
+- kamu || amigos, crianças; «vós» na Bíblia | friends, children; plural in the Bible | amigos, niños; «vosotros» en la Biblia
+- Anda || texto formal, anúncios | formal text, adverts | texto formal, anuncios
+- Bapak, Ibu || adultos, autoridades | adults, authorities | adultos, autoridades
+- engkau || Deus, poesia, Bíblia | God, poetry, Bible | Dios, poesía, Biblia
+? Você fala com uma senhora desconhecida. O melhor é: | You are talking to a lady you do not know. The best choice is: | Hablas con una señora desconocida. Lo mejor es: :: Ibu ;; kamu ;; engkau :: {Ibu} mostra respeito. {kamu} soaria íntimo demais. | {Ibu} shows respect. {kamu} would sound too familiar. | {Ibu} muestra respeto. {kamu} sonaría demasiado íntimo.
+_ Complete a pergunta de Jesus: «Apakah ___ mengasihi Aku?» | Complete Jesus' question: "Apakah ___ mengasihi Aku?" | Completa la pregunta de Jesús: «Apakah ___ mengasihi Aku?» :: engkau :: O «tu» da Bíblia. | The Bible's singular "you". | El «tú» de la Biblia. :: Jesus fala só com Pedro, e o singular da TB é {engkau}. | Jesus speaks to Peter alone, and the TB singular is {engkau}. | Jesús habla solo con Pedro, y el singular de la TB es {engkau}.
+? Para falar de um pastor com respeito, usa-se: | To speak about a pastor with respect, use: | Para hablar de un pastor con respeto se usa: :: beliau ;; kamu ;; mereka :: {beliau} é a terceira pessoa de respeito, no singular. | {beliau} is the respectful third person singular. | {beliau} es la tercera persona de respeto, en singular.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: guru = mestre | teacher | maestro ;; saudara = irmão | brother | hermano ;; Bapak = senhor | sir | señor ;; Ibu = senhora | madam | señora :: As quatro também servem para chamar a pessoa. | All four can also be used to address the person. | Las cuatro sirven también para llamar a la persona.
+
+# Números e classificadores | Numbers and classifiers | Números y clasificadores
+~ satu, dua, tiga; seorang, seekor, sebuah
+@ nome
+% LUK.15.11, JHN.3.16
+<pt
+De um a dez: {satu}, {dua}, {tiga}, {empat}, {lima}, {enam}, {tujuh}, {delapan}, {sembilan}, {sepuluh}.
+
+## O prefixo se-
+
+{se-} quer dizer «um»: {sepuluh} «dez», {sebelas} «onze», {seratus} «cem», {seribu} «mil». Os outros se montam: {dua belas} «doze», {dua puluh} «vinte», {dua puluh tiga} «vinte e três», {tiga ratus} «trezentos».
+
+## Contar coisas
+
+Entre o número e o nome costuma entrar uma palavra que diz o tipo de coisa. {orang} é para pessoas, {ekor} «cauda» para animais, {buah} «fruta» para objetos em geral: {tiga orang murid} «três discípulos», {dua ekor domba} «duas ovelhas», {lima buah buku} «cinco livros».
+
+Com «um», {se-} se cola: {seorang}, {seekor}, {sebuah}. Muitas vezes isso equivale ao artigo «um, uma»: {seorang nabi} «um profeta».
+
+## Ordinais
+
+{ke-} faz o ordinal: {kedua} «segundo», {ketiga} «terceiro». «Primeiro» é {pertama}.
+>
+<en
+From one to ten: {satu}, {dua}, {tiga}, {empat}, {lima}, {enam}, {tujuh}, {delapan}, {sembilan}, {sepuluh}.
+
+## The prefix se-
+
+{se-} means "one": {sepuluh} "ten", {sebelas} "eleven", {seratus} "a hundred", {seribu} "a thousand". The rest are built up: {dua belas} "twelve", {dua puluh} "twenty", {dua puluh tiga} "twenty-three", {tiga ratus} "three hundred".
+
+## Counting things
+
+Between the number and the noun there is usually a word that says what kind of thing it is. {orang} is for people, {ekor} "tail" for animals, {buah} "fruit" for objects in general: {tiga orang murid} "three disciples", {dua ekor domba} "two sheep", {lima buah buku} "five books".
+
+With "one", {se-} attaches: {seorang}, {seekor}, {sebuah}. This often amounts to the article "a": {seorang nabi} "a prophet".
+
+## Ordinals
+
+{ke-} makes the ordinal: {kedua} "second", {ketiga} "third". "First" is {pertama}.
+>
+<es
+Del uno al diez: {satu}, {dua}, {tiga}, {empat}, {lima}, {enam}, {tujuh}, {delapan}, {sembilan}, {sepuluh}.
+
+## El prefijo se-
+
+{se-} quiere decir «uno»: {sepuluh} «diez», {sebelas} «once», {seratus} «cien», {seribu} «mil». Los demás se arman: {dua belas} «doce», {dua puluh} «veinte», {dua puluh tiga} «veintitrés», {tiga ratus} «trescientos».
+
+## Contar cosas
+
+Entre el número y el nombre suele entrar una palabra que dice el tipo de cosa. {orang} es para personas, {ekor} «cola» para animales, {buah} «fruta» para objetos en general: {tiga orang murid} «tres discípulos», {dua ekor domba} «dos ovejas», {lima buah buku} «cinco libros».
+
+Con «uno», {se-} se une: {seorang}, {seekor}, {sebuah}. Muchas veces equivale al artículo «un, una»: {seorang nabi} «un profeta».
+
+## Ordinales
+
+{ke-} hace el ordinal: {kedua} «segundo», {ketiga} «tercero». «Primero» es {pertama}.
+>
+v satu: um | one | uno
+v dua: dois | two | dos
+v sepuluh=puluh: dez | ten | diez
+v seratus=ratus: cem | a hundred | cien
+v seribu=ribu: mil | a thousand | mil
+v seorang=orang: um, uma (pessoa) | a, one (person) | un, una (persona)
+v seekor=ekor: um, uma (animal) | a, one (animal) | un, una (animal)
+v sebuah=buah: um, uma (objeto) | a, one (object) | un, una (objeto)
+v domba: ovelha | sheep | oveja
+v kedua=dua: segundo | second | segundo
+v pertama: primeiro | first | primero
+r Ordem: número + classificador + nome. | Order: number + classifier + noun. | Orden: número + clasificador + nombre.
+r Pessoas: {orang}. Animais: {ekor}. Objetos: {buah}. | People: {orang}. Animals: {ekor}. Objects: {buah}. | Personas: {orang}. Animales: {ekor}. Objetos: {buah}.
+r Ordinal: {ke-} + número, menos {pertama} «primeiro». | Ordinal: {ke-} + number, except {pertama} "first". | Ordinal: {ke-} + número, salvo {pertama} «primero».
+n Um classificador de lâminas | A classifier for blades | Un clasificador de hojas cortantes :: Há classificadores mais específicos. {bilah} é para lâminas: {sebilah pedang} «uma espada». | There are more specific classifiers. {bilah} is for blades: {sebilah pedang} "a sword". | Hay clasificadores más específicos. {bilah} es para hojas cortantes: {sebilah pedang} «una espada».
+x Ada seorang mempunyai dua anak laki-laki. [LUK.15.11] :: Um homem tinha dois filhos. | A man had two sons. | Un hombre tenía dos hijos.
+x Ia telah mengaruniakan Anak-Nya yang tunggal [JHN.3.16] :: Ele deu o seu Filho único. | He gave his only Son. | Él dio a su Hijo único.
+x Dia punya dua ekor domba. :: Ele tem duas ovelhas. | He has two sheep. | Él tiene dos ovejas.
+t Classificadores | Classifiers | Clasificadores
+h Forma | Form | Forma || Para | For | Para || Exemplo | Example | Ejemplo
+- orang || pessoas | people | personas || tiga orang nabi
+- ekor || animais | animals | animales || seekor domba
+- buah || objetos | objects | objetos || dua buah rumah
+? Como se diz «uma ovelha»? | How do you say "a sheep"? | ¿Cómo se dice «una oveja»? :: seekor domba ;; seorang domba ;; sebuah domba :: Ovelha é animal, e animais se contam com {ekor}. | A sheep is an animal, and animals are counted with {ekor}. | La oveja es un animal, y los animales se cuentan con {ekor}.
+_ Escreva «cem» em uma palavra: ___ | Write "a hundred" in one word: ___ | Escribe «cien» en una palabra: ___ :: seratus :: «Um» + «centena». | "One" + "hundred". | «Uno» + «centena». :: {se-} vale «um», e {ratus} é «centena». | {se-} stands for "one", and {ratus} is "hundred". | {se-} vale «uno», y {ratus} es «centena».
+? «Segundo» se diz: | "Second" is: | «Segundo» se dice: :: kedua ;; dua ;; sedua :: O ordinal se forma com {ke-}: {kedua}, {ketiga}, {keempat}. | The ordinal is formed with {ke-}: {kedua}, {ketiga}, {keempat}. | El ordinal se forma con {ke-}: {kedua}, {ketiga}, {keempat}.
+& Ligue o número ao valor. | Match the number with its value. | Une el número con su valor. :: sebelas = 11 ;; dua puluh = 20 ;; tiga ratus = 300 ;; seribu = 1000 :: {belas} faz de 11 a 19, {puluh} as dezenas, {ratus} as centenas. | {belas} makes 11 to 19, {puluh} the tens, {ratus} the hundreds. | {belas} hace del 11 al 19, {puluh} las decenas, {ratus} las centenas.

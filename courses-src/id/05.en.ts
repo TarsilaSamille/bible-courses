@@ -2,104 +2,54 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  title: T('Reading: John 1:1 (Indonesian)'),
+  title: T('Reading: John 1:1'),
   subtitle: T('Pada mulanya adalah Firman'),
   section: T('Readings'),
-  body: C(`Read the text in three passes. First, notice the {yang} clauses: they are relative clauses that modify nouns. Second, follow the progression: {adalah Firman} → {bersama-sama dengan Allah} → {adalah Allah}. The repetition of {Firman itu} creates parallelism, a rhetorical feature of the verse.
+  bibleRef: ['JHN.1.1', 'JHN.1.4', 'JHN.1.14'],
+  body: C(`The verse has three short clauses, and all three turn on {Firman}, the "Word".
 
-TEXT
-{Pada mulanya adalah Firman; Firman itu bersama-sama dengan Allah dan Firman itu adalah Allah.}
+## Word by word
 
-ANALYSIS
-• {Pada mulanya}: {pada} “in,” {mula} “beginning,” and {-nya}, a definite form: “in the beginning.”
-• {adalah}: “is”; in narrative it may be translated “was.” Unlike {ada} (“there is”), {adalah} normally classifies or identifies.
-• {Firman}: “Word.” The TB capital marks the Logos, Christ. The noun may be replaced by a pronoun: in John 1:14, {dia} = “he,” resuming {Firman}.
-• {bersama-sama dengan Allah}: {bersama} + {-sama} = “together with”; {dengan} “with.”
-• {adalah Allah}: “is God.” Do not automatically turn the copula into “was”; TB preserves parallelism and the presentative force.
+{Pada mulanya}: {pada} is "in", {mula} is "beginning" and {-nya} makes it definite: "in the beginning". {adalah} stands for "was", since the verb shows no tense. The first clause says "in the beginning was the Word".
 
-John 1:14: {Firman itu telah menjadi manusia}. {Telah} completes the event ({telah menjadi}); {manusia} indicates human nature, not merely an appearance.
+In the second, {itu} picks up what was just mentioned: {Firman itu}, "that Word", which English turns into "the Word". {bersama-sama dengan} is "together with".
 
-Footnote 1 in some editions explains that {monotes} means “only/unique.” In John 1:14, {penuh kasih karunia dan kebenaran} combines divine nature and mission.`),
+In the third, {adalah} links two nouns: {Firman itu adalah Allah}, "the Word was God".
+
+## Why Firman
+
+{firman} is God's speech. Human speech is {kata} or {perkataan}. The same root gives the verb {berfirman}, used only when God speaks. Capitalized, {Firman} is Christ, and John 1:14 confirms it: the Word "became man", {menjadi manusia}.`),
   vocab: [
-    V('pada', 'pada', 'in, at, during'),
+    V('pada', 'pada', 'in, at (time)'),
     V('mula', 'mula', 'beginning'),
-    V('adalah', 'adalah', 'to be (identity)'),
-    V('Firman', 'firman', 'Word'),
-    V('itu', 'itu', 'that, those'),
-    V('bersama-sama', 'sama', 'together with'),
-    V('dengan', 'dengan', 'with'),
+    V('Firman', 'firman', 'Word (of God)'),
+    V('bersama-sama', 'sama', 'together'),
+    V('kata', 'kata', 'word'),
     V('menjadi', 'jadi', 'to become'),
-    V('manusia', 'manusia', 'human, humanity'),
-    V('monotes', 'monotes', 'only, unique'),
-    V('kasih karunia', 'kasih karunia', 'grace'),
-    V('kebenaran', 'benar', 'truth, faithfulness'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In the second clause, what does {itu} refer back to?'),
-    options: [T('Allah'), T('Firman'), T('mulanya'), T('manusia')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the final line: “Firman itu adalah ___.”'),
-      answer: 'Allah',
-      hint: T('Proper name; keep the capital letter.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('How is {Firman itu telah menjadi manusia} naturally translated?'),
-      options: [
-        T('The Word became human.'),
-        T('The Word is about to become human.'),
-        T('The Word resembles a human.'),
-        T('The Word is becoming human.'),
-      ],
-      answer: 0,
-    },
+    V('manusia', 'manusia', 'human being'),
+    V('hidup', 'hidup', 'life; to live'),
+    V('berfirman', 'firman', 'to speak (God)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{yang} can introduce a noun clause (“what”) or a relative clause; here it is relative: {Firman itu} = “that Word.”',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{Itu} points back to something already mentioned. Placement before the noun head: {Firman} {itu} = “that Word.”',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{-nya} can make a definite nominal phrase: {mula} → {mulanya}. Here the natural Spanish is “al comienzo.”',
-      ),
-    },
+    { n: '1', text: T('Noun + {itu} picks up someone or something already mentioned.') },
+    { n: '2', text: T('{firman} is God\'s speech; {kata} is human speech.') },
+    { n: '3', text: T('{pada} is used for time: {pada mulanya}, {pada hari ini}.') },
   ],
   notes: [
-    {
-      label: T('Translation labels'),
-      text: T(
-        'TB means Terjemahan Baru, a modern Indonesian Bible translation. Exact wording may vary by edition.',
-      ),
-    },
+    { label: T('The translation used'), text: T('The biblical examples in this course come from the Terjemahan Baru (TB), the version most read in Indonesian churches.') },
   ],
   examples: [
-    { text: 'Pada mulanya adalah Firman.', gloss: T('In the beginning was the Word.') },
-    { text: 'Firman itu bersama-sama dengan Allah.', gloss: T('The Word was with God.') },
-    { text: 'Firman itu adalah Allah.', gloss: T('The Word was God.') },
+    { text: 'Pada mulanya adalah Firman', gloss: T('In the beginning was the Word.') },
+    { text: 'Firman itu adalah Allah', gloss: T('The Word was God.') },
+    { text: 'hidup itu adalah terang manusia', gloss: T('The life was the light of men.') },
   ],
   tables: [
-    {
-      caption: T('The parallelism of John 1:1'),
-      head: ['Progressão', 'PT', 'ES'],
-      rows: [
-        ['1', T('The Word was'), T('with God')],
-        ['2', T('The Word was'), T('God')],
-      ],
-    },
+    { caption: T('The three clauses of John 1:1'), head: [T('Indonesian'), T('Meaning')], rows: [['Pada mulanya adalah Firman', T('in the beginning was the Word')], ['Firman itu bersama-sama dengan Allah', T('the Word was with God')], ['Firman itu adalah Allah', T('the Word was God')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What does {itu} do in {Firman itu}?'), options: [T('negates the clause'), T('marks the plural'), T('picks up the Word already mentioned')], answer: 2, explanation: T('{itu} after a noun points to what is already known, like the English "the".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Pada mulanya adalah ___".'), answer: 'Firman', hint: T('"Word", when it is God\'s.'), explanation: T('It is the first clause of John 1:1.') },
+    { kind: 'choose', prompt: T('Who is the subject of {berfirman}?'), options: [T('anyone'), T('only prophets'), T('God')], answer: 2, explanation: T('{berfirman} is reserved for God. People use {berkata}.') },
+    { kind: 'match', prompt: T('Match the phrase with its meaning.'), pairs: [{ a: 'pada mulanya', b: T('in the beginning') }, { a: 'dengan Allah', b: T('with God') }, { a: 'menjadi manusia', b: T('to become man') }], answer: [0, 1, 2], explanation: T('All three are in John 1.') },
   ],
 };
