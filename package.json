@@ -9,6 +9,11 @@
     "check:script": "bun run scripts/check-script-misturado.mts",
     "check:simbolos": "bun run scripts/check-simbolos-nativos.mts",
     "check:sources": "for dir in courses-src/*; do [ -d \"$dir\" ] || continue; bun run scripts/build-course.mts \"$(basename \"$dir\")\" --check || exit 1; done",
-    "check:content": "bun run check:integrity && bun run check:script && bun run check:simbolos"
+    "check:content": "bun run check:integrity && bun run check:script && bun run check:simbolos",
+    "apply-correcoes-cursos": "bun run scripts/apply-correcoes-cursos.mts",
+    "test": "bun test scripts"
+  },
+  "devDependencies": {
+    "typescript": "5"
   }
 }
