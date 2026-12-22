@@ -2,193 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 31,
-  title: T('Capstone: Mark 4,35-41'),
-  subtitle: T('Taci, calmati!'),
-  section: T('Reading and syntax'),
-  body: C(`## The text
+  title: T('Final reading: Mark 4:35-41'),
+  subtitle: T('Taci, càlmati!'),
+  section: T('Readings and review'),
+  bibleRef: ['MRK.4.35-41'],
+  body: C(`The calming of the storm gathers what the course has taught. Open the text in the Nuova Riveduta and follow along.
 
-«La sera di quel giorno, quando si faceva buio, Gesù disse ai discepoli: "{Passiamo} all’altra parte del mare". E salì sulla barca con loro. E cominciò a salire la tempesta. Il vento soffiava violentemente e le onde battevano contro la barca. Ma Gesù dormiva sul cuscino a poppa. E si svegliò e disse a Pietro: "{Pietro}, che cos’è con te?". E Pietro gli rispose: "{Signore}, non ti curi che periamo?". E disse: "{Perché} avete paura?". E si alzò, e sgridò il vento e disse al mare: "{Taci}, {calmati}!". E il vento tacque e vi fu grande calma. E disse loro: "{Perché} non avevate fiducia?"»
+## The invitation
 
-The Italian editions differ in two words: where the CEI has {non ti preoccupi}, the NUFI has {non ti curi}; and in some the verb for waking is {destò} instead of {si svegliò}. The scene is the same in all of them.
+{Passiamo all’altra riva} "let us go across to the other side": imperative with "we", and {all’} is {a} + {l’}.
 
-## Articles, elisions and fusions
+## The storm
 
-Count the articles in the first sentence: {la sera}, {il giorno}, {il mare}. In Jesus’ speech, {all’altra} is the fusion of {a} + {l’altra}, exactly like {dal} and {nel}; that is why the articulated preposition comes back in the most important line of the passage. {L’altra} on its own is {l’} plus {altra}, the elision before a vowel.
+{gettava le onde} "was hurling the waves", {si riempiva} "was filling up": imperfect, the scene in progress. {Egli stava dormendo}: {stare} + gerund, the contrast in the picture.
 
-Two nouns appear without an article, and neither is a mistake. In {a poppa}, {poppa} is a technical term of navigation and the article is not dropped by accident: in technical Italian the words of the ship come in raw. In {vi fu grande calma}, what does without an article is {grande}, which is indefinite: the sentence points at no specific calm, and could not.
+## The command
 
-## Verbs, dropped subjects and subordinates
+{Taci} comes from {tacere} "be silent"; {càlmati} is {calma} + {ti}. They are "tu" commands, spoken to the sea. The accent on {càlmati} only helps reading: the stress does not move when the pronoun attaches.
 
-The verbs alternate on purpose: {salì}, {si svegliò}, {tacque}, {vi fu} are perfect, one event; {soffiava}, {battevano}, {dormiva}, {si faceva buio} are imperfect, the duration. The alternation is the argument: the narrator tells what happened in order.
+## The result
 
-The subject drops twice. In «{Passiamo} all’altra parte», {Passiamo} is first plural and the subject, Jesus and the disciples, is in the previous sentence. In «{Perché} avete paura?», the subject of {avete} is the disciples, and Italian leaves that implicit because the whole situation is theirs.
+{Il vento cessò e si fece gran bonaccia}: {passato remoto}, two bare facts. {si fece} comes from {farsi} "become".
 
-There are four subordinates, and each does a job: **{quando si faceva buio}** is temporal, it says when Jesus spoke; **«che cos’è con te?»** is interrogative, and the {che} is the pronoun of the question, not a conjunction; **«che periamo?»** brings {che} back, but here as the conjunction that introduces the complement of {curare}; **{perché avete paura}** and **{perché non avevate fiducia}** are direct questions, and the {perché} is the same word.
+## The question
 
-## Where the gerund is
-
-Nowhere. Where Portuguese would say "estava dormindo" and a reader expects a gerund, Italian wrote {dormiva}: the narrator chose the imperfect because he meant that Jesus was asleep, full stop. Looking for a gerund out of habit makes you see one that is not in the text.
-
-What does exist are the periphrasis: {cominciò a} {salire} is the equivalent of "começou a subir", and {sgridò} the wind and {disse} to the sea are two coordinated verbs, which makes the clause faster than a subordinate would have.
-
-## Reading criterion
-
-Always identify the four layers: where the article is, which verb is perfect and which imperfect, what subject was dropped, and what word introduces the subordinate. Then read it again without translating anything and see whether it still makes sense. A reading that still makes sense after that pass is a reading.`),
+{Chi è dunque costui} "who then is this": {costui} is "this man", and {al quale} "whom" uses {il quale} with {a}.`),
   vocab: [
-    V('sera', 'sera', 'evening'),
-    V('buio', 'buio', 'darkness'),
-    V('discepolo', 'discepolo', 'disciple'),
+    V('riva', 'riva', 'shore'),
     V('barca', 'barca', 'boat'),
-    V('tempesta', 'tempesta', 'storm'),
-    V('vento', 'vento', 'wind'),
     V('onda', 'onda', 'wave'),
-    V('cuscino', 'cuscino', 'cushion'),
-    V('poppa', 'poppa', 'stern'),
-    V('Pietro', 'Pietro', 'Peter'),
-    V('paura', 'paura', 'fear'),
-    V('sgridare', 'sgridare', 'to shout'),
-    V('Taci', 'tacere', 'be silent'),
-    V('calmati', 'calmarsi', 'calm down'),
-    V('fiducia', 'fiducia', 'trust'),
-    V('mare', 'mare', 'sea'),
-    V('perire', 'perire', 'to perish'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In "Passiamo all’altra parte del mare", who is speaking?'),
-    options: [
-      T('A new subject who appears only here'),
-      T('Jesus, with the disciples, already named'),
-      T('Peter, who speaks in the next verse'),
-      T('The narrator, in the third person'),
-    ],
-    answer: 1,
-    hint: T('The verb is first plural and the subject comes from the previous sentence.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Which verb is imperfect in the first half of the text?'),
-      options: [T('salì'), T('dormiva'), T('tacque'), T('si svegliò')],
-      answer: 1,
-      hint: T('The imperfect marks what went on.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete the fusion: a + l’altra → ___'),
-      answer: 'all’altra',
-      hint: T('The preposition joins the elided article.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In "che cos’è con te?", what is che?'),
-      options: [
-        T('A conjunction that introduces the question'),
-        T('The interrogative pronoun, what is being asked'),
-        T('A relative referring to Jesus'),
-        T('A numeral'),
-      ],
-      answer: 1,
-      hint: T('No verb comes before it to ask for a clause.'),
-    },
+    V('gettare', 'gettare', 'to throw'),
+    V('riempire', 'riempire', 'to fill'),
+    V('maestro', 'maestro', 'teacher, master'),
+    V('calmare', 'calmare', 'to calm'),
+    V('cessare', 'cessare', 'to cease'),
+    V('timore', 'timore', 'awe, fear'),
+    V('ubbidire', 'ubbidire', 'to obey'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The subject may be omitted when the previous sentence named it: Gesù disse... Passiamo all’altra parte.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('The articulated preposition shows up in Jesus’ speech: all’altra = a + l’altra.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'In "che cos’è con te?" the che is an interrogative pronoun; in "che periamo?" it is a conjunction.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'The verb that points at something defined does without the article: vi fu grande calma.',
-      ),
-    },
-    {
-      n: '5',
-      text: T('The perfect marks the event, the imperfect the duration: salì, but dormiva.'),
-    },
+    { n: '1', text: T('The imperfect paints the scene; the {passato remoto} moves the story on.') },
+    { n: '2', text: T('"Tu" command + attached pronoun: {càlmati}.') },
+    { n: '3', text: T('{ubbidire a}: hence {al quale}.') },
   ],
   notes: [
-    {
-      label: T('Eleven verses, four subordinates'),
-      text: T(
-        'The count matters because it is what separates this passage from any other stretch of text. Mark 4,35-41 has two direct questions, one temporal and one indirect, and not one of them is marked by a conjunction Portuguese uses. Italian {che} does the work of both {que} and {como}.',
-      ),
-    },
-    {
-      label: T('What changes between editions'),
-      text: T(
-        '{non ti curi} and {non ti preoccupi} say the same thing, and the choice is about register, not about meaning. The same goes for {destò} and {si svegliò}. If your text differs from the one printed above at one of those two points, it is as correct as the NUFI.',
-      ),
-    },
+    { label: T('Keep reading'), text: T('The next step is to read a whole Gospel in Italian. Mark is the shortest and uses direct sentences.') },
   ],
   examples: [
-    { text: 'Gesù disse ai discepoli.', gloss: T('Jesus said to the disciples.') },
-    {
-      text: 'Passiamo all’altra parte del mare.',
-      gloss: T('Let us go to the other side of the sea.'),
-    },
-    { text: 'Salì sulla barca con loro.', gloss: T('He got into the boat with them.') },
-    { text: 'Il vento soffiava violentemente.', gloss: T('The wind blew violently.') },
-    {
-      text: 'Ma Gesù dormiva sul cuscino a poppa.',
-      gloss: T('But Jesus was asleep on the cushion at the stern.'),
-    },
-    { text: 'Che cos’è con te?', gloss: T('What is the matter with you?') },
-    { text: 'Non ti curi che periamo?', gloss: T('Do you not care that we are perishing?') },
-    { text: 'Perché avete paura?', gloss: T('Why are you afraid?') },
-    { text: 'Taci, calmati!', gloss: T('Be silent, be calm!') },
-    {
-      text: 'E il vento tacque e vi fu grande calma.',
-      gloss: T('And the wind fell silent and there was great calm.'),
-    },
+    { text: 'Passiamo all’altra riva', gloss: T('Let us go across to the other side.') },
+    { text: 'Il vento cessò e si fece gran bonaccia', gloss: T('The wind ceased and there was a great calm.') },
+    { text: 'persino il vento e il mare ubbidiscono', gloss: T('Even the wind and the sea obey.') },
   ],
   tables: [
-    {
-      caption: T('Identificazione nel testo'),
-      head: ['Parola', 'Che cos’è'],
-      rows: [
-        ['{la sera}', 'articolo + sostantivo femminile'],
-        ['{all’altra}', 'fusione di a + l’altra'],
-        ['{il vento}', 'articolo + sostantivo maschile'],
-        ['{Passiamo}', 'verbo con soggetto omesso'],
-        ['{quando si faceva buio}', 'subordinata temporale'],
-        ['{che cos’è con te}', 'subordinata interrogativa'],
-        ['{gli}', 'pronome indiretto (a Pietro)'],
-        ['{non ti curi}', 'verbo con clitico e negazione'],
-      ],
-    },
-    {
-      caption: T('Perfetto e imperfetto'),
-      head: ['Imperfetto (durava)', 'Perfetto (accadde)'],
-      rows: [
-        ['{si faceva buio}', '{disse}'],
-        ['{salì}', '{cominciò a salire}'],
-        ['{soffiava}', '{si svegliò}'],
-        ['{battevano}', '{tacque}'],
-        ['{dormiva}', '{vi fu grande calma}'],
-      ],
-    },
-    {
-      caption: T('Imperativi di Gesù'),
-      head: ['Forma', 'Glossa', 'Persona'],
-      rows: [
-        ['{Passiamo}', 'vamos nosotros', '1ª plural, soggetto omesso'],
-        ['{Taci}', 'cállate', '2ª singular'],
-        ['{calmati}', 'calmaos', '2ª singular'],
-      ],
-    },
+    { caption: T('Tenses in the story'), head: [T('Form'), T('Tense'), T('Function')], rows: [['si riempiva', 'imperfetto', T('scene')], ['stava dormendo', T('stare + gerund'), T('in progress')], ['sgridò, cessò', 'passato remoto', T('event')], ['taci, càlmati', T('imperative'), T('command')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Who receives the command {càlmati}?'), options: [T('the disciples'), T('the sea'), T('the crowd')], answer: 1, explanation: T('The text says {disse al mare}, and {ti} is a single "you".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Egli ___ dormendo" (stare, imperfetto).'), answer: 'stava', hint: T('Action in progress in the past, with "he".'), explanation: T('{stare} in the {imperfetto} + gerund: {stava dormendo} "he was sleeping".') },
+    { kind: 'choose', prompt: T('Why {si riempiva} and not {si riempì}?'), options: [T('because it was over in an instant'), T('because the boat was filling'), T('because it is future')], answer: 1, explanation: T('The imperfect shows the action in progress, with no end in view.') },
+    { kind: 'match', prompt: T('Match the Italian with its meaning.'), pairs: [{ a: 'onde', b: T('waves') }, { a: 'barca', b: T('boat') }, { a: 'riva', b: T('shore') }, { a: 'timore', b: T('awe') }], answer: [0, 1, 2, 3], explanation: T('{onde} is the plural of {onda}, a feminine in {-a}.') },
   ],
 };

@@ -1,0 +1,872 @@
+@@ base O nome e o verbo | Noun and verb | El nombre y el verbo
+@@ pass O passado e a leitura | The past and reading | El pasado y la lectura
+@@ tempo Os tempos do verbo | Verb tenses | Los tiempos del verbo
+@@ pron Os pronomes e a passiva | Pronouns and the passive | Los pronombres y la pasiva
+@@ sint A frase e o nome | Sentence and noun | La frase y el nombre
+@@ art O artigo e os pronomes | Article and pronouns | El artículo y los pronombres
+@@ adv O advérbio | The adverb | El adverbio
+@@ num Números, conjunções e gerúndio | Numbers, conjunctions and gerund | Números, conjunciones y gerundio
+@@ leit Leituras e revisão | Readings and review | Lecturas y repaso
+
+# Artigos e nomes | Articles and nouns | Artículos y nombres
+~ il libro, la casa, l’amore
+@ base
+% JHN.1.1, JHN.14.6
+<pt
+Todo nome italiano é masculino ou feminino, e o artigo mostra qual. {il libro} «o livro» é masculino; {la casa} «a casa» é feminino.
+
+## As terminações
+
+Em geral, nome em {-o} é masculino e nome em {-a} é feminino. Em {-e} pode ser qualquer um: {il pane} «o pão» é masculino, {la luce} «a luz» é feminino. Aprenda esses com o artigo.
+
+## O plural
+
+O {-o} vira {-i}: {i libri}. O {-a} vira {-e}: {le case}. O {-e} vira {-i}: {le luci}. O italiano não põe {-s} no plural.
+
+## Antes de vogal
+
+{il}, {lo} e {la} mudam conforme o som que vem depois. Antes de vogal usa-se {l’}: {l’amore} «o amor», masculino, e {l’acqua} «a água», feminino. Antes de s + consoante e de z, o masculino usa {lo}: {lo spirito} «o espírito».
+>
+<en
+Every Italian noun is masculine or feminine, and the article shows which. {il libro} "the book" is masculine; {la casa} "the house" is feminine.
+
+## The endings
+
+As a rule, a noun in {-o} is masculine and one in {-a} is feminine. In {-e} it can be either: {il pane} "the bread" is masculine, {la luce} "the light" is feminine. Learn those with their article.
+
+## The plural
+
+{-o} becomes {-i}: {i libri}. {-a} becomes {-e}: {le case}. {-e} becomes {-i}: {le luci}. Italian does not add {-s} for the plural.
+
+## Before a vowel
+
+{il}, {lo} and {la} change with the sound that follows. Before a vowel use {l’}: {l’amore} "love", masculine, and {l’acqua} "the water", feminine. Before s + consonant and before z, the masculine uses {lo}: {lo spirito} "the spirit".
+>
+<es
+Todo nombre italiano es masculino o femenino, y el artículo muestra cuál. {il libro} «el libro» es masculino; {la casa} «la casa» es femenino.
+
+## Las terminaciones
+
+En general, el nombre en {-o} es masculino y el nombre en {-a} es femenino. En {-e} puede ser cualquiera: {il pane} «el pan» es masculino, {la luce} «la luz» es femenino. Apréndelos con su artículo.
+
+## El plural
+
+La {-o} pasa a {-i}: {i libri}. La {-a} pasa a {-e}: {le case}. La {-e} pasa a {-i}: {le luci}. El italiano no pone {-s} en el plural.
+
+## Ante vocal
+
+{il}, {lo} y {la} cambian según el sonido que sigue. Ante vocal se usa {l’}: {l’amore} «el amor», masculino, y {l’acqua} «el agua», femenino. Ante s + consonante y ante z, el masculino usa {lo}: {lo spirito} «el espíritu».
+>
+v libro: livro | book | libro
+v casa: casa | house | casa
+v pane: pão | bread | pan
+v luce: luz | light | luz
+v amore: amor | love | amor
+v acqua: água | water | agua
+v spirito: espírito | spirit | espíritu
+v parola: palavra | word | palabra
+v vita: vida | life | vida
+v via: caminho | way | camino
+r Nome em {-o}: masculino. Em {-a}: feminino. Em {-e}: confira o artigo. | Noun in {-o}: masculine. In {-a}: feminine. In {-e}: check the article. | Nombre en {-o}: masculino. En {-a}: femenino. En {-e}: mira el artículo.
+r Plural: {-o} → {-i}, {-a} → {-e}, {-e} → {-i}. | Plural: {-o} → {-i}, {-a} → {-e}, {-e} → {-i}. | Plural: {-o} → {-i}, {-a} → {-e}, {-e} → {-i}.
+r Antes de vogal, {l’} serve aos dois gêneros no singular. | Before a vowel, {l’} serves both genders in the singular. | Ante vocal, {l’} sirve para los dos géneros en singular.
+n Exceções úteis | Useful exceptions | Excepciones útiles :: {la mano} «a mão» é feminino e termina em {-o}. {il problema} é masculino e termina em {-a}. | {la mano} "the hand" is feminine and ends in {-o}. {il problema} "the problem" is masculine and ends in {-a}. | {la mano} «la mano» es femenino y termina en {-o}. {il problema} es masculino y termina en {-a}.
+x Io sono la via, la verità e la vita [JHN.14.6] :: Eu sou o caminho, a verdade e a vida. | I am the way, the truth and the life. | Yo soy el camino, la verdad y la vida.
+x La luce splende nelle tenebre [JHN.1.5] :: A luz brilha nas trevas. | The light shines in the darkness. | La luz brilla en las tinieblas.
+x Il libro è nella casa. :: O livro está na casa. | The book is in the house. | El libro está en la casa.
+t O artigo definido | The definite article | El artículo definido
+h Uso | Use | Uso || Singular || Plural
+- masculino | masculine | masculino || il libro || i libri
+- masculino, s + consoante ou z | masculine, s + consonant or z | masculino, s + consonante o z || lo spirito || gli spiriti
+- masculino, vogal | masculine, vowel | masculino, vocal || l’uomo || gli uomini
+- feminino | feminine | femenino || la casa || le case
+- feminino, vogal | feminine, vowel | femenino, vocal || l’acqua || le acque
+? Qual é o plural de {la casa}? | What is the plural of {la casa}? | ¿Cuál es el plural de {la casa}? :: le case ;; la case ;; i casi :: O artigo e o nome mudam juntos: {la} vira {le}, e {-a} vira {-e}. | Article and noun change together: {la} becomes {le}, and {-a} becomes {-e}. | El artículo y el nombre cambian juntos: {la} pasa a {le}, y {-a} pasa a {-e}.
+_ Ponha o artigo: «___ spirito» («o espírito»). | Add the article: "___ spirito" ("the spirit"). | Pon el artículo: «___ spirito» («el espíritu»). :: lo :: Começa com s + consoante. | It starts with s + consonant. | Empieza con s + consonante. :: Antes de s + consoante, o artigo masculino é {lo}. | Before s + consonant, the masculine article is {lo}. | Ante s + consonante, el artículo masculino es {lo}.
+? {l’amore} é: | {l’amore} is: | {l’amore} es: :: masculino | masculine | masculino ;; feminino | feminine | femenino ;; plural | plural | plural :: {l’} não mostra o gênero. {amore} é masculino: {un amore}. | {l’} does not show gender. {amore} is masculine: {un amore}. | {l’} no muestra el género. {amore} es masculino: {un amore}.
+& Ligue o singular ao plural. | Match the singular with the plural. | Une el singular con el plural. :: il libro = i libri ;; la luce = le luci ;; lo spirito = gli spiriti ;; la parola = le parole :: O plural se faz trocando a vogal final, e o artigo acompanha. | The plural is made by changing the last vowel, and the article follows. | El plural se hace cambiando la vocal final, y el artículo acompaña.
+
+# O presente dos verbos | The present tense | El presente de los verbos
+~ parlare, leggere, finire
+@ base
+% JHN.3.16, JHN.10.27
+<pt
+O italiano tem três famílias de verbos: em {-are}, {-ere} e {-ire}. Tira-se esse final e põe-se a terminação da pessoa.
+
+## Cada pessoa tem seu final
+
+«Eu» termina em {-o}: {parlo} «falo», {leggo} «leio», {dormo} «durmo». «Tu» termina em {-i}: {parli}, {leggi}, {dormi}. «Nós» é sempre {-iamo}: {parliamo}, {leggiamo}, {dormiamo}.
+
+## O pronome é opcional
+
+Como o final já diz quem é, {io} e {tu} só aparecem para dar destaque: {credo} «creio», {io credo} «eu é que creio».
+
+## Verbos com -isc-
+
+Muitos verbos em {-ire} ganham {-isc-} em todas as pessoas, menos «nós» e «vós»: {finisco}, {finisci}, {finisce}, {finiamo}, {finite}, {finiscono}. O mesmo acontece com {capire} «entender».
+
+## O tom
+
+No infinitivo em {-are} e {-ire} a força cai no {a} e no {i}: parlÀre, finÌre. Em «eles», ela fica atrás: PÀRlano.
+>
+<en
+Italian has three families of verbs: {-are}, {-ere} and {-ire}. Take that ending off and add the ending of the person.
+
+## Each person has its ending
+
+"I" ends in {-o}: {parlo} "I speak", {leggo} "I read", {dormo} "I sleep". "You" ends in {-i}: {parli}, {leggi}, {dormi}. "We" is always {-iamo}: {parliamo}, {leggiamo}, {dormiamo}.
+
+## The pronoun is optional
+
+Since the ending already says who it is, {io} and {tu} appear only for emphasis: {credo} "I believe", {io credo} "I do believe, it is I who believe".
+
+## Verbs with -isc-
+
+Many verbs in {-ire} gain {-isc-} in every person except "we" and plural "you": {finisco}, {finisci}, {finisce}, {finiamo}, {finite}, {finiscono}. The same happens with {capire} "understand".
+
+## The stress
+
+In infinitives in {-are} and {-ire} the stress falls on the {a} and the {i}: parlÀre, finÌre. In "they", it stays back: PÀRlano.
+>
+<es
+El italiano tiene tres familias de verbos: en {-are}, {-ere} e {-ire}. Se quita ese final y se pone la terminación de la persona.
+
+## Cada persona tiene su final
+
+«Yo» termina en {-o}: {parlo} «hablo», {leggo} «leo», {dormo} «duermo». «Tú» termina en {-i}: {parli}, {leggi}, {dormi}. «Nosotros» es siempre {-iamo}: {parliamo}, {leggiamo}, {dormiamo}.
+
+## El pronombre es opcional
+
+Como el final ya dice quién es, {io} y {tu} solo aparecen para destacar: {credo} «creo», {io credo} «yo sí creo».
+
+## Verbos con -isc-
+
+Muchos verbos en {-ire} ganan {-isc-} en todas las personas, menos «nosotros» y «vosotros»: {finisco}, {finisci}, {finisce}, {finiamo}, {finite}, {finiscono}. Lo mismo pasa con {capire} «entender».
+
+## El acento
+
+En los infinitivos en {-are} e {-ire} la fuerza cae en la {a} y en la {i}: parlÀre, finÌre. En «ellos» queda atrás: PÀRlano.
+>
+v parlare: falar | to speak | hablar
+v leggere: ler | to read | leer
+v dormire: dormir | to sleep | dormir
+v finire: terminar | to finish | terminar
+v capire: entender | to understand | entender
+v credere: crer | to believe | creer
+v amare: amar | to love | amar
+v ascoltare: escutar | to listen | escuchar
+v seguire: seguir | to follow | seguir
+v chiedere: pedir | to ask for | pedir
+r «Eu» em {-o}, «tu» em {-i}, «nós» em {-iamo}, nas três famílias. | "I" in {-o}, "you" in {-i}, "we" in {-iamo}, in all three families. | «Yo» en {-o}, «tú» en {-i}, «nosotros» en {-iamo}, en las tres familias.
+r «Ele, ela»: {-a} em {-are}, {-e} nas outras duas. | "He, she": {-a} for {-are}, {-e} for the other two. | «Él, ella»: {-a} en {-are}, {-e} en las otras dos.
+r Verbos como {finire} põem {-isc-} em eu, tu, ele e eles. | Verbs like {finire} insert {-isc-} in I, you, he and they. | Los verbos como {finire} ponen {-isc-} en yo, tú, él y ellos.
+n O som do c e do g | The sound of c and g | El sonido de c y g :: Antes de {i} e {e}, o {g} de {leggi} soa «dj»; antes de {o}, como em {leggo}, soa duro. A escrita não muda. | Before {i} and {e}, the {g} of {leggi} sounds like "j"; before {o}, as in {leggo}, it is hard. The spelling does not change. | Ante {i} y {e}, la {g} de {leggi} suena parecida a «y» fuerte; ante {o}, como en {leggo}, suena dura. La escritura no cambia.
+x chi crede in me, anche se muore, vivrà [JHN.11.25] :: Quem crê em mim, ainda que morra, viverá. | Whoever believes in me, even if he dies, will live. | El que cree en mí, aunque muera, vivirá.
+x perché chiunque chiede riceve [MAT.7.8] :: Porque todo o que pede recebe. | For everyone who asks receives. | Porque todo el que pide recibe.
+x Leggiamo la Bibbia ogni giorno. :: Lemos a Bíblia todos os dias. | We read the Bible every day. | Leemos la Biblia todos los días.
+t Presente das três famílias | Present of the three families | Presente de las tres familias
+h Pessoa | Person | Persona || parlare || leggere || dormire || finire
+- io || parlo || leggo || dormo || finisco
+- tu || parli || leggi || dormi || finisci
+- lui, lei || parla || legge || dorme || finisce
+- noi || parliamo || leggiamo || dormiamo || finiamo
+- voi || parlate || leggete || dormite || finite
+- loro || parlano || leggono || dormono || finiscono
+? «Nós lemos» é: | "We read" is: | «Leemos» es: :: leggiamo ;; leggete ;; leggono :: {-iamo} é o final de «nós» em todos os verbos. | {-iamo} is the "we" ending in all verbs. | {-iamo} es el final de «nosotros» en todos los verbos.
+_ Complete: «Dio ___ il mondo» (amare, presente). | Fill in: "Dio ___ il mondo" (amare, present). | Completa: «Dio ___ il mondo» (amare, presente). :: ama :: «Ele», verbo em -are. | "He", verb in -are. | «Él», verbo en -are. :: Nos verbos em {-are}, a terceira pessoa termina em {-a}. | In {-are} verbs the third person ends in {-a}. | En los verbos en {-are}, la tercera persona termina en {-a}.
+? Qual forma de {capire} está certa? | Which form of {capire} is right? | ¿Qué forma de {capire} es correcta? :: io capisco ;; io capo ;; noi capisciamo :: {capire} segue {finire}: {-isc-} em «eu», mas não em «nós» ({capiamo}). | {capire} follows {finire}: {-isc-} in "I", but not in "we" ({capiamo}). | {capire} sigue a {finire}: {-isc-} en «yo», pero no en «nosotros» ({capiamo}).
+& Ligue o verbo à pessoa. | Match the verb with the person. | Une el verbo con la persona. :: credo = io ;; credi = tu ;; crede = lui, lei ;; credono = loro :: O final do verbo já diz quem age, e por isso o pronome pode faltar. | The verb ending already says who acts, so the pronoun can be left out. | El final del verbo ya dice quién actúa, y por eso el pronombre puede faltar.
+
+# Ser e ter: essere e avere | To be and to have: essere and avere | Ser y tener: essere y avere
+~ sono, sei, è; ho, hai, ha
+@ base
+% JHN.8.12, JHN.14.6, PSA.23.4
+<pt
+São os dois verbos mais usados, e os dois são irregulares.
+
+## essere
+
+{sono}, {sei}, {è}, {siamo}, {siete}, {sono}. Ele cobre o nosso «ser» e quase todo o «estar»: {Dio è amore} «Deus é amor», {tu sei con me} «tu estás comigo». {sono} vale para «eu» e «eles»; o contexto resolve.
+
+## avere
+
+{ho}, {hai}, {ha}, {abbiamo}, {avete}, {hanno}. O {h} não se pronuncia. Ele só separa na escrita {ha} «tem» de {a} «a», e {hanno} de {anno} «ano».
+
+## Fome, sede, medo
+
+Como em português, usa-se «ter»: {ho fame} «tenho fome», {ho sete} «tenho sede», {ho paura} «tenho medo». A idade também: {ho vent’anni}.
+
+## C’è e ci sono
+
+«Há» se diz {c’è} no singular e {ci sono} no plural: {c’è luce} «há luz», {ci sono molte dimore} «há muitas moradas».
+>
+<en
+These are the two most used verbs, and both are irregular.
+
+## essere
+
+{sono}, {sei}, {è}, {siamo}, {siete}, {sono}. It is "to be": {Dio è amore} "God is love", {tu sei con me} "you are with me". {sono} works for "I" and "they"; the context decides.
+
+## avere
+
+{ho}, {hai}, {ha}, {abbiamo}, {avete}, {hanno}. The {h} is silent. It only separates in writing {ha} "has" from {a} "to", and {hanno} from {anno} "year".
+
+## Hunger, thirst, fear
+
+Where English says "I am", Italian says "I have": {ho fame} "I am hungry", {ho sete} "I am thirsty", {ho paura} "I am afraid". Age too: {ho vent’anni} "I am twenty".
+
+## C’è and ci sono
+
+"There is" is {c’è} and "there are" is {ci sono}: {c’è luce} "there is light", {ci sono molte dimore} "there are many dwellings".
+>
+<es
+Son los dos verbos más usados, y los dos son irregulares.
+
+## essere
+
+{sono}, {sei}, {è}, {siamo}, {siete}, {sono}. Cubre nuestro «ser» y casi todo el «estar»: {Dio è amore} «Dios es amor», {tu sei con me} «tú estás conmigo». {sono} vale para «yo» y «ellos»; el contexto resuelve.
+
+## avere
+
+{ho}, {hai}, {ha}, {abbiamo}, {avete}, {hanno}. La {h} no se pronuncia. Solo separa en la escritura {ha} «tiene» de {a} «a», y {hanno} de {anno} «año».
+
+## Hambre, sed, miedo
+
+Como en español, se usa «tener»: {ho fame} «tengo hambre», {ho sete} «tengo sed», {ho paura} «tengo miedo». La edad también: {ho vent’anni}.
+
+## C’è y ci sono
+
+«Hay» se dice {c’è} en singular y {ci sono} en plural: {c’è luce} «hay luz», {ci sono molte dimore} «hay muchas moradas».
+>
+v essere: ser, estar | to be | ser, estar
+v avere: ter | to have | tener
+v fame: fome | hunger | hambre
+v sete: sede | thirst | sed
+v paura: medo | fear | miedo
+v anno: ano | year | año
+v mondo: mundo | world | mundo
+v molto: muito | much, many | mucho
+v dimora: morada | dwelling | morada
+v verità: verdade | truth | verdad
+r {essere}: sono, sei, è, siamo, siete, sono. | {essere}: sono, sei, è, siamo, siete, sono. | {essere}: sono, sei, è, siamo, siete, sono.
+r {avere}: ho, hai, ha, abbiamo, avete, hanno. | {avere}: ho, hai, ha, abbiamo, avete, hanno. | {avere}: ho, hai, ha, abbiamo, avete, hanno.
+r «Há»: {c’è} + singular, {ci sono} + plural. | "There is": {c’è} + singular; "there are": {ci sono} + plural. | «Hay»: {c’è} + singular, {ci sono} + plural.
+n è e e | è and e | è y e :: Com acento, {è} é o verbo «é». Sem acento, {e} é «e». O acento muda a palavra. | With an accent, {è} is the verb "is". Without it, {e} is "and". The accent changes the word. | Con acento, {è} es el verbo «es». Sin acento, {e} es «y». El acento cambia la palabra.
+x Io sono la luce del mondo [JHN.8.12] :: Eu sou a luz do mundo. | I am the light of the world. | Yo soy la luz del mundo.
+x perché tu sei con me [PSA.23.4] :: Porque tu estás comigo. | For you are with me. | Porque tú estás conmigo.
+x Nella casa del Padre mio ci sono molte dimore [JHN.14.2] :: Na casa de meu Pai há muitas moradas. | In my Father's house there are many dwellings. | En la casa de mi Padre hay muchas moradas.
+t essere e avere no presente | essere and avere in the present | essere y avere en presente
+h Pessoa | Person | Persona || essere || avere
+- io || sono || ho
+- tu || sei || hai
+- lui, lei || è || ha
+- noi || siamo || abbiamo
+- voi || siete || avete
+- loro || sono || hanno
+? «Eles têm» é: | "They have" is: | «Ellos tienen» es: :: hanno ;; anno ;; ha :: {hanno} leva h. {anno} sem h é «ano». | {hanno} has an h. {anno} without it is "year". | {hanno} lleva h. {anno} sin h es «año».
+_ Complete: «Noi ___ figli di Dio» (essere, presente). | Fill in: "Noi ___ figli di Dio" (essere, present). | Completa: «Noi ___ figli di Dio» (essere, presente). :: siamo :: «Nós somos». | "We are". | «Nosotros somos». :: {siamo} é a forma de «nós» de {essere}. | {siamo} is the "we" form of {essere}. | {siamo} es la forma de «nosotros» de {essere}.
+? Como se diz «tenho sede»? | How do you say "I am thirsty"? | ¿Cómo se dice «tengo sed»? :: Ho sete ;; Sono sete ;; È sete :: Fome, sede, medo e idade usam {avere}. | Hunger, thirst, fear and age use {avere}. | Hambre, sed, miedo y edad usan {avere}.
+& Ligue o italiano ao sentido. | Match the Italian with its meaning. | Une el italiano con su sentido. :: c’è = há (uma coisa) | there is | hay (una cosa) ;; ci sono = há (várias) | there are | hay (varias) ;; ho paura = tenho medo | I am afraid | tengo miedo ;; è vero = é verdade | it is true | es verdad :: {c’è} é {ci} + {è}: o verbo concorda com o que existe. | {c’è} is {ci} + {è}: the verb agrees with what exists. | {c’è} es {ci} + {è}: el verbo concuerda con lo que existe.
+
+# Oito verbos essenciais | Eight essential verbs | Ocho verbos esenciales
+~ andare, venire, fare, dire, dovere, potere, volere, sapere
+@ base
+% JHN.14.4-5, JHN.14.6
+<pt
+Estes verbos são irregulares e aparecem em toda página. Vale decorar o presente.
+
+## Ir, vir, fazer, dizer
+
+{vado} «vou», {vengo} «venho», {faccio} «faço», {dico} «digo». A terceira pessoa é {va}, {viene}, {fa}, {dice}.
+
+## Dever, poder, querer
+
+{devo} «devo», {posso} «posso», {voglio} «quero». Depois deles vem direto o infinitivo: {voglio leggere} «quero ler», {devi venire} «deves vir».
+
+## sapere e conoscere
+
+{so} «sei» vem de {sapere}: saber um fato ou saber fazer. {conosco} vem de {conoscere}: conhecer alguém ou um lugar. {so la via} é saber qual é o caminho; {conosco Maria} é conhecer Maria.
+
+## andare a, venire a
+
+Com outro verbo, põe-se {a}: {vado a pregare} «vou orar», {vengo a vedere} «venho ver». Aqui o movimento é real; não é um futuro, como em português.
+>
+<en
+These verbs are irregular and appear on every page. It pays to memorize the present.
+
+## Go, come, do, say
+
+{vado} "I go", {vengo} "I come", {faccio} "I do", {dico} "I say". The third person is {va}, {viene}, {fa}, {dice}.
+
+## Must, can, want
+
+{devo} "I must", {posso} "I can", {voglio} "I want". The infinitive follows directly: {voglio leggere} "I want to read", {devi venire} "you must come".
+
+## sapere and conoscere
+
+{so} "I know" comes from {sapere}: knowing a fact or knowing how. {conosco} comes from {conoscere}: knowing a person or place. {so la via} is knowing which way to go; {conosco Maria} is knowing Maria.
+
+## andare a, venire a
+
+With another verb, add {a}: {vado a pregare} "I am going off to pray", {vengo a vedere} "I come to see". The movement is real; it is not a future like English "going to".
+>
+<es
+Estos verbos son irregulares y aparecen en cada página. Conviene memorizar el presente.
+
+## Ir, venir, hacer, decir
+
+{vado} «voy», {vengo} «vengo», {faccio} «hago», {dico} «digo». La tercera persona es {va}, {viene}, {fa}, {dice}.
+
+## Deber, poder, querer
+
+{devo} «debo», {posso} «puedo», {voglio} «quiero». Después va directo el infinitivo: {voglio leggere} «quiero leer», {devi venire} «debes venir».
+
+## sapere y conoscere
+
+{so} «sé» viene de {sapere}: saber un hecho o saber hacer. {conosco} viene de {conoscere}: conocer a alguien o un lugar. {so la via} es saber cuál es el camino; {conosco Maria} es conocer a María.
+
+## andare a, venire a
+
+Con otro verbo se pone {a}: {vado a pregare} «voy a orar», {vengo a vedere} «vengo a ver». Aquí el movimiento es real; no es un futuro, como en español.
+>
+v andare: ir | to go | ir
+v venire: vir | to come | venir
+v fare: fazer | to do, to make | hacer
+v dire: dizer | to say | decir
+v dovere: dever | must, to have to | deber
+v potere: poder | can, to be able | poder
+v volere: querer | to want | querer
+v sapere: saber | to know (a fact) | saber
+v conoscere: conhecer | to know (a person) | conocer
+v pregare: orar | to pray | orar
+r {devo}, {posso}, {voglio} + infinitivo, sem preposição. | {devo}, {posso}, {voglio} + infinitive, with no preposition. | {devo}, {posso}, {voglio} + infinitivo, sin preposición.
+r {andare} e {venire} + {a} + infinitivo. | {andare} and {venire} + {a} + infinitive. | {andare} y {venire} + {a} + infinitivo.
+r {sapere} para fatos; {conoscere} para pessoas e lugares. | {sapere} for facts; {conoscere} for people and places. | {sapere} para hechos; {conoscere} para personas y lugares.
+n Voler bene | Voler bene | Voler bene :: {voler bene a} é «querer bem, amar» família e amigos. Pedro responde a Jesus {ti voglio bene}. | {voler bene a} is "to love, be fond of" family and friends. Peter answers Jesus {ti voglio bene}. | {voler bene a} es «querer» a la familia y a los amigos. Pedro responde a Jesús {ti voglio bene}.
+x non sappiamo dove vai [JHN.14.5] :: Não sabemos para onde vais. | We do not know where you are going. | No sabemos adónde vas.
+x nessuno viene al Padre se non per mezzo di me [JHN.14.6] :: Ninguém vem ao Pai a não ser por mim. | No one comes to the Father except through me. | Nadie viene al Padre sino por mí.
+x tu sai che ti voglio bene [JHN.21.15] :: Tu sabes que te quero bem. | You know that I love you. | Tú sabes que te quiero.
+t Presente dos irregulares | Present of the irregular verbs | Presente de los irregulares
+h Verbo | Verb | Verbo || io || tu || lui, lei || noi || voi || loro
+- andare || vado || vai || va || andiamo || andate || vanno
+- venire || vengo || vieni || viene || veniamo || venite || vengono
+- fare || faccio || fai || fa || facciamo || fate || fanno
+- dire || dico || dici || dice || diciamo || dite || dicono
+- dovere || devo || devi || deve || dobbiamo || dovete || devono
+- potere || posso || puoi || può || possiamo || potete || possono
+- volere || voglio || vuoi || vuole || vogliamo || volete || vogliono
+- sapere || so || sai || sa || sappiamo || sapete || sanno
+? «Eu conheço Pedro» é: | "I know Peter" is: | «Conozco a Pedro» es: :: Conosco Pietro ;; So Pietro ;; Dico Pietro :: Para pessoas usa-se {conoscere}. {so} é para fatos. | For people use {conoscere}. {so} is for facts. | Para personas se usa {conoscere}. {so} es para hechos.
+_ Complete: «Voi ___ venire» (potere, presente). | Fill in: "Voi ___ venire" (potere, present). | Completa: «Voi ___ venire» (potere, presente). :: potete :: A forma de «vós» é regular. | The plural "you" form is regular. | La forma de «vosotros» es regular. :: Em {potere}, «nós» e «vós» são {possiamo} e {potete}. | In {potere}, "we" and plural "you" are {possiamo} and {potete}. | En {potere}, «nosotros» y «vosotros» son {possiamo} y {potete}.
+? {so} vem de qual verbo? | Which verb does {so} come from? | ¿De qué verbo viene {so}? :: sapere ;; dire ;; essere :: {so} é «eu sei». De {dire} é {dico}, de {essere} é {sono}. | {so} is "I know". From {dire} it is {dico}, from {essere} it is {sono}. | {so} es «sé». De {dire} es {dico}, de {essere} es {sono}.
+& Ligue a forma ao infinitivo. | Match the form with the infinitive. | Une la forma con el infinitivo. :: faccio = fare ;; vado = andare ;; vengo = venire ;; voglio = volere :: São formas de «eu», e é no «eu» que o irregular mais se afasta. | They are "I" forms, and "I" is where irregular verbs drift most. | Son formas de «yo», y es en «yo» donde el irregular más se aleja.
+
+# O passado: passato prossimo | The past: passato prossimo | El pasado: passato prossimo
+~ ho parlato, sono venuto
+@ pass
+% JHN.1.10-12, JHN.20.29
+<pt
+O passado mais usado tem duas partes: {avere} ou {essere} no presente, mais o particípio. {ho parlato} é «falei».
+
+## O particípio
+
+{-are} dá {-ato}: {parlato}. {-ere} dá {-uto}: {creduto}. {-ire} dá {-ito}: {dormito}. Vários são irregulares: {fatto} «feito», {detto} «dito», {scritto} «escrito», {visto} «visto», {venuto} «vindo».
+
+## avere ou essere
+
+A maioria usa {avere}. Usam {essere} os verbos de ir, vir, nascer, morrer, ficar e tornar-se, e todos os reflexivos: {sono andato}, {è nato}, {è diventato}.
+
+## A concordância
+
+Com {essere}, o particípio concorda com o sujeito: {Maria è venuta}, {i discepoli sono venuti}. Com {avere} ele fica em {-o}, a não ser que venha antes {lo}, {la}, {li} ou {le}: {l’ho vista} «eu a vi».
+
+## O outro passado
+
+A Bíblia também usa o {passato remoto}, de uma palavra só: {disse} «disse», {venne} «veio». Ele narra fatos distantes. {disse} e {ha detto} não são o mesmo tempo.
+>
+<en
+The most common past has two parts: {avere} or {essere} in the present, plus the participle. {ho parlato} is "I spoke" or "I have spoken".
+
+## The participle
+
+{-are} gives {-ato}: {parlato}. {-ere} gives {-uto}: {creduto}. {-ire} gives {-ito}: {dormito}. Several are irregular: {fatto} "done", {detto} "said", {scritto} "written", {visto} "seen", {venuto} "come".
+
+## avere or essere
+
+Most use {avere}. {essere} is used with verbs of going, coming, being born, dying, staying and becoming, and with all reflexives: {sono andato}, {è nato}, {è diventato}.
+
+## Agreement
+
+With {essere}, the participle agrees with the subject: {Maria è venuta}, {i discepoli sono venuti}. With {avere} it stays in {-o}, unless {lo}, {la}, {li} or {le} comes before: {l’ho vista} "I saw her".
+
+## The other past
+
+The Bible also uses the {passato remoto}, a single word: {disse} "said", {venne} "came". It narrates distant events. {disse} and {ha detto} are not the same tense.
+>
+<es
+El pasado más usado tiene dos partes: {avere} o {essere} en presente, más el participio. {ho parlato} es «hablé» o «he hablado».
+
+## El participio
+
+{-are} da {-ato}: {parlato}. {-ere} da {-uto}: {creduto}. {-ire} da {-ito}: {dormito}. Varios son irregulares: {fatto} «hecho», {detto} «dicho», {scritto} «escrito», {visto} «visto», {venuto} «venido».
+
+## avere o essere
+
+La mayoría usa {avere}. Usan {essere} los verbos de ir, venir, nacer, morir, quedarse y llegar a ser, y todos los reflexivos: {sono andato}, {è nato}, {è diventato}.
+
+## La concordancia
+
+Con {essere}, el participio concuerda con el sujeto: {Maria è venuta}, {i discepoli sono venuti}. Con {avere} queda en {-o}, a no ser que vaya antes {lo}, {la}, {li} o {le}: {l’ho vista} «la vi».
+
+## El otro pasado
+
+La Biblia usa también el {passato remoto}, de una sola palabra: {disse} «dijo», {venne} «vino». Narra hechos lejanos. {disse} y {ha detto} no son el mismo tiempo.
+>
+v creduto=credere: crido | believed | creído
+v detto=dire: dito | said | dicho
+v fatto=fare: feito | done, made | hecho
+v scritto=scrivere: escrito | written | escrito
+v visto=vedere: visto | seen | visto
+v venuto=venire: vindo | come | venido
+v nato=nascere: nascido | born | nacido
+v diventato=diventare: tornado | become | llegado a ser
+v ricevuto=ricevere: recebido | received | recibido
+v abitare: habitar | to dwell | habitar
+r Passado = {avere} ou {essere} no presente + particípio. | Past = {avere} or {essere} in the present + participle. | Pasado = {avere} o {essere} en presente + participio.
+r Com {essere}, o particípio concorda com o sujeito. | With {essere}, the participle agrees with the subject. | Con {essere}, el participio concuerda con el sujeto.
+r Ir, vir, nascer, morrer, ficar, tornar-se e reflexivos: {essere}. | Go, come, be born, die, stay, become and reflexives: {essere}. | Ir, venir, nacer, morir, quedarse, llegar a ser y reflexivos: {essere}.
+n Partire | Partire | Partire :: «Parti» é {sono partito}, com {essere}, porque é um verbo de ir, como {andare}. | "I left" is {sono partito}, with {essere}, because it is a verb of going, like {andare}. | «Partí» es {sono partito}, con {essere}, porque es un verbo de ir, como {andare}.
+x È venuto in casa sua e i suoi non l’hanno ricevuto [JHN.1.11] :: Veio para o que era seu, e os seus não o receberam. | He came to his own, and his own did not receive him. | Vino a lo suyo, y los suyos no lo recibieron.
+x Perché mi hai visto, tu hai creduto [JHN.20.29] :: Porque me viste, creste. | Because you have seen me, you have believed. | Porque me has visto, has creído.
+x E la Parola è diventata carne [JHN.1.14] :: E a Palavra se fez carne. | And the Word became flesh. | Y la Palabra se hizo carne.
+t avere ou essere | avere or essere | avere o essere
+h Verbo | Verb | Verbo || Auxiliar | Auxiliary | Auxiliar || Exemplo | Example | Ejemplo
+- parlare || avere || ho parlato
+- vedere || avere || ho visto
+- andare || essere || sono andato, sono andata
+- nascere || essere || è nato, è nata
+- alzarsi || essere || si è alzato, si è alzata
+? Uma mulher diz «eu vim». Qual é a forma? | A woman says "I came". Which form? | Una mujer dice «vine». ¿Qué forma usa? :: sono venuta ;; ho venuto ;; sono venuto :: {venire} usa {essere}, e o particípio concorda com quem fala: {-a}. | {venire} uses {essere}, and the participle agrees with the speaker: {-a}. | {venire} usa {essere}, y el participio concuerda con quien habla: {-a}.
+_ Complete: «Gesù ha ___ la verità» (dire). | Fill in: "Gesù ha ___ la verità" (dire). | Completa: «Gesù ha ___ la verità» (dire). :: detto :: Particípio irregular. | Irregular participle. | Participio irregular. :: O particípio de {dire} é {detto}, com dois t. | The participle of {dire} is {detto}, with double t. | El participio de {dire} es {detto}, con dos t.
+? Qual destas é {passato remoto}, e não {passato prossimo}? | Which of these is {passato remoto}, not {passato prossimo}? | ¿Cuál de estas es {passato remoto}, y no {passato prossimo}? :: venne ;; è venuto ;; ha detto :: O {passato remoto} tem uma palavra só. As outras têm auxiliar. | The {passato remoto} is a single word. The others have an auxiliary. | El {passato remoto} es una sola palabra. Las otras llevan auxiliar.
+& Ligue o infinitivo ao particípio. | Match the infinitive with the participle. | Une el infinitivo con el participio. :: fare = fatto ;; scrivere = scritto ;; vedere = visto ;; credere = creduto :: Só {creduto} é regular; os outros três se decoram. | Only {creduto} is regular; the other three must be memorized. | Solo {creduto} es regular; los otros tres se memorizan.
+
+# Leitura: João 1:1-5 | Reading: John 1:1-5 | Lectura: Juan 1:1-5
+~ Nel principio era la Parola
+@ pass
+% JHN.1.1-5
+<pt
+Cinco versículos com verbos que você já viu ou quase.
+
+## Versículo 1
+
+{Nel principio} «no princípio»: {nel} é {in} + {il}. {era} «era» é o passado de duração de {essere}: não conta um fato, descreve o que já existia. {la Parola} é feminino e, nestes versículos, tudo o que se refere a ela também é.
+
+## Versículo 3
+
+{Ogni cosa è stata fatta per mezzo di lei}: {ogni cosa} «cada coisa» é feminino singular, e por isso {stata fatta}. {per mezzo di lei} «por meio dela» retoma {la Parola}. {lei} é «ela», embora muitas Bíblias em português digam «ele», de «o Verbo».
+
+## Versículo 5
+
+{splende} «brilha» está no presente: a luz continua brilhando. {l’hanno sopraffatta} «a venceram»: o {l’} é {la}, a luz, e o particípio concorda com ela em {-a}.
+>
+<en
+Five verses with verbs you have met or nearly met.
+
+## Verse 1
+
+{Nel principio} "in the beginning": {nel} is {in} + {il}. {era} "was" is the past of duration of {essere}: it does not report an event, it describes what already existed. {la Parola} is feminine and, in these verses, so is everything that refers to it.
+
+## Verse 3
+
+{Ogni cosa è stata fatta per mezzo di lei}: {ogni cosa} "every thing" is feminine singular, hence {stata fatta}. {per mezzo di lei} "through her" looks back to {la Parola}. {lei} is literally "her", where English says "him" or "it".
+
+## Verse 5
+
+{splende} "shines" is in the present: the light keeps shining. {l’hanno sopraffatta} "have overcome it": the {l’} is {la}, the light, and the participle agrees with it in {-a}.
+>
+<es
+Cinco versículos con verbos que ya viste o casi.
+
+## Versículo 1
+
+{Nel principio} «en el principio»: {nel} es {in} + {il}. {era} «era» es el pasado de duración de {essere}: no cuenta un hecho, describe lo que ya existía. {la Parola} es femenino y, en estos versículos, todo lo que se refiere a ella también lo es.
+
+## Versículo 3
+
+{Ogni cosa è stata fatta per mezzo di lei}: {ogni cosa} «cada cosa» es femenino singular, y por eso {stata fatta}. {per mezzo di lei} «por medio de ella» retoma {la Parola}. {lei} es «ella», aunque muchas Biblias en español digan «él», de «el Verbo».
+
+## Versículo 5
+
+{splende} «brilla» está en presente: la luz sigue brillando. {l’hanno sopraffatta} «la vencieron»: la {l’} es {la}, la luz, y el participio concuerda con ella en {-a}.
+>
+v principio: princípio | beginning | principio
+v ogni: cada, todo | every | cada, todo
+v cosa: coisa | thing | cosa
+v mezzo: meio | means | medio
+v senza: sem | without | sin
+v neppure: nem mesmo | not even | ni siquiera
+v splendere: brilhar | to shine | brillar
+v tenebre=tenebra: trevas | darkness | tinieblas
+v uomini=uomo: homens | men | hombres
+r {nel} = {in} + {il}; {nelle} = {in} + {le}. | {nel} = {in} + {il}; {nelle} = {in} + {le}. | {nel} = {in} + {il}; {nelle} = {in} + {le}.
+r {era} descreve um estado que durava. | {era} describes a state that was going on. | {era} describe un estado que duraba.
+r O pronome segue o gênero da palavra: {la Parola}, {lei}. | The pronoun follows the gender of the word: {la Parola}, {lei}. | El pronombre sigue el género de la palabra: {la Parola}, {lei}.
+n Ogni | Ogni | Ogni :: {ogni} vem sempre com o singular: {ogni cosa}, {ogni giorno}, {ogni uomo}. | {ogni} always takes the singular: {ogni cosa}, {ogni giorno}, {ogni uomo}. | {ogni} va siempre con el singular: {ogni cosa}, {ogni giorno}, {ogni uomo}.
+x Nel principio era la Parola [JHN.1.1] :: No princípio era a Palavra. | In the beginning was the Word. | En el principio era la Palabra.
+x In lei era la vita, e la vita era la luce degli uomini. [JHN.1.4] :: Nela estava a vida, e a vida era a luz dos homens. | In it was life, and the life was the light of men. | En ella estaba la vida, y la vida era la luz de los hombres.
+x e le tenebre non l’hanno sopraffatta [JHN.1.5] :: E as trevas não a venceram. | And the darkness has not overcome it. | Y las tinieblas no la vencieron.
+t Quem é feminino no texto | What is feminine in the text | Qué es femenino en el texto
+h Palavra | Word | Palabra || O que mostra | What shows it | Qué lo muestra
+- la Parola || in lei, per mezzo di lei
+- ogni cosa || è stata fatta
+- la luce || l’hanno sopraffatta
+? Por que {fatta} e não {fatto} em {ogni cosa è stata fatta}? | Why {fatta} and not {fatto} in {ogni cosa è stata fatta}? | ¿Por qué {fatta} y no {fatto} en {ogni cosa è stata fatta}? :: concorda com {cosa}, feminino | it agrees with {cosa}, feminine | concuerda con {cosa}, femenino ;; concorda com {Dio} | it agrees with {Dio} | concuerda con {Dio} ;; está no plural | it is plural | está en plural :: Com {essere}, o particípio segue o sujeito. | With {essere}, the participle follows the subject. | Con {essere}, el participio sigue al sujeto.
+_ Complete: «La luce splende ___ tenebre». | Fill in: "La luce splende ___ tenebre". | Completa: «La luce splende ___ tenebre». :: nelle :: in + le | in + le | in + le :: {tenebre} é feminino plural, então {in} + {le} = {nelle}. | {tenebre} is feminine plural, so {in} + {le} = {nelle}. | {tenebre} es femenino plural, así que {in} + {le} = {nelle}.
+? {era} em João 1:1 indica: | {era} in John 1:1 shows: | {era} en Juan 1:1 indica: :: algo que já existia | something that already existed | algo que ya existía ;; algo que aconteceu uma vez | something that happened once | algo que ocurrió una vez ;; algo que vai existir | something that will exist | algo que va a existir :: É o imperfeito, o tempo do que durava. | It is the imperfect, the tense of what was going on. | Es el imperfecto, el tiempo de lo que duraba.
+& Ligue o italiano ao sentido. | Match the Italian with its meaning. | Une el italiano con su sentido. :: senza = sem | without | sin ;; neppure = nem mesmo | not even | ni siquiera ;; per mezzo di = por meio de | through | por medio de ;; ogni = cada | every | cada :: Com essas quatro, o versículo 3 inteiro se abre. | With these four, the whole of verse 3 opens up. | Con estas cuatro se abre todo el versículo 3.
+
+# O congiuntivo e os pronomes | The congiuntivo and pronouns | El congiuntivo y los pronombres
+~ spero che venga; Dio ti ama
+@ pass
+% JHN.3.16, JHN.14.27
+<pt
+O {congiuntivo} é o nosso subjuntivo: aparece depois de desejo, dúvida, opinião e finalidade.
+
+## O presente
+
+{-are} dá {-i}: {che io parli}. {-ere} e {-ire} dão {-a}: {che io creda}, {che io dorma}, {che io finisca}. As três pessoas do singular são iguais, e por isso o pronome costuma aparecer. «Nós» é {-iamo} e «vós» é {-iate}.
+
+## Os irregulares
+
+{sia} «seja», {abbia} «tenha», {faccia} «faça», {venga} «venha», {vada} «vá», {possa} «possa».
+
+## Quando usar
+
+Depois de {spero che} «espero que», {credo che} «acho que», {voglio che} «quero que», {affinché} «para que». Em italiano até «acho que» pede subjuntivo: {credo che sia vero}. Mas {so che} «sei que» fica no indicativo, porque é certeza.
+
+## Pronomes de objeto
+
+{mi}, {ti}, {lo}, {la}, {ci}, {vi}, {li}, {le} vêm antes do verbo conjugado: {Dio ti ama} «Deus te ama», {lo vedo} «eu o vejo».
+>
+<en
+The {congiuntivo} is the subjunctive: it appears after wish, doubt, opinion and purpose.
+
+## The present
+
+{-are} gives {-i}: {che io parli}. {-ere} and {-ire} give {-a}: {che io creda}, {che io dorma}, {che io finisca}. The three singular persons are identical, so the pronoun is often kept. "We" is {-iamo} and plural "you" is {-iate}.
+
+## The irregular ones
+
+{sia} "be", {abbia} "have", {faccia} "do", {venga} "come", {vada} "go", {possa} "can".
+
+## When to use it
+
+After {spero che} "I hope that", {credo che} "I think that", {voglio che} "I want", {affinché} "so that". Even "I think" calls for it: {credo che sia vero}. But {so che} "I know that" stays in the indicative, because it is certain.
+
+## Object pronouns
+
+{mi}, {ti}, {lo}, {la}, {ci}, {vi}, {li}, {le} come before the conjugated verb: {Dio ti ama} "God loves you", {lo vedo} "I see him".
+>
+<es
+El {congiuntivo} es nuestro subjuntivo: aparece tras deseo, duda, opinión y finalidad.
+
+## El presente
+
+{-are} da {-i}: {che io parli}. {-ere} e {-ire} dan {-a}: {che io creda}, {che io dorma}, {che io finisca}. Las tres personas del singular son iguales, y por eso el pronombre suele aparecer. «Nosotros» es {-iamo} y «vosotros» es {-iate}.
+
+## Los irregulares
+
+{sia} «sea», {abbia} «tenga», {faccia} «haga», {venga} «venga», {vada} «vaya», {possa} «pueda».
+
+## Cuándo usarlo
+
+Después de {spero che} «espero que», {credo che} «creo que», {voglio che} «quiero que», {affinché} «para que». En italiano hasta «creo que» pide subjuntivo: {credo che sia vero}. Pero {so che} «sé que» queda en indicativo, porque es certeza.
+
+## Pronombres de objeto
+
+{mi}, {ti}, {lo}, {la}, {ci}, {vi}, {li}, {le} van antes del verbo conjugado: {Dio ti ama} «Dios te ama», {lo vedo} «lo veo».
+>
+v sperare: esperar (ter esperança) | to hope | esperar (tener esperanza)
+v affinché: para que | so that | para que
+v sia=essere: seja | be (subjunctive) | sea
+v abbia=avere: tenha | have (subjunctive) | tenga
+v venga=venire: venha | come (subjunctive) | venga
+v chiunque: quem quer que | whoever | quienquiera que
+v perire: perecer | to perish | perecer
+v eterno: eterno | eternal | eterno
+v vedere: ver | to see | ver
+v cuore: coração | heart | corazón
+r Desejo, opinião e finalidade + {che} = {congiuntivo}. | Wish, opinion and purpose + {che} = {congiuntivo}. | Deseo, opinión y finalidad + {che} = {congiuntivo}.
+r Certeza ({so che}) = indicativo. | Certainty ({so che}) = indicative. | Certeza ({so che}) = indicativo.
+r Pronome de objeto antes do verbo conjugado. | Object pronoun before the conjugated verb. | Pronombre de objeto antes del verbo conjugado.
+n Mesmo sujeito | Same subject | Mismo sujeto :: Se quem quer e quem faz é a mesma pessoa, usa-se o infinitivo: {voglio venire} «quero vir». Com outra pessoa: {voglio che tu venga}. | If the one who wants and the one who does it are the same, use the infinitive: {voglio venire} "I want to come". With another person: {voglio che tu venga}. | Si quien quiere y quien hace es la misma persona, se usa el infinitivo: {voglio venire} «quiero venir». Con otra persona: {voglio che tu venga}.
+x affinché chiunque crede in lui non perisca, ma abbia vita eterna [JHN.3.16] :: Para que todo o que nele crê não pereça, mas tenha a vida eterna. | So that whoever believes in him may not perish but have eternal life. | Para que todo el que cree en él no perezca, sino que tenga vida eterna.
+x Il vostro cuore non sia turbato [JHN.14.27] :: Não se perturbe o vosso coração. | Do not let your heart be troubled. | No se turbe vuestro corazón.
+x Spero che tu venga domani. :: Espero que você venha amanhã. | I hope you will come tomorrow. | Espero que vengas mañana.
+t Congiuntivo presente | Present congiuntivo | Congiuntivo presente
+h Pessoa | Person | Persona || parlare || credere || finire || essere || avere
+- che io, tu, lui || parli || creda || finisca || sia || abbia
+- che noi || parliamo || crediamo || finiamo || siamo || abbiamo
+- che voi || parliate || crediate || finiate || siate || abbiate
+- che loro || parlino || credano || finiscano || siano || abbiano
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Spero che Dio sia con te ;; Spero che Dio è con te ;; Spero che Dio essere con te :: {sperare che} pede {congiuntivo}. Com {so che} seria {è}. | {sperare che} calls for the {congiuntivo}. With {so che} it would be {è}. | {sperare che} pide {congiuntivo}. Con {so che} sería {è}.
+_ Complete: «Dio ___ ama» («Deus nos ama»). | Fill in: "Dio ___ ama" ("God loves us"). | Completa: «Dio ___ ama» («Dios nos ama»). :: ci :: «Nos». | "Us". | «Nos». :: {ci} é «nos» e vem antes do verbo. | {ci} is "us" and comes before the verb. | {ci} es «nos» y va antes del verbo.
+? O {congiuntivo} de «que tu termines» é: | The {congiuntivo} for "that you finish" is: | El {congiuntivo} de «que tú termines» es: :: che tu finisca ;; che tu finisci ;; che tu finito :: As três pessoas do singular têm a mesma forma: {finisca}. {finisci} é indicativo. | All three singular persons share one form: {finisca}. {finisci} is indicative. | Las tres personas del singular tienen la misma forma: {finisca}. {finisci} es indicativo.
+& Ligue o indicativo ao congiuntivo. | Match the indicative with the congiuntivo. | Une el indicativo con el congiuntivo. :: è = sia ;; ha = abbia ;; viene = venga ;; fa = faccia :: São formas de «ele»; as da direita vêm depois de {che} com desejo ou dúvida. | They are "he" forms; those on the right follow {che} with wish or doubt. | Son formas de «él»; las de la derecha van tras {che} con deseo o duda.
+
+# Leitura: o Pai-Nosso e o Salmo 23 | Reading: the Lord's Prayer and Psalm 23 | Lectura: el Padrenuestro y el Salmo 23
+~ Padre nostro che sei nei cieli
+@ tempo
+% MAT.6.9-13, PSA.23.1-4
+<pt
+Dois textos que muita gente sabe de cor. Leia em voz alta.
+
+## Três pedidos com congiuntivo
+
+{sia santificato}, {venga il tuo regno}, {sia fatta la tua volontà}: «seja», «venha», «seja feita». É o {congiuntivo} usado sozinho, para pedir. {fatta} concorda com {volontà}, feminino.
+
+## Três pedidos diretos
+
+{dacci} é {da’} «dá» + {ci} «nos»: o som dobra na escrita. {rimettici} é {rimetti} + {ci} «perdoa-nos». {liberaci} é {libera} + {ci} «livra-nos». Na ordem afirmativa, o pronome vai no fim e se cola.
+
+## O Salmo
+
+{nulla mi manca} «nada me falta»: {manca} concorda com {nulla}, e {mi} é «a mim». {mi guida} «me guia», {mi conduce} «me conduz». Depois de {con}, o pronome é outro: {con me} «comigo». Depois de preposição usam-se {me}, {te}, {lui}, {lei}, {noi}, {voi}, {loro}.
+>
+<en
+Two texts many people know by heart. Read them aloud.
+
+## Three petitions with the congiuntivo
+
+{sia santificato}, {venga il tuo regno}, {sia fatta la tua volontà}: "be hallowed", "come", "be done". It is the {congiuntivo} standing alone to express a wish. {fatta} agrees with {volontà}, feminine.
+
+## Three direct requests
+
+{dacci} is {da’} "give" + {ci} "us": the sound doubles in writing. {rimettici} is {rimetti} + {ci} "forgive us". {liberaci} is {libera} + {ci} "deliver us". In an affirmative command the pronoun goes at the end and is attached.
+
+## The Psalm
+
+{nulla mi manca} "I lack nothing", literally "nothing is lacking to me": {manca} agrees with {nulla}, and {mi} is "to me". {mi guida} "he guides me", {mi conduce} "he leads me". After {con} the pronoun changes: {con me} "with me". After a preposition use {me}, {te}, {lui}, {lei}, {noi}, {voi}, {loro}.
+>
+<es
+Dos textos que mucha gente sabe de memoria. Léelos en voz alta.
+
+## Tres peticiones con congiuntivo
+
+{sia santificato}, {venga il tuo regno}, {sia fatta la tua volontà}: «sea», «venga», «sea hecha». Es el {congiuntivo} usado solo, para pedir. {fatta} concuerda con {volontà}, femenino.
+
+## Tres peticiones directas
+
+{dacci} es {da’} «da» + {ci} «nos»: el sonido se dobla en la escritura. {rimettici} es {rimetti} + {ci} «perdónanos». {liberaci} es {libera} + {ci} «líbranos». En la orden afirmativa, el pronombre va al final y se une.
+
+## El Salmo
+
+{nulla mi manca} «nada me falta»: {manca} concuerda con {nulla}, y {mi} es «a mí». {mi guida} «me guía», {mi conduce} «me conduce». Tras {con} el pronombre es otro: {con me} «conmigo». Tras preposición se usan {me}, {te}, {lui}, {lei}, {noi}, {voi}, {loro}.
+>
+v padre: pai | father | padre
+v cielo: céu | heaven, sky | cielo
+v regno: reino | kingdom | reino
+v volontà: vontade | will | voluntad
+v nome: nome | name | nombre
+v rimettere: perdoar (dívidas) | to forgive (debts) | perdonar (deudas)
+v debito: dívida | debt | deuda
+v liberare: livrar | to deliver, to free | librar
+v pastore: pastor | shepherd | pastor
+v mancare: faltar | to be lacking | faltar
+r {Congiuntivo} sozinho = desejo: {venga}, {sia}. | {Congiuntivo} on its own = a wish: {venga}, {sia}. | {Congiuntivo} solo = deseo: {venga}, {sia}.
+r Na ordem afirmativa com «tu», o pronome se cola no fim: {liberaci}. | In an affirmative "you" command the pronoun attaches at the end: {liberaci}. | En la orden afirmativa con «tú», el pronombre se une al final: {liberaci}.
+r Depois de preposição: {me}, {te}, {lui}, {lei}. | After a preposition: {me}, {te}, {lui}, {lei}. | Tras preposición: {me}, {te}, {lui}, {lei}.
+n Padre nostro | Padre nostro | Padre nostro :: O possessivo costuma vir antes: {il nostro padre}. Aqui vem depois, sem artigo, porque se chama alguém. | The possessive usually comes first: {il nostro padre}. Here it comes after, with no article, because someone is being addressed. | El posesivo suele ir antes: {il nostro padre}. Aquí va después, sin artículo, porque se llama a alguien.
+x venga il tuo regno [MAT.6.10] :: Venha o teu reino. | Your kingdom come. | Venga tu reino.
+x Dacci oggi il nostro pane quotidiano [MAT.6.11] :: Dá-nos hoje o nosso pão de cada dia. | Give us today our daily bread. | Danos hoy nuestro pan de cada día.
+x Il Signore è il mio pastore: nulla mi manca. [PSA.23.1] :: O Senhor é o meu pastor: nada me falta. | The Lord is my shepherd: I lack nothing. | El Señor es mi pastor: nada me falta.
+t Ordem mais pronome | Command plus pronoun | Orden más pronombre
+h Junta | Joined | Unida || Partes | Parts | Partes || Sentido | Meaning | Sentido
+- dacci || da’ + ci || dá-nos | give us | danos
+- liberaci || libera + ci || livra-nos | deliver us | líbranos
+- rimettici || rimetti + ci || perdoa-nos | forgive us | perdónanos
+? {venga il tuo regno} exprime: | {venga il tuo regno} expresses: | {venga il tuo regno} expresa: :: um desejo | a wish | un deseo ;; um fato presente | a present fact | un hecho presente ;; um passado | a past event | un pasado :: {venga} é {congiuntivo}; o fato presente seria {viene}. | {venga} is {congiuntivo}; a present fact would be {viene}. | {venga} es {congiuntivo}; el hecho presente sería {viene}.
+_ Complete: «tu sei con ___» («tu estás comigo»). | Fill in: "tu sei con ___" ("you are with me"). | Completa: «tu sei con ___» («tú estás conmigo»). :: me :: Pronome depois de preposição. | Pronoun after a preposition. | Pronombre tras preposición. :: Antes do verbo é {mi}; depois de preposição é {me}. | Before the verb it is {mi}; after a preposition it is {me}. | Antes del verbo es {mi}; tras preposición es {me}.
+? O que é {ci} em {liberaci}? | What is {ci} in {liberaci}? | ¿Qué es {ci} en {liberaci}? :: «nos» | "us" | «nos» ;; «me» | "me" | «me» ;; «lhe» | "him" | «le» :: Ele se cola no fim porque o verbo é uma ordem. | It attaches at the end because the verb is a command. | Se une al final porque el verbo es una orden.
+& Ligue o italiano ao sentido. | Match the Italian with its meaning. | Une el italiano con su sentido. :: regno = reino | kingdom | reino ;; volontà = vontade | will | voluntad ;; cieli = céus | heavens | cielos ;; debiti = dívidas | debts | deudas :: {volontà} não muda no plural, como todo nome com acento no fim. | {volontà} does not change in the plural, like every noun with a final accent. | {volontà} no cambia en plural, como todo nombre con acento al final.
+
+# Imperfetto e passato prossimo | Imperfetto and passato prossimo | Imperfetto y passato prossimo
+~ parlava, ha parlato
+@ tempo
+% 1CO.13.11, MRK.4.38
+<pt
+O {imperfetto} é o nosso imperfeito: «falava, estava falando, costumava falar».
+
+## A forma
+
+É o tempo mais regular. Tira-se {-re} e põe-se {-vo}, {-vi}, {-va}, {-vamo}, {-vate}, {-vano}: {parlavo}, {leggevo}, {dormivo}. Irregulares há poucos: {ero} «era», {facevo} «fazia», {dicevo} «dizia».
+
+## Qual dos dois
+
+{passato prossimo}: a ação aconteceu e acabou. {imperfetto}: era o cenário, um hábito ou algo em andamento. {Quando ero bambino, parlavo da bambino}: não é um dia, é uma fase.
+
+## Os dois juntos
+
+Um serve de fundo, o outro interrompe: {dormivo quando è arrivato} «eu dormia quando ele chegou». No passado, {mentre} «enquanto» pede o {imperfetto}.
+
+## stare + gerúndio
+
+Para frisar que estava acontecendo: {stava dormendo} «estava dormindo».
+>
+<en
+The {imperfetto} covers "was speaking, used to speak, would speak".
+
+## The form
+
+It is the most regular tense. Take off {-re} and add {-vo}, {-vi}, {-va}, {-vamo}, {-vate}, {-vano}: {parlavo}, {leggevo}, {dormivo}. Few are irregular: {ero} "was", {facevo} "was doing", {dicevo} "was saying".
+
+## Which one
+
+{passato prossimo}: the action happened and ended. {imperfetto}: it was the setting, a habit or something in progress. {Quando ero bambino, parlavo da bambino}: not one day, but a stage of life.
+
+## Both together
+
+One is the background, the other interrupts: {dormivo quando è arrivato} "I was sleeping when he arrived". In the past, {mentre} "while" calls for the {imperfetto}.
+
+## stare + gerund
+
+To stress that it was going on: {stava dormendo} "he was sleeping".
+>
+<es
+El {imperfetto} es nuestro imperfecto: «hablaba, estaba hablando, solía hablar».
+
+## La forma
+
+Es el tiempo más regular. Se quita {-re} y se pone {-vo}, {-vi}, {-va}, {-vamo}, {-vate}, {-vano}: {parlavo}, {leggevo}, {dormivo}. Hay pocos irregulares: {ero} «era», {facevo} «hacía», {dicevo} «decía».
+
+## Cuál de los dos
+
+{passato prossimo}: la acción ocurrió y acabó. {imperfetto}: era el escenario, un hábito o algo en curso. {Quando ero bambino, parlavo da bambino}: no es un día, es una etapa.
+
+## Los dos juntos
+
+Uno sirve de fondo, el otro interrumpe: {dormivo quando è arrivato} «yo dormía cuando él llegó». En el pasado, {mentre} «mientras» pide el {imperfetto}.
+
+## stare + gerundio
+
+Para subrayar que estaba ocurriendo: {stava dormendo} «estaba durmiendo».
+>
+v bambino: criança | child | niño
+v pensare: pensar | to think | pensar
+v ragionare: raciocinar | to reason | razonar
+v mentre: enquanto | while | mientras
+v quando: quando | when | cuando
+v arrivare: chegar | to arrive | llegar
+v piovere: chover | to rain | llover
+v sempre: sempre | always | siempre
+v stare: estar | to be, to stay | estar
+r Fato acabado: {passato prossimo}. Cenário ou hábito: {imperfetto}. | Finished event: {passato prossimo}. Setting or habit: {imperfetto}. | Hecho acabado: {passato prossimo}. Escenario o hábito: {imperfetto}.
+r No passado: {mentre} + {imperfetto}. | In the past: {mentre} + {imperfetto}. | En el pasado: {mentre} + {imperfetto}.
+r {stavo}, {stavi}, {stava} + gerúndio = ação em andamento no passado. | {stavo}, {stavi}, {stava} + gerund = action in progress in the past. | {stavo}, {stavi}, {stava} + gerundio = acción en curso en el pasado.
+n Chuva não tem «eu» | Rain has no "I" | La lluvia no tiene «yo» :: Verbos de tempo só têm terceira pessoa: {piove} «chove», {pioveva} «chovia», {nevica} «neva». | Weather verbs have only the third person: {piove} "it rains", {pioveva} "it was raining", {nevica} "it snows". | Los verbos del tiempo solo tienen tercera persona: {piove} «llueve», {pioveva} «llovía», {nevica} «nieva».
+x Quando ero bambino, parlavo da bambino [1CO.13.11] :: Quando eu era menino, falava como menino. | When I was a child, I spoke like a child. | Cuando yo era niño, hablaba como niño.
+x Egli stava dormendo sul guanciale a poppa [MRK.4.38] :: Ele estava dormindo sobre o travesseiro, na popa. | He was sleeping on the cushion, in the stern. | Él estaba durmiendo sobre el cabezal, en la popa.
+x Mentre pregavo, è arrivato mio fratello. :: Enquanto eu orava, meu irmão chegou. | While I was praying, my brother arrived. | Mientras yo oraba, llegó mi hermano.
+t O imperfetto | The imperfetto | El imperfetto
+h Pessoa | Person | Persona || parlare || essere || fare
+- io || parlavo || ero || facevo
+- tu || parlavi || eri || facevi
+- lui, lei || parlava || era || faceva
+- noi || parlavamo || eravamo || facevamo
+- voi || parlavate || eravate || facevate
+- loro || parlavano || erano || facevano
+? «Todos os dias ele orava» é: | "Every day he used to pray" is: | «Todos los días él oraba» es: :: Ogni giorno pregava ;; Ogni giorno prega ;; Ogni giorno pregherà :: Hábito no passado pede {imperfetto}. {prega} é presente. | A past habit calls for the {imperfetto}. {prega} is present. | Un hábito en el pasado pide {imperfetto}. {prega} es presente.
+_ Complete: «Mentre noi ___, pioveva» (leggere). | Fill in: "Mentre noi ___, pioveva" (leggere). | Completa: «Mentre noi ___, pioveva» (leggere). :: leggevamo :: «Nós», depois de «enquanto». | "We", after "while". | «Nosotros», después de «mientras». :: {mentre} pede {imperfetto}: {legge-} + {-vamo}. | {mentre} calls for the {imperfetto}: {legge-} + {-vamo}. | {mentre} pide {imperfetto}: {legge-} + {-vamo}.
+? Em {dormivo quando è arrivato}, qual ação é o fundo? | In {dormivo quando è arrivato}, which action is the background? | En {dormivo quando è arrivato}, ¿qué acción es el fondo? :: dormivo ;; è arrivato ;; nenhuma | neither | ninguna :: O {imperfetto} pinta o cenário; o {passato prossimo} traz o que aconteceu. | The {imperfetto} paints the scene; the {passato prossimo} brings the event. | El {imperfetto} pinta el escenario; el {passato prossimo} trae lo que ocurrió.
+& Ligue o presente ao imperfetto. | Match the present with the imperfetto. | Une el presente con el imperfetto. :: sono (io) = ero ;; faccio = facevo ;; dico = dicevo ;; penso = pensavo :: {facevo} e {dicevo} usam o radical antigo de {fare} e {dire}. | {facevo} and {dicevo} use the old stem of {fare} and {dire}. | {facevo} y {dicevo} usan la raíz antigua de {fare} y {dire}.
+
+# O futuro e o condizionale | The future and the condizionale | El futuro y el condizionale
+~ parlerò, parlerei
+@ tempo
+% JHN.8.32, REV.21.4, LUK.15.18
+<pt
+Os dois saem do mesmo radical, quase o infinitivo. Só o final muda.
+
+## O futuro
+
+{-ò}, {-ai}, {-à}, {-emo}, {-ete}, {-anno}. Os verbos em {-are} trocam o {a} por {e}: {parlerò} «falarei», {leggerò}, {dormirò}. O acento em {-ò} e {-à} é obrigatório.
+
+## O condizionale
+
+{-ei}, {-esti}, {-ebbe}, {-emmo}, {-este}, {-ebbero}: {parlerei} «falaria». Serve para o que dependeria de algo e para pedir com educação: {vorrei} «gostaria, queria».
+
+## Radicais curtos
+
+{sarò} «serei», {avrò} «terei», {andrò} «irei», {farò} «farei», {verrò} «virei», {vedrò} «verei», {potrò}, {dovrò}, {vorrò}. No condizionale o radical é o mesmo: {sarei}, {avrei}, {andrei}.
+
+## Uma letra faz diferença
+
+{parleremo} «falaremos» tem um {m}; {parleremmo} «falaríamos» tem dois. {farò} é «farei»; {farei} é «eu faria».
+>
+<en
+Both come from the same stem, nearly the infinitive. Only the ending changes.
+
+## The future
+
+{-ò}, {-ai}, {-à}, {-emo}, {-ete}, {-anno}. Verbs in {-are} change the {a} to {e}: {parlerò} "I will speak", {leggerò}, {dormirò}. The accent on {-ò} and {-à} is compulsory.
+
+## The condizionale
+
+{-ei}, {-esti}, {-ebbe}, {-emmo}, {-este}, {-ebbero}: {parlerei} "I would speak". It is for what would depend on something and for polite requests: {vorrei} "I would like".
+
+## Short stems
+
+{sarò} "I will be", {avrò} "I will have", {andrò} "I will go", {farò} "I will do", {verrò} "I will come", {vedrò} "I will see", {potrò}, {dovrò}, {vorrò}. The condizionale has the same stem: {sarei}, {avrei}, {andrei}.
+
+## One letter matters
+
+{parleremo} "we will speak" has one {m}; {parleremmo} "we would speak" has two. {farò} is "I will do"; {farei} is "I would do".
+>
+<es
+Los dos salen de la misma raíz, casi el infinitivo. Solo cambia el final.
+
+## El futuro
+
+{-ò}, {-ai}, {-à}, {-emo}, {-ete}, {-anno}. Los verbos en {-are} cambian la {a} por {e}: {parlerò} «hablaré», {leggerò}, {dormirò}. El acento en {-ò} y {-à} es obligatorio.
+
+## El condizionale
+
+{-ei}, {-esti}, {-ebbe}, {-emmo}, {-este}, {-ebbero}: {parlerei} «hablaría». Sirve para lo que dependería de algo y para pedir con cortesía: {vorrei} «quisiera».
+
+## Raíces cortas
+
+{sarò} «seré», {avrò} «tendré», {andrò} «iré», {farò} «haré», {verrò} «vendré», {vedrò} «veré», {potrò}, {dovrò}, {vorrò}. En el condizionale la raíz es la misma: {sarei}, {avrei}, {andrei}.
+
+## Una letra importa
+
+{parleremo} «hablaremos» tiene una {m}; {parleremmo} «hablaríamos» tiene dos. {farò} es «haré»; {farei} es «yo haría».
+>
+v conoscerete=conoscere: conhecereis | you will know | conoceréis
+v farà=fare: fará | will do, will make | hará
+v libero: livre | free | libre
+v asciugare: enxugar | to wipe, to dry | enjugar
+v lacrima: lágrima | tear | lágrima
+v morte: morte | death | muerte
+v alzarsi=alzare: levantar-se | to get up | levantarse
+v vorrei=volere: gostaria | I would like | quisiera
+v domani: amanhã | tomorrow | mañana
+r Futuro: {-ò}, {-ai}, {-à}, {-emo}, {-ete}, {-anno}. | Future: {-ò}, {-ai}, {-à}, {-emo}, {-ete}, {-anno}. | Futuro: {-ò}, {-ai}, {-à}, {-emo}, {-ete}, {-anno}.
+r Condizionale: {-ei}, {-esti}, {-ebbe}, {-emmo}, {-este}, {-ebbero}. | Condizionale: {-ei}, {-esti}, {-ebbe}, {-emmo}, {-este}, {-ebbero}. | Condizionale: {-ei}, {-esti}, {-ebbe}, {-emmo}, {-este}, {-ebbero}.
+r «Teria dito» = condizionale do auxiliar + particípio: {avrei detto}, {sarei andato}. | "Would have said" = condizionale of the auxiliary + participle: {avrei detto}, {sarei andato}. | «Habría dicho» = condizionale del auxiliar + participio: {avrei detto}, {sarei andato}.
+n Futuro de suposição | The future of guessing | Futuro de suposición :: Como em português, {sarà} pode ser «deve ser»: {sarà vero?} «será verdade?». | {sarà} can also mean "it must be, I suppose": {sarà vero?} "can it be true?". | Como en español, {sarà} puede ser «será, debe de ser»: {sarà vero?} «¿será verdad?».
+x conoscerete la verità e la verità vi farà liberi [JHN.8.32] :: Conhecereis a verdade, e a verdade vos libertará. | You will know the truth, and the truth will set you free. | Conoceréis la verdad, y la verdad os hará libres.
+x Egli asciugherà ogni lacrima dai loro occhi [REV.21.4] :: Ele enxugará toda lágrima dos olhos deles. | He will wipe every tear from their eyes. | Él enjugará toda lágrima de sus ojos.
+x Vorrei leggere il Vangelo. :: Eu gostaria de ler o Evangelho. | I would like to read the Gospel. | Quisiera leer el Evangelio.
+t Futuro e condizionale | Future and condizionale | Futuro y condizionale
+h Pessoa | Person | Persona || Futuro | Future | Futuro || Condizionale
+- io || parlerò || parlerei
+- tu || parlerai || parleresti
+- lui, lei || parlerà || parlerebbe
+- noi || parleremo || parleremmo
+- voi || parlerete || parlereste
+- loro || parleranno || parlerebbero
+? {farei} é: | {farei} is: | {farei} es: :: eu faria | I would do | yo haría ;; farei | I will do | haré ;; eu fazia | I was doing | yo hacía :: Cuidado com o falso amigo: o futuro é {farò}. | The future "I will do" is {farò}. | El futuro es {farò}.
+_ Complete: «Dio ___ con noi» (essere, futuro). | Fill in: "Dio ___ con noi" (essere, future). | Completa: «Dio ___ con noi» (essere, futuro). :: sarà :: O radical é sar-, com acento no fim. | The stem is sar-, with a final accent. | La raíz es sar-, con acento al final. :: {essere} tem radical curto no futuro: {sarò}, {sarai}, {sarà}. | {essere} has a short stem in the future: {sarò}, {sarai}, {sarà}. | {essere} tiene raíz corta en futuro: {sarò}, {sarai}, {sarà}.
+? «Falaríamos» se escreve: | "We would speak" is spelled: | «Hablaríamos» se escribe: :: parleremmo ;; parleremo ;; parlaremmo :: Com dois m é condizionale. E o {a} do infinitivo vira {e}. | With double m it is condizionale. And the {a} of the infinitive becomes {e}. | Con dos m es condizionale. Y la {a} del infinitivo pasa a {e}.
+& Ligue o infinitivo ao futuro. | Match the infinitive with the future. | Une el infinitivo con el futuro. :: venire = verrò ;; vedere = vedrò ;; avere = avrò ;; andare = andrò :: Todos perdem uma vogal; {venire} ainda troca o n por r. | All lose a vowel; {venire} also turns n into r. | Todos pierden una vocal; {venire} además cambia la n por r.

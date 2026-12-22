@@ -2,171 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 21,
-  title: T('Os pronomes'),
-  subtitle: T('lo so; il mio libro; qualche, nessuno'),
+  title: T('Possessivos, demonstrativos e indefinidos'),
+  subtitle: T('il mio, questo, quel, nessuno'),
   section: T('O artigo e os pronomes'),
-  body: C(`## O pronome enfático: {lo}, {la}, {li}, {le}
+  bibleRef: ['MAT.22.37-39', 'MAT.6.10'],
+  body: C(`Estas palavras apontam: de quem é, qual é, se é algum ou nenhum.
 
-Quando um pronome aparece sozinho, sem verbo, ele vira **enfático** e ganha a forma da pessoa que substitui: {lo}, {la}, {li}, {le}, mais {me}, {ti}, {ci}, {vi}, {si}. *Lo so.* *La vedo.* *Li conosco.* *Le ho detto tutto.*
+## Possessivos
 
-O ponto que engana é a concordância. O enfático concorda com **aquilo que substitui**, não com quem ouve nem com quem fala: em «le tenebre non l’hanno vinto», {le tenebre} é plural e {l’hanno} é plural, mas o pronome é {la}, singular, porque substitui {la luce}. Se o pronome fosse plural, a frase seria «le tenebre le hanno vinto», e o sentido mudaria.
+{il mio}, {il tuo}, {il suo}, {il nostro}, {il vostro}, {il loro}. Concordam com a coisa, não com o dono: {la sua casa} é «a casa dele» ou «dela». {loro} não muda nunca: {la loro casa}.
 
-## Possessivos e demonstrativos
+## Este e aquele
 
-O possessivo concorda com a coisa possuída: {il mio libro}, {i miei libri}, {la mia casa}, {le mie case}, {il suo padre}, {i suoi padri}. Sem artigo, na forma invariável, é o que aparece em orações como «Dio è nostro padre» e «Maria è sua sorella». E há uma forma que substitui {di + il quale} inteiro: **{di cui}**, como em «il libro di cui parlo».
+{questo} é «este»: {questo libro}, {questa casa}. {quello} é «aquele» e, antes do nome, imita o artigo: {quel libro}, {quello spirito}, {quell’uomo}, {quei libri}, {quegli uomini}. No uso comum não há uma terceira palavra para «esse».
 
-O demonstrativo tem duas fileiras: {questo} e {quello}, com {questa}, {questi}, {queste} e {quella}, {quegli}, {quelle}. O par em {quegli} é o mesmo de {lo}/{gli}: diante de s + consoante, z, gn e ps, ou de nome próprio masculino, o distante vira {quegli} («quegli studenti», «quegli americani»), e diante de vogal vira {quell’} («quell’uomo»). {Codesto} é o distante com distância e distância afetiva: {codesta} è {una} cosa ben diversa.
+## Alguém e ninguém
 
-## Indefinidos e interrogativos, e o par que trava
+{qualcuno} «alguém», {qualcosa} «algo», {nessuno} «ninguém», {niente} e {nulla} «nada», {ognuno} «cada um», {tutti} «todos».
 
-{Indefinidos}: {ogni} e {qualche} são **sempre singulares** e já fazem o trabalho do artigo («ogni uomo», «qualche libro»), {alcuni} é plural, {nessuno} é «ninguém», {ciascuno} é «cada um», {tutti} é «todos».
+## A negação dupla
 
-{Interrogativos}: {chi} pergunta pessoa, {che} ou {cosa} pergunta coisa, {come}, {dove}, {quando}, {quanto}, {quale}. E aqui está o par que mais trava: o {che} relativo e o {che} interrogativo são **a mesma palavra**. Em «So {che} viene» o {che} é conjunção e introduz uma subordinada; em «{Che} viene?» o {che} é pronome e é a própria pergunta. O que decide é a posição: depois de um verbo que já tem sujeito, é relativo; no começo da frase interrogativa, é o que se pergunta.
-
-## Na Bíblia
-
-Gv 1:5 resolve as duas coisas de uma vez: «La luce splende nelle tenebre, e {le tenebre non l’hanno} vinto». {La luce} está determinado, e por isso o pronome volta como {la}. {Le tenebre} também está determinado e plural, e mesmo assim o pronome é {la}: o verbo {hanno} está na terceira plural porque concorda com {le tenebre}, o sujeito. Quem traduz {l’hanno} por «as venceram» perde a informação de que a luz é uma só.
-
-## O que ler
-
-Toda vez que ver {lo}, {la}, {li} ou {le} fora de um grupo pronominal, pergunte o que eles substituem: a resposta está na frase e na concordância do verbo. E quando o mesmo {che} aparecer duas vezes no mesmo versículo, compare as posições: uma delas é relativa, a outra é pergunta.`),
+Depois do verbo, {nessuno} e {niente} pedem {non}: {non vedo nessuno}. Antes do verbo, não: {nessuno viene}.`),
   vocab: [
-    V('lo', 'lo', 'o (enfático, masc.)'),
-    V('la', 'la', 'a (enfático, fem.)'),
-    V('li', 'li', 'os (enfático)'),
-    V('le', 'le', 'as (enfático)'),
-    V('me', 'me', 'a mim'),
-    V('mio', 'mio', 'meu'),
-    V('suo', 'suo', 'seu'),
-    V('di cui', 'di cui', 'de quem, do qual'),
+    V('tuo', 'tuo', 'teu'),
+    V('suo', 'suo', 'dele, dela, seu'),
+    V('nostro', 'nostro', 'nosso'),
     V('questo', 'questo', 'este'),
     V('quello', 'quello', 'aquele'),
-    V('quegli', 'quegli', 'aqueles'),
-    V('qualche', 'qualche', 'algum (singular)'),
-    V('alcuni', 'alcuno', 'alguns'),
-    V('nessuno', 'nessuno', 'ninguém'),
-    V('ciascuno', 'ciascuno', 'cada um'),
-    V('ogni', 'ogni', 'cada (singular)'),
-    V('chi', 'chi', 'quem'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em «le tenebre non l’hanno vinto», o que pronome é l’?'),
-    options: [
-      T('Plural, porque o sujeito é plural'),
-      T('Singular, porque substitui la luce'),
-      T('Neutro, porque indica posse'),
-      T('Feminino plural, porque o verbo é plural'),
-    ],
-    answer: 1,
-    hint: T('O enfático concorda com o que substitui, não com o sujeito.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual pronome substitui «il libro di cui parlo» na forma mais curta?'),
-      options: [T('di cui'), T('il quale'), T('che'), T('lo')],
-      answer: 0,
-      hint: T('É a fusão de di + il quale.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase usa o che interrogativo?'),
-      options: [
-        T('So che viene.'),
-        T('Che viene?'),
-        T('Il libro che leggo.'),
-        T('Ecco che cosa dice.'),
-      ],
-      answer: 1,
-      hint: T('O che relativo vem depois do verbo; o interrogativo abre a pergunta.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Qual demonstrativo vai antes de «studenti»? ___ studenti'),
-      answer: 'quegli',
-      hint: T('s + consoante pede gli.'),
-    },
+    V('qualcuno', 'qualcuno', 'alguém'),
+    V('qualcosa', 'qualcosa', 'algo'),
+    V('niente', 'niente', 'nada'),
+    V('tutto', 'tutto', 'todo, tudo'),
+    V('prossimo', 'prossimo', 'próximo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O enfático lo, la, li e le concorda com aquilo que substitui, não com o sujeito da frase.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'O possessivo concorda com a coisa possuída: il mio libro, i miei libri, la mia casa.',
-      ),
-    },
-    { n: '3', text: T('Di cui substitui di + il quale: il libro di cui parlo.') },
-    { n: '4', text: T('Ogni e qualche nunca aparecem no plural: ogni uomo, qualche libro.') },
-    {
-      n: '5',
-      text: T(
-        'O che relativo e o che interrogativo são a mesma palavra; a posição decide qual é qual.',
-      ),
-    },
+    { n: '1', text: T('O possessivo concorda com a coisa possuída.') },
+    { n: '2', text: T('{quel}, {quello}, {quell’}, {quei}, {quegli} seguem o artigo {il}, {lo}, {l’}, {i}, {gli}.') },
+    { n: '3', text: T('Verbo + {nessuno} ou {niente}: precisa de {non}.') },
   ],
   notes: [
-    {
-      label: T('A distância do demonstrativo'),
-      text: T(
-        '{Questo} é o que está perto de quem fala ou de quem escuta, incluindo o ouvinte ({questo libro è suo}); {quello} é o resto. {Codesto} acrescenta distância e um juízo: {codesto} è {un} prezzo {ingiusto}. Nenhum dos três flexiona para o neutro, e o italiano não tem forma neutra para pronomes.',
-      ),
-    },
-    {
-      label: T('O par che, outra vez'),
-      text: T(
-        'Em «So che viene», {che} é conjunção e a subordinada tem sujeito próprio ({lui}). Em «Che viene?», {che} é pronome e faz as vezes do sujeito. Se a frase puder ser lida das duas maneiras, Italian prefere a interrogativa.',
-      ),
-    },
+    { label: T('suo e Suo'), text: T('No tratamento formal, {il Suo} é «do senhor, da senhora». Muitos escrevem com maiúscula para não confundir.') },
   ],
   examples: [
-    { text: 'Lo so.', gloss: T('Eu sei.') },
-    { text: 'La vedo ogni giorno.', gloss: T('Eu a vejo todo dia.') },
-    { text: 'Li conosco già.', gloss: T('Já os conhecemos.') },
-    { text: 'Il mio libro e la tua casa.', gloss: T('O meu livro e a tua casa.') },
-    { text: 'Il libro di cui parlo.', gloss: T('O livro de que falo.') },
-    { text: 'Questi sono i miei amici.', gloss: T('Estes são os meus amigos.') },
-    { text: 'Quegli studenti sono stranieri.', gloss: T('Aqueles estudantes são estrangeiros.') },
-    { text: 'Non c’è nessuno.', gloss: T('Não há ninguém.') },
-    { text: 'Ogni uomo cerca Dio.', gloss: T('Cada homem busca Deus.') },
-    { text: 'Che dice il libro?', gloss: T('O que diz o livro?') },
+    { text: 'con tutto il tuo cuore, con tutta la tua anima e con tutta la tua mente', gloss: T('De todo o teu coração, de toda a tua alma e de toda a tua mente') },
+    { text: 'Ama il tuo prossimo come te stesso', gloss: T('Ama o teu próximo como a ti mesmo.') },
+    { text: 'Non ho visto nessuno in quella casa.', gloss: T('Não vi ninguém naquela casa.') },
   ],
   tables: [
-    {
-      caption: T('Pronomes enfáticos'),
-      head: ['Persona', 'Singolare', 'Plurale'],
-      rows: [
-        ['1ª', 'io', 'noi'],
-        ['2ª', 'tu', 'voi'],
-        ['3ª masc.', 'lui, lo', 'loro, li'],
-        ['3ª fem.', 'lei, la', 'loro, le'],
-      ],
-    },
-    {
-      caption: T('Possessivos'),
-      head: ['Persona', 'Singolare', 'Plurale'],
-      rows: [
-        ['1ª', 'mio, mia', 'miei, mie'],
-        ['2ª', 'tuo, tua', 'tuoi, tue'],
-        ['3ª', 'suo, sua', 'suoi, sue'],
-        ['1ª plurale', 'nostro', 'nostri, nostre'],
-        ['relativo', 'di cui', 'di cui'],
-      ],
-    },
-    {
-      caption: T('Demonstrativos'),
-      head: ['Punto di vista', 'Singolare', 'Plurale'],
-      rows: [
-        ['vicino (maschile)', 'questo', 'questi'],
-        ['vicino (femminile)', 'questa', 'queste'],
-        ['lontano (maschile)', 'quello', 'quegli'],
-        ['lontano (femminile)', 'quella', 'quelle'],
-      ],
-    },
+    { caption: T('Possessivos'), head: [T('Dono'), 'il', 'la', 'i', 'le'], rows: [['io', 'mio', 'mia', 'miei', 'mie'], ['tu', 'tuo', 'tua', 'tuoi', 'tue'], ['lui, lei', 'suo', 'sua', 'suoi', 'sue'], ['noi', 'nostro', 'nostra', 'nostri', 'nostre'], ['voi', 'vostro', 'vostra', 'vostri', 'vostre'], ['loro', 'loro', 'loro', 'loro', 'loro']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{la sua casa}, falando de Paulo, é:'), options: [T('a casa dele'), T('a casa deles'), T('a casa dela, sem dúvida')], answer: 0, explanation: T('{sua} é feminino por causa de {casa}. O dono pode ser homem ou mulher.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com «aquele»: «___ uomini» (como o artigo {gli}).'), answer: 'quegli', hint: T('que- + artigo'), explanation: T('Antes do nome, {quello} imita o artigo: {gli uomini}, {quegli uomini}.') },
+    { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('Non vedo niente'), T('Vedo niente'), T('Niente non vedo')], answer: 0, explanation: T('Depois do verbo, {niente} pede {non}. Antes do verbo, não se põe.') },
+    { kind: 'match', prompt: T('Ligue os contrários.'), pairs: [{ a: 'qualcuno', b: 'nessuno' }, { a: 'qualcosa', b: 'niente' }, { a: 'questo', b: 'quello' }], answer: [0, 1, 2], explanation: T('Os dois primeiros pares opõem algum e nenhum; o último, perto e longe.') },
   ],
 };

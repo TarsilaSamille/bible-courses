@@ -2,145 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 17,
-  title: T('The noun: gender and number'),
-  subtitle: T('il libro, la casa; -o, -a, -e'),
-  section: T('Syntax and the noun'),
-  body: C(`## Gender is not deducible: learn the pair
+  title: T('The noun: special cases'),
+  subtitle: T('il poeta, la mano, il re'),
+  section: T('Sentence and noun'),
+  bibleRef: ['MAT.6.13', 'LUK.1.32'],
+  body: C(`The rule {-o} masculine and {-a} feminine has three groups that escape it.
 
-Italian has no rule for gender. It is not the ending, not the sound, not the meaning: {la mano} and {il libro} have the same shape and opposite gender. What you do instead is learn the noun **always glued to its article**, because the pair is what shows up in the text, and the article is the only clue Italian offers.
+## Masculine nouns in -a
 
-There is a partial test for nouns in {-e}: swap in {il} and then {la} and see which one sounds right. {Il nome} is masculine and {la nome} does not exist. {La mente} is feminine, and {il mente} is the participle of {mentire}, a different word entirely. {Il sale} is salt; {la sale} is the invoice that arrived.
+Nearly all come from Greek: {il problema}, {il tema}, {il profeta} "the prophet", {il poeta}. The plural is in {-i}: {i problemi}, {i profeti}.
 
-## The plural: {-o} and {-a} shift, {-e} says nothing
+## Feminine nouns in -o
 
-The grid is short. Masculine in **-o** becomes **-i**: {libro} → {libri}. Feminine in **-a** becomes **-e**: {casa} → {case}. And everything ending in **-e** becomes **-i**, with no regard for gender: {il re} → {i re}, {la mano} → {le mani}, {il paese} → {i paesi}.
+They are few: {la mano} "the hand", plural {le mani}. And short forms such as {la foto} and {la radio}, which do not change: {le foto}.
 
-The detail that trips people up is this: **the Italian plural does not reveal gender**. The form {i} is the same for both sexes, and whoever needs to know which one it is reads the article or the adjective that comes with it: {gli studenti} alti, {le studenti} alte. That is why the adjective still inflects in the plural even when the noun no longer does.
+## Nouns in -ista
 
-## In the Bible
+They serve both genders: {il pianista}, {la pianista}. In the plural they part: {i pianisti}, {le pianiste}.
 
-Gen 1:1 is a lesson in the article in two lines: {In principio Dio creò il cielo e la terra}. Note the pair {il cielo} / {la terra}, one masculine and one feminine, two articles, two endings. Add {Dio}, which is masculine even though it made everything that is.
+## The feminine of people
 
-Gen 1:27 adds what Italian grammar does best: {Dio creò l’uomo a sua immagine, a immagine di Dio lo creò: maschio e femmina li creò}. {Maschio} and {femmina} are two nouns of opposite gender in the singular, two opposite articles, and {li} closes the sentence: it is the indirect pronoun {loro} without the {loro}. A translation that writes {l’uomo e la donna} is not misremembering; it is modernising.
+{-o} becomes {-a}: {il figlio}, {la figlia}. {-tore} becomes {-trice}: {il pittore}, {la pittrice}. Some take {-essa}: {il profeta}, {la profetessa}.
 
-## Reading criterion
+## Endings that help
 
-When you meet an Italian noun, ask two questions before you translate: which article goes with it, and what ending it takes in the plural. If the plural ends in {-e}, gender comes from the plural article or from the adjective that accompanies it.`),
+{-zione} and {-tà} are always feminine: {la benedizione} "the blessing", {la verità}. {-ore} is usually masculine: {il Signore} "the Lord", {l’amore}.`),
   vocab: [
-    V('libro', 'libro', 'book'),
-    V('casa', 'casa', 'house'),
+    V('profeta', 'profeta', 'prophet'),
     V('mano', 'mano', 'hand'),
-    V('nome', 'nome', 'name'),
-    V('mente', 'mente', 'mind'),
-    V('sale', 'sale', 'salt / invoice'),
+    V('problema', 'problema', 'problem'),
+    V('tentazione', 'tentazione', 'temptation'),
+    V('benedizione', 'benedizione', 'blessing'),
+    V('signore', 'signore', 'lord, sir'),
+    V('figlia', 'figlia', 'daughter'),
     V('re', 're', 'king'),
-    V('paese', 'paese', 'country, village'),
-    V('parte', 'parte', 'part'),
-    V('cielo', 'cielo', 'sky'),
-    V('terra', 'terra', 'earth'),
-    V('Dio', 'Dio', 'God'),
-    V('uomo', 'uomo', 'man'),
-    V('maschio', 'maschio', 'male'),
-    V('femmina', 'femmina', 'female'),
-    V('libri', 'libro', 'books'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What is the plural of il paese?'),
-    options: [T('i paes'), T('i paesi'), T('i paese'), T('le paesi')],
-    answer: 1,
-    hint: T('A masculine noun in -e: the plural goes to -i.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the pair: la casa → ___ case'),
-      answer: 'le',
-      hint: T('Feminine in -a becomes -e.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('What is the plural of la mano?'),
-      options: [T('i mani'), T('le mani'), T('le mane'), T('gli mani')],
-      answer: 1,
-      hint: T('It ends in -a and it is feminine.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Which article reveals the gender of {nome}? ___ nome'),
-      answer: 'il',
-      hint: T('The test is il or la.'),
-    },
+    V('trono', 'trono', 'throne'),
+    V('potenza', 'potenza', 'power'),
   ],
   rules: [
-    { n: '1', text: T('The gender of an Italian noun is arbitrary: only the article reveals it.') },
-    {
-      n: '2',
-      text: T(
-        'Masculine -o becomes -i; feminine -a becomes -e; -e becomes -i with no gender shown.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'In the plural the ending does not show sex: the article and the adjective carry it.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('Before s + consonant, z, gn or ps the masculine uses lo; before a vowel, l’.'),
-    },
-    { n: '5', text: T('Nouns in -e can be any gender: il nome, la parte, il re.') },
+    { n: '1', text: T('Masculines in {-a} make their plural in {-i}.') },
+    { n: '2', text: T('{-zione} and {-tà}: feminine.') },
+    { n: '3', text: T('{la mano}, {le mani}: feminine in {-o}.') },
   ],
   notes: [
-    {
-      label: T('The il/la test'),
-      text: T(
-        '{il nome} is masculine and {la nome} does not exist; {la mente} is feminine and {il mente} is a different word, the participle of {mentire}. If the noun accepts both articles, you have not found a hard gender: you have found a pair of homonyms.',
-      ),
-    },
-    {
-      label: T('Why the article matters when you read'),
-      text: T(
-        'In a biblical text the article is not decoration: it is what says whether {il Figlio} names someone or something. Where the Italian translation writes {la sapienza}, the translator did not choose on sound, he chose on theology.',
-      ),
-    },
+    { label: T('Genders that differ'), text: T('English nouns have no gender, so learn each with its article: {il fiore} "the flower", {il dolore} "the pain", {la domenica} "Sunday".') },
   ],
   examples: [
-    { text: 'Il libro è la parola di Dio.', gloss: T('The book is the Word of God.') },
-    { text: 'I libri sono qui, le case no.', gloss: T('The books are here, the houses are not.') },
-    { text: 'Gli studenti sono alti.', gloss: T('The students are tall (masculine).') },
-    { text: 'Le studenti sono alte.', gloss: T('The students are tall (feminine).') },
-    { text: 'Dio creò l’uomo a sua immagine.', gloss: T('God created man in his own image.') },
-    { text: 'Maschio e femmina li creò.', gloss: T('Male and female he made them.') },
-    { text: 'I re e le regine.', gloss: T('The kings and the queens.') },
-    { text: 'Le mani di Maria.', gloss: T('The hands of Mary.') },
-    { text: 'Il sale è sulla tavola.', gloss: T('The salt is on the table.') },
+    { text: 'e non ci esporre alla tentazione', gloss: T('And do not expose us to temptation.') },
+    { text: 'il Signore Dio gli darà il trono di Davide', gloss: T('The Lord God will give him the throne of David.') },
+    { text: 'Le mani del profeta sono grandi.', gloss: T('The prophet\'s hands are big.') },
   ],
   tables: [
-    {
-      caption: T('Terminação e plural'),
-      head: ['Singolare', 'Plurale', 'Genere'],
-      rows: [
-        ['il libro', 'i libri', 'masculino'],
-        ['la casa', 'le case', 'femminile'],
-        ['il re', 'i re', 'masculino'],
-        ['la mano', 'le mani', 'femminile'],
-        ['il paese', 'i paesi', 'masculino'],
-        ['la parte', 'le parti', 'femminile'],
-        ['il nome', 'i nomi', 'masculino'],
-        ['la mente', 'le menti', 'femminile'],
-      ],
-    },
-    {
-      caption: T('O artigo como pista'),
-      head: ['Articolo', 'Singolare', 'Plurale'],
-      rows: [
-        ['il', 'il libro', 'i libri'],
-        ['lo', 'lo studente', 'gli studenti'],
-        ['la', 'la casa', 'le case'],
-        ['l’', 'l’albero', 'gli alberi'],
-      ],
-    },
+    { caption: T('Ending and gender'), head: [T('Ending'), T('Gender'), T('Example')], rows: [['-zione', T('feminine'), 'la tentazione'], ['-tà', T('feminine'), 'la verità'], ['-ore', T('nearly always masculine'), 'il dolore'], [T('-ma (Greek)'), T('masculine'), 'il problema']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What is the plural of {il profeta}?'), options: [T('le profete'), T('i profeta'), T('i profeti')], answer: 2, explanation: T('It is masculine despite the {-a}, and makes its plural in {-i}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Add the article: "___ mano" ("the hand").'), answer: 'la', hint: T('It ends in -o but is not masculine.'), explanation: T('{mano} is feminine: {la mano}, {le mani}.') },
+    { kind: 'choose', prompt: T('Which of these is feminine?'), options: [T('problema'), T('dolore'), T('benedizione')], answer: 2, explanation: T('Every noun in {-zione} is feminine.') },
+    { kind: 'match', prompt: T('Match the masculine with the feminine.'), pairs: [{ a: 'il figlio', b: 'la figlia' }, { a: 'il pittore', b: 'la pittrice' }, { a: 'il profeta', b: 'la profetessa' }, { a: 'il pianista', b: 'la pianista' }], answer: [0, 1, 2, 3], explanation: T('The article is the safest clue to gender.') },
   ],
 };

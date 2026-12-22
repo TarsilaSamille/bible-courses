@@ -2,151 +2,55 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Lectura guiada: Padrenuestro y Salmo 22'),
+  title: T('Lectura: el Padrenuestro y el Salmo 23'),
   subtitle: T('Padre nostro che sei nei cieli'),
   section: T('Los tiempos del verbo'),
-  body: C(`## Lee el Padrenuestro por bloques
+  bibleRef: ['MAT.6.9-13', 'PSA.23.1-4'],
+  body: C(`Dos textos que mucha gente sabe de memoria. Léelos en voz alta.
 
-El truco para leer el Padrenuestro en italiano no es el vocabulario: **es identificar el verbo de cada petición**. {Padre nostro che sei nei cieli}: {sei} es el presente de {essere}, y {nei} es la fusión de {in} + {i}, «en los». {Sia santificato il tuo nome}: {sia} es congiuntivo, **porque expresa deseo**; la forma {è} sería error. {Venga il tuo regno}: {venga} es el congiuntivo de {venire}. {Sia fatta la tua volontà} repite {sia} por el mismo motivo.
+## Tres peticiones con congiuntivo
 
-El patrón se ve: todo lo que es deseo va al congiuntivo, y son justamente las tres peticiones centrales. No es casualidad, porque una petición es por definición algo que se quiere y todavía no se tiene.
+{sia santificato}, {venga il tuo regno}, {sia fatta la tua volontà}: «sea», «venga», «sea hecha». Es el {congiuntivo} usado solo, para pedir. {fatta} concuerda con {volontà}, femenino.
 
-## {Dacci}: verbo y clítico pegados
+## Tres peticiones directas
 
-{Dacci oggi il nostro pane quotidiano} trae {dacci}, **el imperativo de** {dare} con {ci} pegado, «dá-nos». El {ci} se pega al verbo porque es objeto indirecto, y el orden es verbo más clítico. Traducir por «dame a nosotros» funciona, pero pierde que en italiano es un solo término, y lo mismo vale para {dammelo} y {diccelo}.
+{dacci} es {da’} «da» + {ci} «nos»: el sonido se dobla en la escritura. {rimettici} es {rimetti} + {ci} «perdónanos». {liberaci} es {libera} + {ci} «líbranos». En la orden afirmativa, el pronombre va al final y se une.
 
-{Rimetti a noi i nostri debiti} trae {rimettere}, que aquí significa «perdonar, soltar» y no «volver a poner». La construcción con {a noi} es dativo de persona, el más común del italiano, y es lo que el español tiene cuando marca destinatario. Donde el español dice «soltar», el italiano dice {lasciarare} o {perdonare}, y en el Padrenuestro dice {rimettere}.
+## El Salmo
 
-## En el Salmo 22, qué hace la traducción
-
-{Dio mio, Dio mio, perché mi hai abbandonato?} es una pregunta por el motivo. {Perché} aquí hace lo mismo que el griego (ἱνατί) y el hebreo (למה): pregunta por qué. Traducirlo por «porque» sin ver que es una pregunta retórica deja la frase sin fuerza, y el Salmo pierde el grito.
-
-{Mi} en {mi hai abbandonato} es objeto indirecto, «a mí», y {hai} es el presente de {avere}, «tienes». El verbo es más corto que en español, y la forma resuelve lo que la palabra no resuelve: donde una traducción italiana trae el dativo de ventaja, {mi}, la otra trae el ablativo, {me}. Las dos son italianas, y quien traduce tiene que elegir sabiendo que la elección ya está hecha.
-
-## Criterio de lectura
-
-En cualquier petición del Padrenuestro, pregunta: ¿esto es deseo (congiuntivo), orden (imperativo) o hecho (indicativo)? En el Salmo, pregunta: ¿{perché} es causa o pregunta? La respuesta cambia la traducción más que cualquier palabra suelta.`),
+{nulla mi manca} «nada me falta»: {manca} concuerda con {nulla}, y {mi} es «a mí». {mi guida} «me guía», {mi conduce} «me conduce». Tras {con} el pronombre es otro: {con me} «conmigo». Tras preposición se usan {me}, {te}, {lui}, {lei}, {noi}, {voi}, {loro}.`),
   vocab: [
-    V('Padre', 'padre', 'Padre'),
-    V('nostro', 'nostro', 'nuestro'),
-    V('cieli', 'cielo', 'cielos'),
-    V('venga', 'venire', 'venga (subj.)'),
-    V('dacci', 'dare', 'danos!'),
-    V('rimetti', 'rimettere', 'perdona'),
-    V('debito', 'debito', 'deudas'),
-    V('abbandonato', 'abbandonare', 'abandonado'),
-    V('sei', 'essere', 'eres'),
-    V('nei', 'in', 'en los (in + i)'),
-    V('oggi', 'oggi', 'hoy'),
-    V('pane', 'pane', 'pan'),
-    V('hai', 'avere', 'tienes'),
-    V('perché', 'perché', 'por qué'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué es nei en nei cieli?'),
-    options: [T('Un pronombre'), T('La fusión in + i'), T('Un verbo'), T('Un adverbio negativo')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa: ___ il tuo regno (congiuntivo de venire)'),
-      answer: 'Venga',
-      hint: T('Subjuntivo irregular.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué forma significa «danos»?'),
-      options: [T('daci'), T('dacci'), T('dacelo'), T('dacine')],
-      answer: 1,
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa: Dio mio, Dio mio, perché mi ___ abbandonato?'),
-      answer: 'hai',
-      hint: T('Presente de avere, tu.'),
-    },
+    V('padre', 'padre', 'padre'),
+    V('cielo', 'cielo', 'cielo'),
+    V('regno', 'regno', 'reino'),
+    V('volontà', 'volontà', 'voluntad'),
+    V('nome', 'nome', 'nombre'),
+    V('rimettere', 'rimettere', 'perdonar (deudas)'),
+    V('debito', 'debito', 'deuda'),
+    V('liberare', 'liberare', 'librar'),
+    V('pastore', 'pastore', 'pastor'),
+    V('mancare', 'mancare', 'faltar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Todo lo que es deseo va al congiuntivo: {Sia santificato}, {Venga il tuo regno}, {Sia fatta la tua volontà}.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{Nei} es {in} + {i}: {nei cieli} quiere decir «en los cielos», y {cieli} es el plural de {cielo}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{Dacci} es {da} + {ci}: en el imperativo el pronombre se pega al verbo, {daccelo}, {dammelo}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{Perché} con verbo en pasado pregunta por el motivo: {perché mi hai abbandonato?}, como ἱνατί y למה.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{Mi} en {mi hai abbandonato} es objeto indirecto, y {hai} es el presente de {avere}: «tienes».',
-      ),
-    },
+    { n: '1', text: T('{Congiuntivo} solo = deseo: {venga}, {sia}.') },
+    { n: '2', text: T('En la orden afirmativa con «tú», el pronombre se une al final: {liberaci}.') },
+    { n: '3', text: T('Tras preposición: {me}, {te}, {lui}, {lei}.') },
   ],
   notes: [
-    {
-      label: T('{Rimettere} no es volver a poner'),
-      text: T(
-        'En {Rimetti a noi i nostri debiti}, {rimettere} significa perdonar y {a noi} es dativo de persona. El español «perdónanos nuestras deudas» traduce las dos cosas; quien escribe «devuelve» por {rimetti} traduce la letra y pierde el sentido.',
-      ),
-    },
-    {
-      label: T('El texto no es una traducción'),
-      text: T(
-        'Las dos traducciones italianas del Salmo 22 usan registros distintos, y el griego original decide: donde una trae el dativo {mi}, la otra trae el ablativo {me}. La forma resuelve mejor el problema que la palabra, porque las dos opciones son italianas y solo una corresponde al griego.',
-      ),
-    },
+    { label: T('Padre nostro'), text: T('El posesivo suele ir antes: {il nostro padre}. Aquí va después, sin artículo, porque se llama a alguien.') },
   ],
   examples: [
-    { text: 'Padre nostro che sei nei cieli.', gloss: T('Padre nuestro que estás en los cielos.') },
-    { text: 'Sia santificato il tuo nome.', gloss: T('Sea santificado tu nombre.') },
-    { text: 'Venga il tuo regno.', gloss: T('Venga tu reino.') },
-    { text: 'Sia fatta la tua volontà.', gloss: T('Hágase tu voluntad.') },
-    { text: 'Dacci oggi il nostro pane.', gloss: T('Danos hoy nuestro pan.') },
-    { text: 'Rimetti a noi i nostri debiti.', gloss: T('Perdónanos nuestras deudas.') },
-    { text: 'Perché mi hai abbandonato?', gloss: T('¿Por qué me has abandonado?') },
-    { text: 'Non ci abbandonare.', gloss: T('No nos abandones.') },
+    { text: 'venga il tuo regno', gloss: T('Venga tu reino.') },
+    { text: 'Dacci oggi il nostro pane quotidiano', gloss: T('Danos hoy nuestro pan de cada día.') },
+    { text: 'Il Signore è il mio pastore: nulla mi manca.', gloss: T('El Señor es mi pastor: nada me falta.') },
   ],
   tables: [
-    {
-      caption: T('Mapa del Padrenuestro'),
-      head: ['Frase', 'Verbo', 'Modo'],
-      rows: [
-        ['Padre nostro che sei nei cieli', 'sei', 'indicativo'],
-        ['Sia santificato il tuo nome', 'sia', 'congiuntivo'],
-        ['Venga il tuo regno', 'venga', 'congiuntivo'],
-        ['Sia fatta la tua volontà', 'sia', 'congiuntivo'],
-        ['Dacci oggi il nostro pane', 'dacci', 'imperativo'],
-        ['Rimetti a noi i nostri debiti', 'rimetti', 'imperativo'],
-      ],
-    },
-    {
-      caption: T('Formas que engañan al lector'),
-      head: ['Forma', 'Analisi'],
-      rows: [
-        ['nei', 'in + i'],
-        ['dacci', 'da + ci'],
-        ['mi', 'pronome indiretto'],
-        ['perché', 'interrogativo'],
-        ['hai', 'avere, tu'],
-      ],
-    },
+    { caption: T('Orden más pronombre'), head: [T('Unida'), T('Partes'), T('Sentido')], rows: [['dacci', 'da’ + ci', T('danos')], ['liberaci', 'libera + ci', T('líbranos')], ['rimettici', 'rimetti + ci', T('perdónanos')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{venga il tuo regno} expresa:'), options: [T('un hecho presente'), T('un pasado'), T('un deseo')], answer: 2, explanation: T('{venga} es {congiuntivo}; el hecho presente sería {viene}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «tu sei con ___» («tú estás conmigo»).'), answer: 'me', hint: T('Pronombre tras preposición.'), explanation: T('Antes del verbo es {mi}; tras preposición es {me}.') },
+    { kind: 'choose', prompt: T('¿Qué es {ci} en {liberaci}?'), options: [T('«me»'), T('«le»'), T('«nos»')], answer: 2, explanation: T('Se une al final porque el verbo es una orden.') },
+    { kind: 'match', prompt: T('Une el italiano con su sentido.'), pairs: [{ a: 'regno', b: T('reino') }, { a: 'volontà', b: T('voluntad') }, { a: 'cieli', b: T('cielos') }, { a: 'debiti', b: T('deudas') }], answer: [0, 1, 2, 3], explanation: T('{volontà} no cambia en plural, como todo nombre con acento al final.') },
   ],
 };

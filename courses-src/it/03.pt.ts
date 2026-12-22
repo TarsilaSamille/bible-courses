@@ -2,155 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  title: T('Essere e avere'),
-  subtitle: T('os dois verbos essenciais'),
-  section: T('Il nome e il verbo'),
-  body: C(`## {Essere} cobre dois verbos do português
+  title: T('Ser e ter: essere e avere'),
+  subtitle: T('sono, sei, è; ho, hai, ha'),
+  section: T('O nome e o verbo'),
+  bibleRef: ['JHN.8.12', 'JHN.14.6', 'PSA.23.4'],
+  body: C(`São os dois verbos mais usados, e os dois são irregulares.
 
-O italiano tem um verbo onde o português tem dois. {Essere} **significa ser e estar ao mesmo tempo**, e a forma é a mesma nos dois casos: {sono Marco} (sou o Marco), {sono stanco} (estou cansado), {sono medico} (sou médico), {la chiesa è in città} (a igreja está na cidade). Quem traduz palavra por palavra escreve {io sono stanco}, que soa errado, porque {sono} aqui não é «ser» nem «estar»: é um único verbo para as duas coisas.
+## essere
 
-A forma mais comum de dizer «ele é» é {lui è}, e é a que aparece o tempo todo. Mas existe também {egli è}, que acentua: «egli è Dio» soa mais forte que «lui è Dio», do mesmo jeito que «Ele é o Senhor» em português.
+{sono}, {sei}, {è}, {siamo}, {siete}, {sono}. Ele cobre o nosso «ser» e quase todo o «estar»: {Dio è amore} «Deus é amor», {tu sei con me} «tu estás comigo». {sono} vale para «eu» e «eles»; o contexto resolve.
 
-## Fome, sede, sono: {avere} também
+## avere
 
-{avere} significa ter, e **é o outro auxiliar**. Ele cobre o que em português já é «ter»: {ho vent’anni}, {ho fame}, {ho sonno}, {ho freddo}. Em italiano fome, sede, sono, frio e calor **não têm verbo próprio**; todos usam {avere}. A diferença de português aparece na hora de traduzir: «estou com fome» vira {ho fame}, e não {sono fame}.
+{ho}, {hai}, {ha}, {abbiamo}, {avete}, {hanno}. O {h} não se pronuncia. Ele só separa na escrita {ha} «tem» de {a} «a», e {hanno} de {anno} «ano».
 
-E há um caso em que os dois verbos aparecem juntos na mesma frase: {essere} diz quem é e {avere} diz o que tem, {è medico e ha quarant’anni}. Nessa hora o tradutor precisa saber qual dos dois português está em cada metade.
+## Fome, sede, medo
 
-## Por que os dois são essenciais
+Como em português, usa-se «ter»: {ho fame} «tenho fome», {ho sete} «tenho sede», {ho paura} «tenho medo». A idade também: {ho vent’anni}.
 
-Os dois verbos constroem quase tudo o que o italiano tem de composto: o *passato prossimo* ({ho mangiato}, {sono andato}), o *futuro composto* ({avrò mangiato}, {sarò andato}) e o *condicional composto* ({avrei mangiato}, {sarei andato}). Quem não os sabe não consegue formar nenhum desses tempos, e eles aparecem em quase toda página de texto bíblico.
+## C’è e ci sono
 
-É por isso que a primeira coisa a procurar num texto italiano é {essere} ou {avere}, antes do verbo principal. A maior parte das frases é construída em cima deles, e é essa estrutura que faz o italiano parecer mais simples do que é.
-
-## {Stato}, nome e participo
-
-{stato} é uma palavra com dois valores: substantivo, «estado», e participio de {essere}. {Sono stanco} usa o segundo; {lo stato della salute} usa o primeiro. E como é participio, flexiona: {stato}, {stata}, {stati}, {state}. O mesmo {-ato} que faz o passado de {essere} também é o substantivo.
-
-## Na Bíblia
-
-{Dio} costuma aparecer sem artigo: {Dio è luce}, {Dio è amore}, {Dio è Dio}. O grego é o contrário, e leva artigo quase sempre (ὁ θεός, ὁ ἄνθρωπος, ὁ λόγος). A dispensa do artigo no nome próprio é a diferença que o tradutor precisa notar: onde o grego diz «o Deus», o italiano muitas vezes diz só {Dio}.`),
+«Há» se diz {c’è} no singular e {ci sono} no plural: {c’è luce} «há luz», {ci sono molte dimore} «há muitas moradas».`),
   vocab: [
-    V('sono', 'essere', 'sou/estou'),
-    V('sei', 'essere', 'és/estás'),
-    V('è', 'essere', 'é/está'),
-    V('siamo', 'essere', 'somos'),
-    V('ho', 'avere', 'tenho'),
-    V('hai', 'avere', 'tens'),
-    V('ha', 'avere', 'tem'),
-    V('abbiamo', 'avere', 'temos'),
-    V('essere', 'essere', 'ser / estar'),
+    V('essere', 'essere', 'ser, estar'),
     V('avere', 'avere', 'ter'),
-    V('stato', 'stato', 'estado; estado de'),
-    V('chiesa', 'chiesa', 'igreja'),
-    V('città', 'città', 'cidade'),
     V('fame', 'fame', 'fome'),
-    V('medico', 'medico', 'médico'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Complete: Noi ___ dalla Spagna.'),
-    options: [T('siamo'), T('abbiamo'), T('sono'), T('hanno')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual frase indica profissão?'),
-      options: [
-        T('La chiesa è vicina.'),
-        T('Sono medico.'),
-        T('Ho venticinque anni.'),
-        T('Dio è amore.'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete: lui ___ un libro (ter)'),
-      answer: 'ha',
-      hint: T('Forma de lui/lei.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete: noi ___ in casa (essere, presente)'),
-      answer: 'siamo',
-      hint: T('Noi + siamo.'),
-    },
+    V('sete', 'sete', 'sede'),
+    V('paura', 'paura', 'medo'),
+    V('anno', 'anno', 'ano'),
+    V('mondo', 'mondo', 'mundo'),
+    V('molto', 'molto', 'muito'),
+    V('dimora', 'dimora', 'morada'),
+    V('verità', 'verità', 'verdade'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{Essere} cobre identidade, natureza, profissão e lugar: {sono Giovanni}, {è medico}, {la chiesa è in città}.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('{Avere} liga a pessoa ao que ela tem: {ho vent’anni}, {ha fame}, {ha un libro}.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'Fome, sede, sono, frio e calor usam {avere} e não {essere}: {ho fame}, nunca {sono fame}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Nos tempos compostos os dois viram auxiliares: {ho mangiato}, {sono andato}, {avrò mangiato}, {sarei andato}.',
-      ),
-    },
-    { n: '5', text: T('{Dio} dispensa o artigo, e o grego não: {Dio è luce} ao lado de ὁ θεός.') },
+    { n: '1', text: T('{essere}: sono, sei, è, siamo, siete, sono.') },
+    { n: '2', text: T('{avere}: ho, hai, ha, abbiamo, avete, hanno.') },
+    { n: '3', text: T('«Há»: {c’è} + singular, {ci sono} + plural.') },
   ],
   notes: [
-    {
-      label: T('{Egli} contra {lui}'),
-      text: T(
-        '{egli è} soa mais forte que {lui è}, e é assim que o português traduz «Ele é». A força está na escolha da forma, não no verbo: os dois dizem a mesma coisa, e o italiano usa o mais fraco no texto corrente e o mais forte na afirmação.',
-      ),
-    },
-    {
-      label: T('{Stato} duas vezes'),
-      text: T(
-        '{stato} é substantivo e participio ao mesmo tempo. Em {sono stanco} está o participio; em {lo stato della salute} está o substantivo. E, por ser participio de {essere}, flexiona: {stato}, {stata}, {stati}, {state}.',
-      ),
-    },
+    { label: T('è e e'), text: T('Com acento, {è} é o verbo «é». Sem acento, {e} é «e». O acento muda a palavra.') },
   ],
   examples: [
-    { text: 'Dio è amore.', gloss: T('Deus é amor.') },
-    { text: 'Maria ha letto il Vangelo.', gloss: T('Maria leu o Evangelho.') },
-    { text: 'Sono stanco.', gloss: T('Estou cansado.') },
-    { text: 'Ho venticinque anni.', gloss: T('Tenho vinte e cinco anos.') },
-    { text: 'La chiesa è in città.', gloss: T('A igreja está na cidade.') },
-    { text: 'I discepoli hanno paura.', gloss: T('Os discípulos têm medo.') },
-    { text: 'Egli è Dio.', gloss: T('Ele é Deus.') },
-    { text: 'Ha fame e ha sonno.', gloss: T('Tem fome e tem sono.') },
+    { text: 'Io sono la luce del mondo', gloss: T('Eu sou a luz do mundo.') },
+    { text: 'perché tu sei con me', gloss: T('Porque tu estás comigo.') },
+    { text: 'Nella casa del Padre mio ci sono molte dimore', gloss: T('Na casa de meu Pai há muitas moradas.') },
   ],
   tables: [
-    {
-      caption: T('Presente di essere e avere'),
-      head: ['Persona', 'essere', 'avere'],
-      rows: [
-        ['io', 'sono', 'ho'],
-        ['tu', 'sei', 'hai'],
-        ['lui/lei', 'è', 'ha'],
-        ['noi', 'siamo', 'abbiamo'],
-        ['voi', 'siete', 'avete'],
-        ['loro', 'sono', 'hanno'],
-      ],
-    },
-    {
-      caption: T('Qual verbo diz o quê'),
-      head: ['Cosa dice', 'essere', 'avere'],
-      rows: [
-        ['identità', 'sono Marco', '—'],
-        ['stato', 'sono stanco', '—'],
-        ['professione', 'è medico', '—'],
-        ['luogo', 'la chiesa è in città', '—'],
-        ['possesso', '—', 'ho un libro'],
-        ['età e fame', '—', 'ha vent’anni, ha fame'],
-      ],
-    },
+    { caption: T('essere e avere no presente'), head: [T('Pessoa'), 'essere', 'avere'], rows: [['io', 'sono', 'ho'], ['tu', 'sei', 'hai'], ['lui, lei', 'è', 'ha'], ['noi', 'siamo', 'abbiamo'], ['voi', 'siete', 'avete'], ['loro', 'sono', 'hanno']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Eles têm» é:'), options: [T('hanno'), T('anno'), T('ha')], answer: 0, explanation: T('{hanno} leva h. {anno} sem h é «ano».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Noi ___ figli di Dio» (essere, presente).'), answer: 'siamo', hint: T('«Nós somos».'), explanation: T('{siamo} é a forma de «nós» de {essere}.') },
+    { kind: 'choose', prompt: T('Como se diz «tenho sede»?'), options: [T('Ho sete'), T('Sono sete'), T('È sete')], answer: 0, explanation: T('Fome, sede, medo e idade usam {avere}.') },
+    { kind: 'match', prompt: T('Ligue o italiano ao sentido.'), pairs: [{ a: 'c’è', b: T('há (uma coisa)') }, { a: 'ci sono', b: T('há (várias)') }, { a: 'ho paura', b: T('tenho medo') }, { a: 'è vero', b: T('é verdade') }], answer: [0, 1, 2, 3], explanation: T('{c’è} é {ci} + {è}: o verbo concorda com o que existe.') },
   ],
 };

@@ -2,141 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 11,
-  title: T('Imperativo'),
-  subtitle: T('parla, parli, non parlare'),
-  section: T('O tempo do verbo'),
-  body: C(`## O imperativo existe em três registros
+  title: T('O imperativo'),
+  subtitle: T('prega! preghi! non temere!'),
+  section: T('Os tempos do verbo'),
+  bibleRef: ['LUK.1.30', 'MAT.6.9-11', 'MRK.4.39'],
+  body: C(`Para dar ordem, o italiano tem formas próprias só para «tu». O resto vem do presente ou do {congiuntivo}.
 
-O italiano tem três imperativos, e a escolha não é de estilo: **é de registro social**. Com {tu}, o imperativo coincide com o presente em quase todos os verbos: {parla}, {leggi}, {finisci}. Com {lei} (você), usa-se o congiuntivo: {parli}, {legga}, {finisca}. E o plural usa quase sempre a forma de {voi}: {parlate}, {leggete}, {finite}.
+## tu
 
-Repare no que isso faz com o português: nós usamos «você» e o italiano usa {lei}; nós usamos «vocês» e o italiano usa {voi}. A tradução que pega {parla} por «você fala» está errada, porque {parla} é {tu}.
+Verbos em {-are} terminam em {-a}: {ascolta!} «escuta!», {parla!}. Os outros terminam em {-i}: {credi!}, {dormi!}, {finisci!}.
 
-## A negação também muda de forma
+## noi e voi
 
-Com {tu}, **a negação é** {non} mais o infinitivo: {non parlare}, «não fale». Com {lei}, é {non} mais o congiuntivo: {non parli}. As duas significam o mesmo, e a segunda soa mais polida. Como em português, o pronome pode ser omitido: {Parla!}, {Non parlare!}, porque o {tu} e o {lei} já estão na forma do verbo.
+São iguais ao presente: {preghiamo!} «oremos!», {ascoltate!} «escutai!». Exceções com «vós»: {siate!} «sede!», {abbiate!} «tende!».
 
-A diferença que mais chama atenção para quem estuda grego: o grego tem uma negação só (μη) e o italiano tem duas, porque tem duas formas de tratamento. É a mesma razão pela qual o italiano tem o congiuntivo: é uma língua que se preocupa com o nível do interlocutor.
+## Lei, o tratamento formal
 
-## No afirmativo o pronome se gruda
+Usa-se o {congiuntivo}: {ascolti!} «escute!», {venga!} «venha!», {dorma!} «durma!».
 
-No imperativo afirmativo **os pronomes vêm colados**: {parlati}, {perdonali}, {dammi}, {sedetevi}. No negativo, eles se soltam: {non mi parlate}, {non li perdonare}, {non mi siedete}. A regra é mecânica e não tem exceção: a negação {non} interrompe a fusão.
+## A proibição
 
-## O que ler
+Com «tu», é {non} + infinitivo: {non temere!} «não temas!». Com «vós», {non} + presente: {non temete!}. Com {Lei}, {non} + {congiuntivo}: {non tema!}.
 
-Se ver um imperativo terminado em {-a}, {-i} ou {-e} sem {-ate}, é {tu}. Se terminar em {-i} ou {-a} e for forma de {lei} ({parli}), é «você». E na dúvida, procure a negação: {non} mais infinitivo é {tu}, {non} mais congiuntivo é {lei}. Em ambos os casos o pronome elide.`),
+## Os curtos
+
+{di’} «dize», {fa’} «faze», {da’} «dá», {va’} «vai», {sta’} «fica». Outros irregulares: {abbi} «tem», {sii} «sê», {sappi} «fica sabendo».`),
   vocab: [
-    V('parla', 'parlare', 'fala!'),
-    V('parli', 'parlare', 'fale!'),
-    V('parlate', 'parlare', 'falai!'),
-    V('parlati', 'parlare', 'fala (tu)'),
-    V('legge', 'leggere', 'lê!'),
-    V('legga', 'leggere', 'leia!'),
-    V('finite', 'finire', 'terminem!'),
-    V('dammi', 'dare', 'dá-me!'),
-    V('perdonali', 'perdonare', 'perdoa-lhes!'),
-    V('non parlare', 'parlare', 'não fales!'),
-    V('non parli', 'parlare', 'não fale!'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Como se nega «fala!» para um amigo?'),
-    options: [T('non parla'), T('non parlare'), T('non parli'), T('non parlato')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual é o imperativo formal de leggere?'),
-      options: [T('leggi'), T('legga'), T('legge'), T('leggete')],
-      answer: 1,
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete: Padre, perdona___ (li)'),
-      answer: 'li',
-      hint: T('Pronome objeto de terceiro plural.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Forme o imperativo de tu: dire → dimmi'),
-      answer: 'dimmi',
-      hint: T('O verbo perde o r final e dobra o m.'),
-    },
+    V('temere', 'temere', 'temer'),
+    V('tacere', 'tacere', 'calar-se'),
+    V('cercare', 'cercare', 'procurar'),
+    V('bussare', 'bussare', 'bater à porta'),
+    V('abbi', 'avere', 'tem!'),
+    V('sii', 'essere', 'sê!'),
+    V('sappi', 'sapere', 'fica sabendo!'),
+    V('grazia', 'grazia', 'graça'),
+    V('trovare', 'trovare', 'encontrar'),
+    V('andate', 'andare', 'ide!'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Com {tu} o imperativo coincide com o presente: {parla}, {leggi}, {finisci}.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'Com {lei} usa-se o congiuntivo: {parli}, {legga}, {finisca}, e com {voi} a forma de plural, {parlate}, {leggete}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'A negação de {tu} é {non} mais o infinitivo, {non parlare}; a de {lei} é {non} mais o congiuntivo, {non parli}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('No afirmativo os pronomes se grudam: {parlati}, {perdonali}, {dammi}, {sedetevi}.'),
-    },
-    {
-      n: '5',
-      text: T(
-        'No negativo os pronomes se soltam: {non mi parlate}, {non li perdonare}. A negação {non} interrompe a fusão.',
-      ),
-    },
+    { n: '1', text: T('«Tu»: {-a} nos verbos em {-are}, {-i} nos outros.') },
+    { n: '2', text: T('Proibir a «tu»: {non} + infinitivo.') },
+    { n: '3', text: T('{Lei} formal: {congiuntivo}.') },
   ],
   notes: [
-    {
-      label: T('{Tu} e {Lei}'),
-      text: T(
-        'O imperativo distingue a formalidade pela forma: {parla} com quem se conhece, {parli} com quem não se conhece, {parlate} com um grupo. E o pronome {mi} pode vir depois do verbo, como em {mi dica}, o que muda o tom outra vez.',
-      ),
-    },
-    {
-      label: T('Uma negação ou duas'),
-      text: T(
-        'O grego tem uma só negação (μη) e o italiano tem duas, porque tem duas formas de tratamento. Quem traduz do grego para o italiano precisa escolher entre {non parlare} e {non parli}, e a escolha não é de sentido: é de relação com quem ouve.',
-      ),
-    },
+    { label: T('Onde vai o pronome'), text: T('Na ordem afirmativa com «tu», «nós» e «vós» ele se cola: {ascoltami!}, {ascoltatemi!}. Com {Lei} fica antes: {mi ascolti!}. Com os curtos o som dobra: {dimmi!}, {fammi!}, {dammi!}. Na proibição com «tu» ele também pode vir antes: {non ci esporre}.') },
   ],
   examples: [
-    { text: 'Parla!', gloss: T('Fala!') },
-    { text: 'Non parlare!', gloss: T('Não fales!') },
-    { text: 'Legga il Vangelo.', gloss: T('Leia o Evangelho.') },
-    { text: 'Amatevi gli uni gli altri.', gloss: T('Amai-vos uns aos outros.') },
-    { text: 'Padre, perdonali.', gloss: T('Pai, perdoa-lhes.') },
-    { text: 'Perdonate i nostri debiti.', gloss: T('Perdoai as nossas dívidas.') },
-    { text: 'Non ci abbandonare.', gloss: T('Não nos deixes.') },
-    { text: 'Andiamo!', gloss: T('Vamos!') },
+    { text: 'Non temere, Maria', gloss: T('Não temas, Maria.') },
+    { text: 'cercate e troverete; bussate e vi sarà aperto', gloss: T('Buscai e encontrareis; batei e vos será aberto.') },
+    { text: 'Dimmi la verità.', gloss: T('Dize-me a verdade.') },
   ],
   tables: [
-    {
-      caption: T('Imperativo por persona'),
-      head: ['Persona', 'Imperativo', 'Negazione'],
-      rows: [
-        ['tu', 'parla', 'non parlare'],
-        ['lei', 'parli', 'non parli'],
-        ['noi', 'parliamo', 'non parliamo'],
-        ['voi', 'parlate', 'non parlate'],
-      ],
-    },
-    {
-      caption: T('Imperativo irregular'),
-      head: ['Infinitivo', 'tu', 'lei'],
-      rows: [
-        ['dire', 'dì', 'dica'],
-        ['fare', 'fa', 'faccia'],
-        ['leggere', 'leggi', 'legga'],
-        ['sapere', 'sai', 'sappia'],
-        ['potere', 'puoi', 'possa'],
-        ['venire', 'vieni', 'venga'],
-      ],
-    },
+    { caption: T('O imperativo'), head: [T('Pessoa'), 'parlare', 'credere', 'dormire', 'finire'], rows: [['tu', 'parla', 'credi', 'dormi', 'finisci'], ['Lei', 'parli', 'creda', 'dorma', 'finisca'], ['noi', 'parliamo', 'crediamo', 'dormiamo', 'finiamo'], ['voi', 'parlate', 'credete', 'dormite', 'finite']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Não temas!», a um amigo, é:'), options: [T('Non temi!'), T('Non teme!'), T('Non temere!')], answer: 2, explanation: T('Proibição com «tu» usa o infinitivo.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Junte {di’} + {mi} numa palavra só: ___'), answer: 'dimmi', hint: T('O som do pronome dobra.'), explanation: T('Com {di’}, {fa’}, {da’}, {sta’} e {va’}, a consoante do pronome se dobra, menos em {gli}: {digli}.') },
+    { kind: 'choose', prompt: T('A um desconhecido, com respeito, você diz:'), options: [T('Ascolta!'), T('Ascoltare!'), T('Ascolti!')], answer: 2, explanation: T('{Lei} usa o {congiuntivo}: nos verbos em {-are}, final {-i}.') },
+    { kind: 'match', prompt: T('Ligue o infinitivo ao imperativo de «tu».'), pairs: [{ a: 'avere', b: 'abbi' }, { a: 'essere', b: 'sii' }, { a: 'sapere', b: 'sappi' }, { a: 'fare', b: 'fa’' }], answer: [0, 1, 2, 3], explanation: T('Os três primeiros vêm do {congiuntivo}; {fa’} é uma forma cortada.') },
   ],
 };

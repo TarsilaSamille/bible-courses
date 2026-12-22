@@ -2,160 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  title: T('Imperfeto e passato prossimo'),
-  subtitle: T('parlava × ha parlato'),
-  section: T('O tempo do verbo'),
-  body: C(`## Dois passados, dois trabalhos
+  title: T('Imperfetto e passato prossimo'),
+  subtitle: T('parlava, ha parlato'),
+  section: T('Os tempos do verbo'),
+  bibleRef: ['1CO.13.11', 'MRK.4.38'],
+  body: C(`O {imperfetto} é o nosso imperfeito: «falava, estava falando, costumava falar».
 
-O italiano fala do passado com dois verbos que fazem trabalhos diferentes: o *imperfeto* **monta o cenário**, e o *passato prossimo* relata o fato. O imperfeito é idade, estado, hábito e ação em curso: {aveva venticinque anni}, {vivevano a Roma}, {parlava}. O *passato prossimo* é o evento delimitado: {venne l’angelo}, {ha parlato}, {abbiamo mangiato}.
+## A forma
 
-A imagem que funciona é a de um palco: o imperfeito é o cenário, e o *passato prossimo* é o que acontece nele. Numa frase, os dois juntos formam a narração; sem os dois, o texto fica plano.
+É o tempo mais regular. Tira-se {-re} e põe-se {-vo}, {-vi}, {-va}, {-vamo}, {-vate}, {-vano}: {parlavo}, {leggevo}, {dormivo}. Irregulares há poucos: {ero} «era», {facevo} «fazia», {dicevo} «dizia».
 
-## A formação do imperfeito
+## Qual dos dois
 
-No grupo {-are}, o imperfeito **conserva o tema do presente**: {parlare} → {parlavo}, {parlavi}, {parlava}, {parlavamo}, {parlavate}, {parlavano}. O mesmo em {credere} → {credevo} e {finire} → {finivo}. {Essere} e {avere} são irregulares: {ero}, {eri}, {era}, {eravamo}, {eravate}, {erano}, e {avevo}, {avevi}, {aveva}, {avevamo}, {avevate}, {avevano}.
+{passato prossimo}: a ação aconteceu e acabou. {imperfetto}: era o cenário, um hábito ou algo em andamento. {Quando ero bambino, parlavo da bambino}: não é um dia, é uma fase.
 
-Repare que o imperfeito não tem forma separada para o {io}: o {-o} é igual ao do presente, e é a terminação que faz o trabalho. Por isso {parlavo} pode ser «eu falava» ou, em registro raro, «eu falarei», e a leitura temporal vem do contexto.
+## Os dois juntos
 
-## O par que define a cena
+Um serve de fundo, o outro interrompe: {dormivo quando è arrivato} «eu dormia quando ele chegou». No passado, {mentre} «enquanto» pede o {imperfetto}.
 
-{Mentra pregava, venne l’angelo} **é o exemplo que separa os dois tempos**. O verbo de cenário fica no imperfeito, o fato no *passato prossimo*. {Pioveva quando siamo usciti} mostra a mesma estrutura com {quando}: a circunstância no imperfeito, o fato no *passato prossimo*.
+## stare + gerúndio
 
-É aqui que a tradução perde. O grego distingue o que acontecia de vez em quando do que acontecia sempre; o italiano usa o imperfeito para os dois, e quem traduz tem de decidir pela gramática do contexto e não pela intuição.
-
-## Na Bíblia
-
-{La luce era} expressa existência contínua: a luz estava lá, sem começo marcado. {La luce fu}, no paralelo de Gênesis, apresenta o resultado pontual do mandamento: a luz passou a existir. É a mesma diferença entre {disse} e {fu scritto}, agora entre dois passados.
-
-Se a tradução usa «era» nos dois lugares, perdeu a distinção que o italiano faz. E se usa «existia» num e «foi» no outro, acertou: é a diferença de que a narrativa depende.
-
-## O que ler
-
-Sempre que ver {mentra}, {quando} ou {finché} perto de um verbo no passado, pergunte qual dos dois é cenário e qual é fato. O que estiver no *passato prossimo* é o que aconteceu; o que estiver no imperfeito é o pano de fundo.`),
+Para frisar que estava acontecendo: {stava dormendo} «estava dormindo».`),
   vocab: [
-    V('parlava', 'parlare', 'falava'),
-    V('credevo', 'credere', 'criá'),
-    V('finivo', 'finire', 'terminava'),
-    V('ero', 'essere', 'era'),
-    V('avevo', 'avere', 'tinha'),
-    V('pioveva', 'piovere', 'chovia'),
-    V('mentra', 'mentra', 'enquanto'),
+    V('bambino', 'bambino', 'criança'),
+    V('pensare', 'pensare', 'pensar'),
+    V('ragionare', 'ragionare', 'raciocinar'),
+    V('mentre', 'mentre', 'enquanto'),
     V('quando', 'quando', 'quando'),
-    V('pregava', 'pregare', 'orava'),
-    V('venne', 'venire', 'veio'),
-    V('usciti', 'uscire', 'saído'),
-    V('vivevano', 'vivere', 'viviam'),
-    V('luce', 'luce', 'luz'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Quais são os imperfeitos de essere e avere?'),
-    options: [T('era / aveva'), T('ero / avevo'), T('sarei / avrei'), T('sia / abbia')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: quando ___ (piovere, io, imperf.)'),
-      answer: 'pioveva',
-      hint: T('3.ª pessoa do imperfeito.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase relata uma cena em curso?'),
-      options: [
-        T('Mentre pregava, venne l’angelo.'),
-        T('Ho pregato e l’angelo è venuto.'),
-        T('Prego e l’angelo viene.'),
-        T('Pregherò quando verrà.'),
-      ],
-      answer: 0,
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete: sono arrivat_ ieri'),
-      answer: 'i',
-      hint: T('Noi: sono + participio plural.'),
-    },
+    V('arrivare', 'arrivare', 'chegar'),
+    V('piovere', 'piovere', 'chover'),
+    V('sempre', 'sempre', 'sempre'),
+    V('stare', 'stare', 'estar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O imperfeto monta o cenário e o *passato prossimo* relata o fato: {parlava} e {venne}.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'No grupo {-are} o imperfeito conserva o tema do presente: {parlare} → {parlavo}, {parlavi}, {parlava}, {parlavamo}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{Essere} e {avere} são irregulares: {ero}, {era}, {eravamo}, {erano} e {avevo}, {aveva}, {avevamo}, {avevano}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'O imperfeito não tem forma própria de {io}, e por isso {parlavo} também pode ser «eu falarei» em registro raro.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Com {mentra} e {quando} a circunstância vai no imperfeito e o fato no *passato prossimo*: {mentra pregava, venne l’angelo}.',
-      ),
-    },
+    { n: '1', text: T('Fato acabado: {passato prossimo}. Cenário ou hábito: {imperfetto}.') },
+    { n: '2', text: T('No passado: {mentre} + {imperfetto}.') },
+    { n: '3', text: T('{stavo}, {stavi}, {stava} + gerúndio = ação em andamento no passado.') },
   ],
   notes: [
-    {
-      label: T('O imperfeito recua'),
-      text: T(
-        '{Da tre anni studio} é o que continua; {ho studiato tre anni} é o que já terminou. A diferença é de ponto de vista e não de tempo: a mesma pessoa que estuda faz as duas frases verdadeiras ao mesmo tempo.',
-      ),
-    },
-    {
-      label: T('O par que se traduz junto'),
-      text: T(
-        '{Mentre pregava, venne l’angelo} só é frase em italiano. Traduzir os dois verbos pelo mesmo tempo em português esconde a distinção que o italiano faz com convicção, e o leitor perde a noção de que algo interrompeu a cena.',
-      ),
-    },
+    { label: T('Chuva não tem «eu»'), text: T('Verbos de tempo só têm terceira pessoa: {piove} «chove», {pioveva} «chovia», {nevica} «neva».') },
   ],
   examples: [
-    { text: 'Mentra pregava, venne l’angelo.', gloss: T('Enquanto orava, veio o anjo.') },
-    { text: 'Pioveva quando siamo usciti.', gloss: T('Chovia quando saímos.') },
-    { text: 'Gesù camminava sul mare.', gloss: T('Jesus andava sobre o mar.') },
-    { text: 'I discepoli ebbero paura.', gloss: T('Os discípulos tiveram medo.') },
-    { text: 'Maria leggeva la Scrittura.', gloss: T('Maria lia as Escrituras.') },
-    { text: 'Le donne erano in giardino.', gloss: T('As mulheres estavam no jardim.') },
-    { text: 'Aveva venticinque anni.', gloss: T('Tinha vinte e cinco anos.') },
-    { text: 'Era la luce nel mondo.', gloss: T('A luz estava no mundo.') },
+    { text: 'Quando ero bambino, parlavo da bambino', gloss: T('Quando eu era menino, falava como menino.') },
+    { text: 'Egli stava dormendo sul guanciale a poppa', gloss: T('Ele estava dormindo sobre o travesseiro, na popa.') },
+    { text: 'Mentre pregavo, è arrivato mio fratello.', gloss: T('Enquanto eu orava, meu irmão chegou.') },
   ],
   tables: [
-    {
-      caption: T('Imperfetto di parlare'),
-      head: ['Persona', '-are', '-ere', '-ire', 'irregolari'],
-      rows: [
-        ['io', 'parlavo', 'credevo', 'finivo', 'ero, avevo'],
-        ['tu', 'parlavi', 'credevi', 'finivi', 'eri, avevi'],
-        ['lui/lei', 'parlava', 'credeva', 'finiva', 'era, aveva'],
-        ['noi', 'parlavamo', 'credevamo', 'finivamo', 'eravamo, avevamo'],
-        ['voi', 'parlavate', 'credevate', 'finivate', 'eravate, avevate'],
-        ['loro', 'parlavano', 'credevano', 'finivano', 'erano, avevano'],
-      ],
-    },
-    {
-      caption: T('Cena e fato'),
-      head: ['Frase', 'Imperfetto', 'Passato prossimo'],
-      rows: [
-        ['mentra pregava, venne l’angelo', 'pregava', 'venne'],
-        ['pioveva quando siamo usciti', 'pioveva', 'siamo usciti'],
-        ['la luce era nel mondo', 'era', '—'],
-        ['la luce fu creata', '—', 'fu'],
-      ],
-    },
+    { caption: T('O imperfetto'), head: [T('Pessoa'), 'parlare', 'essere', 'fare'], rows: [['io', 'parlavo', 'ero', 'facevo'], ['tu', 'parlavi', 'eri', 'facevi'], ['lui, lei', 'parlava', 'era', 'faceva'], ['noi', 'parlavamo', 'eravamo', 'facevamo'], ['voi', 'parlavate', 'eravate', 'facevate'], ['loro', 'parlavano', 'erano', 'facevano']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Todos os dias ele orava» é:'), options: [T('Ogni giorno pregava'), T('Ogni giorno prega'), T('Ogni giorno pregherà')], answer: 0, explanation: T('Hábito no passado pede {imperfetto}. {prega} é presente.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Mentre noi ___, pioveva» (leggere).'), answer: 'leggevamo', hint: T('«Nós», depois de «enquanto».'), explanation: T('{mentre} pede {imperfetto}: {legge-} + {-vamo}.') },
+    { kind: 'choose', prompt: T('Em {dormivo quando è arrivato}, qual ação é o fundo?'), options: [T('dormivo'), T('è arrivato'), T('nenhuma')], answer: 0, explanation: T('O {imperfetto} pinta o cenário; o {passato prossimo} traz o que aconteceu.') },
+    { kind: 'match', prompt: T('Ligue o presente ao imperfetto.'), pairs: [{ a: 'sono (io)', b: 'ero' }, { a: 'faccio', b: 'facevo' }, { a: 'dico', b: 'dicevo' }, { a: 'penso', b: 'pensavo' }], answer: [0, 1, 2, 3], explanation: T('{facevo} e {dicevo} usam o radical antigo de {fare} e {dire}.') },
   ],
 };

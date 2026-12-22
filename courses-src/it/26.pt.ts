@@ -3,189 +3,62 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 26,
   title: T('As conjunções'),
-  subtitle: T('ma, perché, benché, nonostante, così…che'),
-  section: T('Numerais, conjunções e gerúndio'),
-  body: C(`## Coordenação: {e}, {ma}, {eppure}
+  subtitle: T('ma, perché, benché, se'),
+  section: T('Números, conjunções e gerúndio'),
+  bibleRef: ['JHN.3.16-17', 'JHN.11.25'],
+  body: C(`Elas ligam palavras e frases. Algumas pedem {congiuntivo}.
 
-As coordenadas juntam duas orações do mesmo peso e não mudam o modo do verbo. {E} soma: «sono {andato} a Roma {e} ho visto {Marco}». {Ma}, {però} e {eppure} opõem: {sono andato a Roma, ma non ho visto Marco}; {però} é a versão falada de {ma}, e {eppure} é {ma} com um fio de surpresa a mais. {Ossia} substitui por uma explicação: «{Marco}, ossia {il} mio {fratello}». E {né…né} exclui: «{né} questo {né} quello».
+## Ligar e opor
 
-O verbo fica no indicativo em todas elas. Quem escreve {sono andato, ma non abbia visto} errou duas vezes.
+{e} «e», {o} «ou», {ma} «mas», {però} «porém», {quindi} e {dunque} «portanto». Antes de vogal igual, {e} costuma virar {ed}: {ed essi}.
 
-## Causa, finalidade e consequência
+## perché tem três usos
 
-A causa e a finalidade usam a mesma palavra em italiano: **{perché}**. O que as separa é o modo do verbo. Com o indicativo, {perché} é causa: «non uscì, {perché} pioveva». Com o congiuntivo, é finalidade: «esci presto, {perché} non ti bagni». Causa tem ainda {poiché}, {dato che}, {siccome}, {giacché}; finalidade tem ainda {affinché}.
+Pergunta: {perché piangi?} «por que choras?». Resposta: {perché ho paura} «porque tenho medo». E «para que», com {congiuntivo}: {perché il mondo sia salvato}.
 
-A consequência é simétrica e não aceita atalho: precisa dos dois lados. **{così}… {che}**, {tanto}… {che}, {così tanto}… {che}: «{così} forte {che} {non} si muove», «{tanto} amò {che} {diede} la {vita}». Um lado só não é consequência: é uma frase sem subordinada.
+## As que pedem congiuntivo
 
-## Concessão e condição, e {nonostante} virando substantivo
+{benché} e {sebbene} «embora», {affinché} «para que», {prima che} «antes que», {a meno che} «a não ser que»: {benché sia tardi} «embora seja tarde».
 
-A concessão admite três construções e uma delas é o oposto do português. **{Biché}** e {sebbene} pedem verbo no congiuntivo e vêm **depois** do que limitam: «{benché} {piova}, {usciamo}», «{sebbene} {fosse} {tardi}, {venne}». **{Nonostante}**, ao contrário, precede o **substantivo**, com artigo: «{nonostante la pioggia}», «{nonostante il pericolo}». Onde o português diz «apesar da chuva», o italiano diz literalmente «não-obstante a chuva». Quem escreve «nonostante piove» errou: {nonostante} nunca governa verbo.
+## Tempo e causa com indicativo
 
-A condição segue o português: **{se}**, {qualora}, {purché}, {se anche}, {qualora se}, {nel caso in cui} — todos com verbo no congiuntivo, menos quando a condição é real, em que o italiano aceita o indicativo.
+{quando} «quando», {mentre} «enquanto», {dopo che} «depois que», {poiché} «já que», {anche se} «mesmo que, ainda que».
 
-## Na Bíblia
+## Se
 
-Gv 3:16 contém quatro relações numa frase: «Dio ha {tanto} amato il mondo {che} ha dato il suo Figlio unigenito, {perché} chiunque crede in lui non perisca, {ma} abbia la vita eterna». {Tanto…che} é a consecutiva; {perché} com {abbia} no congiuntivo é a finalidade; {ma} coordena; e {chiunque} é o indefinido que faz de sujeito.
-
-Repare no que a tradução para português costuma fazer: {ma} vira «mas», e a frase continua com uma exigência. Em italiano a força é a mesma, e {ma abbia} é uma subordinativa no congiuntivo.
-
-## O que vem depois
-
-Classifique cada palavra pelo que vem depois dela: se vem substantivo com artigo, é {nonostante}; se vem verbo no congiuntivo, é subordinação; se vem verbo no indicativo e sentido de soma ou oposição, é coordenação. O que vem depois é o que diz o que a palavra é.`),
+Condição real: {se vieni, ti vedo}. Condição imaginada: {se venissi, ti vedrei} «se viesses, eu te veria», com {congiuntivo} imperfeito e {condizionale}.`),
   vocab: [
     V('e', 'e', 'e'),
     V('ma', 'ma', 'mas'),
     V('però', 'però', 'porém'),
-    V('eppure', 'eppure', 'e ainda assim'),
-    V('ossia', 'ossia', 'ou seja'),
-    V('perché', 'perché', 'porque / para que'),
-    V('poiché', 'poiché', 'já que'),
-    V('affinché', 'affinché', 'para que'),
-    V('così', 'così', 'tão'),
-    V('tanto', 'tanto', 'tanto'),
+    V('dunque', 'dunque', 'portanto'),
+    V('perché', 'perché', 'porque; por quê; para que'),
     V('benché', 'benché', 'embora'),
-    V('sebbene', 'sebbene', 'embora'),
-    V('nonostante', 'nonostante', 'apesar de'),
+    V('poiché', 'poiché', 'já que, pois'),
     V('se', 'se', 'se'),
-    V('qualora', 'qualora', 'caso se'),
-    V('purché', 'purché', 'desde que'),
-    V('pioggia', 'pioggia', 'chuva'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual construção está correta?'),
-    options: [
-      T('Nonostante piove, usciamo.'),
-      T('Nonostante la pioggia, usciamo.'),
-      T('Nonostante dalla pioggia, usciamo.'),
-      T('Nonostante che piove, usciamo.'),
-    ],
-    answer: 1,
-    hint: T('Nonostante precede o substantivo com artigo.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual frase usa perché como finalidade?'),
-      options: [
-        T('Non uscì perché pioveva.'),
-        T('Esci perché non ti bagni.'),
-        T('Poiché pioveva, restammo.'),
-        T('È tardi, quindi partiamo.'),
-      ],
-      answer: 1,
-      hint: T('No congiuntivo, perché é finalidade.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete a consecutiva: così forte ___ non si muove (que)'),
-      answer: 'che',
-      hint: T('A consecutiva precisa dos dois lados.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase usa benché corretamente?'),
-      options: [
-        T('Benché la pioggia, usciamo.'),
-        T('Benché piova, usciamo.'),
-        T('Benché piove, usciamo.'),
-        T('Benché di pioggia, usciamo.'),
-      ],
-      answer: 1,
-      hint: T('Biché vai com verbo no congiuntivo.'),
-    },
+    V('salvare', 'salvare', 'salvar'),
+    V('giudicare', 'giudicare', 'julgar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('E coordena e o verbo fica no indicativo: sono andato a Roma e ho visto Marco.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'Perché é causa no indicativo e finalidade no congiuntivo: perché pioveva / perché non ti bagni.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Nonostante precede o substantivo com artigo e nunca o verbo: nonostante la pioggia.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('La consecutiva precisa dos dois lados: così…che, tanto…che, così tanto…che.'),
-    },
-    {
-      n: '5',
-      text: T('Condição e finalidade com verbo próprio exigem o congiuntivo no italiano.'),
-    },
+    { n: '1', text: T('{benché}, {affinché}, {prima che} + {congiuntivo}.') },
+    { n: '2', text: T('{anche se} costuma ir com indicativo.') },
+    { n: '3', text: T('{perché} + {congiuntivo} = «para que»; + indicativo = «porque».') },
   ],
   notes: [
-    {
-      label: T('A mesma palavra, dois sentidos'),
-      text: T(
-        '{Perché} é causa e finalidade ao mesmo tempo, e o que separa as duas é o modo do verbo. O português resolve o problema com palavras distintas ({porque}, {para que}); o italiano resolveu com o congiuntivo, que o leitor de português só ativa quando a oração é negativa ou dubitativa.',
-      ),
-    },
-    {
-      label: T('Quando a subordinada vem primeiro'),
-      text: T(
-        'Em «{benché piovesse}, {andammo}», a subordinada ocupa o lugar do sujeito e o verbo principal fica no plural, concordando com o sujeito que vem depois. Quem escreve «benché piovesse, {andò}» traduziu do português palavra a palavra e produziu uma frase que o italiano não tem.',
-      ),
-    },
+    { label: T('O acento de perché'), text: T('{perché}, {poiché} e {né} levam acento agudo. {è} e {cioè} levam grave.') },
   ],
   examples: [
-    { text: 'Sono andato a Roma e ho visto Marco.', gloss: T('Fui a Roma e vi Marcos.') },
-    {
-      text: 'Sono andato a Roma, ma non ho visto Marco.',
-      gloss: T('Fui a Roma, mas não vi Marcos.'),
-    },
-    { text: 'Non uscì, perché pioveva.', gloss: T('Não saiu, porque chovia.') },
-    { text: 'Esci presto, perché non ti bagni.', gloss: T('Sai logo, para não te molhares.') },
-    { text: 'Così forte che non si muove.', gloss: T('Tão forte que não se move.') },
-    { text: 'Benché piova, usciamo.', gloss: T('Embora chova, saímos.') },
-    { text: 'Nonostante la pioggia, usciamo.', gloss: T('Apesar da chuva, saímos.') },
-    { text: 'Se vieni, avvisami.', gloss: T('Se vieres, avisa-me.') },
-    {
-      text: 'Dio ha tanto amato il mondo che ha dato il suo Figlio.',
-      gloss: T('Deus amou tanto o mundo que deu o seu Filho.'),
-    },
+    { text: 'ma perché il mondo sia salvato per mezzo di lui', gloss: T('Mas para que o mundo seja salvo por ele') },
+    { text: 'chi crede in me, anche se muore, vivrà', gloss: T('Quem crê em mim, ainda que morra, viverá.') },
+    { text: 'Benché sia stanco, prega.', gloss: T('Embora esteja cansado, ora.') },
   ],
   tables: [
-    {
-      caption: T('Coordenação'),
-      head: ['Congiunzione', 'Glossa', 'Esempio'],
-      rows: [
-        ['e', 'e', 'uno e uno'],
-        ['ma', 'ma', 'ma non'],
-        ['però', 'però', 'però non'],
-        ['eppure', 'eppure', 'eppure non'],
-        ['ossia', 'ossia', 'Marco, ossia mio fratello'],
-        ['né…né', 'né…né', 'né questo né quello'],
-      ],
-    },
-    {
-      caption: T('Subordinação'),
-      head: ['Relazione', 'Congiunzioni', 'Modo del verbo'],
-      rows: [
-        ['causa', 'perché, poiché, dato che, siccome', 'indicativo'],
-        ['finalità', 'affinché, perché', 'congiuntivo'],
-        ['conseguenza', 'così…che, tanto…che', 'indicativo'],
-        ['concessione', 'benché, sebbene, anche se', 'congiuntivo'],
-        ['condizione', 'se, qualora, purché, se anche', 'congiuntivo'],
-      ],
-    },
-    {
-      caption: T('O que vem depois da conjunção'),
-      head: ['Parola', 'Cosa viene dopo', 'Esempio'],
-      rows: [
-        ['nonostante', 'sostantivo con articolo', 'nonostante la pioggia'],
-        ['benché', 'verbo al congiuntivo', 'benché piova'],
-        ['sebbene', 'verbo al congiuntivo', 'sebbene fosse tardi'],
-        ['se', 'verbo al congiuntivo', 'se vieni'],
-        ['affinché', 'verbo al congiuntivo', 'affinché sappia'],
-      ],
-    },
+    { caption: T('Conjunção e modo'), head: [T('Conjunção'), T('Sentido'), T('Modo')], rows: [['benché', T('embora'), 'congiuntivo'], ['affinché', T('para que'), 'congiuntivo'], ['anche se', T('mesmo que'), T('indicativo')], ['poiché', T('já que'), T('indicativo')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Em {perché il mondo sia salvato}, {perché} é:'), options: [T('porque'), T('por quê?'), T('para que')], answer: 2, explanation: T('O {congiuntivo} {sia} mostra a finalidade.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Benché ___ tardi, prega» (essere).'), answer: 'sia', hint: T('{congiuntivo} presente.'), explanation: T('{benché} sempre pede {congiuntivo}.') },
+    { kind: 'choose', prompt: T('«Se viesses, eu te veria» é:'), options: [T('Se vieni, ti vedo'), T('Se verresti, ti vedrei'), T('Se venissi, ti vedrei')], answer: 2, explanation: T('A condição imaginada usa {congiuntivo} imperfeito depois de {se}, nunca {condizionale}.') },
+    { kind: 'match', prompt: T('Ligue a conjunção ao sentido.'), pairs: [{ a: 'ma', b: T('mas') }, { a: 'dunque', b: T('portanto') }, { a: 'prima che', b: T('antes que') }, { a: 'mentre', b: T('enquanto') }], answer: [0, 1, 2, 3], explanation: T('Das quatro, só {prima che} pede {congiuntivo}.') },
   ],
 };

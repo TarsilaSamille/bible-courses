@@ -2,158 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
-  title: T('Congiuntivo e pronomes'),
-  subtitle: T('che parli; Dio ti ama'),
+  title: T('O congiuntivo e os pronomes'),
+  subtitle: T('spero che venga; Dio ti ama'),
   section: T('O passado e a leitura'),
-  body: C(`## O congiuntivo não é só desejo
+  bibleRef: ['JHN.3.16', 'JHN.14.27'],
+  body: C(`O {congiuntivo} é o nosso subjuntivo: aparece depois de desejo, dúvida, opinião e finalidade.
 
-O congiuntivo italiano **não significa apenas** «subjetivo» ou «desejo». Ele aparece depois de emoção, {sono contento che tu vada}; depois de dúvida, {non credo che sia qui}; depois de ordem e exortação, {ti prego di venire}; e depois de conectores como {affinché} («para que»), {perché} («porque») e {sebbene} («embora»).
+## O presente
 
-A regra prática cabe numa linha: se a oração tem um sujeito diferente do sujeito principal, o congiuntivo é o normal. Em {voglio che tu vada}, quem quer é uma pessoa e quem vai é outra. Quando o sujeito é o mesmo, o italiano falado alterna entre indicativo e congiuntivo com mais liberdade do que a prescrição, e o falante não percebe a tensão entre os dois.
+{-are} dá {-i}: {che io parli}. {-ere} e {-ire} dão {-a}: {che io creda}, {che io dorma}, {che io finisca}. As três pessoas do singular são iguais, e por isso o pronome costuma aparecer. «Nós» é {-iamo} e «vós» é {-iate}.
 
-## A formação é mais fácil do que parece
+## Os irregulares
 
-O congiuntivo presente **troca a terminação final** do infinitivo pela terminação correspondente do presente: {parlare} → {parli}, {leggere} → {legga}, {finire} → {finisca}. Em relação ao presente indicativo, é o mesmo comutador; a diferença está nos irregulares, que também mudam: {essere} → {sia}, {avere} → {abbia}, {fare} → {faccia}, {andare} → {vada}, {dare} → {dia}, {sapere} → {sappia}.
+{sia} «seja», {abbia} «tenha», {faccia} «faça», {venga} «venha», {vada} «vá», {possa} «possa».
 
-É por isso que {so che lui è qui} (indicativo, certeza) se distingue de {so che lui sia qui} (congiuntivo, relato de outro). O substantivo é o mesmo; o que muda é o quanto o falante assume como verdade.
+## Quando usar
 
-## Os pronomes são poucos e grudam
+Depois de {spero che} «espero que», {credo che} «acho que», {voglio che} «quero que», {affinché} «para que». Em italiano até «acho que» pede subjuntivo: {credo che sia vero}. Mas {so che} «sei que» fica no indicativo, porque é certeza.
 
-Os pronomes simples são {mi}, {ti}, {si}, {lo}, {la}, {li}, {le}, {ci}, {vi}, {ne}. **Todos se põem antes do verbo**, e {lo}, {la}, {li}, {le} podem ir depois. Em {Dio ti ama}, o {ti} significa «a ti» e vem antes do verbo.
+## Pronomes de objeto
 
-O {si} reflexo merece atenção: {si} só é reflexo quando a ação recai sobre o sujeito. Em {lui si lava}, «ele se lava»; em {Maria si è vestita}, pode ser reflexo («Maria se vestiu») ou passivo («Maria foi vestida»). Quem fala sabe qual das duas coisas aconteceu, e a frase sozinha não diz.
-
-## Na Bíblia
-
-{Sia santificato il tuo nome}, do Pai-Nosso, é congiuntivo de desejo. A forma {è} ali seria erro: {è santificato il tuo nome} seria uma notícia sobre um fato consumado, e o versículo deixaria de ser um pedido. O mesmo vale para {Venga il tuo regno} e {Sia fatta la tua volontà}: os três pedidos centrais do Pai-Nosso estão no congiuntivo, e não é acaso, porque um pedido é por definição o que se quer e ainda não se tem.
-
-## O que ler
-
-Se a oração principal tem verbo de emoção, de dúvida ou de ordem, espere o congiuntivo. Se vir {sia}, {abbia}, {faccia}, {vada}, é congiuntivo; e se a frase for um desejo ou um relato, a tradução precisa disso. Se vir {so che} seguido de indicativo, não corrija: a certeza é afirmação, e afirmar é o oposto de supor.`),
+{mi}, {ti}, {lo}, {la}, {ci}, {vi}, {li}, {le} vêm antes do verbo conjugado: {Dio ti ama} «Deus te ama», {lo vedo} «eu o vejo».`),
   vocab: [
-    V('parli', 'parlare', 'fales (subj.)'),
-    V('sia', 'essere', 'seja (subj.)'),
-    V('abbia', 'avere', 'tenha (subj.)'),
-    V('vada', 'andare', 'vá (subj.)'),
-    V('venga', 'venire', 'venha (subj.)'),
-    V('ti', 'ti', 'a ti'),
-    V('ci', 'ci', 'a nós'),
-    V('ne', 'ne', 'disso/deles'),
-    V('che', 'che', 'que (conjunção)'),
+    V('sperare', 'sperare', 'esperar (ter esperança)'),
     V('affinché', 'affinché', 'para que'),
-    V('perché', 'perché', 'porque'),
-    V('sebbene', 'sebbene', 'embora'),
-    V('voglio', 'volere', 'quero'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete: Sia santificato ___ nome (teu)'),
-    answer: 'il tuo',
-    hint: T('Artigo + possessivo.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual frase usa corretamente o congiuntivo?'),
-      options: [
-        T('Spero che Dio ___ buono.'),
-        T('Spero che Dio è buono.'),
-        T('So che Dio ___ buono.'),
-        T('Penso che Dio va buono.'),
-      ],
-      answer: 0,
-      hint: T('Spero richiede congiuntivo.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete: Dio ___ ama (ti)'),
-      answer: 'ti',
-      hint: T('Pronome objeto.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual forma significa «tenha» no congiuntivo?'),
-      options: [T('ha'), T('abbia'), T('abbia avuto'), T('avrebbe')],
-      answer: 1,
-    },
+    V('sia', 'essere', 'seja'),
+    V('abbia', 'avere', 'tenha'),
+    V('venga', 'venire', 'venha'),
+    V('chiunque', 'chiunque', 'quem quer que'),
+    V('perire', 'perire', 'perecer'),
+    V('eterno', 'eterno', 'eterno'),
+    V('vedere', 'vedere', 'ver'),
+    V('cuore', 'cuore', 'coração'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Depois de emoção, dúvida, ordem ou finalidade o verbo vai no congiuntivo: {sono contento che tu vada}, {non credo che sia qui}.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Com sujeito diferente do principal o congiuntivo é o normal: {voglio che tu vada}.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'A formação troca a terminação final do infinitivo: {parlare} → {parli}, {leggere} → {legga}, {finire} → {finisca}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Os irregulares do congiuntivo são {sia}, {abbia}, {faccia}, {vada}, {dia} e {sappia}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{So che} fica no indicativo e {penso che} vai no congiuntivo: {so che è qui} contra {penso che sia qui}.',
-      ),
-    },
+    { n: '1', text: T('Desejo, opinião e finalidade + {che} = {congiuntivo}.') },
+    { n: '2', text: T('Certeza ({so che}) = indicativo.') },
+    { n: '3', text: T('Pronome de objeto antes do verbo conjugado.') },
   ],
   notes: [
-    {
-      label: T('O que muda com {che}'),
-      text: T(
-        'A diferença entre {so che lui è qui} e {so che lui sia qui} é o quanto o falante assume como verdade. No primeiro, {è} é afirmação; no segundo, {sia} é o que se pensa. A estrutura é a mesma, o verbo é que carrega o valor.',
-      ),
-    },
-    {
-      label: T('{Sia}, e não {è}'),
-      text: T(
-        '{Sia santificato il tuo nome} é congiuntivo de desejo. Se viesse {è santificato}, a frase seria uma constatação, e o pedido do Pai-Nosso viraria notícia. O mesmo argumento vale para {venga il tuo regno}.',
-      ),
-    },
+    { label: T('Mesmo sujeito'), text: T('Se quem quer e quem faz é a mesma pessoa, usa-se o infinitivo: {voglio venire} «quero vir». Com outra pessoa: {voglio che tu venga}.') },
   ],
   examples: [
-    { text: 'Non credo che sia qui.', gloss: T('Não acredito que esteja aqui.') },
-    { text: 'Spero che Dio sia buono.', gloss: T('Espero que Deus seja bom.') },
-    { text: 'Voglio che tu vada.', gloss: T('Quero que você vá.') },
-    { text: 'Ti prego di venire.', gloss: T('Peço que você venha.') },
-    { text: 'So che lui è qui.', gloss: T('Sei que ele está aqui.') },
-    { text: 'So che lui sia qui.', gloss: T('Sei que ele deveria estar aqui.') },
-    { text: 'Sia la tua volontà.', gloss: T('Seja a tua vontade.') },
-    { text: 'Dio ci ama.', gloss: T('Deus nos ama.') },
+    { text: 'affinché chiunque crede in lui non perisca, ma abbia vita eterna', gloss: T('Para que todo o que nele crê não pereça, mas tenha a vida eterna.') },
+    { text: 'Il vostro cuore non sia turbato', gloss: T('Não se perturbe o vosso coração.') },
+    { text: 'Spero che tu venga domani.', gloss: T('Espero que você venha amanhã.') },
   ],
   tables: [
-    {
-      caption: T('Presente del congiuntivo'),
-      head: ['Persona', '-are (parlare)', '-ere (leggere)', '-ire (finire)', 'irregolari'],
-      rows: [
-        ['io', 'parli', 'legga', 'finisca', 'sia'],
-        ['tu', 'parli', 'legga', 'finisci', 'abbia'],
-        ['lui/lei', 'parli', 'legga', 'finisca', 'vada, dia'],
-        ['noi', 'parliamo', 'leggiamo', 'finiamo', '—'],
-        ['voi', 'parliate', 'leggiate', 'finiate', '—'],
-        ['loro', 'parlino', 'leggano', 'finiscano', '—'],
-      ],
-    },
-    {
-      caption: T('O que provoca o congiuntivo'),
-      head: ['Frase', 'Verbo', 'Modo'],
-      rows: [
-        ['sono contento che tu vada', 'vada', 'congiuntivo'],
-        ['non credo che sia qui', 'sia', 'congiuntivo'],
-        ['affinché venga', 'venga', 'congiuntivo'],
-        ['ti prego di venire', 'venire', 'infinitivo'],
-        ['so che è qui', 'è', 'indicativo'],
-      ],
-    },
+    { caption: T('Congiuntivo presente'), head: [T('Pessoa'), 'parlare', 'credere', 'finire', 'essere', 'avere'], rows: [['che io, tu, lui', 'parli', 'creda', 'finisca', 'sia', 'abbia'], ['che noi', 'parliamo', 'crediamo', 'finiamo', 'siamo', 'abbiamo'], ['che voi', 'parliate', 'crediate', 'finiate', 'siate', 'abbiate'], ['che loro', 'parlino', 'credano', 'finiscano', 'siano', 'abbiano']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('Spero che Dio è con te'), T('Spero che Dio sia con te'), T('Spero che Dio essere con te')], answer: 1, explanation: T('{sperare che} pede {congiuntivo}. Com {so che} seria {è}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Dio ___ ama» («Deus nos ama»).'), answer: 'ci', hint: T('«Nos».'), explanation: T('{ci} é «nos» e vem antes do verbo.') },
+    { kind: 'choose', prompt: T('O {congiuntivo} de «que tu termines» é:'), options: [T('che tu finisci'), T('che tu finisca'), T('che tu finito')], answer: 1, explanation: T('As três pessoas do singular têm a mesma forma: {finisca}. {finisci} é indicativo.') },
+    { kind: 'match', prompt: T('Ligue o indicativo ao congiuntivo.'), pairs: [{ a: 'è', b: 'sia' }, { a: 'ha', b: 'abbia' }, { a: 'viene', b: 'venga' }, { a: 'fa', b: 'faccia' }], answer: [0, 1, 2, 3], explanation: T('São formas de «ele»; as da direita vêm depois de {che} com desejo ou dúvida.') },
   ],
 };

@@ -2,152 +2,55 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
-  title: T('Artículos y sustantivos'),
-  subtitle: T('género, número y artículo'),
+  title: T('Artículos y nombres'),
+  subtitle: T('il libro, la casa, l’amore'),
   section: T('El nombre y el verbo'),
-  body: C(`## Género, número y tres aciertos
+  bibleRef: ['JHN.1.1', 'JHN.14.6'],
+  body: C(`Todo nombre italiano es masculino o femenino, y el artículo muestra cuál. {il libro} «el libro» es masculino; {la casa} «la casa» es femenino.
 
-El sustantivo italiano tiene **género y número**, y el artículo definido concuerda con los dos, más una tercera cosa: **el sonido de la inicial**. Son tres decisiones en la misma palabra, y por eso el artículo italiano parece difícil. Compare {il libro}, {la casa}, {lo studente}, {i libri}, {le case}.
+## Las terminaciones
 
-**El plural sigue la letra** casi siempre: {-o} pasa a {-i} ({libro} → {libri}) y {-a} pasa a {-e} ({casa} → {case}). La complicación son los sustantivos en {-e}, que hacen {-i} en los dos géneros: {il re} → {i re}, {la parte} → {le parti}. Y hay los que no cambian nunca: {la foto} → {le foto}, {la mano} → {le mani}. Algunos son solo femeninos ({la mano}), otros solo masculinos ({il libro}), otros los dos ({il poeta} y {la poeta}). Esos se aprenden; no hay regla.
+En general, el nombre en {-o} es masculino y el nombre en {-a} es femenino. En {-e} puede ser cualquiera: {il pane} «el pan» es masculino, {la luce} «la luz» es femenino. Apréndelos con su artículo.
 
-Fíjate en el sentido contrario: {la mano} es femenino pese a la {-o}, y {il libro} es masculino. La terminación da la pista, el artículo da la certeza.
+## El plural
 
-## Lo y l’: manda el sonido
+La {-o} pasa a {-i}: {i libri}. La {-a} pasa a {-e}: {le case}. La {-e} pasa a {-i}: {le luci}. El italiano no pone {-s} en el plural.
 
-La letra inicial cambia el artículo masculino ante s + consonante, {z}, {gn} y {ps}: {lo studente}, {lo zelo}, {lo gnomo}, {lo psicologo}. Ante vocal el artículo masculino no tiene forma propia y se vuelve {l’}: {l’uomo}, {l’angelo}, {l’amore}. El femenino hace lo mismo: {l’amica}, {l’amore}, {l’isola}.
+## Ante vocal
 
-Esa doble serie explica los verbos con {l’}. No son una excepción: son la {a} de {avere} y la {e} de {essere} pegadas a un sustantivo que empieza por vocal, {l’uomo} y {l’angelo}. El português pega el artículo al nombre, {o homem}; el italiano pega la preposición, {a Dio} y {l’uomo}, y la {a} es la misma en los dos casos.
-
-## En la Biblia
-
-{In principio} (Jn 1:1) conserva el sentido griego de «al principio» (ἐν ἀρχῇ). Más adelante, {la Parola} será definida por el sentido griego de {Verbo} (ὁ λόγος), y no por el de «palabra hablada». Un traductor que reconoce las dos cosas en {Parola} no tiene que elegir entre ellas: la palabra italiana lleva el {logos} y lo dice a la vez.
-
-## Criterio de lectura
-
-Cuando veas un sustantivo italiano, deduce el género por la terminación y confírmalo con el artículo: si la palabra empieza por vocal o por s + consonante, el artículo es {l’} o {lo}, y el sonido cierra el diagnóstico. Cuando las dos pistas no coincidan, decide el contexto.`),
+{il}, {lo} y {la} cambian según el sonido que sigue. Ante vocal se usa {l’}: {l’amore} «el amor», masculino, y {l’acqua} «el agua», femenino. Ante s + consonante y ante z, el masculino usa {lo}: {lo spirito} «el espíritu».`),
   vocab: [
-    V('il', 'il', 'el'),
-    V('lo', 'lo', 'el (forma especial)'),
-    V('la', 'la', 'la'),
-    V('l’', 'l', 'el/la (ante vocal)'),
-    V('gli', 'gli', 'los (de lo, i)'),
     V('libro', 'libro', 'libro'),
-    V('parola', 'parola', 'palabra'),
+    V('casa', 'casa', 'casa'),
     V('pane', 'pane', 'pan'),
     V('luce', 'luce', 'luz'),
-    V('mano', 'mano', 'mano'),
-    V('re', 're', 'rey'),
-    V('foto', 'foto', 'foto'),
-    V('Dio', 'Dio', 'Dios'),
-    V('uomo', 'uomo', 'hombre'),
-    V('mondo', 'mondo', 'mundo'),
-    V('Parola', 'parola', 'Palabra (Logos)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es el plural de la parola?'),
-    options: [T('i paroli'), T('le parole'), T('gli parole'), T('la parole')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa: ___ studenti (o + estudiante masculino)'),
-      answer: 'gli',
-      hint: T('lo → gli'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué artículo precede a lo zaino?'),
-      options: [T('il'), T('lo'), T('la'), T('l’')],
-      answer: 1,
-    },
-    {
-      kind: 'fill',
-      prompt: T('Pásalo a plural: la luce → ___ luci'),
-      answer: 'le',
-      hint: T('La palabra luz es femenina.'),
-    },
+    V('amore', 'amore', 'amor'),
+    V('acqua', 'acqua', 'agua'),
+    V('spirito', 'spirito', 'espíritu'),
+    V('parola', 'parola', 'palabra'),
+    V('vita', 'vita', 'vida'),
+    V('via', 'via', 'camino'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El plural de {libro} es {libri} y el de {casa} es {case}: {-o} pasa a {-i} y {-a} pasa a {-e}.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Los sustantivos en {-e} hacen {-i} en los dos géneros: {il re} → {i re}, {la parte} → {le parti}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'La terminación no decide el género: {la mano} es femenino y {il libro} es masculino; el artículo desempata.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'El masculino ante s + consonante, {z}, {gn} o {ps} usa {lo}: {lo studente}, {lo zelo}, {lo gnomo}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Ante vocal el artículo se vuelve {l’}: {l’uomo} y {l’amica} son {l’} más sustantivo en los dos casos.',
-      ),
-    },
+    { n: '1', text: T('Nombre en {-o}: masculino. En {-a}: femenino. En {-e}: mira el artículo.') },
+    { n: '2', text: T('Plural: {-o} → {-i}, {-a} → {-e}, {-e} → {-i}.') },
+    { n: '3', text: T('Ante vocal, {l’} sirve para los dos géneros en singular.') },
   ],
   notes: [
-    {
-      label: T('El artículo y el nombre propio'),
-      text: T(
-        'El artículo definido {il} aparece con el nombre común ({il libro}) y desaparece del nombre propio conocido: {Dio}, {Gesù}, {Maria}. En {gli esseri umani}, {gli} es artículo y {umani} es sustantivo; el italiano lo escribe así porque en griego y hebreo la frase es al revés.',
-      ),
-    },
-    {
-      label: T('Las dos -o'),
-      text: T(
-        'Hay {-o} masculino ({il libro}, {il governo}, {il modo}) y {-o} femenino ({la mano}, {la foto}, {la moto}). Ninguno de los dos lados tiene regla: lo que lo decide es el artículo, y por eso ningún diccionario italiano deja que un sustantivo vaya sin él.',
-      ),
-    },
+    { label: T('Excepciones útiles'), text: T('{la mano} «la mano» es femenino y termina en {-o}. {il problema} es masculino y termina en {-a}.') },
   ],
   examples: [
-    { text: 'Il libro è la parola di Dio.', gloss: T('El libro es la Palabra de Dios.') },
-    { text: 'Lo studente legge le parole.', gloss: T('El estudiante lee las palabras.') },
-    { text: 'La mano dello studente.', gloss: T('La mano del estudiante.') },
-    { text: 'Gli esseri umani.', gloss: T('Los seres humanos.') },
-    { text: 'L’uomo e la donna.', gloss: T('El hombre y la mujer.') },
-    { text: 'Le case sono bianche.', gloss: T('Las casas son blancas.') },
-    { text: 'Lo zelo del giovane.', gloss: T('El celo del joven.') },
-    { text: 'In principio era la Parola.', gloss: T('En el principio era la Palabra.') },
+    { text: 'Io sono la via, la verità e la vita', gloss: T('Yo soy el camino, la verdad y la vida.') },
+    { text: 'La luce splende nelle tenebre', gloss: T('La luz brilla en las tinieblas.') },
+    { text: 'Il libro è nella casa.', gloss: T('El libro está en la casa.') },
   ],
   tables: [
-    {
-      caption: T('Artículos definidos'),
-      head: ['Singolare', 'Plurale', 'Forma'],
-      rows: [
-        ['il libro', 'i libri', 'maschile'],
-        ['lo studente', 'gli studenti', 's + consonante'],
-        ['la ragazza', 'le ragazze', 'femminile'],
-        ['l’uomo', 'gli uomini', 'davanti a vocale'],
-      ],
-    },
-    {
-      caption: T('Plural por terminación'),
-      head: ['Singolare', 'Plurale', 'Regola'],
-      rows: [
-        ['il libro', 'i libri', '-o → -i'],
-        ['la casa', 'le case', '-a → -e'],
-        ['il re', 'i re', '-e → -i'],
-        ['la parte', 'le parti', '-e → -i'],
-        ['la mano', 'le mani', '-o → -i'],
-        ['la foto', 'le foto', 'invariabile'],
-      ],
-    },
+    { caption: T('El artículo definido'), head: [T('Uso'), 'Singular', 'Plural'], rows: [[T('masculino'), 'il libro', 'i libri'], [T('masculino, s + consonante o z'), 'lo spirito', 'gli spiriti'], [T('masculino, vocal'), 'l’uomo', 'gli uomini'], [T('femenino'), 'la casa', 'le case'], [T('femenino, vocal'), 'l’acqua', 'le acque']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cuál es el plural de {la casa}?'), options: [T('la case'), T('le case'), T('i casi')], answer: 1, explanation: T('El artículo y el nombre cambian juntos: {la} pasa a {le}, y {-a} pasa a {-e}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon el artículo: «___ spirito» («el espíritu»).'), answer: 'lo', hint: T('Empieza con s + consonante.'), explanation: T('Ante s + consonante, el artículo masculino es {lo}.') },
+    { kind: 'choose', prompt: T('{l’amore} es:'), options: [T('femenino'), T('masculino'), T('plural')], answer: 1, explanation: T('{l’} no muestra el género. {amore} es masculino: {un amore}.') },
+    { kind: 'match', prompt: T('Une el singular con el plural.'), pairs: [{ a: 'il libro', b: 'i libri' }, { a: 'la luce', b: 'le luci' }, { a: 'lo spirito', b: 'gli spiriti' }, { a: 'la parola', b: 'le parole' }], answer: [0, 1, 2, 3], explanation: T('El plural se hace cambiando la vocal final, y el artículo acompaña.') },
   ],
 };

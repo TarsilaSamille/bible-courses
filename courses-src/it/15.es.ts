@@ -4,151 +4,63 @@ export default {
   id: 15,
   title: T('Discurso indirecto'),
   subtitle: T('disse che sarebbe venuto'),
-  section: T('La sintaxis y el sustantivo'),
-  body: C(`## Quien relata retrocede en el tiempo
+  section: T('La frase y el nombre'),
+  bibleRef: ['LUK.15.18-20'],
+  body: C(`Contar lo que alguien dijo cambia los tiempos, cuando el verbo de decir está en pasado.
 
-Cuando alguien reproduce algo que ocurrió antes, **los verbos retroceden**: el presente pasa a imperfecto, el futuro a condicional y el *passato prossimo* a *trapassato prossimo*. Esa es **la regla del discurso indirecto**, y en italiano no tiene excepción.
+## Si «dice» está en presente
 
-{Dice che viene} («dice que viene») se vuelve {disse che veniva}. {Dice che verrà} («dice que vendrá») se vuelve {disse che sarebbe venuto}. {Dice che è venuto} («dice que vino») se vuelve {disse che era venuto}. El condicional {sarebbe venuto} es lo que más intriga: es el futuro del punto de vista del narrador, y al relatarse pasa a condicional. Quien escribe «dijo que vendrá» falla el tiempo.
+No cambia nada: {dice che viene} «dice que viene».
 
-## Cuándo sobrevive el congiuntivo
+## Si está en pasado
 
-Si la oración original ya está en congiuntivo, por duda, finalidad o hipótesis, el discurso indirecto suele mantener el congiuntivo. Y a veces hay marca de aspecto: {disse che sarebbe venuto} puede ser «dijo que acaso vendría», porque {sarebbe} carga la duda que el narrador no confirma.
+El presente pasa a {imperfetto}: «{vengo}» → {disse che veniva}. El pasado pasa a {trapassato}, con {avevo} o {ero}: «{ho peccato}» → {disse che aveva peccato}. El futuro pasa a {condizionale} compuesto: «{verrò}» → {disse che sarebbe venuto}.
 
-El italiano tiene futuro compuesto ({vedrà}, {avrà visto}) y *trapassato*, y en el discurso indirecto los dos a veces convergen: {disse che sarebbe venuto} y {disse che era venuto} pueden convivir en la misma frase, con un matiz de tiempo distinto.
+El español dice «dijo que vendría», con una palabra. El italiano usa dos: {sarebbe venuto}.
 
-## Preguntas y órdenes en el discurso indirecto
+## Órdenes
 
-Las preguntas indirectas **conservan el orden de la pregunta directa**, sin inversión: {Dove abiti?} se vuelve {domandò dove abitasse}. Fíjate en {abitasse}, que sustituye al presente {abiti}. Y las órdenes pueden usar {di} más infinitivo: {ordinò di uscire}, «ordenó que saliera».
+Se usa {di} + infinitivo: {gli disse di venire} «le dijo que viniera».
 
-En ambos casos, lo que era pregunta u orden en la frase original se vuelve una oración declarativa: ya no hay signo de interrogación ni verbo principal en imperativo. Traducir {Dove abiti?} seguido de {domandò} como «¿Dónde vives? Preguntó» falla la estructura.
+## Preguntas
 
-## Criterio de lectura
+Con {se}: {chiese se era vero} «preguntó si era verdad». Las otras guardan su palabra: {dove}, {chi}, {perché}.
 
-Cada vez que veas {disse che} seguido de un verbo que no está en pasado, ve al pasado. Y si el verbo está en condicional, {sarebbe}, {avrebbe}, {potrebbe}, casi siempre es discurso indirecto: futuro relatado, o duda que el narrador deja abierta.`),
+## Las otras palabras
+
+{io} pasa a {lui} o {lei}, {oggi} pasa a {quel giorno}, {domani} pasa a {il giorno dopo}.`),
   vocab: [
     V('disse', 'dire', 'dijo'),
-    V('veniva', 'venire', 'venía'),
-    V('sarebbe venuto', 'venire', 'vendría'),
-    V('era venuto', 'venire', 'había venido'),
-    V('domandò', 'domandare', 'preguntó'),
-    V('di uscire', 'uscire', 'a salir'),
-    V('abitasse', 'abitare', 'viviera'),
-    V('ordinò', 'ordinare', 'ordenó'),
-    V('dica', 'dire', 'diga'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En discurso indirecto, ¿qué pasa con Dice che verrà?'),
-    options: [
-      T('Disse che verrà'),
-      T('Disse che sarebbe venuto'),
-      T('Disse che viene'),
-      T('Disse che venga'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Transforma: dice che è venuto → disse che ___ venuto'),
-      answer: 'era',
-      hint: T('Presente → trapassato prossimo.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cómo pasa Dove abiti? al discurso indirecto?'),
-      options: [T('Dove abiti?'), T('dove abitasse'), T('dove abiterai'), T('che abiti')],
-      answer: 1,
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa: Il maestro ordinò ___ uscire'),
-      answer: 'di',
-      hint: T('Orden + di + infinitivo.'),
-    },
+    V('chiese', 'chiedere', 'preguntó, pidió'),
+    V('rispondere', 'rispondere', 'responder'),
+    V('peccare', 'peccare', 'pecar'),
+    V('contro', 'contro', 'contra'),
+    V('oggi', 'oggi', 'hoy'),
+    V('giorno', 'giorno', 'día'),
+    V('dopo', 'dopo', 'después'),
+    V('degno', 'degno', 'digno'),
+    V('tornare', 'tornare', 'volver'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'En el discurso indirecto el presente pasa a imperfecto, el futuro a condicional y el *passato prossimo* a *trapassato prossimo*: {dice che viene} → {disse che veniva}.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{Disse che sarebbe venuto} es el futuro del punto de vista del narrador; escribir «dijo que vendrá» falla el tiempo.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Si la oración original ya está en congiuntivo, el discurso indirecto lo mantiene: {disse che sarebbe venuto} puede ser «dijo que acaso vendría».',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'La pregunta indirecta conserva el orden directo y usa el congiuntivo: {Dove abiti?} → {domandò dove abitasse}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'La orden indirecta usa {di} más infinitivo: {ordinò di uscire}, y el imperativo se vuelve declarativo.',
-      ),
-    },
+    { n: '1', text: T('Presente → {imperfetto}; pasado → {trapassato}.') },
+    { n: '2', text: T('Futuro → {condizionale} compuesto: {sarebbe venuto}, {avrebbe detto}.') },
+    { n: '3', text: T('Orden → {di} + infinitivo.') },
   ],
   notes: [
-    {
-      label: T('{Che cosa} o {se}'),
-      text: T(
-        'Una pregunta directa se vuelve indirecta con dos recursos: {che} para el sujeto, {so che viene}, y {se} para todo lo demás, {non so se viene}. El pronombre también sube: {lo} se vuelve {che lo}, en {so che lo vedo}.',
-      ),
-    },
-    {
-      label: T('{Sarebbe} puede ser duda'),
-      text: T(
-        'En el congiuntivo, {sarebbe} carga la duda que el narrador no confirma, y por eso muchas traducciones italianas escriben «disse che forse sarebbe venuto». El futuro relatado y el condicional de duda son la misma forma en italiano.',
-      ),
-    },
+    { label: T('El trapassato'), text: T('Es el pasado del pasado: {avevo parlato} «yo había hablado», {era venuto} «él había venido». El auxiliar va en {imperfetto}.') },
   ],
   examples: [
-    { text: 'Gesù disse: «Verrò».', gloss: T('Jesús dijo: «Vendré».') },
-    { text: 'Disse che veniva.', gloss: T('Dijo que venía.') },
-    { text: 'Disse che sarebbe venuto.', gloss: T('Dijo que vendría.') },
-    { text: 'Disse che era venuto.', gloss: T('Dijo que había venido.') },
-    {
-      text: 'Gli uomini dissero che sarebbe venuto.',
-      gloss: T('Los hombres dijeron que vendría.'),
-    },
-    { text: 'Domandò dove abitasse.', gloss: T('Preguntó dónde vivía.') },
-    { text: 'Ordinò di uscire.', gloss: T('Ordenó que salieran.') },
-    { text: 'Non so se viene.', gloss: T('No sé si viene.') },
+    { text: 'Io mi alzerò e andrò da mio padre', gloss: T('Me levantaré e iré a mi padre.') },
+    { text: 'Disse che sarebbe andato da suo padre.', gloss: T('Dijo que iría a su padre.') },
+    { text: 'padre, ho peccato contro il cielo e contro di te', gloss: T('Padre, he pecado contra el cielo y contra ti.') },
   ],
   tables: [
-    {
-      caption: T('Discurso directo e indirecto'),
-      head: ['Frase diretta', 'Frase indiretta'],
-      rows: [
-        ['dice che viene', 'disse che veniva'],
-        ['dice che verrà', 'disse che sarebbe venuto'],
-        ['dice che è venuto', 'disse che era venuto'],
-        ['Dove abiti?', 'domandò dove abitasse'],
-        ['Esci di qui', 'ordinò di uscire'],
-      ],
-    },
-    {
-      caption: T('Conector de la pregunta indirecta'),
-      head: ['Domanda', 'Nella indiretta'],
-      rows: [
-        ['so che viene', 'che (sujeito)'],
-        ['so se viene', 'se (todo o resto)'],
-        ['so chi viene', 'chi'],
-        ['so dove abita', 'dove'],
-        ['so quando arriva', 'quando'],
-      ],
-    },
+    { caption: T('De directo a indirecto'), head: [T('Él dijo…'), 'Disse che…'], rows: [['«Vengo»', 'veniva'], ['«Sono venuto»', 'era venuto'], ['«Verrò»', 'sarebbe venuto'], ['«Vieni!»', 'di venire']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Verrò» después de {disse che} queda:'), options: [T('sarebbe venuto'), T('è venuto'), T('venne')], answer: 0, explanation: T('El futuro visto desde el pasado es {condizionale} compuesto.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Gesù disse a Pietro ___ seguirlo» («Jesús dijo a Pedro que lo siguiera»).'), answer: 'di', hint: T('Orden contada, con infinitivo.'), explanation: T('La orden indirecta usa {di} + infinitivo.') },
+    { kind: 'choose', prompt: T('En {chiese se era vero}, {se} es:'), options: [T('«si», de pregunta'), T('«se», reflexivo'), T('«sí»')], answer: 0, explanation: T('Tras {chiedere}, {se} trae la pregunta de sí o no.') },
+    { kind: 'match', prompt: T('Une lo dicho con lo contado.'), pairs: [{ a: 'ho peccato', b: 'aveva peccato' }, { a: 'pecco', b: 'peccava' }, { a: 'peccherò', b: 'avrebbe peccato' }], answer: [0, 1, 2], explanation: T('Cada tiempo da un paso atrás.') },
   ],
 };

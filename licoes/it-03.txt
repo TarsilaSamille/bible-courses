@@ -1,0 +1,936 @@
+# O advérbio: como se forma | The adverb: how it is formed | El adverbio: cómo se forma
+~ lentamente, bene, male
+@ adv
+% JHN.8.31, JHN.21.15, 1CO.13.12
+<pt
+O advérbio diz como, quando ou quanto. Ele não muda com gênero nem número.
+
+## -mente
+
+Junta-se ao feminino do adjetivo: {lento} → {lentamente} «lentamente», {vero} → {veramente} «verdadeiramente». Adjetivo em {-e} recebe {-mente} direto: {dolce} → {dolcemente}. Se termina em {-le} ou {-re} depois de vogal, o {e} cai: {facile} → {facilmente}, {regolare} → {regolarmente}.
+
+## Os que têm forma própria
+
+{buono} «bom» → {bene} «bem». {cattivo} «mau» → {male} «mal». {migliore} «melhor» (adjetivo) → {meglio} «melhor» (advérbio). {peggiore} «pior» → {peggio}.
+
+## bene ou buono
+
+{buono} descreve um nome: {un buon pastore}. {bene} descreve um verbo: {canta bene}. {buono} encurta como o artigo {un}: {buon giorno}.
+
+## Comparar
+
+{più lentamente di} «mais devagar que», {meno} «menos», {così … come} «tão … como».
+>
+<en
+The adverb tells how, when or how much. It does not change for gender or number.
+
+## -mente
+
+It is added to the feminine of the adjective: {lento} → {lentamente} "slowly", {vero} → {veramente} "truly". An adjective in {-e} takes {-mente} directly: {dolce} → {dolcemente}. If it ends in {-le} or {-re} after a vowel, the {e} drops: {facile} → {facilmente}, {regolare} → {regolarmente}.
+
+## Those with their own form
+
+{buono} "good" → {bene} "well". {cattivo} "bad" → {male} "badly". {migliore} "better" (adjective) → {meglio} "better" (adverb). {peggiore} "worse" → {peggio}.
+
+## bene or buono
+
+{buono} describes a noun: {un buon pastore}. {bene} describes a verb: {canta bene}. {buono} shortens like the article {un}: {buon giorno}.
+
+## Comparing
+
+{più lentamente di} "more slowly than", {meno} "less", {così … come} "as … as".
+>
+<es
+El adverbio dice cómo, cuándo o cuánto. No cambia con el género ni con el número.
+
+## -mente
+
+Se une al femenino del adjetivo: {lento} → {lentamente} «lentamente», {vero} → {veramente} «verdaderamente». El adjetivo en {-e} recibe {-mente} directo: {dolce} → {dolcemente}. Si termina en {-le} o {-re} tras vocal, la {e} cae: {facile} → {facilmente}, {regolare} → {regolarmente}.
+
+## Los que tienen forma propia
+
+{buono} «bueno» → {bene} «bien». {cattivo} «malo» → {male} «mal». {migliore} «mejor» (adjetivo) → {meglio} «mejor» (adverbio). {peggiore} «peor» → {peggio}.
+
+## bene o buono
+
+{buono} describe un nombre: {un buon pastore}. {bene} describe un verbo: {canta bene}. {buono} se acorta como el artículo {un}: {buon giorno}.
+
+## Comparar
+
+{più lentamente di} «más despacio que», {meno} «menos», {così … come} «tan … como».
+>
+v bene: bem | well | bien
+v male: mal | badly | mal
+v meglio: melhor (advérbio) | better (adverb) | mejor (adverbio)
+v peggio: pior (advérbio) | worse (adverb) | peor (adverbio)
+v veramente: verdadeiramente | truly | verdaderamente
+v lentamente: lentamente | slowly | lentamente
+v facilmente: facilmente | easily | fácilmente
+v più: mais | more | más
+v meno: menos | less | menos
+v buono: bom | good | bueno
+r Feminino do adjetivo + {-mente}. | Feminine of the adjective + {-mente}. | Femenino del adjetivo + {-mente}.
+r {-le} e {-re} perdem o {e}: {facilmente}. | {-le} and {-re} lose the {e}: {facilmente}. | {-le} y {-re} pierden la {e}: {facilmente}.
+r {buono} com nome, {bene} com verbo. | {buono} with a noun, {bene} with a verb. | {buono} con nombre, {bene} con verbo.
+n Adjetivo como advérbio | Adjective as adverb | Adjetivo como adverbio :: Alguns adjetivos servem de advérbio sem mudar: {parlare piano} «falar baixo», {parlare forte} «falar alto». | Some adjectives serve as adverbs unchanged: {parlare piano} "speak softly", {parlare forte} "speak loudly". | Algunos adjetivos sirven de adverbio sin cambiar: {parlare piano} «hablar bajo», {parlare forte} «hablar alto».
+x siete veramente miei discepoli [JHN.8.31] :: Sois verdadeiramente meus discípulos. | You are truly my disciples. | Sois verdaderamente mis discípulos.
+x ma allora conoscerò pienamente [1CO.13.12] :: Mas então conhecerei plenamente. | But then I will know fully. | Pero entonces conoceré plenamente.
+x Maria canta bene, ma Anna canta meglio. :: Maria canta bem, mas Ana canta melhor. | Maria sings well, but Anna sings better. | María canta bien, pero Ana canta mejor.
+t Adjetivo e advérbio | Adjective and adverb | Adjetivo y adverbio
+h Adjetivo | Adjective | Adjetivo || Advérbio | Adverb | Adverbio || Sentido | Meaning | Sentido
+- buono || bene || bem | well | bien
+- cattivo || male || mal | badly | mal
+- migliore || meglio || melhor | better | mejor
+- vero || veramente || verdadeiramente | truly | verdaderamente
+- facile || facilmente || facilmente | easily | fácilmente
+? «Ele fala bem» é: | "He speaks well" is: | «Él habla bien» es: :: Parla bene ;; Parla buono ;; Parla buona :: Quem descreve o verbo é o advérbio {bene}. | The verb is described by the adverb {bene}. | Quien describe al verbo es el adverbio {bene}.
+_ Forme o advérbio de {vero}: ___ | Form the adverb of {vero}: ___ | Forma el adverbio de {vero}: ___ :: veramente :: Parte do feminino. | Start from the feminine. | Parte del femenino. :: {vero} → {vera} → {veramente}. | {vero} → {vera} → {veramente}. | {vero} → {vera} → {veramente}.
+? O advérbio de {facile} é: | The adverb of {facile} is: | El adverbio de {facile} es: :: facilmente ;; facilemente ;; facilamente :: Final {-le} depois de vogal perde o {e}. | The ending {-le} after a vowel loses its {e}. | El final {-le} tras vocal pierde la {e}.
+& Ligue o adjetivo ao advérbio. | Match the adjective with the adverb. | Une el adjetivo con el adverbio. :: buono = bene ;; cattivo = male ;; migliore = meglio ;; peggiore = peggio :: Os quatro são irregulares e muito usados. | All four are irregular and very common. | Los cuatro son irregulares y muy usados.
+
+# Onde fica o advérbio | Where the adverb goes | Dónde va el adverbio
+~ parla lentamente; ho già mangiato
+@ adv
+% JHN.11.26, PHP.4.4
+<pt
+O lugar do advérbio depende do tipo.
+
+## Modo: depois do verbo
+
+{parla lentamente} «fala devagar», {legge bene}. Se há objeto, o advérbio pode vir antes dele: {legge bene la lettera}.
+
+## Frequência e tempo curto
+
+{sempre} «sempre», {spesso} «muitas vezes», {già} «já», {ancora} «ainda», {mai} «nunca» vêm logo depois do verbo simples: {prega sempre}. No tempo composto, entram no meio: {ho già letto}, {è sempre venuto}.
+
+## Tempo exato
+
+{oggi}, {ieri} «ontem», {domani} abrem ou fecham a frase: {domani arrivo}, {arrivo domani}.
+
+## Quantidade
+
+{molto} e {troppo} vêm depois do verbo e antes do adjetivo: {lavora molto}, {molto buono}.
+
+## O sentido muda com o lugar
+
+{solo} «só» e {anche} «também» ficam antes daquilo a que se referem: {anche Pietro prega} «Pedro também ora»; {Pietro prega anche} fica sem sentido completo.
+>
+<en
+The place of the adverb depends on its type.
+
+## Manner: after the verb
+
+{parla lentamente} "speaks slowly", {legge bene}. With an object, the adverb can come before it: {legge bene la lettera}.
+
+## Frequency and short time words
+
+{sempre} "always", {spesso} "often", {già} "already", {ancora} "still", {mai} "never" come right after a simple verb: {prega sempre}. In a compound tense they go in the middle: {ho già letto}, {è sempre venuto}.
+
+## Exact time
+
+{oggi}, {ieri} "yesterday", {domani} open or close the sentence: {domani arrivo}, {arrivo domani}.
+
+## Quantity
+
+{molto} and {troppo} come after the verb and before the adjective: {lavora molto}, {molto buono}.
+
+## Meaning changes with place
+
+{solo} "only" and {anche} "also" stand before what they refer to: {anche Pietro prega} "Peter too prays"; {Pietro prega anche} feels unfinished.
+>
+<es
+El lugar del adverbio depende del tipo.
+
+## Modo: después del verbo
+
+{parla lentamente} «habla despacio», {legge bene}. Con objeto, el adverbio puede ir antes de él: {legge bene la lettera}.
+
+## Frecuencia y tiempo corto
+
+{sempre} «siempre», {spesso} «a menudo», {già} «ya», {ancora} «todavía», {mai} «nunca» van justo después del verbo simple: {prega sempre}. En el tiempo compuesto entran en medio: {ho già letto}, {è sempre venuto}.
+
+## Tiempo exacto
+
+{oggi}, {ieri} «ayer», {domani} abren o cierran la frase: {domani arrivo}, {arrivo domani}.
+
+## Cantidad
+
+{molto} y {troppo} van después del verbo y antes del adjetivo: {lavora molto}, {molto buono}.
+
+## El sentido cambia con el lugar
+
+{solo} «solo» y {anche} «también» van antes de aquello a lo que se refieren: {anche Pietro prega} «Pedro también ora»; {Pietro prega anche} queda incompleto.
+>
+v già: já | already | ya
+v ancora: ainda | still, yet | todavía
+v spesso: muitas vezes | often | a menudo
+v ieri: ontem | yesterday | ayer
+v solo: só | only | solo
+v anche: também | also | también
+v lavorare: trabalhar | to work | trabajar
+v rallegrarsi=rallegrare: alegrar-se | to rejoice | alegrarse
+v poi: depois, então | then | después, luego
+r Modo: depois do verbo. | Manner: after the verb. | Modo: después del verbo.
+r No tempo composto, {già}, {mai}, {sempre}, {ancora} ficam entre o auxiliar e o particípio. | In a compound tense, {già}, {mai}, {sempre}, {ancora} go between auxiliary and participle. | En el tiempo compuesto, {già}, {mai}, {sempre}, {ancora} van entre el auxiliar y el participio.
+r {anche} e {solo}: antes da palavra que destacam. | {anche} and {solo}: before the word they highlight. | {anche} y {solo}: antes de la palabra que destacan.
+n Ancora | Ancora | Ancora :: {ancora} é «ainda» e também «de novo, mais»: {ancora una volta} «mais uma vez». | {ancora} is "still" and also "again, more": {ancora una volta} "one more time". | {ancora} es «todavía» y también «otra vez, más»: {ancora una volta} «una vez más».
+x Rallegratevi sempre nel Signore [PHP.4.4] :: Alegrai-vos sempre no Senhor. | Rejoice in the Lord always. | Alegraos siempre en el Señor.
+x abbiate fede anche in me [JHN.14.1] :: Tende fé também em mim. | Have faith also in me. | Tened fe también en mí.
+x Ho già letto il Vangelo di Marco. :: Já li o Evangelho de Marcos. | I have already read the Gospel of Mark. | Ya leí el Evangelio de Marcos.
+t Lugar do advérbio | Place of the adverb | Lugar del adverbio
+h Tipo | Type | Tipo || Verbo simples | Simple verb | Verbo simple || Tempo composto | Compound tense | Tiempo compuesto
+- modo | manner | modo || parla bene || ha parlato bene
+- frequência | frequency | frecuencia || prega sempre || ha sempre pregato
+- tempo exato | exact time | tiempo exacto || arrivo domani || è arrivato ieri
+? «Já li» é: | "I have already read" is: | «Ya leí» es: :: Ho già letto ;; Già letto ho ;; Ho letto già io :: {già} entra entre o auxiliar e o particípio. | {già} goes between the auxiliary and the participle. | {già} entra entre el auxiliar y el participio.
+_ Complete: «Ha ___ pregato» («ele já orou»). | Fill in: "Ha ___ pregato" ("he has already prayed"). | Completa: «Ha ___ pregato» («él ya oró»). :: già :: Tem acento no fim. | It has a final accent. | Lleva acento al final. :: O advérbio de tempo curto fica no meio do tempo composto. | The short time adverb sits in the middle of the compound tense. | El adverbio de tiempo corto va en medio del tiempo compuesto.
+? «Pedro também ora» (não só João) é: | "Peter too prays" (not only John) is: | «Pedro también ora» (no solo Juan) es: :: Anche Pietro prega ;; Pietro anche prega sempre ;; Prega Pietro anche :: {anche} fica antes de quem é acrescentado. | {anche} stands before the one being added. | {anche} va antes de quien se añade.
+& Ligue o advérbio ao sentido. | Match the adverb with its meaning. | Une el adverbio con su sentido. :: ieri = ontem | yesterday | ayer ;; spesso = muitas vezes | often | a menudo ;; ancora = ainda | still | todavía ;; già = já | already | ya :: {ieri} marca o dia; os outros três ficam junto do verbo. | {ieri} marks the day; the other three stay next to the verb. | {ieri} marca el día; los otros tres van junto al verbo.
+
+# A negação | Negation | La negación
+~ non, mai, più, ancora, neanche
+@ adv
+% JHN.11.26, MRK.4.40, REV.21.4
+<pt
+{non} vem antes do verbo e dos pronomes que o acompanham: {non lo so} «não sei».
+
+## non e uma segunda palavra
+
+{non … mai} «nunca», {non … più} «não mais», {non … ancora} «ainda não», {non … niente} «nada», {non … nessuno} «ninguém»: {non parlo mai}, {non parlo più}.
+
+## No tempo composto
+
+{mai}, {più} e {ancora} ficam no meio: {non ho mai visto}. {nessuno} e {niente}, no fim: {non ho visto nessuno}.
+
+## Quando a palavra negativa abre a frase
+
+Cai o {non}: {nessuno viene}, {mai ho visto questo}.
+
+## Nem
+
+{né … né} «nem … nem»: {né oro né argento}. {neanche}, {nemmeno} e {neppure} são «nem mesmo, também não»: {neanch’io} «eu também não». Com o verbo depois, dispensam o {non}: {neanch’io voglio}.
+
+## No
+
+{no} é a resposta. {non} acompanha o verbo.
+>
+<en
+{non} comes before the verb and the pronouns that go with it: {non lo so} "I do not know".
+
+## non and a second word
+
+{non … mai} "never", {non … più} "no longer", {non … ancora} "not yet", {non … niente} "nothing", {non … nessuno} "no one": {non parlo mai}, {non parlo più}.
+
+## In a compound tense
+
+{mai}, {più} and {ancora} go in the middle: {non ho mai visto}. {nessuno} and {niente}, at the end: {non ho visto nessuno}.
+
+## When the negative word opens the sentence
+
+{non} drops: {nessuno viene}, {mai ho visto questo}.
+
+## Neither, nor
+
+{né … né} "neither … nor": {né oro né argento}. {neanche}, {nemmeno} and {neppure} are "not even, neither": {neanch’io} "me neither". With the verb after them they do without {non}: {neanch’io voglio}.
+
+## No
+
+{no} is the answer. {non} goes with the verb.
+>
+<es
+{non} va antes del verbo y de los pronombres que lo acompañan: {non lo so} «no lo sé».
+
+## non y una segunda palabra
+
+{non … mai} «nunca», {non … più} «ya no», {non … ancora} «todavía no», {non … niente} «nada», {non … nessuno} «nadie»: {non parlo mai}, {non parlo più}.
+
+## En el tiempo compuesto
+
+{mai}, {più} y {ancora} van en medio: {non ho mai visto}. {nessuno} y {niente}, al final: {non ho visto nessuno}.
+
+## Cuando la palabra negativa abre la frase
+
+Cae {non}: {nessuno viene}, {mai ho visto questo}.
+
+## Ni
+
+{né … né} «ni … ni»: {né oro né argento}. {neanche}, {nemmeno} y {neppure} son «ni siquiera, tampoco»: {neanch’io} «yo tampoco». Con el verbo detrás prescinden de {non}: {neanch’io voglio}.
+
+## No
+
+{no} es la respuesta. {non} acompaña al verbo.
+>
+v non: não (com verbo) | not | no (con verbo)
+v no: não (resposta) | no | no (respuesta)
+v mai: nunca | never | nunca
+v né: nem | nor | ni
+v neanche: nem, também não | not even, neither | ni siquiera, tampoco
+v morire: morrer | to die | morir
+v fede: fé | faith | fe
+v dolore: dor | pain | dolor
+v argento: prata | silver | plata
+r {non} + pronome + verbo: {non lo so}. | {non} + pronoun + verb: {non lo so}. | {non} + pronombre + verbo: {non lo so}.
+r {non} + verbo + {mai}, {più}, {ancora}. | {non} + verb + {mai}, {più}, {ancora}. | {non} + verbo + {mai}, {più}, {ancora}.
+r Palavra negativa antes do verbo: sem {non}. | Negative word before the verb: no {non}. | Palabra negativa antes del verbo: sin {non}.
+n Mai sem non | Mai without non | Mai sin non :: Em pergunta, {mai} sozinho é «alguma vez»: {sei mai stato a Roma?} «já estiveste em Roma?». | In a question, {mai} alone is "ever": {sei mai stato a Roma?} "have you ever been to Rome?". | En una pregunta, {mai} solo es «alguna vez»: {sei mai stato a Roma?} «¿has estado alguna vez en Roma?».
+x e chiunque vive e crede in me, non morirà mai [JHN.11.26] :: E todo o que vive e crê em mim nunca morrerá. | And everyone who lives and believes in me will never die. | Y todo el que vive y cree en mí no morirá jamás.
+x Non avete ancora fede? [MRK.4.40] :: Ainda não tendes fé? | Have you still no faith? | ¿Aún no tenéis fe?
+x e non ci sarà più la morte [REV.21.4] :: E não haverá mais morte. | And there will be no more death. | Y ya no habrá muerte.
+t Pares de negação | Negative pairs | Pares de negación
+h Par | Pair | Par || Sentido | Meaning | Sentido || Exemplo | Example | Ejemplo
+- non … mai || nunca | never | nunca || non dormo mai
+- non … più || não mais | no longer | ya no || non dormo più
+- non … ancora || ainda não | not yet | todavía no || non dormo ancora
+- non … nessuno || ninguém | no one | nadie || non vedo nessuno
+? «Não falo mais» é: | "I no longer speak" is: | «Ya no hablo» es: :: Non parlo più ;; Non parlo mai ;; Non parlo ancora :: {più} encerra o que antes acontecia. {mai} é «nunca». | {più} ends what used to happen. {mai} is "never". | {più} cierra lo que antes ocurría. {mai} es «nunca».
+_ Complete: «Non ho ___ visto Roma» («nunca vi Roma»). | Fill in: "Non ho ___ visto Roma" ("I have never seen Rome"). | Completa: «Non ho ___ visto Roma» («nunca he visto Roma»). :: mai :: Entre o auxiliar e o particípio. | Between auxiliary and participle. | Entre el auxiliar y el participio. :: {non … mai} é «nunca», e {mai} fica no meio do tempo composto. | {non … mai} is "never", and {mai} sits in the middle of the compound tense. | {non … mai} es «nunca», y {mai} va en medio del tiempo compuesto.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Neanch’io voglio ;; Neanch’io non voglio ;; Non neanch’io voglio :: Antes do verbo, {neanche} já nega sozinho. | Before the verb, {neanche} already negates on its own. | Antes del verbo, {neanche} ya niega solo.
+& Ligue a frase ao sentido. | Match the sentence with its meaning. | Une la frase con su sentido. :: non dorme mai = nunca dorme | he never sleeps | nunca duerme ;; non dorme più = não dorme mais | he no longer sleeps | ya no duerme ;; non dorme ancora = ainda não dorme | he is not asleep yet | todavía no duerme :: Só a segunda palavra muda, e com ela o sentido. | Only the second word changes, and the meaning with it. | Solo cambia la segunda palabra, y con ella el sentido.
+
+# Os números | Numbers | Los números
+~ uno, undici, ventuno, quarantesimo
+@ num
+% GEN.1.5, LUK.1.26, JHN.21.16-17
+<pt
+De 1 a 10: {uno}, {due}, {tre}, {quattro}, {cinque}, {sei}, {sette}, {otto}, {nove}, {dieci}.
+
+## De 11 a 19
+
+{undici}, {dodici}, {tredici}, {quattordici}, {quindici}, {sedici}, {diciassette}, {diciotto}, {diciannove}. A partir de 17 o dez passa para a frente.
+
+## As dezenas
+
+{venti}, {trenta}, {quaranta}, {cinquanta}, {sessanta}, {settanta}, {ottanta}, {novanta}. Tudo se escreve junto. Antes de {uno} e {otto} cai a vogal: {ventuno}, {ventotto}. {tre} no fim ganha acento: {ventitré}.
+
+## Cem e mil
+
+{cento} não muda: {duecento}. {mille} vira {mila}: {duemila}.
+
+## Ordinais
+
+{primo}, {secondo}, {terzo}, {quarto}, {quinto}, {sesto}, {settimo}, {ottavo}, {nono}, {decimo}. De 11 em diante, em geral, tira-se a vogal final e põe-se {-esimo}: {undicesimo}, {quarantesimo}. Concordam com o nome: {la prima volta}.
+>
+<en
+From 1 to 10: {uno}, {due}, {tre}, {quattro}, {cinque}, {sei}, {sette}, {otto}, {nove}, {dieci}.
+
+## From 11 to 19
+
+{undici}, {dodici}, {tredici}, {quattordici}, {quindici}, {sedici}, {diciassette}, {diciotto}, {diciannove}. From 17 on, the ten moves to the front.
+
+## The tens
+
+{venti}, {trenta}, {quaranta}, {cinquanta}, {sessanta}, {settanta}, {ottanta}, {novanta}. Everything is written as one word. Before {uno} and {otto} the vowel drops: {ventuno}, {ventotto}. A final {tre} gains an accent: {ventitré}.
+
+## Hundred and thousand
+
+{cento} does not change: {duecento}. {mille} becomes {mila}: {duemila}.
+
+## Ordinals
+
+{primo}, {secondo}, {terzo}, {quarto}, {quinto}, {sesto}, {settimo}, {ottavo}, {nono}, {decimo}. From 11 on, as a rule, take off the final vowel and add {-esimo}: {undicesimo}, {quarantesimo}. They agree with the noun: {la prima volta}.
+>
+<es
+Del 1 al 10: {uno}, {due}, {tre}, {quattro}, {cinque}, {sei}, {sette}, {otto}, {nove}, {dieci}.
+
+## Del 11 al 19
+
+{undici}, {dodici}, {tredici}, {quattordici}, {quindici}, {sedici}, {diciassette}, {diciotto}, {diciannove}. Desde el 17 el diez pasa delante.
+
+## Las decenas
+
+{venti}, {trenta}, {quaranta}, {cinquanta}, {sessanta}, {settanta}, {ottanta}, {novanta}. Todo se escribe junto. Ante {uno} y {otto} cae la vocal: {ventuno}, {ventotto}. {tre} al final gana acento: {ventitré}.
+
+## Cien y mil
+
+{cento} no cambia: {duecento}. {mille} pasa a {mila}: {duemila}.
+
+## Ordinales
+
+{primo}, {secondo}, {terzo}, {quarto}, {quinto}, {sesto}, {settimo}, {ottavo}, {nono}, {decimo}. Del 11 en adelante, en general, se quita la vocal final y se pone {-esimo}: {undicesimo}, {quarantesimo}. Concuerdan con el nombre: {la prima volta}.
+>
+v tre: três | three | tres
+v sette: sete | seven | siete
+v dodici: doze | twelve | doce
+v quindici: quinze | fifteen | quince
+v venti: vinte | twenty | veinte
+v cento: cem | hundred | cien
+v mille: mil | thousand | mil
+v primo: primeiro | first | primero
+v secondo: segundo | second | segundo
+v volta: vez | time (occasion) | vez
+r Números se escrevem juntos: {trentadue}. | Numbers are written as one word: {trentadue}. | Los números se escriben juntos: {trentadue}.
+r {ventuno}, {ventotto}: a vogal da dezena cai. | {ventuno}, {ventotto}: the vowel of the ten drops. | {ventuno}, {ventotto}: cae la vocal de la decena.
+r {mille} no singular, {-mila} no plural. | {mille} in the singular, {-mila} in the plural. | {mille} en singular, {-mila} en plural.
+n Horas e datas | Hours and dates | Horas y fechas :: {sono le tre} «são três horas», {è l’una} «é uma hora». Na data só o dia 1 é ordinal: {il primo maggio}, {il due maggio}. | {sono le tre} "it is three o'clock", {è l’una} "it is one o'clock". In dates only the 1st is ordinal: {il primo maggio}, {il due maggio}. | {sono le tre} «son las tres», {è l’una} «es la una». En la fecha solo el día 1 es ordinal: {il primo maggio}, {il due maggio}.
+x Fu sera, poi fu mattina: primo giorno. [GEN.1.5] :: Foi tarde, depois foi manhã: primeiro dia. | There was evening, then there was morning: the first day. | Fue la tarde, luego fue la mañana: primer día.
+x Al sesto mese, l’angelo Gabriele fu mandato da Dio [LUK.1.26] :: No sexto mês, o anjo Gabriel foi enviado por Deus. | In the sixth month the angel Gabriel was sent by God. | Al sexto mes, el ángel Gabriel fue enviado por Dios.
+x Gli disse la terza volta [JHN.21.17] :: Disse-lhe pela terceira vez | He said to him the third time | Le dijo la tercera vez
+t Números que enganam | Tricky numbers | Números engañosos
+h Número | Number | Número || Italiano | Italian | Italiano
+- 11 || undici
+- 15 || quindici
+- 17 || diciassette
+- 21 || ventuno
+- 28 || ventotto
+- 2000 || duemila
+? 15 em italiano é: | 15 in Italian is: | 15 en italiano es: :: quindici ;; quindice ;; cinquedici :: De 11 a 16 o final é {-dici}. | From 11 to 16 the ending is {-dici}. | Del 11 al 16 el final es {-dici}.
+_ Escreva 21 por extenso: ___ | Write 21 in words: ___ | Escribe 21 en letras: ___ :: ventuno :: Uma vogal cai. | One vowel drops. | Cae una vocal. :: {venti} + {uno}: o {i} cai antes de vogal. | {venti} + {uno}: the {i} drops before a vowel. | {venti} + {uno}: la {i} cae ante vocal.
+? «A segunda carta» é: | "The second letter" is: | «La segunda carta» es: :: la seconda lettera ;; la secondo lettera ;; la due lettera :: O ordinal concorda com {lettera}, feminino. | The ordinal agrees with {lettera}, feminine. | El ordinal concuerda con {lettera}, femenino.
+& Ligue o número ao ordinal. | Match the number with the ordinal. | Une el número con el ordinal. :: tre = terzo ;; sei = sesto ;; nove = nono ;; quaranta = quarantesimo :: Até dez, cada um tem sua forma; depois vem {-esimo}. | Up to ten each has its own form; after that comes {-esimo}. | Hasta diez, cada uno tiene su forma; después viene {-esimo}.
+
+# As conjunções | Conjunctions | Las conjunciones
+~ ma, perché, benché, se
+@ num
+% JHN.3.16-17, JHN.11.25
+<pt
+Elas ligam palavras e frases. Algumas pedem {congiuntivo}.
+
+## Ligar e opor
+
+{e} «e», {o} «ou», {ma} «mas», {però} «porém», {quindi} e {dunque} «portanto». Antes de vogal igual, {e} costuma virar {ed}: {ed essi}.
+
+## perché tem três usos
+
+Pergunta: {perché piangi?} «por que choras?». Resposta: {perché ho paura} «porque tenho medo». E «para que», com {congiuntivo}: {perché il mondo sia salvato}.
+
+## As que pedem congiuntivo
+
+{benché} e {sebbene} «embora», {affinché} «para que», {prima che} «antes que», {a meno che} «a não ser que»: {benché sia tardi} «embora seja tarde».
+
+## Tempo e causa com indicativo
+
+{quando} «quando», {mentre} «enquanto», {dopo che} «depois que», {poiché} «já que», {anche se} «mesmo que, ainda que».
+
+## Se
+
+Condição real: {se vieni, ti vedo}. Condição imaginada: {se venissi, ti vedrei} «se viesses, eu te veria», com {congiuntivo} imperfeito e {condizionale}.
+>
+<en
+They link words and sentences. Some call for the {congiuntivo}.
+
+## Joining and contrasting
+
+{e} "and", {o} "or", {ma} "but", {però} "however", {quindi} and {dunque} "therefore". Before the same vowel, {e} often becomes {ed}: {ed essi}.
+
+## perché has three uses
+
+Question: {perché piangi?} "why are you crying?". Answer: {perché ho paura} "because I am afraid". And "so that", with the {congiuntivo}: {perché il mondo sia salvato}.
+
+## Those that take the congiuntivo
+
+{benché} and {sebbene} "although", {affinché} "so that", {prima che} "before", {a meno che} "unless": {benché sia tardi} "although it is late".
+
+## Time and cause with the indicative
+
+{quando} "when", {mentre} "while", {dopo che} "after", {poiché} "since", {anche se} "even if, even though".
+
+## If
+
+A real condition: {se vieni, ti vedo}. An imagined one: {se venissi, ti vedrei} "if you came, I would see you", with imperfect {congiuntivo} and {condizionale}.
+>
+<es
+Unen palabras y frases. Algunas piden {congiuntivo}.
+
+## Unir y oponer
+
+{e} «y», {o} «o», {ma} «pero», {però} «sin embargo», {quindi} y {dunque} «por tanto». Ante la misma vocal, {e} suele pasar a {ed}: {ed essi}.
+
+## perché tiene tres usos
+
+Pregunta: {perché piangi?} «¿por qué lloras?». Respuesta: {perché ho paura} «porque tengo miedo». Y «para que», con {congiuntivo}: {perché il mondo sia salvato}.
+
+## Las que piden congiuntivo
+
+{benché} y {sebbene} «aunque», {affinché} «para que», {prima che} «antes de que», {a meno che} «a no ser que»: {benché sia tardi} «aunque sea tarde».
+
+## Tiempo y causa con indicativo
+
+{quando} «cuando», {mentre} «mientras», {dopo che} «después de que», {poiché} «ya que», {anche se} «aunque, incluso si».
+
+## Si
+
+Condición real: {se vieni, ti vedo}. Condición imaginada: {se venissi, ti vedrei} «si vinieras, te vería», con {congiuntivo} imperfecto y {condizionale}.
+>
+v e: e | and | y
+v ma: mas | but | pero
+v però: porém | however | sin embargo
+v dunque: portanto | therefore | por tanto
+v perché: porque; por quê; para que | because; why; so that | porque; por qué; para que
+v benché: embora | although | aunque
+v poiché: já que, pois | since, for | ya que, pues
+v se: se | if | si
+v salvare: salvar | to save | salvar
+v giudicare: julgar | to judge | juzgar
+r {benché}, {affinché}, {prima che} + {congiuntivo}. | {benché}, {affinché}, {prima che} + {congiuntivo}. | {benché}, {affinché}, {prima che} + {congiuntivo}.
+r {anche se} costuma ir com indicativo. | {anche se} usually goes with the indicative. | {anche se} suele ir con indicativo.
+r {perché} + {congiuntivo} = «para que»; + indicativo = «porque». | {perché} + {congiuntivo} = "so that"; + indicative = "because". | {perché} + {congiuntivo} = «para que»; + indicativo = «porque».
+n O acento de perché | The accent of perché | El acento de perché :: {perché}, {poiché} e {né} levam acento agudo. {è} e {cioè} levam grave. | {perché}, {poiché} and {né} take an acute accent. {è} and {cioè} take a grave one. | {perché}, {poiché} y {né} llevan acento agudo. {è} y {cioè} llevan grave.
+x ma perché il mondo sia salvato per mezzo di lui [JHN.3.17] :: Mas para que o mundo seja salvo por ele | but so that the world may be saved through him | sino para que el mundo sea salvo por él
+x chi crede in me, anche se muore, vivrà [JHN.11.25] :: Quem crê em mim, ainda que morra, viverá. | Whoever believes in me, even if he dies, will live. | El que cree en mí, aunque muera, vivirá.
+x Benché sia stanco, prega. :: Embora esteja cansado, ora. | Although he is tired, he prays. | Aunque está cansado, ora.
+t Conjunção e modo | Conjunction and mood | Conjunción y modo
+h Conjunção | Conjunction | Conjunción || Sentido | Meaning | Sentido || Modo | Mood | Modo
+- benché || embora | although | aunque || congiuntivo
+- affinché || para que | so that | para que || congiuntivo
+- anche se || mesmo que | even if | aunque || indicativo | indicative | indicativo
+- poiché || já que | since | ya que || indicativo | indicative | indicativo
+? Em {perché il mondo sia salvato}, {perché} é: | In {perché il mondo sia salvato}, {perché} is: | En {perché il mondo sia salvato}, {perché} es: :: para que | so that | para que ;; porque | because | porque ;; por quê? | why? | ¿por qué? :: O {congiuntivo} {sia} mostra a finalidade. | The {congiuntivo} {sia} shows purpose. | El {congiuntivo} {sia} muestra la finalidad.
+_ Complete: «Benché ___ tardi, prega» (essere). | Fill in: "Benché ___ tardi, prega" (essere). | Completa: «Benché ___ tardi, prega» (essere). :: sia :: {congiuntivo} presente. | Present {congiuntivo}. | {congiuntivo} presente. :: {benché} sempre pede {congiuntivo}. | {benché} always takes the {congiuntivo}. | {benché} siempre pide {congiuntivo}.
+? «Se viesses, eu te veria» é: | "If you came, I would see you" is: | «Si vinieras, te vería» es: :: Se venissi, ti vedrei ;; Se vieni, ti vedo ;; Se verresti, ti vedrei :: A condição imaginada usa {congiuntivo} imperfeito depois de {se}, nunca {condizionale}. | An imagined condition uses the imperfect {congiuntivo} after {se}, never the {condizionale}. | La condición imaginada usa {congiuntivo} imperfecto tras {se}, nunca {condizionale}.
+& Ligue a conjunção ao sentido. | Match the conjunction with its meaning. | Une la conjunción con su sentido. :: ma = mas | but | pero ;; dunque = portanto | therefore | por tanto ;; prima che = antes que | before | antes de que ;; mentre = enquanto | while | mientras :: Das quatro, só {prima che} pede {congiuntivo}. | Of the four, only {prima che} takes the {congiuntivo}. | De las cuatro, solo {prima che} pide {congiuntivo}.
+
+# Gerúndio e particípio | Gerund and participle | Gerundio y participio
+~ parlando, avendo detto, detto questo
+@ num
+% LUK.15.13, MRK.4.36, MRK.4.39
+<pt
+São formas sem pessoa. Elas encurtam a frase e aparecem muito na narrativa bíblica.
+
+## O gerúndio
+
+{-are} dá {-ando}: {parlando}. {-ere} e {-ire} dão {-endo}: {leggendo}, {dormendo}. Irregulares: {facendo}, {dicendo}, {bevendo}. Diz como, quando ou por quê: {vivendo dissolutamente}.
+
+## O gerúndio composto
+
+{avendo detto} «tendo dito», {essendo venuto} «tendo vindo»: a ação que vem antes.
+
+## stare + gerúndio
+
+{sto leggendo} «estou lendo»: agora mesmo. Os pronomes podem ir antes, {lo sto leggendo}, ou no fim, {sto leggendolo}.
+
+## O particípio absoluto
+
+O particípio sozinho resume uma ação acabada: {detto questo} «dito isso», {congedata la folla} «despedida a multidão». Ele concorda com o nome: {folla} é feminino, {congedata}.
+
+## O pronome no fim
+
+{svegliatosi} «tendo acordado» = {svegliato} + {si}.
+>
+<en
+These forms have no person. They shorten the sentence and are frequent in Bible narrative.
+
+## The gerund
+
+{-are} gives {-ando}: {parlando}. {-ere} and {-ire} give {-endo}: {leggendo}, {dormendo}. Irregular: {facendo}, {dicendo}, {bevendo}. It tells how, when or why: {vivendo dissolutamente}.
+
+## The compound gerund
+
+{avendo detto} "having said", {essendo venuto} "having come": the action that comes first.
+
+## stare + gerund
+
+{sto leggendo} "I am reading": right now. Pronouns can go before, {lo sto leggendo}, or at the end, {sto leggendolo}.
+
+## The absolute participle
+
+The participle alone sums up a finished action: {detto questo} "this said", {congedata la folla} "the crowd dismissed". It agrees with the noun: {folla} is feminine, {congedata}.
+
+## The pronoun at the end
+
+{svegliatosi} "having woken up" = {svegliato} + {si}.
+>
+<es
+Son formas sin persona. Acortan la frase y aparecen mucho en la narración bíblica.
+
+## El gerundio
+
+{-are} da {-ando}: {parlando}. {-ere} e {-ire} dan {-endo}: {leggendo}, {dormendo}. Irregulares: {facendo}, {dicendo}, {bevendo}. Dice cómo, cuándo o por qué: {vivendo dissolutamente}.
+
+## El gerundio compuesto
+
+{avendo detto} «habiendo dicho», {essendo venuto} «habiendo venido»: la acción que va antes.
+
+## stare + gerundio
+
+{sto leggendo} «estoy leyendo»: ahora mismo. Los pronombres pueden ir antes, {lo sto leggendo}, o al final, {sto leggendolo}.
+
+## El participio absoluto
+
+El participio solo resume una acción acabada: {detto questo} «dicho esto», {congedata la folla} «despedida la multitud». Concuerda con el nombre: {folla} es femenino, {congedata}.
+
+## El pronombre al final
+
+{svegliatosi} «habiéndose despertado» = {svegliato} + {si}.
+>
+v vivendo=vivere: vivendo | living | viviendo
+v dicendo=dire: dizendo | saying | diciendo
+v folla: multidão | crowd | multitud
+v congedare: despedir | to dismiss | despedir
+v svegliare: acordar | to wake | despertar
+v sgridare: repreender | to rebuke | reprender
+v vento: vento | wind | viento
+v mare: mar | sea | mar
+v lontano: distante | distant, far | lejano
+r {-are} → {-ando}; {-ere}, {-ire} → {-endo}. | {-are} → {-ando}; {-ere}, {-ire} → {-endo}. | {-are} → {-ando}; {-ere}, {-ire} → {-endo}.
+r O sujeito do gerúndio é, em geral, o da frase principal. | The subject of the gerund is usually that of the main clause. | El sujeto del gerundio es, en general, el de la frase principal.
+r O particípio absoluto concorda com o seu nome. | The absolute participle agrees with its noun. | El participio absoluto concuerda con su nombre.
+n Gerúndio não é nome | The gerund is not a noun | El gerundio no es un nombre :: «Ler é bom» é {leggere è bello}, com infinitivo. | "Reading is good" is {leggere è bello}, with the infinitive, not the gerund. | «Leer es bueno» es {leggere è bello}, con infinitivo.
+x vi sperperò i suoi beni, vivendo dissolutamente [LUK.15.13] :: Ali desperdiçou os seus bens, vivendo dissolutamente. | There he squandered his property, living recklessly. | Allí malgastó sus bienes, viviendo perdidamente.
+x I discepoli, congedata la folla, lo presero [MRK.4.36] :: Os discípulos, despedida a multidão, levaram-no. | The disciples, having dismissed the crowd, took him. | Los discípulos, despedida la multitud, lo tomaron.
+x Egli, svegliatosi, sgridò il vento [MRK.4.39] :: Ele, tendo acordado, repreendeu o vento. | He woke up and rebuked the wind. | Él, habiéndose despertado, reprendió al viento.
+t Formas sem pessoa | Forms without person | Formas sin persona
+h Forma | Form | Forma || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
+- gerúndio | gerund | gerundio || dicendo || dizendo | saying | diciendo
+- gerúndio composto | compound gerund | gerundio compuesto || avendo detto || tendo dito | having said | habiendo dicho
+- particípio absoluto | absolute participle | participio absoluto || detto questo || dito isso | this said | dicho esto
+? O gerúndio de {dire} é: | The gerund of {dire} is: | El gerundio de {dire} es: :: dicendo ;; direndo ;; dicando :: {dire} usa o radical antigo {dic-}, como em {dicevo}. | {dire} uses the old stem {dic-}, as in {dicevo}. | {dire} usa la raíz antigua {dic-}, como en {dicevo}.
+_ Complete: «Sto ___ la Bibbia» (leggere). | Fill in: "Sto ___ la Bibbia" (leggere). | Completa: «Sto ___ la Bibbia» (leggere). :: leggendo :: «Lendo». | "Reading". | «Leyendo». :: {stare} + gerúndio mostra o que acontece agora. | {stare} + gerund shows what is happening now. | {stare} + gerundio muestra lo que ocurre ahora.
+? Por que {congedata} termina em {-a}? | Why does {congedata} end in {-a}? | ¿Por qué {congedata} termina en {-a}? :: concorda com {folla} | it agrees with {folla} | concuerda con {folla} ;; concorda com {discepoli} | it agrees with {discepoli} | concuerda con {discepoli} ;; é um presente | it is a present tense | es un presente :: O particípio absoluto segue o nome que vem com ele. | The absolute participle follows the noun that comes with it. | El participio absoluto sigue al nombre que lo acompaña.
+& Ligue o infinitivo ao gerúndio. | Match the infinitive with the gerund. | Une el infinitivo con el gerundio. :: fare = facendo ;; bere = bevendo ;; andare = andando ;; venire = venendo :: {fare} e {bere} guardam o radical latino. | {fare} and {bere} keep the Latin stem. | {fare} y {bere} guardan la raíz latina.
+
+# Leitura: Romanos 12:1-2 | Reading: Romans 12:1-2 | Lectura: Romanos 12:1-2
+~ Vi esorto dunque, fratelli
+@ leit
+% ROM.12.1-2, ROM.8.31
+<pt
+Paulo passa do ensino ao pedido. O texto junta pronomes, ordens e {congiuntivo}.
+
+## Versículo 1
+
+{Vi esorto dunque}: {vi} «vos» antes do verbo, {dunque} «portanto» porque o pedido vem do que ele já disse. {a presentare i vostri corpi} «a apresentar os vossos corpos»: {esortare a} + infinitivo. {gradito a Dio} «agradável a Deus».
+
+## Versículo 2
+
+{Non conformatevi} é proibição com «vós»: {non} + presente, e o pronome colado no fim. {ma siate trasformati} «mas sede transformados»: {siate} é a ordem de {essere} com «vós», e o conjunto é passiva. A mudança é recebida.
+
+{mediante il rinnovamento} «pela renovação». {affinché conosciate} «para que conheçais»: {affinché} com {congiuntivo}. {quale sia la volontà} «qual é a vontade»: a pergunta indireta também usa {congiuntivo}.
+>
+<en
+Paul moves from teaching to appeal. The text brings together pronouns, commands and the {congiuntivo}.
+
+## Verse 1
+
+{Vi esorto dunque}: {vi} "you" before the verb, {dunque} "therefore" because the appeal comes from what he has already said. {a presentare i vostri corpi} "to present your bodies": {esortare a} + infinitive. {gradito a Dio} "pleasing to God".
+
+## Verse 2
+
+{Non conformatevi} is a prohibition with "voi": {non} + present, and the pronoun attached at the end. {ma siate trasformati} "but be transformed": {siate} is the "voi" command of {essere}, and the whole is passive. The change is received.
+
+{mediante il rinnovamento} "through the renewal". {affinché conosciate} "so that you may know": {affinché} with the {congiuntivo}. {quale sia la volontà} "what the will is": an indirect question also uses the {congiuntivo}.
+>
+<es
+Pablo pasa de la enseñanza al ruego. El texto junta pronombres, órdenes y {congiuntivo}.
+
+## Versículo 1
+
+{Vi esorto dunque}: {vi} «os» antes del verbo, {dunque} «por tanto» porque el ruego sale de lo que ya dijo. {a presentare i vostri corpi} «a presentar vuestros cuerpos»: {esortare a} + infinitivo. {gradito a Dio} «agradable a Dios».
+
+## Versículo 2
+
+{Non conformatevi} es prohibición con «vosotros»: {non} + presente, y el pronombre unido al final. {ma siate trasformati} «sino sed transformados»: {siate} es la orden de {essere} con «vosotros», y el conjunto es pasiva. El cambio se recibe.
+
+{mediante il rinnovamento} «mediante la renovación». {affinché conosciate} «para que conozcáis»: {affinché} con {congiuntivo}. {quale sia la volontà} «cuál es la voluntad»: la pregunta indirecta también usa {congiuntivo}.
+>
+v esortare: exortar, rogar | to urge | exhortar, rogar
+v corpo: corpo | body | cuerpo
+v sacrificio: sacrifício | sacrifice | sacrificio
+v vivente: vivo | living | vivo
+v gradito: agradável | pleasing | agradable
+v culto: culto | worship | culto
+v conformare: conformar | to conform | conformar
+v trasformare: transformar | to transform | transformar
+v rinnovamento: renovação | renewal | renovación
+v mente: mente | mind | mente
+r {esortare a} + infinitivo. | {esortare a} + infinitive. | {esortare a} + infinitivo.
+r {siate} + particípio = ordem passiva. | {siate} + participle = passive command. | {siate} + participio = orden pasiva.
+r Pergunta indireta em texto cuidado: {congiuntivo}. | Indirect question in careful writing: {congiuntivo}. | Pregunta indirecta en texto cuidado: {congiuntivo}.
+n Mente e -mente | Mente and -mente | Mente y -mente :: {la mente} é um nome feminino, «a mente». Foi dele que nasceu o final {-mente} dos advérbios. | {la mente} is a feminine noun, "the mind". The adverb ending {-mente} grew out of it. | {la mente} es un nombre femenino. De él nació el final {-mente} de los adverbios.
+x Non conformatevi a questo mondo [ROM.12.2] :: Não vos conformeis com este mundo. | Do not conform to this world. | No os conforméis a este mundo.
+x ma siate trasformati mediante il rinnovamento della vostra mente [ROM.12.2] :: Mas sede transformados pela renovação da vossa mente. | But be transformed by the renewal of your mind. | Sino sed transformados mediante la renovación de vuestra mente.
+x Se Dio è per noi chi sarà contro di noi? [ROM.8.31] :: Se Deus é por nós, quem será contra nós? | If God is for us, who will be against us? | Si Dios es por nosotros, ¿quién será contra nosotros?
+t Os verbos do texto | The verbs of the text | Los verbos del texto
+h Forma | Form | Forma || O que é | What it is | Qué es
+- vi esorto || presente com pronome | present with pronoun | presente con pronombre
+- non conformatevi || proibição com «vós» | prohibition with "voi" | prohibición con «vosotros»
+- siate trasformati || ordem passiva | passive command | orden pasiva
+- affinché conosciate || finalidade, congiuntivo | purpose, congiuntivo | finalidad, congiuntivo
+? {siate trasformati} mostra que a mudança: | {siate trasformati} shows that the change: | {siate trasformati} muestra que el cambio: :: é recebida | is received | se recibe ;; já acabou | is already over | ya acabó ;; é proibida | is forbidden | está prohibido :: É passiva: outro transforma, e a pessoa se deixa transformar. | It is passive: someone else transforms, and the person lets it happen. | Es pasiva: otro transforma, y la persona se deja transformar.
+_ Complete: «Vi esorto ___ presentare i vostri corpi». | Fill in: "Vi esorto ___ presentare i vostri corpi". | Completa: «Vi esorto ___ presentare i vostri corpi». :: a :: Preposição de uma letra. | A one-letter preposition. | Preposición de una letra. :: {esortare} pede {a} antes do infinitivo. | {esortare} takes {a} before the infinitive. | {esortare} pide {a} ante el infinitivo.
+? {dunque} liga o pedido: | {dunque} links the appeal: | {dunque} une el ruego: :: ao que veio antes | to what came before | con lo anterior ;; a uma condição | to a condition | con una condición ;; a um contraste | to a contrast | con un contraste :: «Portanto» tira a consequência do que já foi dito. | "Therefore" draws the consequence of what was said. | «Por tanto» saca la consecuencia de lo ya dicho.
+& Ligue o italiano ao sentido. | Match the Italian with its meaning. | Une el italiano con su sentido. :: corpi = corpos | bodies | cuerpos ;; gradito = agradável | pleasing | agradable ;; mediante = por meio de | by means of | mediante ;; rinnovamento = renovação | renewal | renovación :: {rinnovamento} vem de {nuovo} «novo». | {rinnovamento} comes from {nuovo} "new". | {rinnovamento} viene de {nuovo} «nuevo».
+
+# Mapa da gramática | A map of the grammar | Mapa de la gramática
+~ artigo, nome, adjetivo; pronome, verbo
+@ leit
+% PSA.23.1, JHN.14.27
+<pt
+Uma frase italiana tem dois blocos: o do nome e o do verbo.
+
+## O bloco do nome
+
+Artigo + possessivo + adjetivo + nome + adjetivo: {il mio buon amico}, {la casa grande}. O adjetivo normal vem depois; {buono}, {bello}, {grande}, {piccolo} e {santo} vêm muitas vezes antes. Tudo concorda.
+
+## O adjetivo
+
+Em {-o} tem quatro formas: {santo}, {santa}, {santi}, {sante}. Em {-e} tem duas: {grande}, {grandi}. {bello} imita o artigo, como {quello}: {bel libro}, {bell’uomo}, {bei giorni}.
+
+## O bloco do verbo
+
+{non} + pronomes + auxiliar + advérbio curto + particípio: {non lo ho mai visto}, que se escreve {non l’ho mai visto}.
+
+## A comparação
+
+{più … di} «mais que», {meno … di}, {così … come}. Entre dois adjetivos ou verbos, {che}: {più bello che utile}. O máximo: {il più grande} «o maior», {grandissimo} «grandíssimo».
+>
+<en
+An Italian sentence has two blocks: the noun block and the verb block.
+
+## The noun block
+
+Article + possessive + adjective + noun + adjective: {il mio buon amico}, {la casa grande}. The ordinary adjective comes after; {buono}, {bello}, {grande}, {piccolo} and {santo} often come before. Everything agrees.
+
+## The adjective
+
+In {-o} it has four forms: {santo}, {santa}, {santi}, {sante}. In {-e} it has two: {grande}, {grandi}. {bello} imitates the article, like {quello}: {bel libro}, {bell’uomo}, {bei giorni}.
+
+## The verb block
+
+{non} + pronouns + auxiliary + short adverb + participle: {non lo ho mai visto}, written {non l’ho mai visto}.
+
+## Comparison
+
+{più … di} "more than", {meno … di}, {così … come}. Between two adjectives or verbs, {che}: {più bello che utile}. The top degree: {il più grande} "the greatest", {grandissimo} "very great".
+>
+<es
+Una frase italiana tiene dos bloques: el del nombre y el del verbo.
+
+## El bloque del nombre
+
+Artículo + posesivo + adjetivo + nombre + adjetivo: {il mio buon amico}, {la casa grande}. El adjetivo normal va después; {buono}, {bello}, {grande}, {piccolo} y {santo} van muchas veces antes. Todo concuerda.
+
+## El adjetivo
+
+En {-o} tiene cuatro formas: {santo}, {santa}, {santi}, {sante}. En {-e} tiene dos: {grande}, {grandi}. {bello} imita al artículo, como {quello}: {bel libro}, {bell’uomo}, {bei giorni}.
+
+## El bloque del verbo
+
+{non} + pronombres + auxiliar + adverbio corto + participio: {non lo ho mai visto}, que se escribe {non l’ho mai visto}.
+
+## La comparación
+
+{più … di} «más que», {meno … di}, {così … come}. Entre dos adjetivos o verbos, {che}: {più bello che utile}. El máximo: {il più grande} «el más grande», {grandissimo} «grandísimo».
+>
+v bello: belo, bonito | beautiful | bello, bonito
+v grande: grande | big, great | grande
+v piccolo: pequeno | small | pequeño
+v nuovo: novo | new | nuevo
+v utile: útil | useful | útil
+v pace: paz | peace | paz
+v lasciare: deixar | to leave | dejar
+v così: assim, tão | so, thus | así, tan
+r Bloco do nome: tudo concorda em gênero e número. | Noun block: everything agrees in gender and number. | Bloque del nombre: todo concuerda en género y número.
+r Bloco do verbo: {non}, pronomes, auxiliar, advérbio, particípio. | Verb block: {non}, pronouns, auxiliary, adverb, participle. | Bloque del verbo: {non}, pronombres, auxiliar, adverbio, participio.
+r «Mais que» + nome ou pronome: {di}. Entre dois adjetivos: {che}. | "More than" + noun or pronoun: {di}. Between two adjectives: {che}. | «Más que» + nombre o pronombre: {di}. Entre dos adjetivos: {che}.
+n O lugar muda o sentido | Place changes meaning | El lugar cambia el sentido :: {un grande uomo} é «um grande homem»; {un uomo grande} é «um homem grande». | {un grande uomo} is "a great man"; {un uomo grande} is "a big man". | {un grande uomo} es «un gran hombre»; {un uomo grande} es «un hombre grande».
+x Vi lascio pace; vi do la mia pace. [JHN.14.27] :: Deixo-vos a paz; a minha paz vos dou. | I leave you peace; I give you my peace. | Os dejo la paz; os doy mi paz.
+x mi ami più di questi? [JHN.21.15] :: Tu me amas mais do que estes? | Do you love me more than these? | ¿Me amas más que estos?
+x Non l’ho mai visto. :: Nunca o vi. | I have never seen him. | Nunca lo he visto.
+t O adjetivo | The adjective | El adjetivo
+h Tipo | Type | Tipo || Masc. sing. || Fem. sing. || Masc. pl. || Fem. pl.
+- em -o | in -o | en -o || santo || santa || santi || sante
+- em -e | in -e | en -e || grande || grande || grandi || grandi
+? «As casas grandes» é: | "The big houses" is: | «Las casas grandes» es: :: le case grandi ;; le case grande ;; le case grande sono :: Adjetivo em {-e} faz plural em {-i} nos dois gêneros. | An adjective in {-e} makes its plural in {-i} for both genders. | El adjetivo en {-e} hace plural en {-i} en los dos géneros.
+_ Complete: «Dio è più grande ___ mondo» (di + il). | Fill in: "Dio è più grande ___ mondo" (di + il). | Completa: «Dio è più grande ___ mondo» (di + il). :: del :: A preposição se junta ao artigo. | The preposition joins the article. | La preposición se une al artículo. :: «Maior que» antes de nome usa {di}, que aqui vira {del}. | "Greater than" before a noun uses {di}, here {del}. | «Más grande que» ante nombre usa {di}, que aquí pasa a {del}.
+? {un grande uomo} é, em geral: | {un grande uomo} is usually: | {un grande uomo} es, en general: :: um homem notável | a remarkable man | un hombre notable ;; um homem alto e largo | a tall, broad man | un hombre alto y ancho ;; um homem velho | an old man | un hombre viejo :: Antes do nome, {grande} avalia; depois, descreve o tamanho. | Before the noun {grande} judges; after it, it describes size. | Antes del nombre {grande} valora; después, describe el tamaño.
+& Ligue o nome à forma de {bello}. | Match the noun with the form of {bello}. | Une el nombre con la forma de {bello}. :: libro = bel ;; uomo = bell’ ;; giorni = bei ;; case = belle :: {bello} segue {il}, {l’}, {i}; no feminino é regular. | {bello} follows {il}, {l’}, {i}; in the feminine it is regular. | {bello} sigue a {il}, {l’}, {i}; en femenino es regular.
+
+# A frase inteira | The whole sentence | La frase entera
+~ è arrivata Maria; bisogna pregare; lo vedo, Pietro
+@ leit
+% LUK.15.20, LUK.2.11
+<pt
+Agora as peças juntas, com o que o italiano faz de próprio.
+
+## O sujeito pode vir depois
+
+Com novidade, o verbo abre: {è arrivata Maria} «chegou Maria», {è nato per voi un Salvatore}. O verbo concorda com o sujeito mesmo assim.
+
+## O objeto na frente
+
+Quando se põe o objeto antes, um pronome o repete: {il pane lo compro io} «o pão, compro eu».
+
+## Precisar e gostar
+
+{bisogna} + infinitivo é «é preciso»: {bisogna pregare}. {piacere} funciona como «agradar»: {mi piace il libro} «gosto do livro», {mi piacciono i libri} «gosto dos livros». Quem gosta é {mi}.
+
+## Mandar fazer
+
+{fare} + infinitivo: {ti faccio leggere} «faço-te ler», {mi fa riposare} «ele me faz descansar».
+
+## Destacar
+
+{È … che}: {è Dio che salva} «é Deus quem salva».
+>
+<en
+Now the pieces together, with what Italian does in its own way.
+
+## The subject can come after
+
+With news, the verb opens: {è arrivata Maria} "Maria has arrived", {è nato per voi un Salvatore}. The verb still agrees with the subject.
+
+## The object first
+
+When the object is moved to the front, a pronoun repeats it: {il pane lo compro io} "the bread, I will buy it".
+
+## Needing and liking
+
+{bisogna} + infinitive is "it is necessary": {bisogna pregare}. {piacere} works like "to be pleasing": {mi piace il libro} "I like the book", {mi piacciono i libri} "I like the books". The one who likes is {mi}.
+
+## Making someone do
+
+{fare} + infinitive: {ti faccio leggere} "I make you read", {mi fa riposare} "he makes me rest".
+
+## Highlighting
+
+{È … che}: {è Dio che salva} "it is God who saves".
+>
+<es
+Ahora las piezas juntas, con lo que el italiano hace a su manera.
+
+## El sujeto puede ir después
+
+Con una novedad, el verbo abre: {è arrivata Maria} «llegó María», {è nato per voi un Salvatore}. El verbo concuerda igual con el sujeto.
+
+## El objeto delante
+
+Cuando se pone el objeto antes, un pronombre lo repite: {il pane lo compro io} «el pan lo compro yo».
+
+## Hacer falta y gustar
+
+{bisogna} + infinitivo es «hay que»: {bisogna pregare}. {piacere} funciona como «gustar»: {mi piace il libro} «me gusta el libro», {mi piacciono i libri} «me gustan los libros». A quien le gusta es {mi}.
+
+## Hacer hacer
+
+{fare} + infinitivo: {ti faccio leggere} «te hago leer», {mi fa riposare} «él me hace descansar».
+
+## Destacar
+
+{È … che}: {è Dio che salva} «es Dios quien salva».
+>
+v bisogna: é preciso | it is necessary | hay que
+v piacere: agradar | to be pleasing, to like | gustar
+v comprare: comprar | to buy | comprar
+v riposare: descansar | to rest | descansar
+v salvatore: salvador | savior | salvador
+v compassione: compaixão | compassion | compasión
+v correre: correr | to run | correr
+v baciare: beijar | to kiss | besar
+r Sujeito novo pode vir depois do verbo. | A new subject can come after the verb. | El sujeto nuevo puede ir después del verbo.
+r Objeto na frente pede pronome: {il pane lo compro}. | An object in front needs a pronoun: {il pane lo compro}. | El objeto delante pide pronombre: {il pane lo compro}.
+r {piacere} concorda com o que agrada. | {piacere} agrees with what pleases. | {piacere} concuerda con lo que gusta.
+n O passato remoto na leitura | The passato remoto in reading | El passato remoto en la lectura :: Na narrativa você verá {disse}, {vide} «viu», {ebbe} «teve», {corse} «correu», {andò} «foi». Basta reconhecer; ao falar, use o {passato prossimo}. | In narrative you will see {disse}, {vide} "saw", {ebbe} "had", {corse} "ran", {andò} "went". Recognizing them is enough; when speaking, use the {passato prossimo}. | En la narración verás {disse}, {vide} «vio», {ebbe} «tuvo», {corse} «corrió», {andò} «fue». Basta reconocerlos; al hablar, usa el {passato prossimo}.
+x suo padre lo vide e ne ebbe compassione [LUK.15.20] :: Seu pai o viu e teve compaixão dele. | His father saw him and had compassion on him. | Su padre lo vio y tuvo compasión de él.
+x è nato per voi un Salvatore [LUK.2.11] :: Nasceu para vós um Salvador. | A Savior has been born to you. | Os ha nacido un Salvador.
+x Mi piacciono i Salmi. :: Gosto dos Salmos. | I like the Psalms. | Me gustan los Salmos.
+t Passato remoto para reconhecer | Passato remoto to recognize | Passato remoto para reconocer
+h Forma | Form | Forma || Infinitivo | Infinitive | Infinitivo || Sentido | Meaning | Sentido
+- vide || vedere || viu | saw | vio
+- ebbe || avere || teve | had | tuvo
+- corse || correre || correu | ran | corrió
+- venne || venire || veio | came | vino
+- fu || essere || foi | was | fue
+? «Gosto dos livros» é: | "I like the books" is: | «Me gustan los libros» es: :: Mi piacciono i libri ;; Mi piace i libri ;; Io piaccio i libri :: O sujeito é {i libri}, e o verbo vai para o plural. | The subject is {i libri}, so the verb is plural. | El sujeto es {i libri}, y el verbo va en plural.
+_ Complete: «Il pane ___ compro io». | Fill in: "Il pane ___ compro io". | Completa: «Il pane ___ compro io». :: lo :: Repete {il pane}. | It repeats {il pane}. | Repite {il pane}. :: Objeto na frente é retomado por um pronome do mesmo gênero. | An object in front is picked up by a pronoun of the same gender. | El objeto delante se retoma con un pronombre del mismo género.
+? Em {ne ebbe compassione}, {ne} é: | In {ne ebbe compassione}, {ne} is: | En {ne ebbe compassione}, {ne} es: :: dele | on him | de él ;; não | not | no ;; nem | nor | ni :: {avere compassione di} pede {di}, e {ne} substitui {di lui}. | {avere compassione di} takes {di}, and {ne} replaces {di lui}. | {avere compassione di} pide {di}, y {ne} sustituye a {di lui}.
+& Ligue o passato remoto ao passato prossimo. | Match the passato remoto with the passato prossimo. | Une el passato remoto con el passato prossimo. :: disse = ha detto ;; vide = ha visto ;; venne = è venuto ;; corse = è corso :: O fato é o mesmo; muda o tom, de narrativa para conversa. | The event is the same; the tone moves from narrative to conversation. | El hecho es el mismo; cambia el tono, de narración a conversación.
+
+# Leitura final: Marcos 4:35-41 | Final reading: Mark 4:35-41 | Lectura final: Marcos 4:35-41
+~ Taci, càlmati!
+@ leit
+% MRK.4.35-41
+<pt
+A tempestade acalmada reúne o que o curso ensinou. Abra o texto na Nuova Riveduta e acompanhe.
+
+## O convite
+
+{Passiamo all’altra riva} «passemos para a outra margem»: imperativo com «nós», e {all’} é {a} + {l’}.
+
+## A tempestade
+
+{gettava le onde} «lançava as ondas», {si riempiva} «se enchia»: imperfeito, a cena em andamento. {Egli stava dormendo}: {stare} + gerúndio, o contraste do quadro.
+
+## A ordem
+
+{Taci} vem de {tacere} «calar»; {càlmati} é {calma} + {ti}. São ordens com «tu», ditas ao mar. O acento de {càlmati} só ajuda a ler: a força não sai do lugar quando o pronome se cola.
+
+## O resultado
+
+{Il vento cessò e si fece gran bonaccia}: {passato remoto}, dois fatos secos. {si fece} vem de {farsi} «tornar-se».
+
+## A pergunta
+
+{Chi è dunque costui} «quem é este, então»: {costui} é «este homem», e {al quale} «a quem» usa {il quale} com {a}.
+>
+<en
+The calming of the storm gathers what the course has taught. Open the text in the Nuova Riveduta and follow along.
+
+## The invitation
+
+{Passiamo all’altra riva} "let us go across to the other side": imperative with "we", and {all’} is {a} + {l’}.
+
+## The storm
+
+{gettava le onde} "was hurling the waves", {si riempiva} "was filling up": imperfect, the scene in progress. {Egli stava dormendo}: {stare} + gerund, the contrast in the picture.
+
+## The command
+
+{Taci} comes from {tacere} "be silent"; {càlmati} is {calma} + {ti}. They are "tu" commands, spoken to the sea. The accent on {càlmati} only helps reading: the stress does not move when the pronoun attaches.
+
+## The result
+
+{Il vento cessò e si fece gran bonaccia}: {passato remoto}, two bare facts. {si fece} comes from {farsi} "become".
+
+## The question
+
+{Chi è dunque costui} "who then is this": {costui} is "this man", and {al quale} "whom" uses {il quale} with {a}.
+>
+<es
+La tempestad calmada reúne lo que enseñó el curso. Abre el texto en la Nuova Riveduta y síguelo.
+
+## La invitación
+
+{Passiamo all’altra riva} «pasemos a la otra orilla»: imperativo con «nosotros», y {all’} es {a} + {l’}.
+
+## La tempestad
+
+{gettava le onde} «echaba las olas», {si riempiva} «se llenaba»: imperfecto, la escena en curso. {Egli stava dormendo}: {stare} + gerundio, el contraste del cuadro.
+
+## La orden
+
+{Taci} viene de {tacere} «callar»; {càlmati} es {calma} + {ti}. Son órdenes con «tú», dichas al mar. El acento de {càlmati} solo ayuda a leer: la fuerza no se mueve cuando el pronombre se une.
+
+## El resultado
+
+{Il vento cessò e si fece gran bonaccia}: {passato remoto}, dos hechos secos. {si fece} viene de {farsi} «volverse».
+
+## La pregunta
+
+{Chi è dunque costui} «¿quién es, pues, este?»: {costui} es «este hombre», y {al quale} «al que» usa {il quale} con {a}.
+>
+v riva: margem | shore | orilla
+v barca: barco | boat | barca
+v onda: onda | wave | ola
+v gettare: lançar | to throw | echar
+v riempire: encher | to fill | llenar
+v maestro: mestre | teacher, master | maestro
+v calmare: acalmar | to calm | calmar
+v cessare: cessar | to cease | cesar
+v timore: temor | awe, fear | temor
+v ubbidire: obedecer | to obey | obedecer
+r Imperfeito pinta a cena; {passato remoto} faz a história andar. | The imperfect paints the scene; the {passato remoto} moves the story on. | El imperfecto pinta la escena; el {passato remoto} hace avanzar la historia.
+r Ordem com «tu» + pronome colado: {càlmati}. | "Tu" command + attached pronoun: {càlmati}. | Orden con «tú» + pronombre unido: {càlmati}.
+r {ubbidire a}: por isso {al quale}. | {ubbidire a}: hence {al quale}. | {ubbidire a}: por eso {al quale}.
+n Continue lendo | Keep reading | Sigue leyendo :: O próximo passo é ler um Evangelho inteiro em italiano. Marcos é o mais curto e usa frases diretas. | The next step is to read a whole Gospel in Italian. Mark is the shortest and uses direct sentences. | El siguiente paso es leer un Evangelio entero en italiano. Marcos es el más corto y usa frases directas.
+x Passiamo all’altra riva [MRK.4.35] :: Passemos para a outra margem. | Let us go across to the other side. | Pasemos a la otra orilla.
+x Il vento cessò e si fece gran bonaccia [MRK.4.39] :: O vento cessou e houve grande bonança. | The wind ceased and there was a great calm. | El viento cesó y hubo gran calma.
+x persino il vento e il mare ubbidiscono [MRK.4.41] :: Até o vento e o mar obedecem. | Even the wind and the sea obey. | Hasta el viento y el mar obedecen.
+t Tempos da narrativa | Tenses in the story | Tiempos del relato
+h Forma | Form | Forma || Tempo | Tense | Tiempo || Função | Function | Función
+- si riempiva || imperfetto || cena | scene | escena
+- stava dormendo || stare + gerúndio | stare + gerund | stare + gerundio || em andamento | in progress | en curso
+- sgridò, cessò || passato remoto || fato | event | hecho
+- taci, càlmati || imperativo | imperative | imperativo || ordem | command | orden
+? Quem recebe a ordem {càlmati}? | Who receives the command {càlmati}? | ¿Quién recibe la orden {càlmati}? :: o mar | the sea | el mar ;; os discípulos | the disciples | los discípulos ;; a multidão | the crowd | la multitud :: O texto diz {disse al mare}, e {ti} é «tu», um só. | The text says {disse al mare}, and {ti} is a single "you". | El texto dice {disse al mare}, y {ti} es «tú», uno solo.
+_ Complete: «Egli ___ dormendo» (stare, imperfetto). | Fill in: "Egli ___ dormendo" (stare, imperfetto). | Completa: «Egli ___ dormendo» (stare, imperfetto). :: stava :: Ação em andamento no passado, com «ele». | Action in progress in the past, with "he". | Acción en curso en el pasado, con «él». :: {stare} no {imperfetto} + gerúndio: {stava dormendo} «estava dormindo». | {stare} in the {imperfetto} + gerund: {stava dormendo} "he was sleeping". | {stare} en {imperfetto} + gerundio: {stava dormendo} «estaba durmiendo».
+? Por que {si riempiva} e não {si riempì}? | Why {si riempiva} and not {si riempì}? | ¿Por qué {si riempiva} y no {si riempì}? :: porque o barco ia se enchendo | because the boat was filling | porque la barca se iba llenando ;; porque foi num instante só | because it was over in an instant | porque fue en un solo instante ;; porque é futuro | because it is future | porque es futuro :: O imperfeito mostra a ação em curso, sem fim. | The imperfect shows the action in progress, with no end in view. | El imperfecto muestra la acción en curso, sin final.
+& Ligue o italiano ao sentido. | Match the Italian with its meaning. | Une el italiano con su sentido. :: onde = ondas | waves | olas ;; barca = barco | boat | barca ;; riva = margem | shore | orilla ;; timore = temor | awe | temor :: {onde} é o plural de {onda}, feminino em {-a}. | {onde} is the plural of {onda}, a feminine in {-a}. | {onde} es el plural de {onda}, femenino en {-a}.

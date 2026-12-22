@@ -2,138 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 16,
-  title: T('Articulated prepositions'),
+  title: T('Prepositions with the article'),
   subtitle: T('del, alla, dal, nel, sul'),
-  section: T('Syntax and the noun'),
-  body: C(`## Five fusions, six forms each
+  section: T('Sentence and noun'),
+  bibleRef: ['GEN.1.2', 'MAT.28.19', 'MRK.4.38'],
+  body: C(`Five prepositions merge with the definite article: {di}, {a}, {da}, {in}, {su}.
 
-Five simple prepositions **fuse obligatorily with the article**: {di}, {a}, {da}, {in}, {su}. It is not optional; it is a rule, and the grid is mechanical. {Di} plus {il} gives {del}, plus {lo} gives {dello}, plus {la} gives {della}, plus {i} gives {dei}, plus {gli} gives {degli}, plus {le} gives {delle}.
+## How they are formed
 
-{A} repeats exactly the same pattern: {al}, {allo}, {alla}, {ai}, {agli}, {alle}. {Da} gives {dal}, {dallo}, {dalla}, {dai}, {dagli}, {dalle}. {In} gives {nel}, {nello}, {nella}, {nei}, {negli}, {nelle}. {Su} gives {sul}, {sullo}, {sulla}, {sui}, {sugli}, {sulle}. Twenty-four forms, and once the grid is on the page it is filling in.
+{di} becomes {de-} and {in} becomes {ne-}. Before {l} the sound doubles: {di} + {la} = {della}, {a} + {lo} = {allo}. With {il} it does not: {in} + {il} = {nel}.
 
-## What each fusion says
+## What each one means
 
-The fusion **says the relation with no preposition in sight**. {Nel} is {in} plus {il} and marks place, "in the". {Dal} is {da} plus {il} and marks origin, "from the". {Della} is {di} plus {la} and is a feminine genitive. {Sui} is {su} plus {i} and means "on the mountains", possession or place. Each fusion carries information the noun alone does not, which is why the same noun turns up with {del}, {dal} and {nel} in one paragraph and none of the three can be swapped for another.
+{di} "of", possession and material: {la parola di Dio}. {a} "to, at, in": {vado a Roma}, {abito a Roma}. {da} "from, by, at someone's place": {vengo dall’Italia}, {vado da Pietro} "I am going to Peter's". {in} "in": {in Italia}. {su} "on".
 
-The grid has no slack: {di} plus {gli} gives {degli}, and that is the only way to get there. {Di} plus {i} gives {dei}, and no other combination produces {dei}.
+## Place: a or in
 
-## The order of the elements
+A city takes {a}; a country or region takes {in}: {a Roma}, {in Italia}. For coming from: {da Roma}, {dall’Italia}.
 
-Read the verse in blocks: {nel principio}, {presso Dio}, {la luce degli uomini}. "In the beginning", "with God", "the light of men". Breaking the sentence into loose words loses the fusion and loses the sense.
+## The ones that do not merge
 
-Then widen it: {dalla creazione} (from creation), {al mondo} (to the world), {sui monti} (on the mountains). The fusion **gives the point of view**, origin ({da}), direction ({a}), place ({in}) and possession ({su}), and that is what the bare preposition does not do.
-
-## Reading criterion
-
-Whenever you see {del}, {nel}, {dal} or {sul}, recognise the preposition and article that have fused. If the sentence is {dal}, the relation is origin and not place, and anyone who renders everything as "of" loses the distinction. And note that {nel} and {dal} never carry a separate article: one article, the fusion.`),
+{con}, {per}, {tra} and {fra} stay separate: {con il padre}, {per la vita}. {tra} and {fra} are "between, among", and with time "in, from now": {tra due giorni}.`),
   vocab: [
-    V('del', 'di', 'of the'),
-    V('alla', 'a', 'to the'),
-    V('dal', 'da', 'from the'),
-    V('della', 'di', 'of the (fem.)'),
-    V('nel', 'in', 'in the'),
-    V('sul', 'su', 'on the'),
-    V('sui', 'su', 'on the (pl.)'),
-    V('dei', 'di', 'of the (pl.)'),
-    V('degli', 'di', 'of the (m. pl.)'),
-    V('dalla', 'da', 'from the (fem.)'),
-    V('preposizione', 'preposizione', 'preposition'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete Mt 5:1: salì ___ monte'),
-    answer: 'sul',
-    hint: T('su + il'),
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('Form: di + la → ___'), answer: 'della', hint: T('di + la') },
-    {
-      kind: 'choose',
-      prompt: T('Which fusion means "on the (+ plural)"?'),
-      options: [T('sul'), T('sulla'), T('sui'), T('sugli')],
-      answer: 2,
-    },
-    { kind: 'fill', prompt: T('Form: da + gli → ___'), answer: 'dagli', hint: T('da + gli') },
+    V('di', 'di', 'of'),
+    V('a', 'a', 'to, at, in'),
+    V('in', 'in', 'in'),
+    V('su', 'su', 'on'),
+    V('con', 'con', 'with'),
+    V('per', 'per', 'for, through'),
+    V('tra', 'tra', 'between; in (time)'),
+    V('superficie', 'superficie', 'surface'),
+    V('battezzare', 'battezzare', 'to baptize'),
+    V('santo', 'santo', 'holy'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The fusion is obligatory when the preposition stands before the article: {di il} → {del}, {a il} → {al}, {in il} → {nel}, {su il} → {sul}.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{Di + i} gives {dei} and {di + gli} gives {degli}; no other combination produces those two forms.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('{Con} and {per} almost never fuse: {con il}, {per il}, never {con lo} or {coglio}.'),
-    },
-    {
-      n: '4',
-      text: T(
-        '{Nel} marks place, {dal} marks origin and {sui} marks possession: {nel monte}, {dal cielo}, {sui monti}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{Nel} and {dal} never carry a separate article: one article, the fusion, as in {nel principio}.',
-      ),
-    },
+    { n: '1', text: T('{di}, {a}, {da}, {in}, {su} + definite article = one word.') },
+    { n: '2', text: T('City: {a}. Country: {in}. Origin: {da}.') },
+    { n: '3', text: T('Going to someone\'s home or presence: {da}.') },
   ],
   notes: [
-    {
-      label: T('What the fusion carries'),
-      text: T(
-        '{nel} is {in} plus {il} and marks place; {dal} is {da} plus {il} and marks origin; {della} is {di} plus {la} and is a genitive. That is why the same noun turns up with {del}, {dal} and {nel} in one paragraph and none of the three can be swapped for another.',
-      ),
-    },
-    {
-      label: T('Where the fusion tricks you'),
-      text: T(
-        '{Sui monti} is {su} plus {i} and means "on the mountains"; {sui} is never {su} plus {il}, which would give {sul}. And {sul} plus {i} gives {sui}. The grid in the table has no slack, and that is why it is learnt in one go.',
-      ),
-    },
+    { label: T('Col and coi'), text: T('{con} + {il} sometimes appears as {col}, in speech and older texts. Today {con il} is normal.') },
   ],
   examples: [
-    { text: 'Nel principio era la Parola.', gloss: T('In the beginning was the Word.') },
-    { text: 'La luce degli uomini.', gloss: T('The light of men.') },
-    { text: 'Sali sul monte.', gloss: T('He went up the mountain.') },
-    { text: 'Vengo dall’Italia.', gloss: T('I come from Italy.') },
-    { text: 'La parola della verità.', gloss: T('The word of truth.') },
-    { text: 'Il libro di Paolo.', gloss: T('Paul’s book.') },
-    { text: 'Uno strato di nebbia.', gloss: T('A layer of mist.') },
-    { text: 'Con Dio e per Dio.', gloss: T('With God and for God.') },
+    { text: 'sulla superficie delle acque', gloss: T('over the surface of the waters') },
+    { text: 'nel nome del Padre, del Figlio e dello Spirito Santo', gloss: T('in the name of the Father, the Son and the Holy Spirit') },
+    { text: 'Vengo dall’Italia e abito a Lisbona.', gloss: T('I come from Italy and live in Lisbon.') },
   ],
   tables: [
-    {
-      caption: T('Fusões de preposição e artigo'),
-      head: ['Preposizione', 'il', 'lo', 'la', 'i', 'gli', 'le'],
-      rows: [
-        ['di', 'del', 'dello', 'della', 'dei', 'degli', 'delle'],
-        ['a', 'al', 'allo', 'alla', 'ai', 'agli', 'alle'],
-        ['da', 'dal', 'dallo', 'dalla', 'dai', 'dagli', 'dalle'],
-        ['in', 'nel', 'nello', 'nella', 'nei', 'negli', 'nelle'],
-        ['su', 'sul', 'sullo', 'sulla', 'sui', 'sugli', 'sulle'],
-      ],
-    },
-    {
-      caption: T('What each fusion says'),
-      head: ['Fusão', 'Função'],
-      rows: [
-        ['del', 'di + il'],
-        ['dal', 'da + il'],
-        ['nel', 'in + il'],
-        ['sul', 'su + il'],
-        ['dei', 'di + i'],
-        ['degli', 'di + gli'],
-        ['dalla', 'da + la'],
-        ['sui', 'su + i'],
-      ],
-    },
+    { caption: T('The merged forms'), head: [T('Preposition'), 'il', 'lo', 'la', 'l’', 'i', 'gli', 'le'], rows: [['di', 'del', 'dello', 'della', 'dell’', 'dei', 'degli', 'delle'], ['a', 'al', 'allo', 'alla', 'all’', 'ai', 'agli', 'alle'], ['da', 'dal', 'dallo', 'dalla', 'dall’', 'dai', 'dagli', 'dalle'], ['in', 'nel', 'nello', 'nella', 'nell’', 'nei', 'negli', 'nelle'], ['su', 'sul', 'sullo', 'sulla', 'sull’', 'sui', 'sugli', 'sulle']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"I come from Italy" is:'), options: [T('Vengo della Italia'), T('Vengo dall’Italia'), T('Vengo a Italia')], answer: 1, explanation: T('Origin is {da}, and {Italia} takes the article: {da} + {l’}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Join {in} + {la}: "___ casa del Padre".'), answer: 'nella', hint: T('{in} changes to ne-.'), explanation: T('{in} becomes {ne-} and the l doubles.') },
+    { kind: 'choose', prompt: T('{vado da Pietro} means:'), options: [T('I come from Peter'), T('I am going to Peter\'s'), T('I am going with Peter')], answer: 1, explanation: T('With a person and a verb of going, {da} marks the destination.') },
+    { kind: 'match', prompt: T('Match the parts with the merged form.'), pairs: [{ a: 'di + gli', b: 'degli' }, { a: 'a + il', b: 'al' }, { a: 'su + la', b: 'sulla' }, { a: 'da + i', b: 'dai' }], answer: [0, 1, 2, 3], explanation: T('The article is the one the noun takes on its own.') },
   ],
 };

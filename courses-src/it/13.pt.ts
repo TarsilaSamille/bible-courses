@@ -3,152 +3,57 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 13,
   title: T('Pronomes relativos'),
-  subtitle: T('che, cui, il quale, dove'),
+  subtitle: T('che, cui, il quale, chi'),
   section: T('Os pronomes e a passiva'),
-  body: C(`## {Che}: o relativo que faz quase tudo
+  bibleRef: ['JHN.1.9', 'JHN.1.6', 'MAT.7.8'],
+  body: C(`O relativo une duas frases por uma palavra em comum.
 
-{che} é **o relativo mais comum do italiano**: «il libro che leggo», «la luce che splende». Indica pessoa ou coisa e **não muda, nem de gênero nem de número**. Se a frase é {le ragazze che studiano}, o {che} não vira feminino nem plural. Quem flexiona o relativo italiano escreve errado.
+## che
 
-O mais importante é o que {che} faz dentro da oração: em {l’uomo che vedi è mio amico}, o {che} é sujeito da relativa. Compare {la casa che abito} (a casa = sujeito) com {la casa che costruisco} (a casa = objeto). A mesma palavra, posições diferentes, e a tradução muda: «a casa que eu moro» e «a casa que eu construo».
+É o mais usado e não muda: {la luce che splende} «a luz que brilha». Pode ser sujeito, como aí, ou objeto: em {l’uomo che vedo} «o homem que eu vejo», quem vê sou eu, e {che} é o que é visto.
 
-## {Cui}: o relativo que não flexiona
+## cui
 
-Depois de uma preposição, o italiano quase sempre usa {cui} e não {che}: {l’uomo con cui parlo}, {il Dio a cui servo}. {cui} funciona para pessoas e para coisas, e também é invariável. E, como {che}, pode ser sujeito ou objeto: {la donna di cui parlavo}.
+Depois de preposição, {che} dá lugar a {cui}: {la casa in cui abito} «a casa em que moro», {l’amico con cui parlo} «o amigo com quem falo». Com artigo e sem preposição é «cujo»: {un uomo il cui nome era Giovanni}. O artigo combina com a coisa possuída.
 
-{cui} é **a forma que soa mais literária e mais bíblica**. Nos textos de João é comum ver {il Verbo che era presso di Dio} (πρὸς τὸν θεόν), e se o tradutor escreve {il quale} onde havia {che}, o leitor percebe que a tradução está mais formal que o grego.
+## il quale
 
-## {Il quale}: a forma que flexiona
+{il quale}, {la quale}, {i quali}, {le quali} é mais formal e mostra gênero e número. É comum na Bíblia.
 
-{il quale} é o relativo formal e o único que concorda com o antecedente: {il quale}, {la quale}, {i quali}, {le quali}. É útil quando há preposição ou quando a frase precisa de peso: {la legge, la quale fu data da Mosè}. O português perderia o gênero; o italiano mantém.
+## chi e quello che
 
-{chi} pode substituir um antecedente humano com sentido genérico: {chi crede}, «quem crê». {dove} indica lugar, {la casa dove nacque}, e {donde} indica origem, {la terra donde venne}.
-
-## O que ler
-
-Ao ver {che}, pergunte se o antecedente é sujeito ou objeto da relativa, porque a tradução depende disso. Ao ver {cui} depois de preposição, lembre que é a forma padrão e não um erro. E {il quale} é a escolha quando a frase é solene; num texto simples, forçar {il quale} soa estranho.`),
+{chi} é «quem, aquele que», com verbo no singular: {chi cerca trova} «quem procura acha». Para coisas, {quello che} ou {ciò che}: «o que». {dove} é «onde».`),
   vocab: [
     V('che', 'che', 'que'),
-    V('cui', 'cui', 'a quem/ao qual'),
-    V('il quale', 'quale', 'o qual'),
+    V('cui', 'cui', 'que, quem (com preposição)'),
+    V('quale', 'quale', 'qual'),
     V('chi', 'chi', 'quem'),
+    V('ciò', 'ciò', 'isso, aquilo'),
     V('dove', 'dove', 'onde'),
-    V('donde', 'donde', 'de onde'),
-    V('legge', 'leggere', 'lê'),
-    V('splende', 'splendere', 'brilha'),
-    V('casa', 'casa', 'casa'),
-    V('uomo', 'uomo', 'homem'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete: l’uomo con ___ parlo'),
-    answer: 'cui',
-    hint: T('É relativo após preposição.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual relativo completa: il libro ___ leggo?'),
-      options: [T('che'), T('cui'), T('chi'), T('dove')],
-      answer: 0,
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase usa il quale corretamente?'),
-      options: [
-        T('La casa la quale abito.'),
-        T('La casa in la quale abito.'),
-        T('La casa dove abito.'),
-        T('La casa cui abito.'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete: Gesù, ___ abiti?'),
-      answer: 'dove',
-      hint: T('Indica lugar.'),
-    },
+    V('illuminare', 'illuminare', 'iluminar'),
+    V('mandare', 'mandare', 'enviar'),
+    V('amico', 'amico', 'amigo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{Che} não flexiona: em {le ragazze che studiano} o relativo continua {che}, sem gênero nem número.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{Che} pode ser sujeito ou objeto, e a posição decide: {la casa che abito} contra {la casa che costruisco}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Depois de preposição o italiano usa {cui} e não {che}: {l’uomo con cui parlo}, {il Dio a cui servo}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{Il quale} flexiona com o antecedente: {il quale}, {la quale}, {i quali}, {le quali}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{Dove} marca lugar, {donde} marca origem e {chi} marca pessoa: {la casa dove nacque}, {la terra donde venne}.',
-      ),
-    },
+    { n: '1', text: T('Sem preposição: {che}. Com preposição: {cui}.') },
+    { n: '2', text: T('«Cujo»: artigo + {cui} + nome.') },
+    { n: '3', text: T('{chi} = «aquele que», sempre com verbo no singular.') },
   ],
   notes: [
-    {
-      label: T('A preposição não some'),
-      text: T(
-        '{Il ragazzo di cui parlo}: a preposição {di} é obrigatória, porque {cui} é um relativo e não um substantivo. Esquecer a preposição muda a relação inteira e não só a gramática.',
-      ),
-    },
-    {
-      label: T('{Cui} é a forma de João'),
-      text: T(
-        '{cui} soa mais literária e mais bíblica. Nos textos de João é comum ver {il Verbo che era presso di Dio} (πρὸς τὸν θεόν), e trocar {che} por {il quale} sem necessidade faz a tradução parecer mais formal do que o grego.',
-      ),
-    },
+    { label: T('Não se omite'), text: T('O relativo é obrigatório em italiano: {l’uomo che vedo}.') },
   ],
   examples: [
-    { text: 'Il libro che leggo.', gloss: T('O livro que eu leio.') },
-    { text: 'L’uomo che vedi è mio amico.', gloss: T('O homem que você vê é meu amigo.') },
-    { text: 'La casa che abito.', gloss: T('A casa que eu moro.') },
-    { text: 'La casa che costruisco.', gloss: T('A casa que eu construo.') },
-    { text: 'L’uomo con cui parlo.', gloss: T('O homem com quem eu falo.') },
-    { text: 'La legge, la quale fu data da Mosè.', gloss: T('A lei, que foi dada por Moisés.') },
-    { text: 'Cerchi chi cerca, trova.', gloss: T('Quem busca, encontra.') },
-    { text: 'La casa dove nacque.', gloss: T('A casa onde ele nasceu.') },
+    { text: 'La vera luce che illumina ogni uomo', gloss: T('A verdadeira luz que ilumina todo homem') },
+    { text: 'Vi fu un uomo mandato da Dio, il cui nome era Giovanni.', gloss: T('Houve um homem enviado por Deus, cujo nome era João.') },
+    { text: 'chi cerca trova', gloss: T('Quem procura acha.') },
   ],
   tables: [
-    {
-      caption: T('Escolha do relativo'),
-      head: ['Contesto', 'Relativo'],
-      rows: [
-        ['senza preposizione', 'che'],
-        ['dopo preposizione', 'cui'],
-        ['formale e flessuibile', 'il quale'],
-        ['luogo', 'dove'],
-        ['origine', 'donde'],
-        ['persona', 'chi'],
-      ],
-    },
-    {
-      caption: T('O que {che} marca na relativa'),
-      head: ['Frase', 'Funzione'],
-      rows: [
-        ['l’uomo che vedo', 'soggetto della relativa'],
-        ['il libro che vedo', 'oggetto della relativa'],
-        ['la casa che abito', 'abito nella casa'],
-        ['la casa che costruisco', 'costruisco la casa'],
-        ['l’amico di cui parlo', 'preposizione + relativo'],
-        ['la casa dove nacque', 'luogo'],
-      ],
-    },
+    { caption: T('Escolher o relativo'), head: [T('Papel'), T('Relativo'), T('Exemplo')], rows: [[T('sujeito'), 'che', 'la luce che splende'], [T('objeto'), 'che', 'l’uomo che vedo'], [T('com preposição'), 'cui', 'la casa in cui abito'], [T('posse'), 'il cui, la cui', 'un uomo il cui nome…']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«O livro de que falo» é:'), options: [T('il libro di che parlo'), T('il libro di cui parlo'), T('il libro che parlo')], answer: 1, explanation: T('{parlare di} pede preposição, e depois dela vem {cui}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Dio, ___ ama il mondo, è buono».'), answer: 'che', hint: T('Sujeito, sem preposição; três letras.'), explanation: T('Deus é quem ama, e não há preposição.') },
+    { kind: 'choose', prompt: T('Em {l’uomo che vedo}, {che} é:'), options: [T('sujeito de {vedo}'), T('objeto de {vedo}'), T('adjetivo de {uomo}')], answer: 1, explanation: T('O sujeito é «eu», escondido em {vedo}.') },
+    { kind: 'match', prompt: T('Ligue o relativo ao sentido.'), pairs: [{ a: 'chi', b: T('aquele que') }, { a: 'ciò che', b: T('o que, aquilo que') }, { a: 'il cui', b: T('cujo') }, { a: 'in cui', b: T('em que') }], answer: [0, 1, 2, 3], explanation: T('Os dois últimos usam {cui}: um para posse, outro com preposição.') },
   ],
 };

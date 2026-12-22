@@ -2,152 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  title: T('El passato prossimo'),
-  subtitle: T('ho parlato: acción concluida'),
+  title: T('El pasado: passato prossimo'),
+  subtitle: T('ho parlato, sono venuto'),
   section: T('El pasado y la lectura'),
-  body: C(`## Una sola forma para todo el pasado
+  bibleRef: ['JHN.1.10-12', 'JHN.20.29'],
+  body: C(`El pasado más usado tiene dos partes: {avere} o {essere} en presente, más el participio. {ho parlato} es «hablé» o «he hablado».
 
-El italiano hablado tiene un tiempo para el pasado, el *passato prossimo*, **hecho de auxiliar en presente más participio**: {ho parlato}, {abbiamo letto}, {Dio disse}, {Gesù è stato crocifisso}. No es un defecto, es un sistema: el italiano marca el pasado con el auxiliar {ho}, que es la primera persona del presente de {avere}. El resultado es que todo el pasado pasó a usar el presente como auxiliar.
+## El participio
 
-A quien aprende le parece confuso: {ho parlato} (hablé) y {parlo} (hablo) comparten el auxiliar. La diferencia está en el participio, que **carga el evento**. Sin el participio, {ho} es solo «yo tengo».
+{-are} da {-ato}: {parlato}. {-ere} da {-uto}: {creduto}. {-ire} da {-ito}: {dormito}. Varios son irregulares: {fatto} «hecho», {detto} «dicho», {scritto} «escrito», {visto} «visto», {venuto} «venido».
 
-## ¿{Avere} o {essere}?: la elección que cambia la traducción
+## avere o essere
 
-Los verbos transitivos usan {avere}: {ho mangiato} (comí), {ho scritto} (escribí), {ho letto} (leí). Los verbos de movimiento, de estado y los reflexivos usan {essere}: {sono andato} (fui), {sono stato} (estuve), {sono nato} (nací), {mi sono lavato} (me lavé).
+La mayoría usa {avere}. Usan {essere} los verbos de ir, venir, nacer, morir, quedarse y llegar a ser, y todos los reflexivos: {sono andato}, {è nato}, {è diventato}.
 
-Con {essere} el participio concuerda con el sujeto: {sono andato}, {sono andata}, {sono andati}, {sono andate}. Es la misma concordancia del adjetivo, y por eso {le ragazze sono partite} tiene {partite} y no {partito}. Con {avere} no pasa nada de eso: {abbiamo parlato} vale para una persona y para mil.
+## La concordancia
 
-## Los participios irregulares son un puñado
+Con {essere}, el participio concuerda con el sujeto: {Maria è venuta}, {i discepoli sono venuti}. Con {avere} queda en {-o}, a no ser que vaya antes {lo}, {la}, {li} o {le}: {l’ho vista} «la vi».
 
-**Los regulares son mecánicos**: {-are} pasa a {-ato} ({parlare} → {parlato}), {-ere} pasa a {-uto} ({leggere} → {letto}, {prendere} → {preso}), {-ire} pasa a {-ito} ({finire} → {finito}). Los irregulares se aprenden, y son pocos: {dire} → {detto}, {fare} → {fatto}, {leggere} → {letto}, {prendere} → {preso}, {scrivere} → {scritto}, {aprire} → {aperto}, {morire} → {morto}.
+## El otro pasado
 
-El riesgo está en los más frecuentes, que es una buena noticia. Y fíjate en que {stare} da {stato} y {essere} también da {stato}: misma forma, verbos distintos.
-
-## El puente con la Biblia
-
-{Dio disse} y {la luce fu scritta} muestran el traspaso entre dos maneras de decir el pasado. El discurso está en *passato prossimo*, {disse}, mientras que {fu} expresa un hecho consumado y usa {essere} en el pasado en vez de {è stato}.
-
-La distinción práctica: {disse} cuenta lo que ocurrió; {fu scritto} destaca el resultado, que sigue siendo válido después de ocurrir. En un evangelio, alternar los dos es lo que da al texto su ritmo entre narración y afirmación.`),
+La Biblia usa también el {passato remoto}, de una sola palabra: {disse} «dijo», {venne} «vino». Narra hechos lejanos. {disse} y {ha detto} no son el mismo tiempo.`),
   vocab: [
-    V('ho parlato', 'parlare', 'hablé'),
-    V('ha letto', 'leggere', 'leyó'),
-    V('sono andato', 'andare', 'fui (masc.)'),
-    V('sono andata', 'andare', 'fui (fem.)'),
+    V('creduto', 'credere', 'creído'),
     V('detto', 'dire', 'dicho'),
     V('fatto', 'fare', 'hecho'),
-    V('letto', 'leggere', 'leído'),
     V('scritto', 'scrivere', 'escrito'),
-    V('disse', 'dire', 'dijo'),
-    V('fu', 'essere', 'fue'),
-    V('dire', 'dire', 'decir'),
-    V('fare', 'fare', 'hacer'),
-    V('prendere', 'prendere', 'tomar'),
-    V('stato', 'stare', 'estado (participio)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cómo se dice «yo hablé»?'),
-    options: [T('io parlo'), T('ho parlato'), T('sono parlato'), T('avevo parlato')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('¿Qué auxiliar acompaña a andare?'),
-      options: [T('avere'), T('essere'), T('avere essere'), T('si')],
-      answer: 1,
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa: Maria ha ___ il pane (mangiare)'),
-      answer: 'mangiato',
-      hint: T('Participio de -are en -ato.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa: siamo arrivat_ al tempio'),
-      answer: 'i',
-      hint: T('Noi, masculino plural.'),
-    },
+    V('visto', 'vedere', 'visto'),
+    V('venuto', 'venire', 'venido'),
+    V('nato', 'nascere', 'nacido'),
+    V('diventato', 'diventare', 'llegado a ser'),
+    V('ricevuto', 'ricevere', 'recibido'),
+    V('abitare', 'abitare', 'habitar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El *passato prossimo* es auxiliar en presente más participio: {ho parlato}, {abbiamo letto}, {sono andato}.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Con {essere} el participio concuerda con el sujeto: {sono andata}, {sono andati}, {le ragazze sono partite}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Con {avere} el participio no concuerda: {abbiamo parlato} vale para una persona y para mil.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Participios regulares: {-are} → {-ato}, {-ere} → {-uto}, {-ire} → {-ito}; los irregulares son {detto}, {fatto}, {letto}, {preso}, {scritto}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T('El auxiliar nunca aparece solo: {ho mangiato}, y nunca {ho mangiato mangiato}.'),
-    },
+    { n: '1', text: T('Pasado = {avere} o {essere} en presente + participio.') },
+    { n: '2', text: T('Con {essere}, el participio concuerda con el sujeto.') },
+    { n: '3', text: T('Ir, venir, nacer, morir, quedarse, llegar a ser y reflexivos: {essere}.') },
   ],
   notes: [
-    {
-      label: T('¿Auxiliar o verbo?'),
-      text: T(
-        '{ho mangiato} puede ser «comí» o «he comido»: la elección viene de lo que exige el verbo principal, no de la intención del hablante. Los verbos de movimiento y de cambio de estado piden {essere} por convención, no por sentido, y por eso {sono partito} es correcto y {ho partito} no.',
-      ),
-    },
-    {
-      label: T('Disse y fu'),
-      text: T(
-        '{disse} es *passato prossimo* y relata; {fu} es el *passato remoto* de {essere} y resulta. Donde el español tiene un verbo, el italiano tiene dos, y pasar de uno a otro es lo que separa la narración de la afirmación en el texto bíblico.',
-      ),
-    },
+    { label: T('Partire'), text: T('«Partí» es {sono partito}, con {essere}, porque es un verbo de ir, como {andare}.') },
   ],
   examples: [
-    { text: 'Abbiamo letto la Scrittura.', gloss: T('Hemos leído las Escrituras.') },
-    { text: 'Gesù è stato crocifisso.', gloss: T('Jesús fue crucificado.') },
-    { text: 'Dio disse: «Sii luce».', gloss: T('Dios dijo: «Sea luz».') },
-    { text: 'Le ragazze sono partite.', gloss: T('Las chicas se fueron.') },
-    { text: 'Ho scritto la lettera.', gloss: T('Escribí la carta.') },
-    { text: 'Siamo arrivati al tempio.', gloss: T('Llegamos al templo.') },
-    { text: 'Mi sono lavato le mani.', gloss: T('Me lavé las manos.') },
-    { text: 'La legge fu scritta da Mosè.', gloss: T('La ley fue escrita por Moisés.') },
+    { text: 'È venuto in casa sua e i suoi non l’hanno ricevuto', gloss: T('Vino a lo suyo, y los suyos no lo recibieron.') },
+    { text: 'Perché mi hai visto, tu hai creduto', gloss: T('Porque me has visto, has creído.') },
+    { text: 'E la Parola è diventata carne', gloss: T('Y la Palabra se hizo carne.') },
   ],
   tables: [
-    {
-      caption: T('Auxiliares en el passato prossimo'),
-      head: ['Verbo', 'Auxiliar', 'Esempio'],
-      rows: [
-        ['transitivo', 'avere', 'ho mangiato il pane'],
-        ['transitivo', 'avere', 'ha scritto la lettera'],
-        ['movimento', 'essere', 'sono andato a Roma'],
-        ['stato', 'essere', 'sono stato malato'],
-        ['riflessivo', 'essere', 'mi sono lavato'],
-      ],
-    },
-    {
-      caption: T('Participio regular e irregular'),
-      head: ['Infinitivo', 'Participio', 'Tipo'],
-      rows: [
-        ['parlare', 'parlato', 'regolare: -are → -ato'],
-        ['finire', 'finito', 'regolare: -ire → -ito'],
-        ['leggere', 'letto', 'irregolare'],
-        ['prendere', 'preso', 'irregolare'],
-        ['dire', 'detto', 'irregolare'],
-        ['scrivere', 'scritto', 'irregolare'],
-        ['morire', 'morto', 'irregolare'],
-      ],
-    },
+    { caption: T('avere o essere'), head: [T('Verbo'), T('Auxiliar'), T('Ejemplo')], rows: [['parlare', 'avere', 'ho parlato'], ['vedere', 'avere', 'ho visto'], ['andare', 'essere', 'sono andato, sono andata'], ['nascere', 'essere', 'è nato, è nata'], ['alzarsi', 'essere', 'si è alzato, si è alzata']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Una mujer dice «vine». ¿Qué forma usa?'), options: [T('ho venuto'), T('sono venuto'), T('sono venuta')], answer: 2, explanation: T('{venire} usa {essere}, y el participio concuerda con quien habla: {-a}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Gesù ha ___ la verità» (dire).'), answer: 'detto', hint: T('Participio irregular.'), explanation: T('El participio de {dire} es {detto}, con dos t.') },
+    { kind: 'choose', prompt: T('¿Cuál de estas es {passato remoto}, y no {passato prossimo}?'), options: [T('è venuto'), T('ha detto'), T('venne')], answer: 2, explanation: T('El {passato remoto} es una sola palabra. Las otras llevan auxiliar.') },
+    { kind: 'match', prompt: T('Une el infinitivo con el participio.'), pairs: [{ a: 'fare', b: 'fatto' }, { a: 'scrivere', b: 'scritto' }, { a: 'vedere', b: 'visto' }, { a: 'credere', b: 'creduto' }], answer: [0, 1, 2, 3], explanation: T('Solo {creduto} es regular; los otros tres se memorizan.') },
   ],
 };

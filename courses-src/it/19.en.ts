@@ -2,167 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
-  title: T('The article: the whole system'),
-  subtitle: T('il, uno, un po’ d’acqua, dei'),
-  section: T('The article and the pronouns'),
-  body: C(`## Three articles and three counts
+  title: T('The article system'),
+  subtitle: T('il, uno, dei, del pane'),
+  section: T('Article and pronouns'),
+  bibleRef: ['JHN.1.6', 'LUK.15.11', 'MAT.7.9'],
+  body: C(`Besides the definite article there are the indefinite and the partitive.
 
-The definite points at something already known: {il libro} "the book" (the one in view, or the only one), {la casa} "the house", {i libri} "the books". The indefinite introduces: {un libro} "a book", {una casa} "a house". The partitive is the third, and it is the one Portuguese does not have: **dei** libri are some books, an indeterminate number, {delle} rose some roses. With countable nouns in the singular, the partitive looks like the indefinite: {un libro} can be one book or one of the books, and context says which.
+## The indefinite
 
-The three systems close into one grid. Definite: {il}, {lo}, {la}, {l’}, {i}, {gli}, {le}. Indefinite: {un}, {uno}, {una}. Partitive: {un}/{uno}/{una} in the singular, {dei}, {degli}, {delle} in the plural.
+{un} for the ordinary masculine, {uno} before s + consonant and z, {una} for the feminine, {un’} for the feminine before a vowel: {un libro}, {uno spirito}, {una casa}, {un’amica}. In the masculine, {un} before a vowel takes no apostrophe: {un uomo}.
 
-## {lo} and {l’}: the first letter decides
+## The partitive
 
-The masculine gains {lo} before **s + consonant**, {z}, {gn}, {ps} and {x}: {lo studente}, {lo zaino}, {lo gnomo}, {lo psicologo}, {lo yacht}. Before a vowel the article has no form of its own and becomes {l’}: {l’albero}, {l’uomo}, {l’amore}. The indefinite {uno} enters in exactly the same positions: {uno studente}, {uno zaino}, {uno gnomo}. And {un}, the ordinary form, never appears before a vowel or before those consonants.
+{di} + article gives "some": {del pane} "some bread", {dei libri} "some books". It is the plural of the indefinite. In the negative it disappears: {non ho pane}.
 
-## The partitive and the elision that carries it
+## When the article appears
 
-The plural partitive is born from {di + i}: {di + i} gives {dei}, {di + gli} gives {degli}, {di + le} gives {delle}. Before a vowel {di} joins nothing and simply stays: that is why Portuguese says "a little water" and Italian writes **{un po’ d’acqua}**, with a {d’} that looks like the remains of a preposition and is nothing of the kind. The same {d’} shows up in {d’acqua}, {dell’acqua}, {d’uomini}, and {delle} after a noun.
+Italian uses the article with ideas, {l’amore è paziente}, and with possessives, {il mio libro}. It does not with close family in the singular: {mio padre}, {tua madre}. But {i miei fratelli} and {il loro padre} have it.
 
-There is one distinction Portuguese does not make: when the noun is already determined, {di} becomes {del}, {dello}, {della}, {dei}, {degli} — and {dei} stops being partitive. You say {il libro di Paolo} "Paolo's book" and {dei libri} "some books", never {dei Paolo}.
+## When it does not
 
-## In the Bible
-
-John 1:6 opens with all three counts in one sentence: "Fu mandato da Dio un uomo, {il cui nome} era Giovanni". {Un uomo} is indefinite: that man is nobody yet as far as the reader is concerned. {Il cui nome} is definite and relative: the name is already his, and the article comes back precisely because the clause took it up again. And {da Dio} shows the preposition {da}, the same one as the {d’} in {d’acqua}, with origin instead of part.
-
-## Reading criterion
-
-Whenever {dei}, {degli} or {delle} appears, check whether the following noun is determined: determined means genitive and becomes {del}; undetermined means partitive and stays {dei}. And when the name already carries a proper noun, the article drops: {Dio}, {Maria}, {Roma}, without it and with a capital letter as the mark.`),
+With {Dio}, with names of cities and in many set phrases: {a casa}, {in terra}.`),
   vocab: [
-    V('un', 'un', 'a / one'),
-    V('uno', 'uno', 'one (before s, z, gn, ps)'),
-    V('una', 'una', 'a'),
-    V('libro', 'libro', 'book'),
-    V('studente', 'studente', 'student'),
-    V('zaino', 'zaino', 'backpack'),
-    V('albero', 'albero', 'tree'),
-    V('acqua', 'acqua', 'water'),
-    V('d’acqua', 'acqua', 'of water'),
-    V('po’', 'po’', 'a little'),
-    V('dei', 'di', 'some (of the)'),
-    V('delle', 'di', 'some (of the)'),
-    V('rosa', 'rosa', 'rose'),
-    V('giardino', 'giardino', 'garden'),
-    V('nome', 'nome', 'name'),
-    V('casa', 'casa', 'house'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('How do you translate un po’ d’acqua?'),
-    options: [
-      T('a little water'),
-      T('a small water'),
-      T('little water'),
-      T('the water of the little'),
-    ],
-    answer: 0,
-    hint: T('It is a partitive: some water.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: ___ studente (a student)'),
-      answer: 'uno',
-      hint: T('s + consonant takes uno.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('What is the plural partitive of la rosa?'),
-      options: [T('dei'), T('delle'), T('degli'), T('dela')],
-      answer: 1,
-      hint: T('Feminine plural.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Genitive of il libro: il libro ___ Paolo'),
-      answer: 'di',
-      hint: T('The noun is already determined.'),
-    },
+    V('uno', 'uno', 'one, a'),
+    V('madre', 'madre', 'mother'),
+    V('fratello', 'fratello', 'brother'),
+    V('paziente', 'paziente', 'patient'),
+    V('terra', 'terra', 'earth, land'),
+    V('pietra', 'pietra', 'stone'),
+    V('pesce', 'pesce', 'fish'),
+    V('serpente', 'serpente', 'snake'),
+    V('mio', 'mio', 'my'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The definite article points at something already identified; the indefinite introduces something new.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Lo enters before s + consonant, z, gn, ps and x; l’ enters before a vowel.'),
-    },
-    { n: '3', text: T('Uno enters exactly where lo would, and inflects like a masculine noun.') },
-    {
-      n: '4',
-      text: T(
-        'The plural partitive is born from di + article: di + i = dei, di + gli = degli, di + le = delle.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'With a determined noun the partitive does not fit: il libro di Paolo, not dei Paolo.',
-      ),
-    },
+    { n: '1', text: T('Indefinite: {un}, {uno}, {una}, {un’}.') },
+    { n: '2', text: T('The apostrophe in {un’} is only for the feminine.') },
+    { n: '3', text: T('Close family in the singular: possessive without article.') },
   ],
   notes: [
-    {
-      label: T('The d’ that means nothing'),
-      text: T(
-        'In {un po’ d’acqua}, {d’} is not "of" with a sense of its own: it is the preposition {di} elided before a vowel, and the noun that follows is the partitive’s complement. The same {d’} appears in {d’uomini}, {d’acqua}, {domani}, {dentro}.',
-      ),
-    },
-    {
-      label: T('Where the article drops'),
-      text: T(
-        'The article is missing when the noun is already determined by something else: a proper noun ({Dio}, {Milano}), a numeral ({tre libri}), or an indefinite pronoun ({ogni uomo}, {qualche libro}). Outside those three cases the omission sounds like an error.',
-      ),
-    },
+    { label: T('Un po’'), text: T('"A little" is {un po’ di}, with an apostrophe for the clipped syllable of {poco}.') },
   ],
   examples: [
-    { text: 'Un libro sulla tavola.', gloss: T('A book on the table.') },
-    { text: 'Uno studente con uno zaino.', gloss: T('A student with a backpack.') },
-    { text: 'Lo zaino dello studente.', gloss: T('The student’s backpack.') },
-    { text: 'Un po’ d’acqua.', gloss: T('A little water.') },
-    { text: 'Dei libri di Paolo.', gloss: T('Some of Paolo’s books.') },
-    { text: 'Delle rose del giardino.', gloss: T('Some of the garden’s roses.') },
-    { text: 'L’albero della piazza.', gloss: T('The tree in the square.') },
-    { text: 'Degli studenti della classe.', gloss: T('Some of the class’s students.') },
-    {
-      text: 'Fu mandato da Dio un uomo, il cui nome era Giovanni.',
-      gloss: T('A man was sent from God, whose name was John.'),
-    },
+    { text: 'Un uomo aveva due figli', gloss: T('A man had two sons.') },
+    { text: 'se il figlio gli chiede un pane, gli dia una pietra', gloss: T('if his son asks him for a loaf, will give him a stone') },
+    { text: 'Compro del pane e dei pesci.', gloss: T('I buy some bread and some fish.') },
   ],
   tables: [
-    {
-      caption: T('Definite article'),
-      head: ['Genere', 'Singolare', 'Plurale'],
-      rows: [
-        ['maschile', 'il libro', 'i libri'],
-        ['maschile s + consonante', 'lo studente', 'gli studenti'],
-        ['femminile', 'la casa', 'le case'],
-        ['ante vocale', 'l’albero', 'gli alberi'],
-      ],
-    },
-    {
-      caption: T('Indefinite and partitive'),
-      head: ['', 'Singolare', 'Plurale'],
-      rows: [
-        ['masc. comune', 'un libro', 'dei libri'],
-        ['masc. s + consonante', 'uno studente', 'degli studenti'],
-        ['femminile', 'una casa', 'delle case'],
-        ['con sostantivo', 'un po’ d’acqua', '—'],
-      ],
-    },
-    {
-      caption: T('Elision of di, a, da'),
-      head: ['Preposizione', 'Davanti all’articolo', 'Esempio'],
-      rows: [
-        ['di', 'dell’', 'dell’acqua'],
-        ['a', 'all’', 'all’altra riva'],
-        ['da', 'dall’', 'dall’inizio'],
-        ['in', 'nel', 'nel libro'],
-        ['su', 'sul', 'sul mare'],
-      ],
-    },
+    { caption: T('The indefinite article'), head: [T('Form'), T('When'), T('Example')], rows: [['un', T('masculine'), 'un libro, un uomo'], ['uno', T('masculine, s + consonant or z'), 'uno specchio'], ['una', T('feminine'), 'una casa'], ['un’', T('feminine, vowel'), 'un’amica']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which one is spelled correctly?'), options: [T('un’uomo'), T('un uomo'), T('uno uomo')], answer: 1, explanation: T('With the masculine, {un} takes no apostrophe.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with the partitive: "Vuoi ___ pane?" (di + il).'), answer: 'del', hint: T('It is the merged form from lesson 16.'), explanation: T('The partitive has the same form as {di} + article.') },
+    { kind: 'choose', prompt: T('"My father" is:'), options: [T('il mio padre'), T('mio padre'), T('padre il mio')], answer: 1, explanation: T('A close relative in the singular does without the article.') },
+    { kind: 'match', prompt: T('Match the noun with its indefinite article.'), pairs: [{ a: 'libro', b: 'un' }, { a: 'specchio', b: 'uno' }, { a: 'casa', b: 'una' }, { a: 'anima', b: 'un’' }], answer: [0, 1, 2, 3], explanation: T('The article depends on gender and on the first sound.') },
   ],
 };

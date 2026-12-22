@@ -2,165 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
-  title: T('O artigo: o sistema completo'),
-  subtitle: T('il, uno, un po’ d’acqua, dei'),
+  title: T('O sistema do artigo'),
+  subtitle: T('il, uno, dei, del pane'),
   section: T('O artigo e os pronomes'),
-  body: C(`## Três artigos e três contagens
+  bibleRef: ['JHN.1.6', 'LUK.15.11', 'MAT.7.9'],
+  body: C(`Além do artigo definido, há o indefinido e o partitivo.
 
-O definido aponta para algo que já se sabe: {il libro} «o livro» (aquele que está à vista, ou o único), {la casa} «a casa», {i libri} «os livros». O indefinido introduz: {un libro} «um livro», {una casa} «uma casa». O partitivo é o terceiro, e é o que o português não tem: **dei** libri são alguns livros, um número indeterminado, {delle} rose algumas rosas. Com substantivos contáveis no singular, o partitivo coincide com o indefinido: {un libro} pode ser um livro ou um dos livros, e o contexto diz qual.
+## O indefinido
 
-Os três sistemas fecham num quadro só. Definido: {il}, {lo}, {la}, {l’}, {i}, {gli}, {le}. Indefinido: {un}, {uno}, {una}. Partitivo: {un}/{uno}/{una} no singular, {dei}, {degli}, {delle} no plural.
+{un} para o masculino comum, {uno} antes de s + consoante e de z, {una} para o feminino, {un’} para o feminino antes de vogal: {un libro}, {uno spirito}, {una casa}, {un’amica}. No masculino, {un} antes de vogal não leva apóstrofo: {un uomo}.
 
-## {lo} e {l’}: a inicial manda
+## O partitivo
 
-O masculino ganha {lo} diante de **s + consoante**, {z}, {gn}, {ps} e {x}: {lo studente}, {lo zaino}, {lo gnomo}, {lo psicologo}, {lo yacht}. Diante de vogal, o artigo não tem forma própria e vira {l’}: {l’albero}, {l’uomo}, {l’amore}. O indefinido {uno} entra exatamente nas mesmas posições: {uno studente}, {uno zaino}, {uno gnomo}. E {un}, que é a forma comum, nunca aparece diante de vogal nem dessas consoantes.
+{di} + artigo dá «algum, uns»: {del pane} «pão, um pouco de pão», {dei libri} «uns livros». É o plural do indefinido. Na negativa ele some: {non ho pane}.
 
-## O partitivo e a elisão que o sustenta
+## Quando o artigo aparece
 
-O partitivo plural nasce de {di + i}: {di + i} dá {dei}, {di + gli} dá {degli}, {di + le} dá {delle}. Diante de vogal, o {di} não se junta a nada e fica só: é por isso que o português diz «um pouco de água» e o italiano escreve **{un po’ d’acqua}**, com um {d’} que parece um resto de preposição e não é nada disso. O mesmo {d’} aparece em {d’acqua}, {dell’acqua}, {d’uomini}, {delle} depois de substantivo.
+O italiano usa artigo com ideias, {l’amore è paziente}, e com o possessivo, {il mio libro}. Não usa com família próxima no singular: {mio padre}, {tua madre}. Mas {i miei fratelli} e {il loro padre} têm artigo.
 
-E há uma distinção que o português não faz: quando o substantivo já está determinado, {di} vira {del}, {dello}, {della}, {dei}, {degli} — e {dei} deixa de ser partitivo. Diz-se {il libro di Paolo} «o livro de Paulo» e {dei libri} «alguns livros», nunca {dei Paolo}.
+## Quando não aparece
 
-## Na Bíblia
-
-Gv 1:6 abre com as três contagens na mesma frase: «Fu mandato da Dio un uomo, {il cui nome} era Giovanni». {Un uomo} é indefinido: aquele homem ainda não é ninguém para o leitor. {Il cui nome} é definido e relativo: o nome já é dele, e o artigo volta justamente porque a oração o retomou. E {da Dio} mostra a preposição {da}, a mesma de {d’} no {d’acqua}, com origem em vez de parte.
-
-## O que ler
-
-Sempre que aparecer {dei}, {degli} ou {delle}, verifique se o substantivo seguinte está determinado: determinado é genitivo e vira {del}; indeterminado é partitivo e fica {dei}. E quando o nome já vem com nome próprio, o o artigo some: {Dio}, {Maria}, {Roma} — sem e com maiúscula é a marca.`),
+Com {Dio}, com nomes de cidade e em muitas expressões: {a casa}, {in terra}.`),
   vocab: [
-    V('un', 'un', 'um/uma'),
-    V('uno', 'uno', 'um (antes de s, z, gn, ps)'),
-    V('una', 'una', 'uma'),
-    V('libro', 'libro', 'livro'),
-    V('studente', 'studente', 'estudante'),
-    V('zaino', 'zaino', 'mochila'),
-    V('albero', 'albero', 'árvore'),
-    V('acqua', 'acqua', 'água'),
-    V('d’acqua', 'acqua', 'de água'),
-    V('po’', 'po’', 'pouco'),
-    V('dei', 'di', 'de os (alguns)'),
-    V('delle', 'di', 'de as (algumas)'),
-    V('rosa', 'rosa', 'rosa'),
-    V('giardino', 'giardino', 'jardim'),
-    V('nome', 'nome', 'nome'),
-    V('casa', 'casa', 'casa'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Como se traduz un po’ d’acqua?'),
-    options: [T('um pouco de água'), T('uma água pequena'), T('pouca água'), T('a água do pouco')],
-    answer: 0,
-    hint: T('É um partitivo: some algo de água.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: ___ studente (um estudante)'),
-      answer: 'uno',
-      hint: T('s + consoante pede uno.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual é o partitivo plural de la rosa?'),
-      options: [T('dei'), T('delle'), T('degli'), T('dela')],
-      answer: 1,
-      hint: T('Feminino plural.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Genitivo de il libro: il libro ___ Paolo'),
-      answer: 'di',
-      hint: T('O substantivo já está determinado.'),
-    },
+    V('uno', 'uno', 'um'),
+    V('madre', 'madre', 'mãe'),
+    V('fratello', 'fratello', 'irmão'),
+    V('paziente', 'paziente', 'paciente'),
+    V('terra', 'terra', 'terra'),
+    V('pietra', 'pietra', 'pedra'),
+    V('pesce', 'pesce', 'peixe'),
+    V('serpente', 'serpente', 'serpente'),
+    V('mio', 'mio', 'meu'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O artigo definido aponta para algo já identificado; o indefinido introduz algo novo.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Lo entra diante de s + consoante, z, gn, ps e x; l’ entra diante de vogal.'),
-    },
-    {
-      n: '3',
-      text: T('Uno entra exatamente onde entraria lo, e flexiona como substantivo masculino.'),
-    },
-    {
-      n: '4',
-      text: T(
-        'O partitivo plural nasce de di + artigo: di + i = dei, di + gli = degli, di + le = delle.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Com substantivo determinado o partitivo não cabe: il libro di Paolo, não dei Paolo.',
-      ),
-    },
+    { n: '1', text: T('Indefinido: {un}, {uno}, {una}, {un’}.') },
+    { n: '2', text: T('Apóstrofo em {un’} só no feminino.') },
+    { n: '3', text: T('Família próxima no singular: possessivo sem artigo.') },
   ],
   notes: [
-    {
-      label: T('O d’ que não significa nada'),
-      text: T(
-        'Em {un po’ d’acqua}, {d’} não é "de" com sentido: é a preposição {di} elidida diante de vogal, e o substantivo que vem depois é o complemento do partitivo. O mesmo {d’} aparece em {d’uomini}, {d’acqua}, {domani}, {dentro}.',
-      ),
-    },
-    {
-      label: T('Onde o artigo some'),
-      text: T(
-        'O artigo falta quando o substantivo já está determinado por outra coisa: nome próprio ({Dio}, {Milano}), numeral ({tre libri}), ou pronome indefinido ({ogni uomo}, {qualche libro}). Fora desses três casos a omissão soa como erro.',
-      ),
-    },
+    { label: T('Un po’'), text: T('«Um pouco de» é {un po’ di}, com apóstrofo no lugar da sílaba cortada de {poco}.') },
   ],
   examples: [
-    { text: 'Un libro sulla tavola.', gloss: T('Um livro sobre a mesa.') },
-    { text: 'Uno studente con uno zaino.', gloss: T('Um estudante com uma mochila.') },
-    { text: 'Lo zaino dello studente.', gloss: T('A mochila do estudante.') },
-    { text: 'Un po’ d’acqua.', gloss: T('Um pouco de água.') },
-    { text: 'Dei libri di Paolo.', gloss: T('Alguns livros de Paulo.') },
-    { text: 'Delle rose del giardino.', gloss: T('Algumas rosas do jardim.') },
-    { text: 'L’albero della piazza.', gloss: T('A árvore da praça.') },
-    { text: 'Degli studenti della classe.', gloss: T('Os estudantes da turma.') },
-    {
-      text: 'Fu mandato da Dio un uomo, il cui nome era Giovanni.',
-      gloss: T('Foi enviado por Deus um homem, cujo nome era João.'),
-    },
+    { text: 'Un uomo aveva due figli', gloss: T('Um homem tinha dois filhos.') },
+    { text: 'se il figlio gli chiede un pane, gli dia una pietra', gloss: T('Se o filho lhe pede um pão, que lhe dê uma pedra') },
+    { text: 'Compro del pane e dei pesci.', gloss: T('Compro pão e uns peixes.') },
   ],
   tables: [
-    {
-      caption: T('Artigo definido'),
-      head: ['Genere', 'Singolare', 'Plurale'],
-      rows: [
-        ['maschile', 'il libro', 'i libri'],
-        ['maschile s + consonante', 'lo studente', 'gli studenti'],
-        ['femminile', 'la casa', 'le case'],
-        ['ante vocale', 'l’albero', 'gli alberi'],
-      ],
-    },
-    {
-      caption: T('Indefinido e partitivo'),
-      head: ['', 'Singolare', 'Plurale'],
-      rows: [
-        ['masc. comune', 'un libro', 'dei libri'],
-        ['masc. s + consonante', 'uno studente', 'degli studenti'],
-        ['femminile', 'una casa', 'delle case'],
-        ['con sostantivo', 'un po’ d’acqua', '—'],
-      ],
-    },
-    {
-      caption: T('Elisão de di, a, da'),
-      head: ['Preposizione', 'Davanti all’articolo', 'Esempio'],
-      rows: [
-        ['di', 'dell’', 'dell’acqua'],
-        ['a', 'all’', 'all’altra riva'],
-        ['da', 'dall’', 'dall’inizio'],
-        ['in', 'nel', 'nel libro'],
-        ['su', 'sul', 'sul mare'],
-      ],
-    },
+    { caption: T('O artigo indefinido'), head: [T('Forma'), T('Quando'), T('Exemplo')], rows: [['un', T('masculino'), 'un libro, un uomo'], ['uno', T('masculino, s + consoante ou z'), 'uno specchio'], ['una', T('feminino'), 'una casa'], ['un’', T('feminino, vogal'), 'un’amica']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual está escrito certo?'), options: [T('un’uomo'), T('un uomo'), T('uno uomo')], answer: 1, explanation: T('Com masculino, {un} não leva apóstrofo.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com o partitivo: «Vuoi ___ pane?» (di + il).'), answer: 'del', hint: T('É a fusão da lição 16.'), explanation: T('O partitivo tem a mesma forma de {di} + artigo.') },
+    { kind: 'choose', prompt: T('«Meu pai» é:'), options: [T('il mio padre'), T('mio padre'), T('padre il mio')], answer: 1, explanation: T('Parente próximo no singular dispensa o artigo.') },
+    { kind: 'match', prompt: T('Ligue o nome ao artigo indefinido.'), pairs: [{ a: 'libro', b: 'un' }, { a: 'specchio', b: 'uno' }, { a: 'casa', b: 'una' }, { a: 'anima', b: 'un’' }], answer: [0, 1, 2, 3], explanation: T('O artigo depende do gênero e do primeiro som.') },
   ],
 };

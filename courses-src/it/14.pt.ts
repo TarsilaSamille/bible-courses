@@ -2,146 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
-  title: T('Voz passiva'),
-  subtitle: T('fu scritto; si vendono case'),
+  title: T('A voz passiva'),
+  subtitle: T('è scritto, fu fatto, si vende'),
   section: T('Os pronomes e a passiva'),
-  body: C(`## Duas passivas, e só uma é a que você conhece
+  bibleRef: ['JHN.1.3', 'JHN.1.10', 'MAT.5.4'],
+  body: C(`Na passiva, o sujeito recebe a ação. Faz-se com {essere} + particípio: {il libro è scritto da Luca} «o livro é escrito por Lucas».
 
-A passiva clássica, literária e bíblica, usa {essere} mais participio: {Il Vangelo fu scritto}, «o Evangelho foi escrito». **O participio concorda com o sujeito**, {Cristo fu crocifisso}, {le parole furono scritte}, e o agente, se vier, vem com {da}: {fu scritto da Giovanni}.
+## O tempo está em essere
 
-Repare que a passiva clássica conjugou {essere} no passado: {fu}, {furono}. É a mesma construção do *passato prossimo*, {fu scritto} vale como {è stato scritto}, com a diferença de que aqui o foco é o resultado: a escritura está feita, e o efeito permanece.
+{è scritto} «é escrito», {fu scritto} «foi escrito», {sarà scritto} «será escrito», {è stato scritto} também «foi escrito», no passado composto. O auxiliar nunca é {avere}, nem no passado composto.
 
-## {Si} mais verbo pronominal: a do dia a dia
+## O particípio concorda
 
-No italiano cotidiano, a passiva é {si} mais verbo pronominal: {Si vendono case}, «se vendem casas», {Si parla italiano}. **O verbo agora concorda com o sujeito da frase**: {le case si vendono}, {i libri si leggono}, {le donne si incontrano}.
+{la lettera è scritta}, {i libri sono scritti}, {le parole furono scritte}.
 
-É aqui que muita tradução tropeça. {Si vendono case} não quer dizer que as casas se vendem umas às outras: o {si} **aqui é partícula passiva**, e a frase significa que o mundo vende casas. Traduzir {si} por «se» cria uma ambiguidade que o italiano nativo não sente.
+## da, o autor
 
-## Nem todo {si} é passiva
+«Por» é {da}, que se junta ao artigo: {dal padre} «pelo pai». Com a pessoa por meio de quem, usa-se {per mezzo di}.
 
-Em {si lava} «ele lava a si mesmo», o {si} é pronome reflexivo. A diferença: se {si} vem antes de verbo transitivo direto e o sujeito faz a ação em si mesmo, é reflexivo, {si lava le mani}, «lava as próprias mãos»; se o sentido é passivo, é partícula, {si vendono case}.
+## venire e si
 
-O contexto decide. Em {Maria si è vestita} pode ser «Maria se vestiu» ou «Maria foi vestida» por outra pessoa. A ambiguidade é real, e os falantes a resolvem pela informação que têm: quem fala sabe se foi ela quem vestiu.
-
-## Na Bíblia
-
-Nos textos bíblicos, {fu scritto} focaliza o resultado: a escritura aconteceu e o efeito permanece. {Scrisse} ou {aveva scritto} relatam a ação do escriba, quem escreveu, quando e com que esforço. Num evangelho, escolher entre {fu scritto} e {scrisse} muda o ponto de vista: o primeiro fala do texto, o segundo fala do escriba.
-
-## O que ler
-
-Se a frase tiver {essere} mais participio, é a passiva clássica: procure o {da} para achar o agente. Se tiver {si} mais verbo, pergunte se o {si} é reflexivo ou partícula passiva, e a resposta está em quem faz a ação.`),
+{venire} no lugar de {essere} mostra a ação acontecendo: {la porta viene aperta} «a porta está sendo aberta». E {si} faz uma passiva sem autor: {si vende una casa} «vende-se uma casa», {si vendono case} «vendem-se casas». O verbo concorda com a coisa.`),
   vocab: [
-    V('fu scritto', 'scrivere', 'foi escrito'),
-    V('sarà salvato', 'salvare', 'será salvo'),
-    V('fu crocifisso', 'crocifiggere', 'foi crucificado'),
-    V('si vendono', 'vendere', 'vendem-se'),
-    V('si dice', 'dire', 'diz-se'),
-    V('si lava', 'lavarsi', 'lava-se'),
-    V('si parla', 'parlare', 'fala-se'),
-    V('essere', 'essere', 'ser'),
-    V('partecipio', 'partecipio', 'participio'),
-    V('Vangelo', 'Vangelo', 'Evangelho'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em si vendono case, com quem o verbo concorda?'),
-    options: [T('Com case'), T('Sempre no singular'), T('Com o agente'), T('Com si')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: Il Vangelo fu ___ (scrivere)'),
-      answer: 'scritto',
-      hint: T('Participio irregular.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase tem uso reflexivo?'),
-      options: [
-        T('Si parla italiano.'),
-        T('Maria si lava.'),
-        T('Si vendono case.'),
-        T('Si dice la verità.'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'fill',
-      prompt: T('Concorde o participio: le parole fu___ scritte'),
-      answer: 'rono',
-      hint: T('Essere + participio plural.'),
-    },
+    V('scrivere', 'scrivere', 'escrever'),
+    V('lettera', 'lettera', 'carta, letra'),
+    V('vendere', 'vendere', 'vender'),
+    V('aperto', 'aprire', 'aberto'),
+    V('porta', 'porta', 'porta'),
+    V('da', 'da', 'por, de (origem)'),
+    V('consolare', 'consolare', 'consolar'),
+    V('chiamare', 'chiamare', 'chamar'),
+    V('afflitto', 'afflitto', 'aflito'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'A passiva clássica é {essere} mais participio, e o participio concorda com o sujeito: {fu scritto}, {le parole furono scritte}.',
-      ),
-    },
-    { n: '2', text: T('O agente entra com {da}: {fu scritto da Giovanni}, {fu dato da Mosè}.') },
-    {
-      n: '3',
-      text: T(
-        'A passiva de {si} faz o verbo concordar com o sujeito: {si vendono case}, {le case si vendono}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{Si} é reflexivo quando a ação recai sobre o sujeito ({si lava}) e partícula quando o sentido é passivo ({si vendono case}).',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{Maria si è vestita} admite as duas leituras: reflexo, «se vestiu», ou passivo, «foi vestida».',
-      ),
-    },
+    { n: '1', text: T('Passiva = {essere} no tempo certo + particípio que concorda.') },
+    { n: '2', text: T('O autor vem com {da}.') },
+    { n: '3', text: T('{si} + verbo: singular com uma coisa, plural com várias.') },
   ],
   notes: [
-    {
-      label: T('La passiva con essere'),
-      text: T(
-        'A passiva italiana troca de auxiliar conforme o movimento: {è amato} e {è andato} usam {essere}, {è stato scritto} usa {avere}. O que conta é se o sujeito faz a ação ou apenas a sofre.',
-      ),
-    },
-    {
-      label: T('O resultado, e não a ação'),
-      text: T(
-        '{fu scritto} focaliza o resultado: a escritura aconteceu e o efeito permanece. {Scrisse} e {aveva scritto} relatam a ação do escriba, quem escreveu, quando e com que esforço. Num evangelho, a escolha entre os dois muda o ponto de vista.',
-      ),
-    },
+    { label: T('Dois sentidos de è aperta'), text: T('{la porta è aperta} pode ser «está aberta» ou «é aberta». Com {viene aperta} só sobra a ação.') },
   ],
   examples: [
-    { text: 'Il Vangelo fu scritto.', gloss: T('O Evangelho foi escrito.') },
-    { text: 'La legge fu scritta da Mosè.', gloss: T('A lei foi escrita por Moisés.') },
-    { text: 'Cristo fu crocifisso.', gloss: T('Cristo foi crucificado.') },
-    { text: 'Si vendono case.', gloss: T('Vendem-se casas.') },
-    { text: 'Le case si vendono.', gloss: T('As casas se vendem.') },
-    { text: 'Si parla italiano.', gloss: T('Fala-se italiano.') },
-    { text: 'Maria si è vestita.', gloss: T('Maria se vestiu.') },
-    { text: 'Lui si lava le mani.', gloss: T('Ele lava as próprias mãos.') },
+    { text: 'e il mondo fu fatto per mezzo di lui', gloss: T('E o mundo foi feito por meio dele.') },
+    { text: 'perché saranno consolati', gloss: T('Porque serão consolados.') },
+    { text: 'Qui si vendono libri.', gloss: T('Aqui se vendem livros.') },
   ],
   tables: [
-    {
-      caption: T('Duas construções'),
-      head: ['Struttura', 'Esempio', 'Evidenza'],
-      rows: [
-        ['essere + participio', 'fu scritto', 'il risultato'],
-        ['si + verbo', 'si vendono case', 'l’azione'],
-      ],
-    },
-    {
-      caption: T('O participio concorda com o sujeito'),
-      head: ['Frase', 'Participio', 'Soggetto'],
-      rows: [
-        ['Il Vangelo fu scritto', 'scritto', 'maschile singolare'],
-        ['Le parole furono scritte', 'scritte', 'femminile plurale'],
-        ['I libri furono scritti', 'scritti', 'maschile plurale'],
-        ['Le ragazze sono partite', 'partite', 'femminile plurale'],
-      ],
-    },
+    { caption: T('A passiva em cada tempo'), head: [T('Tempo'), T('«A carta… escrita»')], rows: [[T('presente'), 'è scritta'], ['imperfetto', 'era scritta'], ['passato prossimo', 'è stata scritta'], ['passato remoto', 'fu scritta'], [T('futuro'), 'sarà scritta']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«As palavras foram escritas» é:'), options: [T('Le parole furono scritto'), T('Le parole fu scritte'), T('Le parole furono scritte')], answer: 2, explanation: T('{parole} é feminino plural: verbo no plural e particípio em {-e}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Il libro è scritto ___ Luca».'), answer: 'da', hint: T('Quem fez a ação.'), explanation: T('O autor da passiva vem com {da}.') },
+    { kind: 'choose', prompt: T('O auxiliar em {è stato scritto} é:'), options: [T('avere'), T('venire'), T('essere')], answer: 2, explanation: T('{è} e {stato} vêm os dois de {essere}.') },
+    { kind: 'match', prompt: T('Ligue a ativa à passiva.'), pairs: [{ a: 'scrive', b: 'è scritto' }, { a: 'scriverà', b: 'sarà scritto' }, { a: 'scriveva', b: 'era scritto' }, { a: 'ha scritto', b: 'è stato scritto' }], answer: [0, 1, 2, 3], explanation: T('O tempo do verbo ativo passa para {essere}.') },
   ],
 };

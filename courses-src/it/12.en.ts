@@ -3,155 +3,61 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 12,
   title: T('Combined pronouns, ci and ne'),
-  subtitle: T('me lo, te ne, ce lo'),
-  section: T('The pronouns and the passive'),
-  body: C(`## The order of the pronouns is fixed
+  subtitle: T('me lo, te ne, glielo'),
+  section: T('Pronouns and the passive'),
+  bibleRef: ['LUK.15.16', 'MAT.7.11'],
+  body: C(`When two pronouns meet, the person comes first and the thing second.
 
-When an indirect pronoun ({mi}, {ti}, {si}, {ci}, {vi}) and a direct one ({lo}, {la}, {li}, {le}) appear together, Italian **collapses them into a single form**, in an order that cannot be negotiated: {me lo}, {te ne}, {ce lo}, {glielo}. The object always comes in the middle, as in {me lo dai}.
+## me lo, te lo
 
-The rule about {ci} is the **one configuration** to know: before {lo}, {la}, {li} or {le}, {ci} becomes {ce}, because {ce} plus {lo} sounds better than {ci} plus {lo}. From {ce lo diamo} ("we give it to him") comes {dammelo}, and the whole group can stick to the verb: {diccelo}, {eccolo}.
+{mi}, {ti}, {ci}, {vi} change {i} to {e}: {me lo dai} "you give it to me", {ve lo dico} "I tell you this", {ce la mostra} "he shows it to us".
 
-## {Ci}, {ce} and {vi}: three that get mixed up
+## glielo
 
-{ci} is place: {Qui ci trova?}, "Who is here?"; {Vivo qui}, where {ci} sticks to {qui} and is almost redundant. {ci} can also stand for a person, the Italian habit of using {ci} for "us": {Dio ci ama}, "God loves us". And with verbs like {dare}, {ci} is the {a} to us: {Dammi il pane}.
+{gli} "to him" and {le} "to her" become one form, {glie-}, joined to the second: {glielo do} "I give it to him" or "to her". In current usage it also serves for "to them".
 
-{vi} is {voi} as an object, {vi do}, "to you I give". And {si} is the third-person reflexive: {loro parla di sé}, "he speaks of himself".
+## ne
 
-## {Ne}: the replacement for {di}
+{ne} is "of it, of them, about it": {ne parlo} "I talk about it". With a quantity it is compulsory: {quanti figli hai? Ne ho due} "how many children do you have? I have two".
 
-{ne} replaces a complement introduced by {di}, and the preposition disappears: {parla di Gesù} becomes {ne parla}. {Ho visto un libro} becomes {ne ho visto uno}. {ne} comes before the verb, as a clitic, and what it replaces can be a person, a place or a quantity: {Vieni da Italia? — Sì, ne vengo}.
+## ci
 
-Translating {ne} as "of him" is wrong half the time. {Ne ho visto due} is neither "I saw two of them" nor "I am two years old": it is "I saw two, of the ones I saw".
+Besides "us", {ci} is "there, in it": {ci vado} "I am going there", {ci credo} "I believe in it".
 
-## {Dio} {ce} {lo} {dona}
+## Reflexives
 
-In {Dio ce lo dona}, {ce} points to us, {lo} identifies what is given, and {donare} is the verb. It is **the shortest construction in Italian and the most informative**: pronoun, person, thing and action in a phrase of five words. A literal rendering of "Dio ce lo dona" misses the point; in natural Italian it is {Dio ce lo dona}, "God gives us this".
-
-## Reading criterion
-
-Whenever you see two pronouns glued together, undo them in order: who receives ({mi}, {ci}, {vi}), what is received ({lo}, {la}, {li}, {le}), and {ne}. And if the sentence has {ne} with no visible {di}, look for the {di} it replaced: it is in the previous clause, or it is implied.`),
+{mi alzo}, {ti alzi}, {si alza}, {ci alziamo}, {vi alzate}, {si alzano}: "I get up, you get up" and so on.`),
   vocab: [
-    V('me lo', 'me', 'it to me'),
-    V('ce lo', 'ci', 'it to us'),
-    V('te ne', 'te', 'it to you'),
-    V('pensaci', 'pensare', 'think about it!'),
-    V('glielo', 'gli', 'it to him'),
-    V('melo', 'me', 'it to me'),
-    V('ci', 'ci', 'us / there'),
-    V('vi', 'vi', 'to you'),
-    V('ne', 'ne', 'of it/of them'),
-    V('si', 'si', 'himself'),
-    V('donare', 'donare', 'to give'),
-    V('vendere', 'vendere', 'to sell'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Why ce lo and not ci lo?'),
-    options: [
-      T('ci becomes ce before lo, la, li or le'),
-      T('They are different words'),
-      T('It is a typing error'),
-      T('Because ci is plural'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Transform: ci + lo → ___'),
-      answer: 'ce lo',
-      hint: T('Ci changes shape before lo.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Transform: parla di me → ___ parla'),
-      answer: 'ne',
-      hint: T('Ne replaces di me.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('What does ne ho due mean?'),
-      options: [
-        T('I am two years old'),
-        T('I have two of them'),
-        T('I give two to him'),
-        T('I am in two places'),
-      ],
-      answer: 1,
-    },
+    V('dare', 'dare', 'to give'),
+    V('mostrare', 'mostrare', 'to show'),
+    V('domandare', 'domandare', 'to ask'),
+    V('due', 'due', 'two'),
+    V('figlio', 'figlio', 'son'),
+    V('quanto', 'quanto', 'how much'),
+    V('nessuno', 'nessuno', 'no one'),
+    V('ne', 'ne', 'of it, of them'),
+    V('dono', 'dono', 'gift'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('The order is indirect, direct, {ne}: {me lo}, {te ne}, {ce lo}, {glielo}.'),
-    },
-    {
-      n: '2',
-      text: T('{Ci} becomes {ce} before {lo}, {la}, {li} or {le}: {ce lo diamo}, never {ci lo}.'),
-    },
-    {
-      n: '3',
-      text: T(
-        '{Vi} is {voi} as an object, {vi do}, and {si} is the third-person reflexive, {loro parla di sé}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{Ne} replaces an expression with {di}, and {di} disappears: {parla di Gesù} → {ne parla}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'In the affirmative imperative the group glues to the verb: {dammelo}, {diccelo}, {eccolo}.',
-      ),
-    },
+    { n: '1', text: T('Person before thing: {me lo}, {te la}, {ce li}, {ve le}.') },
+    { n: '2', text: T('{gli} or {le} + {lo} = {glielo}, one word.') },
+    { n: '3', text: T('A number or quantity on its own requires {ne}.') },
   ],
   notes: [
-    {
-      label: T('{Ne} and {ci} in the same slot'),
-      text: T(
-        '{ne} and {ci} occupy the same position: where one goes in, the other goes in. It is a rule of replacement and not of sense, which is why {me ne} and {me ci} live side by side in spoken Italian.',
-      ),
-    },
-    {
-      label: T('Five words, three facts'),
-      text: T(
-        '{Dio ce lo dona} is the shortest construction in Italian and the most informative: the pronoun {ce} says to whom, {lo} says what, and the verb says the action. English needs a whole clause for the three.',
-      ),
-    },
+    { label: T('With infinitive and command'), text: T('Both attach at the end: {dirmelo} "to tell me so", {dimmelo!} "tell me so!", {datecelo!} "give it to us!".') },
   ],
   examples: [
-    { text: 'Dammi il libro.', gloss: T('Give me the book.') },
-    { text: 'Me lo dai?', gloss: T('Will you give it to me?') },
-    { text: 'Dio ce lo dona.', gloss: T('God gives us this.') },
-    { text: 'Ne parla bene.', gloss: T('He speaks well of it.') },
-    { text: 'Ne ho visto due.', gloss: T('I saw two.') },
-    { text: 'Pensaci.', gloss: T('Think about it.') },
-    { text: 'C’era un uomo.', gloss: T('There was a man.') },
-    { text: 'Parlane con lui.', gloss: T('Talk to him about it.') },
+    { text: 'ma nessuno gliene dava', gloss: T('But no one gave him any.') },
+    { text: 'darà cose buone a quelli che gliele domandano', gloss: T('He will give good things to those who ask him for them.') },
+    { text: 'Quanti figli hai? Ne ho tre.', gloss: T('How many children do you have? I have three.') },
   ],
   tables: [
-    {
-      caption: T('Ordem dos pronomes'),
-      head: ['Indiretto', 'Diretto', 'Particella'],
-      rows: [
-        ['mi, ti, si, ci, vi', 'lo, la, li, le', 'ne'],
-        ['me lo', 'ce lo', 'te ne'],
-        ['glielo', 'melo', 'dillo'],
-      ],
-    },
-    {
-      caption: T('Ce, ci, vi, ne, si'),
-      head: ['Pronome', 'Esempio', 'Glossa'],
-      rows: [
-        ['ci', 'Dio ci ama', 'noi'],
-        ['ce', 'Dio ce lo dona', 'noi + lo'],
-        ['vi', 'vi do', 'voi'],
-        ['ne', 'ne parla', 'di qualcosa'],
-        ['si', 'si lava', 'riflessivo'],
-      ],
-    },
+    { caption: T('Combinations'), head: [T('Person'), 'lo', 'la', 'li', 'le', 'ne'], rows: [['mi', 'me lo', 'me la', 'me li', 'me le', 'me ne'], ['ti', 'te lo', 'te la', 'te li', 'te le', 'te ne'], ['gli, le', 'glielo', 'gliela', 'glieli', 'gliele', 'gliene'], ['ci', 'ce lo', 'ce la', 'ce li', 'ce le', 'ce ne'], ['vi', 've lo', 've la', 've li', 've le', 've ne']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"I tell you this" is:'), options: [T('Te lo dico'), T('Ti lo dico'), T('Lo ti dico')], answer: 0, explanation: T('{ti} becomes {te} before another pronoun, and the person comes first.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Quanti libri hai? ___ ho cinque".'), answer: 'Ne', hint: T('"Of them".'), explanation: T('When the noun is not repeated after the number, {ne} comes in.') },
+    { kind: 'choose', prompt: T('{gliele} in Matthew 7:11 joins:'), options: [T('to him + the things'), T('to her + the father'), T('to us + the things')], answer: 0, explanation: T('{gli} "to him", the Father, and {le} "them", {cose buone}.') },
+    { kind: 'match', prompt: T('Match the Italian with its meaning.'), pairs: [{ a: 'ci vado', b: T('I am going there') }, { a: 'ne parlo', b: T('I talk about it') }, { a: 'ci credo', b: T('I believe in it') }, { a: 'glielo do', b: T('I give it to him') }], answer: [0, 1, 2, 3], explanation: T('{ci} answers "where, in what"; {ne}, "of what".') },
   ],
 };

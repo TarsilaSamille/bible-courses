@@ -1,0 +1,1035 @@
+# O imperativo | The imperative | El imperativo
+~ prega! preghi! non temere!
+@ tempo
+% LUK.1.30, MAT.6.9-11, MRK.4.39
+<pt
+Para dar ordem, o italiano tem formas próprias só para «tu». O resto vem do presente ou do {congiuntivo}.
+
+## tu
+
+Verbos em {-are} terminam em {-a}: {ascolta!} «escuta!», {parla!}. Os outros terminam em {-i}: {credi!}, {dormi!}, {finisci!}.
+
+## noi e voi
+
+São iguais ao presente: {preghiamo!} «oremos!», {ascoltate!} «escutai!». Exceções com «vós»: {siate!} «sede!», {abbiate!} «tende!».
+
+## Lei, o tratamento formal
+
+Usa-se o {congiuntivo}: {ascolti!} «escute!», {venga!} «venha!», {dorma!} «durma!».
+
+## A proibição
+
+Com «tu», é {non} + infinitivo: {non temere!} «não temas!». Com «vós», {non} + presente: {non temete!}. Com {Lei}, {non} + {congiuntivo}: {non tema!}.
+
+## Os curtos
+
+{di’} «dize», {fa’} «faze», {da’} «dá», {va’} «vai», {sta’} «fica». Outros irregulares: {abbi} «tem», {sii} «sê», {sappi} «fica sabendo».
+>
+<en
+For commands Italian has special forms only for "tu". The rest comes from the present or the {congiuntivo}.
+
+## tu
+
+Verbs in {-are} end in {-a}: {ascolta!} "listen!", {parla!}. The others end in {-i}: {credi!}, {dormi!}, {finisci!}.
+
+## noi and voi
+
+They are the same as the present: {preghiamo!} "let us pray!", {ascoltate!} "listen!" to several people. Exceptions with "voi": {siate!} "be!", {abbiate!} "have!".
+
+## Lei, formal address
+
+Use the {congiuntivo}: {ascolti!} "listen!", {venga!} "come!", {dorma!} "sleep!".
+
+## Forbidding
+
+With "tu", it is {non} + infinitive: {non temere!} "do not fear!". With "voi", {non} + present: {non temete!}. With {Lei}, {non} + {congiuntivo}: {non tema!}.
+
+## The short ones
+
+{di’} "say", {fa’} "do", {da’} "give", {va’} "go", {sta’} "stay". Other irregular ones: {abbi} "have", {sii} "be", {sappi} "know this".
+>
+<es
+Para dar órdenes, el italiano tiene formas propias solo para «tú». Lo demás viene del presente o del {congiuntivo}.
+
+## tu
+
+Los verbos en {-are} terminan en {-a}: {ascolta!} «¡escucha!», {parla!}. Los otros terminan en {-i}: {credi!}, {dormi!}, {finisci!}.
+
+## noi y voi
+
+Son iguales al presente: {preghiamo!} «¡oremos!», {ascoltate!} «¡escuchad!». Excepciones con «vosotros»: {siate!} «¡sed!», {abbiate!} «¡tened!».
+
+## Lei, el trato formal
+
+Se usa el {congiuntivo}: {ascolti!} «¡escuche!», {venga!} «¡venga!», {dorma!} «¡duerma!».
+
+## La prohibición
+
+Con «tú», es {non} + infinitivo: {non temere!} «¡no temas!». Con «vosotros», {non} + presente: {non temete!}. Con {Lei}, {non} + {congiuntivo}: {non tema!}.
+
+## Los cortos
+
+{di’} «di», {fa’} «haz», {da’} «da», {va’} «ve», {sta’} «quédate». Otros irregulares: {abbi} «ten», {sii} «sé», {sappi} «has de saber».
+>
+v temere: temer | to fear | temer
+v tacere: calar-se | to be silent | callar
+v cercare: procurar | to seek | buscar
+v bussare: bater à porta | to knock | llamar a la puerta
+v abbi=avere: tem! | have! | ¡ten!
+v sii=essere: sê! | be! | ¡sé!
+v sappi=sapere: fica sabendo! | know this! | ¡has de saber!
+v grazia: graça | grace | gracia
+v trovare: encontrar | to find | encontrar
+v andate=andare: ide! | go! | ¡id!
+r «Tu»: {-a} nos verbos em {-are}, {-i} nos outros. | "Tu": {-a} for verbs in {-are}, {-i} for the others. | «Tú»: {-a} en los verbos en {-are}, {-i} en los otros.
+r Proibir a «tu»: {non} + infinitivo. | Forbidding "tu": {non} + infinitive. | Prohibir a «tú»: {non} + infinitivo.
+r {Lei} formal: {congiuntivo}. | Formal {Lei}: {congiuntivo}. | {Lei} formal: {congiuntivo}.
+n Onde vai o pronome | Where the pronoun goes | Dónde va el pronombre :: Na ordem afirmativa com «tu», «nós» e «vós» ele se cola: {ascoltami!}, {ascoltatemi!}. Com {Lei} fica antes: {mi ascolti!}. Com os curtos o som dobra: {dimmi!}, {fammi!}, {dammi!}. Na proibição com «tu» ele também pode vir antes: {non ci esporre}. | In an affirmative command with "tu", "noi" and "voi" it attaches: {ascoltami!}, {ascoltatemi!}. With {Lei} it goes before: {mi ascolti!}. With the short ones the sound doubles: {dimmi!}, {fammi!}, {dammi!}. In a prohibition with "tu" it can also come before: {non ci esporre}. | En la orden afirmativa con «tú», «nosotros» y «vosotros» se une: {ascoltami!}, {ascoltatemi!}. Con {Lei} va antes: {mi ascolti!}. Con los cortos el sonido se dobla: {dimmi!}, {fammi!}, {dammi!}. En la prohibición con «tú» también puede ir antes: {non ci esporre}.
+x Non temere, Maria [LUK.1.30] :: Não temas, Maria. | Do not be afraid, Mary. | No temas, María.
+x cercate e troverete; bussate e vi sarà aperto [MAT.7.7] :: Buscai e encontrareis; batei e vos será aberto. | Seek and you will find; knock and it will be opened to you. | Buscad y encontraréis; llamad y se os abrirá.
+x Dimmi la verità. :: Dize-me a verdade. | Tell me the truth. | Dime la verdad.
+t O imperativo | The imperative | El imperativo
+h Pessoa | Person | Persona || parlare || credere || dormire || finire
+- tu || parla || credi || dormi || finisci
+- Lei || parli || creda || dorma || finisca
+- noi || parliamo || crediamo || dormiamo || finiamo
+- voi || parlate || credete || dormite || finite
+? «Não temas!», a um amigo, é: | "Do not fear!", to a friend, is: | «¡No temas!», a un amigo, es: :: Non temere! ;; Non temi! ;; Non teme! :: Proibição com «tu» usa o infinitivo. | A prohibition with "tu" uses the infinitive. | La prohibición con «tú» usa el infinitivo.
+_ Junte {di’} + {mi} numa palavra só: ___ | Join {di’} + {mi} into one word: ___ | Une {di’} + {mi} en una sola palabra: ___ :: dimmi :: O som do pronome dobra. | The sound of the pronoun doubles. | El sonido del pronombre se dobla. :: Com {di’}, {fa’}, {da’}, {sta’} e {va’}, a consoante do pronome se dobra, menos em {gli}: {digli}. | With {di’}, {fa’}, {da’}, {sta’} and {va’}, the consonant of the pronoun doubles, except in {gli}: {digli}. | Con {di’}, {fa’}, {da’}, {sta’} y {va’}, la consonante del pronombre se dobla, menos en {gli}: {digli}.
+? A um desconhecido, com respeito, você diz: | To a stranger, respectfully, you say: | A un desconocido, con respeto, dices: :: Ascolti! ;; Ascolta! ;; Ascoltare! :: {Lei} usa o {congiuntivo}: nos verbos em {-are}, final {-i}. | {Lei} uses the {congiuntivo}: for verbs in {-are}, ending {-i}. | {Lei} usa el {congiuntivo}: en los verbos en {-are}, final {-i}.
+& Ligue o infinitivo ao imperativo de «tu». | Match the infinitive with the "tu" imperative. | Une el infinitivo con el imperativo de «tú». :: avere = abbi ;; essere = sii ;; sapere = sappi ;; fare = fa’ :: Os três primeiros vêm do {congiuntivo}; {fa’} é uma forma cortada. | The first three come from the {congiuntivo}; {fa’} is a clipped form. | Los tres primeros vienen del {congiuntivo}; {fa’} es una forma recortada.
+
+# Pronomes combinados, ci e ne | Combined pronouns, ci and ne | Pronombres combinados, ci y ne
+~ me lo, te ne, glielo
+@ pron
+% LUK.15.16, MAT.7.11
+<pt
+Quando dois pronomes se encontram, a pessoa vem primeiro e a coisa depois.
+
+## me lo, te lo
+
+{mi}, {ti}, {ci}, {vi} trocam o {i} por {e}: {me lo dai} «tu me dás isso», {ve lo dico} «eu vos digo isso», {ce la mostra} «ele a mostra a nós».
+
+## glielo
+
+{gli} «a ele» e {le} «a ela» viram a mesma forma, {glie-}, colada ao segundo: {glielo do} «dou-lhe isso». No uso atual serve também para «a eles».
+
+## ne
+
+{ne} é «disso, dele, deles»: {ne parlo} «falo disso». Com quantidade é obrigatório: {quanti figli hai? Ne ho due} «quantos filhos tens? Tenho dois».
+
+## ci
+
+Além de «nos», {ci} é «lá, nisso»: {ci vado} «vou lá», {ci credo} «acredito nisso».
+
+## Reflexivos
+
+{mi alzo}, {ti alzi}, {si alza}, {ci alziamo}, {vi alzate}, {si alzano}: «levanto-me, levantas-te» e assim por diante.
+>
+<en
+When two pronouns meet, the person comes first and the thing second.
+
+## me lo, te lo
+
+{mi}, {ti}, {ci}, {vi} change {i} to {e}: {me lo dai} "you give it to me", {ve lo dico} "I tell you this", {ce la mostra} "he shows it to us".
+
+## glielo
+
+{gli} "to him" and {le} "to her" become one form, {glie-}, joined to the second: {glielo do} "I give it to him" or "to her". In current usage it also serves for "to them".
+
+## ne
+
+{ne} is "of it, of them, about it": {ne parlo} "I talk about it". With a quantity it is compulsory: {quanti figli hai? Ne ho due} "how many children do you have? I have two".
+
+## ci
+
+Besides "us", {ci} is "there, in it": {ci vado} "I am going there", {ci credo} "I believe in it".
+
+## Reflexives
+
+{mi alzo}, {ti alzi}, {si alza}, {ci alziamo}, {vi alzate}, {si alzano}: "I get up, you get up" and so on.
+>
+<es
+Cuando se encuentran dos pronombres, la persona va primero y la cosa después.
+
+## me lo, te lo
+
+{mi}, {ti}, {ci}, {vi} cambian la {i} por {e}: {me lo dai} «me lo das», {ve lo dico} «os lo digo», {ce la mostra} «nos la muestra».
+
+## glielo
+
+{gli} «a él» y {le} «a ella» pasan a una misma forma, {glie-}, unida al segundo: {glielo do} «se lo doy». En el uso actual sirve también para «a ellos».
+
+## ne
+
+{ne} es «de eso, de él, de ellos»: {ne parlo} «hablo de eso». Con cantidad es obligatorio: {quanti figli hai? Ne ho due} «¿cuántos hijos tienes? Tengo dos».
+
+## ci
+
+Además de «nos», {ci} es «allí, en eso»: {ci vado} «voy allí», {ci credo} «creo en eso».
+
+## Reflexivos
+
+{mi alzo}, {ti alzi}, {si alza}, {ci alziamo}, {vi alzate}, {si alzano}: «me levanto, te levantas», etcétera.
+>
+v dare: dar | to give | dar
+v mostrare: mostrar | to show | mostrar
+v domandare: pedir, perguntar | to ask | pedir, preguntar
+v due: dois | two | dos
+v figlio: filho | son | hijo
+v quanto: quanto | how much | cuánto
+v nessuno: ninguém | no one | nadie
+v ne: disso, deles | of it, of them | de eso, de ellos
+v dono: dom, presente | gift | don, regalo
+r Pessoa antes da coisa: {me lo}, {te la}, {ce li}, {ve le}. | Person before thing: {me lo}, {te la}, {ce li}, {ve le}. | Persona antes de cosa: {me lo}, {te la}, {ce li}, {ve le}.
+r {gli} ou {le} + {lo} = {glielo}, numa palavra. | {gli} or {le} + {lo} = {glielo}, one word. | {gli} o {le} + {lo} = {glielo}, una palabra.
+r Número ou quantidade sozinha pede {ne}. | A number or quantity on its own requires {ne}. | Un número o cantidad sin nombre pide {ne}.
+n Com infinitivo e ordem | With infinitive and command | Con infinitivo y orden :: Os dois se colam no fim: {dirmelo} «dizer-me isso», {dimmelo!} «dize-me isso!», {datecelo!} «dai-no-lo!». | Both attach at the end: {dirmelo} "to tell me so", {dimmelo!} "tell me so!", {datecelo!} "give it to us!". | Los dos se unen al final: {dirmelo} «decírmelo», {dimmelo!} «¡dímelo!», {datecelo!} «¡dádnoslo!».
+x ma nessuno gliene dava [LUK.15.16] :: Mas ninguém lhe dava nada disso. | But no one gave him any. | Pero nadie le daba nada de eso.
+x darà cose buone a quelli che gliele domandano [MAT.7.11] :: Dará coisas boas aos que lhas pedem. | He will give good things to those who ask him for them. | Dará cosas buenas a los que se las piden.
+x Quanti figli hai? Ne ho tre. :: Quantos filhos você tem? Tenho três. | How many children do you have? I have three. | ¿Cuántos hijos tienes? Tengo tres.
+t Combinações | Combinations | Combinaciones
+h Pessoa | Person | Persona || lo || la || li || le || ne
+- mi || me lo || me la || me li || me le || me ne
+- ti || te lo || te la || te li || te le || te ne
+- gli, le || glielo || gliela || glieli || gliele || gliene
+- ci || ce lo || ce la || ce li || ce le || ce ne
+- vi || ve lo || ve la || ve li || ve le || ve ne
+? «Eu te digo isso» é: | "I tell you this" is: | «Te lo digo» es: :: Te lo dico ;; Ti lo dico ;; Lo ti dico :: {ti} vira {te} antes de outro pronome, e a pessoa vem primeiro. | {ti} becomes {te} before another pronoun, and the person comes first. | {ti} pasa a {te} ante otro pronombre, y la persona va primero.
+_ Complete: «Quanti libri hai? ___ ho cinque». | Fill in: "Quanti libri hai? ___ ho cinque". | Completa: «Quanti libri hai? ___ ho cinque». :: Ne :: «Deles». | "Of them". | «De ellos». :: Quando o nome não se repete depois do número, entra {ne}. | When the noun is not repeated after the number, {ne} comes in. | Cuando el nombre no se repite tras el número, entra {ne}.
+? {gliele} em Mateus 7:11 junta: | {gliele} in Matthew 7:11 joins: | {gliele} en Mateo 7:11 une: :: a ele + as coisas | to him + the things | a él + las cosas ;; a ela + o pai | to her + the father | a ella + el padre ;; a nós + as coisas | to us + the things | a nosotros + las cosas :: {gli} «a ele», o Pai, e {le} «elas», {cose buone}. | {gli} "to him", the Father, and {le} "them", {cose buone}. | {gli} «a él», el Padre, y {le} «las», {cose buone}.
+& Ligue o italiano ao sentido. | Match the Italian with its meaning. | Une el italiano con su sentido. :: ci vado = vou lá | I am going there | voy allí ;; ne parlo = falo disso | I talk about it | hablo de eso ;; ci credo = acredito nisso | I believe in it | creo en eso ;; glielo do = dou-lhe isso | I give it to him | se lo doy :: {ci} responde a «onde, em quê»; {ne}, a «de quê». | {ci} answers "where, in what"; {ne}, "of what". | {ci} responde a «dónde, en qué»; {ne}, a «de qué».
+
+# Pronomes relativos | Relative pronouns | Pronombres relativos
+~ che, cui, il quale, chi
+@ pron
+% JHN.1.9, JHN.1.6, MAT.7.8
+<pt
+O relativo une duas frases por uma palavra em comum.
+
+## che
+
+É o mais usado e não muda: {la luce che splende} «a luz que brilha». Pode ser sujeito, como aí, ou objeto: em {l’uomo che vedo} «o homem que eu vejo», quem vê sou eu, e {che} é o que é visto.
+
+## cui
+
+Depois de preposição, {che} dá lugar a {cui}: {la casa in cui abito} «a casa em que moro», {l’amico con cui parlo} «o amigo com quem falo». Com artigo e sem preposição é «cujo»: {un uomo il cui nome era Giovanni}. O artigo combina com a coisa possuída.
+
+## il quale
+
+{il quale}, {la quale}, {i quali}, {le quali} é mais formal e mostra gênero e número. É comum na Bíblia.
+
+## chi e quello che
+
+{chi} é «quem, aquele que», com verbo no singular: {chi cerca trova} «quem procura acha». Para coisas, {quello che} ou {ciò che}: «o que». {dove} é «onde».
+>
+<en
+The relative joins two clauses through a word they share.
+
+## che
+
+It is the most used and never changes: {la luce che splende} "the light that shines". It can be the subject, as there, or the object: in {l’uomo che vedo} "the man I see", I am the one seeing, and {che} is what is seen.
+
+## cui
+
+After a preposition, {che} gives way to {cui}: {la casa in cui abito} "the house I live in", {l’amico con cui parlo} "the friend I talk with". With an article and no preposition it is "whose": {un uomo il cui nome era Giovanni}. The article agrees with the thing possessed.
+
+## il quale
+
+{il quale}, {la quale}, {i quali}, {le quali} is more formal and shows gender and number. It is common in the Bible.
+
+## chi and quello che
+
+{chi} is "whoever, the one who", with a singular verb: {chi cerca trova} "whoever seeks finds". For things, {quello che} or {ciò che}: "what". {dove} is "where".
+>
+<es
+El relativo une dos frases por una palabra en común.
+
+## che
+
+Es el más usado y no cambia: {la luce che splende} «la luz que brilla». Puede ser sujeto, como ahí, u objeto: en {l’uomo che vedo} «el hombre que veo», quien ve soy yo, y {che} es lo visto.
+
+## cui
+
+Tras preposición, {che} deja paso a {cui}: {la casa in cui abito} «la casa en que vivo», {l’amico con cui parlo} «el amigo con quien hablo». Con artículo y sin preposición es «cuyo»: {un uomo il cui nome era Giovanni}. El artículo concuerda con la cosa poseída.
+
+## il quale
+
+{il quale}, {la quale}, {i quali}, {le quali} es más formal y muestra género y número. Es común en la Biblia.
+
+## chi y quello che
+
+{chi} es «quien, el que», con verbo en singular: {chi cerca trova} «quien busca halla». Para cosas, {quello che} o {ciò che}: «lo que». {dove} es «donde».
+>
+v che: que | that, which, who | que
+v cui: que, quem (com preposição) | which, whom (with preposition) | que, quien (con preposición)
+v quale: qual | which | cual
+v chi: quem | who, whoever | quien
+v ciò: isso, aquilo | that | eso, aquello
+v dove: onde | where | donde
+v illuminare: iluminar | to give light to | iluminar
+v mandare: enviar | to send | enviar
+v amico: amigo | friend | amigo
+r Sem preposição: {che}. Com preposição: {cui}. | No preposition: {che}. With a preposition: {cui}. | Sin preposición: {che}. Con preposición: {cui}.
+r «Cujo»: artigo + {cui} + nome. | "Whose": article + {cui} + noun. | «Cuyo»: artículo + {cui} + nombre.
+r {chi} = «aquele que», sempre com verbo no singular. | {chi} = "the one who", always with a singular verb. | {chi} = «el que», siempre con verbo en singular.
+n Não se omite | It cannot be left out | No se omite :: O relativo é obrigatório em italiano: {l’uomo che vedo}. | English can say "the man I see". Italian must keep it: {l’uomo che vedo}. | El relativo es obligatorio en italiano: {l’uomo che vedo}.
+x La vera luce che illumina ogni uomo [JHN.1.9] :: A verdadeira luz que ilumina todo homem | The true light that gives light to every man | La luz verdadera que alumbra a todo hombre
+x Vi fu un uomo mandato da Dio, il cui nome era Giovanni. [JHN.1.6] :: Houve um homem enviado por Deus, cujo nome era João. | There was a man sent from God, whose name was John. | Hubo un hombre enviado de Dios, cuyo nombre era Juan.
+x chi cerca trova [MAT.7.8] :: Quem procura acha. | The one who seeks finds. | El que busca halla.
+t Escolher o relativo | Choosing the relative | Elegir el relativo
+h Papel | Role | Papel || Relativo | Relative | Relativo || Exemplo | Example | Ejemplo
+- sujeito | subject | sujeto || che || la luce che splende
+- objeto | object | objeto || che || l’uomo che vedo
+- com preposição | with preposition | con preposición || cui || la casa in cui abito
+- posse | possession | posesión || il cui, la cui || un uomo il cui nome…
+? «O livro de que falo» é: | "The book I am talking about" is: | «El libro del que hablo» es: :: il libro di cui parlo ;; il libro di che parlo ;; il libro che parlo :: {parlare di} pede preposição, e depois dela vem {cui}. | {parlare di} needs its preposition, and after it comes {cui}. | {parlare di} pide preposición, y tras ella va {cui}.
+_ Complete: «Dio, ___ ama il mondo, è buono». | Fill in: "Dio, ___ ama il mondo, è buono". | Completa: «Dio, ___ ama il mondo, è buono». :: che :: Sujeito, sem preposição; três letras. | Subject, no preposition; three letters. | Sujeto, sin preposición; tres letras. :: Deus é quem ama, e não há preposição. | God is the one who loves, and there is no preposition. | Dios es quien ama, y no hay preposición.
+? Em {l’uomo che vedo}, {che} é: | In {l’uomo che vedo}, {che} is: | En {l’uomo che vedo}, {che} es: :: objeto de {vedo} | the object of {vedo} | objeto de {vedo} ;; sujeito de {vedo} | the subject of {vedo} | sujeto de {vedo} ;; adjetivo de {uomo} | an adjective of {uomo} | adjetivo de {uomo} :: O sujeito é «eu», escondido em {vedo}. | The subject is "I", hidden in {vedo}. | El sujeto es «yo», escondido en {vedo}.
+& Ligue o relativo ao sentido. | Match the relative with its meaning. | Une el relativo con su sentido. :: chi = aquele que | the one who | el que ;; ciò che = o que, aquilo que | what | lo que ;; il cui = cujo | whose | cuyo ;; in cui = em que | in which | en que :: Os dois últimos usam {cui}: um para posse, outro com preposição. | The last two use {cui}: one for possession, the other with a preposition. | Los dos últimos usan {cui}: uno para posesión, otro con preposición.
+
+# A voz passiva | The passive voice | La voz pasiva
+~ è scritto, fu fatto, si vende
+@ pron
+% JHN.1.3, JHN.1.10, MAT.5.4
+<pt
+Na passiva, o sujeito recebe a ação. Faz-se com {essere} + particípio: {il libro è scritto da Luca} «o livro é escrito por Lucas».
+
+## O tempo está em essere
+
+{è scritto} «é escrito», {fu scritto} «foi escrito», {sarà scritto} «será escrito», {è stato scritto} também «foi escrito», no passado composto. O auxiliar nunca é {avere}, nem no passado composto.
+
+## O particípio concorda
+
+{la lettera è scritta}, {i libri sono scritti}, {le parole furono scritte}.
+
+## da, o autor
+
+«Por» é {da}, que se junta ao artigo: {dal padre} «pelo pai». Com a pessoa por meio de quem, usa-se {per mezzo di}.
+
+## venire e si
+
+{venire} no lugar de {essere} mostra a ação acontecendo: {la porta viene aperta} «a porta está sendo aberta». E {si} faz uma passiva sem autor: {si vende una casa} «vende-se uma casa», {si vendono case} «vendem-se casas». O verbo concorda com a coisa.
+>
+<en
+In the passive, the subject receives the action. It is made with {essere} + participle: {il libro è scritto da Luca} "the book is written by Luke".
+
+## The tense is in essere
+
+{è scritto} "is written", {fu scritto} "was written", {sarà scritto} "will be written", {è stato scritto} "has been written". The auxiliary is never {avere}, not even in the compound past.
+
+## The participle agrees
+
+{la lettera è scritta}, {i libri sono scritti}, {le parole furono scritte}.
+
+## da, the doer
+
+"By" is {da}, which joins the article: {dal padre} "by the father". For the person through whom something is done, use {per mezzo di}.
+
+## venire and si
+
+{venire} instead of {essere} shows the action happening: {la porta viene aperta} "the door is being opened". And {si} makes a passive with no doer: {si vende una casa} "a house is for sale", {si vendono case} "houses are for sale". The verb agrees with the thing.
+>
+<es
+En la pasiva, el sujeto recibe la acción. Se hace con {essere} + participio: {il libro è scritto da Luca} «el libro es escrito por Lucas».
+
+## El tiempo está en essere
+
+{è scritto} «es escrito», {fu scritto} «fue escrito», {sarà scritto} «será escrito», {è stato scritto} «ha sido escrito». El auxiliar nunca es {avere}, ni siquiera en el pasado compuesto.
+
+## El participio concuerda
+
+{la lettera è scritta}, {i libri sono scritti}, {le parole furono scritte}.
+
+## da, el autor
+
+«Por» es {da}, que se une al artículo: {dal padre} «por el padre». Para la persona por medio de quien se hace, se usa {per mezzo di}.
+
+## venire y si
+
+{venire} en lugar de {essere} muestra la acción ocurriendo: {la porta viene aperta} «la puerta es abierta en ese momento». Y {si} hace una pasiva sin autor: {si vende una casa} «se vende una casa», {si vendono case} «se venden casas». El verbo concuerda con la cosa.
+>
+v scrivere: escrever | to write | escribir
+v lettera: carta, letra | letter | carta, letra
+v vendere: vender | to sell | vender
+v aperto=aprire: aberto | opened, open | abierto
+v porta: porta | door | puerta
+v da: por, de (origem) | by, from | por, de (origen)
+v consolare: consolar | to comfort | consolar
+v chiamare: chamar | to call | llamar
+v afflitto: aflito | afflicted | afligido
+r Passiva = {essere} no tempo certo + particípio que concorda. | Passive = {essere} in the right tense + agreeing participle. | Pasiva = {essere} en el tiempo correcto + participio que concuerda.
+r O autor vem com {da}. | The doer comes with {da}. | El autor va con {da}.
+r {si} + verbo: singular com uma coisa, plural com várias. | {si} + verb: singular with one thing, plural with several. | {si} + verbo: singular con una cosa, plural con varias.
+n Dois sentidos de è aperta | Two senses of è aperta | Dos sentidos de è aperta :: {la porta è aperta} pode ser «está aberta» ou «é aberta». Com {viene aperta} só sobra a ação. | {la porta è aperta} can be "is open" or "is opened". With {viene aperta} only the action is left. | {la porta è aperta} puede ser «está abierta» o «es abierta». Con {viene aperta} solo queda la acción.
+x e il mondo fu fatto per mezzo di lui [JHN.1.10] :: E o mundo foi feito por meio dele. | And the world was made through him. | Y el mundo fue hecho por medio de él.
+x perché saranno consolati [MAT.5.4] :: Porque serão consolados. | For they will be comforted. | Porque serán consolados.
+x Qui si vendono libri. :: Aqui se vendem livros. | Books are sold here. | Aquí se venden libros.
+t A passiva em cada tempo | The passive in each tense | La pasiva en cada tiempo
+h Tempo | Tense | Tiempo || «A carta… escrita» | "The letter… written" | «La carta… escrita»
+- presente | present | presente || è scritta
+- imperfetto || era scritta
+- passato prossimo || è stata scritta
+- passato remoto || fu scritta
+- futuro | future | futuro || sarà scritta
+? «As palavras foram escritas» é: | "The words were written" is: | «Las palabras fueron escritas» es: :: Le parole furono scritte ;; Le parole furono scritto ;; Le parole fu scritte :: {parole} é feminino plural: verbo no plural e particípio em {-e}. | {parole} is feminine plural: plural verb and participle in {-e}. | {parole} es femenino plural: verbo en plural y participio en {-e}.
+_ Complete: «Il libro è scritto ___ Luca». | Fill in: "Il libro è scritto ___ Luca". | Completa: «Il libro è scritto ___ Luca». :: da :: Quem fez a ação. | The one who did it. | Quien hizo la acción. :: O autor da passiva vem com {da}. | The doer in the passive comes with {da}. | El autor de la pasiva va con {da}.
+? O auxiliar em {è stato scritto} é: | The auxiliary in {è stato scritto} is: | El auxiliar en {è stato scritto} es: :: essere ;; avere ;; venire :: {è} e {stato} vêm os dois de {essere}. | Both {è} and {stato} come from {essere}. | {è} y {stato} vienen los dos de {essere}.
+& Ligue a ativa à passiva. | Match the active with the passive. | Une la activa con la pasiva. :: scrive = è scritto ;; scriverà = sarà scritto ;; scriveva = era scritto ;; ha scritto = è stato scritto :: O tempo do verbo ativo passa para {essere}. | The tense of the active verb moves to {essere}. | El tiempo del verbo activo pasa a {essere}.
+
+# Discurso indireto | Reported speech | Discurso indirecto
+~ disse che sarebbe venuto
+@ sint
+% LUK.15.18-20
+<pt
+Contar o que alguém disse muda os tempos, quando o verbo de dizer está no passado.
+
+## Se «diz» está no presente
+
+Nada muda: {dice che viene} «ele diz que vem».
+
+## Se está no passado
+
+O presente vira {imperfetto}: «{vengo}» → {disse che veniva}. O passado vira {trapassato}, com {avevo} ou {ero}: «{ho peccato}» → {disse che aveva peccato}. O futuro vira {condizionale} composto: «{verrò}» → {disse che sarebbe venuto}.
+
+O português diz «disse que viria», com uma palavra. O italiano usa duas: {sarebbe venuto}.
+
+## Ordens
+
+Usa-se {di} + infinitivo: {gli disse di venire} «disse-lhe que viesse».
+
+## Perguntas
+
+Com {se}: {chiese se era vero} «perguntou se era verdade». As outras guardam a palavra de pergunta: {dove}, {chi}, {perché}.
+
+## As outras palavras
+
+{io} vira {lui} ou {lei}, {oggi} vira {quel giorno}, {domani} vira {il giorno dopo}.
+>
+<en
+Telling what someone said shifts the tenses when the verb of saying is in the past.
+
+## If "says" is in the present
+
+Nothing changes: {dice che viene} "he says he is coming".
+
+## If it is in the past
+
+The present becomes {imperfetto}: "{vengo}" → {disse che veniva}. The past becomes {trapassato}, with {avevo} or {ero}: "{ho peccato}" → {disse che aveva peccato}. The future becomes compound {condizionale}: "{verrò}" → {disse che sarebbe venuto}.
+
+English says "he said he would come". Italian says, word for word, "would have come": {sarebbe venuto}.
+
+## Commands
+
+Use {di} + infinitive: {gli disse di venire} "he told him to come".
+
+## Questions
+
+With {se}: {chiese se era vero} "he asked whether it was true". The others keep their question word: {dove}, {chi}, {perché}.
+
+## The other words
+
+{io} becomes {lui} or {lei}, {oggi} becomes {quel giorno}, {domani} becomes {il giorno dopo}.
+>
+<es
+Contar lo que alguien dijo cambia los tiempos, cuando el verbo de decir está en pasado.
+
+## Si «dice» está en presente
+
+No cambia nada: {dice che viene} «dice que viene».
+
+## Si está en pasado
+
+El presente pasa a {imperfetto}: «{vengo}» → {disse che veniva}. El pasado pasa a {trapassato}, con {avevo} o {ero}: «{ho peccato}» → {disse che aveva peccato}. El futuro pasa a {condizionale} compuesto: «{verrò}» → {disse che sarebbe venuto}.
+
+El español dice «dijo que vendría», con una palabra. El italiano usa dos: {sarebbe venuto}.
+
+## Órdenes
+
+Se usa {di} + infinitivo: {gli disse di venire} «le dijo que viniera».
+
+## Preguntas
+
+Con {se}: {chiese se era vero} «preguntó si era verdad». Las otras guardan su palabra: {dove}, {chi}, {perché}.
+
+## Las otras palabras
+
+{io} pasa a {lui} o {lei}, {oggi} pasa a {quel giorno}, {domani} pasa a {il giorno dopo}.
+>
+v disse=dire: disse | said | dijo
+v chiese=chiedere: perguntou, pediu | asked | preguntó, pidió
+v rispondere: responder | to answer | responder
+v peccare: pecar | to sin | pecar
+v contro: contra | against | contra
+v oggi: hoje | today | hoy
+v giorno: dia | day | día
+v dopo: depois | after | después
+v degno: digno | worthy | digno
+v tornare: voltar | to return | volver
+r Presente → {imperfetto}; passado → {trapassato}. | Present → {imperfetto}; past → {trapassato}. | Presente → {imperfetto}; pasado → {trapassato}.
+r Futuro → {condizionale} composto: {sarebbe venuto}, {avrebbe detto}. | Future → compound {condizionale}: {sarebbe venuto}, {avrebbe detto}. | Futuro → {condizionale} compuesto: {sarebbe venuto}, {avrebbe detto}.
+r Ordem → {di} + infinitivo. | Command → {di} + infinitive. | Orden → {di} + infinitivo.
+n O trapassato | The trapassato | El trapassato :: É o passado do passado: {avevo parlato} «eu tinha falado», {era venuto} «ele tinha vindo». O auxiliar vai para o {imperfetto}. | It is the past of the past: {avevo parlato} "I had spoken", {era venuto} "he had come". The auxiliary goes into the {imperfetto}. | Es el pasado del pasado: {avevo parlato} «yo había hablado», {era venuto} «él había venido». El auxiliar va en {imperfetto}.
+x Io mi alzerò e andrò da mio padre [LUK.15.18] :: Vou me levantar e irei ter com meu pai. | I will get up and go to my father. | Me levantaré e iré a mi padre.
+x Disse che sarebbe andato da suo padre. :: Disse que iria ter com seu pai. | He said he would go to his father. | Dijo que iría a su padre.
+x padre, ho peccato contro il cielo e contro di te [LUK.15.18] :: Pai, pequei contra o céu e contra ti. | Father, I have sinned against heaven and against you. | Padre, he pecado contra el cielo y contra ti.
+t Do direto ao indireto | From direct to reported | De directo a indirecto
+h Ele disse… | He said… | Él dijo… || Disse che…
+- «Vengo» || veniva
+- «Sono venuto» || era venuto
+- «Verrò» || sarebbe venuto
+- «Vieni!» || di venire
+? «Verrò» depois de {disse che} fica: | "Verrò" after {disse che} becomes: | «Verrò» después de {disse che} queda: :: sarebbe venuto ;; è venuto ;; venne :: O futuro visto do passado é {condizionale} composto. | The future seen from the past is compound {condizionale}. | El futuro visto desde el pasado es {condizionale} compuesto.
+_ Complete: «Gesù disse a Pietro ___ seguirlo» («Jesus disse a Pedro que o seguisse»). | Fill in: "Gesù disse a Pietro ___ seguirlo" ("Jesus told Peter to follow him"). | Completa: «Gesù disse a Pietro ___ seguirlo» («Jesús dijo a Pedro que lo siguiera»). :: di :: Ordem contada, com infinitivo. | A reported command, with the infinitive. | Orden contada, con infinitivo. :: A ordem indireta usa {di} + infinitivo. | A reported command uses {di} + infinitive. | La orden indirecta usa {di} + infinitivo.
+? Em {chiese se era vero}, {se} é: | In {chiese se era vero}, {se} is: | En {chiese se era vero}, {se} es: :: «se», de pergunta | "whether" | «si», de pregunta ;; «se», reflexivo | "himself" | «se», reflexivo ;; «sim» | "yes" | «sí» :: Depois de {chiedere}, {se} traz a pergunta de sim ou não. | After {chiedere}, {se} brings in a yes-or-no question. | Tras {chiedere}, {se} trae la pregunta de sí o no.
+& Ligue a fala ao que se conta. | Match what was said with how it is reported. | Une lo dicho con lo contado. :: ho peccato = aveva peccato ;; pecco = peccava ;; peccherò = avrebbe peccato :: Cada tempo dá um passo para trás. | Each tense takes one step back. | Cada tiempo da un paso atrás.
+
+# As preposições com artigo | Prepositions with the article | Las preposiciones con artículo
+~ del, alla, dal, nel, sul
+@ sint
+% GEN.1.2, MAT.28.19, MRK.4.38
+<pt
+Cinco preposições se fundem com o artigo definido: {di}, {a}, {da}, {in}, {su}.
+
+## Como se formam
+
+{di} vira {de-} e {in} vira {ne-}. Antes de {l} o som dobra: {di} + {la} = {della}, {a} + {lo} = {allo}. Com {il} não dobra: {in} + {il} = {nel}.
+
+## O sentido de cada uma
+
+{di} «de», posse e matéria: {la parola di Dio}. {a} «a, em»: {vado a Roma}, {abito a Roma}. {da} «de (origem), por, à casa de»: {vengo dall’Italia}, {vado da Pietro} «vou à casa de Pedro». {in} «em»: {in Italia}. {su} «sobre».
+
+## Lugar: a ou in
+
+Cidade usa {a}; país e região usam {in}: {a Roma}, {in Italia}. Para vir: {da Roma}, {dall’Italia}.
+
+## As que não se fundem
+
+{con}, {per}, {tra} e {fra} ficam separadas: {con il padre}, {per la vita}. {tra} e {fra} são «entre», e com tempo «daqui a»: {tra due giorni}.
+>
+<en
+Five prepositions merge with the definite article: {di}, {a}, {da}, {in}, {su}.
+
+## How they are formed
+
+{di} becomes {de-} and {in} becomes {ne-}. Before {l} the sound doubles: {di} + {la} = {della}, {a} + {lo} = {allo}. With {il} it does not: {in} + {il} = {nel}.
+
+## What each one means
+
+{di} "of", possession and material: {la parola di Dio}. {a} "to, at, in": {vado a Roma}, {abito a Roma}. {da} "from, by, at someone's place": {vengo dall’Italia}, {vado da Pietro} "I am going to Peter's". {in} "in": {in Italia}. {su} "on".
+
+## Place: a or in
+
+A city takes {a}; a country or region takes {in}: {a Roma}, {in Italia}. For coming from: {da Roma}, {dall’Italia}.
+
+## The ones that do not merge
+
+{con}, {per}, {tra} and {fra} stay separate: {con il padre}, {per la vita}. {tra} and {fra} are "between, among", and with time "in, from now": {tra due giorni}.
+>
+<es
+Cinco preposiciones se funden con el artículo definido: {di}, {a}, {da}, {in}, {su}.
+
+## Cómo se forman
+
+{di} pasa a {de-} e {in} pasa a {ne-}. Ante {l} el sonido se dobla: {di} + {la} = {della}, {a} + {lo} = {allo}. Con {il} no se dobla: {in} + {il} = {nel}.
+
+## El sentido de cada una
+
+{di} «de», posesión y materia: {la parola di Dio}. {a} «a, en»: {vado a Roma}, {abito a Roma}. {da} «de (origen), por, a casa de»: {vengo dall’Italia}, {vado da Pietro} «voy a casa de Pedro». {in} «en»: {in Italia}. {su} «sobre».
+
+## Lugar: a o in
+
+La ciudad usa {a}; el país y la región usan {in}: {a Roma}, {in Italia}. Para venir: {da Roma}, {dall’Italia}.
+
+## Las que no se funden
+
+{con}, {per}, {tra} y {fra} van separadas: {con il padre}, {per la vita}. {tra} y {fra} son «entre», y con tiempo «dentro de»: {tra due giorni}.
+>
+v di: de | of | de
+v a: a, em | to, at, in | a, en
+v in: em | in | en
+v su: sobre | on | sobre
+v con: com | with | con
+v per: por, para | for, through | por, para
+v tra: entre; daqui a | between; in (time) | entre; dentro de
+v superficie: superfície | surface | superficie
+v battezzare: batizar | to baptize | bautizar
+v santo: santo | holy | santo
+r {di}, {a}, {da}, {in}, {su} + artigo definido = uma palavra. | {di}, {a}, {da}, {in}, {su} + definite article = one word. | {di}, {a}, {da}, {in}, {su} + artículo definido = una palabra.
+r Cidade: {a}. País: {in}. Origem: {da}. | City: {a}. Country: {in}. Origin: {da}. | Ciudad: {a}. País: {in}. Origen: {da}.
+r Ir à casa ou à presença de alguém: {da}. | Going to someone's home or presence: {da}. | Ir a casa o ante alguien: {da}.
+n Col e coi | Col and coi | Col y coi :: {con} + {il} aparece às vezes como {col}, na fala e em textos antigos. O normal hoje é {con il}. | {con} + {il} sometimes appears as {col}, in speech and older texts. Today {con il} is normal. | {con} + {il} aparece a veces como {col}, en el habla y en textos antiguos. Lo normal hoy es {con il}.
+x sulla superficie delle acque [GEN.1.2] :: Sobre a face das águas | over the surface of the waters | sobre la faz de las aguas
+x nel nome del Padre, del Figlio e dello Spirito Santo [MAT.28.19] :: Em nome do Pai, do Filho e do Espírito Santo | in the name of the Father, the Son and the Holy Spirit | en el nombre del Padre, del Hijo y del Espíritu Santo
+x Vengo dall’Italia e abito a Lisbona. :: Venho da Itália e moro em Lisboa. | I come from Italy and live in Lisbon. | Vengo de Italia y vivo en Lisboa.
+t As fusões | The merged forms | Las fusiones
+h Preposição | Preposition | Preposición || il || lo || la || l’ || i || gli || le
+- di || del || dello || della || dell’ || dei || degli || delle
+- a || al || allo || alla || all’ || ai || agli || alle
+- da || dal || dallo || dalla || dall’ || dai || dagli || dalle
+- in || nel || nello || nella || nell’ || nei || negli || nelle
+- su || sul || sullo || sulla || sull’ || sui || sugli || sulle
+? «Venho da Itália» é: | "I come from Italy" is: | «Vengo de Italia» es: :: Vengo dall’Italia ;; Vengo della Italia ;; Vengo a Italia :: Origem é {da}, e {Italia} leva artigo: {da} + {l’}. | Origin is {da}, and {Italia} takes the article: {da} + {l’}. | El origen es {da}, e {Italia} lleva artículo: {da} + {l’}.
+_ Junte {in} + {la}: «___ casa del Padre». | Join {in} + {la}: "___ casa del Padre". | Une {in} + {la}: «___ casa del Padre». :: nella :: {in} muda para ne-. | {in} changes to ne-. | {in} cambia a ne-. :: {in} vira {ne-} e o l dobra. | {in} becomes {ne-} and the l doubles. | {in} pasa a {ne-} y la l se dobla.
+? {vado da Pietro} quer dizer: | {vado da Pietro} means: | {vado da Pietro} quiere decir: :: vou à casa de Pedro | I am going to Peter's | voy a casa de Pedro ;; venho de Pedro | I come from Peter | vengo de Pedro ;; vou com Pedro | I am going with Peter | voy con Pedro :: Com pessoa e verbo de ir, {da} é o destino. | With a person and a verb of going, {da} marks the destination. | Con persona y verbo de ir, {da} es el destino.
+& Ligue as partes à fusão. | Match the parts with the merged form. | Une las partes con la fusión. :: di + gli = degli ;; a + il = al ;; su + la = sulla ;; da + i = dai :: O artigo é o mesmo que o nome pede sozinho. | The article is the one the noun takes on its own. | El artículo es el mismo que el nombre pide solo.
+
+# O substantivo: casos especiais | The noun: special cases | El sustantivo: casos especiales
+~ il poeta, la mano, il re
+@ sint
+% MAT.6.13, LUK.1.32
+<pt
+A regra {-o} masculino e {-a} feminino tem três grupos que fogem dela.
+
+## Masculinos em -a
+
+Vêm quase todos do grego: {il problema}, {il tema}, {il profeta} «o profeta», {il poeta}. O plural é em {-i}: {i problemi}, {i profeti}.
+
+## Femininos em -o
+
+São poucos: {la mano} «a mão», plural {le mani}. E formas curtas como {la foto} e {la radio}, que não mudam: {le foto}.
+
+## Nomes em -ista
+
+Servem aos dois gêneros: {il pianista}, {la pianista}. No plural se separam: {i pianisti}, {le pianiste}.
+
+## O feminino das pessoas
+
+{-o} vira {-a}: {il figlio}, {la figlia}. {-tore} vira {-trice}: {il pittore}, {la pittrice}. Alguns levam {-essa}: {il profeta}, {la profetessa}.
+
+## Finais que ajudam
+
+{-zione} e {-tà} são sempre femininos: {la benedizione} «a bênção», {la verità}. {-ore} costuma ser masculino: {il Signore} «o Senhor», {l’amore}.
+>
+<en
+The rule {-o} masculine and {-a} feminine has three groups that escape it.
+
+## Masculine nouns in -a
+
+Nearly all come from Greek: {il problema}, {il tema}, {il profeta} "the prophet", {il poeta}. The plural is in {-i}: {i problemi}, {i profeti}.
+
+## Feminine nouns in -o
+
+They are few: {la mano} "the hand", plural {le mani}. And short forms such as {la foto} and {la radio}, which do not change: {le foto}.
+
+## Nouns in -ista
+
+They serve both genders: {il pianista}, {la pianista}. In the plural they part: {i pianisti}, {le pianiste}.
+
+## The feminine of people
+
+{-o} becomes {-a}: {il figlio}, {la figlia}. {-tore} becomes {-trice}: {il pittore}, {la pittrice}. Some take {-essa}: {il profeta}, {la profetessa}.
+
+## Endings that help
+
+{-zione} and {-tà} are always feminine: {la benedizione} "the blessing", {la verità}. {-ore} is usually masculine: {il Signore} "the Lord", {l’amore}.
+>
+<es
+La regla {-o} masculino y {-a} femenino tiene tres grupos que se escapan.
+
+## Masculinos en -a
+
+Vienen casi todos del griego: {il problema}, {il tema}, {il profeta} «el profeta», {il poeta}. El plural es en {-i}: {i problemi}, {i profeti}.
+
+## Femeninos en -o
+
+Son pocos: {la mano} «la mano», plural {le mani}. Y formas cortas como {la foto} y {la radio}, que no cambian: {le foto}.
+
+## Nombres en -ista
+
+Sirven para los dos géneros: {il pianista}, {la pianista}. En plural se separan: {i pianisti}, {le pianiste}.
+
+## El femenino de las personas
+
+{-o} pasa a {-a}: {il figlio}, {la figlia}. {-tore} pasa a {-trice}: {il pittore}, {la pittrice}. Algunos llevan {-essa}: {il profeta}, {la profetessa}.
+
+## Finales que ayudan
+
+{-zione} y {-tà} son siempre femeninos: {la benedizione} «la bendición», {la verità}. {-ore} suele ser masculino: {il Signore} «el Señor», {l’amore}.
+>
+v profeta: profeta | prophet | profeta
+v mano: mão | hand | mano
+v problema: problema | problem | problema
+v tentazione: tentação | temptation | tentación
+v benedizione: bênção | blessing | bendición
+v signore: senhor | lord, sir | señor
+v figlia: filha | daughter | hija
+v re: rei | king | rey
+v trono: trono | throne | trono
+v potenza: poder | power | poder
+r Masculinos em {-a} fazem plural em {-i}. | Masculines in {-a} make their plural in {-i}. | Los masculinos en {-a} hacen plural en {-i}.
+r {-zione} e {-tà}: femininos. | {-zione} and {-tà}: feminine. | {-zione} y {-tà}: femeninos.
+r {la mano}, {le mani}: feminino em {-o}. | {la mano}, {le mani}: feminine in {-o}. | {la mano}, {le mani}: femenino en {-o}.
+n Gênero que não bate | Genders that differ | Géneros que no coinciden :: Alguns mudam em relação ao português: {il latte} «o leite» é igual, mas {il fiore} «a flor», {il colore} e {il dolore} são masculinos; {la domenica} «o domingo» é feminino. | English nouns have no gender, so learn each with its article: {il fiore} "the flower", {il dolore} "the pain", {la domenica} "Sunday". | Algunos cambian respecto al español: {il fiore} «la flor» es masculino, {il latte} «la leche» también, y {la domenica} «el domingo» es femenino.
+x e non ci esporre alla tentazione [MAT.6.13] :: E não nos exponhas à tentação. | And do not expose us to temptation. | Y no nos expongas a la tentación.
+x il Signore Dio gli darà il trono di Davide [LUK.1.32] :: O Senhor Deus lhe dará o trono de Davi. | The Lord God will give him the throne of David. | El Señor Dios le dará el trono de David.
+x Le mani del profeta sono grandi. :: As mãos do profeta são grandes. | The prophet's hands are big. | Las manos del profeta son grandes.
+t O final e o gênero | Ending and gender | El final y el género
+h Final | Ending | Final || Gênero | Gender | Género || Exemplo | Example | Ejemplo
+- -zione || feminino | feminine | femenino || la tentazione
+- -tà || feminino | feminine | femenino || la verità
+- -ore || quase sempre masculino | nearly always masculine | casi siempre masculino || il dolore
+- -ma (grego) | -ma (Greek) | -ma (griego) || masculino | masculine | masculino || il problema
+? Qual é o plural de {il profeta}? | What is the plural of {il profeta}? | ¿Cuál es el plural de {il profeta}? :: i profeti ;; le profete ;; i profeta :: É masculino, apesar do {-a}, e faz plural em {-i}. | It is masculine despite the {-a}, and makes its plural in {-i}. | Es masculino, a pesar de la {-a}, y hace plural en {-i}.
+_ Ponha o artigo: «___ mano» («a mão»). | Add the article: "___ mano" ("the hand"). | Pon el artículo definido: «___ mano». :: la :: Termina em -o, mas não é masculino. | It ends in -o but is not masculine. | Termina en -o, pero no es masculino. :: {mano} é feminino: {la mano}, {le mani}. | {mano} is feminine: {la mano}, {le mani}. | {mano} es femenino: {la mano}, {le mani}.
+? Qual destes é feminino? | Which of these is feminine? | ¿Cuál de estos es femenino? :: benedizione ;; problema ;; dolore :: Todo nome em {-zione} é feminino. | Every noun in {-zione} is feminine. | Todo nombre en {-zione} es femenino.
+& Ligue o masculino ao feminino. | Match the masculine with the feminine. | Une el masculino con el femenino. :: il figlio = la figlia ;; il pittore = la pittrice ;; il profeta = la profetessa ;; il pianista = la pianista :: O artigo é a pista mais segura do gênero. | The article is the safest clue to gender. | El artículo es la pista más segura del género.
+
+# Plurais irregulares | Irregular plurals | Plurales irregulares
+~ uomini, uova, città, amici
+@ sint
+% JHN.1.4, REV.21.4, MAT.28.20
+<pt
+Alguns plurais não seguem a vogal final. São poucos e muito usados.
+
+## Os que não mudam
+
+Nomes com acento no fim, de uma só sílaba e palavras estrangeiras: {la città}, {le città} «as cidades»; {il re}, {i re}; {il bar}, {i bar}.
+
+## Masculino no singular, feminino no plural
+
+{l’uovo}, {le uova} «ovos»; {il braccio}, {le braccia} «braços»; {il dito}, {le dita} «dedos»; {il ginocchio}, {le ginocchia} «joelhos»; {il paio}, {le paia} «pares». O plural é em {-a} e pede artigo feminino.
+
+## Os únicos
+
+{l’uomo}, {gli uomini} «homens»; {il dio}, {gli dèi} «deuses»; {il bue}, {i buoi} «bois».
+
+## c e g
+
+{-ca} e {-ga} ganham h para guardar o som: {amica}, {amiche}. {-co} varia: {amico}, {amici}, mas {fuoco}, {fuochi} «fogos». {-io} costuma virar um só i: {figlio}, {figli}; {occhio}, {occhi} «olhos».
+>
+<en
+Some plurals do not follow the final vowel. They are few and very common.
+
+## Those that do not change
+
+Nouns with a final accent, nouns of one syllable and foreign words: {la città}, {le città} "cities"; {il re}, {i re}; {il bar}, {i bar}.
+
+## Masculine in the singular, feminine in the plural
+
+{l’uovo}, {le uova} "eggs"; {il braccio}, {le braccia} "arms"; {il dito}, {le dita} "fingers"; {il ginocchio}, {le ginocchia} "knees"; {il paio}, {le paia} "pairs". The plural is in {-a} and takes a feminine article.
+
+## The one-offs
+
+{l’uomo}, {gli uomini} "men"; {il dio}, {gli dèi} "gods"; {il bue}, {i buoi} "oxen".
+
+## c and g
+
+{-ca} and {-ga} gain an h to keep the sound: {amica}, {amiche}. {-co} varies: {amico}, {amici}, but {fuoco}, {fuochi} "fires". {-io} usually becomes a single i: {figlio}, {figli}; {occhio}, {occhi} "eyes".
+>
+<es
+Algunos plurales no siguen la vocal final. Son pocos y muy usados.
+
+## Los que no cambian
+
+Nombres con acento al final, de una sola sílaba y palabras extranjeras: {la città}, {le città} «las ciudades»; {il re}, {i re}; {il bar}, {i bar}.
+
+## Masculino en singular, femenino en plural
+
+{l’uovo}, {le uova} «huevos»; {il braccio}, {le braccia} «brazos»; {il dito}, {le dita} «dedos»; {il ginocchio}, {le ginocchia} «rodillas»; {il paio}, {le paia} «pares». El plural es en {-a} y pide artículo femenino.
+
+## Los únicos
+
+{l’uomo}, {gli uomini} «hombres»; {il dio}, {gli dèi} «dioses»; {il bue}, {i buoi} «bueyes».
+
+## c y g
+
+{-ca} y {-ga} ganan h para guardar el sonido: {amica}, {amiche}. {-co} varía: {amico}, {amici}, pero {fuoco}, {fuochi} «fuegos». {-io} suele quedar en una sola i: {figlio}, {figli}; {occhio}, {occhi} «ojos».
+>
+v uomo: homem | man | hombre
+v città: cidade | city | ciudad
+v uovo: ovo | egg | huevo
+v braccio: braço | arm | brazo
+v dito: dedo | finger | dedo
+v ginocchio: joelho | knee | rodilla
+v occhio: olho | eye | ojo
+v fuoco: fogo | fire | fuego
+v amica: amiga | friend (female) | amiga
+v bue: boi | ox | buey
+r Acento no fim: plural igual. | Final accent: same plural. | Acento al final: plural igual.
+r {-ca}, {-ga} → {-che}, {-ghe}. | {-ca}, {-ga} → {-che}, {-ghe}. | {-ca}, {-ga} → {-che}, {-ghe}.
+r {le uova}, {le braccia}, {le dita}: feminino só no plural. | {le uova}, {le braccia}, {le dita}: feminine only in the plural. | {le uova}, {le braccia}, {le dita}: femenino solo en plural.
+n I bracci | I bracci | I bracci :: Às vezes existem dois plurais: {le braccia} do corpo, {i bracci} de uma cruz ou de um rio. | Sometimes there are two plurals: {le braccia} of the body, {i bracci} of a cross or a river. | A veces hay dos plurales: {le braccia} del cuerpo, {i bracci} de una cruz o de un río.
+x e la vita era la luce degli uomini [JHN.1.4] :: E a vida era a luz dos homens. | And the life was the light of men. | Y la vida era la luz de los hombres.
+x ogni lacrima dai loro occhi [REV.21.4] :: Toda lágrima dos olhos deles | every tear from their eyes | toda lágrima de sus ojos
+x Le città sono grandi. :: As cidades são grandes. | The cities are big. | Las ciudades son grandes.
+t Plurais para decorar | Plurals to memorize | Plurales para memorizar
+h Singular || Plural || Sentido | Meaning | Sentido
+- l’uomo || gli uomini || homens | men | hombres
+- l’uovo || le uova || ovos | eggs | huevos
+- il dito || le dita || dedos | fingers | dedos
+- il ginocchio || le ginocchia || joelhos | knees | rodillas
+- la città || le città || cidades | cities | ciudades
+? Qual é o plural de {l’uovo}? | What is the plural of {l’uovo}? | ¿Cuál es el plural de {l’uovo}? :: le uova ;; gli uovi ;; le uove :: Muda de gênero e termina em {-a}. | It changes gender and ends in {-a}. | Cambia de género y termina en {-a}.
+_ Plural de {l’uomo}: «gli ___». | Plural of {l’uomo}: "gli ___". | Plural de {l’uomo}: «gli ___». :: uomini :: Ganha uma sílaba. | It gains a syllable. | Gana una sílaba. :: {uomo}, {uomini} é um plural único, herdado do latim. | {uomo}, {uomini} is a one-off plural inherited from Latin. | {uomo}, {uomini} es un plural único, heredado del latín.
+? Por que {amiche} tem h? | Why does {amiche} have an h? | ¿Por qué {amiche} tiene h? :: para manter o som duro do c | to keep the hard c sound | para mantener el sonido duro de la c ;; porque é masculino | because it is masculine | porque es masculino ;; para marcar o plural | to mark the plural | para marcar el plural :: Sem o h, {ce} soaria «tche». | Without the h, {ce} would sound like "che" in "check". | Sin la h, {ce} sonaría «che».
+& Ligue o singular ao plural. | Match the singular with the plural. | Une el singular con el plural. :: il re = i re ;; il fuoco = i fuochi ;; l’amico = gli amici ;; il braccio = le braccia :: {re} não muda; {fuoco} guarda o som; {amico} não guarda. | {re} does not change; {fuoco} keeps the sound; {amico} does not. | {re} no cambia; {fuoco} guarda el sonido; {amico} no.
+
+# O sistema do artigo | The article system | El sistema del artículo
+~ il, uno, dei, del pane
+@ art
+% JHN.1.6, LUK.15.11, MAT.7.9
+<pt
+Além do artigo definido, há o indefinido e o partitivo.
+
+## O indefinido
+
+{un} para o masculino comum, {uno} antes de s + consoante e de z, {una} para o feminino, {un’} para o feminino antes de vogal: {un libro}, {uno spirito}, {una casa}, {un’amica}. No masculino, {un} antes de vogal não leva apóstrofo: {un uomo}.
+
+## O partitivo
+
+{di} + artigo dá «algum, uns»: {del pane} «pão, um pouco de pão», {dei libri} «uns livros». É o plural do indefinido. Na negativa ele some: {non ho pane}.
+
+## Quando o artigo aparece
+
+O italiano usa artigo com ideias, {l’amore è paziente}, e com o possessivo, {il mio libro}. Não usa com família próxima no singular: {mio padre}, {tua madre}. Mas {i miei fratelli} e {il loro padre} têm artigo.
+
+## Quando não aparece
+
+Com {Dio}, com nomes de cidade e em muitas expressões: {a casa}, {in terra}.
+>
+<en
+Besides the definite article there are the indefinite and the partitive.
+
+## The indefinite
+
+{un} for the ordinary masculine, {uno} before s + consonant and z, {una} for the feminine, {un’} for the feminine before a vowel: {un libro}, {uno spirito}, {una casa}, {un’amica}. In the masculine, {un} before a vowel takes no apostrophe: {un uomo}.
+
+## The partitive
+
+{di} + article gives "some": {del pane} "some bread", {dei libri} "some books". It is the plural of the indefinite. In the negative it disappears: {non ho pane}.
+
+## When the article appears
+
+Italian uses the article with ideas, {l’amore è paziente}, and with possessives, {il mio libro}. It does not with close family in the singular: {mio padre}, {tua madre}. But {i miei fratelli} and {il loro padre} have it.
+
+## When it does not
+
+With {Dio}, with names of cities and in many set phrases: {a casa}, {in terra}.
+>
+<es
+Además del artículo definido están el indefinido y el partitivo.
+
+## El indefinido
+
+{un} para el masculino común, {uno} ante s + consonante y ante z, {una} para el femenino, {un’} para el femenino ante vocal: {un libro}, {uno spirito}, {una casa}, {un’amica}. En masculino, {un} ante vocal no lleva apóstrofo: {un uomo}.
+
+## El partitivo
+
+{di} + artículo da «algo de, unos»: {del pane} «pan, un poco de pan», {dei libri} «unos libros». Es el plural del indefinido. En la negativa desaparece: {non ho pane}.
+
+## Cuándo aparece el artículo
+
+El italiano usa artículo con ideas, {l’amore è paziente}, y con el posesivo, {il mio libro}. No lo usa con la familia cercana en singular: {mio padre}, {tua madre}. Pero {i miei fratelli} e {il loro padre} lo llevan.
+
+## Cuándo no aparece
+
+Con {Dio}, con nombres de ciudad y en muchas expresiones: {a casa}, {in terra}.
+>
+v uno: um | one, a | uno, un
+v madre: mãe | mother | madre
+v fratello: irmão | brother | hermano
+v paziente: paciente | patient | paciente
+v terra: terra | earth, land | tierra
+v pietra: pedra | stone | piedra
+v pesce: peixe | fish | pez, pescado
+v serpente: serpente | snake | serpiente
+v mio: meu | my | mi
+r Indefinido: {un}, {uno}, {una}, {un’}. | Indefinite: {un}, {uno}, {una}, {un’}. | Indefinido: {un}, {uno}, {una}, {un’}.
+r Apóstrofo em {un’} só no feminino. | The apostrophe in {un’} is only for the feminine. | El apóstrofo en {un’} es solo para el femenino.
+r Família próxima no singular: possessivo sem artigo. | Close family in the singular: possessive without article. | Familia cercana en singular: posesivo sin artículo.
+n Un po’ | Un po’ | Un po’ :: «Um pouco de» é {un po’ di}, com apóstrofo no lugar da sílaba cortada de {poco}. | "A little" is {un po’ di}, with an apostrophe for the clipped syllable of {poco}. | «Un poco de» es {un po’ di}, con apóstrofo en lugar de la sílaba cortada de {poco}.
+x Un uomo aveva due figli [LUK.15.11] :: Um homem tinha dois filhos. | A man had two sons. | Un hombre tenía dos hijos.
+x se il figlio gli chiede un pane, gli dia una pietra [MAT.7.9] :: Se o filho lhe pede um pão, que lhe dê uma pedra | if his son asks him for a loaf, will give him a stone | si el hijo le pide un pan, le dé una piedra
+x Compro del pane e dei pesci. :: Compro pão e uns peixes. | I buy some bread and some fish. | Compro pan y unos pescados.
+t O artigo indefinido | The indefinite article | El artículo indefinido
+h Forma | Form | Forma || Quando | When | Cuándo || Exemplo | Example | Ejemplo
+- un || masculino | masculine | masculino || un libro, un uomo
+- uno || masculino, s + consoante ou z | masculine, s + consonant or z | masculino, s + consonante o z || uno specchio
+- una || feminino | feminine | femenino || una casa
+- un’ || feminino, vogal | feminine, vowel | femenino, vocal || un’amica
+? Qual está escrito certo? | Which one is spelled correctly? | ¿Cuál está bien escrito? :: un uomo ;; un’uomo ;; uno uomo :: Com masculino, {un} não leva apóstrofo. | With the masculine, {un} takes no apostrophe. | Con masculino, {un} no lleva apóstrofo.
+_ Complete com o partitivo: «Vuoi ___ pane?» (di + il). | Fill in with the partitive: "Vuoi ___ pane?" (di + il). | Completa con el partitivo: «Vuoi ___ pane?» (di + il). :: del :: É a fusão da lição 16. | It is the merged form from lesson 16. | Es la fusión de la lección 16. :: O partitivo tem a mesma forma de {di} + artigo. | The partitive has the same form as {di} + article. | El partitivo tiene la misma forma que {di} + artículo.
+? «Meu pai» é: | "My father" is: | «Mi padre» es: :: mio padre ;; il mio padre ;; padre il mio :: Parente próximo no singular dispensa o artigo. | A close relative in the singular does without the article. | El pariente cercano en singular prescinde del artículo.
+& Ligue o nome ao artigo indefinido. | Match the noun with its indefinite article. | Une el nombre con su artículo indefinido. :: libro = un ;; specchio = uno ;; casa = una ;; anima = un’ :: O artigo depende do gênero e do primeiro som. | The article depends on gender and on the first sound. | El artículo depende del género y del primer sonido.
+
+# Contar e medir | Counting and measuring | Contar y medir
+~ il pane, un pezzo di pane, molta acqua
+@ art
+% MAT.6.11, LUK.15.17
+<pt
+Há coisas que se contam, como livros, e coisas que se medem, como água.
+
+## As que se medem
+
+{acqua}, {pane}, {vino} «vinho», {oro} «ouro», {pazienza} costumam ficar no singular. Para dizer «um», usa-se uma medida: {un pezzo di pane} «um pedaço de pão», {un bicchiere d’acqua} «um copo de água». {pane} também se conta quando são pães inteiros: {due pani}.
+
+## Muito e pouco
+
+{molto}, {poco}, {tanto}, {troppo} concordam com o nome: {molta acqua}, {molti libri}, {poche parole}. Antes de adjetivo ou com verbo não mudam: {molto grande}.
+
+## qualche e alcuni
+
+«Alguns» se diz de dois jeitos. {qualche} vem com singular: {qualche giorno} «alguns dias». {alcuni}, {alcune} vem com plural: {alcuni giorni}. O sentido é o mesmo.
+
+## Só no plural
+
+{le forbici} «a tesoura», {i pantaloni} «a calça», {gli occhiali} «os óculos».
+>
+<en
+Some things are counted, like books, and some are measured, like water.
+
+## Things you measure
+
+{acqua}, {pane}, {vino} "wine", {oro} "gold", {pazienza} usually stay in the singular. To say "a", use a measure: {un pezzo di pane} "a piece of bread", {un bicchiere d’acqua} "a glass of water". {pane} is also counted when it means whole loaves: {due pani}.
+
+## Much and little
+
+{molto}, {poco}, {tanto}, {troppo} agree with the noun: {molta acqua}, {molti libri}, {poche parole}. Before an adjective or with a verb they do not change: {molto grande}.
+
+## qualche and alcuni
+
+"Some" is said in two ways. {qualche} takes the singular: {qualche giorno} "some days". {alcuni}, {alcune} take the plural: {alcuni giorni}. The meaning is the same.
+
+## Only in the plural
+
+{le forbici} "scissors", {i pantaloni} "trousers", {gli occhiali} "glasses".
+>
+<es
+Hay cosas que se cuentan, como libros, y cosas que se miden, como agua.
+
+## Las que se miden
+
+{acqua}, {pane}, {vino} «vino», {oro} «oro», {pazienza} suelen quedar en singular. Para decir «un», se usa una medida: {un pezzo di pane} «un trozo de pan», {un bicchiere d’acqua} «un vaso de agua». {pane} también se cuenta cuando son panes enteros: {due pani}.
+
+## Mucho y poco
+
+{molto}, {poco}, {tanto}, {troppo} concuerdan con el nombre: {molta acqua}, {molti libri}, {poche parole}. Ante adjetivo o con verbo no cambian: {molto grande}.
+
+## qualche y alcuni
+
+«Algunos» se dice de dos maneras. {qualche} va con singular: {qualche giorno} «algunos días». {alcuni}, {alcune} va con plural: {alcuni giorni}. El sentido es el mismo.
+
+## Solo en plural
+
+{le forbici} «las tijeras», {i pantaloni} «los pantalones», {gli occhiali} «las gafas».
+>
+v vino: vinho | wine | vino
+v oro: ouro | gold | oro
+v pezzo: pedaço | piece | trozo
+v bicchiere: copo | glass | vaso
+v poco: pouco | little, few | poco
+v tanto: tanto | so much, so many | tanto
+v troppo: demais | too much | demasiado
+v qualche: algum, alguns | some | algún, algunos
+v alcuno: algum | some | alguno
+v abbondanza: fartura | abundance | abundancia
+r Medida + {di} + nome: {un pezzo di pane}. | Measure + {di} + noun: {un pezzo di pane}. | Medida + {di} + nombre: {un pezzo di pane}.
+r {molto} concorda com nome; com adjetivo ou verbo fica fixo. | {molto} agrees with a noun; with an adjective or verb it is fixed. | {molto} concuerda con nombre; con adjetivo o verbo queda fijo.
+r {qualche} + singular; {alcuni} + plural. | {qualche} + singular; {alcuni} + plural. | {qualche} + singular; {alcuni} + plural.
+n Lo zucchero, il sale | Lo zucchero, il sale | Lo zucchero, il sale :: {lo zucchero} «o açúcar» e {il sale} «o sal» são masculinos e se medem. | {lo zucchero} "sugar" and {il sale} "salt" are masculine and are measured. | {lo zucchero} «el azúcar» e {il sale} «la sal» son masculinos y se miden.
+x hanno pane in abbondanza [LUK.15.17] :: Têm pão com fartura. | They have bread in plenty. | Tienen pan en abundancia.
+x Ho bevuto molta acqua e poco vino. :: Bebi muita água e pouco vinho. | I drank a lot of water and little wine. | Bebí mucha agua y poco vino.
+x Resto qui qualche giorno. :: Fico aqui alguns dias. | I am staying here a few days. | Me quedo aquí algunos días.
+t molto em uso | molto in use | molto en uso
+h Antes de | Before | Antes de || Forma | Form | Forma || Exemplo | Example | Ejemplo
+- masculino singular | masculine singular | masculino singular || molto || molto pane
+- feminino singular | feminine singular | femenino singular || molta || molta acqua
+- masculino plural | masculine plural | masculino plural || molti || molti giorni
+- feminino plural | feminine plural | femenino plural || molte || molte parole
+- adjetivo | adjective | adjetivo || molto || molto buona
+? «Uma casa muito boa» é: | "A very good house" is: | «Una casa muy buena» es: :: una casa molto buona ;; una casa molta buona ;; una casa molti buona :: Antes de adjetivo, {molto} não muda. | Before an adjective, {molto} does not change. | Ante adjetivo, {molto} no cambia.
+_ Complete: «qualche ___» («alguns dias»). | Fill in: "qualche ___" ("some days"). | Completa: «qualche ___» («algunos días»). :: giorno :: {qualche} pede singular. | {qualche} takes the singular. | {qualche} pide singular. :: O sentido é plural, mas a palavra fica no singular. | The meaning is plural, but the word stays singular. | El sentido es plural, pero la palabra queda en singular.
+? «Muita água» é: | "A lot of water" is: | «Mucha agua» es: :: molta acqua ;; molte acqua ;; molto acqua :: {acqua} é feminino singular, e {molto} concorda com o nome. | {acqua} is feminine singular, and {molto} agrees with the noun. | {acqua} es femenino singular, y {molto} concuerda con el nombre.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: poco = pouco | little | poco ;; troppo = demais | too much | demasiado ;; tanto = tanto | so much | tanto ;; alcuni = alguns | some | algunos :: As três primeiras concordam com o nome, como {molto}. | The first three agree with the noun, like {molto}. | Las tres primeras concuerdan con el nombre, como {molto}.
+
+# Possessivos, demonstrativos e indefinidos | Possessives, demonstratives and indefinites | Posesivos, demostrativos e indefinidos
+~ il mio, questo, quel, nessuno
+@ art
+% MAT.22.37-39, MAT.6.10
+<pt
+Estas palavras apontam: de quem é, qual é, se é algum ou nenhum.
+
+## Possessivos
+
+{il mio}, {il tuo}, {il suo}, {il nostro}, {il vostro}, {il loro}. Concordam com a coisa, não com o dono: {la sua casa} é «a casa dele» ou «dela». {loro} não muda nunca: {la loro casa}.
+
+## Este e aquele
+
+{questo} é «este»: {questo libro}, {questa casa}. {quello} é «aquele» e, antes do nome, imita o artigo: {quel libro}, {quello spirito}, {quell’uomo}, {quei libri}, {quegli uomini}. No uso comum não há uma terceira palavra para «esse».
+
+## Alguém e ninguém
+
+{qualcuno} «alguém», {qualcosa} «algo», {nessuno} «ninguém», {niente} e {nulla} «nada», {ognuno} «cada um», {tutti} «todos».
+
+## A negação dupla
+
+Depois do verbo, {nessuno} e {niente} pedem {non}: {non vedo nessuno}. Antes do verbo, não: {nessuno viene}.
+>
+<en
+These words point: whose it is, which one it is, whether some or none.
+
+## Possessives
+
+{il mio}, {il tuo}, {il suo}, {il nostro}, {il vostro}, {il loro}. They agree with the thing, not with the owner: {la sua casa} is "his house" or "her house". {loro} never changes: {la loro casa}.
+
+## This and that
+
+{questo} is "this": {questo libro}, {questa casa}. {quello} is "that" and, before the noun, imitates the article: {quel libro}, {quello spirito}, {quell’uomo}, {quei libri}, {quegli uomini}.
+
+## Someone and no one
+
+{qualcuno} "someone", {qualcosa} "something", {nessuno} "no one", {niente} and {nulla} "nothing", {ognuno} "each one", {tutti} "everyone".
+
+## The double negative
+
+After the verb, {nessuno} and {niente} require {non}: {non vedo nessuno}. Before the verb, they do not: {nessuno viene}.
+>
+<es
+Estas palabras señalan: de quién es, cuál es, si es alguno o ninguno.
+
+## Posesivos
+
+{il mio}, {il tuo}, {il suo}, {il nostro}, {il vostro}, {il loro}. Concuerdan con la cosa, no con el dueño: {la sua casa} es «la casa de él» o «de ella». {loro} no cambia nunca: {la loro casa}.
+
+## Este y aquel
+
+{questo} es «este»: {questo libro}, {questa casa}. {quello} es «aquel, ese» y, ante el nombre, imita al artículo: {quel libro}, {quello spirito}, {quell’uomo}, {quei libri}, {quegli uomini}.
+
+## Alguien y nadie
+
+{qualcuno} «alguien», {qualcosa} «algo», {nessuno} «nadie», {niente} y {nulla} «nada», {ognuno} «cada uno», {tutti} «todos».
+
+## La doble negación
+
+Tras el verbo, {nessuno} y {niente} piden {non}: {non vedo nessuno}. Antes del verbo, no: {nessuno viene}.
+>
+v tuo: teu | your | tu
+v suo: dele, dela, seu | his, her | su
+v nostro: nosso | our | nuestro
+v questo: este | this | este
+v quello: aquele | that | aquel
+v qualcuno: alguém | someone | alguien
+v qualcosa: algo | something | algo
+v niente: nada | nothing | nada
+v tutto: todo, tudo | all | todo
+v prossimo: próximo | neighbor; next | prójimo; próximo
+r O possessivo concorda com a coisa possuída. | The possessive agrees with the thing possessed. | El posesivo concuerda con la cosa poseída.
+r {quel}, {quello}, {quell’}, {quei}, {quegli} seguem o artigo {il}, {lo}, {l’}, {i}, {gli}. | {quel}, {quello}, {quell’}, {quei}, {quegli} follow the article {il}, {lo}, {l’}, {i}, {gli}. | {quel}, {quello}, {quell’}, {quei}, {quegli} siguen al artículo {il}, {lo}, {l’}, {i}, {gli}.
+r Verbo + {nessuno} ou {niente}: precisa de {non}. | Verb + {nessuno} or {niente}: needs {non}. | Verbo + {nessuno} o {niente}: necesita {non}.
+n suo e Suo | suo and Suo | suo y Suo :: No tratamento formal, {il Suo} é «do senhor, da senhora». Muitos escrevem com maiúscula para não confundir. | In formal address, {il Suo} is "your". Many write it with a capital to avoid confusion. | En el trato formal, {il Suo} es «de usted». Muchos lo escriben con mayúscula para no confundir.
+x con tutto il tuo cuore, con tutta la tua anima e con tutta la tua mente [MAT.22.37] :: De todo o teu coração, de toda a tua alma e de toda a tua mente | with all your heart, with all your soul and with all your mind | con todo tu corazón, con toda tu alma y con toda tu mente
+x Ama il tuo prossimo come te stesso [MAT.22.39] :: Ama o teu próximo como a ti mesmo. | Love your neighbor as yourself. | Ama a tu prójimo como a ti mismo.
+x Non ho visto nessuno in quella casa. :: Não vi ninguém naquela casa. | I saw no one in that house. | No vi a nadie en aquella casa.
+t Possessivos | Possessives | Posesivos
+h Dono | Owner | Dueño || il || la || i || le
+- io || mio || mia || miei || mie
+- tu || tuo || tua || tuoi || tue
+- lui, lei || suo || sua || suoi || sue
+- noi || nostro || nostra || nostri || nostre
+- voi || vostro || vostra || vostri || vostre
+- loro || loro || loro || loro || loro
+? {la sua casa}, falando de Paulo, é: | {la sua casa}, speaking of Paul, is: | {la sua casa}, hablando de Pablo, es: :: a casa dele | his house | la casa de él ;; a casa deles | their house | la casa de ellos ;; a casa dela, sem dúvida | her house, for certain | la casa de ella, sin duda :: {sua} é feminino por causa de {casa}. O dono pode ser homem ou mulher. | {sua} is feminine because of {casa}. The owner may be a man or a woman. | {sua} es femenino por {casa}. El dueño puede ser hombre o mujer.
+_ Complete com «aquele»: «___ uomini» (como o artigo {gli}). | Fill in with "those": "___ uomini" (like the article {gli}). | Completa con «aquellos»: «___ uomini» (como el artículo {gli}). :: quegli :: que- + artigo | que- + article | que- + artículo :: Antes do nome, {quello} imita o artigo: {gli uomini}, {quegli uomini}. | Before the noun, {quello} imitates the article: {gli uomini}, {quegli uomini}. | Ante el nombre, {quello} imita al artículo: {gli uomini}, {quegli uomini}.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Non vedo niente ;; Vedo niente ;; Niente non vedo :: Depois do verbo, {niente} pede {non}. Antes do verbo, não se põe. | After the verb, {niente} requires {non}. Before the verb it is not used. | Tras el verbo, {niente} pide {non}. Antes del verbo no se pone.
+& Ligue os contrários. | Match the opposites. | Une los contrarios. :: qualcuno = nessuno ;; qualcosa = niente ;; questo = quello :: Os dois primeiros pares opõem algum e nenhum; o último, perto e longe. | The first two pairs oppose some and none; the last, near and far. | Los dos primeros pares oponen alguno y ninguno; el último, cerca y lejos.

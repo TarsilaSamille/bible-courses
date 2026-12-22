@@ -2,167 +2,53 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 28,
-  title: T('Lectura: la carta a los Romanos'),
-  subtitle: T('Vi esorto dunque; però questo non'),
-  section: T('Lectura y sintaxis'),
-  body: C(`## El griego trae las partículas; el italiano no
+  title: T('Lectura: Romanos 12:1-2'),
+  subtitle: T('Vi esorto dunque, fratelli'),
+  section: T('Lecturas y repaso'),
+  bibleRef: ['ROM.12.1-2', 'ROM.8.31'],
+  body: C(`Pablo pasa de la enseñanza al ruego. El texto junta pronombres, órdenes y {congiuntivo}.
 
-Pablo escribe en griego, y el griego conserva partículas que no tienen traducción una a una. **{γάρ}** explica, **{δέ}** opone, **{οὖν}** concluye, **{μέν}** y **{δέ}** juntos forman un par. Esas palabras están en el margen del texto griego marcando la arquitectura de la frase, y ninguna es contenido: son posición.
+## Versículo 1
 
-El italiano no tiene nada de eso. Donde el griego tiene {οὖν}, el italiano escribe {dunque} o {perciò} o {quindi}, tres palabras para una idea. Donde el griego tiene {γάρ}, escribe {poiché}, {infatti} o {siccome}. Donde el griego tiene {δέ}, el italiano escribe {ma}, {e} o {anzi}, y el propio griego usa {δέ} para {e}, lo que hace la correspondencia aún menos mecánica.
+{Vi esorto dunque}: {vi} «os» antes del verbo, {dunque} «por tanto» porque el ruego sale de lo que ya dijo. {a presentare i vostri corpi} «a presentar vuestros cuerpos»: {esortare a} + infinitivo. {gradito a Dio} «agradable a Dios».
 
-## Lo que el italiano gana y lo que pierde
+## Versículo 2
 
-El italiano a veces **distingue** lo que el griego unía: {però} no es {ma}, {infatti} no es {poiché}, {tuttavia} no es {benché}. La traducción italiana ganó matices que el griego no tenía, y esa es una ganancia real, de la que también disfruta el lector de português.
+{Non conformatevi} es prohibición con «vosotros»: {non} + presente, y el pronombre unido al final. {ma siate trasformati} «sino sed transformados»: {siate} es la orden de {essere} con «vosotros», y el conjunto es pasiva. El cambio se recibe.
 
-Lo que perdió fueron los énfasis de cadena. En el griego, tres {οὖν} seguidos muestran que el razonamiento es deductivo; en el italiano, tres {dunque} en una carta solo dan impresión de estilo, no de lógica. A cambio, nadie lo echa de menos: el portugués tampoco tiene partículas, y por eso esa pérdida es del griego al italiano, no del italiano a quien lee.
-
-## Romanos 12:1-2, leído por dentro
-
-«{Vi esorto dunque}, fratelli, per la compassione di Dio, a offrire i vostri corpi come sacrificio vivente, santo, gradito a Dio. E {non conformatevi} a questo mondo, ma {trasformatevi}, {rinnovando} il vostro modo di pensare.»
-
-El {dunque} del principio viene de un {οὖν}, y no es decorativo: liga la carta a las decisiones que los capítulos anteriores ya han tomado. El {ma} del segundo versículo traduce un {δέ}, y el griego opone dos prohibiciones a un mandato: no os conforméis a este mundo, pero transformaos. El {rinnovando} es un gerundio, y {rinnovando il vostro modo di pensare} hace las dos cosas: dice el medio del verbo {trasformatevi} y nombra el medio, que es el {modo di pensare}. Ese {di pensare} es un genitivo, el mismo mecanismo que {il libro di Paolo}.
-
-La {compassione di Dio} es otro genitivo, {di} más nombre sin artículo. Y {questo mondo} lleva artículo porque {questo} es demostrativo; sin él, {mondo} sería cualquier mundo.
-
-## Criterio de lectura
-
-Quien traduce del griego tiene que elegir: verter las partículas y escribir un texto más pesado y más fiel, o apagarlas y escribir un italiano más ligero. Lo que no funciona es verterlas todas por {perché}, que es el error más común y el más difícil de notar después.`),
+{mediante il rinnovamento} «mediante la renovación». {affinché conosciate} «para que conozcáis»: {affinché} con {congiuntivo}. {quale sia la volontà} «cuál es la voluntad»: la pregunta indirecta también usa {congiuntivo}.`),
   vocab: [
-    V('dunque', 'dunque', 'pues'),
-    V('perciò', 'perciò', 'por eso'),
-    V('quindi', 'quindi', 'por tanto'),
-    V('però', 'però', 'pero'),
-    V('infatti', 'infatti', 'en efecto'),
-    V('poiché', 'poiché', 'ya que'),
-    V('anzi', 'anzi', 'más bien'),
-    V('tuttavia', 'tuttavia', 'sin embargo'),
-    V('corpi', 'corpo', 'cuerpos'),
+    V('esortare', 'esortare', 'exhortar, rogar'),
+    V('corpo', 'corpo', 'cuerpo'),
     V('sacrificio', 'sacrificio', 'sacrificio'),
-    V('mondo', 'mondo', 'mundo'),
-    V('rinnovando', 'rinnovare', 'renovando'),
-    V('trasformatevi', 'trasformare', 'transformaos'),
-    V('conformatevi', 'conformare', 'conforméis'),
-    V('compassione', 'compassione', 'compasión'),
-    V('pensare', 'pensare', 'pensar'),
-    V('fratelli', 'fratello', 'hermanos'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué palabra italiana traduce el οὖν de Romanos 12:1?'),
-    options: [T('poiché'), T('dunque'), T('benché'), T('sebbene')],
-    answer: 1,
-    hint: T('Οὖν concluye y enlaza con lo ya dicho.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa: Vi esorto ___, fratelli (pues)'),
-      answer: 'dunque',
-      hint: T('Es la conclusión del razonamiento anterior.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué palabra italiana vertió mejor el γάρ explicativo?'),
-      options: [T('infatti'), T('benché'), T('anzi'), T('ossia')],
-      answer: 0,
-      hint: T('γάρ da la razón.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «rinnovando il vostro modo di pensare», ¿qué es «di pensare»?'),
-      options: [
-        T('Un verbo conjugado'),
-        T('Un genitivo'),
-        T('Una preposición aislada'),
-        T('Un numeral'),
-      ],
-      answer: 1,
-      hint: T('Es el nombre que explica la naturaleza del modo de pensar.'),
-    },
+    V('vivente', 'vivente', 'vivo'),
+    V('gradito', 'gradito', 'agradable'),
+    V('culto', 'culto', 'culto'),
+    V('conformare', 'conformare', 'conformar'),
+    V('trasformare', 'trasformare', 'transformar'),
+    V('rinnovamento', 'rinnovamento', 'renovación'),
+    V('mente', 'mente', 'mente'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El griego usa partículas de posición (γάρ, δέ, οὖν, μέν) que el italiano no reproduce palabra por palabra.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'El italiano ofrece tres palabras donde el griego tenía una: dunque, perciò, quindi.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('El italiano a veces distingue más que el griego: però, infatti, tuttavia, anzi.'),
-    },
-    {
-      n: '4',
-      text: T(
-        'Lo que se pierde es la cadena de conclusiones (οὖν), no el sentido de cada oración.',
-      ),
-    },
-    {
-      n: '5',
-      text: T('Cada genitivo italiano es di más un nombre sin artículo: la compassione di Dio.'),
-    },
+    { n: '1', text: T('{esortare a} + infinitivo.') },
+    { n: '2', text: T('{siate} + participio = orden pasiva.') },
+    { n: '3', text: T('Pregunta indirecta en texto cuidado: {congiuntivo}.') },
   ],
   notes: [
-    {
-      label: T('Qué cambia para quien lee en portugués'),
-      text: T(
-        'El lector de portugués no echa de menos {γάρ} ni {οὖν}, porque el portugués tampoco los tiene. La diferencia real es otra: el texto italiano parece más suelto de lo que es. Donde el griego alternaba partículas distintas, el italiano repitió la misma palabra tres veces.',
-      ),
-    },
-    {
-      label: T('Cuándo vale la pena ser fiel'),
-      text: T(
-        'En traducciones académicas es común ver al italiano mantener la distinción: {poiché} para causa, {infatti} para explicación, {perciò} para conclusión. No es una obligación, es elección de estilo, y en un texto bíblico ayuda al lector a ver dónde el razonamiento cambia de dirección.',
-      ),
-    },
+    { label: T('Mente y -mente'), text: T('{la mente} es un nombre femenino. De él nació el final {-mente} de los adverbios.') },
   ],
   examples: [
-    { text: 'Vi esorto dunque, fratelli.', gloss: T('Os ruego pues, hermanos.') },
-    { text: 'E non conformatevi a questo mondo.', gloss: T('Y no os conforméis a este mundo.') },
-    { text: 'Ma trasformatevi.', gloss: T('Pero transformeos.') },
-    {
-      text: 'Rinnovando il vostro modo di pensare.',
-      gloss: T('Renovando vuestro modo de pensar.'),
-    },
-    { text: 'Per la compassione di Dio.', gloss: T('Por la compasión de Dios.') },
-    {
-      text: 'Per quelli che amano Dio tutte le cose cooperano al bene.',
-      gloss: T('Para los que aman a Dios, todas las cosas contribuyen al bien.'),
-    },
-    { text: 'Il giudizio è di Cristo.', gloss: T('El juicio es de Cristo.') },
-    { text: 'Non giudicare per le apparenze.', gloss: T('No juzgues por las apariencias.') },
+    { text: 'Non conformatevi a questo mondo', gloss: T('No os conforméis a este mundo.') },
+    { text: 'ma siate trasformati mediante il rinnovamento della vostra mente', gloss: T('Sino sed transformados mediante la renovación de vuestra mente.') },
+    { text: 'Se Dio è per noi chi sarà contro di noi?', gloss: T('Si Dios es por nosotros, ¿quién será contra nosotros?') },
   ],
   tables: [
-    {
-      caption: T('Partículas del griego y el italiano'),
-      head: ['Greco', 'Funzione', 'Italiano', 'Che cosa si perde'],
-      rows: [
-        ['{γάρ}', 'spiega', 'poiché, infatti', 'la explicación se vuelve causa'],
-        ['{οὖν}', 'conclude', 'dunque, perciò, quindi', 'la cadena del razonamiento'],
-        ['{δέ}', 'oppone o suma', 'ma, e, anzi', 'el mismo δέ hace las dos'],
-        ['{μέν}', 'primero del par', '—', 'casi siempre desaparece'],
-        ['{γε}', 'por lo menos', 'almeno', 'queda dentro de la oración'],
-        ['{οὐ}, {μή}', 'niega', 'non', 'el griego niega en tres sitios'],
-      ],
-    },
-    {
-      caption: T('Romanos 12:1-2, por líneas'),
-      head: ['Línea', 'Greco', 'Italiano', 'Glosa'],
-      rows: [
-        ['1', '{παρακαλῶ οὖν}', '{vi esorto dunque}', 'os ruego pues'],
-        ['1', '{τὰ σώματα}', '{i vostri corpi}', 'vuestros cuerpos'],
-        ['1', '{θυσίαν ζῶσαν}', '{sacrificio vivente}', 'sacrificio vivo'],
-        ['2', '{μὴ συσχηματίζεσθε}', '{non conformatevi}', 'no os conforméis'],
-        ['2', '{μεταμορφοῦσθε}', '{trasformatevi}', 'transformaos'],
-        ['2', '{ἀνανεοῦσθαι}', '{rinnovando}', 'renovando'],
-      ],
-    },
+    { caption: T('Los verbos del texto'), head: [T('Forma'), T('Qué es')], rows: [['vi esorto', T('presente con pronombre')], ['non conformatevi', T('prohibición con «vosotros»')], ['siate trasformati', T('orden pasiva')], ['affinché conosciate', T('finalidad, congiuntivo')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{siate trasformati} muestra que el cambio:'), options: [T('ya acabó'), T('se recibe'), T('está prohibido')], answer: 1, explanation: T('Es pasiva: otro transforma, y la persona se deja transformar.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Vi esorto ___ presentare i vostri corpi».'), answer: 'a', hint: T('Preposición de una letra.'), explanation: T('{esortare} pide {a} ante el infinitivo.') },
+    { kind: 'choose', prompt: T('{dunque} une el ruego:'), options: [T('con una condición'), T('con lo anterior'), T('con un contraste')], answer: 1, explanation: T('«Por tanto» saca la consecuencia de lo ya dicho.') },
+    { kind: 'match', prompt: T('Une el italiano con su sentido.'), pairs: [{ a: 'corpi', b: T('cuerpos') }, { a: 'gradito', b: T('agradable') }, { a: 'mediante', b: T('mediante') }, { a: 'rinnovamento', b: T('renovación') }], answer: [0, 1, 2, 3], explanation: T('{rinnovamento} viene de {nuovo} «nuevo».') },
   ],
 };

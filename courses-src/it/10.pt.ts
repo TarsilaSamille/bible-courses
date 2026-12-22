@@ -2,158 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('Futuro e condizionale'),
+  title: T('O futuro e o condizionale'),
   subtitle: T('parlerò, parlerei'),
-  section: T('O tempo do verbo'),
-  body: C(`## Uma raiz, duas terminações
+  section: T('Os tempos do verbo'),
+  bibleRef: ['JHN.8.32', 'REV.21.4', 'LUK.15.18'],
+  body: C(`Os dois saem do mesmo radical, quase o infinitivo. Só o final muda.
 
-O futuro e o condicional saem do mesmo radical do infinitivo, **quase sempre sem a vogal final**: {parlare} → {parler-}, {leggere} → {legger-}, {finire} → {finir-}. Depois a terminação faz todo o trabalho, e é ela que separa os dois tempos.
+## O futuro
 
-O futuro acrescenta {-ò}, {-ai}, {-à}, {-emo}, {-ete}, {-anno}: {parlerò}, {parlerai}, {parlerà}, {parleremo}, {parlerete}, {parleranno}. O condicional acrescenta {-ei}, {-esti}, {-ebbe}, {-emmo}, {-este}, {-ebbero}: {parlerei}, {parlesti}, {parlerebbe}, {parleremmo}, {parlereste}, {parlerebbero}. Uma vogal trocada, dois tempos: {parlerò} e {parlerei} diferem só na última sílaba.
+{-ò}, {-ai}, {-à}, {-emo}, {-ete}, {-anno}. Os verbos em {-are} trocam o {a} por {e}: {parlerò} «falarei», {leggerò}, {dormirò}. O acento em {-ò} e {-à} é obrigatório.
 
-## O condicional não é só hipótese
+## O condizionale
 
-O condicional **é o tempo da hipótese**, da possibilidade e da cortesia: {Vorrei un caffè} («eu gostaria de um café»), {Potresti aiutarmi?} («poderia me ajudar?»), {Lo farei} («eu faria, se pudesse»). {Vorrei} é mais do que um desejo: é um pedido educado, e a distância que o italiano constrói é o que faz o pedido funcionar.
+{-ei}, {-esti}, {-ebbe}, {-emmo}, {-este}, {-ebbero}: {parlerei} «falaria». Serve para o que dependeria de algo e para pedir com educação: {vorrei} «gostaria, queria».
 
-Traduzir {Lo farei} por «eu farei» erra. O contexto decide se é condicional (hipótese) ou futuro (fato previsto), e muitas vezes a diferença é justamente o que o narrador não quer afirmar. Nos evangelhos, {Verrà il tuo regno} e {Avrà la gloria} usam o futuro para o que é certo; {sarebbe venuto} usa o condicional para o que é apenas possível.
+## Radicais curtos
 
-## Os irregulares são poucos e muito usados
+{sarò} «serei», {avrò} «terei», {andrò} «irei», {farò} «farei», {verrò} «virei», {vedrò} «verei», {potrò}, {dovrò}, {vorrò}. No condizionale o radical é o mesmo: {sarei}, {avrei}, {andrei}.
 
-{Essere} dá {sarò} e {sarei}, {avere} dá {avrò} e {avrei}, {fare} dá {farò} e {farei}, {andare} dá {andrò} e {andrei}, {venire} dá {verrò} e {verrei}, {vedere} dá {vedrò} e {vedrei}, {potere} dá {potrò} e {potrei}, {dovere} dá {dovrò} e {dovrei}, {sapere} dá {saprò} e {saprei}. O padrão é sempre o mesmo: o verbo **perde sílaba** e ganha {-rò} ou {-rei}.
+## Uma letra faz diferença
 
-É o mesmo caminho do latim: {amāre} dava {amābō}, e o italiano {verrò} desce de {venire} mais o futuro do latim. O italiano não inventou nada aqui; guardou o final.
-
-## O que ler
-
-Se ver uma forma em {-rò} ou {-rei}, o radical é o do verbo e a terminação diz o tempo. E cuidado com os irregulares: {andrò} não é {andare} + {-ò} com o {a} intacto, e {verrò} não tem {n}. Quando a forma não sai da regra, é porque o verbo está na lista.`),
+{parleremo} «falaremos» tem um {m}; {parleremmo} «falaríamos» tem dois. {farò} é «farei»; {farei} é «eu faria».`),
   vocab: [
-    V('parlerò', 'parlare', 'falarei'),
-    V('parlerei', 'parlare', 'falaria'),
-    V('sarò', 'essere', 'serei'),
-    V('avrò', 'avere', 'terei'),
-    V('verrà', 'venire', 'virá'),
+    V('conoscerete', 'conoscere', 'conhecereis'),
+    V('farà', 'fare', 'fará'),
+    V('libero', 'libero', 'livre'),
+    V('asciugare', 'asciugare', 'enxugar'),
+    V('lacrima', 'lacrima', 'lágrima'),
+    V('morte', 'morte', 'morte'),
+    V('alzarsi', 'alzare', 'levantar-se'),
     V('vorrei', 'volere', 'gostaria'),
-    V('potresti', 'potere', 'podrías'),
-    V('farei', 'fare', 'haré'),
-    V('vedrà', 'vedere', 'verá'),
-    V('andrò', 'andare', 'iré'),
-    V('dovrò', 'dovere', 'deberé'),
-    V('saprà', 'sapere', 'sabrá'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete Ap 1:7: ogni occhio lo ___ (vedere, futuro)'),
-    answer: 'vedrà',
-    hint: T('Futuro irregular de vedere.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual é o futuro di essere?'),
-      options: [T('serei'), T('sarò'), T('sia'), T('ero')],
-      answer: 1,
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase é um pedido cortês?'),
-      options: [
-        T('Dammi il libro!'),
-        T('Potresti darmi il libro?'),
-        T('Mi dai il libro.'),
-        T('Dare il libro.'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete: avrei ___ (dire, condicional composto)'),
-      answer: 'detto',
-      hint: T('Participio irregular de dire.'),
-    },
+    V('domani', 'domani', 'amanhã'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O futuro tira do infinitivo tudo menos a vogal final: {parlare} → {parlerò}, {leggere} → {leggerò}.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'O condicional usa {-ei}, {-esti}, {-ebbe}, {-emmo}, {-este}, {-ebbero}: {parlerei} e {parlerò} diferem só na última sílaba.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{Vorrei} e {potresti} são condicionais de cortesia e não futuros: «eu gostaria», «poderia».',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Os irregulares trocam o final: {essere} → {sarò} e {sarei}, {venire} → {verrò} e {verrei}, {avere} → {avrò} e {avrei}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'O condicional composto é o imperfeito do auxiliar mais o participio: {avrei detto}, {sarei andato}.',
-      ),
-    },
+    { n: '1', text: T('Futuro: {-ò}, {-ai}, {-à}, {-emo}, {-ete}, {-anno}.') },
+    { n: '2', text: T('Condizionale: {-ei}, {-esti}, {-ebbe}, {-emmo}, {-este}, {-ebbero}.') },
+    { n: '3', text: T('«Teria dito» = condizionale do auxiliar + particípio: {avrei detto}, {sarei andato}.') },
   ],
   notes: [
-    {
-      label: T('O condicional não é um futuro'),
-      text: T(
-        '{Parlerei} não é o futuro de {parlerò}: é o que se faz no caso de. A mesma forma cobre desejo, cortesia e hipótese, {vorrei un caffè}, {se venissi, ti chiamerei}. A forma é uma só, e o que muda é o que o falante está disposto a afirmar.',
-      ),
-    },
-    {
-      label: T('{Lo farei} tem dois valores'),
-      text: T(
-        '{Lo farei} pode ser futuro ({lo farò domani}) ou condicional ({se potessi, lo farei}). O contexto decide, e em {Se venissi, ti chiamerei} a hipótese está na oração anterior; quem traduz só o verbo perde a condição.',
-      ),
-    },
+    { label: T('Futuro de suposição'), text: T('Como em português, {sarà} pode ser «deve ser»: {sarà vero?} «será verdade?».') },
   ],
   examples: [
-    { text: 'Parlerò con lui domani.', gloss: T('Falarei com ele amanhã.') },
-    { text: 'Vorrei un caffè.', gloss: T('Eu gostaria de um café.') },
-    { text: 'Potresti aiutarmi?', gloss: T('Você poderia me ajudar?') },
-    { text: 'Ogni occhio lo vedrà.', gloss: T('Todo olho o verá.') },
-    { text: 'Sarà come un albero.', gloss: T('Será como uma árvore.') },
-    { text: 'Se venissi, ti chiamerei.', gloss: T('Se viesses, eu te chamaria.') },
-    { text: 'Verrà il tuo regno.', gloss: T('Virá o teu reino.') },
-    { text: 'Avrà la gloria.', gloss: T('Terá a glória.') },
+    { text: 'conoscerete la verità e la verità vi farà liberi', gloss: T('Conhecereis a verdade, e a verdade vos libertará.') },
+    { text: 'Egli asciugherà ogni lacrima dai loro occhi', gloss: T('Ele enxugará toda lágrima dos olhos deles.') },
+    { text: 'Vorrei leggere il Vangelo.', gloss: T('Eu gostaria de ler o Evangelho.') },
   ],
   tables: [
-    {
-      caption: T('Futuro e condicional'),
-      head: ['Persona', 'Futuro', 'Condicional'],
-      rows: [
-        ['io', 'parlerò', 'parlerei'],
-        ['tu', 'parlerai', 'parleresti'],
-        ['lui/lei', 'parlerà', 'parlerebbe'],
-        ['noi', 'parleremo', 'parleremmo'],
-        ['voi', 'parlerete', 'parlereste'],
-        ['loro', 'parleranno', 'parlerebbero'],
-      ],
-    },
-    {
-      caption: T('Futuro e condicional irregulares'),
-      head: ['Infinitivo', 'Futuro', 'Condicional'],
-      rows: [
-        ['essere', 'sarò', 'sarei'],
-        ['avere', 'avrò', 'avrei'],
-        ['fare', 'farò', 'farei'],
-        ['andare', 'andrò', 'andrei'],
-        ['venire', 'verrò', 'verrei'],
-        ['vedere', 'vedrò', 'vedrei'],
-        ['potere', 'potrò', 'potrei'],
-        ['dovere', 'dovrò', 'dovrei'],
-        ['sapere', 'saprò', 'saprei'],
-      ],
-    },
+    { caption: T('Futuro e condizionale'), head: [T('Pessoa'), T('Futuro'), 'Condizionale'], rows: [['io', 'parlerò', 'parlerei'], ['tu', 'parlerai', 'parleresti'], ['lui, lei', 'parlerà', 'parlerebbe'], ['noi', 'parleremo', 'parleremmo'], ['voi', 'parlerete', 'parlereste'], ['loro', 'parleranno', 'parlerebbero']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{farei} é:'), options: [T('farei'), T('eu faria'), T('eu fazia')], answer: 1, explanation: T('Cuidado com o falso amigo: o futuro é {farò}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Dio ___ con noi» (essere, futuro).'), answer: 'sarà', hint: T('O radical é sar-, com acento no fim.'), explanation: T('{essere} tem radical curto no futuro: {sarò}, {sarai}, {sarà}.') },
+    { kind: 'choose', prompt: T('«Falaríamos» se escreve:'), options: [T('parleremo'), T('parleremmo'), T('parlaremmo')], answer: 1, explanation: T('Com dois m é condizionale. E o {a} do infinitivo vira {e}.') },
+    { kind: 'match', prompt: T('Ligue o infinitivo ao futuro.'), pairs: [{ a: 'venire', b: 'verrò' }, { a: 'vedere', b: 'vedrò' }, { a: 'avere', b: 'avrò' }, { a: 'andare', b: 'andrò' }], answer: [0, 1, 2, 3], explanation: T('Todos perdem uma vogal; {venire} ainda troca o n por r.') },
   ],
 };

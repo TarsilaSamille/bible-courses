@@ -2,158 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 18,
-  title: T('The irregular plurals'),
-  subtitle: T('uomini, uova, braccia, bar'),
-  section: T('Syntax and the noun'),
-  body: C(`## Five plurals that throw the rule away
+  title: T('Irregular plurals'),
+  subtitle: T('uomini, uova, città, amici'),
+  section: T('Sentence and noun'),
+  bibleRef: ['JHN.1.4', 'REV.21.4', 'MAT.28.20'],
+  body: C(`Some plurals do not follow the final vowel. They are few and very common.
 
-The regular plural has already been seen: {-o} becomes {-i}, {-a} becomes {-e}, {-e} becomes {-i}. What breaks it is a group of words that swap the final vowel instead of adding one: {uomo} → **uomini**, {donna} → **donne**, {bambino} → **bambini**, {piede} → **piedi**. The prettiest are {uovo} → **uova** and {braccio} → **braccia**, where masculine {-o} becomes {-a} and the plural looks feminine without being so.
+## Those that do not change
 
-Then there is the other group, the ones that look irregular and are not: {cameriere} → **camerieri**, {cantante} → **cantanti**, {libro} → **libri**. Here there is no exception at all; it is the ordinary grid, and the surprise is only ours.
+Nouns with a final accent, nouns of one syllable and foreign words: {la città}, {le città} "cities"; {il re}, {i re}; {il bar}, {i bar}.
 
-## Where the plural does not change at all
+## Masculine in the singular, feminine in the plural
 
-Some nouns accept no plural at all, and the form stays the same forever: {la città} → **le città**, {la specie} → **le specie**, {la serie} → **le serie**, {il bar} → **i bar**, {il cor} → **{i cor}**, which also admits the more literary {i cuori}. None of them gives the gender away in the ending, because there is no new ending: whoever sees {le città} knows it is feminine from the article, and whoever sees {i bar} knows it is masculine for the same reason.
+{l’uovo}, {le uova} "eggs"; {il braccio}, {le braccia} "arms"; {il dito}, {le dita} "fingers"; {il ginocchio}, {le ginocchia} "knees"; {il paio}, {le paia} "pairs". The plural is in {-a} and takes a feminine article.
 
-## In the Bible
+## The one-offs
 
-Matthew 21:9 has a plural that a reader coming from Portuguese memorises without noticing: «Osanna al Figlio di Davide», preceded by {i figli di Gerusalemme}, by {le Palme}, by {cantanti} and by {i bambini}. Four nouns and three irregular plurals in a single sentence.
+{l’uomo}, {gli uomini} "men"; {il dio}, {gli dèi} "gods"; {il bue}, {i buoi} "oxen".
 
-The most instructive is {i figli}: in modern Italian it is {figli}, without the Latin {-o}. Someone who writes {i figlios} is rendering a liturgical and archaic form, not making a mistake; but in a running text, {i figli} is what you should expect.
+## c and g
 
-## Reading criterion
-
-When the noun is {uomo}, {donna}, {bambino} or {piede}, look up the irregular plural before you build the sentence: it is the shortest of all lists and the one you will meet most. When the plural is identical to the singular, do not translate twice and do not drop an article: the form repeats, the article changes.`),
+{-ca} and {-ga} gain an h to keep the sound: {amica}, {amiche}. {-co} varies: {amico}, {amici}, but {fuoco}, {fuochi} "fires". {-io} usually becomes a single i: {figlio}, {figli}; {occhio}, {occhi} "eyes".`),
   vocab: [
     V('uomo', 'uomo', 'man'),
-    V('uomini', 'uomo', 'men'),
-    V('donna', 'donna', 'woman'),
-    V('donne', 'donna', 'women'),
-    V('bambino', 'bambino', 'child'),
-    V('bambini', 'bambino', 'children'),
-    V('piede', 'piede', 'foot'),
-    V('piedi', 'piede', 'feet'),
+    V('città', 'città', 'city'),
     V('uovo', 'uovo', 'egg'),
-    V('uova', 'uovo', 'eggs'),
-    V('manica', 'manica', 'sleeve'),
-    V('maniche', 'manica', 'sleeves'),
-    V('cameriere', 'cameriere', 'waiter'),
-    V('cantante', 'cantante', 'singer'),
-    V('cantanti', 'cantante', 'singers'),
     V('braccio', 'braccio', 'arm'),
-    V('braccia', 'braccio', 'arms'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What is the plural of uovo?'),
-    options: [T('uovi'), T('uova'), T('uove'), T('uoi')],
-    answer: 1,
-    hint: T('An irregular masculine plural in -a.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the plural: l’uomo → ___'),
-      answer: 'uomini',
-      hint: T('The final -o drops and -i appears.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the singular to the plural.'),
-      pairs: [
-        { a: 'donna', b: 'donne' },
-        { a: 'braccio', b: 'braccia' },
-        { a: 'manica', b: 'maniche' },
-        { a: 'cantante', b: 'cantanti' },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence is correct?'),
-      options: [T('Due la città'), T('Due città'), T('Due la cittàs'), T('Dui città')],
-      answer: 1,
-      hint: T('Città is invariable: the article moves to the plural.'),
-    },
+    V('dito', 'dito', 'finger'),
+    V('ginocchio', 'ginocchio', 'knee'),
+    V('occhio', 'occhio', 'eye'),
+    V('fuoco', 'fuoco', 'fire'),
+    V('amica', 'amica', 'friend (female)'),
+    V('bue', 'bue', 'ox'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Five plurals swap the final vowel: uomo/uomini, donna/donne, bambino/bambini, piede/piedi, uovo/uova, braccio/braccia.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Nouns in -e make -i like everybody else: cameriere/camerieri, cantante/cantanti.'),
-    },
-    { n: '3', text: T('Invariable nouns keep the form: città, specie, serie, bar, cor.') },
-    {
-      n: '4',
-      text: T('In an invariable plural only the article shows gender: le città against i bar.'),
-    },
-    {
-      n: '5',
-      text: T(
-        'The letter of the plural is not the gender: braccia (masculine) and maniche (feminine) coexist.',
-      ),
-    },
+    { n: '1', text: T('Final accent: same plural.') },
+    { n: '2', text: T('{-ca}, {-ga} → {-che}, {-ghe}.') },
+    { n: '3', text: T('{le uova}, {le braccia}, {le dita}: feminine only in the plural.') },
   ],
   notes: [
-    {
-      label: T('Not every irregular has the same key'),
-      text: T(
-        '{uovo} and {braccio} are masculine and become -a; {manica} is feminine and becomes -e. What decides is not the gender, it is the word: no rule produces the group, so the whole list has to be learned.',
-      ),
-    },
-    {
-      label: T('When the plural is the same'),
-      text: T(
-        'In {i cor} the Italian may be talking about hearts or about corals, because both words are {il cor}; context settles it, not the ending. And {i figlios}, {i liberos} and {i mondi} are archaic plurals in -o that Portuguese does not have: they are liturgical and poetic forms.',
-      ),
-    },
+    { label: T('I bracci'), text: T('Sometimes there are two plurals: {le braccia} of the body, {i bracci} of a cross or a river.') },
   ],
   examples: [
-    {
-      text: 'I figli di Gerusalemme acclamano.',
-      gloss: T('The children of Jerusalem acclaim him.'),
-    },
-    { text: 'Due uomini e due donne.', gloss: T('Two men and two women.') },
-    { text: 'Cantanti e camerieri nella sala.', gloss: T('Singers and waiters in the hall.') },
-    { text: 'Cinque braccia e due uova.', gloss: T('Five arms and two eggs.') },
-    { text: 'Le mani e i piedi del lebbroso.', gloss: T('The hands and feet of the leper.') },
-    { text: 'Cento bambini nella strada.', gloss: T('A hundred children in the street.') },
-    { text: 'Le città sono grandi.', gloss: T('The cities are large.') },
-    { text: 'I bar chiudono tardi.', gloss: T('The bars close late.') },
+    { text: 'e la vita era la luce degli uomini', gloss: T('And the life was the light of men.') },
+    { text: 'ogni lacrima dai loro occhi', gloss: T('every tear from their eyes') },
+    { text: 'Le città sono grandi.', gloss: T('The cities are big.') },
   ],
   tables: [
-    {
-      caption: T('Plurals that need memory'),
-      head: ['Singolare', 'Plurale', 'Cosa succede'],
-      rows: [
-        ['uomo', 'uomini', '-o scompare, entra -i'],
-        ['donna', 'donne', '-a scompare, entra -e'],
-        ['bambino', 'bambini', 'come un -o normale'],
-        ['piede', 'piedi', '-e scompare'],
-        ['uovo', 'uova', '-o diventa -a'],
-        ['manica', 'maniche', '-a diventa -e'],
-        ['cameriere', 'camerieri', '-e diventa -i'],
-        ['cantante', 'cantanti', '-e diventa -i'],
-        ['libro', 'libri', '-o diventa -i'],
-        ['braccio', 'braccia', '-o diventa -a'],
-      ],
-    },
-    {
-      caption: T('Invariable plurals'),
-      head: ['Singolare', 'Genere', 'Plurale'],
-      rows: [
-        ['la città', 'femminile', 'le città'],
-        ['la specie', 'femminile', 'le specie'],
-        ['la serie', 'femminile', 'le serie'],
-        ['il bar', 'maschile', 'i bar'],
-        ['il cor', 'maschile', 'i cor'],
-        ['il paese', 'maschile', 'i paesi'],
-      ],
-    },
+    { caption: T('Plurals to memorize'), head: ['Singular', 'Plural', T('Meaning')], rows: [['l’uomo', 'gli uomini', T('men')], ['l’uovo', 'le uova', T('eggs')], ['il dito', 'le dita', T('fingers')], ['il ginocchio', 'le ginocchia', T('knees')], ['la città', 'le città', T('cities')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What is the plural of {l’uovo}?'), options: [T('le uova'), T('gli uovi'), T('le uove')], answer: 0, explanation: T('It changes gender and ends in {-a}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Plural of {l’uomo}: "gli ___".'), answer: 'uomini', hint: T('It gains a syllable.'), explanation: T('{uomo}, {uomini} is a one-off plural inherited from Latin.') },
+    { kind: 'choose', prompt: T('Why does {amiche} have an h?'), options: [T('to keep the hard c sound'), T('because it is masculine'), T('to mark the plural')], answer: 0, explanation: T('Without the h, {ce} would sound like "che" in "check".') },
+    { kind: 'match', prompt: T('Match the singular with the plural.'), pairs: [{ a: 'il re', b: 'i re' }, { a: 'il fuoco', b: 'i fuochi' }, { a: 'l’amico', b: 'gli amici' }, { a: 'il braccio', b: 'le braccia' }], answer: [0, 1, 2, 3], explanation: T('{re} does not change; {fuoco} keeps the sound; {amico} does not.') },
   ],
 };
