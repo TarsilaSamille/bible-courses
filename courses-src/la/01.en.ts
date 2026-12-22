@@ -9,10 +9,10 @@ export default {
 
 Latin uses the 23 letters of the Latin alphabet, with no {j}, no consonantal {w}, and no consonantal {u} in writing. There are no accent marks: what distinguishes {a} from {ă}, or {e} from {ĕ}, is only syllable position. For a beginner it is enough to know that short and long vowels change the *weight* of a syllable:
 
-- {ă} followed by a single consonant: {ă-maf};
-- {ā} followed by two or more: {ā-mā-ter};
-- {ē} (long) is almost always closed: {rēg-num}; {ĕ} (short) is open: {rĕ-gĕ-na};
-- {ŏ} at a word boundary, {ō} inside a word: {ĕ-gŏ}, {clŏ-rum}.
+- {ă} followed by a single consonant: {ă-mat};
+- {ā} followed by two or more: {āc-tus};
+- {ē} (long) is almost always closed: {rēg-num}; {ĕ} (short) is open: {lĕ-git};
+- {ŏ} at a word boundary, {ō} inside a word: {ĕ-gŏ}, {flō-rum}.
 
 Portuguese and Spanish speakers get six things wrong:
 

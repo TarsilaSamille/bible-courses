@@ -164,7 +164,7 @@ E a forma curta é a que o Novo Testamento prefere, sempre. Благослове
     },
     {
       caption: T('Particípio e деепричастие lado a lado'),
-      head: [T(''), T('деепричастие'), T('Particípio')],
+      head: [T('aspecto'), T('деепричастие'), T('Particípio')],
       rows: [
         [T('exemplo'), T('говоря'), T('говорящий')],
         [T('flexão'), T('nenhuma'), T('gênero, número e caso')],

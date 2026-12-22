@@ -9,10 +9,10 @@ export default {
 
 El latín usa las 23 letras del alfabeto latino, sin {j}, sin {u} consonante escrita y sin {w}. No lleva tildes: lo que distingue {a} de {ă}, o {e} de {ĕ}, es únicamente la posición en la sílaba. Para quien empieza basta saber que las vocales breves y largas cambian el *peso* de la sílaba:
 
-- {ă} seguida de una sola consonante: {ă-maf};
-- {ā} seguida de dos o más: {ā-mā-ter};
-- {ē} (larga) es casi siempre cerrada: {rēg-num}; {ĕ} (breve) es abierta: {rĕ-gĕ-na};
-- {ŏ} en pausa, {ō} dentro de palabra: {ĕ-gŏ}, {clŏ-rum}.
+- {ă} seguida de una sola consonante: {ă-mat};
+- {ā} seguida de dos o más: {āc-tus};
+- {ē} (larga) es casi siempre cerrada: {rēg-num}; {ĕ} (breve) es abierta: {lĕ-git};
+- {ŏ} en pausa, {ō} dentro de palabra: {ĕ-gŏ}, {flō-rum}.
 
 Quien habla portugués o español se equivoca en seis puntos:
 

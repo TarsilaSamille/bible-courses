@@ -35,7 +35,7 @@ O ponto mais delicado é que {bèi} também significa "fazer algo", e as duas le
 
 {bèi} + substantivo = "ser algo feito por alguém": {bèi tā kànjiàn}, "ser visto por ele". {wǒ bèi tā pīpíng le}, "eu fui elogiado por ele". Mesma palavra, mesma posição, e nada na forma escrita diz se a frase é passiva ou causative. O que decide é a **natureza do verbo**: em {bèi tā kànjiàn}, {tā} é o agente e {kànjiàn}, "ver", é a ação, e o sujeito da frase é o alvo. Com substantivo em vez de verbo, a construção {bèi} é quase sempre causative: {bèi nà lóu} é literalmente "ser o resultado de derrubar alguém", isto é, "ser derrubado por alguém"; {bèi shā rén}, "ser morto assassino", quer dizer "ser assassinado por alguém", e o agente pode ser omitido.
 
-E é esse uso que a {和合本} prefere quando traduz a passiva bíblica. Em Isaías 53:3, {tā bèi wǒmen de zuì suǒ kǔ}, "ele foi angustiado pelas nossas pecados". O {bèi} é passivo; o agente, {wǒmen de zuì}, está no meio, dentro de um substantivo, e não no fim como o português colocaria. O {suǒ} transforma o verbo {kǔ}, "sofrer", em substantivo agentivo, e é essa construção, {bèi} mais agente nominalizado mais {suǒ} mais verbo, que o chinês bíblico usa para dizer "foi atormentado por". Compare com Mateus 27:46, {bèi dīng le}, "foi crucificado": o mesmo {bèi}, sem agente nenhum, porque o cruzamento é o agente implícito e nomeá-lo seria um escândalo.
+E é esse uso que a {和合本} prefere quando traduz a passiva bíblica. Em Isaías 53:3, {tā bèi wǒmen de zuì suǒ kǔ}, "ele foi angustiado pelos nossos pecados". O {bèi} é passivo; o agente, {wǒmen de zuì}, está no meio, dentro de um substantivo, e não no fim como o português colocaria. O {suǒ} transforma o verbo {kǔ}, "sofrer", em substantivo agentivo, e é essa construção, {bèi} mais agente nominalizado mais {suǒ} mais verbo, que o chinês bíblico usa para dizer "foi atormentado por". Compare com Mateus 27:46, {bèi dīng le}, "foi crucificado": o mesmo {bèi}, sem agente nenhum, porque o cruzamento é o agente implícito e nomeá-lo seria um escândalo.
 
 ## A negação com {被} e {把}
 
@@ -98,7 +98,7 @@ A negação vem antes do verbo, e a posição é fixa: {wǒ bù chī}, a partíc
     {
       text: '他被我們的罪所苦',
       gloss: T(
-        'tā bèi wǒmen de zuì suǒ kǔ — ele foi angustiado pelas nossas pecados (Isaías 53:3)',
+        'tā bèi wǒmen de zuì suǒ kǔ — ele foi angustiado pelos nossos pecados (Isaías 53:3)',
       ),
     },
   ],

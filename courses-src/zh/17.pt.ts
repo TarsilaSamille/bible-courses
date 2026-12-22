@@ -111,7 +111,7 @@ Na Escritura, os dois aparecem onde o grego escolheu os intensivos. Em João 3:1
         [T('neutro'), T('{hěn guì}'), T('muito caro')],
         [T('excesso'), T('{tài guì}'), T('caro demais')],
         [T('muito alto'), T('{fēicháng guì}'), T('extremamente caro')],
-        [T('máximo'), T('{jíqí guì}'), T('exceptionally caro')],
+        [T('máximo'), T('{jíqí guì}'), T('excepcionalmente caro')],
       ],
     },
   ],

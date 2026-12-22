@@ -8813,9 +8813,9 @@
           },
           "head": [
             {
-              "pt": "",
-              "en": "",
-              "es": ""
+              "pt": "caso",
+              "en": "case",
+              "es": "caso"
             },
             {
               "pt": "masculino",
@@ -15841,9 +15841,9 @@
           },
           "head": [
             {
-              "pt": "",
-              "en": "",
-              "es": ""
+              "pt": "aspecto",
+              "en": "feature",
+              "es": "aspecto"
             },
             {
               "pt": "деепричастие",
@@ -18869,5 +18869,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g541a0ce7"
+  "contentVersion": "1.0.0+ge39821ba"
 }

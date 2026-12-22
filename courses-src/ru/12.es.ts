@@ -152,7 +152,7 @@ Los tres están en los mismos casos gramaticales que el pronombre del sujeto y e
     },
     {
       caption: T('El relativo en concordancia'),
-      head: [T(''), T('masculino'), T('femenino'), T('neutro'), T('plural')],
+      head: [T('caso'), T('masculino'), T('femenino'), T('neutro'), T('plural')],
       rows: [
         [T('nominativo'), T('который'), T('которая'), T('которое'), T('которые')],
         [T('genitivo'), T('которого'), T('которой'), T('которого'), T('которых')],

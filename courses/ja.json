@@ -4,13 +4,13 @@
   "lang": "ja",
   "title": {
     "pt": "Japonês",
-    "en": "Japonês",
+    "en": "Japanese",
     "es": "Japonés"
   },
   "description": {
     "pt": "Japonês do início.",
-    "en": "Japonês from the start.",
-    "es": "Japonês desde el principio."
+    "en": "Japanese from the start.",
+    "es": "Japonés desde el principio."
   },
   "lessons": [
     {
@@ -22675,5 +22675,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g41cf17e1"
+  "contentVersion": "1.0.0+gbb1d31b4"
 }

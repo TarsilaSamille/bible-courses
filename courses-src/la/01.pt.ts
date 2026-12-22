@@ -9,10 +9,10 @@ export default {
 
 O latim usa as 23 letras do alfabeto latino, sem {j}, sem {u} consonantal e sem {w}. Não há acentos: o que distingue {a} de {ă}, ou {e} de {ĕ}, é apenas a posição na sílaba. Para o principiante basta saber que vogais breves e longas mudam o peso da sílaba:
 
-- {ă} seguida de uma só consoante: {ă-maf};
-- {ā} seguida de duas ou mais: {ā-mā-ter};
-- {ē} longa quase sempre fechada: {rēg-num}; {ĕ} breve aberta: {rĕ-gĕ-na};
-- {ŏ} em pausa, {ō} dentro de palavra: {ĕ-gŏ}, {clŏ-rum}.
+- {ă} seguida de uma só consoante: {ă-mat};
+- {ā} seguida de duas ou mais: {āc-tus};
+- {ē} longa quase sempre fechada: {rēg-num}; {ĕ} breve aberta: {lĕ-git};
+- {ŏ} em pausa, {ō} dentro de palavra: {ĕ-gŏ}, {flō-rum}.
 
 Quem fala português ou espanhol vai errar em seis pontos:
 

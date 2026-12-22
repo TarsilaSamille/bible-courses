@@ -167,7 +167,7 @@ And the short form is the one the New Testament prefers, always. Благосл�
     },
     {
       caption: T('Participle and деепричастие side by side'),
-      head: [T(''), T('деепричастие'), T('Participle')],
+      head: [T('feature'), T('деепричастие'), T('Participle')],
       rows: [
         [T('example'), T('говоря'), T('говорящий')],
         [T('inflection'), T('none'), T('gender, number and case')],

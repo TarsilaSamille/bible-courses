@@ -154,7 +154,7 @@ All three are in the same grammatical cases as the subject pronoun and the objec
     },
     {
       caption: T('The relative in agreement'),
-      head: [T(''), T('masculine'), T('feminine'), T('neuter'), T('plural')],
+      head: [T('case'), T('masculine'), T('feminine'), T('neuter'), T('plural')],
       rows: [
         [T('nominative'), T('который'), T('которая'), T('которое'), T('которые')],
         [T('genitive'), T('которого'), T('которой'), T('которого'), T('которых')],

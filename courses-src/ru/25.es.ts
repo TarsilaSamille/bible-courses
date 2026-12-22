@@ -169,7 +169,7 @@ Y la forma corta es la que el Nuevo Testamento prefiere, siempre. Благосл
     },
     {
       caption: T('Participio y деепричастие en paralelo'),
-      head: [T(''), T('деепричастие'), T('Participio')],
+      head: [T('aspecto'), T('деепричастие'), T('Participio')],
       rows: [
         [T('ejemplo'), T('говоря'), T('говорящий')],
         [T('flexión'), T('ninguna'), T('género, número y caso')],

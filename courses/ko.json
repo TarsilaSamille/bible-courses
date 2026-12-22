@@ -4,12 +4,12 @@
   "lang": "ko",
   "title": {
     "pt": "Coreano",
-    "en": "Coreano",
+    "en": "Korean",
     "es": "Coreano"
   },
   "description": {
     "pt": "Coreano do início.",
-    "en": "Coreano from the start.",
+    "en": "Korean from the start.",
     "es": "Coreano desde el principio."
   },
   "lessons": [
@@ -25244,5 +25244,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gb1527072"
+  "contentVersion": "1.0.0+gb6bcd081"
 }

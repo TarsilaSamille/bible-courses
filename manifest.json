@@ -26,21 +26,21 @@
       "id": "heb",
       "lang": "heb",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g2a54c695",
+      "contentVersion": "1.0.0+g5ef8755d",
       "lessons": 31,
       "file": "courses/heb.json",
       "bytes": 1181788,
-      "sha256": "5368072934cda66a"
+      "sha256": "4cbc0d0a7e76593e"
     },
     {
       "id": "la",
       "lang": "la",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g6fbe13c7",
+      "contentVersion": "1.0.0+gfcda0ee1",
       "lessons": 31,
       "file": "courses/la.json",
-      "bytes": 1088331,
-      "sha256": "bba8b283fc44a384"
+      "bytes": 1088313,
+      "sha256": "03567977be152980"
     },
     {
       "id": "es",
@@ -106,11 +106,11 @@
       "id": "ru",
       "lang": "ru",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g541a0ce7",
+      "contentVersion": "1.0.0+ge39821ba",
       "lessons": 31,
       "file": "courses/ru.json",
-      "bytes": 899554,
-      "sha256": "985dacabe145813f"
+      "bytes": 899587,
+      "sha256": "dff979f378e1d70c"
     },
     {
       "id": "ar",
@@ -136,31 +136,31 @@
       "id": "zh",
       "lang": "zh",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gc8ab47cd",
+      "contentVersion": "1.0.0+g695d26a9",
       "lessons": 31,
       "file": "courses/zh.json",
-      "bytes": 954071,
-      "sha256": "c7a393f1e7d774df"
+      "bytes": 954072,
+      "sha256": "7a1c081fda96f8fe"
     },
     {
       "id": "ja",
       "lang": "ja",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g41cf17e1",
+      "contentVersion": "1.0.0+gbb1d31b4",
       "lessons": 31,
       "file": "courses/ja.json",
       "bytes": 1361776,
-      "sha256": "6658c41f38f185c1"
+      "sha256": "34cfb0caa5888804"
     },
     {
       "id": "ko",
       "lang": "ko",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gb1527072",
+      "contentVersion": "1.0.0+gb6bcd081",
       "lessons": 31,
       "file": "courses/ko.json",
-      "bytes": 1541370,
-      "sha256": "cefa1ec7d130b074"
+      "bytes": 1541368,
+      "sha256": "67fe12710d7b3c76"
     },
     {
       "id": "id",
