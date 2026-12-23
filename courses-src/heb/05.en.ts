@@ -2,210 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  title: T('Pronouns and the past (qatal)'),
-  subtitle: T('אֲנִי…הֵם · כָּתַבְתִּי…כָּתְבוּ — the subject sticks to the verb'),
+  title: T('Pronouns and the qatal'),
+  subtitle: T('אֲנִי כָּתַבְתִּי'),
   section: T('Nouns, adjectives and pronouns'),
-  body: C(`## The independent pronouns
+  bibleRef: ['GEN.3.10', 'GEN.4.9', 'PSA.23.4'],
+  body: C(`The Hebrew verb grows from a root, usually of three consonants: {כתב} carries the idea of "writing". The dictionary gives the "he" form of the qatal: {כָּתַב} (katav) "he wrote".
 
-Hebrew has ten full personal pronouns written as whole words: {אֲנִי} «I», {אַתָּה} «you (m.)», {אַתְּ} «you (f.)», {הוּא} «he», {הִיא} «she», {אֲנַחְנוּ} «we», {אַתֶּם} «you (m. pl.)», {אַתֶּן} «you (f. pl.)», {הֵם} «they (m.)», {הֵן} «they (f.)». They all begin with {א} or {ה} — that is the visual mark of person.
+## The qatal
 
-Those pronouns are rare: the normal form is the **verb with a suffix**. In {כָּתַבְתִּי} the pronoun «I» is already stuck to the verb, so the English translation simply says «I wrote» and Portuguese «escrevi», with no visible subject. Hebrew allows that omission in almost every finite clause.
+The qatal, also called the perfect, presents the action as a whole. It is often translated with a past tense. The person is shown by an ending: {כָּתַבְתִּי} (katavti) "I wrote", {כָּתַבְתָּ} (katavta) "you wrote", said to a man, {כָּתַבְתְּ} (katavt), said to a woman.
 
-## Root, tense and person
+## He and she
 
-A Hebrew verb is always: **root** (consonants) + **tense** (vowels) + **person** (suffixes). With the root {כתב} «to write»:
+"He" has no ending: {כָּתַב}. "She" ends in {־ָה}: {כָּתְבָה} (kateva). "They" has one form for men and women, in {־וּ}: {כָּתְבוּ} (katevu).
 
-{כָּתַבְתִּי} «I wrote» (root {כתב} + qatal {ַ} + {־תִּי} of 1st sg.)
-{כָּתַבְתָּ} «you (m.) wrote» ({־תָּ} of 2nd m.)
-{כָּתַבְתְּ} «you (f.) wrote» ({־תְּ} of 2nd f.)
-{כָּתַב} «he wrote» (3rd m.: **no suffix at all**)
-{כָּתְבָה} «she wrote» (3rd f.: {־ה} with qamats)
-{כָּתַבְנוּ} «we wrote» ({־נוּ} of 1st pl.)
-{כָּתְבוּ} «they wrote» ({־וּ} of 3rd pl.)
+## The pronouns
 
-The two bare forms — {כָּתַב} and {כָּתְבָה} — are among the most frequent shapes in the language.
+{אֲנִי} (ani) or {אָנֹכִי} (anokhi) is "I". For "you" there is {אַתָּה} (atta), masculine, and {אַתְּ} (att), feminine. {הוּא} (hu) is "he", {הִיא} (hi) is "she". Since the ending of the verb already shows the person, the pronoun appears for emphasis or in sentences without a verb: {אֲנִי יְהוָה} (ani Adonai) "I am the Lord".
 
-## Qatal is not only past
+## Not always past
 
-We call the form with {ַ} (patah) in the singular the qatal. Historically it is a perfective, and in the Bible it covers three uses: (1) narrative past — {בָּרָא} «he created» (Gen 1:1); (2) stative present — {אֱלֹהִים טוֹב} «God is good»; (3) modality — {יְהִי} «let there be», {נַעֲשֶׂה} «let us make» (cohortative, ch. 16). Do not look for a «pure past»: context decides.
-
-One detail that saves time: the 3rd person singular is identical in qatal and in the future ({כָּתַב} «he wrote» and «he will write»). Only context and the other persons reveal the tense.
-
-## The root vowels
-
-Tense lives in the vowels of the root: {ַ} in the singular ({כָּתַב}), {ָ} before the suffixes of the 1st and 2nd person plural ({כָּתַבְנוּ}, {כָּתְבוּ}). Roots containing {ו} usually show {וֹ} (holam) instead of {ו}, as in {מוֹת} «to die» and {יוֹדֵעַ} «to know».
-
-## {הָיָה}, the most useful verb
-
-{הָיָה} «to be» covers almost everything: {הָיָה} «he was», {הָיְתָה} «she was», {הָיִיתִי} «I was», {הָיִינוּ} «we were», {הָיוּ} «they were». In the 3rd singular outside the first position of a clause it usually appears as {יְהִי}: {וְלֹא יְהִי} «and there was not».
-
-It is with {הָיָה} that God answers in Exod 3:14: {אֶהְיֶה אֲשֶׁר אֶהְיֶה} «I AM WHO I AM». Keep that phrase — it returns in chapter 16 with the jussive {יְהִי} «let there be».
-
-## Sentences to build
-
-{אֲנִי כָּתַבְתִּי} «I wrote» (explicit pronoun) · {כָּתַבְתִּי} «I wrote» (suffixed) · {אַתָּה כָּתַבְתָּ} «you wrote» · {הוּא כָּתַב} «he wrote» · {אֲנַחְנוּ כָּתַבְנוּ} «we wrote».`),
+With verbs of state or of knowing, the qatal can stand for the present: {יָדַעְתִּי} (yadaʿti) "I knew" or "I know".`),
   vocab: [
+    V('כָּתַב', 'כָּתַב', 'to write'),
+    V('שָׁמַע', 'שָׁמַע', 'to hear'),
+    V('יָדַע', 'יָדַע', 'to know'),
+    V('שָׁמַר', 'שָׁמַר', 'to keep, guard'),
+    V('אָמַר', 'אָמַר', 'to say'),
+    V('בָּרָא', 'בָּרָא', 'to create'),
     V('אֲנִי', 'אֲנִי', 'I'),
-    V('אַתָּה', 'אַתָּה', 'you (masc.)'),
+    V('אַתָּה', 'אַתָּה', 'you (masculine singular)'),
     V('הוּא', 'הוּא', 'he'),
     V('הִיא', 'הִיא', 'she'),
-    V('אֲנַחְנוּ', 'אֲנַחְנוּ', 'we'),
-    V('הֵם', 'הֵם', 'they'),
-    V('כָּתַבְתִּי', 'כתב', 'I wrote'),
-    V('כָּתַבְתָּ', 'כתב', 'you wrote'),
-    V('כָּתְבָה', 'כתב', 'she wrote'),
-    V('כָּתְבוּ', 'כתב', 'they wrote'),
-    V('הָיָה', 'היה', 'he was'),
-    V('יְהִי', 'היה', 'let there be'),
-    V('כתב', 'כתב', 'to write (root)'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete: «___ כָּתַבְתִּי» = «I wrote» (pronoun).'),
-    answer: 'אֲנִי',
-    hint: T('The 1st person singular pronoun.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('In {כָּתְבָה} «she wrote», the {־ה} marks:'),
-      options: [
-        T('3rd person feminine singular'),
-        T('feminine plural'),
-        T('1st person plural'),
-        T('the {ה} particle of the noun'),
-      ],
-      answer: 0,
-      hint: T('It is the only person that takes a suffix: {־ה} with qamats.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Write the qatal of {כתב} for «we wrote».'),
-      answer: 'כָּתַבְנוּ',
-      hint: T('Root {כתב} + vowel {ַ} + suffix {־נוּ} of 1st person plural.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the pronoun to the person.'),
-      pairs: [
-        { a: '{אֲנִי}', b: T('1st sg.') },
-        { a: '{אַתְּ}', b: T('2nd f. sg.') },
-        { a: '{הֵן}', b: T('3rd pl. f.') },
-        { a: '{אַתֶּם}', b: T('2nd pl. m.') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Why is {יְהִי} (Gen 1:3) a form of {הָיָה}?'),
-      options: [
-        T('It is a different root, the verb «to see»'),
-        T('It is {הָיָה} in its usual shape outside first position'),
-        T('It is a participle of {הָיָה}'),
-        T('It is a numeral'),
-      ],
-      answer: 1,
-      hint: T('Compare {וְיְהִי} (Gen 1:5) with {הָיָה}: only the initial {־י} moves.'),
-    },
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Every finite verb = root + tense vowel + person suffix; the 3rd masculine singular takes no suffix at all.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'The personal pronoun lives inside the verb: {כָּתַבְתִּי} already means «I wrote». Independent pronouns appear only for emphasis.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The root vowel marks the tense: {ַ} in the singular ({כָּתַב}) and {ָ} before the plural suffixes ({כָּתַבְנוּ}, {כָּתְבוּ}).',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Qatal = perfective: it serves for the past, for the stative present and for modality ({יְהִי} «let there be»). Context decides.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'The 3rd person singular is identical in qatal and in the future ({כָּתַב}); only the other persons reveal the tense.',
-      ),
-    },
+    { n: '1', text: T('In the qatal, the person comes at the end of the verb.') },
+    { n: '2', text: T('The "he" form, without an ending, is the one in the dictionary.') },
+    { n: '3', text: T('"You" has one form for a man and another for a woman.') },
   ],
   notes: [
-    {
-      label: T('Caution:'),
-      text: T(
-        'Do not look for a resumptive pronoun: in {וַיֹּאמֶר} (ch. 10) there is no person suffix and no pronoun, yet Portuguese renders «e ele disse». Context and agreement with the noun {אֱלֹהִים} recover the subject. This is normal Hebrew, not a scribal omission.',
-      ),
-    },
-    {
-      label: T('Note:'),
-      text: T(
-        'The ten pronouns take few lines in the Bible because they rarely appear: the Old Testament has thousands of occurrences of {הוּא} and {אֵת}, but very few clauses where the pronoun alone can be the subject. That is why this course concentrates on the verbs: they carry the person.',
-      ),
-    },
+    { label: T('Two words for "I"'), text: T('{אֲנִי} and {אָנֹכִי} mean the same. Both appear in the Bible.') },
   ],
   examples: [
-    { text: '{אֲנִי}', gloss: T('I — appears only when the verb does not carry it') },
-    { text: '{אַתָּה}', gloss: T('you (m.) — the same word as {אַתְּ} with a different vowel') },
-    { text: '{הוּא}', gloss: T('he — {ה} + {ו} (holam) + shureq') },
-    { text: '{כָּתַב}', gloss: T('he wrote — no suffix: 3rd m.') },
-    { text: '{כָּתְבָה}', gloss: T('she wrote — {־ה} with qamats: 3rd f.') },
-    { text: '{כָּתַבְתִּי}', gloss: T('I wrote — {־תִּי}: 1st person') },
-    { text: '{כָּתַבְתֶּם}', gloss: T('you (m. pl.) wrote — {־תֶּם}: 2nd pl. m.') },
-    { text: '{כָּתְבוּ}', gloss: T('they wrote — {־וּ} with root vowel {ָ}') },
-    { text: '{הָיָה}', gloss: T('he was — the most versatile verb of the language') },
-    { text: '{אֶהְיֶה אֲשֶׁר אֶהְיֶה}', gloss: T('I AM WHO I AM (Exod 3:14)') },
-    { text: '{יְהִי}', gloss: T('let there be, be — {הָיָה} in its usual non-initial shape') },
-    { text: '{אֲנַחְנוּ}', gloss: T('we — {א} + {נחנו}: 1st pl. mark') },
+    { text: 'אֶת־קֹלְךָ שָׁמַעְתִּי', translit: 'et qolekha shamaʿti', gloss: T('I heard your voice.') },
+    { text: 'לֹא יָדַעְתִּי', translit: 'lo yadaʿti', gloss: T('I do not know.') },
+    { text: 'כִּי־אַתָּה עִמָּדִי', translit: 'ki atta ʿimmadi', gloss: T('For you are with me.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — The ten personal pronouns'),
-      head: [T('Person'), T('Singular'), T('Plural')],
-      rows: [
-        [T('1st'), '{אֲנִי} «eu»', '{אֲנַחְנוּ} «nós»'],
-        [T('2nd m.'), '{אַתָּה} «tu»', '{אַתֶּם} «vós (m.)»'],
-        [T('2nd f.'), '{אַתְּ} «tu»', '{אַתֶּן} «vós (f.)»'],
-        [T('3rd m.'), '{הוּא} «ele»', '{הֵם} «eles»'],
-        [T('3rd f.'), '{הִיא} «ela»', '{הֵן} «elas»'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Qatal of {כתב} «to write»'),
-      head: [T('Person'), T('Suffix'), T('Form'), T('Gloss')],
-      rows: [
-        [T('3rd m.'), T('—'), '{כָּתַב}', T('he wrote')],
-        [T('3rd f.'), '{־ה}', '{כָּתְבָה}', T('she wrote')],
-        [T('2nd m.'), '{־תָּ}', '{כָּתַבְתָּ}', T('you (m.) wrote')],
-        [T('2nd f.'), '{־תְּ}', '{כָּתַבְתְּ}', T('you (f.) wrote')],
-        [T('1st'), '{־תִּי}', '{כָּתַבְתִּי}', T('I wrote')],
-        [T('1st pl.'), '{־נוּ}', '{כָּתַבְנוּ}', T('we wrote')],
-        [T('2nd pl. m.'), '{־תֶּם}', '{כָּתַבְתֶּם}', T('you (m. pl.) wrote')],
-        [T('3rd pl.'), '{־וּ}', '{כָּתְבוּ}', T('they wrote')],
-      ],
-    },
-    {
-      caption: T('Table 3 — The verb {הָיָה} «to be» in the full paradigm'),
-      head: [T('Person'), T('Form'), T('Gloss')],
-      rows: [
-        [T('3rd m.'), '{הָיָה}', T('he was')],
-        [T('3rd f.'), '{הָיְתָה}', T('she was')],
-        [T('2nd m.'), '{הָיִיתָ}', T('you were')],
-        [T('1st'), '{הָיִיתִי}', T('I was')],
-        [T('1st pl.'), '{הָיִינוּ}', T('we were')],
-        [T('3rd pl.'), '{הָיוּ}', T('they were')],
-        [T('Usual form (non-initial)'), '{יְהִי}', T('let there be (Gen 1:3)')],
-      ],
-    },
+    { caption: T('Pronouns and qatal of "to write"'), head: [T('Person'), T('Pronoun'), 'Qatal'], rows: [[T('I'), 'אֲנִי', 'כָּתַבְתִּי'], [T('you, masc. sing.'), 'אַתָּה', 'כָּתַבְתָּ'], [T('you, fem. sing.'), 'אַתְּ', 'כָּתַבְתְּ'], [T('he'), 'הוּא', 'כָּתַב'], [T('she'), 'הִיא', 'כָּתְבָה'], [T('we'), 'אֲנַחְנוּ', 'כָּתַבְנוּ'], [T('you, masc. pl.'), 'אַתֶּם', 'כְּתַבְתֶּם'], [T('you, fem. pl.'), 'אַתֵּן', 'כְּתַבְתֶּן'], [T('they, masc.'), 'הֵם', 'כָּתְבוּ'], [T('they, fem.'), 'הֵנָּה', 'כָּתְבוּ']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Who wrote in {כָּתְבָה}?'), options: [T('he'), T('I'), T('she')], answer: 2, explanation: T('The ending {־ָה} in the qatal marks "she".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Put {שָׁמַע} "to hear" in the "I" form of the qatal: ___'), answer: 'שָׁמַעְתִּי', hint: T('Use the ending found in "I wrote".'), explanation: T('The ending for "I" is {־תִּי}.') },
+    { kind: 'choose', prompt: T('A man is speaking to a woman. Which "you" does he use?'), options: [T('אַתָּה'), T('אַתֶּם'), T('אַתְּ')], answer: 2, explanation: T('What counts is the gender of the person spoken to: {אַתְּ} is feminine singular.') },
+    { kind: 'match', prompt: T('Match the verb with the person.'), pairs: [{ a: 'שָׁמַרְתִּי', b: T('I') }, { a: 'שָׁמַר', b: T('he') }, { a: 'שָׁמַרְנוּ', b: T('we') }, { a: 'שָׁמְרוּ', b: T('they') }], answer: [0, 1, 2, 3], explanation: T('The endings are {־תִּי}, none, {־נוּ} and {־וּ}.') },
   ],
 };

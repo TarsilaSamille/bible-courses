@@ -3,203 +3,54 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 16,
   title: T('Infinitives'),
-  subtitle: T('לִכְתֹּב, שָׁמוֹעַ — to write, hearing'),
-  section: T('Non-finite forms and gutturals'),
-  body: C(`## Two infinitives, two jobs
+  subtitle: T('לִשְׁמֹר, לַעֲשׂוֹת, זָכוֹר'),
+  section: T('Other verb forms and gutturals'),
+  bibleRef: ['GEN.2.17', 'EXO.20.8', 'ECC.3.7', '1KI.3.9'],
+  body: C(`Hebrew has two infinitives. The more common one is called the construct and corresponds to English "to write, to do, to go".
 
-Hebrew has two infinitive shapes (Gesenius §45), both built on the {קְטֹל} (qatal) skeleton of the root:
+## The construct with לְ
 
-**Construct** ({ל} + {קְטֹל}): {לִכְתֹּב} «to write», {לִשְׁמֹר} «to keep», {לִרְאוֹת} «to see». This is the normal shape after {יָכוֹל} «to be able», «to want», and above all to express purpose: {לִשְׁמֹר אֶת־יוֹם הַשַּׁבָּת} «to keep the Sabbath».
+It appears very often with {לְ} "to": {לִשְׁמֹר} (lishmor) "to keep, in order to keep", {לִכְתֹּב} (likhtov) "to write". Weak verbs have forms of their own: {לַעֲשׂוֹת} (laʿasot) "to do", {לָלֶכֶת} (lalekhet) "to go", {לָתֵת} (latet) "to give", {לִהְיוֹת} (lihyot) "to be". Those that end in {ה} in the qatal make {־וֹת} in the infinitive.
 
-**Absolute** ({קָטוֹל}, without {ל}): {שָׁמוֹעַ} «hearing», {מוֹת} «dying», {בָּרְכִי} «blessed». It does not express purpose: it expresses **emphasis**, and it almost always stands next to a finite verb.
+## With "when"
 
-## The absolute infinitive as emphasis
+After {בְּ}, and with a suffix to say who acts, the infinitive shows the moment: {בְּקוּמֶךָ} (bequmekha), a form used at a pause, is "when you rise".
 
-The Bible's most famous construction is {שָׁמוֹעַ תִּשְׁמַע} «hearing you shall hear» (Deut 28:1) = «you shall surely hear» · {מוֹת תָּמוּת} «dying you shall die» (Gen 2:17) = «you shall surely die».
+## The absolute
 
-The mechanism is simple: the absolute infinitive gives force to the finite verb that follows. Translating literally «hearing you shall hear» loses the emphasis; writing «you shall surely hear» gets the sense right.
-
-The same happens with {יֹאמַר} becoming {אֹמֵר} «he will surely say», and with {בָּרַךְ} becoming {בָּרָךְ} «he will surely bless».
-
-## {לֵאמֹר} and the Hebrew pleonasm
-
-{לֵאמֹר} «saying» comes from the root {אמר} and introduces **every** divine speech: {וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה לֵאמֹר} «And the LORD said to Moses, saying:» (Exod 6:10). Hebrew repeats the sense out of pure literary tradition — and that repetition is what Greek copied in {λέγων} and Latin in {dicens}.
-
-That is why nearly every prophetic chapter opens with {אָמַר יְהוָה} + {לֵאמֹר}. It is not the scribe's redundancy: it is the mark that the word is God's, not the prophet's.
-
-## Negation with the infinitive
-
-Hebrew has three ways of saying «not to do»:
-
-{לֹא} + construct infinitive: {לֹא־תִרְצָח} «thou shalt not kill» (Exod 20:13)
-{אֵין} + construct infinitive: {אֵין־לְהָרֵג} «cannot be killed»
-{ל} (with the negating {וּ}) + absolute infinitive: {וּלְאָכְלָה} «and you shall not eat» (Gen 2:17)
-
-The third is rare but legitimate: {וּלְאָכְלָה} has {ל} + {אָכְלָה} (absolute), with the negating {וּ}. With {לֹא} plus an absolute we get the strongest negation: «by no means shall he send».
-
-## The same infinitive with another preposition
-
-The absolute infinitive takes prepositions, and each changes the sense: {ב} = «when», {כ} = «when» (also), {אַחֲרֵי} = «after», {לִפְנֵי} = «before».
-
-In Genesis 1:5, {וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם} names the first period {יוֹם} «day» and the second {לָיְלָה} «night». In Genesis 2:7, {בְּבֹא־הָאָדָם} means «when the man came»: the same infinitive {בֹּא} that appears as the verb {בָּא} here functions as a time expression.
-
-## Where the infinitive appears
-
-After {יָכוֹל} «to be able»: «he can fly»
-As a direct object: {חָפֵץ לִמְנוֹת} «he wishes to count»
-With {אֶת} as object: {לַעֲשׂוֹת אֶת־הַתּוֹרָה} «to do the law»
-Negated by {בְּלִי}: {בְּלִי־דָבָר} «without words»
-
-The point is this: Hebrew prefers the participle (ch. 14) where Portuguese and Spanish use the gerund. That is why translators write «blessed» where {בָּרוּךְ} stands and «blessing» where {בֹּרֵךְ} stands: the distinction is state versus action.`),
+The other infinitive, such as {זָכוֹר} (zakhor) "to remember", takes neither the prefix {לְ} nor a suffix. Placed next to the same verb, it strengthens the idea: {מוֹת תָּמוּת} (mot tamut), literally "to die you will die", means "you will surely die". On its own it can serve as a command: {זָכוֹר} "remember".`),
   vocab: [
-    V('לִכְתֹּב', 'כתב', 'to write'),
-    V('לֵאמֹר', 'אמר', 'saying'),
-    V('לִשְׁמֹר', 'שׁמר', 'to keep'),
-    V('לִרְאוֹת', 'ראה', 'to see'),
-    V('שָׁמוֹעַ', 'שׁמע', 'hearing (emphasis)'),
-    V('מוֹת', 'מות', 'dying (emphasis)'),
-    V('בָּרָךְ', 'ברך', 'he will surely bless'),
-    V('לֹא', 'לֹא', 'not'),
-    V('אֵין', 'אֵין', 'there is not, it is impossible'),
-    V('לָבוֹא', 'בוא', 'to come'),
-    V('שַׁבָּת', 'שַׁבָּת', 'Sabbath, rest'),
-    V('אֲנִי', 'אֲנִי', 'I'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What does «מוֹת תָּמוּת» (Gen 2:17) mean?'),
-    options: [
-      T('You may die'),
-      T('You shall surely die (infinitive + verb = emphasis)'),
-      T('You shall not die'),
-      T('Death and life'),
-    ],
-    answer: 1,
-    hint: T('Rule §2: the absolute infinitive strengthens the finite verb that follows.'),
-  },
-  exercises: [
-    {
-      kind: 'match',
-      prompt: T('Match the form to its infinitive type.'),
-      pairs: [
-        { a: '{לִכְתֹּב}', b: T('construct') },
-        { a: '{שָׁמוֹעַ}', b: T('absolute') },
-        { a: '{לֵאמֹר}', b: T('construct') },
-        { a: '{בָּרָךְ}', b: T('absolute') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which is the negated imperative of «fear not»?'),
-      options: [T('לֹא־תִּירָא'), T('אַל־תִּירָא'), T('לֹא יִרְאָה'), T('אֵין־תִּירָא')],
-      answer: 1,
-      hint: T('{אַל} + jussive negates will; {לֹא} negates the indicative (ch. 16).'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Write the construct infinitive of {אמר} «to say».'),
-      answer: 'לֵאמֹר',
-      hint: T('{ל} + {אֹמְרִי}? No: {ל} + the {קְטֹל} skeleton of the root = {לֵאמֹר}.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In «בְּבֹא־הָאָדָם», what does {ב} + absolute infinitive indicate?'),
-      options: [
-        T('«when» (time)'),
-        T('«because» (cause)'),
-        T('«so that» (purpose)'),
-        T('«although» (concession)'),
-      ],
-      answer: 0,
-      hint: T('Rule §4: {ב} and {כ} + absolute give a time expression.'),
-    },
+    V('זָכַר', 'זָכַר', 'to remember'),
+    V('מֵת', 'מֵת', 'to die'),
+    V('שָׁפַט', 'שָׁפַט', 'to judge, govern'),
+    V('בָּכָה', 'בָּכָה', 'to weep'),
+    V('עֵת', 'עֵת', 'time, moment'),
+    V('בִּקֵּשׁ', 'בִּקֵּשׁ', 'to seek'),
+    V('שַׁבָּת', 'שַׁבָּת', 'Sabbath'),
+    V('מִצְוָה', 'מִצְוָה', 'commandment'),
+    V('שָׁכַב', 'שָׁכַב', 'to lie down'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The construct infinitive ({ל} + {קְטֹל}) expresses purpose; the absolute ({קָטוֹל}) expresses emphasis.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'The absolute almost always accompanies a finite verb: {שָׁמוֹעַ תִּשְׁמַע} «you shall surely hear».',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{לֵאמֹר} «saying» introduces all divine speech: {וַיֹּאמֶר יְהוָה לֵאמֹר} «and the LORD said, saying».',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'The same absolute shifts sense with the preposition: {ב} and {כ} give «when», {לִפְנֵי} gives «before».',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Where Portuguese and Spanish use a gerund, Hebrew uses the participle: {בָּרוּךְ} «blessed» and {בֹּרֵךְ} «blessing».',
-      ),
-    },
+    { n: '1', text: T('Construct infinitive + {לְ} = "to do", "in order to do".') },
+    { n: '2', text: T('Verbs in {־ָה} make the construct infinitive in {־וֹת}: {עָשָׂה}, {לַעֲשׂוֹת}.') },
+    { n: '3', text: T('Absolute infinitive next to the same verb = emphasis.') },
   ],
   notes: [
-    {
-      label: T('Exegesis:'),
-      text: T(
-        "Genesis 2:17 changes tone when the translator gets the absolute right: {מוֹת תָּמוּת} is not «dying you shall die» (describing a process) but «you shall surely die» (issuing a threat). Three words decide the fate of a person's life, and they sit in the finite verb, not in the noun.",
-      ),
-    },
-    {
-      label: T('Note:'),
-      text: T(
-        'Hebrew has no gerund. Where Portuguese writes «estou escrevendo», Hebrew writes either {אֲנִי כֹּתֵב} (participle + pronoun) or {אֲנִי כּוֹתֵב} (infinitive + pronoun). The Romance languages did the opposite: they turned the old participle into a compound verbal form («estou loving»), which is why Portuguese {-er} and Spanish {-ando} ended up doing the job Hebrew assigned to the plain participle.',
-      ),
-    },
+    { label: T('The quotation marks of Hebrew'), text: T('{לֵאמֹר} (lemor) is the infinitive of {אָמַר} with {לְ}. In narrative it opens direct speech and works like a colon and quotation marks: "saying:".') },
   ],
   examples: [
-    { text: '{לִכְתֹּב}', gloss: T('to write (construct inf.)') },
-    { text: '{לֵאמֹר}', gloss: T('saying — infinitive of {אמר}') },
-    { text: '{שָׁמוֹעַ}', gloss: T('hearing (absolute inf.) — emphasis') },
-    { text: '{מוֹת}', gloss: T('dying (absolute inf.) — emphasis') },
-    { text: '{שָׁמוֹעַ תִּשְׁמַע}', gloss: T('you shall surely hear (Deut 28:1)') },
-    { text: '{מוֹת תָּמוּת}', gloss: T('you shall surely die (Gen 2:17)') },
-    { text: '{לֹא־תִרְצָח}', gloss: T('thou shalt not kill (Exod 20:13)') },
-    { text: '{וּלְאָכְלָה}', gloss: T('and you shall not eat (Gen 2:17) — {ו} + absolute inf.') },
-    { text: '{אֵין־לְהָרֵג}', gloss: T('cannot be killed — {אֵין} + infinitive') },
-    { text: '{בְּבֹא־הָאָדָם}', gloss: T('when the man came (Gen 2:7) — {ב} + abs.') },
-    { text: '{בָּרָךְ}', gloss: T('he will surely bless (absolute of {ברך})') },
-    { text: '{לִשְׁמֹר}', gloss: T('to keep — same skeleton as {שָׁמוֹעַ}') },
+    { text: 'מוֹת תָּמוּת', translit: 'mot tamut', gloss: T('You will surely die.') },
+    { text: 'זָכוֹר אֶת־יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ', translit: 'zakhor et yom hashshabbat leqaddesho', gloss: T('Remember the Sabbath day, to keep it holy.') },
+    { text: 'עֵת לַחֲשׁוֹת וְעֵת לְדַבֵּר', translit: 'ʿet laḥashot veʿet ledabber', gloss: T('A time to be silent and a time to speak.') },
+    { text: 'לִשְׁפֹּט אֶת־עַמְּךָ', translit: 'lishpot et ʿammekha', gloss: T('To judge your people.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — The {קְטֹל} skeleton and its three realizations'),
-      head: [T('Root'), T('Qatal (3rd m.)'), T('Construct inf.'), T('Absolute inf.')],
-      rows: [
-        ['{כתב}', '{כָּתַב}', '{לִכְתֹּב}', '{כָּתוֹב}'],
-        ['{שׁמר}', '{שָׁמַר}', '{לִשְׁמֹר}', '{שָׁמוֹעַ}'],
-        ['{מות}', '{מָת}', '{לָמוּת}', '{מוֹת}'],
-        ['{ברך}', '{בָּרַךְ}', '{לְבָרֵךְ}', '{בָּרָךְ}'],
-        ['{אמר}', '{אָמַר}', '{לֵאמֹר}', '{אֹמֵר}'],
-        ['{ראה}', '{רָאָה}', '{לִרְאוֹת}', '{רֹאה}'],
-        ['{בוא}', '{בָּא}', '{לָבוֹא}', '{בֹּא}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Constructions with the infinitive'),
-      head: [T('Type'), T('Example'), T('Gloss')],
-      rows: [
-        [T('Purpose'), '{לִשְׁמֹר אֶת־יוֹם הַשַּׁבָּת}', T('to keep the Sabbath')],
-        [T('Emphasis (absolute)'), '{שָׁמוֹעַ תִּשְׁמַע}', T('you shall surely hear (Deut 28:1)')],
-        [T('Introducing speech'), '{וַיֹּאמֶר יְהוָה לֵאמֹר}', T('and the LORD said, saying')],
-        [T('Negation {לֹא}'), '{לֹא־תִרְצָח}', T('thou shalt not kill (Exod 20:13)')],
-        [T('Negation {אֵין}'), '{אֵין־לְהָרֵג}', T('cannot be killed')],
-        [T('Time ({ב} + abs.)'), '{בְּבֹא־הָאָדָם}', T('when the man came')],
-      ],
-    },
+    { caption: T('Construct infinitives with {לְ}'), head: [T('Verb'), T('Infinitive'), T('Meaning')], rows: [['שָׁמַר', 'לִשְׁמֹר', T('to keep')], ['עָשָׂה', 'לַעֲשׂוֹת', T('to do')], ['הָלַךְ', 'לָלֶכֶת', T('to go')], ['נָתַן', 'לָתֵת', T('to give')], ['בָּא', 'לָבוֹא', T('to come')], ['דִּבֶּר', 'לְדַבֵּר', T('to speak')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What does {מוֹת תָּמוּת} mean?'), options: [T('you will not die'), T('you will surely die'), T('you died')], answer: 1, explanation: T('The absolute infinitive next to the same verb strengthens the statement.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Form "to keep", from {שָׁמַר}, with the prefix {לְ}: ___'), answer: ['לִשְׁמֹר', 'לִשְׁמוֹר'], hint: T('The prefix is attached to the three root letters.'), explanation: T('Before a sheva, {לְ} becomes {לִ}: lishmor.') },
+    { kind: 'choose', prompt: T('Which verb does {לָתֵת} come from?'), options: [T('מֵת'), T('נָתַן'), T('הָיָה')], answer: 1, explanation: T('It is "to give": the two {נ} of {נָתַן} do not appear in the infinitive.') },
+    { kind: 'match', prompt: T('Match the infinitive with its meaning.'), pairs: [{ a: 'לַעֲשׂוֹת', b: T('to do') }, { a: 'לָלֶכֶת', b: T('to go') }, { a: 'לִהְיוֹת', b: T('to be') }, { a: 'לְדַבֵּר', b: T('to speak') }], answer: [0, 1, 2, 3], explanation: T('{לַעֲשׂוֹת} and {לִהְיוֹת} have {־וֹת} because they come from verbs in {ה}.') },
   ],
 };

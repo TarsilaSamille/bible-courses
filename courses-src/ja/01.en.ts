@@ -2,138 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
+  title: T('The three scripts'),
+  subtitle: T('神 (kami), かみ (kami), イエス (Iesu)'),
   section: T('Writing'),
-  title: T('Kana: the writing you can learn in a weekend'),
-  subtitle: T(
-    'Hiragana and katakana are one system in two scripts, and neither of them is spoken Japanese',
-  ),
-  body: C(`
-## Two scripts, one sound
+  bibleRef: ['1JN.4.8', 'JHN.14.6'],
+  body: C(`Japanese mixes three scripts in the same sentence. Look at {イエスは神の子です} (Iesu wa Kami no ko desu) "Jesus is the Son of God".
 
-Japanese writes the same syllable in two ways. **Hiragana** {の} and **katakana** {ノ} say the same thing; what changes is register. Katakana is for foreign words, proper nouns and emphasis: the word "computer", the badge of a foreign police force, the sign on a coffee shop. Hiragana is everything else, and it is where the grammar lives.
+## Which does what
 
-A page of Japanese looks like a wall of characters, but it is not: nearly all of the text is a small number of syllables repeated, and the most frequent ones are a single syllable. {の} is "of", {に} is "in", {を} marks the object, {は} marks the topic. Four syllables which, added together, show up in almost every sentence that exists.
+{katakana} writes names and words from abroad: {イエス} (Iesu) "Jesus". {kanji} writes ideas: {神} (kami) "God", {子} (ko) "child, son". {hiragana}, with its curved strokes, writes the small linking words and the endings: {は} (wa), {の} (no), {です} (desu) "is".
 
-## What the script hides
+## No spaces
 
-A kanji is a word, as in Mandarin, and the difference is that here it carries the etymology in plain sight. {水} is "water" and also the component of any word that has to do with water or a river. Recognising the component is what makes the vocabulary grow.
+Words are written together. The change from one script to another helps you see where each word begins.
 
-And the kanji keeps the grammatical part: {食} means "to eat" and turns into a suffix meaning "meal", like {朝食} "breakfast" and {昼食} "lunch". A reader who knows {食} guesses both words.
+## Beats
 
-## The 1987 translation and the punctuation
+Each {hiragana} or {katakana} letter usually counts as one beat, all of the same length. {ことば} (kotoba) "word" has three: ko, to, ba.
 
-The 1987 Japanese translation uses kana for everything grammatical and kanji for the content. In a verse like "in the beginning was the Word", the verb appears in kana because it is grammatical. Anyone reading the verse as if it were a photograph of text is reading it wrong: what changes script is what changes function.
+## The sounds
 
-Japanese punctuation is different too. Japanese uses {、} and {。}, and many books do not even put them in. A line with no full stop in a Japanese text is normal; it is not a typing error.
-`),
+There are five vowels: a as in "father", i as in "machine", u as in "rule", e as in "met", o as in "more", all short. A line on top marks a long vowel, which lasts two beats: {とお} (tō) "ten". The r is a light tap, like the tt in American "butter".
+
+## Romaji
+
+Writing Japanese with our letters is called romaji. Here it comes in parentheses, next to the Japanese.`),
   vocab: [
-    V('no', 'の', 'of; possessive particle (no)'),
-    V('ni', 'に', 'in; to; destination particle (ni)'),
-    V('wa', 'は', 'topic; particle that also marks contrast (wa)'),
-    V('wo', 'を', 'direct object (wo)'),
-    V('mizu', '水', 'water (mizu)'),
-    V('tabemono', '食べ物', 'food (tabemono)'),
-    V('hon', '本', 'book; also a counter for objects (hon)'),
+    V('神', '神', 'kami, God'),
+    V('子', '子', 'ko, child, son'),
+    V('人', '人', 'hito, person'),
+    V('言葉', '言葉', 'kotoba, word'),
+    V('愛', '愛', 'ai, love'),
+    V('道', '道', 'michi, way, road'),
+    V('光', '光', 'hikari, light'),
+    V('命', '命', 'inochi, life'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Hiragana and katakana say the same syllable: the choice is one of register, not of pronunciation.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{の} "of", {に} "in", {を} "object" and {は} "topic" are four syllables that appear in nearly every text.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'A kanji is a word with its etymology in plain sight: {水} "water" turns up in everything that has water in it.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Kana carries the grammar and kanji carries the content — which is why the verb stays in kana.',
-      ),
-    },
-    {
-      n: '5',
-      text: T('Romaji is for the keyboard and for lists. Nobody reads Japanese in Latin letters.'),
-    },
+    { n: '1', text: T('{hiragana}: small linking words and endings.') },
+    { n: '2', text: T('{katakana}: names and words from abroad.') },
+    { n: '3', text: T('{kanji}: the core meaning of many words.') },
   ],
   notes: [
-    {
-      label: T('Three systems, not two'),
-      text: T(
-        'Hiragana, katakana and kanji. The first two are syllabaries; the third is ideographic. Many words are both at once: {食べ物} is written in kanji and read {tabemono}.',
-      ),
-    },
-    {
-      label: T("The topic particle does the verb's work"),
-      text: T(
-        'In "I eat an apple", the {は} after the pronoun is the particle that follows. When it follows a noun it marks contrast: "as for him, he goes".',
-      ),
-    },
+    { label: T('One letter, two sounds'), text: T('{は} is read ha inside words. When it is the small word that marks what the sentence is about, it is read wa: {神は} (Kami wa) "as for God".') },
   ],
   examples: [
-    { text: '水を飲む', gloss: T('mizu o nomu — I drink water') },
-    { text: '食べ物を食べる', gloss: T('tabemono o taberu — I eat food') },
-    { text: 'これは本です', gloss: T('kore wa hon desu — this is a book') },
-    { text: '本を読む', gloss: T('hon o yomu — I read a book') },
+    { text: '神は愛である', translit: 'Kami wa ai de aru.', gloss: T('God is love.') },
+    { text: 'わたしは道であり', translit: 'Watashi wa michi de ari.', gloss: T('I am the way.') },
+    { text: 'イエスは神の子です。', translit: 'Iesu wa Kami no ko desu.', gloss: T('Jesus is the Son of God.') },
   ],
   tables: [
-    {
-      caption: T('The two scripts, the same sound'),
-      head: [T('Script'), T('Example'), T('When it is used')],
-      rows: [
-        [T('hiragana'), T('{の}'), T('grammar and everything common')],
-        [T('katakana'), T('{ノ}'), T('foreign words, proper nouns, emphasis')],
-        [T('kanji'), T('{水}'), T('the content, with the etymology in plain sight')],
-      ],
-    },
-    {
-      caption: T('The four particles that appear everywhere'),
-      head: [T('Particle'), T('Function'), T('Example')],
-      rows: [
-        [T('{は}'), T('topic: "as for X"'), T('{私は} — as for me')],
-        [T('{を}'), T('direct object'), T('{水を} — the water, as object')],
-        [T('{に}'), T('destination, direction, time'), T('{家に} — to home')],
-        [T('{の}'), T('possession and link'), T('{私の} — my, of me')],
-      ],
-    },
+    { caption: T('The three scripts'), head: [T('Script'), T('Example'), T('Main use')], rows: [['hiragana', 'の (no), です (desu)', T('linking words and endings')], ['katakana', 'イエス (Iesu)', T('names and words from abroad')], ['kanji', '神 (kami), 子 (ko)', T('core meaning')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {水を飲む}, which particle marks the direct object?'),
-    options: [T('{は}'), T('{を}'), T('{に}'), T('{の}')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('In {イエスは神の子です} (Iesu wa Kami no ko desu), what is in {katakana}?'), options: [T('神 (kami)'), T('イエス (Iesu)'), T('です (desu)')], answer: 1, explanation: T('{イエス} (Iesu) is a name from abroad, so it goes in {katakana}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "I drink water" with the object particle: 水____飲む'),
-      answer: 'を',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the particle to the function'),
-      pairs: [
-        { a: T('{を}'), b: T('direct object') },
-        { a: T('{は}'), b: T('topic') },
-        { a: T('{に}'), b: T('destination or direction') },
-        { a: T('{の}'), b: T('possession') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which script is used for a foreign word like "computer"?'),
-      options: [T('hiragana'), T('katakana'), T('kanji'), T('romaji')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Copy the kanji for "God", read kami: ___'), answer: ['神', 'かみ'], hint: T('A single kanji, the first word of the vocabulary.'), explanation: T('{神} (kami) is the kanji for "God" in Japanese Bibles.') },
+    { kind: 'choose', prompt: T('How many beats does {ことば} (kotoba) have?'), options: [T('2'), T('3'), T('6')], answer: 1, explanation: T('There are three {hiragana} letters: ko, to, ba.') },
+    { kind: 'match', prompt: T('Match the kanji with its meaning.'), pairs: [{ a: '神 (kami)', b: T('God') }, { a: '道 (michi)', b: T('way') }, { a: '光 (hikari)', b: T('light') }, { a: '命 (inochi)', b: T('life') }], answer: [0, 1, 2, 3], explanation: T('These are four central words in the Gospel of John.') },
   ],
 };

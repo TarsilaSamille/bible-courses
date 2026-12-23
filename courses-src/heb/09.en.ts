@@ -2,203 +2,55 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  title: T('The essential verbs'),
-  subtitle: T('הָלַךְ, בּוֹא, הָיָה, אָכַל: the roots that hold nearly every verse'),
-  section: T('Verb and numeral'),
-  body: C(`## Six roots the biblical text never lets go
+  title: T('The yiqtol and the most common verbs'),
+  subtitle: T('יִכְתֹּב, יֹאמַר, יִהְיֶה'),
+  section: T('Verbs and numbers'),
+  bibleRef: ['EXO.3.14', 'EXO.15.18', '1SA.16.7'],
+  body: C(`Beside the qatal there is another form, the yiqtol, also called the imperfect. Here the person comes at the beginning of the verb: {יִכְתֹּב} (yikhtov) "he will write".
 
-A Hebrew root is not ready. {הלכ} alone is only a pattern of consonants; it becomes a verb in the {קָטַל} (qal) binyan, with the {cacac} vowels that qal imposes. The essential verbs of the course are six old roots, and none of them forms or inflects by a simple rule:
+## The prefixes
 
-{הָלַךְ} walk / go
-{בּוֹא} come / come
-{הָיָה} be / be, be, happen
-{אָכַל} eat / eat
-{רָאָה} see / see
-{שָׁמַע} hear / hear, obey
+{א} is "I": {אֶכְתֹּב} (ekhtov). {נ} is "we": {נִכְתֹּב} (nikhtov). {י} is "he", and {ת} serves for "you" and for "she": {תִּכְתֹּב} (tikhtov) can be "you will write", said to a man, or "she will write". In the plural there is also an ending: {יִכְתְּבוּ} (yikhtevu) "they will write".
 
-The rest of the verb arrives by derivation. {שָׁמַר} "to guard" in Pentateuchal Hebrew lives more as a guarantee than as a Gospel verb, but the same root yields {שָׁמַרְתָּ}, "you guarded", and {יְהוָה שֹׁמֵר}, "the LORD guards".
+## What it expresses
 
-## Qatal (preterite) marks the concluded fact
+The yiqtol speaks of what is not yet complete: the future, what is usually done, what may or must happen. So it also serves to forbid: {לֹא תִּגְנֹב} (lo tignov) "you shall not steal".
 
-When the text wants to say that something happened, it uses the qatal: the second consonant drops its vowel and the person suffix changes:
+## The most used verbs
 
-{הָלַךְ} he went / walked
-{אָכַל} he ate
-{רָאָה} he saw
-{הָיָה} he was / happened
-
-{הָיָה} is the most used verb in Biblical Hebrew. Almost every verse carries a {הָיָה} or shows a hidden {וַיְהִי}, and the translation opens a dilemma: {הָיָה} at the head of a clause, alone, with a proper noun after it, usually is "and he lived" or "and it happened", and not plain "was".
-
-{וַיְהִי} is the continuous preterite of {הָיָה}, and it is the signature of Hebrew narrative: {וַיְהִי בַּיָּמִים הָהֵם} says "and it came to pass in those days" (Lk 2:1). When the verse opens with {וַיְהִי}, the story sits in the continuous past, in what was unfolding.
-
-## The forms that reverse the gaze
-
-The qatal also marks adverbs and possession, and the two most important uses are these:
-
-- **{לִי הַהִוא}, "it was given to me"**. Portuguese demands the subject in {הָיָה}: "there was". Hebrew leaves {הָיָה} alone and hangs the owner with {לִי}. The most common bad translation is weak: "he had".
-- **{מִצְוָה} and {נֹתֵן}**. The imperfect of give and take can mark repetition or law: {וַיִּתֵּן}, "and he gave"; {נוֹתֵן}, "the one who gives". The imperfect of {נָתַן} is what appears in the Torah as a participle.
-
-## In the Bible
-
-Genesis 1:3 opens with {וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר}, and the verb that continues is {וַיְהִי־אוֹר}: Greek reads it as {ἐγένετο φῶς}, "and there was light". In Hebrews 11:3 the same two verbs in Hebrew become one clause. When {וַיְהִי} echoes in Aramaic, the moment shifts: the clause stops being a report and becomes marked time.
-
-Matthew 5:45 has {בְּנֵי־אָבִיכֶם}, and the verb of making is {מַמְטִיר} — the imperfect of {הִמְטִיר}, "he makes it rain". The imperfect locates the act in a vague moment, which can be already or still. That is the form Matthew's Greek renders by {βρέχων} — participle, "the one who makes it rain".`),
+Several of the most common verbs lose or change a letter in the yiqtol. {הָלַךְ} (halakh) "to go" makes {יֵלֵךְ} (yelekh). {נָתַן} (natan) "to give" makes {יִתֵּן} (yitten). {אָמַר} (amar) "to say" makes {יֹאמַר} (yomar). {הָיָה} (haya) "to be" makes {יִהְיֶה} (yihye). Since they are very frequent, they are worth learning by heart.`),
   vocab: [
-    V('הָלַךְ', 'הָלַךְ', 'he went / he walked'),
-    V('בָּא', 'בּוֹא', 'he came'),
-    V('הָיָה', 'הָיָה', 'he was / happened'),
-    V('אָכַל', 'אָכַל', 'he ate'),
-    V('רָאָה', 'רָאָה', 'he saw'),
-    V('שָׁמַע', 'שָׁמַע', 'he heard / obeyed'),
-    V('נָתַן', 'נָתַן', 'he gave'),
-    V('לָקַח', 'לָקַח', 'he took'),
-    V('עָשָׂה', 'עָשָׂה', 'he did'),
-    V('יָדַע', 'יָדַע', 'he knew'),
-    V('צִוָּה', 'צִוָּה', 'he commanded'),
-    V('שָׁתָה', 'שָׁתָה', 'he drank'),
-    V('לָבַשׁ', 'לָבַשׁ', 'he wore'),
-    V('קָרָא', 'קָרָא', 'he called / read'),
-    V('אֹהֵל', 'אֹהֵל', 'tent'),
-    V('קִרְיַת', 'קִרְיַת', 'city'),
-    V('לֵאמֹר', 'לֵאמֹר', 'saying'),
+    V('הָלַךְ', 'הָלַךְ', 'to go, walk'),
+    V('בָּא', 'בָּא', 'to come, enter'),
+    V('נָתַן', 'נָתַן', 'to give'),
+    V('אָכַל', 'אָכַל', 'to eat'),
+    V('רָאָה', 'רָאָה', 'to see'),
+    V('עָשָׂה', 'עָשָׂה', 'to do, make'),
+    V('מָלַךְ', 'מָלַךְ', 'to reign'),
+    V('גָּנַב', 'גָּנַב', 'to steal'),
+    V('עוֹלָם', 'עוֹלָם', 'eternity, time without end'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'Qatal marks a concluded fact: {אָכַל} "he ate", {הָלַךְ} "he went". The Portuguese tense does not confuse with it.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{הָיָה} opening a verse often renders "and it happened", "and he lived", "and there was". Alone, never plain "was".',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        '{וַיְהִי} marks narrative: when it opens the verse, the text pushes toward what was unfolding.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'Possession verbs in qatal take {לִי}, never "to have": {היה לי}, "it was to me" → "I had". {היה לי בית}, "I had a house" (not Jn 14:2, but cf. Lk 2:49: {בְּבֵית אָבִי}).',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        '{וַיִּתֵּן} with the direct object and the subject in dative writes the order of {וַיְצַו}: {וַיְצַו יְהוָה אֱלֹהִים עַל־הָאָדָם} (Gn 2:16).',
-      ),
-    },
+    { n: '1', text: T('In the yiqtol, the person comes at the front of the verb.') },
+    { n: '2', text: T('{א} "I", {ת} "you" or "she", {י} "he", {נ} "we".') },
+    { n: '3', text: T('The yiqtol can be future, habit, possibility or duty; the context tells which.') },
   ],
   notes: [
-    {
-      label: T('{הָיָה} is not the verb "to have"'),
-      text: T(
-        'Hebrew has no verb "to have". Where Portuguese says "he has", Hebrew uses {הָיָה לוֹ} in the past or the present continuous. Where it says "he had", it uses {הָיָה לוֹ} in qatal. The translation that writes "he had" erases the structure that says the possessor went through an event — having is something that happened.',
-      ),
-    },
-    {
-      label: T('{וַיְהִי} leads the translator astray'),
-      text: T(
-        'In Portuguese every opening with {וַיְהִי} forces a choice between "happened", "and it was", "and so it was" and "once upon a time". The common error is to read it as "once upon a time": it is a marked past of discourse, not a sublime beginning.',
-      ),
-    },
+    { label: T('"I am who I am"'), text: T('In Exodus 3:14, {אֶהְיֶה} (ehye) is the yiqtol of {הָיָה} in the "I" form. This is why it is translated both "I am" and "I will be".') },
   ],
   examples: [
-    { text: 'בְּרֵאשִׁית בָּרָא אֱלֹהִים', gloss: T('Gn 1:1 — {בָּרָא} is qatal: a fact that happened.') },
-    {
-      text: 'וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר',
-      gloss: T('Gn 1:3 — {יְהִי} is the jussive of {הָיָה}, "let there be".'),
-    },
-    { text: 'וַיְהִי־אוֹר', gloss: T('Gn 1:3 — {וַיְהִי} + {אוֹר}: "and there was light", narrative.') },
-    { text: 'וַיְהִי בַּיָּמִים הָהֵם', gloss: T('Lk 2:1 — {וַיְהִי} marks days in progress, not an instant.') },
-    { text: 'הָיָה כֵּן', gloss: T('qatal form of {הָיָה} with an affirmation: "it was so".') },
-    {
-      text: 'אֹתִי נָקָם',
-      gloss: T('qatal of {נָקַם}: something happened to him; Greek reads {ἐγένετο}.'),
-    },
-    {
-      text: 'וַיְצַו יְהוָה',
-      gloss: T('Gn 2:16 — {וַיְצַו} is the wayyiqtol of {צִוָּה}: narrative, immediate past.'),
-    },
-    {
-      text: 'וַיַּרְא אֱלֹהִים אֶת־הָאוֹר',
-      gloss: T('Gn 1:4 — {וַיַּרְא} is the wayyiqtol of {רָאָה}: following action.'),
-    },
-    { text: 'וַיִּתֵּן לָהֶם', gloss: T('imperfect of {נָתַן} with dative: "and he gave to them".') },
-    {
-      text: 'אֹכֵל מַלְאָךְ',
-      gloss: T('Gn 18 — the active participle describes the angel coming; {אֹכֵל} precedes {אָכַל}.'),
-    },
+    { text: 'יְהוָה יִמְלֹךְ לְעֹלָם וָעֶד', translit: 'Adonai yimlokh leʿolam vaʿed', gloss: T('The Lord will reign for ever and ever.') },
+    { text: 'אֶהְיֶה אֲשֶׁר אֶהְיֶה', translit: 'ehye asher ehye', gloss: T('I am who I am.') },
+    { text: 'הָאָדָם יִרְאֶה לַעֵינַיִם וַיהוָה יִרְאֶה לַלֵּבָב', translit: 'haadam yire laʿenayim vadonai yire lallevav', gloss: T('Man looks at the outward appearance, but the Lord looks at the heart.') },
   ],
   tables: [
-    {
-      caption: T('Qatal of the essentials, person by person'),
-      head: [T('Verb'), T('he'), T('she'), T('they'), T('we')],
-      rows: [
-        [T('{הָלַךְ}'), T('{הָלַךְ}'), T('{הָלְכָה}'), T('{הָלְכוּ}'), T('{הָלַכְנוּ}')],
-        [T('{בּוֹא}'), T('{בָּא}'), T('{בָּאָה}'), T('{בָּאוּ}'), T('{בָּאנוּ}')],
-        [T('{הָיָה}'), T('{הָיָה}'), T('{הָיְתָה}'), T('{הָיוּ}'), T('{הָיִינוּ}')],
-        [T('{אָכַל}'), T('{אָכַל}'), T('{אָכְלָה}'), T('{אָכְלוּ}'), T('{אָכַלְנוּ}')],
-        [T('{רָאָה}'), T('{רָאָה}'), T('{רָאֲתָה}'), T('{רָאוּ}'), T('{רָאִינוּ}')],
-        [T('{שָׁמַע}'), T('{שָׁמַע}'), T('{שָׁמְעָה}'), T('{שָׁמְעוּ}'), T('{שָׁמַעְנוּ}')],
-        [T('{נָתַן}'), T('{נָתַן}'), T('{נָתְנָה}'), T('{נָתְנוּ}'), T('{נָתַנּוּ}')],
-        [T('{לָקַח}'), T('{לָקַח}'), T('{לָקְחָה}'), T('{לָקְחוּ}'), T('{לָקַחְנוּ}')],
-      ],
-    },
-    {
-      caption: T('{וַיְהִי} against {הָיָה}: two verbs for two tenses'),
-      head: [T('Form'), T('Tense'), T('Use'), T('Example')],
-      rows: [
-        [T('{הָיָה}'), T('qatal'), T('punctual fact'), T('{הָיָה כֵן}')],
-        [T('{וַיְהִי}'), T('wayyiqtol'), T('narrative in progress'), T('{וַיְהִי בַּיָּמִים}')],
-        [T('{יְהִי}'), T('jussive'), T('will, order'), T('{יְהִי אוֹר}')],
-        [T('{הָיוּ}'), T('qatal plural'), T('past fact of many'), T('{הָיוּ יָמִים}')],
-      ],
-    },
+    { caption: T('The yiqtol of "to write"'), head: [T('Person'), 'Singular', 'Plural'], rows: [[T('1st'), 'אֶכְתֹּב', 'נִכְתֹּב'], [T('2nd masc.'), 'תִּכְתֹּב', 'תִּכְתְּבוּ'], [T('2nd fem.'), 'תִּכְתְּבִי', 'תִּכְתֹּבְנָה'], [T('3rd masc.'), 'יִכְתֹּב', 'יִכְתְּבוּ'], [T('3rd fem.'), 'תִּכְתֹּב', 'תִּכְתֹּבְנָה']] },
+    { caption: T('Common verbs in the "he" form'), head: [T('Meaning'), 'Qatal', 'Yiqtol'], rows: [[T('to go'), 'הָלַךְ', 'יֵלֵךְ'], [T('to come'), 'בָּא', 'יָבוֹא'], [T('to give'), 'נָתַן', 'יִתֵּן'], [T('to say'), 'אָמַר', 'יֹאמַר'], [T('to eat'), 'אָכַל', 'יֹאכַל'], [T('to see'), 'רָאָה', 'יִרְאֶה'], [T('to do'), 'עָשָׂה', 'יַעֲשֶׂה'], [T('to be'), 'הָיָה', 'יִהְיֶה']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {וַיְהִי בַּיָּמִים הָהֵם}, what does {וַיְהִי} mark?'),
-    options: [
-      T('A single closed fact'),
-      T('Narrative in progress in the past'),
-      T('An order or wish'),
-      T('A future tense'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('{תִּכְתֹּב} can be "you will write" and also:'), options: [T('she will write'), T('I will write'), T('we will write')], answer: 0, explanation: T('The prefix {ת} serves for "you" and for "she".') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "וַיְהִי ___ אוֹר" (Gn 1:3) with the verb "to be".'),
-      answer: 'אוֹר',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the verb to the qatal 3rd person.'),
-      pairs: [
-        { a: T('{הָלַךְ}'), b: T('{he went}') },
-        { a: T('{רָאָה}'), b: T('{he saw}') },
-        { a: T('{אָכַל}'), b: T('{he ate}') },
-        { a: T('{בּוֹא}'), b: T('{he came}') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {וַיְהִי כְּדְבַר יְהוָה}, {וַיְהִי} indicates:'),
-      options: [
-        T('A present command'),
-        T('Narrative already in progress'),
-        T('An infinitive verb'),
-        T('A possessive pronoun'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Like {יִכְתֹּב}, form "he will keep", from {שָׁמַר}: ___'), answer: ['יִשְׁמֹר', 'יִשְׁמוֹר'], hint: T('Put the "he" prefix before the three root letters.'), explanation: T('The prefix {יִ} plus the root {שׁמר} gives {יִשְׁמֹר}.') },
+    { kind: 'choose', prompt: T('Which of these forms is "we"?'), options: [T('נִשְׁמֹר'), T('אֶשְׁמֹר'), T('יִשְׁמְרוּ')], answer: 0, explanation: T('{נ} is the prefix for "we": "we will keep".') },
+    { kind: 'match', prompt: T('Match the qatal with the yiqtol of the same verb.'), pairs: [{ a: 'הָלַךְ', b: 'יֵלֵךְ' }, { a: 'נָתַן', b: 'יִתֵּן' }, { a: 'אָמַר', b: 'יֹאמַר' }, { a: 'הָיָה', b: 'יִהְיֶה' }], answer: [0, 1, 2, 3], explanation: T('In {יֵלֵךְ} the {ה} disappears, and in {יִתֵּן} the {נ} merges into the next letter.') },
   ],
 };

@@ -2,189 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  section: T('Syntax'),
-  title: T('SOV order, and why machine translation fails at it'),
-  subtitle: T(
-    'The verb goes last, the indirect object comes before the direct one and the adjective comes before the noun: three inversions, one order',
-  ),
-  body: C(`
-## The verb goes last
+  title: T('Word order'),
+  subtitle: T('神はその光を見た (Kami wa sono hikari o mita)'),
+  section: T('The sentence'),
+  bibleRef: ['GEN.1.1', 'JHN.10.11'],
+  body: C(`In English the usual order is subject, verb, object. In Japanese the verb comes last: subject, object, verb.
 
-Portuguese says "I eat an apple": subject, verb, object. Japanese says {watashi wa ringo o taberu}, the same content with the verb at the end. It looks inverted; it is not chaos, it is **the order**. And it is exactly the same order as Mandarin, which you have already seen: there {wǒ chī píngguǒ}, here {watashi wa ringo o taberu}. Two distant languages, one rule.
+## An example
 
-And the rule has a practical consequence: **everything Portuguese puts before the verb, Japanese puts even further forward**. Negation and adverbs of time and manner open the sentence, and the verb closes it. In "yesterday I did not go", Japanese puts "yesterday" at the front and the negation glued to the verb at the end. Anyone translating clause by clause, word by word, ends up with the pieces in the wrong positions, which is why machine translation collapses here: it knows the words and does not know the order.
+{イエスは弟子を見た} (Iesu wa deshi o mita) is, piece by piece, "Jesus / the disciple / saw".
 
-## The indirect object comes before the direct one
+## Particles hold the sentence together
 
-Portuguese says "I give him a book": the indirect object is last. In Japanese the indirect object is first of all. {kare ni hon o ageru} is "I give him a book": {kare ni} for the person, {hon o} for the book, and the verb {ageru} last.
+Each noun has a particle behind it that tells its role. {は} (wa) shows whom we are talking about, {を} (o) shows what receives the action, {に} (ni) shows to whom or where to. That is why nouns can change places without changing roles. The verb stays at the end.
 
-This is not a Japanese quirk: it is the same pattern you saw in Mandarin, where the indirect object also comes before the direct one. Portuguese does the opposite of both, and that is why "to give", "to send", "to show" and "to teach" are the constructions where the translation error shows up most often: in Portuguese the indirect object closes the sentence, and in Japanese it opens it.
+## To whom and what
 
-## The adjective is a noun that comes first
+Usually the receiver comes before the thing: {イエスは弟子にパンを与えた} (Iesu wa deshi ni pan o ataeta) "Jesus gave bread to the disciple".
 
-Portuguese puts the adjective after the noun: "a red book". Japanese puts it before: {akai hon}, "red book". A Japanese adjective is not an adjective in the sense Portuguese uses the word: it is a **noun that modifies another noun**, and that is why it walks in front of it. The word {utsukushii}, "beautiful", is a word, not a category.
+## When and where
 
-The same goes for a noun used as an adjective, which grammarians call a nominal adjective: {bijutsu}, "art", "beauty", goes in front of another noun with the sense of "artistic", "beautiful". Portuguese would say "an artist"; Japanese is "art + person". Machine translation fails twice over here: it knows the value of the adjective and puts it in the wrong place.
+Time usually comes early in the sentence: {今日、イエスは町に来た} (kyō, Iesu wa machi ni kita) "today Jesus came to the town".
 
-## The order of modifiers, which forgives nothing
+## Details come first
 
-In a phrase with more than one modifier the order is fixed and runs from the closest to the noun to the most distant: noun, relative clause, numeral, descriptive. For "the little white house", the noun is {ie}, "house"; the relative clause says which house; the numeral says how many; the descriptive is {shiroi}, "white". Japanese writes the noun first and stacks the modifiers after it, from the tightest to the loosest.
+Everything that describes a noun stands in front of it: {神の子} (Kami no ko) "child of God", {この人} (kono hito) "this person".
 
-It is the reverse of Portuguese on every count, and getting it wrong once is enough for the phrase to stop existing: an adjective after a noun is not an adjective, it is another noun. In exchange, once the order is learned, any long phrase stays readable, and that is what the translator uses to justify the inversion of the Greek.
+## How to read
 
-## Where this shows up in the Bible
-
-The 1987 Japanese translation puts **a topic at the start of the verse** to reflect the Greek, and the rest of the sentence comes out in SOV order without any concession. John 1:1 is the best possible example, because it is the first verse everybody knows by heart: {hazime wa kotoba datta}. "In the beginning" is a topic marker at the front, and what follows is {kotoba}, "word", then the verb {atta}, "was".
-
-Notice what the translator did. He could have written "in the beginning there was the word" in Portuguese order and nobody would have complained. Instead he moved "in the beginning" to the front of the sentence, which is where Greek puts it when the verb is *ēn*, "was". That is exactly what the topic marker {wa} allows: moving a constituent to the front and creating contrast, as in "as for him, he goes". A topic at the front is the most powerful tool you have in an SOV language, and that is why the new Japanese translation looks drier than ours and is more faithful.
-`),
+Find the verb at the end, then go back and look at the particle of each noun.`),
   vocab: [
-    V('hon', '本', 'book (hon)'),
-    V('akai', '赤い', 'red; an adjective, comes before the noun (akai)'),
-    V('utsukushii', '美しい', 'beautiful; an adjective, comes before the noun (utsukushii)'),
-    V('shiroi', '白い', 'white; positional adjective (shiroi)'),
-    V('ie', '家', 'house (ie)'),
-    V('kare', '彼', 'he; third person pronoun (kare)'),
-    V('ageru', 'あげる', 'to give; to offer (ageru)'),
-    V('ni', 'に', 'indirect object and destination (ni)'),
-    V('o', 'を', 'direct object (o)'),
-    V('wa', 'は', 'topic; contrast (wa)'),
-    V('bijutsu', '美術', 'art; beauty; nominal adjective (bijutsu)'),
-    V('hazime', '初め', 'beginning; principle (hazime)'),
-    V('kotoba', '言葉', 'word (kotoba)'),
-    V('atta', 'あった', 'to be; to exist; the plain form of the verb "to be" (atta)'),
+    V('与える', '与える', 'ataeru, to give'),
+    V('創造する', '創造する', 'sōzō suru, to create'),
+    V('天', '天', 'ten, heaven'),
+    V('地', '地', 'chi, earth'),
+    V('羊', '羊', 'hitsuji, sheep'),
+    V('家', '家', 'ie, house'),
+    V('父', '父', 'chichi, father'),
+    V('捨てる', '捨てる', 'suteru, to give up, to lay down'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The order is subject — object — verb. The verb closes the sentence, and there is no alternative position.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'What English puts before the verb, Japanese puts even further forward: adverb and negation open the sentence.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The indirect object comes before the direct one: {kare ni hon o ageru}, never {hon o kare ni ageru}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('An adjective is a noun and comes before the noun: {akai hon}, never {hon akai}.'),
-    },
-    {
-      n: '5',
-      text: T(
-        'Modifiers run from the closest to the noun to the most distant: noun, relative clause, numeral, descriptive.',
-      ),
-    },
+    { n: '1', text: T('The verb closes the sentence.') },
+    { n: '2', text: T('The particle comes after the noun and tells its role.') },
+    { n: '3', text: T('What describes comes before what is described.') },
   ],
   notes: [
-    {
-      label: T('The topic marker {wa} is the escape valve'),
-      text: T(
-        'The topic marker lets you move any constituent to the front of the sentence and create contrast, as in "as for him, he goes". In SOV, with no topic marker, there is no way to reorganise anything.',
-      ),
-    },
-    {
-      label: T('Machine translation fails on position, not vocabulary'),
-      text: T(
-        'It knows {utsukushii} and it knows {ageru}; what it does not know is that one goes before the noun and the other goes after. The result is grammatical in English and unintelligible in Japanese.',
-      ),
-    },
+    { label: T('Honor in the verb'), text: T('In Genesis 1:1 the verb is {創造された} (sōzō sareta) "created", not just {創造した} (sōzō shita). The form with {された} (sareta) shows respect for God.') },
   ],
   examples: [
-    { text: '赤い本', gloss: T('akai hon — a red book') },
-    { text: '美しい家', gloss: T('utsukushii ie — a beautiful house') },
-    { text: '彼に本をあげる', gloss: T('kare ni hon o ageru — I give him a book') },
-    {
-      text: '学生に本を与えた',
-      gloss: T('gakusei ni hon o ataeta — he gave a book to the student'),
-    },
-    {
-      text: '初めは言葉だった',
-      gloss: T('hazime wa kotoba datta — in the beginning was the Word'),
-    },
+    { text: 'はじめに神は天と地とを創造された', translit: 'Hajime ni Kami wa ten to chi to o sōzō sareta.', gloss: T('In the beginning God created heaven and earth.') },
+    { text: 'よい羊飼は、羊のために命を捨てる', translit: 'Yoi hitsujikai wa, hitsuji no tame ni inochi o suteru.', gloss: T('The good shepherd lays down his life for the sheep.') },
+    { text: '父は子供に本を与えた。', translit: 'Chichi wa kodomo ni hon o ataeta.', gloss: T('The father gave the child a book.') },
   ],
   tables: [
-    {
-      caption: T('Indirect and direct object in three languages'),
-      head: [T('Language'), T('Order of the complements'), T('The same sentence')],
-      rows: [
-        [T('English'), T('direct before indirect'), T('I give him a book')],
-        [T('Japanese'), T('indirect before direct'), T('{kare ni hon o ageru}')],
-        [T('Mandarin'), T('indirect before direct'), T('{wǒ gěi tā yī běn shū}')],
-      ],
-    },
-    {
-      caption: T('The order of modifiers: from the tightest to the loosest'),
-      head: [T('Position'), T('What goes there'), T('Example')],
-      rows: [
-        [T('1'), T('the noun'), T('{ie} — house')],
-        [
-          T('2'),
-          T('the relative clause, which says which house'),
-          T('{bijutsu no ie} — the house of art'),
-        ],
-        [
-          T('3'),
-          T('the numeral, which says how many'),
-          T('three houses, with numeral and counter'),
-        ],
-        [T('4'), T('the descriptive, the most distant'), T('{shiroi ie} — the white house')],
-      ],
-    },
-    {
-      caption: T('The adjective in English and in Japanese'),
-      head: [T('English'), T('Japanese'), T('Order')],
-      rows: [
-        [T('a red book'), T('{akai hon}'), T('adjective before noun')],
-        [T('a beautiful house'), T('{utsukushii ie}'), T('adjective before noun')],
-        [T('an artistic person'), T('{bijutsu no hito}'), T('noun as adjective, before the noun')],
-        [
-          T('a nice red book'),
-          T('{utsukushii akai hon}'),
-          T('the most distant descriptive comes last, tight against the noun'),
-        ],
-      ],
-    },
+    { caption: T('Piece by piece'), head: [T('Piece'), T('Reading'), T('Role')], rows: [['イエスは', 'Iesu wa', T('whom we talk about')], ['弟子に', 'deshi ni', T('to whom')], ['パンを', 'pan o', T('what is given')], ['与えた', 'ataeta', T('verb: gave')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In "I give him a book", which phrase comes first in Japanese?'),
-    options: [T('{hon o}'), T('{kare ni}'), T('{ageru}'), T('{wa}')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('How do you say "Jesus saw the disciple"?'), options: [T('弟子はイエスを見た (deshi wa Iesu o mita)'), T('イエスは弟子を見た (Iesu wa deshi o mita)'), T('イエスは見た弟子を (Iesu wa mita deshi o)')], answer: 1, explanation: T('The one who is seen takes {を} (o), and the verb goes at the end. The option with {弟子は} (deshi wa) says that the disciple saw Jesus.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T(
-        'Complete "he gave a book to the student" with the indirect object particle: 学生____本を与えた',
-      ),
-      answer: 'に',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the element to the role it plays in the sentence'),
-      pairs: [
-        { a: T('{kare ni}'), b: T('indirect object: the person') },
-        { a: T('{hon o}'), b: T('direct object: the thing') },
-        { a: T('{ageru}'), b: T('verb: comes last') },
-        { a: T('{wa}'), b: T('topic: can open the sentence') },
-        { a: T('{utsukushii}'), b: T('adjective: comes before the noun') },
-      ],
-      answer: [0, 1, 2, 3, 4],
-    },
-    {
-      kind: 'choose',
-      prompt: T('How do you write "a red book"?'),
-      options: [T('{hon akai}'), T('{akai hon}'), T('{hon ga akai}'), T('{akai no hon}')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('"To eat bread": {パン} (pan) ___ {食べる} (taberu). One hiragana letter.'), answer: 'を', hint: T('It marks what receives the action.'), explanation: T('The bread receives the action of eating, so it takes {を} (o).') },
+    { kind: 'choose', prompt: T('In {父は弟子に水を与えた} (chichi wa deshi ni mizu o ataeta), who receives the water?'), options: [T('the father'), T('the disciple'), T('nobody')], answer: 1, explanation: T('{に} (ni) marks the person to whom something is given.') },
+    { kind: 'match', prompt: T('Match the particle with its role.'), pairs: [{ a: 'は (wa)', b: T('whom we talk about') }, { a: 'を (o)', b: T('what receives the action') }, { a: 'に (ni)', b: T('to whom it is given') }, { a: 'の (no)', b: T('the owner') }], answer: [0, 1, 2, 3], explanation: T('The particle comes right after the noun it belongs to.') },
   ],
 };

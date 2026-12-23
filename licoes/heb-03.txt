@@ -1,0 +1,1011 @@
+# O dia, a semana e as festas | The day, the week and the feasts | El día, la semana y las fiestas
+~ עֶרֶב, בֹּקֶר, שַׁבָּת, חֹדֶשׁ
+@ prep
+% GEN.1.5, GEN.2.3, LEV.23.24, ECC.3.1
+<pt
+As palavras do tempo aparecem na Bíblia desde a primeira página.
+
+## O dia
+
+{עֶרֶב} (ʿerev) «tarde, anoitecer» e {בֹּקֶר} (boqer) «manhã» marcam o dia em Gênesis 1, nessa ordem. {יוֹם} (yom) «dia» pode ser o dia inteiro ou só a parte clara, em contraste com {לַיְלָה} (layela) «noite».
+
+## A semana
+
+{שָׁבוּעַ} (shavuaʿ) «semana» vem da mesma raiz de {שֶׁבַע} (shevaʿ) «sete». O dia sétimo é {שַׁבָּת} (shabbat), ligado ao verbo {שָׁבַת} (shavat) «cessar, parar». Os outros dias não têm nome próprio na Bíblia: são contados.
+
+## O mês
+
+{חֹדֶשׁ} (ḥodesh) «mês» é também a lua nova, e tem a raiz de {חָדָשׁ} (ḥadash) «novo». Em geral os meses são numerados: {בַּחֹדֶשׁ הַשְּׁבִיעִי} (baḥodesh hashsheviʿi) «no sétimo mês». Nomes como {נִיסָן} (nisan) aparecem em livros tardios, como Ester.
+
+## As festas
+
+{מוֹעֵד} (moʿed) é o tempo marcado, o encontro fixado. {חַג} (ḥag) é a festa de peregrinação: {פֶּסַח} (pesaḥ) «Páscoa», {שָׁבֻעוֹת} (shavuʿot) «Semanas», {סֻכּוֹת} (sukkot) «Cabanas».
+>
+<en
+The words for time appear in the Bible from its first page.
+
+## The day
+
+{עֶרֶב} (ʿerev) "evening" and {בֹּקֶר} (boqer) "morning" mark the day in Genesis 1, in that order. {יוֹם} (yom) "day" can be the whole day or only the light part, in contrast with {לַיְלָה} (layela) "night".
+
+## The week
+
+{שָׁבוּעַ} (shavuaʿ) "week" comes from the same root as {שֶׁבַע} (shevaʿ) "seven". The seventh day is {שַׁבָּת} (shabbat), linked to the verb {שָׁבַת} (shavat) "to cease, stop". The other days have no name of their own in the Bible: they are counted.
+
+## The month
+
+{חֹדֶשׁ} (ḥodesh) "month" is also the new moon, and has the root of {חָדָשׁ} (ḥadash) "new". Months are usually numbered: {בַּחֹדֶשׁ הַשְּׁבִיעִי} (baḥodesh hashsheviʿi) "in the seventh month". Names such as {נִיסָן} (nisan) appear in late books, such as Esther.
+
+## The feasts
+
+{מוֹעֵד} (moʿed) is the appointed time, the fixed meeting. {חַג} (ḥag) is the pilgrimage feast: {פֶּסַח} (pesaḥ) "Passover", {שָׁבֻעוֹת} (shavuʿot) "Weeks", {סֻכּוֹת} (sukkot) "Booths".
+>
+<es
+Las palabras del tiempo aparecen en la Biblia desde la primera página.
+
+## El día
+
+{עֶרֶב} (ʿerev) «tarde, anochecer» y {בֹּקֶר} (boqer) «mañana» marcan el día en Génesis 1, en ese orden. {יוֹם} (yom) «día» puede ser el día entero o solo la parte clara, en contraste con {לַיְלָה} (layela) «noche».
+
+## La semana
+
+{שָׁבוּעַ} (shavuaʿ) «semana» viene de la misma raíz que {שֶׁבַע} (shevaʿ) «siete». El séptimo día es {שַׁבָּת} (shabbat), ligado al verbo {שָׁבַת} (shavat) «cesar, parar». Los otros días no tienen nombre propio en la Biblia: se cuentan.
+
+## El mes
+
+{חֹדֶשׁ} (ḥodesh) «mes» es también la luna nueva, y tiene la raíz de {חָדָשׁ} (ḥadash) «nuevo». En general los meses se numeran: {בַּחֹדֶשׁ הַשְּׁבִיעִי} (baḥodesh hashsheviʿi) «en el séptimo mes». Nombres como {נִיסָן} (nisan) aparecen en libros tardíos, como Ester.
+
+## Las fiestas
+
+{מוֹעֵד} (moʿed) es el tiempo señalado, el encuentro fijado. {חַג} (ḥag) es la fiesta de peregrinación: {פֶּסַח} (pesaḥ) «Pascua», {שָׁבֻעוֹת} (shavuʿot) «Semanas», {סֻכּוֹת} (sukkot) «Cabañas».
+>
+v עֶרֶב: tarde, anoitecer | evening | tarde, anochecer
+v בֹּקֶר: manhã | morning | mañana
+v שָׁבוּעַ: semana | week | semana
+v חֹדֶשׁ: mês, lua nova | month, new moon | mes, luna nueva
+v מוֹעֵד: tempo marcado, festa | appointed time, feast | tiempo señalado, fiesta
+v חַג: festa de peregrinação | pilgrimage feast | fiesta de peregrinación
+v פֶּסַח: Páscoa | Passover | Pascua
+v שָׁבַת: cessar, parar | to cease, stop | cesar, parar
+v מָחָר: amanhã | tomorrow | mañana (el día siguiente)
+v עַתָּה: agora | now | ahora
+r A Bíblia numera os dias e, em geral, também os meses. | The Bible numbers the days and usually the months as well. | La Biblia numera los días y, en general, también los meses.
+r {בְּ} indica o momento: {בַּבֹּקֶר} (babboqer) «de manhã». | {בְּ} shows the moment: {בַּבֹּקֶר} (babboqer) "in the morning". | {בְּ} indica el momento: {בַּבֹּקֶר} (babboqer) «por la mañana».
+r A mesma raiz liga palavras: {חָדָשׁ} «novo» e {חֹדֶשׁ} «mês»; {שֶׁבַע} «sete» e {שָׁבוּעַ} «semana». | The same root links words: {חָדָשׁ} "new" and {חֹדֶשׁ} "month"; {שֶׁבַע} "seven" and {שָׁבוּעַ} "week". | La misma raíz une palabras: {חָדָשׁ} «nuevo» y {חֹדֶשׁ} «mes»; {שֶׁבַע} «siete» y {שָׁבוּעַ} «semana».
+n Parar, não só descansar | To stop, not just to rest | Parar, no solo descansar :: O verbo de Gênesis 2:2-3 é {שָׁבַת}: Deus cessou a obra. É desse «cessar» que o texto aproxima o sétimo dia. | The verb in Genesis 2:2-3 is {שָׁבַת}: God ceased from the work. It is with this "ceasing" that the text links the seventh day. | El verbo de Génesis 2:2-3 es {שָׁבַת}: Dios cesó de su obra. Con ese «cesar» relaciona el texto el séptimo día.
+x וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם אֶחָד [GEN.1.5] :: vayehi ʿerev vayehi voqer yom eḥad :: E houve tarde e houve manhã, um dia. | And there was evening and there was morning, one day. | Y hubo tarde y hubo mañana, un día.
+x וַיְבָרֶךְ אֱלֹהִים אֶת־יוֹם הַשְּׁבִיעִי [GEN.2.3] :: vayevarekh elohim et yom hashsheviʿi :: E Deus abençoou o sétimo dia. | And God blessed the seventh day. | Y Dios bendijo el séptimo día.
+x לַכֹּל זְמָן וְעֵת לְכָל־חֵפֶץ [ECC.3.1] :: lakkol zeman veʿet lekhol ḥefets :: Para tudo há uma ocasião, e um tempo para cada propósito. | For everything there is a season, and a time for every purpose. | Para todo hay una ocasión, y un tiempo para cada propósito.
+t Do mais curto ao mais longo | From the shortest to the longest | De lo más corto a lo más largo
+h Hebraico | Hebrew | Hebreo || Sentido | Meaning | Sentido || Plural
+- יוֹם || dia | day | día || יָמִים
+- שָׁבוּעַ || semana | week | semana || שָׁבֻעוֹת
+- חֹדֶשׁ || mês | month | mes || חֳדָשִׁים
+- שָׁנָה || ano | year | año || שָׁנִים
+? Em Gênesis 1:5, o que vem primeiro? | In Genesis 1:5, what comes first? | En Génesis 1:5, ¿qué va primero? :: a tarde | the evening | la tarde ;; a manhã | the morning | la mañana ;; o sétimo dia | the seventh day | el séptimo día :: O versículo diz {וַיְהִי־עֶרֶב} e só depois {וַיְהִי־בֹקֶר}. | The verse says {וַיְהִי־עֶרֶב} and only then {וַיְהִי־בֹקֶר}. | El versículo dice {וַיְהִי־עֶרֶב} y solo después {וַיְהִי־בֹקֶר}.
+_ Escreva em hebraico o plural de {יוֹם}: ___ «dias». | Write in Hebrew the plural of {יוֹם}: ___ "days". | Escribe en hebreo el plural de {יוֹם}: ___ «días». :: יָמִים :: O vav do meio desaparece, e entra o final comum do masculino plural. | The vav in the middle disappears, and the common masculine plural ending is added. | La vav del medio desaparece, y se añade el final común del masculino plural. :: {יוֹם} é masculino e tem plural irregular. | {יוֹם} is masculine and has an irregular plural. | {יוֹם} es masculino y tiene plural irregular.
+? Com que palavra {חֹדֶשׁ} «mês» partilha a raiz? | With which word does {חֹדֶשׁ} "month" share its root? | ¿Con qué palabra comparte raíz {חֹדֶשׁ} «mes»? :: חָדָשׁ ;; חֹשֶׁךְ ;; קֹדֶשׁ :: As três consoantes são {ח}, {ד} e {שׁ}: o mês começa com a lua nova. | The three consonants are {ח}, {ד} and {שׁ}: the month begins with the new moon. | Las tres consonantes son {ח}, {ד} y {שׁ}: el mes empieza con la luna nueva.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: שָׁבוּעַ = semana | week | semana ;; בֹּקֶר = manhã | morning | la mañana ;; עֶרֶב = tarde, anoitecer | evening | la tarde ;; מוֹעֵד = tempo marcado | appointed time | tiempo señalado :: {מוֹעֵד} também se usa para as festas, que têm data fixa. | {מוֹעֵד} is also used for the feasts, which have a fixed date. | {מוֹעֵד} se usa también para las fiestas, que tienen fecha fija.
+
+# Leitura: Rute 1:16-17 | Reading: Ruth 1:16-17 | Lectura: Rut 1:16-17
+~ עַמֵּךְ עַמִּי
+@ leit
+% RUT.1.16-17
+<pt
+Rute fala com Noemi, sua sogra. Por isso todo «tu» deste texto está no feminino.
+
+## O pedido
+
+{אַל־תִּפְגְּעִי־בִי} (al tifgeʿi vi) «não insistas comigo»: {אַל} mais a forma de «tu» feminina, com {־ִי} no fim. {לְעָזְבֵךְ} (leʿozvekh) «a te deixar» é um infinitivo com o sufixo {־ֵךְ}, «te», dito a uma mulher.
+
+## Ir e pousar
+
+{אֶל־אֲשֶׁר תֵּלְכִי אֵלֵךְ} (el asher telekhi elekh) «para onde fores, irei». O mesmo verbo vem duas vezes: {תֵּלְכִי} é «tu», {אֵלֵךְ} é «eu». O par se repete com «passar a noite»: {תָּלִינִי אָלִין} (talini alin).
+
+## Povo e Deus
+
+{עַמֵּךְ עַמִּי} (ʿammekh ʿammi) «o teu povo é o meu povo». Não há verbo; só os sufixos «teu» e «meu».
+
+## Versículo 17
+
+{תָּמוּתִי אָמוּת} (tamuti amut) «morreres, morrerei», no mesmo molde. {אֶקָּבֵר} (eqqaver) «serei sepultada» é Nifal, com sentido passivo. {הַמָּוֶת יַפְרִיד} (hammavet yafrid) «a morte separará» é Hifil, com «ele», porque {מָוֶת} é masculino.
+>
+<en
+Ruth is speaking to Naomi, her mother-in-law. So every "you" in this text is feminine.
+
+## The request
+
+{אַל־תִּפְגְּעִי־בִי} (al tifgeʿi vi) "do not press me": {אַל} plus the feminine "you" form, with {־ִי} at the end. {לְעָזְבֵךְ} (leʿozvekh) "to leave you" is an infinitive with the suffix {־ֵךְ}, "you", said to a woman.
+
+## Going and lodging
+
+{אֶל־אֲשֶׁר תֵּלְכִי אֵלֵךְ} (el asher telekhi elekh) "wherever you go, I will go". The same verb comes twice: {תֵּלְכִי} is "you", {אֵלֵךְ} is "I". The pair is repeated with "to spend the night": {תָּלִינִי אָלִין} (talini alin).
+
+## People and God
+
+{עַמֵּךְ עַמִּי} (ʿammekh ʿammi) "your people is my people". There is no verb, only the suffixes "your" and "my".
+
+## Verse 17
+
+{תָּמוּתִי אָמוּת} (tamuti amut) "you die, I will die", in the same mold. {אֶקָּבֵר} (eqqaver) "I will be buried" is Nifal, with a passive meaning. {הַמָּוֶת יַפְרִיד} (hammavet yafrid) "death will separate" is Hifil, with "he", because {מָוֶת} is masculine.
+>
+<es
+Rut habla con Noemí, su suegra. Por eso todo «tú» de este texto está en femenino.
+
+## El pedido
+
+{אַל־תִּפְגְּעִי־בִי} (al tifgeʿi vi) «no insistas conmigo»: {אַל} más la forma de «tú» femenina, con {־ִי} al final. {לְעָזְבֵךְ} (leʿozvekh) «en dejarte» es un infinitivo con el sufijo {־ֵךְ}, «te», dicho a una mujer.
+
+## Ir y pasar la noche
+
+{אֶל־אֲשֶׁר תֵּלְכִי אֵלֵךְ} (el asher telekhi elekh) «adonde vayas, iré». El mismo verbo viene dos veces: {תֵּלְכִי} es «tú», {אֵלֵךְ} es «yo». El par se repite con «pasar la noche»: {תָּלִינִי אָלִין} (talini alin).
+
+## Pueblo y Dios
+
+{עַמֵּךְ עַמִּי} (ʿammekh ʿammi) «tu pueblo es mi pueblo». No hay verbo; solo los sufijos «tu» y «mi».
+
+## Versículo 17
+
+{תָּמוּתִי אָמוּת} (tamuti amut) «mueras, moriré», en el mismo molde. {אֶקָּבֵר} (eqqaver) «seré sepultada» es Nifal, con sentido pasivo. {הַמָּוֶת יַפְרִיד} (hammavet yafrid) «la muerte separará» es Hifil, con «él», porque {מָוֶת} es masculino en hebreo.
+>
+v פָּגַע: encontrar; com {בְּ}, insistir com | to meet; with {בְּ}, to press | encontrar; con {בְּ}, insistir con
+v עָזַב: deixar, abandonar | to leave, forsake | dejar, abandonar
+v שׁוּב: voltar | to return | volver
+v לָן: passar a noite | to spend the night | pasar la noche
+v עַם: povo | people | pueblo
+v מֵת: morrer | to die | morir
+v קָבַר: sepultar | to bury | sepultar
+v מָוֶת: morte | death | muerte
+v שָׁם: ali | there | allí
+v כֹּה: assim | thus | así
+r «Tu» feminino no yiqtol: {ת} na frente e {־ִי} no fim: {תֵּלְכִי}. | Feminine "you" in the yiqtol: {ת} in front and {־ִי} at the end: {תֵּלְכִי}. | «Tú» femenino en el yiqtol: {ת} delante y {־ִי} al final: {תֵּלְכִי}.
+r Sufixo de «teu, te» para uma mulher: {־ֵךְ}. | Suffix for "your, you" to a woman: {־ֵךְ}. | Sufijo de «tu, te» para una mujer: {־ֵךְ}.
+r Dois termos lado a lado formam frase: {עַמֵּךְ עַמִּי}. | Two terms side by side make a sentence: {עַמֵּךְ עַמִּי}. | Dos términos uno al lado del otro forman oración: {עַמֵּךְ עַמִּי}.
+n A fórmula do juramento | The oath formula | La fórmula del juramento :: {כֹּה יַעֲשֶׂה יְהוָה לִי וְכֹה יֹסִיף} (ko yaʿase Adonai li vekho yosif) «assim me faça o Senhor, e ainda mais» é um juramento: Rute chama sobre si um castigo que não nomeia, se faltar à palavra. | {כֹּה יַעֲשֶׂה יְהוָה לִי וְכֹה יֹסִיף} (ko yaʿase Adonai li vekho yosif) "thus may the Lord do to me, and more" is an oath: Ruth calls down on herself a punishment she does not name, should she break her word. | {כֹּה יַעֲשֶׂה יְהוָה לִי וְכֹה יֹסִיף} (ko yaʿase Adonai li vekho yosif) «así me haga el Señor, y aún más» es un juramento: Rut llama sobre sí un castigo que no nombra, si falta a su palabra.
+x כִּי אֶל־אֲשֶׁר תֵּלְכִי אֵלֵךְ וּבַאֲשֶׁר תָּלִינִי אָלִין [RUT.1.16] :: ki el asher telekhi elekh uvaasher talini alin :: Porque para onde fores, irei, e onde passares a noite, passarei a noite. | For wherever you go, I will go, and where you spend the night, I will spend the night. | Porque adonde vayas, iré, y donde pases la noche, pasaré la noche.
+x עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי [RUT.1.16] :: ʿammekh ʿammi velohayikh elohay :: O teu povo é o meu povo, e o teu Deus é o meu Deus. | Your people is my people, and your God is my God. | Tu pueblo es mi pueblo, y tu Dios es mi Dios.
+x בַּאֲשֶׁר תָּמוּתִי אָמוּת וְשָׁם אֶקָּבֵר [RUT.1.17] :: baasher tamuti amut vesham eqqaver :: Onde morreres, morrerei, e ali serei sepultada. | Where you die, I will die, and there I will be buried. | Donde mueras, moriré, y allí seré sepultada.
+t Tu e eu | You and I | Tú y yo
+h Tu, feminino | You, feminine | Tú, femenino || Eu | I | Yo || Verbo | Verb | Verbo
+- תֵּלְכִי || אֵלֵךְ || ir | to go | ir
+- תָּלִינִי || אָלִין || passar a noite | to spend the night | pasar la noche
+- תָּמוּתִי || אָמוּת || morrer | to die | morir
+? Por que Rute diz {תֵּלְכִי} e não {תֵּלֵךְ}? | Why does Ruth say {תֵּלְכִי} and not {תֵּלֵךְ}? | ¿Por qué Rut dice {תֵּלְכִי} y no {תֵּלֵךְ}? :: porque fala com uma mulher | because she is speaking to a woman | porque habla con una mujer ;; porque ela mesma é mulher | because she herself is a woman | porque ella misma es mujer ;; porque fala com várias pessoas | because she is speaking to several people | porque habla con varias personas :: O {־ִי} marca o gênero de quem ouve, Noemi, e não o de quem fala. | The {־ִי} marks the gender of the listener, Naomi, not of the speaker. | La {־ִי} marca el género de quien escucha, Noemí, y no el de quien habla.
+_ Complete com «meu povo»: {עַמֵּךְ} ___ | Fill in "my people": {עַמֵּךְ} ___ | Completa con «mi pueblo»: {עַמֵּךְ} ___ :: עַמִּי :: A mesma palavra, com o sufixo de «eu». | The same word, with the "I" suffix. | La misma palabra, con el sufijo de «yo». :: {עַם} mais {־ִי} dá {עַמִּי}, com o {מ} dobrado. | {עַם} plus {־ִי} gives {עַמִּי}, with a doubled {מ}. | {עַם} más {־ִי} da {עַמִּי}, con la {מ} duplicada.
+? {אֶקָּבֵר} quer dizer: | {אֶקָּבֵר} means: | {אֶקָּבֵר} quiere decir: :: serei sepultada | I will be buried | seré sepultada ;; sepultarei | I will bury | sepultaré ;; serás sepultada | you will be buried | serás sepultada :: É Nifal, passivo, e o {א} do começo é «eu». O {נ} do Nifal se fundiu no {קּ}. | It is Nifal, passive, and the initial {א} is "I". The {נ} of the Nifal has merged into the {קּ}. | Es Nifal, pasivo, y la {א} inicial es «yo». La {נ} del Nifal se fundió en la {קּ}.
+& Ligue o hebraico ao sentido. | Match the Hebrew with its meaning. | Une el hebreo con su sentido. :: אֵלֵךְ = irei | I will go | iré ;; תֵּלְכִי = irás | you will go | irás ;; אָמוּת = morrerei | I will die | moriré ;; תָּמוּתִי = morrerás | you will die | morirás :: {א} na frente é «eu»; {ת} na frente com {־ִי} no fim é «tu», feminino. | {א} in front is "I"; {ת} in front with {־ִי} at the end is feminine "you". | {א} delante es «yo»; {ת} delante con {־ִי} al final es «tú», femenino.
+
+# Leitura: Salmo 1:1-3 | Reading: Psalm 1:1-3 | Lectura: Salmo 1:1-3
+~ אַשְׁרֵי־הָאִישׁ
+@ leit
+% PSA.1.1-3
+<pt
+O salmo descreve uma pessoa primeiro pelo que ela não faz, depois pelo que faz.
+
+## Versículo 1
+
+{אַשְׁרֵי־הָאִישׁ} (ashre haish) «feliz o homem»: {אַשְׁרֵי} é um nome no construto plural, ao pé da letra «felicidades de». Seguem três qatal negados: {לֹא הָלַךְ} (lo halakh) «não andou», {לֹא עָמָד} (lo ʿamad) «não parou», {לֹא יָשָׁב} (lo yashav) «não se sentou». Os três passam de andar a parar e a sentar-se.
+
+## Versículo 2
+
+{בְּתוֹרַת יְהוָה חֶפְצוֹ} (betorat Adonai ḥeftso) «na lei do Senhor está o seu prazer»: frase sem verbo. Depois vem um yiqtol, o que ele faz sempre: {יֶהְגֶּה} (yehge) «medita», ou «murmura», em voz baixa.
+
+## Versículo 3
+
+{כְּעֵץ שָׁתוּל} (keʿets shatul) «como uma árvore plantada»: {שָׁתוּל} é particípio passivo. {פִּרְיוֹ יִתֵּן בְּעִתּוֹ} (piryo yitten beʿitto) «dá o seu fruto no seu tempo» põe o objeto na frente. {עָלֵהוּ לֹא־יִבּוֹל} (ʿalehu lo yibbol) «a sua folha não murcha». {יַצְלִיחַ} (yatsliaḥ) «prospera», «faz prosperar», é Hifil.
+>
+<en
+The psalm describes a person first by what he does not do, then by what he does.
+
+## Verse 1
+
+{אַשְׁרֵי־הָאִישׁ} (ashre haish) "happy is the man": {אַשְׁרֵי} is a noun in the construct plural, literally "the happinesses of". Three negated qatals follow: {לֹא הָלַךְ} (lo halakh) "did not walk", {לֹא עָמָד} (lo ʿamad) "did not stand", {לֹא יָשָׁב} (lo yashav) "did not sit". The three move from walking to standing and to sitting down.
+
+## Verse 2
+
+{בְּתוֹרַת יְהוָה חֶפְצוֹ} (betorat Adonai ḥeftso) "in the law of the Lord is his delight": a sentence without a verb. Then comes a yiqtol, what he does continually: {יֶהְגֶּה} (yehge) "he meditates", or "murmurs", in a low voice.
+
+## Verse 3
+
+{כְּעֵץ שָׁתוּל} (keʿets shatul) "like a planted tree": {שָׁתוּל} is a passive participle. {פִּרְיוֹ יִתֵּן בְּעִתּוֹ} (piryo yitten beʿitto) "gives its fruit in its time" puts the object first. {עָלֵהוּ לֹא־יִבּוֹל} (ʿalehu lo yibbol) "its leaf does not wither". {יַצְלִיחַ} (yatsliaḥ) "prospers", "makes prosper", is Hifil.
+>
+<es
+El salmo describe a una persona primero por lo que no hace, después por lo que hace.
+
+## Versículo 1
+
+{אַשְׁרֵי־הָאִישׁ} (ashre haish) «feliz el hombre»: {אַשְׁרֵי} es un nombre en constructo plural, literalmente «felicidades de». Siguen tres qatal negados: {לֹא הָלַךְ} (lo halakh) «no anduvo», {לֹא עָמָד} (lo ʿamad) «no se detuvo», {לֹא יָשָׁב} (lo yashav) «no se sentó». Los tres pasan de andar a detenerse y a sentarse.
+
+## Versículo 2
+
+{בְּתוֹרַת יְהוָה חֶפְצוֹ} (betorat Adonai ḥeftso) «en la ley del Señor está su deleite»: oración sin verbo. Después viene un yiqtol, lo que él hace siempre: {יֶהְגֶּה} (yehge) «medita», o «murmura», en voz baja.
+
+## Versículo 3
+
+{כְּעֵץ שָׁתוּל} (keʿets shatul) «como un árbol plantado»: {שָׁתוּל} es participio pasivo. {פִּרְיוֹ יִתֵּן בְּעִתּוֹ} (piryo yitten beʿitto) «da su fruto a su tiempo» pone el objeto delante. {עָלֵהוּ לֹא־יִבּוֹל} (ʿalehu lo yibbol) «su hoja no se marchita». {יַצְלִיחַ} (yatsliaḥ) «prospera», «hace prosperar», es Hifil.
+>
+v אַשְׁרֵי: feliz, bem-aventurado | happy, blessed | feliz, bienaventurado
+v עֵצָה: conselho | counsel | consejo
+v רָשָׁע: ímpio, mau | wicked | impío, malvado
+v חֵפֶץ: prazer, desejo | delight, desire | deleite, deseo
+v הָגָה: murmurar, meditar | to murmur, meditate | murmurar, meditar
+v עֵץ: árvore, madeira | tree, wood | árbol, madera
+v פְּרִי: fruto | fruit | fruto
+v עָלֶה: folha | leaf | hoja
+v נָבֵל: murchar | to wither | marchitarse
+v הִצְלִיחַ: prosperar, fazer prosperar | to prosper, make prosper | prosperar, hacer prosperar
+r O qatal pode descrever o que alguém costuma ou não costuma fazer, visto como um todo. | The qatal can describe what someone does or does not do as a habit, seen as a whole. | El qatal puede describir lo que alguien suele o no suele hacer, visto como un todo.
+r O objeto pode vir na frente do verbo, para dar destaque: {פִּרְיוֹ יִתֵּן}. | The object can come before the verb, for emphasis: {פִּרְיוֹ יִתֵּן}. | El objeto puede ir delante del verbo, para destacar: {פִּרְיוֹ יִתֵּן}.
+r {כְּ} abre a comparação: {כְּעֵץ} «como uma árvore». | {כְּ} opens the comparison: {כְּעֵץ} "like a tree". | {כְּ} abre la comparación: {כְּעֵץ} «como un árbol».
+n Vogais de pausa | Vowels at a pause | Vocales de pausa :: No fim de uma parte do versículo a voz para, e a vogal muitas vezes se alonga: {עָמַד} vira {עָמָד}, {יָשַׁב} vira {יָשָׁב}. O sentido é o mesmo. | At the end of a part of the verse the voice pauses, and the vowel often becomes long: {עָמַד} becomes {עָמָד}, {יָשַׁב} becomes {יָשָׁב}. The meaning is the same. | Al final de una parte del versículo la voz se detiene, y la vocal muchas veces se alarga: {עָמַד} pasa a {עָמָד}, {יָשַׁב} pasa a {יָשָׁב}. El sentido es el mismo.
+x אַשְׁרֵי־הָאִישׁ אֲשֶׁר לֹא הָלַךְ בַּעֲצַת רְשָׁעִים [PSA.1.1] :: ashre haish asher lo halakh baʿatsat reshaʿim :: Feliz o homem que não andou no conselho dos ímpios. | Happy is the man who did not walk in the counsel of the wicked. | Feliz el hombre que no anduvo en el consejo de los impíos.
+x וּבְתוֹרָתוֹ יֶהְגֶּה יוֹמָם וָלָיְלָה [PSA.1.2] :: uvtorato yehge yomam valayela :: E na sua lei medita de dia e de noite. | And on his law he meditates day and night. | Y en su ley medita de día y de noche.
+x וְהָיָה כְּעֵץ שָׁתוּל עַל־פַּלְגֵי מָיִם [PSA.1.3] :: vehaya keʿets shatul ʿal palge mayim :: E será como uma árvore plantada junto a correntes de água. | And he will be like a tree planted by streams of water. | Y será como un árbol plantado junto a corrientes de agua.
+t As formas do salmo | The forms of the psalm | Las formas del salmo
+h Forma | Form | Forma || Que é | What it is | Qué es || Sentido | Meaning | Sentido
+- הָלַךְ || qatal || andou | walked | anduvo
+- יֶהְגֶּה || yiqtol || medita | meditates | medita
+- שָׁתוּל || particípio passivo | passive participle | participio pasivo || plantado | planted | plantado
+- יַצְלִיחַ || yiqtol, Hifil || prospera | prospers | prospera
+? {שָׁתוּל} «plantado» tem o mesmo molde de: | {שָׁתוּל} "planted" has the same pattern as: | {שָׁתוּל} «plantado» tiene el mismo molde que: :: כָּתוּב ;; כֹּתֵב ;; יִכְתֹּב :: «A» e depois «u»: particípio passivo do Qal. | "A" and then "u": passive participle of the Qal. | «A» y después «u»: participio pasivo del Qal.
+_ Complete com «como» colado à palavra {עֵץ}: ___ {שָׁתוּל} «como uma árvore plantada». | Fill in "like" attached to the word {עֵץ}: ___ {שָׁתוּל} "like a planted tree". | Completa con «como» pegado a la palabra {עֵץ}: ___ {שָׁתוּל} «como un árbol plantado». :: כְּעֵץ :: Uma preposição de uma letra mais a palavra. | A one-letter preposition plus the word. | Una preposición de una letra más la palabra. :: {כְּ} se cola ao nome; sem artigo, o sheva fica. | {כְּ} is attached to the noun; without the article, the sheva stays. | {כְּ} se pega al nombre; sin artículo, el sheva se queda.
+? Em {פִּרְיוֹ יִתֵּן}, o que é {פִּרְיוֹ}? | In {פִּרְיוֹ יִתֵּן}, what is {פִּרְיוֹ}? | En {פִּרְיוֹ יִתֵּן}, ¿qué es {פִּרְיוֹ}? :: o objeto: «o seu fruto» | the object: "its fruit" | el objeto: «su fruto» ;; o sujeito: quem dá | the subject: the one who gives | el sujeto: quien da ;; uma ordem | a command | una orden :: Quem dá é a árvore; o fruto é o que ela dá, posto na frente. | The tree is the one that gives; the fruit is what it gives, placed first. | Quien da es el árbol; el fruto es lo que da, puesto delante.
+& Ligue o hebraico ao sentido. | Match the Hebrew with its meaning. | Une el hebreo con su sentido. :: חֶפְצוֹ = o seu prazer | his delight | su deleite ;; פִּרְיוֹ = o seu fruto | its fruit | su fruto ;; עָלֵהוּ = a sua folha | its leaf | su hoja ;; בְּעִתּוֹ = no seu tempo | in its time | a su tiempo :: O final {־וֹ}, e aqui também {־הוּ}, é «dele». | The ending {־וֹ}, and here also {־הוּ}, is "his, its". | El final {־וֹ}, y aquí también {־הוּ}, es «de él».
+
+# «Me», «te», «o»: o objeto do verbo | "Me", "you", "him": the object of the verb | «Me», «te», «lo»: el objeto del verbo
+~ שְׁלָחַנִי, יְבָרֶכְךָ, אֹתוֹ
+@ leit
+% EXO.3.14, NUM.6.24, GEN.1.27, PSA.8.5
+<pt
+«Deus me enviou», «ele te guarde»: o hebraico tem dois modos de dizer «me», «te», «o».
+
+## Preso ao verbo
+
+O sufixo se cola ao fim do verbo: {שָׁלַח} (shalaḥ) «enviou», {שְׁלָחַנִי} (shelaḥani) «enviou-me»; {יִשְׁמֹר} (yishmor) «guardará», {יִשְׁמָרְךָ} (yishmorkha) «te guardará». A palavra cresce e as vogais de dentro mudam, mas as consoantes da raiz continuam ali.
+
+## Os finais
+
+{־נִי} é «me», {־ךָ} é «te», {־הוּ} ou {־וֹ} é «o», {־הָ} ou {־ָהּ} é «a», {־נוּ} é «nos», {־ם} é «os». Quase todos se parecem com os sufixos do nome; a diferença maior é {־נִי}, com {נ}.
+
+## Um נ a mais
+
+No yiqtol pode entrar um {נ} antes do sufixo, e ele se funde: {תִּזְכְּרֶנּוּ} (tizkerennu) «te lembras dele».
+
+## Com אֵת
+
+O outro modo é pôr o sufixo na marca do objeto: {אֹתִי} (oti) «me», {אֹתוֹ} (oto) «o», {אֹתָהּ} (otah) «a», {אֹתָם} (otam) «os». Assim {בָּרָא אֹתוֹ} (bara oto) é «criou-o». Os dois modos dizem o mesmo.
+>
+<en
+"God sent me", "may he keep you": Hebrew has two ways of saying "me", "you", "him".
+
+## Attached to the verb
+
+The suffix is attached to the end of the verb: {שָׁלַח} (shalaḥ) "he sent", {שְׁלָחַנִי} (shelaḥani) "he sent me"; {יִשְׁמֹר} (yishmor) "he will keep", {יִשְׁמָרְךָ} (yishmorkha) "he will keep you". The word grows and the vowels inside change, but the root consonants are still there.
+
+## The endings
+
+{־נִי} is "me", {־ךָ} is "you", {־הוּ} or {־וֹ} is "him", {־הָ} or {־ָהּ} is "her", {־נוּ} is "us", {־ם} is "them". Nearly all look like the suffixes of the noun; the main difference is {־נִי}, with {נ}.
+
+## An extra נ
+
+In the yiqtol a {נ} may come before the suffix, and it merges: {תִּזְכְּרֶנּוּ} (tizkerennu) "you remember him".
+
+## With אֵת
+
+The other way is to put the suffix on the object marker: {אֹתִי} (oti) "me", {אֹתוֹ} (oto) "him", {אֹתָהּ} (otah) "her", {אֹתָם} (otam) "them". So {בָּרָא אֹתוֹ} (bara oto) is "he created him". Both ways say the same.
+>
+<es
+«Dios me envió», «él te guarde»: el hebreo tiene dos modos de decir «me», «te», «lo».
+
+## Unido al verbo
+
+El sufijo se pega al final del verbo: {שָׁלַח} (shalaḥ) «envió», {שְׁלָחַנִי} (shelaḥani) «me envió»; {יִשְׁמֹר} (yishmor) «guardará», {יִשְׁמָרְךָ} (yishmorkha) «te guardará». La palabra crece y las vocales de dentro cambian, pero las consonantes de la raíz siguen ahí.
+
+## Los finales
+
+{־נִי} es «me», {־ךָ} es «te», {־הוּ} o {־וֹ} es «lo», {־הָ} o {־ָהּ} es «la», {־נוּ} es «nos», {־ם} es «los». Casi todos se parecen a los sufijos del nombre; la diferencia mayor es {־נִי}, con {נ}.
+
+## Una נ de más
+
+En el yiqtol puede entrar una {נ} antes del sufijo, y se funde: {תִּזְכְּרֶנּוּ} (tizkerennu) «te acuerdas de él».
+
+## Con אֵת
+
+El otro modo es poner el sufijo en la marca del objeto: {אֹתִי} (oti) «me», {אֹתוֹ} (oto) «lo», {אֹתָהּ} (otah) «la», {אֹתָם} (otam) «los». Así {בָּרָא אֹתוֹ} (bara oto) es «lo creó». Los dos modos dicen lo mismo.
+>
+v שָׁלַח: enviar | to send | enviar
+v שְׁלָחַנִי=שָׁלַח: enviou-me | he sent me | me envió
+v יְבָרֶכְךָ=בֵּרַךְ: te abençoe | may he bless you | te bendiga
+v שָׁמַר: guardar | to keep, guard | guardar
+v זָכַר: lembrar-se | to remember | acordarse
+v עָזַב: deixar, abandonar | to leave, forsake | dejar, abandonar
+v אָהַב: amar | to love | amar
+v אֹתוֹ=אֵת: o, a ele | him, it | lo, a él
+v אָדָם: ser humano | man, human being | ser humano
+r {־נִי} no verbo é «me»; {־ִי} no nome é «meu». | {־נִי} on a verb is "me"; {־ִי} on a noun is "my". | {־נִי} en el verbo es «me»; {־ִי} en el nombre es «mi».
+r O sufixo do verbo mostra quem recebe a ação, não quem a faz. | The suffix on a verb shows who receives the action, not who does it. | El sufijo del verbo muestra quién recibe la acción, no quién la hace.
+r {אֹתוֹ} e um sufixo no verbo valem o mesmo: «o». | {אֹתוֹ} and a suffix on the verb amount to the same: "him". | {אֹתוֹ} y un sufijo en el verbo valen lo mismo: «lo».
+n Como ler uma palavra comprida | How to read a long word | Cómo leer una palabra larga :: Tire do fim o sufixo e do começo o prefixo, e procure a raiz. {יְבָרֶכְךָ} (yevarekhekha): {י} «ele», {ברך} «abençoar», {־ךָ} «te». | Take the suffix off the end and the prefix off the beginning, and look for the root. {יְבָרֶכְךָ} (yevarekhekha): {י} "he", {ברך} "bless", {־ךָ} "you". | Quita del final el sufijo y del comienzo el prefijo, y busca la raíz. {יְבָרֶכְךָ} (yevarekhekha): {י} «él», {ברך} «bendecir», {־ךָ} «te».
+x אֶהְיֶה שְׁלָחַנִי אֲלֵיכֶם [EXO.3.14] :: ehye shelaḥani alekhem :: «Eu Sou» me enviou a vós. | "I Am" has sent me to you. | «Yo Soy» me envió a vosotros.
+x יְבָרֶכְךָ יְהוָה וְיִשְׁמְרֶךָ [NUM.6.24] :: yevarekhekha Adonai veyishmerekha :: O Senhor te abençoe e te guarde. | May the Lord bless you and keep you. | El Señor te bendiga y te guarde.
+x מָה־אֱנוֹשׁ כִּי־תִזְכְּרֶנּוּ [PSA.8.5] :: ma enosh ki tizkerennu :: Que é o homem, para que te lembres dele? | What is man, that you remember him? | ¿Qué es el hombre, para que te acuerdes de él?
+x בְּצֶלֶם אֱלֹהִים בָּרָא אֹתוֹ [GEN.1.27] :: betselem elohim bara oto :: À imagem de Deus o criou. | In the image of God he created him. | A imagen de Dios lo creó.
+t Os dois modos | The two ways | Los dos modos
+h Sentido | Meaning | Sentido || Final no verbo | Ending on the verb | Final en el verbo || Com אֵת | With אֵת | Con אֵת
+- me | me | me || ־נִי || אֹתִי
+- te, masc. | you, masc. sing. | te, masc. || ־ךָ || אֹתְךָ
+- o | him | lo || ־הוּ, ־וֹ || אֹתוֹ
+- a | her | la || ־הָ, ־ָהּ || אֹתָהּ
+- nos | us | nos || ־נוּ || אֹתָנוּ
+- os | them | los || ־ם || אֹתָם
+? Quem envia e quem é enviado em {שְׁלָחַנִי}? | Who sends and who is sent in {שְׁלָחַנִי}? | ¿Quién envía y quién es enviado en {שְׁלָחַנִי}? :: ele envia, eu sou enviado | he sends, I am sent | él envía, yo soy enviado ;; eu envio, ele é enviado | I send, he is sent | yo envío, él es enviado ;; nós enviamos, ele é enviado | we send, he is sent | nosotros enviamos, él es enviado :: O verbo sem outro final é «ele», e {־נִי} é «me». | The verb with no other ending is "he", and {־נִי} is "me". | El verbo sin otro final es «él», y {־נִי} es «me».
+_ Complete com a marca do objeto e o sufixo: {בָּרָא} ___ «criou-o». | Fill in the object marker with its suffix: {בָּרָא} ___ "he created him". | Completa con la marca del objeto y su sufijo: {בָּרָא} ___ «lo creó». :: אֹתוֹ ;; אוֹתוֹ :: É {אֵת} com o final de «ele». | It is {אֵת} with the "him" ending. | Es {אֵת} con el final de «él». :: Com sufixo de «ele», {אֵת} vira {אֹתוֹ}. | With the "him" suffix, {אֵת} becomes {אֹתוֹ}. | Con el sufijo de «él», {אֵת} pasa a {אֹתוֹ}.
+? O que quer dizer {יִשְׁמָרְךָ}? | What does {יִשְׁמָרְךָ} mean? | ¿Qué quiere decir {יִשְׁמָרְךָ}? :: ele te guardará | he will keep you | él te guardará ;; tu o guardarás | you will keep him | tú lo guardarás ;; ele me guardará | he will keep me | él me guardará :: {י} na frente é «ele»; {־ךָ} no fim é «te». | {י} in front is "he"; {־ךָ} at the end is "you". | {י} delante es «él»; {־ךָ} al final es «te».
+& Ligue a forma ao sentido. | Match the form with its meaning. | Une la forma con su sentido. :: אֹתִי = me | me | me ;; אֹתָהּ = a | her | la ;; אֹתָנוּ = nos | us | nos ;; אֹתָם = os | them | los :: Os finais são os mesmos sufixos que você viu no nome. | The endings are the same suffixes you saw on the noun. | Los finales son los mismos sufijos que viste en el nombre.
+
+# O weqatal e Deuteronômio 6:4-7 | The weqatal and Deuteronomy 6:4-7 | El weqatal y Deuteronomio 6:4-7
+~ שְׁמַע יִשְׂרָאֵל; וְאָהַבְתָּ
+@ leit
+% DEU.6.4-7
+<pt
+Você já sabe que {וַ} com o yiqtol conta o passado. Existe também o par inverso: {וְ} (ve) com o qatal, o weqatal, que muitas vezes aponta para o futuro ou para uma ordem.
+
+## Versículo 4
+
+{שְׁמַע} (shemaʿ) «ouve» é imperativo. {יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד} (Adonai elohenu Adonai eḥad) não tem verbo: «o Senhor é nosso Deus, o Senhor é um» é uma das traduções possíveis.
+
+## Versículo 5
+
+{וְאָהַבְתָּ} (veahavta) parece «e amaste», mas depois de uma ordem quer dizer «amarás». {בְּכָל־לְבָבְךָ} (bekhol levavekha) é «com todo o teu coração». {מְאֹד}, que você conhece como «muito», aqui é um nome, «força»: {מְאֹדֶךָ} (meodekha).
+
+## Versículos 6 e 7
+
+{וְהָיוּ} (vehayu) «e estarão» é outro weqatal, e o sujeito é {הַדְּבָרִים הָאֵלֶּה} (haddevarim haelle) «estas palavras». {מְצַוְּךָ} (metsavvekha) «te ordeno» é particípio Piel com sufixo. {וְשִׁנַּנְתָּם} (veshinnantam) «e as repetirás» termina no sufixo {־ם}, «as». {בְּשִׁבְתְּךָ} (beshivtekha) é «ao te sentares», infinitivo de {יָשַׁב}.
+>
+<en
+You already know that {וַ} with the yiqtol tells the past. There is also the reverse pair: {וְ} (ve) with the qatal, the weqatal, which often points to the future or to a command.
+
+## Verse 4
+
+{שְׁמַע} (shemaʿ) "hear" is an imperative. {יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד} (Adonai elohenu Adonai eḥad) has no verb: "the Lord is our God, the Lord is one" is one of the possible translations.
+
+## Verse 5
+
+{וְאָהַבְתָּ} (veahavta) looks like "and you loved", but after a command it means "you shall love". {בְּכָל־לְבָבְךָ} (bekhol levavekha) is "with all your heart". {מְאֹד}, which you know as "very", is a noun here, "might": {מְאֹדֶךָ} (meodekha).
+
+## Verses 6 and 7
+
+{וְהָיוּ} (vehayu) "and they shall be" is another weqatal, and its subject is {הַדְּבָרִים הָאֵלֶּה} (haddevarim haelle) "these words". {מְצַוְּךָ} (metsavvekha) "commanding you" is a Piel participle with a suffix. {וְשִׁנַּנְתָּם} (veshinnantam) "and you shall repeat them" ends in the suffix {־ם}, "them". {בְּשִׁבְתְּךָ} (beshivtekha) is "when you sit", the infinitive of {יָשַׁב}.
+>
+<es
+Ya sabes que {וַ} con el yiqtol cuenta el pasado. Existe también el par inverso: {וְ} (ve) con el qatal, el weqatal, que muchas veces apunta al futuro o a una orden.
+
+## Versículo 4
+
+{שְׁמַע} (shemaʿ) «oye» es imperativo. {יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד} (Adonai elohenu Adonai eḥad) no tiene verbo: «el Señor es nuestro Dios, el Señor es uno» es una de las traducciones posibles.
+
+## Versículo 5
+
+{וְאָהַבְתָּ} (veahavta) parece «y amaste», pero después de una orden quiere decir «amarás». {בְּכָל־לְבָבְךָ} (bekhol levavekha) es «con todo tu corazón». {מְאֹד}, que conoces como «muy», aquí es un nombre, «fuerza»: {מְאֹדֶךָ} (meodekha).
+
+## Versículos 6 y 7
+
+{וְהָיוּ} (vehayu) «y estarán» es otro weqatal, y su sujeto es {הַדְּבָרִים הָאֵלֶּה} (haddevarim haelle) «estas palabras». {מְצַוְּךָ} (metsavvekha) «te ordeno» es participio Piel con sufijo. {וְשִׁנַּנְתָּם} (veshinnantam) «y las repetirás» termina en el sufijo {־ם}, «las». {בְּשִׁבְתְּךָ} (beshivtekha) es «al sentarte», infinitivo de {יָשַׁב}.
+>
+v אָהַב: amar | to love | amar
+v לֵבָב: coração | heart | corazón
+v נֶפֶשׁ: vida, alma | life, soul | vida, alma
+v מְאֹד: muito; aqui, força | very; here, might | muy; aquí, fuerza
+v צִוָּה: ordenar | to command | ordenar
+v שִׁנֵּן: repetir, inculcar | to repeat, teach diligently | repetir, inculcar
+v זֶה: este | this (masculine) | este
+v זֹאת: esta | this (feminine) | esta
+v אֵלֶּה: estes, estas | these | estos, estas
+v דֶּרֶךְ: caminho | way, road | camino
+r {וַ} + yiqtol: em geral passado, em sequência. {וְ} + qatal: muitas vezes futuro ou ordem, em sequência. | {וַ} + yiqtol: usually past, in sequence. {וְ} + qatal: often future or command, in sequence. | {וַ} + yiqtol: en general pasado, en secuencia. {וְ} + qatal: muchas veces futuro u orden, en secuencia.
+r O weqatal continua o tom do verbo anterior: depois de uma ordem, manda. | The weqatal carries on the tone of the verb before it: after a command, it commands. | El weqatal continúa el tono del verbo anterior: después de una orden, manda.
+r «Este» vem depois do nome, os dois com artigo: {הַדָּבָר הַזֶּה} (haddavar hazze) «esta palavra». | "This" comes after the noun, both with the article: {הַדָּבָר הַזֶּה} (haddavar hazze) "this word". | «Este» va después del nombre, los dos con artículo: {הַדָּבָר הַזֶּה} (haddavar hazze) «esta palabra».
+n Coração que pensa | A heart that thinks | Un corazón que piensa :: {לֵב} (lev) ou {לֵבָב} (levav) «coração» é, na Bíblia, também o lugar do pensamento e da decisão, não só do sentimento. | {לֵב} (lev) or {לֵבָב} (levav) "heart" is, in the Bible, also the place of thought and decision, not only of feeling. | {לֵב} (lev) o {לֵבָב} (levav) «corazón» es, en la Biblia, también el lugar del pensamiento y de la decisión, no solo del sentimiento.
+x שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד [DEU.6.4] :: shemaʿ yisrael Adonai elohenu Adonai eḥad :: Ouve, Israel: o Senhor é nosso Deus, o Senhor é um. | Hear, Israel: the Lord is our God, the Lord is one. | Oye, Israel: el Señor es nuestro Dios, el Señor es uno.
+x וְאָהַבְתָּ אֵת יְהוָה אֱלֹהֶיךָ בְּכָל־לְבָבְךָ [DEU.6.5] :: veahavta et Adonai elohekha bekhol levavekha :: E amarás o Senhor teu Deus com todo o teu coração. | And you shall love the Lord your God with all your heart. | Y amarás al Señor tu Dios con todo tu corazón.
+x וְהָיוּ הַדְּבָרִים הָאֵלֶּה … עַל־לְבָבֶךָ [DEU.6.6] :: vehayu haddevarim haelle … ʿal levavekha :: E estas palavras estarão sobre o teu coração. | And these words shall be on your heart. | Y estas palabras estarán sobre tu corazón.
+t Os quatro caminhos do verbo | The four paths of the verb | Los cuatro caminos del verbo
+h Forma | Form | Forma || Exemplo | Example | Ejemplo || Uso comum | Common use | Uso común
+- qatal || שָׁמַר || guardou | he kept | guardó
+- wayyiqtol || וַיִּשְׁמֹר || e guardou | and he kept | y guardó
+- yiqtol || יִשְׁמֹר || guardará | he will keep | guardará
+- weqatal || וְשָׁמַר || e guardará | and he will keep | y guardará
+? Como se entende {וְאָהַבְתָּ} em Deuteronômio 6:5? | How is {וְאָהַבְתָּ} understood in Deuteronomy 6:5? | ¿Cómo se entiende {וְאָהַבְתָּ} en Deuteronomio 6:5? :: e amarás | and you shall love | y amarás ;; e amaste | and you loved | y amaste ;; e ele amou | and he loved | y él amó :: É weqatal depois da ordem {שְׁמַע}: continua mandando. | It is a weqatal after the command {שְׁמַע}: it goes on commanding. | Es weqatal después de la orden {שְׁמַע}: sigue mandando.
+_ Complete com «um»: {יְהוָה} ___ | Fill in "one": {יְהוָה} ___ | Completa con «uno»: {יְהוָה} ___ :: אֶחָד :: É a última palavra de Deuteronômio 6:4, no masculino. | It is the last word of Deuteronomy 6:4, masculine. | Es la última palabra de Deuteronomio 6:4, en masculino. :: O número «um» vem depois do nome, como um adjetivo. | The number "one" comes after the noun, like an adjective. | El número «uno» va después del nombre, como un adjetivo.
+? A que se refere o {־ם} de {וְשִׁנַּנְתָּם}? | What does the {־ם} of {וְשִׁנַּנְתָּם} refer to? | ¿A qué se refiere la {־ם} de {וְשִׁנַּנְתָּם}? :: a {הַדְּבָרִים} «as palavras» | to {הַדְּבָרִים} "the words" | a {הַדְּבָרִים} «las palabras» ;; aos filhos | to the sons | a los hijos ;; ao Senhor | to the Lord | al Señor :: São as palavras que se repetem; os filhos vêm depois, com {לְ}: {לְבָנֶיךָ} (levanekha) «a teus filhos». | It is the words that are repeated; the sons come next, with {לְ}: {לְבָנֶיךָ} (levanekha) "to your sons". | Son las palabras las que se repiten; los hijos vienen después, con {לְ}: {לְבָנֶיךָ} (levanekha) «a tus hijos».
+& Ligue a forma à tradução. | Match the form with its translation. | Une la forma con su traducción. :: שָׁמַר = guardou | he kept | guardó ;; יִשְׁמֹר = guardará | he will keep | guardará ;; שְׁמֹר = guarda! | keep! | ¡guarda! ;; וַיִּשְׁמֹר = e guardou | and he kept | y guardó :: {וַ} com dagesh leva o yiqtol para a narração do passado. | {וַ} with dagesh takes the yiqtol into past narrative. | {וַ} con dagesh lleva el yiqtol a la narración del pasado.
+
+# Os advérbios | Adverbs | Los adverbios
+~ מְאֹד, שָׁם, הַיּוֹם
+@ adv
+% GEN.1.7, GEN.12.5, GEN.15.1, PSA.121.6
+<pt
+O advérbio diz como, onde, quando ou quanto. O hebraico não tem um final próprio para ele, como o nosso «-mente», e por isso o tira de vários lugares.
+
+## Palavras que já são advérbios
+
+{מְאֹד} (meod) «muito», {שָׁם} (sham) «ali», {פֹּה} (po) «aqui», {כֹּה} (ko) e {כֵּן} (ken) «assim», {עַתָּה} (ʿatta) «agora», {אָז} (az) «então», {עוֹד} (ʿod) «ainda, mais». {מְאֹד} vem depois do adjetivo: {טוֹב מְאֹד} (tov meod) «muito bom».
+
+## Um nome usado como advérbio
+
+{הַיּוֹם} (hayyom) «hoje» é «o dia». Com {בְּ}, um nome diz de que modo: {בְּשָׁלוֹם} (beshalom) «em paz».
+
+## O final ־ָם
+
+Algumas palavras o têm: {יוֹמָם} (yomam) «de dia», {חִנָּם} (ḥinnam) «de graça, sem motivo».
+
+## Para onde
+
+Um {־ָה} sem acento tônico no fim indica direção: {אֶרֶץ} (erets) «terra», {אַרְצָה} (artsa) «para a terra»; {שָׁמָּה} (shamma) «para ali».
+
+## Um verbo que faz de advérbio
+
+{שָׁב} (shav) «voltar» junto de outro verbo pode querer dizer «de novo»: {וַיָּשָׁב וַיִּשְׁלַח} (vayyashov vayyishlaḥ) «e enviou de novo».
+>
+<en
+The adverb tells how, where, when or how much. Hebrew has no ending of its own for it, like English "-ly", and so it draws adverbs from several places.
+
+## Words that are already adverbs
+
+{מְאֹד} (meod) "very", {שָׁם} (sham) "there", {פֹּה} (po) "here", {כֹּה} (ko) and {כֵּן} (ken) "thus, so", {עַתָּה} (ʿatta) "now", {אָז} (az) "then", {עוֹד} (ʿod) "still, more". {מְאֹד} comes after the adjective: {טוֹב מְאֹד} (tov meod) "very good".
+
+## A noun used as an adverb
+
+{הַיּוֹם} (hayyom) "today" is "the day". With {בְּ}, a noun tells in what manner: {בְּשָׁלוֹם} (beshalom) "in peace".
+
+## The ending ־ָם
+
+Some words have it: {יוֹמָם} (yomam) "by day", {חִנָּם} (ḥinnam) "for nothing, without cause".
+
+## Where to
+
+An unstressed {־ָה} at the end shows direction: {אֶרֶץ} (erets) "land", {אַרְצָה} (artsa) "to the land"; {שָׁמָּה} (shamma) "to there".
+
+## A verb that acts as an adverb
+
+{שָׁב} (shav) "to return" next to another verb can mean "again": {וַיָּשָׁב וַיִּשְׁלַח} (vayyashov vayyishlaḥ) "and he sent again".
+>
+<es
+El adverbio dice cómo, dónde, cuándo o cuánto. El hebreo no tiene un final propio para él, como nuestro «-mente», y por eso lo saca de varios lugares.
+
+## Palabras que ya son adverbios
+
+{מְאֹד} (meod) «muy», {שָׁם} (sham) «allí», {פֹּה} (po) «aquí», {כֹּה} (ko) y {כֵּן} (ken) «así», {עַתָּה} (ʿatta) «ahora», {אָז} (az) «entonces», {עוֹד} (ʿod) «aún, más». {מְאֹד} va después del adjetivo: {טוֹב מְאֹד} (tov meod) «muy bueno».
+
+## Un nombre usado como adverbio
+
+{הַיּוֹם} (hayyom) «hoy» es «el día». Con {בְּ}, un nombre dice de qué modo: {בְּשָׁלוֹם} (beshalom) «en paz».
+
+## El final ־ָם
+
+Algunas palabras lo tienen: {יוֹמָם} (yomam) «de día», {חִנָּם} (ḥinnam) «gratis, sin motivo».
+
+## Hacia dónde
+
+Una {־ָה} sin acento al final indica dirección: {אֶרֶץ} (erets) «tierra», {אַרְצָה} (artsa) «a la tierra»; {שָׁמָּה} (shamma) «hacia allí».
+
+## Un verbo que hace de adverbio
+
+{שָׁב} (shav) «volver» junto a otro verbo puede querer decir «de nuevo»: {וַיָּשָׁב וַיִּשְׁלַח} (vayyashov vayyishlaḥ) «y envió de nuevo».
+>
+v שָׁם: ali, lá | there | allí
+v פֹּה: aqui | here | aquí
+v כֵּן: assim | so, thus | así
+v עַתָּה: agora | now | ahora
+v אָז: então | then | entonces
+v עוֹד: ainda, mais | still, more | aún, más
+v יוֹמָם: de dia | by day | de día
+v חִנָּם: de graça, sem motivo | for nothing, without cause | gratis, sin motivo
+v הַרְבֵּה: muito, em quantidade | much, a lot | mucho
+v מְעַט: pouco | a little | poco
+r {מְאֹד} vem depois da palavra que reforça. | {מְאֹד} comes after the word it strengthens. | {מְאֹד} va después de la palabra que refuerza.
+r {־ָה} sem acento tônico no fim = «para, em direção a». | Unstressed {־ָה} at the end = "to, toward". | {־ָה} sin acento al final = «a, hacia».
+r {בְּ} + nome pode valer por um advérbio de modo. | {בְּ} + noun can serve as an adverb of manner. | {בְּ} + nombre puede valer por un adverbio de modo.
+n Dois {־ָה} diferentes | Two different {־ָה} | Dos {־ָה} diferentes :: O {־ָה} do feminino é tônico: {טוֹבָה} (tova). O de direção não é: em {אַרְצָה} a força fica no começo, ÁRtsa. | The {־ָה} of the feminine is stressed: {טוֹבָה} (tova). The one for direction is not: in {אַרְצָה} the stress stays at the beginning, ARtsa. | La {־ָה} del femenino lleva el acento: {טוֹבָה} (tova). La de dirección no: en {אַרְצָה} la fuerza queda al comienzo, ÁRtsa.
+x וַיְהִי־כֵן [GEN.1.7] :: vayehi khen :: E assim foi. | And it was so. | Y así fue.
+x וַיֵּצְאוּ לָלֶכֶת אַרְצָה כְּנַעַן [GEN.12.5] :: vayyetseu lalekhet artsa kenaʿan :: E saíram para ir à terra de Canaã. | And they set out to go to the land of Canaan. | Y salieron para ir a la tierra de Canaán.
+x שְׂכָרְךָ הַרְבֵּה מְאֹד [GEN.15.1] :: sekharekha harbe meod :: A tua recompensa é muito grande. | Your reward is very great. | Tu recompensa es muy grande.
+x יוֹמָם הַשֶּׁמֶשׁ לֹא־יַכֶּכָּה [PSA.121.6] :: yomam hashshemesh lo yakkekka :: De dia o sol não te ferirá. | By day the sun will not strike you. | De día el sol no te herirá.
+t Advérbios comuns | Common adverbs | Adverbios comunes
+h Pergunta | Question | Pregunta || Hebraico | Hebrew | Hebreo || Sentido | Meaning | Sentido
+- onde? | where? | ¿dónde? || פֹּה, שָׁם || aqui, ali | here, there | aquí, allí
+- quando? | when? | ¿cuándo? || עַתָּה, אָז || agora, então | now, then | ahora, entonces
+- como? | how? | ¿cómo? || כֹּה, כֵּן || assim | thus | así
+- quanto? | how much? | ¿cuánto? || מְאֹד, מְעַט || muito, pouco | very, a little | muy, poco
+? O que mostra o final de {אַרְצָה}? | What does the ending of {אַרְצָה} show? | ¿Qué muestra el final de {אַרְצָה}? :: direção: «para a terra» | direction: "to the land" | dirección: «a la tierra» ;; feminino: «terra boa» | feminine: "good land" | femenino: «tierra buena» ;; posse: «minha terra» | possession: "my land" | posesión: «mi tierra» :: É o {־ָה} sem acento tônico, que indica para onde se vai. | It is the unstressed {־ָה}, which shows where one is going. | Es la {־ָה} sin acento, que indica hacia dónde se va.
+_ Complete com «muito»: {טוֹב} ___ «muito bom». | Fill in "very": {טוֹב} ___ "very good". | Completa con «muy»: {טוֹב} ___ «muy bueno». :: מְאֹד :: Está no fim da criação, em Gênesis 1:31. | It is at the end of creation, in Genesis 1:31. | Está al final de la creación, en Génesis 1:31. :: Em hebraico esse advérbio vem depois do adjetivo. | In Hebrew this adverb comes after the adjective. | En hebreo este adverbio va después del adjetivo.
+? Como se diz «de dia»? | How do you say "by day"? | ¿Cómo se dice «de día»? :: יוֹמָם ;; יוֹמַיִם ;; יָמִים :: O final {־ָם} faz o advérbio; {יוֹמַיִם} é «dois dias» e {יָמִים} é «dias». | The ending {־ָם} makes the adverb; {יוֹמַיִם} is "two days" and {יָמִים} is "days". | El final {־ָם} hace el adverbio; {יוֹמַיִם} es «dos días» y {יָמִים} es «días».
+& Ligue o advérbio ao sentido. | Match the adverb with its meaning. | Une el adverbio con su sentido. :: שָׁם = ali | there | allí ;; עַתָּה = agora | now | ahora ;; כֵּן = assim | so | así ;; עוֹד = ainda | still | aún :: Não confunda {שָׁם} «ali» com {שֵׁם} «nome». | Do not confuse {שָׁם} "there" with {שֵׁם} "name". | No confundas {שָׁם} «allí» con {שֵׁם} «nombre».
+
+# A negação | Negation | La negación
+~ לֹא, אַל, אֵין
+@ adv
+% GEN.2.18, PSA.14.1, GEN.5.24, GEN.28.16
+<pt
+O hebraico escolhe a palavra «não» conforme o que se nega.
+
+## Fatos: לֹא
+
+{לֹא} (lo) nega o verbo no qatal e no yiqtol: {לֹא יָדַע} (lo yadaʿ) «não soube». Também pode negar um adjetivo: {לֹא־טוֹב} (lo tov) «não é bom».
+
+## Pedidos: אַל
+
+{אַל} (al) acompanha a forma curta do yiqtol: {אַל־תִּירָא} (al tira) «não temas».
+
+## Existência: אֵין
+
+{יֵשׁ} (yesh) quer dizer «há, existe». O contrário é {אֵין} (en) «não há»: {אֵין אֱלֹהִים} (en elohim) «não há Deus», diz o insensato no Salmo 14. Com {לְ}, {אֵין לִי} (en li) é «não tenho».
+
+## Particípios
+
+{אֵין} nega também o particípio. O sujeito vira muitas vezes um sufixo: {אֵינֶנּוּ} (enennu) «ele não está», {אֵינֶנִּי} (enenni) «eu não».
+
+## Infinitivos e receio
+
+O infinitivo construto se nega com {לְבִלְתִּי} (levilti) «para não». E {פֶּן} (pen) quer dizer «para que não», quando se teme algo: {פֶּן־תְּמֻתוּן} (pen temutun) «para que não morrais».
+>
+<en
+Hebrew chooses its word for "not" according to what is being denied.
+
+## Facts: לֹא
+
+{לֹא} (lo) negates the verb in the qatal and the yiqtol: {לֹא יָדַע} (lo yadaʿ) "he did not know". It can also negate an adjective: {לֹא־טוֹב} (lo tov) "it is not good".
+
+## Requests: אַל
+
+{אַל} (al) goes with the short form of the yiqtol: {אַל־תִּירָא} (al tira) "do not fear".
+
+## Existence: אֵין
+
+{יֵשׁ} (yesh) means "there is". The opposite is {אֵין} (en) "there is not": {אֵין אֱלֹהִים} (en elohim) "there is no God", says the fool in Psalm 14. With {לְ}, {אֵין לִי} (en li) is "I do not have".
+
+## Participles
+
+{אֵין} also negates the participle. The subject often becomes a suffix: {אֵינֶנּוּ} (enennu) "he is not", {אֵינֶנִּי} (enenni) "I am not".
+
+## Infinitives and fear
+
+The construct infinitive is negated with {לְבִלְתִּי} (levilti) "so as not to". And {פֶּן} (pen) means "lest", when something is feared: {פֶּן־תְּמֻתוּן} (pen temutun) "lest you die".
+>
+<es
+El hebreo elige la palabra «no» según lo que se niega.
+
+## Hechos: לֹא
+
+{לֹא} (lo) niega el verbo en qatal y en yiqtol: {לֹא יָדַע} (lo yadaʿ) «no supo». También puede negar un adjetivo: {לֹא־טוֹב} (lo tov) «no es bueno».
+
+## Pedidos: אַל
+
+{אַל} (al) acompaña la forma corta del yiqtol: {אַל־תִּירָא} (al tira) «no temas».
+
+## Existencia: אֵין
+
+{יֵשׁ} (yesh) quiere decir «hay, existe». Lo contrario es {אֵין} (en) «no hay»: {אֵין אֱלֹהִים} (en elohim) «no hay Dios», dice el necio en el Salmo 14. Con {לְ}, {אֵין לִי} (en li) es «no tengo».
+
+## Participios
+
+{אֵין} niega también el participio. El sujeto se vuelve muchas veces un sufijo: {אֵינֶנּוּ} (enennu) «él no está», {אֵינֶנִּי} (enenni) «yo no».
+
+## Infinitivos y temor
+
+El infinitivo constructo se niega con {לְבִלְתִּי} (levilti) «para no». Y {פֶּן} (pen) quiere decir «no sea que», cuando se teme algo: {פֶּן־תְּמֻתוּן} (pen temutun) «no sea que muráis».
+>
+v לֹא: não | not, no | no
+v אַל: não (em pedidos) | not (in requests) | no (en pedidos)
+v אַיִן: nada, não existência | nothing, non-existence | nada, no existencia
+v אֵין=אַיִן: não há | there is not | no hay
+v יֵשׁ: há, existe | there is | hay, existe
+v בִּלְתִּי: não, exceto | not, except | no, excepto
+v פֶּן: para que não | lest | no sea que
+v לְבַד: só, à parte | alone, apart | solo, aparte
+v נָבָל: insensato | foolish, fool | necio, insensato
+r Verbo no qatal ou no yiqtol: {לֹא}. | Verb in the qatal or yiqtol: {לֹא}. | Verbo en qatal o en yiqtol: {לֹא}.
+r «Não há» e particípio: {אֵין}. | "There is not" and participles: {אֵין}. | «No hay» y participio: {אֵין}.
+r Pedido negativo: {אַל}. Infinitivo construto: {לְבִלְתִּי}. | Negative request: {אַל}. Construct infinitive: {לְבִלְתִּי}. | Pedido negativo: {אַל}. Infinitivo constructo: {לְבִלְתִּי}.
+n Uma só palavra para dizer que se foi | One word to say that he was gone | Una sola palabra para decir que ya no estaba :: Em Gênesis 5:24 se diz de Enoque {וְאֵינֶנּוּ} (veenennu) «e já não estava ali». É {אֵין} com o sufixo «ele»: uma só palavra faz a frase. | In Genesis 5:24 it is said of Enoch {וְאֵינֶנּוּ} (veenennu) "and he was no more". It is {אֵין} with the suffix "he": a single word makes the clause. | En Génesis 5:24 se dice de Enoc {וְאֵינֶנּוּ} (veenennu) «y ya no estaba». Es {אֵין} con el sufijo «él»: una sola palabra forma la oración.
+x לֹא־טוֹב הֱיוֹת הָאָדָם לְבַדּוֹ [GEN.2.18] :: lo tov heyot haadam levaddo :: Não é bom que o homem esteja só. | It is not good for the man to be alone. | No es bueno que el hombre esté solo.
+x אָמַר נָבָל בְּלִבּוֹ אֵין אֱלֹהִים [PSA.14.1] :: amar naval belibbo en elohim :: Disse o insensato no seu coração: Não há Deus. | The fool said in his heart: There is no God. | Dijo el necio en su corazón: No hay Dios.
+x אָכֵן יֵשׁ יְהוָה בַּמָּקוֹם הַזֶּה [GEN.28.16] :: akhen yesh Adonai bammaqom hazze :: Certamente o Senhor está neste lugar. | Surely the Lord is in this place. | Ciertamente el Señor está en este lugar.
+t Que «não» usar | Which "not" to use | Qué «no» usar
+h O que se nega | What is negated | Qué se niega || Palavra | Word | Palabra || Exemplo | Example | Ejemplo
+- um fato | a fact | un hecho || לֹא || לֹא יָדַע
+- um pedido | a request | un pedido || אַל || אַל־תִּירָא
+- a existência | existence | la existencia || אֵין || אֵין אֱלֹהִים
+- um infinitivo | an infinitive | un infinitivo || לְבִלְתִּי || לְבִלְתִּי סוּר
+? Qual é o contrário de {יֵשׁ}? | What is the opposite of {יֵשׁ}? | ¿Cuál es el contrario de {יֵשׁ}? :: אֵין ;; אַל ;; פֶּן :: {יֵשׁ} é «há», e {אֵין} é «não há». | {יֵשׁ} is "there is", and {אֵין} is "there is not". | {יֵשׁ} es «hay», y {אֵין} es «no hay».
+_ Complete com o «não» dos pedidos: ___ {תִּירָא} «não temas». | Fill in the "not" used in requests: ___ {תִּירָא} "do not fear". | Completa con el «no» de los pedidos: ___ {תִּירָא} «no temas». :: אַל :: Duas letras, e a primeira é alef. | Two letters, and the first is alef. | Dos letras, y la primera es alef. :: Um pedido do momento se nega com {אַל}. | A request of the moment is negated with {אַל}. | Un pedido del momento se niega con {אַל}.
+? Como se diz «ele não soube»? | How do you say "he did not know"? | ¿Cómo se dice «él no supo»? :: לֹא יָדַע ;; אַל יָדַע ;; אֵין יָדַע :: O verbo está no qatal e conta um fato: {לֹא}. | The verb is in the qatal and reports a fact: {לֹא}. | El verbo está en qatal y cuenta un hecho: {לֹא}.
+& Ligue o hebraico ao sentido. | Match the Hebrew with its meaning. | Une el hebreo con su sentido. :: אֵין לִי = não tenho | I do not have | no tengo ;; לֹא־טוֹב = não é bom | it is not good | no es bueno ;; אֵינֶנּוּ = ele não está | he is not | él no está ;; יֵשׁ לִי = tenho | I have | tengo :: {יֵשׁ} e {אֵין} com {לְ} exprimem posse ou falta. | {יֵשׁ} and {אֵין} with {לְ} express having or lacking. | {יֵשׁ} y {אֵין} con {לְ} expresan posesión o falta.
+
+# «Primeiro, segundo, terceiro» | "First, second, third" | «Primero, segundo, tercero»
+~ רִאשׁוֹן, שֵׁנִי, שְׁלִישִׁי
+@ num
+% GEN.1.8, GEN.1.13, EXO.12.2, ISA.44.6
+<pt
+Os ordinais dizem a posição numa sequência. Em hebraico são adjetivos: vêm depois do nome e concordam com ele.
+
+## Primeiro
+
+{רִאשׁוֹן} (rishon) «primeiro» vem de {רֹאשׁ} (rosh) «cabeça», e não do número «um». O contrário é {אַחֲרוֹן} (aḥaron) «último», da raiz de {אַחַר} (aḥar) «depois».
+
+## De segundo a décimo
+
+Formam-se do número com um {־ִי} no fim: {שֵׁנִי} (sheni) «segundo», {שְׁלִישִׁי} (shelishi) «terceiro», {רְבִיעִי} (reviʿi) «quarto». O feminino termina em {־ִית}: {שְׁלִישִׁית} (shelishit), {שְׁבִיעִית} (sheviʿit) «sétima».
+
+## Sem regra cruzada
+
+A troca de gênero que vimos de três a dez não acontece aqui. Nome masculino pede ordinal masculino: {יוֹם שְׁלִישִׁי} (yom shelishi) «terceiro dia». Nome feminino pede feminino: {הַשָּׁנָה הַשְּׁבִיעִית} (hashshana hashsheviʿit) «o sétimo ano».
+
+## Depois de dez
+
+Não há forma especial. Usa-se o número comum, e o contexto mostra que é ordem.
+
+## Uma vez mais
+
+O feminino {שֵׁנִית} (shenit) sozinho quer dizer «pela segunda vez».
+>
+<en
+Ordinals tell the position in a sequence. In Hebrew they are adjectives: they come after the noun and agree with it.
+
+## First
+
+{רִאשׁוֹן} (rishon) "first" comes from {רֹאשׁ} (rosh) "head", not from the number "one". The opposite is {אַחֲרוֹן} (aḥaron) "last", from the root of {אַחַר} (aḥar) "after".
+
+## From second to tenth
+
+They are formed from the number with {־ִי} at the end: {שֵׁנִי} (sheni) "second", {שְׁלִישִׁי} (shelishi) "third", {רְבִיעִי} (reviʿi) "fourth". The feminine ends in {־ִית}: {שְׁלִישִׁית} (shelishit), {שְׁבִיעִית} (sheviʿit) "seventh".
+
+## No crossing over
+
+The exchange of genders seen from three to ten does not happen here. A masculine noun calls for a masculine ordinal: {יוֹם שְׁלִישִׁי} (yom shelishi) "third day". A feminine noun calls for a feminine one: {הַשָּׁנָה הַשְּׁבִיעִית} (hashshana hashsheviʿit) "the seventh year".
+
+## After ten
+
+There is no special form. The ordinary number is used, and the context shows that it means order.
+
+## Once more
+
+The feminine {שֵׁנִית} (shenit) on its own means "a second time".
+>
+<es
+Los ordinales dicen la posición en una secuencia. En hebreo son adjetivos: van después del nombre y concuerdan con él.
+
+## Primero
+
+{רִאשׁוֹן} (rishon) «primero» viene de {רֹאשׁ} (rosh) «cabeza», y no del número «uno». Lo contrario es {אַחֲרוֹן} (aḥaron) «último», de la raíz de {אַחַר} (aḥar) «después».
+
+## De segundo a décimo
+
+Se forman del número con una {־ִי} al final: {שֵׁנִי} (sheni) «segundo», {שְׁלִישִׁי} (shelishi) «tercero», {רְבִיעִי} (reviʿi) «cuarto». El femenino termina en {־ִית}: {שְׁלִישִׁית} (shelishit), {שְׁבִיעִית} (sheviʿit) «séptima».
+
+## Sin regla cruzada
+
+El cambio de género que vimos de tres a diez no ocurre aquí. El nombre masculino pide ordinal masculino: {יוֹם שְׁלִישִׁי} (yom shelishi) «tercer día». El nombre femenino pide femenino: {הַשָּׁנָה הַשְּׁבִיעִית} (hashshana hashsheviʿit) «el séptimo año».
+
+## Después de diez
+
+No hay forma especial. Se usa el número común, y el contexto muestra que es orden.
+
+## Una vez más
+
+El femenino {שֵׁנִית} (shenit) solo quiere decir «por segunda vez».
+>
+v רִאשׁוֹן: primeiro | first | primero
+v שֵׁנִי: segundo | second | segundo
+v שְׁלִישִׁי: terceiro | third | tercero
+v רְבִיעִי: quarto | fourth | cuarto
+v חֲמִישִׁי: quinto | fifth | quinto
+v שִׁשִּׁי: sexto | sixth | sexto
+v שְׁבִיעִי: sétimo | seventh | séptimo
+v עֲשִׂירִי: décimo | tenth | décimo
+v אַחֲרוֹן: último | last | último
+r O ordinal é um adjetivo: vem depois do nome e concorda com ele. | The ordinal is an adjective: it comes after the noun and agrees with it. | El ordinal es un adjetivo: va después del nombre y concuerda con él.
+r Masculino em {־ִי}, feminino em {־ִית}, de «segundo» a «décimo». | Masculine in {־ִי}, feminine in {־ִית}, from "second" to "tenth". | Masculino en {־ִי}, femenino en {־ִית}, de «segundo» a «décimo».
+r Acima de dez, o número comum serve de ordinal. | Above ten, the ordinary number serves as an ordinal. | Por encima de diez, el número común sirve de ordinal.
+n O primeiro dia de Gênesis | The first day in Genesis | El primer día del Génesis :: Gênesis 1:5 diz {יוֹם אֶחָד} (yom eḥad) «um dia», com o número comum. A partir do segundo vêm os ordinais: {יוֹם שֵׁנִי} (yom sheni), {יוֹם שְׁלִישִׁי}. | Genesis 1:5 says {יוֹם אֶחָד} (yom eḥad) "one day", with the ordinary number. From the second on come the ordinals: {יוֹם שֵׁנִי} (yom sheni), {יוֹם שְׁלִישִׁי}. | Génesis 1:5 dice {יוֹם אֶחָד} (yom eḥad) «un día», con el número común. A partir del segundo vienen los ordinales: {יוֹם שֵׁנִי} (yom sheni), {יוֹם שְׁלִישִׁי}.
+x וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם שֵׁנִי [GEN.1.8] :: vayehi ʿerev vayehi voqer yom sheni :: E houve tarde e houve manhã, segundo dia. | And there was evening and there was morning, a second day. | Y hubo tarde y hubo mañana, segundo día.
+x רִאשׁוֹן הוּא לָכֶם לְחָדְשֵׁי הַשָּׁנָה [EXO.12.2] :: rishon hu lakhem leḥodshe hashshana :: Ele será para vós o primeiro dos meses do ano. | It is the first of the months of the year for you. | Él será para vosotros el primero de los meses del año.
+x אֲנִי רִאשׁוֹן וַאֲנִי אַחֲרוֹן [ISA.44.6] :: ani rishon vaani aḥaron :: Eu sou o primeiro e eu sou o último. | I am the first and I am the last. | Yo soy el primero y yo soy el último.
+t Número e ordinal | Number and ordinal | Número y ordinal
+h Valor | Value | Valor || Número, com feminino | Number, with feminine | Número, con femenino || Ordinal masc. || Ordinal fem.
+- 1 || אַחַת || רִאשׁוֹן || רִאשׁוֹנָה
+- 2 || שְׁתַּיִם || שֵׁנִי || שֵׁנִית
+- 3 || שָׁלֹשׁ || שְׁלִישִׁי || שְׁלִישִׁית
+- 4 || אַרְבַּע || רְבִיעִי || רְבִיעִית
+- 5 || חָמֵשׁ || חֲמִישִׁי || חֲמִישִׁית
+- 6 || שֵׁשׁ || שִׁשִּׁי || שִׁשִּׁית
+- 7 || שֶׁבַע || שְׁבִיעִי || שְׁבִיעִית
+- 8 || שְׁמֹנֶה || שְׁמִינִי || שְׁמִינִית
+- 9 || תֵּשַׁע || תְּשִׁיעִי || תְּשִׁיעִית
+- 10 || עֶשֶׂר || עֲשִׂירִי || עֲשִׂירִית
+? De que palavra vem {רִאשׁוֹן} «primeiro»? | Which word does {רִאשׁוֹן} "first" come from? | ¿De qué palabra viene {רִאשׁוֹן} «primero»? :: רֹאשׁ ;; אֶחָד ;; אִישׁ :: O primeiro é o que está à «cabeça». | The first is the one at the "head". | El primero es el que está a la «cabeza».
+_ Complete com «terceiro»: {יוֹם} ___ | Fill in "third": {יוֹם} ___ | Completa con «tercero»: {יוֹם} ___ :: שְׁלִישִׁי :: Vem da raiz de {שָׁלֹשׁ}. | It comes from the root of {שָׁלֹשׁ}. | Viene de la raíz de {שָׁלֹשׁ}. :: {יוֹם} é masculino, então o ordinal termina em {־ִי}. | {יוֹם} is masculine, so the ordinal ends in {־ִי}. | {יוֹם} es masculino, así que el ordinal termina en {־ִי}.
+? Como se diz «o sétimo ano»? | How do you say "the seventh year"? | ¿Cómo se dice «el séptimo año»? :: הַשָּׁנָה הַשְּׁבִיעִית ;; הַשָּׁנָה הַשְּׁבִיעִי ;; שֶׁבַע שָׁנִים :: {שָׁנָה} é feminino e pede {־ִית}; {שֶׁבַע שָׁנִים} é «sete anos». | {שָׁנָה} is feminine and calls for {־ִית}; {שֶׁבַע שָׁנִים} is "seven years". | {שָׁנָה} es femenino y pide {־ִית}; {שֶׁבַע שָׁנִים} es «siete años».
+& Ligue o número ao ordinal. | Match the number with the ordinal. | Une el número con el ordinal. :: שְׁנַיִם = שֵׁנִי ;; אַרְבַּע = רְבִיעִי ;; שֵׁשׁ = שִׁשִּׁי ;; עֶשֶׂר = עֲשִׂירִי :: Em {רְבִיעִי} o {א} de {אַרְבַּע} desaparece. | In {רְבִיעִי} the {א} of {אַרְבַּע} disappears. | En {רְבִיעִי} la {א} de {אַרְבַּע} desaparece.
+
+# As pequenas palavras que ligam | The small linking words | Las palabras pequeñas que unen
+~ כִּי, אִם, הִנֵּה, גַּם
+@ part
+% GEN.1.10, PSA.23.4, ISA.1.18, ISA.6.8
+<pt
+As partículas são palavras que em geral não mudam de forma. Elas mostram como uma frase se liga à outra.
+
+## כִּי
+
+{כִּי} (ki) tem vários usos. Pode ser «porque»: {כִּי־טוֹב יְהוָה} (ki tov Adonai) «porque o Senhor é bom». Depois de «ver» ou «saber» é «que»: {וַיַּרְא כִּי־טוֹב} (vayyar ki tov) «e viu que era bom». Também pode ser «quando».
+
+## אִם
+
+{אִם} (im) é «se»: {אִם־שָׁמוֹעַ תִּשְׁמְעוּ} (im shamoaʿ tishmeʿu) «se de fato ouvirdes». Juntas, {כִּי אִם} (ki im) querem dizer «mas sim», «senão».
+
+## הִנֵּה
+
+{הִנֵּה} (hinne) «eis» chama o olhar para algo que está ali. Com sufixo: {הִנְנִי} (hineni) «eis-me aqui», a resposta de Isaías.
+
+## Somar e limitar
+
+{גַּם} (gam) «também», {אַף} (af) «e ainda», {אַךְ} (akh) e {רַק} (raq) «somente», {אוֹ} (o) «ou».
+
+## נָא
+
+{נָא} (na) suaviza um pedido ou um convite: {לְכוּ־נָא} (lekhu na) «vinde, pois».
+>
+<en
+Particles are words that generally do not change form. They show how one sentence is linked to another.
+
+## כִּי
+
+{כִּי} (ki) has several uses. It can be "because, for": {כִּי־טוֹב יְהוָה} (ki tov Adonai) "for the Lord is good". After "see" or "know" it is "that": {וַיַּרְא כִּי־טוֹב} (vayyar ki tov) "and he saw that it was good". It can also be "when".
+
+## אִם
+
+{אִם} (im) is "if": {אִם־שָׁמוֹעַ תִּשְׁמְעוּ} (im shamoaʿ tishmeʿu) "if you will indeed listen". Together, {כִּי אִם} (ki im) mean "but rather", "except".
+
+## הִנֵּה
+
+{הִנֵּה} (hinne) "behold" draws the eye to something that is there. With a suffix: {הִנְנִי} (hineni) "here I am", the answer of Isaiah.
+
+## Adding and limiting
+
+{גַּם} (gam) "also", {אַף} (af) "and even", {אַךְ} (akh) and {רַק} (raq) "only", {אוֹ} (o) "or".
+
+## נָא
+
+{נָא} (na) softens a request or an invitation: {לְכוּ־נָא} (lekhu na) "come now".
+>
+<es
+Las partículas son palabras que en general no cambian de forma. Muestran cómo una oración se une a otra.
+
+## כִּי
+
+{כִּי} (ki) tiene varios usos. Puede ser «porque»: {כִּי־טוֹב יְהוָה} (ki tov Adonai) «porque el Señor es bueno». Después de «ver» o «saber» es «que»: {וַיַּרְא כִּי־טוֹב} (vayyar ki tov) «y vio que era bueno». También puede ser «cuando».
+
+## אִם
+
+{אִם} (im) es «si»: {אִם־שָׁמוֹעַ תִּשְׁמְעוּ} (im shamoaʿ tishmeʿu) «si de veras escucháis». Juntas, {כִּי אִם} (ki im) quieren decir «sino», «excepto».
+
+## הִנֵּה
+
+{הִנֵּה} (hinne) «he aquí» dirige la mirada a algo que está ahí. Con sufijo: {הִנְנִי} (hineni) «heme aquí», la respuesta de Isaías.
+
+## Sumar y limitar
+
+{גַּם} (gam) «también», {אַף} (af) «y aun», {אַךְ} (akh) y {רַק} (raq) «solamente», {אוֹ} (o) «o».
+
+## נָא
+
+{נָא} (na) suaviza un pedido o una invitación: {לְכוּ־נָא} (lekhu na) «venid, pues».
+>
+v כִּי: porque, que, quando | because, that, when | porque, que, cuando
+v אִם: se | if | si
+v הִנֵּה: eis | behold, look | he aquí
+v גַּם: também | also | también
+v אַף: e ainda, até | and even | y aun, hasta
+v אַךְ: somente, mas | only, but | solamente, pero
+v רַק: somente | only | solamente
+v אוֹ: ou | or | o
+v נָא: pois, por favor | now, please | pues, por favor
+r {כִּי}: «porque», «que» ou «quando»; olhe o verbo anterior e o contexto. | {כִּי}: "because", "that" or "when"; look at the verb before it and the context. | {כִּי}: «porque», «que» o «cuando»; mira el verbo anterior y el contexto.
+r {אִם} abre uma condição: «se». | {אִם} opens a condition: "if". | {אִם} abre una condición: «si».
+r {הִנֵּה} apresenta algo e pode levar sufixo: {הִנְנִי}. | {הִנֵּה} presents something and can take a suffix: {הִנְנִי}. | {הִנֵּה} presenta algo y puede llevar sufijo: {הִנְנִי}.
+n Um «e» que vale «mas» | An "and" that means "but" | Una «y» que vale «pero» :: {וְ} (ve) liga frases sem dizer de que modo. Conforme o contexto, traduz-se por «e», «mas», «então» ou «enquanto». | {וְ} (ve) links sentences without saying how. Depending on the context, it is translated "and", "but", "then" or "while". | {וְ} (ve) une oraciones sin decir de qué modo. Según el contexto, se traduce por «y», «pero», «entonces» o «mientras».
+x וַיַּרְא אֱלֹהִים כִּי־טוֹב [GEN.1.10] :: vayyar elohim ki tov :: E Deus viu que era bom. | And God saw that it was good. | Y vio Dios que era bueno.
+x גַּם כִּי־אֵלֵךְ בְּגֵיא צַלְמָוֶת לֹא־אִירָא רָע [PSA.23.4] :: gam ki elekh bege tsalmavet lo ira raʿ :: Ainda que eu ande pelo vale da sombra da morte, não temerei mal algum. | Even when I walk through the valley of the shadow of death, I will fear no evil. | Aunque ande por el valle de sombra de muerte, no temeré mal alguno.
+x אִם־יִהְיוּ חֲטָאֵיכֶם כַּשָּׁנִים כַּשֶּׁלֶג יַלְבִּינוּ [ISA.1.18] :: im yihyu ḥataekhem kashshanim kashsheleg yalbinu :: Se os vossos pecados forem como o escarlate, ficarão brancos como a neve. | If your sins are like scarlet, they will become white like snow. | Si vuestros pecados son como la grana, quedarán blancos como la nieve.
+x וָאֹמַר הִנְנִי שְׁלָחֵנִי [ISA.6.8] :: vaomar hineni shelaḥeni :: E eu disse: Eis-me aqui, envia-me. | And I said: Here I am, send me. | Y yo dije: Heme aquí, envíame.
+t Partículas e seu trabalho | Particles and their work | Partículas y su trabajo
+h Partícula | Particle | Partícula || Faz | It does | Qué hace || Sentido | Meaning | Sentido
+- כִּי || explica ou completa | explains or completes | explica o completa || porque, que | because, that | porque, que
+- אִם || põe uma condição | sets a condition | pone una condición || se | if | si
+- הִנֵּה || apresenta | presents | presenta || eis | behold | he aquí
+- גַּם || soma | adds | suma || também | also | también
+- רַק || limita | limits | limita || somente | only | solamente
+? Em {וַיַּרְא אֱלֹהִים כִּי־טוֹב}, como se traduz {כִּי}? | In {וַיַּרְא אֱלֹהִים כִּי־טוֹב}, how is {כִּי} translated? | En {וַיַּרְא אֱלֹהִים כִּי־טוֹב}, ¿cómo se traduce {כִּי}? :: que | that | que ;; se | if | si ;; ou | or | o :: Depois de «viu», {כִּי} introduz o que foi visto: «que era bom». | After "saw", {כִּי} introduces what was seen: "that it was good". | Después de «vio», {כִּי} introduce lo que se vio: «que era bueno».
+_ Escreva a partícula que quer dizer «se», de condição: ___ | Write the particle that means "if", for a condition: ___ | Escribe la partícula que quiere decir «si», de condición: ___ :: אִם :: Duas letras: alef e mem final. | Two letters: alef and final mem. | Dos letras: alef y mem final. :: {אִם} com «i» é «se»; com «e» longo, {אֵם} é «mãe». | {אִם} with "i" is "if"; with a long "e", {אֵם} is "mother". | {אִם} con «i» es «si»; con «e» larga, {אֵם} es «madre».
+? O que diz Isaías com {הִנְנִי}? | What does Isaiah say with {הִנְנִי}? | ¿Qué dice Isaías con {הִנְנִי}? :: eis-me aqui | here I am | heme aquí ;; envia-me | send me | envíame ;; quem irá? | who will go? | ¿quién irá? :: É {הִנֵּה} com o sufixo «eu»; {שְׁלָחֵנִי} (shelaḥeni) é que é «envia-me». | It is {הִנֵּה} with the "I" suffix; it is {שְׁלָחֵנִי} (shelaḥeni) that means "send me". | Es {הִנֵּה} con el sufijo «yo»; {שְׁלָחֵנִי} (shelaḥeni) es lo que significa «envíame».
+& Ligue a partícula ao sentido. | Match the particle with its meaning. | Une la partícula con su sentido. :: גַּם = também | also | también ;; אוֹ = ou | or | o ;; רַק = somente | only | solamente ;; הִנֵּה = eis | behold | he aquí :: Dessas quatro, {הִנֵּה} é a que recebe sufixos. | Of these four, {הִנֵּה} is the one that takes suffixes. | De estas cuatro, {הִנֵּה} es la que recibe sufijos.
+
+# A ordem da frase | The order of the sentence | El orden de la oración
+~ בָּרָא אֱלֹהִים; יְהוָה הוּא הָאֱלֹהִים
+@ frase
+% GEN.1.5, GEN.27.22, GEN.13.12, 1KI.18.39
+<pt
+Há dois tipos de frase em hebraico: a que tem verbo e a que não tem.
+
+## A frase com verbo
+
+O verbo costuma vir primeiro, depois o sujeito e o objeto: {בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם} (bara elohim et hashshamayim) «Deus criou os céus». O verbo já traz a pessoa em sua forma, e por isso o sujeito pode faltar: {וַיֹּאמֶר} (vayyomer) é «e ele disse».
+
+## Quando outra coisa vem primeiro
+
+Se o sujeito ou o objeto passa para a frente, há uma razão: destaque, contraste ou um assunto novo. Em Gênesis 13:12, {אַבְרָם יָשַׁב … וְלוֹט יָשַׁב} (avram yashav … velot yashav) põe Abrão e Ló frente a frente: «Abrão morou aqui, mas Ló morou ali».
+
+## A frase sem verbo
+
+Ela liga dois termos e em geral se traduz com «ser»: {הַקֹּל קוֹל יַעֲקֹב} (haqqol qol yaʿaqov) «a voz é voz de Jacó». Às vezes um pronome entra no meio: {יְהוָה הוּא הָאֱלֹהִים} (Adonai hu haelohim) «o Senhor, ele é Deus».
+
+## O tempo
+
+A frase sem verbo não diz o tempo. Para o passado ou o futuro pode-se usar {הָיָה} (haya).
+>
+<en
+There are two kinds of sentence in Hebrew: the one with a verb and the one without.
+
+## The sentence with a verb
+
+The verb usually comes first, then the subject and the object: {בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם} (bara elohim et hashshamayim) "God created the heavens". The verb already carries the person in its form, so the subject may be missing: {וַיֹּאמֶר} (vayyomer) is "and he said".
+
+## When something else comes first
+
+If the subject or the object moves to the front, there is a reason: emphasis, contrast or a new topic. In Genesis 13:12, {אַבְרָם יָשַׁב … וְלוֹט יָשַׁב} (avram yashav … velot yashav) sets Abram and Lot face to face: "Abram lived here, but Lot lived there".
+
+## The sentence without a verb
+
+It links two terms and is usually translated with "to be": {הַקֹּל קוֹל יַעֲקֹב} (haqqol qol yaʿaqov) "the voice is the voice of Jacob". Sometimes a pronoun comes in the middle: {יְהוָה הוּא הָאֱלֹהִים} (Adonai hu haelohim) "the Lord, he is God".
+
+## The time
+
+A sentence without a verb does not tell the time. For the past or the future one can use {הָיָה} (haya).
+>
+<es
+Hay dos tipos de oración en hebreo: la que tiene verbo y la que no lo tiene.
+
+## La oración con verbo
+
+El verbo suele ir primero, después el sujeto y el objeto: {בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם} (bara elohim et hashshamayim) «Dios creó los cielos». El verbo ya lleva la persona en su forma, y por eso el sujeto puede faltar: {וַיֹּאמֶר} (vayyomer) es «y él dijo».
+
+## Cuando otra cosa va primero
+
+Si el sujeto o el objeto pasa delante, hay una razón: énfasis, contraste o un tema nuevo. En Génesis 13:12, {אַבְרָם יָשַׁב … וְלוֹט יָשַׁב} (avram yashav … velot yashav) pone a Abram y a Lot frente a frente: «Abram habitó aquí, pero Lot habitó allí».
+
+## La oración sin verbo
+
+Une dos términos y en general se traduce con «ser»: {הַקֹּל קוֹל יַעֲקֹב} (haqqol qol yaʿaqov) «la voz es voz de Jacob». A veces entra un pronombre en medio: {יְהוָה הוּא הָאֱלֹהִים} (Adonai hu haelohim) «el Señor, él es Dios».
+
+## El tiempo
+
+La oración sin verbo no dice el tiempo. Para el pasado o el futuro se puede usar {הָיָה} (haya).
+>
+v קוֹל: voz, som | voice, sound | voz, sonido
+v יָשַׁב: sentar-se, morar | to sit, dwell | sentarse, habitar
+v קָרָא: chamar, ler | to call, read | llamar, leer
+v הֵם: eles | they | ellos
+v אֲנַחְנוּ: nós | we | nosotros
+v צֹאן: rebanho, ovelhas | flock, sheep | rebaño, ovejas
+v לֵב: coração | heart | corazón
+v פֶּה: boca | mouth | boca
+r Ordem mais comum com verbo: verbo, sujeito, objeto. | Most common order with a verb: verb, subject, object. | Orden más común con verbo: verbo, sujeto, objeto.
+r Sujeito ou objeto antes do verbo: procure destaque, contraste ou assunto novo. | Subject or object before the verb: look for emphasis, contrast or a new topic. | Sujeto u objeto antes del verbo: busca énfasis, contraste o tema nuevo.
+r Frase sem verbo: traduza em geral com «é», «são», «era», conforme o contexto. | Sentence without a verb: usually translate with "is", "are", "was", according to context. | Oración sin verbo: traduce en general con «es», «son», «era», según el contexto.
+n Chamar de quê? | Calling it what? | ¿Llamarlo cómo? :: Com {קָרָא} (qara), «chamar», quem recebe o nome vem com {לְ}: {וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם} (vayyiqra elohim laor yom) é «e Deus chamou à luz dia». | With {קָרָא} (qara), "to call", the one who receives the name comes with {לְ}: {וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם} (vayyiqra elohim laor yom) is "and God called the light day". | Con {קָרָא} (qara), «llamar», quien recibe el nombre va con {לְ}: {וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם} (vayyiqra elohim laor yom) es «y Dios llamó a la luz día».
+x וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם וְלַחֹשֶׁךְ קָרָא לָיְלָה [GEN.1.5] :: vayyiqra elohim laor yom velaḥoshekh qara layela :: E Deus chamou à luz dia, e à escuridão chamou noite. | And God called the light day, and the darkness he called night. | Y Dios llamó a la luz día, y a la oscuridad llamó noche.
+x הַקֹּל קוֹל יַעֲקֹב [GEN.27.22] :: haqqol qol yaʿaqov :: A voz é a voz de Jacó. | The voice is the voice of Jacob. | La voz es la voz de Jacob.
+x אַבְרָם יָשַׁב בְּאֶרֶץ־כְּנָעַן וְלוֹט יָשַׁב בְּעָרֵי הַכִּכָּר [GEN.13.12] :: avram yashav beerets kenaʿan velot yashav beʿare hakkikkar :: Abrão morou na terra de Canaã, e Ló morou nas cidades da planície. | Abram lived in the land of Canaan, and Lot lived in the cities of the plain. | Abram habitó en la tierra de Canaán, y Lot habitó en las ciudades de la llanura.
+x יְהוָה הוּא הָאֱלֹהִים [1KI.18.39] :: Adonai hu haelohim :: O Senhor, ele é Deus. | The Lord, he is God. | El Señor, él es Dios.
+t Dois tipos de frase | Two kinds of sentence | Dos tipos de oración
+h Tipo | Kind | Tipo || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
+- com verbo | with a verb | con verbo || בָּרָא אֱלֹהִים || Deus criou | God created | Dios creó
+- sem verbo, nome + nome | no verb, noun + noun | sin verbo, nombre + nombre || אַתָּה הָאִישׁ || tu és o homem | you are the man | tú eres el hombre
+- sem verbo, nome + adjetivo | no verb, noun + adjective | sin verbo, nombre + adjetivo || הָאִישׁ טוֹב || o homem é bom | the man is good | el hombre es bueno
+- com pronome no meio | with a pronoun in the middle | con pronombre en medio || יְהוָה הוּא הָאֱלֹהִים || o Senhor, ele é Deus | the Lord, he is God | el Señor, él es Dios
+? Em Gênesis 1:5, por que {לַחֹשֶׁךְ} vem antes de {קָרָא}? | In Genesis 1:5, why does {לַחֹשֶׁךְ} come before {קָרָא}? | En Génesis 1:5, ¿por qué {לַחֹשֶׁךְ} va antes de {קָרָא}? :: para contrastar com a luz | to contrast it with the light | para contrastar con la luz ;; porque é o sujeito | because it is the subject | porque es el sujeto ;; porque é uma pergunta | because it is a question | porque es una pregunta :: A frase opõe luz e escuridão, dia e noite; o sujeito continua sendo Deus. | The sentence sets light against darkness, day against night; the subject is still God. | La oración opone luz y oscuridad, día y noche; el sujeto sigue siendo Dios.
+_ Complete com o pronome «ele»: {יְהוָה} ___ {הָאֱלֹהִים} | Fill in the pronoun "he": {יְהוָה} ___ {הָאֱלֹהִים} | Completa con el pronombre «él»: {יְהוָה} ___ {הָאֱלֹהִים} :: הוּא :: Três letras, entre os dois termos da frase. | Three letters, between the two terms of the sentence. | Tres letras, entre los dos términos de la oración. :: O pronome retoma o sujeito e o liga ao outro termo. | The pronoun picks up the subject and links it to the other term. | El pronombre retoma el sujeto y lo une al otro término.
+? Qual destas frases não tem verbo? | Which of these sentences has no verb? | ¿Cuál de estas oraciones no tiene verbo? :: אַתָּה הָאִישׁ ;; בָּרָא אֱלֹהִים ;; וַיֵּלֶךְ אַבְרָם :: «Tu és o homem»: um pronome e um nome, sem verbo «ser». | "You are the man": a pronoun and a noun, with no verb "to be". | «Tú eres el hombre»: un pronombre y un nombre, sin verbo «ser».
+& Ligue a frase ao sentido. | Match the sentence with its meaning. | Une la oración con su sentido. :: וַיֵּלֶךְ אַבְרָם = e Abrão foi | and Abram went | y Abram fue ;; הָאִישׁ טוֹב = o homem é bom | the man is good | el hombre es bueno ;; אֲנִי יְהוָה = eu sou o Senhor | I am the Lord | yo soy el Señor ;; בָּרָא אֱלֹהִים = Deus criou | God created | Dios creó :: Com verbo, o sujeito vem depois dele; sem verbo, os termos ficam lado a lado. | With a verb, the subject comes after it; without one, the terms stand side by side. | Con verbo, el sujeto va después; sin verbo, los términos quedan uno al lado del otro.
+
+# Leitura final: Salmo 121 | Final reading: Psalm 121 | Lectura final: Salmo 121
+~ אֶשָּׂא עֵינַי אֶל־הֶהָרִים
+@ fim
+% PSA.121.1-8
+<pt
+Neste salmo quase tudo já é conhecido. Uma raiz volta seis vezes: {שׁמר} «guardar».
+
+## Versículos 1 e 2
+
+{אֶשָּׂא} (essa) «levanto» é o yiqtol de «eu» de {נָשָׂא} (nasa); o {נ} se fundiu no {שּׂ}. {מֵאַיִן} (meayin) «de onde» junta {מִן} e uma palavra de pergunta. {עֶזְרִי} (ʿezri) é «meu auxílio». {עֹשֵׂה שָׁמַיִם וָאָרֶץ} (ʿose shamayim vaarets) «aquele que fez céus e terra» é um particípio no construto.
+
+## Versículos 3 e 4
+
+{אַל־יִתֵּן} (al yitten) «que ele não deixe», ao pé da letra «não dê», usa o «não» dos desejos. Logo depois vem a certeza, com {לֹא}: {לֹא־יָנוּם וְלֹא יִישָׁן} (lo yanum velo yishan) «não cochila nem dorme».
+
+## Versículos 5 e 6
+
+{שֹׁמְרֶךָ} (shomerekha) «teu guarda» é particípio com sufixo. {יַכֶּכָּה} (yakkekka) «te ferirá» é Hifil de {הִכָּה} (hikka) «ferir», com o sufixo «te».
+
+## Versículos 7 e 8
+
+{יִשְׁמָרְךָ} (yishmorkha) «te guardará» e {יִשְׁמֹר} (yishmor) «guardará» são yiqtol. {צֵאתְךָ וּבוֹאֶךָ} (tsetekha uvoekha) «teu sair e teu entrar» são dois infinitivos com sufixo.
+>
+<en
+In this psalm almost everything is already familiar. One root returns six times: {שׁמר} "to keep".
+
+## Verses 1 and 2
+
+{אֶשָּׂא} (essa) "I lift up" is the "I" form of the yiqtol of {נָשָׂא} (nasa); the {נ} has merged into the {שּׂ}. {מֵאַיִן} (meayin) "from where" joins {מִן} and a question word. {עֶזְרִי} (ʿezri) is "my help". {עֹשֵׂה שָׁמַיִם וָאָרֶץ} (ʿose shamayim vaarets) "maker of heaven and earth" is a participle in the construct.
+
+## Verses 3 and 4
+
+{אַל־יִתֵּן} (al yitten) "may he not let", literally "may he not give", uses the "not" of wishes. Right after comes certainty, with {לֹא}: {לֹא־יָנוּם וְלֹא יִישָׁן} (lo yanum velo yishan) "he neither slumbers nor sleeps".
+
+## Verses 5 and 6
+
+{שֹׁמְרֶךָ} (shomerekha) "your keeper" is a participle with a suffix. {יַכֶּכָּה} (yakkekka) "will strike you" is Hifil, from {הִכָּה} (hikka) "to strike", with the suffix "you".
+
+## Verses 7 and 8
+
+{יִשְׁמָרְךָ} (yishmorkha) "he will keep you" and {יִשְׁמֹר} (yishmor) "he will keep" are yiqtol. {צֵאתְךָ וּבוֹאֶךָ} (tsetekha uvoekha) "your going out and your coming in" are two infinitives with suffixes.
+>
+<es
+En este salmo casi todo ya es conocido. Una raíz vuelve seis veces: {שׁמר} «guardar».
+
+## Versículos 1 y 2
+
+{אֶשָּׂא} (essa) «levanto» es el yiqtol de «yo» de {נָשָׂא} (nasa); la {נ} se fundió en la {שּׂ}. {מֵאַיִן} (meayin) «de dónde» une {מִן} y una palabra de pregunta. {עֶזְרִי} (ʿezri) es «mi auxilio». {עֹשֵׂה שָׁמַיִם וָאָרֶץ} (ʿose shamayim vaarets) «el que hizo cielos y tierra» es un participio en constructo.
+
+## Versículos 3 y 4
+
+{אַל־יִתֵּן} (al yitten) «que él no deje», literalmente «no dé», usa el «no» de los deseos. Enseguida viene la certeza, con {לֹא}: {לֹא־יָנוּם וְלֹא יִישָׁן} (lo yanum velo yishan) «no se adormece ni duerme».
+
+## Versículos 5 y 6
+
+{שֹׁמְרֶךָ} (shomerekha) «tu guardián» es participio con sufijo. {יַכֶּכָּה} (yakkekka) «te herirá» es Hifil de {הִכָּה} (hikka) «herir», con el sufijo «te».
+
+## Versículos 7 y 8
+
+{יִשְׁמָרְךָ} (yishmorkha) «te guardará» y {יִשְׁמֹר} (yishmor) «guardará» son yiqtol. {צֵאתְךָ וּבוֹאֶךָ} (tsetekha uvoekha) «tu salir y tu entrar» son dos infinitivos con sufijo.
+>
+v נָשָׂא: levantar, carregar | to lift, carry | levantar, llevar
+v עֵזֶר: auxílio | help | auxilio
+v נוּם: cochilar | to slumber | adormecerse
+v יָשֵׁן: dormir | to sleep | dormir
+v צֵל: sombra | shade, shadow | sombra
+v יָמִין: mão direita, lado direito | right hand, right side | mano derecha, lado derecho
+v שֶׁמֶשׁ: sol | sun | sol
+v יָרֵחַ: lua | moon | luna
+v הִכָּה: ferir, bater | to strike | herir, golpear
+v עוֹלָם: eternidade | eternity | eternidad
+r A mesma raiz em formas diferentes: {שֹׁמְרֶךָ} «teu guarda», {יִשְׁמֹר} «guardará». | The same root in different forms: {שֹׁמְרֶךָ} "your keeper", {יִשְׁמֹר} "he will keep". | La misma raíz en formas distintas: {שֹׁמְרֶךָ} «tu guardián», {יִשְׁמֹר} «guardará».
+r {אַל} para o desejo no versículo 3, {לֹא} para a certeza no versículo 4. | {אַל} for the wish in verse 3, {לֹא} for the certainty in verse 4. | {אַל} para el deseo en el versículo 3, {לֹא} para la certeza en el versículo 4.
+r O infinitivo com sufixo diz quem age: {צֵאתְךָ} «teu sair». | An infinitive with a suffix tells who acts: {צֵאתְךָ} "your going out". | El infinitivo con sufijo dice quién actúa: {צֵאתְךָ} «tu salir».
+n Os cânticos das subidas | The songs of ascents | Los cánticos de las subidas :: O título {שִׁיר לַמַּעֲלוֹת} (shir lammaʿalot) «cântico para as subidas» abre este salmo. Quinze salmos, do 120 ao 134, têm um título desse tipo. Muitos os ligam às viagens a Jerusalém para as festas. | The title {שִׁיר לַמַּעֲלוֹת} (shir lammaʿalot) "a song for the ascents" opens this psalm. Fifteen psalms, from 120 to 134, have a title of this kind. Many connect them with the journeys to Jerusalem for the feasts. | El título {שִׁיר לַמַּעֲלוֹת} (shir lammaʿalot) «cántico para las subidas» abre este salmo. Quince salmos, del 120 al 134, llevan un título de este tipo. Muchos los relacionan con los viajes a Jerusalén para las fiestas.
+x אֶשָּׂא עֵינַי אֶל־הֶהָרִים מֵאַיִן יָבֹא עֶזְרִי [PSA.121.1] :: essa ʿenay el heharim meayin yavo ʿezri :: Levanto os meus olhos para os montes: de onde virá o meu auxílio? | I lift up my eyes to the mountains: from where will my help come? | Levanto mis ojos a los montes: ¿de dónde vendrá mi auxilio?
+x עֶזְרִי מֵעִם יְהוָה עֹשֵׂה שָׁמַיִם וָאָרֶץ [PSA.121.2] :: ʿezri meʿim Adonai ʿose shamayim vaarets :: O meu auxílio vem do Senhor, que fez céus e terra. | My help is from the Lord, maker of heaven and earth. | Mi auxilio viene del Señor, que hizo cielos y tierra.
+x יְהוָה שֹׁמְרֶךָ יְהוָה צִלְּךָ [PSA.121.5] :: Adonai shomerekha Adonai tsillekha :: O Senhor é o teu guarda, o Senhor é a tua sombra. | The Lord is your keeper, the Lord is your shade. | El Señor es tu guardián, el Señor es tu sombra.
+x יְהוָה יִשְׁמָר־צֵאתְךָ וּבוֹאֶךָ מֵעַתָּה וְעַד־עוֹלָם [PSA.121.8] :: Adonai yishmor tsetekha uvoekha meʿatta veʿad ʿolam :: O Senhor guardará a tua saída e a tua entrada, desde agora e para sempre. | The Lord will keep your going out and your coming in, from now and forever. | El Señor guardará tu salida y tu entrada, desde ahora y para siempre.
+t A raiz de «guardar» no salmo | The root "to keep" in the psalm | La raíz de «guardar» en el salmo
+h Versículo | Verse | Versículo || Forma | Form | Forma || Que é | What it is | Qué es
+- 3 || שֹׁמְרֶךָ || particípio + «teu» | participle + "your" | participio + «tu»
+- 4 || שׁוֹמֵר || particípio | participle | participio
+- 5 || שֹׁמְרֶךָ || particípio + «teu» | participle + "your" | participio + «tu»
+- 7 || יִשְׁמָרְךָ || yiqtol + «te» | yiqtol + "you" | yiqtol + «te»
+- 7 || יִשְׁמֹר || yiqtol
+- 8 || יִשְׁמָר־ || yiqtol
+? Que diferença há entre {שֹׁמְרֶךָ} e {יִשְׁמָרְךָ}? | What is the difference between {שֹׁמְרֶךָ} and {יִשְׁמָרְךָ}? | ¿Qué diferencia hay entre {שֹׁמְרֶךָ} y {יִשְׁמָרְךָ}? :: «teu guarda» e «te guardará» | "your keeper" and "he will keep you" | «tu guardián» y «te guardará» ;; «meu guarda» e «me guardará» | "my keeper" and "he will keep me" | «mi guardián» y «me guardará» ;; nenhuma, são a mesma forma | none, they are the same form | ninguna, son la misma forma :: A primeira é um particípio usado como nome; a segunda é um yiqtol, com o prefixo {י}. | The first is a participle used as a noun; the second is a yiqtol, with the prefix {י}. | La primera es un participio usado como nombre; la segunda es un yiqtol, con el prefijo {י}.
+_ Complete com «meu auxílio»: ___ {מֵעִם יְהוָה} | Fill in "my help": ___ {מֵעִם יְהוָה} | Completa con «mi auxilio»: ___ {מֵעִם יְהוָה} :: עֶזְרִי :: É {עֵזֶר} com o sufixo de «eu». | It is {עֵזֶר} with the "I" suffix. | Es {עֵזֶר} con el sufijo de «yo». :: O sufixo {־ִי} é «meu», e as vogais da palavra se ajustam. | The suffix {־ִי} is "my", and the vowels of the word adjust. | El sufijo {־ִי} es «mi», y las vocales de la palabra se ajustan.
+? Por que o versículo 3 diz {אַל־יִתֵּן} e não {לֹא יִתֵּן}? | Why does verse 3 say {אַל־יִתֵּן} and not {לֹא יִתֵּן}? | ¿Por qué el versículo 3 dice {אַל־יִתֵּן} y no {לֹא יִתֵּן}? :: porque exprime um desejo | because it expresses a wish | porque expresa un deseo ;; porque conta o passado | because it tells the past | porque cuenta el pasado ;; porque é uma pergunta | because it is a question | porque es una pregunta :: {אַל} acompanha pedidos e desejos: «que ele não deixe». | {אַל} goes with requests and wishes: "may he not let". | {אַל} acompaña pedidos y deseos: «que él no deje».
+& Ligue o hebraico ao sentido. | Match the Hebrew with its meaning. | Une el hebreo con su sentido. :: עֵינַי = meus olhos | my eyes | mis ojos ;; עֶזְרִי = meu auxílio | my help | mi auxilio ;; צִלְּךָ = tua sombra | your shade | tu sombra ;; אֶשָּׂא = levanto | I lift up | levanto :: Os sufixos dizem de quem é; o {א} na frente do verbo é «eu». | The suffixes tell whose it is; the {א} in front of the verb is "I". | Los sufijos dicen de quién es; la {א} delante del verbo es «yo».

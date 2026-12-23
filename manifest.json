@@ -26,11 +26,11 @@
       "id": "heb",
       "lang": "heb",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g5ef8755d",
+      "contentVersion": "1.0.0+gd465910c",
       "lessons": 31,
       "file": "courses/heb.json",
-      "bytes": 1181788,
-      "sha256": "4cbc0d0a7e76593e"
+      "bytes": 496458,
+      "sha256": "02760868599ae831"
     },
     {
       "id": "la",
@@ -146,11 +146,11 @@
       "id": "ja",
       "lang": "ja",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gbb1d31b4",
+      "contentVersion": "1.0.0+g28f1fddc",
       "lessons": 31,
       "file": "courses/ja.json",
-      "bytes": 1361776,
-      "sha256": "34cfb0caa5888804"
+      "bytes": 473449,
+      "sha256": "241fc78d7077190c"
     },
     {
       "id": "ko",

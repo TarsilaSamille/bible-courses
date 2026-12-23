@@ -1,0 +1,958 @@
+# Contar o que alguém disse | Telling what someone said | Contar lo que alguien dijo
+~ と言う (to iu), と思う (to omou)
+@ sint
+% GEN.1.3, JHN.14.6, MAT.9.9
+<pt
+Para citar, o japonês põe a partícula {と} (to) logo depois das palavras citadas, e então vem o verbo de dizer.
+
+## Palavras exatas
+
+A fala vai entre {「」}, que são as aspas japonesas: {「光あれ」と言われた} («Hikari are» to iwareta) «disse: haja luz». Primeiro a fala, depois {と}, depois o verbo.
+
+## O sentido, sem aspas
+
+{来ると言った} (kuru to itta) é «disse que vem» ou «disse que viria». O verbo de dentro fica na forma simples e no tempo em que a pessoa falou. Em português mudamos «vem» para «viria»; no japonês {来る} (kuru) não muda.
+
+## Pensar e chamar
+
+{と} serve também para o pensamento: {来ると思う} (kuru to omou) «acho que vem». E para nomes: {ヨハネと呼ぶ} (Yohane to yobu) «chamar de João».
+
+## Um costume da Bíblia
+
+Muitas vezes o verbo vem antes da fala: {イエスは言われた} (Iesu wa iwareta) e em seguida {「…」}. Se a frase não continua depois das aspas, o {と} não aparece.
+
+## Chamado
+
+{という} (to iu) antes de um nome é «chamado»: {マタイという人} (Matai to iu hito) «um homem chamado Mateus».
+>
+<en
+To quote, Japanese puts the particle {と} (to) right after the quoted words, and then comes the verb of saying.
+
+## Exact words
+
+Speech goes between {「」}, the Japanese quotation marks: {「光あれ」と言われた} ("Hikari are" to iwareta) "he said: let there be light". First the speech, then {と}, then the verb.
+
+## The meaning, without quotation marks
+
+{来ると言った} (kuru to itta) is "he said he is coming" or "he said he would come". The verb inside stays in the plain form and in the time in which the person spoke. English changes "is coming" to "would come"; in Japanese {来る} (kuru) does not change.
+
+## Thinking and calling
+
+{と} also serves for thoughts: {来ると思う} (kuru to omou) "I think he is coming". And for names: {ヨハネと呼ぶ} (Yohane to yobu) "to call him John".
+
+## A habit of the Bible
+
+Often the verb comes before the speech: {イエスは言われた} (Iesu wa iwareta) and then {「…」}. If the sentence does not go on after the quotation marks, {と} does not appear.
+
+## Called
+
+{という} (to iu) before a noun is "called": {マタイという人} (Matai to iu hito) "a man called Matthew".
+>
+<es
+Para citar, el japonés pone la partícula {と} (to) justo después de las palabras citadas, y luego viene el verbo de decir.
+
+## Palabras exactas
+
+Lo dicho va entre {「」}, que son las comillas japonesas: {「光あれ」と言われた} («Hikari are» to iwareta) «dijo: haya luz». Primero lo dicho, después {と}, después el verbo.
+
+## El sentido, sin comillas
+
+{来ると言った} (kuru to itta) es «dijo que viene» o «dijo que vendría». El verbo de dentro queda en la forma simple y en el tiempo en que la persona habló. En español cambiamos «viene» por «vendría»; en japonés {来る} (kuru) no cambia.
+
+## Pensar y llamar
+
+{と} sirve también para el pensamiento: {来ると思う} (kuru to omou) «creo que viene». Y para nombres: {ヨハネと呼ぶ} (Yohane to yobu) «llamarlo Juan».
+
+## Una costumbre de la Biblia
+
+Muchas veces el verbo va antes de lo dicho: {イエスは言われた} (Iesu wa iwareta) y enseguida {「…」}. Si la frase no continúa después de las comillas, {と} no aparece.
+
+## Llamado
+
+{という} (to iu) antes de un nombre es «llamado»: {マタイという人} (Matai to iu hito) «un hombre llamado Mateo».
+>
+v と: to, marca o que se cita | to, marks what is quoted | to, marca lo que se cita
+v 言う: iu, dizer | iu, to say | iu, decir
+v 思う: omou, pensar, achar | omou, to think | omou, pensar, creer
+v 答える: kotaeru, responder | kotaeru, to answer | kotaeru, responder
+v 聞く: kiku, ouvir, perguntar | kiku, to hear, to ask | kiku, oír, preguntar
+v 書く: kaku, escrever | kaku, to write | kaku, escribir
+v 従う: shitagau, seguir | shitagau, to follow | shitagau, seguir
+v 真理: shinri, verdade | shinri, truth | shinri, verdad
+r Fala + {と} (to) + verbo de dizer. | Speech + {と} (to) + verb of saying. | Lo dicho + {と} (to) + verbo de decir.
+r O verbo de dentro fica no tempo da fala original. | The verb inside stays in the time of the original words. | El verbo de dentro queda en el tiempo de las palabras originales.
+r Nome + {という} (to iu) + nome: «chamado». | Noun + {という} (to iu) + noun: "called". | Nombre + {という} (to iu) + nombre: «llamado».
+n {だ} (da) antes de {と} (to) | {だ} (da) before {と} (to) | {だ} (da) antes de {と} (to) :: Se a frase citada termina num nome, ela guarda o {だ} (da): {水だと思う} (mizu da to omou) «acho que é água». | If the quoted sentence ends in a noun, it keeps {だ} (da): {水だと思う} (mizu da to omou) "I think it is water". | Si la frase citada termina en un nombre, conserva {だ} (da): {水だと思う} (mizu da to omou) «creo que es agua».
+x 神は「光あれ」と言われた [GEN.1.3] :: Kami wa "Hikari are" to iwareta. :: Deus disse: «Haja luz». | God said, "Let there be light". | Dios dijo: «Haya luz».
+x イエスは彼に言われた、「わたしは道であり、真理であり、命である…」 [JHN.14.6] :: Iesu wa kare ni iwareta, "Watashi wa michi de ari, shinri de ari, inochi de aru…" :: Jesus lhe disse: «Eu sou o caminho, a verdade e a vida». | Jesus said to him, "I am the way, the truth and the life". | Jesús le dijo: «Yo soy el camino, la verdad y la vida».
+x マタイという人 [MAT.9.9] :: Matai to iu hito :: Um homem chamado Mateus. | A man called Matthew. | Un hombre llamado Mateo.
+t Verbos com と (to) | Verbs with と (to) | Verbos con と (to)
+h Expressão | Phrase | Expresión || Leitura | Reading | Lectura || Sentido | Meaning | Sentido
+- と言う || to iu || dizer que | to say that | decir que
+- と思う || to omou || achar que | to think that | creer que
+- と答える || to kotaeru || responder que | to answer that | responder que
+- と呼ぶ || to yobu || chamar de | to call | llamar
+- と書く || to kaku || escrever que | to write that | escribir que
+? Ontem João disse «vou vir». Como se conta isso? | Yesterday John said "I will come". How do you report it? | Ayer Juan dijo «vendré». ¿Cómo se cuenta eso? :: ヨハネは来ると言った (Yohane wa kuru to itta) ;; ヨハネは来たと言った (Yohane wa kita to itta) ;; ヨハネは来る言ったと (Yohane wa kuru itta to) :: O verbo citado fica no tempo da fala original: {来る} (kuru). Com {来た} (kita) seria «disse que veio». | The quoted verb stays in the time of the original words: {来る} (kuru). With {来た} (kita) it would be "he said he came". | El verbo citado queda en el tiempo de las palabras originales: {来る} (kuru). Con {来た} (kita) sería «dijo que vino».
+_ Deus disse «haja luz»: {「光あれ」} («Hikari are») ___ {言われた} (iwareta). Uma letra de hiragana. | God said "let there be light": {「光あれ」} ("Hikari are") ___ {言われた} (iwareta). One hiragana letter. | Dios dijo «haya luz»: {「光あれ」} («Hikari are») ___ {言われた} (iwareta). Una letra de hiragana. :: と :: É a partícula que fecha a citação. | It is the particle that closes the quotation. | Es la partícula que cierra la cita. :: {と} (to) vem logo depois da fala, antes do verbo de dizer. | {と} (to) comes right after the speech, before the verb of saying. | {と} (to) va justo después de lo dicho, antes del verbo de decir.
+? Como se diz «acho que é água»? | How do you say "I think it is water"? | ¿Cómo se dice «creo que es agua»? :: 水だと思う (mizu da to omou) ;; 水を思う (mizu o omou) ;; 水だ思うと (mizu da omou to) :: Primeiro o pensamento com {だ} (da), depois {と} (to), depois {思う} (omou). | First the thought with {だ} (da), then {と} (to), then {思う} (omou). | Primero el pensamiento con {だ} (da), después {と} (to), después {思う} (omou).
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: と言う (to iu) = dizer que | to say that | decir que ;; と思う (to omou) = achar que | to think that | creer que ;; と呼ぶ (to yobu) = chamar de | to call | llamar ;; と答える (to kotaeru) = responder que | to answer that | responder que :: Em todas, {と} (to) mostra onde termina o que se diz ou pensa. | In all of them, {と} (to) shows where the words or the thought end. | En todas, {と} (to) muestra dónde termina lo que se dice o se piensa.
+
+# A língua antiga na Bíblia | The old language in the Bible | La lengua antigua en la Biblia
+~ なり (nari), わが (waga), 愛せよ (aiseyo)
+@ leit
+% PSA.1.1, MAT.22.39, JHN.20.28
+<pt
+Até a primeira metade do século 20, muitos textos formais japoneses usavam uma língua escrita própria, o {文語} (bungo). As Bíblias modernas guardam restos dela.
+
+## Ler chinês em japonês
+
+Por séculos, textos cultos vieram em chinês. O leitor japonês os lia na ordem da sua própria língua, com marcas ao lado dos kanji. Esse método se liga ao {漢文} (kanbun), «texto chinês». Em chinês o verbo vem antes do objeto: {読書} (dokusho) tem «ler» e depois «livro». Em japonês fica {書を読む} (sho o yomu), com o verbo no fim.
+
+## Terminações antigas
+
+{なり} (nari) é o antigo {である} (de aru) «é». {ず} (zu) nega, como {ない} (nai): {歩まず} (ayumazu) «não anda». {せよ} (seyo) é a ordem de {する} (suru): {愛せよ} (aiseyo) «ama!».
+
+## Palavras antigas
+
+{わが} (waga) é «meu», como {わたしの} (watashi no): {わが神} (waga Kami) «meu Deus». {悪しき} (ashiki) é o antigo {悪い} (warui) «mau».
+
+## Por que ficaram
+
+O som antigo soa solene, e muitos leitores já conheciam essas frases de cor.
+>
+<en
+Until the first half of the 20th century, many formal Japanese texts used a written language of their own, {文語} (bungo). Modern Bibles keep traces of it.
+
+## Reading Chinese in Japanese
+
+For centuries, learned texts came in Chinese. The Japanese reader read them in the order of their own language, with marks beside the kanji. This method belongs to {漢文} (kanbun), "Chinese text". In Chinese the verb comes before the object: {読書} (dokusho) has "read" and then "book". In Japanese it becomes {書を読む} (sho o yomu), with the verb at the end.
+
+## Old endings
+
+{なり} (nari) is the old {である} (de aru) "is". {ず} (zu) negates, like {ない} (nai): {歩まず} (ayumazu) "does not walk". {せよ} (seyo) is the command of {する} (suru): {愛せよ} (aiseyo) "love!".
+
+## Old words
+
+{わが} (waga) is "my", like {わたしの} (watashi no): {わが神} (waga Kami) "my God". {悪しき} (ashiki) is the old {悪い} (warui) "bad, evil".
+
+## Why they stayed
+
+The old sound is solemn, and many readers already knew these sentences by heart.
+>
+<es
+Hasta la primera mitad del siglo 20, muchos textos formales japoneses usaban una lengua escrita propia, el {文語} (bungo). Las Biblias modernas guardan restos de ella.
+
+## Leer chino en japonés
+
+Durante siglos, los textos cultos llegaron en chino. El lector japonés los leía en el orden de su propia lengua, con marcas al lado de los kanji. Ese método se liga al {漢文} (kanbun), «texto chino». En chino el verbo va antes del objeto: {読書} (dokusho) tiene «leer» y después «libro». En japonés queda {書を読む} (sho o yomu), con el verbo al final.
+
+## Terminaciones antiguas
+
+{なり} (nari) es el antiguo {である} (de aru) «es». {ず} (zu) niega, como {ない} (nai): {歩まず} (ayumazu) «no anda». {せよ} (seyo) es la orden de {する} (suru): {愛せよ} (aiseyo) «¡ama!».
+
+## Palabras antiguas
+
+{わが} (waga) es «mi», como {わたしの} (watashi no): {わが神} (waga Kami) «mi Dios». {悪しき} (ashiki) es el antiguo {悪い} (warui) «malo».
+
+## Por qué quedaron
+
+El sonido antiguo es solemne, y muchos lectores ya sabían esas frases de memoria.
+>
+v 文語: bungo, língua literária antiga | bungo, old literary language | bungo, lengua literaria antigua
+v 漢文: kanbun, texto em chinês clássico | kanbun, text in classical Chinese | kanbun, texto en chino clásico
+v わが: waga, meu (literário) | waga, my (literary) | waga, mi (literario)
+v 悪い: warui, mau | warui, bad, evil | warui, malo
+v 歩む: ayumu, caminhar (literário) | ayumu, to walk (literary) | ayumu, caminar (literario)
+v 隣り人: tonaribito, próximo | tonaribito, neighbor | tonaribito, prójimo
+v 自分: jibun, si mesmo | jibun, oneself | jibun, uno mismo
+v 書: sho, escrito, livro (formal) | sho, writing, book (formal) | sho, escrito, libro (formal)
+r {なり} (nari) antigo: {である} (de aru) hoje. | Old {なり} (nari): {である} (de aru) today. | {なり} (nari) antiguo: {である} (de aru) hoy.
+r {ず} (zu) no fim do verbo nega. | {ず} (zu) at the end of a verb negates. | {ず} (zu) al final del verbo niega.
+r {せよ} (seyo) dá uma ordem. | {せよ} (seyo) gives a command. | {せよ} (seyo) da una orden.
+n João 1:1 na tradução de 1917 | John 1:1 in the 1917 translation | Juan 1:1 en la traducción de 1917 :: Ela diz {言は神なりき} (kotoba wa Kami nariki). O {き} (ki) final é o passado antigo: «a Palavra era Deus». A versão moderna diz {言は神であった} (kotoba wa Kami de atta). | It says {言は神なりき} (kotoba wa Kami nariki). The final {き} (ki) is the old past: "the Word was God". The modern version says {言は神であった} (kotoba wa Kami de atta). | Dice {言は神なりき} (kotoba wa Kami nariki). La {き} (ki) final es el pasado antiguo: «la Palabra era Dios». La versión moderna dice {言は神であった} (kotoba wa Kami de atta).
+x わが主よ、わが神よ [JHN.20.28] :: Waga Shu yo, waga Kami yo. :: Meu Senhor e meu Deus! | My Lord and my God! | ¡Señor mío y Dios mío!
+x 自分を愛するようにあなたの隣り人を愛せよ [MAT.22.39] :: Jibun o aisuru yō ni anata no tonaribito o aiseyo. :: Ama o teu próximo como a ti mesmo. | Love your neighbor as yourself. | Ama a tu prójimo como a ti mismo.
+x 悪しき者のはかりごとに歩まず [PSA.1.1] :: Ashiki mono no hakarigoto ni ayumazu. :: Não anda segundo os planos dos maus. | Does not walk in the plans of the wicked. | No anda según los planes de los malos.
+t Antigo e atual | Old and current | Antiguo y actual
+h Antigo | Old | Antiguo || Atual | Current | Actual || Sentido | Meaning | Sentido
+- なり (nari) || である (de aru) || é | is | es
+- 歩まず (ayumazu) || 歩まない (ayumanai) || não caminha | does not walk | no camina
+- 愛せよ (aiseyo) || 愛しなさい (aishinasai) || ama! | love! | ¡ama!
+- わが (waga) || わたしの (watashi no) || meu | my | mi
+- 悪しき (ashiki) || 悪い (warui) || mau | evil | malo
+? {歩まず} (ayumazu) quer dizer: | {歩まず} (ayumazu) means: | {歩まず} (ayumazu) quiere decir: :: não caminha | does not walk | no camina ;; caminha | walks | camina ;; caminha! | walk! | ¡camina! :: {ず} (zu) é a negativa antiga, igual em sentido a {ない} (nai). | {ず} (zu) is the old negative, with the same meaning as {ない} (nai). | {ず} (zu) es la negativa antigua, igual en sentido a {ない} (nai).
+_ Qual palavra de três letras de hiragana, nas Bíblias modernas, faz o papel do antigo {なり} (nari) «é»? {神は愛} (Kami wa ai) ___ | Which word of three hiragana letters does the work of the old {なり} (nari) "is" in modern Bibles? {神は愛} (Kami wa ai) ___ | ¿Qué palabra de tres letras de hiragana hace en las Biblias modernas el papel del antiguo {なり} (nari) «es»? {神は愛} (Kami wa ai) ___ :: である :: É a forma escrita do verbo «ser», no presente. | It is the written form of the verb "to be", in the present. | Es la forma escrita del verbo «ser», en presente. :: {神は愛である} (Kami wa ai de aru) é como se lê em 1 João 4:8. | {神は愛である} (Kami wa ai de aru) is how 1 John 4:8 reads. | {神は愛である} (Kami wa ai de aru) es como se lee en 1 Juan 4:8.
+? Ao ler um texto chinês em japonês, para onde vai o verbo? | When a Chinese text is read in Japanese, where does the verb go? | Al leer un texto chino en japonés, ¿adónde va el verbo? :: para depois do objeto | after the object | después del objeto ;; para o começo da frase | to the start of the sentence | al comienzo de la frase ;; não muda de lugar | it does not move | no cambia de lugar :: O chinês põe o verbo antes do objeto; o japonês o leva para o fim. | Chinese puts the verb before the object; Japanese takes it to the end. | El chino pone el verbo antes del objeto; el japonés lo lleva al final.
+& Ligue a forma antiga à atual. | Match the old form with the current one. | Une la forma antigua con la actual. :: なり (nari) = である (de aru) ;; わが (waga) = わたしの (watashi no) ;; 愛せよ (aiseyo) = 愛しなさい (aishinasai) ;; 悪しき (ashiki) = 悪い (warui) :: Cada par tem o mesmo sentido; muda a época e o tom. | Each pair has the same meaning; what changes is the period and the tone. | Cada pareja tiene el mismo sentido; cambian la época y el tono.
+
+# As Bíblias em japonês | Bibles in Japanese | Las Biblias en japonés
+~ 聖書 (seisho), 旧約 (kyūyaku), 新約 (shin'yaku)
+@ leit
+% JHN.1.1, 1JN.4.7
+<pt
+Quem abre uma Bíblia japonesa encontra uma de várias traduções. Saber qual é ajuda a entender o estilo.
+
+## A mais antiga ainda lida
+
+A Bíblia em {文語} (bungo), a língua literária, junta o Antigo Testamento de 1887 e o Novo Testamento revisto em 1917. O tom é solene.
+
+## A coloquial
+
+A {口語訳} (Kōgoyaku), «tradução coloquial», saiu completa em 1955. Coloquial aqui quer dizer língua moderna, não gíria. O estilo é o de texto escrito, com {である} (de aru).
+
+## As mais recentes
+
+A {新改訳} (Shinkaiyaku), «nova tradução revista», é de 1970, muito usada entre evangélicos, e foi revista a fundo em 2017. A {新共同訳} (Shin Kyōdōyaku), «nova tradução conjunta», de 1987, foi feita por católicos e protestantes. Sua sucessora saiu em 2018.
+
+## Como achar um versículo
+
+{章} (shō) é «capítulo» e {節} (setsu) é «versículo»: {三章十六節} (sanshō jūrokusetsu) «capítulo 3, versículo 16». O Evangelho de João se chama {ヨハネによる福音書} (Yohane ni yoru fukuinsho) «evangelho segundo João».
+>
+<en
+Whoever opens a Japanese Bible finds one of several translations. Knowing which one it is helps you understand the style.
+
+## The oldest one still read
+
+The Bible in {文語} (bungo), the literary language, brings together the Old Testament of 1887 and the New Testament revised in 1917. Its tone is solemn.
+
+## The colloquial one
+
+The {口語訳} (Kōgoyaku), "colloquial translation", came out complete in 1955. Colloquial here means modern language, not slang. The style is that of a written text, with {である} (de aru).
+
+## The more recent ones
+
+The {新改訳} (Shinkaiyaku), "new revised translation", is from 1970, is much used among evangelicals, and was thoroughly revised in 2017. The {新共同訳} (Shin Kyōdōyaku), "new joint translation", from 1987, was made by Catholics and Protestants. Its successor came out in 2018.
+
+## Finding a verse
+
+{章} (shō) is "chapter" and {節} (setsu) is "verse": {三章十六節} (sanshō jūrokusetsu) "chapter 3, verse 16". The Gospel of John is called {ヨハネによる福音書} (Yohane ni yoru fukuinsho) "gospel according to John".
+>
+<es
+Quien abre una Biblia japonesa encuentra una de varias traducciones. Saber cuál es ayuda a entender el estilo.
+
+## La más antigua que aún se lee
+
+La Biblia en {文語} (bungo), la lengua literaria, reúne el Antiguo Testamento de 1887 y el Nuevo Testamento revisado en 1917. Su tono es solemne.
+
+## La coloquial
+
+La {口語訳} (Kōgoyaku), «traducción coloquial», salió completa en 1955. Coloquial aquí quiere decir lengua moderna, no jerga. El estilo es el de un texto escrito, con {である} (de aru).
+
+## Las más recientes
+
+La {新改訳} (Shinkaiyaku), «nueva traducción revisada», es de 1970, muy usada entre evangélicos, y se revisó a fondo en 2017. La {新共同訳} (Shin Kyōdōyaku), «nueva traducción conjunta», de 1987, fue hecha por católicos y protestantes. Su sucesora salió en 2018.
+
+## Cómo hallar un versículo
+
+{章} (shō) es «capítulo» y {節} (setsu) es «versículo»: {三章十六節} (sanshō jūrokusetsu) «capítulo 3, versículo 16». El Evangelio de Juan se llama {ヨハネによる福音書} (Yohane ni yoru fukuinsho) «evangelio según Juan».
+>
+v 聖書: seisho, Bíblia | seisho, Bible | seisho, Biblia
+v 旧約: kyūyaku, Antigo Testamento | kyūyaku, Old Testament | kyūyaku, Antiguo Testamento
+v 新約: shin'yaku, Novo Testamento | shin'yaku, New Testament | shin'yaku, Nuevo Testamento
+v 訳: yaku, tradução | yaku, translation | yaku, traducción
+v 口語: kōgo, língua falada, moderna | kōgo, spoken, modern language | kōgo, lengua hablada, moderna
+v 章: shō, capítulo | shō, chapter | shō, capítulo
+v 節: setsu, versículo | setsu, verse | setsu, versículo
+v 福音書: fukuinsho, evangelho (livro) | fukuinsho, gospel (book) | fukuinsho, evangelio (libro)
+v 詩篇: shihen, Salmos | shihen, Psalms | shihen, Salmos
+r {旧} (kyū) é «antigo», {新} (shin) é «novo», {約} (yaku) é «aliança». | {旧} (kyū) is "old", {新} (shin) is "new", {約} (yaku) is "covenant". | {旧} (kyū) es «antiguo», {新} (shin) es «nuevo», {約} (yaku) es «alianza».
+r {訳} (yaku) no fim do título quer dizer «tradução». | {訳} (yaku) at the end of a title means "translation". | {訳} (yaku) al final del título quiere decir «traducción».
+r Número + {章} (shō), número + {節} (setsu). | Number + {章} (shō), number + {節} (setsu). | Número + {章} (shō), número + {節} (setsu).
+n Um kanji lido de outro modo | A kanji read in another way | Un kanji leído de otro modo :: Em João 1:1 o kanji {言} vem com a leitura {ことば} (kotoba) «palavra». A escrita comum é {言葉} (kotoba). | In John 1:1 the kanji {言} comes with the reading {ことば} (kotoba) "word". The usual spelling is {言葉} (kotoba). | En Juan 1:1 el kanji {言} viene con la lectura {ことば} (kotoba) «palabra». La escritura común es {言葉} (kotoba).
+x 初めに言があった。言は神と共にあった [JHN.1.1] :: Hajime ni kotoba ga atta. Kotoba wa Kami to tomo ni atta. :: No princípio havia a Palavra. A Palavra estava com Deus. | In the beginning there was the Word. The Word was with God. | En el principio existía la Palabra. La Palabra estaba con Dios.
+x 愛は、神から出たものなのである [1JN.4.7] :: Ai wa, Kami kara deta mono na no de aru. :: O amor é algo que vem de Deus. | Love is something that comes from God. | El amor es algo que viene de Dios.
+x ヨハネによる福音書三章十六節 :: Yohane ni yoru fukuinsho sanshō jūrokusetsu :: Evangelho segundo João, capítulo 3, versículo 16. | Gospel according to John, chapter 3, verse 16. | Evangelio según Juan, capítulo 3, versículo 16.
+t Quatro traduções | Four translations | Cuatro traducciones
+h Nome | Name | Nombre || Leitura | Reading | Lectura || Ano | Year | Año || Traço | Feature | Rasgo
+- 文語訳 || Bungoyaku || 1887, 1917 || língua literária | literary language | lengua literaria
+- 口語訳 || Kōgoyaku || 1955 || língua moderna, estilo escrito | modern language, written style | lengua moderna, estilo escrito
+- 新改訳 || Shinkaiyaku || 1970, 2017 || comum entre evangélicos | common among evangelicals | común entre evangélicos
+- 新共同訳 || Shin Kyōdōyaku || 1987 || católicos e protestantes | Catholics and Protestants | católicos y protestantes
+? O que quer dizer {口語訳} (Kōgoyaku)? | What does {口語訳} (Kōgoyaku) mean? | ¿Qué quiere decir {口語訳} (Kōgoyaku)? :: tradução coloquial | colloquial translation | traducción coloquial ;; tradução literária antiga | old literary translation | traducción literaria antigua ;; Novo Testamento | New Testament | Nuevo Testamento :: {口語} (kōgo) é a língua moderna e {訳} (yaku) é «tradução». | {口語} (kōgo) is the modern language and {訳} (yaku) is "translation". | {口語} (kōgo) es la lengua moderna y {訳} (yaku) es «traducción».
+_ Escreva «Bíblia» em dois kanji, lidos seisho: ___ | Write "Bible" in two kanji, read seisho: ___ | Escribe «Biblia» en dos kanji, leídos seisho: ___ :: 聖書 ;; せいしょ :: Em kanji: primeiro «santo», depois «escrito». | In kanji: first "holy", then "writing". | En kanji: primero «santo», después «escrito». :: {聖} (sei) é «santo» e {書} (sho) é «escrito»: {聖書} (seisho). | {聖} (sei) is "holy" and {書} (sho) is "writing": {聖書} (seisho). | {聖} (sei) es «santo» y {書} (sho) es «escrito»: {聖書} (seisho).
+? {三章十六節} (sanshō jūrokusetsu) é: | {三章十六節} (sanshō jūrokusetsu) is: | {三章十六節} (sanshō jūrokusetsu) es: :: capítulo 3, versículo 16 | chapter 3, verse 16 | capítulo 3, versículo 16 ;; capítulo 16, versículo 3 | chapter 16, verse 3 | capítulo 16, versículo 3 ;; capítulo 3, versículo 6 | chapter 3, verse 6 | capítulo 3, versículo 6 :: {章} (shō) marca o capítulo e {節} (setsu) o versículo. {十六} (jūroku) é dez e seis. | {章} (shō) marks the chapter and {節} (setsu) the verse. {十六} (jūroku) is ten and six. | {章} (shō) marca el capítulo y {節} (setsu) el versículo. {十六} (jūroku) es diez y seis.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 旧約 (kyūyaku) = Antigo Testamento | Old Testament | Antiguo Testamento ;; 新約 (shin'yaku) = Novo Testamento | New Testament | Nuevo Testamento ;; 章 (shō) = capítulo | chapter | capítulo ;; 節 (setsu) = versículo | verse | versículo :: O primeiro kanji separa os testamentos: {旧} (kyū) «antigo» e {新} (shin) «novo». | The first kanji tells the testaments apart: {旧} (kyū) "old" and {新} (shin) "new". | El primer kanji separa los testamentos: {旧} (kyū) «antiguo» y {新} (shin) «nuevo».
+
+# Leitura: Salmo 23 | Reading: Psalm 23 | Lectura: Salmo 23
+~ 主はわたしの牧者 (Shu wa watashi no bokusha)
+@ leit
+% PSA.23.1-6
+<pt
+Leia cada verso procurando primeiro o verbo do fim.
+
+## O pastor (v. 1)
+
+{主はわたしの牧者であって} (Shu wa watashi no bokusha de atte): {であって} é {である} (de aru) na forma em {て} (te), «é meu pastor e…». Depois vem {わたしには乏しいことがない} (watashi ni wa toboshii koto ga nai), ao pé da letra «para mim não há falta».
+
+## O cuidado (v. 2-3)
+
+{緑の牧場} (midori no makiba) é «pasto verde». {伏させ} (fusase) é causativa: ele me faz deitar. {伴われる} (tomonawareru) e {導かれる} (michibikareru) parecem passivas, mas quem age é o Senhor. É a forma de respeito: «ele me leva consigo», «ele me guia».
+
+## A virada (v. 4)
+
+Até aqui o salmo fala sobre o Senhor. No verso 4 passa a falar com ele: {あなたがわたしと共におられるからです} (anata ga watashi to tomo ni orareru kara desu) «porque tu estás comigo». O tom fica educado: {恐れません} (osoremasen) «não temo».
+
+## A mesa e a casa (v. 5-6)
+
+{わたしの杯はあふれます} (watashi no sakazuki wa afuremasu) «meu cálice transborda». O fim olha para a frente: {住むでしょう} (sumu deshō) «habitarei». {でしょう} é a forma educada de {であろう} (de arō).
+>
+<en
+Read each verse looking first for the verb at the end.
+
+## The shepherd (v. 1)
+
+{主はわたしの牧者であって} (Shu wa watashi no bokusha de atte): {であって} is {である} (de aru) in the {て} (te) form, "is my shepherd and…". Then comes {わたしには乏しいことがない} (watashi ni wa toboshii koto ga nai), literally "for me there is no lack".
+
+## The care (v. 2-3)
+
+{緑の牧場} (midori no makiba) is "green pasture". {伏させ} (fusase) is causative: he makes me lie down. {伴われる} (tomonawareru) and {導かれる} (michibikareru) look passive, but the Lord is the one who acts. It is the form of respect: "he takes me with him", "he leads me".
+
+## The turn (v. 4)
+
+Up to here the psalm speaks about the Lord. In verse 4 it begins to speak to him: {あなたがわたしと共におられるからです} (anata ga watashi to tomo ni orareru kara desu) "because you are with me". The tone becomes polite: {恐れません} (osoremasen) "I do not fear".
+
+## The table and the house (v. 5-6)
+
+{わたしの杯はあふれます} (watashi no sakazuki wa afuremasu) "my cup overflows". The end looks ahead: {住むでしょう} (sumu deshō) "I will live". {でしょう} is the polite form of {であろう} (de arō).
+>
+<es
+Lee cada verso buscando primero el verbo del final.
+
+## El pastor (v. 1)
+
+{主はわたしの牧者であって} (Shu wa watashi no bokusha de atte): {であって} es {である} (de aru) en la forma en {て} (te), «es mi pastor y…». Después viene {わたしには乏しいことがない} (watashi ni wa toboshii koto ga nai), literalmente «para mí no hay falta».
+
+## El cuidado (v. 2-3)
+
+{緑の牧場} (midori no makiba) es «pasto verde». {伏させ} (fusase) es causativa: él me hace recostar. {伴われる} (tomonawareru) y {導かれる} (michibikareru) parecen pasivas, pero quien actúa es el Señor. Es la forma de respeto: «él me lleva consigo», «él me guía».
+
+## El giro (v. 4)
+
+Hasta aquí el salmo habla sobre el Señor. En el verso 4 pasa a hablar con él: {あなたがわたしと共におられるからです} (anata ga watashi to tomo ni orareru kara desu) «porque tú estás conmigo». El tono se vuelve cortés: {恐れません} (osoremasen) «no temo».
+
+## La mesa y la casa (v. 5-6)
+
+{わたしの杯はあふれます} (watashi no sakazuki wa afuremasu) «mi copa rebosa». El final mira hacia delante: {住むでしょう} (sumu deshō) «habitaré». {でしょう} es la forma cortés de {であろう} (de arō).
+>
+v 牧者: bokusha, pastor | bokusha, shepherd | bokusha, pastor
+v 乏しい: toboshii, escasso | toboshii, scarce, lacking | toboshii, escaso
+v 緑: midori, verde | midori, green | midori, verde
+v 牧場: makiba, pasto | makiba, pasture | makiba, pasto
+v 魂: tamashii, alma | tamashii, soul | tamashii, alma
+v 谷: tani, vale | tani, valley | tani, valle
+v 恐れる: osoreru, temer | osoreru, to fear | osoreru, temer
+v 導く: michibiku, guiar | michibiku, to lead | michibiku, guiar
+v 杯: sakazuki, cálice | sakazuki, cup | sakazuki, copa
+v 住む: sumu, morar | sumu, to live (somewhere) | sumu, habitar
+r Veja quem age: passiva e respeito têm a mesma terminação. | Look at who acts: passive and respect have the same ending. | Mira quién actúa: pasiva y respeto tienen la misma terminación.
+r {から} (kara) no fim da frase é «porque». | {から} (kara) at the end of a clause is "because". | {から} (kara) al final de la frase es «porque».
+r {でしょう} (deshō) é o {であろう} (de arō) educado. | {でしょう} (deshō) is the polite {であろう} (de arō). | {でしょう} (deshō) es el {であろう} (de arō) cortés.
+n Outra leitura do mesmo kanji | Another reading of the same kanji | Otra lectura del mismo kanji :: {牧場} se lê {まきば} (makiba) no salmo, com leitura kun. Para a fazenda de criação de hoje é comum a leitura on, {ぼくじょう} (bokujō). | {牧場} is read {まきば} (makiba) in the psalm, a kun reading. For a stock farm today the on reading is common, {ぼくじょう} (bokujō). | {牧場} se lee {まきば} (makiba) en el salmo, con lectura kun. Para la granja de ganado de hoy es común la lectura on, {ぼくじょう} (bokujō).
+x 主はわたしの牧者であって、わたしには乏しいことがない [PSA.23.1] :: Shu wa watashi no bokusha de atte, watashi ni wa toboshii koto ga nai. :: O Senhor é meu pastor, e nada me falta. | The Lord is my shepherd, and I lack nothing. | El Señor es mi pastor, y nada me falta.
+x 主はわたしを緑の牧場に伏させ、いこいのみぎわに伴われる [PSA.23.2] :: Shu wa watashi o midori no makiba ni fusase, ikoi no migiwa ni tomonawareru. :: O Senhor me faz deitar em pasto verde e me leva consigo à beira das águas de descanso. | The Lord makes me lie down in a green pasture and takes me with him to the water's edge, a place of rest. | El Señor me hace recostar en pasto verde y me lleva consigo a la orilla del agua, lugar de descanso.
+x わざわいを恐れません。あなたがわたしと共におられるからです [PSA.23.4] :: Wazawai o osoremasen. Anata ga watashi to tomo ni orareru kara desu. :: Não temo mal algum, porque tu estás comigo. | I do not fear any harm, because you are with me. | No temo ningún mal, porque tú estás conmigo.
+x わたしはとこしえに主の宮に住むでしょう [PSA.23.6] :: Watashi wa tokoshie ni Shu no miya ni sumu deshō. :: Habitarei para sempre na casa do Senhor. | I will live forever in the house of the Lord. | Habitaré para siempre en la casa del Señor.
+t Os verbos do salmo | The verbs of the psalm | Los verbos del salmo
+h Verso | Verse | Verso || Forma | Form | Forma || Base || O que é | What it is | Qué es
+- 2 || 伏させ (fusase) || 伏す (fusu) || causativa | causative | causativa
+- 2 || 伴われる (tomonawareru) || 伴う (tomonau) || respeito | respect | respeto
+- 3 || 導かれる (michibikareru) || 導く (michibiku) || respeito | respect | respeto
+- 4 || 恐れません (osoremasen) || 恐れる (osoreru) || negativa educada | polite negative | negativa cortés
+- 5 || あふれます (afuremasu) || あふれる (afureru) || educada | polite | cortés
+? No verso 3, {導かれる} (michibikareru) quer dizer: | In verse 3, {導かれる} (michibikareru) means: | En el verso 3, {導かれる} (michibikareru) quiere decir: :: ele guia, dito com respeito | he leads, said with respect | él guía, dicho con respeto ;; ele é guiado por mim | he is led by me | él es guiado por mí ;; ele não guia | he does not lead | él no guía :: Quem age é {主} (Shu) «o Senhor», e {わたしを} (watashi o) recebe a ação. A terminação mostra honra. | The one who acts is {主} (Shu) "the Lord", and {わたしを} (watashi o) receives the action. The ending shows honor. | Quien actúa es {主} (Shu) «el Señor», y {わたしを} (watashi o) recibe la acción. La terminación muestra honra.
+_ «Porque tu estás comigo»: {あなたがわたしと共におられる} (anata ga watashi to tomo ni orareru) ___ {です} (desu). Duas letras de hiragana. | "Because you are with me": {あなたがわたしと共におられる} (anata ga watashi to tomo ni orareru) ___ {です} (desu). Two hiragana letters. | «Porque tú estás conmigo»: {あなたがわたしと共におられる} (anata ga watashi to tomo ni orareru) ___ {です} (desu). Dos letras de hiragana. :: から :: É a palavra que dá o motivo. | It is the word that gives the reason. | Es la palabra que da el motivo. :: {から} (kara) depois do verbo dá o motivo de não temer. | {から} (kara) after the verb gives the reason for not fearing. | {から} (kara) después del verbo da el motivo de no temer.
+? O que muda no verso 4? | What changes in verse 4? | ¿Qué cambia en el verso 4? :: o salmo passa a falar com o Senhor | the psalm begins to speak to the Lord | el salmo pasa a hablar con el Señor ;; o Senhor começa a falar | the Lord begins to speak | el Señor empieza a hablar ;; o salmo passa a falar com as ovelhas | the psalm begins to speak to the sheep | el salmo pasa a hablar con las ovejas :: Aparece {あなた} (anata) «tu», dito ao Senhor. | {あなた} (anata) "you" appears, said to the Lord. | Aparece {あなた} (anata) «tú», dicho al Señor.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 牧者 (bokusha) = pastor | shepherd | pastor ;; 魂 (tamashii) = alma | soul | alma ;; 谷 (tani) = vale | valley | valle ;; 杯 (sakazuki) = cálice | cup | copa :: Aparecem nos versos 1, 3, 4 e 5, nessa ordem. | They appear in verses 1, 3, 4 and 5, in that order. | Aparecen en los versos 1, 3, 4 y 5, en ese orden.
+
+# は (wa) e が (ga) | は (wa) and が (ga) | は (wa) y が (ga)
+~ 言があった。言は… (kotoba ga atta. kotoba wa…)
+@ part
+% JHN.1.1, JHN.6.35, 1JN.4.10
+<pt
+As duas partículas podem ficar depois de quem faz a ação, mas dizem coisas diferentes.
+
+## {は} (wa): o assunto
+
+{は} apresenta aquilo de que se vai falar, em geral algo já conhecido. É como «quanto a». A informação nova vem depois dele: {神は愛である} (Kami wa ai de aru) «Deus é amor».
+
+## {が} (ga): quem é
+
+{が} aponta quem faz ou o que existe, muitas vezes como informação nova. Por isso a palavra de pergunta leva {が}: {だれが来ましたか} (dare ga kimashita ka) «quem veio?». A resposta também: {ヨハネが来ました} (Yohane ga kimashita) «João veio».
+
+## João 1:1 mostra os dois
+
+{初めに言があった} (hajime ni kotoba ga atta) põe a Palavra em cena, com {が}. A frase seguinte já a conhece: {言は神と共にあった} (kotoba wa Kami to tomo ni atta).
+
+## {は} para contraste
+
+{は} também opõe duas coisas: {水はあるが、パンはない} (mizu wa aru ga, pan wa nai) «água há, mas pão não». O {が} depois do verbo é outra palavra: «mas».
+
+## Dentro de uma descrição
+
+Na frase que descreve um nome, quem age leva {が}, não {は}: {神が造った人} (Kami ga tsukutta hito) «a pessoa que Deus fez».
+>
+<en
+Both particles can stand after the one who acts, but they say different things.
+
+## {は} (wa): the topic
+
+{は} presents what we are going to talk about, usually something already known. It is like "as for". The new information comes after it: {神は愛である} (Kami wa ai de aru) "God is love".
+
+## {が} (ga): who it is
+
+{が} points to who acts or what exists, often as new information. That is why the question word takes {が}: {だれが来ましたか} (dare ga kimashita ka) "who came?". So does the answer: {ヨハネが来ました} (Yohane ga kimashita) "John came".
+
+## John 1:1 shows both
+
+{初めに言があった} (hajime ni kotoba ga atta) brings the Word on stage, with {が}. The next sentence already knows it: {言は神と共にあった} (kotoba wa Kami to tomo ni atta).
+
+## {は} for contrast
+
+{は} also sets two things against each other: {水はあるが、パンはない} (mizu wa aru ga, pan wa nai) "there is water, but no bread". The {が} after the verb is another word: "but".
+
+## Inside a description
+
+In a clause that describes a noun, the one who acts takes {が}, not {は}: {神が造った人} (Kami ga tsukutta hito) "the person whom God made".
+>
+<es
+Las dos partículas pueden ir después de quien hace la acción, pero dicen cosas diferentes.
+
+## {は} (wa): el tema
+
+{は} presenta aquello de lo que se va a hablar, en general algo ya conocido. Es como «en cuanto a». La información nueva viene después: {神は愛である} (Kami wa ai de aru) «Dios es amor».
+
+## {が} (ga): quién es
+
+{が} señala quién actúa o qué existe, muchas veces como información nueva. Por eso la palabra de pregunta lleva {が}: {だれが来ましたか} (dare ga kimashita ka) «¿quién vino?». La respuesta también: {ヨハネが来ました} (Yohane ga kimashita) «vino Juan».
+
+## Juan 1:1 muestra las dos
+
+{初めに言があった} (hajime ni kotoba ga atta) pone la Palabra en escena, con {が}. La frase siguiente ya la conoce: {言は神と共にあった} (kotoba wa Kami to tomo ni atta).
+
+## {は} para el contraste
+
+{は} también opone dos cosas: {水はあるが、パンはない} (mizu wa aru ga, pan wa nai) «agua hay, pero pan no». La {が} después del verbo es otra palabra: «pero».
+
+## Dentro de una descripción
+
+En la frase que describe un nombre, quien actúa lleva {が}, no {は}: {神が造った人} (Kami ga tsukutta hito) «la persona que Dios hizo».
+>
+v は: wa, marca o assunto | wa, marks the topic | wa, marca el tema
+v が: ga, marca quem age ou existe | ga, marks who acts or exists | ga, marca quién actúa o existe
+v 初め: hajime, princípio | hajime, beginning | hajime, principio
+v 言: kotoba, a Palavra (João 1) | kotoba, the Word (John 1) | kotoba, la Palabra (Juan 1)
+v 共に: tomo ni, junto | tomo ni, together | tomo ni, junto
+v 罪: tsumi, pecado | tsumi, sin | tsumi, pecado
+v 痛い: itai, dolorido | itai, painful | itai, dolorido
+v 頭: atama, cabeça | atama, head | atama, cabeza
+r Assunto conhecido: {は} (wa). | Known topic: {は} (wa). | Tema conocido: {は} (wa).
+r Pergunta e resposta sobre «quem»: {が} (ga). | Question and answer about "who": {が} (ga). | Pregunta y respuesta sobre «quién»: {が} (ga).
+r Contraste entre duas coisas: {は} (wa). | Contrast between two things: {は} (wa). | Contraste entre dos cosas: {は} (wa).
+n As duas na mesma frase | Both in one sentence | Las dos en la misma frase :: {わたしは頭が痛い} (watashi wa atama ga itai) é «estou com dor de cabeça»: o assunto sou eu, e o que dói é a cabeça. | {わたしは頭が痛い} (watashi wa atama ga itai) is "I have a headache": the topic is me, and what hurts is the head. | {わたしは頭が痛い} (watashi wa atama ga itai) es «me duele la cabeza»: el tema soy yo, y lo que duele es la cabeza.
+x 初めに言があった。言は神と共にあった [JHN.1.1] :: Hajime ni kotoba ga atta. Kotoba wa Kami to tomo ni atta. :: No princípio havia a Palavra. A Palavra estava com Deus. | In the beginning there was the Word. The Word was with God. | En el principio existía la Palabra. La Palabra estaba con Dios.
+x わたしが命のパンである [JHN.6.35] :: Watashi ga inochi no pan de aru. :: Eu é que sou o pão da vida. | I am the one who is the bread of life. | Yo soy quien es el pan de la vida.
+x わたしたちが神を愛したのではなく、神がわたしたちを愛して [1JN.4.10] :: Watashitachi ga Kami o aishita no de wa naku, Kami ga watashitachi o aishite. :: Não fomos nós que amamos a Deus, foi Deus que nos amou. | It is not that we loved God, but that God loved us. | No fuimos nosotros los que amamos a Dios, fue Dios quien nos amó.
+t Quando usar | When to use them | Cuándo usarlas
+h Situação | Situation | Situación || Partícula | Particle | Partícula || Exemplo | Example | Ejemplo
+- assunto conhecido | known topic | tema conocido || は (wa) || 神は愛である (Kami wa ai de aru)
+- algo entra em cena | something comes on stage | algo entra en escena || が (ga) || 光があった (hikari ga atta)
+- pergunta «quem?» | the question "who?" | la pregunta «¿quién?» || が (ga) || だれが来ましたか (dare ga kimashita ka)
+- contraste | contrast | contraste || は (wa) || 水はある (mizu wa aru)
+? Alguém pergunta {だれが来ましたか} (dare ga kimashita ka) «quem veio?». Qual é a resposta natural? | Someone asks {だれが来ましたか} (dare ga kimashita ka) "who came?". Which answer is natural? | Alguien pregunta {だれが来ましたか} (dare ga kimashita ka) «¿quién vino?». ¿Cuál es la respuesta natural? :: ヨハネが来ました (Yohane ga kimashita) ;; ヨハネは来ました (Yohane wa kimashita) ;; ヨハネを来ました (Yohane o kimashita) :: «João» é a informação nova pedida pela pergunta, por isso leva {が} (ga). | "John" is the new information asked for, so it takes {が} (ga). | «Juan» es la información nueva que pide la pregunta, por eso lleva {が} (ga).
+_ «Quem veio?»: {だれ} (dare) ___ {来ましたか} (kimashita ka). Uma letra de hiragana. | "Who came?": {だれ} (dare) ___ {来ましたか} (kimashita ka). One hiragana letter. | «¿Quién vino?»: {だれ} (dare) ___ {来ましたか} (kimashita ka). Una letra de hiragana. :: が :: A palavra de pergunta não pode ser o assunto já conhecido. | The question word cannot be the known topic. | La palabra de pregunta no puede ser el tema ya conocido. :: Quem age é desconhecido, então {だれ} (dare) leva {が} (ga). | The one who acts is unknown, so {だれ} (dare) takes {が} (ga). | Quien actúa es desconocido, así que {だれ} (dare) lleva {が} (ga).
+? Por que a segunda frase de João 1:1 diz {言は} (kotoba wa), e não {言が} (kotoba ga)? | Why does the second sentence of John 1:1 say {言は} (kotoba wa), and not {言が} (kotoba ga)? | ¿Por qué la segunda frase de Juan 1:1 dice {言は} (kotoba wa), y no {言が} (kotoba ga)? :: porque a Palavra já foi apresentada | because the Word has already been introduced | porque la Palabra ya fue presentada ;; porque a frase é uma pergunta | because the sentence is a question | porque la frase es una pregunta ;; porque a Palavra recebe a ação | because the Word receives the action | porque la Palabra recibe la acción :: A primeira frase a põe em cena com {が} (ga); depois ela é o assunto conhecido. | The first sentence brings it on stage with {が} (ga); after that it is the known topic. | La primera frase la pone en escena con {が} (ga); después es el tema conocido.
+& Ligue a partícula ao seu papel. | Match the particle with its role. | Une la partícula con su papel. :: は (wa) = assunto conhecido | known topic | tema conocido ;; が (ga) = quem age, informação nova | who acts, new information | quién actúa, información nueva ;; を (o) = o que recebe a ação | what receives the action | lo que recibe la acción ;; の (no) = o dono | the owner | el dueño :: Cada partícula vem logo depois do nome e mostra o papel dele. | Each particle comes right after the noun and shows its role. | Cada partícula va justo después del nombre y muestra su papel.
+
+# に (ni) e へ (e) | に (ni) and へ (e) | に (ni) y へ (e)
+~ 家にいる (ie ni iru), 父のところへ (chichi no tokoro e)
+@ part
+% GEN.12.1, LUK.15.18, JHN.2.1
+<pt
+{に} (ni) marca um ponto: um lugar, uma hora, uma pessoa. {へ}, que como partícula se lê e, marca a direção.
+
+## {に} com lugar
+
+Onde algo está: {家にいる} (ie ni iru) «estar em casa». Aonde se chega: {地に行く} (chi ni iku) «ir à terra».
+
+## {に} com tempo
+
+Hora e data marcadas: {三時に} (sanji ni) «às três», {三日目に} (mikkame ni) «no terceiro dia». Palavras como {今日} (kyō) «hoje» em geral vão sem partícula.
+
+## {に} com pessoa
+
+A quem se dá ou se diz: {子供に与える} (kodomo ni ataeru) «dar à criança».
+
+## {に} com resultado
+
+{なる} (naru) «tornar-se» pede {に}: {王になる} (ō ni naru) «tornar-se rei».
+
+## {へ} (e)
+
+{へ} aponta o rumo: {父のところへ帰る} (chichi no tokoro e kaeru) «voltar para junto do pai». Com verbos de ir e vir, {に} e {へ} servem muitas vezes os dois. Para dizer onde algo está, só {に}.
+
+Antes de {の} (no) usa-se {へ}: {神への愛} (Kami e no ai) «o amor a Deus».
+>
+<en
+{に} (ni) marks a point: a place, an hour, a person. {へ}, which is read e as a particle, marks the direction.
+
+## {に} with a place
+
+Where something is: {家にいる} (ie ni iru) "to be at home". Where one arrives: {地に行く} (chi ni iku) "to go to the land".
+
+## {に} with time
+
+Fixed hours and dates: {三時に} (sanji ni) "at three", {三日目に} (mikkame ni) "on the third day". Words such as {今日} (kyō) "today" usually take no particle.
+
+## {に} with a person
+
+To whom something is given or said: {子供に与える} (kodomo ni ataeru) "to give to the child".
+
+## {に} with a result
+
+{なる} (naru) "to become" needs {に}: {王になる} (ō ni naru) "to become king".
+
+## {へ} (e)
+
+{へ} points the way: {父のところへ帰る} (chichi no tokoro e kaeru) "to go back to one's father". With verbs of coming and going, {に} and {へ} often both work. To say where something is, only {に}.
+
+Before {の} (no) you use {へ}: {神への愛} (Kami e no ai) "love for God".
+>
+<es
+{に} (ni) marca un punto: un lugar, una hora, una persona. {へ}, que como partícula se lee e, marca la dirección.
+
+## {に} con lugar
+
+Dónde está algo: {家にいる} (ie ni iru) «estar en casa». Adónde se llega: {地に行く} (chi ni iku) «ir a la tierra».
+
+## {に} con tiempo
+
+Hora y fecha fijas: {三時に} (sanji ni) «a las tres», {三日目に} (mikkame ni) «al tercer día». Palabras como {今日} (kyō) «hoy» en general van sin partícula.
+
+## {に} con persona
+
+A quién se da o se dice: {子供に与える} (kodomo ni ataeru) «dar al niño».
+
+## {に} con resultado
+
+{なる} (naru) «llegar a ser» pide {に}: {王になる} (ō ni naru) «llegar a ser rey».
+
+## {へ} (e)
+
+{へ} señala el rumbo: {父のところへ帰る} (chichi no tokoro e kaeru) «volver a donde está el padre». Con verbos de ir y venir, {に} y {へ} sirven muchas veces los dos. Para decir dónde está algo, solo {に}.
+
+Antes de {の} (no) se usa {へ}: {神への愛} (Kami e no ai) «el amor a Dios».
+>
+v に: ni, em, a | ni, in, at, to | ni, en, a
+v へ: e, para, na direção de | e, toward, to | e, hacia, a
+v なる: naru, tornar-se | naru, to become | naru, llegar a ser
+v 家: ie, casa | ie, house | ie, casa
+v 示す: shimesu, mostrar | shimesu, to show | shimesu, mostrar
+v 三日目: mikkame, terceiro dia | mikkame, third day | mikkame, tercer día
+v 婚礼: konrei, casamento | konrei, wedding | konrei, boda
+v 王: ō, rei | ō, king | ō, rey
+r Onde algo está: {に} (ni). | Where something is: {に} (ni). | Dónde está algo: {に} (ni).
+r Hora marcada: {に} (ni). | Fixed hour: {に} (ni). | Hora fija: {に} (ni).
+r Direção: {へ} (e); também antes de {の} (no). | Direction: {へ} (e); also before {の} (no). | Dirección: {へ} (e); también antes de {の} (no).
+n No alto de uma carta | At the head of a letter | Al comienzo de una carta :: Depois do nome de quem recebe, a carta traz {へ} (e): {ヨハネへ} (Yohane e) «para João». Muitas cartas do Novo Testamento em japonês fazem assim. | After the name of the receiver, a letter has {へ} (e): {ヨハネへ} (Yohane e) "to John". Many New Testament letters in Japanese do this. | Después del nombre de quien recibe, la carta lleva {へ} (e): {ヨハネへ} (Yohane e) «para Juan». Muchas cartas del Nuevo Testamento en japonés lo hacen así.
+x わたしが示す地に行きなさい [GEN.12.1] :: Watashi ga shimesu chi ni ikinasai. :: Vai para a terra que eu mostrar. | Go to the land that I will show. | Ve a la tierra que yo mostraré.
+x 三日目にガリラヤのカナに婚礼があって [JHN.2.1] :: Mikkame ni Gariraya no Kana ni konrei ga atte. :: No terceiro dia houve um casamento em Caná da Galileia. | On the third day there was a wedding at Cana in Galilee. | Al tercer día hubo una boda en Caná de Galilea.
+x 立って、父のところへ帰って [LUK.15.18] :: Tatte, chichi no tokoro e kaette. :: Vou me levantar, voltar para meu pai e… | I will get up, go back to my father and… | Me levantaré, volveré a mi padre y…
+t Os usos de に (ni) | The uses of に (ni) | Los usos de に (ni)
+h Uso | Use | Uso || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
+- lugar | place | lugar || 家にいる (ie ni iru) || estar em casa | to be at home | estar en casa
+- destino | destination | destino || 町に行く (machi ni iku) || ir à cidade | to go to the town | ir a la ciudad
+- hora | hour | hora || 三時に来る (sanji ni kuru) || vir às três | to come at three | venir a las tres
+- pessoa | person | persona || 子供に与える (kodomo ni ataeru) || dar à criança | to give to the child | dar al niño
+- resultado | result | resultado || 王になる (ō ni naru) || tornar-se rei | to become king | llegar a ser rey
+? Como se diz «há água na casa»? | How do you say "there is water in the house"? | ¿Cómo se dice «hay agua en la casa»? :: 家に水がある (ie ni mizu ga aru) ;; 家へ水がある (ie e mizu ga aru) ;; 家を水がある (ie o mizu ga aru) :: Para dizer onde algo está usa-se {に} (ni); {へ} (e) é direção. | To say where something is you use {に} (ni); {へ} (e) is direction. | Para decir dónde está algo se usa {に} (ni); {へ} (e) es dirección.
+_ «Vem às três»: {三時} (sanji) ___ {来ます} (kimasu). Uma letra de hiragana. | "Comes at three": {三時} (sanji) ___ {来ます} (kimasu). One hiragana letter. | «Viene a las tres»: {三時} (sanji) ___ {来ます} (kimasu). Una letra de hiragana. :: に :: A hora marcada é um ponto no tempo. | A fixed hour is a point in time. | La hora fija es un punto en el tiempo. :: Hora marcada leva {に} (ni). | A fixed hour takes {に} (ni). | La hora fija lleva {に} (ni).
+? Como se diz «o amor a Deus»? | How do you say "love for God"? | ¿Cómo se dice «el amor a Dios»? :: 神への愛 (Kami e no ai) ;; 神にの愛 (Kami ni no ai) ;; 愛への神 (ai e no kami) :: Antes de {の} (no) a direção se diz com {へ} (e), e a palavra principal, {愛} (ai), vem no fim. | Before {の} (no) the direction is said with {へ} (e), and the main word, {愛} (ai), comes last. | Antes de {の} (no) la dirección se dice con {へ} (e), y la palabra principal, {愛} (ai), va al final.
+& O que {に} (ni) marca em cada frase? | What does {に} (ni) mark in each phrase? | ¿Qué marca {に} (ni) en cada frase? :: 家にいる (ie ni iru) = lugar onde está | place where one is | lugar donde está ;; 三時に来る (sanji ni kuru) = hora | hour | hora ;; 子供に与える (kodomo ni ataeru) = quem recebe | receiver | quien recibe ;; 王になる (ō ni naru) = resultado | result | resultado :: O verbo e o nome mostram qual dos usos está na frase. | The verb and the noun show which use is in the phrase. | El verbo y el nombre muestran cuál de los usos está en la frase.
+
+# Seis partículas do dia a dia | Six everyday particles | Seis partículas de cada día
+~ で (de), と (to), も (mo), から (kara), まで (made), より (yori)
+@ part
+% MAT.4.4, MAT.28.20, MRK.4.41
+<pt
+Estas partículas dizem onde se age, com quem, de onde e até onde.
+
+## {で} (de): palco e meio
+
+{で} marca o lugar em que a ação acontece: {家で食べる} (ie de taberu) «comer em casa». Marca também o meio: {舟で行く} (fune de iku) «ir de barco». Compare: {家にいる} (ie ni iru) «estar em casa» só diz onde a pessoa está.
+
+## {と} (to): com, e
+
+{弟子と行く} (deshi to iku) é «ir com o discípulo». Entre nomes é «e», numa lista completa: {パンと水} (pan to mizu) «pão e água».
+
+## {も} (mo): também
+
+{も} toma o lugar de {は} (wa), {が} (ga) ou {を} (o): {わたしも行く} (watashi mo iku) «eu também vou». Repetido, é «tanto um como o outro».
+
+## {から} (kara) e {まで} (made)
+
+{から} é «desde, de»; {まで} é «até»: {朝から夜まで} (asa kara yoru made) «da manhã até a noite».
+
+Depois de um verbo, {から} dá o motivo: {来るから} (kuru kara) «porque vem».
+
+## {より} (yori)
+
+{より} é «do que» nas comparações. Em cartas e textos formais também quer dizer «de, da parte de».
+>
+<en
+These particles say where one acts, with whom, from where and up to where.
+
+## {で} (de): stage and means
+
+{で} marks the place where the action happens: {家で食べる} (ie de taberu) "to eat at home". It also marks the means: {舟で行く} (fune de iku) "to go by boat". Compare: {家にいる} (ie ni iru) "to be at home" only says where the person is.
+
+## {と} (to): with, and
+
+{弟子と行く} (deshi to iku) is "to go with the disciple". Between nouns it is "and", in a complete list: {パンと水} (pan to mizu) "bread and water".
+
+## {も} (mo): also
+
+{も} takes the place of {は} (wa), {が} (ga) or {を} (o): {わたしも行く} (watashi mo iku) "I am going too". Repeated, it is "both one and the other".
+
+## {から} (kara) and {まで} (made)
+
+{から} is "from, since"; {まで} is "until, as far as": {朝から夜まで} (asa kara yoru made) "from morning until night".
+
+After a verb, {から} gives the reason: {来るから} (kuru kara) "because he comes".
+
+## {より} (yori)
+
+{より} is "than" in comparisons. In letters and formal texts it also means "from, on the part of".
+>
+<es
+Estas partículas dicen dónde se actúa, con quién, desde dónde y hasta dónde.
+
+## {で} (de): escenario y medio
+
+{で} marca el lugar en que ocurre la acción: {家で食べる} (ie de taberu) «comer en casa». Marca también el medio: {舟で行く} (fune de iku) «ir en barca». Compara: {家にいる} (ie ni iru) «estar en casa» solo dice dónde está la persona.
+
+## {と} (to): con, y
+
+{弟子と行く} (deshi to iku) es «ir con el discípulo». Entre nombres es «y», en una lista completa: {パンと水} (pan to mizu) «pan y agua».
+
+## {も} (mo): también
+
+{も} toma el lugar de {は} (wa), {が} (ga) o {を} (o): {わたしも行く} (watashi mo iku) «yo también voy». Repetido, es «tanto uno como otro».
+
+## {から} (kara) y {まで} (made)
+
+{から} es «desde, de»; {まで} es «hasta»: {朝から夜まで} (asa kara yoru made) «desde la mañana hasta la noche».
+
+Después de un verbo, {から} da el motivo: {来るから} (kuru kara) «porque viene».
+
+## {より} (yori)
+
+{より} es «que» en las comparaciones. En cartas y textos formales también quiere decir «de, de parte de».
+>
+v で: de, em (ação), por meio de | de, at (action), by means of | de, en (acción), por medio de
+v と: to, com, e | to, with, and | to, con, y
+v も: mo, também | mo, also | mo, también
+v から: kara, desde, porque | kara, from, because | kara, desde, porque
+v まで: made, até | made, until, as far as | made, hasta
+v だけ: dake, só | dake, only | dake, solo
+v 風: kaze, vento | kaze, wind | kaze, viento
+v 舟: fune, barco | fune, boat | fune, barca
+v 終り: owari, fim | owari, end | owari, fin
+v 生きる: ikiru, viver | ikiru, to live | ikiru, vivir
+r Lugar da ação: {で} (de). Lugar onde se está: {に} (ni). | Place of the action: {で} (de). Place where one is: {に} (ni). | Lugar de la acción: {で} (de). Lugar donde se está: {に} (ni).
+r De… até: {から} (kara)… {まで} (made). | From… until: {から} (kara)… {まで} (made). | Desde… hasta: {から} (kara)… {まで} (made).
+r {も} (mo) substitui {は} (wa), {が} (ga) e {を} (o). | {も} (mo) replaces {は} (wa), {が} (ga) and {を} (o). | {も} (mo) sustituye a {は} (wa), {が} (ga) y {を} (o).
+n {から} (kara) depois de nome | {から} (kara) after a noun | {から} (kara) después de un nombre :: Colado ao nome é origem: {神から} (Kami kara) «de Deus». Para dizer «porque é Deus» entra {だ} (da): {神だから} (Kami da kara). | Right after a noun it is origin: {神から} (Kami kara) "from God". To say "because he is God" you add {だ} (da): {神だから} (Kami da kara). | Pegado al nombre es origen: {神から} (Kami kara) «de Dios». Para decir «porque es Dios» entra {だ} (da): {神だから} (Kami da kara).
+x 人はパンだけで生きるものではなく [MAT.4.4] :: Hito wa pan dake de ikiru mono de wa naku. :: O ser humano não vive só de pão. | A person does not live by bread alone. | El ser humano no vive solo de pan.
+x わたしは世の終りまで、いつもあなたがたと共にいるのである [MAT.28.20] :: Watashi wa yo no owari made, itsumo anatagata to tomo ni iru no de aru. :: Eu estou sempre convosco, até o fim do mundo. | I am always with you, until the end of the world. | Yo estoy siempre con vosotros, hasta el fin del mundo.
+x 風も海も従わせるとは [MRK.4.41] :: Kaze mo umi mo shitagawaseru to wa. :: Que ele faça obedecer tanto o vento como o mar! | To make both the wind and the sea obey! | ¡Que haga obedecer tanto al viento como al mar!
+t As seis partículas | The six particles | Las seis partículas
+h Partícula | Particle | Partícula || Sentido | Meaning | Sentido || Exemplo | Example | Ejemplo
+- で || em (ação), por meio de | at (action), by means of | en (acción), por medio de || 家で (ie de)
+- と || com, e | with, and | con, y || 弟子と (deshi to)
+- も || também | also | también || わたしも (watashi mo)
+- から || desde, de | from, since | desde, de || 朝から (asa kara)
+- まで || até | until | hasta || 夜まで (yoru made)
+- より || do que | than | que (comparación) || 山より (yama yori)
+? Como se diz «comer em casa»? | How do you say "to eat at home"? | ¿Cómo se dice «comer en casa»? :: 家で食べる (ie de taberu) ;; 家に食べる (ie ni taberu) ;; 家へ食べる (ie e taberu) :: Comer é uma ação, e o lugar da ação leva {で} (de). | Eating is an action, and the place of the action takes {で} (de). | Comer es una acción, y el lugar de la acción lleva {で} (de).
+_ «Até a noite»: {夜} (yoru) ___. Duas letras de hiragana. | "Until night": {夜} (yoru) ___. Two hiragana letters. | «Hasta la noche»: {夜} (yoru) ___. Dos letras de hiragana. :: まで :: É o par de {から} (kara), «desde». | It is the partner of {から} (kara), "from". | Es la pareja de {から} (kara), «desde». :: {まで} (made) marca o ponto final; {から} (kara) marca o começo. | {まで} (made) marks the end point; {から} (kara) marks the start. | {まで} (made) marca el punto final; {から} (kara) marca el comienzo.
+? {父が来るから} (chichi ga kuru kara) quer dizer: | {父が来るから} (chichi ga kuru kara) means: | {父が来るから} (chichi ga kuru kara) quiere decir: :: porque o pai vem | because the father comes | porque el padre viene ;; até o pai vir | until the father comes | hasta que venga el padre ;; com o pai | with the father | con el padre :: Depois de um verbo no não passado, {から} (kara) dá o motivo. | After a verb in the non-past, {から} (kara) gives the reason. | Después de un verbo en no pasado, {から} (kara) da el motivo.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: 舟で (fune de) = de barco | by boat | en barca ;; 弟子と (deshi to) = com o discípulo | with the disciple | con el discípulo ;; 朝から (asa kara) = desde a manhã | since morning | desde la mañana ;; わたしも (watashi mo) = eu também | I too | yo también :: A partícula sozinha muda o papel do nome. | The particle alone changes the role of the noun. | La partícula sola cambia el papel del nombre.
+
+# Ainda e já | Still and already | Todavía y ya
+~ まだ (mada), もう (mō)
+@ adv
+% JHN.2.4, ROM.5.8, MAT.28.6
+<pt
+{まだ} (mada) e {もう} (mō) mudam de tradução conforme o verbo é afirmativo ou negativo.
+
+## {まだ} (mada): nada mudou
+
+Com afirmativa é «ainda»: {まだいます} (mada imasu) «ainda está aqui». Com negativa é «ainda não»: {まだ来ていません} (mada kite imasen) «ainda não chegou».
+
+## {もう} (mō): algo mudou
+
+Com afirmativa é «já»: {もう来ました} (mō kimashita) «já chegou». Com negativa é «já não, não mais»: {もういません} (mō imasen) «já não está».
+
+## A forma do verbo
+
+Para «ainda não aconteceu» usa-se {ていない} (te inai) ou {ていません} (te imasen), e não o passado: {まだ食べていません} (mada tabete imasen) «ainda não comi». Em português o passado parece natural, mas o japonês descreve o estado de agora.
+
+## Parentes formais
+
+{すでに} (sude ni) é «já», e {もはや} (mohaya) é, com negativa, «não mais». Aparecem muito na Bíblia.
+
+## Um truque
+
+Pergunte se a situação mudou. Se continua igual, {まだ}. Se mudou, {もう}.
+>
+<en
+{まだ} (mada) and {もう} (mō) change their translation according to whether the verb is affirmative or negative.
+
+## {まだ} (mada): nothing has changed
+
+With an affirmative it is "still": {まだいます} (mada imasu) "is still here". With a negative it is "not yet": {まだ来ていません} (mada kite imasen) "has not come yet".
+
+## {もう} (mō): something has changed
+
+With an affirmative it is "already": {もう来ました} (mō kimashita) "has already come". With a negative it is "no longer": {もういません} (mō imasen) "is no longer here".
+
+## The form of the verb
+
+For "has not happened yet" you use {ていない} (te inai) or {ていません} (te imasen), not the past: {まだ食べていません} (mada tabete imasen) "I have not eaten yet". Japanese describes the state now.
+
+## Formal relatives
+
+{すでに} (sude ni) is "already", and {もはや} (mohaya) with a negative is "no longer". They appear often in the Bible.
+
+## A trick
+
+Ask whether the situation has changed. If it is still the same, {まだ}. If it has changed, {もう}.
+>
+<es
+{まだ} (mada) y {もう} (mō) cambian de traducción según el verbo sea afirmativo o negativo.
+
+## {まだ} (mada): nada ha cambiado
+
+Con afirmativa es «todavía»: {まだいます} (mada imasu) «todavía está aquí». Con negativa es «todavía no»: {まだ来ていません} (mada kite imasen) «todavía no ha llegado».
+
+## {もう} (mō): algo ha cambiado
+
+Con afirmativa es «ya»: {もう来ました} (mō kimashita) «ya llegó». Con negativa es «ya no»: {もういません} (mō imasen) «ya no está».
+
+## La forma del verbo
+
+Para «todavía no ha ocurrido» se usa {ていない} (te inai) o {ていません} (te imasen), y no el pasado: {まだ食べていません} (mada tabete imasen) «todavía no he comido». El japonés describe el estado de ahora.
+
+## Parientes formales
+
+{すでに} (sude ni) es «ya», y {もはや} (mohaya), con negativa, es «ya no». Aparecen mucho en la Biblia.
+
+## Un truco
+
+Pregunta si la situación ha cambiado. Si sigue igual, {まだ}. Si ha cambiado, {もう}.
+>
+v まだ: mada, ainda | mada, still, yet | mada, todavía
+v もう: mō, já | mō, already | mō, ya
+v すでに: sude ni, já (formal) | sude ni, already (formal) | sude ni, ya (formal)
+v もはや: mohaya, não mais (formal, com negativa) | mohaya, no longer (formal, with a negative) | mohaya, ya no (formal, con negativa)
+v 罪人: tsumibito, pecador | tsumibito, sinner | tsumibito, pecador
+v 死: shi, morte | shi, death | shi, muerte
+v 事: koto, fato, coisa | koto, matter, thing | koto, hecho, cosa
+v 成る: naru, realizar-se | naru, to come about | naru, cumplirse
+r {まだ} (mada) + negativa: «ainda não». | {まだ} (mada) + negative: "not yet". | {まだ} (mada) + negativa: «todavía no».
+r {もう} (mō) + negativa: «não mais». | {もう} (mō) + negative: "no longer". | {もう} (mō) + negativa: «ya no».
+r «Ainda não» pede {ていない} (te inai), não o passado. | "Not yet" needs {ていない} (te inai), not the past. | «Todavía no» pide {ていない} (te inai), no el pasado.
+n {もう} (mō) com número | {もう} (mō) with a number | {もう} (mō) con número :: Antes de um número, {もう} (mō) quer dizer «mais»: {もう一つ} (mō hitotsu) «mais um». | Before a number, {もう} (mō) means "more": {もう一つ} (mō hitotsu) "one more". | Antes de un número, {もう} (mō) quiere decir «más»: {もう一つ} (mō hitotsu) «uno más».
+x わたしの時は、まだきていません [JHN.2.4] :: Watashi no toki wa, mada kite imasen. :: A minha hora ainda não chegou. | My hour has not come yet. | Mi hora todavía no ha llegado.
+x まだ罪人であった時 [ROM.5.8] :: mada tsumibito de atta toki :: Quando ainda éramos pecadores. | When we were still sinners. | Cuando todavía éramos pecadores.
+x もうここにはおられない [MAT.28.6] :: Mō koko ni wa orarenai. :: Ele já não está aqui. | He is no longer here. | Ya no está aquí.
+x 事はすでに成った [REV.21.6] :: Koto wa sude ni natta. :: Já está feito. | It is already done. | Ya está hecho.
+t Quatro combinações | Four combinations | Cuatro combinaciones
+h Advérbio | Adverb | Adverbio || Com afirmativa | With an affirmative | Con afirmativa || Com negativa | With a negative | Con negativa
+- まだ (mada) || ainda | still | todavía || ainda não | not yet | todavía no
+- もう (mō) || já | already | ya || não mais | no longer | ya no
+? Como se diz «ainda não comi»? | How do you say "I have not eaten yet"? | ¿Cómo se dice «todavía no he comido»? :: まだ食べていません (mada tabete imasen) ;; もう食べました (mō tabemashita) ;; もう食べません (mō tabemasen) :: {まだ} (mada) com {ていません} (te imasen) diz que a situação ainda não mudou. | {まだ} (mada) with {ていません} (te imasen) says that the situation has not changed yet. | {まだ} (mada) con {ていません} (te imasen) dice que la situación todavía no ha cambiado.
+_ «Já não está aqui», palavra do dia a dia: ___ {ここにいません} (koko ni imasen). Duas letras de hiragana. | "Is no longer here", everyday word: ___ {ここにいません} (koko ni imasen). Two hiragana letters. | «Ya no está aquí», palabra de cada día: ___ {ここにいません} (koko ni imasen). Dos letras de hiragana. :: もう :: A situação mudou: antes estava. | The situation has changed: before, it was here. | La situación ha cambiado: antes estaba. :: {もう} (mō) com negativa é «não mais»; {まだ} (mada) seria «ainda não». | {もう} (mō) with a negative is "no longer"; {まだ} (mada) would be "not yet". | {もう} (mō) con negativa es «ya no»; {まだ} (mada) sería «todavía no».
+? Em João 2:4, {まだきていません} (mada kite imasen) diz que a hora: | In John 2:4, {まだきていません} (mada kite imasen) says that the hour: | En Juan 2:4, {まだきていません} (mada kite imasen) dice que la hora: :: ainda não chegou | has not come yet | todavía no ha llegado ;; já chegou | has already come | ya llegó ;; já passou | has already passed | ya pasó :: {まだ} (mada) com negativa é «ainda não». | {まだ} (mada) with a negative is "not yet". | {まだ} (mada) con negativa es «todavía no».
+& Ligue a frase ao sentido. | Match the sentence with its meaning. | Une la frase con su sentido. :: まだいます (mada imasu) = ainda está | is still here | todavía está ;; まだ来ていません (mada kite imasen) = ainda não chegou | has not come yet | todavía no ha llegado ;; もう来ました (mō kimashita) = já chegou | has already come | ya llegó ;; もういません (mō imasen) = já não está | is no longer here | ya no está :: Veja duas coisas: o advérbio e se o verbo é negativo. | Look at two things: the adverb and whether the verb is negative. | Mira dos cosas: el adverbio y si el verbo es negativo.
+
+# Leitura: João 3:16 | Reading: John 3:16 | Lectura: Juan 3:16
+~ この世を愛して下さった (kono yo o aishite kudasatta)
+@ leit
+% JHN.3.16
+<pt
+Nesta tradução o versículo tem duas frases. Vamos por pedaços.
+
+## Primeiro pedaço
+
+{神はそのひとり子を賜わったほどに} (Kami wa sono hitoriko o tamawatta hodo ni). {神は} dá o assunto. {ひとり子} (hitoriko) é «filho único», com {を} (o). {賜わった} (tamawatta) é «deu», palavra de honra. {ほどに} (hodo ni) mede o grau: «a ponto de dar».
+
+## Segundo pedaço
+
+{この世を愛して下さった} (kono yo o aishite kudasatta). {この世} (kono yo) é «este mundo». {愛する} (aisuru) «amar» está na forma em {て} (te), com {下さった} (kudasatta), que diz: ele nos fez esse favor.
+
+## Terceiro pedaço
+
+{それは} (sore wa) «isso» retoma tudo. Depois vem quem recebe: {御子を信じる者が} (miko o shinjiru mono ga) «aquele que crê no Filho».
+
+## O fim
+
+{ひとりも滅びないで} (hitori mo horobinaide) «sem que nem um só pereça». {永遠の命を得るためである} (eien no inochi o eru tame de aru) «é para que tenha a vida eterna». {ため} (tame) diz a finalidade.
+>
+<en
+In this translation the verse has two sentences. Let us go piece by piece.
+
+## First piece
+
+{神はそのひとり子を賜わったほどに} (Kami wa sono hitoriko o tamawatta hodo ni). {神は} gives the topic. {ひとり子} (hitoriko) is "only child", with {を} (o). {賜わった} (tamawatta) is "gave", a word of honor. {ほどに} (hodo ni) measures the degree: "to the point of giving".
+
+## Second piece
+
+{この世を愛して下さった} (kono yo o aishite kudasatta). {この世} (kono yo) is "this world". {愛する} (aisuru) "to love" is in the {て} (te) form, with {下さった} (kudasatta), which says: he did us this favor.
+
+## Third piece
+
+{それは} (sore wa) "that" takes up everything said so far. Then comes the receiver: {御子を信じる者が} (miko o shinjiru mono ga) "the one who believes in the Son".
+
+## The end
+
+{ひとりも滅びないで} (hitori mo horobinaide) "without even one perishing". {永遠の命を得るためである} (eien no inochi o eru tame de aru) "it is so that they may have eternal life". {ため} (tame) tells the purpose.
+>
+<es
+En esta traducción el versículo tiene dos frases. Vamos por partes.
+
+## Primera parte
+
+{神はそのひとり子を賜わったほどに} (Kami wa sono hitoriko o tamawatta hodo ni). {神は} da el tema. {ひとり子} (hitoriko) es «hijo único», con {を} (o). {賜わった} (tamawatta) es «dio», palabra de honra. {ほどに} (hodo ni) mide el grado: «hasta el punto de dar».
+
+## Segunda parte
+
+{この世を愛して下さった} (kono yo o aishite kudasatta). {この世} (kono yo) es «este mundo». {愛する} (aisuru) «amar» está en la forma en {て} (te), con {下さった} (kudasatta), que dice: nos hizo ese favor.
+
+## Tercera parte
+
+{それは} (sore wa) «eso» retoma todo lo anterior. Después viene quien recibe: {御子を信じる者が} (miko o shinjiru mono ga) «el que cree en el Hijo».
+
+## El final
+
+{ひとりも滅びないで} (hitori mo horobinaide) «sin que perezca ni uno solo». {永遠の命を得るためである} (eien no inochi o eru tame de aru) «es para que tenga la vida eterna». {ため} (tame) dice la finalidad.
+>
+v ひとり子: hitoriko, filho único | hitoriko, only child | hitoriko, hijo único
+v 賜わる: tamawaru, dar (com honra) | tamawaru, to give (with honor) | tamawaru, dar (con honra)
+v ほど: hodo, a ponto de, grau | hodo, to the extent, degree | hodo, hasta el punto, grado
+v この世: kono yo, este mundo | kono yo, this world | kono yo, este mundo
+v 滅びる: horobiru, perecer | horobiru, to perish | horobiru, perecer
+v 永遠: eien, eternidade | eien, eternity | eien, eternidad
+v 得る: eru, obter, ter | eru, to gain, to have | eru, obtener, tener
+v ため: tame, finalidade | tame, purpose | tame, finalidad
+r {ほどに} (hodo ni): «a ponto de». | {ほどに} (hodo ni): "to the point of". | {ほどに} (hodo ni): «hasta el punto de».
+r Verbo + {ため} (tame): finalidade. | Verb + {ため} (tame): purpose. | Verbo + {ため} (tame): finalidad.
+r {ひとりも} (hitori mo) + negativa: «nem um só». | {ひとりも} (hitori mo) + negative: "not even one". | {ひとりも} (hitori mo) + negativa: «ni uno solo».
+n A leitura de {ひとり子} | How to read {ひとり子} | La lectura de {ひとり子} :: Esta edição anota {こ} (ko) sobre o kanji: hitoriko. Hoje também é comum ouvir {ひとりご} (hitorigo). O sentido é o mesmo. | This edition prints {こ} (ko) for the kanji: hitoriko. Today you will also hear {ひとりご} (hitorigo). The meaning is the same. | Esta edición anota {こ} (ko) para el kanji: hitoriko. Hoy también es común oír {ひとりご} (hitorigo). El sentido es el mismo.
+x 神はそのひとり子を賜わったほどに、この世を愛して下さった [JHN.3.16] :: Kami wa sono hitoriko o tamawatta hodo ni, kono yo o aishite kudasatta. :: Deus amou este mundo a ponto de dar o seu Filho único. | God loved this world to the point of giving his only Son. | Dios amó a este mundo hasta el punto de dar a su Hijo único.
+x それは御子を信じる者がひとりも滅びないで [JHN.3.16] :: Sore wa miko o shinjiru mono ga hitori mo horobinaide. :: Isso é para que, dos que creem no Filho, nem um só pereça. | This is so that not even one of those who believe in the Son should perish. | Eso es para que, de los que creen en el Hijo, no perezca ni uno solo.
+x 永遠の命を得るためである [JHN.3.16] :: Eien no inochi o eru tame de aru. :: É para que tenham a vida eterna. | It is so that they may have eternal life. | Es para que tengan la vida eterna.
+t Peça por peça | Piece by piece | Pieza por pieza
+h Japonês | Japanese | Japonés || Leitura | Reading | Lectura || Papel | Role | Papel
+- 神は || Kami wa || assunto | topic | tema
+- ひとり子を || hitoriko o || o que é dado | what is given | lo que se da
+- この世を || kono yo o || o que é amado | what is loved | lo que es amado
+- 信じる者が || shinjiru mono ga || quem não perece | who does not perish | quien no perece
+- 命を || inochi o || o que se recebe | what is received | lo que se recibe
+? O que {ためである} (tame de aru) mostra no fim do versículo? | What does {ためである} (tame de aru) show at the end of the verse? | ¿Qué muestra {ためである} (tame de aru) al final del versículo? :: a finalidade | the purpose | la finalidad ;; o lugar | the place | el lugar ;; uma pergunta | a question | una pregunta :: {ため} (tame) depois do verbo {得る} (eru) diz para que Deus fez isso. | {ため} (tame) after the verb {得る} (eru) says what God did this for. | {ため} (tame) después del verbo {得る} (eru) dice para qué hizo Dios esto.
+_ «Aquele que crê no Filho»: {御子} (miko) ___ {信じる者} (shinjiru mono). Uma letra de hiragana. | "The one who believes in the Son": {御子} (miko) ___ {信じる者} (shinjiru mono). One hiragana letter. | «El que cree en el Hijo»: {御子} (miko) ___ {信じる者} (shinjiru mono). Una letra de hiragana. :: を :: Em japonês o Filho é o objeto direto de «crer». | In Japanese the Son is the direct object of "believe". | En japonés el Hijo es el objeto directo de «creer». :: Em português dizemos «crer em»; aqui {信じる} (shinjiru) leva {を} (o). | English says "believe in"; here {信じる} (shinjiru) takes {を} (o). | En español decimos «creer en»; aquí {信じる} (shinjiru) lleva {を} (o).
+? Quem é que não perece, segundo o versículo? | Who does not perish, according to the verse? | ¿Quién no perece, según el versículo? :: 御子を信じる者 (miko o shinjiru mono) ;; ひとり子 (hitoriko) ;; この世 (kono yo) :: É o nome com {が} (ga) antes de {滅びないで} (horobinaide). | It is the noun with {が} (ga) before {滅びないで} (horobinaide). | Es el nombre con {が} (ga) antes de {滅びないで} (horobinaide).
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: ひとり子 (hitoriko) = filho único | only child | hijo único ;; この世 (kono yo) = este mundo | this world | este mundo ;; 永遠の命 (eien no inochi) = vida eterna | eternal life | vida eterna ;; ひとりも…ない (hitori mo … nai) = nem um só | not even one | ni uno solo :: Com essas quatro peças você já tem o esqueleto do versículo. | With these four pieces you already have the skeleton of the verse. | Con estas cuatro piezas ya tienes el esqueleto del versículo.
+
+# Leitura: a abertura de Filipenses | Reading: the opening of Philippians | Lectura: el comienzo de Filipenses
+~ パウロとテモテから (Pauro to Temote kara)
+@ leit
+% PHP.1.1-2, ROM.1.7
+<pt
+As cartas antigas começam com quem escreve, quem recebe e um desejo de paz. Em Filipenses 1:1-2 as partículas mostram essas três partes.
+
+## Quem escreve
+
+{キリスト・イエスの僕たち、パウロとテモテから} (Kirisuto Iesu no shimobetachi, Pauro to Temote kara). {から} (kara) marca a origem: «de Paulo e Timóteo». {僕たち} (shimobetachi) é «servos», e {と} (to) une os dois nomes.
+
+## Quem recebe
+
+O destinatário termina em {へ} (e) «para». Antes dele há uma lista: {すべての聖徒たち} (subete no seitotachi) «todos os santos», {ならびに} (narabi ni) «e também», {監督たちと執事たちへ} (kantokutachi to shitsujitachi e) «para os bispos e os diáconos».
+
+{ピリピにいる} (Piripi ni iru) «que estão em Filipos» vem antes do nome que descreve.
+
+## O desejo
+
+{恵みと平安とが、あなたがたにあるように} (megumi to heian to ga, anatagata ni aru yō ni) «que haja para vós graça e paz». {ように} (yō ni) no fim faz o desejo.
+
+## Sem verbo principal
+
+O versículo 1 não tem verbo final. {から} e {へ} já dizem tudo, como num envelope.
+>
+<en
+Ancient letters begin with who writes, who receives, and a wish for peace. In Philippians 1:1-2 the particles show these three parts.
+
+## Who writes
+
+{キリスト・イエスの僕たち、パウロとテモテから} (Kirisuto Iesu no shimobetachi, Pauro to Temote kara). {から} (kara) marks the origin: "from Paul and Timothy". {僕たち} (shimobetachi) is "servants", and {と} (to) joins the two names.
+
+## Who receives
+
+The address ends in {へ} (e) "to". Before it there is a list: {すべての聖徒たち} (subete no seitotachi) "all the saints", {ならびに} (narabi ni) "and also", {監督たちと執事たちへ} (kantokutachi to shitsujitachi e) "to the overseers and the deacons".
+
+{ピリピにいる} (Piripi ni iru) "who are in Philippi" comes before the noun it describes.
+
+## The wish
+
+{恵みと平安とが、あなたがたにあるように} (megumi to heian to ga, anatagata ni aru yō ni) "may there be grace and peace for you". {ように} (yō ni) at the end makes the wish.
+
+## No main verb
+
+Verse 1 has no final verb. {から} and {へ} already say everything, as on an envelope.
+>
+<es
+Las cartas antiguas empiezan con quién escribe, quién recibe y un deseo de paz. En Filipenses 1:1-2 las partículas muestran esas tres partes.
+
+## Quién escribe
+
+{キリスト・イエスの僕たち、パウロとテモテから} (Kirisuto Iesu no shimobetachi, Pauro to Temote kara). {から} (kara) marca el origen: «de Pablo y Timoteo». {僕たち} (shimobetachi) es «siervos», y {と} (to) une los dos nombres.
+
+## Quién recibe
+
+El destinatario termina en {へ} (e) «para». Antes hay una lista: {すべての聖徒たち} (subete no seitotachi) «todos los santos», {ならびに} (narabi ni) «y también», {監督たちと執事たちへ} (kantokutachi to shitsujitachi e) «para los obispos y los diáconos».
+
+{ピリピにいる} (Piripi ni iru) «que están en Filipos» va antes del nombre que describe.
+
+## El deseo
+
+{恵みと平安とが、あなたがたにあるように} (megumi to heian to ga, anatagata ni aru yō ni) «que haya para vosotros gracia y paz». {ように} (yō ni) al final hace el deseo.
+
+## Sin verbo principal
+
+El versículo 1 no tiene verbo final. {から} y {へ} ya lo dicen todo, como en un sobre.
+>
+v 僕: shimobe, servo | shimobe, servant | shimobe, siervo
+v 聖徒: seito, santo, membro do povo de Deus | seito, saint, one of God's people | seito, santo, miembro del pueblo de Dios
+v 監督: kantoku, bispo, supervisor | kantoku, overseer, bishop | kantoku, obispo, supervisor
+v 執事: shitsuji, diácono | shitsuji, deacon | shitsuji, diácono
+v 恵み: megumi, graça | megumi, grace | megumi, gracia
+v 平安: heian, paz | heian, peace | heian, paz
+v ならびに: narabi ni, e também (formal) | narabi ni, and also (formal) | narabi ni, y también (formal)
+v ように: yō ni, que (desejo) | yō ni, may (wish) | yō ni, que (deseo)
+r Quem escreve + {から} (kara). | Who writes + {から} (kara). | Quien escribe + {から} (kara).
+r Quem recebe + {へ} (e). | Who receives + {へ} (e). | Quien recibe + {へ} (e).
+r Frase + {ように} (yō ni): desejo. | Sentence + {ように} (yō ni): a wish. | Frase + {ように} (yō ni): deseo.
+n {父なる神} (Chichi naru Kami) | {父なる神} (Chichi naru Kami) | {父なる神} (Chichi naru Kami) :: No versículo 2, {なる} (naru) não é «tornar-se». É a forma literária de «que é»: «Deus, que é Pai». | In verse 2, {なる} (naru) is not "to become". It is the literary form of "who is": "God, who is Father". | En el versículo 2, {なる} (naru) no es «llegar a ser». Es la forma literaria de «que es»: «Dios, que es Padre».
+x キリスト・イエスの僕たち、パウロとテモテから [PHP.1.1] :: Kirisuto Iesu no shimobetachi, Pauro to Temote kara. :: De Paulo e Timóteo, servos de Cristo Jesus. | From Paul and Timothy, servants of Christ Jesus. | De Pablo y Timoteo, siervos de Cristo Jesús.
+x わたしたちの父なる神と主イエス・キリストから、恵みと平安とが、あなたがたにあるように [PHP.1.2] :: Watashitachi no Chichi naru Kami to Shu Iesu Kirisuto kara, megumi to heian to ga, anatagata ni aru yō ni. :: Que haja para vós graça e paz, da parte de Deus, nosso Pai, e do Senhor Jesus Cristo. | May there be grace and peace for you from God our Father and the Lord Jesus Christ. | Que haya para vosotros gracia y paz, de parte de Dios, nuestro Padre, y del Señor Jesucristo.
+x ローマにいる、神に愛され、召された聖徒一同へ [ROM.1.7] :: Rōma ni iru, Kami ni aisare, mesareta seito ichidō e. :: A todos os santos que estão em Roma, amados por Deus e chamados. | To all the saints in Rome, loved by God and called. | A todos los santos que están en Roma, amados por Dios y llamados.
+t A forma da carta | The shape of the letter | La forma de la carta
+h Parte | Part | Parte || Marca | Mark | Marca || Em Filipenses | In Philippians | En Filipenses
+- quem escreve | who writes | quien escribe || から (kara) || パウロとテモテから (Pauro to Temote kara)
+- quem recebe | who receives | quien recibe || へ (e) || 執事たちへ (shitsujitachi e)
+- desejo | wish | deseo || ように (yō ni) || あるように (aru yō ni)
+? Em {パウロとテモテから} (Pauro to Temote kara), o que {から} (kara) mostra? | In {パウロとテモテから} (Pauro to Temote kara), what does {から} (kara) show? | En {パウロとテモテから} (Pauro to Temote kara), ¿qué muestra {から} (kara)? :: quem escreve | who writes | quien escribe ;; quem recebe | who receives | quien recibe ;; o motivo | the reason | el motivo :: Depois de um nome, {から} (kara) marca a origem. | After a noun, {から} (kara) marks the origin. | Después de un nombre, {から} (kara) marca el origen.
+_ No alto da carta, «para os santos»: {聖徒たち} (seitotachi) ___. Uma letra de hiragana, lida e. | At the head of the letter, "to the saints": {聖徒たち} (seitotachi) ___. One hiragana letter, read e. | Al comienzo de la carta, «para los santos»: {聖徒たち} (seitotachi) ___. Una letra de hiragana, leída e. :: へ :: Dentro das palavras a mesma letra se lê he. | Inside words the same letter is read he. | Dentro de las palabras la misma letra se lee he. :: A partícula de direção se escreve {へ} e se lê e. | The particle of direction is written {へ} and read e. | La partícula de dirección se escribe {へ} y se lee e.
+? O que faz {ように} (yō ni) no fim do versículo 2? | What does {ように} (yō ni) do at the end of verse 2? | ¿Qué hace {ように} (yō ni) al final del versículo 2? :: expressa um desejo | it expresses a wish | expresa un deseo ;; faz uma pergunta | it asks a question | hace una pregunta ;; nega a frase | it negates the sentence | niega la frase :: {あるように} (aru yō ni) é «que haja». O mesmo final está em {御国がきますように} (mikuni ga kimasu yō ni), no Pai-Nosso. | {あるように} (aru yō ni) is "may there be". The same ending is in {御国がきますように} (mikuni ga kimasu yō ni), in the Lord's Prayer. | {あるように} (aru yō ni) es «que haya». El mismo final está en {御国がきますように} (mikuni ga kimasu yō ni), en el Padrenuestro.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 僕 (shimobe) = servo | servant | siervo ;; 恵み (megumi) = graça | grace | gracia ;; 平安 (heian) = paz | peace | paz ;; 執事 (shitsuji) = diácono | deacon | diácono :: As quatro estão nos dois primeiros versículos de Filipenses. | All four are in the first two verses of Philippians. | Las cuatro están en los dos primeros versículos de Filipenses.

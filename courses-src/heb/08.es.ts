@@ -2,214 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Sufijos pronominales'),
-  subtitle: T('סוּסִי, אָבִינוּ — «mi» y «nuestro» pegados a la palabra'),
-  section: T('Primeros textos y partículas'),
-  body: C(`## La frase posesiva en dos letras
+  title: T('Los sufijos: «mi», «tu», «nuestro»'),
+  subtitle: T('סוּסִי, סוּסֵנוּ, אָבִינוּ'),
+  section: T('Primeros textos'),
+  bibleRef: ['PSA.27.1', 'PSA.119.105', 'RUT.1.16'],
+  body: C(`«Mi», «tu» y «nuestro» no son palabras aparte: son finales unidos al nombre. Se llaman sufijos pronominales.
 
-El hebreo no tiene «de» ni pronombres posesivos: pega un **sufijo** al final de la palabra (Gesenius §91-103). En {סוּסִי} «mi caballo», la {־ִי} final es el pronombre «yo». La ventaja es la brevedad — dos letras en lugar de una palabra entera — y la ventaja estadística es enorme: cerca de un tercio de las palabras del Tanaj acaba así.
+## En el nombre singular
 
-Los sufijos se juntan a tres cosas: al **sustantivo** (posesión), al **verbo** (objeto directo) y a la **preposición** (también objeto). Son los mismos diez.
+{סוּס} (sus) «caballo»: {סוּסִי} (susi) «mi caballo», {סוּסְךָ} (susekha) «tu caballo», dicho a un hombre, {סוּסֵךְ} (susekh), dicho a una mujer, {סוּסוֹ} (suso) «el caballo de él», {סוּסָהּ} (susah) «el caballo de ella», {סוּסֵנוּ} (susenu) «nuestro caballo».
 
-## En el sustantivo
+## En el nombre plural
 
-{סוּסִי} «mi caballo» · {סוּסְךָ} «tu caballo (m.)» · {סוּסְךְ} «tu caballo (f.)» · {סוּסוֹ} «su caballo (de él)» · {סוּסָהּ} «su caballo (de ella)» · {סוּסֵנוּ} «nuestro caballo» · {סוּסֵיכֶם} «vuestro caballo (m. pl.)» · {סוּסָם} «su caballo (de ellos)»
+Una {י} aparece antes del sufijo: {סוּסַי} (susay) «mis caballos», {סוּסֶיךָ} (susekha) «tus caballos», {סוּסָיו} (susav) «los caballos de él», {סוּסֵינוּ} (susenu) «nuestros caballos».
 
-La forma de {אָב} «padre» es irregular y por eso famosa: {אָבִי} «mi padre», {אָבִינוּ} «nuestro padre». Es literalmente la primera palabra de la oración que todo judío y todo cristiano conoce.
+## Ya es definido
 
-## En el verbo: el objeto directo
+El nombre con sufijo es definido y no lleva artículo. El adjetivo que lo acompaña sí lo lleva: {סוּסִי הַטּוֹב} (susi hattov) «mi caballo bueno».
 
-{בָּרָא} + {הוּ} → {בְּרָאוֹ} «lo creó»
-{שָׁמַר} + {נִי} → {שְׁמָרַנִי} «me guardó»
-{קָרָא} + {נִי} → {קְרָאֻנִי} «me llamó»
+## Con preposiciones
 
-Fíjate en la vocal: el sufijo {־נִי} de 1.ª persona hace subir la vocal de la raíz a {־וּ} ({שְׁמָרַנִי}, {זְכֹרֵנִי}). No hace falta memorizar la regla: lee las formas y el patrón aparece.
-
-## Na preposição: o objeto indireto
-
-{עִם} + {־ִי} → {עִמִּי} «conmigo»
-{אֶל} + {־ךָ} → {אֵלֶיךָ} «a ti»
-{ל} + {־נוּ} → {לָנוּ} «a nosotros»
-{ב} + {־ךָ} → {בְּךָ} «en ti»
-
-Así, {אֱלֹהַי בְּךָ בָטָחְתִּי} (Sal 25.2) es literalmente «mi Dios, en ti confío»: la preposición {בְּ} recibió el sufijo {־ךָ} y el verbo {בָטָחְתִּי} recibió {־תִּי}. Dos personas en la misma frase, dos sufijos.
-
-## El sufijo va al final del grupo
-
-La regla práctica: el sufijo se pega a la **última** palabra del sintagma, no necesariamente al sustantivo que califica. En {דְּבַר־מֶלֶךְ} «la palabra del rey», el posesivo aparece como {דְּבַר־מֶלֶךְּוֹ} «la palabra de su rey», y el lector deduce de quién es el rey. La posición es el último punto de la cadena.
-
-## Cuidado con las formas ambiguas
-
-Algunas palabras absorben el sufijo y quedan con dos lecturas. {בֵּיתִי} puede ser «mi casa» ({בַּיִת} + {־ִי}) o «dentro de mí» ({בַּיִת} + {־י} locativo, abreviado). El contexto decide: en {בֵּיתִי} y {בֵּיתִךְ} la lectura posesiva es la más común.
-
-Lo mismo ocurre con {אִתּוֹ} «con él» (que se parece a {אִתּי} «conmigo») y con {אֵלֶיךָ} «a ti» frente a {אֵלֶיךְ} «a tus». Una diferencia mínima con un efecto enorme en la lectura.
-
-## Oraciones para retener
-
-{סוּסִי} «mi caballo» · {אָבִינוּ} «nuestro padre» · {עִמִּי} «conmigo» · {בְּךָ} «en ti» · {לָנוּ} «a nosotros» · {בְּרָאוֹ} «lo creó».`),
+Los mismos finales se unen a las preposiciones: {לִי} (li) «a mí», {לְךָ} (lekha) «a ti», {לוֹ} (lo) «a él», {לָנוּ} (lanu) «a nosotros». Con {לְ} se expresa también la posesión, pues el hebreo no tiene un verbo «tener»: {לִי סוּס} (li sus) «tengo un caballo», literalmente «a mí un caballo».`),
   vocab: [
-    V('סוּסִי', 'סוּס', 'mi caballo'),
-    V('סוּסְךָ', 'סוּס', 'tu caballo'),
-    V('סוּסוֹ', 'סוּס', 'su caballo'),
-    V('סוּסָהּ', 'סוּס', 'su caballo'),
-    V('סוּסֵנוּ', 'סוּס', 'nuestro caballo'),
-    V('אָבִי', 'אָב', 'mi padre'),
-    V('אָבִינוּ', 'אָב', 'nuestro padre'),
-    V('בְּרָאוֹ', 'ברא', 'lo creó'),
-    V('עִמִּי', 'עִם', 'conmigo'),
-    V('לָנוּ', 'לְ', 'a nosotros'),
-    V('בְּךָ', 'בְּ', 'en ti'),
-    V('אֵלֶיךָ', 'אֶל', 'a ti'),
-    V('שָׁמַר', 'שׁמר', 'guardar (raíz)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En «סוּסִי» («mi caballo»), ¿qué significa el sufijo {־ִי}?'),
-    options: [T('«mi» (1.ª persona)'), T('«suyo» (3.ª persona)'), T('plural'), T('femenino')],
-    answer: 0,
-    hint: T('Compara con {סוּסוֹ} «su caballo» y {סוּסֵנוּ} «nuestro caballo».'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('¿Qué sufijo de «אָבִינוּ» significa «nuestro»?'),
-      answer: 'נוּ',
-      hint: T('Son las dos últimas letras, con {ֶ} (segol) antes de la {נ}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la base con el resultado bearing the suffix.'),
-      pairs: [
-        { a: '{סוּס} + {־ִי}', b: '{סוּסִי}' },
-        { a: '{בָּרָא} + {־וֹ}', b: '{בְּרָאוֹ}' },
-        { a: '{עִם} + {־ִי}', b: '{עִמִּי}' },
-        { a: '{ל} + {־נוּ}', b: '{לָנוּ}' },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «אֱלֹהַי בְּךָ בָטָחְתִּי» (Sal 25.2), ¿cuántos pronombres aparecen?'),
-      options: [
-        T('Dos: {־ךָ} en la preposición y {־תִּי} en el verbo'),
-        T('Uno: solo {־תִּי}'),
-        T('Tres: {אֱלֹהַי}, {־ךָ} y {־תִּי}'),
-        T('Ninguno: la frase usa solo pronombres independientes'),
-      ],
-      answer: 0,
-      hint: T('Regla §1: los mismos diez sufijos sirven para posesión y objeto.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Por qué {בֵּיתִי} es una forma ambigua?'),
-      options: [
-        T('Puede ser «mi casa» o «dentro de mí»'),
-        T('Tiene dos vocales distintas'),
-        T('Es un verbo, no un sustantivo'),
-        T('Perdió el artículo {הַ}'),
-      ],
-      answer: 0,
-      hint: T('Regla §5: la misma {־י} puede ser posesiva o locativa.'),
-    },
+    V('אָב', 'אָב', 'padre'),
+    V('אֵם', 'אֵם', 'madre'),
+    V('אָח', 'אָח', 'hermano'),
+    V('נֵר', 'נֵר', 'lámpara'),
+    V('רֶגֶל', 'רֶגֶל', 'pie'),
+    V('יֵשַׁע', 'יֵשַׁע', 'salvación'),
+    V('קוֹל', 'קוֹל', 'voz, sonido'),
+    V('נֶפֶשׁ', 'נֶפֶשׁ', 'vida, alma, persona'),
+    V('לְ', 'לְ', 'a, para'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El sufijo pronominal marca posesión, objeto directo y objeto indirecto: los mismos diez sirven para los tres.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'El sufijo se pega a la última palabra del grupo: {דְּבַר־מֶלֶךְּוֹ} «la palabra de su rey», no «la palabra de su rey».',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'El sufijo {־נִי} de 1.ª persona hace que la vocal de la raíz pase a {־וּ}: {שָׁמַר} → {שְׁמָרַנִי}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Los sufijos de 3.ª persona ({-וֹ}, {־ָהּ}, {־ָם}, {־ָן}) nunca llevan dageš; los de 2.ª ({-ְךָ}, {־ְךְ}, {־ֵיכֶם}) forman dageš en la letra final.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Algunas palabras absorben el sufijo y quedan ambiguas: {בֵּיתִי} «mi casa» o «dentro de mí».',
-      ),
-    },
+    { n: '1', text: T('{־ִי} «mi», {־ְךָ} «tu», {־וֹ} «de él», {־ָהּ} «de ella», {־ֵנוּ} «nuestro».') },
+    { n: '2', text: T('Una {י} antes del sufijo suele indicar que las cosas poseídas son varias.') },
+    { n: '3', text: T('El nombre con sufijo no recibe artículo.') },
   ],
   notes: [
-    {
-      label: T('Las cifras:'),
-      text: T(
-        'El sufijo {־ִי} aparece unas 1.900 veces en el Tanaj y {־וֹ} más de 2.600. Ninguna otra categoría morfológica se le acerca. Si aprendes una sola cosa de la gramática hebrea, que sea esta: la persona vive al final de la palabra, no al principio.',
-      ),
-    },
-    {
-      label: T('Dato curioso:'),
-      text: T(
-        '{אָבִי} «mi padre» sobrevivió en lenguas que ya no hablan hebreo: siríaco, Persia media, algunas lenguas europeas y el propio portugués y el castellano antiguo en formas como «abba». Job y el Credo terminan con él. Un sufijo de dos letras que ha viajado tres mil años.',
-      ),
-    },
+    { label: T('Padre y hermano'), text: T('{אָב} y {אָח} (aḥ) «hermano» ganan una {י} incluso en singular: {אָבִי} (avi) «mi padre», {אָבִיךָ} (avikha) «tu padre», {אָבִינוּ} (avinu) «nuestro padre», {אָחִיךָ} (aḥikha) «tu hermano».') },
   ],
   examples: [
-    { text: '{סוּסִי}', gloss: T('mi caballo — {־ִי} = «mi»') },
-    { text: '{סוּסוֹ}', gloss: T('su caballo — {־וֹ} = «suyo»') },
-    { text: '{סוּסָהּ}', gloss: T('su caballo — {־הּ} con qamats') },
-    { text: '{סוּסֵנוּ}', gloss: T('nuestro caballo — {־נוּ} = «nuestro»') },
-    { text: '{אָבִינוּ}', gloss: T('nuestro padre — la primera palabra de la oración') },
-    { text: '{בְּרָאוֹ}', gloss: T('lo creó — objeto {־וֹ} pegado al verbo') },
-    { text: '{שְׁמָרַנִי}', gloss: T('me guardó — vocal {ַ} + {־נִי}') },
-    { text: '{עִמִּי}', gloss: T('conmigo — {עִם} + {־ִי}') },
-    { text: '{אֵלֶיךָ}', gloss: T('a ti — {אֶל} + {־ךָ} (dageš en {כ})') },
-    { text: '{בְּךָ}', gloss: T('en ti — {בְּ} + {־ךָ}') },
-    { text: '{בָטָחְתִּי}', gloss: T('confío — {־תִּי} = «yo» (Sal 25.2)') },
+    { text: 'יְהוָה אוֹרִי וְיִשְׁעִי', translit: 'Adonai ori veyishʿi', gloss: T('El Señor es mi luz y mi salvación.') },
+    { text: 'נֵר־לְרַגְלִי דְבָרֶךָ', translit: 'ner leragli devarekha', gloss: T('Lámpara para mi pie es tu palabra.') },
+    { text: 'עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי', translit: 'ʿammekh ʿammi velohayikh elohay', gloss: T('Tu pueblo es mi pueblo, y tu Dios es mi Dios.') },
+    { text: 'בֵּן נִתַּן־לָנוּ', translit: 'ben nittan lanu', gloss: T('Un hijo nos ha sido dado.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Los diez sufijos pronominales'),
-      head: [T('Persona'), T('Sufijo'), T('Ejemplo con {סוּס}'), T('Glosa')],
-      rows: [
-        [T('1.ª sing.'), '{־ִי}', '{סוּסִי}', T('mi caballo')],
-        [T('2.º masc. sing.'), '{־ְךָ}', '{סוּסְךָ}', T('tu caballo')],
-        [T('2.ª fem. sing.'), '{־ְךְ}', '{סוּסְךְ}', T('tu caballo')],
-        [T('3.º masc. sing.'), '{־וֹ}', '{סוּסוֹ}', T('su caballo')],
-        [T('3.ª fem. sing.'), '{־ָהּ}', '{סוּסָהּ}', T('su caballo')],
-        [T('1.ª pl.'), '{־ֵנוּ}', '{סוּסֵנוּ}', T('nuestro caballo')],
-        [T('2.ª pl. masc.'), '{־ֵיכֶם}', '{סוּסֵיכֶם}', T('vuestro caballo')],
-        [T('3.ª pl.'), '{־ָם}', '{סוּסָם}', T('su caballo')],
-        [T('2.ª pl. fem.'), '{־ֵיכֶן}', '{סוּסֵיכֶן}', T('vuestro caballo (f.)')],
-        [T('3.ª pl. fem.'), '{־ָן}', '{סוּסָן}', T('su caballo (f.)')],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — El mismo sufijo en tres funciones'),
-      head: [T('Función'), T('Base + sufijo'), T('Resultado'), T('Glosa')],
-      rows: [
-        [T('Posesión (sustantivo)'), '{סוּס} + {־ִי}', '{סוּסִי}', T('mi caballo')],
-        [T('Objeto (verbo)'), '{שָׁמַר} + {־נִי}', '{שְׁמָרַנִי}', T('me guardó')],
-        [T('Objeto indirecto (preposición)'), '{ב} + {־ךָ}', '{בְּךָ}', T('en ti')],
-      ],
-    },
-    {
-      caption: T('Tabla 3 — Formas famosas que debes conocer'),
-      head: [T('Forma'), T('Análisis'), T('Glosa')],
-      rows: [
-        ['{אָבִי}', T('{אָב} + {־ִי} (forma asimilada)'), T('mi padre')],
-        ['{אָבִינוּ}', T('{אָב} + {־ינוּ}'), T('nuestro padre')],
-        ['{בְּרָאוֹ}', T('{בָּרָא} + {־וֹ} (objeto)'), T('lo creó')],
-        ['{עִמִּי}', T('{עִם} + {־ִי}'), T('conmigo')],
-        ['{אֵלֶיךָ}', T('{אֶל} + {־ךָ}'), T('a ti')],
-        ['{לָנוּ}', T('{ל} + {־נוּ}'), T('a nosotros')],
-        ['{בְּךָ}', T('{ב} + {־ךָ}'), T('en ti')],
-        ['{בֵּיתִי}', T('ambigua: posesión o locativo'), T('mi casa / dentro de mí')],
-      ],
-    },
+    { caption: T('Los sufijos con un nombre y con una preposición'), head: [T('Persona'), T('Un caballo'), T('Varios'), 'לְ'], rows: [[T('yo'), 'סוּסִי', 'סוּסַי', 'לִי'], [T('tú, masc.'), 'סוּסְךָ', 'סוּסֶיךָ', 'לְךָ'], [T('tú, fem.'), 'סוּסֵךְ', 'סוּסַיִךְ', 'לָךְ'], [T('él'), 'סוּסוֹ', 'סוּסָיו', 'לוֹ'], [T('ella'), 'סוּסָהּ', 'סוּסֶיהָ', 'לָהּ'], [T('nosotros'), 'סוּסֵנוּ', 'סוּסֵינוּ', 'לָנוּ'], [T('vosotros'), 'סוּסְכֶם', 'סוּסֵיכֶם', 'לָכֶם'], [T('ellos'), 'סוּסָם', 'סוּסֵיהֶם', 'לָהֶם']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué quiere decir {סוּסוֹ}?'), options: [T('el caballo de ella'), T('mi caballo'), T('el caballo de él')], answer: 2, explanation: T('{־וֹ} al final es «de él»; «de ella» sería {־ָהּ}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe «mi voz», a partir de {קוֹל}: ___'), answer: ['קוֹלִי', 'קֹלִי'], hint: T('Solo se añade una letra.'), explanation: T('El sufijo de «mi» es {־ִי}.') },
+    { kind: 'choose', prompt: T('¿Cuál de estas formas habla de varios caballos?'), options: [T('סוּסֵנוּ'), T('סוּסָם'), T('סוּסֵינוּ')], answer: 2, explanation: T('La {י} antes de {־נוּ} muestra que son varios: «nuestros caballos».') },
+    { kind: 'match', prompt: T('Une la forma con su sentido.'), pairs: [{ a: 'לִי', b: T('a mí') }, { a: 'לָנוּ', b: T('a nosotros') }, { a: 'לוֹ', b: T('a él') }, { a: 'לָהּ', b: T('a ella') }], answer: [0, 1, 2, 3], explanation: T('Son los mismos finales del nombre, ahora unidos a {לְ}.') },
   ],
 };

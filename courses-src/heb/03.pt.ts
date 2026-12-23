@@ -2,190 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  title: T('Substantivos: gênero e número'),
-  subtitle: T('כָּל־דָּבָר — só masculino ou feminino, e três números'),
-  section: T('Substantivos, adjetivos e pronomes'),
-  body: C(`## Não existe neutro
+  title: T('Nomes: gênero e número'),
+  subtitle: T('סוּס, סוּסִים; תּוֹרָה, תּוֹרוֹת'),
+  section: T('Nomes, adjetivos e pronomes'),
+  bibleRef: ['GEN.1.27', 'GEN.5.4'],
+  body: C(`Todo nome hebraico é masculino ou feminino. Há singular, plural e, para algumas palavras, o dual, que indica um par.
 
-Todo substantivo hebraico é **masculino** ou **feminino**, sem exceção (Gesenius §97). Isso não tem nada a ver com sexo nem com natureza: {מֶלֶךְ} «rei» é masculino e {מַלְכָּה} «rainha» é feminino; {חֶסֶד} «amor firme» é masculino, embora termine em {-ֶת}, e {אוֹר} «luz» é masculino, embora seja abstrato. O gênero decide concordância, não tradução — e o português/espanhol obriga você a inventar um gênero que o hebraico não tem.
+## O feminino
 
-Por isso, quando o hebraico diz {רוּחַ} «espírito» no masculino, isso não afirma nada sobre o Espírito: apenas concorda com o adjetivo ou com o verbo que o acompanha.
-
-## Como se reconhece o feminino
-
-A maioria dos femininos termina em {-ָה} (qamats + he): {מַלְכָּה} «rainha», {אִשָּׁה} «mulher», {לָשׁוֹן} «língua», {תּוֹרָה} «instrução». Um punhado termina em {-ֶת} (segol + tav), como {בַּת} «filha». Mas a terminação é pista, não prova: {מֶלֶךְ} «rei» também termina em {-ֶת} e é masculino.
-
-
-Regra prática: na dúvida, pergunte ao plural: {-ִים} revela masculino, {-וֹת} revela feminino. É o truque que funciona mesmo quando a terminação engana.
+O masculino singular não tem marca. O feminino termina muitas vezes em {־ָה} ou em {־ת}: {תּוֹרָה} (tora) «ensino», {בַּת} (bat) «filha», {בְּרִית} (berit) «aliança».
 
 ## O plural
 
-O plural masculino acrescenta {-ִים}: {סוּס} → {סוּסִים} «cavalos», {יוֹם} → {יָמִים} «dias», {מֶלֶךְ} → {מְלָכִים} «reis». O plural feminino acrescenta {-וֹת}: {מַלְכָּה} → {מְלָכוֹת} «rainhas», {בַּת} → {בָּנוֹת} «filhas», {אִשָּׁה} → {נָשִׁים} «mulheres».
-
-Os nouns segmentais (segolates, como {מֶלֶךְ} «rei») têm um plural que parece vir de outra palavra: {מְלָכִים} traz o {ָ} que o singular não tinha. Isso é um resíduo do plural {מְלָכִים} formado sobre uma base antiga; na prática, basta aprender o par completo.
-
-## Plurais irregulares
-
-Alguns plurais fogem do padrão e precisam ser decorados: {אִשָּׁה} → {נָשִׁים}, {בַּיִת} → {בָּתִּים} «casas», {עִיר} → {עָרִים} «cidades», {אָדָם} → {אֲנָשִׁים} «pessoas», {שֶׁמֶשׁ} → {שַׁמַּיִם} «sóis», {בֵּן} → {בָּנִים} «filhos». Em todos, o padrão {-ִים} continua: o que muda é a base.
+O final comum do masculino é {־ִים}: {סוּס} (sus) «cavalo», {סוּסִים} (susim) «cavalos». O do feminino é {־וֹת}: {תּוֹרוֹת} (torot) «ensinos, leis».
 
 ## O dual
 
-O dual é a marca mais original da língua: {-ַיִם} (yim) indica exatamente dois: {יָדַיִם} «(duas) mãos», {עֵינַיִם} «olhos», {רַגְלַיִם} «pés», {שָׁמַיִם} «céus», {מַיִם} «águas», {אֲחֵי} «dois irmãos».
+O final {־ַיִם} aparece no que vem aos pares: {יָד} (yad) «mão», {יָדַיִם} (yadayim) «duas mãos, mãos». Também está em {יוֹמַיִם} (yomayim) «dois dias».
 
-Na Bíblia o dual é constante: {אֵחֶיךָ} «teu irmão» pode significar «teus dois irmãos», e {שְׁנֵי} «dois» em {שְׁנֵי אֲנָשִׁים} é literalmente «duas pessoas». Os plurais de um dual raramente existem: na prática, {שָׁמַיִם} já funciona como plural de {שָׁמָה} «céu», e {שָׁמֵי} é a forma frequentíssima em locuções como {שָׁמֵי אֲדָם} «céus de terra».
+## O final engana
 
-Palavras para reter: {יוֹם} «dia», {אוֹר} «luz», {אֶרֶץ} «terra» — as três reaparecem em Gênesis 1 e em Salmo 19.`),
+O final do plural nem sempre mostra o gênero. {אָב} (av) «pai» é masculino e faz {אָבוֹת} (avot). {עִיר} (ʿir) «cidade» é feminino e faz {עָרִים} (ʿarim). {אִשָּׁה} (ishsha) «mulher» faz {נָשִׁים} (nashim).
+
+## Femininos sem marca
+
+{אֶרֶץ} (erets) «terra» e {רוּחַ} (ruaḥ) «espírito», em geral, são femininos. As partes do corpo que vêm aos pares também costumam ser femininas, como {יָד} e {עַיִן} (ʿayin) «olho».`),
   vocab: [
-    V('סוּסִים', 'סוּס', 'cavalos'),
-    V('יָמִים', 'יוֹם', 'dias'),
-    V('מְלָכִים', 'מֶלֶךְ', 'reis'),
-    V('מְלָכוֹת', 'מַלְכָּה', 'rainhas'),
-    V('נָשִׁים', 'אִשָּׁה', 'mulheres'),
-    V('בָּנוֹת', 'בַּת', 'filhas'),
-    V('שָׁמַיִם', 'שָׁמַיִם', 'céus'),
-    V('מַיִם', 'מַיִם', 'águas'),
-    V('עֵינַיִם', 'עַיִן', 'olhos (dual)'),
-    V('רַגְלַיִם', 'רֶגֶל', 'pés (dual)'),
-    V('חֶסֶד', 'חֶסֶד', 'amor firme (masc.)'),
-    V('מַלְכָּה', 'מַלְכָּה', 'rainha'),
-    V('אִשָּׁה', 'אִשָּׁה', 'mulher'),
+    V('סוּס', 'סוּס', 'cavalo'),
+    V('בֵּן', 'בֵּן', 'filho'),
     V('בַּת', 'בַּת', 'filha'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual é o plural de «יוֹם» (dia, masculino)?'),
-    options: [T('יוֹמוֹת'), T('יָמִים'), T('יוֹמַיִם'), T('יָמָה')],
-    answer: 1,
-    hint: T('{יוֹם} é masculino, então o plural leva {-ִים}.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual destes substantivos é FEMININO?'),
-      options: [T('מַלְכָּה'), T('מֶלֶךְ'), T('דָּבָר'), T('חֶסֶד')],
-      answer: 0,
-      hint: T('Só uma delas tem plural em {-וֹת} ({מְלָכוֹת}).'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Escreva o plural feminino de «בַּת» (filha).'),
-      answer: 'בָּנוֹת',
-      hint: T('O plural feminino acrescenta {-וֹת}: {בַּת} → {בָּנוֹת}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o substantivo ao seu plural.'),
-      pairs: [
-        { a: '{אִשָּׁה}', b: '{נָשִׁים}' },
-        { a: '{בַּיִת}', b: '{בָּתִּים}' },
-        { a: '{עִיר}', b: '{עָרִים}' },
-        { a: '{מֶלֶךְ}', b: '{מְלָכִים}' },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('O que a forma {מַיִם} «águas» demonstra?'),
-      options: [
-        T('Que o hebraico tem um plural especial para líquidos'),
-        T('Que {-ַיִם} é o dual, usado coletivamente'),
-        T('Que a palavra é feminina porque termina em {-ִים}'),
-        T('Que é um numeral, não um substantivo'),
-      ],
-      answer: 1,
-      hint: T('Regra §4: {-ַיִם} marca dois — usado aqui para um conjunto.'),
-    },
+    V('אִשָּׁה', 'אִשָּׁה', 'mulher'),
+    V('יָד', 'יָד', 'mão'),
+    V('עַיִן', 'עַיִן', 'olho'),
+    V('דָּבָר', 'דָּבָר', 'palavra, coisa'),
+    V('זָכָר', 'זָכָר', 'macho'),
+    V('נְקֵבָה', 'נְקֵבָה', 'fêmea'),
+    V('יֶלֶד', 'יֶלֶד', 'menino'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Todo substantivo hebraico é masculino ou feminino: não há neutro, e o gênero nunca indica sexo nem natureza.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'A terminação não decide o gênero: {-ֶת} aparece em {מֶלֶךְ} (masc.) e {-ַיִם} em {מַיִם} (fem.). Na dúvida, veja o plural.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('Plural masculino {-ִים}, plural feminino {-וֹת}: {מֶלֶךְ} → {מְלָכִים}, {מַלְכָּה} → {מְלָכוֹת}.'),
-    },
-    {
-      n: '4',
-      text: T(
-        'O dual {-ַיִם} marca exatamente dois: {עֵינַיִם} «olhos», {רַגְלַיִם} «pés», {שָׁמַיִם} «céus», {מַיִם} «águas».',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'O número concorda com o adjetivo e com o verbo: {מְלָכִים טוֹבִים} «reis bons» (pl. masc.), {מְלָכוֹת טוֹבוֹת} «rainhas boas» (pl. fem.).',
-      ),
-    },
+    { n: '1', text: T('Plural: {־ִים} em geral para o masculino, {־וֹת} em geral para o feminino.') },
+    { n: '2', text: T('O dual {־ַיִם} indica um par.') },
+    { n: '3', text: T('Aprenda o gênero e o plural junto com a palavra: {אָב}, {אָבוֹת}, masculino.') },
   ],
   notes: [
-    {
-      label: T('Pegadinha:'),
-      text: T(
-        'Muitos iniciantes traduzem {מַלְכָּה} por «rei» quando o contexto égender neutro. Lembre-se de que {מֶלֶךְ}/{מַלְכָּה} é o par rei/rainha, e que o par {אִישׁ}/{אִשָּׁה} é homem/mulher: são dois pares independentes, não sinônimos. O plural {אֲנָשִׁים} pode traduzir «homens» ou «gente» conforme o verbo.',
-      ),
-    },
-    {
-      label: T('Para o próximo capítulo:'),
-      text: T(
-        'Saber o gênero de um substantivo é o que permite concordar o adjetivo. No capítulo 4 você verá que {טוֹבָה} concorda com {מַלְכָּה} mas não com {מֶלֶךְ} — e que o artigo {הַ} é repetido nos dois quando o substantivo é determinado.',
-      ),
-    },
+    { label: T('Plural na forma'), text: T('{אֱלֹהִים} (elohim) tem final de plural. Quando é o Deus de Israel, o verbo costuma ficar no singular: «Deus criou». Quando são deuses, o verbo vai para o plural. {שָׁמַיִם} (shamayim) «céus» e {מַיִם} (mayim) «água» não têm singular em uso.') },
   ],
   examples: [
-    { text: '{מֶלֶךְ}', gloss: T('rei (masc.) → {מַלְכָּה} rainha (fem.)') },
-    { text: '{סוּסִים}', gloss: T('cavalos (pl. masc. de {סוּס})') },
-    { text: '{יָמִים}', gloss: T('dias (pl. masc. de {יוֹם})') },
-    { text: '{מְלָכוֹת}', gloss: T('rainhas (pl. fem. de {מַלְכָּה})') },
-    { text: '{נָשִׁים}', gloss: T('mulheres — plural irregular de {אִשָּׁה}') },
-    { text: '{בָּנוֹת}', gloss: T('filhas — o {ו} fecha a última sílaba de {בַּת}') },
-    { text: '{שָׁמַיִם}', gloss: T('céus — dual, também usado como plural') },
-    { text: '{מַיִם}', gloss: T('águas — dual coletivo, com som de {y}') },
-    { text: '{רַגְלַיִם}', gloss: T('pés (dual) — volta no Salmo 110:1 ({לְרַגְלֶיךָ})') },
-    { text: '{חֶסֶד}', gloss: T('amor firme — termina em {-ֶת} mas é MASCULINO') },
-    { text: '{אֲנָשִׁים}', gloss: T('pessoas — plural de {אָדָם}, com nome próprio') },
+    { text: 'זָכָר וּנְקֵבָה', translit: 'zakhar uneqeva', gloss: T('Macho e fêmea.') },
+    { text: 'וַיּוֹלֶד בָּנִים וּבָנוֹת', translit: 'vayyoled banim uvanot', gloss: T('E gerou filhos e filhas.') },
+    { text: 'וְהַיָּדַיִם יְדֵי עֵשָׂו', translit: 'vehayyadayim yede ʿesav', gloss: T('Mas as mãos são as mãos de Esaú.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Como descobrir o gênero'),
-      head: [T('Pista'), T('Masculino'), T('Feminino')],
-      rows: [
-        [T('Terminação'), '{מֶלֶךְ} {סוּס} {יוֹם} {דָּבָר}', '{מַלְכָּה} {אִשָּׁה} {לָשׁוֹן} {תּוֹרָה}'],
-        [T('Plural'), '{-ִים}', '{-וֹת}'],
-        [T('Artigo'), '{הַמֶּלֶךְ} {הַיּוֹם}', '{הַמַּלְכָּה} {הַתּוֹרָה}'],
-        [T('Atenção'), '{חֶסֶד} (termina em -ֶת!)', '{שָׁמַיִם} (vogais de água!)'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Número: singular, dual e plural'),
-      head: [T('Lemma'), T('Singular'), T('Dual'), T('Plural')],
-      rows: [
-        ['{מֶלֶךְ}', '{מֶלֶךְ}', '{שְׁנֵי מְלָכִים}', '{מְלָכִים}'],
-        ['{סוּס}', '{סוּס}', '{סֻסַּיִם}', '{סוּסִים}'],
-        ['{אִשָּׁה}', '{אִשָּׁה}', '{שְׁתֵּי נָשִׁים}', '{נָשִׁים}'],
-        ['{שָׁמַיִם}', '{שָׁמַיִם}', '—', '—'],
-        ['{מַיִם}', '{מַיִם}', '—', '—'],
-      ],
-    },
-    {
-      caption: T('Tabela 3 — Plurais irregulares que você vai reencontrar'),
-      head: [T('Singular'), T('Glosa'), T('Plural'), T('Glosa')],
-      rows: [
-        ['{אִשָּׁה}', T('mulher'), '{נָשִׁים}', T('mulheres')],
-        ['{בַּיִת}', T('casa'), '{בָּתִּים}', T('casas')],
-        ['{עִיר}', T('cidade'), '{עָרִים}', T('cidades')],
-        ['{אָדָם}', T('ser humano'), '{אֲנָשִׁים}', T('pessoas')],
-        ['{בֵּן}', T('filho'), '{בָּנִים}', T('filhos')],
-        ['{דֶּרֶךְ}', T('caminho'), '{דְּרָכִים}', T('caminhos')],
-      ],
-    },
+    { caption: T('Singular e plural'), head: [T('Sentido'), 'Singular', 'Plural', T('Gênero')], rows: [[T('cavalo'), 'סוּס', 'סוּסִים', T('masculino')], [T('palavra'), 'דָּבָר', 'דְּבָרִים', T('masculino')], [T('filho'), 'בֵּן', 'בָּנִים', T('masculino')], [T('filha'), 'בַּת', 'בָּנוֹת', T('feminino')], [T('pai'), 'אָב', 'אָבוֹת', T('masculino')], [T('mulher'), 'אִשָּׁה', 'נָשִׁים', T('feminino')], [T('cidade'), 'עִיר', 'עָרִים', T('feminino')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual é o plural de {אָב}?'), options: [T('אָבוֹת'), T('אָבִים'), T('אָבַיִם')], answer: 0, explanation: T('{אָב} é masculino, mas faz o plural em {־וֹת}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escreva o plural de {סוּס}: ___ «cavalos».'), answer: 'סוּסִים', hint: T('É o final mais comum do masculino.'), explanation: T('O final {־ִים} se junta à palavra, que não muda.') },
+    { kind: 'choose', prompt: T('O que indica o final de {יָדַיִם}?'), options: [T('um par'), T('uma só coisa'), T('uma pergunta')], answer: 0, explanation: T('{־ַיִם} é o dual, o número do que vem em dois.') },
+    { kind: 'match', prompt: T('Ligue o singular ao plural.'), pairs: [{ a: 'בֵּן', b: 'בָּנִים' }, { a: 'בַּת', b: 'בָּנוֹת' }, { a: 'אִשָּׁה', b: 'נָשִׁים' }, { a: 'עִיר', b: 'עָרִים' }], answer: [0, 1, 2, 3], explanation: T('Esses plurais são irregulares: aprenda-os junto com o singular.') },
   ],
 };

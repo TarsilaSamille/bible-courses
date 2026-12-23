@@ -2,239 +2,55 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 23,
-  title: T('Reading: Psalm 1'),
-  subtitle: T('אַשְׁרֵי־הָאִישׁ — blessed is the man who does not sit'),
-  section: T('Reading and capstone'),
-  body: C(`## The text
+  title: T('Reading: Psalm 1:1-3'),
+  subtitle: T('אַשְׁרֵי־הָאִישׁ'),
+  section: T('Readings and combined forms'),
+  bibleRef: ['PSA.1.1-3'],
+  body: C(`The psalm describes a person first by what he does not do, then by what he does.
 
-{אַשְׁרֵי־הָאִישׁ אֲשֶׁר ׀ לֹא הָלַךְ בַּעֲצַת רְשָׁעִים וּבְדֶרֶךְ חַטָּאִים לֹא עָמָד וּבְמוֹשַׁב לֵצִים לֹא יָשָׁב}
+## Verse 1
 
-«Blessed is the man who walks not in the counsel of the wicked, nor stands in the way of sinners, nor sits in the seat of scoffers.»
+{אַשְׁרֵי־הָאִישׁ} (ashre haish) "happy is the man": {אַשְׁרֵי} is a noun in the construct plural, literally "the happinesses of". Three negated qatals follow: {לֹא הָלַךְ} (lo halakh) "did not walk", {לֹא עָמָד} (lo ʿamad) "did not stand", {לֹא יָשָׁב} (lo yashav) "did not sit". The three move from walking to standing and to sitting down.
 
-{כִּי אִם בְּתוֹרַת יְהוָה חֶפְצוֹ וּבְתוֹרָתוֹ יֶהְגֶּה יוֹמָם וָלֵילָה}
+## Verse 2
 
-«But in the law of the LORD is his delight; and he meditates on it day and night.»
+{בְּתוֹרַת יְהוָה חֶפְצוֹ} (betorat Adonai ḥeftso) "in the law of the Lord is his delight": a sentence without a verb. Then comes a yiqtol, what he does continually: {יֶהְגֶּה} (yehge) "he meditates", or "murmurs", in a low voice.
 
-{וְהָיָה כְּעֵץ שָׁתוּל עַל־פַּלְגֵי מָיִם אֲשֶׁר פִּרְיוֹ יִתֵּן בְּעִתּוֹ וְעָלֵהוּ לֹא־יִבּוֹל וְכָל־אֲשֶׁר־יַעֲשֶׂה יַצְלִיחַ}
+## Verse 3
 
-«And he shall be like a tree planted by the streams of water, that brings forth its fruit in its season; whose leaf also shall not wither; and whatsoever he does shall prosper.»
-
-## Verse 1: a nominal clause
-
-{אַשְׁרֵי} is a feminine noun — «blessedness» — and it stands in the **construct**: it is bound to {הָאִישׁ} «the man». The whole phrase {אַשְׁרֵי־הָאִישׁ} means «the blessedness of the man», which we naturally render «blessed is the man».
-
-Notice what {אַשְׁרֵי} is **not**: not an article-less noun, not a verb. Verse 1 has no verb at all — and it is still one of the clearest sentences in the Bible, because Hebrew accepts nominal clauses (ch. 12).
-
-{אֲשֶׁר} is the relative (ch. 19): «who did not walk».
-
-## The ladder of verse 1
-
-The three verbs form an escalation: {הָלַךְ} «he walked» · {עָמָד} «he stood» · {יָשָׁב} «he sat».
-
-Note that all three come **negated** by {לֹא} and carry **no** article, unlike {הָאִישׁ}. The negation {לֹא} + qatal (3rd m.) appears in verse 1 as {לֹא הָלַךְ} — the initial {ה} is the negator, and {לַךְ} is the 3rd m. suffix.
-
-The progression is theological before it is literary: walking is passing, standing is lasting, sitting is permanent. Sin advances in three steps, and each step is harder to undo.
-
-## The three groups
-
-{רְשָׁעִים} «the wicked» · {חַטָּאִים} «the sinners» · {לֵצִים} «the scoffers».
-
-Each comes with its own inseparable preposition: {בַּעֲצַת} «in the counsel» (from {עֵצָה} «counsel») · {בְּדֶרֶךְ} «in the way» (from {דֶּרֶךְ}) · {בְּמוֹשַׁב} «in the seat» (from {מוֹשָׁב}).
-
-They are three sources: the **conversation** (the counsel), the **practice** (the way) and the **chair** (the seat). The noun is in the construct in every case (ch. 7) — the surest mark of the Hebrew genitive.
-
-## Verse 2: {כִּי אִם}
-
-{כִּי} can mean «that, for, when» (ch. 19). Here, with {אִם}, it means «but, rather»: {כִּי אִם} «but indeed». It is a turn of the page — the psalm changes subject without changing topic.
-
-{חֶפְצוֹ} «his delight» is the noun {חֵפֶץ} with the {־וֹ} suffix (3rd m., ch. 8). And {יֶהְגֶּה} is the **hiphil** of {הגה} «to think»: «to cause to think», therefore «to meditate». The {ֶ} in place of {ַ} shows the verb was turned causative.
-
-{יוֹמָם וָלֵילָה} «day and night» — two nouns in the construct, without the article, to form the adverb.
-
-## Verse 3: the tree
-
-{שָׁתוּל} is the **passive participle** of {שׁתל} «to plant» (ch. 14). {פַּלְגֵי} is the **dual** of {פֶּלֶג} «stream» in the construct: the two banks of a brook, or the two sides of a river.
-
-The finest part of the verse is in the verb: {יִתֵּן בְּעִתּוֹ} «he gives [fruit] in its season». The root {עת} «time» (ch. 20) with the {־וֹ} suffix «his» — the tree gives in due time, without haste.
-
-And {וְעָלֵהוּ לֹא־יִבּוֹל} «whose leaf shall not wither» carries a jussive ({יִבּוֹל}) with {לֹא} — the strongest negation (ch. 16). The closing clause {כָל־אֲשֶׁר־יַעֲשֶׂה יַצְלִיחַ} «whatever he does shall prosper» ends the psalm with a result verb: {יַצְלִיחַ} (hiphil of {צלח} «to succeed»).
-
-## Verse 4: the contrast
-
-{כֵּן} «thus» (the tree) and {וּבְכֵן} «but not thus» (the wicked): {ֶרֶפֶשׁ} «dust», {וּלְמוֹעֲשֵׂי חָטָא} «and the chaff the wind drives away».
-
-The verb {וּלְמוֹעֲשֵׂי} is a piel participle with a suffix, and it means literally «that is blown away». The psalm's final image is the wind of dryness: whatever a man sows badly is carried off without a burial.
-
-## A garden of roots
-
-Psalm 1 is a linguistic garden. Each pair of words shares a root: {רְשָׁעִים} «the wicked» and {רָשָׁע} «wickedness» · {חַטָּאִים} «sinners» and {חַטָּא} «sin» · {לֵצִים} «scoffers» and {לֵץ} «scorn» · {הָגָה} «to think» and {הֲגִיָּה} «meditation» · {שָׁתוּל} «planted» and {שָׁתַל} «a plant».
-
-The parallelism of verse 3 — {יִתֵּן בְּעִתּוֹ} / {וְעָלֵהוּ לֹא־יִבּוֹל} — shows the psalmist thinks in pairs. When you read Psalms, always look for the second member of the pair: it holds the sense of the first.`),
+{כְּעֵץ שָׁתוּל} (keʿets shatul) "like a planted tree": {שָׁתוּל} is a passive participle. {פִּרְיוֹ יִתֵּן בְּעִתּוֹ} (piryo yitten beʿitto) "gives its fruit in its time" puts the object first. {עָלֵהוּ לֹא־יִבּוֹל} (ʿalehu lo yibbol) "its leaf does not wither". {יַצְלִיחַ} (yatsliaḥ) "prospers", "makes prosper", is Hifil.`),
   vocab: [
-    V('אַשְׁרֵי', 'אַשְׁרֵי', 'blessed, blessedness'),
-    V('הָאִישׁ', 'אִישׁ', 'the man'),
-    V('הָלַךְ', 'הלך', 'he walked'),
-    V('עָמָד', 'עמד', 'he stood, he stopped'),
-    V('יָשָׁב', 'ישׁב', 'he sat'),
-    V('רְשָׁעִים', 'רָשָׁע', 'the wicked'),
-    V('חַטָּאִים', 'חַטָּא', 'the sinners'),
-    V('לֵצִים', 'לֵץ', 'the scoffers'),
-    V('תּוֹרָה', 'תּוֹרָה', 'instruction, law'),
-    V('חֶפְצוֹ', 'חֵפֶץ', 'his delight'),
-    V('יֶהְגֶּה', 'הגה', 'he meditates (hiphil)'),
-    V('שָׁתוּל', 'שׁתל', 'planted (part.)'),
-    V('פַּלְגֵי', 'פֶּלֶג', 'streams of (dual)'),
-    V('יַצְלִיחַ', 'צלח', 'shall prosper'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What is the ladder of action in Psalm 1:1?'),
-    options: [
-      T("Walk → stand → sit (sin's progress)"),
-      T('Sing → dance → sleep'),
-      T('See → hear → speak'),
-      T('Climb → descend → stop'),
-    ],
-    answer: 0,
-    hint: T('The three verbs are {הָלַךְ}, {עָמָד} and {יָשָׁב}, all with {לֹא}.'),
-  },
-  exercises: [
-    {
-      kind: 'match',
-      prompt: T('Match the verb to its sense.'),
-      pairs: [
-        { a: '{הָלַךְ}', b: T('to walk') },
-        { a: '{עָמָד}', b: T('to stand, to stop') },
-        { a: '{יָשָׁב}', b: T('to sit') },
-        { a: '{יֶהְגֶּה}', b: T('to meditate') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Why is {אַשְׁרֵי־הָאִישׁ} a nominal clause?'),
-      options: [
-        T('Because it has no verb: only two nouns'),
-        T('Because {אַשְׁרֵי} is a verb'),
-        T('Because {הָאִישׁ} is in the construct'),
-        T('Because it uses {לֹא}'),
-      ],
-      answer: 0,
-      hint: T('Rule §1: {אַשְׁרֵי} is a noun, and so is {הָאִישׁ}.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete Psalm 1:2: «{יוֹמָם} וָ___» (day and night).'),
-      answer: 'לֵילָה',
-      hint: T('It is {לַיְלָה} «night» in the construct, with the {ֵ} vowel.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {יֶהְגֶּה} «he meditates», what shows the verb is hiphil?'),
-      options: [
-        T('The {ֶ} vowel instead of {ַ}'),
-        T('The {הִ} prefix'),
-        T('The {־וֹ} suffix'),
-        T('The article {הַ}'),
-      ],
-      answer: 0,
-      hint: T('The qal of {הגה} would be {הָגָה}; the hiphil changes the root vowel.'),
-    },
+    V('אַשְׁרֵי', 'אַשְׁרֵי', 'happy, blessed'),
+    V('עֵצָה', 'עֵצָה', 'counsel'),
+    V('רָשָׁע', 'רָשָׁע', 'wicked'),
+    V('חֵפֶץ', 'חֵפֶץ', 'delight, desire'),
+    V('הָגָה', 'הָגָה', 'to murmur, meditate'),
+    V('עֵץ', 'עֵץ', 'tree, wood'),
+    V('פְּרִי', 'פְּרִי', 'fruit'),
+    V('עָלֶה', 'עָלֶה', 'leaf'),
+    V('נָבֵל', 'נָבֵל', 'to wither'),
+    V('הִצְלִיחַ', 'הִצְלִיחַ', 'to prosper, make prosper'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{אַשְׁרֵי} is a noun in the construct: {אַשְׁרֵי־הָאִישׁ} = «the blessedness of the man» = «blessed is the man».',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Three negated verbs form the ladder of sin: {הָלַךְ} walk · {עָמָד} stand · {יָשָׁב} sit.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'Each of the three groups comes with {ב} + a noun in the construct: {בַּעֲצַת} {בְּדֶרֶךְ} {בְּמוֹשַׁב}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{יֶהְגֶּה} is the hiphil of {הגה} «to think»: the {ֶ} instead of {ַ} is the causative signal.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'In the Psalms, words come in pairs: if a root appears twice, the second occurrence holds the sense of the first.',
-      ),
-    },
+    { n: '1', text: T('The qatal can describe what someone does or does not do as a habit, seen as a whole.') },
+    { n: '2', text: T('The object can come before the verb, for emphasis: {פִּרְיוֹ יִתֵּן}.') },
+    { n: '3', text: T('{כְּ} opens the comparison: {כְּעֵץ} "like a tree".') },
   ],
   notes: [
-    {
-      label: T('Exegesis:'),
-      text: T(
-        'The construction {יוֹמָם וָלֵילָה} is an adverb made of two nouns in the construct. The same device appears in {לַיְלָה וְיוֹם} and in phrases like {רֹאשׁ בְּרָכָה} «head of blessing». Hebrew avoids the isolated adverb and builds it out of nouns — more concrete, more pictorial.',
-      ),
-    },
-    {
-      label: T('Note:'),
-      text: T(
-        'The psalms were for centuries sung without pointing: only with {טעמים} (cantillation marks) and helper words like {אמה} and {לו}. The scholar who decoded the vowels, Ben Asher, worked precisely with that oral tradition. When you read Psalms, you are hearing a thousand-year-old voice — the voice that wrote the vowels you now see.',
-      ),
-    },
+    { label: T('Vowels at a pause'), text: T('At the end of a part of the verse the voice pauses, and the vowel often becomes long: {עָמַד} becomes {עָמָד}, {יָשַׁב} becomes {יָשָׁב}. The meaning is the same.') },
   ],
   examples: [
-    { text: '{אַשְׁרֵי}', gloss: T('blessedness (fem., construct)') },
-    { text: '{הָאִישׁ}', gloss: T('the man — article + noun') },
-    { text: '{הָלַךְ}', gloss: T('he walked — qatal of {הלך} «to go»') },
-    { text: '{עָמָד}', gloss: T('he stood, he stopped') },
-    { text: '{יָשָׁב}', gloss: T('he sat') },
-    { text: '{בַּעֲצַת}', gloss: T('in the counsel — {ב} + construct') },
-    { text: '{רְשָׁעִים}', gloss: T('the wicked — plural construct') },
-    { text: '{כִּי אִם}', gloss: T('but rather — {כִּי} with {אִם}') },
-    { text: '{יֶהְגֶּה}', gloss: T('he meditates — hiphil of {הגה}') },
-    { text: '{שָׁתוּל}', gloss: T('planted — passive participle') },
-    { text: '{פַּלְגֵי}', gloss: T('of streams — dual in construct') },
-    { text: '{בְּעִתּוֹ}', gloss: T('in its season — {עת} + {־וֹ}') },
-    { text: '{יַצְלִיחַ}', gloss: T('shall prosper — hiphil of {צלח}') },
-    { text: '{וּלְמוֹעֲשֵׂי}', gloss: T('that is blown away (v. 4)') },
-    { text: '{יוֹמָם וָלֵילָה}', gloss: T('day and night — adverb in construct') },
+    { text: 'אַשְׁרֵי־הָאִישׁ אֲשֶׁר לֹא הָלַךְ בַּעֲצַת רְשָׁעִים', translit: 'ashre haish asher lo halakh baʿatsat reshaʿim', gloss: T('Happy is the man who did not walk in the counsel of the wicked.') },
+    { text: 'וּבְתוֹרָתוֹ יֶהְגֶּה יוֹמָם וָלָיְלָה', translit: 'uvtorato yehge yomam valayela', gloss: T('And on his law he meditates day and night.') },
+    { text: 'וְהָיָה כְּעֵץ שָׁתוּל עַל־פַּלְגֵי מָיִם', translit: 'vehaya keʿets shatul ʿal palge mayim', gloss: T('And he will be like a tree planted by streams of water.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Psalm 1:1-3 word by word'),
-      head: [T('Word'), T('Gloss'), T('Analysis')],
-      rows: [
-        ['{אַשְׁרֵי}', T('blessedness'), T('feminine noun in construct')],
-        ['{הָאִישׁ}', T('the man'), T('article + noun')],
-        ['{אֲשֶׁר}', T('that'), T('invariable relative (ch. 19)')],
-        ['{הָלַךְ}', T('he walked'), T('3rd m. qatal of {הלך}')],
-        ['{בַּעֲצַת}', T('in the counsel'), T('{ב} + construct of {עֵצָה}')],
-        ['{רְשָׁעִים}', T('the wicked'), T('plural construct')],
-        ['{חַטָּאִים}', T('the sinners'), T('plural construct')],
-        ['{לֵצִים}', T('the scoffers'), T('plural construct')],
-        ['{כִּי אִם}', T('but, rather'), T('contrastive conjunction')],
-        ['{חֶפְצוֹ}', T('his delight'), T('{חֵפֶץ} + {־וֹ}')],
-        ['{יֶהְגֶּה}', T('he meditates'), T('hiphil of {הגה} «to think»')],
-        ['{שָׁתוּל}', T('planted'), T('passive participle of {שׁתל}')],
-        ['{פַּלְגֵי}', T('of streams'), T('dual in construct')],
-        ['{יִתֵּן בְּעִתּוֹ}', T('gives in its season'), T('{עת} + {־וֹ} (suffix)')],
-        ['{יַצְלִיחַ}', T('shall prosper'), T('hiphil of {צלח} «to succeed»')],
-      ],
-    },
-    {
-      caption: T('Table 2 — The garden of roots in Psalm 1'),
-      head: [T('Root'), T('Noun'), T('Verb / derivative')],
-      rows: [
-        ['{רשׁע}', '{רָשָׁע} «impiedade»', '{רְשָׁעִים} «os ímpios»'],
-        ['{חטא}', '{חַטָּא} «pecado»', '{חַטָּאִים} «os pecadores»'],
-        ['{לץ}', '{לֵץ} «escárnio»', '{לֵצִים} «os escarnecedores»'],
-        ['{הגה}', '{הָגָה} «pensamento»', '{יֶהְגֶּה} «medita» (hiphil)'],
-        ['{שׁתל}', '{שָׁתַל} «plantio»', '{שָׁתוּל} «plantado» (part.)'],
-        ['{עת}', '{עֵת} «tempo»', '{בְּעִתּוֹ} «no tempo dele»'],
-      ],
-    },
+    { caption: T('The forms of the psalm'), head: [T('Form'), T('What it is'), T('Meaning')], rows: [['הָלַךְ', 'qatal', T('walked')], ['יֶהְגֶּה', 'yiqtol', T('meditates')], ['שָׁתוּל', T('passive participle'), T('planted')], ['יַצְלִיחַ', 'yiqtol, Hifil', T('prospers')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{שָׁתוּל} "planted" has the same pattern as:'), options: [T('כֹּתֵב'), T('יִכְתֹּב'), T('כָּתוּב')], answer: 2, explanation: T('"A" and then "u": passive participle of the Qal.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in "like" attached to the word {עֵץ}: ___ {שָׁתוּל} "like a planted tree".'), answer: 'כְּעֵץ', hint: T('A one-letter preposition plus the word.'), explanation: T('{כְּ} is attached to the noun; without the article, the sheva stays.') },
+    { kind: 'choose', prompt: T('In {פִּרְיוֹ יִתֵּן}, what is {פִּרְיוֹ}?'), options: [T('the subject: the one who gives'), T('a command'), T('the object: "its fruit"')], answer: 2, explanation: T('The tree is the one that gives; the fruit is what it gives, placed first.') },
+    { kind: 'match', prompt: T('Match the Hebrew with its meaning.'), pairs: [{ a: 'חֶפְצוֹ', b: T('his delight') }, { a: 'פִּרְיוֹ', b: T('its fruit') }, { a: 'עָלֵהוּ', b: T('its leaf') }, { a: 'בְּעִתּוֹ', b: T('in its time') }], answer: [0, 1, 2, 3], explanation: T('The ending {־וֹ}, and here also {־הוּ}, is "his, its".') },
   ],
 };

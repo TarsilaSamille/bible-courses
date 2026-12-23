@@ -2,218 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('Os binyanim'),
-  subtitle: T('קָדַשׁ, קִדַּשׁ, הִקְדִּישׁ — uma raiz, sete moldes'),
-  section: T('Verbo e numeral'),
-  body: C(`## Sete maneiras de dizer a mesma raiz
+  title: T('Os sete moldes do verbo'),
+  subtitle: T('מָלַךְ, הִמְלִיךְ, הָמְלַךְ'),
+  section: T('Verbos e números'),
+  bibleRef: ['GEN.6.9', 'GEN.44.3', '1SA.8.22'],
+  body: C(`A mesma raiz pode entrar em moldes diferentes, e cada um muda o sentido. Cada molde se chama binyan, «construção». Há sete principais.
 
-Uma raiz hebraica não é um verbo pronto: é um esquema de consoantes que precisa de um **molde** (binyán, «construção») para virar verbo (Gesenius §39-53). São sete moldes principais, e cada um acrescenta um matiz de sentido. Tome {קדשׁ} «santo»:
+## Qal, o básico
 
-{קָדַשׁ} **qal** — {קָדַשׁ} «ele foi/é santo»
-{נִקְדַּשׁ} **niphal** — {נִקְדַּשׁ} «ele foi santificado»
-{קִדַּשׁ} **piel** — {קִדַּשׁ} «ele santificou»
-{קֻדַּשׁ} **pu'al** — {קֻדַּשׁ} «foi santificado»
-{הִקְדִּישׁ} **hiphil** — {הִקְדִּישׁ} «ele fez santificar»
-{הָקְדַּשׁ} **hopal** — {הָקְדַּשׁ} «foi feito santo»
-{הִתְקַדֵּשׁ} **hitpael** — {הִתְקַדֵּשׁ} «ele se santificou»
+É a forma simples que você já conhece: {מָלַךְ} (malakh) «ele reinou».
 
-Um único esquema de três consoantes produz sete verbos completos, com prefixo, dagesh e vogais próprios.
+## Nifal
 
-## Como cada molde se forma
+Começa com {נִ} no qatal. Muitas vezes é passivo ou reflexivo: {נִשְׁמַר} (nishmar) «foi guardado» ou «guardou-se».
 
-O qal é o molde de base: a raiz conserva as consoantes, vogal e tem a primeira letra forte. Cada molde seguinte modifica o esqueleto de um jeito previsível:
+## Piel e Pual
 
-**Niphal** acrescenta o prefixo {נִ} e um dagesh na 2.ª letra: {קדשׁ} → {נִקְדַּשׁ}
-**Piel** duplica a 2.ª letra: {קדשׁ} → {קִדַּשׁ}
-**Hiphil** acrescenta o prefixo {הִ} e desloca a vogal: {קָדַשׁ} → {הִקְדִּישׁ}
-**Hitpael** soma {הִ} + {ת} e alonga a vogal: {הִתְקַדֵּשׁ}
+A letra do meio é dobrada. O Piel é ativo: {קִדַּשׁ} (qiddash) «ele consagrou». O Pual é o seu passivo, com a vogal «u»: {שֻׁלַּח} (shullaḥ) «foi despedido».
 
-Quando o molde começa com {ה}, a vogal pode ficar {ָ} (qamats) em vez de {ַ} (pataj) — é o mesmo mecanismo do artigo {הָ} (cap. 1).
+## Hifil e Hofal
 
-## O que cada molde significa
+O Hifil começa com {הִ} e muitas vezes faz alguém agir: {הִמְלִיךְ} (himlikh) «fez reinar». O Hofal é o seu passivo: {הָמְלַךְ} (homlakh) «foi feito rei». Aqui o qamats se lê «o».
 
-Qal é o valor neutro: «fazer» sem mais. Niphal acrescenta passividade, reflexo ou reciprocidade: {נִשְׁמַר} «ele se guardou», {נִקְדַּשׁ} «foi santificado». Piel é o intensive-factivo: «tornar santo», «abençoar» ({בֵּרַךְ} a partir de {ברך}). Pu'al é o passivo do qal. Hiphil é o causativo por excelência: «fazer alguémpto fazer» ({הִקְדִּישׁ}). Hopal é o passivo do hiphil. Hitpael é o piel reflexivo.
+## Hitpael
 
-Com outras raízes o sistema brilha ainda mais: {שׁמַר} «guardar» → {נִשְׁמַר} «guardar-se», {הִשְׁמַר} «fazer guardar», {הִשְׁמֹר} «ser guardado». {נָתַן} «dar» → {נִתַּן} «ser dado», {הִנָּתֵן} «dar a alguém».
+Começa com {הִתְ} e em geral volta a ação para quem a faz: {הִתְקַדֵּשׁ} (hitqaddesh) «ele se consagrou».
 
-## Participios: onde o molde fica visível
+## Um cuidado
 
-O participio mostra o molde com clareza, porque repete o prefixo:
-
-{קֹדֶשׁ} (qal) «santo» · {נִקְדֵּשׁ} (niphal) «santificado» · {מַקְדֵּשׁ} (hiphil) «santificador» · {קָדוּשׁ} (pu'al) «santo [passivo]»
-
-A frase de Is 6:3 — {קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהוָה} «Santo, santo, santo é o SENHOR» — usa um particípio, {קָדוֹשׁ}, que vem da mesma raiz {קדשׁ}. A raiz que governa o capítulo aparece três vezes na mesma frase: uma raiz, três participios, um único Deus.
-
-## Nem toda raiz tem sete moldes
-
-As raízes trilitéricas completas aceitam os sete; as defectivas ({אמר} «dizer», {הלך} «ir») e as guturais ({שׁמר}) às vezes perdem um. E há verbos whose dagesh disappears em formas específicas. Portanto: aprenda o padrão, mas sempre confirme a forma na palavra que você está lendo.
-
-## Resumo visual
-
-Se você lembrar apenas da raiz e do que cada molde faz, consegue ler qualquer verbo. Este é o maior salto de raciocínio do curso: a raiz é o lexema, o molde é a flexão.`),
+O sentido do molde é uma tendência, não uma conta. {דִּבֶּר} (dibber) «falou» é Piel, e não há nele nada de intenso. Confira no dicionário.`),
   vocab: [
-    V('קָדַשׁ', 'קדשׁ', 'ele foi santo (qal)'),
-    V('נִקְדַּשׁ', 'קדשׁ', 'ele foi santificado (niphal)'),
-    V('קִדַּשׁ', 'קדשׁ', 'ele santificou (piel)'),
-    V('קֻדַּשׁ', 'קדשׁ', "foi santificado (pu'al)"),
-    V('הִקְדִּישׁ', 'קדשׁ', 'ele fez santificar (hiphil)'),
-    V('הָקְדַּשׁ', 'קדשׁ', 'foi feito santo (hopal)'),
-    V('הִתְקַדֵּשׁ', 'קדשׁ', 'ele se santificou (hitpael)'),
-    V('בֵּרַךְ', 'ברך', 'ele abençoou (piel)'),
-    V('נִשְׁמַר', 'שׁמר', 'ele se guardou (niphal)'),
-    V('הִשְׁמֹר', 'שׁמר', 'ser guardado (hopal)'),
-    V('קָדוֹשׁ', 'קָדוֹשׁ', 'santo'),
-    V('מַקְדֵּשׁ', 'קדשׁ', 'santificador (part. hifil)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual binyan é «הִקְדִּישׁ»?'),
-    options: [
-      T('Qal (simples)'),
-      T('Niphal (passivo)'),
-      T('Piʿel (intensivo)'),
-      T('Hifil (causativo, prefijo הִ)'),
-    ],
-    answer: 3,
-    hint: T('Olhe o prefixo {הִ} e a vogal {ִ} antes do sufixo {־י}.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('O que {הִשְׁמֹר} significa, dado que {שׁמַר} é «guardar»?'),
-      options: [
-        T('ele guarda (qal)'),
-        T('ele se guarda (niphal)'),
-        T('ser guardado (hopal)'),
-        T('guardar por outrem (hiphil)'),
-      ],
-      answer: 2,
-      hint: T('{הִ} + {שֹׁ} indica hopal: o passivo do causativo.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a forma de {קדשׁ} ao seu molde.'),
-      pairs: [
-        { a: '{קָדַשׁ}', b: T('qal') },
-        { a: '{נִקְדַּשׁ}', b: T('niphal') },
-        { a: '{קִדַּשׁ}', b: T('piel') },
-        { a: '{הִתְקַדֵּשׁ}', b: T('hitpael') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Escreva o qatal hiphil de {קדשׁ} («ele fez santificar»).'),
-      answer: 'הִקְדִּישׁ',
-      hint: T('{קָדַשׁ} → prefixo {הִ}, vogal {ִ} e sufixo {־י} de perfectivo.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em «קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהוָה» (Is 6.3), {קָדוֹשׁ} é:'),
-      options: [
-        T('um particípio da raiz {קדשׁ}'),
-        T('o futuro de {קדשׁ}'),
-        T('um numeral («três»)'),
-        T('um substantivo independente'),
-      ],
-      answer: 0,
-      hint: T('A forma termina em {וֹשׁ} e vem sem artigo: é um particípio (cap. 14).'),
-    },
+    V('מָלַךְ', 'מָלַךְ', 'reinar'),
+    V('הִמְלִיךְ', 'הִמְלִיךְ', 'fazer rei'),
+    V('נִשְׁמַר', 'נִשְׁמַר', 'guardar-se, ser guardado'),
+    V('קִדַּשׁ', 'קִדַּשׁ', 'consagrar, santificar'),
+    V('דִּבֶּר', 'דִּבֶּר', 'falar'),
+    V('שָׁלַח', 'שָׁלַח', 'enviar'),
+    V('הִתְהַלֵּךְ', 'הִתְהַלֵּךְ', 'andar, andar de um lado a outro'),
+    V('הִגִּיד', 'הִגִּיד', 'anunciar, contar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('O verbo hebraico = raiz + molde (binyan). O molde é a flexão; a raiz é o lexema.'),
-    },
-    {
-      n: '2',
-      text: T(
-        "Qal é o valor neutro; niphal é passivo/reflexivo; piel é intensive-factivo; hiphil é causativo; pu'al e hopal são os passivos.",
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Piel dobra a 2.ª letra da raiz; niphal e hiphil acrescentam prefixo ({נִ} e {הִ}) com dagesh na 2.ª letra.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'O participio repete o prefixo do molde: {מַקְדֵּשׁ} é hiphil («santificador»), {קֹדֶשׁ} é qal («santo»).',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Nem toda raiz tem os sete moldes: raízes defectivas e guturais perdem formas. Confira sempre a palavra real.',
-      ),
-    },
+    { n: '1', text: T('Letra do meio dobrada: Piel, Pual ou Hitpael.') },
+    { n: '2', text: T('{הִ} no começo do qatal: Hifil; {הִתְ}: Hitpael; {נִ}: Nifal.') },
+    { n: '3', text: T('Pual é o passivo do Piel, e Hofal é o passivo do Hifil.') },
   ],
   notes: [
-    {
-      label: T('Exegese:'),
-      text: T(
-        "Os binyanim são a principal ferramenta de leitura do hebraico bíblico. Duas frases com o mesmo substantivo podem ter sentidos opostos se o verbo mudar de molde: {פּוֹרְשִׁים} (hifil, «separando») e {פּוֹרְשִׁים} (pu'al, «separados») descrevem ações e estados diferentes. O verbo não é só tempo: é uma atitude em relação a quem age.",
-      ),
-    },
-    {
-      label: T('Curiosidade:'),
-      text: T(
-        'Os sete moldes não são novidade dos gramáticos: eles já estavam no hebraico antigo, quando o povo ainda falava. Os documentos de Ugarit e os textos de Benê Berak do Tabernacle revelam o mesmo sistema — o que significa que os escribas do Antigo Testamento escreviam do mesmo modo que seus bisavós.',
-      ),
-    },
+    { label: T('Os nomes dos moldes'), text: T('{קַל} (qal) quer dizer «leve»: sem nada acrescentado. Os outros nomes imitam a forma de «ele» no qatal da raiz {פעל}, «fazer»: Nifal, Piel, Hifil.') },
   ],
   examples: [
-    { text: '{קָדַשׁ}', gloss: T('ele foi santo — qal') },
-    { text: '{נִקְדַּשׁ}', gloss: T('ele foi santificado — niphal (passivo)') },
-    { text: '{קִדַּשׁ}', gloss: T('ele santificou — piel (dobra o {ד})') },
-    { text: '{קֻדַּשׁ}', gloss: T("foi santificado — pu'al (qal passivo)") },
-    { text: '{הִקְדִּישׁ}', gloss: T('ele fez santificar — hiphil (causativo)') },
-    { text: '{הָקְדַּשׁ}', gloss: T('foi feito santo — hofal (hifil pasivo)') },
-    { text: '{הִתְקַדֵּשׁ}', gloss: T('ele se santificou — hitpael (piel reflexivo)') },
-    { text: '{בֵּרַךְ}', gloss: T('ele abençoou — piel de {ברך} «abençoar»') },
-    { text: '{נִשְׁמַר}', gloss: T('ele se guardou — niphal de {שׁמר}') },
-    { text: '{הִשְׁמֹר}', gloss: T('ser guardado — hopal de {שׁמר}') },
-    { text: '{מַקְדֵּשׁ}', gloss: T('santificador — participio hiphil') },
-    { text: '{קָדוֹשׁ}', gloss: T('santo — particípio de {קדשׁ} (Is 6.3)') },
+    { text: 'וְהִמְלַכְתָּ לָהֶם מֶלֶךְ', translit: 'vehimlakhta lahem melekh', gloss: T('E faze reinar sobre eles um rei.') },
+    { text: 'וְהָאֲנָשִׁים שֻׁלְּחוּ', translit: 'vehaanashim shulleḥu', gloss: T('E os homens foram despedidos.') },
+    { text: 'אֶת־הָאֱלֹהִים הִתְהַלֶּךְ־נֹחַ', translit: 'et haelohim hithallekh noaḥ', gloss: T('Com Deus andava Noé.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Como cada molde nasce de {קדשׁ}'),
-      head: [T('Molde'), T('3.ª m. qatal'), T('Participio'), T('Glosa')],
-      rows: [
-        ['qal', '{קָדַשׁ}', '{קֹדֶשׁ}', T('ele foi/é santo')],
-        ['niphal', '{נִקְדַּשׁ}', '{נִקְדֵּשׁ}', T('ele foi santificado')],
-        ['piel', '{קִדַּשׁ}', '{מְקַדֵּשׁ}', T('ele santificou')],
-        ["pu'al", '{קֻדַּשׁ}', '{קָדוּשׁ}', T('foi santificado')],
-        ['hiphil', '{הִקְדִּישׁ}', '{מַקְדֵּשׁ}', T('ele fez santificar')],
-        ['hopal', '{הָקְדַּשׁ}', '{מְקֻדָּשׁ}', T('foi feito santo')],
-        ['hitpael', '{הִתְקַדֵּשׁ}', '{מִתְקַדֵּשׁ}', T('ele se santificou')],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Como o molde se forma'),
-      head: [T('Operação'), T('Prefixo'), T('Dagesh'), T('Vogal')],
-      rows: [
-        [T('qal (base)'), T('—'), T('na 2.ª letra'), '{ַ} (pataj)'],
-        [T('niphal'), '{נִ}', T('na 2.ª letra'), T('{ַ} → {ְ} na 1.ª letra')],
-        [T('piel'), T('—'), T('dobra a 2.ª letra'), '{ַ}'],
-        [T('hiphil'), '{הִ}', T('na 2.ª letra'), '{ַ} → {ִ}'],
-        [T('hitpael'), '{הִת}', T('na 2.ª letra'), '{ַ} → {ֵ}'],
-      ],
-    },
-    {
-      caption: T('Tabela 3 — Duas raízes em seis moldes'),
-      head: [T('Molde'), T('Raiz {שׁמר} «guardar»'), T('Raiz {נתן} «dar»')],
-      rows: [
-        ['qal', '{שָׁמַר}', '{נָתַן}'],
-        ['niphal', '{נִשְׁמַר}', '{נִתַּן}'],
-        ['piel', '{שָׁמֵר}', '{נְתַן}'],
-        ['hiphil', '{הִשְׁמַר}', '{הִנָּתֵן}'],
-        ['hopal', '{הִשְׁמֹר}', '{הֻנְתַּן}'],
-        ['hitpael', '{הִתְשַׁמֵּר}', '{הִתְנַתֵּן}'],
-      ],
-    },
+    { caption: T('Os sete moldes'), head: [T('Molde'), T('Qatal, «ele»'), T('Sentido')], rows: [['Qal', 'מָלַךְ', T('reinou')], ['Nifal', 'נִשְׁמַר', T('foi guardado')], ['Piel', 'קִדַּשׁ', T('consagrou')], ['Pual', 'שֻׁלַּח', T('foi despedido')], ['Hifil', 'הִמְלִיךְ', T('fez reinar')], ['Hofal', 'הָמְלַךְ', T('foi feito rei')], ['Hitpael', 'הִתְקַדֵּשׁ', T('consagrou-se')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('O que quer dizer {הָמְלַךְ}?'), options: [T('reinou'), T('foi feito rei'), T('fez alguém reinar')], answer: 1, explanation: T('É Hofal, o passivo do Hifil {הִמְלִיךְ}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Como {הִמְלִיךְ}, forme o Hifil da raiz {קדשׁ}: ___ «ele consagrou».'), answer: ['הִקְדִּישׁ', 'הִקְדִּשׁ'], hint: T('Uma letra na frente e um yod antes da última.'), explanation: T('O Hifil põe {הִ} na frente e {־ִי־} antes da última letra da raiz.') },
+    { kind: 'choose', prompt: T('Que molde é {הִתְקַדֵּשׁ}?'), options: [T('Hifil'), T('Hitpael'), T('Nifal')], answer: 1, explanation: T('O {הִתְ} do começo e a letra do meio dobrada marcam o Hitpael.') },
+    { kind: 'match', prompt: T('Ligue o verbo ao seu molde.'), pairs: [{ a: 'נִשְׁמַר', b: 'Nifal' }, { a: 'דִּבֶּר', b: 'Piel' }, { a: 'שֻׁלַּח', b: 'Pual' }, { a: 'שָׁמַר', b: 'Qal' }], answer: [0, 1, 2, 3], explanation: T('{נִ} é Nifal; o meio dobrado é Piel com «i» e Pual com «u»; sem acréscimo é Qal.') },
   ],
 };

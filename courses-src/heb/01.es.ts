@@ -2,176 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
-  title: T('El artículo definido'),
-  subtitle: T('הַ — el prefijo que precede todo lo determinado'),
-  section: T('Alfabeto y artículo definido'),
-  body: C(`## Para qué sirve el artículo
+  title: T('El alfabeto y las vocales'),
+  subtitle: T('א ב ג ד ה ו ז'),
+  section: T('Alfabeto y artículo'),
+  bibleRef: ['GEN.1.1', 'DEU.6.4'],
+  body: C(`El hebreo se escribe de derecha a izquierda. El alfabeto tiene 22 letras, en principio todas consonantes. Las vocales son puntos y trazos puestos junto a ellas, casi siempre debajo.
 
-El hebreo tiene un único morfema de artículo — la partícula {הַ} — y es **prefijo**, no una palabra suelta como en portugués o español. No existe artículo indefinido: «un caballo» se dice simplemente {סוּס} (igual que «un caballo» en un contexto indefinido), mientras que «el caballo» exige {הַסּוּס}. La consecuencia es que el hebreo es más preciso: justamente lo que carece de {הַ} es aquello que el autor todavía no quiere determinar.
+## Leer una sílaba
 
-El sustantivo determinado lleva el artículo casi siempre, y el adjetivo suele repetirlo cuando su nombre lo lleva (cap. 4). Por eso, al leer hebreo, el {הַ} es tu señal de tráfico: cada {הַ} apunta a algo que el autor considera individual y conocido.
+Se lee primero la consonante y después su vocal. {מֶלֶךְ} (melekh) «rey» tiene tres letras: {מֶ} me, {לֶ} le, {ךְ} kh.
 
-## La forma estándar: {הַ} + dageš fuerte
+## El punto dentro de la letra
 
-La regla es mecánica: el artículo {הַ} (vocal breve *pataj*) provoca un dageš fuerte en la consonante siguiente. El punto dentro de la {ב} de {הַבַּיִת} es ese dageš, y lo mismo ocurre en {הַמֶּלֶךְ}, {הַיּוֹם}, {הַסּוּס}. Memoriza el par como un solo bloque: {הַ} + consonante duplicada.
+Ese punto se llama dagesh. En tres letras cambia el sonido: {בּ} es b y {ב} es v, como la v del inglés; {כּ} es k y {כ} es kh; {פּ} es p y {פ} es f. Las letras {ג}, {ד} y {ת} también pueden llevar el punto, pero muchos lectores de hoy las pronuncian igual con él o sin él. En otros casos el dagesh duplica la consonante.
 
-## Cuándo se alarga el artículo: {הָ}
+## Letras con forma final
 
-Ante cuatro de las cinco guturales — {א} {ח} {ע} {ה} — y también ante {ר}, el artículo no puede duplicar la consonante siguiente y suele alargar su vocal a *qamats* ({הָ}): {הָאָרֶץ}, {הָאִשָּׁה}, {הָהָר}, {הָרָאשִׁי}. El motivo es fonético: esas consonantes no toleran bien el dageš fuerte.
+Cinco letras cambian de dibujo al final de la palabra: {כ}, {מ}, {נ}, {פ} y {צ} pasan a {ך}, {ם}, {ן}, {ף} y {ץ}.
 
-Caso importante: ante una {ה} inicial de palabra, el artículo tampoco recibe dageš — se alarga a {הָ} ante {הָר} ({הָהָר} «el monte») o conserva {הַ} con duplicación virtual ante sílabas átonas como {הַהֵיכָל} «el templo». El artículo nunca desaparece por causa de la {ה} inicial.
+## El sheva
 
-## El artículo en estado constructo
+Los dos puntos verticales debajo de la letra valen una «e» muy breve o ningún sonido: {בְּרִית} (berit) «alianza», {מַלְכָּה} (malka) «reina».
 
-En estado constructo (cap. 7) el sustantivo regente nunca lleva artículo: {הַמֶּלֶךְ} + {יִשְׂרָאֵל} → {מֶלֶךְ־יִשְׂרָאֵל}, no {הַמֶּלֶךְ־יִשְׂרָאֵל}. Cuando la expresión completa es determinada, el {הַ} aparece solo en el segundo término: {בַּיִת} «casa» → {בֵּית הַמֶּלֶךְ} «la casa del rey» (y {בֵּית־לֶחֶם} «Belén / casa del pan», nombre propio sin artículo).
+## La escritura en letras latinas
 
-## Qué hace el artículo (y qué no)
-
-El {הַ} **no** marca el caso: {הַמֶּלֶךְ} es «el rey», {לַמֶּלֶךְ} es «para el rey» (fusión de la preposición {לְ} con el artículo). Tampoco marca el plural: {הַסּוּסִים} es «los caballos» con el mismo {הַ} del singular. En formas con preposición inseparable como {בַּבַּיִת} «en la casa», la preposición {בְּ} sustituye a la {ה} del artículo, pero conserva su vocal y su dageš.
-
-Palabras para fijar: {יוֹם} «día» → {הַיּוֹם} «el día» · {מֶלֶךְ} «rey» → {הַמֶּלֶךְ} «el rey» · {אֶרֶץ} «tierra» → {הָאָרֶץ} «la tierra».`),
+{ח} se escribe ḥ y suena como la «j» española. {ע} se escribe ʿ y muchos no la pronuncian. {א}, que es muda, no se escribe, ni la {ה} muda del final: {תּוֹרָה} (tora) «enseñanza, ley».`),
   vocab: [
-    V('הַ', 'הַ', 'el, la (art. definido)'),
-    V('הָ', 'הַ', 'el, la (forma larga, gutural)'),
-    V('סוּס', 'סוּס', 'caballo'),
-    V('הַסּוּס', 'סוּס', 'el caballo'),
-    V('בַּיִת', 'בַּיִת', 'casa'),
-    V('הַבַּיִת', 'בַּיִת', 'la casa'),
     V('מֶלֶךְ', 'מֶלֶךְ', 'rey'),
-    V('הַמֶּלֶךְ', 'מֶלֶךְ', 'el rey'),
-    V('הָאָרֶץ', 'אֶרֶץ', 'la tierra'),
-    V('הָהָר', 'הַר', 'el monte (ante gutural)'),
-    V('יוֹם', 'יוֹם', 'día'),
-    V('הַיּוֹם', 'יוֹם', 'el día'),
-    V('כָּל', 'כָּל', 'todo, cada'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cómo se dice «el rey» en hebreo?'),
-    options: [T('מֶלֶךְ'), T('הַמֶּלֶךְ'), T('הָמֶלֶךְ'), T('מַלְכָּה')],
-    answer: 1,
-    hint: T('{מֶלֶךְ} empieza por {מ}: el artículo lleva {הַ} y la {מ} recibe dageš fuerte.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Escribe el artículo definido correcto (forma larga) para {אֶרֶץ} «tierra».'),
-      answer: 'הָאָרֶץ',
-      hint: T(
-        'La palabra empieza por la gutural {א}: el artículo se alarga a {הָ} (qamats) sin dageš.',
-      ),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál es la forma correcta de «el monte» ({הַר} con el artículo definido)?'),
-      options: [
-        T('{הַהַר}'),
-        T('{הָהָר}'),
-        T('{הַר}'),
-        T('{מָהָר}'),
-      ],
-      answer: 1,
-      hint: T('Regla §2: ante la gutural {ה}, el artículo rechaza el dageš fuerte y se alarga a {הָ}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada forma con lo que marca.'),
-      pairs: [
-        { a: '{הָאָרֶץ}', b: T('artículo largo (gutural)') },
-        { a: '{הַמֶּלֶךְ}', b: T('artículo corto + dageš') },
-        { a: '{הָהָר}', b: T('artículo ante la gutural {ה}') },
-        { a: '{מֶלֶךְ־יִשְׂרָאֵל}', b: T('constructo sin artículo') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál de estas formas no puede llevar el artículo {הַ} con dageš fuerte?'),
-      options: [T('{הַמֶּלֶךְ}'), T('{הַסּוּס}'), T('{הָאָרֶץ}'), T('{הַיּוֹם}')],
-      answer: 2,
-      hint: T('Ante las guturales el artículo cambia de vocal: {הָ}, no {הַ}.'),
-    },
+    V('מַלְכָּה', 'מַלְכָּה', 'reina'),
+    V('בְּרִית', 'בְּרִית', 'alianza'),
+    V('תּוֹרָה', 'תּוֹרָה', 'enseñanza, ley'),
+    V('שָׁלוֹם', 'שָׁלוֹם', 'paz'),
+    V('רוּחַ', 'רוּחַ', 'espíritu, viento'),
+    V('אוֹר', 'אוֹר', 'luz'),
+    V('אָב', 'אָב', 'padre'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El artículo hebreo es {הַ} y se pega al principio de la palabra: {בַּיִת} significa «una casa» (indefinido) y {הַבַּיִת} significa «la casa» (determinado). No existe artículo indefinido.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Ante {א} {ח} {ע} {ה} y {ר}, que rechazan el dageš fuerte, el artículo suele adoptar {הָ} (qamats): {הָאָרֶץ}, {הָאִשָּׁה}, {הָרָאשִׁי}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'El artículo no marca ni caso ni número: tanto en singular ({הַסּוּס} «el caballo») como en plural ({הַסּוּסִים} «los caballos») se usa el mismo {הַ}, y es la preposición la que indica la relación.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Ante {ה} inicial el artículo no desaparece ({הַר} → {הָהָר}); solo se omite en el sustantivo regente del estado constructo ({הַמֶּלֶךְ} + {יִשְׂרָאֵל} → {מֶלֶךְ־יִשְׂרָאֵל}).',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Las preposiciones inseparables ({בְּ}, {כְּ}, {לְ}) se contraen con el artículo, sustituyendo la {ה} y conservando su vocal y su dageš: {בְּ} + {הַבַּיִת} → {בַּבַּיִת} «en la casa», {לְ} + {הַמֶּלֶךְ} → {לַמֶּלֶךְ} «para el rey».',
-      ),
-    },
+    { n: '1', text: T('Lee de derecha a izquierda, consonante y después vocal.') },
+    { n: '2', text: T('Sin punto, {ב}, {כ} y {פ} suenan v, kh y f.') },
+    { n: '3', text: T('{ו}, {י} y {ה} también ayudan a marcar vocales: {אוֹר} (or) «luz», con {וֹ} para la «o».') },
   ],
   notes: [
-    {
-      label: T('Atención:'),
-      text: T(
-        'El nombre divino {אֱלֹהִים} aparece a veces como {הָאֱלֹהִים} y a veces sin artículo alguno. La ausencia de artículo suele sugerir naturaleza, origen o divinidad: en Gn 1.1, {בָּרָא} «creó» exige {אֱלֹהִים} sin artículo, porque se trata de Dios como categoría. La decisión es teológica, no gramatical, pero el detalle se aprende leyendo.',
-      ),
-    },
-    {
-      label: T('Dato curioso:'),
-      text: T(
-        'La forma {בֵּית} es el estado constructo de {בַּיִת} «casa» y significa «casa de...» (como en {בֵּית־לֶחֶם} «Casa del Pan»). Como el sustantivo en constructo no lleva {הַ}, la determinación aparece solo en el segundo término: {בֵּית הַמֶּלֶךְ} «la casa del rey».',
-      ),
-    },
+    { label: T('La «a» que se lee antes'), text: T('En {רוּחַ} (ruaḥ) «espíritu», el trazo bajo la {ח} final se lee antes que ella: ruaḥ, y no ruḥa. Esto ocurre cuando la palabra termina en {ח}, {ע} o {הּ} tras una vocal larga que no es «a».') },
   ],
   examples: [
-    { text: '{הַ}', gloss: T('el, la (artículo definido m./f.)') },
-    { text: '{הָ}', gloss: T('el, la — forma larga ante gutural o {ר}') },
-    { text: '{הַסּוּס}', gloss: T('el caballo ({סוּס} + dageš fuerte)') },
-    { text: '{הַבַּיִת}', gloss: T('la casa ({ב} con dageš fuerte)') },
-    { text: '{הַמֶּלֶךְ}', gloss: T('el rey — {הַ} + {מ} con dageš fuerte') },
-    { text: '{הַיּוֹם}', gloss: T('el día — {הַ} + {י} con dageš fuerte') },
-    { text: '{הָאָרֶץ}', gloss: T('la tierra — {הָ} por la gutural {א}') },
-    { text: '{הָהָר}', gloss: T('el monte — {הָ} ante la gutural {ה}') },
-    { text: '{כָּל־הָעָם}', gloss: T('todo el pueblo — {כָּל} «todo» unido por maqqef a {הָעָם}') },
-    { text: '{בֵּית הַמֶּלֶךְ}', gloss: T('la casa del rey — en constructo, el artículo va solo en el segundo término (cap. 7)') },
+    { text: 'בְּרֵאשִׁית בָּרָא אֱלֹהִים', translit: 'bereshit bara elohim', gloss: T('En el principio Dios creó.') },
+    { text: 'שְׁמַע יִשְׂרָאֵל', translit: 'shemaʿ yisrael', gloss: T('Oye, Israel.') },
+    { text: 'שַׂר־שָׁלוֹם', translit: 'sar shalom', gloss: T('Príncipe de paz.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — El artículo según la inicial del sustantivo'),
-      head: [T('Inicial'), T('Forma'), T('Ejemplo'), T('Glosa')],
-      rows: [
-        [T('Consonantes regulares'), T('{הַ} + dageš'), '{הַמֶּלֶךְ}', T('el rey')],
-        [T('Guturales {א} {ח} {ע}'), '{הָ}', '{הָאָרֶץ}', T('la tierra')],
-        [T('Gutural {ה}'), T('sin dageš ({הָ} o {הַ})'), '{הָהָר}', T('el monte')],
-        [T('{ר}'), T('{הָ} (a veces {הַ})'), '{הָרָאשִׁי}', T('el primero')],
-        [T('Sustantivo en constructo'), T('sin artículo'), '{מֶלֶךְ־יִשְׂרָאֵל}', T('el rey de Israel')],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Artículo presente y ausente: qué cambia de sentido'),
-      head: [T('Sin artículo (indefinido)'), T('Con artículo (determinado)'), T('Lectura')],
-      rows: [
-        ['{סוּס}', '{הַסּוּס}', T('un caballo / el caballo')],
-        ['{מֶלֶךְ}', '{הַמֶּלֶךְ}', T('un rey / el rey')],
-        ['{יוֹם}', '{הַיּוֹם}', T('un día / el día')],
-        ['{דָּבָר}', '{הַדָּבָר}', T('una palabra / la palabra')],
-        ['{אָדָם}', '{הָאָדָם}', T('un ser humano / el hombre, la humanidad')],
-      ],
-    },
+    { caption: T('Las letras'), head: [T('Letra'), T('Nombre'), T('En letras latinas')], rows: [['א', 'alef', T('no se escribe')], ['ב', 'bet', 'b, v'], ['ג', 'gimel', 'g'], ['ד', 'dalet', 'd'], ['ה', 'he', 'h'], ['ו', 'vav', 'v; o, u'], ['ז', 'zayin', 'z'], ['ח', 'ḥet', 'ḥ'], ['ט', 'tet', 't'], ['י', 'yod', 'y; i, e'], ['כ ך', 'kaf', 'k, kh'], ['ל', 'lamed', 'l'], ['מ ם', 'mem', 'm'], ['נ ן', 'nun', 'n'], ['ס', 'samekh', 's'], ['ע', 'ʿayin', 'ʿ'], ['פ ף', 'pe', 'p, f'], ['צ ץ', 'tsade', 'ts'], ['ק', 'qof', 'q'], ['ר', 'resh', 'r'], ['שׁ', 'shin', 'sh'], ['שׂ', 'sin', 's'], ['ת', 'tav', 't']] },
+    { caption: T('Las vocales, con la letra mem'), head: [T('Signo'), T('Nombre'), T('Sonido')], rows: [['מַ', 'pataḥ', 'a'], ['מָ', 'qamats', T('a; a veces o')], ['מֵ', 'tsere', 'e'], ['מֶ', 'segol', 'e'], ['מִ', 'ḥireq', 'i'], ['מֹ', 'ḥolem', 'o'], ['מֻ', 'qubbuts', 'u'], ['מוּ', 'shureq', 'u'], ['מְ', 'sheva', T('e breve o nada')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cómo se lee {שָׁלוֹם}?'), options: [T('salom'), T('shalom'), T('shalim')], answer: 1, explanation: T('El punto del lado derecho hace {שׁ}, sh; con {וֹ} la vocal es «o».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe en hebreo, sin los puntos, la palabra melekh «rey»: ___'), answer: 'מֶלֶךְ', hint: T('Son tres letras, y la última tiene forma final.'), explanation: T('Son mem, lamed y kaf; al final de la palabra la kaf se escribe {ך}.') },
+    { kind: 'choose', prompt: T('¿Cuál de estas letras es una mem final?'), options: [T('ס'), T('ם'), T('ט')], answer: 1, explanation: T('La mem final es cuadrada; la samekh, parecida, es redondeada abajo.') },
+    { kind: 'match', prompt: T('Une cada letra con su forma final.'), pairs: [{ a: 'כ', b: 'ך' }, { a: 'נ', b: 'ן' }, { a: 'פ', b: 'ף' }, { a: 'צ', b: 'ץ' }], answer: [0, 1, 2, 3], explanation: T('En estas cuatro el trazo baja por debajo de la línea al final de la palabra.') },
   ],
 };

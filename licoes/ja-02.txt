@@ -1,0 +1,1085 @@
+# Os dois tipos de adjetivo | The two kinds of adjective | Los dos tipos de adjetivo
+~ 新しい (atarashii), 静かな (shizuka na)
+@ adj
+% JHN.10.11, JHN.13.34, GEN.1.31
+<pt
+O japonês tem dois tipos de adjetivo. Os dois vêm antes do nome e não têm gênero nem plural.
+
+## Os que terminam em {い} (i)
+
+{新しい} (atarashii) «novo», {大きい} (ōkii) «grande». Vão direto antes do nome: {新しい本} (atarashii hon) «livro novo». Sozinhos já fazem a frase: {本は新しい} (hon wa atarashii) «o livro é novo».
+
+## Eles mudam como verbos
+
+O {い} final cai e entra outra terminação. Negativa: {新しくない} (atarashikunai) «não é novo». Passado: {新しかった} (atarashikatta) «era novo». Passado negativo: {新しくなかった} (atarashikunakatta).
+
+## O caso de «bom»
+
+{良い} (yoi) «bom» na conversa se diz {いい} (ii). As outras formas saem de {良い}: {良くない} (yokunai), {良かった} (yokatta).
+
+## Os que pedem {な} (na)
+
+{静か} (shizuka) «calmo» precisa de {な} antes do nome: {静かな人} (shizuka na hito) «pessoa calma». No fim da frase ele se apoia no verbo «ser»: {海は静かです} (umi wa shizuka desu) «o mar está calmo». A negativa é {静かではない} (shizuka de wa nai).
+>
+<en
+Japanese has two kinds of adjective. Both come before the noun and have no gender or plural.
+
+## Those ending in {い} (i)
+
+{新しい} (atarashii) "new", {大きい} (ōkii) "big". They go straight before the noun: {新しい本} (atarashii hon) "a new book". On their own they already make the sentence: {本は新しい} (hon wa atarashii) "the book is new".
+
+## They change like verbs
+
+The final {い} drops and another ending comes in. Negative: {新しくない} (atarashikunai) "is not new". Past: {新しかった} (atarashikatta) "was new". Past negative: {新しくなかった} (atarashikunakatta).
+
+## The case of "good"
+
+{良い} (yoi) "good" is {いい} (ii) in conversation. The other forms come from {良い}: {良くない} (yokunai), {良かった} (yokatta).
+
+## Those that need {な} (na)
+
+{静か} (shizuka) "calm" needs {な} before the noun: {静かな人} (shizuka na hito) "a calm person". At the end of the sentence it leans on the verb "to be": {海は静かです} (umi wa shizuka desu) "the sea is calm". The negative is {静かではない} (shizuka de wa nai).
+>
+<es
+El japonés tiene dos tipos de adjetivo. Los dos van antes del nombre y no tienen género ni plural.
+
+## Los que terminan en {い} (i)
+
+{新しい} (atarashii) «nuevo», {大きい} (ōkii) «grande». Van directamente antes del nombre: {新しい本} (atarashii hon) «libro nuevo». Solos ya hacen la frase: {本は新しい} (hon wa atarashii) «el libro es nuevo».
+
+## Cambian como los verbos
+
+La {い} final cae y entra otra terminación. Negativa: {新しくない} (atarashikunai) «no es nuevo». Pasado: {新しかった} (atarashikatta) «era nuevo». Pasado negativo: {新しくなかった} (atarashikunakatta).
+
+## El caso de «bueno»
+
+{良い} (yoi) «bueno» se dice {いい} (ii) en la conversación. Las otras formas salen de {良い}: {良くない} (yokunai), {良かった} (yokatta).
+
+## Los que piden {な} (na)
+
+{静か} (shizuka) «tranquilo» necesita {な} antes del nombre: {静かな人} (shizuka na hito) «persona tranquila». Al final de la frase se apoya en el verbo «ser»: {海は静かです} (umi wa shizuka desu) «el mar está tranquilo». La negativa es {静かではない} (shizuka de wa nai).
+>
+v 新しい: atarashii, novo | atarashii, new | atarashii, nuevo
+v 大きい: ōkii, grande | ōkii, big | ōkii, grande
+v 小さい: chiisai, pequeno | chiisai, small | chiisai, pequeño
+v 良い: yoi, bom | yoi, good | yoi, bueno
+v 高い: takai, alto | takai, high, tall | takai, alto
+v 軽い: karui, leve | karui, light (not heavy) | karui, ligero
+v 静か: shizuka, calmo, silencioso | shizuka, calm, quiet | shizuka, tranquilo, silencioso
+v 忠実: chūjitsu, fiel | chūjitsu, faithful | chūjitsu, fiel
+v 柔和: nyūwa, manso | nyūwa, gentle, meek | nyūwa, manso
+r Em {い} (i): negativa {くない} (kunai), passado {かった} (katta). | In {い} (i): negative {くない} (kunai), past {かった} (katta). | En {い} (i): negativa {くない} (kunai), pasado {かった} (katta).
+r Do outro tipo: {な} (na) antes do nome, {です} (desu) no fim. | The other kind: {な} (na) before the noun, {です} (desu) at the end. | Del otro tipo: {な} (na) antes del nombre, {です} (desu) al final.
+r «Bom» no passado: {良かった} (yokatta). | "Good" in the past: {良かった} (yokatta). | «Bueno» en pasado: {良かった} (yokatta).
+n Para ser educado | To be polite | Para ser cortés :: Junte {です} (desu) ao adjetivo em {い} (i): {新しいです} (atarashii desu), {新しかったです} (atarashikatta desu). O passado fica no adjetivo, não em {です}. | Add {です} (desu) to the adjective in {い} (i): {新しいです} (atarashii desu), {新しかったです} (atarashikatta desu). The past stays in the adjective, not in {です}. | Añade {です} (desu) al adjetivo en {い} (i): {新しいです} (atarashii desu), {新しかったです} (atarashikatta desu). El pasado queda en el adjetivo, no en {です}.
+x わたしはよい羊飼である [JHN.10.11] :: Watashi wa yoi hitsujikai de aru. :: Eu sou o bom pastor. | I am the good shepherd. | Yo soy el buen pastor.
+x わたしは、新しいいましめをあなたがたに与える [JHN.13.34] :: Watashi wa, atarashii imashime o anatagata ni ataeru. :: Eu vos dou um mandamento novo. | I give you a new commandment. | Yo os doy un mandamiento nuevo.
+x それは、はなはだ良かった [GEN.1.31] :: Sore wa, hanahada yokatta. :: Aquilo era muito bom. | It was very good. | Aquello era muy bueno.
+t As quatro formas | The four forms | Las cuatro formas
+h Forma | Form | Forma || 新しい (atarashii) || 静か (shizuka)
+- é | is | es || 新しい (atarashii) || 静かだ (shizuka da)
+- não é | is not | no es || 新しくない (atarashikunai) || 静かではない (shizuka de wa nai)
+- era | was | era || 新しかった (atarashikatta) || 静かだった (shizuka datta)
+- não era | was not | no era || 新しくなかった (atarashikunakatta) || 静かではなかった (shizuka de wa nakatta)
+- antes do nome | before a noun | antes del nombre || 新しい本 (atarashii hon) || 静かな人 (shizuka na hito)
+? Como se diz «não é grande», de {大きい} (ōkii)? | How do you say "is not big", from {大きい} (ōkii)? | ¿Cómo se dice «no es grande», de {大きい} (ōkii)? :: 大きくない (ōkikunai) ;; 大きいない (ōkiinai) ;; 大きなくい (ōkinakui) :: O {い} (i) final vira {く} (ku) antes de {ない} (nai). | The final {い} (i) becomes {く} (ku) before {ない} (nai). | La {い} (i) final pasa a {く} (ku) antes de {ない} (nai).
+_ Ponha {高い} (takai) «alto» no passado simples afirmativo («era alto»), em hiragana: ___ | Put {高い} (takai) "high" in the plain affirmative past ("was high"), in hiragana: ___ | Pon {高い} (takai) «alto» en el pasado simple afirmativo («era alto»), en hiragana: ___ :: たかかった ;; 高かった :: Tire o {い} (i) e ponha a terminação do passado. | Take away {い} (i) and put the past ending. | Quita la {い} (i) y pon la terminación del pasado. :: {い} (i) sai e entra {かった} (katta): {高かった} (takakatta). | {い} (i) goes and {かった} (katta) comes in: {高かった} (takakatta). | {い} (i) sale y entra {かった} (katta): {高かった} (takakatta).
+? Como se diz «pessoa calma»? | How do you say "a calm person"? | ¿Cómo se dice «persona tranquila»? :: 静かな人 (shizuka na hito) ;; 静かい人 (shizukai hito) ;; 人静かな (hito shizuka na) :: {静か} (shizuka) não termina em {い} (i), por isso pede {な} (na) antes do nome. | {静か} (shizuka) does not end in {い} (i), so it needs {な} (na) before the noun. | {静か} (shizuka) no termina en {い} (i), por eso pide {な} (na) antes del nombre.
+& Ligue a forma ao sentido. | Match the form with its meaning. | Une la forma con su sentido. :: 小さい (chiisai) = é pequeno | is small | es pequeño ;; 小さくない (chiisakunai) = não é pequeno | is not small | no es pequeño ;; 小さかった (chiisakatta) = era pequeno | was small | era pequeño ;; 小さくなかった (chiisakunakatta) = não era pequeno | was not small | no era pequeño :: {くない} (kunai) nega, {かった} (katta) leva ao passado, e {くなかった} (kunakatta) faz as duas coisas. | {くない} (kunai) negates, {かった} (katta) makes it past, and {くなかった} (kunakatta) does both. | {くない} (kunai) niega, {かった} (katta) lleva al pasado, y {くなかった} (kunakatta) hace las dos cosas.
+
+# Comparar e usar advérbios | Comparing and using adverbs | Comparar y usar adverbios
+~ もっと (motto), 最も (mottomo), いつも (itsumo)
+@ adj
+% 1CO.13.13, PHP.4.4, JHN.6.35
+<pt
+Para comparar, o adjetivo japonês não muda. O grau vem de uma palavra ao lado.
+
+## Mais do que
+
+{より} (yori) quer dizer «do que» e vai depois do nome com que se compara: {山は木より高い} (yama wa ki yori takai) «o monte é mais alto do que a árvore». Quem é maior leva {は} (wa); quem perde leva {より}.
+
+## Mais e o mais
+
+{もっと} (motto) é «mais»: {もっと大きい} (motto ōkii) «maior». {一番} (ichiban) e o mais formal {最も} (mottomo) são «o mais»: {一番大きい} (ichiban ōkii) «o maior».
+
+## Muito
+
+{とても} (totemo) reforça: {とても良い} (totemo yoi) «muito bom».
+
+## Com que frequência
+
+{いつも} (itsumo) «sempre», {時々} (tokidoki) «às vezes». Alguns andam com uma negativa: {あまり} (amari) «não muito», {決して} (kesshite) «de modo nenhum».
+
+## Do adjetivo ao advérbio
+
+O {い} (i) vira {く} (ku): {早い} (hayai) «cedo, rápido» dá {早く} (hayaku). O outro tipo leva {に} (ni): {静かに} (shizuka ni) «em silêncio».
+
+O advérbio fica antes do verbo ou do adjetivo.
+>
+<en
+To compare, the Japanese adjective does not change. The degree comes from a word beside it.
+
+## More than
+
+{より} (yori) means "than" and goes after the noun you compare with: {山は木より高い} (yama wa ki yori takai) "the mountain is higher than the tree". The one that is greater takes {は} (wa); the one that loses takes {より}.
+
+## More and most
+
+{もっと} (motto) is "more": {もっと大きい} (motto ōkii) "bigger". {一番} (ichiban) and the more formal {最も} (mottomo) are "the most": {一番大きい} (ichiban ōkii) "the biggest".
+
+## Very
+
+{とても} (totemo) adds force: {とても良い} (totemo yoi) "very good".
+
+## How often
+
+{いつも} (itsumo) "always", {時々} (tokidoki) "sometimes". Some go with a negative: {あまり} (amari) "not much", {決して} (kesshite) "by no means".
+
+## From adjective to adverb
+
+{い} (i) becomes {く} (ku): {早い} (hayai) "early, quick" gives {早く} (hayaku). The other kind takes {に} (ni): {静かに} (shizuka ni) "quietly".
+
+The adverb stands before the verb or the adjective.
+>
+<es
+Para comparar, el adjetivo japonés no cambia. El grado viene de una palabra al lado.
+
+## Más que
+
+{より} (yori) quiere decir «que» en la comparación y va después del nombre con que se compara: {山は木より高い} (yama wa ki yori takai) «el monte es más alto que el árbol». El que es mayor lleva {は} (wa); el que pierde lleva {より}.
+
+## Más y el más
+
+{もっと} (motto) es «más»: {もっと大きい} (motto ōkii) «más grande». {一番} (ichiban) y {最も} (mottomo), más formal, son «el más»: {一番大きい} (ichiban ōkii) «el más grande».
+
+## Muy
+
+{とても} (totemo) refuerza: {とても良い} (totemo yoi) «muy bueno».
+
+## Con qué frecuencia
+
+{いつも} (itsumo) «siempre», {時々} (tokidoki) «a veces». Algunos van con una negativa: {あまり} (amari) «no mucho», {決して} (kesshite) «de ningún modo».
+
+## Del adjetivo al adverbio
+
+La {い} (i) pasa a {く} (ku): {早い} (hayai) «temprano, rápido» da {早く} (hayaku). El otro tipo lleva {に} (ni): {静かに} (shizuka ni) «en silencio».
+
+El adverbio va antes del verbo o del adjetivo.
+>
+v より: yori, do que | yori, than | yori, que (en comparaciones)
+v もっと: motto, mais | motto, more | motto, más
+v 一番: ichiban, o mais | ichiban, the most | ichiban, el más
+v 最も: mottomo, o mais (formal) | mottomo, the most (formal) | mottomo, el más (formal)
+v とても: totemo, muito | totemo, very | totemo, muy
+v いつも: itsumo, sempre | itsumo, always | itsumo, siempre
+v 時々: tokidoki, às vezes | tokidoki, sometimes | tokidoki, a veces
+v 決して: kesshite, de modo nenhum (com negativa) | kesshite, by no means (with a negative) | kesshite, de ningún modo (con negativa)
+v 早い: hayai, cedo, rápido | hayai, early, quick | hayai, temprano, rápido
+v 喜ぶ: yorokobu, alegrar-se | yorokobu, to rejoice | yorokobu, alegrarse
+r Quem é mais + {は} (wa), quem é menos + {より} (yori), adjetivo. | The one that is more + {は} (wa), the one that is less + {より} (yori), adjective. | El que es más + {は} (wa), el que es menos + {より} (yori), adjetivo.
+r {い} (i) vira {く} (ku) para fazer advérbio. | {い} (i) becomes {く} (ku) to make an adverb. | {い} (i) pasa a {く} (ku) para hacer adverbio.
+r {決して} (kesshite) e {あまり} (amari) pedem uma negativa. | {決して} (kesshite) and {あまり} (amari) need a negative. | {決して} (kesshite) y {あまり} (amari) piden una negativa.
+n Um parente antigo de «grande» | An old relative of "big" | Un pariente antiguo de «grande» :: Em 1 Coríntios 13:13 aparece {大いなる} (ōinaru) «grande», forma literária. Hoje se diz {大きい} (ōkii). | 1 Corinthians 13:13 has {大いなる} (ōinaru) "great", a literary form. Today people say {大きい} (ōkii). | En 1 Corintios 13:13 aparece {大いなる} (ōinaru) «grande», forma literaria. Hoy se dice {大きい} (ōkii).
+x 最も大いなるものは、愛である [1CO.13.13] :: Mottomo ōinaru mono wa, ai de aru. :: O maior é o amor. | The greatest is love. | El mayor es el amor.
+x 主にあっていつも喜びなさい [PHP.4.4] :: Shu ni atte itsumo yorokobinasai. :: Alegrai-vos sempre no Senhor. | Rejoice always in the Lord. | Alegraos siempre en el Señor.
+x わたしに来る者は決して飢えることがなく [JHN.6.35] :: Watashi ni kuru mono wa kesshite ueru koto ga naku. :: Quem vem a mim de modo nenhum terá fome. | Whoever comes to me will by no means go hungry. | Quien viene a mí de ningún modo tendrá hambre.
+t Advérbios úteis | Useful adverbs | Adverbios útiles
+h Advérbio | Adverb | Adverbio || Sentido | Meaning | Sentido || Com que verbo | With which verb | Con qué verbo
+- いつも (itsumo) || sempre | always | siempre || afirmativo ou negativo | affirmative or negative | afirmativo o negativo
+- 時々 (tokidoki) || às vezes | sometimes | a veces || em geral afirmativo | usually affirmative | en general afirmativo
+- あまり (amari) || não muito | not much | no mucho || negativo | negative | negativo
+- 決して (kesshite) || de modo nenhum | by no means | de ningún modo || negativo | negative | negativo
+? Qual frase diz que João é maior do que Pedro? | Which sentence says that John is bigger than Peter? | ¿Qué frase dice que Juan es más grande que Pedro? :: ヨハネはペテロより大きい (Yohane wa Petero yori ōkii) ;; ペテロはヨハネより大きい (Petero wa Yohane yori ōkii) ;; ヨハネはペテロと大きい (Yohane wa Petero to ōkii) :: {より} (yori) vai depois do menor, aqui {ペテロ} (Petero). | {より} (yori) goes after the smaller one, here {ペテロ} (Petero). | {より} (yori) va después del menor, aquí {ペテロ} (Petero).
+_ Transforme {早い} (hayai) no advérbio «cedo, depressa», em hiragana: ___ | Turn {早い} (hayai) into the adverb "early, quickly", in hiragana: ___ | Convierte {早い} (hayai) en el adverbio «temprano, deprisa», en hiragana: ___ :: はやく ;; 早く :: Só a última letra muda. | Only the last letter changes. | Solo cambia la última letra. :: {い} (i) vira {く} (ku): {早く} (hayaku). | {い} (i) becomes {く} (ku): {早く} (hayaku). | {い} (i) pasa a {く} (ku): {早く} (hayaku).
+? Qual frase quer dizer «não come muito»? | Which phrase means "does not eat much"? | ¿Qué frase quiere decir «no come mucho»? :: あまり食べない (amari tabenai) ;; いつも食べる (itsumo taberu) ;; 決して食べない (kesshite tabenai) :: {あまり} (amari) com verbo negativo é «não muito»; {決して} (kesshite) é «de modo nenhum». | {あまり} (amari) with a negative verb is "not much"; {決して} (kesshite) is "by no means". | {あまり} (amari) con verbo negativo es «no mucho»; {決して} (kesshite) es «de ningún modo».
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: いつも (itsumo) = sempre | always | siempre ;; 時々 (tokidoki) = às vezes | sometimes | a veces ;; もっと (motto) = mais | more | más ;; 最も (mottomo) = o mais | the most | el más :: As duas primeiras falam de frequência; as outras duas, de grau. | The first two are about frequency; the other two are about degree. | Las dos primeras hablan de frecuencia; las otras dos, de grado.
+
+# As duas leituras do kanji | The two readings of a kanji | Las dos lecturas del kanji
+~ 国 (kuni), 天国 (tengoku)
+@ kan
+% MAT.5.3, MAT.6.10, GEN.1.1
+<pt
+O mesmo kanji pode ter mais de uma leitura. Quem decide é a palavra em que ele está.
+
+## De onde vêm
+
+Os kanji vieram da China com o seu som, adaptado à boca japonesa. Essa é a leitura {音} (on). O japonês já tinha as suas próprias palavras e ligou cada uma ao kanji do mesmo sentido. Essa é a leitura {訓} (kun).
+
+## Sozinho, em geral kun
+
+{国} (kuni) «país, reino», {水} (mizu) «água», {人} (hito) «pessoa». Verbos com cauda em hiragana também usam kun, em geral: {食べる} (taberu) «comer». Mas {信じる} (shinjiru) «crer» e {愛する} (aisuru) «amar» têm leitura on.
+
+## Juntos, em geral on
+
+Dois kanji colados costumam ter leitura on: {天国} (tengoku) «reino dos céus, paraíso», {聖書} (seisho) «Bíblia», {食物} (shokumotsu) «alimento».
+
+## Há exceções
+
+{羊飼} (hitsujikai) «pastor» junta duas leituras kun. {天} (ten) «céu» aparece sozinho com leitura on.
+
+## Como aprender
+
+Decore palavras, não listas de leituras. Depois de {天国} (tengoku) e {国} (kuni), você já conhece as duas vozes do mesmo kanji. No começo de outra palavra ele soa koku, como em {国民} (kokumin) «povo de um país».
+>
+<en
+The same kanji can have more than one reading. The word it is in decides.
+
+## Where they come from
+
+Kanji came from China with their sound, adapted to Japanese mouths. That is the {音} (on) reading. Japanese already had its own words and linked each one to the kanji with the same meaning. That is the {訓} (kun) reading.
+
+## Alone, usually kun
+
+{国} (kuni) "country, kingdom", {水} (mizu) "water", {人} (hito) "person". Verbs with a hiragana tail also usually use kun: {食べる} (taberu) "to eat". But {信じる} (shinjiru) "to believe" and {愛する} (aisuru) "to love" have an on reading.
+
+## Together, usually on
+
+Two kanji side by side tend to have the on reading: {天国} (tengoku) "kingdom of heaven, paradise", {聖書} (seisho) "Bible", {食物} (shokumotsu) "food".
+
+## There are exceptions
+
+{羊飼} (hitsujikai) "shepherd" joins two kun readings. {天} (ten) "heaven" appears alone with an on reading.
+
+## How to learn
+
+Learn words, not lists of readings. After {天国} (tengoku) and {国} (kuni), you already know both voices of the same kanji. At the start of another word it sounds koku, as in {国民} (kokumin) "people of a nation".
+>
+<es
+El mismo kanji puede tener más de una lectura. Quien decide es la palabra en que está.
+
+## De dónde vienen
+
+Los kanji vinieron de China con su sonido, adaptado a la boca japonesa. Esa es la lectura {音} (on). El japonés ya tenía sus propias palabras y unió cada una al kanji del mismo sentido. Esa es la lectura {訓} (kun).
+
+## Solo, en general kun
+
+{国} (kuni) «país, reino», {水} (mizu) «agua», {人} (hito) «persona». Los verbos con cola en hiragana también usan kun, en general: {食べる} (taberu) «comer». Pero {信じる} (shinjiru) «creer» y {愛する} (aisuru) «amar» tienen lectura on.
+
+## Juntos, en general on
+
+Dos kanji pegados suelen tener lectura on: {天国} (tengoku) «reino de los cielos, paraíso», {聖書} (seisho) «Biblia», {食物} (shokumotsu) «alimento».
+
+## Hay excepciones
+
+{羊飼} (hitsujikai) «pastor» junta dos lecturas kun. {天} (ten) «cielo» aparece solo con lectura on.
+
+## Cómo aprender
+
+Memoriza palabras, no listas de lecturas. Después de {天国} (tengoku) y {国} (kuni), ya conoces las dos voces del mismo kanji. Al comienzo de otra palabra suena koku, como en {国民} (kokumin) «pueblo de un país».
+>
+v 国: kuni, país, reino | kuni, country, kingdom | kuni, país, reino
+v 天国: tengoku, reino dos céus | tengoku, kingdom of heaven | tengoku, reino de los cielos
+v 聖書: seisho, Bíblia | seisho, Bible | seisho, Biblia
+v 聖霊: seirei, Espírito Santo | seirei, Holy Spirit | seirei, Espíritu Santo
+v 福音: fukuin, evangelho | fukuin, gospel | fukuin, evangelio
+v 食物: shokumotsu, alimento | shokumotsu, food | shokumotsu, alimento
+v 羊飼い: hitsujikai, pastor | hitsujikai, shepherd | hitsujikai, pastor
+v 御国: mikuni, o reino (de Deus) | mikuni, the kingdom (of God) | mikuni, el reino (de Dios)
+v 国民: kokumin, povo, nação | kokumin, people, nation | kokumin, pueblo, nación
+r Leitura on: som vindo do chinês, comum em palavras de dois kanji. | On reading: sound from Chinese, common in words of two kanji. | Lectura on: sonido venido del chino, común en palabras de dos kanji.
+r Leitura kun: palavra japonesa, comum no kanji sozinho e nos verbos. | Kun reading: Japanese word, common in single kanji and in verbs. | Lectura kun: palabra japonesa, común en el kanji solo y en los verbos.
+r A palavra decide a leitura. | The word decides the reading. | La palabra decide la lectura.
+n No dicionário | In the dictionary | En el diccionario :: Dicionários de kanji costumam mostrar a leitura on em katakana, {コク} (koku), e a kun em hiragana, {くに} (kuni). | Kanji dictionaries usually show the on reading in katakana, {コク} (koku), and the kun reading in hiragana, {くに} (kuni). | Los diccionarios de kanji suelen mostrar la lectura on en katakana, {コク} (koku), y la kun en hiragana, {くに} (kuni).
+x 天国は彼らのものである [MAT.5.3] :: Tengoku wa karera no mono de aru. :: O reino dos céus é deles. | The kingdom of heaven is theirs. | El reino de los cielos es de ellos.
+x 御国がきますように [MAT.6.10] :: Mikuni ga kimasu yō ni. :: Que venha o teu reino. | May your kingdom come. | Que venga tu reino.
+x 国、天国、国民 :: kuni, tengoku, kokumin :: País, reino dos céus, povo de um país. | Country, kingdom of heaven, people of a nation. | País, reino de los cielos, pueblo de un país.
+t Um kanji, duas leituras | One kanji, two readings | Un kanji, dos lecturas
+h Kanji || kun || on
+- 人 pessoa | 人 person | 人 persona || 人 (hito) || 三人 (sannin)
+- 山 monte | 山 mountain | 山 monte || 山 (yama) || 火山 (kazan)
+- 水 água | 水 water | 水 agua || 水 (mizu) || 水曜日 (suiyōbi)
+- 国 país | 国 country | 国 país || 国 (kuni) || 天国 (tengoku)
+- 食 comer | 食 eat | 食 comer || 食べる (taberu) || 食物 (shokumotsu)
+? Em {天国} (tengoku), como se lê {国}? | In {天国} (tengoku), how is {国} read? | En {天国} (tengoku), ¿cómo se lee {国}? :: goku ;; kuni ;; ten :: Na palavra de dois kanji vale a leitura on, koku, que aqui se torna goku. | In this two-kanji word the on reading applies, koku, which here becomes goku. | En esta palabra de dos kanji vale la lectura on, koku, que aquí se vuelve goku.
+_ Escreva em hiragana a leitura de {人} sozinho, «pessoa»: ___ | Write in hiragana the reading of {人} alone, "person": ___ | Escribe en hiragana la lectura de {人} solo, «persona»: ___ :: ひと :: É a leitura kun, de duas letras. | It is the kun reading, two letters. | Es la lectura kun, de dos letras. :: Sozinho, {人} se lê hito. As leituras nin e jin aparecem em palavras compostas. | Alone, {人} is read hito. The readings nin and jin appear in compounds. | Solo, {人} se lee hito. Las lecturas nin y jin aparecen en palabras compuestas.
+? A leitura on vem de que língua? | Which language does the on reading come from? | ¿De qué lengua viene la lectura on? :: do chinês | Chinese | del chino ;; do português | Portuguese | del portugués ;; do hebraico | Hebrew | del hebreo :: Os kanji chegaram da China com o seu som, adaptado ao japonês. | Kanji arrived from China with their sound, adapted to Japanese. | Los kanji llegaron de China con su sonido, adaptado al japonés.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 聖書 (seisho) = Bíblia | Bible | Biblia ;; 聖霊 (seirei) = Espírito Santo | Holy Spirit | Espíritu Santo ;; 福音 (fukuin) = evangelho | gospel | evangelio ;; 天国 (tengoku) = reino dos céus | kingdom of heaven | reino de los cielos :: As quatro têm leitura on. {聖} (sei) quer dizer «santo» e aparece nas duas primeiras. | All four have on readings. {聖} (sei) means "holy" and appears in the first two. | Las cuatro tienen lectura on. {聖} (sei) quiere decir «santo» y aparece en las dos primeras.
+
+# Verbos em par: abrir e abrir-se | Verb pairs: opening something and opening | Verbos en pareja: abrir y abrirse
+~ 出す (dasu), 出る (deru)
+@ verbo
+% LUK.15.24, JHN.11.43, MAT.8.25
+<pt
+Muitos verbos japoneses vêm em pares parecidos. Um precisa de objeto, isto é, de algo que recebe a ação. O outro conta o que acontece sozinho.
+
+## Com objeto
+
+Alguém faz algo a uma coisa, marcada com {を} (o): {戸を開ける} (to o akeru) «abrir a porta».
+
+## Sem objeto
+
+A própria coisa é o centro e leva {が} (ga): {戸が開く} (to ga aku) «a porta se abre». Em português muitas vezes usamos o mesmo verbo com «se»; no japonês o verbo é outro.
+
+## Outros pares
+
+{出す} (dasu) «pôr para fora» e {出る} (deru) «sair». {入れる} (ireru) «pôr dentro» e {入る} (hairu) «entrar». {始める} (hajimeru) «começar algo» e {始まる} (hajimaru) «ter início». {起こす} (okosu) «acordar alguém» e {起きる} (okiru) «levantar-se».
+
+## Uma pista
+
+Se o verbo termina em {す} (su), quase sempre pede objeto.
+
+## {を} (o) com caminho
+
+Com verbos de movimento, {を} marca o lugar por onde se passa ou de onde se sai: {道を歩く} (michi o aruku) «andar pelo caminho». Aí não há coisa que receba a ação.
+>
+<en
+Many Japanese verbs come in pairs that look alike. One needs an object, that is, something that receives the action. The other tells what happens by itself.
+
+## With an object
+
+Someone does something to a thing, marked with {を} (o): {戸を開ける} (to o akeru) "to open the door".
+
+## Without an object
+
+The thing itself is at the center and takes {が} (ga): {戸が開く} (to ga aku) "the door opens". English often uses the same verb for both; in Japanese the verb is different.
+
+## Other pairs
+
+{出す} (dasu) "to put out" and {出る} (deru) "to go out". {入れる} (ireru) "to put in" and {入る} (hairu) "to enter". {始める} (hajimeru) "to start something" and {始まる} (hajimaru) "to begin". {起こす} (okosu) "to wake someone" and {起きる} (okiru) "to get up".
+
+## A clue
+
+If the verb ends in {す} (su), it nearly always needs an object.
+
+## {を} (o) with a path
+
+With verbs of movement, {を} marks the place you go through or leave: {道を歩く} (michi o aruku) "to walk along the road". There nothing receives the action.
+>
+<es
+Muchos verbos japoneses vienen en parejas parecidas. Uno necesita objeto, es decir, algo que recibe la acción. El otro cuenta lo que ocurre solo.
+
+## Con objeto
+
+Alguien hace algo a una cosa, marcada con {を} (o): {戸を開ける} (to o akeru) «abrir la puerta».
+
+## Sin objeto
+
+La propia cosa es el centro y lleva {が} (ga): {戸が開く} (to ga aku) «la puerta se abre». En español muchas veces usamos el mismo verbo con «se»; en japonés el verbo es otro.
+
+## Otras parejas
+
+{出す} (dasu) «sacar» y {出る} (deru) «salir». {入れる} (ireru) «meter» y {入る} (hairu) «entrar». {始める} (hajimeru) «empezar algo» y {始まる} (hajimaru) «tener comienzo». {起こす} (okosu) «despertar a alguien» y {起きる} (okiru) «levantarse».
+
+## Una pista
+
+Si el verbo termina en {す} (su), casi siempre pide objeto.
+
+## {を} (o) con camino
+
+Con verbos de movimiento, {を} marca el lugar por donde se pasa o de donde se sale: {道を歩く} (michi o aruku) «andar por el camino». Ahí no hay cosa que reciba la acción.
+>
+v 戸: to, porta | to, door | to, puerta
+v 開ける: akeru, abrir algo | akeru, to open something | akeru, abrir algo
+v 開く: aku, abrir-se | aku, to open by itself | aku, abrirse
+v 出す: dasu, pôr para fora | dasu, to put out | dasu, sacar
+v 出る: deru, sair | deru, to go out | deru, salir
+v 始める: hajimeru, começar algo | hajimeru, to start something | hajimeru, empezar algo
+v 始まる: hajimaru, ter início | hajimaru, to begin | hajimaru, tener comienzo
+v 起こす: okosu, acordar alguém | okosu, to wake someone | okosu, despertar a alguien
+v 起きる: okiru, levantar-se, acordar | okiru, to get up, to wake up | okiru, levantarse, despertarse
+v 歩く: aruku, andar | aruku, to walk | aruku, andar
+r Com objeto: coisa + {を} (o) + verbo. | With an object: thing + {を} (o) + verb. | Con objeto: cosa + {を} (o) + verbo.
+r Sem objeto: coisa + {が} (ga) + o outro verbo do par. | Without an object: thing + {が} (ga) + the other verb of the pair. | Sin objeto: cosa + {が} (ga) + el otro verbo de la pareja.
+r Verbo em {す} (su): quase sempre com objeto. | Verb in {す} (su): nearly always with an object. | Verbo en {す} (su): casi siempre con objeto.
+n Três jeitos de «ver» | Three ways to "see" | Tres maneras de «ver» :: {見る} (miru) é «ver, olhar» e leva {を} (o). {見える} (mieru) é «estar visível, conseguir ver»: {山が見える} (yama ga mieru) «vê-se o monte». {見せる} (miseru) é «mostrar». | {見る} (miru) is "to see, to look at" and takes {を} (o). {見える} (mieru) is "to be visible, to be able to see": {山が見える} (yama ga mieru) "the mountain can be seen". {見せる} (miseru) is "to show". | {見る} (miru) es «ver, mirar» y lleva {を} (o). {見える} (mieru) es «ser visible, poder ver»: {山が見える} (yama ga mieru) «se ve el monte». {見せる} (miseru) es «mostrar».
+x 祝宴がはじまった [LUK.15.24] :: Shukuen ga hajimatta. :: O banquete começou. | The feast began. | El banquete empezó.
+x ラザロよ、出てきなさい [JHN.11.43] :: Razaro yo, dete kinasai. :: Lázaro, vem para fora! | Lazarus, come out! | ¡Lázaro, sal fuera!
+x イエスを起し [MAT.8.25] :: Iesu o okoshi. :: Acordaram Jesus. | They woke Jesus. | Despertaron a Jesús.
+x 戸を開ける。戸が開く。 :: To o akeru. To ga aku. :: Alguém abre a porta. A porta se abre. | Someone opens the door. The door opens. | Alguien abre la puerta. La puerta se abre.
+t Pares de verbos | Verb pairs | Parejas de verbos
+h Com を (o) | With を (o) | Con を (o) || Sentido | Meaning | Sentido || Com が (ga) | With が (ga) | Con が (ga) || Sentido | Meaning | Sentido
+- 開ける (akeru) || abrir algo | to open something | abrir algo || 開く (aku) || abrir-se | to open | abrirse
+- 出す (dasu) || pôr para fora | to put out | sacar || 出る (deru) || sair | to go out | salir
+- 入れる (ireru) || pôr dentro | to put in | meter || 入る (hairu) || entrar | to enter | entrar
+- 始める (hajimeru) || começar algo | to start something | empezar algo || 始まる (hajimaru) || ter início | to begin | tener comienzo
+- 起こす (okosu) || acordar alguém | to wake someone | despertar a alguien || 起きる (okiru) || levantar-se | to get up | levantarse
+? Como se diz «a criança sai»? | How do you say "the child goes out"? | ¿Cómo se dice «el niño sale»? :: 子供が出る (kodomo ga deru) ;; 子供を出す (kodomo o dasu) ;; 子供が出す (kodomo ga dasu) :: A criança faz o movimento e nada recebe a ação: {出る} (deru) com {が} (ga). | The child makes the movement and nothing receives the action: {出る} (deru) with {が} (ga). | El niño hace el movimiento y nada recibe la acción: {出る} (deru) con {が} (ga).
+_ «Tirar a água para fora»: {水} (mizu) ___ {出す} (dasu). Uma letra de hiragana. | "To put the water out": {水} (mizu) ___ {出す} (dasu). One hiragana letter. | «Sacar el agua»: {水} (mizu) ___ {出す} (dasu). Una letra de hiragana. :: を :: O verbo termina em {す} (su). | The verb ends in {す} (su). | El verbo termina en {す} (su). :: {出す} (dasu) pede objeto, e o objeto leva {を} (o). | {出す} (dasu) needs an object, and the object takes {を} (o). | {出す} (dasu) pide objeto, y el objeto lleva {を} (o).
+? Como se diz «o banquete começou»? {祝宴} (shukuen) é «banquete». | How do you say "the feast began"? {祝宴} (shukuen) is "feast". | ¿Cómo se dice «el banquete empezó»? {祝宴} (shukuen) es «banquete». :: 祝宴が始まった (shukuen ga hajimatta) ;; 祝宴が始めた (shukuen ga hajimeta) ;; 祝宴を始まった (shukuen o hajimatta) :: O banquete tem início por si: {始まる} (hajimaru) com {が} (ga). | The feast begins by itself: {始まる} (hajimaru) with {が} (ga). | El banquete tiene comienzo por sí solo: {始まる} (hajimaru) con {が} (ga).
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: 開ける (akeru) = abrir algo | to open something | abrir algo ;; 開く (aku) = abrir-se | to open by itself | abrirse ;; 入れる (ireru) = pôr dentro | to put in | meter ;; 入る (hairu) = entrar | to enter | entrar :: Em cada par, o primeiro pede objeto com {を} (o). | In each pair, the first one needs an object with {を} (o). | En cada pareja, el primero pide objeto con {を} (o).
+
+# Simples, educado e respeitoso | Plain, polite and respectful | Simple, cortés y respetuoso
+~ 言う (iu), 言います (iimasu), おっしゃる (ossharu)
+@ verbo
+% JHN.14.5-6, JHN.20.15, MAT.8.25
+<pt
+O japonês mostra no verbo a relação entre as pessoas. Há três caminhos principais.
+
+## Simples
+
+É a forma de dicionário, com {だ} (da) ou o escrito {である} (de aru): {言う} (iu) «dizer». Serve entre amigos, na narrativa e em textos.
+
+## Educado
+
+É a forma em {です} (desu) e {ます} (masu): {言います} (iimasu). Mostra cortesia com quem ouve.
+
+## Respeitoso
+
+Honra a pessoa de quem se fala. Alguns verbos têm uma palavra própria: {おっしゃる} (ossharu) «dizer», {いらっしゃる} (irassharu) «ir, vir, estar», {くださる} (kudasaru) «dar».
+
+Outro caminho é uma terminação: {言われる} (iwareru), {来られる} (korareru).
+
+## Na Bíblia
+
+Muitas traduções honram Deus e Jesus pelo verbo. Em João 14, Jesus {言われた} (iwareta) e Tomé {言った} (itta): os dois «disseram», mas só o primeiro recebe honra.
+
+## Prefixos de respeito
+
+{お} (o) e {ご} (go) se juntam a palavras: {お名前} (onamae) «seu nome». Para o que é de Deus as Bíblias usam {み} (mi): {み名} (mina) «o Nome».
+>
+<en
+Japanese shows in the verb how people stand in relation to each other. There are three main paths.
+
+## Plain
+
+This is the dictionary form, with {だ} (da) or the written {である} (de aru): {言う} (iu) "to say". It is used among friends, in narrative and in written texts.
+
+## Polite
+
+This is the form in {です} (desu) and {ます} (masu): {言います} (iimasu). It shows courtesy to the listener.
+
+## Respectful
+
+It honors the person you are talking about. Some verbs have a word of their own: {おっしゃる} (ossharu) "to say", {いらっしゃる} (irassharu) "to go, to come, to be", {くださる} (kudasaru) "to give".
+
+Another path is an ending: {言われる} (iwareru), {来られる} (korareru).
+
+## In the Bible
+
+Many translations honor God and Jesus through the verb. In John 14, Jesus {言われた} (iwareta) and Thomas {言った} (itta): both "said", but only the first is given honor.
+
+## Prefixes of respect
+
+{お} (o) and {ご} (go) are added to words: {お名前} (onamae) "your name". For what belongs to God, Bibles use {み} (mi): {み名} (mina) "the Name".
+>
+<es
+El japonés muestra en el verbo la relación entre las personas. Hay tres caminos principales.
+
+## Simple
+
+Es la forma de diccionario, con {だ} (da) o el escrito {である} (de aru): {言う} (iu) «decir». Sirve entre amigos, en la narración y en textos.
+
+## Cortés
+
+Es la forma en {です} (desu) y {ます} (masu): {言います} (iimasu). Muestra cortesía con quien escucha.
+
+## Respetuoso
+
+Honra a la persona de quien se habla. Algunos verbos tienen una palabra propia: {おっしゃる} (ossharu) «decir», {いらっしゃる} (irassharu) «ir, venir, estar», {くださる} (kudasaru) «dar».
+
+Otro camino es una terminación: {言われる} (iwareru), {来られる} (korareru).
+
+## En la Biblia
+
+Muchas traducciones honran a Dios y a Jesús con el verbo. En Juan 14, Jesús {言われた} (iwareta) y Tomás {言った} (itta): los dos «dijeron», pero solo el primero recibe honra.
+
+## Prefijos de respeto
+
+{お} (o) y {ご} (go) se unen a palabras: {お名前} (onamae) «su nombre». Para lo que es de Dios las Biblias usan {み} (mi): {み名} (mina) «el Nombre».
+>
+v おっしゃる: ossharu, dizer (respeitoso) | ossharu, to say (respectful) | ossharu, decir (respetuoso)
+v いらっしゃる: irassharu, ir, vir, estar (respeitoso) | irassharu, to go, to come, to be (respectful) | irassharu, ir, venir, estar (respetuoso)
+v くださる: kudasaru, dar (respeitoso) | kudasaru, to give (respectful) | kudasaru, dar (respetuoso)
+v 言われた=言う: iwareta, disse (com honra) | iwareta, said (with honor) | iwareta, dijo (con honra)
+v 名前: namae, nome | namae, name | namae, nombre
+v 名: na, nome (literário) | na, name (literary) | na, nombre (literario)
+v 主: shu, Senhor | shu, Lord | shu, Señor
+v 助ける: tasukeru, ajudar, salvar | tasukeru, to help, to save | tasukeru, ayudar, salvar
+v どうぞ: dōzo, por favor | dōzo, please | dōzo, por favor
+r {ます} (masu) é cortesia com quem ouve. | {ます} (masu) is courtesy to the listener. | {ます} (masu) es cortesía con quien escucha.
+r A forma respeitosa honra quem faz a ação. | The respectful form honors the one who does the action. | La forma respetuosa honra a quien hace la acción.
+r Não se usa forma respeitosa para falar de si mesmo. | You do not use a respectful form about yourself. | No se usa la forma respetuosa para hablar de uno mismo.
+n Baixar-se para honrar | Lowering yourself to honor | Bajarse para honrar :: Existe também a forma humilde, para as próprias ações: {申す} (mōsu) «dizer», {いただく} (itadaku) «receber». Quem fala se põe abaixo e assim honra o outro. | There is also a humble form, for one's own actions: {申す} (mōsu) "to say", {いただく} (itadaku) "to receive". The speaker steps lower and so honors the other. | Existe también la forma humilde, para las propias acciones: {申す} (mōsu) «decir», {いただく} (itadaku) «recibir». Quien habla se pone más abajo y así honra al otro.
+x トマスはイエスに言った [JHN.14.5] :: Tomasu wa Iesu ni itta. :: Tomé disse a Jesus. | Thomas said to Jesus. | Tomás dijo a Jesús.
+x イエスは彼に言われた [JHN.14.6] :: Iesu wa kare ni iwareta. :: Jesus lhe disse. | Jesus said to him. | Jesús le dijo.
+x どうぞ、おっしゃって下さい [JHN.20.15] :: Dōzo, osshatte kudasai. :: Por favor, diga-me. | Please tell me. | Por favor, dígame.
+x 主よ、お助けください [MAT.8.25] :: Shu yo, otasuke kudasai. :: Senhor, salva-nos! | Lord, save us! | ¡Señor, sálvanos!
+t Três caminhos | Three paths | Tres caminos
+h Sentido | Meaning | Sentido || Simples | Plain | Simple || Educado | Polite | Cortés || Respeitoso | Respectful | Respetuoso
+- dizer | to say | decir || 言う (iu) || 言います (iimasu) || おっしゃる (ossharu)
+- ir, estar | to go, to be | ir, estar || 行く (iku), いる (iru) || 行きます (ikimasu), います (imasu) || いらっしゃる (irassharu)
+- comer | to eat | comer || 食べる (taberu) || 食べます (tabemasu) || 召し上がる (meshiagaru)
+- dar a mim | to give me | darme || くれる (kureru) || くれます (kuremasu) || くださる (kudasaru)
+? Em João 14:6, por que se lê {イエスは彼に言われた} (Iesu wa kare ni iwareta), e não {言った} (itta)? | In John 14:6, why does it read {イエスは彼に言われた} (Iesu wa kare ni iwareta), and not {言った} (itta)? | En Juan 14:6, ¿por qué se lee {イエスは彼に言われた} (Iesu wa kare ni iwareta), y no {言った} (itta)? :: para honrar Jesus | to honor Jesus | para honrar a Jesús ;; porque é futuro | because it is future | porque es futuro ;; porque é negativo | because it is negative | porque es negativo :: {言われた} (iwareta) é passado, com a terminação que mostra respeito por quem fala. | {言われた} (iwareta) is past, with the ending that shows respect for the one who speaks. | {言われた} (iwareta) es pasado, con la terminación que muestra respeto por quien habla.
+_ Ponha {食べる} (taberu) «comer» na forma educada, afirmativa, em hiragana: ___ | Put {食べる} (taberu) "to eat" in the polite form, affirmative, in hiragana: ___ | Pon {食べる} (taberu) «comer» en la forma cortés, afirmativa, en hiragana: ___ :: たべます ;; 食べます :: É a forma da cortesia com quem ouve. | It is the form of courtesy to the listener. | Es la forma de cortesía con quien escucha. :: {食べる} (taberu) é do grupo 2: cai {る} (ru) e entra {ます} (masu). | {食べる} (taberu) is group 2: {る} (ru) drops and {ます} (masu) comes in. | {食べる} (taberu) es del grupo 2: cae {る} (ru) y entra {ます} (masu).
+? Qual é o verbo respeitoso para «dizer»? | Which is the respectful verb for "to say"? | ¿Cuál es el verbo respetuoso para «decir»? :: おっしゃる (ossharu) ;; 申す (mōsu) ;; 言う (iu) :: {申す} (mōsu) é humilde, para a própria ação; {言う} (iu) é simples. | {申す} (mōsu) is humble, for one's own action; {言う} (iu) is plain. | {申す} (mōsu) es humilde, para la propia acción; {言う} (iu) es simple.
+& Ligue o verbo simples ao respeitoso. | Match the plain verb with the respectful one. | Une el verbo simple con el respetuoso. :: 言う (iu) = おっしゃる (ossharu) ;; 行く (iku) = いらっしゃる (irassharu) ;; 食べる (taberu) = 召し上がる (meshiagaru) ;; くれる (kureru) = くださる (kudasaru) :: O sentido é o mesmo; muda a honra dada a quem age. | The meaning is the same; what changes is the honor given to the one who acts. | El sentido es el mismo; cambia la honra dada a quien actúa.
+
+# Ligar ações com て (te) | Linking actions with て (te) | Unir acciones con て (te)
+~ 立って (tatte), 行って (itte), 食べて (tabete)
+@ verbo
+% JHN.5.8, LUK.15.18, REV.3.20
+<pt
+Numa sequência de ações, só o último verbo leva o tempo da frase. Os anteriores ficam na forma em {て} (te), que quer dizer mais ou menos «e».
+
+## Como se faz
+
+Tome o passado e troque {た} (ta) por {て} (te), ou {だ} (da) por {で} (de): {来た} (kita) dá {来て} (kite), {読んだ} (yonda) dá {読んで} (yonde), {行った} (itta) dá {行って} (itte).
+
+## Uma ação depois da outra
+
+{起きて歩く} (okite aruku) «levantar-se e andar». A ordem dos verbos segue a ordem dos fatos.
+
+## Pedir
+
+{て} (te) com {ください} (kudasai) é um pedido: {待ってください} (matte kudasai) «espere, por favor».
+
+## Estar fazendo
+
+{て} (te) com {いる} (iru) mostra ação em curso ou estado: {待っている} (matte iru) «está esperando».
+
+## O jeito literário
+
+Textos escritos ligam ações também com a base de {ます} (masu), sem {ます}: {取りあげ} (toriage) «toma e…», de {取りあげる} (toriageru). João 5:8 usa os dois jeitos na mesma frase.
+>
+<en
+In a chain of actions, only the last verb carries the time of the sentence. The earlier ones stand in the {て} (te) form, which means roughly "and".
+
+## How to make it
+
+Take the past and change {た} (ta) to {て} (te), or {だ} (da) to {で} (de): {来た} (kita) gives {来て} (kite), {読んだ} (yonda) gives {読んで} (yonde), {行った} (itta) gives {行って} (itte).
+
+## One action after another
+
+{起きて歩く} (okite aruku) "to get up and walk". The order of the verbs follows the order of the events.
+
+## Asking
+
+{て} (te) with {ください} (kudasai) is a request: {待ってください} (matte kudasai) "please wait".
+
+## Being in the middle of it
+
+{て} (te) with {いる} (iru) shows an action going on or a state: {待っている} (matte iru) "is waiting".
+
+## The literary way
+
+Written texts also link actions with the base of {ます} (masu), without {ます}: {取りあげ} (toriage) "take up and…", from {取りあげる} (toriageru). John 5:8 uses both ways in the same sentence.
+>
+<es
+En una cadena de acciones, solo el último verbo lleva el tiempo de la frase. Los anteriores quedan en la forma en {て} (te), que quiere decir más o menos «y».
+
+## Cómo se hace
+
+Toma el pasado y cambia {た} (ta) por {て} (te), o {だ} (da) por {で} (de): {来た} (kita) da {来て} (kite), {読んだ} (yonda) da {読んで} (yonde), {行った} (itta) da {行って} (itte).
+
+## Una acción después de otra
+
+{起きて歩く} (okite aruku) «levantarse y andar». El orden de los verbos sigue el orden de los hechos.
+
+## Pedir
+
+{て} (te) con {ください} (kudasai) es una petición: {待ってください} (matte kudasai) «espera, por favor».
+
+## Estar haciendo
+
+{て} (te) con {いる} (iru) muestra una acción en curso o un estado: {待っている} (matte iru) «está esperando».
+
+## La manera literaria
+
+Los textos escritos unen acciones también con la base de {ます} (masu), sin {ます}: {取りあげ} (toriage) «toma y…», de {取りあげる} (toriageru). Juan 5:8 usa las dos maneras en la misma frase.
+>
+v 立つ: tatsu, pôr-se de pé | tatsu, to stand up | tatsu, ponerse de pie
+v 取る: toru, pegar | toru, to take | toru, tomar
+v 床: toko, leito, esteira | toko, bed, mat | toko, lecho, camilla
+v たたく: tataku, bater | tataku, to knock | tataku, llamar, golpear
+v 外: soto, fora | soto, outside | soto, fuera
+v 所: tokoro, lugar | tokoro, place | tokoro, lugar
+v ください: kudasai, por favor, dê-me | kudasai, please, give me | kudasai, por favor, dame
+v そして: soshite, e, e então | soshite, and, and then | soshite, y, y entonces
+r {た} (ta) vira {て} (te); {だ} (da) vira {で} (de). | {た} (ta) becomes {て} (te); {だ} (da) becomes {で} (de). | {た} (ta) pasa a {て} (te); {だ} (da) pasa a {で} (de).
+r Pedido: {て} (te) + {ください} (kudasai). | Request: {て} (te) + {ください} (kudasai). | Petición: {て} (te) + {ください} (kudasai).
+r Ação em curso ou estado: {て} (te) + {いる} (iru). | Action going on or state: {て} (te) + {いる} (iru). | Acción en curso o estado: {て} (te) + {いる} (iru).
+n A ordem com {なさい} (nasai) | Commands with {なさい} (nasai) | La orden con {なさい} (nasai) :: {なさい} (nasai) se junta à base de {ます} (masu): {歩きます} (arukimasu) dá {歩きなさい} (arukinasai) «anda!». É a ordem de quem tem autoridade, como pais e mestres. | {なさい} (nasai) is added to the base of {ます} (masu): {歩きます} (arukimasu) gives {歩きなさい} (arukinasai) "walk!". It is the command of someone with authority, such as parents and teachers. | {なさい} (nasai) se une a la base de {ます} (masu): {歩きます} (arukimasu) da {歩きなさい} (arukinasai) «¡anda!». Es la orden de quien tiene autoridad, como padres y maestros.
+x 起きて、あなたの床を取りあげ、そして歩きなさい [JHN.5.8] :: Okite, anata no toko o toriage, soshite arukinasai. :: Levanta-te, toma o teu leito e anda. | Get up, take up your mat and walk. | Levántate, toma tu lecho y anda.
+x 立って、父のところへ帰って [LUK.15.18] :: Tatte, chichi no tokoro e kaette. :: Vou me levantar, voltar para meu pai e… | I will get up, go back to my father and… | Me levantaré, volveré a mi padre y…
+x わたしは戸の外に立って、たたいている [REV.3.20] :: Watashi wa to no soto ni tatte, tataite iru. :: Estou de pé do lado de fora da porta e bato. | I am standing outside the door, knocking. | Estoy de pie fuera de la puerta y llamo.
+t Do dicionário ao て (te) | From the dictionary form to て (te) | Del diccionario a て (te)
+h Dicionário | Dictionary | Diccionario || Passado | Past | Pasado || Forma em て (te) | て (te) form | Forma en て (te)
+- 言う (iu) || 言った (itta) || 言って (itte)
+- 読む (yomu) || 読んだ (yonda) || 読んで (yonde)
+- 書く (kaku) || 書いた (kaita) || 書いて (kaite)
+- 話す (hanasu) || 話した (hanashita) || 話して (hanashite)
+- 見る (miru) || 見た (mita) || 見て (mite)
+- する (suru) || した (shita) || して (shite)
+- 来る (kuru) || 来た (kita) || 来て (kite)
+? A forma em {て} (te) de {飲む} (nomu) «beber» é: | The {て} (te) form of {飲む} (nomu) "to drink" is: | La forma en {て} (te) de {飲む} (nomu) «beber» es: :: 飲んで (nonde) ;; 飲って (notte) ;; 飲むて (nomute) :: O passado é {飲んだ} (nonda); {だ} (da) vira {で} (de). | The past is {飲んだ} (nonda); {だ} (da) becomes {で} (de). | El pasado es {飲んだ} (nonda); {だ} (da) pasa a {で} (de).
+_ Ponha {行く} (iku) «ir» na forma que liga ações, em hiragana: ___ | Put {行く} (iku) "to go" in the form that links actions, in hiragana: ___ | Pon {行く} (iku) «ir» en la forma que une acciones, en hiragana: ___ :: いって ;; 行って :: Parta do passado, que é irregular. | Start from the past, which is irregular. | Parte del pasado, que es irregular. :: O passado é {行った} (itta), e {た} (ta) vira {て} (te). | The past is {行った} (itta), and {た} (ta) becomes {て} (te). | El pasado es {行った} (itta), y {た} (ta) pasa a {て} (te).
+? {起きて歩く} (okite aruku) quer dizer: | {起きて歩く} (okite aruku) means: | {起きて歩く} (okite aruku) quiere decir: :: levantar-se e depois andar | to get up and then walk | levantarse y después andar ;; andar e depois levantar-se | to walk and then get up | andar y después levantarse ;; levantar-se sem andar | to get up without walking | levantarse sin andar :: Os verbos ligados por {て} (te) seguem a ordem dos fatos. | Verbs linked by {て} (te) follow the order of the events. | Los verbos unidos por {て} (te) siguen el orden de los hechos.
+& Ligue a forma ao sentido. | Match the form with its meaning. | Une la forma con su sentido. :: 待ってください (matte kudasai) = espere, por favor | please wait | espera, por favor ;; 待っている (matte iru) = está esperando | is waiting | está esperando ;; 待った (matta) = esperou | waited | esperó ;; 待たない (matanai) = não espera | does not wait | no espera :: Tudo sai do mesmo verbo, {待つ} (matsu) «esperar». | It all comes from the same verb, {待つ} (matsu) "to wait". | Todo sale del mismo verbo, {待つ} (matsu) «esperar».
+
+# A frase antes do nome | The clause before the noun | La frase antes del nombre
+~ 信じる者 (shinjiru mono), 来た人 (kita hito)
+@ verbo
+% JHN.3.16, MAT.5.14, ROM.8.28, PSA.121.2
+<pt
+Em «a pessoa que veio», o português põe a descrição depois do nome e a liga com «que». O japonês põe a frase inteira antes do nome, sem palavra de ligação.
+
+## Como funciona
+
+{来た} (kita) é «veio». Diante de {人} (hito) «pessoa», temos {来た人} (kita hito) «a pessoa que veio». Do mesmo modo, {信じる者} (shinjiru mono) é «aquele que crê».
+
+## Com mais peças
+
+A frase da frente pode ter partículas: {水を飲む人} (mizu o nomu hito) «a pessoa que bebe água». O verbo fica em geral na forma simples, mesmo num texto educado.
+
+## Verbo que vira nome
+
+{こと} (koto) «fato, coisa» transforma a ação em nome: {信じること} (shinjiru koto) «crer, o ato de crer».
+
+## Poder fazer
+
+Com {こと} se diz também o que é possível: {見ることができる} (miru koto ga dekiru) «poder ver». A negativa é {見ることができない} (miru koto ga dekinai).
+
+## Como ler
+
+Se depois de um verbo simples vem um nome, a frase até ali descreve esse nome. Leia primeiro o nome, depois volte.
+>
+<en
+In "the person who came", English puts the description after the noun and links it with "who". Japanese puts the whole clause before the noun, with no linking word.
+
+## How it works
+
+{来た} (kita) is "came". In front of {人} (hito) "person", we get {来た人} (kita hito) "the person who came". In the same way, {信じる者} (shinjiru mono) is "the one who believes".
+
+## With more pieces
+
+The clause in front can have particles: {水を飲む人} (mizu o nomu hito) "the person who drinks water". The verb usually stays in the plain form, even in a polite text.
+
+## A verb that becomes a noun
+
+{こと} (koto) "fact, thing" turns the action into a noun: {信じること} (shinjiru koto) "believing, the act of believing".
+
+## Being able to
+
+With {こと} you also say what is possible: {見ることができる} (miru koto ga dekiru) "to be able to see". The negative is {見ることができない} (miru koto ga dekinai).
+
+## How to read
+
+If a noun comes right after a plain verb, the clause up to that point describes that noun. Read the noun first, then go back.
+>
+<es
+En «la persona que vino», el español pone la descripción después del nombre y la une con «que». El japonés pone la frase entera antes del nombre, sin palabra de enlace.
+
+## Cómo funciona
+
+{来た} (kita) es «vino». Delante de {人} (hito) «persona», tenemos {来た人} (kita hito) «la persona que vino». Del mismo modo, {信じる者} (shinjiru mono) es «el que cree».
+
+## Con más piezas
+
+La frase de delante puede tener partículas: {水を飲む人} (mizu o nomu hito) «la persona que bebe agua». El verbo queda en general en la forma simple, incluso en un texto cortés.
+
+## Verbo que se vuelve nombre
+
+{こと} (koto) «hecho, cosa» convierte la acción en nombre: {信じること} (shinjiru koto) «creer, el acto de creer».
+
+## Poder hacer
+
+Con {こと} se dice también lo que es posible: {見ることができる} (miru koto ga dekiru) «poder ver». La negativa es {見ることができない} (miru koto ga dekinai).
+
+## Cómo leer
+
+Si después de un verbo simple viene un nombre, la frase hasta ahí describe ese nombre. Lee primero el nombre, después vuelve.
+>
+v 者: mono, aquele que, pessoa | mono, the one who, person | mono, el que, persona
+v こと: koto, fato, coisa | koto, fact, thing | koto, hecho, cosa
+v できる: dekiru, poder, ser possível | dekiru, to be able, to be possible | dekiru, poder, ser posible
+v 御子: miko, o Filho (de Deus) | miko, the Son (of God) | miko, el Hijo (de Dios)
+v 隠れる: kakureru, esconder-se | kakureru, to be hidden | kakureru, esconderse
+v 愛する: aisuru, amar | aisuru, to love | aisuru, amar
+v 造る: tsukuru, fazer, criar | tsukuru, to make, to create | tsukuru, hacer, crear
+v 助け: tasuke, socorro | tasuke, help | tasuke, socorro
+r Frase + nome: a frase descreve o nome. | Clause + noun: the clause describes the noun. | Frase + nombre: la frase describe el nombre.
+r Verbo + {こと} (koto): a ação vira nome. | Verb + {こと} (koto): the action becomes a noun. | Verbo + {こと} (koto): la acción se vuelve nombre.
+r Verbo + {ことができる} (koto ga dekiru): poder fazer. | Verb + {ことができる} (koto ga dekiru): to be able to do. | Verbo + {ことができる} (koto ga dekiru): poder hacer.
+n {が} (ga) ou {の} (no) dentro da frase | {が} (ga) or {の} (no) inside the clause | {が} (ga) o {の} (no) dentro de la frase :: Na frase que descreve, quem age leva {が} (ga), e às vezes {の} (no): {神が造った人} (Kami ga tsukutta hito) e {神の造った人} (Kami no tsukutta hito) são os dois «a pessoa que Deus fez». | In the clause that describes, the one who acts takes {が} (ga), and sometimes {の} (no): {神が造った人} (Kami ga tsukutta hito) and {神の造った人} (Kami no tsukutta hito) are both "the person whom God made". | En la frase que describe, quien actúa lleva {が} (ga), y a veces {の} (no): {神が造った人} (Kami ga tsukutta hito) y {神の造った人} (Kami no tsukutta hito) son las dos «la persona que Dios hizo».
+x 御子を信じる者 [JHN.3.16] :: miko o shinjiru mono :: Aquele que crê no Filho. | The one who believes in the Son. | El que cree en el Hijo.
+x 山の上にある町は隠れることができない [MAT.5.14] :: Yama no ue ni aru machi wa kakureru koto ga dekinai. :: Uma cidade que está em cima de um monte não pode se esconder. | A town that is on top of a mountain cannot be hidden. | Una ciudad que está sobre un monte no puede esconderse.
+x 神を愛する者たち [ROM.8.28] :: Kami o aisuru monotachi :: Os que amam a Deus. | Those who love God. | Los que aman a Dios.
+x 天と地を造られた主から来る [PSA.121.2] :: Ten to chi o tsukurareta Shu kara kuru. :: Vem do Senhor, que fez o céu e a terra. | It comes from the Lord, who made heaven and earth. | Viene del Señor, que hizo el cielo y la tierra.
+t A descrição vem antes | The description comes first | La descripción va antes
+h Japonês | Japanese | Japonés || Leitura | Reading | Lectura || Sentido | Meaning | Sentido
+- 来る人 || kuru hito || a pessoa que vem | the person who comes | la persona que viene
+- 来ない人 || konai hito || a pessoa que não vem | the person who does not come | la persona que no viene
+- 来た人 || kita hito || a pessoa que veio | the person who came | la persona que vino
+- パンを食べる子供 || pan o taberu kodomo || a criança que come pão | the child who eats bread | el niño que come pan
+? Como se diz «a pessoa que veio»? | How do you say "the person who came"? | ¿Cómo se dice «la persona que vino»? :: 来た人 (kita hito) ;; 人が来た (hito ga kita) ;; 来る人 (kuru hito) :: O verbo no passado vai antes do nome. {人が来た} (hito ga kita) é a frase completa «uma pessoa veio». | The verb in the past goes before the noun. {人が来た} (hito ga kita) is the full sentence "a person came". | El verbo en pasado va antes del nombre. {人が来た} (hito ga kita) es la frase completa «una persona vino».
+_ «A pessoa que bebe água»: {水} (mizu) {を} (o) {飲む} (nomu) ___. O kanji de «pessoa», lido hito. | "The person who drinks water": {水} (mizu) {を} (o) {飲む} (nomu) ___. The kanji for "person", read hito. | «La persona que bebe agua»: {水} (mizu) {を} (o) {飲む} (nomu) ___. El kanji de «persona», leído hito. :: 人 ;; ひと :: Um kanji só, de dois traços. | A single kanji, two strokes. | Un solo kanji, de dos trazos. :: O nome descrito fica no fim, depois da frase que o descreve. | The noun described comes at the end, after the clause that describes it. | El nombre descrito va al final, después de la frase que lo describe.
+? {見ることができない} (miru koto ga dekinai) quer dizer: | {見ることができない} (miru koto ga dekinai) means: | {見ることができない} (miru koto ga dekinai) quiere decir: :: não poder ver | cannot see | no poder ver ;; não querer ver | does not want to see | no querer ver ;; poder ver | can see | poder ver :: {できない} (dekinai) é a negativa de {できる} (dekiru) «ser possível». | {できない} (dekinai) is the negative of {できる} (dekiru) "to be possible". | {できない} (dekinai) es la negativa de {できる} (dekiru) «ser posible».
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: 信じる者 (shinjiru mono) = quem crê | the one who believes | el que cree ;; 信じない者 (shinjinai mono) = quem não crê | the one who does not believe | el que no cree ;; 信じた者 (shinjita mono) = quem creu | the one who believed | el que creyó ;; 信じること (shinjiru koto) = o ato de crer | the act of believing | el acto de creer :: {者} (mono) é a pessoa; {こと} (koto) é a ação. | {者} (mono) is the person; {こと} (koto) is the action. | {者} (mono) es la persona; {こと} (koto) es la acción.
+
+# Números, horas e dias | Numbers, hours and days | Números, horas y días
+~ 一 (ichi), 二 (ni), 三 (san), 九時 (kuji)
+@ num
+% JHN.1.39, MRK.15.25, JHN.6.10
+<pt
+Os números se montam como blocos. {二十} (nijū) é dois dez, vinte; {二十三} (nijūsan) é vinte e três.
+
+## Grandes números
+
+{百} (hyaku) «cem», {千} (sen) «mil», {万} (man) «dez mil». A partir daí, conta-se de dez mil em dez mil: {五万} (goman) é cinco vezes dez mil, cinquenta mil.
+
+## Horas
+
+Número + {時} (ji): {一時} (ichiji) «uma hora». Três leituras fogem do comum: {四時} (yoji) «quatro», {七時} (shichiji) «sete», {九時} (kuji) «nove». {午前} (gozen) é «da manhã» e {午後} (gogo) é «da tarde»; vêm antes da hora.
+
+## Meses e dias
+
+O mês é número + {月} (gatsu): {一月} (ichigatsu) «janeiro». Os dias do mês levam {日}, e os primeiros têm leitura própria: {一日} (tsuitachi), {二日} (futsuka), {三日} (mikka). A data vai do maior para o menor: ano, mês, dia.
+
+## Mais ou menos
+
+{ごろ} (goro) depois da hora é «por volta de»; {ほど} (hodo) depois da quantidade é «cerca de».
+>
+<en
+Numbers are built like blocks. {二十} (nijū) is two tens, twenty; {二十三} (nijūsan) is twenty-three.
+
+## Big numbers
+
+{百} (hyaku) "hundred", {千} (sen) "thousand", {万} (man) "ten thousand". Above that, counting goes by ten thousands: {五万} (goman) is five times ten thousand, fifty thousand.
+
+## Hours
+
+Number + {時} (ji): {一時} (ichiji) "one o'clock". Three readings are unusual: {四時} (yoji) "four", {七時} (shichiji) "seven", {九時} (kuji) "nine". {午前} (gozen) is "in the morning" and {午後} (gogo) is "in the afternoon"; they come before the hour.
+
+## Months and days
+
+A month is number + {月} (gatsu): {一月} (ichigatsu) "January". Days of the month take {日}, and the first ones have their own reading: {一日} (tsuitachi), {二日} (futsuka), {三日} (mikka). Dates go from the largest to the smallest: year, month, day.
+
+## More or less
+
+{ごろ} (goro) after the hour is "around"; {ほど} (hodo) after a quantity is "about".
+>
+<es
+Los números se montan como bloques. {二十} (nijū) es dos diez, veinte; {二十三} (nijūsan) es veintitrés.
+
+## Números grandes
+
+{百} (hyaku) «cien», {千} (sen) «mil», {万} (man) «diez mil». A partir de ahí se cuenta de diez mil en diez mil: {五万} (goman) es cinco veces diez mil, cincuenta mil.
+
+## Horas
+
+Número + {時} (ji): {一時} (ichiji) «la una». Tres lecturas se salen de lo común: {四時} (yoji) «las cuatro», {七時} (shichiji) «las siete», {九時} (kuji) «las nueve». {午前} (gozen) es «de la mañana» y {午後} (gogo) es «de la tarde»; van antes de la hora.
+
+## Meses y días
+
+El mes es número + {月} (gatsu): {一月} (ichigatsu) «enero». Los días del mes llevan {日}, y los primeros tienen lectura propia: {一日} (tsuitachi), {二日} (futsuka), {三日} (mikka). La fecha va de mayor a menor: año, mes, día.
+
+## Más o menos
+
+{ごろ} (goro) después de la hora es «alrededor de»; {ほど} (hodo) después de la cantidad es «cerca de».
+>
+v 百: hyaku, cem | hyaku, hundred | hyaku, cien
+v 千: sen, mil | sen, thousand | sen, mil
+v 万: man, dez mil | man, ten thousand | man, diez mil
+v 午後: gogo, tarde, depois do meio-dia | gogo, afternoon, p.m. | gogo, tarde, después del mediodía
+v 朝: asa, manhã | asa, morning | asa, mañana (parte del día)
+v 夜: yoru, noite | yoru, night | yoru, noche
+v 日曜日: nichiyōbi, domingo | nichiyōbi, Sunday | nichiyōbi, domingo
+v 安息日: ansokunichi, sábado, dia de descanso | ansokunichi, Sabbath | ansokunichi, sábado, día de descanso
+v 数: kazu, número | kazu, number | kazu, número
+r Dezena: número antes de {十} (jū). {三十} (sanjū) é 30. | Tens: number before {十} (jū). {三十} (sanjū) is 30. | Decena: número antes de {十} (jū). {三十} (sanjū) es 30.
+r Hora: número + {時} (ji). | Hour: number + {時} (ji). | Hora: número + {時} (ji).
+r Data: ano, mês, dia. | Date: year, month, day. | Fecha: año, mes, día.
+n As horas da Bíblia | The hours of the Bible | Las horas de la Biblia :: No grego, João 1:39 diz «hora décima», contada desde o nascer do sol. Esta tradução já converte: {午後四時} (gogo yoji) «quatro da tarde». | In Greek, John 1:39 says "the tenth hour", counted from sunrise. This translation already converts it: {午後四時} (gogo yoji) "four in the afternoon". | En griego, Juan 1:39 dice «hora décima», contada desde la salida del sol. Esta traducción ya la convierte: {午後四時} (gogo yoji) «las cuatro de la tarde».
+x 時は午後四時ごろであった [JHN.1.39] :: Toki wa gogo yoji goro de atta. :: Era por volta das quatro da tarde. | It was around four in the afternoon. | Eran alrededor de las cuatro de la tarde.
+x 朝の九時ごろであった [MRK.15.25] :: Asa no kuji goro de atta. :: Era por volta das nove da manhã. | It was around nine in the morning. | Eran alrededor de las nueve de la mañana.
+x 男の数は五千人ほどであった [JHN.6.10] :: Otoko no kazu wa gosennin hodo de atta. :: O número de homens era de cerca de cinco mil. | The number of men was about five thousand. | El número de hombres era de unos cinco mil.
+t De um a dez | From one to ten | De uno a diez
+h Número | Number | Número || Kanji || Leitura | Reading | Lectura
+- 1 || 一 || ichi
+- 2 || 二 || ni
+- 3 || 三 || san
+- 4 || 四 || yon, shi
+- 5 || 五 || go
+- 6 || 六 || roku
+- 7 || 七 || nana, shichi
+- 8 || 八 || hachi
+- 9 || 九 || kyū, ku
+- 10 || 十 || jū
+t Os dias da semana | The days of the week | Los días de la semana
+h Dia | Day | Día || Japonês | Japanese | Japonés || Primeiro kanji | First kanji | Primer kanji
+- domingo | Sunday | domingo || 日曜日 (nichiyōbi) || sol | sun | sol
+- segunda | Monday | lunes || 月曜日 (getsuyōbi) || lua | moon | luna
+- terça | Tuesday | martes || 火曜日 (kayōbi) || fogo | fire | fuego
+- quarta | Wednesday | miércoles || 水曜日 (suiyōbi) || água | water | agua
+- quinta | Thursday | jueves || 木曜日 (mokuyōbi) || árvore, madeira | tree, wood | árbol, madera
+- sexta | Friday | viernes || 金曜日 (kin'yōbi) || metal, ouro | metal, gold | metal, oro
+- sábado | Saturday | sábado || 土曜日 (doyōbi) || terra | earth | tierra
+? Que horas são {九時} (kuji)? | What time is {九時} (kuji)? | ¿Qué hora es {九時} (kuji)? :: nove | nine | las nueve ;; quatro | four | las cuatro ;; sete | seven | las siete :: {九} (ku) é nove. Quatro é {四時} (yoji) e sete é {七時} (shichiji). | {九} (ku) is nine. Four is {四時} (yoji) and seven is {七時} (shichiji). | {九} (ku) es nueve. Las cuatro es {四時} (yoji) y las siete es {七時} (shichiji).
+_ Escreva «vinte» em kanji, lido nijū: ___ | Write "twenty" in kanji, read nijū: ___ | Escribe «veinte» en kanji, leído nijū: ___ :: 二十 ;; にじゅう :: Dois kanji: primeiro quantas dezenas, depois a dezena. | Two kanji: first how many tens, then ten. | Dos kanji: primero cuántas decenas, después la decena. :: {二十} (nijū) é «dois dez». | {二十} (nijū) is "two tens". | {二十} (nijū) es «dos diez».
+? Quanto é {五万} (goman)? | How much is {五万} (goman)? | ¿Cuánto es {五万} (goman)? :: 50000 ;; 5000 ;; 500 :: {万} (man) vale dez mil; cinco vezes dez mil são cinquenta mil. | {万} (man) is ten thousand; five times ten thousand is fifty thousand. | {万} (man) vale diez mil; cinco veces diez mil son cincuenta mil.
+& Ligue o dia ao nome. | Match the day with its name. | Une el día con su nombre. :: 日曜日 (nichiyōbi) = domingo | Sunday | domingo ;; 月曜日 (getsuyōbi) = segunda | Monday | lunes ;; 水曜日 (suiyōbi) = quarta | Wednesday | miércoles ;; 土曜日 (doyōbi) = sábado | Saturday | sábado :: O primeiro kanji dá a imagem: sol, lua, água, terra. | The first kanji gives the picture: sun, moon, water, earth. | El primer kanji da la imagen: sol, luna, agua, tierra.
+
+# Fazer perguntas | Asking questions | Hacer preguntas
+~ だれですか (dare desu ka)
+@ verbo
+% JHN.21.17, JHN.20.15, MAT.2.2
+<pt
+Para perguntar, o japonês não muda a ordem das palavras. Basta pôr {か} (ka) no fim.
+
+## Sim ou não
+
+{これは水です} (kore wa mizu desu) é «isto é água». {これは水ですか} (kore wa mizu desu ka) é «isto é água?». A escrita formal termina com ponto, sem precisar do sinal de interrogação.
+
+## Com palavra de pergunta
+
+A palavra que pergunta fica no lugar da resposta. {だれ} (dare) «quem», {何} (nani) «o quê», {どこ} (doko) «onde», {いつ} (itsu) «quando», {なぜ} (naze) «por quê». Assim, {だれを見ましたか} (dare o mimashita ka) é «quem você viu?».
+
+## Na Bíblia
+
+Aparece {か} logo depois do verbo simples, ou {のか} (no ka), que pede uma explicação: {なぜ泣いているのか} (naze naite iru no ka) «por que estás chorando?».
+
+## Responder
+
+{はい} (hai) é «sim» e {いいえ} (iie) é «não». Muitas vezes se repete o verbo: {行きますか} (ikimasu ka) «você vai?» recebe {はい、行きます} (hai, ikimasu) «sim, vou».
+>
+<en
+To ask a question, Japanese does not change the word order. You just put {か} (ka) at the end.
+
+## Yes or no
+
+{これは水です} (kore wa mizu desu) is "this is water". {これは水ですか} (kore wa mizu desu ka) is "is this water?". Formal writing ends with a full stop and does not need a question mark.
+
+## With a question word
+
+The question word stands where the answer would be. {だれ} (dare) "who", {何} (nani) "what", {どこ} (doko) "where", {いつ} (itsu) "when", {なぜ} (naze) "why". So {だれを見ましたか} (dare o mimashita ka) is "whom did you see?".
+
+## In the Bible
+
+You find {か} right after the plain verb, or {のか} (no ka), which asks for an explanation: {なぜ泣いているのか} (naze naite iru no ka) "why are you crying?".
+
+## Answering
+
+{はい} (hai) is "yes" and {いいえ} (iie) is "no". Often the verb is repeated: {行きますか} (ikimasu ka) "are you going?" gets {はい、行きます} (hai, ikimasu) "yes, I am".
+>
+<es
+Para preguntar, el japonés no cambia el orden de las palabras. Basta poner {か} (ka) al final.
+
+## Sí o no
+
+{これは水です} (kore wa mizu desu) es «esto es agua». {これは水ですか} (kore wa mizu desu ka) es «¿esto es agua?». La escritura formal termina con punto y no necesita signo de interrogación.
+
+## Con palabra de pregunta
+
+La palabra que pregunta va en el lugar de la respuesta. {だれ} (dare) «quién», {何} (nani) «qué», {どこ} (doko) «dónde», {いつ} (itsu) «cuándo», {なぜ} (naze) «por qué». Así, {だれを見ましたか} (dare o mimashita ka) es «¿a quién viste?».
+
+## En la Biblia
+
+Aparece {か} justo después del verbo simple, o {のか} (no ka), que pide una explicación: {なぜ泣いているのか} (naze naite iru no ka) «¿por qué lloras?».
+
+## Responder
+
+{はい} (hai) es «sí» y {いいえ} (iie) es «no». Muchas veces se repite el verbo: {行きますか} (ikimasu ka) «¿vas?» recibe {はい、行きます} (hai, ikimasu) «sí, voy».
+>
+v か: ka, marca a pergunta | ka, marks a question | ka, marca la pregunta
+v 何: nani, o quê | nani, what | nani, qué
+v いつ: itsu, quando | itsu, when | itsu, cuándo
+v なぜ: naze, por quê | naze, why | naze, por qué
+v はい: hai, sim | hai, yes | hai, sí
+v いいえ: iie, não | iie, no | iie, no
+v 女: onna, mulher | onna, woman | onna, mujer
+v 泣く: naku, chorar | naku, to cry, to weep | naku, llorar
+v 王: ō, rei | ō, king | ō, rey
+r Pergunta: frase + {か} (ka). | Question: sentence + {か} (ka). | Pregunta: frase + {か} (ka).
+r A palavra que pergunta fica no lugar da resposta. | The question word stands where the answer would be. | La palabra que pregunta va en el lugar de la respuesta.
+r {のか} (no ka) pede uma explicação. | {のか} (no ka) asks for an explanation. | {のか} (no ka) pide una explicación.
+n {はい} (hai) a uma pergunta negativa | {はい} (hai) to a negative question | {はい} (hai) a una pregunta negativa :: {はい} (hai) quer dizer «é como você disse». A {知りませんか} (shirimasen ka) «você não sabe?», a resposta {はい、知りません} (hai, shirimasen) é «isso mesmo, não sei». | {はい} (hai) means "it is as you said". To {知りませんか} (shirimasen ka) "don't you know?", the answer {はい、知りません} (hai, shirimasen) is "that's right, I don't". | {はい} (hai) quiere decir «es como dices». A {知りませんか} (shirimasen ka) «¿no lo sabes?», la respuesta {はい、知りません} (hai, shirimasen) es «así es, no lo sé».
+x わたしを愛するか [JHN.21.17] :: Watashi o aisuru ka. :: Tu me amas? | Do you love me? | ¿Me amas?
+x 女よ、なぜ泣いているのか。だれを捜しているのか [JHN.20.15] :: Onna yo, naze naite iru no ka. Dare o sagashite iru no ka. :: Mulher, por que choras? A quem procuras? | Woman, why are you crying? Whom are you looking for? | Mujer, ¿por qué lloras? ¿A quién buscas?
+x どこにおられますか [MAT.2.2] :: Doko ni oraremasu ka. :: Onde está ele? | Where is he? | ¿Dónde está él?
+t Palavras de pergunta | Question words | Palabras de pregunta
+h Japonês | Japanese | Japonés || Leitura | Reading | Lectura || Sentido | Meaning | Sentido
+- だれ || dare || quem | who | quién
+- 何 || nani || o quê | what | qué
+- どこ || doko || onde | where | dónde
+- いつ || itsu || quando | when | cuándo
+- なぜ || naze || por quê | why | por qué
+- どう || dō || como | how | cómo
+? Como se pergunta «isto é água?»? | How do you ask "is this water?"? | ¿Cómo se pregunta «¿esto es agua?»? :: これは水ですか (kore wa mizu desu ka) ;; ですかこれは水 (desu ka kore wa mizu) ;; これは水です (kore wa mizu desu) :: A ordem não muda; {か} (ka) entra no fim. | The order does not change; {か} (ka) goes at the end. | El orden no cambia; {か} (ka) entra al final.
+_ «Você vai?»: {行きます} (ikimasu) ___. Uma letra de hiragana. | "Are you going?": {行きます} (ikimasu) ___. One hiragana letter. | «¿Vas?»: {行きます} (ikimasu) ___. Una letra de hiragana. :: か :: Fecha a frase e marca a pergunta. | It closes the sentence and marks the question. | Cierra la frase y marca la pregunta. :: {か} (ka) no fim transforma a afirmação em pergunta. | {か} (ka) at the end turns the statement into a question. | {か} (ka) al final convierte la afirmación en pregunta.
+? Perguntam {知りませんか} (shirimasen ka) e alguém diz {はい、知りません} (hai, shirimasen). O que essa pessoa quer dizer? | Someone is asked {知りませんか} (shirimasen ka) and says {はい、知りません} (hai, shirimasen). What does this person mean? | Preguntan {知りませんか} (shirimasen ka) y alguien dice {はい、知りません} (hai, shirimasen). ¿Qué quiere decir esa persona? :: que não sabe | that they do not know | que no sabe ;; que sabe | that they know | que sabe ;; que não vai | that they are not going | que no va :: {はい} (hai) confirma a frase negativa: é isso, não sei. | {はい} (hai) confirms the negative sentence: that's right, I don't know. | {はい} (hai) confirma la frase negativa: así es, no lo sé.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: だれ (dare) = quem | who | quién ;; どこ (doko) = onde | where | dónde ;; いつ (itsu) = quando | when | cuándo ;; なぜ (naze) = por quê | why | por qué :: Todas ficam no lugar onde estaria a resposta. | They all stand where the answer would be. | Todas van en el lugar donde estaría la respuesta.
+
+# Passiva e causativa | Passive and causative | Pasiva y causativa
+~ 呼ばれる (yobareru), 飲ませる (nomaseru)
+@ verbo
+% MAT.5.9, MAT.7.7, JHN.4.7
+<pt
+Duas terminações mudam quem faz a ação. A passiva diz que alguém recebe a ação. A causativa diz que alguém faz ou deixa outro agir.
+
+## A passiva
+
+Grupo 1: a vogal vira a e entra {れる} (reru). {呼ぶ} (yobu) «chamar» dá {呼ばれる} (yobareru) «ser chamado»; {救う} (sukuu) «salvar» dá {救われる} (sukuwareru) «ser salvo». Grupo 2: {られる} (rareru), como {与えられる} (ataerareru) «ser dado». {する} (suru) dá {される} (sareru) e {来る} (kuru) dá {来られる} (korareru).
+
+Quem age leva {に} (ni) ou, em texto formal, {によって} (ni yotte).
+
+## A causativa
+
+Grupo 1: vogal a e {せる} (seru). {飲む} (nomu) «beber» dá {飲ませる} (nomaseru) «dar de beber». Grupo 2: {させる} (saseru), como {食べさせる} (tabesaseru) «dar de comer». {する} (suru) dá {させる} (saseru) e {来る} (kuru) dá {来させる} (kosaseru).
+
+## Passiva ou respeito?
+
+A terminação da passiva é também a do respeito. {神は言われた} (Kami wa iwareta) é «Deus disse». Veja quem é o centro da frase: se é alguém honrado que age, é respeito.
+>
+<en
+Two endings change who does the action. The passive says that someone receives the action. The causative says that someone makes or lets another act.
+
+## The passive
+
+Group 1: the vowel becomes a and {れる} (reru) is added. {呼ぶ} (yobu) "to call" gives {呼ばれる} (yobareru) "to be called"; {救う} (sukuu) "to save" gives {救われる} (sukuwareru) "to be saved". Group 2: {られる} (rareru), as in {与えられる} (ataerareru) "to be given". {する} (suru) gives {される} (sareru) and {来る} (kuru) gives {来られる} (korareru).
+
+The one who acts takes {に} (ni) or, in formal texts, {によって} (ni yotte).
+
+## The causative
+
+Group 1: vowel a and {せる} (seru). {飲む} (nomu) "to drink" gives {飲ませる} (nomaseru) "to give someone a drink". Group 2: {させる} (saseru), as in {食べさせる} (tabesaseru) "to feed". {する} (suru) gives {させる} (saseru) and {来る} (kuru) gives {来させる} (kosaseru).
+
+## Passive or respect?
+
+The passive ending is also the ending of respect. {神は言われた} (Kami wa iwareta) is "God said". Look at who is at the center of the sentence: if it is an honored person who acts, it is respect.
+>
+<es
+Dos terminaciones cambian quién hace la acción. La pasiva dice que alguien recibe la acción. La causativa dice que alguien hace o deja que otro actúe.
+
+## La pasiva
+
+Grupo 1: la vocal pasa a a y entra {れる} (reru). {呼ぶ} (yobu) «llamar» da {呼ばれる} (yobareru) «ser llamado»; {救う} (sukuu) «salvar» da {救われる} (sukuwareru) «ser salvo». Grupo 2: {られる} (rareru), como {与えられる} (ataerareru) «ser dado». {する} (suru) da {される} (sareru) y {来る} (kuru) da {来られる} (korareru).
+
+Quien actúa lleva {に} (ni) o, en texto formal, {によって} (ni yotte).
+
+## La causativa
+
+Grupo 1: vocal a y {せる} (seru). {飲む} (nomu) «beber» da {飲ませる} (nomaseru) «dar de beber». Grupo 2: {させる} (saseru), como {食べさせる} (tabesaseru) «dar de comer». {する} (suru) da {させる} (saseru) y {来る} (kuru) da {来させる} (kosaseru).
+
+## ¿Pasiva o respeto?
+
+La terminación de la pasiva es también la del respeto. {神は言われた} (Kami wa iwareta) es «Dios dijo». Mira quién es el centro de la frase: si es alguien honrado que actúa, es respeto.
+>
+v 呼ぶ: yobu, chamar | yobu, to call | yobu, llamar
+v 救う: sukuu, salvar | sukuu, to save | sukuu, salvar
+v 呼ばれる=呼ぶ: yobareru, ser chamado | yobareru, to be called | yobareru, ser llamado
+v 与えられる=与える: ataerareru, ser dado | ataerareru, to be given | ataerareru, ser dado
+v 飲ませる=飲む: nomaseru, dar de beber | nomaseru, to give a drink | nomaseru, dar de beber
+v 食べさせる=食べる: tabesaseru, dar de comer | tabesaseru, to feed | tabesaseru, dar de comer
+v 求める: motomeru, pedir, buscar | motomeru, to ask, to seek | motomeru, pedir, buscar
+v 平和: heiwa, paz | heiwa, peace | heiwa, paz
+v 母: haha, mãe | haha, mother | haha, madre
+r Passiva: a + {れる} (reru) no grupo 1, {られる} (rareru) no grupo 2. | Passive: a + {れる} (reru) in group 1, {られる} (rareru) in group 2. | Pasiva: a + {れる} (reru) en el grupo 1, {られる} (rareru) en el grupo 2.
+r Causativa: a + {せる} (seru) no grupo 1, {させる} (saseru) no grupo 2. | Causative: a + {せる} (seru) in group 1, {させる} (saseru) in group 2. | Causativa: a + {せる} (seru) en el grupo 1, {させる} (saseru) en el grupo 2.
+r Na passiva, quem age leva {に} (ni). | In the passive, the one who acts takes {に} (ni). | En la pasiva, quien actúa lleva {に} (ni).
+n Em {う} (u), entra w | In {う} (u), a w comes in | En {う} (u), entra w :: Os verbos em {う} (u) fazem wa, como na negativa: {言う} (iu), {言わない} (iwanai), {言われる} (iwareru), {言わせる} (iwaseru). | Verbs in {う} (u) take wa, as in the negative: {言う} (iu), {言わない} (iwanai), {言われる} (iwareru), {言わせる} (iwaseru). | Los verbos en {う} (u) hacen wa, como en la negativa: {言う} (iu), {言わない} (iwanai), {言われる} (iwareru), {言わせる} (iwaseru).
+x 彼らは神の子と呼ばれるであろう [MAT.5.9] :: Karera wa Kami no ko to yobareru de arō. :: Eles serão chamados filhos de Deus. | They will be called children of God. | Ellos serán llamados hijos de Dios.
+x 求めよ、そうすれば、与えられるであろう [MAT.7.7] :: Motomeyo, sō sureba, ataerareru de arō. :: Pedi, e vos será dado. | Ask, and it will be given to you. | Pedid, y se os dará.
+x 水を飲ませて下さい [JHN.4.7] :: Mizu o nomasete kudasai. :: Dá-me de beber. | Give me a drink of water. | Dame de beber.
+t Passiva e causativa | Passive and causative | Pasiva y causativa
+h Dicionário | Dictionary | Diccionario || Passiva | Passive | Pasiva || Causativa | Causative | Causativa
+- 呼ぶ (yobu) || 呼ばれる (yobareru) || 呼ばせる (yobaseru)
+- 飲む (nomu) || 飲まれる (nomareru) || 飲ませる (nomaseru)
+- 言う (iu) || 言われる (iwareru) || 言わせる (iwaseru)
+- 食べる (taberu) || 食べられる (taberareru) || 食べさせる (tabesaseru)
+- する (suru) || される (sareru) || させる (saseru)
+- 来る (kuru) || 来られる (korareru) || 来させる (kosaseru)
+? «Ser chamado», de {呼ぶ} (yobu), é: | "To be called", from {呼ぶ} (yobu), is: | «Ser llamado», de {呼ぶ} (yobu), es: :: 呼ばれる (yobareru) ;; 呼ばせる (yobaseru) ;; 呼ばない (yobanai) :: {れる} (reru) faz a passiva; {せる} (seru) faz a causativa; {ない} (nai) nega. | {れる} (reru) makes the passive; {せる} (seru) makes the causative; {ない} (nai) negates. | {れる} (reru) hace la pasiva; {せる} (seru) hace la causativa; {ない} (nai) niega.
+_ Ponha {救う} (sukuu) «salvar» na passiva, forma simples do presente, em hiragana: ___ | Put {救う} (sukuu) "to save" in the passive, plain non-past, in hiragana: ___ | Pon {救う} (sukuu) «salvar» en la pasiva, forma simple del presente, en hiragana: ___ :: すくわれる ;; 救われる :: É do grupo 1 e termina em {う} (u), então entra w. | It is group 1 and ends in {う} (u), so a w comes in. | Es del grupo 1 y termina en {う} (u), así que entra w. :: {う} (u) vira {わ} (wa) e entra {れる} (reru): {救われる} (sukuwareru) «ser salvo». | {う} (u) becomes {わ} (wa) and {れる} (reru) is added: {救われる} (sukuwareru) "to be saved". | {う} (u) pasa a {わ} (wa) y entra {れる} (reru): {救われる} (sukuwareru) «ser salvo».
+? Em {母は子供にパンを食べさせる} (haha wa kodomo ni pan o tabesaseru), quem come? | In {母は子供にパンを食べさせる} (haha wa kodomo ni pan o tabesaseru), who eats? | En {母は子供にパンを食べさせる} (haha wa kodomo ni pan o tabesaseru), ¿quién come? :: a criança | the child | el niño ;; a mãe | the mother | la madre ;; ninguém | nobody | nadie :: Na causativa, {は} (wa) mostra quem provoca a ação e {に} (ni) mostra quem a realiza. | In the causative, {は} (wa) shows who brings about the action and {に} (ni) shows who carries it out. | En la causativa, {は} (wa) muestra quién provoca la acción y {に} (ni) muestra quién la realiza.
+& Ligue a forma ao sentido. | Match the form with its meaning. | Une la forma con su sentido. :: 飲む (nomu) = beber | to drink | beber ;; 飲まれる (nomareru) = ser bebido | to be drunk by someone | ser bebido ;; 飲ませる (nomaseru) = dar de beber | to give a drink | dar de beber ;; 飲まない (nomanai) = não beber | not to drink | no beber :: As três formas longas saem da mesma base, noma. | The three longer forms come from the same base, noma. | Las tres formas largas salen de la misma base, noma.
+
+# Dizer «se» | Saying "if" | Decir «si»
+~ 行けば (ikeba), 行ったら (ittara), 行くなら (iku nara)
+@ verbo
+% 1CO.13.2, ROM.8.31, LUK.22.42
+<pt
+O japonês tem várias maneiras de dizer «se», todas no fim da condição. {もし} (moshi) pode abrir a frase para avisar que vem um «se».
+
+## {ば} (ba)
+
+O u final vira e: {行く} (iku) dá {行けば} (ikeba) «se for». No grupo 2, {食べる} (taberu) dá {食べれば} (tabereba). {する} (suru) dá {すれば} (sureba) e {来る} (kuru) dá {来れば} (kureba). No adjetivo, {い} (i) vira {ければ} (kereba): {高ければ} (takakereba) «se for alto».
+
+## {たら} (tara)
+
+É o passado com {ら} (ra): {来たら} (kitara) «se vier, quando vier». É muito comum na conversa.
+
+## {と} (to)
+
+Liga um fato ao que acontece em seguida, como na natureza: {春になると花が咲く} (haru ni naru to hana ga saku) «quando chega a primavera, as flores se abrem».
+
+## {なら} (nara)
+
+É «se é o caso que»: {行くなら} (iku nara) «se é que você vai». Vai direto depois do nome: {水なら} (mizu nara) «se é água». {ならば} (naraba) é a forma mais formal.
+
+## «Se não»
+
+{ない} (nai) dá {なければ} (nakereba): {愛がなければ} (ai ga nakereba) «se não há amor».
+>
+<en
+Japanese has several ways to say "if", all at the end of the condition. {もし} (moshi) can open the sentence to warn that an "if" is coming.
+
+## {ば} (ba)
+
+The final u becomes e: {行く} (iku) gives {行けば} (ikeba) "if one goes". In group 2, {食べる} (taberu) gives {食べれば} (tabereba). {する} (suru) gives {すれば} (sureba) and {来る} (kuru) gives {来れば} (kureba). In adjectives, {い} (i) becomes {ければ} (kereba): {高ければ} (takakereba) "if it is high".
+
+## {たら} (tara)
+
+It is the past with {ら} (ra): {来たら} (kitara) "if he comes, when he comes". It is very common in conversation.
+
+## {と} (to)
+
+It links a fact to what follows from it, as in nature: {春になると花が咲く} (haru ni naru to hana ga saku) "when spring comes, the flowers bloom".
+
+## {なら} (nara)
+
+It is "if it is the case that": {行くなら} (iku nara) "if you are going". It goes right after a noun: {水なら} (mizu nara) "if it is water". {ならば} (naraba) is the more formal form.
+
+## "If not"
+
+{ない} (nai) gives {なければ} (nakereba): {愛がなければ} (ai ga nakereba) "if there is no love".
+>
+<es
+El japonés tiene varias maneras de decir «si», todas al final de la condición. {もし} (moshi) puede abrir la frase para avisar de que viene un «si».
+
+## {ば} (ba)
+
+La u final pasa a e: {行く} (iku) da {行けば} (ikeba) «si va». En el grupo 2, {食べる} (taberu) da {食べれば} (tabereba). {する} (suru) da {すれば} (sureba) y {来る} (kuru) da {来れば} (kureba). En el adjetivo, {い} (i) pasa a {ければ} (kereba): {高ければ} (takakereba) «si es alto».
+
+## {たら} (tara)
+
+Es el pasado con {ら} (ra): {来たら} (kitara) «si viene, cuando venga». Es muy común en la conversación.
+
+## {と} (to)
+
+Une un hecho con lo que ocurre a continuación, como en la naturaleza: {春になると花が咲く} (haru ni naru to hana ga saku) «cuando llega la primavera, las flores se abren».
+
+## {なら} (nara)
+
+Es «si es el caso que»: {行くなら} (iku nara) «si es que vas». Va directamente después del nombre: {水なら} (mizu nara) «si es agua». {ならば} (naraba) es la forma más formal.
+
+## «Si no»
+
+{ない} (nai) da {なければ} (nakereba): {愛がなければ} (ai ga nakereba) «si no hay amor».
+>
+v もし: moshi, se | moshi, if | moshi, si
+v なら: nara, se é o caso | nara, if it is the case | nara, si es el caso
+v 春: haru, primavera | haru, spring | haru, primavera
+v 花: hana, flor | hana, flower | hana, flor
+v 咲く: saku, abrir (flor) | saku, to bloom | saku, florecer
+v 味方: mikata, aliado, quem está do nosso lado | mikata, ally, one on our side | mikata, aliado, quien está de nuestra parte
+v 無: mu, nada | mu, nothing | mu, nada
+v 等しい: hitoshii, igual | hitoshii, equal | hitoshii, igual
+v 上げる: ageru, levantar | ageru, to raise | ageru, levantar
+r {ば} (ba): u vira e. {行く} (iku), {行けば} (ikeba). | {ば} (ba): u becomes e. {行く} (iku), {行けば} (ikeba). | {ば} (ba): u pasa a e. {行く} (iku), {行けば} (ikeba).
+r {たら} (tara): passado + {ら} (ra). | {たら} (tara): past + {ら} (ra). | {たら} (tara): pasado + {ら} (ra).
+r «Se não»: {なければ} (nakereba). | "If not": {なければ} (nakereba). | «Si no»: {なければ} (nakereba).
+n De «se não» a «é preciso» | From "if not" to "must" | De «si no» a «es necesario» :: {なければならない} (nakereba naranai), ao pé da letra «se não for assim, não dá», quer dizer «é preciso»: {行かなければならない} (ikanakereba naranai) «é preciso ir». Está em João 3:14. | {なければならない} (nakereba naranai), literally "if not, it will not do", means "must": {行かなければならない} (ikanakereba naranai) "one must go". It is in John 3:14. | {なければならない} (nakereba naranai), literalmente «si no es así, no va bien», quiere decir «es necesario»: {行かなければならない} (ikanakereba naranai) «es necesario ir». Está en Juan 3:14.
+x もし愛がなければ、わたしは無に等しい [1CO.13.2] :: Moshi ai ga nakereba, watashi wa mu ni hitoshii. :: Se não há amor, sou igual a nada. | If there is no love, I am equal to nothing. | Si no hay amor, soy igual a nada.
+x もし、神がわたしたちの味方であるなら [ROM.8.31] :: Moshi, Kami ga watashitachi no mikata de aru nara. :: Se Deus está do nosso lado. | If God is on our side. | Si Dios está de nuestra parte.
+x 父よ、みこころならば [LUK.22.42] :: Chichi yo, mikokoro naraba. :: Pai, se é a tua vontade. | Father, if it is your will. | Padre, si es tu voluntad.
+t Quatro maneiras de dizer «se» | Four ways to say "if" | Cuatro maneras de decir «si»
+h Verbo | Verb | Verbo || ば (ba) || たら (tara) || と (to) || なら (nara)
+- 行く (iku) || 行けば (ikeba) || 行ったら (ittara) || 行くと (iku to) || 行くなら (iku nara)
+- 食べる (taberu) || 食べれば (tabereba) || 食べたら (tabetara) || 食べると (taberu to) || 食べるなら (taberu nara)
+- する (suru) || すれば (sureba) || したら (shitara) || すると (suru to) || するなら (suru nara)
+- 来る (kuru) || 来れば (kureba) || 来たら (kitara) || 来ると (kuru to) || 来るなら (kuru nara)
+? A forma em {ば} (ba) de {行く} (iku) é: | The {ば} (ba) form of {行く} (iku) is: | La forma en {ば} (ba) de {行く} (iku) es: :: 行けば (ikeba) ;; 行くば (ikuba) ;; 行きば (ikiba) :: O u final vira e antes de {ば} (ba). | The final u becomes e before {ば} (ba). | La u final pasa a e antes de {ば} (ba).
+_ Ponha {食べる} (taberu) «comer» na forma em {ば} (ba), em hiragana: ___ | Put {食べる} (taberu) "to eat" in the {ば} (ba) form, in hiragana: ___ | Pon {食べる} (taberu) «comer» en la forma en {ば} (ba), en hiragana: ___ :: たべれば ;; 食べれば :: A última letra troca o u por e, e depois vem a terminação. | The last letter changes u to e, and then comes the ending. | La última letra cambia la u por e, y después viene la terminación. :: {る} (ru) vira {れ} (re) e entra {ば} (ba): {食べれば} (tabereba) «se comer». | {る} (ru) becomes {れ} (re) and {ば} (ba) is added: {食べれば} (tabereba) "if one eats". | {る} (ru) pasa a {れ} (re) y entra {ば} (ba): {食べれば} (tabereba) «si come».
+? {水がなければ} (mizu ga nakereba) quer dizer: | {水がなければ} (mizu ga nakereba) means: | {水がなければ} (mizu ga nakereba) quiere decir: :: se não há água | if there is no water | si no hay agua ;; se há água | if there is water | si hay agua ;; não havia água | there was no water | no había agua :: {なければ} (nakereba) é o «se» de {ない} (nai) «não há». | {なければ} (nakereba) is the "if" form of {ない} (nai) "there is not". | {なければ} (nakereba) es el «si» de {ない} (nai) «no hay».
+& Ligue a palavra à sua forma em {ば} (ba). | Match the word with its {ば} (ba) form. | Une la palabra con su forma en {ば} (ba). :: する (suru) = すれば (sureba) ;; 来る (kuru) = 来れば (kureba) ;; 飲む (nomu) = 飲めば (nomeba) ;; 高い (takai) = 高ければ (takakereba) :: Nos verbos o u vira e; no adjetivo {い} (i) vira {ければ} (kereba). | In verbs u becomes e; in the adjective {い} (i) becomes {ければ} (kereba). | En los verbos la u pasa a e; en el adjetivo {い} (i) pasa a {ければ} (kereba).

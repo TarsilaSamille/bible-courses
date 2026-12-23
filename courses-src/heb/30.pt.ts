@@ -2,186 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 30,
-  title: T('O verbo e a cláusula'),
-  subtitle: T('בָּרָא, בְּרֵאשִׁית — por que o verbo hebraico não flexiona por pessoa'),
-  section: T('Verbo'),
-  body: C(`## O verbo não flexiona, e isso é o ponto
+  title: T('A ordem da frase'),
+  subtitle: T('בָּרָא אֱלֹהִים; יְהוָה הוּא הָאֱלֹהִים'),
+  section: T('A frase'),
+  bibleRef: ['GEN.1.5', 'GEN.27.22', 'GEN.13.12', '1KI.18.39'],
+  body: C(`Há dois tipos de frase em hebraico: a que tem verbo e a que não tem.
 
-Em latim, {creavit} é 3.ª pessoa: a terminação {־it} diz quem criou. Em grego, {ἔκτισεν} idem. Em hebraico, {בָּרָא} de Gênesis 1.1 não tem terminação nenhuma, e o grego continua sendo a 3.ª pessoa porque o contexto diz.
+## A frase com verbo
 
-Essa é a diferença que decide a leitura: **o verbo hebraico raramente flexiona por pessoa**. Quem flexiona são os sufixos, e só quando o sujeito é preciso: {בָּרָאתִּי} «eu criei» · {בָּרָאתָּ} «tu criaste» · {בָּרָאנוּ} «nós criamos» · {בָּרָאוּ} «eles criaram». A 3.ª pessoa do singular não tem sufixo, e por isso é idêntica à 3.ª do plural sem {ו} e ao verbo sem sujeito.
+O verbo costuma vir primeiro, depois o sujeito e o objeto: {בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם} (bara elohim et hashshamayim) «Deus criou os céus». O verbo já traz a pessoa em sua forma, e por isso o sujeito pode faltar: {וַיֹּאמֶר} (vayyomer) é «e ele disse».
 
-A consequência é que **um verbo isolado não tem dono**. {בָּרָא} pode ser «criou», «ele criou», «Deus criou» e «criaram» — todas as leituras cabem na forma. O sujeito está em {בְּרֵאשִׁית} no começo da frase ou em {אֱלֹהִים} logo depois, e é o dicionário do contexto que resolve. O grego resolve isso na forma; o hebraico obriga a resolver no contexto.
+## Quando outra coisa vem primeiro
 
-## Quatro pessoas que são uma só
+Se o sujeito ou o objeto passa para a frente, há uma razão: destaque, contraste ou um assunto novo. Em Gênesis 13:12, {אַבְרָם יָשַׁב … וְלוֹט יָשַׁב} (avram yashav … velot yashav) põe Abrão e Ló frente a frente: «Abrão morou aqui, mas Ló morou ali».
 
-A mesma forma {בָּרָא} serve, no mesmo versículo, para mais de uma pessoa, e a mudança é feita pelo resto da frase. Em Gênesis 1.1, {בְּרֵאשִׁית} «no princípio» e {אֱלֹהִים} «Deus» dão o sujeito: {בָּרָא} é «Deus criou». Em Gênesis 1.2, {וְהָאָרֶץ הָיְתָה} «e a terra era» traz {וְ} de sequência, e o verbo {בָּרָא} continua sendo o mesmo: a forma não mudou, o sujeito mudou com a frase anterior.
+## A frase sem verbo
 
-Vale reter a regra prática: **quem flexiona por pessoa no hebraico são os sufixos, e o wayyiqtol não flexiona nunca**. O {וַ} + verbo de {וַיֹּאמֶר} (cap. 10) marca passado narrativo, não pessoa. Todo o wayyiqtol é 3.ª pessoa do singular masculino, e é por isso que o português escreve «e disse» e «e disseram» com a mesma palavra.
+Ela liga dois termos e em geral se traduz com «ser»: {הַקֹּל קוֹל יַעֲקֹב} (haqqol qol yaʿaqov) «a voz é voz de Jacó». Às vezes um pronome entra no meio: {יְהוָה הוּא הָאֱלֹהִים} (Adonai hu haelohim) «o Senhor, ele é Deus».
 
-## A cláusula nominal
+## O tempo
 
-A cláusula hebraica não precisa de verbo. Uma frase como {יְהוָה רֹעִי} «o SENHOR é meu pastor» (Sl 23.1) tem substantivo e nada mais, e significa o que em português exige verbo e cópula.
-
-Isso muda o que o tradutor procura. Numa oração, procure primeiro um verbo; se não houver, o que vem é um substantivo funcionando de predicado, ou um particípio, ou uma frase inteira sem verbo. O verbo hebraico, quando aparece, é a peça curta; o resto são nomes.
-
-E o inverso também vale: muitas orações do hebraico têm o verbo e quase nenhum nome. {עָשָׂה} «ele fez» sozinho é uma oração inteira. A tradução brasileira e espanhola têm de decidir o objeto que o hebraico deixou de fora, e essa decisão é do tradutor, não da gramática.
-
-## Onde o verbo vai na frase
-
-Se o verbo não flexiona por pessoa, ele também não fixa o lugar do sujeito. A ordem da palavra hebraica é: substantivo-verbo-substantivo, mas o substantivo que vem antes pode ser o sujeito ou o objeto, e quem resolve é o verbo.
-
-{בָּרָא אֱלֹהִים} «Deus criou» — o substantivo é sujeito porque o verbo {בָּרָא} «criar» é transitivo e vem antes do complemento.
-
-{אֱלֹהִים בָּרָא} «Deus criou» — a mesma palavra na mesma posição, e o substantivo é objeto: foi criado o que está sendo criado.
-
-O hebraico antigo, ao contrário do grego, não distingue os dois casos por marca. Quem traduz escreve a mesma frase nas duas ordens, e quem estuda precisa do verbo e da lógica para dizer qual dos dois é o sujeito.
-
-O resultado aparece logo na primeira linha de Gênesis. {בְּרֵאשִׁית בָּרָא אֱלֹהִים} é «no princípio criou Deus»: o substantivo {בְּרֵאשִׁית} está antes do verbo, e parece sujeito, e é uma preposição com substantivo. O sujeito de {בָּרָא} está no segundo substantivo, {אֱלֹהִים}. Uma linha de texto, e três decisões que só quem conhece o verbo resolve.`),
+A frase sem verbo não diz o tempo. Para o passado ou o futuro pode-se usar {הָיָה} (haya).`),
   vocab: [
-    V('בָּרָא', 'ברא', 'criou (3.ª s., sem sufixo)'),
-    V('בָּרָאתִּי', 'ברא', 'eu criei'),
-    V('בָּרָאתָּ', 'ברא', 'tu criaste'),
-    V('בָּרָאנוּ', 'ברא', 'nós criamos'),
-    V('בָּרָאוּ', 'ברא', 'eles criaram'),
-    V('בְּרֵאשִׁית', 'רֵאשִׁית', 'no princípio'),
-    V('אֱלֹהִים', 'אֱלֹהִים', 'Deus'),
-    V('בָּרָא אֱלֹהִים', 'ברא', 'Deus criou (sujeito + verbo)'),
-    V('אֱלֹהִים בָּרָא', 'ברא', 'o que foi criado (objeto + verbo)'),
-    V('וַיֹּאמֶר', 'אמר', 'e disse (wayyiqtol)'),
-    V('יְהוָה רֹעִי', 'רֹעֶה', 'o SENHOR é meu pastor'),
-    V('הָיְתָה', 'היה', 'era (qatal 3.ª f.)'),
-    V('וְהָאָרֶץ', 'אֶרֶץ', 'e a terra'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {בָּרָא אֱלֹהִים} «Deus criou», por que {אֱלֹהִים} é sujeito?'),
-    options: [
-      T('Porque o verbo {בָּרָא} é transitivo e vem antes do complemento'),
-      T('Porque {אֱלֹהִים} tem artigo'),
-      T('Porque {בָּרָא} tem dagesh'),
-      T('Porque {אֱלֹהִים} é plural'),
-    ],
-    answer: 0,
-    hint: T('Regra §4: sem caso, é o verbo transitivo em posição inicial que marca o objeto.'),
-  },
-  exercises: [
-    {
-      kind: 'match',
-      prompt: T('Ligue a forma verbal à pessoa que indica.'),
-      pairs: [
-        { a: '{בָּרָא}', b: T('3.ª pessoa (sem sufixo)') },
-        { a: '{בָּרָאתִּי}', b: T('1.ª pessoa do singular') },
-        { a: '{בָּרָאוּ}', b: T('3.ª pessoa do plural') },
-        { a: '{בָּרָאתָּ}', b: T('2.ª pessoa do singular') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete Gênesis 1.1: «בְּרֵאשִׁית ___ אֵת הַשָּׁמַיִם» (criou).'),
-      answer: 'בָּרָא',
-      hint: T('É o qatal de {ברא} «criar», sem sufixo: 3.ª pessoa.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('O que a forma {וַיֹּאמֶר} «e disse» mostra sobre pessoa?'),
-      options: [
-        T('Que o wayyiqtol é sempre 3.ª pessoa do singular masculino'),
-        T('Que o wayyiqtol flexiona por pessoa'),
-        T('Que {וַ} é sufixo de 3.ª pessoa'),
-        T('Que o verbo tem sujeito explícito'),
-      ],
-      answer: 0,
-      hint: T('Regra §2: o wayyiqtol não flexiona; {וַ} marca tempo, não pessoa.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em {יְהוָה רֹעִי} (Sl 23.1), que tipo de frase é?'),
-      options: [
-        T('Frase nominal: não há verbo'),
-        T('Frase com verbo'),
-        T('Frase com particípio'),
-        T('Oração com negação'),
-      ],
-      answer: 0,
-      hint: T('Regra §3: o hebraico admite cláusula sem verbo.'),
-    },
+    V('קוֹל', 'קוֹל', 'voz, som'),
+    V('יָשַׁב', 'יָשַׁב', 'sentar-se, morar'),
+    V('קָרָא', 'קָרָא', 'chamar, ler'),
+    V('הֵם', 'הֵם', 'eles'),
+    V('אֲנַחְנוּ', 'אֲנַחְנוּ', 'nós'),
+    V('צֹאן', 'צֹאן', 'rebanho, ovelhas'),
+    V('לֵב', 'לֵב', 'coração'),
+    V('פֶּה', 'פֶּה', 'boca'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O verbo hebraico raramente flexiona por pessoa: {בָּרָא} não tem terminação, e o contexto dá o sujeito.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Quem flexiona por pessoa são os sufixos ({בָּרָאתִּי}, {בָּרָאוּ}), e o wayyiqtol nunca flexiona: {וַ} marca tempo, não pessoa.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('A cláusula hebraica pode não ter verbo: {יְהוָה רֹעִי} é uma frase nominal completa.'),
-    },
-    {
-      n: '4',
-      text: T(
-        'Sem caso nominal, a ordem é substantivo-verbo-substantivo e quem resolve o papel é o verbo: {בָּרָא אֱלֹהִים} tem sujeito {אֱלֹהִים}; {אֱלֹהִים בָּרָא} tem objeto.',
-      ),
-    },
+    { n: '1', text: T('Ordem mais comum com verbo: verbo, sujeito, objeto.') },
+    { n: '2', text: T('Sujeito ou objeto antes do verbo: procure destaque, contraste ou assunto novo.') },
+    { n: '3', text: T('Frase sem verbo: traduza em geral com «é», «são», «era», conforme o contexto.') },
   ],
   notes: [
-    {
-      label: T('Erro comum:'),
-      text: T(
-        'Não há forma verbal hebraica para a 3.ª pessoa do plural sem {ו}, e a 3.ª pessoa do singular não recebe sufixo. O resultado é que {בָּרָא} serve para «criou» e, num contexto de sufixo plural por fora, para «criaram». Quem traduz verbo por verbo sem olhar o resto da frase erra a pessoa em quase todas as orações do Tanakh.',
-      ),
-    },
-    {
-      label: T('Curiosidade:'),
-      text: T(
-        'A flexão por pessoa que o hebraico tem é um resíduo do verbofenício. Os sufixos {תִּי}, {תָּ}, {נוּ}, {וּ} e {תֶּם} são os mesmos que o participio do inglês ainda mostra em {loved} e {loves}. O grego e o latim fizeram a flexão dentro da palavra; o hebraico jogou a pessoa para fora, e é por isso que ele sobrevive na Europa e não aqui.',
-      ),
-    },
+    { label: T('Chamar de quê?'), text: T('Com {קָרָא} (qara), «chamar», quem recebe o nome vem com {לְ}: {וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם} (vayyiqra elohim laor yom) é «e Deus chamou à luz dia».') },
   ],
   examples: [
-    { text: '{בָּרָא}', gloss: T('criou — 3.ª pessoa, sem sufixo (Gn 1.1)') },
-    { text: '{בָּרָאתִּי}', gloss: T('eu criei — sufixo {־תִּי}') },
-    { text: '{בָּרָאתָּ}', gloss: T('tu criaste — sufixo {־תָּ}') },
-    { text: '{בָּרָאנוּ}', gloss: T('nós criamos — sufixo {־נוּ}') },
-    { text: '{בָּרָאוּ}', gloss: T('eles criaram — sufixo {־וּ}') },
-    { text: '{בְּרֵאשִׁית בָּרָא}', gloss: T('no princípio criou — o sujeito vem depois (Gn 1.1)') },
-    { text: '{בָּרָא אֱלֹהִים}', gloss: T('Deus criou — substantivo é sujeito') },
-    { text: '{אֱלֹהִים בָּרָא}', gloss: T('o que foi criado — substantivo é objeto') },
-    { text: '{וַיֹּאמֶר}', gloss: T('e disse — wayyiqtol, sempre 3.ª m.') },
-    { text: '{יְהוָה רֹעִי}', gloss: T('o SENHOR é meu pastor — cláusula nominal (Sl 23.1)') },
-    { text: '{וְהָאָרֶץ הָיְתָה}', gloss: T('e a terra era — {ו} de sequência (Gn 1.2)') },
+    { text: 'וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם וְלַחֹשֶׁךְ קָרָא לָיְלָה', translit: 'vayyiqra elohim laor yom velaḥoshekh qara layela', gloss: T('E Deus chamou à luz dia, e à escuridão chamou noite.') },
+    { text: 'הַקֹּל קוֹל יַעֲקֹב', translit: 'haqqol qol yaʿaqov', gloss: T('A voz é a voz de Jacó.') },
+    { text: 'אַבְרָם יָשַׁב בְּאֶרֶץ־כְּנָעַן וְלוֹט יָשַׁב בְּעָרֵי הַכִּכָּר', translit: 'avram yashav beerets kenaʿan velot yashav beʿare hakkikkar', gloss: T('Abrão morou na terra de Canaã, e Ló morou nas cidades da planície.') },
+    { text: 'יְהוָה הוּא הָאֱלֹהִים', translit: 'Adonai hu haelohim', gloss: T('O Senhor, ele é Deus.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Flexão por pessoa em {ברא}'),
-      head: [T('Pessoa'), T('Sufixo'), T('Forma'), T('Glosa')],
-      rows: [
-        [T('3.ª s. (m.)'), T('—'), '{בָּרָא}', T('criou (ele)')],
-        [T('3.ª pl.'), '{־וּ}', '{בָּרָאוּ}', T('criaram')],
-        [T('2.ª s. (m.)'), '{־תָּ}', '{בָּרָאתָּ}', T('tu criaste')],
-        [T('2.ª s. (f.)'), '{־תְּ}', '{בָּרָאתְּ}', T('tu criaste (f.)')],
-        [T('1.ª s.'), '{־תִּי}', '{בָּרָאתִּי}', T('eu criei')],
-        [T('1.ª pl.'), '{־נוּ}', '{בָּרָאנוּ}', T('nós criamos')],
-        [T('2.ª pl. m.'), '{־תֶּם}', '{בָּרָאתֶּם}', T('vós criastes')],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — O wayyiqtol não flexiona'),
-      head: [T('Forma'), T('O que o {וַ} faz'), T('Pessoa'), T('Glosa')],
-      rows: [
-        ['{וַיֹּאמֶר}', T('marca narrativa'), T('sempre 3.ª m.'), T('e disse')],
-        ['{וַיִּשְׁמַע}', T('marca narrativa'), T('sempre 3.ª m.'), T('e ouviu')],
-        ['{וַיְהִי}', T('marca narrativa'), T('sempre 3.ª m.'), T('e houve')],
-        ['{וְהוּא}', T('é só conjunção «e»'), T('{הוּ} é pronome'), T('e ele')],
-      ],
-    },
+    { caption: T('Dois tipos de frase'), head: [T('Tipo'), T('Exemplo'), T('Sentido')], rows: [[T('com verbo'), 'בָּרָא אֱלֹהִים', T('Deus criou')], [T('sem verbo, nome + nome'), 'אַתָּה הָאִישׁ', T('tu és o homem')], [T('sem verbo, nome + adjetivo'), 'הָאִישׁ טוֹב', T('o homem é bom')], [T('com pronome no meio'), 'יְהוָה הוּא הָאֱלֹהִים', T('o Senhor, ele é Deus')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Em Gênesis 1:5, por que {לַחֹשֶׁךְ} vem antes de {קָרָא}?'), options: [T('para contrastar com a luz'), T('porque é o sujeito'), T('porque é uma pergunta')], answer: 0, explanation: T('A frase opõe luz e escuridão, dia e noite; o sujeito continua sendo Deus.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com o pronome «ele»: {יְהוָה} ___ {הָאֱלֹהִים}'), answer: 'הוּא', hint: T('Três letras, entre os dois termos da frase.'), explanation: T('O pronome retoma o sujeito e o liga ao outro termo.') },
+    { kind: 'choose', prompt: T('Qual destas frases não tem verbo?'), options: [T('אַתָּה הָאִישׁ'), T('בָּרָא אֱלֹהִים'), T('וַיֵּלֶךְ אַבְרָם')], answer: 0, explanation: T('«Tu és o homem»: um pronome e um nome, sem verbo «ser».') },
+    { kind: 'match', prompt: T('Ligue a frase ao sentido.'), pairs: [{ a: 'וַיֵּלֶךְ אַבְרָם', b: T('e Abrão foi') }, { a: 'הָאִישׁ טוֹב', b: T('o homem é bom') }, { a: 'אֲנִי יְהוָה', b: T('eu sou o Senhor') }, { a: 'בָּרָא אֱלֹהִים', b: T('Deus criou') }], answer: [0, 1, 2, 3], explanation: T('Com verbo, o sujeito vem depois dele; sem verbo, os termos ficam lado a lado.') },
   ],
 };

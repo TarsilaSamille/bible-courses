@@ -2,184 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  section: T('Sintaxis'),
-  title: T('El orden SOV, y por qué falla la traducción automática'),
-  subtitle: T(
-    'El verbo va al final, el objeto indirecto va antes del directo y el adjetivo va antes del sustantivo: tres inversiones, un solo orden',
-  ),
-  body: C(`
-## El verbo va al final
+  title: T('El orden de la frase'),
+  subtitle: T('神はその光を見た (Kami wa sono hikari o mita)'),
+  section: T('La frase'),
+  bibleRef: ['GEN.1.1', 'JHN.10.11'],
+  body: C(`En español el orden común es sujeto, verbo, objeto. En japonés el verbo va al final: sujeto, objeto, verbo.
 
-El portugués dice "yo como manzana": sujeto, verbo, objeto. El japonés dice {watashi wa ringo o taberu}, el mismo contenido con el verbo al final. Parece invertido; no es caos, es **el orden**. Y es exactamente el mismo orden del mandarín, que ya viste: allí {wǒ chī píngguǒ}, aquí {watashi wa ringo o taberu}. Dos lenguas lejanas, una sola regla.
+## Un ejemplo
 
-Y la regla tiene una consecuencia práctica: **todo lo que el portugués pone antes del verbo, el japonés lo pone todavía más adelante**. La negación y los adverbios de tiempo y de modo abren la frase, y el verbo la cierra. En "ayer no fui", el japonés pone "ayer" al principio y la negación pegada al verbo al final. Quien traduce frase por frase, palabra por palabra, llega al final con las piezas en el sitio equivocado, y por eso la traducción automática se hunde aquí: conoce las palabras y no conoce el orden.
+{イエスは弟子を見た} (Iesu wa deshi o mita) es, pieza por pieza, «Jesús / al discípulo / vio».
 
-## El objeto indirecto va antes del directo
+## Las partículas sostienen la frase
 
-El portugués dice "le doy un libro": el indirecto es el último sintagma. En japonés el indirecto es el primero de todos. {kare ni hon o ageru} es "le doy un libro": {kare ni} para la persona, {hon o} para el libro, y el verbo {ageru} al final.
+Cada nombre lleva detrás una partícula que dice su papel. {は} (wa) muestra de quién se habla, {を} (o) muestra lo que recibe la acción, {に} (ni) muestra a quién o adónde. Por eso los nombres pueden cambiar de lugar sin cambiar de papel. El verbo sigue al final.
 
-Esto no es una manía del japonés: es el mismo patrón que viste en mandarín, donde el indirecto también va antes del directo. El portugués hace lo contrario que las dos, y por eso "dar", "mandar", "mostrar" y "enseñar" son las construcciones donde el error de traducción aparece con más fuerza: en portugués el indirecto cierra la frase, y en japonés la abre.
+## A quién y qué
 
-## El adjetivo es un sustantivo que va antes
+En general, quien recibe va antes de la cosa: {イエスは弟子にパンを与えた} (Iesu wa deshi ni pan o ataeta) «Jesús dio pan al discípulo».
 
-El portugués pone el adjetivo después del sustantivo: "un libro rojo". El japonés lo pone antes: {akai hon}, "rojo libro". El adjetivo japonés no es un adjetivo en el sentido en que el portugués usa la palabra: es un **sustantivo que modifica otro sustantivo**, y por eso camina delante de él. La palabra {utsukushii}, "bonito", es una palabra, no una categoría.
+## Cuándo y dónde
 
-Lo mismo vale para un sustantivo usado como adjetivo, lo que los gramáticos llaman adjetivo nominal: {bijutsu}, "arte", "belleza", entra delante de otro sustantivo con el sentido de "artístico", "bello". En portugués diríamos "un artista"; en japonés es "arte + persona". Y aquí la traducción automática falla dos veces: conoce el valor del adjetivo y lo pone en el sitio equivocado.
+El tiempo suele ir pronto en la frase: {今日、イエスは町に来た} (kyō, Iesu wa machi ni kita) «hoy Jesús vino a la ciudad».
 
-## El orden de los modificadores, que no perdona
+## El detalle va antes
 
-En un sintagma con más de un modificador el orden es fijo y va del más cercano al sustantivo al más lejano: sustantivo, relativo, numeral, descriptivo. Para "la casa blanca pequeña", el sustantivo es {ie}, "casa"; el relativo dice qué casa; el numeral dice cuántas; el descriptivo es {shiroi}, "blanco". El japonés escribe el sustantivo primero y apila los modificadores detrás, del más ceñido al más suelto.
+Todo lo que describe un nombre va delante de él: {神の子} (Kami no ko) «hijo de Dios», {この人} (kono hito) «esta persona».
 
-Es lo contrario del portugués en todo, y basta errarlo una vez para que el sintagma deje de existir: un adjetivo después del sustantivo no es un adjetivo, es otro sustantivo. A cambio, una vez memorizado el orden, cualquier sintagma largo sigue siendo legible, y eso es lo que el traductor usa para justificar la inversión del griego.
+## Cómo leer
 
-## Dónde aparece esto en la Biblia
-
-La traducción japonesa de 1987 pone **un tópico al principio del versículo** para reflejar el griego, y el resto de la frase sale en orden SOV sin ninguna concesión. Juan 1:1 es el mejor ejemplo posible, porque es el primer versículo que todo el mundo sabe de memoria: {hazime wa kotoba datta}. "En el principio" es un marcado de tópico al frente, y lo que sigue es {kotoba}, la Palabra, y luego el verbo {atta}, era.
-
-Fíjate en lo que hizo el traductor. Podía haber escrito "en el principio había la palabra" en orden portugués y nadie se quejaría. En cambio trasladó "en el principio" al comienzo de la frase, que es donde lo pone el griego cuando el verbo es *ēn*, "era". Eso es exactamente lo que permite el marcado de tópico {wa}: mover un constituyente al principio y crear contraste, como en "en cuanto a él, él va". Un tópico al principio es la herramienta más poderosa de que dispones en una lengua SOV, y por eso la nueva traducción japonesa parece más seca que la nuestra y es más fiel.
-`),
+Busca el verbo al final, después vuelve y mira la partícula de cada nombre.`),
   vocab: [
-    V('hon', '本', 'libro (hon)'),
-    V('akai', '赤い', 'rojo; adjetivo, va antes del sustantivo (akai)'),
-    V('utsukushii', '美しい', 'bonito; adjetivo, va antes del sustantivo (utsukushii)'),
-    V('shiroi', '白い', 'blanco; adjetivo posicional (shiroi)'),
-    V('ie', '家', 'casa (ie)'),
-    V('kare', '彼', 'él; pronombre de tercera persona (kare)'),
-    V('ageru', 'あげる', 'dar; ofrecer (ageru)'),
-    V('ni', 'に', 'objeto indirecto y destino (ni)'),
-    V('o', 'を', 'objeto directo (o)'),
-    V('wa', 'は', 'tópico; contraste (wa)'),
-    V('bijutsu', '美術', 'arte; belleza; adjetivo nominal (bijutsu)'),
-    V('hazime', '初め', 'principio; comienzo (hazime)'),
-    V('kotoba', '言葉', 'palabra (kotoba)'),
-    V('atta', 'あった', 'ser; estar; forma copulativa después del verbo (atta)'),
+    V('与える', '与える', 'ataeru, dar'),
+    V('創造する', '創造する', 'sōzō suru, crear'),
+    V('天', '天', 'ten, cielo'),
+    V('地', '地', 'chi, tierra'),
+    V('羊', '羊', 'hitsuji, oveja'),
+    V('家', '家', 'ie, casa'),
+    V('父', '父', 'chichi, padre'),
+    V('捨てる', '捨てる', 'suteru, dejar, entregar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El orden es sujeto — objeto — verbo. El verbo cierra la frase, y no hay posición alternativa.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Lo que el español pone antes del verbo, el japonés lo pone todavía más adelante: adverbio y negación abren la frase.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'El objeto indirecto va antes del directo: {kare ni hon o ageru}, nunca {hon o kare ni ageru}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Un adjetivo es un sustantivo y va antes del sustantivo: {akai hon}, nunca {hon akai}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Los modificadores van del más cercano al sustantivo al más lejano: sustantivo, relativo, numeral, descriptivo.',
-      ),
-    },
+    { n: '1', text: T('El verbo cierra la frase.') },
+    { n: '2', text: T('La partícula va después del nombre y dice su papel.') },
+    { n: '3', text: T('Lo que describe va antes de lo descrito.') },
   ],
   notes: [
-    {
-      label: T('El marcado de tópico {wa} es la válvula de escape'),
-      text: T(
-        'El marcado de tópico permite mover cualquier constituyente al principio de la frase y crear contraste, como en "en cuanto a él, él va". En SOV, sin marcado de tópico, no hay manera de reorganizar nada.',
-      ),
-    },
-    {
-      label: T('La traducción automática falla por posición, no por vocabulario'),
-      text: T(
-        'Conoce {utsukushii} y conoce {ageru}; lo que no sabe es que uno va antes del sustantivo y el otro después. El resultado es gramatical en español e intraducible en japonés.',
-      ),
-    },
+    { label: T('Honra en el verbo'), text: T('En Génesis 1:1 el verbo es {創造された} (sōzō sareta) «creó», y no solo {創造した} (sōzō shita). La forma con {された} (sareta) muestra respeto por Dios.') },
   ],
   examples: [
-    { text: '赤い本', gloss: T('akai hon — un libro rojo') },
-    { text: '美しい家', gloss: T('utsukushii ie — una casa bonita') },
-    { text: '彼に本をあげる', gloss: T('kare ni hon o ageru — le doy un libro') },
-    { text: '学生に本を与えた', gloss: T('gakusei ni hon o ataeta — dio un libro al estudiante') },
-    {
-      text: '初めは言葉だった',
-      gloss: T('hazime wa kotoba datta — en el principio era la Palabra'),
-    },
+    { text: 'はじめに神は天と地とを創造された', translit: 'Hajime ni Kami wa ten to chi to o sōzō sareta.', gloss: T('En el principio Dios creó el cielo y la tierra.') },
+    { text: 'よい羊飼は、羊のために命を捨てる', translit: 'Yoi hitsujikai wa, hitsuji no tame ni inochi o suteru.', gloss: T('El buen pastor da la vida por las ovejas.') },
+    { text: '父は子供に本を与えた。', translit: 'Chichi wa kodomo ni hon o ataeta.', gloss: T('El padre dio un libro al niño.') },
   ],
   tables: [
-    {
-      caption: T('Objeto indirecto y directo en tres lenguas'),
-      head: [T('Lengua'), T('Orden de los complementos'), T('La misma frase')],
-      rows: [
-        [T('español'), T('directo antes del indirecto'), T('le doy un libro')],
-        [T('japonés'), T('indirecto antes del directo'), T('{kare ni hon o ageru}')],
-        [T('mandarín'), T('indirecto antes del directo'), T('{wǒ gěi tā yī běn shū}')],
-      ],
-    },
-    {
-      caption: T('El orden de los modificadores: del más ceñido al más suelto'),
-      head: [T('Posición'), T('Qué entra ahí'), T('Ejemplo')],
-      rows: [
-        [T('1'), T('el sustantivo'), T('{ie} — casa')],
-        [T('2'), T('el relativo, que dice qué casa'), T('{bijutsu no ie} — la casa del arte')],
-        [T('3'), T('el numeral, que dice cuántas'), T('tres casas, con numeral y contador')],
-        [T('4'), T('el descriptivo, el más lejano'), T('{shiroi ie} — la casa blanca')],
-      ],
-    },
-    {
-      caption: T('El adjetivo en español y en japonés'),
-      head: [T('Español'), T('Japonés'), T('Orden')],
-      rows: [
-        [T('un libro rojo'), T('{akai hon}'), T('adjetivo antes del sustantivo')],
-        [T('una casa bonita'), T('{utsukushii ie}'), T('adjetivo antes del sustantivo')],
-        [
-          T('una persona artística'),
-          T('{bijutsu no hito}'),
-          T('sustantivo como adjetivo, antes del sustantivo'),
-        ],
-        [
-          T('un libro rojo bonito'),
-          T('{utsukushii akai hon}'),
-          T('el descriptivo más lejano va al final, pegado al sustantivo'),
-        ],
-      ],
-    },
+    { caption: T('Pieza por pieza'), head: [T('Pieza'), T('Lectura'), T('Papel')], rows: [['イエスは', 'Iesu wa', T('de quién se habla')], ['弟子に', 'deshi ni', T('a quién')], ['パンを', 'pan o', T('lo que se da')], ['与えた', 'ataeta', T('verbo: dio')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En "le doy un libro", ¿qué sintagma va primero en japonés?'),
-    options: [T('{hon o}'), T('{kare ni}'), T('{ageru}'), T('{wa}')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('¿Cómo se dice «Jesús vio al discípulo»?'), options: [T('弟子はイエスを見た (deshi wa Iesu o mita)'), T('イエスは弟子を見た (Iesu wa deshi o mita)'), T('イエスは見た弟子を (Iesu wa mita deshi o)')], answer: 1, explanation: T('Quien es visto lleva {を} (o), y el verbo va al final. La opción con {弟子は} (deshi wa) dice que el discípulo vio a Jesús.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T(
-        'Completa "dio un libro al estudiante" con la partícula de objeto indirecto: 学生____本を与えた',
-      ),
-      answer: 'に',
-    },
-    {
-      kind: 'match',
-      prompt: T('Une el elemento con la función que cumple en la frase'),
-      pairs: [
-        { a: T('{kare ni}'), b: T('objeto indirecto: la persona') },
-        { a: T('{hon o}'), b: T('objeto directo: la cosa') },
-        { a: T('{ageru}'), b: T('verbo: va al final') },
-        { a: T('{wa}'), b: T('tópico: puede abrir la frase') },
-        { a: T('{utsukushii}'), b: T('adjetivo: va antes del sustantivo') },
-      ],
-      answer: [0, 1, 2, 3, 4],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cómo se escribe "un libro rojo"?'),
-      options: [T('{hon akai}'), T('{akai hon}'), T('{hon ga akai}'), T('{akai no hon}')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('«Comer pan»: {パン} (pan) ___ {食べる} (taberu). Una letra de hiragana.'), answer: 'を', hint: T('Marca lo que recibe la acción.'), explanation: T('El pan recibe la acción de comer, por eso lleva {を} (o).') },
+    { kind: 'choose', prompt: T('En {父は弟子に水を与えた} (chichi wa deshi ni mizu o ataeta), ¿quién recibe el agua?'), options: [T('el padre'), T('el discípulo'), T('nadie')], answer: 1, explanation: T('{に} (ni) marca a la persona a quien se da algo.') },
+    { kind: 'match', prompt: T('Une la partícula con su papel.'), pairs: [{ a: 'は (wa)', b: T('de quién se habla') }, { a: 'を (o)', b: T('lo que recibe la acción') }, { a: 'に (ni)', b: T('a quién se da') }, { a: 'の (no)', b: T('el dueño') }], answer: [0, 1, 2, 3], explanation: T('La partícula va justo después del nombre al que se refiere.') },
   ],
 };

@@ -1,0 +1,1031 @@
+@@ esc Escrita | Writing | Escritura
+@@ kan Kanji | Kanji | Kanji
+@@ nome O nome | The noun | El nombre
+@@ pron Pronomes | Pronouns | Pronombres
+@@ verbo O verbo | The verb | El verbo
+@@ sint A frase | The sentence | La frase
+@@ adj Adjetivos e graus | Adjectives and degree | Adjetivos y grados
+@@ num Números e tempo | Numbers and time | Números y tiempo
+@@ leit Leituras | Readings | Lecturas
+@@ part Partículas | Particles | Partículas
+@@ adv Advérbios | Adverbs | Adverbios
+
+# As três escritas | The three scripts | Las tres escrituras
+~ 神 (kami), かみ (kami), イエス (Iesu)
+@ esc
+% 1JN.4.8, JHN.14.6
+<pt
+O japonês mistura três escritas na mesma frase. Veja {イエスは神の子です} (Iesu wa Kami no ko desu) «Jesus é o Filho de Deus».
+
+## Quem faz o quê
+
+O {katakana} escreve nomes e palavras de fora: {イエス} (Iesu) «Jesus». O {kanji} escreve ideias: {神} (kami) «Deus», {子} (ko) «filho». O {hiragana}, de traços curvos, escreve as palavrinhas de ligação e as terminações: {は} (wa), {の} (no), {です} (desu) «é».
+
+## Sem espaços
+
+As palavras vêm coladas. A troca de uma escrita para outra ajuda a ver onde cada palavra começa.
+
+## Batidas
+
+Cada letra de {hiragana} ou {katakana} costuma valer uma batida, todas com a mesma duração. {ことば} (kotoba) «palavra» tem três: ko, to, ba.
+
+## Os sons
+
+As vogais são cinco: a, i, u, e, o, curtas e claras. O traço em cima marca a vogal longa, que dura duas batidas: {とお} (tō) «dez». O h é soprado, como em «hello» do inglês. O r é um toque leve, como em «caro».
+
+## O romaji
+
+A escrita com as nossas letras se chama romaji. Aqui ela vem entre parênteses, ao lado do japonês.
+>
+<en
+Japanese mixes three scripts in the same sentence. Look at {イエスは神の子です} (Iesu wa Kami no ko desu) "Jesus is the Son of God".
+
+## Which does what
+
+{katakana} writes names and words from abroad: {イエス} (Iesu) "Jesus". {kanji} writes ideas: {神} (kami) "God", {子} (ko) "child, son". {hiragana}, with its curved strokes, writes the small linking words and the endings: {は} (wa), {の} (no), {です} (desu) "is".
+
+## No spaces
+
+Words are written together. The change from one script to another helps you see where each word begins.
+
+## Beats
+
+Each {hiragana} or {katakana} letter usually counts as one beat, all of the same length. {ことば} (kotoba) "word" has three: ko, to, ba.
+
+## The sounds
+
+There are five vowels: a as in "father", i as in "machine", u as in "rule", e as in "met", o as in "more", all short. A line on top marks a long vowel, which lasts two beats: {とお} (tō) "ten". The r is a light tap, like the tt in American "butter".
+
+## Romaji
+
+Writing Japanese with our letters is called romaji. Here it comes in parentheses, next to the Japanese.
+>
+<es
+El japonés mezcla tres escrituras en la misma frase. Mira {イエスは神の子です} (Iesu wa Kami no ko desu) «Jesús es el Hijo de Dios».
+
+## Quién hace qué
+
+El {katakana} escribe nombres y palabras de fuera: {イエス} (Iesu) «Jesús». El {kanji} escribe ideas: {神} (kami) «Dios», {子} (ko) «hijo». El {hiragana}, de trazos curvos, escribe las palabritas de enlace y las terminaciones: {は} (wa), {の} (no), {です} (desu) «es».
+
+## Sin espacios
+
+Las palabras van pegadas. El cambio de una escritura a otra ayuda a ver dónde empieza cada palabra.
+
+## Tiempos
+
+Cada letra de {hiragana} o {katakana} suele valer un tiempo, todos de la misma duración. {ことば} (kotoba) «palabra» tiene tres: ko, to, ba.
+
+## Los sonidos
+
+Las vocales son cinco: a, i, u, e, o, como en español. La raya de arriba marca la vocal larga, que dura dos tiempos: {とお} (tō) «diez». La h es un soplo suave, como en «hello» del inglés. La r es un toque leve, como en «caro».
+
+## El romaji
+
+La escritura con nuestras letras se llama romaji. Aquí va entre paréntesis, al lado del japonés.
+>
+v 神: kami, Deus | kami, God | kami, Dios
+v 子: ko, filho, criança | ko, child, son | ko, hijo, niño
+v 人: hito, pessoa | hito, person | hito, persona
+v 言葉: kotoba, palavra | kotoba, word | kotoba, palabra
+v 愛: ai, amor | ai, love | ai, amor
+v 道: michi, caminho | michi, way, road | michi, camino
+v 光: hikari, luz | hikari, light | hikari, luz
+v 命: inochi, vida | inochi, life | inochi, vida
+r {hiragana}: palavrinhas de ligação e terminações. | {hiragana}: small linking words and endings. | {hiragana}: palabritas de enlace y terminaciones.
+r {katakana}: nomes e palavras de fora. | {katakana}: names and words from abroad. | {katakana}: nombres y palabras de fuera.
+r {kanji}: o núcleo de sentido de muitas palavras. | {kanji}: the core meaning of many words. | {kanji}: el núcleo de sentido de muchas palabras.
+n Uma letra, dois sons | One letter, two sounds | Una letra, dos sonidos :: {は} se lê ha dentro das palavras. Quando é a palavrinha que marca o assunto da frase, se lê wa: {神は} (Kami wa) «quanto a Deus». | {は} is read ha inside words. When it is the small word that marks what the sentence is about, it is read wa: {神は} (Kami wa) "as for God". | {は} se lee ha dentro de las palabras. Cuando es la palabrita que marca de qué trata la frase, se lee wa: {神は} (Kami wa) «en cuanto a Dios».
+x 神は愛である [1JN.4.8] :: Kami wa ai de aru. :: Deus é amor. | God is love. | Dios es amor.
+x わたしは道であり [JHN.14.6] :: Watashi wa michi de ari. :: Eu sou o caminho. | I am the way. | Yo soy el camino.
+x イエスは神の子です。 :: Iesu wa Kami no ko desu. :: Jesus é o Filho de Deus. | Jesus is the Son of God. | Jesús es el Hijo de Dios.
+t As três escritas | The three scripts | Las tres escrituras
+h Escrita | Script | Escritura || Exemplo | Example | Ejemplo || Uso principal | Main use | Uso principal
+- hiragana || の (no), です (desu) || ligação e terminações | linking words and endings | enlaces y terminaciones
+- katakana || イエス (Iesu) || nomes e palavras de fora | names and words from abroad | nombres y palabras de fuera
+- kanji || 神 (kami), 子 (ko) || núcleo de sentido | core meaning | núcleo de sentido
+? Em {イエスは神の子です} (Iesu wa Kami no ko desu), o que está em {katakana}? | In {イエスは神の子です} (Iesu wa Kami no ko desu), what is in {katakana}? | En {イエスは神の子です} (Iesu wa Kami no ko desu), ¿qué está en {katakana}? :: イエス (Iesu) ;; 神 (kami) ;; です (desu) :: {イエス} (Iesu) é um nome vindo de fora, por isso vai em {katakana}. | {イエス} (Iesu) is a name from abroad, so it goes in {katakana}. | {イエス} (Iesu) es un nombre venido de fuera, por eso va en {katakana}.
+_ Copie o kanji de «Deus», que se lê kami: ___ | Copy the kanji for "God", read kami: ___ | Copia el kanji de «Dios», que se lee kami: ___ :: 神 ;; かみ :: Um kanji só, a primeira palavra do vocabulário. | A single kanji, the first word of the vocabulary. | Un solo kanji, la primera palabra del vocabulario. :: {神} (kami) é o kanji de «Deus» nas Bíblias japonesas. | {神} (kami) is the kanji for "God" in Japanese Bibles. | {神} (kami) es el kanji de «Dios» en las Biblias japonesas.
+? Quantas batidas tem {ことば} (kotoba)? | How many beats does {ことば} (kotoba) have? | ¿Cuántos tiempos tiene {ことば} (kotoba)? :: 3 ;; 2 ;; 6 :: São três letras de {hiragana}: ko, to, ba. | There are three {hiragana} letters: ko, to, ba. | Son tres letras de {hiragana}: ko, to, ba.
+& Ligue o kanji ao sentido. | Match the kanji with its meaning. | Une el kanji con su sentido. :: 神 (kami) = Deus | God | Dios ;; 道 (michi) = caminho | way | camino ;; 光 (hikari) = luz | light | luz ;; 命 (inochi) = vida | life | vida :: São quatro palavras centrais do Evangelho de João. | These are four central words in the Gospel of John. | Son cuatro palabras centrales del Evangelio de Juan.
+
+# O que é um kanji | What a kanji is | Qué es un kanji
+~ 木 (ki), 林 (hayashi), 森 (mori)
+@ kan
+% MAT.5.14, GEN.1.2
+<pt
+Um {kanji} é um desenho que guarda um sentido. A leitura, isto é, o som, se aprende junto com cada palavra.
+
+## Desenhos simples
+
+Alguns nasceram de figuras: {山} (yama) «monte», {木} (ki) «árvore», {口} (kuchi) «boca», {日} (hi) «sol, dia».
+
+## Desenhos somados
+
+Duas árvores fazem {林} (hayashi) «bosque»; três fazem {森} (mori) «floresta».
+
+## Pistas dentro do kanji
+
+Muitos kanji têm uma parte que dá o tema e outra que lembra um som. As três gotas {氵} falam de água, como em {海} (umi) «mar». A parte {言} fala de palavra, como em {話す} (hanasu) «falar». A pista ajuda, mas não garante o sentido.
+
+## Kanji com cauda
+
+Em verbos, o fim da palavra vai em {hiragana}: {信じる} (shinjiru) «crer». É essa cauda que muda quando o verbo muda.
+
+## Letrinhas em cima
+
+Muitas Bíblias põem a leitura em {hiragana} pequeno junto do kanji. Esse apoio se chama {ふりがな} (furigana).
+>
+<en
+A {kanji} is a drawing that carries a meaning. Its reading, that is, its sound, is learned together with each word.
+
+## Simple drawings
+
+Some came from pictures: {山} (yama) "mountain", {木} (ki) "tree", {口} (kuchi) "mouth", {日} (hi) "sun, day".
+
+## Drawings put together
+
+Two trees make {林} (hayashi) "grove"; three make {森} (mori) "forest".
+
+## Clues inside the kanji
+
+Many kanji have one part that gives the theme and another that recalls a sound. The three drops {氵} speak of water, as in {海} (umi) "sea". The part {言} speaks of words, as in {話す} (hanasu) "to speak". The clue helps, but it does not guarantee the meaning.
+
+## Kanji with a tail
+
+In verbs, the end of the word is written in {hiragana}: {信じる} (shinjiru) "to believe". That tail is what changes when the verb changes.
+
+## Small letters above
+
+Many Bibles put the reading in small {hiragana} next to the kanji. This help is called {ふりがな} (furigana).
+>
+<es
+Un {kanji} es un dibujo que guarda un sentido. La lectura, es decir, el sonido, se aprende junto con cada palabra.
+
+## Dibujos simples
+
+Algunos nacieron de figuras: {山} (yama) «monte», {木} (ki) «árbol», {口} (kuchi) «boca», {日} (hi) «sol, día».
+
+## Dibujos sumados
+
+Dos árboles hacen {林} (hayashi) «arboleda»; tres hacen {森} (mori) «bosque».
+
+## Pistas dentro del kanji
+
+Muchos kanji tienen una parte que da el tema y otra que recuerda un sonido. Las tres gotas {氵} hablan de agua, como en {海} (umi) «mar». La parte {言} habla de palabra, como en {話す} (hanasu) «hablar». La pista ayuda, pero no garantiza el sentido.
+
+## Kanji con cola
+
+En los verbos, el final de la palabra va en {hiragana}: {信じる} (shinjiru) «creer». Esa cola es la que cambia cuando el verbo cambia.
+
+## Letritas arriba
+
+Muchas Biblias ponen la lectura en {hiragana} pequeño junto al kanji. Esa ayuda se llama {ふりがな} (furigana).
+>
+v 山: yama, monte | yama, mountain | yama, monte
+v 木: ki, árvore | ki, tree | ki, árbol
+v 林: hayashi, bosque | hayashi, grove | hayashi, arboleda
+v 口: kuchi, boca | kuchi, mouth | kuchi, boca
+v 日: hi, sol, dia | hi, sun, day | hi, sol, día
+v 海: umi, mar | umi, sea | umi, mar
+v 水: mizu, água | mizu, water | mizu, agua
+v 町: machi, cidade | machi, town | machi, ciudad
+v 話す: hanasu, falar | hanasu, to speak | hanasu, hablar
+v 信じる: shinjiru, crer | shinjiru, to believe | shinjiru, creer
+r O kanji dá o sentido; a leitura se aprende com a palavra. | The kanji gives the meaning; the reading is learned with the word. | El kanji da el sentido; la lectura se aprende con la palabra.
+r Uma parte do kanji pode indicar o tema: {氵} é água. | One part of a kanji can point to the theme: {氵} is water. | Una parte del kanji puede indicar el tema: {氵} es agua.
+r A cauda em {hiragana} mostra a terminação do verbo. | The tail in {hiragana} shows the ending of the verb. | La cola en {hiragana} muestra la terminación del verbo.
+n Quantos são | How many there are | Cuántos son :: A lista oficial de uso comum tem 2136 kanji. Comece pelos que mais se repetem no seu texto: {神} (kami) «Deus», {人} (hito) «pessoa», {言う} (iu) «dizer». | The official list for everyday use has 2136 kanji. Start with those that come back most in your text: {神} (kami) "God", {人} (hito) "person", {言う} (iu) "to say". | La lista oficial de uso común tiene 2136 kanji. Empieza por los que más se repiten en tu texto: {神} (kami) «Dios», {人} (hito) «persona», {言う} (iu) «decir».
+x 山の上にある町 [MAT.5.14] :: Yama no ue ni aru machi. :: Uma cidade que está em cima de um monte. | A town that is on top of a mountain. | Una ciudad que está sobre un monte.
+x 水のおもて [GEN.1.2] :: Mizu no omote. :: A superfície da água. | The surface of the water. | La superficie del agua.
+x 木、林、森 :: ki, hayashi, mori. :: Árvore, bosque, floresta. | Tree, grove, forest. | Árbol, arboleda, bosque.
+t Partes que dão o tema | Parts that give the theme | Partes que dan el tema
+h Parte | Part | Parte || Tema | Theme | Tema || Exemplo | Example | Ejemplo
+- 氵 || água | water | agua || 海 (umi) mar | 海 (umi) sea | 海 (umi) mar
+- 言 || palavra | word | palabra || 話す (hanasu) falar | 話す (hanasu) to speak | 話す (hanasu) hablar
+- 木 || árvore | tree | árbol || 林 (hayashi) bosque | 林 (hayashi) grove | 林 (hayashi) arboleda
+- 亻 || pessoa | person | persona || 信じる (shinjiru) crer | 信じる (shinjiru) to believe | 信じる (shinjiru) creer
+? A parte {氵}, à esquerda de {海} (umi), indica que tema? | The part {氵}, on the left of {海} (umi), points to which theme? | La parte {氵}, a la izquierda de {海} (umi), ¿qué tema indica? :: água | water | agua ;; árvore | tree | árbol ;; palavra | word | palabra :: As três gotas aparecem em kanji ligados à água. | The three drops appear in kanji connected with water. | Las tres gotas aparecen en kanji ligados al agua.
+_ Escreva o kanji de «bosque», que se lê hayashi: ___ | Write the kanji for "grove", read hayashi: ___ | Escribe el kanji de «arboleda», que se lee hayashi: ___ :: 林 ;; はやし :: Um kanji só: o mesmo desenho aparece duas vezes. | A single kanji: the same drawing appears twice. | Un solo kanji: el mismo dibujo aparece dos veces. :: {林} (hayashi) junta duas árvores, {木} (ki). | {林} (hayashi) puts two trees, {木} (ki), together. | {林} (hayashi) junta dos árboles, {木} (ki).
+? Em {信じる} (shinjiru), que parte muda quando o verbo muda? | In {信じる} (shinjiru), which part changes when the verb changes? | En {信じる} (shinjiru), ¿qué parte cambia cuando el verbo cambia? :: o fim em hiragana | the end in hiragana | el final en hiragana ;; o kanji | the kanji | el kanji ;; nenhuma | neither | ninguna :: O kanji fica fixo e guarda o sentido; a cauda leva a terminação. | The kanji stays fixed and keeps the meaning; the tail carries the ending. | El kanji queda fijo y guarda el sentido; la cola lleva la terminación.
+& Ligue o kanji ao sentido. | Match the kanji with its meaning. | Une el kanji con su sentido. :: 山 (yama) = monte | mountain | monte ;; 口 (kuchi) = boca | mouth | boca ;; 海 (umi) = mar | sea | mar ;; 日 (hi) = sol, dia | sun, day | sol, día :: {山}, {口} e {日} nasceram de figuras; {海} traz a parte da água. | {山}, {口} and {日} came from pictures; {海} has the water part. | {山}, {口} y {日} nacieron de figuras; {海} lleva la parte del agua.
+
+# Hiragana | Hiragana | Hiragana
+~ あ (a), い (i), う (u), え (e), お (o)
+@ esc
+% JHN.1.5
+<pt
+O {hiragana} tem 46 letras básicas. Cada uma é uma vogal, uma consoante com vogal, ou o som {ん} (n).
+
+## Leia por linhas
+
+A tabela segue a ordem a, i, u, e, o. Na linha do k: {か} (ka), {き} (ki), {く} (ku), {け} (ke), {こ} (ko). Quatro letras fogem do esperado: {し} (shi), {ち} (chi), {つ} (tsu), {ふ} (fu). O ch se lê «tch».
+
+## Dois risquinhos e uma bolinha
+
+Dois risquinhos deixam o som sonoro: {か} (ka) vira {が} (ga), {さ} (sa) vira {ざ} (za), {た} (ta) vira {だ} (da), {は} (ha) vira {ば} (ba). A bolinha faz p: {ぱ} (pa).
+
+## Letras pequenas
+
+{ゃ}, {ゅ}, {ょ} pequenos se juntam à letra anterior: {しゅ} (shu) é uma batida só. O {っ} pequeno é uma pausa que dobra a consoante: {まって} (matte) «espere».
+
+## Vogal longa
+
+O o longo se escreve em geral com {う}: {とうさん} (tōsan) «papai». Em algumas palavras vai com {お}: {おおきい} (ōkii) «grande».
+
+## Três letras especiais
+
+Como partículas, isto é, palavrinhas que mostram a função do nome, {は} se lê wa, {へ} se lê e, {を} se lê o.
+>
+<en
+{hiragana} has 46 basic letters. Each one is a vowel, a consonant with a vowel, or the sound {ん} (n).
+
+## Read by rows
+
+The table follows the order a, i, u, e, o. In the k row: {か} (ka), {き} (ki), {く} (ku), {け} (ke), {こ} (ko). Four letters are not what you would expect: {し} (shi), {ち} (chi), {つ} (tsu), {ふ} (fu). The ch is as in "cheese".
+
+## Two small strokes and a small circle
+
+Two small strokes make the sound voiced: {か} (ka) becomes {が} (ga), {さ} (sa) becomes {ざ} (za), {た} (ta) becomes {だ} (da), {は} (ha) becomes {ば} (ba). The circle makes p: {ぱ} (pa).
+
+## Small letters
+
+Small {ゃ}, {ゅ}, {ょ} join the letter before them: {しゅ} (shu) is a single beat. Small {っ} is a pause that doubles the consonant: {まって} (matte) "wait".
+
+## Long vowels
+
+Long o is usually written with {う}: {とうさん} (tōsan) "dad". In some words it is written with {お}: {おおきい} (ōkii) "big".
+
+## Three special letters
+
+As particles, that is, small words that show what a noun is doing, {は} is read wa, {へ} is read e, {を} is read o.
+>
+<es
+El {hiragana} tiene 46 letras básicas. Cada una es una vocal, una consonante con vocal, o el sonido {ん} (n).
+
+## Lee por filas
+
+La tabla sigue el orden a, i, u, e, o. En la fila de la k: {か} (ka), {き} (ki), {く} (ku), {け} (ke), {こ} (ko). Cuatro letras se salen de lo esperado: {し} (shi), {ち} (chi), {つ} (tsu), {ふ} (fu). La sh suena como en «show» del inglés.
+
+## Dos rayitas y un circulito
+
+Dos rayitas vuelven sonoro el sonido: {か} (ka) pasa a {が} (ga), {さ} (sa) a {ざ} (za), {た} (ta) a {だ} (da), {は} (ha) a {ば} (ba). El circulito hace p: {ぱ} (pa).
+
+## Letras pequeñas
+
+{ゃ}, {ゅ}, {ょ} pequeñas se unen a la letra anterior: {しゅ} (shu) es un solo tiempo. La {っ} pequeña es una pausa que dobla la consonante: {まって} (matte) «espera».
+
+## Vocal larga
+
+La o larga se escribe en general con {う}: {とうさん} (tōsan) «papá». En algunas palabras va con {お}: {おおきい} (ōkii) «grande».
+
+## Tres letras especiales
+
+Como partículas, es decir, palabritas que muestran la función del nombre, {は} se lee wa, {へ} se lee e, {を} se lee o.
+>
+v やみ: yami, trevas | yami, darkness | yami, tinieblas
+v わたし: watashi, eu | watashi, I | watashi, yo
+v あなた: anata, tu, você | anata, you | anata, tú
+v すべて: subete, tudo | subete, all | subete, todo
+v ここ: koko, aqui | koko, here | koko, aquí
+v はじめ: hajime, princípio | hajime, beginning | hajime, principio
+v しるし: shirushi, sinal | shirushi, sign | shirushi, señal
+v めぐみ: megumi, graça | megumi, grace | megumi, gracia
+r A ordem das vogais é a, i, u, e, o. | The order of the vowels is a, i, u, e, o. | El orden de las vocales es a, i, u, e, o.
+r Dois risquinhos: {か} (ka) vira {が} (ga). | Two small strokes: {か} (ka) becomes {が} (ga). | Dos rayitas: {か} (ka) pasa a {が} (ga).
+r Como partículas: {は} (wa), {へ} (e), {を} (o). | As particles: {は} (wa), {へ} (e), {を} (o). | Como partículas: {は} (wa), {へ} (e), {を} (o).
+n O e seguido de i | E followed by i | La e seguida de i :: {えい} costuma soar como um e longo: {せんせい} (sensei) «mestre». No romaji mantemos ei. | {えい} usually sounds like a long e: {せんせい} (sensei) "teacher". In romaji we keep ei. | {えい} suele sonar como una e larga: {せんせい} (sensei) «maestro». En romaji mantenemos ei.
+x やみの中に輝いている [JHN.1.5] :: Yami no naka ni kagayaite iru. :: Brilha nas trevas. | It shines in the darkness. | Brilla en las tinieblas.
+x かみ、しゅ、ひかり :: kami, shu, hikari. :: Deus, Senhor, luz. | God, Lord, light. | Dios, Señor, luz.
+x めぐみ、まこと、しるし :: megumi, makoto, shirushi. :: Graça, verdade, sinal. | Grace, truth, sign. | Gracia, verdad, señal.
+t As letras básicas, mais ん (n) | The basic letters, plus ん (n) | Las letras básicas, más ん (n)
+h Linha | Row | Fila || a || i || u || e || o
+- vogais | vowels | vocales || あ a || い i || う u || え e || お o
+- k || か ka || き ki || く ku || け ke || こ ko
+- s || さ sa || し shi || す su || せ se || そ so
+- t || た ta || ち chi || つ tsu || て te || と to
+- n || な na || に ni || ぬ nu || ね ne || の no
+- h || は ha || ひ hi || ふ fu || へ he || ほ ho
+- m || ま ma || み mi || む mu || め me || も mo
+- y || や ya || · || ゆ yu || · || よ yo
+- r || ら ra || り ri || る ru || れ re || ろ ro
+- w || わ wa || · || · || · || を o
+? Como se lê {しゅ}, «Senhor»? | How do you read {しゅ}, "Lord"? | ¿Cómo se lee {しゅ}, «Señor»? :: shu ;; shiyu ;; su :: O {ゅ} pequeno se junta a {し} (shi) e forma uma batida só. | Small {ゅ} joins {し} (shi) and makes a single beat. | La {ゅ} pequeña se une a {し} (shi) y forma un solo tiempo.
+_ Escreva kami em hiragana, duas letras: ___ | Write kami in hiragana, two letters: ___ | Escribe kami en hiragana, dos letras: ___ :: かみ :: Procure uma na linha do k e outra na linha do m. | Look for one in the k row and the other in the m row. | Busca una en la fila de la k y otra en la fila de la m. :: {か} (ka) mais {み} (mi) dá {かみ} (kami). | {か} (ka) plus {み} (mi) gives {かみ} (kami). | {か} (ka) más {み} (mi) da {かみ} (kami).
+? Como partícula, {は} se lê: | As a particle, {は} is read: | Como partícula, {は} se lee: :: wa ;; ha ;; ba :: Dentro das palavras é ha; como partícula é wa. | Inside words it is ha; as a particle it is wa. | Dentro de las palabras es ha; como partícula es wa.
+& Ligue a letra ao som. | Match the letter with its sound. | Une la letra con su sonido. :: し = shi ;; ち = chi ;; つ = tsu ;; ふ = fu :: São as quatro letras que fogem do padrão da linha. | These are the four letters that break the pattern of their row. | Son las cuatro letras que rompen el patrón de su fila.
+
+# Katakana | Katakana | Katakana
+~ イエス (Iesu), パン (pan), パウロ (Pauro)
+@ esc
+% JHN.6.35, ACT.16.31, JHN.1.6
+<pt
+O {katakana} tem os mesmos sons do {hiragana}, com traços mais retos. Para ler a Bíblia ele é precioso: está em quase todos os nomes próprios.
+
+## Quando se usa
+
+Nomes de fora: {ヨハネ} (Yohane) «João», {マリヤ} (Mariya) «Maria». Palavras vindas de outras línguas: {パン} (pan) «pão». Às vezes serve também para dar destaque.
+
+## O traço longo
+
+Em {katakana} a vogal longa é um traço: {ー}. Assim, {モーセ} (Mōse) «Moisés», {ローマ} (Rōma) «Roma».
+
+## Nomes adaptados
+
+O japonês quase não tem consoante solta, então entram vogais: «Cristo» vira {キリスト} (Kirisuto). O l vira r: {イスラエル} (Isuraeru) «Israel».
+
+## Letras parecidas
+
+Olhe o traço comprido. Em {シ} (shi) e {ン} (n) ele sobe, de baixo para cima. Em {ツ} (tsu) e {ソ} (so) ele desce, de cima para baixo.
+
+## O ponto do meio
+
+Entre nome e sobrenome ou título vai um ponto: {イエス・キリスト} (Iesu Kirisuto) «Jesus Cristo».
+>
+<en
+{katakana} has the same sounds as {hiragana}, with straighter strokes. For reading the Bible it is precious: it is in almost every proper name.
+
+## When it is used
+
+Names from abroad: {ヨハネ} (Yohane) "John", {マリヤ} (Mariya) "Mary". Words that came from other languages: {パン} (pan) "bread". Sometimes it also gives emphasis.
+
+## The long mark
+
+In {katakana} a long vowel is a line: {ー}. So {モーセ} (Mōse) "Moses", {ローマ} (Rōma) "Rome".
+
+## Adapted names
+
+Japanese has almost no consonant standing alone, so vowels come in: "Christ" becomes {キリスト} (Kirisuto). The l becomes r: {イスラエル} (Isuraeru) "Israel".
+
+## Letters that look alike
+
+Look at the long stroke. In {シ} (shi) and {ン} (n) it goes up, from the bottom. In {ツ} (tsu) and {ソ} (so) it comes down, from the top.
+
+## The middle dot
+
+Between a name and a surname or title there is a dot: {イエス・キリスト} (Iesu Kirisuto) "Jesus Christ".
+>
+<es
+El {katakana} tiene los mismos sonidos que el {hiragana}, con trazos más rectos. Para leer la Biblia es muy valioso: está en casi todos los nombres propios.
+
+## Cuándo se usa
+
+Nombres de fuera: {ヨハネ} (Yohane) «Juan», {マリヤ} (Mariya) «María». Palabras venidas de otras lenguas: {パン} (pan) «pan». A veces sirve también para dar énfasis.
+
+## La raya larga
+
+En {katakana} la vocal larga es una raya: {ー}. Así, {モーセ} (Mōse) «Moisés», {ローマ} (Rōma) «Roma».
+
+## Nombres adaptados
+
+El japonés casi no tiene consonantes sueltas, así que entran vocales: «Cristo» pasa a {キリスト} (Kirisuto). La l pasa a r: {イスラエル} (Isuraeru) «Israel».
+
+## Letras parecidas
+
+Mira el trazo largo. En {シ} (shi) y {ン} (n) sube, de abajo hacia arriba. En {ツ} (tsu) y {ソ} (so) baja, de arriba hacia abajo.
+
+## El punto del medio
+
+Entre el nombre y el apellido o título va un punto: {イエス・キリスト} (Iesu Kirisuto) «Jesucristo».
+>
+v イエス: Iesu, Jesus | Iesu, Jesus | Iesu, Jesús
+v キリスト: Kirisuto, Cristo | Kirisuto, Christ | Kirisuto, Cristo
+v パン: pan, pão | pan, bread | pan, pan
+v ヨハネ: Yohane, João | Yohane, John | Yohane, Juan
+v マリヤ: Mariya, Maria | Mariya, Mary | Mariya, María
+v モーセ: Mōse, Moisés | Mōse, Moses | Mōse, Moisés
+v パウロ: Pauro, Paulo | Pauro, Paul | Pauro, Pablo
+v ペテロ: Petero, Pedro | Petero, Peter | Petero, Pedro
+v イスラエル: Isuraeru, Israel | Isuraeru, Israel | Isuraeru, Israel
+r Nomes bíblicos vão em geral em {katakana}. | Bible names are usually in {katakana}. | Los nombres bíblicos van en general en {katakana}.
+r Vogal longa em {katakana}: {ー}. | Long vowel in {katakana}: {ー}. | Vocal larga en {katakana}: {ー}.
+r O l estrangeiro vira r: {パウロ} (Pauro). | Foreign l becomes r: {パウロ} (Pauro). | La l extranjera pasa a r: {パウロ} (Pauro).
+n Do português para o japonês | From Portuguese to Japanese | Del portugués al japonés :: {パン} (pan) «pão» e {キリスト} (Kirisuto) «Cristo» chegaram ao Japão pelo português, no século 16. | {パン} (pan) "bread" and {キリスト} (Kirisuto) "Christ" reached Japan through Portuguese, in the 16th century. | {パン} (pan) «pan» y {キリスト} (Kirisuto) «Cristo» llegaron a Japón por el portugués, en el siglo 16.
+x わたしが命のパンである [JHN.6.35] :: Watashi ga inochi no pan de aru. :: Eu sou o pão da vida. | I am the bread of life. | Yo soy el pan de la vida.
+x 主イエスを信じなさい [ACT.16.31] :: Shu Iesu o shinjinasai. :: Crê no Senhor Jesus. | Believe in the Lord Jesus. | Cree en el Señor Jesús.
+x その名をヨハネと言った [JHN.1.6] :: Sono na o Yohane to itta. :: O nome dele era João. | His name was John. | Su nombre era Juan.
+t As letras básicas, mais ン (n) | The basic letters, plus ン (n) | Las letras básicas, más ン (n)
+h Linha | Row | Fila || a || i || u || e || o
+- vogais | vowels | vocales || ア a || イ i || ウ u || エ e || オ o
+- k || カ ka || キ ki || ク ku || ケ ke || コ ko
+- s || サ sa || シ shi || ス su || セ se || ソ so
+- t || タ ta || チ chi || ツ tsu || テ te || ト to
+- n || ナ na || ニ ni || ヌ nu || ネ ne || ノ no
+- h || ハ ha || ヒ hi || フ fu || ヘ he || ホ ho
+- m || マ ma || ミ mi || ム mu || メ me || モ mo
+- y || ヤ ya || · || ユ yu || · || ヨ yo
+- r || ラ ra || リ ri || ル ru || レ re || ロ ro
+- w || ワ wa || · || · || · || ヲ o
+? Que nome é {パウロ} (Pauro)? | Which name is {パウロ} (Pauro)? | ¿Qué nombre es {パウロ} (Pauro)? :: Paulo | Paul | Pablo ;; Pedro | Peter | Pedro ;; Filipe | Philip | Felipe :: O l estrangeiro vira r, e o final em o fica. | Foreign l becomes r, and the word gains a vowel at the end. | La l extranjera pasa a r. El final en o se conserva.
+_ Escreva pan, «pão», em katakana, duas letras: ___ | Write pan, "bread", in katakana, two letters: ___ | Escribe pan, «pan», en katakana, dos letras: ___ :: パン :: A primeira letra leva uma bolinha. | The first letter carries a small circle. | La primera letra lleva un circulito. :: {ハ} (ha) com bolinha é {パ} (pa); depois vem {ン} (n). | {ハ} (ha) with a circle is {パ} (pa); then comes {ン} (n). | {ハ} (ha) con circulito es {パ} (pa); después viene {ン} (n).
+? O que indica o traço em {モーセ} (Mōse)? | What does the line in {モーセ} (Mōse) show? | ¿Qué indica la raya en {モーセ} (Mōse)? :: vogal longa | a long vowel | vocal larga ;; uma pausa | a pause | una pausa ;; plural | plural | plural :: {ー} prolonga a vogal anterior por mais uma batida. | {ー} makes the vowel before it last one more beat. | {ー} alarga la vocal anterior un tiempo más.
+& Ligue o nome japonês ao nosso. | Match the Japanese name with ours. | Une el nombre japonés con el nuestro. :: ヨハネ (Yohane) = João | John | Juan ;; マリヤ (Mariya) = Maria | Mary | María ;; モーセ (Mōse) = Moisés | Moses | Moisés ;; ペテロ (Petero) = Pedro | Peter | Pedro :: Os nomes seguem de perto o som grego ou hebraico, adaptado às sílabas japonesas. | The names stay close to the Greek or Hebrew sound, adapted to Japanese syllables. | Los nombres siguen de cerca el sonido griego o hebreo, adaptado a las sílabas japonesas.
+
+# A partícula の (no) e os contadores | The particle の (no) and counters | La partícula の (no) y los contadores
+~ 神の子 (Kami no ko), 三人 (sannin)
+@ nome
+% JHN.6.9, JHN.8.12, LUK.15.11
+<pt
+O nome japonês não tem gênero nem artigo, e em geral não muda no plural. {人} (hito) pode ser «pessoa», «a pessoa» ou «pessoas».
+
+## {の} (no) liga dois nomes
+
+{の} (no) funciona como «de», mas a ordem é a inversa da nossa: primeiro o dono, depois a coisa. {神の子} (Kami no ko) é «filho de Deus»; {世の光} (yo no hikari) é «luz do mundo».
+
+## Plural de pessoas
+
+Quando é preciso, junta-se {たち} (tachi) a pessoas: {弟子たち} (deshitachi) «discípulos».
+
+## Contar pede contador
+
+Para contar, o número leva um contador, uma palavrinha que diz que tipo de coisa se conta. Pessoas usam {人} (nin), com duas exceções: {一人} (hitori) «uma pessoa» e {二人} (futari) «duas pessoas». Depois vem {三人} (sannin) «três pessoas». Animais pequenos usam {匹} (hiki).
+
+## O contador geral
+
+De um a nove, coisas em geral levam {つ} (tsu): {一つ} (hitotsu), {二つ} (futatsu), {三つ} (mittsu).
+
+## Onde fica
+
+O número pode vir depois do nome: {パン五つ} (pan itsutsu) «cinco pães».
+>
+<en
+A Japanese noun has no gender and no article, and usually does not change in the plural. {人} (hito) can be "a person", "the person" or "people".
+
+## {の} (no) links two nouns
+
+{の} (no) works like the 's in "God's child": first the owner, then the thing. {神の子} (Kami no ko) is "child of God"; {世の光} (yo no hikari) is "light of the world".
+
+## Plural for people
+
+When it is needed, {たち} (tachi) is added to people: {弟子たち} (deshitachi) "disciples".
+
+## Counting needs a counter
+
+To count, the number takes a counter, a small word that says what kind of thing is being counted. People take {人} (nin), with two exceptions: {一人} (hitori) "one person" and {二人} (futari) "two people". Then comes {三人} (sannin) "three people". Small animals take {匹} (hiki).
+
+## The general counter
+
+From one to nine, things in general take {つ} (tsu): {一つ} (hitotsu), {二つ} (futatsu), {三つ} (mittsu).
+
+## Where it goes
+
+The number can come after the noun: {パン五つ} (pan itsutsu) "five loaves".
+>
+<es
+El nombre japonés no tiene género ni artículo, y en general no cambia en plural. {人} (hito) puede ser «persona», «la persona» o «personas».
+
+## {の} (no) une dos nombres
+
+{の} (no) funciona como «de», pero en orden inverso al nuestro: primero el dueño, después la cosa. {神の子} (Kami no ko) es «hijo de Dios»; {世の光} (yo no hikari) es «luz del mundo».
+
+## Plural de personas
+
+Cuando hace falta, se añade {たち} (tachi) a personas: {弟子たち} (deshitachi) «discípulos».
+
+## Contar pide contador
+
+Para contar, el número lleva un contador, una palabrita que dice qué tipo de cosa se cuenta. Las personas usan {人} (nin), con dos excepciones: {一人} (hitori) «una persona» y {二人} (futari) «dos personas». Después viene {三人} (sannin) «tres personas». Los animales pequeños usan {匹} (hiki).
+
+## El contador general
+
+De uno a nueve, las cosas en general llevan {つ} (tsu): {一つ} (hitotsu), {二つ} (futatsu), {三つ} (mittsu).
+
+## Dónde va
+
+El número puede ir después del nombre: {パン五つ} (pan itsutsu) «cinco panes».
+>
+v の: no, de | no, of, 's | no, de
+v 世: yo, mundo | yo, world | yo, mundo
+v 弟子: deshi, discípulo | deshi, disciple | deshi, discípulo
+v 子供: kodomo, criança | kodomo, child | kodomo, niño
+v 本: hon, livro | hon, book | hon, libro
+v 先生: sensei, mestre | sensei, teacher | sensei, maestro
+v 一人: hitori, uma pessoa | hitori, one person | hitori, una persona
+v 二人: futari, duas pessoas | futari, two people | futari, dos personas
+v 魚: sakana, peixe | sakana, fish | sakana, pez
+r Dono + {の} (no) + coisa: {神の子} (Kami no ko). | Owner + {の} (no) + thing: {神の子} (Kami no ko). | Dueño + {の} (no) + cosa: {神の子} (Kami no ko).
+r O nome em geral não muda no plural. | The noun usually does not change in the plural. | El nombre en general no cambia en plural.
+r Para contar: número + contador. | To count: number + counter. | Para contar: número + contador.
+n O som do contador muda | The sound of the counter changes | El sonido del contador cambia :: {匹} (hiki) se adapta ao número: {一匹} (ippiki), {二匹} (nihiki), {三匹} (sanbiki). Aprenda o par inteiro. | {匹} (hiki) adapts to the number: {一匹} (ippiki), {二匹} (nihiki), {三匹} (sanbiki). Learn each pair as a whole. | {匹} (hiki) se adapta al número: {一匹} (ippiki), {二匹} (nihiki), {三匹} (sanbiki). Aprende el par entero.
+x パン五つと、さかな二ひき [JHN.6.9] :: Pan itsutsu to, sakana nihiki. :: Cinco pães e dois peixes. | Five loaves and two fish. | Cinco panes y dos peces.
+x わたしは世の光である [JHN.8.12] :: Watashi wa yo no hikari de aru. :: Eu sou a luz do mundo. | I am the light of the world. | Yo soy la luz del mundo.
+x 先生の本 :: Sensei no hon. :: O livro do mestre. | The teacher's book. | El libro del maestro.
+t Contar pessoas, coisas e animais | Counting people, things and animals | Contar personas, cosas y animales
+h Número | Number | Número || Pessoas | People | Personas || Coisas | Things | Cosas || Animais pequenos | Small animals | Animales pequeños
+- 1 || 一人 (hitori) || 一つ (hitotsu) || 一匹 (ippiki)
+- 2 || 二人 (futari) || 二つ (futatsu) || 二匹 (nihiki)
+- 3 || 三人 (sannin) || 三つ (mittsu) || 三匹 (sanbiki)
+- 5 || 五人 (gonin) || 五つ (itsutsu) || 五匹 (gohiki)
+? Como se diz «o livro do mestre»? | How do you say "the teacher's book"? | ¿Cómo se dice «el libro del maestro»? :: 先生の本 (sensei no hon) ;; 本の先生 (hon no sensei) ;; 先生本の (sensei hon no) :: O dono vem primeiro, depois {の} (no), depois a coisa. | The owner comes first, then {の} (no), then the thing. | El dueño va primero, después {の} (no), después la cosa.
+_ «Filho de Deus»: {神} (kami) ___ {子} (ko). Uma letra de hiragana. | "Child of God": {神} (kami) ___ {子} (ko). One hiragana letter. | «Hijo de Dios»: {神} (kami) ___ {子} (ko). Una letra de hiragana. :: の :: É a partícula que liga dois nomes. | It is the particle that links two nouns. | Es la partícula que une dos nombres. :: {の} (no) liga o dono, {神} (kami), à palavra seguinte, {子} (ko). | {の} (no) links the owner, {神} (kami), to the next word, {子} (ko). | {の} (no) une el dueño, {神} (kami), con la palabra siguiente, {子} (ko).
+? Como se diz «duas pessoas»? | How do you say "two people"? | ¿Cómo se dice «dos personas»? :: 二人 (futari) ;; 二つ (futatsu) ;; 二匹 (nihiki) :: {二つ} (futatsu) conta coisas e {二匹} (nihiki) conta animais pequenos. | {二つ} (futatsu) counts things and {二匹} (nihiki) counts small animals. | {二つ} (futatsu) cuenta cosas y {二匹} (nihiki) cuenta animales pequeños.
+& Ligue a contagem ao que se conta. | Match the count with what is counted. | Une la cuenta con lo que se cuenta. :: 三人 (sannin) = três pessoas | three people | tres personas ;; 三つ (mittsu) = três coisas | three things | tres cosas ;; 三匹 (sanbiki) = três animais pequenos | three small animals | tres animales pequeños :: O contador diz que tipo de coisa se conta. | The counter says what kind of thing is counted. | El contador dice qué tipo de cosa se cuenta.
+
+# Eu, você, isto e aquilo | I, you, this and that | Yo, tú, esto y aquello
+~ わたし (watashi), これ (kore), それ (sore), あれ (are)
+@ pron
+% PSA.23.4, JHN.15.5, ROM.1.1
+<pt
+O japonês tem várias palavras para «eu» e «você», escolhidas conforme a situação. Na Bíblia bastam poucas.
+
+## As pessoas
+
+{わたし} (watashi) é «eu» e {わたしたち} (watashitachi) é «nós». {あなた} (anata) é «tu, você» e {あなたがた} (anatagata) é «vós, vocês». {彼} (kare) é «ele», {彼女} (kanojo) é «ela», {彼ら} (karera) é «eles».
+
+## Muitas vezes, nada
+
+Se o contexto deixa claro quem é, o pronome fica de fora. {行きます} (ikimasu) pode ser «vou», «vai» ou «vamos». Na conversa, em vez de {あなた} (anata), é comum usar o nome da pessoa.
+
+## Isto, isso, aquilo
+
+A primeira sílaba diz a distância. {これ} (kore) «isto», perto de mim; {それ} (sore) «isso», perto de você; {あれ} (are) «aquilo», longe dos dois; {どれ} (dore) «qual?».
+
+## Antes de um nome
+
+Diante de um nome a forma é outra: {この本} (kono hon) «este livro», {その人} (sono hito) «essa pessoa», {あの山} (ano yama) «aquele monte».
+
+## Lugares
+
+A mesma família dá {ここ} (koko) «aqui», {そこ} (soko) «aí», {あそこ} (asoko) «lá» e {どこ} (doko) «onde?».
+>
+<en
+Japanese has several words for "I" and "you", chosen according to the situation. In the Bible a few are enough.
+
+## The persons
+
+{わたし} (watashi) is "I" and {わたしたち} (watashitachi) is "we". {あなた} (anata) is "you" for one person and {あなたがた} (anatagata) is "you" for several. {彼} (kare) is "he", {彼女} (kanojo) is "she", {彼ら} (karera) is "they".
+
+## Often, nothing
+
+If the context makes clear who it is, the pronoun is left out. {行きます} (ikimasu) can be "I go", "he goes" or "we go". In conversation, instead of {あなた} (anata), people often use the person's name.
+
+## This and that
+
+The first syllable tells the distance. {これ} (kore) "this", near me; {それ} (sore) "that", near you; {あれ} (are) "that over there", far from both; {どれ} (dore) "which one?".
+
+## Before a noun
+
+In front of a noun the form is different: {この本} (kono hon) "this book", {その人} (sono hito) "that person", {あの山} (ano yama) "that mountain over there".
+
+## Places
+
+The same family gives {ここ} (koko) "here", {そこ} (soko) "there, by you", {あそこ} (asoko) "over there" and {どこ} (doko) "where?".
+>
+<es
+El japonés tiene varias palabras para «yo» y «tú», que se eligen según la situación. En la Biblia bastan pocas.
+
+## Las personas
+
+{わたし} (watashi) es «yo» y {わたしたち} (watashitachi) es «nosotros». {あなた} (anata) es «tú» y {あなたがた} (anatagata) es «vosotros, ustedes». {彼} (kare) es «él», {彼女} (kanojo) es «ella», {彼ら} (karera) es «ellos».
+
+## Muchas veces, nada
+
+Si el contexto deja claro quién es, el pronombre se omite. {行きます} (ikimasu) puede ser «voy», «va» o «vamos». En la conversación, en lugar de {あなた} (anata), es común usar el nombre de la persona.
+
+## Esto, eso, aquello
+
+La primera sílaba dice la distancia. {これ} (kore) «esto», cerca de mí; {それ} (sore) «eso», cerca de ti; {あれ} (are) «aquello», lejos de los dos; {どれ} (dore) «¿cuál?».
+
+## Delante de un nombre
+
+Delante de un nombre la forma es otra: {この本} (kono hon) «este libro», {その人} (sono hito) «esa persona», {あの山} (ano yama) «aquel monte».
+
+## Lugares
+
+La misma familia da {ここ} (koko) «aquí», {そこ} (soko) «ahí», {あそこ} (asoko) «allí» y {どこ} (doko) «¿dónde?».
+>
+v わたし: watashi, eu | watashi, I | watashi, yo
+v あなた: anata, tu, você | anata, you (one person) | anata, tú
+v あなたがた: anatagata, vós, vocês | anatagata, you (several people) | anatagata, vosotros, ustedes
+v 彼: kare, ele | kare, he | kare, él
+v 彼女: kanojo, ela | kanojo, she | kanojo, ella
+v 彼ら: karera, eles | karera, they | karera, ellos
+v これ: kore, isto | kore, this | kore, esto
+v それ: sore, isso | sore, that | sore, eso
+v だれ: dare, quem? | dare, who? | dare, ¿quién?
+v どこ: doko, onde? | doko, where? | doko, ¿dónde?
+r Sozinho: {これ} (kore). Com nome: {この} (kono) + nome. | Alone: {これ} (kore). With a noun: {この} (kono) + noun. | Solo: {これ} (kore). Con nombre: {この} (kono) + nombre.
+r Perto de mim {こ} (ko), perto de você {そ} (so), longe {あ} (a), pergunta {ど} (do). | Near me {こ} (ko), near you {そ} (so), far {あ} (a), question {ど} (do). | Cerca de mí {こ} (ko), cerca de ti {そ} (so), lejos {あ} (a), pregunta {ど} (do).
+r O pronome sai quando o contexto basta. | The pronoun is dropped when the context is enough. | El pronombre se omite cuando el contexto basta.
+n O mesmo kanji, «eu» e «servo» | One kanji, "I" and "servant" | El mismo kanji, «yo» y «siervo» :: Na conversa, muitos homens dizem {僕} (boku) «eu». Na Bíblia o mesmo {僕} se lê {しもべ} (shimobe) «servo», como em Romanos 1:1. | In conversation many men say {僕} (boku) "I". In the Bible the same {僕} is read {しもべ} (shimobe) "servant", as in Romans 1:1. | En la conversación muchos hombres dicen {僕} (boku) «yo». En la Biblia el mismo {僕} se lee {しもべ} (shimobe) «siervo», como en Romanos 1:1.
+x わたしはぶどうの木、あなたがたはその枝である [JHN.15.5] :: Watashi wa budō no ki, anatagata wa sono eda de aru. :: Eu sou a videira, vós sois os ramos dela. | I am the vine, you are its branches. | Yo soy la vid, vosotros sois sus ramas.
+x あなたがわたしと共におられる [PSA.23.4] :: Anata ga watashi to tomo ni orareru. :: Tu estás comigo. | You are with me. | Tú estás conmigo.
+x この本はわたしの本です。 :: Kono hon wa watashi no hon desu. :: Este livro é o meu livro. | This book is my book. | Este libro es mi libro.
+t Quatro distâncias | Four distances | Cuatro distancias
+h Uso | Use | Uso || perto de mim | near me | cerca de mí || perto de você | near you | cerca de ti || longe dos dois | far from both | lejos de los dos || pergunta | question | pregunta
+- coisa | thing | cosa || これ (kore) || それ (sore) || あれ (are) || どれ (dore)
+- com nome | with a noun | con nombre || この (kono) || その (sono) || あの (ano) || どの (dono)
+- lugar | place | lugar || ここ (koko) || そこ (soko) || あそこ (asoko) || どこ (doko)
+? Como se diz «este livro»? | How do you say "this book"? | ¿Cómo se dice «este libro»? :: この本 (kono hon) ;; これ本 (kore hon) ;; ここ本 (koko hon) :: Diante de um nome usa-se {この} (kono); {これ} (kore) fica sozinho. | Before a noun you use {この} (kono); {これ} (kore) stands alone. | Delante de un nombre se usa {この} (kono); {これ} (kore) va solo.
+_ «Isto é água», perto de mim: ___ {は} (wa) {水} (mizu) {です} (desu). Duas letras de hiragana. | "This is water", near me: ___ {は} (wa) {水} (mizu) {です} (desu). Two hiragana letters. | «Esto es agua», cerca de mí: ___ {は} (wa) {水} (mizu) {です} (desu). Dos letras de hiragana. :: これ :: Está sozinho, sem nome depois. | It stands alone, with no noun after it. | Va solo, sin nombre después. :: {これ} (kore) é «isto», perto de quem fala. | {これ} (kore) is "this", near the speaker. | {これ} (kore) es «esto», cerca de quien habla.
+? {あなたがた} (anatagata) fala com quem? | Who does {あなたがた} (anatagata) speak to? | ¿A quién habla {あなたがた} (anatagata)? :: várias pessoas | several people | varias personas ;; uma pessoa só | one person only | una sola persona ;; a própria pessoa que fala | the speaker | la propia persona que habla :: {がた} (gata) é um plural respeitoso; para uma pessoa só é {あなた} (anata). | {がた} (gata) is a respectful plural; for one person it is {あなた} (anata). | {がた} (gata) es un plural respetuoso; para una sola persona es {あなた} (anata).
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: ここ (koko) = aqui | here | aquí ;; あそこ (asoko) = lá, longe dos dois | over there, far from both | allí, lejos de los dos ;; どこ (doko) = onde? | where? | ¿dónde? ;; だれ (dare) = quem? | who? | ¿quién? :: As três primeiras são da família dos lugares; {だれ} (dare) pergunta por pessoa. | The first three belong to the place family; {だれ} (dare) asks about a person. | Las tres primeras son de la familia de los lugares; {だれ} (dare) pregunta por una persona.
+
+# Os verbos essenciais | The essential verbs | Los verbos esenciales
+~ ある (aru), いる (iru), 行く (iku), 来る (kuru)
+@ verbo
+% GEN.1.3, JHN.1.6, 1JN.4.8
+<pt
+O verbo japonês fecha a frase. Ele não muda com a pessoa: {行く} (iku) é «vou, vais, vai, vamos, vão».
+
+## Ser
+
+Na conversa educada se diz {です} (desu); entre amigos, {だ} (da). Muitas Bíblias usam a forma escrita {である} (de aru): {神は愛である} (Kami wa ai de aru) «Deus é amor».
+
+## Haver e estar
+
+São dois verbos. {ある} (aru) serve para coisas; {いる} (iru), para pessoas e animais. Quem existe leva a partícula {が} (ga): {水がある} (mizu ga aru) «há água», {子供がいる} (kodomo ga iru) «há uma criança».
+
+## Ir, vir, fazer
+
+{行く} (iku) «ir», {来る} (kuru) «vir», {する} (suru) «fazer». Com um nome antes, {する} forma muitos verbos: {感謝する} (kansha suru) «dar graças».
+
+## Duas partículas úteis
+
+{を} (o) marca o que recebe a ação: {パンを食べる} (pan o taberu) «comer pão». {に} (ni) marca o destino ou o lugar onde algo está: {町に行く} (machi ni iku) «ir à cidade».
+>
+<en
+A Japanese verb closes the sentence. It does not change with the person: {行く} (iku) is "I go, you go, he goes, we go, they go".
+
+## To be
+
+In polite conversation people say {です} (desu); among friends, {だ} (da). Many Bibles use the written form {である} (de aru): {神は愛である} (Kami wa ai de aru) "God is love".
+
+## There is
+
+There are two verbs. {ある} (aru) is for things; {いる} (iru) is for people and animals. What exists takes the particle {が} (ga): {水がある} (mizu ga aru) "there is water", {子供がいる} (kodomo ga iru) "there is a child".
+
+## Go, come, do
+
+{行く} (iku) "to go", {来る} (kuru) "to come", {する} (suru) "to do". With a noun before it, {する} makes many verbs: {感謝する} (kansha suru) "to give thanks".
+
+## Two useful particles
+
+{を} (o) marks what receives the action: {パンを食べる} (pan o taberu) "to eat bread". {に} (ni) marks the destination or the place where something is: {町に行く} (machi ni iku) "to go to the town".
+>
+<es
+El verbo japonés cierra la frase. No cambia con la persona: {行く} (iku) es «voy, vas, va, vamos, van».
+
+## Ser
+
+En la conversación cortés se dice {です} (desu); entre amigos, {だ} (da). Muchas Biblias usan la forma escrita {である} (de aru): {神は愛である} (Kami wa ai de aru) «Dios es amor».
+
+## Haber y estar
+
+Son dos verbos. {ある} (aru) sirve para cosas; {いる} (iru), para personas y animales. Lo que existe lleva la partícula {が} (ga): {水がある} (mizu ga aru) «hay agua», {子供がいる} (kodomo ga iru) «hay un niño».
+
+## Ir, venir, hacer
+
+{行く} (iku) «ir», {来る} (kuru) «venir», {する} (suru) «hacer». Con un nombre delante, {する} forma muchos verbos: {感謝する} (kansha suru) «dar gracias».
+
+## Dos partículas útiles
+
+{を} (o) marca lo que recibe la acción: {パンを食べる} (pan o taberu) «comer pan». {に} (ni) marca el destino o el lugar donde algo está: {町に行く} (machi ni iku) «ir a la ciudad».
+>
+v ある: aru, haver, estar (coisas) | aru, there is (things) | aru, haber, estar (cosas)
+v いる: iru, haver, estar (pessoas, animais) | iru, there is (people, animals) | iru, haber, estar (personas, animales)
+v 行く: iku, ir | iku, to go | iku, ir
+v 来る: kuru, vir | kuru, to come | kuru, venir
+v する: suru, fazer | suru, to do | suru, hacer
+v 言う: iu, dizer | iu, to say | iu, decir
+v 見る: miru, ver | miru, to see | miru, ver
+v 食べる: taberu, comer | taberu, to eat | taberu, comer
+v 知る: shiru, saber, conhecer | shiru, to know | shiru, saber, conocer
+v 感謝する: kansha suru, dar graças | kansha suru, to give thanks | kansha suru, dar gracias
+r O verbo vem no fim e não muda com a pessoa. | The verb comes at the end and does not change with the person. | El verbo va al final y no cambia con la persona.
+r Coisas: {ある} (aru). Pessoas e animais: {いる} (iru). | Things: {ある} (aru). People and animals: {いる} (iru). | Cosas: {ある} (aru). Personas y animales: {いる} (iru).
+r {を} (o) marca o objeto; {に} (ni) marca o destino. | {を} (o) marks the object; {に} (ni) marks the destination. | {を} (o) marca el objeto; {に} (ni) marca el destino.
+n Quando a Bíblia usa {ある} (aru) para gente | When the Bible uses {ある} (aru) for people | Cuando la Biblia usa {ある} (aru) para personas :: No estilo literário {ある} (aru) também aparece com pessoas. João 1:6 diz {ひとりの人があって} (hitori no hito ga atte) «houve um homem». | In literary style {ある} (aru) also appears with people. John 1:6 says {ひとりの人があって} (hitori no hito ga atte) "there was a man". | En el estilo literario {ある} (aru) también aparece con personas. Juan 1:6 dice {ひとりの人があって} (hitori no hito ga atte) «hubo un hombre».
+x 光があった [GEN.1.3] :: Hikari ga atta. :: Houve luz. | There was light. | Hubo luz.
+x 子供が水を飲む。 :: Kodomo ga mizu o nomu. :: A criança bebe água. | The child drinks water. | El niño bebe agua.
+x わたしは町に行く。 :: Watashi wa machi ni iku. :: Eu vou à cidade. | I go to the town. | Yo voy a la ciudad.
+t Verbos com a sua partícula | Verbs with their particle | Verbos con su partícula
+h Frase | Phrase | Frase || Leitura | Reading | Lectura || Sentido | Meaning | Sentido
+- 水がある || mizu ga aru || há água | there is water | hay agua
+- 人がいる || hito ga iru || há uma pessoa | there is a person | hay una persona
+- 町に来る || machi ni kuru || vir à cidade | to come to the town | venir a la ciudad
+- 光を見る || hikari o miru || ver a luz | to see the light | ver la luz
+- 神を知る || Kami o shiru || conhecer a Deus | to know God | conocer a Dios
+? Como se diz «há uma criança»? | How do you say "there is a child"? | ¿Cómo se dice «hay un niño»? :: 子供がいる (kodomo ga iru) ;; 子供がある (kodomo ga aru) ;; 子供をいる (kodomo o iru) :: Com pessoas usa-se {いる} (iru), e quem existe leva {が} (ga). | With people you use {いる} (iru), and the one who exists takes {が} (ga). | Con personas se usa {いる} (iru), y quien existe lleva {が} (ga).
+_ «Há água»: {水} (mizu) {が} (ga) ___. O verbo em duas letras de hiragana. | "There is water": {水} (mizu) {が} (ga) ___. The verb in two hiragana letters. | «Hay agua»: {水} (mizu) {が} (ga) ___. El verbo en dos letras de hiragana. :: ある :: Água é coisa, não pessoa. | Water is a thing, not a person. | El agua es una cosa, no una persona. :: Para coisas o verbo é {ある} (aru); {いる} (iru) é para pessoas e animais. | For things the verb is {ある} (aru); {いる} (iru) is for people and animals. | Para cosas el verbo es {ある} (aru); {いる} (iru) es para personas y animales.
+? Qual frase quer dizer «comer pão»? | Which phrase means "to eat bread"? | ¿Qué frase quiere decir «comer pan»? :: パンを食べる (pan o taberu) ;; パンに食べる (pan ni taberu) ;; 食べるパンを (taberu pan o) :: O pão recebe a ação, leva {を} (o), e o verbo fecha a frase. | The bread receives the action, takes {を} (o), and the verb closes the phrase. | El pan recibe la acción, lleva {を} (o), y el verbo cierra la frase.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: 行く (iku) = ir | to go | ir ;; 来る (kuru) = vir | to come | venir ;; 見る (miru) = ver | to see | ver ;; 言う (iu) = dizer | to say | decir :: Os quatro estão na forma de dicionário, que termina em som de u. | All four are in the dictionary form, which ends in a u sound. | Los cuatro están en la forma de diccionario, que termina en sonido de u.
+
+# Os grupos do verbo e a forma ます (masu) | Verb groups and the ます (masu) form | Los grupos del verbo y la forma ます (masu)
+~ 行く (iku), 行きます (ikimasu), 行かない (ikanai)
+@ verbo
+% JHN.9.25, JHN.11.26, 1JN.4.8
+<pt
+Na forma de dicionário o verbo termina em som de u. A partir dela se fazem a forma educada, com {ます} (masu), e a negativa, com {ない} (nai).
+
+## Grupo 1: a vogal muda
+
+{行く} (iku) faz {行きます} (ikimasu) «vou» e {行かない} (ikanai) «não vou». O u final vira i antes de {ます} e a antes de {ない}. Nos verbos em {う}, a negativa tem w: {言わない} (iwanai) «não digo».
+
+## Grupo 2: o {る} (ru) cai
+
+{食べる} (taberu) faz {食べます} (tabemasu) e {食べない} (tabenai). Assim também {見る} (miru) e {信じる} (shinjiru).
+
+## Dois irregulares
+
+{する} (suru) faz {します} (shimasu) e {しない} (shinai). {来る} (kuru) faz {来ます} (kimasu) e {来ない} (konai): o kanji é o mesmo, a leitura muda.
+
+## Cuidado com o {る} (ru)
+
+Alguns verbos em {る} são do grupo 1: {知る} (shiru) faz {知ります} (shirimasu) e {知らない} (shiranai).
+
+## A negativa educada
+
+{ます} vira {ません} (masen): {知りません} (shirimasen) «não sei».
+>
+<en
+In the dictionary form the verb ends in a u sound. From it you make the polite form, with {ます} (masu), and the negative, with {ない} (nai).
+
+## Group 1: the vowel changes
+
+{行く} (iku) gives {行きます} (ikimasu) "I go" and {行かない} (ikanai) "I do not go". The final u becomes i before {ます} and a before {ない}. In verbs ending in {う}, the negative has a w: {言わない} (iwanai) "I do not say".
+
+## Group 2: {る} (ru) drops
+
+{食べる} (taberu) gives {食べます} (tabemasu) and {食べない} (tabenai). So do {見る} (miru) and {信じる} (shinjiru).
+
+## Two irregular verbs
+
+{する} (suru) gives {します} (shimasu) and {しない} (shinai). {来る} (kuru) gives {来ます} (kimasu) and {来ない} (konai): the kanji is the same, the reading changes.
+
+## Be careful with {る} (ru)
+
+Some verbs in {る} belong to group 1: {知る} (shiru) gives {知ります} (shirimasu) and {知らない} (shiranai).
+
+## The polite negative
+
+{ます} becomes {ません} (masen): {知りません} (shirimasen) "I do not know".
+>
+<es
+En la forma de diccionario el verbo termina en sonido de u. A partir de ella se hacen la forma cortés, con {ます} (masu), y la negativa, con {ない} (nai).
+
+## Grupo 1: la vocal cambia
+
+{行く} (iku) da {行きます} (ikimasu) «voy» y {行かない} (ikanai) «no voy». La u final pasa a i antes de {ます} y a a antes de {ない}. En los verbos en {う}, la negativa tiene w: {言わない} (iwanai) «no digo».
+
+## Grupo 2: cae la {る} (ru)
+
+{食べる} (taberu) da {食べます} (tabemasu) y {食べない} (tabenai). Así también {見る} (miru) y {信じる} (shinjiru).
+
+## Dos irregulares
+
+{する} (suru) da {します} (shimasu) y {しない} (shinai). {来る} (kuru) da {来ます} (kimasu) y {来ない} (konai): el kanji es el mismo, la lectura cambia.
+
+## Cuidado con la {る} (ru)
+
+Algunos verbos en {る} son del grupo 1: {知る} (shiru) da {知ります} (shirimasu) y {知らない} (shiranai).
+
+## La negativa cortés
+
+{ます} pasa a {ません} (masen): {知りません} (shirimasen) «no sé».
+>
+v 行きます=行く: ikimasu, vou, vai (educado) | ikimasu, go, goes (polite) | ikimasu, voy, va (cortés)
+v 食べます=食べる: tabemasu, como, come (educado) | tabemasu, eat, eats (polite) | tabemasu, como, come (cortés)
+v 知りません=知る: shirimasen, não sei | shirimasen, I do not know | shirimasen, no sé
+v 読む: yomu, ler | yomu, to read | yomu, leer
+v 飲む: nomu, beber | nomu, to drink | nomu, beber
+v 死ぬ: shinu, morrer | shinu, to die | shinu, morir
+v 帰る: kaeru, voltar para casa (grupo 1) | kaeru, to go back home (group 1) | kaeru, volver a casa (grupo 1)
+v 入る: hairu, entrar (grupo 1) | hairu, to enter (group 1) | hairu, entrar (grupo 1)
+r Grupo 1: u vira i + {ます} (masu), a + {ない} (nai). | Group 1: u becomes i + {ます} (masu), a + {ない} (nai). | Grupo 1: u pasa a i + {ます} (masu), a + {ない} (nai).
+r Grupo 2: tire {る} (ru) e junte {ます} (masu) ou {ない} (nai). | Group 2: drop {る} (ru) and add {ます} (masu) or {ない} (nai). | Grupo 2: quita {る} (ru) y añade {ます} (masu) o {ない} (nai).
+r Irregulares: {する} (suru) e {来る} (kuru). | Irregular: {する} (suru) and {来る} (kuru). | Irregulares: {する} (suru) y {来る} (kuru).
+n O caso de {ある} (aru) | The case of {ある} (aru) | El caso de {ある} (aru) :: {ある} (aru) faz {あります} (arimasu), mas a negativa é só {ない} (nai): {水がない} (mizu ga nai) «não há água». | {ある} (aru) gives {あります} (arimasu), but its negative is just {ない} (nai): {水がない} (mizu ga nai) "there is no water". | {ある} (aru) da {あります} (arimasu), pero su negativa es solo {ない} (nai): {水がない} (mizu ga nai) «no hay agua».
+x わたしは知りません [JHN.9.25] :: Watashi wa shirimasen. :: Eu não sei. | I do not know. | Yo no sé.
+x いつまでも死なない [JHN.11.26] :: Itsu made mo shinanai. :: Nunca morre. | Never dies. | No muere jamás.
+x 神を知らない [1JN.4.8] :: Kami o shiranai. :: Não conhece a Deus. | Does not know God. | No conoce a Dios.
+t Três formas de cada verbo | Three forms of each verb | Tres formas de cada verbo
+h Dicionário | Dictionary | Diccionario || Educada | Polite | Cortés || Negativa simples | Plain negative | Negativa simple || Sentido | Meaning | Sentido
+- 行く (iku) || 行きます (ikimasu) || 行かない (ikanai) || ir | to go | ir
+- 言う (iu) || 言います (iimasu) || 言わない (iwanai) || dizer | to say | decir
+- 読む (yomu) || 読みます (yomimasu) || 読まない (yomanai) || ler | to read | leer
+- 知る (shiru) || 知ります (shirimasu) || 知らない (shiranai) || saber | to know | saber
+- 食べる (taberu) || 食べます (tabemasu) || 食べない (tabenai) || comer | to eat | comer
+- する (suru) || します (shimasu) || しない (shinai) || fazer | to do | hacer
+- 来る (kuru) || 来ます (kimasu) || 来ない (konai) || vir | to come | venir
+? A forma educada de {信じる} (shinjiru), do grupo 2, é: | The polite form of {信じる} (shinjiru), group 2, is: | La forma cortés de {信じる} (shinjiru), del grupo 2, es: :: 信じます (shinjimasu) ;; 信じります (shinjirimasu) ;; 信じるます (shinjirumasu) :: No grupo 2 o {る} (ru) cai antes de {ます} (masu). | In group 2 {る} (ru) drops before {ます} (masu). | En el grupo 2 la {る} (ru) cae antes de {ます} (masu).
+_ Ponha {行く} (iku) «ir» na forma educada, afirmativa, tudo em hiragana: ___ | Put {行く} (iku) "to go" in the polite form, affirmative, all in hiragana: ___ | Pon {行く} (iku) «ir» en la forma cortés, afirmativa, todo en hiragana: ___ :: いきます ;; 行きます :: No grupo 1 o u vira i. | In group 1 the u becomes i. | En el grupo 1 la u pasa a i. :: {く} (ku) vira {き} (ki) e entra {ます} (masu): {行きます} (ikimasu). | {く} (ku) becomes {き} (ki) and {ます} (masu) is added: {行きます} (ikimasu). | {く} (ku) pasa a {き} (ki) y entra {ます} (masu): {行きます} (ikimasu).
+? A negativa simples de {知る} (shiru), do grupo 1, é: | The plain negative of {知る} (shiru), group 1, is: | La negativa simple de {知る} (shiru), del grupo 1, es: :: 知らない (shiranai) ;; 知ない (shinai) ;; 知りない (shirinai) :: No grupo 1 a vogal vira a antes de {ない} (nai): {る} (ru) passa a {ら} (ra). | In group 1 the vowel becomes a before {ない} (nai): {る} (ru) turns into {ら} (ra). | En el grupo 1 la vocal pasa a a antes de {ない} (nai): {る} (ru) se vuelve {ら} (ra).
+& Ligue o verbo à sua forma educada. | Match the verb with its polite form. | Une el verbo con su forma cortés. :: 読む (yomu) = 読みます (yomimasu) ;; 来る (kuru) = 来ます (kimasu) ;; する (suru) = します (shimasu) ;; 見る (miru) = 見ます (mimasu) :: {読む} é do grupo 1, {見る} do grupo 2, e os outros dois são irregulares. | {読む} is group 1, {見る} is group 2, and the other two are irregular. | {読む} es del grupo 1, {見る} del grupo 2, y los otros dos son irregulares.
+
+# Passado e não passado | Past and non-past | Pasado y no pasado
+~ 来る (kuru), 来た (kita), 来ました (kimashita)
+@ verbo
+% JHN.1.1, MRK.1.15, REV.22.20
+<pt
+O verbo japonês tem duas formas básicas de tempo: uma para o que já passou e outra para o resto.
+
+## O não passado
+
+{来る} (kuru) é «vem» ou «virá»; o contexto decide. Palavras como {今日} (kyō) «hoje» e {明日} (ashita) «amanhã» ajudam.
+
+## O passado em {た} (ta)
+
+No grupo 2 e nos irregulares basta trocar o fim por {た} (ta): {食べた} (tabeta) «comeu», {した} (shita) «fez», {来た} (kita) «veio».
+
+No grupo 1 o som se ajusta: {言う} (iu) faz {言った} (itta), {読む} (yomu) faz {読んだ} (yonda), {書く} (kaku) faz {書いた} (kaita). A tabela mostra cada caso. {行く} (iku) foge à regra: {行った} (itta).
+
+## O passado educado
+
+{ます} (masu) vira {ました} (mashita): {来ました} (kimashita). A negativa é {ませんでした} (masen deshita).
+
+## Era
+
+{である} (de aru) faz {であった} (de atta) «era»; {です} (desu) faz {でした} (deshita).
+
+## O que se espera
+
+As Bíblias juntam {であろう} (de arō) para o que se espera: {見るであろう} (miru de arō) «verá».
+>
+<en
+A Japanese verb has two basic time forms: one for what is past and one for everything else.
+
+## The non-past
+
+{来る} (kuru) is "comes" or "will come"; the context decides. Words such as {今日} (kyō) "today" and {明日} (ashita) "tomorrow" help.
+
+## The past in {た} (ta)
+
+In group 2 and in the irregular verbs you just change the end to {た} (ta): {食べた} (tabeta) "ate", {した} (shita) "did", {来た} (kita) "came".
+
+In group 1 the sound adjusts: {言う} (iu) gives {言った} (itta), {読む} (yomu) gives {読んだ} (yonda), {書く} (kaku) gives {書いた} (kaita). The table shows each case. {行く} (iku) breaks the rule: {行った} (itta).
+
+## The polite past
+
+{ます} (masu) becomes {ました} (mashita): {来ました} (kimashita). The negative is {ませんでした} (masen deshita).
+
+## Was
+
+{である} (de aru) gives {であった} (de atta) "was"; {です} (desu) gives {でした} (deshita).
+
+## What is expected
+
+Bibles add {であろう} (de arō) for what is expected: {見るであろう} (miru de arō) "will see".
+>
+<es
+El verbo japonés tiene dos formas básicas de tiempo: una para lo que ya pasó y otra para el resto.
+
+## El no pasado
+
+{来る} (kuru) es «viene» o «vendrá»; el contexto decide. Palabras como {今日} (kyō) «hoy» y {明日} (ashita) «mañana» ayudan.
+
+## El pasado en {た} (ta)
+
+En el grupo 2 y en los irregulares basta cambiar el final por {た} (ta): {食べた} (tabeta) «comió», {した} (shita) «hizo», {来た} (kita) «vino».
+
+En el grupo 1 el sonido se ajusta: {言う} (iu) da {言った} (itta), {読む} (yomu) da {読んだ} (yonda), {書く} (kaku) da {書いた} (kaita). La tabla muestra cada caso. {行く} (iku) rompe la regla: {行った} (itta).
+
+## El pasado cortés
+
+{ます} (masu) pasa a {ました} (mashita): {来ました} (kimashita). La negativa es {ませんでした} (masen deshita).
+
+## Era
+
+{である} (de aru) da {であった} (de atta) «era»; {です} (desu) da {でした} (deshita).
+
+## Lo que se espera
+
+Las Biblias añaden {であろう} (de arō) para lo que se espera: {見るであろう} (miru de arō) «verá».
+>
+v 来た=来る: kita, veio | kita, came | kita, vino
+v 言った=言う: itta, disse | itta, said | itta, dijo
+v 書く: kaku, escrever | kaku, to write | kaku, escribir
+v 待つ: matsu, esperar | matsu, to wait | matsu, esperar
+v 今日: kyō, hoje | kyō, today | kyō, hoy
+v 昨日: kinō, ontem | kinō, yesterday | kinō, ayer
+v 明日: ashita, amanhã | ashita, tomorrow | ashita, mañana
+v 時: toki, tempo, momento | toki, time, moment | toki, tiempo, momento
+v すぐに: sugu ni, logo | sugu ni, soon, at once | sugu ni, pronto
+r O não passado serve para presente e futuro. | The non-past serves for present and future. | El no pasado sirve para presente y futuro.
+r Passado simples: {た} (ta) ou {だ} (da). Educado: {ました} (mashita). | Plain past: {た} (ta) or {だ} (da). Polite: {ました} (mashita). | Pasado simple: {た} (ta) o {だ} (da). Cortés: {ました} (mashita).
+r {行く} (iku) faz {行った} (itta), fora da regra. | {行く} (iku) gives {行った} (itta), outside the rule. | {行く} (iku) da {行った} (itta), fuera de la regla.
+n A negativa no passado | The negative in the past | La negativa en pasado :: {ない} (nai) faz {なかった} (nakatta): {食べなかった} (tabenakatta) «não comeu». | {ない} (nai) gives {なかった} (nakatta): {食べなかった} (tabenakatta) "did not eat". | {ない} (nai) da {なかった} (nakatta): {食べなかった} (tabenakatta) «no comió».
+x 言は神であった [JHN.1.1] :: Kotoba wa Kami de atta. :: A Palavra era Deus. | The Word was God. | La Palabra era Dios.
+x 時は満ちた、神の国は近づいた [MRK.1.15] :: Toki wa michita, Kami no kuni wa chikazuita. :: O tempo se cumpriu, o reino de Deus se aproximou. | The time is fulfilled, the kingdom of God has come near. | El tiempo se cumplió, el reino de Dios se acercó.
+x わたしはすぐに来る [REV.22.20] :: Watashi wa sugu ni kuru. :: Eu venho logo. | I am coming soon. | Yo vengo pronto.
+t O passado do grupo 1 | The past of group 1 | El pasado del grupo 1
+h Final | Ending | Final || Passado | Past | Pasado || Exemplo | Example | Ejemplo
+- う, つ, る (u, tsu, ru) || った (tta) || 待つ (matsu), 待った (matta)
+- む, ぶ, ぬ (mu, bu, nu) || んだ (nda) || 読む (yomu), 読んだ (yonda)
+- く (ku) || いた (ita) || 書く (kaku), 書いた (kaita)
+- ぐ (gu) || いだ (ida) || 泳ぐ (oyogu), 泳いだ (oyoida)
+- す (su) || した (shita) || 話す (hanasu), 話した (hanashita)
+? {明日来る} (ashita kuru) quer dizer: | {明日来る} (ashita kuru) means: | {明日来る} (ashita kuru) quiere decir: :: vem amanhã | comes tomorrow | viene mañana ;; veio ontem | came yesterday | vino ayer ;; não vem amanhã | does not come tomorrow | no viene mañana :: O não passado serve também para o futuro, e {明日} (ashita) é «amanhã». | The non-past also serves for the future, and {明日} (ashita) is "tomorrow". | El no pasado sirve también para el futuro, y {明日} (ashita) es «mañana».
+_ Ponha {食べる} (taberu) «comer» no passado simples, tudo em hiragana: ___ | Put {食べる} (taberu) "to eat" in the plain past, all in hiragana: ___ | Pon {食べる} (taberu) «comer» en el pasado simple, todo en hiragana: ___ :: たべた ;; 食べた :: É do grupo 2: o {る} (ru) cai. | It is group 2: {る} (ru) drops. | Es del grupo 2: la {る} (ru) cae. :: No grupo 2 troca-se {る} (ru) por {た} (ta): {食べた} (tabeta). | In group 2 {る} (ru) is replaced by {た} (ta): {食べた} (tabeta). | En el grupo 2 se cambia {る} (ru) por {た} (ta): {食べた} (tabeta).
+? O passado de {読む} (yomu) «ler» é: | The past of {読む} (yomu) "to read" is: | El pasado de {読む} (yomu) «leer» es: :: 読んだ (yonda) ;; 読った (yotta) ;; 読いた (yoita) :: Verbos em {む} (mu), {ぶ} (bu) e {ぬ} (nu) fazem {んだ} (nda). | Verbs in {む} (mu), {ぶ} (bu) and {ぬ} (nu) take {んだ} (nda). | Los verbos en {む} (mu), {ぶ} (bu) y {ぬ} (nu) hacen {んだ} (nda).
+& Ligue o verbo ao seu passado. | Match the verb with its past. | Une el verbo con su pasado. :: 書く (kaku) = 書いた (kaita) ;; 待つ (matsu) = 待った (matta) ;; 話す (hanasu) = 話した (hanashita) ;; 死ぬ (shinu) = 死んだ (shinda) :: Cada final do grupo 1 tem o seu ajuste de som. | Each ending of group 1 has its own sound change. | Cada final del grupo 1 tiene su ajuste de sonido.
+
+# A ordem da frase | Word order | El orden de la frase
+~ 神はその光を見た (Kami wa sono hikari o mita)
+@ sint
+% GEN.1.1, JHN.10.11
+<pt
+Em português a ordem comum é sujeito, verbo, objeto. No japonês o verbo fica por último: sujeito, objeto, verbo.
+
+## Um exemplo
+
+{イエスは弟子を見た} (Iesu wa deshi o mita) é, peça por peça, «Jesus / o discípulo / viu».
+
+## As partículas seguram a frase
+
+Cada nome leva atrás uma partícula que diz o seu papel. {は} (wa) mostra de quem se fala, {を} (o) mostra o que recebe a ação, {に} (ni) mostra a quem ou aonde. Por isso os nomes podem trocar de lugar sem mudar o papel. O verbo continua no fim.
+
+## A quem e o quê
+
+Em geral, quem recebe vem antes da coisa: {イエスは弟子にパンを与えた} (Iesu wa deshi ni pan o ataeta) «Jesus deu pão ao discípulo».
+
+## Quando e onde
+
+O tempo costuma vir cedo na frase: {今日、イエスは町に来た} (kyō, Iesu wa machi ni kita) «hoje Jesus veio à cidade».
+
+## O detalhe vem antes
+
+Tudo o que descreve um nome fica diante dele: {神の子} (Kami no ko) «filho de Deus», {この人} (kono hito) «esta pessoa».
+
+## Como ler
+
+Ache o verbo no fim, depois volte e veja a partícula de cada nome.
+>
+<en
+In English the usual order is subject, verb, object. In Japanese the verb comes last: subject, object, verb.
+
+## An example
+
+{イエスは弟子を見た} (Iesu wa deshi o mita) is, piece by piece, "Jesus / the disciple / saw".
+
+## Particles hold the sentence together
+
+Each noun has a particle behind it that tells its role. {は} (wa) shows whom we are talking about, {を} (o) shows what receives the action, {に} (ni) shows to whom or where to. That is why nouns can change places without changing roles. The verb stays at the end.
+
+## To whom and what
+
+Usually the receiver comes before the thing: {イエスは弟子にパンを与えた} (Iesu wa deshi ni pan o ataeta) "Jesus gave bread to the disciple".
+
+## When and where
+
+Time usually comes early in the sentence: {今日、イエスは町に来た} (kyō, Iesu wa machi ni kita) "today Jesus came to the town".
+
+## Details come first
+
+Everything that describes a noun stands in front of it: {神の子} (Kami no ko) "child of God", {この人} (kono hito) "this person".
+
+## How to read
+
+Find the verb at the end, then go back and look at the particle of each noun.
+>
+<es
+En español el orden común es sujeto, verbo, objeto. En japonés el verbo va al final: sujeto, objeto, verbo.
+
+## Un ejemplo
+
+{イエスは弟子を見た} (Iesu wa deshi o mita) es, pieza por pieza, «Jesús / al discípulo / vio».
+
+## Las partículas sostienen la frase
+
+Cada nombre lleva detrás una partícula que dice su papel. {は} (wa) muestra de quién se habla, {を} (o) muestra lo que recibe la acción, {に} (ni) muestra a quién o adónde. Por eso los nombres pueden cambiar de lugar sin cambiar de papel. El verbo sigue al final.
+
+## A quién y qué
+
+En general, quien recibe va antes de la cosa: {イエスは弟子にパンを与えた} (Iesu wa deshi ni pan o ataeta) «Jesús dio pan al discípulo».
+
+## Cuándo y dónde
+
+El tiempo suele ir pronto en la frase: {今日、イエスは町に来た} (kyō, Iesu wa machi ni kita) «hoy Jesús vino a la ciudad».
+
+## El detalle va antes
+
+Todo lo que describe un nombre va delante de él: {神の子} (Kami no ko) «hijo de Dios», {この人} (kono hito) «esta persona».
+
+## Cómo leer
+
+Busca el verbo al final, después vuelve y mira la partícula de cada nombre.
+>
+v 与える: ataeru, dar | ataeru, to give | ataeru, dar
+v 創造する: sōzō suru, criar | sōzō suru, to create | sōzō suru, crear
+v 天: ten, céu | ten, heaven | ten, cielo
+v 地: chi, terra | chi, earth | chi, tierra
+v 羊: hitsuji, ovelha | hitsuji, sheep | hitsuji, oveja
+v 家: ie, casa | ie, house | ie, casa
+v 父: chichi, pai | chichi, father | chichi, padre
+v 捨てる: suteru, deixar, entregar | suteru, to give up, to lay down | suteru, dejar, entregar
+r O verbo fecha a frase. | The verb closes the sentence. | El verbo cierra la frase.
+r A partícula vem depois do nome e diz o papel dele. | The particle comes after the noun and tells its role. | La partícula va después del nombre y dice su papel.
+r O que descreve vem antes do que é descrito. | What describes comes before what is described. | Lo que describe va antes de lo descrito.
+n Honra no verbo | Honor in the verb | Honra en el verbo :: Em Gênesis 1:1 o verbo é {創造された} (sōzō sareta) «criou», e não apenas {創造した} (sōzō shita). A forma com {された} (sareta) mostra respeito por Deus. | In Genesis 1:1 the verb is {創造された} (sōzō sareta) "created", not just {創造した} (sōzō shita). The form with {された} (sareta) shows respect for God. | En Génesis 1:1 el verbo es {創造された} (sōzō sareta) «creó», y no solo {創造した} (sōzō shita). La forma con {された} (sareta) muestra respeto por Dios.
+x はじめに神は天と地とを創造された [GEN.1.1] :: Hajime ni Kami wa ten to chi to o sōzō sareta. :: No princípio Deus criou o céu e a terra. | In the beginning God created heaven and earth. | En el principio Dios creó el cielo y la tierra.
+x よい羊飼は、羊のために命を捨てる [JHN.10.11] :: Yoi hitsujikai wa, hitsuji no tame ni inochi o suteru. :: O bom pastor dá a vida pelas ovelhas. | The good shepherd lays down his life for the sheep. | El buen pastor da la vida por las ovejas.
+x 父は子供に本を与えた。 :: Chichi wa kodomo ni hon o ataeta. :: O pai deu um livro ao filho. | The father gave the child a book. | El padre dio un libro al niño.
+t Peça por peça | Piece by piece | Pieza por pieza
+h Peça | Piece | Pieza || Leitura | Reading | Lectura || Papel | Role | Papel
+- イエスは || Iesu wa || de quem se fala | whom we talk about | de quién se habla
+- 弟子に || deshi ni || a quem | to whom | a quién
+- パンを || pan o || o que é dado | what is given | lo que se da
+- 与えた || ataeta || verbo: deu | verb: gave | verbo: dio
+? Como se diz «Jesus viu o discípulo»? | How do you say "Jesus saw the disciple"? | ¿Cómo se dice «Jesús vio al discípulo»? :: イエスは弟子を見た (Iesu wa deshi o mita) ;; 弟子はイエスを見た (deshi wa Iesu o mita) ;; イエスは見た弟子を (Iesu wa mita deshi o) :: Quem é visto leva {を} (o), e o verbo fica no fim. A opção com {弟子は} (deshi wa) diz que o discípulo viu Jesus. | The one who is seen takes {を} (o), and the verb goes at the end. The option with {弟子は} (deshi wa) says that the disciple saw Jesus. | Quien es visto lleva {を} (o), y el verbo va al final. La opción con {弟子は} (deshi wa) dice que el discípulo vio a Jesús.
+_ «Comer pão»: {パン} (pan) ___ {食べる} (taberu). Uma letra de hiragana. | "To eat bread": {パン} (pan) ___ {食べる} (taberu). One hiragana letter. | «Comer pan»: {パン} (pan) ___ {食べる} (taberu). Una letra de hiragana. :: を :: Marca o que recebe a ação. | It marks what receives the action. | Marca lo que recibe la acción. :: O pão recebe a ação de comer, por isso leva {を} (o). | The bread receives the action of eating, so it takes {を} (o). | El pan recibe la acción de comer, por eso lleva {を} (o).
+? Em {父は弟子に水を与えた} (chichi wa deshi ni mizu o ataeta), quem recebe a água? | In {父は弟子に水を与えた} (chichi wa deshi ni mizu o ataeta), who receives the water? | En {父は弟子に水を与えた} (chichi wa deshi ni mizu o ataeta), ¿quién recibe el agua? :: o discípulo | the disciple | el discípulo ;; o pai | the father | el padre ;; ninguém | nobody | nadie :: {に} (ni) marca a pessoa a quem algo é dado. | {に} (ni) marks the person to whom something is given. | {に} (ni) marca a la persona a quien se da algo.
+& Ligue a partícula ao papel. | Match the particle with its role. | Une la partícula con su papel. :: は (wa) = de quem se fala | whom we talk about | de quién se habla ;; を (o) = o que recebe a ação | what receives the action | lo que recibe la acción ;; に (ni) = a quem se dá | to whom it is given | a quién se da ;; の (no) = o dono | the owner | el dueño :: A partícula vem logo depois do nome a que se refere. | The particle comes right after the noun it belongs to. | La partícula va justo después del nombre al que se refiere.

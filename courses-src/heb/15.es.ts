@@ -3,189 +3,61 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 15,
   title: T('Los participios'),
-  subtitle: T('כֹּתֵב, כָּתוּב — quién escribe, lo que está escrito'),
-  section: T('Formas no finitas y guturales'),
-  body: C(`## Dos voces, dos estados
+  subtitle: T('כֹּתֵב, כָּתוּב'),
+  section: T('Otras formas del verbo y guturales'),
+  bibleRef: ['PSA.1.6', 'PSA.118.26', 'EXO.13.21', 'GEN.4.9'],
+  body: C(`El participio es mitad verbo y mitad nombre. No marca persona, solo género y número, como un adjetivo.
 
-El participio hebreo tiene dos formas principales (Gesenius §37):
+## El activo
 
-**Activo** ({קֹטֵל}, {כּוֹתֵב}): describe una acción en curso. {כֹּתֵב} «escribiendo» · {שֹׁמֵר} «guardando» · {אֹהֵב} «amando» · {יֹשֵׁב} «habitando» · {בֹּרֵחַ} «huyendo» (¡con pataj furtivo!).
+En el Qal, la primera vocal es «o»: {כֹּתֵב} (kotev) «escribiendo, que escribe». El femenino suele ser {כֹּתֶבֶת} (kotevet), y los plurales son {כֹּתְבִים} (kotevim) y {כֹּתְבוֹת} (kotevot).
 
-**Estativo/pasivo** ({קָטוּל}, {כָּתוּב}): describe un estado resultante. {כָּתוּב} «escrito» · {שָׁבוּר} «roto» · {בָּרוּךְ} «bendito» · {אָרוּר} «maldito».
+## El pasivo
 
-La diferencia se ve en la práctica: {הַבַּיִת כָּתוּב} es «la casa **está** escrita»; {הַבַּיִת כּוֹתֵב} es «la casa **está siendo** escrita».
+{כָּתוּב} (katuv) «escrito», femenino {כְּתוּבָה} (ketuva). De él viene la costumbre de citar: «está escrito».
 
-## El participio como sustantivo
+## El tiempo viene del contexto
 
-Con el artículo {הַ}, el participio se convierte en nombre de grupo: {הַשֹּׁפְטִים} «los jueces» · {הַכֹּהֲנִים} «los sacerdotes» · {הַנְּבִיאִים} «los profetas». Son los tres liderazgos de Israel.
+El participio muestra algo en curso. Hay que decir quién actúa: {אֲנִי הֹלֵךְ} (ani holekh) «yo estoy yendo», «yo iba». También puede indicar lo que está por ocurrir.
 
-Con las preposiciones {ב} y {ל}, el participio se vuelve **transitivo** y significa «el que es objeto de…»: {בָּרוּךְ} + {ב} = «bendecido en» (o «por quien es bendecido»); {שֹׁמֵר} + {ל} = «guardado por», el mismo sentido que el piel {שֹׁמֵר}.
+## Como nombre
 
-Sin artículo y sin preposición, el participio funciona como modificador: {בֵּית חֶסֶד} «casa de {חֶסֶד}».
+Con frecuencia nombra a quien hace: {שֹׁמֵר} (shomer) «guardia, guardián», {רֹעֶה} (roʿe) «pastor». Con artículo equivale a «el que»: {הַבָּא} (habba) «el que viene».
 
-## Participio = presente sin pronombre
+## En los otros moldes
 
-En hebreo, el participio con pronombre es el presente: {אֲנִי כֹּתֵב} «estoy escribiendo». Pero al contrario que el griego, el hebreo prefiere el **wayyiqtol** para el pasado narrativo y el **participio** para el estado: {הָאָרֶץ טוֹבָה} «la tierra es buena» se lee con naturalidad; {הָאָרֶץ הָיְתָה טוֹבָה} suena forzado.
-
-## Formas arameas
-
-Daniel, Esdras y las dos Crónicas usan **arameo**, la lengua hermana del hebreo, y allí el participio es el verbo principal: {מַלְכָּה} «reina» (3.ª m. sing.), {מַלְכְּתָה} «ella reina», {קָדוּשׁ} «santo» como adjetivo. Por eso el participio arameo {שָׁמַיִן} «exaltado» (Dn 2.34) significa literalmente «el que fue levantado»: un participio, no un pretérito.
-
-El participio hebreo conserva Rastros de ese origen: {הִנְנִי} «he aquí» es {הִנֵּה} «he aquí» + {־ִי}; y el pronombre {הוֹא} «él» viene de un participio arameo que significa «el que es».
-
-## Participios con sufijo
-
-Los participios reciben sufijos pronominales (cap. 8): {בָּרוּךְ אַתָּה} «bendito tú» (Sal 103.1), {שָׁמוּרִי} «guárdame». En {עִם־יְהוָה} el sustantivo {עִם} precede al participio arameo {יְהוָה} «el que está con»: literalmente «el que está con YHWH» = «compañero de Dios».
-
-## Dos bendiciones para memorizar
-
-{bְּרָכוּ יְהוָה} «bendito sea el SEÑOR» (Sal 103.1) y {בָּרוּךְ אַתָּה יְהוָה} «bendito tú, SEÑOR». Toda la liturgia judía empieza así, con un participio pasivo. El punto de partida de la adoración hebrea es un estado, no una acción.`),
+Piel, Pual, Hifil, Hofal e Hitpael ponen {מ} delante: {מְדַבֵּר} (medabber) «hablando», {מְבָרֵךְ} (mevarekh) «bendiciendo», {מַשְׁלִיךְ} (mashlikh) «lanzando».`),
   vocab: [
-    V('כֹּתֵב', 'כתב', 'escribiendo'),
-    V('כָּתוּב', 'כתב', 'escrito'),
-    V('אֹהֵב', 'אהב', 'amando'),
-    V('בָּרוּךְ', 'ברך', 'bendito'),
-    V('אָרוּר', 'אָרור', 'maldito'),
-    V('שֹׁמֵר', 'שׁמר', 'guardando'),
-    V('הַנְּבִיאִים', 'נָבִיא', 'los profetas'),
-    V('הִנְנִי', 'הִנֵּה', 'he aquí estoy'),
-    V('מַלְכָּה', 'מלך', 'reina (part. arameo)'),
-    V('בּוֹרֵחַ', 'ברח', 'huyendo'),
-    V('שֹׁמֵעַ', 'שׁמע', 'oyendo'),
-    V('קֹרֵא', 'קרא', 'llamando, leyendo'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Completa la bendición: «___ אַתָּה יְהוָה» (bendito tú).'),
-    answer: 'בָּרוּךְ',
-    hint: T('Participio pasivo de «bendecir», de la raíz {ברך}.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál es el participio estativo (estado) de {כתב}?'),
-      options: [T('כֹּתֵב'), T('כָּתוּב'), T('יִכְתֹּב'), T('לִכְתֹּב')],
-      answer: 1,
-      hint: T('El estativo usa el patrón {קָטוּל}: {ָ} en la raíz y {וּ} en el sufijo.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el participio con su tipo.'),
-      pairs: [
-        { a: '{שֹׁמֵר}', b: T('activo') },
-        { a: '{שָׁמוּר}', b: T('estativo') },
-        { a: '{בֹּרֵךְ}', b: T('activo') },
-        { a: '{בָּרוּךְ}', b: T('estativo') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('En {הַנְּבִיאִים} «los profetas», ¿qué hizo el sustantivo?'),
-      options: [
-        T('Perdió el artículo'),
-        T('Tomó el artículo y se convirtió en nombre de grupo'),
-        T('Entró en constructo'),
-        T('Se convirtió en verbo'),
-      ],
-      answer: 1,
-      hint: T('Regla §2: {הַ} + participio = sustantivo de grupo.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En {נֶאֱמַנְתָּה לְיוֹסֵף}, ¿qué hace {ל} con el participio {נֶאֱמַנְתָּה}?'),
-      options: [
-        T('Lo vuelve transitivo: «confiado a»'),
-        T('Marca el plural'),
-        T('Indica tiempo futuro'),
-        T('Sustituye al artículo'),
-      ],
-      answer: 0,
-      hint: T('Regla §3: {ל} + participio = «guardado por», como el piel.'),
-    },
+    V('כֹּתֵב', 'כָּתַב', 'que escribe'),
+    V('כָּתוּב', 'כָּתוּב', 'escrito'),
+    V('שֹׁמֵר', 'שֹׁמֵר', 'guardián, que guarda'),
+    V('יוֹשֵׁב', 'יָשַׁב', 'sentado, habitante'),
+    V('אֹיֵב', 'אֹיֵב', 'enemigo'),
+    V('בָּרוּךְ', 'בָּרוּךְ', 'bendito'),
+    V('מְדַבֵּר', 'דִּבֶּר', 'que habla'),
+    V('דֶּרֶךְ', 'דֶּרֶךְ', 'camino'),
+    V('רָשָׁע', 'רָשָׁע', 'impío, malvado'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El participio activo ({כּוֹתֵב}) indica acción en curso; el participio estativo ({כָּתוּב}) indica un estado resultante.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Con {הַ} el participio se convierte en sustantivo de grupo: {הַשֹּׁפְטִים} «los jueces».'),
-    },
-    {
-      n: '3',
-      text: T(
-        'Con {ב} o {ל} el participio es transitivo: {שֹׁמֵר} + {ל} = «guardado por», como el piel {שֹׁמֵר}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Participio + pronombre es el presente ({אֲנִי כֹּתֵב}); para el estado, el hebreo prefiere el participio, no un verbo ({הָאָרֶץ טוֹבָה}).',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'En arameo (Daniel, Esdras, 2 Cr) el participio es el verbo principal: {מַלְכָּה} «reina».',
-      ),
-    },
+    { n: '1', text: T('Participio activo del Qal: vocal «o» después de la primera letra.') },
+    { n: '2', text: T('Participio pasivo del Qal: {־ָ־} y {־וּ־}, como {כָּתוּב}.') },
+    { n: '3', text: T('Artículo + participio = «el que».') },
   ],
   notes: [
-    {
-      label: T('Exégesis:'),
-      text: T(
-        'La elección entre participio y verbo cambia el sentido de toda la cláusula. En {הָאָרֶץ טוֹבָה} «la tierra es buena», el participio describe un estado permanente; en {הָאָרֶץ הָיְתָה טוֹבָה} el verbo describe un suceso. En Ezequiel 33.32 Dios se queja de que el pueblo «lee» ({קֹרֵא}) y «ama escuchar» ({שֹׁמֵעַ}) las palabras del profeta, y es precisamente un participio lo que describe su costumbre.',
-      ),
-    },
-    {
-      label: T('Dato curioso:'),
-      text: T(
-        'Las dos lenguas hermanas se reparten las tareas en la Biblia: el hebreo cuenta narrativas con verbos (wayyiqtol), el arameo las cuenta con participios. Daniel cambia de lengua según el interlocutor: arameo con el rey, hebreo con los judíos. Es un diálogo escrito dentro del propio texto, y solo Daniel y Esdras conservan esa conversación.',
-      ),
-    },
+    { label: T('Bendito y que bendice'), text: T('{בָּרוּךְ} (barukh) «bendito» es participio pasivo del Qal. El verbo «bendecir», en cambio, es Piel: {בֵּרַךְ} (berakh), y «que bendice» es {מְבָרֵךְ}.') },
   ],
   examples: [
-    { text: '{כֹּתֵב}', gloss: T('escribiendo — participio activo (raíz {כתב})') },
-    { text: '{כָּתוּב}', gloss: T('escrito — participio estativo') },
-    { text: '{בָּרוּךְ}', gloss: T('bendito — estativo de {ברך}') },
-    { text: '{אָרוּר}', gloss: T('maldito — lo opuesto a {בָּרוּךְ}') },
-    { text: '{אֹהֵב}', gloss: T('amando — participio activo') },
-    { text: '{הַנְּבִיאִים}', gloss: T('los profetas — {נָבִיא} + {הַ} (adjetivo sustantivado)') },
-    { text: '{הִנְנִי}', gloss: T('he aquí estoy — {הִנֵּה} + {־ִי}') },
-    { text: '{בָּרוּךְ אַתָּה יְהוָה}', gloss: T('bendito tú, SEÑOR (Sal 103.1)') },
-    { text: '{מַלְכָּה}', gloss: T('reina — participio arameo (Dn 2.37)') },
-    { text: '{שָׁמַיִן}', gloss: T('exaltado — arameo: «el que fue levantado»') },
-    { text: '{עִם־יְהוָה}', gloss: T('compañero de Dios — {עִם} + participio arameo') },
-    { text: '{בֹּרֵחַ}', gloss: T('huyendo — activo con pataj furtivo') },
+    { text: 'כִּי־יוֹדֵעַ יְהוָה דֶּרֶךְ צַדִּיקִים', translit: 'ki yodeaʿ Adonai derekh tsaddiqim', gloss: T('Porque el Señor conoce el camino de los justos.') },
+    { text: 'בָּרוּךְ הַבָּא בְּשֵׁם יְהוָה', translit: 'barukh habba beshem Adonai', gloss: T('Bendito el que viene en el nombre del Señor.') },
+    { text: 'וַיהוָה הֹלֵךְ לִפְנֵיהֶם', translit: 'vadonai holekh lifnehem', gloss: T('Y el Señor iba delante de ellos.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Participio activo y participio estativo'),
-      head: [T('Raíz'), T('Activo (acción)'), T('Estativo (estado)'), T('Glosa')],
-      rows: [
-        ['{כתב}', '{כֹּתֵב}', '{כָּתוּב}', T('escribiendo / escrito')],
-        ['{שׁמר}', '{שֹׁמֵר}', '{שָׁמוּר}', T('guardando / guardado')],
-        ['{אהב}', '{אֹהֵב}', '{אָהוּב}', T('amando / amado')],
-        ['{ישׁב}', '{יֹשֵׁב}', '{יָשֵׁב}', T('habitando / habitado')],
-        ['{ברך}', '{בֹּרֵךְ}', '{בָּרוּךְ}', T('bendiciendo / bendito')],
-        ['{רחץ}', '{רֹחֵץ}', '{רָחוּץ}', T('lavando / lavado')],
-        ['{שמם}', '{שֹׁמֵעַ}', '{שָׁמוּעַ}', T('oyendo / oído')],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — El participio con artículo y con preposición'),
-      head: [T('Construcción'), T('Ejemplo'), T('Glosa')],
-      rows: [
-        [T('Artículo {הַ} = grupo'), '{הַנְּבִיאִים}', T('los profetas')],
-        [T('Sin artículo = modificador'), '{בֵּית חֶסֶד}', T('casa de bondad')],
-        [T('{ב} = «bendecido en»'), '{בָּרוּךְ בַּמּוֹסֵד}', T('bendecido en el consejo')],
-        [T('{ל} = «guardado por»'), '{נֶאֱמַנְתָּה לְיוֹסֵף}', T('confiado a José')],
-        [T('Pronombre + participio = presente'), '{אֲנִי כֹּתֵב}', T('estoy escribiendo')],
-      ],
-    },
+    { caption: T('Los participios del Qal'), head: [T('Forma'), T('Activo'), T('Pasivo')], rows: [['masc. sing.', 'כֹּתֵב', 'כָּתוּב'], ['fem. sing.', 'כֹּתֶבֶת', 'כְּתוּבָה'], ['masc. pl.', 'כֹּתְבִים', 'כְּתוּבִים'], ['fem. pl.', 'כֹּתְבוֹת', 'כְּתוּבוֹת']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué quiere decir {הַבָּא}?'), options: [T('el que viene'), T('él vendrá'), T('¡ven!')], answer: 0, explanation: T('Artículo más participio se traduce por «el que».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe el participio pasivo de {כָּתַב}: ___ «escrito».'), answer: ['כָּתוּב', 'כָּתֻב'], hint: T('Entre las dos últimas letras entra la vocal «u».'), explanation: T('El pasivo del Qal tiene «a» y después «u»: katuv.') },
+    { kind: 'choose', prompt: T('{אֹיֵב} (oyev) «enemigo» tiene la forma de:'), options: [T('un participio activo del Qal'), T('un participio pasivo del Qal'), T('un qatal')], answer: 0, explanation: T('Las vocales son «o» y «e», como en {כֹּתֵב}: «el que odia».') },
+    { kind: 'match', prompt: T('Une el participio con su sentido.'), pairs: [{ a: 'שֹׁמֵר', b: T('que guarda') }, { a: 'כֹּתֵב', b: T('que escribe') }, { a: 'מְדַבֵּר', b: T('que habla') }, { a: 'בָּרוּךְ', b: T('bendito') }], answer: [0, 1, 2, 3], explanation: T('{מְ} delante marca el Piel; «a» y «u» marcan el pasivo.') },
   ],
 };

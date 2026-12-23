@@ -2,210 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 18,
-  title: T('Preposiciones y partículas'),
-  subtitle: T('בְּ, כְּ, לְ — las tres letras que se pegan a la palabra'),
+  title: T('Las preposiciones'),
+  subtitle: T('בַּבַּיִת, לַמֶּלֶךְ, מֵאֶרֶץ'),
   section: T('Preposiciones, comparación, preguntas y tiempo'),
-  body: C(`## Preposiciones inseparables (Gesenius §102)
+  bibleRef: ['GEN.2.2', 'GEN.12.4', 'PSA.121.7', 'PSA.136.1'],
+  body: C(`Tres preposiciones tienen una sola letra y se pegan a la palabra siguiente: {בְּ} (be) «en, con», {כְּ} (ke) «como», {לְ} (le) «a, para».
 
-Tres preposiciones hebreas se escriben como una sola letra pegada a la palabra: {ב} «en, con, por», {כ} «como, conforme a», {ל} «a, para, de».
+## Con el artículo
 
-{בְּרֵאשִׁית} «en el principio» · {בְּךָ} «en ti» · {בְּיוֹם} «en el día» · {בְּתוֹרָה} «en la ley»
+Cuando la palabra tiene artículo, su {ה} desaparece y la preposición se queda con la vocal: {בְּ} + {הַבַּיִת} da {בַּבַּיִת} (babbayit) «en la casa». Del mismo modo, {לַמֶּלֶךְ} (lammelekh) «al rey». Sin artículo, {לְמֶלֶךְ} (lemelekh) es «a un rey».
 
-{כְּצֵל} «como una sombra» (Sal 144.4: {יָמָיו כְּצֵל עוֹבֵר} «sus días son como sombra pasajera») · {כְּהָאָדָם} «según el hombre» · {כִּנְסָת} «según la asamblea»
+## Ante sheva
 
-{לַיהוָה} «al SEÑOR» · {לִי} «a mí» · {לְעוֹלָם} «para siempre» · {לַאֲבֹתֵינוּ} «a nuestros padres»
+Dos letras seguidas con sheva no comienzan palabra, por eso la primera recibe «i»: {בִּדְבַר} (bidvar) «por la palabra de».
 
-La señal de que una {ב} o una {ל} es preposición es el **dageš fuerte** en la palabra siguiente: {ב} + {רֵאשִׁית} → {בְּרֵאשִׁית}, con {ר} fuerte. Si la palabra siguiente empieza por gutural, el dageš se convierte en {ָ}: {ב} + {אָרֶץ} → {בָּאָרֶץ}.
+## «De», «desde»
 
-## Preposiciones separadas
+{מִן} (min) puede quedar separada, pero muchas veces se pega y la {נ} se funde en la letra siguiente: {מִכָּל} (mikkol) «de todo». Ante gutural, la vocal se alarga: {מֵאֶרֶץ} (meerets) «de la tierra».
 
-Las demás funcionan como palabras independientes: {מִן} «de, desde» · {עַל} «sobre, contra» · {אֶל} «a (personas)» · {עִם} «con» · {תַּחַת} «bajo» · {בֵּין} «entre» · {לִפְנֵי} «antes de, delante de» · {אַחֲרֵי} «después de, detrás de» · {עַד} «hasta» · {כְּדֵי} «según» · {בְּלִי} «sin» · {סָבִיב} «alrededor de».
+## Las que quedan aparte
 
-Fíjate en algunos contrastes de golpe: {מִמִּצְרַיִם} «de Egipto» (de + lugar) · {עַל־הָאָרֶץ} «sobre la tierra» · {אֶל־מֹשֶׁה} «a Moisés» (a + persona) · {עִמָּנוּ אֵל} «con nosotros está Dios» (Is 8.10, lo que los teólogos llaman «Emanuel») · {בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ} «entre la luz y las tinieblas» (Gn 1.4).
-
-## Preposiciones «rellenas»
-
-Cuando una preposición se une a {ה}, forma una palabra nueva: {מֵהָרָשַׁת} «con prisa» (de {מִן} + {הָרָשַׁת}) · {בַּהֲלָכָה} «hacia allá» · {כַּהֲלָכָה} «conforme» · {לַהֲלָכָה} «a lo largo». Son pocos casos, pero explican palabras muy comunes.
-
-## El alcance de {ב}
-
-La preposición {ב} cubre tres funciones que el portugués y el español reparten entre varias palabras:
-
-**Lugar**: {בַּבַּיִת} «en la casa», {בַּבָּקֶר} «por la mañana»
-**Instrumento**: {בְּחָרֶב} «con la espada» (1 Co 11.25) · {בְּאַמָּה} «con fe»
-**Medio o causa**: {בְּדֶרֶךְ חַיִּים} «por el camino de la vida»
-
-Por eso una sola palabra hebrea aparece donde el portugués escribe tres: «en», «con», «por». Si traduces mecánicamente, elige el sentido que piden el verbo y el contexto.
-
-## Conectivos: {כִּי} y {וְ}
-
-{כִּי} es el conectivo más versátil: significa «que», «porque», «cuando», «si» y «sí». En Génesis 1 aparece en {כִּי־טוֹב} «porque era bueno» y en {כִּי־רָאָה} «y vio». Ojo: {כִּי} con {ְ} es conjunción, mientras que {כ} con {ַ} es preposición: una letra de diferencia, una función de diferencia.
-
-{וְ} (con šewa) es el «y» de coordinación. {וַ} con {ַ} y dageš es el wayyiqtol del capítulo 10. La diferencia es un acento.
-
-## El alcance de {ל}
-
-{ל} introduce finalidad, dirección, posesión y duración: {לִשְׁמֹר} «para guardar» (infinitivo), {לַיהוָה} «al SEÑOR» (dirección), {לְרוּחַ} «al espíritu» (destino), {לְעוֹלָם} «para siempre» (duración), {לִמְנוֹת} «para contar».
-
-En {חַסְדּוֹ לְעוֹלָם} «su amor [dura] para siempre» (Sal 136, 26 veces), {ל} marca duración; en {לִי} «para mí» marca posesor; en {לָבוֹא} «para venir» marca finalidad. El contexto resuelve.
-
-## Un mapa para no perderse
-
-Si dudas entre {ב} y {כ}, pregunta: ¿«en» o «como»? Entre {ב} y {ל}: ¿«dentro de» o «a»? Entre {ב} y {מִן}: ¿«en» o «de»?
-
-{בְּרֵאשִׁית} es «en» el principio, no «del» principio: por eso {בְּרֵאשִׁית} se traduce «en el principio» y {מִרֵאשִׁית} «desde el principio».
-
-Si la {ל} va pegada y el sustantivo siguiente está en constructo, probablemente tienes posesión; si va separada y el sustantivo lleva artículo, probablemente tienes dirección.`),
+{אֶל} (el) «hacia», {עַל} (ʿal) «sobre», {עִם} (ʿim) «con», {תַּחַת} (taḥat) «debajo de, en lugar de», {אַחֲרֵי} (aḥare) «después de», {לִפְנֵי} (lifne) «delante de», {בֵּין} (ben) «entre». También reciben sufijos: {עָלַי} (ʿalay) «sobre mí», {אַחֲרָיו} (aḥarav) «después de él».`),
   vocab: [
-    V('בְּרֵאשִׁית', 'רֵאשִׁית', 'en el principio'),
-    V('בְּךָ', 'בְּ', 'en ti'),
-    V('כְּצֵל', 'צֵל', 'como una sombra'),
-    V('לְעוֹלָם', 'עוֹלָם', 'para siempre'),
-    V('מִמִּצְרַיִם', 'מִצְרַיִם', 'de Egipto'),
-    V('כִּי', 'כִּי', 'que, porque, cuando'),
+    V('בְּ', 'בְּ', 'en, con, por'),
+    V('לְ', 'לְ', 'a, para'),
+    V('מִן', 'מִן', 'de, desde'),
+    V('אֶל', 'אֶל', 'hacia, a'),
+    V('עִם', 'עִם', 'con'),
+    V('תַּחַת', 'תַּחַת', 'debajo de, en lugar de'),
+    V('אַחֲרֵי', 'אַחֲרֵי', 'después de, detrás de'),
+    V('לִפְנֵי', 'לִפְנֵי', 'delante de, antes de'),
     V('בֵּין', 'בֵּין', 'entre'),
-    V('עִמָּנוּ', 'עִם', 'con nosotros'),
-    V('עַל', 'עַל', 'sobre'),
-    V('אֶל', 'אֶל', 'a (persona)'),
-    V('תַּחַת', 'תַּחַת', 'bajo'),
-    V('עַד', 'עַד', 'hasta'),
-    V('מֵהָרָשַׁת', 'מִן', 'con prisa'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué significa «לְעוֹלָם» en el Sal 136?'),
-    options: [T('Para siempre (¡26 veces!)'), T('Nunca'), T('Ayer'), T('Mañana')],
-    answer: 0,
-    hint: T('{ל} indica duración, y {עוֹלָם} es el sustantivo «mundo».'),
-  },
-  exercises: [
-    {
-      kind: 'match',
-      prompt: T('Relaciona la preposición con su sentido.'),
-      pairs: [
-        { a: '{בְּרֵאשִׁית}', b: T('en, dentro') },
-        { a: '{כְּצֵל}', b: T('como, según') },
-        { a: '{לְעוֹלָם}', b: T('para, durante') },
-        { a: '{עַל}', b: T('sobre') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cómo sabes que la {ב} de {בְּתוֹרָה} es preposición?'),
-      options: [
-        T('Por el dageš fuerte en la {ת} siguiente'),
-        T('Porque la palabra lleva artículo'),
-        T('Porque aparece al principio de la cláusula'),
-        T('Porque lleva šewa'),
-      ],
-      answer: 0,
-      hint: T('Regla §1: preposición de una letra + dageš fuerte en la palabra siguiente.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En {כִּי־טוֹב} y {כְּצֵל}, la diferencia es:'),
-      options: [
-        T('{כִּי} es conjunción; {כ} es preposición'),
-        T('{כִּי} es preposición; {כ} es conjunción'),
-        T('Las dos son idénticas'),
-        T('{כִּי} es una partícula; {כ} es una raíz'),
-      ],
-      answer: 0,
-      hint: T('Regla §4: con šewa es conjunción, con pataj es preposición.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa con la preposición correcta: «___ מֵהָרָשַׁת» (con prisa).'),
-      answer: 'מֵהָרָשַׁת',
-      hint: T('La palabra ya está completa: la preposición {מִן} está «rellena» con {ה} dentro.'),
-    },
+    V('מָקוֹם', 'מָקוֹם', 'lugar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{ב} {כ} {ל} son preposiciones de una letra, pegadas a la palabra y con dageš fuerte en la consonante siguiente.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Ante gutural, el dageš se convierte en {ָ}: {בְּרֵאשִׁית} → {בָּאָרֶץ} «en la tierra».'),
-    },
-    {
-      n: '3',
-      text: T(
-        '{ב} significa «en», «con» y «por»: el contexto elige entre los tres ({בְּחָרֶב} «con la espada», {בְּדֶרֶךְ} «por el camino»).',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{כִּי} (con šewa) es conjunción; {כ} (con pataj) es preposición. Una letra de diferencia cambia la función.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{ל} pegada + sustantivo en constructo sugiere posesión; {ל} separada + artículo sugiere dirección: {לִי} «para mí» y {לַיהוָה} «al SEÑOR».',
-      ),
-    },
+    { n: '1', text: T('{בְּ}, {כְּ}, {לְ} absorben el artículo: {לְ} + {הַמֶּלֶךְ} da {לַמֶּלֶךְ}.') },
+    { n: '2', text: T('{מִן} pegada: dagesh en la letra siguiente, o {מֵ} ante gutural y ante {ר}.') },
+    { n: '3', text: T('Ante sheva, {בְּ}, {כְּ} y {לְ} reciben «i».') },
   ],
   notes: [
-    {
-      label: T('Exégesis:'),
-      text: T(
-        'En Gn 1.4, {בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ} repite {בֵּין} y el artículo a ambos lados: la construcción hebrea de «entre X e Y» es simétrica, mientras que el portugués y el español usan una sola preposición. Por eso las traducciones descuidadas escriben «entre la luz y entre las tinieblas». La repetición no es un error, es la manera hebrea de marcar los dos extremos.',
-      ),
-    },
-    {
-      label: T('Dato curioso:'),
-      text: T(
-        'Cada preposición separada tiene su propio caso «relleno», y esos casos sobrevivieron hasta el hebreo moderno: {כַּהֲלָכָה} «así» (de {כ} + {ה} + {הֲלָךְ}) es hoy una de las palabras más comunes del hebreo moderno. Una preposición del Tanaj se convirtió en el «como» de un escolar.',
-      ),
-    },
+    { label: T('Dos {אֵת}'), text: T('{אֵת} (et) también puede ser «con». Con sufijo los dos se distinguen: {אִתּוֹ} (itto) es «con él», y {אֹתוֹ} (oto) es «a él, lo», objeto directo.') },
   ],
   examples: [
-    { text: '{בְּרֵאשִׁית}', gloss: T('en el principio — {ב} + {רֵאשִׁית}') },
-    { text: '{בְּתוֹרָה}', gloss: T('en la ley — {ב} + {תּוֹרָה} (con dageš en {ת})') },
-    { text: '{בָּאָרֶץ}', gloss: T('en la tierra — {ב} + {א} (gutural → {ָ})') },
-    { text: '{בְּךָ}', gloss: T('en ti — preposición + sufijo (cap. 8)') },
-    { text: '{כְּצֵל}', gloss: T('como una sombra (Sal 144.4)') },
-    { text: '{כְּהָאָדָם}', gloss: T('según el hombre, como un hombre') },
-    { text: '{לַיהוָה}', gloss: T('al SEÑOR — {ל} + el nombre divino') },
-    { text: '{לְעוֹלָם}', gloss: T('para siempre — {ל} + {עוֹלָם} (Sal 136, 26x)') },
-    { text: '{מִמִּצְרַיִם}', gloss: T('de Egipto — {מִן} separada') },
-    { text: '{עַל־הָאָרֶץ}', gloss: T('sobre la tierra — {עַל} separada') },
-    { text: '{אֶל־מֹשֶׁה}', gloss: T('a Moisés — {אֶל} para personas') },
-    { text: '{עִמָּנוּ אֵל}', gloss: T('con nosotros está Dios (Is 8.10)') },
-    { text: '{בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ}', gloss: T('entre la luz y las tinieblas (Gn 1.4)') },
-    { text: '{כִּי}', gloss: T('que, porque, cuando — conjunción (con šewa)') },
-    { text: '{מֵהָרָשַׁת}', gloss: T('con prisa — {מִן} + {ה} «rellena»') },
+    { text: 'בַּיּוֹם הַשְּׁבִיעִי', translit: 'bayyom hashsheviʿi', gloss: T('En el séptimo día.') },
+    { text: 'וַיֵּלֶךְ אִתּוֹ לוֹט', translit: 'vayyelekh itto lot', gloss: T('Y Lot fue con él.') },
+    { text: 'יְהוָה יִשְׁמָרְךָ מִכָּל־רָע', translit: 'Adonai yishmorkha mikkol raʿ', gloss: T('El Señor te guardará de todo mal.') },
+    { text: 'הוֹדוּ לַיהוָה כִּי־טוֹב', translit: 'hodu ladonai ki tov', gloss: T('Dad gracias al Señor, porque él es bueno.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Las tres inseparables y sus sentidos'),
-      head: [T('Preposición'), T('Sentido 1'), T('Sentido 2'), T('Sentido 3')],
-      rows: [
-        ['{בְּ}', T('en, dentro de'), T('con (instrumento)'), T('por (medio)')],
-        ['{כְּ}', T('como'), T('según'), T('conforme a')],
-        ['{לְ}', T('para (finalidad)'), T('a, de (dirección, posesión)'), T('durante')],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Separadas, con ejemplos'),
-      head: [T('Palabra'), T('Glosa'), T('Ejemplo')],
-      rows: [
-        ['{מִן}', T('de, desde'), '{מִמִּצְרַיִם}'],
-        ['{עַל}', T('sobre, contra'), '{עַל־הָאָרֶץ}'],
-        ['{אֶל}', T('a (personas)'), '{אֶל־מֹשֶׁה}'],
-        ['{עִם}', T('con'), '{עִמָּנוּ אֵל}'],
-        ['{תַּחַת}', T('bajo'), '{תַּחַת שָׁמַיִם}'],
-        ['{בֵּין}', T('entre'), '{בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ}'],
-        ['{עַד}', T('hasta'), '{עַד־הַיּוֹם}'],
-        ['{בְּלִי}', T('sin'), '{בְּלִי־דָבָר}'],
-        ['{סָבִיב}', T('alrededor de'), '{סָבִיב הַשָּׂדֶה}'],
-      ],
-    },
+    { caption: T('Con artículo y sin artículo'), head: [T('Preposición'), T('Sin artículo'), T('Con artículo')], rows: [['בְּ', 'בְּבַיִת', 'בַּבַּיִת'], ['כְּ', 'כְּמֶלֶךְ', 'כַּמֶּלֶךְ'], ['לְ', 'לְמֶלֶךְ', 'לַמֶּלֶךְ'], ['לְ + א', 'לְאִישׁ', 'לָאִישׁ']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué quiere decir {בַּבַּיִת}?'), options: [T('en la casa'), T('en una casa'), T('desde la casa')], answer: 0, explanation: T('La «a» y el dagesh muestran que el artículo está ahí dentro.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Une {לְ} y {הַמֶּלֶךְ}: ___ «al rey».'), answer: 'לַמֶּלֶךְ', hint: T('La {ה} del artículo desaparece.'), explanation: T('{לְ} toma la vocal del artículo, y el dagesh queda en la {מ}.') },
+    { kind: 'choose', prompt: T('¿En cuál de estas palabras está {מִן}?'), options: [T('מֵאֶרֶץ'), T('מֶלֶךְ'), T('מָקוֹם')], answer: 0, explanation: T('Es «de la tierra»: ante {א}, la {נ} no puede duplicar la letra y la vocal pasa a {מֵ}.') },
+    { kind: 'match', prompt: T('Une la preposición con su sentido.'), pairs: [{ a: 'תַּחַת', b: T('debajo de') }, { a: 'אַחֲרֵי', b: T('después de') }, { a: 'לִפְנֵי', b: T('delante de') }, { a: 'בֵּין', b: T('entre') }], answer: [0, 1, 2, 3], explanation: T('{לִפְנֵי} contiene {פָּנִים} «rostro»: «al rostro de», es decir, delante.') },
   ],
 };

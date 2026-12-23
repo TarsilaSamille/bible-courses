@@ -2,222 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  section: T('Verb'),
-  title: T('The verb and its two forms: the ending and the -{ru}'),
-  subtitle: T(
-    'The Japanese verb inflects at the tip and has neither person, nor number, nor gender — which is why this lesson is short and the inflection is everything',
-  ),
-  body: C(`
-## The verb inflects at the tip
+  title: T('Verb groups and the ます (masu) form'),
+  subtitle: T('行く (iku), 行きます (ikimasu), 行かない (ikanai)'),
+  section: T('The verb'),
+  bibleRef: ['JHN.9.25', 'JHN.11.26', '1JN.4.8'],
+  body: C(`In the dictionary form the verb ends in a u sound. From it you make the polite form, with {ます} (masu), and the negative, with {ない} (nai).
 
-The Japanese verb does not inflect by person or by number. "I eat" and "we eat" are the same word: **there is no plural, nothing agrees with the subject, nothing changes with "I" or "you"**. What changes is the tip of the word. That is why the inflection is always at the end and never at the beginning, and why it is written in kana even when the rest of the verb is kanji.
+## Group 1: the vowel changes
 
-The verb {naru} "to be, to become" is not one word: it is {nar}, the root meaning "to become", plus the particle {u}. It is that {u} which inflects. The same holds throughout the language. Beginners get it wrong because they look for the inflection at the start of the word; it is in the last sound, and that one sound carries all the information.
+{行く} (iku) gives {行きます} (ikimasu) "I go" and {行かない} (ikanai) "I do not go". The final u becomes i before {ます} and a before {ない}. In verbs ending in {う}, the negative has a w: {言わない} (iwanai) "I do not say".
 
-## Two groups, one ending each
+## Group 2: {る} (ru) drops
 
-Japanese verbs split into two groups, and the difference between them is one letter at the end.
+{食べる} (taberu) gives {食べます} (tabemasu) and {食べない} (tabenai). So do {見る} (miru) and {信じる} (shinjiru).
 
-The **godan** verb ends in {u} and inflects the last syllable of its root. {taberu} "to eat" becomes *tabe-*, {hanasu} "to speak" becomes *hanashi-*, {shinu} "to die" becomes *shini-*, {kaku} "to write" becomes *kaki-*. Notice that the vowel before the {u} lengthens too: *hanasu* → *hanashimasu*, {shinu} → *shinimasu*. The verb swallows particles the way a river swallows a bank.
+## Two irregular verbs
 
-The **ichidan** verb ends in {ru} and inflects by dropping that {ru}. {miru} "to see" becomes *mi-*, {neru} "to sleep" becomes *ne-*, {iru} "to be" becomes *i-*. These have only a single {ru}, and it is the ending: that is why they are called "little ru" verbs. The trick that saves you from ever getting it wrong fits in your pocket: **drop the {ru} and see whether what is left makes sense in the present**. From {miru} you get *mi*, a whole verb, and that is ichidan. From {taberu} you get *tabe*, which means nothing on its own, and from {hanasu} you get *hana*, which means "flower" and so misleads you: that is godan. When the {ru} falls and a real word is left, it is ichidan; when a fragment is left, it is godan.
+{する} (suru) gives {します} (shimasu) and {しない} (shinai). {来る} (kuru) gives {来ます} (kimasu) and {来ない} (konai): the kanji is the same, the reading changes.
 
-Two verbs escape all of this. Suru "to do" inflects all by itself: *shita*, *shite*, *shite wa ikenai*. Kuru "to come" replaces its whole root: {kuru} becomes *kita*, *kite*, and the negative becomes *kuranai*. These are the only two among the most common verbs in the language, which is why they are the two everybody memorises in the first week.
+## Be careful with {る} (ru)
 
-## Negation: the "not" comes after
+Some verbs in {る} belong to group 1: {知る} (shiru) gives {知ります} (shirimasu) and {知らない} (shiranai).
 
-Japanese does the opposite of Portuguese, and it needs saying twice because it is error number one. In Portuguese the "not" comes before: "não como". In Japanese the "not" comes after, stuck to the verb in the form {aru}: {naru} + {nai} = *naranai*, "it is not", "it does not become".
+## The polite negative
 
-And here is the detail almost nobody expects: **the negative form changes the root of the verb**. {naru} becomes *naranai*, and the present-ending vowel does not survive: what is left is *naran-* + *ai*. The same happens to {kuru}, which becomes *kuranai*. That is why the {ru} of an ichidan verb and the {u} of a godan verb behave differently in the negative, even when the letter is the same.
-
-There is one exception worth knowing because it appears constantly. The ending {masu} is the polite form, and *narimasu* is the formal "to be". Its negative is not *masenai*: it is *imasen*. The polite drops a whole register instead of becoming a formal negative. *Narimasen desu* is the courteous "it is not" of everyday speech, and the difference is real, not stylistic.
-
-## Plain, polite, and honourable
-
-The verb has two registers you will be choosing all the time. The plain form is the verb with nothing added: {naru}, {taberu}, *shita*. The polite form adds {masu}, and the verb *desu* enters as the sentence ending: *narimasu desu*. You use the polite form with strangers; extended narrative uses the plain form almost always. The Japanese Bible is a narrative text, and that is why its verbs appear in the plain form. Reading "in the beginning was the Word" as *genki desu* means reading the translation with the wrong grammar.
-
-Above both sits the honorific, which is treating the other person as higher: *itashimasu*, "to do" with reverence. It does not appear in biblical writing, but it is the register of letters and of prayer.
-
-What the Japanese verb does not have also counts: no gender, no person, no number, and no tense of its own. Real tense comes from particles, *ta*, *te*, *maeni*, *mashita*. A form like *suru*, "to do", says nothing about when or by whom.
-
-## The verb of John 1:1
-
-The first verse of John is the best example of all of this. "In the beginning was the Word" is *hazimeni kotoba ga atta*: the verb is {aru} "to exist, to be there", and the inflection is the past one, *atta*. It is the verb of existence, not of action: the Word does not do something, the Word is there. And it is the most important verb in the whole chapter, because the other verbs in John are actions of Jesus, while the verse that opens the book has no action in it at all, it has presence. Anyone who has learned to read {aru} at the start of the Bible has read the right verse.
-`),
+{ます} becomes {ません} (masen): {知りません} (shirimasen) "I do not know".`),
   vocab: [
-    V('naru', 'なる', 'to be; to become (naru)'),
-    V('nar', 'なる', 'root of "to become" (nar)'),
-    V('taberu', '食べる', 'to eat (taberu)'),
-    V('hanasu', '話す', 'to speak; to speak to (hanasu)'),
-    V('shinu', '死ぬ', 'to die (shinu)'),
-    V('kaku', '書く', 'to write (kaku)'),
-    V('miru', '見る', 'to see; to look (miru)'),
-    V('neru', '寝る', 'to sleep (neru)'),
-    V('iru', 'いる', 'to be; to stay (iru)'),
-    V('ikiru', '生きる', 'to live (ikiru)'),
-    V('kuru', '来る', 'to come (kuru)'),
-    V('suru', 'する', 'to do (suru)'),
-    V('aru', 'ある', 'to be; to exist; to be there (aru)'),
-    V('naranai', 'ならない', 'not to be; not to become (naranai)'),
-    V('kuranai', '来ない', 'not to come (kuranai)'),
-    V('nai', 'ない', 'negation: the ending that comes after the verb (nai)'),
-    V('masu', 'ます', 'polite ending (masu)'),
-    V('u', 'う', 'the /u ending of a godan verb (u)'),
-    V('ru', 'る', 'the /ru ending of an ichidan verb (ru)'),
+    V('行きます', '行く', 'ikimasu, go, goes (polite)'),
+    V('食べます', '食べる', 'tabemasu, eat, eats (polite)'),
+    V('知りません', '知る', 'shirimasen, I do not know'),
+    V('読む', '読む', 'yomu, to read'),
+    V('飲む', '飲む', 'nomu, to drink'),
+    V('死ぬ', '死ぬ', 'shinu, to die'),
+    V('帰る', '帰る', 'kaeru, to go back home (group 1)'),
+    V('入る', '入る', 'hairu, to enter (group 1)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The verb inflects at the tip: {naru} is {nar} plus the particle {u}, and it is that {u} which inflects.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Godan ends in {u} and inflects the last syllable of the root ({taberu} becomes *tabe-*, {hanasu} becomes *hanashi-*); ichidan ends in {ru} and inflects by dropping that {ru} ({miru} becomes *mi-*).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Pocket trick: drop the {ru}. If what is left is a real word, it is ichidan; if a fragment is left, it is godan.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Negation comes after the verb, with {aru}: {naru} becomes *naranai*, {kuru} becomes *kuranai*. The polite ending {masu} has its own negative, *imasen*.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'The verb has no gender, no person, no number and no tense of its own: tense comes from the particles.',
-      ),
-    },
+    { n: '1', text: T('Group 1: u becomes i + {ます} (masu), a + {ない} (nai).') },
+    { n: '2', text: T('Group 2: drop {る} (ru) and add {ます} (masu) or {ない} (nai).') },
+    { n: '3', text: T('Irregular: {する} (suru) and {来る} (kuru).') },
   ],
   notes: [
-    {
-      label: T('The -ru trick'),
-      text: T(
-        'It is worth more than any conjugation table. {miru} → *mi*, a verb on its own: ichidan. {taberu} → *tabe*, which is nothing: godan. The only risk is a word that happens to exist, like *hana*, "flower", which comes out of {hanasu}; there the real inflection settles it.',
-      ),
-    },
-    {
-      label: T('Why this lesson is short'),
-      text: T(
-        'Because there is no person or number to mark, a single line of inflection settles the whole verb. The Japanese inflection table has very few forms, and what makes the text vary is the particle that follows — the subject of lesson 8.',
-      ),
-    },
+    { label: T('The case of {ある} (aru)'), text: T('{ある} (aru) gives {あります} (arimasu), but its negative is just {ない} (nai): {水がない} (mizu ga nai) "there is no water".') },
   ],
   examples: [
-    {
-      text: '言葉があった',
-      gloss: T('hazimeni kotoba ga atta — in the beginning the Word was there (the Word *was*)'),
-    },
-    {
-      text: 'パンを食べます',
-      gloss: T('pan o tabemasu — I eat bread (plain root plus the polite {masu}, ichidan)'),
-    },
-    {
-      text: '紙を書きました',
-      gloss: T('kami o kakimashita — I wrote on paper (plain, past, godan)'),
-    },
-    {
-      text: '先生が来ません',
-      gloss: T('sensei ga kimasen — the teacher does not come ({kuru} plus the negative *imasen*)'),
-    },
-    { text: 'お書きになりました', gloss: T('okakini narimashita — you wrote it (honorific)') },
+    { text: 'わたしは知りません', translit: 'Watashi wa shirimasen.', gloss: T('I do not know.') },
+    { text: 'いつまでも死なない', translit: 'Itsu made mo shinanai.', gloss: T('Never dies.') },
+    { text: '神を知らない', translit: 'Kami o shiranai.', gloss: T('Does not know God.') },
   ],
   tables: [
-    {
-      caption: T('The two endings, side by side'),
-      head: [T('Group'), T('Ends in'), T('How it inflects'), T('Example')],
-      rows: [
-        [T('godan'), T('{u}'), T('the last syllable of the root changes'), T('{taberu} → *tabe-*')],
-        [T('godan'), T('{u}'), T('the vowel lengthens too'), T('{hanasu} → *hanashi-*')],
-        [T('godan'), T('{u}'), T('the vowel lengthens too'), T('{kaku} → *kaki-*')],
-        [T('ichidan'), T('{ru}'), T('drop the {ru} and you are done'), T('{miru} → *mi-*')],
-        [T('ichidan'), T('{ru}'), T('drop the {ru} and you are done'), T('{neru} → *ne-*')],
-      ],
-    },
-    {
-      caption: T('The ones that obey no rule'),
-      head: [T('Verb'), T('Past'), T('Negative'), T('What happens')],
-      rows: [
-        [
-          T('{suru}'),
-          T('*shita*'),
-          T('*shinai*'),
-          T('inflects all by itself: *shite*, *shite wa ikenai*'),
-        ],
-        [T('{kuru}'), T('*kita*'), T('*kuranai*'), T('replaces its whole root, negative included')],
-        [
-          T('{ikiru}'),
-          T('*ikita*'),
-          T('*ikinai*'),
-          T('ends in {ru} but inflects as godan: *iki-*'),
-        ],
-        [
-          T('{aru}'),
-          T('*atta*'),
-          T('*nai*'),
-          T('irregular: the {u} turns into another sound in the past'),
-        ],
-      ],
-    },
-    {
-      caption: T('Three registers, three ways to say the same thing'),
-      head: [T('Register'), T('Verb'), T('Sentence'), T('Where it is used')],
-      rows: [
-        [T('plain'), T('{naru}'), T('*naru desu*'), T('running text, such as biblical narrative')],
-        [
-          T('polite'),
-          T('*narimasu*'),
-          T('*narimasu desu*'),
-          T('ordinary speech; negative in *narimasen*'),
-        ],
-        [
-          T('honorific'),
-          T('*itashimasu*'),
-          T('*itashimasu*'),
-          T('letters, prayers, treating the other with respect'),
-        ],
-      ],
-    },
+    { caption: T('Three forms of each verb'), head: [T('Dictionary'), T('Polite'), T('Plain negative'), T('Meaning')], rows: [['行く (iku)', '行きます (ikimasu)', '行かない (ikanai)', T('to go')], ['言う (iu)', '言います (iimasu)', '言わない (iwanai)', T('to say')], ['読む (yomu)', '読みます (yomimasu)', '読まない (yomanai)', T('to read')], ['知る (shiru)', '知ります (shirimasu)', '知らない (shiranai)', T('to know')], ['食べる (taberu)', '食べます (tabemasu)', '食べない (tabenai)', T('to eat')], ['する (suru)', 'します (shimasu)', 'しない (shinai)', T('to do')], ['来る (kuru)', '来ます (kimasu)', '来ない (konai)', T('to come')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('The verb {miru} "to see" is ichidan: drop the {ru}. Which root is left?'),
-    options: [T('mi'), T('mir'), T('m'), T('miru')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('The polite form of {信じる} (shinjiru), group 2, is:'), options: [T('信じります (shinjirimasu)'), T('信じるます (shinjirumasu)'), T('信じます (shinjimasu)')], answer: 2, explanation: T('In group 2 {る} (ru) drops before {ます} (masu).') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T(
-        'Complete the negative of {naru} "to become", which changes its root and adds {aru}: nara____',
-      ),
-      answer: 'nai',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the verb to its group or irregular'),
-      pairs: [
-        { a: T('{miru}'), b: T('ichidan: drops the {ru}') },
-        { a: T('{taberu}'), b: T('godan: last syllable of the root changes') },
-        { a: T('{kuru}'), b: T('irregular: the past is *kita*') },
-        { a: T('{ikiru}'), b: T('ends in {ru} but is godan') },
-        { a: T('{aru}'), b: T('verb of existence: "was", "is there"') },
-      ],
-      answer: [0, 1, 2, 3, 4],
-    },
-    {
-      kind: 'choose',
-      prompt: T('In "in the beginning WAS the Word" (John 1:1), which verb does the verse use?'),
-      options: [T('{kuru}'), T('{suru}'), T('{aru}'), T('{miru}')],
-      answer: 2,
-    },
+    { kind: 'fill', prompt: T('Put {行く} (iku) "to go" in the polite form, affirmative, all in hiragana: ___'), answer: ['いきます', '行きます'], hint: T('In group 1 the u becomes i.'), explanation: T('{く} (ku) becomes {き} (ki) and {ます} (masu) is added: {行きます} (ikimasu).') },
+    { kind: 'choose', prompt: T('The plain negative of {知る} (shiru), group 1, is:'), options: [T('知ない (shinai)'), T('知りない (shirinai)'), T('知らない (shiranai)')], answer: 2, explanation: T('In group 1 the vowel becomes a before {ない} (nai): {る} (ru) turns into {ら} (ra).') },
+    { kind: 'match', prompt: T('Match the verb with its polite form.'), pairs: [{ a: '読む (yomu)', b: '読みます (yomimasu)' }, { a: '来る (kuru)', b: '来ます (kimasu)' }, { a: 'する (suru)', b: 'します (shimasu)' }, { a: '見る (miru)', b: '見ます (mimasu)' }], answer: [0, 1, 2, 3], explanation: T('{読む} is group 1, {見る} is group 2, and the other two are irregular.') },
   ],
 };

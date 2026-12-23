@@ -2,135 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
+  title: T('As três escritas'),
+  subtitle: T('神 (kami), かみ (kami), イエス (Iesu)'),
   section: T('Escrita'),
-  title: T('Kana: a escrita que se aprende num fim de semana'),
-  subtitle: T(
-    'Hiragana e katakana são o mesmo sistema em duas caligrafias, e nenhuma das duas é o japonês que se fala',
-  ),
-  body: C(`
-## Duas caligrafias, um só som
+  bibleRef: ['1JN.4.8', 'JHN.14.6'],
+  body: C(`O japonês mistura três escritas na mesma frase. Veja {イエスは神の子です} (Iesu wa Kami no ko desu) «Jesus é o Filho de Deus».
 
-O japonês escreve a mesma sílaba de dois jeitos. **Hiragana** {の} e **katakana** {ノ} dizem a mesma coisa; o que muda é o registro. Katakana é para palavras estrangeiras, nomes próprios e ênfase: a palavra "computador", a sigla de uma polícia estrangeira, o letreiro de uma cafeteria. Hiragana é tudo o mais, e é onde a gramática mora.
+## Quem faz o quê
 
-Uma página de japonês parece um muro de caracteres, mas não é: quase todo o texto é repetição de poucas sílabas, e as mais frequentes são uma palavra só. {の} é "de", {に} é "em", {を} marca o objeto, {は} marca o tópico. Quatro sílabas que somadas aparecem em quase toda frase que existe.
+O {katakana} escreve nomes e palavras de fora: {イエス} (Iesu) «Jesus». O {kanji} escreve ideias: {神} (kami) «Deus», {子} (ko) «filho». O {hiragana}, de traços curvos, escreve as palavrinhas de ligação e as terminações: {は} (wa), {の} (no), {です} (desu) «é».
 
-## O que a caligrafia esconde
+## Sem espaços
 
-Um kanji é uma palavra, como no mandarim, e a diferença é que aqui ele carrega a etimologia à vista. {水} é "água" e também o componente de qualquer palavra que tenha a ver com água ou com rio. Reconhecer o componente é o que faz o vocabulário crescer.
+As palavras vêm coladas. A troca de uma escrita para outra ajuda a ver onde cada palavra começa.
 
-E o kanji guarda a parte gramatical: {食} significa "comer" e vira sufixo que significa "refeição", como {朝食} "café da manhã" e {昼食} "almoço". Um leitor que conhece {食} adivinha as duas palavras.
+## Batidas
 
-## A tradução de 1987 e a pontuação
+Cada letra de {hiragana} ou {katakana} costuma valer uma batida, todas com a mesma duração. {ことば} (kotoba) «palavra» tem três: ko, to, ba.
 
-A tradução japonesa de 1987 usa kana para tudo que é gramatical e kanji para o conteúdo. Num versículo como "no princípio era o Verbo", o verbo aparece em kana porque é gramatical. Quem lê o versículo como se fosse uma foto de texto está lendo errado: o que troca de caligrafia é o que troca de função.
+## Os sons
 
-A pontuação japonesa também é outra. O japonês usa {、} e {。}, e muitos livros nem os põem. Uma linha sem ponto num texto japonês é normal, não é erro de digitação.
-`),
+As vogais são cinco: a, i, u, e, o, curtas e claras. O traço em cima marca a vogal longa, que dura duas batidas: {とお} (tō) «dez». O h é soprado, como em «hello» do inglês. O r é um toque leve, como em «caro».
+
+## O romaji
+
+A escrita com as nossas letras se chama romaji. Aqui ela vem entre parênteses, ao lado do japonês.`),
   vocab: [
-    V('no', 'の', 'de; partícula de posse (no)'),
-    V('ni', 'に', 'em; para; partícula de destino (ni)'),
-    V('wa', 'は', 'tópico; partícula que também marca contraste (wa)'),
-    V('wo', 'を', 'objeto direto (wo)'),
-    V('mizu', '水', 'água (mizu)'),
-    V('tabemono', '食べ物', 'comida (tabemono)'),
-    V('hon', '本', 'livro; também contador de objetos (hon)'),
+    V('神', '神', 'kami, Deus'),
+    V('子', '子', 'ko, filho, criança'),
+    V('人', '人', 'hito, pessoa'),
+    V('言葉', '言葉', 'kotoba, palavra'),
+    V('愛', '愛', 'ai, amor'),
+    V('道', '道', 'michi, caminho'),
+    V('光', '光', 'hikari, luz'),
+    V('命', '命', 'inochi, vida'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Hiragana e katakana dizem a mesma sílaba: a escolha é de registro, não de pronúncia.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{の} "de", {に} "em", {を} "objeto" e {は} "tópico" são quatro sílabas que aparecem em quase todo texto.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Kanji é palavra com a etimologia à vista: {水} "água" reaparece em tudo que tem água.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Kana carrega a gramática e kanji carrega o conteúdo — por isso o verbo fica em kana.',
-      ),
-    },
-    { n: '5', text: T('Romaji serve para o teclado e para listas. Ninguém lê japonês em latim.') },
+    { n: '1', text: T('{hiragana}: palavrinhas de ligação e terminações.') },
+    { n: '2', text: T('{katakana}: nomes e palavras de fora.') },
+    { n: '3', text: T('{kanji}: o núcleo de sentido de muitas palavras.') },
   ],
   notes: [
-    {
-      label: T('São três sistemas, não dois'),
-      text: T(
-        'Hiragana, katakana e kanji. Os dois primeiros são silabários; o terceiro é ideograma. Muitas palavras são os dois ao mesmo tempo: {食べ物} se escreve em kanji e se lê {tabemono}.',
-      ),
-    },
-    {
-      label: T('A partícula do tópico faz o trabalho do verbo'),
-      text: T(
-        'Em "eu como maçã", o {は} de "eu" é a partícula que vem depois do pronome. Quando aparece depois de um nome, é contraste: "quanto a ele, ele vai".',
-      ),
-    },
+    { label: T('Uma letra, dois sons'), text: T('{は} se lê ha dentro das palavras. Quando é a palavrinha que marca o assunto da frase, se lê wa: {神は} (Kami wa) «quanto a Deus».') },
   ],
   examples: [
-    { text: '水を飲む', gloss: T('mizu o nomu — bebo água') },
-    { text: '食べ物を食べる', gloss: T('tabemono o taberu — como comida') },
-    { text: 'これは本です', gloss: T('kore wa hon desu — isto é um livro') },
-    { text: '本を読む', gloss: T('hon o yomu — leio um livro') },
+    { text: '神は愛である', translit: 'Kami wa ai de aru.', gloss: T('Deus é amor.') },
+    { text: 'わたしは道であり', translit: 'Watashi wa michi de ari.', gloss: T('Eu sou o caminho.') },
+    { text: 'イエスは神の子です。', translit: 'Iesu wa Kami no ko desu.', gloss: T('Jesus é o Filho de Deus.') },
   ],
   tables: [
-    {
-      caption: T('As duas caligrafias, o mesmo som'),
-      head: [T('Caligrafia'), T('Exemplo'), T('Quando se usa')],
-      rows: [
-        [T('hiragana'), T('{の}'), T('gramática e tudo que é comum')],
-        [T('katakana'), T('{ノ}'), T('estrangeiro, nome próprio, ênfase')],
-        [T('kanji'), T('{水}'), T('o conteúdo, e a etimologia à vista')],
-      ],
-    },
-    {
-      caption: T('As quatro partículas que aparecem em tudo'),
-      head: [T('Partícula'), T('Função'), T('Exemplo')],
-      rows: [
-        [T('{は}'), T('tópico: "quanto a X"'), T('{私は} — quanto a mim')],
-        [T('{を}'), T('objeto direto'), T('{水を} — a água, como objeto')],
-        [T('{に}'), T('destino, direção, tempo'), T('{家に} — para casa')],
-        [T('{の}'), T('posse e vínculo'), T('{私の} — meu, de mim')],
-      ],
-    },
+    { caption: T('As três escritas'), head: [T('Escrita'), T('Exemplo'), T('Uso principal')], rows: [['hiragana', 'の (no), です (desu)', T('ligação e terminações')], ['katakana', 'イエス (Iesu)', T('nomes e palavras de fora')], ['kanji', '神 (kami), 子 (ko)', T('núcleo de sentido')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {水を飲む}, qual partícula marca o objeto direto?'),
-    options: [T('{は}'), T('{を}'), T('{に}'), T('{の}')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('Em {イエスは神の子です} (Iesu wa Kami no ko desu), o que está em {katakana}?'), options: [T('神 (kami)'), T('イエス (Iesu)'), T('です (desu)')], answer: 1, explanation: T('{イエス} (Iesu) é um nome vindo de fora, por isso vai em {katakana}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "bebo água" com a partícula de objeto: 水____飲む'),
-      answer: 'を',
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a partícula à função'),
-      pairs: [
-        { a: T('{を}'), b: T('objeto direto') },
-        { a: T('{は}'), b: T('tópico') },
-        { a: T('{に}'), b: T('destino ou direção') },
-        { a: T('{の}'), b: T('posse') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual caligrafia se usa para uma palavra estrangeira como "computador"?'),
-      options: [T('hiragana'), T('katakana'), T('kanji'), T('romaji')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Copie o kanji de «Deus», que se lê kami: ___'), answer: ['神', 'かみ'], hint: T('Um kanji só, a primeira palavra do vocabulário.'), explanation: T('{神} (kami) é o kanji de «Deus» nas Bíblias japonesas.') },
+    { kind: 'choose', prompt: T('Quantas batidas tem {ことば} (kotoba)?'), options: [T('2'), T('3'), T('6')], answer: 1, explanation: T('São três letras de {hiragana}: ko, to, ba.') },
+    { kind: 'match', prompt: T('Ligue o kanji ao sentido.'), pairs: [{ a: '神 (kami)', b: T('Deus') }, { a: '道 (michi)', b: T('caminho') }, { a: '光 (hikari)', b: T('luz') }, { a: '命 (inochi)', b: T('vida') }], answer: [0, 1, 2, 3], explanation: T('São quatro palavras centrais do Evangelho de João.') },
   ],
 };

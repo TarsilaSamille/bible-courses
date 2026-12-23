@@ -2,196 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  section: T('Substantivo'),
-  title: T('Contadores e a partícula {の}: a mesma palavra, quantidades diferentes'),
-  subtitle: T(
-    'O japonês obliqua o artigo e não tem plural: quem conta é um kanji com sentido literal, e quem liga um substantivo ao outro é {の}',
-  ),
-  body: C(`
-## Não existe artigo: existe contador
+  title: T('A partícula の (no) e os contadores'),
+  subtitle: T('神の子 (Kami no ko), 三人 (sannin)'),
+  section: T('O nome'),
+  bibleRef: ['JHN.6.9', 'JHN.8.12', 'LUK.15.11'],
+  body: C(`O nome japonês não tem gênero nem artigo, e em geral não muda no plural. {人} (hito) pode ser «pessoa», «a pessoa» ou «pessoas».
 
-O português obliqua o artigo. Duas coisas viram "as duas coisas"; em japonês o "as" simplesmente não está lá. Não há palavra para "o" nem para "a" no sentido definido, e o que substitui o plural é um **contador**: um kanji escolhido pelo **formato** da coisa e com um sentido literal próprio.
+## {の} (no) liga dois nomes
 
-Por isso {三本} são três livros, nomeados um a um, e não "livros" de catálogo; {二人} são duas pessoas, {六つ} são seis coisas quaisquer. Um substantivo sozinho não marca pluralidade: {本} sem contador vale um livro, ou livros, indeterminado. É o contador que decide, e cada substantivo tem o seu.
+{の} (no) funciona como «de», mas a ordem é a inversa da nossa: primeiro o dono, depois a coisa. {神の子} (Kami no ko) é «filho de Deus»; {世の光} (yo no hikari) é «luz do mundo».
 
-## Seis contadores e o sentido literal de cada um
+## Plural de pessoas
 
-{本} conta o que é comprido e comprido de lado, e a raiz do kanji é "origem", de "rolar um pergaminho": o livro japonês antigo era um rolo. {人} conta pessoas. {枚} conta o que é plano e fino, como uma folha. {匹} conta animais. {台} conta máquinas e carros. {杯} conta xícaras e copos.
+Quando é preciso, junta-se {たち} (tachi) a pessoas: {弟子たち} (deshitachi) «discípulos».
 
-Guarde o contador pelo formato, e não pela lista decorada: quem lembra que {枚} é "uma chapa lisa" nunca mais erra uma folha, e quem lembra que {台} é "uma plataforma" acerta o carro sem pensar.
+## Contar pede contador
 
-O gancho está em João 2:6, seis vasos de pedra para as purificações dos judeus, cheios de água. É contagem com contador, exata, e a estrutura é a mesma de qualquer lista de objetos do texto. Repare também no verbo do versículo, {を満たす}: ele fica em kana, porque é gramatical. A contagem e os objetos são kanji; a ação é kana.
+Para contar, o número leva um contador, uma palavrinha que diz que tipo de coisa se conta. Pessoas usam {人} (nin), com duas exceções: {一人} (hitori) «uma pessoa» e {二人} (futari) «duas pessoas». Depois vem {三人} (sannin) «três pessoas». Animais pequenos usam {匹} (hiki).
 
-## A pontual: o contador muda a palavra ou só a pronúncia
+## O contador geral
 
-A pergunta que todo iniciante faz é "onde vai o s do plural". Em japonês não há s, o plural é o contador. A pontual está em outro lugar: **o numeral muda a palavra antes de mexer no substantivo**.
+De um a nove, coisas em geral levam {つ} (tsu): {一つ} (hitotsu), {二つ} (futatsu), {三つ} (mittsu).
 
-Depois de 1, de 2 e de 3 o substantivo muda de forma: {三本} se lê *sanbon* e vale literalmente "três + livro comprido"; {二人} é *futari* e {三人} é *sannin*. Depois de 4 a escrita não muda mais: {四} continua sendo {四} e {六} continua sendo {六}. O que muda é a pronúncia, *yon*, *go*, *roku* ou até *mutsu*. O numeral {六} tem duas leituras porque o japonês antigo tinha duas séries de numerais: a curta, para datas, e a longa, para o resto. Os contadores de {匹}, {人} e {杯} seguem a curta; os outros seguem a longa.
+## Onde fica
 
-Depois do 1 a palavra também se transforma: *ippon* de livro, *ippai* de xícara, *ippiki* de animal. E "alguns" é "alguns + contador", sem numeral nenhum: {何本} são alguns livros, {何人} são algumas pessoas. Com numeral você nomeia a quantidade exata; sem numeral você diz "alguns", ou "muitos" com {多くの}.
-
-## {の}: a posse que vem antes
-
-O {の} liga dois substantivos e vale como "de". A ordem é o inverso da nossa: "o livro do professor" é {先生 + の + 本}, isto é, professor, "de", livro, porque quem possui vem primeiro.
-
-E a ordem do contador nesse trio é fixa: {本 + の + 先生}. O contador vem antes do {の}, porque é o {の} que fecha a frase nominal começada pelo contador. O iniciante acerta {先生の本} e erra quando põe a partícula primeiro: {の本先生} não existe em japonês, em nenhum registro e em nenhuma Bíblia.
-
-O lado bom é que {の} é a partícula mais frequente do japonês escrito, e quase toda linha de texto a contém. Para quem está lendo, ela é o ponto de apoio: é ela que diz de quem é cada substantivo.
-`),
+O número pode vir depois do nome: {パン五つ} (pan itsutsu) «cinco pães».`),
   vocab: [
-    V('hon', '本', 'livro; contador de objetos compridos (hon)'),
-    V('hito', '人', 'pessoa; contador de pessoas (hito)'),
-    V('mai', '枚', 'contador de folhas e de coisas planas (mai)'),
-    V('hiki', '匹', 'contador de animais (hiki)'),
-    V('dai', '台', 'contador de máquinas e carros (dai)'),
-    V('hai', '杯', 'xícara; contador de copos (hai)'),
-    V('sensei', '先生', 'professor; mestre (sensei)'),
-    V('mizu', '水', 'água (mizu)'),
-    V('ha', '葉', 'folha (ha)'),
-    V('mutsu', '六', 'seis; numeral de duas leituras, roku ou mutsu (mutsu)'),
-    V('yo', '四', 'quatro; numeral de três leituras, yon, yo ou shi (yo)'),
+    V('の', 'の', 'no, de'),
+    V('世', '世', 'yo, mundo'),
+    V('弟子', '弟子', 'deshi, discípulo'),
+    V('子供', '子供', 'kodomo, criança'),
+    V('本', '本', 'hon, livro'),
+    V('先生', '先生', 'sensei, mestre'),
+    V('一人', '一人', 'hitori, uma pessoa'),
+    V('二人', '二人', 'futari, duas pessoas'),
+    V('魚', '魚', 'sakana, peixe'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Não há artigo definido nem plural: quem marca pluralidade é o contador. Substantivo sem contador é singular ou indeterminado.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'O numeral vem antes do contador e o contador vem antes do substantivo: {三本} é "três" + contador + "livro".',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Depois de 1, 2 e 3 o substantivo muda de forma; de 4 em diante muda a pronúncia e a escrita fica igual.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Com {の}, o contador vem antes da partícula: {本 + の + 先生} é "o livro do professor". {の本先生} não existe.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '"Alguns" é "alguns + contador" sem numeral — {何本}, {何人}; "muitos" é {多くの} + substantivo.',
-      ),
-    },
+    { n: '1', text: T('Dono + {の} (no) + coisa: {神の子} (Kami no ko).') },
+    { n: '2', text: T('O nome em geral não muda no plural.') },
+    { n: '3', text: T('Para contar: número + contador.') },
   ],
   notes: [
-    {
-      label: T('{の} é o ponto de apoio de quem lê'),
-      text: T(
-        'É a partícula mais frequente do japonês escrito: quase toda linha de texto a contém. Quem reconhece {の} já sabe de quem é cada substantivo, mesmo sem entender o resto.',
-      ),
-    },
-    {
-      label: T('O erro clássico é a posição do {の}'),
-      text: T(
-        'O contador abre a frase nominal e o {の} a fecha. Por isso o iniciante escreve corretamente {先生の本} e escreve {の本先生} quando tenta ser meticuloso com o "de".',
-      ),
-    },
+    { label: T('O som do contador muda'), text: T('{匹} (hiki) se adapta ao número: {一匹} (ippiki), {二匹} (nihiki), {三匹} (sanbiki). Aprenda o par inteiro.') },
   ],
   examples: [
-    { text: '三本の本を読む', gloss: T('sanbon no hon o yomu — leio três livros') },
-    { text: '二人の先生', gloss: T('futari no sensei — dois professores') },
-    {
-      text: '水の甕が六つある',
-      gloss: T('mizu no kame ga mutsu aru — há seis vasos de água (João 2:6)'),
-    },
-    { text: '葉が五つ', gloss: T('ha ga itsutsu — cinco folhas') },
-    {
-      text: '車があります',
-      gloss: T('kuruma ga arimasu — há um carro (sem contador: singular ou indeterminado)'),
-    },
+    { text: 'パン五つと、さかな二ひき', translit: 'Pan itsutsu to, sakana nihiki.', gloss: T('Cinco pães e dois peixes.') },
+    { text: 'わたしは世の光である', translit: 'Watashi wa yo no hikari de aru.', gloss: T('Eu sou a luz do mundo.') },
+    { text: '先生の本', translit: 'Sensei no hon.', gloss: T('O livro do mestre.') },
   ],
   tables: [
-    {
-      caption: T('Os contadores mais usados e o que cada um conta'),
-      head: [T('Contador'), T('Leitura usual'), T('O que conta'), T('Exemplo')],
-      rows: [
-        [
-          T('{本}'),
-          T('hon'),
-          T('livros e objetos compridos e compridos de lado'),
-          T('{三本} — três livros'),
-        ],
-        [T('{人}'), T('hito'), T('pessoas'), T('{二人} — duas pessoas')],
-        [T('{枚}'), T('mai'), T('folhas e coisas planas e finas'), T('{五枚} — cinco folhas')],
-        [T('{匹}'), T('hiki'), T('animais'), T('{二匹} — dois animais')],
-        [T('{台}'), T('dai'), T('máquinas, carros, aparelhos'), T('{三台} — três carros')],
-        [T('{杯}'), T('hai'), T('xícaras e copos'), T('{二杯} — duas xícaras')],
-      ],
-    },
-    {
-      caption: T('Contador + {の} + substantivo: a ordem não muda'),
-      head: [T('Construção'), T('O que se diz')],
-      rows: [
-        [T('{本 + の + 先生}'), T('o livro do professor — o contador vem antes do {の}')],
-        [T('{三本の + 先生}'), T('as três pessoas do caso, os três professores')],
-        [T('{の本先生}'), T('não existe: o {の} antes do contador é o erro do iniciante')],
-      ],
-    },
-    {
-      caption: T('Quando o substantivo muda de forma e quando muda só a leitura'),
-      head: [T('Numeral'), T('O que muda'), T('Exemplo')],
-      rows: [
-        [
-          T('1, 2, 3'),
-          T('o substantivo muda de forma'),
-          T('{三本} *sanbon*, {二人} *futari*, {三人} *sannin*'),
-        ],
-        [
-          T('4 ou mais'),
-          T('muda só a pronúncia; a escrita fica'),
-          T('{四} *yon*, {五} *go*, {六} *roku* ou *mutsu*'),
-        ],
-        [
-          T('depois do 1'),
-          T('o substantivo também ganha forma própria'),
-          T('*ippon*, *ippai*, *ippiki*'),
-        ],
-      ],
-    },
+    { caption: T('Contar pessoas, coisas e animais'), head: [T('Número'), T('Pessoas'), T('Coisas'), T('Animais pequenos')], rows: [['1', '一人 (hitori)', '一つ (hitotsu)', '一匹 (ippiki)'], ['2', '二人 (futari)', '二つ (futatsu)', '二匹 (nihiki)'], ['3', '三人 (sannin)', '三つ (mittsu)', '三匹 (sanbiki)'], ['5', '五人 (gonin)', '五つ (itsutsu)', '五匹 (gohiki)']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {本 + の + 先生}, o contador fica:'),
-    options: [
-      T('antes do {の}'),
-      T('depois do {の}'),
-      T('depois de {先生}'),
-      T('no lugar do {の}'),
-    ],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('Como se diz «o livro do mestre»?'), options: [T('本の先生 (hon no sensei)'), T('先生本の (sensei hon no)'), T('先生の本 (sensei no hon)')], answer: 2, explanation: T('O dono vem primeiro, depois {の} (no), depois a coisa.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "três livros" com o contador de livros: 三____の本'),
-      answer: '本',
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o contador ao que ele conta'),
-      pairs: [
-        { a: T('{本}'), b: T('livros e objetos compridos') },
-        { a: T('{人}'), b: T('pessoas') },
-        { a: T('{枚}'), b: T('folhas e coisas planas') },
-        { a: T('{杯}'), b: T('xícaras e copos') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual forma diz "alguns livros", sem numerar?'),
-      options: [T('{何本の}'), T('{多くの}'), T('{この}'), T('{その}')],
-      answer: 0,
-    },
+    { kind: 'fill', prompt: T('«Filho de Deus»: {神} (kami) ___ {子} (ko). Uma letra de hiragana.'), answer: 'の', hint: T('É a partícula que liga dois nomes.'), explanation: T('{の} (no) liga o dono, {神} (kami), à palavra seguinte, {子} (ko).') },
+    { kind: 'choose', prompt: T('Como se diz «duas pessoas»?'), options: [T('二つ (futatsu)'), T('二匹 (nihiki)'), T('二人 (futari)')], answer: 2, explanation: T('{二つ} (futatsu) conta coisas e {二匹} (nihiki) conta animais pequenos.') },
+    { kind: 'match', prompt: T('Ligue a contagem ao que se conta.'), pairs: [{ a: '三人 (sannin)', b: T('três pessoas') }, { a: '三つ (mittsu)', b: T('três coisas') }, { a: '三匹 (sanbiki)', b: T('três animais pequenos') }], answer: [0, 1, 2], explanation: T('O contador diz que tipo de coisa se conta.') },
   ],
 };

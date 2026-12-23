@@ -3,206 +3,53 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 13,
   title: T('Lectura: Salmo 23:1-3'),
-  subtitle: T('יְהוָה רֹעִי — el salmo más amado, palabra por palabra'),
-  section: T('Formas no finitas y guturales'),
-  body: C(`## El texto
+  subtitle: T('יְהוָה רֹעִי לֹא אֶחְסָר'),
+  section: T('Otras formas del verbo y guturales'),
+  bibleRef: ['PSA.23.1-3'],
+  body: C(`El salmo habla con pocas palabras. Fíjate en el final {־נִי} (ni) «me», que se repite pegado a los verbos.
 
-{יְהוָה רֹעִי לֹא אֶחְסָר} «El SEÑOR es mi pastor; nada me faltará»
+## Versículo 1
 
-{בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי} «en pastos verdes me hace descansar»
+{יְהוָה רֹעִי} (Adonai roʿi) «el Señor es mi pastor»: {רֹעֶה} (roʿe) «pastor» con el sufijo {־ִי} «mi», y ningún verbo «ser». {לֹא אֶחְסָר} (lo eḥsar) es el yiqtol de «yo»: «no tendré falta».
 
-{עַל־מֵי מְנֻחוֹת יְנַהֲלֵנִי} «junto a aguas tranquilas me conduce»
+## Versículo 2
 
-{נַפְשִׁי יְשׁוֹבֵב} «restaura mi alma»
+{בִּנְאוֹת דֶּשֶׁא} (binot deshe) «en pastos de hierba verde» y {מֵי מְנֻחוֹת} (me menuḥot) «aguas de descanso» son constructos. {יַרְבִּיצֵנִי} (yarbitseni) «él me hace recostar» es Hifil, el molde que hace actuar a alguien: el pastor hace que la oveja se recueste. {יְנַהֲלֵנִי} (yenahaleni) «él me conduce» es Piel. Los dos son yiqtol, lo que él suele hacer.
 
-Cuatro versículos, y casi todo lo que has estudiado hasta aquí está aquí.
+## Versículo 3
 
-## Versículo 1: el sustantivo con sufijo
-
-{רֹעִי} es el sustantivo {רֹעֶה} «pastor» con el sufijo {־ִי} (cap. 8). Fíjate en que **no es un participio**: {רֹעִי} es un nombre común con posesivo, y toda la cláusula es una cláusula nominal, algo perfectamente normal en hebreo: {אֱלֹהִים טוֹב} «Dios es bueno» no tiene verbo alguno.
-
-{אֶחְסָר} es el qatal de 1.ª persona de {חסר} «faltar». Con {לֹא} delante, un qatal negado traduce el presente: «no me falta»; las traducciones portuguesas y españolas usan el futuro («nada me faltará»). La negación del perfectivo es uno de los recursos más elegantes de la lengua, y te la vas a encontrar por todo el Salmo.
-
-Un detalle: o SENHOR es el nombre divino por excelencia, escrito {י} + {ה} + {ו} + {ה} para no decir «Adonai» (véase el cap. 13).
-
-## Versículo 2: constructo, hifil y sufijo
-
-{בִּנְאוֹת דֶּשֶׁא} es una cadena de constructo: {ב} «en» + el plural de {נֶאֶה} «pastura» ({בִּנְאוֹת}) + {דֶּשֶׁא} «verdura». La traducción lo agrupa: «en pastos de hierba» = «en pastos verdes».
-
-{יַרְבִּיצֵנִי} es el verbo más interesante del versículo: raíz {רבץ} «tumbarse», molde **hifil** («hacer tumbarse»), con el sufijo {־נִי} «me». Portugués y español lo traducen con un verbo transitivo («me hace tumbarme») donde el hebreo usa un causativo. Recuerda: hifil = «hacer que alguien haga» (cap. 9).
-
-La vocal {ֵ} en lugar del {ַ} habitual muestra lo que el sufijo {־נִי} le hace al verbo; es la misma regla que en {שְׁמָרַנִי}.
-
-## Versículo 3: maqaf, constructo y piel
-
-{עַל־מֵי מְנֻחוֹת} trae tres cosas en un versículo: maqaf uniendo {עַל} «junto a» con {מֵי} «aguas» (constructo de {מַיִם}, cap. 7); y {מְנֻחוֹת}, plural de {מְנוּחָה} «descanso» con {־וֹת} en lugar de {־ִים} porque el sustantivo es femenino (cap. 3).
-
-{יְנַהֲלֵנִי} es hifil de {נהל} «guiar» + {־נִי}.unas palabras después, en el mismo versículo, {יְשׁוֹבֵב} es el **piel** de {שׁוב} «volver»: el piel de este verbo significa «traer de vuelta» = «restaurar». Fíjate en la diferencia: {נהל} en hifil es «conducir» (acción), {שׁוב} en piel es «restaurar» (transformación del objeto).
-
-{נַפְשִׁי} merece una nota: {נֶפֶשׁ} significa a la vez «alma», «garganta» y «apetito». En los salmos, «mi alma» suele llevar el tono de «todo lo que deseo».
-
-## Lo que enseña este salmo
-
-El Salmo 23 es un retrato completo de la gramática: sustantivo + sufijo (v. 1), constructo (v. 2-3), hifil con objeto (v. 2-3), piel (v. 3), dual de {מַיִם} (v. 3), plural femenino (v. 3), qatal negado (v. 1), nombre divino (v. 1). Quien entiende los versículos 1-3 entiende el hebreo poético, y el resto del salmo es aplicación.
-
-Si quieres cerrar el salmo: en el versículo 6 vuelve {רוּחַ} «viento/espíritu» al mismo tiempo que {שׁוב} «volver» y {נַפְשִׁי} «alma»: {וְשָׂבַת רוּחַ} es «y tú volverás», con el verbo {שׁבַת} (qatal) en lugar del piel. El cambio de molde cambia el tono: de «me restaura» a «y tú vuelves».`),
+{נַפְשִׁי יְשׁוֹבֵב} (nafshi yeshovev) «restaura mi vida»: el objeto va delante. {יְשׁוֹבֵב} es una forma intensiva de {שׁוּב} (shuv) «volver», es decir, «hacer volver». {יַנְחֵנִי} (yanḥeni) «él me guía» también es Hifil. {לְמַעַן שְׁמוֹ} (lemaʿan shemo) «por causa de su nombre» trae {שֵׁם} con el sufijo «de él».`),
   vocab: [
-    V('רֹעִי', 'רֹעֶה', 'mi pastor'),
-    V('יְהוָה', 'יהוה', 'el SEÑOR'),
-    V('אֶחְסָר', 'חסר', 'me falta'),
-    V('לֹא', 'לֹא', 'no, nunca'),
-    V('יַרְבִּיצֵנִי', 'רבץ', 'me hace descansar'),
-    V('מְנֻחוֹת', 'מְנוּחָה', 'descansos (pl. fem.)'),
-    V('יְנַהֲלֵנִי', 'נהל', 'me conduce'),
-    V('נַפְשִׁי', 'נֶפֶשׁ', 'mi alma'),
-    V('יְשׁוֹבֵב', 'שׁוב', 'restaura (piel)'),
-    V('דֶּשֶׁא', 'דֶּשֶׁא', 'verdura, hierba'),
-    V('בִּנְאוֹת', 'נֶאֶה', 'pastizales'),
-    V('רוּחַ', 'רוּחַ', 'viento, espíritu'),
-    V('צַלְמַוֶת', 'צַלְמָוֶת', 'sombra de muerte'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué significa el sufijo en «רֹעִי»?'),
-    options: [
-      T('«mi» (mi pastor)'),
-      T('«suyo» (su pastor)'),
-      T('plural (pastores)'),
-      T('femenino (pastora)'),
-    ],
-    answer: 0,
-    hint: T('Es la misma {־ִי} que en {סוּסִי} «mi caballo» (cap. 8).'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('¿Qué significa {יַרְבִּיצֵנִי} literalmente?'),
-      options: [
-        T('«descansó»'),
-        T('«me hace descansar» (hifil + objeto)'),
-        T('«yo me tumbo»'),
-        T('«repara»'),
-      ],
-      answer: 1,
-      hint: T('Regla §3: el hifil es causativo, y {־נִי} es el objeto «me».'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la palabra con su análisis.'),
-      pairs: [
-        { a: '{רֹעִי}', b: T('sustantivo + sufijo') },
-        { a: '{מְנֻחוֹת}', b: T('plural femenino') },
-        { a: '{יְשׁוֹבֵב}', b: T('piel') },
-        { a: '{מֵי}', b: T('dual en constructo') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('En {לֹא אֶחְסָר}, el qatal negado {אֶחְסָר} traduce:'),
-      options: [
-        T('pasado: «no me faltó»'),
-        T('presente: «no me falta»'),
-        T('imperativo: «no faltes»'),
-        T('condicional: «si no faltara»'),
-      ],
-      answer: 1,
-      hint: T('Regla §2: {לֹא} + qatal = presente negado.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T(
-        'Completa el versículo 1 del Salmo 23 con sustantivo + sufijo: «יְהוָה ___» (mi pastor).',
-      ),
-      answer: 'רֹעִי',
-      hint: T('{רֹעֶה} + {־ִי} forma «pastor en el campo»: el sufijo marca posesión.'),
-    },
+    V('רֹעֶה', 'רֹעֶה', 'pastor'),
+    V('חָסֵר', 'חָסֵר', 'carecer, faltar'),
+    V('דֶּשֶׁא', 'דֶּשֶׁא', 'hierba verde'),
+    V('רָבַץ', 'רָבַץ', 'echarse (animal)'),
+    V('מְנוּחָה', 'מְנוּחָה', 'descanso'),
+    V('שׁוּב', 'שׁוּב', 'volver'),
+    V('מַעְגָּל', 'מַעְגָּל', 'senda'),
+    V('צֶדֶק', 'צֶדֶק', 'justicia'),
+    V('לְמַעַן', 'לְמַעַן', 'por causa de'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{רֹעִי} es sustantivo + sufijo, no participio: el hebreo admite cláusulas nominales sin verbo ({יְהוָה רֹעִי}).',
-      ),
-    },
-    {
-      n: '2',
-      text: T('{לֹא} + qatal traduce el presente: {לֹא אֶחְסָר} «no me falta» = «nada me faltará».'),
-    },
-    {
-      n: '3',
-      text: T(
-        'Hifil + {־נִי} traduce el portugués «me hace + verbo»: {יַרְבִּיצֵנִי} «me hace descansar».',
-      ),
-    },
-    {
-      n: '4',
-      text: T('El plural femenino usa {־וֹת}: {מְנֻחוֹת} «descansos» (sustantivo {מְנוּחָה}), no {־ִים}.'),
-    },
-    {
-      n: '5',
-      text: T(
-        'El piel de {שׁוב} significa «restaurar» (traer de vuelta), mientras el qatal de {שׁב} significa «volver»: el molde decide la dirección.',
-      ),
-    },
+    { n: '1', text: T('{־נִי} al final del verbo es «me»: {יַנְחֵנִי} «él me guía».') },
+    { n: '2', text: T('El nombre en constructo une dos ideas: {מֵי מְנֻחוֹת} «aguas de descanso», es decir, tranquilas.') },
+    { n: '3', text: T('El yiqtol en la poesía puede expresar lo que se repite, no solo el futuro.') },
   ],
   notes: [
-    {
-      label: T('Bajo la forma escrita:'),
-      text: T(
-        'Los salmos llegaron hasta nosotros con las vocales de los escribas medievales, pero el texto original de los salmos estaba escrito solo con consonantes, y el versículo 1 sobrevive también así. La lectura que estás haciendo tiene mil años, y aun así cada palabra funciona.',
-      ),
-    },
-    {
-      label: T('Dato curioso:'),
-      text: T(
-        'El verbo {רבץ} «tumbarse» ha producido un nuevo parentesco: {רֹעִי} no es un participio, pero el hebreo moderno llama {רוֹעִי} al pastor del campo. Dos lenguas distintas, una raíz común: la oveja y el pastor siempre convivieron en el campo, y el verbo conservó ese olor pastoril durante tres mil años.',
-      ),
-    },
+    { label: T('Alma o vida'), text: T('{נֶפֶשׁ} (nefesh) es la persona viva entera, su aliento y su vida. «Restaura mi alma» quiere decir que él devuelve la vida y las fuerzas.') },
   ],
   examples: [
-    { text: 'o SENHOR', gloss: T('el SEÑOR — nombre divino, escrito con {י} inicial') },
-    { text: '{רֹעִי}', gloss: T('mi pastor — {רֹעֶה} + {־ִי}') },
-    { text: '{לֹא אֶחְסָר}', gloss: T('nada me faltará — qatal negado') },
-    { text: '{בִּנְאוֹת דֶּשֶׁא}', gloss: T('pastos verdes — cadena de constructo') },
-    { text: '{יַרְבִּיצֵנִי}', gloss: T('me hace descansar — hifil + {־נִי}') },
-    { text: '{עַל־מֵי}', gloss: T('junto a las aguas — maqaf + constructo') },
-    { text: '{מֵי}', gloss: T('aguas — dual en constructo') },
-    { text: '{מְנֻחוֹת}', gloss: T('descansos — plural femenino') },
-    { text: '{יְנַהֲלֵנִי}', gloss: T('me conduce — hifil + {־נִי}') },
-    { text: '{נַפְשִׁי}', gloss: T('mi alma — {נֶפֶשׁ} (alma/garganta/apetito)') },
-    { text: '{יְשׁוֹבֵב}', gloss: T('restaura — piel de {שׁוב}') },
-    { text: '{וְשָׂבַת רוּחַ}', gloss: T('y tú volverás (v. 6) — qatal de {שׁוב}') },
-    { text: '{לֹא־אִירָא}', gloss: T('no temeré mal (v. 4) — negación del perfectivo') },
+    { text: 'יְהוָה רֹעִי לֹא אֶחְסָר', translit: 'Adonai roʿi lo eḥsar', gloss: T('El Señor es mi pastor; no tendré falta.') },
+    { text: 'בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי עַל־מֵי מְנֻחוֹת יְנַהֲלֵנִי', translit: 'binot deshe yarbitseni ʿal me menuḥot yenahaleni', gloss: T('En pastos de hierba verde me hace recostar; junto a aguas de descanso me conduce.') },
+    { text: 'נַפְשִׁי יְשׁוֹבֵב יַנְחֵנִי בְמַעְגְּלֵי־צֶדֶק לְמַעַן שְׁמוֹ', translit: 'nafshi yeshovev yanḥeni vemaʿgele tsedeq lemaʿan shemo', gloss: T('Restaura mi vida; me guía por sendas de justicia, por causa de su nombre.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Salmo 23:1-3 palabra por palabra'),
-      head: [T('Palabra'), T('Glosa'), T('Análisis')],
-      rows: [
-        ['o SENHOR', T('el SEÑOR'), T('el nombre divino')],
-        ['{רֹעִי}', T('mi pastor'), T('{רֹעֶה} + {־ִי} (sufijo, cap. 8)')],
-        ['{לֹא}', T('no'), T('niega un qatal: presente')],
-        ['{אֶחְסָר}', T('me falta'), T('qatal 1.ª sing. de {חסר}')],
-        ['{בִּנְאוֹת}', T('pastos'), T('plural de {נֶאֶה} en constructo')],
-        ['{דֶּשֶׁא}', T('verdura'), T('cadena de constructo')],
-        ['{יַרְבִּיצֵנִי}', T('me hace descansar'), T('hifil de {רבץ} + {־נִי}')],
-        ['{מֵי}', T('aguas'), T('constructo de {מַיִם} (dual)')],
-        ['{מְנֻחוֹת}', T('descansos'), T('plural fem. de {מְנוּחָה}')],
-        ['{יְנַהֲלֵנִי}', T('me conduce'), T('hifil de {נהל} + {־נִי}')],
-        ['{נַפְשִׁי}', T('mi alma'), T('{נֶפֶשׁ} + {־ִי}')],
-        ['{יְשׁוֹבֵב}', T('restaura'), T('piel de {שׁוב}')],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Las cuatro raíces del salmo y sus moldes'),
-      head: [T('Raíz'), T('Qal'), T('Piel'), T('Hifil'), T('Glosa (cap. 23)')],
-      rows: [
-        ['{רבץ}', '{רָבֵץ}', '{רִבֵּץ}', '{יַרְבִּיץ}', T('descansar (v. 2)')],
-        ['{נהל}', '{נָהַל}', '{נֵהַל}', '{יַנְהֵל}', T('conducir (v. 3)')],
-        ['{שׁוב}', '{שָׁב}', '{יְשׁוֹב}', '{יְשִׁיב}', T('volver (v. 6) / restaurar (v. 3)')],
-        ['{חסר}', '{חָסֵר}', '—', '{יַחְסֵר}', T('faltar (v. 1)')],
-      ],
-    },
+    { caption: T('Los verbos del pastor'), head: [T('Forma'), T('Molde'), T('Sentido')], rows: [['יַרְבִּיצֵנִי', 'Hifil', T('me hace recostar')], ['יְנַהֲלֵנִי', 'Piel', T('me conduce')], ['יַנְחֵנִי', 'Hifil', T('me guía')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Quién se recuesta y quién actúa en {יַרְבִּיצֵנִי}?'), options: [T('él se recuesta solo'), T('yo me recuesto porque él me hace recostar'), T('yo hago que él se recueste')], answer: 1, explanation: T('El prefijo {י} es «él», el Hifil es «hacer», y {־נִי} es «me».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa el versículo 1 con la negación: {יְהוָה רֹעִי} ___ {אֶחְסָר}'), answer: 'לֹא', hint: T('Dos letras: «no».'), explanation: T('{לֹא} va justo antes del verbo en yiqtol.') },
+    { kind: 'choose', prompt: T('¿Por qué no hay verbo en {יְהוָה רֹעִי}?'), options: [T('{רֹעִי} es un yiqtol'), T('el hebreo une los dos términos sin el verbo «ser»'), T('el verbo está en el versículo 2')], answer: 1, explanation: T('Es la misma construcción de {הָאִישׁ טוֹב} «el hombre es bueno».') },
+    { kind: 'match', prompt: T('Une el hebreo con su sentido.'), pairs: [{ a: 'רֹעִי', b: T('mi pastor') }, { a: 'נַפְשִׁי', b: T('mi vida') }, { a: 'שְׁמוֹ', b: T('su nombre') }, { a: 'יַנְחֵנִי', b: T('él me guía') }], answer: [0, 1, 2, 3], explanation: T('En el nombre, {־ִי} es «mi» y {־וֹ} es «de él»; en el verbo, {־נִי} es «me».') },
   ],
 };

@@ -2,212 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Pronominal suffixes'),
-  subtitle: T('סוּסִי, אָבִינוּ — «my» and «our» glued to the word'),
-  section: T('First texts and particles'),
-  body: C(`## The possessed phrase in two letters
+  title: T('Suffixes: "my", "your", "our"'),
+  subtitle: T('סוּסִי, סוּסֵנוּ, אָבִינוּ'),
+  section: T('First texts'),
+  bibleRef: ['PSA.27.1', 'PSA.119.105', 'RUT.1.16'],
+  body: C(`"My", "your" and "our" are not separate words: they are endings attached to the noun. They are called pronominal suffixes.
 
-Hebrew has neither «of» nor possessive pronouns: it glues a **suffix** to the end of the word (Gesenius §91-103). In {סוּסִי} «my horse», the final {־ִי} is the pronoun «I». The advantage is brevity — two letters instead of a whole word — and the statistical advantage is enormous: about a third of all Tanakh words end that way.
+## On a singular noun
 
-The suffixes attach to three things: the **noun** (possession), the **verb** (direct object) and the **preposition** (object as well). They are the same ten.
+{סוּס} (sus) "horse": {סוּסִי} (susi) "my horse", {סוּסְךָ} (susekha) "your horse", said to a man, {סוּסֵךְ} (susekh), said to a woman, {סוּסוֹ} (suso) "his horse", {סוּסָהּ} (susah) "her horse", {סוּסֵנוּ} (susenu) "our horse".
 
-## On the noun
+## On a plural noun
 
-{סוּסִי} «my horse» · {סוּסְךָ} «your horse (m.)» · {סוּסְךְ} «your horse (f.)» · {סוּסוֹ} «his horse» · {סוּסָהּ} «her horse» · {סוּסֵנוּ} «our horse» · {סוּסֵיכֶם} «your (m. pl.) horse» · {סוּסָם} «their horse»
+A {י} appears before the suffix: {סוּסַי} (susay) "my horses", {סוּסֶיךָ} (susekha) "your horses", {סוּסָיו} (susav) "his horses", {סוּסֵינוּ} (susenu) "our horses".
 
-The shape of {אָב} «father» is irregular and therefore famous: {אָבִי} «my father», {אָבִינוּ} «our father». It is literally the first word of the prayer that every Jew and every Christian knows.
+## Already definite
 
-## On the verb: the direct object
+A noun with a suffix is definite and takes no article. The adjective that goes with it does: {סוּסִי הַטּוֹב} (susi hattov) "my good horse".
 
-{בָּרָא} + {הוּ} → {בְּרָאוֹ} «he created him»
-{שָׁמַר} + {נִי} → {שְׁמָרַנִי} «he guarded me»
-{קָרָא} + {נִי} → {קְרָאֻנִי} «he called me»
+## With prepositions
 
-Mind the vowel: the 1st person suffix {־נִי} raises the root vowel to {־וּ} ({שְׁמָרַנִי}, {זְכֹרֵנִי}). You do not need to memorize the rule: read the forms and the pattern appears.
-
-## On the preposition: the indirect object
-
-{עִם} + {־ִי} → {עִמִּי} «with me»
-{אֶל} + {־ךָ} → {אֵלֶיךָ} «to you»
-{ל} + {־נוּ} → {לָנוּ} «to us»
-{ב} + {־ךָ} → {בְּךָ} «in you»
-
-So {אֱלֹהַי בְּךָ בָטָחְתִּי} (Ps 25:2) is literally «my God, in you I trust»: the preposition {בְּ} took the suffix {־ךָ} and the verb {בָטָחְתִּי} took {־תִּי}. Two persons in one clause, two suffixes.
-
-## The suffix goes at the end of the group
-
-The practical rule: the suffix sticks to the **last** word of the phrase, not necessarily to the noun it qualifies. In {דְּבַר־מֶלֶךְ} «the king's word», the possessive appears as {דְּבַר־מֶלֶךְּוֹ} «the king's word — his» — and the reader works out whose the king is. The position is the last point of the chain.
-
-## Watch out for ambiguous shapes
-
-Some words absorb the suffix and end up with two readings. {בֵּיתִי} can be «my house» ({בַּיִת} + {־ִי}) or «inside me» ({בַּיִת} + locative {־י}, written short). Context decides: in {בֵּיתִי} and {בֵּיתִךְ} the possessive reading is the common one.
-
-The same is true of {אִתּוֹ} «with him» (which looks like {אִתּי} «with me») and of {אֵלֶיךָ} «to you» versus {אֵלֶיךְ} «to your». A tiny difference with a huge effect on the reading.
-
-## Sentences to keep
-
-{סוּסִי} «my horse» · {אָבִינוּ} «our father» · {עִמִּי} «with me» · {בְּךָ} «in you» · {לָנוּ} «for us» · {בְּרָאוֹ} «he created him».`),
+The same endings join prepositions: {לִי} (li) "to me", {לְךָ} (lekha) "to you", {לוֹ} (lo) "to him", {לָנוּ} (lanu) "to us". With {לְ} one also expresses possession, since Hebrew has no verb "to have": {לִי סוּס} (li sus) "I have a horse", literally "to me a horse".`),
   vocab: [
-    V('סוּסִי', 'סוּס', 'my horse'),
-    V('סוּסְךָ', 'סוּס', 'your horse'),
-    V('סוּסוֹ', 'סוּס', 'his horse'),
-    V('סוּסָהּ', 'סוּס', 'her horse'),
-    V('סוּסֵנוּ', 'סוּס', 'our horse'),
-    V('אָבִי', 'אָב', 'my father'),
-    V('אָבִינוּ', 'אָב', 'our father'),
-    V('בְּרָאוֹ', 'ברא', 'he created him'),
-    V('עִמִּי', 'עִם', 'with me'),
-    V('לָנוּ', 'לְ', 'to/for us'),
-    V('בְּךָ', 'בְּ', 'in you'),
-    V('אֵלֶיךָ', 'אֶל', 'to you'),
-    V('שָׁמַר', 'שׁמר', 'to keep (root)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In «סוּסִי» («my horse»), what does the suffix {־ִי} mean?'),
-    options: [T('«my» (1st person)'), T('«his» (3rd person)'), T('plural'), T('feminine')],
-    answer: 0,
-    hint: T('Compare {סוּסוֹ} «his horse» and {סוּסֵנוּ} «our horse».'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Which suffix in «אָבִינוּ» means «our»?'),
-      answer: 'נוּ',
-      hint: T('They are the last two letters, with {ֶ} (segol) before the {נ}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the base to the result with the suffix.'),
-      pairs: [
-        { a: '{סוּס} + {־ִי}', b: '{סוּסִי}' },
-        { a: '{בָּרָא} + {־וֹ}', b: '{בְּרָאוֹ}' },
-        { a: '{עִם} + {־ִי}', b: '{עִמִּי}' },
-        { a: '{ל} + {־נוּ}', b: '{לָנוּ}' },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('In «אֱלֹהַי בְּךָ בָטָחְתִּי» (Ps 25:2), how many pronouns appear?'),
-      options: [
-        T('Two: {־ךָ} on the preposition and {־תִּי} on the verb'),
-        T('One: only {־תִּי}'),
-        T('Three: {אֱלֹהַי}, {־ךָ} and {־תִּי}'),
-        T('None: the clause uses only independent pronouns'),
-      ],
-      answer: 0,
-      hint: T('Rule §1: the same ten suffixes serve possession and object.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Why is {בֵּיתִי} an ambiguous form?'),
-      options: [
-        T('It can be «my house» or «inside me»'),
-        T('It has two different vowels'),
-        T('It is a verb, not a noun'),
-        T('It lost the article {הַ}'),
-      ],
-      answer: 0,
-      hint: T('Rule §5: the same {־י} can be possessive or locative.'),
-    },
+    V('אָב', 'אָב', 'father'),
+    V('אֵם', 'אֵם', 'mother'),
+    V('אָח', 'אָח', 'brother'),
+    V('נֵר', 'נֵר', 'lamp'),
+    V('רֶגֶל', 'רֶגֶל', 'foot'),
+    V('יֵשַׁע', 'יֵשַׁע', 'salvation'),
+    V('קוֹל', 'קוֹל', 'voice, sound'),
+    V('נֶפֶשׁ', 'נֶפֶשׁ', 'life, soul, person'),
+    V('לְ', 'לְ', 'to, for'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The pronominal suffix marks possession, direct object and indirect object — the same ten serve all three.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'The suffix glues itself to the last word of the group: {דְּבַר־מֶלֶךְּוֹ} «the word of his king», not «the word of his king».',
-      ),
-    },
-    {
-      n: '3',
-      text: T('The 1st person suffix {־נִי} makes the root vowel become {־וּ}: {שָׁמַר} → {שְׁמָרַנִי}.'),
-    },
-    {
-      n: '4',
-      text: T(
-        'The 3rd person suffixes ({-וֹ}, {־ָהּ}, {־ָם}, {־ָן}) never take a dagesh; the 2nd person ones ({-ְךָ}, {־ְךְ}, {־ֵיכֶם}) always form a dagesh in the final letter.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Some words absorb the suffix and become ambiguous: {בֵּיתִי} «my house» or «inside me».',
-      ),
-    },
+    { n: '1', text: T('{־ִי} "my", {־ְךָ} "your", {־וֹ} "his", {־ָהּ} "her", {־ֵנוּ} "our".') },
+    { n: '2', text: T('A {י} before the suffix usually shows that several things are possessed.') },
+    { n: '3', text: T('A noun with a suffix does not take the article.') },
   ],
   notes: [
-    {
-      label: T('By the numbers:'),
-      text: T(
-        'The suffix {־ִי} appears some 1,900 times in the Tanakh and {־וֹ} over 2,600 times. No other morphological category comes close. If you learn one thing about Hebrew grammar, let it be this: person lives at the end of the word, not at its beginning.',
-      ),
-    },
-    {
-      label: T('Note:'),
-      text: T(
-        "{אָבִי} «my father» survived in languages that no longer speak Hebrew: Syriac, Middle Persian, some European languages, and Portuguese and old Castilian in forms like «abba». Job and the creed's closing line both end with it. A two-letter suffix that has travelled three thousand years.",
-      ),
-    },
+    { label: T('Father and brother'), text: T('{אָב} and {אָח} (aḥ) "brother" gain a {י} even in the singular: {אָבִי} (avi) "my father", {אָבִיךָ} (avikha) "your father", {אָבִינוּ} (avinu) "our father", {אָחִיךָ} (aḥikha) "your brother".') },
   ],
   examples: [
-    { text: '{סוּסִי}', gloss: T('my horse — {־ִי} = «my»') },
-    { text: '{סוּסוֹ}', gloss: T('his horse — {־וֹ} = «his»') },
-    { text: '{סוּסָהּ}', gloss: T('her horse — {־הּ} with qamats') },
-    { text: '{סוּסֵנוּ}', gloss: T('our horse — {־נוּ} = «our»') },
-    { text: '{אָבִינוּ}', gloss: T('our father — the first word of the prayer') },
-    { text: '{בְּרָאוֹ}', gloss: T('he created him — object {־וֹ} glued to the verb') },
-    { text: '{שְׁמָרַנִי}', gloss: T('he guarded me — vowel {ַ} + {־נִי}') },
-    { text: '{עִמִּי}', gloss: T('with me — {עִם} + {־ִי}') },
-    { text: '{אֵלֶיךָ}', gloss: T('to you — {אֶל} + {־ךָ} (dagesh in {כ})') },
-    { text: '{בְּךָ}', gloss: T('in you — {בְּ} + {־ךָ}') },
-    { text: '{בָטָחְתִּי}', gloss: T('I trust — {־תִּי} = «I» (Ps 25:2)') },
+    { text: 'יְהוָה אוֹרִי וְיִשְׁעִי', translit: 'Adonai ori veyishʿi', gloss: T('The Lord is my light and my salvation.') },
+    { text: 'נֵר־לְרַגְלִי דְבָרֶךָ', translit: 'ner leragli devarekha', gloss: T('Your word is a lamp to my foot.') },
+    { text: 'עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי', translit: 'ʿammekh ʿammi velohayikh elohay', gloss: T('Your people is my people, and your God is my God.') },
+    { text: 'בֵּן נִתַּן־לָנוּ', translit: 'ben nittan lanu', gloss: T('A son has been given to us.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — The ten pronominal suffixes'),
-      head: [T('Person'), T('Suffix'), T('Example with {סוּס}'), T('Gloss')],
-      rows: [
-        [T('1st sg.'), '{־ִי}', '{סוּסִי}', T('my horse')],
-        [T('2nd m. sg.'), '{־ְךָ}', '{סוּסְךָ}', T('your (m.) horse')],
-        [T('2nd f. sg.'), '{־ְךְ}', '{סוּסְךְ}', T('your (f.) horse')],
-        [T('3rd m. sg.'), '{־וֹ}', '{סוּסוֹ}', T('his horse')],
-        [T('3rd f. sg.'), '{־ָהּ}', '{סוּסָהּ}', T('her horse')],
-        [T('1st pl.'), '{־ֵנוּ}', '{סוּסֵנוּ}', T('our horse')],
-        [T('2nd pl. m.'), '{־ֵיכֶם}', '{סוּסֵיכֶם}', T('your horses')],
-        [T('3rd pl.'), '{־ָם}', '{סוּסָם}', T('their horse')],
-        [T('2nd pl. f.'), '{־ֵיכֶן}', '{סוּסֵיכֶן}', T('your horses (f.)')],
-        [T('3rd pl. f.'), '{־ָן}', '{סוּסָן}', T('their horse (f.)')],
-      ],
-    },
-    {
-      caption: T('Table 2 — The same suffix in three jobs'),
-      head: [T('Function'), T('Base + suffix'), T('Result'), T('Gloss')],
-      rows: [
-        [T('Possession (noun)'), '{סוּס} + {־ִי}', '{סוּסִי}', T('my horse')],
-        [T('Object (verb)'), '{שָׁמַר} + {־נִי}', '{שְׁמָרַנִי}', T('he guarded me')],
-        [T('Indirect object (preposition)'), '{ב} + {־ךָ}', '{בְּךָ}', T('in you')],
-      ],
-    },
-    {
-      caption: T('Table 3 — Famous forms you need to know'),
-      head: [T('Form'), T('Analysis'), T('Gloss')],
-      rows: [
-        ['{אָבִי}', T('{אָב} + {־ִי} (assimilated shape)'), T('my father')],
-        ['{אָבִינוּ}', T('{אָב} + {־ינוּ}'), T('our father')],
-        ['{בְּרָאוֹ}', T('{בָּרָא} + {־וֹ} (object)'), T('he created him')],
-        ['{עִמִּי}', T('{עִם} + {־ִי}'), T('with me')],
-        ['{אֵלֶיךָ}', T('{אֶל} + {־ךָ}'), T('to you')],
-        ['{לָנוּ}', T('{ל} + {־נוּ}'), T('to us')],
-        ['{בְּךָ}', T('{ב} + {־ךָ}'), T('in you')],
-        ['{בֵּיתִי}', T('ambiguous: possession or locative'), T('my house / inside me')],
-      ],
-    },
+    { caption: T('The suffixes with a noun and with a preposition'), head: [T('Person'), T('One horse'), T('Several'), 'לְ'], rows: [[T('I'), 'סוּסִי', 'סוּסַי', 'לִי'], [T('you, masc. sing.'), 'סוּסְךָ', 'סוּסֶיךָ', 'לְךָ'], [T('you, fem. sing.'), 'סוּסֵךְ', 'סוּסַיִךְ', 'לָךְ'], [T('he'), 'סוּסוֹ', 'סוּסָיו', 'לוֹ'], [T('she'), 'סוּסָהּ', 'סוּסֶיהָ', 'לָהּ'], [T('we'), 'סוּסֵנוּ', 'סוּסֵינוּ', 'לָנוּ'], [T('you, masc. pl.'), 'סוּסְכֶם', 'סוּסֵיכֶם', 'לָכֶם'], [T('they, masc.'), 'סוּסָם', 'סוּסֵיהֶם', 'לָהֶם']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What does {סוּסוֹ} mean?'), options: [T('her horse'), T('my horse'), T('his horse')], answer: 2, explanation: T('{־וֹ} at the end is "his"; "her" would be {־ָהּ}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write "my voice", starting from {קוֹל}: ___'), answer: ['קוֹלִי', 'קֹלִי'], hint: T('Only one letter is added.'), explanation: T('The suffix for "my" is {־ִי}.') },
+    { kind: 'choose', prompt: T('Which of these forms speaks of several horses?'), options: [T('סוּסֵנוּ'), T('סוּסָם'), T('סוּסֵינוּ')], answer: 2, explanation: T('The {י} before {־נוּ} shows that there are several: "our horses".') },
+    { kind: 'match', prompt: T('Match the form with its meaning.'), pairs: [{ a: 'לִי', b: T('to me') }, { a: 'לָנוּ', b: T('to us') }, { a: 'לוֹ', b: T('to him') }, { a: 'לָהּ', b: T('to her') }], answer: [0, 1, 2, 3], explanation: T('They are the same endings as on the noun, now attached to {לְ}.') },
   ],
 };
