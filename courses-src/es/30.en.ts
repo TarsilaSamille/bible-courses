@@ -2,143 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 30,
-  title: T('Indefinite pronouns'),
-  subtitle: T('alguien, algo, todo — someone knocks!'),
+  title: T('Question words'),
+  subtitle: T('¿quién?, ¿qué?, ¿cuál?, ¿dónde?'),
   section: T('Pronouns'),
-  body: C(`## The four with {n-}
+  bibleRef: ['JHN.20.13', 'LUK.10.29', 'EXO.3.13', 'JHN.20.15'],
+  body: C(`Question words take an accent, and the question opens with {¿} and closes with {?}.
 
-Spanish has a systematically negative series:
+## People and things
 
-{alguien} "someone" vs {nadie} "no one"
-{algo} "something" vs {nada} "nothing"
-{alguno} "some" vs {ninguno} "none"
-{cualquiera} "any" — with a negative, "none"
+{¿quién?} "who", plural {¿quiénes?}. {¿qué?} "what": {¿qué dices?} "what are you saying?". There is no helping verb like "do".
 
-In negative sentences, **double negation is obligatory**: {No vi a nadie} "I saw nobody" (never "*No vi alguien"). In questions the second {no} is optional: {¿No viste a alguien?} "did you see anyone?".
+## qué or cuál
 
-Biblical: {No hay quien} (Eccl 3:15) · {Nada hay nuevo} (Eccl 1:9).
+{¿qué es?} asks for a definition: {¿qué es la verdad?} "what is truth?". {¿cuál es?} asks to choose or identify, where English often has "what": {¿cuál es su nombre?} "what is his name?". Before a noun, {qué} is the general choice: {¿qué libro lees?} "what book are you reading?".
 
-## {todo}
+## Circumstances
 
-{todo} agrees normally: {todo hombre} · {toda la ley} · {Todos los que oyen}.
+{¿dónde?} "where", {¿adónde?} "where to", {¿cuándo?} "when", {¿cómo?} "how", {¿por qué?} "why". {¿cuánto?} "how much" agrees: {¿cuántos años?} "how many years?".
 
-But as an **adverb** it is invariable and means "entirely": {todo está destruido} "everything is destroyed".
+## The preposition goes first
 
-## Apocopes
+{¿A quién buscas?} "whom are you looking for?", {¿De dónde eres?} "where are you from?".
 
-Several indefinites drop their final vowel before a masculine singular noun:
+## A question inside a sentence
 
-{alguno} → {algún} {algún día}
-{ninguno} → {ningún} {ningún hombre}
-{cualquiera} → {cualquier} {cualquier día}
-
-## Invariable quantifiers
-
-{cada} · {todo} (adverb) · {mucho}, {poco} · {bastante} · {demasiado} · {varios} "several" · {ciertos} "certain" — all invariable: {varios libros}.
-
-## Absolute negatives
-
-{nadie} and {nada} demand {no} on the verb and reject other pronouns: {Nadie dijo nada} "nobody said anything".
-
-Ex.: {He aquí, yo estoy a la puerta; si alguien oye mi voz y abre la puerta, entraré} (Rev 3:20).`),
+The accent stays: {no sé dónde está} "I do not know where he is". The same words are used to exclaim: {¡Qué día!} "what a day!".`),
   vocab: [
-    V('alguien', 'alguien', 'someone'),
-    V('nada', 'nada', 'nothing'),
-    V('nadie', 'nadie', 'no one (absolute negative!)'),
-    V('todo', 'todo', 'all'),
-    V('algún día', 'alguno', 'some day (apocope!)'),
-    V('cada uno', 'uno', 'each one'),
-    V('el mismo', 'mismo', 'the same'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Why does "no vi a nadie" have two "noes"?'),
-    options: [
-      T('Error'),
-      T('MANDATORY double negation with negative indefinites!'),
-      T('Optional emphasis'),
-      T('Plural'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete with apocope: "___ día" (any day)'),
-      answer: 'cualquier',
-      hint: T('Rule §3: cualquiera drops its ending before a masc. sg.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence is CORRECT (negation)?'),
-      options: [T('No dijo nada'), T('No dijo algo'), T('Dijo nada'), T('Nada no dijo')],
-      answer: 0,
-      hint: T('Rule §1: negative + no on the verb.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the indefinite to its negative pair'),
-      pairs: [
-        { a: T('{alguien}'), b: T('{nadie}') },
-        { a: T('{algo}'), b: T('{nada}') },
-        { a: T('{alguno}'), b: T('{ninguno}') },
-        { a: T('{todo}'), b: T('{nadie} (nothing = zero!)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('quién', 'quién', 'who'),
+    V('qué', 'qué', 'what'),
+    V('cuál', 'cuál', 'which, what'),
+    V('cuándo', 'cuándo', 'when'),
+    V('cómo', 'cómo', 'how'),
+    V('cuánto', 'cuánto', 'how much'),
+    V('por qué', 'por qué', 'why'),
+    V('adónde', 'adónde', 'where to'),
+    V('preguntar', 'preguntar', 'to ask'),
+    V('pregunta', 'pregunta', 'question'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Negation requires no + the negative indefinite: no vi a nadie, no dijo nada.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'Todo agrees with the noun (todo hombre), but as an adverb it is invariable (todo está bien).',
-      ),
-    },
-    { n: '3', text: T('Apocope before a masculine singular: algún, ningún, cualquier.') },
-    { n: '4', text: T('Cada, mucho, poco, bastante, demasiado and varios are invariable.') },
+    { n: '1', text: T('In a question, direct or indirect, these words take an accent.') },
+    { n: '2', text: T('{¿qué es?} defines; {¿cuál es?} identifies.') },
+    { n: '3', text: T('The preposition opens the question: {¿con quién?}, {¿de dónde?}.') },
   ],
   notes: [
-    {
-      label: T('{todo} changes value'),
-      text: T(
-        'Inside a clause {todo} is a pronoun and agrees: {todo hombre}, {toda la ley}. Outside it, it is an adverb and invariable: {todo lo hizo}. Context decides the inflection.',
-      ),
-    },
+    { label: T('Question and answer'), text: T('{¿por qué?}, two words with an accent, asks; {porque}, one word without it, answers: {¿Por qué lloras? Porque estoy solo} "Why are you crying? Because I am alone".') },
   ],
   examples: [
-    { text: '{Alguien llama a la puerta}', gloss: T('Someone knocks at the door (Rev 3:20).') },
-    { text: '{no vi a nadie}', gloss: T('I saw nobody (double negation!).') },
-    {
-      text: '{nada hay nuevo bajo el sol}',
-      gloss: T('There is nothing new under the sun (Eccl 1:9).'),
-    },
-    { text: '{todo está bien}', gloss: T('Everything is fine (todo as adverb, invariable).') },
+    { text: 'Mujer, ¿por qué lloras?', gloss: T('Woman, why are you weeping?') },
+    { text: '¿Y quién es mi prójimo?', gloss: T('And who is my neighbor?') },
+    { text: '¿Cuál es su nombre?', gloss: T('What is his name?') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Indefinites and their negatives'),
-      head: [T('Positive'), T('Negative'), T('Positive example'), T('Negative example')],
-      rows: [
-        ['{alguien}', '{nadie}', '{Alguien llama}', '{Nadie llama}'],
-        ['{algo}', '{nada}', '{Quiero algo}', '{No quiero nada}'],
-        ['{alguno}', '{ninguno}', '{Algún día}', '{Ningún hombre}'],
-        ['{alguien}', '{nadie}', '{Vi a alguien}', '{No vi a nadie}'],
-        ['{cualquiera}', '{nadie}', '{Cualquier día}', '{No va nadie}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Apocopes of the indefinites'),
-      head: [T('Full form'), T('Apocope'), T('Use')],
-      rows: [
-        ['{alguno}', '{algún}', '{algún día}'],
-        ['{ninguno}', '{ningún}', '{ningún hombre}'],
-        ['{cualquiera}', '{cualquier}', '{cualquier día}'],
-        ['{bueno}', '{buen}', '{buen hombre}'],
-      ],
-    },
+    { caption: T('Asking'), head: [T('Word'), T('Asks for')], rows: [['¿quién?', T('person')], ['¿qué?', T('thing, definition')], ['¿cuál?', T('choice')], ['¿dónde?', T('place')], ['¿cuándo?', T('time')], ['¿cómo?', T('manner')], ['¿cuánto?', T('amount')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('To learn someone\'s name, you ask:'), options: [T('¿Cuál es su nombre?'), T('¿Qué es su nombre?'), T('¿Quién es su nombre?')], answer: 0, explanation: T('You are asking to identify one name among many. {¿qué es?} would ask for a definition of "name".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "¿___ años tienes?" (amount).'), answer: 'cuántos', hint: T('It agrees with {años}.'), explanation: T('{años} is masculine plural, and the word for amount agrees with it.') },
+    { kind: 'choose', prompt: T('Which sentence is written correctly?'), options: [T('No sé dónde está'), T('No sé donde está'), T('¿Donde está?')], answer: 0, explanation: T('{dónde} takes an accent in an indirect question too.') },
+    { kind: 'match', prompt: T('Match the question with the answer.'), pairs: [{ a: '¿Quién viene?', b: 'Pedro' }, { a: '¿Cuándo viene?', b: 'mañana' }, { a: '¿Dónde vive?', b: 'en la ciudad' }, { a: '¿Cómo está?', b: 'muy bien' }], answer: [0, 1, 2, 3], explanation: T('Each question word asks for a kind of answer: person, time, place, manner.') },
   ],
 };

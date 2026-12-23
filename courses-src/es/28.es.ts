@@ -2,147 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 28,
-  title: T('Los pronombres reflexivos'),
-  subtitle: T('me/te/se — lavarse, arrepentirse'),
+  title: T('Los pronombres relativos'),
+  subtitle: T('el que cree, lo que dice, donde están'),
   section: T('Los pronombres'),
-  body: C(`## El juego de los pronombres
+  bibleRef: ['JHN.8.12', 'GEN.22.2', 'MAT.18.20', 'JHN.1.6'],
+  body: C(`El relativo une dos oraciones y retoma un nombre ya dicho: {el hombre que habla}.
 
-El reflexivo repite al sujeto: {me}, {te}, {se}, {nos}, {os}, {se}.
+## que
 
-{me lavo} «me lavo» · {te levantas} «te levantas» · {se lava} «se lava» · {nos amamos} «nos amamos» · {os laváis} «os laváis».
+Es el más común, para personas y cosas: {la luz que alumbra}.
 
-Cuando el sujeto es de tercera persona ({él}, {ella}, {usted}, {ellos}, {ustedes}), el pronombre es siempre {se}: {se arrepintió} «se arrepintió» · {Se fueron} «se fueron».
+## el que, lo que
 
-## Reflexivo frente a recíproco
+{el que}, {la que}, {los que}, {las que} equivalen a «aquel que», «aquella que» y sus plurales: {el que cree}. {lo que} se refiere a una idea entera: {lo que dices}.
 
-**Reflexivo**: cada uno actúa sobre sí mismo · {Me miro al espejo} «me miro al espejo».
-**Recíproco**: dos o más intercambian acciones · {se aman} «se aman» · {se escribían} «se escribían» · {Se abrazaron} «se abrazaron».
+## quien
 
-La pista es el **plural** del verbo; el contexto decide.
+Solo para personas: {quien}, {quienes}. Aparece tras preposición o tras coma: {Isaac, a quien amas}. Solo, equivale a «el que»: {quien busca, halla}. Justo detrás del nombre se usa {que}: {el hombre que vino}.
 
-## Verbos siempre reflexivos
+## Con preposición
 
-Hay verbos que **nunca** aparecen sin {se}: {arrepentirse} «arrepentirse» · {quejarse} «quejarse» · {atreverse} «atreverse» · {acostumbrarse} · {darse cuenta} «darse cuenta» — {¡Vete!} «¡vete!».
+El artículo entra en medio: {la casa en la que vivo}, {el camino por el que vino}. {el cual}, {la cual} es más formal, y concuerda con el nombre.
 
-## El {se} que cambia el sentido
+## donde y cuyo
 
-• {dormir} «dormir» frente a {dormirse} «dormirse»
-• {ir} «ir» frente a {irse} «irse, marcharse»
-• {parecer} «parecer» frente a {parecerse} «parecerse» — {Se parece a su padre} «se parece a su padre»
-• {sentar} «sentar» frente a {sentarse} «sentarse»
-• {despertar} «despertar» frente a {despertarse} «despertarse»
-
-Bíblico: {Venga tu reino} «venga tu reino» · {Tuyos son los cielos} «tuyos son los cielos» — el reflexivo queda sobreentendido en la relación con Dios.`),
+{donde} vale para el lugar. {cuyo} indica posesión y concuerda con la cosa poseída, no con el dueño: {el rey cuya casa cayó}. En el habla se evita a menudo con «que su», pero la forma cuidada es {cuyo}.`),
   vocab: [
-    V('me lavo', 'lavarse', 'me lavo'),
-    V('se arrepintió', 'arrepentirse', 'se arrepintió'),
-    V('se aman', 'amarse', 'se aman (¡recíproco!)'),
-    V('dormirse', 'dormirse', 'dormirse (¡≠ dormir!)'),
-    V('Vete', 'irse', '¡vete!'),
-    V('se parece a su padre', 'parecerse', 'se parece a su padre'),
-    V('Se fueron', 'irse', 'Se fueron (¡3.ª persona!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿«dormir» frente a «dormirse»?'),
-    options: [
-      T('Iguales'),
-      T('Dormir frente a dormirse (¡el reflexivo cambia el sentido!)'),
-      T('Presente frente a pasado'),
-      T('Yo frente a él'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el reflexivo: «ellos ___ fueron» (se fueron)'),
-      answer: 'se',
-      hint: T('Regla §1: 3.ª persona = se.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué oración es RECÍPROCA?'),
-      options: [
-        T('Se miraron en el espejo'),
-        T('Se abrazaron al verse'),
-        T('Se lava las manos'),
-        T('Se arrepintió del pecado'),
-      ],
-      answer: 1,
-      hint: T('Regla §2: recíproco = dos agentes intercambian acciones.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el verbo con su sentido con «se»'),
-      pairs: [
-        { a: T('{ir}'), b: T('ir (movimiento)') },
-        { a: T('{irse}'), b: T('irse, marcharse') },
-        { a: T('{parecer}'), b: T('parecer (opinión)') },
-        { a: T('{parecerse}'), b: T('parecerse (a alguien)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('que', 'que', 'une una oración con un nombre'),
+    V('quien', 'quien', 'la persona que'),
+    V('lo que', 'lo que', 'aquello que'),
+    V('donde', 'donde', 'en el lugar en que'),
+    V('cuyo', 'cuyo', 'del cual, de quien'),
+    V('el cual', 'cual', 'que, en estilo formal'),
+    V('tres', 'tres', 'dos más uno'),
+    V('caer', 'caer', 'ir hacia abajo por su peso'),
+    V('enviar', 'enviar', 'hacer que alguien o algo vaya'),
+    V('medio', 'medio', 'centro; mitad'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El pronombre repite al sujeto: me, te, se, nos, os, se. En 3.ª persona es siempre «se».',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Recíproco = acciones intercambiadas entre varias personas: se aman, se escribían.'),
-    },
-    {
-      n: '3',
-      text: T('Algunos verbos son siempre reflexivos: arrepentirse, quejarse, atreverse, irse.'),
-    },
-    {
-      n: '4',
-      text: T('El reflexivo puede cambiar el sentido del verbo: dormir/dormirse, ir/irse.'),
-    },
+    { n: '1', text: T('{que} sirve para personas y cosas.') },
+    { n: '2', text: T('Preposición + {el que}, {la que} o, con personas, {quien}.') },
+    { n: '3', text: T('{cuyo} concuerda con lo que sigue: {cuya casa}.') },
   ],
   notes: [
-    {
-      label: T('Reflexivo o recíproco'),
-      text: T(
-        '{se} es reflexivo cuando un agente actúa sobre sí y recíproco cuando dos o más intercambian acciones: {se miran} (uno a otro) frente a {se mira} (a sí mismo). El número del verbo lo dice.',
-      ),
-    },
+    { label: T('La tilde separa'), text: T('Sin tilde, {que}, {quien}, {donde} unen oraciones. Con tilde, {qué}, {quién}, {dónde} preguntan.') },
   ],
   examples: [
-    { text: '{se arrepintió}', gloss: T('Se arrepintió (verbo siempre reflexivo).') },
-    { text: '{se aman}', gloss: T('Se aman (recíproco).') },
-    { text: '{Vete}', gloss: T('¡Vete! (irse + pronombre).') },
-    {
-      text: '{Se parece a su padre}',
-      gloss: T('Se parece a su padre (parecer frente a parecerse).'),
-    },
+    { text: 'el que me sigue, no andará en tinieblas', gloss: T('Quien va tras de mí tendrá claridad.') },
+    { text: 'Isaac, a quien amas', gloss: T('Isaac, tan querido para ti') },
+    { text: 'Porque donde están dos o tres congregados en mi nombre', gloss: T('Pues si unos pocos se reúnen por mí') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Paradigma reflexivo'),
-      head: [T('Sujeto'), T('Pronombre'), T('Ejemplo')],
-      rows: [
-        ['yo', '{me}', '{me lavo}'],
-        ['tú', '{te}', '{te levantas}'],
-        ['él/ella/usted', '{se}', '{se lava}'],
-        ['nosotros', '{nos}', '{nos amamos}'],
-        ['vosotros', '{os}', '{os laváis}'],
-        ['ellos/ustedes', '{se}', '{Se fueron}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Verbos que cambian con «se»'),
-      head: [T('Sin «se»'), T('Sentido A'), T('Con «se»'), T('Sentido B')],
-      rows: [
-        ['{dormir}', T('dormir'), '{dormirse}', T('dormirse')],
-        ['{ir}', T('ir'), '{irse}', T('irse')],
-        ['{parecer}', T('parecer'), '{parecerse}', T('parecerse')],
-        ['{despertar}', T('despertar a otro'), '{despertarse}', T('despertarse')],
-      ],
-    },
+    { caption: T('Los relativos'), head: [T('Relativo'), T('Para'), T('Ejemplo')], rows: [['que', T('personas y cosas'), 'el libro que leo'], ['quien', T('personas'), 'el amigo con quien hablo'], ['lo que', T('ideas'), 'lo que dices'], ['donde', T('lugar'), 'la casa donde vivo'], ['cuyo', T('posesión'), 'el hombre cuyo hijo vino']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Completa: {La mujer ___ canta es mi hermana}.'), options: [T('quien'), T('que'), T('cuya')], answer: 1, explanation: T('Sin preposición ni coma se usa {que}, también para personas.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «el rey ___ hija canta» (la hija es del rey).'), answer: 'cuya', hint: T('Concuerda con {hija}.'), explanation: T('El relativo de posesión concuerda con lo poseído: {hija} es femenino singular.') },
+    { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('la casa la que vivo en'), T('la casa en la que vivo'), T('la casa en quien vivo')], answer: 1, explanation: T('La preposición va delante del relativo, y {quien} es solo para personas.') },
+    { kind: 'match', prompt: T('Une el nombre con su continuación.'), pairs: [{ a: 'el amigo', b: 'con quien hablo' }, { a: 'la ciudad', b: 'donde vivo' }, { a: 'los libros', b: 'que leo' }], answer: [0, 1, 2], explanation: T('{quien} pide una persona, {donde} un lugar, y los libros se leen.') },
   ],
 };

@@ -2,146 +2,57 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  title: T('Nouns and cases'),
-  subtitle: T('Падежи — six grammatical relations'),
-  section: T('The noun: gender, number and the adjective'),
-  body: C(
-    'Russian does not use articles. Relations are marked by cases; six are principal. The nominative marks the subject; the accusative, the direct object; the genitive, possession, origin and complements of absence; the dative, the recipient; the instrumental, means or company; and the prepositional case, spatial and other relations after в, на, с, к, о, у, от, до and про. Gender is usually inferred from the nominative: masculine, feminine or neuter. After 2, 3 or 4, the noun takes the genitive singular: два слова. The plural has its own endings, while soft signs often change: слово → слова; день → дни. A case does not automatically equal a preposition: в начале means “in the beginning”, while в храм can mean “into the temple”.',
-  ),
+  title: T('Gender and the sentence without "to be"'),
+  subtitle: T('путь, жизнь, слово, имя'),
+  section: T('Gender, number and adjective'),
+  bibleRef: ['MAT.5.14', 'JHN.11.25', '1JN.4.16'],
+  body: C(`A Russian noun can be masculine, feminine or neuter. Gender belongs to the word, also for things: a house is "he", a word is "it".
+
+## The ending shows the gender
+
+A consonant or {й} at the end: masculine, like {дом} (dom) "house". {-а} or {-я}: feminine, like {вера} (vera) "faith" and {земля} (zemlya) "earth". {-о} or {-е}: neuter, like {слово} (slovo) "word" and {море} (more) "sea".
+
+Nouns in {-ь} can be masculine or feminine: {путь} (put’) "way" and {день} (den’) "day" are masculine; {жизнь} (zhizn’) "life" and {любовь} (lyubov’) "love" are feminine. The ten nouns in {-мя} are neuter: {имя} (imya) "name", {время} (vremya) "time".
+
+## My
+
+The word that goes with the noun changes with it: {мой дом} (moy dom) "my house", {моя вера} (moya vera) "my faith", {моё слово} (moyo slovo) "my word".
+
+## No verb "to be"
+
+In the present, Russian usually leaves out "is" and "are": {Он мой отец} (On moy otets) "He is my father". Between two nouns a dash is written: {Бог — любовь} (Bog — lyubov’) "God is love". The Synodal Bible often writes the old, solemn form: {есть} (yest’) "is" and {есмь} (yesm’) "am".`),
   vocab: [
-    V('Бог', 'бог', 'God'),
-    V('Бога', 'бог', 'God; genitive and accusative'),
-    V('Богу', 'бог', 'to God; dative'),
-    V('книга', 'книга', 'book; feminine'),
-    V('книги', 'книга', 'of books; genitive'),
-    V('книгу', 'книга', 'the book; accusative'),
-    V('слово', 'слово', 'word; neuter'),
-    V('слова', 'слово', 'words; plural, and genitive singular after a numeral'),
-    V('мир', 'мир', 'world; peace'),
-    V('небо', 'небо', 'heaven'),
-    V('сердце', 'сердце', 'heart; neuter'),
-    V('день', 'день', 'day; masculine'),
-    V('дни', 'день', 'days; plural'),
-    V('два', 'два', 'two'),
-    V('окно', 'окно', 'window; neuter'),
-    V('вода', 'вода', 'water; feminine'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What is the accusative of Бог?'),
-    options: [T('Бог'), T('Бога'), T('Богу')],
-    answer: 1,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('Complete: Я люблю Бога'), answer: 'Бога' },
-    { kind: 'fill', prompt: T('Complete: книга → книги'), answer: 'и' },
-    {
-      kind: 'choose',
-      prompt: T('Which case does к govern?'),
-      options: [T('Nominative'), T('Dative'), T('Instrumental')],
-      answer: 1,
-    },
+    V('дом', 'дом', 'house'),
+    V('отец', 'отец', 'father'),
+    V('мать', 'мать', 'mother'),
+    V('день', 'день', 'day'),
+    V('любовь', 'любовь', 'love'),
+    V('имя', 'имя', 'name'),
+    V('время', 'время', 'time'),
+    V('истина', 'истина', 'truth'),
+    V('воскресение', 'воскресение', 'resurrection'),
+    V('есмь', 'быть', 'am (old form)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The nominative is the reference form: {Бог}, {книга} and {слово} are the three columns of any table.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'The accusative of an animate masculine is the genitive: {Бога} can be “of God” or “God” as an object, and the shape does not say which.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'A neuter noun has one accusative shape, equal to the nominative: {слово} and {окно}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'After {два}, {три} and {четыре} the noun goes to the genitive singular: {два слова}, {четыре книги}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'The plural changes its marks: {слово} makes {слова} and {день} makes {дни}, and neither resembles the singular.',
-      ),
-    },
+    { n: '1', text: T('Consonant: masculine. {-а}, {-я}: feminine. {-о}, {-е}, {-мя}: neuter.') },
+    { n: '2', text: T('Noun in {-ь}: memorize the gender with the word.') },
+    { n: '3', text: T('"To be" in the present is usually left without a word.') },
   ],
   notes: [
-    {
-      label: T('Definiteness lives in inflection'),
-      text: T(
-        'Russian has no article, so definiteness goes into inflection. {книга} is the bare noun; {книга-то} adds it through the pronoun. Reading a case is reading a relation, not a sense.',
-      ),
-    },
-    {
-      label: T('When the case is not what it looks like'),
-      text: T(
-        '{Бога} is the most common shape of the masculine noun after {Бог}, and it is genitive and accusative at once: in {слово Бога} it is genitive, in {Я люблю Бога} it is accusative. The ending is the same in both, and the verb decides.',
-      ),
-    },
+    { label: T('Men in {-а}'), text: T('Some nouns in {-а} and {-я} refer to men and are masculine: {мужчина} (muzhchina) "man", {судья} (sud’ya) "judge". You say {мой судья} (moy sud’ya) "my judge".') },
   ],
   examples: [
-    { text: 'Бог создал небо и землю', gloss: T('God created heaven and earth') },
-    { text: 'Я люблю Бога', gloss: T('I love God; Бога is accusative') },
-    { text: 'слово Бога', gloss: T('the word of God; Бога is genitive') },
-    { text: 'Я читаю Книгу', gloss: T('I read the Book; Книгу is accusative') },
-    { text: 'два слова', gloss: T('two words; the noun goes to the genitive singular') },
-    { text: 'четыре книги', gloss: T('four books; книги is genitive singular') },
-    { text: 'нет слова Бога', gloss: T('there is no word of God; two genitives') },
-    { text: 'день и дни', gloss: T('day and days; the plural changes the mark') },
-    { text: 'окно', gloss: T('window; accusative equal to the nominative') },
-    { text: 'вода', gloss: T('water; the accusative adds -у: воду') },
+    { text: 'Вы — свет мира', translit: 'Vɨ — svet mira', gloss: T('You are the light of the world.') },
+    { text: 'Я есмь воскресение и жизнь', translit: 'Ya yesm’ voskreseniye i zhizn’', gloss: T('I am the resurrection and the life.') },
+    { text: 'Бог есть любовь', translit: 'Bog yest’ lyubov’', gloss: T('God is love.') },
   ],
   tables: [
-    {
-      caption: T('Paradigm of бог, книга and слово'),
-      head: [T('Case'), T('Masculine'), T('Feminine'), T('Neuter')],
-      rows: [
-        [T('Nominative'), T('бог'), T('книга'), T('слово')],
-        [T('Genitive'), T('бога'), T('книги'), T('слова')],
-        [T('Dative'), T('богу'), T('книге'), T('слову')],
-        [T('Accusative'), T('бога'), T('книгу'), T('слово')],
-        [T('Instrumental'), T('богом'), T('книгой'), T('словом')],
-        [T('Prepositional'), T('о Боге'), T('о книге'), T('о слове')],
-      ],
-    },
-    {
-      caption: T('The two shapes that are ambiguous'),
-      head: [T('Shape'), T('Possible cases'), T('What decides'), T('Example')],
-      rows: [
-        [T('бога'), T('genitive and accusative'), T('the verb'), T('Я люблю Бога')],
-        [T('богу'), T('dative'), T('the preposition'), T('к Богу')],
-        [T('о Боге'), T('prepositional'), T('the preposition о'), T('говорим о Боге')],
-        [
-          T('слово'),
-          T('nominative and accusative'),
-          T('the neuter does not change'),
-          T('Я знаю слово'),
-        ],
-      ],
-    },
-    {
-      caption: T('The noun after a numeral'),
-      head: [T('Numeral'), T('Case of the noun'), T('Example'), T('Gloss')],
-      rows: [
-        [T('один'), T('nominative singular'), T('один день'), T('one day')],
-        [T('два, три, четыре'), T('genitive singular'), T('два слова'), T('two words')],
-        [T('пять and up'), T('genitive plural'), T('пять слов'), T('five words')],
-        [
-          T('двадцать один'),
-          T('nominative singular'),
-          T('двадцать один день'),
-          T('twenty-one days'),
-        ],
-      ],
-    },
+    { caption: T('The three genders'), head: [T('Gender'), T('Ending'), T('Examples')], rows: [[T('masculine'), T('consonant, -й, -ь'), 'дом, путь'], [T('feminine'), '-а, -я, -ь', 'вера, земля, жизнь'], [T('neuter'), '-о, -е, -мя', 'слово, море, имя']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which of these nouns is neuter?'), options: [T('земля'), T('путь'), T('время')], answer: 2, explanation: T('Nouns in {-мя} are neuter. {земля} is feminine and {путь} is masculine.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with the right form of {мой}: "___ жизнь" ("my life").'), answer: 'моя', hint: T('{жизнь} ends in {-ь}: remember its gender.'), explanation: T('{жизнь} is feminine, so it takes {моя}.') },
+    { kind: 'choose', prompt: T('How do you say "She is my mother" in present-day Russian?'), options: [T('Она мой мать.'), T('Она есмь моя мать.'), T('Она моя мать.')], answer: 2, explanation: T('The verb is left out, and {мать} is feminine: {моя}. {есмь} was only for "I".') },
+    { kind: 'match', prompt: T('Match the noun with its gender.'), pairs: [{ a: 'дом', b: T('masculine, because it ends in a consonant') }, { a: 'вера', b: T('feminine, because it ends in -а') }, { a: 'море', b: T('neuter, because it ends in -е') }, { a: 'имя', b: T('neuter, because it ends in -мя') }], answer: [0, 1, 2, 3], explanation: T('The end of the word shows the gender in most nouns.') },
   ],
 };

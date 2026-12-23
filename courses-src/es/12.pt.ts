@@ -2,121 +2,67 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 12,
-  title: T('Os advérbios de tempo'),
-  subtitle: T('hoy, mañana, siempre — a linha do tempo'),
-  section: T('Adjetivos e advérbios'),
-  body: C(`## Os três tempos básicos
+  title: T('Verbos irregulares de cada dia'),
+  subtitle: T('voy, tengo, vengo, hago, digo, doy'),
+  section: T('Os verbos'),
+  bibleRef: ['JHN.14.2', 'MAT.5.6', 'JHN.10.28'],
+  body: C(`Os verbos mais usados são também os mais irregulares. Quase todos fogem da regra na forma de «eu».
 
-{hoy} «hoje» · {ayer} «ontem» · {mañana} «amanhã». Acrescente {por la} para marcar a parte do dia: {hoy por la mañana} «hoje de manhã» · {ayer por la tarde} «ontem à tarde» · {mañana por la noche} «amanhã à noite».
+## Eu com -go
 
-O trocadilho {mañana por la mañana} é correto e tradicional: {mañana} é advérbio, {por la mañana} é locução.
+{tengo} «tenho», {vengo} «venho», {hago} «faço», {digo} «digo», {pongo} «ponho», {salgo} «saio», {oigo} «ouço».
 
-## Outros pontos da linha
+## Eu com -oy
 
-{ahora} «agora» · {luego} «depois, logo» · {entonces} «então» · {pronto} «cedo, em breve» · {ya} «já» · {todavía} «ainda» · {mientras} «enquanto» · {durante} «durante».
+{soy}, {estoy}, {voy} «vou», {doy} «dou».
 
-## Frequência
+## Outros
 
-A série completa é: {siempre} «sempre» · {casi siempre} «quase sempre» · {casi nunca} «quase nunca» · {nunca} «nunca» · {jamás} «jamais» (mais enfático) · {a veces} «às vezes» · {a menudo} «amiúde» · {de vez en cuando} «de vez em quando».
-## Tempo como substantivo
+{sé} «sei», de {saber}; {veo} «vejo», de {ver}. Os em {-cer} costumam fazer {-zco}: {conozco} «conheço».
 
-{hoy} e {mañana} também funcionam como substantivos de uso temporal: {el hoy} «o presente» · {el mañana} «o futuro» · {el ayer} «o passado». Em {hoy}, o {h} é mudo.
+## Ter e dever
 
-Ex.: {Velad, porque no sabéis el día} «vigiai, pois não sabeis o dia» (Mt 24:42 — {porque} seguido de presente atemporal, como em português).`),
+{tener} indica posse, idade e sensações: {tengo hambre} «tenho fome», {tengo sed} «tenho sede». Com {que} e infinitivo, indica obrigação: {tengo que orar} «tenho que orar».
+
+## Ir a
+
+{ir} + {a} + infinitivo fala do que está para acontecer: {voy a preparar} «vou preparar». O {a} é obrigatório, e em português não existe.
+
+## Há
+
+«Há» é {hay}, igual no singular e no plural: {hay luz}, {hay muchas moradas} «há muitas moradas».`),
   vocab: [
-    V('hoy', 'hoy', 'hoje'),
-    V('mañana', 'mañana', 'amanhã'),
-    V('ayer', 'ayer', 'ontem'),
-    V('siempre', 'siempre', 'sempre'),
-    V('a veces', 'vez', 'às vezes'),
-    V('el mañana', 'mañana', 'o amanhã (substantivo!)'),
-    V('el día', 'día', 'o dia (Mt 24:42)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"mañana por la mañana"?'),
-    options: [
-      T('Erro de repetição'),
-      T('Correto: "amanhã de manhã" (advérbio + locução!)'),
-      T('Só poético'),
-      T('Plural'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: "___ por la mañana" (hoje de manhã)'),
-      answer: 'hoy',
-      hint: T('Regra §1: o advérbio vem primeiro.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase usa o advérbio como SUBSTANTIVO?'),
-      options: [
-        T('Mañana es frío'),
-        T('El mañana será mejor'),
-        T('Ayer fui al mercado'),
-        T('Hoy no trabajo'),
-      ],
-      answer: 1,
-      hint: T('Regra §3: substantivo precisa de artigo.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o advérbio ao valor'),
-      pairs: [
-        { a: T('{siempre}'), b: T('sempre') },
-        { a: T('{a veces}'), b: T('às vezes') },
-        { a: T('{casi nunca}'), b: T('quase nunca') },
-        { a: T('{todavía}'), b: T('ainda') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('ir', 'ir', 'ir'),
+    V('tener', 'tener', 'ter'),
+    V('venir', 'venir', 'vir'),
+    V('hacer', 'hacer', 'fazer'),
+    V('decir', 'decir', 'dizer'),
+    V('dar', 'dar', 'dar'),
+    V('saber', 'saber', 'saber'),
+    V('conocer', 'conocer', 'conhecer'),
+    V('hambre', 'hambre', 'fome'),
+    V('sed', 'sed', 'sede'),
   ],
   rules: [
-    { n: '1', text: T('hoy/ayer/mañana + por la (mañana/tarde/noche) marca a parte do dia.') },
-    { n: '2', text: T('Nunca no pode iniciar a frase; use No + verbo: No viene nunca.') },
-    { n: '3', text: T('Com artigo, o advérbio vira substantivo: el hoy, el mañana, el ayer.') },
+    { n: '1', text: T('Em «eu»: {tengo}, {vengo}, {hago}, {digo}; {voy}, {doy}.') },
+    { n: '2', text: T('{ir a} + infinitivo: o que está para acontecer.') },
+    { n: '3', text: T('{hay} serve para o singular e para o plural.') },
   ],
   notes: [
-    {
-      label: T('O presente habitual'),
-      text: T(
-        'O advérbio de tempo marca quando, não o tempo gramatical. {Siempre} com presente dá hábito; com pretérito dá apenas o passado da frase. O tempo vem do verbo, o advérbio só situa.',
-      ),
-    },
+    { label: T('saber e conocer'), text: T('{saber} é ter a informação: {sé dónde está}. {conocer} é ter contato com alguém ou algo: {conozco al pastor} «conheço o pastor».') },
   ],
   examples: [
-    { text: '{hoy}', gloss: T('Hoje.') },
-    { text: '{mañana por la mañana}', gloss: T('Amanhã de manhã.') },
-    { text: '{el mañana}', gloss: T('O futuro (advérbio virado em substantivo!).') },
-    { text: '{el día}', gloss: T('O dia (Mt 24:42).') },
+    { text: 'voy, pues, a preparar lugar para vosotros', gloss: T('Vou, pois, preparar lugar para vós.') },
+    { text: 'y yo les doy vida eterna', gloss: T('E eu lhes dou vida eterna.') },
+    { text: 'los que tienen hambre y sed de justicia', gloss: T('Os que têm fome e sede de justiça') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Advérbios de tempo'),
-      head: [T('Advérbio'), T('Valor'), T('Exemplo')],
-      rows: [
-        ['{hoy}', T('hoje'), '{hoy es lunes}'],
-        ['{ayer}', T('ontem'), '{ayer fue fiesta}'],
-        ['{mañana}', T('amanhã'), '{mañana vendré}'],
-        ['{ahora}', T('agora'), '{ahora no puedo}'],
-        ['{luego}', T('depois'), '{luego te lo digo}'],
-        ['{entonces}', T('então'), '{entonces llegó}'],
-        ['{pronto}', T('cedo, em breve'), '{pronto vuelvo}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Escala de frequência'),
-      head: [T('Grau'), T('Forma'), T('Tradução')],
-      rows: [
-        ['100%', '{siempre}', T('sempre')],
-        ['quase 100%', '{casi siempre}', T('quase sempre')],
-        ['às vezes', '{a veces}, {a menudo}', T('às vezes, amiúde')],
-        ['quase nunca', '{casi nunca}', T('quase nunca')],
-        ['0%', '{nunca}, {jamás}', T('nunca, jamais')],
-      ],
-    },
+    { caption: T('Presente de cinco irregulares'), head: [T('Pessoa'), 'ir', 'tener', 'venir', 'hacer', 'decir'], rows: [['yo', 'voy', 'tengo', 'vengo', 'hago', 'digo'], ['tú', 'vas', 'tienes', 'vienes', 'haces', 'dices'], ['él, ella, usted', 'va', 'tiene', 'viene', 'hace', 'dice'], ['nosotros', 'vamos', 'tenemos', 'venimos', 'hacemos', 'decimos'], ['vosotros', 'vais', 'tenéis', 'venís', 'hacéis', 'decís'], ['ellos, ustedes', 'van', 'tienen', 'vienen', 'hacen', 'dicen']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Como se diz «dou» ({dar})?'), options: [T('doy'), T('do'), T('dao')], answer: 0, explanation: T('{dar} faz «eu» em {-oy}, como {voy}, {soy} e {estoy}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Yo ___ la verdad» ({decir}, presente).'), answer: 'digo', hint: T('É um dos verbos com {-go} em «eu».'), explanation: T('{decir} muda a vogal e ganha {-g-}: {digo}.') },
+    { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('Voy a orar'), T('Voy orar'), T('Va a oro')], answer: 0, explanation: T('Entre {ir} e o infinitivo entra {a}.') },
+    { kind: 'match', prompt: T('Ligue a forma ao infinitivo.'), pairs: [{ a: 'vengo', b: 'venir' }, { a: 'va', b: 'ir' }, { a: 'hace', b: 'hacer' }, { a: 'sé', b: 'saber' }], answer: [0, 1, 2, 3], explanation: T('{va} não se parece com {ir}, e {sé} perde quase todo o verbo. São formas para guardar de memória.') },
   ],
 };

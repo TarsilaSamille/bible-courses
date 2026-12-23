@@ -2,139 +2,57 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  title: T('Substantivos e casos'),
-  subtitle: T('Падежи — seis relaciones gramaticales'),
-  section: T('O nome: gênero, número e adjetivo'),
-  body: C(
-    'O russo não usa artigos. As relações se marcam por casos; seis são principais. Nominativo identifica o sujeito; acusativo, objeto direto; genitivo, posse, origem e complemento de ausência; dativo, destinatário; instrumental, meio ou companhia; prepositivo, relação espacial sem preposição explícita após в, на, с, к, о, у, от, до e про. O gênero deduz-se geralmente do nominativo: masculino, feminino ou neutro. Depois de 2, 3 ou 4, o substantivo vai ao genitivo singular: два слова. O plural acrescenta formas próprias, mas os sinais brandos muitas vezes mudam: слово → слова; день → дни. O caso não traduz uma preposição automaticamente: в начале significa “no início”, mas в храм pode significar “para dentro do templo”.',
-  ),
+  title: T('O gênero e a frase sem «ser»'),
+  subtitle: T('путь, жизнь, слово, имя'),
+  section: T('Gênero, número e adjetivo'),
+  bibleRef: ['MAT.5.14', 'JHN.11.25', '1JN.4.16'],
+  body: C(`O nome russo pode ser masculino, feminino ou neutro. O neutro é um terceiro gênero, que o português não tem.
+
+## O final mostra o gênero
+
+Consoante ou {й} no fim: masculino, como {дом} (dom) «casa». {-а} ou {-я}: feminino, como {вера} (vera) «fé» e {земля} (zemlya) «terra». {-о} ou {-е}: neutro, como {слово} (slovo) «palavra» e {море} (more) «mar».
+
+Nomes em {-ь} podem ser masculinos ou femininos: {путь} (put’) «caminho» e {день} (den’) «dia» são masculinos; {жизнь} (zhizn’) «vida» e {любовь} (lyubov’) «amor» são femininos. Os dez nomes em {-мя} são neutros: {имя} (imya) «nome», {время} (vremya) «tempo».
+
+## Meu, minha
+
+A palavra que acompanha o nome muda com ele: {мой дом} (moy dom) «minha casa», {моя вера} (moya vera) «minha fé», {моё слово} (moyo slovo) «minha palavra».
+
+## Sem verbo «ser»
+
+No presente, o russo costuma dispensar «é» e «são»: {Он мой отец} (On moy otets) «Ele é meu pai». Entre dois nomes se escreve um traço: {Бог — любовь} (Bog — lyubov’) «Deus é amor». A Bíblia Sinodal muitas vezes escreve a forma antiga e solene: {есть} (yest’) «é» e {есмь} (yesm’) «sou».`),
   vocab: [
-    V('Бог', 'бог', 'Deus'),
-    V('Бога', 'бог', 'a Deus; genitivo e acusativo'),
-    V('Богу', 'бог', 'a Deus; dativo'),
-    V('книга', 'книга', 'livro; feminino'),
-    V('книги', 'книга', 'de livros; genitivo'),
-    V('книгу', 'книга', 'o livro; acusativo'),
-    V('слово', 'слово', 'palavra; neutro'),
-    V('слова', 'слово', 'palavras; plural, e genitivo singular após numeral'),
-    V('мир', 'мир', 'mundo; paz'),
-    V('небо', 'небо', 'céu'),
-    V('сердце', 'сердце', 'coração; neutro'),
-    V('день', 'день', 'dia; masculino'),
-    V('дни', 'день', 'dias; plural'),
-    V('два', 'два', 'dois'),
-    V('окно', 'окно', 'janela; neutro'),
-    V('вода', 'вода', 'água; feminino'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual é o acusativo de Бог (masculino animado)?'),
-    options: [T('Бог'), T('Бога'), T('Богу')],
-    answer: 1,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('Complete: Я люблю Бога'), answer: 'Бога' },
-    { kind: 'fill', prompt: T('Complete: книга → книги'), answer: 'и' },
-    {
-      kind: 'choose',
-      prompt: T('Qual caso rege к?'),
-      options: [T('Nominativo'), T('Dativo'), T('Instrumental')],
-      answer: 1,
-    },
+    V('дом', 'дом', 'casa'),
+    V('отец', 'отец', 'pai'),
+    V('мать', 'мать', 'mãe'),
+    V('день', 'день', 'dia'),
+    V('любовь', 'любовь', 'amor'),
+    V('имя', 'имя', 'nome'),
+    V('время', 'время', 'tempo'),
+    V('истина', 'истина', 'verdade'),
+    V('воскресение', 'воскресение', 'ressurreição'),
+    V('есмь', 'быть', 'sou (forma antiga)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O nominativo é a forma de referência: {Бог}, {книга} e {слово} são as três colunas de qualquer tabela.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'O acusativo do masculino animado é o genitivo: {Бога} pode ser «de Deus» ou «Deus» como objeto, e a forma não diz qual.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('O neutro tem uma forma só de acusativo, igual ao nominativo: {слово} e {окно}.'),
-    },
-    {
-      n: '4',
-      text: T(
-        'Depois de {два}, {три} e {четыре} o substantivo vai ao genitivo singular: {два слова}, {четыре книги}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'O plural troca sinais: {слово} faz {слова} e {день} faz {дни}, e nenhum dos dois se parece com o singular.',
-      ),
-    },
+    { n: '1', text: T('Consoante: masculino. {-а}, {-я}: feminino. {-о}, {-е}, {-мя}: neutro.') },
+    { n: '2', text: T('Nome em {-ь}: decore o gênero junto com a palavra.') },
+    { n: '3', text: T('«Ser» no presente costuma ficar sem palavra.') },
   ],
   notes: [
-    {
-      label: T('A definitude vai na flexão'),
-      text: T(
-        'O russo não tem artigo, então a informação de definitude vai para a flexão. {книга} é o substantivo nu; {книга-то} a acrescenta pelo pronome. Ler um caso é ler uma relação, e não um sentido.',
-      ),
-    },
-    {
-      label: T('Quando o caso não é o que parece'),
-      text: T(
-        '{Бога} é a forma mais usada do substantivo masculino depois de {Бог}, e é ao mesmo tempo genitivo e acusativo: em {слово Бога} é genitivo, em {Я люблю Бога} é acusativo. A terminação é a mesma nos dois, e quem decide é o verbo.',
-      ),
-    },
+    { label: T('Homens em {-а}'), text: T('Alguns nomes em {-а} e {-я} designam homens e são masculinos: {мужчина} (muzhchina) «homem», {судья} (sud’ya) «juiz». Diz-se {мой судья} (moy sud’ya) «meu juiz».') },
   ],
   examples: [
-    { text: 'Бог создал небо и землю', gloss: T('Deus criou o céu e a terra') },
-    { text: 'Я люблю Бога', gloss: T('amo a Deus; Бога em acusativo') },
-    { text: 'слово Бога', gloss: T('a palavra de Deus; Бога em genitivo') },
-    { text: 'Я читаю Книгу', gloss: T('leio o Livro; Книгу em acusativo') },
-    { text: 'два слова', gloss: T('duas palavras; o substantivo vai ao genitivo singular') },
-    { text: 'четыре книги', gloss: T('quatro livros;Livros em genitivo singular') },
-    { text: 'нет слова Бога', gloss: T('não há palavra de Deus; dois genitivos') },
-    { text: 'день и дни', gloss: T('dia e dias; o plural troca a marca') },
-    { text: 'окно', gloss: T('janela; acusativo igual ao nominativo') },
-    { text: 'вода', gloss: T('água; o acusativo acrescenta -у: воду') },
+    { text: 'Вы — свет мира', translit: 'Vɨ — svet mira', gloss: T('Vós sois a luz do mundo.') },
+    { text: 'Я есмь воскресение и жизнь', translit: 'Ya yesm’ voskreseniye i zhizn’', gloss: T('Eu sou a ressurreição e a vida.') },
+    { text: 'Бог есть любовь', translit: 'Bog yest’ lyubov’', gloss: T('Deus é amor.') },
   ],
   tables: [
-    {
-      caption: T('Paradigma de бог, книга e слово'),
-      head: [T('Caso'), T('Masculino'), T('Feminino'), T('Neutro')],
-      rows: [
-        [T('Nominativo'), T('бог'), T('книга'), T('слово')],
-        [T('Genitivo'), T('бога'), T('книги'), T('слова')],
-        [T('Dativo'), T('богу'), T('книге'), T('слову')],
-        [T('Acusativo'), T('бога'), T('книгу'), T('слово')],
-        [T('Instrumental'), T('богом'), T('книгой'), T('словом')],
-        [T('Prepositivo'), T('о Боге'), T('о книге'), T('о слове')],
-      ],
-    },
-    {
-      caption: T('As duas formas que são ambíguas'),
-      head: [T('Forma'), T('Casos possíveis'), T('O que decide'), T('Exemplo')],
-      rows: [
-        [T('бога'), T('genitivo e acusativo'), T('o verbo'), T('Я люблю Бога')],
-        [T('богу'), T('dativo'), T('a preposição'), T('к Богу')],
-        [T('о Боге'), T('prepositivo'), T('a preposição o'), T('говорим о Боге')],
-        [T('слово'), T('nominativo e acusativo'), T('o neutro não muda'), T('Я знаю слово')],
-      ],
-    },
-    {
-      caption: T('O substantivo depois do numeral'),
-      head: [T('Numeral'), T('Caso do substantivo'), T('Exemplo'), T('Glosa')],
-      rows: [
-        [T('один'), T('nominativo singular'), T('один день'), T('um dia')],
-        [T('два, три, четыре'), T('genitivo singular'), T('два слова'), T('duas palavras')],
-        [T('пять ou mais'), T('genitivo plural'), T('пять слов'), T('cinco palavras')],
-        [
-          T('двадцать один'),
-          T('nominativo singular'),
-          T('двадцать один день'),
-          T('vinte e um dias'),
-        ],
-      ],
-    },
+    { caption: T('Os três gêneros'), head: [T('Gênero'), T('Final'), T('Exemplos')], rows: [[T('masculino'), T('consoante, -й, -ь'), 'дом, путь'], [T('feminino'), '-а, -я, -ь', 'вера, земля, жизнь'], [T('neutro'), '-о, -е, -мя', 'слово, море, имя']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual destes nomes é neutro?'), options: [T('земля'), T('путь'), T('время')], answer: 2, explanation: T('Nomes em {-мя} são neutros. {земля} é feminino e {путь} é masculino.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com a forma certa de {мой}: «___ жизнь» («minha vida»).'), answer: 'моя', hint: T('{жизнь} termina em {-ь}: lembre o gênero.'), explanation: T('{жизнь} é feminino, por isso pede {моя}.') },
+    { kind: 'choose', prompt: T('Como se diz «Ela é minha mãe» no russo de hoje?'), options: [T('Она мой мать.'), T('Она есмь моя мать.'), T('Она моя мать.')], answer: 2, explanation: T('O verbo fica de fora, e {мать} é feminino: {моя}. {есмь} só servia para «eu».') },
+    { kind: 'match', prompt: T('Ligue o nome ao gênero.'), pairs: [{ a: 'дом', b: T('masculino, por terminar em consoante') }, { a: 'вера', b: T('feminino, por terminar em -а') }, { a: 'море', b: T('neutro, por terminar em -е') }, { a: 'имя', b: T('neutro, por terminar em -мя') }], answer: [0, 1, 2, 3], explanation: T('O final da palavra indica o gênero na maior parte dos nomes.') },
   ],
 };

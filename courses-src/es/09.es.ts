@@ -2,135 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  title: T('El comparativo y el superlativo'),
-  subtitle: T('más/menos — el más… (¡relativo!)'),
+  title: T('Los adverbios'),
+  subtitle: T('ciertamente, muy bien, todavía no, ya'),
   section: T('Adjetivos y adverbios'),
-  body: C(`## Comparativo de desigualdad
+  bibleRef: ['PSA.23.6', '1CO.13.12', 'LUK.23.43', 'JHN.20.17'],
+  body: C(`El adverbio dice cómo, cuánto o cuándo. No cambia de género ni de número.
 
-Se forma con {más} o {menos} + adjetivo, y el adjetivo **no** cambia: {más grande} «más grande» · {menos claro} «menos claro» · {más difícil} «más difícil». Para la igualdad, {tan} … {como}: {tan bueno como} «tan bueno como».
+## Con -mente
 
-A diferencia del inglés, el español no puede empezar frase con {más}: escribe {Más vale}, nunca «*Más vale»! Y cuando se comparan términos muy distintos hace falta {que} o {de lo que}: {Es más alto de lo que era} «es más alto de lo que era».
+Se añade {-mente} al femenino del adjetivo: {clara}, {claramente}; {cierta}, {ciertamente}. Si el adjetivo lleva tilde, la conserva: {fácil}, {fácilmente}.
 
-## ¿{que} o {como}?
+## bien y mal
 
-• {que} = **comparación**, traduce «que» comparativo: {mayor que} «mayor que» · {mejor que} «mejor que».
-• {como} = **igualdad**: {es como tú} «es como tú».
+{bueno} y {malo} son adjetivos; {bien} y {mal} son adverbios: {el pan es bueno}, {canta bien}.
 
-Patrón: {más} + adjetivo + **{que}** + término. Las expresiones fijas ganan: {más que} «más que».
+## muy y mucho
 
-## Comparativos irregulares
+{muy} va ante adjetivo o adverbio: {muy fuerte}, {muy bien}. {mucho} va con el verbo, y concuerda cuando acompaña a un nombre: {ama mucho}, {mucha fe}. Ante {más}, {menos}, {mejor} y {peor} se usa {mucho}: {mucho mejor}.
 
-• {bueno} → {mejor} «mejor» (superlativo {el mejor})
-• {malo} → {peor} «peor» ({el peor})
-• {grande} → {mayor} «mayor» ({el mayor})
-• {pequeño} → {menor} «menor» ({el menor})
+## Cuándo
 
-## Superlativo relativo
+{ayer}, {hoy}, {mañana} ordenan los días; {antes}, {ahora}, {después} ordenan los momentos; {siempre} y {nunca} son los dos extremos.
 
-Necesita artículo: {el más grande} «el más grande» · {la mejor} «la mejor» · {los más jóvenes} «los más jóvenes». En frases como {es la mejor} el artículo puede caerse.
+## ya y todavía
 
-Bíblico: 1 Co 13.13 {Ahora permanecen la fe, la esperanza y el amor, estos tres; pero el mayor de ellos es el amor} «el mayor de ellos es el amor».
-
-## Superlativo absoluto
-
-Sin artículo, con el sufijo {-ísimo}: {buenísimo} «buenísimo» · {grandísimo} «grandísimo» · {muchísimo} «muchísimo» · {cercanísimo} «cercanísimo». También es frecuente {muy} + adjetivo.`),
+{ya} indica que algo ocurrió o empezó, y {ya no}, que terminó. {todavía} indica que algo sigue, igual que {aún}: {todavía no} deja abierta la espera. Para oponer dos ideas se usa otra expresión, {sin embargo}.`),
   vocab: [
-    V('más grande', 'grande', 'más grande'),
-    V('mejor', 'bueno', 'mejor (¡irregular!)'),
-    V('peor', 'malo', 'peor'),
-    V('el más grande', 'grande', 'el más grande (¡relativo!)'),
-    V('buenísimo', 'bueno', 'buenísimo (¡-ísimo!)'),
-    V('mayor', 'grande', 'mayor (¡irregular!)'),
-    V('el amor', 'amor', 'el amor (1 Co 13.13)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«el más grande» frente a «grandísimo»?'),
-    options: [
-      T('Iguales'),
-      T('Relativo (el más grande, con artículo) frente a absoluto (¡grandísimo!)'),
-      T('Lo contrario'),
-      T('Error'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Comparativo irregular de «bueno»: ___ (mejor)'),
-      answer: 'mejor',
-      hint: T('Regla §4 — solo cuatro irregulares.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué oración está CORRECTA?'),
-      options: [
-        T('Es más alto que su padre'),
-        T('Más vale que vengas'),
-        T('Es más alto como su padre'),
-        T('Es el más alto que su padre'),
-      ],
-      answer: 1,
-      hint: T('Regla §1: «más» nunca inicia la oración.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa el superlativo relativo: «___ mayor de ellos es el amor» (1 Co 13.13)'),
-      answer: 'el',
-      hint: T('Regla §5: el superlativo relativo lleva artículo.'),
-    },
+    V('bien', 'bien', 'de buena manera'),
+    V('mal', 'mal', 'de mala manera'),
+    V('muy', 'muy', 'en alto grado'),
+    V('mucho', 'mucho', 'en gran cantidad'),
+    V('hoy', 'hoy', 'en este día'),
+    V('ahora', 'ahora', 'en este momento'),
+    V('siempre', 'siempre', 'en todo momento'),
+    V('nunca', 'nunca', 'en ningún momento'),
+    V('ya', 'ya', 'desde este momento o antes'),
+    V('todavía', 'todavía', 'aún, hasta este momento'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Comparativo con más/menos (¡invariable!); «más» nunca inicia la oración: Más vale.'),
-    },
-    {
-      n: '2',
-      text: T('La comparación lleva que (mayor que); la igualdad lleva como (tan bueno como).'),
-    },
-    { n: '3', text: T('Solo cuatro comparativos irregulares: mejor, peor, mayor, menor.') },
-    {
-      n: '4',
-      text: T(
-        'El superlativo relativo lleva artículo (el más grande); el absoluto usa -ísimo (buenísimo).',
-      ),
-    },
+    { n: '1', text: T('Femenino del adjetivo + {-mente}: {claramente}.') },
+    { n: '2', text: T('{muy} + adjetivo o adverbio; {mucho} con verbos y con nombres.') },
+    { n: '3', text: T('{todavía no}: no ha ocurrido, pero se espera; {ya no}: ocurría y terminó.') },
   ],
   notes: [
-    {
-      label: T('Comparar personas con cuidado'),
-      text: T(
-        '{más} + adjetivo + {que} compara con personas; {tan} + adjetivo + {como} hace lo mismo. {más} + sustantivo + {de} compara cosas. Cambiar las dos formas cambia el sentido, no solo la gramática.',
-      ),
-    },
+    { label: T('aún y aun'), text: T('Con tilde, {aún} equivale a {todavía}. Sin tilde, {aun} equivale a «incluso»: {aun el viento}.') },
   ],
   examples: [
-    { text: '{más grande}', gloss: T('Más grande.') },
-    { text: '{mejor}', gloss: T('Mejor.') },
-    { text: '{el más grande}', gloss: T('El más grande.') },
-    { text: '{buenísimo}', gloss: T('Buenísimo (superlativo absoluto).') },
+    { text: 'hoy estarás conmigo en el paraíso', gloss: T('Antes de que acabe el día entrarás allí junto a mí.') },
+    { text: 'Ahora vemos por espejo, oscuramente', gloss: T('Por el momento la visión es borrosa, como un reflejo.') },
+    { text: 'aún no he subido a mi Padre', gloss: T('Todavía no estoy arriba con mi Padre.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Comparativos irregulares'),
-      head: [T('Positivo'), T('Comparativo'), T('Superlativo relativo'), T('Superlativo absoluto')],
-      rows: [
-        ['{bueno}', '{mejor}', '{el mejor}', '{buenísimo}'],
-        ['{malo}', '{peor}', '{el peor}', '{malísimo}'],
-        ['{grande}', '{mayor}', '{el mayor}', '{grandísimo}'],
-        ['{pequeño}', '{menor}', '{el menor}', '{pequeñísimo}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Los tres usos'),
-      head: [T('Tipo'), T('Forma'), T('Ejemplo'), T('¿Necesita artículo?')],
-      rows: [
-        [T('comparativo'), '{más} + adj.', '{más grande}', T('no')],
-        [T('igualdad'), '{tan} + adj. + {como}', '{tan bueno como}', T('no')],
-        [T('sup. relativo'), '{el} + {más} + adj.', '{el más grande}', T('sí')],
-        [T('sup. absoluto'), 'adj. + {-ísimo}', '{buenísimo}', T('no')],
-      ],
-    },
+    { caption: T('muy o mucho'), head: [T('Va con'), T('Forma'), T('Ejemplo')], rows: [[T('adjetivo'), 'muy', 'muy fuerte'], [T('adverbio'), 'muy', 'muy bien'], [T('verbo'), 'mucho', 'ama mucho'], [T('nombre'), 'mucho, mucha, muchos, muchas', 'muchas ovejas'], ['más, menos, mejor, peor', 'mucho', 'mucho mejor']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('Canta muy bien'), T('Canta mucho bien'), T('Canta muy bueno')], answer: 0, explanation: T('{bien} es adverbio y pide {muy}. {bueno} es adjetivo y no modifica al verbo así.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Forma el adverbio en {-mente} de {fácil}. «Aprende ___».'), answer: 'fácilmente', hint: T('El adjetivo es igual en masculino y en femenino.'), explanation: T('Se añade {-mente}, y la tilde de {fácil} se conserva.') },
+    { kind: 'choose', prompt: T('{Todavía no canta} quiere decir que él:'), options: [T('no canta aún'), T('dejó de cantar'), T('canta desde antes')], answer: 0, explanation: T('{todavía no} deja la puerta abierta: puede ocurrir. {ya no} dice que terminó.') },
+    { kind: 'match', prompt: T('Une el adverbio con su sentido.'), pairs: [{ a: 'ayer', b: T('el día anterior a este') }, { a: 'mañana', b: T('el día posterior a este') }, { a: 'siempre', b: T('en todo momento') }, { a: 'nunca', b: T('en ningún momento') }], answer: [0, 1, 2, 3], explanation: T('Son cuatro marcas de tiempo que no cambian de forma.') },
   ],
 };

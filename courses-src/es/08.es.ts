@@ -2,144 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Los adjetivos'),
-  subtitle: T('posición + apocopla (¡buen/gran!)'),
+  title: T('Comparar'),
+  subtitle: T('más grande que, tan fuerte como, el mayor'),
   section: T('Adjetivos y adverbios'),
-  body: C(`## Concordancia
+  bibleRef: ['1CO.13.13', 'JHN.15.13', 'JHN.10.29'],
+  body: C(`Para comparar, el español usa {más}, {menos} y {tan}.
 
-El adjetivo concuerda en género y número con el sustantivo: {bueno} → {buena}, {buenos}, {buenas} · {feliz} → {felices} · {grande} → {grandes}. Las nacionalidades en consonante también varían: {español} → {española}, {francés} → {francesa}. {hermano} → {hermanos} / {hermanas} «hermano / hermana».
+## Superioridad e inferioridad
 
-## Posición: antes o después
+{más} o {menos} + adjetivo + {que}: {más fuerte que él}. El segundo término se une con {que}.
 
-**Después** del sustantivo el adjetivo es **objetivo**, casi siempre descriptivo: {un hombre pobre} «un hombre que no tiene dinero» · {una casa bonita} «una casa bonita».
+## Igualdad
 
-**Antes** el adjetivo es **subjetivo**, valorativo: {un pobre hombre} «un pobre hombre (¡pobre!)» · {un nuevo libro} «otro libro» frente a {un libro nuevo} «un libro recién comprado».
+{tan} + adjetivo + {como}: {tan fuerte como él}. Con un nombre se usa {tanto}, que concuerda: {tanta fe como él}.
 
-## Apocopla
+## Cuatro irregulares
 
-Cinco adjetivos pierden la vocal final ante un sustantivo masculino singular:
+{bueno} hace {mejor}; {malo}, {peor}; {grande}, {mayor}; {pequeño}, {menor}. Como ya llevan la comparación dentro, no se les añade {más}. Con personas, {mayor} y {menor} hablan de la edad: {el hijo menor} es el que nació después. Para el tamaño físico también se dice {más grande} y {más pequeño}.
 
-• {bueno} → {buen}: {un buen hombre} · {buenas nuevas} (¡el femenino mantiene la forma completa!)
-• {malo} → {mal}: {un mal hombre}
-• {grande} → {gran}: {gran Dios} «gran Dios»
-• {santo} → {san}: {San Juan} «San Juan» · {San Pablo}
-• {ciento} → {cien}: {cien años} «cien años»
+## Ante un número
 
-La apocopla **no** ocurre cuando el adjetivo va **detrás**: {un hombre bueno} es obligatorio.
+La cantidad se dice con {de}: {más de veinte ovejas}.
 
-## Sustantivación
+## El más de todos
 
-Con artículo, el adjetivo se sustantiva: {los buenos} «los buenos», {lo importante} «lo importante», {las santas} «las santas».
-
-Bíblico: {buenas nuevas} «buenas nuevas» (el evangelio) · {gran mandamiento} «el gran mandamiento» (Jn 13.34).
-
-## Europa × América
-
-La apocopla y la concordancia son iguales en ambos mundos. Solo es más raro ver el adjetivo antepuesto en algunos estilos de América.`),
+Se pone el artículo, y el grupo va con {de}: {la ciudad más grande del país}. Sin comparar con nadie, se usa {-ísimo}, que equivale a «muy»: {santo}, {santísimo}; {grande}, {grandísimo}.`),
   vocab: [
-    V('buen hombre', 'bueno', 'un buen hombre (¡apocopla!)'),
-    V('gran Dios', 'grande', 'gran Dios'),
-    V('San Juan', 'santo', 'San Juan'),
-    V('pobre hombre', 'pobre', 'un pobre hombre (¡antepuesto!)'),
-    V('buenas nuevas', 'nueva', 'buenas nuevas'),
-    V('ciudad', 'ciudad', 'la ciudad (¡femenino en -dad!)'),
-    V('nuevo', 'nuevo', 'nuevo (¡otro!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«un pobre hombre» frente a «un hombre pobre»?'),
-    options: [
-      T('Iguales'),
-      T('¡Pobre hombre (antes!) frente a sin dinero (después!)'),
-      T('Lo contrario'),
-      T('Error'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa con apocopla: «___ Dios» (gran Dios)'),
-      answer: 'gran',
-      hint: T('grande apocopa: cae la vocal ante el masc. sg.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Dónde hay apocopla?'),
-      options: [
-        T('{un buen hombre}'),
-        T('{un hombre bueno}'),
-        T('{una buena mujer}'),
-        T('{unas buenas ideas}'),
-      ],
-      answer: 0,
-      hint: T('Solo ante masculino singular.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la forma plena con la apocopada'),
-      pairs: [
-        { a: T('bueno'), b: T('buen') },
-        { a: T('malo'), b: T('mal') },
-        { a: T('santo'), b: T('san') },
-        { a: T('ciento'), b: T('cien') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('más', 'más', 'en mayor cantidad'),
+    V('menos', 'menos', 'en menor cantidad'),
+    V('mejor', 'mejor', 'superior en bondad o calidad'),
+    V('peor', 'peor', 'inferior en bondad o calidad'),
+    V('mayor', 'mayor', 'más grande; de más edad'),
+    V('menor', 'menor', 'más pequeño; de menos edad'),
+    V('pequeño', 'pequeño', 'de poco tamaño'),
+    V('ciudad', 'ciudad', 'población grande'),
+    V('fe', 'fe', 'confianza en Dios'),
+    V('oveja', 'oveja', 'animal que da lana'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Después del nombre = objetivo (hombre pobre = sin dinero); antes = subjetivo (pobre hombre = ¡pobre!).',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Apocopla ante masc. singular: bueno→buen, malo→mal, grande→gran, santo→san, ciento→cien.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('El adjetivo concuerda en género y número: buena, buenos, felices, nuevas.'),
-    },
+    { n: '1', text: T('{más} o {menos} … {que}; {tan} … {como}.') },
+    { n: '2', text: T('{mejor}, {peor}, {mayor}, {menor} no llevan {más}.') },
+    { n: '3', text: T('Cantidad: {más de} + número.') },
   ],
   notes: [
-    {
-      label: T('Concordancia doble'),
-      text: T(
-        'Cuando el sustantivo es plural, el adjetivo concuerda en género y número con cada elemento: {las casas blancas}. Con dos adjetivos de clases distintas el primero queda en singular y el segundo en plural; el patrón está en la lección 22.',
-      ),
-    },
+    { label: T('Altísimo'), text: T('En la Biblia, {el Altísimo} es un nombre de Dios. Viene de {alto} + {-ísimo}: el que está por encima de todo.') },
   ],
   examples: [
-    { text: '{un buen hombre}', gloss: T('Un buen hombre (apocopla de bueno).') },
-    { text: '{gran Dios}', gloss: T('Gran Dios.') },
-    { text: '{buenas nuevas}', gloss: T('Buenas nuevas (¡el evangelio!).') },
-    { text: '{San Juan}', gloss: T('San Juan (apocopla de santo).') },
+    { text: 'pero el mayor de ellos es el amor', gloss: T('Aunque el amor supera a los demás.') },
+    { text: 'Nadie tiene mayor amor que este', gloss: T('No existe un cariño más grande.') },
+    { text: 'Este hombre es tan fuerte como su padre.', gloss: T('Él y su padre tienen la misma fuerza.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Concordancia de adjetivos comunes'),
-      head: [T('Adjetivo'), T('m. sg.'), T('f. sg.'), T('m. pl.'), T('f. pl.')],
-      rows: [
-        ['bueno', '{buen}', '{buena}', '{buenos}', '{buenas}'],
-        ['malo', '{mal}', '{mala}', '{malos}', '{malas}'],
-        ['grande', '{gran}', '{grande}', '{grandes}', '{grandes}'],
-        ['feliz', '{feliz}', '{feliz}', '{felices}', '{felices}'],
-        ['nuevo', '{nuevo}', '{nueva}', '{nuevos}', '{nuevas}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Posición del adjetivo'),
-      head: [T('Orden'), T('Ejemplo'), T('Valor típico')],
-      rows: [
-        [T('antes'), '{un pobre hombre}', T('subjetivo (valorativo)')],
-        [T('después'), '{un hombre pobre}', T('objetivo (descriptivo)')],
-        [T('antes'), '{un nuevo libro}', T('otro (¡no recién comprado!)')],
-        [T('después'), '{un libro nuevo}', T('recién comprado')],
-      ],
-    },
+    { caption: T('Adjetivo y comparativo'), head: [T('Adjetivo'), T('Comparativo'), T('El más de todos')], rows: [['bueno', 'mejor', 'el mejor'], ['malo', 'peor', 'el peor'], ['grande', 'mayor', 'el mayor'], ['pequeño', 'menor', 'el menor'], ['fuerte', 'más fuerte', 'el más fuerte']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Completa: {Pedro es tan alto ___ su padre}.'), options: [T('que'), T('de'), T('como')], answer: 2, explanation: T('La igualdad se hace con {tan} … {como}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Este pan es bueno, pero ese es ___» (comparativo de {bueno}).'), answer: 'mejor', hint: T('Es uno de los cuatro irregulares.'), explanation: T('El comparativo de {bueno} es {mejor}, sin {más}.') },
+    { kind: 'choose', prompt: T('¿Cuál quiere decir que hay 21 ovejas o más?'), options: [T('menos de veinte ovejas'), T('unas veinte ovejas'), T('más de veinte ovejas')], answer: 2, explanation: T('{más de} + número indica una cantidad superior. {unas veinte} sería una cantidad aproximada.') },
+    { kind: 'match', prompt: T('Une los contrarios.'), pairs: [{ a: 'más', b: 'menos' }, { a: 'mejor', b: 'peor' }, { a: 'mayor', b: 'menor' }, { a: 'alto', b: 'bajo' }], answer: [0, 1, 2, 3], explanation: T('{mejor} y {peor} hablan de calidad; {mayor} y {menor}, de tamaño o edad.') },
   ],
 };

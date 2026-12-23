@@ -2,123 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  title: T('Definite articles'),
-  subtitle: T('el/la/los/las (+ neuter lo!)'),
-  section: T('Articles'),
-  body: C(`## The system
+  title: T('The definite article'),
+  subtitle: T('el pan, la luz, los cielos, las aguas'),
+  section: T('The article'),
+  bibleRef: ['JHN.14.6', 'PHP.4.8', 'JHN.4.10'],
+  body: C(`The definite article is "the". In Spanish it agrees with the noun in gender (masculine or feminine) and in number (singular or plural).
 
-The definite article has three genders and two numbers: {el} (m. sg.), {la} (f. sg.), {los} (m. pl.), {las} (f. pl.), plus **neuter {lo}**, which appears only before adjectives, indefinite pronouns and abstract nouns: {lo bueno} "the good", {lo importante}, {lo mío}, {lo que} "what".
+## The four forms
 
-It marks two things: the referent is **known** ("the book I read") and that it is **unique** or **shared knowledge** ("the sun", "the Creation"). That is why John 1:1 uses {el}: {En el principio era el Verbo}.
+{el pan} "the bread", {la luz} "the light", {los cielos} "the heavens", {las aguas} "the waters". Spanish also uses it where English has no article, for things in general: {la vida} "life", {el amor} "love".
 
-## Euphony: el before stressed {a}
+## Only two contractions
 
-When a feminine noun begins with stressed {a} or {ha}, the article becomes {el} to avoid two open vowels in a row — but the **noun stays feminine**: {el agua} "water" · {el árbol} "tree" · {el alma} "soul" · {el hambre} "hunger" · {el área} "area". In the plural the {a} is no longer stressed and the article returns: {las aguas}, {los árboles}.
+{a} + {el} gives {al}, and {de} + {el} gives {del}: {al cielo} "to heaven", {del cielo} "from heaven". The others stay apart: {de la casa}, {en el cielo}.
 
-## Contractions
+## Feminine with el
 
-Two fusions are obligatory: {a} + {el} = {al} and {de} + {el} = {del}. Other prepositions never contract: {en} + {el} = {en el}, {para} + {el} = {para el}.
+Before a feminine singular noun that begins with a stressed {a}, use {el}: {el agua} "the water", {el alma} "the soul". The noun is still feminine: {el agua viva} "the living water", {las aguas}.
 
-Biblical: {al tercer día} "on the third day" (Gen 1:5) · {la palabra del Señor} "the word of the Lord" (Ps 33:6) · {en el principio} "in the beginning" (John 1:1).
+## The neuter lo
 
-## What takes NO article
-
-Unique gods and persons: {Dios} "God", {Jesús} "Jesus" — though {el Señor} "the Lord" is used for God. Countries without article: {España}, {México}. Languages: {el español}, {el portugués}. Cities without article: {Roma}, {Buenos Aires}.`),
+{lo} goes with an adjective and makes an idea: {lo bueno} "what is good", {lo justo} "what is just". It does not go with a noun: "the book" is {el libro}.`),
   vocab: [
-    V('el', 'el', 'the (masc.)'),
-    V('la', 'el', 'the (fem.)'),
-    V('lo bueno', 'bueno', 'the good (neuter!)'),
-    V('el agua', 'agua', 'water (euphony!)'),
-    V('al', 'al', 'to the (= a + el)'),
-    V('del', 'del', 'of the (= de + el)'),
-    V('las aguas', 'agua', 'the waters (back to las!)'),
-    V('en el', 'en', 'in the (no contraction!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Why does feminine "agua" take "el"?'),
-    options: [
-      T('Because it became masculine'),
-      T('Euphony: avoids "la agua" (stressed a); stays feminine!'),
-      T('Error'),
-      T('Plural'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Contract: a + el = ___ (on the third day)'),
-      answer: 'al',
-      hint: T('Rule §3 — mandatory contraction.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('What is the plural of "el agua"?'),
-      options: [T('los agua'), T('las aguas'), T('el aguas'), T('los aguas')],
-      answer: 1,
-      hint: T('In the plural the a is unstressed: las returns.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('In "En el principio" (John 1:1), why is "nel" not written?'),
-      answer: 'só a contrai com el',
-      hint: T('Rule §3: only a + el and de + el contract.'),
-    },
+    V('pan', 'pan', 'bread'),
+    V('luz', 'luz', 'light'),
+    V('agua', 'agua', 'water'),
+    V('alma', 'alma', 'soul'),
+    V('casa', 'casa', 'house'),
+    V('libro', 'libro', 'book'),
+    V('templo', 'templo', 'temple'),
+    V('bueno', 'bueno', 'good'),
+    V('justo', 'justo', 'just, right'),
+    V('vivo', 'vivo', 'living'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Feminines with stressed initial A take el for euphony but stay feminine: el agua → las aguas.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Neuter lo only joins adjectives and abstractions: lo bueno, lo importante.'),
-    },
-    {
-      n: '3',
-      text: T('Mandatory contractions: a + el = al; de + el = del. Nothing else contracts.'),
-    },
-    {
-      n: '4',
-      text: T('Unique nouns (Dios) and well-known countries and cities drop the article.'),
-    },
+    { n: '1', text: T('{el}, {la}, {los}, {las} agree with the noun.') },
+    { n: '2', text: T('Only {a} + {el} and {de} + {el} merge: {al}, {del}.') },
+    { n: '3', text: T('{lo} + adjective makes an idea; it does not go with a noun.') },
   ],
   notes: [
-    {
-      label: T('Contraction in older texts'),
-      text: T(
-        'In older texts you will see {al} and {del} written together: {dalgo}, {dél}. Modern spelling separates them, and nothing you need to learn changes.',
-      ),
-    },
+    { label: T('When la stays'), text: T('The change is only for a stressed {a}. {la amistad} "friendship" begins with an unstressed {a} and keeps {la}.') },
   ],
   examples: [
-    { text: '{En el principio}', gloss: T('In the beginning (John 1:1).') },
-    { text: '{al tercer día}', gloss: T('On the third day (Gen 1:5).') },
-    { text: '{la palabra del Señor}', gloss: T('The word of the Lord (Ps 33:6).') },
-    { text: '{los árboles}', gloss: T('The trees (los returns!).') },
+    { text: 'nadie viene al Padre, sino por mí', gloss: T('No one comes to the Father except through me.') },
+    { text: 'todo lo honesto, todo lo justo, todo lo puro', gloss: T('all that is honorable, all that is just, all that is pure') },
+    { text: 'El agua del río es clara.', gloss: T('The water of the river is clear.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Definite articles'),
-      head: [T('Number'), T('Masculine'), T('Feminine'), T('Neuter')],
-      rows: [
-        [T('Singular'), '{el}', '{la}', '{lo}'],
-        [T('Plural'), '{los}', '{las}', '—'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Euphony and contractions'),
-      head: [T('Input'), T('Result'), T('Reason')],
-      rows: [
-        ['{la} + {agua}', '{el agua}', T('euphony (stressed a)')],
-        ['{las} + {aguas}', '{las aguas}', T('plural: unstressed a')],
-        ['{a} + {el}', '{al}', T('mandatory contraction')],
-        ['{de} + {el}', '{del}', T('mandatory contraction')],
-        ['{en} + {el}', '{en el}', T('no contraction')],
-      ],
-    },
+    { caption: T('The definite article'), head: [T('Gender'), 'Singular', 'Plural'], rows: [[T('masculine'), 'el pan', 'los panes'], [T('feminine'), 'la luz', 'las luces'], [T('feminine, stressed a'), 'el agua', 'las aguas'], [T('neuter'), 'lo bueno', T('none')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which article goes before {agua}?'), options: [T('el'), T('la'), T('lo')], answer: 0, explanation: T('{agua} is feminine but begins with a stressed {a}. In the plural it is {las aguas}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Voy ___ templo" ("I am going to the temple").'), answer: 'al', hint: T('One word, with the preposition and the article.'), explanation: T('{templo} is masculine singular, and {a} + {el} is written {al}.') },
+    { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('Vengo del templo'), T('Vengo de el templo'), T('Vengo del casa')], answer: 0, explanation: T('{de} + {el} merge into {del}. {casa} is feminine and needs {de la}.') },
+    { kind: 'match', prompt: T('Match the article with the noun.'), pairs: [{ a: 'el', b: 'pan' }, { a: 'la', b: 'luz' }, { a: 'los', b: 'cielos' }, { a: 'las', b: 'aguas' }], answer: [0, 1, 2, 3], explanation: T('The article shows the gender and number of the noun.') },
   ],
 };

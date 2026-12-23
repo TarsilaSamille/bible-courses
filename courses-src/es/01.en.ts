@@ -2,136 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
-  title: T('Alphabet and pronunciation'),
-  subtitle: T('ñ, ll, rr, j — how it sounds'),
-  section: T('Spanish basics'),
-  body: C(`## The alphabet
+  title: T('Letters and sounds'),
+  subtitle: T('niño, llamar, perro, hijo, gente'),
+  section: T('Sounds and accents'),
+  bibleRef: ['JHN.10.11', 'PSA.23.1'],
+  body: C(`Spanish spelling is very regular: when you see a word, you nearly always know how to read it.
 
-Spanish uses the Latin alphabet with 27 letters of its own. The five vowels are {a, e, i, o, u}, and {i} forms a hiatus after another vowel ({país}, {día}) but a diphthong before consonants ({bien}). The consonants that trouble Portuguese speakers most:
+## Five clear vowels
 
-{ñ} — "nh" in Brazil, a guttural jota: {niño} "boy", {mañana} "tomorrow", {año} "year".
-{ll} — jota in Spain, "y" in America: {llamar} "to call" (ES) / "to dial" (MX), {caballo} "horse" (ES) / "horse" (MX).
-{rr} — strong trill word-initially and after {n, l, s}: {perro} "dog", {Israel}, {honra}.
-{j} — jota always: {Jesús}, {Juan}, {julio}, {joven}.
+{a}, {e}, {i}, {o}, {u} have one short sound each, as in "father", "met", "machine", "more", "rule". The final {o} of {hijo} "son" does not glide into "ow".
 
-## Reading rules
+## New letters
 
-{c} = {k} before {a, o, u} ({casa}); = {s} in America / {θ} (as in "think") in Spain before {e, i} ({cielo}, {cerveza}). The RAE also keeps {z} as {θ} in Spain: {cruz}, {luz}.
-{g} = hard before {a, o, u} ({gato}) or soft before {e, i} ({gente}); to keep the hard sound write {gue} or {guí}: {guía}, {güero}.
-{h} is always silent: {hombre} reads "ombre", {hoy} "today".
-{v} sounds like {b}: {vida}, {vino} "wine".
-{y} = {i} between vowels: {hoy} "today", {ley} "law"; = jota initially or after a consonant: {yo}, {muy}.
+{ñ} sounds like "ny" in "canyon": {niño} "child". {ll} today sounds the same as {y} almost everywhere: {llamar} "to call". The sound ranges from the "y" of "yes" to a soft "j".
 
-## European vs American
+## r and rr
 
-Four pairs summarize nearly the whole difference: {z} = θ / s; {c} + e/i = θ / s; {ll} = /ʝ/ in Spain ("ley" = "read") but /ʝ/ or /j/ in America ("ley" = "I read"); {ll} + i = /ʝ/ (lojeria) only in Spain. The Spanish Bible text (Reina-Valera 1960) follows the peninsular standard, while the text used in America follows the American standard.
+Between vowels, {r} is one light tap, like the "tt" in American "butter": {pero} "but". {rr} is a long trill: {perro} "dog". At the start of a word a single {r} is also trilled: {rey} "king".
 
-Ex.: {Dios} "God" · {luz} "light" · {niño} "boy" — read aloud from now on!`),
+## j, g and h
+
+{j} is a strong "h" from the throat: {hijo}. Before {e} and {i}, {g} sounds the same: {gente} "people". The {h} is silent: {hombre} "man".
+
+## b, v, z, c
+
+{b} and {v} share one sound, close to "b": {vida} "life". {z}, and {c} before {e} and {i}, sound like "s" in the Americas and like "th" in "think" in much of Spain: {cielo} "heaven", {corazón} "heart".`),
   vocab: [
-    V('niño', 'niño', 'boy (ñ!)'),
-    V('perro', 'perro', 'dog (rr!)'),
-    V('pero', 'pero', 'but (single r!)'),
-    V('cielo', 'cielo', 'heaven'),
-    V('hombre', 'hombre', 'man (silent h!)'),
-    V('luz', 'luz', 'light'),
-    V('vino', 'vino', 'wine (v = b!)'),
-    V('hoy', 'hoy', 'today (y = i!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Difference "perro" vs "pero"?'),
-    options: [
-      T('Only spelling'),
-      T('Trilled rr (dog) vs single r (but)!'),
-      T('Plural × singular'),
-      T('Same'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('In "hombre", the letter h…'),
-      options: [
-        T('Sounds like /x/'),
-        T('Is silent (read "ombre")'),
-        T('Sounds like German /h/'),
-        T('Only in the plural'),
-      ],
-      answer: 1,
-      hint: T('Rule §3.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete with the missing letter: me__ino (boy)'),
-      answer: 'ñ',
-      hint: T('Sounds like "nh" in Portuguese.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the letter to its sound'),
-      pairs: [
-        { a: T('j'), b: T('always jota') },
-        { a: T('v'), b: T('sounds like b') },
-        { a: T('c + e/i'), b: T('s in America, th in Spain') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
+    V('niño', 'niño', 'child, boy'),
+    V('hijo', 'hijo', 'son'),
+    V('hombre', 'hombre', 'man'),
+    V('gente', 'gente', 'people'),
+    V('rey', 'rey', 'king'),
+    V('cielo', 'cielo', 'heaven, sky'),
+    V('corazón', 'corazón', 'heart'),
+    V('vida', 'vida', 'life'),
+    V('perro', 'perro', 'dog'),
+    V('llamar', 'llamar', 'to call'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Ñ, ll and rr are letters in their own right: niño (boy), calle (street), perro (dog) vs pero (but).',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'C and G shift before e/i: cielo (heaven), gente (people). J is always jota: Jesús, Juan.',
-      ),
-    },
-    { n: '3', text: T('H is silent (hombre reads "ombre") and V sounds like B (vida).') },
-    {
-      n: '4',
-      text: T('Y is a vowel before another vowel (hoy) and a consonant before one (muy).'),
-    },
+    { n: '1', text: T('{b} and {v} sound the same; {h} is silent.') },
+    { n: '2', text: T('{r} is trilled at the start of a word; between vowels, only {rr} is trilled.') },
+    { n: '3', text: T('{g} before {e} and {i} sounds like {j}.') },
   ],
   notes: [
-    {
-      label: T('Listen before you read'),
-      text: T(
-        'The {ñ} is the only sound with no Portuguese equivalent; Spanish {j} sounds like French {ʒ}, and {h} is always silent. {ll} now sounds like {y}, except across much of the Americas, where the palatal sound survives.',
-      ),
-    },
+    { label: T('The silent u'), text: T('In {que}, {qui}, {gue}, {gui} the {u} is silent: {querer} "to want", {guerra} "war". When it must sound, it takes two dots: {vergüenza} "shame".') },
   ],
   examples: [
-    { text: '{Dios}', gloss: T('God.') },
-    { text: '{luz}', gloss: T('Light.') },
-    { text: '{niño}', gloss: T('Boy (ñ!).') },
-    { text: '{hombre}', gloss: T('Man (silent h!).') },
-    { text: '{mañana}', gloss: T('Tomorrow (ñ!).') },
+    { text: 'Yo soy el buen pastor', gloss: T('I am the good shepherd.') },
+    { text: 'Jehová es mi pastor', gloss: T('Jehovah is my shepherd.') },
+    { text: 'El niño llama al perro.', gloss: T('The boy calls the dog.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Problem letters'),
-      head: [T('Letter'), T('Value'), T('Example')],
-      rows: [
-        [T('ñ'), T('"nh" (Brazil); deep jota'), T('{niño}')],
-        [T('ll'), T('jota (Spain) / y (America)'), T('{caballo}')],
-        [T('rr'), T('strong trill'), T('{perro}')],
-        [T('h'), T('silent'), T('{hombre}')],
-        [T('z'), T('s (America) / th (Spain)'), T('{luz}')],
-      ],
-    },
-    {
-      caption: T('Table 2 — Peninsular × American'),
-      head: [T('Word'), T('Spain'), T('America')],
-      rows: [
-        ['{cerveza}', T('th sound'), T('s sound')],
-        ['{ley}', T('"read"'), T('"law / read"')],
-        ['{vaca}', T('b sound'), T('b sound (w!)')],
-      ],
-    },
+    { caption: T('Letters that need attention'), head: [T('Letter'), T('Sound'), T('Example')], rows: [['ñ', T('"ny" in "canyon"'), 'niño'], ['j', T('strong "h" from the throat'), 'hijo'], ['g + e, i', T('same as {j}'), 'gente'], ['h', T('silent'), 'hombre'], ['rr', T('long trill'), 'perro']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('In which word is the {r} trilled?'), options: [T('pero'), T('rey'), T('cara')], answer: 1, explanation: T('At the start of a word a single {r} is trilled. Between vowels it is a light tap.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "el padre y el ___" ("the father and the son").'), answer: 'hijo', hint: T('The first letter is silent.'), explanation: T('{hijo} starts with a silent {h}, and the {j} is strong and throaty.') },
+    { kind: 'choose', prompt: T('In which word does {g} sound like {j}?'), options: [T('gracia'), T('gente'), T('guerra')], answer: 1, explanation: T('{g} sounds like {j} before {e} and {i}. In {guerra} there is a {u} in between, which keeps it hard.') },
+    { kind: 'match', prompt: T('Match the word with what it shows.'), pairs: [{ a: 'hombre', b: T('a silent letter') }, { a: 'perro', b: T('a long r') }, { a: 'niño', b: T('the sound "ny"') }, { a: 'cielo', b: T('c that changes sound in Spain') }], answer: [0, 1, 2, 3], explanation: T('{h} is silent, {rr} is trilled, {ñ} is "ny", and {c} before {i} varies by region.') },
   ],
 };

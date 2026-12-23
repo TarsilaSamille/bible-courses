@@ -2,162 +2,66 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
-  section: T('Case'),
-  title: T('The four cases that survived'),
-  subtitle: T('του πατρός — τον πατέρα — Πατέρα'),
-  body: C(`## Four, not six
+  title: T('Adjectives and comparison'),
+  subtitle: T('καλός, πιο καλός, ο καλύτερος'),
+  section: T('Noun and article'),
+  bibleRef: ['JHN.10.11', '1CO.13.13'],
+  body: C(`An adjective says what something is like, and it agrees with the noun in gender, number and case.
 
-Ancient Greek had six cases. Modern Greek has four, and the losses were not random: the dative and the vocative went as free positions, and what stayed is what a sentence cannot do without.
+## Three endings
 
-The **nominative** is the subject and what is offered to the verb: {ο φίλος μιλάει}. The **genitive** is possession and relation: {του φίλου το σπίτι}, "the friend's house". The **accusative** is the direct object and the complement of prepositions: {βλέπω τον φίλο}, {μιλάω με τον φίλο}. The **vocative** is only address, with no verb: {φίλε}, "friend".
+{καλός}, {καλή}, {καλό} "good": {ο καλός φίλος}, {η καλή μητέρα}, {το καλό παιδί}. In the plural: {καλοί}, {καλές}, {καλά}. After a vowel the feminine is usually in {-α}: {νέος}, {νέα}, {νέο} "new, young".
 
-The nominative and the accusative are identical in almost every noun: {ο φίλος} and {τον φίλο} are the same word with the article swapped. A translator does not need to know which is which on the noun; the verb says it.
+## Its place
 
-## The genitive belongs to the noun, not to the preposition
+The adjective usually comes before the noun, with the article in front: {ο καλός ποιμένας} "the good shepherd". If it comes after, the article is repeated: {ο ποιμένας ο καλός}.
 
-The genitive is the one case that attaches to a word rather than to another word. {του φίλου} is a single unit: preposition plus genitive, and the pair does not come apart. What follows {του} can be a noun, a pronoun or an adjective, and whatever follows that is no longer part of the genitive.
+## More than
 
-That is why {το σπίτι του φίλου} is "the friend's house" and {το σπίτι φίλου} is what you can say in a high register, with no preposition at all. Ancient Greek did that all the time, and the Bible does. A translator who drops the {του} without noticing erases the possession.
+{πιο} "more" + adjective: {πιο μεγάλος} "bigger". "Than" is {από} + accusative: {Ο Πέτρος είναι πιο μεγάλος από τον Ανδρέα} "Peter is older than Andrew".
 
-## The genitive also counts
+Some have a form of their own: {μεγάλος}, {μεγαλύτερος} "bigger"; {καλός}, {καλύτερος} "better"; {κακός}, {χειρότερος} "worse".
 
-The same genitive marks a part of a whole, and that is why it comes after a numeral: {δύο ανθρώπων}, "of two people". English has no such construction: English says "two people", and Greek says "two, of people". The noun goes to the genitive because it is being counted, and the numeral stands alone, uninflected.
+## The most
 
-The genitive also marks origin and separation, and that is what makes {από της Αθήνας} say "from Athens" and {μακριά από την Αθήνα} say "far from Athens". Same case, sense supplied by the preposition.
+With the article the comparative becomes "the most": {ο πιο μεγάλος}, {ο μεγαλύτερος} "the biggest".
 
-## The accent gives the change away
+## Much, many, very
 
-In the two cases where inflection survived, the accent moves, and it is the only sign there is. {ο φίλος} in the nominative, {του φίλου} in the genitive: the accent drops a syllable because the noun got longer. {ο πατέρας} in the nominative, {του πατέρα} in the genitive: the same drop, and the {-ας} of the nominative disappears.
-
-In the vocative the movement is the same, and sometimes doubled: {Σοφοκλῆς} gives {Σοφοκλεῖς}, three syllables become two and the accent climbs to the last. Anyone who has learned to watch the accent is reading the case without doing any arithmetic.
-
-## Where the inflection is still whole
-
-> Πατέρα μου, ἦλθεν ὁ ἄγγελος· καὶ εἶπεν αὐτῷ· Ἀββᾶ ὁ Πατήρ.
-
-The vocative of {πατέρας} is {πατέρα} in modern Greek, with no change at all, and that is how you address God in English. Ancient Greek has {Πατήρ} in the nominative and {Πάτερ} in the vocative, with {Πατέρα} in between. The two forms live side by side: the modern one is indeclinable, the ancient one stays in the liturgy.`),
+{πολύς}, {πολλή}, {πολύ} is "much" with a noun: {πολλοί άνθρωποι} "many people". With an adjective it is {πολύ}: {πολύ καλός} "very good".`),
   vocab: [
-    V('ο φίλος', 'ο φίλος', 'the friend'),
-    V('του φίλου', 'ο φίλος', 'of the friend (genitive)'),
-    V('τον φίλο', 'ο φίλος', 'the friend (accusative)'),
-    V('το σπίτι', 'το σπίτι', 'the house'),
-    V('μιλάω', 'μιλάω', 'I speak'),
-    V('βλέπω', 'βλέπω', 'I see'),
-    V('ο πατέρας', 'πατέρας', 'the father'),
-    V('του πατέρα', 'πατέρας', 'of the father (genitive)'),
-    V('φίλε', 'φίλος', 'friend (vocative)'),
-    V('Σοφοκλής', 'Σοφοκλής', 'Sophocles'),
-    V('Σοφοκλείς', 'Σοφοκλής', 'Sophocles (vocative)'),
-    V('Πατέρα', 'πατέρας', 'Father (modern vocative)'),
-    V('δύο ανθρώπων', 'δύο', 'of two people'),
-    V('από', 'από', 'from; by'),
-    V('η Αθήνα', 'η Αθήνα', 'Athens'),
-    V('μακριά από', 'μακριά', 'far from'),
+    V('καλός', 'καλός', 'good'),
+    V('κακός', 'κακός', 'bad'),
+    V('μεγάλος', 'μεγάλος', 'big; old in age'),
+    V('μικρός', 'μικρός', 'small'),
+    V('νέος', 'νέος', 'new, young'),
+    V('πιο', 'πιο', 'more'),
+    V('καλύτερος', 'καλύτερος', 'better'),
+    V('χειρότερος', 'χειρότερος', 'worse'),
+    V('πολύς', 'πολύς', 'much, many'),
+    V('ποιμένας', 'ποιμένας', 'shepherd'),
+    V('άγιος', 'άγιος', 'holy'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'There are four cases: nominative (subject), genitive (possession), accusative (object and preposition) and vocative (address).',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'The genitive attaches to the word after του, of της, of του: it is one unit and does not come apart.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T('After a numeral the noun goes to the genitive: δύο ανθρώπων, "of two people".'),
-    },
-    {
-      n: '§4',
-      text: T(
-        'The genitive and the vocative move the accent: that is the sign that the word changed case.',
-      ),
-    },
+    { n: '1', text: T('The adjective agrees in gender, number and case: {τον καλό φίλο}.') },
+    { n: '2', text: T('Comparison: {πιο} + adjective + {από} + accusative.') },
+    { n: '3', text: T('Article + comparative: "the most". {ο καλύτερος} "the best".') },
   ],
   notes: [
-    {
-      label: T('Dative'),
-      text: T(
-        'The dative has no case of its own in modern Greek: it was absorbed by the accusative. Four words of it survive as clitics: μου, σου, μας, σας. And του comes from εἰς τοῦ, which was a preposition with a genitive.',
-      ),
-    },
-    {
-      label: T('Reading'),
-      text: T(
-        'When a Greek sentence has two names in a row and only one article, the second name is almost always genitive: φίλου ἀνθρώπου is "of a man who is a friend". It is the oldest apparatus in the language, and it is still alive in fixed expressions.',
-      ),
-    },
+    { label: T('The greatest of these'), text: T('In 1 Corinthians 13:13 the ancient text says {μείζων δὲ τούτων ἡ ἀγάπη}. {μείζων} is a comparative, "greater", but among three the sense is "the greatest". Today: {Η πιο μεγάλη είναι η αγάπη}.') },
   ],
   examples: [
-    { text: 'ο φίλος μιλάει', gloss: T('the friend speaks') },
-    { text: 'βλέπω τον φίλο', gloss: T('I see the friend') },
-    { text: 'το σπίτι του φίλου', gloss: T("the friend's house") },
-    { text: 'μιλάω με τον φίλο', gloss: T('I speak with the friend') },
-    { text: 'φίλε, έλα εδώ', gloss: T('friend, come here') },
-    { text: 'του πατέρα το σπίτι', gloss: T("the father's house") },
-    { text: 'δύο ανθρώπων παρέστησαν', gloss: T('two people showed up') },
-    { text: 'μακριά από την Αθήνα', gloss: T('far from Athens') },
+    { text: 'ἐγώ εἰμι ὁ ποιμὴν ὁ καλός', translit: 'eghó imi o pimín o kalós', gloss: T('Ancient Greek: I am the good shepherd.') },
+    { text: 'Εγώ είμαι ο καλός ποιμένας.', translit: 'eghó íme o kalós piménas', gloss: T('Today\'s Greek: I am the good shepherd.') },
+    { text: 'Η αγάπη είναι πιο μεγάλη από τον φόβο.', translit: 'i aghápi íne pyo megháli apó ton fóvo', gloss: T('Love is greater than fear.') },
   ],
   tables: [
-    {
-      caption: T('The four cases'),
-      head: ['Κλίση', 'Αρσενικόν', 'Θηλυκόν', 'Ουδέτερον'],
-      rows: [
-        ['οριστική', 'ο φίλος', 'η γυναίκα', 'το παιδί'],
-        ['γενική', 'του φίλου', 'της γυναίκας', 'του παιδιού'],
-        ['αἰτιατική', 'τον φίλο', 'την γυναίκα', 'το παιδί'],
-        ['κλητική', 'φίλε', 'γυναίκα', 'παιδί'],
-      ],
-    },
-    {
-      caption: T('The genitive with its article'),
-      head: ['Μορφή', 'Αρσενικόν', 'Θηλυκόν', 'Ουδέτερον'],
-      rows: [
-        ['γενική άρθρου', 'τού', 'της', 'τού'],
-        ['γενική ουσιαστικού', 'φίλου', 'γυναίκας', 'παιδιού'],
-        ['αἰτιατική άρθρου', 'τον', 'την', 'το'],
-      ],
-    },
+    { caption: T('καλός in three genders'), head: [T('Case'), T('Masculine'), T('Feminine'), T('Neuter')], rows: [[T('nominative singular'), 'καλός', 'καλή', 'καλό'], [T('accusative singular'), 'καλό', 'καλή', 'καλό'], [T('nominative plural'), 'καλοί', 'καλές', 'καλά'], [T('accusative plural'), 'καλούς', 'καλές', 'καλά']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In "το σπίτι του φίλου", what case is "του φίλου"?'),
-    options: [T('nominative'), T('genitive'), T('accusative'), T('vocative')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('"The good sister" is:'), options: [T('η καλός αδελφή'), T('η καλή αδελφή'), T('το καλό αδελφή')], answer: 1, explanation: T('{αδελφή} is feminine, and the adjective takes the feminine ending.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('___ φίλου το σπίτι (masculine genitive article)'),
-      answer: 'του',
-      hint: T('Genitive article'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('How do you say "of two people"?'),
-      options: [T('δύο άνθρωποι'), T('δύο ανθρώπων'), T('δύο του ανθρώπων'), T('δύο ανθρώπων')],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Case of each form'),
-      pairs: [
-        { a: 'ο φίλος', b: T('nominative') },
-        { a: 'του φίλου', b: T('genitive') },
-        { a: 'τον φίλο', b: T('accusative') },
-        { a: 'φίλε', b: T('vocative') },
-      ],
-      answer: ['a1', 'a2', 'a3', 'a4'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Πατέρα ___ (vocative of πατέρας in modern Greek)'),
-      answer: 'μου',
-      hint: T('The form does not change: write the enclitic possessive'),
-    },
+    { kind: 'fill', prompt: T('Fill in "more": "Το σπίτι είναι ___ μεγάλο από την εκκλησία" ("the house is bigger than the church").'), answer: 'πιο', hint: T('It comes before the adjective and does not change.'), explanation: T('{πιο} + adjective makes the comparative, and {από} introduces the second term.') },
+    { kind: 'choose', prompt: T('{ο καλύτερος μαθητής} means:'), options: [T('a good pupil'), T('the best pupil'), T('the worst pupil')], answer: 1, explanation: T('Article plus comparative gives "the best".') },
+    { kind: 'match', prompt: T('Match the adjective with its comparative.'), pairs: [{ a: 'καλός', b: 'καλύτερος' }, { a: 'κακός', b: 'χειρότερος' }, { a: 'μεγάλος', b: 'μεγαλύτερος' }, { a: 'νέος', b: 'πιο νέος' }], answer: [0, 1, 2, 3], explanation: T('The first three have a form of their own; {πιο} serves any ordinary adjective.') },
   ],
 };

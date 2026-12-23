@@ -2,57 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 13,
-  title: T('Numerales y cantidad'),
-  subtitle: T('один, два, пять + casos'),
-  section: T('Los pronombres y los numerales'),
-  body: C(
-    'Los numerales cardinales concuerdan con el sustantivo contado: один день, две книги, пять дней. El numeral один se parece a un adjetivo y se declina: одного дня, одному дню, одном дне. Los numerales два y две no se declinan por género. Cuando el numeral sí se declina, el sustantivo permanece en singular solo en construcciones especiales, sobre todo collectivas: suele preferirse два часа a двух часов. Para 2–4, el patrón normal es numeral nominativo más sustantivo genitivo singular: два дня, три месяца, четыре книги. Desde 5 en adelante, se usa el genitivo plural: пять дней, двадцать учеников, сто лет. Los numerales compuestos siguen el patrón singular solo si el último componente es 2–4; en los demás casos, se usa el sustantivo plural. Los ordinales se declinan: третьего дня. Las expresiones de cantidad rigen genitivo: много воды, мало света, несколько человек.',
-  ),
+  title: T('Contar: uno, dos, cinco'),
+  subtitle: T('один хлеб, две рыбы, пять хлебов'),
+  section: T('Pronombres y numerales'),
+  bibleRef: ['MAT.14.17-20', 'LUK.15.11'],
+  body: C(`En ruso el número manda sobre el nombre que sigue. Hay tres grupos.
+
+## Uno
+
+{один} funciona como adjetivo y concuerda con el nombre: {один брат} «un hermano», {одна сестра} «una hermana», {одно слово} «una palabra».
+
+## Dos, tres, cuatro
+
+Tras {два}, {три}, {четыре} el nombre va en genitivo singular: {два брата}, {три слова}, {четыре дня}. {два} tiene una forma femenina, {две}: {две сестры} «dos hermanas».
+
+## De cinco en adelante
+
+De {пять} a {двадцать} el nombre va en genitivo plural: {пять братьев}, {шесть слов}, {десять дней}. También tras {много} «mucho»: {много книг}.
+
+En los números compuestos vale la última palabra: {двадцать один год}, {двадцать два года}, {двадцать пять лет}. El genitivo plural de {год} «año», tras número, es {лет}.
+
+## Cuándo vale
+
+La regla vale cuando todo el grupo está en nominativo o es objeto directo. Solo {два}, {три} y {четыре} cambian cuando el objeto son personas, como se verá en la próxima lección.`),
   vocab: [
     V('один', 'один', 'uno'),
-    V('две', 'два', 'dos'),
-    V('дня', 'день', 'días (gen. sg.)'),
-    V('дней', 'день', 'días (gen. pl.)'),
-    V('третьего', 'третий', 'tercero (gen.)'),
-    V('много воды', 'вода', 'mucha agua'),
-    V('пять дней', 'день', 'cinco días'),
-    V('два часа', 'час', 'dos horas'),
+    V('два', 'два', 'dos'),
+    V('три', 'три', 'tres'),
+    V('четыре', 'четыре', 'cuatro'),
+    V('пять', 'пять', 'cinco'),
+    V('десять', 'десять', 'diez'),
+    V('двенадцать', 'двенадцать', 'doce'),
+    V('рыба', 'рыба', 'pez'),
+    V('только', 'только', 'solo, solamente'),
+    V('полный', 'полный', 'lleno'),
   ],
-  exercise: { kind: 'fill', prompt: T('Completa: два ___ (dos días)'), answer: 'дня' },
-  exercises: [
-    { kind: 'fill', prompt: T('Completa: пять ___'), answer: 'дней' },
-    { kind: 'fill', prompt: T('Completa: ___ книги (dos)'), answer: 'две' },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué caso lleva много воды?'),
-      options: [T('Nominativo'), T('Genitivo'), T('Dativo')],
-      answer: 1,
-    },
+  rules: [
+    { n: '1', text: T('1: concuerda con el nombre. 2, 3, 4: genitivo singular. De 5 a 20: genitivo plural.') },
+    { n: '2', text: T('{две} es solo para el femenino; {два} para masculino y neutro.') },
+    { n: '3', text: T('Tras {много}, lo que se cuenta va en genitivo plural.') },
   ],
-  rules: [{ n: '1', text: T('Después de 2–4, genitivo singular; desde 5, genitivo plural.') }],
   notes: [
-    {
-      label: T('Del tres al diez es femenino'),
-      text: T(
-        'Del 3 al 10 el numeral es femenino; desde el 11 la unidad concuerda con normalidad. El cambio de género en {трёх} es un resto de una regla antigua, no un error del escriba.',
-      ),
-    },
+    { label: T('El caso de {человек}'), text: T('Tras {пять} y los números siguientes, {человек} tiene un genitivo plural igual al nominativo singular: {пять человек} «cinco personas». Sin número se usa {людей}.') },
   ],
   examples: [
-    { text: 'в третий день', gloss: T('al tercer día') },
-    { text: 'семь дней', gloss: T('siete días') },
+    { text: 'у нас здесь только пять хлебов и две рыбы', translit: 'u nas zdes’ tol’ko pyat’ khlebov i dve rɨbɨ', gloss: T('Aquí tenemos solo cinco panes y dos peces.') },
+    { text: 'у некоторого человека было два сына', translit: 'u nekotorogo cheloveka bɨlo dva sɨna', gloss: T('Cierto hombre tenía dos hijos.') },
+    { text: 'двенадцать коробов полных', translit: 'dvenadtsat’ korobov polnɨkh', gloss: T('Doce cestos llenos.') },
   ],
   tables: [
-    {
-      caption: T('Contar del 1 al 5'),
-      head: ['Número', 'Exemplo', 'Explicação'],
-      rows: [
-        ['1', 'один день', 'nominativo singular'],
-        ['2', 'два дня', 'genitivo singular'],
-        ['3', 'три дня', 'genitivo singular'],
-        ['4', 'четыре дня', 'genitivo singular'],
-        ['5', 'пять дней', 'genitivo plural'],
-      ],
-    },
+    { caption: T('Números del 1 al 10'), head: [T('Número'), T('Ruso'), T('Con el nombre')], rows: [['1', 'один', 'один день'], ['2', 'два', 'два дня'], ['3', 'три', 'три дня'], ['4', 'четыре', 'четыре дня'], ['5', 'пять', 'пять дней'], ['6', 'шесть', 'шесть дней'], ['7', 'семь', 'семь дней'], ['8', 'восемь', 'восемь дней'], ['9', 'девять', 'девять дней'], ['10', 'десять', 'десять дней']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Cinco libros» es:'), options: [T('пять книги'), T('пять книг'), T('пять книга')], answer: 1, explanation: T('De cinco en adelante, genitivo plural: {книг}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con {закон}: «два ___» («dos leyes»).'), answer: 'закона', hint: T('Tras 2, genitivo singular.'), explanation: T('El genitivo singular masculino termina en {-а}.') },
+    { kind: 'choose', prompt: T('¿Qué número va con {сестры} en «___ сестры»?'), options: [T('два'), T('две'), T('пять')], answer: 1, explanation: T('{сестра} es femenino, por eso {две}. {пять} pediría {сестёр}.') },
+    { kind: 'match', prompt: T('Une el número con la palabra.'), pairs: [{ a: '4', b: 'четыре' }, { a: '7', b: 'семь' }, { a: '9', b: 'девять' }, { a: '12', b: 'двенадцать' }], answer: [0, 1, 2, 3], explanation: T('{двенадцать} contiene {две} y una forma antigua de {десять}.') },
   ],
 };

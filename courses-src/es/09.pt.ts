@@ -2,134 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  title: T('O comparativo e o superlativo'),
-  subtitle: T('más/menos — el más… (relativo!)'),
+  title: T('Os advérbios'),
+  subtitle: T('ciertamente, muy bien, todavía no, ya'),
   section: T('Adjetivos e advérbios'),
-  body: C(`## Comparativo de desigualdade
+  bibleRef: ['PSA.23.6', '1CO.13.12', 'LUK.23.43', 'JHN.20.17'],
+  body: C(`O advérbio diz como, quanto ou quando. Ele não muda de gênero nem de número.
 
-Se forma com {más} ou {menos} + adjetivo, e o adjetivo **não muda**: {más grande} «maior» · {menos claro} «menos claro» · {más difícil} «mais difícil». Para igualdade, {tan} … {como}: {tan bueno como} «tão bom quanto» · {tan alto como} «tão alto quanto».
+## Com -mente
 
-Em espanhol, {más} não pode iniciar frase: escreva {Más vale} (nunca «*Más vale»!). E, como em português, exige {que} ou {de lo que} quando se comparam coisas muito diferentes: {Es más alto de lo que era} «é mais alto do que era».
+Junta-se {-mente} ao feminino do adjetivo: {clara}, {claramente}; {cierta}, {ciertamente} «certamente». Se o adjetivo tem acento, ele fica: {fácil}, {fácilmente}.
 
-## {que} ou {como}?
+## bien e mal
 
-• {que} = **comparação**, traduz o «do que»: {mayor que} «maior do que» · {mejor que} «melhor do que» · {más que} «mais do que».
-• {como} = **igualdade**, traduz o «como»: {igual que} é mais comum; {es como tú} «é como você».
+{bueno} e {malo} são adjetivos; {bien} e {mal} são advérbios: {el pan es bueno}, {canta bien} «canta bem».
 
-Padrão: {más} + adjetivo + **{que}** + termo. Nas expressões fixas o sentido é literal: {más que} «mais que» (muito).
+## muy e mucho
 
-## Comparativos irregulares
+{muy} vai antes de adjetivo ou advérbio: {muy fuerte}, {muy bien}. {mucho} vai com verbo, e concorda quando acompanha um nome: {ama mucho} «ama muito», {mucha fe} «muita fé». Antes de {más}, {menos}, {mejor} e {peor} se usa {mucho}: {mucho mejor} «muito melhor».
 
-• {bueno} → {mejor} «melhor» (superlativo {el mejor})
-• {malo} → {peor} «pior» ({el peor})
-• {grande} → {mayor} «maior» ({el mayor})
-• {pequeño} → {menor} «menor» ({el menor})
+## Quando
 
-## Superlativo relativo
+{ayer} «ontem», {hoy} «hoje», {mañana} «amanhã»; {antes} «antes», {ahora} «agora», {después} «depois»; {siempre} «sempre», {nunca} «nunca».
 
-Precisa de artigo: {el más grande} «o maior» · {la mejor} «a melhor» · {los más jóvenes} «os mais jovens». Pode-se suprimir o artigo em orações como {es la mejor} → «é a melhor».
+## ya e todavía
 
-Bíblico: 1Co 13.13 {Ahora permanecen la fe, la esperanza y el amor, estos tres; pero el mayor de ellos es el amor} «o maior deles é o amor».
-
-## Superlativo absoluto
-
-Sem artigo, com o sufixo {-ísimo} (ou {-ísimo/-ísimo} nos irregulares): {buenísimo} «boníssimo» · {grandísimo} · {muchísimo} «muitíssimo» · {cercanísimo} «muito perto». Também é comum o {muy} + adjetivo.
-
-## Superlativo Geoffrey
-
-Nada.`),
+{ya} é «já», e {ya no} é «não mais». {todavía} é «ainda», igual a {aún}: {todavía no} «ainda não». Não confunda com o nosso «todavia», que em espanhol é {sin embargo}.`),
   vocab: [
-    V('más grande', 'grande', 'maior'),
-    V('mejor', 'bueno', 'melhor (irregular!)'),
-    V('peor', 'malo', 'pior'),
-    V('el más grande', 'grande', 'o maior (relativo!)'),
-    V('buenísimo', 'bueno', 'boníssimo (-ísimo!)'),
-    V('mayor', 'grande', 'maior (irregular!)'),
-    V('el amor', 'amor', 'o amor (1Co 13:13)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"el más grande" × "grandísimo"?'),
-    options: [
-      T('Iguais'),
-      T('Relativo (o maior, com artigo) × absoluto (muitíssimo grande!)'),
-      T('O contrário'),
-      T('Erro'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Comparativo irregular de "bueno": ___ (melhor)'),
-      answer: 'mejor',
-      hint: T('Regra §4 — só quatro irregulares.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase está CORRETA?'),
-      options: [
-        T('Es más alto que su padre'),
-        T('Más vale que vengas'),
-        T('Es más alto como su padre'),
-        T('Es el más alto que su padre'),
-      ],
-      answer: 1,
-      hint: T('Regra §1: «más» nunca inicia a frase.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete o superlativo relativo: "___ mayor de ellos es el amor" (1Co 13:13)'),
-      answer: 'el',
-      hint: T('Regra §5: o superlativo relativo leva artigo.'),
-    },
+    V('bien', 'bien', 'bem'),
+    V('mal', 'mal', 'mal'),
+    V('muy', 'muy', 'muito'),
+    V('mucho', 'mucho', 'muito'),
+    V('hoy', 'hoy', 'hoje'),
+    V('ahora', 'ahora', 'agora'),
+    V('siempre', 'siempre', 'sempre'),
+    V('nunca', 'nunca', 'nunca'),
+    V('ya', 'ya', 'já'),
+    V('todavía', 'todavía', 'ainda'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Comparativo com más/menos (invariável!); «más» nunca inicia a frase: Más vale.'),
-    },
-    { n: '2', text: T('Comparação leva que (mayor que); igualdade leva como (tan bueno como).') },
-    { n: '3', text: T('Apenas quatro comparativos irregulares: mejor, peor, mayor, menor.') },
-    {
-      n: '4',
-      text: T('Superlativo relativo leva artigo (el más grande); absoluto usa -ísimo (buenísimo).'),
-    },
+    { n: '1', text: T('Feminino do adjetivo + {-mente}: {claramente}.') },
+    { n: '2', text: T('{muy} + adjetivo ou advérbio; {mucho} com verbo e com nome.') },
+    { n: '3', text: T('{todavía no} = ainda não; {ya no} = não mais.') },
   ],
   notes: [
-    {
-      label: T('Comparar pessoas com cuidado'),
-      text: T(
-        '{más} + adjetivo + {que} compara com pessoas; {tan} + adjetivo + {como} faz o mesmo. {más} + substantivo + {de} compara coisas. Trocar as duas formas muda o sentido, não só a gramática.',
-      ),
-    },
+    { label: T('aún e aun'), text: T('Com acento, {aún} é «ainda». Sem acento, {aun} é «até, inclusive»: {aun el viento} «até o vento».') },
   ],
   examples: [
-    { text: '{más grande}', gloss: T('Maior.') },
-    { text: '{mejor}', gloss: T('Melhor.') },
-    { text: '{el más grande}', gloss: T('O maior.') },
-    { text: '{buenísimo}', gloss: T('Boníssimo (superlativo absoluto).') },
+    { text: 'hoy estarás conmigo en el paraíso', gloss: T('Hoje estarás comigo no paraíso.') },
+    { text: 'Ahora vemos por espejo, oscuramente', gloss: T('Agora vemos por espelho, obscuramente.') },
+    { text: 'aún no he subido a mi Padre', gloss: T('Ainda não subi para meu Pai.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Comparativos irregulares'),
-      head: [T('Positivo'), T('Comparativo'), T('Superlativo relativo'), T('Superlativo absoluto')],
-      rows: [
-        ['{bueno}', '{mejor}', '{el mejor}', '{buenísimo}'],
-        ['{malo}', '{peor}', '{el peor}', '{malísimo}'],
-        ['{grande}', '{mayor}', '{el mayor}', '{grandísimo}'],
-        ['{pequeño}', '{menor}', '{el menor}', '{pequeñísimo}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Os três usos'),
-      head: [T('Tipo'), T('Forma'), T('Exemplo'), T('Precisa de artigo?')],
-      rows: [
-        [T('comparativo'), '{más} + adj.', '{más grande}', T('não')],
-        [T('igualdade'), '{tan} + adj. + {como}', '{tan bueno como}', T('não')],
-        [T('sup. relativo'), '{el} + {más} + adj.', '{el más grande}', T('sim')],
-        [T('sup. absoluto'), 'adj. + {-ísimo}', '{buenísimo}', T('não')],
-      ],
-    },
+    { caption: T('muy ou mucho'), head: [T('Vem com'), T('Forma'), T('Exemplo')], rows: [[T('adjetivo'), 'muy', 'muy fuerte'], [T('advérbio'), 'muy', 'muy bien'], [T('verbo'), 'mucho', 'ama mucho'], [T('nome'), 'mucho, mucha, muchos, muchas', 'muchas ovejas'], ['más, menos, mejor, peor', 'mucho', 'mucho mejor']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Como se diz «ela canta muito bem»?'), options: [T('Canta muy bien'), T('Canta mucho bien'), T('Canta muy bueno')], answer: 0, explanation: T('{bien} é advérbio e pede {muy}. {bueno} é adjetivo e não acompanha o verbo assim.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Forme o advérbio em {-mente} de {fácil}. «Aprende ___».'), answer: 'fácilmente', hint: T('O adjetivo é igual no masculino e no feminino.'), explanation: T('Junta-se {-mente}, e o acento de {fácil} continua.') },
+    { kind: 'choose', prompt: T('{Todavía no canta} quer dizer que ele:'), options: [T('ainda não canta'), T('não canta mais'), T('já canta')], answer: 0, explanation: T('{todavía no} deixa a porta aberta: pode acontecer. {ya no} diz que acabou.') },
+    { kind: 'match', prompt: T('Ligue o advérbio ao sentido.'), pairs: [{ a: 'ayer', b: T('o dia antes de hoje') }, { a: 'mañana', b: T('o dia depois de hoje') }, { a: 'siempre', b: T('em todo momento') }, { a: 'nunca', b: T('em nenhum momento') }], answer: [0, 1, 2, 3], explanation: T('São quatro marcas de tempo que não mudam de forma.') },
   ],
 };

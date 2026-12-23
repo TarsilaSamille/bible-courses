@@ -2,117 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  title: T('Os artigos definidos'),
-  subtitle: T('el/la/los/las (+ lo neutro!)'),
-  section: T('Os artigos'),
-  body: C(`## O sistema
+  title: T('O artigo definido'),
+  subtitle: T('el pan, la luz, los cielos, las aguas'),
+  section: T('O artigo'),
+  bibleRef: ['JHN.14.6', 'PHP.4.8', 'JHN.4.10'],
+  body: C(`O artigo definido apresenta algo já conhecido. Ele concorda com o nome em gênero (masculino ou feminino) e em número (singular ou plural).
 
-O artigo definido tem três genders e dois números: {el} (m. sg.), {la} (f. sg.), {los} (m. pl.), {las} (f. pl.) e o **neutro {lo}**, que só aparece diante de adjetivos, pronomes indefinidos e substantivos abstratos: {lo bueno} «o bom» (em geral), {lo importante}, {lo mío}, {lo que} «o que».
+## As quatro formas
 
-Ele marca duas coisas: que o referente é **conhecido** («o livro que li») e que é **único** ou **conhecido do interlocutor** («o Sol», «a Creation» «a Criação»). Por isso João 1:1 usa {el}: {En el principio era el Verbo}.
+{el pan} «o pão», {la luz} «a luz», {los cielos} «os céus», {las aguas} «as águas».
 
-## Eufonia: el antes de {a} tônico
+## Só duas contrações
 
-Quando um feminino começa por {a} ou {ha} tônico, o artigo vira {el} para evitar a sequência de duas vogais openas — mas **o substantivo continua feminino**: {el agua} «a água» · {el árbol} «a árvore» · {el alma} «a alma» · {el hambre} «a fome» · {el área} «a área». No plural, o {a} deixa de ser tônico, e o artigo volta: {las aguas} «as águas» · {los árboles} «as árvores».
+{a} + {el} dá {al}, e {de} + {el} dá {del}: {al cielo} «ao céu», {del cielo} «do céu». As outras ficam separadas: {de la casa}, {en el cielo}. O espanhol não tem formas como «no», «na» e «pelo».
 
-## Contrações
+## Feminino com el
 
-Duas fusões são obrigatórias: {a} + {el} = {al} e {de} + {el} = {del}. Não há contração com outras preposições: {en} + {el} = {en el} (nunca «nel» fora de expressões fixas), {para} + {el} = {para el}.
+Antes de um nome feminino singular que começa com {a} forte, usa-se {el}: {el agua}, {el alma}. O nome continua feminino: {el agua viva} «a água viva», {las aguas}.
 
-Bíblico: {al tercer día} «ao terceiro dia» (Gn 1:5) · {la palabra del Señor} «a palavra do Senhor» (Sal 33:6) · {en el principio} «no princípio» (Jo 1:1).
+## O neutro lo
 
-## O que NÃO leva artigo
-
-Deuses únicos e textos: {Dios} «Deus», {Jesús} «Jesus» — mas {el Señor} «o Senhor» se usa para Deus e {la Señorita} para Maria. País sem artigo: {España}, {México}.LINGuAS: {el español}, {el portugués}.Nomes de cidades sem artigo: {Roma} «Roma», {Buenos Aires}.`),
+{lo} vai com adjetivo e forma uma ideia: {lo bueno} «o que é bom», {lo justo} «o que é justo». Não acompanha nome: «o livro» é {el libro}.`),
   vocab: [
-    V('el', 'el', 'o (masc.)'),
-    V('la', 'el', 'a (fem.)'),
-    V('lo bueno', 'bueno', 'o bom (neutro!)'),
-    V('el agua', 'agua', 'a água (eufonia!)'),
-    V('al', 'al', 'ao (= a + el)'),
-    V('del', 'del', 'do (= de + el)'),
-    V('las aguas', 'agua', 'as águas (volta «las»!)'),
-    V('en el', 'en', 'em o (sem contração!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Por que "el agua" (feminino!) usa "el"?'),
-    options: [
-      T('Porque virou masculino'),
-      T('Eufonia: evita "la agua" (a tônico); continua feminino!'),
-      T('Erro'),
-      T('Plural'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Contraia: a + el = ___ (ao terceiro dia)'),
-      answer: 'al',
-      hint: T('Regra §3 — contração obrigatória.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual é o plural de "el agua"?'),
-      options: [T('los agua'), T('las aguas'), T('el aguas'), T('los aguas')],
-      answer: 1,
-      hint: T('No plural o a deixa de ser tônico: volta «las».'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Em "En el principio" (Jo 1:1), por que NÃO escrevemos «nel»?'),
-      answer: 'só a contrai com el',
-      hint: T('Regra §3: apenas a + el e de + el.'),
-    },
+    V('pan', 'pan', 'pão'),
+    V('luz', 'luz', 'luz'),
+    V('agua', 'agua', 'água'),
+    V('alma', 'alma', 'alma'),
+    V('casa', 'casa', 'casa'),
+    V('libro', 'libro', 'livro'),
+    V('templo', 'templo', 'templo'),
+    V('bueno', 'bueno', 'bom'),
+    V('justo', 'justo', 'justo'),
+    V('vivo', 'vivo', 'vivo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Femininos com A tônico inicial usam el por eufonia, mas continuam femininos: el agua → las aguas.',
-      ),
-    },
-    { n: '2', text: T('Lo neutro só acompanha adjetivos e abstrações: lo bueno, lo importante.') },
-    { n: '3', text: T('Contrações obrigatórias: a + el = al; de + el = del. Nada mais contrai.') },
-    {
-      n: '4',
-      text: T('Substantivos únicos (Dios) e países e cidades já conhecidas dispensam artigo.'),
-    },
+    { n: '1', text: T('{el}, {la}, {los}, {las} concordam com o nome.') },
+    { n: '2', text: T('Só {a} + {el} e {de} + {el} se juntam: {al}, {del}.') },
+    { n: '3', text: T('{lo} + adjetivo = uma ideia; não vai com nome.') },
   ],
   notes: [
-    {
-      label: T('Contração no texto antigo'),
-      text: T(
-        'Num texto antigo você verá {al} e {del} sem espaço: {dalgo}, {dél}. A grafia moderna separa, e nenhuma das duas formas muda o que precisa ser aprendido.',
-      ),
-    },
+    { label: T('Quando el não aparece'), text: T('A troca só vale para {a} forte. {la amistad} «a amizade» começa com {a} fraco e mantém {la}.') },
   ],
   examples: [
-    { text: '{En el principio}', gloss: T('No princípio (Jo 1:1).') },
-    { text: '{al tercer día}', gloss: T('Ao terceiro dia (Gn 1:5).') },
-    { text: '{la palabra del Señor}', gloss: T('A palavra do Senhor (Sal 33:6).') },
-    { text: '{los árboles}', gloss: T('As árvores (volta «los»!).') },
+    { text: 'nadie viene al Padre, sino por mí', gloss: T('Ninguém vem ao Pai senão por mim.') },
+    { text: 'todo lo honesto, todo lo justo, todo lo puro', gloss: T('Tudo o que é honesto, tudo o que é justo, tudo o que é puro') },
+    { text: 'El agua del río es clara.', gloss: T('A água do rio é clara.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Artigos definidos'),
-      head: [T('Número'), T('Masculino'), T('Feminino'), T('Neutro')],
-      rows: [
-        [T('Singular'), '{el}', '{la}', '{lo}'],
-        [T('Plural'), '{los}', '{las}', '—'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Eufonia e contrações'),
-      head: [T('Entrada'), T('Resultado'), T('Motivo')],
-      rows: [
-        ['{la} + {agua}', '{el agua}', T('eufonia (a tônico)')],
-        ['{las} + {aguas}', '{las aguas}', T('plural: a átono')],
-        ['{a} + {el}', '{al}', T('contração obrigatória')],
-        ['{de} + {el}', '{del}', T('contração obrigatória')],
-        ['{en} + {el}', '{en el}', T('sem contração')],
-      ],
-    },
+    { caption: T('O artigo definido'), head: [T('Gênero'), 'Singular', 'Plural'], rows: [[T('masculino'), 'el pan', 'los panes'], [T('feminino'), 'la luz', 'las luces'], [T('feminino com a forte'), 'el agua', 'las aguas'], [T('neutro'), 'lo bueno', T('não há')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual artigo vai antes de {agua}?'), options: [T('el'), T('la'), T('lo')], answer: 0, explanation: T('{agua} é feminino, mas começa com {a} forte. No plural volta {las aguas}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Voy ___ templo» («Vou ao templo»).'), answer: 'al', hint: T('Uma palavra só, com a preposição e o artigo.'), explanation: T('{templo} é masculino singular, e {a} + {el} se escreve {al}.') },
+    { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('Vengo del templo'), T('Vengo de el templo'), T('Vengo del casa')], answer: 0, explanation: T('{de} + {el} se juntam em {del}. {casa} é feminino e pede {de la}.') },
+    { kind: 'match', prompt: T('Ligue o artigo ao nome.'), pairs: [{ a: 'el', b: 'pan' }, { a: 'la', b: 'luz' }, { a: 'los', b: 'cielos' }, { a: 'las', b: 'aguas' }], answer: [0, 1, 2, 3], explanation: T('O artigo mostra o gênero e o número do nome.') },
   ],
 };

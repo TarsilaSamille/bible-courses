@@ -2,68 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 26,
-  title: T('Preposições e casos'),
-  subtitle: T('в, на, с, к, о, у, от, до, про'),
-  section: T('A sintaxe e a tradução'),
-  body: C(
-    'Uma preposição seleciona um caso, mas a mesma preposição pode selecionar casos diferentes. в + prepositivo marca lugar: в начале, "no início"; в + acusativo marca direção para dentro: в храм, "para dentro do templo". на + prepositivo marca lugar sobre ou em um domínio: на небе, "no céu", на столе, "sobre a mesa"; на + acusativo marca direção para cima: на стену, "sobre a parede". с + instrumental marca companhia ou origem pessoal: с Богом, "com Deus", с тобой, "contigo"; с + genitivo marca origem: с неба, "do céu". к + dativo significa a ou em direção a: к Богу. от + genitivo significa de: от Бога. до + genitivo significa até: до конца. у + genitivo significa perto de ou junto de: у Бога. о + prepositivo significa sobre ou contra: о Боге. про + prepositivo significa a respeito de: говорить о contra говорить про. O caso prepositivo não tem forma de terminação zero: о Боге, mas о слове. Antes de grupos de consoantes, в e на podem tomar о ou и: во храм, на небе, в России. O Credo tradicional diz Верую, e não Верую во: a forma curta верю tem terminação zero e recebe a preposição por extenso.',
-  ),
+  title: T('As preposições e seus casos'),
+  subtitle: T('из дома, с горы, над водою, за нас'),
+  section: T('A frase e a tradução'),
+  bibleRef: ['JHN.16.28', 'GEN.1.2', 'ROM.8.31', '1CO.15.3'],
+  body: C(`Cada preposição pede um caso, e algumas mudam de sentido conforme o caso.
+
+## Onde, para onde, de onde
+
+As preposições andam em trios. Dentro: {в доме} «na casa», {в дом} «para a casa», {из дома} «da casa». Em cima: {на горе} «no monte», {на гору} «para o monte», {с горы} «do monte». Junto de alguém: {у отца} «na casa do pai», {к отцу} «até o pai», {от отца} «da parte do pai».
+
+O {с} que quer dizer «de cima de» pede genitivo; o que quer dizer «com» pede instrumental.
+
+## Posição
+
+{над} «sobre, acima de», {под} «debaixo de», {перед} «diante de» e {между} «entre» pedem o instrumental: {над водой} «acima da água».
+
+## {за}
+
+Com instrumental, {за} é «atrás de»: {за домом} «atrás da casa». Com acusativo, pode ser «por, em favor de»: {за нас} «por nós».
+
+## Outras úteis
+
+Genitivo: {для} «para o bem de», {после} «depois de», {против} «contra». Dativo: {по} «segundo, por». Acusativo: {про} «sobre, acerca de», mais da fala do dia a dia. Prepositivo: {при} «junto de, no tempo de».`),
   vocab: [
-    V('в храм', 'храм', 'para dentro do templo'),
-    V('на небо', 'небо', 'para o céu'),
-    V('с неба', 'небо', 'do céu'),
-    V('к Богу', 'бог', 'a Deus'),
-    V('от Бога', 'бог', 'de Deus'),
-    V('до конца', 'конец', 'até o fim'),
-    V('о Боге', 'бог', 'sobre Deus'),
-    V('о слове', 'слово', 'sobre a palavra'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual caso aparece в храм?'),
-    options: [T('Prepositivo'), T('Acusativo'), T('Genitivo')],
-    answer: 1,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('Complete: к Бог…'), answer: 'у' },
-    { kind: 'fill', prompt: T('Complete: с неб… (do céu)'), answer: 'а' },
-    {
-      kind: 'choose',
-      prompt: T('Qual preposição rege instrumental para “com”?'),
-      options: [T('от'), T('с'), T('у')],
-      answer: 1,
-    },
+    V('из', 'из', 'de dentro de'),
+    V('до', 'до', 'até'),
+    V('для', 'для', 'para, em favor de'),
+    V('после', 'после', 'depois de'),
+    V('против', 'против', 'contra'),
+    V('над', 'над', 'acima de'),
+    V('под', 'под', 'debaixo de'),
+    V('за', 'за', 'atrás de; por'),
+    V('по', 'по', 'segundo, por'),
+    V('про', 'про', 'sobre, acerca de'),
+    V('гора', 'гора', 'monte'),
+    V('грех', 'грех', 'pecado'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Identifique primeiro localização ou direção; depois, escolha o caso regido.'),
-    },
+    { n: '1', text: T('Trios: {в}, {в}, {из}; {на}, {на}, {с}; {у}, {к}, {от}.') },
+    { n: '2', text: T('Posição com {над}, {под}, {перед}, {между}: instrumental.') },
+    { n: '3', text: T('{за} + instrumental: «atrás de». {за} + acusativo: «por».') },
   ],
   notes: [
-    {
-      label: T('A preposição não fixa o caso'),
-      text: T(
-        'Uma preposição pode reger mais de um caso, e é o sentido que escolhe. {в} com lugar é prepositivo, {в} com direção é acusativo: a mesma palavra, casos opostos.',
-      ),
-    },
+    { label: T('«Sobre» de dois modos'), text: T('{о Боге} e {про Бога} querem dizer quase o mesmo. O caso é diferente: prepositivo depois de {о}, acusativo depois de {про}.') },
   ],
   examples: [
-    { text: 'в начале', gloss: T('no princípio') },
-    { text: 'в храм', gloss: T('para dentro do templo') },
+    { text: 'Я исшел от Отца и пришел в мир', translit: 'Ya isshel ot Ottsa i prishel v mir', gloss: T('Saí do Pai e vim ao mundo.') },
+    { text: 'Дух Божий носился над водою', translit: 'Dukh Bozhiy nosilsya nad vodoyu', gloss: T('O Espírito de Deus pairava sobre a água.') },
+    { text: 'Если Бог за нас, кто против нас?', translit: 'Yesli Bog za nas, kto protiv nas?', gloss: T('Se Deus é por nós, quem é contra nós?') },
+    { text: 'Христос умер за грехи наши', translit: 'Khristos umer za grekhi nashi', gloss: T('Cristo morreu pelos nossos pecados.') },
   ],
   tables: [
-    {
-      caption: T('Preposições e regimes'),
-      head: ['Preposição', 'Caso', 'Exemplo'],
-      rows: [
-        ['в', 'prepositivo / acusativo', 'в начале / в храм'],
-        ['на', 'prepositivo / acusativo', 'на небе / на небо'],
-        ['с', 'instrumental / genitivo', 'с Богом / с неба'],
-        ['к', 'dativo', 'к Богу'],
-        ['о, про', 'preposicional', 'о Боге / про Бога'],
-        ['у, от, до', 'genitivo', 'у Бога / от Бога / до конца'],
-      ],
-    },
+    { caption: T('Onde, para onde, de onde'), head: [T('Relação'), T('Onde?'), T('Para onde?'), T('De onde?')], rows: [[T('dentro'), 'в доме', 'в дом', 'из дома'], [T('em cima'), 'на горе', 'на гору', 'с горы'], [T('junto de alguém'), 'у отца', 'к отцу', 'от отца']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Ele desceu do monte» se diz «Он сошёл ___».'), options: [T('из горы'), T('на гору'), T('с горы')], answer: 2, explanation: T('O par de {на} para a origem é {с} com genitivo. {из горы} seria «de dentro do monte».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com {дом}: «Он вышел из ___» («Ele saiu da casa»).'), answer: ['дома', 'дому'], hint: T('{из} pede o genitivo.'), explanation: T('O genitivo masculino termina em {-а}: {из дома}. Existe também uma variante mais rara, {из дому}.') },
+    { kind: 'choose', prompt: T('{за домом} quer dizer:'), options: [T('em favor da casa'), T('dentro da casa'), T('atrás da casa')], answer: 2, explanation: T('{домом} é instrumental: com ele, {за} indica posição.') },
+    { kind: 'match', prompt: T('Ligue a preposição ao caso.'), pairs: [{ a: 'для', b: T('genitivo') }, { a: 'к', b: T('dativo') }, { a: 'про', b: T('acusativo') }, { a: 'над', b: 'instrumental' }], answer: [0, 1, 2, 3], explanation: T('Guarde cada preposição com um exemplo: {для нас}, {к отцу}, {про Бога}, {над водой}.') },
   ],
 };

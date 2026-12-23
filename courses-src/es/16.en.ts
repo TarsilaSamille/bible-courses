@@ -2,124 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 16,
-  title: T('The preterite'),
-  subtitle: T('hablé, comí — punctual fact'),
+  title: T('The perfect, participle and gerund'),
+  subtitle: T('he venido, has dicho, está orando'),
   section: T('Verbs'),
-  body: C(`## The completed fact
+  bibleRef: ['LUK.15.18', 'JHN.10.10', 'JHN.13.34'],
+  body: C(`There is another past, made with the present of {haber} and the participle: {he venido} "I have come".
 
-The preterite marks a **pointed and finished action**, as in Portuguese. Formation is mechanical: cut the infinitive and add the endings {"-é, -aste, -ó, -amos, -asteis, -aron"} for {-ar} and {"-í, -iste, -ió, -imos, -isteis, -ieron"} for {-er} and {-ir}.
+## The participle
 
-{hablar} → {hablé}, {hablaste}, {habló}, {hablamos}, {hablasteis}, {hablaron}.
-{comer} → {comí}, {comiste}, {comió}, {comimos}, {comisteis}, {comieron}.
+{-ar} makes {-ado}: {hablado} "spoken". {-er} and {-ir} make {-ido}: {comido} "eaten", {venido} "come". Some are irregular: {hecho} "done", {dicho} "said", {visto} "seen", {escrito} "written", {puesto} "put", {muerto} "died, dead", {abierto} "opened", {vuelto} "returned".
 
-Note: {comisteis} (not {comistes}), {hablasteis} (not {hablais}!).
+## With haber
 
-## Stress tells the story
+{he}, {has}, {ha}, {hemos}, {habéis}, {han} + participle. The participle does not agree: {ella ha venido}. Nothing comes between the two verbs: {no he visto} "I have not seen". The helping verb is {haber}, not {tener}.
 
-{hablo} "I speak" vs {habló} "he spoke" · {amo} "I love" vs {amó} "he loved". The preterite of {-er} and {-ir} ends in {-ió} with a compulsory accent: {comió}, {vivió}, {leyó}.
+## What it says
 
-## Irregulars
+It ties a past event to the present, much like the English "have done": {he pecado} "I have sinned", and it weighs now. In the Americas the preterite often takes its place.
 
-The stem changes completely, but the endings stay:
+## The gerund
 
-{ser} and {ir} → {fui}, {fuiste}, {fue}, {fuimos}, {fuisteis}, {fueron} (identical for both verbs!).
-{tener} → {tuve} · {estar} → {estuve} · {poder} → {pude} · {hacer} → {hice} · {decir} → {dije} · {poner} → {puse} · {saber} → {supe} · {querer} → {quise} · {venir} → {vine} · {conocer} → {conocí}.
-
-## The auxiliary {haber} in the perfect
-
-Portuguese {tenho} corresponds to {he} + participle in Spanish: {he hablado} "I have spoken" · {hemos comido} "we have eaten". {haber} is conjugated {he}, {has}, {ha}, {hemos}, {habéis}, {han} and never stands alone.
-
-Ex.: {Dijo Dios: Sea luz} "God said: Let there be light" (Gen 1:3) · {Vino a los suyos} "he came unto his own" (John 1:11).`),
+{-ar} makes {-ando}; {-er} and {-ir} make {-iendo}: {orando}, {comiendo}. With {estar}, it shows the action in progress: {está orando} "he is praying". Some change: {diciendo}, {durmiendo}, {leyendo}. After a preposition Spanish uses the infinitive, not this form.`),
   vocab: [
-    V('hablé', 'hablar', 'I spoke'),
-    V('habló', 'hablar', 'he spoke (vs hablo!)'),
-    V('comió', 'comer', 'he ate'),
-    V('fui', 'ser', 'I was/went (ser/ir!)'),
-    V('dijo', 'decir', 'he said'),
-    V('vine', 'venir', 'I came'),
-    V('he hablado', 'hablar', 'I have spoken'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete Gen 1:3: "___ Dios" (God said)'),
-    answer: 'Dijo',
-    hint: T('Preterite of "decir" (capital at start!).'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Preterite of "comer", 3rd person: ___ (he ate)'),
-      answer: 'comió',
-      hint: T('Rule §2: -er/-ir form -ió with an accent.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('How is the preterite of "comer" formed for "vosotros"?'),
-      options: [T('{comisteis}'), T('{comistes}'), T('{comieron}'), T('{comimos}')],
-      answer: 0,
-      hint: T('The 2nd plural adds -d to the stem.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the verb to its irregular preterite'),
-      pairs: [
-        { a: T('{tener}'), b: T('{tuve}') },
-        { a: T('{hacer}'), b: T('{hice}') },
-        { a: T('{decir}'), b: T('{dije}') },
-        { a: T('{venir}'), b: T('{vine}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('haber', 'haber', 'to have (auxiliary)'),
+    V('hecho', 'hacer', 'done, made'),
+    V('dicho', 'decir', 'said'),
+    V('visto', 'ver', 'seen'),
+    V('escrito', 'escribir', 'written'),
+    V('pecar', 'pecar', 'to sin'),
+    V('contra', 'contra', 'against'),
+    V('aprender', 'aprender', 'to learn'),
+    V('abundancia', 'abundancia', 'abundance'),
+    V('como', 'como', 'as, like'),
   ],
   rules: [
-    { n: '1', text: T('Stress decides all: hablo (I speak) vs habló (he spoke).') },
-    {
-      n: '2',
-      text: T('-er and -ir form -ió, -iste, -ieron (never -isteis without the -d: comisteis!).'),
-    },
-    { n: '3', text: T('Ser and ir share the preterite: only context decides.') },
-    { n: '4', text: T('Portuguese "tenho" is he + participle: he hablado, hemos comido.') },
+    { n: '1', text: T('Present of {haber} + participle without agreement.') },
+    { n: '2', text: T('Participle: {-ado}, {-ido}; irregular {hecho}, {dicho}, {visto}, {escrito}, {puesto}.') },
+    { n: '3', text: T('{estar} + {-ando} or {-iendo}: action in progress.') },
   ],
   notes: [
-    {
-      label: T('The two shapes of the preterite'),
-      text: T(
-        'Spanish has the {-é} preterite for {yo} and the {tuve} shape for everyone else. The split is a Latin residue: an isolated form and an associated one. Context does not choose — person does.',
-      ),
-    },
+    { label: T('Before another past'), text: T('With the imperfect of {haber}, the event comes before another one: {había venido} "he had come". The Reina-Valera also uses {hubo tomado}, close in meaning and rare today.') },
   ],
   examples: [
-    { text: '{Dijo Dios}', gloss: T('God said (Gen 1:3).') },
-    { text: '{Vino a los suyos}', gloss: T('He came unto his own (John 1:11).') },
-    { text: '{comió}', gloss: T('He ate (-ió with compulsory accent!).') },
-    { text: '{he hablado}', gloss: T('I have spoken (auxiliary haber).') },
+    { text: 'he pecado contra el cielo y contra ti', gloss: T('I have sinned against heaven and against you.') },
+    { text: 'yo he venido para que tengan vida', gloss: T('I have come so that they may have life.') },
+    { text: 'como yo os he amado', gloss: T('as I have loved you') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Regular preterite'),
-      head: [T('Person'), T('hablar (-ar)'), T('comer (-er)'), T('vivir (-ir)')],
-      rows: [
-        ['yo', '{hablé}', '{comí}', '{viví}'],
-        ['tú', '{hablaste}', '{comiste}', '{viviste}'],
-        ['él/ella/usted', '{habló}', '{comió}', '{vivió}'],
-        ['nosotros', '{hablamos}', '{comimos}', '{vivimos}'],
-        ['vosotros', '{hablasteis}', '{comisteis}', '{vivisteis}'],
-        ['ellos/ustedes', '{hablaron}', '{comieron}', '{vivieron}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Most frequent irregular preterites'),
-      head: [T('Infinitive'), T('yo'), T('he/she'), T('they')],
-      rows: [
-        ['{ser} / {ir}', '{fui}', '{fue}', '{fueron}'],
-        ['{tener}', '{tuve}', '{tuvo}', '{tuvieron}'],
-        ['{estar}', '{estuve}', '{estuvo}', '{estuvieron}'],
-        ['{poder}', '{pude}', '{pudo}', '{pudieron}'],
-        ['{hacer}', '{hice}', '{hizo}', '{hicieron}'],
-        ['{decir}', '{dije}', '{dijo}', '{dijeron}'],
-        ['{venir}', '{vine}', '{vino}', '{vinieron}'],
-        ['{poner}', '{puse}', '{puso}', '{pusieron}'],
-      ],
-    },
+    { caption: T('haber and the participle'), head: [T('Person'), 'haber', 'hablar', 'venir', 'decir'], rows: [['yo', 'he', 'hablado', 'venido', 'dicho'], ['tú', 'has', 'hablado', 'venido', 'dicho'], ['él, ella, usted', 'ha', 'hablado', 'venido', 'dicho'], ['nosotros', 'hemos', 'hablado', 'venido', 'dicho'], ['vosotros', 'habéis', 'hablado', 'venido', 'dicho'], ['ellos, ustedes', 'han', 'hablado', 'venido', 'dicho']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('Ella ha venida'), T('Ella ha venido'), T('Ella tiene venido')], answer: 1, explanation: T('With {haber} the participle does not change, and the helping verb is not {tener}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with the participle of {ver}: "No he ___ al rey".'), answer: 'visto', hint: T('It is irregular: it does not end in {-ido}.'), explanation: T('{ver} makes {visto}: {no he visto} "I have not seen".') },
+    { kind: 'choose', prompt: T('{Está orando} means that he:'), options: [T('has finished praying'), T('is praying at this moment'), T('will pray tomorrow')], answer: 1, explanation: T('{estar} + gerund shows the action in progress.') },
+    { kind: 'match', prompt: T('Match the infinitive with the participle.'), pairs: [{ a: 'hacer', b: 'hecho' }, { a: 'poner', b: 'puesto' }, { a: 'morir', b: 'muerto' }, { a: 'volver', b: 'vuelto' }], answer: [0, 1, 2, 3], explanation: T('All four are irregular and very frequent in the Bible.') },
   ],
 };

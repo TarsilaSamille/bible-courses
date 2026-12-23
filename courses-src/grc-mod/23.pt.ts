@@ -2,164 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 23,
-  section: T('Numeral'),
-  title: T('Cardinais e o substantivo que vai para o genitivo'),
-  subtitle: T('ένα — δύο — τρεις — δύο ανθρώπων'),
-  body: C(`## Uma, duas, três
+  title: T('Pronomes do objeto: me, te, o, lhe'),
+  subtitle: T('με βλέπει, μου μιλάει, σ’ αγαπώ'),
+  section: T('Os pronomes'),
+  bibleRef: ['JHN.21.17'],
+  body: C(`O grego tem pronomes curtos que ficam colados ao verbo, em geral antes dele.
 
-Os cardinais são irregulares só nos três primeiros. {ένα} é um, {δύο} é dois, {τρεις} é três; a partir daí a série é regular e só juxtapõe: {τέσσαρις}, {πέντε}, {εξι}, {επτά}, {οχτώ}, {εννέα}, {δέκα}. Acima de dez o número não flexiona: {δεκαπέντε}, {εκατόν}, {χιλιάδες}.
+## A quem se vê
 
-O numeral concorda em gênero, e é por isso que o grego tem três palavras para o número um: {ένας} masculino, {μία} feminino, {ένα} neutro. No dois e no três a concordância é mais frouxa: {δύο} e {τρεις} funcionam para os três gêneros, e {τρία} só aparece quando o numeral é usado sozinho, como substantivo.
+São formas do acusativo: {με} «me», {σε} «te», {τον} «o», {την} «a», {το} «o», neutro; {μας} «nos», {σας} «vos», {τους}, {τις}, {τα} «os, as». {Ο Θεός με βλέπει} «Deus me vê». {Τον ξέρω} «eu o conheço».
 
-{τρεις} é o único que flexiona de verdade. No genitivo vira {τριών}, e é por isso que {τρεις ανθρώπων} significa «três pessoas»: o numeral conta e o substantivo nomeia.
+## A quem se diz ou se dá
 
-## O substantivo depois do numeral vai ao genitivo
+São formas do genitivo, iguais aos possessivos: {μου} «me, a mim», {σου}, {του} «lhe, a ele», {της} «lhe, a ela», {μας}, {σας}, {τους}. {Μου μιλάει} «ele me fala». {Του δίνω νερό} «dou-lhe água».
 
-Esta é a construção que o português não tem. Em vez de dizer «três pessoas», o grego diz «três, de pessoas»: {τρεις ανθρώπων}. O numeral fica no caso que a frase pede e o substantivo vai para o genitivo, como se fosse uma parte contada.
+## Os dois juntos
 
-**O motivo é histórico — e está no partitivo.** O grego antigo tinha {τρεις}, {τετράδες}, «três, quatro», que valiam sozinhos, sem nome nenhum. Quando o nome entrou na conta, entrou no caso que a contagem pedia, e a construção ficou.
+A pessoa vem primeiro, a coisa depois: {Μου το δίνει} «ele me dá isso».
 
-O teste é fácil: se a frase está contando, o substantivo está em {-ων}. {δύο φίλων}, {τρεις παιδιών}, {πέντε ανθρώπων}. Se a frase está usando o substantivo como sujeito ou objeto, o numeral concorda normalmente: {δύο φίλοι έρχονται}, «dois amigos vêm».
+## O lugar
 
-## O numeral rege o caso, e o caso rege o substantivo
+Com {δεν}, {θα} e {να}, o pronome fica entre eles e o verbo: {δεν τον ξέρω}, {θα σε δω}, {θέλω να σου πω}. Depois de ordem afirmativa ele vai atrás: {Δώσε μου νερό!}
 
-Há duas construções e elas não se misturam. Com o numeral em nominativo, o substantivo vai em nominativo e concorda em gênero: {δύο φίλοι}, {δύο φίλες}, {δύο φίλα}. Com o numeral em qualquer outro caso, o substantivo vai para o genitivo: {δύο φίλων}, {τρεις φίλους}, «de dois amigos», e o gênero do substantivo desaparece.
+## Formas fortes
 
-É a diferença entre dizer «dois amigos são chegados» e «chegaram dois amigos». Em português as duas frases têm o mesmo substantivo; em grego, uma tem {φίλοι} e a outra tem {φίλων}, e a informação de gênero desaparece na segunda.
-
-## Numeral ou substantivo numeral
-
-O numeral pode virar substantivo e assumir gênero: {ο πρώτος}, «o primeiro», {η πρώτη}, «a primeira». E pode ser promotido a pronome: {ένας από εσάς}, «um de vocês». É assim que o grego diz «um segundo», «um pouco», «um bocado»: {μια ώρα}, {ένα κομμάτι}.
-
-Com o numeral abstrato vem o genitivo do que é contado: {ένα κομμάτι ψωμί}, {δύο φέρτα}.
-
-
-> Καὶ εἶπεν αὐτοῖς· Δοτε αὐτῷ φαγεῖν.
-
-Em Marcos 6, Jesus manda os discípulos multiplicarem os pães para {τέσσαρες χιλιάδας}. O numeral {τέσσαρες} é a forma masculina e {χιλιάδας} está em genitivo, porque o que está sendo contado são as pessoas, não os milhares.
-
-Quem lê {τρεῖς} ou {τέσσαρες} isolado e não percebe que o substantivo seguinte está em genitivo traduz o número e perde a relação. `),
+{εμένα} «a mim» e {εσένα} «a ti» servem para destacar e para depois de preposição: {για εσένα} «para ti».`),
   vocab: [
-    V('ένας', 'ένας', 'um (masculino)'),
-    V('μία', 'μία', 'uma (feminino)'),
-    V('ένα', 'ένα', 'um (neutro)'),
-    V('δύο', 'δύο', 'dois'),
-    V('τρεις', 'τρεις', 'três'),
-    V('τρία', 'τρία', 'três (neutro)'),
-    V('τριών', 'τρεις', 'de três (genitivo)'),
-    V('τέσσαρις', 'τέσσαρις', 'quatro'),
-    V('πέντε', 'πέντε', 'cinco'),
-    V('δέκα', 'δέκα', 'dez'),
-    V('δύο ανθρώπων', 'δύο', 'de duas pessoas'),
-    V('τρεις ανθρώπων', 'τρεις', 'de três pessoas'),
-    V('ανθρώπων', 'άνθρωπος', 'de pessoas'),
-    V('δύο φίλοι', 'φίλος', 'dois amigos'),
-    V('δύο φίλων', 'φίλος', 'de dois amigos'),
-    V('ο φίλος', 'φίλος', 'o amigo'),
+    V('με', 'εγώ', 'me'),
+    V('σε', 'εσύ', 'te'),
+    V('τον', 'αυτός', 'o, ele'),
+    V('εμένα', 'εγώ', 'a mim, mim'),
+    V('εσένα', 'εσύ', 'a ti, ti'),
+    V('για', 'για', 'para, por, sobre'),
+    V('αρέσω', 'αρέσω', 'agradar'),
+    V('στέλνω', 'στέλνω', 'enviar'),
+    V('ψαλμός', 'ψαλμός', 'salmo'),
+    V('δείχνω', 'δείχνω', 'mostrar'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T('Os cardinais só são irregulares em um, dois e três; acima de dez não flexionam.'),
-    },
-    {
-      n: '§2',
-      text: T('Depois do numeral, o substantivo vai ao genitivo: δύο ανθρώπων, «de duas pessoas».'),
-    },
-    {
-      n: '§3',
-      text: T(
-        'O substantivo concorda com o numeral só quando o numeral está no nominativo; nos outros casos vai ao genitivo.',
-      ),
-    },
-    { n: '§4', text: T('O número um tem três formas por gênero: ένας, μία, ένα.') },
+    { n: '1', text: T('Pronome curto antes do verbo: {τον βλέπω}.') },
+    { n: '2', text: T('Pessoa antes da coisa: {μου το δίνει}.') },
+    { n: '3', text: T('{δεν}, {θα}, {να} + pronome + verbo.') },
   ],
   notes: [
-    {
-      label: T('Etimologia'),
-      text: T(
-        'A construção em genitivo é herança de um partitivo do grego antigo que já valia sozinho: τρεῖς, «três», sem substantivo nenhum. Quando o nome entrou na conta, entrou no caso que a conta pedia.',
-      ),
-    },
-    {
-      label: T('Português'),
-      text: T(
-        'A construção não tem tradução literal. Para «cinco anos», o grego escreve πέντε χρόνια ou, se contar com rigor, πέντε ετών. A segunda parece mais estranho e é a que o grego prefere quando o número importa.',
-      ),
-    },
+    { label: T('Gostar'), text: T('Em grego a coisa agrada à pessoa: {Μου αρέσει το βιβλίο} «gosto do livro», {Μου αρέσουν οι ψαλμοί} «gosto dos salmos». O verbo combina com a coisa.') },
   ],
   examples: [
-    { text: 'δύο άνθρωποι έρχονται', gloss: T('duas pessoas vêm') },
-    { text: 'δύο ανθρώπων έρχονται', gloss: T('vêm duas pessoas') },
-    { text: 'τρεις φίλοι έρχονται', gloss: T('três amigos vêm') },
-    { text: 'τρεις παιδιών παίζουν', gloss: T('três crianças brincam') },
-    { text: 'πέντε χρόνια', gloss: T('cinco anos') },
-    { text: 'μία ώρα δουλειάς', gloss: T('uma hora de trabalho') },
-    { text: 'δύο φίλοι', gloss: T('dois amigos') },
-    { text: 'δύο φίλων', gloss: T('de dois amigos') },
+    { text: 'σὺ γινώσκεις ὅτι φιλῶ σε', translit: 'si yinóskis óti filó se', gloss: T('Grego antigo, com o pronome depois do verbo: Tu sabes que te amo.') },
+    { text: 'Ξέρεις ότι σ’ αγαπώ.', translit: 'kséris óti saghapó', gloss: T('Grego de hoje, com o pronome antes: Sabes que te amo.') },
+    { text: 'Ο δάσκαλος μας έδειξε το βιβλίο.', translit: 'o dháskalos mas édhikse to vivlío', gloss: T('O professor nos mostrou o livro.') },
   ],
   tables: [
-    {
-      caption: T('Os primeiros cardinais'),
-      head: ['Αριθμός', 'Αρσενικόν', 'Θηλυκόν', 'Ουδέτερον'],
-      rows: [
-        ['ένα', 'ένας', 'μία', 'ένα'],
-        ['δύο', 'δύο', 'δύο', 'δύο'],
-        ['τρία', 'τρεις', 'τρεις', 'τρία'],
-        ['τέσσαρα', 'τέσσαρις', 'τέσσαρις', 'τέσσαρα'],
-        ['πέντε', 'πέντε', 'πέντε', 'πέντε'],
-      ],
-    },
-    {
-      caption: T('Numeral nominal ou não'),
-      head: ['Κλίση αριθμητικού', 'Μορφή', 'Παράδειγμα'],
-      rows: [
-        ['οριστική', 'το ουσιαστικό συμφωνεί', 'δύο φίλοι'],
-        ['γενική', 'ουσιαστικό σε -ων', 'δύο φίλων'],
-        ['αἰτιατική', 'ουσιαστικό σε -ους', 'δύο φίλους'],
-      ],
-    },
+    { caption: T('Os pronomes curtos'), head: [T('Pessoa'), T('Vê'), T('Fala a')], rows: [[T('eu'), 'με βλέπει', 'μου μιλάει'], [T('tu'), 'σε βλέπει', 'σου μιλάει'], [T('ele'), 'τον βλέπει', 'του μιλάει'], [T('ela'), 'τη βλέπει', 'της μιλάει'], [T('nós'), 'μας βλέπει', 'μας μιλάει'], [T('vós'), 'σας βλέπει', 'σας μιλάει'], [T('eles'), 'τους βλέπει', 'τους μιλάει']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Como se diz «duas pessoas vêm» contando com rigor?'),
-    options: [
-      T('δύο άνθρωποι έρχονται'),
-      T('δύο ανθρώπων έρχονται'),
-      T('δύο του ανθρώπου'),
-      T('δυο ανθρώπων έρχονται'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('«Eu não o conheço» é:'), options: [T('Τον δεν ξέρω.'), T('Δεν ξέρω τον.'), T('Δεν τον ξέρω.')], answer: 2, explanation: T('O pronome curto fica entre {δεν} e o verbo.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('τρεις ___ (de três pessoas)'),
-      answer: 'ανθρώπων',
-      hint: T('Genitivo do plural'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual é o genitivo de «τρεις»?'),
-      options: [T('τριών'), T('τρεις'), T('τρία'), T('τριώς')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Número e valor'),
-      pairs: [
-        { a: 'δύο', b: T('dois') },
-        { a: 'τρεις', b: T('três') },
-        { a: 'τέσσαρις', b: T('quatro') },
-        { a: 'πέντε', b: T('cinco') },
-      ],
-      answer: ['a1', 'a2', 'a3', 'a4'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('___ φίλοι έρχονται (numeral, dois)'),
-      answer: 'Δύο',
-      hint: T('Primeira letra maiúscula'),
-    },
+    { kind: 'fill', prompt: T('Complete: «Η μητέρα ___ δίνει ψωμί» («a mãe me dá pão»).'), answer: 'μου', hint: T('«A mim», igual ao possessivo «meu».'), explanation: T('Quem recebe vai para o genitivo: {μου}, não {με}.') },
+    { kind: 'choose', prompt: T('{Θα της το πω} quer dizer:'), options: [T('Direi isso a ele'), T('Ela me dirá isso'), T('Direi isso a ela')], answer: 2, explanation: T('{της} é «a ela», {το} é «isso», e {πω} é «eu».') },
+    { kind: 'match', prompt: T('Ligue a frase ao sentido.'), pairs: [{ a: 'Με ακούει.', b: T('Ele me ouve.') }, { a: 'Σε ακούει.', b: T('Ele te ouve.') }, { a: 'Τους ακούει.', b: T('Ele os ouve.') }, { a: 'Μας ακούει.', b: T('Ele nos ouve.') }], answer: [0, 1, 2, 3], explanation: T('O verbo é o mesmo; o pronome diz quem é ouvido.') },
   ],
 };

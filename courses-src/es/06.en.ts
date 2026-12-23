@@ -2,139 +2,67 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
-  title: T('Noun gender'),
-  subtitle: T('pocket rules + tricky pairs'),
-  section: T('Nouns'),
-  body: C(`## Pocket rules (about 90%)
+  title: T('The plural of nouns'),
+  subtitle: T('libros, verdades, luces, corazones'),
+  section: T('The noun'),
+  bibleRef: ['ROM.8.38', 'JHN.1.5'],
+  body: C(`The Spanish plural ends in {-s}. The question is whether an {e} comes before it.
 
-**MASCULINE**: {-o} ({el libro}), days and months ({el sábado}, {el mayo}), {-or} ({el amor}), {-aje} ({el viaje} "trip"), {-ante/-iente} ({el estudiante}), {-ambre} ({el hombre}).
+## After a vowel: -s
 
-**FEMININE**: {-a} ({la casa}), {-ción/-sión} ({la canción}), {-dad/-tad} ({la ciudad}), {-umbre} ({la costumbre}), {-ie} ({la serie}), {-esa} ({la princesa}), {-e} ({la noche}).
+{libro}, {libros}; {casa}, {casas}; {hombre}, {hombres}.
 
-## Gender that flips meaning
+## After a consonant: -es
 
-Some pairs change meaning when the article changes:
+{verdad}, {verdades}; {flor}, {flores} "flowers"; {rey}, {reyes}. The ending {-ción} makes {-ciones}: {oración}, {oraciones} "prayers". In the same way {animal} makes {animales}.
 
-• {el capital} "money, resources" vs {la capital} "the city".
-• {el cura} "the priest" vs {la cura} "the cure".
-• {el frente} "the battle line" vs {la frente} "the forehead".
-• {el orden} "the military order" vs {la orden} "the request".
-• {el coma} "the medical coma" vs {la coma} "the comma".
+## z becomes c
 
-## The article follows the person
+{luz}, {luces}; {voz}, {voces} "voices"; {vez}, {veces} "times".
 
-For person nouns the gender comes from the referent, not from the word: {el rey} / {la reina} · {el hermano} / {la hermana} · {el primo} / {la prima}. Profession nouns in {-ista} are common gender: {el artista} / {la artista}.
+## The ones that do not change
 
-## Common-gender cases
+Words ending in {-s} without stress on the last syllable stay the same: {el lunes}, {los lunes}; {la crisis}, {las crisis}.
 
-Also common gender: {el artista}, {el atleta}, {el guía} (but {la guía} "the guidebook"!), {el colega}, {el testigo}. For brand-new professions, double gender is increasingly used.`),
+## The accent follows the rule
+
+The strong syllable stays the same, and the written accent goes or comes: {corazón}, {corazones}; {joven}, {jóvenes}.
+
+## Men and women together
+
+The masculine plural covers a mixed group: {los hijos} can be "sons and daughters", and {los padres}, "the parents".`),
   vocab: [
-    V('el capital', 'capital', 'capital (money!)'),
-    V('la capital', 'capital', 'capital (city!)'),
-    V('el cura', 'cura', 'priest'),
-    V('la cura', 'cura', 'cure'),
-    V('la reina', 'reina', 'queen'),
-    V('el rey', 'rey', 'king'),
-    V('el estudiante', 'estudiante', 'the student (common!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"el capital" vs "la capital"?'),
-    options: [
-      T('Synonyms'),
-      T('Money vs city (gender changes meaning!)'),
-      T('Singular × plural'),
-      T('Right × wrong'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: ___ cura (the priest)'),
-      answer: 'el',
-      hint: T('Rule §2: the priest is masculine.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('The forehead is "___ frente"; the battle line is "___ frente".'),
-      options: [
-        T('la frente / el frente'),
-        T('el frente / la frente'),
-        T('los frente / las frente'),
-        T('same gender in both'),
-      ],
-      answer: 0,
-      hint: T('Rule §2: tricky pairs.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the word to the right gender'),
-      pairs: [
-        { a: T('{la canción}'), b: T('feminine') },
-        { a: T('{el amor}'), b: T('masculine') },
-        { a: T('{la ciudad}'), b: T('feminine') },
-        { a: T('{el hombre}'), b: T('masculine') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('flor', 'flor', 'flower'),
+    V('voz', 'voz', 'voice'),
+    V('vez', 'vez', 'time, occasion'),
+    V('lunes', 'lunes', 'Monday'),
+    V('animal', 'animal', 'animal'),
+    V('padres', 'padre', 'parents'),
+    V('tinieblas', 'tiniebla', 'darkness'),
+    V('muerte', 'muerte', 'death'),
+    V('crisis', 'crisis', 'crisis'),
+    V('hermano', 'hermano', 'brother'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Masculine: -o, days/months, -or, -aje, -ante/-iente. Feminine: -a, -ción, -dad, -tad, -umbre, -ie.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Gender can flip meaning: el capital/la capital, el cura/la cura, el frente/la frente.',
-      ),
-    },
-    { n: '3', text: T('The article follows the referent, not the word: el rey/la reina.') },
+    { n: '1', text: T('Vowel + {-s}; consonant + {-es}.') },
+    { n: '2', text: T('{-z} makes {-ces}: {luz}, {luces}.') },
+    { n: '3', text: T('{corazón} loses the accent in {corazones}; {joven} gains one in {jóvenes}.') },
   ],
   notes: [
-    {
-      label: T('Not everything has a regular gender'),
-      text: T(
-        'Nouns in {-ción}, {-sión}, {-dad} are feminine even where the masculine is irregular: {la canción} beside {el canción}, {la región} beside {el región}. Learn the list rather than deriving from the ending.',
-      ),
-    },
+    { label: T('The word padre'), text: T('{el padre} is "the father"; it is also used for a priest. {los padres} is usually "the parents", father and mother.') },
   ],
   examples: [
-    { text: '{el cura}', gloss: T('The priest.') },
-    { text: '{la cura}', gloss: T('The cure (the healing).') },
-    { text: '{la reina}', gloss: T('The queen.') },
-    { text: '{la capital}', gloss: T('The capital (the city!).') },
+    { text: 'que ni la muerte, ni la vida, ni ángeles', gloss: T('that neither death, nor life, nor angels') },
+    { text: 'y las tinieblas no prevalecieron contra ella', gloss: T('And the darkness did not prevail against it.') },
+    { text: 'Los corazones de los jóvenes cantan.', gloss: T('The hearts of the young people sing.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Gender rules by ending'),
-      head: [T('Ending'), T('Gender'), T('Example')],
-      rows: [
-        ['-o', 'masc.', '{el amor}'],
-        ['-or', 'masc.', '{el señor}'],
-        ['-aje, -ante, -iente', 'masc.', '{el viaje}, {el estudiante}'],
-        ['-ambre', 'ambos', '{el hombre}, {la costumbre}'],
-        ['-a', 'fem.', '{la casa}'],
-        ['-ción, -sión', 'fem.', '{la canción}'],
-        ['-dad, -tad', 'fem.', '{la ciudad}'],
-        ['-umbre', 'fem.', '{la costumbre}'],
-        ['-ie', 'fem.', '{la serie}'],
-        ['-ista', 'ambos', '{el poeta}, {la artista}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Gender flips the meaning'),
-      head: [T('Masculine'), T('Meaning A'), T('Feminine'), T('Meaning B')],
-      rows: [
-        ['{el capital}', 'recursos', '{la capital}', 'cidade'],
-        ['{el cura}', 'sacerdote', '{la cura}', 'tratamento'],
-        ['{el frente}', 'linha de combate', '{la frente}', 'testa'],
-        ['{el orden}', 'ordem militar', '{la orden}', 'pedido'],
-        ['{el coma}', 'estado clínico', '{la coma}', 'sinal de pontuação'],
-      ],
-    },
+    { caption: T('How to make the plural'), head: [T('Ending'), 'Singular', 'Plural'], rows: [[T('vowel'), 'casa', 'casas'], [T('consonant'), 'flor', 'flores'], ['-z', 'voz', 'voces'], ['-ción', 'oración', 'oraciones'], [T('unstressed -s'), 'el lunes', 'los lunes']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What is the plural of {voz}?'), options: [T('voces'), T('vozes'), T('vozs')], answer: 0, explanation: T('Before {e}, {z} is written {c}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Put in the plural: "el corazón, los ___".'), answer: 'corazones', hint: T('A consonant at the end, and mind the accent.'), explanation: T('Add {-es}. The stress falls on the next-to-last syllable, so the word in {-s} no longer needs an accent.') },
+    { kind: 'choose', prompt: T('Which noun stays the same in the plural?'), options: [T('lunes'), T('rey'), T('flor')], answer: 0, explanation: T('{lunes} ends in {-s} without stress on the last syllable: {los lunes}. {rey} makes {reyes}.') },
+    { kind: 'match', prompt: T('Match the singular with the plural.'), pairs: [{ a: 'la luz', b: 'las luces' }, { a: 'la ley', b: 'las leyes' }, { a: 'la oración', b: 'las oraciones' }, { a: 'el hermano', b: 'los hermanos' }], answer: [0, 1, 2, 3], explanation: T('A vowel takes {-s}, a consonant takes {-es}, and {z} becomes {c}.') },
   ],
 };

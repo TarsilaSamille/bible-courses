@@ -2,140 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 29,
-  title: T('Los pronombres relativos'),
-  subtitle: T('que, quien, cuyo, lo que, donde'),
+  title: T('Alguien, nadie, nada'),
+  subtitle: T('nada me faltará, no hay nadie'),
   section: T('Los pronombres'),
-  body: C(`## {que} — el relativo universal
+  bibleRef: ['PSA.23.1', 'PSA.23.4', 'REV.3.20', 'LUK.15.16'],
+  body: C(`Los indefinidos hablan de personas y cosas sin decir cuáles.
 
-{que} liga cualquier sustantivo, persona o cosa, y **nunca** lleva acento: {el hombre que vino} «el hombre que vino» · {la luz que brilla} «la luz que brilla» · {los que creen} «los que creen».
+## Parejas
 
-Es el más común: más del 90% de los casos.
+{alguien} y {nadie} son para personas. {algo} y {nada}, para cosas. {alguno} y {ninguno} escogen dentro de un grupo.
 
-## {quien} / {quienes} — personas
+## Las formas cortas
 
-Se usa para **personas**, sobre todo con preposición o por énfasis: {el hombre con quien hablé} «el hombre con quien hablé» · {¿Quién es?} «¿quién es?» · {quien cree, tiene vida} «quien cree, tiene vida».
+Ante nombre masculino singular: {algún día}, {ningún hombre}. Llevan tilde, porque la fuerza está en la última y terminan en {n}.
 
-Tras punto y coma se prefiere {que}: {Los que hablaron, que sabían}.
+## La doble negación
 
-## {cuyo} — posesión
+Si la palabra negativa va detrás del verbo, hace falta {no} delante: {no veo a nadie}. Las dos negaciones no se anulan. Si va delante del verbo, no se pone {no}: {nadie viene}. Lo mismo vale para {nada}, {nunca}, {ninguno} y {tampoco}.
 
-{cuyo} significa «de quién» y **concorda con la cosa poseída**, no con el poseedor: {Dios, cuyo nombre es santo} «Dios, cuyo nombre es santo» · {el hombre cuya fe} «el hombre cuya fe» · {los sus hijos} «los sus hijos».
+## todo y cada
 
-{Fíjate}: {cuyo} es **invariable** (masc., fem. y pl.), porque concuerda con el nombre de lo poseído: {cuyos}, {cuyas}, {cuyas}.
+{todo} concuerda y lleva artículo: {todo el pueblo}, {todos los días}. Solo, {todo} es el conjunto de las cosas. {cada} no cambia: {cada día}.
 
-## {lo que}, {lo cual}, {donde}, {cuando}
+## alguno detrás del nombre
 
-**{lo que}** = «lo que», con verbo: {haz lo que dice} «haz lo que dice» · {lo que importa} «lo que importa».
-**{lo cual}** = retomando el período anterior: {creyó, lo cual agradó a Dios} «creyó, lo cual agradó a Dios».
-**{donde}** = «donde»: {¿Dónde moras?} «¿dónde moras?» (Jn 1.38).
-**{cuando}** = «cuando»: {cuando vio, lloró} «cuando vio, lloró».
-
-La regla fina: {donde} y {cuando} sustituyen preposición + {que}. Después de {de}, {en}, {a}, {para} se repite el sustantivo: {el día en que}, {la ciudad de donde} «de donde».
-
-Bíblico: {Bienaventurados los que creen en él} «bienaventurados los que creen en él» (Jn 1.12) · {El que cree en mí} «el que cree en mí» (Jn 11.26) — {el que} en un período equivale a «aquel que».`),
+En frase negativa, {alguno} detrás del nombre equivale a «ninguno», con más fuerza: {No temeré mal alguno}.`),
   vocab: [
-    V('que', 'que', 'que (¡universal!)'),
-    V('quien', 'quien', 'quien (¡personas!)'),
-    V('cuyo', 'cuyo', 'cuyo (¡posesivo!)'),
-    V('lo que', 'lo que', 'lo que'),
-    V('donde', 'donde', 'donde'),
-    V('cuyo nombre', 'cuyo', 'cuyo nombre (Mt 6.9)'),
-    V('el que', 'que', 'el que (¡aquel que!)'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Completa: «el hombre ___ vino»'),
-    answer: 'que',
-    hint: T('El relativo universal.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa: «Dios, ___ nombre es santo»'),
-      answer: 'cuyo',
-      hint: T('Regla §3: el relativo de posesión.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué pronombre relativo NUNCA puede llevar acento?'),
-      options: [T('{qué}'), T('{quien}'), T('{que}'), T('{cuál}')],
-      answer: 2,
-      hint: T('Regla §1: el «que» relativo va siempre sin acento.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el relativo con el ejemplo'),
-      pairs: [
-        { a: T('{que}'), b: T('{la luz que brilla}') },
-        { a: T('{quien}'), b: T('{¿Quién es?}') },
-        { a: T('{cuyo}'), b: T('{Dios, cuyo nombre}') },
-        { a: T('{lo que}'), b: T('{haz lo que dice}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('alguien', 'alguien', 'una persona, no se dice cuál'),
+    V('nadie', 'nadie', 'ninguna persona'),
+    V('algo', 'algo', 'una cosa, no se dice cuál'),
+    V('nada', 'nada', 'ninguna cosa'),
+    V('alguno', 'alguno', 'uno entre varios'),
+    V('ninguno', 'ninguno', 'ni uno solo'),
+    V('todo', 'todo', 'entero; el total'),
+    V('cada', 'cada', 'uno por uno'),
+    V('tampoco', 'tampoco', 'también no'),
+    V('mal', 'mal', 'lo contrario del bien'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El «que» relativo nunca lleva acento: el hombre que vino. El interrogativo es «qué».',
-      ),
-    },
-    {
-      n: '2',
-      text: T('«Quien» es para personas, sobre todo con preposición: el hombre con quien hablé.'),
-    },
-    { n: '3', text: T('«Cuyo» concuerda con la cosa poseída: el hombre cuya fe (cuya = la fe).') },
-    {
-      n: '4',
-      text: T(
-        'Donde y cuando sustituyen a preposición + que: donde está, cuando vino. Con sustantivo: la ciudad de donde.',
-      ),
-    },
+    { n: '1', text: T('Negativa detrás del verbo: con {no}. Delante del verbo: sin {no}.') },
+    { n: '2', text: T('{algún}, {ningún} ante masculino singular.') },
+    { n: '3', text: T('{todo} + artículo + nombre: {todos los días}.') },
   ],
   notes: [
-    {
-      label: T('La coma es lo que separa'),
-      text: T(
-        '{el hombre que vino} restringe — solo aquel hombre vino. {el hombre, que vino,} explica — y el hecho es que vino, entre otros. La misma palabra, resultado opuesto.',
-      ),
-    },
+    { label: T('nadie con a'), text: T('{alguien} y {nadie} son personas, por eso llevan la {a} cuando reciben la acción: {no veo a nadie}, {llama a alguien}.') },
   ],
   examples: [
-    {
-      text: '{¿Dónde moras?}',
-      gloss: T('¿Dónde moras? (Jn 1.38 — la pregunta de los discípulos).'),
-    },
-    {
-      text: '{Dios, cuyo nombre es santo}',
-      gloss: T('Dios, cuyo nombre es santo (cuyo concuerda con «nombre»).'),
-    },
-    { text: '{El que cree en mí}', gloss: T('El que cree en mí (Jn 11.26 — el que = aquel que).') },
-    { text: '{haz lo que dice}', gloss: T('Haz lo que dice (lo que = sustantivo).') },
+    { text: 'si alguno oye mi voz y abre la puerta, entraré a él', gloss: T('Estaré con quien me escuche y me deje pasar.') },
+    { text: 'No temeré mal alguno', gloss: T('Ningún peligro me asustará.') },
+    { text: 'pero nadie le daba', gloss: T('Pero no recibía cosa alguna de la gente.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Los relativos'),
-      head: [T('Pronombre'), T('Se usa con'), T('Números'), T('Ejemplo')],
-      rows: [
-        ['{que}', T('personas y cosas'), 'sg./pl.', '{el hombre que vino}'],
-        ['{quien}', T('solo personas'), 'sg./pl.', '{¿Quién es?}'],
-        ['{cuyo}', T('posesión'), 'invariável', '{cuyo nombre}'],
-        ['{lo que}', T('idea / hecho'), 'invariável', '{lo que dice}'],
-        ['{lo cual}', T('retomada'), 'invariável', '{lo cual agradó}'],
-        ['{donde}', T('lugar'), 'invariável', '{¿Dónde moras?}'],
-        ['{cuando}', T('tiempo'), 'invariável', '{cuando vino}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Cuyo concuerda con la cosa'),
-      head: [T('Frase'), T('Palabra que concuerda'), T('Forma')],
-      rows: [
-        ['{el hombre cuya fe}', '{fe}', '{cuya}'],
-        ['{el hombre cuyo hijo}', '{hijo}', '{cuyo}'],
-        ['{los hombres cuyas casas}', '{casas}', '{cuyas}'],
-        ['{Dios, cuyo nombre es santo}', '{nombre}', '{cuyo}'],
-      ],
-    },
+    { caption: T('Afirmar y negar'), head: [T('Habla de'), T('Afirmativo'), T('Negativo')], rows: [[T('personas'), 'alguien', 'nadie'], [T('cosas'), 'algo', 'nada'], [T('uno de un grupo'), 'alguno', 'ninguno'], [T('tiempo'), 'siempre', 'nunca'], [T('adición'), 'también', 'tampoco']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('Veo a nadie'), T('Nadie no veo'), T('No veo a nadie')], answer: 2, explanation: T('{nadie} va detrás del verbo, así que hace falta {no} delante.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con la forma corta de {ninguno}: «___ hombre».'), answer: 'ningún', hint: T('Cae la última vocal.'), explanation: T('Ante nombre masculino singular, {ninguno} pasa a {ningún}, con tilde.') },
+    { kind: 'choose', prompt: T('{No temeré mal alguno} quiere decir:'), options: [T('Temeré algún mal'), T('No temeré cierto mal, pero otros sí'), T('No temeré ningún mal')], answer: 2, explanation: T('Detrás del nombre, en frase negativa, {alguno} vale {ninguno}.') },
+    { kind: 'match', prompt: T('Une los contrarios.'), pairs: [{ a: 'alguien', b: 'nadie' }, { a: 'todo', b: 'nada' }, { a: 'alguno', b: 'ninguno' }, { a: 'también', b: 'tampoco' }], answer: [0, 1, 2, 3], explanation: T('{nadie} niega personas, {nada} niega cosas, {ninguno} niega dentro de un grupo.') },
   ],
 };

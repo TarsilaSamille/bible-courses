@@ -2,93 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Pronombres y posesivos'),
-  subtitle: T('εγώ — μου, σου, του'),
-  section: T('El nombre'),
-  body: C(`## El verbo ya dice quién
+  title: T('Mi, tu, su'),
+  subtitle: T('ο πατέρας μου, το όνομά σου'),
+  section: T('El nombre y el artículo'),
+  bibleRef: ['JHN.20.28'],
+  body: C(`Para decir «mi», el griego pone una palabrita después del nombre y mantiene el artículo: {ο πατέρας μου} (o patéras mu), literalmente «el padre de mí».
 
-En griego el pronombre sujeto casi siempre se omite, porque la forma verbal ya lleva la persona: λέω «digo», λέεις «dices», λέει «dice». El griego solo muestra el pronombre cuando la persona tiene que destacarse: **ἐγώ** πολυ ἀγαπῶ «yo amo mucho», en contraste con quien no ama.
+## Las formas
 
-Los pronombres personales son: ἐγώ, σύ, αὐτός/αὐτή/αὐτό, ἡμεῖς, ὑμεῖς, αὐτοί/αὐτές/αὐτά. En griego moderno, σύ y αὐτός son raros en el habla; lo coloquial usa ένας/μία («alguien») o solo el verbo. Pero en la escritura y en el griego bíblico aparecen todos.
+{μου} (mu) «mi», {σου} (su) «tu», {του} (tu) «su, de él», {της} (tis) «su, de ella», {μας} (mas) «nuestro», {σας} (sas) «vuestro», {τους} (tus) «su, de ellos».
 
-## Los posesivos son enclíticos, no palabras sueltas
+No cambian con el género ni con el número de la cosa: {το βιβλίο μου} «mi libro», {τα βιβλία μου} «mis libros».
 
-μου, σου, του, μας, σας, τους no son palabras: se pegan al final de la palabra anterior. **το παιδί μου** «mi hijo»: μου va pegado al sustantivo. **δώσε μου** «dame»: pegado al verbo. Si la palabra siguiente empieza por vocal, el acento se desplaza: μου τοῦ παιδίο.
+## De él o de ella
 
-El griego antiguo es distinto: ἡμῶν, σοῦ, αὐτοῦ, ἡμῶν, ὑμῶν, αὐτῶν son palabras completas, y por eso pueden ir antes del sustantivo — Πάτερ ἡμῶν «Padre nuestro». En griego moderno esa construcción suena bíblica o litúrgica, y por eso aparece en la oración y no en la conversación.
+El griego distingue lo que «su» deja en duda: {η μητέρα του} (i mitéra tu) «la madre de él», {η μητέρα της} (i mitéra tis) «la madre de ella».
 
-## Objeto indirecto y directo
+## Un segundo acento
 
-El objeto indirecto usa με, σε, μας, σας: Μου λες την αλήθεια «me dices la verdad». El objeto directo usa τον, την, το, τους, τις, τα: Βλέπω τον φίλο «veo al amigo». Los dos juntos: **μου** το δίνεις «me lo das»: el indirecto (μου) va antes del directo (το), porque el indirecto es enclítico y ocupa el primer hueco disponible.
+Estas palabritas no tienen fuerza propia y se apoyan en el nombre. Si el nombre lleva el acento en la antepenúltima sílaba, gana otro en la última: {το όνομα}, {το όνομά μου} (to ónomá mu); {ο δάσκαλος}, {ο δάσκαλός μας} (o dháskalós mas).
 
-## Criterio de lectura
+## Con énfasis
 
-Si una frase griega lleva pronombre sujeto explícito, o la persona está en contraste o la forma verbal no deja duda. Si lleva pronombre posesivo al final, ese pronombre pertenece a la palabra anterior. Y si dos traducciones colocan el pronombre en sitios distintos, es por el orden enclítico, no por un error.`),
+«Es mío» se dice con {δικός} (dhikós): {Το βιβλίο είναι δικό μου} (to vivlío íne dhikó mu) «el libro es mío».`),
   vocab: [
-    V('εγώ', 'εγώ', 'yo'),
-    V('εσύ', 'εσύ', 'tú'),
-    V('μου', 'εγώ', 'mi; a mí'),
-    V('σου', 'εσύ', 'tu; a ti'),
-    V('μας', 'εμείς', 'nuestro; a nosotros'),
-    V('του', 'αυτός', 'su; a él'),
-    V('τη', 'αυτός', 'la; a ella'),
-    V('με', 'εγώ', 'me; a mí'),
-    V('εμείς', 'εμείς', 'nosotros'),
-    V('εσείς', 'εσείς', 'vosotros'),
-    V('σας', 'εσείς', 'su; a ustedes'),
-    V('τους', 'αυτός', 'de ellos; los (artículo masc. pl.)'),
-    V('αλήθεια', 'αλήθεια', 'verdad'),
-    V('φίλος', 'φίλος', 'amigo'),
+    V('μου', 'μου', 'mi (mu)'),
+    V('σου', 'σου', 'tu (su)'),
+    V('του', 'του', 'su, de él (tu)'),
+    V('της', 'της', 'su, de ella (tis)'),
+    V('μας', 'μας', 'nuestro (mas)'),
+    V('σας', 'σας', 'vuestro (sas)'),
+    V('τους', 'τους', 'su, de ellos (tus)'),
+    V('Κύριος', 'κύριος', 'Señor (kírios)'),
+    V('δικός', 'δικός', 'propio, de alguien (dhikós)'),
+    V('λαός', 'λαός', 'pueblo (laós)'),
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Dónde va μου?'),
-    options: [
-      T('antes del nombre'),
-      T('después del nombre'),
-      T('antes del verbo'),
-      T('solo al final'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('___ γυναίκα'), answer: 'μου', hint: T('posesivo de εγώ') },
-    {
-      kind: 'choose',
-      prompt: T('Completa: ___ dice la verdad.'),
-      options: [T('μou'), T('σε'), T('τον'), T('τη')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relacionar pronombre y persona'),
-      pairs: [
-        { a: 'εγώ', b: '1ª sg.' },
-        { a: 'εσείς', b: '2ª pl.' },
-        { a: 'αυτός', b: '3ª sg.' },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
+  rules: [
+    { n: '1', text: T('Artículo + nombre + {μου}, {σου}, {του}, {της}, {μας}, {σας}, {τους}.') },
+    { n: '2', text: T('El posesivo no cambia con la cosa poseída.') },
+    { n: '3', text: T('El nombre con acento en la antepenúltima gana un segundo acento: {το όνομά σου}.') },
   ],
-  rules: [{ n: '§1', text: T('El posesivo sigue al sustantivo en el uso moderno corriente.') }],
   notes: [
-    {
-      label: T('Registro'),
-      text: T('Πάτερ ημών pertenece al registro elevado de la oración; no es la forma cotidiana.'),
-    },
+    { label: T('El nombre cambia, el posesivo no'), text: T('En acusativo el artículo y el nombre cambian como en la lección anterior: {ο φίλος μου}, {βλέπω τον φίλο μου} (vlépo ton fílo mu) «veo a mi amigo».') },
   ],
   examples: [
-    { text: 'ο πατέρας μου', gloss: T('mi padre') },
-    { text: 'σε αγαπώ', gloss: T('te amo') },
+    { text: 'ὁ κύριός μου καὶ ὁ θεός μου', translit: 'o kíriós mu ke o theós mu', gloss: T('Griego antiguo: Mi Señor y mi Dios.') },
+    { text: 'Ο Κύριός μου και ο Θεός μου.', translit: 'o kíriós mu ke o theós mu', gloss: T('La misma frase en la escritura de hoy: Mi Señor y mi Dios.') },
+    { text: 'Τα παιδιά μας αγαπούν τον δάσκαλό τους.', translit: 'ta pedhyá mas aghapún ton dháskaló tus', gloss: T('Nuestros hijos aman a su maestro.') },
   ],
   tables: [
-    {
-      caption: T('Pronombres'),
-      head: ['Singular', 'Plural'],
-      rows: [
-        ['αυτός/αυτή/αυτό', 'αυτοί/αυτές/αυτά'],
-        ['του/της/τους', 'τους/των/τους'],
-      ],
-    },
+    { caption: T('Los posesivos'), head: [T('Dueño'), T('Forma'), T('Ejemplo')], rows: [[T('yo'), 'μου', 'το σπίτι μου'], [T('tú'), 'σου', 'το σπίτι σου'], [T('él'), 'του', 'το σπίτι του'], [T('ella'), 'της', 'το σπίτι της'], [T('nosotros'), 'μας', 'το σπίτι μας'], [T('vosotros'), 'σας', 'το σπίτι σας'], [T('ellos, ellas'), 'τους', 'το σπίτι τους']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«La madre de ella» es:'), options: [T('η μητέρα του'), T('η της μητέρα'), T('η μητέρα της')], answer: 2, explanation: T('{της} señala a una dueña, y el posesivo va después del nombre.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon el posesivo: «ο πατέρας ___» («nuestro padre»).'), answer: 'μας', hint: T('El dueño es «nosotros».'), explanation: T('{μας} es «nuestro», para una cosa o muchas.') },
+    { kind: 'choose', prompt: T('¿Qué escritura es correcta?'), options: [T('το όνομα μού'), T('το ονομά μου'), T('το όνομά μου')], answer: 2, explanation: T('{όνομα} lleva el acento en la antepenúltima; con {μου} gana otro en la última y conserva el primero.') },
+    { kind: 'match', prompt: T('Une el griego con su sentido.'), pairs: [{ a: 'ο φίλος μου', b: T('mi amigo') }, { a: 'ο φίλος μας', b: T('nuestro amigo') }, { a: 'ο φίλος τους', b: T('el amigo de ellos') }, { a: 'ο φίλος σου', b: T('tu amigo') }], answer: [0, 1, 2, 3], explanation: T('Solo cambia el posesivo, y él indica el dueño.') },
   ],
 };

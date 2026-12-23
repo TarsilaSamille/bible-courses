@@ -2,142 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 21,
-  title: T('La voz pasiva'),
-  subtitle: T('fue escrito — se venden casas'),
-  section: T('Los verbos'),
-  body: C(`## Dos pasivas, no una
+  title: T('Por y para'),
+  subtitle: T('por nosotros, para todo el pueblo'),
+  section: T('Las preposiciones'),
+  bibleRef: ['ROM.5.8', 'LUK.2.10', 'JHN.14.6'],
+  body: C(`Una idea ayuda a separarlas: {por} mira hacia atrás, a la causa o al camino; {para} mira hacia delante, a la meta.
 
-El español resuelve la pasiva de dos maneras: con {ser} (sucesos, documentos, muerte) y con {se} (procesos cotidianos, fenómenos naturales).
+## para
 
-**A. {ser} + participio** — la pasiva clásica, solemne, del documento y del evangelio.
+Finalidad: {vive para servir}. Destinatario: {el pan es para ti}. Plazo: {para mañana}. Opinión: {para mí, es verdad}.
 
-{fue escrito} «fue escrito» · {es amado} «es amado» · {será salvado} «será salvado» · {fue crucificado} «fue crucificado».
+## por
 
-El participio **concorda** con el sujeto: {fueron escritas} «fueron escritas».
+Causa: {por amor}. Medio y paso: {por el camino}. En favor de alguien: {orar por los enfermos}. Quien actúa en la pasiva: {hecho por él}. Cambio y precio: {ojo por ojo}.
 
-El agente entra con {por}: {escrito por Dios} «escrito por Dios» · {purificado por la sangre de Cristo} (Hb 9.14).
+## El tiempo
 
-**B. {se} + verbo** — la pasiva circunstancial, impersonal o natural: {se venden casas} «se venden casas» · {se habla español} «se habla español» · {se hace todo} «se hace todo».
+Las partes del día van con {por}: {por la mañana}, {por la noche}. En América se oye también «en la mañana».
 
-Aquí el verbo **concorda con el sustantivo**: {se venden} «se venden» (¡plural!) · {se habla español} «se habla español» (singular, porque {español} es singular). Es el mismo mecanismo del portugués de Brasil.
+## Sin contracción
 
-## Cómo distinguir el {se} reflexivo del {se} pasivo
+Con el artículo se escriben dos palabras: {por el}, {por la}. En el habla rápida «para» se acorta, pero no en la escritura.
 
-La prueba es la **presencia de un objeto indirecto o de un agente explícito**:
+## Dos preguntas
 
-• Reflexivo: {El niño se lava} «el niño se lava»; {se arrepintió} «se arrepintió».
-• Pasiva: {Se escribió una carta} «se escribió una carta» — el sujeto actúa, pero el objeto es paciente.
-• Con los pronombres {me, te, se}: si señalan a quien ejecuta la acción, es reflexivo; si señalan a la cosa afectada, es impersonal.
-
-## Resumen bíblico
-
-{fue traspasado} «fue traspasado» (Jn 19.37) · {fueron hallados} «fueron hallados».
-
-La Iglesia primitiva usaba casi solo la primera: {ser} + participio, con el agente marcado por {por}.`),
+{¿por qué?} pregunta la causa. {¿para qué?} pregunta la finalidad.`),
   vocab: [
-    V('fue escrito', 'escribir', 'fue escrito'),
-    V('será salvado', 'salvar', 'será salvado'),
-    V('fue crucificado', 'crucificar', 'fue crucificado'),
-    V('se venden', 'vender', 'se venden'),
-    V('se arrepintió', 'arrepentirse', 'se arrepintió (¡reflexivo!)'),
-    V('fue traspasado', 'traspasar', 'fue traspasado (Jn 19.37)'),
-    V('por Dios', 'por', 'por Dios (¡agente!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En «se venden casas», ¿con qué concuerda?'),
-    options: [T('Con «casas» (plural)'), T('Siempre singular'), T('Con el agente'), T('Con nada')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Pasiva con ser: «___ fue escrito» (esto fue escrito)'),
-      answer: 'Esto',
-      hint: T('Regla §1: el sujeto va antes del verbo.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «se escribe una carta», la construcción es…'),
-      options: [
-        T('reflexiva'),
-        T('pasiva con se (¡el sujeto no es el paciente!)'),
-        T('impersonal'),
-        T('Un error'),
-      ],
-      answer: 1,
-      hint: T('Regla §3: ¿quién actúa? ¿quién lo recibe?'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la pasiva con su tipo'),
-      pairs: [
-        { a: T('{fue escrito}'), b: T('ser + participio (solemne)') },
-        { a: T('{se venden casas}'), b: T('se + verbo (cotidiano)') },
-        { a: T('{fue crucificado}'), b: T('el participio concuerda (¡masc.!)') },
-        { a: T('{se arrepintió}'), b: T('se reflexivo (¡no pasivo!)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('por', 'por', 'indica causa, medio o cambio'),
+    V('para', 'para', 'indica finalidad o destino'),
+    V('ojo', 'ojo', 'órgano de la vista'),
+    V('pecador', 'pecador', 'el que peca'),
+    V('causa', 'causa', 'motivo, razón'),
+    V('precio', 'precio', 'valor en dinero'),
+    V('ayudar', 'ayudar', 'prestar auxilio'),
+    V('noticia', 'noticia', 'información sobre algo reciente'),
+    V('salvador', 'salvador', 'el que salva'),
+    V('pagar', 'pagar', 'dar el dinero que se debe'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'ser + participio = pasiva agentiva; el participio concuerda con el sujeto: fueron escritas.',
-      ),
-    },
-    { n: '2', text: T('El agente de la pasiva agentiva viene con por: escrito por Dios.') },
-    {
-      n: '3',
-      text: T(
-        'se + verbo = pasiva impersonal; el verbo concuerda con el sustantivo: se venden casas.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'se + pronombre (me, te, se) indica que la acción cae sobre la persona: se lava, se arrepintió.',
-      ),
-    },
+    { n: '1', text: T('{para}: meta, destinatario, plazo, opinión.') },
+    { n: '2', text: T('{por}: causa, medio, paso, cambio, en favor de.') },
+    { n: '3', text: T('{por qué} pregunta la causa; {para qué}, la finalidad.') },
   ],
   notes: [
-    {
-      label: T('{ser} + participio'),
-      text: T(
-        'Se confunden dos construcciones: {fue escrito} (pasiva, sin agente) y {fue escrito por Dios} (agente explícito). El {por} es lo que separa resultado de autoría.',
-      ),
-    },
+    { label: T('Cuatro formas parecidas'), text: T('{¿por qué?} pregunta. {porque} responde. {el porqué} es un nombre y significa «el motivo». {por que} aparece poco, con el sentido de «por el cual».') },
   ],
   examples: [
-    { text: '{fue escrito}', gloss: T('Fue escrito (pasiva agentiva).') },
-    { text: '{se venden casas}', gloss: T('Se venden casas (¡verbo en plural!).') },
-    { text: '{fue traspasado}', gloss: T('Fue traspasado (Jn 19.37).') },
-    { text: '{se arrepintió}', gloss: T('Se arrepintió (¡reflexivo, no pasiva!).') },
+    { text: 'Cristo murió por nosotros', gloss: T('Cristo dio la vida en nuestro favor.') },
+    { text: 'nuevas de gran gozo, que será para todo el pueblo', gloss: T('una noticia que alegrará a la gente entera') },
+    { text: 'nadie viene al Padre, sino por mí', gloss: T('Solo a través de mí se llega al Padre.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Las dos pasivas'),
-      head: [T('Tipo'), T('Estructura'), T('Concordancia'), T('Ejemplo')],
-      rows: [
-        [T('pasiva agentiva'), '{ser} + particípio', T('participio ~ sujeto'), '{fue escrito}'],
-        [T('pasiva impersonal'), '{se} + verbo', T('verbo ~ sustantivo'), '{se venden casas}'],
-        [T('reflexivo'), '{se} + verbo + objeto indireto', T('verbo = sujeto'), '{se arrepintió}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Participios irregulares más usados'),
-      head: [T('Infinitivo'), T('Gerundio'), T('Participio')],
-      rows: [
-        ['{escribir}', '{escribiendo}', '{escrito}'],
-        ['{hacer}', '{haciendo}', '{hecho}'],
-        ['{decir}', '{diciendo}', '{dicho}'],
-        ['{ver}', '{viendo}', '{visto}'],
-        ['{leer}', '{leyendo}', '{leído}'],
-        ['{crucificar}', '{crucificando}', '{crucificado}'],
-        ['{morir}', '{muriendo}', '{muerto}'],
-        ['{abrir}', '{abriendo}', '{abierto}'],
-      ],
-    },
+    { caption: T('por o para'), head: [T('Idea'), T('Palabra'), T('Ejemplo')], rows: [[T('causa'), 'por', 'por amor'], [T('paso'), 'por', 'por la puerta'], [T('en favor de'), 'por', 'orar por el pueblo'], [T('finalidad'), 'para', 'vive para servir'], [T('destinatario'), 'para', 'un libro para ti'], [T('plazo'), 'para', 'para mañana']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{Este libro es para ti} muestra:'), options: [T('quién recibe el libro'), T('quién escribió el libro'), T('el precio del libro')], answer: 0, explanation: T('{para} señala al destinatario. El autor sería {escrito por ti}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con {por} o {para}: «Come ___ vivir» (finalidad).'), answer: 'para', hint: T('Vivir es la meta.'), explanation: T('La meta de una acción se dice con {para} + infinitivo.') },
+    { kind: 'choose', prompt: T('Completa: {El libro fue escrito ___ Pablo}. Pablo es el autor.'), options: [T('por'), T('para'), T('al')], answer: 0, explanation: T('En la pasiva, quien actúa va con {por}. {para Pablo} sería el destinatario.') },
+    { kind: 'match', prompt: T('Une la expresión con la idea.'), pairs: [{ a: 'por amor', b: T('causa') }, { a: 'por la noche', b: T('parte del día') }, { a: 'para mañana', b: T('plazo') }, { a: 'para mí, es verdad', b: T('opinión') }], answer: [0, 1, 2, 3], explanation: T('{por} da el motivo y el momento del día; {para} da el límite y el punto de vista.') },
   ],
 };

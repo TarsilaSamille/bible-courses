@@ -2,154 +2,68 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 17,
-  section: T('Article'),
-  title: T('The three articles and the neuter plural rule'),
-  subtitle: T('ο — η — το, and τα that becomes αυτά'),
-  body: C(`## Two series and a third
+  title: T('The imperative'),
+  subtitle: T('Έλα! Άκουσε! Μη φοβάσαι!'),
+  section: T('The verb'),
+  bibleRef: ['LUK.1.30', 'JHN.5.8'],
+  body: C(`For commands and requests Greek has one form for one person and another for several. The second also serves for polite address.
 
-The Greek article has two morphological series, not four: {ο} covers masculine and feminine, and {το} is kept separate for the neuter alone. In the plural {οι} covers masculine and feminine and {τα} is kept for the neuter. The old inflection, with four series, shows up in the Bible and not in speech.
+## The common form
 
-What the article does is the same thing it does in English: it makes the referent specific. {ο άνθρωπος} is "the man", a person already identified. {άνθρωπος} without an article is "a man" or "humanity". The difference is the same one, and the difference is large.
+Use the stem of the past: {γράψε!} "write!", {γράψτε!} "write!" to several; {άνοιξε!} "open!", {ανοίξτε!}; {άκουσε!} "listen!", {ακούστε!}.
 
-## The rule nobody expected
+## Verbs in -άω
 
-The neuter plural swaps its article depending on what comes before it. With a plain determiner it stays {τα}: {τα παιδιά}, "the children". With a demonstrative it becomes {αυτά}: {αυτά τα παιδιά}, "these children". With a strong possessive, the same: {δικά μου παιδιά}. This is not irregular: {αυτά} is the article working as a demonstrative, and the form it takes is the neuter one.
+{μίλα!} or {μίλησε!} "speak!", {μιλήστε!}; {περπάτα!} "walk!".
 
-The working rule fits in one line: **in the neuter plural, with a demonstrative the article is {αυτά}; without one, the article is {τα}**. And it is the only place in modern Greek where a form changes according to the determiner. No other noun class does that.
+## The irregular ones
 
-## Why Greek does it and English does not
+{έλα!}, {ελάτε!} "come!"; {πες!}, {πείτε!} "say!"; {δες!}, {δείτε!} "see!"; {πάρε!}, {πάρτε!} "take!"; {δώσε!}, {δώστε!} "give!"; {φάε!}, {φάτε!} "eat!".
 
-The phenomenon is not modern — it is ancient. In ancient Greek the noun in -ον dropped its -ν in the plural, and the article τά stayed {τὰ}: {τὰ τέκνα}, "the children". With a demonstrative {αὐτά}, the noun in -α replaced the -ον outright: {αὐτὰ τέκνα}. Modern Greek kept the noun substitution and lost the -ν, and with it lost the reason. The rule survived without its ground, which is why it looks arbitrary to anyone who does not know the history.
+## Forbidding
 
-## The genderless neuter plural
+{μη} or {μην} + the form that follows {να}: {Μη φοβάσαι!} "Do not be afraid!", {Μην πας!} "Do not go!".
 
-There is a use of the neuter plural that English does not have, and it solves a real problem. When a group is mixed and it is not worth saying what sex it is, Greek uses the neuter plural: {τα παιδιά έφαγαν}, "the children ate". It is also used for a collection of things of different kinds: {τα πράγματα έφερα}, "he brought the things".
+## Inviting
 
-The verb is the same in both options and the article is what announces the choice: {οι άνθρωποι} says the group is of men, {τα παιδιά} says it does not matter.`),
+{ας} + verb is an invitation: {Ας προσευχηθούμε} "let us pray", {Ας πάμε} "let us go".
+
+## The pronoun goes after
+
+In an affirmative command the pronoun follows the verb: {Πες μου!} "Tell me!". In a prohibition it comes before: {Μη μου λες!}`),
   vocab: [
-    V('ο άνθρωπος', 'ο άνθρωπος', 'the man, the person'),
-    V('άνθρωπος', 'άνθρωπος', 'a man; humanity'),
-    V('το παιδί', 'το παιδί', 'the child'),
-    V('τα παιδιά', 'το παιδί', 'the children'),
-    V('τα', 'τα', 'the (neuter plural)'),
-    V('οι', 'οι', 'the (masc. and fem. plural)'),
-    V('αυτά', 'αυτά', 'these (neuter plural)'),
-    V('αυτά τα παιδιά', 'αυτός', 'these children'),
-    V('δικά μου παιδιά', 'δικός', 'my children'),
-    V('ο φίλος', 'ο φίλος', 'the friend'),
-    V('η φιλία', 'η φιλία', 'the friendship'),
-    V('το σπίτι', 'το σπίτι', 'the house'),
-    V('τα πράγματα', 'το πράγμα', 'the things'),
-    V('τα τέκνα', 'τὸ τέκνον', 'the children (ancient Greek)'),
-    V('αὐτὰ τέκνα', 'αὐτός', 'these children (ancient Greek)'),
+    V('έλα', 'έρχομαι', 'come!'),
+    V('πες', 'λέω', 'say!'),
+    V('δες', 'βλέπω', 'see!'),
+    V('πάρε', 'παίρνω', 'take!'),
+    V('δώσε', 'δίνω', 'give!'),
+    V('σήκω', 'σηκώνομαι', 'get up!'),
+    V('ας', 'ας', 'let, let us'),
+    V('κρεβάτι', 'κρεβάτι', 'bed'),
+    V('κλαίω', 'κλαίω', 'to weep'),
+    V('ακολουθώ', 'ακολουθώ', 'to follow'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'The article has two series: ο for masculine and feminine, το for the neuter; οι and τα in the plural.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'In the neuter plural, with a demonstrative the article is αυτά; without one, it is τα.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'The article makes the referent specific: ο άνθρωπος is "the man", άνθρωπος is "a man".',
-      ),
-    },
-    {
-      n: '§4',
-      text: T('The neuter plural serves a mixed group: τα παιδιά, without saying the sexes.'),
-    },
+    { n: '1', text: T('One person: past stem + {-ε}. Several: usually {-τε}.') },
+    { n: '2', text: T('Prohibition: {μη} or {μην} + verb, without {να}.') },
+    { n: '3', text: T('Pronoun after the command, before in the prohibition.') },
   ],
   notes: [
-    {
-      label: T('Etymology'),
-      text: T(
-        'αυτά and αυτός are the same root: the neuter plural article absorbed the demonstrative pronoun and lost the other end of the contrast, which is εκείνος, "that one".',
-      ),
-    },
-    {
-      label: T('Careful'),
-      text: T(
-        'The αυτά rule only holds in the plural. In the singular the neuter article is always το, even with a demonstrative: αυτό το παιδί, and never "αυτόν το παιδί".',
-      ),
-    },
+    { label: T('Once or always'), text: T('There is also an imperative with the present stem, for what repeats or goes on: {γράφε!}, {γράφετε!} "keep writing, write regularly". The past stem asks for the whole action, once.') },
   ],
   examples: [
-    { text: 'τα παιδιά παίζουν', gloss: T('the children play') },
-    { text: 'αυτά τα παιδιά παίζουν', gloss: T('these children play') },
-    { text: 'τα παιδιά μου παίζουν', gloss: T('my children play') },
-    { text: 'οι φίλοι έρχονται', gloss: T('the friends come') },
-    { text: 'αυτοί οι φίλοι έρχονται', gloss: T('these friends come') },
-    { text: 'τα πράγματα είναι εδώ', gloss: T('the things are here') },
-    { text: 'το σπίτι είναι μικρό', gloss: T('the house is small') },
-    { text: 'ανθρωπος και άνθρωπος', gloss: T('one man and another man') },
+    { text: 'μὴ φοβοῦ, Μαριάμ', translit: 'mi fovú, mariám', gloss: T('Ancient Greek: Do not be afraid, Mary.') },
+    { text: 'Μη φοβάσαι, Μαρία.', translit: 'mi fováse, maría', gloss: T('The same in today\'s Greek: Do not be afraid, Mary.') },
+    { text: 'ἔγειρε ἆρον τὸν κράβαττόν σου καὶ περιπάτει', translit: 'éyire áron ton krávatón su ke peripáti', gloss: T('Ancient Greek: Get up, take your mat and walk.') },
+    { text: 'Σήκω, πάρε το κρεβάτι σου και περπάτα.', translit: 'síko, páre to kreváti su ke perpáta', gloss: T('Today\'s Greek: Get up, take your bed and walk.') },
   ],
   tables: [
-    {
-      caption: T('The article everywhere'),
-      head: ['Κλίση', 'Αρσενικόν', 'Θηλυκόν', 'Ουδέτερον'],
-      rows: [
-        ['οριστική', 'ο άνθρωπος', 'η γυναίκα', 'το παιδί'],
-        ['πληθυντικός', 'οι άνθρωποι', 'οι γυναίκες', 'τα παιδιά'],
-      ],
-    },
-    {
-      caption: T('The neuter plural and what comes before'),
-      head: ['Προηγούμενο', 'Άρθρο', 'Παράδειγμα'],
-      rows: [
-        ['κανένα', 'τα', 'τα παιδιά'],
-        ['αυτός', 'αυτά', 'αυτά τα παιδιά'],
-        ['δικός μου', '—', 'δικά μου παιδιά'],
-      ],
-    },
+    { caption: T('Commands'), head: [T('Verb'), T('To one person'), T('To several')], rows: [['γράφω', 'γράψε', 'γράψτε'], ['ακούω', 'άκουσε', 'ακούστε'], ['μιλάω', 'μίλησε', 'μιλήστε'], ['έρχομαι', 'έλα', 'ελάτε'], ['λέω', 'πες', 'πείτε'], ['δίνω', 'δώσε', 'δώστε']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('How do you say "these children"?'),
-    options: [T('αυτά τα παιδιά'), T('τα αυτά παιδιά'), T('αυτά παιδιά'), T('το παιδί')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('"Do not be afraid!", to one person, is:'), options: [T('Δεν φοβάσαι!'), T('Να φοβάσαι!'), T('Μη φοβάσαι!')], answer: 2, explanation: T('A negative command uses {μη}; {δεν} only states a fact: "you are not afraid".') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('___ παιδιά παίζουν (no demonstrative)'),
-      answer: 'τα',
-      hint: T('Simple neuter plural article'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In "τα παιδιά έφαγαν", what does the neuter plural mark?'),
-      options: [
-        T('that they are all boys'),
-        T('that the group is mixed or unspecified'),
-        T('that it is one single group'),
-        T('that it is indefinite'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Article and gender'),
-      pairs: [
-        { a: 'ο', b: T('masculine and feminine') },
-        { a: 'η', b: T('feminine') },
-        { a: 'το', b: T('neuter') },
-        { a: 'τα', b: T('neuter plural') },
-      ],
-      answer: ['a1', 'a2', 'a3', 'a4'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('___ φιλία είναι μεγάλη (feminine singular article)'),
-      answer: 'η',
-      hint: T('Singular feminine article'),
-    },
+    { kind: 'fill', prompt: T('Call one friend with {έρχομαι}: "___ εδώ!" ("Come here!").'), answer: 'έλα', hint: T('An irregular form of three letters.'), explanation: T('To one person it is {έλα}, to several {ελάτε}.') },
+    { kind: 'choose', prompt: T('To several people, "Listen!" is:'), options: [T('Άκουσε!'), T('Άκουσαν!'), T('Ακούστε!')], answer: 2, explanation: T('{-τε} is the ending for several people.') },
+    { kind: 'match', prompt: T('Match the command with the verb.'), pairs: [{ a: 'πες', b: 'λέω' }, { a: 'δες', b: 'βλέπω' }, { a: 'πάρε', b: 'παίρνω' }, { a: 'δώσε', b: 'δίνω' }], answer: [0, 1, 2, 3], explanation: T('They are the stems of the past: {είπα}, {είδα}, {πήρα}, {έδωσα}.') },
   ],
 };

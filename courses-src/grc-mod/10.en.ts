@@ -2,80 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('Continuous past'),
-  subtitle: T('μίλαγα — I was speaking'),
+  title: T('Irregular pasts'),
+  subtitle: T('είπα, είδα, ήρθα, πήγα'),
   section: T('The verb'),
-  body: C(`## What the imperfect paints
+  bibleRef: ['LUK.15.20'],
+  body: C(`The most used verbs have a past of their own, which is learnt by heart. The endings are the same: {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}.
 
-The imperfect does not mark tense: it paints. It does three things — an action still going on while we speak, a habit, or the background scene. Note the pair: μιλούσα ("I was speaking") and μιλάγα (the popular form) are the same tense in two traditions; the learned form descends from -ουσα, the popular one swaps it for -αγα.
+## Say, see, come, go
 
-See what changes and what does not: the person endings stay -ω, -εις, -ει, -ουμε, -ετε, -ουν in both systems. What changes is the middle of the stem.
+{λέω}, {είπα} (ípa) "I said"; {βλέπω}, {είδα} (ídha) "I saw"; {έρχομαι} (érkhome) "I come", {ήρθα} (írtha) "I came"; {πάω}, {πήγα} (pígha) "I went".
 
-## Habit vs. scene
+## Eat, take, find, give
 
-Κάθε μέρα έπινα νερό — "every day I drank water" — the habit sits in the main verb. Από τότε έπινα νερό — "back then I was drinking water" — the scene sits there instead, and επινα can mean something quite different elsewhere. That is why this tense is almost never translated word for word: you translate the relation in time, not the time.
+{τρώω}, {έφαγα} (éfagha) "I ate"; {παίρνω} (pérno) "I take", {πήρα} (píra) "I took"; {βρίσκω}, {βρήκα} (vríka) "I found"; {δίνω}, {έδωσα} (édhosa) "I gave".
 
-## The irregulars
+## Do and stay
 
-ἤμουν, εἶχα, ἔτρωγα and ἕπινα follow no pattern at all. They are also among the commonest verbs in the language, and therefore the most irregular. Learn the four as one block.
+{κάνω}, {έκανα} (ékana) "I did"; {μένω}, {έμεινα} (émina) "I stayed".
 
-## Reading criterion
+## Was and had
 
-When you translate an imperfect, ask: "what was going on" or "what always happened"? If the verb of the next clause is an aorist, it is almost always a scene. If it repeats, it is a habit.`),
+{είμαι} has a single past: {ήμουν} (ímun), {ήσουν} (ísun), {ήταν} (ítan), {ήμασταν} (ímastan), {ήσασταν} (ísastan), {ήταν}. That of {έχω} is {είχα} (íkha) "I had".
+
+## Two look-alikes
+
+Compare {είπα} "I said" and {είδα} "I saw": a single letter separates them. Read slowly.`),
   vocab: [
-    V('μίλαγα', 'μιλώ', 'I was speaking'),
-    V('μιλάγαμε', 'μιλώ', 'we were speaking'),
-    V('μίλαγαν', 'μιλώ', 'they were speaking'),
-    V('ήμουν', 'είμαι', 'was'),
-    V('είχα', 'έχω', 'I had'),
-    V('έτρωγα', 'τρώω', 'I was eating'),
-    V('ήπινα', 'πίνω', 'I was drinking'),
-    V('προσευχόταν', 'προσεύχομαι', 'was praying'),
-    V('μιλούσα', 'μιλώ', 'I was speaking (learned)'),
-    V('μίλησα', 'μιλώ', 'I spoke (event)'),
-    V('κάθε', 'κάθε', 'every'),
-    V('μέρα', 'μέρα', 'day'),
-    V('νερό', 'νερό', 'water'),
-    V('φίλος', 'φίλος', 'friend'),
+    V('έρχομαι', 'έρχομαι', 'to come (érkhome)'),
+    V('παίρνω', 'παίρνω', 'to take (pérno)'),
+    V('είπα', 'λέω', 'I said (ípa)'),
+    V('είδα', 'βλέπω', 'I saw (ídha)'),
+    V('ήρθα', 'έρχομαι', 'I came (írtha)'),
+    V('πήγα', 'πάω', 'I went (pígha)'),
+    V('έφαγα', 'τρώω', 'I ate (éfagha)'),
+    V('βρήκα', 'βρίσκω', 'I found (vríka)'),
+    V('έδωσα', 'δίνω', 'I gave (édhosa)'),
+    V('ήταν', 'είμαι', 'was, were (ítan)'),
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which is the popular imperfect?'),
-    options: [T('μίλαγα'), T('μίλησα'), T('θα μιλήσω'), T('μιλώ')],
-    answer: 0,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('I was little'), answer: 'ήμουν', hint: T('Imperfect of είμαι') },
-    {
-      kind: 'choose',
-      prompt: T('Which verb completes the background?'),
-      options: [T('μίλησα'), T('μιλούσα'), T('θα πω'), T('πω')],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match meaning'),
-      pairs: [
-        { a: 'μιλούσα', b: T('background') },
-        { a: 'μίλησα', b: T('event') },
-        { a: 'θα πω', b: T('future') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
+  rules: [
+    { n: '1', text: T('The endings are those of the regular past: {είπα}, {είπες}, {είπε}, {είπαμε}, {είπατε}, {είπαν}.') },
+    { n: '2', text: T('{ήταν} is both "was" and "were".') },
+    { n: '3', text: T('In {έφαγα} and {έδωσα} the {ε-} drops with "we" and plural "you": {φάγαμε}, {δώσαμε}.') },
   ],
-  rules: [{ n: '§1', text: T('Imperfect for background; aorist for event.') }],
-  notes: [{ label: T('Register'), text: T('μιλαγα is colloquial; μιλούσα is learned register.') }],
+  notes: [
+    { label: T('Ancient relatives'), text: T('Many of these pasts come from New Testament Greek: {εἶπεν} is now {είπε}, {εἶδεν} is {είδε} and {ἦλθεν} is {ήρθε}. So a reader of Modern Greek recognizes several forms of the ancient narrative.') },
+  ],
   examples: [
-    { text: 'ενώ μιλούσα, ήρθε ο φίλος', gloss: T('while I was speaking, my friend came') },
+    { text: 'ἦλθεν πρὸς τὸν πατέρα αὐτοῦ', translit: 'ílthen pros ton patéra aftú', gloss: T('Ancient Greek: He came to his father.') },
+    { text: 'Ο γιος ήρθε στο σπίτι και είδε τον πατέρα του.', translit: 'o yos írthe sto spíti ke ídhe ton patéra tu', gloss: T('The son came home and saw his father.') },
+    { text: 'Ήμασταν στην εκκλησία.', translit: 'ímastan stin eklisía', gloss: T('We were in the church.') },
   ],
   tables: [
-    {
-      caption: T('Narrative background'),
-      head: ['Tiempo', 'Verbo'],
-      rows: [
-        ['fondo', 'μιλούσα'],
-        ['evento', 'μίλησα'],
-      ],
-    },
+    { caption: T('Present and past'), head: [T('Meaning'), T('Present'), T('Past')], rows: [[T('say'), 'λέω', 'είπα'], [T('see'), 'βλέπω', 'είδα'], [T('come'), 'έρχομαι', 'ήρθα'], [T('go'), 'πάω', 'πήγα'], [T('eat'), 'τρώω', 'έφαγα'], [T('take'), 'παίρνω', 'πήρα'], [T('find'), 'βρίσκω', 'βρήκα'], [T('give'), 'δίνω', 'έδωσα'], [T('do'), 'κάνω', 'έκανα']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{Είδαμε τον δάσκαλο} means:'), options: [T('We told the teacher'), T('We saw the teacher'), T('They saw the teacher')], answer: 1, explanation: T('{είδα} is the past of {βλέπω}, and {-αμε} is "we".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Past of {έρχομαι}: "Ο άγγελος ___ στη Μαρία" ("the angel came to Mary").'), answer: ['ήρθε', 'ήλθε'], hint: T('The "I" form is {ήρθα}.'), explanation: T('"He" ends in {-ε} in the past.') },
+    { kind: 'choose', prompt: T('How do you say "they were here"?'), options: [T('Είναι εδώ.'), T('Ήταν εδώ.'), T('Ήμασταν εδώ.')], answer: 1, explanation: T('{ήταν} works for "he" and "they"; {ήμασταν} is "we".') },
+    { kind: 'match', prompt: T('Match the present with the past.'), pairs: [{ a: 'λέω', b: 'είπα' }, { a: 'παίρνω', b: 'πήρα' }, { a: 'πάω', b: 'πήγα' }, { a: 'τρώω', b: 'έφαγα' }], answer: [0, 1, 2, 3], explanation: T('These are irregular pasts, with a stem different from the present.') },
   ],
 };

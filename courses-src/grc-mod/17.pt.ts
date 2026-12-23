@@ -2,149 +2,68 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 17,
-  section: T('Artigo'),
-  title: T('Os três artigos e a regra do neutro plural'),
-  subtitle: T('ο — η — το, e τα que vira αυτά'),
-  body: C(`## Duas séries e uma terceira
+  title: T('O imperativo'),
+  subtitle: T('Έλα! Άκουσε! Μη φοβάσαι!'),
+  section: T('O verbo'),
+  bibleRef: ['LUK.1.30', 'JHN.5.8'],
+  body: C(`Para mandar ou pedir, o grego tem uma forma para uma pessoa e outra para várias. A segunda serve também para o trato respeitoso.
 
-O artigo grego tem duas séries morfológicas, não quatro: {ο} serve para o masculino e para o feminino, e {το} fica separado só para o neutro. No plural, {οι} cobre masculino e feminino e {τα} fica para o neutro. A flexão antiga, que tinha quatro séries, aparece na Bíblia e não na fala.
+## A forma comum
 
-O que o artigo faz é o mesmo em português: tornar o referente específico. {ο άνθρωπος} é «o homem», uma pessoa já identificada; {άνθρωπος} sem artigo é «um homem» ou «a humanidade». A diferença é a mesma, e a diferença é grande.
+Usa-se a raiz do passado: {γράψε!} «escreve!», {γράψτε!} «escrevei!»; {άνοιξε!} «abre!», {ανοίξτε!}; {άκουσε!} «ouve!», {ακούστε!}.
 
-## A regra que ninguém esperava
+## Verbos em -άω
 
-O neutro plural troca de artigo conforme o que vem antes. Com um determinante neutro, ele fica {τα}: {τα παιδιά}, «as crianças». Com um demonstrativo, ele vira {αυτά}: {αυτά τα παιδιά}, «estas crianças». Com um possessivo forte, o mesmo: {δικά μου παιδιά}. Não é irregularidade: o {αυτά} é o artigo funcionando como demonstrativo, e a forma que assume é a do neutro.
+{μίλα!} ou {μίλησε!} «fala!», {μιλήστε!}; {περπάτα!} «anda!».
 
-A regra prática cabe numa linha: **no neutro plural, se há demonstrativo, o artigo é {αυτά}; se não há, o artigo é {τα}**. E é a única coisa em que o grego moderno troca uma forma por outra conforme o determinante. Nenhuma outra classe nominal faz isso.
+## Os irregulares
 
-## Por que o grego faz e o português não
+{έλα!}, {ελάτε!} «vem!, vinde!»; {πες!}, {πείτε!} «dize!, dizei!»; {δες!}, {δείτε!} «vê!, vede!»; {πάρε!}, {πάρτε!} «toma!»; {δώσε!}, {δώστε!} «dá!»; {φάε!}, {φάτε!} «come!».
 
-O phenomenon é antigo — e não é invenção moderna. No grego antigo o substantivo em -{ον} tirava o -{ν} no plural, e o artigo ficava {τὰ}: {τὰ τέκνα}, «as crianças». Com um demonstrativo {αὐτά}, o substantivo em -{α} substituía o -{ον} inteiro: {αὐτὰ τέκνα}. O grego moderno conservou a substituição do substantivo e perdeu o -{ν}, e com ela perdeu o motivo. Ficou a regra sem razão, e é por isso que ela parece arbitrária a quem não sabe a história.
+## Proibir
 
-## O neutro plural sem gênero
+{μη} ou {μην} + a forma que segue {να}: {Μη φοβάσαι!} «Não tenhas medo!», {Μην πας!} «Não vás!».
 
-Há um uso do neutro plural que o português não tem e que resolve um problema real. Quando o grupo é misto e e não interessa dizer de que sexos é, o grego usa o neutro plural: {τα παιδιά έφαγαν}, «as crianças comeram». Também se usa para uma coleção de coisas de tipos diferentes: {τα πράγματα έφερα}, «trouxe as coisas».
+## Convidar
 
-O verbo é o mesmo nas duas opções e o artigo é o que denuncia a escolha: {οι άνθρωποι} diz que o grupo é de homens, {τα παιδιά} diz que não interessa. `),
+{ας} + verbo é um convite: {Ας προσευχηθούμε} «oremos», {Ας πάμε} «vamos».
+
+## O pronome vai depois
+
+Na ordem afirmativa o pronome segue o verbo: {Πες μου!} «Dize-me!». Na proibição ele vem antes: {Μη μου λες!}`),
   vocab: [
-    V('ο άνθρωπος', 'ο άνθρωπος', 'o homem, a pessoa'),
-    V('άνθρωπος', 'άνθρωπος', 'um homem; a humanidade'),
-    V('το παιδί', 'το παιδί', 'a criança'),
-    V('τα παιδιά', 'το παιδί', 'as crianças'),
-    V('τα', 'τα', 'o (neutro plural)'),
-    V('οι', 'οι', 'os, as'),
-    V('αυτά', 'αυτά', 'estes (neutro plural)'),
-    V('αυτά τα παιδιά', 'αυτός', 'estas crianças'),
-    V('δικά μου παιδιά', 'δικός', 'meus filhos'),
-    V('ο φίλος', 'ο φίλος', 'o amigo'),
-    V('η φιλία', 'η φιλία', 'a amizade'),
-    V('το σπίτι', 'το σπίτι', 'a casa'),
-    V('τα πράγματα', 'το πράγμα', 'as coisas'),
-    V('τα τέκνα', 'τὸ τέκνον', 'as crianças (grego antigo)'),
-    V('αὐτὰ τέκνα', 'αὐτός', 'estas crianças (grego antigo)'),
+    V('έλα', 'έρχομαι', 'vem!'),
+    V('πες', 'λέω', 'dize!'),
+    V('δες', 'βλέπω', 'vê!'),
+    V('πάρε', 'παίρνω', 'toma!'),
+    V('δώσε', 'δίνω', 'dá!'),
+    V('σήκω', 'σηκώνομαι', 'levanta-te!'),
+    V('ας', 'ας', 'partícula de convite: «que, vamos»'),
+    V('κρεβάτι', 'κρεβάτι', 'cama'),
+    V('κλαίω', 'κλαίω', 'chorar'),
+    V('ακολουθώ', 'ακολουθώ', 'seguir'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'O artigo tem duas séries: ο para masculino e feminino, το para o neutro; οι e τα no plural.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T('No neutro plural, com demonstrativo o artigo é αυτά; sem demonstrativo, é τα.'),
-    },
-    {
-      n: '§3',
-      text: T(
-        'O artigo torna o referente específico: ο άνθρωπος é «o homem», άνθρωπος é «um homem».',
-      ),
-    },
-    { n: '§4', text: T('O neutro plural serve para grupo misto: τα παιδιά, sem dizer os sexos.') },
+    { n: '1', text: T('Uma pessoa: raiz do passado + {-ε}. Várias: em geral {-τε}.') },
+    { n: '2', text: T('Proibição: {μη} ou {μην} + verbo, sem {να}.') },
+    { n: '3', text: T('Pronome depois da ordem, antes na proibição.') },
   ],
   notes: [
-    {
-      label: T('Etimologia'),
-      text: T(
-        'αυτά e αυτός são a mesma raiz: o artigo neutro plural absorveu o pronome demonstrativo e perdeu o outro lado da comparação, que é εκείνος, «aquele».',
-      ),
-    },
-    {
-      label: T('Cuidado'),
-      text: T(
-        'A regra do αυτά só vale no plural. No singular o artigo neutro é sempre το, mesmo com demonstrativo: αυτό το παιδί, e nunca «αυτόν το παιδί».',
-      ),
-    },
+    { label: T('Uma vez ou sempre'), text: T('Há também um imperativo com a raiz do presente, para o que se repete ou continua: {γράφε!}, {γράφετε!} «continua a escrever, escreve sempre». A raiz do passado pede a ação inteira, uma vez.') },
   ],
   examples: [
-    { text: 'τα παιδιά παίζουν', gloss: T('as crianças brincam') },
-    { text: 'αυτά τα παιδιά παίζουν', gloss: T('estas crianças brincam') },
-    { text: 'τα παιδιά μου παίζουν', gloss: T('as minhas crianças brincam') },
-    { text: 'οι φίλοι έρχονται', gloss: T('os amigos vêm') },
-    { text: 'αυτοί οι φίλοι έρχονται', gloss: T('estes amigos vêm') },
-    { text: 'τα πράγματα είναι εδώ', gloss: T('as coisas estão aqui') },
-    { text: 'το σπίτι είναι μικρό', gloss: T('a casa é pequena') },
-    { text: 'ανθρωπος και άνθρωπος', gloss: T('um homem e outro homem') },
+    { text: 'μὴ φοβοῦ, Μαριάμ', translit: 'mi fovú, mariám', gloss: T('Grego antigo: Não temas, Maria.') },
+    { text: 'Μη φοβάσαι, Μαρία.', translit: 'mi fováse, maría', gloss: T('O mesmo em grego de hoje: Não temas, Maria.') },
+    { text: 'ἔγειρε ἆρον τὸν κράβαττόν σου καὶ περιπάτει', translit: 'éyire áron ton krávatón su ke peripáti', gloss: T('Grego antigo: Levanta-te, toma o teu leito e anda.') },
+    { text: 'Σήκω, πάρε το κρεβάτι σου και περπάτα.', translit: 'síko, páre to kreváti su ke perpáta', gloss: T('Grego de hoje: Levanta-te, toma a tua cama e anda.') },
   ],
   tables: [
-    {
-      caption: T('O artigo em todos os lugares'),
-      head: ['Κλίση', 'Αρσενικόν', 'Θηλυκόν', 'Ουδέτερον'],
-      rows: [
-        ['οριστική', 'ο άνθρωπος', 'η γυναίκα', 'το παιδί'],
-        ['πληθυντικός', 'οι άνθρωποι', 'οι γυναίκες', 'τα παιδιά'],
-      ],
-    },
-    {
-      caption: T('O neutro plural e o que vem antes'),
-      head: ['Προηγούμενο', 'Άρθρο', 'Παράδειγμα'],
-      rows: [
-        ['κανένα', 'τα', 'τα παιδιά'],
-        ['αυτός', 'αυτά', 'αυτά τα παιδιά'],
-        ['δικός μου', '—', 'δικά μου παιδιά'],
-      ],
-    },
+    { caption: T('Ordens'), head: [T('Verbo'), T('A uma pessoa'), T('A várias')], rows: [['γράφω', 'γράψε', 'γράψτε'], ['ακούω', 'άκουσε', 'ακούστε'], ['μιλάω', 'μίλησε', 'μιλήστε'], ['έρχομαι', 'έλα', 'ελάτε'], ['λέω', 'πες', 'πείτε'], ['δίνω', 'δώσε', 'δώστε']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Como se diz «estas crianças»?'),
-    options: [T('αυτά τα παιδιά'), T('τα αυτά παιδιά'), T('αυτά παιδιά'), T('το παιδί')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('«Não tenhas medo!» é:'), options: [T('Δεν φοβάσαι!'), T('Να φοβάσαι!'), T('Μη φοβάσαι!')], answer: 2, explanation: T('Ordem negativa usa {μη}; {δεν} só constata: «não tens medo».') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('___ παιδιά παίζουν (sem demonstrativo)'),
-      answer: 'τα',
-      hint: T('Artigo neutro plural simples'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em «τα παιδιά έφαγαν», o que o neutro plural indica?'),
-      options: [
-        T('que são só meninos'),
-        T('que o grupo é misto ou não especificado'),
-        T('que é um só grupo'),
-        T('que é indefinido'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Artigo e gênero'),
-      pairs: [
-        { a: 'ο', b: T('masculino e feminino') },
-        { a: 'η', b: T('feminino') },
-        { a: 'το', b: T('neutro') },
-        { a: 'τα', b: T('neutro plural') },
-      ],
-      answer: ['a1', 'a2', 'a3', 'a4'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('___ φιλία είναι μεγάλη (artigo feminino singular)'),
-      answer: 'η',
-      hint: T('Artigo do feminino singular'),
-    },
+    { kind: 'fill', prompt: T('Chame um amigo com {έρχομαι}: «___ εδώ!» («Vem aqui!»).'), answer: 'έλα', hint: T('Forma irregular de três letras.'), explanation: T('Para uma pessoa é {έλα}, para várias {ελάτε}.') },
+    { kind: 'choose', prompt: T('A várias pessoas, «Ouvi!» é:'), options: [T('Άκουσε!'), T('Άκουσαν!'), T('Ακούστε!')], answer: 2, explanation: T('{-τε} é o final para várias pessoas.') },
+    { kind: 'match', prompt: T('Ligue a ordem ao verbo.'), pairs: [{ a: 'πες', b: 'λέω' }, { a: 'δες', b: 'βλέπω' }, { a: 'πάρε', b: 'παίρνω' }, { a: 'δώσε', b: 'δίνω' }], answer: [0, 1, 2, 3], explanation: T('São as raízes do passado: {είπα}, {είδα}, {πήρα}, {έδωσα}.') },
   ],
 };

@@ -2,142 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 27,
-  title: T('Los pronombres demostrativos'),
-  subtitle: T('este/ese/aquel — aquí/ahí/allí'),
+  title: T('Los pronombres reflexivos'),
+  subtitle: T('me levanto, se llama, amémonos'),
   section: T('Los pronombres'),
-  body: C(`## Tres distancias, como en portugués
+  bibleRef: ['LUK.15.18', 'LUK.23.42', 'MRK.1.15', '1JN.4.7'],
+  body: C(`El pronombre reflexivo muestra que la acción vuelve a quien la hace: {me lavo}.
 
-{este} «este» (**aquí**, junto a quien habla) · {ese} «ese» (**ahí**, junto a quien escucha) · {aquel} «aquel» (**allí**, lejos de los dos).
+## Las formas
 
-Pero {este} y {ese} pueden ser **espaciales y neutros** cuando el hablante se incluye: {Ven aquí conmigo} «ven aquí conmigo» · {Ven ahí conmigo} «ven ahí conmigo».
+{me}, {te}, {se}, {nos}, {os}, {se}. En el diccionario, estos verbos llevan {se} al final: {levantarse}, {llamarse}.
 
-Adjetivos: {este libro} «este libro» · {esos libros} «esos libros» · {aquellos días} «aquellos días».
+## El lugar
 
-## Los neutros
+Delante del verbo conjugado: {me levanto}. Al final del infinitivo, del gerundio y de la orden: {quiero levantarme}, {levántate}. El pronombre cambia con la persona, también en el infinitivo.
 
-Las **ideas** llevan forma neutra: {esto} «esto» · {eso} «eso» · {aquello} «aquello».
+## El uno al otro
 
-{¿Qué es esto?} «¿qué es esto?» · {Por eso} «por eso» · {en esto} «en esto» · {Más allá de esto} «más allá de esto».
+En plural puede ser recíproco: {se aman}. Para que quede claro, se añade {unos a otros}.
 
-## El acento que desapareció
+## Verbos que piden se
 
-Hasta 2010, los pronombres y adjetivos demostrativos llevaban acento diacrítico: {éste}, {ése}, {aquélla}, {éstos}. La RAE lo abolió: hoy se escriben **siempre sin acento**, y pronombre y adjetivo quedan idénticos — {este} como pronombre significa «este de aquí» y como adjetivo, «este libro».
+Algunos solo existen así: {arrepentirse}. {acordarse de} es lo mismo que «recordar», pero este no lleva pronombre ni preposición: {me acuerdo de ti}.
 
-Las ediciones antiguas de Reina-Valera 1960 conservan la ortografía vieja; las actuales la actualizan.
+## Con se, otro sentido
 
-## Fórmulas del Nuevo Testamento
-
-{Este es mi Hijo, el amado} «Este es mi Hijo, el amado» (Mt 3.17).
-{¿Dónde está?} «¿dónde está?»
-{Esto es lo que os digo} «esto es lo que os digo».
-{Aquello que oíréis} «aquello que oíréis» (Jn 16.13).
-{en esto conoced} «en esto conoced» (1 Jn 4.2) — {esto} como **medio**: «por medio de esto».
-
-Ej.: {Salió de Galilea} «salió de Galilea» — el demostrativo geográfico queda sobreentendido: {aquel} {lugar}.`),
+{ir} mira al destino; {irse} mira a la partida. {dormir} es el sueño que dura; {dormirse} es el momento en que empieza. {volver} es regresar; {volverse} puede ser girar el cuerpo o cambiar de estado.`),
   vocab: [
-    V('este', 'este', 'este (¡aquí!)'),
-    V('ese', 'ese', 'ese (¡ahí!)'),
-    V('aquel', 'aquel', 'aquel (¡allí!)'),
-    V('esto', 'esto', 'esto (¡neutro!)'),
-    V('por eso', 'eso', 'por eso'),
-    V('en esto', 'esto', 'en esto (1 Jn 4.2)'),
-    V('aquellos días', 'aquel', 'aquellos días'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿«este/ese/aquel» = ?'),
-    options: [
-      T('Aquí/ahí/allí (¡tres distancias!)'),
-      T('Pasado/presente/futuro'),
-      T('Yo/tú/él'),
-      T('Iguales'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('¿Cómo se escribe hoy el pronombre demostrativo acentuado: {Éste} o {este}?'),
-      answer: 'este',
-      hint: T('Regla §3: la RAE abolió el acento diacrítico.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «Ven conmigo», ¿qué demostrativo?'),
-      options: [
-        T('{aquel}'),
-        T('{aquello}'),
-        T('{este} o {ese} (¡quien habla se incluye!)'),
-        T('{esto}'),
-      ],
-      answer: 2,
-      hint: T('Regla §1: el hablante se incluye en el deixis.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el demostrativo con su función'),
-      pairs: [
-        { a: T('{este}'), b: T('cerca de quien habla') },
-        { a: T('{ese}'), b: T('cerca de quien escucha') },
-        { a: T('{aquel}'), b: T('lejos de los dos') },
-        { a: T('{esto}'), b: T('neutro (idea, medio)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('levantarse', 'levantarse', 'ponerse de pie'),
+    V('llamarse', 'llamarse', 'tener por nombre'),
+    V('lavarse', 'lavarse', 'limpiarse con agua'),
+    V('arrepentirse', 'arrepentirse', 'sentir pesar por lo hecho y cambiar'),
+    V('acordarse', 'acordarse', 'tener en la memoria'),
+    V('irse', 'irse', 'marcharse'),
+    V('dormirse', 'dormirse', 'empezar a dormir'),
+    V('sentarse', 'sentarse', 'ocupar un asiento'),
+    V('acercarse', 'acercarse', 'ponerse más cerca'),
+    V('evangelio', 'evangelio', 'buena noticia de Jesús'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'este = aquí, ese = ahí, aquel = allí. El hablante está incluido: ven conmigo = ven aquí.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Los neutros (esto, eso, aquello) sustituyen a cualquier sustantivo y apuntan a una idea.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Desde 2010 no se escribe acento en pronombre ni en adjetivo demostrativo: este, ese, aquel.',
-      ),
-    },
+    { n: '1', text: T('{me}, {te}, {se}, {nos}, {os}, {se} siguen a la persona del verbo.') },
+    { n: '2', text: T('Delante del verbo conjugado; al final del infinitivo y de la orden.') },
+    { n: '3', text: T('{unos a otros} aclara el sentido recíproco.') },
   ],
   notes: [
-    {
-      label: T('Ese es demostrativo; ese es relativo'),
-      text: T(
-        'El mismo pronomen tiene tres distancias: {este} toca, {ese} aparta, {aquel} recuerda. {Aquél} con tilde es el demostrativo; {aquel} sin ella, el relativo — una palabra, dos funciones.',
-      ),
-    },
+    { label: T('La letra que cae'), text: T('En la orden de {nosotros}, la {-s} cae ante {nos}: {amemos} + {nos} da {amémonos}. En la de {vosotros} cae la {-d}: {arrepentíos}.') },
   ],
   examples: [
-    { text: '{Este es mi Hijo, el amado}', gloss: T('Este es mi Hijo, el amado (Mt 3.17).') },
-    { text: '{en esto conoced}', gloss: T('En esto conoced (1 Jn 4.2 — esto = medio).') },
-    { text: '{por eso}', gloss: T('Por eso (neutro corto).') },
-    { text: '{¿Qué es esto?}', gloss: T('¿Qué es esto? (Gn 3.9)') },
+    { text: 'Me levantaré e iré a mi padre', gloss: T('Me pondré en pie y volveré a casa.') },
+    { text: 'arrepentíos, y creed en el evangelio', gloss: T('Cambien de vida y confíen en la buena noticia.') },
+    { text: 'Amados, amémonos unos a otros', gloss: T('Queridos, que haya cariño entre nosotros.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Paradigma de los demostrativos'),
-      head: [T('Distancia'), T('m. sg.'), T('f. sg.'), T('m. pl.'), T('f. pl.'), T('Neutro')],
-      rows: [
-        ['aqui', '{este}', '{esta}', '{estos}', '{estas}', '{esto}'],
-        ['aí', '{ese}', '{esa}', '{esos}', '{esas}', '{eso}'],
-        ['ali', '{aquel}', '{aquella}', '{aquellos}', '{aquellas}', '{aquello}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Fórmulas bíblicas'),
-      head: [T('Forma'), T('Sentido'), T('Referencia')],
-      rows: [
-        ['{Este es mi Hijo}', T('este (atributivo)'), 'Mt 3.17'],
-        ['{en esto conoced}', T('esto = medio'), '1 Jn 4.2'],
-        ['{Aquello que oíréis}', T('aquello = cosa lejana'), 'Jn 16.13'],
-        ['{por eso}', T('eso = eso'), '1 Jn 3.24'],
-      ],
-    },
+    { caption: T('levantarse'), head: [T('Persona'), T('Presente'), T('Pretérito')], rows: [['yo', 'me levanto', 'me levanté'], ['tú', 'te levantas', 'te levantaste'], ['él, ella, usted', 'se levanta', 'se levantó'], ['nosotros', 'nos levantamos', 'nos levantamos'], ['vosotros', 'os levantáis', 'os levantasteis'], ['ellos, ustedes', 'se levantan', 'se levantaron']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{El niño se durmió} quiere decir que él:'), options: [T('empezó a dormir'), T('dejó de dormir'), T('hizo dormir a otro')], answer: 0, explanation: T('{dormirse} marca el momento en que empieza el sueño.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Yo ___ llamo Juan».'), answer: 'me', hint: T('El pronombre es de la misma persona que el verbo.'), explanation: T('Con {yo}, el reflexivo es {me}: {me llamo Juan} es decir el propio nombre.') },
+    { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('Quiero levantarme'), T('Quiero levantarse'), T('Quiero me levanto')], answer: 0, explanation: T('Quien quiere y quien se levanta es «yo», y el pronombre va unido al infinitivo.') },
+    { kind: 'match', prompt: T('Une el verbo con su sentido.'), pairs: [{ a: 'ir', b: T('dirigirse a un lugar') }, { a: 'irse', b: T('dejar el lugar') }, { a: 'dormir', b: T('estar en el sueño') }, { a: 'dormirse', b: T('entrar en el sueño') }], answer: [0, 1, 2, 3], explanation: T('El {se} cambia el punto de vista: muestra la partida o el comienzo.') },
   ],
 };

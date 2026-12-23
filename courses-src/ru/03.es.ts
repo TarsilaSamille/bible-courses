@@ -2,178 +2,57 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  section: T('La escritura'),
-  title: T('La sílaba y la reducción vocálica'),
-  subtitle: T('через se escribe con dos vocales y se habla sin ninguna de ellas'),
-  body: C(`
-## Toda sílaba tiene un núcleo
+  title: T('Consonantes blandas y vocales débiles'),
+  subtitle: T('мел, мель, вода, хлеб'),
+  section: T('La escritura y los sonidos'),
+  bibleRef: ['JHN.6.48', 'PSA.22.4'],
+  body: C(`La escritura rusa dice casi todo sobre el sonido, si se conocen tres hábitos.
 
-Una sílaba tiene exactamente una vocal, y esa vocal es el núcleo. Las consonantes se agarran a él, antes o después, y no forman núcleo por sí solas. Eso vale para el ruso igual que para el latín, y es lo que permite contar sílabas en un texto sin hablar la lengua.
+## Duras y blandas
 
-En через la grafía muestra dos vocales, че y рез, y hay dos sílabas: че-рез. En Слово Твое hay cuatro: Сло-во Тво-е. Las sílabas siempre se cuentan sobre la grafía, y por eso la lectura en voz alta empieza por una cuenta que el texto ya ha hecho.
+La mayoría de las consonantes tiene dos versiones. La blanda se dice con el centro de la lengua levantado hacia el paladar, como si la acompañara una i muy breve. Es blanda la consonante que va antes de {е}, {ё}, {и}, {ю}, {я} o {ь}. Eso cambia el sentido: {мел} (mel) «tiza», {мель} (mel’) «banco de arena»; {угол} (ugol) «rincón», {уголь} (ugol’) «carbón».
 
-El detalle que lo cambia todo es que la vocal del núcleo no es siempre la misma. En через la primera vocal es una [e] llena, y eso sólo es posible porque el acento cae en la segunda sílaba.
+{Ж}, {ш} y {ц} son duras en cualquier posición. {Ч}, {щ} y {й} son blandas.
 
-## La vocal fuera del acento
+## Vocal débil
 
-El ruso reduce las vocales que no reciben acento. No es un accidente de dicción ni un efecto de dialecto: es el sistema, y el sistema es categórico. Una vocal acentuada conserva el sonido que la letra anuncia; una vocal no acentuada pierde su identidad y se convierte en el sonido más genérico que el aparato vocal permite en esa posición.
+Cada palabra tiene una sílaba fuerte. Fuera de ella, {о} suena como una a débil: {вода} (voda) se dice «vadá». Y {е} y {я} se acercan a la i: {земля} (zemlya) «tierra» suena «zimliá».
 
-La consecuencia práctica es grande. Compare слово, donde la o está acentuada y suena [o], con слове, donde esa misma o está sin acento y suena corta y redonda. Es la misma raíz. Lo que cambia es el acento, y lo que el acento hace es elegir entre dos vocales que la grafía distingue y el habla casi no distingue.
+## Consonante final
 
-## Tres sonidos que valen por cinco vocales
-
-La reducción se describe mejor contando. Las diez vocales escritas se reducen, fuera del acento, a tres sonidos principales: el de а y о es uno, el de и y ы es uno, el de е, я y ю es uno. Fuera del acento, cambiar а por о en una palabra cuya sílaba tónica viene después no cambia lo que se oye.
-
-**La ё es la excepción que confirma la regla.** Nunca reduce, porque está siempre en el acento. Toda palabra con ё tiene por lo menos una sílaba hablada con la vocal llena, y por eso la transcripción fonética del ruso no anota esa letra: es redundante para quien lee e indispensable para quien habla.
-
-Una palabra de una sílaba no reduce nada, porque no hay dónde reducir. Por eso свет se habla con la е llena, y el mismo sonido de vocal llena aparece en пот y en рот, donde la consonante cambia y la vocal no.
-
-El gancho está en Juan 1:3, y el verso sirve justamente por causa de через. **Все чрез Него начало быть, и без Него ничто не начало быть, что начало быть.** La palabra через está escrita con dos vocales que podrían recibir acento y se habla sin ninguna de ellas. Quien pronuncie che-rez con las dos vocales abiertas está hablando una lengua que nadie habla.
-
-## Qué le hace la reducción a quien lee
-
-Para quien traduce, la reducción importa poco: es sonido, no sentido. Para quien lee en voz alta, o quien dicta, lo es todo. Una palabra escrita con dos vocales puede hablarse con dos vocales mudas, y quien escribe no tiene manera de saberlo.
-
-Salvo que la palabra traiga el acento escrito. Un acento marcado es lo único en la ortografía rusa que dice cuál de las vocales es real. Por eso los diccionarios rusos lo imprimen, y por eso el acento no es un detalle.`),
+Al final de la palabra, consonantes sonoras como {б}, {д}, {ж} pierden la voz ({м}, {н}, {л}, {р} no): {хлеб} (khleb) «pan» suena «khlep», {год} (god) «año» suena «got», {муж} (muzh) «marido» suena «mush». La escritura no cambia, y la transcripción sigue la escritura.`),
   vocab: [
-    V('слог', 'слог', 'sílaba'),
-    V('ударный слог', 'ударный слог', 'sílaba acentuada'),
-    V('ударение', 'ударение', 'acento'),
-    V('редукция', 'редукция', 'reducción vocálica'),
-    V('гласная', 'гласная', 'vocal'),
-    V('согласная', 'согласная', 'consonante'),
-    V('через', 'через', 'por medio de; dos vocales reducidas'),
-    V('начало', 'начало', 'comienzo'),
-    V('быть', 'быть', 'ser, estar'),
-    V('слово', 'слово', 'palabra'),
-    V('Твое', 'твой', 'tuyo'),
-    V('свет', 'свет', 'luz'),
-    V('слове', 'слово', 'sobre la palabra (prepositivo)'),
-    V('ещё', 'ещё', 'todavía; la ё nunca reduce'),
-    V('вода', 'вода', 'agua'),
+    V('земля', 'земля', 'tierra'),
+    V('хлеб', 'хлеб', 'pan'),
+    V('год', 'год', 'año'),
+    V('муж', 'муж', 'marido'),
+    V('угол', 'угол', 'rincón, ángulo'),
+    V('уголь', 'уголь', 'carbón'),
+    V('путь', 'путь', 'camino'),
+    V('зло', 'зло', 'mal'),
+    V('что', 'что', 'qué; que'),
+    V('народ', 'народ', 'pueblo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Toda sílaba tiene exactamente un núcleo vocálico. Las consonantes no forman núcleo por sí solas.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'La reducción sólo ocurre en las vocales átonas. La vocal acentuada conserva el sonido que la letra anuncia.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Fuera del acento, {а} y {о} caen en el mismo sonido, {и} y {ы} en el mismo, {е}, {я} y {ю} en el mismo.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'La {ё} nunca reduce, porque está siempre en el acento. Por eso las transcripciones fonéticas no la anotan.',
-      ),
-    },
-    { n: '5', text: T('Una palabra de una sílaba no reduce nada.') },
+    { n: '1', text: T('Ante {е}, {ё}, {и}, {ю}, {я}, {ь} la consonante es blanda, menos {ж}, {ш}, {ц}.') },
+    { n: '2', text: T('{О} sin fuerza suena como una a débil.') },
+    { n: '3', text: T('Al final de la palabra, {б}, {в}, {д}, {ж}, {з} suenan {п}, {ф}, {т}, {ш}, {с}.') },
   ],
   notes: [
-    {
-      label: T('La palabra escrita miente'),
-      text: T(
-        'через está escrita con dos vocales y no tiene ninguna de las dos en el habla. La grafía registra la raíz histórica; el habla registra lo que la boca hizo con ella. Ninguna de las dos piezas es falsa, y ninguna basta por sí sola: quien lee necesita el texto, quien habla necesita el oído.',
-      ),
-    },
-    {
-      label: T('Tres sonidos, diez letras'),
-      text: T(
-        'А е ё и о у ю я ы э son diez vocales escritas. Fuera del acento quedan tres sonidos principales: el redondeado de а y о, el central de и и ы, el anterior de е, я y ю. Cambiar а por о en una palabra acentuada en la segunda sílaba no cambia nada para quien oye, y lo cambia todo para quien lee.',
-      ),
-    },
+    { label: T('Tres lecturas para memorizar'), text: T('{что} se dice «shto». En {его} «de él», la {г} suena v: «yevó». {Бог} termina, por tradición, con el sonido de {х}.') },
   ],
   examples: [
-    { text: 'через', gloss: T('por medio de; che-rez escrito, dos vocales reducidas') },
-    { text: 'Все чрез Него начало быть', gloss: T('Todo llegó a ser por medio de él (Jn 1:3)') },
-    { text: 'слово', gloss: T('palabra, con la o acentuada') },
-    { text: 'о слове', gloss: T('sobre la palabra, con la misma o reducida') },
-    { text: 'свет', gloss: T('luz; una sílaba, ninguna reducción') },
-    { text: 'пот', gloss: T('savia; una sílaba, ninguna reducción') },
-    { text: 'ещё', gloss: T('todavía; la ё está en el acento') },
-    { text: 'Твое', gloss: T('tuyo; la й hace el trabajo de la vocal y la ё marca el acento') },
-    { text: 'вода', gloss: T('agua; la a final está acentuada') },
+    { text: 'Я есмь хлеб жизни', translit: 'Ya yesm’ khleb zhizni', gloss: T('Yo soy el pan de la vida.') },
+    { text: 'не убоюсь зла', translit: 'ne uboyus’ zla', gloss: T('No temeré el mal.') },
+    { text: 'Вот хлеб и вода.', translit: 'Vot khleb i voda.', gloss: T('Aquí hay pan y agua.') },
   ],
   tables: [
-    {
-      caption: T('La vocal escrita y lo que vale'),
-      head: [T('Vocal escrita'), T('En el acento'), T('Fuera del acento')],
-      rows: [
-        [T('а'), T('[a]'), T('[ɐ]')],
-        [T('о'), T('[o]'), T('[ɐ]')],
-        [T('и'), T('[ʲi]'), T('[ɨ]')],
-        [T('ы'), T('[ɨ]'), T('[ɨ]')],
-        [T('е'), T('[ʲe]'), T('[ʲɪ]')],
-        [T('я'), T('[ja]'), T('[ʲɪ]')],
-        [T('ю'), T('[ju]'), T('[u]')],
-        [T('у'), T('[u]'), T('[u]')],
-        [T('ё'), T('[o]'), T('nunca, está siempre acentuada')],
-        [T('э'), T('[e]'), T('[ɛ]')],
-      ],
-    },
-    {
-      caption: T('Sílabas en la página, sonidos en la boca'),
-      head: [T('Palabra'), T('Escrita'), T('Dónde está el acento'), T('Qué hace el habla')],
-      rows: [
-        [T('через'), T('че-рез'), T('segunda sílaba'), T('las dos vocales caen')],
-        [T('слово'), T('сло-во'), T('primera sílaba'), T('la о final pasa a [ɐ]')],
-        [
-          T('о слове'),
-          T('о сло-ве'),
-          T('la palabra no tiene acento propio'),
-          T('la о sigue corta'),
-        ],
-        [T('свет'), T('una sílaba'), T('ninguno'), T('nada reduce')],
-        [T('ещё'), T('е-щё'), T('segunda sílaba'), T('la е inicial desaparece en la ё')],
-        [T('Твое'), T('Тво-е'), T('segunda sílaba'), T('[tvojə], la е final es schwa')],
-      ],
-    },
-    {
-      caption: T('Dónde aparece la reducción'),
-      head: [T('Situación'), T('Lo que se oye'), T('Ejemplos')],
-      rows: [
-        [T('palabra de una sílaba'), T('ninguna reducción'), T('свет, пот, рот')],
-        [
-          T('acento en la primera sílaba'),
-          T('las vocales siguientes caen a [ɐ] o [ɪ]'),
-          T('слово, окно'),
-        ],
-        [
-          T('acento en la segunda sílaba'),
-          T('la primera vocal cae a [ɐ] o [ɪ]'),
-          T('через, светильник'),
-        ],
-        [T('presencia de ё'), T('esa vocal nunca cae'), T('Твое, ещё, всё')],
-      ],
-    },
+    { caption: T('Vocales y consonantes'), head: [T('Tras consonante dura'), T('Tras consonante blanda')], rows: [['а', 'я'], ['э', 'е'], ['ы', 'и'], ['о', 'ё'], ['у', 'ю']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En через, ¿qué vocal conserva el sonido pleno?'),
-    options: [T('La primera'), T('La segunda'), T('Ninguna: las dos están fuera del acento')],
-    answer: 1,
-    hint: T(
-      'El acento de через cae en la segunda sílaba. La primera vocal queda átona y se reduce.',
-    ),
-  },
+  exercise: { kind: 'choose', prompt: T('¿Qué palabra termina en consonante blanda?'), options: [T('путь'), T('народ'), T('хлеб')], answer: 0, explanation: T('La {ь} final muestra que la {т} de {путь} es blanda.') },
   exercises: [
-    { kind: 'fill', prompt: T('Complete: в ___ было Слово (Jn 1:1)'), answer: 'начале' },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué vocal nunca reduce?'),
-      options: [T('о'), T('е'), T('ё')],
-      answer: 2,
-    },
-    { kind: 'fill', prompt: T('Complete: ещё — la letra acentuada es ___'), answer: 'ё' },
+    { kind: 'fill', prompt: T('¿Con qué letra rusa se escribiría el sonido final de {год}? ___'), answer: 'т', hint: T('Al final de la palabra la consonante pierde la voz.'), explanation: T('La {д} final suena {т}: {год} se dice «got».') },
+    { kind: 'choose', prompt: T('La sílaba fuerte de {вода} es la última. ¿Cómo suena la {о}?'), options: [T('una a débil'), T('una o larga'), T('u')], answer: 0, explanation: T('Fuera de la sílaba fuerte, {о} pierde su timbre y suena como a.') },
+    { kind: 'match', prompt: T('Une la palabra con su sentido.'), pairs: [{ a: 'мел', b: T('tiza') }, { a: 'мель', b: T('banco de arena') }, { a: 'угол', b: T('rincón') }, { a: 'уголь', b: T('carbón') }], answer: [0, 1, 2, 3], explanation: T('Solo la {ь} distingue cada par en la escritura.') },
   ],
 };

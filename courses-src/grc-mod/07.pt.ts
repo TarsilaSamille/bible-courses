@@ -2,88 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
-  title: T('Leitura: João 1:1'),
-  subtitle: T('Διάκρινε demótico y koiné'),
-  section: T('Leituras'),
-  body: C(`## Duas traduções, um verbo
+  title: T('O objeto: o acusativo'),
+  subtitle: T('βλέπω τον κόσμο'),
+  section: T('O nome e o artigo'),
+  bibleRef: ['JHN.3.16'],
+  body: C(`O nome grego muda de forma conforme o papel na frase. Cada forma se chama caso. Até aqui usamos o nominativo, o caso de quem faz a ação. Quem recebe a ação vai para o acusativo.
 
-O versículo mais conhecido da Bíblia em grego admite duas leituras. A versão literal, seguindo o texto bizantino, diz **Ἐν ἀρχῇ ἦν ὁ λόγος** — «no princípio era o Verbo». Uma tradução atualizada troca ἦν (era) por **ἦταν** (estava), e a diferença não é cosmética: **ἦν** é a forma mais antiga de εἰμί, o verbo *ser* por excelência, sem tempo definido nem começo; **ἦταν** é o imperfeito, que marca ação contínua e duração.
+## O artigo
 
-Nenhuma das duas está errada. A escolha diz o que o tradutor querrealçar: **ἦν** sublinha a eternidade do Verbo, **ἦταν** sublinha a ação que continua.
+{ο} vira {τον} (ton), {η} vira {την} (tin), {το} não muda. No plural: {τους} (tus), {τις} (tis), {τα}.
 
-## O que o texto não diz
+## O nome masculino
 
-O grego **não diz** que Deus «se tornou» Verbo. As três afirmações usam **ἦν** — era, era, era — e entre elas aparece **πρὸς τὸν θεόν**, «junto de Deus». A palavra de que o texto se evita é **ἐγένετο**, «veio a ser»: o verbo que introduz criação e gênese. Quem traduz «se fez carne» (ἐγένετο σάρξ) está traduzindo um verbo diferente do das três afirmações, e é a diferença entre origem e identidade.
+No singular ele perde o {-ς}: {ο κόσμος}, {τον κόσμο} (ton kózmo) «o mundo»; {ο πατέρας}, {τον πατέρα} (ton patéra). No plural, {-οι} vira {-ους}: {τους φίλους} (tus fílus) «os amigos».
 
-## Anatomia do versículo
+## Feminino e neutro
 
-ἀρχή (o começo), λόγος (da família de λέγω, «dizer», e aqui **Palavra**), θεός (Deus), κόσμος (o mundo). São quatro palavras conhecidas, montadas de um jeito que só o grego permite. **Ἐν ἀρχῇ** com dativo é expressão fixa: «no início», não «em um começo».
+O nome não muda; no feminino só o artigo avisa: {βλέπω τη μητέρα} (vlépo ti mitéra) «vejo a mãe», {βλέπω τις μητέρες}.
 
-## Critério de leitura
+## Quem ama quem
 
-Em Jo 1:1, se a sua tradução usa «era» e a de outro usa «estava», as duas estão certas. Mas há algo que nenhuma delas mostra: a identidade, não a comparação. O Verbo não é *como* Deus — o Verbo **era** Deus.`),
+{Ο Πέτρος αγαπάει τον Παύλο} (o pétros aghapái ton pávlo) «Pedro ama Paulo». Os finais mostram os papéis, mesmo que a ordem mude.
+
+## Depois de preposição
+
+As preposições comuns pedem acusativo. {σε} (se) «em, a» se junta ao artigo: {στον κόσμο} (ston kózmo) «no mundo», {στο σπίτι} (sto spíti) «em casa».`),
   vocab: [
-    V('ἀρχή', 'ἀρχή', 'princípio'),
-    V('ἦν', 'εἰμί', 'era'),
-    V('ἦτο', 'εἰμί', 'era'),
-    V('λόγος', 'λόγος', 'Palavra'),
-    V('παρά', 'παρά', 'junto a'),
-    V('Θεός', 'θεός', 'Deus'),
-    V('ζωή', 'ζωή', 'vida'),
-    V('φῶς', 'φῶς', 'luz'),
-    V('ἐν', 'ἐν', 'em, no início'),
-    V('ήταν', 'είμαι', 'era (demótico)'),
-    V('κτίση', 'κτίσις', 'criação'),
-    V('κτίζω', 'κτίζω', 'crio, criar'),
-    V('λέγω', 'λέγω', 'digo, dizer'),
+    V('κόσμος', 'κόσμος', 'mundo (kózmos)'),
+    V('γιος', 'γιος', 'filho (yos)'),
+    V('κόρη', 'κόρη', 'filha (kóri)'),
+    V('νερό', 'νερό', 'água (neró)'),
+    V('εκκλησία', 'εκκλησία', 'igreja (eklisía)'),
+    V('καρδιά', 'καρδιά', 'coração (kardhyá)'),
+    V('σε', 'σε', 'em, a (se)'),
+    V('δίνω', 'δίνω', 'dar (dhíno)'),
+    V('βρίσκω', 'βρίσκω', 'encontrar (vrísko)'),
+    V('ψάχνω', 'ψάχνω', 'procurar (psákhno)'),
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual é a forma moderna de ἦν?'),
-    options: [T('ήταν'), T('ἦν'), T('είναι'), T('ήμουν')],
-    answer: 0,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('Ἐν ___ ἦν ὁ λόγος'), answer: 'ἀρχῇ', hint: T('«No início»') },
-    {
-      kind: 'choose',
-      prompt: T('Qual palavra significa «Palavra»?'),
-      options: [T('λόγος'), T('ἀρχή'), T('ζωή'), T('φῶς')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Associe forma e estágio'),
-      pairs: [
-        { a: 'ἦν', b: T('koiné') },
-        { a: 'ήταν', b: T('moderno') },
-        { a: 'λόγος', b: T('Palavra') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
+  rules: [
+    { n: '1', text: T('Artigos do acusativo: {τον}, {την}, {το}; {τους}, {τις}, {τα}.') },
+    { n: '2', text: T('Masculino singular perde o {-ς}: {ο φίλος}, {τον φίλο}.') },
+    { n: '3', text: T('{σε} se junta ao artigo: {στον}, {στην}, {στο}, {στους}, {στις}, {στα}.') },
   ],
-  rules: [{ n: '§1', text: T('ἦν es koiné; ήταν es la forma Demótica de ese mismo pasado.') }],
   notes: [
-    {
-      label: T('Fidelidade'),
-      text: T(
-        'Θεὸς ἦν ὁ λόγος usa el verbo ser y no κτίζω: João 1:1 no presenta a la Palabra como una criatura.',
-      ),
-    },
+    { label: T('O ν que vai e vem'), text: T('{την} perde o {ν} antes de muitas consoantes: {τη μητέρα}, {τη ζωή}. Ele fica antes de vogal e de {κ}, {π}, {τ}, {ξ}, {ψ}: {την αγάπη}, {την καρδιά}. Em {τον} a escrita atual costuma manter o {ν}.') },
   ],
   examples: [
-    { text: 'Ἐν ἀρχῇ ἦν ὁ λόγος', gloss: T('No princípio era a Palavra') },
-    { text: 'Ἐν αρχή ήταν ο λόγος', gloss: T('No início estava a Palavra') },
+    { text: 'Ο Θεός αγαπάει τον κόσμο.', translit: 'o theós aghapái ton kózmo', gloss: T('Deus ama o mundo.') },
+    { text: 'ἠγάπησεν ὁ θεὸς τὸν κόσμον', translit: 'ighápisen o theós ton kózmon', gloss: T('Grego antigo, com ν no fim do nome: Deus amou o mundo.') },
+    { text: 'Η γυναίκα βρίσκει τους μαθητές στο σπίτι.', translit: 'i yinéka vríski tus mathités sto spíti', gloss: T('A mulher encontra os discípulos em casa.') },
   ],
   tables: [
-    {
-      caption: T('Koiné y demótico'),
-      head: ['Función', 'Koiné', 'Moderno'],
-      rows: [
-        ['ser (3ª sg.)', 'ἦν', 'ήταν'],
-        ['junto a', 'παρά + dativo', 'παρά + acusativo'],
-        ['Artículo', 'ὁ λόγος', 'ο λόγος'],
-      ],
-    },
+    { caption: T('Quem age e quem recebe'), head: [T('Nome'), T('Nominativo'), T('Acusativo')], rows: [[T('amigo'), 'ο φίλος', 'τον φίλο'], [T('pai'), 'ο πατέρας', 'τον πατέρα'], [T('irmã'), 'η αδελφή', 'την αδελφή'], [T('livro'), 'το βιβλίο', 'το βιβλίο'], [T('amigos'), 'οι φίλοι', 'τους φίλους'], [T('pais'), 'οι πατέρες', 'τους πατέρες'], [T('irmãs'), 'οι αδελφές', 'τις αδελφές']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Vejo o irmão» é:'), options: [T('Βλέπω ο αδελφός.'), T('Βλέπω τον αδελφό.'), T('Βλέπω τον αδελφός.')], answer: 1, explanation: T('Quem é visto vai para o acusativo: {ο} vira {τον} e o {-ς} cai.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Junte {σε} + {τον}: «___ ουρανό» («no céu»).'), answer: 'στον', hint: T('Uma palavra só, de quatro letras.'), explanation: T('{σε} perde o {ε} e se cola ao artigo.') },
+    { kind: 'choose', prompt: T('Em {Τον Πέτρο αγαπάει ο Παύλος}, quem ama?'), options: [T('Pedro'), T('Paulo'), T('os dois')], answer: 1, explanation: T('{ο Παύλος} está no nominativo, e {τον Πέτρο} no acusativo. A ordem não muda os papéis.') },
+    { kind: 'match', prompt: T('Ligue o nominativo ao acusativo.'), pairs: [{ a: 'ο γιος', b: 'τον γιο' }, { a: 'οι φίλοι', b: 'τους φίλους' }, { a: 'η κόρη', b: 'την κόρη' }, { a: 'οι μητέρες', b: 'τις μητέρες' }], answer: [0, 1, 2, 3], explanation: T('O artigo muda em todos estes, e o nome masculino muda também.') },
   ],
 };

@@ -1,0 +1,1004 @@
+# Ordem, desejo e finalidade | Command, wish and purpose | Orden, deseo y finalidad
+~ слушай! да будет! чтобы вы имели
+@ modo
+% MRK.12.29, MAT.6.10, JHN.16.33, EXO.20.13
+<pt
+Para mandar, desejar e dizer para quê, o russo tem três recursos simples.
+
+## A ordem
+
+Parte-se da forma de «eles», no presente ou no futuro perfectivo, e tira-se o final. Depois de vogal se põe {-й}: {читают}, {читай!} «lê!». Depois de consoante se põe {-и}, ou {-ь} quando a forma de «eu» não tem acento no final: {говорят}, {говори!} «fala!»; {приготовят}, {приготовь!} «prepara!».
+
+Para várias pessoas, ou por respeito, junta-se {-те}: {читайте!}, {говорите!}. {будь!} «sê!» segue a regra; {дай!} «dá!» é irregular. Depois de duas consoantes fica {-и}: {помни!} «lembra-te!».
+
+## A proibição
+
+Um mandamento negativo costuma usar o imperfectivo: {не убивай} «não mates», {не бойся} «não temas».
+
+## O desejo
+
+{пусть} mais o verbo na terceira pessoa é «que ele faça»: {пусть он читает} «que ele leia». Na Bíblia e na oração aparece {да}: {да будет свет} «haja luz».
+
+## A finalidade
+
+{чтобы} é «para, para que». Com o mesmo sujeito leva infinitivo: {я пришёл, чтобы читать} «vim para ler». Com outro sujeito leva a forma do passado: {я хочу, чтобы ты читал} «quero que leias».
+>
+<en
+To command, to wish and to say what for, Russian has three simple resources.
+
+## The command
+
+Start from the "they" form, in the present or the perfective future, and take off the ending. After a vowel add {-й}: {читают}, {читай!} "read!". After a consonant add {-и}, or {-ь} when the "I" form has no stress on the ending: {говорят}, {говори!} "speak!"; {приготовят}, {приготовь!} "prepare!".
+
+For several people, or for respect, add {-те}: {читайте!}, {говорите!}. {будь!} "be!" follows the rule; {дай!} "give!" is irregular. After two consonants {-и} stays: {помни!} "remember!".
+
+## The prohibition
+
+A negative commandment usually takes the imperfective: {не убивай} "do not kill", {не бойся} "do not fear".
+
+## The wish
+
+{пусть} plus the verb in the third person is "let him do": {пусть он читает} "let him read". In the Bible and in prayer {да} appears: {да будет свет} "let there be light".
+
+## The purpose
+
+{чтобы} is "in order to, so that". With the same subject it takes the infinitive: {я пришёл, чтобы читать} "I came to read". With another subject it takes the past form: {я хочу, чтобы ты читал} "I want you to read".
+>
+<es
+Para mandar, desear y decir para qué, el ruso tiene tres recursos sencillos.
+
+## La orden
+
+Se parte de la forma de «ellos», en presente o en futuro perfectivo, y se quita el final. Tras vocal se pone {-й}: {читают}, {читай!} «¡lee!». Tras consonante se pone {-и}, o {-ь} cuando la forma de «yo» no lleva el acento en el final: {говорят}, {говори!} «¡habla!»; {приготовят}, {приготовь!} «¡prepara!».
+
+Para varias personas, o por respeto, se añade {-те}: {читайте!}, {говорите!}. {будь!} «¡sé!» sigue la regla; {дай!} «¡da!» es irregular. Tras dos consonantes queda {-и}: {помни!} «¡acuérdate!».
+
+## La prohibición
+
+Un mandamiento negativo suele usar el imperfectivo: {не убивай} «no mates», {не бойся} «no temas».
+
+## El deseo
+
+{пусть} más el verbo en tercera persona es «que él haga»: {пусть он читает} «que él lea». En la Biblia y en la oración aparece {да}: {да будет свет} «haya luz».
+
+## La finalidad
+
+{чтобы} es «para, para que». Con el mismo sujeto lleva infinitivo: {я пришёл, чтобы читать} «vine para leer». Con otro sujeto lleva la forma del pasado: {я хочу, чтобы ты читал} «quiero que leas».
+>
+v слушать: escutar | to listen | escuchar
+v пусть: que (desejo) | let (wish) | que (deseo)
+v да: que (desejo solene); sim | may (solemn wish); yes | que (deseo solemne); sí
+v чтобы: para, para que | in order to, so that | para, para que
+v воля: vontade | will | voluntad
+v единый: único, uno | one, only | único, uno
+v убивать: matar | to kill | matar
+v будь=быть: sê! | be! | ¡sé!
+v дай=дать: dá! | give! | ¡da!
+v имели=иметь: tivésseis; tinham | had; might have | tuvierais; tenían
+r Várias pessoas ou respeito: imperativo + {-те}. | Several people or respect: imperative + {-те}. | Varias personas o respeto: imperativo + {-те}.
+r Desejo: {пусть} ou {да} + terceira pessoa. | Wish: {пусть} or {да} + third person. | Deseo: {пусть} o {да} + tercera persona.
+r {чтобы} + infinitivo com o mesmo sujeito; {чтобы} + passado com outro. | {чтобы} + infinitive with the same subject; {чтобы} + past with another. | {чтобы} + infinitivo con el mismo sujeto; {чтобы} + pasado con otro.
+n O pedido e o aspecto | Requests and aspect | La petición y el aspecto :: Um pedido de ato único costuma ir no perfectivo: {дай мне хлеб} «dá-me pão». Uma ordem que vale para muitas vezes vai no imperfectivo: {читай каждый день} «lê todos os dias». | A request for a single act usually goes in the perfective: {дай мне хлеб} "give me bread". An order that holds for many times goes in the imperfective: {читай каждый день} "read every day". | La petición de un acto único suele ir en perfectivo: {дай мне хлеб} «dame pan». Una orden que vale para muchas veces va en imperfectivo: {читай каждый день} «lee todos los días».
+x слушай, Израиль! Господь Бог наш есть Господь единый [MRK.12.29] :: slushay, Izrail’! Gospod’ Bog nash yest’ Gospod’ yedinɨy :: Escuta, Israel! O Senhor nosso Deus é o único Senhor. | Hear, Israel! The Lord our God is the one Lord. | ¡Escucha, Israel! El Señor nuestro Dios es el único Señor.
+x да будет воля Твоя [MAT.6.10] :: da budet volya Tvoya :: Seja feita a tua vontade. | Your will be done. | Hágase tu voluntad.
+x чтобы вы имели во Мне мир [JHN.16.33] :: chtobɨ vɨ imeli vo Mne mir :: Para que em mim tenhais paz. | So that in me you may have peace. | Para que en mí tengáis paz.
+x Не убивай. [EXO.20.13] :: Ne ubivay. :: Não mates. | Do not kill. | No mates.
+t O imperativo | The imperative | El imperativo
+h Infinitivo | Infinitive | Infinitivo || Eles | They | Ellos || Tu | You (one) | Tú || Vós | You (several) | Vosotros
+- читать || читают || читай || читайте
+- говорить || говорят || говори || говорите
+- любить || любят || люби || любите
+- приготовить || приготовят || приготовь || приготовьте
+- дать || дадут || дай || дайте
+- быть || будут || будь || будьте
+? «Quero que ele leia» é: | "I want him to read" is: | «Quiero que él lea» es: :: Я хочу, чтобы он читал. ;; Я хочу, чтобы он читает. ;; Я хочу, чтобы он читать. :: Com outro sujeito, {чтобы} pede a forma do passado. | With another subject, {чтобы} takes the past form. | Con otro sujeto, {чтобы} pide la forma del pasado.
+_ Dirija a várias pessoas a ordem {слушай!}: ___ | Address the command {слушай!} to several people: ___ | Dirige a varias personas la orden {слушай!}: ___ :: слушайте :: Compare {читай} e {читайте}. | Compare {читай} and {читайте}. | Compara {читай} y {читайте}. :: O plural do imperativo se faz com {-те}. | The plural of the imperative is made with {-те}. | El plural del imperativo se hace con {-те}.
+? O que exprime {да} em {да будет свет}? | What does {да} express in {да будет свет}? | ¿Qué expresa {да} en {да будет свет}? :: um desejo ou decreto | a wish or decree | un deseo o decreto ;; uma pergunta | a question | una pregunta ;; uma negação | a negation | una negación :: Com a terceira pessoa, este {да} é solene: «haja luz». | With the third person this {да} is solemn: "let there be light". | Con la tercera persona, este {да} es solemne: «haya luz».
+& Ligue o infinitivo ao imperativo. | Match the infinitive with the imperative. | Une el infinitivo con el imperativo. :: дать = дай ;; быть = будь ;; любить = люби ;; читать = читай :: {дай} é irregular; os outros saem da forma de «eles». | {дай} is irregular; the others come from the "they" form. | {дай} es irregular; los otros salen de la forma de «ellos».
+
+# A negação | Negation | La negación
+~ не, нет, ни… ни, никто не
+@ modo
+% JHN.1.18, 1CO.13.2, ROM.8.38
+<pt
+O russo nega com {не}, {нет} e {ни}. Cada um tem o seu lugar.
+
+## {не}
+
+{не} fica logo antes daquilo que nega: {я не знаю} «não sei», {не он сказал это} «não foi ele que disse isso». Ao mudar {не} de lugar, muda o que é negado.
+
+## {нет}
+
+{нет} é a resposta «não». É também «não há», com genitivo: {нет хлеба} «não há pão».
+
+## Ninguém, nada, nunca
+
+{никто} «ninguém», {ничто} «nada», {никогда} «nunca» e {нигде} «em lugar nenhum» pedem também {не} junto do verbo: {никто не знает} «ninguém sabe», {я никогда не читаю} «nunca leio». Em português o «não» some quando «ninguém» vem antes; em russo ele fica.
+
+{ни… ни} é «nem… nem»: {ни отец, ни мать не знают} «nem o pai nem a mãe sabem».
+
+## O objeto negado
+
+Depois de verbo negado, o objeto direto muitas vezes passa do acusativo ao genitivo: {любви не имею} «não tenho amor». O acusativo também é possível no russo de hoje.
+>
+<en
+Russian negates with {не}, {нет} and {ни}. Each has its place.
+
+## {не}
+
+{не} stands right before what it negates: {я не знаю} "I do not know", {не он сказал это} "it was not he who said this". When {не} moves, what is denied changes.
+
+## {нет}
+
+{нет} is the answer "no". It is also "there is no", with the genitive: {нет хлеба} "there is no bread".
+
+## Nobody, nothing, never
+
+{никто} "nobody", {ничто} "nothing", {никогда} "never" and {нигде} "nowhere" also need {не} by the verb: {никто не знает} "nobody knows", {я никогда не читаю} "I never read". Standard English uses one negative; Russian uses both.
+
+{ни… ни} is "neither… nor": {ни отец, ни мать не знают} "neither father nor mother knows".
+
+## The negated object
+
+After a negated verb, the direct object often moves from the accusative to the genitive: {любви не имею} "I do not have love". The accusative is also possible in present-day Russian.
+>
+<es
+El ruso niega con {не}, {нет} y {ни}. Cada uno tiene su lugar.
+
+## {не}
+
+{не} va justo antes de lo que niega: {я не знаю} «no sé», {не он сказал это} «no fue él quien dijo esto». Al cambiar {не} de lugar, cambia lo que se niega.
+
+## {нет}
+
+{нет} es la respuesta «no». Es también «no hay», con genitivo: {нет хлеба} «no hay pan».
+
+## Nadie, nada, nunca
+
+{никто} «nadie», {ничто} «nada», {никогда} «nunca» y {нигде} «en ninguna parte» piden también {не} junto al verbo: {никто не знает} «nadie sabe», {я никогда не читаю} «nunca leo». En español el «no» desaparece cuando «nadie» va delante; en ruso se queda.
+
+{ни… ни} es «ni… ni»: {ни отец, ни мать не знают} «ni el padre ni la madre saben».
+
+## El objeto negado
+
+Tras un verbo negado, el objeto directo pasa a menudo del acusativo al genitivo: {любви не имею} «no tengo amor». El acusativo también es posible en el ruso de hoy.
+>
+v не: não | not | no
+v ни: nem | nor, not even | ni
+v никогда: nunca | never | nunca
+v нигде: em lugar nenhum | nowhere | en ninguna parte
+v смерть: morte | death | muerte
+v ангел: anjo | angel | ángel
+v а: e, mas (contraste) | and, but (contrast) | y, pero (contraste)
+v но: mas | but | pero
+v уверен: seguro, certo | sure, certain | seguro
+r {не} fica antes da palavra negada. | {не} stands before the negated word. | {не} va antes de la palabra negada.
+r {никто}, {ничто}, {никогда} + {не} + verbo. | {никто}, {ничто}, {никогда} + {не} + verb. | {никто}, {ничто}, {никогда} + {не} + verbo.
+r {нет} «não há» pede genitivo. | {нет} "there is no" takes the genitive. | {нет} «no hay» pide genitivo.
+n A preposição no meio | The preposition in the middle | La preposición en medio :: {никто} e {ничто} se abrem para receber a preposição: {ни с кем} «com ninguém», {ни в чём} «em nada». | {никто} and {ничто} open up to take a preposition: {ни с кем} "with nobody", {ни в чём} "in nothing". | {никто} y {ничто} se abren para recibir la preposición: {ни с кем} «con nadie», {ни в чём} «en nada».
+x Бога не видел никто никогда [JHN.1.18] :: Boga ne videl nikto nikogda :: Ninguém jamais viu a Deus. | No one has ever seen God. | A Dios nadie lo ha visto jamás.
+x а не имею любви, - то я ничто [1CO.13.2] :: a ne imeyu lyubvi, - to ya nichto :: E se não tenho amor, nada sou. | And if I do not have love, I am nothing. | Y si no tengo amor, nada soy.
+x ни смерть, ни жизнь, ни Ангелы [ROM.8.38] :: ni smert’, ni zhizn’, ni Angelɨ :: Nem morte, nem vida, nem anjos. | Neither death, nor life, nor angels. | Ni muerte, ni vida, ni ángeles.
+t Perguntas e negações | Questions and negatives | Preguntas y negaciones
+h Pergunta | Question | Pregunta || Negação | Negative | Negación || Sentido | Meaning | Sentido
+- кто || никто || ninguém | nobody | nadie
+- что || ничто || nada | nothing | nada
+- когда || никогда || nunca | never | nunca
+- где || нигде || em lugar nenhum | nowhere | en ninguna parte
+? «Nunca leio» é: | "I never read" is: | «Nunca leo» es: :: Я никогда не читаю. ;; Я никогда читаю. ;; Я ни читаю. :: {никогда} não dispensa o {не} antes do verbo. | {никогда} does not do away with {не} before the verb. | {никогда} no elimina el {не} antes del verbo.
+_ Complete: «Никто ___ знает» («Ninguém sabe»). | Fill in: "Никто ___ знает" ("Nobody knows"). | Completa: «Никто ___ знает» («Nadie sabe»). :: не :: Falta a segunda negação. | The second negative is missing. | Falta la segunda negación. :: Com {никто}, o verbo leva também {не}. | With {никто}, the verb also takes {не}. | Con {никто}, el verbo lleva también {не}.
+? Em {не он сказал это}, o que é negado? | In {не он сказал это}, what is denied? | En {не он сказал это}, ¿qué se niega? :: que tenha sido ele | that it was he | que haya sido él ;; que algo foi dito | that something was said | que se dijo algo ;; que ele exista | that he exists | que él exista :: {не} está antes de {он}: alguém disse isso, mas não ele. | {не} stands before {он}: someone said it, but not he. | {не} está antes de {он}: alguien lo dijo, pero no él.
+& Ligue a pergunta à negação. | Match the question with its negative. | Une la pregunta con su negación. :: кто = никто ;; что = ничто ;; когда = никогда ;; где = нигде :: O prefixo {ни-} transforma a pergunta em negação. | The prefix {ни-} turns the question word into a negative. | El prefijo {ни-} convierte la palabra interrogativa en negación.
+
+# Prefixos que mudam o sentido | Prefixes that change the meaning | Prefijos que cambian el sentido
+~ писать: описать, подписать, переписать
+@ pref
+% JHN.19.22, JHN.5.24, MAT.13.3
+<pt
+Um prefixo pode apenas dar o par perfectivo, como em {написать}. Muitas vezes ele faz mais: cria um verbo de sentido novo.
+
+## A família de {писать}
+
+{описать} é «descrever», {подписать} é «assinar», {записать} é «anotar», {переписать} é «copiar, reescrever». Todos são perfectivos.
+
+## O novo imperfectivo
+
+Um verbo de sentido novo precisa do seu próprio par. Ele costuma vir de um sufixo, como {-ыва-}: {описать}, {описывать}; {подписать}, {подписывать}; {переписать}, {переписывать}.
+
+## O que os prefixos sugerem
+
+{вы-} para fora: {выйти} «sair». {в-} para dentro: {войти} «entrar». {пере-} para o outro lado, ou de novo: {перейти} «atravessar, passar». {до-} até o fim: {дойти} «chegar até». {от-} para longe: {отойти} «afastar-se». {воз-} ou {вос-} para cima: {воскреснуть} «ressuscitar».
+
+São pistas, não regras fixas: o sentido exato se confirma no dicionário. Mesmo assim, elas ajudam a adivinhar um verbo novo na leitura.
+>
+<en
+A prefix may simply give the perfective partner, as in {написать}. Often it does more: it creates a verb with a new meaning.
+
+## The family of {писать}
+
+{описать} is "to describe", {подписать} is "to sign", {записать} is "to note down", {переписать} is "to copy, rewrite". All are perfective.
+
+## The new imperfective
+
+A verb with a new meaning needs its own partner. It usually comes from a suffix such as {-ыва-}: {описать}, {описывать}; {подписать}, {подписывать}; {переписать}, {переписывать}.
+
+## What the prefixes suggest
+
+{вы-} outwards: {выйти} "to go out". {в-} inwards: {войти} "to go in". {пере-} to the other side, or again: {перейти} "to cross, pass over". {до-} up to the end: {дойти} "to reach". {от-} away: {отойти} "to move away". {воз-} or {вос-} upwards: {воскреснуть} "to rise from the dead".
+
+These are clues, not fixed rules: the exact meaning is confirmed in the dictionary. Even so, they help you guess a new verb while reading.
+>
+<es
+Un prefijo puede dar simplemente el par perfectivo, como en {написать}. Muchas veces hace más: crea un verbo de sentido nuevo.
+
+## La familia de {писать}
+
+{описать} es «describir», {подписать} es «firmar», {записать} es «anotar», {переписать} es «copiar, reescribir». Todos son perfectivos.
+
+## El nuevo imperfectivo
+
+Un verbo de sentido nuevo necesita su propio par. Suele venir de un sufijo, como {-ыва-}: {описать}, {описывать}; {подписать}, {подписывать}; {переписать}, {переписывать}.
+
+## Lo que sugieren los prefijos
+
+{вы-} hacia fuera: {выйти} «salir». {в-} hacia dentro: {войти} «entrar». {пере-} hacia el otro lado, o de nuevo: {перейти} «cruzar, pasar». {до-} hasta el final: {дойти} «llegar hasta». {от-} hacia lejos: {отойти} «apartarse». {воз-} o {вос-} hacia arriba: {воскреснуть} «resucitar».
+
+Son pistas, no reglas fijas: el sentido exacto se confirma en el diccionario. Aun así, ayudan a adivinar un verbo nuevo en la lectura.
+>
+v описать: descrever | to describe | describir
+v подписать: assinar | to sign | firmar
+v записать: anotar | to note down | anotar
+v переписать: copiar, reescrever | to copy, rewrite | copiar, reescribir
+v перейти: atravessar, passar | to cross, pass over | cruzar, pasar
+v дойти: chegar até | to reach | llegar hasta
+v отойти: afastar-se | to move away | apartarse
+v сеятель: semeador | sower | sembrador
+v сеять: semear | to sow | sembrar
+r Prefixo num verbo simples: em geral, verbo perfectivo. | A prefix on a simple verb: as a rule, a perfective verb. | Prefijo en un verbo simple: por lo general, verbo perfectivo.
+r Sentido novo, par novo: {описать}, {описывать}. | New meaning, new partner: {описать}, {описывать}. | Sentido nuevo, par nuevo: {описать}, {описывать}.
+r {в-} dentro, {вы-} fora, {пере-} através, {от-} longe. | {в-} in, {вы-} out, {пере-} across, {от-} away. | {в-} dentro, {вы-} fuera, {пере-} a través, {от-} lejos.
+n A família de {идти} | The family of {идти} | La familia de {идти} :: Aqui o par imperfectivo não usa {-ыва-}, e sim {-ходить}: {войти}, {входить}; {перейти}, {переходить}. | Here the imperfective partner does not use {-ыва-} but {-ходить}: {войти}, {входить}; {перейти}, {переходить}. | Aquí el par imperfectivo no usa {-ыва-}, sino {-ходить}: {войти}, {входить}; {перейти}, {переходить}.
+x что я написал, то написал [JHN.19.22] :: chto ya napisal, to napisal :: O que escrevi, escrevi. | What I have written, I have written. | Lo que he escrito, he escrito.
+x перешел от смерти в жизнь [JHN.5.24] :: pereshel ot smerti v zhizn’ :: Passou da morte para a vida. | He has passed from death into life. | Ha pasado de la muerte a la vida.
+x вот, вышел сеятель сеять [MAT.13.3] :: vot, vɨshel seyatel’ seyat’ :: Eis que o semeador saiu a semear. | Behold, the sower went out to sow. | He aquí, el sembrador salió a sembrar.
+t A família de писать | The family of писать | La familia de писать
+h Perfectivo | Perfective | Perfectivo || Imperfectivo | Imperfective | Imperfectivo || Sentido | Meaning | Sentido
+- написать || писать || escrever | to write | escribir
+- описать || описывать || descrever | to describe | describir
+- подписать || подписывать || assinar | to sign | firmar
+- записать || записывать || anotar | to note down | anotar
+- переписать || переписывать || copiar, reescrever | to copy, rewrite | copiar, reescribir
+? {описывать} é: | {описывать} is: | {описывать} es: :: o imperfectivo de {описать} | the imperfective of {описать} | el imperfectivo de {описать} ;; o perfectivo de {писать} | the perfective of {писать} | el perfectivo de {писать} ;; o passado de {описать} | the past of {описать} | el pasado de {описать} :: O sufixo {-ыва-} forma o par imperfectivo de um verbo com prefixo. | The suffix {-ыва-} makes the imperfective partner of a verb with a prefix. | El sufijo {-ыва-} forma el par imperfectivo de un verbo con prefijo.
+_ Complete com o perfectivo «assinar»: «Он хочет ___ письмо» («Ele quer assinar a carta»). | Fill in with the perfective "to sign": "Он хочет ___ письмо" ("He wants to sign the letter"). | Completa con el perfectivo «firmar»: «Он хочет ___ письмо» («Él quiere firmar la carta»). :: подписать :: Infinitivo da família de {писать}. | Infinitive from the family of {писать}. | Infinitivo de la familia de {писать}. :: {под-} é «debaixo»: quem assina escreve embaixo. | {под-} is "under": whoever signs writes underneath. | {под-} es «debajo»: quien firma escribe abajo.
+? Em {перейти}, o prefixo sugere: | In {перейти}, the prefix suggests: | En {перейти}, el prefijo sugiere: :: passar para o outro lado | going over to the other side | pasar al otro lado ;; sair de dentro | coming out from inside | salir de dentro ;; subir | going up | subir :: {пере-} indica travessia. A saída é {вы-}. | {пере-} indicates crossing. Going out is {вы-}. | {пере-} indica travesía. La salida es {вы-}.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: описать = descrever | to describe | describir ;; записать = anotar | to note down | anotar ;; переписать = copiar | to copy | copiar ;; подписать = assinar | to sign | firmar :: A raiz é a mesma; o prefixo traz o sentido novo. | The root is the same; the prefix brings the new meaning. | La raíz es la misma; el prefijo trae el sentido nuevo.
+
+# Particípios e gerúndios | Participles and gerunds | Participios y gerundios
+~ верующий, сказанный, говоря, сказав
+@ pref
+% JHN.5.24, MAT.4.4, MAT.26.75, JHN.20.22
+<pt
+O particípio é um verbo em forma de adjetivo. O gerúndio é um verbo em forma de advérbio. A Bíblia Sinodal usa muito os dois.
+
+## Quem faz
+
+O particípio ativo do presente tem {-щий}: {читающий} «que lê», {верующий} «que crê». O do passado tem {-вший}: {читавший} «que lia». Mudam como adjetivos e equivalem a {который}: {верующий} é {который верует}.
+
+## O que foi feito
+
+O particípio passivo do passado tem {-нный} ou {-тый}: {сказанный} «dito», {написанный} «escrito», {взятый} «tomado». Quem fez a ação vai no instrumental: {слово, сказанное Иисусом} «a palavra dita por Jesus».
+
+A forma curta tem um só {н} e serve de predicado: {написано} «está escrito».
+
+## O gerúndio
+
+A sua forma não muda e fala de outra ação do mesmo sujeito. O imperfectivo, em {-я} ou {-а}, é simultâneo: {говоря} «dizendo». O perfectivo, em {-в}, em geral é anterior: {сказав} «tendo dito».
+>
+<en
+A participle is a verb in the form of an adjective. A gerund, in Russian grammar, is a verb in the form of an adverb. The Synodal Bible uses both a great deal.
+
+## The one who does
+
+The present active participle has {-щий}: {читающий} "who reads", {верующий} "who believes". The past one has {-вший}: {читавший} "who was reading". They change like adjectives and are equal to {который}: {верующий} is {который верует}.
+
+## What was done
+
+The past passive participle has {-нный} or {-тый}: {сказанный} "said", {написанный} "written", {взятый} "taken". The doer goes in the instrumental: {слово, сказанное Иисусом} "the word said by Jesus".
+
+The short form has a single {н} and serves as a predicate: {написано} "it is written".
+
+## The gerund
+
+Its form does not change, and it tells of another action of the same subject. The imperfective one, in {-я} or {-а}, is simultaneous: {говоря} "saying". The perfective one, in {-в}, is generally earlier: {сказав} "having said".
+>
+<es
+El participio es un verbo en forma de adjetivo. El gerundio es un verbo en forma de adverbio. La Biblia Sinodal usa mucho los dos.
+
+## Quien hace
+
+El participio activo de presente tiene {-щий}: {читающий} «que lee», {верующий} «que cree». El de pasado tiene {-вший}: {читавший} «que leía». Cambian como adjetivos y equivalen a {который}: {верующий} es {который верует}.
+
+## Lo que se hizo
+
+El participio pasivo de pasado tiene {-нный} o {-тый}: {сказанный} «dicho», {написанный} «escrito», {взятый} «tomado». Quien hizo la acción va en instrumental: {слово, сказанное Иисусом} «la palabra dicha por Jesús».
+
+La forma corta tiene una sola {н} y sirve de predicado: {написано} «está escrito».
+
+## El gerundio
+
+Su forma no cambia y habla de otra acción del mismo sujeto. El imperfectivo, en {-я} o {-а}, es simultáneo: {говоря} «diciendo». El perfectivo, en {-в}, en general es anterior: {сказав} «habiendo dicho».
+>
+v верующий=веровать: que crê; fiel | who believes; believer | que cree; creyente
+v веровать: crer, ter fé | to believe, have faith | creer, tener fe
+v слушающий=слушать: que escuta | who listens | que escucha
+v сказанный=сказать: dito | said | dicho
+v написано=написать: está escrito | it is written | está escrito
+v говоря=говорить: dizendo | saying | diciendo
+v сказав=сказать: tendo dito | having said | habiendo dicho
+v вспомнить: lembrar-se | to remember | recordar
+v вечный: eterno | eternal | eterno
+v дунуть: soprar | to breathe, blow | soplar
+r {-щий}: quem faz. {-вший}: quem fazia ou fez. {-нный}, {-тый}: o que foi feito. | {-щий}: who does. {-вший}: who was doing or did. {-нный}, {-тый}: what was done. | {-щий}: quien hace. {-вший}: quien hacía o hizo. {-нный}, {-тый}: lo que se hizo.
+r O particípio concorda com o nome em gênero, número e caso. | The participle agrees with the noun in gender, number and case. | El participio concuerda con el nombre en género, número y caso.
+r O gerúndio não muda e tem o mesmo sujeito do verbo principal. | The gerund does not change and has the same subject as the main verb. | El gerundio no cambia y tiene el mismo sujeto que el verbo principal.
+n De que verbo vem | Which verb it comes from | De qué verbo viene :: {сказанный} vem do perfectivo {сказать}, e não de {говорить}. O particípio em {-нный} costuma vir de verbos perfectivos. | {сказанный} comes from the perfective {сказать}, not from {говорить}. The participle in {-нный} usually comes from perfective verbs. | {сказанный} viene del perfectivo {сказать}, y no de {говорить}. El participio en {-нный} suele venir de verbos perfectivos.
+x слушающий слово Мое и верующий в Пославшего Меня имеет жизнь вечную [JHN.5.24] :: slushayushchiy slovo Moye i veruyushchiy v Poslavshego Menya imeyet zhizn’ vechnuyu :: Quem ouve a minha palavra e crê naquele que me enviou tem a vida eterna. | Whoever hears my word and believes in the one who sent me has eternal life. | El que oye mi palabra y cree en el que me envió tiene vida eterna.
+x написано: не хлебом одним будет жить человек [MAT.4.4] :: napisano: ne khlebom odnim budet zhit’ chelovek :: Está escrito: não só de pão viverá o homem. | It is written: man shall not live by bread alone. | Está escrito: no solo de pan vivirá el hombre.
+x И вспомнил Петр слово, сказанное ему Иисусом [MAT.26.75] :: I vspomnil Petr slovo, skazannoye yemu Iisusom :: E Pedro se lembrou da palavra que Jesus lhe dissera. | And Peter remembered the word said to him by Jesus. | Y Pedro recordó la palabra que Jesús le había dicho.
+x Сказав это, дунул [JHN.20.22] :: Skazav eto, dunul :: Tendo dito isto, soprou. | Having said this, he breathed. | Habiendo dicho esto, sopló.
+t As formas derivadas | The derived forms | Las formas derivadas
+h Forma | Form | Forma || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
+- ativo presente | present active | activo presente || читающий || que lê | who reads | que lee
+- ativo passado | past active | activo pasado || читавший || que lia | who was reading | que leía
+- passivo passado | past passive | pasivo pasado || прочитанный || lido | read (done) | leído
+- gerúndio imperfectivo | imperfective gerund | gerundio imperfectivo || читая || lendo | while reading | leyendo
+- gerúndio perfectivo | perfective gerund | gerundio perfectivo || прочитав || tendo lido | having read | habiendo leído
+? {человек, который читает} pode virar: | {человек, который читает} can become: | {человек, который читает} puede pasar a: :: читающий человек ;; прочитанный человек ;; читавший человек :: Ação presente feita pela pessoa: particípio ativo do presente, {-щий}. | A present action done by the person: present active participle, {-щий}. | Acción presente hecha por la persona: participio activo de presente, {-щий}.
+_ Escreva o gerúndio imperfectivo de {говорить}, «dizendo, falando»: ___ | Write the imperfective gerund of {говорить}, "saying, speaking": ___ | Escribe el gerundio imperfectivo de {говорить}, «diciendo, hablando»: ___ :: говоря :: Tire o final de {говорят} e ponha a vogal do gerúndio. | Take the ending off {говорят} and add the vowel of the gerund. | Quita el final de {говорят} y pon la vocal del gerundio. :: O imperfectivo forma o gerúndio em {-я}. | The imperfective forms its gerund in {-я}. | El imperfectivo forma el gerundio en {-я}.
+? Em {слово, сказанное Иисусом}, quem falou? | In {слово, сказанное Иисусом}, who spoke? | En {слово, сказанное Иисусом}, ¿quién habló? :: Jesus, no instrumental | Jesus, in the instrumental | Jesús, en instrumental ;; Jesus, no genitivo | Jesus, in the genitive | Jesús, en genitivo ;; outra pessoa, a Jesus | someone else, to Jesus | otra persona, a Jesús :: Com o passivo, o autor da ação vai no instrumental: {Иисусом}. | With the passive, the doer goes in the instrumental: {Иисусом}. | Con el pasivo, el autor de la acción va en instrumental: {Иисусом}.
+& Ligue a forma ao sentido. | Match the form with its meaning. | Une la forma con su sentido. :: верующий = que crê | who believes | que cree ;; написанный = escrito | written | escrito ;; говоря = dizendo | saying | diciendo ;; сказав = tendo dito | having said | habiendo dicho :: {-щий} é quem faz, {-нный} o que foi feito; {-я} acompanha e {-в} antecede. | {-щий} is who does, {-нный} what was done; {-я} goes along with and {-в} comes before. | {-щий} es quien hace, {-нный} lo que se hizo; {-я} acompaña y {-в} antecede.
+
+# Verbos em -ся | Verbs in -ся | Verbos en -ся
+~ молиться, бояться, родиться
+@ pref
+% 1TH.5.16-17, LUK.2.11, MAT.6.9
+<pt
+Muitos verbos russos levam no fim a partícula {-ся}. Ela nasceu de uma forma antiga de «a si mesmo».
+
+## A forma
+
+{-ся} vem depois de todos os outros finais. Depois de consoante é {-ся}; depois de vogal é {-сь}: {он молится} «ele ora», {я молюсь} «eu oro», {он родился} «ele nasceu», {она родилась} «ela nasceu».
+
+## Os sentidos
+
+Ação sobre si mesmo: {мыться} «lavar-se». Ação recíproca: {встречаться} «encontrar-se». Mudança que acontece ou ação sofrida: {открыть} «abrir», {открыться} «abrir-se, ser aberto».
+
+Alguns verbos só existem com {-ся}: {бояться} «temer», {надеяться} «ter esperança», {смеяться} «rir».
+
+## Sem objeto direto
+
+Um verbo em {-ся} em geral não tem objeto no acusativo. O complemento vai noutro caso ou com preposição: {бояться зла}, com genitivo; {молиться Богу} «orar a Deus», com dativo; {надеяться на Бога} «esperar em Deus», em que {на} pede acusativo.
+>
+<en
+Many Russian verbs carry the particle {-ся} at the end. It grew out of an old form of "oneself".
+
+## The form
+
+{-ся} comes after all the other endings. After a consonant it is {-ся}; after a vowel it is {-сь}: {он молится} "he prays", {я молюсь} "I pray", {он родился} "he was born", {она родилась} "she was born".
+
+## The meanings
+
+Action on oneself: {мыться} "to wash oneself". Mutual action: {встречаться} "to meet each other". A change that happens or an action undergone: {открыть} "to open something", {открыться} "to open, be opened".
+
+Some verbs exist only with {-ся}: {бояться} "to fear", {надеяться} "to hope", {смеяться} "to laugh".
+
+## No direct object
+
+A verb in {-ся} generally has no object in the accusative. What completes it goes in another case or with a preposition: {бояться зла}, with the genitive; {молиться Богу} "to pray to God", with the dative; {надеяться на Бога} "to trust in God", where {на} takes the accusative.
+>
+<es
+Muchos verbos rusos llevan al final la partícula {-ся}. Nació de una forma antigua de «a sí mismo».
+
+## La forma
+
+{-ся} va después de todos los demás finales. Tras consonante es {-ся}; tras vocal es {-сь}: {он молится} «él ora», {я молюсь} «yo oro», {он родился} «él nació», {она родилась} «ella nació».
+
+## Los sentidos
+
+Acción sobre uno mismo: {мыться} «lavarse». Acción recíproca: {встречаться} «encontrarse». Cambio que ocurre o acción sufrida: {открыть} «abrir», {открыться} «abrirse, ser abierto».
+
+Algunos verbos solo existen con {-ся}: {бояться} «temer», {надеяться} «tener esperanza», {смеяться} «reír».
+
+## Sin objeto directo
+
+Un verbo en {-ся} en general no tiene objeto en acusativo. El complemento va en otro caso o con preposición: {бояться зла}, con genitivo; {молиться Богу} «orar a Dios», con dativo; {надеяться на Бога} «confiar en Dios», donde {на} pide acusativo.
+>
+v молиться: orar | to pray | orar
+v радоваться: alegrar-se | to rejoice | alegrarse
+v родиться: nascer | to be born | nacer
+v надеяться: ter esperança, confiar | to hope, trust | tener esperanza, confiar
+v открыться: abrir-se | to open, be opened | abrirse
+v святиться: ser santificado | to be hallowed | ser santificado
+v спаситель: salvador | saviour | salvador
+v город: cidade | city, town | ciudad
+v ныне: hoje, agora (antigo) | today, now (old) | hoy, ahora (antiguo)
+v всегда: sempre | always | siempre
+r {-ся} depois de consoante, {-сь} depois de vogal; os particípios guardam {-ся} em todas as formas. | {-ся} after a consonant, {-сь} after a vowel; participles keep {-ся} in every form. | {-ся} tras consonante, {-сь} tras vocal; los participios conservan {-ся} en todas las formas.
+r Os finais do verbo ficam antes de {-ся}. | The verb endings stay before {-ся}. | Los finales del verbo quedan antes de {-ся}.
+r {молиться} pede dativo, {бояться} pede genitivo. | {молиться} takes the dative, {бояться} takes the genitive. | {молиться} pide dativo, {бояться} pide genitivo.
+n O som de {-тся} | The sound of {-тся} | El sonido de {-тся} :: {молится} «ele ora» e {молиться} «orar» diferem só no {ь} e no acento: {мо́лится}, {моли́ться}. Nos dois o final soa «tsa», com ts longo. | {молится} "he prays" and {молиться} "to pray" differ only in the {ь} and the stress: {мо́лится}, {моли́ться}. In both the ending sounds "tsa", with a long ts. | {молится} «él ora» y {молиться} «orar» difieren solo en la {ь} y en el acento: {мо́лится}, {моли́ться}. En los dos el final suena «tsa», con ts larga.
+x Всегда радуйтесь. Непрестанно молитесь. [1TH.5.16-17] :: Vsegda raduytes’. Neprestanno molites’. :: Alegrai-vos sempre. Orai sem cessar. | Rejoice always. Pray without ceasing. | Estad siempre alegres. Orad sin cesar.
+x ныне родился вам в городе Давидовом Спаситель [LUK.2.11] :: nɨne rodilsya vam v gorode Davidovom Spasitel’ :: Hoje vos nasceu na cidade de Davi um Salvador. | Today in the city of David a Saviour has been born to you. | Hoy os ha nacido en la ciudad de David un Salvador.
+x да святится имя Твое [MAT.6.9] :: da svyatitsya imya Tvoye :: Santificado seja o teu nome. | Hallowed be your name. | Santificado sea tu nombre.
+t молиться e бояться no presente | молиться and бояться in the present | молиться y бояться en presente
+h Pessoa | Person | Persona || молиться || бояться
+- я || молюсь || боюсь
+- ты || молишься || боишься
+- он, она || молится || боится
+- мы || молимся || боимся
+- вы || молитесь || боитесь
+- они || молятся || боятся
+? «Eu oro» é: | "I pray" is: | «Yo oro» es: :: я молюсь ;; я молюся ;; я молится :: {молю} termina em vogal, por isso {-сь}. {молится} é «ele ora». | {молю} ends in a vowel, so {-сь}. {молится} is "he prays". | {молю} termina en vocal, por eso {-сь}. {молится} es «él ora».
+_ Complete com {родиться} no passado: «Она ___ в городе» («Ela nasceu na cidade»). | Fill in with {родиться} in the past: "Она ___ в городе" ("She was born in the city"). | Completa con {родиться} en pasado: «Она ___ в городе» («Ella nació en la ciudad»). :: родилась :: Feminino, e o final é uma vogal. | Feminine, and the ending is a vowel. | Femenino, y el final es una vocal. :: Passado feminino {-ла} mais {-сь} depois de vogal. | Feminine past {-ла} plus {-сь} after a vowel. | Pasado femenino {-ла} más {-сь} tras vocal.
+? Qual complemento está certo? | Which complement is right? | ¿Qué complemento es correcto? :: молиться Богу ;; молиться Бога ;; молиться Богом :: {молиться} pede o dativo, a pessoa a quem se ora. | {молиться} takes the dative, the one to whom one prays. | {молиться} pide el dativo, aquel a quien se ora.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: бояться = temer | to fear | temer ;; радоваться = alegrar-se | to rejoice | alegrarse ;; надеяться = ter esperança | to hope | tener esperanza ;; родиться = nascer | to be born | nacer :: Todos levam {-ся}, mesmo quando a tradução não tem «se». | All carry {-ся}, even when the translation has no "oneself". | Todos llevan {-ся}, aunque la traducción no tenga «se».
+
+# As preposições e seus casos | Prepositions and their cases | Las preposiciones y sus casos
+~ из дома, с горы, над водою, за нас
+@ sint
+% JHN.16.28, GEN.1.2, ROM.8.31, 1CO.15.3
+<pt
+Cada preposição pede um caso, e algumas mudam de sentido conforme o caso.
+
+## Onde, para onde, de onde
+
+As preposições andam em trios. Dentro: {в доме} «na casa», {в дом} «para a casa», {из дома} «da casa». Em cima: {на горе} «no monte», {на гору} «para o monte», {с горы} «do monte». Junto de alguém: {у отца} «na casa do pai», {к отцу} «até o pai», {от отца} «da parte do pai».
+
+O {с} que quer dizer «de cima de» pede genitivo; o que quer dizer «com» pede instrumental.
+
+## Posição
+
+{над} «sobre, acima de», {под} «debaixo de», {перед} «diante de» e {между} «entre» pedem o instrumental: {над водой} «acima da água».
+
+## {за}
+
+Com instrumental, {за} é «atrás de»: {за домом} «atrás da casa». Com acusativo, pode ser «por, em favor de»: {за нас} «por nós».
+
+## Outras úteis
+
+Genitivo: {для} «para o bem de», {после} «depois de», {против} «contra». Dativo: {по} «segundo, por». Acusativo: {про} «sobre, acerca de», mais da fala do dia a dia. Prepositivo: {при} «junto de, no tempo de».
+>
+<en
+Each preposition takes a case, and some change their meaning with the case.
+
+## Where, where to, where from
+
+Prepositions go in threes. Inside: {в доме} "in the house", {в дом} "into the house", {из дома} "out of the house". On top: {на горе} "on the mountain", {на гору} "onto the mountain", {с горы} "down from the mountain". With someone: {у отца} "at the father's", {к отцу} "to the father", {от отца} "from the father".
+
+The {с} that means "off, down from" takes the genitive; the one that means "with" takes the instrumental.
+
+## Position
+
+{над} "over, above", {под} "under", {перед} "in front of" and {между} "between" take the instrumental: {над водой} "above the water".
+
+## {за}
+
+With the instrumental, {за} is "behind": {за домом} "behind the house". With the accusative it can be "for, in favour of": {за нас} "for us".
+
+## Other useful ones
+
+Genitive: {для} "for the good of", {после} "after", {против} "against". Dative: {по} "according to, along". Accusative: {про} "about", more at home in everyday speech. Prepositional: {при} "by, in the time of".
+>
+<es
+Cada preposición pide un caso, y algunas cambian de sentido según el caso.
+
+## Dónde, adónde, de dónde
+
+Las preposiciones van en tríos. Dentro: {в доме} «en la casa», {в дом} «a la casa», {из дома} «de la casa». Encima: {на горе} «en el monte», {на гору} «al monte», {с горы} «del monte». Junto a alguien: {у отца} «en casa del padre», {к отцу} «hasta el padre», {от отца} «de parte del padre».
+
+El {с} que quiere decir «de encima de» pide genitivo; el que quiere decir «con» pide instrumental.
+
+## Posición
+
+{над} «sobre, por encima de», {под} «debajo de», {перед} «delante de» y {между} «entre» piden el instrumental: {над водой} «por encima del agua».
+
+## {за}
+
+Con instrumental, {за} es «detrás de»: {за домом} «detrás de la casa». Con acusativo puede ser «por, a favor de»: {за нас} «por nosotros».
+
+## Otras útiles
+
+Genitivo: {для} «para el bien de», {после} «después de», {против} «contra». Dativo: {по} «según, por». Acusativo: {про} «sobre, acerca de», más propio del habla diaria. Prepositivo: {при} «junto a, en tiempos de».
+>
+v из: de dentro de | out of, from | de dentro de
+v до: até | until, up to | hasta
+v для: para, em favor de | for | para, en favor de
+v после: depois de | after | después de
+v против: contra | against | contra
+v над: acima de | over, above | por encima de
+v под: debaixo de | under | debajo de
+v за: atrás de; por | behind; for | detrás de; por
+v по: segundo, por | according to, along | según, por
+v про: sobre, acerca de | about | sobre, acerca de
+v гора: monte | mountain, hill | monte
+v грех: pecado | sin | pecado
+r Trios: {в}, {в}, {из}; {на}, {на}, {с}; {у}, {к}, {от}. | Threes: {в}, {в}, {из}; {на}, {на}, {с}; {у}, {к}, {от}. | Tríos: {в}, {в}, {из}; {на}, {на}, {с}; {у}, {к}, {от}.
+r Posição com {над}, {под}, {перед}, {между}: instrumental. | Position with {над}, {под}, {перед}, {между}: instrumental. | Posición con {над}, {под}, {перед}, {между}: instrumental.
+r {за} + instrumental: «atrás de». {за} + acusativo: «por». | {за} + instrumental: "behind". {за} + accusative: "for". | {за} + instrumental: «detrás de». {за} + acusativo: «por».
+n «Sobre» de dois modos | Two ways to say "about" | «Sobre» de dos modos :: {о Боге} e {про Бога} querem dizer quase o mesmo. O caso é diferente: prepositivo depois de {о}, acusativo depois de {про}. | {о Боге} and {про Бога} mean almost the same. The case differs: prepositional after {о}, accusative after {про}. | {о Боге} y {про Бога} quieren decir casi lo mismo. El caso es distinto: prepositivo tras {о}, acusativo tras {про}.
+x Я исшел от Отца и пришел в мир [JHN.16.28] :: Ya isshel ot Ottsa i prishel v mir :: Saí do Pai e vim ao mundo. | I came forth from the Father and came into the world. | Salí del Padre y vine al mundo.
+x Дух Божий носился над водою [GEN.1.2] :: Dukh Bozhiy nosilsya nad vodoyu :: O Espírito de Deus pairava sobre a água. | The Spirit of God was hovering over the water. | El Espíritu de Dios se movía sobre el agua.
+x Если Бог за нас, кто против нас? [ROM.8.31] :: Yesli Bog za nas, kto protiv nas? :: Se Deus é por nós, quem é contra nós? | If God is for us, who is against us? | Si Dios está por nosotros, ¿quién está contra nosotros?
+x Христос умер за грехи наши [1CO.15.3] :: Khristos umer za grekhi nashi :: Cristo morreu pelos nossos pecados. | Christ died for our sins. | Cristo murió por nuestros pecados.
+t Onde, para onde, de onde | Where, where to, where from | Dónde, adónde, de dónde
+h Relação | Relation | Relación || Onde? | Where? | ¿Dónde? || Para onde? | Where to? | ¿Adónde? || De onde? | Where from? | ¿De dónde?
+- dentro | inside | dentro || в доме || в дом || из дома
+- em cima | on top | encima || на горе || на гору || с горы
+- junto de alguém | with someone | junto a alguien || у отца || к отцу || от отца
+? «Ele desceu do monte» se diz «Он сошёл ___». | "He came down from the mountain" is "Он сошёл ___". | «Él bajó del monte» se dice «Он сошёл ___». :: с горы ;; из горы ;; на гору :: O par de {на} para a origem é {с} com genitivo. {из горы} seria «de dentro do monte». | The partner of {на} for origin is {с} with the genitive. {из горы} would be "from inside the mountain". | El par de {на} para el origen es {с} con genitivo. {из горы} sería «de dentro del monte».
+_ Complete com {дом}: «Он вышел из ___» («Ele saiu da casa»). | Fill in with {дом}: "Он вышел из ___" ("He went out of the house"). | Completa con {дом}: «Он вышел из ___» («Él salió de la casa»). :: дома ;; дому :: {из} pede o genitivo. | {из} takes the genitive. | {из} pide el genitivo. :: O genitivo masculino termina em {-а}: {из дома}. Existe também uma variante mais rara, {из дому}. | The masculine genitive ends in {-а}: {из дома}. There is also a rarer variant, {из дому}. | El genitivo masculino termina en {-а}: {из дома}. Existe también una variante más rara, {из дому}.
+? {за домом} quer dizer: | {за домом} means: | {за домом} quiere decir: :: atrás da casa | behind the house | detrás de la casa ;; em favor da casa | in favour of the house | a favor de la casa ;; dentro da casa | inside the house | dentro de la casa :: {домом} é instrumental: com ele, {за} indica posição. | {домом} is instrumental: with it, {за} shows position. | {домом} es instrumental: con él, {за} indica posición.
+& Ligue a preposição ao caso. | Match the preposition with its case. | Une la preposición con su caso. :: для = genitivo | genitive | genitivo ;; к = dativo | dative | dativo ;; про = acusativo | accusative | acusativo ;; над = instrumental :: Guarde cada preposição com um exemplo: {для нас}, {к отцу}, {про Бога}, {над водой}. | Keep each preposition with an example: {для нас}, {к отцу}, {про Бога}, {над водой}. | Guarda cada preposición con un ejemplo: {для нас}, {к отцу}, {про Бога}, {над водой}.
+
+# A ordem das palavras | Word order | El orden de las palabras
+~ Книга на столе. На столе книга.
+@ sint
+% GEN.1.1, JHN.1.1, JHN.1.18
+<pt
+Como o caso já mostra quem faz o quê, a ordem fica livre para outra tarefa: separar o conhecido do novo.
+
+## O novo vai para o fim
+
+Numa frase neutra, começa-se pelo que já se sabe e termina-se com a notícia. {Брат читает книгу} responde a «o que o irmão lê?». {Книгу читает брат} responde a «quem lê o livro?». O sentido básico é o mesmo; muda o que se destaca.
+
+## A ordem faz o papel do artigo
+
+{Книга на столе} «O livro está na mesa»: fala-se de um livro conhecido. {На столе книга} «Na mesa há um livro»: o livro é a novidade.
+
+## Quando algo aparece
+
+Para apresentar um fato novo, o verbo costuma vir antes do sujeito: {Пришёл отец} «Chegou o pai».
+
+## Fora do lugar comum
+
+Pôr o objeto no começo pode dar relevo: {Бога не видел никто никогда}. {Бога} abre a frase como tema, e o peso cai em {никто никогда} «ninguém, nunca». Para achar o sujeito, procure o nominativo, e não a primeira palavra.
+>
+<en
+Since the case already shows who does what, the order is free for another job: separating the known from the new.
+
+## The new goes to the end
+
+In a neutral sentence you begin with what is known and end with the news. {Брат читает книгу} answers "what is the brother reading?". {Книгу читает брат} answers "who is reading the book?". The basic meaning is the same; what stands out changes.
+
+## Order does the work of the article
+
+{Книга на столе} "The book is on the table": a known book is meant. {На столе книга} "There is a book on the table": the book is the news.
+
+## When something appears
+
+To present a new fact, the verb often comes before the subject: {Пришёл отец} "Father has come".
+
+## Out of the usual place
+
+Putting the object at the beginning can give it relief: {Бога не видел никто никогда}. {Бога} opens the sentence as its topic, and the weight falls on {никто никогда} "no one, ever". To find the subject, look for the nominative, not for the first word.
+>
+<es
+Como el caso ya muestra quién hace qué, el orden queda libre para otra tarea: separar lo conocido de lo nuevo.
+
+## Lo nuevo va al final
+
+En una frase neutra se empieza por lo que ya se sabe y se termina con la noticia. {Брат читает книгу} responde a «¿qué lee el hermano?». {Книгу читает брат} responde a «¿quién lee el libro?». El sentido básico es el mismo; cambia lo que se destaca.
+
+## El orden hace el papel del artículo
+
+{Книга на столе} «El libro está en la mesa»: se habla de un libro conocido. {На столе книга} «En la mesa hay un libro»: el libro es la novedad.
+
+## Cuando algo aparece
+
+Para presentar un hecho nuevo, el verbo suele ir antes del sujeto: {Пришёл отец} «Llegó el padre».
+
+## Fuera del lugar habitual
+
+Poner el objeto al comienzo puede darle relieve: {Бога не видел никто никогда}. {Бога} abre la frase como tema, y el peso cae en {никто никогда} «nadie, nunca». Para hallar el sujeto, busca el nominativo, y no la primera palabra.
+>
+v стол: mesa | table | mesa
+v начало: princípio, começo | beginning | principio, comienzo
+v сотворить: criar | to create | crear
+v вечер: tarde, anoitecer | evening | tarde, anochecer
+v утро: manhã | morning | mañana
+v вопрос: pergunta | question | pregunta
+v ответ: resposta | answer | respuesta
+v тьма: trevas | darkness | tinieblas
+v порядок: ordem | order | orden
+v потом: depois | then, afterwards | después
+r Conhecido primeiro, novidade no fim. | The known first, the news at the end. | Lo conocido primero, la novedad al final.
+r O sujeito é o nominativo, esteja onde estiver. | The subject is the nominative, wherever it stands. | El sujeto es el nominativo, esté donde esté.
+r Fato novo que surge: verbo antes do sujeito. | A new fact that arises: verb before the subject. | Hecho nuevo que surge: verbo antes del sujeto.
+n A voz também decide | The voice decides too | La voz también decide :: Na fala, uma palavra dita com mais força pode ser a novidade em qualquer lugar. A regra do fim vale para a frase dita em tom neutro. | In speech, a word said with more force can be the news anywhere. The rule of the end holds for a sentence said in a neutral tone. | En el habla, una palabra dicha con más fuerza puede ser la novedad en cualquier lugar. La regla del final vale para la frase dicha en tono neutro.
+x В начале сотворил Бог небо и землю. [GEN.1.1] :: V nachale sotvoril Bog nebo i zemlyu. :: No princípio Deus criou o céu e a terra. | In the beginning God created heaven and earth. | En el principio Dios creó el cielo y la tierra.
+x В начале было Слово [JHN.1.1] :: V nachale bɨlo Slovo :: No princípio era a Palavra. | In the beginning was the Word. | En el principio era la Palabra.
+x Бога не видел никто никогда [JHN.1.18] :: Boga ne videl nikto nikogda :: Ninguém jamais viu a Deus. | No one has ever seen God. | A Dios nadie lo ha visto jamás.
+t A mesma ação, três perguntas | The same action, three questions | La misma acción, tres preguntas
+h Pergunta | Question | Pregunta || Resposta | Answer | Respuesta
+- O que o irmão lê? | What is the brother reading? | ¿Qué lee el hermano? || Брат читает книгу.
+- Quem lê o livro? | Who is reading the book? | ¿Quién lee el libro? || Книгу читает брат.
+- O que o irmão faz com o livro? | What is the brother doing with the book? | ¿Qué hace el hermano con el libro? || Брат книгу читает.
+? {Сестру любит брат}: quem ama? | {Сестру любит брат}: who loves? | {Сестру любит брат}: ¿quién ama? :: o irmão | the brother | el hermano ;; a irmã | the sister | la hermana ;; os dois, um ao outro | both, each other | los dos, el uno al otro :: {брат} está no nominativo, e {сестру} no acusativo, mesmo vindo primeiro. | {брат} is in the nominative, and {сестру} in the accusative, though it comes first. | {брат} está en nominativo, y {сестру} en acusativo, aunque vaya primero.
+_ Responda a «quem lê a carta?» com a palavra russa para «irmã»: «Письмо читает ___». | Answer "who is reading the letter?" with the Russian word for "sister": "Письмо читает ___". | Responde a «¿quién lee la carta?» con la palabra rusa para «hermana»: «Письмо читает ___». :: сестра :: Quem lê é o sujeito. Em que caso ele fica? | The reader is the subject. Which case is it in? | Quien lee es el sujeto. ¿En qué caso va? :: O sujeito fica no nominativo, também no fim da frase. | The subject stays in the nominative, at the end of the sentence too. | El sujeto queda en nominativo, también al final de la frase.
+? «Na mesa há um livro» (novidade: o livro) é: | "There is a book on the table" (news: the book) is: | «En la mesa hay un libro» (novedad: el libro) es: :: На столе книга. ;; Книга на столе. ;; Книга на стол. :: O que é novo fica no fim. {Книга на столе} fala de um livro já conhecido. | What is new stays at the end. {Книга на столе} speaks of a book already known. | Lo nuevo queda al final. {Книга на столе} habla de un libro ya conocido.
+& Ligue a frase à pergunta que ela responde. | Match the sentence with the question it answers. | Une la frase con la pregunta a la que responde. :: Отец пришёл вчера. = Quando o pai veio? | When did father come? | ¿Cuándo vino el padre? ;; Вчера пришёл отец. = Quem veio ontem? | Who came yesterday? | ¿Quién vino ayer? ;; Отец читает письмо. = O que o pai lê? | What is father reading? | ¿Qué lee el padre? ;; Письмо читает отец. = Quem lê a carta? | Who is reading the letter? | ¿Quién lee la carta? :: Olhe a última palavra: ela traz a resposta. | Look at the last word: it carries the answer. | Mira la última palabra: ella trae la respuesta.
+
+# A língua da Bíblia Sinodal | The language of the Synodal Bible | La lengua de la Biblia Sinodal
+~ Отче, плотию, ибо, глас
+@ sint
+% JHN.1.14, MAT.6.9, MAT.3.17
+<pt
+A tradução Sinodal, publicada completa em 1876, é a Bíblia russa mais conhecida. A sua língua guarda formas do eslavo eclesiástico, a antiga língua da igreja.
+
+## Um caso a mais
+
+Para chamar alguém, ela usa às vezes o vocativo, que o russo comum perdeu: {Отче} «Pai!», {Господи} «Senhor!», {Боже} «Deus!». {Господи} e {Боже} continuam vivos na oração e em exclamações.
+
+## Finais longos
+
+O instrumental feminino pode ter {-ою}, {-ею} ou {-ию}: {водою}, {душею}, {плотию}. Hoje se escreve {водой}, {душой}, {плотью}.
+
+## Palavras solenes
+
+{ибо} é «porque», {дабы} é «para que», {сей} é «este», {ныне} é «agora, hoje». Algumas palavras têm forma mais curta que a comum: {глас} por {голос} «voz», {чрез} por {через}, {пред} por {перед}.
+
+## Traduções de hoje
+
+As traduções modernas trocam essas formas pelas atuais e às vezes explicam o sentido. Onde a Sinodal diz {Слово стало плотию} «a Palavra se tornou carne», uma tradução recente diz que Aquele que é a Palavra {стал человеком} «se tornou homem».
+>
+<en
+The Synodal translation, published in full in 1876, is the best-known Russian Bible. Its language keeps forms from Church Slavonic, the old language of the church.
+
+## One more case
+
+To call someone, it sometimes uses the vocative, which ordinary Russian lost: {Отче} "Father!", {Господи} "Lord!", {Боже} "God!". {Господи} and {Боже} are still alive in prayer and in exclamations.
+
+## Long endings
+
+The feminine instrumental may have {-ою}, {-ею} or {-ию}: {водою}, {душею}, {плотию}. Today one writes {водой}, {душой}, {плотью}.
+
+## Solemn words
+
+{ибо} is "for, because", {дабы} is "so that", {сей} is "this", {ныне} is "now, today". Some words have a shorter form than the common one: {глас} for {голос} "voice", {чрез} for {через}, {пред} for {перед}.
+
+## Translations of today
+
+Modern translations replace these forms with current ones and sometimes explain the meaning. Where the Synodal says {Слово стало плотию} "the Word became flesh", a recent translation says that the One who is the Word {стал человеком} "became a man".
+>
+<es
+La traducción Sinodal, publicada completa en 1876, es la Biblia rusa más conocida. Su lengua guarda formas del eslavo eclesiástico, la antigua lengua de la iglesia.
+
+## Un caso más
+
+Para llamar a alguien usa a veces el vocativo, que el ruso común perdió: {Отче} «¡Padre!», {Господи} «¡Señor!», {Боже} «¡Dios!». {Господи} y {Боже} siguen vivos en la oración y en exclamaciones.
+
+## Finales largos
+
+El instrumental femenino puede tener {-ою}, {-ею} o {-ию}: {водою}, {душею}, {плотию}. Hoy se escribe {водой}, {душой}, {плотью}.
+
+## Palabras solemnes
+
+{ибо} es «porque», {дабы} es «para que», {сей} es «este», {ныне} es «ahora, hoy». Algunas palabras tienen una forma más corta que la común: {глас} por {голос} «voz», {чрез} por {через}, {пред} por {перед}.
+
+## Traducciones de hoy
+
+Las traducciones modernas cambian esas formas por las actuales y a veces explican el sentido. Donde la Sinodal dice {Слово стало плотию} «la Palabra se hizo carne», una traducción reciente dice que Aquel que es la Palabra {стал человеком} «se hizo hombre».
+>
+v ибо: porque (solene) | for, because (solemn) | porque (solemne)
+v дабы: para que (solene) | so that (solemn) | para que (solemne)
+v сей: este (antigo) | this (old) | este (antiguo)
+v глас: voz (solene) | voice (solemn) | voz (solemne)
+v голос: voz | voice | voz
+v плоть: carne | flesh | carne
+v стать: tornar-se | to become | hacerse, llegar a ser
+v потому что: porque | because | porque
+v чрез: através de (solene) | through (solemn) | a través de (solemne)
+v возлюбленный: amado | beloved | amado
+r Vocativo antigo: {Отче}, {Господи}, {Боже}. | Old vocative: {Отче}, {Господи}, {Боже}. | Vocativo antiguo: {Отче}, {Господи}, {Боже}.
+r {-ою}, {-ею}, {-ию} no instrumental feminino equivalem a {-ой}, {-ей}, {-ью}. | {-ою}, {-ею}, {-ию} in the feminine instrumental equal {-ой}, {-ей}, {-ью}. | {-ою}, {-ею}, {-ию} en el instrumental femenino equivalen a {-ой}, {-ей}, {-ью}.
+r {ибо} é {потому что}; {дабы} é {чтобы}; {сей} é {этот}. | {ибо} is {потому что}; {дабы} is {чтобы}; {сей} is {этот}. | {ибо} es {потому что}; {дабы} es {чтобы}; {сей} es {этот}.
+n {стать} e {быть} | {стать} and {быть} | {стать} y {быть} :: Na Sinodal, João 1:1 diz {было} «era», e João 1:14 diz {стало} «tornou-se». A troca de verbo marca a passagem de um estado a um acontecimento. | In the Synodal, John 1:1 says {было} "was", and John 1:14 says {стало} "became". The change of verb marks the move from a state to an event. | En la Sinodal, Juan 1:1 dice {было} «era», y Juan 1:14 dice {стало} «se hizo». El cambio de verbo marca el paso de un estado a un acontecimiento.
+x И Слово стало плотию [JHN.1.14] :: I Slovo stalo plotiyu :: E a Palavra se tornou carne. | And the Word became flesh. | Y la Palabra se hizo carne.
+x Отче наш, сущий на небесах! [MAT.6.9] :: Otche nash, sushchiy na nebesakh! :: Pai nosso, que estás nos céus! | Our Father, who are in heaven! | ¡Padre nuestro, que estás en los cielos!
+x Отец наш на Небесах! [MAT.6.9 RBS2] :: Otets nash na Nebesakh! :: Pai nosso nos céus! (tradução moderna) | Our Father in heaven! (modern translation) | ¡Padre nuestro en los cielos! (traducción moderna)
+x Сей есть Сын Мой возлюбленный [MAT.3.17] :: Sey yest’ Sɨn Moy vozlyublennɨy :: Este é o meu Filho amado. | This is my beloved Son. | Este es mi Hijo amado.
+t Da Sinodal ao russo de hoje | From the Synodal to present-day Russian | De la Sinodal al ruso de hoy
+h Sinodal | Synodal | Sinodal || Hoje | Today | Hoy || Sentido | Meaning | Sentido
+- ибо || потому что || porque | because | porque
+- дабы || чтобы || para que | so that | para que
+- сей || этот || este | this | este
+- глас || голос || voz | voice | voz
+- чрез || через || através de | through | a través de
+- пред || перед || diante de | before | delante de
+- плотию || плотью || com carne (instrumental) | flesh (instrumental) | carne (instrumental)
+? No russo de hoje, {ибо} se diz de modo comum: | In present-day Russian, the ordinary way to say {ибо} is: | En el ruso de hoy, {ибо} se dice de modo común: :: потому что ;; чтобы ;; через :: {ибо} dá a razão, como {потому что}. {чтобы} dá a finalidade. | {ибо} gives the reason, like {потому что}. {чтобы} gives the purpose. | {ибо} da la razón, como {потому что}. {чтобы} da la finalidad.
+_ Escreva o vocativo solene de {отец}: ___ | Write the solemn vocative of {отец}: ___ | Escribe el vocativo solemne de {отец}: ___ :: отче :: É a primeira palavra do Pai-Nosso. | It is the first word of the Lord's Prayer. | Es la primera palabra del Padrenuestro. :: O vocativo troca {ц} por {ч} e termina em {-е}. | The vocative changes {ц} to {ч} and ends in {-е}. | El vocativo cambia {ц} por {ч} y termina en {-е}.
+? {плотию} é: | {плотию} is: | {плотию} es: :: instrumental, forma antiga | instrumental, old form | instrumental, forma antigua ;; acusativo, forma antiga | accusative, old form | acusativo, forma antigua ;; vocativo | vocative | vocativo :: {стать} «tornar-se» pede o instrumental; hoje se diz {плотью}. | {стать} "to become" takes the instrumental; today one says {плотью}. | {стать} «hacerse» pide el instrumental; hoy se dice {плотью}.
+& Ligue a palavra solene à palavra comum. | Match the solemn word with the common one. | Une la palabra solemne con la común. :: глас = голос ;; дабы = чтобы ;; сей = этот ;; пред = перед :: Muitas formas curtas vêm do eslavo eclesiástico; as comuns são as russas. | Many short forms come from Church Slavonic; the common ones are the Russian ones. | Muchas formas cortas vienen del eslavo eclesiástico; las comunes son las rusas.
+
+# Leitura: João 1:1-5, 14 | Reading: John 1:1-5, 14 | Lectura: Juan 1:1-5, 14
+~ В начале было Слово
+@ leit
+% JHN.1.1-5, JHN.1.14
+<pt
+O começo de João usa frases curtas e palavras comuns. É um bom lugar para juntar o que já se sabe.
+
+## Versículos 1 e 2
+
+{В начале} é prepositivo de {начало}: indica o tempo. {было} é neutro porque {Слово} é neutro. {у Бога} «junto de Deus» tem genitivo depois de {у}. Em {Слово было Бог}, {Бог} está no nominativo. O versículo 2 retoma {Слово} com {Оно}.
+
+## Versículo 3
+
+{чрез Него} é acusativo, com {чрез} por {через}. {начало быть} é «começou a ser»: aqui {начало} é o passado neutro de {начать} «começar», e não o nome «princípio». Os dois se escrevem igual e diferem no acento: {нача́ло} é o nome, {на́чало} é o verbo.
+
+## Versículos 4 e 5
+
+{была} concorda com {жизнь}, feminino. {светит} «brilha» está no presente, e {не объяла} no passado perfectivo: a luz continua brilhando, e as trevas não a envolveram. {его} refere-se a {свет}.
+
+## Versículo 14
+
+{стало плотию}: {стать} com instrumental. {обитало с нами} «habitou conosco» é imperfectivo, e {нами} é instrumental depois de {с}.
+>
+<en
+The opening of John uses short sentences and common words. It is a good place to bring together what you know.
+
+## Verses 1 and 2
+
+{В начале} is the prepositional of {начало}: it gives the time. {было} is neuter because {Слово} is neuter. {у Бога} "with God" has the genitive after {у}. In {Слово было Бог}, {Бог} is in the nominative. Verse 2 picks up {Слово} with {Оно}.
+
+## Verse 3
+
+{чрез Него} is accusative, with {чрез} for {через}. {начало быть} is "began to be": here {начало} is the neuter past of {начать} "to begin", not the noun "beginning". The two are spelled alike and differ in the stress: {нача́ло} is the noun, {на́чало} is the verb.
+
+## Verses 4 and 5
+
+{была} agrees with {жизнь}, feminine. {светит} "shines" is in the present, and {не объяла} in the perfective past: the light goes on shining, and the darkness did not enclose it. {его} refers to {свет}.
+
+## Verse 14
+
+{стало плотию}: {стать} with the instrumental. {обитало с нами} "dwelt with us" is imperfective, and {нами} is instrumental after {с}.
+>
+<es
+El comienzo de Juan usa frases cortas y palabras comunes. Es un buen lugar para reunir lo que ya se sabe.
+
+## Versículos 1 y 2
+
+{В начале} es prepositivo de {начало}: indica el tiempo. {было} es neutro porque {Слово} es neutro. {у Бога} «junto a Dios» tiene genitivo tras {у}. En {Слово было Бог}, {Бог} está en nominativo. El versículo 2 retoma {Слово} con {Оно}.
+
+## Versículo 3
+
+{чрез Него} es acusativo, con {чрез} por {через}. {начало быть} es «comenzó a ser»: aquí {начало} es el pasado neutro de {начать} «comenzar», y no el nombre «principio». Los dos se escriben igual y difieren en el acento: {нача́ло} es el nombre, {на́чало} es el verbo.
+
+## Versículos 4 y 5
+
+{была} concuerda con {жизнь}, femenino. {светит} «brilla» está en presente, y {не объяла} en pasado perfectivo: la luz sigue brillando, y las tinieblas no la envolvieron. {его} se refiere a {свет}.
+
+## Versículo 14
+
+{стало плотию}: {стать} con instrumental. {обитало с нами} «habitó con nosotros» es imperfectivo, y {нами} es instrumental tras {с}.
+>
+v начать: começar | to begin | comenzar
+v светить: brilhar | to shine | brillar
+v объять: envolver | to embrace, enclose | envolver
+v обитать: habitar | to dwell | habitar
+v слава: glória | glory | gloria
+v благодать: graça | grace | gracia
+v человеков=человек: dos homens (forma antiga) | of men (old form) | de los hombres (forma antigua)
+v единородный: unigênito | only-begotten | unigénito
+r O passado concorda com o sujeito: {Слово было}, {жизнь была}. | The past agrees with the subject: {Слово было}, {жизнь была}. | El pasado concuerda con el sujeto: {Слово было}, {жизнь была}.
+r {у} + genitivo: «junto de». {чрез} + acusativo: «por meio de». | {у} + genitive: "with, by". {чрез} + accusative: "through". | {у} + genitivo: «junto a». {чрез} + acusativo: «por medio de».
+r {стать} pede instrumental: {стало плотию}. | {стать} takes the instrumental: {стало плотию}. | {стать} pide instrumental: {стало плотию}.
+n Um genitivo antigo | An old genitive | Un genitivo antiguo :: No versículo 4, {свет человеков} é «a luz dos homens»: {человеков} é um genitivo plural antigo. Hoje se diz {людей}. | In verse 4, {свет человеков} is "the light of men": {человеков} is an old genitive plural. Today one says {людей}. | En el versículo 4, {свет человеков} es «la luz de los hombres»: {человеков} es un genitivo plural antiguo. Hoy se dice {людей}.
+x В начале было Слово, и Слово было у Бога, и Слово было Бог. [JHN.1.1] :: V nachale bɨlo Slovo, i Slovo bɨlo u Boga, i Slovo bɨlo Bog. :: No princípio era a Palavra, e a Palavra estava com Deus, e a Palavra era Deus. | In the beginning was the Word, and the Word was with God, and the Word was God. | En el principio era la Palabra, y la Palabra estaba con Dios, y la Palabra era Dios.
+x В Нем была жизнь, и жизнь была свет человеков. [JHN.1.4] :: V Nem bɨla zhizn’, i zhizn’ bɨla svet chelovekov. :: Nele estava a vida, e a vida era a luz dos homens. | In him was life, and the life was the light of men. | En él estaba la vida, y la vida era la luz de los hombres.
+x И свет во тьме светит, и тьма не объяла его. [JHN.1.5] :: I svet vo t’me svetit, i t’ma ne ob”yala yego. :: E a luz brilha nas trevas, e as trevas não a envolveram. | And the light shines in the darkness, and the darkness did not enclose it. | Y la luz brilla en las tinieblas, y las tinieblas no la envolvieron.
+x И Слово стало плотию, и обитало с нами [JHN.1.14] :: I Slovo stalo plotiyu, i obitalo s nami :: E a Palavra se tornou carne e habitou conosco. | And the Word became flesh and dwelt with us. | Y la Palabra se hizo carne y habitó con nosotros.
+t Formas do texto | Forms in the text | Formas del texto
+h Texto | Text | Texto || Forma | Form | Forma || Vem de | Comes from | Viene de
+- в начале || prepositivo singular | prepositional singular | prepositivo singular || начало
+- у Бога || genitivo singular | genitive singular | genitivo singular || Бог
+- была || passado feminino | feminine past | pasado femenino || быть
+- во тьме || prepositivo singular | prepositional singular | prepositivo singular || тьма
+- светит || presente, «ele» | present, "he, it" | presente, «él» || светить
+- не объяла || passado feminino perfectivo | perfective feminine past | pasado femenino perfectivo || объять
+- с нами || instrumental plural | instrumental plural | instrumental plural || мы
+? Por que o texto diz {было Слово}, e não {был}? | Why does the text say {было Слово} and not {был}? | ¿Por qué el texto dice {было Слово}, y no {был}? :: {Слово} é neutro | {Слово} is neuter | {Слово} es neutro ;; {Слово} é plural | {Слово} is plural | {Слово} es plural ;; o verbo está no futuro | the verb is in the future | el verbo está en futuro :: O passado concorda em gênero: {-о} para o neutro. | The past agrees in gender: {-о} for the neuter. | El pasado concuerda en género: {-о} para el neutro.
+_ Complete o versículo 5 com {тьма}: «И свет во ___ светит». | Fill in verse 5 with {тьма}: "И свет во ___ светит". | Completa el versículo 5 con {тьма}: «И свет во ___ светит». :: тьме :: Lugar depois de {во}: que caso? | Place after {во}: which case? | Lugar tras {во}: ¿qué caso? :: {в} ou {во} com lugar pede o prepositivo: {-е}. | {в} or {во} for place takes the prepositional: {-е}. | {в} o {во} con lugar pide el prepositivo: {-е}.
+? Em {начало быть}, no versículo 3, {начало} é: | In {начало быть}, in verse 3, {начало} is: | En {начало быть}, en el versículo 3, {начало} es: :: o passado de {начать} | the past of {начать} | el pasado de {начать} ;; o nome «princípio» | the noun "beginning" | el nombre «principio» ;; um adjetivo curto | a short adjective | un adjetivo corto :: Vem seguido do infinitivo {быть}: «começou a ser». | It is followed by the infinitive {быть}: "began to be". | Va seguido del infinitivo {быть}: «comenzó a ser».
+& Ligue o trecho ao caso do nome ou pronome. | Match the phrase with the case of its noun or pronoun. | Une el fragmento con el caso del nombre o pronombre. :: у Бога = genitivo | genitive | genitivo ;; чрез Него = acusativo | accusative | acusativo ;; во тьме = prepositivo | prepositional | prepositivo ;; с нами = instrumental :: A preposição anuncia o caso: {у}, {чрез}, {во}, {с}. | The preposition announces the case: {у}, {чрез}, {во}, {с}. | La preposición anuncia el caso: {у}, {чрез}, {во}, {с}.
+
+# Leitura: o Pai-Nosso | Reading: the Lord's Prayer | Lectura: el Padrenuestro
+~ Отче наш, сущий на небесах
+@ leit
+% MAT.6.9-13, LUK.11.3
+<pt
+Muitos russos sabem esta oração de cor. Ela reúne o vocativo, o desejo com {да} e o imperativo.
+
+## O chamado
+
+{Отче наш} «Pai nosso» abre com o vocativo. {сущий} é «que é, que está», particípio antigo ligado a {быть}. {на небесах} é prepositivo plural de {небо}.
+
+## Três desejos
+
+{да святится имя Твое}, {да приидет Царствие Твое}, {да будет воля Твоя}: {да} mais a terceira pessoa. O sujeito vem depois do verbo. {приидет} é a forma antiga de {придёт} «virá».
+
+## Os pedidos
+
+{дай} «dá», {прости} «perdoa» e {избавь} «livra» são imperativos perfectivos: pedem um ato completo. {хлеб наш насущный} é o objeto, no acusativo. {должникам нашим} é dativo plural, porque {прощать} pede dativo da pessoa.
+
+{не введи нас в искушение} usa o perfectivo {ввести} «fazer entrar», com {в} e acusativo. {от лукавого} é genitivo: «do mal» ou «do maligno».
+
+## Mateus e Lucas
+
+Mateus diz {дай нам на сей день}, perfectivo, para hoje. Lucas diz {подавай нам на каждый день}, imperfectivo, para cada dia. O aspecto acompanha o sentido.
+>
+<en
+Many Russians know this prayer by heart. It brings together the vocative, the wish with {да} and the imperative.
+
+## The call
+
+{Отче наш} "our Father" opens with the vocative. {сущий} is "who is", an old participle linked to {быть}. {на небесах} is the prepositional plural of {небо}.
+
+## Three wishes
+
+{да святится имя Твое}, {да приидет Царствие Твое}, {да будет воля Твоя}: {да} plus the third person. The subject comes after the verb. {приидет} is the old form of {придёт} "will come".
+
+## The requests
+
+{дай} "give", {прости} "forgive" and {избавь} "deliver" are perfective imperatives: they ask for a complete act. {хлеб наш насущный} is the object, in the accusative. {должникам нашим} is dative plural, because {прощать} takes the dative of the person.
+
+{не введи нас в искушение} uses the perfective {ввести} "to lead in", with {в} and the accusative. {от лукавого} is genitive: "from evil" or "from the evil one".
+
+## Matthew and Luke
+
+Matthew says {дай нам на сей день}, perfective, for today. Luke says {подавай нам на каждый день}, imperfective, for each day. The aspect follows the meaning.
+>
+<es
+Muchos rusos saben esta oración de memoria. Reúne el vocativo, el deseo con {да} y el imperativo.
+
+## La llamada
+
+{Отче наш} «Padre nuestro» abre con el vocativo. {сущий} es «que es, que está», participio antiguo ligado a {быть}. {на небесах} es prepositivo plural de {небо}.
+
+## Tres deseos
+
+{да святится имя Твое}, {да приидет Царствие Твое}, {да будет воля Твоя}: {да} más la tercera persona. El sujeto va después del verbo. {приидет} es la forma antigua de {придёт} «vendrá».
+
+## Las peticiones
+
+{дай} «da», {прости} «perdona» y {избавь} «libra» son imperativos perfectivos: piden un acto completo. {хлеб наш насущный} es el objeto, en acusativo. {должникам нашим} es dativo plural, porque {прощать} pide dativo de la persona.
+
+{не введи нас в искушение} usa el perfectivo {ввести} «hacer entrar», con {в} y acusativo. {от лукавого} es genitivo: «del mal» o «del maligno».
+
+## Mateo y Lucas
+
+Mateo dice {дай нам на сей день}, perfectivo, para hoy. Lucas dice {подавай нам на каждый день}, imperfectivo, para cada día. El aspecto acompaña al sentido.
+>
+v сущий: que é, que está (antigo) | who is (old) | que es, que está (antiguo)
+v царствие: reino (solene) | kingdom (solemn) | reino (solemne)
+v насущный: necessário, de cada dia | daily, essential | necesario, de cada día
+v подавать: dar, fornecer (imperfectivo) | to give, provide (imperfective) | dar, proveer (imperfectivo)
+v ввести: fazer entrar, conduzir para dentro | to lead in | hacer entrar, conducir adentro
+v искушение: tentação | temptation | tentación
+v избавить: livrar | to deliver | librar
+v лукавый: astuto; o maligno | crafty; the evil one | astuto; el maligno
+v сила: força, poder | power, strength | fuerza, poder
+v царство: reino | kingdom | reino
+r {да} + terceira pessoa: desejo solene. | {да} + third person: solemn wish. | {да} + tercera persona: deseo solemne.
+r {прости нам долги}: a pessoa no dativo, a dívida no acusativo. | {прости нам долги}: the person in the dative, the debt in the accusative. | {прости нам долги}: la persona en dativo, la deuda en acusativo.
+r Pedido único, perfectivo: {дай}. Pedido que se repete, imperfectivo: {подавай}. | Single request, perfective: {дай}. Repeated request, imperfective: {подавай}. | Petición única, perfectivo: {дай}. Petición que se repite, imperfectivo: {подавай}.
+n {Не} com o perfectivo | {Не} with the perfective | El {не} con perfectivo :: A proibição comum usa o imperfectivo. Com o perfectivo, como em {не введи}, a frase soa mais como pedido para que algo não aconteça. | The ordinary prohibition uses the imperfective. With the perfective, as in {не введи}, the sentence sounds more like a plea that something may not happen. | La prohibición común usa el imperfectivo. Con el perfectivo, como en {не введи}, la frase suena más a ruego de que algo no ocurra.
+x да приидет Царствие Твое; да будет воля Твоя и на земле, как на небе [MAT.6.10] :: da priidet Tsarstviye Tvoye; da budet volya Tvoya i na zemle, kak na nebe :: Venha o teu reino; seja feita a tua vontade também na terra, como no céu. | Your kingdom come; your will be done also on earth, as in heaven. | Venga tu reino; hágase tu voluntad también en la tierra, como en el cielo.
+x хлеб наш насущный дай нам на сей день [MAT.6.11] :: khleb nash nasushchnɨy day nam na sey den’ :: O pão nosso de cada dia dá-nos hoje. | Give us this day our daily bread. | El pan nuestro de cada día dánoslo hoy.
+x хлеб наш насущный подавай нам на каждый день [LUK.11.3] :: khleb nash nasushchnɨy podavay nam na kazhdɨy den’ :: O pão nosso necessário dá-nos a cada dia. | Give us each day our daily bread. | El pan nuestro necesario dánoslo cada día.
+x не введи нас в искушение, но избавь нас от лукавого [MAT.6.13] :: ne vvedi nas v iskusheniye, no izbav’ nas ot lukavogo :: Não nos conduzas à tentação, mas livra-nos do mal. | Lead us not into temptation, but deliver us from evil. | No nos conduzcas a la tentación, mas líbranos del mal.
+t Os verbos da oração | The verbs of the prayer | Los verbos de la oración
+h Texto | Text | Texto || Verbo | Verb | Verbo || Forma | Form | Forma
+- да святится || святиться || desejo, terceira pessoa | wish, third person | deseo, tercera persona
+- да приидет || прийти || desejo, terceira pessoa | wish, third person | deseo, tercera persona
+- дай || дать || imperativo perfectivo | perfective imperative | imperativo perfectivo
+- прости || простить || imperativo perfectivo | perfective imperative | imperativo perfectivo
+- прощаем || прощать || presente, «nós» | present, "we" | presente, «nosotros»
+- избавь || избавить || imperativo perfectivo | perfective imperative | imperativo perfectivo
+? Em {да святится имя Твое}, o sujeito é: | In {да святится имя Твое}, the subject is: | En {да святится имя Твое}, el sujeto es: :: {имя Твое} ;; {да} ;; um «nós» que não aparece | an unexpressed "we" | un «nosotros» que no aparece :: {имя} está no nominativo, e o verbo concorda com ele na terceira pessoa. | {имя} is in the nominative, and the verb agrees with it in the third person. | {имя} está en nominativo, y el verbo concuerda con él en tercera persona.
+_ Complete com {мы} no dativo: «прости ___ долги наши». | Fill in with {мы} in the dative: "прости ___ долги наши". | Completa con {мы} en dativo: «прости ___ долги наши». :: нам :: A quem se perdoa a dívida? | Whose debt is forgiven? To whom? | ¿A quién se le perdona la deuda? :: {простить} leva a pessoa no dativo. | {простить} takes the person in the dative. | {простить} lleva la persona en dativo.
+? Por que Lucas usa {подавай}, e não {дай}? | Why does Luke use {подавай} and not {дай}? | ¿Por qué Lucas usa {подавай}, y no {дай}? :: o pedido vale para cada dia | the request holds for each day | la petición vale para cada día ;; o pedido fala do passado | the request speaks of the past | la petición habla del pasado ;; o pão está no genitivo | the bread is in the genitive | el pan está en genitivo :: {на каждый день} indica repetição, e a repetição pede o imperfectivo. | {на каждый день} shows repetition, and repetition calls for the imperfective. | {на каждый день} indica repetición, y la repetición pide el imperfectivo.
+& Ligue o trecho ao caso do nome. | Match the phrase with the case of its noun. | Une el fragmento con el caso del nombre. :: на небесах = prepositivo | prepositional | prepositivo ;; должникам = dativo | dative | dativo ;; в искушение = acusativo, destino | accusative, destination | acusativo, destino ;; от лукавого = genitivo | genitive | genitivo :: Os finais {-ах}, {-ам}, {-ого} e o {в} de movimento dão a resposta. | The endings {-ах}, {-ам}, {-ого} and the {в} of movement give the answer. | Los finales {-ах}, {-ам}, {-ого} y el {в} de movimiento dan la respuesta.
+
+# Leitura: o salmo do pastor | Reading: the shepherd psalm | Lectura: el salmo del pastor
+~ Господь — Пастырь мой
+@ leit
+% PSA.22.1-6
+<pt
+«O Senhor é o meu pastor» é o Salmo 23 em muitas Bíblias. Na Sinodal, que segue a numeração grega, é o Salmo 22.
+
+## Versículo 1
+
+{Господь — Пастырь мой} não tem verbo: o traço ocupa o lugar de «é». {не буду нуждаться} é futuro imperfectivo, e {ни в чем} é «em nada», com a preposição no meio.
+
+## Versículos 2 e 3
+
+{покоит}, {водит}, {подкрепляет}, {направляет} estão no presente imperfectivo: o que o pastor faz habitualmente. {водит} é o verbo de muitas idas, e não {ведёт}. {к водам тихим} é dativo plural.
+
+## Versículo 4
+
+{Если я пойду} é futuro perfectivo, «se eu for». {долиною} é instrumental antigo e indica por onde se passa. {не убоюсь зла}: o verbo de temer pede genitivo. A razão vem com {потому что Ты со мной}.
+
+## Versículos 5 e 6
+
+O texto passa ao passado perfectivo: {Ты приготовил} «preparaste», {умастил} «ungiste». {елеем} «com óleo» é instrumental. {да сопровождают} é desejo: «que me acompanhem». {я пребуду} «permanecerei» é futuro perfectivo, e {в доме Господнем} é prepositivo.
+>
+<en
+"The Lord is my shepherd" is Psalm 23 in many Bibles. In the Synodal, which follows the Greek numbering, it is Psalm 22.
+
+## Verse 1
+
+{Господь — Пастырь мой} has no verb: the dash takes the place of "is". {не буду нуждаться} is imperfective future, and {ни в чем} is "in nothing", with the preposition in the middle.
+
+## Verses 2 and 3
+
+{покоит}, {водит}, {подкрепляет}, {направляет} are in the imperfective present: what the shepherd does as a habit. {водит} is the verb of many trips, not {ведёт}. {к водам тихим} is dative plural.
+
+## Verse 4
+
+{Если я пойду} is perfective future, "if I go". {долиною} is an old instrumental and shows the way one passes through. {не убоюсь зла}: the verb of fearing takes the genitive. The reason comes with {потому что Ты со мной}.
+
+## Verses 5 and 6
+
+The text moves to the perfective past: {Ты приготовил} "you have prepared", {умастил} "you have anointed". {елеем} "with oil" is instrumental. {да сопровождают} is a wish: "may they accompany me". {я пребуду} "I will remain" is perfective future, and {в доме Господнем} is prepositional.
+>
+<es
+«El Señor es mi pastor» es el Salmo 23 en muchas Biblias. En la Sinodal, que sigue la numeración griega, es el Salmo 22.
+
+## Versículo 1
+
+{Господь — Пастырь мой} no tiene verbo: la raya ocupa el lugar de «es». {не буду нуждаться} es futuro imperfectivo, y {ни в чем} es «en nada», con la preposición en medio.
+
+## Versículos 2 y 3
+
+{покоит}, {водит}, {подкрепляет}, {направляет} están en presente imperfectivo: lo que el pastor hace habitualmente. {водит} es el verbo de muchas idas, y no {ведёт}. {к водам тихим} es dativo plural.
+
+## Versículo 4
+
+{Если я пойду} es futuro perfectivo, «si voy». {долиною} es instrumental antiguo e indica por dónde se pasa. {не убоюсь зла}: el verbo de temer pide genitivo. La razón viene con {потому что Ты со мной}.
+
+## Versículos 5 y 6
+
+El texto pasa al pasado perfectivo: {Ты приготовил} «preparaste», {умастил} «ungiste». {елеем} «con aceite» es instrumental. {да сопровождают} es deseo: «que me acompañen». {я пребуду} «permaneceré» es futuro perfectivo, y {в доме Господнем} es prepositivo.
+>
+v тихий: quieto, tranquilo | quiet | quieto, tranquilo
+v долина: vale | valley | valle
+v тень: sombra | shadow | sombra
+v убояться: temer (perfectivo) | to fear (perfective) | temer (perfectivo)
+v посох: cajado | staff | cayado
+v трапеза: mesa, refeição | table, meal | mesa, comida
+v чаша: cálice, taça | cup | copa
+v елей: óleo (para ungir) | oil (for anointing) | aceite (para ungir)
+v благость: bondade | goodness | bondad
+v милость: misericórdia | mercy | misericordia
+v сопровождать: acompanhar | to accompany | acompañar
+r Presente imperfectivo para o hábito: {водит}, {направляет}. | Imperfective present for a habit: {водит}, {направляет}. | Presente imperfectivo para el hábito: {водит}, {направляет}.
+r Instrumental sem preposição para o caminho ou o meio: {долиною}, {елеем}. | Instrumental with no preposition for the way or the means: {долиною}, {елеем}. | Instrumental sin preposición para el camino o el medio: {долиною}, {елеем}.
+r {убояться}, como {бояться}, pede genitivo: {зла}. | {убояться}, like {бояться}, takes the genitive: {зла}. | {убояться}, como {бояться}, pide genitivo: {зла}.
+n Do Senhor, em adjetivo | "Of the Lord" as an adjective | «Del Señor», en adjetivo :: {Господнем} vem do adjetivo {Господень} «do Senhor», e {Божий} é «de Deus». A Sinodal usa muito esses adjetivos onde a tradução põe «de». | {Господнем} comes from the adjective {Господень} "of the Lord", and {Божий} is "of God". The Synodal often uses these adjectives where the translation has "of". | {Господнем} viene del adjetivo {Господень} «del Señor», y {Божий} es «de Dios». La Sinodal usa mucho estos adjetivos donde la traducción pone «de».
+x Господь — Пастырь мой; я ни в чем не буду нуждаться [PSA.22.1] :: Gospod’ — Pastɨr’ moy; ya ni v chem ne budu nuzhdat’sya :: O Senhor é o meu pastor; de nada terei necessidade. | The Lord is my shepherd; I will be in need of nothing. | El Señor es mi pastor; de nada tendré necesidad.
+x не убоюсь зла, потому что Ты со мной [PSA.22.4] :: ne uboyus’ zla, potomu chto Tɨ so mnoy :: Não temerei o mal, porque tu estás comigo. | I will fear no evil, because you are with me. | No temeré el mal, porque tú estás conmigo.
+x Ты приготовил предо мною трапезу [PSA.22.5] :: Tɨ prigotovil predo mnoyu trapezu :: Preparaste diante de mim uma mesa. | You have prepared a table before me. | Preparaste una mesa delante de mí.
+x я пребуду в доме Господнем многие дни [PSA.22.6] :: ya prebudu v dome Gospodnem mnogiye dni :: Permanecerei na casa do Senhor por muitos dias. | I will remain in the house of the Lord many days. | Permaneceré en la casa del Señor muchos días.
+t Os verbos do salmo | The verbs of the psalm | Los verbos del salmo
+h Texto | Text | Texto || Tempo | Tense | Tiempo || Aspecto | Aspect | Aspecto
+- не буду нуждаться || futuro | future | futuro || imperfectivo | imperfective | imperfectivo
+- водит || presente | present | presente || imperfectivo | imperfective | imperfectivo
+- пойду || futuro | future | futuro || perfectivo | perfective | perfectivo
+- не убоюсь || futuro | future | futuro || perfectivo | perfective | perfectivo
+- приготовил || passado | past | pasado || perfectivo | perfective | perfectivo
+- пребуду || futuro | future | futuro || perfectivo | perfective | perfectivo
+? Por que o versículo 2 diz {водит}, e não {ведёт}? | Why does verse 2 say {водит} and not {ведёт}? | ¿Por qué el versículo 2 dice {водит}, y no {ведёт}? :: fala do que ele faz habitualmente | it speaks of what he does habitually | habla de lo que hace habitualmente ;; fala de uma ação terminada | it speaks of a finished action | habla de una acción terminada ;; o sujeito é feminino | the subject is feminine | el sujeto es femenino :: {водить} é o par de hábito de {вести}. | {водить} is the habitual partner of {вести}. | {водить} es el par habitual de {вести}.
+_ Complete com {зло}: «не убоюсь ___». | Fill in with {зло}: "не убоюсь ___". | Completa con {зло}: «не убоюсь ___». :: зла :: Os verbos de temer pedem o genitivo. | Verbs of fearing take the genitive. | Los verbos de temer piden el genitivo. :: O genitivo neutro termina em {-а}: {зло}, {зла}. | The neuter genitive ends in {-а}: {зло}, {зла}. | El genitivo neutro termina en {-а}: {зло}, {зла}.
+? Em {я пойду долиною}, o instrumental indica: | In {я пойду долиною}, the instrumental shows: | En {я пойду долиною}, el instrumental indica: :: por onde se passa | the way one passes through | por dónde se pasa ;; de quem é o vale | whose the valley is | de quién es el valle ;; para quem se vai | to whom one goes | hacia quién se va :: O instrumental sem preposição pode dizer o caminho: «pelo vale». | The instrumental with no preposition can tell the way: "through the valley". | El instrumental sin preposición puede decir el camino: «por el valle».
+& Ligue o trecho ao caso do nome. | Match the phrase with the case of its noun. | Une el fragmento con el caso del nombre. :: к водам = dativo plural | dative plural | dativo plural ;; душу мою = acusativo singular | accusative singular | acusativo singular ;; елеем = instrumental singular ;; в доме = prepositivo singular | prepositional singular | prepositivo singular :: Preposição e final juntos mostram o caso. | Preposition and ending together show the case. | Preposición y final juntos muestran el caso.

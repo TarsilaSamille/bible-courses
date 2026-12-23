@@ -2,61 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 24,
-  title: T('Participios e gerúndios'),
-  subtitle: T('говорящий, сказанный — говоря'),
+  title: T('Particípios e gerúndios'),
+  subtitle: T('верующий, сказанный, говоря, сказав'),
   section: T('O verbo: prefixos e formas derivadas'),
-  body: C(
-    'O particípio russo, причастие, combina traços verbais e adjetivais. O particípio presente ativo termina em -ый/-ий: говорящий, "falando"; верующий, "crendo". O particípio passado ativo termina em -вший/-ший: сказавший, "que disse". Os particípios passivos formam-se normalmente a partir de verbos transitivos: presente -емый/-имый, como em любимый, "amado", e passado -мый/-нный/-тый, como em сказанный, "dito" e написанный, "escrito". A etiqueta "passivo presente" refere-se a uma relação com o presente, não necessariamente ao tempo atual. Os particípios declinam quando são adjetivais, e a forma curta é comum no estilo bíblico predicativo: Благословен грядущий, "Bem-aventurado o que vem", em Mateus 21:9. Nessa oração Благословен é um particípio passado passivo curto usado predicativamente, e грядущий é um particípio presente ativo. O деепричастие, muitas vezes chamado gerúndio, é formalmente um advérbio e é normalmente invariável: читая, "enquanto lê"; говоря, "enquanto fala". Seu sujeito é normalmente o sujeito da oração principal. Ele não é a contrapartida aspectual do infinitivo perfeito: não deve ser chamado de gerúndio perfeito. Em Приходите ко Мне, труждающиеся é um particípio, não um gerúndio.',
-  ),
+  bibleRef: ['JHN.5.24', 'MAT.4.4', 'MAT.26.75', 'JHN.20.22'],
+  body: C(`O particípio é um verbo em forma de adjetivo. O gerúndio é um verbo em forma de advérbio. A Bíblia Sinodal usa muito os dois.
+
+## Quem faz
+
+O particípio ativo do presente tem {-щий}: {читающий} «que lê», {верующий} «que crê». O do passado tem {-вший}: {читавший} «que lia». Mudam como adjetivos e equivalem a {который}: {верующий} é {который верует}.
+
+## O que foi feito
+
+O particípio passivo do passado tem {-нный} ou {-тый}: {сказанный} «dito», {написанный} «escrito», {взятый} «tomado». Quem fez a ação vai no instrumental: {слово, сказанное Иисусом} «a palavra dita por Jesus».
+
+A forma curta tem um só {н} e serve de predicado: {написано} «está escrito».
+
+## O gerúndio
+
+A sua forma não muda e fala de outra ação do mesmo sujeito. O imperfectivo, em {-я} ou {-а}, é simultâneo: {говоря} «dizendo». O perfectivo, em {-в}, em geral é anterior: {сказав} «tendo dito».`),
   vocab: [
-    V('говорящий', 'говорить', 'que fala'),
-    V('верующий', 'верить', 'crente'),
+    V('верующий', 'веровать', 'que crê; fiel'),
+    V('веровать', 'веровать', 'crer, ter fé'),
+    V('слушающий', 'слушать', 'que escuta'),
     V('сказанный', 'сказать', 'dito'),
-    V('благословен', 'благословить', 'bendito'),
-    V('говоря', 'говорить', 'falando'),
-    V('читая', 'читать', 'lendo'),
-    V('написанный', 'написать', 'escrito'),
-    V('грядущий', 'идти', 'que vem'),
+    V('написано', 'написать', 'está escrito'),
+    V('говоря', 'говорить', 'dizendo'),
+    V('сказав', 'сказать', 'tendo dito'),
+    V('вспомнить', 'вспомнить', 'lembrar-se'),
+    V('вечный', 'вечный', 'eterno'),
+    V('дунуть', 'дунуть', 'soprar'),
   ],
-  exercise: { kind: 'fill', prompt: T('Complete Mt 21:9: Благословен ___'), answer: 'грядущий' },
-  exercises: [
-    { kind: 'fill', prompt: T('Complete o gerúndio: говор…'), answer: 'я' },
-    {
-      kind: 'choose',
-      prompt: T('Qual é um participio presente ativo?'),
-      options: [T('говорящий'), T('сказанный'), T('написанный')],
-      answer: 0,
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual flexão de сказанный é curta?'),
-      options: [T('сказан'), T('сказанный')],
-      answer: 0,
-    },
+  rules: [
+    { n: '1', text: T('{-щий}: quem faz. {-вший}: quem fazia ou fez. {-нный}, {-тый}: o que foi feito.') },
+    { n: '2', text: T('O particípio concorda com o nome em gênero, número e caso.') },
+    { n: '3', text: T('O gerúndio não muda e tem o mesmo sujeito do verbo principal.') },
   ],
-  rules: [{ n: '1', text: T('{Деепричастие} mantém sujeito da oração principal.') }],
   notes: [
-    {
-      label: T('Particípio flexiona, gerúndio não'),
-      text: T(
-        'O particípio é um adjetivo que herdou marcas verbais: ele se flexiona e concorda. O деепричастие é o oposto — advérbio, invariável e sem flexão. Confundir os dois é o erro mais comum da lição.',
-      ),
-    },
+    { label: T('De que verbo vem'), text: T('{сказанный} vem do perfectivo {сказать}, e não de {говорить}. O particípio em {-нный} costuma vir de verbos perfectivos.') },
   ],
   examples: [
-    { text: 'Благословен грядущий', gloss: T('Bendito o que vem') },
-    { text: 'Он говорил, читая текст', gloss: T('Ele falava lendo o texto') },
+    { text: 'слушающий слово Мое и верующий в Пославшего Меня имеет жизнь вечную', translit: 'slushayushchiy slovo Moye i veruyushchiy v Poslavshego Menya imeyet zhizn’ vechnuyu', gloss: T('Quem ouve a minha palavra e crê naquele que me enviou tem a vida eterna.') },
+    { text: 'написано: не хлебом одним будет жить человек', translit: 'napisano: ne khlebom odnim budet zhit’ chelovek', gloss: T('Está escrito: não só de pão viverá o homem.') },
+    { text: 'И вспомнил Петр слово, сказанное ему Иисусом', translit: 'I vspomnil Petr slovo, skazannoye yemu Iisusom', gloss: T('E Pedro se lembrou da palavra que Jesus lhe dissera.') },
+    { text: 'Сказав это, дунул', translit: 'Skazav eto, dunul', gloss: T('Tendo dito isto, soprou.') },
   ],
   tables: [
-    {
-      caption: T('Formação dos participios'),
-      head: ['Tipo', 'Terminação típica', 'Exemplo'],
-      rows: [
-        ['Presente ativo', '-ый/-ий', 'говорящий'],
-        ['Passado ativo', '-вший/-ший', 'сказавший'],
-        ['Presente passivo', '-емый/-имый', 'любимый'],
-        ['Passado passivo', '-мый/-нный/-тый', 'написанный'],
-      ],
-    },
+    { caption: T('As formas derivadas'), head: [T('Forma'), T('Exemplo'), T('Sentido')], rows: [[T('ativo presente'), 'читающий', T('que lê')], [T('ativo passado'), 'читавший', T('que lia')], [T('passivo passado'), 'прочитанный', T('lido')], [T('gerúndio imperfectivo'), 'читая', T('lendo')], [T('gerúndio perfectivo'), 'прочитав', T('tendo lido')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{человек, который читает} pode virar:'), options: [T('читающий человек'), T('прочитанный человек'), T('читавший человек')], answer: 0, explanation: T('Ação presente feita pela pessoa: particípio ativo do presente, {-щий}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escreva o gerúndio imperfectivo de {говорить}, «dizendo, falando»: ___'), answer: 'говоря', hint: T('Tire o final de {говорят} e ponha a vogal do gerúndio.'), explanation: T('O imperfectivo forma o gerúndio em {-я}.') },
+    { kind: 'choose', prompt: T('Em {слово, сказанное Иисусом}, quem falou?'), options: [T('Jesus, no instrumental'), T('Jesus, no genitivo'), T('outra pessoa, a Jesus')], answer: 0, explanation: T('Com o passivo, o autor da ação vai no instrumental: {Иисусом}.') },
+    { kind: 'match', prompt: T('Ligue a forma ao sentido.'), pairs: [{ a: 'верующий', b: T('que crê') }, { a: 'написанный', b: T('escrito') }, { a: 'говоря', b: T('dizendo') }, { a: 'сказав', b: T('tendo dito') }], answer: [0, 1, 2, 3], explanation: T('{-щий} é quem faz, {-нный} o que foi feito; {-я} acompanha e {-в} antecede.') },
   ],
 };

@@ -2,101 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
-  title: T('Comparatives and superlatives'),
-  subtitle: T('πιο καλός — ο πιο καλός'),
+  title: T('The imperfect'),
+  subtitle: T('έγραφα, μιλούσα, ήθελα'),
   section: T('The verb'),
-  body: C(`## Comparative: πιο + adjective, with no inflection
+  bibleRef: ['LUK.18.13'],
+  body: C(`Greek has two simple past tenses. {έγραψα} is "I wrote", the whole action. {έγραφα} is "I was writing, I used to write", the action in progress or as a habit. This second one is called the imperfect.
 
-Modern Greek forms the comparative in one way only: πιο plus the adjective, uninflected. πιο καλός "better", πιο ακριβός "more expensive". Compare Portuguese, which inflects: bom, melhor, o melhor — Greek saves that work.
+## Verbs like γράφω
 
-Comparison with another person or thing uses από, not que: πιο καλός από εσένα "better than you". And when the second term is a person the pronoun takes the article: από εσένα, από εμένα, not από εγώ.
+Take the present stem with the past endings: {έγραφα}, {έγραφες}, {έγραφε}, {γράφαμε}, {γράφατε}, {έγραφαν}. The stress moves back as in the aorist.
 
-## Superlative: the article comes in
+## Verbs in -άω
 
-The superlative is πιο plus the adjective, but with the definite article: ο πιο καλός "the best", η πιο καλή "the best", το πιο μικρό "the smallest". The article is what marks the superlative; without it πιο καλός is only a comparative.
+{-ούσ-} comes in: {μιλούσα} "I was speaking", {μιλούσες}, {μιλούσε}, {μιλούσαμε}, {μιλούσατε}, {μιλούσαν}. In conversation there is also {μίλαγα}, with the same meaning.
 
-And ο πιο καλός "the best" differs from ο καλύτερος (the best of a group). If the sentence does not say of whom, Greek still uses the article — the comparison comes from the context, not from the noun.
+## Forms to remember
 
-## Equality and difference
+{ήθελα} "I wanted", {ήξερα} "I knew", {έλεγα} "I was saying", {πήγαινα} "I was going", {έβλεπα} "I was seeing". {ήμουν} and {είχα} already play this role.
 
-τόσο… όσο is the equality construction: τόσο μεγάλο όσο το σπίτι "as big as the house". The same form on both sides, and the verb is usually copied from the second: είναι τόσο… όσο.
+## The two together
 
-For less: λιγότερο, μικρότερος, πιο μικρό. For quantity: λιγότερο από εμένα "less than I". For the absolute superlative, with no term of comparison, Greek uses πιο plus the adjective or the suffix -τατος: ο πιο καλύτερος, ο καλύτερος.
+{Διάβαζα όταν ήρθε ο Πέτρος} "I was reading when Peter came". The imperfect paints the scene; the aorist brings the event.
 
-## The old forms survive, but they are not the pattern
+## I would like
 
-καλύτερος, μεγαλύτερος, χειρότερος live on in elevated registers and fixed expressions. The productive pattern of modern Greek is πιο plus the adjective, and the old aorist is dead as a rule. Translating the New Testament with καλύτερος gets the form right and the ear wrong: it sounds like Portuguese, not like spoken Greek.
-
-## Reading criterion
-
-Whenever you see πιο, decide first whether there is an article: with an article it is a superlative, without one a comparative. And when old Greek shows up (μεγαλύτερος), understand it, but do not reproduce it in a current translation.`),
+{θα} + imperfect is "would": {θα ήθελα νερό} "I would like water", a polite request.`),
   vocab: [
-    V('πιο', 'πιο', 'more'),
-    V('πιο καλός', 'καλός', 'better'),
-    V('ο πιο καλός', 'καλός', 'the best'),
-    V('από', 'από', 'than'),
-    V('τόσο', 'τόσο', 'so'),
-    V('όσο', 'όσο', 'as; as much as'),
-    V('λιγότερο', 'λίγο', 'less'),
-    V('καλύτερος', 'καλός', 'better (elevated)'),
-    V('μεγαλύτερος', 'μεγάλος', 'greater (elevated)'),
-    V('ακριβός', 'ακριβός', 'expensive'),
-    V('μικρός', 'μικρός', 'small'),
-    V('μικρότερος', 'μικρός', 'smaller'),
-    V('σπίτι', 'σπίτι', 'house'),
-    V('εσένα', 'εσύ', 'you (acc.)'),
+    V('ήθελα', 'θέλω', 'I wanted'),
+    V('ήξερα', 'ξέρω', 'I knew'),
+    V('έλεγα', 'λέω', 'I was saying'),
+    V('πήγαινα', 'πηγαίνω', 'I was going'),
+    V('όταν', 'όταν', 'when'),
+    V('συχνά', 'συχνά', 'often'),
+    V('χτυπάω', 'χτυπάω', 'to strike, to knock'),
+    V('περπατάω', 'περπατάω', 'to walk'),
+    V('λίμνη', 'λίμνη', 'lake'),
+    V('στήθος', 'στήθος', 'chest'),
   ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('better than me'),
-    answer: 'πιο',
-    hint: T('The word “more”'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Which is the superlative?'),
-      options: [T('πιο καλός'), T('ο πιο καλός'), T('από μένα'), T('τόσο καλός')],
-      answer: 1,
-    },
-    {
-      kind: 'fill',
-      prompt: T('as good as my friend'),
-      answer: 'όσο',
-      hint: T('Second part of equality'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match structure'),
-      pairs: [
-        { a: 'πιο', b: T('more') },
-        { a: 'τόσο', b: T('degree') },
-        { a: 'όσο', b: T('comparison') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
+  rules: [
+    { n: '1', text: T('Imperfect: present stem + {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}.') },
+    { n: '2', text: T('Verbs in {-άω}: {-ούσα}, {-ούσες}, {-ούσε}.') },
+    { n: '3', text: T('Scene or habit: imperfect. Whole event: aorist.') },
   ],
-  rules: [{ n: '§1', text: T('πιο does not change for gender or number.') }],
   notes: [
-    {
-      label: T('Caution'),
-      text: T(
-        'από εμένα can mean “from me” as origin or agent; in quantity comparison it also means “than I”.',
-      ),
-    },
+    { label: T('The same choice in the New Testament'), text: T('In Luke 18:13 the tax collector {ἔτυπτεν τὸ στῆθος αὐτοῦ} "was beating his chest", in the imperfect: the action goes on or repeats. Today one would say {χτυπούσε το στήθος του}.') },
   ],
   examples: [
-    { text: 'η Αθήνα είναι πιο μεγάλη από την Τρίβα', gloss: T('Athens is larger than Tripoli') },
+    { text: 'Ο Ιησούς περπατούσε κοντά στη λίμνη.', translit: 'o iisús perpatúse kondá sti límni', gloss: T('Jesus was walking near the lake.') },
+    { text: 'ἔτυπτεν τὸ στῆθος αὐτοῦ', translit: 'étipten to stíthos aftú', gloss: T('Ancient Greek: He was beating his chest.') },
+    { text: 'Τα παιδιά έτρωγαν ψωμί όταν ήρθε ο πατέρας.', translit: 'ta pedhyá étroghan psomí ótan írthe o patéras', gloss: T('The children were eating bread when the father came.') },
   ],
   tables: [
-    {
-      caption: T('Degrees'),
-      head: ['Grado', 'Estructura'],
-      rows: [
-        ['comparativo', 'πιο + adjetivo'],
-        ['superlativo', 'artículo + πιο + adjetivo'],
-        ['igualdad', 'τόσο + adj. + όσο'],
-      ],
-    },
+    { caption: T('The two pasts'), head: [T('Person'), T('Aorist'), T('Imperfect'), T('Imperfect in -άω')], rows: [['εγώ', 'έγραψα', 'έγραφα', 'μιλούσα'], ['εσύ', 'έγραψες', 'έγραφες', 'μιλούσες'], [T('he, she'), 'έγραψε', 'έγραφε', 'μιλούσε'], ['εμείς', 'γράψαμε', 'γράφαμε', 'μιλούσαμε'], ['εσείς', 'γράψατε', 'γράφατε', 'μιλούσατε'], [T('they'), 'έγραψαν', 'έγραφαν', 'μιλούσαν']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"Paul often used to write" is:'), options: [T('Ο Παύλος θα γράψει συχνά.'), T('Ο Παύλος γράφει συχνά.'), T('Ο Παύλος έγραφε συχνά.')], answer: 2, explanation: T('A past habit calls for the imperfect, {έγραφε}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Imperfect of {θέλω}: "Εγώ ___ να μάθω" ("I wanted to learn").'), answer: 'ήθελα', hint: T('Instead of {ε-}, {η-} appears.'), explanation: T('{θέλω} and {ξέρω} take {η-} in the past.') },
+    { kind: 'choose', prompt: T('In {Διάβαζα όταν ήρθε ο Πέτρος}, which action was already going on?'), options: [T('coming'), T('neither'), T('reading')], answer: 2, explanation: T('{διάβαζα} is imperfect, the scene; {ήρθε} is the event that happens in it.') },
+    { kind: 'match', prompt: T('Match the aorist with the imperfect of the same verb.'), pairs: [{ a: 'είπα', b: 'έλεγα' }, { a: 'είδα', b: 'έβλεπα' }, { a: 'μίλησα', b: 'μιλούσα' }, { a: 'έφαγα', b: 'έτρωγα' }], answer: [0, 1, 2, 3], explanation: T('The imperfect starts from the present: {λέω}, {βλέπω}, {μιλάω}, {τρώω}.') },
   ],
 };

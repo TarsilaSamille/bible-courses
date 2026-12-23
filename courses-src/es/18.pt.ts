@@ -2,143 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 18,
-  title: T('O futuro e o condicional'),
-  subtitle: T('hablaré, hablaría — infinitivo inteiro!'),
+  title: T('O imperativo'),
+  subtitle: T('habla, venid, no temas'),
   section: T('Os verbos'),
-  body: C(`## Gêmeos formados pelo infinitivo inteiro
+  bibleRef: ['MAT.11.28', '1SA.3.10', 'JHN.4.7', 'MAT.6.11'],
+  body: C(`O imperativo dá ordem, conselho ou faz pedido.
 
-Futuro e condicional construem-se com o **infinitivo completo** mais as desinências {-é, -ás, -á, -emos, -éis, -án} e {-ía, -ías, -ía, -íamos, -íais, -ían}. Nada muda no meio — é a forma mais regular da língua (Hill).
+## tú
 
-{hablar} → {hablaré}, {hablarás}, {hablará}, {hablaremos}, {hablaréis}, {hablarán}.
-{hablar} → {hablaría}, {hablarías}, {hablaría}, {hablaríamos}, {hablaríais}, {hablarían}.
+É igual ao «ele» do presente: {habla} «fala», {cree} «crê», {escribe} «escreve». Oito são curtos: {di} «dize», {haz} «faze», {ve} «vai», {ven} «vem», {pon} «põe», {sal} «sai», {ten} «tem», {sé} «sê».
 
-## Os irregulares
+## vosotros
 
-Os irregulares usam o **mesmo radical** nos dois tempos, o que torna o par inseparável: {tendré}/{tendría} · {podré}/{podría} · {diré}/{diría} · {haré}/{haría} · {vendré}/{vendría} · {sabré}/{sabría} · {saldré}/{saldría} · {cabrá}/{cabría} · {valdrá}/{valdría}.
+Troca-se o {-r} do infinitivo por {-d}: {hablad} «falai», {creed} «crede», {venid} «vinde». É a forma do plural na Reina-Valera 1960.
 
-Fique com os verbos regulares: {comer} → {comeré}/{comería}, {vivir} → {viviré}/{viviría}.
+## usted, ustedes, nosotros
 
-## Futuro: o que está escrito
+Trocam a vogal: {-ar} passa a {e}, {-er} e {-ir} passam a {a}. {hable}, {hablen} «fale, falem»; {coma}, {coman}; {oremos} «oremos».
 
-O futuro simples é também usado para:
+## A proibição
 
-• **Fato provável** (≈ 90% de certeza): {Serán las tres} «serão três horas».
-• **Hipótese presente**: {¿Dónde estará?} «onde estará?»
-• **Futuro próximo**: {voy a venir} «estou a vir» (= presente + {a} + infinitivo).
+{no} + essas formas de vogal trocada, também com «tu» e «vós»: {no hables}, {no temas} «não temas», {no temáis} «não temais».
 
-## Condicional: desejo e cortesia
+## Os pronomes
 
-• {me gustaría} «gostaria de»
-• {¿Podrías?} «poderia?» (pedido educado)
-• {Deberías orar} «deverias orar» (conselho)
-• Condição: {si tuviera tiempo, lo haría} «se tivesse tempo, faria» (imperfeito + condicional).
-
-Bíblico: {vendrá} «virá» (Mt 24:30) · {todo ojo le verá} «todo olho o verá» (Ap 1:7) · {será grande} «será grande» (Lc 1:32).`),
+Na ordem, grudam no fim: {dame} «dá-me», {dánoslo} «dá-no-lo». Na proibição, vêm antes: {no me des}.`),
   vocab: [
-    V('hablaré', 'hablar', 'falarei'),
-    V('hablaría', 'hablar', 'falaria'),
-    V('tendré', 'tener', 'terei'),
-    V('vendrá', 'venir', 'virá'),
-    V('gustaría', 'gustar', 'gostaria'),
-    V('verá', 'ver', 'verá'),
-    V('será grande', 'ser', 'será grande (Lc 1:32)'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete Ap 1:7: "todo ojo le ___" (verá)'),
-    answer: 'verá',
-    hint: T('Futuro regular de "ver".'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Condicional de "tener" (yo): ___ (teria)'),
-      answer: 'tendría',
-      hint: T('Regra §2: mesmo radical do futuro (tendré).'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase é um pedido educado?'),
-      options: [
-        T('Hablaré mañana'),
-        T('¿Podrías ayudarme?'),
-        T('Quiero que vengas'),
-        T('Vendrá pronto'),
-      ],
-      answer: 1,
-      hint: T('Regra §5: condicional = cortesia.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o verbo ao par futuro/condicional'),
-      pairs: [
-        { a: T('{poder}'), b: T('{podré} / {podría}') },
-        { a: T('{decir}'), b: T('{diré} / {diría}') },
-        { a: T('{venir}'), b: T('{vendré} / {vendría}') },
-        { a: T('{hablar}'), b: T('{hablaré} / {hablaría}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('temer', 'temer', 'temer'),
+    V('venid', 'venir', 'vinde'),
+    V('beber', 'beber', 'beber'),
+    V('escuchar', 'escuchar', 'escutar'),
+    V('siervo', 'siervo', 'servo'),
+    V('mirar', 'mirar', 'olhar'),
+    V('andar', 'andar', 'andar'),
+    V('descansar', 'descansar', 'descansar'),
+    V('palabra', 'palabra', 'palavra'),
+    V('miedo', 'miedo', 'medo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Futuro e condicional usam o infinitivo inteiro; nada muda no meio da palavra.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'Irregulares têm o MESMO radical nos dois: tendré/tendría, podré/podría, diré/diría.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('O futuro também expressa probabilidade e hipótese presente: Serán las tres.'),
-    },
-    { n: '4', text: T('O futuro próximo é presente + a + infinitivo: voy a venir.') },
-    { n: '5', text: T('Condicional = desejo e cortesia: me gustaría, ¿Podrías?') },
+    { n: '1', text: T('{tú}: forma de «ele»; {vosotros}: infinitivo com {-d}.') },
+    { n: '2', text: T('Proibição: {no} + vogal trocada ({hablas}, {no hables}; {temes}, {no temas}).') },
+    { n: '3', text: T('Ordem: pronome no fim. Proibição: pronome antes.') },
   ],
   notes: [
-    {
-      label: T('O futuro é opcional'),
-      text: T(
-        '{Hablar} e {hablaré} dizem o mesmo. O futuro é preciso quando você quer marcar decisão, previsão ou Distance: {veniré mañana} é mais enfático que {vendré}.',
-      ),
-    },
+    { label: T('O d que cai'), text: T('Com {os}, o {-d} de {vosotros} desaparece: {amad} + {os} dá {amaos} «amai-vos», e {arrepentid} + {os} dá {arrepentíos}.') },
   ],
   examples: [
-    { text: '{vendrá}', gloss: T('Virá (Mt 24:30).') },
-    { text: '{todo ojo le verá}', gloss: T('Todo olho o verá (Ap 1:7).') },
-    { text: '{me gustaría}', gloss: T('Gostaria de (condicional de desejo).') },
-    { text: '{será grande}', gloss: T('Será grande (Lc 1:32).') },
+    { text: 'Venid a mí todos los que estáis trabajados y cargados', gloss: T('Vinde a mim, todos os que estais cansados e sobrecarregados.') },
+    { text: 'Habla, porque tu siervo oye.', gloss: T('Fala, porque o teu servo ouve.') },
+    { text: 'Dame de beber.', gloss: T('Dá-me de beber.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Futuro e condicional'),
-      head: [T('Pessoa'), T('Futuro (hablar)'), T('Condicional (hablar)')],
-      rows: [
-        ['yo', '{hablaré}', '{hablaría}'],
-        ['tú', '{hablarás}', '{hablarías}'],
-        ['él/ella/usted', '{hablará}', '{hablaría}'],
-        ['nosotros', '{hablaremos}', '{hablaríamos}'],
-        ['vosotros', '{hablaréis}', '{hablaríais}'],
-        ['ellos/ustedes', '{hablarán}', '{hablarían}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Pares irregulares'),
-      head: [T('Infinitivo'), T('Futuro'), T('Condicional')],
-      rows: [
-        ['{tener}', '{tendré}', '{tendría}'],
-        ['{poder}', '{podré}', '{podría}'],
-        ['{decir}', '{diré}', '{diría}'],
-        ['{hacer}', '{haré}', '{haría}'],
-        ['{venir}', '{vendré}', '{vendría}'],
-        ['{saber}', '{sabré}', '{sabría}'],
-        ['{salir}', '{saldré}', '{saldría}'],
-        ['{valer}', '{valdrá}', '{valdría}'],
-        ['{comer}', '{comeré}', '{comería}'],
-      ],
-    },
+    { caption: T('Ordem e proibição'), head: [T('Pessoa'), T('Ordem'), T('Proibição')], rows: [['tú', 'habla, come', 'no hables, no comas'], ['usted', 'hable, coma', 'no hable, no coma'], ['nosotros', 'hablemos, comamos', 'no hablemos, no comamos'], ['vosotros', 'hablad, comed', 'no habléis, no comáis'], ['ustedes', 'hablen, coman', 'no hablen, no coman']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Como se diz «não temas» ({temer})?'), options: [T('no temas'), T('no teme'), T('no temer')], answer: 0, explanation: T('A proibição com {tú} troca a vogal: {temes}, {no temas}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com o imperativo de {vosotros}: «___ a mí» ({venir}).'), answer: 'venid', hint: T('Olhe a última letra do infinitivo.'), explanation: T('O {-r} de {venir} vira {-d}.') },
+    { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('No me digas'), T('No dime'), T('No digasme')], answer: 0, explanation: T('Na proibição, o pronome vem antes do verbo, e a vogal muda.') },
+    { kind: 'match', prompt: T('Ligue o infinitivo ao imperativo de {tú}.'), pairs: [{ a: 'hacer', b: 'haz' }, { a: 'ir', b: 've' }, { a: 'venir', b: 'ven' }, { a: 'ser', b: 'sé' }], answer: [0, 1, 2, 3], explanation: T('São quatro das oito formas curtas.') },
   ],
 };

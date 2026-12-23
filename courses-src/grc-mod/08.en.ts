@@ -2,93 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Pronouns and possessives'),
-  subtitle: T('εγώ — μου, σου, του'),
-  section: T('The noun'),
-  body: C(`## The verb already says who
+  title: T('My, your, his, her'),
+  subtitle: T('ο πατέρας μου, το όνομά σου'),
+  section: T('Noun and article'),
+  bibleRef: ['JHN.20.28'],
+  body: C(`For "my", Greek puts a small word after the noun and keeps the article: {ο πατέρας μου} (o patéras mu), literally "the father of me".
 
-In Greek the subject pronoun is almost always dropped, because the verbal form already carries the person: λέω "I say", λέεις "you say", λέει "he says". Greek shows the pronoun only when the person needs to stand out: **ἐγώ** πολυ ἀγαπῶ "I love very much", in contrast with someone who does not.
+## The forms
 
-The personal pronouns are: ἐγώ, σύ, αὐτός/αὐτή/αὐτό, ἡμεῖς, ὑμεῖς, αὐτοί/αὐτές/αὐτά. In modern Greek, σύ and αὐτός are rare in speech; colloquial uses ένας/μία ("someone") or the verb alone. But in writing and in biblical Greek they all appear.
+{μου} (mu) "my", {σου} (su) "your", one person, {του} (tu) "his, its", {της} (tis) "her", {μας} (mas) "our", {σας} (sas) "your", several people, {τους} (tus) "their".
 
-## Possessives are clitics, not independent words
+They do not change with the thing owned: {το βιβλίο μου} "my book", {τα βιβλία μου} "my books".
 
-μου, σου, του, μας, σας, τους are not words: they stick to the end of the preceding word. **το παιδί μου** "my child" — μου sits against the noun. **δώσε μου** "give me" — against the verb. If the following word starts with a vowel, the stress shifts: μου τοῦ παιδίο.
+## His or her
 
-Ancient Greek is different: ἡμῶν, σοῦ, αὐτοῦ, ἡμῶν, ὑμῶν, αὐτῶν are full words, so they can come before the noun — Πάτερ ἡμῶν "Our Father". In modern Greek that construction sounds biblical or liturgical, which is why it shows up in prayer rather than conversation.
+As in English, the owner decides: {η μητέρα του} (i mitéra tu) "his mother", {η μητέρα της} (i mitéra tis) "her mother".
 
-## Indirect and direct object
+## A second accent
 
-The indirect object uses με, σε, μας, σας: Μου λες την αλήθεια "You tell me the truth". The direct object uses τον, την, το, τους, τις, τα: Βλέπω τον φίλο "I see the friend". Both together: **μου** το δίνεις "you give it to me" — the indirect object (μου) comes before the direct one (το), because the indirect object is clitic and takes the first available slot.
+These small words have no stress of their own and lean on the noun. If the noun is stressed on the third syllable from the end, it gains another accent on the last: {το όνομα}, {το όνομά μου} (to ónomá mu); {ο δάσκαλος}, {ο δάσκαλός μας} (o dháskalós mas).
 
-## Reading criterion
+## With emphasis
 
-If a Greek sentence has an explicit subject pronoun, either the person is in contrast or the verbal form leaves no doubt. If it has a possessive pronoun at the end, that pronoun belongs to the word before it. And if two translations place the pronoun differently, that is clitic order at work, not an error.`),
+"It is mine" uses {δικός} (dhikós): {Το βιβλίο είναι δικό μου} (to vivlío íne dhikó mu) "the book is mine".`),
   vocab: [
-    V('εγώ', 'εγώ', 'I'),
-    V('εσύ', 'εσύ', 'you'),
-    V('μου', 'εγώ', 'my; to me'),
-    V('σου', 'εσύ', 'your; to you'),
-    V('μας', 'εμείς', 'our; to us'),
-    V('του', 'αυτός', 'his; to him'),
-    V('τη', 'αυτός', 'the; her'),
-    V('με', 'εγώ', 'me; to me'),
-    V('εμείς', 'εμείς', 'we'),
-    V('εσείς', 'εσείς', 'you (pl.)'),
-    V('σας', 'εσείς', 'your; to you (pl.)'),
-    V('τους', 'αυτός', 'their; the (masc. pl.)'),
-    V('αλήθεια', 'αλήθεια', 'truth'),
-    V('φίλος', 'φίλος', 'friend'),
+    V('μου', 'μου', 'my (mu)'),
+    V('σου', 'σου', 'your, one owner (su)'),
+    V('του', 'του', 'his, its (tu)'),
+    V('της', 'της', 'her (tis)'),
+    V('μας', 'μας', 'our (mas)'),
+    V('σας', 'σας', 'your, several owners (sas)'),
+    V('τους', 'τους', 'their (tus)'),
+    V('Κύριος', 'κύριος', 'Lord (kírios)'),
+    V('δικός', 'δικός', 'one\'s own (dhikós)'),
+    V('λαός', 'λαός', 'people (laós)'),
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Where does μου go?'),
-    options: [
-      T('before the noun'),
-      T('after the noun'),
-      T('before the verb'),
-      T('only at the end'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('___ γυναίκα'), answer: 'μου', hint: T(' possessive of εγώ') },
-    {
-      kind: 'choose',
-      prompt: T('Complete: ___ tells the truth.'),
-      options: [T('μου'), T('σε'), T('τον'), T('τη')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match pronoun and person'),
-      pairs: [
-        { a: 'εγώ', b: '1ª sg.' },
-        { a: 'εσείς', b: '2ª pl.' },
-        { a: 'αυτός', b: '3ª sg.' },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
+  rules: [
+    { n: '1', text: T('Article + noun + {μου}, {σου}, {του}, {της}, {μας}, {σας}, {τους}.') },
+    { n: '2', text: T('The possessive does not change with the thing owned.') },
+    { n: '3', text: T('A noun stressed on the third syllable from the end gains a second accent: {το όνομά σου}.') },
   ],
-  rules: [{ n: '§1', text: T('The possessive follows the noun in ordinary modern use.') }],
   notes: [
-    {
-      label: T('Register'),
-      text: T('Πάτερ ημών is solemn or prayer register, not the everyday form.'),
-    },
+    { label: T('The noun changes, the possessive does not'), text: T('In the accusative the article and the noun change as in the previous lesson: {ο φίλος μου}, {βλέπω τον φίλο μου} (vlépo ton fílo mu) "I see my friend".') },
   ],
   examples: [
-    { text: 'ο πατέρας μου', gloss: T('my father') },
-    { text: 'σε αγαπώ', gloss: T('I love you') },
+    { text: 'ὁ κύριός μου καὶ ὁ θεός μου', translit: 'o kíriós mu ke o theós mu', gloss: T('Ancient Greek: My Lord and my God.') },
+    { text: 'Ο Κύριός μου και ο Θεός μου.', translit: 'o kíriós mu ke o theós mu', gloss: T('The same phrase in today\'s spelling: My Lord and my God.') },
+    { text: 'Τα παιδιά μας αγαπούν τον δάσκαλό τους.', translit: 'ta pedhyá mas aghapún ton dháskaló tus', gloss: T('Our children love their teacher.') },
   ],
   tables: [
-    {
-      caption: T('Pronouns'),
-      head: ['Singular', 'Plural'],
-      rows: [
-        ['αυτός/αυτή/αυτό', 'αυτοί/αυτές/αυτά'],
-        ['του/της/τους', 'τους/των/τους'],
-      ],
-    },
+    { caption: T('The possessives'), head: [T('Owner'), T('Form'), T('Example')], rows: [[T('I'), 'μου', 'το σπίτι μου'], [T('you, one'), 'σου', 'το σπίτι σου'], [T('he'), 'του', 'το σπίτι του'], [T('she'), 'της', 'το σπίτι της'], [T('we'), 'μας', 'το σπίτι μας'], [T('you, several'), 'σας', 'το σπίτι σας'], [T('they'), 'τους', 'το σπίτι τους']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"Her mother" is:'), options: [T('η μητέρα του'), T('η της μητέρα'), T('η μητέρα της')], answer: 2, explanation: T('{της} points to a woman as owner, and the possessive follows the noun.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Add the possessive: "ο πατέρας ___" ("our father").'), answer: 'μας', hint: T('The owner is "we".'), explanation: T('{μας} is "our", for one thing or many.') },
+    { kind: 'choose', prompt: T('Which spelling is right?'), options: [T('το όνομα μού'), T('το ονομά μου'), T('το όνομά μου')], answer: 2, explanation: T('{όνομα} is stressed on the third syllable from the end; with {μου} it gains another accent on the last and keeps the first.') },
+    { kind: 'match', prompt: T('Match the Greek with its meaning.'), pairs: [{ a: 'ο φίλος μου', b: T('my friend') }, { a: 'ο φίλος μας', b: T('our friend') }, { a: 'ο φίλος τους', b: T('their friend') }, { a: 'ο φίλος σου', b: T('your friend') }], answer: [0, 1, 2, 3], explanation: T('Only the possessive changes, and it shows the owner.') },
   ],
 };

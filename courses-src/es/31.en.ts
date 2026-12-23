@@ -2,144 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 31,
-  title: T('Interrogative pronouns'),
-  subtitle: T('¿qué? ¿quién? ¿cuál? — with accent!'),
-  section: T('Pronouns'),
-  body: C(`## The accent is the signature
+  title: T('Numbers'),
+  subtitle: T('dos, doce, cien; primero, tercer día'),
+  section: T('Numbers and the sentence'),
+  bibleRef: ['JHN.20.24', 'JHN.20.1', 'LUK.10.35'],
+  body: C(`Cardinals count: {uno}, {dos}, {tres}. Ordinals put in order: {primero} "first", {segundo} "second", {tercero} "third".
 
-Every Spanish interrogative is **stressed** and therefore **always accented**, unlike the relative: {¿qué?} vs {que} · {¿quién?} vs {quien} · {¿cuál?} vs {cual} · {¿cuándo?}, {¿dónde?}, {¿cómo?}, {¿cuánto?}.
+## From 0 to 29
 
-The same holds in **indirect** questions: {No sé qué quiere} "I don't know what he wants" · {Dime dónde está}.
+From {cero} to {quince} each number has its own name. From 16 to 29 everything is written as one word: {dieciséis}, {diecisiete}, {veintiuno}, {veintidós}.
 
-## {por qué} vs {porque}
+## From 30 on
 
-The question is **split** and accented: {¿Por qué?} "why?"
-The answer is **joined** and unaccented: {Porque} · {porque Dios lo hizo así} "because God did it so".
+Tens are joined with {y}: {treinta y uno}, {cuarenta y dos}. The {y} stands only between tens and units: {ciento cinco} "a hundred and five", {doscientos veinte}.
 
-When {porque} means "in order that" with the subjunctive, it is also joined: {Lo hizo porque viniera}.
+## A hundred and the hundreds
 
-## Which interrogative for what?
+{cien} goes before the noun and before {mil}: {cien ovejas}. {ciento} goes before a smaller number: {ciento diez}. The hundreds agree: {doscientas ovejas}. Three are irregular: {quinientos}, {setecientos}, {novecientos}. {mil} does not change: {dos mil}. {millón} needs {de} before the noun: {un millón de hombres}.
 
-{¿Quién?} people: {¿Quién es?} (Matt 16:15) · {¿Quién dices que soy?}.
-{¿Qué?} things, ideas, identity: {¿Qué es esto?} · {¿Qué es la verdad?} (John 18:38).
-{¿Cuál?} choice: {¿Cuál quieres?} · {¿Cuál de los dos?} · {¿Cuál es tu nombre?}.
+## uno shortens
 
-**{¿Cuál?} + {ser} = identity** (the name), **{¿Qué?} + {ser} = definition** (the nature): {¿Cuál es tu nombre?} vs {¿Qué es Dios?}.
+{un} before a masculine noun: {veintiún días}, {treinta y un días}. In the feminine, {veintiuna casas}.
 
-## The ¿…? frame
+## The ordinals
 
-The question opens with {¿} and closes with {?}, and the subject stays **after** the verb (no English inversion):
-
-{¿Dónde moras?} (John 1:38) · {¿Por qué lloras?} (John 20:13) · {¿Qué buscáis?} (John 1:38) · {¿Puede Dios perdónar?}
-
-The same word in an affirmative sense loses the marks: {Dios es amor}.
-
-## European vs American
-
-The frame is identical. What changes is vocabulary: Spain uses {vosotros} in plural questions, America {ustedes}. In spoken Latin American Spanish the tag question {¿no?}, {¿verdad?} "right?" is very common, and Portuguese has the same habit.`),
+They agree and usually go before the noun: {la segunda vez} "the second time". {primero} and {tercero} shorten: {el primer día}, {el tercer día}. After {décimo} "tenth", everyday speech uses the cardinal: {el capítulo doce} "chapter twelve".`),
   vocab: [
-    V('qué', 'qué', 'what? (accented!)'),
-    V('quién', 'quién', 'who? (accented!)'),
-    V('cuál', 'cuál', 'which?'),
-    V('por qué', 'por qué', 'why? (split!)'),
-    V('porque', 'porque', 'because (answer!)'),
-    V('dónde', 'dónde', 'where?'),
-    V('cuánto', 'cuánto', 'how much?'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"¿por qué?" vs "porque"?'),
-    options: [
-      T('Same'),
-      T('Question (split!) vs answer (together!)'),
-      T('The opposite'),
-      T('Error'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: "¿___ es la verdad?" (what is truth? John 18:38)'),
-      answer: 'Qué',
-      hint: T('Definition of nature = qué.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T("How do you ask someone's NAME?"),
-      options: [
-        T('¿Qué es tu nombre?'),
-        T('¿Cuál es tu nombre?'),
-        T('¿Quién es tu nombre?'),
-        T('¿Dónde es tu nombre?'),
-      ],
-      answer: 1,
-      hint: T('Rule §3: cuál + ser = identity.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the interrogative to its use'),
-      pairs: [
-        { a: T('{¿Quién?}'), b: T('people') },
-        { a: T('{¿Qué?}'), b: T('things and identity') },
-        { a: T('{¿Cuál?}'), b: T('choice') },
-        { a: T('{¿Por qué?}'), b: T('cause (question, split)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('dos', 'dos', 'two'),
+    V('diez', 'diez', 'ten'),
+    V('ciento', 'ciento', 'a hundred'),
+    V('mil', 'mil', 'thousand'),
+    V('millón', 'millón', 'million'),
+    V('primero', 'primero', 'first'),
+    V('segundo', 'segundo', 'second'),
+    V('tercero', 'tercero', 'third'),
+    V('semana', 'semana', 'week'),
+    V('capítulo', 'capítulo', 'chapter'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Interrogatives always take an accent; relatives never do: ¿qué? × que, ¿quién? × quien.',
-      ),
-    },
-    { n: '2', text: T('¿Por qué? is the question, split; porque is the answer, joined.') },
-    { n: '3', text: T('Quién = person; qué = thing or definition; cuál = choice or identity.') },
-    {
-      n: '4',
-      text: T('The question opens with ¿ and closes with ?; the subject stays after the verb.'),
-    },
+    { n: '1', text: T('16 to 29 in one word; from 31 on, tens + {y} + units.') },
+    { n: '2', text: T('The hundreds agree: {doscientos hombres}, {doscientas mujeres}.') },
+    { n: '3', text: T('{primer} and {tercer} before a masculine singular.') },
   ],
   notes: [
-    {
-      label: T('The stressed one in questions'),
-      text: T(
-        'The accented {qué}, {quién}, {cuál} is the stressed one — pronoun or noun. In {¿Qué es esto?}, {qué} is a pronoun: "what". In {¿Qué libro es?} it is a noun.',
-      ),
-    },
+    { label: T('Dates and kings'), text: T('Dates use the cardinal: {el dos de mayo} "May 2"; for the 1st, {el primero de mayo} or {el uno de mayo}. With kings, the ordinal up to ten, {Felipe II} is read {Felipe segundo}, and then the cardinal, {Alfonso XIII} is read {Alfonso trece}.') },
   ],
   examples: [
-    { text: '{¿Dónde moras?}', gloss: T('Where do you dwell? (John 1:38).') },
-    { text: '{¿Qué es la verdad?}', gloss: T('What is truth? (John 18:38 — Pilate).') },
-    { text: '{¿Quién dices que soy?}', gloss: T('Whom do you say that I am? (Matt 16:15).') },
-    { text: '{porque Dios lo hizo así}', gloss: T('Because God did it so (answer, joined!).') },
+    { text: 'El primer día de la semana', gloss: T('on the first day of the week') },
+    { text: 'Pero Tomás, uno de los doce, llamado Dídimo', gloss: T('But Thomas, one of the twelve, called Didymus') },
+    { text: 'sacó dos denarios, y los dio al mesonero', gloss: T('He took out two denarii and gave them to the innkeeper.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Interrogatives'),
-      head: [T('Word'), T('Translation'), T('Used for'), T('Example')],
-      rows: [
-        ['{qué}', T('what?'), T('identity, thing'), '{¿Qué es esto?}'],
-        ['{quién}', T('who?'), T('person'), '{¿Quién es?}'],
-        ['{cuál}', T('which?'), T('choice'), '{¿Cuál quieres?}'],
-        ['{cuándo}', T('when?'), T('time'), '{¿Cuándo vendrás?}'],
-        ['{dónde}', T('where?'), T('place'), '{¿Dónde moras?}'],
-        ['{cómo}', T('how?'), T('manner'), '{¿Cómo lo harás?}'],
-        ['{por qué}', T('why?'), T('cause'), '{¿Por qué lloras?}'],
-        ['{cuánto}', T('how much?'), T('quantity'), '{¿Cuánto tiempo?}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — qué × cuál'),
-      head: [T('Question'), T('Answer'), T('Type')],
-      rows: [
-        ['{¿Qué es Dios?}', T('God is a spirit'), T('definition (nature)')],
-        ['{¿Cuál es tu nombre?}', T('My name is John'), T('identity')],
-        ['{¿Qué libro lees?}', T('The book of Revelation'), T('a specific thing')],
-        ['{¿Cuál libro lees?}', T('John, or Romans?'), T('choice')],
-      ],
-    },
+    { caption: T('Numbers that need attention'), head: [T('Number'), T('Spelling')], rows: [['11, 12, 13, 14, 15', 'once, doce, trece, catorce, quince'], ['16, 17, 18, 19', 'dieciséis, diecisiete, dieciocho, diecinueve'], ['20, 30, 40, 50', 'veinte, treinta, cuarenta, cincuenta'], ['60, 70, 80, 90', 'sesenta, setenta, ochenta, noventa'], ['500, 700, 900', 'quinientos, setecientos, novecientos']] },
+    { caption: T('The ordinals'), head: [T('Number'), 'Ordinal', T('Number'), 'Ordinal'], rows: [['1', 'primero', '6', 'sexto'], ['2', 'segundo', '7', 'séptimo'], ['3', 'tercero', '8', 'octavo'], ['4', 'cuarto', '9', 'noveno'], ['5', 'quinto', '10', 'décimo']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you write "300 sheep"?'), options: [T('trescientos ovejas'), T('trescientas ovejas'), T('tres cien ovejas')], answer: 1, explanation: T('The hundreds agree with the noun, and {oveja} is feminine.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write the number 16 in words. "___ años".'), answer: 'dieciséis', hint: T('One word, with an accent.'), explanation: T('From 16 to 29 numbers are written as one word. This one ends in {-s} with the stress at the end, hence the accent.') },
+    { kind: 'choose', prompt: T('Which phrase is right?'), options: [T('el tercero día'), T('el tercer día'), T('el tres día')], answer: 1, explanation: T('{tercero} loses the {-o} before a masculine singular noun.') },
+    { kind: 'match', prompt: T('Match the cardinal with the ordinal.'), pairs: [{ a: 'cinco', b: 'quinto' }, { a: 'seis', b: 'sexto' }, { a: 'siete', b: 'séptimo' }, { a: 'ocho', b: 'octavo' }], answer: [0, 1, 2, 3], explanation: T('The ordinal tells the place in line; the cardinal, the amount.') },
   ],
 };

@@ -4,86 +4,56 @@ export default {
   id: 29,
   title: T('Reading: John 1:1-5, 14'),
   subtitle: T('В начале было Слово'),
-  section: T('Reading'),
-  body: C(
-    'Read the passage in blocks and observe agreement, case and lexical families. В начале: в + prepositional; начало changes to начале. Слово is neuter, so the past neuter было agrees: “the Word was”. У Бога: у + genitive expresses location near God, “with God”. In verse 1, было Бог equates the Word with God grammatically; the capitalized Слово is the divine title. Verse 4, в Нём: в + prepositional and the pronoun takes its softened form. Свет and тьма are nominative subjects. Verse 5, светит is imperfective, describing light that shines in darkness. Verse 14, стало agrees with neuter Слово; плотию is an archaic instrumental in -ию, “as flesh”. The segment исполненного благодати и истины is genitive after the participle and is a fixed biblical phrase. Read aloud; punctuation is editorial.',
-  ),
+  section: T('Readings'),
+  bibleRef: ['JHN.1.1-5', 'JHN.1.14'],
+  body: C(`The opening of John uses short sentences and common words. It is a good place to bring together what you know.
+
+## Verses 1 and 2
+
+{В начале} is the prepositional of {начало}: it gives the time. {было} is neuter because {Слово} is neuter. {у Бога} "with God" has the genitive after {у}. In {Слово было Бог}, {Бог} is in the nominative. Verse 2 picks up {Слово} with {Оно}.
+
+## Verse 3
+
+{чрез Него} is accusative, with {чрез} for {через}. {начало быть} is "began to be": here {начало} is the neuter past of {начать} "to begin", not the noun "beginning". The two are spelled alike and differ in the stress: {нача́ло} is the noun, {на́чало} is the verb.
+
+## Verses 4 and 5
+
+{была} agrees with {жизнь}, feminine. {светит} "shines" is in the present, and {не объяла} in the perfective past: the light goes on shining, and the darkness did not enclose it. {его} refers to {свет}.
+
+## Verse 14
+
+{стало плотию}: {стать} with the instrumental. {обитало с нами} "dwelt with us" is imperfective, and {нами} is instrumental after {с}.`),
   vocab: [
-    V('было', 'быть', 'was'),
-    V('стало', 'стать', 'became'),
-    V('свет', 'свет', 'light'),
-    V('тьма', 'тьма', 'darkness'),
-    V('плотию', 'плоть', 'flesh (archaic instrumental)'),
+    V('начать', 'начать', 'to begin'),
+    V('светить', 'светить', 'to shine'),
+    V('объять', 'объять', 'to embrace, enclose'),
+    V('обитать', 'обитать', 'to dwell'),
+    V('слава', 'слава', 'glory'),
     V('благодать', 'благодать', 'grace'),
-    V('истина', 'истина', 'truth'),
-    V('светит', 'светить', 'shines'),
+    V('человеков', 'человек', 'of men (old form)'),
+    V('единородный', 'единородный', 'only-begotten'),
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Why is it было and not был?'),
-    options: [T('It is plural'), T('It agrees with neuter Слово'), T('It is future')],
-    answer: 1,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('In у Бога, which case occurs?'), answer: 'genitivo' },
-    {
-      kind: 'choose',
-      prompt: T('Which form means “as flesh”?'),
-      options: [T('плотию'), T('плоти'), T('плоть')],
-      answer: 0,
-    },
-    { kind: 'fill', prompt: T('Complete: Слово ___ Бог'), answer: 'было' },
+  rules: [
+    { n: '1', text: T('The past agrees with the subject: {Слово было}, {жизнь была}.') },
+    { n: '2', text: T('{у} + genitive: "with, by". {чрез} + accusative: "through".') },
+    { n: '3', text: T('{стать} takes the instrumental: {стало плотию}.') },
   ],
-  rules: [{ n: '1', text: T('A past verb agrees with its subject in gender and number.') }],
   notes: [
-    {
-      label: T('Translation'),
-      text: T('John 1:14 shows плотию in -ию; this is not a regular feminine noun form.'),
-    },
+    { label: T('An old genitive'), text: T('In verse 4, {свет человеков} is "the light of men": {человеков} is an old genitive plural. Today one says {людей}.') },
   ],
   examples: [
-    {
-      text: 'Ἐν ἀρχῇ ἦν ὁ λόγος',
-      gloss: T(
-        'In the beginning was the Word — {ἐν} with the genitive ({ἀρχῇ}); {ἦν} imperfect, marking state; {ὁ λόγος} is the nominative subject.',
-      ),
-    },
-    {
-      text: 'ὁ λόγος ἦν πρὸς τὸν θεόν',
-      gloss: T(
-        'the Word was with God — {πρὸς} with the accusative: a preposition that in Greek governs the accusative and marks relation, not motion alone.',
-      ),
-    },
-    {
-      text: 'καὶ θεὸς ἦν ὁ λόγος',
-      gloss: T(
-        'and the Word was God — {θεὸς} in the accusative: predicative, not subject. The article repeats the noun, the verb repeats the tense.',
-      ),
-    },
-    {
-      text: 'ἐν αὐτῷ ζωὴ ἦν',
-      gloss: T(
-        'in him was life — {ζωὴ} nominative and {ἦν} again: the verb did not change tense when the subject changed.',
-      ),
-    },
-    {
-      text: 'καὶ ἡ σκοτία αὐτὸ οὐ κατέλαβεν',
-      gloss: T(
-        'and the darkness did not receive it — {οὐ} with the main verb (negation of fact) and {κατέλαβεν} aorist: a bounded action against {ἦν}.',
-      ),
-    },
+    { text: 'В начале было Слово, и Слово было у Бога, и Слово было Бог.', translit: 'V nachale bɨlo Slovo, i Slovo bɨlo u Boga, i Slovo bɨlo Bog.', gloss: T('In the beginning was the Word, and the Word was with God, and the Word was God.') },
+    { text: 'В Нем была жизнь, и жизнь была свет человеков.', translit: 'V Nem bɨla zhizn’, i zhizn’ bɨla svet chelovekov.', gloss: T('In him was life, and the life was the light of men.') },
+    { text: 'И свет во тьме светит, и тьма не объяла его.', translit: 'I svet vo t’me svetit, i t’ma ne ob”yala yego.', gloss: T('And the light shines in the darkness, and the darkness did not enclose it.') },
+    { text: 'И Слово стало плотию, и обитало с нами', translit: 'I Slovo stalo plotiyu, i obitalo s nami', gloss: T('And the Word became flesh and dwelt with us.') },
   ],
   tables: [
-    {
-      caption: T('Analysis of John 1:1 and 14'),
-      head: ['Forma', 'Categoría', 'Valor'],
-      rows: [
-        ['В начале', 'в + prepositivo', 'en el principio'],
-        ['было', 'passado neutro sg.', 'era'],
-        ['у Бога', 'у + genitivo', 'junto a Dios'],
-        ['стало', 'passado neutro sg.', 'se hizo'],
-        ['плотию', 'instrumental arcaico', 'como carne'],
-      ],
-    },
+    { caption: T('Forms in the text'), head: [T('Text'), T('Form'), T('Comes from')], rows: [['в начале', T('prepositional singular'), 'начало'], ['у Бога', T('genitive singular'), 'Бог'], ['была', T('feminine past'), 'быть'], ['во тьме', T('prepositional singular'), 'тьма'], ['светит', T('present, "he, it"'), 'светить'], ['не объяла', T('perfective feminine past'), 'объять'], ['с нами', T('instrumental plural'), 'мы']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Why does the text say {было Слово} and not {был}?'), options: [T('{Слово} is plural'), T('the verb is in the future'), T('{Слово} is neuter')], answer: 2, explanation: T('The past agrees in gender: {-о} for the neuter.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in verse 5 with {тьма}: "И свет во ___ светит".'), answer: 'тьме', hint: T('Place after {во}: which case?'), explanation: T('{в} or {во} for place takes the prepositional: {-е}.') },
+    { kind: 'choose', prompt: T('In {начало быть}, in verse 3, {начало} is:'), options: [T('the noun "beginning"'), T('a short adjective'), T('the past of {начать}')], answer: 2, explanation: T('It is followed by the infinitive {быть}: "began to be".') },
+    { kind: 'match', prompt: T('Match the phrase with the case of its noun or pronoun.'), pairs: [{ a: 'у Бога', b: T('genitive') }, { a: 'чрез Него', b: T('accusative') }, { a: 'во тьме', b: T('prepositional') }, { a: 'с нами', b: 'instrumental' }], answer: [0, 1, 2, 3], explanation: T('The preposition announces the case: {у}, {чрез}, {во}, {с}.') },
   ],
 };

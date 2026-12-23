@@ -2,171 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 22,
-  section: T('Adverbio'),
-  title: T('La negación que vino de la nada'),
-  subtitle: T('δεν λέω — μη λέγεις — οὐ λέγω'),
-  body: C(`## δεν es la nada
+  title: T('Lectura: el Padre Nuestro'),
+  subtitle: T('Πάτερ ἡμῶν · Πατέρα μας'),
+  section: T('Lecturas'),
+  bibleRef: ['MAT.6.9-13'],
+  body: C(`En las iglesias ortodoxas griegas el Padre Nuestro todavía se dice en griego antiguo. Con lo que sabes, ya puedes seguir Mateo 6:9-13. Las frases modernas de aquí son explicaciones, no una traducción publicada.
 
-La palabra que niega en el griego moderno no es una palabra negativa: es {οὐδέν}, "nada", con la parte de delante comidas. {δεν} es lo que queda de {οὐδέν} cuando la segunda sílaba se volvió una {ν} de enlace.
+## El comienzo
 
-La consecuencia es práctica, y es grande: **el griego moderno no tiene adverbio negativo**. Quien dice "no" está diciendo "nada" y tirando el resto de la frase. {Δεν έρχεται} es literalmente "nada viene", y quien traduce palabra por palabra escribe "no viene" porque es lo que la frase quiere decir.
+{πάτερ ἡμῶν} «Padre nuestro»: {πάτερ} es el vocativo antiguo; hoy, {Πατέρα μας}. {ὁ ἐν τοῖς οὐρανοῖς} «que estás en los cielos» usa {ἐν} con dativo; hoy, {στους ουρανούς}.
 
-La posición es fija: {δεν} va antes del verbo, siempre. No después, como en inglés. No pegado a él, como en español. Antes.
+## Tres deseos
 
-## δεν, μην, μη
+{ἁγιασθήτω}, {ἐλθάτω}, {γενηθήτω} son órdenes en tercera persona: «sea santificado», «venga», «hágase». El griego moderno perdió esa forma y usa {ας}: {ας έρθει η βασιλεία σου} «venga tu reino».
 
-El griego escribe la misma palabra de tres maneras, y la elección es regla de pronunciación, no de sentido. {δεν} es la forma general y la más hablada. {μην} es la forma escrita, que se usa antes de verbo fuerte o de consonante. {μη} es la forma escrita antes de vocal o de verbo débil.
+## El pan
 
-{δεν θα έρθει}, {δεν μπορεί}, {δεν ήρθε}: las tres son la misma frase. Ninguna niega más ni menos que las otras dos. Lo que cambia es el sonido, y el sonido se deduce de la primera letra del verbo que viene después.
+{τὸν ἄρτον ἡμῶν}: el pan antiguo es {ἄρτος}, el de hoy, {ψωμί}. {δὸς ἡμῖν} «danos» es hoy {δώσε μας}. {σήμερον} pasó a {σήμερα}.
 
-## οὐ y μη: el par que usa la Biblia
+## El perdón
 
-El griego antiguo, y con él la Biblia, tiene dos negativas con regla. {οὐ} niega el indicativo: {οὐ λέγω}, "no digo". {μη} niega el imperativo y el infinitivo: {μη λέγε}, "no digas". {οὐκ} es {οὐ} cuando el verbo empieza por vocal: {οὐκ ἔρχεται}.
+{ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν} «perdónanos nuestras deudas». Hoy «perdonar» es {συγχωρώ}, y «deuda», {χρέος}.
 
-La regla se escribe en la elección de la partícula: **la negativa que viene con verbo conjugado es {οὐ}; la que viene con imperativo o infinitivo es {μη}**. No hay tercera posibilidad en todo el griego antiguo.
+## La prohibición
 
-## La prohibitiva es una sola
-
-En el griego moderno hay una única construcción prohibitiva: {μη} más el imperativo de segunda persona del singular. {Μη μιλήσεις}, "no hables". {Μη φύγεις}, "no te vayas". No hay {μη} más subjuntivo, no hay {μη} más futuro, y no hay doble prohibitiva.
-
-Lo que reemplaza al imperativo en las otras personas es el imperativo más {να}, que es una construcción mucho más tardía: {Μην πεις}, {Μην πάτε}, {Μην τρέξετε}. Quien escribe {μη μην} está juntando dos lenguas.
-
-## Dónde está la negación en la Escritura
-
-> Ὁ δὲ λέγων αὐτῷ, Μὴ σπεύσῃς, κύριε.
-
-Es la mujer sirofenicia del capítulo 7 de Marcos, y la frase entera cabe en una regla. {λέγων} es un participio presente, el verbo principal está en el indicativo, y aun así la negativa es {μὴ}. La construcción no es la prohibitiva: es un pedido.
-
-Al español pasa "no tengas prisa", y suena a consejo. En griego es {μή} más un verbo en subjuntivo ({σπεύσῃς}), que es la construcción del pedido y del deseo. Quien traduce al pie de la letra escribe "no te apresures" y pierde que la mujer está pidiendo, no prohibiendo.`),
+{μὴ εἰσενέγκῃς ἡμᾶς} «no nos lleves»: {μή} con subjuntivo, como el {μη} de hoy.`),
   vocab: [
-    V('δεν', 'δεν', 'no'),
-    V('δέν', 'δεν', 'no (coloquial, con acento)'),
-    V('μην', 'μην', 'no (escrito)'),
-    V('μη', 'μη', 'no (antes de vocal)'),
-    V('οὐ', 'οὐ', 'no (indicativo, griego antiguo)'),
-    V('οὐκ', 'οὐκ', 'no (antes de vocal)'),
-    V('οὐδέν', 'οὐδέν', 'nada'),
-    V('λέω', 'λέω', 'digo'),
-    V('λέγω', 'λέγω', 'digo'),
-    V('μη λέγεις', 'λέγω', 'no digas'),
-    V('μη φύγεις', 'φεύγω', 'no te vayas'),
-    V('μη σπεύσῃς', 'σπεύδω', 'no te apresures'),
-    V('έρχεται', 'έρχομαι', 'viene'),
-    V('ήρθε', 'έρχομαι', 'vino'),
-    V('θα έρθει', 'έρχομαι', 'vendrá'),
-    V('λέγων', 'λέγω', 'que dice (participio)'),
+    V('προσευχή', 'προσευχή', 'oración'),
+    V('συγχωρώ', 'συγχωρώ', 'perdonar'),
+    V('χρέος', 'χρέος', 'deuda'),
+    V('πειρασμός', 'πειρασμός', 'tentación'),
+    V('πονηρός', 'πονηρός', 'malo, maligno'),
+    V('ἄρτος', 'ἄρτος', 'pan, en griego antiguo'),
+    V('ορθόδοξος', 'ορθόδοξος', 'ortodoxo'),
+    V('Αμήν', 'αμήν', 'amén'),
+    V('όπως', 'όπως', 'como, así como'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'El griego moderno no tiene adverbio negativo: δεν viene de οὐδέν, "nada", y va antes del verbo.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'δεν, μην y μη son la misma palabra en tres grafías; la elección sigue la primera letra del verbo.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'En el griego antiguo οὐ niega el indicativo y μη niega el imperativo y el infinitivo.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T('Hay una única prohibitiva: μη más el imperativo de segunda persona del singular.'),
-    },
+    { n: '1', text: T('Orden antigua en tercera persona: {ἐλθάτω}. Hoy: {ας έρθει}.') },
+    { n: '2', text: T('{ἡμῶν} «nuestro» es hoy {μας}; {ἡμῖν} «a nosotros» también es {μας}.') },
+    { n: '3', text: T('{μή} prohíbe, antes y ahora.') },
   ],
   notes: [
-    {
-      label: T('Posición'),
-      text: T(
-        'La negación en griego es preverbal y fija. En español el "no" también precede al verbo, pero en inglés va detrás, y por eso la traducción automática falla en las dos lenguas.',
-      ),
-    },
-    {
-      label: T('Koiné'),
-      text: T(
-        'μὴ σπεύσῃς no es un imperativo: σπεύσῃς está en el subjuntivo aoristo. La Escritura usa μὴ fuera de la prohibitiva, con el subjuntivo, para pedir y desear, y ese uso es el que el español no distingue de una orden.',
-      ),
-    },
+    { label: T('Nuestro y vuestro sonaban igual'), text: T('Con la pronunciación de hoy, {ἡμῶν} «nuestro» y {ὑμῶν} «vuestro» se leen igual, imón. {μας} y {σας} deshacen la confusión.') },
   ],
   examples: [
-    { text: 'δεν λέω', gloss: T('no digo') },
-    { text: 'δεν έρχεται', gloss: T('no viene') },
-    { text: 'δεν θα έρθει', gloss: T('no vendrá') },
-    { text: 'δεν ήρθε', gloss: T('no vino') },
-    { text: 'μη λέγεις', gloss: T('no digas') },
-    { text: 'μη φύγεις', gloss: T('no te vayas') },
-    { text: 'δεν μπορεί', gloss: T('no puede') },
-    { text: 'οὐ λέγω', gloss: T('no digo (griego antiguo)') },
+    { text: 'πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς', translit: 'páter imón o en tis uranís', gloss: T('Griego antiguo: Padre nuestro, que estás en los cielos.') },
+    { text: 'ἐλθάτω ἡ βασιλεία σου', translit: 'eltháto i vasilía su', gloss: T('Griego antiguo: Venga tu reino.') },
+    { text: 'τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον', translit: 'ton árton imón ton epiúsion dhos imín símeron', gloss: T('Griego antiguo: Danos hoy nuestro pan de cada día.') },
+    { text: 'Δώσε μας σήμερα το ψωμί μας.', translit: 'dhóse mas símera to psomí mas', gloss: T('Griego de hoy: Danos hoy nuestro pan.') },
   ],
   tables: [
-    {
-      caption: T('Las tres grafías'),
-      head: ['Γραφή', 'Πότε', 'Παράδειγμα'],
-      rows: [
-        ['δεν', 'γενική μορφή', 'δεν έρχεται'],
-        ['μην', 'γραπτή, σύμφωνο', 'δεν μπορεί'],
-        ['μη', 'γραπτή, φωνήεν', 'δεν ήρθε'],
-      ],
-    },
-    {
-      caption: T('El par del griego antiguo'),
-      head: ['Άρνηση', 'Ρήμα', 'Παράδειγμα'],
-      rows: [
-        ['οὐ', 'οριστική', 'οὐ λέγω'],
-        ['οὐκ', 'οριστική, φωνήεν', 'οὐκ ἔρχεται'],
-        ['μή', 'προστακτική, άπειρος', 'μή λέγε'],
-      ],
-    },
-    {
-      caption: T('Dónde queda la negación'),
-      head: ['Χρόνος', 'Μορφή'],
-      rows: [
-        ['ενεστώτας', 'δεν μιλάει'],
-        ['αόριστος', 'δεν μίλησε'],
-        ['μέλλοντας', 'δεν θα μιλήσει'],
-      ],
-    },
+    { caption: T('Antiguo y moderno'), head: [T('Mateo 6'), T('Griego de hoy'), T('Sentido')], rows: [['πάτερ ἡμῶν', 'Πατέρα μας', T('Padre nuestro')], ['τὸ ὄνομά σου', 'το όνομά σου', T('tu nombre')], ['ἐλθάτω', 'ας έρθει', T('venga')], ['δὸς ἡμῖν', 'δώσε μας', T('danos')], ['σήμερον', 'σήμερα', T('hoy')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es la forma escrita de la negativa antes de vocal?'),
-    options: [T('δεν'), T('μην'), T('μη'), T('οὐδέν')],
-    answer: 2,
-  },
+  exercise: { kind: 'choose', prompt: T('¿Cómo expresa el griego de hoy {ἐλθάτω} «venga»?'), options: [T('έλα'), T('ας έρθει'), T('ήρθε')], answer: 1, explanation: T('El deseo sobre una tercera persona usa {ας}; {έλα} habla con alguien, y {ήρθε} es pasado.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('___ έρχεται (negativa antes de vocal)'),
-      answer: 'δεν',
-      hint: T('La forma general'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En el griego antiguo, ¿qué negativa va con el imperativo?'),
-      options: [T('οὐ'), T('μή'), T('οὐκ'), T('οὐδέν')],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Negativa y función'),
-      pairs: [
-        { a: 'δεν', b: T('indicativo moderno') },
-        { a: 'οὐ', b: T('indicativo antiguo') },
-        { a: 'μη', b: T('prohibición') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('___ μιλήσεις (prohibitiva)'),
-      answer: 'Μη',
-      hint: T('Con mayúscula'),
-    },
+    { kind: 'fill', prompt: T('Pasa al griego de hoy el {ἡμῶν} de {πάτερ ἡμῶν}: «Πατέρα ___».'), answer: 'μας', hint: T('«Nuestro», después del nombre.'), explanation: T('El posesivo moderno de «nosotros» es {μας}.') },
+    { kind: 'choose', prompt: T('En {τὸν ἄρτον ἡμῶν … δὸς ἡμῖν}, ¿qué se pide?'), options: [T('perdón'), T('pan'), T('un nombre')], answer: 1, explanation: T('{ἄρτον} es el acusativo de {ἄρτος}, el objeto de «da».') },
+    { kind: 'match', prompt: T('Une lo antiguo con lo moderno.'), pairs: [{ a: 'ἄρτος', b: 'ψωμί' }, { a: 'σήμερον', b: 'σήμερα' }, { a: 'πάτερ', b: 'πατέρα' }, { a: 'ἐν τοῖς οὐρανοῖς', b: 'στους ουρανούς' }], answer: [0, 1, 2, 3], explanation: T('Solo «pan» cambió de palabra; los otros cambiaron de forma.') },
   ],
 };

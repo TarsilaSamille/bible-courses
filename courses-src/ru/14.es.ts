@@ -2,182 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
-  section: T('Los pronombres y los numerales'),
-  title: T('Numeral: el sustantivo que cuenta'),
-  subtitle: T('пять, пяти, пятью: el mismo número en seis posiciones'),
-  body: C(`
-## El numeral ruso es un sustantivo
+  title: T('Números en los casos y en orden'),
+  subtitle: T('двум господам, в третий день, двое или трое'),
+  section: T('Pronombres y numerales'),
+  bibleRef: ['MAT.6.24', 'MAT.18.20', '1CO.15.4'],
+  body: C(`Los números también cambian de caso. Y hay otros dos tipos: los que ponen en orden y los que cuentan un grupo.
 
-Un numeral portugués no se flexiona: cinco libros, cinco casas, cinco días. El numeral ruso sí se flexiona, y se flexiona como un sustantivo, no como un adjetivo. Eso significa que tiene seis formas, que esas formas tienen valores de caso, y que la flexión es una propiedad de la palabra y no un accidente de la frase.
+## Dos, tres, cinco en los casos
 
-La consecuencia es que el numeral puede ocupar posiciones que en portugués sólo ocupan los nombres. Пяти es genitivo, y puede ser tanto genitivo de un numeral como de un sustantivo: пяти столов son cinco mesas. Пятью es instrumental, y aparece después de un verbo: благодарю пятью. Quien trate el numeral como un cuantificador fijo yerra la flexión antes de yerra el sentido.
+{два} hace {двух} en genitivo, {двум} en dativo y {двумя} en instrumental. {три} hace {трёх}, {трём}, {тремя}. {пять} sigue a los femeninos en {-ь}: {пяти}, {пятью}.
 
-El paralelo que lo resuelve es el latín. Quinque, quinque, quinque tiene seis formas en latín, exactamente como en ruso, y quien haya leído latín reconocerá el mecanismo de inmediato. La diferencia es que en latín la flexión es opcional en el habla y obligatoria en la escritura, y en ruso es obligatoria en las dos.
+En estos casos el nombre va en el mismo caso que el número, en plural: {двум братьям} «a dos hermanos», {с пятью хлебами} «con cinco panes».
 
-## El paradigma de пять y el de два
+## Primero, segundo
 
-Пять es el patrón: cinco formas para seis posiciones, con una repetida. El instrumental tiene dos formas, пятью, la más común, y пяти, que aparece cuando la palabra siguiente lo exige. El resto coincide.
+Los ordinales son adjetivos: {первый день} «primer día», {вторая книга} «segundo libro», {пятое слово} «quinta palabra». {третий} «tercero» es especial: {третья}, {третье}, {третьи}.
 
-Два es el más irregular del grupo, y es el que se usa todo el tiempo. No tiene forma femenina separada: две книги usa две, y la flexión es la misma. En plural, два pasa a двое cuando cuenta personas, como en двое детей.
+Para decir en qué día ocurre algo, el ruso usa {в} con acusativo: {в первый день} «en el primer día».
 
-Один es el más adjetival de todos. Se flexiona como un adjetivo, con género: один, одна, одно, одни, y cada uno se flexiona como el sustantivo que acompaña. одного дня es genitivo, одному дню es dativo, одном дне es prepositivo. Es el numeral que parece un adjetivo, y por eso es la excepción que confirma la regla.
+## Dos juntos
 
-Сто y двести son una declinación de una sola forma: ста, стам, стами. El sustantivo que va detrás es el que se flexiona, y por eso сто лет tiene лет en genitivo plural, y no столётов.
-
-## Lo que el numeral rige
-
-Después de dos, tres y cuatro el sustantivo va al genitivo singular: два дня, три книги, четыре часа. A partir de cinco, el sustantivo va al genitivo plural: пять дней, двадцать книг, сто человек. La regla ya apareció con los sustantivos, y aquí vuelve porque el numeral es el que cuenta.
-
-Lo que cambia es la dirección: con dos, tres y cuatro es el sustantivo el que se flexiona; con cinco o más es el numeral el que se flexiona. двух дней tiene el numeral en genitivo, y пяти дней también. La diferencia es que el primero tiene sustantivo singular y el segundo plural, y eso es lo que se ve.
-
-Y hay un detalle que sólo aparece en la escritura: en двадцати пяти el numeral es un sustantivo en genitivo, porque lo que sigue es un sustantivo en plural. двадцати два concuerda con la unidad. Una misma frase puede tener dos numerales en dos casos distintos.
-
-## El gancho: el día que se contó
-
-**И был вечер, и было утро: день один.** La fórmula final de cada día de la creación en Génesis tiene la misma forma: un sustantivo en genitivo plural para la parte del día, dos verbos en pasado para lo que pasó, y un numeral adjetival para la cuenta.
-
-Один aquí es adjetivo, no sustantivo. Concurda con день, y día es masculino, y por eso no se ve forma femenina ni neutra. Pero el numeral se flexiona: в первый день, на первый день, о первом дне, con el genitivo, el dativo y el prepositivo del adjetivo.
-
-La cuenta de Génesis llega al séptimo día, y el séptimo es седьмой. También se flexiona como adjetivo, y es lo que la liturgia usa cuando habla del día que viene: Благословен грядущий, bendito el que viene, con грядущий como participio y no como numeral. El sustantivo день es el mismo en toda la narración, y lo que cambia es el numeral que lo cualifica.
-`),
+{двое}, {трое} y {четверо} cuentan personas como grupo, muchas veces sin nombre al lado: {двое или трое} «dos o tres». Con nombre, piden el genitivo plural: {двое детей} «dos niños».`),
   vocab: [
-    V('пять', 'пять', 'cinco; nominativo'),
-    V('пяти', 'пять', 'de cinco; genitivo, dativo y prepositivo'),
-    V('пятью', 'пять', 'cinco; instrumental'),
-    V('два', 'два', 'dos'),
-    V('двух', 'два', 'de dos; genitivo'),
-    V('двум', 'два', 'a dos; dativo'),
-    V('двумя', 'два', 'con dos; instrumental'),
-    V('одной', 'один', 'de una; genitivo femenino'),
-    V('одного дня', 'день', 'de un día; numeral adjetival'),
-    V('двое', 'два', 'dos personas; plural de dos'),
-    V('сто', 'сто', 'cien'),
-    V('ста', 'сто', 'de cien; genitivo, dativo e instrumental'),
-    V('пять дней', 'день', 'cinco días; sustantivo en genitivo plural'),
-    V('два дня', 'день', 'dos días; sustantivo en genitivo singular'),
-    V('день один', 'день', 'el día uno; numeral adjetivo'),
-    V('первый', 'первый', 'primero; ordinal que se flexiona como adjetivo'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En благодарю пятью, ¿qué caso es пятью?'),
-    options: [T('Genitivo'), T('Instrumental'), T('Dativo')],
-    answer: 1,
-    hint: T(
-      'Después de un verbo de movimiento o de acción el instrumental es el caso del medio, del camino y de la compañía.',
-    ),
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('Complete: пять ___ (cinco días)'), answer: 'дней' },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál es el genitivo de два?'),
-      options: [T('два'), T('двух'), T('двум')],
-      answer: 1,
-    },
-    { kind: 'fill', prompt: T('Complete: ___ книги (dos libros)'), answer: 'две' },
+    V('первый', 'первый', 'primero'),
+    V('второй', 'второй', 'segundo'),
+    V('третий', 'третий', 'tercero'),
+    V('двое', 'двое', 'dos (en grupo)'),
+    V('трое', 'трое', 'tres (en grupo)'),
+    V('никто', 'никто', 'nadie'),
+    V('господин', 'господин', 'señor, amo'),
+    V('собраны', 'собрать', 'reunidos'),
+    V('воскреснуть', 'воскреснуть', 'resucitar'),
+    V('дети', 'ребёнок', 'niños, hijos'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('El numeral ruso se flexiona como sustantivo y tiene seis formas, una por caso.'),
-    },
-    {
-      n: '2',
-      text: T(
-        '{Пять} tiene cinco formas distintas: {пяти} cubre el genitivo, el dativo y el prepositivo.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{Два} no tiene forma femenina separada: dos libros usa {две}, y la flexión es la misma.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('{Один} se flexiona como adjetivo, con género: {один}, {одна}, {одно}, {одни}.'),
-    },
-    {
-      n: '5',
-      text: T(
-        'Después de 2 a 4 el sustantivo va al genitivo singular; de 5 en adelante, al genitivo plural.',
-      ),
-    },
+    { n: '1', text: T('Fuera del nominativo y del acusativo, número y nombre van en el mismo caso.') },
+    { n: '2', text: T('Los ordinales concuerdan con el nombre como adjetivos.') },
+    { n: '3', text: T('«En tal día»: {в} + acusativo, {в третий день}.') },
   ],
   notes: [
-    {
-      label: T('Cinco formas o seis'),
-      text: T(
-        'Пять tiene cinco formas para seis posiciones: nominativo пять, genitivo пяти, dativo пяти, acusativo пять, instrumental пятью, prepositivo пяти. El genitivo, el dativo y el prepositivo son la misma palabra. Para quien haya leído latín, el patrón es idéntico al de quinque, y lo que hay que aprender es la lista, no el mecanismo.',
-      ),
-    },
-    {
-      label: T('Dónde el numeral es adjetivo'),
-      text: T(
-        'Один, два, три, cuatro y los ordinales funcionan como adjetivos: concuerdan en género y número con el sustantivo. De cinco en adelante el sustantivo va al plural y el numeral deja de concordar. Una frase como двадцать два días tiene dos concordancias en el mismo sintagma: el compuesto concuerda con la unidad, y la unidad concuerda con día. Lo que se flexiona y lo que no cambia en medio de la frase.',
-      ),
-    },
+    { label: T('El acusativo de dos y tres'), text: T('Con personas, {два}, {три} y {четыре} siguen la regla de los seres vivos: {я вижу двух братьев} «veo a dos hermanos». Con cosas quedan iguales: {я вижу два дома}.') },
   ],
   examples: [
-    { text: 'пять дней', gloss: T('cinco días; sustantivo en genitivo plural') },
-    { text: 'два дня', gloss: T('dos días; sustantivo en genitivo singular') },
-    { text: 'пяти дней', gloss: T('de cinco días; el numeral en genitivo') },
-    { text: 'благодарю пятью', gloss: T('agradezco con cinco; numeral en instrumental') },
-    { text: 'одного дня', gloss: T('de un día; numeral adjetival en genitivo') },
-    { text: 'одной книги', gloss: T('de un libro; numeral adjetival femenino en genitivo') },
-    { text: 'двое детей', gloss: T('dos niños; plural de dos para personas') },
-    { text: 'двух дней', gloss: T('de dos días; sustantivo plural, numeral genitivo') },
-    { text: 'сто лет', gloss: T('cien años; sustantivo en genitivo plural') },
-    {
-      text: 'И был вечер, и было утро: день один',
-      gloss: T('y fue tarde, y fue mañana: el día uno (Gn 1:5)'),
-    },
+    { text: 'Никто не может служить двум господам', translit: 'Nikto ne mozhet sluzhit’ dvum gospodam', gloss: T('Nadie puede servir a dos señores.') },
+    { text: 'где двое или трое собраны во имя Мое', translit: 'gde dvoye ili troye sobranɨ vo imya Moye', gloss: T('Donde dos o tres están reunidos en mi nombre.') },
+    { text: 'воскрес в третий день', translit: 'voskres v tretiy den’', gloss: T('Resucitó al tercer día.') },
   ],
   tables: [
-    {
-      caption: T('Los cinco numerales que aparecen en toda frase'),
-      head: [T('Caso'), T('один'), T('два'), T('три'), T('пять')],
-      rows: [
-        [T('nominativo'), T('один'), T('два'), T('три'), T('пять')],
-        [T('genitivo'), T('одного'), T('двух'), T('трёх'), T('пяти')],
-        [T('dativo'), T('одному'), T('двум'), T('трём'), T('пяти')],
-        [T('acusativo'), T('один'), T('два'), T('три'), T('пять')],
-        [T('instrumental'), T('одним'), T('двумя'), T('тремя'), T('пятью')],
-        [T('prepositivo'), T('об одном'), T('о двух'), T('о трёх'), T('о пяти')],
-      ],
-    },
-    {
-      caption: T('Un numeral en seis posiciones'),
-      head: [T('Caso'), T('пять'), T('два'), T('сто'), T('двадцать')],
-      rows: [
-        [T('nominativo'), T('пять'), T('два'), T('сто'), T('двадцать')],
-        [T('genitivo'), T('пяти'), T('двух'), T('ста'), T('двадцати')],
-        [T('dativo'), T('пяти'), T('двум'), T('стам'), T('двадцати')],
-        [T('acusativo'), T('пять'), T('два'), T('сто'), T('двадцать')],
-        [T('instrumental'), T('пятью'), T('двумя'), T('стами'), T('двадцатью')],
-        [T('prepositivo'), T('о пяти'), T('о двух'), T('о ста'), T('о двадцати')],
-      ],
-    },
-    {
-      caption: T('La regla de la cuenta'),
-      head: [T('Numeral'), T('El sustantivo va'), T('Ejemplo'), T('Qué se flexiona')],
-      rows: [
-        [
-          T('1, 21, 31'),
-          T('nominativo singular'),
-          T('двадцать один день'),
-          T('el numeral, como adjetivo'),
-        ],
-        [T('2, 3, 4'), T('genitivo singular'), T('два дня, три месяца'), T('el sustantivo')],
-        [T('5 a 20, 0'), T('genitivo plural'), T('пять дней, двадцать книг'), T('el numeral')],
-        [
-          T('un compuesto terminado en 2 a 4'),
-          T('genitivo singular'),
-          T('двадцать dos años'),
-          T('el numeral, como sustantivo'),
-        ],
-      ],
-    },
+    { caption: T('Dos, tres y cinco en los casos'), head: [T('Caso'), 'два', 'три', 'пять'], rows: [[T('nominativo'), 'два, две', 'три', 'пять'], [T('genitivo'), 'двух', 'трёх', 'пяти'], [T('dativo'), 'двум', 'трём', 'пяти'], ['instrumental', 'двумя', 'тремя', 'пятью'], [T('prepositivo'), 'двух', 'трёх', 'пяти']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Servir a dos reyes» es:'), options: [T('служить двух царей'), T('служить два царя'), T('служить двум царям')], answer: 2, explanation: T('{служить} pide el dativo, y número y nombre van juntos: {двум царям}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon {пять} en genitivo: «без ___ дней» («sin cinco días»).'), answer: 'пяти', hint: T('Se declina como {жизнь}.'), explanation: T('{пять} cambia {-ь} por {-и}, como {жизни}.') },
+    { kind: 'choose', prompt: T('¿Qué quiere decir {в третий день}?'), options: [T('durante tres días'), T('tres veces al día'), T('en el tercer día')], answer: 2, explanation: T('{третий} es ordinal, y {в} con acusativo marca el día.') },
+    { kind: 'match', prompt: T('Une el número con su ordinal.'), pairs: [{ a: 'один', b: 'первый' }, { a: 'два', b: 'второй' }, { a: 'три', b: 'третий' }, { a: 'пять', b: 'пятый' }], answer: [0, 1, 2, 3], explanation: T('Los dos primeros tienen raíz distinta; los otros se parecen al número.') },
   ],
 };

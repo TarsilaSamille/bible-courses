@@ -2,142 +2,67 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 23,
-  title: T('As preposições e o "a" pessoal'),
-  subtitle: T('amo a Dios — gente leva "a"'),
-  section: T('As preposições'),
-  body: C(`## O {a} pessoal
+  title: T('Os pronomes pessoais'),
+  subtitle: T('yo te amo, se lo doy'),
+  section: T('Os pronomes'),
+  bibleRef: ['JHN.10.27', 'JHN.21.15', 'LUK.10.35', 'JHN.1.10'],
+  body: C(`O pronome fica no lugar de um nome. Ele muda conforme o papel na frase.
 
-O objeto direto de **pessoa** leva o prepositivo {a}, que não existe em português:
+## Quem age
 
-{amo a Dios} «amo a Deus» · {vio a Jesús} «viu Jesus» · {no vi a nadie} «não vi ninguém» · {ama a su prójimo} «ama o seu próximo» (Mc 12:30) · {sirve a Dios} «serve a Deus».
+{yo}, {tú}, {él}, {ella}, {usted}, {nosotros}, {vosotros}, {ellos}, {ellas}, {ustedes}. Mulheres dizem {nosotras}.
 
-Mas **coisas** não levam: {veo la cruz} «vejo a cruz» · {compré un libro} · {tengo un amigo} (aqui {amigo} é substantivo, não pronome).
+## Quem recebe a ação
 
-Dois motivos: as palavras com consoante inicial por som (a + {r} é difícil) e a distinção entre pessoa e coisa, herdada do latim.
+{me}, {te}, {lo}, {la}, {nos}, {os}, {los}, {las}: {te amo} «eu te amo», {las conozco} «eu as conheço». É o objeto direto.
 
-**Exceção importante**: o {a} desaparece antes de {el} — {ama al prójimo} «ama o próximo».
+## A quem
 
-## O repertório
+Só muda a terceira pessoa: {le}, {les}: {le doy pan} «dou-lhe pão». É o objeto indireto.
 
-• {a} — a, para · {en} — em, dentro · {de} — de, procedência
-• {con} — com · {sin} — sem · {sobre} — sobre, a respeito
-• {entre} — entre · {hacia} — em direção a · {hasta} — até
-• {desde} — desde (origem) · {tras} — atrás, transpassado (transparente!)
-• {durante} — durante · {hacia} — perto de (tempo)
+## Os dois juntos
 
-## Contrações
+Primeiro a pessoa, depois a coisa: {me lo da} «ele me dá isso». {le} e {les} viram {se} antes de {lo}, {la}, {los}, {las}: {se lo doy} «dou-lho, dou isso a ele».
 
-{a} + {el} = {al} · {de} + {el} = {del}. Nada mais contrai.
+## O lugar
 
-{al tercer día} «ao terceiro dia» (Gn 1:5) · {la palabra del Señor} «a palavra do Senhor».
+Antes do verbo conjugado; no fim do infinitivo, do gerúndio e da ordem: {quiero verte} «quero te ver», {dímelo} «dize-mo». A frase pode começar por ele: {Me llama} «chama-me».
 
-## Preposições de conteúdo religioso
+## Depois de preposição
 
-{en} com {crer}: {creo en Dios} «creio em Deus» (não {creo a Dios}!).
-{sin} em afirmações fortes: {sin fe} «sem fé» (Hb 11:6: {es imposible} «é impossível»).
-{con} = companhia: {conmigo} · {con Dios} · {con Él}.
-{por} = agente: {enviado por Dios}.
-
-Ex.: {¿Por qué me has abandonado?} «por que me abandonaste?» (Mt 27:46) — {por} de causa; {A Dios le debo} «devo a Deus» — {de} de origem.`),
+{mí}, {ti}, {él}, {ella}: {para mí}, {a ti}. Muitas vezes os dois aparecem, para dar destaque: {a mí me ama}.`),
   vocab: [
-    V('a', 'a', 'a (pessoal!)'),
-    V('al', 'al', 'ao (= a + el)'),
-    V('del', 'del', 'do (= de + el)'),
-    V('en', 'en', 'em'),
-    V('sin', 'sin', 'sem'),
-    V('hasta', 'hasta', 'até'),
-    V('desde', 'desde', 'desde'),
-    V('a Dios', 'Dios', 'a Deus (pessoa: leva a!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Por que "amo A Dios"?'),
-    options: [
-      T('Objeto-direto PESSOA leva "a" pessoal'),
-      T('Porque é plural'),
-      T('Porque é futuro'),
-      T('Por acaso'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete a preposição de crença: "Creo ___ Dios" (creio em Deus)'),
-      answer: 'en',
-      hint: T('Regra §5: crer usa «en».'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase está correta?'),
-      options: [T('Veo la cruz'), T('Veo a cruz'), T('Veo a la cruz'), T('Veo el cruz')],
-      answer: 0,
-      hint: T('Regra §1: coisas NÃO levam «a».'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a preposição ao seu valor'),
-      pairs: [
-        { a: T('{a}'), b: T('direção / pessoa') },
-        { a: T('{de}'), b: T('origem, posse') },
-        { a: T('{con}'), b: T('companhia') },
-        { a: T('{sin}'), b: T('privação') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('yo', 'yo', 'eu'),
+    V('tú', 'tú', 'tu, você'),
+    V('él', 'él', 'ele'),
+    V('ella', 'ella', 'ela'),
+    V('nosotros', 'nosotros', 'nós'),
+    V('ellos', 'ellos', 'eles'),
+    V('me', 'me', 'me'),
+    V('te', 'te', 'te'),
+    V('lo', 'lo', 'o, isso'),
+    V('le', 'le', 'lhe'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Objetos diretos de pessoa levam a: amo a Dios, vi a Jesús, no vi a nadie.'),
-    },
-    { n: '2', text: T('Objetos diretos de coisa não levam a: veo la cruz, tengo un libro.') },
-    { n: '3', text: T('Antes de «el», a + el = al; de + el = del. Nenhuma outra contração.') },
-    { n: '4', text: T('Com pronome indireto (le, me, nos) o a some: le dio, me dio, nos dio.') },
-    { n: '5', text: T('Crer usa «en» (creo en Dios); saber usa «de» (sé de aquí).') },
+    { n: '1', text: T('Ordem: pessoa + coisa: {me lo}, {te la}, {nos los}.') },
+    { n: '2', text: T('{le} ou {les} + {lo} vira {se lo}.') },
+    { n: '3', text: T('Antes do verbo conjugado; preso ao infinitivo, ao gerúndio e à ordem.') },
   ],
   notes: [
-    {
-      label: T('O {a} pessoal é obrigatório'),
-      text: T(
-        'Antes de {lo}, {la}, {los}, {las} o {le}, o substantivo recebe o {a} que não existia sozinho: {a} + {el} → {al}. A forma elide-se diante de vogal: {amigo}, no {al amigo}.',
-      ),
-    },
+    { label: T('le no lugar de lo'), text: T('Na Reina-Valera aparece {le} como objeto direto para um homem: {el mundo no le conoció} «o mundo não o conheceu». É um uso comum na Espanha e aceito no singular. Na América se diz {no lo conoció}.') },
   ],
   examples: [
-    { text: '{amo a Dios}', gloss: T('Amo a Deus (pessoa → a pessoal).') },
-    { text: '{veo la cruz}', gloss: T('Vejo a cruz (coisa → sem a).') },
-    { text: '{al tercer día}', gloss: T('Ao terceiro dia (a + el = al).') },
-    { text: '{creo en Dios}', gloss: T('Creio em Deus (en de crença!).') },
+    { text: 'y yo las conozco, y me siguen', gloss: T('E eu as conheço, e elas me seguem.') },
+    { text: 'tú sabes que te amo', gloss: T('Tu sabes que te amo.') },
+    { text: 'yo te lo pagaré cuando regrese', gloss: T('Eu te pagarei quando voltar.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Preposições essenciais'),
-      head: [T('Preposição'), T('Valor'), T('Exemplo')],
-      rows: [
-        ['{a}', 'direção, pessoa', '{amo a Dios}'],
-        ['{en}', 'lugar, crer', '{creo en Dios}'],
-        ['{de}', 'origem, posse', '{la palabra del Señor}'],
-        ['{con}', 'companhia', '{con Él}'],
-        ['{sin}', 'privação', '{sin fe}'],
-        ['{sobre}', 'sobre, tema', '{sobre la fe}'],
-        ['{entre}', 'entre', '{entre nosotros}'],
-        ['{hasta}', 'até', '{hasta el fin}'],
-        ['{desde}', 'desde (origem)', '{desde el principio}'],
-        ['{por}', 'causa, agente', '{por Dios}'],
-        ['{para}', 'finalidade', '{para salvar}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — O «a» pessoal: quando aparece'),
-      head: [T('Caso'), T('Exemplo'), T('Usa «a»?')],
-      rows: [
-        [T('pessoa'), '{amo a Dios}', T('sim')],
-        [T('coisa'), '{veo la cruz}', T('não')],
-        [T('pessoa + el'), '{ama al prójimo}', T('vira al')],
-        [T('pronombre «le» (indireto)'), '{Le doy el libro}', T('não (sem «a»!)')],
-        [T('verbo de movimento'), '{Voy a la casa}', T('não («a» = direção!)')],
-      ],
-    },
+    { caption: T('Os pronomes'), head: [T('Quem age'), T('Direto'), T('Indireto'), T('Com preposição')], rows: [['yo', 'me', 'me', 'mí'], ['tú', 'te', 'te', 'ti'], ['él', 'lo', 'le', 'él'], ['ella', 'la', 'le', 'ella'], ['nosotros', 'nos', 'nos', 'nosotros'], ['vosotros', 'os', 'os', 'vosotros'], ['ellos', 'los', 'les', 'ellos'], ['ellas', 'las', 'les', 'ellas']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Dou o pão a Pedro» com dois pronomes é:'), options: [T('Le lo doy'), T('Lo le doy'), T('Se lo doy')], answer: 2, explanation: T('{le} vira {se} antes de {lo}, e a pessoa vem primeiro.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Troque {el libro} por um pronome: «Leo el libro. ___ leo cada día».'), answer: 'lo', hint: T('Objeto direto, masculino singular.'), explanation: T('O pronome concorda com o nome que substitui, em gênero e número.') },
+    { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('Quiero ver tú'), T('Quiero ver ti'), T('Quiero verte')], answer: 2, explanation: T('O pronome gruda no fim do infinitivo. {tú} é quem age, e {ti} só vai depois de preposição.') },
+    { kind: 'match', prompt: T('Ligue o sujeito ao pronome de objeto direto.'), pairs: [{ a: 'yo', b: 'me' }, { a: 'tú', b: 'te' }, { a: 'ella', b: 'la' }, { a: 'ellos', b: 'los' }], answer: [0, 1, 2, 3], explanation: T('Só na terceira pessoa o objeto direto mostra o gênero.') },
   ],
 };

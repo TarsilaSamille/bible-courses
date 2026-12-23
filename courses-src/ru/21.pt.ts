@@ -2,68 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 21,
-  title: T('Imperativo, desire e finalidade'),
-  subtitle: T('скажи! — пусть — чтобы'),
+  title: T('Ordem, desejo e finalidade'),
+  subtitle: T('слушай! да будет! чтобы вы имели'),
   section: T('O verbo: tempo, modo e negação'),
-  body: C(
-    'O imperativo russo é formado normalmente a partir da segunda pessoa do singular ou da terceira do plural do futuro: ты скажешь dá скажи, вы скажете dá скажите. Para ты, quando a tonicidade fica na sílaba final, usa-se muitas vezes o tema sem -те: читайте vira читай; пишите vira пиши. Para "nós" usa-se пойдём, "vamos". Os imperativos de быть são будь e будьте, e não будься. A negação usa не antes do verbo: не говори, "não fale", ou не скажи, "não diga desta vez"; a escolha do aspecto altera o alcance da proibição. пусть exprime desejo ou ordem na terceira pessoa e normalmente recebe forma de presente ou de futuro: пусть будет свет, "haja luz", ou пусть придёт, "que ele venha". Na oração do Pai-Nosso, да святится e да будет são construções optativas paralelas. Uma oração de finalidade usa normalmente чтобы. Se as duas orações têm o mesmo sujeito, o verbo aparece no infinitivo: Он читает, чтобы понять, "Ele lê para compreender". Se os sujeitos diferem, o verbo aparece no passado: Чтобы ты веровал, "para que creias", Он говорит, чтобы я понял, "Ele fala para que eu compreenda". Portanto чтобы não é apenas um marcador do passado.',
-  ),
+  bibleRef: ['MRK.12.29', 'MAT.6.10', 'JHN.16.33', 'EXO.20.13'],
+  body: C(`Para mandar, desejar e dizer para quê, o russo tem três recursos simples.
+
+## A ordem
+
+Parte-se da forma de «eles», no presente ou no futuro perfectivo, e tira-se o final. Depois de vogal se põe {-й}: {читают}, {читай!} «lê!». Depois de consoante se põe {-и}, ou {-ь} quando a forma de «eu» não tem acento no final: {говорят}, {говори!} «fala!»; {приготовят}, {приготовь!} «prepara!».
+
+Para várias pessoas, ou por respeito, junta-se {-те}: {читайте!}, {говорите!}. {будь!} «sê!» segue a regra; {дай!} «dá!» é irregular. Depois de duas consoantes fica {-и}: {помни!} «lembra-te!».
+
+## A proibição
+
+Um mandamento negativo costuma usar o imperfectivo: {не убивай} «não mates», {не бойся} «não temas».
+
+## O desejo
+
+{пусть} mais o verbo na terceira pessoa é «que ele faça»: {пусть он читает} «que ele leia». Na Bíblia e na oração aparece {да}: {да будет свет} «haja luz».
+
+## A finalidade
+
+{чтобы} é «para, para que». Com o mesmo sujeito leva infinitivo: {я пришёл, чтобы читать} «vim para ler». Com outro sujeito leva a forma do passado: {я хочу, чтобы ты читал} «quero que leias».`),
   vocab: [
-    V('скажи', 'сказать', 'diz'),
-    V('читай', 'читать', 'lê'),
-    V('будьте', 'быть', 'sejam'),
-    V('пусть будет', 'быть', 'seja'),
-    V('чтобы', 'чтобы', 'para que'),
-    V('не говори', 'говорить', 'não fale'),
-    V('пойдём', 'пойти', 'vamos'),
-    V('да святится', 'святиться', 'seja santificado'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Como se diz “haja luz” com desejo?'),
-    options: [T('будет свет'), T('пусть будет свет'), T('будь свет')],
-    answer: 1,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('Complete o imperativo: скаж…'), answer: 'и' },
-    { kind: 'fill', prompt: T('Complete: Он читает, ___ понять'), answer: 'чтобы' },
-    {
-      kind: 'choose',
-      prompt: T('Qual negação combina com fala habitual?'),
-      options: [T('не говори'), T('не сказал'), T('не сказать')],
-      answer: 0,
-    },
+    V('слушать', 'слушать', 'escutar'),
+    V('пусть', 'пусть', 'que (desejo)'),
+    V('да', 'да', 'que (desejo solene); sim'),
+    V('чтобы', 'чтобы', 'para, para que'),
+    V('воля', 'воля', 'vontade'),
+    V('единый', 'единый', 'único, uno'),
+    V('убивать', 'убивать', 'matar'),
+    V('будь', 'быть', 'sê!'),
+    V('дай', 'дать', 'dá!'),
+    V('имели', 'иметь', 'tivésseis; tinham'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Com {чтобы}, o verbo fica no infinitivo se o sujeito é o mesmo; no passado se difere.',
-      ),
-    },
+    { n: '1', text: T('Várias pessoas ou respeito: imperativo + {-те}.') },
+    { n: '2', text: T('Desejo: {пусть} ou {да} + terceira pessoa.') },
+    { n: '3', text: T('{чтобы} + infinitivo com o mesmo sujeito; {чтобы} + passado com outro.') },
   ],
   notes: [
-    {
-      label: T('Чтобы informa, não marca'),
-      text: T(
-        'Depois de {чтобы}, o tempo do verbo não é um resíduo: é informação. Se os sujeitos são o mesmo, aparece o infinitivo; se são diferentes, o passado — e é essa diferença que resolve o que se está dizendo.',
-      ),
-    },
+    { label: T('O pedido e o aspecto'), text: T('Um pedido de ato único costuma ir no perfectivo: {дай мне хлеб} «dá-me pão». Uma ordem que vale para muitas vezes vai no imperfectivo: {читай каждый день} «lê todos os dias».') },
   ],
   examples: [
-    { text: 'Он читает, чтобы понять', gloss: T('Ele lê para entender') },
-    { text: 'Пусть будет свет', gloss: T('Haja luz') },
+    { text: 'слушай, Израиль! Господь Бог наш есть Господь единый', translit: 'slushay, Izrail’! Gospod’ Bog nash yest’ Gospod’ yedinɨy', gloss: T('Escuta, Israel! O Senhor nosso Deus é o único Senhor.') },
+    { text: 'да будет воля Твоя', translit: 'da budet volya Tvoya', gloss: T('Seja feita a tua vontade.') },
+    { text: 'чтобы вы имели во Мне мир', translit: 'chtobɨ vɨ imeli vo Mne mir', gloss: T('Para que em mim tenhais paz.') },
+    { text: 'Не убивай.', translit: 'Ne ubivay.', gloss: T('Não mates.') },
   ],
   tables: [
-    {
-      caption: T('Formação do imperativo'),
-      head: ['Pessoa', 'Futuro', 'Imperativo'],
-      rows: [
-        ['ты', 'скажешь', 'скажи'],
-        ['вы', 'скажете', 'скажите'],
-        ['мы', 'скажем', 'скажем / скажемте'],
-        ['они', 'скажут', '—'],
-      ],
-    },
+    { caption: T('O imperativo'), head: [T('Infinitivo'), T('Eles'), T('Tu'), T('Vós')], rows: [['читать', 'читают', 'читай', 'читайте'], ['говорить', 'говорят', 'говори', 'говорите'], ['любить', 'любят', 'люби', 'любите'], ['приготовить', 'приготовят', 'приготовь', 'приготовьте'], ['дать', 'дадут', 'дай', 'дайте'], ['быть', 'будут', 'будь', 'будьте']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Quero que ele leia» é:'), options: [T('Я хочу, чтобы он читал.'), T('Я хочу, чтобы он читает.'), T('Я хочу, чтобы он читать.')], answer: 0, explanation: T('Com outro sujeito, {чтобы} pede a forma do passado.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Dirija a várias pessoas a ordem {слушай!}: ___'), answer: 'слушайте', hint: T('Compare {читай} e {читайте}.'), explanation: T('O plural do imperativo se faz com {-те}.') },
+    { kind: 'choose', prompt: T('O que exprime {да} em {да будет свет}?'), options: [T('um desejo ou decreto'), T('uma pergunta'), T('uma negação')], answer: 0, explanation: T('Com a terceira pessoa, este {да} é solene: «haja luz».') },
+    { kind: 'match', prompt: T('Ligue o infinitivo ao imperativo.'), pairs: [{ a: 'дать', b: 'дай' }, { a: 'быть', b: 'будь' }, { a: 'любить', b: 'люби' }, { a: 'читать', b: 'читай' }], answer: [0, 1, 2, 3], explanation: T('{дай} é irregular; os outros saem da forma de «eles».') },
   ],
 };

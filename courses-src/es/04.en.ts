@@ -2,119 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  title: T('Indefinite articles'),
-  subtitle: T('un/una/unos/unas — and when they vanish'),
-  section: T('Articles'),
-  body: C(`## The system
+  title: T('The indefinite article'),
+  subtitle: T('un pastor, una mujer, unos pescadores'),
+  section: T('The article'),
+  bibleRef: ['JHN.4.7', 'JHN.3.1', 'MRK.4.36'],
+  body: C(`The indefinite article, "a" or "an", presents something for the first time. The forms are {un}, {una}, {unos}, {unas}.
 
-The indefinite article renders Portuguese "um" and English indefinite "a": {un} (m. sg.), {una} (f. sg.), {unos} and {unas}. The plural is **not** automatically "some": it is the ordinary plural, {un libro}/{unos libros}, {una casa}/{unas casas}.
+## un and uno
 
-Like the definite, {un} becomes {un agua} when the feminine begins with stressed {a}.
+Before a masculine noun write {un}: {un hombre} "a man". {uno}, with {-o}, stands alone or is used for counting: {uno de los doce} "one of the twelve".
 
-## When the article DISAPPEARS
+## The feminine
 
-1. **After {ser}** with a profession, religion or nationality: {Es médico} "he is a doctor" · {Es española} "she is Spanish" · {Son estudiantes} "they are students". But with an **adjective** the {un} returns: {Es un buen médico} · {Fue una estudiante excelente}.
-2. **With {otro}, {cierto}, {algun}, {cada}, {varios}, {todos}, {muchos}**: {otro día} "another day" · {cada uno} "each one" · {algún día} "some day".
-3. **With nouns already made countable by context**: {Tengo libros} "I have books" (no need to say how many).
-4. In fixed measure and quantity phrases: {un poco de} "a little" · {una taza de} "a cup of".
+{una mujer} "a woman", {una casa} "a house". Before a stressed {a}, the usual form is {un}: {un alma} "a soul".
 
-## {uno} as a pronoun
+## The plural
 
-{uno} (never {un uno}!) is a personal indefinite pronoun: {Uno nunca sabe} "one never knows" · {Uno solo} "only one" · {Uno mismo} "oneself".
+{unos} and {unas} mean "some": {unos pastores} "some shepherds". Before a number they mean "about": {unos veinte hombres} "about twenty men".
 
-Ex.: {a cada uno conforme su capacidad} "each according to his ability" (Matt 25:15) — {a} is a preposition, {cada uno} already means "each one".`),
+## When it disappears
+
+Before {otro} "another", {medio} "half a", {cien} "a hundred" and {mil} "a thousand" there is no {un}: {otro día} "another day", {medio pan} "half a loaf". A plain profession has none either: {Pedro es pescador} "Peter is a fisherman". With an adjective it returns: {es un buen pastor} "he is a good shepherd".`),
   vocab: [
-    V('un', 'un', 'a (masc.)'),
-    V('una', 'un', 'a (fem.)'),
-    V('unos', 'un', 'some (plural!)'),
-    V('otro día', 'otro', 'another day (no "un"!)'),
-    V('cada uno', 'uno', 'each one'),
-    V('uno', 'uno', 'one, someone (pronoun!)'),
-    V('un agua', 'agua', 'a water (euphony!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"Es maestro" vs "Es un buen maestro"?'),
-    options: [
-      T('Same'),
-      T('No adjective, no "un"; WITH adjective, "un" returns'),
-      T('The opposite'),
-      T('Both wrong'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete with no article: "___ buena maestra" (she is a good teacher)'),
-      answer: 'una',
-      hint: T('With an adjective, un returns.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence follows the rule?'),
-      options: [
-        T('Tengo un libros'),
-        T('Tengo otros libros'),
-        T('Tengo unos libros'),
-        T('Tengo libros'),
-      ],
-      answer: 1,
-      hint: T('Rule §2: with otro, never un.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Replace with "uno": "Ningún hombre puede ___ mismo"'),
-      answer: 'salvar',
-      hint: T('Formula: poder uno mismo + verb.'),
-    },
+    V('pastor', 'pastor', 'shepherd'),
+    V('mujer', 'mujer', 'woman'),
+    V('pescador', 'pescador', 'fisherman'),
+    V('barca', 'barca', 'boat'),
+    V('otro', 'otro', 'another, other'),
+    V('medio', 'medio', 'half'),
+    V('uno', 'uno', 'one'),
+    V('doce', 'doce', 'twelve'),
+    V('veinte', 'veinte', 'twenty'),
+    V('cien', 'cien', 'a hundred'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Professions and nationalities after ser drop un: Es maestro — but Es un buen maestro WITH adjectives.',
-      ),
-    },
-    { n: '2', text: T('With otro/cierto/tal, never un: otro día (another day!).') },
-    {
-      n: '3',
-      text: T('Uno is a pronoun and never takes un: uno nunca sabe, cada uno, uno mismo.'),
-    },
+    { n: '1', text: T('{un} before the noun; {uno} alone.') },
+    { n: '2', text: T('No {un} before {otro}, {medio}, {cien}, {mil}.') },
+    { n: '3', text: T('{unos} + number means "about".') },
   ],
   notes: [
-    {
-      label: T('Lo = o + lo'),
-      text: T(
-        '{lo} does not stand alone: it is {a} + {lo} with the {a} absorbed. So {lo vi} can be "the I" or "I saw it" — context decides, not grammar.',
-      ),
-    },
+    { label: T('Another'), text: T('English "another" is "an" + "other", but Spanish just says {otro hombre}, with no article before it.') },
   ],
   examples: [
-    { text: '{un libro}', gloss: T('A book.') },
-    { text: '{unos días}', gloss: T('Some days.') },
-    { text: '{cada uno}', gloss: T('Each one (Matt 25:15).') },
-    { text: '{otro día}', gloss: T('Another day — no un.') },
+    { text: 'Vino una mujer de Samaria a sacar agua', gloss: T('A woman of Samaria came to draw water.') },
+    { text: 'Había un hombre de los fariseos', gloss: T('There was a man of the Pharisees.') },
+    { text: 'y había también con él otras barcas', gloss: T('And there were also other boats with him.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Indefinites'),
-      head: [T('Number'), T('Masculine'), T('Feminine')],
-      rows: [
-        [T('Singular'), '{un}', '{una}'],
-        [T('Plural'), '{unos}', '{unas}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Where the indefinite shows up and where it vanishes'),
-      head: [T('Context'), T('With indefinite'), T('Without indefinite')],
-      rows: [
-        [T('profession (ser)'), '{Es un médico}', '{Es médico}'],
-        [T('profession + adjective'), '{Es un buen médico}', '—'],
-        [T('nationality'), '{Es un americano}', '{Es americano}'],
-        [T('bare countable'), '—', '{Tengo libros}'],
-        [T('quantifiers'), '—', '{otro día}, {algún día}'],
-      ],
-    },
+    { caption: T('The indefinite article'), head: [T('Gender'), 'Singular', 'Plural'], rows: [[T('masculine'), 'un pastor', 'unos pastores'], [T('feminine'), 'una mujer', 'unas mujeres']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you say "another day"?'), options: [T('un otro día'), T('otro día'), T('uno otro día')], answer: 1, explanation: T('{otro} does not take {un} before it.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with the indefinite article: "Vino ___ mujer" ("A woman came").'), answer: 'una', hint: T('Feminine singular.'), explanation: T('{mujer} is feminine singular, hence {una}.') },
+    { kind: 'choose', prompt: T('{unos veinte hombres} means:'), options: [T('exactly twenty men'), T('about twenty men'), T('twenty times one man')], answer: 1, explanation: T('Before a number, {unos} shows an approximate amount.') },
+    { kind: 'match', prompt: T('Match the article with the noun.'), pairs: [{ a: 'un', b: 'pastor' }, { a: 'una', b: 'barca' }, { a: 'unos', b: 'pescadores' }, { a: 'unas', b: 'mujeres' }], answer: [0, 1, 2, 3], explanation: T('The article follows the gender and number of the noun.') },
   ],
 };

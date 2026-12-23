@@ -2,133 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
-  title: T('O alfabeto e a pronúncia'),
-  subtitle: T('ñ, ll, rr, j — como soa'),
-  section: T('O espanhol'),
-  body: C(`## O alfabeto
+  title: T('As letras e os sons'),
+  subtitle: T('niño, llamar, perro, hijo, gente'),
+  section: T('Sons e acentos'),
+  bibleRef: ['JHN.10.11', 'PSA.23.1'],
+  body: C(`A escrita do espanhol é bem regular: vendo a palavra, você quase sempre sabe como lê-la.
 
-O espanhol usa o alfabeto latino com 27 letras próprias. As cinco vogais são {a, e, i, o, u} e {i} forma hiato depois de outra vogal ({país}, {día}) mas ditongo com consoantes ({bien}). As consoantes que mais confundem quem fala português:
+## Cinco vogais claras
 
-{ñ} — «nh» brasileiro, jota graveyard: {niño} «menino», {mañana} «amanhã», {año} «ano».
-{ll} — jota na Espanha, «y» na América: {llamar} «chamar» (ES) / {llamar} «discar» (MX), {caballo} «cavalo» (ES) / {caballo} «cavalo» (MX).
-{rr} — vibrante forte no início e depois de {n, l, s}: {perro} «cachorro», {Israel}, {honra}.
-{j} — jota sempre: {Jesús}, {Juan}, {julio}, {joven}.
+{a}, {e}, {i}, {o}, {u} têm um som só cada uma. O {o} final continua «ô», não vira «u»: {hijo} «filho». Não há vogal nasal como o nosso «ã».
 
-## Regras de leitura
+## Letras novas
 
-{c} = {k} antes de {a, o, u} ({casa}); = {s} na América / {θ} (como «think») na Espanha antes de {e, i} ({cielo}, {cerveza}). A RAE considera o {z} também {θ} na Espanha: {cruz}, {luz}.
-{g} = jota antes de {a, o, u} ({gato}) ou {j} suave antes de {e, i} ({gente}); para manter o som duro escreve {gue} ou {guí}: {guía}, {güero}. 
-{h} é sempre muda: {hombre} lê-se «ombre», {hoy} «hoje».
-{v} soa como {b}: {vida}, {vino} «vinho».
-{y} = {i} entre vogais: {hoy} «hoje», {ley} «lei»; = {ʝ} (jota) inicial ou após consoante: {yo}, {muy}.
+{ñ} soa como «nh»: {niño} «menino». {ll} soa hoje, em quase toda parte, igual ao {y}: {llamar} «chamar». A pronúncia varia entre um «i» rápido e um «dj» suave.
 
-## Europeu × americano
+## O r e o rr
 
-Quatro pares resumem quase toda a diferença de pronúncia: {z} = θ/ s; {c} + e/i = θ/ s; {ll} = /ʝ/ na Espanha («ley» = «leia») mas /ʝ/ ou /j/ na América («ley» = «leí»); {ll} + i = /ʝ/ (lojeria) só na Espanha. O texto bíblico castelhano (Reina-Valera 1960) segue o padrão peninsular, mas o texto usado na América segue o padrão americano.
+Entre vogais, {r} é leve, como em «cara»: {pero} «mas». {rr} é longo e vibra na ponta da língua: {perro} «cachorro». No começo da palavra, o {r} simples também vibra forte: {rey} «rei».
 
-Ex.: {Dios} «Deus» · {luz} «luz» · {niño} «menino» — leia em voz alta desde já!`),
+## j, g e h
+
+{j} é um sopro forte na garganta: {hijo}. Antes de {e} e {i}, o {g} soa igual: {gente} «gente». O {h} não se pronuncia: {hombre} «homem».
+
+## b, v, z, c
+
+{b} e {v} têm o mesmo som, o de «b»: {vida} «vida». {z}, e {c} antes de {e} e {i}, soam «s» na América e, em grande parte da Espanha, como o «th» do inglês «think»: {cielo} «céu», {corazón} «coração».`),
   vocab: [
-    V('niño', 'niño', 'menino (ñ!)'),
-    V('perro', 'perro', 'cachorro (rr!)'),
-    V('pero', 'pero', 'mas (r simples!)'),
+    V('niño', 'niño', 'menino, criança'),
+    V('hijo', 'hijo', 'filho'),
+    V('hombre', 'hombre', 'homem'),
+    V('gente', 'gente', 'gente, pessoas'),
+    V('rey', 'rey', 'rei'),
     V('cielo', 'cielo', 'céu'),
-    V('hombre', 'hombre', 'homem (h mudo!)'),
-    V('luz', 'luz', 'luz'),
-    V('vino', 'vino', 'vinho (v = b!)'),
-    V('hoy', 'hoy', 'hoje (y = i!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Diferença "perro" × "pero"?'),
-    options: [
-      T('Só ortografia'),
-      T('rr vibrante (cachorro) × r simples (mas)!'),
-      T('Plural × singular'),
-      T('Iguais'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Em "hombre", a letra h…'),
-      options: [
-        T('Soa como /x/'),
-        T('É muda (lê-se «ombre»)'),
-        T('Soa como /h/ German'),
-        T('Só no plural'),
-      ],
-      answer: 1,
-      hint: T('Regra §3.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete com a letra que falta: me__ino (menino)'),
-      answer: 'ñ',
-      hint: T('Soa como «nh» em português.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a letra ao som'),
-      pairs: [
-        { a: T('j'), b: T('jota, sempre') },
-        { a: T('v'), b: T('soa como b') },
-        { a: T('c + e/i'), b: T('s na América, th na Espanha') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
+    V('corazón', 'corazón', 'coração'),
+    V('vida', 'vida', 'vida'),
+    V('perro', 'perro', 'cachorro'),
+    V('llamar', 'llamar', 'chamar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Ñ, ll e rr são letras próprias: niño (menino), calle (rua), perro (cachorro) × pero (mas).',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'C e G mudam antes de e/i: cielo (céu), gente (gente). J é sempre jota: Jesús, Juan.',
-      ),
-    },
-    { n: '3', text: T('H é mudo (hombre lê-se «ombre») e V soa como B (vida).') },
-    { n: '4', text: T('Y é vogal antes de outra vogal (hoy) e consoante (muy).') },
+    { n: '1', text: T('{b} e {v} soam igual; o {h} é mudo.') },
+    { n: '2', text: T('{r} vibra forte no começo da palavra; entre vogais, só {rr} vibra forte.') },
+    { n: '3', text: T('{g} antes de {e} e {i} soa como {j}.') },
   ],
   notes: [
-    {
-      label: T('Escute antes de ler'),
-      text: T(
-        'O {ñ} é o único som que não existe em português; o {j} spanish soa como o {ʒ} do francês, e o {h} é sempre mudo. O {ll} hoje soa como {y}, exceto em muitas regiões da América, onde se conserva o som de palatal.',
-      ),
-    },
+    { label: T('O u que não soa'), text: T('Em {que}, {qui}, {gue}, {gui} o {u} não se pronuncia: {querer}, {guerra}. Para que soe, escrevem-se dois pontos: {vergüenza} «vergonha».') },
   ],
   examples: [
-    { text: '{Dios}', gloss: T('Deus.') },
-    { text: '{luz}', gloss: T('Luz.') },
-    { text: '{niño}', gloss: T('Menino (ñ!).') },
-    { text: '{hombre}', gloss: T('Homem (h mudo!).') },
-    { text: '{mañana}', gloss: T('Amanhã (ñ!).') },
+    { text: 'Yo soy el buen pastor', gloss: T('Eu sou o bom pastor.') },
+    { text: 'Jehová es mi pastor', gloss: T('Jeová é o meu pastor.') },
+    { text: 'El niño llama al perro.', gloss: T('O menino chama o cachorro.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Letras problemáticas'),
-      head: [T('Letra'), T('Valor'), T('Exemplo')],
-      rows: [
-        [T('ñ'), T('«nh» (Brasil); jota grave'), T('{niño}')],
-        [T('ll'), T('jota (Espanha) / i (América)'), T('{caballo}')],
-        [T('rr'), T('vibrante forte'), T('{perro}')],
-        [T('h'), T('muda'), T('{hombre}')],
-        [T('z'), T('s (América) / th (Espanha)'), T('{luz}')],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Peninsular × americano'),
-      head: [T('Palavra'), T('Espanha'), T('América')],
-      rows: [
-        ['{cerveza}', T('«zerbesa»'), T('«sabesa»')],
-        ['{ley}', T('«lei» (ler)'), T('«lei» (leu, doeu)')],
-        ['{vaca}', T('«baca»'), T('«baca» (uai!)')],
-      ],
-    },
+    { caption: T('Letras que pedem atenção'), head: [T('Letra'), T('Som'), T('Exemplo')], rows: [['ñ', T('«nh»'), 'niño'], ['j', T('sopro forte de garganta'), 'hijo'], ['g + e, i', T('igual ao {j}'), 'gente'], ['h', T('não soa'), 'hombre'], ['rr', T('vibração longa'), 'perro']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Em qual palavra o {r} vibra forte?'), options: [T('pero'), T('rey'), T('cara')], answer: 1, explanation: T('No começo da palavra, um {r} só já vibra forte. Entre vogais ele é leve.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «el padre y el ___» («o pai e o filho»).'), answer: 'hijo', hint: T('A primeira letra não se pronuncia.'), explanation: T('{hijo} começa com {h} mudo, e o {j} soa forte na garganta.') },
+    { kind: 'choose', prompt: T('Em qual palavra o {g} soa como {j}?'), options: [T('gracia'), T('gente'), T('guerra')], answer: 1, explanation: T('O {g} soa como {j} antes de {e} e {i}. Em {guerra} há um {u} no meio, que o mantém duro.') },
+    { kind: 'match', prompt: T('Ligue a palavra ao que ela mostra.'), pairs: [{ a: 'hombre', b: T('uma letra muda') }, { a: 'perro', b: T('um r longo') }, { a: 'niño', b: T('som de «nh»') }, { a: 'cielo', b: T('c que muda de som na Espanha') }], answer: [0, 1, 2, 3], explanation: T('{h} não soa, {rr} vibra, {ñ} é «nh», e o {c} antes de {i} varia conforme a região.') },
   ],
 };

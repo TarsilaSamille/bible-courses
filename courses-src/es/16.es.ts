@@ -2,125 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 16,
-  title: T('El pretérito'),
-  subtitle: T('hablé, comí — hecho puntual'),
+  title: T('El perfecto, el participio y el gerundio'),
+  subtitle: T('he venido, has dicho, está orando'),
   section: T('Los verbos'),
-  body: C(`## El hecho completado
+  bibleRef: ['LUK.15.18', 'JHN.10.10', 'JHN.13.34'],
+  body: C(`Hay otro pasado, formado con el presente de {haber} y el participio: {he venido}. Se llama pretérito perfecto compuesto.
 
-El pretérito (o pretérito perfecto) marca la acción **puntual y concluida**, igual que el português. La formación es mecánica: se corta el infinitivo y se añaden las terminaciones {"-é, -aste, -ó, -amos, -asteis, -aron"} para {-ar} y {"-í, -iste, -ió, -imos, -isteis, -ieron"} para {-er} e {-ir}.
+## El participio
 
-{hablar} → {hablé}, {hablaste}, {habló}, {hablamos}, {hablasteis}, {hablaron}.
-{comer} → {comí}, {comiste}, {comió}, {comimos}, {comisteis}, {comieron}.
+{-ar} hace {-ado}: {hablado}. {-er} e {-ir} hacen {-ido}: {comido}, {venido}. Algunos son irregulares: {hecho}, {dicho}, {visto}, {escrito}, {puesto}, {muerto}, {abierto}, {vuelto}.
 
-Atención: {comisteis} (no {comistes}), {hablasteis} (no {hablais}!).
+## Con haber
 
-## El acento cuenta la historia
+{he}, {has}, {ha}, {hemos}, {habéis}, {han} + participio. El participio no concuerda: {ella ha venido}. Nada entra entre los dos verbos: {no he visto}. El auxiliar es {haber}, no {tener}.
 
-{hablo} «hablo» frente a {habló} «habló» · {amo} «amo» frente a {amó} «amó». El pretérito de {-er} e {-ir} acaba en {-ió} y ese acento es obligatorio: {comió}, {vivió}, {leyó}.
+## Qué dice
 
-## Irregulares
+Une un hecho pasado con el presente: {he pecado}, y eso pesa ahora. En gran parte de España se usa para lo ocurrido hoy; en América se prefiere muchas veces el pretérito simple.
 
-El radical cambia por completo, pero las terminaciones se conservan:
+## El gerundio
 
-{ser} e {ir} → {fui}, {fuiste}, {fue}, {fuimos}, {fuisteis}, {fueron} (¡idénticos en los dos verbos!).
-{tener} → {tuve} · {estar} → {estuve} · {poder} → {pude} · {hacer} → {hice} · {decir} → {dije} · {poner} → {puse} · {saber} → {supe} · {querer} → {quise} · {venir} → {vine} · {conocer} → {conocí} · {morir} → {murió}.
-
-## El auxiliar {haber} en el perfecto
-
-El {tengo} portugués corresponde a {he} + participio en español: {he hablado} «he hablado» · {hemos comido} «hemos comido». {haber} se conjuga {he}, {has}, {ha}, {hemos}, {habéis}, {han} y nunca aparece solo.
-
-Ej.: {Dijo Dios: Sea luz} «dijo Dios: Sea luz» (Gn 1.3) · {Vino a los suyos} «vino a los suyos» (Jn 1.11).
-
-## Europa × América
-
-El pretérito es igual en ambos mundos. La diferencia está en el **perfecto**: en América se usa más {he hablado} que {había hablado}; en España el pluscuamperfecto {había hablado} domina en la narración del pasado.`),
+{-ar} hace {-ando}; {-er} e {-ir} hacen {-iendo}: {orando}, {comiendo}. Con {estar} muestra la acción en marcha: {está orando}. Algunos cambian: {diciendo}, {durmiendo}, {leyendo}.`),
   vocab: [
-    V('hablé', 'hablar', 'hablé'),
-    V('habló', 'hablar', 'habló (¡frente a hablo!)'),
-    V('comió', 'comer', 'comió'),
-    V('fui', 'ser', 'fui (¡ser/ir!)'),
-    V('dijo', 'decir', 'dijo'),
-    V('vine', 'venir', 'vine'),
-    V('he hablado', 'hablar', 'he hablado'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Completa Gn 1.3: «___ Dios» (dijo Dios)'),
-    answer: 'Dijo',
-    hint: T('Pretérito de «decir» (¡mayúscula al inicio!).'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Pretérito de «comer», 3.ª persona: ___ (comió)'),
-      answer: 'comió',
-      hint: T('Regla §2: -er/-ir forman -ió con acento.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cómo se forma el pretérito de «comer» en «vosotros»?'),
-      options: [T('{comisteis}'), T('{comistes}'), T('{comieron}'), T('{comimos}')],
-      answer: 0,
-      hint: T('La 2.ª persona del plural añade -d al radical.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el verbo con su pretérito irregular'),
-      pairs: [
-        { a: T('{tener}'), b: T('{tuve}') },
-        { a: T('{hacer}'), b: T('{hice}') },
-        { a: T('{decir}'), b: T('{dije}') },
-        { a: T('{venir}'), b: T('{vine}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('haber', 'haber', 'verbo que forma los tiempos compuestos'),
+    V('hecho', 'hacer', 'realizado, terminado'),
+    V('dicho', 'decir', 'expresado con palabras'),
+    V('visto', 'ver', 'percibido con los ojos'),
+    V('escrito', 'escribir', 'puesto en papel'),
+    V('pecar', 'pecar', 'faltar a la ley de Dios'),
+    V('contra', 'contra', 'en oposición a'),
+    V('aprender', 'aprender', 'adquirir un conocimiento'),
+    V('abundancia', 'abundancia', 'gran cantidad'),
+    V('como', 'como', 'del mismo modo que'),
   ],
   rules: [
-    { n: '1', text: T('El acento lo decide todo: hablo (hablo) frente a habló (habló).') },
-    { n: '2', text: T('-er e -ir forman -ió, -iste, -ieron (¡nunca comistes: comisteis!).') },
-    { n: '3', text: T('Ser e ir comparten pretérito: solo el contexto lo decide.') },
-    { n: '4', text: T('El «tengo» portugués es he + participio: he hablado, hemos comido.') },
+    { n: '1', text: T('Presente de {haber} + participio sin concordancia.') },
+    { n: '2', text: T('Participio: {-ado}, {-ido}; irregulares {hecho}, {dicho}, {visto}, {escrito}, {puesto}.') },
+    { n: '3', text: T('{estar} + {-ando} o {-iendo}: acción en marcha.') },
   ],
   notes: [
-    {
-      label: T('Las dos formas del pretérito'),
-      text: T(
-        'El español tiene pretérito {-é} para {yo} y forma de {tuve} para los demás. La rampantía es un resto del latín: forma aislada y forma asociada. No decide el contexto — decide la persona.',
-      ),
-    },
+    { label: T('Antes de otro pasado'), text: T('Con el imperfecto de {haber}, el hecho queda antes de otro: {había venido}. La Reina-Valera usa también {hubo tomado}, de sentido parecido y hoy raro.') },
   ],
   examples: [
-    { text: '{Dijo Dios}', gloss: T('Dijo Dios (Gn 1.3).') },
-    { text: '{Vino a los suyos}', gloss: T('Vino a los suyos (Jn 1.11).') },
-    { text: '{comió}', gloss: T('Comió (¡-ió con acento obligatorio!).') },
-    { text: '{he hablado}', gloss: T('He hablado (auxiliar haber).') },
+    { text: 'he pecado contra el cielo y contra ti', gloss: T('Le falté a Dios y también a ti.') },
+    { text: 'yo he venido para que tengan vida', gloss: T('Estoy aquí para que puedan vivir.') },
+    { text: 'como yo os he amado', gloss: T('igual que los quise yo') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Pretérito regular'),
-      head: [T('Persona'), T('hablar (-ar)'), T('comer (-er)'), T('vivir (-ir)')],
-      rows: [
-        ['yo', '{hablé}', '{comí}', '{viví}'],
-        ['tú', '{hablaste}', '{comiste}', '{viviste}'],
-        ['él/ella/usted', '{habló}', '{comió}', '{vivió}'],
-        ['nosotros', '{hablamos}', '{comimos}', '{vivimos}'],
-        ['vosotros', '{hablasteis}', '{comisteis}', '{vivisteis}'],
-        ['ellos/ustedes', '{hablaron}', '{comieron}', '{vivieron}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Pretéritos irregulares más frecuentes'),
-      head: [T('Infinitivo'), T('yo'), T('él/ella'), T('ellos')],
-      rows: [
-        ['{ser} / {ir}', '{fui}', '{fue}', '{fueron}'],
-        ['{tener}', '{tuve}', '{tuvo}', '{tuvieron}'],
-        ['{estar}', '{estuve}', '{estuvo}', '{estuvieron}'],
-        ['{poder}', '{pude}', '{pudo}', '{pudieron}'],
-        ['{hacer}', '{hice}', '{hizo}', '{hicieron}'],
-        ['{decir}', '{dije}', '{dijo}', '{dijeron}'],
-        ['{venir}', '{vine}', '{vino}', '{vinieron}'],
-        ['{poner}', '{puse}', '{puso}', '{pusieron}'],
-      ],
-    },
+    { caption: T('haber y el participio'), head: [T('Persona'), 'haber', 'hablar', 'venir', 'decir'], rows: [['yo', 'he', 'hablado', 'venido', 'dicho'], ['tú', 'has', 'hablado', 'venido', 'dicho'], ['él, ella, usted', 'ha', 'hablado', 'venido', 'dicho'], ['nosotros', 'hemos', 'hablado', 'venido', 'dicho'], ['vosotros', 'habéis', 'hablado', 'venido', 'dicho'], ['ellos, ustedes', 'han', 'hablado', 'venido', 'dicho']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('Ella ha venida'), T('Ella ha venido'), T('Ella tiene venido')], answer: 1, explanation: T('Con {haber} el participio no cambia, y el auxiliar no es {tener}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con el participio de {ver}: «No he ___ al rey».'), answer: 'visto', hint: T('Es irregular: no termina en {-ido}.'), explanation: T('{ver} hace {visto}: {no he visto}.') },
+    { kind: 'choose', prompt: T('{Está orando} quiere decir que él:'), options: [T('ya terminó de orar'), T('ora en este momento'), T('va a orar mañana')], answer: 1, explanation: T('{estar} + gerundio muestra la acción en marcha.') },
+    { kind: 'match', prompt: T('Une el infinitivo con el participio.'), pairs: [{ a: 'hacer', b: 'hecho' }, { a: 'poner', b: 'puesto' }, { a: 'morir', b: 'muerto' }, { a: 'volver', b: 'vuelto' }], answer: [0, 1, 2, 3], explanation: T('Los cuatro son irregulares y muy frecuentes en la Biblia.') },
   ],
 };

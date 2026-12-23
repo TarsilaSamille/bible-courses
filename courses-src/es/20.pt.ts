@@ -2,142 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 20,
-  title: T('O subjuntivo'),
-  subtitle: T('hable, coma — quero QUE…'),
+  title: T('A voz passiva'),
+  subtitle: T('fue hecho, está escrito, se os dará'),
   section: T('Os verbos'),
-  body: C(`## O que provoca o subjuntivo
+  bibleRef: ['JHN.1.10', 'MAT.7.7', 'ROM.8.36'],
+  body: C(`Na passiva, o sujeito não age: recebe a ação. O espanhol tem três maneiras de dizer isso.
 
-O subjuntivo aparece quando o falante **impõe, deseja, duda ou ordena**: {Quiero que hable} «quero que fale» · {No creo que sea así} «não creio que seja assim» · {Es necesario que vengas} «é necessário que venhas» · {ojalá} «oxalá» (do árabe, oxalá!) · {para que} «para que» · {antes de que} «antes de que».
+## ser + particípio
 
-## A formação é uma troca de vogal
+{El mundo fue hecho por él} «o mundo foi feito por ele». O particípio concorda com o sujeito: {las cosas fueron hechas} «as coisas foram feitas». Quem age vem com {por}.
 
-No presente, troca-se a vogal temática pela **vogal da fechada {e}/{a}**:
+## se + verbo
 
-{-ar} → {-e}: {hable}, {hables}, {hable}, {hablemos}, {hablen}.
-{-er}/{-ir} → {-a}: {coma}, {comas}, {coma}, {comamos}, {coman} · {viva}, {tenga}, {sea}, {vaya}.
+É a forma mais comum no dia a dia, quando não se diz quem age: {se abre la puerta} «abre-se a porta». O verbo concorda com a coisa: {se venden casas} «vendem-se casas», no plural.
 
-A forma {sea} (de {ser}) é a que mais aparece no texto bíblico, exatamente por causa dos imperativos de Gênesis: {Sea la luz} «haja luz».
+## estar + particípio
 
-## O passado do subjuntivo
+Mostra o resultado, não a ação: {está escrito} «está escrito». Compare {la puerta fue abierta}, alguém abriu, com {la puerta está abierta}, é assim que ela se encontra.
 
-Depois de um verbo no passado, o subjuntivo usa o **imperfeito do subjuntivo**, com duas formas sinônimas: {-ra} e {-se}.
+## Quando ninguém é nomeado
 
-{Quería que hablaras} = {Quería que hablase} «queria que falasses».
-{Como si hubieras venido} «como se tivesses vindo».
-
-## Pontos de atenção
-
-1. Após {ojalá}, {a no ser que}, {con tal de que} — sempre subjuntivo.
-2. {Para que} usa **indicativo** quando o sujeito é o mesmo: {Te lo digo para que vengas} (outro) × {Study para que apruebe} — este {apruebe} também é subjuntivo porque o sujeito muda.
-3. Subjuntivo com valor de **condicional**: {quien quiera, que venga}.
-
-## Pronomes e ordem
-
-Os pronomes entram **antes** do verbo: {Dios te ama} «Deus te ama» (afetivo!) · {se lo dio} «deu-lho» (duplo objeto).
-
-Bíblico: {Santificado sea tu nombre} «santificado seja o teu nome» · {Venga tu reino} «venha o teu reino» (Mt 6:10).`),
+Também se usa a terceira pessoa do plural: {llaman a la puerta} «batem à porta». E {se} + verbo no singular pode valer para as pessoas em geral: {aquí se vive bien} «aqui se vive bem».`),
   vocab: [
-    V('hable', 'hablar', 'fale (subj.)'),
-    V('sea', 'ser', 'seja (subj.)'),
-    V('vaya', 'ir', 'vá (subj.)'),
-    V('tenga', 'tener', 'tenha (subj.)'),
-    V('ojalá', 'ojalá', 'oxalá'),
-    V('hablaras', 'hablar', 'falasses (imp. subj.!)'),
-    V('venga', 'venir', 'venha (subj.)'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete: "Santificado ___ tu nombre"'),
-    answer: 'sea',
-    hint: T('Subjuntivo de "ser".'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: "Quiero que ___ (hablar)" (quero que fale)'),
-      answer: 'hable',
-      hint: T('Regra §2: -ar no subjuntivo vira -e.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual verbo é irregular no presente do subjuntivo?'),
-      options: [
-        T('{hablar} → {hable}'),
-        T('{ir} → {vaya}'),
-        T('{comer} → {coma}'),
-        T('{cantar} → {cante}'),
-      ],
-      answer: 1,
-      hint: T('Regra §2: os irregulares não seguem a troca.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete o passado do subjuntivo: "Quería que ___ (hablar)" (queria que falasse)'),
-      answer: 'hablase',
-      hint: T('Regra §3: -ara ou -ase (duas formas equivalentes).'),
-    },
+    V('abrir', 'abrir', 'abrir'),
+    V('cerrar', 'cerrar', 'fechar'),
+    V('por', 'por', 'por'),
+    V('cosa', 'cosa', 'coisa'),
+    V('vender', 'vender', 'vender'),
+    V('hallar', 'hallar', 'achar, encontrar'),
+    V('santificar', 'santificar', 'santificar'),
+    V('aquí', 'aquí', 'aqui'),
+    V('nombre', 'nombre', 'nome'),
+    V('llamado', 'llamar', 'chamado'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Subjuntivo sempre após gatilhos de desejo, dúvida e ordem: quiero que, ojalá, para que.',
-      ),
-    },
-    { n: '2', text: T('A troca de vogal vale para os regulares: -ar → -e, -er/-ir → -a.') },
-    {
-      n: '3',
-      text: T(
-        'Imperfeito do subjuntivo (hablara/hablase) aparece após passado: Quería que hablaras.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Com quando, se o futuro é certo, o verbo vai a futuro; se é incerto, vai a subjuntivo.',
-      ),
-    },
+    { n: '1', text: T('{ser} + particípio que concorda + {por}.') },
+    { n: '2', text: T('Com {se}, o verbo concorda com a coisa: {se venden casas}.') },
+    { n: '3', text: T('{estar} + particípio: o resultado.') },
   ],
   notes: [
-    {
-      label: T('Três valores, uma forma'),
-      text: T(
-        'O subjuntivo aparece em desejo ({quiero que vengas}), dúvida ({no creo que sea}) e ordem ({que venga}). Em Gênesis 1, {Sea la luz} é ordem — o contexto mais antigo do uso no Novo Testamento.',
-      ),
-    },
+    { label: T('Deus sem ser nomeado'), text: T('Em {se os dará} «vos será dado», de Mateus 7:7, não se diz quem dá. O contexto, no versículo 11, mostra que é o Pai.') },
   ],
   examples: [
-    { text: '{Santificado sea tu nombre}', gloss: T('Santificado seja o teu nome ({sea}!).') },
-    { text: '{Venga tu reino}', gloss: T('Venha o teu reino (Mt 6:10).') },
-    { text: '{se lo dio}', gloss: T('Deu-lho (pronome duplo!).') },
-    { text: '{Ojalá venga}', gloss: T('Oxalá venha (desejo com o subjuntivo).') },
+    { text: 'el mundo por él fue hecho', gloss: T('O mundo foi feito por ele.') },
+    { text: 'Pedid, y se os dará', gloss: T('Pedi, e vos será dado.') },
+    { text: 'Como está escrito', gloss: T('Como está escrito') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Subjuntivo presente'),
-      head: [T('Pessoa'), T('-ar → -e'), T('-er/-ir → -a')],
-      rows: [
-        ['yo', '{hable}', '{coma}'],
-        ['tú', '{hables}', '{comas}'],
-        ['él/ella/usted', '{hable}', '{coma}'],
-        ['nosotros', '{hablemos}', '{comamos}'],
-        ['vosotros', '{habléis}', '{comáis}'],
-        ['ellos/ustedes', '{hablen}', '{coman}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Gatilhos do subjuntivo'),
-      head: [T('Expressão'), T('Valor'), T('Exemplo')],
-      rows: [
-        ['{quiero que}', 'desejo', '{Quiero que vengas}'],
-        ['{es necesario que}', 'necessidade', '{Es necesario que oremos}'],
-        ['{no creo que}', 'dúvida', '{No creo que sea así}'],
-        ['{ojalá}', 'desejo (doce)', '{Ojalá venga}'],
-        ['{para que}', 'finalidade', '{Lo hizo para que lo vieran}'],
-        ['{antes de que}', 'anterioridade', '«antes de que»'],
-        ['{a no ser que}', 'concessão', '{A no ser que llueva}'],
-        ['{cuando + futuro}', 'temporal futura', '«cuando venga»'],
-      ],
-    },
+    { caption: T('Três maneiras'), head: [T('Forma'), T('Exemplo'), T('O que mostra')], rows: [[T('ser + particípio'), 'La carta fue escrita por Pablo', T('a ação e quem age')], [T('se + verbo'), 'Se escribió una carta', T('a ação, sem quem age')], [T('estar + particípio'), 'La carta está escrita', T('o resultado')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('Las cosas fueron hecho por él'), T('Las cosas fue hechas por él'), T('Las cosas fueron hechas por él')], answer: 2, explanation: T('O verbo vai no plural, e o particípio concorda: {cosas}, {hechas}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Se ___ casas» ({vender}, presente).'), answer: 'venden', hint: T('O verbo olha para {casas}.'), explanation: T('Com {se}, a coisa vendida é o sujeito: {casas} é plural, e o verbo também.') },
+    { kind: 'choose', prompt: T('{La puerta está cerrada} diz:'), options: [T('quem fechou a porta'), T('que alguém vai fechar a porta'), T('em que estado a porta se encontra')], answer: 2, explanation: T('{estar} + particípio mostra o resultado. Para a ação se diria {fue cerrada}.') },
+    { kind: 'match', prompt: T('Ligue o sujeito ao resto da frase.'), pairs: [{ a: 'El libro', b: 'fue escrito' }, { a: 'La carta', b: 'fue escrita' }, { a: 'Los libros', b: 'fueron escritos' }, { a: 'Las cartas', b: 'fueron escritas' }], answer: [0, 1, 2, 3], explanation: T('Com {ser}, o particípio segue o gênero e o número do sujeito.') },
   ],
 };

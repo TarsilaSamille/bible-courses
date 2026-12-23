@@ -2,140 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 27,
-  title: T('Os pronomes demonstrativos'),
-  subtitle: T('este/ese/aquel — aqui/aí/ali'),
+  title: T('Os pronomes reflexivos'),
+  subtitle: T('me levanto, se llama, amémonos'),
   section: T('Os pronomes'),
-  body: C(`## Três distâncias, como em português
+  bibleRef: ['LUK.15.18', 'LUK.23.42', 'MRK.1.15', '1JN.4.7'],
+  body: C(`O pronome reflexivo mostra que a ação volta para quem a faz: {me lavo} «eu me lavo».
 
-{este} «este» (**aqui**, junto de quem fala) · {ese} «esse» (**aí**, junto de quem ouve) · {aquel} «aquele» (**ali**, longe dos dois).
+## As formas
 
-Mas {este} e {ese} podem ser **neutros espaciais** quando o falante se inclui: {Ven aquí conmigo} «vem aqui comigo» · {Ven ahí conmigo} «vem aí comigo».
+{me}, {te}, {se}, {nos}, {os}, {se}. No dicionário, esses verbos levam {se} no fim: {levantarse} «levantar-se», {llamarse} «chamar-se».
 
-Adjetivos: {este libro} «este livro» · {esos libros} «esses livros» · {aquellos días} «aqueles dias».
+## O lugar
 
-## Os neutros
+Antes do verbo conjugado: {me levanto}. No fim do infinitivo, do gerúndio e da ordem: {quiero levantarme}, {levántate} «levanta-te».
 
-As **ideias** levam forma neutra: {esto} «isto» · {eso} «isso» · {aquello} «aquilo».
+## Um ao outro
 
-{¿Qué es esto?} «o que é isto?» · {Por eso} «por isso» · {en esto} «nisto» · {Más allá de esto} «além disto».
+No plural, pode ser recíproco: {se aman} «amam-se». Para deixar claro, junta-se {unos a otros} «uns aos outros».
 
-## O acento que sumiu
+## Verbos que pedem se
 
-Até 2010, pronomes e adjetivos demonstrativos levavam acento diacrítico: {éste}, {ése}, {aquélla}, {éstos}. A RAE aboliu tudo: hoje se escreve **sempre sem acento**, e pronome e adjetivo ficam idênticos — {este} como pronombre significa «este de aquí» y como adjetivo, «este libro».
+Alguns só existem assim: {arrepentirse} «arrepender-se». {acordarse de} é «lembrar-se de»: {me acuerdo de ti}.
 
-O texto bíblico Reina-Valera 1960 aparece em edições com e sem acento diacrítico; a norma atual é sem acento.
+## Com se, outro sentido
 
-## Fórmulas do Novo Testamento
-
-{Este es mi Hijo, el amado} «Este é meu Filho, o amado» (Mt 3:17).
-{¿Dónde está?} «Onde está?».
-{Esto es lo que os digo} «isto é o que vos digo».
-{Aquello que oiram} «aquilo que ouvirem» (Jo 16:13).
-{en esto conoced} «nisto conhecei» (1Jo 4:2) — {esto} como **meio**: «por meio disto».
-
-Ex.: {Salió de Galilea} «Saiu da Galiléia» — demoninativo geográfico implícito: {aquel} {lugar}.`),
+{ir} é «ir», {irse} é «ir embora». {dormir} é «dormir», {dormirse} é «adormecer». {volver} é «voltar», {volverse} pode ser «virar-se» ou «tornar-se».`),
   vocab: [
-    V('este', 'este', 'este (aqui!)'),
-    V('ese', 'ese', 'esse (aí!)'),
-    V('aquel', 'aquel', 'aquele (ali!)'),
-    V('esto', 'esto', 'isto (neutro!)'),
-    V('por eso', 'eso', 'por isso'),
-    V('en esto', 'esto', 'nisto (1Jo 4:2)'),
-    V('aquellos días', 'aquel', 'aqueles dias'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"este/ese/aquel" = ?'),
-    options: [
-      T('Aqui/aí/ali (três distâncias!)'),
-      T('Passado/presente/futuro'),
-      T('Eu/tu/ele'),
-      T('Iguais'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Como se escreve hoje o pronome demonstrativo com acento: {Éste} ou {este}?'),
-      answer: 'este',
-      hint: T('Regra §3: a RAE aboliu o acento diacrítico.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em "Ven conmigo", qual demonstrativo?'),
-      options: [
-        T('{aquel}'),
-        T('{aquello}'),
-        T('{este} ou {ese} (quem inclui o falante!)'),
-        T('{esto}'),
-      ],
-      answer: 2,
-      hint: T('Regra §1: o falante se inclui no deixo.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o demonstrativo à sua função'),
-      pairs: [
-        { a: T('{este}'), b: T('perto de quem fala') },
-        { a: T('{ese}'), b: T('perto de quem ouve') },
-        { a: T('{aquel}'), b: T('longe dos dois') },
-        { a: T('{esto}'), b: T('neutro (ideia, meio)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('levantarse', 'levantarse', 'levantar-se'),
+    V('llamarse', 'llamarse', 'chamar-se'),
+    V('lavarse', 'lavarse', 'lavar-se'),
+    V('arrepentirse', 'arrepentirse', 'arrepender-se'),
+    V('acordarse', 'acordarse', 'lembrar-se'),
+    V('irse', 'irse', 'ir embora'),
+    V('dormirse', 'dormirse', 'adormecer'),
+    V('sentarse', 'sentarse', 'sentar-se'),
+    V('acercarse', 'acercarse', 'aproximar-se'),
+    V('evangelio', 'evangelio', 'evangelho'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'este = aqui, ese = aí, aquel = ali. O falante está incluído: ven conmigo = ven aquí.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Neutros (esto, eso, aquello) substituem qualquer substantivo e indicam ideia.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'Desde 2010 não se escreve acento em pronome nem em adjetivo demonstrativo: este, ése, aquel.',
-      ),
-    },
+    { n: '1', text: T('{me}, {te}, {se}, {nos}, {os}, {se} acompanham a pessoa do verbo.') },
+    { n: '2', text: T('Antes do verbo conjugado; no fim do infinitivo e da ordem.') },
+    { n: '3', text: T('{unos a otros} deixa claro o sentido recíproco.') },
   ],
   notes: [
-    {
-      label: T('Aquele é demonstrativo; aquele é relativo'),
-      text: T(
-        'O mesmo pronome tem três distâncias: {este} toca, {ese} afasta, {aquel} lembra. {Aquél} com acento é o demonstrativo; {aquel} sem é o relativo — a mesma palavra com duas funções.',
-      ),
-    },
+    { label: T('A letra que cai'), text: T('Na ordem de {nosotros}, o {-s} cai antes de {nos}: {amemos} + {nos} dá {amémonos}. Na de {vosotros} cai o {-d}: {arrepentíos}.') },
   ],
   examples: [
-    { text: '{Este es mi Hijo, el amado}', gloss: T('Este é meu Filho, o amado (Mt 3:17).') },
-    { text: '{en esto conoced}', gloss: T('Nisto conhecei (1Jo 4:2 — {esto} = meio).') },
-    { text: '{por eso}', gloss: T('Por isso (neutro curto).') },
-    { text: '{¿Qué es esto?}', gloss: T('O que é isto? (Gn 3:9).') },
+    { text: 'Me levantaré e iré a mi padre', gloss: T('Eu me levantarei e irei a meu pai.') },
+    { text: 'arrepentíos, y creed en el evangelio', gloss: T('Arrependei-vos e crede no evangelho.') },
+    { text: 'Amados, amémonos unos a otros', gloss: T('Amados, amemo-nos uns aos outros.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Paradigma dos demonstrativos'),
-      head: [T('Distância'), T('m. sg.'), T('f. sg.'), T('m. pl.'), T('f. pl.'), T('Neutro')],
-      rows: [
-        ['aqui', '{este}', '{esta}', '{estos}', '{estas}', '{esto}'],
-        ['aí', '{ese}', '{esa}', '{esos}', '{esas}', '{eso}'],
-        ['ali', '{aquel}', '{aquella}', '{aquellos}', '{aquellas}', '{aquello}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Fórmulas bíblicas'),
-      head: [T('Forma'), T('Sentido'), T('Referência')],
-      rows: [
-        ['{Este es mi Hijo}', T('este (adjunto)'), 'Mt 3.17'],
-        ['{en esto conoced}', T('isto = meio'), '1 Jn 4.2'],
-        ['{Aquello que oíréis}', T('aquello = coisa distante'), 'Jn 16.13'],
-        ['{por eso}', T('eso = isso'), '1 Jn 3.24'],
-      ],
-    },
+    { caption: T('levantarse'), head: [T('Pessoa'), T('Presente'), T('Pretérito')], rows: [['yo', 'me levanto', 'me levanté'], ['tú', 'te levantas', 'te levantaste'], ['él, ella, usted', 'se levanta', 'se levantó'], ['nosotros', 'nos levantamos', 'nos levantamos'], ['vosotros', 'os levantáis', 'os levantasteis'], ['ellos, ustedes', 'se levantan', 'se levantaron']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{El niño se durmió} quer dizer que ele:'), options: [T('adormeceu'), T('acordou'), T('pôs alguém para dormir')], answer: 0, explanation: T('{dormirse} marca o momento em que o sono começa.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Yo ___ llamo Juan».'), answer: 'me', hint: T('O pronome é da mesma pessoa que o verbo.'), explanation: T('Com {yo}, o reflexivo é {me}: {me llamo Juan} é dizer o próprio nome.') },
+    { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('Quiero levantarme'), T('Quiero levantarse'), T('Quiero me levanto')], answer: 0, explanation: T('Quem quer e quem se levanta é «eu», e o pronome vai preso ao infinitivo.') },
+    { kind: 'match', prompt: T('Ligue o verbo ao sentido.'), pairs: [{ a: 'ir', b: T('dirigir-se a um lugar') }, { a: 'irse', b: T('deixar o lugar') }, { a: 'dormir', b: T('estar no sono') }, { a: 'dormirse', b: T('entrar no sono') }], answer: [0, 1, 2, 3], explanation: T('O {se} muda o ponto de vista: mostra a partida ou o começo.') },
   ],
 };

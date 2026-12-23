@@ -2,88 +2,57 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  title: T('El subjuntivo να'),
-  subtitle: T('θέλω να…'),
+  title: T('El pasado: έγραψα'),
+  subtitle: T('έγραψα, πίστεψα, αγάπησα'),
   section: T('El verbo'),
-  body: C(`## να es la bisagra del griego moderno
+  bibleRef: ['JHN.11.35'],
+  body: C(`Para contar lo que pasó, el griego usa el aoristo, un pasado que muestra la acción entera: {έγραψα} (éghrapsa) «escribí».
 
-να introduce una acción subordinada sin valor de orden: θέλω να μιλήσω «quiero hablar», πρέπει να φύγω «tengo que salir», ώστε να μάθω «para que aprenda». Fíjate en que el verbo subordinado va en aoristo (μιλήσω) aunque el principal esté en presente — en griego el aoristo es la forma «no marcada» de una subordinada.
+## Dos señales
 
-## Dónde aparece el subjuntivo
+La primera es una s antes del final, muchas veces fundida con la consonante del verbo. La segunda es el acento, que retrocede a la antepenúltima sílaba.
 
-Tras verbos de voluntad, necesidad y posibilidad, el aoristo es obligatorio: θέλω να, πρέπει να, μπορώ να, προσπαθώ να, καταφέρνω να. Son pocos y la lista es cerrada: si no está en ella, el verbo probablemente va en indicativo.
+{γράφω}, {έγραψα}; {πιστεύω}, {πίστεψα} (pístepsa) «creí»; {διαβάζω}, {διάβασα} (dhyávasa) «leí»; {ανοίγω} (anígho) «abro», {άνοιξα} (ániksa) «abrí»; {αγαπάω}, {αγάπησα} (aghápisa) «amé»; {ακούω}, {άκουσα} (ákusa) «oí».
 
-Tras όταν «cuando», πριν «antes», αφού «después de que», γιατί «porque» y semejantes, también es aoristo. Es el mismo mecanismo del griego antiguo: lo que encabeza una subordinada toma la forma de subordinada.
+## Los finales
 
-## να no es el subjuntivo del koiné
+{-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}: {πίστεψα}, {πίστεψες}, {πίστεψε}, {πιστέψαμε} (pistépsame), {πιστέψατε}, {πίστεψαν}.
 
-El subjuntivo antiguo (πιο να λέω) sobrevive en expresiones fijas — πιο να λω, μην ξεχάσετε — pero en el uso actual el griego moderno prefiere el indeterminado: να μιλήσω, no πιο να λέω. Traducir el Nuevo Testamento con πιο le suena arcaico a un hablante actual.
+## La ε- de delante
 
-## θa + να no es estándar
-
-θα έρθει es normal: futuro o posibilidad. θα να έρθει no. Dos marcadores para la misma idea, y el griego elige uno. En la duda, θα έρθει puede ser «vendrá» o «puede venir», y resolverlo es tarea de quien traduce.
-
-## Criterio de lectura
-
-Siempre que un verbo de plan vaya después de θέλω, πρέπει, πολύ, αρκετά, ώστε o πριν, espera el aoristo. Y no busques πιο: en griego moderno es un resto, no una regla.`),
+Si la palabra es demasiado corta para que el acento retroceda, entra una {ε-}: {έγραψα}, {έγραψες}, {έγραψε}, {έγραψαν}. Cuando no hace falta, desaparece: {γράψαμε} (ghrápsame), {γράψατε}. {πίστεψα} ya tiene tres sílabas, y la {ε-} no aparece.`),
   vocab: [
-    V('να', 'να', 'que (subjuntivo)'),
-    V('θέλω να', 'θέλω', 'quiero que/que'),
-    V('πρέπει να', 'πρέπει', 'hay que'),
-    V('θα', 'θα', 'futuro/posibilidad'),
-    V('φύγω', 'φεύγω', 'salir'),
-    V('μάθω', 'μαθαίνω', 'aprender'),
-    V('έρθει', 'έρχομαι', 'vendrá; quizá venga'),
-    V('μιλήσω', 'μιλώ', 'hablar'),
-    V('θέλω', 'θέλω', 'quiero'),
-    V('πρέπει', 'πρέπει', 'debo'),
-    V('μπορώ', 'μπορώ', 'puedo'),
-    V('ώστε', 'ώστε', 'para que'),
-    V('για να', 'για να', 'para (finalidad)'),
-    V('ελληνικά', 'ελληνικά', 'griego (idioma)'),
+    V('έγραψα', 'γράφω', 'escribí (éghrapsa)'),
+    V('διάβασα', 'διαβάζω', 'leí (dhyávasa)'),
+    V('μίλησα', 'μιλάω', 'hablé (mílisa)'),
+    V('άκουσα', 'ακούω', 'oí (ákusa)'),
+    V('ανοίγω', 'ανοίγω', 'abrir (anígho)'),
+    V('σώζω', 'σώζω', 'salvar (sózo)'),
+    V('δακρύζω', 'δακρύζω', 'derramar lágrimas (dhakrízo)'),
+    V('χθες', 'χθες', 'ayer (khthes)'),
+    V('γράμμα', 'γράμμα', 'carta, letra (ghráma)'),
+    V('πόρτα', 'πόρτα', 'puerta (pórta)'),
   ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('θέλω ___ μιλήσω'),
-    answer: 'να',
-    hint: T('Partícula de subordinación'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('¿Qué construcción expresa finalidad?'),
-      options: [T('πρέπει να'), T('θα'), T('για να'), T('δεν')],
-      answer: 2,
-    },
-    { kind: 'fill', prompt: T('No voy hoy'), answer: 'θα', hint: T('Marcador de tiempo futuro') },
-    {
-      kind: 'match',
-      prompt: T('Relacionar conector y sentido'),
-      pairs: [
-        { a: 'θέλω', b: T('querer') },
-        { a: 'πρέπει', b: T('deber') },
-        { a: 'για να', b: T('para') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
+  rules: [
+    { n: '1', text: T('Finales del pasado: {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}.') },
+    { n: '2', text: T('Muchos verbos en {-φω}, {-πω}, {-βω} y {-εύω} hacen {-ψα}; muchos en {-γω}, {-κω} y {-χω}, {-ξα}; los en {-άω}, por lo general, {-ησα}.') },
+    { n: '3', text: T('La {ε-} solo entra cuando falta sílaba para el acento: {έγραψα}, pero {γράψαμε}.') },
   ],
-  rules: [{ n: '§1', text: T('Tras muchos verbos, να precede al aoristo/subjuntivo.') }],
   notes: [
-    {
-      label: T('Koiné'),
-      text: T('El koiné empleaba formas como ἵνα λέγῃ; el moderno prefiere el aoristo con να.'),
-    },
+    { label: T('Verbos en -ζω'), text: T('Muchos hacen {-σα}: {διαβάζω}, {διάβασα}; {σώζω}, {έσωσα} (ésosa) «salvé». Otros hacen {-ξα}: {φωνάζω} (fonázo) «grito», {φώναξα} (fónaksa). Conviene aprender cada verbo con su pasado.') },
   ],
-  examples: [{ text: 'θέλω να μάθω ελληνικά', gloss: T('quiero aprender griego') }],
+  examples: [
+    { text: 'ἐδάκρυσεν ὁ Ἰησοῦς', translit: 'edhákrisen o iisús', gloss: T('Griego antiguo, donde este pasado llevaba ε- también en palabras largas: Jesús lloró.') },
+    { text: 'Ο Ιησούς δάκρυσε.', translit: 'o iisús dhákrise', gloss: T('Lo mismo hoy, sin la ε-: Jesús lloró.') },
+    { text: 'Χθες διάβασα το γράμμα του.', translit: 'khthes dhyávasa to ghráma tu', gloss: T('Ayer leí la carta de él.') },
+  ],
   tables: [
-    {
-      caption: T('Construcciones'),
-      head: ['Tipo', 'Ejemplo'],
-      rows: [
-        ['deseo', 'θέλω να φύγω'],
-        ['necesidad', 'πρέπει να φύγω'],
-        ['finalidad', 'για να φύγω'],
-      ],
-    },
+    { caption: T('El aoristo'), head: [T('Persona'), 'γράφω', 'πιστεύω', 'αγαπάω'], rows: [['εγώ', 'έγραψα', 'πίστεψα', 'αγάπησα'], ['εσύ', 'έγραψες', 'πίστεψες', 'αγάπησες'], [T('él, ella'), 'έγραψε', 'πίστεψε', 'αγάπησε'], ['εμείς', 'γράψαμε', 'πιστέψαμε', 'αγαπήσαμε'], ['εσείς', 'γράψατε', 'πιστέψατε', 'αγαπήσατε'], [T('ellos, ellas'), 'έγραψαν', 'πίστεψαν', 'αγάπησαν']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Oyeron» es:'), options: [T('άκουσαν'), T('ακούσαμε'), T('ακούνε')], answer: 0, explanation: T('{-αν} es «ellos» en pasado; {ακούνε} es presente.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon {γράφω} en pasado: «Χθες εμείς ___ το γράμμα» («ayer nosotros escribimos la carta»).'), answer: 'γράψαμε', hint: T('Aquí la {ε-} no hace falta.'), explanation: T('Con {-αμε} ya hay tres sílabas, y el acento cabe sin la {ε-}.') },
+    { kind: 'choose', prompt: T('¿Por qué {έγραψα} tiene {ε-} y {μίλησα} no?'), options: [T('{μίλησα} ya tiene tres sílabas'), T('{μίλησα} es presente'), T('{μίλησα} es plural')], answer: 0, explanation: T('La {ε-} sirve para dar lugar al acento, en la antepenúltima.') },
+    { kind: 'match', prompt: T('Une el presente con el pasado.'), pairs: [{ a: 'ανοίγω', b: 'άνοιξα' }, { a: 'πιστεύω', b: 'πίστεψα' }, { a: 'μιλάω', b: 'μίλησα' }, { a: 'διαβάζω', b: 'διάβασα' }], answer: [0, 1, 2, 3], explanation: T('La s se funde con la consonante: {γ} + s da {ξ}, y {-εύω} da {-εψα}.') },
   ],
 };

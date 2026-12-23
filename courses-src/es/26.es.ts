@@ -2,143 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 26,
-  title: T('Los pronombres posesivos'),
-  subtitle: T('mi, tu, su — + «suyo» tónico'),
+  title: T('Los demostrativos'),
+  subtitle: T('este hombre, esa mujer, aquel día'),
   section: T('Los pronombres'),
-  body: C(`## Dos series: átonos y tónicos
+  bibleRef: ['MAT.3.17', 'JHN.1.9', 'LUK.10.28', 'MRK.4.35'],
+  body: C(`El demostrativo señala algo y dice a qué distancia está. Son tres distancias.
 
-**Átonos** (nunca llevan acento propio, van **antes** del sustantivo): {mi}, {tu}, {su}, {nuestro}, {vuestro}, {su}.
+## Las tres distancias
 
-**Tónicos** (llevan acento propio, van **después** o solos): {mío}, {tuyo}, {suyo}, {nuestro}, {vuestro}, {suyo}.
+{este} es lo que está cerca de quien habla, {aquí}. {ese} es lo que está cerca de quien escucha o un poco apartado, {ahí}. {aquel} es lo que está lejos de los dos, {allí}.
 
-Ej.: {mi casa} «mi casa» frente a {casa mía} «mi casa» (¡énfasis!) · {nuestra casa} «nuestra casa» · {Padre nuestro} «Padre nuestro».
+## Las formas
 
-## La concordancia de los tónicos
+{este}, {esta}, {estos}, {estas}; {ese}, {esa}, {esos}, {esas}; {aquel}, {aquella}, {aquellos}, {aquellas}. {este} y {ese} terminan en {-e}, pero el plural hace {-os}.
 
-{mío} → {mía}, {míos}, {mías} · {tuyo} → {tuya}, {tuyos}, {tuyas} · {suyo} → {sua}, {suyos}, {suyas}. Los átonos son **invariables**: {mis}, {tus}, {sus}, {nuestros}, {vuestros}.
+## El neutro
 
-## El problema de {su}
+{esto}, {eso}, {aquello} señalan una idea o una cosa sin nombrarla. No acompañan a un nombre: se dice {este libro}.
 
-El {su} átono es terriblemente ambiguo: puede ser «suyo», «suya», «de ellos», «de usted»… La RAE recomienda la forma **tónica** para deshacer la ambigüedad:
+## En el tiempo
 
-{El libro es suyo} «el libro es SUYO».
-{El libro es de él} «el libro es de él» (popular, sin ambigüedad).
+{este día} es hoy o ahora; {aquel día} es lejano, y por eso aparece tanto en los relatos.
 
-## Fórmulas del texto bíblico
+## Palabras separadas
 
-{Santificado sea tu nombre} «santificado sea TU nombre» — el {tu} átono mantiene el paralelismo.
-{Nuestro Padre} «nuestro Padre» — {nuestro} tónico, tradicional.
-{Dios mío} «Dios mío» (Sal 22.1) — tónico en la exclamación.
-{El pan nuestro de cada día} «el pan nuestro de cada día» (Mt 6.11).
-
-{nuestro} tiene dos formas tónicas: {nuestro} y {nuestra}.`),
+Tras una preposición no se unen: {en este}, {de aquel}. Ante {a} fuerte se mantiene el femenino: se dice «esta agua», aunque el artículo sea «el».`),
   vocab: [
-    V('mi', 'mi', 'mi (¡átono!)'),
-    V('tu', 'tu', 'tu (¡átono!)'),
-    V('su', 'su', 'su (¡ambiguo!)'),
-    V('nuestro', 'nuestro', 'nuestro'),
-    V('mío', 'mío', 'mío (¡tónico!)'),
-    V('Dios mío', 'Dios', 'Dios mío (Sal 22.1)'),
-    V('suyo', 'suyo', 'suyo (¡claridad!)'),
-    V('tu nombre', 'nombre', 'tu nombre (Mt 6.9)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cómo desambiguar «su libro»?'),
-    options: [
-      T('No hay manera'),
-      T('Tónico: «el libro suyo» (SUYO) o «de él»'),
-      T('Plural'),
-      T('Artículo'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el posesivo tónico: «Dios ___» (¡Dios mío!)'),
-      answer: 'mío',
-      hint: T('Regla §1: la forma tónica va después del nombre.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué forma es ÁTONA (antes del sustantivo)?'),
-      options: [T('{mío}'), T('{mi}'), T('{mía}'), T('{míos}')],
-      answer: 1,
-      hint: T('Solo la forma sin acento es átona.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la forma con su tipo'),
-      pairs: [
-        { a: T('{tu}'), b: T('átono') },
-        { a: T('{tuyo}'), b: T('tónico') },
-        { a: T('{nuestra}'), b: T('átono (femenino)') },
-        { a: T('{nuestras}'), b: T('tónico (fem. pl.)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('este', 'este', 'lo que está cerca de mí'),
+    V('ese', 'ese', 'lo que está cerca de ti'),
+    V('aquel', 'aquel', 'lo que está lejos de ambos'),
+    V('esto', 'esto', 'esta cosa o idea'),
+    V('eso', 'eso', 'esa cosa o idea'),
+    V('ahí', 'ahí', 'en ese lugar'),
+    V('allí', 'allí', 'en aquel lugar'),
+    V('amado', 'amado', 'muy querido'),
+    V('alumbrar', 'alumbrar', 'dar luz'),
+    V('lado', 'lado', 'parte derecha o izquierda; orilla'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Átono antes del nombre, invariable (mi casa, mis casas); tónico después, con acento (casa mía, casas mías).',
-      ),
-    },
-    {
-      n: '2',
-      text: T('El tónico marca énfasis o posesión exclusiva: el libro es suyo (¡es SUYO!).'),
-    },
-    {
-      n: '3',
-      text: T(
-        'Nunca se mezcla una forma átona con el nombre: mio casa está mal; mi casa está bien.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('Nuestro/vuestro tienen la misma forma átona y tónica; solo cambia el acento.'),
-    },
+    { n: '1', text: T('{este}: cerca de mí. {ese}: cerca de ti. {aquel}: lejos de los dos.') },
+    { n: '2', text: T('Plural masculino: {estos}, {esos}, {aquellos}.') },
+    { n: '3', text: T('{esto}, {eso}, {aquello} no acompañan a un nombre.') },
   ],
   notes: [
-    {
-      label: T('Suyo evita la ambigüedad'),
-      text: T(
-        '{su} es ambiguo entre poseedor y poseído. {suyo} es unívoco — «suyo» — y por eso es el único que el texto bíblico prefiere cuando el referente es Dios.',
-      ),
-    },
+    { label: T('La tilde antigua'), text: T('En Biblias impresas verás {éste} y {ésta} cuando la palabra va sola. La ortografía actual recomienda escribirla sin tilde.') },
   ],
   examples: [
-    { text: '{Dios mío}', gloss: T('¡Dios mío! (Sal 22.1 — ¡tónico en la exclamación!).') },
-    { text: '{nuestro pan}', gloss: T('Nuestro pan (Mt 6.11).') },
-    { text: '{tu nombre}', gloss: T('Tu nombre (Mt 6.9 — átono, por paralelismo).') },
-    {
-      text: '{el libro es suyo}',
-      gloss: T('El libro es SUYO (el tónico resuelve la ambigüedad de «su»).'),
-    },
+    { text: 'Este es mi Hijo amado', gloss: T('Aquí tienen al Hijo que tanto quiero.') },
+    { text: 'Aquella luz verdadera, que alumbra a todo hombre', gloss: T('la claridad auténtica que llega a cada persona') },
+    { text: 'haz esto, y vivirás', gloss: T('Si obras así, tendrás vida.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Posesivos'),
-      head: [T('Persona'), T('Átono (antes)'), T('Tónico (después)')],
-      rows: [
-        ['1ª', '{mi}', '{mío}'],
-        ['2ª', '{tu}', '{tuyo}'],
-        ['3ª', '{su}', '{suyo}'],
-        ['1ª pl.', '{nuestro}', '{nuestro}'],
-        ['2ª pl.', '{vuestro}', '{vuestro}'],
-        ['3ª pl.', '{su}', '{suyo}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Flexión de los tónicos'),
-      head: [T('Tónico'), T('m. sg.'), T('f. sg.'), T('m. pl.'), T('f. pl.')],
-      rows: [
-        ['{mío}', '{mío}', '{mía}', '{míos}', '{mías}'],
-        ['{tuyo}', '{tuyo}', '{tuya}', '{tuyos}', '{tuyas}'],
-        ['{suyo}', '{suyo}', '{sua}', '{suyos}', '{suyas}'],
-      ],
-    },
+    { caption: T('Los demostrativos'), head: [T('Distancia'), T('Masculino'), T('Femenino'), T('Neutro')], rows: [['aquí', 'este, estos', 'esta, estas', 'esto'], ['ahí', 'ese, esos', 'esa, esas', 'eso'], ['allí', 'aquel, aquellos', 'aquella, aquellas', 'aquello']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('El libro está en la mano de quien habla. Esa persona dice:'), options: [T('aquel libro'), T('esto libro'), T('este libro')], answer: 2, explanation: T('Cerca de quien habla, {este}. {esto} es neutro y no acompaña a un nombre.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon en plural: «este hombre, ___ hombres».'), answer: 'estos', hint: T('La {-e} del singular no se mantiene.'), explanation: T('El plural de {este} es {estos}, con {o}.') },
+    { kind: 'choose', prompt: T('En un relato de hace mucho tiempo, lo más propio para un día lejano es:'), options: [T('este día'), T('aquello día'), T('aquel día')], answer: 2, explanation: T('{aquel} marca distancia, también en el tiempo. {aquello} es neutro.') },
+    { kind: 'match', prompt: T('Une el demostrativo con el lugar.'), pairs: [{ a: 'esta casa', b: 'aquí' }, { a: 'esa casa', b: 'ahí' }, { a: 'aquella casa', b: 'allí' }], answer: [0, 1, 2], explanation: T('Las tres series van en paralelo: cerca, algo apartado, lejos.') },
   ],
 };

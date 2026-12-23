@@ -2,120 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('Los adverbios'),
-  subtitle: T('-mente, muy/mucho, bien/mal'),
-  section: T('Adjetivos y adverbios'),
-  body: C(`## Adverbios en {-mente}
+  title: T('El presente'),
+  subtitle: T('amo, creo, vivo'),
+  section: T('Los verbos'),
+  bibleRef: ['JHN.11.26', 'MAT.6.12', '1JN.4.7'],
+  body: C(`Los verbos españoles se dividen en tres familias, según el final del infinitivo, que es la forma del diccionario: {-ar}, {-er}, {-ir}. Se quita ese final y se pone el de la persona.
 
-Muchos adverbios se forman sobre el **femenino** del adjetivo + {-mente}: {claro} → {claramente} · {rápido} → {rápidamente} · {triste} → {tristemente} · {fiel} → {fielmente} «fielmente».
+## Los finales
 
-La pronunciación conserva **dos acentos**: {CLARAmente} — el acento del adjetivo se mantiene, y {mente} carga con el suyo. Por eso, cuando la sílaba tónica cae en la antepenúltima, la palabra muestra dos: {claramente}.
+«Yo» termina en {-o} en las tres: {amo}, {creo}, {vivo}. «Tú» termina en {-s}: {amas}, {crees}, {vives}. «Ellos» termina en {-n}: {aman}, {creen}, {viven}. Las familias {-er} e {-ir} solo se separan en «nosotros» y «vosotros»: {creemos}, {vivimos}; {creéis}, {vivís}.
 
-Los adverbios cortos son **irregulares**: {bien} «bien» · {mal} «mal» · {mucho} · {poco} · {bastante} · {demasiado} — ninguno admite {-mente}.
+## El pronombre es opcional
 
-## {muy} frente a {mucho}
+El final ya dice quién actúa. {yo} y {tú} aparecen para destacar o contrastar: {yo creo}, aunque otros no lo hagan.
 
-• {muy} + adjetivo o adverbio: {muy bueno} «muy bueno» · {muy lejos} «muy lejos».
-• {mucho} solo (con {ser}/{estar}) o + sustantivo: {mucho amor} «mucho amor» · {muchas gracias} «muchas gracias» · {Es mucho} «es mucho».
+## Qué expresa
 
-{mucho} con verbo de acción es incorrecto: di {Trabaja mucho}, nunca «*Trabaja muy».
+Lo habitual, {ama a Dios}; lo que ocurre ahora, {¿lloras?}; y a veces el futuro próximo: {mañana canto}.
 
-## Adverbios esenciales
+## Negar
 
-• {bien} frente a {mal}: {Lo hizo bien} «lo hizo bien».
-• {así} «así»: {Así sea} «así sea».
-• {siempre} «siempre» · {nunca} «nunca» · {jamás} «jamás» (más fuerte) · {a veces} «a veces» · {a menudo} «a menudo».
-• {ya} «ya» frente a {todavía no} «todavía no».
-• {más} «más» (también sustantivo: {el más} «el más»).
-• {bastante} «bastante» — adverbio y adjetivo a la vez.
-
-Ej.: {Orad sin cesar} «orad sin cesar» (1 Ts 5.17 — ¡{sin} + infinitivo!).`),
+Basta poner {no} delante del verbo: {no creo}.`),
   vocab: [
-    V('claramente', 'claro', 'claramente (¡-mente!)'),
-    V('muy bueno', 'bueno', 'muy bueno (¡muy!)'),
-    V('mucho amor', 'amor', 'mucho amor (¡mucho!)'),
-    V('Así sea', 'así', 'así sea (¡amén!)'),
-    V('siempre', 'siempre', 'siempre'),
-    V('trabaja mucho', 'trabajar', 'trabaja mucho (¡nunca muy!)'),
-    V('sin cesar', 'cesar', 'sin cesar (1 Ts 5.17)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«muy» frente a «mucho»?'),
-    options: [
-      T('Iguales'),
-      T('muy + adjetivo («muy bueno»); mucho solo/sustantivo («mucho amor»)'),
-      T('Lo contrario'),
-      T('Error'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Forma el adverbio de «triste»: ___ (tristemente)'),
-      answer: 'tristemente',
-      hint: T('Femenino del adjetivo + -mente.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué oración es correcta?'),
-      options: [T('Trabaja muy'), T('Trabaja mucho'), T('Es mucho bueno'), T('Muy trabaja')],
-      answer: 1,
-      hint: T('Regla §2: mucho + verbo de acción = mucho.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('¿Qué adverbio irregular significa «muy poco»?'),
-      answer: 'poco',
-      hint: T('Irregular frente a -mente: poco, bien, mal, mucho.'),
-    },
+    V('amar', 'amar', 'querer mucho'),
+    V('creer', 'creer', 'tener fe; dar por cierto'),
+    V('vivir', 'vivir', 'tener vida; habitar'),
+    V('hablar', 'hablar', 'expresarse con palabras'),
+    V('comer', 'comer', 'tomar alimento'),
+    V('escribir', 'escribir', 'poner palabras en papel'),
+    V('llorar', 'llorar', 'derramar lágrimas'),
+    V('leer', 'leer', 'entender lo escrito'),
+    V('perdonar', 'perdonar', 'no tener en cuenta una ofensa'),
+    V('deuda', 'deuda', 'lo que se debe'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Los adverbios en -mente vienen del femenino y conservan DOS acentos: CLARAmente.'),
-    },
-    { n: '2', text: T('muy + adjetivo (muy bueno); mucho solo o + sustantivo (mucho amor).') },
-    { n: '3', text: T('mucho, poco, bien, mal, bastante, demasiado nunca reciben -mente.') },
+    { n: '1', text: T('«Yo» en {-o}, «tú» en {-s}, «nosotros» en {-mos}, «ellos» en {-n}.') },
+    { n: '2', text: T('{-ar} mantiene {a}; {-er} e {-ir} usan {e} en «tú, él, ellos».') },
+    { n: '3', text: T('La negación es {no} delante del verbo.') },
   ],
   notes: [
-    {
-      label: T('El adverbio es invariable'),
-      text: T(
-        'Los adverbios no varían en género ni número: {mujeres felices} sigue igual. La flexión que ves en {la feliz} es del sustantivo, nunca del adverbio.',
-      ),
-    },
+    { label: T('vosotros y ustedes'), text: T('{vosotros amáis} se usa en España y en la Reina-Valera 1960. En América se dice {ustedes aman}, con la forma de «ellos».') },
   ],
   examples: [
-    { text: '{claramente}', gloss: T('Claramente (¡dos sílabas tónicas!).') },
-    { text: '{mucho amor}', gloss: T('Mucho amor.') },
-    { text: '{Así sea}', gloss: T('Así sea (¡amén!).') },
-    { text: '{sin cesar}', gloss: T('Sin cesar (1 Ts 5.17).') },
+    { text: '¿Crees esto?', gloss: T('¿Lo tienes por cierto?') },
+    { text: 'como también nosotros perdonamos a nuestros deudores', gloss: T('igual que hacemos con quienes nos deben') },
+    { text: 'Todo aquel que ama, es nacido de Dios', gloss: T('Quien tiene amor es hijo de Dios.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Adverbios irregulares'),
-      head: [T('Adjetivo'), T('Adverbio regular'), T('Adverbio irregular')],
-      rows: [
-        ['{claro}', '{claramente}', '—'],
-        ['{bueno}', '{buenamente}', '{bien}'],
-        ['{malo}', '{malamente}', '{mal}'],
-        ['{mucho}', '—', '{mucho}'],
-        ['{poco}', '—', '{poco}'],
-        ['{bastante}', '—', '{bastante}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — muy frente a mucho'),
-      head: [T('Palabra'), T('Se usa con'), T('Ejemplo')],
-      rows: [
-        ['{muy}', 'adjetivo / advérbio', '{muy bueno}'],
-        ['{muy}', 'substantivo (ERRO)', '{muy amor}'],
-        ['{mucho}', 'sozinho (ser/estar)', '{Es mucho}'],
-        ['{mucho}', 'substantivo', '{mucho amor}'],
-        ['{mucho}', 'verbo de ação', '{Trabaja mucho}'],
-      ],
-    },
+    { caption: T('El presente regular'), head: [T('Persona'), 'amar', 'creer', 'vivir'], rows: [['yo', 'amo', 'creo', 'vivo'], ['tú', 'amas', 'crees', 'vives'], ['él, ella, usted', 'ama', 'cree', 'vive'], ['nosotros', 'amamos', 'creemos', 'vivimos'], ['vosotros', 'amáis', 'creéis', 'vivís'], ['ellos, ustedes', 'aman', 'creen', 'viven']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('La forma de {nosotros} de {escribir} es:'), options: [T('escribemos'), T('escribimos'), T('escriben')], answer: 1, explanation: T('Los verbos en {-ir} hacen «nosotros» en {-imos}. {-emos} es de los verbos en {-er}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Ellos ___ en Dios» ({creer}, presente).'), answer: 'creen', hint: T('Tercera persona del plural.'), explanation: T('«Ellos» termina en {-n}: {cre-} + {-en}.') },
+    { kind: 'choose', prompt: T('¿Quién actúa en {hablas}?'), options: [T('yo'), T('tú'), T('ellos')], answer: 1, explanation: T('La {-s} final es la marca de {tú}.') },
+    { kind: 'match', prompt: T('Une el verbo con la persona.'), pairs: [{ a: 'vivo', b: 'yo' }, { a: 'vivimos', b: 'nosotros' }, { a: 'vivís', b: 'vosotros' }, { a: 'viven', b: 'ellos' }], answer: [0, 1, 2, 3], explanation: T('El final del verbo basta para reconocer la persona.') },
   ],
 };

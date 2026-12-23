@@ -2,137 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Os adjetivos'),
-  subtitle: T('posição + apócope (buen/gran!)'),
+  title: T('Comparar'),
+  subtitle: T('más grande que, tan fuerte como, el mayor'),
   section: T('Adjetivos e advérbios'),
-  body: C(`## Concordância
+  bibleRef: ['1CO.13.13', 'JHN.15.13', 'JHN.10.29'],
+  body: C(`Para comparar, o espanhol usa {más}, {menos} e {tan}.
 
-O adjetivo concorda em gênero e número com o substantivo: {bueno} → {buena}, {buenos}, {buenas} · {feliz} → {felices} · {grande} → {grandes}. Nacionalidades em consoante também variam: {español} → {española}, {francés} → {francesa}. {hermano} → {hermanos}/{hermanas} «irmão/irmã».
+## Mais e menos
 
-## Posição: antes ou depois
+{más} ou {menos} + adjetivo + {que}: {más fuerte que él} «mais forte do que ele». Antes de um nome ou pronome basta {que}, onde nós dizemos «do que».
 
-**Depois** do substantivo, o adjetivo é **objetivo**, quase sempre descritivo: {un hombre pobre} «um homem pobre (sem dinheiro)» · {una casa bonita} «uma casa bonita».
+## Igualdade
 
-**Antes**, o adjetivo é **subjetivo**, avaliativo: {un pobre hombre} «um pobre homem (coitado!)» · {un nuevo libro} «um livro novo (outro!)» × {un libro nuevo} «um livro novinho» (recém-comprado!).
+{tan} + adjetivo + {como}: {tan fuerte como él} «tão forte quanto ele». Com um nome, {tanto} concorda: {tanta fe como él} «tanta fé quanto ele».
 
-## Apócope
+## Quatro irregulares
 
-Cinco adjetivos perdem a vogal final diante de substantivo masculino singular:
+{bueno} faz {mejor} «melhor»; {malo}, {peor} «pior»; {grande}, {mayor} «maior»; {pequeño}, {menor} «menor». Com pessoas, {mayor} e {menor} falam de idade: {el hijo menor} «o filho mais novo». Para o tamanho físico também se diz {más grande} e {más pequeño}.
 
-• {bueno} → {buen}: {un buen hombre} · {buenas nuevas} (feminino mantém a forma cheia!)
-• {malo} → {mal}: {un mal hombre}
-• {grande} → {gran}: {gran Dios} «grande Deus»
-• {santo} → {san}: {San Juan} «São João» · {San Pablo}
-• {ciento} → {cien}: {cien años} «cem anos»
+## Antes de número
 
-A apócope **não** ocorre quando o adjetivo vem **depois**: {un hombre bueno} é obrigatório.
+Quantidade se diz com {de}: {más de veinte ovejas} «mais de vinte ovelhas».
 
-## Substantivação
+## O mais de todos
 
-Com artigo, o adjetivo vira substantivo: {los buenos} «os bons», {lo importante} «o importante», {las santas} «as santas».
-
-Bíblico: {buenas nuevas} «boas-novas» (o evangelho) · {gran mandamiento} «o grande mandamento» (Jo 13:34).`),
+Põe-se o artigo, e o grupo vem com {de}: {la ciudad más grande del país} «a maior cidade do país». Sem comparar com ninguém, usa-se {-ísimo}: {santo}, {santísimo}; {grande}, {grandísimo}.`),
   vocab: [
-    V('buen hombre', 'bueno', 'bom homem (apócope!)'),
-    V('gran Dios', 'grande', 'grande Deus'),
-    V('San Juan', 'santo', 'São João'),
-    V('pobre hombre', 'pobre', 'coitado (antes!)'),
-    V('buenas nuevas', 'nueva', 'boas novas'),
-    V('ciudad', 'ciudad', 'cidade (fem. em -dad!)'),
-    V('nuevo', 'nuevo', 'novo (outro!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"un pobre hombre" × "un hombre pobre"?'),
-    options: [
-      T('Iguais'),
-      T('Coitado (antes!) × sem dinheiro (depois!)'),
-      T('O contrário'),
-      T('Erro'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete com apócope: "___ Dios" (grande Deus)'),
-      answer: 'gran',
-      hint: T('grande apócope: a vogal cai antes do masc. sg.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Onde há apócope?'),
-      options: [
-        T('{un buen hombre}'),
-        T('{un hombre bueno}'),
-        T('{una buena mujer}'),
-        T('{unas buenas ideas}'),
-      ],
-      answer: 0,
-      hint: T('Só antes de masculino singular.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a forma plena à apocopada'),
-      pairs: [
-        { a: T('bueno'), b: T('buen') },
-        { a: T('malo'), b: T('mal') },
-        { a: T('santo'), b: T('san') },
-        { a: T('ciento'), b: T('cien') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('más', 'más', 'mais'),
+    V('menos', 'menos', 'menos'),
+    V('mejor', 'mejor', 'melhor'),
+    V('peor', 'peor', 'pior'),
+    V('mayor', 'mayor', 'maior; mais velho'),
+    V('menor', 'menor', 'menor; mais novo'),
+    V('pequeño', 'pequeño', 'pequeno'),
+    V('ciudad', 'ciudad', 'cidade'),
+    V('fe', 'fe', 'fé'),
+    V('oveja', 'oveja', 'ovelha'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Depois do nome = objetivo (hombre pobre = sem dinheiro); antes = subjetivo (pobre hombre = coitado!).',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Apócope antes de masc. singular: bueno→buen, malo→mal, grande→gran, santo→san, ciento→cien.',
-      ),
-    },
-    { n: '3', text: T('O adjetivo concorda em gênero e número: buena, buenos, felices, nuevas.') },
+    { n: '1', text: T('{más} ou {menos} … {que}; {tan} … {como}.') },
+    { n: '2', text: T('{mejor}, {peor}, {mayor}, {menor} não levam {más}.') },
+    { n: '3', text: T('Quantidade: {más de} + número.') },
   ],
   notes: [
-    {
-      label: T('Concordância dupla'),
-      text: T(
-        'Quando o substantivo é plural, o adjetivo concorde em gênero e número com cada elemento: {las casas blancas}. Com dois adjetivos de classes diferentes, o primeiro fica no singular e o segundo no plural: {veja o padrão na lição 22}.',
-      ),
-    },
+    { label: T('Altísimo'), text: T('Na Bíblia, {el Altísimo} é um nome de Deus. Vem de {alto} «alto» + {-ísimo}: «o que está acima de tudo».') },
   ],
   examples: [
-    { text: '{un buen hombre}', gloss: T('Um bom homem (apócope de bueno).') },
-    { text: '{gran Dios}', gloss: T('Grande Deus.') },
-    { text: '{buenas nuevas}', gloss: T('Boas novas (o evangelho!).') },
-    { text: '{San Juan}', gloss: T('São João (apócope de santo).') },
+    { text: 'pero el mayor de ellos es el amor', gloss: T('Mas o maior deles é o amor.') },
+    { text: 'Nadie tiene mayor amor que este', gloss: T('Ninguém tem amor maior do que este.') },
+    { text: 'Este hombre es tan fuerte como su padre.', gloss: T('Este homem é tão forte quanto o pai.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Concordância de adjetivos comuns'),
-      head: [T('Adjetivo'), T('m. sg.'), T('f. sg.'), T('m. pl.'), T('f. pl.')],
-      rows: [
-        ['bueno', '{buen}', '{buena}', '{buenos}', '{buenas}'],
-        ['malo', '{mal}', '{mala}', '{malos}', '{malas}'],
-        ['grande', '{gran}', '{grande}', '{grandes}', '{grandes}'],
-        ['feliz', '{feliz}', '{feliz}', '{felices}', '{felices}'],
-        ['nuevo', '{nuevo}', '{nueva}', '{nuevos}', '{nuevas}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Posição do adjetivo'),
-      head: [T('Ordem'), T('Exemplo'), T('Valor típico')],
-      rows: [
-        [T('antes'), '{un pobre hombre}', T('subjetivo (avaliativo)')],
-        [T('depois'), '{un hombre pobre}', T('objetivo (descritivo)')],
-        [T('antes'), '{un nuevo libro}', T('outro (≠ novinho!)')],
-        [T('depois'), '{un libro nuevo}', T('novinho')],
-      ],
-    },
+    { caption: T('Adjetivo e comparativo'), head: [T('Adjetivo'), T('Comparativo'), T('O mais de todos')], rows: [['bueno', 'mejor', 'el mejor'], ['malo', 'peor', 'el peor'], ['grande', 'mayor', 'el mayor'], ['pequeño', 'menor', 'el menor'], ['fuerte', 'más fuerte', 'el más fuerte']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Complete: {Pedro es tan alto ___ su padre}.'), options: [T('que'), T('de'), T('como')], answer: 2, explanation: T('A igualdade se faz com {tan} … {como}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Este pan es bueno, pero ese es ___» (comparativo de {bueno}).'), answer: 'mejor', hint: T('É um dos quatro irregulares.'), explanation: T('O comparativo de {bueno} é {mejor}, sem {más}.') },
+    { kind: 'choose', prompt: T('Qual quer dizer que há 21 ovelhas ou mais?'), options: [T('menos de veinte ovejas'), T('unas veinte ovejas'), T('más de veinte ovejas')], answer: 2, explanation: T('{más de} + número indica quantidade superior. {unas veinte} seria «umas vinte», aproximado.') },
+    { kind: 'match', prompt: T('Ligue os contrários.'), pairs: [{ a: 'más', b: 'menos' }, { a: 'mejor', b: 'peor' }, { a: 'mayor', b: 'menor' }, { a: 'alto', b: 'bajo' }], answer: [0, 1, 2, 3], explanation: T('{mejor} e {peor} falam de qualidade; {mayor} e {menor}, de tamanho ou idade.') },
   ],
 };

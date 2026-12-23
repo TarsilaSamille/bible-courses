@@ -2,88 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  title: T('Present of -ω verbs'),
-  subtitle: T('μιλώ, τρώω, μένω'),
+  title: T('The present in -ω'),
+  subtitle: T('γράφω, διαβάζω, πιστεύω'),
   section: T('The verb'),
-  body: C(`The present expresses habitual action, state or an event in progress. Person is shown by the ending; the pronoun is optional.
+  bibleRef: ['JHN.9.25', 'MRK.4.37'],
+  body: C(`If you know {έχω}, you already know the present of hundreds of verbs. Take off {-ω} and add the ending of the person.
 
-Verbs in -άω, such as μιλάω, become μιλώ: μιλώ, μιλάς, μιλά, μιλάμε, μιλάτε, μιλάνε. Many Greek verbs use a contracted pattern, so do not infer endings mechanically from -ω.
+## The endings
 
-Verbs such as τρώω and πίνω form a small class: τρώω, τρως, τρώει, τρώμε, τρώτε, τρώνε. Others in -ω form -εις, -ει, -ουμε, -ετε, -ουν: μένω, μένεις, μένει, μένουμε, μένετε, μένουν. Both are productive patterns, not two absolute rules.
+{γράφω} (ghráfo) "I write", {γράφεις} (ghráfis), {γράφει} (ghráfi), {γράφουμε} (ghráfume), {γράφετε} (ghráfete), {γράφουν} (ghráfun). The accent stays on the same syllable in every person.
 
-Negation uses δεν before the verb: δεν μιλώ. No “not” needs to be added to the verb. Questions use intonation without otherwise changing the word: Μιλάς; The semicolon is used in writing.`),
+## I write, I am writing
+
+The Greek present covers both ideas: {διαβάζω} (dhyavázo) is "I read" and also "I am reading". The context decides.
+
+## Verbs to remember
+
+{πιστεύω} (pistévo) "I believe", {βλέπω} (vlépo) "I see", {θέλω} (thélo) "I want", {ξέρω} (kséro) "I know", {μένω} (méno) "I live, I stay", {κάνω} (káno) "I do, I make".
+
+## They write
+
+For "they", conversation accepts {γράφουν} and {γράφουνε} (ghráfune).
+
+## In a sentence
+
+{Ο μαθητής γράφει} "the disciple writes". {Οι μαθητές γράφουν} "the disciples write". A neuter plural also takes a plural verb: {τα παιδιά διαβάζουν} (ta pedhyá dhyavázun) "the children read".`),
   vocab: [
-    V('μιλώ', 'μιλώ', 'I speak'),
-    V('μιλάς', 'μιλώ', 'you speak'),
-    V('μιλάμε', 'μιλώ', 'we speak'),
-    V('μιλάνε', 'μιλώ', 'they speak'),
-    V('τρώω', 'τρώω', 'I eat'),
-    V('τρώνε', 'τρώω', 'they eat'),
-    V('μένω', 'μένω', 'I stay; live'),
-    V('μένουν', 'μένω', 'they stay; live'),
-    V('δεν', 'δεν', 'not'),
-    V('πίνω', 'πίνω', 'I drink'),
-    V('τρως', 'τρώω', 'you eat'),
-    V('μένει', 'μένω', 'he/she stays; lives'),
-    V('κάθε', 'κάθε', 'every'),
-    V('εδώ', 'εδώ', 'here'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('How do you say “they speak”?'),
-    options: [T('μιλώ'), T('μιλάμε'), T('μιλάνε'), T('μιλάτε')],
-    answer: 2,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('εμείς ___ εδώ'),
-      answer: 'μένουμε',
-      hint: T('First-person plural of μένω'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Where does δεν go?'),
-      options: [T('μιλώ δεν'), T('δεν μιλώ'), T('δεν ο μιλώ'), T('ο δεν μιλώ')],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match person and form'),
-      pairs: [
-        { a: 'μιλάς', b: 'εσύ' },
-        { a: 'μιλά', b: 'αυτός' },
-        { a: 'μιλάτε', b: 'εσείς' },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
+    V('γράφω', 'γράφω', 'to write (ghráfo)'),
+    V('διαβάζω', 'διαβάζω', 'to read (dhyavázo)'),
+    V('πιστεύω', 'πιστεύω', 'to believe (pistévo)'),
+    V('βλέπω', 'βλέπω', 'to see (vlépo)'),
+    V('θέλω', 'θέλω', 'to want (thélo)'),
+    V('ξέρω', 'ξέρω', 'to know (kséro)'),
+    V('μένω', 'μένω', 'to live, to stay (méno)'),
+    V('κάνω', 'κάνω', 'to do, to make (káno)'),
+    V('τώρα', 'τώρα', 'now (tóra)'),
+    V('σήμερα', 'σήμερα', 'today (símera)'),
   ],
   rules: [
-    { n: '§1', text: T('The present can be habitual or momentary.') },
-    { n: '§2', text: T('δεν is placed before the conjugated verb.') },
+    { n: '1', text: T('Present endings: {-ω}, {-εις}, {-ει}, {-ουμε}, {-ετε}, {-ουν}.') },
+    { n: '2', text: T('The same present serves for "I write" and "I am writing".') },
+    { n: '3', text: T('Neuter plural subject, plural verb: {τα παιδιά γράφουν}.') },
   ],
   notes: [
-    {
-      label: T('Koine × modern'),
-      text: T('Modern τρώνε and μιλάνε are remodeled endings; do not expand them as Koine forms.'),
-    },
+    { label: T('Different from ancient Greek'), text: T('In Mark 4:37 "the waves", a neuter plural, has a singular verb: {τὰ κύματα ἐπέβαλλεν}. That was an ancient habit. In today\'s Greek the verb is plural.') },
   ],
   examples: [
-    { text: 'κάθε μέρα μιλώ', gloss: T('I speak every day') },
-    { text: 'δεν μένω εδώ', gloss: T('I do not live here') },
+    { text: 'Τώρα βλέπω.', translit: 'tóra vlépo', gloss: T('Now I see.') },
+    { text: 'τυφλὸς ὢν ἄρτι βλέπω', translit: 'tiflós on árti vlépo', gloss: T('Ancient Greek, with the same verb βλέπω: I was blind and now I see.') },
+    { text: 'Δεν ξέρω, αλλά πιστεύω.', translit: 'dhen kséro, alá pistévo', gloss: T('I do not know, but I believe.') },
   ],
   tables: [
-    {
-      caption: T('Present conjugation'),
-      head: ['Pronome', 'μιλώ', 'τρώω', 'μένω'],
-      rows: [
-        ['εγώ', 'μιλώ', 'τρώω', 'μένω'],
-        ['εσύ', 'μιλάς', 'τρως', 'μένεις'],
-        ['αυτός/αυτή', 'μιλά', 'τρώει', 'μένει'],
-        ['εμείς', 'μιλάμε', 'τρώμε', 'μένουμε'],
-        ['εσείς', 'μιλάτε', 'τρώτε', 'μένετε'],
-        ['αυτοί', 'μιλάνε', 'τρώνε', 'μένουν'],
-      ],
-    },
+    { caption: T('Present in -ω'), head: [T('Person'), 'γράφω', 'πιστεύω', 'θέλω'], rows: [['εγώ', 'γράφω', 'πιστεύω', 'θέλω'], ['εσύ', 'γράφεις', 'πιστεύεις', 'θέλεις'], [T('he, she'), 'γράφει', 'πιστεύει', 'θέλει'], ['εμείς', 'γράφουμε', 'πιστεύουμε', 'θέλουμε'], ['εσείς', 'γράφετε', 'πιστεύετε', 'θέλετε'], [T('they'), 'γράφουν', 'πιστεύουν', 'θέλουν']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"We believe" is:'), options: [T('πιστεύετε'), T('πιστεύουν'), T('πιστεύουμε')], answer: 2, explanation: T('{-ουμε} is the "we" ending.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with {διαβάζω}: "Τα παιδιά ___ το βιβλίο" ("the children read the book", present).'), answer: ['διαβάζουν', 'διαβάζουνε'], hint: T('The subject is plural.'), explanation: T('A neuter plural subject takes the "they" form: {-ουν}.') },
+    { kind: 'choose', prompt: T('{Η Μαρία γράφει} can mean:'), options: [T('Mary wrote'), T('Mary does not write'), T('Mary is writing')], answer: 2, explanation: T('The Greek present covers both a habit and what is happening now.') },
+    { kind: 'match', prompt: T('Match the verb with its meaning.'), pairs: [{ a: 'βλέπω', b: T('I see') }, { a: 'ξέρω', b: T('I know') }, { a: 'μένω', b: T('I live') }, { a: 'κάνω', b: T('I do') }], answer: [0, 1, 2, 3], explanation: T('These are "I" forms, the same ones found in the dictionary.') },
   ],
 };

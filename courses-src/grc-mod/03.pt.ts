@@ -2,189 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  section: T('O verbo'),
-  title: T('Os verbos essenciais'),
-  subtitle: T('είμαι, έχω, κάνω, πάω: os verbos que sustentam quase toda frase'),
-  body: C(`## Dez verbos, e dois que não têm regra
+  title: T('O plural'),
+  subtitle: T('οι άνθρωποι, οι γυναίκες, τα παιδιά'),
+  section: T('O nome e o artigo'),
+  bibleRef: ['MAT.5.9'],
+  body: C(`No plural mudam o artigo e o final do nome. O artigo é {οι} (i) para masculino e feminino, e {τα} (ta) para neutro.
 
-Um verbo grego moderno regular tira a terminação e devolve uma nova: em {κάνω}, {κάνεις}, {κάνει}, o tema {κάν-} não se mexe. Os essenciais não têm tema fixo: {είμαι}, {έχω}, {πάω}, {έρχομαι}, {τρώω}, {πίνω}, {κοιμάμαι}, {βλέπω}, {ακούω}, {μιλάω} são formas que nenhuma regra produz, e são o que se lê em toda página.
+## Masculinos
 
-São poucos e pesam muito. {είμαι} ser, {έχω} ter, {κάνω} fazer, {λέω} dizer, {πάω} ir, {έρχομαι} vir, {τρώω} comer, {πίνω} beber, {κοιμάμαι} dormir, {βλέπω} ver, {ακούω} ouvir, {μιλάω} falar, {δίνω} dar, {παίρνω} tomar, {ξέρω} saber, {θέλω} querer, {μπορώ} poder cobrem quase tudo o que se diz num capítulo de Evangelho.
+{-ος} vira {-οι}: {ο άνθρωπος}, {οι άνθρωποι} (i ánthropi) «os homens». {-ας} e {-ης} viram {-ες}: {οι πατέρες} (i patéres) «os pais», {οι μαθητές} (i mathités) «os discípulos».
 
-## είμαι e έχω: ser e ter
+## Femininos
 
-{είμαι} é o verbo mais irregular do grego moderno: {είμαι}, {είσαι}, {είναι}, {είμαστε}, {είστε}, {είναι}. Não tem passado nem futuro próprios — usa {ήμουν} no passado e {θα είμαι} no futuro. É o verbo que fecha a identidade das coisas, e o português o traduz por «ser» ou «estar» conforme o contexto.
+{-α} e {-η} viram {-ες}: {οι γυναίκες} (i yinékes) «as mulheres», {οι αδελφές} (i adhelfés) «as irmãs».
 
-{έχω} é o verbo «ter», e é quase tão irregular: {έχω}, {έχεις}, {έχει}, {έχουμε}, {έχετε}, {έχουν}. O passado é {είχα} e o futuro {θα έχω}. Onde o português diz «tenho», o grego moderno usa {έχω} com o mesmo sentido de posse e de estado.
+## Neutros
 
-## πάω e έρχομαι: ir e vir
+{-ο} vira {-α}: {τα βιβλία} (ta vivlía) «os livros». {-ι} vira {-ια}: {τα παιδιά} (ta pedhyá) «as crianças». Em {-ιά} o i é tão rápido que soa y, numa sílaba só com o a.
 
-{πάω} «ir» e {έρχομαι} «vir» são o par mais fácil de confundir. {πάω} é irregular no presente ({πάω}, {πάς}, {πάει}, {πάμε}, {πάτε}, {πάνε}) e regular no passado ({πήγα}). {έρχομαι} é regular no presente ({έρχομαι}, {έρχεσαι}, {...}) mas o passado é {ήρθα}.
+## Atenção ao ouvido
 
-A diferença de sentido é a do português: {πάω} indica movimento para fora, {έρχομαι} movimento para dentro. Quem traduz os dois por «ir» perde a direção.
+{η} e {οι} soam igual, i. O que distingue {η γυναίκα} de {οι γυναίκες} na fala é o final do nome.
 
-## Na Bíblia
+## «É» e «são»
 
-João 1:1 começa com {ήτον}: {Εν αρχή ήτον ο Λόγος}, no começo era o Verbo. {ήτον} é o passado de {είμαι}, 3ª pessoa do singular. E João 1:3 fecha with {έγινε}, o passado de {γίνομαι}: tudo veio a ser. O grego que começa com {ήτον} termina com {έγινε}: o Verbo já era, e tudo o resto aconteceu.
-
-Marcos 4:39 traz {σίγασε}, «cala-te»: é o imperativo aoristo de {σιγάω}, «calar». O versículo inteiro mostra o método: o grego coloca a ordem de Jesus no imperativo para dizer que o mar não responde à ordem, mas a Cristo.`),
+{είναι} serve para «é» e para «são»: {Τα βιβλία είναι εδώ} (ta vivlía íne edhó) «os livros estão aqui». Cobre também «está».`),
   vocab: [
-    V('είμαι', 'είμαι', 'ser'),
-    V('ήμουν', 'είμαι', 'era'),
-    V('έχω', 'έχω', 'ter'),
-    V('είχα', 'έχω', 'tinha'),
-    V('κάνω', 'κάνω', 'fazer'),
-    V('έκανα', 'κάνω', 'fiz'),
-    V('πάω', 'πάω', 'ir'),
-    V('πήγα', 'πάω', 'fui'),
-    V('έρχομαι', 'έρχομαι', 'vir'),
-    V('ήρθα', 'έρχομαι', 'vim'),
-    V('τρώω', 'τρώω', 'comer'),
-    V('έφαγα', 'τρώω', 'comi'),
-    V('πίνω', 'πίνω', 'beber'),
-    V('ήπια', 'πίνω', 'bebi'),
-    V('κοιμάμαι', 'κοιμάμαι', 'dormir'),
-    V('βλέπω', 'βλέπω', 'ver'),
-    V('είδα', 'βλέπω', 'vi'),
-    V('ακούω', 'ακούω', 'ouvir'),
-    V('άκουσα', 'ακούω', 'ouvi'),
-    V('μιλάω', 'μιλάω', 'falar'),
-    V('μίλησα', 'μιλάω', 'falei'),
-    V('δίνω', 'δίνω', 'dar'),
-    V('παίρνω', 'παίρνω', 'tomar'),
-    V('ξέρω', 'ξέρω', 'saber'),
-    V('θέλω', 'θέλω', 'querer'),
-    V('μπορώ', 'μπορώ', 'poder'),
+    V('αδελφός', 'αδελφός', 'irmão (adhelfós)'),
+    V('αδελφή', 'αδελφή', 'irmã (adhelfí)'),
+    V('φίλος', 'φίλος', 'amigo (fílos)'),
+    V('άγγελος', 'άγγελος', 'anjo (ángelos)'),
+    V('ημέρα', 'ημέρα', 'dia (iméra)'),
+    V('δώρο', 'δώρο', 'presente, dom (dhóro)'),
+    V('σπίτι', 'σπίτι', 'casa (spíti)'),
+    V('ψωμί', 'ψωμί', 'pão (psomí)'),
+    V('εδώ', 'εδώ', 'aqui (edhó)'),
+    V('εκεί', 'εκεί', 'ali, lá (ekí)'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        '{είμαι} é o verbo mais irregular: {είμαι}, {είσαι}, {είναι}, {είμαστε}, {είστε}, {είναι}. Não tem passado nem futuro próprios.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{έχω} é quase tão irregular: {έχω}, {έχεις}, {έχει}, {έχουμε}, {έχετε}, {έχουν}. Passado {είχα}, futuro {θα έχω}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        '{πάω} indica movimento para fora, {έρχομαι} para dentro. Quem traduz os dois por «ir» perde a direção.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'O passado de {πάω} é {πήγα}, o de {έρχομαι} é {ήρθα}: dois verbos, dois passados, nenhuma letra comum.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'João 1:1 usa {ήτον} (passado de {είμαι}) e João 1:3 usa {έγινε} (passado de {γίνομαι}): o Verbo já era, e tudo o resto aconteceu.',
-      ),
-    },
+    { n: '1', text: T('Artigo plural: {οι} para masculino e feminino, {τα} para neutro.') },
+    { n: '2', text: T('{-ος} vira {-οι}; {-ας}, {-ης}, {-α} e {-η} viram {-ες}.') },
+    { n: '3', text: T('Neutros: {-ο} vira {-α}, {-ι} vira {-ια}.') },
   ],
   notes: [
-    {
-      label: T('O έχω que não é «ter»'),
-      text: T(
-        'O grego moderno usa {έχω} para «ter», «possuir» e «estar com». Em João 15:4 {έχω} diz ao pámpano que não dá fruto, e não uma propriedade.',
-      ),
-    },
-    {
-      label: T('O ήτον que não é «era»'),
-      text: T(
-        '{ήτον} é o passado de {είμαι}, mas o português traduz por «era» ou «estava» conforme o contexto. A forma é a mesma nos dois casos.',
-      ),
-    },
+    { label: T('O acento'), text: T('Em geral a sílaba forte fica onde estava: {φίλος}, {φίλοι} (fíli). Nos neutros em {-ί} o acento passa para o a: {παιδί}, {παιδιά}.') },
   ],
   examples: [
-    {
-      text: 'Εν αρχή ήτον ο Λόγος',
-      gloss: T('Jo 1:1 — {ήτον} é passado de {είμαι}: o Verbo já era.'),
-    },
-    {
-      text: 'και Θεός ήτον ο Λόγος',
-      gloss: T('Jo 1:1 — {ήτον} sem artigo defende predicado nominal: o Verbo era Deus.'),
-    },
-    { text: 'πάντα δι᾽ αὐτοῦ έγινε', gloss: T('Jo 1:3 — {έγινε} de {γίνομαι}: tudo veio a ser.') },
-    {
-      text: 'έφαγεν ο λαός',
-      gloss: T('Ex 16:35 — {έφαγεν} é passado de {τρώω}: o maná foi comido.'),
-    },
-    { text: 'ήρθαν οι μαθηταί', gloss: T('Jo 4:8 — {ήρθαν} é passado de {έρχομαι}: vieram.') },
-    { text: 'έχω ένα βιβλίο', gloss: T('{έχω} com objeto direto: tenho um livro.') },
-    { text: 'ήμουν στο σπίτι', gloss: T('{ήμουν} é passado de {είμαι}: estava em casa.') },
-    { text: 'θα πάω στην πόλη', gloss: T('futuro com {θα} + presente: irei à cidade.') },
-    { text: 'σίγασε', gloss: T('Mc 4:39 — imperativo aoristo de {σιγάω}: cala-te.') },
+    { text: 'Οι μαθητές είναι εδώ.', translit: 'i mathités íne edhó', gloss: T('Os discípulos estão aqui.') },
+    { text: 'Τα δώρα είναι εκεί.', translit: 'ta dhóra íne ekí', gloss: T('Os presentes estão ali.') },
+    { text: 'μακάριοι οἱ εἰρηνοποιοί', translit: 'makárii i irinopií', gloss: T('Grego antigo, com o mesmo plural em -οι: Bem-aventurados os pacificadores.') },
   ],
   tables: [
-    {
-      caption: 'O presente dos essenciais',
-      head: ['Pessoa', 'είμαι', 'έχω', 'πάω', 'έρχομαι', 'τρώω'],
-      rows: [
-        ['εγώ', 'είμαι', 'έχω', 'πάω', 'έρχομαι', 'τρώω'],
-        ['εσύ', 'είσαι', 'έχεις', 'πάς', 'έρχεσαι', 'τρως'],
-        ['αυτός/αυτή/αυτό', 'είναι', 'έχει', 'πάει', 'έρχεται', 'τρώει'],
-        ['εμείς', 'είμαστε', 'έχουμε', 'πάμε', 'έρχομαστε', 'τρώμε'],
-        ['εσείς', 'είστε', 'έχετε', 'πάτε', 'έρχεστε', 'τρώτε'],
-        ['αυτοί/αυτές/αυτά', 'είναι', 'έχουν', 'πάνε', 'έρχονται', 'τρώνε'],
-      ],
-    },
-    {
-      caption: 'O passado dos essenciais',
-      head: ['Verbo', 'Passado', 'Futuro'],
-      rows: [
-        ['είμαι', 'ήμουν', 'θα είμαι'],
-        ['έχω', 'είχα', 'θα έχω'],
-        ['πάω', 'πήγα', 'θα πάω'],
-        ['έρχομαι', 'ήρθα', 'θα έρχομαι'],
-        ['τρώω', 'έφαγα', 'θα τρώω'],
-        ['πίνω', 'ήπια', 'θα πίνω'],
-        ['κοιμάμαι', 'κοιμήθηκα', 'θα κοιμάμαι'],
-        ['βλέπω', 'είδα', 'θα βλέπω'],
-        ['ακούω', 'άκουσα', 'θα ακούω'],
-        ['μιλάω', 'μίλησα', 'θα μιλάω'],
-        ['δίνω', 'έδωσα', 'θα δίνω'],
-        ['παίρνω', 'πήρα', 'θα παίρνω'],
-        ['ξέρω', 'ήξερα', 'θα ξέρω'],
-        ['θέλω', 'ήθελα', 'θα θέλω'],
-        ['μπορώ', 'μπορούσα', 'θα μπορώ'],
-      ],
-    },
+    { caption: T('Singular e plural'), head: [T('Final'), 'Singular', 'Plural'], rows: [['-ος, -οι', 'ο άνθρωπος', 'οι άνθρωποι'], ['-ας, -ες', 'ο πατέρας', 'οι πατέρες'], ['-ης, -ες', 'ο μαθητής', 'οι μαθητές'], ['-α, -ες', 'η γυναίκα', 'οι γυναίκες'], ['-η, -ες', 'η αδελφή', 'οι αδελφές'], ['-ο, -α', 'το βιβλίο', 'τα βιβλία'], ['-ι, -ια', 'το παιδί', 'τα παιδιά']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {Εν αρχή ήτον ο Λόγος}, qual o tempo de {ήτον}?'),
-    options: [T('Presente'), T('Passado'), T('Futuro'), T('Aoristo')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('Qual é o plural de {η ημέρα}?'), options: [T('οι ημέρες'), T('τα ημέρα'), T('οι ημέροι')], answer: 0, explanation: T('Feminino em {-α} faz {-ες}, com o artigo {οι}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "πάντα δι᾽ αὐτοῦ ___" com o passado de {γίνομαι} para "aconteceu".'),
-      answer: 'έγινε',
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o verbo ao seu passado.'),
-      pairs: [
-        { a: T('{πάω}'), b: T('{πήγα}') },
-        { a: T('{έρχομαι}'), b: T('{ήρθα}') },
-        { a: T('{τρώω}'), b: T('{έφαγα}') },
-        { a: T('{είμαι}'), b: T('{ήμουν}') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual o passado de {λέγω}?'),
-      options: [T('{είπα}'), T('{λέγω}'), T('{λέξω}'), T('{λέγομαι}')],
-      answer: 0,
-    },
+    { kind: 'fill', prompt: T('Escreva no plural só o nome de {το δώρο}: τα ___'), answer: 'δώρα', hint: T('Neutro em {-ο}.'), explanation: T('Os neutros em {-ο} trocam {-ο} por {-α}.') },
+    { kind: 'choose', prompt: T('Na fala, o que mostra que {οι αδελφές} é plural?'), options: [T('o final do nome'), T('o som do artigo'), T('a sílaba forte')], answer: 0, explanation: T('{η} e {οι} soam i, e o acento não muda. Só o final {-ες} se ouve diferente.') },
+    { kind: 'match', prompt: T('Ligue o singular ao plural.'), pairs: [{ a: 'ο φίλος', b: 'οι φίλοι' }, { a: 'το σπίτι', b: 'τα σπίτια' }, { a: 'η μητέρα', b: 'οι μητέρες' }, { a: 'το βιβλίο', b: 'τα βιβλία' }], answer: [0, 1, 2, 3], explanation: T('Cada final do singular tem seu final no plural, e o artigo acompanha.') },
   ],
 };

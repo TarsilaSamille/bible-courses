@@ -2,141 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 33,
-  title: T('Os numerais ordinais'),
-  subtitle: T('primero–décimo — reis, dias e capítulos'),
-  section: T('Os numerais'),
-  body: C(`## Só até {décimo}
+  title: T('Frases dentro de frases'),
+  subtitle: T('dice que viene, dijo que venía'),
+  section: T('Os números e a frase'),
+  bibleRef: ['JHN.3.2', 'JHN.11.25'],
+  body: C(`Uma frase pode entrar em outra, ligada por uma palavra como {que}, {porque} ou {cuando}. É a oração subordinada.
 
-O espanhol só tem ordinais próprios até **10**: {primero} · {segundo} · {tercero} · {cuarto} · {quinto} · {sexto} · {séptimo} · {octavo} · {noveno} · {décimo} «décimo». Depois disso usa o cardinal: {el capítulo once} «o capítulo onze» · {el siglo veinte} «o século vinte».
+## As ligações
 
-Exceção histórica: {el siglo XIII} «o século XIII» (o ordinal em algarismos romanos sobreviveu para séculos e reis).
+{porque} dá a causa, {cuando} o tempo, {si} a condição, {aunque} «embora, ainda que» um obstáculo que não impede.
 
-## Concordância e apócope
+## Finalidade
 
-Os ordinais concordam em gênero e número: {primera} «primeira» · {segundas} · {terceros} · {cuartas}.
+Com o mesmo sujeito, {para} + infinitivo: {estudio para aprender} «estudo para aprender». Com sujeitos diferentes, {para que} + subjuntivo: {hablo para que entiendas} «falo para que entendas».
 
-Apenas {primero} e {tercero} fazem apócope antes de masculino singular: {primer día} «o primeiro dia» (Gn 1:5) · {tercer día} «o terceiro dia» (1Co 15:4) · {el primer apóstol} · {el tercer mandamiento}.
+## aunque
 
-## Fórmulas fixas
+Com indicativo, o fato é dado como certo: {aunque llueve, salgo} «embora chova, saio». Com subjuntivo, é uma hipótese: {aunque llueva, saldré} «ainda que chova, sairei».
 
-• {en primer lugar} «em primeiro lugar» (apócope obrigatório).
-• {por primera vez} «pela primeira vez» (sem apócope, pois {vez} é feminino).
-• {Felipe II} = {Felipe segundo} «Filipe Segundo» — reis e papas usam ordinais em minúscula; o número romano é maiúsculo e abreviado.
-• {a la tercera} «na terceira vez» (Mt 26:44) — apócope, porque el sustantivo es femenino.
+## Contar o que outro disse
 
-## Ordinal × cardinal na prática
+Quando «disse» está no passado, o verbo recua um passo. O presente vai ao imperfeito: «{Vengo}» → {dijo que venía}. O futuro vai ao condicional: «{Vendré}» → {dijo que vendría}. O pretérito vai a {había} + particípio: «{Vine}» → {dijo que había venido}.
 
-Não use ordinal onde o português usa cardinal:
+## Ordem e pergunta
 
-• {el primero de enero} «o primeiro de janeiro» (data).
-• {el segundo de mayo} «o segundo de maio».
-• Página: {página doce} «página doze» (não «duodécima»).
-
-Mas use ordinal para: dias da semana ({el tercer día}), séculos ({el siglo primero}), posições ({llegó segundo}).
-
-Ex.: {En el primer día de la semana} «no primeiro dia da semana» (Jo 1:1 no contexto da Páscoa) · {El segundo día} de João (o dia após o sábado).`),
+A ordem vai ao subjuntivo: «{Ven}» → {le dijo que viniera}. A pergunta de sim ou não leva {si}: {preguntó si venía} «perguntou se vinha».`),
   vocab: [
-    V('primero', 'primero', 'primeiro'),
-    V('primer día', 'primero', 'primeiro dia (apócope!)'),
-    V('tercer día', 'tercero', 'terceiro dia (apócope!)'),
-    V('décimo', 'décimo', 'décimo (depois, cardinais!)'),
-    V('primera vez', 'primero', 'primeira vez (sem apócope!)'),
-    V('en primer lugar', 'primero', 'em primeiro lugar'),
-    V('el tercer mandamiento', 'tercero', 'o terceiro mandamento'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete: "el ___ día" (o primeiro dia)'),
-    answer: 'primer',
-    hint: T('Apócope de "primero" antes de masculino.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: "al ___ día" (ao terceiro dia, 1Co 15:4)'),
-      answer: 'tercer',
-      hint: T('Apócope de "tercero" antes de masculino.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Como se diz "o capítulo 15"?'),
-      options: [
-        T('{el capítulo quince}'),
-        T('{el capítulo XV}'),
-        T('{el capítulodécimoquinto}'),
-        T('{el quince capítulo}'),
-      ],
-      answer: 0,
-      hint: T('Regra §1: depois do 10°, usa-se o cardinal.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a forma plena à forma apocopada'),
-      pairs: [
-        { a: T('{primero}'), b: T('{primer}') },
-        { a: T('{tercero}'), b: T('{tercer}') },
-        { a: T('{cuarto}'), b: T('{cuarto} (sem apócope!)') },
-        { a: T('{décimo}'), b: T('{décimo} (sem apócope!)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('que', 'que', 'que'),
+    V('porque', 'porque', 'porque'),
+    V('aunque', 'aunque', 'embora, ainda que'),
+    V('estudiar', 'estudiar', 'estudar'),
+    V('contestar', 'contestar', 'responder'),
+    V('prometer', 'prometer', 'prometer'),
+    V('señal', 'señal', 'sinal'),
+    V('muerto', 'muerto', 'morto'),
+    V('resurrección', 'resurrección', 'ressurreição'),
+    V('ayer', 'ayer', 'ontem'),
   ],
   rules: [
-    { n: '1', text: T('Ordinais próprios só até 10; acima disso, cardinal: el capítulo once.') },
-    {
-      n: '2',
-      text: T(
-        'Só primero e tercero fazem apócope antes de masculino singular: primer día, tercer día.',
-      ),
-    },
-    { n: '3', text: T('Os ordinais concordam: primera, segundas, terceros, cuartas.') },
-    { n: '4', text: T('Em data, capítulo, verso e página usa-se o cardinal, não o ordinal.') },
+    { n: '1', text: T('Mesmo sujeito: {para} + infinitivo. Outro sujeito: {para que} + subjuntivo.') },
+    { n: '2', text: T('«{Vengo}» → {dijo que venía}. «{Vendré}» → {dijo que vendría}.') },
+    { n: '3', text: T('Ordem contada: {le dijo que} + subjuntivo passado.') },
   ],
   notes: [
-    {
-      label: T('O cardinal para o número'),
-      text: T(
-        'A partir de "o primeiro" a regra vira: o ordinal é {artigo + ordinal}, e o cardinal passa a "número". {el capítulo once} é o único lugar onde a troca parece invertida, porque o ordinal antigo sobreviveu em {el siglo XIII}.',
-      ),
-    },
+    { label: T('As palavras que apontam também mudam'), text: T('Junto com o verbo mudam a pessoa e o tempo: «{Te veré mañana}» → {dijo que me vería al día siguiente}. A Reina-Valera costuma citar a fala direta depois de dois-pontos.') },
   ],
   examples: [
-    { text: '{el primer día}', gloss: T('O primeiro dia (Gn 1:5 — apócope de «primero»).') },
-    { text: '{al tercer día}', gloss: T('Ao terceiro dia (1Co 15:4 — apócope de «tercero»).') },
-    { text: '{el capítulo once}', gloss: T('O capítulo onze (cardinal a partir de 10!).') },
-    { text: '{en primer lugar}', gloss: T('Em primeiro lugar (apócope fixo).') },
+    { text: 'sabemos que has venido de Dios como maestro', gloss: T('Sabemos que vieste de Deus como mestre.') },
+    { text: 'el que cree en mí, aunque esté muerto, vivirá', gloss: T('Quem crê em mim, ainda que esteja morto, viverá.') },
+    { text: 'Jesús prometió que volvería.', gloss: T('Jesus prometeu que voltaria.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Ordinais próprios'),
-      head: [T('Cardinal'), T('Ordinal (m. sg.)'), T('Apócope'), T('f. sg.')],
-      rows: [
-        ['1', '{primero}', '{primer}', '{primera}'],
-        ['2', '{segundo}', '—', '{segunda}'],
-        ['3', '{tercero}', '{tercer}', '{tercera}'],
-        ['4', '{cuarto}', '—', '{cuarta}'],
-        ['5', '{quinto}', '—', '{quinta}'],
-        ['6', '{sexto}', '—', '{sexta}'],
-        ['7', '{séptimo}', '—', '{séptima}'],
-        ['8', '{octavo}', '—', '{octava}'],
-        ['9', '{noveno}', '—', '{novena}'],
-        ['10', '{décimo}', '—', '{décima}'],
-        ['11', '{once}', '—', '—'],
-        ['20', '{veinte}', '—', '—'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Onde usar ordinal e onde não'),
-      head: [T('Contexto'), T('Forma'), T('Exemplo')],
-      rows: [
-        [T('dias da semana'), 'ordinal', '{el tercer día}'],
-        [T('séculos'), 'ordinal', '{el siglo primero}'],
-        [T('capítulos, versículos'), 'cardinal', '{el capítulo once}'],
-        [T('páginas'), 'cardinal', '{página doce}'],
-        [T('datas'), 'cardinal', '{el primero de enero}'],
-        [T('posições em competições'), 'ordinal', '{llegó segundo}'],
-        [T('reis, papas'), 'ordinal', '{Felipe segundo}'],
-      ],
-    },
+    { caption: T('Do discurso direto ao indireto'), head: [T('O que disse'), T('Como se conta'), T('Mudança')], rows: [['Vengo', 'Dijo que venía', T('presente → imperfeito')], ['Vendré', 'Dijo que vendría', T('futuro → condicional')], ['Vine', 'Dijo que había venido', T('pretérito → {había} + particípio')], ['¡Ven!', 'Le dijo que viniera', T('ordem → subjuntivo')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Pedro disse ontem: «Vengo». Conta-se: {Pedro dijo que ___}.'), options: [T('venía'), T('vendría'), T('vengo')], answer: 0, explanation: T('O presente recua para o imperfeito. {vendría} viria de «Vendré».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com o condicional de {volver}: «Dijo: Volveré. Dijo que ___».'), answer: 'volvería', hint: T('Infinitivo inteiro como base.'), explanation: T('O futuro, contado no passado, vira condicional.') },
+    { kind: 'choose', prompt: T('Eu estudo e eu aprendo. Qual frase está certa?'), options: [T('Estudio para aprender'), T('Estudio para que aprendo'), T('Estudio para aprendo')], answer: 0, explanation: T('Com o mesmo sujeito, {para} vai com o infinitivo.') },
+    { kind: 'match', prompt: T('Ligue a palavra à ideia.'), pairs: [{ a: 'porque', b: T('causa') }, { a: 'para que', b: T('finalidade') }, { a: 'si', b: T('condição') }, { a: 'aunque', b: T('obstáculo que não impede') }], answer: [0, 1, 2, 3], explanation: T('A palavra de ligação já anuncia que tipo de frase vem depois.') },
   ],
 };

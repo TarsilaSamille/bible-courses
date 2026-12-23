@@ -2,146 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
-  title: T('The imperative'),
-  subtitle: T('habla, hable, hablad — dímelo!'),
+  title: T('The subjunctive'),
+  subtitle: T('venga tu reino, para que tengan vida'),
   section: T('Verbs'),
-  body: C(`## The affirmative with {tú} is the present
+  bibleRef: ['MAT.6.10', 'JHN.10.10', 'LUK.23.42', 'JHN.15.12'],
+  body: C(`The indicative states a fact. The subjunctive presents something as wished, uncertain or still to come. English has only traces of it, as in "I ask that he come".
 
-The affirmative imperative for {tú} has exactly the shape of the third-person present: {habla} "speak!" · {come} "eat!" · {vive} "live!" · {escribe} "write!". No marker distinguishes the two — context decides.
+## The present
 
-## The formal (usted) is the subjunctive
+Start from the "I" form and switch the vowel: {hablo}, {hable}; {tengo}, {tenga}; {digo}, {diga}. Six do not follow the "I" form: {sea} (ser), {esté} (estar), {vaya} (ir), {sepa} (saber), {dé} (dar), {haya} (haber).
 
-For {usted} and {ustedes} the affirmative imperative uses the **present subjunctive**: {hable} "speak!" · {coma} · {viva} · {dígame} "tell me!".
+## When to use it
 
-## The plural
+After a wish: {quiero que vengas} "I want you to come". After {para que} "so that": {para que tengan vida}. When denying a belief: {no creo que sea así} "I do not think it is so". In wishes: {venga tu reino} "your kingdom come".
 
-{hablad} "speak!" · {comed} · {vivid} · {amad los unos a los otros} (John 13:34). In America, without {vosotros}, the plural is normally {ustedes} and the plural imperative sounds like {hablen}.
+## When, in the future
 
-## The negative is always subjunctive
+English says "when you come", with the present. For something still to come, Spanish uses the present subjunctive: {cuando vengas}. With {si} "if", it is the indicative: {si vienes} "if you come".
 
-{no hables} "don't speak!" · {no comas} · {no seáis} — for **all** persons, {tú} included.
+## The past
 
-## Pronouns stick on
-
-In the affirmative, pronouns **attach** to the verb: {dime} "tell me" · {dímelo} "tell it to me" · {perdónanos} "forgive us".
-
-In the negative, they stay **before** the verb: {no me digas} · {no me lo digas} "don't tell me!"
-
-## The eight short forms
-
-Eight imperatives are irregular: {di} "say!" (from {decir}), {haz} "do!" ({hacer}), {ve} "go!" ({ir}), {pon} "put!" ({poner}), {sal} "leave!" ({salir}), {ten} "take!" ({tener}), {ven} "come!" ({venir}), {sé} "be!" ({ser}). {sé} keeps its diacritic so as not to be read as {se}.
-
-Ex.: {Ven y sígueme} "come and follow me" (Matt 19:21) · {Sea la luz} "let there be light" (Gen 1:3 — a third-person subjunctive with optative force).`),
+It comes from the "they" form of the preterite, without {-ron}: {hablaron}, {hablara} or {hablase}; {tuvieron}, {tuviera} or {tuviese}. The two forms mean the same: {quería que viniera} "he wanted him to come".`),
   vocab: [
-    V('habla', 'hablar', 'speak! (imp.)'),
-    V('hablad', 'hablar', 'speak! (pl. imp.)'),
-    V('hable', 'hablar', 'speak! (subj., usted)'),
-    V('amad', 'amar', 'love! (pl.)'),
-    V('dime', 'decir', 'tell me!'),
-    V('dímelo', 'decir', 'tell it to me!'),
-    V('ven', 'venir', 'come!'),
-    V('no hables', 'hablar', "don't speak!"),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Where does the pronoun go in the AFFIRMATIVE imperative?'),
-    options: [
-      T('Attached after: "dímelo"'),
-      T('Before: "me di"'),
-      T('At sentence end'),
-      T('Not used'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Imperative of "decir" for tú (short form): "¡___!" (say!)'),
-      answer: 'di',
-      hint: T('Rule §5: one of the eight short forms.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('How do you say "don\'t tell me that"?'),
-      options: [
-        T('{No me lo digas}'),
-        T('{No dimelo}'),
-        T('{No lo me digas}'),
-        T('{No digo me eso}'),
-      ],
-      answer: 0,
-      hint: T('Rule §4: in the negative, the pronoun goes BEFORE the verb.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the person to the right imperative'),
-      pairs: [
-        { a: T('tú (affirmative)'), b: T('{habla}') },
-        { a: T('usted (affirmative)'), b: T('{hable}') },
-        { a: T('tú (negative)'), b: T('{no hables}') },
-        { a: T('vosotros (affirmative)'), b: T('{hablad}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('desear', 'desear', 'to wish'),
+    V('para que', 'para que', 'so that'),
+    V('si', 'si', 'if'),
+    V('voluntad', 'voluntad', 'will'),
+    V('acordarse', 'acordarse', 'to remember'),
+    V('esperar', 'esperar', 'to hope; to wait'),
+    V('así', 'así', 'so, in this way'),
+    V('salvar', 'salvar', 'to save'),
+    V('pueblo', 'pueblo', 'people'),
+    V('mundo', 'mundo', 'world'),
   ],
   rules: [
-    { n: '1', text: T('Affirmative tú imperative = 3rd person present: habla, come, vive.') },
-    {
-      n: '2',
-      text: T(
-        'For usted/ustedes the affirmative imperative is the present subjunctive: hable, hablen.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('The negative is subjunctive for every person: no hables, no hable, no habléis.'),
-    },
-    {
-      n: '4',
-      text: T(
-        'Pronouns ATTACH in the affirmative (dímelo) and go BEFORE the negative (no me digas).',
-      ),
-    },
-    { n: '5', text: T('The 8 short forms: di, haz, ve, pon, sal, ten, ven, sé.') },
+    { n: '1', text: T('The present "I" with the vowel switched: {tengo}, {tenga}.') },
+    { n: '2', text: T('{quiero que} and {para que} take the subjunctive.') },
+    { n: '3', text: T('Future: {cuando} + subjunctive; {si} + present indicative.') },
   ],
   notes: [
-    {
-      label: T('The polite tú'),
-      text: T(
-        'After a noun, {tú} stops sounding direct and becomes address: {Jesús te ama}, addressed to God in the "tu" Prayer. The imperative with you is always {tú}.',
-      ),
-    },
+    { label: T('Forms in -re'), text: T('The Reina-Valera keeps an old future subjunctive: {si me fuere} "if I go", in John 14:3. In today\'s Spanish it hardly appears outside legal texts.') },
   ],
   examples: [
-    { text: '{amad los unos a los otros}', gloss: T('Love one another (John 13:34).') },
-    { text: '{Ven y sígueme}', gloss: T('Come and follow me (Matt 19:21).') },
-    { text: '{no me lo digas}', gloss: T("Don't tell me that (negative + pronoun first!).") },
-    { text: '{Sea la luz}', gloss: T('Let there be light (Gen 1:3 — third-person optative).') },
+    { text: 'Venga tu reino.', gloss: T('Your kingdom come.') },
+    { text: 'Que os améis unos a otros', gloss: T('that you love one another') },
+    { text: 'Acuérdate de mí cuando vengas en tu reino.', gloss: T('Remember me when you come into your kingdom.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Imperative'),
-      head: [T('Person'), T('Affirmative'), T('Negative (always subj.!)')],
-      rows: [
-        ['tú', '{habla}', '{no hables}'],
-        ['usted', '{hable}', '{no hable}'],
-        ['vosotros', '{hablad}', '{no habléis}'],
-        ['ustedes', '{hablen}', '{no hablen}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — The eight short imperatives'),
-      head: [T('Infinitive'), T('Regular (3rd pers.)'), T('Short imperative')],
-      rows: [
-        ['{decir}', '{dice}', '{di}'],
-        ['{hacer}', '{hace}', '{haz}'],
-        ['{ir}', '{va}', '{ve}'],
-        ['{poner}', '{pone}', '{pon}'],
-        ['{salir}', '{sale}', '{sal}'],
-        ['{tener}', '{tiene}', '{ten}'],
-        ['{venir}', '{viene}', '{ven}'],
-        ['{ser}', '{es}', '{sé}'],
-      ],
-    },
+    { caption: T('The present subjunctive'), head: [T('Person'), 'hablar', 'tener', 'ser', 'ir'], rows: [['yo', 'hable', 'tenga', 'sea', 'vaya'], ['tú', 'hables', 'tengas', 'seas', 'vayas'], ['él, ella, usted', 'hable', 'tenga', 'sea', 'vaya'], ['nosotros', 'hablemos', 'tengamos', 'seamos', 'vayamos'], ['vosotros', 'habléis', 'tengáis', 'seáis', 'vayáis'], ['ellos, ustedes', 'hablen', 'tengan', 'sean', 'vayan']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Fill in with the future in mind: {Cuando ___, hablamos}.'), options: [T('vendrás'), T('vengas'), T('vendrías')], answer: 1, explanation: T('After {cuando}, what has not happened yet goes in the present subjunctive, not in the future.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Quiero que tú ___ la verdad" ({decir}).'), answer: 'digas', hint: T('Start from the present "I" form.'), explanation: T('{digo} gives {diga}, and {tú} adds {-s}. {quiero que} takes the subjunctive.') },
+    { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('Si vengas, te doy pan'), T('Si vienes, te doy pan'), T('Si vendrás, te doy pan')], answer: 1, explanation: T('The {si} of condition, for something possible, goes with the present indicative.') },
+    { kind: 'match', prompt: T('Match the infinitive with the present subjunctive.'), pairs: [{ a: 'ser', b: 'sea' }, { a: 'ir', b: 'vaya' }, { a: 'saber', b: 'sepa' }, { a: 'haber', b: 'haya' }], answer: [0, 1, 2, 3], explanation: T('They are four of the six verbs that do not follow the "I" form.') },
   ],
 };

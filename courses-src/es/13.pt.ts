@@ -2,124 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 13,
-  title: T('Os verbos: presente'),
-  subtitle: T('-ar, -er, -ir — três conjugações'),
+  title: T('Verbos que mudam a vogal'),
+  subtitle: T('quiero, puedo, pido'),
   section: T('Os verbos'),
-  body: C(`## Três conjugações
+  bibleRef: ['PHP.4.13', 'MRK.9.23', 'MAT.7.8'],
+  body: C(`Em muitos verbos, a vogal antes do final muda quando a força da voz cai nela. O final continua regular.
 
-O infinitivo espanhol termina em {-ar}, {-er} ou {-ir}, e o resto da conjugação sai daí (Hill):
+## e vira ie
 
-{-AR}: {hablar} «falar» — {hablo}, {hablas}, {habla}, {hablamos}, {habláis}, {hablan}.
-{-ER}: {comer} «comer» — {como}, {comes}, {come}, {comemos}, {coméis}, {comen}.
-{-IR}: {vivir} «viver» — {vivo}, {vives}, {vive}, {vivimos}, {vivís}, {viven}.
+{querer} «querer»: {quiero}, {quieres}, {quiere}, {quieren}. Assim também {entender}, {pensar}, {perder} e {sentir}.
 
-Só o presente e o subjuntivo (e o gerúndio) mudam a vogal temática; o resto dos tempos usa o infinitivo como base.
+## o vira ue
 
-## O verbo {ser} no presente
+{poder} «poder»: {puedo}, {puedes}, {puede}, {pueden}. Assim também {volver} «voltar», {morir} «morrer», {dormir} e {encontrar}. Em {jugar} «jogar, brincar», é o {u} que vira {ue}: {juego}.
 
-{ser} é irregular: {soy}, {eres}, {es}, {somos}, {seáis}, {son}. O {soy} é uma forma própria, sem nada regular nela.
+## e vira i
 
-## Verbo por pessoa
+Só em verbos em {-ir}: {pedir} «pedir»: {pido}, {pides}, {pide}, {piden}. Assim também {servir}, {seguir} «seguir» e {repetir}.
 
-Como o verbo já carrega a pessoa, o pronome sujeito é **omitido**: {Hablo} «(eu) falo» · {Habla Dios} «Deus fala» · {Hablan los discípulos} «os discípulos falam».
+## Nós e vós não mudam
 
-## Voseo (só no Rioplatense)
+Em {queremos}, {podemos}, {pedimos}, {queréis}, {podéis}, {pedís}, a força cai no final e a vogal fica como no infinitivo.
 
-Na Argentina e no Uruguai o {tú} vira {vos}, com o verbo na 2ª pessoa do plural: {vos hablás}, {vos tenés}, {vos podés}. O acento final é a marca escrita.
+## Uma dica do português
 
-## Europeu × americano
-
-Nas Américas quase ninguém usa {vosotros}: o plural vira {ustedes}: {Ustedes hablan} «vocês falam» (a forma {vosotros habláis} continua existindo, mas só na Espanha).`),
+Muitas vezes o {ie} e o {ue} aparecem onde temos «e» e «o» abertos: {tierra} «terra», {puerta} «porta», {pierde} «perde», {muere} «morre».`),
   vocab: [
-    V('hablo', 'hablar', 'falo'),
-    V('hablamos', 'hablar', 'falamos (vogal -á-!)'),
-    V('como', 'comer', 'como'),
-    V('vivo', 'vivir', 'vivo'),
-    V('habláis', 'hablar', 'falais (só na Espanha!)'),
-    V('soy', 'ser', 'sou (irregular!)'),
-    V('aman', 'amar', 'amam (Mc 12:30)'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete: "yo ___ (hablar)" (eu falo)'),
-    answer: 'hablo',
-    hint: T('Primeira pessoa -ar.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete o presente: "nosotros ___ (vivir)"'),
-      answer: 'vivimos',
-      hint: T('1ª pessoa do plural de -ir troca a vogal para -i-.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em América, o plural de "vós" é quase sempre…'),
-      options: [T('{vosotros}'), T('{ustedes}'), T('{vos}'), T('{ellos}')],
-      answer: 1,
-      hint: T('Regla §5: sección europeo × americano.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a pessoa ao verbo'),
-      pairs: [
-        { a: T('yo'), b: T('{comen}') },
-        { a: T('tú'), b: T('{comes}') },
-        { a: T('nosotros'), b: T('{comemos}') },
-        { a: T('ellos'), b: T('{hablan}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('querer', 'querer', 'querer'),
+    V('poder', 'poder', 'poder'),
+    V('entender', 'entender', 'entender'),
+    V('pensar', 'pensar', 'pensar'),
+    V('volver', 'volver', 'voltar'),
+    V('morir', 'morir', 'morrer'),
+    V('pedir', 'pedir', 'pedir'),
+    V('seguir', 'seguir', 'seguir'),
+    V('servir', 'servir', 'servir'),
+    V('buscar', 'buscar', 'procurar, buscar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Três conjugações: -ar, -er, -ir; o presente sai do infinitivo trocando a vogal final.',
-      ),
-    },
-    { n: '2', text: T('O pronome sujeito se omite porque o verbo já indica a pessoa.') },
-    { n: '3', text: T('O presente admite também sentido habitual e ação contínua.') },
-    { n: '4', text: T('Voseo (Argentina/Uruguai): tú hablas → vos hablás, com acento no fim.') },
-    { n: '5', text: T('Fora da Espanha, o plural de «vós» é quase sempre ustedes.') },
+    { n: '1', text: T('{e} → {ie}: {quiero}. {o} → {ue}: {puedo}.') },
+    { n: '2', text: T('{e} → {i} só em verbos em {-ir}: {pido}.') },
+    { n: '3', text: T('No presente, «nós» e «vós» mantêm a vogal: {podemos}, {podéis}.') },
   ],
   notes: [
-    {
-      label: T('A forma {soy} vale para tudo'),
-      text: T(
-        'No presente há apenas três terminações: {-o}, {-as}, {-a}. Por isso {hablo} e {habla} diferem só pela pessoa — o sujeito é que faz o resto.',
-      ),
-    },
+    { label: T('Como saber'), text: T('O infinitivo não avisa: {pedir} muda para {i}, {sentir} muda para {ie} e {vivir} não muda. Aprenda o verbo junto com a forma de «eu».') },
   ],
   examples: [
-    { text: '{Creo en Dios}', gloss: T('Creio em Deus.') },
-    { text: '{Oramos juntos}', gloss: T('Oramos juntos.') },
-    { text: '{Viven en paz}', gloss: T('Vivem em paz.') },
-    { text: '{Ama a su prójimo}', gloss: T('Ama o seu próximo (Mc 12:30 — presente habitual).') },
+    { text: 'Todo lo puedo en Cristo que me fortalece.', gloss: T('Tudo posso em Cristo, que me fortalece.') },
+    { text: 'Si puedes creer, al que cree todo le es posible.', gloss: T('Se podes crer, tudo é possível ao que crê.') },
+    { text: 'todo aquel que pide, recibe', gloss: T('Todo o que pede recebe.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Presente do indicativo'),
-      head: [T('Pessoa'), T('hablar (-ar)'), T('comer (-er)'), T('vivir (-ir)')],
-      rows: [
-        ['yo', '{hablo}', '{como}', '{vivo}'],
-        ['tú', '{hablas}', '{comes}', '{vives}'],
-        ['él/ella/usted', '{habla}', '{come}', '{vive}'],
-        ['nosotros', '{hablamos}', '{comemos}', '{vivimos}'],
-        ['vosotros', '{habláis}', '{coméis}', '{vivís}'],
-        ['ellos/ustedes', '{hablan}', '{comen}', '{viven}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Voseo rioplatense × tuteo'),
-      head: [T('Infinitivo'), T('tú (España/América s. l.)'), T('vos (Argentina/Uruguai)')],
-      rows: [
-        ['{hablar}', '{hablas}', '{hablás}'],
-        ['{tener}', '{tienes}', '{tenés}'],
-        ['{poder}', '{puedes}', '{podés}'],
-        ['{querer}', '{quieres}', '{querés}'],
-        ['{ir}', '{vas}', '{vas}'],
-      ],
-    },
+    { caption: T('As três mudanças'), head: [T('Pessoa'), 'querer (ie)', 'poder (ue)', 'pedir (i)'], rows: [['yo', 'quiero', 'puedo', 'pido'], ['tú', 'quieres', 'puedes', 'pides'], ['él, ella, usted', 'quiere', 'puede', 'pide'], ['nosotros', 'queremos', 'podemos', 'pedimos'], ['vosotros', 'queréis', 'podéis', 'pedís'], ['ellos, ustedes', 'quieren', 'pueden', 'piden']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Nós voltamos» ({volver}, presente) é:'), options: [T('vuelvemos'), T('volvemos'), T('vuelven')], answer: 1, explanation: T('Em «nós» a força cai no final, e o {o} não muda.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «El hijo ___ pan» ({pedir}, presente).'), answer: 'pide', hint: T('O {e} muda, porque a força cai nele.'), explanation: T('{pedir} troca {e} por {i} em todas as pessoas do presente, menos «nós» e «vós».') },
+    { kind: 'choose', prompt: T('Qual forma está certa?'), options: [T('yo entendo'), T('yo entiendo'), T('yo entindo')], answer: 1, explanation: T('{entender} é do grupo {e} → {ie}. Só verbos em {-ir} fazem {e} → {i}.') },
+    { kind: 'match', prompt: T('Ligue a forma ao infinitivo.'), pairs: [{ a: 'muero', b: 'morir' }, { a: 'sirvo', b: 'servir' }, { a: 'pierdo', b: 'perder' }, { a: 'juego', b: 'jugar' }], answer: [0, 1, 2, 3], explanation: T('Desfeita a mudança da vogal, aparece o verbo do dicionário.') },
   ],
 };

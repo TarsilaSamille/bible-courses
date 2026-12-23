@@ -1,0 +1,1012 @@
+# Por e para | Por and para | Por y para
+~ por nosotros, para todo el pueblo
+@ prep
+% ROM.5.8, LUK.2.10, JHN.14.6
+<pt
+As duas palavras existem em português, e quase sempre coincidem. Uma ideia ajuda: {por} olha para trás, para a causa ou o caminho; {para} olha para a frente, para o alvo.
+
+## para
+
+Finalidade: {vive para servir} «vive para servir». Destinatário: {el pan es para ti} «o pão é para ti». Prazo: {para mañana} «para amanhã». Opinião: {para mí, es verdad} «para mim, é verdade».
+
+## por
+
+Causa: {por amor} «por amor». Meio e passagem: {por el camino} «pelo caminho». Em favor de alguém: {orar por los enfermos} «orar pelos doentes». Quem age na passiva: {hecho por él}. Troca e preço: {ojo por ojo} «olho por olho».
+
+## O tempo
+
+As partes do dia vão com {por}: {por la mañana} «de manhã», {por la noche} «à noite».
+
+## Sem contração
+
+«Pelo» e «pela» ficam em duas palavras: {por el}, {por la}.
+
+## Duas perguntas
+
+{¿por qué?} pergunta a causa. {¿para qué?} pergunta a finalidade.
+>
+<en
+Both can be "for" in English, so it helps to have one picture: {por} looks back, to the cause or the path; {para} looks ahead, to the target.
+
+## para
+
+Purpose: {vive para servir} "he lives to serve". Recipient: {el pan es para ti} "the bread is for you". Deadline: {para mañana} "by tomorrow". Opinion: {para mí, es verdad} "to me, it is true".
+
+## por
+
+Cause: {por amor} "out of love". Means and passage: {por el camino} "along the road". On behalf of someone: {orar por los enfermos} "to pray for the sick". The doer in the passive: {hecho por él} "made by him". Exchange and price: {ojo por ojo} "an eye for an eye".
+
+## Time
+
+Parts of the day go with {por}: {por la mañana} "in the morning", {por la noche} "at night".
+
+## No contraction
+
+{por} never merges with the article: {por el}, {por la}.
+
+## Two questions
+
+Both can be "why". {¿por qué?} asks for the cause. {¿para qué?} asks for the purpose, "what for".
+>
+<es
+Una idea ayuda a separarlas: {por} mira hacia atrás, a la causa o al camino; {para} mira hacia delante, a la meta.
+
+## para
+
+Finalidad: {vive para servir}. Destinatario: {el pan es para ti}. Plazo: {para mañana}. Opinión: {para mí, es verdad}.
+
+## por
+
+Causa: {por amor}. Medio y paso: {por el camino}. En favor de alguien: {orar por los enfermos}. Quien actúa en la pasiva: {hecho por él}. Cambio y precio: {ojo por ojo}.
+
+## El tiempo
+
+Las partes del día van con {por}: {por la mañana}, {por la noche}. En América se oye también «en la mañana».
+
+## Sin contracción
+
+Con el artículo se escriben dos palabras: {por el}, {por la}. En el habla rápida «para» se acorta, pero no en la escritura.
+
+## Dos preguntas
+
+{¿por qué?} pregunta la causa. {¿para qué?} pregunta la finalidad.
+>
+v por: por | for, by, through | indica causa, medio o cambio
+v para: para | for, in order to | indica finalidad o destino
+v ojo: olho | eye | órgano de la vista
+v pecador: pecador | sinner | el que peca
+v causa: causa | cause | motivo, razón
+v precio: preço | price | valor en dinero
+v ayudar: ajudar | to help | prestar auxilio
+v noticia: notícia | news | información sobre algo reciente
+v salvador: salvador | savior | el que salva
+v pagar: pagar | to pay | dar el dinero que se debe
+r {para}: alvo, destinatário, prazo, opinião. | {para}: target, recipient, deadline, opinion. | {para}: meta, destinatario, plazo, opinión.
+r {por}: causa, meio, passagem, troca, em favor de. | {por}: cause, means, passage, exchange, on behalf of. | {por}: causa, medio, paso, cambio, en favor de.
+r {por qué} pergunta a causa; {para qué}, a finalidade. | {por qué} asks the cause; {para qué}, the purpose. | {por qué} pregunta la causa; {para qué}, la finalidad.
+n Quatro formas parecidas | Four similar forms | Cuatro formas parecidas :: {¿por qué?} pergunta. {porque} responde. {el porqué} é um nome, «o motivo». {por que} aparece pouco, com sentido de «pelo qual». | {¿por qué?} asks "why". {porque} answers "because". {el porqué} is a noun, "the reason". {por que} is rare and means "for which". | {¿por qué?} pregunta. {porque} responde. {el porqué} es un nombre y significa «el motivo». {por que} aparece poco, con el sentido de «por el cual».
+x Cristo murió por nosotros [ROM.5.8] :: Cristo morreu por nós. | Christ died for us. | Cristo dio la vida en nuestro favor.
+x nuevas de gran gozo, que será para todo el pueblo [LUK.2.10] :: notícias de grande alegria, que será para todo o povo | news of great joy, which will be for all the people | una noticia que alegrará a la gente entera
+x nadie viene al Padre, sino por mí [JHN.14.6] :: Ninguém vem ao Pai senão por mim. | No one comes to the Father except through me. | Solo a través de mí se llega al Padre.
+t por ou para | por or para | por o para
+h Ideia | Idea | Idea || Palavra | Word | Palabra || Exemplo | Example | Ejemplo
+- causa | cause | causa || por || por amor
+- passagem | passage | paso || por || por la puerta
+- em favor de | on behalf of | en favor de || por || orar por el pueblo
+- finalidade | purpose | finalidad || para || vive para servir
+- destinatário | recipient | destinatario || para || un libro para ti
+- prazo | deadline | plazo || para || para mañana
+? {Este libro es para ti} mostra: | {Este libro es para ti} shows: | {Este libro es para ti} muestra: :: quem recebe o livro | who receives the book | quién recibe el libro ;; quem escreveu o livro | who wrote the book | quién escribió el libro ;; o preço do livro | the price of the book | el precio del libro :: {para} aponta para o destinatário. Quem escreveu seria {escrito por ti}. | {para} points to the recipient. The writer would be {escrito por ti}. | {para} señala al destinatario. El autor sería {escrito por ti}.
+_ Complete com {por} ou {para}: «Come ___ vivir» (finalidade). | Fill in with {por} or {para}: "Come ___ vivir" (purpose). | Completa con {por} o {para}: «Come ___ vivir» (finalidad). :: para :: Viver é o alvo. | Living is the target. | Vivir es la meta. :: O alvo de uma ação se diz com {para} + infinitivo. | The target of an action takes {para} + infinitive. | La meta de una acción se dice con {para} + infinitivo.
+? Complete: {El libro fue escrito ___ Pablo}. Paulo é o autor. | Fill in: {El libro fue escrito ___ Pablo}. Paul is the author. | Completa: {El libro fue escrito ___ Pablo}. Pablo es el autor. :: por ;; para ;; al :: Na passiva, quem age vem com {por}. {para Pablo} seria o destinatário. | In the passive, the doer comes with {por}. {para Pablo} would be the recipient. | En la pasiva, quien actúa va con {por}. {para Pablo} sería el destinatario.
+& Ligue a expressão à ideia. | Match the phrase with the idea. | Une la expresión con la idea. :: por amor = causa | cause | causa ;; por la noche = parte do dia | part of the day | parte del día ;; para mañana = prazo | deadline | plazo ;; para mí, es verdad = opinião | opinion | opinión :: {por} dá o motivo e o momento do dia; {para} dá o limite e o ponto de vista. | {por} gives the reason and the time of day; {para} gives the limit and the point of view. | {por} da el motivo y el momento del día; {para} da el límite y el punto de vista.
+
+# As preposições e o a de pessoa | Prepositions and the personal a | Las preposiciones y la a de persona
+~ en la casa, con Dios, amo a Dios
+@ prep
+% MAT.22.37, JHN.10.14-15, JHN.20.15, PSA.23.4
+<pt
+A preposição liga duas palavras. As mais comuns: {a}, {de}, {en}, {con} «com», {sin} «sem», {entre}, {sobre}, {hasta} «até», {desde} «desde», {hacia} «em direção a», {contra}, {bajo} «sob».
+
+## en e a
+
+{en} mostra onde algo está: {en la casa}, {en la mesa} «na mesa, sobre a mesa». {a} mostra para onde se vai: {voy a la ciudad} «vou à cidade». «Chegar em» é {llegar a}.
+
+## O a de pessoa
+
+Quando a ação recai sobre uma pessoa determinada, põe-se {a} antes dela: {amo a mi madre} «amo minha mãe», {veo a Pedro} «vejo Pedro». Com coisas, não: {veo la casa}. O português faz isso só em casos como «amar a Deus».
+
+## Quando não se usa
+
+Com {tener} e {hay} é comum não usar: {tengo dos hijos} «tenho dois filhos». Também quando a pessoa não é determinada: {busco un médico} «procuro um médico», qualquer um.
+
+## Comigo, contigo
+
+{con} + {mí} dá {conmigo}, e {con} + {ti} dá {contigo}. Também existe {consigo}, «consigo». Os demais ficam separados: {con él}, {con nosotros}.
+>
+<en
+A preposition links two words. The most common: {a} "to", {de} "of, from", {en} "in, on, at", {con} "with", {sin} "without", {entre} "between", {sobre} "on, about", {hasta} "until", {desde} "since, from", {hacia} "toward", {contra} "against", {bajo} "under".
+
+## en and a
+
+{en} shows where something is, and covers "in", "on" and "at": {en la casa}, {en la mesa} "on the table". {a} shows where one is going: {voy a la ciudad} "I am going to the city". "To arrive at" is {llegar a}.
+
+## The personal a
+
+When the action falls on a definite person, put {a} before that person: {amo a mi madre} "I love my mother", {veo a Pedro} "I see Peter". With things there is none: {veo la casa}. English has nothing like it, so it is not translated.
+
+## When it is not used
+
+With {tener} and {hay} it is usually left out: {tengo dos hijos} "I have two children". So it is when the person is not definite: {busco un médico} "I am looking for a doctor", any doctor.
+
+## With me, with you
+
+{con} + {mí} gives {conmigo}, and {con} + {ti} gives {contigo}. There is also {consigo} "with himself, with herself". The others stay apart: {con él}, {con nosotros}.
+>
+<es
+La preposición une dos palabras. Las más comunes: {a}, {de}, {en}, {con}, {sin}, {entre}, {sobre}, {hasta}, {desde}, {hacia}, {contra}, {bajo}. No cambian de forma.
+
+## en y a
+
+{en} muestra dónde está algo: {en la casa}, {en la mesa}. {a} muestra adónde se va: {voy a la ciudad}. El destino de la llegada también va con {a}: {llegar a}.
+
+## La a de persona
+
+Cuando la acción recae en una persona determinada, se pone {a} delante: {amo a mi madre}, {veo a Pedro}. Con las cosas, no: {veo la casa}. Así se distingue quién hace y quién recibe, aunque cambie el orden.
+
+## Cuándo no se usa
+
+Con {tener} y {hay} lo común es no ponerla: {tengo dos hijos}. Tampoco se pone cuando la persona no está determinada: {busco un médico}, cualquiera que sea.
+
+## Formas unidas
+
+{con} + {mí} da {conmigo}, y {con} + {ti} da {contigo}. También existe {consigo}, para la misma persona que actúa. Las demás van separadas: {con él}, {con nosotros}.
+>
+v con: com | with | en compañía de
+v sin: sem | without | indica falta
+v hasta: até | until, up to | señala el límite
+v desde: desde | since, from | señala el punto de partida
+v hacia: em direção a | toward | en dirección a
+v bajo: sob | under | debajo de
+v entre: entre | between, among | en medio de
+v mesa: mesa | table | mueble para comer o trabajar
+v madre: mãe | mother | mujer que tiene hijos
+v médico: médico | doctor | el que cura a los enfermos
+r Pessoa determinada que recebe a ação: {a}. | A definite person who receives the action: {a}. | Persona determinada que recibe la acción: {a}.
+r Lugar: {en}. Destino: {a}. | Place: {en}. Destination: {a}. | Lugar: {en}. Destino: {a}.
+r {conmigo}, {contigo}: uma palavra só. | {conmigo}, {contigo}: one word. | {conmigo}, {contigo}: una sola palabra.
+n Coisa ou pessoa | Thing or person | Cosa o persona :: Em João 10:14-15 se lê {conozco mis ovejas}, sem {a}, e {conozco al Padre}, com {a}. Com animais e grupos o uso varia; com uma pessoa determinada, põe-se. | John 10:14-15 has {conozco mis ovejas}, without {a}, and {conozco al Padre}, with {a}. With animals and groups usage varies; with a definite person it is used. | En Juan 10:14-15 se lee {conozco mis ovejas}, sin {a}, y {conozco al Padre}, con {a}. Con animales y grupos el uso varía; con una persona determinada se pone.
+x Amarás al Señor tu Dios con todo tu corazón [MAT.22.37] :: Amarás o Senhor teu Deus com todo o teu coração. | You shall love the Lord your God with all your heart. | Quiere a tu Dios con tu ser entero.
+x ¿A quién buscas? [JHN.20.15] :: A quem procuras? | Whom are you looking for? | ¿Qué persona quieres encontrar?
+x porque tú estarás conmigo [PSA.23.4] :: Porque tu estarás comigo. | For you will be with me. | Pues tu compañía no me faltará.
+t Com a e sem a | With a and without a | Con a y sin a
+h Com {a} | With {a} | Con {a} || Sem {a} | Without {a} | Sin {a}
+- veo a María || veo la barca
+- amo a mi hijo || amo la verdad
+- llamo al médico || busco un médico
+- conozco al Padre || tengo un padre
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Veo a Pedro en el templo ;; Veo Pedro en el templo ;; Veo en Pedro a el templo :: Pedro é uma pessoa determinada que recebe a ação, por isso {a}. | Peter is a definite person who receives the action, hence {a}. | Pedro es una persona determinada que recibe la acción, por eso {a}.
+_ Complete: «Ven ___» («Vem comigo»). | Fill in: "Ven ___" ("Come with me"). | Completa: «Ven ___» (en mi compañía). :: conmigo :: Uma palavra só. | One word. | Una sola palabra. :: {con} + {mí} se escreve {conmigo}. | {con} + {mí} is written {conmigo}. | {con} + {mí} se escribe {conmigo}.
+? Em qual frase NÃO se põe {a} no lugar da lacuna? | In which sentence does {a} NOT go in the blank? | ¿En qué frase NO se pone {a} en el espacio? :: Leo ___ un libro ;; Amo ___ mi hermano ;; Llamo ___ María :: {un libro} é coisa. As outras duas têm pessoas determinadas. | {un libro} is a thing. The other two have definite people. | {un libro} es una cosa. Las otras dos tienen personas determinadas.
+& Ligue os contrários. | Match the opposites. | Une los contrarios. :: con = sin ;; desde = hasta ;; bajo = sobre :: O primeiro par opõe companhia e falta; o segundo, começo e limite; o terceiro, embaixo e em cima. | The first pair opposes presence and lack; the second, start and limit; the third, below and above. | El primer par opone compañía y falta; el segundo, comienzo y límite; el tercero, debajo y encima.
+
+# Os pronomes pessoais | Personal pronouns | Los pronombres personales
+~ yo te amo, se lo doy
+@ pron
+% JHN.10.27, JHN.21.15, LUK.10.35, JHN.1.10
+<pt
+O pronome fica no lugar de um nome. Ele muda conforme o papel na frase.
+
+## Quem age
+
+{yo}, {tú}, {él}, {ella}, {usted}, {nosotros}, {vosotros}, {ellos}, {ellas}, {ustedes}. Mulheres dizem {nosotras}.
+
+## Quem recebe a ação
+
+{me}, {te}, {lo}, {la}, {nos}, {os}, {los}, {las}: {te amo} «eu te amo», {las conozco} «eu as conheço». É o objeto direto.
+
+## A quem
+
+Só muda a terceira pessoa: {le}, {les}: {le doy pan} «dou-lhe pão». É o objeto indireto.
+
+## Os dois juntos
+
+Primeiro a pessoa, depois a coisa: {me lo da} «ele me dá isso». {le} e {les} viram {se} antes de {lo}, {la}, {los}, {las}: {se lo doy} «dou-lho, dou isso a ele».
+
+## O lugar
+
+Antes do verbo conjugado; no fim do infinitivo, do gerúndio e da ordem: {quiero verte} «quero te ver», {dímelo} «dize-mo». A frase pode começar por ele: {Me llama} «chama-me».
+
+## Depois de preposição
+
+{mí}, {ti}, {él}, {ella}: {para mí}, {a ti}. Muitas vezes os dois aparecem, para dar destaque: {a mí me ama}.
+>
+<en
+A pronoun stands in for a noun. It changes with its role in the sentence.
+
+## The doer
+
+{yo}, {tú}, {él}, {ella}, {usted}, {nosotros}, {vosotros}, {ellos}, {ellas}, {ustedes}. A group of women says {nosotras}.
+
+## The one who receives the action
+
+{me}, {te}, {lo}, {la}, {nos}, {os}, {los}, {las}: {te amo} "I love you", {las conozco} "I know them". This is the direct object. A thing is {lo} or {la}, never a separate word for "it".
+
+## To whom
+
+Only the third person changes: {le}, {les}: {le doy pan} "I give him bread". This is the indirect object.
+
+## The two together
+
+The person first, then the thing: {me lo da} "he gives it to me". {le} and {les} become {se} before {lo}, {la}, {los}, {las}: {se lo doy} "I give it to him".
+
+## The place
+
+Before the conjugated verb, unlike English; at the end of an infinitive, a gerund or an order: {quiero verte} "I want to see you", {dímelo} "tell it to me". {Me llama} is "he calls me".
+
+## After a preposition
+
+{mí}, {ti}, {él}, {ella}: {para mí}, {a ti}. Often both appear, for emphasis: {a mí me ama} "it is me he loves".
+>
+<es
+El pronombre ocupa el lugar de un nombre. Cambia según su papel en la oración.
+
+## Quien actúa
+
+{yo}, {tú}, {él}, {ella}, {usted}, {nosotros}, {vosotros}, {ellos}, {ellas}, {ustedes}. Un grupo de mujeres dice {nosotras}.
+
+## Quien recibe la acción
+
+{me}, {te}, {lo}, {la}, {nos}, {os}, {los}, {las}: {te amo}, {las conozco}. Es el complemento directo.
+
+## A quién se destina
+
+Solo cambia la tercera persona: {le}, {les}: {le doy pan}. Es el complemento indirecto.
+
+## Los dos juntos
+
+Primero la persona, después la cosa: {me lo da}. {le} y {les} pasan a {se} ante {lo}, {la}, {los}, {las}: {se lo doy}. No se dice «le lo doy».
+
+## El lugar
+
+Delante del verbo conjugado; al final del infinitivo, del gerundio y de la orden: {quiero verte}, {dímelo}. La frase puede empezar por él: {Me llama}.
+
+## Tras preposición
+
+{mí}, {ti}, {él}, {ella}: {para mí}, {a ti}. {mí} lleva tilde; {ti}, no. A menudo aparecen los dos, para destacar: {a mí me ama}.
+>
+v yo: eu | I | la persona que habla
+v tú: tu, você | you | la persona a quien se habla
+v él: ele | he | aquel de quien se habla
+v ella: ela | she | aquella de quien se habla
+v nosotros: nós | we | yo y otros
+v ellos: eles | they | aquellos de quienes se habla
+v me: me | me | a mí
+v te: te | you | a ti
+v lo: o, isso | him, it | a él; eso
+v le: lhe | to him, to her | a él o a ella
+r Ordem: pessoa + coisa: {me lo}, {te la}, {nos los}. | Order: person + thing: {me lo}, {te la}, {nos los}. | Orden: persona + cosa: {me lo}, {te la}, {nos los}.
+r {le} ou {les} + {lo} vira {se lo}. | {le} or {les} + {lo} becomes {se lo}. | {le} o {les} + {lo} pasa a {se lo}.
+r Antes do verbo conjugado; preso ao infinitivo, ao gerúndio e à ordem. | Before a conjugated verb; attached to an infinitive, a gerund or an order. | Delante del verbo conjugado; unido al infinitivo, al gerundio y a la orden.
+n le no lugar de lo | le in place of lo | le en lugar de lo :: Na Reina-Valera aparece {le} como objeto direto para um homem: {el mundo no le conoció} «o mundo não o conheceu». É um uso comum na Espanha e aceito no singular. Na América se diz {no lo conoció}. | The Reina-Valera uses {le} as a direct object for a man: {el mundo no le conoció} "the world did not know him". It is common in Spain and accepted in the singular. In the Americas it is {no lo conoció}. | En la Reina-Valera aparece {le} como complemento directo de varón: {el mundo no le conoció}. Es un uso común en España y admitido en singular. En América se dice {no lo conoció}.
+x y yo las conozco, y me siguen [JHN.10.27] :: E eu as conheço, e elas me seguem. | And I know them, and they follow me. | Sé quiénes son, y van detrás de mí.
+x tú sabes que te amo [JHN.21.15] :: Tu sabes que te amo. | You know that I love you. | No ignoras mi cariño.
+x yo te lo pagaré cuando regrese [LUK.10.35] :: Eu te pagarei quando voltar. | I will repay you when I return. | A mi vuelta te daré ese dinero.
+t Os pronomes | The pronouns | Los pronombres
+h Quem age | Doer | Quien actúa || Direto | Direct | Directo || Indireto | Indirect | Indirecto || Com preposição | After preposition | Con preposición
+- yo || me || me || mí
+- tú || te || te || ti
+- él || lo || le || él
+- ella || la || le || ella
+- nosotros || nos || nos || nosotros
+- vosotros || os || os || vosotros
+- ellos || los || les || ellos
+- ellas || las || les || ellas
+? «Dou o pão a Pedro» com dois pronomes é: | "I give the bread to Peter", with two pronouns, is: | {Doy el pan a Pedro}, con dos pronombres, es: :: Se lo doy ;; Le lo doy ;; Lo le doy :: {le} vira {se} antes de {lo}, e a pessoa vem primeiro. | {le} becomes {se} before {lo}, and the person comes first. | {le} pasa a {se} ante {lo}, y la persona va primero.
+_ Troque {el libro} por um pronome: «Leo el libro. ___ leo cada día». | Replace {el libro} with a pronoun: "Leo el libro. ___ leo cada día". | Cambia {el libro} por un pronombre: «Leo el libro. ___ leo cada día». :: lo :: Objeto direto, masculino singular. | Direct object, masculine singular. | Complemento directo, masculino singular. :: O pronome concorda com o nome que substitui, em gênero e número. | The pronoun agrees with the noun it replaces, in gender and number. | El pronombre concuerda con el nombre que sustituye, en género y número.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Quiero verte ;; Quiero ver tú ;; Quiero ver ti :: O pronome gruda no fim do infinitivo. {tú} é quem age, e {ti} só vai depois de preposição. | The pronoun is attached to the infinitive. {tú} is the doer, and {ti} goes only after a preposition. | El pronombre se une al final del infinitivo. {tú} es quien actúa, y {ti} solo va tras preposición.
+& Ligue o sujeito ao pronome de objeto direto. | Match the subject with the direct object pronoun. | Une el sujeto con el pronombre de complemento directo. :: yo = me ;; tú = te ;; ella = la ;; ellos = los :: Só na terceira pessoa o objeto direto mostra o gênero. | Only in the third person does the direct object show gender. | Solo en la tercera persona el complemento directo muestra el género.
+
+# As formas de tratamento | Ways of saying "you" | Las formas de tratamiento
+~ tú eres, usted es, vosotros sois
+@ pron
+% MAT.16.15-16, JHN.15.14, JHN.20.26
+<pt
+O espanhol escolhe a forma de «você» pela distância entre as pessoas e pela região.
+
+## Uma pessoa
+
+{tú} é para família, amigos, crianças e também para Deus, na oração: {Tú eres el Cristo} «tu és o Cristo». {usted} é o tratamento respeitoso, parecido com «o senhor, a senhora», e pede o verbo na terceira pessoa: {usted es}, {usted tiene}.
+
+## Várias pessoas
+
+Na Espanha, {vosotros} é o plural de {tú}: {vosotros sois}. {ustedes} é o plural de {usted}. Na América, {ustedes} serve para todos: {ustedes son}.
+
+## vos
+
+Em países como Argentina e Uruguai, {vos} ocupa o lugar de {tú}, com formas próprias: {vos sos}, {vos tenés}, {vos hablás}.
+
+## Tudo combina
+
+Quem usa {usted} usa também {su}, {lo}, {la}, {le}: {usted y su casa}. Com {tú}, {tu} e {te}. Com {vosotros}, {vuestro} e {os}. Não se misturam as séries com a mesma pessoa, como fazemos ao dizer «você» e «te».
+>
+<en
+English says "you" to everyone. Spanish chooses by the distance between people and by region.
+
+## One person
+
+{tú} is for family, friends, children and also for God, in prayer: {Tú eres el Cristo} "you are the Christ". {usted} is respectful, and takes the verb in the third person: {usted es}, {usted tiene}.
+
+## Several people
+
+In Spain, {vosotros} is the plural of {tú}: {vosotros sois}. {ustedes} is the plural of {usted}. In the Americas, {ustedes} serves for everyone: {ustedes son}.
+
+## vos
+
+In countries such as Argentina and Uruguay, {vos} takes the place of {tú}, with forms of its own: {vos sos}, {vos tenés}, {vos hablás}.
+
+## Everything matches
+
+With {usted} go {su}, {lo}, {la}, {le}: {usted y su casa} "you and your house". With {tú}, {tu} and {te}. With {vosotros}, {vuestro} and {os}. The sets are not mixed when speaking to the same person.
+>
+<es
+El español elige cómo tratar al otro según la distancia entre las personas y según la región.
+
+## Una persona
+
+{tú} es para la familia, los amigos, los niños y también para Dios, en la oración: {Tú eres el Cristo}. {usted} es el trato de respeto, y pide el verbo en tercera persona: {usted es}, {usted tiene}.
+
+## Varias personas
+
+En España, {vosotros} es el plural de {tú}: {vosotros sois}. {ustedes} es el plural de {usted}. En América, {ustedes} sirve para todos: {ustedes son}.
+
+## vos
+
+En países como Argentina y Uruguay, {vos} ocupa el lugar de {tú}, con formas propias: {vos sos}, {vos tenés}, {vos hablás}.
+
+## Todo combina
+
+Con {usted} van {su}, {lo}, {la}, {le}: {usted y su casa}. Con {tú}, {tu} y {te}. Con {vosotros}, {vuestro} y {os}. No se mezclan las series al hablar con la misma persona.
+>
+v usted: o senhor, a senhora | you (respectful) | trato de respeto a una persona
+v ustedes: vocês, os senhores | you (plural) | las personas a quienes se habla
+v vosotros: vós, vocês | you (plural, Spain) | plural de tú en España
+v señor: senhor | sir, lord | hombre a quien se respeta; dueño
+v señora: senhora | madam, lady | mujer a quien se respeta
+v amigo: amigo | friend | persona a quien se quiere y en quien se confía
+v paz: paz | peace | ausencia de guerra; calma interior
+v maestro: mestre, professor | teacher, master | el que enseña
+v saludar: cumprimentar | to greet | decir buenos días a alguien
+v respeto: respeito | respect | consideración hacia alguien
+r {usted} e {ustedes}: verbo na terceira pessoa. | {usted} and {ustedes}: verb in the third person. | {usted} y {ustedes}: verbo en tercera persona.
+r Plural de {tú}: {vosotros} na Espanha, {ustedes} na América. | Plural of {tú}: {vosotros} in Spain, {ustedes} in the Americas. | Plural de {tú}: {vosotros} en España, {ustedes} en América.
+r Pronome, verbo e possessivo seguem a mesma série. | Pronoun, verb and possessive follow the same set. | Pronombre, verbo y posesivo siguen la misma serie.
+n Na Reina-Valera 1960 | In the Reina-Valera 1960 | En la Reina-Valera 1960 :: Nos versículos que lemos aqui, {tú} vale para uma pessoa e {vosotros} para várias, seja qual for a posição delas. Jesus trata Pedro por {tú}, e Pedro responde a Jesus também com {tú}. | In the verses read here, {tú} is for one person and {vosotros} for several, whatever their rank. Jesus addresses Peter as {tú}, and Peter answers Jesus with {tú} as well. | En los versículos que leemos aquí, {tú} vale para una persona y {vosotros} para varias, sea cual sea su rango. Jesús trata a Pedro de {tú}, y Pedro le responde también con {tú}.
+x Tú eres el Cristo, el Hijo del Dios viviente. [MAT.16.16] :: Tu és o Cristo, o Filho do Deus vivo. | You are the Christ, the Son of the living God. | Reconozco en ti al enviado, al Hijo de Dios.
+x Vosotros sois mis amigos, si hacéis lo que yo os mando. [JHN.15.14] :: Vós sois meus amigos, se fazeis o que eu vos mando. | You are my friends if you do what I command you. | Quienes me obedecen tienen mi amistad.
+x ¿Es usted el maestro? :: O senhor é o professor? | Are you the teacher? | ¿Trabaja usted enseñando?
+t Quem se trata como | Who is addressed how | Cómo se trata a cada uno
+h Forma | Form | Forma || Verbo ser | Verb ser | Verbo ser || Possessivo | Possessive | Posesivo || Objeto | Object | Complemento
+- tú || eres || tu || te
+- vos || sos || tu || te
+- usted || es || su || lo, la, le
+- vosotros || sois || vuestro || os
+- ustedes || son || su || los, las, les
+? Como se diz «a senhora tem», com respeito? | How do you say "you have" with respect, to one person? | ¿Qué forma muestra respeto a una sola persona? :: usted tiene ;; usted tienes ;; tú tienes :: {usted} leva o verbo na terceira pessoa. {tú tienes} é familiar. | {usted} takes the verb in the third person. {tú tienes} is familiar. | {usted} lleva el verbo en tercera persona. {tú tienes} es familiar.
+_ Complete: «Vosotros ___ la luz» ({ser}, presente). | Fill in: "Vosotros ___ la luz" ({ser}, present). | Completa: «Vosotros ___ la luz» ({ser}, presente). :: sois :: Termina em {-is}, como {estáis}. | It ends in {-is}, like {estáis}. | Termina en {-is}, como {estáis}. :: Com {vosotros}, o presente de {ser} é {sois}. | With {vosotros}, the present of {ser} is {sois}. | Con {vosotros}, el presente de {ser} es {sois}.
+? No México, a mãe chama os dois filhos. Qual frase é natural? | In Mexico, a mother calls her two sons. Which sentence is natural? | En México, una madre habla a sus dos hijos. ¿Qué frase es natural? :: Ustedes son mis hijos ;; Vosotros sois mis hijos ;; Usted es mis hijos :: Na América, o plural de {tú} é {ustedes}. {vosotros} é da Espanha. | In the Americas the plural of {tú} is {ustedes}. {vosotros} belongs to Spain. | En América el plural de {tú} es {ustedes}. {vosotros} es propio de España.
+& Ligue a forma ao possessivo. | Match the form with the possessive. | Une la forma con el posesivo. :: tú = tu casa ;; usted = su casa ;; vosotros = vuestra casa :: Cada tratamento tem sua série de palavras. | Each form of address has its own set of words. | Cada trato tiene su serie de palabras.
+
+# Os possessivos | Possessives | Los posesivos
+~ mi Padre, Padre nuestro, lo tuyo
+@ pron
+% MAT.6.9, JHN.20.28, JHN.20.17, MAT.6.13
+<pt
+O possessivo diz a quem algo pertence. O espanhol tem uma série curta, antes do nome, e uma longa, depois dele ou sozinha.
+
+## Antes do nome
+
+{mi}, {tu}, {su}, {nuestro}, {vuestro}, {su}: {mi casa} «minha casa». {mi}, {tu}, {su} só mudam no plural: {mis hijos}. {nuestro} e {vuestro} mudam também no gênero: {nuestra fe}.
+
+## Sem artigo
+
+O português diz «a minha casa»; o espanhol, só {mi casa}. O artigo não entra antes da forma curta.
+
+## Depois do nome
+
+{mío}, {tuyo}, {suyo}, {nuestro}, {vuestro}: {hijo mío} «filho meu», {Padre nuestro} «Pai nosso». Essa ordem dá solenidade ou afeto. Depois de {ser}, também se usa a longa: {tuyo es el reino} «teu é o reino».
+
+## Sozinho
+
+Com artigo, fica no lugar do nome: {el mío} «o meu», {la tuya} «a tua», {los suyos} «os seus».
+
+## De quem é su?
+
+{su casa} pode ser dele, dela, deles, delas ou de {usted}. {suyo} tem a mesma dúvida. Para esclarecer, diz-se {la casa de él}, {la casa de ella}.
+>
+<en
+A possessive tells who something belongs to. Spanish has a short set, before the noun, and a long one, after it or alone.
+
+## Before the noun
+
+{mi} "my", {tu} "your", {su} "his, her, their, your", {nuestro} "our", {vuestro} "your", {su}: {mi casa} "my house". {mi}, {tu}, {su} change only in the plural: {mis hijos}. {nuestro} and {vuestro} change for gender too: {nuestra fe}.
+
+## It agrees with the thing
+
+In {sus hijos} "his children", the {-s} is there because the children are several, not the father. No article goes before the short form: {mi casa}.
+
+## After the noun
+
+{mío}, {tuyo}, {suyo}, {nuestro}, {vuestro}: {hijo mío} "my son", {Padre nuestro} "our Father". This order sounds solemn or affectionate. After {ser} the long form is used too: {tuyo es el reino} "yours is the kingdom".
+
+## Alone
+
+With an article it stands for the noun: {el mío} "mine", {la tuya} "yours", {los suyos} "his own".
+
+## Whose is su?
+
+{su casa} can be his, her, their or your ({usted}) house. {suyo} has the same doubt. To be clear, say {la casa de él} "his house", {la casa de ella} "her house".
+>
+<es
+El posesivo dice a quién pertenece algo. El español tiene una serie corta, delante del nombre, y una larga, detrás de él o sola.
+
+## Delante del nombre
+
+{mi}, {tu}, {su}, {nuestro}, {vuestro}, {su}: {mi casa}. {mi}, {tu}, {su} solo cambian en plural: {mis hijos}. {nuestro} y {vuestro} cambian también en género: {nuestra fe}.
+
+## Concuerda con la cosa
+
+En {sus hijos}, la {-s} está porque los hijos son varios, no el padre. En el uso general no se pone artículo delante de la forma corta: {mi casa}.
+
+## Detrás del nombre
+
+{mío}, {tuyo}, {suyo}, {nuestro}, {vuestro}: {hijo mío}, {Padre nuestro}. Ese orden da solemnidad o afecto. Tras {ser} también se usa la larga: {tuyo es el reino}.
+
+## Solo
+
+Con artículo, ocupa el lugar del nombre: {el mío}, {la tuya}, {los suyos}.
+
+## ¿De quién es su?
+
+{su casa} puede ser la de un hombre, la de una mujer, la de varios o la de {usted}. {suyo} tiene la misma duda. Para aclararlo se dice {la casa de él}, {la casa de ella}.
+>
+v mi: meu, minha | my | que me pertenece
+v tu: teu, tua | your | que te pertenece
+v su: seu, sua, dele, dela | his, her, their, your | que le pertenece a otro o a usted
+v nuestro: nosso | our | que nos pertenece
+v vuestro: vosso | your (plural) | que os pertenece
+v mío: meu | mine | que es de mí
+v tuyo: teu | yours | que es de ti
+v suyo: seu, dele, dela | his, hers, theirs, yours | que es de él, de ella o de usted
+v gloria: glória | glory | honra y esplendor
+v dueño: dono | owner | persona a quien pertenece algo
+r Antes do nome, forma curta e sem artigo: {mi casa}. | Before the noun, short form and no article: {mi casa}. | Delante del nombre, forma corta y sin artículo: {mi casa}.
+r Depois do nome, forma longa: {hijo mío}. | After the noun, long form: {hijo mío}. | Detrás del nombre, forma larga: {hijo mío}.
+r O possessivo concorda com a coisa possuída: {sus hijos}. | The possessive agrees with the thing possessed: {sus hijos}. | El posesivo concuerda con la cosa poseída: {sus hijos}.
+n Partes do corpo | Parts of the body | Partes del cuerpo :: Com o corpo e a roupa, prefere-se o artigo quando o dono está claro: {me lavo las manos} «lavo as mãos». | With body and clothes the article is preferred when the owner is clear: {me lavo las manos} "I wash my hands". | Con el cuerpo y la ropa se prefiere el artículo cuando el dueño está claro: {me lavo las manos}.
+x ¡Señor mío, y Dios mío! [JHN.20.28] :: Senhor meu e Deus meu! | My Lord and my God! | ¡Eres mi dueño y a ti te adoro!
+x Subo a mi Padre y a vuestro Padre [JHN.20.17] :: Subo para meu Pai e vosso Pai. | I am going up to my Father and your Father. | Voy arriba, con el que nos tiene a todos por hijos.
+x porque tuyo es el reino [MAT.6.13] :: Porque teu é o reino. | For yours is the kingdom. | Pues a ti te corresponde reinar.
+t Os possessivos | The possessives | Los posesivos
+h Dono | Owner | Dueño || Curto | Short | Corto || Longo | Long | Largo
+- yo || mi, mis || mío, mía, míos, mías
+- tú || tu, tus || tuyo, tuya, tuyos, tuyas
+- él, ella, usted || su, sus || suyo, suya, suyos, suyas
+- nosotros || nuestro, nuestra, nuestros, nuestras || nuestro, nuestra, nuestros, nuestras
+- vosotros || vuestro, vuestra, vuestros, vuestras || vuestro, vuestra, vuestros, vuestras
+- ellos, ustedes || su, sus || suyo, suya, suyos, suyas
+? Como se diz «a minha casa»? | How do you say "my house"? | ¿Qué expresión es correcta? :: mi casa ;; la mi casa ;; mía casa :: A forma curta vai antes do nome, sem artigo. {mía} iria depois: {casa mía}. | The short form goes before the noun, without an article. {mía} would go after: {casa mía}. | La forma corta va delante del nombre, sin artículo. {mía} iría detrás: {casa mía}.
+_ Complete com o possessivo de {nosotros}: «___ madre». | Fill in with the possessive of {nosotros}: "___ madre". | Completa con el posesivo de {nosotros}: «___ madre». :: nuestra :: Olhe o gênero de {madre}. | Look at the gender of {madre}. | Mira el género de {madre}. :: Este possessivo muda no gênero, e {madre} é feminino. | This possessive changes for gender, and {madre} is feminine. | Este posesivo cambia en género, y {madre} es femenino.
+? Qual expressão diz, sem dúvida, que a casa é de uma mulher? | Which phrase says for certain that the house is a woman's? | ¿Qué expresión dice sin duda que la casa es de una mujer? :: la casa de ella ;; su casa ;; la casa suya :: {su} e {suya} servem a vários donos. {casa} é feminino, mas isso nada diz do dono. | {su} and {suya} fit several owners. {casa} is feminine, but that says nothing about the owner. | {su} y {suya} sirven para varios dueños. {casa} es femenino, pero eso no dice nada del dueño.
+& Ligue a forma curta à longa. | Match the short form with the long one. | Une la forma corta con la larga. :: mi hijo = hijo mío ;; tu hijo = hijo tuyo ;; su hijo = hijo suyo ;; nuestro hijo = hijo nuestro :: Muda o lugar e, nas três primeiras, também a forma. | The place changes and, in the first three, so does the form. | Cambia el lugar y, en las tres primeras, también la forma.
+
+# Os demonstrativos | Demonstratives | Los demostrativos
+~ este hombre, esa mujer, aquel día
+@ pron
+% MAT.3.17, JHN.1.9, LUK.10.28, MRK.4.35
+<pt
+O demonstrativo aponta para algo e diz a que distância está. São três distâncias.
+
+## As três distâncias
+
+{este} é o que está perto de quem fala, {aquí} «aqui». {ese} é o que está perto de quem ouve ou um pouco afastado, {ahí} «aí». {aquel} é o que está longe dos dois, {allí} «ali, lá».
+
+## As formas
+
+{este}, {esta}, {estos}, {estas}; {ese}, {esa}, {esos}, {esas}; {aquel}, {aquella}, {aquellos}, {aquellas}. {este} e {ese} terminam em {-e}, mas o plural faz {-os}.
+
+## O neutro
+
+{esto} «isto», {eso} «isso», {aquello} «aquilo» apontam para uma ideia ou coisa sem nome. Não acompanham nome: «este livro» é {este libro}, nunca «esto».
+
+## No tempo
+
+{este día} é hoje ou agora; {aquel día} é distante, e por isso aparece tanto nas narrativas.
+
+## Sem contração
+
+«Neste» e «daquele» ficam separados: {en este}, {de aquel}.
+>
+<en
+A demonstrative points to something and says how far it is. English has two distances, "this" and "that"; Spanish has three.
+
+## The three distances
+
+{este} is near the speaker, {aquí} "here". {ese} is near the listener or a little way off, {ahí} "there". {aquel} is far from both, {allí} "over there".
+
+## The forms
+
+{este}, {esta}, {estos}, {estas}; {ese}, {esa}, {esos}, {esas}; {aquel}, {aquella}, {aquellos}, {aquellas}. {este} and {ese} end in {-e}, but the plural makes {-os}.
+
+## The neuter
+
+{esto} "this", {eso} "that", {aquello} "that" point to an idea or an unnamed thing. They do not go with a noun: "this book" is {este libro}.
+
+## In time
+
+{este día} is today or now; {aquel día} is distant, and so it is common in stories.
+
+## Separate words
+
+After a preposition nothing merges: {en este}, {de aquel}.
+>
+<es
+El demostrativo señala algo y dice a qué distancia está. Son tres distancias.
+
+## Las tres distancias
+
+{este} es lo que está cerca de quien habla, {aquí}. {ese} es lo que está cerca de quien escucha o un poco apartado, {ahí}. {aquel} es lo que está lejos de los dos, {allí}.
+
+## Las formas
+
+{este}, {esta}, {estos}, {estas}; {ese}, {esa}, {esos}, {esas}; {aquel}, {aquella}, {aquellos}, {aquellas}. {este} y {ese} terminan en {-e}, pero el plural hace {-os}.
+
+## El neutro
+
+{esto}, {eso}, {aquello} señalan una idea o una cosa sin nombrarla. No acompañan a un nombre: se dice {este libro}.
+
+## En el tiempo
+
+{este día} es hoy o ahora; {aquel día} es lejano, y por eso aparece tanto en los relatos.
+
+## Palabras separadas
+
+Tras una preposición no se unen: {en este}, {de aquel}. Ante {a} fuerte se mantiene el femenino: se dice «esta agua», aunque el artículo sea «el».
+>
+v este: este | this | lo que está cerca de mí
+v ese: esse | that | lo que está cerca de ti
+v aquel: aquele | that (far) | lo que está lejos de ambos
+v esto: isto | this (thing) | esta cosa o idea
+v eso: isso | that (thing) | esa cosa o idea
+v ahí: aí | there | en ese lugar
+v allí: ali, lá | over there | en aquel lugar
+v amado: amado | beloved | muy querido
+v alumbrar: iluminar | to give light | dar luz
+v lado: lado | side | parte derecha o izquierda; orilla
+r {este}: perto de mim. {ese}: perto de ti. {aquel}: longe dos dois. | {este}: near me. {ese}: near you. {aquel}: far from both. | {este}: cerca de mí. {ese}: cerca de ti. {aquel}: lejos de los dos.
+r Plural masculino: {estos}, {esos}, {aquellos}. | Masculine plural: {estos}, {esos}, {aquellos}. | Plural masculino: {estos}, {esos}, {aquellos}.
+r {esto}, {eso}, {aquello} não acompanham nome. | {esto}, {eso}, {aquello} do not go with a noun. | {esto}, {eso}, {aquello} no acompañan a un nombre.
+n O acento antigo | The old accent | La tilde antigua :: Em Bíblias impressas você verá {éste} e {ésta} quando a palavra está sozinha. A ortografia atual recomenda escrever sem acento. | In printed Bibles you will see {éste} and {ésta} when the word stands alone. Current spelling advises writing it without the accent. | En Biblias impresas verás {éste} y {ésta} cuando la palabra va sola. La ortografía actual recomienda escribirla sin tilde.
+x Este es mi Hijo amado [MAT.3.17] :: Este é o meu Filho amado. | This is my beloved Son. | Aquí tienen al Hijo que tanto quiero.
+x Aquella luz verdadera, que alumbra a todo hombre [JHN.1.9] :: Aquela luz verdadeira, que ilumina todo homem | that true light, which gives light to every person | la claridad auténtica que llega a cada persona
+x haz esto, y vivirás [LUK.10.28] :: Faze isto, e viverás. | Do this, and you will live. | Si obras así, tendrás vida.
+t Os demonstrativos | The demonstratives | Los demostrativos
+h Distância | Distance | Distancia || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro
+- aquí || este, estos || esta, estas || esto
+- ahí || ese, esos || esa, esas || eso
+- allí || aquel, aquellos || aquella, aquellas || aquello
+? O livro está na mão de quem fala. Ele diz: | The book is in the speaker's hand. The speaker says: | El libro está en la mano de quien habla. Esa persona dice: :: este libro ;; aquel libro ;; esto libro :: Perto de quem fala, {este}. {esto} é neutro e não acompanha nome. | Near the speaker, {este}. {esto} is neuter and does not go with a noun. | Cerca de quien habla, {este}. {esto} es neutro y no acompaña a un nombre.
+_ Ponha no plural: «este hombre, ___ hombres». | Put in the plural: "este hombre, ___ hombres". | Pon en plural: «este hombre, ___ hombres». :: estos :: O {-e} do singular não continua. | The {-e} of the singular does not stay. | La {-e} del singular no se mantiene. :: O plural de {este} é {estos}, com {o}. | The plural of {este} is {estos}, with {o}. | El plural de {este} es {estos}, con {o}.
+? Numa narrativa antiga, «naquele dia» é: | In a story of long ago, "on that day" is: | En un relato de hace mucho tiempo, lo más propio para un día lejano es: :: aquel día ;; este día ;; aquello día :: {aquel} marca distância, também no tempo. {aquello} é neutro. | {aquel} marks distance, in time as well. {aquello} is neuter. | {aquel} marca distancia, también en el tiempo. {aquello} es neutro.
+& Ligue o demonstrativo ao lugar. | Match the demonstrative with the place. | Une el demostrativo con el lugar. :: esta casa = aquí ;; esa casa = ahí ;; aquella casa = allí :: As três séries andam em paralelo: perto, à parte, longe. | The three sets run in parallel: near, a little way off, far. | Las tres series van en paralelo: cerca, algo apartado, lejos.
+
+# Os pronomes reflexivos | Reflexive pronouns | Los pronombres reflexivos
+~ me levanto, se llama, amémonos
+@ pron
+% LUK.15.18, LUK.23.42, MRK.1.15, 1JN.4.7
+<pt
+O pronome reflexivo mostra que a ação volta para quem a faz: {me lavo} «eu me lavo».
+
+## As formas
+
+{me}, {te}, {se}, {nos}, {os}, {se}. No dicionário, esses verbos levam {se} no fim: {levantarse} «levantar-se», {llamarse} «chamar-se».
+
+## O lugar
+
+Antes do verbo conjugado: {me levanto}. No fim do infinitivo, do gerúndio e da ordem: {quiero levantarme}, {levántate} «levanta-te».
+
+## Um ao outro
+
+No plural, pode ser recíproco: {se aman} «amam-se». Para deixar claro, junta-se {unos a otros} «uns aos outros».
+
+## Verbos que pedem se
+
+Alguns só existem assim: {arrepentirse} «arrepender-se». {acordarse de} é «lembrar-se de»: {me acuerdo de ti}.
+
+## Com se, outro sentido
+
+{ir} é «ir», {irse} é «ir embora». {dormir} é «dormir», {dormirse} é «adormecer». {volver} é «voltar», {volverse} pode ser «virar-se» ou «tornar-se».
+>
+<en
+A reflexive pronoun shows that the action comes back to the doer: {me lavo} "I wash myself".
+
+## The forms
+
+{me}, {te}, {se}, {nos}, {os}, {se}. In the dictionary these verbs carry {se} at the end: {levantarse} "to get up", {llamarse} "to be called". Many of them have no "-self" in English.
+
+## The place
+
+Before the conjugated verb: {me levanto} "I get up". At the end of an infinitive, a gerund or an order: {quiero levantarme}, {levántate} "get up".
+
+## One another
+
+In the plural it can be mutual: {se aman} "they love each other". To make it clear, add {unos a otros} "one another".
+
+## Verbs that require se
+
+Some exist only this way: {arrepentirse} "to repent". {acordarse de} is "to remember": {me acuerdo de ti} "I remember you".
+
+## With se, another meaning
+
+{ir} is "to go", {irse} is "to go away". {dormir} is "to sleep", {dormirse} is "to fall asleep". {volver} is "to return", {volverse} can be "to turn around" or "to become".
+>
+<es
+El pronombre reflexivo muestra que la acción vuelve a quien la hace: {me lavo}.
+
+## Las formas
+
+{me}, {te}, {se}, {nos}, {os}, {se}. En el diccionario, estos verbos llevan {se} al final: {levantarse}, {llamarse}.
+
+## El lugar
+
+Delante del verbo conjugado: {me levanto}. Al final del infinitivo, del gerundio y de la orden: {quiero levantarme}, {levántate}. El pronombre cambia con la persona, también en el infinitivo.
+
+## El uno al otro
+
+En plural puede ser recíproco: {se aman}. Para que quede claro, se añade {unos a otros}.
+
+## Verbos que piden se
+
+Algunos solo existen así: {arrepentirse}. {acordarse de} es lo mismo que «recordar», pero este no lleva pronombre ni preposición: {me acuerdo de ti}.
+
+## Con se, otro sentido
+
+{ir} mira al destino; {irse} mira a la partida. {dormir} es el sueño que dura; {dormirse} es el momento en que empieza. {volver} es regresar; {volverse} puede ser girar el cuerpo o cambiar de estado.
+>
+v levantarse: levantar-se | to get up | ponerse de pie
+v llamarse: chamar-se | to be called | tener por nombre
+v lavarse: lavar-se | to wash oneself | limpiarse con agua
+v arrepentirse: arrepender-se | to repent | sentir pesar por lo hecho y cambiar
+v acordarse: lembrar-se | to remember | tener en la memoria
+v irse: ir embora | to go away | marcharse
+v dormirse: adormecer | to fall asleep | empezar a dormir
+v sentarse: sentar-se | to sit down | ocupar un asiento
+v acercarse: aproximar-se | to come near | ponerse más cerca
+v evangelio: evangelho | gospel | buena noticia de Jesús
+r {me}, {te}, {se}, {nos}, {os}, {se} acompanham a pessoa do verbo. | {me}, {te}, {se}, {nos}, {os}, {se} follow the person of the verb. | {me}, {te}, {se}, {nos}, {os}, {se} siguen a la persona del verbo.
+r Antes do verbo conjugado; no fim do infinitivo e da ordem. | Before a conjugated verb; at the end of an infinitive or an order. | Delante del verbo conjugado; al final del infinitivo y de la orden.
+r {unos a otros} deixa claro o sentido recíproco. | {unos a otros} makes the mutual sense clear. | {unos a otros} aclara el sentido recíproco.
+n A letra que cai | The letter that drops | La letra que cae :: Na ordem de {nosotros}, o {-s} cai antes de {nos}: {amemos} + {nos} dá {amémonos}. Na de {vosotros} cai o {-d}: {arrepentíos}. | In the {nosotros} order, the {-s} drops before {nos}: {amemos} + {nos} gives {amémonos}. In the {vosotros} one the {-d} drops: {arrepentíos}. | En la orden de {nosotros}, la {-s} cae ante {nos}: {amemos} + {nos} da {amémonos}. En la de {vosotros} cae la {-d}: {arrepentíos}.
+x Me levantaré e iré a mi padre [LUK.15.18] :: Eu me levantarei e irei a meu pai. | I will get up and go to my father. | Me pondré en pie y volveré a casa.
+x arrepentíos, y creed en el evangelio [MRK.1.15] :: Arrependei-vos e crede no evangelho. | Repent, and believe in the gospel. | Cambien de vida y confíen en la buena noticia.
+x Amados, amémonos unos a otros [1JN.4.7] :: Amados, amemo-nos uns aos outros. | Beloved, let us love one another. | Queridos, que haya cariño entre nosotros.
+t levantarse
+h Pessoa | Person | Persona || Presente | Present | Presente || Pretérito | Preterite | Pretérito
+- yo || me levanto || me levanté
+- tú || te levantas || te levantaste
+- él, ella, usted || se levanta || se levantó
+- nosotros || nos levantamos || nos levantamos
+- vosotros || os levantáis || os levantasteis
+- ellos, ustedes || se levantan || se levantaron
+? {El niño se durmió} quer dizer que ele: | {El niño se durmió} means that he: | {El niño se durmió} quiere decir que él: :: adormeceu | fell asleep | empezó a dormir ;; acordou | woke up | dejó de dormir ;; pôs alguém para dormir | put someone to sleep | hizo dormir a otro :: {dormirse} marca o momento em que o sono começa. | {dormirse} marks the moment when sleep begins. | {dormirse} marca el momento en que empieza el sueño.
+_ Complete: «Yo ___ llamo Juan». | Fill in: "Yo ___ llamo Juan". | Completa: «Yo ___ llamo Juan». :: me :: O pronome é da mesma pessoa que o verbo. | The pronoun is the same person as the verb. | El pronombre es de la misma persona que el verbo. :: Com {yo}, o reflexivo é {me}: {me llamo Juan} é dizer o próprio nome. | With {yo}, the reflexive is {me}: {me llamo Juan} is giving one's own name. | Con {yo}, el reflexivo es {me}: {me llamo Juan} es decir el propio nombre.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Quiero levantarme ;; Quiero levantarse ;; Quiero me levanto :: Quem quer e quem se levanta é «eu», e o pronome vai preso ao infinitivo. | The one who wants and the one who gets up is "I", and the pronoun is attached to the infinitive. | Quien quiere y quien se levanta es «yo», y el pronombre va unido al infinitivo.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: ir = dirigir-se a um lugar | to go somewhere | dirigirse a un lugar ;; irse = deixar o lugar | to leave the place | dejar el lugar ;; dormir = estar no sono | to be asleep | estar en el sueño ;; dormirse = entrar no sono | to begin to sleep | entrar en el sueño :: O {se} muda o ponto de vista: mostra a partida ou o começo. | The {se} changes the point of view: it shows the leaving or the beginning. | El {se} cambia el punto de vista: muestra la partida o el comienzo.
+
+# Os pronomes relativos | Relative pronouns | Los pronombres relativos
+~ el que cree, lo que dice, donde están
+@ pron
+% JHN.8.12, GEN.22.2, MAT.18.20, JHN.1.6
+<pt
+O relativo une duas frases e retoma um nome já dito: {el hombre que habla} «o homem que fala».
+
+## que
+
+É o mais comum, para pessoas e coisas: {la luz que alumbra} «a luz que ilumina».
+
+## el que, lo que
+
+{el que}, {la que}, {los que}, {las que} são «aquele que», «aquela que», «os que», «as que»: {el que cree} «quem crê». {lo que} é «o que», uma ideia: {lo que dices} «o que dizes».
+
+## quien
+
+Só para pessoas: {quien}, {quienes}. Aparece depois de preposição ou de vírgula: {Isaac, a quien amas} «Isaque, a quem amas». Sozinho, vale «aquele que»: {quien busca, halla} «quem busca acha». Logo depois do nome, usa-se {que}: {el hombre que vino}.
+
+## Com preposição
+
+O artigo entra no meio: {la casa en la que vivo} «a casa em que moro», {el camino por el que vino}. {el cual}, {la cual} é mais formal, e concorda com o nome.
+
+## donde e cuyo
+
+{donde} é «onde», para lugar. {cuyo} é «cujo» e concorda com a coisa possuída: {el rey cuya casa cayó} «o rei cuja casa caiu».
+>
+<en
+A relative joins two sentences and picks up a noun already named: {el hombre que habla} "the man who speaks".
+
+## que
+
+The most common one, for people and things: {la luz que alumbra} "the light that shines". English can drop it, as in "the book I read"; Spanish cannot: {el libro que leo}.
+
+## el que, lo que
+
+{el que}, {la que}, {los que}, {las que} are "the one who", "those who": {el que cree} "whoever believes". {lo que} is "what", an idea: {lo que dices} "what you say".
+
+## quien
+
+Only for people: {quien}, {quienes}. It appears after a preposition or a comma: {Isaac, a quien amas} "Isaac, whom you love". Alone, it means "whoever": {quien busca, halla} "whoever seeks finds". Right after the noun, use {que}: {el hombre que vino} "the man who came".
+
+## With a preposition
+
+The article goes in between, and the preposition cannot be left at the end: {la casa en la que vivo} "the house I live in", {el camino por el que vino} "the road he came by". {el cual}, {la cual} is more formal, and agrees with the noun.
+
+## donde and cuyo
+
+{donde} is "where". {cuyo} is "whose" and agrees with the thing possessed: {el rey cuya casa cayó} "the king whose house fell".
+>
+<es
+El relativo une dos oraciones y retoma un nombre ya dicho: {el hombre que habla}.
+
+## que
+
+Es el más común, para personas y cosas: {la luz que alumbra}.
+
+## el que, lo que
+
+{el que}, {la que}, {los que}, {las que} equivalen a «aquel que», «aquella que» y sus plurales: {el que cree}. {lo que} se refiere a una idea entera: {lo que dices}.
+
+## quien
+
+Solo para personas: {quien}, {quienes}. Aparece tras preposición o tras coma: {Isaac, a quien amas}. Solo, equivale a «el que»: {quien busca, halla}. Justo detrás del nombre se usa {que}: {el hombre que vino}.
+
+## Con preposición
+
+El artículo entra en medio: {la casa en la que vivo}, {el camino por el que vino}. {el cual}, {la cual} es más formal, y concuerda con el nombre.
+
+## donde y cuyo
+
+{donde} vale para el lugar. {cuyo} indica posesión y concuerda con la cosa poseída, no con el dueño: {el rey cuya casa cayó}. En el habla se evita a menudo con «que su», pero la forma cuidada es {cuyo}.
+>
+v que: que | who, which, that | une una oración con un nombre
+v quien: quem | who, whom | la persona que
+v lo que: o que | what | aquello que
+v donde: onde | where | en el lugar en que
+v cuyo: cujo | whose | del cual, de quien
+v el cual=cual: o qual | who, which | que, en estilo formal
+v tres: três | three | dos más uno
+v caer: cair | to fall | ir hacia abajo por su peso
+v enviar: enviar | to send | hacer que alguien o algo vaya
+v medio: meio | middle; half | centro; mitad
+r {que} serve para pessoas e coisas. | {que} serves for people and things. | {que} sirve para personas y cosas.
+r Preposição + {el que}, {la que} ou, com pessoas, {quien}. | Preposition + {el que}, {la que} or, with people, {quien}. | Preposición + {el que}, {la que} o, con personas, {quien}.
+r {cuyo} concorda com o que vem depois: {cuya casa}. | {cuyo} agrees with what follows: {cuya casa}. | {cuyo} concuerda con lo que sigue: {cuya casa}.
+n O acento separa | The accent separates | La tilde separa :: Sem acento, {que}, {quien}, {donde} ligam frases. Com acento, {qué}, {quién}, {dónde} perguntam. | Without an accent, {que}, {quien}, {donde} join sentences. With one, {qué}, {quién}, {dónde} ask questions. | Sin tilde, {que}, {quien}, {donde} unen oraciones. Con tilde, {qué}, {quién}, {dónde} preguntan.
+x el que me sigue, no andará en tinieblas [JHN.8.12] :: Quem me segue não andará em trevas. | Whoever follows me will not walk in darkness. | Quien va tras de mí tendrá claridad.
+x Isaac, a quien amas [GEN.22.2] :: Isaque, a quem amas | Isaac, whom you love | Isaac, tan querido para ti
+x Porque donde están dos o tres congregados en mi nombre [MAT.18.20] :: Porque onde estão dois ou três reunidos em meu nome | For where two or three are gathered in my name | Pues si unos pocos se reúnen por mí
+t Os relativos | The relatives | Los relativos
+h Relativo | Relative | Relativo || Para | For | Para || Exemplo | Example | Ejemplo
+- que || pessoas e coisas | people and things | personas y cosas || el libro que leo
+- quien || pessoas | people | personas || el amigo con quien hablo
+- lo que || ideias | ideas | ideas || lo que dices
+- donde || lugar | place | lugar || la casa donde vivo
+- cuyo || posse | possession | posesión || el hombre cuyo hijo vino
+? Complete: {La mujer ___ canta es mi hermana}. | Fill in: {La mujer ___ canta es mi hermana}. | Completa: {La mujer ___ canta es mi hermana}. :: que ;; quien ;; cuya :: Sem preposição nem vírgula, usa-se {que}, também para pessoas. | With no preposition or comma, use {que}, for people too. | Sin preposición ni coma se usa {que}, también para personas.
+_ Complete: «el rey ___ hija canta» («o rei cuja filha canta»). | Fill in: "el rey ___ hija canta" ("the king whose daughter sings"). | Completa: «el rey ___ hija canta» (la hija es del rey). :: cuya :: Concorda com {hija}. | It agrees with {hija}. | Concuerda con {hija}. :: O relativo de posse concorda com a coisa possuída: {hija} é feminino singular. | The possessive relative agrees with what is possessed: {hija} is feminine singular. | El relativo de posesión concuerda con lo poseído: {hija} es femenino singular.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: la casa en la que vivo ;; la casa la que vivo en ;; la casa en quien vivo :: A preposição vai antes do relativo, e {quien} é só para pessoas. | The preposition goes before the relative, and {quien} is only for people. | La preposición va delante del relativo, y {quien} es solo para personas.
+& Ligue o nome à continuação. | Match the noun with its continuation. | Une el nombre con su continuación. :: el amigo = con quien hablo ;; la ciudad = donde vivo ;; los libros = que leo :: {quien} pede uma pessoa, {donde} um lugar, e livros se leem. | {quien} needs a person, {donde} a place, and books are read. | {quien} pide una persona, {donde} un lugar, y los libros se leen.
+
+# Alguém, ninguém, nada | Someone, no one, nothing | Alguien, nadie, nada
+~ nada me faltará, no hay nadie
+@ pron
+% PSA.23.1, PSA.23.4, REV.3.20, LUK.15.16
+<pt
+Os indefinidos falam de pessoas e coisas sem dizer quais.
+
+## Pares
+
+{alguien} «alguém» e {nadie} «ninguém» são para pessoas. {algo} «algo» e {nada} «nada», para coisas. {alguno} «algum» e {ninguno} «nenhum» escolhem dentro de um grupo.
+
+## As formas curtas
+
+Antes de nome masculino singular: {algún día} «algum dia», {ningún hombre} «nenhum homem».
+
+## A dupla negação
+
+Se a palavra negativa vem depois do verbo, é preciso {no} antes: {no veo a nadie} «não vejo ninguém». Se vem antes do verbo, não se põe {no}: {nadie viene} «ninguém vem». O mesmo vale para {nada}, {nunca}, {ninguno} e {tampoco} «também não».
+
+## todo e cada
+
+{todo} concorda e leva artigo: {todo el pueblo} «todo o povo», {todos los días} «todos os dias». Sozinho, {todo} é «tudo». {cada} não muda: {cada día}.
+
+## alguno depois do nome
+
+Em frase negativa, {alguno} depois do nome vale «nenhum», com mais força: {No temeré mal alguno} «não temerei mal algum».
+>
+<en
+Indefinites speak of people and things without saying which.
+
+## Pairs
+
+{alguien} "someone" and {nadie} "no one" are for people. {algo} "something" and {nada} "nothing", for things. {alguno} "some, any" and {ninguno} "none" choose within a group.
+
+## The short forms
+
+Before a masculine singular noun: {algún día} "some day", {ningún hombre} "no man".
+
+## Double negation
+
+If the negative word comes after the verb, {no} is needed before it: {no veo a nadie} "I do not see anyone". Two negatives do not cancel out as in standard English. If it comes before the verb, there is no {no}: {nadie viene} "no one comes". The same goes for {nada}, {nunca}, {ninguno} and {tampoco} "neither".
+
+## todo and cada
+
+{todo} agrees and takes the article: {todo el pueblo} "all the people", {todos los días} "every day". Alone, {todo} is "everything". {cada} "each" does not change: {cada día}.
+
+## alguno after the noun
+
+In a negative sentence, {alguno} after the noun means "none", with more force: {No temeré mal alguno} "I will fear no evil at all".
+>
+<es
+Los indefinidos hablan de personas y cosas sin decir cuáles.
+
+## Parejas
+
+{alguien} y {nadie} son para personas. {algo} y {nada}, para cosas. {alguno} y {ninguno} escogen dentro de un grupo.
+
+## Las formas cortas
+
+Ante nombre masculino singular: {algún día}, {ningún hombre}. Llevan tilde, porque la fuerza está en la última y terminan en {n}.
+
+## La doble negación
+
+Si la palabra negativa va detrás del verbo, hace falta {no} delante: {no veo a nadie}. Las dos negaciones no se anulan. Si va delante del verbo, no se pone {no}: {nadie viene}. Lo mismo vale para {nada}, {nunca}, {ninguno} y {tampoco}.
+
+## todo y cada
+
+{todo} concuerda y lleva artículo: {todo el pueblo}, {todos los días}. Solo, {todo} es el conjunto de las cosas. {cada} no cambia: {cada día}.
+
+## alguno detrás del nombre
+
+En frase negativa, {alguno} detrás del nombre equivale a «ninguno», con más fuerza: {No temeré mal alguno}.
+>
+v alguien: alguém | someone | una persona, no se dice cuál
+v nadie: ninguém | no one | ninguna persona
+v algo: algo | something | una cosa, no se dice cuál
+v nada: nada | nothing | ninguna cosa
+v alguno: algum | some, any | uno entre varios
+v ninguno: nenhum | none, no | ni uno solo
+v todo: todo, tudo | all, everything | entero; el total
+v cada: cada | each | uno por uno
+v tampoco: também não | neither | también no
+v mal: mal | evil | lo contrario del bien
+r Negativa depois do verbo: com {no}. Antes do verbo: sem {no}. | Negative after the verb: with {no}. Before the verb: without {no}. | Negativa detrás del verbo: con {no}. Delante del verbo: sin {no}.
+r {algún}, {ningún} antes de masculino singular. | {algún}, {ningún} before a masculine singular. | {algún}, {ningún} ante masculino singular.
+r {todo} + artigo + nome: {todos los días}. | {todo} + article + noun: {todos los días}. | {todo} + artículo + nombre: {todos los días}.
+n nadie com a | nadie with a | nadie con a :: {alguien} e {nadie} são pessoas, por isso levam o {a} quando recebem a ação: {no veo a nadie}, {llama a alguien}. | {alguien} and {nadie} are people, so they take the {a} when they receive the action: {no veo a nadie}, {llama a alguien} "call someone". | {alguien} y {nadie} son personas, por eso llevan la {a} cuando reciben la acción: {no veo a nadie}, {llama a alguien}.
+x si alguno oye mi voz y abre la puerta, entraré a él [REV.3.20] :: Se alguém ouve a minha voz e abre a porta, entrarei até ele. | If anyone hears my voice and opens the door, I will come in to him. | Estaré con quien me escuche y me deje pasar.
+x No temeré mal alguno [PSA.23.4] :: Não temerei mal algum. | I will fear no evil at all. | Ningún peligro me asustará.
+x pero nadie le daba [LUK.15.16] :: Mas ninguém lhe dava nada. | But no one gave him anything. | Pero no recibía cosa alguna de la gente.
+t Afirmar e negar | Affirming and denying | Afirmar y negar
+h Fala de | About | Habla de || Afirmativo | Affirmative | Afirmativo || Negativo | Negative | Negativo
+- pessoas | people | personas || alguien || nadie
+- coisas | things | cosas || algo || nada
+- um do grupo | one of a group | uno de un grupo || alguno || ninguno
+- tempo | time | tiempo || siempre || nunca
+- também | also | adición || también || tampoco
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: No veo a nadie ;; Veo a nadie ;; Nadie no veo :: {nadie} vem depois do verbo, então {no} é necessário antes. | {nadie} comes after the verb, so {no} is needed before it. | {nadie} va detrás del verbo, así que hace falta {no} delante.
+_ Complete com a forma curta de {ninguno}: «___ hombre». | Fill in with the short form of {ninguno}: "___ hombre". | Completa con la forma corta de {ninguno}: «___ hombre». :: ningún :: Cai a última vogal. | The last vowel drops. | Cae la última vocal. :: Antes de nome masculino singular, {ninguno} vira {ningún}, com acento. | Before a masculine singular noun, {ninguno} becomes {ningún}, with an accent. | Ante nombre masculino singular, {ninguno} pasa a {ningún}, con tilde.
+? {No temeré mal alguno} quer dizer: | {No temeré mal alguno} means: | {No temeré mal alguno} quiere decir: :: Não temerei nenhum mal | I will fear no evil | No temeré ningún mal ;; Temerei algum mal | I will fear some evil | Temeré algún mal ;; Não temerei certo mal, mas outros sim | I will not fear one evil, but I will others | No temeré cierto mal, pero otros sí :: Depois do nome, em frase negativa, {alguno} vale {ninguno}. | After the noun, in a negative sentence, {alguno} means {ninguno}. | Detrás del nombre, en frase negativa, {alguno} vale {ninguno}.
+& Ligue os contrários. | Match the opposites. | Une los contrarios. :: alguien = nadie ;; todo = nada ;; alguno = ninguno ;; también = tampoco :: {nadie} nega pessoas, {nada} nega coisas, {ninguno} nega dentro de um grupo. | {nadie} denies people, {nada} denies things, {ninguno} denies within a group. | {nadie} niega personas, {nada} niega cosas, {ninguno} niega dentro de un grupo.
+
+# As palavras de pergunta | Question words | Las palabras de pregunta
+~ ¿quién?, ¿qué?, ¿cuál?, ¿dónde?
+@ pron
+% JHN.20.13, LUK.10.29, EXO.3.13, JHN.20.15
+<pt
+As palavras de pergunta levam acento, e a pergunta se abre com {¿} e se fecha com {?}.
+
+## Pessoas e coisas
+
+{¿quién?} «quem», plural {¿quiénes?}. {¿qué?} «que, o quê»: {¿qué dices?} «que dizes?».
+
+## qué ou cuál
+
+{¿qué es?} pede uma definição: {¿qué es la verdad?} «que é a verdade?». {¿cuál es?} pede para escolher ou identificar: {¿cuál es su nombre?} «qual é o nome dele?». Antes de um nome, o geral é {qué}: {¿qué libro lees?} «que livro lês?».
+
+## Circunstâncias
+
+{¿dónde?} «onde», {¿adónde?} «aonde», {¿cuándo?} «quando», {¿cómo?} «como», {¿por qué?} «por quê». {¿cuánto?} «quanto» concorda: {¿cuántos años?} «quantos anos?».
+
+## A preposição vai na frente
+
+{¿A quién buscas?} «a quem procuras?», {¿De dónde eres?} «de onde és?».
+
+## Pergunta dentro da frase
+
+O acento continua: {no sé dónde está} «não sei onde está». As mesmas palavras servem para exclamar: {¡Qué día!} «que dia!».
+>
+<en
+Question words take an accent, and the question opens with {¿} and closes with {?}.
+
+## People and things
+
+{¿quién?} "who", plural {¿quiénes?}. {¿qué?} "what": {¿qué dices?} "what are you saying?". There is no helping verb like "do".
+
+## qué or cuál
+
+{¿qué es?} asks for a definition: {¿qué es la verdad?} "what is truth?". {¿cuál es?} asks to choose or identify, where English often has "what": {¿cuál es su nombre?} "what is his name?". Before a noun, {qué} is the general choice: {¿qué libro lees?} "what book are you reading?".
+
+## Circumstances
+
+{¿dónde?} "where", {¿adónde?} "where to", {¿cuándo?} "when", {¿cómo?} "how", {¿por qué?} "why". {¿cuánto?} "how much" agrees: {¿cuántos años?} "how many years?".
+
+## The preposition goes first
+
+{¿A quién buscas?} "whom are you looking for?", {¿De dónde eres?} "where are you from?".
+
+## A question inside a sentence
+
+The accent stays: {no sé dónde está} "I do not know where he is". The same words are used to exclaim: {¡Qué día!} "what a day!".
+>
+<es
+Las palabras de pregunta llevan tilde, y la pregunta se abre con {¿} y se cierra con {?}.
+
+## Personas y cosas
+
+{¿quién?}, plural {¿quiénes?}, pregunta por personas. {¿qué?} pregunta por cosas o ideas: {¿qué dices?}.
+
+## qué o cuál
+
+{¿qué es?} pide una definición: {¿qué es la verdad?}. {¿cuál es?} pide escoger o identificar: {¿cuál es su nombre?}. Ante un nombre, lo general es {qué}: {¿qué libro lees?}. En algunos países americanos se oye también «¿cuál libro?».
+
+## Circunstancias
+
+{¿dónde?}, {¿adónde?}, {¿cuándo?}, {¿cómo?}, {¿por qué?} preguntan por el lugar, el destino, el tiempo, el modo y la causa. {¿cuánto?} concuerda: {¿cuántos años?}.
+
+## La preposición va delante
+
+{¿A quién buscas?}, {¿De dónde eres?}.
+
+## Pregunta dentro de la frase
+
+La tilde se mantiene: {no sé dónde está}. Las mismas palabras sirven para exclamar: {¡Qué día!}.
+>
+v quién: quem | who | qué persona
+v qué: que, o quê | what | qué cosa
+v cuál: qual | which, what | qué elemento de un grupo
+v cuándo: quando | when | en qué momento
+v cómo: como | how | de qué manera
+v cuánto: quanto | how much | qué cantidad
+v por qué: por quê | why | por qué causa
+v adónde: aonde | where to | a qué lugar
+v preguntar: perguntar | to ask | pedir una información
+v pregunta: pergunta | question | frase con que se pide información
+r Na pergunta, direta ou indireta, essas palavras levam acento. | In a question, direct or indirect, these words take an accent. | En la pregunta, directa o indirecta, estas palabras llevan tilde.
+r {¿qué es?} define; {¿cuál es?} identifica. | {¿qué es?} defines; {¿cuál es?} identifies. | {¿qué es?} define; {¿cuál es?} identifica.
+r A preposição abre a pergunta: {¿con quién?}, {¿de dónde?}. | The preposition opens the question: {¿con quién?}, {¿de dónde?}. | La preposición abre la pregunta: {¿con quién?}, {¿de dónde?}.
+n Pergunta e resposta | Question and answer | Pregunta y respuesta :: {¿por qué?}, duas palavras com acento, pergunta; {porque}, uma palavra sem acento, responde: {¿Por qué lloras? Porque estoy solo}. | {¿por qué?}, two words with an accent, asks; {porque}, one word without it, answers: {¿Por qué lloras? Porque estoy solo} "Why are you crying? Because I am alone". | {¿por qué?}, dos palabras con tilde, pregunta; {porque}, una palabra sin tilde, responde: {¿Por qué lloras? Porque estoy solo}.
+x Mujer, ¿por qué lloras? [JHN.20.13] :: Mulher, por que choras? | Woman, why are you weeping? | ¿Cuál es el motivo de tus lágrimas?
+x ¿Y quién es mi prójimo? [LUK.10.29] :: E quem é o meu próximo? | And who is my neighbor? | ¿A qué persona debo tratar como próxima?
+x ¿Cuál es su nombre? [EXO.3.13] :: Qual é o seu nome? | What is his name? | ¿Cómo se llama?
+t Perguntar | Asking | Preguntar
+h Palavra | Word | Palabra || Pergunta por | Asks for | Pregunta por
+- ¿quién? || pessoa | person | persona
+- ¿qué? || coisa, definição | thing, definition | cosa, definición
+- ¿cuál? || escolha | choice | elección
+- ¿dónde? || lugar | place | lugar
+- ¿cuándo? || tempo | time | tiempo
+- ¿cómo? || modo | manner | modo
+- ¿cuánto? || quantidade | amount | cantidad
+? Para saber o nome de alguém, pergunta-se: | To learn someone's name, you ask: | Para saber el nombre de alguien se pregunta: :: ¿Cuál es su nombre? ;; ¿Qué es su nombre? ;; ¿Quién es su nombre? :: Pede-se identificar um nome entre muitos. {¿qué es?} pediria a definição de «nome». | You are asking to identify one name among many. {¿qué es?} would ask for a definition of "name". | Se pide identificar un nombre entre muchos. {¿qué es?} pediría la definición de «nombre».
+_ Complete: «¿___ años tienes?» (quantidade). | Fill in: "¿___ años tienes?" (amount). | Completa: «¿___ años tienes?» (cantidad). :: cuántos :: Concorda com {años}. | It agrees with {años}. | Concuerda con {años}. :: {años} é masculino plural, e a palavra de quantidade concorda com ele. | {años} is masculine plural, and the word for amount agrees with it. | {años} es masculino plural, y la palabra de cantidad concuerda con él.
+? Qual frase está escrita corretamente? | Which sentence is written correctly? | ¿Qué frase está bien escrita? :: No sé dónde está ;; No sé donde está ;; ¿Donde está? :: Também na pergunta indireta {dónde} leva acento. | {dónde} takes an accent in an indirect question too. | También en la pregunta indirecta {dónde} lleva tilde.
+& Ligue a pergunta à resposta. | Match the question with the answer. | Une la pregunta con la respuesta. :: ¿Quién viene? = Pedro ;; ¿Cuándo viene? = mañana ;; ¿Dónde vive? = en la ciudad ;; ¿Cómo está? = muy bien :: Cada palavra de pergunta pede um tipo de resposta: pessoa, tempo, lugar, modo. | Each question word asks for a kind of answer: person, time, place, manner. | Cada palabra de pregunta pide un tipo de respuesta: persona, tiempo, lugar, modo.

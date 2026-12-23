@@ -1,0 +1,942 @@
+# Pronomes pessoais e possessivos | Personal and possessive pronouns | Pronombres personales y posesivos
+~ я, меня, мне; мой, его, свой
+@ pron
+% JHN.1.11, JHN.10.27, JHN.14.27
+<pt
+Os pronomes pessoais também têm casos, como «eu, me, mim» em português.
+
+## Eu, tu, ele
+
+O genitivo e o acusativo são iguais: {меня} «me, de mim», {тебя} «te», {его} «o», {её} «a», {нас}, {вас}, {их} «os, as». O dativo é {мне}, {тебе}, {ему}, {ей}, {нам}, {вам}, {им}: {я даю вам} «eu vos dou».
+
+{вы} serve para várias pessoas e também para uma só, com respeito.
+
+## O {н} depois de preposição
+
+{он}, {она}, {оно} e {они} ganham {н-} depois de preposição: {его}, mas {у него} «junto dele»; {им}, mas {с ним} «com ele».
+
+## Meu, teu, dele
+
+{мой}, {твой}, {наш}, {ваш} mudam com o nome: {мой дом}, {моя вера}, {наше слово}. Já {его} «dele», {её} «dela» e {их} «deles» ficam iguais: {его дом}, {его вера}.
+
+## {свой}
+
+{свой} indica que a coisa é do próprio sujeito. {Он любит своего брата}: o irmão é dele mesmo. {Он любит его брата}: o irmão é de outro homem. Em português «seu irmão» deixa a dúvida; o russo a resolve.
+>
+<en
+Personal pronouns have cases too, like "I, me" in English.
+
+## I, you, he
+
+The genitive and the accusative are the same: {меня} "me", {тебя} "you", {его} "him", {её} "her", {нас}, {вас}, {их} "them". The dative is {мне}, {тебе}, {ему}, {ей}, {нам}, {вам}, {им}: {я даю вам} "I give to you".
+
+{вы} is for several people and also for one person, with respect.
+
+## The {н} after a preposition
+
+{он}, {она}, {оно} and {они} gain {н-} after a preposition: {его}, but {у него} "by him"; {им}, but {с ним} "with him".
+
+## My, your, his
+
+{мой}, {твой}, {наш}, {ваш} change with the noun: {мой дом}, {моя вера}, {наше слово}. But {его} "his", {её} "her" and {их} "their" stay the same: {его дом}, {его вера}.
+
+## {свой}
+
+{свой} shows that the thing belongs to the subject itself. {Он любит своего брата}: the brother is his own. {Он любит его брата}: the brother is another man's. In English "his brother" leaves the doubt; Russian settles it.
+>
+<es
+Los pronombres personales también tienen casos, como «yo, me, mí» en español.
+
+## Yo, tú, él
+
+El genitivo y el acusativo son iguales: {меня} «me, de mí», {тебя} «te», {его} «lo», {её} «la», {нас}, {вас}, {их} «los, las». El dativo es {мне}, {тебе}, {ему}, {ей}, {нам}, {вам}, {им}: {я даю вам} «yo os doy».
+
+{вы} sirve para varias personas y también para una sola, con respeto.
+
+## La {н} tras preposición
+
+{он}, {она}, {оно} y {они} ganan {н-} tras una preposición: {его}, pero {у него} «junto a él»; {им}, pero {с ним} «con él».
+
+## Mi, tu, su
+
+{мой}, {твой}, {наш}, {ваш} cambian con el nombre: {мой дом}, {моя вера}, {наше слово}. En cambio, {его} «de él», {её} «de ella» y {их} «de ellos» quedan iguales: {его дом}, {его вера}.
+
+## {свой}
+
+{свой} indica que la cosa es del propio sujeto. {Он любит своего брата}: el hermano es suyo propio. {Он любит его брата}: el hermano es de otro hombre. En español «su hermano» deja la duda; el ruso la resuelve.
+>
+v ты: tu | you (one person) | tú
+v мы: nós | we | nosotros
+v вы: vós, vocês; o senhor | you (several, or polite) | vosotros, ustedes; usted
+v они: eles, elas | they | ellos, ellas
+v мой: meu | my | mi
+v наш: nosso | our | nuestro
+v свой: o próprio (do sujeito) | one's own | el propio (del sujeto)
+v давать: dar | to give | dar
+v крест: cruz | cross | cruz
+v принять: receber, aceitar | to receive, accept | recibir, aceptar
+r Genitivo e acusativo são iguais: {меня}, {тебя}, {его}, {её}, {нас}, {вас}, {их}. | Genitive and accusative are the same: {меня}, {тебя}, {его}, {её}, {нас}, {вас}, {их}. | Genitivo y acusativo son iguales: {меня}, {тебя}, {его}, {её}, {нас}, {вас}, {их}.
+r Depois de preposição, a terceira pessoa ganha {н-}: {у него}, {к ней}, {с ними}. | After a preposition the third person gains {н-}: {у него}, {к ней}, {с ними}. | Tras preposición, la tercera persona gana {н-}: {у него}, {к ней}, {с ними}.
+r {его}, {её}, {их} possessivos não mudam nem ganham {н-}: {у его брата}. | The possessives {его}, {её}, {их} do not change and take no {н-}: {у его брата}. | Los posesivos {его}, {её}, {их} no cambian ni ganan {н-}: {у его брата}.
+n Maiúsculas de respeito | Capitals of respect | Mayúsculas de respeto :: A Bíblia Sinodal escreve com maiúscula os pronomes que se referem a Deus e a Jesus: {Он}, {Его}, {Мой}. Isso ajuda a saber de quem se fala. | The Synodal Bible writes with a capital the pronouns that refer to God and to Jesus: {Он}, {Его}, {Мой}. This helps you know who is meant. | La Biblia Sinodal escribe con mayúscula los pronombres que se refieren a Dios y a Jesús: {Он}, {Его}, {Мой}. Eso ayuda a saber de quién se habla.
+x мир Мой даю вам [JHN.14.27] :: mir Moy dayu vam :: A minha paz vos dou. | My peace I give to you. | Mi paz os doy.
+x Я знаю их; и они идут за Мною [JHN.10.27] :: Ya znayu ikh; i oni idut za Mnoyu :: Eu as conheço, e elas me seguem. | I know them, and they follow me. | Yo las conozco, y ellas me siguen.
+x Пришел к своим, и свои Его не приняли [JHN.1.11] :: Prishel k svoim, i svoi Yego ne prinyali :: Veio para os seus, e os seus não o receberam. | He came to his own, and his own did not receive him. | Vino a los suyos, y los suyos no lo recibieron.
+t Os pronomes pessoais | The personal pronouns | Los pronombres personales
+h Nominativo | Nominative | Nominativo || Genitivo e acusativo | Genitive and accusative | Genitivo y acusativo || Dativo | Dative | Dativo || Instrumental || Prepositivo | Prepositional | Prepositivo
+- я || меня || мне || мной || обо мне
+- ты || тебя || тебе || тобой || о тебе
+- он, оно || его || ему || им || о нём
+- она || её || ей || ей || о ней
+- мы || нас || нам || нами || о нас
+- вы || вас || вам || вами || о вас
+- они || их || им || ими || о них
+? «Ele ama o seu próprio irmão»: | "He loves his own brother": | «Él ama a su propio hermano»: :: Он любит своего брата. ;; Он любит его брата. ;; Он любит свой брат. :: {свой} aponta para o sujeito, e o acusativo de uma pessoa é igual ao genitivo: {своего брата}. | {свой} points to the subject, and the accusative of a person is the same as the genitive: {своего брата}. | {свой} apunta al sujeto, y el acusativo de una persona es igual al genitivo: {своего брата}.
+_ Ponha {мы} no dativo: «Он даёт ___ хлеб» («Ele nos dá pão»). | Put {мы} in the dative: "Он даёт ___ хлеб" ("He gives us bread"). | Pon {мы} en dativo: «Он даёт ___ хлеб» («Él nos da pan»). :: нам :: Rima com o dativo de {вы}. | It rhymes with the dative of {вы}. | Rima con el dativo de {вы}. :: O dativo de {мы} é {нам}, como {вам} é o de {вы}. | The dative of {мы} is {нам}, as {вам} is that of {вы}. | El dativo de {мы} es {нам}, como {вам} es el de {вы}.
+? «Junto dele» é: | "By him" is: | «Junto a él» es: :: у него ;; у его ;; у ему :: Depois de preposição, o pronome {его} ganha {н-}. | After a preposition the pronoun {его} gains {н-}. | Tras preposición, el pronombre {его} gana {н-}.
+& Ligue o pronome ao dativo. | Match the pronoun with its dative. | Une el pronombre con su dativo. :: я = мне ;; ты = тебе ;; он = ему ;; они = им :: O dativo responde a {кому?} «a quem?». | The dative answers {кому?} "to whom?". | El dativo responde a {кому?} «¿a quién?».
+
+# Este, aquele, quem, que | This, that, who, which | Este, aquel, quien, que
+~ этот, тот, кто, который
+@ pron
+% 1JN.4.8, 1JN.4.16, JHN.1.15
+<pt
+Depois de «eu» e «meu» vêm as palavras que apontam e as que ligam uma frase a outra.
+
+## Este e aquele
+
+{этот} «este» e {тот} «aquele» mudam com o nome: {этот дом}, {эта книга}, {это слово}, {эти люди}; {тот}, {та}, {то}, {те}.
+
+{это} sozinho no começo quer dizer «isto é» e não muda: {Это мой дом} «Esta é a minha casa», {Это мои братья} «Estes são os meus irmãos».
+
+## Quem e o quê
+
+{кто} é para pessoas e {что} para coisas. {что} também liga frases: {я знаю, что Он там} «sei que Ele está lá».
+
+## O par {кто… тот}
+
+{Кто не любит, тот не знает Бога}: «quem não ama, esse não conhece a Deus». O {тот} retoma o {кто}.
+
+## {который}, «que, o qual»
+
+{который} toma o gênero e o número do nome anterior, mas o caso vem do seu papel na própria oração. Em {книга, которую я читаю} «o livro que leio», é feminino por causa de {книга} e acusativo porque é o objeto de {читаю}. Antes dele vai uma vírgula, às vezes com uma preposição no meio: {дом, в котором я живу} «a casa em que moro».
+>
+<en
+After "I" and "my" come the words that point and the words that join one clause to another.
+
+## This and that
+
+{этот} "this" and {тот} "that" change with the noun: {этот дом}, {эта книга}, {это слово}, {эти люди}; {тот}, {та}, {то}, {те}.
+
+{это} alone at the beginning means "this is" and does not change: {Это мой дом} "This is my house", {Это мои братья} "These are my brothers".
+
+## Who and what
+
+{кто} is for people and {что} for things. {что} also joins clauses: {я знаю, что Он там} "I know that He is there".
+
+## The pair {кто… тот}
+
+{Кто не любит, тот не знает Бога}: "whoever does not love does not know God". {тот} picks up {кто}.
+
+## {который}, "who, which, that"
+
+{который} takes the gender and number of the noun before it, but its case comes from its role in its own clause. In {книга, которую я читаю} "the book that I read", it is feminine because of {книга} and accusative because it is the object of {читаю}. Before it there is a comma, sometimes with a preposition in between: {дом, в котором я живу} "the house in which I live".
+>
+<es
+Después de «yo» y «mi» vienen las palabras que señalan y las que unen una frase con otra.
+
+## Este y aquel
+
+{этот} «este» y {тот} «aquel» cambian con el nombre: {этот дом}, {эта книга}, {это слово}, {эти люди}; {тот}, {та}, {то}, {те}.
+
+{это} solo al comienzo quiere decir «esto es» y no cambia: {Это мой дом} «Esta es mi casa», {Это мои братья} «Estos son mis hermanos».
+
+## Quién y qué
+
+{кто} es para personas y {что} para cosas. {что} también une frases: {я знаю, что Он там} «sé que Él está allí».
+
+## El par {кто… тот}
+
+{Кто не любит, тот не знает Бога}: «quien no ama, ese no conoce a Dios». {тот} retoma a {кто}.
+
+## {который}, «que, el cual»
+
+{который} toma el género y el número del nombre anterior, pero el caso viene de su papel en su propia oración. En {книга, которую я читаю} «el libro que leo», es femenino por {книга} y acusativo porque es el objeto de {читаю}. Antes de él va una coma, a veces con una preposición en medio: {дом, в котором я живу} «la casa en la que vivo».
+>
+v этот: este | this | este
+v тот: aquele, esse | that | aquel, ese
+v который: que, o qual | who, which, that | que, el cual
+v какой: qual, que tipo de | what kind of, which | qué, cuál
+v где: onde | where | dónde
+v когда: quando | when | cuándo
+v познать: conhecer (chegar a) | to come to know | conocer (llegar a)
+v сказать: dizer | to say | decir
+v читать: ler | to read | leer
+v иметь: ter | to have | tener
+r {этот} e {тот} concordam com o nome; {это} «isto é» não muda. | {этот} and {тот} agree with the noun; {это} "this is" does not change. | {этот} y {тот} concuerdan con el nombre; {это} «esto es» no cambia.
+r {который}: gênero e número do nome anterior, caso da própria oração. | {который}: gender and number of the noun before it, case from its own clause. | {который}: género y número del nombre anterior, caso de su propia oración.
+r Antes da oração com {который} vai vírgula. | A comma goes before the clause with {который}. | Antes de la oración con {который} va coma.
+n O antigo {сей} | The old {сей} | El antiguo {сей} :: A Bíblia Sinodal usa ainda {сей}, {сия}, {сие}, {сии}, «este, esta, isto, estes», no lugar de {этот}: {слова сии} «estas palavras». | The Synodal Bible still uses {сей}, {сия}, {сие}, {сии}, "this, these", in place of {этот}: {слова сии} "these words". | La Biblia Sinodal usa todavía {сей}, {сия}, {сие}, {сии}, «este, esta, esto, estos», en lugar de {этот}: {слова сии} «estas palabras».
+x Кто не любит, тот не познал Бога [1JN.4.8] :: Kto ne lyubit, tot ne poznal Boga :: Quem não ama não conheceu a Deus. | Whoever does not love has not come to know God. | El que no ama no ha conocido a Dios.
+x И мы познали любовь, которую имеет к нам Бог [1JN.4.16] :: I mɨ poznali lyubov’, kotoruyu imeyet k nam Bog :: E nós conhecemos o amor que Deus tem por nós. | And we have come to know the love that God has for us. | Y nosotros hemos conocido el amor que Dios nos tiene.
+x Сей был Тот, о Котором я сказал [JHN.1.15] :: Sey bɨl Tot, o Kotorom ya skazal :: Este era aquele de quem eu disse. | This was he of whom I spoke. | Este era aquel de quien dije.
+t который nos casos | который in the cases | который en los casos
+h Caso | Case | Caso || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro || Plural
+- nominativo | nominative | nominativo || который || которая || которое || которые
+- genitivo | genitive | genitivo || которого || которой || которого || которых
+- dativo | dative | dativo || которому || которой || которому || которым
+- acusativo (coisa) | accusative (thing) | acusativo (cosa) || который || которую || которое || которые
+- acusativo (pessoa) | accusative (person) | acusativo (persona) || которого || которую || которое || которых
+- instrumental || которым || которой || которым || которыми
+- prepositivo | prepositional | prepositivo || котором || которой || котором || которых
+? «Estes são os meus livros» começa com: | "These are my books" begins with: | «Estos son mis libros» empieza con: :: Это ;; Эти ;; Этот :: Para apresentar, {это} fica igual com qualquer gênero e número: {Это мои книги}. | To introduce something, {это} stays the same with any gender and number: {Это мои книги}. | Para presentar algo, {это} queda igual con cualquier género y número: {Это мои книги}.
+_ Complete com {который}: «сестра, ___ я люблю» («a irmã que eu amo»). | Fill in with {который}: "сестра, ___ я люблю" ("the sister whom I love"). | Completa con {который}: «сестра, ___ я люблю» («la hermana a la que amo»). :: которую :: Feminino, objeto direto. | Feminine, direct object. | Femenino, objeto directo. :: O gênero vem de {сестра}, o acusativo vem de {люблю}. | The gender comes from {сестра}, the accusative from {люблю}. | El género viene de {сестра}, el acusativo de {люблю}.
+? Em {дом, в котором я живу}, o caso de {котором} vem de: | In {дом, в котором я живу}, the case of {котором} comes from: | En {дом, в котором я живу}, el caso de {котором} viene de: :: {в} «em» | {в} "in" | {в} «en» ;; {дом} ;; {я} :: {дом} dá o gênero; a preposição {в}, com lugar, dá o prepositivo. | {дом} gives the gender; the preposition {в}, for place, gives the prepositional. | {дом} da el género; la preposición {в}, con lugar, da el prepositivo.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: этот = este | this | este ;; тот = aquele | that | aquel ;; кто = quem | who | quién ;; где = onde | where | dónde :: {этот} e {тот} apontam; {кто} e {где} perguntam. | {этот} and {тот} point; {кто} and {где} ask. | {этот} y {тот} señalan; {кто} y {где} preguntan.
+
+# Contar: um, dois, cinco | Counting: one, two, five | Contar: uno, dos, cinco
+~ один хлеб, две рыбы, пять хлебов
+@ pron
+% MAT.14.17-20, LUK.15.11
+<pt
+Em russo o número manda no nome que vem depois. Há três grupos.
+
+## Um
+
+{один} funciona como adjetivo e concorda com o nome: {один брат} «um irmão», {одна сестра} «uma irmã», {одно слово} «uma palavra».
+
+## Dois, três, quatro
+
+Depois de {два}, {три}, {четыре} o nome vai para o genitivo singular: {два брата}, {три слова}, {четыре дня}. {два} tem uma forma feminina, {две}: {две сестры} «duas irmãs».
+
+## De cinco em diante
+
+De {пять} a {двадцать} o nome vai para o genitivo plural: {пять братьев}, {шесть слов}, {десять дней}. Também depois de {много} «muito»: {много книг}.
+
+Nos números compostos vale a última palavra: {двадцать один год}, {двадцать два года}, {двадцать пять лет}. O genitivo plural de {год} «ano», depois de número, é {лет}.
+
+## Quando vale
+
+A regra vale quando o grupo todo está no nominativo ou é objeto direto. Só {два}, {три} e {четыре} mudam quando o objeto são pessoas, como se verá na próxima lição.
+>
+<en
+In Russian the number rules the noun that follows. There are three groups.
+
+## One
+
+{один} works like an adjective and agrees with the noun: {один брат} "one brother", {одна сестра} "one sister", {одно слово} "one word".
+
+## Two, three, four
+
+After {два}, {три}, {четыре} the noun goes into the genitive singular: {два брата}, {три слова}, {четыре дня}. {два} has a feminine form, {две}: {две сестры} "two sisters".
+
+## From five on
+
+From {пять} to {двадцать} the noun goes into the genitive plural: {пять братьев}, {шесть слов}, {десять дней}. The same after {много} "many": {много книг}.
+
+In compound numbers the last word decides: {двадцать один год}, {двадцать два года}, {двадцать пять лет}. The genitive plural of {год} "year", after a number, is {лет}.
+
+## When it applies
+
+The rule applies when the whole group is in the nominative or is a direct object. Only {два}, {три} and {четыре} change when the object is people, as the next lesson shows.
+>
+<es
+En ruso el número manda sobre el nombre que sigue. Hay tres grupos.
+
+## Uno
+
+{один} funciona como adjetivo y concuerda con el nombre: {один брат} «un hermano», {одна сестра} «una hermana», {одно слово} «una palabra».
+
+## Dos, tres, cuatro
+
+Tras {два}, {три}, {четыре} el nombre va en genitivo singular: {два брата}, {три слова}, {четыре дня}. {два} tiene una forma femenina, {две}: {две сестры} «dos hermanas».
+
+## De cinco en adelante
+
+De {пять} a {двадцать} el nombre va en genitivo plural: {пять братьев}, {шесть слов}, {десять дней}. También tras {много} «mucho»: {много книг}.
+
+En los números compuestos vale la última palabra: {двадцать один год}, {двадцать два года}, {двадцать пять лет}. El genitivo plural de {год} «año», tras número, es {лет}.
+
+## Cuándo vale
+
+La regla vale cuando todo el grupo está en nominativo o es objeto directo. Solo {два}, {три} y {четыре} cambian cuando el objeto son personas, como se verá en la próxima lección.
+>
+v один: um | one | uno
+v два: dois | two | dos
+v три: três | three | tres
+v четыре: quatro | four | cuatro
+v пять: cinco | five | cinco
+v десять: dez | ten | diez
+v двенадцать: doze | twelve | doce
+v рыба: peixe | fish | pez
+v только: só, somente | only | solo, solamente
+v полный: cheio | full | lleno
+r 1: concorda com o nome. 2, 3, 4: genitivo singular. De 5 a 20: genitivo plural. | 1: agrees with the noun. 2, 3, 4: genitive singular. From 5 to 20: genitive plural. | 1: concuerda con el nombre. 2, 3, 4: genitivo singular. De 5 a 20: genitivo plural.
+r {две} é só para o feminino; {два} para masculino e neutro. | {две} is only for the feminine; {два} for masculine and neuter. | {две} es solo para el femenino; {два} para masculino y neutro.
+r Depois de {много}, o que se conta vai no genitivo plural. | After {много}, what is counted goes in the genitive plural. | Tras {много}, lo que se cuenta va en genitivo plural.
+n O caso de {человек} | The case of {человек} | El caso de {человек} :: Depois de {пять} e dos números seguintes, {человек} tem um genitivo plural igual ao nominativo singular: {пять человек} «cinco pessoas». Sem número se usa {людей}. | After {пять} and the numbers that follow, {человек} has a genitive plural that looks like the nominative singular: {пять человек} "five people". Without a number, {людей} is used. | Tras {пять} y los números siguientes, {человек} tiene un genitivo plural igual al nominativo singular: {пять человек} «cinco personas». Sin número se usa {людей}.
+x у нас здесь только пять хлебов и две рыбы [MAT.14.17] :: u nas zdes’ tol’ko pyat’ khlebov i dve rɨbɨ :: Temos aqui só cinco pães e dois peixes. | We have here only five loaves and two fish. | Aquí tenemos solo cinco panes y dos peces.
+x у некоторого человека было два сына [LUK.15.11] :: u nekotorogo cheloveka bɨlo dva sɨna :: Certo homem tinha dois filhos. | A certain man had two sons. | Cierto hombre tenía dos hijos.
+x двенадцать коробов полных [MAT.14.20] :: dvenadtsat’ korobov polnɨkh :: Doze cestos cheios. | Twelve full baskets. | Doce cestos llenos.
+t Números de 1 a 10 | Numbers from 1 to 10 | Números del 1 al 10
+h Número | Number | Número || Russo | Russian | Ruso || Com o nome | With a noun | Con el nombre
+- 1 || один || один день
+- 2 || два || два дня
+- 3 || три || три дня
+- 4 || четыре || четыре дня
+- 5 || пять || пять дней
+- 6 || шесть || шесть дней
+- 7 || семь || семь дней
+- 8 || восемь || восемь дней
+- 9 || девять || девять дней
+- 10 || десять || десять дней
+? «Cinco livros» é: | "Five books" is: | «Cinco libros» es: :: пять книг ;; пять книги ;; пять книга :: De cinco em diante, genitivo plural: {книг}. | From five on, genitive plural: {книг}. | De cinco en adelante, genitivo plural: {книг}.
+_ Complete com {закон}: «два ___» («duas leis»). | Fill in with {закон}: "два ___" ("two laws"). | Completa con {закон}: «два ___» («dos leyes»). :: закона :: Depois de 2, genitivo singular. | After 2, genitive singular. | Tras 2, genitivo singular. :: O genitivo singular masculino termina em {-а}. | The masculine genitive singular ends in {-а}. | El genitivo singular masculino termina en {-а}.
+? Qual número combina com {сестры} em «___ сестры»? | Which number goes with {сестры} in "___ сестры"? | ¿Qué número va con {сестры} en «___ сестры»? :: две ;; два ;; пять :: {сестра} é feminino, por isso {две}. {пять} pediria {сестёр}. | {сестра} is feminine, so {две}. {пять} would need {сестёр}. | {сестра} es femenino, por eso {две}. {пять} pediría {сестёр}.
+& Ligue o número à palavra. | Match the number with the word. | Une el número con la palabra. :: 4 = четыре ;; 7 = семь ;; 9 = девять ;; 12 = двенадцать :: {двенадцать} contém {две} e uma forma antiga de {десять}. | {двенадцать} contains {две} and an old form of {десять}. | {двенадцать} contiene {две} y una forma antigua de {десять}.
+
+# Números nos casos e na ordem | Numbers in the cases and in order | Números en los casos y en orden
+~ двум господам, в третий день, двое или трое
+@ pron
+% MAT.6.24, MAT.18.20, 1CO.15.4
+<pt
+Os números também mudam de caso. E há outros dois tipos: os que põem em ordem e os que contam um grupo.
+
+## Dois, três, cinco nos casos
+
+{два} faz {двух} no genitivo, {двум} no dativo e {двумя} no instrumental. {три} faz {трёх}, {трём}, {тремя}. {пять} segue os femininos em {-ь}: {пяти}, {пятью}.
+
+Nesses casos o nome vai para o mesmo caso do número, no plural: {двум братьям} «a dois irmãos», {с пятью хлебами} «com cinco pães».
+
+## Primeiro, segundo
+
+Os ordinais são adjetivos: {первый день} «primeiro dia», {вторая книга} «segundo livro», {пятое слово} «quinta palavra». {третий} «terceiro» é especial: {третья}, {третье}, {третьи}.
+
+Para dizer em que dia algo acontece, o russo usa {в} com acusativo: {в первый день} «no primeiro dia».
+
+## Dois juntos
+
+{двое}, {трое} e {четверо} contam pessoas como grupo, muitas vezes sem nome ao lado: {двое или трое} «dois ou três». Com nome, pedem o genitivo plural: {двое детей} «duas crianças».
+>
+<en
+Numbers change their case too. And there are two other kinds: those that put things in order and those that count a group.
+
+## Two, three, five in the cases
+
+{два} gives {двух} in the genitive, {двум} in the dative and {двумя} in the instrumental. {три} gives {трёх}, {трём}, {тремя}. {пять} follows the feminine nouns in {-ь}: {пяти}, {пятью}.
+
+In these cases the noun goes into the same case as the number, in the plural: {двум братьям} "to two brothers", {с пятью хлебами} "with five loaves".
+
+## First, second
+
+Ordinals are adjectives: {первый день} "first day", {вторая книга} "second book", {пятое слово} "fifth word". {третий} "third" is special: {третья}, {третье}, {третьи}.
+
+To say on which day something happens, Russian uses {в} with the accusative: {в первый день} "on the first day".
+
+## Two together
+
+{двое}, {трое} and {четверо} count people as a group, often with no noun beside them: {двое или трое} "two or three". With a noun they take the genitive plural: {двое детей} "two children".
+>
+<es
+Los números también cambian de caso. Y hay otros dos tipos: los que ponen en orden y los que cuentan un grupo.
+
+## Dos, tres, cinco en los casos
+
+{два} hace {двух} en genitivo, {двум} en dativo y {двумя} en instrumental. {три} hace {трёх}, {трём}, {тремя}. {пять} sigue a los femeninos en {-ь}: {пяти}, {пятью}.
+
+En estos casos el nombre va en el mismo caso que el número, en plural: {двум братьям} «a dos hermanos», {с пятью хлебами} «con cinco panes».
+
+## Primero, segundo
+
+Los ordinales son adjetivos: {первый день} «primer día», {вторая книга} «segundo libro», {пятое слово} «quinta palabra». {третий} «tercero» es especial: {третья}, {третье}, {третьи}.
+
+Para decir en qué día ocurre algo, el ruso usa {в} con acusativo: {в первый день} «en el primer día».
+
+## Dos juntos
+
+{двое}, {трое} y {четверо} cuentan personas como grupo, muchas veces sin nombre al lado: {двое или трое} «dos o tres». Con nombre, piden el genitivo plural: {двое детей} «dos niños».
+>
+v первый: primeiro | first | primero
+v второй: segundo | second | segundo
+v третий: terceiro | third | tercero
+v двое: dois (em grupo) | two (together) | dos (en grupo)
+v трое: três (em grupo) | three (together) | tres (en grupo)
+v никто: ninguém | nobody | nadie
+v господин: senhor, dono | master, lord | señor, amo
+v собраны=собрать: reunidos | gathered | reunidos
+v воскреснуть: ressuscitar | to rise from the dead | resucitar
+v дети=ребёнок: crianças, filhos | children | niños, hijos
+r Fora do nominativo e do acusativo, número e nome vão no mesmo caso. | Outside the nominative and accusative, number and noun go in the same case. | Fuera del nominativo y del acusativo, número y nombre van en el mismo caso.
+r Os ordinais concordam com o nome como adjetivos. | Ordinals agree with the noun like adjectives. | Los ordinales concuerdan con el nombre como adjetivos.
+r «No dia tal»: {в} + acusativo, {в третий день}. | "On such a day": {в} + accusative, {в третий день}. | «En tal día»: {в} + acusativo, {в третий день}.
+n O acusativo de dois e três | The accusative of two and three | El acusativo de dos y tres :: Com pessoas, {два}, {три} e {четыре} seguem a regra dos seres vivos: {я вижу двух братьев} «vejo dois irmãos». Com coisas ficam iguais: {я вижу два дома}. | With people, {два}, {три} and {четыре} follow the rule of living beings: {я вижу двух братьев} "I see two brothers". With things they stay the same: {я вижу два дома}. | Con personas, {два}, {три} y {четыре} siguen la regla de los seres vivos: {я вижу двух братьев} «veo a dos hermanos». Con cosas quedan iguales: {я вижу два дома}.
+x Никто не может служить двум господам [MAT.6.24] :: Nikto ne mozhet sluzhit’ dvum gospodam :: Ninguém pode servir a dois senhores. | No one can serve two masters. | Nadie puede servir a dos señores.
+x где двое или трое собраны во имя Мое [MAT.18.20] :: gde dvoye ili troye sobranɨ vo imya Moye :: Onde dois ou três estão reunidos em meu nome. | Where two or three are gathered in my name. | Donde dos o tres están reunidos en mi nombre.
+x воскрес в третий день [1CO.15.4] :: voskres v tretiy den’ :: Ressuscitou no terceiro dia. | He rose on the third day. | Resucitó al tercer día.
+t Dois, três e cinco nos casos | Two, three and five in the cases | Dos, tres y cinco en los casos
+h Caso | Case | Caso || два || три || пять
+- nominativo | nominative | nominativo || два, две || три || пять
+- genitivo | genitive | genitivo || двух || трёх || пяти
+- dativo | dative | dativo || двум || трём || пяти
+- instrumental || двумя || тремя || пятью
+- prepositivo | prepositional | prepositivo || двух || трёх || пяти
+? «Servir a dois reis» é: | "To serve two kings" is: | «Servir a dos reyes» es: :: служить двум царям ;; служить двух царей ;; служить два царя :: {служить} pede o dativo, e número e nome vão juntos: {двум царям}. | {служить} takes the dative, and number and noun go together: {двум царям}. | {служить} pide el dativo, y número y nombre van juntos: {двум царям}.
+_ Ponha {пять} no genitivo: «без ___ дней» («sem cinco dias»). | Put {пять} in the genitive: "без ___ дней" ("without five days"). | Pon {пять} en genitivo: «без ___ дней» («sin cinco días»). :: пяти :: Declina como {жизнь}. | It declines like {жизнь}. | Se declina como {жизнь}. :: {пять} troca {-ь} por {-и}, como {жизни}. | {пять} changes {-ь} to {-и}, like {жизни}. | {пять} cambia {-ь} por {-и}, como {жизни}.
+? O que quer dizer {в третий день}? | What does {в третий день} mean? | ¿Qué quiere decir {в третий день}? :: no terceiro dia | on the third day | en el tercer día ;; durante três dias | for three days | durante tres días ;; três vezes por dia | three times a day | tres veces al día :: {третий} é ordinal, e {в} com acusativo marca o dia. | {третий} is an ordinal, and {в} with the accusative marks the day. | {третий} es ordinal, y {в} con acusativo marca el día.
+& Ligue o número ao seu ordinal. | Match the number with its ordinal. | Une el número con su ordinal. :: один = первый ;; два = второй ;; три = третий ;; пять = пятый :: Os dois primeiros têm raiz diferente; os outros se parecem com o número. | The first two have a different root; the others resemble the number. | Los dos primeros tienen raíz distinta; los otros se parecen al número.
+
+# O presente: duas conjugações | The present: two conjugations | El presente: dos conjugaciones
+~ читаю, читаешь; говорю, говоришь
+@ pres
+% JHN.21.16, MAT.7.8, 1CO.13.5
+<pt
+O infinitivo russo costuma terminar em {-ть}: {читать} «ler», {говорить} «falar». No presente, o final diz a pessoa, e há dois modelos.
+
+## Primeira conjugação
+
+A vogal é {е}: {я читаю}, {ты читаешь}, {он читает}, {мы читаем}, {вы читаете}, {они читают}. Com acento no final, {е} vira {ё}: {он живёт} «ele vive», {он даёт} «ele dá».
+
+## Segunda conjugação
+
+A vogal é {и}: {я говорю}, {ты говоришь}, {он говорит}, {мы говорим}, {вы говорите}, {они говорят}. «Eles» tem {-ят} ou {-ат}, e não {-ют}.
+
+## A consoante que muda
+
+Na segunda, alguns verbos mudam a consoante só em «eu»: {любить}, {я люблю}, {ты любишь}; {видеть}, {я вижу}, {ты видишь}; {просить} «pedir», {я прошу}, {ты просишь}. Na primeira, {писать} «escrever» muda em todas as pessoas: {я пишу}, {ты пишешь}.
+
+## Um presente só
+
+{я читаю} vale por «leio» e por «estou lendo». O pronome costuma aparecer, mas pode faltar quando o final basta.
+>
+<en
+The Russian infinitive usually ends in {-ть}: {читать} "to read", {говорить} "to speak". In the present the ending tells the person, and there are two patterns.
+
+## First conjugation
+
+The vowel is {е}: {я читаю}, {ты читаешь}, {он читает}, {мы читаем}, {вы читаете}, {они читают}. With the stress on the ending, {е} becomes {ё}: {он живёт} "he lives", {он даёт} "he gives".
+
+## Second conjugation
+
+The vowel is {и}: {я говорю}, {ты говоришь}, {он говорит}, {мы говорим}, {вы говорите}, {они говорят}. "They" has {-ят} or {-ат}, not {-ют}.
+
+## The consonant that changes
+
+In the second, some verbs change the consonant only in "I": {любить}, {я люблю}, {ты любишь}; {видеть}, {я вижу}, {ты видишь}; {просить} "to ask for", {я прошу}, {ты просишь}. In the first, {писать} "to write" changes in every person: {я пишу}, {ты пишешь}.
+
+## Only one present
+
+{я читаю} stands for "I read" and for "I am reading". The pronoun usually appears, but it can be left out when the ending is enough.
+>
+<es
+El infinitivo ruso suele terminar en {-ть}: {читать} «leer», {говорить} «hablar». En presente, el final dice la persona, y hay dos modelos.
+
+## Primera conjugación
+
+La vocal es {е}: {я читаю}, {ты читаешь}, {он читает}, {мы читаем}, {вы читаете}, {они читают}. Con el acento en el final, {е} pasa a {ё}: {он живёт} «él vive», {он даёт} «él da».
+
+## Segunda conjugación
+
+La vocal es {и}: {я говорю}, {ты говоришь}, {он говорит}, {мы говорим}, {вы говорите}, {они говорят}. «Ellos» tiene {-ят} o {-ат}, y no {-ют}.
+
+## La consonante que cambia
+
+En la segunda, algunos verbos cambian la consonante solo en «yo»: {любить}, {я люблю}, {ты любишь}; {видеть}, {я вижу}, {ты видишь}; {просить} «pedir», {я прошу}, {ты просишь}. En la primera, {писать} «escribir» cambia en todas las personas: {я пишу}, {ты пишешь}.
+
+## Un solo presente
+
+{я читаю} vale por «leo» y por «estoy leyendo». El pronombre suele aparecer, pero puede faltar cuando el final basta.
+>
+v говорить: falar, dizer | to speak, say | hablar, decir
+v писать: escrever | to write | escribir
+v просить: pedir | to ask for | pedir
+v искать: procurar | to seek | buscar
+v получать: receber | to receive | recibir
+v слышать: ouvir | to hear | oír
+v делать: fazer | to do, make | hacer
+v понимать: entender | to understand | entender
+v думать: pensar | to think | pensar
+v так: assim; sim (antigo) | so; yes (old) | así; sí (antiguo)
+r Primeira: {-ешь}, {-ет}, {-ем}, {-ете}, {-ют} ou {-ут}. | First: {-ешь}, {-ет}, {-ем}, {-ете}, {-ют} or {-ут}. | Primera: {-ешь}, {-ет}, {-ем}, {-ете}, {-ют} o {-ут}.
+r Segunda: {-ишь}, {-ит}, {-им}, {-ите}, {-ят} ou {-ат}. | Second: {-ишь}, {-ит}, {-им}, {-ите}, {-ят} or {-ат}. | Segunda: {-ишь}, {-ит}, {-им}, {-ите}, {-ят} o {-ат}.
+r «Eu» termina em {-ю} ou {-у} nas duas. | "I" ends in {-ю} or {-у} in both. | «Yo» termina en {-ю} o {-у} en las dos.
+n O infinitivo não basta | The infinitive is not enough | El infinitivo no basta :: Muitos verbos em {-ить} são da segunda, mas o infinitivo pode enganar: {жить} «viver» faz {живу}, {живёшь}. Decore cada verbo com «eu» e «tu». | Many verbs in {-ить} belong to the second, but the infinitive can mislead: {жить} "to live" gives {живу}, {живёшь}. Memorize each verb with "I" and "you". | Muchos verbos en {-ить} son de la segunda, pero el infinitivo puede engañar: {жить} «vivir» hace {живу}, {живёшь}. Memoriza cada verbo con «yo» y «tú».
+x Ты знаешь, что я люблю Тебя [JHN.21.16] :: Tɨ znayesh’, chto ya lyublyu Tebya :: Tu sabes que eu te amo. | You know that I love you. | Tú sabes que te amo.
+x всякий просящий получает, и ищущий находит [MAT.7.8] :: vsyakiy prosyashchiy poluchayet, i ishchushchiy nakhodit :: Todo o que pede recebe, e o que procura encontra. | Everyone who asks receives, and the one who seeks finds. | Todo el que pide recibe, y el que busca encuentra.
+x не ищет своего [1CO.13.5] :: ne ishchet svoyego :: Não busca o que é seu. | It does not seek its own. | No busca lo suyo.
+t O presente | The present | El presente
+h Pessoa | Person | Persona || читать || жить || говорить || любить
+- я || читаю || живу || говорю || люблю
+- ты || читаешь || живёшь || говоришь || любишь
+- он, она || читает || живёт || говорит || любит
+- мы || читаем || живём || говорим || любим
+- вы || читаете || живёте || говорите || любите
+- они || читают || живут || говорят || любят
+? «Nós lemos» é: | "We read" is: | «Leemos» es: :: мы читаем ;; мы читаете ;; мы читают :: «Nós» termina em {-ем} na primeira conjugação. | "We" ends in {-ем} in the first conjugation. | «Nosotros» termina en {-ем} en la primera conjugación.
+_ Complete com {говорить}: «они ___» («eles falam»). | Fill in with {говорить}: "они ___" ("they speak"). | Completa con {говорить}: «они ___» («ellos hablan»). :: говорят :: Segunda conjugação. | Second conjugation. | Segunda conjugación. :: Na segunda, «eles» termina em {-ят}. | In the second, "they" ends in {-ят}. | En la segunda, «ellos» termina en {-ят}.
+? «Eu vejo» é: | "I see" is: | «Yo veo» es: :: я вижу ;; я видю ;; я видит :: {видеть} troca {д} por {ж} só em «eu». | {видеть} changes {д} to {ж} only in "I". | {видеть} cambia {д} por {ж} solo en «yo».
+& Ligue o verbo à pessoa. | Match the verb with the person. | Une el verbo con la persona. :: знаю = я ;; знаешь = ты ;; знает = он ;; знают = они :: O final do verbo mostra quem age. | The verb ending shows who acts. | El final del verbo muestra quién actúa.
+
+# Verbos essenciais | Essential verbs | Verbos esenciales
+~ был, иду, хочу, могу, ем
+@ pres
+% ACT.3.6, JHN.15.5, MAT.16.24
+<pt
+Estes verbos aparecem a toda hora e têm formas próprias. Vale a pena decorá-los inteiros.
+
+## {быть}, «ser, estar»
+
+No presente quase não se usa, a não ser a forma única {есть}. No passado é {был}, {была}, {было}, {были}, conforme o gênero: {Слово было} «a Palavra era».
+
+## Ter
+
+O russo diz «junto a mim há»: {у меня есть брат} «tenho um irmão». Para «não ter», usa {нет} com genitivo: {у меня нет брата} «não tenho irmão».
+
+## Ir, querer, poder
+
+{идти} «ir a pé» tem {иду}, {идёшь}. {хотеть} «querer» mistura as conjugações: {хочу}, {хочешь}, {хочет}, mas {хотим}, {хотите}, {хотят}. {мочь} «poder» alterna {г} e {ж}: {могу}, {можешь}, {могут}.
+
+Depois de {хотеть} e {мочь} vem o infinitivo: {я хочу читать} «quero ler».
+
+## Comer
+
+{есть} «comer» se escreve igual a «há», mas tem outra conjugação: {ем}, {ешь}, {ест}, {едим}, {едите}, {едят}. O contexto distingue.
+>
+<en
+These verbs turn up all the time and have forms of their own. They are worth memorizing whole.
+
+## {быть}, "to be"
+
+In the present it is hardly used, except for the single form {есть}. In the past it is {был}, {была}, {было}, {были}, according to gender: {Слово было} "the Word was".
+
+## Having
+
+Russian says "by me there is": {у меня есть брат} "I have a brother". For "not have" it uses {нет} with the genitive: {у меня нет брата} "I have no brother".
+
+## Going, wanting, being able
+
+{идти} "to go on foot" has {иду}, {идёшь}. {хотеть} "to want" mixes the conjugations: {хочу}, {хочешь}, {хочет}, but {хотим}, {хотите}, {хотят}. {мочь} "can" alternates {г} and {ж}: {могу}, {можешь}, {могут}.
+
+After {хотеть} and {мочь} comes the infinitive: {я хочу читать} "I want to read".
+
+## Eating
+
+{есть} "to eat" is spelled like "there is", but conjugates differently: {ем}, {ешь}, {ест}, {едим}, {едите}, {едят}. The context tells them apart.
+>
+<es
+Estos verbos aparecen a cada paso y tienen formas propias. Vale la pena memorizarlos enteros.
+
+## {быть}, «ser, estar»
+
+En presente casi no se usa, salvo la forma única {есть}. En pasado es {был}, {была}, {было}, {были}, según el género: {Слово было} «la Palabra era».
+
+## Tener
+
+El ruso dice «junto a mí hay»: {у меня есть брат} «tengo un hermano». Para «no tener» usa {нет} con genitivo: {у меня нет брата} «no tengo hermano».
+
+## Ir, querer, poder
+
+{идти} «ir a pie» tiene {иду}, {идёшь}. {хотеть} «querer» mezcla las conjugaciones: {хочу}, {хочешь}, {хочет}, pero {хотим}, {хотите}, {хотят}. {мочь} «poder» alterna {г} y {ж}: {могу}, {можешь}, {могут}.
+
+Tras {хотеть} y {мочь} viene el infinitivo: {я хочу читать} «quiero leer».
+
+## Comer
+
+{есть} «comer» se escribe igual que «hay», pero tiene otra conjugación: {ем}, {ешь}, {ест}, {едим}, {едите}, {едят}. El contexto los distingue.
+>
+v быть: ser, estar | to be | ser, estar
+v идти: ir (a pé) | to go (on foot) | ir (a pie)
+v хотеть: querer | to want | querer
+v мочь: poder | can, to be able | poder
+v есть: comer; há | to eat; there is | comer; hay
+v нет: não; não há | no; there is not | no; no hay
+v у: junto a | by, at | junto a
+v ничего=ничто: nada | nothing | nada
+v если: se | if | si
+v золото: ouro | gold | oro
+r Ter: {у} + genitivo + {есть}. | To have: {у} + genitive + {есть}. | Tener: {у} + genitivo + {есть}.
+r Não ter: {у} + genitivo + {нет} + genitivo da coisa. | Not to have: {у} + genitive + {нет} + genitive of the thing. | No tener: {у} + genitivo + {нет} + genitivo de la cosa.
+r Depois de {хотеть} e {мочь}, o segundo verbo fica no infinitivo. | After {хотеть} and {мочь}, the second verb stays in the infinitive. | Tras {хотеть} y {мочь}, el segundo verbo queda en infinitivo.
+n E {иметь}? | What about {иметь}? | ¿Y {иметь}? :: Existe também {иметь} «ter», com acusativo. No russo de hoje aparece sobretudo com ideias, mas a Bíblia Sinodal o usa bastante: {имел жизнь вечную} «tivesse vida eterna». | There is also {иметь} "to have", with the accusative. In present-day Russian it appears mostly with ideas, but the Synodal Bible uses it often: {имел жизнь вечную} "might have eternal life". | Existe también {иметь} «tener», con acusativo. En el ruso de hoy aparece sobre todo con ideas, pero la Biblia Sinodal lo usa mucho: {имел жизнь вечную} «tuviera vida eterna».
+x серебра и золота нет у меня [ACT.3.6] :: serebra i zolota net u menya :: Prata e ouro não tenho. | Silver and gold I do not have. | Plata y oro no tengo.
+x без Меня не можете делать ничего [JHN.15.5] :: bez Menya ne mozhete delat’ nichego :: Sem mim não podeis fazer nada. | Without me you can do nothing. | Sin mí no podéis hacer nada.
+x если кто хочет идти за Мною [MAT.16.24] :: yesli kto khochet idti za Mnoyu :: Se alguém quer vir após mim. | If anyone wants to follow me. | Si alguien quiere venir en pos de mí.
+t O presente dos essenciais | The present of the essential verbs | El presente de los esenciales
+h Pessoa | Person | Persona || идти || хотеть || мочь || есть «comer» | есть "to eat" | есть «comer»
+- я || иду || хочу || могу || ем
+- ты || идёшь || хочешь || можешь || ешь
+- он, она || идёт || хочет || может || ест
+- мы || идём || хотим || можем || едим
+- вы || идёте || хотите || можете || едите
+- они || идут || хотят || могут || едят
+? «Tenho uma irmã» é: | "I have a sister" is: | «Tengo una hermana» es: :: У меня есть сестра. ;; Я есть сестра. ;; У меня нет сестры. :: Quem tem vai no genitivo depois de {у}; o que se tem fica no nominativo. | The owner goes in the genitive after {у}; what is owned stays in the nominative. | El que tiene va en genitivo tras {у}; lo que se tiene queda en nominativo.
+_ Complete com {мочь}: «я ___ читать» («eu posso ler»). | Fill in with {мочь}: "я ___ читать" ("I can read"). | Completa con {мочь}: «я ___ читать» («puedo leer»). :: могу :: «Eu» termina em {-у}. | "I" ends in {-у}. | «Yo» termina en {-у}. :: Em «eu» e «eles» aparece o {г}: {могу}, {могут}. | In "I" and "they" the {г} appears: {могу}, {могут}. | En «yo» y «ellos» aparece la {г}: {могу}, {могут}.
+? «Nós queremos» é: | "We want" is: | «Queremos» es: :: мы хотим ;; мы хочем ;; мы хотят :: No plural, {хотеть} segue a segunda conjugação: {хотим}. | In the plural, {хотеть} follows the second conjugation: {хотим}. | En plural, {хотеть} sigue la segunda conjugación: {хотим}.
+& Ligue o infinitivo à forma de «eu». | Match the infinitive with the "I" form. | Une el infinitivo con la forma de «yo». :: идти = иду ;; хотеть = хочу ;; мочь = могу ;; есть = ем :: São formas irregulares: decore-as com o infinitivo. | These are irregular forms: memorize them with the infinitive. | Son formas irregulares: memorízalas con el infinitivo.
+
+# O passado e o aspecto | The past and aspect | El pasado y el aspecto
+~ писал — написал
+@ pres
+% JHN.11.35, MAT.26.75, JHN.16.33
+<pt
+O passado russo é fácil na forma e fino no sentido.
+
+## A forma
+
+Tira-se {-ть} e põe-se {-л}. O final mostra gênero e número, e não a pessoa: {он читал} «ele lia», {она читала}, {оно читало}, {они читали}. Um homem diz {я читал}; uma mulher diz {я читала}. Alguns verbos não têm {-л} no masculino: {он мог} «ele podia», {она могла}.
+
+## Dois verbos para uma ação
+
+Quase todo verbo russo pertence a um de dois aspectos. O aspecto diz como se olha a ação.
+
+O imperfectivo olha a ação em curso, repetida, ou só diz que ela houve: {он писал} «ele escrevia, estava escrevendo». O perfectivo a olha inteira, com seu limite ou resultado: {он написал} «ele escreveu, terminou de escrever».
+
+Em português, «lia» e «leu» mudam só o final. Em russo são dois verbos: {читать} e {прочитать}.
+
+## Sem presente
+
+O perfectivo não tem presente: uma ação vista inteira não está em curso. As suas formas com finais de presente indicam futuro: {я напишу} «escreverei».
+>
+<en
+The Russian past is easy in form and subtle in meaning.
+
+## The form
+
+Take off {-ть} and add {-л}. The ending shows gender and number, not the person: {он читал} "he was reading, he read", {она читала}, {оно читало}, {они читали}. A man says {я читал}; a woman says {я читала}. Some verbs have no {-л} in the masculine: {он мог} "he could", {она могла}.
+
+## Two verbs for one action
+
+Almost every Russian verb belongs to one of two aspects. Aspect tells how the action is viewed.
+
+The imperfective views the action in progress, repeated, or merely says that it took place: {он писал} "he was writing, he used to write". The perfective views it whole, with its limit or result: {он написал} "he wrote, he finished writing".
+
+English "was writing" and "wrote" are forms of one verb. In Russian there are two verbs: {читать} and {прочитать} "to read".
+
+## No present
+
+The perfective has no present: an action seen whole is not in progress. Its forms with present endings refer to the future: {я напишу} "I will write".
+>
+<es
+El pasado ruso es fácil en la forma y fino en el sentido.
+
+## La forma
+
+Se quita {-ть} y se pone {-л}. El final muestra género y número, y no la persona: {он читал} «él leía», {она читала}, {оно читало}, {они читали}. Un hombre dice {я читал}; una mujer dice {я читала}. Algunos verbos no tienen {-л} en el masculino: {он мог} «él podía», {она могла}.
+
+## Dos verbos para una acción
+
+Casi todo verbo ruso pertenece a uno de dos aspectos. El aspecto dice cómo se mira la acción.
+
+El imperfectivo mira la acción en curso, repetida, o solo dice que la hubo: {он писал} «él escribía, estaba escribiendo». El perfectivo la mira entera, con su límite o resultado: {он написал} «él escribió, terminó de escribir».
+
+En español, «leía» y «leyó» cambian solo el final. En ruso son dos verbos: {читать} y {прочитать}.
+
+## Sin presente
+
+El perfectivo no tiene presente: una acción vista entera no está en curso. Sus formas con finales de presente indican futuro: {я напишу} «escribiré».
+>
+v написать: escrever (até o fim) | to write (to the end) | escribir (hasta el final)
+v прочитать: ler (até o fim) | to read (to the end) | leer (hasta el final)
+v сделать: fazer (com resultado) | to do, make (with a result) | hacer (con resultado)
+v плакать: chorar | to weep | llorar
+v прослезиться: derramar lágrimas | to shed tears | derramar lágrimas
+v победить: vencer | to overcome, defeat | vencer
+v горько: amargamente | bitterly | amargamente
+v письмо: carta | letter | carta
+v каждый: cada | each, every | cada
+v вчера: ontem | yesterday | ayer
+r Passado: {-л}, {-ла}, {-ло}, {-ли}, conforme gênero e número. | Past: {-л}, {-ла}, {-ло}, {-ли}, by gender and number. | Pasado: {-л}, {-ла}, {-ло}, {-ли}, según género y número.
+r Imperfectivo: ação em curso ou repetida. Perfectivo: ação inteira, com limite ou resultado. | Imperfective: action in progress or repeated. Perfective: whole action, with a limit or result. | Imperfectivo: acción en curso o repetida. Perfectivo: acción entera, con límite o resultado.
+r O perfectivo não tem presente. | The perfective has no present. | El perfectivo no tiene presente.
+n Pistas na frase | Clues in the sentence | Pistas en la frase :: {каждый день} «todos os dias» combina com o imperfectivo no passado. {вдруг} «de repente» combina muitas vezes com o perfectivo. | {каждый день} "every day" goes with the imperfective in the past. {вдруг} "suddenly" often goes with the perfective. | {каждый день} «todos los días» va con el imperfectivo en pasado. {вдруг} «de repente» va a menudo con el perfectivo.
+x Иисус прослезился [JHN.11.35] :: Iisus proslezilsya :: Jesus chorou (lágrimas lhe vieram aos olhos). | Jesus wept (tears came to his eyes). | Jesús lloró (le brotaron lágrimas).
+x плакал горько [MAT.26.75] :: plakal gor’ko :: Chorava amargamente. | He wept bitterly. | Lloraba amargamente.
+x Я победил мир [JHN.16.33] :: Ya pobedil mir :: Eu venci o mundo. | I have overcome the world. | Yo he vencido al mundo.
+x Вчера она писала письмо. :: Vchera ona pisala pis’mo. :: Ontem ela estava escrevendo uma carta. | Yesterday she was writing a letter. | Ayer ella estaba escribiendo una carta.
+t Os dois aspectos | The two aspects | Los dos aspectos
+h Tempo | Tense | Tiempo || Imperfectivo | Imperfective | Imperfectivo || Perfectivo | Perfective | Perfectivo
+- infinitivo | infinitive | infinitivo || писать || написать
+- presente | present | presente || я пишу || não há | none | no hay
+- passado | past | pasado || я писал || я написал
+- futuro | future | futuro || я буду писать || я напишу
+? «Ele escreveu a carta até o fim» é: | "He wrote the letter to the end" is: | «Él escribió la carta hasta el final» es: :: Он написал письмо. ;; Он писал письмо. ;; Он пишет письмо. :: O resultado pede o perfectivo {написал}. {писал} não diz se a carta ficou pronta. | The result calls for the perfective {написал}. {писал} does not say whether the letter was finished. | El resultado pide el perfectivo {написал}. {писал} no dice si la carta quedó lista.
+_ Ponha {читать} no passado: «она ___» («ela lia»). | Put {читать} in the past: "она ___" ("she was reading"). | Pon {читать} en pasado: «она ___» («ella leía»). :: читала :: O sujeito é feminino. | The subject is feminine. | El sujeto es femenino. :: Passado feminino: {-ла}. | Feminine past: {-ла}. | Pasado femenino: {-ла}.
+? Complete: «Каждый день он ___ книгу» («Todos os dias ele lia o livro»). | Complete: "Каждый день он ___ книгу" ("Every day he used to read the book"). | Completa: «Каждый день он ___ книгу» («Todos los días él leía el libro»). :: читал ;; прочитал ;; прочитать :: Ação repetida no passado: imperfectivo. | A repeated action in the past: imperfective. | Acción repetida en el pasado: imperfectivo.
+& Ligue o sujeito ao passado de {быть}. | Match the subject with the past of {быть}. | Une el sujeto con el pasado de {быть}. :: Иисус = был ;; жизнь = была ;; Слово = было ;; люди = были :: Masculino, feminino, neutro e plural têm cada um o seu final. | Masculine, feminine, neuter and plural each have their own ending. | Masculino, femenino, neutro y plural tienen cada uno su final.
+
+# Como se formam os pares | How the pairs are formed | Cómo se forman los pares
+~ делать — сделать, прощать — простить
+@ pres
+% MAT.6.12, JHN.14.27, JHN.4.14
+<pt
+Um verbo imperfectivo e o seu perfectivo formam um par. Há três caminhos principais.
+
+## Com prefixo
+
+O perfectivo ganha uma sílaba ou letra na frente: {делать}, {сделать} «fazer»; {писать}, {написать} «escrever»; {читать}, {прочитать} «ler». Não há como adivinhar qual prefixo.
+
+## Com outro sufixo
+
+A mudança fica no meio da palavra: {прощать}, {простить} «perdoar»; {получать}, {получить} «receber»; {спасать}, {спасти} «salvar»; {давать}, {дать} «dar». Muitas vezes o imperfectivo é o mais comprido.
+
+## Com outra raiz
+
+Alguns pares juntam palavras diferentes: {говорить}, {сказать} «dizer»; {брать}, {взять} «tomar, pegar».
+
+## Verbos sem par
+
+Verbos de estado costumam ter só o imperfectivo: {знать} «saber», {иметь} «ter». Alguns poucos servem aos dois aspectos, como {велеть} «mandar».
+
+## O par na Bíblia
+
+No Pai-Nosso, {прости} «perdoa» é perfectivo, um pedido de ato completo; {прощаем} «perdoamos» é imperfectivo, o que se faz habitualmente.
+>
+<en
+An imperfective verb and its perfective form a pair. There are three main ways.
+
+## With a prefix
+
+The perfective gains a syllable or letter in front: {делать}, {сделать} "to do"; {писать}, {написать} "to write"; {читать}, {прочитать} "to read". There is no way to guess which prefix.
+
+## With another suffix
+
+The change is in the middle of the word: {прощать}, {простить} "to forgive"; {получать}, {получить} "to receive"; {спасать}, {спасти} "to save"; {давать}, {дать} "to give". The imperfective is often the longer one.
+
+## With another root
+
+Some pairs join different words: {говорить}, {сказать} "to say"; {брать}, {взять} "to take".
+
+## Verbs without a pair
+
+Verbs of state usually have only the imperfective: {знать} "to know", {иметь} "to have". A few serve both aspects, like {велеть} "to order".
+
+## The pair in the Bible
+
+In the Lord's Prayer, {прости} "forgive" is perfective, a request for a complete act; {прощаем} "we forgive" is imperfective, what one does as a habit.
+>
+<es
+Un verbo imperfectivo y su perfectivo forman un par. Hay tres caminos principales.
+
+## Con prefijo
+
+El perfectivo gana una sílaba o letra delante: {делать}, {сделать} «hacer»; {писать}, {написать} «escribir»; {читать}, {прочитать} «leer». No hay manera de adivinar qué prefijo.
+
+## Con otro sufijo
+
+El cambio está en medio de la palabra: {прощать}, {простить} «perdonar»; {получать}, {получить} «recibir»; {спасать}, {спасти} «salvar»; {давать}, {дать} «dar». A menudo el imperfectivo es el más largo.
+
+## Con otra raíz
+
+Algunos pares juntan palabras distintas: {говорить}, {сказать} «decir»; {брать}, {взять} «tomar, coger».
+
+## Verbos sin par
+
+Los verbos de estado suelen tener solo el imperfectivo: {знать} «saber», {иметь} «tener». Unos pocos sirven para los dos aspectos, como {велеть} «mandar».
+
+## El par en la Biblia
+
+En el Padrenuestro, {прости} «perdona» es perfectivo, una petición de acto completo; {прощаем} «perdonamos» es imperfectivo, lo que se hace habitualmente.
+>
+v прощать: perdoar (imperfectivo) | to forgive (imperfective) | perdonar (imperfectivo)
+v простить: perdoar (perfectivo) | to forgive (perfective) | perdonar (perfectivo)
+v спасти: salvar (perfectivo) | to save (perfective) | salvar (perfectivo)
+v дать: dar (perfectivo) | to give (perfective) | dar (perfectivo)
+v брать: tomar (imperfectivo) | to take (imperfective) | tomar (imperfectivo)
+v взять: tomar (perfectivo) | to take (perfective) | tomar (perfectivo)
+v получить: receber (perfectivo) | to receive (perfective) | recibir (perfectivo)
+v долг: dívida; dever | debt; duty | deuda; deber
+v должник: devedor | debtor | deudor
+v пить: beber | to drink | beber
+r Aprenda o verbo em par: {делать}, {сделать}. | Learn the verb as a pair: {делать}, {сделать}. | Aprende el verbo en par: {делать}, {сделать}.
+r Três caminhos: prefixo, sufixo, outra raiz. | Three ways: prefix, suffix, another root. | Tres caminos: prefijo, sufijo, otra raíz.
+r Verbos de estado, como {знать} e {иметь}, costumam ficar só no imperfectivo. | Verbs of state, like {знать} and {иметь}, usually stay only imperfective. | Los verbos de estado, como {знать} e {иметь}, suelen quedar solo en imperfectivo.
+n As formas de {дать} | The forms of {дать} | Las formas de {дать} :: {дать} é irregular e, por ser perfectivo, fala do futuro: {я дам} «darei», {ты дашь}, {он даст}, {мы дадим}, {вы дадите}, {они дадут}. | {дать} is irregular and, being perfective, speaks of the future: {я дам} "I will give", {ты дашь}, {он даст}, {мы дадим}, {вы дадите}, {они дадут}. | {дать} es irregular y, por ser perfectivo, habla del futuro: {я дам} «daré», {ты дашь}, {он даст}, {мы дадим}, {вы дадите}, {они дадут}.
+x и прости нам долги наши, как и мы прощаем должникам нашим [MAT.6.12] :: i prosti nam dolgi nashi, kak i mɨ proshchayem dolzhnikam nashim :: E perdoa-nos as nossas dívidas, como também nós perdoamos aos nossos devedores. | And forgive us our debts, as we also forgive our debtors. | Y perdónanos nuestras deudas, como también nosotros perdonamos a nuestros deudores.
+x не так, как мир дает, Я даю вам [JHN.14.27] :: ne tak, kak mir dayet, Ya dayu vam :: Não como o mundo dá é que eu vos dou. | Not as the world gives do I give to you. | No como el mundo da os la doy yo.
+x воду, которую Я дам ему [JHN.4.14] :: vodu, kotoruyu Ya dam yemu :: A água que eu lhe darei. | The water that I will give him. | El agua que yo le daré.
+t Pares frequentes | Common pairs | Pares frecuentes
+h Imperfectivo | Imperfective | Imperfectivo || Perfectivo | Perfective | Perfectivo || Sentido | Meaning | Sentido
+- делать || сделать || fazer | to do | hacer
+- писать || написать || escrever | to write | escribir
+- прощать || простить || perdoar | to forgive | perdonar
+- давать || дать || dar | to give | dar
+- спасать || спасти || salvar | to save | salvar
+- говорить || сказать || dizer | to say | decir
+- брать || взять || tomar | to take | tomar
+? Qual destes verbos é perfectivo? | Which of these verbs is perfective? | ¿Cuál de estos verbos es perfectivo? :: дать ;; давать ;; брать :: {дать} é o perfectivo de {давать}; o de {брать} é {взять}. | {дать} is the perfective of {давать}; that of {брать} is {взять}. | {дать} es el perfectivo de {давать}; el de {брать} es {взять}.
+_ Escreva o perfectivo de {делать}: ___ | Write the perfective of {делать}: ___ | Escribe el perfectivo de {делать}: ___ :: сделать :: O prefixo é uma só consoante. | The prefix is a single consonant. | El prefijo es una sola consonante. :: {делать} forma o par com o prefixo {с-}. | {делать} forms its pair with the prefix {с-}. | {делать} forma el par con el prefijo {с-}.
+? Por que {мы прощаем} fala de um hábito? | Why does {мы прощаем} speak of a habit? | ¿Por qué {мы прощаем} habla de un hábito? :: É imperfectivo, no presente | It is imperfective, in the present | Es imperfectivo, en presente ;; É perfectivo, no futuro | It is perfective, in the future | Es perfectivo, en futuro ;; É um infinitivo | It is an infinitive | Es un infinitivo :: {прощать} é o membro imperfectivo do par; com ele o presente é possível. | {прощать} is the imperfective member of the pair; it can have a present. | {прощать} es el miembro imperfectivo del par; con él el presente es posible.
+& Ligue o imperfectivo ao perfectivo. | Match the imperfective with the perfective. | Une el imperfectivo con el perfectivo. :: говорить = сказать ;; брать = взять ;; прощать = простить ;; читать = прочитать :: Os dois primeiros pares usam outra raiz, o terceiro outro sufixo, o último um prefixo. | The first two pairs use another root, the third another suffix, the last a prefix. | Los dos primeros pares usan otra raíz, el tercero otro sufijo, el último un prefijo.
+
+# Verbos de movimento | Verbs of motion | Verbos de movimiento
+~ идти — ходить, нести — носить
+@ pres
+% MAT.11.28, JHN.5.8, PSA.22.2
+<pt
+O russo distingue ir a pé de ir de veículo ou montado. E distingue também uma ida só de um ir e vir.
+
+## Uma direção ou muitas
+
+{идти} é ir a pé numa direção, neste momento: {я иду домой} «estou indo para casa». {ходить} é andar, ir e voltar, ir com frequência: {я хожу в храм каждый день} «vou ao templo todos os dias». Os dois são imperfectivos.
+
+O mesmo contraste aparece em {ехать} e {ездить} «ir de veículo», {нести} e {носить} «levar na mão», {вести} e {водить} «conduzir».
+
+## Com prefixo
+
+Um prefixo diz para onde: {при-} chegada, {у-} partida, {в-} ou {во-} entrada, {вы-} saída. Com ele, a família de {идти} vira perfectiva e a de {ходить} dá o par imperfectivo: {прийти}, {приходить} «chegar, vir».
+
+## O passado
+
+{идти} faz {шёл}, {шла}, {шло}, {шли}. Com prefixo: {он пришёл} «ele veio», {она ушла} «ela foi embora», {они вошли} «eles entraram».
+>
+<en
+Russian tells going on foot from going by vehicle or on an animal. It also tells a single trip from going back and forth.
+
+## One direction or many
+
+{идти} is to go on foot in one direction, at this moment: {я иду домой} "I am going home". {ходить} is to walk about, go and come back, go often: {я хожу в храм каждый день} "I go to the temple every day". Both are imperfective.
+
+The same contrast appears in {ехать} and {ездить} "to go by vehicle", {нести} and {носить} "to carry", {вести} and {водить} "to lead".
+
+## With a prefix
+
+A prefix tells where to: {при-} arrival, {у-} departure, {в-} or {во-} entry, {вы-} exit. With it, the family of {идти} becomes perfective and that of {ходить} gives the imperfective partner: {прийти}, {приходить} "to arrive, come".
+
+## The past
+
+{идти} gives {шёл}, {шла}, {шло}, {шли}. With a prefix: {он пришёл} "he came", {она ушла} "she went away", {они вошли} "they went in".
+>
+<es
+El ruso distingue ir a pie de ir en vehículo o montado. Y distingue también una sola ida de un ir y venir.
+
+## Una dirección o muchas
+
+{идти} es ir a pie en una dirección, en este momento: {я иду домой} «estoy yendo a casa». {ходить} es andar, ir y volver, ir con frecuencia: {я хожу в храм каждый день} «voy al templo todos los días». Los dos son imperfectivos.
+
+El mismo contraste aparece en {ехать} y {ездить} «ir en vehículo», {нести} y {носить} «llevar en la mano», {вести} y {водить} «conducir».
+
+## Con prefijo
+
+Un prefijo dice hacia dónde: {при-} llegada, {у-} partida, {в-} o {во-} entrada, {вы-} salida. Con él, la familia de {идти} se vuelve perfectiva y la de {ходить} da el par imperfectivo: {прийти}, {приходить} «llegar, venir».
+
+## El pasado
+
+{идти} hace {шёл}, {шла}, {шло}, {шли}. Con prefijo: {он пришёл} «él vino», {она ушла} «ella se fue», {они вошли} «ellos entraron».
+>
+v ходить: andar; ir e voltar | to walk; to go regularly | andar; ir y volver
+v ехать: ir (de veículo, montado) | to go (by vehicle, on an animal) | ir (en vehículo, montado)
+v нести: levar na mão | to carry | llevar en la mano
+v вести: conduzir (numa direção) | to lead (in one direction) | conducir (en una dirección)
+v водить: conduzir (habitualmente) | to lead (habitually) | conducir (habitualmente)
+v прийти: vir, chegar | to come, arrive | venir, llegar
+v войти: entrar | to enter | entrar
+v выйти: sair | to go out | salir
+v домой: para casa | home(wards) | a casa
+v постель: leito, cama | bed, mat | lecho, cama
+r {идти}: a pé, numa direção. {ходить}: andar, ir e voltar, ir sempre. | {идти}: on foot, one direction. {ходить}: walking about, there and back, regularly. | {идти}: a pie, en una dirección. {ходить}: andar, ir y volver, ir con regularidad.
+r Prefixo + {идти}: perfectivo, com direção: {прийти}, {уйти}, {войти}, {выйти}. | Prefix + {идти}: perfective, with a direction: {прийти}, {уйти}, {войти}, {выйти}. | Prefijo + {идти}: perfectivo, con dirección: {прийти}, {уйти}, {войти}, {выйти}.
+r Passado de {идти}: {шёл}, {шла}, {шло}, {шли}. | Past of {идти}: {шёл}, {шла}, {шло}, {шли}. | Pasado de {идти}: {шёл}, {шла}, {шло}, {шли}.
+n Entrar em | Going into | Entrar en :: {войти} pede {в} com acusativo, porque é movimento: {войти в дом} «entrar na casa». A preposição repete a ideia do prefixo. | {войти} takes {в} with the accusative, because it is movement: {войти в дом} "to go into the house". The preposition repeats the idea of the prefix. | {войти} pide {в} con acusativo, porque es movimiento: {войти в дом} «entrar en la casa». La preposición repite la idea del prefijo.
+x Придите ко Мне все [MAT.11.28] :: Pridite ko Mne vse :: Vinde a mim todos. | Come to me, all of you. | Venid a mí todos.
+x встань, возьми постель твою и ходи [JHN.5.8] :: vstan’, voz’mi postel’ tvoyu i khodi :: Levanta-te, toma o teu leito e anda. | Get up, take your mat and walk. | Levántate, toma tu lecho y anda.
+x водит меня к водам тихим [PSA.22.2] :: vodit menya k vodam tikhim :: Conduz-me a águas tranquilas. | He leads me to quiet waters. | Me conduce a aguas tranquilas.
+t Uma direção e muitas | One direction and many | Una dirección y muchas
+h Uma direção | One direction | Una dirección || Muitas, hábito | Many, habit | Muchas, hábito || Sentido | Meaning | Sentido
+- идти || ходить || ir a pé | to go on foot | ir a pie
+- ехать || ездить || ir de veículo | to go by vehicle | ir en vehículo
+- нести || носить || levar na mão | to carry | llevar en la mano
+- вести || водить || conduzir | to lead | conducir
+? «Vou ao templo todos os dias (e volto)»: | "I go to the temple every day (and come back)": | «Voy al templo todos los días (y vuelvo)»: :: Я хожу в храм каждый день. ;; Я шёл в храм каждый день. ;; Я иду домой. :: Hábito de ir e voltar pede {ходить}. {шёл} é passado, e {домой} é «para casa». | A habit of going and coming back takes {ходить}. {шёл} is past, and {домой} is "home". | El hábito de ir y volver pide {ходить}. {шёл} es pasado, y {домой} es «a casa».
+_ Complete com {идти} no presente: «Они сейчас ___ домой» («Eles estão indo para casa agora»). | Fill in with {идти} in the present: "Они сейчас ___ домой" ("They are going home now"). | Completa con {идти} en presente: «Они сейчас ___ домой» («Ellos están yendo a casa ahora»). :: идут :: O final é o de {живут}. | The ending is that of {живут}. | El final es el de {живут}. :: {идти} é da primeira conjugação: {они идут}. | {идти} belongs to the first conjugation: {они идут}. | {идти} es de la primera conjugación: {они идут}.
+? O que diz o prefixo em {он вышел}? | What does the prefix say in {он вышел}? | ¿Qué dice el prefijo en {он вышел}? :: saída | exit | salida ;; chegada | arrival | llegada ;; entrada | entry | entrada :: {вы-} é o movimento de dentro para fora; {при-} é chegada e {во-} entrada. | {вы-} is movement from inside to outside; {при-} is arrival and {во-} entry. | {вы-} es el movimiento de dentro hacia fuera; {при-} es llegada y {во-} entrada.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: идти = ir a pé | to go on foot | ir a pie ;; ехать = ir de veículo | to go by vehicle | ir en vehículo ;; нести = levar na mão | to carry | llevar en la mano ;; вести = conduzir alguém | to lead someone | conducir a alguien :: O russo escolhe o verbo conforme o modo de se mover ou de levar. | Russian chooses the verb by the way of moving or carrying. | El ruso elige el verbo según la manera de moverse o de llevar.
+
+# O futuro e a partícula бы | The future and the particle бы | El futuro y la partícula бы
+~ буду читать, прочитаю, прочитал бы
+@ modo
+% PSA.22.1, JHN.14.3, JHN.11.21
+<pt
+O futuro tem duas formas, uma para cada aspecto. A hipótese se faz com uma partícula só.
+
+## Futuro imperfectivo
+
+É {быть} no futuro mais o infinitivo: {я буду читать} «vou ler, estarei lendo». As formas são {буду}, {будешь}, {будет}, {будем}, {будете}, {будут}. Sozinho, {буду} é «serei, estarei».
+
+## Futuro perfectivo
+
+O perfectivo usa os finais do presente: {я прочитаю} «lerei até o fim», {он скажет} «ele dirá». Não se combina com {буду}.
+
+## A partícula {бы}
+
+{бы} com o passado diz o que aconteceria: {он сказал бы} «ele diria», {я хотел бы} «eu gostaria». O verbo tem a forma do passado, mas a frase fala de uma hipótese, que pode ser passada, presente ou futura.
+
+## Se
+
+{если} com presente ou futuro é condição possível: {если он придёт, я скажу} «se ele vier, direi». {если бы} com passado é condição imaginada: {если бы он пришёл, я сказал бы} «se ele viesse, eu diria», ou «se ele tivesse vindo, eu teria dito». O contexto decide.
+>
+<en
+The future has two forms, one for each aspect. The hypothesis is made with a single particle.
+
+## Imperfective future
+
+It is {быть} in the future plus the infinitive: {я буду читать} "I will read, I will be reading". The forms are {буду}, {будешь}, {будет}, {будем}, {будете}, {будут}. Alone, {буду} is "I will be".
+
+## Perfective future
+
+The perfective uses the present endings: {я прочитаю} "I will read to the end", {он скажет} "he will say". It does not combine with {буду}.
+
+## The particle {бы}
+
+{бы} with the past says what would happen: {он сказал бы} "he would say", {я хотел бы} "I would like". The verb has the form of the past, but the sentence speaks of a hypothesis, which may be past, present or future.
+
+## If
+
+{если} with the present or future is a possible condition: {если он придёт, я скажу} "if he comes, I will tell". {если бы} with the past is an imagined condition: {если бы он пришёл, я сказал бы} "if he came, I would tell", or "if he had come, I would have told". The context decides.
+>
+<es
+El futuro tiene dos formas, una para cada aspecto. La hipótesis se hace con una sola partícula.
+
+## Futuro imperfectivo
+
+Es {быть} en futuro más el infinitivo: {я буду читать} «voy a leer, estaré leyendo». Las formas son {буду}, {будешь}, {будет}, {будем}, {будете}, {будут}. Solo, {буду} es «seré, estaré».
+
+## Futuro perfectivo
+
+El perfectivo usa los finales del presente: {я прочитаю} «leeré hasta el final», {он скажет} «él dirá». No se combina con {буду}.
+
+## La partícula {бы}
+
+{бы} con el pasado dice lo que ocurriría: {он сказал бы} «él diría», {я хотел бы} «me gustaría». El verbo tiene la forma del pasado, pero la frase habla de una hipótesis, que puede ser pasada, presente o futura.
+
+## Si
+
+{если} con presente o futuro es condición posible: {если он придёт, я скажу} «si viene, lo diré». {если бы} con pasado es condición imaginada: {если бы он пришёл, я сказал бы} «si viniera, lo diría», o «si hubiera venido, lo habría dicho». El contexto decide.
+>
+v бы: partícula da hipótese | particle of the hypothesis | partícula de la hipótesis
+v буду=быть: serei, estarei | I will be | seré, estaré
+v нуждаться: ter necessidade | to be in need | tener necesidad
+v умереть: morrer | to die | morir
+v ожить: voltar à vida | to come back to life | volver a la vida
+v опять: de novo | again | de nuevo
+v здесь: aqui | here | aquí
+v место: lugar | place | lugar
+v приготовить: preparar | to prepare | preparar
+v если бы: se (hipótese imaginada) | if (imagined) | si (hipótesis imaginada)
+r Imperfectivo: {буду} + infinitivo. Perfectivo: finais do presente. | Imperfective: {буду} + infinitive. Perfective: present endings. | Imperfectivo: {буду} + infinitivo. Perfectivo: finales del presente.
+r {бы} + passado: «faria, teria feito». | {бы} + past: "would do, would have done". | {бы} + pasado: «haría, habría hecho».
+r Condição possível: {если}. Condição imaginada: {если бы}. | Possible condition: {если}. Imagined condition: {если бы}. | Condición posible: {если}. Condición imaginada: {если бы}.
+n Futuro depois de {если} | Future after {если} | Futuro tras {если} :: Falando do que virá, o russo põe futuro também depois de {если} e {когда}: {когда он придёт} é «quando ele vier», literalmente «quando ele virá». | Speaking of what is to come, Russian puts the future also after {если} and {когда}: {когда он придёт} is "when he comes", literally "when he will come". | Al hablar de lo que vendrá, el ruso pone futuro también tras {если} y {когда}: {когда он придёт} es «cuando venga», literalmente «cuando vendrá».
+x я ни в чем не буду нуждаться [PSA.22.1] :: ya ni v chem ne budu nuzhdat’sya :: De nada terei necessidade. | I will be in need of nothing. | De nada tendré necesidad.
+x приду опять и возьму вас к Себе [JHN.14.3] :: pridu opyat’ i voz’mu vas k Sebe :: Virei outra vez e vos tomarei para mim. | I will come again and take you to myself. | Vendré otra vez y os tomaré conmigo.
+x если бы Ты был здесь, не умер бы брат мой [JHN.11.21] :: yesli bɨ Tɨ bɨl zdes’, ne umer bɨ brat moy :: Se estivesses aqui, meu irmão não teria morrido. | If you had been here, my brother would not have died. | Si hubieras estado aquí, mi hermano no habría muerto.
+t Os dois futuros | The two futures | Los dos futuros
+h Pessoa | Person | Persona || читать || прочитать || прийти
+- я || буду читать || прочитаю || приду
+- ты || будешь читать || прочитаешь || придёшь
+- он, она || будет читать || прочитает || придёт
+- мы || будем читать || прочитаем || придём
+- вы || будете читать || прочитаете || придёте
+- они || будут читать || прочитают || придут
+? «Direi» (uma vez, ato completo) é: | "I will say" (once, a complete act) is: | «Diré» (una vez, acto completo) es: :: я скажу ;; я буду сказать ;; я сказал :: {сказать} é perfectivo: o futuro usa os finais do presente, sem {буду}. | {сказать} is perfective: its future uses the present endings, without {буду}. | {сказать} es perfectivo: el futuro usa los finales del presente, sin {буду}.
+_ Complete com {быть} no futuro: «мы ___ читать» («nós vamos ler»). | Fill in with {быть} in the future: "мы ___ читать" ("we will read"). | Completa con {быть} en futuro: «мы ___ читать» («vamos a leer»). :: будем :: Mesmo final de {читаем}. | Same ending as {читаем}. | Mismo final que {читаем}. :: «Nós» termina em {-ем}: {будем}. | "We" ends in {-ем}: {будем}. | «Nosotros» termina en {-ем}: {будем}.
+? O que quer dizer {он сказал бы}? | What does {он сказал бы} mean? | ¿Qué quiere decir {он сказал бы}? :: ele diria | he would say | él diría ;; ele disse | he said | él dijo ;; ele dirá | he will say | él dirá :: {бы} tira a frase dos fatos e a leva para a hipótese. | {бы} takes the sentence out of facts and into hypothesis. | {бы} saca la frase de los hechos y la lleva a la hipótesis.
+& Ligue a forma ao sentido. | Match the form with its meaning. | Une la forma con su sentido. :: я читал = eu lia | I was reading | yo leía ;; я читаю = eu leio | I read | yo leo ;; я прочитаю = lerei até o fim | I will read to the end | leeré hasta el final ;; я прочитал бы = eu leria até o fim | I would read to the end | yo leería hasta el final :: O passado tem {-л}; o perfectivo com finais de presente é futuro; {бы} marca a hipótese. | The past has {-л}; the perfective with present endings is future; {бы} marks the hypothesis. | El pasado tiene {-л}; el perfectivo con finales de presente es futuro; {бы} marca la hipótesis.

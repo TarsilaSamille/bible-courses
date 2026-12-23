@@ -2,153 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 32,
-  title: T('Cardinal numerals'),
-  subtitle: T('uno–millón — counting in Spanish'),
-  section: T('Numerals'),
-  body: C(`## The basic series
+  title: T('The main sentence'),
+  subtitle: T('Dijo Dios; no vino, sino que; me gusta'),
+  section: T('Numbers and the sentence'),
+  bibleRef: ['JHN.3.3', 'MRK.10.45', '1JN.4.8'],
+  body: C(`A simple sentence has a conjugated verb and, often, a subject, the one it is about.
 
-{uno} 1 · {dos} 2 · {tres} 3 · {cuatro} 4 · {cinco} 5 · {seis} 6 · {siete} 7 · {ocho} 8 · {nueve} 9 · {diez} 10.
+## The order
 
-From 16 to 19 Spanish joins **ten + y + unit**: {dieciséis} 16 · {diecisiete} 17 · {dieciocho} 18 · {diecinueve} 19 (Portuguese splits: «dezasseis»).
+The most common is subject, verb, object: {Dios ama al mundo}. But the subject can come after the verb, especially with {venir}, {llegar} and in the speech lines of a story: {Vino una mujer} "a woman came", {Dijo Dios} "God said". The verb agrees with it in the same way.
 
-21 to 29: {veintiún} 21 · {veintidós} 22 · {veintitrés} 23 · {veinticuatro} 24 · {veinticinco} 25 · {veintiséis} 26 · {veintisiete} 27 · {veintiocho} 28 · {veintinueve} 29.
+## No subject in sight
 
-From 30 on, everything splits: {treinta y uno} 31 · {cuarenta y dos} 42 · {cincuenta} 100 — the {y} appears only **before the tens**, never between units.
+The verb ending is enough: {creo} "I believe". {hay} and weather verbs have no subject, where English needs "there" or "it": {hay luz}, {llueve} "it is raining".
 
-## Number apocopes
+## Asking
 
-• {uno} → {un} before a masculine noun: {un día} · {una mujer}.
-• {veintiuno} → {veintiún}: {veintiún años}.
-• {ciento} → {cien} **before a noun**, but {ciento} alone or before another numeral: {cien ovejas} · {ciento uno} · {ciento mil}.
-• {mil} is **invariable**: {mil personas}, never «miles personas».
-• {un millón} is a **noun** and pluralizes: {dos millones}.
+The words can be the same: {¿Viene Pedro?}, {¿Pedro viene?}. The mark {¿} announces the question.
 
-## Biblical formulas
+## pero and sino
 
-{doce apóstoles} · {setenta veces siete} (Matt 18:22) · {los tres días} (Matt 17:21) · {cuatro evangelios}.
+Both are "but". {pero} adds a contrast: {es pobre, pero alegre} "he is poor but cheerful". {sino} corrects what was denied: {no es pobre, sino rico} "he is not poor but rich". Before a conjugated verb, {sino que}: {no duerme, sino que ora}.
 
-Careful with the Portuguese sandwich: {de dieciséis a veinte años} "from sixteen to twenty years old".
+## Liking
 
-Ex.: {El segundo} is always followed by a noun: {el segundo día} "the second day".`),
+In {me gusta el pan} "I like bread", the subject is {el pan}: "bread pleases me". So the verb agrees with the thing: {me gustan los libros}.`),
   vocab: [
-    V('uno', 'uno', 'one'),
-    V('dieciséis', 'dieciséis', 'sixteen (joined!)'),
-    V('veintidós', 'veintidós', 'twenty-two (joined!)'),
-    V('treinta y uno', 'treinta y uno', 'thirty-one (split!)'),
-    V('cien', 'cien', 'hundred (apocope!)'),
-    V('mil', 'mil', 'thousand (invariable!)'),
-    V('millones', 'millón', 'millions (WITH plural!)'),
-    V('setenta veces siete', 'setenta', 'seventy times seven (Matt 18:22)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"mil" vs "millones"?'),
-    options: [
-      T('Both pluralize'),
-      T('"mil" invariable; "millón" is a noun (millones!)'),
-      T('The opposite'),
-      T('Error'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Write 32 in Spanish: treinta y ___'),
-      answer: 'dos',
-      hint: T('Rule §1: above 30, everything splits.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which form is CORRECT before a masculine noun?'),
-      options: [
-        T('{ciento hombres}'),
-        T('{cien hombres}'),
-        T('{ciento de hombres}'),
-        T('{cien de hombres}'),
-      ],
-      answer: 1,
-      hint: T('Rule §2: ciento → cien before a noun.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the number to its written form'),
-      pairs: [
-        { a: T('16'), b: T('{dieciséis}') },
-        { a: T('22'), b: T('{veintidós}') },
-        { a: T('100'), b: T('{cien} / {ciento}') },
-        { a: T('1000'), b: T('{mil}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('pero', 'pero', 'but'),
+    V('sino', 'sino', 'but rather'),
+    V('gustar', 'gustar', 'to please, to like'),
+    V('rico', 'rico', 'rich'),
+    V('solo', 'solo', 'alone; only'),
+    V('también', 'también', 'also'),
+    V('llover', 'llover', 'to rain'),
+    V('nacer', 'nacer', 'to be born'),
+    V('rescate', 'rescate', 'ransom'),
+    V('o', 'o', 'or'),
   ],
   rules: [
-    { n: '1', text: T('16–19 and 21–29 are written together; from 30 on, split with y.') },
-    {
-      n: '2',
-      text: T('Ciento becomes cien before a noun, and uno becomes un before a masculine noun.'),
-    },
-    {
-      n: '3',
-      text: T('Mil is invariable; millón is a noun and pluralizes: dos millones, dos mil.'),
-    },
-    {
-      n: '4',
-      text: T('The tens y disappears before one: treinta y uno, but never treinta y uno y.'),
-    },
+    { n: '1', text: T('The verb agrees with the subject, before or after it.') },
+    { n: '2', text: T('{no} … {sino}: corrects. {pero}: contrasts.') },
+    { n: '3', text: T('{me gusta} + singular; {me gustan} + plural.') },
   ],
   notes: [
-    {
-      label: T('One, one, one'),
-      text: T(
-        '{uno} becomes {un} before a masculine noun and {una} before a feminine one, dropping the {o}. The form {uno} survives alone or as a noun: {uno lo hizo}.',
-      ),
-    },
+    { label: T('y and o change'), text: T('Before the sound "ee", {y} becomes {e}: {padre e hijo} "father and son". Before the sound "o", {o} becomes {u}: {siete u ocho} "seven or eight".') },
   ],
   examples: [
-    { text: '{setenta veces siete}', gloss: T('Seventy times seven (Matt 18:22 — 77).') },
-    { text: '{doce apóstoles}', gloss: T('Twelve apostles (invariable number, no s!).') },
-    { text: '{veintiún años}', gloss: T('Twenty-one years (veintiún apocopated!).') },
-    { text: '{los tres días}', gloss: T('The three days (Matt 17:21).') },
+    { text: 'Respondió Jesús y le dijo', gloss: T('Jesus answered and said to him.') },
+    { text: 'no vino para ser servido, sino para servir', gloss: T('He did not come to be served, but to serve.') },
+    { text: 'porque Dios es amor', gloss: T('For God is love.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — From 1 to 31'),
-      head: [T('No.'), T('Spanish'), T('No.'), T('Spanish')],
-      rows: [
-        ['1', '{uno}', '16', '{dieciséis}'],
-        ['2', '{dos}', '17', '{diecisiete}'],
-        ['3', '{tres}', '18', '{dieciocho}'],
-        ['4', '{cuatro}', '19', '{diecinueve}'],
-        ['5', '{cinco}', '20', '{veinte}'],
-        ['6', '{seis}', '21', '{veintiuno}'],
-        ['7', '{siete}', '22', '{veintidós}'],
-        ['8', '{ocho}', '23', '{veintitrés}'],
-        ['9', '{nueve}', '24', '{veinticuatro}'],
-        ['10', '{diez}', '25', '{veinticinco}'],
-        ['11', '{once}', '26', '{veintiséis}'],
-        ['12', '{doce}', '27', '{veintisiete}'],
-        ['13', '{trece}', '28', '{veintiocho}'],
-        ['14', '{catorce}', '29', '{veintinueve}'],
-        ['15', '{quince}', '30', '{treinta}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Tens and large numbers'),
-      head: [T('Number'), T('Spanish'), T('Note')],
-      rows: [
-        ['20', '{veinte}', T('own stem')],
-        ['30', '{treinta}', '—'],
-        ['40', '{cuarenta}', '—'],
-        ['50', '{cincuenta}', '—'],
-        ['60', '{sesenta}', '—'],
-        ['70', '{setenta}', T('Matt 18:22')],
-        ['80', '{ochenta}', '—'],
-        ['90', '{noventa}', '—'],
-        ['100', '{cien} / {ciento}', T('apocope before a noun')],
-        ['1000', '{mil}', T('invariable')],
-        ['1000000', '{un millón}', T('noun (plural: millones)')],
-      ],
-    },
+    { caption: T('pero or sino'), head: [T('Form'), T('What it does'), T('Example')], rows: [['pero', T('adds a contrast'), 'Es joven, pero fuerte'], ['sino', T('replaces one idea with another'), 'No es joven, sino viejo'], ['sino que', T('the same, with a verb'), 'No canta, sino que llora']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Fill in: {No es lunes, ___ martes}.'), options: [T('pero'), T('y'), T('sino')], answer: 2, explanation: T('One day is denied and the right one takes its place: that is the job of {sino}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with {gustar}, present: "Me ___ los libros".'), answer: 'gustan', hint: T('The subject comes after.'), explanation: T('What pleases is the subject, and {los libros} is plural.') },
+    { kind: 'choose', prompt: T('In {Vino una mujer de Samaria}, what is the subject?'), options: [T('there is no subject'), T('Samaria'), T('una mujer de Samaria')], answer: 2, explanation: T('The subject is the one who came, even though it appears after the verb.') },
+    { kind: 'match', prompt: T('Match the verb with its subject.'), pairs: [{ a: 'Vino', b: 'una mujer' }, { a: 'Vinieron', b: 'dos mujeres' }, { a: 'Vine', b: 'yo' }, { a: 'Vinimos', b: 'nosotros' }], answer: [0, 1, 2, 3], explanation: T('The verb agrees with the subject even when it comes first.') },
   ],
 };

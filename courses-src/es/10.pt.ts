@@ -2,124 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('Os advérbios'),
-  subtitle: T('-mente, muy/mucho, bien/mal'),
-  section: T('Adjetivos e advérbios'),
-  body: C(`## Advérbios em {-mente}
+  title: T('O presente'),
+  subtitle: T('amo, creo, vivo'),
+  section: T('Os verbos'),
+  bibleRef: ['JHN.11.26', 'MAT.6.12', '1JN.4.7'],
+  body: C(`Os verbos espanhóis se dividem em três famílias, pelo final do infinitivo, que é a forma do dicionário: {-ar}, {-er}, {-ir}. Tira-se esse final e põe-se o da pessoa.
 
-Muitos advérbios se formam do **feminino** do adjetivo + {-mente}: {claro} → {claramente} · {rápido} → {rápidamente} · {triste} → {tristemente} · {fiel} → {fielmente} «fielmente».
+## Os finais
 
-A pronúncia conserva **duas sílabas tônicas**: {CLARAmente} — o acento do adjetivo permanece, e {mente} leva a sua. Por isso, no texto bíblico, quando a sílaba tônica de {claramente} cai na antepenúltima, a palavra tem duas: {claramente}.
+«Eu» termina em {-o} nas três: {amo} «amo», {creo} «creio», {vivo} «vivo». «Tu» termina em {-s}: {amas}, {crees}, {vives}. «Eles» termina em {-n}: {aman}, {creen}, {viven}. As famílias {-er} e {-ir} só se separam em «nós» e «vós»: {creemos}, {vivimos}; {creéis}, {vivís}.
 
-Os poucos advérbios curtos são **irregulares**: {bien} «bem» · {mal} «mal» · {mucho} · {poco} · {bastante} · {demasiado} — nenhum deles recebe {-mente}.
+## O pronome é opcional
 
-## {muy} × {mucho}
+O final já diz quem age. {yo} e {tú} aparecem para dar destaque ou contraste: {yo creo} «eu, sim, creio».
 
-• {muy} + adjetivo ou advérbio: {muy bueno} «muito bom» · {muy lejos} «muito longe» · {muy difícil}.
-• {mucho} sozinho (verbo {ser}/{estar}) ou + substantivo: {mucho amor} «muito amor» · {muchas gracias} «muito obrigado» · {Es mucho} «é muito».
+## O que ele expressa
 
-{mucho} com verbo de ação é errado: diz-se {Trabaja mucho}, nunca «*Trabaja muy».
+O que se faz sempre, {ama a Dios} «ama a Deus»; o que acontece agora, {¿lloras?} «choras?»; e às vezes o futuro próximo: {mañana canto} «amanhã canto».
 
-## Advérbios essenciais
+## Negar
 
-• {bien} «bem» × {mal} «mal»: {Lo hizo bien} «fiz bem».
-• {así} «assim»: {Así sea} «assim seja» (amém!).
-• {siempre} «sempre» · {nunca} «nunca» · {jamás} «jamais» (mais forte) · {a veces} «às vezes» · {a menudo} «amiúde» · {casi nunca} «quase nunca».
-• {ya} «já» × {todavía no} «ainda não».
-• {más} «mais» (também substantivo: {el más} «o mais»).
-• {bastante} «bastante» — funciona como advérbio e como adjetivo.
-
-## Advérbios shorts que surprised
-
-Assim como em português, o advérbio de negação {no} precede o verbo na negação oracional ({No lo sé} «Não sei») e {tampoco} acrescenta negação.
-
-Ex.: {Orad sin cesar} «orai sem cessar» (1Ts 5:17 — {sin} + infinitivo!).`),
+Basta pôr {no} antes do verbo: {no creo} «não creio».`),
   vocab: [
-    V('claramente', 'claro', 'claramente (-mente!)'),
-    V('muy bueno', 'bueno', 'muito bom (muy!)'),
-    V('mucho amor', 'amor', 'muito amor (mucho!)'),
-    V('Así sea', 'así', 'assim seja (amém!)'),
-    V('siempre', 'siempre', 'sempre'),
-    V('trabaja mucho', 'trabajar', 'trabalha muito (nunca muy!)'),
-    V('sin cesar', 'cesar', 'sem cessar (1Ts 5:17)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"muy" × "mucho"?'),
-    options: [
-      T('Iguais'),
-      T('muy + adjetivo ("muy bueno"); mucho sozinho/substantivo ("mucho amor")'),
-      T('O contrário'),
-      T('Erro'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Forme o advérbio de "triste": ___ (tristemente)'),
-      answer: 'tristemente',
-      hint: T('Feminino do adjetivo + -mente.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase está correta?'),
-      options: [T('Trabaja muy'), T('Trabaja mucho'), T('Es mucho bueno'), T('Muy trabaja')],
-      answer: 1,
-      hint: T('Regra §2: muito + verbo de ação = mucho.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Qual advérbio irregular significa "muito pouco"? (pouco + advérbio)'),
-      answer: 'poco',
-      hint: T('Irregular em -mente: poco, bien, mal, mucho.'),
-    },
+    V('amar', 'amar', 'amar'),
+    V('creer', 'creer', 'crer'),
+    V('vivir', 'vivir', 'viver'),
+    V('hablar', 'hablar', 'falar'),
+    V('comer', 'comer', 'comer'),
+    V('escribir', 'escribir', 'escrever'),
+    V('llorar', 'llorar', 'chorar'),
+    V('leer', 'leer', 'ler'),
+    V('perdonar', 'perdonar', 'perdoar'),
+    V('deuda', 'deuda', 'dívida'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Advérbios em -mente vêm do feminino e guardam DOIS acentos falados: CLARAmente.'),
-    },
-    { n: '2', text: T('muy + adjetivo (muy bueno); mucho sozinho ou + substantivo (mucho amor).') },
-    { n: '3', text: T('mucho, poco, bien, mal, bastante, demasiado nunca recebem -mente.') },
+    { n: '1', text: T('«Eu» em {-o}, «tu» em {-s}, «nós» em {-mos}, «eles» em {-n}.') },
+    { n: '2', text: T('{-ar} mantém {a}; {-er} e {-ir} usam {e} em «tu, ele, eles».') },
+    { n: '3', text: T('A negação é {no} antes do verbo.') },
   ],
   notes: [
-    {
-      label: T('O advérbio é invariável'),
-      text: T(
-        'Advérbios não variam em gênero nem número: {mujeres felices} fica igual. A flexão que você vê em {la feliz} é do substantivo, nunca do advérbio.',
-      ),
-    },
+    { label: T('vosotros e ustedes'), text: T('{vosotros amáis} «vós amais» é usado na Espanha e na Reina-Valera 1960. Na América se diz {ustedes aman} «vocês amam», com a forma de «eles».') },
   ],
   examples: [
-    { text: '{claramente}', gloss: T('Claramente (duas sílabas tônicas!).') },
-    { text: '{mucho amor}', gloss: T('Muito amor.') },
-    { text: '{Así sea}', gloss: T('Assim seja (amém!).') },
-    { text: '{sin cesar}', gloss: T('Sem cessar (1Ts 5:17).') },
+    { text: '¿Crees esto?', gloss: T('Crês isto?') },
+    { text: 'como también nosotros perdonamos a nuestros deudores', gloss: T('Como também nós perdoamos aos nossos devedores') },
+    { text: 'Todo aquel que ama, es nacido de Dios', gloss: T('Todo aquele que ama é nascido de Deus.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Advérbios irregulares'),
-      head: [T('Adjetivo'), T('Advérbio regular'), T('Advérbio irregular')],
-      rows: [
-        ['{claro}', '{claramente}', '—'],
-        ['{bueno}', '{buenamente}', '{bien}'],
-        ['{malo}', '{malamente}', '{mal}'],
-        ['{mucho}', '—', '{mucho}'],
-        ['{poco}', '—', '{poco}'],
-        ['{bastante}', '—', '{bastante}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — muy × mucho'),
-      head: [T('Palavra'), T('Usa com'), T('Exemplo')],
-      rows: [
-        ['{muy}', 'adjetivo / advérbio', '{muy bueno}'],
-        ['{muy}', 'substantivo (ERRO)', '{muy amor}'],
-        ['{mucho}', 'sozinho (ser/estar)', '{Es mucho}'],
-        ['{mucho}', 'substantivo', '{mucho amor}'],
-        ['{mucho}', 'verbo de ação', '{Trabaja mucho}'],
-      ],
-    },
+    { caption: T('O presente regular'), head: [T('Pessoa'), 'amar', 'creer', 'vivir'], rows: [['yo', 'amo', 'creo', 'vivo'], ['tú', 'amas', 'crees', 'vives'], ['él, ella, usted', 'ama', 'cree', 'vive'], ['nosotros', 'amamos', 'creemos', 'vivimos'], ['vosotros', 'amáis', 'creéis', 'vivís'], ['ellos, ustedes', 'aman', 'creen', 'viven']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Nós escrevemos» ({escribir}) é:'), options: [T('escribemos'), T('escribimos'), T('escriben')], answer: 1, explanation: T('Os verbos em {-ir} fazem «nós» em {-imos}. {-emos} é dos verbos em {-er}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Ellos ___ en Dios» ({creer}, presente).'), answer: 'creen', hint: T('Terceira pessoa do plural.'), explanation: T('«Eles» termina em {-n}: {cre-} + {-en}.') },
+    { kind: 'choose', prompt: T('Quem age em {hablas}?'), options: [T('yo'), T('tú'), T('ellos')], answer: 1, explanation: T('O {-s} final é a marca de {tú}.') },
+    { kind: 'match', prompt: T('Ligue o verbo à pessoa.'), pairs: [{ a: 'vivo', b: 'yo' }, { a: 'vivimos', b: 'nosotros' }, { a: 'vivís', b: 'vosotros' }, { a: 'viven', b: 'ellos' }], answer: [0, 1, 2, 3], explanation: T('O final do verbo basta para reconhecer a pessoa.') },
   ],
 };

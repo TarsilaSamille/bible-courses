@@ -2,91 +2,55 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
-  title: T('Pasado: aoristo'),
-  subtitle: T('μίλησα, έφαγα, πήγα'),
+  title: T('Verbos en -άω y -ώ y verbos cortos'),
+  subtitle: T('αγαπάω, μπορώ, λέω'),
   section: T('El verbo'),
-  body: C(`## El aoristo es el tiempo por defecto del pasado
+  bibleRef: ['JHN.21.15'],
+  body: C(`No todos los verbos siguen a {γράφω}. Cuando la fuerza cae en el final, los finales cambian un poco.
 
-Si una frase griega antigua está en pasado y no sabes en qué tiempo, es casi con seguridad un aoristo. Es el tiempo «neutro»: no lleva aspecto propio y cubre lo que pasó una vez, lo que pasó muchas veces y lo que empezó. Solo el contexto decide cuál.
+## Tipo αγαπάω
 
-El aoristo activo sigue el tema del presente: μιλώ → **μίλησα**, μίλησες, μίλησε, μιλήσαμε, μιλήσατε, μίλησαν. Fíjate en el -σα añadido en el singular. El acento puede desplazarse (λέω → είπα, de ἄλλω), pero la forma se reconoce por el tema y las terminaciones.
+{αγαπάω} (aghapáo) «amo», {αγαπάς} (aghapás), {αγαπάει} (aghapái), {αγαπάμε} (aghapáme), {αγαπάτε} (aghapáte), {αγαπούν} (aghapún). Hay formas más cortas, también comunes: {αγαπώ} (aghapó) para «yo» y {αγαπά} (aghapá) para «él». Así va {μιλάω} (miláo) «hablo».
 
-## Los irregulares son un conjunto fijo
+## Tipo μπορώ
 
-Un puñado de verbos cambia el tema entero: τρώω → **έφαγα**, πάω → **πήγα**, βλέπω → **είδα**, λέω → **είπα**, παίρνω → **πήρα**, βρίσκω → **βρήκα**. Son los verbos que se aprenden de memoria porque la forma no sale del presente. λέω es el caso curioso: sigue irregular en el presente (λέω, λες, λέει) y irregular en el aoristo (είπα), y es el más común de todo el Nuevo Testamento.
+{μπορώ} (boró) «puedo», {μπορείς} (borís), {μπορεί} (borí), {μπορούμε} (borúme), {μπορείτε} (boríte), {μπορούν} (borún). Así va {ζω} (zo) «vivo»: {ζεις}, {ζει}, {ζούμε}, {ζείτε}, {ζουν}.
 
-## Aoristo, imperfecto y la textura que se pierde
+## Verbos cortos
 
-El **imperfecto** (lección 9) es el otro lado: acción en curso, costumbre, o acción pasada con idea de duración. **ἐλάλουν** «hablaba» junto a **εἶπα** «dijo» es la distinción más útil de la lengua. Un versículo con los dos te da al narrador en acción: lo que se dijo (aoristo) y lo que pasaba alrededor (imperfecto).
-
-## θa y el futuro
-
-θα más una forma verbal forma el futuro, y no se combina con να: θα μιλήσω «hablaré», no θα να μιλήσω. Pero en el habla, θα μιλήσω puede significar «hablaré» o «puedo hablar», según el contexto: la misma ambigüedad que tiene el español en «va a hacer» o «va a llover».
-
-## Criterio de lectura
-
-Cada vez que un verbo esté en aoristo, pregunta: ¿el texto cuenta un hecho, una costumbre o un comienzo? La forma no lo dice; la situación sí. Y si aparece λέω, casi siempre es είπα: el irregular más común del Nuevo Testamento.`),
+Cuatro verbos muy usados acortan varios finales: {λέω} (léo) «digo», {πάω} (páo) «voy», {τρώω} (tróo) «como», {ακούω} (akúo) «oigo». «Dices» es {λες} (les), «decimos» es {λέμε} (léme), «dicen» es {λένε} (léne). «Vamos» es {πάμε} (páme), que también sirve de invitación.`),
   vocab: [
-    V('μίλησα', 'μιλώ', 'hablé'),
-    V('μίλησε', 'μιλώ', 'habló'),
-    V('μιλήσαμε', 'μιλώ', 'hablamos'),
-    V('μίλησαν', 'μιλώ', 'hablaron'),
-    V('έφαγα', 'τρώω', 'comí'),
-    V('πήγα', 'πάω', 'fui'),
-    V('είδα', 'βλέπω', 'vi'),
-    V('είπα', 'λέω', 'dije'),
-    V('θα', 'θα', 'partícula de futuro'),
-    V('μίλησες', 'μιλώ', 'hablaste'),
-    V('μιλήσατε', 'μιλώ', 'hablasteis'),
-    V('πάω', 'πάω', 'voy'),
-    V('λέω', 'λέω', 'digo'),
-    V('να', 'να', 'que (subjuntivo)'),
-  ],
-  exercise: { kind: 'fill', prompt: T('βλέπω → vi'), answer: 'είδα', hint: T('Aoristo irregular') },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('«Nosotros hablamos ayer»'),
-      options: [T('μιλήσαμε'), T('μιλάμε'), T('μιλάτε'), T('μίλησαν')],
-      answer: 0,
-    },
-    { kind: 'fill', prompt: T('εγώ ___ a mi amigo'), answer: 'είδα', hint: T('βλέπω → aoristo') },
-    {
-      kind: 'match',
-      prompt: T('Relacionar presente y aoristo'),
-      pairs: [
-        { a: 'τρώω', b: 'έφαγα' },
-        { a: 'πάω', b: 'πήγα' },
-        { a: 'λέω', b: 'είπα' },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
+    V('αγαπάω', 'αγαπάω', 'amar (aghapáo)'),
+    V('μιλάω', 'μιλάω', 'hablar (miláo)'),
+    V('ρωτάω', 'ρωτάω', 'preguntar (rotáo)'),
+    V('μπορώ', 'μπορώ', 'poder (boró)'),
+    V('ζω', 'ζω', 'vivir (zo)'),
+    V('λέω', 'λέω', 'decir (léo)'),
+    V('πάω', 'πάω', 'ir (páo)'),
+    V('τρώω', 'τρώω', 'comer (tróo)'),
+    V('ακούω', 'ακούω', 'oír (akúo)'),
+    V('ναι', 'ναι', 'sí (ne)'),
   ],
   rules: [
-    { n: '§1', text: T('El aoristo no exige idea de duración.') },
-    { n: '§2', text: T('La negación mantiene δεν: δεν μίλησα.') },
+    { n: '1', text: T('Tipo {αγαπάω}: {-άω}, {-άς}, {-άει}, {-άμε}, {-άτε}, {-ούν}.') },
+    { n: '2', text: T('Tipo {μπορώ}: {-ώ}, {-είς}, {-εί}, {-ούμε}, {-είτε}, {-ούν}.') },
+    { n: '3', text: T('Verbos cortos: {λέω}, {λες}, {λέει}, {λέμε}, {λέτε}, {λένε}.') },
   ],
   notes: [
-    {
-      label: T('Demótico × koiné'),
-      text: T(
-        'είπα, έφαγα y πήγα pertenecen al pasado demótico; εἶπεν, ἔφαγεν y ἐπῆλθεν son formas del sistema koiné.',
-      ),
-    },
+    { label: T('Un sí que parece no'), text: T('{ναι} (ne) es «sí», aunque el sonido recuerde una negación en otras lenguas. «No», como respuesta, es {όχι} (ókhi).') },
   ],
   examples: [
-    { text: 'χθες μίλησα μαζί σου', gloss: T('ayer hablé contigo') },
-    { text: 'δεν είπα τίποτα', gloss: T('no dije nada') },
+    { text: 'Ο Θεός αγαπάει τα παιδιά.', translit: 'o theós aghapái ta pedhyá', gloss: T('Dios ama a los niños.') },
+    { text: 'Τι λέει το βιβλίο;', translit: 'ti léi to vivlío', gloss: T('¿Qué dice el libro?') },
+    { text: 'Σίμων Ἰωάννου, ἀγαπᾷς με', translit: 'símon ioánu, aghapás me', gloss: T('Griego antiguo: Simón, hijo de Juan, ¿me amas? Hoy el «me» va delante: με αγαπάς;') },
   ],
   tables: [
-    {
-      caption: T('Aoristo regular'),
-      head: ['Pronome', 'Singular', 'Plural'],
-      rows: [
-        ['1ª', 'μίλησα', 'μιλήσαμε'],
-        ['2ª', 'μίλησες', 'μιλήσατε'],
-        ['3ª', 'μίλησε', 'μίλησαν'],
-      ],
-    },
+    { caption: T('Cuatro modelos'), head: [T('Persona'), 'αγαπάω', 'μπορώ', 'πάω', 'τρώω'], rows: [['εγώ', 'αγαπάω', 'μπορώ', 'πάω', 'τρώω'], ['εσύ', 'αγαπάς', 'μπορείς', 'πας', 'τρως'], [T('él, ella'), 'αγαπάει', 'μπορεί', 'πάει', 'τρώει'], ['εμείς', 'αγαπάμε', 'μπορούμε', 'πάμε', 'τρώμε'], ['εσείς', 'αγαπάτε', 'μπορείτε', 'πάτε', 'τρώτε'], [T('ellos, ellas'), 'αγαπούν', 'μπορούν', 'πάνε', 'τρώνε']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Tú puedes» es:'), options: [T('μπορείς'), T('μπορεί'), T('μπορείτε')], answer: 0, explanation: T('{-είς} es el final de «tú» en los verbos como {μπορώ}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con {μιλάω}: «Εμείς ___ τώρα» («nosotros hablamos ahora»).'), answer: ['μιλάμε', 'μιλούμε'], hint: T('Sigue a {αγαπάω}.'), explanation: T('En los verbos en {-άω}, «nosotros» termina en {-άμε}.') },
+    { kind: 'choose', prompt: T('{Τι λένε;} quiere decir:'), options: [T('¿Qué dicen?'), T('¿Qué dices?'), T('¿Qué decimos?')], answer: 0, explanation: T('{λένε} es «dicen»; «dices» es {λες} y «decimos» es {λέμε}.') },
+    { kind: 'match', prompt: T('Une la forma con la persona.'), pairs: [{ a: 'τρώω', b: 'εγώ' }, { a: 'πας', b: 'εσύ' }, { a: 'ζούμε', b: 'εμείς' }, { a: 'μπορείτε', b: 'εσείς' }], answer: [0, 1, 2, 3], explanation: T('También en los verbos cortos ayuda la consonante del final: s para «tú», m para «nosotros», t para «vosotros».') },
   ],
 };

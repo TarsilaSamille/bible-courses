@@ -2,126 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 17,
-  title: T('El imperfecto'),
-  subtitle: T('hablaba — escenario, hábito, descripción'),
+  title: T('El futuro y el condicional'),
+  subtitle: T('faltará, vendré, daría'),
   section: T('Los verbos'),
-  body: C(`## El escenario
+  bibleRef: ['PSA.23.1', 'MAT.22.39', 'JHN.4.10'],
+  body: C(`Los dos tiempos usan el infinitivo entero como base, para las tres familias.
 
-El imperfecto describe el **fondo**: estado, hábito, descripción, acción en curso que sirve de telón para un evento. Solo hay tres terminaciones: {-aba} para {-ar}, {-ía} para {-er} e {-ir}.
+## El futuro
 
-{hablaba}, {hablabas}, {hablaba}, {hablábamos}, {hablabais}, {hablaban} · {comía} · {vivía}.
+Infinitivo + {-é}, {-ás}, {-á}, {-emos}, {-éis}, {-án}: {hablaré}, {creerás}, {vivirán}. Solo «nosotros» va sin tilde: {hablaremos}.
 
-## Solo tres irregulares
+## El condicional
 
-{ser} → {era} · {ir} → {iba} · {ver} → {veía}. Todo lo demás es regular.
+Infinitivo + {-ía}, {-ías}, {-ía}, {-íamos}, {-íais}, {-ían}: {hablaría}.
 
-## Cuatro usos
+## Las bases que cambian
 
-1. **Descripción**: {Era ciego} «era ciego» (Jn 9.25) — el estado previo.
-2. **Hábito**: {Orábamos juntos} «orábamos juntos» — acción repetida en el pasado.
-3. **Acción en curso (fondo)**: {Mientras oraba, vino} «mientras oraba, vino» — el pretérito {vino} es el evento que corta la escena.
-4. **Atmósfera**: {era de noche} «era de noche» (Jn 13.30).
+Son las mismas en los dos tiempos: {tendré}, {vendré}, {pondré}, {saldré}, {podré}, {sabré}, {haré}, {diré}, {querré}, {habrá}.
 
-## El par que revela el sentido
+## Para qué sirven
 
-{Mientras oraba, vino} — el imperfecto pone a Adán orando en el centro, y el pretérito anuncia la llegada. El mismo contraste explica {Leyó mientras escribía} «leyó mientras escribía»: los dos verbos occuren en la misma escena, pero el foco lo lleva {vino}.
+El futuro anuncia, promete y, en la ley bíblica, manda: {amarás}. También expresa una suposición sobre el presente: {¿quién será?}. El condicional dice lo que ocurriría: {te daría agua}. Sirve además para pedir algo con cortesía.
 
-## Progresiva pasada
+## El pronombre
 
-{estar} en imperfecto + gerundio: {estaba orando} «estaba orando» · {estaban durmiendo} «estaban durmiendo».
-
-## Europa × América
-
-El imperfecto es idéntico en ambos mundos. Lo que cambia es la **prosodia**: el español de América suele bajar el volumen en las enumeraciones, mientras España mantiene un ritmo más uniforme en la lectura bíblica pública.`),
+Con estos tiempos el pronombre va delante del verbo: {te daré}. En la conversación, el futuro se sustituye a menudo por {ir a} + infinitivo.`),
   vocab: [
-    V('hablaba', 'hablar', 'hablaba'),
-    V('era', 'ser', 'era (¡irregular!)'),
-    V('iba', 'ir', 'iba (¡irregular!)'),
-    V('veía', 'ver', 'veía (¡irregular!)'),
-    V('mientras', 'mientras', 'mientras'),
-    V('estaba orando', 'orar', 'estaba orando'),
-    V('era de noche', 'noche', 'era de noche (Jn 13.30)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuáles son los 3 irregulares del imperfecto?'),
-    options: [
-      T('ser, ir, ver (era, iba, veía)'),
-      T('ser, estar, haber'),
-      T('dar, ver, saber'),
-      T('Ninguno (todo regular)'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Imperfecto de «ir» (3.ª persona): ___ (iba)'),
-      answer: 'iba',
-      hint: T('Regla §2: solo tres irregulares.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «Mientras oraba, vino», ¿qué verbo es el EVENTO?'),
-      options: [T('{oraba} (imperfecto)'), T('{vino} (pretérito)'), T('{mientras}'), T('Los dos')],
-      answer: 1,
-      hint: T('Regla §3: el pretérito corta la escena.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el uso con el ejemplo'),
-      pairs: [
-        { a: T('descripción'), b: T('{Era ciego}') },
-        { a: T('hábito'), b: T('{Orábamos juntos}') },
-        { a: T('progresiva'), b: T('{estaba orando}') },
-        { a: T('atmósfera'), b: T('{era de noche}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('faltar', 'faltar', 'no haber lo necesario'),
+    V('prójimo', 'prójimo', 'cualquier otra persona'),
+    V('mismo', 'mismo', 'igual, no otro'),
+    V('preparar', 'preparar', 'dejar listo'),
+    V('resucitar', 'resucitar', 'volver a la vida'),
+    V('mañana', 'mañana', 'en el día siguiente a hoy'),
+    V('quién', 'quién', 'qué persona'),
+    V('responder', 'responder', 'contestar'),
+    V('ley', 'ley', 'norma que obliga'),
+    V('reino', 'reino', 'territorio de un rey'),
   ],
   rules: [
-    { n: '1', text: T('Solo tres terminaciones: -aba, -ía.') },
-    { n: '2', text: T('Solo tres irregulares: ser→era, ir→iba, ver→veía.') },
-    { n: '3', text: T('Imperfecto = fondo, pretérito = evento: Mientras oraba, vino.') },
-    { n: '4', text: T('Estar en imperfecto + gerundio = progresiva pasada: estaba orando.') },
+    { n: '1', text: T('Infinitivo + {-é}, {-ás}, {-á}, {-emos}, {-éis}, {-án}.') },
+    { n: '2', text: T('Infinitivo + {-ía}, {-ías}, {-ía}, {-íamos}, {-íais}, {-ían}.') },
+    { n: '3', text: T('Misma base en los dos: {tendré}, {tendría}; {haré}, {haría}.') },
   ],
   notes: [
-    {
-      label: T('El imperfecto en tres funciones'),
-      text: T(
-        'El mismo tiempo pinta escenario, hábito y estado. {Llovía} puede ser «llovía» (lluvia en curso) o «llovía» (costumbraba llover): lo que cambia es el entorno, no la forma.',
-      ),
-    },
+    { label: T('El futuro que manda'), text: T('En los mandamientos el futuro es una orden: {No matarás}. La forma es de futuro, la fuerza es de ley.') },
   ],
   examples: [
-    {
-      text: '{Mientras oraba, vino}',
-      gloss: T('Mientras oraba, vino (Gn 3.9 — fondo frente a evento).'),
-    },
-    { text: '{era de noche}', gloss: T('Era de noche (Jn 13.30 — atmósfera).') },
-    { text: '{estaba orando}', gloss: T('Estaba orando (progresiva pasada).') },
+    { text: 'nada me faltará', gloss: T('Tendré todo lo que necesito.') },
+    { text: 'Amarás a tu prójimo como a ti mismo.', gloss: T('Quiere a los demás tanto como te quieres tú.') },
+    { text: 'tú le pedirías, y él te daría agua viva', gloss: T('Le rogarías, y recibirías de él un agua que da vida.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Imperfecto × pretérito'),
-      head: [T('Pretérito (evento)'), T('Imperfecto (fondo)'), T('Significado')],
-      rows: [
-        ['{Vino}', '{oraba}', T('vino mientras oraba')],
-        ['{Leyó}', '{escribía}', T('leyó mientras escribía')],
-        ['{Habló}', '{era niño}', T('habló (era niño)')],
-        ['{Murió}', '{vivía en Galilea}', T('murió (vivía en Galilea)')],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Imperfecto: usos y ejemplos'),
-      head: [T('Uso'), T('Ejemplo'), T('Referencia')],
-      rows: [
-        ['descrição', '{Era ciego}', 'Jo 9.25'],
-        ['hábito', '{Orábamos juntos}', '1 Ts 5.17'],
-        ['fundo em curso', '{Mientras oraba, vino}', 'Gn 3.9'],
-        ['atmosfera', '{era de noche}', 'Jn 13.30'],
-        ['idade', '{Jesús tenía treinta años}', 'Lc 3.23'],
-      ],
-    },
+    { caption: T('Futuro y condicional'), head: [T('Persona'), 'amar', 'tener', T('amar (condicional)')], rows: [['yo', 'amaré', 'tendré', 'amaría'], ['tú', 'amarás', 'tendrás', 'amarías'], ['él, ella, usted', 'amará', 'tendrá', 'amaría'], ['nosotros', 'amaremos', 'tendremos', 'amaríamos'], ['vosotros', 'amaréis', 'tendréis', 'amaríais'], ['ellos, ustedes', 'amarán', 'tendrán', 'amarían']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cuál es el futuro de {yo} de {venir}?'), options: [T('veniré'), T('vendría'), T('vendré')], answer: 2, explanation: T('La base de {venir} es {vendr-}. {vendría} es el condicional.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Ellos ___ en paz» ({vivir}, futuro).'), answer: 'vivirán', hint: T('Infinitivo entero y el final de «ellos».'), explanation: T('El futuro de «ellos» es {-án}, con tilde.') },
+    { kind: 'choose', prompt: T('{Te daría agua} indica:'), options: [T('algo que ocurrirá con seguridad'), T('algo que ocurrió ayer'), T('algo que ocurriría con una condición')], answer: 2, explanation: T('{-ía} sobre el infinitivo es el condicional: depende de una condición.') },
+    { kind: 'match', prompt: T('Une el infinitivo con su futuro.'), pairs: [{ a: 'poder', b: 'podré' }, { a: 'hacer', b: 'haré' }, { a: 'decir', b: 'diré' }, { a: 'salir', b: 'saldré' }], answer: [0, 1, 2, 3], explanation: T('Los finales son regulares; solo la base se acorta o gana {d}.') },
   ],
 };

@@ -2,132 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  title: T('Comparative and superlative'),
-  subtitle: T('más/menos — el más… (relative!)'),
+  title: T('Adverbs'),
+  subtitle: T('ciertamente, muy bien, todavía no, ya'),
   section: T('Adjectives and adverbs'),
-  body: C(`## Comparative of inequality
+  bibleRef: ['PSA.23.6', '1CO.13.12', 'LUK.23.43', 'JHN.20.17'],
+  body: C(`An adverb tells how, how much or when. It does not change for gender or number.
 
-Formed with {más} or {menos} + adjective, and the adjective does **not** change: {más grande} "bigger" · {menos claro} "less clear" · {más difícil} "more difficult". For equality, {tan} … {como}: {tan bueno como} "as good as".
+## With -mente
 
-Unlike English, Spanish cannot start a sentence with {más}: write {Más vale}, never "*Más vale"! And with very different terms you need {que} or {de lo que}: {Es más alto de lo que era} "he is taller than he was".
+Add {-mente}, like English "-ly", to the feminine of the adjective: {clara}, {claramente} "clearly"; {cierta}, {ciertamente} "certainly". If the adjective has an accent, it keeps it: {fácil}, {fácilmente} "easily".
 
-## {que} or {como}?
+## bien and mal
 
-• {que} = **comparison**, renders "than": {mayor que} "bigger than" · {mejor que} "better than".
-• {como} = **equality**: {es como tú} "he is like you".
+{bueno} "good" and {malo} "bad" are adjectives; {bien} "well" and {mal} "badly" are adverbs: {el pan es bueno}, {canta bien} "he sings well".
 
-Pattern: {más} + adjective + **{que}** + term. Fixed expressions win over the pattern: {más que} "very".
+## muy and mucho
 
-## Irregular comparatives
+{muy} "very" goes before an adjective or adverb: {muy fuerte}, {muy bien}. {mucho} goes with a verb, and agrees when it goes with a noun: {ama mucho} "he loves much", {mucha fe} "much faith". Before {más}, {menos}, {mejor} and {peor} use {mucho}: {mucho mejor} "much better".
 
-• {bueno} → {mejor} "better" (superlative {el mejor})
-• {malo} → {peor} "worse" ({el peor})
-• {grande} → {mayor} "bigger" ({el mayor})
-• {pequeño} → {menor} "smaller" ({el menor})
+## When
 
-## Relative superlative
+{ayer} "yesterday", {hoy} "today", {mañana} "tomorrow"; {antes} "before", {ahora} "now", {después} "afterwards"; {siempre} "always", {nunca} "never".
 
-Takes an article: {el más grande} "the biggest" · {la mejor} "the best" · {los más jóvenes} "the youngest". The article may drop in such phrases as {es la mejor}.
+## ya and todavía
 
-Biblical: 1 Cor 13:13 {Ahora permanecen la fe, la esperanza y el amor, estos tres; pero el mayor de ellos es el amor} "the greatest of these is love".
-
-## Absolute superlative
-
-No article, with the suffix {-ísimo}: {buenísimo} "very good" · {grandísimo} · {muchísimo} "very much" · {cercanísimo} "very near". {muy} + adjective is also common.`),
+{ya} is "already", and {ya no} is "no longer". {todavía} is "still, yet", the same as {aún}: {todavía no} "not yet". The word for "however" is a different one, {sin embargo}.`),
   vocab: [
-    V('más grande', 'grande', 'bigger'),
-    V('mejor', 'bueno', 'better (irregular!)'),
-    V('peor', 'malo', 'worse'),
-    V('el más grande', 'grande', 'the biggest (relative!)'),
-    V('buenísimo', 'bueno', 'very good (-ísimo!)'),
-    V('mayor', 'grande', 'greater (irregular!)'),
-    V('el amor', 'amor', 'love (1 Cor 13:13)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"el más grande" vs "grandísimo"?'),
-    options: [
-      T('Same'),
-      T('Relative (the biggest, with article) × absolute (huge!)'),
-      T('The opposite'),
-      T('Error'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Irregular comparative of "bueno": ___ (better)'),
-      answer: 'mejor',
-      hint: T('Rule §4 — only four irregulars.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence is CORRECT?'),
-      options: [
-        T('Es más alto que su padre'),
-        T('Más vale que vengas'),
-        T('Es más alto como su padre'),
-        T('Es el más alto que su padre'),
-      ],
-      answer: 1,
-      hint: T('Rule §1: más never opens a sentence.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete the relative superlative: "___ mayor de ellos es el amor" (1 Cor 13:13)'),
-      answer: 'el',
-      hint: T('Rule §5: the relative superlative takes an article.'),
-    },
+    V('bien', 'bien', 'well'),
+    V('mal', 'mal', 'badly'),
+    V('muy', 'muy', 'very'),
+    V('mucho', 'mucho', 'much, a lot'),
+    V('hoy', 'hoy', 'today'),
+    V('ahora', 'ahora', 'now'),
+    V('siempre', 'siempre', 'always'),
+    V('nunca', 'nunca', 'never'),
+    V('ya', 'ya', 'already, now'),
+    V('todavía', 'todavía', 'still, yet'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Comparative with más/menos (invariable!); más never opens a sentence: Más vale.'),
-    },
-    { n: '2', text: T('Comparison takes que (mayor que); equality takes como (tan bueno como).') },
-    { n: '3', text: T('Only four irregular comparatives: mejor, peor, mayor, menor.') },
-    {
-      n: '4',
-      text: T(
-        'Relative superlative takes an article (el más grande); absolute uses -ísimo (buenísimo).',
-      ),
-    },
+    { n: '1', text: T('Feminine adjective + {-mente}: {claramente}.') },
+    { n: '2', text: T('{muy} + adjective or adverb; {mucho} with verbs and nouns.') },
+    { n: '3', text: T('{todavía no} means "not yet"; {ya no} means "no longer".') },
   ],
   notes: [
-    {
-      label: T('Comparing people carefully'),
-      text: T(
-        '{más} + adjective + {que} compares with people; {tan} + adjective + {como} does the same. {más} + noun + {de} compares things. Swapping the two changes the sense, not just the grammar.',
-      ),
-    },
+    { label: T('aún and aun'), text: T('With an accent, {aún} is "still". Without it, {aun} is "even": {aun el viento} "even the wind".') },
   ],
   examples: [
-    { text: '{más grande}', gloss: T('Bigger.') },
-    { text: '{mejor}', gloss: T('Better.') },
-    { text: '{el más grande}', gloss: T('The biggest.') },
-    { text: '{buenísimo}', gloss: T('Very good (absolute superlative).') },
+    { text: 'hoy estarás conmigo en el paraíso', gloss: T('Today you will be with me in paradise.') },
+    { text: 'Ahora vemos por espejo, oscuramente', gloss: T('Now we see in a mirror, dimly.') },
+    { text: 'aún no he subido a mi Padre', gloss: T('I have not yet gone up to my Father.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Irregular comparatives'),
-      head: [T('Positive'), T('Comparative'), T('Relative superlative'), T('Absolute superlative')],
-      rows: [
-        ['{bueno}', '{mejor}', '{el mejor}', '{buenísimo}'],
-        ['{malo}', '{peor}', '{el peor}', '{malísimo}'],
-        ['{grande}', '{mayor}', '{el mayor}', '{grandísimo}'],
-        ['{pequeño}', '{menor}', '{el menor}', '{pequeñísimo}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — The three uses'),
-      head: [T('Type'), T('Form'), T('Example'), T('Needs article?')],
-      rows: [
-        [T('comparative'), '{más} + adj.', '{más grande}', T('no')],
-        [T('equality'), '{tan} + adj. + {como}', '{tan bueno como}', T('no')],
-        [T('rel. superlative'), '{el} + {más} + adj.', '{el más grande}', T('yes')],
-        [T('abs. superlative'), 'adj. + {-ísimo}', '{buenísimo}', T('no')],
-      ],
-    },
+    { caption: T('muy or mucho'), head: [T('It goes with'), T('Form'), T('Example')], rows: [[T('adjective'), 'muy', 'muy fuerte'], [T('adverb'), 'muy', 'muy bien'], [T('verb'), 'mucho', 'ama mucho'], [T('noun'), 'mucho, mucha, muchos, muchas', 'muchas ovejas'], ['más, menos, mejor, peor', 'mucho', 'mucho mejor']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you say "she sings very well"?'), options: [T('Canta muy bien'), T('Canta mucho bien'), T('Canta muy bueno')], answer: 0, explanation: T('{bien} is an adverb and takes {muy}. {bueno} is an adjective and does not modify the verb.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Make the {-mente} adverb from {fácil}. "Aprende ___".'), answer: 'fácilmente', hint: T('The adjective is the same in masculine and feminine.'), explanation: T('Add {-mente}, and the accent of {fácil} stays.') },
+    { kind: 'choose', prompt: T('{Todavía no canta} means that he:'), options: [T('does not sing yet'), T('no longer sings'), T('already sings')], answer: 0, explanation: T('{todavía no} leaves the door open: it may happen. {ya no} says it is over.') },
+    { kind: 'match', prompt: T('Match the adverb with its meaning.'), pairs: [{ a: 'ayer', b: T('the day before today') }, { a: 'mañana', b: T('the day after today') }, { a: 'siempre', b: T('at all times') }, { a: 'nunca', b: T('at no time') }], answer: [0, 1, 2, 3], explanation: T('They are four time words that do not change form.') },
   ],
 };

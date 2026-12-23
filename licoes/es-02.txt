@@ -1,0 +1,977 @@
+# Ser e estar | To be: ser and estar | Ser y estar
+~ yo soy, yo estoy; ¿dónde estás?
+@ verb
+% JHN.8.12, PHP.4.5, GEN.3.9, JHN.1.1, LUK.1.28
+<pt
+O espanhol separa {ser} e {estar} quase como o português. A diferença maior está no lugar.
+
+## ser
+
+{ser} diz o que alguém ou algo é: identidade, origem, matéria, qualidade própria. {Yo soy la luz} «eu sou a luz», {es de Galilea} «é da Galileia», {Dios es bueno}. Serve também para a hora e o dia: {son las tres} «são três horas», {hoy es lunes}.
+
+## estar
+
+{estar} diz onde e como alguém ou algo se encontra: {¿dónde estás?} «onde estás?», {está enfermo} «está doente», {la puerta está abierta} «a porta está aberta».
+
+## O lugar é sempre com estar?
+
+Para coisas e pessoas, sim, mesmo que não se movam: {la iglesia está en la plaza} «a igreja fica na praça». Para eventos se usa {ser}: {la boda es en Caná} «o casamento é em Caná».
+
+## O mesmo adjetivo
+
+{Es alegre} é o jeito da pessoa; {está alegre} é como ela se sente agora. {Es listo} é «é esperto»; {está listo} é «está pronto».
+
+## Morto
+
+A morte se diz com {estar}: {está muerto} «está morto».
+>
+<en
+English has one verb "to be"; Spanish has two, and they are not interchangeable.
+
+## ser
+
+{ser} tells what someone or something is: identity, origin, material, lasting quality. {Yo soy la luz} "I am the light", {es de Galilea} "he is from Galilee", {Dios es bueno} "God is good". It also gives the time and the day: {son las tres} "it is three o'clock", {hoy es lunes} "today is Monday".
+
+## estar
+
+{estar} tells where and in what state someone or something is: {¿dónde estás?} "where are you?", {está enfermo} "he is ill", {la puerta está abierta} "the door is open".
+
+## Is place always estar?
+
+For things and people, yes, even if they never move: {la iglesia está en la plaza} "the church is in the square". For events, use {ser}: {la boda es en Caná} "the wedding is in Cana".
+
+## The same adjective
+
+{Es alegre} is a cheerful person; {está alegre} is how someone feels now. {Es listo} is "he is clever"; {está listo} is "he is ready".
+
+## Dead
+
+Death takes {estar}, although it is permanent: {está muerto} "he is dead".
+>
+<es
+El español reparte entre {ser} y {estar} lo que otras lenguas dicen con un solo verbo.
+
+## ser
+
+{ser} dice qué es alguien o algo: identidad, origen, materia, cualidad propia. {Yo soy la luz}, {es de Galilea}, {Dios es bueno}. Sirve también para la hora y el día: {son las tres}, {hoy es lunes}.
+
+## estar
+
+{estar} dice dónde y en qué estado se encuentra alguien o algo: {¿dónde estás?}, {está enfermo}, {la puerta está abierta}.
+
+## ¿El lugar va siempre con estar?
+
+Con cosas y personas, sí, aunque no se muevan: {la iglesia está en la plaza}. Con los sucesos se usa {ser}, que ahí equivale a «ocurrir»: {la boda es en Caná}.
+
+## El mismo adjetivo
+
+{Es alegre} describe el carácter; {está alegre} describe el ánimo de ahora. {Es listo} quiere decir que es inteligente; {está listo}, que está preparado.
+
+## La muerte
+
+La muerte se dice con {estar}, aunque sea definitiva: {está muerto}. Se ve como el estado que resulta de morir.
+>
+v ser: ser | to be (what) | tener una identidad o cualidad
+v estar: estar, ficar | to be (where, how) | hallarse en un lugar o estado
+v dónde: onde | where | en qué lugar
+v enfermo: doente | ill | que no tiene salud
+v puerta: porta | door | abertura para entrar y salir
+v abierto: aberto | open | que no está cerrado
+v listo: esperto; pronto | clever; ready | inteligente; preparado
+v alegre: alegre | cheerful, happy | que siente o muestra gozo
+v cerca: perto | near | a poca distancia
+v iglesia: igreja | church | comunidad de creyentes; su edificio
+r Identidade, origem, qualidade, hora: {ser}. | Identity, origin, quality, time: {ser}. | Identidad, origen, cualidad, hora: {ser}.
+r Lugar e estado: {estar}. | Place and state: {estar}. | Lugar y estado: {estar}.
+r Evento em um lugar: {ser}. | An event in a place: {ser}. | Suceso en un lugar: {ser}.
+n Ser na Bíblia antiga | Ser in Bible style | Ser en el estilo bíblico :: A Reina-Valera 1960 guarda um uso antigo de {ser} para presença: {el Verbo era con Dios}, {El Señor es contigo}. Hoje se diria {estaba} e {está}. | The Reina-Valera 1960 keeps an old use of {ser} for presence: {el Verbo era con Dios}, {El Señor es contigo}. Today it would be {estaba} and {está}. | La Reina-Valera 1960 guarda un uso antiguo de {ser} para la presencia: {el Verbo era con Dios}, {El Señor es contigo}. Hoy se diría {estaba} y {está}.
+x Yo soy la luz del mundo [JHN.8.12] :: Eu sou a luz do mundo. | I am the light of the world. | Conmigo el mundo ve claro.
+x El Señor está cerca. [PHP.4.5] :: O Senhor está perto. | The Lord is near. | El Señor no se halla lejos.
+x ¿Dónde estás tú? [GEN.3.9] :: Onde estás tu? | Where are you? | ¿En qué lugar te encuentras?
+t Presente de ser e estar | Present of ser and estar | Presente de ser y estar
+h Pessoa | Person | Persona || ser || estar
+- yo || soy || estoy
+- tú || eres || estás
+- él, ella, usted || es || está
+- nosotros || somos || estamos
+- vosotros || sois || estáis
+- ellos, ustedes || son || están
+? Qual frase diz onde fica a casa? | Which sentence tells where the house is? | ¿Qué frase dice bien dónde se halla la casa? :: La casa está en la ciudad ;; La casa es en la ciudad ;; La casa son en la ciudad :: O lugar de uma coisa se diz com {estar}. | The place of a thing is given with {estar}. | El lugar de una cosa se dice con {estar}.
+_ Complete com {ser} ou {estar}: «Nosotros ___ hijos de Dios» (presente). | Fill in with {ser} or {estar}: "Nosotros ___ hijos de Dios" (present). | Completa con {ser} o {estar}: «Nosotros ___ hijos de Dios» (presente). :: somos :: É identidade, não lugar nem estado. | It is identity, not place or state. | Es identidad, no lugar ni estado. :: Ser filho é identidade, por isso {ser}: {nosotros somos}. | Being a child is identity, hence {ser}: {nosotros somos}. | Ser hijo es identidad, por eso {ser}: {nosotros somos}.
+? {María está lista} quer dizer que ela: | {María está lista} means that she: | {María está lista} quiere decir que ella: :: está pronta | is ready | está preparada ;; é esperta | is clever | es inteligente ;; está doente | is ill | está enferma :: Com {estar}, {listo} é «pronto»; com {ser}, é «esperto». | With {estar}, {listo} is "ready"; with {ser}, it is "clever". | Con {estar}, {listo} es «preparado»; con {ser}, es «inteligente».
+& Ligue o verbo à pessoa. | Match the verb with the person. | Une el verbo con la persona. :: eres = tú ;; somos = nosotros ;; estáis = vosotros ;; están = ellos :: {eres} e {somos} são de {ser}; {estáis} e {están} são de {estar}. | {eres} and {somos} come from {ser}; {estáis} and {están} come from {estar}. | {eres} y {somos} son de {ser}; {estáis} y {están} son de {estar}.
+
+# Verbos irregulares de cada dia | Everyday irregular verbs | Verbos irregulares de cada día
+~ voy, tengo, vengo, hago, digo, doy
+@ verb
+% JHN.14.2, MAT.5.6, JHN.10.28
+<pt
+Os verbos mais usados são também os mais irregulares. Quase todos fogem da regra na forma de «eu».
+
+## Eu com -go
+
+{tengo} «tenho», {vengo} «venho», {hago} «faço», {digo} «digo», {pongo} «ponho», {salgo} «saio», {oigo} «ouço».
+
+## Eu com -oy
+
+{soy}, {estoy}, {voy} «vou», {doy} «dou».
+
+## Outros
+
+{sé} «sei», de {saber}; {veo} «vejo», de {ver}. Os em {-cer} costumam fazer {-zco}: {conozco} «conheço».
+
+## Ter e dever
+
+{tener} indica posse, idade e sensações: {tengo hambre} «tenho fome», {tengo sed} «tenho sede». Com {que} e infinitivo, indica obrigação: {tengo que orar} «tenho que orar».
+
+## Ir a
+
+{ir} + {a} + infinitivo fala do que está para acontecer: {voy a preparar} «vou preparar». O {a} é obrigatório, e em português não existe.
+
+## Há
+
+«Há» é {hay}, igual no singular e no plural: {hay luz}, {hay muchas moradas} «há muitas moradas».
+>
+<en
+The most common verbs are also the most irregular. Nearly all of them break the rule in the "I" form.
+
+## "I" with -go
+
+{tengo} "I have", {vengo} "I come", {hago} "I do, I make", {digo} "I say", {pongo} "I put", {salgo} "I go out", {oigo} "I hear".
+
+## "I" with -oy
+
+{soy}, {estoy}, {voy} "I go", {doy} "I give".
+
+## Others
+
+{sé} "I know", from {saber}; {veo} "I see", from {ver}. Those in {-cer} usually make {-zco}: {conozco} "I know a person or place".
+
+## Having and having to
+
+{tener} shows possession, age and sensations: {tengo hambre} "I am hungry", {tengo sed} "I am thirsty". With {que} and an infinitive it shows duty: {tengo que orar} "I have to pray".
+
+## Going to
+
+{ir} + {a} + infinitive speaks of what is about to happen, like "going to": {voy a preparar} "I am going to prepare".
+
+## There is, there are
+
+Both are {hay}, the same in singular and plural: {hay luz} "there is light", {hay muchas moradas} "there are many dwellings".
+>
+<es
+Los verbos más usados son también los más irregulares. Casi todos se apartan de la regla en la forma de «yo».
+
+## «Yo» en -go
+
+{tengo}, {vengo}, {hago}, {digo}, {pongo}, {salgo}, {oigo}. Vienen de tener, venir, hacer, decir, poner, salir y oír.
+
+## «Yo» en -oy
+
+{soy}, {estoy}, {voy}, {doy}.
+
+## Otros
+
+{sé}, de {saber}; {veo}, de {ver}. Los terminados en {-cer} suelen hacer {-zco}: {conozco}.
+
+## Tener y deber
+
+{tener} indica posesión, edad y sensaciones: {tengo hambre}, {tengo sed}. Con {que} e infinitivo indica obligación: {tengo que orar} quiere decir «debo orar».
+
+## Ir a
+
+{ir} + {a} + infinitivo habla de lo que está a punto de ocurrir: {voy a preparar}. La {a} es obligatoria, aunque en la lengua hablada casi se pierda junto a otra {a}.
+
+## La existencia
+
+Para decir que algo existe se usa {hay}, igual en singular y en plural: {hay luz}, {hay muchas moradas}.
+>
+v ir: ir | to go | moverse hacia un lugar
+v tener: ter | to have | poseer
+v venir: vir | to come | acercarse a quien habla
+v hacer: fazer | to do, to make | realizar, producir
+v decir: dizer | to say | expresar con palabras
+v dar: dar | to give | entregar
+v saber: saber | to know | tener conocimiento de algo
+v conocer: conhecer | to know, to be acquainted with | tener trato con alguien o noticia de algo
+v hambre: fome | hunger | ganas de comer
+v sed: sede | thirst | ganas de beber
+r Em «eu»: {tengo}, {vengo}, {hago}, {digo}; {voy}, {doy}. | In "I": {tengo}, {vengo}, {hago}, {digo}; {voy}, {doy}. | En «yo»: {tengo}, {vengo}, {hago}, {digo}; {voy}, {doy}.
+r {ir a} + infinitivo: o que está para acontecer. | {ir a} + infinitive: what is about to happen. | {ir a} + infinitivo: lo que está por ocurrir.
+r {hay} serve para o singular e para o plural. | {hay} serves singular and plural. | {hay} sirve para el singular y el plural.
+n saber e conocer | saber and conocer | saber y conocer :: {saber} é ter a informação: {sé dónde está}. {conocer} é ter contato com alguém ou algo: {conozco al pastor} «conheço o pastor». | {saber} is to have information: {sé dónde está} "I know where he is". {conocer} is to be acquainted with someone or something: {conozco al pastor} "I know the shepherd". | {saber} es tener la información: {sé dónde está}. {conocer} es tener trato con alguien o algo: {conozco al pastor}.
+x voy, pues, a preparar lugar para vosotros [JHN.14.2] :: Vou, pois, preparar lugar para vós. | So I am going to prepare a place for you. | Me marcho y les dejaré listo un sitio.
+x y yo les doy vida eterna [JHN.10.28] :: E eu lhes dou vida eterna. | And I give them eternal life. | Conmigo vivirán para siempre.
+x los que tienen hambre y sed de justicia [MAT.5.6] :: Os que têm fome e sede de justiça | those who hunger and thirst for justice | quienes desean con fuerza lo justo
+t Presente de cinco irregulares | Present of five irregular verbs | Presente de cinco irregulares
+h Pessoa | Person | Persona || ir || tener || venir || hacer || decir
+- yo || voy || tengo || vengo || hago || digo
+- tú || vas || tienes || vienes || haces || dices
+- él, ella, usted || va || tiene || viene || hace || dice
+- nosotros || vamos || tenemos || venimos || hacemos || decimos
+- vosotros || vais || tenéis || venís || hacéis || decís
+- ellos, ustedes || van || tienen || vienen || hacen || dicen
+? Como se diz «dou» ({dar})? | How do you say "I give" ({dar})? | ¿Cuál es la forma de {yo} de {dar}? :: doy ;; do ;; dao :: {dar} faz «eu» em {-oy}, como {voy}, {soy} e {estoy}. | {dar} makes "I" in {-oy}, like {voy}, {soy} and {estoy}. | {dar} hace «yo» en {-oy}, como {voy}, {soy} y {estoy}.
+_ Complete: «Yo ___ la verdad» ({decir}, presente). | Fill in: "Yo ___ la verdad" ({decir}, present). | Completa: «Yo ___ la verdad» ({decir}, presente). :: digo :: É um dos verbos com {-go} em «eu». | It is one of the verbs with {-go} in "I". | Es uno de los verbos con {-go} en «yo». :: {decir} muda a vogal e ganha {-g-}: {digo}. | {decir} changes its vowel and gains {-g-}: {digo}. | {decir} cambia la vocal y gana {-g-}: {digo}.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Voy a orar ;; Voy orar ;; Va a oro :: Entre {ir} e o infinitivo entra {a}. | Between {ir} and the infinitive comes {a}. | Entre {ir} y el infinitivo entra {a}.
+& Ligue a forma ao infinitivo. | Match the form with the infinitive. | Une la forma con el infinitivo. :: vengo = venir ;; va = ir ;; hace = hacer ;; sé = saber :: {va} não se parece com {ir}, e {sé} perde quase todo o verbo. São formas para guardar de memória. | {va} does not look like {ir}, and {sé} loses most of the verb. These forms are worth memorizing. | {va} no se parece a {ir}, y {sé} pierde casi todo el verbo. Son formas para aprender de memoria.
+
+# Verbos que mudam a vogal | Verbs that change their vowel | Verbos que cambian la vocal
+~ quiero, puedo, pido
+@ verb
+% PHP.4.13, MRK.9.23, MAT.7.8
+<pt
+Em muitos verbos, a vogal antes do final muda quando a força da voz cai nela. O final continua regular.
+
+## e vira ie
+
+{querer} «querer»: {quiero}, {quieres}, {quiere}, {quieren}. Assim também {entender}, {pensar}, {perder} e {sentir}.
+
+## o vira ue
+
+{poder} «poder»: {puedo}, {puedes}, {puede}, {pueden}. Assim também {volver} «voltar», {morir} «morrer», {dormir} e {encontrar}. Em {jugar} «jogar, brincar», é o {u} que vira {ue}: {juego}.
+
+## e vira i
+
+Só em verbos em {-ir}: {pedir} «pedir»: {pido}, {pides}, {pide}, {piden}. Assim também {servir}, {seguir} «seguir» e {repetir}.
+
+## Nós e vós não mudam
+
+Em {queremos}, {podemos}, {pedimos}, {queréis}, {podéis}, {pedís}, a força cai no final e a vogal fica como no infinitivo.
+
+## Uma dica do português
+
+Muitas vezes o {ie} e o {ue} aparecem onde temos «e» e «o» abertos: {tierra} «terra», {puerta} «porta», {pierde} «perde», {muere} «morre».
+>
+<en
+In many verbs the vowel before the ending changes when the stress falls on it. The endings stay regular.
+
+## e becomes ie
+
+{querer} "to want": {quiero}, {quieres}, {quiere}, {quieren}. So do {entender} "to understand", {pensar} "to think", {perder} "to lose" and {sentir} "to feel".
+
+## o becomes ue
+
+{poder} "can": {puedo}, {puedes}, {puede}, {pueden}. So do {volver} "to return", {morir} "to die", {dormir} "to sleep" and {encontrar} "to find". In {jugar} "to play", it is {u} that becomes {ue}: {juego}.
+
+## e becomes i
+
+Only in verbs in {-ir}: {pedir} "to ask for": {pido}, {pides}, {pide}, {piden}. So do {servir} "to serve", {seguir} "to follow" and {repetir} "to repeat".
+
+## We and plural you do not change
+
+In {queremos}, {podemos}, {pedimos}, {queréis}, {podéis}, {pedís}, the stress falls on the ending and the vowel stays as in the infinitive.
+
+## It also happens in nouns
+
+The same {ie} and {ue} appear in nouns where related English words keep a plain "e" or "o": {tierra} "land", as in "terrain", and {puerta} "door", as in "portal". In verbs, {pierde} is "he loses" and {muere} is "he dies".
+>
+<es
+En muchos verbos, la vocal anterior al final cambia cuando la fuerza de la voz cae en ella. Las terminaciones siguen siendo regulares.
+
+## La e pasa a ie
+
+{querer}: {quiero}, {quieres}, {quiere}, {quieren}. Así también {entender}, {pensar}, {perder} y {sentir}.
+
+## La o pasa a ue
+
+{poder}: {puedo}, {puedes}, {puede}, {pueden}. Así también {volver}, {morir}, {dormir} y {encontrar}. En {jugar} es la {u} la que pasa a {ue}: {juego}.
+
+## La e pasa a i
+
+Solo en verbos en {-ir}: {pedir}: {pido}, {pides}, {pide}, {piden}. Así también {servir}, {seguir} y {repetir}.
+
+## Nosotros y vosotros no cambian
+
+En {queremos}, {podemos}, {pedimos}, {queréis}, {podéis}, {pedís}, la fuerza cae en el final y la vocal queda como en el infinitivo.
+
+## También en los nombres
+
+Las mismas {ie} y {ue} separan palabras de una familia: {tierra} y terreno, {puerta} y portero. En el verbo ocurre igual: {pierde} y perdemos, {muere} y morimos.
+>
+v querer: querer | to want | desear
+v poder: poder | can, to be able | tener capacidad
+v entender: entender | to understand | comprender
+v pensar: pensar | to think | formar ideas en la mente
+v volver: voltar | to return | regresar
+v morir: morrer | to die | dejar de vivir
+v pedir: pedir | to ask for | solicitar
+v seguir: seguir | to follow | ir detrás de alguien
+v servir: servir | to serve | estar al servicio de alguien
+v buscar: procurar, buscar | to look for | intentar encontrar
+r {e} → {ie}: {quiero}. {o} → {ue}: {puedo}. | {e} → {ie}: {quiero}. {o} → {ue}: {puedo}. | {e} → {ie}: {quiero}. {o} → {ue}: {puedo}.
+r {e} → {i} só em verbos em {-ir}: {pido}. | {e} → {i} only in verbs in {-ir}: {pido}. | {e} → {i} solo en verbos en {-ir}: {pido}.
+r No presente, «nós» e «vós» mantêm a vogal: {podemos}, {podéis}. | In the present, "we" and plural "you" keep the vowel: {podemos}, {podéis}. | En el presente, «nosotros» y «vosotros» mantienen la vocal: {podemos}, {podéis}.
+n Como saber | How to know | Cómo saberlo :: O infinitivo não avisa: {pedir} muda para {i}, {sentir} muda para {ie} e {vivir} não muda. Aprenda o verbo junto com a forma de «eu». | The infinitive gives no warning: {pedir} changes to {i}, {sentir} changes to {ie} and {vivir} does not change. Learn the verb together with its "I" form. | El infinitivo no avisa: {pedir} cambia a {i}, {sentir} cambia a {ie} y {vivir} no cambia. Conviene aprender el verbo junto con la forma de «yo».
+x Todo lo puedo en Cristo que me fortalece. [PHP.4.13] :: Tudo posso em Cristo, que me fortalece. | I can do all things in Christ who strengthens me. | Con la fuerza que Cristo me da, soy capaz de todo.
+x Si puedes creer, al que cree todo le es posible. [MRK.9.23] :: Se podes crer, tudo é possível ao que crê. | If you can believe, everything is possible for the one who believes. | Nada resulta imposible a quien tiene fe.
+x todo aquel que pide, recibe [MAT.7.8] :: Todo o que pede recebe. | Everyone who asks receives. | A quien solicita algo se le da.
+t As três mudanças | The three changes | Los tres cambios
+h Pessoa | Person | Persona || querer (ie) || poder (ue) || pedir (i)
+- yo || quiero || puedo || pido
+- tú || quieres || puedes || pides
+- él, ella, usted || quiere || puede || pide
+- nosotros || queremos || podemos || pedimos
+- vosotros || queréis || podéis || pedís
+- ellos, ustedes || quieren || pueden || piden
+? «Nós voltamos» ({volver}, presente) é: | "We return" ({volver}, present) is: | La forma de {nosotros} de {volver} en presente es: :: volvemos ;; vuelvemos ;; vuelven :: Em «nós» a força cai no final, e o {o} não muda. | In "we" the stress falls on the ending, and the {o} does not change. | En «nosotros» la fuerza cae en el final, y la {o} no cambia.
+_ Complete: «El hijo ___ pan» ({pedir}, presente). | Fill in: "El hijo ___ pan" ({pedir}, present). | Completa: «El hijo ___ pan» ({pedir}, presente). :: pide :: O {e} muda, porque a força cai nele. | The {e} changes, because the stress falls on it. | La {e} cambia, porque la fuerza cae en ella. :: {pedir} troca {e} por {i} em todas as pessoas do presente, menos «nós» e «vós». | {pedir} changes {e} to {i} in every person of the present except "we" and plural "you". | {pedir} cambia {e} por {i} en todas las personas del presente, menos «nosotros» y «vosotros».
+? Qual forma está certa? | Which form is right? | ¿Qué forma es correcta? :: yo entiendo ;; yo entendo ;; yo entindo :: {entender} é do grupo {e} → {ie}. Só verbos em {-ir} fazem {e} → {i}. | {entender} belongs to the {e} → {ie} group. Only verbs in {-ir} make {e} → {i}. | {entender} es del grupo {e} → {ie}. Solo los verbos en {-ir} hacen {e} → {i}.
+& Ligue a forma ao infinitivo. | Match the form with the infinitive. | Une la forma con el infinitivo. :: muero = morir ;; sirvo = servir ;; pierdo = perder ;; juego = jugar :: Desfeita a mudança da vogal, aparece o verbo do dicionário. | Undo the vowel change and the dictionary verb appears. | Al deshacer el cambio de la vocal, aparece el verbo del diccionario.
+
+# O passado: o pretérito | The past: the preterite | El pasado: el pretérito
+~ creó, dijo, vino, fue
+@ verb
+% GEN.1.1, GEN.1.3, JHN.11.35
+<pt
+O pretérito conta um fato terminado: {Jesús lloró} «Jesus chorou». É o tempo principal das narrativas.
+
+## Os regulares
+
+{-ar}: {hablé}, {hablaste}, {habló}. {-er} e {-ir} são iguais entre si: {comí}, {comiste}, {comió}. O acento importa: {hablo} é «falo», {habló} é «falou».
+
+## Os fortes
+
+Um grupo muda a raiz e não leva acento: {tuve} «tive», {estuve} «estive», {pude} «pude», {hice} «fiz», {vine} «vim», {quise} «quis», {dije} «disse». Todos usam os mesmos finais: {-e}, {-iste}, {-o}, {-imos}, {-isteis}, {-ieron}. «Fez» se escreve {hizo}. {decir} e {traer} fazem {dijeron} e {trajeron}, sem {i}.
+
+## ser e ir
+
+São idênticos: {fui}, {fuiste}, {fue}, {fuimos}, {fuisteis}, {fueron}. {fue rey} é «foi rei»; {fue al templo} é «foi ao templo».
+
+## A vogal muda de novo
+
+Nos verbos em {-ir} que mudam no presente, só «ele» e «eles» mudam aqui: {pedí}, mas {pidió}, {pidieron}; {dormí}, mas {durmió}, {durmieron}.
+>
+<en
+The preterite reports a finished event, like the English simple past: {Jesús lloró} "Jesus wept". It is the main tense of stories.
+
+## The regular ones
+
+{-ar}: {hablé}, {hablaste}, {habló}. {-er} and {-ir} are the same as each other: {comí}, {comiste}, {comió}. The accent matters: {hablo} is "I speak", {habló} is "he spoke".
+
+## The strong ones
+
+One group changes the root and has no accent: {tuve} "I had", {estuve} "I was", {pude} "I could", {hice} "I did", {vine} "I came", {quise} "I wanted", {dije} "I said". They all use the same endings: {-e}, {-iste}, {-o}, {-imos}, {-isteis}, {-ieron}. "He did" is spelled {hizo}. {decir} and {traer} make {dijeron} and {trajeron}, without {i}.
+
+## ser and ir
+
+They are identical: {fui}, {fuiste}, {fue}, {fuimos}, {fuisteis}, {fueron}. {fue rey} is "he was king"; {fue al templo} is "he went to the temple".
+
+## The vowel changes again
+
+In {-ir} verbs that change in the present, only "he" and "they" change here: {pedí}, but {pidió}, {pidieron}; {dormí}, but {durmió}, {durmieron}.
+>
+<es
+El pretérito cuenta un hecho terminado: {Jesús lloró}. Es el tiempo principal de los relatos. Su nombre completo es pretérito perfecto simple.
+
+## Los regulares
+
+{-ar}: {hablé}, {hablaste}, {habló}. {-er} e {-ir} son iguales entre sí: {comí}, {comiste}, {comió}. La tilde importa: {hablo} es de ahora y de «yo»; {habló} es pasado y de «él».
+
+## Los fuertes
+
+Un grupo cambia la raíz y no lleva tilde: {tuve}, {estuve}, {pude}, {hice}, {vine}, {quise}, {dije}. Todos usan los mismos finales: {-e}, {-iste}, {-o}, {-imos}, {-isteis}, {-ieron}. La tercera persona de hacer se escribe {hizo}. {decir} y {traer} hacen {dijeron} y {trajeron}, sin {i}.
+
+## ser e ir
+
+Son idénticos: {fui}, {fuiste}, {fue}, {fuimos}, {fuisteis}, {fueron}. {fue rey} viene de ser; {fue al templo} viene de ir.
+
+## La vocal cambia otra vez
+
+En los verbos en {-ir} que cambian en presente, aquí solo cambian «él» y «ellos»: {pedí}, pero {pidió}, {pidieron}; {dormí}, pero {durmió}, {durmieron}.
+>
+v crear: criar | to create | hacer de la nada
+v principio: princípio | beginning | comienzo
+v tierra: terra | earth, land | suelo; mundo donde vivimos
+v ver: ver | to see | percibir con los ojos
+v salir: sair | to go out | pasar de dentro afuera
+v traer: trazer | to bring | llevar algo hacia aquí
+v poner: pôr | to put | colocar
+v llegar: chegar | to arrive | alcanzar el lugar de destino
+v oír: ouvir | to hear | percibir sonidos
+v entonces: então | then | en ese momento
+r {-ar}: {-é}, {-aste}, {-ó}, {-amos}, {-asteis}, {-aron}. | {-ar}: {-é}, {-aste}, {-ó}, {-amos}, {-asteis}, {-aron}. | {-ar}: {-é}, {-aste}, {-ó}, {-amos}, {-asteis}, {-aron}.
+r {-er}, {-ir}: {-í}, {-iste}, {-ió}, {-imos}, {-isteis}, {-ieron}. | {-er}, {-ir}: {-í}, {-iste}, {-ió}, {-imos}, {-isteis}, {-ieron}. | {-er}, {-ir}: {-í}, {-iste}, {-ió}, {-imos}, {-isteis}, {-ieron}.
+r Os fortes não levam acento: {dije}, {dijo}; {hice}, {hizo}. | The strong ones have no accent: {dije}, {dijo}; {hice}, {hizo}. | Los fuertes no llevan tilde: {dije}, {dijo}; {hice}, {hizo}.
+n A letra se ajusta ao som | Spelling follows the sound | La letra se ajusta al sonido :: Para manter o som, «eu» muda a escrita: {llegar}, {llegué}; {buscar}, {busqué}. Entre vogais, o {i} vira {y}: {creer}, {creyó}; {oír}, {oyó}. | To keep the sound, the "I" form changes its spelling: {llegar}, {llegué}; {buscar}, {busqué}. Between vowels, {i} becomes {y}: {creer}, {creyó}; {oír}, {oyó}. | Para mantener el sonido, «yo» cambia la escritura: {llegar}, {llegué}; {buscar}, {busqué}. Entre vocales, la {i} pasa a {y}: {creer}, {creyó}; {oír}, {oyó}.
+x En el principio creó Dios los cielos y la tierra. [GEN.1.1] :: No princípio, criou Deus os céus e a terra. | In the beginning God created the heavens and the earth. | Todo lo que existe comenzó porque Dios lo hizo.
+x Jesús lloró. [JHN.11.35] :: Jesus chorou. | Jesus wept. | A Jesús se le saltaron las lágrimas.
+x Y dijo Dios: Sea la luz; y fue la luz. [GEN.1.3] :: E disse Deus: Haja luz; e houve luz. | And God said: Let there be light; and there was light. | Dios lo ordenó y hubo claridad.
+t O pretérito | The preterite | El pretérito
+h Pessoa | Person | Persona || hablar || comer || decir || ser, ir
+- yo || hablé || comí || dije || fui
+- tú || hablaste || comiste || dijiste || fuiste
+- él, ella, usted || habló || comió || dijo || fue
+- nosotros || hablamos || comimos || dijimos || fuimos
+- vosotros || hablasteis || comisteis || dijisteis || fuisteis
+- ellos, ustedes || hablaron || comieron || dijeron || fueron
+? «Eles disseram» é: | "They said" is: | El pretérito de {ellos} de {decir} es: :: dijeron ;; dijieron ;; deciron :: {decir} tem a raiz {dij-} e o final {-eron}, sem {i}. | {decir} has the root {dij-} and the ending {-eron}, without {i}. | {decir} tiene la raíz {dij-} y el final {-eron}, sin {i}.
+_ Complete: «María ___ con el ángel» ({hablar}, pretérito). | Fill in: "María ___ con el ángel" ({hablar}, preterite). | Completa: «María ___ con el ángel» ({hablar}, pretérito). :: habló :: Terceira pessoa: a força vai para o final. | Third person: the stress moves to the ending. | Tercera persona: la fuerza pasa al final. :: Nos verbos em {-ar}, «ele, ela» termina em {-ó} com acento. | In {-ar} verbs, "he, she" ends in {-ó} with an accent. | En los verbos en {-ar}, «él, ella» termina en {-ó} con tilde.
+? Em qual frase {fue} vem de {ir}? | In which sentence does {fue} come from {ir}? | ¿En qué frase viene {fue} de {ir}? :: Fue al templo ;; Fue un buen rey ;; Fue pescador :: {al templo} indica direção. Nas outras duas, {fue} diz o que alguém era. | {al templo} shows direction. In the other two, {fue} tells what someone was. | {al templo} indica dirección. En las otras dos, {fue} dice qué era alguien.
+& Ligue o presente ao pretérito. | Match the present with the preterite. | Une el presente con el pretérito. :: hago = hice ;; vengo = vine ;; tengo = tuve ;; pido = pedí :: Os três primeiros mudam a raiz. {pedir} é regular em «eu». | The first three change the root. {pedir} is regular in "I". | Los tres primeros cambian la raíz. {pedir} es regular en «yo».
+
+# O imperfeito | The imperfect | El imperfecto
+~ hablaba, tenía, era
+@ verb
+% 1CO.13.11, LUK.2.8, LUK.15.11, LUK.15.20
+<pt
+O imperfeito mostra o passado por dentro, sem dizer quando começou ou acabou. Serve para o cenário, o costume e a descrição.
+
+## As formas
+
+{-ar} faz {-aba}: {hablaba}, {hablabas}, {hablaba}, {hablábamos}. Escreve-se com {b}, não com «v». {-er} e {-ir} fazem {-ía}, com acento em todas as pessoas: {tenía}, {tenías}, {vivíamos}.
+
+## Só três irregulares
+
+{ser}: {era}, {eras}, {era}, {éramos}. {ir}: {iba}, {ibas}, {iba}, {íbamos}. {ver}: {veía}, {veías}.
+
+## Quando usar
+
+Cenário: {había pastores} «havia pastores». Costume: {oraba cada día} «orava todo dia». Descrição e idade: {era joven}, {tenía doce años} «tinha doze anos».
+
+## Os dois juntos
+
+O imperfeito pinta o fundo, e o pretérito traz o fato: {dormía cuando llegó el ángel} «dormia quando chegou o anjo».
+>
+<en
+The imperfect shows the past from the inside, without saying when it began or ended. It is used for background, habit and description, often where English has "was doing" or "used to do".
+
+## The forms
+
+{-ar} makes {-aba}, always with {b}: {hablaba}, {hablabas}, {hablaba}, {hablábamos}. {-er} and {-ir} make {-ía}, with an accent in every person: {tenía}, {tenías}, {vivíamos}. "I" and "he" have the same form.
+
+## Only three irregular ones
+
+{ser}: {era}, {eras}, {era}, {éramos}. {ir}: {iba}, {ibas}, {iba}, {íbamos}. {ver}: {veía}, {veías}.
+
+## When to use it
+
+Background: {había pastores} "there were shepherds". Habit: {oraba cada día} "he used to pray every day". Description and age: {era joven} "he was young", {tenía doce años} "he was twelve".
+
+## The two together
+
+The imperfect paints the background and the preterite brings the event: {dormía cuando llegó el ángel} "he was sleeping when the angel came".
+>
+<es
+El imperfecto muestra el pasado por dentro, sin decir cuándo empezó o acabó. Sirve para el escenario, la costumbre y la descripción.
+
+## Las formas
+
+{-ar} hace {-aba}, siempre con {b}: {hablaba}, {hablabas}, {hablaba}, {hablábamos}. {-er} e {-ir} hacen {-ía}, con tilde en todas las personas: {tenía}, {tenías}, {vivíamos}. «Yo» y «él» tienen la misma forma.
+
+## Solo tres irregulares
+
+{ser}: {era}, {eras}, {era}, {éramos}. {ir}: {iba}, {ibas}, {iba}, {íbamos}. {ver}: {veía}, {veías}.
+
+## Cuándo usarlo
+
+Escenario: {había pastores}. Costumbre: {oraba cada día}. Descripción y edad: {era joven}, {tenía doce años}.
+
+## Los dos juntos
+
+El imperfecto pinta el fondo y el pretérito trae el hecho: {dormía cuando llegó el ángel}. El sueño ya estaba en marcha; la llegada lo interrumpe.
+>
+v dormir: dormir | to sleep | descansar con los ojos cerrados
+v orar: orar | to pray | hablar con Dios
+v cada: cada | each, every | uno por uno
+v año: ano | year | doce meses
+v región: região | region | zona, comarca
+v cuando: quando | when | en el momento en que
+v lejos: longe | far | a gran distancia
+v noche: noite | night | tiempo sin luz del sol
+v mientras: enquanto | while | durante el tiempo en que
+v haber: haver | to have (auxiliary); there to be | existir; verbo auxiliar
+r {-ar}: {-aba}. {-er} e {-ir}: {-ía}. | {-ar}: {-aba}. {-er} and {-ir}: {-ía}. | {-ar}: {-aba}. {-er} e {-ir}: {-ía}.
+r Irregulares: {era}, {iba}, {veía}. | Irregular: {era}, {iba}, {veía}. | Irregulares: {era}, {iba}, {veía}.
+r Fundo e costume: imperfeito. Fato terminado: pretérito. | Background and habit: imperfect. Finished event: preterite. | Fondo y costumbre: imperfecto. Hecho terminado: pretérito.
+n había | había | había :: {había} é o passado de {hay} e não muda no plural: {había un pozo}, {había muchos pastores}. | {había} is the past of {hay} and does not change in the plural: {había un pozo} "there was a well", {había muchos pastores} "there were many shepherds". | {había} es el pasado de {hay} y no cambia en plural: {había un pozo}, {había muchos pastores}.
+x Cuando yo era niño, hablaba como niño [1CO.13.11] :: Quando eu era menino, falava como menino. | When I was a child, I spoke like a child. | De pequeño me expresaba como los pequeños.
+x Había pastores en la misma región [LUK.2.8] :: Havia pastores naquela mesma região. | There were shepherds in the same region. | Por aquella zona andaban unos hombres con sus rebaños.
+x Y cuando aún estaba lejos, lo vio su padre [LUK.15.20] :: E, quando ainda estava longe, seu pai o viu. | And while he was still far off, his father saw him. | Le faltaba camino, y el padre ya lo distinguió.
+t O imperfeito | The imperfect | El imperfecto
+h Pessoa | Person | Persona || hablar || tener || ser || ir
+- yo || hablaba || tenía || era || iba
+- tú || hablabas || tenías || eras || ibas
+- él, ella, usted || hablaba || tenía || era || iba
+- nosotros || hablábamos || teníamos || éramos || íbamos
+- vosotros || hablabais || teníais || erais || ibais
+- ellos, ustedes || hablaban || tenían || eran || iban
+? Em {estaba lejos cuando lo vio su padre}, qual verbo traz o fato? | In {estaba lejos cuando lo vio su padre}, which verb brings the event? | En {estaba lejos cuando lo vio su padre}, ¿qué verbo trae el hecho? :: vio ;; estaba ;; os dois | both | los dos :: {vio} é pretérito: aconteceu num momento. {estaba} é imperfeito: descreve a situação. | {vio} is preterite: it happened at one moment. {estaba} is imperfect: it describes the situation. | {vio} es pretérito: ocurrió en un momento. {estaba} es imperfecto: describe la situación.
+_ Complete: «Un hombre ___ dos hijos» ({tener}, imperfeito). | Fill in: "Un hombre ___ dos hijos" ({tener}, imperfect). | Completa: «Un hombre ___ dos hijos» ({tener}, imperfecto). :: tenía :: Verbo em {-er}, terceira pessoa. | Verb in {-er}, third person. | Verbo en {-er}, tercera persona. :: Assim começa a parábola de Lucas 15:11: a situação da família se descreve no imperfeito. | So begins the parable of Luke 15:11: the family situation is described in the imperfect. | Así empieza la parábola de Lucas 15:11: la situación de la familia se describe en imperfecto.
+? «Nós íamos» ({ir}) é: | "We used to go" ({ir}) is: | El imperfecto de {nosotros} de {ir} es: :: íbamos ;; íamos ;; veíamos :: {ir} tem um imperfeito próprio, com {b}: {iba}, {íbamos}. | {ir} has its own imperfect, with {b}: {iba}, {íbamos}. | {ir} tiene un imperfecto propio, con {b}: {iba}, {íbamos}.
+& Ligue o pretérito ao imperfeito do mesmo verbo. | Match the preterite with the imperfect of the same verb. | Une el pretérito con el imperfecto del mismo verbo. :: habló = hablaba ;; tuvo = tenía ;; vio = veía ;; hizo = hacía :: O pretérito muda muito de um verbo a outro; o imperfeito é quase todo regular. | The preterite varies a lot from verb to verb; the imperfect is nearly all regular. | El pretérito varía mucho de un verbo a otro; el imperfecto es casi todo regular.
+
+# O perfeito, o particípio e o gerúndio | The perfect, participle and gerund | El perfecto, el participio y el gerundio
+~ he venido, has dicho, está orando
+@ verb
+% LUK.15.18, JHN.10.10, JHN.13.34
+<pt
+Há outro passado, formado com o presente de {haber} e o particípio: {he venido} «vim».
+
+## O particípio
+
+{-ar} faz {-ado}: {hablado}. {-er} e {-ir} fazem {-ido}: {comido}, {venido}. Alguns são irregulares: {hecho} «feito», {dicho} «dito», {visto} «visto», {escrito} «escrito», {puesto} «posto», {muerto} «morto», {abierto} «aberto», {vuelto} «voltado».
+
+## Com haber
+
+{he}, {has}, {ha}, {hemos}, {habéis}, {han} + particípio. O particípio não concorda: {ella ha venido}. Nada entra entre os dois verbos: {no he visto}. O auxiliar é {haber}, não {tener}.
+
+## O que ele diz
+
+Liga um fato passado ao presente: {he pecado} «pequei», e isso pesa agora. Não equivale ao nosso «tenho pecado», que fala de repetição. Na América se usa muito o pretérito no lugar dele.
+
+## O gerúndio
+
+{-ar} faz {-ando}; {-er} e {-ir} fazem {-iendo}: {orando}, {comiendo}. Com {estar}, mostra a ação em andamento: {está orando} «está orando». Alguns mudam: {diciendo}, {durmiendo}, {leyendo}.
+>
+<en
+There is another past, made with the present of {haber} and the participle: {he venido} "I have come".
+
+## The participle
+
+{-ar} makes {-ado}: {hablado} "spoken". {-er} and {-ir} make {-ido}: {comido} "eaten", {venido} "come". Some are irregular: {hecho} "done", {dicho} "said", {visto} "seen", {escrito} "written", {puesto} "put", {muerto} "died, dead", {abierto} "opened", {vuelto} "returned".
+
+## With haber
+
+{he}, {has}, {ha}, {hemos}, {habéis}, {han} + participle. The participle does not agree: {ella ha venido}. Nothing comes between the two verbs: {no he visto} "I have not seen". The helping verb is {haber}, not {tener}.
+
+## What it says
+
+It ties a past event to the present, much like the English "have done": {he pecado} "I have sinned", and it weighs now. In the Americas the preterite often takes its place.
+
+## The gerund
+
+{-ar} makes {-ando}; {-er} and {-ir} make {-iendo}: {orando}, {comiendo}. With {estar}, it shows the action in progress: {está orando} "he is praying". Some change: {diciendo}, {durmiendo}, {leyendo}. After a preposition Spanish uses the infinitive, not this form.
+>
+<es
+Hay otro pasado, formado con el presente de {haber} y el participio: {he venido}. Se llama pretérito perfecto compuesto.
+
+## El participio
+
+{-ar} hace {-ado}: {hablado}. {-er} e {-ir} hacen {-ido}: {comido}, {venido}. Algunos son irregulares: {hecho}, {dicho}, {visto}, {escrito}, {puesto}, {muerto}, {abierto}, {vuelto}.
+
+## Con haber
+
+{he}, {has}, {ha}, {hemos}, {habéis}, {han} + participio. El participio no concuerda: {ella ha venido}. Nada entra entre los dos verbos: {no he visto}. El auxiliar es {haber}, no {tener}.
+
+## Qué dice
+
+Une un hecho pasado con el presente: {he pecado}, y eso pesa ahora. En gran parte de España se usa para lo ocurrido hoy; en América se prefiere muchas veces el pretérito simple.
+
+## El gerundio
+
+{-ar} hace {-ando}; {-er} e {-ir} hacen {-iendo}: {orando}, {comiendo}. Con {estar} muestra la acción en marcha: {está orando}. Algunos cambian: {diciendo}, {durmiendo}, {leyendo}.
+>
+v haber: haver, ter (auxiliar) | to have (auxiliary) | verbo que forma los tiempos compuestos
+v hecho=hacer: feito | done, made | realizado, terminado
+v dicho=decir: dito | said | expresado con palabras
+v visto=ver: visto | seen | percibido con los ojos
+v escrito=escribir: escrito | written | puesto en papel
+v pecar: pecar | to sin | faltar a la ley de Dios
+v contra: contra | against | en oposición a
+v aprender: aprender | to learn | adquirir un conocimiento
+v abundancia: abundância | abundance | gran cantidad
+v como: como | as, like | del mismo modo que
+r {haber} no presente + particípio sem concordância. | Present of {haber} + participle without agreement. | Presente de {haber} + participio sin concordancia.
+r Particípio: {-ado}, {-ido}; irregulares {hecho}, {dicho}, {visto}, {escrito}, {puesto}. | Participle: {-ado}, {-ido}; irregular {hecho}, {dicho}, {visto}, {escrito}, {puesto}. | Participio: {-ado}, {-ido}; irregulares {hecho}, {dicho}, {visto}, {escrito}, {puesto}.
+r {estar} + {-ando} ou {-iendo}: ação em andamento. | {estar} + {-ando} or {-iendo}: action in progress. | {estar} + {-ando} o {-iendo}: acción en marcha.
+n Antes de outro passado | Before another past | Antes de otro pasado :: Com o imperfeito de {haber}, o fato fica anterior a outro: {había venido} «tinha vindo». A Reina-Valera usa também {hubo tomado}, de sentido parecido e hoje raro. | With the imperfect of {haber}, the event comes before another one: {había venido} "he had come". The Reina-Valera also uses {hubo tomado}, close in meaning and rare today. | Con el imperfecto de {haber}, el hecho queda antes de otro: {había venido}. La Reina-Valera usa también {hubo tomado}, de sentido parecido y hoy raro.
+x he pecado contra el cielo y contra ti [LUK.15.18] :: Pequei contra o céu e contra ti. | I have sinned against heaven and against you. | Le falté a Dios y también a ti.
+x yo he venido para que tengan vida [JHN.10.10] :: Eu vim para que tenham vida. | I have come so that they may have life. | Estoy aquí para que puedan vivir.
+x como yo os he amado [JHN.13.34] :: Como eu vos amei | as I have loved you | igual que los quise yo
+t haber e o particípio | haber and the participle | haber y el participio
+h Pessoa | Person | Persona || haber || hablar || venir || decir
+- yo || he || hablado || venido || dicho
+- tú || has || hablado || venido || dicho
+- él, ella, usted || ha || hablado || venido || dicho
+- nosotros || hemos || hablado || venido || dicho
+- vosotros || habéis || hablado || venido || dicho
+- ellos, ustedes || han || hablado || venido || dicho
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Ella ha venido ;; Ella ha venida ;; Ella tiene venido :: Com {haber} o particípio não muda, e o auxiliar não é {tener}. | With {haber} the participle does not change, and the helping verb is not {tener}. | Con {haber} el participio no cambia, y el auxiliar no es {tener}.
+_ Complete com o particípio de {ver}: «No he ___ al rey». | Fill in with the participle of {ver}: "No he ___ al rey". | Completa con el participio de {ver}: «No he ___ al rey». :: visto :: É irregular: não termina em {-ido}. | It is irregular: it does not end in {-ido}. | Es irregular: no termina en {-ido}. :: {ver} faz {visto}: {no he visto} «não vi». | {ver} makes {visto}: {no he visto} "I have not seen". | {ver} hace {visto}: {no he visto}.
+? {Está orando} quer dizer que ele: | {Está orando} means that he: | {Está orando} quiere decir que él: :: ora neste momento | is praying at this moment | ora en este momento ;; já terminou de orar | has finished praying | ya terminó de orar ;; vai orar amanhã | will pray tomorrow | va a orar mañana :: {estar} + gerúndio mostra a ação em andamento. | {estar} + gerund shows the action in progress. | {estar} + gerundio muestra la acción en marcha.
+& Ligue o infinitivo ao particípio. | Match the infinitive with the participle. | Une el infinitivo con el participio. :: hacer = hecho ;; poner = puesto ;; morir = muerto ;; volver = vuelto :: Os quatro são irregulares e muito frequentes na Bíblia. | All four are irregular and very frequent in the Bible. | Los cuatro son irregulares y muy frecuentes en la Biblia.
+
+# O futuro e o condicional | The future and the conditional | El futuro y el condicional
+~ faltará, vendré, daría
+@ verb
+% PSA.23.1, MAT.22.39, JHN.4.10
+<pt
+Os dois tempos usam o infinitivo inteiro como base, para as três famílias.
+
+## O futuro
+
+Infinitivo + {-é}, {-ás}, {-á}, {-emos}, {-éis}, {-án}: {hablaré} «falarei», {creerás} «crerás», {vivirán} «viverão». Só «nós» fica sem acento: {hablaremos}.
+
+## O condicional
+
+Infinitivo + {-ía}, {-ías}, {-ía}, {-íamos}, {-íais}, {-ían}: {hablaría} «falaria».
+
+## As bases que mudam
+
+São as mesmas nos dois tempos: {tendré} «terei», {vendré} «virei», {pondré} «porei», {saldré} «sairei», {podré} «poderei», {sabré} «saberei», {haré} «farei», {diré} «direi», {querré} «quererei», {habrá} «haverá».
+
+## Para que servem
+
+O futuro anuncia, promete e, na lei bíblica, manda: {amarás} «amarás». Também levanta uma hipótese: {¿quién será?} «quem será?». O condicional diz o que aconteceria: {te daría agua} «te daria água». Serve ainda para pedir com delicadeza.
+
+## No meio, não
+
+O pronome não entra no verbo como em «dar-te-ei». Fica antes: {te daré}.
+>
+<en
+Both tenses use the whole infinitive as their base, for all three families.
+
+## The future
+
+Infinitive + {-é}, {-ás}, {-á}, {-emos}, {-éis}, {-án}: {hablaré} "I will speak", {creerás} "you will believe", {vivirán} "they will live". Only "we" has no accent: {hablaremos}.
+
+## The conditional
+
+Infinitive + {-ía}, {-ías}, {-ía}, {-íamos}, {-íais}, {-ían}: {hablaría} "I would speak".
+
+## Bases that change
+
+They are the same in both tenses: {tendré} "I will have", {vendré} "I will come", {pondré} "I will put", {saldré} "I will go out", {podré} "I will be able", {sabré} "I will know", {haré} "I will do", {diré} "I will say", {querré} "I will want", {habrá} "there will be".
+
+## What they are for
+
+The future announces, promises and, in biblical law, commands: {amarás} "you shall love". It also makes a guess: {¿quién será?} "who can it be?". The conditional says what would happen: {te daría agua} "he would give you water". It also makes a request polite.
+
+## One word, not two
+
+English needs "will" and "would"; Spanish puts everything in the ending. A pronoun goes before the verb: {te daré} "I will give you".
+>
+<es
+Los dos tiempos usan el infinitivo entero como base, para las tres familias.
+
+## El futuro
+
+Infinitivo + {-é}, {-ás}, {-á}, {-emos}, {-éis}, {-án}: {hablaré}, {creerás}, {vivirán}. Solo «nosotros» va sin tilde: {hablaremos}.
+
+## El condicional
+
+Infinitivo + {-ía}, {-ías}, {-ía}, {-íamos}, {-íais}, {-ían}: {hablaría}.
+
+## Las bases que cambian
+
+Son las mismas en los dos tiempos: {tendré}, {vendré}, {pondré}, {saldré}, {podré}, {sabré}, {haré}, {diré}, {querré}, {habrá}.
+
+## Para qué sirven
+
+El futuro anuncia, promete y, en la ley bíblica, manda: {amarás}. También expresa una suposición sobre el presente: {¿quién será?}. El condicional dice lo que ocurriría: {te daría agua}. Sirve además para pedir algo con cortesía.
+
+## El pronombre
+
+Con estos tiempos el pronombre va delante del verbo: {te daré}. En la conversación, el futuro se sustituye a menudo por {ir a} + infinitivo.
+>
+v faltar: faltar | to be lacking | no haber lo necesario
+v prójimo: próximo | neighbor | cualquier otra persona
+v mismo: mesmo | same; self | igual, no otro
+v preparar: preparar | to prepare | dejar listo
+v resucitar: ressuscitar | to rise from the dead | volver a la vida
+v mañana: amanhã | tomorrow | en el día siguiente a hoy
+v quién: quem | who | qué persona
+v responder: responder | to answer | contestar
+v ley: lei | law | norma que obliga
+v reino: reino | kingdom | territorio de un rey
+r Infinitivo + {-é}, {-ás}, {-á}, {-emos}, {-éis}, {-án}. | Infinitive + {-é}, {-ás}, {-á}, {-emos}, {-éis}, {-án}. | Infinitivo + {-é}, {-ás}, {-á}, {-emos}, {-éis}, {-án}.
+r Infinitivo + {-ía}, {-ías}, {-ía}, {-íamos}, {-íais}, {-ían}. | Infinitive + {-ía}, {-ías}, {-ía}, {-íamos}, {-íais}, {-ían}. | Infinitivo + {-ía}, {-ías}, {-ía}, {-íamos}, {-íais}, {-ían}.
+r Mesma base nos dois: {tendré}, {tendría}; {haré}, {haría}. | Same base in both: {tendré}, {tendría}; {haré}, {haría}. | Misma base en los dos: {tendré}, {tendría}; {haré}, {haría}.
+n O futuro que manda | The commanding future | El futuro que manda :: Nos mandamentos, o futuro é ordem: {No matarás} «não matarás». A forma é de futuro, a força é de lei. | In the commandments the future is an order: {No matarás} "you shall not kill". The form is future, the force is law. | En los mandamientos el futuro es una orden: {No matarás}. La forma es de futuro, la fuerza es de ley.
+x nada me faltará [PSA.23.1] :: Nada me faltará. | I will lack nothing. | Tendré todo lo que necesito.
+x Amarás a tu prójimo como a ti mismo. [MAT.22.39] :: Amarás o teu próximo como a ti mesmo. | You shall love your neighbor as yourself. | Quiere a los demás tanto como te quieres tú.
+x tú le pedirías, y él te daría agua viva [JHN.4.10] :: Tu lhe pedirias, e ele te daria água viva. | You would ask him, and he would give you living water. | Le rogarías, y recibirías de él un agua que da vida.
+t Futuro e condicional | Future and conditional | Futuro y condicional
+h Pessoa | Person | Persona || amar || tener || amar (condicional) | amar (conditional) | amar (condicional)
+- yo || amaré || tendré || amaría
+- tú || amarás || tendrás || amarías
+- él, ella, usted || amará || tendrá || amaría
+- nosotros || amaremos || tendremos || amaríamos
+- vosotros || amaréis || tendréis || amaríais
+- ellos, ustedes || amarán || tendrán || amarían
+? Qual é o futuro de {venir} para «eu»? | What is the "I" future of {venir}? | ¿Cuál es el futuro de {yo} de {venir}? :: vendré ;; veniré ;; vendría :: A base de {venir} é {vendr-}. {vendría} é o condicional. | The base of {venir} is {vendr-}. {vendría} is the conditional. | La base de {venir} es {vendr-}. {vendría} es el condicional.
+_ Complete: «Ellos ___ en paz» ({vivir}, futuro). | Fill in: "Ellos ___ en paz" ({vivir}, future). | Completa: «Ellos ___ en paz» ({vivir}, futuro). :: vivirán :: Infinitivo inteiro e o final de «eles». | Whole infinitive and the "they" ending. | Infinitivo entero y el final de «ellos». :: O futuro de «eles» é {-án}, com acento. | The "they" future is {-án}, with an accent. | El futuro de «ellos» es {-án}, con tilde.
+? {Te daría agua} quer dizer: | {Te daría agua} means: | {Te daría agua} indica: :: daria, se fosse o caso | he would give it, given a condition | algo que ocurriría con una condición ;; dará com certeza | he will certainly give it | algo que ocurrirá con seguridad ;; deu ontem | he gave it yesterday | algo que ocurrió ayer :: {-ía} sobre o infinitivo é o condicional: depende de uma condição. | {-ía} on the infinitive is the conditional: it depends on a condition. | {-ía} sobre el infinitivo es el condicional: depende de una condición.
+& Ligue o infinitivo ao seu futuro. | Match the infinitive with its future form. | Une el infinitivo con su futuro. :: poder = podré ;; hacer = haré ;; decir = diré ;; salir = saldré :: Os finais são regulares; só a base encurta ou ganha {d}. | The endings are regular; only the base shortens or gains {d}. | Los finales son regulares; solo la base se acorta o gana {d}.
+
+# O imperativo | The imperative | El imperativo
+~ habla, venid, no temas
+@ verb
+% MAT.11.28, 1SA.3.10, JHN.4.7, MAT.6.11
+<pt
+O imperativo dá ordem, conselho ou faz pedido.
+
+## tú
+
+É igual ao «ele» do presente: {habla} «fala», {cree} «crê», {escribe} «escreve». Oito são curtos: {di} «dize», {haz} «faze», {ve} «vai», {ven} «vem», {pon} «põe», {sal} «sai», {ten} «tem», {sé} «sê».
+
+## vosotros
+
+Troca-se o {-r} do infinitivo por {-d}: {hablad} «falai», {creed} «crede», {venid} «vinde». É a forma do plural na Reina-Valera 1960.
+
+## usted, ustedes, nosotros
+
+Trocam a vogal: {-ar} passa a {e}, {-er} e {-ir} passam a {a}. {hable}, {hablen} «fale, falem»; {coma}, {coman}; {oremos} «oremos».
+
+## A proibição
+
+{no} + essas formas de vogal trocada, também com «tu» e «vós»: {no hables}, {no temas} «não temas», {no temáis} «não temais».
+
+## Os pronomes
+
+Na ordem, grudam no fim: {dame} «dá-me», {dánoslo} «dá-no-lo». Na proibição, vêm antes: {no me des}.
+>
+<en
+The imperative gives an order, advice or a request.
+
+## tú
+
+It is the same as "he" in the present: {habla} "speak", {cree} "believe", {escribe} "write". Eight are short: {di} "say", {haz} "do", {ve} "go", {ven} "come", {pon} "put", {sal} "go out", {ten} "have, hold", {sé} "be".
+
+## vosotros
+
+Replace the {-r} of the infinitive with {-d}: {hablad}, {creed}, {venid}. This is the plural form in the Reina-Valera 1960.
+
+## usted, ustedes, nosotros
+
+They switch the vowel: {-ar} takes {e}, {-er} and {-ir} take {a}. {hable}, {hablen} "speak"; {coma}, {coman} "eat"; {oremos} "let us pray".
+
+## Forbidding
+
+{no} + those forms with the switched vowel, also with "you" singular and plural: {no hables} "do not speak", {no temas}, {no temáis} "do not fear".
+
+## Pronouns
+
+In an order they stick to the end: {dame} "give me", {dánoslo} "give it to us". In a prohibition they go before: {no me des} "do not give me".
+>
+<es
+El imperativo da una orden, un consejo o hace una petición.
+
+## tú
+
+Es igual a la forma de «él» del presente: {habla}, {cree}, {escribe}. Ocho son cortos: {di}, {haz}, {ve}, {ven}, {pon}, {sal}, {ten}, {sé}. Este último lleva tilde, a diferencia del pronombre «se».
+
+## vosotros
+
+Se cambia la {-r} del infinitivo por {-d}: {hablad}, {creed}, {venid}. Es la forma del plural en la Reina-Valera 1960.
+
+## usted, ustedes, nosotros
+
+Cambian la vocal: {-ar} pasa a {e}, {-er} e {-ir} pasan a {a}. {hable}, {hablen}; {coma}, {coman}; {oremos}.
+
+## La prohibición
+
+{no} + esas formas de vocal cambiada, también con {tú} y {vosotros}: {no hables}, {no temas}, {no temáis}. Al hablar a alguien, no se prohíbe con el infinitivo ni con la forma de la orden.
+
+## Los pronombres
+
+En la orden se pegan al final: {dame}, {dánoslo}. En la prohibición van delante: {no me des}.
+>
+v temer: temer | to fear | tener miedo
+v venid=venir: vinde | come (plural) | acercaos
+v beber: beber | to drink | tomar un líquido
+v escuchar: escutar | to listen | oír con atención
+v siervo: servo | servant | el que sirve a un señor
+v mirar: olhar | to look | dirigir los ojos a algo
+v andar: andar | to walk | ir a pie, caminar
+v descansar: descansar | to rest | reponer fuerzas
+v palabra: palavra | word | lo que se dice; término
+v miedo: medo | fear | sentimiento ante un peligro
+r {tú}: forma de «ele»; {vosotros}: infinitivo com {-d}. | {tú}: the "he" form; {vosotros}: infinitive with {-d}. | {tú}: forma de «él»; {vosotros}: infinitivo con {-d}.
+r Proibição: {no} + vogal trocada ({hablas}, {no hables}; {temes}, {no temas}). | Forbidding: {no} + switched vowel ({hablas}, {no hables}; {temes}, {no temas}). | Prohibición: {no} + vocal cambiada ({hablas}, {no hables}; {temes}, {no temas}).
+r Ordem: pronome no fim. Proibição: pronome antes. | Order: pronoun at the end. Prohibition: pronoun before. | Orden: pronombre al final. Prohibición: pronombre delante.
+n O d que cai | The d that drops | La d que cae :: Com {os}, o {-d} de {vosotros} desaparece: {amad} + {os} dá {amaos} «amai-vos», e {arrepentid} + {os} dá {arrepentíos}. | With {os}, the {-d} of {vosotros} disappears: {amad} + {os} gives {amaos} "love one another", and {arrepentid} + {os} gives {arrepentíos} "repent". | Con {os}, la {-d} de {vosotros} desaparece: {amad} + {os} da {amaos}, y {arrepentid} + {os} da {arrepentíos}.
+x Venid a mí todos los que estáis trabajados y cargados [MAT.11.28] :: Vinde a mim, todos os que estais cansados e sobrecarregados. | Come to me, all you who are weary and burdened. | Acérquense todos los que no pueden más.
+x Habla, porque tu siervo oye. [1SA.3.10] :: Fala, porque o teu servo ouve. | Speak, for your servant is listening. | Dime lo que quieras, que te escucho.
+x Dame de beber. [JHN.4.7] :: Dá-me de beber. | Give me a drink. | Quisiera un poco de agua.
+t Ordem e proibição | Order and prohibition | Orden y prohibición
+h Pessoa | Person | Persona || Ordem | Order | Orden || Proibição | Prohibition | Prohibición
+- tú || habla, come || no hables, no comas
+- usted || hable, coma || no hable, no coma
+- nosotros || hablemos, comamos || no hablemos, no comamos
+- vosotros || hablad, comed || no habléis, no comáis
+- ustedes || hablen, coman || no hablen, no coman
+? Como se diz «não temas» ({temer})? | How do you say "do not fear" ({temer})? | ¿Cuál es la prohibición correcta con {tú}? :: no temas ;; no teme ;; no temer :: A proibição com {tú} troca a vogal: {temes}, {no temas}. | The prohibition with {tú} switches the vowel: {temes}, {no temas}. | La prohibición con {tú} cambia la vocal: {temes}, {no temas}.
+_ Complete com o imperativo de {vosotros}: «___ a mí» ({venir}). | Fill in with the {vosotros} imperative: "___ a mí" ({venir}). | Completa con el imperativo de {vosotros}: «___ a mí» ({venir}). :: venid :: Olhe a última letra do infinitivo. | Look at the last letter of the infinitive. | Fíjate en la última letra del infinitivo. :: O {-r} de {venir} vira {-d}. | The {-r} of {venir} becomes {-d}. | La {-r} de {venir} pasa a {-d}.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: No me digas ;; No dime ;; No digasme :: Na proibição, o pronome vem antes do verbo, e a vogal muda. | In a prohibition, the pronoun goes before the verb, and the vowel changes. | En la prohibición, el pronombre va delante del verbo, y la vocal cambia.
+& Ligue o infinitivo ao imperativo de {tú}. | Match the infinitive with the {tú} imperative. | Une el infinitivo con el imperativo de {tú}. :: hacer = haz ;; ir = ve ;; venir = ven ;; ser = sé :: São quatro das oito formas curtas. | They are four of the eight short forms. | Son cuatro de las ocho formas cortas.
+
+# O subjuntivo | The subjunctive | El subjuntivo
+~ venga tu reino, para que tengan vida
+@ verb
+% MAT.6.10, JHN.10.10, LUK.23.42, JHN.15.12
+<pt
+O indicativo afirma um fato. O subjuntivo apresenta algo como desejado, incerto ou ainda por acontecer.
+
+## O presente
+
+Parte-se da forma de «eu» e troca-se a vogal: {hablo}, {hable}; {tengo}, {tenga}; {digo}, {diga}. Seis não seguem o «eu»: {sea} (ser), {esté} (estar), {vaya} (ir), {sepa} (saber), {dé} (dar), {haya} (haber).
+
+## Quando usar
+
+Depois de vontade: {quiero que vengas} «quero que venhas». Depois de {para que}: {para que tengan vida}. Ao negar uma crença: {no creo que sea así} «não creio que seja assim». Em votos: {venga tu reino} «venha o teu reino».
+
+## Quando, no futuro
+
+Onde o português diz «quando vieres», o espanhol usa o presente do subjuntivo: {cuando vengas}. Com {si}, que é o «se» da condição, usa-se o indicativo: {si vienes} «se vieres».
+
+## O passado
+
+Vem de «eles» do pretérito, sem {-ron}: {hablaron}, {hablara} ou {hablase}; {tuvieron}, {tuviera} ou {tuviese}. As duas formas valem o mesmo: {quería que viniera} «queria que viesse».
+>
+<en
+The indicative states a fact. The subjunctive presents something as wished, uncertain or still to come. English has only traces of it, as in "I ask that he come".
+
+## The present
+
+Start from the "I" form and switch the vowel: {hablo}, {hable}; {tengo}, {tenga}; {digo}, {diga}. Six do not follow the "I" form: {sea} (ser), {esté} (estar), {vaya} (ir), {sepa} (saber), {dé} (dar), {haya} (haber).
+
+## When to use it
+
+After a wish: {quiero que vengas} "I want you to come". After {para que} "so that": {para que tengan vida}. When denying a belief: {no creo que sea así} "I do not think it is so". In wishes: {venga tu reino} "your kingdom come".
+
+## When, in the future
+
+English says "when you come", with the present. For something still to come, Spanish uses the present subjunctive: {cuando vengas}. With {si} "if", it is the indicative: {si vienes} "if you come".
+
+## The past
+
+It comes from the "they" form of the preterite, without {-ron}: {hablaron}, {hablara} or {hablase}; {tuvieron}, {tuviera} or {tuviese}. The two forms mean the same: {quería que viniera} "he wanted him to come".
+>
+<es
+El indicativo afirma un hecho. El subjuntivo presenta algo como deseado, incierto o todavía por ocurrir.
+
+## El presente
+
+Se parte de la forma de «yo» y se cambia la vocal: {hablo}, {hable}; {tengo}, {tenga}; {digo}, {diga}. Seis no siguen al «yo»: {sea} (ser), {esté} (estar), {vaya} (ir), {sepa} (saber), {dé} (dar), {haya} (haber).
+
+## Cuándo usarlo
+
+Tras la voluntad: {quiero que vengas}. Tras {para que}: {para que tengan vida}. Al negar una creencia: {no creo que sea así}. En los deseos: {venga tu reino}.
+
+## Cuando, en el futuro
+
+Si el hecho aún no ha ocurrido, {cuando} pide subjuntivo: {cuando vengas}. Con el {si} de condición se usa el indicativo: {si vienes}. No se dice «si vengas».
+
+## El pasado
+
+Viene de «ellos» del pretérito, sin {-ron}: {hablaron}, {hablara} o {hablase}; {tuvieron}, {tuviera} o {tuviese}. Las dos formas valen lo mismo: {quería que viniera}. La Reina-Valera prefiere la de {-se}.
+>
+v desear: desejar | to wish | querer algo con ganas
+v para que: para que | so that | con el fin de que
+v si: se | if | en el caso de que
+v voluntad: vontade | will | deseo, decisión
+v acordarse: lembrar-se | to remember | tener en la memoria
+v esperar: esperar | to hope; to wait | confiar en que algo ocurra; aguardar
+v así: assim | so, in this way | de esta manera
+v salvar: salvar | to save | librar de un peligro
+v pueblo: povo | people | conjunto de gente de una nación
+v mundo: mundo | world | la tierra y sus habitantes
+r «Eu» do presente com a vogal trocada: {tengo}, {tenga}. | The present "I" with the vowel switched: {tengo}, {tenga}. | «Yo» del presente con la vocal cambiada: {tengo}, {tenga}.
+r {quiero que} e {para que} pedem subjuntivo. | {quiero que} and {para que} take the subjunctive. | {quiero que} y {para que} piden subjuntivo.
+r Futuro: {cuando} + subjuntivo; {si} + presente do indicativo. | Future: {cuando} + subjunctive; {si} + present indicative. | Futuro: {cuando} + subjuntivo; {si} + presente de indicativo.
+n Formas em -re | Forms in -re | Formas en -re :: A Reina-Valera guarda um futuro do subjuntivo, irmão do nosso: {si me fuere} «se eu for», em João 14:3. No espanhol de hoje, quase só aparece em leis. | The Reina-Valera keeps an old future subjunctive: {si me fuere} "if I go", in John 14:3. In today's Spanish it hardly appears outside legal texts. | La Reina-Valera guarda un futuro de subjuntivo: {si me fuere}, en Juan 14:3. En el español de hoy casi solo aparece en textos legales; se diría «si me voy».
+x Venga tu reino. [MAT.6.10] :: Venha o teu reino. | Your kingdom come. | Que llegue pronto tu gobierno.
+x Que os améis unos a otros [JHN.15.12] :: Que vos ameis uns aos outros | that you love one another | que haya cariño entre ustedes
+x Acuérdate de mí cuando vengas en tu reino. [LUK.23.42] :: Lembra-te de mim quando vieres no teu reino. | Remember me when you come into your kingdom. | No me olvides el día en que llegues a reinar.
+t O presente do subjuntivo | The present subjunctive | El presente de subjuntivo
+h Pessoa | Person | Persona || hablar || tener || ser || ir
+- yo || hable || tenga || sea || vaya
+- tú || hables || tengas || seas || vayas
+- él, ella, usted || hable || tenga || sea || vaya
+- nosotros || hablemos || tengamos || seamos || vayamos
+- vosotros || habléis || tengáis || seáis || vayáis
+- ellos, ustedes || hablen || tengan || sean || vayan
+? Complete com o futuro em mente: {Cuando ___, hablamos}. | Fill in with the future in mind: {Cuando ___, hablamos}. | Completa pensando en el futuro: {Cuando ___, hablamos}. :: vengas ;; vendrás ;; vendrías :: Depois de {cuando}, o que ainda não aconteceu vai no presente do subjuntivo, não no futuro. | After {cuando}, what has not happened yet goes in the present subjunctive, not in the future. | Tras {cuando}, lo que aún no ha ocurrido va en presente de subjuntivo, no en futuro.
+_ Complete: «Quiero que tú ___ la verdad» ({decir}). | Fill in: "Quiero que tú ___ la verdad" ({decir}). | Completa: «Quiero que tú ___ la verdad» ({decir}). :: digas :: Parta da forma de «eu» do presente. | Start from the present "I" form. | Parte de la forma de «yo» del presente. :: {digo} dá {diga}, e com {tú} junta-se {-s}. {quiero que} pede subjuntivo. | {digo} gives {diga}, and {tú} adds {-s}. {quiero que} takes the subjunctive. | {digo} da {diga}, y con {tú} se añade {-s}. {quiero que} pide subjuntivo.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Si vienes, te doy pan ;; Si vengas, te doy pan ;; Si vendrás, te doy pan :: O {si} de condição, para algo possível, vai com o presente do indicativo. | The {si} of condition, for something possible, goes with the present indicative. | El {si} de condición, para algo posible, va con el presente de indicativo.
+& Ligue o infinitivo ao presente do subjuntivo. | Match the infinitive with the present subjunctive. | Une el infinitivo con el presente de subjuntivo. :: ser = sea ;; ir = vaya ;; saber = sepa ;; haber = haya :: São quatro dos seis verbos que não seguem a forma de «eu». | They are four of the six verbs that do not follow the "I" form. | Son cuatro de los seis verbos que no siguen la forma de «yo».
+
+# A voz passiva | The passive voice | La voz pasiva
+~ fue hecho, está escrito, se os dará
+@ verb
+% JHN.1.10, MAT.7.7, ROM.8.36
+<pt
+Na passiva, o sujeito não age: recebe a ação. O espanhol tem três maneiras de dizer isso.
+
+## ser + particípio
+
+{El mundo fue hecho por él} «o mundo foi feito por ele». O particípio concorda com o sujeito: {las cosas fueron hechas} «as coisas foram feitas». Quem age vem com {por}.
+
+## se + verbo
+
+É a forma mais comum no dia a dia, quando não se diz quem age: {se abre la puerta} «abre-se a porta». O verbo concorda com a coisa: {se venden casas} «vendem-se casas», no plural.
+
+## estar + particípio
+
+Mostra o resultado, não a ação: {está escrito} «está escrito». Compare {la puerta fue abierta}, alguém abriu, com {la puerta está abierta}, é assim que ela se encontra.
+
+## Quando ninguém é nomeado
+
+Também se usa a terceira pessoa do plural: {llaman a la puerta} «batem à porta». E {se} + verbo no singular pode valer para as pessoas em geral: {aquí se vive bien} «aqui se vive bem».
+>
+<en
+In the passive, the subject does not act: it receives the action. Spanish has three ways to say this.
+
+## ser + participle
+
+{El mundo fue hecho por él} "the world was made by him". The participle agrees with the subject: {las cosas fueron hechas} "the things were made". The one who acts comes with {por} "by".
+
+## se + verb
+
+This is the most common form in daily use, when the doer is not named: {se abre la puerta} "the door is opened". The verb agrees with the thing: {se venden casas} "houses are sold", in the plural.
+
+## estar + participle
+
+It shows the result, not the action: {está escrito} "it is written". Compare {la puerta fue abierta}, someone opened it, with {la puerta está abierta}, that is how it stands now. English "was opened" and "was open" make the same difference.
+
+## When nobody is named
+
+The third person plural is used too: {llaman a la puerta} "someone is knocking". And {se} + a singular verb can stand for people in general: {aquí se vive bien} "one lives well here".
+>
+<es
+En la pasiva, el sujeto no actúa: recibe la acción. El español tiene tres maneras de decirlo.
+
+## ser + participio
+
+{El mundo fue hecho por él}. El participio concuerda con el sujeto: {las cosas fueron hechas}. Quien actúa va con {por} y se llama complemento agente.
+
+## se + verbo
+
+Es la forma más común en el uso diario, cuando no se dice quién actúa: {se abre la puerta}. El verbo concuerda con la cosa: {se venden casas}, en plural. Se llama pasiva refleja.
+
+## estar + participio
+
+Muestra el resultado, no la acción: {está escrito}. Compara {la puerta fue abierta}, es decir, alguien la abrió, con {la puerta está abierta}, es decir, así se encuentra.
+
+## Cuando no se nombra a nadie
+
+También se usa la tercera persona del plural: {llaman a la puerta}. Y {se} con el verbo en singular puede valer para la gente en general: {aquí se vive bien}.
+>
+v abrir: abrir | to open | separar lo que está cerrado
+v cerrar: fechar | to close | lo contrario de abrir
+v por: por | by, for, through | indica quién hace la acción o la causa
+v cosa: coisa | thing | objeto, asunto
+v vender: vender | to sell | dar algo a cambio de dinero
+v hallar: achar, encontrar | to find | encontrar
+v santificar: santificar | to hallow | tratar como santo
+v aquí: aqui | here | en este lugar
+v nombre: nome | name | palabra con que se llama a alguien
+v llamado=llamar: chamado | called | nombrado; invitado
+r {ser} + particípio que concorda + {por}. | {ser} + agreeing participle + {por}. | {ser} + participio que concuerda + {por}.
+r Com {se}, o verbo concorda com a coisa: {se venden casas}. | With {se}, the verb agrees with the thing: {se venden casas}. | Con {se}, el verbo concuerda con la cosa: {se venden casas}.
+r {estar} + particípio: o resultado. | {estar} + participle: the result. | {estar} + participio: el resultado.
+n Deus sem ser nomeado | God left unnamed | Dios sin ser nombrado :: Em {se os dará} «vos será dado», de Mateus 7:7, não se diz quem dá. O contexto, no versículo 11, mostra que é o Pai. | In {se os dará} "it will be given to you", in Matthew 7:7, the giver is not named. The context, in verse 11, shows that it is the Father. | En {se os dará}, de Mateo 7:7, no se dice quién da. El contexto, en el versículo 11, muestra que es el Padre.
+x el mundo por él fue hecho [JHN.1.10] :: O mundo foi feito por ele. | The world was made through him. | Él hizo cuanto existe.
+x Pedid, y se os dará [MAT.7.7] :: Pedi, e vos será dado. | Ask, and it will be given to you. | Soliciten y recibirán.
+x Como está escrito [ROM.8.36] :: Como está escrito | as it is written | según dice el texto
+t Três maneiras | Three ways | Tres maneras
+h Forma | Form | Forma || Exemplo | Example | Ejemplo || O que mostra | What it shows | Qué muestra
+- ser + particípio | ser + participle | ser + participio || La carta fue escrita por Pablo || a ação e quem age | the action and the doer | la acción y quién actúa
+- se + verbo | se + verb | se + verbo || Se escribió una carta || a ação, sem quem age | the action, without the doer | la acción, sin quien actúa
+- estar + particípio | estar + participle | estar + participio || La carta está escrita || o resultado | the result | el resultado
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Las cosas fueron hechas por él ;; Las cosas fueron hecho por él ;; Las cosas fue hechas por él :: O verbo vai no plural, e o particípio concorda: {cosas}, {hechas}. | The verb is plural, and the participle agrees: {cosas}, {hechas}. | El verbo va en plural, y el participio concuerda: {cosas}, {hechas}.
+_ Complete: «Se ___ casas» ({vender}, presente). | Fill in: "Se ___ casas" ({vender}, present). | Completa: «Se ___ casas» ({vender}, presente). :: venden :: O verbo olha para {casas}. | The verb looks to {casas}. | El verbo mira a {casas}. :: Com {se}, a coisa vendida é o sujeito: {casas} é plural, e o verbo também. | With {se}, the thing sold is the subject: {casas} is plural, and so is the verb. | Con {se}, la cosa vendida es el sujeto: {casas} es plural, y el verbo también.
+? {La puerta está cerrada} diz: | {La puerta está cerrada} tells: | {La puerta está cerrada} dice: :: em que estado a porta se encontra | what state the door is in | en qué estado se encuentra la puerta ;; quem fechou a porta | who shut the door | quién cerró la puerta ;; que alguém vai fechar a porta | that someone will shut the door | que alguien va a cerrar la puerta :: {estar} + particípio mostra o resultado. Para a ação se diria {fue cerrada}. | {estar} + participle shows the result. For the action it would be {fue cerrada}. | {estar} + participio muestra el resultado. Para la acción se diría {fue cerrada}.
+& Ligue o sujeito ao resto da frase. | Match the subject with the rest of the sentence. | Une el sujeto con el resto de la frase. :: El libro = fue escrito ;; La carta = fue escrita ;; Los libros = fueron escritos ;; Las cartas = fueron escritas :: Com {ser}, o particípio segue o gênero e o número do sujeito. | With {ser}, the participle follows the gender and number of the subject. | Con {ser}, el participio sigue el género y el número del sujeto.

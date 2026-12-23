@@ -2,142 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
-  title: T('O imperativo'),
-  subtitle: T('habla, hable, hablad — dímelo!'),
+  title: T('O subjuntivo'),
+  subtitle: T('venga tu reino, para que tengan vida'),
   section: T('Os verbos'),
-  body: C(`## O afirmativo com {tú} é o presente
+  bibleRef: ['MAT.6.10', 'JHN.10.10', 'LUK.23.42', 'JHN.15.12'],
+  body: C(`O indicativo afirma um fato. O subjuntivo apresenta algo como desejado, incerto ou ainda por acontecer.
 
-O imperativo afirmativo para {tú} tem exatamente a forma da 3ª pessoa do presente: {habla} «fala!» · {come} «come!» · {vive} «vive!» · {escribe} «escreve!». Não há nenhuma marca que diferencie as duas — o contexto decide.
+## O presente
 
-## O formal (usted) é o subjuntivo
+Parte-se da forma de «eu» e troca-se a vogal: {hablo}, {hable}; {tengo}, {tenga}; {digo}, {diga}. Seis não seguem o «eu»: {sea} (ser), {esté} (estar), {vaya} (ir), {sepa} (saber), {dé} (dar), {haya} (haber).
 
-Para {usted} e para {ustedes} o imperativo afirmativo usa o **subjuntivo presente**: {hable} «fale!» · {coma} · {viva} · {dígame} «diga-me!».
+## Quando usar
 
-## O plural
+Depois de vontade: {quiero que vengas} «quero que venhas». Depois de {para que}: {para que tengan vida}. Ao negar uma crença: {no creo que sea así} «não creio que seja assim». Em votos: {venga tu reino} «venha o teu reino».
 
-{hablad} «falai!» · {comed} · {vivid} · {amad los unos a los otros} «amai-vos uns aos outros» (Jo 13:34). Em América, sem {vosotros}, o plural é quase sempre {ustedes} e o imperativo plural soa como {hablen}.
+## Quando, no futuro
 
-## O negativo é sempre subjuntivo
+Onde o português diz «quando vieres», o espanhol usa o presente do subjuntivo: {cuando vengas}. Com {si}, que é o «se» da condição, usa-se o indicativo: {si vienes} «se vieres».
 
-{no hables} «não fales!» · {no comas} · {no seáis} — para **todas** as pessoas, inclusive {tú}.
+## O passado
 
-## Os pronomes se colam
-
-No afirmativo, os pronomes **se grudam** no verbo: {dime} «diz-me!» · {dímelo} «diz-mol-o» · {perdónanos} «perdoa-nos».
-
-No negativo, ficam **antes** do verbo: {no me digas} «não me digas!» · {no me lo digas} «não mo digas!».
-
-## Os oito curtos
-
-Há oito imperativos irregulares que não seguem a regra: {di} «diz!» (de {decir}), {haz} «faz!» (de {hacer}), {ve} «vai!» (de {ir}), {pon} «põe!» (de {poner}), {sal} «sai!» (de {salir}), {ten} «toma!» (de {tener}), {ven} «vem!» (de {venir}), {sé} «sê!» (de {ser}). O {sé} ainda recebe acento diacrítico para não se confundir com {se}.
-
-Ex.: {Ven y sígueme} «vem e segue-me» (Mt 19:21) · {Sea la luz} «haja luz» (Gn 1:3 — 3ª pessoa do subjuntivo com valor de optativo).`),
+Vem de «eles» do pretérito, sem {-ron}: {hablaron}, {hablara} ou {hablase}; {tuvieron}, {tuviera} ou {tuviese}. As duas formas valem o mesmo: {quería que viniera} «queria que viesse».`),
   vocab: [
-    V('habla', 'hablar', 'fala! (imp.)'),
-    V('hablad', 'hablar', 'falai! (imp. pl.)'),
-    V('hable', 'hablar', 'fale! (subj. de usted)'),
-    V('amad', 'amar', 'amai!'),
-    V('dime', 'decir', 'diz-me!'),
-    V('dímelo', 'decir', 'diz-mol-o!'),
-    V('ven', 'venir', 'vem!'),
-    V('no hables', 'hablar', 'não fales!'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Onde vai o pronome no imperativo AFIRMATIVO?'),
-    options: [
-      T('Grudado atrás: "dímelo"'),
-      T('Antes: "me di"'),
-      T('No fim da frase'),
-      T('Não se usa'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Imperativo de "decir" para você (forma curta): "¡___!" (diz!)'),
-      answer: 'di',
-      hint: T('Regra §5: um dos oito curtos.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Como se diz «não me digas isso»?'),
-      options: [
-        T('{No me lo digas}'),
-        T('{No dimelo}'),
-        T('{No lo me digas}'),
-        T('{No digo me eso}'),
-      ],
-      answer: 0,
-      hint: T('Regra §4: no negativo, pronome ANTES do verbo.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a pessoa ao imperativo correto'),
-      pairs: [
-        { a: T('tú (afirmativo)'), b: T('{habla}') },
-        { a: T('usted (afirmativo)'), b: T('{hable}') },
-        { a: T('tú (negativo)'), b: T('{no hables}') },
-        { a: T('vosotros (afirmativo)'), b: T('{hablad}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('desear', 'desear', 'desejar'),
+    V('para que', 'para que', 'para que'),
+    V('si', 'si', 'se'),
+    V('voluntad', 'voluntad', 'vontade'),
+    V('acordarse', 'acordarse', 'lembrar-se'),
+    V('esperar', 'esperar', 'esperar'),
+    V('así', 'así', 'assim'),
+    V('salvar', 'salvar', 'salvar'),
+    V('pueblo', 'pueblo', 'povo'),
+    V('mundo', 'mundo', 'mundo'),
   ],
   rules: [
-    { n: '1', text: T('Imperativo afirmativo de tú = 3ª pessoa do presente: habla, come, vive.') },
-    {
-      n: '2',
-      text: T('Para usted e ustedes o afirmativo é o subjuntivo presente: hable, hablen.'),
-    },
-    {
-      n: '3',
-      text: T('O negativo é subjuntivo para todas as pessoas: no hables, no hable, no habléis.'),
-    },
-    {
-      n: '4',
-      text: T('Pronomes GRUDAM no afirmativo (dímelo) e vão ANTES do negativo (no me digas).'),
-    },
-    { n: '5', text: T('Os 8 curtos: di, haz, ve, pon, sal, ten, ven, sé.') },
+    { n: '1', text: T('«Eu» do presente com a vogal trocada: {tengo}, {tenga}.') },
+    { n: '2', text: T('{quiero que} e {para que} pedem subjuntivo.') },
+    { n: '3', text: T('Futuro: {cuando} + subjuntivo; {si} + presente do indicativo.') },
   ],
   notes: [
-    {
-      label: T('O tú de cortesia'),
-      text: T(
-        'Depois de um substantivo, {tú} deixa de soar direto e vira tratamento: {Jesús te ama}, dirigido a Deus na oração do Pai-Nosso Prayer. O imperativo com você é sempre de {tú}.',
-      ),
-    },
+    { label: T('Formas em -re'), text: T('A Reina-Valera guarda um futuro do subjuntivo, irmão do nosso: {si me fuere} «se eu for», em João 14:3. No espanhol de hoje, quase só aparece em leis.') },
   ],
   examples: [
-    { text: '{amad los unos a los otros}', gloss: T('Amai-vos uns aos outros (Jo 13:34).') },
-    { text: '{Ven y sígueme}', gloss: T('Vem e segue-me (Mt 19:21).') },
-    { text: '{no me lo digas}', gloss: T('Não me digas isso (negativo + pronome antes!).') },
-    { text: '{Sea la luz}', gloss: T('Haja luz (Gn 1:3 — optativo de 3ª pessoa).') },
+    { text: 'Venga tu reino.', gloss: T('Venha o teu reino.') },
+    { text: 'Que os améis unos a otros', gloss: T('Que vos ameis uns aos outros') },
+    { text: 'Acuérdate de mí cuando vengas en tu reino.', gloss: T('Lembra-te de mim quando vieres no teu reino.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Imperativo'),
-      head: [T('Pessoa'), T('Afirmativo'), T('Negativo (sempre subj.!)')],
-      rows: [
-        ['tú', '{habla}', '{no hables}'],
-        ['usted', '{hable}', '{no hable}'],
-        ['vosotros', '{hablad}', '{no habléis}'],
-        ['ustedes', '{hablen}', '{no hablen}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Os oito imperativos curtos'),
-      head: [T('Infinitivo'), T('Regular (3ª pes.)'), T('Imperativo curto')],
-      rows: [
-        ['{decir}', '{dice}', '{di}'],
-        ['{hacer}', '{hace}', '{haz}'],
-        ['{ir}', '{va}', '{ve}'],
-        ['{poner}', '{pone}', '{pon}'],
-        ['{salir}', '{sale}', '{sal}'],
-        ['{tener}', '{tiene}', '{ten}'],
-        ['{venir}', '{viene}', '{ven}'],
-        ['{ser}', '{es}', '{sé}'],
-      ],
-    },
+    { caption: T('O presente do subjuntivo'), head: [T('Pessoa'), 'hablar', 'tener', 'ser', 'ir'], rows: [['yo', 'hable', 'tenga', 'sea', 'vaya'], ['tú', 'hables', 'tengas', 'seas', 'vayas'], ['él, ella, usted', 'hable', 'tenga', 'sea', 'vaya'], ['nosotros', 'hablemos', 'tengamos', 'seamos', 'vayamos'], ['vosotros', 'habléis', 'tengáis', 'seáis', 'vayáis'], ['ellos, ustedes', 'hablen', 'tengan', 'sean', 'vayan']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Complete com o futuro em mente: {Cuando ___, hablamos}.'), options: [T('vendrás'), T('vengas'), T('vendrías')], answer: 1, explanation: T('Depois de {cuando}, o que ainda não aconteceu vai no presente do subjuntivo, não no futuro.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Quiero que tú ___ la verdad» ({decir}).'), answer: 'digas', hint: T('Parta da forma de «eu» do presente.'), explanation: T('{digo} dá {diga}, e com {tú} junta-se {-s}. {quiero que} pede subjuntivo.') },
+    { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('Si vengas, te doy pan'), T('Si vienes, te doy pan'), T('Si vendrás, te doy pan')], answer: 1, explanation: T('O {si} de condição, para algo possível, vai com o presente do indicativo.') },
+    { kind: 'match', prompt: T('Ligue o infinitivo ao presente do subjuntivo.'), pairs: [{ a: 'ser', b: 'sea' }, { a: 'ir', b: 'vaya' }, { a: 'saber', b: 'sepa' }, { a: 'haber', b: 'haya' }], answer: [0, 1, 2, 3], explanation: T('São quatro dos seis verbos que não seguem a forma de «eu».') },
   ],
 };

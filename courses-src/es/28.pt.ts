@@ -2,138 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 28,
-  title: T('Os pronomes reflexivos'),
-  subtitle: T('me/te/se — lavar-se, arrepender-se'),
+  title: T('Os pronomes relativos'),
+  subtitle: T('el que cree, lo que dice, donde están'),
   section: T('Os pronomes'),
-  body: C(`## O jogo dos pronomes
+  bibleRef: ['JHN.8.12', 'GEN.22.2', 'MAT.18.20', 'JHN.1.6'],
+  body: C(`O relativo une duas frases e retoma um nome já dito: {el hombre que habla} «o homem que fala».
 
-O reflexivo repete o sujeito: {me}, {te}, {se}, {nos}, {os}, {se}.
+## que
 
-{me lavo} «lavo-me» · {te levantas} «levantas-te» · {se lava} «lava-se» · {nos amamos} «amamo-nos» · {os laváis} «lavais-vos».
+É o mais comum, para pessoas e coisas: {la luz que alumbra} «a luz que ilumina».
 
-Quando o sujeito é 3ª pessoa ({él}, {ella}, {usted}, {ellos}, {ustedes}), o pronome é sempre {se}: {se arrepintió} «arrependeu-se» · {Se fueron} «foram-se embora».
+## el que, lo que
 
-## Reflexivo × recíproco
+{el que}, {la que}, {los que}, {las que} são «aquele que», «aquela que», «os que», «as que»: {el que cree} «quem crê». {lo que} é «o que», uma ideia: {lo que dices} «o que dizes».
 
-**Reflexivo**: cada um age sobre si mesmo · {Me Occasionally miro al espejo} «Olho-me ao espelho».
-**Recíproco**: dois ou mais trocam ações entre si — {se aman} «amam-se» · {se escribían} «escreviam-se um ao outro» · {Se abrazaron} «abraçaram-se».
+## quien
 
-A pista é o **plural** do substantivo ou o **plural do verbo**: {nos amamos} pode ser reflexivo ou recíproco, o contexto decide.
+Só para pessoas: {quien}, {quienes}. Aparece depois de preposição ou de vírgula: {Isaac, a quien amas} «Isaque, a quem amas». Sozinho, vale «aquele que»: {quien busca, halla} «quem busca acha». Logo depois do nome, usa-se {que}: {el hombre que vino}.
 
-## Verbos sempre reflexivos
+## Com preposição
 
-Há verbos que **nunca** aparecem sem o {se}: {arrepentirse} «arrepender-se» · {quejarse} «queixar-se» · {atreverse} «atrever-se» · {acostumbrarse} «acostumar-se» · {darse cuenta} «dar-se conta» — {¡Vete!} «Vai-te embora!».
+O artigo entra no meio: {la casa en la que vivo} «a casa em que moro», {el camino por el que vino}. {el cual}, {la cual} é mais formal, e concorda com o nome.
 
-## O {se} que muda o sentido
+## donde e cuyo
 
-Muitos verbos mudam de significado com o reflexivo:
-
-• {dormir} «dormir» × {dormirse} «adormecer-se»
-• {ir} «ir» × {irse} «ir-se embora»
-• {parecer} «parecer» × {parecerse} «parecer-se (a alguém)» — {Se parece a su padre} «parece-se com o pai»
-• {sentar} «sentar» × {sentarse} «sentar-se»
-• {despertar} «acordar» × {despertarse} «acordar-se»
-
-Bíblico: {Venga tu reino} «venha o teu reino» · {Tuyos son los cielos} «teus são os céus» — reflexivo implícito na relationação com Deus, o que o português não marca.`),
+{donde} é «onde», para lugar. {cuyo} é «cujo» e concorda com a coisa possuída: {el rey cuya casa cayó} «o rei cuja casa caiu».`),
   vocab: [
-    V('me lavo', 'lavarse', 'lavo-me'),
-    V('se arrepintió', 'arrepentirse', 'arrependeu-se'),
-    V('se aman', 'amarse', 'amam-se (recíproco!)'),
-    V('dormirse', 'dormirse', 'adormecer (≠ dormir!)'),
-    V('Vete', 'irse', 'vai-te embora!'),
-    V('se parece a su padre', 'parecerse', 'parece-se com o pai'),
-    V('Se fueron', 'irse', 'foram-se embora (3ª pessoa!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"dormir" × "dormirse"?'),
-    options: [
-      T('Iguais'),
-      T('Dormir × adormecer (o reflexivo muda o sentido!)'),
-      T('Presente × passado'),
-      T('Eu × ele'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete o reflexivo: " ellos ___ fueron" (foram-se embora)'),
-      answer: 'se',
-      hint: T('Regra §1: 3ª pessoa = se.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase é RECÍPROCA?'),
-      options: [
-        T('Se miraron en el espejo'),
-        T('Se abrazaron al verse'),
-        T('Se lava las manos'),
-        T('Se arrepintió del pecado'),
-      ],
-      answer: 1,
-      hint: T('Regla §2: recíproco = dois agentes trocam ações.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o verbo ao seu sentido com «se»'),
-      pairs: [
-        { a: T('{ir}'), b: T('ir (movimento)') },
-        { a: T('{irse}'), b: T('ir-se embora') },
-        { a: T('{parecer}'), b: T('parecer (opinião)') },
-        { a: T('{parecerse}'), b: T('ser parecido (com)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('que', 'que', 'que'),
+    V('quien', 'quien', 'quem'),
+    V('lo que', 'lo que', 'o que'),
+    V('donde', 'donde', 'onde'),
+    V('cuyo', 'cuyo', 'cujo'),
+    V('el cual', 'cual', 'o qual'),
+    V('tres', 'tres', 'três'),
+    V('caer', 'caer', 'cair'),
+    V('enviar', 'enviar', 'enviar'),
+    V('medio', 'medio', 'meio'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('O pronome repete o sujeito: me, te, se, nos, os, se. Em 3ª pessoa é sempre «se».'),
-    },
-    { n: '2', text: T('Recíproco = ações trocadas entre várias pessoas: se aman, se escribían.') },
-    {
-      n: '3',
-      text: T('Alguns verbos são sempre reflexivos: arrepentirse, quejarse, atreverse, irse.'),
-    },
-    { n: '4', text: T('O reflexivo pode mudar o sentido do verbo: dormir/dormirse, ir/irse.') },
+    { n: '1', text: T('{que} serve para pessoas e coisas.') },
+    { n: '2', text: T('Preposição + {el que}, {la que} ou, com pessoas, {quien}.') },
+    { n: '3', text: T('{cuyo} concorda com o que vem depois: {cuya casa}.') },
   ],
   notes: [
-    {
-      label: T('Reflexivo ou recíproco'),
-      text: T(
-        'O pronome {se} é reflexivo quando um agente age sobre si e recíproco quando dois ou mais trocam ações: {se miran} (um ao outro) contra {se mira} (a si mesmo). O número do verbo diz qual é.',
-      ),
-    },
+    { label: T('O acento separa'), text: T('Sem acento, {que}, {quien}, {donde} ligam frases. Com acento, {qué}, {quién}, {dónde} perguntam.') },
   ],
   examples: [
-    { text: '{se arrepintió}', gloss: T('Arrependeu-se (verbo sempre reflexivo).') },
-    { text: '{se aman}', gloss: T('Amam-se (recíproco).') },
-    { text: '{Vete}', gloss: T('Vai-te embora! ({irse} + pronome).') },
-    { text: '{Se parece a su padre}', gloss: T('Parece-se com o pai ({parecer} × {parecerse}).') },
+    { text: 'el que me sigue, no andará en tinieblas', gloss: T('Quem me segue não andará em trevas.') },
+    { text: 'Isaac, a quien amas', gloss: T('Isaque, a quem amas') },
+    { text: 'Porque donde están dos o tres congregados en mi nombre', gloss: T('Porque onde estão dois ou três reunidos em meu nome') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Paradigma reflexivo'),
-      head: [T('Sujeito'), T('Pronome'), T('Exemplo')],
-      rows: [
-        ['yo', '{me}', '{me lavo}'],
-        ['tú', '{te}', '{te levantas}'],
-        ['él/ella/usted', '{se}', '{se lava}'],
-        ['nosotros', '{nos}', '{nos amamos}'],
-        ['vosotros', '{os}', '{os laváis}'],
-        ['ellos/ustedes', '{se}', '{Se fueron}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Verbos que mudam com «se»'),
-      head: [T('Sem «se»'), T('Sentido A'), T('Com «se»'), T('Sentido B')],
-      rows: [
-        ['{dormir}', T('dormir'), '{dormirse}', T('adormecer')],
-        ['{ir}', T('ir'), '{irse}', T('ir-se embora')],
-        ['{parecer}', T('parecer'), '{parecerse}', T('ser parecido')],
-        ['{despertar}', T('acordar (outro)'), '{despertarse}', T('acordar-se')],
-      ],
-    },
+    { caption: T('Os relativos'), head: [T('Relativo'), T('Para'), T('Exemplo')], rows: [['que', T('pessoas e coisas'), 'el libro que leo'], ['quien', T('pessoas'), 'el amigo con quien hablo'], ['lo que', T('ideias'), 'lo que dices'], ['donde', T('lugar'), 'la casa donde vivo'], ['cuyo', T('posse'), 'el hombre cuyo hijo vino']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Complete: {La mujer ___ canta es mi hermana}.'), options: [T('quien'), T('que'), T('cuya')], answer: 1, explanation: T('Sem preposição nem vírgula, usa-se {que}, também para pessoas.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «el rey ___ hija canta» («o rei cuja filha canta»).'), answer: 'cuya', hint: T('Concorda com {hija}.'), explanation: T('O relativo de posse concorda com a coisa possuída: {hija} é feminino singular.') },
+    { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('la casa la que vivo en'), T('la casa en la que vivo'), T('la casa en quien vivo')], answer: 1, explanation: T('A preposição vai antes do relativo, e {quien} é só para pessoas.') },
+    { kind: 'match', prompt: T('Ligue o nome à continuação.'), pairs: [{ a: 'el amigo', b: 'con quien hablo' }, { a: 'la ciudad', b: 'donde vivo' }, { a: 'los libros', b: 'que leo' }], answer: [0, 1, 2], explanation: T('{quien} pede uma pessoa, {donde} um lugar, e livros se leem.') },
   ],
 };

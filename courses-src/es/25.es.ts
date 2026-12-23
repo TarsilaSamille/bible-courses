@@ -2,127 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 25,
-  title: T('Formas de tratamiento ({usted}, {vosotros})'),
-  subtitle: T('tú × usted — ¡3.ª persona que es 2.ª!'),
+  title: T('Los posesivos'),
+  subtitle: T('mi Padre, Padre nuestro, lo tuyo'),
   section: T('Los pronombres'),
-  body: C(`## Dos sistemas de tratamiento
+  bibleRef: ['MAT.6.9', 'JHN.20.28', 'JHN.20.17', 'MAT.6.13'],
+  body: C(`El posesivo dice a quién pertenece algo. El español tiene una serie corta, delante del nombre, y una larga, detrás de él o sola.
 
-El español distingue una relación **informal** ({tú} y {vosotros}) de una **formal** ({usted} y {ustedes}).
+## Delante del nombre
 
-{tú} → amigo, hijo, Dios (en tono íntimo): {¿Cómo estás?} «¿cómo estás?» · {Dios te ama} «Dios te ama».
-{usted} → jefe, cliente, profesor, Dios (en tono reverente): {¿Cómo está usted?} «¿cómo está?» · {Dios le ama} «Dios le ama».
+{mi}, {tu}, {su}, {nuestro}, {vuestro}, {su}: {mi casa}. {mi}, {tu}, {su} solo cambian en plural: {mis hijos}. {nuestro} y {vuestro} cambian también en género: {nuestra fe}.
 
-## {usted} es 3.ª persona
+## Concuerda con la cosa
 
-{usted} se conjuga en **tercera persona** y usa pronombres de 3.ª: {usted habla} «usted habla» (idéntico a {él habla}) · {le} (¡nunca {te}!) · {lo} para el acusativo.
+En {sus hijos}, la {-s} está porque los hijos son varios, no el padre. En el uso general no se pone artículo delante de la forma corta: {mi casa}.
 
-En el imperativo, {usted} recibe el **subjuntivo**: {hable} «hable» · {dígame} «dígame».
+## Detrás del nombre
 
-## El plural: {vosotros} frente a {ustedes}
+{mío}, {tuyo}, {suyo}, {nuestro}, {vuestro}: {hijo mío}, {Padre nuestro}. Ese orden da solemnidad o afecto. Tras {ser} también se usa la larga: {tuyo es el reino}.
 
-En **España**, el plural informal es {vosotros} y el formal {ustedes}: {vosotros habláis} «habláis» frente a {ustedes hablan} «ustedes hablan».
+## Solo
 
-En **América**, casi nadie usa {vosotros}: {ustedes} cubre **todo** el plural: {ustedes hablan} «ustedes hablan», tanto si se habla con amigos como con desconocidos. Por eso lo impersonal «{se habla español}» suena tan natural allí.
+Con artículo, ocupa el lugar del nombre: {el mío}, {la tuya}, {los suyos}.
 
-## {vos}: el voseo
+## ¿De quién es su?
 
-En el Río de la Plata (Argentina, Uruguay) {tú} pasa a {vos} en la segunda singular, con el verbo en la segunda del plural: {vos hablás} «hablás» · {vos tenés} «tenés». {vos} nunca se combina con {usted}: son sistemas separados.
-
-Ej.: {Dios le bendiga} «Dios le bendiga» (formal) frente a {Dios te bendiga} «Dios te bendiga» (íntimo).`),
+{su casa} puede ser la de un hombre, la de una mujer, la de varios o la de {usted}. {suyo} tiene la misma duda. Para aclararlo se dice {la casa de él}, {la casa de ella}.`),
   vocab: [
-    V('usted habla', 'hablar', 'usted habla (¡3.ª!)'),
-    V('estás', 'estar', 'estás (¡íntimo!)'),
-    V('ustedes hablan', 'hablar', 'ustedes hablan (¡en América, todos!)'),
-    V('vos hablás', 'hablar', 'vos hablás (¡voseo!)'),
-    V('le bendiga', 'bendecir', 'le bendiga (¡formal!)'),
-    V('vosotros habláis', 'hablar', 'habláis (¡solo España!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«usted habla» — ¿qué persona?'),
-    options: [
-      T('2.ª persona'),
-      T('3.ª persona con valor de 2.ª (¡formal!)'),
-      T('1.ª persona'),
-      T('Impersonal'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Formal: «Dios ___ ama» (Dios le ama)'),
-      answer: 'le',
-      hint: T('Regla §2: con usted el indirecto es le.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué oración es CORRECTA en América?'),
-      options: [
-        T('Vosotros habláis español'),
-        T('Ustedes hablan español'),
-        T('Vos hablan español'),
-        T('Hablan español'),
-      ],
-      answer: 1,
-      hint: T('Regla §3: fuera de España, «ustedes» lo cubre todo.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el pronombre con el registro'),
-      pairs: [
-        { a: T('{tú}'), b: T('informal') },
-        { a: T('{usted}'), b: T('formal') },
-        { a: T('{vosotros}'), b: T('plural informal (España)') },
-        { a: T('{vos}'), b: T('voseo (Argentina)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('mi', 'mi', 'que me pertenece'),
+    V('tu', 'tu', 'que te pertenece'),
+    V('su', 'su', 'que le pertenece a otro o a usted'),
+    V('nuestro', 'nuestro', 'que nos pertenece'),
+    V('vuestro', 'vuestro', 'que os pertenece'),
+    V('mío', 'mío', 'que es de mí'),
+    V('tuyo', 'tuyo', 'que es de ti'),
+    V('suyo', 'suyo', 'que es de él, de ella o de usted'),
+    V('gloria', 'gloria', 'honra y esplendor'),
+    V('dueño', 'dueño', 'persona a quien pertenece algo'),
   ],
   rules: [
-    { n: '1', text: T('tú = informal; usted = formal. La elección es social, no gramatical.') },
-    { n: '2', text: T('Usted se conjuga en 3.ª y usa le/lo/los: usted habla, le doy el libro.') },
-    { n: '3', text: T('Fuera de España, «ustedes» es el único plural; «vosotros» es rarísimo.') },
-    {
-      n: '4',
-      text: T('El voseo (vos) sustituye a «tú» en el Rioplatense y nunca convive con «usted».'),
-    },
+    { n: '1', text: T('Delante del nombre, forma corta y sin artículo: {mi casa}.') },
+    { n: '2', text: T('Detrás del nombre, forma larga: {hijo mío}.') },
+    { n: '3', text: T('El posesivo concuerda con la cosa poseída: {sus hijos}.') },
   ],
   notes: [
-    {
-      label: T('El plural cambia de valor'),
-      text: T(
-        '{vosotros} es la segunda persona del plural en España y {ustedes} en América. No es registro, es geografía: ambas formas conviven y significan cosas distintas según la región.',
-      ),
-    },
+    { label: T('Partes del cuerpo'), text: T('Con el cuerpo y la ropa se prefiere el artículo cuando el dueño está claro: {me lavo las manos}.') },
   ],
   examples: [
-    { text: '{¿Cómo estás?}', gloss: T('¿Cómo estás? (informal, entre amigos).') },
-    { text: '{¿Cómo está usted?}', gloss: T('¿Cómo está usted? (formal).') },
-    { text: '{Dios le bendiga}', gloss: T('Dios le bendiga (formal — le).') },
-    { text: '{vos hablás}', gloss: T('Vos hablás (voseo rioplatense).') },
+    { text: '¡Señor mío, y Dios mío!', gloss: T('¡Eres mi dueño y a ti te adoro!') },
+    { text: 'Subo a mi Padre y a vuestro Padre', gloss: T('Voy arriba, con el que nos tiene a todos por hijos.') },
+    { text: 'porque tuyo es el reino', gloss: T('Pues a ti te corresponde reinar.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Los cuatro registros'),
-      head: [T('Persona'), T('Singular'), T('Plural'), T('Uso')],
-      rows: [
-        ['informal', '{tú}', '{vosotros}', T('familia, amigos (España)')],
-        ['formal', '{usted}', '{ustedes}', T('educación, trabajo')],
-        ['informal', '{vos}', '—', T('Rioplatense (voseo)')],
-        ['formal', '{usted}', '{ustedes}', T('América: todos los plurales')],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Lo que cambia con el registro'),
-      head: [T('Elemento'), T('tú'), T('usted')],
-      rows: [
-        [T('verbo'), '{hablas}', '{habla}'],
-        [T('objeto indirecto'), '{me}', '{le}'],
-        [T('imperativo'), '{habla}', '{hable}'],
-        [T('negativo'), '{no hables}', '{no hable}'],
-        [T('posesivo'), '{mi libro}', '{su libro}'],
-      ],
-    },
+    { caption: T('Los posesivos'), head: [T('Dueño'), T('Corto'), T('Largo')], rows: [['yo', 'mi, mis', 'mío, mía, míos, mías'], ['tú', 'tu, tus', 'tuyo, tuya, tuyos, tuyas'], ['él, ella, usted', 'su, sus', 'suyo, suya, suyos, suyas'], ['nosotros', 'nuestro, nuestra, nuestros, nuestras', 'nuestro, nuestra, nuestros, nuestras'], ['vosotros', 'vuestro, vuestra, vuestros, vuestras', 'vuestro, vuestra, vuestros, vuestras'], ['ellos, ustedes', 'su, sus', 'suyo, suya, suyos, suyas']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué expresión es correcta?'), options: [T('la mi casa'), T('mi casa'), T('mía casa')], answer: 1, explanation: T('La forma corta va delante del nombre, sin artículo. {mía} iría detrás: {casa mía}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con el posesivo de {nosotros}: «___ madre».'), answer: 'nuestra', hint: T('Mira el género de {madre}.'), explanation: T('Este posesivo cambia en género, y {madre} es femenino.') },
+    { kind: 'choose', prompt: T('¿Qué expresión dice sin duda que la casa es de una mujer?'), options: [T('su casa'), T('la casa de ella'), T('la casa suya')], answer: 1, explanation: T('{su} y {suya} sirven para varios dueños. {casa} es femenino, pero eso no dice nada del dueño.') },
+    { kind: 'match', prompt: T('Une la forma corta con la larga.'), pairs: [{ a: 'mi hijo', b: 'hijo mío' }, { a: 'tu hijo', b: 'hijo tuyo' }, { a: 'su hijo', b: 'hijo suyo' }, { a: 'nuestro hijo', b: 'hijo nuestro' }], answer: [0, 1, 2, 3], explanation: T('Cambia el lugar y, en las tres primeras, también la forma.') },
   ],
 };

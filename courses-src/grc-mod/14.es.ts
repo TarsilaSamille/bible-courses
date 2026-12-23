@@ -2,99 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
-  title: T('Comparativos y superlativos'),
-  subtitle: T('πιο καλός — ο πιο καλός'),
+  title: T('El imperfecto'),
+  subtitle: T('έγραφα, μιλούσα, ήθελα'),
   section: T('El verbo'),
-  body: C(`## Comparativo: πιο + adjetivo, sin flexión
+  bibleRef: ['LUK.18.13'],
+  body: C(`El griego tiene dos pasados simples. {έγραψα} es «escribí», la acción entera. {έγραφα} es «escribía, estaba escribiendo», la acción en curso o de costumbre. Este segundo se llama imperfecto.
 
-El griego moderno forma el comparativo de un solo modo: πιο más el adjetivo, sin flexionar. πιο καλός «mejor», πιο ακριβός «más caro». Compárese con el español, que flexiona: bueno, mejor, el mejor: el griego se ahorra ese trabajo.
+## Verbos como γράφω
 
-La comparación con otra persona o cosa usa από, no que: πιο καλός από εσένα «mejor que tú». Y cuando el segundo término es una persona, el pronombre lleva artículo: από εσένα, από εμένα, no από εγώ.
+Se usa la raíz del presente con los finales del pasado: {έγραφα}, {έγραφες}, {έγραφε}, {γράφαμε}, {γράφατε}, {έγραφαν}. El acento retrocede como en el aoristo.
 
-## Superlativo: entra el artículo
+## Verbos en -άω
 
-El superlativo es πιο más el adjetivo, pero con artículo definido: ο πιο καλός «el mejor», η πιο καλή «la mejor», το πιο μικρό «el menor». El artículo es lo que marca el superlativo; sin él, πιο καλός es solo comparativo.
+Entra {-ούσ-}: {μιλούσα} «hablaba», {μιλούσες}, {μιλούσε}, {μιλούσαμε}, {μιλούσατε}, {μιλούσαν}. En la conversación existe también {μίλαγα}, con el mismo sentido.
 
-Y ο πιο καλός «el mejor» se diferencia de ο καλύτερος (el mejor de un grupo). Si la frase no dice de quién, el griego usa el artículo igual: la comparación viene del contexto, no del sustantivo.
+## Formas para recordar
 
-## Igualdad y diferencia
+{ήθελα} «quería», {ήξερα} «sabía», {έλεγα} «decía», {πήγαινα} «iba», {έβλεπα} «veía». {ήμουν} y {είχα} ya cumplen ese papel.
 
-τόσο… όσο es la construcción de igualdad: τόσο μεγάλο όσο το σπίτι «tan grande como la casa». La misma forma a los dos lados, y el verbo suele copiarse del segundo: είναι τόσο… όσο.
+## Los dos juntos
 
-Para menos: λιγότερο, μικρότερος, πιο μικρό. Para cantidad: λιγότερο από εμένα «menos que yo». Para el superlativo absoluto, sin término de comparación, el griego usa πιο más el adjetivo o el sufijo -τατος: ο πιο καλύτερος, ο καλύτερος.
+{Διάβαζα όταν ήρθε ο Πέτρος} «yo estaba leyendo cuando vino Pedro». El imperfecto pinta la escena; el aoristo trae el hecho.
 
-## Las formas antiguas siguen, pero no son el patrón
+## Yo querría
 
-καλύτερος, μεγαλύτερος, χειρότερος sobreviven en registros elevados y en expresiones fijas. El patrón productivo del griego moderno es πιο más el adjetivo, y el aoristo antiguo murió como regla. Quien traduzca el Nuevo Testamento con καλύτερος acierta la forma y yerra el oído: suena a español, no a griego hablado.
-
-## Criterio de lectura
-
-Cada vez que veas πιο, decide primero si hay artículo: con artículo es superlativo, sin él es comparativo. Y si aparece el griego antiguo (μεγαλύτερος), entiéndelo, pero no lo reproduzcas en una traducción actual.`),
+{θα} + imperfecto es «haría»: {θα ήθελα νερό} «querría agua», una petición cortés.`),
   vocab: [
-    V('πιο', 'πιο', 'más'),
-    V('πιο καλός', 'καλός', 'mejor'),
-    V('ο πιο καλός', 'καλός', 'el mejor'),
-    V('από', 'από', 'que'),
-    V('τόσο', 'τόσο', 'tan'),
-    V('όσο', 'όσο', 'como; cuanto'),
-    V('λιγότερο', 'λίγο', 'menos'),
-    V('καλύτερος', 'καλός', 'mejor (elevado)'),
-    V('μεγαλύτερος', 'μεγάλος', 'mayor (elevado)'),
-    V('ακριβός', 'ακριβός', 'caro'),
-    V('μικρός', 'μικρός', 'pequeño'),
-    V('μικρότερος', 'μικρός', 'menor'),
-    V('σπίτι', 'σπίτι', 'casa'),
-    V('εσένα', 'εσύ', 'a ti'),
+    V('ήθελα', 'θέλω', 'quería'),
+    V('ήξερα', 'ξέρω', 'sabía'),
+    V('έλεγα', 'λέω', 'decía'),
+    V('πήγαινα', 'πηγαίνω', 'iba'),
+    V('όταν', 'όταν', 'cuando'),
+    V('συχνά', 'συχνά', 'a menudo'),
+    V('χτυπάω', 'χτυπάω', 'golpear, llamar'),
+    V('περπατάω', 'περπατάω', 'caminar'),
+    V('λίμνη', 'λίμνη', 'lago'),
+    V('στήθος', 'στήθος', 'pecho'),
   ],
-  exercise: { kind: 'fill', prompt: T('mejor que yo'), answer: 'πιο', hint: T('La palabra «más»') },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál es el superlativo?'),
-      options: [T('πιο καλός'), T('ο πιο καλός'), T('από μένα'), T('τόσο καλός')],
-      answer: 1,
-    },
-    {
-      kind: 'fill',
-      prompt: T('tan bueno como mi amigo'),
-      answer: 'όσο',
-      hint: T('Segunda parte de la igualdad'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relacionar estructura'),
-      pairs: [
-        { a: 'πιο', b: T('más') },
-        { a: 'τόσο', b: T('grado') },
-        { a: 'όσο', b: T('comparación') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
+  rules: [
+    { n: '1', text: T('Imperfecto: raíz del presente + {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}.') },
+    { n: '2', text: T('Verbos en {-άω}: {-ούσα}, {-ούσες}, {-ούσε}.') },
+    { n: '3', text: T('Escena o costumbre: imperfecto. Hecho entero: aoristo.') },
   ],
-  rules: [{ n: '§1', text: T('πιο no varía por género ni número.') }],
   notes: [
-    {
-      label: T('Precaución'),
-      text: T(
-        'από εμένα puede significar «de mí» como origen o agente; en comparación de cantidad también significa «que yo».',
-      ),
-    },
+    { label: T('La misma elección en el Nuevo Testamento'), text: T('En Lucas 18:13 el recaudador de impuestos {ἔτυπτεν τὸ στῆθος αὐτοῦ} «se golpeaba el pecho», en imperfecto: la acción se prolonga o se repite. Hoy se diría {χτυπούσε το στήθος του}.') },
   ],
   examples: [
-    {
-      text: 'η Αθήνα είναι πιο μεγάλη από την Τρίβα',
-      gloss: T('Atenas es más grande que Trípoli'),
-    },
+    { text: 'Ο Ιησούς περπατούσε κοντά στη λίμνη.', translit: 'o iisús perpatúse kondá sti límni', gloss: T('Jesús caminaba cerca del lago.') },
+    { text: 'ἔτυπτεν τὸ στῆθος αὐτοῦ', translit: 'étipten to stíthos aftú', gloss: T('Griego antiguo: Se golpeaba el pecho.') },
+    { text: 'Τα παιδιά έτρωγαν ψωμί όταν ήρθε ο πατέρας.', translit: 'ta pedhyá étroghan psomí ótan írthe o patéras', gloss: T('Los niños comían pan cuando llegó el padre.') },
   ],
   tables: [
-    {
-      caption: T('Grados'),
-      head: ['Grado', 'Estructura'],
-      rows: [
-        ['comparativo', 'πιο + adjetivo'],
-        ['superlativo', 'artículo + πιο + adjetivo'],
-        ['igualdad', 'τόσο + adj. + όσο'],
-      ],
-    },
+    { caption: T('Los dos pasados'), head: [T('Persona'), T('Aoristo'), T('Imperfecto'), T('Imperfecto en -άω')], rows: [['εγώ', 'έγραψα', 'έγραφα', 'μιλούσα'], ['εσύ', 'έγραψες', 'έγραφες', 'μιλούσες'], [T('él, ella'), 'έγραψε', 'έγραφε', 'μιλούσε'], ['εμείς', 'γράψαμε', 'γράφαμε', 'μιλούσαμε'], ['εσείς', 'γράψατε', 'γράφατε', 'μιλούσατε'], [T('ellos, ellas'), 'έγραψαν', 'έγραφαν', 'μιλούσαν']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Pablo escribía a menudo» es:'), options: [T('Ο Παύλος θα γράψει συχνά.'), T('Ο Παύλος γράφει συχνά.'), T('Ο Παύλος έγραφε συχνά.')], answer: 2, explanation: T('La costumbre en el pasado pide el imperfecto, {έγραφε}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Imperfecto de {θέλω}: «Εγώ ___ να μάθω» («yo quería aprender»).'), answer: 'ήθελα', hint: T('En lugar de {ε-} aparece {η-}.'), explanation: T('{θέλω} y {ξέρω} llevan {η-} en el pasado.') },
+    { kind: 'choose', prompt: T('En {Διάβαζα όταν ήρθε ο Πέτρος}, ¿qué acción ya estaba en curso?'), options: [T('venir'), T('ninguna'), T('leer')], answer: 2, explanation: T('{διάβαζα} es imperfecto, la escena; {ήρθε} es el hecho que ocurre en ella.') },
+    { kind: 'match', prompt: T('Une el aoristo con el imperfecto del mismo verbo.'), pairs: [{ a: 'είπα', b: 'έλεγα' }, { a: 'είδα', b: 'έβλεπα' }, { a: 'μίλησα', b: 'μιλούσα' }, { a: 'έφαγα', b: 'έτρωγα' }], answer: [0, 1, 2, 3], explanation: T('El imperfecto parte del presente: {λέω}, {βλέπω}, {μιλάω}, {τρώω}.') },
   ],
 };

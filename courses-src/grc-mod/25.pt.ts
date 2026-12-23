@@ -2,163 +2,68 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 25,
-  section: T('O verbo'),
-  title: T('Três tempos e dois passados'),
-  subtitle: T('γράφω — έγραψα — έχω γράψει — θα γράψω'),
-  body: C(`## Três tempos, três palavras
+  title: T('Advérbios'),
+  subtitle: T('καλά, γρήγορα, εδώ, σήμερα'),
+  section: T('Advérbios e negação'),
+  bibleRef: ['LUK.2.11'],
+  body: C(`O advérbio diz como, onde ou quando algo acontece. Ele não muda de forma.
 
-O grego moderno tem três tempos e três construções distintas. O presente é {γράφω}, o passado é {έγραψα} e o futuro é {θα γράψω}. Nada se parece com nada, e é por isso que o grego aprende os verbos por lista e não por conjugação.
+## Do adjetivo ao advérbio
 
-**O futuro é o mais fácil dos três**, porque não é um tempo: é uma partícula, {θα}, colada ao subjuntivo. O {θα} é o que marca o tempo, e {γράψω} é a mesma forma que aparece depois de {θέλω να}. Um falante que aprende {γράψω} aprende duas coisas de uma vez.
+O caminho comum é trocar o final por {-α}: {καλός}, {καλά} «bem»; {γρήγορος} «rápido», {γρήγορα} «depressa»; {ήσυχος} «tranquilo», {ήσυχα} «tranquilamente». {Μιλάει καλά} «ele fala bem».
 
-O passado é o que confunde. {έγραψα} é o aoristo grego, a forma que sobreviveu do grego antigo quase sem mudar. É o passado do evento: escrevi, e acabou.
+## Os que terminam em -ως
 
-## O aoristo foi aposentado pelo perfeito composto
+Um grupo guarda o final antigo {-ως}: {ευτυχώς} «felizmente», {ακριβώς} «exatamente», {αμέσως} «imediatamente», {συνήθως} «geralmente».
 
-O grego antigo tinha um tempo que o aoristo substituiu: o perfeito, que dizia «fiz e o efeito continua». Em grego moderno esse tempo foi acomodoado em uma locução: {έχω} mais o particípio. {έχω γράψει} é «tenho escrito», e o sentido original de perfect foi preservado palavra por palavra.
+## Lugar
 
-A locução é mais fácil que qualquer tempo fletido, porque a flexão está toda no {έχω}: {έχω}, {έχεις}, {έχει}, {έχουμε}, {έχετε} e {έχουν}. O resto é o particípio, e o particípio não flexiona.
+{εδώ} «aqui», {εκεί} «ali», {πάνω} «em cima», {κάτω} «embaixo», {μέσα} «dentro», {έξω} «fora», {κοντά} «perto», {μακριά} «longe».
 
-## «Escrevi» tem duas formas e dois sentidos
+## Tempo
 
-Este é o ponto que resolve metade das dúvidas de leitura. {έγραψα} diz que houve uma escrita, e diz só isso. {έχω γράψει} diz que houve uma escrita e que o resultado continua valendo.
+{τώρα} «agora», {σήμερα} «hoje», {χθες} «ontem», {αύριο} «amanhã», {πάντα} «sempre», {συχνά} «muitas vezes», {νωρίς} «cedo», {αργά} «tarde» e também «devagar».
 
-Em português os dois são «escrevi», e a distinção se perde. {Έχω γράψει το βιβλίο} quer dizer «o livro está escrito», com o resultado em primeiro plano. {Έγραψα το βιβλίο} quer dizer «escrevi o livro», com o ato em primeiro plano.
+## Mais depressa, melhor
 
-A pergunta que decide é: o que importa agora, o que aconteceu ou o que sobrou? Se o que importa é o estado, use {έχω} mais o particípio. Se importa o evento, use o aoristo.
+{πιο} serve aqui também: {πιο γρήγορα}. {καλά} tem forma própria: {καλύτερα} «melhor».
 
+## O lugar na frase
 
-{θα γράψω} é futuro e possibilidade ao mesmo tempo, e as duas leituras são a mesma forma. {Θα έρθει} pode ser «virá» ou «pode ser que venha». O contexto decide, e é o contexto que decide em português também.
-
-Há uma terceira leitura, mais rara: {θα έχω γράψει}, «terei escrito». É o futuro do perfeito, e aparece quando o resultado é o que está em jogo.
-
-
-## O tempo verbal na Escritura
-
-> Ἐγὼ δὲ ἔγραψα ὑμῖν τὸ μυστήριον τοῦ θεοῦ.
-
-{ἔγραψα} é o aoristo: eu escrevi, e o texto não faz questão de dizer que a carta continua por aí. É a escolha que o grego faz quando o evento basta. Uma carta que dissesse «tenho escrito» estaria falando de você, não da carta.
-
-É essa a diferença que o grego antigo tem e o moderno não: em grego antigo o aoristo e o perfeito são categorias distintas e o tradutor precisa escolher. Em grego moderno o perfeito é uma locução e a escolha é entre {έγραψα} e {έχω γράψει}, que é a mesma escolha com palavras diferentes. `),
+Ele costuma vir depois do verbo: {Ο Πέτρος τρέχει γρήγορα} «Pedro corre depressa».`),
   vocab: [
-    V('γράφω', 'γράφω', 'escrevo'),
-    V('έγραψα', 'γράφω', 'escrevi'),
-    V('έχω γράψει', 'γράφω', 'tenho escrito'),
-    V('θα γράψω', 'γράφω', 'escreverei'),
-    V('γράψω', 'γράφω', 'escrever (subjuntivo)'),
-    V('έχω', 'έχω', 'tenho'),
-    V('έχει', 'έχω', 'tem'),
-    V('θα έρθει', 'έρχομαι', 'virá'),
-    V('το βιβλίο', 'το βιβλίο', 'o livro'),
-    V('γράφτηκε', 'γράφω', 'foi escrito'),
-    V('θα έχω γράψει', 'γράφω', 'terei escrito'),
-    V('θέλω να', 'θέλω', 'quero que'),
-    V('το μυστήριο', 'το μυστήριο', 'o mistério'),
-    V('ο Θεός', 'ο Θεός', 'Deus'),
+    V('καλά', 'καλά', 'bem'),
+    V('γρήγορα', 'γρήγορα', 'depressa'),
+    V('αργά', 'αργά', 'tarde; devagar'),
+    V('νωρίς', 'νωρίς', 'cedo'),
+    V('αμέσως', 'αμέσως', 'imediatamente'),
+    V('ακριβώς', 'ακριβώς', 'exatamente'),
+    V('μέσα', 'μέσα', 'dentro'),
+    V('έξω', 'έξω', 'fora'),
+    V('κοντά', 'κοντά', 'perto'),
+    V('μακριά', 'μακριά', 'longe'),
+    V('τρέχω', 'τρέχω', 'correr'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'Os três tempos são três construções: γράφω (presente), έγραψα (passado), θα γράψω (futuro).',
-      ),
-    },
-    { n: '§2', text: T('θα γράψω é partícula mais subjuntivo, não uma forma verbal própria.') },
-    { n: '§3', text: T('O perfeito é έχω mais particípio, e a flexão está toda no έχω.') },
-    {
-      n: '§4',
-      text: T('έγραψα diz o evento; έχω γράψει diz o evento e o resultado que continua.'),
-    },
-    { n: '§5', text: T('θα pode ser futuro ou possibilidade, e o contexto escolhe.') },
+    { n: '1', text: T('Advérbio de modo: em geral {-α}, {καλά}, {γρήγορα}.') },
+    { n: '2', text: T('Um grupo menor termina em {-ως}: {αμέσως}, {ακριβώς}.') },
+    { n: '3', text: T('O advérbio não combina com o nome: {Η Μαρία μιλάει καλά}.') },
   ],
   notes: [
-    {
-      label: T('Herança'),
-      text: T(
-        'O futuro grego moderno é o futuro do grego antigo sem a s: λύσω deu γράψω. O grego guardou a forma, perdeu a flexão e ganhou a partícula θα.',
-      ),
-    },
-    {
-      label: T('Leitura'),
-      text: T(
-        'Ao traduzir um perfeito, pergunte se o texto está falando do ato ou do estado. Em João 3, «está escrito» e «escreveu» são palavras diferentes em grego e a escolha do tradutor muda o sentido da frase.',
-      ),
-    },
+    { label: T('Uma forma, dois papéis'), text: T('{καλά} é também o neutro plural do adjetivo: {τα καλά παιδιά} «as boas crianças». Junto de um nome é adjetivo; junto do verbo é advérbio.') },
   ],
   examples: [
-    { text: 'γράφω το βιβλίο', gloss: T('escrevo o livro') },
-    { text: 'έγραψα το βιβλίο', gloss: T('escrevi o livro') },
-    { text: 'έχω γράψει το βιβλίο', gloss: T('tenho escrito o livro') },
-    { text: 'θα γράψω το βιβλίο', gloss: T('escreverei o livro') },
-    { text: 'θα έχω γράψει', gloss: T('terei escrito') },
-    { text: 'το βιβλίο γράφτηκε', gloss: T('o livro foi escrito') },
-    { text: 'θα έρθει αύριο', gloss: T('virá amanhã') },
-    { text: 'θέλω να γράψω', gloss: T('quero escrever') },
+    { text: 'ἐτέχθη ὑμῖν σήμερον σωτήρ', translit: 'etékhthi imín símeron sotír', gloss: T('Grego antigo: Nasceu para vós hoje um Salvador.') },
+    { text: 'Σήμερα γεννήθηκε ο Σωτήρας.', translit: 'símera yeníthike o sotíras', gloss: T('Grego de hoje: Hoje nasceu o Salvador.') },
+    { text: 'Οι γυναίκες έφυγαν γρήγορα και είναι ήδη μακριά.', translit: 'i yinékes éfighan ghríghora ke íne ídhi makriá', gloss: T('As mulheres partiram depressa e já estão longe.') },
   ],
   tables: [
-    {
-      caption: T('Os três tempos'),
-      head: ['Χρόνος', 'Μορφή', 'Κατασκευή'],
-      rows: [
-        ['ενεστώτας', 'γράφω', 'ρήμα ενεστώτα'],
-        ['αόριστος', 'έγραψα', 'αόριστος'],
-        ['μέλλοντας', 'θα γράψω', 'θα + υποτακτική'],
-        ['μέλλοντας αποτελέσματος', 'θα έχω γράψει', 'θα + έχω + μετοχή'],
-      ],
-    },
-    {
-      caption: T('Dois passados'),
-      head: ['Μορφή', 'Ερώτηση', 'Απάντηση'],
-      rows: [
-        ['έγραψα', 'τι έγινε;', 'η πράξη'],
-        ['έχω γράψει', 'τι έμεινε;', 'η κατάσταση'],
-      ],
-    },
-    {
-      caption: T('O auxiliar do perfeito'),
-      head: ['Πρόσωπο', 'έχω', 'Παράδειγμα'],
-      rows: [
-        ['εγώ', 'έχω', 'έχω γράψει'],
-        ['εσύ', 'έχεις', 'έχεις γράψει'],
-        ['αυτός', 'έχει', 'έχει γράψει'],
-        ['εμείς', 'έχουμε', 'έχουμε γράψει'],
-      ],
-    },
+    { caption: T('Adjetivo e advérbio'), head: [T('Adjetivo'), T('Advérbio'), T('Sentido')], rows: [['καλός', 'καλά', T('bem')], ['κακός', 'κακά', T('mal')], ['γρήγορος', 'γρήγορα', T('depressa')], ['ήσυχος', 'ήσυχα', T('em silêncio')], ['ακριβής', 'ακριβώς', T('exatamente')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual forma diz «tenho escrito»?'),
-    options: [T('γράφω'), T('έγραψα'), T('έχω γράψει'), T('θα γράψω')],
-    answer: 2,
-  },
+  exercise: { kind: 'choose', prompt: T('«Ele escreve bem» é:'), options: [T('Γράφει καλός.'), T('Γράφει καλά.'), T('Γράφει καλή.')], answer: 1, explanation: T('Junto do verbo vai o advérbio, em {-α}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('___ γράφω το βιβλίο (futuro)'),
-      answer: 'Θα',
-      hint: T('Primeira letra maiúscula'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em «θα έρθει», o que θα pode significar?'),
-      options: [T('só futuro'), T('só possibilidade'), T('futuro ou possibilidade'), T('negação')],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Tempo e forma'),
-      pairs: [
-        { a: 'γράφω', b: T('presente') },
-        { a: 'έγραψα', b: T('passado do evento') },
-        { a: 'έχω γράψει', b: T('passado do estado') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('έχω ___ (particípio de γράφω, «escrito»)'),
-      answer: 'γράψει',
-      hint: T('Sem acento: é particípio'),
-    },
+    { kind: 'fill', prompt: T('Faça o advérbio de {γρήγορος}: «Τρέχει ___» («corre depressa»).'), answer: 'γρήγορα', hint: T('Troque o final {-ος}.'), explanation: T('O final comum do advérbio é {-α}.') },
+    { kind: 'choose', prompt: T('Em {τα καλά βιβλία}, {καλά} é:'), options: [T('advérbio'), T('adjetivo'), T('verbo')], answer: 1, explanation: T('Está junto de um nome e combina com ele: neutro plural.') },
+    { kind: 'match', prompt: T('Ligue os contrários.'), pairs: [{ a: 'μέσα', b: 'έξω' }, { a: 'πάνω', b: 'κάτω' }, { a: 'κοντά', b: 'μακριά' }, { a: 'νωρίς', b: 'αργά' }], answer: [0, 1, 2, 3], explanation: T('São pares de lugar e de tempo.') },
   ],
 };

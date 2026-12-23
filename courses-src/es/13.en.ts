@@ -2,130 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 13,
-  title: T('Verbs: present tense'),
-  subtitle: T('-ar, -er, -ir — three conjugations'),
+  title: T('Verbs that change their vowel'),
+  subtitle: T('quiero, puedo, pido'),
   section: T('Verbs'),
-  body: C(`## Three conjugations
+  bibleRef: ['PHP.4.13', 'MRK.9.23', 'MAT.7.8'],
+  body: C(`In many verbs the vowel before the ending changes when the stress falls on it. The endings stay regular.
 
-The Spanish infinitive ends in {-ar}, {-er} or {-ir}, and the rest of the paradigm follows from it:
+## e becomes ie
 
-{-AR}: {hablar} "to speak" — {hablo}, {hablas}, {habla}, {hablamos}, {habláis}, {hablan}.
-{-ER}: {comer} "to eat" — {como}, {comes}, {come}, {comemos}, {coméis}, {comen}.
-{-IR}: {vivir} "to live" — {vivo}, {vives}, {vive}, {vivimos}, {vivís}, {viven}.
+{querer} "to want": {quiero}, {quieres}, {quiere}, {quieren}. So do {entender} "to understand", {pensar} "to think", {perder} "to lose" and {sentir} "to feel".
 
-Only the present and the subjunctive (and the gerund) change the theme vowel; the remaining tenses use the infinitive as their base.
+## o becomes ue
 
-## The verb {ser} in the present
+{poder} "can": {puedo}, {puedes}, {puede}, {pueden}. So do {volver} "to return", {morir} "to die", {dormir} "to sleep" and {encontrar} "to find". In {jugar} "to play", it is {u} that becomes {ue}: {juego}.
 
-{ser} is irregular: {soy}, {eres}, {es}, {somos}, {seáis}, {son}. {soy} is a form of its own, with nothing regular about it.
+## e becomes i
 
-## Verb carries the person
+Only in verbs in {-ir}: {pedir} "to ask for": {pido}, {pides}, {pide}, {piden}. So do {servir} "to serve", {seguir} "to follow" and {repetir} "to repeat".
 
-Since the verb already carries the person, the subject pronoun is **dropped**: {Hablo} "I speak" · {Habla Dios} "God speaks" · {Hablan los discípulos} "the disciples speak".
+## We and plural you do not change
 
-## Voseo (Río de la Plata only)
+In {queremos}, {podemos}, {pedimos}, {queréis}, {podéis}, {pedís}, the stress falls on the ending and the vowel stays as in the infinitive.
 
-In Argentina and Uruguay {tú} becomes {vos}, with the verb in the second-person plural: {vos hablás}, {vos tenés}, {vos podés}. The final accent is the written marker.
+## It also happens in nouns
 
-## European vs American
-
-Across the Americas almost nobody uses {vosotros}: the plural becomes {ustedes} — "you all speak". The form {vosotros habláis} still exists but only in Spain.`),
+The same {ie} and {ue} appear in nouns where related English words keep a plain "e" or "o": {tierra} "land", as in "terrain", and {puerta} "door", as in "portal". In verbs, {pierde} is "he loses" and {muere} is "he dies".`),
   vocab: [
-    V('hablo', 'hablar', 'I speak'),
-    V('hablamos', 'hablar', 'we speak (á vowel!)'),
-    V('como', 'comer', 'I eat'),
-    V('vivo', 'vivir', 'I live'),
-    V('habláis', 'hablar', 'you speak (Spain only!)'),
-    V('soy', 'ser', 'I am (irregular!)'),
-    V('aman', 'amar', 'they love (Mark 12:30)'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete: "yo ___ (hablar)" (I speak)'),
-    answer: 'hablo',
-    hint: T('First person -ar.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the present: "nosotros ___ (vivir)"'),
-      answer: 'vivimos',
-      hint: T('The 1st plural of -ir shifts the vowel to -i-.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In America, the plural of "you" is nearly always…'),
-      options: [T('{vosotros}'), T('{ustedes}'), T('{vos}'), T('{ellos}')],
-      answer: 1,
-      hint: T('Rule §5: European vs American section.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the person to the verb'),
-      pairs: [
-        { a: T('yo'), b: T('{comen}') },
-        { a: T('tú'), b: T('{comes}') },
-        { a: T('nosotros'), b: T('{comemos}') },
-        { a: T('ellos'), b: T('{hablan}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('querer', 'querer', 'to want'),
+    V('poder', 'poder', 'can, to be able'),
+    V('entender', 'entender', 'to understand'),
+    V('pensar', 'pensar', 'to think'),
+    V('volver', 'volver', 'to return'),
+    V('morir', 'morir', 'to die'),
+    V('pedir', 'pedir', 'to ask for'),
+    V('seguir', 'seguir', 'to follow'),
+    V('servir', 'servir', 'to serve'),
+    V('buscar', 'buscar', 'to look for'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Three conjugations: -ar, -er, -ir; the present comes from the infinitive by swapping the final vowel.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('The subject pronoun is dropped because the verb already marks the person.'),
-    },
-    { n: '3', text: T('The present also marks habitual and ongoing action.') },
-    { n: '4', text: T('Voseo (Argentina/Uruguay): tú hablas → vos hablás, stress at the end.') },
-    { n: '5', text: T('Outside Spain, the plural of "you" is nearly always ustedes.') },
+    { n: '1', text: T('{e} → {ie}: {quiero}. {o} → {ue}: {puedo}.') },
+    { n: '2', text: T('{e} → {i} only in verbs in {-ir}: {pido}.') },
+    { n: '3', text: T('In the present, "we" and plural "you" keep the vowel: {podemos}, {podéis}.') },
   ],
   notes: [
-    {
-      label: T('The form {soy} does everything'),
-      text: T(
-        'The present has only three endings: {-o}, {-as}, {-a}. That is why {hablo} and {habla} differ only in person — the subject does the rest.',
-      ),
-    },
+    { label: T('How to know'), text: T('The infinitive gives no warning: {pedir} changes to {i}, {sentir} changes to {ie} and {vivir} does not change. Learn the verb together with its "I" form.') },
   ],
   examples: [
-    { text: '{Creo en Dios}', gloss: T('I believe in God.') },
-    { text: '{Oramos juntos}', gloss: T('We pray together.') },
-    { text: '{Viven en paz}', gloss: T('They live in peace.') },
-    {
-      text: '{Ama a su prójimo}',
-      gloss: T('He loves his neighbor (Mark 12:30 — habitual present).'),
-    },
+    { text: 'Todo lo puedo en Cristo que me fortalece.', gloss: T('I can do all things in Christ who strengthens me.') },
+    { text: 'Si puedes creer, al que cree todo le es posible.', gloss: T('If you can believe, everything is possible for the one who believes.') },
+    { text: 'todo aquel que pide, recibe', gloss: T('Everyone who asks receives.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Present indicative'),
-      head: [T('Person'), T('hablar (-ar)'), T('comer (-er)'), T('vivir (-ir)')],
-      rows: [
-        ['yo', '{hablo}', '{como}', '{vivo}'],
-        ['tú', '{hablas}', '{comes}', '{vives}'],
-        ['él/ella/usted', '{habla}', '{come}', '{vive}'],
-        ['nosotros', '{hablamos}', '{comemos}', '{vivimos}'],
-        ['vosotros', '{habláis}', '{coméis}', '{vivís}'],
-        ['ellos/ustedes', '{hablan}', '{comen}', '{viven}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Rioplatense voseo × tuteo'),
-      head: [T('Infinitive'), T('tú (Spain/LatAm s.)'), T('vos (Argentina/Uruguay)')],
-      rows: [
-        ['{hablar}', '{hablas}', '{hablás}'],
-        ['{tener}', '{tienes}', '{tenés}'],
-        ['{poder}', '{puedes}', '{podés}'],
-        ['{querer}', '{quieres}', '{querés}'],
-        ['{ir}', '{vas}', '{vas}'],
-      ],
-    },
+    { caption: T('The three changes'), head: [T('Person'), 'querer (ie)', 'poder (ue)', 'pedir (i)'], rows: [['yo', 'quiero', 'puedo', 'pido'], ['tú', 'quieres', 'puedes', 'pides'], ['él, ella, usted', 'quiere', 'puede', 'pide'], ['nosotros', 'queremos', 'podemos', 'pedimos'], ['vosotros', 'queréis', 'podéis', 'pedís'], ['ellos, ustedes', 'quieren', 'pueden', 'piden']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"We return" ({volver}, present) is:'), options: [T('vuelvemos'), T('volvemos'), T('vuelven')], answer: 1, explanation: T('In "we" the stress falls on the ending, and the {o} does not change.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "El hijo ___ pan" ({pedir}, present).'), answer: 'pide', hint: T('The {e} changes, because the stress falls on it.'), explanation: T('{pedir} changes {e} to {i} in every person of the present except "we" and plural "you".') },
+    { kind: 'choose', prompt: T('Which form is right?'), options: [T('yo entendo'), T('yo entiendo'), T('yo entindo')], answer: 1, explanation: T('{entender} belongs to the {e} → {ie} group. Only verbs in {-ir} make {e} → {i}.') },
+    { kind: 'match', prompt: T('Match the form with the infinitive.'), pairs: [{ a: 'muero', b: 'morir' }, { a: 'sirvo', b: 'servir' }, { a: 'pierdo', b: 'perder' }, { a: 'juego', b: 'jugar' }], answer: [0, 1, 2, 3], explanation: T('Undo the vowel change and the dictionary verb appears.') },
   ],
 };

@@ -2,146 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 29,
-  title: T('Relative pronouns'),
-  subtitle: T('que, quien, cuyo, lo que, donde'),
+  title: T('Someone, no one, nothing'),
+  subtitle: T('nada me faltará, no hay nadie'),
   section: T('Pronouns'),
-  body: C(`## {que} — the universal relative
+  bibleRef: ['PSA.23.1', 'PSA.23.4', 'REV.3.20', 'LUK.15.16'],
+  body: C(`Indefinites speak of people and things without saying which.
 
-{que} links any noun, person or thing, and **never** carries an accent: {el hombre que vino} "the man who came" · {la luz que brilla} · {los que creen} "those who believe".
+## Pairs
 
-It is the most common: over 90% of cases.
+{alguien} "someone" and {nadie} "no one" are for people. {algo} "something" and {nada} "nothing", for things. {alguno} "some, any" and {ninguno} "none" choose within a group.
 
-## {quien} / {quienes} — persons
+## The short forms
 
-Used for **people**, especially with a preposition or in emphasis: {el hombre con quien hablé} "the man I spoke with" · {¿Quién es?} · {quien cree, tiene vida}.
+Before a masculine singular noun: {algún día} "some day", {ningún hombre} "no man".
 
-After a semicolon, {que} is preferred.
+## Double negation
 
-## {cuyo} — possession
+If the negative word comes after the verb, {no} is needed before it: {no veo a nadie} "I do not see anyone". Two negatives do not cancel out as in standard English. If it comes before the verb, there is no {no}: {nadie viene} "no one comes". The same goes for {nada}, {nunca}, {ninguno} and {tampoco} "neither".
 
-{cuyo} means "whose" and **agrees with the thing possessed**, not with the possessor: {Dios, cuyo nombre es santo} "God, whose name is holy" · {el hombre cuya fe} · {los cuyos hijos}.
+## todo and cada
 
-Note: {cuyo} is **invariable** (m., f. and pl. alike), because it agrees with the name of what is possessed.
+{todo} agrees and takes the article: {todo el pueblo} "all the people", {todos los días} "every day". Alone, {todo} is "everything". {cada} "each" does not change: {cada día}.
 
-## {lo que}, {lo cual}, {donde}, {cuando}
+## alguno after the noun
 
-**{lo que}** = "what", with a verb: {haz lo que dice} · {lo que importa}.
-**{lo cual}** = picking up a previous clause: {creyó, lo cual agradó a Dios}.
-**{donde}** = "where": {¿Dónde moras?} (John 1:38).
-**{cuando}** = "when": {cuando vio, lloró}.
-
-The fine rule: {donde} and {cuando} replace preposition + {que}. After {de}, {en}, {a}, {para}, the noun is repeated: {el día en que}, {la ciudad de donde}.
-
-Biblical: {Bienaventurados los que creen en él} (John 1:12) · {El que cree en mí} (John 11:26) — {el que} meaning "he who".`),
+In a negative sentence, {alguno} after the noun means "none", with more force: {No temeré mal alguno} "I will fear no evil at all".`),
   vocab: [
-    V('que', 'que', 'that/which (universal!)'),
-    V('quien', 'quien', 'who (persons!)'),
-    V('cuyo', 'cuyo', 'whose (possessive!)'),
-    V('lo que', 'lo que', 'what'),
-    V('donde', 'donde', 'where'),
-    V('cuyo nombre', 'cuyo', 'whose name (Matt 6:9)'),
-    V('el que', 'que', 'he who'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete: "el hombre ___ vino"'),
-    answer: 'que',
-    hint: T('The universal relative.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: "Dios, ___ nombre es santo" (whose name is holy)'),
-      answer: 'cuyo',
-      hint: T('Rule §3: the possessive relative.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which relative pronoun can NEVER carry an accent?'),
-      options: [T('{qué}'), T('{quien}'), T('{que}'), T('{cuál}')],
-      answer: 2,
-      hint: T('Rule §1: relative que is always unaccented.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the relative to the example'),
-      pairs: [
-        { a: T('{que}'), b: T('{la luz que brilla}') },
-        { a: T('{quien}'), b: T('{¿Quién es?}') },
-        { a: T('{cuyo}'), b: T('{Dios, cuyo nombre}') },
-        { a: T('{lo que}'), b: T('{haz lo que dice}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('alguien', 'alguien', 'someone'),
+    V('nadie', 'nadie', 'no one'),
+    V('algo', 'algo', 'something'),
+    V('nada', 'nada', 'nothing'),
+    V('alguno', 'alguno', 'some, any'),
+    V('ninguno', 'ninguno', 'none, no'),
+    V('todo', 'todo', 'all, everything'),
+    V('cada', 'cada', 'each'),
+    V('tampoco', 'tampoco', 'neither'),
+    V('mal', 'mal', 'evil'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Relative "que" never takes an accent: el hombre que vino. The interrogative is qué.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Quien is for persons, especially with a preposition: el hombre con quien hablé.'),
-    },
-    {
-      n: '3',
-      text: T('Cuyo agrees with the thing possessed: el hombre cuya fe (cuya = the faith).'),
-    },
-    {
-      n: '4',
-      text: T(
-        'Donde and cuando replace preposition + que: donde está, cuando vino. With a noun: la ciudad de donde.',
-      ),
-    },
+    { n: '1', text: T('Negative after the verb: with {no}. Before the verb: without {no}.') },
+    { n: '2', text: T('{algún}, {ningún} before a masculine singular.') },
+    { n: '3', text: T('{todo} + article + noun: {todos los días}.') },
   ],
   notes: [
-    {
-      label: T('The comma is what separates'),
-      text: T(
-        '{el hombre que vino} restricts — only that man came. {el hombre, que vino,} explains — and the fact is that he came, among others. The same word, the opposite result.',
-      ),
-    },
+    { label: T('nadie with a'), text: T('{alguien} and {nadie} are people, so they take the {a} when they receive the action: {no veo a nadie}, {llama a alguien} "call someone".') },
   ],
   examples: [
-    {
-      text: '{¿Dónde moras?}',
-      gloss: T("Where do you dwell? (John 1:38 — the disciples' question)."),
-    },
-    {
-      text: '{Dios, cuyo nombre es santo}',
-      gloss: T('God, whose name is holy (cuyo agrees with nombre).'),
-    },
-    {
-      text: '{El que cree en mí}',
-      gloss: T('He who believes in me (John 11:26 — el que = he who).'),
-    },
-    { text: '{haz lo que dice}', gloss: T('Do what he says (lo que = noun).') },
+    { text: 'si alguno oye mi voz y abre la puerta, entraré a él', gloss: T('If anyone hears my voice and opens the door, I will come in to him.') },
+    { text: 'No temeré mal alguno', gloss: T('I will fear no evil at all.') },
+    { text: 'pero nadie le daba', gloss: T('But no one gave him anything.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — The relative pronouns'),
-      head: [T('Pronoun'), T('Used for'), T('Numbers'), T('Example')],
-      rows: [
-        ['{que}', T('people and things'), 'sg./pl.', '{el hombre que vino}'],
-        ['{quien}', T('people only'), 'sg./pl.', '{¿Quién es?}'],
-        ['{cuyo}', T('possession'), 'invariável', '{cuyo nombre}'],
-        ['{lo que}', T('idea / fact'), 'invariável', '{lo que dice}'],
-        ['{lo cual}', T('resumption'), 'invariável', '{lo cual agradó}'],
-        ['{donde}', T('place'), 'invariável', '{¿Dónde moras?}'],
-        ['{cuando}', T('time'), 'invariável', '{cuando vino}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Cuyo agrees with the thing'),
-      head: [T('Phrase'), T('Word that agrees'), T('Form')],
-      rows: [
-        ['{el hombre cuya fe}', '{fe}', '{cuya}'],
-        ['{el hombre cuyo hijo}', '{hijo}', '{cuyo}'],
-        ['{los hombres cuyas casas}', '{casas}', '{cuyas}'],
-        ['{Dios, cuyo nombre es santo}', '{nombre}', '{cuyo}'],
-      ],
-    },
+    { caption: T('Affirming and denying'), head: [T('About'), T('Affirmative'), T('Negative')], rows: [[T('people'), 'alguien', 'nadie'], [T('things'), 'algo', 'nada'], [T('one of a group'), 'alguno', 'ninguno'], [T('time'), 'siempre', 'nunca'], [T('also'), 'también', 'tampoco']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('Veo a nadie'), T('Nadie no veo'), T('No veo a nadie')], answer: 2, explanation: T('{nadie} comes after the verb, so {no} is needed before it.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with the short form of {ninguno}: "___ hombre".'), answer: 'ningún', hint: T('The last vowel drops.'), explanation: T('Before a masculine singular noun, {ninguno} becomes {ningún}, with an accent.') },
+    { kind: 'choose', prompt: T('{No temeré mal alguno} means:'), options: [T('I will fear some evil'), T('I will not fear one evil, but I will others'), T('I will fear no evil')], answer: 2, explanation: T('After the noun, in a negative sentence, {alguno} means {ninguno}.') },
+    { kind: 'match', prompt: T('Match the opposites.'), pairs: [{ a: 'alguien', b: 'nadie' }, { a: 'todo', b: 'nada' }, { a: 'alguno', b: 'ninguno' }, { a: 'también', b: 'tampoco' }], answer: [0, 1, 2, 3], explanation: T('{nadie} denies people, {nada} denies things, {ninguno} denies within a group.') },
   ],
 };

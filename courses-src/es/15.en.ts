@@ -2,128 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 15,
-  title: T('Irregular verbs'),
-  subtitle: T('tener, decir, ir — the giants'),
+  title: T('The imperfect'),
+  subtitle: T('hablaba, tenía, era'),
   section: T('Verbs'),
-  body: C(`## Entirely new stems
+  bibleRef: ['1CO.13.11', 'LUK.2.8', 'LUK.15.11', 'LUK.15.20'],
+  body: C(`The imperfect shows the past from the inside, without saying when it began or ended. It is used for background, habit and description, often where English has "was doing" or "used to do".
 
-The first person singular of certain verbs swaps its ending for {-go}: {tengo} · {digo} · {vengo} · {salgo} · {pongo} · {hago} · {oigo} · {pido}.
+## The forms
 
-## Vowel shifts (present)
+{-ar} makes {-aba}, always with {b}: {hablaba}, {hablabas}, {hablaba}, {hablábamos}. {-er} and {-ir} make {-ía}, with an accent in every person: {tenía}, {tenías}, {vivíamos}. "I" and "he" have the same form.
 
-**-e → -ie** (stem-stressed verbs, only in the singular and 3rd person): {pienso}, {quiero}, {viene}, {miento}. But **we and you keep the vowel**: {pensamos}, {queremos} — that exception gives them away.
+## Only three irregular ones
 
-**-o → -ue**: {puedo}, {duermo}, {vuelvo}, {muero}, {recuerdo}.
+{ser}: {era}, {eras}, {era}, {éramos}. {ir}: {iba}, {ibas}, {iba}, {íbamos}. {ver}: {veía}, {veías}.
 
-**-e → -i** (only in {-ir} verbs): {pido}, {sirvo}, {sigo}.
+## When to use it
 
-## The three giants
+Background: {había pastores} "there were shepherds". Habit: {oraba cada día} "he used to pray every day". Description and age: {era joven} "he was young", {tenía doce años} "he was twelve".
 
-• {ser}: {soy}, {eres}, {es}, {somos}, {sois}, {son}
-• {ir}: {voy}, {vas}, {va}, {vamos}, {vais}, {van} — {vamos} is identical with {ser}!
-• {haber} (auxiliary): {he}, {has}, {ha}, {hemos}, {habéis}, {han} — {he orado} "I have prayed" (perfect, ch. 15).
+## The two together
 
-## Verbs vital for the New Testament
-
-{tener} → {tengo} · {hacer} → {hago} · {decir} → {digo} · {poder} → {puedo} · {saber} → {se} · {querer} → {quiero} · {dar} → {doy} · {ver} → {veo} · {venir} → {vengo}.
-
-Ex.: {Todo lo puedo en Cristo} "I can do all things in Christ" (Phil 4:13).`),
+The imperfect paints the background and the preterite brings the event: {dormía cuando llegó el ángel} "he was sleeping when the angel came".`),
   vocab: [
-    V('tengo', 'tener', 'I have (-go!)'),
-    V('digo', 'decir', 'I say (-go!)'),
-    V('quiero', 'querer', 'I want (e→ie!)'),
-    V('puedo', 'poder', 'I can (o→ue!)'),
-    V('pido', 'pedir', 'I ask (e→i!)'),
-    V('voy', 'ir', 'I go'),
-    V('he orado', 'orar', 'I have prayed'),
-    V('hago', 'hacer', 'I do/make (-go!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Why doesn\'t "pensamos" become "piensamos"?'),
-    options: [
-      T('Error'),
-      T('We/you KEEP the vowel (only singular + they shift!)'),
-      T('It is regular'),
-      T('Future'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: "yo ___ (decir)" "I say"'),
-      answer: 'digo',
-      hint: T('Rule §1: the 1st person swaps to -go.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which verb shows o→ue in the present?'),
-      options: [
-        T('{pedir} → {pido}'),
-        T('{dormir} → {duermo}'),
-        T('{seguir} → {sigo}'),
-        T('{tener} → {tengo}'),
-      ],
-      answer: 1,
-      hint: T('Rule §2: stem -o becomes -ue.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the verb to its present irregular'),
-      pairs: [
-        { a: T('{ir}'), b: T('{voy}') },
-        { a: T('{haber}'), b: T('{he}') },
-        { a: T('{querer}'), b: T('{quiero}') },
-        { a: T('{venir}'), b: T('{vengo}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('dormir', 'dormir', 'to sleep'),
+    V('orar', 'orar', 'to pray'),
+    V('cada', 'cada', 'each, every'),
+    V('año', 'año', 'year'),
+    V('región', 'región', 'region'),
+    V('cuando', 'cuando', 'when'),
+    V('lejos', 'lejos', 'far'),
+    V('noche', 'noche', 'night'),
+    V('mientras', 'mientras', 'while'),
+    V('haber', 'haber', 'to have (auxiliary); there to be'),
   ],
   rules: [
-    { n: '1', text: T('First person in -go: tengo, digo, vengo, salgo, pongo, hago, oigo.') },
-    {
-      n: '2',
-      text: T(
-        'The e→ie and o→ue shifts happen only in the singular and 3rd person: hablamos, not hablo.',
-      ),
-    },
-    { n: '3', text: T('The e→i shift exists only in -ir verbs: pido, sirvo, sigo.') },
+    { n: '1', text: T('{-ar}: {-aba}. {-er} and {-ir}: {-ía}.') },
+    { n: '2', text: T('Irregular: {era}, {iba}, {veía}.') },
+    { n: '3', text: T('Background and habit: imperfect. Finished event: preterite.') },
   ],
   notes: [
-    {
-      label: T('The i is the only spot'),
-      text: T(
-        'Irregular verbs change only in the stem, never in the endings: {tuve} + {tuviste}, {tuviste} + {tuve}. You do not need to memorise the whole verb, only the stem and the irregular present.',
-      ),
-    },
+    { label: T('había'), text: T('{había} is the past of {hay} and does not change in the plural: {había un pozo} "there was a well", {había muchos pastores} "there were many shepherds".') },
   ],
   examples: [
-    { text: '{tengo}', gloss: T('I have (new stem: -go).') },
-    { text: '{puedo}', gloss: T('I can (o→ue).') },
-    { text: '{pido}', gloss: T('I ask (e→i).') },
-    { text: '{he orado}', gloss: T('I have prayed (auxiliary haber).') },
+    { text: 'Cuando yo era niño, hablaba como niño', gloss: T('When I was a child, I spoke like a child.') },
+    { text: 'Había pastores en la misma región', gloss: T('There were shepherds in the same region.') },
+    { text: 'Y cuando aún estaba lejos, lo vio su padre', gloss: T('And while he was still far off, his father saw him.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — The three shifts'),
-      head: [T('Shift'), T('Examples'), T('Exception')],
-      rows: [
-        ['-e → -ie', '{pienso}, {quiero}, {viene}', '{pensamos}, {queremos}'],
-        ['-o → -ue', '{puedo}, {duermo}, {vuelvo}', '{podemos}, {dormimos}'],
-        ['-e → -i', '{pido}, {sirvo}, {sigo}', T('only in -ir')],
-        ['-ir → -go', '{tengo}, {digo}, {vengo}', T('only the yo')],
-      ],
-    },
-    {
-      caption: T('Table 2 — The irregular giants'),
-      head: [T('Verb'), T('Present'), T('Note')],
-      rows: [
-        ['{ser}', '{soy}, {eres}, {es}, {somos}, {sois}, {son}', T('to be')],
-        ['{ir}', '{voy}, {vas}, {va}, {vamos}, {vais}, {van}', T('{vamos} = {somos}!')],
-        ['{haber}', '{he}, {has}, {ha}, {hemos}, {habéis}, {han}', T('auxiliary and "to have"')],
-        ['{estar}', '{estoy}, {estás}, {está}, {estamos}, {estáis}, {están}', T('verb of state')],
-      ],
-    },
+    { caption: T('The imperfect'), head: [T('Person'), 'hablar', 'tener', 'ser', 'ir'], rows: [['yo', 'hablaba', 'tenía', 'era', 'iba'], ['tú', 'hablabas', 'tenías', 'eras', 'ibas'], ['él, ella, usted', 'hablaba', 'tenía', 'era', 'iba'], ['nosotros', 'hablábamos', 'teníamos', 'éramos', 'íbamos'], ['vosotros', 'hablabais', 'teníais', 'erais', 'ibais'], ['ellos, ustedes', 'hablaban', 'tenían', 'eran', 'iban']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('In {estaba lejos cuando lo vio su padre}, which verb brings the event?'), options: [T('vio'), T('estaba'), T('both')], answer: 0, explanation: T('{vio} is preterite: it happened at one moment. {estaba} is imperfect: it describes the situation.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Un hombre ___ dos hijos" ({tener}, imperfect).'), answer: 'tenía', hint: T('Verb in {-er}, third person.'), explanation: T('So begins the parable of Luke 15:11: the family situation is described in the imperfect.') },
+    { kind: 'choose', prompt: T('"We used to go" ({ir}) is:'), options: [T('íbamos'), T('íamos'), T('veíamos')], answer: 0, explanation: T('{ir} has its own imperfect, with {b}: {iba}, {íbamos}.') },
+    { kind: 'match', prompt: T('Match the preterite with the imperfect of the same verb.'), pairs: [{ a: 'habló', b: 'hablaba' }, { a: 'tuvo', b: 'tenía' }, { a: 'vio', b: 'veía' }, { a: 'hizo', b: 'hacía' }], answer: [0, 1, 2, 3], explanation: T('The preterite varies a lot from verb to verb; the imperfect is nearly all regular.') },
   ],
 };

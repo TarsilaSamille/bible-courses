@@ -2,145 +2,67 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 2,
-  title: T('A ortografia e os acentos'),
-  subtitle: T('agudas, graves, esdrújulas — onde cai o acento'),
-  section: T('O espanhol'),
-  body: C(`## Três classes de palavras
+  title: T('A sílaba forte e o acento'),
+  subtitle: T('camino, verdad, corazón, lámpara'),
+  section: T('Sons e acentos'),
+  bibleRef: ['PSA.119.105', 'JHN.14.6'],
+  body: C(`Toda palavra tem uma sílaba mais forte. Duas regras dizem qual é, e o acento escrito marca quem foge delas.
 
-O espanhol só precisa de três categorias, e a categoria decide se o acento é escrito:
+## Regra 1
 
-**Agudas** (última sílaba tônica): {casa}, {libro}, {papel}, {Dios}, {Jesús}.
-**Graves** (penúltima sílaba tônica): {cantar}, {luz}, {vivir}, {árbol} «árvore».
-**Esdrújulas** (antepenúltima sílaba tônica): {música}, {teléfono}, {págena}? não — {página} «página», {rápido}.
+Palavra terminada em vogal, {n} ou {s} tem força na penúltima sílaba: {camino} «caminho», {joven} «jovem», {lunes} «segunda-feira».
 
-## A regra de ouro
+## Regra 2
 
-Palavra terminada em **vogal, {n} ou {s}** é **grave** e NÃO leva acento: {casa}, {libro}, {hablan}, {valientes}.
-Palavra terminada em **qualquer outra consoante** é **aguda** e NÃO leva acento: {hablar}, {luz}, {papel}, {fiel}.
+Palavra terminada em outra consoante tem força na última: {verdad} «verdade», {amor} «amor», {cantar} «cantar».
 
-O acento escrito aparece **só para quebrar a regra**:
-• {habló} «falou», {cantó} «cantou» — agudas terminadas em vogal (quebram §1).
-• {lápiz}, {útil} — graves terminadas em consoante (quebram §2).
-• {música}, {teléfono}, {rápido} — esdrújulas: **sempre** com acento.
+## Quando foge, leva acento
 
-## Casos que enganam
+{corazón} termina em {n}, mas a força está na última. {árbol} «árvore» termina em {l}, mas a força está na penúltima. Se a força cai na antepenúltima, há acento em qualquer caso: {lámpara} «lâmpada», {espíritu} «espírito».
 
-• {José} vs {José}? Não: {josé} é nome próprio; o comum é {josefina}. O ponto real: nome próprio terminado em silde e tônico fica AGUDO e leva acento mesmo acabando em {n}/{s}/{vogal}: {Nicolás}, {Jesús}, {Papá}.
-• {María}, {río}, {día} — vogais adjacentes que NÃO formam ditongo: cada uma é tônica e a sílaba é esdrújula, logo acento obrigatório.
-• {tú}, {él}, {sí}, {más}, {mí} — acentos **diacríticos**: o acento não marca só o som, marca o **significado**.
-• {solo} × {sólo} — a RAE aboliu a distinção; hoje **sempre** {solo}, sem acento.
+## Um acento só
 
-## Acento gráfico: interrogação e exclamação
+O espanhol usa apenas o agudo, a {tilde}. Não há circunflexo nem crase.
 
-Toda pergunta e exclamação leva acento (a RAE escreve o traço também nos pontos, exceto no ponto final): {¿Dónde está Dios?} · {¡Santo sea!} · {¿Cuánto tiempo?}
+## Vogais separadas
 
-Ex.: {¿Hablas español?} «Falas espanhol?» — leitura bíblica: {¿Qué es la verdad?} (Jo 18:38).`),
+Um {i} ou {u} forte ao lado de {a}, {e}, {o} leva acento: {día} «dia», {María}. O acento mostra que são duas sílabas.
+
+## Palavras gêmeas
+
+Às vezes o acento só distingue o sentido: {tú} «tu» e {tu} «teu», {él} «ele» e {el} «o», {sí} «sim» e {si} «se».`),
   vocab: [
-    V('habló', 'hablar', 'falou (aguda!)'),
-    V('lápiz', 'lápiz', 'lápis'),
-    V('él', 'él', 'ele (× el artigo!)'),
-    V('tú', 'tú', 'tu (× tu possessivo!)'),
-    V('Jesús', 'Jesús', 'Jesus (aguda em s!)'),
-    V('música', 'música', 'música (esdrújula!)'),
-    V('árbol', 'árbol', 'árvore (grave quebrada!)'),
-    V('cuánto', 'cuánto', 'quanto (interrogativo!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Por que "habló" leva acento?'),
-    options: [
-      T('Porque é aguda terminada em vogal (quebra a regra!)'),
-      T('Sempre se acentua verbo'),
-      T('É plural'),
-      T('Por acaso'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Palavra esdrújula («música») leva acento? Escreva sempre ou nunca.'),
-      answer: 'siempre',
-      hint: T('Regra §2, terceiro item.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual par só muda de SIGNIFICADO com acento?'),
-      options: [T('hablar / hablaré'), T('tú / tu'), T('casa / casas'), T('papel / papeles')],
-      answer: 1,
-      hint: T('Acento diacrítico (§3).'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Qual das duas se escreve sem acento hoje: solo ou sólo?'),
-      answer: 'solo',
-      hint: T('A RAE aboliu a distinção.'),
-    },
+    V('camino', 'camino', 'caminho'),
+    V('verdad', 'verdad', 'verdade'),
+    V('árbol', 'árbol', 'árvore'),
+    V('lámpara', 'lámpara', 'lâmpada, candeia'),
+    V('espíritu', 'espíritu', 'espírito'),
+    V('día', 'día', 'dia'),
+    V('amor', 'amor', 'amor'),
+    V('joven', 'joven', 'jovem'),
+    V('ángel', 'ángel', 'anjo'),
+    V('cantar', 'cantar', 'cantar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Vogal/N/S no fim = grave sem acento (casa, hablan); outra consoante = aguda sem acento (hablar, luz).',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Acento só ao quebrar a regra: habló (aguda em vogal!), lápiz, música (esdrújulas sempre!).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Acento diacrítico muda o sentido: el (artigo) × él (ele); tu × tú; mi × mí; si × sí.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('Perguntas e exclamações sempre com ¿...? e ¡...! (RAE também nos pontos).'),
-    },
+    { n: '1', text: T('Final em vogal, {n} ou {s}: força na penúltima. Outra consoante: força na última.') },
+    { n: '2', text: T('Quem foge da regra leva acento: {corazón}, {árbol}.') },
+    { n: '3', text: T('Força na antepenúltima: há acento, como em {lámpara}.') },
   ],
   notes: [
-    {
-      label: T('Europeu × americano:'),
-      text: T(
-        'Acentuação e ortografia são praticamente iguais nos dois mundos. Diferenças reais: {vosotros} (só na Espanha, {ustedes} na América), {vale} «ok», {ordenador} × {computadora}, {coche} × {carro}. A accentuação do texto bíblico (Reina-Valera) segue a norma castelhana, compartilhada pelas duas Américas.',
-      ),
-    },
+    { label: T('Pontuação de abertura'), text: T('Perguntas e exclamações têm um sinal também no começo, de cabeça para baixo: {¿Crees esto?} «Crês isto?». Ele não é acento, só avisa a entonação.') },
   ],
   examples: [
-    { text: '{habló}', gloss: T('Falou (aguda em vogal!).') },
-    { text: '{él}', gloss: T('Ele (× el, artigo!).') },
-    { text: '{Jesús}', gloss: T('Jesus (aguda em S!).') },
-    { text: '{música}', gloss: T('Música (esdrújula: acento obrigatório!).') },
-    {
-      text: '{¿Qué es la verdad?}',
-      gloss: T('O que é a verdade? (Jo 18:38 — interrogativa com acento gráfico!).'),
-    },
+    { text: 'Lámpara es a mis pies tu palabra', gloss: T('Tua palavra é lâmpada para os meus pés.') },
+    { text: 'Yo soy el camino, y la verdad, y la vida', gloss: T('Eu sou o caminho, e a verdade, e a vida.') },
+    { text: 'María es joven.', gloss: T('Maria é jovem.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Classe × acento'),
-      head: [T('Terminação'), T('Classe natural'), T('Exemplo (sem acento)'), T('Quebra a regra')],
-      rows: [
-        [T('vogal'), T('grave'), T('{casa}, {libro}'), T('{habló}, {canción}')],
-        [T('-n'), T('grave'), T('{cantan}, {pan}'), T('{cantón}, {Jesús}')],
-        [T('-s'), T('grave'), T('{valientes}, {libros}'), T('{papás}, {días}')],
-        [T('outra consoante'), T('aguda'), T('{hablar}, {papel}'), T('{útil}, {lápiz}')],
-        [T('3+ sílabas, tônica na 3ª'), T('esdrújula'), T('—'), T('{música}, {teléfono}')],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Homófonos que o acento separa'),
-      head: [T('Com acento'), T('Sentido'), T('Sem acento'), T('Sentido')],
-      rows: [
-        ['{él}', T('ele'), '{el}', T('o (artigo)')],
-        ['{tú}', T('tu (2ª pessoa)'), '{tu}', T('teu (possessivo)')],
-        ['{sí}', T('sim'), '{si}', T('se (condicional)')],
-        ['{mí}', T('mim'), '{mi}', T('meu')],
-        ['{este}', T('este (demo.)'), '{este}', T('este (indef.)')],
-      ],
-    },
+    { caption: T('Onde está a força'), head: [T('Sílaba forte'), T('Sem acento'), T('Com acento')], rows: [[T('última'), 'verdad, cantar', 'corazón'], [T('penúltima'), 'camino, joven', 'árbol, ángel'], [T('antepenúltima'), T('não há'), 'lámpara, espíritu']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual palavra tem força na última sílaba?'), options: [T('camino'), T('ángel'), T('verdad')], answer: 2, explanation: T('{verdad} termina em {d} e não tem acento, então a força fica no fim.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «___ eres mi Dios» (pronome, segunda pessoa do singular).'), answer: 'tú', hint: T('É a pessoa com quem se fala, não a posse.'), explanation: T('Com acento, {tú} é o pronome. Sem acento, {tu} indica posse: {tu palabra}.') },
+    { kind: 'choose', prompt: T('Por que {árbol} leva acento?'), options: [T('Termina em vogal'), T('A força está na última'), T('Termina em {l} e a força está na penúltima')], answer: 2, explanation: T('Terminando em {l}, a regra pediria força na última. O acento avisa que ela está antes.') },
+    { kind: 'match', prompt: T('Ligue a palavra ao motivo do acento.'), pairs: [{ a: 'corazón', b: T('força na última, termina em n') }, { a: 'ángel', b: T('força na penúltima, termina em l') }, { a: 'lámpara', b: T('força na antepenúltima') }, { a: 'día', b: T('duas vogais que se separam') }], answer: [0, 1, 2, 3], explanation: T('Os três primeiros fogem da regra ou têm a força longe do fim. {día} separa {i} de {a}.') },
   ],
 };

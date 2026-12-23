@@ -2,142 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 22,
-  title: T('{por} × {para}'),
-  subtitle: T('cause × purpose — the feared pair'),
+  title: T('Prepositions and the personal a'),
+  subtitle: T('en la casa, con Dios, amo a Dios'),
   section: T('Prepositions'),
-  body: C(`## The pocket rule
+  bibleRef: ['MAT.22.37', 'JHN.10.14-15', 'JHN.20.15', 'PSA.23.4'],
+  body: C(`A preposition links two words. The most common: {a} "to", {de} "of, from", {en} "in, on, at", {con} "with", {sin} "without", {entre} "between", {sobre} "on, about", {hasta} "until", {desde} "since, from", {hacia} "toward", {contra} "against", {bajo} "under".
 
-{por} answers **why, by what means, in exchange for, on behalf of, during**.
-{para} answers **for what, for whom, where to, by when**.
+## en and a
 
-## {por} in detail
+{en} shows where something is, and covers "in", "on" and "at": {en la casa}, {en la mesa} "on the table". {a} shows where one is going: {voy a la ciudad} "I am going to the city". "To arrive at" is {llegar a}.
 
-• Cause: {por amor} · {por miedo} · {gracias por}.
-• Means: {por Cristo} · {por la fe}.
-• Exchange: {por dos denarios} · {por mí}.
-• The doer's name in the sense **"on behalf of"**: {Por Cristo} (Heb 13:8).
-• Approximate time: {por la mañana} · {por dos años} "for two years".
-• Motion through: {por el camino}.
+## The personal a
 
-## {para} in detail
+When the action falls on a definite person, put {a} before that person: {amo a mi madre} "I love my mother", {veo a Pedro} "I see Peter". With things there is none: {veo la casa}. English has nothing like it, so it is not translated.
 
-• Purpose: {para orar} · {para siempre}.
-• Recipient: {para ti} · {para Dios}.
-• Direction: {para allá} · {para el cielo}.
-• Deadline: {para mañana}.
-• Opinion: {Para mí, sí}.
+## When it is not used
 
-## The question that settles it
+With {tener} and {hay} it is usually left out: {tengo dos hijos} "I have two children". So it is when the person is not definite: {busco un médico} "I am looking for a doctor", any doctor.
 
-Ask the question in Portuguese: **"why?"** → use {por}. **"what for?"** → use {para}.
+## With me, with you
 
-• {¿Por qué murió Cristo?} → {Cristo murió **por** nosotros} (Rom 5:8: price, substitution).
-• {¿Para qué viniste?} → {para dar testimonio} (John 18:37), purpose.
-
-## The easy-to-miss pair
-
-{por} + noun = cause ({por gracia}); {para} + verb = purpose ({para glorificar}).
-
-Ex.: {El Hijo de Dios murió por nosotros} · {Todo lo hizo por amor} · {Viene para salvar}.`),
+{con} + {mí} gives {conmigo}, and {con} + {ti} gives {contigo}. There is also {consigo} "with himself, with herself". The others stay apart: {con él}, {con nosotros}.`),
   vocab: [
-    V('por', 'por', 'for (cause)'),
-    V('para', 'para', 'for (purpose)'),
-    V('por amor', 'amor', 'for love'),
-    V('para orar', 'orar', 'to pray'),
-    V('para qué', 'qué', 'what for?'),
-    V('por nosotros', 'por', 'for us (Rom 5:8)'),
-    V('para dar testimonio', 'dar', 'to bear witness (John 18:37)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"Cristo murió ___ nosotros" (Rom 5:8)?'),
-    options: [T('para'), T('por (substitution!)'), T('con'), T('sin')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: "___ la mañana" (in the morning)'),
-      answer: 'por',
-      hint: T('Rule §2: approximate time is always por.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence uses {para} in the sense of purpose?'),
-      options: [
-        T('Viene por nosotros'),
-        T('Viene para salvar'),
-        T('Un libro por cinco euros'),
-        T('Por la gracia de Dios'),
-      ],
-      answer: 1,
-      hint: T('Rule §3: purpose + verb = para.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the question to the preposition'),
-      pairs: [
-        { a: T('¿Por qué?'), b: T('{por}') },
-        { a: T('¿Para qué?'), b: T('{para}') },
-        { a: T('¿Para quién?'), b: T('{para}') },
-        { a: T('¿Por medio de qué?'), b: T('{por}') },
-      ],
-      answer: ['0-0', '1-1', '2-1', '3-0'],
-    },
+    V('con', 'con', 'with'),
+    V('sin', 'sin', 'without'),
+    V('hasta', 'hasta', 'until, up to'),
+    V('desde', 'desde', 'since, from'),
+    V('hacia', 'hacia', 'toward'),
+    V('bajo', 'bajo', 'under'),
+    V('entre', 'entre', 'between, among'),
+    V('mesa', 'mesa', 'table'),
+    V('madre', 'madre', 'mother'),
+    V('médico', 'médico', 'doctor'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{por} = cause, means, exchange, agent, approximate time. {para} = purpose, recipient, direction, deadline, opinion.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Approximate time and duration always take {por}: por la mañana, por dos años.'),
-    },
-    { n: '3', text: T('The question "¿por qué?" calls for {por}; "¿para qué?" calls for {para}.') },
-    { n: '4', text: T('{por} + noun tends to give cause; {para} + verb tends to give purpose.') },
+    { n: '1', text: T('A definite person who receives the action: {a}.') },
+    { n: '2', text: T('Place: {en}. Destination: {a}.') },
+    { n: '3', text: T('{conmigo}, {contigo}: one word.') },
   ],
   notes: [
-    {
-      label: T('The path decides'),
-      text: T(
-        '{por} marks path, cause or means; {para} marks goal, purpose or time. {Por Cristo} is means, {para Cristo} is goal. In biblical text almost every {para} is purpose — trace the direction.',
-      ),
-    },
+    { label: T('Thing or person'), text: T('John 10:14-15 has {conozco mis ovejas}, without {a}, and {conozco al Padre}, with {a}. With animals and groups usage varies; with a definite person it is used.') },
   ],
   examples: [
-    {
-      text: '{Cristo murió por nosotros}',
-      gloss: T('Christ died for us (Rom 5:8 — price, not purpose!).'),
-    },
-    { text: '{Viene para salvar}', gloss: T('He comes in order to save (purpose).') },
-    { text: '{por la mañana}', gloss: T('In the morning (approximate time).') },
-    { text: '{Para mí, sí}', gloss: T('As for me, yes (opinion).') },
+    { text: 'Amarás al Señor tu Dios con todo tu corazón', gloss: T('You shall love the Lord your God with all your heart.') },
+    { text: '¿A quién buscas?', gloss: T('Whom are you looking for?') },
+    { text: 'porque tú estarás conmigo', gloss: T('For you will be with me.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Values of {por}'),
-      head: [T('Value'), T('Example'), T('Question')],
-      rows: [
-        [T('cause'), '{por amor}', T('why?')],
-        [T('means'), '{por la fe}', T('by means of?')],
-        [T('exchange'), '{por dos denarios}', T('in exchange for?')],
-        [T('approx. time'), '{por la mañana}', T('when?')],
-        [T('substitute agent'), '{murió por nosotros}', T('in place of whom?')],
-      ],
-    },
-    {
-      caption: T('Table 2 — Values of {para}'),
-      head: [T('Value'), T('Example'), T('Question')],
-      rows: [
-        [T('purpose'), '{para glorificar}', T('what for?')],
-        [T('recipient'), '{para ti}', T('for whom?')],
-        [T('direction'), '{para el cielo}', T('where to?')],
-        [T('deadline'), '{para mañana}', T('by when?')],
-        [T('opinion'), '{Para mí, no}', T('in the view')],
-      ],
-    },
+    { caption: T('With a and without a'), head: [T('With {a}'), T('Without {a}')], rows: [['veo a María', 'veo la barca'], ['amo a mi hijo', 'amo la verdad'], ['llamo al médico', 'busco un médico'], ['conozco al Padre', 'tengo un padre']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('Veo Pedro en el templo'), T('Veo a Pedro en el templo'), T('Veo en Pedro a el templo')], answer: 1, explanation: T('Peter is a definite person who receives the action, hence {a}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Ven ___" ("Come with me").'), answer: 'conmigo', hint: T('One word.'), explanation: T('{con} + {mí} is written {conmigo}.') },
+    { kind: 'choose', prompt: T('In which sentence does {a} NOT go in the blank?'), options: [T('Amo ___ mi hermano'), T('Leo ___ un libro'), T('Llamo ___ María')], answer: 1, explanation: T('{un libro} is a thing. The other two have definite people.') },
+    { kind: 'match', prompt: T('Match the opposites.'), pairs: [{ a: 'con', b: 'sin' }, { a: 'desde', b: 'hasta' }, { a: 'bajo', b: 'sobre' }], answer: [0, 1, 2], explanation: T('The first pair opposes presence and lack; the second, start and limit; the third, below and above.') },
   ],
 };

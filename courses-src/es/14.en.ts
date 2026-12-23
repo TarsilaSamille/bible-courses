@@ -2,133 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
-  title: T('{ser} and {estar}'),
-  subtitle: T('essence × state — the famous pair'),
+  title: T('The past: the preterite'),
+  subtitle: T('creó, dijo, vino, fue'),
   section: T('Verbs'),
-  body: C(`## {ser} = identity
+  bibleRef: ['GEN.1.1', 'GEN.1.3', 'JHN.11.35'],
+  body: C(`The preterite reports a finished event, like the English simple past: {Jesús lloró} "Jesus wept". It is the main tense of stories.
 
-{ser} answers **who it is**: identity, origin, time, matter, profession. Forms: {soy}, {eres}, {es}, {somos}, {sois}, {son}.
+## The regular ones
 
-{I am a Christian} · {It is of God} · {It is three o'clock} · {It was written} (passive!).
+{-ar}: {hablé}, {hablaste}, {habló}. {-er} and {-ir} are the same as each other: {comí}, {comiste}, {comió}. The accent matters: {hablo} is "I speak", {habló} is "he spoke".
 
-## {estar} = state
+## The strong ones
 
-{estar} answers **how or where it is**: place, physical state, action in progress. Forms: {estoy}, {estás}, {está}, {estamos}, {estáis}, {están}.
+One group changes the root and has no accent: {tuve} "I had", {estuve} "I was", {pude} "I could", {hice} "I did", {vine} "I came", {quise} "I wanted", {dije} "I said". They all use the same endings: {-e}, {-iste}, {-o}, {-imos}, {-isteis}, {-ieron}. "He did" is spelled {hizo}. {decir} and {traer} make {dijeron} and {trajeron}, without {i}.
 
-{I am here} · {It stands written} (state!) · {They are praying} · {He is tired}.
+## ser and ir
 
-## Four decisions
+They are identical: {fui}, {fuiste}, {fue}, {fuimos}, {fuisteis}, {fueron}. {fue rey} is "he was king"; {fue al templo} is "he went to the temple".
 
-1. **Identity × profession**: {Es médico} "he is a doctor", never {Está médico}.
-2. **Material × state**: {Es de madera} vs {Está mojado}.
-3. **Place**: always {estar} — except scheduled events: {La reunión es en Madrid} "the meeting is in Madrid".
-4. **Action in progress**: {estar} + gerund ({está hablando}) or {estar} + {a} + infinitive ({está a punto de} is a different idea).
+## The vowel changes again
 
-## The door to the passive
-
-{ser} + participle = **passive voice** ({fue creado}) · {estar} + participle = **state** ({está cerrado} "it is closed"). Chapter 20 returns to this.
-
-## Theology in two words
-
-{ Dios es amor} "God **is** love" (1 John 4:8) vs {Dios está con nosotros} "God **is** with us" (1 John 4:16: the unity, for the Spirit is among us). The choice of verb carries the theology.
-
-Ex.: {¿Dónde estás?} "where art thou?" (Gen 3:9).`),
+In {-ir} verbs that change in the present, only "he" and "they" change here: {pedí}, but {pidió}, {pidieron}; {dormí}, but {durmió}, {durmieron}.`),
   vocab: [
-    V('soy', 'ser', 'I am (essence!)'),
-    V('estoy', 'estar', 'I am (state!)'),
-    V('es', 'ser', 'is (essence; 1 John 4:8)'),
-    V('está', 'estar', 'is (state!)'),
-    V('Son las tres', 'ser', "it's three o'clock"),
-    V('están orando', 'estar', 'they are praying (gerund!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"Dios es amor" vs "Dios está con nosotros"?'),
-    options: [
-      T('Same'),
-      T('Essence (ser!) vs presence/state (estar!)'),
-      T('The opposite'),
-      T('Error'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: "Son las ___" (it is three o\'clock)'),
-      answer: 'tres',
-      hint: T('Time is matter: always ser.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"La casa ___ en Madrid." Which verb?'),
-      options: [T('{es}'), T('{está}'), T('{son}'), T('{están}')],
-      answer: 1,
-      hint: T('Rule §2: place = estar.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the sentence to the right verb'),
-      pairs: [
-        { a: T('{Dios es amor}'), b: T('ser (essence)') },
-        { a: T('{La puerta está cerrada}'), b: T('estar (state!)') },
-        { a: T('{Fue escrito}'), b: T('ser (passive!)') },
-        { a: T('{Están orando}'), b: T('estar (gerund!)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('crear', 'crear', 'to create'),
+    V('principio', 'principio', 'beginning'),
+    V('tierra', 'tierra', 'earth, land'),
+    V('ver', 'ver', 'to see'),
+    V('salir', 'salir', 'to go out'),
+    V('traer', 'traer', 'to bring'),
+    V('poner', 'poner', 'to put'),
+    V('llegar', 'llegar', 'to arrive'),
+    V('oír', 'oír', 'to hear'),
+    V('entonces', 'entonces', 'then'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Ser = identity, origin, time, matter. Estar = place, state, ongoing action.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'Ser + participle forms passive (fue escrito); estar + participle marks state (está cerrado).',
-      ),
-    },
-    { n: '3', text: T('Places and states take estar; scheduled events take ser.') },
+    { n: '1', text: T('{-ar}: {-é}, {-aste}, {-ó}, {-amos}, {-asteis}, {-aron}.') },
+    { n: '2', text: T('{-er}, {-ir}: {-í}, {-iste}, {-ió}, {-imos}, {-isteis}, {-ieron}.') },
+    { n: '3', text: T('The strong ones have no accent: {dije}, {dijo}; {hice}, {hizo}.') },
   ],
   notes: [
-    {
-      label: T('One adjective, two verbs'),
-      text: T(
-        'The choice between {ser} and {estar} is not about meaning but about state: {es aburrido} diagnoses, {está aburrido} observes. With {ser} + {-ado} the value is permanent; with {estar} it is temporary.',
-      ),
-    },
+    { label: T('Spelling follows the sound'), text: T('To keep the sound, the "I" form changes its spelling: {llegar}, {llegué}; {buscar}, {busqué}. Between vowels, {i} becomes {y}: {creer}, {creyó}; {oír}, {oyó}.') },
   ],
   examples: [
-    { text: '{Dios es amor}', gloss: T('God is love — essence! (1 John 4:8).') },
-    { text: '{Dios está con nosotros}', gloss: T('God is with us — presence!') },
-    { text: '{¿Dónde estás?}', gloss: T('Where art thou? (Gen 3:9).') },
-    { text: '{Están orando}', gloss: T('They are praying (action in progress).') },
+    { text: 'En el principio creó Dios los cielos y la tierra.', gloss: T('In the beginning God created the heavens and the earth.') },
+    { text: 'Jesús lloró.', gloss: T('Jesus wept.') },
+    { text: 'Y dijo Dios: Sea la luz; y fue la luz.', gloss: T('And God said: Let there be light; and there was light.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — ser × estar'),
-      head: [T('Person'), T('ser (essence!)'), T('estar (state!)')],
-      rows: [
-        ['yo', '{soy}', '{estoy}'],
-        ['tú', '{eres}', '{estás}'],
-        ['él/ella/usted', '{es}', '{está}'],
-        ['nosotros', '{somos}', '{estamos}'],
-        ['vosotros', '{sois}', '{estáis}'],
-        ['ellos/ustedes', '{son}', '{están}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — What each verb asks for'),
-      head: [T('Question'), T('Verb'), T('Example')],
-      rows: [
-        [T('Who is it?'), '{ser}', '{Es el Hijo}'],
-        [T('What is it made of?'), '{ser}', '{La mesa es de madera}'],
-        [T('What time is it?'), '{ser}', '{Son las tres}'],
-        [T('Where is it?'), '{estar}', '{Está en la casa}'],
-        [T('How is it?'), '{estar}', '{Está enfermo}'],
-        [T('What is happening?'), '{estar}', '{Están orando}'],
-      ],
-    },
+    { caption: T('The preterite'), head: [T('Person'), 'hablar', 'comer', 'decir', 'ser, ir'], rows: [['yo', 'hablé', 'comí', 'dije', 'fui'], ['tú', 'hablaste', 'comiste', 'dijiste', 'fuiste'], ['él, ella, usted', 'habló', 'comió', 'dijo', 'fue'], ['nosotros', 'hablamos', 'comimos', 'dijimos', 'fuimos'], ['vosotros', 'hablasteis', 'comisteis', 'dijisteis', 'fuisteis'], ['ellos, ustedes', 'hablaron', 'comieron', 'dijeron', 'fueron']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"They said" is:'), options: [T('dijieron'), T('deciron'), T('dijeron')], answer: 2, explanation: T('{decir} has the root {dij-} and the ending {-eron}, without {i}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "María ___ con el ángel" ({hablar}, preterite).'), answer: 'habló', hint: T('Third person: the stress moves to the ending.'), explanation: T('In {-ar} verbs, "he, she" ends in {-ó} with an accent.') },
+    { kind: 'choose', prompt: T('In which sentence does {fue} come from {ir}?'), options: [T('Fue un buen rey'), T('Fue pescador'), T('Fue al templo')], answer: 2, explanation: T('{al templo} shows direction. In the other two, {fue} tells what someone was.') },
+    { kind: 'match', prompt: T('Match the present with the preterite.'), pairs: [{ a: 'hago', b: 'hice' }, { a: 'vengo', b: 'vine' }, { a: 'tengo', b: 'tuve' }, { a: 'pido', b: 'pedí' }], answer: [0, 1, 2, 3], explanation: T('The first three change the root. {pedir} is regular in "I".') },
   ],
 };

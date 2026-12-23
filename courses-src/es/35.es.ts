@@ -2,204 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 35,
-  title: T('La oración subordinada y el discurso indirecto'),
-  subtitle: T('que, cuando, aunque — y la lectura de Juan 1.1-5'),
-  section: T('Sintaxis'),
-  body: C(`## Qué hace una subordinada
+  title: T('Lectura: Salmo 23'),
+  subtitle: T('Jehová es mi pastor; nada me faltará'),
+  section: T('Lecturas'),
+  bibleRef: ['PSA.23.1-6'],
+  body: C(`El salmo está hecho casi por entero de futuros y de posesivos cortos. Fíjate también en a quién habla el poeta.
 
-Una subordinada **depende** de una oración principal y no existe sola: {Creo que Dios existe} — sin el {creo}, el resto es un fragmento. En español, al reportar, **no se invierte el orden** como en inglés.
+## Versículos 1 a 3: él
 
-Clases principales:
+{Jehová es mi pastor; nada me faltará}. El sujeto de {faltará} es {nada}, y como va delante del verbo no hay {no}. Siguen futuros de «él»: {me hará descansar}, {me pastoreará}, {Confortará}, {Me guiará}. Se habla de Dios en tercera persona.
 
-• **Sustantivas** (función de sustantivo): {Creo que...} · {Sé que...} · {Espero que...} · {Que viene} · {Lo que sea}.
-• **Adjetivas** (función de adjetivo): {el hombre que vino} · {cuyo nombre} · {donde está}.
-• **Adverbiales** (función de adverbio): {porque} · {cuando} · {aunque} · {si} · {para que} · {mientras} · {como}.
+## Versículo 4: tú
 
-## El subjuntivo en las adverbiales
+{Aunque ande}: {ande} es subjuntivo de {andar}, una hipótesis. {No temeré mal alguno}: {alguno} detrás del nombre niega con fuerza. Entonces el poeta se dirige a Dios: {tú estarás conmigo}. {Tu vara y tu cayado} son dos sujetos, y por eso {infundirán} está en plural.
 
-• {porque + indicativo} = causa real: {Vino porque me llamó} «vino porque me llamó».
-• {para que + subjuntivo} = finalidad: {Estudio para que apruebe} «estudio para que apruebe».
-• {cuando} con futuro seguro → indicativo; con futuro incierto → **subjuntivo**: {Cuando venga} frente a {Cuando viene el tren}.
-• {aunque} lleva **siempre** subjuntivo: {aunque sea} · {aunque llegue tarde}.
-• {si} condicional: {si viene, avísame} (subjuntivo) — {si viene todos los días} (indicativo, hábito).
-• {mientras} «mientras» con indicativo: {mientras oraba} (Jn 20.29: {mientras espero, viene}); y {aunque no le hayan visto} muestra el **subjuntivo perfecto** {hayan visto}.
+## Versículo 5: todavía tú
 
-## Discurso indirecto: la correlación de tiempos
+{Aderezas mesa}, es decir, «preparas la mesa», y {Unges mi cabeza} están en presente, con la {-s} de {tú}. {está rebosando} es {estar} + gerundio: la copa se derrama de llena.
 
-El discurso indirecto hace que el verbo **retroceda un tiempo** respecto al directo:
+## Versículo 6
 
-• {Dice que viene} «dice que viene» → {Dijo que vendría} «dijo que vendría» (presente → condicional).
-• {Dice que vino} «dice que vino» → {Dijo que había venido} «dijo que había venido» (pretérito → pluscuamperfecto).
-• {Preguntó dónde moraba} «preguntó dónde moraba» (las preguntas indirectas conservan el tiempo del directo y no llevan {que}).
-
-Órdenes: {Mandó que salieran} «mandó que salieran» (¡subjuntivo!) · {Ordenó que vinieran}.
-
-## Lectura final: Juan 1.1-5 (Reina-Valera 1960)
-
-1. {En el principio era el Verbo} — **principal**, {ser} en imperfecto, sujeto pospuesto.
-2. {Y el Verbo era con Dios} — la {y} enlaza; {con Dios} trae la {a} personal (cap. 22).
-3. {Y el Verbo era Dios} — la más corta: sujeto + {era} + atributo.
-4. {En él estaba la vida} — {en} + {estar} en imperfecto para la vida creada: {estaba} = «había».
-5. {Y la vida era la luz de los hombres} — {era} de nuevo: la vida **era** luz (identidad, no proceso).
-6. {Y la luz resplandece en las tinieblas} — paso al **presente**: la luz brilla **ahora**.
-7. {Y las tiniegas no la alcanzó} — {no} + {alcanzaron} «las tinieblas no la alcanzó».
-8. {En él estaba la vida} se repite con {en} + {estar} — el Verbo es el **agente** de todo.
-
-En cinco versículos el evangelio usa {era} (imperfecto de estado), {estaba} (imperfecto de posición), {resplandece} (presente) y {alcanzaron} (pretérito): el tiempo es teología.`),
+{el bien y la misericordia me seguirán}: otra vez dos sujetos y plural. {moraré} es de «yo» y quiere decir «viviré».`),
   vocab: [
-    V('aunque sea', 'ser', 'aunque sea (¡subj.!)'),
-    V('cuando venga', 'venir', 'cuando venga (¡subj.!)'),
-    V('dijo que', 'decir', 'dijo que'),
-    V('vendría', 'venir', 'vendría (¡futuro → condicional!)'),
-    V('había venido', 'venir', 'había venido (¡pretérito → pluscuamperfecto!)'),
-    V('preguntó', 'preguntar', 'preguntó'),
-    V('mandó que salieran', 'mandar', 'mandó que salieran'),
-    V('resplandece', 'resplandecer', 'resplandece (¡presente! Jn 1.5)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«Dice que vendrá» en el pasado?'),
-    options: [
-      T('Dijo que vendrá'),
-      T('Dijo que vendría (¡futuro → condicional!)'),
-      T('Dijo que viene'),
-      T('Dijo que venga'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Pasa al indirecto: «Dice que viene» → «Dijo que ___»'),
-      answer: 'vendría',
-      hint: T('Regla §4: presente → condicional en el discurso indirecto.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué oración usa correctamente el subjuntivo?'),
-      options: [
-        T('Aunque es joven, trabaja'),
-        T('Aunque sea joven, trabaja'),
-        T('Cuando es joven, trabaja'),
-        T('Si es joven, trabaja'),
-      ],
-      answer: 1,
-      hint: T('Regla §2: «aunque» exige siempre subjuntivo.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa la orden indirecta: «Mandó que ___» (que salieran)'),
-      answer: 'salieran',
-      hint: T('Regla §5: la orden indirecta usa el imperfecto de subjuntivo.'),
-    },
+    V('pasto', 'pasto', 'hierba que come el ganado'),
+    V('reposo', 'reposo', 'descanso, calma'),
+    V('guiar', 'guiar', 'mostrar el camino'),
+    V('senda', 'senda', 'camino estrecho'),
+    V('valle', 'valle', 'terreno bajo entre montes'),
+    V('sombra', 'sombra', 'zona sin luz'),
+    V('vara', 'vara', 'palo largo y delgado'),
+    V('cayado', 'cayado', 'bastón de pastor'),
+    V('aliento', 'aliento', 'ánimo; respiración'),
+    V('copa', 'copa', 'vaso para beber'),
+    V('aceite', 'aceite', 'líquido graso de la oliva'),
+    V('misericordia', 'misericordia', 'compasión que perdona y ayuda'),
   ],
   rules: [
-    { n: '1', text: T('La subordinada nunca existe sola: depende siempre de una principal.') },
-    {
-      n: '2',
-      text: T(
-        'Aunque, cuando (futuro incierto), para que, si (hipótesis) y antes de que piden subjuntivo.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'En el discurso indirecto el verbo retrocede: presente → condicional, pretérito → pluscuamperfecto.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Las preguntas indirectas no llevan «que» y conservan el tiempo del directo: Preguntó dónde vivía.',
-      ),
-    },
-    {
-      n: '5',
-      text: T('Las órdenes indirectas usan el imperfecto de subjuntivo: mandó que salieran.'),
-    },
+    { n: '1', text: T('{aunque} + subjuntivo: una hipótesis, {Aunque ande}.') },
+    { n: '2', text: T('Dos sujetos piden verbo en plural: {me infundirán}, {me seguirán}.') },
+    { n: '3', text: T('{-s} en el verbo: el poeta habla con Dios, {Unges}.') },
   ],
   notes: [
-    {
-      label: T('Cómo leer el texto bíblico:'),
-      text: T(
-        'Lee siempre en voz alta, versículo por versículo, e identifica primero el verbo: si es {es}, {era}, {está} o {estaban}, tienes estado; si es {hizo}, {dijo}, {vio}, tienes acción. Después busca el disparador del subjuntivo ({porque}, {aunque}, {para que}, {cuando}). Una subordinada sin disparador es adjetiva ({el Verbo que era Dios}).',
-      ),
-    },
-    {
-      label: T('Europeo × americano:'),
-      text: T(
-        'La sintaxis es idéntica en ambos mundos. Las diferencias son de léxico ({vosotros} frente a {ustedes}, {ordenador} frente a {computadora}) y de pronunciación ({z} = th en España, {ll} = jota). El texto bíblico castellano (Reina-Valera 1960) sigue la norma de España, que es la que enseña este curso.',
-      ),
-    },
+    { label: T('Dos palabras con historia'), text: T('{aceite} viene del árabe y nombraba el jugo de la aceituna. En {largos días}, {largo} habla de la duración; {ancho} habla de la medida de lado a lado.') },
   ],
   examples: [
-    {
-      text: '{Aunque sea difícil, lo haré}',
-      gloss: T('Aunque sea difícil, lo haré (¡aunque + subjuntivo!).'),
-    },
-    {
-      text: '{Dijo que vendría}',
-      gloss: T('Dijo que vendría (presente → condicional en el indirecto).'),
-    },
-    {
-      text: '{Mandó que salieran}',
-      gloss: T('Mandó que salieran (imperativo → imperfecto de subjuntivo).'),
-    },
-    {
-      text: '{En el principio era el Verbo}',
-      gloss: T('En el principio era el Verbo (Jn 1.1 — principal + tiempo de estado).'),
-    },
-    {
-      text: '{Y la luz resplandece}',
-      gloss: T('Y la luz resplandece (Jn 1.5 — presente: la luz brilla ahora).'),
-    },
+    { text: 'Jehová es mi pastor; nada me faltará.', gloss: T('Dios cuida de mí, y tendré cuanto necesite.') },
+    { text: 'Aunque ande en valle de sombra de muerte', gloss: T('Incluso si paso por el lugar más oscuro') },
+    { text: 'Unges mi cabeza con aceite; mi copa está rebosando.', gloss: T('Me perfumas como a un invitado, y me sirves de sobra.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Las tres clases de subordinadas'),
-      head: [T('Clase'), T('Conjunción'), T('Ejemplo'), T('Modo típico')],
-      rows: [
-        [T('sustantiva'), '{que}, {si}, {cómo}', '{Creo que es verdad}', T('ind. o subj.')],
-        [T('adjetiva'), '{que}, {quien}, {cuyo}', '{el libro que leo}', T('indicativo')],
-        [
-          T('temporal'),
-          '{cuando}, {mientras}',
-          '{Cuando venga, te veré}',
-          T('subjuntivo (futuro incierto)'),
-        ],
-        [T('concesiva'), '{aunque}', '{Aunque sea difícil}', T('siempre subjuntivo')],
-        [T('causal'), '{porque, como}', '{Porque lo vi, supe}', T('indicativo')],
-        [T('final'), '{para que, a fin de que}', '{Estudio para que apruebe}', T('subjuntivo')],
-        [T('condicional'), '{si}', '{Si viene, avísame}', T('subjuntivo (hipótesis)')],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Correlación de tiempos en el discurso indirecto'),
-      head: [T('Directo'), T('Indirecto'), T('Referencia')],
-      rows: [
-        ['{Dice que viene}', '{Dijo que vendría}', 'pres. → cond.'],
-        ['{Dice que ha venido}', '{Dijo que había venido}', 'perf. → pluscuamperf.'],
-        ['{Dice que vino}', '{Dijo que había venido}', 'pret. → pluscuamperf.'],
-        ['{PREGUNTA dónde vive}', '{Preguntó dónde vivía}', 'pres. → imperf. (sem «que»!)'],
-        ['{¿Vienes?} → Dice que sí', '{Dijo que sí}', '—'],
-        ['{¡Salgan de aquí!}', '{Mandó que salieran}', 'imperativo → imp. subj.'],
-      ],
-    },
-    {
-      caption: T('Tabla 3 — Capstone: Juan 1.1-5 analizado'),
-      head: [T('Fragmento'), T('Estructura'), T('Tiempo verbal')],
-      rows: [
-        ['{En el principio era el Verbo}', T('complemento + verbo + sujeto'), '{era} (imperf.)'],
-        ['{Y el Verbo era con Dios}', T('coordinada por «y»'), '{era} (imperf.)'],
-        ['{Y el Verbo era Dios}', T('sujeto + ser + atributo'), '{era} (imperf.)'],
-        ['{En él estaba la vida}', T('en + pronombre + estar'), '{estaba} (imperf.)'],
-        ['{Y la luz resplandece}', T('verbo intransitivo'), '{resplandece} (pres.)'],
-        [
-          '{las tiniegas no la alcanzó}',
-          T('sujeto pospuesto + no + pretérito'),
-          '{alcanzaron} (pret.)',
-        ],
-      ],
-    },
+    { caption: T('Quién es el sujeto'), head: [T('Verbo'), T('Sujeto'), T('Versículo')], rows: [['faltará', 'nada', '1'], ['me guiará', 'Jehová', '3'], ['temeré', 'yo', '4'], ['infundirán', 'tu vara y tu cayado', '4'], ['unges', 'tú', '5'], ['me seguirán', 'el bien y la misericordia', '6']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Por qué está {infundirán} en plural?'), options: [T('el sujeto es {Jehová}'), T('el sujeto es {valle}'), T('el sujeto es {tu vara y tu cayado}')], answer: 2, explanation: T('Dos cosas dan ánimo al poeta, y el verbo cuenta las dos.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con el futuro de {temer}: «No ___ mal alguno» (yo).'), answer: 'temeré', hint: T('Infinitivo entero + el final de «yo».'), explanation: T('El futuro de «yo» termina en {-é}, con tilde.') },
+    { kind: 'choose', prompt: T('¿Desde qué versículo habla el poeta directamente con Dios?'), options: [T('1'), T('6'), T('4')], answer: 2, explanation: T('En el versículo 4 aparece {tú estarás conmigo}. Hasta ahí Dios era «él», y en el 6 vuelve a serlo.') },
+    { kind: 'match', prompt: T('Une el verbo con la persona.'), pairs: [{ a: 'moraré', b: 'yo' }, { a: 'unges', b: 'tú' }, { a: 'guiará', b: 'él' }, { a: 'seguirán', b: 'ellos' }], answer: [0, 1, 2, 3], explanation: T('El final del verbo basta para saber quién actúa en cada línea.') },
   ],
 };

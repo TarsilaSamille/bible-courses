@@ -2,160 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 28,
-  section: T('Sintaxe'),
-  title: T('A ordem das palavras é livre'),
-  subtitle: T('Το σπίτι είναι μικρό — Μικρό είναι το σπίτι'),
-  body: C(`## Quase tudo pode se mover
+  title: T('Primeiro, segundo; dias e horas'),
+  subtitle: T('η τρίτη μέρα, η Κυριακή, στις τρεις'),
+  section: T('Números e tempo'),
+  bibleRef: ['JHN.2.1', 'MRK.15.25'],
+  body: C(`Os números de ordem são adjetivos e combinam com o nome.
 
-Uma frase grega não tem ordem fixa. {Το σπίτι είναι μικρό}, {Μικρό είναι το σπίτι}, {Είναι το σπίτι μικρό} são a mesma frase e três frases de verdade, porque a ordem diz ao ouvinte o que é o assunto.
+## Os dez primeiros
 
-O português tem duas ordens e meio. O grego tem todas as que der, e a informação está em qual peça foi posta na frente. Quem traduz e põe o sujeito no começo, como é obrigatório em português, faz o grego dizer o contrário do que dizia.
+{πρώτος}, {δεύτερος}, {τρίτος}, {τέταρτος}, {πέμπτος}, {έκτος}, {έβδομος}, {όγδοος}, {ένατος}, {δέκατος}. {η πρώτη μέρα} «o primeiro dia», {το τρίτο βιβλίο} «o terceiro livro».
 
-A regra é de leitura, não de escrita: **o primeiro elemento da frase grega é o foco**. {Μικρό είναι το σπίτι} não informa que a casa é pequena; informa que a casa é o assunto e o tamanho é o dado novo.
+## Os dias da semana
 
-## O que não se move, e o que o grego antigo fazia
+{Κυριακή} «domingo» vem de {Κύριος}: é o dia do Senhor. Contando dele, {Δευτέρα} é o segundo dia, {Τρίτη} o terceiro, {Τετάρτη} o quarto, {Πέμπτη} o quinto, como em português. {Παρασκευή} «sexta-feira» quer dizer «preparação», e {Σάββατο} é «sábado».
 
-Duas coisas ficam presas ao lugar. A negação vai antes do verbo, sempre: {δεν έρχεται} e não {έρχεται δεν}. E o artigo vai colado ao substantivo que ele determina: {το σπίτι}, nunca {σπίτι το}.
+## Quando
 
-O verbo também tem uma posição estável no meio. Em grego o verbo conjugado aparece depois do sujeito, mas não no primeiro lugar como no português. {Εγώ γράφω} e não {Γράφω εγώ}. O que pode ocupar o primeiro lugar é o advérbio, o objeto ou a negação.
+O dia vai para o acusativo, sem preposição: {την Κυριακή} «no domingo», {την τρίτη μέρα} «no terceiro dia». A duração também: {έμεινε τρεις μέρες} «ficou três dias».
 
-**A regra prática é: mantenha o verbo** onde ele está e mova o resto.
+## As horas
 
-## Onde a ordem troca o sentido
-
-Os dois casos em que a tradução muda de verdade são o tempo e a negação. {Δεν έγραψα το βιβλίο} e {Το βιβλίο δεν έγραψα} querem dizer a mesma coisa no português. Em grego a segunda põe o livro como assunto e diz que o problema é o livro, não a escrita.
-
-Com advérbio é o mesmo: {Σήμερα έρχομαι}, «hoje venho», e {Έρχομαι σήμερα}», que é neutro. Se o advérbio abre a frase, ele é o foco: {Σήμερα πάμε}, «hoje é que vamos».
-
-E {δέ} faz o mesmo trabalho que o mas: {Έγραψα, δεν έφαγα}, «escrevi, não comi». O segundo item da lista ganha destaque porque vem logo depois da conjunção.
-É preciso dizer isto, porque quem traduz o Novo Testamento vai esbarrar com ele. O grego antigo organiza a oração em duas posições: o verbo ocupa a segunda, e tudo o que vem antes é o tema.
-
-{Καὶ ἐποίησεν ἄριτον καὶ ἐπεδίδου αὐτῷ}» significa que o verbo {ἐποίησεν} está na segunda posição da oração. Quem entende grego moderno e lê grego antigo vai procurar o verbo antes do objeto, e o texto parece estar fora de ordem.
-
-A diferença é real e tem consequência: em grego antigo a ordem é informação sobre o que é tema, e em grego moderno a ordem é informação sobre o que é foco. A pergunta muda de pergunta.
-
-
-## Onde a ordem está na Escritura
-
-> Καὶ λέγει αὐτῷ ὁ Ἰησοῦς· Τί σὲ λέγεις ἀσθενεῖν; ἀνάστηθι, ἆρον τὸν κράβαττόν σου καὶ περιπάτει.
-
-{λέγει αὐτῷ} tem verbo em segundo lugar e {αὐτῷ} em terceiro: a oração inteira se divide em dois blocos: verbo e pronome. Em grego moderno a mesma frase seria {ο Ιησούς του λέει}, e a diferença não é de forma, é de ordem.
-
-Os imperativos dali em diante, {ἀνάστηθι}, {ἆρον}, {περιπάτει}, são a resposta: três verbos, zero sujeito, três ações. O sujeito desaparece em grego antigo assim como em grego moderno, e a frase fica uma sequência de ordens. `),
+{Τι ώρα είναι;} «Que horas são?». {Είναι τρεις} «são três». {Είναι τρεις και μισή} «são três e meia». «Às três» é {στις τρεις}. Usa-se o feminino, porque {ώρα} «hora» é feminino.`),
   vocab: [
-    V('το σπίτι', 'το σπίτι', 'a casa'),
-    V('είναι', 'είμαι', 'é'),
-    V('μικρό', 'μικρός', 'pequeno'),
-    V('γράφω', 'γράφω', 'escrevo'),
-    V('έγω', 'εγώ', 'eu'),
-    V('δεν', 'δεν', 'não'),
-    V('έρχεται', 'έρχομαι', 'vem'),
-    V('σήμερα', 'σήμερα', 'hoje'),
-    V('έρχομαι', 'έρχομαι', 'venho'),
-    V('πάμε', 'πηγαίνω', 'vamos'),
-    V('τὸ βιβλίο', 'τὸ βιβλίο', 'o livro'),
-    V('λέγει', 'λέγω', 'diz'),
-    V('ἀνάστηθι', 'ἀνίσταμαι', 'levanta-te'),
-    V('περιπάτει', 'περιπατέω', 'caminha'),
+    V('πρώτος', 'πρώτος', 'primeiro'),
+    V('δεύτερος', 'δεύτερος', 'segundo'),
+    V('τρίτος', 'τρίτος', 'terceiro'),
+    V('Κυριακή', 'Κυριακή', 'domingo'),
+    V('Σάββατο', 'Σάββατο', 'sábado'),
+    V('Παρασκευή', 'Παρασκευή', 'sexta-feira'),
+    V('ώρα', 'ώρα', 'hora'),
+    V('μισός', 'μισός', 'meio'),
+    V('πρωί', 'πρωί', 'manhã'),
+    V('βράδυ', 'βράδυ', 'noite, fim do dia'),
+    V('χρόνος', 'χρόνος', 'ano, tempo'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T('A ordem do grego moderno é livre: o que muda de lugar é o foco, não o sentido.'),
-    },
-    { n: '§2', text: T('O primeiro elemento da frase é o foco da frase.') },
-    {
-      n: '§3',
-      text: T('A negação nunca passa do verbo, e o artigo nunca se separa do substantivo.'),
-    },
-    {
-      n: '§4',
-      text: T('O grego antigo põe o verbo na segunda posição; o moderno deixa o verbo no meio.'),
-    },
+    { n: '1', text: T('O ordinal combina com o nome: {ο τρίτος}, {η τρίτη}, {το τρίτο}.') },
+    { n: '2', text: T('Dia e duração: acusativo sem preposição.') },
+    { n: '3', text: T('«Às» + hora: {στις} + número no feminino; para «uma hora», {στη μία}.') },
   ],
   notes: [
-    {
-      label: T('Difícil de ver'),
-      text: T(
-        'A ordem livre só é visível quando a frase tem duas peças do mesmo peso. Com sujeito, verbo e objeto a diferença é mínima, e é por isso que o phenomenon passa despercebido nas primeiras frases que se leem.',
-      ),
-    },
-    {
-      label: T('Tradução'),
-      text: T(
-        'Quando o grego antigo põe o verbo em segundo lugar, a tradução para português quase sempre põe o sujeito em primeiro lugar, e o resultado é uma frase sobre a pessoa em vez de uma frase sobre o fato. A mudança de ordem é uma mudança de tópico.',
-      ),
-    },
+    { label: T('Terça ou terceira'), text: T('{η Τρίτη}, com maiúscula, é a terça-feira; {η τρίτη μέρα} é o terceiro dia. Em {Δευτέρα} o acento difere do ordinal: {δεύτερη} «segunda».') },
   ],
   examples: [
-    { text: 'το σπίτι είναι μικρό', gloss: T('a casa é pequena') },
-    { text: 'μικρό είναι το σπίτι', gloss: T('pequena é a casa') },
-    { text: 'είναι το σπίτι μικρό', gloss: T('é a casa pequena') },
-    { text: 'δεν έρχεται σήμερα', gloss: T('não vem hoje') },
-    { text: 'σήμερα δεν έρχεται', gloss: T('hoje é que não vem') },
-    { text: 'το βιβλίο δεν έγραψα', gloss: T('o livro é que não escrevi') },
-    { text: 'εγώ γράφω το βιβλίο', gloss: T('eu escrevo o livro') },
-    { text: 'γράφω το βιβλίο', gloss: T('escrevo o livro') },
+    { text: 'τῇ ἡμέρᾳ τῇ τρίτῃ γάμος ἐγένετο ἐν Κανὰ', translit: 'ti iméra ti tríti ghámos eyéneto en kaná', gloss: T('Grego antigo, com dativo: No terceiro dia houve um casamento em Caná.') },
+    { text: 'Την τρίτη μέρα έγινε ένας γάμος στην Κανά.', translit: 'tin tríti méra éyine énas ghámos stin kaná', gloss: T('Grego de hoje, com acusativo: No terceiro dia houve um casamento em Caná.') },
+    { text: 'ἦν δὲ ὥρα τρίτη', translit: 'in dhe óra tríti', gloss: T('Grego antigo, contando desde o nascer do sol: Era a hora terceira.') },
+    { text: 'Την Κυριακή πάμε στην εκκλησία στις δέκα.', translit: 'tin kiriakí páme stin eklisía stis dhéka', gloss: T('No domingo vamos à igreja às dez.') },
   ],
   tables: [
-    {
-      caption: T('A mesma frase, três focos'),
-      head: ['Τάξη', 'Έμφαση', 'Παράδειγμα'],
-      rows: [
-        ['σπίτι', 'το σπίτι', 'το σπίτι είναι μικρό'],
-        ['μικρό', 'το μέγεθος', 'μικρό είναι το σπίτι'],
-        ['είναι', 'η κατάφαση', 'είναι το σπίτι μικρό'],
-      ],
-    },
-    {
-      caption: T('O que não se move'),
-      head: ['Στοιχείο', 'Περιορισμός'],
-      rows: [
-        ['η άρνηση', 'πριν το ρήμα'],
-        ['το άρθρο', 'κολλημένο στο ουσιαστικό'],
-        ['ρήμα', 'μετά το υποκείμενο'],
-      ],
-    },
+    { caption: T('Os dias'), head: [T('Grego'), T('Dia'), T('Origem')], rows: [['Κυριακή', T('domingo'), T('do Senhor')], ['Δευτέρα', T('segunda-feira'), T('segunda')], ['Τρίτη', T('terça-feira'), T('terceira')], ['Τετάρτη', T('quarta-feira'), T('quarta')], ['Πέμπτη', T('quinta-feira'), T('quinta')], ['Παρασκευή', T('sexta-feira'), T('preparação')], ['Σάββατο', T('sábado'), T('descanso, do hebraico')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em «μικρό είναι το σπίτι», o que está em foco?'),
-    options: [T('a casa'), T('o tamanho'), T('o verbo'), T('o possuidor')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('«No domingo» é:'), options: [T('η Κυριακή'), T('την Κυριακή'), T('στις Κυριακή')], answer: 1, explanation: T('O tempo «quando» vai para o acusativo, sem preposição.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('___ έρχεται (negação, posição fixa)'),
-      answer: 'Δεν',
-      hint: T('Primeira letra maiúscula'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Onde o grego antigo põe o verbo conjugado?'),
-      options: [
-        T('na primeira posição'),
-        T('na segunda posição'),
-        T('no fim'),
-        T('antes do sujeito'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Posição e função'),
-      pairs: [
-        { a: 'primeiro elemento', b: T('foco') },
-        { a: 'negação', b: T('antes do verbo') },
-        { a: 'artigo', b: T('colado ao substantivo') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('το βιβλίο ___ έγραψα (negação, o livro é o assunto)'),
-      answer: 'δεν',
-      hint: T('A negativa vem depois do foco'),
-    },
+    { kind: 'fill', prompt: T('Ponha «primeira»: «Είναι η ___ μέρα» («é o primeiro dia»).'), answer: 'πρώτη', hint: T('{μέρα} é feminino.'), explanation: T('De {πρώτος} o feminino é {πρώτη}.') },
+    { kind: 'choose', prompt: T('{Θα έρθω στις πέντε} quer dizer:'), options: [T('Virei em cinco dias'), T('Virei às cinco'), T('Virei na quinta')], answer: 1, explanation: T('{στις} + número é a hora; quinta-feira é {την Πέμπτη}.') },
+    { kind: 'match', prompt: T('Ligue o número ao ordinal.'), pairs: [{ a: 'ένας', b: 'πρώτος' }, { a: 'δύο', b: 'δεύτερος' }, { a: 'τρεις', b: 'τρίτος' }, { a: 'επτά', b: 'έβδομος' }], answer: [0, 1, 2, 3], explanation: T('«Primeiro» tem raiz própria; os outros lembram o número.') },
   ],
 };

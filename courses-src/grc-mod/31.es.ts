@@ -2,200 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 31,
-  section: T('Lectura'),
-  title: T('Cierre: Marcos 4,35-41 en griego moderno'),
-  subtitle: T('Γιατί φοβάστε; Έχετε πίστη;'),
-  body: C(`## El texto
+  title: T('Lectura final: Marcos 4:35-41'),
+  subtitle: T('Γιατί φοβάστε; Δεν έχετε πίστη;'),
+  section: T('Lecturas'),
+  bibleRef: ['MRK.4.35-41'],
+  body: C(`La tempestad calmada reúne casi todo lo que hemos visto. Lee el texto antiguo junto a las frases modernas, escritas para esta lección.
 
-> Την απογευμά εκείνη, καθώς έπεφτε ο καιρός, του είπε ο ίδιος: «Διαπεράσωμεν στο απέναντι μέρος.»
->
-> Και αφήκαν αυτόν και πήραν μαζί τους στο πλοίο. Και ήταν βασταζόμενα στο πλοίο. Και έγινε άνεμος σφοδρός.
->
-> Και καθώς πλέαν, ο ίδιος κοιμόταν στο κατάστρωμα. Και τα ρολόγια του ανέβηκαν.
->
-> Και τον ξύπνησαν και του λένε: «Διδάσκαλε, δεν σε νοιάζει που χαθήκαμε;»
->
-> Και αναστηκε και επετίμησε στον άνεμο και είπε στη θάλασσα: «Σίγασε, σίγασε! Κι ακόμα, σώφρονε!»
->
-> Και ο άνεμος σταμάτησε και γαλάζιασε η θάλασσα. Και αυτός τους είπε: «Γιατί φοβάστε; Έχετε πίστη;»
->
-> Και φοβήθηκαν πολύ και ρώτησαν μεταξύ τους: «Ποιος είναι λοιπόν αυτός, που και ο άνεμος και η θάλασσα τον ακούνε;»
+## La invitación
 
-## El verbo y el tiempo en cada versículo
+{διέλθωμεν εἰς τὸ πέραν} «pasemos al otro lado» es una invitación con «nosotros». Hoy: {Ας περάσουμε απέναντι}.
 
-El texto tiene pocos verbos, y cada uno de ellos está trabajando. En el primer versículo hay un subjuntivo, {διαπεράσωμεν}, y el pronombre {μας} está dentro de él: es el imperativo de primera persona disfrazado de verbo.
+## La tempestad
 
-En el versículo 36, {έγινε} es aoristo y {ήταν} es imperfecto. La diferencia no es decorativa: {έγινε} dice que el viento levantó, y punto; {ήταν βασταζόμενα} dice que la barca estaba siendo sacudida, escena.
+El texto antiguo narra en presente, {γίνεται λαῖλαψ μεγάλη ἀνέμου} «se levanta una gran tempestad de viento». Hoy se diría en pasado: {Έγινε μια μεγάλη καταιγίδα}. Jesús dormía: {κοιμόταν}, imperfecto de {κοιμάμαι}, la escena de fondo.
 
-En el versículo 37, {κοιμόταν} es imperfecto y {ανέβηκαν} es aoristo. El mismo par otra vez: lo que duraba y lo que pasó.
+## La orden
 
-En el versículo 38, {δεν σε νοιάζει} lleva {δεν} pegado al verbo y el pronombre {σε} delante. Esa es la posición que no cambia: la negativa va antes del verbo conjugado, y el pronombre objeto se le pega.
+{σιώπα, πεφίμωσο} «calla, enmudece» son dos órdenes a uno solo: el mar. En griego de hoy: {Σώπα, ησύχασε!}. El resultado viene en aoristo: {ἐκόπασεν ὁ ἄνεμος} «el viento cesó», hoy {Ο άνεμος σταμάτησε}.
 
-En el versículo 39, {επετίμησε} y {γαλάζιασε} son aoristos de un verbo, y el segundo no es el pasivo del primero en español: "se calmó" en griego es un verbo nuevo, que significa "se puso azul", y el color del mar es el estado final.
+## Las preguntas
 
-En el versículo 40, {φοβήθηκαν} es aoristo y la pregunta viene en {φοβάστε}, también aoristo. El griego pregunta en el mismo tiempo en que afirma.
+{τί δειλοί ἐστε οὕτως;} «¿por qué sois tan miedosos?». Aquí {τί} es «por qué»; hoy se dice {γιατί}: {Γιατί φοβάστε;}
 
-## Dónde está el artículo
+## Quién es este
 
-En {το κατάστρωμα}, {τη θάλασσα}, {τον άνεμο}: el artículo marca el referente. En {και τον ξύπνησαν}, {και αφήκαν αυτόν}: el pronombre {αυτόν} ocupa el lugar del artículo y del sustantivo, y el verbo queda en acusativo.
-
-Una cosa que el texto hace y el español no: {στο πλοίο} aparece dos veces en el mismo versículo, una para la barca entera y otra para la cubierta. El griego repite la palabra y deja que el contexto cambie el sentido.
-
-Y hay un artículo neutro plural que no está: {τα ρολόγια} es el grupo, y el verbo {ανέβηκαν} es plural. Si el griego hubiera dicho {τα ρολόγια ανέβη}, el texto estaría mal.
-
-## Dónde está la negación
-
-Solo una, en el versículo 38: {δεν σε νοιάζει}. Va antes del verbo, como siempre. Y la pregunta del versículo 40 no tiene ninguna negativa: {Γιατί φοβάστε;} es una pregunta directa, sin "no", y el griego trata la pregunta retórica como afirmación.
-
-El verbo {φοβάστε} es aoristo, y es la misma forma que {φοβήθηκαν} en la línea de abajo. El griego antiguo usaría el subjuntivo {φοβᾶσθε} después de "por qué"; el moderno usa el aoristo, y algo de sentido se pierde.
-
-## Qué está haciendo el orden
-
-{Κι ακόμα, σώφρονε!} pone la partícula {κι} delante del adverbio, y la oración entera es una inversión. El griego antiguo dice {Σίγασε, σίγασε! Κι ακόμα, σωφρόνει!}; el moderno mantiene la inversión de la segunda porque es un vocativo.
-
-{Γιατί φοβάστε; Έχετε πίστη;} son dos preguntas, y cada una pone en primer plano lo que acusa: primero el miedo, después la falta de fe. El español tiene también la segunda, pero el griego pone las dos en el mismo plano, sin conectivo, y el paralelismo carga con el peso.
-
-{Και φοβήθηκαν πολύ} lleva el adverbio {πολύ} al final. En griego un adverbio de grado puede ir en cualquier sitio después del verbo, y la posición final es la más neutra: el susto es el dato nuevo.
-
-## Dónde el texto detiene al lector español
-
-El punto más duro es {Κι ακόμα, σώφρονε}. El verbo {σώφρονε} viene de {σωφρονίω}, que en griego moderno significa "ponerse en su sitio" y es casi desconocido fuera de expresiones fijas. La traducción literal es "cállate, serénate", y cualquier traducción buena entrega el sentido sin la palabra.
-
-El segundo es {που και ο άνεμος και η θάλασσα τον ακούνε}. El relativo {που} no flexiona, el verbo {ακούνε} es de tercera persona del plural, y el sujeto son dos cosas. El griego pregunta por una persona con {ποιος}, y la respuesta está en la última línea entera: un hombre a quien el viento y el mar obedecen.`),
+{τίς ἄρα οὗτός ἐστιν} «¿quién es, pues, este?»: {τίς} es {ποιος}, y {οὗτος} es {αυτός}. {Ποιος είναι λοιπόν αυτός;}`),
   vocab: [
-    V('ο διδάσκαλος', 'ο διδάσκαλος', 'el maestro'),
-    V('Διαπεράσωμεν', 'διαπερνώ', 'crucemos'),
-    V('επετίμησε', 'επιτιμώ', 'reprendió'),
-    V('είπε', 'λέω', 'dijo'),
-    V('λέγει', 'λέγω', 'dice'),
-    V('είπεν', 'λέω', 'dijo'),
-    V('πλέαν', 'πλέω', 'navegaban'),
-    V('κοιμόταν', 'κοιμάμαι', 'dormía'),
-    V('ανέβηκαν', 'ανεβαίνω', 'subieron'),
-    V('κοιμάμαι', 'κοιμάμαι', 'dormir'),
-    V('φοβάστε', 'φοβάμαι', 'tenéis miedo'),
-    V('φοβήθηκαν', 'φοβάμαι', 'se asustaron'),
-    V('Σίγασε', 'σιγάω', 'cállate'),
-    V('γαλάζιασε', 'γαλάζω', 'se puso azul'),
-    V('ο άνεμος', 'ο άνεμος', 'el viento'),
-    V('η θάλασσα', 'η θάλασσα', 'el mar'),
-    V('το κατάστρωμα', 'το κατάστρωμα', 'la cabina de proa'),
+    V('άνεμος', 'άνεμος', 'viento'),
+    V('κύμα', 'κύμα', 'ola'),
+    V('καταιγίδα', 'καταιγίδα', 'tempestad'),
+    V('πλοίο', 'πλοίο', 'barco'),
+    V('απέναντι', 'απέναντι', 'enfrente, al otro lado'),
+    V('περνάω', 'περνάω', 'pasar, cruzar'),
+    V('σταματάω', 'σταματάω', 'parar'),
+    V('γαλήνη', 'γαλήνη', 'calma'),
+    V('ησυχάζω', 'ησυχάζω', 'calmarse'),
+    V('υπακούω', 'υπακούω', 'obedecer'),
+    V('ξυπνάω', 'ξυπνάω', 'despertar'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T('El texto alterna aoristo (ἔγινε) e imperfecto (ήταν): lo que pasó y lo que duraba.'),
-    },
-    {
-      n: '§2',
-      text: T(
-        'La negativa aparece una sola vez, en el versículo 38, y va antes del verbo: δεν σε νοιάζει.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'El artículo marca el referente, y el pronombre αυτόν ocupa su lugar cuando la frase ya lo conoce.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'El orden libre pone el foco en lo que va primero: Γιατί φοβάστε; Έχετε πίστη; son dos acusaciones paralelas.',
-      ),
-    },
+    { n: '1', text: T('Escena de fondo: imperfecto, {κοιμόταν}. Hecho: aoristo, {σταμάτησε}.') },
+    { n: '2', text: T('Invitación con «nosotros»: {ας} + verbo en la forma de «nosotros», por lo general {-ουμε}.') },
+    { n: '3', text: T('Antiguo {τίς} «quién» es hoy {ποιος}; antiguo {τί} «por qué» es hoy {γιατί}.') },
   ],
   notes: [
-    {
-      label: T('Fuente'),
-      text: T(
-        'El texto es una redacción demótica de Marcos 4,35-41, hecha para este curso y no tomada de una edición griega moderna publicada. Quien quiera cotejar el original polifónico encuentra el mismo pasaje en el curso de griego antiguo.',
-      ),
-    },
-    {
-      label: T('Cuidado'),
-      text: T(
-        'σώφρονε y γαλάζιασε son palabras sin equivalente de traducción. σώφρονε viene de un verbo griego moderno de uso raro, y γαλάζιασε significa literalmente "se puso azul". Las dos son la prueba real de quien está leyendo y no solo traduciendo.',
-      ),
-    },
+    { label: T('El imperfecto de los verbos en -μαι'), text: T('Los finales son {-όμουν}, {-όσουν}, {-όταν}, {-όμασταν}, {-όσασταν}, {-ονταν} (en los verbos como {φοβάμαι}, {-όνταν}): {κοιμόμουν} «yo dormía», {φοβόταν} «él tenía miedo», {έρχονταν} «ellos venían».') },
   ],
   examples: [
-    { text: 'διαπεράσωμεν στο απέναντι μέρος', gloss: T('crucemos al otro lado') },
-    { text: 'και ήταν βασταζόμενα στο πλοίο', gloss: T('y la barca era sacudida') },
-    { text: 'και τα ρολόγια του ανέβηκαν', gloss: T('y su reloj se llenó') },
-    { text: 'Διδάσκαλε, δεν σε νοιάζει', gloss: T('Maestro, ¿no te importa?') },
-    { text: 'Σίγασε, σίγασε!', gloss: T('¡Cállate, cálate!') },
-    { text: 'και γαλάζιασε η θάλασσα', gloss: T('y el mar se puso azul') },
-    { text: 'Γιατί φοβάστε; Έχετε πίστη;', gloss: T('¿Por qué tenéis miedo? ¿Tenéis fe?') },
-    { text: 'ποιος είναι λοιπόν αυτός', gloss: T('¿quién es, pues, este?') },
+    { text: 'ἐγένετο γαλήνη μεγάλη', translit: 'eyéneto ghalíni megháli', gloss: T('Griego antiguo: Hubo gran calma.') },
+    { text: 'Ο άνεμος σταμάτησε και έγινε μεγάλη γαλήνη.', translit: 'o ánemos stamátise ke éyine megháli ghalíni', gloss: T('Griego de hoy: El viento paró, y hubo gran calma.') },
+    { text: 'πῶς οὐκ ἔχετε πίστιν', translit: 'pos uk ékhete pístin', gloss: T('Griego antiguo: ¿Cómo no tenéis fe?') },
+    { text: 'Και ο άνεμος και η θάλασσα τον υπακούουν.', translit: 'ke o ánemos ke i thálasa ton ipakúun', gloss: T('Griego de hoy: Tanto el viento como el mar le obedecen.') },
   ],
   tables: [
-    {
-      caption: T('Los verbos del texto'),
-      head: ['Στίχος', 'Ρήμα', 'Χρόνος'],
-      rows: [
-        ['36', 'ήταν', 'παρατατικός'],
-        ['37', 'κοιμόταν', 'παρατατικός'],
-        ['37', 'ανέβηκαν', 'αόριστος'],
-        ['39', 'γαλάζιασε', 'αόριστος'],
-        ['40', 'φοβήθηκαν', 'αόριστος'],
-      ],
-    },
-    {
-      caption: T('Dónde está cada cosa'),
-      head: ['Στοιχείο', 'Πού'],
-      rows: [
-        ['η άρνηση', 'δεν σε νοιάζει (v. 38)'],
-        ['το άρθρο', 'το κατάστρωμα, τη θάλασσα'],
-        ['η αντωνυμία', 'αυτόν, τον'],
-        ['το έμφαση', 'Γιατί φοβάστε;'],
-      ],
-    },
-    {
-      caption: T('Tiempo verbal'),
-      head: ['Χρόνος', 'Παράδειγμα', 'Ανάγνωση'],
-      rows: [
-        ['αόριστος', 'ἔγινε άνεμος', 'σήκωσε τον άνεμο'],
-        ['παρατατικός', 'ήταν βασταζόμενα', 'κουνόταν'],
-        ['ενεστώτας', 'δεν σε νοιάζει', 'δεν σε νοιάζει'],
-      ],
-    },
+    { caption: T('Marcos 4 y el griego de hoy'), head: [T('Antiguo'), T('Hoy'), T('Sentido')], rows: [['ἄνεμος', 'άνεμος', T('viento')], ['τὰ κύματα', 'τα κύματα', T('las olas')], ['τῇ θαλάσσῃ', 'στη θάλασσα', T('al mar')], ['εἶπεν', 'είπε', T('dijo')], ['τίς', 'ποιος', T('quién')], ['πίστιν', 'πίστη', T('fe')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En "και ήταν βασταζόμενα στο πλοίο", ¿qué tiempo es ήταν?'),
-    options: [T('aoristo'), T('imperfecto'), T('subjuntivo'), T('imperativo')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('¿A quién se dirige {σιώπα}?'), options: [T('a los discípulos'), T('al mar'), T('a la multitud')], answer: 1, explanation: T('El texto dice {εἶπεν τῇ θαλάσσῃ} «dijo al mar», y la orden está en singular.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('___ σε νοιάζει (negativa del versículo 38)'),
-      answer: 'Δεν',
-      hint: T('Con mayúscula'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué palabra del texto es el foco de la última pregunta?'),
-      options: [T('ποιος'), T('ανέβηκαν'), T('γαλάζιασε'), T('σιγάσε')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Verbo y tiempo en el texto'),
-      pairs: [
-        { a: 'έγινε', b: T('aoristo') },
-        { a: 'ήταν', b: T('imperfecto') },
-        { a: 'κοιμόταν', b: T('imperfecto') },
-        { a: 'ανέβηκαν', b: T('aoristo') },
-      ],
-      answer: ['a1', 'a2', 'a3', 'a4'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Σίγασε, ___! (la segunda palabra del imperativo repetido)'),
-      answer: 'σίγασε',
-      hint: T('La misma palabra, en minúscula'),
-    },
+    { kind: 'fill', prompt: T('Pregunta por el motivo en griego de hoy: «___ φοβάστε;» («¿por qué tenéis miedo?»).'), answer: 'γιατί', hint: T('Sirve también para «porque».'), explanation: T('El antiguo {τί} «por qué» cedió su lugar a {γιατί}.') },
+    { kind: 'choose', prompt: T('¿Por qué se dice {κοιμόταν} y no {κοιμήθηκε}?'), options: [T('porque la acción es futura'), T('porque la acción estaba en curso'), T('porque es una orden')], answer: 1, explanation: T('El imperfecto pinta la escena: él dormía mientras soplaba el viento.') },
+    { kind: 'match', prompt: T('Une lo antiguo con lo moderno.'), pairs: [{ a: 'τίς', b: 'ποιος' }, { a: 'οὗτος', b: 'αυτός' }, { a: 'εἶπεν', b: 'είπε' }, { a: 'τῇ θαλάσσῃ', b: 'στη θάλασσα' }], answer: [0, 1, 2, 3], explanation: T('El dativo {τῇ θαλάσσῃ} se hace hoy con {σε} y acusativo.') },
   ],
 };

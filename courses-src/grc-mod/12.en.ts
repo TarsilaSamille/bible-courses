@@ -2,94 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 12,
-  title: T('Passive voice'),
-  subtitle: T('αγαπιέμαι — I am loved'),
+  title: T('Wanting to do: να'),
+  subtitle: T('θέλω να διαβάσω'),
   section: T('The verb'),
-  body: C(`## How it is formed
+  bibleRef: ['JHN.13.34'],
+  body: C(`Modern Greek has no infinitive. Where English says "I want to read", Greek says "I want that I read": {θέλω να διαβάσω}.
 
-The modern passive adds a suffix that looks like the present: αγαπώ gives αγαπιέμαι (1st), αγαπιόμαστε (2nd), αγαπιέστε (3rd) and αγαπιούνται (3rd plural). Notice the stress shift — αγαπώ, αγαπιέμαι — and that shift is what marks the passive.
+## Both verbs show the person
 
-When the subject is a person, the verb is εἰμί: εἶμαι "I am", εἶσαι, εἶναι. "Εἶμαι + adjective" is the real "to be" of modern Greek, and εἶναι works as a copula.
+Each verb shows its own person: {θέλω να γράψω} "I want to write", {θέλεις να γράψεις} "you want to write". If the person changes, only the ending changes: {θέλω να γράψεις} "I want you to write".
 
-## The agent with από
+## Once or always
 
-The Greek passive hides the agent. When it has to appear, it comes in with από: αγαπιέμαι από τη μητέρα μου — "I am loved by my mother". Note the preposition with the genitive: από τη μητέρα, and μου standing in for the noun. The same holds with εν: γράφεται από τον Μαρκο, γράφεται στα ελληνικά.
+After {να} there are two forms. With the stem of the past, the action is seen as a whole: {να γράψω}, from {έγραψα}. With the stem of the present, it is a habit or in progress: {να γράφω}. The endings are those of the present: {-ω}, {-εις}, {-ει}, {-ουμε}, {-ετε}, {-ουν}.
 
-## The passive aorist
+## The irregular ones
 
-The passive aorist almost always ends in -θηκα: αγαπήθηκα "I was loved", διαβάστηκα "it was read", μπήκα "I entered". Some verbs use -φηκα: δέχθηκα "I received". Learn those two endings — they are the commonest way of getting into the passive in a short sentence.
+{είπα} gives {να πω}, {είδα} gives {να δω}, {ήρθα} gives {να έρθω}, {έφαγα} gives {να φάω}, {πήρα} gives {να πάρω}, {βρήκα} gives {να βρω}.
 
-## What is not passive
+## What takes να
 
-Έρχομαι "I come" ends like a passive aorist, but it is not passive — it is a verb of motion, and its aorist means "I came", not "I was come". Μπαίνω "I enter" and μπήκα confirm it: same -ηκα participle, same appearance, different job.
+{μπορώ να} "I can", {πρέπει να} "must", {ελπίζω να} "I hope to". {πρέπει} does not change with the person: {πρέπει να πάμε} "we must go".
 
-## Reading criterion
+## The negative
 
-Look at the preposition, not the ending. With από there is an explicit agent; without one the action is left hanging — which in Greek is the norm.`),
+With {να} use {μη} or {μην}, not {δεν}: {να μην πάω} "not to go".`),
   vocab: [
-    V('αγαπιέμαι', 'αγαπώ', 'I am loved'),
-    V('αγαπιόμαστε', 'αγαπώ', 'we love each other'),
-    V('γράφομαι', 'γράφω', 'I am written'),
-    V('βαπτίζομαι', 'βαπτίζω', 'I am baptized'),
-    V('αγαπήθηκα', 'αγαπώ', 'I was loved'),
-    V('διαβάστηκα', 'διαβάζω', 'I was read'),
-    V('δέχθηκα', 'δέχομαι', 'I received'),
-    V('από', 'από', 'from; by'),
-    V('αγαπώ', 'αγαπώ', 'I love'),
-    V('αγαπιούνται', 'αγαπώ', 'they love each other'),
-    V('αγαπιέστε', 'αγαπώ', 'love one another (2nd pl.)'),
-    V('μητέρα', 'μητέρα', 'mother'),
-    V('Θεός', 'Θεός', 'God'),
-    V('γράφω', 'γράφω', 'I write'),
+    V('να', 'να', 'particle that introduces a dependent verb'),
+    V('πρέπει', 'πρέπει', 'must, it is necessary'),
+    V('ελπίζω', 'ελπίζω', 'to hope'),
+    V('βοηθάω', 'βοηθάω', 'to help'),
+    V('μαθαίνω', 'μαθαίνω', 'to learn'),
+    V('αρχίζω', 'αρχίζω', 'to begin'),
+    V('γνωρίζω', 'γνωρίζω', 'to know, to get to know'),
+    V('προσεύχομαι', 'προσεύχομαι', 'to pray'),
+    V('μην', 'μην', 'not, with να and commands'),
+    V('πω', 'λέω', 'say, after να'),
+    V('δω', 'βλέπω', 'see, after να'),
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('How do you form “I am loved”?'),
-    options: [T('αγαπιέμαι'), T('αγαπώ'), T('αγαπήθηκα'), T('αγαπήσω')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('The book was written'),
-      answer: 'γράφτηκε',
-      hint: T('Passive aorist of γράφω'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('“I received a letter”'),
-      options: [T('δέχθηκα'), T('δείχθηκα'), T('δείχτηκα'), T('δέχομαι')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match aspect'),
-      pairs: [
-        { a: 'αγαπιέμαι', b: T('present') },
-        { a: 'αγαπήθηκα', b: T('aorist') },
-        { a: 'αγαπιόμαστε', b: T('plural') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
+  rules: [
+    { n: '1', text: T('Verb + {να} + verb with a personal ending: {θέλω να μάθω}.') },
+    { n: '2', text: T('Whole action: past stem, {να γράψω}. Habit: present stem, {να γράφω}.') },
+    { n: '3', text: T('After {να}, the negative is {μη} or {μην}.') },
   ],
-  rules: [{ n: '§1', text: T('Not every -μαι form is passive; classify by meaning.') }],
   notes: [
-    {
-      label: T('Koine'),
-      text: T(
-        'The medieval passive is present in the New Testament, but modern inflection is new.',
-      ),
-    },
+    { label: T('Where να comes from'), text: T('{να} comes from ancient {ἵνα} "so that, that", very common in the New Testament. In John 13:34, {ἵνα ἀγαπᾶτε ἀλλήλους} "that you love one another" already has almost today\'s construction: {να αγαπάτε}.') },
   ],
-  examples: [{ text: 'αγαπιέμαι από τον Θεό', gloss: T('I am loved by God') }],
+  examples: [
+    { text: 'Θέλω να διαβάσω το βιβλίο.', translit: 'thélo na dhyaváso to vivlío', gloss: T('I want to read the book.') },
+    { text: 'Πρέπει να πούμε την αλήθεια.', translit: 'prépi na púme tin alíthya', gloss: T('We must tell the truth.') },
+    { text: 'ἵνα ἀγαπᾶτε ἀλλήλους', translit: 'ína aghapáte alílus', gloss: T('Ancient Greek: That you love one another.') },
+  ],
   tables: [
-    {
-      caption: T('Passive'),
-      head: ['Número', 'Forma'],
-      rows: [
-        ['singular', 'αγαπιέμαι'],
-        ['plural', 'αγαπιόμαστε'],
-      ],
-    },
+    { caption: T('From the past to να'), head: [T('Present'), T('Past'), T('With να')], rows: [['γράφω', 'έγραψα', 'να γράψω'], ['διαβάζω', 'διάβασα', 'να διαβάσω'], ['αγαπάω', 'αγάπησα', 'να αγαπήσω'], ['μαθαίνω', 'έμαθα', 'να μάθω'], ['λέω', 'είπα', 'να πω'], ['βλέπω', 'είδα', 'να δω'], ['έρχομαι', 'ήρθα', 'να έρθω'], ['πάω', 'πήγα', 'να πάω']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"We want to see the Lord" is:'), options: [T('Θέλουμε να δούμε τον Κύριο.'), T('Θέλουμε να δω τον Κύριο.'), T('Θέλουμε να είδαμε τον Κύριο.')], answer: 0, explanation: T('Both verbs are in the "we" form, and {είδα} gives {δω} after {να}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with {γράφω}, a single action: "Θέλω να ___ ένα γράμμα" ("I want to write a letter").'), answer: 'γράψω', hint: T('Past stem, present "I" ending.'), explanation: T('From {έγραψα} drop {ε-} and change {-α} to {-ω}.') },
+    { kind: 'choose', prompt: T('What difference does {να γράφω} make instead of {να γράψω}?'), options: [T('it speaks of a habit'), T('it speaks of the past'), T('it denies the action')], answer: 0, explanation: T('The present stem shows the action repeated or in progress.') },
+    { kind: 'match', prompt: T('Match the past with the form after να.'), pairs: [{ a: 'είπα', b: 'να πω' }, { a: 'είδα', b: 'να δω' }, { a: 'ήρθα', b: 'να έρθω' }, { a: 'πήρα', b: 'να πάρω' }], answer: [0, 1, 2, 3], explanation: T('The past supplies the stem, and in very common verbs it is short.') },
   ],
 };

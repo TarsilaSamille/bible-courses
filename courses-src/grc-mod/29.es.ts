@@ -2,164 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 29,
-  section: T('Conectivo'),
-  title: T('Las conjunciones: lo que ata la frase'),
-  subtitle: T('και — αλλά — ή — ότι — γιατί — αφού — ενώ'),
-  body: C(`## Las que no tienen sitio fijo
+  title: T('El orden de la frase y las conjunciones'),
+  subtitle: T('και, αλλά, ότι, γιατί, αν'),
+  section: T('La frase'),
+  bibleRef: ['JHN.21.16'],
+  body: C(`Los finales muestran quién actúa y quién recibe, y por eso el orden de la frase es bastante libre. Sirve para destacar.
 
-**{και} es "y", y es la conjunción más común del griego.** {αλλά} es "pero", y {όμως} es el mismo sentido en registro elevado: {Αλλά ήρθε}, {Όμως ήρθε}. {Ή} es "o", y {ούτε} es "ni", que solo aparece en serie negativa.
+## El orden común
 
-Después de {ή} y {αλλά}, el verbo puede cambiar de forma. {Ήρθε ή φύγε} es "viene o se va", y las dos mitades quedan en el mismo tiempo y en la misma persona. Es herencia del griego antiguo, y en el griego moderno se puede hacer o no; haciéndolo, la frase suena antigua.
+Sujeto, verbo, objeto: {Ο Ιωάννης έγραψε το βιβλίο}. El verbo puede ir delante, sobre todo al contar un hecho: {Ήρθε ο Κύριος} «vino el Señor».
 
-## Ότι no se vuelve που
+## El objeto delante
 
-Este es el punto que más atasca al traductor. {ότι} introduce una oración declarativa entera, y su verbo es un verbo normal: {Πιστεύω ότι έρχεται}, "creo que viene". {που} es relativo y necesita un sustantivo delante: {ο φίλος που έρχεται}, "el amigo que viene".
+Cuando se empieza por el objeto ya conocido, un pronombre corto lo repite, como en español: {Το βιβλίο το έγραψε ο Ιωάννης} «el libro lo escribió Juan».
 
-La confusión viene del español, que usa el mismo "que" para las dos cosas. En griego, cambiar uno por otro produce un sin sentido o una frase ambigua. {Ξέρω ότι έρχεται} es gramatical y significa "sé que viene". {Ξέρω που έρχεται} no tiene nada que modificar.
+## Unir
 
-La diferencia es también de tiempo: {ότι} trae lo que el hablante afirma, y el verbo queda en indicativo; {που} trae lo que el texto quiere decir, y puede estar en cualquier tiempo.
+{και} «y», {αλλά} «pero», {όμως} «sin embargo», {ή} «o».
 
-## Por qué: cuatro palabras, cuatro sentidos
+## Explicar
 
-{Γιατί} es "porque", y responde a una pregunta de causa. {Αφού} es "ya que", y subordina el hecho a una condición que se cumplió. {Ενώ} es "mientras" o "en cambio", y pone dos cosas en paralelo en el mismo intervalo. {Επειδή} es la versión escrita de {γιατί}.
+{γιατί} y {επειδή} «porque», {για να} «para», {αν} «si», {όταν} «cuando», {ενώ} «mientras, aunque».
 
-{Γιατί} tiene dos formas. Con el verbo en indicativo es causa: {Δεν ήρθε γιατί ήταν άρρωστος}. Con el subjuntivo es finalidad: {Μένω εδώ γιατί να σε δω}. La construcción es la misma palabra con el modo cambiado, y el modo es lo que decide entre "porque" y "para que".
+{Ήρθε για να μας σώσει} «vino para salvarnos». {Αν θέλεις, έλα} «si quieres, ven».
 
-## Conjunción y tiempo: el par que importa
+## Decir que
 
-{Πριν} es "antes de que" y {αφού} es "después de que". Los dos piden el verbo en lo que el lector reconoce como futuro: {Πριν φύγει}, {Αφού έρθει}. La misma forma {έρθει} aparece en los dos casos, y quien no sabe cuál de los dos introduce está leyendo no sabe si es pasado o futuro.
-
-{Ενώ} hace lo mismo con el presente: {Ενώ μιλούσε, ο φίλος έφυγε}. El verbo de {ενώ} queda en el imperfecto, y eso es lo que marca la duración.
-
-## Dónde están las conjunciones en la Escritura
-
-> Καὶ λέγει αὐτῷ ὁ Ἰησοῦς· Τί σὲ λέγεις ἀσθενεῖν; ἀνάστηθι, ἆρον τὸν κράβαττόν σου καὶ περιπάτει.
-
-{Καὶ} ata las oraciones, {δέ} introduce la objeción, {καὶ} ata las tres órdenes. El texto tiene cuatro conjunciones en seis versículos, y ninguna es decorativa: cada una marca una relación entre lo que viene antes y lo que viene después.
-
-Lo que hace el griego antiguo y repite el moderno es la segunda posición del verbo. En {λέγει αὐτῷ}, el verbo es lo segundo de la oración después de {καί}, y quien busca el verbo al final no lo encuentra.`),
+Después de «saber, decir, creer», un hecho va con {ότι} o {πως}: {Πιστεύω ότι ζει} «creo que vive». Un deseo va con {να}: {Θέλω να ζήσει} «quiero que viva».`),
   vocab: [
-    V('και', 'και', 'y'),
     V('αλλά', 'αλλά', 'pero'),
     V('όμως', 'όμως', 'sin embargo'),
     V('ή', 'ή', 'o'),
-    V('ούτε', 'ούτε', 'ni'),
-    V('ότι', 'ότι', 'que (oración)'),
-    V('που', 'που', 'que (relativo)'),
-    V('γιατί', 'γιατί', 'porque'),
-    V('αφού', 'αφού', 'después de que'),
-    V('ενώ', 'ενώ', 'mientras'),
-    V('πριν', 'πριν', 'antes de que'),
-    V('δέ', 'δέ', 'pero (griego antiguo)'),
-    V('επειδή', 'επειδή', 'pues (escrito)'),
-    V('μένω', 'μένω', 'me quedo'),
+    V('επειδή', 'επειδή', 'porque'),
+    V('αν', 'αν', 'si'),
+    V('ενώ', 'ενώ', 'mientras, aunque'),
+    V('ότι', 'ότι', 'que, después de «saber»'),
+    V('πως', 'πως', 'que, después de «decir»'),
+    V('λοιπόν', 'λοιπόν', 'entonces, pues'),
+    V('αλήθεια', 'αλήθεια', 'verdad'),
   ],
   rules: [
-    { n: '§1', text: T('και ata, αλλά y όμως oponen, ή y ούτε separan.') },
-    {
-      n: '§2',
-      text: T(
-        'ότι introduce una oración declarativa con verbo normal; που es relativo y exige un sustantivo delante.',
-      ),
-    },
-    { n: '§3', text: T('γιατί con indicativo es causa; γιατί con subjuntivo es finalidad.') },
-    { n: '§4', text: T('πριν y αφού piden la forma de futuro: πριν φύγει, αφού έρθει.') },
+    { n: '1', text: T('Hecho: {ότι} o {πως}. Deseo o posibilidad: {να}.') },
+    { n: '2', text: T('Objeto conocido delante: un pronombre lo repite.') },
+    { n: '3', text: T('Finalidad: {για να} + verbo.') },
   ],
   notes: [
-    {
-      label: T('Tiempo'),
-      text: T(
-        'Después de πριν, αφού, όταν y ενώ el verbo griego sale siempre en la misma forma, que es el aoristo. El tiempo de la oración subordinada no lo da el verbo: lo da la conjunción que la introduce.',
-      ),
-    },
-    {
-      label: T('Koiné'),
-      text: T(
-        'δέ es la conjunción del griego antiguo y significa "pero", no "y". Quien traduce la secuencia καί… καί… δέ como una enumeración pierde la objeción que δέ marca.',
-      ),
-    },
+    { label: T('Una palabra para pregunta y respuesta'), text: T('{γιατί} es «¿por qué?» y «porque»: {Γιατί κλαις; Γιατί φοβάμαι} «¿Por qué lloras? Porque tengo miedo». {επειδή} sirve solo para la respuesta.') },
   ],
   examples: [
-    { text: 'ήρθε και έφυγε', gloss: T('viene y se va') },
-    { text: 'ήρθα αλλά έφυγε', gloss: T('vine, pero me fui') },
-    { text: 'πιστεύω ότι έρχεται', gloss: T('creo que viene') },
-    { text: 'ο φίλος που έρχεται', gloss: T('el amigo que viene') },
-    { text: 'δεν ήρθε γιατί ήταν άρρωστος', gloss: T('no vino porque estaba enfermo') },
-    { text: 'μένω εδώ γιατί να σε δω', gloss: T('me quedo aquí para verte') },
-    { text: 'αφού ήρθε, έφυγε', gloss: T('después de que vino, se fue') },
-    { text: 'ενώ μιλούσε, ο φίλος έφυγε', gloss: T('mientras hablaba, el amigo se fue') },
+    { text: 'σὺ οἶδας ὅτι φιλῶ σε', translit: 'si ídhas óti filó se', gloss: T('Griego antiguo, con el mismo ὅτι: Tú sabes que te quiero.') },
+    { text: 'Το γράμμα το διάβασαν οι αδελφοί.', translit: 'to ghráma to dhyávasan i adhelfí', gloss: T('La carta la leyeron los hermanos.') },
+    { text: 'Χαίρομαι γιατί είστε εδώ.', translit: 'khérome yatí íste edhó', gloss: T('Me alegro porque estáis aquí.') },
   ],
   tables: [
-    {
-      caption: T('Las conjunciones principales'),
-      head: ['Σύνδεσμος', 'Παράδειγμα'],
-      rows: [
-        ['και', 'ήρθε και έφυγε'],
-        ['αλλά', 'ήρθα αλλά έφυγε'],
-        ['ή', 'ήρθε ή έφυγε'],
-        ['γιατί', 'δεν ήρθε γιατί ήταν άρρωστος'],
-      ],
-    },
-    {
-      caption: T('ότι y που'),
-      head: ['Λέξη', 'Τι εισάγει', 'Παράδειγμα'],
-      rows: [
-        ['ότι', 'δηλωτική πρόταση', 'πιστεύω ότι έρχεται'],
-        ['που', 'αναφορική πρόταση', 'ο φίλος που έρχεται'],
-        ['ποιος', 'ερώτηση', 'ποιος έρχεται'],
-      ],
-    },
-    {
-      caption: T('Conjunción y tiempo del verbo'),
-      head: ['Σύνδεσμος', 'Ρήμα', 'Ανάγνωση'],
-      rows: [
-        ['όταν', 'έρθει', 'όταν έρθει'],
-        ['πριν', 'φύγει', 'πριν φύγει'],
-        ['αφού', 'έρθει', 'αφού έρθει'],
-        ['ενώ', 'μιλούσε', 'ενώ μιλούσε'],
-      ],
-    },
+    { caption: T('Conjunciones'), head: [T('Palabra'), T('Sentido'), T('Ejemplo')], rows: [['αλλά', T('pero'), 'θέλω, αλλά δεν μπορώ'], ['επειδή', T('porque'), 'έφυγε επειδή φοβόταν'], ['για να', T('para'), 'ήρθε για να δει'], ['αν', T('si'), 'αν θέλεις, έλα'], ['ότι', T('que'), 'ξέρω ότι ζει']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué palabra introduce una oración declarativa?'),
-    options: [T('που'), T('ότι'), T('γιατί'), T('αλλά')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('«Sé que Dios me ama» es:'), options: [T('Ξέρω να ο Θεός με αγαπάει.'), T('Ξέρω αν ο Θεός με αγαπάει.'), T('Ξέρω ότι ο Θεός με αγαπάει.')], answer: 2, explanation: T('Después de «saber», el hecho va con {ότι}; {αν} sería «si».') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Ξέρω ___ έρχεται (introduce una oración declarativa)'),
-      answer: 'ότι',
-      hint: T('Con acento'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál frase es gramatical?'),
-      options: [
-        T('Ξέρω που έρχεται'),
-        T('Ξέρω ότι έρχεται'),
-        T('Ξέρω οτι έρχεται'),
-        T('Ξέρω τι έρχεται'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Conjunción y sentido'),
-      pairs: [
-        { a: 'και', b: T('y') },
-        { a: 'αλλά', b: T('pero') },
-        { a: 'ή', b: T('o') },
-        { a: 'ενώ', b: T('mientras') },
-      ],
-      answer: ['a1', 'a2', 'a3', 'a4'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('___ ήρθε, έφυγε (conjunción de consecuencia)'),
-      answer: 'Αφού',
-      hint: T('Con mayúscula'),
-    },
+    { kind: 'fill', prompt: T('Completa: «___ θέλεις, μπορείς να έρθεις» («si quieres, puedes venir»).'), answer: ['αν', 'εάν'], hint: T('Condición, palabra de dos letras.'), explanation: T('{αν} introduce la condición; existe también la forma {εάν}.') },
+    { kind: 'choose', prompt: T('En {Το ψωμί το έφαγε ο Πέτρος}, el segundo {το} es:'), options: [T('el artículo de Pedro'), T('el sujeto de la frase'), T('un pronombre que repite «pan»')], answer: 2, explanation: T('El objeto delante se retoma con un pronombre corto antes del verbo.') },
+    { kind: 'match', prompt: T('Une las partes de la frase.'), pairs: [{ a: 'Κλαίει', b: 'επειδή φοβάται' }, { a: 'Πάω στην πόλη', b: 'για να βρω ψωμί' }, { a: 'Ξέρω', b: 'ότι είσαι εδώ' }, { a: 'Αν θέλεις,', b: 'έλα μαζί μας' }], answer: [0, 1, 2, 3], explanation: T('Cada conjunción pide un sentido: causa, finalidad, hecho; después de la condición viene la invitación.') },
   ],
 };

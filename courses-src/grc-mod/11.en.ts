@@ -2,89 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 11,
-  title: T('Future and perfect'),
-  subtitle: T('θα μιλήσω — έχω μιλήσει'),
-  section: T('The verb'),
-  body: C(`## θa is a particle, not a form
+  title: T('Reading: John 1:1-5'),
+  subtitle: T('Ἐν ἀρχῇ ἦν ὁ λόγος · Στην αρχή ήταν ο Λόγος'),
+  section: T('Readings'),
+  bibleRef: ['JHN.1.1-5'],
+  body: C(`Open John 1:1-5 in ancient Greek and compare it with what you already know. The modern sentences here were written for this lesson.
 
-θa + verb in the present: θα μιλήσω. Modern Greek has no future verb form — Koine built the future with σ- on the aorist (λύσω), and modern Greek kept the particle θα and dropped the inflection. That is why θα μιλήσω and μιλάω look alike: same information, different cost.
+## In the beginning
 
-The same θα also gives possibility: "I may speak", "she may come". This is where ambiguity shows up in translation — θα έρθει can be "he will come" or "he may come", and the translator has to choose by context.
+{Ἐν ἀρχῇ ἦν ὁ λόγος} "in the beginning was the Word". Today: {Στην αρχή ήταν ο Λόγος}. Ancient {ἐν} took the dative, a case that Modern Greek has lost. In its place stands {σε} with the accusative, here {στην αρχή}. The verb {ἦν} "was" is now {ήταν}.
 
-## The perfect is analytic
+## The accents
 
-The perfect is έχω + participle: έχω μιλήσει. All the conjugation comes from the auxiliary, which makes it easy — έχω, είχα, είχε, είχαμε, είχατε, είχαν. Compare:
+The ancient text is written with several marks: {ἦ}, {ὁ}, {ῇ}. Modern spelling keeps a single accent. The reading does not change because of that.
 
-**Το είπα** — "I said" (aorist, a result)
-**Το έχω ειπεί** — "I have said" (perfect, a resulting state)
+## Which word is the subject
 
-Careful-style negation is **δεν έχω** (δέν έχω), not μην έχω — μην belongs to the subjunctive and the imperative, not to the indicative. Writing έχω with μην sounds wrong even though speech produces it.
+In {θεὸς ἦν ὁ λόγος} the word {θεός} comes first, but the subject is {ὁ λόγος}, which has the article. {θεός}, without the article, says what the Word was: {Ο Λόγος ήταν Θεός}.
 
-## Reading criterion
+## The light
 
-θα before a verb marks future or possibility. έχω + participle marks a resulting state, not a time: the speaker says "I have spoken" thinking of the effect, not the moment.`),
+In verse 5, {τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει} "the light shines in the darkness" has its verb in the present. Today one says {λάμπει}: {Το φως λάμπει στο σκοτάδι}.
+
+## False friends
+
+The verb {φαίνομαι} exists today, but it means "seem, appear". The same word does not always keep the same meaning.`),
   vocab: [
-    V('θα μιλήσω', 'μιλώ', 'I will speak'),
-    V('θα έρθει', 'έρχομαι', 'he will come'),
-    V('έχω μιλήσει', 'μιλώ', 'I have spoken'),
-    V('έχεις δει', 'βλέπω', 'you have seen'),
-    V('είχα φύγει', 'φεύγω', 'I had left'),
-    V('θα έχω τελειώσει', 'τελειώνω', 'I will have finished'),
-    V('θα έχει', 'έχω', 'will have'),
-    V('δεν έχω', 'έχω', 'I do not have'),
-    V('μιλήσει', 'μιλώ', 'to have spoken (participle)'),
-    V('έχει', 'έχω', 'has (will have)'),
-    V('είχα', 'έχω', 'I had'),
-    V('τέλος', 'τέλος', 'end, finish'),
-    V('τελειώσει', 'τελειώνω', 'to have finished (participle)'),
+    V('αρχή', 'αρχή', 'beginning'),
+    V('σκοτάδι', 'σκοτάδι', 'darkness'),
+    V('λάμπω', 'λάμπω', 'to shine'),
+    V('φαίνομαι', 'φαίνομαι', 'to seem, to appear'),
+    V('με', 'με', 'with'),
+    V('γίνομαι', 'γίνομαι', 'to become, to happen'),
+    V('χωρίς', 'χωρίς', 'without'),
+    V('όλα', 'όλος', 'everything, all things'),
+    V('αρχαίος', 'αρχαίος', 'ancient'),
   ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('I have spoken'),
-    answer: 'έχω',
-    hint: T('Write no word here'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('“I have seen”'),
-      options: [T('έχω δει'), T('είδα'), T('θα δω'), T('είχα δει')],
-      answer: 0,
-    },
-    {
-      kind: 'fill',
-      prompt: T('he has not come'),
-      answer: 'έχει',
-      hint: T('μην έχει is very formal'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match structure'),
-      pairs: [
-        { a: 'θα πω', b: T('future') },
-        { a: 'είχα πει', b: T('pluperfect') },
-        { a: 'έχω πει', b: T('perfect') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
+  rules: [
+    { n: '1', text: T('Ancient {ἐν} + dative; today {σε} + accusative.') },
+    { n: '2', text: T('In {θεὸς ἦν ὁ λόγος}, the article points to the subject.') },
+    { n: '3', text: T('{ἦν} is now {ήταν}.') },
   ],
-  rules: [{ n: '§1', text: T('θα does not combine with να.') }],
   notes: [
-    {
-      label: T('Caution'),
-      text: T('Do not confuse έχω “have” with the perfect tense; the result is absent.'),
-    },
+    { label: T('What you can already read'), text: T('In John 1:4, {τὸ φῶς τῶν ἀνθρώπων} "the light of men" has the same words as today: {το φως των ανθρώπων}. The ending {-ων} is "of", in the plural.') },
   ],
-  examples: [{ text: 'έχω ήδη τελειώσει', gloss: T('I have already finished') }],
+  examples: [
+    { text: 'Ἐν ἀρχῇ ἦν ὁ λόγος', translit: 'en arkhí in o lóghos', gloss: T('Ancient Greek: In the beginning was the Word.') },
+    { text: 'Στην αρχή ήταν ο Λόγος.', translit: 'stin arkhí ítan o lóghos', gloss: T('Today\'s Greek: In the beginning was the Word.') },
+    { text: 'τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει', translit: 'to fos en ti skotía féni', gloss: T('Ancient Greek: The light shines in the darkness.') },
+    { text: 'Το φως λάμπει στο σκοτάδι.', translit: 'to fos lámbi sto skotádhi', gloss: T('Today\'s Greek: The light shines in the darkness.') },
+  ],
   tables: [
-    {
-      caption: T('Perfect'),
-      head: ['Tiempo', 'Estructura'],
-      rows: [
-        ['presente', 'έχω μιλήσει'],
-        ['pasado', 'είχα μιλήσει'],
-        ['futuro', 'θα έχω μιλήσει'],
-      ],
-    },
+    { caption: T('Ancient and modern'), head: [T('John 1'), T('Today\'s Greek'), T('Meaning')], rows: [['ἐν ἀρχῇ', 'στην αρχή', T('in the beginning')], ['ἦν', 'ήταν', T('was')], ['ζωή', 'ζωή', T('life')], ['ἐν τῇ σκοτίᾳ', 'στο σκοτάδι', T('in the darkness')], ['φαίνει', 'λάμπει', T('shines')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What does Modern Greek use in place of {ἐν} + dative?'), options: [T('{σε} + nominative'), T('{με} + dative'), T('{σε} + accusative')], answer: 2, explanation: T('The dative left common use, and {σε} with the accusative took its place.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Put {ἦν} into today\'s Greek: "Στην αρχή ___ ο Λόγος".'), answer: 'ήταν', hint: T('Past of {είμαι}, with "he".'), explanation: T('{ήταν} is "was" or "were", for one or several.') },
+    { kind: 'choose', prompt: T('In {θεὸς ἦν ὁ λόγος}, why is {λόγος} the subject?'), options: [T('because it comes first'), T('because it is accusative'), T('because it has the article')], answer: 2, explanation: T('Both nouns are nominative; the one with the article is the one being spoken about.') },
+    { kind: 'match', prompt: T('Match the ancient with the modern.'), pairs: [{ a: 'ἦν', b: 'ήταν' }, { a: 'φαίνει', b: 'λάμπει' }, { a: 'ἐν ἀρχῇ', b: 'στην αρχή' }, { a: 'σκοτία', b: 'σκοτάδι' }], answer: [0, 1, 2, 3], explanation: T('Some words changed little, others were replaced.') },
   ],
 };

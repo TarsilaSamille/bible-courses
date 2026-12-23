@@ -2,139 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 31,
-  title: T('Os pronomes interrogativos'),
-  subtitle: T('¿qué? ¿quién? ¿cuál? — com acento!'),
-  section: T('Os pronomes'),
-  body: C(`## O acento é a assinatura
+  title: T('Os números'),
+  subtitle: T('dos, doce, cien; primero, tercer día'),
+  section: T('Os números e a frase'),
+  bibleRef: ['JHN.20.24', 'JHN.20.1', 'LUK.10.35'],
+  body: C(`Os cardinais contam: {uno}, {dos}, {tres}. Os ordinais põem em ordem: {primero}, {segundo}, {tercero}.
 
-Todo interrogativo español é **tônico** e por isso **sempre leva acento**, ao contrário do relativo: {¿qué?} «o quê?» × {que} «que» · {¿quién?} «quem?» × {quien} «quem» · {¿cuál?} «qual?» × {cual} «qual» · {¿cuándo?}, {¿dónde?}, {¿cómo?}, {¿cuánto?}.
+## De 0 a 29
 
-O mesmo vale nos **indiretos**: {No sé qué quiere} «Não sei o que ele quer» · {Dime dónde está} «Diga-me onde está».
+De {cero} a {quince} cada número tem seu nome. De 16 a 29 se escreve tudo junto: {dieciséis}, {diecisiete}, {veintiuno}, {veintidós}.
 
-## {por qué} × {porque}
+## De 30 em diante
 
-A pergunta é **separada** e acentuada: {¿Por qué?} «Por quê?»
-A resposta é **junto** e sem acento: {Porque} «Porque» · {porque Dios lo hizo así} «porque Deus o fez assim».
+As dezenas se unem com {y}: {treinta y uno}, {cuarenta y dos}. O {y} só fica entre dezena e unidade: {ciento cinco} «cento e cinco», {doscientos veinte}.
 
-Quando {porque} significa «para que» no subjuntivo, também vai junto: {Lo hizo porque viniera} «fê-lo porque viesse».
+## Cem e centenas
 
-## Qual interrogativo para quê?
+{cien} vai antes do nome e de {mil}: {cien ovejas}. {ciento} vai antes de número menor: {ciento diez}. As centenas concordam: {doscientas ovejas}. Três são irregulares: {quinientos}, {setecientos}, {novecientos}. {mil} não muda: {dos mil}. {millón} pede {de} antes do nome: {un millón de hombres}.
 
-{¿Quién?} pessoas: {¿Quién es?} «Quem é?» (Mt 16:15) · {¿Quién dices que soy?} «quem dizes que eu sou?».
-{¿Qué?} coisas, ideias, identidade: {¿Qué es esto?} «o que é isto?» · {¿Qué es la verdad?} (Jo 18:38) · {¿Qué palabras?}.
-{¿Cuál?} escolha entre opções: {¿Cuál quieres?} «qual queres?» · {¿Cuál de los dos?} · {¿Cuál es tu nombre?}.
+## uno encurta
 
-**{¿Cuál?} + {ser} = identidade** (o nome), **{¿Qué?} + {ser} = definição** (a natureza): {¿Cuál es tu nombre?} «Qual é o teu nome?» · {¿Qué es Dios?} «O que é Deus?».
+{un} antes de masculino: {veintiún días}, {treinta y un días}. No feminino, {veintiuna casas}.
 
-## A inversão {¿…?}
+## Os ordinais
 
-A pergunta abre com {¿} e fecha com {?}, e o sujeito continua **depois** do verbo (sem inversão como em inglês):
-
-{¿Dónde moras?} «onde moras?» (Jo 1:38) · {¿Por qué lloras?} «por que choras?» (Jo 20:13) · {¿Qué buscáis?} «que procurais?» (Jo 1:38) · {¿Puede Dios perdónar?} «Pode Deus perdoar?».
-
-A mesma palavra com sentido afirmativo fica sem sinais: {Dios es amor} «Deus é amor».
-
-## Europa × americano
-
-A estrutura é idêntica. Muda o vocabulário: Espanha {vosotros} nas perguntas plurais; América, {ustedes}. E na oralidade americana é comum o *tag question* {¿no?}, {¿ verdad?} «né?» que Portugal também usa.`),
+Concordam e vão em geral antes do nome: {la segunda vez} «a segunda vez». {primero} e {tercero} encurtam: {el primer día}, {el tercer día}. Depois de {décimo}, no dia a dia, se usa o cardinal: {el capítulo doce}.`),
   vocab: [
-    V('qué', 'qué', 'o quê? (acentuado!)'),
-    V('quién', 'quién', 'quem? (acentuado!)'),
-    V('cuál', 'cuál', 'qual?'),
-    V('por qué', 'por qué', 'por quê? (separado!)'),
-    V('porque', 'porque', 'porque (resposta!)'),
-    V('dónde', 'dónde', 'onde?'),
-    V('cuánto', 'cuánto', 'quanto?'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"¿por qué?" × "porque"?'),
-    options: [
-      T('Iguais'),
-      T('Pergunta (separado!) × resposta (junto!)'),
-      T('O contrário'),
-      T('Erro'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: "¿___ es la verdad?" (o que é a verdade? Jo 18:38)'),
-      answer: 'Qué',
-      hint: T('Definição de natureza = «qué».'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Como se pergunta o NOME de alguém?'),
-      options: [
-        T('¿Qué es tu nombre?'),
-        T('¿Cuál es tu nombre?'),
-        T('¿Quién es tu nombre?'),
-        T('¿Dónde es tu nombre?'),
-      ],
-      answer: 1,
-      hint: T('Regra §3: cuál + ser = identidade.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o interrogativo ao uso'),
-      pairs: [
-        { a: T('{¿Quién?}'), b: T('pessoas') },
-        { a: T('{¿Qué?}'), b: T('coisas e identidades') },
-        { a: T('{¿Cuál?}'), b: T('escolha') },
-        { a: T('{¿Por qué?}'), b: T('causa (pergunta, separado)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('dos', 'dos', 'dois'),
+    V('diez', 'diez', 'dez'),
+    V('ciento', 'ciento', 'cento'),
+    V('mil', 'mil', 'mil'),
+    V('millón', 'millón', 'milhão'),
+    V('primero', 'primero', 'primeiro'),
+    V('segundo', 'segundo', 'segundo'),
+    V('tercero', 'tercero', 'terceiro'),
+    V('semana', 'semana', 'semana'),
+    V('capítulo', 'capítulo', 'capítulo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Interrogativo leva sempre acento; relativo nunca: ¿qué? × que, ¿quién? × quien.'),
-    },
-    { n: '2', text: T('¿Por qué? é a pergunta, separado; porque é a resposta, junto.') },
-    { n: '3', text: T('Quién = pessoa; qué = coisa ou definição; cuál = escolha ou identidade.') },
-    { n: '4', text: T('A pergunta abre com «¿» e fecha com «?»; o sujeito fica depois do verbo.') },
+    { n: '1', text: T('16 a 29 em uma palavra; de 31 em diante, dezena + {y} + unidade.') },
+    { n: '2', text: T('As centenas concordam: {doscientos hombres}, {doscientas mujeres}.') },
+    { n: '3', text: T('{primer} e {tercer} antes de masculino singular.') },
   ],
   notes: [
-    {
-      label: T('O tônico em pergunta'),
-      text: T(
-        'A forma acentuada {qué}, {quién}, {cuál} é a que vem tônica — pronombre ou substantivo. Em {¿Qué es esto?}, {qué} é pronombre e traduz "o que"; em {¿Qué libro es?} é substantivo.',
-      ),
-    },
+    { label: T('Datas e reis'), text: T('A data usa o cardinal: {el dos de mayo}; para o dia 1 se diz {el primero de mayo} ou {el uno de mayo}. Com reis, ordinal até dez, {Felipe II} se lê {Felipe segundo}, e depois cardinal, {Alfonso XIII} se lê {Alfonso trece}.') },
   ],
   examples: [
-    { text: '{¿Dónde moras?}', gloss: T('Onde moras? (Jo 1:38).') },
-    { text: '{¿Qué es la verdad?}', gloss: T('O que é a verdade? (Jo 18:38 — Pilatos).') },
-    { text: '{¿Quién dices que soy?}', gloss: T('Quem dizes que eu sou? (Mt 16:15).') },
-    { text: '{porque Dios lo hizo así}', gloss: T('Porque Deus o fez assim (resposta, junto!).') },
+    { text: 'El primer día de la semana', gloss: T('No primeiro dia da semana') },
+    { text: 'Pero Tomás, uno de los doce, llamado Dídimo', gloss: T('Mas Tomé, um dos doze, chamado Dídimo') },
+    { text: 'sacó dos denarios, y los dio al mesonero', gloss: T('Tirou dois denários e os deu ao hospedeiro.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Interrogativos'),
-      head: [T('Palavra'), T('Tradução'), T('Usa para'), T('Exemplo')],
-      rows: [
-        ['{qué}', T('o quê?'), T('identidade, coisa'), '{¿Qué es esto?}'],
-        ['{quién}', T('quem?'), T('pessoa'), '{¿Quién es?}'],
-        ['{cuál}', T('qual?'), T('escolha'), '{¿Cuál quieres?}'],
-        ['{cuándo}', T('quando?'), T('tempo'), '{¿Cuándo vendrás?}'],
-        ['{dónde}', T('onde?'), T('lugar'), '{¿Dónde moras?}'],
-        ['{cómo}', T('como?'), T('modo'), '{¿Cómo lo harás?}'],
-        ['{por qué}', T('por quê?'), T('causa'), '{¿Por qué lloras?}'],
-        ['{cuánto}', T('quanto?'), T('quantidade'), '{¿Cuánto tiempo?}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — {qué} × {cuál}'),
-      head: [T('Pergunta'), T('Resposta'), T('Tipo')],
-      rows: [
-        ['{¿Qué es Dios?}', T('Deus é espírito'), T('definição (natureza)')],
-        ['{¿Cuál es tu nombre?}', T('Meu nome é João'), T('identidade')],
-        ['{¿Qué libro lees?}', T('O Apocalipse'), T('coisa específica')],
-        ['{¿Cuál libro lees?}', T('João, ou Romanos?'), T('escolha')],
-      ],
-    },
+    { caption: T('Números que pedem atenção'), head: [T('Número'), T('Escrita')], rows: [['11, 12, 13, 14, 15', 'once, doce, trece, catorce, quince'], ['16, 17, 18, 19', 'dieciséis, diecisiete, dieciocho, diecinueve'], ['20, 30, 40, 50', 'veinte, treinta, cuarenta, cincuenta'], ['60, 70, 80, 90', 'sesenta, setenta, ochenta, noventa'], ['500, 700, 900', 'quinientos, setecientos, novecientos']] },
+    { caption: T('Os ordinais'), head: [T('Número'), 'Ordinal', T('Número'), 'Ordinal'], rows: [['1', 'primero', '6', 'sexto'], ['2', 'segundo', '7', 'séptimo'], ['3', 'tercero', '8', 'octavo'], ['4', 'cuarto', '9', 'noveno'], ['5', 'quinto', '10', 'décimo']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Como se escreve «300 ovelhas»?'), options: [T('trescientos ovejas'), T('trescientas ovejas'), T('tres cien ovejas')], answer: 1, explanation: T('As centenas concordam com o nome, e {oveja} é feminino.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escreva por extenso o número 16. «___ años».'), answer: 'dieciséis', hint: T('Uma palavra só, com acento.'), explanation: T('De 16 a 29 os números se escrevem juntos. Este termina em {-s} com força no final, por isso leva acento.') },
+    { kind: 'choose', prompt: T('Qual expressão está certa?'), options: [T('el tercero día'), T('el tercer día'), T('el tres día')], answer: 1, explanation: T('{tercero} perde o {-o} antes de nome masculino singular.') },
+    { kind: 'match', prompt: T('Ligue o cardinal ao ordinal.'), pairs: [{ a: 'cinco', b: 'quinto' }, { a: 'seis', b: 'sexto' }, { a: 'siete', b: 'séptimo' }, { a: 'ocho', b: 'octavo' }], answer: [0, 1, 2, 3], explanation: T('O ordinal diz o lugar na fila; o cardinal, a quantidade.') },
   ],
 };

@@ -2,81 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 2,
-  title: T('Substantivos e plural'),
-  subtitle: T('ο άνθρωπος — οι άνθρωποι'),
-  section: T('O nome'),
-  body: C(`O substantivo grego conserva gênero, mas perdeu a declinação antigua: nominativo e acusativo terminam igual. O plural depende sobretudo da-terminal.
+  title: T('O artigo e os três gêneros'),
+  subtitle: T('ο λόγος, η αγάπη, το φως'),
+  section: T('O nome e o artigo'),
+  bibleRef: ['1JN.4.8'],
+  body: C(`Todo nome grego tem gênero: masculino, feminino ou neutro. O artigo «o, a» muda com ele: {ο} (o), {η} (i), {το} (to).
 
-Masculinos em -ος formam normalmente -οι: άνθρωπος → άνθρωποι. Femininos terminados em -α, -η ou -η/-ια formam -ες: γυναίκα → γυναίκες, ώρα → ώρες. Neutros em -ί, -ος, -ός, -υς e algunsemas consonant hace -ια: παιδί → παιδιά, βιβλίο → βιβλία.
+## Masculino: ο
 
-Há exceções: το δίχτυ → τα δίχτυα, το χρώμα → τα χρώματα, το μέρος → τα μέρη. El artículo siempre acompaña.
+{ο λόγος} (o lóghos) «a palavra», {ο πατέρας} (o patéras) «o pai», {ο μαθητής} (o mathitís) «o discípulo». O nome costuma terminar em {-ος}, {-ας} ou {-ης}.
 
-El vocativo es formal y aparece sobre todo en textos literarios o religiosos: Κύριε, Πατέρ. En el uso cotidiano se usa el nominativo: Θεός μου. La oposición con el vocativo antiguo es clara: Κύριος, el nomina; κύριος, el vocativo antiguo; Κύριε, el vocativo moderno y también una forma litúrgica conservada.`),
+## Feminino: η
+
+{η γυναίκα} (i yinéka) «a mulher», {η αγάπη} (i aghápi) «o amor». Costuma terminar em {-α} ou {-η}.
+
+## Neutro: το
+
+{το βιβλίο} (to vivlío) «o livro», {το παιδί} (to pedhí) «a criança», {το όνομα} (to ónoma) «o nome». Costuma terminar em {-ο}, {-ι} ou {-μα}.
+
+O gênero é da palavra, não da coisa: «criança» é neutro, e «amor», masculino em português, é feminino em grego.
+
+## Nomes de pessoas
+
+O grego põe artigo antes do nome próprio: {ο Πέτρος} (o pétros) «Pedro», {η Μαρία} (i maría) «Maria», {ο Θεός} (o theós) «Deus».
+
+## Uma frase inteira
+
+{είναι} (íne) quer dizer «é»: {Ο Πέτρος είναι μαθητής} «Pedro é discípulo».`),
   vocab: [
-    V('άνθρωπος', 'άνθρωπος', 'homem; pessoa'),
-    V('άνθρωποι', 'άνθρωπος', 'homens; pessoas'),
-    V('γυναίκα', 'γυναίκα', 'mulher'),
-    V('γυναίκες', 'γυναίκα', 'mulheres'),
-    V('παιδί', 'παιδί', 'criança'),
-    V('παιδιά', 'παιδί', 'crianças'),
-    V('βιβλίο', 'βιβλίο', 'livro'),
-    V('βιβλία', 'βιβλίο', 'livros'),
-    V('ζωή', 'ζωή', 'vida'),
-    V('θάνατος', 'θάνατος', 'morte'),
-    V('μητέρα', 'μητέρα', 'mãe'),
-    V('ώρα', 'ώρα', 'hora'),
-    V('Κύριε', 'Κύριος', 'Senhor (vocativo)'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Plural de το βιβλίο'),
-    answer: 'τα βιβλία',
-    hint: T('Artigo neutro plural + -ια'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual é o plural de η γυναίκα?'),
-      options: [T('οι γυναίκα'), T('οι γυναίκες'), T('τα γυναίκες'), T('οι γυναίκια')],
-      answer: 1,
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete: ο άνθρωπος — ___ άνθρωποι'),
-      answer: 'οι',
-      hint: T('Artículo masculino plural'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Como aparece normalmente ο Κύριος ao dirigir-se a alguém?'),
-      options: [T('κύριος'), T('Κύριε'), T('Κύριον'), T('Κυρίων')],
-      answer: 1,
-    },
+    V('πατέρας', 'πατέρας', 'pai (patéras)'),
+    V('μητέρα', 'μητέρα', 'mãe (mitéra)'),
+    V('γυναίκα', 'γυναίκα', 'mulher (yinéka)'),
+    V('άνθρωπος', 'άνθρωπος', 'ser humano, homem (ánthropos)'),
+    V('μαθητής', 'μαθητής', 'discípulo, aluno (mathitís)'),
+    V('αγάπη', 'αγάπη', 'amor (aghápi)'),
+    V('παιδί', 'παιδί', 'criança (pedhí)'),
+    V('όνομα', 'όνομα', 'nome (ónoma)'),
+    V('ζωή', 'ζωή', 'vida (zoí)'),
+    V('είναι', 'είμαι', 'é (íne)'),
   ],
   rules: [
-    { n: '§1', text: T('Nominativo e acusativo são idênticos no substantivo.') },
-    { n: '§2', text: T('O plural deve ser aprendido com o artigo correspondente.') },
+    { n: '1', text: T('Masculino {ο}, feminino {η}, neutro {το}.') },
+    { n: '2', text: T('O final do nome dá uma boa pista do gênero: {-ος}, {-ας}, {-ης}; {-α}, {-η}; {-ο}, {-ι}, {-μα}.') },
+    { n: '3', text: T('Nome próprio leva artigo: {ο Πέτρος}, {η Μαρία}.') },
   ],
   notes: [
-    {
-      label: T('Atenção'),
-      text: T('A terminação não basta para decidir o gênero: τα λεφτά, τα παντελόνια e τα παγωτά.'),
-    },
+    { label: T('Pistas que enganam'), text: T('{το φως} é neutro, embora termine em {-ς}. {η οδός} (i odhós) «a rua» é feminino, embora termine em {-ος}. Por isso convém guardar o nome junto com o artigo.') },
   ],
   examples: [
-    { text: 'η μητέρα μου', gloss: T('minha mãe') },
-    { text: 'τα παιδιά παίζουν', gloss: T('as crianças brincam') },
+    { text: 'Ο Θεός είναι αγάπη.', translit: 'o theós íne aghápi', gloss: T('Deus é amor.') },
+    { text: 'ὁ θεὸς ἀγάπη ἐστίν', translit: 'o theós aghápi estín', gloss: T('Grego antigo: Deus é amor.') },
+    { text: 'Η Μαρία είναι η μητέρα.', translit: 'i maría íne i mitéra', gloss: T('Maria é a mãe.') },
   ],
   tables: [
-    {
-      caption: T('Plurais usuais'),
-      head: ['Tipo', 'Singular', 'Plural'],
-      rows: [
-        ['masc. -ος', 'ο άνθρωπος', 'οι άνθρωποι'],
-        ['fem. -α', 'η γυναίκα', 'οι γυναίκες'],
-        ['neut. -ί', 'το παιδί', 'τα παιδιά'],
-        ['neut. -ο', 'το βιβλίο', 'τα βιβλία'],
-      ],
-    },
+    { caption: T('Artigo e final do nome'), head: [T('Gênero'), T('Artigo'), T('Exemplos')], rows: [[T('masculino'), 'ο', 'λόγος, πατέρας, μαθητής'], [T('feminino'), 'η', 'γυναίκα, αγάπη'], [T('neutro'), 'το', 'βιβλίο, παιδί, όνομα']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Que artigo vai com {παιδί}?'), options: [T('ο'), T('η'), T('το')], answer: 2, explanation: T('Nome em {-ι} é neutro: {το παιδί}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Ponha o artigo: «___ γυναίκα» («a mulher»).'), answer: 'η', hint: T('Nome feminino em {-α}.'), explanation: T('O artigo feminino é {η}, lido i.') },
+    { kind: 'choose', prompt: T('Como se diz «Pedro é discípulo»?'), options: [T('Πέτρος είναι ο μαθητής.'), T('Η Πέτρος είναι μαθητής.'), T('Ο Πέτρος είναι μαθητής.')], answer: 2, explanation: T('O nome de homem leva {ο}, e «discípulo» fica sem artigo porque só diz o que ele é.') },
+    { kind: 'match', prompt: T('Ligue o nome ao gênero.'), pairs: [{ a: 'πατέρας', b: T('masculino') }, { a: 'αγάπη', b: T('feminino') }, { a: 'βιβλίο', b: T('neutro') }], answer: [0, 1, 2], explanation: T('{-ας} é final masculino, {-η} feminino e {-ο} neutro.') },
   ],
 };

@@ -2,152 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 16,
-  section: T('O nome'),
-  title: T('Singular, plural e os restos do dual'),
-  subtitle: T('οι άνθρωποι — δυο άνθρωποι — ανθρώπων'),
-  body: C(`## O plural regular são três finais
+  title: T('Verbos em -μαι e a passiva'),
+  subtitle: T('έρχομαι, φοβάμαι, γεννήθηκε'),
+  section: T('O verbo'),
+  bibleRef: ['LUK.15.24'],
+  body: C(`Muitos verbos gregos têm outro jogo de finais, em {-μαι}. Uns são assim por natureza; outros são a passiva de um verbo comum.
 
-O grego faz o plural por terminação, e há três finais para três gêneros. O masculino acrescenta {-οι} ou {-ους}: {ο άνθρωπος} dá {οι άνθρωποι}, {ο λέων} dá {οι λέοντες}. O feminino acrescenta {-ες}: {η γυναίκα} dá {οι γυναίκες}. O neutro acrescenta {-ια}: {το παιδί} dá {τα παιδιά}. Três finais, três gêneros, e a concordância do artigo segue junto: {οι}, {οι}, {τα}.
+## Dois modelos
 
-O neutro não acrescenta nada: substitui o final inteiro. {το παιδί} não fica {το παιδί-ο}, vira {τα παιδιά}. E o verbo tem de mudar de pessoa junto, porque o número mudou: «a criança dorme» é {το παιδί κοιμάται}, «as crianças dormem» é {τα παιδιά κοιμούνται}. O mesmo vale para o adjetivo, que no neutro plural perde o gênero: {τα παιδιά καλά}, e não «{καλές}».
+{έρχομαι} «venho», {έρχεσαι}, {έρχεται}, {ερχόμαστε}, {έρχεστε}, {έρχονται}.
 
-## O genitivo do plural é um fossil
+{φοβάμαι} «tenho medo», {φοβάσαι}, {φοβάται}, {φοβόμαστε}, {φοβάστε}, {φοβούνται}. Assim vão {κοιμάμαι} «durmo» e {θυμάμαι} «lembro».
 
-**Todo genitivo plural grego termina em {-ων}**, sem exceção: {ανθρώπων}, {γυναικών}, {παιδιών}, {φίλων}. É o único resto vivo da {-ων} que o grego antigo tinha em todas as declinações, e sobreviveu porque é a forma que o grego usa para contar, como se vê na lição sobre o numeral.
+## A passiva
 
-O mesmo {-ων} aparece em {δύο ανθρώπων}, e é por isso que se diz «de duas pessoas» e não «duas pessoas». O genitivo faz as duas coisas: indica número e indica parte de um todo.
+De {γράφω} vem {γράφομαι}: {Το γράμμα γράφεται} «a carta é escrita». Quem faz a ação vem com {από}: {από τον Παύλο} «por Paulo».
 
-## O dual ainda tem lugar
+## O passado em -θηκα
 
-O grego antigo tinha três números. O português guardou dois. O grego moderno perdeu o dual como categoria morfológica, mas o guarda como vaga no sistema de contagem: {δυο άνθρωποι} conta exatamente duas pessoas, e é diferente de {πολλοί άνθρωποι}, que conta muitas.
+{φοβήθηκα} «tive medo», {κοιμήθηκα} «dormi», {γεννήθηκα} «nasci», {χάθηκα} «perdi-me», {βρέθηκα} «fui encontrado». Os finais são os do passado comum: {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}. Alguns verbos trazem {-τηκα}: {γράφτηκε} «foi escrito». {έρχομαι} é exceção, com {ήρθα}.
 
-Quando o dual reaparece em formas fixas, aparece como {-ες} no vocativo, não no plural: {πατέρες}, {υἱές μου}. É a forma de se dirigir a um grupo de pais ou de filhos, e é a que a Bíblia usa quando se fala a um povo. O vocativo neutro é o único que não mudou: {παιδί}, {φίλε}.
+## Uns aos outros
 
-## O que a Bíblia mostra
-
-> Κύριε, σῶσον τὸν λαόν σου καὶ εὐλόγησον τὴν κληρονομίαν σου, καὶ ἐλέησον αὐτοὺς καθὼς ἤλαφθεν ἐν τοῖς θρόνοις σου.
-
-As formas de vocativo de {πατέρες} reaparecem em {εὐλόγησον} e {ἐλέησον}: são imperativos de segunda pessoa do singular, com o mesmo final do vocativo. Quem sabe o vocativo reconhece o imperativo no texto bíblico, e quem só sabe o indicativo lê essas duas palavras como uma coisa só.`),
+No plural, a forma pode ser recíproca: {αγαπιούνται} «eles se amam».`),
   vocab: [
-    V('ο άνθρωπος', 'ο άνθρωπος', 'o homem, a pessoa'),
-    V('οι άνθρωποι', 'ο άνθρωπος', 'as pessoas'),
-    V('η γυναίκα', 'η γυναίκα', 'a mulher'),
-    V('οι γυναίκες', 'η γυναίκα', 'as mulheres'),
-    V('το παιδί', 'το παιδί', 'a criança'),
-    V('τα παιδιά', 'το παιδί', 'as crianças'),
-    V('ο λέων', 'ο λέων', 'o leão'),
-    V('οι λέοντες', 'ο λέων', 'os leões'),
-    V('το σπίτι', 'το σπίτι', 'a casa'),
-    V('το βιβλίο', 'το βιβλίο', 'o livro'),
-    V('τα βιβλία', 'το βιβλίο', 'os livros'),
-    V('ανθρώπων', 'άνθρωπος', 'de pessoas (genitivo)'),
-    V('γυναικών', 'γυναίκα', 'de mulheres (genitivo)'),
-    V('παιδιών', 'παιδί', 'de crianças (genitivo)'),
-    V('φίλων', 'φίλος', 'de amigos (genitivo)'),
-    V('πατέρες', 'πατέρας', 'pais (vocativo)'),
-    V('δύο ανθρώπων', 'δύο', 'de duas pessoas'),
+    V('φοβάμαι', 'φοβάμαι', 'ter medo'),
+    V('κοιμάμαι', 'κοιμάμαι', 'dormir'),
+    V('θυμάμαι', 'θυμάμαι', 'lembrar'),
+    V('κάθομαι', 'κάθομαι', 'sentar-se, estar sentado'),
+    V('σηκώνομαι', 'σηκώνομαι', 'levantar-se'),
+    V('γεννιέμαι', 'γεννιέμαι', 'nascer'),
+    V('χάνομαι', 'χάνομαι', 'perder-se'),
+    V('βρίσκομαι', 'βρίσκομαι', 'encontrar-se, estar'),
+    V('από', 'από', 'de, por'),
+    V('Βηθλεέμ', 'Βηθλεέμ', 'Belém'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T('O plural regular é -οι/-ους no masculino, -ες no feminino e -ια no neutro.'),
-    },
-    { n: '§2', text: T('O genitivo do plural é sempre -ων: ανθρώπων, γυναικών, παιδιών.') },
-    { n: '§3', text: T('O neutro plural troca o artigo por τα e o verbo pelo plural.') },
-    {
-      n: '§4',
-      text: T('O dual sobrevive como vaga de contagem: δυο άνθρωποι são exatamente dois.'),
-    },
-    { n: '§5', text: T('O vocativo em -ες endereça-se a um grupo, não um objeto: πατέρες.') },
+    { n: '1', text: T('Presente: {-ομαι}, {-εσαι}, {-εται}, {-όμαστε}, {-εστε}, {-ονται}.') },
+    { n: '2', text: T('Passado: em geral {-θηκα} ou {-τηκα}, com os finais comuns do passado.') },
+    { n: '3', text: T('Quem age na passiva: {από} + acusativo.') },
   ],
   notes: [
-    {
-      label: T('Herança'),
-      text: T(
-        'παιδιών e ανθρώπων têm o mesmo final por herança do genitivo plural antigo. Um substantivo que perdeu a declinação mantém esse único final porque ele ainda é útil: é a forma que o grego usa para contar.',
-      ),
-    },
-    {
-      label: T('Registro'),
-      text: T(
-        'δυο άνθρωποι soa formal e literário na fala de hoje. Fala-se πολλοί άνθρωποι ou δύο άνθρωποι com o numeral; a categoria dual continua na gramática da escola, não na boca.',
-      ),
-    },
+    { label: T('Depois de να e θα'), text: T('Esses verbos trocam {-ηκα} por {-ώ}: {φοβήθηκα}, {να φοβηθώ}; {γεννήθηκε}, {θα γεννηθεί} «nascerá». Os finais são os de {μπορώ}.') },
   ],
   examples: [
-    { text: 'οι άνθρωποι δουλεύουν', gloss: T('as pessoas trabalham') },
-    { text: 'οι γυναίκες μιλούν', gloss: T('as mulheres falam') },
-    { text: 'τα παιδιά τρέχουν', gloss: T('as crianças correm') },
-    { text: 'οι λέοντες τρώγουν', gloss: T('os leões comem') },
-    { text: 'τα βιβλία είναι εδώ', gloss: T('os livros estão aqui') },
-    { text: 'δύο άνθρωποι ήρθαν', gloss: T('vieram duas pessoas') },
-    { text: 'πολλοί άνθρωποι ήρθαν', gloss: T('vieram muitas pessoas') },
-    { text: 'ανθρώπων πολλών', gloss: T('de muitas pessoas') },
+    { text: 'Ο Ιησούς γεννήθηκε στη Βηθλεέμ.', translit: 'o iisús yeníthike sti vithleém', gloss: T('Jesus nasceu em Belém.') },
+    { text: 'ἦν ἀπολωλὼς καὶ εὑρέθη', translit: 'in apololós ke evréthi', gloss: T('Grego antigo: Estava perdido e foi encontrado.') },
+    { text: 'Ο γιος μου χάθηκε και βρέθηκε.', translit: 'o yos mu kháthike ke vréthike', gloss: T('Meu filho se perdeu e foi encontrado.') },
   ],
   tables: [
-    {
-      caption: T('Três números, três artigos'),
-      head: ['Αριθμός', 'Αρσενικόν', 'Θηλυκόν', 'Ουδέτερον'],
-      rows: [
-        ['ένα', 'ο άνθρωπος', 'η γυναίκα', 'το παιδί'],
-        ['δυο', 'δύο άνθρωποι', 'δύο γυναίκες', 'δύο παιδιά'],
-        ['πολλοί', 'οι άνθρωποι', 'οι γυναίκες', 'τα παιδιά'],
-      ],
-    },
-    {
-      caption: T('Genitivo do plural'),
-      head: ['Κλίση', 'Αρσενικόν', 'Θηλυκόν', 'Ουδέτερον'],
-      rows: [
-        ['γενική', 'ανθρώπων', 'γυναικών', 'παιδιών'],
-        ['κλητική', 'άνθρωπε', 'γυναίκα', 'παιδί'],
-      ],
-    },
-    {
-      caption: T('Plurais irregulares'),
-      head: ['Singular', 'Plural'],
-      rows: [
-        ['ο άνθρωπος', 'οι άνθρωποι'],
-        ['η φύση', 'οι φύσεις'],
-        ['το δέντρο', 'τα δέντρα'],
-        ['το νερό', 'τα νερά'],
-        ['ο κανείς', 'οι κανείς'],
-      ],
-    },
+    { caption: T('Presente em -μαι'), head: [T('Pessoa'), 'έρχομαι', 'φοβάμαι'], rows: [['εγώ', 'έρχομαι', 'φοβάμαι'], ['εσύ', 'έρχεσαι', 'φοβάσαι'], [T('ele, ela'), 'έρχεται', 'φοβάται'], ['εμείς', 'ερχόμαστε', 'φοβόμαστε'], ['εσείς', 'έρχεστε', 'φοβάστε'], [T('eles, elas'), 'έρχονται', 'φοβούνται']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual é o plural de «το παιδί»?'),
-    options: [T('τα παιδιά'), T('οι παιδιά'), T('τα παίδια'), T('το παιδί')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('«Os discípulos têm medo» é:'), options: [T('Οι μαθητές φοβάται.'), T('Οι μαθητές φοβούνται.'), T('Οι μαθητές φοβάσαι.')], answer: 1, explanation: T('«Eles» nos verbos como {φοβάμαι} termina em {-ούνται}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('___ παιδιά τρέχουν (artigo neutro plural)'),
-      answer: 'τα',
-      hint: T('O artigo do neutro no plural'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Como se diz «de duas pessoas»?'),
-      options: [T('δύο άνθρωποι'), T('δύο ανθρώπων'), T('δυο ανθρώπων'), T('δύο του ανθρώπου')],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Número de cada forma'),
-      pairs: [
-        { a: 'δυο άνθρωποι', b: T('duplo') },
-        { a: 'πολλοί άνθρωποι', b: T('plural') },
-        { a: 'ο άνθρωπος', b: T('singular') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('___ λέοντες τρώγουν'),
-      answer: 'οι',
-      hint: T('Artigo masculino plural'),
-    },
+    { kind: 'fill', prompt: T('Quem escreveu? «Το γράμμα γράφτηκε ___ τον Παύλο» («por Paulo»).'), answer: 'από', hint: T('A preposição que também significa «de».'), explanation: T('Na passiva, quem age vem depois de {από}, no acusativo.') },
+    { kind: 'choose', prompt: T('Que forma é o passado de {κοιμάμαι}?'), options: [T('κοιμάται'), T('κοιμήθηκα'), T('θα κοιμηθώ')], answer: 1, explanation: T('{-θηκα} marca o passado; {κοιμάται} é presente e {θα κοιμηθώ} é futuro.') },
+    { kind: 'match', prompt: T('Ligue o presente ao passado.'), pairs: [{ a: 'έρχομαι', b: 'ήρθα' }, { a: 'φοβάμαι', b: 'φοβήθηκα' }, { a: 'χάνομαι', b: 'χάθηκα' }, { a: 'βρίσκομαι', b: 'βρέθηκα' }], answer: [0, 1, 2, 3], explanation: T('Três seguem {-θηκα}; {έρχομαι} tem passado próprio.') },
   ],
 };

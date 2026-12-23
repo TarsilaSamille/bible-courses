@@ -2,128 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
-  title: T('O plural dos substantivos'),
-  subtitle: T('-s, -es — e os invariáveis'),
-  section: T('Os substantivos'),
-  body: C(`## As três regras
+  title: T('Os adjetivos'),
+  subtitle: T('el buen pastor, un mandamiento nuevo'),
+  section: T('Adjetivos e advérbios'),
+  bibleRef: ['JHN.10.11', 'JHN.13.34', 'JHN.15.1'],
+  body: C(`O adjetivo diz como é o nome e concorda com ele em gênero e número.
 
-**Vogal + -s**: {libro} → {libros} · {madre} → {madres} · {palabra} → {palabras} · {día} → {días}.
+## A concordância
 
-**Consoante + -es**: {pan} → {panes} · {reloj} → {relojes} · {joven} → {jóvenes} · {árbol} → {árboles}.
+Os terminados em {-o} têm quatro formas: {nuevo}, {nueva}, {nuevos}, {nuevas}. Os em {-e} e muitos em consoante mudam só no plural: {fuerte}, {fuertes}; {fácil}, {fáciles}. Os de lugar em consoante ganham {-a}: {español}, {española}; e também os em {-dor}: {trabajador}, {trabajadora}.
 
-**-z → -ces**: {luz} → {luces} · {vez} → {veces} · {voz} → {voces} · {cruz} → {cruces} · {raíz} → {raíces}.
+## O lugar
 
-## O plural mexe no acento
+O normal é vir depois do nome: {la vid verdadera} «a videira verdadeira». Antes, ele dá uma avaliação ou destaca uma qualidade: {el buen pastor}.
 
-A terminação nova pode mudar a sílaba tônica e o acento precisa ser refeito:
+## Os que encurtam
 
-• {árbol} → {árboles}: perde o acento! A palavra passa a ser grave terminada em consoante, que é a regra natural.
-• {joven} → {jóvenes}: ganha acento! {joven} era aguda terminada em {n}; {jóvenes} é esdrújula, então acento obrigatório.
-• {limón} → {limones}: perde o acento pela mesma razão de {árbol}.
+Antes de um nome masculino singular, {bueno}, {malo}, {primero} e {tercero} perdem o {-o}: {buen día}, {mal día}, {primer día}, {tercer día}. {grande} vira {gran} antes dos dois gêneros: {gran gozo} «grande alegria», {gran voz} «grande voz».
 
-## Invariáveis
+## O lugar muda o sentido
 
-Substantivos terminados em {-s} com última sílaba **átona** não recebem marca de plural:
-
-• {el lunes} → {los lunes} «as segundas»
-• {el martes} → {los martes}
-• {el análisis} → {los análisis}
-• {la crisis} → {las crisis} · {la tesis} → {las tesis}
-
-Já os dias de semana em {-es} são irregulares: {el lunes} mas {los martes}, {los miércoles}, {los viernes}, {los sábados}, {los domingos} — marca apenas no artigo.
-
-## Corpo humano
-
-O corpo tem plurais irregulares: {el pie} → {los pies} · {la mano} → {las manos} · {el diente} → {los dientes} · {la mano}.`),
+{un hombre pobre} não tem dinheiro; {un pobre hombre} é digno de pena. {un hombre grande} é alto; {un gran hombre} é notável.`),
   vocab: [
-    V('libros', 'libro', 'livros (+s)'),
-    V('luces', 'luz', 'luzes (z→c!)'),
-    V('árboles', 'árbol', 'árvores (perde acento!)'),
-    V('los lunes', 'lunes', 'segundas (invariável!)'),
-    V('los pies', 'pie', 'os pés'),
-    V('jóvenes', 'joven', 'jovens (ganha acento!)'),
-    V('las palabras', 'palabra', 'as palavras (Jo 1:1)'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete: "luz → ___" (luzes)'),
-    answer: 'luces',
-    hint: T('z vira c + es.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Plural de "árbol": ___ (sem acento!)'),
-      answer: 'árboles',
-      hint: T('Regra §2: o plural reposiciona o acento.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual substantivo é invariável?'),
-      options: [
-        T('{el lunes} → {los lunes}'),
-        T('{el libro} → {los libros}'),
-        T('{la luz} → {las luces}'),
-        T('{la mano} → {las manos}'),
-      ],
-      answer: 0,
-      hint: T('Termina em -s com última sílaba átona.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Escreva o plural de "pie": los ___ (os pés)'),
-      answer: 'pies',
-      hint: T('Plural irregular do corpo.'),
-    },
+    V('nuevo', 'nuevo', 'novo'),
+    V('fuerte', 'fuerte', 'forte'),
+    V('fácil', 'fácil', 'fácil'),
+    V('verdadero', 'verdadero', 'verdadeiro'),
+    V('grande', 'grande', 'grande'),
+    V('malo', 'malo', 'mau'),
+    V('pobre', 'pobre', 'pobre'),
+    V('mandamiento', 'mandamiento', 'mandamento'),
+    V('gozo', 'gozo', 'alegria'),
+    V('vid', 'vid', 'videira'),
   ],
   rules: [
-    { n: '1', text: T('Vogal + -s; consoante + -es; -z vira -ces.') },
-    {
-      n: '2',
-      text: T(
-        'O plural pode roubar ou dar acento: árbol → arboles (perde!), joven → jóvenes (ganha!).',
-      ),
-    },
-    {
-      n: '3',
-      text: T('Substantivos em -s com última sílaba átona são invariáveis: los lunes, las crisis.'),
-    },
+    { n: '1', text: T('O adjetivo concorda com o nome: {vida nueva}, {cielos nuevos}.') },
+    { n: '2', text: T('{buen}, {mal}, {primer}, {tercer} antes de masculino singular.') },
+    { n: '3', text: T('{gran} antes de nome singular, masculino ou feminino.') },
   ],
   notes: [
-    {
-      label: T('Agrupamento do plural'),
-      text: T(
-        'Os plurais segue três famílias: -{es} para os que terminam em consoante ({ciudades}), -{es} após {-z} ({cielo} → {cielos}, o {z} vira {ce}) e {-s} no resto. Com {-ón} a regra muda de novo: {cansión} → {cansiones}.',
-      ),
-    },
+    { label: T('santo e san'), text: T('Antes de nome próprio masculino se usa {san}: {san Juan}, {san Pablo}. Antes de {To-} e {Do-} fica inteiro: {santo Tomás}, {santo Domingo}.') },
   ],
   examples: [
-    { text: '{libros}', gloss: T('Livros.') },
-    { text: '{luces}', gloss: T('Luzes (z→c!).') },
-    { text: '{los pies}', gloss: T('Os pés.') },
-    { text: '{los árboles}', gloss: T('As árvores (o acento desapareceu!).') },
+    { text: 'Yo soy la vid verdadera', gloss: T('Eu sou a videira verdadeira.') },
+    { text: 'Un mandamiento nuevo os doy', gloss: T('Um novo mandamento vos dou.') },
+    { text: 'el buen pastor su vida da por las ovejas', gloss: T('O bom pastor dá a sua vida pelas ovelhas.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Plurais regulares'),
-      head: [T('Termina em'), T('Plural'), T('Exemplo')],
-      rows: [
-        ['vogal', '+ -s', '{libros}'],
-        ['consoante', '+ -es', '{panes}'],
-        ['-z', '-ces', '{luces}'],
-        ['-s átono', T('invariável!'), '{los lunes}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Plurais irregulares'),
-      head: [T('Singular'), T('Plural'), T('Nota')],
-      rows: [
-        ['{el pie}', '{los pies}', T('pé')],
-        ['{la mano}', '{las manos}', T('mão')],
-        ['{el diente}', '{los dientes}', T('dente')],
-        ['{el lunes}', '{los lunes}', T('-s átono: só o artigo muda')],
-        ['{el árbol}', '{los árboles}', T('perde o acento')],
-      ],
-    },
+    { caption: T('Formas do adjetivo'), head: [T('Masculino'), T('Feminino'), 'Plural'], rows: [['nuevo', 'nueva', 'nuevos, nuevas'], ['fuerte', 'fuerte', 'fuertes'], ['fácil', 'fácil', 'fáciles'], ['español', 'española', 'españoles, españolas']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual expressão está certa?'), options: [T('un bueno pastor'), T('un buen pastor'), T('un buena pastor')], answer: 1, explanation: T('Antes de nome masculino singular, {bueno} encurta para {buen}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com {grande}: «una ___ voz» («uma grande voz»).'), answer: 'gran', hint: T('Forma curta, antes do nome.'), explanation: T('{grande} encurta para {gran} antes de nome singular, também no feminino.') },
+    { kind: 'choose', prompt: T('{un pobre hombre} é um homem:'), options: [T('sem dinheiro'), T('digno de pena'), T('que pede esmola')], answer: 1, explanation: T('Antes do nome, {pobre} mostra o que sente quem fala. Depois do nome, fala de dinheiro.') },
+    { kind: 'match', prompt: T('Ligue o masculino ao feminino.'), pairs: [{ a: 'nuevo', b: 'nueva' }, { a: 'español', b: 'española' }, { a: 'trabajador', b: 'trabajadora' }, { a: 'fuerte', b: 'fuerte' }], answer: [0, 1, 2, 3], explanation: T('{-e} serve aos dois gêneros; {-o} vira {-a}; {español} e {trabajador} acrescentam {-a}.') },
   ],
 };

@@ -2,155 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 15,
-  section: T('The noun'),
-  title: T('The noun and its three genders'),
-  subtitle: T('το παιδί — η γυναίκα — ο άνθρωπος'),
-  body: C(`## The neuter that English does not have
+  title: T('The perfect: έχω γράψει'),
+  subtitle: T('έχω δει, είχα γράψει'),
+  section: T('The verb'),
+  bibleRef: ['JHN.20.25'],
+  body: C(`With {έχω} and a fixed form in {-ει} Greek says "I have written": {έχω γράψει}.
 
-Modern Greek has three genders and English has two. The third one is the neuter, and it shows up precisely in the word English inflects without noticing: {το παιδί} is neuter in Greek, and the child is "the child" in English. English has no form for that neuter, and that is why the Greek article needs three series instead of two.
+## The fixed form
 
-A quick symptom: when a thing is small, young or made to be used, it is almost always neuter. {το σπίτι}, {το παιδί}, {το φεγγάρι}. That is not a rule, it is statistics, and the statistics are enough to guess.
+It is the "he" form that follows {να}: {να γράψει}, {έχω γράψει}; {να δει}, {έχω δει} "I have seen"; {να πει}, {έχω πει}; {να έρθει}, {έχω έρθει}. It does not change. What changes is {έχω}: {έχουμε γράψει} "we have written".
 
-## Gender is the etymology in plain sight
+## When to use it
 
-Greek gender is not a coin toss. It is the old ending of the word, and the inflection lost almost everything but kept that mark. Ancient Greek pluralised {λόγος} as {λόγοι} and {παιδίον} as {παιδία}; modern Greek froze {-ος} on the masculine and {-ο} on the neuter. Recognise the ending and you recognise the gender without memorising anything.
+When the past action matters now, or as an experience: {Έχεις διαβάσει το βιβλίο;} "Have you read the book?", {Δεν έχω πάει στην Ελλάδα} "I have not been to Greece".
 
-That changes how you memorise. {ο άνθρωπος} is not "a masculine noun": it is "a noun in -ος", and the two sentences say the same thing.
+## When not to use it
 
-## What the ending gives and what it does not
+To tell what happened at a given moment, Greek prefers the aorist: {Χθες είδα τον Πέτρο} "yesterday I saw Peter".
 
-The regular endings are strong. In {-μα} almost only neuter falls: {το πρόβλημα}, {το σύμπτωμα}, {το νόμισμα}. They name results or actions, and results are neuter. In {-ση} only feminine falls: {η τιμή}, {η οικογένεια}. In {-τής} only masculine falls, and it is almost always an agent: {ο καθηγητής}, {ο στρατιώτης}.
+## I had written
 
-What does not give anything is lexical etymology. {ο ήλιος} is masculine and {το φεγγάρι} is neuter, and no ending says why. {ο λέων} is masculine with no trace of any rule. These are two or three words to learn, not two or three rules to find.
-
-## Where this shows up in Scripture
-
-> Καὶ ἐκ τοῦ πληρώματος αὐτοῦ ἐπληρώθημεν πάντες, καὶ χάριν ἀντὶ χάριτος ἔλαβον.
-
-In that sentence {πλήρωμα} is neuter and {λόγος}, in the sentence before it, is masculine. Greek tells the two apart without effort, because it carries the gender on every word. A translator into English has to pick one English word for each and loses the contrast: {πλήρωμα} becomes "fulness", an abstract noun that in English no longer carries a gender at all.`),
+{είχα} in place of {έχω} takes the action further back: {είχα γράψει} "I had written". With {θα}, {θα έχω γράψει} is "I will have written".`),
   vocab: [
-    V('το παιδί', 'το παιδί', 'the child'),
-    V('η γυναίκα', 'η γυναίκα', 'the woman'),
-    V('ο άνθρωπος', 'ο άνθρωπος', 'the man, the person'),
-    V('λόγος', 'λόγος', 'the word'),
-    V('το σπίτι', 'το σπίτι', 'the house'),
-    V('το πρόβλημα', 'το πρόβλημα', 'the problem'),
-    V('το σύμπτωμα', 'το σύμπτωμα', 'the symptom'),
-    V('το νόμισμα', 'το νόμισμα', 'the coin'),
-    V('η τιμή', 'η τιμή', 'the honour'),
-    V('η οικογένεια', 'η οικογένεια', 'the family'),
-    V('πλήρωμα', 'πλήρωμα', 'the fulness'),
-    V('ο καθηγητής', 'ο καθηγητής', 'the teacher'),
-    V('ο στρατιώτης', 'ο στρατιώτης', 'the soldier'),
-    V('ο λέων', 'ο λέων', 'the lion'),
-    V('ο ήλιος', 'ο ήλιος', 'the sun'),
-    V('το φεγγάρι', 'το φεγγάρι', 'the moon'),
+    V('Ελλάδα', 'Ελλάδα', 'Greece'),
+    V('ήδη', 'ήδη', 'already'),
+    V('ακόμα', 'ακόμα', 'still, yet'),
+    V('ποτέ', 'ποτέ', 'never; ever'),
+    V('φορά', 'φορά', 'time, occasion'),
+    V('τελειώνω', 'τελειώνω', 'to finish'),
+    V('χάνω', 'χάνω', 'to lose'),
+    V('αλλάζω', 'αλλάζω', 'to change'),
+    V('φεύγω', 'φεύγω', 'to leave'),
+    V('δει', 'βλέπω', 'seen, with έχω'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'The article gives the gender away: το παιδί is neuter, and English forces you to say "the child".',
-      ),
-    },
-    {
-      n: '§2',
-      text: T('The ending gives the gender: -ος masculine, -η/-α feminine, -ι/-ο neuter.'),
-    },
-    { n: '§3', text: T('-μα is neuter only; -ση is feminine only; -τής is masculine only.') },
-    {
-      n: '§4',
-      text: T(
-        'Learn the noun with its article, never alone: the article is what carries the gender.',
-      ),
-    },
+    { n: '1', text: T('Perfect: {έχω} + form in {-ει}: {έχω γράψει}, {έχεις γράψει}, {έχει γράψει}.') },
+    { n: '2', text: T('Only {έχω} changes; the form in {-ει} is fixed.') },
+    { n: '3', text: T('With a stated time, aorist: {χθες έγραψα}.') },
   ],
   notes: [
-    {
-      label: T('Source'),
-      text: T(
-        'The Greek of the biblical quotations is printed with polytonic accents, as in the critical edition; the rest of the lesson uses modern Greek with a single accent.',
-      ),
-    },
-    {
-      label: T('Careful'),
-      text: T(
-        'ο ήλιος and το φεγγάρι obey no rule of ending. No word does, and knowing which words are the exceptions is worth more than looking for a rule that does not exist.',
-      ),
-    },
+    { label: T('The ancient perfect'), text: T('New Testament Greek made the perfect in a single word, sometimes repeating the first consonant: {γέγραπται} "it is written", from the same {γράφω}. Those forms went out of use, and {έχω} took their place.') },
   ],
   examples: [
-    { text: 'το παιδί κοιμάται', gloss: T('the child sleeps') },
-    { text: 'η γυναίκα μιλάει', gloss: T('the woman speaks') },
-    { text: 'ο άνθρωπος δουλεύει', gloss: T('the man works') },
-    { text: 'το σπίτι είναι μικρό', gloss: T('the house is small') },
-    { text: 'το πρόβλημα είναι μεγάλο', gloss: T('the problem is big') },
-    { text: 'η οικογένεια είναι εδώ', gloss: T('the family is here') },
-    { text: 'ο καθηγητής έρχεται', gloss: T('the teacher comes') },
-    { text: 'το φεγγάρι είναι πιο καλή', gloss: T('the moon is more beautiful') },
+    { text: 'ἑωράκαμεν τὸν κύριον', translit: 'eorákamen ton kírion', gloss: T('Ancient Greek: We have seen the Lord.') },
+    { text: 'Έχουμε δει τον Κύριο.', translit: 'ékhume dhi ton kírio', gloss: T('The same in today\'s Greek: We have seen the Lord.') },
+    { text: 'Όταν ήρθε η Μαρία, ο Πέτρος είχε φύγει.', translit: 'ótan írthe i maría, o pétros íkhe fíyi', gloss: T('When Mary came, Peter had left.') },
   ],
   tables: [
-    {
-      caption: T('The three genders with the article'),
-      head: ['Αρσενικόν', 'Θηλυκόν', 'Ουδέτερον'],
-      rows: [
-        ['ο άνθρωπος', 'η γυναίκα', 'το παιδί'],
-        ['ο λέων', 'η τιμή', 'το πρόβλημα'],
-        ['ο ήλιος', 'η οικογένεια', 'το φεγγάρι'],
-      ],
-    },
-    {
-      caption: T('The ending that gives the gender away'),
-      head: ['Αρσενικόν', 'Θηλυκόν', 'Ουδέτερον'],
-      rows: [
-        ['-τής', '-ση', '-μα'],
-        ['ο καθηγητής', 'η τιμή', 'το πρόβλημα'],
-        ['ο στρατιώτης', 'η δουλειά', 'το σύμπτωμα'],
-      ],
-    },
-    {
-      caption: T('Gender by number'),
-      head: ['Αριθμός', 'Αρσενικόν', 'Θηλυκόν', 'Ουδέτερον'],
-      rows: [
-        ['ένα', 'ο άνθρωπος', 'η γυναίκα', 'το παιδί'],
-        ['πολλοί', 'οι άνθρωποι', 'οι γυναίκες', 'τα παιδιά'],
-      ],
-    },
+    { caption: T('Three tenses with έχω'), head: [T('Form'), T('Example'), T('Meaning')], rows: [['έχω + -ει', 'έχω διαβάσει', T('I have read')], ['είχα + -ει', 'είχα διαβάσει', T('I had read')], ['θα έχω + -ει', 'θα έχω διαβάσει', T('I will have read')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which of these is neuter?'),
-    options: [T('το παιδί'), T('ο άνθρωπος'), T('η γυναίκα'), T('ο ήλιος')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('"We have eaten" is:'), options: [T('Έχουμε φάει.'), T('Έχουμε φάμε.'), T('Έχω φάμε.')], answer: 0, explanation: T('Only {έχω} shows the person; {φάει} stays fixed.') },
   exercises: [
-    { kind: 'fill', prompt: T('___ παιδί κοιμάται'), answer: 'το', hint: T('Neuter article') },
-    {
-      kind: 'choose',
-      prompt: T('Which ending appears only in the feminine?'),
-      options: [T('-τής'), T('-ση'), T('-μα'), T('-ος')],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Gender of each noun'),
-      pairs: [
-        { a: 'ο καθηγητής', b: T('masculine') },
-        { a: 'η οικογένεια', b: T('feminine') },
-        { a: 'το πρόβλημα', b: T('neuter') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('In "το πρόβλημα", what does the article tell you?'),
-      options: [
-        T('that it is masculine'),
-        T('that it is feminine'),
-        T('that it is neuter'),
-        T('that it is indefinite'),
-      ],
-      answer: 2,
-    },
+    { kind: 'fill', prompt: T('Put {γράφω} in the fixed form in {-ει}: "Έχω ___ το γράμμα" ("I have written the letter").'), answer: 'γράψει', hint: T('The "he" form after {να}.'), explanation: T('{να γράψει} gives {έχω γράψει}.') },
+    { kind: 'choose', prompt: T('With "yesterday", which sentence does Greek use for "I saw Peter"?'), options: [T('Χθες είδα τον Πέτρο.'), T('Χθες έχω δει τον Πέτρο.'), T('Χθες θα δω τον Πέτρο.')], answer: 0, explanation: T('A definite past moment calls for the aorist.') },
+    { kind: 'match', prompt: T('Match the form with its meaning.'), pairs: [{ a: 'έχω πει', b: T('I have said') }, { a: 'είχα πει', b: T('I had said') }, { a: 'θα έχω πει', b: T('I will have said') }, { a: 'θα πω', b: T('I will say') }], answer: [0, 1, 2, 3], explanation: T('{πει} does not change; the tense lies in {έχω}, {είχα} and {θα}.') },
   ],
 };

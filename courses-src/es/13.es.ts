@@ -2,128 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 13,
-  title: T('Los verbos: presente'),
-  subtitle: T('-ar, -er, -ir — tres conjugaciones'),
+  title: T('Verbos que cambian la vocal'),
+  subtitle: T('quiero, puedo, pido'),
   section: T('Los verbos'),
-  body: C(`## Tres conjugaciones
+  bibleRef: ['PHP.4.13', 'MRK.9.23', 'MAT.7.8'],
+  body: C(`En muchos verbos, la vocal anterior al final cambia cuando la fuerza de la voz cae en ella. Las terminaciones siguen siendo regulares.
 
-El infinitivo español termina en {-ar}, {-er} o {-ir}, y de ahí sale todo el paradigma:
+## La e pasa a ie
 
-{-AR}: {hablar} «hablar» — {hablo}, {hablas}, {habla}, {hablamos}, {habláis}, {hablan}.
-{-ER}: {comer} «comer» — {como}, {comes}, {come}, {comemos}, {coméis}, {comen}.
-{-IR}: {vivir} «vivir» — {vivo}, {vives}, {vive}, {vivimos}, {vivís}, {viven}.
+{querer}: {quiero}, {quieres}, {quiere}, {quieren}. Así también {entender}, {pensar}, {perder} y {sentir}.
 
-Solo el presente y el subjuntivo (y el gerundio) cambian la vocal temática; los demás tiempos toman el infinitivo como base.
+## La o pasa a ue
 
-## El verbo {ser} en presente
+{poder}: {puedo}, {puedes}, {puede}, {pueden}. Así también {volver}, {morir}, {dormir} y {encontrar}. En {jugar} es la {u} la que pasa a {ue}: {juego}.
 
-{ser} es irregular: {soy}, {eres}, {es}, {somos}, {seáis}, {son}. {soy} es una forma propia, sin nada regular en ella.
+## La e pasa a i
 
-## El verbo lleva la persona
+Solo en verbos en {-ir}: {pedir}: {pido}, {pides}, {pide}, {piden}. Así también {servir}, {seguir} y {repetir}.
 
-Como el verbo ya lleva la persona, el pronombre sujeto se **omite**: {Hablo} «(yo) hablo» · {Habla Dios} «Dios habla» · {Hablan los discípulos} «los discípulos hablan».
+## Nosotros y vosotros no cambian
 
-## Voseo (solo en el Río de la Plata)
+En {queremos}, {podemos}, {pedimos}, {queréis}, {podéis}, {pedís}, la fuerza cae en el final y la vocal queda como en el infinitivo.
 
-En Argentina y Uruguay el {tú} pasa a {vos}, con el verbo en la segunda persona del plural: {vos hablás}, {vos tenés}, {vos podés}. El acento final es la marca escrita.
+## También en los nombres
 
-## Europeo × americano
-
-En América casi nadie usa {vosotros}: el plural pasa a {ustedes} — «ustedes hablan». La forma {vosotros habláis} sigue existiendo, pero solo en España.
-
-## Nota de leitura
-
-En el texto bíblico el presente expresa también acción habitual ({ama a su prójimo}, Mc 12.30) y acción en curso, no solo «ahora».`),
+Las mismas {ie} y {ue} separan palabras de una familia: {tierra} y terreno, {puerta} y portero. En el verbo ocurre igual: {pierde} y perdemos, {muere} y morimos.`),
   vocab: [
-    V('hablo', 'hablar', 'hablo'),
-    V('hablamos', 'hablar', 'hablamos (¡vocal -á-!)'),
-    V('como', 'comer', 'como'),
-    V('vivo', 'vivir', 'vivo'),
-    V('habláis', 'hablar', 'habláis (¡solo en España!)'),
-    V('soy', 'ser', 'soy (¡irregular!)'),
-    V('aman', 'amar', 'aman (Mc 12.30)'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Completa: «yo ___ (hablar)» (yo hablo)'),
-    answer: 'hablo',
-    hint: T('Primera persona de -ar.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el presente: «nosotros ___ (vivir)»'),
-      answer: 'vivimos',
-      hint: T('El 1.º plural de -ir cambia la vocal a -i-.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En América, el plural de «tú» es casi siempre…'),
-      options: [T('{vosotros}'), T('{ustedes}'), T('{vos}'), T('{ellos}')],
-      answer: 1,
-      hint: T('Regla §5: sección europeo × americano.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la persona con el verbo'),
-      pairs: [
-        { a: T('yo'), b: T('{comen}') },
-        { a: T('tú'), b: T('{comes}') },
-        { a: T('nosotros'), b: T('{comemos}') },
-        { a: T('ellos'), b: T('{hablan}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('querer', 'querer', 'desear'),
+    V('poder', 'poder', 'tener capacidad'),
+    V('entender', 'entender', 'comprender'),
+    V('pensar', 'pensar', 'formar ideas en la mente'),
+    V('volver', 'volver', 'regresar'),
+    V('morir', 'morir', 'dejar de vivir'),
+    V('pedir', 'pedir', 'solicitar'),
+    V('seguir', 'seguir', 'ir detrás de alguien'),
+    V('servir', 'servir', 'estar al servicio de alguien'),
+    V('buscar', 'buscar', 'intentar encontrar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Tres conjugaciones: -ar, -er, -ir; el presente sale del infinitivo cambiando la vocal final.',
-      ),
-    },
-    { n: '2', text: T('El pronombre sujeto se omite porque el verbo ya marca la persona.') },
-    { n: '3', text: T('El presente también marca hábito y acción en curso.') },
-    { n: '4', text: T('Voseo (Argentina/Uruguay): tú hablas → vos hablás, con acento final.') },
-    { n: '5', text: T('Fuera de España, el plural de «tú» es casi siempre ustedes.') },
+    { n: '1', text: T('{e} → {ie}: {quiero}. {o} → {ue}: {puedo}.') },
+    { n: '2', text: T('{e} → {i} solo en verbos en {-ir}: {pido}.') },
+    { n: '3', text: T('En el presente, «nosotros» y «vosotros» mantienen la vocal: {podemos}, {podéis}.') },
   ],
   notes: [
-    {
-      label: T('La forma {soy} sirve para todo'),
-      text: T(
-        'El presente solo tiene tres terminaciones: {-o}, {-as}, {-a}. Por eso {hablo} y {habla} se diferencian solo en persona — el sujeto hace el resto.',
-      ),
-    },
+    { label: T('Cómo saberlo'), text: T('El infinitivo no avisa: {pedir} cambia a {i}, {sentir} cambia a {ie} y {vivir} no cambia. Conviene aprender el verbo junto con la forma de «yo».') },
   ],
   examples: [
-    { text: '{Creo en Dios}', gloss: T('Creo en Dios.') },
-    { text: '{Oramos juntos}', gloss: T('Oramos juntos.') },
-    { text: '{Viven en paz}', gloss: T('Viven en paz.') },
-    { text: '{Ama a su prójimo}', gloss: T('Ama a su prójimo (Mc 12.30 — presente habitual).') },
+    { text: 'Todo lo puedo en Cristo que me fortalece.', gloss: T('Con la fuerza que Cristo me da, soy capaz de todo.') },
+    { text: 'Si puedes creer, al que cree todo le es posible.', gloss: T('Nada resulta imposible a quien tiene fe.') },
+    { text: 'todo aquel que pide, recibe', gloss: T('A quien solicita algo se le da.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Presente de indicativo'),
-      head: [T('Persona'), T('hablar (-ar)'), T('comer (-er)'), T('vivir (-ir)')],
-      rows: [
-        ['yo', '{hablo}', '{como}', '{vivo}'],
-        ['tú', '{hablas}', '{comes}', '{vives}'],
-        ['él/ella/usted', '{habla}', '{come}', '{vive}'],
-        ['nosotros', '{hablamos}', '{comemos}', '{vivimos}'],
-        ['vosotros', '{habláis}', '{coméis}', '{vivís}'],
-        ['ellos/ustedes', '{hablan}', '{comen}', '{viven}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Voseo rioplatense × tuteo'),
-      head: [T('Infinitivo'), T('tú (España/.std. am.)'), T('vos (Argentina/Uruguay)')],
-      rows: [
-        ['{hablar}', '{hablas}', '{hablás}'],
-        ['{tener}', '{tienes}', '{tenés}'],
-        ['{poder}', '{puedes}', '{podés}'],
-        ['{querer}', '{quieres}', '{querés}'],
-        ['{ir}', '{vas}', '{vas}'],
-      ],
-    },
+    { caption: T('Los tres cambios'), head: [T('Persona'), 'querer (ie)', 'poder (ue)', 'pedir (i)'], rows: [['yo', 'quiero', 'puedo', 'pido'], ['tú', 'quieres', 'puedes', 'pides'], ['él, ella, usted', 'quiere', 'puede', 'pide'], ['nosotros', 'queremos', 'podemos', 'pedimos'], ['vosotros', 'queréis', 'podéis', 'pedís'], ['ellos, ustedes', 'quieren', 'pueden', 'piden']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('La forma de {nosotros} de {volver} en presente es:'), options: [T('vuelvemos'), T('volvemos'), T('vuelven')], answer: 1, explanation: T('En «nosotros» la fuerza cae en el final, y la {o} no cambia.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «El hijo ___ pan» ({pedir}, presente).'), answer: 'pide', hint: T('La {e} cambia, porque la fuerza cae en ella.'), explanation: T('{pedir} cambia {e} por {i} en todas las personas del presente, menos «nosotros» y «vosotros».') },
+    { kind: 'choose', prompt: T('¿Qué forma es correcta?'), options: [T('yo entendo'), T('yo entiendo'), T('yo entindo')], answer: 1, explanation: T('{entender} es del grupo {e} → {ie}. Solo los verbos en {-ir} hacen {e} → {i}.') },
+    { kind: 'match', prompt: T('Une la forma con el infinitivo.'), pairs: [{ a: 'muero', b: 'morir' }, { a: 'sirvo', b: 'servir' }, { a: 'pierdo', b: 'perder' }, { a: 'juego', b: 'jugar' }], answer: [0, 1, 2, 3], explanation: T('Al deshacer el cambio de la vocal, aparece el verbo del diccionario.') },
   ],
 };

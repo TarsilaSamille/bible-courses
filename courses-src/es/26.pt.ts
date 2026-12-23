@@ -2,135 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 26,
-  title: T('Os pronomes possessivos'),
-  subtitle: T('mi, tu, su — + "suyo" tônico'),
+  title: T('Os demonstrativos'),
+  subtitle: T('este hombre, esa mujer, aquel día'),
   section: T('Os pronomes'),
-  body: C(`## Duas séries: átonos e tônicos
+  bibleRef: ['MAT.3.17', 'JHN.1.9', 'LUK.10.28', 'MRK.4.35'],
+  body: C(`O demonstrativo aponta para algo e diz a que distância está. São três distâncias.
 
-**Átonos** (nunca têm acento próprio, vêm **antes** do substantivo): {mi}, {tu}, {su}, {nuestro}, {vuestro}, {su}.
+## As três distâncias
 
-**Tônicos** (têm acento próprio, vêm **depois** ou sozinhos): {mío}, {tuyo}, {suyo}, {nuestro}, {vuestro}, {suyo}.
+{este} é o que está perto de quem fala, {aquí} «aqui». {ese} é o que está perto de quem ouve ou um pouco afastado, {ahí} «aí». {aquel} é o que está longe dos dois, {allí} «ali, lá».
 
-Ex.: {mi casa} «minha casa» × {casa mía} «minha casa» (ênfase!) · {nuestra casa} «nossa casa» · {Padre nuestro} «Pai nosso».
+## As formas
 
-## A concordância dos tônicos
+{este}, {esta}, {estos}, {estas}; {ese}, {esa}, {esos}, {esas}; {aquel}, {aquella}, {aquellos}, {aquellas}. {este} e {ese} terminam em {-e}, mas o plural faz {-os}.
 
-{mío} → {mía}, {míos}, {mías} · {tuyo} → {tuya}, {tuyos}, {tuyas} · {suyo} → {sua}, {suyos}, {suyas}. Os átonos são **invariáveis**: {mis}, {tus}, {sus}, {nuestros}, {vuestros}.
+## O neutro
 
-## O problema do {su}
+{esto} «isto», {eso} «isso», {aquello} «aquilo» apontam para uma ideia ou coisa sem nome. Não acompanham nome: «este livro» é {este libro}, nunca «esto».
 
-O {su} átono é terrivelmente ambíguo: pode ser «dele», «dela», «seu», «deles», «das suas»… A RAE recomenda o **tônico** para desfazer a confusão:
+## No tempo
 
-{El libro es suyo} «O livro é DELE» (dele, não seu!).
-{El libro es de él} «O livro é dele» (popular, sem ambiguidade).
+{este día} é hoje ou agora; {aquel día} é distante, e por isso aparece tanto nas narrativas.
 
-## Fórmulas do texto bíblico
+## Sem contração
 
-{Sanctificado sea tu nombre} «Santificado seja o TEU nome» — {tu} átono mantém o paralelismo.
-{Nuestro Padre} «Pai NOSSO» — {nuestro} tônico, tradicional.
-{Dios mío} «Deu MEU» (Sl 22:1) — tônico em exclamação.
-{El pan nuestro de cada día} «o pão NOSSO de cada dia» (Mt 6:11).
-
-{nuestro} tem duas formas tônicas: {nuestro} (de nós) e {nuestra} (de nós, fem.). O possessivo de vós é {nuestro} ou {vuestro}.`),
+«Neste» e «daquele» ficam separados: {en este}, {de aquel}.`),
   vocab: [
-    V('mi', 'mi', 'meu (átono!)'),
-    V('tu', 'tu', 'teu (átono!)'),
-    V('su', 'su', 'seu (ambíguo!)'),
-    V('nuestro', 'nuestro', 'nosso'),
-    V('mío', 'mío', 'meu (tônico!)'),
-    V('Dios mío', 'Dios', 'Deu meu! (Sl 22:1)'),
-    V('suyo', 'suyo', 'seu (clareza!)'),
-    V('tu nombre', 'nombre', 'o teu nome (Mt 6:9)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Como desambiguar "su libro"?'),
-    options: [
-      T('Não há jeito'),
-      T('Tônico: "el libro suyo" (DELE) ou "de él"'),
-      T('Plural'),
-      T('Artigo'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete o possessive tônico: "Dios ___" (Deus meu!)'),
-      answer: 'mío',
-      hint: T('Regla §1: a forma tônica vem depois do nome.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual forma é ÁTONA (antes do substantivo)?'),
-      options: [T('{mío}'), T('{mi}'), T('{mía}'), T('{míos}')],
-      answer: 1,
-      hint: T('Só a forma sem acento é átona.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a forma ao tipo'),
-      pairs: [
-        { a: T('{tu}'), b: T('átono') },
-        { a: T('{tuyo}'), b: T('tônico') },
-        { a: T('{nuestra}'), b: T('átono (feminino)') },
-        { a: T('{nuestras}'), b: T('tônico (fem. pl.)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('este', 'este', 'este'),
+    V('ese', 'ese', 'esse'),
+    V('aquel', 'aquel', 'aquele'),
+    V('esto', 'esto', 'isto'),
+    V('eso', 'eso', 'isso'),
+    V('ahí', 'ahí', 'aí'),
+    V('allí', 'allí', 'ali, lá'),
+    V('amado', 'amado', 'amado'),
+    V('alumbrar', 'alumbrar', 'iluminar'),
+    V('lado', 'lado', 'lado'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Átono antes do nome, invariável (mi casa, mis casas); tônico depois, com acento (casa mía, casas mías).',
-      ),
-    },
-    { n: '2', text: T('O tônico marca ênfase ou posse exclusiva: el libro es suyo (é DELE).') },
-    {
-      n: '3',
-      text: T('Nunca se mistura forma átona com nome: mio casa está errado; mi casa está certo.'),
-    },
-    { n: '4', text: T('Nuestro/vuestro têm a mesma forma átona e tônica; só muda o acento.') },
+    { n: '1', text: T('{este}: perto de mim. {ese}: perto de ti. {aquel}: longe dos dois.') },
+    { n: '2', text: T('Plural masculino: {estos}, {esos}, {aquellos}.') },
+    { n: '3', text: T('{esto}, {eso}, {aquello} não acompanham nome.') },
   ],
   notes: [
-    {
-      label: T('Suyo evita a ambiguidade'),
-      text: T(
-        '{su} é ambíguo entre o possessor e o possuído. {suyo} é unívoco — "dele" — e por isso é o único que o texto bíblico prefere quando o referente é Deus.',
-      ),
-    },
+    { label: T('O acento antigo'), text: T('Em Bíblias impressas você verá {éste} e {ésta} quando a palavra está sozinha. A ortografia atual recomenda escrever sem acento.') },
   ],
   examples: [
-    { text: '{Dios mío}', gloss: T('Deus meu! (Sl 22:1 — tônico em exclamação).') },
-    { text: '{nuestro pan}', gloss: T('Nosso pão (Mt 6:11).') },
-    { text: '{tu nombre}', gloss: T('O teu nome (Mt 6:9 — átono, por paralelismo).') },
-    {
-      text: '{el libro es suyo}',
-      gloss: T('O livro é DELE (tônico resolve a ambiguidade do «su»).'),
-    },
+    { text: 'Este es mi Hijo amado', gloss: T('Este é o meu Filho amado.') },
+    { text: 'Aquella luz verdadera, que alumbra a todo hombre', gloss: T('Aquela luz verdadeira, que ilumina todo homem') },
+    { text: 'haz esto, y vivirás', gloss: T('Faze isto, e viverás.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Possessivos'),
-      head: [T('Pessoa'), T('Átono (antes)'), T('Tônico (depois)')],
-      rows: [
-        ['1ª', '{mi}', '{mío}'],
-        ['2ª', '{tu}', '{tuyo}'],
-        ['3ª', '{su}', '{suyo}'],
-        ['1ª pl.', '{nuestro}', '{nuestro}'],
-        ['2ª pl.', '{vuestro}', '{vuestro}'],
-        ['3ª pl.', '{su}', '{suyo}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Flexão dos tônicos'),
-      head: [T('Tônico'), T('m. sg.'), T('f. sg.'), T('m. pl.'), T('f. pl.')],
-      rows: [
-        ['{mío}', '{mío}', '{mía}', '{míos}', '{mías}'],
-        ['{tuyo}', '{tuyo}', '{tuya}', '{tuyos}', '{tuyas}'],
-        ['{suyo}', '{suyo}', '{sua}', '{suyos}', '{suyas}'],
-      ],
-    },
+    { caption: T('Os demonstrativos'), head: [T('Distância'), T('Masculino'), T('Feminino'), T('Neutro')], rows: [['aquí', 'este, estos', 'esta, estas', 'esto'], ['ahí', 'ese, esos', 'esa, esas', 'eso'], ['allí', 'aquel, aquellos', 'aquella, aquellas', 'aquello']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('O livro está na mão de quem fala. Ele diz:'), options: [T('aquel libro'), T('esto libro'), T('este libro')], answer: 2, explanation: T('Perto de quem fala, {este}. {esto} é neutro e não acompanha nome.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Ponha no plural: «este hombre, ___ hombres».'), answer: 'estos', hint: T('O {-e} do singular não continua.'), explanation: T('O plural de {este} é {estos}, com {o}.') },
+    { kind: 'choose', prompt: T('Numa narrativa antiga, «naquele dia» é:'), options: [T('este día'), T('aquello día'), T('aquel día')], answer: 2, explanation: T('{aquel} marca distância, também no tempo. {aquello} é neutro.') },
+    { kind: 'match', prompt: T('Ligue o demonstrativo ao lugar.'), pairs: [{ a: 'esta casa', b: 'aquí' }, { a: 'esa casa', b: 'ahí' }, { a: 'aquella casa', b: 'allí' }], answer: [0, 1, 2], explanation: T('As três séries andam em paralelo: perto, à parte, longe.') },
   ],
 };

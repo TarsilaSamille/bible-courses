@@ -2,128 +2,67 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 12,
-  title: T('Los adverbios de tiempo'),
-  subtitle: T('hoy, mañana, siempre — la línea del tiempo'),
-  section: T('Adjetivos y adverbios'),
-  body: C(`## Los tres tiempos básicos
+  title: T('Verbos irregulares de cada día'),
+  subtitle: T('voy, tengo, vengo, hago, digo, doy'),
+  section: T('Los verbos'),
+  bibleRef: ['JHN.14.2', 'MAT.5.6', 'JHN.10.28'],
+  body: C(`Los verbos más usados son también los más irregulares. Casi todos se apartan de la regla en la forma de «yo».
 
-{hoy} «hoy» · {ayer} «ayer» · {mañana} «mañana». Añade {por la} para marcar la parte del día: {hoy por la mañana} «hoy por la mañana» · {ayer por la tarde} «ayer por la tarde» · {mañana por la noche} «mañana por la noche».
+## «Yo» en -go
 
-La secuencia {mañana por la mañana} es correcta y tradicional: {mañana} es adverbio y {por la mañana} es una locución.
+{tengo}, {vengo}, {hago}, {digo}, {pongo}, {salgo}, {oigo}. Vienen de tener, venir, hacer, decir, poner, salir y oír.
 
-## Otros puntos de la línea
+## «Yo» en -oy
 
-{ahora} «ahora» · {luego} «luego, después» · {entonces} «entonces» · {pronto} «pronto, en breve» · {ya} «ya» · {todavía} «todavía» · {mientras} «mientras» · {durante} «durante».
+{soy}, {estoy}, {voy}, {doy}.
 
-## Frecuencia
+## Otros
 
-La serie es: {siempre} «siempre» · {casi siempre} «casi siempre» · {casi nunca} «casi nunca» · {nunca} «nunca» · {jamás} «jamás» (más enfático) · {a veces} «a veces» · {a menudo} «a menudo» · {de vez en cuando} «de vez en cuando».
+{sé}, de {saber}; {veo}, de {ver}. Los terminados en {-cer} suelen hacer {-zco}: {conozco}.
 
-## Tiempo como sustantivo
+## Tener y deber
 
-{hoy} y {mañana} funcionan también como sustantivos de valor temporal: {el hoy} «el presente» · {el mañana} «el futuro» · {el ayer} «el pasado». En {hoy} la {h} es muda.
+{tener} indica posesión, edad y sensaciones: {tengo hambre}, {tengo sed}. Con {que} e infinitivo indica obligación: {tengo que orar} quiere decir «debo orar».
 
-Bíblico: {El mundo de hoy} «el mundo de hoy».
+## Ir a
 
-Ej.: {Velad, porque no sabéis el día} «velad, porque no sabéis el día» (Mt 24.42 — {porque} con presente atemporal, igual que en portugués).
+{ir} + {a} + infinitivo habla de lo que está a punto de ocurrir: {voy a preparar}. La {a} es obligatoria, aunque en la lengua hablada casi se pierda junto a otra {a}.
 
-## Europa × América
+## La existencia
 
-Los adverbios de tiempo son los mismos en ambos mundos. En América se usa más {al rato} «en un rato» y {ahorita} «ahora mismo», propios del español americano; España dice {ahora mismo} y {enseguida} «inmediatamente».`),
+Para decir que algo existe se usa {hay}, igual en singular y en plural: {hay luz}, {hay muchas moradas}.`),
   vocab: [
-    V('hoy', 'hoy', 'hoy'),
-    V('mañana', 'mañana', 'mañana'),
-    V('ayer', 'ayer', 'ayer'),
-    V('siempre', 'siempre', 'siempre'),
-    V('a veces', 'vez', 'a veces'),
-    V('el mañana', 'mañana', 'el mañana (¡sustantivo!)'),
-    V('el día', 'día', 'el día (Mt 24.42)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿«mañana por la mañana»?'),
-    options: [
-      T('Error de repetición'),
-      T('Correcto: «mañana por la mañana» (¡adverbio + locución!)'),
-      T('Solo poético'),
-      T('Plural'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa: «___ por la mañana» (hoy por la mañana)'),
-      answer: 'hoy',
-      hint: T('Regla §1: el adverbio va primero.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué oración usa el adverbio como SUSTANTIVO?'),
-      options: [
-        T('Mañana es frío'),
-        T('El mañana será mejor'),
-        T('Ayer fui al mercado'),
-        T('Hoy no trabajo'),
-      ],
-      answer: 1,
-      hint: T('Regla §3: el sustantivo necesita artículo.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el adverbio con su valor'),
-      pairs: [
-        { a: T('{siempre}'), b: T('siempre') },
-        { a: T('{a veces}'), b: T('a veces') },
-        { a: T('{casi nunca}'), b: T('casi nunca') },
-        { a: T('{todavía}'), b: T('todavía') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('ir', 'ir', 'moverse hacia un lugar'),
+    V('tener', 'tener', 'poseer'),
+    V('venir', 'venir', 'acercarse a quien habla'),
+    V('hacer', 'hacer', 'realizar, producir'),
+    V('decir', 'decir', 'expresar con palabras'),
+    V('dar', 'dar', 'entregar'),
+    V('saber', 'saber', 'tener conocimiento de algo'),
+    V('conocer', 'conocer', 'tener trato con alguien o noticia de algo'),
+    V('hambre', 'hambre', 'ganas de comer'),
+    V('sed', 'sed', 'ganas de beber'),
   ],
   rules: [
-    { n: '1', text: T('hoy/ayer/mañana + por la (mañana/tarde/noche) marca la parte del día.') },
-    { n: '2', text: T('Nunca no puede iniciar la oración; usa No + verbo: No viene nunca.') },
-    { n: '3', text: T('Con artículo, el adverbio se sustantiva: el hoy, el mañana, el ayer.') },
+    { n: '1', text: T('En «yo»: {tengo}, {vengo}, {hago}, {digo}; {voy}, {doy}.') },
+    { n: '2', text: T('{ir a} + infinitivo: lo que está por ocurrir.') },
+    { n: '3', text: T('{hay} sirve para el singular y el plural.') },
   ],
   notes: [
-    {
-      label: T('El presente habitual'),
-      text: T(
-        'El adverbio de tiempo marca cuándo, no el tiempo gramatical. {Siempre} con presente da hábito; con pretérito solo sitúa el pasado. El tiempo viene del verbo; el adverbio solo lo coloca.',
-      ),
-    },
+    { label: T('saber y conocer'), text: T('{saber} es tener la información: {sé dónde está}. {conocer} es tener trato con alguien o algo: {conozco al pastor}.') },
   ],
   examples: [
-    { text: '{hoy}', gloss: T('Hoy.') },
-    { text: '{mañana por la mañana}', gloss: T('Mañana por la mañana.') },
-    { text: '{el mañana}', gloss: T('El futuro (¡adverbio sustantivado!).') },
-    { text: '{el día}', gloss: T('El día (Mt 24.42).') },
+    { text: 'voy, pues, a preparar lugar para vosotros', gloss: T('Me marcho y les dejaré listo un sitio.') },
+    { text: 'y yo les doy vida eterna', gloss: T('Conmigo vivirán para siempre.') },
+    { text: 'los que tienen hambre y sed de justicia', gloss: T('quienes desean con fuerza lo justo') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Adverbios de tiempo'),
-      head: [T('Adverbio'), T('Valor'), T('Ejemplo')],
-      rows: [
-        ['{hoy}', T('hoy'), '{hoy es lunes}'],
-        ['{ayer}', T('ayer'), '{ayer fue fiesta}'],
-        ['{mañana}', T('mañana'), '{mañana vendré}'],
-        ['{ahora}', T('ahora'), '{ahora no puedo}'],
-        ['{luego}', T('luego'), '{luego te lo digo}'],
-        ['{entonces}', T('entonces'), '{entonces llegó}'],
-        ['{pronto}', T('pronto'), '{pronto vuelvo}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Escala de frecuencia'),
-      head: [T('Grado'), T('Forma'), T('Traducción')],
-      rows: [
-        ['100%', '{siempre}', T('siempre')],
-        ['quase 100%', '{casi siempre}', T('casi siempre')],
-        ['às vezes', '{a veces}, {a menudo}', T('a veces, a menudo')],
-        ['quase nunca', '{casi nunca}', T('casi nunca')],
-        ['0%', '{nunca}, {jamás}', T('nunca, jamás')],
-      ],
-    },
+    { caption: T('Presente de cinco irregulares'), head: [T('Persona'), 'ir', 'tener', 'venir', 'hacer', 'decir'], rows: [['yo', 'voy', 'tengo', 'vengo', 'hago', 'digo'], ['tú', 'vas', 'tienes', 'vienes', 'haces', 'dices'], ['él, ella, usted', 'va', 'tiene', 'viene', 'hace', 'dice'], ['nosotros', 'vamos', 'tenemos', 'venimos', 'hacemos', 'decimos'], ['vosotros', 'vais', 'tenéis', 'venís', 'hacéis', 'decís'], ['ellos, ustedes', 'van', 'tienen', 'vienen', 'hacen', 'dicen']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cuál es la forma de {yo} de {dar}?'), options: [T('doy'), T('do'), T('dao')], answer: 0, explanation: T('{dar} hace «yo» en {-oy}, como {voy}, {soy} y {estoy}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Yo ___ la verdad» ({decir}, presente).'), answer: 'digo', hint: T('Es uno de los verbos con {-go} en «yo».'), explanation: T('{decir} cambia la vocal y gana {-g-}: {digo}.') },
+    { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('Voy a orar'), T('Voy orar'), T('Va a oro')], answer: 0, explanation: T('Entre {ir} y el infinitivo entra {a}.') },
+    { kind: 'match', prompt: T('Une la forma con el infinitivo.'), pairs: [{ a: 'vengo', b: 'venir' }, { a: 'va', b: 'ir' }, { a: 'hace', b: 'hacer' }, { a: 'sé', b: 'saber' }], answer: [0, 1, 2, 3], explanation: T('{va} no se parece a {ir}, y {sé} pierde casi todo el verbo. Son formas para aprender de memoria.') },
   ],
 };

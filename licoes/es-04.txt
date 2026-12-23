@@ -1,0 +1,491 @@
+# Os números | Numbers | Los números
+~ dos, doce, cien; primero, tercer día
+@ frase
+% JHN.20.24, JHN.20.1, LUK.10.35
+<pt
+Os cardinais contam: {uno}, {dos}, {tres}. Os ordinais põem em ordem: {primero}, {segundo}, {tercero}.
+
+## De 0 a 29
+
+De {cero} a {quince} cada número tem seu nome. De 16 a 29 se escreve tudo junto: {dieciséis}, {diecisiete}, {veintiuno}, {veintidós}.
+
+## De 30 em diante
+
+As dezenas se unem com {y}: {treinta y uno}, {cuarenta y dos}. O {y} só fica entre dezena e unidade: {ciento cinco} «cento e cinco», {doscientos veinte}.
+
+## Cem e centenas
+
+{cien} vai antes do nome e de {mil}: {cien ovejas}. {ciento} vai antes de número menor: {ciento diez}. As centenas concordam: {doscientas ovejas}. Três são irregulares: {quinientos}, {setecientos}, {novecientos}. {mil} não muda: {dos mil}. {millón} pede {de} antes do nome: {un millón de hombres}.
+
+## uno encurta
+
+{un} antes de masculino: {veintiún días}, {treinta y un días}. No feminino, {veintiuna casas}.
+
+## Os ordinais
+
+Concordam e vão em geral antes do nome: {la segunda vez} «a segunda vez». {primero} e {tercero} encurtam: {el primer día}, {el tercer día}. Depois de {décimo}, no dia a dia, se usa o cardinal: {el capítulo doce}.
+>
+<en
+Cardinals count: {uno}, {dos}, {tres}. Ordinals put in order: {primero} "first", {segundo} "second", {tercero} "third".
+
+## From 0 to 29
+
+From {cero} to {quince} each number has its own name. From 16 to 29 everything is written as one word: {dieciséis}, {diecisiete}, {veintiuno}, {veintidós}.
+
+## From 30 on
+
+Tens are joined with {y}: {treinta y uno}, {cuarenta y dos}. The {y} stands only between tens and units: {ciento cinco} "a hundred and five", {doscientos veinte}.
+
+## A hundred and the hundreds
+
+{cien} goes before the noun and before {mil}: {cien ovejas}. {ciento} goes before a smaller number: {ciento diez}. The hundreds agree: {doscientas ovejas}. Three are irregular: {quinientos}, {setecientos}, {novecientos}. {mil} does not change: {dos mil}. {millón} needs {de} before the noun: {un millón de hombres}.
+
+## uno shortens
+
+{un} before a masculine noun: {veintiún días}, {treinta y un días}. In the feminine, {veintiuna casas}.
+
+## The ordinals
+
+They agree and usually go before the noun: {la segunda vez} "the second time". {primero} and {tercero} shorten: {el primer día}, {el tercer día}. After {décimo} "tenth", everyday speech uses the cardinal: {el capítulo doce} "chapter twelve".
+>
+<es
+Los cardinales cuentan: {uno}, {dos}, {tres}. Los ordinales ponen en orden: {primero}, {segundo}, {tercero}.
+
+## De 0 a 29
+
+De {cero} a {quince} cada número tiene su nombre. Del 16 al 29 se escribe todo junto: {dieciséis}, {diecisiete}, {veintiuno}, {veintidós}.
+
+## Del 30 en adelante
+
+Las decenas se unen con {y}: {treinta y uno}, {cuarenta y dos}. La {y} solo va entre decena y unidad: {ciento cinco}, {doscientos veinte}.
+
+## Cien y las centenas
+
+{cien} va ante el nombre y ante {mil}: {cien ovejas}. {ciento} va ante un número menor: {ciento diez}. Las centenas concuerdan: {doscientas ovejas}. Tres son irregulares: {quinientos}, {setecientos}, {novecientos}. {mil} no cambia: {dos mil}. {millón} pide {de} ante el nombre: {un millón de hombres}.
+
+## uno se acorta
+
+{un} ante masculino: {veintiún días}, {treinta y un días}. En femenino, {veintiuna casas}.
+
+## Los ordinales
+
+Concuerdan y van en general delante del nombre: {la segunda vez}. {primero} y {tercero} se acortan: {el primer día}, {el tercer día}. Después de {décimo}, en el uso diario se prefiere el cardinal: {el capítulo doce}.
+>
+v dos: dois | two | uno más uno
+v diez: dez | ten | nueve más uno
+v ciento: cento | a hundred | diez decenas
+v mil: mil | thousand | diez veces cien
+v millón: milhão | million | mil veces mil
+v primero: primeiro | first | que va delante de todos
+v segundo: segundo | second | que sigue al primero
+v tercero: terceiro | third | que sigue al segundo
+v semana: semana | week | siete días seguidos
+v capítulo: capítulo | chapter | parte de un libro
+r 16 a 29 em uma palavra; de 31 em diante, dezena + {y} + unidade. | 16 to 29 in one word; from 31 on, tens + {y} + units. | Del 16 al 29 en una palabra; desde el 31, decena + {y} + unidad.
+r As centenas concordam: {doscientos hombres}, {doscientas mujeres}. | The hundreds agree: {doscientos hombres}, {doscientas mujeres}. | Las centenas concuerdan: {doscientos hombres}, {doscientas mujeres}.
+r {primer} e {tercer} antes de masculino singular. | {primer} and {tercer} before a masculine singular. | {primer} y {tercer} ante masculino singular.
+n Datas e reis | Dates and kings | Fechas y reyes :: A data usa o cardinal: {el dos de mayo}; para o dia 1 se diz {el primero de mayo} ou {el uno de mayo}. Com reis, ordinal até dez, {Felipe II} se lê {Felipe segundo}, e depois cardinal, {Alfonso XIII} se lê {Alfonso trece}. | Dates use the cardinal: {el dos de mayo} "May 2"; for the 1st, {el primero de mayo} or {el uno de mayo}. With kings, the ordinal up to ten, {Felipe II} is read {Felipe segundo}, and then the cardinal, {Alfonso XIII} is read {Alfonso trece}. | La fecha usa el cardinal: {el dos de mayo}; para el día 1 se dice {el primero de mayo} o {el uno de mayo}. Con los reyes, ordinal hasta diez, {Felipe II} se lee {Felipe segundo}, y después cardinal, {Alfonso XIII} se lee {Alfonso trece}.
+x El primer día de la semana [JHN.20.1] :: No primeiro dia da semana | on the first day of the week | al comenzar una semana nueva
+x Pero Tomás, uno de los doce, llamado Dídimo [JHN.20.24] :: Mas Tomé, um dos doze, chamado Dídimo | But Thomas, one of the twelve, called Didymus | Pero Tomás, miembro del grupo de Jesús, de sobrenombre Dídimo
+x sacó dos denarios, y los dio al mesonero [LUK.10.35] :: Tirou dois denários e os deu ao hospedeiro. | He took out two denarii and gave them to the innkeeper. | Pagó con un par de monedas al dueño del mesón.
+t Números que pedem atenção | Numbers that need attention | Números que piden atención
+h Número | Number | Número || Escrita | Spelling | Escritura
+- 11, 12, 13, 14, 15 || once, doce, trece, catorce, quince
+- 16, 17, 18, 19 || dieciséis, diecisiete, dieciocho, diecinueve
+- 20, 30, 40, 50 || veinte, treinta, cuarenta, cincuenta
+- 60, 70, 80, 90 || sesenta, setenta, ochenta, noventa
+- 500, 700, 900 || quinientos, setecientos, novecientos
+t Os ordinais | The ordinals | Los ordinales
+h Número | Number | Número || Ordinal || Número | Number | Número || Ordinal
+- 1 || primero || 6 || sexto
+- 2 || segundo || 7 || séptimo
+- 3 || tercero || 8 || octavo
+- 4 || cuarto || 9 || noveno
+- 5 || quinto || 10 || décimo
+? Como se escreve «300 ovelhas»? | How do you write "300 sheep"? | ¿Cómo se escribe «300 ovejas»? :: trescientas ovejas ;; trescientos ovejas ;; tres cien ovejas :: As centenas concordam com o nome, e {oveja} é feminino. | The hundreds agree with the noun, and {oveja} is feminine. | Las centenas concuerdan con el nombre, y {oveja} es femenino.
+_ Escreva por extenso o número 16. «___ años». | Write the number 16 in words. "___ años". | Escribe con letras el número 16. «___ años». :: dieciséis :: Uma palavra só, com acento. | One word, with an accent. | Una sola palabra, con tilde. :: De 16 a 29 os números se escrevem juntos. Este termina em {-s} com força no final, por isso leva acento. | From 16 to 29 numbers are written as one word. This one ends in {-s} with the stress at the end, hence the accent. | Del 16 al 29 los números se escriben juntos. Este termina en {-s} con la fuerza al final, por eso lleva tilde.
+? Qual expressão está certa? | Which phrase is right? | ¿Qué expresión es correcta? :: el tercer día ;; el tercero día ;; el tres día :: {tercero} perde o {-o} antes de nome masculino singular. | {tercero} loses the {-o} before a masculine singular noun. | {tercero} pierde la {-o} ante nombre masculino singular.
+& Ligue o cardinal ao ordinal. | Match the cardinal with the ordinal. | Une el cardinal con el ordinal. :: cinco = quinto ;; seis = sexto ;; siete = séptimo ;; ocho = octavo :: O ordinal diz o lugar na fila; o cardinal, a quantidade. | The ordinal tells the place in line; the cardinal, the amount. | El ordinal dice el lugar en la fila; el cardinal, la cantidad.
+
+# A frase principal | The main sentence | La oración principal
+~ Dijo Dios; no vino, sino que; me gusta
+@ frase
+% JHN.3.3, MRK.10.45, 1JN.4.8
+<pt
+A frase simples tem um verbo conjugado e, muitas vezes, um sujeito, que é de quem se fala.
+
+## A ordem
+
+A mais comum é sujeito, verbo, complemento: {Dios ama al mundo}. Mas o sujeito pode vir depois do verbo, sobretudo com {venir}, {llegar} e nas falas de um relato: {Vino una mujer}, {Dijo Dios}. O verbo concorda com ele do mesmo jeito.
+
+## Sem sujeito à vista
+
+O final do verbo basta: {creo} «creio». {hay} e os verbos de tempo não têm sujeito: {hay luz}, {llueve} «chove».
+
+## Perguntar
+
+As palavras podem ser as mesmas: {¿Viene Pedro?}, {¿Pedro viene?}. O sinal {¿} avisa que é pergunta.
+
+## pero e sino
+
+{pero} acrescenta um contraste: {es pobre, pero alegre}. {sino} corrige o que se negou: {no es pobre, sino rico} «não é pobre, e sim rico». Antes de verbo conjugado, {sino que}: {no duerme, sino que ora}.
+
+## Gostar
+
+Em {me gusta el pan}, o sujeito é {el pan}: «o pão me agrada». Por isso o verbo concorda com a coisa: {me gustan los libros}.
+>
+<en
+A simple sentence has a conjugated verb and, often, a subject, the one it is about.
+
+## The order
+
+The most common is subject, verb, object: {Dios ama al mundo}. But the subject can come after the verb, especially with {venir}, {llegar} and in the speech lines of a story: {Vino una mujer} "a woman came", {Dijo Dios} "God said". The verb agrees with it in the same way.
+
+## No subject in sight
+
+The verb ending is enough: {creo} "I believe". {hay} and weather verbs have no subject, where English needs "there" or "it": {hay luz}, {llueve} "it is raining".
+
+## Asking
+
+The words can be the same: {¿Viene Pedro?}, {¿Pedro viene?}. The mark {¿} announces the question.
+
+## pero and sino
+
+Both are "but". {pero} adds a contrast: {es pobre, pero alegre} "he is poor but cheerful". {sino} corrects what was denied: {no es pobre, sino rico} "he is not poor but rich". Before a conjugated verb, {sino que}: {no duerme, sino que ora}.
+
+## Liking
+
+In {me gusta el pan} "I like bread", the subject is {el pan}: "bread pleases me". So the verb agrees with the thing: {me gustan los libros}.
+>
+<es
+La oración simple tiene un verbo conjugado y, muchas veces, un sujeto, que es de quien se habla.
+
+## El orden
+
+Lo más común es sujeto, verbo, complemento: {Dios ama al mundo}. Pero el sujeto puede ir detrás del verbo, sobre todo con {venir}, {llegar} y al introducir lo que alguien dice en un relato: {Vino una mujer}, {Dijo Dios}. El verbo concuerda con él del mismo modo.
+
+## Sin sujeto a la vista
+
+El final del verbo basta: {creo}. {hay} y los verbos del tiempo atmosférico no tienen sujeto: {hay luz}, {llueve}.
+
+## Preguntar
+
+Las palabras pueden ser las mismas: {¿Viene Pedro?}, {¿Pedro viene?}. El signo {¿} avisa que es pregunta.
+
+## pero y sino
+
+{pero} añade un contraste: {es pobre, pero alegre}. {sino} corrige lo que se negó: {no es pobre, sino rico}. Ante verbo conjugado, {sino que}: {no duerme, sino que ora}. No se confunde con «si no», que pone una condición.
+
+## Gustar
+
+En {me gusta el pan}, el sujeto es {el pan}: es lo que agrada. Por eso el verbo concuerda con la cosa: {me gustan los libros}.
+>
+v pero: mas | but | palabra que opone dos ideas
+v sino: mas sim, e sim | but rather | palabra que corrige lo negado
+v gustar: agradar, gostar | to please, to like | resultar agradable
+v rico: rico | rich | que tiene mucho dinero
+v solo: só, sozinho | alone; only | sin compañía; únicamente
+v también: também | also | igualmente
+v llover: chover | to rain | caer agua de las nubes
+v nacer: nascer | to be born | venir al mundo
+v rescate: resgate | ransom | precio que se paga por liberar a alguien
+v o: ou | or | palabra que da a elegir
+r O verbo concorda com o sujeito, venha ele antes ou depois. | The verb agrees with the subject, before or after it. | El verbo concuerda con el sujeto, vaya delante o detrás.
+r {no} … {sino}: corrige. {pero}: contrasta. | {no} … {sino}: corrects. {pero}: contrasts. | {no} … {sino}: corrige. {pero}: contrasta.
+r {me gusta} + singular; {me gustan} + plural. | {me gusta} + singular; {me gustan} + plural. | {me gusta} + singular; {me gustan} + plural.
+n y e o mudam | y and o change | y y o cambian :: Antes do som «i», {y} vira {e}: {padre e hijo}. Antes do som «o», {o} vira {u}: {siete u ocho}. | Before the sound "ee", {y} becomes {e}: {padre e hijo} "father and son". Before the sound "o", {o} becomes {u}: {siete u ocho} "seven or eight". | Ante el sonido «i», {y} pasa a {e}: {padre e hijo}. Ante el sonido «o», {o} pasa a {u}: {siete u ocho}.
+x Respondió Jesús y le dijo [JHN.3.3] :: Jesus respondeu e lhe disse. | Jesus answered and said to him. | Jesús le contestó así.
+x no vino para ser servido, sino para servir [MRK.10.45] :: Não veio para ser servido, mas para servir. | He did not come to be served, but to serve. | Su propósito fue ayudar, no recibir ayuda.
+x porque Dios es amor [1JN.4.8] :: Porque Deus é amor. | For God is love. | Pues amar es lo propio de Dios.
+t pero ou sino | pero or sino | pero o sino
+h Forma | Form | Forma || O que faz | What it does | Qué hace || Exemplo | Example | Ejemplo
+- pero || soma um contraste | adds a contrast | suma un contraste || Es joven, pero fuerte
+- sino || troca uma ideia por outra | replaces one idea with another | cambia una idea por otra || No es joven, sino viejo
+- sino que || o mesmo, com verbo | the same, with a verb | lo mismo, con verbo || No canta, sino que llora
+? Complete: {No es lunes, ___ martes}. | Fill in: {No es lunes, ___ martes}. | Completa: {No es lunes, ___ martes}. :: sino ;; pero ;; y :: Nega-se um dia e põe-se o certo no lugar: é o trabalho de {sino}. | One day is denied and the right one takes its place: that is the job of {sino}. | Se niega un día y se pone el correcto en su lugar: es la función de {sino}.
+_ Complete com {gustar}, presente: «Me ___ los libros». | Fill in with {gustar}, present: "Me ___ los libros". | Completa con {gustar}, presente: «Me ___ los libros». :: gustan :: O sujeito vem depois. | The subject comes after. | El sujeto va detrás. :: O que agrada é o sujeito, e {los libros} é plural. | What pleases is the subject, and {los libros} is plural. | Lo que agrada es el sujeto, y {los libros} es plural.
+? Em {Vino una mujer de Samaria}, quem é o sujeito? | In {Vino una mujer de Samaria}, what is the subject? | En {Vino una mujer de Samaria}, ¿cuál es el sujeto? :: una mujer de Samaria ;; não há sujeito | there is no subject | no hay sujeto ;; Samaria :: O sujeito é quem veio, mesmo aparecendo depois do verbo. | The subject is the one who came, even though it appears after the verb. | El sujeto es quien vino, aunque aparezca detrás del verbo.
+& Ligue o verbo ao sujeito. | Match the verb with its subject. | Une el verbo con su sujeto. :: Vino = una mujer ;; Vinieron = dos mujeres ;; Vine = yo ;; Vinimos = nosotros :: O verbo concorda com o sujeito também quando vem na frente. | The verb agrees with the subject even when it comes first. | El verbo concuerda con el sujeto también cuando va delante.
+
+# Frases dentro de frases | Sentences within sentences | Oraciones dentro de oraciones
+~ dice que viene, dijo que venía
+@ frase
+% JHN.3.2, JHN.11.25
+<pt
+Uma frase pode entrar em outra, ligada por uma palavra como {que}, {porque} ou {cuando}. É a oração subordinada.
+
+## As ligações
+
+{porque} dá a causa, {cuando} o tempo, {si} a condição, {aunque} «embora, ainda que» um obstáculo que não impede.
+
+## Finalidade
+
+Com o mesmo sujeito, {para} + infinitivo: {estudio para aprender} «estudo para aprender». Com sujeitos diferentes, {para que} + subjuntivo: {hablo para que entiendas} «falo para que entendas».
+
+## aunque
+
+Com indicativo, o fato é dado como certo: {aunque llueve, salgo} «embora chova, saio». Com subjuntivo, é uma hipótese: {aunque llueva, saldré} «ainda que chova, sairei».
+
+## Contar o que outro disse
+
+Quando «disse» está no passado, o verbo recua um passo. O presente vai ao imperfeito: «{Vengo}» → {dijo que venía}. O futuro vai ao condicional: «{Vendré}» → {dijo que vendría}. O pretérito vai a {había} + particípio: «{Vine}» → {dijo que había venido}.
+
+## Ordem e pergunta
+
+A ordem vai ao subjuntivo: «{Ven}» → {le dijo que viniera}. A pergunta de sim ou não leva {si}: {preguntó si venía} «perguntou se vinha».
+>
+<en
+One sentence can enter another, joined by a word such as {que} "that", {porque} "because" or {cuando} "when". This is a subordinate clause.
+
+## The links
+
+{porque} gives the cause, {cuando} the time, {si} the condition, {aunque} "although, even if" an obstacle that does not prevent.
+
+## Purpose
+
+With the same subject, {para} + infinitive: {estudio para aprender} "I study in order to learn". With different subjects, {para que} + subjunctive: {hablo para que entiendas} "I speak so that you may understand".
+
+## aunque
+
+With the indicative, the fact is taken as certain: {aunque llueve, salgo} "although it is raining, I am going out". With the subjunctive, it is a possibility: {aunque llueva, saldré} "even if it rains, I will go out".
+
+## Telling what someone said
+
+When "said" is in the past, the verb steps back, much as in English. The present goes to the imperfect: "{Vengo}" → {dijo que venía}. The future goes to the conditional: "{Vendré}" → {dijo que vendría}. The preterite goes to {había} + participle: "{Vine}" → {dijo que había venido}. The word {que} cannot be dropped as "that" can.
+
+## Orders and questions
+
+An order goes to the subjunctive: "{Ven}" → {le dijo que viniera} "he told him to come". A yes-or-no question takes {si}: {preguntó si venía} "he asked whether he was coming".
+>
+<es
+Una oración puede entrar en otra, unida por una palabra como {que}, {porque} o {cuando}. Es la oración subordinada.
+
+## Los enlaces
+
+{porque} da la causa, {cuando} el tiempo, {si} la condición, {aunque} un obstáculo que no impide.
+
+## Finalidad
+
+Con el mismo sujeto, {para} + infinitivo: {estudio para aprender}. Con sujetos distintos, {para que} + subjuntivo: {hablo para que entiendas}.
+
+## aunque
+
+Con indicativo, el hecho se da por cierto: {aunque llueve, salgo}. Con subjuntivo, es una hipótesis: {aunque llueva, saldré}.
+
+## Contar lo que otro dijo
+
+Cuando «dijo» está en pasado, el verbo retrocede un paso. El presente va al imperfecto: «{Vengo}» → {dijo que venía}. El futuro va al condicional: «{Vendré}» → {dijo que vendría}. El pretérito va a {había} + participio: «{Vine}» → {dijo que había venido}.
+
+## Orden y pregunta
+
+La orden va al subjuntivo: «{Ven}» → {le dijo que viniera}. La pregunta de sí o no lleva {si}: {preguntó si venía}. Tras «decir» no se añade «de»: lo correcto es «dijo que», no «dijo de que».
+>
+v que: que | that | palabra que introduce una oración
+v porque: porque | because | por la razón de que
+v aunque: embora, ainda que | although, even if | a pesar de que
+v estudiar: estudar | to study | esforzarse por aprender
+v contestar: responder | to answer | responder
+v prometer: prometer | to promise | asegurar que se hará algo
+v señal: sinal | sign | marca o prueba
+v muerto: morto | dead | sin vida
+v resurrección: ressurreição | resurrection | vuelta a la vida
+v ayer: ontem | yesterday | el día antes de hoy
+r Mesmo sujeito: {para} + infinitivo. Outro sujeito: {para que} + subjuntivo. | Same subject: {para} + infinitive. Another subject: {para que} + subjunctive. | Mismo sujeto: {para} + infinitivo. Otro sujeto: {para que} + subjuntivo.
+r «{Vengo}» → {dijo que venía}. «{Vendré}» → {dijo que vendría}. | "{Vengo}" → {dijo que venía}. "{Vendré}" → {dijo que vendría}. | «{Vengo}» → {dijo que venía}. «{Vendré}» → {dijo que vendría}.
+r Ordem contada: {le dijo que} + subjuntivo passado. | A reported order: {le dijo que} + past subjunctive. | Orden contada: {le dijo que} + subjuntivo pasado.
+n As palavras que apontam também mudam | The pointing words shift | Las palabras que señalan cambian :: Junto com o verbo mudam a pessoa e o tempo: «{Te veré mañana}» → {dijo que me vería al día siguiente}. A Reina-Valera costuma citar a fala direta depois de dois-pontos. | Along with the verb, the person and the time change: "{Te veré mañana}" → {dijo que me vería al día siguiente} "he said he would see me the next day". The Reina-Valera usually quotes the direct words after a colon. | Junto con el verbo cambian la persona y el tiempo: «{Te veré mañana}» → {dijo que me vería al día siguiente}. La Reina-Valera suele citar las palabras directas tras dos puntos.
+x sabemos que has venido de Dios como maestro [JHN.3.2] :: Sabemos que vieste de Deus como mestre. | We know that you have come from God as a teacher. | No dudamos de que Dios te mandó a enseñar.
+x el que cree en mí, aunque esté muerto, vivirá [JHN.11.25] :: Quem crê em mim, ainda que esteja morto, viverá. | Whoever believes in me, even if he is dead, will live. | Ni la muerte le quitará la vida a quien confía en mí.
+x Jesús prometió que volvería. :: Jesus prometeu que voltaria. | Jesus promised that he would return. | Jesús aseguró su regreso.
+t Do discurso direto ao indireto | From direct to reported speech | Del estilo directo al indirecto
+h O que disse | What was said | Lo que dijo || Como se conta | How it is told | Cómo se cuenta || Mudança | Change | Cambio
+- Vengo || Dijo que venía || presente → imperfeito | present → imperfect | presente → imperfecto
+- Vendré || Dijo que vendría || futuro → condicional | future → conditional | futuro → condicional
+- Vine || Dijo que había venido || pretérito → {había} + particípio | preterite → {había} + participle | pretérito → {había} + participio
+- ¡Ven! || Le dijo que viniera || ordem → subjuntivo | order → subjunctive | orden → subjuntivo
+? Pedro disse ontem: «Vengo». Conta-se: {Pedro dijo que ___}. | Peter said yesterday: "Vengo". You report: {Pedro dijo que ___}. | Pedro dijo ayer: «Vengo». Se cuenta: {Pedro dijo que ___}. :: venía ;; vendría ;; vengo :: O presente recua para o imperfeito. {vendría} viria de «Vendré». | The present steps back to the imperfect. {vendría} would come from "Vendré". | El presente retrocede al imperfecto. {vendría} vendría de «Vendré».
+_ Complete com o condicional de {volver}: «Dijo: Volveré. Dijo que ___». | Fill in with the conditional of {volver}: "Dijo: Volveré. Dijo que ___". | Completa con el condicional de {volver}: «Dijo: Volveré. Dijo que ___». :: volvería :: Infinitivo inteiro como base. | The whole infinitive as base. | El infinitivo entero como base. :: O futuro, contado no passado, vira condicional. | The future, told in the past, becomes conditional. | El futuro, contado en pasado, pasa a condicional.
+? Eu estudo e eu aprendo. Qual frase está certa? | I study and I learn. Which sentence is right? | Yo estudio y yo aprendo. ¿Qué frase es correcta? :: Estudio para aprender ;; Estudio para que aprendo ;; Estudio para aprendo :: Com o mesmo sujeito, {para} vai com o infinitivo. | With the same subject, {para} goes with the infinitive. | Con el mismo sujeto, {para} va con el infinitivo.
+& Ligue a palavra à ideia. | Match the word with the idea. | Une la palabra con la idea. :: porque = causa | cause | causa ;; para que = finalidade | purpose | finalidad ;; si = condição | condition | condición ;; aunque = obstáculo que não impede | obstacle that does not prevent | obstáculo que no impide :: A palavra de ligação já anuncia que tipo de frase vem depois. | The linking word already announces what kind of clause follows. | La palabra de enlace ya anuncia qué tipo de oración sigue.
+
+# Leitura: João 1:1-5 | Reading: John 1:1-5 | Lectura: Juan 1:1-5
+~ En el principio era el Verbo
+@ leit
+% JHN.1.1-5
+<pt
+Cinco versículos curtos, sustentados por três formas verbais: {era}, {estaba} e {fue}.
+
+## Versículos 1 e 2
+
+{En el principio era el Verbo}: {era} é o imperfeito de {ser}. Descreve o que já existia, sem dizer quando começou. O sujeito, {el Verbo}, vem depois do verbo. {era con Dios} usa {ser} para presença; hoje se diria {estaba con Dios}. {Este}, no versículo 2, retoma {el Verbo}, masculino.
+
+## Versículo 3
+
+{Todas las cosas por él fueron hechas}: é passiva. {fueron hechas} está no plural feminino, por causa de {las cosas}. Depois, {sin él nada … fue hecho}: como {nada} vem antes do verbo, não há {no}. {lo que ha sido hecho} é «o que foi feito», no perfeito.
+
+## Versículo 4
+
+{En él estaba la vida}: {estar} diz onde a vida se encontra. {la vida era la luz}: {ser} diz o que ela é.
+
+## Versículo 5
+
+{resplandece} «resplandece» está no presente: a luz continua brilhando. {no prevalecieron} é pretérito, na terceira pessoa do plural, e seu sujeito é {las tinieblas}. {contra ella} retoma {la luz}, feminino.
+>
+<en
+Five short verses, resting on three verb forms: {era}, {estaba} and {fue}.
+
+## Verses 1 and 2
+
+{En el principio era el Verbo}: {era} is the imperfect of {ser}. It describes what already existed, without saying when it began. The subject, {el Verbo} "the Word", comes after the verb. {era con Dios} uses {ser} for presence; today it would be {estaba con Dios}. {Este}, in verse 2, looks back to {el Verbo}, masculine.
+
+## Verse 3
+
+{Todas las cosas por él fueron hechas}: it is passive. {fueron hechas} is feminine plural because of {las cosas}. Then {sin él nada … fue hecho}: since {nada} comes before the verb, there is no {no}. {lo que ha sido hecho} is "what has been made", in the perfect.
+
+## Verse 4
+
+{En él estaba la vida}: {estar} tells where life is found. {la vida era la luz}: {ser} tells what it is. English has "was" for both.
+
+## Verse 5
+
+{resplandece} "shines" is in the present: the light keeps shining. {no prevalecieron} "did not prevail" is preterite, third person plural, and its subject is {las tinieblas}. {contra ella} looks back to {la luz}, feminine.
+>
+<es
+Cinco versículos cortos, apoyados en tres formas verbales: {era}, {estaba} y {fue}.
+
+## Versículos 1 y 2
+
+{En el principio era el Verbo}: {era} es el imperfecto de {ser}. Describe lo que ya existía, sin decir cuándo empezó. El sujeto, {el Verbo}, va detrás del verbo; aquí significa «la Palabra». {era con Dios} usa {ser} para la presencia; hoy se diría {estaba con Dios}. {Este}, en el versículo 2, retoma {el Verbo}, masculino.
+
+## Versículo 3
+
+{Todas las cosas por él fueron hechas}: es pasiva. {fueron hechas} está en femenino plural por {las cosas}. Después, {sin él nada … fue hecho}: como {nada} va delante del verbo, no hay {no}. {lo que ha sido hecho} está en perfecto compuesto.
+
+## Versículo 4
+
+{En él estaba la vida}: {estar} dice dónde se encuentra la vida. {la vida era la luz}: {ser} dice qué es.
+
+## Versículo 5
+
+{resplandece} está en presente: la luz sigue brillando. {no prevalecieron} es pretérito, en tercera persona del plural, y su sujeto es {las tinieblas}. {contra ella} retoma {la luz}, femenino.
+>
+v verbo: verbo; Palavra | verb; Word | palabra; en Juan 1, Cristo
+v principio: princípio | beginning | comienzo
+v con: com | with | en compañía de
+v todo: todo | all | entero, sin que falte nada
+v sin: sem | without | indica falta
+v nada: nada | nothing | ninguna cosa
+v resplandecer: resplandecer | to shine | brillar mucho
+v tinieblas=tiniebla: trevas | darkness | falta de luz
+v prevalecer: prevalecer | to prevail | vencer, imponerse
+v hombre: homem | man | ser humano; varón
+r {era} descreve o que já existia. | {era} describes what already existed. | {era} describe lo que ya existía.
+r Na passiva, o particípio concorda: {las cosas fueron hechas}. | In the passive, the participle agrees: {las cosas fueron hechas}. | En la pasiva, el participio concuerda: {las cosas fueron hechas}.
+r {él} retoma {el Verbo}; {ella} retoma {la luz}. | {él} looks back to {el Verbo}; {ella} looks back to {la luz}. | {él} retoma {el Verbo}; {ella} retoma {la luz}.
+n Por que Verbo | Why Verbo | Por qué Verbo :: {Verbo} vem do latim «verbum», que quer dizer «palavra». No espanhol comum, {verbo} é o termo da gramática. | {Verbo} comes from Latin "verbum", which means "word". In everyday Spanish, {verbo} is the grammar term "verb". | {Verbo} viene del latín «verbum», que quiere decir «palabra». En el español común, {verbo} es el término de la gramática.
+x En el principio era el Verbo [JHN.1.1] :: No princípio era o Verbo. | In the beginning was the Word. | Antes de todo ya existía la Palabra.
+x En él estaba la vida, y la vida era la luz de los hombres. [JHN.1.4] :: Nele estava a vida, e a vida era a luz dos homens. | In him was life, and the life was the light of men. | Tenía en sí el vivir, y con ello alumbraba a la humanidad.
+x La luz en las tinieblas resplandece [JHN.1.5] :: A luz resplandece nas trevas. | The light shines in the darkness. | La claridad brilla donde está oscuro.
+t Quem retoma quem | What refers to what | Qué retoma cada palabra
+h Palavra no texto | Word in the text | Palabra en el texto || Retoma | Refers to | Retoma || Versículo | Verse | Versículo
+- Este || el Verbo || 2
+- por él, sin él || el Verbo || 3
+- en él || el Verbo || 4
+- contra ella || la luz || 5
+? {era} em João 1:1 mostra: | {era} in John 1:1 shows: | {era} en Juan 1:1 muestra: :: algo que já existia | something that already existed | algo que ya existía ;; algo que aconteceu de uma vez | something that happened all at once | algo que ocurrió de una vez ;; algo que ainda vai existir | something still to come | algo que está por existir :: É o imperfeito: descreve sem marcar começo nem fim. | It is the imperfect: it describes without marking a beginning or an end. | Es el imperfecto: describe sin marcar comienzo ni fin.
+_ Complete com o particípio de {hacer}: «Todas las cosas fueron ___». | Fill in with the participle of {hacer}: "Todas las cosas fueron ___". | Completa con el participio de {hacer}: «Todas las cosas fueron ___». :: hechas :: Concorda com {las cosas}. | It agrees with {las cosas}. | Concuerda con {las cosas}. :: Com {ser}, o particípio segue o sujeito, aqui feminino plural. | With {ser}, the participle follows the subject, here feminine plural. | Con {ser}, el participio sigue al sujeto, aquí femenino plural.
+? Em {no prevalecieron contra ella}, {ella} é: | In {no prevalecieron contra ella}, {ella} is: | En {no prevalecieron contra ella}, {ella} es: :: la luz ;; la vida ;; el Verbo :: No versículo 5, quem brilha é {la luz}, e as trevas não prevaleceram contra ela. | In verse 5 it is {la luz} that shines, and the darkness did not prevail against it. | En el versículo 5 lo que brilla es {la luz}, y las tinieblas no prevalecieron contra ella.
+& Ligue o verbo ao seu tempo. | Match the verb with its tense. | Une el verbo con su tiempo. :: era = imperfeito | imperfect | imperfecto ;; resplandece = presente | present | presente ;; prevalecieron = pretérito | preterite | pretérito ;; ha sido = perfeito com {haber} | perfect with {haber} | perfecto con {haber} :: O texto passa do que já existia ao que se fez e ao que ainda brilha. | The text moves from what already existed to what was made and to what still shines. | El texto pasa de lo que ya existía a lo que se hizo y a lo que todavía brilla.
+
+# Leitura: Salmo 23 | Reading: Psalm 23 | Lectura: Salmo 23
+~ Jehová es mi pastor; nada me faltará
+@ leit
+% PSA.23.1-6
+<pt
+O salmo é quase todo feito de futuros e de possessivos curtos. Acompanhe também a quem o poeta fala.
+
+## Versículos 1 a 3: ele
+
+{Jehová es mi pastor; nada me faltará}. O sujeito de {faltará} é {nada}, e por vir antes do verbo não há {no}. Seguem futuros de «ele»: {me hará descansar} «me fará descansar», {me pastoreará}, {Confortará}, {Me guiará}. Fala-se de Deus na terceira pessoa.
+
+## Versículo 4: tu
+
+{Aunque ande} «ainda que eu ande»: {ande} é subjuntivo de {andar}, uma hipótese. {No temeré mal alguno}: {alguno} depois do nome nega com força. Então o poeta se volta para Deus: {tú estarás conmigo}. {Tu vara y tu cayado} são dois sujeitos, e por isso {infundirán} está no plural.
+
+## Versículo 5: ainda tu
+
+{Aderezas mesa} «preparas uma mesa» e {Unges mi cabeza} «unges a minha cabeça» estão no presente, com o {-s} de {tú}. {está rebosando} «está transbordando» é {estar} + gerúndio.
+
+## Versículo 6
+
+{el bien y la misericordia me seguirán}: outra vez dois sujeitos e plural. {moraré} «morarei» é «eu».
+>
+<en
+The psalm is made almost entirely of futures and short possessives. Notice also to whom the poet speaks.
+
+## Verses 1 to 3: he
+
+{Jehová es mi pastor; nada me faltará}. The subject of {faltará} is {nada}, and since it comes before the verb there is no {no}. Then come futures for "he": {me hará descansar} "he will make me rest", {me pastoreará}, {Confortará}, {Me guiará}. God is spoken of in the third person.
+
+## Verse 4: you
+
+{Aunque ande} "even if I walk": {ande} is the subjunctive of {andar}, a possibility. {No temeré mal alguno}: {alguno} after the noun denies strongly. Then the poet turns to God: {tú estarás conmigo}. {Tu vara y tu cayado} "your rod and your staff" are two subjects, so {infundirán} is plural.
+
+## Verse 5: still you
+
+{Aderezas mesa} "you prepare a table" and {Unges mi cabeza} "you anoint my head" are in the present, with the {-s} of {tú}. {está rebosando} "is overflowing" is {estar} + gerund.
+
+## Verse 6
+
+{el bien y la misericordia me seguirán}: two subjects again, and plural. {moraré} "I will dwell" is "I".
+>
+<es
+El salmo está hecho casi por entero de futuros y de posesivos cortos. Fíjate también en a quién habla el poeta.
+
+## Versículos 1 a 3: él
+
+{Jehová es mi pastor; nada me faltará}. El sujeto de {faltará} es {nada}, y como va delante del verbo no hay {no}. Siguen futuros de «él»: {me hará descansar}, {me pastoreará}, {Confortará}, {Me guiará}. Se habla de Dios en tercera persona.
+
+## Versículo 4: tú
+
+{Aunque ande}: {ande} es subjuntivo de {andar}, una hipótesis. {No temeré mal alguno}: {alguno} detrás del nombre niega con fuerza. Entonces el poeta se dirige a Dios: {tú estarás conmigo}. {Tu vara y tu cayado} son dos sujetos, y por eso {infundirán} está en plural.
+
+## Versículo 5: todavía tú
+
+{Aderezas mesa}, es decir, «preparas la mesa», y {Unges mi cabeza} están en presente, con la {-s} de {tú}. {está rebosando} es {estar} + gerundio: la copa se derrama de llena.
+
+## Versículo 6
+
+{el bien y la misericordia me seguirán}: otra vez dos sujetos y plural. {moraré} es de «yo» y quiere decir «viviré».
+>
+v pasto: pasto | pasture | hierba que come el ganado
+v reposo: repouso | rest | descanso, calma
+v guiar: guiar | to guide | mostrar el camino
+v senda: vereda | path | camino estrecho
+v valle: vale | valley | terreno bajo entre montes
+v sombra: sombra | shadow | zona sin luz
+v vara: vara | rod | palo largo y delgado
+v cayado: cajado | staff | bastón de pastor
+v aliento: ânimo, fôlego | courage, breath | ánimo; respiración
+v copa: taça, cálice | cup | vaso para beber
+v aceite: óleo, azeite | oil | líquido graso de la oliva
+v misericordia: misericórdia | mercy | compasión que perdona y ayuda
+r {aunque} + subjuntivo: uma hipótese, {Aunque ande}. | {aunque} + subjunctive: a possibility, {Aunque ande}. | {aunque} + subjuntivo: una hipótesis, {Aunque ande}.
+r Dois sujeitos pedem verbo no plural: {me infundirán}, {me seguirán}. | Two subjects take a plural verb: {me infundirán}, {me seguirán}. | Dos sujetos piden verbo en plural: {me infundirán}, {me seguirán}.
+r {-s} no verbo: o poeta fala com Deus, {Unges}. | {-s} on the verb: the poet speaks to God, {Unges}. | {-s} en el verbo: el poeta habla con Dios, {Unges}.
+n Duas palavras que enganam | Two words to watch | Dos palabras con historia :: {aceite} é azeite ou óleo; em português, «aceite» é outra coisa. {largos días} são «longos dias»: em espanhol {largo} é «comprido», não «largo», que se diz {ancho}. | {aceite} is "oil". {largos días} are "long days": in Spanish {largo} means "long", not "large", which is {grande}; "wide" is {ancho}. | {aceite} viene del árabe y nombraba el jugo de la aceituna. En {largos días}, {largo} habla de la duración; {ancho} habla de la medida de lado a lado.
+x Jehová es mi pastor; nada me faltará. [PSA.23.1] :: Jeová é o meu pastor; nada me faltará. | Jehovah is my shepherd; I will lack nothing. | Dios cuida de mí, y tendré cuanto necesite.
+x Aunque ande en valle de sombra de muerte [PSA.23.4] :: Ainda que eu ande por um vale de sombra de morte | Even if I walk in a valley of the shadow of death | Incluso si paso por el lugar más oscuro
+x Unges mi cabeza con aceite; mi copa está rebosando. [PSA.23.5] :: Unges a minha cabeça com óleo; o meu cálice está transbordando. | You anoint my head with oil; my cup is overflowing. | Me perfumas como a un invitado, y me sirves de sobra.
+t Quem é o sujeito | Who is the subject | Quién es el sujeto
+h Verbo | Verb | Verbo || Sujeito | Subject | Sujeto || Versículo | Verse | Versículo
+- faltará || nada || 1
+- me guiará || Jehová || 3
+- temeré || yo || 4
+- infundirán || tu vara y tu cayado || 4
+- unges || tú || 5
+- me seguirán || el bien y la misericordia || 6
+? Por que {infundirán} está no plural? | Why is {infundirán} plural? | ¿Por qué está {infundirán} en plural? :: o sujeito é {tu vara y tu cayado} | the subject is {tu vara y tu cayado} | el sujeto es {tu vara y tu cayado} ;; o sujeito é {Jehová} | the subject is {Jehová} | el sujeto es {Jehová} ;; o sujeito é {valle} | the subject is {valle} | el sujeto es {valle} :: Duas coisas dão ânimo ao poeta, e o verbo conta as duas. | Two things give the poet courage, and the verb counts both. | Dos cosas dan ánimo al poeta, y el verbo cuenta las dos.
+_ Complete com o futuro de {temer}: «No ___ mal alguno» (eu). | Fill in with the future of {temer}: "No ___ mal alguno" (I). | Completa con el futuro de {temer}: «No ___ mal alguno» (yo). :: temeré :: Infinitivo inteiro + o final de «eu». | Whole infinitive + the "I" ending. | Infinitivo entero + el final de «yo». :: O futuro de «eu» termina em {-é}, com acento. | The "I" future ends in {-é}, with an accent. | El futuro de «yo» termina en {-é}, con tilde.
+? A partir de qual versículo o poeta fala diretamente com Deus? | From which verse does the poet speak directly to God? | ¿Desde qué versículo habla el poeta directamente con Dios? :: 4 ;; 1 ;; 6 :: No versículo 4 aparece {tú estarás conmigo}. Até ali Deus era «ele», e no 6 volta a sê-lo. | In verse 4 comes {tú estarás conmigo}. Until then God was "he", and in verse 6 is so again. | En el versículo 4 aparece {tú estarás conmigo}. Hasta ahí Dios era «él», y en el 6 vuelve a serlo.
+& Ligue o verbo à pessoa. | Match the verb with the person. | Une el verbo con la persona. :: moraré = yo ;; unges = tú ;; guiará = él ;; seguirán = ellos :: O final do verbo basta para saber quem age em cada linha. | The verb ending is enough to know who acts in each line. | El final del verbo basta para saber quién actúa en cada línea.

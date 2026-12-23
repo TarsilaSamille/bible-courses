@@ -2,144 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 31,
-  title: T('Los pronombres interrogativos'),
-  subtitle: T('¿qué? ¿quién? ¿cuál? — ¡con acento!'),
-  section: T('Los pronombres'),
-  body: C(`## El acento es la firma
+  title: T('Los números'),
+  subtitle: T('dos, doce, cien; primero, tercer día'),
+  section: T('Los números y la oración'),
+  bibleRef: ['JHN.20.24', 'JHN.20.1', 'LUK.10.35'],
+  body: C(`Los cardinales cuentan: {uno}, {dos}, {tres}. Los ordinales ponen en orden: {primero}, {segundo}, {tercero}.
 
-Todo interrogativo español es **tónico** y por eso **lleva acento siempre**, al contrario que el relativo: {¿qué?} «¿qué?» frente a {que} «que» · {¿quién?} «¿quién?» frente a {quien} «quien» · {¿cuál?} «¿cuál?» frente a {cual} «cual» · {¿cuándo?}, {¿dónde?}, {¿cómo?}, {¿cuánto?}.
+## De 0 a 29
 
-Lo mismo vale en las preguntas **indirectas**: {No sé qué quiere} «no sé qué quiere» · {Dime dónde está} «dime dónde está».
+De {cero} a {quince} cada número tiene su nombre. Del 16 al 29 se escribe todo junto: {dieciséis}, {diecisiete}, {veintiuno}, {veintidós}.
 
-## {por qué} frente a {porque}
+## Del 30 en adelante
 
-La pregunta va **separada** y acentuada: {¿Por qué?} «¿por qué?»
-La respuesta va **junto** y sin acento: {Porque} «porque» · {porque Dios lo hizo así} «porque Dios lo hizo así».
+Las decenas se unen con {y}: {treinta y uno}, {cuarenta y dos}. La {y} solo va entre decena y unidad: {ciento cinco}, {doscientos veinte}.
 
-Cuando {porque} significa «para que» con subjuntivo, también va junto: {Lo hizo porque viniera} «lo hizo porque viniera».
+## Cien y las centenas
 
-## Qué interrogativo para qué
+{cien} va ante el nombre y ante {mil}: {cien ovejas}. {ciento} va ante un número menor: {ciento diez}. Las centenas concuerdan: {doscientas ovejas}. Tres son irregulares: {quinientos}, {setecientos}, {novecientos}. {mil} no cambia: {dos mil}. {millón} pide {de} ante el nombre: {un millón de hombres}.
 
-{¿Quién?} personas: {¿Quién es?} «¿quién es?» (Mt 16.15) · {¿Quién dices que soy?} «¿quién dices que soy?»
-{¿Qué?} cosas, ideas, identidad: {¿Qué es esto?} «¿qué es esto?» · {¿Qué es la verdad?} «¿qué es la verdad?» (Jn 18.38).
-{¿Cuál?} elección: {¿Cuál quieres?} «¿cuál quieres?» · {¿Cuál de los dos?} · {¿Cuál es tu nombre?} «¿cuál es tu nombre?».
+## uno se acorta
 
-**{¿Cuál?} + {ser} = identidad** (el nombre), **{¿Qué?} + {ser} = definición** (la naturaleza): {¿Cuál es tu nombre?} frente a {¿Qué es Dios?}
+{un} ante masculino: {veintiún días}, {treinta y un días}. En femenino, {veintiuna casas}.
 
-## El marco ¿…?
+## Los ordinales
 
-La pregunta abre con {¿} y cierra con {?}, y el sujeto se queda **después** del verbo (sin inversión como el inglés):
-
-{¿Dónde moras?} «¿dónde moras?» (Jn 1.38) · {¿Por qué lloras?} «¿por qué lloras?» (Jn 20.13) · {¿Qué buscáis?} «¿qué buscáis?» (Jn 1.38) · {¿Puede Dios perdónar?} «¿puede Dios perdónar?»
-
-La misma palabra en sentido afirmativo pierde las señales: {Dios es amor} «Dios es amor».
-
-## Europeo × americano
-
-El marco es idéntico. Cambia el vocabulario: España usa {vosotros} en las preguntas de plural; América, {ustedes}. En la oralidad americana es muy común la pregunta de confirmación {¿no?}, {¿verdad?} «¿no?», igual que en portugués.`),
+Concuerdan y van en general delante del nombre: {la segunda vez}. {primero} y {tercero} se acortan: {el primer día}, {el tercer día}. Después de {décimo}, en el uso diario se prefiere el cardinal: {el capítulo doce}.`),
   vocab: [
-    V('qué', 'qué', 'qué (¡acentuado!)'),
-    V('quién', 'quién', 'quién (¡acentuado!)'),
-    V('cuál', 'cuál', 'cuál'),
-    V('por qué', 'por qué', 'por qué (¡separado!)'),
-    V('porque', 'porque', 'porque (¡respuesta!)'),
-    V('dónde', 'dónde', 'dónde'),
-    V('cuánto', 'cuánto', 'cuánto'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿«¿por qué?» frente a «porque»?'),
-    options: [
-      T('Iguales'),
-      T('Pregunta (¡separado!) frente a respuesta (¡junto!)'),
-      T('Lo contrario'),
-      T('Error'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa: «¿___ es la verdad?» (¿qué es la verdad? Jn 18.38)'),
-      answer: 'Qué',
-      hint: T('Definición de naturaleza = «qué».'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cómo se pregunta el NOMBRE de alguien?'),
-      options: [
-        T('¿Qué es tu nombre?'),
-        T('¿Cuál es tu nombre?'),
-        T('¿Quién es tu nombre?'),
-        T('¿Dónde es tu nombre?'),
-      ],
-      answer: 1,
-      hint: T('Regla §3: cuál + ser = identidad.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el interrogativo con su uso'),
-      pairs: [
-        { a: T('{¿Quién?}'), b: T('personas') },
-        { a: T('{¿Qué?}'), b: T('cosas e identidad') },
-        { a: T('{¿Cuál?}'), b: T('elección') },
-        { a: T('{¿Por qué?}'), b: T('causa (pregunta, separado)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('dos', 'dos', 'uno más uno'),
+    V('diez', 'diez', 'nueve más uno'),
+    V('ciento', 'ciento', 'diez decenas'),
+    V('mil', 'mil', 'diez veces cien'),
+    V('millón', 'millón', 'mil veces mil'),
+    V('primero', 'primero', 'que va delante de todos'),
+    V('segundo', 'segundo', 'que sigue al primero'),
+    V('tercero', 'tercero', 'que sigue al segundo'),
+    V('semana', 'semana', 'siete días seguidos'),
+    V('capítulo', 'capítulo', 'parte de un libro'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El interrogativo lleva acento siempre; el relativo nunca: ¿qué? frente a que, ¿quién? frente a quien.',
-      ),
-    },
-    { n: '2', text: T('¿Por qué? es la pregunta, separado; porque es la respuesta, junto.') },
-    { n: '3', text: T('Quién = persona; qué = cosa o definición; cuál = elección o identidad.') },
-    {
-      n: '4',
-      text: T('La pregunta abre con «¿» y cierra con «?»; el sujeto queda después del verbo.'),
-    },
+    { n: '1', text: T('Del 16 al 29 en una palabra; desde el 31, decena + {y} + unidad.') },
+    { n: '2', text: T('Las centenas concuerdan: {doscientos hombres}, {doscientas mujeres}.') },
+    { n: '3', text: T('{primer} y {tercer} ante masculino singular.') },
   ],
   notes: [
-    {
-      label: T('El tónico en la pregunta'),
-      text: T(
-        'La forma acentuada {qué}, {quién}, {cuál} es la tónica — pronombre o sustantivo. En {¿Qué es esto?}, {qué} es pronombre: «qué». En {¿Qué libro es?} es sustantivo.',
-      ),
-    },
+    { label: T('Fechas y reyes'), text: T('La fecha usa el cardinal: {el dos de mayo}; para el día 1 se dice {el primero de mayo} o {el uno de mayo}. Con los reyes, ordinal hasta diez, {Felipe II} se lee {Felipe segundo}, y después cardinal, {Alfonso XIII} se lee {Alfonso trece}.') },
   ],
   examples: [
-    { text: '{¿Dónde moras?}', gloss: T('¿Dónde moras? (Jn 1.38)') },
-    { text: '{¿Qué es la verdad?}', gloss: T('¿Qué es la verdad? (Jn 18.38 — Pilato)') },
-    { text: '{¿Quién dices que soy?}', gloss: T('¿Quién dices que soy? (Mt 16.15)') },
-    { text: '{porque Dios lo hizo así}', gloss: T('Porque Dios lo hizo así (¡respuesta, junto!)') },
+    { text: 'El primer día de la semana', gloss: T('al comenzar una semana nueva') },
+    { text: 'Pero Tomás, uno de los doce, llamado Dídimo', gloss: T('Pero Tomás, miembro del grupo de Jesús, de sobrenombre Dídimo') },
+    { text: 'sacó dos denarios, y los dio al mesonero', gloss: T('Pagó con un par de monedas al dueño del mesón.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Interrogativos'),
-      head: [T('Palabra'), T('Traducción'), T('Se usa para'), T('Ejemplo')],
-      rows: [
-        ['{qué}', T('qué'), T('identidad, cosa'), '{¿Qué es esto?}'],
-        ['{quién}', T('quién'), T('persona'), '{¿Quién es?}'],
-        ['{cuál}', T('cuál'), T('elección'), '{¿Cuál quieres?}'],
-        ['{cuándo}', T('cuándo'), T('tiempo'), '{¿Cuándo vendrás?}'],
-        ['{dónde}', T('dónde'), T('lugar'), '{¿Dónde moras?}'],
-        ['{cómo}', T('cómo'), T('modo'), '{¿Cómo lo harás?}'],
-        ['{por qué}', T('por qué'), T('causa'), '{¿Por qué lloras?}'],
-        ['{cuánto}', T('cuánto'), T('cantidad'), '{¿Cuánto tiempo?}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — qué × cuál'),
-      head: [T('Pregunta'), T('Respuesta'), T('Tipo')],
-      rows: [
-        ['{¿Qué es Dios?}', T('Dios es espíritu'), T('definición (naturaleza)')],
-        ['{¿Cuál es tu nombre?}', T('Mi nombre es Juan'), T('identidad')],
-        ['{¿Qué libro lees?}', T('El Apocalipsis'), T('cosa concreta')],
-        ['{¿Cuál libro lees?}', T('¿Juan o Romanos?'), T('elección')],
-      ],
-    },
+    { caption: T('Números que piden atención'), head: [T('Número'), T('Escritura')], rows: [['11, 12, 13, 14, 15', 'once, doce, trece, catorce, quince'], ['16, 17, 18, 19', 'dieciséis, diecisiete, dieciocho, diecinueve'], ['20, 30, 40, 50', 'veinte, treinta, cuarenta, cincuenta'], ['60, 70, 80, 90', 'sesenta, setenta, ochenta, noventa'], ['500, 700, 900', 'quinientos, setecientos, novecientos']] },
+    { caption: T('Los ordinales'), head: [T('Número'), 'Ordinal', T('Número'), 'Ordinal'], rows: [['1', 'primero', '6', 'sexto'], ['2', 'segundo', '7', 'séptimo'], ['3', 'tercero', '8', 'octavo'], ['4', 'cuarto', '9', 'noveno'], ['5', 'quinto', '10', 'décimo']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cómo se escribe «300 ovejas»?'), options: [T('trescientos ovejas'), T('trescientas ovejas'), T('tres cien ovejas')], answer: 1, explanation: T('Las centenas concuerdan con el nombre, y {oveja} es femenino.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe con letras el número 16. «___ años».'), answer: 'dieciséis', hint: T('Una sola palabra, con tilde.'), explanation: T('Del 16 al 29 los números se escriben juntos. Este termina en {-s} con la fuerza al final, por eso lleva tilde.') },
+    { kind: 'choose', prompt: T('¿Qué expresión es correcta?'), options: [T('el tercero día'), T('el tercer día'), T('el tres día')], answer: 1, explanation: T('{tercero} pierde la {-o} ante nombre masculino singular.') },
+    { kind: 'match', prompt: T('Une el cardinal con el ordinal.'), pairs: [{ a: 'cinco', b: 'quinto' }, { a: 'seis', b: 'sexto' }, { a: 'siete', b: 'séptimo' }, { a: 'ocho', b: 'octavo' }], answer: [0, 1, 2, 3], explanation: T('El ordinal dice el lugar en la fila; el cardinal, la cantidad.') },
   ],
 };

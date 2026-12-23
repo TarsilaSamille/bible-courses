@@ -2,134 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
-  title: T('El plural de los sustantivos'),
-  subtitle: T('-s, -es — y los invariables'),
-  section: T('Los sustantivos'),
-  body: C(`## Las tres reglas
+  title: T('Los adjetivos'),
+  subtitle: T('el buen pastor, un mandamiento nuevo'),
+  section: T('Adjetivos y adverbios'),
+  bibleRef: ['JHN.10.11', 'JHN.13.34', 'JHN.15.1'],
+  body: C(`El adjetivo dice cómo es el nombre y concuerda con él en género y número.
 
-**Vocal + -s**: {libro} → {libros} · {madre} → {madres} · {palabra} → {palabras} · {día} → {días}.
+## La concordancia
 
-**Consonante + -es**: {pan} → {panes} · {reloj} → {relojes} · {joven} → {jóvenes} · {árbol} → {árboles}.
+Los terminados en {-o} tienen cuatro formas: {nuevo}, {nueva}, {nuevos}, {nuevas}. Los terminados en {-e} y muchos en consonante cambian solo en plural: {fuerte}, {fuertes}; {fácil}, {fáciles}. Los de lugar en consonante añaden {-a}: {español}, {española}; y también los en {-dor}: {trabajador}, {trabajadora}.
 
-**-z → -ces**: {luz} → {luces} · {vez} → {veces} · {voz} → {voces} · {cruz} → {cruces} · {raíz} → {raíces}.
+## El lugar
 
-## El plural toca el acento
+Lo normal es que vaya después del nombre: {la vid verdadera}. Delante, expresa una valoración o destaca una cualidad: {el buen pastor}.
 
-La terminación nueva puede desplazar la sílaba tónica, y el acento hay que rehacerlo:
+## Los que se acortan
 
-• {árbol} → {árboles}: ¡pierde el acento! Pasa a ser grave terminada en consonante, que es la regla natural.
-• {joven} → {jóvenes}: ¡gana acento! {joven} era aguda terminada en {n}; {jóvenes} es esdrújula, así que el acento es obligatorio.
-• {limón} → {limones}: pierde el acento por la misma razón que {árbol}.
+Ante un nombre masculino singular, {bueno}, {malo}, {primero} y {tercero} pierden la {-o}: {buen día}, {mal día}, {primer día}, {tercer día}. {grande} pasa a {gran} ante los dos géneros: {gran gozo}, {gran voz}. Este acortamiento se llama apócope.
 
-## Invariables
+## El lugar cambia el sentido
 
-Los sustantivos terminados en {-s} con la última sílaba **átona** no llevan marca de plural:
-
-• {el lunes} → {los lunes} «los lunes»
-• {el martes} → {los martes}
-• {el análisis} → {los análisis}
-• {la crisis} → {las crisis} · {la tesis} → {las tesis}
-
-Los días de la semana son irregulares: {el lunes} pero {los martes}, {los miércoles}, {los viernes}, {los sábados}, {los domingos}: la marca está solo en el artículo.
-
-## El cuerpo humano
-
-El cuerpo humano tiene plurales irregulares: {el pie} → {los pies} · {la mano} → {las manos} · {el diente} → {los dientes} · {el hombre} → {los hombres}.
-
-## Europa × América
-
-Las reglas del plural no cambian. Lo que cambia es el plural de los sustantivos cultos: España {los análisis}; América conserva a menudo la forma latina {los analyses}.`),
+{un hombre pobre} no tiene dinero; {un pobre hombre} da lástima. {un hombre grande} es corpulento; {un gran hombre} es notable.`),
   vocab: [
-    V('libros', 'libro', 'libros (+s)'),
-    V('luces', 'luz', 'luces (¡z→c!)'),
-    V('árboles', 'árbol', 'árboles (¡pierde el acento!)'),
-    V('los lunes', 'lunes', 'los lunes (¡invariable!)'),
-    V('los pies', 'pie', 'los pies'),
-    V('jóvenes', 'joven', 'jóvenes (¡gana acento!)'),
-    V('las palabras', 'palabra', 'las palabras (Jn 1.1)'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Completa: «luz → ___» (luces)'),
-    answer: 'luces',
-    hint: T('La z se convierte en c + es.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Plural de «árbol»: ___ (¡sin acento!)'),
-      answer: 'árboles',
-      hint: T('Regla §2: el plural desplaza el acento.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué sustantivo es invariable?'),
-      options: [
-        T('{el lunes} → {los lunes}'),
-        T('{el libro} → {los libros}'),
-        T('{la luz} → {las luces}'),
-        T('{la mano} → {las manos}'),
-      ],
-      answer: 0,
-      hint: T('Termina en -s con la última sílaba átona.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Escribe el plural de «pie»: los ___ (los pies)'),
-      answer: 'pies',
-      hint: T('Plural irregular del cuerpo.'),
-    },
+    V('nuevo', 'nuevo', 'que acaba de hacerse o aparecer'),
+    V('fuerte', 'fuerte', 'que tiene fuerza'),
+    V('fácil', 'fácil', 'que cuesta poco trabajo'),
+    V('verdadero', 'verdadero', 'que es cierto, auténtico'),
+    V('grande', 'grande', 'de mucho tamaño o importancia'),
+    V('malo', 'malo', 'contrario de bueno'),
+    V('pobre', 'pobre', 'que tiene poco'),
+    V('mandamiento', 'mandamiento', 'orden, precepto'),
+    V('gozo', 'gozo', 'alegría'),
+    V('vid', 'vid', 'planta que da uvas'),
   ],
   rules: [
-    { n: '1', text: T('Vocal + -s; consonante + -es; -z se vuelve -ces.') },
-    {
-      n: '2',
-      text: T(
-        'El plural puede robar o dar acento: árbol → arboles (¡pierde!), joven → jóvenes (¡ganha!).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Los sustantivos en -s con última sílaba átona son invariables: los lunes, las crisis.',
-      ),
-    },
+    { n: '1', text: T('El adjetivo concuerda con el nombre: {vida nueva}, {cielos nuevos}.') },
+    { n: '2', text: T('{buen}, {mal}, {primer}, {tercer} ante masculino singular.') },
+    { n: '3', text: T('{gran} ante nombre singular, masculino o femenino.') },
   ],
   notes: [
-    {
-      label: T('Agrupación del plural'),
-      text: T(
-        'Los plurales siguen tres familias: -{es} tras consonante ({ciudades}), -{es} tras {-z} ({cielo} → {cielos}, la {z} pasa a {ce}) y {-s} en el resto. Con {-ón} la regla cambia otra vez: {cansión} → {cansiones}.',
-      ),
-    },
+    { label: T('santo y san'), text: T('Ante nombre propio masculino se usa {san}: {san Juan}, {san Pablo}. Ante {To-} y {Do-} queda entero: {santo Tomás}, {santo Domingo}.') },
   ],
   examples: [
-    { text: '{libros}', gloss: T('Libros.') },
-    { text: '{luces}', gloss: T('Luces (¡z→c!).') },
-    { text: '{los pies}', gloss: T('Los pies.') },
-    { text: '{los árboles}', gloss: T('Los árboles (¡el acento desapareció!).') },
+    { text: 'Yo soy la vid verdadera', gloss: T('Soy la auténtica planta de uvas.') },
+    { text: 'Un mandamiento nuevo os doy', gloss: T('Les dejo un precepto que no tenían.') },
+    { text: 'el buen pastor su vida da por las ovejas', gloss: T('Quien cuida bien del rebaño muere por él.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Plurales regulares'),
-      head: [T('Termina en'), T('Plural'), T('Ejemplo')],
-      rows: [
-        ['vogal', '+ -s', '{libros}'],
-        ['consoante', '+ -es', '{panes}'],
-        ['-z', '-ces', '{luces}'],
-        ['-s átono', T('¡invariable!'), '{los lunes}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Plurales irregulares'),
-      head: [T('Singular'), T('Plural'), T('Nota')],
-      rows: [
-        ['{el pie}', '{los pies}', T('pie')],
-        ['{la mano}', '{las manos}', T('mano')],
-        ['{el diente}', '{los dientes}', T('diente')],
-        ['{el lunes}', '{los lunes}', T('-s átono: solo cambia el artículo')],
-        ['{el árbol}', '{los árboles}', T('pierde el acento')],
-      ],
-    },
+    { caption: T('Formas del adjetivo'), head: [T('Masculino'), T('Femenino'), 'Plural'], rows: [['nuevo', 'nueva', 'nuevos, nuevas'], ['fuerte', 'fuerte', 'fuertes'], ['fácil', 'fácil', 'fáciles'], ['español', 'española', 'españoles, españolas']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué expresión es correcta?'), options: [T('un bueno pastor'), T('un buen pastor'), T('un buena pastor')], answer: 1, explanation: T('Ante nombre masculino singular, {bueno} se acorta en {buen}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con {grande}: «una ___ voz».'), answer: 'gran', hint: T('Forma corta, delante del nombre.'), explanation: T('{grande} se acorta en {gran} ante nombre singular, también en femenino.') },
+    { kind: 'choose', prompt: T('{un pobre hombre} es un hombre:'), options: [T('sin dinero'), T('que da lástima'), T('que pide limosna')], answer: 1, explanation: T('Delante del nombre, {pobre} muestra lo que siente quien habla. Detrás, trata del dinero.') },
+    { kind: 'match', prompt: T('Une el masculino con el femenino.'), pairs: [{ a: 'nuevo', b: 'nueva' }, { a: 'español', b: 'española' }, { a: 'trabajador', b: 'trabajadora' }, { a: 'fuerte', b: 'fuerte' }], answer: [0, 1, 2, 3], explanation: T('{-e} sirve para los dos géneros; {-o} pasa a {-a}; {español} y {trabajador} añaden {-a}.') },
   ],
 };

@@ -2,126 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 17,
-  title: T('The imperfect'),
-  subtitle: T('hablaba — scene, habit, description'),
+  title: T('The future and the conditional'),
+  subtitle: T('faltará, vendré, daría'),
   section: T('Verbs'),
-  body: C(`## The scene
+  bibleRef: ['PSA.23.1', 'MAT.22.39', 'JHN.4.10'],
+  body: C(`Both tenses use the whole infinitive as their base, for all three families.
 
-The imperfect describes the **background**: state, habit, description, ongoing action that serves as a backdrop for an event. Only three endings: {-aba} for {-ar}, {-ía} for {-er} and {-ir}.
+## The future
 
-{hablaba}, {hablabas}, {hablaba}, {hablábamos}, {hablabais}, {hablaban} · {comía} · {vivía}.
+Infinitive + {-é}, {-ás}, {-á}, {-emos}, {-éis}, {-án}: {hablaré} "I will speak", {creerás} "you will believe", {vivirán} "they will live". Only "we" has no accent: {hablaremos}.
 
-## Only three irregulars
+## The conditional
 
-{ser} → {era} · {ir} → {iba} · {ver} → {veía}. Everything else is regular.
+Infinitive + {-ía}, {-ías}, {-ía}, {-íamos}, {-íais}, {-ían}: {hablaría} "I would speak".
 
-## Four uses
+## Bases that change
 
-1. **Description**: {Era ciego} "he was blind" (John 9:25) — the prior state.
-2. **Habit**: {Orábamos juntos} "we used to pray together".
-3. **Ongoing action (background)**: {Mientras oraba, vino} "while he prayed, someone came" — the preterite marks the interrupting event.
-4. **Atmosphere**: {era de noche} "it was night" (John 13:30).
+They are the same in both tenses: {tendré} "I will have", {vendré} "I will come", {pondré} "I will put", {saldré} "I will go out", {podré} "I will be able", {sabré} "I will know", {haré} "I will do", {diré} "I will say", {querré} "I will want", {habrá} "there will be".
 
-## The pair that reveals the meaning
+## What they are for
 
-{Mientras oraba, vino} — the imperfect centers Adam praying, and the preterite announces the arrival. The same contrast explains {Leyó mientras escribía} "he read while he wrote": both verbs are in the same scene, but {vino} carries the focus.
+The future announces, promises and, in biblical law, commands: {amarás} "you shall love". It also makes a guess: {¿quién será?} "who can it be?". The conditional says what would happen: {te daría agua} "he would give you water". It also makes a request polite.
 
-## Past progressive
+## One word, not two
 
-{estar} in the imperfect + gerund: {estaba orando} · {estaban durmiendo}.
-
-## A note on the biblical style
-
-Mark's Gospel was written in Greek **in the imperfect** ({andaba sobre el mar}, Mark 4:39), which gives the narrative voice motion. John, by contrast, uses the aorist, producing a flat, staccato report.`),
+English needs "will" and "would"; Spanish puts everything in the ending. A pronoun goes before the verb: {te daré} "I will give you".`),
   vocab: [
-    V('hablaba', 'hablar', 'spoke (imp.)'),
-    V('era', 'ser', 'was (irregular!)'),
-    V('iba', 'ir', 'went (irregular!)'),
-    V('veía', 'ver', 'saw (irregular!)'),
-    V('mientras', 'mientras', 'while'),
-    V('estaba orando', 'orar', 'was praying'),
-    V('era de noche', 'noche', 'it was night (John 13:30)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('The 3 imperfect irregulars?'),
-    options: [
-      T('ser, ir, ver (era, iba, veía)'),
-      T('ser, estar, haber'),
-      T('dar, ver, saber'),
-      T('None (all regular)'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Imperfect of "ir" (3rd person): ___ (he went)'),
-      answer: 'iba',
-      hint: T('Rule §2: only three irregulars.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In "Mientras oraba, vino", which verb is the EVENT?'),
-      options: [T('{oraba} (imperfect)'), T('{vino} (preterite)'), T('{mientras}'), T('Both')],
-      answer: 1,
-      hint: T('Rule §3: the preterite cuts the scene.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the use to the example'),
-      pairs: [
-        { a: T('description'), b: T('{Era ciego}') },
-        { a: T('habit'), b: T('{Orábamos juntos}') },
-        { a: T('progressive'), b: T('{estaba orando}') },
-        { a: T('atmosphere'), b: T('{era de noche}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('faltar', 'faltar', 'to be lacking'),
+    V('prójimo', 'prójimo', 'neighbor'),
+    V('mismo', 'mismo', 'same; self'),
+    V('preparar', 'preparar', 'to prepare'),
+    V('resucitar', 'resucitar', 'to rise from the dead'),
+    V('mañana', 'mañana', 'tomorrow'),
+    V('quién', 'quién', 'who'),
+    V('responder', 'responder', 'to answer'),
+    V('ley', 'ley', 'law'),
+    V('reino', 'reino', 'kingdom'),
   ],
   rules: [
-    { n: '1', text: T('Only three endings: -aba, -ía.') },
-    { n: '2', text: T('Only three irregulars: ser→era, ir→iba, ver→veía.') },
-    { n: '3', text: T('Imperfect = background, preterite = event: Mientras oraba, vino.') },
-    { n: '4', text: T('Estar in the imperfect + gerund = past progressive: estaba orando.') },
+    { n: '1', text: T('Infinitive + {-é}, {-ás}, {-á}, {-emos}, {-éis}, {-án}.') },
+    { n: '2', text: T('Infinitive + {-ía}, {-ías}, {-ía}, {-íamos}, {-íais}, {-ían}.') },
+    { n: '3', text: T('Same base in both: {tendré}, {tendría}; {haré}, {haría}.') },
   ],
   notes: [
-    {
-      label: T('The imperfect in three jobs'),
-      text: T(
-        'The same tense paints setting, habit and state description. {Llovía} can be "it was raining" (rain in progress) or "it used to rain" (habit): what differs is the surroundings, not the form.',
-      ),
-    },
+    { label: T('The commanding future'), text: T('In the commandments the future is an order: {No matarás} "you shall not kill". The form is future, the force is law.') },
   ],
   examples: [
-    {
-      text: '{Mientras oraba, vino}',
-      gloss: T('While he prayed, he came (Gen 3:9 — background vs event).'),
-    },
-    { text: '{era de noche}', gloss: T('It was night (John 13:30 — atmosphere).') },
-    { text: '{estaba orando}', gloss: T('He was praying (past progressive).') },
+    { text: 'nada me faltará', gloss: T('I will lack nothing.') },
+    { text: 'Amarás a tu prójimo como a ti mismo.', gloss: T('You shall love your neighbor as yourself.') },
+    { text: 'tú le pedirías, y él te daría agua viva', gloss: T('You would ask him, and he would give you living water.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Imperfect × preterite'),
-      head: [T('Preterite (event)'), T('Imperfect (background)'), T('Meaning')],
-      rows: [
-        ['{Vino}', '{oraba}', T('he came while he prayed')],
-        ['{Leyó}', '{escribía}', T('he read while he wrote')],
-        ['{Habló}', '{era niño}', T('he spoke (he was a child)')],
-        ['{Murió}', '{vivía en Galilea}', T('he died (he lived in Galilee)')],
-      ],
-    },
-    {
-      caption: T('Table 2 — Imperfect: uses and examples'),
-      head: [T('Use'), T('Example'), T('Reference')],
-      rows: [
-        ['descrição', '{Era ciego}', 'Jo 9.25'],
-        ['hábito', '{Orábamos juntos}', '1 Ts 5.17'],
-        ['fundo em curso', '{Mientras oraba, vino}', 'Gn 3.9'],
-        ['atmosfera', '{era de noche}', 'Jn 13.30'],
-        ['idade', '{Jesús tenía treinta años}', 'Lc 3.23'],
-      ],
-    },
+    { caption: T('Future and conditional'), head: [T('Person'), 'amar', 'tener', T('amar (conditional)')], rows: [['yo', 'amaré', 'tendré', 'amaría'], ['tú', 'amarás', 'tendrás', 'amarías'], ['él, ella, usted', 'amará', 'tendrá', 'amaría'], ['nosotros', 'amaremos', 'tendremos', 'amaríamos'], ['vosotros', 'amaréis', 'tendréis', 'amaríais'], ['ellos, ustedes', 'amarán', 'tendrán', 'amarían']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What is the "I" future of {venir}?'), options: [T('veniré'), T('vendría'), T('vendré')], answer: 2, explanation: T('The base of {venir} is {vendr-}. {vendría} is the conditional.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Ellos ___ en paz" ({vivir}, future).'), answer: 'vivirán', hint: T('Whole infinitive and the "they" ending.'), explanation: T('The "they" future is {-án}, with an accent.') },
+    { kind: 'choose', prompt: T('{Te daría agua} means:'), options: [T('he will certainly give it'), T('he gave it yesterday'), T('he would give it, given a condition')], answer: 2, explanation: T('{-ía} on the infinitive is the conditional: it depends on a condition.') },
+    { kind: 'match', prompt: T('Match the infinitive with its future form.'), pairs: [{ a: 'poder', b: 'podré' }, { a: 'hacer', b: 'haré' }, { a: 'decir', b: 'diré' }, { a: 'salir', b: 'saldré' }], answer: [0, 1, 2, 3], explanation: T('The endings are regular; only the base shortens or gains {d}.') },
   ],
 };

@@ -1,0 +1,1022 @@
+# Leitura: João 1:1-5 | Reading: John 1:1-5 | Lectura: Juan 1:1-5
+~ Ἐν ἀρχῇ ἦν ὁ λόγος · Στην αρχή ήταν ο Λόγος
+@ leit
+% JHN.1.1-5
+<pt
+Abra João 1:1-5 em grego antigo e compare com o que você já sabe. As frases modernas daqui foram escritas para esta lição.
+
+## No princípio
+
+{Ἐν ἀρχῇ ἦν ὁ λόγος} «no princípio era a Palavra». Hoje: {Στην αρχή ήταν ο Λόγος}. O antigo {ἐν} pedia o dativo, um caso que o grego moderno perdeu. No lugar dele está {σε} com acusativo, aqui {στην αρχή}. O verbo {ἦν} «era» é hoje {ήταν}.
+
+## Os acentos
+
+O texto antigo se escreve com vários sinais: {ἦ}, {ὁ}, {ῇ}. A escrita moderna guarda um acento só. A leitura não muda por causa disso.
+
+## Quem é o sujeito
+
+Em {θεὸς ἦν ὁ λόγος} a palavra {θεός} vem primeiro, mas o sujeito é {ὁ λόγος}, que tem o artigo. {θεός}, sem artigo, diz o que a Palavra era: {Ο Λόγος ήταν Θεός}.
+
+## A luz
+
+No verso 5, {τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει} «a luz brilha nas trevas» traz o verbo no presente. Hoje se diz {λάμπει}: {Το φως λάμπει στο σκοτάδι}.
+
+## Falsos amigos
+
+O verbo {φαίνομαι} existe hoje, mas quer dizer «parecer, aparecer». Palavra igual nem sempre tem o mesmo sentido.
+>
+<en
+Open John 1:1-5 in ancient Greek and compare it with what you already know. The modern sentences here were written for this lesson.
+
+## In the beginning
+
+{Ἐν ἀρχῇ ἦν ὁ λόγος} "in the beginning was the Word". Today: {Στην αρχή ήταν ο Λόγος}. Ancient {ἐν} took the dative, a case that Modern Greek has lost. In its place stands {σε} with the accusative, here {στην αρχή}. The verb {ἦν} "was" is now {ήταν}.
+
+## The accents
+
+The ancient text is written with several marks: {ἦ}, {ὁ}, {ῇ}. Modern spelling keeps a single accent. The reading does not change because of that.
+
+## Which word is the subject
+
+In {θεὸς ἦν ὁ λόγος} the word {θεός} comes first, but the subject is {ὁ λόγος}, which has the article. {θεός}, without the article, says what the Word was: {Ο Λόγος ήταν Θεός}.
+
+## The light
+
+In verse 5, {τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει} "the light shines in the darkness" has its verb in the present. Today one says {λάμπει}: {Το φως λάμπει στο σκοτάδι}.
+
+## False friends
+
+The verb {φαίνομαι} exists today, but it means "seem, appear". The same word does not always keep the same meaning.
+>
+<es
+Abre Juan 1:1-5 en griego antiguo y compáralo con lo que ya sabes. Las frases modernas de aquí se escribieron para esta lección.
+
+## En el principio
+
+{Ἐν ἀρχῇ ἦν ὁ λόγος} «en el principio era la Palabra». Hoy: {Στην αρχή ήταν ο Λόγος}. El antiguo {ἐν} pedía el dativo, un caso que el griego moderno perdió. En su lugar está {σε} con acusativo, aquí {στην αρχή}. El verbo {ἦν} «era» es hoy {ήταν}.
+
+## Los acentos
+
+El texto antiguo se escribe con varios signos: {ἦ}, {ὁ}, {ῇ}. La escritura moderna guarda un solo acento. La lectura no cambia por eso.
+
+## Cuál es el sujeto
+
+En {θεὸς ἦν ὁ λόγος} la palabra {θεός} va primero, pero el sujeto es {ὁ λόγος}, que lleva el artículo. {θεός}, sin artículo, dice qué era la Palabra: {Ο Λόγος ήταν Θεός}.
+
+## La luz
+
+En el verso 5, {τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει} «la luz brilla en las tinieblas» lleva el verbo en presente. Hoy se dice {λάμπει}: {Το φως λάμπει στο σκοτάδι}.
+
+## Falsos amigos
+
+El verbo {φαίνομαι} existe hoy, pero quiere decir «parecer, aparecer». La misma palabra no siempre conserva el mismo sentido.
+>
+v αρχή: princípio, começo | beginning | principio
+v σκοτάδι: escuridão | darkness | oscuridad
+v λάμπω: brilhar | to shine | brillar
+v φαίνομαι: parecer, aparecer | to seem, to appear | parecer, aparecer
+v με: com | with | con
+v γίνομαι: tornar-se, acontecer | to become, to happen | hacerse, ocurrir
+v χωρίς: sem | without | sin
+v όλα=όλος: tudo, todas as coisas | everything, all things | todo, todas las cosas
+v αρχαίος: antigo | ancient | antiguo
+r Antigo {ἐν} + dativo; hoje {σε} + acusativo. | Ancient {ἐν} + dative; today {σε} + accusative. | Antiguo {ἐν} + dativo; hoy {σε} + acusativo.
+r Em {θεὸς ἦν ὁ λόγος}, o artigo aponta o sujeito. | In {θεὸς ἦν ὁ λόγος}, the article points to the subject. | En {θεὸς ἦν ὁ λόγος}, el artículo señala el sujeto.
+r {ἦν} é hoje {ήταν}. | {ἦν} is now {ήταν}. | {ἦν} es hoy {ήταν}.
+n O que você já lê | What you can already read | Lo que ya lees :: Em João 1:4, {τὸ φῶς τῶν ἀνθρώπων} «a luz dos homens» tem as mesmas palavras que hoje: {το φως των ανθρώπων}. O final {-ων} é «dos, das», no plural. | In John 1:4, {τὸ φῶς τῶν ἀνθρώπων} "the light of men" has the same words as today: {το φως των ανθρώπων}. The ending {-ων} is "of", in the plural. | En Juan 1:4, {τὸ φῶς τῶν ἀνθρώπων} «la luz de los hombres» tiene las mismas palabras que hoy: {το φως των ανθρώπων}. El final {-ων} es «de los, de las», en plural.
+x Ἐν ἀρχῇ ἦν ὁ λόγος [JHN.1.1] :: en arkhí in o lóghos :: Grego antigo: No princípio era a Palavra. | Ancient Greek: In the beginning was the Word. | Griego antiguo: En el principio era la Palabra.
+x Στην αρχή ήταν ο Λόγος. :: stin arkhí ítan o lóghos :: Grego de hoje: No princípio era a Palavra. | Today's Greek: In the beginning was the Word. | Griego de hoy: En el principio era la Palabra.
+x τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει [JHN.1.5] :: to fos en ti skotía féni :: Grego antigo: A luz brilha nas trevas. | Ancient Greek: The light shines in the darkness. | Griego antiguo: La luz brilla en las tinieblas.
+x Το φως λάμπει στο σκοτάδι. :: to fos lámbi sto skotádhi :: Grego de hoje: A luz brilha na escuridão. | Today's Greek: The light shines in the darkness. | Griego de hoy: La luz brilla en la oscuridad.
+t Antigo e moderno | Ancient and modern | Antiguo y moderno
+h João 1 | John 1 | Juan 1 || Grego de hoje | Today's Greek | Griego de hoy || Sentido | Meaning | Sentido
+- ἐν ἀρχῇ || στην αρχή || no princípio | in the beginning | en el principio
+- ἦν || ήταν || era | was | era
+- ζωή || ζωή || vida | life | vida
+- ἐν τῇ σκοτίᾳ || στο σκοτάδι || na escuridão | in the darkness | en la oscuridad
+- φαίνει || λάμπει || brilha | shines | brilla
+? O que o grego moderno usa no lugar de {ἐν} + dativo? | What does Modern Greek use in place of {ἐν} + dative? | ¿Qué usa el griego moderno en lugar de {ἐν} + dativo? :: {σε} + acusativo | {σε} + accusative | {σε} + acusativo ;; {σε} + nominativo | {σε} + nominative | {σε} + nominativo ;; {με} + dativo | {με} + dative | {με} + dativo :: O dativo saiu do uso comum, e {σε} com acusativo assumiu o seu lugar. | The dative left common use, and {σε} with the accusative took its place. | El dativo salió del uso común, y {σε} con acusativo ocupó su lugar.
+_ Diga {ἦν} em grego de hoje: «Στην αρχή ___ ο Λόγος». | Put {ἦν} into today's Greek: "Στην αρχή ___ ο Λόγος". | Di {ἦν} en griego de hoy: «Στην αρχή ___ ο Λόγος». :: ήταν :: Passado de {είμαι}, com «ele». | Past of {είμαι}, with "he". | Pasado de {είμαι}, con «él». :: {ήταν} é «era», para uma ou várias pessoas. | {ήταν} is "was" or "were", for one or several. | {ήταν} es «era» o «eran», para una o varias personas.
+? Em {θεὸς ἦν ὁ λόγος}, por que o sujeito é {λόγος}? | In {θεὸς ἦν ὁ λόγος}, why is {λόγος} the subject? | En {θεὸς ἦν ὁ λόγος}, ¿por qué el sujeto es {λόγος}? :: porque tem o artigo | because it has the article | porque lleva el artículo ;; porque vem primeiro | because it comes first | porque va primero ;; porque está no acusativo | because it is accusative | porque está en acusativo :: Os dois nomes estão no nominativo; o que leva artigo é aquele de quem se fala. | Both nouns are nominative; the one with the article is the one being spoken about. | Los dos nombres están en nominativo; el que lleva artículo es aquel de quien se habla.
+& Ligue o antigo ao moderno. | Match the ancient with the modern. | Une lo antiguo con lo moderno. :: ἦν = ήταν ;; φαίνει = λάμπει ;; ἐν ἀρχῇ = στην αρχή ;; σκοτία = σκοτάδι :: Umas palavras mudaram pouco, outras foram trocadas. | Some words changed little, others were replaced. | Unas palabras cambiaron poco, otras fueron reemplazadas.
+
+# Querer fazer: να | Wanting to do: να | Querer hacer: να
+~ θέλω να διαβάσω
+@ verbo
+% JHN.13.34
+<pt
+O grego moderno não tem infinitivo. Onde o português diz «quero ler», o grego diz «quero que eu leia»: {θέλω να διαβάσω}.
+
+## Os dois verbos combinam
+
+Cada verbo mostra a sua pessoa: {θέλω να γράψω} «quero escrever», {θέλεις να γράψεις} «queres escrever». Se a pessoa muda, só o final muda: {θέλω να γράψεις} «quero que escrevas».
+
+## Uma vez ou sempre
+
+Depois de {να} há duas formas. Com a raiz do passado, a ação é vista inteira: {να γράψω}, de {έγραψα}. Com a raiz do presente, ela é habitual ou em curso: {να γράφω}. Os finais são os do presente: {-ω}, {-εις}, {-ει}, {-ουμε}, {-ετε}, {-ουν}.
+
+## Os irregulares
+
+{είπα} dá {να πω}, {είδα} dá {να δω}, {ήρθα} dá {να έρθω}, {έφαγα} dá {να φάω}, {πήρα} dá {να πάρω}, {βρήκα} dá {να βρω}.
+
+## Quem pede να
+
+{μπορώ να} «posso», {πρέπει να} «é preciso, devo», {ελπίζω να} «espero». {πρέπει} não muda com a pessoa: {πρέπει να πάμε} «temos de ir».
+
+## A negação
+
+Com {να} usa-se {μη} ou {μην}, não {δεν}: {να μην πάω} «não ir».
+>
+<en
+Modern Greek has no infinitive. Where English says "I want to read", Greek says "I want that I read": {θέλω να διαβάσω}.
+
+## Both verbs show the person
+
+Each verb shows its own person: {θέλω να γράψω} "I want to write", {θέλεις να γράψεις} "you want to write". If the person changes, only the ending changes: {θέλω να γράψεις} "I want you to write".
+
+## Once or always
+
+After {να} there are two forms. With the stem of the past, the action is seen as a whole: {να γράψω}, from {έγραψα}. With the stem of the present, it is a habit or in progress: {να γράφω}. The endings are those of the present: {-ω}, {-εις}, {-ει}, {-ουμε}, {-ετε}, {-ουν}.
+
+## The irregular ones
+
+{είπα} gives {να πω}, {είδα} gives {να δω}, {ήρθα} gives {να έρθω}, {έφαγα} gives {να φάω}, {πήρα} gives {να πάρω}, {βρήκα} gives {να βρω}.
+
+## What takes να
+
+{μπορώ να} "I can", {πρέπει να} "must", {ελπίζω να} "I hope to". {πρέπει} does not change with the person: {πρέπει να πάμε} "we must go".
+
+## The negative
+
+With {να} use {μη} or {μην}, not {δεν}: {να μην πάω} "not to go".
+>
+<es
+El griego moderno no tiene infinitivo. Donde el español dice «quiero leer», el griego dice «quiero que yo lea»: {θέλω να διαβάσω}.
+
+## Los dos verbos muestran la persona
+
+Cada verbo muestra su persona: {θέλω να γράψω} «quiero escribir», {θέλεις να γράψεις} «quieres escribir». Si la persona cambia, solo cambia el final: {θέλω να γράψεις} «quiero que escribas».
+
+## Una vez o siempre
+
+Después de {να} hay dos formas. Con la raíz del pasado, la acción se ve entera: {να γράψω}, de {έγραψα}. Con la raíz del presente, es habitual o está en curso: {να γράφω}. Los finales son los del presente: {-ω}, {-εις}, {-ει}, {-ουμε}, {-ετε}, {-ουν}.
+
+## Los irregulares
+
+{είπα} da {να πω}, {είδα} da {να δω}, {ήρθα} da {να έρθω}, {έφαγα} da {να φάω}, {πήρα} da {να πάρω}, {βρήκα} da {να βρω}.
+
+## Qué pide να
+
+{μπορώ να} «puedo», {πρέπει να} «hay que, debo», {ελπίζω να} «espero». {πρέπει} no cambia con la persona: {πρέπει να πάμε} «tenemos que ir».
+
+## La negación
+
+Con {να} se usa {μη} o {μην}, no {δεν}: {να μην πάω} «no ir».
+>
+v να: partícula que introduz o verbo dependente | particle that introduces a dependent verb | partícula que introduce el verbo dependiente
+v πρέπει: é preciso, deve | must, it is necessary | hay que, debe
+v ελπίζω: esperar, ter esperança | to hope | esperar, tener esperanza
+v βοηθάω: ajudar | to help | ayudar
+v μαθαίνω: aprender | to learn | aprender
+v αρχίζω: começar | to begin | empezar
+v γνωρίζω: conhecer | to know, to get to know | conocer
+v προσεύχομαι: orar | to pray | orar
+v μην: não, com να e ordens | not, with να and commands | no, con να y órdenes
+v πω=λέω: diga, depois de να | say, after να | diga, después de να
+v δω=βλέπω: veja, depois de να | see, after να | vea, después de να
+r Verbo + {να} + verbo com final de pessoa: {θέλω να μάθω}. | Verb + {να} + verb with a personal ending: {θέλω να μάθω}. | Verbo + {να} + verbo con final de persona: {θέλω να μάθω}.
+r Ação inteira: raiz do passado, {να γράψω}. Hábito: raiz do presente, {να γράφω}. | Whole action: past stem, {να γράψω}. Habit: present stem, {να γράφω}. | Acción entera: raíz del pasado, {να γράψω}. Hábito: raíz del presente, {να γράφω}.
+r Depois de {να}, a negação é {μη} ou {μην}. | After {να}, the negative is {μη} or {μην}. | Después de {να}, la negación es {μη} o {μην}.
+n De onde vem να | Where να comes from | De dónde viene να :: {να} vem do antigo {ἵνα} «para que, que», muito usado no Novo Testamento. Em João 13:34, {ἵνα ἀγαπᾶτε ἀλλήλους} «que vos ameis uns aos outros» já tem quase a construção de hoje: {να αγαπάτε}. | {να} comes from ancient {ἵνα} "so that, that", very common in the New Testament. In John 13:34, {ἵνα ἀγαπᾶτε ἀλλήλους} "that you love one another" already has almost today's construction: {να αγαπάτε}. | {να} viene del antiguo {ἵνα} «para que, que», muy usado en el Nuevo Testamento. En Juan 13:34, {ἵνα ἀγαπᾶτε ἀλλήλους} «que os améis unos a otros» ya tiene casi la construcción de hoy: {να αγαπάτε}.
+x Θέλω να διαβάσω το βιβλίο. :: thélo na dhyaváso to vivlío :: Quero ler o livro. | I want to read the book. | Quiero leer el libro.
+x Πρέπει να πούμε την αλήθεια. :: prépi na púme tin alíthya :: Devemos dizer a verdade. | We must tell the truth. | Debemos decir la verdad.
+x ἵνα ἀγαπᾶτε ἀλλήλους [JHN.13.34] :: ína aghapáte alílus :: Grego antigo: Que vos ameis uns aos outros. | Ancient Greek: That you love one another. | Griego antiguo: Que os améis unos a otros.
+t Do passado para o να | From the past to να | Del pasado a να
+h Presente | Present | Presente || Passado | Past | Pasado || Com να | With να | Con να
+- γράφω || έγραψα || να γράψω
+- διαβάζω || διάβασα || να διαβάσω
+- αγαπάω || αγάπησα || να αγαπήσω
+- μαθαίνω || έμαθα || να μάθω
+- λέω || είπα || να πω
+- βλέπω || είδα || να δω
+- έρχομαι || ήρθα || να έρθω
+- πάω || πήγα || να πάω
+? «Queremos ver o Senhor» é: | "We want to see the Lord" is: | «Queremos ver al Señor» es: :: Θέλουμε να δούμε τον Κύριο. ;; Θέλουμε να δω τον Κύριο. ;; Θέλουμε να είδαμε τον Κύριο. :: Os dois verbos vão para «nós», e {είδα} dá {δω} depois de {να}. | Both verbs are in the "we" form, and {είδα} gives {δω} after {να}. | Los dos verbos van en «nosotros», y {είδα} da {δω} después de {να}.
+_ Complete com {γράφω}, uma ação única: «Θέλω να ___ ένα γράμμα» («quero escrever uma carta»). | Fill in with {γράφω}, a single action: "Θέλω να ___ ένα γράμμα" ("I want to write a letter"). | Completa con {γράφω}, una acción única: «Θέλω να ___ ένα γράμμα» («quiero escribir una carta»). :: γράψω :: Raiz do passado, final de «eu» do presente. | Past stem, present "I" ending. | Raíz del pasado, final de «yo» del presente. :: De {έγραψα} tira-se o {ε-} e troca-se {-α} por {-ω}. | From {έγραψα} drop {ε-} and change {-α} to {-ω}. | De {έγραψα} se quita {ε-} y se cambia {-α} por {-ω}.
+? Que diferença há em {να γράφω} em vez de {να γράψω}? | What difference does {να γράφω} make instead of {να γράψω}? | ¿Qué diferencia hay en {να γράφω} en vez de {να γράψω}? :: fala de um hábito | it speaks of a habit | habla de un hábito ;; fala do passado | it speaks of the past | habla del pasado ;; nega a ação | it denies the action | niega la acción :: A raiz do presente mostra a ação repetida ou em curso. | The present stem shows the action repeated or in progress. | La raíz del presente muestra la acción repetida o en curso.
+& Ligue o passado à forma com να. | Match the past with the form after να. | Une el pasado con la forma con να. :: είπα = να πω ;; είδα = να δω ;; ήρθα = να έρθω ;; πήρα = να πάρω :: O passado fornece a raiz, e nos verbos muito usados ela é curta. | The past supplies the stem, and in very common verbs it is short. | El pasado da la raíz, y en los verbos muy usados es corta.
+
+# O futuro: θα | The future: θα | El futuro: θα
+~ θα γράψω, θα έρθει
+@ verbo
+% MAT.22.37, JHN.11.25
+<pt
+Quem aprendeu {να γράψω} já tem o futuro: basta trocar {να} por {θα}.
+
+## Como se forma
+
+{θα γράψω} «escreverei», {θα γράψεις} «escreverás», {θα έρθει} «ele virá», {θα δούμε} «veremos». {θα} não muda; só muda o final do verbo.
+
+## Uma vez ou sempre
+
+A escolha é a mesma de antes. {Αύριο θα γράψω στον Παύλο} «amanhã escreverei a Paulo», uma vez. {Θα γράφω κάθε μέρα} «escreverei todos os dias», repetido.
+
+## Ser e ter
+
+{είμαι} e {έχω} têm uma forma só: {θα είμαι} «serei, estarei», {θα έχω} «terei».
+
+## A negação
+
+{δεν} vem antes de {θα}: {Δεν θα πάω} «não irei».
+
+## O futuro antigo
+
+O grego do Novo Testamento fazia o futuro numa palavra só, com s: {ἀγαπήσεις} «amarás». Hoje a mesma sílaba aparece depois de {θα}: {θα αγαπήσεις}. {θα} nasceu do verbo {θέλω} «quero» junto com {να}.
+>
+<en
+If you learnt {να γράψω}, you already have the future: just replace {να} with {θα}.
+
+## How it is formed
+
+{θα γράψω} "I will write", {θα γράψεις} "you will write", {θα έρθει} "he will come", {θα δούμε} "we will see". {θα} does not change; only the verb ending does.
+
+## Once or always
+
+The choice is the same as before. {Αύριο θα γράψω στον Παύλο} "tomorrow I will write to Paul", once. {Θα γράφω κάθε μέρα} "I will write every day", repeated.
+
+## To be and to have
+
+{είμαι} and {έχω} have a single form: {θα είμαι} "I will be", {θα έχω} "I will have".
+
+## The negative
+
+{δεν} comes before {θα}: {Δεν θα πάω} "I will not go".
+
+## The ancient future
+
+New Testament Greek made the future in a single word, with an s: {ἀγαπήσεις} "you shall love". Today the same syllable appears after {θα}: {θα αγαπήσεις}. {θα} was born from the verb {θέλω} "I want" together with {να}.
+>
+<es
+Quien aprendió {να γράψω} ya tiene el futuro: basta cambiar {να} por {θα}.
+
+## Cómo se forma
+
+{θα γράψω} «escribiré», {θα γράψεις} «escribirás», {θα έρθει} «él vendrá», {θα δούμε} «veremos». {θα} no cambia; solo cambia el final del verbo.
+
+## Una vez o siempre
+
+La elección es la misma de antes. {Αύριο θα γράψω στον Παύλο} «mañana escribiré a Pablo», una vez. {Θα γράφω κάθε μέρα} «escribiré todos los días», repetido.
+
+## Ser y tener
+
+{είμαι} y {έχω} tienen una sola forma: {θα είμαι} «seré, estaré», {θα έχω} «tendré».
+
+## La negación
+
+{δεν} va delante de {θα}: {Δεν θα πάω} «no iré».
+
+## El futuro antiguo
+
+El griego del Nuevo Testamento hacía el futuro en una sola palabra, con s: {ἀγαπήσεις} «amarás». Hoy la misma sílaba aparece después de {θα}: {θα αγαπήσεις}. {θα} nació del verbo {θέλω} «quiero» junto con {να}.
+>
+v θα: partícula do futuro | future particle | partícula de futuro
+v αύριο: amanhã | tomorrow | mañana
+v κάθε: cada, todo | every, each | cada, todo
+v μέρα: dia | day | día
+v πάντα: sempre | always | siempre
+v νύχτα: noite | night | noche
+v μαζί: junto | together | junto
+v περιμένω: esperar, aguardar | to wait | esperar, aguardar
+v γυρίζω: voltar | to return | volver
+v χαρά: alegria | joy | alegría
+r Futuro: {θα} + a mesma forma que vem depois de {να}. | Future: {θα} + the same form that follows {να}. | Futuro: {θα} + la misma forma que va después de {να}.
+r Ação única: {θα γράψω}. Repetida: {θα γράφω}. | Single action: {θα γράψω}. Repeated: {θα γράφω}. | Acción única: {θα γράψω}. Repetida: {θα γράφω}.
+r Negação: {δεν θα} + verbo. | Negative: {δεν θα} + verb. | Negación: {δεν θα} + verbo.
+n Duas palavras para «dia» | Two words for "day" | Dos palabras para «día» :: {ημέρα} e {μέρα} são a mesma palavra. A forma curta é a mais comum na conversa: {κάθε μέρα} «todos os dias». Depois de {κάθε} o nome fica no singular. | {ημέρα} and {μέρα} are the same word. The short form is the more common in conversation: {κάθε μέρα} "every day". After {κάθε} the noun is singular. | {ημέρα} y {μέρα} son la misma palabra. La forma corta es la más común en la conversación: {κάθε μέρα} «todos los días». Después de {κάθε} el nombre va en singular.
+x ἀγαπήσεις κύριον τὸν θεόν σου [MAT.22.37] :: aghapísis kírion ton theón su :: Grego antigo: Amarás o Senhor teu Deus. | Ancient Greek: You shall love the Lord your God. | Griego antiguo: Amarás al Señor tu Dios.
+x Θα αγαπήσεις τον Κύριο, τον Θεό σου. :: tha aghapísis ton kírio, ton theó su :: O mesmo em grego de hoje: Amarás o Senhor, teu Deus. | The same in today's Greek: You shall love the Lord, your God. | Lo mismo en griego de hoy: Amarás al Señor, tu Dios.
+x Αύριο θα είμαστε όλοι μαζί. :: ávrio tha ímaste óli mazí :: Amanhã estaremos todos juntos. | Tomorrow we will all be together. | Mañana estaremos todos juntos.
+t Uma vez e repetido | Once and repeated | Una vez y repetido
+h Verbo | Verb | Verbo || Uma vez | Once | Una vez || Repetido | Repeated | Repetido
+- γράφω || θα γράψω || θα γράφω
+- διαβάζω || θα διαβάσω || θα διαβάζω
+- μιλάω || θα μιλήσω || θα μιλάω
+- βλέπω || θα δω || θα βλέπω
+- έρχομαι || θα έρθω || θα έρχομαι
+? «O Senhor virá» é: | "The Lord will come" is: | «El Señor vendrá» es: :: Ο Κύριος θα έρθει. ;; Ο Κύριος να έρθει. ;; Ο Κύριος θα ήρθε. :: {θα} faz o futuro e pede a forma que segue {να}: {έρθει}. | {θα} makes the future and takes the form that follows {να}: {έρθει}. | {θα} hace el futuro y pide la forma que sigue a {να}: {έρθει}.
+_ Ponha no futuro, uma vez: «Αύριο ___ δω τον αδελφό μου» («amanhã verei meu irmão»). | Put it in the future: "Αύριο ___ δω τον αδελφό μου" ("tomorrow I will see my brother"). | Ponlo en futuro: «Αύριο ___ δω τον αδελφό μου» («mañana veré a mi hermano»). :: θα :: A partícula do futuro. | The future particle. | La partícula de futuro. :: {θα} vem antes do verbo e não muda com a pessoa. | {θα} comes before the verb and does not change with the person. | {θα} va delante del verbo y no cambia con la persona.
+? Que frase fala de um costume futuro? | Which sentence speaks of a future habit? | ¿Qué frase habla de una costumbre futura? :: Θα διαβάζω κάθε μέρα. ;; Θα διαβάσω αύριο. ;; Διάβασα χθες. :: Raiz do presente depois de {θα} indica repetição, e {κάθε μέρα} confirma. | The present stem after {θα} shows repetition, and {κάθε μέρα} confirms it. | La raíz del presente después de {θα} indica repetición, y {κάθε μέρα} lo confirma.
+& Ligue o presente ao futuro. | Match the present with the future. | Une el presente con el futuro. :: βλέπω = θα δω ;; λέω = θα πω ;; τρώω = θα φάω ;; είμαι = θα είμαι :: O futuro usa a raiz do passado; {είμαι} usa a mesma forma do presente. | The future uses the past stem; {είμαι} uses the same form as the present. | El futuro usa la raíz del pasado; {είμαι} usa la misma forma del presente.
+
+# O imperfeito | The imperfect | El imperfecto
+~ έγραφα, μιλούσα, ήθελα
+@ verbo
+% LUK.18.13
+<pt
+O grego tem dois passados simples. {έγραψα} é «escrevi», a ação inteira. {έγραφα} é «escrevia, estava escrevendo», a ação em curso ou de costume. Este segundo se chama imperfeito.
+
+## Verbos como γράφω
+
+Usa-se a raiz do presente com os finais do passado: {έγραφα}, {έγραφες}, {έγραφε}, {γράφαμε}, {γράφατε}, {έγραφαν}. O acento recua como no aoristo.
+
+## Verbos em -άω
+
+Entra {-ούσ-}: {μιλούσα} «falava», {μιλούσες}, {μιλούσε}, {μιλούσαμε}, {μιλούσατε}, {μιλούσαν}. Na conversa há também {μίλαγα}, com o mesmo sentido.
+
+## Formas para guardar
+
+{ήθελα} «queria», {ήξερα} «sabia», {έλεγα} «dizia», {πήγαινα} «ia», {έβλεπα} «via». {ήμουν} e {είχα} já fazem esse papel.
+
+## Os dois juntos
+
+{Διάβαζα όταν ήρθε ο Πέτρος} «eu estava lendo quando Pedro veio». O imperfeito pinta a cena; o aoristo traz o fato.
+
+## Eu queria
+
+{θα} + imperfeito é «faria»: {θα ήθελα νερό} «eu queria água, gostaria de água», um pedido cortês.
+>
+<en
+Greek has two simple past tenses. {έγραψα} is "I wrote", the whole action. {έγραφα} is "I was writing, I used to write", the action in progress or as a habit. This second one is called the imperfect.
+
+## Verbs like γράφω
+
+Take the present stem with the past endings: {έγραφα}, {έγραφες}, {έγραφε}, {γράφαμε}, {γράφατε}, {έγραφαν}. The stress moves back as in the aorist.
+
+## Verbs in -άω
+
+{-ούσ-} comes in: {μιλούσα} "I was speaking", {μιλούσες}, {μιλούσε}, {μιλούσαμε}, {μιλούσατε}, {μιλούσαν}. In conversation there is also {μίλαγα}, with the same meaning.
+
+## Forms to remember
+
+{ήθελα} "I wanted", {ήξερα} "I knew", {έλεγα} "I was saying", {πήγαινα} "I was going", {έβλεπα} "I was seeing". {ήμουν} and {είχα} already play this role.
+
+## The two together
+
+{Διάβαζα όταν ήρθε ο Πέτρος} "I was reading when Peter came". The imperfect paints the scene; the aorist brings the event.
+
+## I would like
+
+{θα} + imperfect is "would": {θα ήθελα νερό} "I would like water", a polite request.
+>
+<es
+El griego tiene dos pasados simples. {έγραψα} es «escribí», la acción entera. {έγραφα} es «escribía, estaba escribiendo», la acción en curso o de costumbre. Este segundo se llama imperfecto.
+
+## Verbos como γράφω
+
+Se usa la raíz del presente con los finales del pasado: {έγραφα}, {έγραφες}, {έγραφε}, {γράφαμε}, {γράφατε}, {έγραφαν}. El acento retrocede como en el aoristo.
+
+## Verbos en -άω
+
+Entra {-ούσ-}: {μιλούσα} «hablaba», {μιλούσες}, {μιλούσε}, {μιλούσαμε}, {μιλούσατε}, {μιλούσαν}. En la conversación existe también {μίλαγα}, con el mismo sentido.
+
+## Formas para recordar
+
+{ήθελα} «quería», {ήξερα} «sabía», {έλεγα} «decía», {πήγαινα} «iba», {έβλεπα} «veía». {ήμουν} y {είχα} ya cumplen ese papel.
+
+## Los dos juntos
+
+{Διάβαζα όταν ήρθε ο Πέτρος} «yo estaba leyendo cuando vino Pedro». El imperfecto pinta la escena; el aoristo trae el hecho.
+
+## Yo querría
+
+{θα} + imperfecto es «haría»: {θα ήθελα νερό} «querría agua», una petición cortés.
+>
+v ήθελα=θέλω: queria | I wanted | quería
+v ήξερα=ξέρω: sabia | I knew | sabía
+v έλεγα=λέω: dizia | I was saying | decía
+v πήγαινα=πηγαίνω: ia | I was going | iba
+v όταν: quando | when | cuando
+v συχνά: muitas vezes | often | a menudo
+v χτυπάω: bater | to strike, to knock | golpear, llamar
+v περπατάω: andar | to walk | caminar
+v λίμνη: lago | lake | lago
+v στήθος: peito | chest | pecho
+r Imperfeito: raiz do presente + {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}. | Imperfect: present stem + {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}. | Imperfecto: raíz del presente + {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}.
+r Verbos em {-άω}: {-ούσα}, {-ούσες}, {-ούσε}. | Verbs in {-άω}: {-ούσα}, {-ούσες}, {-ούσε}. | Verbos en {-άω}: {-ούσα}, {-ούσες}, {-ούσε}.
+r Cena ou costume: imperfeito. Fato inteiro: aoristo. | Scene or habit: imperfect. Whole event: aorist. | Escena o costumbre: imperfecto. Hecho entero: aoristo.
+n A mesma escolha no Novo Testamento | The same choice in the New Testament | La misma elección en el Nuevo Testamento :: Em Lucas 18:13 o cobrador de impostos {ἔτυπτεν τὸ στῆθος αὐτοῦ} «batia no peito», no imperfeito: a ação se prolonga ou se repete. Hoje se diria {χτυπούσε το στήθος του}. | In Luke 18:13 the tax collector {ἔτυπτεν τὸ στῆθος αὐτοῦ} "was beating his chest", in the imperfect: the action goes on or repeats. Today one would say {χτυπούσε το στήθος του}. | En Lucas 18:13 el recaudador de impuestos {ἔτυπτεν τὸ στῆθος αὐτοῦ} «se golpeaba el pecho», en imperfecto: la acción se prolonga o se repite. Hoy se diría {χτυπούσε το στήθος του}.
+x Ο Ιησούς περπατούσε κοντά στη λίμνη. :: o iisús perpatúse kondá sti límni :: Jesus andava perto do lago. | Jesus was walking near the lake. | Jesús caminaba cerca del lago.
+x ἔτυπτεν τὸ στῆθος αὐτοῦ [LUK.18.13] :: étipten to stíthos aftú :: Grego antigo: Batia no peito. | Ancient Greek: He was beating his chest. | Griego antiguo: Se golpeaba el pecho.
+x Τα παιδιά έτρωγαν ψωμί όταν ήρθε ο πατέρας. :: ta pedhyá étroghan psomí ótan írthe o patéras :: As crianças comiam pão quando o pai chegou. | The children were eating bread when the father came. | Los niños comían pan cuando llegó el padre.
+t Os dois passados | The two pasts | Los dos pasados
+h Pessoa | Person | Persona || Aoristo | Aorist | Aoristo || Imperfeito | Imperfect | Imperfecto || Imperfeito em -άω | Imperfect in -άω | Imperfecto en -άω
+- εγώ || έγραψα || έγραφα || μιλούσα
+- εσύ || έγραψες || έγραφες || μιλούσες
+- ele, ela | he, she | él, ella || έγραψε || έγραφε || μιλούσε
+- εμείς || γράψαμε || γράφαμε || μιλούσαμε
+- εσείς || γράψατε || γράφατε || μιλούσατε
+- eles, elas | they | ellos, ellas || έγραψαν || έγραφαν || μιλούσαν
+? «Paulo escrevia muitas vezes» é: | "Paul often used to write" is: | «Pablo escribía a menudo» es: :: Ο Παύλος έγραφε συχνά. ;; Ο Παύλος θα γράψει συχνά. ;; Ο Παύλος γράφει συχνά. :: Costume no passado pede o imperfeito, {έγραφε}. | A past habit calls for the imperfect, {έγραφε}. | La costumbre en el pasado pide el imperfecto, {έγραφε}.
+_ Imperfeito de {θέλω}: «Εγώ ___ να μάθω» («eu queria aprender»). | Imperfect of {θέλω}: "Εγώ ___ να μάθω" ("I wanted to learn"). | Imperfecto de {θέλω}: «Εγώ ___ να μάθω» («yo quería aprender»). :: ήθελα :: No lugar do {ε-} aparece {η-}. | Instead of {ε-}, {η-} appears. | En lugar de {ε-} aparece {η-}. :: {θέλω} e {ξέρω} levam {η-} no passado. | {θέλω} and {ξέρω} take {η-} in the past. | {θέλω} y {ξέρω} llevan {η-} en el pasado.
+? Em {Διάβαζα όταν ήρθε ο Πέτρος}, qual ação já estava em curso? | In {Διάβαζα όταν ήρθε ο Πέτρος}, which action was already going on? | En {Διάβαζα όταν ήρθε ο Πέτρος}, ¿qué acción ya estaba en curso? :: ler | reading | leer ;; vir | coming | venir ;; nenhuma | neither | ninguna :: {διάβαζα} é imperfeito, a cena; {ήρθε} é o fato que acontece nela. | {διάβαζα} is imperfect, the scene; {ήρθε} is the event that happens in it. | {διάβαζα} es imperfecto, la escena; {ήρθε} es el hecho que ocurre en ella.
+& Ligue o aoristo ao imperfeito do mesmo verbo. | Match the aorist with the imperfect of the same verb. | Une el aoristo con el imperfecto del mismo verbo. :: είπα = έλεγα ;; είδα = έβλεπα ;; μίλησα = μιλούσα ;; έφαγα = έτρωγα :: O imperfeito parte do presente: {λέω}, {βλέπω}, {μιλάω}, {τρώω}. | The imperfect starts from the present: {λέω}, {βλέπω}, {μιλάω}, {τρώω}. | El imperfecto parte del presente: {λέω}, {βλέπω}, {μιλάω}, {τρώω}.
+
+# O perfeito: έχω γράψει | The perfect: έχω γράψει | El perfecto: έχω γράψει
+~ έχω δει, είχα γράψει
+@ verbo
+% JHN.20.25
+<pt
+Com {έχω} e uma forma fixa em {-ει} o grego diz «tenho escrito, já escrevi»: {έχω γράψει}.
+
+## A forma fixa
+
+É a forma de «ele» que segue {να}: {να γράψει}, {έχω γράψει}; {να δει}, {έχω δει} «já vi»; {να πει}, {έχω πει}; {να έρθει}, {έχω έρθει}. Ela não muda. Quem muda é {έχω}: {έχουμε γράψει} «já escrevemos».
+
+## Quando usar
+
+Quando a ação passada importa agora, ou como experiência: {Έχεις διαβάσει το βιβλίο;} «Já leste o livro?», {Δεν έχω πάει στην Ελλάδα} «Nunca fui à Grécia».
+
+## Quando não usar
+
+Para contar o que aconteceu num momento dado, o grego prefere o aoristo: {Χθες είδα τον Πέτρο} «ontem vi Pedro».
+
+## Já tinha escrito
+
+{είχα} no lugar de {έχω} leva a ação mais para trás: {είχα γράψει} «eu tinha escrito». Com {θα}, {θα έχω γράψει} é «terei escrito».
+>
+<en
+With {έχω} and a fixed form in {-ει} Greek says "I have written": {έχω γράψει}.
+
+## The fixed form
+
+It is the "he" form that follows {να}: {να γράψει}, {έχω γράψει}; {να δει}, {έχω δει} "I have seen"; {να πει}, {έχω πει}; {να έρθει}, {έχω έρθει}. It does not change. What changes is {έχω}: {έχουμε γράψει} "we have written".
+
+## When to use it
+
+When the past action matters now, or as an experience: {Έχεις διαβάσει το βιβλίο;} "Have you read the book?", {Δεν έχω πάει στην Ελλάδα} "I have not been to Greece".
+
+## When not to use it
+
+To tell what happened at a given moment, Greek prefers the aorist: {Χθες είδα τον Πέτρο} "yesterday I saw Peter".
+
+## I had written
+
+{είχα} in place of {έχω} takes the action further back: {είχα γράψει} "I had written". With {θα}, {θα έχω γράψει} is "I will have written".
+>
+<es
+Con {έχω} y una forma fija en {-ει} el griego dice «he escrito»: {έχω γράψει}.
+
+## La forma fija
+
+Es la forma de «él» que sigue a {να}: {να γράψει}, {έχω γράψει}; {να δει}, {έχω δει} «he visto»; {να πει}, {έχω πει}; {να έρθει}, {έχω έρθει}. No cambia. Lo que cambia es {έχω}: {έχουμε γράψει} «hemos escrito».
+
+## Cuándo usarlo
+
+Cuando la acción pasada importa ahora, o como experiencia: {Έχεις διαβάσει το βιβλίο;} «¿Has leído el libro?», {Δεν έχω πάει στην Ελλάδα} «No he ido a Grecia».
+
+## Cuándo no usarlo
+
+Para contar lo que pasó en un momento dado, el griego prefiere el aoristo: {Χθες είδα τον Πέτρο} «ayer vi a Pedro».
+
+## Había escrito
+
+{είχα} en lugar de {έχω} lleva la acción más atrás: {είχα γράψει} «había escrito». Con {θα}, {θα έχω γράψει} es «habré escrito».
+>
+v Ελλάδα: Grécia | Greece | Grecia
+v ήδη: já | already | ya
+v ακόμα: ainda | still, yet | todavía
+v ποτέ: nunca; alguma vez | never; ever | nunca; alguna vez
+v φορά: vez | time, occasion | vez
+v τελειώνω: terminar | to finish | terminar
+v χάνω: perder | to lose | perder
+v αλλάζω: mudar | to change | cambiar
+v φεύγω: partir, ir embora | to leave | irse
+v δει=βλέπω: visto, com έχω | seen, with έχω | visto, con έχω
+r Perfeito: {έχω} + forma em {-ει}: {έχω γράψει}, {έχεις γράψει}, {έχει γράψει}. | Perfect: {έχω} + form in {-ει}: {έχω γράψει}, {έχεις γράψει}, {έχει γράψει}. | Perfecto: {έχω} + forma en {-ει}: {έχω γράψει}, {έχεις γράψει}, {έχει γράψει}.
+r Só {έχω} muda; a forma em {-ει} é fixa. | Only {έχω} changes; the form in {-ει} is fixed. | Solo cambia {έχω}; la forma en {-ει} es fija.
+r Com data marcada, aoristo: {χθες έγραψα}. | With a stated time, aorist: {χθες έγραψα}. | Con fecha marcada, aoristo: {χθες έγραψα}.
+n O perfeito antigo | The ancient perfect | El perfecto antiguo :: O grego do Novo Testamento fazia o perfeito numa palavra só, às vezes com repetição da primeira consoante: {γέγραπται} «está escrito», do mesmo {γράφω}. Essas formas saíram do uso, e {έχω} tomou o seu lugar. | New Testament Greek made the perfect in a single word, sometimes repeating the first consonant: {γέγραπται} "it is written", from the same {γράφω}. Those forms went out of use, and {έχω} took their place. | El griego del Nuevo Testamento hacía el perfecto en una sola palabra, a veces con repetición de la primera consonante: {γέγραπται} «está escrito», del mismo {γράφω}. Esas formas salieron del uso, y {έχω} ocupó su lugar.
+x ἑωράκαμεν τὸν κύριον [JHN.20.25] :: eorákamen ton kírion :: Grego antigo: Vimos o Senhor. | Ancient Greek: We have seen the Lord. | Griego antiguo: Hemos visto al Señor.
+x Έχουμε δει τον Κύριο. :: ékhume dhi ton kírio :: O mesmo em grego de hoje: Vimos o Senhor. | The same in today's Greek: We have seen the Lord. | Lo mismo en griego de hoy: Hemos visto al Señor.
+x Όταν ήρθε η Μαρία, ο Πέτρος είχε φύγει. :: ótan írthe i maría, o pétros íkhe fíyi :: Quando Maria chegou, Pedro tinha ido embora. | When Mary came, Peter had left. | Cuando llegó María, Pedro se había ido.
+t Três tempos com έχω | Three tenses with έχω | Tres tiempos con έχω
+h Forma | Form | Forma || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
+- έχω + -ει || έχω διαβάσει || já li | I have read | he leído
+- είχα + -ει || είχα διαβάσει || tinha lido | I had read | había leído
+- θα έχω + -ει || θα έχω διαβάσει || terei lido | I will have read | habré leído
+? «Nós já comemos» (perfeito) é: | "We have eaten" is: | «Hemos comido» es: :: Έχουμε φάει. ;; Έχουμε φάμε. ;; Έχω φάμε. :: Só {έχω} mostra a pessoa; {φάει} fica fixo. | Only {έχω} shows the person; {φάει} stays fixed. | Solo {έχω} muestra la persona; {φάει} queda fijo.
+_ Ponha {γράφω} na forma fixa em {-ει}: «Έχω ___ το γράμμα» («já escrevi a carta»). | Put {γράφω} in the fixed form in {-ει}: "Έχω ___ το γράμμα" ("I have written the letter"). | Pon {γράφω} en la forma fija en {-ει}: «Έχω ___ το γράμμα» («he escrito la carta»). :: γράψει :: A forma de «ele» depois de {να}. | The "he" form after {να}. | La forma de «él» después de {να}. :: De {να γράψει} vem {έχω γράψει}. | {να γράψει} gives {έχω γράψει}. | De {να γράψει} viene {έχω γράψει}.
+? Com «ontem», que frase o grego usa para «vi Pedro»? | With "yesterday", which sentence does Greek use for "I saw Peter"? | Con «ayer», ¿qué frase usa el griego para «vi a Pedro»? :: Χθες είδα τον Πέτρο. ;; Χθες έχω δει τον Πέτρο. ;; Χθες θα δω τον Πέτρο. :: Um momento passado preciso pede o aoristo. | A definite past moment calls for the aorist. | Un momento pasado preciso pide el aoristo.
+& Ligue a forma ao sentido. | Match the form with its meaning. | Une la forma con su sentido. :: έχω πει = já disse | I have said | he dicho ;; είχα πει = tinha dito | I had said | había dicho ;; θα έχω πει = terei dito | I will have said | habré dicho ;; θα πω = direi | I will say | diré :: {πει} não muda; o tempo está em {έχω}, {είχα} e {θα}. | {πει} does not change; the tense lies in {έχω}, {είχα} and {θα}. | {πει} no cambia; el tiempo está en {έχω}, {είχα} y {θα}.
+
+# Verbos em -μαι e a passiva | Verbs in -μαι and the passive | Verbos en -μαι y la pasiva
+~ έρχομαι, φοβάμαι, γεννήθηκε
+@ verbo
+% LUK.15.24
+<pt
+Muitos verbos gregos têm outro jogo de finais, em {-μαι}. Uns são assim por natureza; outros são a passiva de um verbo comum.
+
+## Dois modelos
+
+{έρχομαι} «venho», {έρχεσαι}, {έρχεται}, {ερχόμαστε}, {έρχεστε}, {έρχονται}.
+
+{φοβάμαι} «tenho medo», {φοβάσαι}, {φοβάται}, {φοβόμαστε}, {φοβάστε}, {φοβούνται}. Assim vão {κοιμάμαι} «durmo» e {θυμάμαι} «lembro».
+
+## A passiva
+
+De {γράφω} vem {γράφομαι}: {Το γράμμα γράφεται} «a carta é escrita». Quem faz a ação vem com {από}: {από τον Παύλο} «por Paulo».
+
+## O passado em -θηκα
+
+{φοβήθηκα} «tive medo», {κοιμήθηκα} «dormi», {γεννήθηκα} «nasci», {χάθηκα} «perdi-me», {βρέθηκα} «fui encontrado». Os finais são os do passado comum: {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}. Alguns verbos trazem {-τηκα}: {γράφτηκε} «foi escrito». {έρχομαι} é exceção, com {ήρθα}.
+
+## Uns aos outros
+
+No plural, a forma pode ser recíproca: {αγαπιούνται} «eles se amam».
+>
+<en
+Many Greek verbs have another set of endings, in {-μαι}. Some are like that by nature; others are the passive of an ordinary verb.
+
+## Two models
+
+{έρχομαι} "I come", {έρχεσαι}, {έρχεται}, {ερχόμαστε}, {έρχεστε}, {έρχονται}.
+
+{φοβάμαι} "I am afraid", {φοβάσαι}, {φοβάται}, {φοβόμαστε}, {φοβάστε}, {φοβούνται}. {κοιμάμαι} "I sleep" and {θυμάμαι} "I remember" go the same way.
+
+## The passive
+
+From {γράφω} comes {γράφομαι}: {Το γράμμα γράφεται} "the letter is being written". The one who acts comes with {από}: {από τον Παύλο} "by Paul".
+
+## The past in -θηκα
+
+{φοβήθηκα} "I was afraid", {κοιμήθηκα} "I slept", {γεννήθηκα} "I was born", {χάθηκα} "I got lost", {βρέθηκα} "I was found". The endings are those of the ordinary past: {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}. Some verbs have {-τηκα}: {γράφτηκε} "it was written". {έρχομαι} is an exception, with {ήρθα}.
+
+## Each other
+
+In the plural, the form can be reciprocal: {αγαπιούνται} "they love each other".
+>
+<es
+Muchos verbos griegos tienen otro juego de finales, en {-μαι}. Unos son así por naturaleza; otros son la pasiva de un verbo común.
+
+## Dos modelos
+
+{έρχομαι} «vengo», {έρχεσαι}, {έρχεται}, {ερχόμαστε}, {έρχεστε}, {έρχονται}.
+
+{φοβάμαι} «tengo miedo», {φοβάσαι}, {φοβάται}, {φοβόμαστε}, {φοβάστε}, {φοβούνται}. Así van {κοιμάμαι} «duermo» y {θυμάμαι} «recuerdo».
+
+## La pasiva
+
+De {γράφω} viene {γράφομαι}: {Το γράμμα γράφεται} «la carta se escribe». Quien hace la acción va con {από}: {από τον Παύλο} «por Pablo».
+
+## El pasado en -θηκα
+
+{φοβήθηκα} «tuve miedo», {κοιμήθηκα} «dormí», {γεννήθηκα} «nací», {χάθηκα} «me perdí», {βρέθηκα} «fui encontrado». Los finales son los del pasado común: {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}. Algunos verbos traen {-τηκα}: {γράφτηκε} «fue escrito». {έρχομαι} es una excepción, con {ήρθα}.
+
+## Unos a otros
+
+En plural, la forma puede ser recíproca: {αγαπιούνται} «se aman».
+>
+v φοβάμαι: ter medo | to be afraid | tener miedo
+v κοιμάμαι: dormir | to sleep | dormir
+v θυμάμαι: lembrar | to remember | recordar
+v κάθομαι: sentar-se, estar sentado | to sit | sentarse, estar sentado
+v σηκώνομαι: levantar-se | to get up | levantarse
+v γεννιέμαι: nascer | to be born | nacer
+v χάνομαι: perder-se | to get lost | perderse
+v βρίσκομαι: encontrar-se, estar | to be found, to be located | encontrarse, estar
+v από: de, por | from, by | de, por
+v Βηθλεέμ: Belém | Bethlehem | Belén
+r Presente: {-ομαι}, {-εσαι}, {-εται}, {-όμαστε}, {-εστε}, {-ονται}. | Present: {-ομαι}, {-εσαι}, {-εται}, {-όμαστε}, {-εστε}, {-ονται}. | Presente: {-ομαι}, {-εσαι}, {-εται}, {-όμαστε}, {-εστε}, {-ονται}.
+r Passado: em geral {-θηκα} ou {-τηκα}, com os finais comuns do passado. | Past: usually {-θηκα} or {-τηκα}, with the ordinary past endings. | Pasado: por lo general {-θηκα} o {-τηκα}, con los finales comunes del pasado.
+r Quem age na passiva: {από} + acusativo. | The one who acts in the passive: {από} + accusative. | Quien actúa en la pasiva: {από} + acusativo.
+n Depois de να e θα | After να and θα | Después de να y θα :: Esses verbos trocam {-ηκα} por {-ώ}: {φοβήθηκα}, {να φοβηθώ}; {γεννήθηκε}, {θα γεννηθεί} «nascerá». Os finais são os de {μπορώ}. | These verbs change {-ηκα} to {-ώ}: {φοβήθηκα}, {να φοβηθώ}; {γεννήθηκε}, {θα γεννηθεί} "he will be born". The endings are those of {μπορώ}. | Estos verbos cambian {-ηκα} por {-ώ}: {φοβήθηκα}, {να φοβηθώ}; {γεννήθηκε}, {θα γεννηθεί} «nacerá». Los finales son los de {μπορώ}.
+x Ο Ιησούς γεννήθηκε στη Βηθλεέμ. :: o iisús yeníthike sti vithleém :: Jesus nasceu em Belém. | Jesus was born in Bethlehem. | Jesús nació en Belén.
+x ἦν ἀπολωλὼς καὶ εὑρέθη [LUK.15.24] :: in apololós ke evréthi :: Grego antigo: Estava perdido e foi encontrado. | Ancient Greek: He was lost and has been found. | Griego antiguo: Estaba perdido y fue encontrado.
+x Ο γιος μου χάθηκε και βρέθηκε. :: o yos mu kháthike ke vréthike :: Meu filho se perdeu e foi encontrado. | My son got lost and was found. | Mi hijo se perdió y fue encontrado.
+t Presente em -μαι | Present in -μαι | Presente en -μαι
+h Pessoa | Person | Persona || έρχομαι || φοβάμαι
+- εγώ || έρχομαι || φοβάμαι
+- εσύ || έρχεσαι || φοβάσαι
+- ele, ela | he, she | él, ella || έρχεται || φοβάται
+- εμείς || ερχόμαστε || φοβόμαστε
+- εσείς || έρχεστε || φοβάστε
+- eles, elas | they | ellos, ellas || έρχονται || φοβούνται
+? «Os discípulos têm medo» é: | "The disciples are afraid" is: | «Los discípulos tienen miedo» es: :: Οι μαθητές φοβούνται. ;; Οι μαθητές φοβάται. ;; Οι μαθητές φοβάσαι. :: «Eles» nos verbos como {φοβάμαι} termina em {-ούνται}. | "They" in verbs like {φοβάμαι} ends in {-ούνται}. | «Ellos» en los verbos como {φοβάμαι} termina en {-ούνται}.
+_ Quem escreveu? «Το γράμμα γράφτηκε ___ τον Παύλο» («por Paulo»). | Who wrote it? "Το γράμμα γράφτηκε ___ τον Παύλο" ("by Paul"). | ¿Quién escribió? «Το γράμμα γράφτηκε ___ τον Παύλο» («por Pablo»). :: από :: A preposição que também significa «de». | The preposition that also means "from". | La preposición que también significa «de, desde». :: Na passiva, quem age vem depois de {από}, no acusativo. | In the passive, the one who acts follows {από}, in the accusative. | En la pasiva, quien actúa va después de {από}, en acusativo.
+? Que forma é o passado de {κοιμάμαι}? | Which form is the past of {κοιμάμαι}? | ¿Qué forma es el pasado de {κοιμάμαι}? :: κοιμήθηκα ;; κοιμάται ;; θα κοιμηθώ :: {-θηκα} marca o passado; {κοιμάται} é presente e {θα κοιμηθώ} é futuro. | {-θηκα} marks the past; {κοιμάται} is present and {θα κοιμηθώ} is future. | {-θηκα} marca el pasado; {κοιμάται} es presente y {θα κοιμηθώ} es futuro.
+& Ligue o presente ao passado. | Match the present with the past. | Une el presente con el pasado. :: έρχομαι = ήρθα ;; φοβάμαι = φοβήθηκα ;; χάνομαι = χάθηκα ;; βρίσκομαι = βρέθηκα :: Três seguem {-θηκα}; {έρχομαι} tem passado próprio. | Three follow {-θηκα}; {έρχομαι} has a past of its own. | Tres siguen {-θηκα}; {έρχομαι} tiene pasado propio.
+
+# O imperativo | The imperative | El imperativo
+~ Έλα! Άκουσε! Μη φοβάσαι!
+@ verbo
+% LUK.1.30, JHN.5.8
+<pt
+Para mandar ou pedir, o grego tem uma forma para uma pessoa e outra para várias. A segunda serve também para o trato respeitoso.
+
+## A forma comum
+
+Usa-se a raiz do passado: {γράψε!} «escreve!», {γράψτε!} «escrevei!»; {άνοιξε!} «abre!», {ανοίξτε!}; {άκουσε!} «ouve!», {ακούστε!}.
+
+## Verbos em -άω
+
+{μίλα!} ou {μίλησε!} «fala!», {μιλήστε!}; {περπάτα!} «anda!».
+
+## Os irregulares
+
+{έλα!}, {ελάτε!} «vem!, vinde!»; {πες!}, {πείτε!} «dize!, dizei!»; {δες!}, {δείτε!} «vê!, vede!»; {πάρε!}, {πάρτε!} «toma!»; {δώσε!}, {δώστε!} «dá!»; {φάε!}, {φάτε!} «come!».
+
+## Proibir
+
+{μη} ou {μην} + a forma que segue {να}: {Μη φοβάσαι!} «Não tenhas medo!», {Μην πας!} «Não vás!».
+
+## Convidar
+
+{ας} + verbo é um convite: {Ας προσευχηθούμε} «oremos», {Ας πάμε} «vamos».
+
+## O pronome vai depois
+
+Na ordem afirmativa o pronome segue o verbo: {Πες μου!} «Dize-me!». Na proibição ele vem antes: {Μη μου λες!}
+>
+<en
+For commands and requests Greek has one form for one person and another for several. The second also serves for polite address.
+
+## The common form
+
+Use the stem of the past: {γράψε!} "write!", {γράψτε!} "write!" to several; {άνοιξε!} "open!", {ανοίξτε!}; {άκουσε!} "listen!", {ακούστε!}.
+
+## Verbs in -άω
+
+{μίλα!} or {μίλησε!} "speak!", {μιλήστε!}; {περπάτα!} "walk!".
+
+## The irregular ones
+
+{έλα!}, {ελάτε!} "come!"; {πες!}, {πείτε!} "say!"; {δες!}, {δείτε!} "see!"; {πάρε!}, {πάρτε!} "take!"; {δώσε!}, {δώστε!} "give!"; {φάε!}, {φάτε!} "eat!".
+
+## Forbidding
+
+{μη} or {μην} + the form that follows {να}: {Μη φοβάσαι!} "Do not be afraid!", {Μην πας!} "Do not go!".
+
+## Inviting
+
+{ας} + verb is an invitation: {Ας προσευχηθούμε} "let us pray", {Ας πάμε} "let us go".
+
+## The pronoun goes after
+
+In an affirmative command the pronoun follows the verb: {Πες μου!} "Tell me!". In a prohibition it comes before: {Μη μου λες!}
+>
+<es
+Para mandar o pedir, el griego tiene una forma para una persona y otra para varias. La segunda sirve también para el trato de respeto.
+
+## La forma común
+
+Se usa la raíz del pasado: {γράψε!} «¡escribe!», {γράψτε!} «¡escribid!»; {άνοιξε!} «¡abre!», {ανοίξτε!}; {άκουσε!} «¡oye!», {ακούστε!}.
+
+## Verbos en -άω
+
+{μίλα!} o {μίλησε!} «¡habla!», {μιλήστε!}; {περπάτα!} «¡anda!».
+
+## Los irregulares
+
+{έλα!}, {ελάτε!} «¡ven!, ¡venid!»; {πες!}, {πείτε!} «¡di!, ¡decid!»; {δες!}, {δείτε!} «¡mira!, ¡mirad!»; {πάρε!}, {πάρτε!} «¡toma!»; {δώσε!}, {δώστε!} «¡da!»; {φάε!}, {φάτε!} «¡come!».
+
+## Prohibir
+
+{μη} o {μην} + la forma que sigue a {να}: {Μη φοβάσαι!} «¡No tengas miedo!», {Μην πας!} «¡No vayas!».
+
+## Invitar
+
+{ας} + verbo es una invitación: {Ας προσευχηθούμε} «oremos», {Ας πάμε} «vamos».
+
+## El pronombre va después
+
+En la orden afirmativa el pronombre sigue al verbo: {Πες μου!} «¡Dime!». En la prohibición va delante: {Μη μου λες!}
+>
+v έλα=έρχομαι: vem! | come! | ¡ven!
+v πες=λέω: dize! | say! | ¡di!
+v δες=βλέπω: vê! | see! | ¡mira!
+v πάρε=παίρνω: toma! | take! | ¡toma!
+v δώσε=δίνω: dá! | give! | ¡da!
+v σήκω=σηκώνομαι: levanta-te! | get up! | ¡levántate!
+v ας: partícula de convite: «que, vamos» | let, let us | partícula de invitación: «que, vamos»
+v κρεβάτι: cama | bed | cama
+v κλαίω: chorar | to weep | llorar
+v ακολουθώ: seguir | to follow | seguir
+r Uma pessoa: raiz do passado + {-ε}. Várias: em geral {-τε}. | One person: past stem + {-ε}. Several: usually {-τε}. | Una persona: raíz del pasado + {-ε}. Varias: por lo general {-τε}.
+r Proibição: {μη} ou {μην} + verbo, sem {να}. | Prohibition: {μη} or {μην} + verb, without {να}. | Prohibición: {μη} o {μην} + verbo, sin {να}.
+r Pronome depois da ordem, antes na proibição. | Pronoun after the command, before in the prohibition. | Pronombre después de la orden, delante en la prohibición.
+n Uma vez ou sempre | Once or always | Una vez o siempre :: Há também um imperativo com a raiz do presente, para o que se repete ou continua: {γράφε!}, {γράφετε!} «continua a escrever, escreve sempre». A raiz do passado pede a ação inteira, uma vez. | There is also an imperative with the present stem, for what repeats or goes on: {γράφε!}, {γράφετε!} "keep writing, write regularly". The past stem asks for the whole action, once. | Hay también un imperativo con la raíz del presente, para lo que se repite o continúa: {γράφε!}, {γράφετε!} «sigue escribiendo, escribe siempre». La raíz del pasado pide la acción entera, una vez.
+x μὴ φοβοῦ, Μαριάμ [LUK.1.30] :: mi fovú, mariám :: Grego antigo: Não temas, Maria. | Ancient Greek: Do not be afraid, Mary. | Griego antiguo: No temas, María.
+x Μη φοβάσαι, Μαρία. :: mi fováse, maría :: O mesmo em grego de hoje: Não temas, Maria. | The same in today's Greek: Do not be afraid, Mary. | Lo mismo en griego de hoy: No temas, María.
+x ἔγειρε ἆρον τὸν κράβαττόν σου καὶ περιπάτει [JHN.5.8] :: éyire áron ton krávatón su ke peripáti :: Grego antigo: Levanta-te, toma o teu leito e anda. | Ancient Greek: Get up, take your mat and walk. | Griego antiguo: Levántate, toma tu camilla y anda.
+x Σήκω, πάρε το κρεβάτι σου και περπάτα. :: síko, páre to kreváti su ke perpáta :: Grego de hoje: Levanta-te, toma a tua cama e anda. | Today's Greek: Get up, take your bed and walk. | Griego de hoy: Levántate, toma tu cama y anda.
+t Ordens | Commands | Órdenes
+h Verbo | Verb | Verbo || A uma pessoa | To one person | A una persona || A várias | To several | A varias
+- γράφω || γράψε || γράψτε
+- ακούω || άκουσε || ακούστε
+- μιλάω || μίλησε || μιλήστε
+- έρχομαι || έλα || ελάτε
+- λέω || πες || πείτε
+- δίνω || δώσε || δώστε
+? «Não tenhas medo!» é: | "Do not be afraid!", to one person, is: | «¡No tengas miedo!» es: :: Μη φοβάσαι! ;; Δεν φοβάσαι! ;; Να φοβάσαι! :: Ordem negativa usa {μη}; {δεν} só constata: «não tens medo». | A negative command uses {μη}; {δεν} only states a fact: "you are not afraid". | La orden negativa usa {μη}; {δεν} solo constata: «no tienes miedo».
+_ Chame um amigo com {έρχομαι}: «___ εδώ!» («Vem aqui!»). | Call one friend with {έρχομαι}: "___ εδώ!" ("Come here!"). | Llama a un amigo con {έρχομαι}: «___ εδώ!» («¡Ven aquí!»). :: έλα :: Forma irregular de três letras. | An irregular form of three letters. | Forma irregular de tres letras. :: Para uma pessoa é {έλα}, para várias {ελάτε}. | To one person it is {έλα}, to several {ελάτε}. | Para una persona es {έλα}, para varias {ελάτε}.
+? A várias pessoas, «Ouvi!» é: | To several people, "Listen!" is: | A varias personas, «¡Oíd!» es: :: Ακούστε! ;; Άκουσε! ;; Άκουσαν! :: {-τε} é o final para várias pessoas. | {-τε} is the ending for several people. | {-τε} es el final para varias personas.
+& Ligue a ordem ao verbo. | Match the command with the verb. | Une la orden con el verbo. :: πες = λέω ;; δες = βλέπω ;; πάρε = παίρνω ;; δώσε = δίνω :: São as raízes do passado: {είπα}, {είδα}, {πήρα}, {έδωσα}. | They are the stems of the past: {είπα}, {είδα}, {πήρα}, {έδωσα}. | Son las raíces del pasado: {είπα}, {είδα}, {πήρα}, {έδωσα}.
+
+# Outros tipos de nome | Other types of noun | Otros tipos de nombre
+~ το πνεύμα, το έθνος, η πόλη
+@ nome
+% JHN.4.24
+<pt
+Alguns nomes muito comuns, sobretudo na Bíblia, fazem o plural de outro modo.
+
+## Neutros em -μα
+
+Ganham {-τα}: {το όνομα}, {τα ονόματα} «os nomes»; {το πνεύμα} «o espírito», {τα πνεύματα}; {το σώμα} «o corpo», {τα σώματα}. O acento avança quando a palavra cresce: {όνομα}, {ονόματα}.
+
+## Neutros em -ος
+
+Parecem masculinos, mas o artigo é {το}. O plural é em {-η}: {το έθνος} «a nação», {τα έθνη}; {το λάθος} «o erro», {τα λάθη}; {το μέρος} «o lugar», {τα μέρη}.
+
+## Femininos antigos em -η
+
+Alguns têm plural em {-εις}: {η πόλη} «a cidade», {οι πόλεις}; {η δύναμη} «a força», {οι δυνάμεις}; {η πίστη} «a fé» segue o mesmo modelo.
+
+## Masculinos em -άς
+
+Ganham {-δες}: {ο ψαράς} «o pescador», {οι ψαράδες}; também {ο παππούς} «o avô», {οι παππούδες}.
+
+## O objeto
+
+No acusativo, os neutros ficam iguais, e os femininos também: {βλέπω τις πόλεις}. O masculino perde o {-ς} no singular: {τον ψαρά}.
+>
+<en
+Some very common nouns, above all in the Bible, form the plural in another way.
+
+## Neuters in -μα
+
+They gain {-τα}: {το όνομα}, {τα ονόματα} "the names"; {το πνεύμα} "the spirit", {τα πνεύματα}; {το σώμα} "the body", {τα σώματα}. The stress moves forward when the word grows: {όνομα}, {ονόματα}.
+
+## Neuters in -ος
+
+They look masculine, but the article is {το}. The plural is in {-η}: {το έθνος} "the nation", {τα έθνη}; {το λάθος} "the mistake", {τα λάθη}; {το μέρος} "the place", {τα μέρη}.
+
+## Old feminines in -η
+
+Some have a plural in {-εις}: {η πόλη} "the city", {οι πόλεις}; {η δύναμη} "the power", {οι δυνάμεις}; {η πίστη} "faith" follows the same pattern.
+
+## Masculines in -άς
+
+They gain {-δες}: {ο ψαράς} "the fisherman", {οι ψαράδες}; so does {ο παππούς} "the grandfather", {οι παππούδες}.
+
+## The object
+
+In the accusative the neuters stay the same, and so do the feminines: {βλέπω τις πόλεις}. The masculine loses {-ς} in the singular: {τον ψαρά}.
+>
+<es
+Algunos nombres muy comunes, sobre todo en la Biblia, hacen el plural de otro modo.
+
+## Neutros en -μα
+
+Ganan {-τα}: {το όνομα}, {τα ονόματα} «los nombres»; {το πνεύμα} «el espíritu», {τα πνεύματα}; {το σώμα} «el cuerpo», {τα σώματα}. El acento avanza cuando la palabra crece: {όνομα}, {ονόματα}.
+
+## Neutros en -ος
+
+Parecen masculinos, pero el artículo es {το}. El plural es en {-η}: {το έθνος} «la nación», {τα έθνη}; {το λάθος} «el error», {τα λάθη}; {το μέρος} «el lugar», {τα μέρη}.
+
+## Femeninos antiguos en -η
+
+Algunos tienen plural en {-εις}: {η πόλη} «la ciudad», {οι πόλεις}; {η δύναμη} «la fuerza», {οι δυνάμεις}; {η πίστη} «la fe» sigue el mismo modelo.
+
+## Masculinos en -άς
+
+Ganan {-δες}: {ο ψαράς} «el pescador», {οι ψαράδες}; también {ο παππούς} «el abuelo», {οι παππούδες}.
+
+## El objeto
+
+En acusativo los neutros quedan iguales, y los femeninos también: {βλέπω τις πόλεις}. El masculino pierde la {-ς} en singular: {τον ψαρά}.
+>
+v πνεύμα: espírito | spirit | espíritu
+v σώμα: corpo | body | cuerpo
+v έθνος: nação | nation | nación
+v λάθος: erro | mistake | error
+v μέρος: lugar, parte | place, part | lugar, parte
+v πόλη: cidade | city | ciudad
+v δύναμη: força, poder | power, strength | fuerza, poder
+v πίστη: fé | faith | fe
+v ψαράς: pescador | fisherman | pescador
+v παππούς: avô | grandfather | abuelo
+v θέλημα: vontade | will | voluntad
+r Neutro em {-μα}: plural {-ματα}. | Neuter in {-μα}: plural {-ματα}. | Neutro en {-μα}: plural {-ματα}.
+r Neutro em {-ος}: plural {-η}. | Neuter in {-ος}: plural {-η}. | Neutro en {-ος}: plural {-η}.
+r {η πόλη}, {η δύναμη}: plural em {-εις}. | {η πόλη}, {η δύναμη}: plural in {-εις}. | {η πόλη}, {η δύναμη}: plural en {-εις}.
+n A luz e as luzes | The light and the lights | La luz y las luces :: {το φως} tem plural próprio: {τα φώτα}. É da mesma família do antigo {φῶς}, {φῶτα}. | {το φως} has a plural of its own: {τα φώτα}. It belongs to the same family as ancient {φῶς}, {φῶτα}. | {το φως} tiene plural propio: {τα φώτα}. Es de la misma familia que el antiguo {φῶς}, {φῶτα}.
+x πνεῦμα ὁ θεός [JHN.4.24] :: pnévma o theós :: Grego antigo, sem o verbo: Deus é espírito. | Ancient Greek, without the verb: God is spirit. | Griego antiguo, sin el verbo: Dios es espíritu.
+x Ο Θεός είναι πνεύμα. :: o theós íne pnévma :: Grego de hoje, com o verbo: Deus é espírito. | Today's Greek, with the verb: God is spirit. | Griego de hoy, con el verbo: Dios es espíritu.
+x Ο Πέτρος και ο Ανδρέας ήταν ψαράδες. :: o pétros ke o andhréas ítan psarádhes :: Pedro e André eram pescadores. | Peter and Andrew were fishermen. | Pedro y Andrés eran pescadores.
+t Quatro plurais | Four plurals | Cuatro plurales
+h Tipo | Type | Tipo || Singular || Plural
+- neutro -μα | neuter -μα | neutro -μα || το πνεύμα || τα πνεύματα
+- neutro -ος | neuter -ος | neutro -ος || το έθνος || τα έθνη
+- feminino -η | feminine -η | femenino -η || η πόλη || οι πόλεις
+- masculino -άς | masculine -άς | masculino -άς || ο ψαράς || οι ψαράδες
+? Qual é o plural de {το σώμα}? | What is the plural of {το σώμα}? | ¿Cuál es el plural de {το σώμα}? :: τα σώματα ;; οι σώμες ;; τα σώμη :: Os neutros em {-μα} fazem {-ματα}. | Neuters in {-μα} make {-ματα}. | Los neutros en {-μα} hacen {-ματα}.
+_ Plural de {η πόλη}: «οι ___» («as cidades»). | Plural of {η πόλη}: "οι ___" ("the cities"). | Plural de {η πόλη}: «οι ___» («las ciudades»). :: πόλεις :: O final não é {-ες}. | The ending is not {-ες}. | El final no es {-ες}. :: {πόλη} guarda o plural antigo em {-εις}. | {πόλη} keeps the ancient plural in {-εις}. | {πόλη} guarda el plural antiguo en {-εις}.
+? Que artigo leva {έθνος}? | Which article does {έθνος} take? | ¿Qué artículo lleva {έθνος}? :: το ;; ο ;; η :: É neutro, apesar do final {-ος}: {το έθνος}, {τα έθνη}. | It is neuter, despite the ending {-ος}: {το έθνος}, {τα έθνη}. | Es neutro, a pesar del final {-ος}: {το έθνος}, {τα έθνη}.
+& Ligue o singular ao plural. | Match the singular with the plural. | Une el singular con el plural. :: το λάθος = τα λάθη ;; το όνομα = τα ονόματα ;; η δύναμη = οι δυνάμεις ;; ο ψαράς = οι ψαράδες :: Cada tipo tem o seu plural; o artigo ajuda a reconhecer o tipo. | Each type has its own plural; the article helps you recognize the type. | Cada tipo tiene su plural; el artículo ayuda a reconocer el tipo.
+
+# Adjetivos e comparação | Adjectives and comparison | Adjetivos y comparación
+~ καλός, πιο καλός, ο καλύτερος
+@ nome
+% JHN.10.11, 1CO.13.13
+<pt
+O adjetivo diz como é a coisa, e combina com o nome em gênero, número e caso.
+
+## Três finais
+
+{καλός}, {καλή}, {καλό} «bom, boa»: {ο καλός φίλος}, {η καλή μητέρα}, {το καλό παιδί}. No plural: {καλοί}, {καλές}, {καλά}. Depois de vogal o feminino costuma ser em {-α}: {νέος}, {νέα}, {νέο} «novo, jovem».
+
+## O lugar
+
+O adjetivo vem em geral antes do nome, com o artigo na frente: {ο καλός ποιμένας} «o bom pastor». Se vier depois, o artigo se repete: {ο ποιμένας ο καλός}.
+
+## Mais que
+
+{πιο} «mais» + adjetivo: {πιο μεγάλος} «maior». «Do que» é {από} + acusativo: {Ο Πέτρος είναι πιο μεγάλος από τον Ανδρέα} «Pedro é mais velho que André».
+
+Alguns têm forma própria: {μεγάλος}, {μεγαλύτερος} «maior»; {καλός}, {καλύτερος} «melhor»; {κακός}, {χειρότερος} «pior».
+
+## O mais
+
+Com artigo, o comparativo vira «o mais»: {ο πιο μεγάλος}, {ο μεγαλύτερος} «o maior».
+
+## Muito
+
+{πολύς}, {πολλή}, {πολύ} é «muito» com nome: {πολλοί άνθρωποι} «muitas pessoas». Com adjetivo fica {πολύ}: {πολύ καλός} «muito bom».
+>
+<en
+An adjective says what something is like, and it agrees with the noun in gender, number and case.
+
+## Three endings
+
+{καλός}, {καλή}, {καλό} "good": {ο καλός φίλος}, {η καλή μητέρα}, {το καλό παιδί}. In the plural: {καλοί}, {καλές}, {καλά}. After a vowel the feminine is usually in {-α}: {νέος}, {νέα}, {νέο} "new, young".
+
+## Its place
+
+The adjective usually comes before the noun, with the article in front: {ο καλός ποιμένας} "the good shepherd". If it comes after, the article is repeated: {ο ποιμένας ο καλός}.
+
+## More than
+
+{πιο} "more" + adjective: {πιο μεγάλος} "bigger". "Than" is {από} + accusative: {Ο Πέτρος είναι πιο μεγάλος από τον Ανδρέα} "Peter is older than Andrew".
+
+Some have a form of their own: {μεγάλος}, {μεγαλύτερος} "bigger"; {καλός}, {καλύτερος} "better"; {κακός}, {χειρότερος} "worse".
+
+## The most
+
+With the article the comparative becomes "the most": {ο πιο μεγάλος}, {ο μεγαλύτερος} "the biggest".
+
+## Much, many, very
+
+{πολύς}, {πολλή}, {πολύ} is "much" with a noun: {πολλοί άνθρωποι} "many people". With an adjective it is {πολύ}: {πολύ καλός} "very good".
+>
+<es
+El adjetivo dice cómo es la cosa, y concuerda con el nombre en género, número y caso.
+
+## Tres finales
+
+{καλός}, {καλή}, {καλό} «bueno, buena»: {ο καλός φίλος}, {η καλή μητέρα}, {το καλό παιδί}. En plural: {καλοί}, {καλές}, {καλά}. Después de vocal el femenino suele ser en {-α}: {νέος}, {νέα}, {νέο} «nuevo, joven».
+
+## El lugar
+
+El adjetivo va por lo general antes del nombre, con el artículo delante: {ο καλός ποιμένας} «el buen pastor». Si va después, el artículo se repite: {ο ποιμένας ο καλός}.
+
+## Más que
+
+{πιο} «más» + adjetivo: {πιο μεγάλος} «más grande». «Que» es {από} + acusativo: {Ο Πέτρος είναι πιο μεγάλος από τον Ανδρέα} «Pedro es mayor que Andrés».
+
+Algunos tienen forma propia: {μεγάλος}, {μεγαλύτερος} «mayor»; {καλός}, {καλύτερος} «mejor»; {κακός}, {χειρότερος} «peor».
+
+## El más
+
+Con artículo, el comparativo pasa a «el más»: {ο πιο μεγάλος}, {ο μεγαλύτερος} «el más grande».
+
+## Mucho, muy
+
+{πολύς}, {πολλή}, {πολύ} es «mucho» con nombre: {πολλοί άνθρωποι} «mucha gente». Con adjetivo queda {πολύ}: {πολύ καλός} «muy bueno».
+>
+v καλός: bom | good | bueno
+v κακός: mau | bad | malo
+v μεγάλος: grande; mais velho | big; old in age | grande; mayor
+v μικρός: pequeno | small | pequeño
+v νέος: novo, jovem | new, young | nuevo, joven
+v πιο: mais | more | más
+v καλύτερος: melhor | better | mejor
+v χειρότερος: pior | worse | peor
+v πολύς: muito | much, many | mucho
+v ποιμένας: pastor | shepherd | pastor
+v άγιος: santo | holy | santo
+r O adjetivo combina em gênero, número e caso: {τον καλό φίλο}. | The adjective agrees in gender, number and case: {τον καλό φίλο}. | El adjetivo concuerda en género, número y caso: {τον καλό φίλο}.
+r Comparação: {πιο} + adjetivo + {από} + acusativo. | Comparison: {πιο} + adjective + {από} + accusative. | Comparación: {πιο} + adjetivo + {από} + acusativo.
+r Artigo + comparativo: «o mais». {ο καλύτερος} «o melhor». | Article + comparative: "the most". {ο καλύτερος} "the best". | Artículo + comparativo: «el más». {ο καλύτερος} «el mejor».
+n O maior destes | The greatest of these | El mayor de estos :: Em 1 Coríntios 13:13 o texto antigo diz {μείζων δὲ τούτων ἡ ἀγάπη}. {μείζων} é um comparativo, «maior», mas o sentido entre três é «o maior». Hoje: {Η πιο μεγάλη είναι η αγάπη}. | In 1 Corinthians 13:13 the ancient text says {μείζων δὲ τούτων ἡ ἀγάπη}. {μείζων} is a comparative, "greater", but among three the sense is "the greatest". Today: {Η πιο μεγάλη είναι η αγάπη}. | En 1 Corintios 13:13 el texto antiguo dice {μείζων δὲ τούτων ἡ ἀγάπη}. {μείζων} es un comparativo, «mayor», pero entre tres el sentido es «el mayor». Hoy: {Η πιο μεγάλη είναι η αγάπη}.
+x ἐγώ εἰμι ὁ ποιμὴν ὁ καλός [JHN.10.11] :: eghó imi o pimín o kalós :: Grego antigo: Eu sou o bom pastor. | Ancient Greek: I am the good shepherd. | Griego antiguo: Yo soy el buen pastor.
+x Εγώ είμαι ο καλός ποιμένας. :: eghó íme o kalós piménas :: Grego de hoje: Eu sou o bom pastor. | Today's Greek: I am the good shepherd. | Griego de hoy: Yo soy el buen pastor.
+x Η αγάπη είναι πιο μεγάλη από τον φόβο. :: i aghápi íne pyo megháli apó ton fóvo :: O amor é maior que o medo. | Love is greater than fear. | El amor es más grande que el miedo.
+t καλός em três gêneros | καλός in three genders | καλός en tres géneros
+h Caso | Case | Caso || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro
+- nominativo singular | nominative singular | nominativo singular || καλός || καλή || καλό
+- acusativo singular | accusative singular | acusativo singular || καλό || καλή || καλό
+- nominativo plural | nominative plural | nominativo plural || καλοί || καλές || καλά
+- acusativo plural | accusative plural | acusativo plural || καλούς || καλές || καλά
+? «A boa irmã» é: | "The good sister" is: | «La buena hermana» es: :: η καλή αδελφή ;; η καλός αδελφή ;; το καλό αδελφή :: {αδελφή} é feminino, e o adjetivo toma o final feminino. | {αδελφή} is feminine, and the adjective takes the feminine ending. | {αδελφή} es femenino, y el adjetivo toma el final femenino.
+_ Complete com «mais»: «Το σπίτι είναι ___ μεγάλο από την εκκλησία» («a casa é maior que a igreja»). | Fill in "more": "Το σπίτι είναι ___ μεγάλο από την εκκλησία" ("the house is bigger than the church"). | Completa con «más»: «Το σπίτι είναι ___ μεγάλο από την εκκλησία» («la casa es más grande que la iglesia»). :: πιο :: Vem antes do adjetivo e não muda. | It comes before the adjective and does not change. | Va antes del adjetivo y no cambia. :: {πιο} + adjetivo faz o comparativo, e {από} introduz o segundo termo. | {πιο} + adjective makes the comparative, and {από} introduces the second term. | {πιο} + adjetivo hace el comparativo, y {από} introduce el segundo término.
+? {ο καλύτερος μαθητής} quer dizer: | {ο καλύτερος μαθητής} means: | {ο καλύτερος μαθητής} quiere decir: :: o melhor aluno | the best pupil | el mejor alumno ;; um aluno bom | a good pupil | un alumno bueno ;; o pior aluno | the worst pupil | el peor alumno :: Artigo mais comparativo dá «o melhor». | Article plus comparative gives "the best". | Artículo más comparativo da «el mejor».
+& Ligue o adjetivo ao comparativo. | Match the adjective with its comparative. | Une el adjetivo con su comparativo. :: καλός = καλύτερος ;; κακός = χειρότερος ;; μεγάλος = μεγαλύτερος ;; νέος = πιο νέος :: Os três primeiros têm forma própria; {πιο} serve a qualquer adjetivo comum. | The first three have a form of their own; {πιο} serves any ordinary adjective. | Los tres primeros tienen forma propia; {πιο} sirve para cualquier adjetivo común.
+
+# «O», «um» ou nada | "The", "a" or nothing | «El», «un» o nada
+~ ο άνθρωπος, ένας άνθρωπος, άνθρωποι
+@ nome
+% LUK.15.11
+<pt
+O grego tem artigo definido, artigo indefinido e, muitas vezes, nenhum artigo.
+
+## Um, uma
+
+{ένας} é masculino, {μία} ou {μια} é feminino, {ένα} é neutro: {ένας άνθρωπος} «um homem», {μια γυναίκα} «uma mulher», {ένα παιδί} «uma criança». No acusativo o masculino é {έναν}: {βλέπω έναν άνθρωπο}. É a mesma palavra do número «um».
+
+## No plural não existe
+
+«Uns, umas» se diz sem artigo ou com {μερικοί} «alguns»: {έχω φίλους} «tenho amigos».
+
+## Quando não se põe nada
+
+Com profissão ou papel: {είναι δάσκαλος} «é professor». Com quantidade indefinida: {θέλω ψωμί} «quero pão». Com {έχω} e coisas abstratas: {έχω ελπίδα} «tenho esperança».
+
+## Quando se põe ο, η, το
+
+Com nome próprio, {ο Παύλος}; com possessivo, {ο φίλος μου}; com ideias em geral, {η αγάπη} «o amor»; com um grupo inteiro, {οι άνθρωποι} «os homens, as pessoas em geral».
+
+## Adjetivo com artigo
+
+O artigo pode transformar o adjetivo em nome: {οι φτωχοί} «os pobres», {το καλό} «o bem».
+>
+<en
+Greek has a definite article, an indefinite article and, quite often, no article at all.
+
+## A, an
+
+{ένας} is masculine, {μία} or {μια} is feminine, {ένα} is neuter: {ένας άνθρωπος} "a man", {μια γυναίκα} "a woman", {ένα παιδί} "a child". In the accusative the masculine is {έναν}: {βλέπω έναν άνθρωπο}. It is the same word as the number "one".
+
+## Not in the plural
+
+As in English, there is no plural of "a": use no article, or {μερικοί} "some": {έχω φίλους} "I have friends".
+
+## When nothing is used
+
+With a job or role, where English has "a": {είναι δάσκαλος} "he is a teacher". With an indefinite amount: {θέλω ψωμί} "I want bread". With {έχω} and abstract things: {έχω ελπίδα} "I have hope".
+
+## When ο, η, το is used
+
+With a proper name, {ο Παύλος}; with a possessive, {ο φίλος μου}; with ideas in general, {η αγάπη} "love"; with a whole group, {οι άνθρωποι} "people in general". In these cases English often has no article.
+
+## Adjective with article
+
+The article can turn an adjective into a noun: {οι φτωχοί} "the poor", {το καλό} "the good".
+>
+<es
+El griego tiene artículo definido, artículo indefinido y, muchas veces, ningún artículo.
+
+## Un, una
+
+{ένας} es masculino, {μία} o {μια} es femenino, {ένα} es neutro: {ένας άνθρωπος} «un hombre», {μια γυναίκα} «una mujer», {ένα παιδί} «un niño». En acusativo el masculino es {έναν}: {βλέπω έναν άνθρωπο}. Es la misma palabra que el número «uno».
+
+## En plural no existe
+
+«Unos, unas» se dice sin artículo o con {μερικοί} «algunos»: {έχω φίλους} «tengo amigos».
+
+## Cuándo no se pone nada
+
+Con profesión o papel: {είναι δάσκαλος} «es maestro». Con cantidad indefinida: {θέλω ψωμί} «quiero pan». Con {έχω} y cosas abstractas: {έχω ελπίδα} «tengo esperanza».
+
+## Cuándo se pone ο, η, το
+
+Con nombre propio, {ο Παύλος}; con posesivo, {ο φίλος μου}; con ideas en general, {η αγάπη} «el amor»; con un grupo entero, {οι άνθρωποι} «los hombres, la gente en general».
+
+## Adjetivo con artículo
+
+El artículo puede convertir el adjetivo en nombre: {οι φτωχοί} «los pobres», {το καλό} «el bien».
+>
+v ένας: um | a, one | un, uno
+v μία=ένας: uma | a, one, feminine | una
+v μερικοί: alguns | some | algunos
+v φτωχός: pobre | poor | pobre
+v πλούσιος: rico | rich | rico
+v γιατρός: médico | doctor | médico
+v βασιλιάς: rei | king | rey
+v προφήτης: profeta | prophet | profeta
+v χωριό: aldeia | village | aldea
+v ιστορία: história | story, history | historia
+r {ένας}, {μία}, {ένα}; acusativo masculino {έναν}. | {ένας}, {μία}, {ένα}; masculine accusative {έναν}. | {ένας}, {μία}, {ένα}; acusativo masculino {έναν}.
+r Profissão depois de {είμαι}: sem artigo. | A job after {είμαι}: no article. | Profesión después de {είμαι}: sin artículo.
+r Nome próprio, possessivo e ideia geral: com artigo definido. | Proper name, possessive and general idea: with the definite article. | Nombre propio, posesivo e idea general: con artículo definido.
+n O grego antigo não tinha «um» | Ancient Greek had no "a" | El griego antiguo no tenía «un» :: O grego do Novo Testamento em geral deixava o nome sozinho, ou punha {τις} «certo» depois dele: {ἄνθρωπός τις} «certo homem». O grego de hoje usa {ένας}. | New Testament Greek usually left the noun alone, or put {τις} "a certain" after it: {ἄνθρωπός τις} "a certain man". Today's Greek uses {ένας}. | El griego del Nuevo Testamento por lo general dejaba el nombre solo, o ponía {τις} «cierto» después: {ἄνθρωπός τις} «cierto hombre». El griego de hoy usa {ένας}.
+x ἄνθρωπός τις εἶχεν δύο υἱούς [LUK.15.11] :: ánthropós tis íkhen dhío iús :: Grego antigo: Certo homem tinha dois filhos. | Ancient Greek: A certain man had two sons. | Griego antiguo: Cierto hombre tenía dos hijos.
+x Ένας άνθρωπος είχε δύο γιους. :: énas ánthropos íkhe dhío yus :: Grego de hoje: Um homem tinha dois filhos. | Today's Greek: A man had two sons. | Griego de hoy: Un hombre tenía dos hijos.
+x Ο Λουκάς ήταν γιατρός. :: o lukás ítan yatrós :: Lucas era médico. | Luke was a doctor. | Lucas era médico.
+t O artigo indefinido | The indefinite article | El artículo indefinido
+h Caso | Case | Caso || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro
+- nominativo | nominative | nominativo || ένας φίλος || μια φίλη || ένα βιβλίο
+- acusativo | accusative | acusativo || έναν φίλο || μια φίλη || ένα βιβλίο
+? «Maria é professora» é: | "Mary is a teacher" is: | «María es maestra» es: :: Η Μαρία είναι δασκάλα. ;; Μαρία είναι η δασκάλα. ;; Η Μαρία είναι ένας δασκάλα. :: O nome próprio leva {η}, e a profissão fica sem artigo. | The proper name takes {η}, and the job has no article. | El nombre propio lleva {η}, y la profesión va sin artículo.
+_ Ponha «um»: «Βλέπω ___ άγγελο» («vejo um anjo»). | Add "an": "Βλέπω ___ άγγελο" ("I see an angel"). | Pon «un»: «Βλέπω ___ άγγελο» («veo un ángel»). :: έναν :: Masculino, no acusativo. | Masculine, accusative. | Masculino, en acusativo. :: O objeto masculino pede {έναν}, com {ν}. | A masculine object takes {έναν}, with {ν}. | El objeto masculino pide {έναν}, con {ν}.
+? {οι φτωχοί} quer dizer: | {οι φτωχοί} means: | {οι φτωχοί} quiere decir: :: os pobres | the poor | los pobres ;; um pobre | a poor man | un pobre ;; a pobreza | poverty | la pobreza :: O artigo plural faz do adjetivo o nome de um grupo. | The plural article makes the adjective the name of a group. | El artículo plural hace del adjetivo el nombre de un grupo.
+& Ligue o nome a «um, uma». | Match the noun with "a". | Une el nombre con «un, una». :: προφήτης = ένας ;; ιστορία = μία ;; χωριό = ένα :: {-ης} é masculino, {-α} feminino e {-ο} neutro. | {-ης} is masculine, {-α} feminine and {-ο} neuter. | {-ης} es masculino, {-α} femenino y {-ο} neutro.

@@ -2,129 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  title: T('Los artículos definidos'),
-  subtitle: T('el/la/los/las (+ ¡lo neutro!)'),
-  section: T('Los artículos'),
-  body: C(`## El sistema
+  title: T('El artículo definido'),
+  subtitle: T('el pan, la luz, los cielos, las aguas'),
+  section: T('El artículo'),
+  bibleRef: ['JHN.14.6', 'PHP.4.8', 'JHN.4.10'],
+  body: C(`El artículo definido presenta algo ya conocido o único. Concuerda con el nombre en género (masculino o femenino) y en número (singular o plural).
 
-El artículo definido tiene tres géneros y dos números: {el} (m. sg.), {la} (f. sg.), {los} (m. pl.), {las} (f. pl.) y el **neutro {lo}**, que solo aparece ante adjetivos, pronombres indefinidos y sustantivos abstractos: {lo bueno} «lo bueno», {lo importante}, {lo mío}, {lo que} «lo que».
+## Las cuatro formas
 
-Marca dos cosas: que el referente es **conocido** («el libro que leí») y que es **único** o **compartido** («el Sol», «la Creación»). Por eso Juan 1.1 usa {el}: {En el principio era el Verbo}.
+{el pan}, {la luz}, {los cielos}, {las aguas}. El artículo {el} no lleva tilde; con tilde es el pronombre.
 
-## Eufonía: el ante {a} tónica
+## Solo dos contracciones
 
-Cuando un femenino empieza por {a} o {ha} tónica, el artículo pasa a {el} para evitar dos vocales abiertas seguidas — pero **el sustantivo sigue femenino**: {el agua} «el agua» · {el árbol} «el árbol» · {el alma} «el alma» · {el hambre} «el hambre» · {el área} «el área». En el plural la {a} deja de ser tónica y el artículo regresa: {las aguas} · {los árboles}.
+{a} + {el} da {al}, y {de} + {el} da {del}: {al cielo}, {del cielo}. Las demás combinaciones quedan separadas: {de la casa}, {en el cielo}.
 
-## Contracciones
+## Femenino con el
 
-Dos fusiones son obligatorias: {a} + {el} = {al} y {de} + {el} = {del}. Ninguna otra preposición contrae: {en} + {el} = {en el}, {para} + {el} = {para el}.
+Ante un nombre femenino singular que empieza con {a} fuerte se usa {el}: {el agua}, {el alma}. El nombre sigue siendo femenino, y se nota en el adjetivo y en el plural: {el agua viva}, {las aguas}.
 
-Bíblico: {al tercer día} «al tercer día» (Gn 1.5) · {la palabra del Señor} «la palabra del Señor» (Sal 33.6) · {en el principio} «en el principio» (Jn 1.1).
+## El neutro lo
 
-## Lo que NO lleva artículo
-
-Dioses únicos y personas: {Dios} «Dios», {Jesús} «Jesús» — aunque {el Señor} «el Señor» se usa para Dios. Países sin artículo: {España}, {México}. Lenguas: {el español}, {el portugués}. Ciudades sin artículo: {Roma} «Roma», {Buenos Aires} «Buenos Aires».
-
-## Variación europeo × americano
-
-No cambia el artículo: {el agua} se dice igual en España y en América. Lo que cambia es el sonido de ll y de z (cap. 1) y algunos usos: en España {vosotros} (cap. 24); en América, más común {usted} en la familia.`),
+{lo} va con un adjetivo y forma una idea general: {lo bueno} es todo aquello que es bueno, {lo justo} es todo aquello que es justo. No acompaña a un nombre: se dice {el libro}.`),
   vocab: [
-    V('el', 'el', 'el (masc.)'),
-    V('la', 'el', 'la (fem.)'),
-    V('lo bueno', 'bueno', 'lo bueno (¡neutro!)'),
-    V('el agua', 'agua', 'el agua (¡eufonía!)'),
-    V('al', 'al', 'al (= a + el)'),
-    V('del', 'del', 'del (= de + el)'),
-    V('las aguas', 'agua', 'las aguas (¡vuelve «las»!)'),
-    V('en el', 'en', 'en el (¡sin contracción!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Por qué «el agua» (femenino) usa «el»?'),
-    options: [
-      T('Porque pasó a masculino'),
-      T('Eufonía: evita «la agua» (a tónica); ¡sigue femenino!'),
-      T('Error'),
-      T('Plural'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Contrae: a + el = ___ (al tercer día)'),
-      answer: 'al',
-      hint: T('Regla §3 — contracción obligatoria.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál es el plural de «el agua»?'),
-      options: [T('los agua'), T('las aguas'), T('el aguas'), T('los aguas')],
-      answer: 1,
-      hint: T('En el plural la a deja de ser tónica: vuelve «las».'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('En «En el principio» (Jn 1.1), ¿por qué no escribimos «nel»?'),
-      answer: 'só a contrai com el',
-      hint: T('Regla §3: solo contraen a + el y de + el.'),
-    },
+    V('pan', 'pan', 'alimento de harina'),
+    V('luz', 'luz', 'claridad'),
+    V('agua', 'agua', 'líquido que se bebe'),
+    V('alma', 'alma', 'parte espiritual del ser humano'),
+    V('casa', 'casa', 'vivienda'),
+    V('libro', 'libro', 'hojas escritas y unidas'),
+    V('templo', 'templo', 'edificio para el culto'),
+    V('bueno', 'bueno', 'que tiene bondad'),
+    V('justo', 'justo', 'conforme a la justicia'),
+    V('vivo', 'vivo', 'que tiene vida'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Los femeninos con A tónica inicial llevan el por eufonía, pero siguen femeninos: el agua → las aguas.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('El neutro lo solo acompaña adjetivos y abstracciones: lo bueno, lo importante.'),
-    },
-    {
-      n: '3',
-      text: T('Contracciones obligatorias: a + el = al; de + el = del. Nada más contrae.'),
-    },
-    {
-      n: '4',
-      text: T(
-        'Los sustantivos únicos (Dios) y los países y ciudades bien conocidos omiten el artículo.',
-      ),
-    },
+    { n: '1', text: T('{el}, {la}, {los}, {las} concuerdan con el nombre.') },
+    { n: '2', text: T('Solo se unen {a} + {el} y {de} + {el}: {al}, {del}.') },
+    { n: '3', text: T('{lo} + adjetivo forma una idea; no va con un nombre.') },
   ],
   notes: [
-    {
-      label: T('Contracción en el texto antiguo'),
-      text: T(
-        'En un texto antiguo verás {al} y {del} sin espacio: {dalgo}, {dél}. La ortografía moderna los separa, y nada de lo que debes aprender cambia.',
-      ),
-    },
+    { label: T('Cuándo se mantiene la'), text: T('El cambio solo vale para la {a} fuerte. {la amistad} empieza con {a} débil y mantiene {la}.') },
   ],
   examples: [
-    { text: '{En el principio}', gloss: T('En el principio (Jn 1.1).') },
-    { text: '{al tercer día}', gloss: T('Al tercer día (Gn 1.5).') },
-    { text: '{la palabra del Señor}', gloss: T('La palabra del Señor (Sal 33.6).') },
-    { text: '{los árboles}', gloss: T('Los árboles (¡vuelve «los»!).') },
+    { text: 'nadie viene al Padre, sino por mí', gloss: T('Solo por medio de mí se llega al Padre.') },
+    { text: 'todo lo honesto, todo lo justo, todo lo puro', gloss: T('cuanto es digno, recto y limpio') },
+    { text: 'El agua del río es clara.', gloss: T('El río tiene agua limpia.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Artículos definidos'),
-      head: [T('Número'), T('Masculino'), T('Femenino'), T('Neutro')],
-      rows: [
-        [T('Singular'), '{el}', '{la}', '{lo}'],
-        [T('Plural'), '{los}', '{las}', '—'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Eufonía y contracciones'),
-      head: [T('Entrada'), T('Resultado'), T('Motivo')],
-      rows: [
-        ['{la} + {agua}', '{el agua}', T('eufonía (a tónica)')],
-        ['{las} + {aguas}', '{las aguas}', T('plural: a átona')],
-        ['{a} + {el}', '{al}', T('contracción obligatoria')],
-        ['{de} + {el}', '{del}', T('contracción obligatoria')],
-        ['{en} + {el}', '{en el}', T('sin contracción')],
-      ],
-    },
+    { caption: T('El artículo definido'), head: [T('Género'), 'Singular', 'Plural'], rows: [[T('masculino'), 'el pan', 'los panes'], [T('femenino'), 'la luz', 'las luces'], [T('femenino con a fuerte'), 'el agua', 'las aguas'], [T('neutro'), 'lo bueno', T('no hay')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué artículo va delante de {agua}?'), options: [T('el'), T('la'), T('lo')], answer: 0, explanation: T('{agua} es femenino, pero empieza con {a} fuerte. En plural vuelve {las aguas}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Voy ___ templo» (indica dirección).'), answer: 'al', hint: T('Una sola palabra, con la preposición y el artículo.'), explanation: T('{templo} es masculino singular, y {a} + {el} se escribe {al}.') },
+    { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('Vengo del templo'), T('Vengo de el templo'), T('Vengo del casa')], answer: 0, explanation: T('{de} + {el} se unen en {del}. {casa} es femenino y pide {de la}.') },
+    { kind: 'match', prompt: T('Une el artículo con el nombre.'), pairs: [{ a: 'el', b: 'pan' }, { a: 'la', b: 'luz' }, { a: 'los', b: 'cielos' }, { a: 'las', b: 'aguas' }], answer: [0, 1, 2, 3], explanation: T('El artículo muestra el género y el número del nombre.') },
   ],
 };

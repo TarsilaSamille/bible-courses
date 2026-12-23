@@ -2,128 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 15,
-  title: T('Los verbos irregulares'),
-  subtitle: T('tener, decir, ir — los gigantes'),
+  title: T('El imperfecto'),
+  subtitle: T('hablaba, tenía, era'),
   section: T('Los verbos'),
-  body: C(`## Radicales totalmente nuevos
+  bibleRef: ['1CO.13.11', 'LUK.2.8', 'LUK.15.11', 'LUK.15.20'],
+  body: C(`El imperfecto muestra el pasado por dentro, sin decir cuándo empezó o acabó. Sirve para el escenario, la costumbre y la descripción.
 
-El yo de ciertos verbos cambia la terminación por {-go}: {tengo} «tengo» · {digo} «digo» · {vengo} «vengo» · {salgo} «salgo» · {pongo} «pongo» · {hago} «hago» · {oigo} «oigo» · {pido} «pido».
+## Las formas
 
-## Cambios vocálicos (presente)
+{-ar} hace {-aba}, siempre con {b}: {hablaba}, {hablabas}, {hablaba}, {hablábamos}. {-er} e {-ir} hacen {-ía}, con tilde en todas las personas: {tenía}, {tenías}, {vivíamos}. «Yo» y «él» tienen la misma forma.
 
-**-e → -ie** (verbos con el radical acentuado, solo en el singular y en la 3.ª persona): {pienso} «pienso» · {quiero} «quiero» · {viene} «viene» · {miento} «miento». Pero **nosotros y vosotros conservan**: {pensamos}, {queremos} — esa excepción los delata.
+## Solo tres irregulares
 
-**-o → -ue**: {puedo} «puedo» · {duermo} «duermo» · {vuelvo} «vuelvo» · {muero} «muero» · {recuerdo} «recuerdo».
+{ser}: {era}, {eras}, {era}, {éramos}. {ir}: {iba}, {ibas}, {iba}, {íbamos}. {ver}: {veía}, {veías}.
 
-**-e → -i** (solo en los verbos de {-ir}): {pido} «pido» · {sirvo} «sirvo» · {sigo} «sigo».
+## Cuándo usarlo
 
-## Los tres gigantes
+Escenario: {había pastores}. Costumbre: {oraba cada día}. Descripción y edad: {era joven}, {tenía doce años}.
 
-• {ser}: {soy}, {eres}, {es}, {somos}, {sois}, {son}
-• {ir}: {voy}, {vas}, {va}, {vamos}, {vais}, {van} — ¡{vamos} es idéntico al de {ser}!
-• {haber} (auxiliar): {he}, {has}, {ha}, {hemos}, {habéis}, {han} — {he orado} «he orado» (perfecto, cap. 15).
+## Los dos juntos
 
-## Verbos vitales para el Nuevo Testamento
-
-{tener} → {tengo} · {hacer} → {hago} · {decir} → {digo} · {poder} → {puedo} · {saber} → {se} · {querer} → {quiero} · {dar} → {doy} · {ver} → {veo} · {venir} → {vengo}.
-
-Ej.: {Todo lo puedo en Cristo} «todo lo puedo en Cristo» (Fil 4.13).`),
+El imperfecto pinta el fondo y el pretérito trae el hecho: {dormía cuando llegó el ángel}. El sueño ya estaba en marcha; la llegada lo interrumpe.`),
   vocab: [
-    V('tengo', 'tener', 'tengo (¡-go!)'),
-    V('digo', 'decir', 'digo (¡-go!)'),
-    V('quiero', 'querer', 'quiero (¡e→ie!)'),
-    V('puedo', 'poder', 'puedo (¡o→ue!)'),
-    V('pido', 'pedir', 'pido (¡e→i!)'),
-    V('voy', 'ir', 'voy'),
-    V('he orado', 'orar', 'he orado'),
-    V('hago', 'hacer', 'hago (¡-go!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Por qué «pensamos» no se convierte en «piensamos»?'),
-    options: [
-      T('Error'),
-      T('Nosotros/vosotros CONSERVAN la vocal (¡solo el singular y la 3.ª cambian!)'),
-      T('Es regular'),
-      T('Futuro'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa: «yo ___ (decir)» «digo»'),
-      answer: 'digo',
-      hint: T('Regla §1: la primera persona cambia a -go.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué verbo hace o→ue en el presente?'),
-      options: [
-        T('{pedir} → {pido}'),
-        T('{dormir} → {duermo}'),
-        T('{seguir} → {sigo}'),
-        T('{tener} → {tengo}'),
-      ],
-      answer: 1,
-      hint: T('Regla §2: la -o del radical pasa a -ue.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el verbo con su irregular del presente'),
-      pairs: [
-        { a: T('{ir}'), b: T('{voy}') },
-        { a: T('{haber}'), b: T('{he}') },
-        { a: T('{querer}'), b: T('{quiero}') },
-        { a: T('{venir}'), b: T('{vengo}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('dormir', 'dormir', 'descansar con los ojos cerrados'),
+    V('orar', 'orar', 'hablar con Dios'),
+    V('cada', 'cada', 'uno por uno'),
+    V('año', 'año', 'doce meses'),
+    V('región', 'región', 'zona, comarca'),
+    V('cuando', 'cuando', 'en el momento en que'),
+    V('lejos', 'lejos', 'a gran distancia'),
+    V('noche', 'noche', 'tiempo sin luz del sol'),
+    V('mientras', 'mientras', 'durante el tiempo en que'),
+    V('haber', 'haber', 'existir; verbo auxiliar'),
   ],
   rules: [
-    { n: '1', text: T('Primera persona con -go: tengo, digo, vengo, salgo, pongo, hago, oigo.') },
-    {
-      n: '2',
-      text: T(
-        'Los cambios e→ie y o→ue solo ocurren en el singular y la 3.ª persona: hablamos, no hablo.',
-      ),
-    },
-    { n: '3', text: T('El cambio e→i solo existe en los verbos de -ir: pido, sirvo, sigo.') },
+    { n: '1', text: T('{-ar}: {-aba}. {-er} e {-ir}: {-ía}.') },
+    { n: '2', text: T('Irregulares: {era}, {iba}, {veía}.') },
+    { n: '3', text: T('Fondo y costumbre: imperfecto. Hecho terminado: pretérito.') },
   ],
   notes: [
-    {
-      label: T('La i es el único sitio'),
-      text: T(
-        'Los verbos irregulares cambian solo en la raíz, nunca en las terminaciones: {tuve} + {tuviste}, {tuviste} + {tuve}. No hace falta memorizar el verbo entero, solo la raíz y el presente irregular.',
-      ),
-    },
+    { label: T('había'), text: T('{había} es el pasado de {hay} y no cambia en plural: {había un pozo}, {había muchos pastores}.') },
   ],
   examples: [
-    { text: '{tengo}', gloss: T('Tengo (radical nuevo: -go).') },
-    { text: '{puedo}', gloss: T('Puedo (o→ue).') },
-    { text: '{pido}', gloss: T('Pido (e→i).') },
-    { text: '{he orado}', gloss: T('He orado (auxiliar haber).') },
+    { text: 'Cuando yo era niño, hablaba como niño', gloss: T('De pequeño me expresaba como los pequeños.') },
+    { text: 'Había pastores en la misma región', gloss: T('Por aquella zona andaban unos hombres con sus rebaños.') },
+    { text: 'Y cuando aún estaba lejos, lo vio su padre', gloss: T('Le faltaba camino, y el padre ya lo distinguió.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Los tres cambios'),
-      head: [T('Cambio'), T('Ejemplos'), T('Excepción')],
-      rows: [
-        ['-e → -ie', '{pienso}, {quiero}, {viene}', '{pensamos}, {queremos}'],
-        ['-o → -ue', '{puedo}, {duermo}, {vuelvo}', '{podemos}, {dormimos}'],
-        ['-e → -i', '{pido}, {sirvo}, {sigo}', T('solo en -ir')],
-        ['-ir → -go', '{tengo}, {digo}, {vengo}', T('solo el yo')],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Los gigantes irregulares'),
-      head: [T('Verbo'), T('Presente'), T('Nota')],
-      rows: [
-        ['{ser}', '{soy}, {eres}, {es}, {somos}, {sois}, {son}', T('ser')],
-        ['{ir}', '{voy}, {vas}, {va}, {vamos}, {vais}, {van}', T('¡{vamos} = {somos}!')],
-        ['{haber}', '{he}, {has}, {ha}, {hemos}, {habéis}, {han}', T('auxiliar y «tener»')],
-        ['{estar}', '{estoy}, {estás}, {está}, {estamos}, {estáis}, {están}', T('verbo de estado')],
-      ],
-    },
+    { caption: T('El imperfecto'), head: [T('Persona'), 'hablar', 'tener', 'ser', 'ir'], rows: [['yo', 'hablaba', 'tenía', 'era', 'iba'], ['tú', 'hablabas', 'tenías', 'eras', 'ibas'], ['él, ella, usted', 'hablaba', 'tenía', 'era', 'iba'], ['nosotros', 'hablábamos', 'teníamos', 'éramos', 'íbamos'], ['vosotros', 'hablabais', 'teníais', 'erais', 'ibais'], ['ellos, ustedes', 'hablaban', 'tenían', 'eran', 'iban']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('En {estaba lejos cuando lo vio su padre}, ¿qué verbo trae el hecho?'), options: [T('vio'), T('estaba'), T('los dos')], answer: 0, explanation: T('{vio} es pretérito: ocurrió en un momento. {estaba} es imperfecto: describe la situación.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Un hombre ___ dos hijos» ({tener}, imperfecto).'), answer: 'tenía', hint: T('Verbo en {-er}, tercera persona.'), explanation: T('Así empieza la parábola de Lucas 15:11: la situación de la familia se describe en imperfecto.') },
+    { kind: 'choose', prompt: T('El imperfecto de {nosotros} de {ir} es:'), options: [T('íbamos'), T('íamos'), T('veíamos')], answer: 0, explanation: T('{ir} tiene un imperfecto propio, con {b}: {iba}, {íbamos}.') },
+    { kind: 'match', prompt: T('Une el pretérito con el imperfecto del mismo verbo.'), pairs: [{ a: 'habló', b: 'hablaba' }, { a: 'tuvo', b: 'tenía' }, { a: 'vio', b: 'veía' }, { a: 'hizo', b: 'hacía' }], answer: [0, 1, 2, 3], explanation: T('El pretérito varía mucho de un verbo a otro; el imperfecto es casi todo regular.') },
   ],
 };

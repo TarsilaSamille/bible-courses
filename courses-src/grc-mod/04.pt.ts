@@ -2,87 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  title: T('είμαι e έχω'),
-  subtitle: T('ser/estar e ter'),
+  title: T('Ser e ter'),
+  subtitle: T('είμαι, είσαι, είναι; έχω, έχεις, έχει'),
   section: T('O verbo'),
-  body: C(`είμαι e έχω são irregulares e muito frequentes. είμαι expressa identidade, estado ou localização: είμαι Έλληνας «sou grego», είμαι καλά «estou bem», είμαι στο σπίτι «estou em casa». έχω expressa posse ou experiência: έχω αυτοκίνητο «tenho carro», έχω δει «tenho visto».
+  bibleRef: ['JHN.14.6'],
+  body: C(`São os dois verbos mais usados. O dicionário grego apresenta o verbo na forma de «eu», porque o grego moderno não tem infinitivo como «ser» ou «ter».
 
-Os pronomes normalmente ficam implícitos na terminação. εγώ ο άνθρωπος «eu sou o homem» acrescenta informação que o verbo já não expressa.
+## είμαι
 
-El presente expresa hechos, hábitos y estados. είμαι tiene una forma enfática y otra enclítica; esta última puede ir detrás del verbo o aparecer después de εδώ.
+{είμαι} (íme) «sou, estou», {είσαι} (íse) «és, estás», {είναι} (íne) «é, está», {είμαστε} (ímaste) «somos», {είστε} (íste) «sois», {είναι} «são».
 
-No confundas έχω con εἰμί del koiné: ambos proceden de verbos distintos, aunque a veces se traducen igual en frases existenciales. En moderno έχω ένα πρόβλημα significa «tengo un problema», no «existo».`),
+## έχω
+
+{έχω} (ékho) «tenho», {έχεις} (ékhis), {έχει} (ékhi), {έχουμε} (ékhume), {έχετε} (ékhete), {έχουν} (ékhun).
+
+## O pronome é opcional
+
+O final do verbo já diz quem é. {εγώ} (eghó) «eu», {εσύ} (esí) «tu», {εμείς} (emís) «nós» e {εσείς} (esís) «vós» aparecem para destacar.
+
+## Tratamento respeitoso
+
+Com {εσείς} e o verbo no plural fala-se também a uma só pessoa, com respeito: {Είστε ο δάσκαλος;} (íste o dháskalos) «O senhor é o professor?».
+
+## Negar e perguntar
+
+{δεν} (dhen) «não» vem antes do verbo: {δεν έχω ψωμί} (dhen ékho psomí) «não tenho pão». A pergunta termina em {;}, que é o ponto de interrogação grego.`),
   vocab: [
-    V('είμαι', 'είμαι', 'sou; estou'),
-    V('είσαι', 'είμαι', 'és; estás'),
-    V('είναι', 'είμαι', 'é; está; são; estão'),
-    V('είμαστε', 'είμαι', 'somos; estamos'),
-    V('είστε', 'είμαι', 'sois; estais'),
-    V('έχω', 'έχω', 'tenho'),
-    V('έχει', 'έχω', 'tem'),
-    V('έχουν', 'έχω', 'têm'),
-    V('καλά', 'καλός', 'bem (advérbio)'),
-    V('εγώ', 'εγώ', 'eu'),
-    V('αυτός', 'αυτός', 'ele'),
-    V('σπίτι', 'σπίτι', 'casa'),
-    V('πρόβλημα', 'πρόβλημα', 'problema'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('εγώ ___ καλά'),
-    answer: 'είμαι',
-    hint: T('Primeira pessoa de είμαι'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual forma completa: εμείς ___'),
-      options: [T('είμαι'), T('είσαι'), T('είμαστε'), T('είναι')],
-      answer: 2,
-    },
-    {
-      kind: 'fill',
-      prompt: T('Traduza: έχουμε χρόνο'),
-      answer: 'temos tempo',
-      hint: T('έχουμε = tenemos'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Associe sujeito e verbo'),
-      pairs: [
-        { a: 'αυτός', b: 'έχει' },
-        { a: 'εσείς', b: 'είστε' },
-        { a: 'αυτοί', b: 'έχουν' },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
+    V('είμαι', 'είμαι', 'ser, estar (íme)'),
+    V('έχω', 'έχω', 'ter (ékho)'),
+    V('εγώ', 'εγώ', 'eu (eghó)'),
+    V('εσύ', 'εσύ', 'tu, você (esí)'),
+    V('εμείς', 'εμείς', 'nós (emís)'),
+    V('εσείς', 'εσείς', 'vós, vocês (esís)'),
+    V('δεν', 'δεν', 'não (dhen)'),
+    V('δάσκαλος', 'δάσκαλος', 'professor, mestre (dháskalos)'),
+    V('αλήθεια', 'αλήθεια', 'verdade (alíthya)'),
+    V('ελπίδα', 'ελπίδα', 'esperança (elpídha)'),
   ],
   rules: [
-    { n: '§1', text: T('είμαι + substantivo nomeia identidade ou profissão.') },
-    { n: '§2', text: T('έχω indica posse; não é o verbo da existência.') },
+    { n: '1', text: T('{είμαι}: είμαι, είσαι, είναι, είμαστε, είστε, είναι.') },
+    { n: '2', text: T('{έχω}: έχω, έχεις, έχει, έχουμε, έχετε, έχουν.') },
+    { n: '3', text: T('{δεν} fica logo antes do verbo.') },
   ],
   notes: [
-    {
-      label: T('Locução'),
-      text: T('Έχει δίκιο significa «tem razão»; se prefere έχεις δίκιο, «tens razão».'),
-    },
+    { label: T('Duas formas vivas'), text: T('Para «vós sois» você ouvirá {είστε} e também {είσαστε} (ísaste). Para «eles têm», {έχουν} e, na conversa, {έχουνε} (ékhune). O sentido é o mesmo.') },
   ],
   examples: [
-    { text: 'εγώ είμαι Έλληνας', gloss: T('eu sou grego') },
-    { text: 'έχω δύο αδελφούς', gloss: T('tenho dois irmãos') },
+    { text: 'ἐγώ εἰμι ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή', translit: 'eghó imi i odhós ke i alíthia ke i zoí', gloss: T('Grego antigo: Eu sou o caminho, a verdade e a vida. Hoje εἰμι se diz είμαι.') },
+    { text: 'Εμείς έχουμε ελπίδα.', translit: 'emís ékhume elpídha', gloss: T('Nós temos esperança.') },
+    { text: 'Δεν είσαι ο Πέτρος;', translit: 'dhen íse o pétros', gloss: T('Não és Pedro?') },
   ],
   tables: [
-    {
-      caption: T('Presente'),
-      head: ['Pronome', 'είμαι', 'έχω'],
-      rows: [
-        ['εγώ', 'είμαι', 'έχω'],
-        ['εσύ', 'είσαι', 'έχεις'],
-        ['αυτός/αυτή', 'είναι', 'έχει'],
-        ['εμείς', 'είμαστε', 'έχουμε'],
-        ['εσείς', 'είστε', 'έχετε'],
-        ['αυτοί', 'είναι', 'έχουν'],
-      ],
-    },
+    { caption: T('είμαι e έχω no presente'), head: [T('Pessoa'), 'είμαι', 'έχω'], rows: [['εγώ', 'είμαι', 'έχω'], ['εσύ', 'είσαι', 'έχεις'], [T('ele, ela'), 'είναι', 'έχει'], ['εμείς', 'είμαστε', 'έχουμε'], ['εσείς', 'είστε', 'έχετε'], [T('eles, elas'), 'είναι', 'έχουν']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Nós somos discípulos» é:'), options: [T('Είστε μαθητές.'), T('Είμαστε μαθητές.'), T('Είναι μαθητές.')], answer: 1, explanation: T('{είμαστε} é «nós»; {είστε} é «vós», e {είναι} é «ele» ou «eles».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com {έχω}: «Εσύ ___ ψωμί» («tu tens pão»).'), answer: 'έχεις', hint: T('Final de «tu».'), explanation: T('A pessoa «tu» termina em {-εις}.') },
+    { kind: 'choose', prompt: T('O que indica o sinal {;} no fim da frase grega?'), options: [T('uma pausa'), T('uma pergunta'), T('uma ordem')], answer: 1, explanation: T('O ponto de interrogação grego tem a forma do nosso ponto e vírgula.') },
+    { kind: 'match', prompt: T('Ligue o verbo à pessoa.'), pairs: [{ a: 'είμαι', b: 'εγώ' }, { a: 'είσαι', b: 'εσύ' }, { a: 'έχουμε', b: 'εμείς' }, { a: 'έχετε', b: 'εσείς' }], answer: [0, 1, 2, 3], explanation: T('O final do verbo mostra a pessoa, e por isso o pronome pode faltar.') },
   ],
 };

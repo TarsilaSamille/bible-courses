@@ -2,137 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 27,
-  title: T('Demonstrative pronouns'),
-  subtitle: T('este/ese/aquel — here/there/yonder'),
+  title: T('Reflexive pronouns'),
+  subtitle: T('me levanto, se llama, amémonos'),
   section: T('Pronouns'),
-  body: C(`## Three distances, as in Portuguese
+  bibleRef: ['LUK.15.18', 'LUK.23.42', 'MRK.1.15', '1JN.4.7'],
+  body: C(`A reflexive pronoun shows that the action comes back to the doer: {me lavo} "I wash myself".
 
-{este} "this" (**here**, near the speaker) · {ese} "that" (**there**, near the listener) · {aquel} "that yonder" (**there**, far from both).
+## The forms
 
-But {este} and {ese} can be **spatially neutral** when the speaker includes himself: {Ven aquí conmigo} "come here with me" · {Ven ahí conmigo} "come there with me".
+{me}, {te}, {se}, {nos}, {os}, {se}. In the dictionary these verbs carry {se} at the end: {levantarse} "to get up", {llamarse} "to be called". Many of them have no "-self" in English.
 
-Adjectives: {este libro} · {esos libros} · {aquellos días} "those days".
+## The place
 
-## The neutrals
+Before the conjugated verb: {me levanto} "I get up". At the end of an infinitive, a gerund or an order: {quiero levantarme}, {levántate} "get up".
 
-**Ideas** take the neuter: {esto} "this" · {eso} "that" · {aquello} "that".
+## One another
 
-{¿Qué es esto?} · {Por eso} "therefore" · {en esto} "herein" · {Más allá de esto}.
+In the plural it can be mutual: {se aman} "they love each other". To make it clear, add {unos a otros} "one another".
 
-## The accent that vanished
+## Verbs that require se
 
-Until 2010, demonstrative pronouns and adjectives carried a diacritic accent: {éste}, {ése}, {aquélla}, {éstos}. The RAE abolished it: today they are always written **without an accent**, and pronoun and adjective look identical.
+Some exist only this way: {arrepentirse} "to repent". {acordarse de} is "to remember": {me acuerdo de ti} "I remember you".
 
-Older editions of Reina-Valera 1960 keep the old spelling; current printings update it.
+## With se, another meaning
 
-## New Testament formulas
-
-{Este es mi Hijo, el amado} "this is my Son, the beloved" (Matt 3:17).
-{¿Dónde está?} "where is he?".
-{Esto es lo que os digo} "this is what I tell you".
-{Aquello que oíréis} "that which you will hear" (John 16:13).
-{en esto conoced} "hereby know ye" (1 John 4:2) — {esto} as **means**: "by this".
-
-Ex.: {Salió de Galilea} "he came out of Galilee" — the geographical demonstrative is understood: {aquel} {lugar}.`),
+{ir} is "to go", {irse} is "to go away". {dormir} is "to sleep", {dormirse} is "to fall asleep". {volver} is "to return", {volverse} can be "to turn around" or "to become".`),
   vocab: [
-    V('este', 'este', 'this (here!)'),
-    V('ese', 'ese', 'that (there!)'),
-    V('aquel', 'aquel', 'that (yonder!)'),
-    V('esto', 'esto', 'this (neuter!)'),
-    V('por eso', 'eso', 'therefore'),
-    V('en esto', 'esto', 'herein (1 John 4:2)'),
-    V('aquellos días', 'aquel', 'those days'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"este/ese/aquel" = ?'),
-    options: [
-      T('Here/there/yonder (three distances!)'),
-      T('Past/present/future'),
-      T('I/you/he'),
-      T('Same'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('How is the accented demonstrative written today: {Éste} or {este}?'),
-      answer: 'este',
-      hint: T('Rule §3: the RAE abolished the diacritic accent.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In "Ven conmigo", which demonstrative?'),
-      options: [
-        T('{aquel}'),
-        T('{aquello}'),
-        T('{este} or {ese} (the speaker is included!)'),
-        T('{esto}'),
-      ],
-      answer: 2,
-      hint: T('Rule §1: the speaker is included.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the demonstrative to its function'),
-      pairs: [
-        { a: T('{este}'), b: T('near the speaker') },
-        { a: T('{ese}'), b: T('near the listener') },
-        { a: T('{aquel}'), b: T('far from both') },
-        { a: T('{esto}'), b: T('neuter (idea, means)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('levantarse', 'levantarse', 'to get up'),
+    V('llamarse', 'llamarse', 'to be called'),
+    V('lavarse', 'lavarse', 'to wash oneself'),
+    V('arrepentirse', 'arrepentirse', 'to repent'),
+    V('acordarse', 'acordarse', 'to remember'),
+    V('irse', 'irse', 'to go away'),
+    V('dormirse', 'dormirse', 'to fall asleep'),
+    V('sentarse', 'sentarse', 'to sit down'),
+    V('acercarse', 'acercarse', 'to come near'),
+    V('evangelio', 'evangelio', 'gospel'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'este = here, ese = there, aquel = yonder. The speaker is included: ven conmigo = come here.',
-      ),
-    },
-    { n: '2', text: T('The neuters (esto, eso, aquello) replace any noun and point at an idea.') },
-    {
-      n: '3',
-      text: T(
-        'Since 2010 no accent is written on demonstrative pronouns or adjectives: este, ese, aquel.',
-      ),
-    },
+    { n: '1', text: T('{me}, {te}, {se}, {nos}, {os}, {se} follow the person of the verb.') },
+    { n: '2', text: T('Before a conjugated verb; at the end of an infinitive or an order.') },
+    { n: '3', text: T('{unos a otros} makes the mutual sense clear.') },
   ],
   notes: [
-    {
-      label: T('That one is a demonstrative; that one is a relative'),
-      text: T(
-        'The same pronoun has three distances: {este} touches, {ese} holds off, {aquel} recalls. {Aquél} with an accent is the demonstrative; {aquel} without one is the relative — one word, two jobs.',
-      ),
-    },
+    { label: T('The letter that drops'), text: T('In the {nosotros} order, the {-s} drops before {nos}: {amemos} + {nos} gives {amémonos}. In the {vosotros} one the {-d} drops: {arrepentíos}.') },
   ],
   examples: [
-    { text: '{Este es mi Hijo, el amado}', gloss: T('This is my Son, the beloved (Matt 3:17).') },
-    { text: '{en esto conoced}', gloss: T('Hereby know ye (1 John 4:2 — esto = means).') },
-    { text: '{por eso}', gloss: T('Therefore (short neuter).') },
-    { text: '{¿Qué es esto?}', gloss: T('What is this? (Gen 3:9).') },
+    { text: 'Me levantaré e iré a mi padre', gloss: T('I will get up and go to my father.') },
+    { text: 'arrepentíos, y creed en el evangelio', gloss: T('Repent, and believe in the gospel.') },
+    { text: 'Amados, amémonos unos a otros', gloss: T('Beloved, let us love one another.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Demonstrative paradigm'),
-      head: [T('Distance'), T('m. sg.'), T('f. sg.'), T('m. pl.'), T('f. pl.'), T('Neuter')],
-      rows: [
-        ['aqui', '{este}', '{esta}', '{estos}', '{estas}', '{esto}'],
-        ['aí', '{ese}', '{esa}', '{esos}', '{esas}', '{eso}'],
-        ['ali', '{aquel}', '{aquella}', '{aquellos}', '{aquellas}', '{aquello}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Biblical formulas'),
-      head: [T('Form'), T('Meaning'), T('Reference')],
-      rows: [
-        ['{Este es mi Hijo}', T('este (attributive)'), 'Mt 3.17'],
-        ['{en esto conoced}', T('esto = means'), '1 Jn 4.2'],
-        ['{Aquello que oíréis}', T('aquello = remote thing'), 'Jn 16.13'],
-        ['{por eso}', T('eso = that'), '1 Jn 3.24'],
-      ],
-    },
+    { caption: T('levantarse'), head: [T('Person'), T('Present'), T('Preterite')], rows: [['yo', 'me levanto', 'me levanté'], ['tú', 'te levantas', 'te levantaste'], ['él, ella, usted', 'se levanta', 'se levantó'], ['nosotros', 'nos levantamos', 'nos levantamos'], ['vosotros', 'os levantáis', 'os levantasteis'], ['ellos, ustedes', 'se levantan', 'se levantaron']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{El niño se durmió} means that he:'), options: [T('fell asleep'), T('woke up'), T('put someone to sleep')], answer: 0, explanation: T('{dormirse} marks the moment when sleep begins.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Yo ___ llamo Juan".'), answer: 'me', hint: T('The pronoun is the same person as the verb.'), explanation: T('With {yo}, the reflexive is {me}: {me llamo Juan} is giving one\'s own name.') },
+    { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('Quiero levantarme'), T('Quiero levantarse'), T('Quiero me levanto')], answer: 0, explanation: T('The one who wants and the one who gets up is "I", and the pronoun is attached to the infinitive.') },
+    { kind: 'match', prompt: T('Match the verb with its meaning.'), pairs: [{ a: 'ir', b: T('to go somewhere') }, { a: 'irse', b: T('to leave the place') }, { a: 'dormir', b: T('to be asleep') }, { a: 'dormirse', b: T('to begin to sleep') }], answer: [0, 1, 2, 3], explanation: T('The {se} changes the point of view: it shows the leaving or the beginning.') },
   ],
 };

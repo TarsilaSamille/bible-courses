@@ -2,170 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 34,
-  title: T('La oración principal'),
-  subtitle: T('orden flexible, sujeto que desaparece — Jn 1.1'),
-  section: T('Sintaxis'),
-  body: C(`## El esqueleto: sujeto + verbo
+  title: T('Lectura: Juan 1:1-5'),
+  subtitle: T('En el principio era el Verbo'),
+  section: T('Lecturas'),
+  bibleRef: ['JHN.1.1-5'],
+  body: C(`Cinco versículos cortos, apoyados en tres formas verbales: {era}, {estaba} y {fue}.
 
-Toda oración tiene un **verbo**; el sujeto es el término que el verbo trae consigo, y por eso puede **desaparecer**: {Oro} = {Yo oro} «(yo) oro» · {Oramos} «(nosotros) oramos» · {Habla Dios} «Dios habla».
+## Versículos 1 y 2
 
-El verbo ya lleva la persona, el número y (casi siempre) el tiempo, el modo y el aspecto.
+{En el principio era el Verbo}: {era} es el imperfecto de {ser}. Describe lo que ya existía, sin decir cuándo empezó. El sujeto, {el Verbo}, va detrás del verbo; aquí significa «la Palabra». {era con Dios} usa {ser} para la presencia; hoy se diría {estaba con Dios}. {Este}, en el versículo 2, retoma {el Verbo}, masculino.
 
-## El orden es flexible
+## Versículo 3
 
-El orden neutro es **SVO**, pero el español permite adelantar cualquier elemento para dar énfasis:
+{Todas las cosas por él fueron hechas}: es pasiva. {fueron hechas} está en femenino plural por {las cosas}. Después, {sin él nada … fue hecho}: como {nada} va delante del verbo, no hay {no}. {lo que ha sido hecho} está en perfecto compuesto.
 
-• Verbo primero (énfasis en el verbo): {Vino Jesús} «vino Jesús».
-• Objeto primero (énfasis en el objeto): {A Dios oramos} «a Dios oramos» · {El Hijo amo, y no yo} «al Hijo amo, y no a mí» (1 Jn 4.9).
-• Complemento adverbial primero (escenario): {En el principio era el Verbo} «En el principio era el Verbo» (Jn 1.1) · {Cuando vio, lloró} «cuando vio, lloró».
+## Versículo 4
 
-Lo que nunca cambia es la relación **sujeto-verbo**: si el sujeto va después, recibe el pronombre: {Existe un Dios} «existe un Dios».
+{En él estaba la vida}: {estar} dice dónde se encuentra la vida. {la vida era la luz}: {ser} dice qué es.
 
-## La negación
+## Versículo 5
 
-El {no} entra **antes** del verbo y antes de cualquier pronombre: {No creo} «no creo» · {No te veo} «no te veo» · {No hay} «no hay» · {No lo sé} «no lo sé».
-
-Dos negaciones son imposibles: {*No no creo} está mal.
-
-## La pregunta
-
-La entonación ya basta: {¿Vienes?} «¿vienes?».
-
-Con palabra interrogativa el orden **no** se invierte: {¿Dónde moras?} «¿dónde moras?» — el sujeto queda después del verbo, igual que en la afirmación.
-
-Excepción coloquial: {¿Vienes tú?}, con sujeto de contraste.
-
-## Lectura de Juan 1.1-2 (Reina-Valera 1960)
-
-{En} {el principio} {era} {el Verbo}, {y} {el Verbo} {era} {con Dios}...
-
-1. {En el principio} — complemento temporal en primer lugar: **escenario**.
-2. {era} — {ser} en 3.ª del singular del **imperfecto**: descripción, no un hecho puntual.
-3. {el Verbo} — sujeto pospuesto, marcado por el artículo **definido** {el}: unicidad.
-4. El verbo está en **imperfecto**, no en pretérito: el Verbo ya *era* cuando la historia empezó a contar.
-5. {y el Verbo era con Dios} — la {y} solo enlaza; la estructura se repite como un estribillo.
-
-La oración más corta del capítulo — {Y el Verbo era Dios} (Jn 1.1) — es el mismo esqueleto: sujeto {el Verbo} + {era} + atributo {Dios}.`),
+{resplandece} está en presente: la luz sigue brillando. {no prevalecieron} es pretérito, en tercera persona del plural, y su sujeto es {las tinieblas}. {contra ella} retoma {la luz}, femenino.`),
   vocab: [
-    V('oro', 'orar', 'oro (¡sin «yo»!)'),
-    V('No creo', 'creer', 'no creo'),
-    V('No hay', 'haber', 'no hay'),
-    V('Vino Jesús', 'venir', 'Vino Jesús (¡verbo primero!)'),
-    V('el Verbo', 'verbo', 'el Verbo (¡artículo definido!)'),
-    V('En el principio', 'principio', 'En el principio (Jn 1.1)'),
-    V('era con Dios', 'ser', 'era con Dios (Jn 1.1)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Por qué «oro» prescinde de «yo»?'),
-    options: [
-      T('Error'),
-      T('El verbo lleva la persona (¡el sujeto desaparece!)'),
-      T('Solo poesía'),
-      T('Futuro'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('¿Dónde va el «no» en la negación?'),
-      options: [
-        T('Después del verbo'),
-        T('Antes del verbo y de los pronombres'),
-        T('Al final de la oración'),
-        T('Donde sea'),
-      ],
-      answer: 1,
-      hint: T('Regla §3: «no» siempre antes del verbo.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa Jn 1.1: «En el principio ___ el Verbo» (era)'),
-      answer: 'era',
-      hint: T('Regla §5: aquí el tiempo es imperfecto (escenario).'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la función con el ejemplo'),
-      pairs: [
-        { a: T('sujeto elíptico'), b: T('{Oro}') },
-        { a: T('verbo en primer lugar'), b: T('{Vino Jesús}') },
-        { a: T('escenario'), b: T('{En el principio}') },
-        { a: T('negación'), b: T('{No creo}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('verbo', 'verbo', 'palabra; en Juan 1, Cristo'),
+    V('principio', 'principio', 'comienzo'),
+    V('con', 'con', 'en compañía de'),
+    V('todo', 'todo', 'entero, sin que falte nada'),
+    V('sin', 'sin', 'indica falta'),
+    V('nada', 'nada', 'ninguna cosa'),
+    V('resplandecer', 'resplandecer', 'brillar mucho'),
+    V('tinieblas', 'tiniebla', 'falta de luz'),
+    V('prevalecer', 'prevalecer', 'vencer, imponerse'),
+    V('hombre', 'hombre', 'ser humano; varón'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('El sujeto puede omitirse porque el verbo ya lo identifica: Oro, Habla Dios.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'El orden SVO es neutro, pero cualquier elemento puede adelantarse para dar énfasis.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'El «no» de la negación va siempre antes del verbo y de los pronombres: no te veo, no lo sé.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'En la pregunta con palabra-Q no hay inversión: ¿Dónde moras? tiene el mismo esqueleto que la afirmación.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'El imperfecto con ser y estar describe estado: era, estaba — el tiempo del fondo narrativo.',
-      ),
-    },
+    { n: '1', text: T('{era} describe lo que ya existía.') },
+    { n: '2', text: T('En la pasiva, el participio concuerda: {las cosas fueron hechas}.') },
+    { n: '3', text: T('{él} retoma {el Verbo}; {ella} retoma {la luz}.') },
   ],
   notes: [
-    {
-      label: T('Sujeto, verbo, complemento'),
-      text: T(
-        'La oración principal es exactamente eso. Lo que complica la lectura es que el verbo puede ir en medio: {A Dios oramos} invierte el orden sin cambiar el papel de ninguna palabra.',
-      ),
-    },
+    { label: T('Por qué Verbo'), text: T('{Verbo} viene del latín «verbum», que quiere decir «palabra». En el español común, {verbo} es el término de la gramática.') },
   ],
   examples: [
-    {
-      text: '{En el principio era el Verbo}',
-      gloss: T('En el principio era el Verbo (Jn 1.1 — complemento + verbo + sujeto).'),
-    },
-    { text: '{Oro}', gloss: T('Oro (¡el sujeto «yo» ha desaparecido!).') },
-    { text: '{No lo sé}', gloss: T('No lo sé (negación + pronombre átono).') },
-    { text: '{¿Dónde moras?}', gloss: T('¿Dónde moras? (pregunta sin inversión; Jn 1.38).') },
+    { text: 'En el principio era el Verbo', gloss: T('Antes de todo ya existía la Palabra.') },
+    { text: 'En él estaba la vida, y la vida era la luz de los hombres.', gloss: T('Tenía en sí el vivir, y con ello alumbraba a la humanidad.') },
+    { text: 'La luz en las tinieblas resplandece', gloss: T('La claridad brilla donde está oscuro.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Orden de los elementos'),
-      head: [T('Patrón'), T('Ejemplo'), T('Efecto')],
-      rows: [
-        ['SVO', '{Dios ama al mundo}', T('neutro')],
-        ['SVO (sujeito omitido)', '{Ama al mundo}', T('sujeto elíptico')],
-        ['Verbo + sujeito', '{Vino Jesús}', T('énfasis en el verbo')],
-        ['Objeto + verbo + sujeito', '{Al mundo lo amó Dios}', T('énfasis en el objeto')],
-        ['Adjunto + verbo + sujeito', '{En el principio era el Verbo}', T('escenario')],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Análisis de Juan 1.1-2'),
-      head: [T('Palabra'), T('Función'), T('Nota')],
-      rows: [
-        ['{En el principio}', T('complemento temporal'), T('abre el versículo')],
-        ['{era}', T('verbo (imperf.)'), T('descripción, no suceso')],
-        ['{el Verbo}', T('sujeto pospuesto'), T('art. definido: unicidad')],
-        ['{con Dios}', T('complemento'), T('preposición + a personal')],
-        ['{y el Verbo}', T('coordinación'), T('la «y» solo liga oraciones')],
-      ],
-    },
+    { caption: T('Qué retoma cada palabra'), head: [T('Palabra en el texto'), T('Retoma'), T('Versículo')], rows: [['Este', 'el Verbo', '2'], ['por él, sin él', 'el Verbo', '3'], ['en él', 'el Verbo', '4'], ['contra ella', 'la luz', '5']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{era} en Juan 1:1 muestra:'), options: [T('algo que ocurrió de una vez'), T('algo que ya existía'), T('algo que está por existir')], answer: 1, explanation: T('Es el imperfecto: describe sin marcar comienzo ni fin.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con el participio de {hacer}: «Todas las cosas fueron ___».'), answer: 'hechas', hint: T('Concuerda con {las cosas}.'), explanation: T('Con {ser}, el participio sigue al sujeto, aquí femenino plural.') },
+    { kind: 'choose', prompt: T('En {no prevalecieron contra ella}, {ella} es:'), options: [T('la vida'), T('la luz'), T('el Verbo')], answer: 1, explanation: T('En el versículo 5 lo que brilla es {la luz}, y las tinieblas no prevalecieron contra ella.') },
+    { kind: 'match', prompt: T('Une el verbo con su tiempo.'), pairs: [{ a: 'era', b: T('imperfecto') }, { a: 'resplandece', b: T('presente') }, { a: 'prevalecieron', b: T('pretérito') }, { a: 'ha sido', b: T('perfecto con {haber}') }], answer: [0, 1, 2, 3], explanation: T('El texto pasa de lo que ya existía a lo que se hizo y a lo que todavía brilla.') },
   ],
 };

@@ -2,147 +2,67 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 2,
-  title: T('Orthography and accents'),
-  subtitle: T('agudas, graves, esdrújulas — stress rules'),
-  section: T('Spanish basics'),
-  body: C(`## Three word classes
+  title: T('Stress and the written accent'),
+  subtitle: T('camino, verdad, corazón, lámpara'),
+  section: T('Sounds and accents'),
+  bibleRef: ['PSA.119.105', 'JHN.14.6'],
+  body: C(`Every word has one syllable that is stronger. Two rules tell you which, and the written accent marks the words that break them.
 
-Spanish needs only three classes, and the class decides whether the accent is written:
+## Rule 1
 
-**Stressed-final**: {casa}, {libro}, {papel}, {Dios}, {Jesús}.
-**Penultimate**: {cantar}, {luz}, {vivir}, {árbol} "tree".
-**Proparoxytone**: {música}, {teléfono}, {página}, {rápido}.
+A word ending in a vowel, {n} or {s} is stressed on the next-to-last syllable: {camino} "way", {joven} "young", {lunes} "Monday".
 
-## The golden rule
+## Rule 2
 
-Words ending in a **vowel, {n} or {s}** are **penultimate** and take NO accent: {casa}, {libro}, {hablan}, {valientes}.
-Words ending in **any other consonant** are **stressed-final** and take NO accent: {hablar}, {luz}, {papel}, {fiel}.
+A word ending in any other consonant is stressed on the last one: {verdad} "truth", {amor} "love", {cantar} "to sing".
 
-The written accent appears **only to break the rule**:
-• {habló} "he spoke", {cantó} "he sang" — stressed-final in a vowel (breaks §1).
-• {lápiz}, {útil} — penultimate in a consonant (breaks §2).
-• {música}, {teléfono}, {rápido} — proparoxytones: **always** accented.
+## Rule breakers take an accent
 
-## Trap cases
+{corazón} ends in {n}, but the last syllable is strong. {árbol} "tree" ends in {l}, but the next-to-last is strong. When the stress falls three syllables from the end, there is an accent in every case: {lámpara} "lamp", {espíritu} "spirit".
 
-• {Nicolás}, {Jesús}, {Papá} — proper nouns in -s, -n or a stressed vowel stay stressed-final and DO take an accent.
-• {María}, {río}, {día} — adjacent vowels that do NOT form a diphthong: each counts, the word is proparoxytone, so the accent is obligatory.
-• {tú}, {él}, {sí}, {más}, {mí} — **diacritic** accents: the accent marks meaning, not only sound.
-• {solo} vs {sólo} — the RAE abolished the distinction; today always {solo}.
+## One accent only
 
-## Graphic accents: question and exclamation
+Spanish has a single stress mark, which rises to the right. Its Spanish name is {tilde}, a word English keeps for the wave over {ñ}.
 
-Every question and exclamation takes an accent (the RAE also writes the mark with periods, except the full stop): {¿Dónde está Dios?} · {¡Santo sea!} · {¿Cuánto tiempo?}
+## Separated vowels
 
-Ex.: {¿Hablas español?} "Do you speak Spanish?" — biblical reading: {¿Qué es la verdad?} (John 18:38).`),
+A strong {i} or {u} next to {a}, {e}, {o} takes an accent: {día} "day", {María}. The accent shows that there are two syllables.
+
+## Twin words
+
+Sometimes the accent only separates meanings: {tú} "you" and {tu} "your", {él} "he" and {el} "the", {sí} "yes" and {si} "if".`),
   vocab: [
-    V('habló', 'hablar', 'he spoke (aguda!)'),
-    V('lápiz', 'lápiz', 'pencil'),
-    V('él', 'él', 'he (vs el article!)'),
-    V('tú', 'tú', 'you (vs possessive!)'),
-    V('Jesús', 'Jesús', 'Jesus (stressed s-ending!)'),
-    V('música', 'música', 'music (proparoxytone!)'),
-    V('árbol', 'árbol', 'tree (broken penultimate!)'),
-    V('cuánto', 'cuánto', 'how much (interrogative!)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Why does "habló" take an accent?'),
-    options: [
-      T('Stressed-last vowel ending (breaks the rule!)'),
-      T('Verbs always accented'),
-      T('It is plural'),
-      T('By chance'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Proparoxytone ("música"): does it take an accent? Write always or never.'),
-      answer: 'siempre',
-      hint: T('Rule §2, third item.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which pair changes MEANING only with the accent?'),
-      options: [T('hablar / hablaré'), T('tú / tu'), T('casa / casas'), T('papel / papeles')],
-      answer: 1,
-      hint: T('Diacritic accent (§3).'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Which of the two is written without an accent today: solo or sólo?'),
-      answer: 'solo',
-      hint: T('The RAE abolished the distinction.'),
-    },
+    V('camino', 'camino', 'way, road'),
+    V('verdad', 'verdad', 'truth'),
+    V('árbol', 'árbol', 'tree'),
+    V('lámpara', 'lámpara', 'lamp'),
+    V('espíritu', 'espíritu', 'spirit'),
+    V('día', 'día', 'day'),
+    V('amor', 'amor', 'love'),
+    V('joven', 'joven', 'young'),
+    V('ángel', 'ángel', 'angel'),
+    V('cantar', 'cantar', 'to sing'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Vowel/N/S endings stress second-last with no accent (casa, hablan); other consonants stress last (hablar, luz).',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Accents only on rule-breakers: habló (stressed vowel ending!), lápiz, música (proparoxytones always!).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Diacritic accents change meaning: el (article) vs él (he); tu vs tú; mi vs mí; si vs sí.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Questions and exclamations always take ¿...? and ¡...! (RAE also with the periods).',
-      ),
-    },
+    { n: '1', text: T('Ending in a vowel, {n} or {s}: stress on the next-to-last. Any other consonant: stress on the last.') },
+    { n: '2', text: T('Words that break the rule take an accent: {corazón}, {árbol}.') },
+    { n: '3', text: T('Stress three syllables from the end: there is an accent, as in {lámpara}.') },
   ],
   notes: [
-    {
-      label: T('European × American:'),
-      text: T(
-        'Accentuation and spelling are practically identical across the two worlds. Real differences: {vosotros} (Spain only, {ustedes} in America), {vale} "OK", {ordenador} vs {computadora}, {coche} vs {carro}. The accentuation of the biblical text (Reina-Valera) follows the Castilian norm, shared by both Americas.',
-      ),
-    },
+    { label: T('Opening marks'), text: T('Questions and exclamations also have a mark at the start, upside down: {¿Crees esto?} "Do you believe this?". It is not an accent, it only announces the tone.') },
   ],
   examples: [
-    { text: '{habló}', gloss: T('He spoke (stressed vowel!).') },
-    { text: '{él}', gloss: T('He (vs el, article!).') },
-    { text: '{Jesús}', gloss: T('Jesus (stressed S-ending!).') },
-    { text: '{música}', gloss: T('Music (proparoxytone: accent obligatory!).') },
-    {
-      text: '{¿Qué es la verdad?}',
-      gloss: T('What is truth? (John 18:38 — question with a graphic accent!).'),
-    },
+    { text: 'Lámpara es a mis pies tu palabra', gloss: T('Your word is a lamp to my feet.') },
+    { text: 'Yo soy el camino, y la verdad, y la vida', gloss: T('I am the way, and the truth, and the life.') },
+    { text: 'María es joven.', gloss: T('Mary is young.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Class × accent'),
-      head: [T('Ending'), T('Natural class'), T('Example (no accent)'), T('Rule-breaker')],
-      rows: [
-        [T('vowel'), T('penultimate'), T('{casa}, {libro}'), T('{habló}, {canción}')],
-        [T('-n'), T('penultimate'), T('{cantan}, {pan}'), T('{cantón}, {Jesús}')],
-        [T('-s'), T('penultimate'), T('{valientes}, {libros}'), T('{papás}, {días}')],
-        [T('other consonant'), T('stressed-final'), T('{hablar}, {papel}'), T('{útil}, {lápiz}')],
-        [T('3+ syllables, stress on 3rd'), T('proparoxytone'), T('—'), T('{música}, {teléfono}')],
-      ],
-    },
-    {
-      caption: T('Table 2 — Homophones the accent separates'),
-      head: [T('Accented'), T('Meaning'), T('Unaccented'), T('Meaning')],
-      rows: [
-        ['{él}', T('he'), '{el}', T('the (article)')],
-        ['{tú}', T('you'), '{tu}', T('your')],
-        ['{sí}', T('yes'), '{si}', T('if')],
-        ['{mí}', T('me'), '{mi}', T('my')],
-        ['{este}', T('this'), '{este}', T('this (indef.)')],
-      ],
-    },
+    { caption: T('Where the stress falls'), head: [T('Strong syllable'), T('No accent'), T('With accent')], rows: [[T('last'), 'verdad, cantar', 'corazón'], [T('next-to-last'), 'camino, joven', 'árbol, ángel'], [T('third from the end'), T('none'), 'lámpara, espíritu']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which word is stressed on the last syllable?'), options: [T('camino'), T('ángel'), T('verdad')], answer: 2, explanation: T('{verdad} ends in {d} and has no accent, so the stress stays at the end.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "___ eres mi Dios" (pronoun, second person singular).'), answer: 'tú', hint: T('It is the person spoken to, not possession.'), explanation: T('With an accent, {tú} is the pronoun. Without it, {tu} shows possession: {tu palabra}.') },
+    { kind: 'choose', prompt: T('Why does {árbol} have an accent?'), options: [T('It ends in a vowel'), T('The last syllable is strong'), T('It ends in {l} and the next-to-last is strong')], answer: 2, explanation: T('Since it ends in {l}, the rule would ask for stress on the last syllable. The accent warns that it comes earlier.') },
+    { kind: 'match', prompt: T('Match the word with the reason for its accent.'), pairs: [{ a: 'corazón', b: T('last syllable strong, ends in n') }, { a: 'ángel', b: T('next-to-last strong, ends in l') }, { a: 'lámpara', b: T('third from the end strong') }, { a: 'día', b: T('two vowels that separate') }], answer: [0, 1, 2, 3], explanation: T('The first three break the rule or have the stress far from the end. {día} separates {i} from {a}.') },
   ],
 };

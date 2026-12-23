@@ -2,162 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 27,
-  section: T('The verb'),
-  title: T('Where the negation sits in each tense'),
-  subtitle: T('δεν έγραψα — δεν έχω γράψει — δεν θα γράψω'),
-  body: C(`## The negation goes inside the tense, not before it
+  title: T('Numbers'),
+  subtitle: T('ένας, δύο, τρεις, τέσσερις'),
+  section: T('Numbers and time'),
+  bibleRef: ['MAT.18.20'],
+  body: C(`Most numbers do not change. "One", "three" and "four" do, and so do the hundreds and "thousand".
 
-In English the negative is a fixed word that goes before the verb: "I do not write", "I did not write", "I will not write". In Greek too, and so it looks the same. The difference is in what happens to the verb.
+## From one to ten
 
-In the present and the aorist, {δεν} goes straight before the verb: {δεν γράφω}, {δεν έγραψα}. In the future, {δεν} goes before {θα}, and {θα} stays with the verb: {δεν θα γράψω}. In the perfect, {δεν} moves into the place of the auxiliary.
+{ένα}, {δύο}, {τρία}, {τέσσερα}, {πέντε}, {έξι}, {επτά}, {οκτώ}, {εννέα}, {δέκα}. For counting, use the neuter. In conversation you will also hear {εφτά}, {οχτώ}, {εννιά}.
 
-The pattern is the same in all three, and it is this: **the negative takes the leftmost position the verb phrase leaves free**. In {δεν θα γράψω}, the {δεν} is not before {γράψω}, it is before {θα}. And in {δεν έχω γράψει}, the {δεν} has stepped inside the phrase.
+## Those that change
 
-## In the future, δεν governs θα
+{ένας}, {μία}, {ένα} according to gender. {τρεις} and {τέσσερις} for masculine and feminine, {τρία} and {τέσσερα} for neuter: {τρεις μέρες} "three days", {τρία παιδιά} "three children".
 
-The future is not a verb, it is a particle, and the particle is the first thing the sentence meets. So {δεν} goes before it: {δεν θα γράψω}.
+## After ten
 
-A learner coming from English writes {θα δεν γράψω}, the order English suggests and nobody says. The rule is that whatever comes first in the phrase gets the negative, and in the future the phrase starts at {θα}.
+{έντεκα} 11, {δώδεκα} 12, {δεκατρία} 13, {δεκαπέντε} 15. {είκοσι} 20, {είκοσι ένα} 21, {τριάντα} 30, {σαράντα} 40, {πενήντα} 50, {εκατό} 100, {χίλια} 1000.
 
-Anyone who writes {δέν θα γράψω} with the accent is not wrong: {δέν} is the emphatic form and the commonest in speech. The accent changes the tone, not the grammar.
+## The noun that follows
 
-## In the perfect, δεν takes the auxiliary's place
+The noun is plural and in the case the sentence requires: {δώδεκα μαθητές} "twelve disciples", {βλέπω δύο αδελφούς} "I see two brothers".
 
-Here is the construction that looks impossible and is not. {έχω γράψει} is the perfect, and the negative form is {δεν έχω γράψει}. The {δεν} does not replace the {έχω}: it stays in front of it.
+## Age
 
-But there is another place, and it is the one English uses: {δεν έχω} is the ordinary form, and the whole phrase follows. {Δεν έχω γράψει} is the same as {οὐκ ἔχω γεγραμένον}, and ancient Greek also put the negative before the auxiliary.
-
-What modern Greek did was merge the two things: since the {έχω} is the auxiliary of the present, {δεν έχω} is also the negation of the ordinary present. {Δεν έχω χρήματα}, "I have no money". The same pair does two jobs.
-
-## Μην is what stays in the subjunctive
-
-The negation of the indicative is {δεν}. The negation of the subjunctive is {μην}, and it comes after {να}: {να μην έρθει}, "that he may not come". No swapping the two is possible: {δεν να} and {μην θα} are sentences nobody says.
-
-In the written register {δεν} has two spellings, {μην} and {μη}, according to the sound of the verb that follows. The choice is about pronunciation, not meaning, and in a text it is predictable from the context.
-
-## Where the negation stands in Scripture
-
-> Καὶ λέγει αὐτῷ ὁ Ἰησοῦς· Τί σὲ λέγεις ἀσθενεῖν; ἀνάστηθι, ἆρον τὸν κράβαττόν σου καὶ περιπάτει.
-
-There are three different negatives in six verses. {μή} with {λέγεις}, which is the edge of the incredulous question. {Τί} with the verb understood, which is the question "why". And two negatives that are not, in fact, negatives.
-
-What Greek does is put the negative on the verb it negates, and not on the clause. In {Ἄν τις θέλει}, the {ἂν} is the mark of the subjunctive and {οὐδείς} would be the negative of the noun. A sentence can carry two negatives of different kinds, and that is why position matters more than the word.
-`),
+With {είμαι} and {χρονών}: {Είμαι είκοσι χρονών} "I am twenty years old". The question is {Πόσων χρονών είσαι;}`),
   vocab: [
-    V('δεν γράφω', 'γράφω', 'I do not write'),
-    V('δεν έγραψα', 'γράφω', 'I did not write'),
-    V('δεν έχω γράψει', 'γράφω', 'I have not written'),
-    V('δεν θα γράψω', 'γράφω', 'I will not write'),
-    V('θα δεν γράψω', 'γράφω', 'incorrect order'),
-    V('δέν', 'δεν', 'not (emphatic)'),
-    V('δεν έχω', 'έχω', 'I do not have'),
-    V('να μην', 'να μην', 'that not'),
-    V('μην', 'μην', 'not (written)'),
-    V('μη', 'μη', 'not (before a vowel)'),
-    V('θα', 'θα', 'will (future)'),
-    V('γράφω', 'γράφω', 'I write'),
-    V('έρθει', 'έρχομαι', 'may come'),
+    V('δύο', 'δύο', 'two'),
+    V('τρεις', 'τρεις', 'three'),
+    V('τέσσερις', 'τέσσερις', 'four'),
+    V('πέντε', 'πέντε', 'five'),
+    V('επτά', 'επτά', 'seven'),
+    V('δέκα', 'δέκα', 'ten'),
+    V('δώδεκα', 'δώδεκα', 'twelve'),
+    V('είκοσι', 'είκοσι', 'twenty'),
+    V('σαράντα', 'σαράντα', 'forty'),
+    V('εκατό', 'εκατό', 'hundred'),
+    V('ψάρι', 'ψάρι', 'fish'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'The negative goes before the verb in every tense, and whatever comes first in the phrase takes the δεν.',
-      ),
-    },
-    { n: '§2', text: T('In the future δεν governs θα: δεν θα γράψω, never θα δεν γράψω.') },
-    { n: '§3', text: T('In the perfect δεν stays before the auxiliary: δεν έχω γράψει.') },
-    {
-      n: '§4',
-      text: T('The negative of the indicative is δεν and of the subjunctive is μην, after να.'),
-    },
+    { n: '1', text: T('{τρεις}, {τέσσερις} with masculine and feminine; {τρία}, {τέσσερα} with neuter.') },
+    { n: '2', text: T('{δύο} does not change, whatever the gender: {δύο άντρες}, {δύο γυναίκες}, {δύο παιδιά}.') },
+    { n: '3', text: T('Age: {είμαι} + number + {χρονών}.') },
   ],
   notes: [
-    {
-      label: T('Position'),
-      text: T(
-        'Ancient Greek allowed the negative after the verb in two different positions. Modern Greek does not: the position is fixed and anterior. Translating from ancient into modern Greek means moving the word.',
-      ),
-    },
-    {
-      label: T('Order'),
-      text: T(
-        'The noun of a negative clause may or may not be there, depending on the sense: δεν έρχεται κανείς and κανείς δεν έρχεται want to say different things. The position of the subject is what informs.',
-      ),
-    },
+    { label: T('Compound numbers'), text: T('From 13 to 19 the number is one word: {δεκαέξι} 16. From 21 on, usually two: {τριάντα τρία} 33. The last number agrees with the noun: {είκοσι τρεις μέρες}, {είκοσι τρία βιβλία}.') },
   ],
   examples: [
-    { text: 'δεν γράφω', gloss: T('I do not write') },
-    { text: 'δεν έγραψα', gloss: T('I did not write') },
-    { text: 'δεν έχω γράψει', gloss: T('I have not written') },
-    { text: 'δεν θα γράψω', gloss: T('I will not write') },
-    { text: 'θα δεν γράψω', gloss: T('an order nobody uses') },
-    { text: 'δεν έχω χρήματα', gloss: T('I have no money') },
-    { text: 'να μην έρθει', gloss: T('that he may not come') },
-    { text: 'δεν έρχεται κανείς', gloss: T('nobody is coming') },
+    { text: 'δύο ἢ τρεῖς συνηγμένοι εἰς τὸ ἐμὸν ὄνομα', translit: 'dhío i tris sinighméni is to emón ónoma', gloss: T('Ancient Greek: Two or three gathered in my name.') },
+    { text: 'Το παιδί είχε πέντε ψωμιά και δύο ψάρια.', translit: 'to pedhí íkhe pénde psomyá ke dhío psárya', gloss: T('The boy had five loaves and two fish.') },
+    { text: 'Ο Ιησούς είχε δώδεκα μαθητές.', translit: 'o iisús íkhe dhódheka mathités', gloss: T('Jesus had twelve disciples.') },
   ],
   tables: [
-    {
-      caption: T('The negative in each tense'),
-      head: ['Χρόνος', 'Παράδειγμα'],
-      rows: [
-        ['ενεστώτας', 'δεν γράφω'],
-        ['αόριστος', 'δεν έγραψα'],
-        ['μέλλοντας', 'δεν θα γράψω'],
-        ['πεπρωμένο', 'δεν έχω γράψει'],
-      ],
-    },
-    {
-      caption: T('Which negative'),
-      head: ['Πλαίσιο', 'Άρνηση'],
-      rows: [
-        ['οριστική', 'δεν'],
-        ['μέλλοντας', 'δεν θα'],
-        ['υποτακτική', 'να μην'],
-        ['απαγόρευση', 'μη'],
-      ],
-    },
+    { caption: T('One, three and four'), head: [T('Number'), T('Masculine'), T('Feminine'), T('Neuter')], rows: [['1', 'ένας', 'μία', 'ένα'], ['3', 'τρεις', 'τρεις', 'τρία'], ['4', 'τέσσερις', 'τέσσερις', 'τέσσερα']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which is the correct order for "I will not write"?'),
-    options: [T('θα δεν γράψω'), T('δεν θα γράψω'), T('γράψω δεν θα'), T('δεν γράψω θα')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('"Three books" is:'), options: [T('τρία βιβλία'), T('τρεις βιβλία'), T('τρία βιβλίο')], answer: 0, explanation: T('{βιβλία} is neuter plural, and the number takes the neuter form.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('___ θα γράψω (negative before the future)'),
-      answer: 'Δεν',
-      hint: T('Capital letter'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In "δεν έχω γράψει", where does the negative stand?'),
-      options: [
-        T('before the participle'),
-        T('before the auxiliary'),
-        T('after the verb'),
-        T('at the end of the sentence'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Negative and tense'),
-      pairs: [
-        { a: 'δεν γράφω', b: T('present') },
-        { a: 'δεν έγραψα', b: T('past') },
-        { a: 'δεν θα γράψω', b: T('future') },
-        { a: 'δεν έχω γράψει', b: T('perfect') },
-      ],
-      answer: ['a1', 'a2', 'a3', 'a4'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('να ___ έρθει (subjunctive negation)'),
-      answer: 'μην',
-      hint: T('Three letters'),
-    },
+    { kind: 'fill', prompt: T('Write the number 4 in letters: "___ γυναίκες" ("four women").'), answer: 'τέσσερις', hint: T('The form for masculine and feminine.'), explanation: T('{γυναίκες} is feminine: {τέσσερις}, not {τέσσερα}.') },
+    { kind: 'choose', prompt: T('"I am ten years old" is:'), options: [T('Είμαι δέκα χρονών.'), T('Έχω δέκα χρονών.'), T('Είμαι δέκα μέρες.')], answer: 0, explanation: T('Age uses {είμαι} and {χρονών}.') },
+    { kind: 'match', prompt: T('Match the word with the number.'), pairs: [{ a: 'επτά', b: '7' }, { a: 'δώδεκα', b: '12' }, { a: 'σαράντα', b: '40' }, { a: 'εκατό', b: '100' }], answer: [0, 1, 2, 3], explanation: T('These numbers are frequent in Bible stories.') },
   ],
 };

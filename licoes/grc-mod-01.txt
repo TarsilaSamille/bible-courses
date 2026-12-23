@@ -1,0 +1,1011 @@
+@@ nome O nome e o artigo | Noun and article | El nombre y el artículo
+@@ verbo O verbo | The verb | El verbo
+@@ leit Leituras | Readings | Lecturas
+@@ caso Os casos | The cases | Los casos
+@@ pron Os pronomes | Pronouns | Los pronombres
+@@ adv Advérbios e negação | Adverbs and negation | Adverbios y negación
+@@ num Números e tempo | Numbers and time | Números y tiempo
+@@ frase A frase | The sentence | La frase
+
+# As letras e os sons | Letters and sounds | Las letras y los sonidos
+~ λόγος, φως, Θεός
+@ nome
+% REV.1.8
+<pt
+O grego de hoje usa as mesmas 24 letras do Novo Testamento, mas com a pronúncia moderna. Ao lado de cada palavra nova você verá a leitura em letras latinas, com o acento na sílaba forte: {λόγος} (lóghos) «palavra».
+
+## Consoantes novas
+
+{θ} é «th», o som de «think» em inglês: {Θεός} (theós) «Deus». {δ} é «dh», o de «this»: {δρόμος} (dhrómos) «caminho». {χ} é «kh», um h raspado na garganta: {χέρι} (khéri) «mão». {β} soa v: {βιβλίο} (vivlío) «livro».
+
+{γ} é «gh», um g suave, sem fechar a garganta. Antes de som de e ou i vira «y», como em «iate»: {γη} (yi) «terra».
+
+## Um som, várias grafias
+
+{ι}, {η}, {υ}, {ει} e {οι} soam todos i. {ε} e {αι} soam e. {ο} e {ω} soam o. {ου} soa u: {ουρανός} (uranós) «céu».
+
+## av, ev
+
+{αυ} e {ευ} soam «av, ev», ou «af, ef» antes de som surdo, como k, p, t, s, th, kh: {αυτός} (aftós) «ele».
+
+## O acento
+
+O sinal {´} marca a sílaba forte. Palavra de uma sílaba em geral não o leva: {φως} (fos) «luz».
+>
+<en
+Today's Greek uses the same 24 letters as the New Testament, but with the modern pronunciation. Next to each new word you will see it in Latin letters, with an accent on the strong syllable: {λόγος} (lóghos) "word".
+
+## New consonants
+
+{θ} is "th" as in "think": {Θεός} (theós) "God". {δ} is "dh", the sound in "this": {δρόμος} (dhrómos) "road". {χ} is "kh", as in Scottish "loch": {χέρι} (khéri) "hand". {β} sounds like v: {βιβλίο} (vivlío) "book".
+
+{γ} is "gh", a soft g made without closing the throat. Before an e or i sound it becomes "y", as in "yes": {γη} (yi) "earth".
+
+## One sound, several spellings
+
+{ι}, {η}, {υ}, {ει} and {οι} all sound like the i in "machine". {ε} and {αι} sound like e in "met". {ο} and {ω} sound like o in "or". {ου} sounds like u in "rule": {ουρανός} (uranós) "sky, heaven".
+
+## av, ev
+
+{αυ} and {ευ} sound "av, ev", or "af, ef" before a voiceless sound such as k, p, t, s, th, kh: {αυτός} (aftós) "he".
+
+## The accent
+
+The mark {´} shows the strong syllable. A one-syllable word usually goes without it: {φως} (fos) "light".
+>
+<es
+El griego de hoy usa las mismas 24 letras del Nuevo Testamento, pero con la pronunciación moderna. Junto a cada palabra nueva verás la lectura en letras latinas, con el acento en la sílaba fuerte: {λόγος} (lóghos) «palabra».
+
+## Consonantes nuevas
+
+{θ} es «th», como la z de España en «zapato»: {Θεός} (theós) «Dios». {δ} es «dh», como la d suave de «cada»: {δρόμος} (dhrómos) «camino». {χ} es «kh», como la j: {χέρι} (khéri) «mano». {β} suena v, con los dientes en el labio: {βιβλίο} (vivlío) «libro».
+
+{γ} es «gh», como la g suave de «agua». Ante sonido de e o i pasa a «y», como en «yema»: {γη} (yi) «tierra».
+
+## Un sonido, varias grafías
+
+{ι}, {η}, {υ}, {ει} y {οι} suenan todos i. {ε} y {αι} suenan e. {ο} y {ω} suenan o. {ου} suena u: {ουρανός} (uranós) «cielo».
+
+## av, ev
+
+{αυ} y {ευ} suenan «av, ev», o «af, ef» ante sonido sordo, como k, p, t, s, th, kh: {αυτός} (aftós) «él».
+
+## El acento
+
+El signo {´} marca la sílaba fuerte. La palabra de una sílaba por lo general no lo lleva: {φως} (fos) «luz».
+>
+v λόγος: palavra (lóghos) | word (lóghos) | palabra (lóghos)
+v φως: luz (fos) | light (fos) | luz (fos)
+v Θεός=θεός: Deus (theós) | God (theós) | Dios (theós)
+v δρόμος: caminho, rua (dhrómos) | road, street (dhrómos) | camino, calle (dhrómos)
+v χέρι: mão (khéri) | hand (khéri) | mano (khéri)
+v βιβλίο: livro (vivlío) | book (vivlío) | libro (vivlío)
+v γη: terra (yi) | earth (yi) | tierra (yi)
+v ουρανός: céu (uranós) | sky, heaven (uranós) | cielo (uranós)
+v και: e (ke) | and (ke) | y (ke)
+v ευχαριστώ: obrigado; agradeço (efkharistó) | thank you; I thank (efkharistó) | gracias; agradezco (efkharistó)
+r {ι}, {η}, {υ}, {ει}, {οι} têm o mesmo som: i. | {ι}, {η}, {υ}, {ει}, {οι} have the same sound: i. | {ι}, {η}, {υ}, {ει}, {οι} tienen el mismo sonido: i.
+r O s se escreve {σ} no começo e no meio, {ς} no fim da palavra: {σοφός} (sofós) «sábio». | The letter s is {σ} at the start and in the middle, {ς} at the end of a word: {σοφός} (sofós) "wise". | La s se escribe {σ} al principio y en medio, {ς} al final de palabra: {σοφός} (sofós) «sabio».
+r Palavra de duas ou mais sílabas leva um acento escrito, na sílaba forte. | A word of two or more syllables carries a written accent on the strong syllable. | La palabra de dos o más sílabas lleva un acento escrito en la sílaba fuerte.
+n Letras que se juntam | Letters that join | Letras que se unen :: No começo da palavra, {μπ} soa b e {ντ} soa d: {μπορώ} (boró) «posso», {ντύνω} (díno) «visto». No meio da palavra costumam soar mb e nd: {πέντε} (pénde) «cinco». {γγ} e {γκ} soam g duro, muitas vezes com um n antes: {άγγελος} (ángelos) «anjo». Antes de {μ}, o {σ} soa z: {κόσμος} (kózmos) «mundo». | At the start of a word, {μπ} sounds like b and {ντ} like d: {μπορώ} (boró) "I can", {ντύνω} (díno) "I dress". Inside a word they usually sound mb and nd: {πέντε} (pénde) "five". {γγ} and {γκ} sound like a hard g, often with an n before it: {άγγελος} (ángelos) "angel". Before {μ}, {σ} sounds like z: {κόσμος} (kózmos) "world". | Al principio de palabra, {μπ} suena b y {ντ} suena d fuerte: {μπορώ} (boró) «puedo», {ντύνω} (díno) «visto». En medio de palabra suelen sonar mb y nd: {πέντε} (pénde) «cinco». {γγ} y {γκ} suenan g fuerte, muchas veces con una n delante: {άγγελος} (ángelos) «ángel». Ante {μ}, la {σ} suena como la z del inglés: {κόσμος} (kózmos) «mundo».
+x ἐγώ εἰμι τὸ ἄλφα [REV.1.8] :: eghó imi to álfa :: Grego antigo: Eu sou o Alfa. | Ancient Greek: I am the Alpha. | Griego antiguo: Yo soy el Alfa.
+x ο ουρανός και η γη :: o uranós ke i yi :: o céu e a terra | the heaven and the earth | el cielo y la tierra
+x το φως και ο δρόμος :: to fos ke o dhrómos :: a luz e o caminho | the light and the road | la luz y el camino
+t As 24 letras | The 24 letters | Las 24 letras
+h Letra | Letter | Letra || Nome | Name | Nombre || Leitura | Reading | Lectura || Exemplo | Example | Ejemplo
+- Α α || álfa || a || αγάπη (aghápi)
+- Β β || víta || v || βιβλίο (vivlío)
+- Γ γ || gháma || gh, y || γη (yi)
+- Δ δ || dhélta || dh || δρόμος (dhrómos)
+- Ε ε || épsilon || e || εγώ (eghó)
+- Ζ ζ || zíta || z || ζωή (zoí)
+- Η η || íta || i || ημέρα (iméra)
+- Θ θ || thíta || th || Θεός (theós)
+- Ι ι || yóta || i || Ιησούς (iisús)
+- Κ κ || kápa || k || και (ke)
+- Λ λ || lámdha || l || λόγος (lóghos)
+- Μ μ || mi || m || μητέρα (mitéra)
+- Ν ν || ni || n || νερό (neró)
+- Ξ ξ || ksi || ks || ξένος (ksénos)
+- Ο ο || ómikron || o || όνομα (ónoma)
+- Π π || pi || p || πατέρας (patéras)
+- Ρ ρ || ro || r || ρήμα (ríma)
+- Σ σ, ς || síghma || s || σοφός (sofós)
+- Τ τ || taf || t || τόπος (tópos)
+- Υ υ || ípsilon || i || ύπνος (ípnos)
+- Φ φ || fi || f || φως (fos)
+- Χ χ || khi || kh || χέρι (khéri)
+- Ψ ψ || psi || ps || ψωμί (psomí)
+- Ω ω || omégha || o || ώρα (óra)
+? Que som têm {η}, {υ} e {ει}? | What sound do {η}, {υ} and {ει} have? | ¿Qué sonido tienen {η}, {υ} y {ει}? :: i ;; e ;; u :: No grego de hoje as três grafias soam i, como o {ι}. | In today's Greek the three spellings sound i, like {ι}. | En el griego de hoy las tres grafías suenan i, como la {ι}.
+_ Escreva em letras gregas a palavra «palavra», lida lóghos: ___ | Write in Greek letters the word for "word", read lóghos: ___ | Escribe en letras griegas la palabra «palabra», leída lóghos: ___ :: λόγος :: Dois o iguais e o s de fim de palavra. | Two identical o's and the s used at the end of a word. | Dos o iguales y la s de final de palabra. :: O «gh» é {γ}, o s final é {ς} e o acento fica na primeira sílaba. | "gh" is {γ}, final s is {ς}, and the accent stands on the first syllable. | «gh» es {γ}, la s final es {ς} y el acento va en la primera sílaba.
+? Como se lê {ουρανός}? | How is {ουρανός} read? | ¿Cómo se lee {ουρανός}? :: uranós ;; ouranós ;; iranós :: {ου} é um som só, u. | {ου} is a single sound, u. | {ου} es un solo sonido, u.
+& Ligue a palavra à leitura. | Match the word with its reading. | Une la palabra con su lectura. :: φως = fos ;; γη = yi ;; και = ke ;; χέρι = khéri :: {αι} soa e, {η} soa i, e {γ} antes de som de i vira y. | {αι} sounds e, {η} sounds i, and {γ} before an i sound becomes y. | {αι} suena e, {η} suena i, y {γ} ante sonido de i pasa a y.
+
+# O artigo e os três gêneros | The article and the three genders | El artículo y los tres géneros
+~ ο λόγος, η αγάπη, το φως
+@ nome
+% 1JN.4.8
+<pt
+Todo nome grego tem gênero: masculino, feminino ou neutro. O artigo «o, a» muda com ele: {ο} (o), {η} (i), {το} (to).
+
+## Masculino: ο
+
+{ο λόγος} (o lóghos) «a palavra», {ο πατέρας} (o patéras) «o pai», {ο μαθητής} (o mathitís) «o discípulo». O nome costuma terminar em {-ος}, {-ας} ou {-ης}.
+
+## Feminino: η
+
+{η γυναίκα} (i yinéka) «a mulher», {η αγάπη} (i aghápi) «o amor». Costuma terminar em {-α} ou {-η}.
+
+## Neutro: το
+
+{το βιβλίο} (to vivlío) «o livro», {το παιδί} (to pedhí) «a criança», {το όνομα} (to ónoma) «o nome». Costuma terminar em {-ο}, {-ι} ou {-μα}.
+
+O gênero é da palavra, não da coisa: «criança» é neutro, e «amor», masculino em português, é feminino em grego.
+
+## Nomes de pessoas
+
+O grego põe artigo antes do nome próprio: {ο Πέτρος} (o pétros) «Pedro», {η Μαρία} (i maría) «Maria», {ο Θεός} (o theós) «Deus».
+
+## Uma frase inteira
+
+{είναι} (íne) quer dizer «é»: {Ο Πέτρος είναι μαθητής} «Pedro é discípulo».
+>
+<en
+Every Greek noun has a gender: masculine, feminine or neuter. The word for "the" changes with it: {ο} (o), {η} (i), {το} (to).
+
+## Masculine: ο
+
+{ο λόγος} (o lóghos) "the word", {ο πατέρας} (o patéras) "the father", {ο μαθητής} (o mathitís) "the disciple". The noun usually ends in {-ος}, {-ας} or {-ης}.
+
+## Feminine: η
+
+{η γυναίκα} (i yinéka) "the woman", {η αγάπη} (i aghápi) "love". It usually ends in {-α} or {-η}.
+
+## Neuter: το
+
+{το βιβλίο} (to vivlío) "the book", {το παιδί} (to pedhí) "the child", {το όνομα} (to ónoma) "the name". It usually ends in {-ο}, {-ι} or {-μα}.
+
+Gender belongs to the word, not to the thing: "child" is neuter, "word" is masculine and "love" is feminine.
+
+## Names of people
+
+Greek puts the article before a proper name: {ο Πέτρος} (o pétros) "Peter", {η Μαρία} (i maría) "Mary", {ο Θεός} (o theós) "God".
+
+## A whole sentence
+
+{είναι} (íne) means "is": {Ο Πέτρος είναι μαθητής} "Peter is a disciple".
+>
+<es
+Todo nombre griego tiene género: masculino, femenino o neutro. El artículo «el, la» cambia con él: {ο} (o), {η} (i), {το} (to).
+
+## Masculino: ο
+
+{ο λόγος} (o lóghos) «la palabra», {ο πατέρας} (o patéras) «el padre», {ο μαθητής} (o mathitís) «el discípulo». El nombre suele terminar en {-ος}, {-ας} o {-ης}.
+
+## Femenino: η
+
+{η γυναίκα} (i yinéka) «la mujer», {η αγάπη} (i aghápi) «el amor». Suele terminar en {-α} o {-η}.
+
+## Neutro: το
+
+{το βιβλίο} (to vivlío) «el libro», {το παιδί} (to pedhí) «el niño», {το όνομα} (to ónoma) «el nombre». Suele terminar en {-ο}, {-ι} o {-μα}.
+
+El género es de la palabra, no de la cosa: «niño» es neutro, y «amor», masculino en español, es femenino en griego.
+
+## Nombres de personas
+
+El griego pone artículo ante el nombre propio: {ο Πέτρος} (o pétros) «Pedro», {η Μαρία} (i maría) «María», {ο Θεός} (o theós) «Dios».
+
+## Una frase entera
+
+{είναι} (íne) quiere decir «es»: {Ο Πέτρος είναι μαθητής} «Pedro es discípulo».
+>
+v πατέρας: pai (patéras) | father (patéras) | padre (patéras)
+v μητέρα: mãe (mitéra) | mother (mitéra) | madre (mitéra)
+v γυναίκα: mulher (yinéka) | woman (yinéka) | mujer (yinéka)
+v άνθρωπος: ser humano, homem (ánthropos) | human being, man (ánthropos) | ser humano, hombre (ánthropos)
+v μαθητής: discípulo, aluno (mathitís) | disciple, pupil (mathitís) | discípulo, alumno (mathitís)
+v αγάπη: amor (aghápi) | love (aghápi) | amor (aghápi)
+v παιδί: criança (pedhí) | child (pedhí) | niño (pedhí)
+v όνομα: nome (ónoma) | name (ónoma) | nombre (ónoma)
+v ζωή: vida (zoí) | life (zoí) | vida (zoí)
+v είναι=είμαι: é (íne) | is (íne) | es (íne)
+r Masculino {ο}, feminino {η}, neutro {το}. | Masculine {ο}, feminine {η}, neuter {το}. | Masculino {ο}, femenino {η}, neutro {το}.
+r O final do nome dá uma boa pista do gênero: {-ος}, {-ας}, {-ης}; {-α}, {-η}; {-ο}, {-ι}, {-μα}. | The ending of the noun is a good clue to its gender: {-ος}, {-ας}, {-ης}; {-α}, {-η}; {-ο}, {-ι}, {-μα}. | El final del nombre da una buena pista del género: {-ος}, {-ας}, {-ης}; {-α}, {-η}; {-ο}, {-ι}, {-μα}.
+r Nome próprio leva artigo: {ο Πέτρος}, {η Μαρία}. | A proper name takes the article: {ο Πέτρος}, {η Μαρία}. | El nombre propio lleva artículo: {ο Πέτρος}, {η Μαρία}.
+n Pistas que enganam | Misleading clues | Pistas que engañan :: {το φως} é neutro, embora termine em {-ς}. {η οδός} (i odhós) «a rua» é feminino, embora termine em {-ος}. Por isso convém guardar o nome junto com o artigo. | {το φως} is neuter although it ends in {-ς}. {η οδός} (i odhós) "the street" is feminine although it ends in {-ος}. So it pays to learn a noun together with its article. | {το φως} es neutro aunque termina en {-ς}. {η οδός} (i odhós) «la calle» es femenino aunque termina en {-ος}. Por eso conviene aprender el nombre junto con el artículo.
+x Ο Θεός είναι αγάπη. :: o theós íne aghápi :: Deus é amor. | God is love. | Dios es amor.
+x ὁ θεὸς ἀγάπη ἐστίν [1JN.4.8] :: o theós aghápi estín :: Grego antigo: Deus é amor. | Ancient Greek: God is love. | Griego antiguo: Dios es amor.
+x Η Μαρία είναι η μητέρα. :: i maría íne i mitéra :: Maria é a mãe. | Mary is the mother. | María es la madre.
+t Artigo e final do nome | Article and noun ending | Artículo y final del nombre
+h Gênero | Gender | Género || Artigo | Article | Artículo || Exemplos | Examples | Ejemplos
+- masculino | masculine | masculino || ο || λόγος, πατέρας, μαθητής
+- feminino | feminine | femenino || η || γυναίκα, αγάπη
+- neutro | neuter | neutro || το || βιβλίο, παιδί, όνομα
+? Que artigo vai com {παιδί}? | Which article goes with {παιδί}? | ¿Qué artículo va con {παιδί}? :: το ;; ο ;; η :: Nome em {-ι} é neutro: {το παιδί}. | A noun in {-ι} is neuter: {το παιδί}. | El nombre en {-ι} es neutro: {το παιδί}.
+_ Ponha o artigo: «___ γυναίκα» («a mulher»). | Add the article: "___ γυναίκα" ("the woman"). | Pon el artículo: «___ γυναίκα» («la mujer»). :: η :: Nome feminino em {-α}. | Feminine noun in {-α}. | Nombre femenino en {-α}. :: O artigo feminino é {η}, lido i. | The feminine article is {η}, read i. | El artículo femenino es {η}, leído i.
+? Como se diz «Pedro é discípulo»? | How do you say "Peter is a disciple"? | ¿Cómo se dice «Pedro es discípulo»? :: Ο Πέτρος είναι μαθητής. ;; Πέτρος είναι ο μαθητής. ;; Η Πέτρος είναι μαθητής. :: O nome de homem leva {ο}, e «discípulo» fica sem artigo porque só diz o que ele é. | A man's name takes {ο}, and "disciple" has no article because it only says what he is. | El nombre de varón lleva {ο}, y «discípulo» va sin artículo porque solo dice qué es.
+& Ligue o nome ao gênero. | Match the noun with its gender. | Une el nombre con su género. :: πατέρας = masculino | masculine | masculino ;; αγάπη = feminino | feminine | femenino ;; βιβλίο = neutro | neuter | neutro :: {-ας} é final masculino, {-η} feminino e {-ο} neutro. | {-ας} is a masculine ending, {-η} feminine and {-ο} neuter. | {-ας} es final masculino, {-η} femenino y {-ο} neutro.
+
+# O plural | The plural | El plural
+~ οι άνθρωποι, οι γυναίκες, τα παιδιά
+@ nome
+% MAT.5.9
+<pt
+No plural mudam o artigo e o final do nome. O artigo é {οι} (i) para masculino e feminino, e {τα} (ta) para neutro.
+
+## Masculinos
+
+{-ος} vira {-οι}: {ο άνθρωπος}, {οι άνθρωποι} (i ánthropi) «os homens». {-ας} e {-ης} viram {-ες}: {οι πατέρες} (i patéres) «os pais», {οι μαθητές} (i mathités) «os discípulos».
+
+## Femininos
+
+{-α} e {-η} viram {-ες}: {οι γυναίκες} (i yinékes) «as mulheres», {οι αδελφές} (i adhelfés) «as irmãs».
+
+## Neutros
+
+{-ο} vira {-α}: {τα βιβλία} (ta vivlía) «os livros». {-ι} vira {-ια}: {τα παιδιά} (ta pedhyá) «as crianças». Em {-ιά} o i é tão rápido que soa y, numa sílaba só com o a.
+
+## Atenção ao ouvido
+
+{η} e {οι} soam igual, i. O que distingue {η γυναίκα} de {οι γυναίκες} na fala é o final do nome.
+
+## «É» e «são»
+
+{είναι} serve para «é» e para «são»: {Τα βιβλία είναι εδώ} (ta vivlía íne edhó) «os livros estão aqui». Cobre também «está».
+>
+<en
+In the plural both the article and the noun ending change. The article is {οι} (i) for masculine and feminine, and {τα} (ta) for neuter.
+
+## Masculines
+
+{-ος} becomes {-οι}: {ο άνθρωπος}, {οι άνθρωποι} (i ánthropi) "the people". {-ας} and {-ης} become {-ες}: {οι πατέρες} (i patéres) "the fathers", {οι μαθητές} (i mathités) "the disciples".
+
+## Feminines
+
+{-α} and {-η} become {-ες}: {οι γυναίκες} (i yinékes) "the women", {οι αδελφές} (i adhelfés) "the sisters".
+
+## Neuters
+
+{-ο} becomes {-α}: {τα βιβλία} (ta vivlía) "the books". {-ι} becomes {-ια}: {τα παιδιά} (ta pedhyá) "the children". In {-ιά} the i is so quick that it sounds like y, in one syllable with the a.
+
+## Listen carefully
+
+{η} and {οι} sound the same, i. In speech, what separates {η γυναίκα} from {οι γυναίκες} is the noun ending.
+
+## "Is" and "are"
+
+{είναι} serves for both "is" and "are": {Τα βιβλία είναι εδώ} (ta vivlía íne edhó) "the books are here".
+>
+<es
+En el plural cambian el artículo y el final del nombre. El artículo es {οι} (i) para masculino y femenino, y {τα} (ta) para neutro.
+
+## Masculinos
+
+{-ος} pasa a {-οι}: {ο άνθρωπος}, {οι άνθρωποι} (i ánthropi) «los hombres». {-ας} y {-ης} pasan a {-ες}: {οι πατέρες} (i patéres) «los padres», {οι μαθητές} (i mathités) «los discípulos».
+
+## Femeninos
+
+{-α} y {-η} pasan a {-ες}: {οι γυναίκες} (i yinékes) «las mujeres», {οι αδελφές} (i adhelfés) «las hermanas».
+
+## Neutros
+
+{-ο} pasa a {-α}: {τα βιβλία} (ta vivlía) «los libros». {-ι} pasa a {-ια}: {τα παιδιά} (ta pedhyá) «los niños». En {-ιά} la i es tan rápida que suena y, en una sola sílaba con la a.
+
+## Atención al oído
+
+{η} y {οι} suenan igual, i. Lo que distingue {η γυναίκα} de {οι γυναίκες} al hablar es el final del nombre.
+
+## «Es» y «son»
+
+{είναι} sirve para «es» y para «son»: {Τα βιβλία είναι εδώ} (ta vivlía íne edhó) «los libros están aquí». Cubre también «está».
+>
+v αδελφός: irmão (adhelfós) | brother (adhelfós) | hermano (adhelfós)
+v αδελφή: irmã (adhelfí) | sister (adhelfí) | hermana (adhelfí)
+v φίλος: amigo (fílos) | friend (fílos) | amigo (fílos)
+v άγγελος: anjo (ángelos) | angel (ángelos) | ángel (ángelos)
+v ημέρα: dia (iméra) | day (iméra) | día (iméra)
+v δώρο: presente, dom (dhóro) | gift (dhóro) | regalo, don (dhóro)
+v σπίτι: casa (spíti) | house, home (spíti) | casa (spíti)
+v ψωμί: pão (psomí) | bread (psomí) | pan (psomí)
+v εδώ: aqui (edhó) | here (edhó) | aquí (edhó)
+v εκεί: ali, lá (ekí) | there (ekí) | allí (ekí)
+r Artigo plural: {οι} para masculino e feminino, {τα} para neutro. | Plural article: {οι} for masculine and feminine, {τα} for neuter. | Artículo plural: {οι} para masculino y femenino, {τα} para neutro.
+r {-ος} vira {-οι}; {-ας}, {-ης}, {-α} e {-η} viram {-ες}. | {-ος} becomes {-οι}; {-ας}, {-ης}, {-α} and {-η} become {-ες}. | {-ος} pasa a {-οι}; {-ας}, {-ης}, {-α} y {-η} pasan a {-ες}.
+r Neutros: {-ο} vira {-α}, {-ι} vira {-ια}. | Neuters: {-ο} becomes {-α}, {-ι} becomes {-ια}. | Neutros: {-ο} pasa a {-α}, {-ι} pasa a {-ια}.
+n O acento | The accent | El acento :: Em geral a sílaba forte fica onde estava: {φίλος}, {φίλοι} (fíli). Nos neutros em {-ί} o acento passa para o a: {παιδί}, {παιδιά}. | The strong syllable usually stays where it was: {φίλος}, {φίλοι} (fíli). In neuters in {-ί} the accent moves to the a: {παιδί}, {παιδιά}. | La sílaba fuerte suele quedarse donde estaba: {φίλος}, {φίλοι} (fíli). En los neutros en {-ί} el acento pasa a la a: {παιδί}, {παιδιά}.
+x Οι μαθητές είναι εδώ. :: i mathités íne edhó :: Os discípulos estão aqui. | The disciples are here. | Los discípulos están aquí.
+x Τα δώρα είναι εκεί. :: ta dhóra íne ekí :: Os presentes estão ali. | The gifts are there. | Los regalos están allí.
+x μακάριοι οἱ εἰρηνοποιοί [MAT.5.9] :: makárii i irinopií :: Grego antigo, com o mesmo plural em -οι: Bem-aventurados os pacificadores. | Ancient Greek, with the same plural in -οι: Blessed are the peacemakers. | Griego antiguo, con el mismo plural en -οι: Bienaventurados los que hacen la paz.
+t Singular e plural | Singular and plural | Singular y plural
+h Final | Ending | Final || Singular || Plural
+- -ος, -οι || ο άνθρωπος || οι άνθρωποι
+- -ας, -ες || ο πατέρας || οι πατέρες
+- -ης, -ες || ο μαθητής || οι μαθητές
+- -α, -ες || η γυναίκα || οι γυναίκες
+- -η, -ες || η αδελφή || οι αδελφές
+- -ο, -α || το βιβλίο || τα βιβλία
+- -ι, -ια || το παιδί || τα παιδιά
+? Qual é o plural de {η ημέρα}? | What is the plural of {η ημέρα}? | ¿Cuál es el plural de {η ημέρα}? :: οι ημέρες ;; τα ημέρα ;; οι ημέροι :: Feminino em {-α} faz {-ες}, com o artigo {οι}. | A feminine in {-α} makes {-ες}, with the article {οι}. | El femenino en {-α} hace {-ες}, con el artículo {οι}.
+_ Escreva no plural só o nome de {το δώρο}: τα ___ | Write only the noun of {το δώρο} in the plural: τα ___ | Escribe en plural solo el nombre de {το δώρο}: τα ___ :: δώρα :: Neutro em {-ο}. | Neuter in {-ο}. | Neutro en {-ο}. :: Os neutros em {-ο} trocam {-ο} por {-α}. | Neuters in {-ο} change {-ο} to {-α}. | Los neutros en {-ο} cambian {-ο} por {-α}.
+? Na fala, o que mostra que {οι αδελφές} é plural? | In speech, what shows that {οι αδελφές} is plural? | Al hablar, ¿qué muestra que {οι αδελφές} es plural? :: o final do nome | the noun ending | el final del nombre ;; o som do artigo | the sound of the article | el sonido del artículo ;; a sílaba forte | the strong syllable | la sílaba fuerte :: {η} e {οι} soam i, e o acento não muda. Só o final {-ες} se ouve diferente. | {η} and {οι} both sound i, and the stress does not move. Only the ending {-ες} sounds different. | {η} y {οι} suenan i, y el acento no cambia. Solo el final {-ες} suena distinto.
+& Ligue o singular ao plural. | Match the singular with the plural. | Une el singular con el plural. :: ο φίλος = οι φίλοι ;; το σπίτι = τα σπίτια ;; η μητέρα = οι μητέρες ;; το βιβλίο = τα βιβλία :: Cada final do singular tem seu final no plural, e o artigo acompanha. | Each singular ending has its plural ending, and the article follows. | Cada final del singular tiene su final en plural, y el artículo acompaña.
+
+# Ser e ter | To be and to have | Ser y tener
+~ είμαι, είσαι, είναι; έχω, έχεις, έχει
+@ verbo
+% JHN.14.6
+<pt
+São os dois verbos mais usados. O dicionário grego apresenta o verbo na forma de «eu», porque o grego moderno não tem infinitivo como «ser» ou «ter».
+
+## είμαι
+
+{είμαι} (íme) «sou, estou», {είσαι} (íse) «és, estás», {είναι} (íne) «é, está», {είμαστε} (ímaste) «somos», {είστε} (íste) «sois», {είναι} «são».
+
+## έχω
+
+{έχω} (ékho) «tenho», {έχεις} (ékhis), {έχει} (ékhi), {έχουμε} (ékhume), {έχετε} (ékhete), {έχουν} (ékhun).
+
+## O pronome é opcional
+
+O final do verbo já diz quem é. {εγώ} (eghó) «eu», {εσύ} (esí) «tu», {εμείς} (emís) «nós» e {εσείς} (esís) «vós» aparecem para destacar.
+
+## Tratamento respeitoso
+
+Com {εσείς} e o verbo no plural fala-se também a uma só pessoa, com respeito: {Είστε ο δάσκαλος;} (íste o dháskalos) «O senhor é o professor?».
+
+## Negar e perguntar
+
+{δεν} (dhen) «não» vem antes do verbo: {δεν έχω ψωμί} (dhen ékho psomí) «não tenho pão». A pergunta termina em {;}, que é o ponto de interrogação grego.
+>
+<en
+These are the two most used verbs. A Greek dictionary lists a verb in its "I" form, because Modern Greek has no infinitive like "to be" or "to have".
+
+## είμαι
+
+{είμαι} (íme) "I am", {είσαι} (íse) "you are", {είναι} (íne) "he, she, it is", {είμαστε} (ímaste) "we are", {είστε} (íste) "you are" to several people, {είναι} "they are".
+
+## έχω
+
+{έχω} (ékho) "I have", {έχεις} (ékhis), {έχει} (ékhi), {έχουμε} (ékhume), {έχετε} (ékhete), {έχουν} (ékhun).
+
+## The pronoun is optional
+
+The verb ending already says who it is. {εγώ} (eghó) "I", {εσύ} (esí) "you", {εμείς} (emís) "we" and {εσείς} (esís) plural "you" appear for emphasis.
+
+## Polite address
+
+{εσείς} with a plural verb is also used to one person, with respect: {Είστε ο δάσκαλος;} (íste o dháskalos) "Are you the teacher?".
+
+## Denying and asking
+
+{δεν} (dhen) "not" comes before the verb: {δεν έχω ψωμί} (dhen ékho psomí) "I do not have bread". A question ends in {;}, which is the Greek question mark.
+>
+<es
+Son los dos verbos más usados. El diccionario griego presenta el verbo en la forma de «yo», porque el griego moderno no tiene infinitivo como «ser» o «tener».
+
+## είμαι
+
+{είμαι} (íme) «soy, estoy», {είσαι} (íse) «eres, estás», {είναι} (íne) «es, está», {είμαστε} (ímaste) «somos», {είστε} (íste) «sois», {είναι} «son».
+
+## έχω
+
+{έχω} (ékho) «tengo», {έχεις} (ékhis), {έχει} (ékhi), {έχουμε} (ékhume), {έχετε} (ékhete), {έχουν} (ékhun).
+
+## El pronombre es opcional
+
+El final del verbo ya dice quién es. {εγώ} (eghó) «yo», {εσύ} (esí) «tú», {εμείς} (emís) «nosotros» y {εσείς} (esís) «vosotros» aparecen para destacar.
+
+## Trato de respeto
+
+Con {εσείς} y el verbo en plural se habla también a una sola persona, con respeto: {Είστε ο δάσκαλος;} (íste o dháskalos) «¿Es usted el maestro?».
+
+## Negar y preguntar
+
+{δεν} (dhen) «no» va delante del verbo: {δεν έχω ψωμί} (dhen ékho psomí) «no tengo pan». La pregunta termina en {;}, que es el signo de interrogación griego.
+>
+v είμαι: ser, estar (íme) | to be (íme) | ser, estar (íme)
+v έχω: ter (ékho) | to have (ékho) | tener (ékho)
+v εγώ: eu (eghó) | I (eghó) | yo (eghó)
+v εσύ: tu, você (esí) | you, one person (esí) | tú (esí)
+v εμείς: nós (emís) | we (emís) | nosotros (emís)
+v εσείς: vós, vocês (esís) | you, several people (esís) | vosotros, ustedes (esís)
+v δεν: não (dhen) | not (dhen) | no (dhen)
+v δάσκαλος: professor, mestre (dháskalos) | teacher (dháskalos) | maestro (dháskalos)
+v αλήθεια: verdade (alíthya) | truth (alíthya) | verdad (alíthya)
+v ελπίδα: esperança (elpídha) | hope (elpídha) | esperanza (elpídha)
+r {είμαι}: είμαι, είσαι, είναι, είμαστε, είστε, είναι. | {είμαι}: είμαι, είσαι, είναι, είμαστε, είστε, είναι. | {είμαι}: είμαι, είσαι, είναι, είμαστε, είστε, είναι.
+r {έχω}: έχω, έχεις, έχει, έχουμε, έχετε, έχουν. | {έχω}: έχω, έχεις, έχει, έχουμε, έχετε, έχουν. | {έχω}: έχω, έχεις, έχει, έχουμε, έχετε, έχουν.
+r {δεν} fica logo antes do verbo. | {δεν} stands right before the verb. | {δεν} va justo delante del verbo.
+n Duas formas vivas | Two living forms | Dos formas vivas :: Para «vós sois» você ouvirá {είστε} e também {είσαστε} (ísaste). Para «eles têm», {έχουν} e, na conversa, {έχουνε} (ékhune). O sentido é o mesmo. | For plural "you are" you will hear {είστε} and also {είσαστε} (ísaste). For "they have", {έχουν} and, in conversation, {έχουνε} (ékhune). The meaning is the same. | Para «sois» oirás {είστε} y también {είσαστε} (ísaste). Para «tienen», {έχουν} y, en la conversación, {έχουνε} (ékhune). El sentido es el mismo.
+x ἐγώ εἰμι ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή [JHN.14.6] :: eghó imi i odhós ke i alíthia ke i zoí :: Grego antigo: Eu sou o caminho, a verdade e a vida. Hoje εἰμι se diz είμαι. | Ancient Greek: I am the way, the truth and the life. Today εἰμι is είμαι. | Griego antiguo: Yo soy el camino, la verdad y la vida. Hoy εἰμι se dice είμαι.
+x Εμείς έχουμε ελπίδα. :: emís ékhume elpídha :: Nós temos esperança. | We have hope. | Nosotros tenemos esperanza.
+x Δεν είσαι ο Πέτρος; :: dhen íse o pétros :: Não és Pedro? | Are you not Peter? | ¿No eres Pedro?
+t είμαι e έχω no presente | είμαι and έχω in the present | είμαι y έχω en presente
+h Pessoa | Person | Persona || είμαι || έχω
+- εγώ || είμαι || έχω
+- εσύ || είσαι || έχεις
+- ele, ela | he, she | él, ella || είναι || έχει
+- εμείς || είμαστε || έχουμε
+- εσείς || είστε || έχετε
+- eles, elas | they | ellos, ellas || είναι || έχουν
+? «Nós somos discípulos» é: | "We are disciples" is: | «Somos discípulos» es: :: Είμαστε μαθητές. ;; Είστε μαθητές. ;; Είναι μαθητές. :: {είμαστε} é «nós»; {είστε} é «vós», e {είναι} é «ele» ou «eles». | {είμαστε} is "we"; {είστε} is plural "you", and {είναι} is "he" or "they". | {είμαστε} es «nosotros»; {είστε} es «vosotros», y {είναι} es «él» o «ellos».
+_ Complete com {έχω}: «Εσύ ___ ψωμί» («tu tens pão»). | Fill in with {έχω}: "Εσύ ___ ψωμί" ("you have bread"). | Completa con {έχω}: «Εσύ ___ ψωμί» («tú tienes pan»). :: έχεις :: Final de «tu». | Ending for "you", one person. | Final de «tú». :: A pessoa «tu» termina em {-εις}. | The "you" form for one person ends in {-εις}. | La persona «tú» termina en {-εις}.
+? O que indica o sinal {;} no fim da frase grega? | What does the sign {;} show at the end of a Greek sentence? | ¿Qué indica el signo {;} al final de la frase griega? :: uma pergunta | a question | una pregunta ;; uma pausa | a pause | una pausa ;; uma ordem | a command | una orden :: O ponto de interrogação grego tem a forma do nosso ponto e vírgula. | The Greek question mark looks like our semicolon. | El signo de interrogación griego tiene la forma de nuestro punto y coma.
+& Ligue o verbo à pessoa. | Match the verb with the person. | Une el verbo con la persona. :: είμαι = εγώ ;; είσαι = εσύ ;; έχουμε = εμείς ;; έχετε = εσείς :: O final do verbo mostra a pessoa, e por isso o pronome pode faltar. | The verb ending shows the person, so the pronoun can be left out. | El final del verbo muestra la persona, y por eso el pronombre puede faltar.
+
+# O presente em -ω | The present in -ω | El presente en -ω
+~ γράφω, διαβάζω, πιστεύω
+@ verbo
+% JHN.9.25, MRK.4.37
+<pt
+Quem sabe {έχω} já sabe o presente de centenas de verbos. Tira-se o {-ω} e põe-se o final da pessoa.
+
+## Os finais
+
+{γράφω} (ghráfo) «escrevo», {γράφεις} (ghráfis), {γράφει} (ghráfi), {γράφουμε} (ghráfume), {γράφετε} (ghráfete), {γράφουν} (ghráfun). O acento fica na mesma sílaba em todas as pessoas.
+
+## Escrevo, estou escrevendo
+
+O presente grego cobre as duas ideias: {διαβάζω} (dhyavázo) é «leio» e também «estou lendo». O contexto resolve.
+
+## Verbos para guardar
+
+{πιστεύω} (pistévo) «creio», {βλέπω} (vlépo) «vejo», {θέλω} (thélo) «quero», {ξέρω} (kséro) «sei, conheço», {μένω} (méno) «moro, fico», {κάνω} (káno) «faço».
+
+## Eles escrevem
+
+Para «eles», a conversa aceita {γράφουν} e {γράφουνε} (ghráfune).
+
+## Na frase
+
+{Ο μαθητής γράφει} «o discípulo escreve». {Οι μαθητές γράφουν} «os discípulos escrevem». Com neutro plural o verbo também vai para o plural: {τα παιδιά διαβάζουν} (ta pedhyá dhyavázun) «as crianças leem».
+>
+<en
+If you know {έχω}, you already know the present of hundreds of verbs. Take off {-ω} and add the ending of the person.
+
+## The endings
+
+{γράφω} (ghráfo) "I write", {γράφεις} (ghráfis), {γράφει} (ghráfi), {γράφουμε} (ghráfume), {γράφετε} (ghráfete), {γράφουν} (ghráfun). The accent stays on the same syllable in every person.
+
+## I write, I am writing
+
+The Greek present covers both ideas: {διαβάζω} (dhyavázo) is "I read" and also "I am reading". The context decides.
+
+## Verbs to remember
+
+{πιστεύω} (pistévo) "I believe", {βλέπω} (vlépo) "I see", {θέλω} (thélo) "I want", {ξέρω} (kséro) "I know", {μένω} (méno) "I live, I stay", {κάνω} (káno) "I do, I make".
+
+## They write
+
+For "they", conversation accepts {γράφουν} and {γράφουνε} (ghráfune).
+
+## In a sentence
+
+{Ο μαθητής γράφει} "the disciple writes". {Οι μαθητές γράφουν} "the disciples write". A neuter plural also takes a plural verb: {τα παιδιά διαβάζουν} (ta pedhyá dhyavázun) "the children read".
+>
+<es
+Quien sabe {έχω} ya sabe el presente de cientos de verbos. Se quita {-ω} y se pone el final de la persona.
+
+## Los finales
+
+{γράφω} (ghráfo) «escribo», {γράφεις} (ghráfis), {γράφει} (ghráfi), {γράφουμε} (ghráfume), {γράφετε} (ghráfete), {γράφουν} (ghráfun). El acento queda en la misma sílaba en todas las personas.
+
+## Escribo, estoy escribiendo
+
+El presente griego cubre las dos ideas: {διαβάζω} (dhyavázo) es «leo» y también «estoy leyendo». El contexto resuelve.
+
+## Verbos para recordar
+
+{πιστεύω} (pistévo) «creo», {βλέπω} (vlépo) «veo», {θέλω} (thélo) «quiero», {ξέρω} (kséro) «sé, conozco», {μένω} (méno) «vivo en un lugar, me quedo», {κάνω} (káno) «hago».
+
+## Ellos escriben
+
+Para «ellos», la conversación acepta {γράφουν} y {γράφουνε} (ghráfune).
+
+## En la frase
+
+{Ο μαθητής γράφει} «el discípulo escribe». {Οι μαθητές γράφουν} «los discípulos escriben». Con neutro plural el verbo también va en plural: {τα παιδιά διαβάζουν} (ta pedhyá dhyavázun) «los niños leen».
+>
+v γράφω: escrever (ghráfo) | to write (ghráfo) | escribir (ghráfo)
+v διαβάζω: ler (dhyavázo) | to read (dhyavázo) | leer (dhyavázo)
+v πιστεύω: crer (pistévo) | to believe (pistévo) | creer (pistévo)
+v βλέπω: ver (vlépo) | to see (vlépo) | ver (vlépo)
+v θέλω: querer (thélo) | to want (thélo) | querer (thélo)
+v ξέρω: saber, conhecer (kséro) | to know (kséro) | saber, conocer (kséro)
+v μένω: morar, ficar (méno) | to live, to stay (méno) | vivir, quedarse (méno)
+v κάνω: fazer (káno) | to do, to make (káno) | hacer (káno)
+v τώρα: agora (tóra) | now (tóra) | ahora (tóra)
+v σήμερα: hoje (símera) | today (símera) | hoy (símera)
+r Finais do presente: {-ω}, {-εις}, {-ει}, {-ουμε}, {-ετε}, {-ουν}. | Present endings: {-ω}, {-εις}, {-ει}, {-ουμε}, {-ετε}, {-ουν}. | Finales del presente: {-ω}, {-εις}, {-ει}, {-ουμε}, {-ετε}, {-ουν}.
+r O mesmo presente vale para «escrevo» e «estou escrevendo». | The same present serves for "I write" and "I am writing". | El mismo presente vale para «escribo» y «estoy escribiendo».
+r Sujeito neutro plural, verbo no plural: {τα παιδιά γράφουν}. | Neuter plural subject, plural verb: {τα παιδιά γράφουν}. | Sujeto neutro plural, verbo en plural: {τα παιδιά γράφουν}.
+n Diferente do grego antigo | Different from ancient Greek | Distinto del griego antiguo :: Em Marcos 4:37 «as ondas», neutro plural, vem com verbo no singular: {τὰ κύματα ἐπέβαλλεν}. Era um costume antigo. No grego de hoje o verbo fica no plural. | In Mark 4:37 "the waves", a neuter plural, has a singular verb: {τὰ κύματα ἐπέβαλλεν}. That was an ancient habit. In today's Greek the verb is plural. | En Marcos 4:37 «las olas», neutro plural, va con verbo en singular: {τὰ κύματα ἐπέβαλλεν}. Era una costumbre antigua. En el griego de hoy el verbo va en plural.
+x Τώρα βλέπω. :: tóra vlépo :: Agora vejo. | Now I see. | Ahora veo.
+x τυφλὸς ὢν ἄρτι βλέπω [JHN.9.25] :: tiflós on árti vlépo :: Grego antigo, com o mesmo verbo βλέπω: Eu era cego e agora vejo. | Ancient Greek, with the same verb βλέπω: I was blind and now I see. | Griego antiguo, con el mismo verbo βλέπω: Yo era ciego y ahora veo.
+x Δεν ξέρω, αλλά πιστεύω. :: dhen kséro, alá pistévo :: Não sei, mas creio. | I do not know, but I believe. | No sé, pero creo.
+t Presente em -ω | Present in -ω | Presente en -ω
+h Pessoa | Person | Persona || γράφω || πιστεύω || θέλω
+- εγώ || γράφω || πιστεύω || θέλω
+- εσύ || γράφεις || πιστεύεις || θέλεις
+- ele, ela | he, she | él, ella || γράφει || πιστεύει || θέλει
+- εμείς || γράφουμε || πιστεύουμε || θέλουμε
+- εσείς || γράφετε || πιστεύετε || θέλετε
+- eles, elas | they | ellos, ellas || γράφουν || πιστεύουν || θέλουν
+? «Nós cremos» é: | "We believe" is: | «Creemos» es: :: πιστεύουμε ;; πιστεύετε ;; πιστεύουν :: {-ουμε} é o final de «nós». | {-ουμε} is the "we" ending. | {-ουμε} es el final de «nosotros».
+_ Complete com {διαβάζω}: «Τα παιδιά ___ το βιβλίο» («as crianças leem o livro»). | Fill in with {διαβάζω}: "Τα παιδιά ___ το βιβλίο" ("the children read the book", present). | Completa con {διαβάζω}: «Τα παιδιά ___ το βιβλίο» («los niños leen el libro»). :: διαβάζουν ;; διαβάζουνε :: O sujeito é plural. | The subject is plural. | El sujeto es plural. :: Sujeito neutro plural pede «eles»: {-ουν}. | A neuter plural subject takes the "they" form: {-ουν}. | El sujeto neutro plural pide «ellos»: {-ουν}.
+? {Η Μαρία γράφει} pode significar: | {Η Μαρία γράφει} can mean: | {Η Μαρία γράφει} puede significar: :: Maria está escrevendo | Mary is writing | María está escribiendo ;; Maria escreveu | Mary wrote | María escribió ;; Maria não escreve | Mary does not write | María no escribe :: O presente grego vale para a ação de costume e para a que acontece agora. | The Greek present covers both a habit and what is happening now. | El presente griego vale para la costumbre y para lo que ocurre ahora.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: βλέπω = vejo | I see | veo ;; ξέρω = sei | I know | sé ;; μένω = moro | I live | vivo ;; κάνω = faço | I do | hago :: São formas de «eu», as mesmas que aparecem no dicionário. | These are "I" forms, the same ones found in the dictionary. | Son formas de «yo», las mismas que aparecen en el diccionario.
+
+# Verbos em -άω e -ώ e verbos curtos | Verbs in -άω and -ώ, and short verbs | Verbos en -άω y -ώ y verbos cortos
+~ αγαπάω, μπορώ, λέω
+@ verbo
+% JHN.21.15
+<pt
+Nem todos os verbos seguem {γράφω}. Quando a força cai no final, os finais mudam um pouco.
+
+## Tipo αγαπάω
+
+{αγαπάω} (aghapáo) «amo», {αγαπάς} (aghapás), {αγαπάει} (aghapái), {αγαπάμε} (aghapáme), {αγαπάτε} (aghapáte), {αγαπούν} (aghapún). Há formas mais curtas, comuns também: {αγαπώ} (aghapó) para «eu» e {αγαπά} (aghapá) para «ele». Assim vai {μιλάω} (miláo) «falo».
+
+## Tipo μπορώ
+
+{μπορώ} (boró) «posso», {μπορείς} (borís), {μπορεί} (borí), {μπορούμε} (borúme), {μπορείτε} (boríte), {μπορούν} (borún). Assim vai {ζω} (zo) «vivo»: {ζεις}, {ζει}, {ζούμε}, {ζείτε}, {ζουν}.
+
+## Verbos curtos
+
+Quatro verbos muito usados encurtam vários finais: {λέω} (léo) «digo», {πάω} (páo) «vou», {τρώω} (tróo) «como», {ακούω} (akúo) «ouço». «Tu dizes» é {λες} (les), «nós dizemos» é {λέμε} (léme), «eles dizem» é {λένε} (léne). «Vamos» é {πάμε} (páme), que também serve de convite.
+>
+<en
+Not every verb follows {γράφω}. When the stress falls on the ending, the endings change a little.
+
+## The αγαπάω type
+
+{αγαπάω} (aghapáo) "I love", {αγαπάς} (aghapás), {αγαπάει} (aghapái), {αγαπάμε} (aghapáme), {αγαπάτε} (aghapáte), {αγαπούν} (aghapún). There are shorter forms, also common: {αγαπώ} (aghapó) for "I" and {αγαπά} (aghapá) for "he". {μιλάω} (miláo) "I speak" goes the same way.
+
+## The μπορώ type
+
+{μπορώ} (boró) "I can", {μπορείς} (borís), {μπορεί} (borí), {μπορούμε} (borúme), {μπορείτε} (boríte), {μπορούν} (borún). {ζω} (zo) "I live" goes the same way: {ζεις}, {ζει}, {ζούμε}, {ζείτε}, {ζουν}.
+
+## Short verbs
+
+Four very common verbs shorten several endings: {λέω} (léo) "I say", {πάω} (páo) "I go", {τρώω} (tróo) "I eat", {ακούω} (akúo) "I hear". "You say" is {λες} (les), "we say" is {λέμε} (léme), "they say" is {λένε} (léne). "We go" is {πάμε} (páme), which also serves as an invitation: "let's go".
+>
+<es
+No todos los verbos siguen a {γράφω}. Cuando la fuerza cae en el final, los finales cambian un poco.
+
+## Tipo αγαπάω
+
+{αγαπάω} (aghapáo) «amo», {αγαπάς} (aghapás), {αγαπάει} (aghapái), {αγαπάμε} (aghapáme), {αγαπάτε} (aghapáte), {αγαπούν} (aghapún). Hay formas más cortas, también comunes: {αγαπώ} (aghapó) para «yo» y {αγαπά} (aghapá) para «él». Así va {μιλάω} (miláo) «hablo».
+
+## Tipo μπορώ
+
+{μπορώ} (boró) «puedo», {μπορείς} (borís), {μπορεί} (borí), {μπορούμε} (borúme), {μπορείτε} (boríte), {μπορούν} (borún). Así va {ζω} (zo) «vivo»: {ζεις}, {ζει}, {ζούμε}, {ζείτε}, {ζουν}.
+
+## Verbos cortos
+
+Cuatro verbos muy usados acortan varios finales: {λέω} (léo) «digo», {πάω} (páo) «voy», {τρώω} (tróo) «como», {ακούω} (akúo) «oigo». «Dices» es {λες} (les), «decimos» es {λέμε} (léme), «dicen» es {λένε} (léne). «Vamos» es {πάμε} (páme), que también sirve de invitación.
+>
+v αγαπάω: amar (aghapáo) | to love (aghapáo) | amar (aghapáo)
+v μιλάω: falar (miláo) | to speak (miláo) | hablar (miláo)
+v ρωτάω: perguntar (rotáo) | to ask (rotáo) | preguntar (rotáo)
+v μπορώ: poder (boró) | to be able, can (boró) | poder (boró)
+v ζω: viver (zo) | to live (zo) | vivir (zo)
+v λέω: dizer (léo) | to say (léo) | decir (léo)
+v πάω: ir (páo) | to go (páo) | ir (páo)
+v τρώω: comer (tróo) | to eat (tróo) | comer (tróo)
+v ακούω: ouvir (akúo) | to hear (akúo) | oír (akúo)
+v ναι: sim (ne) | yes (ne) | sí (ne)
+r Tipo {αγαπάω}: {-άω}, {-άς}, {-άει}, {-άμε}, {-άτε}, {-ούν}. | {αγαπάω} type: {-άω}, {-άς}, {-άει}, {-άμε}, {-άτε}, {-ούν}. | Tipo {αγαπάω}: {-άω}, {-άς}, {-άει}, {-άμε}, {-άτε}, {-ούν}.
+r Tipo {μπορώ}: {-ώ}, {-είς}, {-εί}, {-ούμε}, {-είτε}, {-ούν}. | {μπορώ} type: {-ώ}, {-είς}, {-εί}, {-ούμε}, {-είτε}, {-ούν}. | Tipo {μπορώ}: {-ώ}, {-είς}, {-εί}, {-ούμε}, {-είτε}, {-ούν}.
+r Verbos curtos: {λέω}, {λες}, {λέει}, {λέμε}, {λέτε}, {λένε}. | Short verbs: {λέω}, {λες}, {λέει}, {λέμε}, {λέτε}, {λένε}. | Verbos cortos: {λέω}, {λες}, {λέει}, {λέμε}, {λέτε}, {λένε}.
+n Sim que parece não | A yes that sounds like no | Un sí que parece no :: {ναι} (ne) é «sim», embora o som lembre uma negação em outras línguas. «Não», como resposta, é {όχι} (ókhi). | {ναι} (ne) is "yes", although the sound recalls a negative in other languages. "No", as an answer, is {όχι} (ókhi). | {ναι} (ne) es «sí», aunque el sonido recuerde una negación en otras lenguas. «No», como respuesta, es {όχι} (ókhi).
+x Ο Θεός αγαπάει τα παιδιά. :: o theós aghapái ta pedhyá :: Deus ama as crianças. | God loves the children. | Dios ama a los niños.
+x Τι λέει το βιβλίο; :: ti léi to vivlío :: O que diz o livro? | What does the book say? | ¿Qué dice el libro?
+x Σίμων Ἰωάννου, ἀγαπᾷς με [JHN.21.15] :: símon ioánu, aghapás me :: Grego antigo: Simão, filho de João, amas-me? Hoje o «me» vem antes: με αγαπάς; | Ancient Greek: Simon, son of John, do you love me? Today "me" comes first: με αγαπάς; | Griego antiguo: Simón, hijo de Juan, ¿me amas? Hoy el «me» va delante: με αγαπάς;
+t Quatro modelos | Four models | Cuatro modelos
+h Pessoa | Person | Persona || αγαπάω || μπορώ || πάω || τρώω
+- εγώ || αγαπάω || μπορώ || πάω || τρώω
+- εσύ || αγαπάς || μπορείς || πας || τρως
+- ele, ela | he, she | él, ella || αγαπάει || μπορεί || πάει || τρώει
+- εμείς || αγαπάμε || μπορούμε || πάμε || τρώμε
+- εσείς || αγαπάτε || μπορείτε || πάτε || τρώτε
+- eles, elas | they | ellos, ellas || αγαπούν || μπορούν || πάνε || τρώνε
+? «Tu podes» é: | "You can", to one friend, is: | «Tú puedes» es: :: μπορείς ;; μπορεί ;; μπορείτε :: {-είς} é o final de «tu» nos verbos como {μπορώ}. | {-είς} is the ending for one "you" in verbs like {μπορώ}. | {-είς} es el final de «tú» en los verbos como {μπορώ}.
+_ Complete com {μιλάω}: «Εμείς ___ τώρα» («nós falamos agora»). | Fill in with {μιλάω}: "Εμείς ___ τώρα" ("we are speaking now"). | Completa con {μιλάω}: «Εμείς ___ τώρα» («nosotros hablamos ahora»). :: μιλάμε ;; μιλούμε :: Segue {αγαπάω}. | It follows {αγαπάω}. | Sigue a {αγαπάω}. :: Nos verbos em {-άω}, «nós» termina em {-άμε}. | In verbs in {-άω}, "we" ends in {-άμε}. | En los verbos en {-άω}, «nosotros» termina en {-άμε}.
+? {Τι λένε;} quer dizer: | {Τι λένε;} means: | {Τι λένε;} quiere decir: :: O que dizem? | What do they say? | ¿Qué dicen? ;; O que dizes? | What do you say? | ¿Qué dices? ;; O que dizemos? | What do we say? | ¿Qué decimos? :: {λένε} é «eles dizem»; «tu dizes» é {λες} e «nós dizemos» é {λέμε}. | {λένε} is "they say"; "you say" is {λες} and "we say" is {λέμε}. | {λένε} es «dicen»; «dices» es {λες} y «decimos» es {λέμε}.
+& Ligue a forma à pessoa. | Match the form with the person. | Une la forma con la persona. :: τρώω = εγώ ;; πας = εσύ ;; ζούμε = εμείς ;; μπορείτε = εσείς :: Mesmo nos verbos curtos a consoante final ajuda: s para «tu», m para «nós», t para «vós». | Even in short verbs the consonant of the ending helps: s for one "you", m for "we", t for plural "you". | También en los verbos cortos ayuda la consonante del final: s para «tú», m para «nosotros», t para «vosotros».
+
+# O objeto: o acusativo | The object: the accusative | El objeto: el acusativo
+~ βλέπω τον κόσμο
+@ nome
+% JHN.3.16
+<pt
+O nome grego muda de forma conforme o papel na frase. Cada forma se chama caso. Até aqui usamos o nominativo, o caso de quem faz a ação. Quem recebe a ação vai para o acusativo.
+
+## O artigo
+
+{ο} vira {τον} (ton), {η} vira {την} (tin), {το} não muda. No plural: {τους} (tus), {τις} (tis), {τα}.
+
+## O nome masculino
+
+No singular ele perde o {-ς}: {ο κόσμος}, {τον κόσμο} (ton kózmo) «o mundo»; {ο πατέρας}, {τον πατέρα} (ton patéra). No plural, {-οι} vira {-ους}: {τους φίλους} (tus fílus) «os amigos».
+
+## Feminino e neutro
+
+O nome não muda; no feminino só o artigo avisa: {βλέπω τη μητέρα} (vlépo ti mitéra) «vejo a mãe», {βλέπω τις μητέρες}.
+
+## Quem ama quem
+
+{Ο Πέτρος αγαπάει τον Παύλο} (o pétros aghapái ton pávlo) «Pedro ama Paulo». Os finais mostram os papéis, mesmo que a ordem mude.
+
+## Depois de preposição
+
+As preposições comuns pedem acusativo. {σε} (se) «em, a» se junta ao artigo: {στον κόσμο} (ston kózmo) «no mundo», {στο σπίτι} (sto spíti) «em casa».
+>
+<en
+A Greek noun changes its form according to its role in the sentence. Each form is called a case. So far we have used the nominative, the case of the one who acts. The one that receives the action goes into the accusative.
+
+## The article
+
+{ο} becomes {τον} (ton), {η} becomes {την} (tin), {το} does not change. In the plural: {τους} (tus), {τις} (tis), {τα}.
+
+## Masculine nouns
+
+In the singular they lose {-ς}: {ο κόσμος}, {τον κόσμο} (ton kózmo) "the world"; {ο πατέρας}, {τον πατέρα} (ton patéra). In the plural, {-οι} becomes {-ους}: {τους φίλους} (tus fílus) "the friends".
+
+## Feminine and neuter
+
+The noun does not change; in the feminine only the article tells you: {βλέπω τη μητέρα} (vlépo ti mitéra) "I see the mother", {βλέπω τις μητέρες}.
+
+## Who loves whom
+
+{Ο Πέτρος αγαπάει τον Παύλο} (o pétros aghapái ton pávlo) "Peter loves Paul". The endings show the roles, even if the order changes.
+
+## After a preposition
+
+The common prepositions take the accusative. {σε} (se) "in, at, to" joins the article: {στον κόσμο} (ston kózmo) "in the world", {στο σπίτι} (sto spíti) "at home".
+>
+<es
+El nombre griego cambia de forma según su papel en la frase. Cada forma se llama caso. Hasta aquí usamos el nominativo, el caso de quien hace la acción. Quien recibe la acción va en acusativo.
+
+## El artículo
+
+{ο} pasa a {τον} (ton), {η} pasa a {την} (tin), {το} no cambia. En plural: {τους} (tus), {τις} (tis), {τα}.
+
+## El nombre masculino
+
+En singular pierde la {-ς}: {ο κόσμος}, {τον κόσμο} (ton kózmo) «el mundo»; {ο πατέρας}, {τον πατέρα} (ton patéra). En plural, {-οι} pasa a {-ους}: {τους φίλους} (tus fílus) «a los amigos».
+
+## Femenino y neutro
+
+El nombre no cambia; en el femenino solo avisa el artículo: {βλέπω τη μητέρα} (vlépo ti mitéra) «veo a la madre», {βλέπω τις μητέρες}.
+
+## Quién ama a quién
+
+{Ο Πέτρος αγαπάει τον Παύλο} (o pétros aghapái ton pávlo) «Pedro ama a Pablo». Los finales muestran los papeles, aunque cambie el orden.
+
+## Después de preposición
+
+Las preposiciones comunes piden acusativo. {σε} (se) «en, a» se une al artículo: {στον κόσμο} (ston kózmo) «en el mundo», {στο σπίτι} (sto spíti) «en casa».
+>
+v κόσμος: mundo (kózmos) | world (kózmos) | mundo (kózmos)
+v γιος: filho (yos) | son (yos) | hijo (yos)
+v κόρη: filha (kóri) | daughter (kóri) | hija (kóri)
+v νερό: água (neró) | water (neró) | agua (neró)
+v εκκλησία: igreja (eklisía) | church (eklisía) | iglesia (eklisía)
+v καρδιά: coração (kardhyá) | heart (kardhyá) | corazón (kardhyá)
+v σε: em, a (se) | in, at, to (se) | en, a (se)
+v δίνω: dar (dhíno) | to give (dhíno) | dar (dhíno)
+v βρίσκω: encontrar (vrísko) | to find (vrísko) | encontrar (vrísko)
+v ψάχνω: procurar (psákhno) | to look for (psákhno) | buscar (psákhno)
+r Artigos do acusativo: {τον}, {την}, {το}; {τους}, {τις}, {τα}. | Accusative articles: {τον}, {την}, {το}; {τους}, {τις}, {τα}. | Artículos del acusativo: {τον}, {την}, {το}; {τους}, {τις}, {τα}.
+r Masculino singular perde o {-ς}: {ο φίλος}, {τον φίλο}. | A masculine singular loses {-ς}: {ο φίλος}, {τον φίλο}. | El masculino singular pierde la {-ς}: {ο φίλος}, {τον φίλο}.
+r {σε} se junta ao artigo: {στον}, {στην}, {στο}, {στους}, {στις}, {στα}. | {σε} joins the article: {στον}, {στην}, {στο}, {στους}, {στις}, {στα}. | {σε} se une al artículo: {στον}, {στην}, {στο}, {στους}, {στις}, {στα}.
+n O ν que vai e vem | The ν that comes and goes | La ν que va y viene :: {την} perde o {ν} antes de muitas consoantes: {τη μητέρα}, {τη ζωή}. Ele fica antes de vogal e de {κ}, {π}, {τ}, {ξ}, {ψ}: {την αγάπη}, {την καρδιά}. Em {τον} a escrita atual costuma manter o {ν}. | {την} loses its {ν} before many consonants: {τη μητέρα}, {τη ζωή}. It stays before a vowel and before {κ}, {π}, {τ}, {ξ}, {ψ}: {την αγάπη}, {την καρδιά}. In {τον} current spelling usually keeps the {ν}. | {την} pierde la {ν} ante muchas consonantes: {τη μητέρα}, {τη ζωή}. Se queda ante vocal y ante {κ}, {π}, {τ}, {ξ}, {ψ}: {την αγάπη}, {την καρδιά}. En {τον} la escritura actual suele mantener la {ν}.
+x Ο Θεός αγαπάει τον κόσμο. :: o theós aghapái ton kózmo :: Deus ama o mundo. | God loves the world. | Dios ama al mundo.
+x ἠγάπησεν ὁ θεὸς τὸν κόσμον [JHN.3.16] :: ighápisen o theós ton kózmon :: Grego antigo, com ν no fim do nome: Deus amou o mundo. | Ancient Greek, with ν at the end of the noun: God loved the world. | Griego antiguo, con ν al final del nombre: Dios amó al mundo.
+x Η γυναίκα βρίσκει τους μαθητές στο σπίτι. :: i yinéka vríski tus mathités sto spíti :: A mulher encontra os discípulos em casa. | The woman finds the disciples at home. | La mujer encuentra a los discípulos en casa.
+t Quem age e quem recebe | Who acts and who receives | Quién actúa y quién recibe
+h Nome | Noun | Nombre || Nominativo | Nominative | Nominativo || Acusativo | Accusative | Acusativo
+- amigo | friend | amigo || ο φίλος || τον φίλο
+- pai | father | padre || ο πατέρας || τον πατέρα
+- irmã | sister | hermana || η αδελφή || την αδελφή
+- livro | book | libro || το βιβλίο || το βιβλίο
+- amigos | friends | amigos || οι φίλοι || τους φίλους
+- pais | fathers | padres || οι πατέρες || τους πατέρες
+- irmãs | sisters | hermanas || οι αδελφές || τις αδελφές
+? «Vejo o irmão» é: | "I see the brother" is: | «Veo al hermano» es: :: Βλέπω τον αδελφό. ;; Βλέπω ο αδελφός. ;; Βλέπω τον αδελφός. :: Quem é visto vai para o acusativo: {ο} vira {τον} e o {-ς} cai. | The one who is seen goes into the accusative: {ο} becomes {τον} and {-ς} drops. | Quien es visto va en acusativo: {ο} pasa a {τον} y la {-ς} cae.
+_ Junte {σε} + {τον}: «___ ουρανό» («no céu»). | Join {σε} + {τον}: "___ ουρανό" ("in heaven"). | Une {σε} + {τον}: «___ ουρανό» («en el cielo»). :: στον :: Uma palavra só, de quatro letras. | A single word of four letters. | Una sola palabra de cuatro letras. :: {σε} perde o {ε} e se cola ao artigo. | {σε} loses its {ε} and attaches to the article. | {σε} pierde la {ε} y se une al artículo.
+? Em {Τον Πέτρο αγαπάει ο Παύλος}, quem ama? | In {Τον Πέτρο αγαπάει ο Παύλος}, who loves? | En {Τον Πέτρο αγαπάει ο Παύλος}, ¿quién ama? :: Paulo | Paul | Pablo ;; Pedro | Peter | Pedro ;; os dois | both | los dos :: {ο Παύλος} está no nominativo, e {τον Πέτρο} no acusativo. A ordem não muda os papéis. | {ο Παύλος} is nominative and {τον Πέτρο} accusative. The order does not change the roles. | {ο Παύλος} está en nominativo y {τον Πέτρο} en acusativo. El orden no cambia los papeles.
+& Ligue o nominativo ao acusativo. | Match the nominative with the accusative. | Une el nominativo con el acusativo. :: ο γιος = τον γιο ;; οι φίλοι = τους φίλους ;; η κόρη = την κόρη ;; οι μητέρες = τις μητέρες :: O artigo muda em todos estes, e o nome masculino muda também. | The article changes in all of these, and the masculine noun changes too. | El artículo cambia en todos estos, y el nombre masculino cambia también.
+
+# Meu, teu, seu | My, your, his, her | Mi, tu, su
+~ ο πατέρας μου, το όνομά σου
+@ nome
+% JHN.20.28
+<pt
+Para dizer «meu», o grego põe uma palavrinha depois do nome e mantém o artigo: {ο πατέρας μου} (o patéras mu), ao pé da letra «o pai de mim».
+
+## As formas
+
+{μου} (mu) «meu», {σου} (su) «teu», {του} (tu) «dele», {της} (tis) «dela», {μας} (mas) «nosso», {σας} (sas) «vosso, de vocês», {τους} (tus) «deles, delas».
+
+Elas não mudam com o gênero nem com o número da coisa: {το βιβλίο μου} «meu livro», {τα βιβλία μου} «meus livros».
+
+## Dele ou dela
+
+O grego distingue o que «seu» deixa em dúvida: {η μητέρα του} (i mitéra tu) «a mãe dele», {η μητέρα της} (i mitéra tis) «a mãe dela».
+
+## Um segundo acento
+
+Essas palavrinhas não têm força própria e se apoiam no nome. Se o nome tem o acento na antepenúltima sílaba, ganha outro na última: {το όνομα}, {το όνομά μου} (to ónomá mu); {ο δάσκαλος}, {ο δάσκαλός μας} (o dháskalós mas).
+
+## Com destaque
+
+«É meu» se diz com {δικός} (dhikós): {Το βιβλίο είναι δικό μου} (to vivlío íne dhikó mu) «o livro é meu».
+>
+<en
+For "my", Greek puts a small word after the noun and keeps the article: {ο πατέρας μου} (o patéras mu), literally "the father of me".
+
+## The forms
+
+{μου} (mu) "my", {σου} (su) "your", one person, {του} (tu) "his, its", {της} (tis) "her", {μας} (mas) "our", {σας} (sas) "your", several people, {τους} (tus) "their".
+
+They do not change with the thing owned: {το βιβλίο μου} "my book", {τα βιβλία μου} "my books".
+
+## His or her
+
+As in English, the owner decides: {η μητέρα του} (i mitéra tu) "his mother", {η μητέρα της} (i mitéra tis) "her mother".
+
+## A second accent
+
+These small words have no stress of their own and lean on the noun. If the noun is stressed on the third syllable from the end, it gains another accent on the last: {το όνομα}, {το όνομά μου} (to ónomá mu); {ο δάσκαλος}, {ο δάσκαλός μας} (o dháskalós mas).
+
+## With emphasis
+
+"It is mine" uses {δικός} (dhikós): {Το βιβλίο είναι δικό μου} (to vivlío íne dhikó mu) "the book is mine".
+>
+<es
+Para decir «mi», el griego pone una palabrita después del nombre y mantiene el artículo: {ο πατέρας μου} (o patéras mu), literalmente «el padre de mí».
+
+## Las formas
+
+{μου} (mu) «mi», {σου} (su) «tu», {του} (tu) «su, de él», {της} (tis) «su, de ella», {μας} (mas) «nuestro», {σας} (sas) «vuestro», {τους} (tus) «su, de ellos».
+
+No cambian con el género ni con el número de la cosa: {το βιβλίο μου} «mi libro», {τα βιβλία μου} «mis libros».
+
+## De él o de ella
+
+El griego distingue lo que «su» deja en duda: {η μητέρα του} (i mitéra tu) «la madre de él», {η μητέρα της} (i mitéra tis) «la madre de ella».
+
+## Un segundo acento
+
+Estas palabritas no tienen fuerza propia y se apoyan en el nombre. Si el nombre lleva el acento en la antepenúltima sílaba, gana otro en la última: {το όνομα}, {το όνομά μου} (to ónomá mu); {ο δάσκαλος}, {ο δάσκαλός μας} (o dháskalós mas).
+
+## Con énfasis
+
+«Es mío» se dice con {δικός} (dhikós): {Το βιβλίο είναι δικό μου} (to vivlío íne dhikó mu) «el libro es mío».
+>
+v μου: meu, minha (mu) | my (mu) | mi (mu)
+v σου: teu, tua (su) | your, one owner (su) | tu (su)
+v του: dele (tu) | his, its (tu) | su, de él (tu)
+v της: dela (tis) | her (tis) | su, de ella (tis)
+v μας: nosso, nossa (mas) | our (mas) | nuestro (mas)
+v σας: vosso, de vocês (sas) | your, several owners (sas) | vuestro (sas)
+v τους: deles, delas (tus) | their (tus) | su, de ellos (tus)
+v Κύριος=κύριος: Senhor (kírios) | Lord (kírios) | Señor (kírios)
+v δικός: próprio, de alguém (dhikós) | one's own (dhikós) | propio, de alguien (dhikós)
+v λαός: povo (laós) | people (laós) | pueblo (laós)
+r Artigo + nome + {μου}, {σου}, {του}, {της}, {μας}, {σας}, {τους}. | Article + noun + {μου}, {σου}, {του}, {της}, {μας}, {σας}, {τους}. | Artículo + nombre + {μου}, {σου}, {του}, {της}, {μας}, {σας}, {τους}.
+r O possessivo não muda com a coisa possuída. | The possessive does not change with the thing owned. | El posesivo no cambia con la cosa poseída.
+r Nome com acento na antepenúltima ganha um segundo acento: {το όνομά σου}. | A noun stressed on the third syllable from the end gains a second accent: {το όνομά σου}. | El nombre con acento en la antepenúltima gana un segundo acento: {το όνομά σου}.
+n O nome muda, o possessivo não | The noun changes, the possessive does not | El nombre cambia, el posesivo no :: No acusativo o artigo e o nome mudam como na lição anterior: {ο φίλος μου}, {βλέπω τον φίλο μου} (vlépo ton fílo mu) «vejo meu amigo». | In the accusative the article and the noun change as in the previous lesson: {ο φίλος μου}, {βλέπω τον φίλο μου} (vlépo ton fílo mu) "I see my friend". | En acusativo el artículo y el nombre cambian como en la lección anterior: {ο φίλος μου}, {βλέπω τον φίλο μου} (vlépo ton fílo mu) «veo a mi amigo».
+x ὁ κύριός μου καὶ ὁ θεός μου [JHN.20.28] :: o kíriós mu ke o theós mu :: Grego antigo: Meu Senhor e meu Deus. | Ancient Greek: My Lord and my God. | Griego antiguo: Mi Señor y mi Dios.
+x Ο Κύριός μου και ο Θεός μου. :: o kíriós mu ke o theós mu :: A mesma frase na escrita de hoje: Meu Senhor e meu Deus. | The same phrase in today's spelling: My Lord and my God. | La misma frase en la escritura de hoy: Mi Señor y mi Dios.
+x Τα παιδιά μας αγαπούν τον δάσκαλό τους. :: ta pedhyá mas aghapún ton dháskaló tus :: Nossos filhos amam o professor deles. | Our children love their teacher. | Nuestros hijos aman a su maestro.
+t Os possessivos | The possessives | Los posesivos
+h Dono | Owner | Dueño || Forma | Form | Forma || Exemplo | Example | Ejemplo
+- eu | I | yo || μου || το σπίτι μου
+- tu | you, one | tú || σου || το σπίτι σου
+- ele | he | él || του || το σπίτι του
+- ela | she | ella || της || το σπίτι της
+- nós | we | nosotros || μας || το σπίτι μας
+- vós | you, several | vosotros || σας || το σπίτι σας
+- eles, elas | they | ellos, ellas || τους || το σπίτι τους
+? «A mãe dela» é: | "Her mother" is: | «La madre de ella» es: :: η μητέρα της ;; η μητέρα του ;; η της μητέρα :: {της} aponta uma dona, e o possessivo vem depois do nome. | {της} points to a woman as owner, and the possessive follows the noun. | {της} señala a una dueña, y el posesivo va después del nombre.
+_ Ponha o possessivo: «ο πατέρας ___» («nosso pai»). | Add the possessive: "ο πατέρας ___" ("our father"). | Pon el posesivo: «ο πατέρας ___» («nuestro padre»). :: μας :: O dono é «nós». | The owner is "we". | El dueño es «nosotros». :: {μας} é «nosso», para um ou muitos objetos. | {μας} is "our", for one thing or many. | {μας} es «nuestro», para una cosa o muchas.
+? Qual escrita está certa? | Which spelling is right? | ¿Qué escritura es correcta? :: το όνομά μου ;; το όνομα μού ;; το ονομά μου :: {όνομα} tem o acento na antepenúltima; com {μου}, ganha outro na última e conserva o primeiro. | {όνομα} is stressed on the third syllable from the end; with {μου} it gains another accent on the last and keeps the first. | {όνομα} lleva el acento en la antepenúltima; con {μου} gana otro en la última y conserva el primero.
+& Ligue o grego ao sentido. | Match the Greek with its meaning. | Une el griego con su sentido. :: ο φίλος μου = meu amigo | my friend | mi amigo ;; ο φίλος μας = nosso amigo | our friend | nuestro amigo ;; ο φίλος τους = o amigo deles | their friend | el amigo de ellos ;; ο φίλος σου = teu amigo | your friend | tu amigo :: Só o possessivo muda, e ele indica o dono. | Only the possessive changes, and it shows the owner. | Solo cambia el posesivo, y él indica el dueño.
+
+# O passado: έγραψα | The past: έγραψα | El pasado: έγραψα
+~ έγραψα, πίστεψα, αγάπησα
+@ verbo
+% JHN.11.35
+<pt
+Para contar o que aconteceu, o grego usa o aoristo, um passado que mostra a ação inteira: {έγραψα} (éghrapsa) «escrevi».
+
+## Dois sinais
+
+O primeiro é um s antes do final, muitas vezes fundido com a consoante do verbo. O segundo é o acento, que recua para a antepenúltima sílaba.
+
+{γράφω}, {έγραψα}; {πιστεύω}, {πίστεψα} (pístepsa) «cri»; {διαβάζω}, {διάβασα} (dhyávasa) «li»; {ανοίγω} (anígho) «abro», {άνοιξα} (ániksa) «abri»; {αγαπάω}, {αγάπησα} (aghápisa) «amei»; {ακούω}, {άκουσα} (ákusa) «ouvi».
+
+## Os finais
+
+{-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}: {πίστεψα}, {πίστεψες}, {πίστεψε}, {πιστέψαμε} (pistépsame), {πιστέψατε}, {πίστεψαν}.
+
+## O ε- da frente
+
+Se a palavra é curta demais para o acento recuar, entra um {ε-}: {έγραψα}, {έγραψες}, {έγραψε}, {έγραψαν}. Quando ele não é preciso, some: {γράψαμε} (ghrápsame), {γράψατε}. Em {πίστεψα} já há três sílabas, e o {ε-} não aparece.
+>
+<en
+To tell what happened, Greek uses the aorist, a past tense that shows the action as a whole: {έγραψα} (éghrapsa) "I wrote".
+
+## Two signs
+
+The first is an s before the ending, often fused with the last consonant of the verb. The second is the stress, which moves back to the third syllable from the end.
+
+{γράφω}, {έγραψα}; {πιστεύω}, {πίστεψα} (pístepsa) "I believed"; {διαβάζω}, {διάβασα} (dhyávasa) "I read"; {ανοίγω} (anígho) "I open", {άνοιξα} (ániksa) "I opened"; {αγαπάω}, {αγάπησα} (aghápisa) "I loved"; {ακούω}, {άκουσα} (ákusa) "I heard".
+
+## The endings
+
+{-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}: {πίστεψα}, {πίστεψες}, {πίστεψε}, {πιστέψαμε} (pistépsame), {πιστέψατε}, {πίστεψαν}.
+
+## The ε- in front
+
+If the word is too short for the stress to move back, an {ε-} is added: {έγραψα}, {έγραψες}, {έγραψε}, {έγραψαν}. When it is not needed, it disappears: {γράψαμε} (ghrápsame), {γράψατε}. {πίστεψα} already has three syllables, so no {ε-} appears.
+>
+<es
+Para contar lo que pasó, el griego usa el aoristo, un pasado que muestra la acción entera: {έγραψα} (éghrapsa) «escribí».
+
+## Dos señales
+
+La primera es una s antes del final, muchas veces fundida con la consonante del verbo. La segunda es el acento, que retrocede a la antepenúltima sílaba.
+
+{γράφω}, {έγραψα}; {πιστεύω}, {πίστεψα} (pístepsa) «creí»; {διαβάζω}, {διάβασα} (dhyávasa) «leí»; {ανοίγω} (anígho) «abro», {άνοιξα} (ániksa) «abrí»; {αγαπάω}, {αγάπησα} (aghápisa) «amé»; {ακούω}, {άκουσα} (ákusa) «oí».
+
+## Los finales
+
+{-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}: {πίστεψα}, {πίστεψες}, {πίστεψε}, {πιστέψαμε} (pistépsame), {πιστέψατε}, {πίστεψαν}.
+
+## La ε- de delante
+
+Si la palabra es demasiado corta para que el acento retroceda, entra una {ε-}: {έγραψα}, {έγραψες}, {έγραψε}, {έγραψαν}. Cuando no hace falta, desaparece: {γράψαμε} (ghrápsame), {γράψατε}. {πίστεψα} ya tiene tres sílabas, y la {ε-} no aparece.
+>
+v έγραψα=γράφω: escrevi (éghrapsa) | I wrote (éghrapsa) | escribí (éghrapsa)
+v διάβασα=διαβάζω: li (dhyávasa) | I read, past (dhyávasa) | leí (dhyávasa)
+v μίλησα=μιλάω: falei (mílisa) | I spoke (mílisa) | hablé (mílisa)
+v άκουσα=ακούω: ouvi (ákusa) | I heard (ákusa) | oí (ákusa)
+v ανοίγω: abrir (anígho) | to open (anígho) | abrir (anígho)
+v σώζω: salvar (sózo) | to save (sózo) | salvar (sózo)
+v δακρύζω: derramar lágrimas (dhakrízo) | to shed tears (dhakrízo) | derramar lágrimas (dhakrízo)
+v χθες: ontem (khthes) | yesterday (khthes) | ayer (khthes)
+v γράμμα: carta, letra (ghráma) | letter (ghráma) | carta, letra (ghráma)
+v πόρτα: porta (pórta) | door (pórta) | puerta (pórta)
+r Finais do passado: {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}. | Past endings: {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}. | Finales del pasado: {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}.
+r Muitos verbos em {-φω}, {-πω}, {-βω} e {-εύω} fazem {-ψα}; muitos em {-γω}, {-κω} e {-χω}, {-ξα}; os em {-άω}, em geral, {-ησα}. | Many verbs in {-φω}, {-πω}, {-βω} and {-εύω} make {-ψα}; many in {-γω}, {-κω} and {-χω}, {-ξα}; those in {-άω}, as a rule, {-ησα}. | Muchos verbos en {-φω}, {-πω}, {-βω} y {-εύω} hacen {-ψα}; muchos en {-γω}, {-κω} y {-χω}, {-ξα}; los en {-άω}, por lo general, {-ησα}.
+r O {ε-} só entra quando falta sílaba para o acento: {έγραψα}, mas {γράψαμε}. | {ε-} comes in only when a syllable is missing for the stress: {έγραψα}, but {γράψαμε}. | La {ε-} solo entra cuando falta sílaba para el acento: {έγραψα}, pero {γράψαμε}.
+n Verbos em -ζω | Verbs in -ζω | Verbos en -ζω :: Muitos fazem {-σα}: {διαβάζω}, {διάβασα}; {σώζω}, {έσωσα} (ésosa) «salvei». Outros fazem {-ξα}: {φωνάζω} (fonázo) «grito», {φώναξα} (fónaksa). Convém aprender cada verbo com o seu passado. | Many make {-σα}: {διαβάζω}, {διάβασα}; {σώζω}, {έσωσα} (ésosa) "I saved". Others make {-ξα}: {φωνάζω} (fonázo) "I shout", {φώναξα} (fónaksa). It pays to learn each verb with its past. | Muchos hacen {-σα}: {διαβάζω}, {διάβασα}; {σώζω}, {έσωσα} (ésosa) «salvé». Otros hacen {-ξα}: {φωνάζω} (fonázo) «grito», {φώναξα} (fónaksa). Conviene aprender cada verbo con su pasado.
+x ἐδάκρυσεν ὁ Ἰησοῦς [JHN.11.35] :: edhákrisen o iisús :: Grego antigo, em que este passado levava ε- também em palavras longas: Jesus chorou. | Ancient Greek, where this past took ε- in long words too: Jesus wept. | Griego antiguo, donde este pasado llevaba ε- también en palabras largas: Jesús lloró.
+x Ο Ιησούς δάκρυσε. :: o iisús dhákrise :: O mesmo hoje, sem o ε-: Jesus chorou. | The same today, without ε-: Jesus wept. | Lo mismo hoy, sin la ε-: Jesús lloró.
+x Χθες διάβασα το γράμμα του. :: khthes dhyávasa to ghráma tu :: Ontem li a carta dele. | Yesterday I read his letter. | Ayer leí la carta de él.
+t O aoristo | The aorist | El aoristo
+h Pessoa | Person | Persona || γράφω || πιστεύω || αγαπάω
+- εγώ || έγραψα || πίστεψα || αγάπησα
+- εσύ || έγραψες || πίστεψες || αγάπησες
+- ele, ela | he, she | él, ella || έγραψε || πίστεψε || αγάπησε
+- εμείς || γράψαμε || πιστέψαμε || αγαπήσαμε
+- εσείς || γράψατε || πιστέψατε || αγαπήσατε
+- eles, elas | they | ellos, ellas || έγραψαν || πίστεψαν || αγάπησαν
+? «Eles ouviram» é: | "They heard" is: | «Oyeron» es: :: άκουσαν ;; ακούσαμε ;; ακούνε :: {-αν} é «eles» no passado; {ακούνε} é presente. | {-αν} is "they" in the past; {ακούνε} is present. | {-αν} es «ellos» en pasado; {ακούνε} es presente.
+_ Passe {γράφω} para o passado: «Χθες εμείς ___ το γράμμα» («ontem nós escrevemos a carta»). | Put {γράφω} in the past: "Χθες εμείς ___ το γράμμα" ("yesterday we wrote the letter"). | Pon {γράφω} en pasado: «Χθες εμείς ___ το γράμμα» («ayer nosotros escribimos la carta»). :: γράψαμε :: Aqui o {ε-} não é preciso. | Here {ε-} is not needed. | Aquí la {ε-} no hace falta. :: Com {-αμε} já há três sílabas, e o acento cabe sem o {ε-}. | With {-αμε} there are already three syllables, so the stress fits without {ε-}. | Con {-αμε} ya hay tres sílabas, y el acento cabe sin la {ε-}.
+? Por que {έγραψα} tem {ε-} e {μίλησα} não? | Why does {έγραψα} have {ε-} and {μίλησα} not? | ¿Por qué {έγραψα} tiene {ε-} y {μίλησα} no? :: {μίλησα} já tem três sílabas | {μίλησα} already has three syllables | {μίλησα} ya tiene tres sílabas ;; {μίλησα} é presente | {μίλησα} is present | {μίλησα} es presente ;; {μίλησα} é plural | {μίλησα} is plural | {μίλησα} es plural :: O {ε-} serve para dar lugar ao acento, na antepenúltima. | {ε-} makes room for the stress, on the third syllable from the end. | La {ε-} sirve para dar lugar al acento, en la antepenúltima.
+& Ligue o presente ao passado. | Match the present with the past. | Une el presente con el pasado. :: ανοίγω = άνοιξα ;; πιστεύω = πίστεψα ;; μιλάω = μίλησα ;; διαβάζω = διάβασα :: O s se funde com a consoante: {γ} + s dá {ξ}, e {-εύω} dá {-εψα}. | The s fuses with the consonant: {γ} + s gives {ξ}, and {-εύω} gives {-εψα}. | La s se funde con la consonante: {γ} + s da {ξ}, y {-εύω} da {-εψα}.
+
+# Passados irregulares | Irregular pasts | Pasados irregulares
+~ είπα, είδα, ήρθα, πήγα
+@ verbo
+% LUK.15.20
+<pt
+Os verbos mais usados têm um passado próprio, que se aprende de cor. Os finais são os mesmos: {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}.
+
+## Dizer, ver, vir, ir
+
+{λέω}, {είπα} (ípa) «disse»; {βλέπω}, {είδα} (ídha) «vi»; {έρχομαι} (érkhome) «venho», {ήρθα} (írtha) «vim»; {πάω}, {πήγα} (pígha) «fui».
+
+## Comer, tomar, encontrar, dar
+
+{τρώω}, {έφαγα} (éfagha) «comi»; {παίρνω} (pérno) «pego, tomo», {πήρα} (píra) «peguei»; {βρίσκω}, {βρήκα} (vríka) «encontrei»; {δίνω}, {έδωσα} (édhosa) «dei».
+
+## Fazer e ficar
+
+{κάνω}, {έκανα} (ékana) «fiz»; {μένω}, {έμεινα} (émina) «fiquei».
+
+## Era e tinha
+
+{είμαι} tem um só passado: {ήμουν} (ímun), {ήσουν} (ísun), {ήταν} (ítan), {ήμασταν} (ímastan), {ήσασταν} (ísastan), {ήταν}. O de {έχω} é {είχα} (íkha) «tinha».
+
+## Duas parecidas
+
+Compare {είπα} «disse» e {είδα} «vi»: só uma letra separa as duas. Leia devagar.
+>
+<en
+The most used verbs have a past of their own, which is learnt by heart. The endings are the same: {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}.
+
+## Say, see, come, go
+
+{λέω}, {είπα} (ípa) "I said"; {βλέπω}, {είδα} (ídha) "I saw"; {έρχομαι} (érkhome) "I come", {ήρθα} (írtha) "I came"; {πάω}, {πήγα} (pígha) "I went".
+
+## Eat, take, find, give
+
+{τρώω}, {έφαγα} (éfagha) "I ate"; {παίρνω} (pérno) "I take", {πήρα} (píra) "I took"; {βρίσκω}, {βρήκα} (vríka) "I found"; {δίνω}, {έδωσα} (édhosa) "I gave".
+
+## Do and stay
+
+{κάνω}, {έκανα} (ékana) "I did"; {μένω}, {έμεινα} (émina) "I stayed".
+
+## Was and had
+
+{είμαι} has a single past: {ήμουν} (ímun), {ήσουν} (ísun), {ήταν} (ítan), {ήμασταν} (ímastan), {ήσασταν} (ísastan), {ήταν}. That of {έχω} is {είχα} (íkha) "I had".
+
+## Two look-alikes
+
+Compare {είπα} "I said" and {είδα} "I saw": a single letter separates them. Read slowly.
+>
+<es
+Los verbos más usados tienen un pasado propio, que se aprende de memoria. Los finales son los mismos: {-α}, {-ες}, {-ε}, {-αμε}, {-ατε}, {-αν}.
+
+## Decir, ver, venir, ir
+
+{λέω}, {είπα} (ípa) «dije»; {βλέπω}, {είδα} (ídha) «vi»; {έρχομαι} (érkhome) «vengo», {ήρθα} (írtha) «vine»; {πάω}, {πήγα} (pígha) «fui».
+
+## Comer, tomar, encontrar, dar
+
+{τρώω}, {έφαγα} (éfagha) «comí»; {παίρνω} (pérno) «tomo», {πήρα} (píra) «tomé»; {βρίσκω}, {βρήκα} (vríka) «encontré»; {δίνω}, {έδωσα} (édhosa) «di».
+
+## Hacer y quedarse
+
+{κάνω}, {έκανα} (ékana) «hice»; {μένω}, {έμεινα} (émina) «me quedé».
+
+## Era y tenía
+
+{είμαι} tiene un solo pasado: {ήμουν} (ímun), {ήσουν} (ísun), {ήταν} (ítan), {ήμασταν} (ímastan), {ήσασταν} (ísastan), {ήταν}. El de {έχω} es {είχα} (íkha) «tenía».
+
+## Dos parecidas
+
+Compara {είπα} «dije» y {είδα} «vi»: una sola letra las separa. Lee despacio.
+>
+v έρχομαι: vir (érkhome) | to come (érkhome) | venir (érkhome)
+v παίρνω: pegar, tomar (pérno) | to take (pérno) | tomar (pérno)
+v είπα=λέω: disse (ípa) | I said (ípa) | dije (ípa)
+v είδα=βλέπω: vi (ídha) | I saw (ídha) | vi (ídha)
+v ήρθα=έρχομαι: vim (írtha) | I came (írtha) | vine (írtha)
+v πήγα=πάω: fui (pígha) | I went (pígha) | fui (pígha)
+v έφαγα=τρώω: comi (éfagha) | I ate (éfagha) | comí (éfagha)
+v βρήκα=βρίσκω: encontrei (vríka) | I found (vríka) | encontré (vríka)
+v έδωσα=δίνω: dei (édhosa) | I gave (édhosa) | di (édhosa)
+v ήταν=είμαι: era, estava, eram (ítan) | was, were (ítan) | era, estaba, eran (ítan)
+r Os finais são os do passado regular: {είπα}, {είπες}, {είπε}, {είπαμε}, {είπατε}, {είπαν}. | The endings are those of the regular past: {είπα}, {είπες}, {είπε}, {είπαμε}, {είπατε}, {είπαν}. | Los finales son los del pasado regular: {είπα}, {είπες}, {είπε}, {είπαμε}, {είπατε}, {είπαν}.
+r {ήταν} é «era» e «eram», «estava» e «estavam». | {ήταν} is both "was" and "were". | {ήταν} es «era» y «eran», «estaba» y «estaban».
+r Em {έφαγα} e {έδωσα} o {ε-} some com «nós» e «vós»: {φάγαμε}, {δώσαμε}. | In {έφαγα} and {έδωσα} the {ε-} drops with "we" and plural "you": {φάγαμε}, {δώσαμε}. | En {έφαγα} y {έδωσα} la {ε-} cae con «nosotros» y «vosotros»: {φάγαμε}, {δώσαμε}.
+n Parentes antigos | Ancient relatives | Parientes antiguos :: Muitos destes passados vêm do grego do Novo Testamento: {εἶπεν} é hoje {είπε}, {εἶδεν} é {είδε} e {ἦλθεν} é {ήρθε}. Por isso o leitor de grego moderno reconhece várias formas da narrativa antiga. | Many of these pasts come from New Testament Greek: {εἶπεν} is now {είπε}, {εἶδεν} is {είδε} and {ἦλθεν} is {ήρθε}. So a reader of Modern Greek recognizes several forms of the ancient narrative. | Muchos de estos pasados vienen del griego del Nuevo Testamento: {εἶπεν} es hoy {είπε}, {εἶδεν} es {είδε} y {ἦλθεν} es {ήρθε}. Por eso el lector de griego moderno reconoce varias formas de la narración antigua.
+x ἦλθεν πρὸς τὸν πατέρα αὐτοῦ [LUK.15.20] :: ílthen pros ton patéra aftú :: Grego antigo: Foi ao seu pai. | Ancient Greek: He came to his father. | Griego antiguo: Fue a su padre.
+x Ο γιος ήρθε στο σπίτι και είδε τον πατέρα του. :: o yos írthe sto spíti ke ídhe ton patéra tu :: O filho veio para casa e viu seu pai. | The son came home and saw his father. | El hijo vino a casa y vio a su padre.
+x Ήμασταν στην εκκλησία. :: ímastan stin eklisía :: Estávamos na igreja. | We were in the church. | Estábamos en la iglesia.
+t Presente e passado | Present and past | Presente y pasado
+h Sentido | Meaning | Sentido || Presente | Present | Presente || Passado | Past | Pasado
+- dizer | say | decir || λέω || είπα
+- ver | see | ver || βλέπω || είδα
+- vir | come | venir || έρχομαι || ήρθα
+- ir | go | ir || πάω || πήγα
+- comer | eat | comer || τρώω || έφαγα
+- tomar | take | tomar || παίρνω || πήρα
+- encontrar | find | encontrar || βρίσκω || βρήκα
+- dar | give | dar || δίνω || έδωσα
+- fazer | do | hacer || κάνω || έκανα
+? {Είδαμε τον δάσκαλο} quer dizer: | {Είδαμε τον δάσκαλο} means: | {Είδαμε τον δάσκαλο} quiere decir: :: Vimos o professor | We saw the teacher | Vimos al maestro ;; Dissemos ao professor | We told the teacher | Dijimos al maestro ;; Viram o professor | They saw the teacher | Vieron al maestro :: {είδα} é o passado de {βλέπω}, e {-αμε} é «nós». | {είδα} is the past of {βλέπω}, and {-αμε} is "we". | {είδα} es el pasado de {βλέπω}, y {-αμε} es «nosotros».
+_ Passado de {έρχομαι}: «Ο άγγελος ___ στη Μαρία» («o anjo veio a Maria»). | Past of {έρχομαι}: "Ο άγγελος ___ στη Μαρία" ("the angel came to Mary"). | Pasado de {έρχομαι}: «Ο άγγελος ___ στη Μαρία» («el ángel vino a María»). :: ήρθε ;; ήλθε :: A forma de «eu» é {ήρθα}. | The "I" form is {ήρθα}. | La forma de «yo» es {ήρθα}. :: «Ele» termina em {-ε} no passado. | "He" ends in {-ε} in the past. | «Él» termina en {-ε} en el pasado.
+? Como se diz «eles estavam aqui»? | How do you say "they were here"? | ¿Cómo se dice «ellos estaban aquí»? :: Ήταν εδώ. ;; Είναι εδώ. ;; Ήμασταν εδώ. :: {ήταν} vale para «ele» e «eles»; {ήμασταν} é «nós». | {ήταν} works for "he" and "they"; {ήμασταν} is "we". | {ήταν} vale para «él» y «ellos»; {ήμασταν} es «nosotros».
+& Ligue o presente ao passado. | Match the present with the past. | Une el presente con el pasado. :: λέω = είπα ;; παίρνω = πήρα ;; πάω = πήγα ;; τρώω = έφαγα :: São passados irregulares, com raiz diferente da do presente. | These are irregular pasts, with a stem different from the present. | Son pasados irregulares, con raíz distinta de la del presente.

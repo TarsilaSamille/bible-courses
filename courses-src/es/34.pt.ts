@@ -2,166 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 34,
-  title: T('A oração principal'),
-  subtitle: T('ordem flexível, sujeito que sumir — Jo 1:1'),
-  section: T('Sintaxe'),
-  body: C(`## O esqueleto: sujeito + verbo
+  title: T('Leitura: João 1:1-5'),
+  subtitle: T('En el principio era el Verbo'),
+  section: T('Leituras'),
+  bibleRef: ['JHN.1.1-5'],
+  body: C(`Cinco versículos curtos, sustentados por três formas verbais: {era}, {estaba} e {fue}.
 
-Toda oração tem um **verbo**; o sujeito é o termo que o verbo traz junto, e por isso pode **sumir**: {Oro} = {Yo oro} «(eu) oro» · {Oramos} «(nós) oramos» · {Habla Dios} «Deus fala».
+## Versículos 1 e 2
 
-O verbo já contém a pessoa, o número e (na maioria das vezes) o tempo, o modo e o aspecto.
+{En el principio era el Verbo}: {era} é o imperfeito de {ser}. Descreve o que já existia, sem dizer quando começou. O sujeito, {el Verbo}, vem depois do verbo. {era con Dios} usa {ser} para presença; hoje se diria {estaba con Dios}. {Este}, no versículo 2, retoma {el Verbo}, masculino.
 
-## A ordem é flexível
+## Versículo 3
 
-A ordem neutra é **SVO**, mas o espanhol permite realçar qualquer elemento movendo-o para o início:
+{Todas las cosas por él fueron hechas}: é passiva. {fueron hechas} está no plural feminino, por causa de {las cosas}. Depois, {sin él nada … fue hecho}: como {nada} vem antes do verbo, não há {no}. {lo que ha sido hecho} é «o que foi feito», no perfeito.
 
-• Verbo primeiro (ênfase no verbo): {Vino Jesús} «veio Jesus».
-• Objeto primeiro (ênfase no objeto): {A Dios oramos} «a Deus oramos» · {El Hijo amo} «o Filho eu amo» (1Jo 4:9: {El Hijo amo, y no yo}!).
-• Adjunto adverbial primeiro (cenário): {En el principio era el Verbo} «no princípio era o Verbo» (Jo 1:1) · {Cuando vio, lloró} «quando viu, chorou».
+## Versículo 4
 
-O que nunca muda é a relação **sujeito–verbo**: se o sujeito vem depois, recebe o pronome: {Existe un Dios} «existe um Deus» (sujeito posposto, verbo 3ª pessoa).
+{En él estaba la vida}: {estar} diz onde a vida se encontra. {la vida era la luz}: {ser} diz o que ela é.
 
-## A negação
+## Versículo 5
 
-O {no} entra **antes** do verbo e antes de qualquer pronome: {No creo} «não creio» · {No te veo} «não te vejo» · {No hay} «não há» · {No lo sé} «não sei».
-
-Duas negações são impossíveis: {*No no creo} está errado.
-
-## A pergunta
-
-A entonação já basta: {¿Vienes?} «(tu) vens?».
-
-Com palavra interrogativa, a ordem **não se inverte**: {¿Dónde moras?} «onde moras?» · {¿Por qué?} — o sujeito fica depois do verbo, como na afirmação.
-
-Exceção coloquial: {¿Vienes tú?} (sujeito retomado, com sentido de contraste).
-
-## Leitura de João 1:1–2 (Reina-Valera 1960)
-
-{En} {el principio} {era} {el Verbo}, {y} {el Verbo} {era} {con Dios}...
-
-1. {En el principio} — adjunto temporal, 1º lugar: **cenário**.
-2. {era} — verbo {ser} na 3ª pessoa do singular do **imperfeito**: descrição, não ação pontual.
-3. {el Verbo} — sujeito posposto, marcado pelo artigo **definido** {el}: unicidade.
-4. {En el principio... era} — o tempo verbal é o **imperfeito**, não o pretérito: o Verbo já *era* quando começou a contar a história.
-5. Repetição: {y el Verbo era con Dios} — {y} apenas junta; a estrutura se repete como um refrão.
-
-A frase mais curta do capítulo — {Y el Verbo era Dios} (Jo 1:1) — é a mesma Ossalama invertida: sujeito {el Verbo} + {era} + predicativo {Dios}.`),
+{resplandece} «resplandece» está no presente: a luz continua brilhando. {no prevalecieron} é pretérito, na terceira pessoa do plural, e seu sujeito é {las tinieblas}. {contra ella} retoma {la luz}, feminino.`),
   vocab: [
-    V('oro', 'orar', 'oro (sem "yo"!)'),
-    V('No creo', 'creer', 'não creio'),
-    V('No hay', 'haber', 'não há'),
-    V('Vino Jesús', 'venir', 'veio Jesus (verbo 1º!)'),
-    V('el Verbo', 'verbo', 'o Verbo (art. definido!)'),
-    V('En el principio', 'principio', 'no princípio (Jo 1:1)'),
-    V('era con Dios', 'ser', 'era com Deus (Jo 1:1)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Por que "Oro" dispensa "yo"?'),
-    options: [
-      T('Erro'),
-      T('O verbo carrega a pessoa (sujeito some!)'),
-      T('Só poesia'),
-      T('Futuro'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Onde está o «no» na negação?'),
-      options: [
-        T('Depois do verbo'),
-        T('Antes do verbo e dos pronomes'),
-        T('No fim da frase'),
-        T('Onde der'),
-      ],
-      answer: 1,
-      hint: T('Regra §3: «no» sempre antes do verbo.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete João 1:1: "En el principio ___ el Verbo" (era)'),
-      answer: 'era',
-      hint: T('Regra §5: o tempo aqui é o imperfeito (cenário).'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a função ao exemplo'),
-      pairs: [
-        { a: T('sujeito elíptico'), b: T('{Oro}') },
-        { a: T('verbo em 1º lugar'), b: T('{Vino Jesús}') },
-        { a: T('cenário'), b: T('{En el principio}') },
-        { a: T('negação'), b: T('{No creo}') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('verbo', 'verbo', 'verbo; Palavra'),
+    V('principio', 'principio', 'princípio'),
+    V('con', 'con', 'com'),
+    V('todo', 'todo', 'todo'),
+    V('sin', 'sin', 'sem'),
+    V('nada', 'nada', 'nada'),
+    V('resplandecer', 'resplandecer', 'resplandecer'),
+    V('tinieblas', 'tiniebla', 'trevas'),
+    V('prevalecer', 'prevalecer', 'prevalecer'),
+    V('hombre', 'hombre', 'homem'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('O sujeito pode ser omitido porque o verbo já o identifica: Oro, Habla Dios.'),
-    },
-    {
-      n: '2',
-      text: T('A ordem SVO é neutra, mas qualquer elemento pode ser antecipado para dar ênfase.'),
-    },
-    {
-      n: '3',
-      text: T('O «no» da negação vem sempre antes do verbo e dos pronomes: no te veo, no lo sé.'),
-    },
-    {
-      n: '4',
-      text: T(
-        'Na pergunta com palavra-Q não há inversão: ¿Dónde moras? tem o mesmo esqueleto da afirmação.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'O imperfeito com {ser} e {estar} descreve estado: era, estaba — é o tempo do fundo narrativo.',
-      ),
-    },
+    { n: '1', text: T('{era} descreve o que já existia.') },
+    { n: '2', text: T('Na passiva, o particípio concorda: {las cosas fueron hechas}.') },
+    { n: '3', text: T('{él} retoma {el Verbo}; {ella} retoma {la luz}.') },
   ],
   notes: [
-    {
-      label: T('Assunto, verbo, complemento'),
-      text: T(
-        'A oração principal tem exatamente isso. O que complica a leitura é que o verbo pode vir no meio: {A Dios oramos} inverte a ordem sem mudar o papel de cada palavra.',
-      ),
-    },
+    { label: T('Por que Verbo'), text: T('{Verbo} vem do latim «verbum», que quer dizer «palavra». No espanhol comum, {verbo} é o termo da gramática.') },
   ],
   examples: [
-    {
-      text: '{En el principio era el Verbo}',
-      gloss: T('No princípio era o Verbo (Jo 1:1 — adjunto + verbo + sujeito).'),
-    },
-    { text: '{Oro}', gloss: T('Oro (o sujeito «yo» sumiu).') },
-    { text: '{No lo sé}', gloss: T('Não sei (negação + pronome átono).') },
-    { text: '{¿Dónde moras?}', gloss: T('Onde moras? (pergunta sem inversão; Jo 1:38).') },
+    { text: 'En el principio era el Verbo', gloss: T('No princípio era o Verbo.') },
+    { text: 'En él estaba la vida, y la vida era la luz de los hombres.', gloss: T('Nele estava a vida, e a vida era a luz dos homens.') },
+    { text: 'La luz en las tinieblas resplandece', gloss: T('A luz resplandece nas trevas.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Ordem dos elementos'),
-      head: [T('Padrão'), T('Exemplo'), T('Efeito')],
-      rows: [
-        ['SVO', '{Dios ama al mundo}', T('neutro')],
-        ['SVO (sujeito omitido)', '{Ama al mundo}', T('sujeito elíptico')],
-        ['Verbo + sujeito', '{Vino Jesús}', T('ênfase no verbo')],
-        ['Objeto + verbo + sujeito', '{Al mundo lo amó Dios}', T('ênfase no objeto')],
-        ['Adjunto + verbo + sujeito', '{En el principio era el Verbo}', T('cenário')],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Análise de João 1:1-2'),
-      head: [T('Palavra'), T('Função'), T('Nota')],
-      rows: [
-        ['{En el principio}', T('adjunto temporal'), T('abre o versículo')],
-        ['{era}', T('verbo (imperf.)'), T('descrição, não evento')],
-        ['{el Verbo}', T('sujeito posposto'), T('art. definido: unicidade')],
-        ['{con Dios}', T('complemento'), T('preposição + a pessoal')],
-        ['{y el Verbo}', T('coordenação'), T('{y} só liga orações')],
-      ],
-    },
+    { caption: T('Quem retoma quem'), head: [T('Palavra no texto'), T('Retoma'), T('Versículo')], rows: [['Este', 'el Verbo', '2'], ['por él, sin él', 'el Verbo', '3'], ['en él', 'el Verbo', '4'], ['contra ella', 'la luz', '5']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{era} em João 1:1 mostra:'), options: [T('algo que aconteceu de uma vez'), T('algo que já existia'), T('algo que ainda vai existir')], answer: 1, explanation: T('É o imperfeito: descreve sem marcar começo nem fim.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com o particípio de {hacer}: «Todas las cosas fueron ___».'), answer: 'hechas', hint: T('Concorda com {las cosas}.'), explanation: T('Com {ser}, o particípio segue o sujeito, aqui feminino plural.') },
+    { kind: 'choose', prompt: T('Em {no prevalecieron contra ella}, {ella} é:'), options: [T('la vida'), T('la luz'), T('el Verbo')], answer: 1, explanation: T('No versículo 5, quem brilha é {la luz}, e as trevas não prevaleceram contra ela.') },
+    { kind: 'match', prompt: T('Ligue o verbo ao seu tempo.'), pairs: [{ a: 'era', b: T('imperfeito') }, { a: 'resplandece', b: T('presente') }, { a: 'prevalecieron', b: T('pretérito') }, { a: 'ha sido', b: T('perfeito com {haber}') }], answer: [0, 1, 2, 3], explanation: T('O texto passa do que já existia ao que se fez e ao que ainda brilha.') },
   ],
 };

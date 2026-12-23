@@ -1,0 +1,987 @@
+@@ som Sons e acentos | Sounds and accents | Sonidos y acentos
+@@ art O artigo | The article | El artículo
+@@ nome O nome | The noun | El nombre
+@@ adj Adjetivos e advérbios | Adjectives and adverbs | Adjetivos y adverbios
+@@ verb Os verbos | Verbs | Los verbos
+@@ prep As preposições | Prepositions | Las preposiciones
+@@ pron Os pronomes | Pronouns | Los pronombres
+@@ frase Os números e a frase | Numbers and the sentence | Los números y la oración
+@@ leit Leituras | Readings | Lecturas
+
+# As letras e os sons | Letters and sounds | Las letras y los sonidos
+~ niño, llamar, perro, hijo, gente
+@ som
+% JHN.10.11, PSA.23.1
+<pt
+A escrita do espanhol é bem regular: vendo a palavra, você quase sempre sabe como lê-la.
+
+## Cinco vogais claras
+
+{a}, {e}, {i}, {o}, {u} têm um som só cada uma. O {o} final continua «ô», não vira «u»: {hijo} «filho». Não há vogal nasal como o nosso «ã».
+
+## Letras novas
+
+{ñ} soa como «nh»: {niño} «menino». {ll} soa hoje, em quase toda parte, igual ao {y}: {llamar} «chamar». A pronúncia varia entre um «i» rápido e um «dj» suave.
+
+## O r e o rr
+
+Entre vogais, {r} é leve, como em «cara»: {pero} «mas». {rr} é longo e vibra na ponta da língua: {perro} «cachorro». No começo da palavra, o {r} simples também vibra forte: {rey} «rei».
+
+## j, g e h
+
+{j} é um sopro forte na garganta: {hijo}. Antes de {e} e {i}, o {g} soa igual: {gente} «gente». O {h} não se pronuncia: {hombre} «homem».
+
+## b, v, z, c
+
+{b} e {v} têm o mesmo som, o de «b»: {vida} «vida». {z}, e {c} antes de {e} e {i}, soam «s» na América e, em grande parte da Espanha, como o «th» do inglês «think»: {cielo} «céu», {corazón} «coração».
+>
+<en
+Spanish spelling is very regular: when you see a word, you nearly always know how to read it.
+
+## Five clear vowels
+
+{a}, {e}, {i}, {o}, {u} have one short sound each, as in "father", "met", "machine", "more", "rule". The final {o} of {hijo} "son" does not glide into "ow".
+
+## New letters
+
+{ñ} sounds like "ny" in "canyon": {niño} "child". {ll} today sounds the same as {y} almost everywhere: {llamar} "to call". The sound ranges from the "y" of "yes" to a soft "j".
+
+## r and rr
+
+Between vowels, {r} is one light tap, like the "tt" in American "butter": {pero} "but". {rr} is a long trill: {perro} "dog". At the start of a word a single {r} is also trilled: {rey} "king".
+
+## j, g and h
+
+{j} is a strong "h" from the throat: {hijo}. Before {e} and {i}, {g} sounds the same: {gente} "people". The {h} is silent: {hombre} "man".
+
+## b, v, z, c
+
+{b} and {v} share one sound, close to "b": {vida} "life". {z}, and {c} before {e} and {i}, sound like "s" in the Americas and like "th" in "think" in much of Spain: {cielo} "heaven", {corazón} "heart".
+>
+<es
+La escritura del español es muy regular: al ver una palabra, casi siempre se sabe cómo leerla. Lo difícil suele ser lo contrario, escribir lo que se oye.
+
+## Cinco vocales claras
+
+{a}, {e}, {i}, {o}, {u} tienen un solo sonido cada una. La {o} final de {hijo} suena igual que una {o} con fuerza.
+
+## Letras especiales
+
+{ñ} se pronuncia con la lengua contra el paladar: {niño}. {ll} suena hoy, en casi todas partes, igual que {y}: {llamar}. Por eso conviene fijarse en cómo se escribe cada palabra.
+
+## La r y la rr
+
+Entre vocales, {r} es suave: {pero}. {rr} es larga y vibra: {perro}. Al principio de la palabra, una sola {r} también vibra fuerte: {rey}.
+
+## j, g y h
+
+{j} es un sonido fuerte de garganta: {hijo}. Ante {e} e {i}, la {g} suena igual: {gente}. La {h} no se pronuncia: {hombre}.
+
+## b, v, z, c
+
+{b} y {v} tienen el mismo sonido: {vida} suena como si llevara be. {z}, y {c} ante {e} e {i}, suenan como «s» en América y como la «th» inglesa de «think» en gran parte de España: {cielo}, {corazón}.
+>
+v niño: menino, criança | child, boy | persona de pocos años
+v hijo: filho | son | varón respecto de sus padres
+v hombre: homem | man | varón; ser humano
+v gente: gente, pessoas | people | conjunto de personas
+v rey: rei | king | soberano de un reino
+v cielo: céu | heaven, sky | lo alto, el firmamento
+v corazón: coração | heart | órgano que late; el interior de la persona
+v vida: vida | life | existencia
+v perro: cachorro | dog | animal que ladra
+v llamar: chamar | to call | nombrar; dar voces a alguien
+r {b} e {v} soam igual; o {h} é mudo. | {b} and {v} sound the same; {h} is silent. | {b} y {v} suenan igual; la {h} es muda.
+r {r} vibra forte no começo da palavra; entre vogais, só {rr} vibra forte. | {r} is trilled at the start of a word; between vowels, only {rr} is trilled. | La {r} vibra fuerte al principio de la palabra; entre vocales, solo vibra fuerte la {rr}.
+r {g} antes de {e} e {i} soa como {j}. | {g} before {e} and {i} sounds like {j}. | La {g} ante {e} e {i} suena como la {j}.
+n O u que não soa | The silent u | La u que no suena :: Em {que}, {qui}, {gue}, {gui} o {u} não se pronuncia: {querer}, {guerra}. Para que soe, escrevem-se dois pontos: {vergüenza} «vergonha». | In {que}, {qui}, {gue}, {gui} the {u} is silent: {querer} "to want", {guerra} "war". When it must sound, it takes two dots: {vergüenza} "shame". | En {que}, {qui}, {gue}, {gui} la {u} no se pronuncia: {querer}, {guerra}. Para que suene, se escriben dos puntos encima, la diéresis: {vergüenza}.
+x Yo soy el buen pastor [JHN.10.11] :: Eu sou o bom pastor. | I am the good shepherd. | Soy quien cuida bien del rebaño.
+x Jehová es mi pastor [PSA.23.1] :: Jeová é o meu pastor. | Jehovah is my shepherd. | Dios me cuida como un pastor.
+x El niño llama al perro. :: O menino chama o cachorro. | The boy calls the dog. | El chico le da voces al perro.
+t Letras que pedem atenção | Letters that need attention | Letras que piden atención
+h Letra | Letter | Letra || Som | Sound | Sonido || Exemplo | Example | Ejemplo
+- ñ || «nh» | "ny" in "canyon" | ene pegada al paladar || niño
+- j || sopro forte de garganta | strong "h" from the throat | fuerte, de garganta || hijo
+- g + e, i || igual ao {j} | same as {j} | igual que la {j} || gente
+- h || não soa | silent | no suena || hombre
+- rr || vibração longa | long trill | vibración larga || perro
+? Em qual palavra o {r} vibra forte? | In which word is the {r} trilled? | ¿En qué palabra vibra fuerte la {r}? :: rey ;; pero ;; cara :: No começo da palavra, um {r} só já vibra forte. Entre vogais ele é leve. | At the start of a word a single {r} is trilled. Between vowels it is a light tap. | Al principio de la palabra, una sola {r} ya vibra fuerte. Entre vocales es suave.
+_ Complete: «el padre y el ___» («o pai e o filho»). | Fill in: "el padre y el ___" ("the father and the son"). | Completa: «el padre y el ___» (el varón nacido de ese padre). :: hijo :: A primeira letra não se pronuncia. | The first letter is silent. | La primera letra no se pronuncia. :: {hijo} começa com {h} mudo, e o {j} soa forte na garganta. | {hijo} starts with a silent {h}, and the {j} is strong and throaty. | {hijo} empieza con {h} muda, y la {j} suena fuerte en la garganta.
+? Em qual palavra o {g} soa como {j}? | In which word does {g} sound like {j}? | ¿En qué palabra suena la {g} como {j}? :: gente ;; gracia ;; guerra :: O {g} soa como {j} antes de {e} e {i}. Em {guerra} há um {u} no meio, que o mantém duro. | {g} sounds like {j} before {e} and {i}. In {guerra} there is a {u} in between, which keeps it hard. | La {g} suena como {j} ante {e} e {i}. En {guerra} hay una {u} en medio, que mantiene el otro sonido.
+& Ligue a palavra ao que ela mostra. | Match the word with what it shows. | Une la palabra con lo que muestra. :: hombre = uma letra muda | a silent letter | una letra muda ;; perro = um r longo | a long r | una erre larga ;; niño = som de «nh» | the sound "ny" | la letra eñe ;; cielo = c que muda de som na Espanha | c that changes sound in Spain | una ce que cambia de sonido en España :: {h} não soa, {rr} vibra, {ñ} é «nh», e o {c} antes de {i} varia conforme a região. | {h} is silent, {rr} is trilled, {ñ} is "ny", and {c} before {i} varies by region. | La {h} no suena, la {rr} vibra, la {ñ} es una letra propia, y la {c} ante {i} varía según la región.
+
+# A sílaba forte e o acento | Stress and the written accent | La sílaba fuerte y la tilde
+~ camino, verdad, corazón, lámpara
+@ som
+% PSA.119.105, JHN.14.6
+<pt
+Toda palavra tem uma sílaba mais forte. Duas regras dizem qual é, e o acento escrito marca quem foge delas.
+
+## Regra 1
+
+Palavra terminada em vogal, {n} ou {s} tem força na penúltima sílaba: {camino} «caminho», {joven} «jovem», {lunes} «segunda-feira».
+
+## Regra 2
+
+Palavra terminada em outra consoante tem força na última: {verdad} «verdade», {amor} «amor», {cantar} «cantar».
+
+## Quando foge, leva acento
+
+{corazón} termina em {n}, mas a força está na última. {árbol} «árvore» termina em {l}, mas a força está na penúltima. Se a força cai na antepenúltima, há acento em qualquer caso: {lámpara} «lâmpada», {espíritu} «espírito».
+
+## Um acento só
+
+O espanhol usa apenas o agudo, a {tilde}. Não há circunflexo nem crase.
+
+## Vogais separadas
+
+Um {i} ou {u} forte ao lado de {a}, {e}, {o} leva acento: {día} «dia», {María}. O acento mostra que são duas sílabas.
+
+## Palavras gêmeas
+
+Às vezes o acento só distingue o sentido: {tú} «tu» e {tu} «teu», {él} «ele» e {el} «o», {sí} «sim» e {si} «se».
+>
+<en
+Every word has one syllable that is stronger. Two rules tell you which, and the written accent marks the words that break them.
+
+## Rule 1
+
+A word ending in a vowel, {n} or {s} is stressed on the next-to-last syllable: {camino} "way", {joven} "young", {lunes} "Monday".
+
+## Rule 2
+
+A word ending in any other consonant is stressed on the last one: {verdad} "truth", {amor} "love", {cantar} "to sing".
+
+## Rule breakers take an accent
+
+{corazón} ends in {n}, but the last syllable is strong. {árbol} "tree" ends in {l}, but the next-to-last is strong. When the stress falls three syllables from the end, there is an accent in every case: {lámpara} "lamp", {espíritu} "spirit".
+
+## One accent only
+
+Spanish has a single stress mark, which rises to the right. Its Spanish name is {tilde}, a word English keeps for the wave over {ñ}.
+
+## Separated vowels
+
+A strong {i} or {u} next to {a}, {e}, {o} takes an accent: {día} "day", {María}. The accent shows that there are two syllables.
+
+## Twin words
+
+Sometimes the accent only separates meanings: {tú} "you" and {tu} "your", {él} "he" and {el} "the", {sí} "yes" and {si} "if".
+>
+<es
+Toda palabra tiene una sílaba más fuerte. Dos reglas dicen cuál es, y el acento escrito marca las palabras que se apartan de ellas.
+
+## Regla 1
+
+La palabra terminada en vocal, {n} o {s} lleva la fuerza en la penúltima sílaba: {camino}, {joven}, {lunes}. Se llama llana o grave.
+
+## Regla 2
+
+La palabra terminada en otra consonante lleva la fuerza en la última: {verdad}, {amor}, {cantar}. Se llama aguda.
+
+## Si se aparta, lleva tilde
+
+{corazón} termina en {n}, pero la fuerza está en la última. {árbol} termina en {l}, pero la fuerza está en la penúltima. Si la fuerza cae en la antepenúltima, la palabra es esdrújula y hay acento en todos los casos: {lámpara}, {espíritu}.
+
+## Un solo acento
+
+El español usa un único signo para la fuerza, la {tilde}, que sube hacia la derecha.
+
+## Vocales separadas
+
+Una {i} o una {u} fuerte al lado de {a}, {e}, {o} lleva acento: {día}, {María}. El acento muestra que son dos sílabas.
+
+## Palabras gemelas
+
+A veces el acento solo distingue el sentido: {tú} es la persona y {tu} indica posesión; {él} es la persona y {el} es el artículo; {sí} afirma y {si} pone una condición.
+>
+v camino: caminho | way, road | vía, senda
+v verdad: verdade | truth | lo que es cierto
+v árbol: árvore | tree | planta alta con tronco
+v lámpara: lâmpada, candeia | lamp | objeto que da luz
+v espíritu: espírito | spirit | ser sin cuerpo; aliento interior
+v día: dia | day | tiempo entre dos noches; veinticuatro horas
+v amor: amor | love | cariño profundo
+v joven: jovem | young | de poca edad
+v ángel: anjo | angel | mensajero de Dios
+v cantar: cantar | to sing | hacer música con la voz
+r Final em vogal, {n} ou {s}: força na penúltima. Outra consoante: força na última. | Ending in a vowel, {n} or {s}: stress on the next-to-last. Any other consonant: stress on the last. | Final en vocal, {n} o {s}: fuerza en la penúltima. Otra consonante: fuerza en la última.
+r Quem foge da regra leva acento: {corazón}, {árbol}. | Words that break the rule take an accent: {corazón}, {árbol}. | La palabra que se aparta de la regla lleva tilde: {corazón}, {árbol}.
+r Força na antepenúltima: há acento, como em {lámpara}. | Stress three syllables from the end: there is an accent, as in {lámpara}. | Fuerza en la antepenúltima: hay tilde, como en {lámpara}.
+n Pontuação de abertura | Opening marks | Signos de apertura :: Perguntas e exclamações têm um sinal também no começo, de cabeça para baixo: {¿Crees esto?} «Crês isto?». Ele não é acento, só avisa a entonação. | Questions and exclamations also have a mark at the start, upside down: {¿Crees esto?} "Do you believe this?". It is not an accent, it only announces the tone. | Las preguntas y las exclamaciones llevan un signo también al principio: {¿Crees esto?}. No es un acento, solo avisa de la entonación.
+x Lámpara es a mis pies tu palabra [PSA.119.105] :: Tua palavra é lâmpada para os meus pés. | Your word is a lamp to my feet. | Lo que dices alumbra mis pasos.
+x Yo soy el camino, y la verdad, y la vida [JHN.14.6] :: Eu sou o caminho, e a verdade, e a vida. | I am the way, and the truth, and the life. | Por mí se llega, y en mí están lo cierto y la vida.
+x María es joven. :: Maria é jovem. | Mary is young. | María tiene pocos años.
+t Onde está a força | Where the stress falls | Dónde está la fuerza
+h Sílaba forte | Strong syllable | Sílaba fuerte || Sem acento | No accent | Sin tilde || Com acento | With accent | Con tilde
+- última | last | última || verdad, cantar || corazón
+- penúltima | next-to-last | penúltima || camino, joven || árbol, ángel
+- antepenúltima | third from the end | antepenúltima || não há | none | no hay || lámpara, espíritu
+? Qual palavra tem força na última sílaba? | Which word is stressed on the last syllable? | ¿Qué palabra lleva la fuerza en la última sílaba? :: verdad ;; camino ;; ángel :: {verdad} termina em {d} e não tem acento, então a força fica no fim. | {verdad} ends in {d} and has no accent, so the stress stays at the end. | {verdad} termina en {d} y no lleva tilde, así que la fuerza queda al final.
+_ Complete: «___ eres mi Dios» (pronome, segunda pessoa do singular). | Fill in: "___ eres mi Dios" (pronoun, second person singular). | Completa: «___ eres mi Dios» (pronombre, segunda persona del singular). :: tú :: É a pessoa com quem se fala, não a posse. | It is the person spoken to, not possession. | Es la persona con quien se habla, no la posesión. :: Com acento, {tú} é o pronome. Sem acento, {tu} indica posse: {tu palabra}. | With an accent, {tú} is the pronoun. Without it, {tu} shows possession: {tu palabra}. | Con tilde, {tú} es el pronombre. Sin tilde, {tu} indica posesión: {tu palabra}.
+? Por que {árbol} leva acento? | Why does {árbol} have an accent? | ¿Por qué lleva tilde {árbol}? :: Termina em {l} e a força está na penúltima | It ends in {l} and the next-to-last is strong | Termina en {l} y la fuerza está en la penúltima ;; Termina em vogal | It ends in a vowel | Termina en vocal ;; A força está na última | The last syllable is strong | La fuerza está en la última :: Terminando em {l}, a regra pediria força na última. O acento avisa que ela está antes. | Since it ends in {l}, the rule would ask for stress on the last syllable. The accent warns that it comes earlier. | Al terminar en {l}, la regla pediría la fuerza en la última. La tilde avisa que está antes.
+& Ligue a palavra ao motivo do acento. | Match the word with the reason for its accent. | Une la palabra con el motivo de la tilde. :: corazón = força na última, termina em n | last syllable strong, ends in n | fuerza en la última, termina en n ;; ángel = força na penúltima, termina em l | next-to-last strong, ends in l | fuerza en la penúltima, termina en l ;; lámpara = força na antepenúltima | third from the end strong | fuerza en la antepenúltima ;; día = duas vogais que se separam | two vowels that separate | dos vocales que se separan :: Os três primeiros fogem da regra ou têm a força longe do fim. {día} separa {i} de {a}. | The first three break the rule or have the stress far from the end. {día} separates {i} from {a}. | Las tres primeras se apartan de la regla o llevan la fuerza lejos del final. {día} separa {i} de {a}.
+
+# O artigo definido | The definite article | El artículo definido
+~ el pan, la luz, los cielos, las aguas
+@ art
+% JHN.14.6, PHP.4.8, JHN.4.10
+<pt
+O artigo definido apresenta algo já conhecido. Ele concorda com o nome em gênero (masculino ou feminino) e em número (singular ou plural).
+
+## As quatro formas
+
+{el pan} «o pão», {la luz} «a luz», {los cielos} «os céus», {las aguas} «as águas».
+
+## Só duas contrações
+
+{a} + {el} dá {al}, e {de} + {el} dá {del}: {al cielo} «ao céu», {del cielo} «do céu». As outras ficam separadas: {de la casa}, {en el cielo}. O espanhol não tem formas como «no», «na» e «pelo».
+
+## Feminino com el
+
+Antes de um nome feminino singular que começa com {a} forte, usa-se {el}: {el agua}, {el alma}. O nome continua feminino: {el agua viva} «a água viva», {las aguas}.
+
+## O neutro lo
+
+{lo} vai com adjetivo e forma uma ideia: {lo bueno} «o que é bom», {lo justo} «o que é justo». Não acompanha nome: «o livro» é {el libro}.
+>
+<en
+The definite article is "the". In Spanish it agrees with the noun in gender (masculine or feminine) and in number (singular or plural).
+
+## The four forms
+
+{el pan} "the bread", {la luz} "the light", {los cielos} "the heavens", {las aguas} "the waters". Spanish also uses it where English has no article, for things in general: {la vida} "life", {el amor} "love".
+
+## Only two contractions
+
+{a} + {el} gives {al}, and {de} + {el} gives {del}: {al cielo} "to heaven", {del cielo} "from heaven". The others stay apart: {de la casa}, {en el cielo}.
+
+## Feminine with el
+
+Before a feminine singular noun that begins with a stressed {a}, use {el}: {el agua} "the water", {el alma} "the soul". The noun is still feminine: {el agua viva} "the living water", {las aguas}.
+
+## The neuter lo
+
+{lo} goes with an adjective and makes an idea: {lo bueno} "what is good", {lo justo} "what is just". It does not go with a noun: "the book" is {el libro}.
+>
+<es
+El artículo definido presenta algo ya conocido o único. Concuerda con el nombre en género (masculino o femenino) y en número (singular o plural).
+
+## Las cuatro formas
+
+{el pan}, {la luz}, {los cielos}, {las aguas}. El artículo {el} no lleva tilde; con tilde es el pronombre.
+
+## Solo dos contracciones
+
+{a} + {el} da {al}, y {de} + {el} da {del}: {al cielo}, {del cielo}. Las demás combinaciones quedan separadas: {de la casa}, {en el cielo}.
+
+## Femenino con el
+
+Ante un nombre femenino singular que empieza con {a} fuerte se usa {el}: {el agua}, {el alma}. El nombre sigue siendo femenino, y se nota en el adjetivo y en el plural: {el agua viva}, {las aguas}.
+
+## El neutro lo
+
+{lo} va con un adjetivo y forma una idea general: {lo bueno} es todo aquello que es bueno, {lo justo} es todo aquello que es justo. No acompaña a un nombre: se dice {el libro}.
+>
+v pan: pão | bread | alimento de harina
+v luz: luz | light | claridad
+v agua: água | water | líquido que se bebe
+v alma: alma | soul | parte espiritual del ser humano
+v casa: casa | house | vivienda
+v libro: livro | book | hojas escritas y unidas
+v templo: templo | temple | edificio para el culto
+v bueno: bom | good | que tiene bondad
+v justo: justo | just, right | conforme a la justicia
+v vivo: vivo | living | que tiene vida
+r {el}, {la}, {los}, {las} concordam com o nome. | {el}, {la}, {los}, {las} agree with the noun. | {el}, {la}, {los}, {las} concuerdan con el nombre.
+r Só {a} + {el} e {de} + {el} se juntam: {al}, {del}. | Only {a} + {el} and {de} + {el} merge: {al}, {del}. | Solo se unen {a} + {el} y {de} + {el}: {al}, {del}.
+r {lo} + adjetivo = uma ideia; não vai com nome. | {lo} + adjective makes an idea; it does not go with a noun. | {lo} + adjetivo forma una idea; no va con un nombre.
+n Quando el não aparece | When la stays | Cuándo se mantiene la :: A troca só vale para {a} forte. {la amistad} «a amizade» começa com {a} fraco e mantém {la}. | The change is only for a stressed {a}. {la amistad} "friendship" begins with an unstressed {a} and keeps {la}. | El cambio solo vale para la {a} fuerte. {la amistad} empieza con {a} débil y mantiene {la}.
+x nadie viene al Padre, sino por mí [JHN.14.6] :: Ninguém vem ao Pai senão por mim. | No one comes to the Father except through me. | Solo por medio de mí se llega al Padre.
+x todo lo honesto, todo lo justo, todo lo puro [PHP.4.8] :: Tudo o que é honesto, tudo o que é justo, tudo o que é puro | all that is honorable, all that is just, all that is pure | cuanto es digno, recto y limpio
+x El agua del río es clara. :: A água do rio é clara. | The water of the river is clear. | El río tiene agua limpia.
+t O artigo definido | The definite article | El artículo definido
+h Gênero | Gender | Género || Singular || Plural
+- masculino | masculine | masculino || el pan || los panes
+- feminino | feminine | femenino || la luz || las luces
+- feminino com a forte | feminine, stressed a | femenino con a fuerte || el agua || las aguas
+- neutro | neuter | neutro || lo bueno || não há | none | no hay
+? Qual artigo vai antes de {agua}? | Which article goes before {agua}? | ¿Qué artículo va delante de {agua}? :: el ;; la ;; lo :: {agua} é feminino, mas começa com {a} forte. No plural volta {las aguas}. | {agua} is feminine but begins with a stressed {a}. In the plural it is {las aguas}. | {agua} es femenino, pero empieza con {a} fuerte. En plural vuelve {las aguas}.
+_ Complete: «Voy ___ templo» («Vou ao templo»). | Fill in: "Voy ___ templo" ("I am going to the temple"). | Completa: «Voy ___ templo» (indica dirección). :: al :: Uma palavra só, com a preposição e o artigo. | One word, with the preposition and the article. | Una sola palabra, con la preposición y el artículo. :: {templo} é masculino singular, e {a} + {el} se escreve {al}. | {templo} is masculine singular, and {a} + {el} is written {al}. | {templo} es masculino singular, y {a} + {el} se escribe {al}.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Vengo del templo ;; Vengo de el templo ;; Vengo del casa :: {de} + {el} se juntam em {del}. {casa} é feminino e pede {de la}. | {de} + {el} merge into {del}. {casa} is feminine and needs {de la}. | {de} + {el} se unen en {del}. {casa} es femenino y pide {de la}.
+& Ligue o artigo ao nome. | Match the article with the noun. | Une el artículo con el nombre. :: el = pan ;; la = luz ;; los = cielos ;; las = aguas :: O artigo mostra o gênero e o número do nome. | The article shows the gender and number of the noun. | El artículo muestra el género y el número del nombre.
+
+# O artigo indefinido | The indefinite article | El artículo indefinido
+~ un pastor, una mujer, unos pescadores
+@ art
+% JHN.4.7, JHN.3.1, MRK.4.36
+<pt
+O artigo indefinido apresenta algo pela primeira vez. As formas são {un}, {una}, {unos}, {unas}.
+
+## un e uno
+
+Antes de um nome masculino se escreve {un}: {un hombre} «um homem». {uno}, com {-o}, fica sozinho ou serve para contar: {uno de los doce} «um dos doze».
+
+## O feminino
+
+{una mujer} «uma mulher», {una casa}. Antes de {a} forte, o uso comum é {un}: {un alma} «uma alma».
+
+## O plural
+
+{unos} e {unas} querem dizer «alguns, algumas»: {unos pastores} «uns pastores». Antes de um número, indicam quantidade aproximada: {unos veinte hombres} «uns vinte homens».
+
+## Quando ele some
+
+Antes de {otro} «outro», {medio} «meio», {cien} «cem» e {mil} «mil» não se usa {un}: {otro día} «outro dia», {medio pan} «meio pão». Também se omite com a profissão simples: {Pedro es pescador} «Pedro é pescador». Com um adjetivo, ele volta: {es un buen pastor} «é um bom pastor».
+>
+<en
+The indefinite article, "a" or "an", presents something for the first time. The forms are {un}, {una}, {unos}, {unas}.
+
+## un and uno
+
+Before a masculine noun write {un}: {un hombre} "a man". {uno}, with {-o}, stands alone or is used for counting: {uno de los doce} "one of the twelve".
+
+## The feminine
+
+{una mujer} "a woman", {una casa} "a house". Before a stressed {a}, the usual form is {un}: {un alma} "a soul".
+
+## The plural
+
+{unos} and {unas} mean "some": {unos pastores} "some shepherds". Before a number they mean "about": {unos veinte hombres} "about twenty men".
+
+## When it disappears
+
+Before {otro} "another", {medio} "half a", {cien} "a hundred" and {mil} "a thousand" there is no {un}: {otro día} "another day", {medio pan} "half a loaf". A plain profession has none either: {Pedro es pescador} "Peter is a fisherman". With an adjective it returns: {es un buen pastor} "he is a good shepherd".
+>
+<es
+El artículo indefinido presenta algo por primera vez. Las formas son {un}, {una}, {unos}, {unas}.
+
+## un y uno
+
+Ante un nombre masculino se escribe {un}: {un hombre}. {uno}, con {-o}, va solo o sirve para contar: {uno de los doce}.
+
+## El femenino
+
+{una mujer}, {una casa}. Ante {a} fuerte, lo más usado es {un}: {un alma}. El nombre sigue siendo femenino.
+
+## El plural
+
+{unos} y {unas} equivalen a «algunos» y «algunas»: {unos pastores}. Ante un número indican una cantidad aproximada: {unos veinte hombres} son más o menos veinte.
+
+## Cuando desaparece
+
+Ante {otro}, {medio}, {cien} y {mil} no se pone {un}: {otro día}, {medio pan}. Tampoco se pone con la profesión sola: {Pedro es pescador}. Con un adjetivo que valora, vuelve: {es un buen pastor}.
+>
+v pastor: pastor | shepherd | el que cuida el rebaño
+v mujer: mulher | woman | persona adulta de sexo femenino
+v pescador: pescador | fisherman | el que pesca
+v barca: barco pequeno | boat | embarcación pequeña
+v otro: outro | another, other | distinto, diferente
+v medio: meio | half | la mitad de algo
+v uno: um | one | el primer número
+v doce: doze | twelve | diez más dos
+v veinte: vinte | twenty | dos veces diez
+v cien: cem | a hundred | diez veces diez
+r {un} antes do nome; {uno} sozinho. | {un} before the noun; {uno} alone. | {un} ante el nombre; {uno} solo.
+r Sem {un} antes de {otro}, {medio}, {cien}, {mil}. | No {un} before {otro}, {medio}, {cien}, {mil}. | Sin {un} ante {otro}, {medio}, {cien}, {mil}.
+r {unos} + número = «mais ou menos». | {unos} + number means "about". | {unos} + número significa «más o menos».
+n Um outro | Another | Un error frecuente :: Em português se pode dizer «um outro homem». Em espanhol é {otro hombre}, sem artigo antes. | English "another" is "an" + "other", but Spanish just says {otro hombre}, with no article before it. | Por influencia de otras lenguas se oye a veces el artículo antes de {otro}. Lo correcto es {otro hombre}, sin él.
+x Vino una mujer de Samaria a sacar agua [JHN.4.7] :: Veio uma mulher de Samaria tirar água. | A woman of Samaria came to draw water. | Una samaritana llegó por agua.
+x Había un hombre de los fariseos [JHN.3.1] :: Havia um homem dentre os fariseus. | There was a man of the Pharisees. | Existía cierto fariseo.
+x y había también con él otras barcas [MRK.4.36] :: E havia também com ele outros barcos. | And there were also other boats with him. | Y lo acompañaban más embarcaciones.
+t O artigo indefinido | The indefinite article | El artículo indefinido
+h Gênero | Gender | Género || Singular || Plural
+- masculino | masculine | masculino || un pastor || unos pastores
+- feminino | feminine | femenino || una mujer || unas mujeres
+? Como se diz «outro dia»? | How do you say "another day"? | ¿Qué forma es correcta? :: otro día ;; un otro día ;; uno otro día :: {otro} não aceita {un} antes. | {otro} does not take {un} before it. | {otro} no admite {un} delante.
+_ Complete com o artigo indefinido: «Vino ___ mujer» («Veio uma mulher»). | Fill in with the indefinite article: "Vino ___ mujer" ("A woman came"). | Completa con el artículo indefinido: «Vino ___ mujer». :: una :: Feminino singular. | Feminine singular. | Femenino singular. :: {mujer} é feminino singular, por isso {una}. | {mujer} is feminine singular, hence {una}. | {mujer} es femenino singular, por eso {una}.
+? {unos veinte hombres} quer dizer: | {unos veinte hombres} means: | {unos veinte hombres} quiere decir: :: mais ou menos vinte homens | about twenty men | más o menos veinte hombres ;; exatamente vinte homens | exactly twenty men | exactamente veinte hombres ;; vinte vezes um homem | twenty times one man | veinte veces un hombre :: Antes de número, {unos} indica quantidade aproximada. | Before a number, {unos} shows an approximate amount. | Ante un número, {unos} indica cantidad aproximada.
+& Ligue o artigo ao nome. | Match the article with the noun. | Une el artículo con el nombre. :: un = pastor ;; una = barca ;; unos = pescadores ;; unas = mujeres :: O artigo segue o gênero e o número do nome. | The article follows the gender and number of the noun. | El artículo sigue el género y el número del nombre.
+
+# O gênero dos nomes | The gender of nouns | El género de los nombres
+~ la verdad, el problema, la mano
+@ nome
+% MAT.6.13, EPH.2.8
+<pt
+Todo nome espanhol é masculino ou feminino. Quase sempre o gênero coincide com o do português, e as exceções se aprendem com o artigo.
+
+## O final ajuda
+
+Em geral, {-o} é masculino e {-a} é feminino: {el libro}, {la casa}. São femininos os nomes em {-ción}, {-dad} e {-tud}: {la oración} «a oração», {la verdad}, {la multitud}. São masculinos os nomes em {-aje}: {el viaje} «a viagem».
+
+## Fora da regra
+
+{la mano} «a mão» é feminino. {el día} é masculino, e também vários nomes em {-ma} que vêm do grego: {el problema}, {el tema}, {el idioma} «o idioma».
+
+## Pessoas
+
+{-o} vira {-a}: {el hijo}, {la hija}. Outros têm palavra própria: {el hombre}, {la mujer}; {el rey}, {la reina}. Alguns só trocam o artigo: {el testigo} «a testemunha», homem, e {la testigo}, mulher.
+
+## Mesmo nome, dois sentidos
+
+{el orden} é a arrumação, {la orden} é o mandado. {el capital} é o dinheiro, {la capital} é a cidade.
+>
+<en
+Every Spanish noun is masculine or feminine, even when it names a thing. English has no such system, so learn each noun with its article.
+
+## The ending helps
+
+As a rule, {-o} is masculine and {-a} is feminine: {el libro}, {la casa}. Nouns in {-ción}, {-dad} and {-tud} are feminine: {la oración} "prayer", {la verdad}, {la multitud}. Nouns in {-aje} are masculine: {el viaje} "the journey".
+
+## Outside the rule
+
+{la mano} "the hand" is feminine. {el día} is masculine, and so are several nouns in {-ma} that come from Greek: {el problema}, {el tema}, {el idioma} "the language".
+
+## People
+
+{-o} becomes {-a}: {el hijo}, {la hija} "the daughter". Others have a separate word: {el hombre}, {la mujer}; {el rey}, {la reina} "the queen". Some only change the article: {el testigo} "the witness", a man, and {la testigo}, a woman.
+
+## One noun, two meanings
+
+{el orden} is the arrangement, {la orden} is the command. {el capital} is money, {la capital} is the city.
+>
+<es
+Todo nombre español es masculino o femenino, también el de las cosas. El artículo y el adjetivo lo muestran.
+
+## El final ayuda
+
+En general, {-o} es masculino y {-a} es femenino: {el libro}, {la casa}. Son femeninos los nombres en {-ción}, {-dad} y {-tud}: {la oración}, {la verdad}, {la multitud}. Son masculinos los nombres en {-aje}: {el viaje}.
+
+## Fuera de la regla
+
+{la mano} es femenino. {el día} es masculino, y también varios nombres en {-ma} que vienen del griego: {el problema}, {el tema}, {el idioma}.
+
+## Personas
+
+{-o} pasa a {-a}: {el hijo}, {la hija}. Otros tienen palabra propia: {el hombre}, {la mujer}; {el rey}, {la reina}. Algunos solo cambian el artículo: {el testigo} si es varón y {la testigo} si es mujer.
+
+## Un nombre, dos sentidos
+
+{el orden} es la buena disposición de las cosas, {la orden} es el mandato. {el capital} es el dinero, {la capital} es la ciudad.
+>
+v mano: mão | hand | parte del cuerpo con cinco dedos
+v oración: oração | prayer; sentence | palabras dirigidas a Dios; frase
+v viaje: viagem | journey | recorrido de un lugar a otro
+v problema: problema | problem | dificultad
+v hija: filha | daughter | mujer respecto de sus padres
+v reina: rainha | queen | mujer que gobierna un reino
+v testigo: testemunha | witness | quien vio algo y lo cuenta
+v poder: poder | power | fuerza, autoridad
+v gracia: graça | grace | favor que no se merece
+v multitud: multidão | crowd | gran número de personas
+r {-ción}, {-dad}, {-tud}: femininos. {-aje}: masculino. | {-ción}, {-dad}, {-tud}: feminine. {-aje}: masculine. | {-ción}, {-dad}, {-tud}: femeninos. {-aje}: masculino.
+r {la mano} é feminino; {el día} e {el problema} são masculinos. | {la mano} is feminine; {el día} and {el problema} are masculine. | {la mano} es femenino; {el día} y {el problema} son masculinos.
+r O artigo pode mudar o sentido: {el orden}, {la orden}. | The article can change the meaning: {el orden}, {la orden}. | El artículo puede cambiar el sentido: {el orden}, {la orden}.
+n Atenção a estes | Watch these | Atención a estos :: Trocam de gênero em relação ao português: {la leche} «o leite», {la sangre} «o sangue», {la sal} «o sal», {la nariz} «o nariz», {el árbol} «a árvore», {el dolor} «a dor», {el color} «a cor», {el puente} «a ponte». | The ending does not tell you the gender of these: {la leche} "milk", {la sangre} "blood", {la sal} "salt", {la nariz} "nose", {el árbol} "tree", {el dolor} "pain", {el color} "color", {el puente} "bridge". | El final no dice el género de estos, y varios tienen el género contrario en otras lenguas cercanas: {la leche}, {la sangre}, {la sal}, {la nariz}, {el árbol}, {el dolor}, {el color}, {el puente}.
+x porque tuyo es el reino, y el poder, y la gloria [MAT.6.13] :: Porque teu é o reino, e o poder, e a glória. | For yours is the kingdom, and the power, and the glory. | Pues a ti te pertenecen el reinado, la fuerza y la honra.
+x Porque por gracia sois salvos por medio de la fe [EPH.2.8] :: Porque pela graça sois salvos, por meio da fé. | For by grace you are saved, through faith. | Dios los salva como regalo, cuando creen.
+x La mano del rey es fuerte. :: A mão do rei é forte. | The king's hand is strong. | El rey tiene la mano firme.
+t O final e o gênero | Ending and gender | El final y el género
+h Final | Ending | Final || Gênero | Gender | Género || Exemplo | Example | Ejemplo
+- -ción || feminino | feminine | femenino || la oración
+- -dad || feminino | feminine | femenino || la verdad
+- -tud || feminino | feminine | femenino || la multitud
+- -aje || masculino | masculine | masculino || el viaje
+- -ma (do grego) | -ma (from Greek) | -ma (del griego) || masculino | masculine | masculino || el problema
+? Qual destes nomes é masculino? | Which of these nouns is masculine? | ¿Cuál de estos nombres es masculino? :: idioma ;; oración ;; mano :: {idioma} vem do grego e é masculino, apesar do {-a}. {mano} é feminino, apesar do {-o}. | {idioma} comes from Greek and is masculine despite the {-a}. {mano} is feminine despite the {-o}. | {idioma} viene del griego y es masculino, a pesar de la {-a}. {mano} es femenino, a pesar de la {-o}.
+_ Ponha o artigo definido: «___ verdad». | Add the definite article: "___ verdad". | Pon el artículo definido: «___ verdad». :: la :: Olhe o final em -dad. | Look at the ending -dad. | Mira el final en -dad. :: Os nomes em {-dad} são femininos: {la verdad}. | Nouns in {-dad} are feminine: {la verdad}. | Los nombres en {-dad} son femeninos: {la verdad}.
+? {la orden del rey} é: | {la orden del rey} is: | {la orden del rey} es: :: o que o rei manda | what the king commands | lo que el rey manda ;; a arrumação do palácio | how the palace is arranged | la buena disposición del palacio ;; o dinheiro do rei | the king's money | el dinero del rey :: Com {la}, {orden} é um mandado. Com {el}, é a boa disposição das coisas. | With {la}, {orden} is a command. With {el}, it is an arrangement. | Con {la}, {orden} es un mandato. Con {el}, es la disposición de las cosas.
+& Ligue o masculino ao feminino. | Match the masculine with the feminine. | Une el masculino con el femenino. :: el hijo = la hija ;; el hombre = la mujer ;; el rey = la reina ;; el testigo = la testigo :: Uns trocam o final, outros têm palavra própria, e {testigo} só troca o artigo. | Some change the ending, others have a separate word, and {testigo} only changes the article. | Unos cambian el final, otros tienen palabra propia, y {testigo} solo cambia el artículo.
+
+# O plural dos nomes | The plural of nouns | El plural de los nombres
+~ libros, verdades, luces, corazones
+@ nome
+% ROM.8.38, JHN.1.5
+<pt
+O plural espanhol termina em {-s}. O que muda é se entra um {e} antes.
+
+## Depois de vogal: -s
+
+{libro}, {libros}; {casa}, {casas}; {hombre}, {hombres}.
+
+## Depois de consoante: -es
+
+{verdad}, {verdades}; {flor}, {flores}; {rey}, {reyes}. O final {-ción} faz {-ciones}: {oración}, {oraciones} «orações». Não há plurais como «-ões», «-ães» ou «-ais»: {animal} faz {animales}.
+
+## z vira c
+
+{luz}, {luces}; {voz}, {voces} «vozes»; {vez}, {veces} «vezes».
+
+## Os que não mudam
+
+Os que terminam em {-s} sem força na última sílaba ficam iguais: {el lunes}, {los lunes}; {la crisis}, {las crisis}.
+
+## O acento acompanha a regra
+
+A sílaba forte continua a mesma, e o acento some ou aparece: {corazón}, {corazones}; {joven}, {jóvenes}.
+
+## Homens e mulheres juntos
+
+O masculino plural serve ao grupo misto: {los hijos} pode ser «os filhos e as filhas», e {los padres}, «os pais».
+>
+<en
+The Spanish plural ends in {-s}. The question is whether an {e} comes before it.
+
+## After a vowel: -s
+
+{libro}, {libros}; {casa}, {casas}; {hombre}, {hombres}.
+
+## After a consonant: -es
+
+{verdad}, {verdades}; {flor}, {flores} "flowers"; {rey}, {reyes}. The ending {-ción} makes {-ciones}: {oración}, {oraciones} "prayers". In the same way {animal} makes {animales}.
+
+## z becomes c
+
+{luz}, {luces}; {voz}, {voces} "voices"; {vez}, {veces} "times".
+
+## The ones that do not change
+
+Words ending in {-s} without stress on the last syllable stay the same: {el lunes}, {los lunes}; {la crisis}, {las crisis}.
+
+## The accent follows the rule
+
+The strong syllable stays the same, and the written accent goes or comes: {corazón}, {corazones}; {joven}, {jóvenes}.
+
+## Men and women together
+
+The masculine plural covers a mixed group: {los hijos} can be "sons and daughters", and {los padres}, "the parents".
+>
+<es
+El plural del español termina en {-s}. Lo que cambia es si entra una {e} antes.
+
+## Tras vocal: -s
+
+{libro}, {libros}; {casa}, {casas}; {hombre}, {hombres}.
+
+## Tras consonante: -es
+
+{verdad}, {verdades}; {flor}, {flores}; {rey}, {reyes}. El final {-ción} hace {-ciones}: {oración}, {oraciones}. Del mismo modo, {animal} hace {animales}.
+
+## La z pasa a c
+
+{luz}, {luces}; {voz}, {voces}; {vez}, {veces}. El sonido no cambia, solo la letra.
+
+## Los que no cambian
+
+Los que terminan en {-s} sin fuerza en la última sílaba quedan iguales: {el lunes}, {los lunes}; {la crisis}, {las crisis}. El artículo muestra el número.
+
+## La tilde sigue la regla
+
+La sílaba fuerte es la misma, y la tilde desaparece o aparece: {corazón}, {corazones}; {joven}, {jóvenes}.
+
+## Hombres y mujeres juntos
+
+El masculino plural sirve para el grupo mixto: {los hijos} puede incluir a las hijas, y {los padres} suele ser el padre y la madre.
+>
+v flor: flor | flower | parte de la planta con pétalos
+v voz: voz | voice | sonido que sale de la boca al hablar
+v vez: vez | time, occasion | ocasión
+v lunes: segunda-feira | Monday | día que sigue al domingo
+v animal: animal | animal | ser vivo que siente y se mueve
+v padres=padre: pais | parents | el padre y la madre
+v tinieblas=tiniebla: trevas | darkness | falta de luz
+v muerte: morte | death | fin de la vida
+v crisis: crise | crisis | momento difícil
+v hermano: irmão | brother | hijo de los mismos padres
+r Vogal + {-s}; consoante + {-es}. | Vowel + {-s}; consonant + {-es}. | Vocal + {-s}; consonante + {-es}.
+r {-z} faz {-ces}: {luz}, {luces}. | {-z} makes {-ces}: {luz}, {luces}. | {-z} hace {-ces}: {luz}, {luces}.
+r {corazón} perde o acento em {corazones}; {joven} ganha em {jóvenes}. | {corazón} loses the accent in {corazones}; {joven} gains one in {jóvenes}. | {corazón} pierde la tilde en {corazones}; {joven} la gana en {jóvenes}.
+n Padre e pai | The word padre | La palabra padre :: {el padre} é «o pai»; também se usa para «o padre». {los padres} costuma ser «os pais», pai e mãe. | {el padre} is "the father"; it is also used for a priest. {los padres} is usually "the parents", father and mother. | {el padre} es el hombre que tiene hijos; también se llama así al sacerdote. {los padres} suele ser el padre y la madre juntos.
+x que ni la muerte, ni la vida, ni ángeles [ROM.8.38] :: Que nem a morte, nem a vida, nem anjos | that neither death, nor life, nor angels | que ni morir, ni vivir, ni los seres celestiales
+x y las tinieblas no prevalecieron contra ella [JHN.1.5] :: E as trevas não prevaleceram contra ela. | And the darkness did not prevail against it. | Y la oscuridad no pudo con ella.
+x Los corazones de los jóvenes cantan. :: Os corações dos jovens cantam. | The hearts of the young people sing. | La gente de poca edad está alegre por dentro.
+t Como se faz o plural | How to make the plural | Cómo se hace el plural
+h Final | Ending | Final || Singular || Plural
+- vogal | vowel | vocal || casa || casas
+- consoante | consonant | consonante || flor || flores
+- -z || voz || voces
+- -ción || oración || oraciones
+- -s sem força | unstressed -s | -s sin fuerza || el lunes || los lunes
+? Qual é o plural de {voz}? | What is the plural of {voz}? | ¿Cuál es el plural de {voz}? :: voces ;; vozes ;; vozs :: Antes de {e}, o {z} se escreve {c}. | Before {e}, {z} is written {c}. | Ante {e}, la {z} se escribe {c}.
+_ Ponha no plural: «el corazón, los ___». | Put in the plural: "el corazón, los ___". | Pon en plural: «el corazón, los ___». :: corazones :: Consoante no final, e cuidado com o acento. | A consonant at the end, and mind the accent. | Consonante al final, y cuidado con la tilde. :: Junta-se {-es}. A força cai na penúltima, e a palavra em {-s} já não precisa de acento. | Add {-es}. The stress falls on the next-to-last syllable, so the word in {-s} no longer needs an accent. | Se añade {-es}. La fuerza cae en la penúltima, y la palabra en {-s} ya no necesita tilde.
+? Qual nome fica igual no plural? | Which noun stays the same in the plural? | ¿Qué nombre queda igual en plural? :: lunes ;; rey ;; flor :: {lunes} termina em {-s} sem força na última sílaba: {los lunes}. {rey} faz {reyes}. | {lunes} ends in {-s} without stress on the last syllable: {los lunes}. {rey} makes {reyes}. | {lunes} termina en {-s} sin fuerza en la última sílaba: {los lunes}. {rey} hace {reyes}.
+& Ligue o singular ao plural. | Match the singular with the plural. | Une el singular con el plural. :: la luz = las luces ;; la ley = las leyes ;; la oración = las oraciones ;; el hermano = los hermanos :: Vogal pede {-s}, consoante pede {-es}, e {z} vira {c}. | A vowel takes {-s}, a consonant takes {-es}, and {z} becomes {c}. | La vocal pide {-s}, la consonante pide {-es}, y la {z} pasa a {c}.
+
+# Os adjetivos | Adjectives | Los adjetivos
+~ el buen pastor, un mandamiento nuevo
+@ adj
+% JHN.10.11, JHN.13.34, JHN.15.1
+<pt
+O adjetivo diz como é o nome e concorda com ele em gênero e número.
+
+## A concordância
+
+Os terminados em {-o} têm quatro formas: {nuevo}, {nueva}, {nuevos}, {nuevas}. Os em {-e} e muitos em consoante mudam só no plural: {fuerte}, {fuertes}; {fácil}, {fáciles}. Os de lugar em consoante ganham {-a}: {español}, {española}; e também os em {-dor}: {trabajador}, {trabajadora}.
+
+## O lugar
+
+O normal é vir depois do nome: {la vid verdadera} «a videira verdadeira». Antes, ele dá uma avaliação ou destaca uma qualidade: {el buen pastor}.
+
+## Os que encurtam
+
+Antes de um nome masculino singular, {bueno}, {malo}, {primero} e {tercero} perdem o {-o}: {buen día}, {mal día}, {primer día}, {tercer día}. {grande} vira {gran} antes dos dois gêneros: {gran gozo} «grande alegria», {gran voz} «grande voz».
+
+## O lugar muda o sentido
+
+{un hombre pobre} não tem dinheiro; {un pobre hombre} é digno de pena. {un hombre grande} é alto; {un gran hombre} é notável.
+>
+<en
+An adjective tells what the noun is like and, unlike in English, agrees with it in gender and number.
+
+## Agreement
+
+Those in {-o} have four forms: {nuevo}, {nueva}, {nuevos}, {nuevas} "new". Those in {-e} and many in a consonant change only in the plural: {fuerte}, {fuertes} "strong"; {fácil}, {fáciles} "easy". Adjectives of place in a consonant add {-a}: {español}, {española}; so do those in {-dor}: {trabajador}, {trabajadora} "hard-working".
+
+## The place
+
+Normally it comes after the noun: {la vid verdadera} "the true vine". Before the noun, it gives a judgment or highlights a quality: {el buen pastor}.
+
+## The ones that shorten
+
+Before a masculine singular noun, {bueno}, {malo}, {primero} and {tercero} lose the {-o}: {buen día}, {mal día}, {primer día}, {tercer día}. {grande} becomes {gran} before both genders: {gran gozo} "great joy", {gran voz} "great voice".
+
+## The place changes the meaning
+
+{un hombre pobre} has no money; {un pobre hombre} is to be pitied. {un hombre grande} is big; {un gran hombre} is a great man.
+>
+<es
+El adjetivo dice cómo es el nombre y concuerda con él en género y número.
+
+## La concordancia
+
+Los terminados en {-o} tienen cuatro formas: {nuevo}, {nueva}, {nuevos}, {nuevas}. Los terminados en {-e} y muchos en consonante cambian solo en plural: {fuerte}, {fuertes}; {fácil}, {fáciles}. Los de lugar en consonante añaden {-a}: {español}, {española}; y también los en {-dor}: {trabajador}, {trabajadora}.
+
+## El lugar
+
+Lo normal es que vaya después del nombre: {la vid verdadera}. Delante, expresa una valoración o destaca una cualidad: {el buen pastor}.
+
+## Los que se acortan
+
+Ante un nombre masculino singular, {bueno}, {malo}, {primero} y {tercero} pierden la {-o}: {buen día}, {mal día}, {primer día}, {tercer día}. {grande} pasa a {gran} ante los dos géneros: {gran gozo}, {gran voz}. Este acortamiento se llama apócope.
+
+## El lugar cambia el sentido
+
+{un hombre pobre} no tiene dinero; {un pobre hombre} da lástima. {un hombre grande} es corpulento; {un gran hombre} es notable.
+>
+v nuevo: novo | new | que acaba de hacerse o aparecer
+v fuerte: forte | strong | que tiene fuerza
+v fácil: fácil | easy | que cuesta poco trabajo
+v verdadero: verdadeiro | true | que es cierto, auténtico
+v grande: grande | big, great | de mucho tamaño o importancia
+v malo: mau | bad | contrario de bueno
+v pobre: pobre | poor | que tiene poco
+v mandamiento: mandamento | commandment | orden, precepto
+v gozo: alegria | joy | alegría
+v vid: videira | vine | planta que da uvas
+r O adjetivo concorda com o nome: {vida nueva}, {cielos nuevos}. | The adjective agrees with the noun: {vida nueva}, {cielos nuevos}. | El adjetivo concuerda con el nombre: {vida nueva}, {cielos nuevos}.
+r {buen}, {mal}, {primer}, {tercer} antes de masculino singular. | {buen}, {mal}, {primer}, {tercer} before a masculine singular. | {buen}, {mal}, {primer}, {tercer} ante masculino singular.
+r {gran} antes de nome singular, masculino ou feminino. | {gran} before a singular noun, masculine or feminine. | {gran} ante nombre singular, masculino o femenino.
+n santo e san | santo and san | santo y san :: Antes de nome próprio masculino se usa {san}: {san Juan}, {san Pablo}. Antes de {To-} e {Do-} fica inteiro: {santo Tomás}, {santo Domingo}. | Before a man's name {san} is used: {san Juan}, {san Pablo}. Before {To-} and {Do-} it stays whole: {santo Tomás}, {santo Domingo}. | Ante nombre propio masculino se usa {san}: {san Juan}, {san Pablo}. Ante {To-} y {Do-} queda entero: {santo Tomás}, {santo Domingo}.
+x Yo soy la vid verdadera [JHN.15.1] :: Eu sou a videira verdadeira. | I am the true vine. | Soy la auténtica planta de uvas.
+x Un mandamiento nuevo os doy [JHN.13.34] :: Um novo mandamento vos dou. | A new commandment I give you. | Les dejo un precepto que no tenían.
+x el buen pastor su vida da por las ovejas [JHN.10.11] :: O bom pastor dá a sua vida pelas ovelhas. | The good shepherd gives his life for the sheep. | Quien cuida bien del rebaño muere por él.
+t Formas do adjetivo | Forms of the adjective | Formas del adjetivo
+h Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Plural
+- nuevo || nueva || nuevos, nuevas
+- fuerte || fuerte || fuertes
+- fácil || fácil || fáciles
+- español || española || españoles, españolas
+? Qual expressão está certa? | Which phrase is right? | ¿Qué expresión es correcta? :: un buen pastor ;; un bueno pastor ;; un buena pastor :: Antes de nome masculino singular, {bueno} encurta para {buen}. | Before a masculine singular noun, {bueno} shortens to {buen}. | Ante nombre masculino singular, {bueno} se acorta en {buen}.
+_ Complete com {grande}: «una ___ voz» («uma grande voz»). | Fill in with {grande}: "una ___ voz" ("a great voice"). | Completa con {grande}: «una ___ voz». :: gran :: Forma curta, antes do nome. | Short form, before the noun. | Forma corta, delante del nombre. :: {grande} encurta para {gran} antes de nome singular, também no feminino. | {grande} shortens to {gran} before a singular noun, also in the feminine. | {grande} se acorta en {gran} ante nombre singular, también en femenino.
+? {un pobre hombre} é um homem: | {un pobre hombre} is a man who: | {un pobre hombre} es un hombre: :: digno de pena | is to be pitied | que da lástima ;; sem dinheiro | has no money | sin dinero ;; que pede esmola | begs for a living | que pide limosna :: Antes do nome, {pobre} mostra o que sente quem fala. Depois do nome, fala de dinheiro. | Before the noun, {pobre} shows the speaker's feeling. After the noun, it is about money. | Delante del nombre, {pobre} muestra lo que siente quien habla. Detrás, trata del dinero.
+& Ligue o masculino ao feminino. | Match the masculine with the feminine. | Une el masculino con el femenino. :: nuevo = nueva ;; español = española ;; trabajador = trabajadora ;; fuerte = fuerte :: {-e} serve aos dois gêneros; {-o} vira {-a}; {español} e {trabajador} acrescentam {-a}. | {-e} serves both genders; {-o} becomes {-a}; {español} and {trabajador} add {-a}. | {-e} sirve para los dos géneros; {-o} pasa a {-a}; {español} y {trabajador} añaden {-a}.
+
+# Comparar | Comparing | Comparar
+~ más grande que, tan fuerte como, el mayor
+@ adj
+% 1CO.13.13, JHN.15.13, JHN.10.29
+<pt
+Para comparar, o espanhol usa {más}, {menos} e {tan}.
+
+## Mais e menos
+
+{más} ou {menos} + adjetivo + {que}: {más fuerte que él} «mais forte do que ele». Antes de um nome ou pronome basta {que}, onde nós dizemos «do que».
+
+## Igualdade
+
+{tan} + adjetivo + {como}: {tan fuerte como él} «tão forte quanto ele». Com um nome, {tanto} concorda: {tanta fe como él} «tanta fé quanto ele».
+
+## Quatro irregulares
+
+{bueno} faz {mejor} «melhor»; {malo}, {peor} «pior»; {grande}, {mayor} «maior»; {pequeño}, {menor} «menor». Com pessoas, {mayor} e {menor} falam de idade: {el hijo menor} «o filho mais novo». Para o tamanho físico também se diz {más grande} e {más pequeño}.
+
+## Antes de número
+
+Quantidade se diz com {de}: {más de veinte ovejas} «mais de vinte ovelhas».
+
+## O mais de todos
+
+Põe-se o artigo, e o grupo vem com {de}: {la ciudad más grande del país} «a maior cidade do país». Sem comparar com ninguém, usa-se {-ísimo}: {santo}, {santísimo}; {grande}, {grandísimo}.
+>
+<en
+To compare, Spanish uses {más} "more", {menos} "less" and {tan} "as". There is no ending like the English "-er".
+
+## More and less
+
+{más} or {menos} + adjective + {que}: {más fuerte que él} "stronger than he is".
+
+## Equality
+
+{tan} + adjective + {como}: {tan fuerte como él} "as strong as he is". With a noun, {tanto} agrees: {tanta fe como él} "as much faith as he has".
+
+## Four irregular ones
+
+{bueno} makes {mejor} "better"; {malo}, {peor} "worse"; {grande}, {mayor} "greater"; {pequeño}, {menor} "smaller". With people, {mayor} and {menor} speak of age: {el hijo menor} "the younger son". For physical size people also say {más grande} and {más pequeño}.
+
+## Before a number
+
+With an amount, "than" is {de}: {más de veinte ovejas} "more than twenty sheep".
+
+## The most of all
+
+Put the article, and introduce the group with {de}, where English has "in": {la ciudad más grande del país} "the biggest city in the country". When nothing is compared, use {-ísimo}, "very": {santo}, {santísimo}; {grande}, {grandísimo}.
+>
+<es
+Para comparar, el español usa {más}, {menos} y {tan}.
+
+## Superioridad e inferioridad
+
+{más} o {menos} + adjetivo + {que}: {más fuerte que él}. El segundo término se une con {que}.
+
+## Igualdad
+
+{tan} + adjetivo + {como}: {tan fuerte como él}. Con un nombre se usa {tanto}, que concuerda: {tanta fe como él}.
+
+## Cuatro irregulares
+
+{bueno} hace {mejor}; {malo}, {peor}; {grande}, {mayor}; {pequeño}, {menor}. Como ya llevan la comparación dentro, no se les añade {más}. Con personas, {mayor} y {menor} hablan de la edad: {el hijo menor} es el que nació después. Para el tamaño físico también se dice {más grande} y {más pequeño}.
+
+## Ante un número
+
+La cantidad se dice con {de}: {más de veinte ovejas}.
+
+## El más de todos
+
+Se pone el artículo, y el grupo va con {de}: {la ciudad más grande del país}. Sin comparar con nadie, se usa {-ísimo}, que equivale a «muy»: {santo}, {santísimo}; {grande}, {grandísimo}.
+>
+v más: mais | more | en mayor cantidad
+v menos: menos | less | en menor cantidad
+v mejor: melhor | better | superior en bondad o calidad
+v peor: pior | worse | inferior en bondad o calidad
+v mayor: maior; mais velho | greater; older | más grande; de más edad
+v menor: menor; mais novo | smaller; younger | más pequeño; de menos edad
+v pequeño: pequeno | small | de poco tamaño
+v ciudad: cidade | city | población grande
+v fe: fé | faith | confianza en Dios
+v oveja: ovelha | sheep | animal que da lana
+r {más} ou {menos} … {que}; {tan} … {como}. | {más} or {menos} … {que}; {tan} … {como}. | {más} o {menos} … {que}; {tan} … {como}.
+r {mejor}, {peor}, {mayor}, {menor} não levam {más}. | {mejor}, {peor}, {mayor}, {menor} do not take {más}. | {mejor}, {peor}, {mayor}, {menor} no llevan {más}.
+r Quantidade: {más de} + número. | Amount: {más de} + number. | Cantidad: {más de} + número.
+n Altísimo | Altísimo | Altísimo :: Na Bíblia, {el Altísimo} é um nome de Deus. Vem de {alto} «alto» + {-ísimo}: «o que está acima de tudo». | In the Bible, {el Altísimo} is a name of God, "the Most High". It comes from {alto} "high" + {-ísimo}. | En la Biblia, {el Altísimo} es un nombre de Dios. Viene de {alto} + {-ísimo}: el que está por encima de todo.
+x pero el mayor de ellos es el amor [1CO.13.13] :: Mas o maior deles é o amor. | But the greatest of them is love. | Aunque el amor supera a los demás.
+x Nadie tiene mayor amor que este [JHN.15.13] :: Ninguém tem amor maior do que este. | No one has greater love than this. | No existe un cariño más grande.
+x Este hombre es tan fuerte como su padre. :: Este homem é tão forte quanto o pai. | This man is as strong as his father. | Él y su padre tienen la misma fuerza.
+t Adjetivo e comparativo | Adjective and comparative | Adjetivo y comparativo
+h Adjetivo | Adjective | Adjetivo || Comparativo | Comparative | Comparativo || O mais de todos | The most of all | El más de todos
+- bueno || mejor || el mejor
+- malo || peor || el peor
+- grande || mayor || el mayor
+- pequeño || menor || el menor
+- fuerte || más fuerte || el más fuerte
+? Complete: {Pedro es tan alto ___ su padre}. | Fill in: {Pedro es tan alto ___ su padre}. | Completa: {Pedro es tan alto ___ su padre}. :: como ;; que ;; de :: A igualdade se faz com {tan} … {como}. | Equality is made with {tan} … {como}. | La igualdad se hace con {tan} … {como}.
+_ Complete: «Este pan es bueno, pero ese es ___» (comparativo de {bueno}). | Fill in: "Este pan es bueno, pero ese es ___" (comparative of {bueno}). | Completa: «Este pan es bueno, pero ese es ___» (comparativo de {bueno}). :: mejor :: É um dos quatro irregulares. | It is one of the four irregular ones. | Es uno de los cuatro irregulares. :: O comparativo de {bueno} é {mejor}, sem {más}. | The comparative of {bueno} is {mejor}, without {más}. | El comparativo de {bueno} es {mejor}, sin {más}.
+? Qual quer dizer que há 21 ovelhas ou mais? | Which one means there are 21 sheep or more? | ¿Cuál quiere decir que hay 21 ovejas o más? :: más de veinte ovejas ;; menos de veinte ovejas ;; unas veinte ovejas :: {más de} + número indica quantidade superior. {unas veinte} seria «umas vinte», aproximado. | {más de} + number shows a greater amount. {unas veinte} would be "about twenty". | {más de} + número indica una cantidad superior. {unas veinte} sería una cantidad aproximada.
+& Ligue os contrários. | Match the opposites. | Une los contrarios. :: más = menos ;; mejor = peor ;; mayor = menor ;; alto = bajo :: {mejor} e {peor} falam de qualidade; {mayor} e {menor}, de tamanho ou idade. | {mejor} and {peor} are about quality; {mayor} and {menor}, about size or age. | {mejor} y {peor} hablan de calidad; {mayor} y {menor}, de tamaño o edad.
+
+# Os advérbios | Adverbs | Los adverbios
+~ ciertamente, muy bien, todavía no, ya
+@ adj
+% PSA.23.6, 1CO.13.12, LUK.23.43, JHN.20.17
+<pt
+O advérbio diz como, quanto ou quando. Ele não muda de gênero nem de número.
+
+## Com -mente
+
+Junta-se {-mente} ao feminino do adjetivo: {clara}, {claramente}; {cierta}, {ciertamente} «certamente». Se o adjetivo tem acento, ele fica: {fácil}, {fácilmente}.
+
+## bien e mal
+
+{bueno} e {malo} são adjetivos; {bien} e {mal} são advérbios: {el pan es bueno}, {canta bien} «canta bem».
+
+## muy e mucho
+
+{muy} vai antes de adjetivo ou advérbio: {muy fuerte}, {muy bien}. {mucho} vai com verbo, e concorda quando acompanha um nome: {ama mucho} «ama muito», {mucha fe} «muita fé». Antes de {más}, {menos}, {mejor} e {peor} se usa {mucho}: {mucho mejor} «muito melhor».
+
+## Quando
+
+{ayer} «ontem», {hoy} «hoje», {mañana} «amanhã»; {antes} «antes», {ahora} «agora», {después} «depois»; {siempre} «sempre», {nunca} «nunca».
+
+## ya e todavía
+
+{ya} é «já», e {ya no} é «não mais». {todavía} é «ainda», igual a {aún}: {todavía no} «ainda não». Não confunda com o nosso «todavia», que em espanhol é {sin embargo}.
+>
+<en
+An adverb tells how, how much or when. It does not change for gender or number.
+
+## With -mente
+
+Add {-mente}, like English "-ly", to the feminine of the adjective: {clara}, {claramente} "clearly"; {cierta}, {ciertamente} "certainly". If the adjective has an accent, it keeps it: {fácil}, {fácilmente} "easily".
+
+## bien and mal
+
+{bueno} "good" and {malo} "bad" are adjectives; {bien} "well" and {mal} "badly" are adverbs: {el pan es bueno}, {canta bien} "he sings well".
+
+## muy and mucho
+
+{muy} "very" goes before an adjective or adverb: {muy fuerte}, {muy bien}. {mucho} goes with a verb, and agrees when it goes with a noun: {ama mucho} "he loves much", {mucha fe} "much faith". Before {más}, {menos}, {mejor} and {peor} use {mucho}: {mucho mejor} "much better".
+
+## When
+
+{ayer} "yesterday", {hoy} "today", {mañana} "tomorrow"; {antes} "before", {ahora} "now", {después} "afterwards"; {siempre} "always", {nunca} "never".
+
+## ya and todavía
+
+{ya} is "already", and {ya no} is "no longer". {todavía} is "still, yet", the same as {aún}: {todavía no} "not yet". The word for "however" is a different one, {sin embargo}.
+>
+<es
+El adverbio dice cómo, cuánto o cuándo. No cambia de género ni de número.
+
+## Con -mente
+
+Se añade {-mente} al femenino del adjetivo: {clara}, {claramente}; {cierta}, {ciertamente}. Si el adjetivo lleva tilde, la conserva: {fácil}, {fácilmente}.
+
+## bien y mal
+
+{bueno} y {malo} son adjetivos; {bien} y {mal} son adverbios: {el pan es bueno}, {canta bien}.
+
+## muy y mucho
+
+{muy} va ante adjetivo o adverbio: {muy fuerte}, {muy bien}. {mucho} va con el verbo, y concuerda cuando acompaña a un nombre: {ama mucho}, {mucha fe}. Ante {más}, {menos}, {mejor} y {peor} se usa {mucho}: {mucho mejor}.
+
+## Cuándo
+
+{ayer}, {hoy}, {mañana} ordenan los días; {antes}, {ahora}, {después} ordenan los momentos; {siempre} y {nunca} son los dos extremos.
+
+## ya y todavía
+
+{ya} indica que algo ocurrió o empezó, y {ya no}, que terminó. {todavía} indica que algo sigue, igual que {aún}: {todavía no} deja abierta la espera. Para oponer dos ideas se usa otra expresión, {sin embargo}.
+>
+v bien: bem | well | de buena manera
+v mal: mal | badly | de mala manera
+v muy: muito | very | en alto grado
+v mucho: muito | much, a lot | en gran cantidad
+v hoy: hoje | today | en este día
+v ahora: agora | now | en este momento
+v siempre: sempre | always | en todo momento
+v nunca: nunca | never | en ningún momento
+v ya: já | already, now | desde este momento o antes
+v todavía: ainda | still, yet | aún, hasta este momento
+r Feminino do adjetivo + {-mente}: {claramente}. | Feminine adjective + {-mente}: {claramente}. | Femenino del adjetivo + {-mente}: {claramente}.
+r {muy} + adjetivo ou advérbio; {mucho} com verbo e com nome. | {muy} + adjective or adverb; {mucho} with verbs and nouns. | {muy} + adjetivo o adverbio; {mucho} con verbos y con nombres.
+r {todavía no} = ainda não; {ya no} = não mais. | {todavía no} means "not yet"; {ya no} means "no longer". | {todavía no}: no ha ocurrido, pero se espera; {ya no}: ocurría y terminó.
+n aún e aun | aún and aun | aún y aun :: Com acento, {aún} é «ainda». Sem acento, {aun} é «até, inclusive»: {aun el viento} «até o vento». | With an accent, {aún} is "still". Without it, {aun} is "even": {aun el viento} "even the wind". | Con tilde, {aún} equivale a {todavía}. Sin tilde, {aun} equivale a «incluso»: {aun el viento}.
+x hoy estarás conmigo en el paraíso [LUK.23.43] :: Hoje estarás comigo no paraíso. | Today you will be with me in paradise. | Antes de que acabe el día entrarás allí junto a mí.
+x Ahora vemos por espejo, oscuramente [1CO.13.12] :: Agora vemos por espelho, obscuramente. | Now we see in a mirror, dimly. | Por el momento la visión es borrosa, como un reflejo.
+x aún no he subido a mi Padre [JHN.20.17] :: Ainda não subi para meu Pai. | I have not yet gone up to my Father. | Todavía no estoy arriba con mi Padre.
+t muy ou mucho | muy or mucho | muy o mucho
+h Vem com | It goes with | Va con || Forma | Form | Forma || Exemplo | Example | Ejemplo
+- adjetivo | adjective | adjetivo || muy || muy fuerte
+- advérbio | adverb | adverbio || muy || muy bien
+- verbo | verb | verbo || mucho || ama mucho
+- nome | noun | nombre || mucho, mucha, muchos, muchas || muchas ovejas
+- más, menos, mejor, peor || mucho || mucho mejor
+? Como se diz «ela canta muito bem»? | How do you say "she sings very well"? | ¿Qué frase es correcta? :: Canta muy bien ;; Canta mucho bien ;; Canta muy bueno :: {bien} é advérbio e pede {muy}. {bueno} é adjetivo e não acompanha o verbo assim. | {bien} is an adverb and takes {muy}. {bueno} is an adjective and does not modify the verb. | {bien} es adverbio y pide {muy}. {bueno} es adjetivo y no modifica al verbo así.
+_ Forme o advérbio em {-mente} de {fácil}. «Aprende ___». | Make the {-mente} adverb from {fácil}. "Aprende ___". | Forma el adverbio en {-mente} de {fácil}. «Aprende ___». :: fácilmente :: O adjetivo é igual no masculino e no feminino. | The adjective is the same in masculine and feminine. | El adjetivo es igual en masculino y en femenino. :: Junta-se {-mente}, e o acento de {fácil} continua. | Add {-mente}, and the accent of {fácil} stays. | Se añade {-mente}, y la tilde de {fácil} se conserva.
+? {Todavía no canta} quer dizer que ele: | {Todavía no canta} means that he: | {Todavía no canta} quiere decir que él: :: ainda não canta | does not sing yet | no canta aún ;; não canta mais | no longer sings | dejó de cantar ;; já canta | already sings | canta desde antes :: {todavía no} deixa a porta aberta: pode acontecer. {ya no} diz que acabou. | {todavía no} leaves the door open: it may happen. {ya no} says it is over. | {todavía no} deja la puerta abierta: puede ocurrir. {ya no} dice que terminó.
+& Ligue o advérbio ao sentido. | Match the adverb with its meaning. | Une el adverbio con su sentido. :: ayer = o dia antes de hoje | the day before today | el día anterior a este ;; mañana = o dia depois de hoje | the day after today | el día posterior a este ;; siempre = em todo momento | at all times | en todo momento ;; nunca = em nenhum momento | at no time | en ningún momento :: São quatro marcas de tempo que não mudam de forma. | They are four time words that do not change form. | Son cuatro marcas de tiempo que no cambian de forma.
+
+# O presente | The present tense | El presente
+~ amo, creo, vivo
+@ verb
+% JHN.11.26, MAT.6.12, 1JN.4.7
+<pt
+Os verbos espanhóis se dividem em três famílias, pelo final do infinitivo, que é a forma do dicionário: {-ar}, {-er}, {-ir}. Tira-se esse final e põe-se o da pessoa.
+
+## Os finais
+
+«Eu» termina em {-o} nas três: {amo} «amo», {creo} «creio», {vivo} «vivo». «Tu» termina em {-s}: {amas}, {crees}, {vives}. «Eles» termina em {-n}: {aman}, {creen}, {viven}. As famílias {-er} e {-ir} só se separam em «nós» e «vós»: {creemos}, {vivimos}; {creéis}, {vivís}.
+
+## O pronome é opcional
+
+O final já diz quem age. {yo} e {tú} aparecem para dar destaque ou contraste: {yo creo} «eu, sim, creio».
+
+## O que ele expressa
+
+O que se faz sempre, {ama a Dios} «ama a Deus»; o que acontece agora, {¿lloras?} «choras?»; e às vezes o futuro próximo: {mañana canto} «amanhã canto».
+
+## Negar
+
+Basta pôr {no} antes do verbo: {no creo} «não creio».
+>
+<en
+Spanish verbs fall into three families by the ending of the infinitive, the dictionary form: {-ar}, {-er}, {-ir}. Take that ending off and add the one for the person.
+
+## The endings
+
+"I" ends in {-o} in all three: {amo} "I love", {creo} "I believe", {vivo} "I live". "You" ends in {-s}: {amas}, {crees}, {vives}. "They" ends in {-n}: {aman}, {creen}, {viven}. The {-er} and {-ir} families part only in "we" and plural "you": {creemos}, {vivimos}; {creéis}, {vivís}.
+
+## The pronoun is optional
+
+The ending already says who acts. {yo} and {tú} appear for emphasis or contrast: {yo creo} "I do believe".
+
+## What it expresses
+
+What one does regularly, {ama a Dios} "he loves God"; what is happening now, {¿lloras?} "are you crying?"; and sometimes the near future: {mañana canto} "I am singing tomorrow".
+
+## Negation
+
+Just put {no} before the verb: {no creo} "I do not believe". There is no helping verb like "do".
+>
+<es
+Los verbos españoles se dividen en tres familias, según el final del infinitivo, que es la forma del diccionario: {-ar}, {-er}, {-ir}. Se quita ese final y se pone el de la persona.
+
+## Los finales
+
+«Yo» termina en {-o} en las tres: {amo}, {creo}, {vivo}. «Tú» termina en {-s}: {amas}, {crees}, {vives}. «Ellos» termina en {-n}: {aman}, {creen}, {viven}. Las familias {-er} e {-ir} solo se separan en «nosotros» y «vosotros»: {creemos}, {vivimos}; {creéis}, {vivís}.
+
+## El pronombre es opcional
+
+El final ya dice quién actúa. {yo} y {tú} aparecen para destacar o contrastar: {yo creo}, aunque otros no lo hagan.
+
+## Qué expresa
+
+Lo habitual, {ama a Dios}; lo que ocurre ahora, {¿lloras?}; y a veces el futuro próximo: {mañana canto}.
+
+## Negar
+
+Basta poner {no} delante del verbo: {no creo}.
+>
+v amar: amar | to love | querer mucho
+v creer: crer | to believe | tener fe; dar por cierto
+v vivir: viver | to live | tener vida; habitar
+v hablar: falar | to speak | expresarse con palabras
+v comer: comer | to eat | tomar alimento
+v escribir: escrever | to write | poner palabras en papel
+v llorar: chorar | to weep | derramar lágrimas
+v leer: ler | to read | entender lo escrito
+v perdonar: perdoar | to forgive | no tener en cuenta una ofensa
+v deuda: dívida | debt | lo que se debe
+r «Eu» em {-o}, «tu» em {-s}, «nós» em {-mos}, «eles» em {-n}. | "I" in {-o}, "you" in {-s}, "we" in {-mos}, "they" in {-n}. | «Yo» en {-o}, «tú» en {-s}, «nosotros» en {-mos}, «ellos» en {-n}.
+r {-ar} mantém {a}; {-er} e {-ir} usam {e} em «tu, ele, eles». | {-ar} keeps {a}; {-er} and {-ir} use {e} in "you, he, they". | {-ar} mantiene {a}; {-er} e {-ir} usan {e} en «tú, él, ellos».
+r A negação é {no} antes do verbo. | Negation is {no} before the verb. | La negación es {no} delante del verbo.
+n vosotros e ustedes | vosotros and ustedes | vosotros y ustedes :: {vosotros amáis} «vós amais» é usado na Espanha e na Reina-Valera 1960. Na América se diz {ustedes aman} «vocês amam», com a forma de «eles». | {vosotros amáis} "you love", to several people, is used in Spain and in the Reina-Valera 1960. In the Americas people say {ustedes aman}, with the "they" form. | {vosotros amáis} se usa en España y en la Reina-Valera 1960. En América se dice {ustedes aman}, con la forma de «ellos».
+x ¿Crees esto? [JHN.11.26] :: Crês isto? | Do you believe this? | ¿Lo tienes por cierto?
+x como también nosotros perdonamos a nuestros deudores [MAT.6.12] :: Como também nós perdoamos aos nossos devedores | as we also forgive our debtors | igual que hacemos con quienes nos deben
+x Todo aquel que ama, es nacido de Dios [1JN.4.7] :: Todo aquele que ama é nascido de Deus. | Everyone who loves is born of God. | Quien tiene amor es hijo de Dios.
+t O presente regular | The regular present | El presente regular
+h Pessoa | Person | Persona || amar || creer || vivir
+- yo || amo || creo || vivo
+- tú || amas || crees || vives
+- él, ella, usted || ama || cree || vive
+- nosotros || amamos || creemos || vivimos
+- vosotros || amáis || creéis || vivís
+- ellos, ustedes || aman || creen || viven
+? «Nós escrevemos» ({escribir}) é: | "We write" ({escribir}) is: | La forma de {nosotros} de {escribir} es: :: escribimos ;; escribemos ;; escriben :: Os verbos em {-ir} fazem «nós» em {-imos}. {-emos} é dos verbos em {-er}. | Verbs in {-ir} make "we" in {-imos}. {-emos} belongs to verbs in {-er}. | Los verbos en {-ir} hacen «nosotros» en {-imos}. {-emos} es de los verbos en {-er}.
+_ Complete: «Ellos ___ en Dios» ({creer}, presente). | Fill in: "Ellos ___ en Dios" ({creer}, present). | Completa: «Ellos ___ en Dios» ({creer}, presente). :: creen :: Terceira pessoa do plural. | Third person plural. | Tercera persona del plural. :: «Eles» termina em {-n}: {cre-} + {-en}. | "They" ends in {-n}: {cre-} + {-en}. | «Ellos» termina en {-n}: {cre-} + {-en}.
+? Quem age em {hablas}? | Who acts in {hablas}? | ¿Quién actúa en {hablas}? :: tú ;; yo ;; ellos :: O {-s} final é a marca de {tú}. | The final {-s} is the mark of {tú}. | La {-s} final es la marca de {tú}.
+& Ligue o verbo à pessoa. | Match the verb with the person. | Une el verbo con la persona. :: vivo = yo ;; vivimos = nosotros ;; vivís = vosotros ;; viven = ellos :: O final do verbo basta para reconhecer a pessoa. | The verb ending is enough to recognize the person. | El final del verbo basta para reconocer la persona.

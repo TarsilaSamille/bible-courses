@@ -2,128 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 24,
-  title: T('Os pronomes pessoais'),
-  subtitle: T('yo, tú, él — me/te/lo, le/les'),
+  title: T('As formas de tratamento'),
+  subtitle: T('tú eres, usted es, vosotros sois'),
   section: T('Os pronomes'),
-  body: C(`## Três séries, três funções
+  bibleRef: ['MAT.16.15-16', 'JHN.15.14', 'JHN.20.26'],
+  body: C(`O espanhol escolhe a forma de «você» pela distância entre as pessoas e pela região.
 
-**Sujeito** (quase sempre dispensável, porque o verbo já diz quem): {yo}, {tú}, {él/ella/usted}, {nosotros}, {vosotros}, {ellos/ustedes}.
+## Uma pessoa
 
-**Objeto direto**: {me}, {te}, {lo/la}, {nos}, {os}, {los/las} — {Dios te ama} «Deus te ama» · {lo veo} «vejo-o».
+{tú} é para família, amigos, crianças e também para Deus, na oração: {Tú eres el Cristo} «tu és o Cristo». {usted} é o tratamento respeitoso, parecido com «o senhor, a senhora», e pede o verbo na terceira pessoa: {usted es}, {usted tiene}.
 
-**Objeto indireto** (dativo): {me}, {te}, {le}, {nos}, {os}, {les} — {le doy} «dou-lhe» · {les hablo} «falo-lhes».
+## Várias pessoas
 
-## {le} → {se}
+Na Espanha, {vosotros} é o plural de {tú}: {vosotros sois}. {ustedes} é o plural de {usted}. Na América, {ustedes} serve para todos: {ustedes son}.
 
-Quando o objeto indireto {le} ou {les} aparece **junto** do objeto direto {lo/la/los/las}, vira {se}: {se lo dio} «deu-lho» · {se las dio} «deu-lhas» · {se lo dijo} «disse-lho».
+## vos
 
-É a solução do espanhol para o que o português faz com a anteposição do {lhe} ao substantivo.
+Em países como Argentina e Uruguai, {vos} ocupa o lugar de {tú}, com formas próprias: {vos sos}, {vos tenés}, {vos hablás}.
 
-## Onde o pronome fica
+## Tudo combina
 
-• Antes do verbo conjugado: {te amo} «amo-te» · {lo veo} «vejo-o».
-• Depois do infinitivo, gerúndio e imperativo **afirmativo**: {amarte} «amar-te» · {hablándome} «falando-me» · {ámame} «ama-me».
-• Antes do verbo na negativo e no subjuntivo: {No me digas} «não me digas».
-
-## {os} e a marca de {"-os}"
-
-O pronome {os} (vós, Espanha) se gruda ao verbo: {hablad} → {hablãos}? Não: {hablad} + {os} = {hablad} ({os} desaparece por dissolução: {decíos} «dizei-me» é {decir} + {os} → {decís} + {os} = {decíos}).
-
-A forma prática: os verbos em {-ir} e {-er} na 2ª pessoa do plural ganham {é} antes do {os}: {compráis} → {comprad}? — {decís} → {decíos}, {tenéis} → {teneos}, {oís} → {oíos}.`),
+Quem usa {usted} usa também {su}, {lo}, {la}, {le}: {usted y su casa}. Com {tú}, {tu} e {te}. Com {vosotros}, {vuestro} e {os}. Não se misturam as séries com a mesma pessoa, como fazemos ao dizer «você» e «te».`),
   vocab: [
-    V('yo', 'yo', 'eu'),
-    V('tú', 'tú', 'tu'),
-    V('lo', 'lo', 'o (objeto!)'),
-    V('le', 'le', 'lhe (indireto!)'),
-    V('les', 'les', 'lhes'),
-    V('se lo', 'se', 'lho (le → se!)'),
-    V('ámame', 'amar', 'ama-me (imperativo + me)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Por que "se lo dio" e não "le lo dio"?'),
-    options: [T('Erro'), T('"le/les" vira "se" antes de "lo/la"!'), T('Plural'), T('Passado')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: "Dios ___ ama" (Deus te ama)'),
-      answer: 'te',
-      hint: T('Objeto direto de 2ª pessoa: te.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Onde o pronome fica no infinitivo?'),
-      options: [T('{te amo}'), T('{amar te}'), T('{amarte}'), T('{amarme}')],
-      answer: 2,
-      hint: T('Regra §3: depois do infinitivo, colado.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o pronome à função'),
-      pairs: [
-        { a: T('{yo}'), b: T('sujeito') },
-        { a: T('{me}'), b: T('objeto direto') },
-        { a: T('{le}'), b: T('objeto indireto') },
-        { a: T('{se}'), b: T('le/les antes de lo/la') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('usted', 'usted', 'o senhor, a senhora'),
+    V('ustedes', 'ustedes', 'vocês, os senhores'),
+    V('vosotros', 'vosotros', 'vós, vocês'),
+    V('señor', 'señor', 'senhor'),
+    V('señora', 'señora', 'senhora'),
+    V('amigo', 'amigo', 'amigo'),
+    V('paz', 'paz', 'paz'),
+    V('maestro', 'maestro', 'mestre, professor'),
+    V('saludar', 'saludar', 'cumprimentar'),
+    V('respeto', 'respeto', 'respeito'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O pronome sujeito se omite quando o verbo já identifica o sujeito: Hablo, Habla Dios.',
-      ),
-    },
-    { n: '2', text: T('O objeto indireto usa le/les: le doy el libro, les hablo.') },
-    { n: '3', text: T('le/les vira se antes de lo/la/los/las: se lo dio, se las dijo.') },
-    {
-      n: '4',
-      text: T(
-        'Os pronomes vatigem no infinitivo, gerúndio e imperativo afirmativo; no negativo, ficam antes.',
-      ),
-    },
+    { n: '1', text: T('{usted} e {ustedes}: verbo na terceira pessoa.') },
+    { n: '2', text: T('Plural de {tú}: {vosotros} na Espanha, {ustedes} na América.') },
+    { n: '3', text: T('Pronome, verbo e possessivo seguem a mesma série.') },
   ],
   notes: [
-    {
-      label: T('Ele seRestore'),
-      text: T(
-        'O pronome {él} volta ao final da oração quando se liga a outro elemento: {Le doy el libro a él}. A posição final não é opcionalidade: evita repetir o substantivo em cima.',
-      ),
-    },
+    { label: T('Na Reina-Valera 1960'), text: T('Nos versículos que lemos aqui, {tú} vale para uma pessoa e {vosotros} para várias, seja qual for a posição delas. Jesus trata Pedro por {tú}, e Pedro responde a Jesus também com {tú}.') },
   ],
   examples: [
-    { text: '{Dios te ama}', gloss: T('Deus te ama (objeto direto {te}).') },
-    { text: '{se lo dio}', gloss: T('Deu-lho ({le} → {se}!).') },
-    { text: '{ámame}', gloss: T('Ama-me (imperativo + pronome colado).') },
-    { text: '{no me lo digas}', gloss: T('Não mo digas (negativo: antes do verbo).') },
+    { text: 'Tú eres el Cristo, el Hijo del Dios viviente.', gloss: T('Tu és o Cristo, o Filho do Deus vivo.') },
+    { text: 'Vosotros sois mis amigos, si hacéis lo que yo os mando.', gloss: T('Vós sois meus amigos, se fazeis o que eu vos mando.') },
+    { text: '¿Es usted el maestro?', gloss: T('O senhor é o professor?') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — As três séries'),
-      head: [T('Pessoa'), T('Sujeito'), T('Objeto direto'), T('Objeto indireto')],
-      rows: [
-        ['1ª', '{yo}', '{me}', '{me}'],
-        ['2ª', '{tú}', '{te}', '{te}'],
-        ['3ª', '{él/ella/usted}', '{lo/la}', '{le}'],
-        ['1ª pl.', '{nosotros}', '{nos}', '{nos}'],
-        ['2ª pl.', '{vosotros}', '{os}', '{os}'],
-        ['3ª pl.', '{ellos/ustedes}', '{los/las}', '{les}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Posição do pronome'),
-      head: [T('Contexto'), T('Posição'), T('Exemplo')],
-      rows: [
-        [T('verbo conjugado'), 'antes', '{te amo}'],
-        [T('infinitivo'), 'depois, colado', '{amarte}'],
-        [T('gerúndio'), 'depois, colado', '{diciéndoselo}'],
-        [T('imperativo afirmativo'), 'depois, colado', '{ámame}'],
-        [T('negativo / subjuntivo'), 'antes', '{no me lo digas}'],
-      ],
-    },
+    { caption: T('Quem se trata como'), head: [T('Forma'), T('Verbo ser'), T('Possessivo'), T('Objeto')], rows: [['tú', 'eres', 'tu', 'te'], ['vos', 'sos', 'tu', 'te'], ['usted', 'es', 'su', 'lo, la, le'], ['vosotros', 'sois', 'vuestro', 'os'], ['ustedes', 'son', 'su', 'los, las, les']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Como se diz «a senhora tem», com respeito?'), options: [T('usted tiene'), T('usted tienes'), T('tú tienes')], answer: 0, explanation: T('{usted} leva o verbo na terceira pessoa. {tú tienes} é familiar.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Vosotros ___ la luz» ({ser}, presente).'), answer: 'sois', hint: T('Termina em {-is}, como {estáis}.'), explanation: T('Com {vosotros}, o presente de {ser} é {sois}.') },
+    { kind: 'choose', prompt: T('No México, a mãe chama os dois filhos. Qual frase é natural?'), options: [T('Ustedes son mis hijos'), T('Vosotros sois mis hijos'), T('Usted es mis hijos')], answer: 0, explanation: T('Na América, o plural de {tú} é {ustedes}. {vosotros} é da Espanha.') },
+    { kind: 'match', prompt: T('Ligue a forma ao possessivo.'), pairs: [{ a: 'tú', b: 'tu casa' }, { a: 'usted', b: 'su casa' }, { a: 'vosotros', b: 'vuestra casa' }], answer: [0, 1, 2], explanation: T('Cada tratamento tem sua série de palavras.') },
   ],
 };

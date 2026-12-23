@@ -1,0 +1,920 @@
+@@ escr A escrita e os sons | Writing and sounds | La escritura y los sonidos
+@@ nome Gênero, número e adjetivo | Gender, number and adjective | Género, número y adjetivo
+@@ caso Os casos | The cases | Los casos
+@@ pron Pronomes e numerais | Pronouns and numerals | Pronombres y numerales
+@@ pres O verbo: presente e aspecto | The verb: present and aspect | El verbo: presente y aspecto
+@@ modo O verbo: tempo, modo e negação | The verb: tense, mood and negation | El verbo: tiempo, modo y negación
+@@ pref O verbo: prefixos e formas derivadas | The verb: prefixes and derived forms | El verbo: prefijos y formas derivadas
+@@ sint A frase e a tradução | The sentence and translation | La frase y la traducción
+@@ leit Leituras | Readings | Lecturas
+
+# Letras conhecidas e letras que enganam | Letters you know and letters that mislead | Letras conocidas y letras que engañan
+~ А К М О Т, В Н Р С У Х
+@ escr
+% ACT.8.36, MRK.16.6
+<pt
+O russo se escreve com o alfabeto cirílico, de 33 letras. Muitas vieram do grego. Aqui estão as primeiras 17.
+
+## Iguais às nossas
+
+{А}, {К}, {М}, {О}, {Т} soam quase como em português: {там} (tam) «lá», {как} (kak) «como».
+
+## As que enganam
+
+Estas têm cara de letra latina e outro som. {В} é v, {Н} é n, {Р} é r vibrado, {С} é s, {У} é u. {Х} é um h forte, parecido com o rr de «carro» em boa parte do Brasil. {Е} soa «ie» no começo da palavra ou depois de vogal.
+
+Com elas já se lê {вера} (vera) «fé», {рука} (ruka) «mão», {он} (on) «ele», {она} (ona) «ela», {море} (more) «mar».
+
+## As que vieram do grego
+
+{Г} é g de «gato», {Д} é d, {Л} é l, {П} é p, {Ф} é f. Assim se lê {вода} (voda) «água», {дух} (dukh) «espírito», {слово} (slovo) «palavra», {град} (grad) «granizo».
+
+## A transcrição
+
+Entre parênteses vem a palavra em letras latinas, letra por letra: {х} vira kh, {у} vira u, {в} vira v, {е} vira e, ou ye onde soa «ie». É só um apoio. Leia primeiro o cirílico.
+>
+<en
+Russian is written in the Cyrillic alphabet, which has 33 letters. Many of them came from Greek. Here are the first 17.
+
+## The same as ours
+
+{А}, {К}, {М}, {О}, {Т} look familiar and sound close to a in "father", k, m, o in "more" and t: {там} (tam) "there", {как} (kak) "how".
+
+## The ones that mislead
+
+These look Latin but have another sound. {В} is v, {Н} is n, {Р} is a rolled r, {С} is s, {У} is oo in "moon". {Х} is a strong h, like ch in Scottish "loch". {Е} sounds like ye in "yes" at the start of a word or after a vowel.
+
+With them you can already read {вера} (vera) "faith", {рука} (ruka) "hand", {он} (on) "he", {она} (ona) "she", {море} (more) "sea".
+
+## The ones that came from Greek
+
+{Г} is g in "go", {Д} is d, {Л} is l, {П} is p, {Ф} is f. So you can read {вода} (voda) "water", {дух} (dukh) "spirit", {слово} (slovo) "word", {град} (grad) "hail".
+
+## The romanization
+
+In parentheses you see the word in Latin letters, letter by letter: {х} becomes kh, {у} becomes u, {в} becomes v, {е} becomes e, or ye where it sounds that way. It is only a support. Read the Cyrillic first.
+>
+<es
+El ruso se escribe con el alfabeto cirílico, de 33 letras. Muchas vinieron del griego. Aquí están las primeras 17.
+
+## Iguales a las nuestras
+
+{А}, {К}, {М}, {О}, {Т} suenan casi como en español: {там} (tam) «allí», {как} (kak) «cómo».
+
+## Las que engañan
+
+Estas parecen letras latinas, pero tienen otro sonido. {В} es una v con los dientes en el labio, como en francés; {Н} es n, {Р} es r vibrante, {С} es s, {У} es u. {Х} se parece a la j de «jota». {Е} suena «ie» al comienzo de la palabra o después de vocal.
+
+Con ellas ya se lee {вера} (vera) «fe», {рука} (ruka) «mano», {он} (on) «él», {она} (ona) «ella», {море} (more) «mar».
+
+## Las que vinieron del griego
+
+{Г} es la g de «gato», {Д} es d, {Л} es l, {П} es p, {Ф} es f. Así se lee {вода} (voda) «agua», {дух} (dukh) «espíritu», {слово} (slovo) «palabra», {град} (grad) «granizo».
+
+## La transcripción
+
+Entre paréntesis va la palabra en letras latinas, letra por letra: {х} pasa a kh, {у} pasa a u, {в} pasa a v, {е} pasa a e, o ye donde suena «ie». Es solo un apoyo. Lee primero el cirílico.
+>
+v вера: fé | faith | fe
+v рука: mão | hand | mano
+v он: ele | he | él
+v она: ela | she | ella
+v море: mar | sea | mar
+v вода: água | water | agua
+v дух: espírito | spirit | espíritu
+v слово: palavra | word | palabra
+v там: lá | there | allí
+v ум: mente | mind | mente
+v вот: eis, aqui está | here is, behold | he aquí, aquí está
+r {В} é v, {Н} é n, {Р} é r, {С} é s, {У} é u, {Х} é kh. | {В} is v, {Н} is n, {Р} is r, {С} is s, {У} is u, {Х} is kh. | {В} es v, {Н} es n, {Р} es r, {С} es s, {У} es u, {Х} es kh.
+r {Г}, {Д}, {Л}, {П}, {Ф} são g, d, l, p, f. | {Г}, {Д}, {Л}, {П}, {Ф} are g, d, l, p, f. | {Г}, {Д}, {Л}, {П}, {Ф} son g, d, l, p, f.
+r Nestas letras, maiúscula e minúscula têm quase o mesmo desenho; {А} e {а}, {Е} e {е} são exceções. | In these letters, capital and small forms have almost the same shape; {А} and {а}, {Е} and {е} are exceptions. | En estas letras, la mayúscula y la minúscula tienen casi el mismo dibujo; {А} y {а}, {Е} y {е} son excepciones.
+n Sem artigo | No article | Sin artículo :: O russo não tem «o» nem «um». {слово} pode ser «palavra», «a palavra» ou «uma palavra»; a frase decide. | Russian has no "the" or "a". {слово} can be "word", "the word" or "a word"; the sentence decides. | El ruso no tiene «el» ni «un». {слово} puede ser «palabra», «la palabra» o «una palabra»; la frase decide.
+x вот вода [ACT.8.36] :: vot voda :: Eis a água. | Here is water. | Aquí hay agua.
+x Он воскрес [MRK.16.6] :: On voskres :: Ele ressuscitou. | He has risen. | Él ha resucitado.
+x Вот она. :: Vot ona. :: Aqui está ela. | Here she is. | Aquí está ella.
+t Letras que enganam | Letters that mislead | Letras que engañan
+h Letra | Letter | Letra || Parece | Looks like | Parece || Soa | Sounds | Suena || Exemplo | Example | Ejemplo
+- В в || B || v || вода
+- Н н || H || n || он
+- Р р || P || r || рука
+- С с || C || s || слово
+- У у || Y || u || ум
+- Х х || X || kh || дух
+? Como soa a letra {Р}? | How does the letter {Р} sound? | ¿Cómo suena la letra {Р}? :: r ;; p ;; b :: {Р} é o r russo, como em {рука}. O som p se escreve {П}. | {Р} is the Russian r, as in {рука}. The sound p is written {П}. | {Р} es la r rusa, como en {рука}. El sonido p se escribe {П}.
+_ Passe para letras latinas: {слава} «glória» → ___ | Put into Latin letters: {слава} "glory" → ___ | Pasa a letras latinas: {слава} «gloria» → ___ :: slava :: {С} e {в} são letras que enganam. | {С} and {в} are misleading letters. | {С} y {в} son letras que engañan. :: {С} é s, {л} é l, {в} é v. | {С} is s, {л} is l, {в} is v. | {С} es s, {л} es l, {в} es v.
+? Qual destas palavras começa com o som v? | Which of these words begins with the sound v? | ¿Cuál de estas palabras empieza con el sonido v? :: вера ;; рука ;; ум :: A letra {в} soa v. {рука} começa com r, e {ум} com u. | The letter {в} sounds v. {рука} begins with r, and {ум} with u. | La letra {в} suena v. {рука} empieza con r, y {ум} con u.
+& Ligue a letra ao som. | Match the letter with the sound. | Une la letra con el sonido. :: Н = n ;; С = s ;; У = u ;; Х = kh :: São as letras que enganam: o desenho é latino, o som é outro. | These are the misleading letters: the shape is Latin, the sound is not. | Son las letras que engañan: el dibujo es latino, el sonido es otro.
+
+# As letras novas | The new letters | Las letras nuevas
+~ Б Ж З И Й Ц Ч Ш Щ Ъ Ы Ь Э Ю Я Ё
+@ escr
+% JHN.8.12, 1JN.1.5
+<pt
+Faltam 16 letras. Duas delas não têm som próprio.
+
+## Consoantes
+
+{Б} é b e {З} é z: {Бог} (Bog) «Deus», {знак} (znak) «sinal». {Ж} é o j de «já»: {жена} (zhena) «esposa». {Ц} soa ts, como em «pizza»: {царь} (tsar’) «rei». {Ч} é o tch de «tchau»: {час} (chas) «hora». {Ш} é um ch duro, com a língua recuada: {душа} (dusha) «alma». {Щ} é um ch mais macio e mais longo: {ещё} (yeshchyo) «ainda».
+
+## Vogais
+
+{И} é i: {мир} (mir) «mundo» ou «paz». {Й} é um i curto, como em «pai»: {мой} (moy) «meu». {Э} é um e aberto: {это} (eto) «isto». {Ы} não existe em português: diga i com a língua puxada para trás, {сын} (sɨn) «filho».
+
+{Я}, {Ю}, {Ё} soam «ia», «iu», «io» no começo da palavra ou depois de vogal: {я} (ya) «eu», {моя} (moya) «minha».
+
+## Os dois sinais
+
+{Ь}, o sinal mole, amacia a consoante anterior: {жизнь} (zhizn’) «vida». {Ъ}, o sinal duro, separa o prefixo da vogal seguinte: {объять} (ob”yat’) «abraçar». Na transcrição eles são ’ e ”.
+>
+<en
+There are 16 letters left. Two of them have no sound of their own.
+
+## Consonants
+
+{Б} is b and {З} is z: {Бог} (Bog) "God", {знак} (znak) "sign". {Ж} is the s in "pleasure": {жена} (zhena) "wife". {Ц} is ts in "cats": {царь} (tsar’) "king". {Ч} is ch in "church": {час} (chas) "hour". {Ш} is a hard sh, with the tongue drawn back: {душа} (dusha) "soul". {Щ} is a softer and longer sh: {ещё} (yeshchyo) "still, yet".
+
+## Vowels
+
+{И} is ee in "see": {мир} (mir) "world" or "peace". {Й} is the short y in "boy": {мой} (moy) "my". {Э} is e in "met": {это} (eto) "this". {Ы} does not exist in standard English: say ee with the tongue pulled back, {сын} (sɨn) "son".
+
+{Я}, {Ю}, {Ё} sound "ya", "yu", "yo" at the start of a word or after a vowel: {я} (ya) "I", {моя} (moya) "my" with a feminine noun.
+
+## The two signs
+
+{Ь}, the soft sign, softens the consonant before it: {жизнь} (zhizn’) "life". {Ъ}, the hard sign, separates a prefix from the vowel that follows: {объять} (ob”yat’) "to embrace". In the romanization they are ’ and ”.
+>
+<es
+Faltan 16 letras. Dos de ellas no tienen sonido propio.
+
+## Consonantes
+
+{Б} es b y {З} es una s con zumbido, como la z del inglés «zoo»: {Бог} (Bog) «Dios», {знак} (znak) «señal». {Ж} es la j francesa de «jour»: {жена} (zhena) «esposa». {Ц} suena ts, como en «pizza»: {царь} (tsar’) «rey». {Ч} es la ch de «chico»: {час} (chas) «hora». {Ш} es la sh del inglés, pero dura, con la lengua hacia atrás: {душа} (dusha) «alma». {Щ} es una sh más suave y más larga: {ещё} (yeshchyo) «todavía».
+
+## Vocales
+
+{И} es i: {мир} (mir) «mundo» o «paz». {Й} es la i breve de «hoy»: {мой} (moy) «mi». {Э} es una e abierta: {это} (eto) «esto». {Ы} no existe en español: di i con la lengua hacia atrás, {сын} (sɨn) «hijo».
+
+{Я}, {Ю}, {Ё} suenan «ia», «iu», «io» al comienzo de la palabra o después de vocal: {я} (ya) «yo», {моя} (moya) «mi» con nombre femenino.
+
+## Los dos signos
+
+{Ь}, el signo blando, ablanda la consonante anterior: {жизнь} (zhizn’) «vida». {Ъ}, el signo duro, separa el prefijo de la vocal siguiente: {объять} (ob”yat’) «abrazar». En la transcripción son ’ y ”.
+>
+v Бог: Deus | God | Dios
+v мир: mundo; paz | world; peace | mundo; paz
+v сын: filho | son | hijo
+v жена: esposa | wife | esposa
+v царь: rei | king | rey
+v душа: alma | soul | alma
+v жизнь: vida | life | vida
+v я: eu | I | yo
+v это: isto | this | esto
+v свет: luz | light | luz
+v юг: sul | south | sur
+r {Ж} é zh, {Ц} é ts, {Ч} é ch, {Ш} é sh, {Щ} é shch na transcrição. | {Ж} is zh, {Ц} is ts, {Ч} is ch, {Ш} is sh, {Щ} is shch in the romanization. | {Ж} es zh, {Ц} es ts, {Ч} es ch, {Ш} es sh, {Щ} es shch en la transcripción.
+r {Ы} se transcreve ɨ, para não se confundir com {и} (i) nem com {й} (y). | {Ы} is romanized ɨ, so as not to be confused with {и} (i) or {й} (y). | {Ы} se transcribe ɨ, para no confundirse con {и} (i) ni con {й} (y).
+r {Ь} e {Ъ} não têm som: um amacia, o outro separa. | {Ь} and {Ъ} have no sound: one softens, the other separates. | {Ь} y {Ъ} no tienen sonido: uno ablanda, el otro separa.
+n {Ш} e {Щ} | {Ш} and {Щ} | {Ш} y {Щ} :: A diferença no desenho é só a perninha de {Щ}. A mesma perninha distingue {Ц} de {И}. | The only difference in shape is the little tail of {Щ}. The same kind of tail tells {Ц} from {И}. | La única diferencia en el dibujo es la colita de {Щ}. Una colita igual distingue {Ц} de {И}.
+x Я свет миру [JHN.8.12] :: Ya svet miru :: Eu sou luz para o mundo. | I am light to the world. | Yo soy luz para el mundo.
+x Бог есть свет [1JN.1.5] :: Bog yest’ svet :: Deus é luz. | God is light. | Dios es luz.
+x Это мой сын. :: Eto moy sɨn. :: Este é o meu filho. | This is my son. | Este es mi hijo.
+t As letras novas | The new letters | Las letras nuevas
+h Letra | Letter | Letra || Transcrição | Romanization | Transcripción || Exemplo | Example | Ejemplo
+- Б б || b || Бог
+- Ж ж || zh || жена
+- З з || z || знак
+- И и || i || мир
+- Й й || y || мой
+- Ц ц || ts || царь
+- Ч ч || ch || час
+- Ш ш || sh || душа
+- Щ щ || shch || ещё
+- Ы ы || ɨ || сын
+- Э э || e || это
+- Ю ю || yu || юг
+- Я я || ya || я
+- Ё ё || yo || моё
+- Ь ь || ’ || жизнь
+- Ъ ъ || ” || объять
+? Qual letra soa como o ts de «pizza»? | Which letter sounds like ts in "cats"? | ¿Qué letra suena como la ts de «pizza»? :: Ц ;; Ч ;; Щ :: {Ц} é ts, como em {царь}. {Ч} é o som inicial de {час}. | {Ц} is ts, as in {царь}. {Ч} is the first sound of {час}. | {Ц} es ts, como en {царь}. {Ч} es el primer sonido de {час}.
+_ Passe para letras latinas: {наша} «nossa» → ___ | Put into Latin letters: {наша} "our" → ___ | Pasa a letras latinas: {наша} «nuestra» → ___ :: nasha :: {Ш} pede duas letras latinas. | {Ш} takes two Latin letters. | {Ш} pide dos letras latinas. :: {Н} é n e {ш} é sh. | {Н} is n and {ш} is sh. | {Н} es n y {ш} es sh.
+? O que faz o {ь} em {жизнь}? | What does {ь} do in {жизнь}? | ¿Qué hace la {ь} en {жизнь}? :: amacia o {н} | it softens the {н} | ablanda la {н} ;; acrescenta uma vogal | it adds a vowel | añade una vocal ;; torna o {н} mudo | it makes the {н} silent | vuelve muda la {н} :: O sinal mole não tem som próprio; ele muda a consoante anterior. | The soft sign has no sound of its own; it changes the consonant before it. | El signo blando no tiene sonido propio; cambia la consonante anterior.
+& Ligue a palavra à transcrição. | Match the word with its romanization. | Une la palabra con su transcripción. :: жена = zhena ;; час = chas ;; душа = dusha ;; сын = sɨn :: {Ж} é zh, {ч} é ch, {ш} é sh e {ы} é ɨ. | {Ж} is zh, {ч} is ch, {ш} is sh and {ы} is ɨ. | {Ж} es zh, {ч} es ch, {ш} es sh y {ы} es ɨ.
+
+# Consoantes moles e vogais fracas | Soft consonants and weak vowels | Consonantes blandas y vocales débiles
+~ мел, мель, вода, хлеб
+@ escr
+% JHN.6.48, PSA.22.4
+<pt
+A escrita russa diz quase tudo sobre o som, desde que se conheçam três hábitos.
+
+## Duras e moles
+
+A maioria das consoantes tem duas versões. A mole se diz com o meio da língua erguido para o céu da boca, como se um i curtinho viesse junto. É mole a consoante que vem antes de {е}, {ё}, {и}, {ю}, {я} ou {ь}. Isso muda o sentido: {мел} (mel) «giz», {мель} (mel’) «banco de areia»; {угол} (ugol) «canto», {уголь} (ugol’) «carvão».
+
+{Ж}, {ш} e {ц} são duras em qualquer posição. {Ч}, {щ} e {й} são moles.
+
+## Vogal fraca
+
+Cada palavra tem uma sílaba forte. Fora dela, {о} soa como um a fraco: {вода} (voda) se diz «vadá». E {е} e {я} se aproximam de i: {земля} (zemlya) «terra» soa «zimliá».
+
+## Consoante final
+
+No fim da palavra, consoantes sonoras como {б}, {д}, {ж} perdem a voz ({м}, {н}, {л}, {р} não): {хлеб} (khleb) «pão» soa «khlep», {год} (god) «ano» soa «got», {муж} (muzh) «marido» soa «mush». A escrita não muda, e a transcrição segue a escrita.
+>
+<en
+Russian spelling tells you almost everything about the sound, once you know three habits.
+
+## Hard and soft
+
+Most consonants have two versions. The soft one is said with the middle of the tongue raised to the roof of the mouth, as if a very short y came with it. A consonant is soft before {е}, {ё}, {и}, {ю}, {я} or {ь}. This changes the meaning: {мел} (mel) "chalk", {мель} (mel’) "sandbank"; {угол} (ugol) "corner", {уголь} (ugol’) "coal".
+
+{Ж}, {ш} and {ц} are hard in any position. {Ч}, {щ} and {й} are soft.
+
+## Weak vowels
+
+Each word has one strong syllable. Outside it, {о} sounds like a weak a: {вода} (voda) is said "vada". And {е} and {я} come close to a short i: {земля} (zemlya) "earth" sounds "zimlya".
+
+## Final consonants
+
+At the end of a word, voiced consonants like {б}, {д}, {ж} lose their voice ({м}, {н}, {л}, {р} do not): {хлеб} (khleb) "bread" sounds "khlep", {год} (god) "year" sounds "got", {муж} (muzh) "husband" sounds "mush". The spelling does not change, and the romanization follows the spelling.
+>
+<es
+La escritura rusa dice casi todo sobre el sonido, si se conocen tres hábitos.
+
+## Duras y blandas
+
+La mayoría de las consonantes tiene dos versiones. La blanda se dice con el centro de la lengua levantado hacia el paladar, como si la acompañara una i muy breve. Es blanda la consonante que va antes de {е}, {ё}, {и}, {ю}, {я} o {ь}. Eso cambia el sentido: {мел} (mel) «tiza», {мель} (mel’) «banco de arena»; {угол} (ugol) «rincón», {уголь} (ugol’) «carbón».
+
+{Ж}, {ш} y {ц} son duras en cualquier posición. {Ч}, {щ} y {й} son blandas.
+
+## Vocal débil
+
+Cada palabra tiene una sílaba fuerte. Fuera de ella, {о} suena como una a débil: {вода} (voda) se dice «vadá». Y {е} y {я} se acercan a la i: {земля} (zemlya) «tierra» suena «zimliá».
+
+## Consonante final
+
+Al final de la palabra, consonantes sonoras como {б}, {д}, {ж} pierden la voz ({м}, {н}, {л}, {р} no): {хлеб} (khleb) «pan» suena «khlep», {год} (god) «año» suena «got», {муж} (muzh) «marido» suena «mush». La escritura no cambia, y la transcripción sigue la escritura.
+>
+v земля: terra | earth, land | tierra
+v хлеб: pão | bread | pan
+v год: ano | year | año
+v муж: marido | husband | marido
+v угол: canto, ângulo | corner | rincón, ángulo
+v уголь: carvão | coal | carbón
+v путь: caminho | way, path | camino
+v зло: mal | evil | mal
+v что: que; o quê | what; that | qué; que
+v народ: povo | people, nation | pueblo
+r Antes de {е}, {ё}, {и}, {ю}, {я}, {ь} a consoante é mole, menos {ж}, {ш}, {ц}. | Before {е}, {ё}, {и}, {ю}, {я}, {ь} a consonant is soft, except {ж}, {ш}, {ц}. | Ante {е}, {ё}, {и}, {ю}, {я}, {ь} la consonante es blanda, menos {ж}, {ш}, {ц}.
+r {О} sem força soa como um a fraco. | {О} without stress sounds like a weak a. | {О} sin fuerza suena como una a débil.
+r No fim da palavra, {б}, {в}, {д}, {ж}, {з} soam {п}, {ф}, {т}, {ш}, {с}. | At the end of a word, {б}, {в}, {д}, {ж}, {з} sound {п}, {ф}, {т}, {ш}, {с}. | Al final de la palabra, {б}, {в}, {д}, {ж}, {з} suenan {п}, {ф}, {т}, {ш}, {с}.
+n Três leituras a decorar | Three readings to memorize | Tres lecturas para memorizar :: {что} se diz «shto». Em {его} «dele», o {г} soa v: «yevó». {Бог} termina, por tradição, com o som de {х}. | {что} is said "shto". In {его} "his", the {г} sounds v: "yevo". {Бог} ends, by tradition, with the sound of {х}. | {что} se dice «shto». En {его} «de él», la {г} suena v: «yevó». {Бог} termina, por tradición, con el sonido de {х}.
+x Я есмь хлеб жизни [JHN.6.48] :: Ya yesm’ khleb zhizni :: Eu sou o pão da vida. | I am the bread of life. | Yo soy el pan de la vida.
+x не убоюсь зла [PSA.22.4] :: ne uboyus’ zla :: Não temerei o mal. | I will not fear evil. | No temeré el mal.
+x Вот хлеб и вода. :: Vot khleb i voda. :: Aqui estão pão e água. | Here are bread and water. | Aquí hay pan y agua.
+t Vogais e consoantes | Vowels and consonants | Vocales y consonantes
+h Depois de consoante dura | After a hard consonant | Tras consonante dura || Depois de consoante mole | After a soft consonant | Tras consonante blanda
+- а || я
+- э || е
+- ы || и
+- о || ё
+- у || ю
+? Qual palavra termina em consoante mole? | Which word ends in a soft consonant? | ¿Qué palabra termina en consonante blanda? :: путь ;; народ ;; хлеб :: O {ь} final mostra que o {т} de {путь} é mole. | The final {ь} shows that the {т} of {путь} is soft. | La {ь} final muestra que la {т} de {путь} es blanda.
+_ Com que letra russa se escreveria o som final de {год}? ___ | With which Russian letter would you write the final sound of {год}? ___ | ¿Con qué letra rusa se escribiría el sonido final de {год}? ___ :: т :: No fim da palavra, a consoante perde a voz. | At the end of a word the consonant loses its voice. | Al final de la palabra la consonante pierde la voz. :: {Д} final soa {т}: {год} se diz «got». | Final {д} sounds {т}: {год} is said "got". | La {д} final suena {т}: {год} se dice «got».
+? A sílaba forte de {вода} é a última. Como soa o {о}? | The strong syllable of {вода} is the last. How does the {о} sound? | La sílaba fuerte de {вода} es la última. ¿Cómo suena la {о}? :: a fraco | a weak a | una a débil ;; o fechado e longo | a long o | una o larga ;; u :: Fora da sílaba forte, {о} perde o timbre e soa como a. | Outside the strong syllable {о} loses its quality and sounds like a. | Fuera de la sílaba fuerte, {о} pierde su timbre y suena como a.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: мел = giz | chalk | tiza ;; мель = banco de areia | sandbank | banco de arena ;; угол = canto | corner | rincón ;; уголь = carvão | coal | carbón :: Só o {ь} distingue cada par na escrita. | Only {ь} tells each pair apart in writing. | Solo la {ь} distingue cada par en la escritura.
+
+# O acento da palavra | Word stress | El acento de la palabra
+~ мука́ и му́ка, слова́ и сло́ва
+@ escr
+% MAT.24.35, PSA.22.3
+<pt
+O acento russo é a sílaba dita com mais força. Ele pode cair em qualquer sílaba, e os livros comuns não o marcam. Aqui o sinal ´ aparece só para mostrar onde ele está.
+
+## O acento distingue palavras
+
+{за́мок} (zámok) é «castelo»; {замо́к} (zamók) é «cadeado». {му́ка} (múka) é «tormento»; {мука́} (muká) é «farinha». {уже́} (uzhé) é «já»; {у́же} (úzhe) é «mais estreito». Na leitura, é a frase que resolve.
+
+## O acento anda
+
+Quando a palavra muda de forma, o acento pode mudar de lugar: {рука́} (ruká) «mão», {ру́ки} (rúki) «mãos»; {душа́} (dushá) «alma», {ду́шу} (dúshu) como objeto da frase. Com {слово} (slovo) a diferença é só essa: {сло́ва} (slóva) «da palavra», {слова́} (slová) «palavras».
+
+## A letra {ё}
+
+{Ё} leva quase sempre o acento. Muitos livros, e também a Bíblia Sinodal, a tradução russa clássica, imprimem {е} no lugar de {ё}: {ее} é {её} (yeyo) «dela», {еще} é {ещё} (yeshchyo) «ainda», {моё} (moyo) aparece como {мое} «meu».
+
+Ao aprender uma palavra nova, ouça e guarde o acento junto com ela.
+>
+<en
+Russian stress is the syllable said with more force. It can fall on any syllable, and ordinary books do not mark it. Here the sign ´ appears only to show where it is.
+
+## Stress tells words apart
+
+{за́мок} (zámok) is "castle"; {замо́к} (zamók) is "lock". {му́ка} (múka) is "torment"; {мука́} (muká) is "flour". {уже́} (uzhé) is "already"; {у́же} (úzhe) is "narrower". When you read, the sentence settles it.
+
+## Stress moves
+
+When a word changes its form, the stress may change place: {рука́} (ruká) "hand", {ру́ки} (rúki) "hands"; {душа́} (dushá) "soul", {ду́шу} (dúshu) as the object of a sentence. With {слово} (slovo) this is the only difference: {сло́ва} (slóva) "of the word", {слова́} (slová) "words".
+
+## The letter {ё}
+
+{Ё} nearly always carries the stress. Many books, and also the Synodal Bible, the classic Russian translation, print {е} in place of {ё}: {ее} is {её} (yeyo) "her", {еще} is {ещё} (yeshchyo) "still", {моё} (moyo) appears as {мое} "my".
+
+When you learn a new word, listen to it and keep the stress together with it.
+>
+<es
+El acento ruso es la sílaba dicha con más fuerza. Puede caer en cualquier sílaba, y los libros corrientes no lo marcan. Aquí el signo ´ aparece solo para mostrar dónde está.
+
+## El acento distingue palabras
+
+{за́мок} (zámok) es «castillo»; {замо́к} (zamók) es «candado». {му́ка} (múka) es «tormento»; {мука́} (muká) es «harina». {уже́} (uzhé) es «ya»; {у́же} (úzhe) es «más estrecho». Al leer, la frase lo resuelve.
+
+## El acento se mueve
+
+Cuando la palabra cambia de forma, el acento puede cambiar de lugar: {рука́} (ruká) «mano», {ру́ки} (rúki) «manos»; {душа́} (dushá) «alma», {ду́шу} (dúshu) como objeto de la frase. Con {слово} (slovo) la diferencia es solo esa: {сло́ва} (slóva) «de la palabra», {слова́} (slová) «palabras».
+
+## La letra {ё}
+
+{Ё} lleva casi siempre el acento. Muchos libros, y también la Biblia Sinodal, la traducción rusa clásica, imprimen {е} en lugar de {ё}: {ее} es {её} (yeyo) «de ella», {еще} es {ещё} (yeshchyo) «todavía», {моё} (moyo) aparece como {мое} «mi».
+
+Al aprender una palabra nueva, escúchala y guarda el acento junto con ella.
+>
+v замок: castelo; cadeado | castle; lock | castillo; candado
+v мука: farinha; tormento | flour; torment | harina; tormento
+v уже: já | already | ya
+v ещё: ainda | still, yet | todavía
+v её: dela | her | de ella
+v небо: céu | heaven, sky | cielo
+v нога: pé, perna | foot, leg | pie, pierna
+v голова: cabeça | head | cabeza
+v сердце: coração | heart | corazón
+v и: e | and | y
+r O acento pode cair em qualquer sílaba e os livros comuns não o marcam. | Stress can fall on any syllable, and ordinary books do not mark it. | El acento puede caer en cualquier sílaba y los libros corrientes no lo marcan.
+r Ele pode mudar de lugar de uma forma para outra: {рука́}, {ру́ки}. | It can change place from one form to another: {рука́}, {ру́ки}. | Puede cambiar de lugar de una forma a otra: {рука́}, {ру́ки}.
+r Onde o livro imprime {е}, a palavra pode ter {ё}: {ее} é {её}. | Where a book prints {е}, the word may have {ё}: {ее} is {её}. | Donde el libro imprime {е}, la palabra puede tener {ё}: {ее} es {её}.
+n Acento e vogal fraca | Stress and weak vowels | Acento y vocal débil :: O acento decide quais vogais soam claras. Em {во́ды} «águas» o {о} é claro; em {вода́} «água» soa como um a fraco. | Stress decides which vowels sound clear. In {во́ды} "waters" the {о} is clear; in {вода́} "water" it sounds like a weak a. | El acento decide qué vocales suenan claras. En {во́ды} «aguas» la {о} es clara; en {вода́} «agua» suena como una a débil.
+x слова Мои не прейдут [MAT.24.35] :: slova Moi ne preydut :: As minhas palavras não passarão. | My words will not pass away. | Mis palabras no pasarán.
+x подкрепляет душу мою [PSA.22.3] :: podkreplyayet dushu moyu :: Fortalece a minha alma. | He strengthens my soul. | Fortalece mi alma.
+x Она уже там. :: Ona uzhe tam. :: Ela já está lá. | She is already there. | Ella ya está allí.
+t O acento que anda | Stress that moves | El acento que se mueve
+h Singular || Plural || Sentido | Meaning | Sentido
+- рука́ || ру́ки || mão | hand | mano
+- нога́ || но́ги || pé | foot | pie
+- голова́ || го́ловы || cabeça | head | cabeza
+- сло́во || слова́ || palavra | word | palabra
+- мо́ре || моря́ || mar | sea | mar
+? O que significa {замо́к}, com acento no {о}? | What does {замо́к} mean, with the stress on {о}? | ¿Qué significa {замо́к}, con el acento en la {о}? :: cadeado | lock | candado ;; castelo | castle | castillo ;; canto | corner | rincón :: «Castelo» é {за́мок}, com acento na primeira sílaba. | "Castle" is {за́мок}, with the stress on the first syllable. | «Castillo» es {за́мок}, con el acento en la primera sílaba.
+_ A Bíblia imprime {еще} «ainda». Escreva a palavra com a letra ё: ___ | The Bible prints {еще} "still". Write the word with the letter ё: ___ | La Biblia imprime {еще} «todavía». Escribe la palabra con la letra ё: ___ :: ещё :: {Ё} leva o acento, e aqui o acento é no fim. | {Ё} carries the stress, and here the stress is at the end. | {Ё} lleva el acento, y aquí el acento está al final. :: O {е} final esconde um {ё}, que leva o acento. | The final {е} hides a {ё}, which carries the stress. | La {е} final esconde una {ё}, que lleva el acento.
+? {слова́}, com acento no fim, é: | {слова́}, with the stress at the end, is: | {слова́}, con el acento al final, es: :: «palavras» | "words" | «palabras» ;; «da palavra» | "of the word" | «de la palabra» ;; «glória» | "glory" | «gloria» :: «Da palavra» é {сло́ва}, com acento no começo. | "Of the word" is {сло́ва}, with the stress at the beginning. | «De la palabra» es {сло́ва}, con el acento al comienzo.
+& Ligue a palavra ao sentido, olhando o acento. | Match the word with its meaning, watching the stress. | Une la palabra con su sentido, mirando el acento. :: му́ка = tormento | torment | tormento ;; мука́ = farinha | flour | harina ;; уже́ = já | already | ya ;; у́же = mais estreito | narrower | más estrecho :: As letras são iguais; só a sílaba forte muda. | The letters are the same; only the strong syllable changes. | Las letras son iguales; solo cambia la sílaba fuerte.
+
+# O gênero e a frase sem «ser» | Gender and the sentence without "to be" | El género y la frase sin «ser»
+~ путь, жизнь, слово, имя
+@ nome
+% MAT.5.14, JHN.11.25, 1JN.4.16
+<pt
+O nome russo pode ser masculino, feminino ou neutro. O neutro é um terceiro gênero, que o português não tem.
+
+## O final mostra o gênero
+
+Consoante ou {й} no fim: masculino, como {дом} (dom) «casa». {-а} ou {-я}: feminino, como {вера} (vera) «fé» e {земля} (zemlya) «terra». {-о} ou {-е}: neutro, como {слово} (slovo) «palavra» e {море} (more) «mar».
+
+Nomes em {-ь} podem ser masculinos ou femininos: {путь} (put’) «caminho» e {день} (den’) «dia» são masculinos; {жизнь} (zhizn’) «vida» e {любовь} (lyubov’) «amor» são femininos. Os dez nomes em {-мя} são neutros: {имя} (imya) «nome», {время} (vremya) «tempo».
+
+## Meu, minha
+
+A palavra que acompanha o nome muda com ele: {мой дом} (moy dom) «minha casa», {моя вера} (moya vera) «minha fé», {моё слово} (moyo slovo) «minha palavra».
+
+## Sem verbo «ser»
+
+No presente, o russo costuma dispensar «é» e «são»: {Он мой отец} (On moy otets) «Ele é meu pai». Entre dois nomes se escreve um traço: {Бог — любовь} (Bog — lyubov’) «Deus é amor». A Bíblia Sinodal muitas vezes escreve a forma antiga e solene: {есть} (yest’) «é» e {есмь} (yesm’) «sou».
+>
+<en
+A Russian noun can be masculine, feminine or neuter. Gender belongs to the word, also for things: a house is "he", a word is "it".
+
+## The ending shows the gender
+
+A consonant or {й} at the end: masculine, like {дом} (dom) "house". {-а} or {-я}: feminine, like {вера} (vera) "faith" and {земля} (zemlya) "earth". {-о} or {-е}: neuter, like {слово} (slovo) "word" and {море} (more) "sea".
+
+Nouns in {-ь} can be masculine or feminine: {путь} (put’) "way" and {день} (den’) "day" are masculine; {жизнь} (zhizn’) "life" and {любовь} (lyubov’) "love" are feminine. The ten nouns in {-мя} are neuter: {имя} (imya) "name", {время} (vremya) "time".
+
+## My
+
+The word that goes with the noun changes with it: {мой дом} (moy dom) "my house", {моя вера} (moya vera) "my faith", {моё слово} (moyo slovo) "my word".
+
+## No verb "to be"
+
+In the present, Russian usually leaves out "is" and "are": {Он мой отец} (On moy otets) "He is my father". Between two nouns a dash is written: {Бог — любовь} (Bog — lyubov’) "God is love". The Synodal Bible often writes the old, solemn form: {есть} (yest’) "is" and {есмь} (yesm’) "am".
+>
+<es
+El nombre ruso puede ser masculino, femenino o neutro. El neutro es un tercer género, que los nombres españoles no tienen.
+
+## El final muestra el género
+
+Consonante o {й} al final: masculino, como {дом} (dom) «casa». {-а} o {-я}: femenino, como {вера} (vera) «fe» y {земля} (zemlya) «tierra». {-о} o {-е}: neutro, como {слово} (slovo) «palabra» y {море} (more) «mar».
+
+Los nombres en {-ь} pueden ser masculinos o femeninos: {путь} (put’) «camino» y {день} (den’) «día» son masculinos; {жизнь} (zhizn’) «vida» y {любовь} (lyubov’) «amor» son femeninos. Los diez nombres en {-мя} son neutros: {имя} (imya) «nombre», {время} (vremya) «tiempo».
+
+## Mi
+
+La palabra que acompaña al nombre cambia con él: {мой дом} (moy dom) «mi casa», {моя вера} (moya vera) «mi fe», {моё слово} (moyo slovo) «mi palabra».
+
+## Sin verbo «ser»
+
+En presente, el ruso suele omitir «es» y «son»: {Он мой отец} (On moy otets) «Él es mi padre». Entre dos nombres se escribe una raya: {Бог — любовь} (Bog — lyubov’) «Dios es amor». La Biblia Sinodal escribe a menudo la forma antigua y solemne: {есть} (yest’) «es» y {есмь} (yesm’) «soy».
+>
+v дом: casa | house | casa
+v отец: pai | father | padre
+v мать: mãe | mother | madre
+v день: dia | day | día
+v любовь: amor | love | amor
+v имя: nome | name | nombre
+v время: tempo | time | tiempo
+v истина: verdade | truth | verdad
+v воскресение: ressurreição | resurrection | resurrección
+v есмь=быть: sou (forma antiga) | am (old form) | soy (forma antigua)
+r Consoante: masculino. {-а}, {-я}: feminino. {-о}, {-е}, {-мя}: neutro. | Consonant: masculine. {-а}, {-я}: feminine. {-о}, {-е}, {-мя}: neuter. | Consonante: masculino. {-а}, {-я}: femenino. {-о}, {-е}, {-мя}: neutro.
+r Nome em {-ь}: decore o gênero junto com a palavra. | Noun in {-ь}: memorize the gender with the word. | Nombre en {-ь}: memoriza el género junto con la palabra.
+r «Ser» no presente costuma ficar sem palavra. | "To be" in the present is usually left without a word. | «Ser» en presente suele quedar sin palabra.
+n Homens em {-а} | Men in {-а} | Hombres en {-а} :: Alguns nomes em {-а} e {-я} designam homens e são masculinos: {мужчина} (muzhchina) «homem», {судья} (sud’ya) «juiz». Diz-se {мой судья} (moy sud’ya) «meu juiz». | Some nouns in {-а} and {-я} refer to men and are masculine: {мужчина} (muzhchina) "man", {судья} (sud’ya) "judge". You say {мой судья} (moy sud’ya) "my judge". | Algunos nombres en {-а} y {-я} designan a hombres y son masculinos: {мужчина} (muzhchina) «hombre», {судья} (sud’ya) «juez». Se dice {мой судья} (moy sud’ya) «mi juez».
+x Вы — свет мира [MAT.5.14] :: Vɨ — svet mira :: Vós sois a luz do mundo. | You are the light of the world. | Vosotros sois la luz del mundo.
+x Я есмь воскресение и жизнь [JHN.11.25] :: Ya yesm’ voskreseniye i zhizn’ :: Eu sou a ressurreição e a vida. | I am the resurrection and the life. | Yo soy la resurrección y la vida.
+x Бог есть любовь [1JN.4.16] :: Bog yest’ lyubov’ :: Deus é amor. | God is love. | Dios es amor.
+t Os três gêneros | The three genders | Los tres géneros
+h Gênero | Gender | Género || Final | Ending | Final || Exemplos | Examples | Ejemplos
+- masculino | masculine | masculino || consoante, -й, -ь | consonant, -й, -ь | consonante, -й, -ь || дом, путь
+- feminino | feminine | femenino || -а, -я, -ь || вера, земля, жизнь
+- neutro | neuter | neutro || -о, -е, -мя || слово, море, имя
+? Qual destes nomes é neutro? | Which of these nouns is neuter? | ¿Cuál de estos nombres es neutro? :: время ;; земля ;; путь :: Nomes em {-мя} são neutros. {земля} é feminino e {путь} é masculino. | Nouns in {-мя} are neuter. {земля} is feminine and {путь} is masculine. | Los nombres en {-мя} son neutros. {земля} es femenino y {путь} es masculino.
+_ Complete com a forma certa de {мой}: «___ жизнь» («minha vida»). | Fill in with the right form of {мой}: "___ жизнь" ("my life"). | Completa con la forma correcta de {мой}: «___ жизнь» («mi vida»). :: моя :: {жизнь} termina em {-ь}: lembre o gênero. | {жизнь} ends in {-ь}: remember its gender. | {жизнь} termina en {-ь}: recuerda su género. :: {жизнь} é feminino, por isso pede {моя}. | {жизнь} is feminine, so it takes {моя}. | {жизнь} es femenino, por eso pide {моя}.
+? Como se diz «Ela é minha mãe» no russo de hoje? | How do you say "She is my mother" in present-day Russian? | ¿Cómo se dice «Ella es mi madre» en el ruso de hoy? :: Она моя мать. ;; Она мой мать. ;; Она есмь моя мать. :: O verbo fica de fora, e {мать} é feminino: {моя}. {есмь} só servia para «eu». | The verb is left out, and {мать} is feminine: {моя}. {есмь} was only for "I". | El verbo se omite, y {мать} es femenino: {моя}. {есмь} solo servía para «yo».
+& Ligue o nome ao gênero. | Match the noun with its gender. | Une el nombre con su género. :: дом = masculino, por terminar em consoante | masculine, because it ends in a consonant | masculino, por terminar en consonante ;; вера = feminino, por terminar em -а | feminine, because it ends in -а | femenino, por terminar en -а ;; море = neutro, por terminar em -е | neuter, because it ends in -е | neutro, por terminar en -е ;; имя = neutro, por terminar em -мя | neuter, because it ends in -мя | neutro, por terminar en -мя :: O final da palavra indica o gênero na maior parte dos nomes. | The end of the word shows the gender in most nouns. | El final de la palabra indica el género en la mayoría de los nombres.
+
+# O plural | The plural | El plural
+~ закон — законы, слово — слова
+@ nome
+% 1CO.13.8, JHN.15.5, MAT.24.35
+<pt
+O plural se faz trocando o final da palavra. O português acrescenta -s; o russo troca ou acrescenta uma vogal.
+
+## Masculinos e femininos
+
+O final é {-ы} depois de consoante dura e {-и} depois de consoante mole: {закон} (zakon) «lei», {законы} (zakonɨ); {вода} (voda) «água», {воды} (vodɨ); {земля} (zemlya) «terra», {земли} (zemli); {путь} (put’) «caminho», {пути} (puti).
+
+## Regra de escrita
+
+Depois de {г}, {к}, {х}, {ж}, {ш}, {щ}, {ч} se escreve {и}, e não {ы}: {книга} (kniga) «livro», {книги} (knigi); {враг} (vrag) «inimigo», {враги} (vragi).
+
+## Neutros
+
+{-о} vira {-а} e {-е} vira {-я}: {слово} (slovo) «palavra», {слова} (slova); {море} (more) «mar», {моря} (morya). {имя} (imya) «nome» faz {имена} (imena). Depois de {ц} fica {-а}: {сердце} (serdtse) «coração», {сердца} (serdtsa).
+
+## Plurais a decorar
+
+{человек} (chelovek) «pessoa» faz {люди} (lyudi); {сын} (sɨn) «filho» faz {сыновья} (sɨnov’ya); {брат} (brat) «irmão» faz {братья} (brat’ya); {небо} (nebo) «céu» faz {небеса} (nebesa). {мать} (mat’) «mãe» faz {матери} (materi). Alguns masculinos terminam em {-а} com acento: {дом} (dom) «casa», {дома́} (domá).
+>
+<en
+The plural is made by changing the end of the word. English adds -s; Russian changes or adds a vowel.
+
+## Masculine and feminine
+
+The ending is {-ы} after a hard consonant and {-и} after a soft one: {закон} (zakon) "law", {законы} (zakonɨ); {вода} (voda) "water", {воды} (vodɨ); {земля} (zemlya) "land", {земли} (zemli); {путь} (put’) "way", {пути} (puti).
+
+## A spelling rule
+
+After {г}, {к}, {х}, {ж}, {ш}, {щ}, {ч} you write {и}, not {ы}: {книга} (kniga) "book", {книги} (knigi); {враг} (vrag) "enemy", {враги} (vragi).
+
+## Neuter
+
+{-о} becomes {-а} and {-е} becomes {-я}: {слово} (slovo) "word", {слова} (slova); {море} (more) "sea", {моря} (morya). {имя} (imya) "name" gives {имена} (imena). After {ц} it is {-а}: {сердце} (serdtse) "heart", {сердца} (serdtsa).
+
+## Plurals to memorize
+
+{человек} (chelovek) "person" gives {люди} (lyudi); {сын} (sɨn) "son" gives {сыновья} (sɨnov’ya); {брат} (brat) "brother" gives {братья} (brat’ya); {небо} (nebo) "heaven" gives {небеса} (nebesa). {мать} (mat’) "mother" gives {матери} (materi). Some masculine nouns end in stressed {-а}: {дом} (dom) "house", {дома́} (domá).
+>
+<es
+El plural se hace cambiando el final de la palabra. El español añade -s; el ruso cambia o añade una vocal.
+
+## Masculinos y femeninos
+
+El final es {-ы} tras consonante dura y {-и} tras consonante blanda: {закон} (zakon) «ley», {законы} (zakonɨ); {вода} (voda) «agua», {воды} (vodɨ); {земля} (zemlya) «tierra», {земли} (zemli); {путь} (put’) «camino», {пути} (puti).
+
+## Regla de escritura
+
+Tras {г}, {к}, {х}, {ж}, {ш}, {щ}, {ч} se escribe {и}, y no {ы}: {книга} (kniga) «libro», {книги} (knigi); {враг} (vrag) «enemigo», {враги} (vragi).
+
+## Neutros
+
+{-о} pasa a {-а} y {-е} pasa a {-я}: {слово} (slovo) «palabra», {слова} (slova); {море} (more) «mar», {моря} (morya). {имя} (imya) «nombre» hace {имена} (imena). Tras {ц} queda {-а}: {сердце} (serdtse) «corazón», {сердца} (serdtsa).
+
+## Plurales para memorizar
+
+{человек} (chelovek) «persona» hace {люди} (lyudi); {сын} (sɨn) «hijo» hace {сыновья} (sɨnov’ya); {брат} (brat) «hermano» hace {братья} (brat’ya); {небо} (nebo) «cielo» hace {небеса} (nebesa). {мать} (mat’) «madre» hace {матери} (materi). Algunos masculinos terminan en {-а} con acento: {дом} (dom) «casa», {дома́} (domá).
+>
+v закон: lei | law | ley
+v книга: livro | book | libro
+v враг: inimigo | enemy | enemigo
+v человек: pessoa, ser humano | person, human being | persona, ser humano
+v люди=человек: pessoas | people | personas, gente
+v брат: irmão | brother | hermano
+v ученик: discípulo, aluno | disciple, pupil | discípulo, alumno
+v язык: língua | tongue, language | lengua
+v ветвь: ramo | branch | rama
+v лоза: videira | vine | vid
+r Masculino e feminino: {-ы} depois de dura, {-и} depois de mole. | Masculine and feminine: {-ы} after a hard consonant, {-и} after a soft one. | Masculino y femenino: {-ы} tras dura, {-и} tras blanda.
+r Neutro: {-о} → {-а}, {-е} → {-я}. | Neuter: {-о} → {-а}, {-е} → {-я}. | Neutro: {-о} → {-а}, {-е} → {-я}.
+r Depois de {г}, {к}, {х}, {ж}, {ш}, {щ}, {ч}: {и}, não {ы}. | After {г}, {к}, {х}, {ж}, {ш}, {щ}, {ч}: {и}, not {ы}. | Tras {г}, {к}, {х}, {ж}, {ш}, {щ}, {ч}: {и}, no {ы}.
+n A vogal que some | The vowel that disappears | La vocal que desaparece :: Alguns masculinos perdem o {е} ou o {о} da última sílaba quando ganham um final: {отец} (otets) «pai», {отцы} (ottsɨ); {день} (den’) «dia», {дни} (dni). | Some masculine nouns lose the {е} or {о} of the last syllable when they take an ending: {отец} (otets) "father", {отцы} (ottsɨ); {день} (den’) "day", {дни} (dni). | Algunos masculinos pierden la {е} o la {о} de la última sílaba cuando reciben un final: {отец} (otets) «padre», {отцы} (ottsɨ); {день} (den’) «día», {дни} (dni).
+x и языки умолкнут [1CO.13.8] :: i yazɨki umolknut :: E as línguas se calarão. | And tongues will fall silent. | Y las lenguas callarán.
+x Я есмь лоза, а вы ветви [JHN.15.5] :: Ya yesm’ loza, a vɨ vetvi :: Eu sou a videira, e vós sois os ramos. | I am the vine, and you are the branches. | Yo soy la vid, y vosotros las ramas.
+x Мои братья там. :: Moi brat’ya tam. :: Os meus irmãos estão lá. | My brothers are there. | Mis hermanos están allí.
+t Singular e plural | Singular and plural | Singular y plural
+h Singular || Plural || Sentido | Meaning | Sentido
+- закон || законы || lei | law | ley
+- царь || цари || rei | king | rey
+- книга || книги || livro | book | libro
+- жизнь || жизни || vida | life | vida
+- слово || слова || palavra | word | palabra
+- море || моря || mar | sea | mar
+- человек || люди || pessoa | person | persona
+? Qual é o plural de {слово}? | What is the plural of {слово}? | ¿Cuál es el plural de {слово}? :: слова ;; словы ;; словя :: Neutro em {-о} faz o plural em {-а}. | A neuter noun in {-о} makes its plural in {-а}. | El neutro en {-о} hace el plural en {-а}.
+_ Ponha {ученик} no plural: ___ | Put {ученик} in the plural: ___ | Pon {ученик} en plural: ___ :: ученики :: Qual vogal se escreve depois de {к}? | Which vowel is written after {к}? | ¿Qué vocal se escribe tras {к}? :: Depois de {к} não se escreve {ы}: {ученики}. | After {к} you do not write {ы}: {ученики}. | Tras {к} no se escribe {ы}: {ученики}.
+? {люди} é o plural de: | {люди} is the plural of: | {люди} es el plural de: :: человек ;; любовь ;; народ :: {люди} e {человек} têm raízes diferentes, mas formam um par. | {люди} and {человек} have different roots but form a pair. | {люди} y {человек} tienen raíces distintas, pero forman un par.
+& Ligue o singular ao plural. | Match the singular with the plural. | Une el singular con el plural. :: день = дни ;; сын = сыновья ;; небо = небеса ;; имя = имена :: São plurais que se decoram um a um. | These plurals are learned one by one. | Son plurales que se memorizan uno por uno.
+
+# Adjetivos longos e curtos | Long and short adjectives | Adjetivos largos y cortos
+~ добрый пастырь, Бог свят
+@ nome
+% JHN.10.11, MAT.11.29, REV.21.5
+<pt
+O adjetivo acompanha o gênero e o número do nome. Muitos têm duas formas, a longa e a curta.
+
+## A forma longa
+
+Vai junto do nome: {новый закон} (novɨy zakon) «lei nova», {новая земля} (novaya zemlya) «terra nova», {новое слово} (novoye slovo) «palavra nova», {новые люди} (novɨye lyudi) «pessoas novas». No plural há uma forma só para os três gêneros.
+
+Com acento no final, o masculino é {-ой}: {молодой} (molodoy) «jovem». Depois de {г}, {к}, {х} se escreve {-ий}: {великий} (velikiy) «grande». Alguns têm consoante mole: {последний} (posledniy) «último», {последняя} (poslednyaya), {последнее} (posledneye), {последние} (posledniye).
+
+## A forma curta
+
+Serve para dizer como alguém ou algo é ou está. Fica depois do nome, sem verbo no presente: {Бог свят} (Bog svyat) «Deus é santo». O masculino não tem final, o feminino tem {-а}, o neutro {-о}, o plural {-ы} ou {-и}: {добр} (dobr), {добра} (dobra), {добро} (dobro), {добры} (dobrɨ) «bom, boa, bons».
+
+## A ordem
+
+O adjetivo longo costuma vir antes do nome. A Bíblia Sinodal muitas vezes o põe depois, com tom solene: {пастырь добрый} (pastɨr’ dobrɨy) «o bom pastor».
+>
+<en
+The adjective follows the gender and number of the noun. Many have two forms, a long one and a short one.
+
+## The long form
+
+It goes with the noun: {новый закон} (novɨy zakon) "new law", {новая земля} (novaya zemlya) "new earth", {новое слово} (novoye slovo) "new word", {новые люди} (novɨye lyudi) "new people". In the plural there is one form for all three genders.
+
+With the stress on the ending, the masculine is {-ой}: {молодой} (molodoy) "young". After {г}, {к}, {х} you write {-ий}: {великий} (velikiy) "great". Some have a soft consonant: {последний} (posledniy) "last", {последняя} (poslednyaya), {последнее} (posledneye), {последние} (posledniye).
+
+## The short form
+
+It says what someone or something is like. It stands after the noun, with no verb in the present: {Бог свят} (Bog svyat) "God is holy". The masculine has no ending, the feminine has {-а}, the neuter {-о}, the plural {-ы} or {-и}: {добр} (dobr), {добра} (dobra), {добро} (dobro), {добры} (dobrɨ) "good, kind".
+
+## The order
+
+The long adjective usually comes before the noun. The Synodal Bible often puts it after, with a solemn tone: {пастырь добрый} (pastɨr’ dobrɨy) "the good shepherd".
+>
+<es
+El adjetivo sigue el género y el número del nombre. Muchos tienen dos formas, la larga y la corta.
+
+## La forma larga
+
+Va junto al nombre: {новый закон} (novɨy zakon) «ley nueva», {новая земля} (novaya zemlya) «tierra nueva», {новое слово} (novoye slovo) «palabra nueva», {новые люди} (novɨye lyudi) «personas nuevas». En plural hay una sola forma para los tres géneros.
+
+Con el acento en el final, el masculino es {-ой}: {молодой} (molodoy) «joven». Tras {г}, {к}, {х} se escribe {-ий}: {великий} (velikiy) «grande». Algunos tienen consonante blanda: {последний} (posledniy) «último», {последняя} (poslednyaya), {последнее} (posledneye), {последние} (posledniye).
+
+## La forma corta
+
+Sirve para decir cómo es o está alguien o algo. Va después del nombre, sin verbo en presente: {Бог свят} (Bog svyat) «Dios es santo». El masculino no tiene final, el femenino tiene {-а}, el neutro {-о}, el plural {-ы} o {-и}: {добр} (dobr), {добра} (dobra), {добро} (dobro), {добры} (dobrɨ) «bueno, buena, buenos».
+
+## El orden
+
+El adjetivo largo suele ir antes del nombre. La Biblia Sinodal lo pone a menudo después, con tono solemne: {пастырь добрый} (pastɨr’ dobrɨy) «el buen pastor».
+>
+v новый: novo | new | nuevo
+v добрый: bom, bondoso | good, kind | bueno, bondadoso
+v великий: grande | great | grande
+v святой: santo | holy | santo
+v последний: último | last | último
+v молодой: jovem | young | joven
+v пастырь: pastor | shepherd | pastor
+v кроткий: manso | meek, gentle | manso
+v верный: fiel, verdadeiro | faithful, true | fiel, verdadero
+v смиренный: humilde | humble | humilde
+r Longa: {-ый}, {-ая}, {-ое}, {-ые}. | Long: {-ый}, {-ая}, {-ое}, {-ые}. | Larga: {-ый}, {-ая}, {-ое}, {-ые}.
+r Curta: sem final no masculino, {-а}, {-о}, {-ы} nas outras. | Short: no ending in the masculine, {-а}, {-о}, {-ы} in the others. | Corta: sin final en el masculino, {-а}, {-о}, {-ы} en las demás.
+r A curta é predicado: diz como o sujeito é ou está, e não acompanha o nome. | The short form is a predicate: it says what the subject is like, and does not go with the noun. | La corta es predicado: dice cómo es o está el sujeto, y no acompaña al nombre.
+n Nem todos têm a curta | Not all have a short form | No todos tienen la corta :: Adjetivos que classificam, como {небесный} (nebesnɨy) «celeste» e {последний} (posledniy), em geral só se usam na forma longa. | Adjectives that classify, like {небесный} (nebesnɨy) "heavenly" and {последний} (posledniy), are generally used only in the long form. | Los adjetivos que clasifican, como {небесный} (nebesnɨy) «celestial» y {последний} (posledniy), en general solo se usan en la forma larga.
+x Я есмь пастырь добрый [JHN.10.11] :: Ya yesm’ pastɨr’ dobrɨy :: Eu sou o bom pastor. | I am the good shepherd. | Yo soy el buen pastor.
+x Я кроток и смирен сердцем [MAT.11.29] :: Ya krotok i smiren serdtsem :: Sou manso e humilde de coração. | I am gentle and humble in heart. | Soy manso y humilde de corazón.
+x слова сии истинны и верны [REV.21.5] :: slova sii istinnɨ i vernɨ :: Estas palavras são verdadeiras e fiéis. | These words are true and faithful. | Estas palabras son verdaderas y fieles.
+t Longa e curta | Long and short | Larga y corta
+h Forma | Form | Forma || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro || Plural
+- longa | long | larga || новый || новая || новое || новые
+- longa, mole | long, soft | larga, blanda || последний || последняя || последнее || последние
+- longa, acento final | long, end stress | larga, acento final || святой || святая || святое || святые
+- curta | short | corta || свят || свята || свято || святы
+? «Palavra santa» é: | "A holy word" is: | «Palabra santa» es: :: святое слово ;; святая слово ;; святой слово :: {слово} é neutro, e o adjetivo longo neutro termina em {-ое}. | {слово} is neuter, and the long neuter adjective ends in {-ое}. | {слово} es neutro, y el adjetivo largo neutro termina en {-ое}.
+_ Complete com {новый} na forma longa: «___ книга». | Fill in with {новый} in the long form: "___ книга". | Completa con {новый} en la forma larga: «___ книга». :: новая :: {книга} termina em {-а}. | {книга} ends in {-а}. | {книга} termina en {-а}. :: {книга} é feminino: final {-ая}. | {книга} is feminine: ending {-ая}. | {книга} es femenino: final {-ая}.
+? Em qual frase o adjetivo está na forma curta? | In which sentence is the adjective in the short form? | ¿En qué frase el adjetivo está en la forma corta? :: Он добр. ;; Он добрый отец. ;; Это добрый человек. :: {добр} não tem final: é a forma curta masculina. | {добр} has no ending: it is the short masculine form. | {добр} no tiene final: es la forma corta masculina.
+& Ligue o sujeito à forma curta. | Match the subject with the short form. | Une el sujeto con la forma corta. :: Бог = свят ;; земля = свята ;; имя = свято ;; люди = святы :: A curta também acompanha gênero e número: nada, {-а}, {-о}, {-ы}. | The short form also follows gender and number: nothing, {-а}, {-о}, {-ы}. | La corta también sigue el género y el número: nada, {-а}, {-о}, {-ы}.
+
+# Os seis casos | The six cases | Los seis casos
+~ кто? кого? кому? кем? о ком?
+@ caso
+% JHN.14.2, MAT.4.4, MAT.4.10
+<pt
+Em português, a ordem das palavras e as preposições mostram quem faz o quê. Em russo, o final do nome mostra isso. Essas formas se chamam casos, e há seis. Às vezes dois casos têm o mesmo final.
+
+## O que cada um diz
+
+O nominativo é o sujeito: {закон свят} (zakon svyat) «a lei é santa». É a forma do dicionário.
+
+O genitivo é «de»: {слово отца} (slovo ottsa) «a palavra do pai».
+
+O dativo é «a, para» alguém: {слово отцу} (slovo ottsu) «uma palavra ao pai».
+
+O acusativo é o objeto direto, aquilo que recebe a ação: {я знаю правду} (ya znayu pravdu) «conheço a verdade».
+
+O instrumental é «com, por meio de»: {словом} (slovom) «com a palavra».
+
+O prepositivo só aparece depois de preposição, como {в} (v) «em» e {о} (o) «sobre»: {в слове} (v slove) «na palavra».
+
+## As perguntas
+
+Os russos lembram os casos por perguntas. {Кто? Что?} (Kto? Chto?) pede o nominativo; {кого? чего?} (kogo? chego?) o genitivo; {кому? чему?} (komu? chemu?) o dativo; {кого? что?} (kogo? chto?) o acusativo; {кем? чем?} (kem? chem?) o instrumental; {о ком? о чём?} (o kom? o chyom?) o prepositivo.
+>
+<en
+In English, word order and prepositions show who does what. In Russian the end of the noun shows it. These forms are called cases, and there are six. Sometimes two cases share an ending.
+
+## What each one says
+
+The nominative is the subject: {закон свят} (zakon svyat) "the law is holy". It is the dictionary form.
+
+The genitive is "of": {слово отца} (slovo ottsa) "the father's word".
+
+The dative is "to, for" someone: {слово отцу} (slovo ottsu) "a word to the father".
+
+The accusative is the direct object, the thing that receives the action: {я знаю правду} (ya znayu pravdu) "I know the truth".
+
+The instrumental is "with, by means of": {словом} (slovom) "with a word".
+
+The prepositional appears only after a preposition, such as {в} (v) "in" and {о} (o) "about": {в слове} (v slove) "in the word".
+
+## The questions
+
+Russians remember the cases by questions. {Кто? Что?} (Kto? Chto?) asks for the nominative; {кого? чего?} (kogo? chego?) the genitive; {кому? чему?} (komu? chemu?) the dative; {кого? что?} (kogo? chto?) the accusative; {кем? чем?} (kem? chem?) the instrumental; {о ком? о чём?} (o kom? o chyom?) the prepositional.
+>
+<es
+En español, el orden de las palabras y las preposiciones muestran quién hace qué. En ruso lo muestra el final del nombre. Estas formas se llaman casos, y hay seis. A veces dos casos tienen el mismo final.
+
+## Lo que dice cada uno
+
+El nominativo es el sujeto: {закон свят} (zakon svyat) «la ley es santa». Es la forma del diccionario.
+
+El genitivo es «de»: {слово отца} (slovo ottsa) «la palabra del padre».
+
+El dativo es «a, para» alguien: {слово отцу} (slovo ottsu) «una palabra al padre».
+
+El acusativo es el objeto directo, lo que recibe la acción: {я знаю правду} (ya znayu pravdu) «conozco la verdad».
+
+El instrumental es «con, por medio de»: {словом} (slovom) «con la palabra».
+
+El prepositivo solo aparece tras una preposición, como {в} (v) «en» y {о} (o) «sobre»: {в слове} (v slove) «en la palabra».
+
+## Las preguntas
+
+Los rusos recuerdan los casos con preguntas. {Кто? Что?} (Kto? Chto?) pide el nominativo; {кого? чего?} (kogo? chego?) el genitivo; {кому? чему?} (komu? chemu?) el dativo; {кого? что?} (kogo? chto?) el acusativo; {кем? чем?} (kem? chem?) el instrumental; {о ком? о чём?} (o kom? o chyom?) el prepositivo.
+>
+v кто: quem | who | quién
+v правда: verdade, justiça | truth, righteousness | verdad, justicia
+v знать: saber, conhecer | to know | saber, conocer
+v в: em | in | en
+v о: sobre, a respeito de | about | sobre, acerca de
+v обитель: morada | dwelling | morada
+v много: muito, muitos | much, many | mucho, muchos
+v один: um; só | one; alone | uno; solo
+v жить: viver | to live | vivir
+v Господь: Senhor | Lord | Señor
+r O final do nome mostra a função na frase. | The end of the noun shows its role in the sentence. | El final del nombre muestra su función en la frase.
+r O prepositivo aparece só depois de preposição. | The prepositional appears only after a preposition. | El prepositivo aparece solo tras una preposición.
+r Feminino em {-а}: o acusativo é {-у}, o instrumental é {-ой}. | Feminine in {-а}: the accusative is {-у}, the instrumental is {-ой}. | Femenino en {-а}: el acusativo es {-у}, el instrumental es {-ой}.
+n O instrumental feminino antigo | The old feminine instrumental | El instrumental femenino antiguo :: A Bíblia Sinodal usa também a forma mais longa {-ою}: {водою} (vodoyu) em vez de {водой} (vodoy) «com água». O sentido é o mesmo. | The Synodal Bible also uses the longer form {-ою}: {водою} (vodoyu) instead of {водой} (vodoy) "with water". The meaning is the same. | La Biblia Sinodal usa también la forma más larga {-ою}: {водою} (vodoyu) en lugar de {водой} (vodoy) «con agua». El sentido es el mismo.
+x В доме Отца Моего обителей много [JHN.14.2] :: V dome Ottsa Moyego obiteley mnogo :: Na casa de meu Pai há muitas moradas. | In my Father's house there are many dwellings. | En la casa de mi Padre hay muchas moradas.
+x не хлебом одним будет жить человек [MAT.4.4] :: ne khlebom odnim budet zhit’ chelovek :: Não só de pão viverá o homem. | Man shall not live by bread alone. | No solo de pan vivirá el hombre.
+x Господу Богу твоему поклоняйся [MAT.4.10] :: Gospodu Bogu tvoyemu poklonyaysya :: Adora o Senhor teu Deus. | Worship the Lord your God. | Adora al Señor tu Dios.
+t Os seis casos no singular | The six cases in the singular | Los seis casos en singular
+h Caso | Case | Caso || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro
+- nominativo | nominative | nominativo || закон || вода || слово
+- genitivo | genitive | genitivo || закона || воды || слова
+- dativo | dative | dativo || закону || воде || слову
+- acusativo | accusative | acusativo || закон || воду || слово
+- instrumental || законом || водой || словом
+- prepositivo | prepositional | prepositivo || законе || воде || слове
+? Em {дом отца} «a casa do pai», {отца} está no: | In {дом отца} "the father's house", {отца} is in the: | En {дом отца} «la casa del padre», {отца} está en: :: genitivo | genitive | genitivo ;; dativo | dative | dativo ;; instrumental :: O genitivo diz de quem é a coisa: «do pai». | The genitive says whose the thing is: "of the father". | El genitivo dice de quién es la cosa: «del padre».
+_ Ponha {слово} no prepositivo: «в ___» («na palavra»). | Put {слово} in the prepositional: "в ___" ("in the word"). | Pon {слово} en prepositivo: «в ___» («en la palabra»). :: слове :: Troque só a última vogal. | Change only the last vowel. | Cambia solo la última vocal. :: No prepositivo, {закон}, {вода} e {слово} terminam em {-е}. | In the prepositional, {закон}, {вода} and {слово} end in {-е}. | En prepositivo, {закон}, {вода} y {слово} terminan en {-е}.
+? Complete com o objeto direto: «Я знаю ___» («conheço a verdade»). | Complete with the direct object: "Я знаю ___" ("I know the truth"). | Completa con el objeto directo: «Я знаю ___» («conozco la verdad»). :: правду ;; правда ;; правдой :: O objeto direto vai no acusativo, e o feminino em {-а} passa a {-у}. | The direct object goes in the accusative, and a feminine in {-а} changes to {-у}. | El objeto directo va en acusativo, y el femenino en {-а} pasa a {-у}.
+& Ligue o caso à pergunta. | Match the case with its question. | Une el caso con su pregunta. :: genitivo | genitive | genitivo = чего? ;; dativo | dative | dativo = чему? ;; instrumental = чем? ;; prepositivo | prepositional | prepositivo = о чём? :: São as perguntas de {что} «o quê» em quatro casos. | These are the questions with {что} "what" in four cases. | Son las preguntas de {что} «qué» en cuatro casos.
+
+# Quem escolhe o caso | What chooses the case | Quién elige el caso
+~ верить Богу, без любви, к Отцу
+@ caso
+% JHN.14.6, MAT.12.30, MAT.6.24
+<pt
+O caso não é livre. Na maior parte das vezes, um verbo ou uma preposição o exige.
+
+## Verbos
+
+{любить} (lyubit’) «amar» e {знать} (znat’) «conhecer» pedem o acusativo. {верить} (verit’) «crer», {служить} (sluzhit’) «servir» e {помогать} (pomogat’) «ajudar» pedem o dativo: {верить Богу} (verit’ Bogu) «crer em Deus, dar-lhe crédito». {бояться} (boyat’sya) «temer» pede o genitivo: {бояться зла} (boyat’sya zla) «temer o mal».
+
+## Preposições
+
+{без} (bez) «sem», {от} (ot) «de, da parte de», {из} (iz) «de dentro de», {до} (do) «até» e {у} (u) «junto a» pedem o genitivo. {к} (k) «para, em direção a» pede o dativo. {через} (cherez) «através de» pede o acusativo.
+
+{с} (s) «com» pede o instrumental: {с миром} (s mirom) «com paz». {о} (o) «sobre» pede o prepositivo: {о слове} (o slove) «sobre a palavra».
+
+## {в} e {на}: lugar ou destino
+
+Com lugar, prepositivo: {в доме} (v dome) «dentro da casa». Com destino, acusativo: {в дом} (v dom) «para dentro da casa». O mesmo vale para {на} (na) «sobre».
+
+## Finais moles
+
+Quem termina em consoante mole troca {а} por {я}, {у} por {ю}, {ы} por {и}. Os femininos em {-ь} têm o seu próprio modelo.
+>
+<en
+The case is not free. Most of the time a verb or a preposition demands it.
+
+## Verbs
+
+{любить} (lyubit’) "to love" and {знать} (znat’) "to know" take the accusative. {верить} (verit’) "to believe", {служить} (sluzhit’) "to serve" and {помогать} (pomogat’) "to help" take the dative: {верить Богу} (verit’ Bogu) "to believe God". {бояться} (boyat’sya) "to fear" takes the genitive: {бояться зла} (boyat’sya zla) "to fear evil".
+
+## Prepositions
+
+{без} (bez) "without", {от} (ot) "from", {из} (iz) "out of", {до} (do) "until" and {у} (u) "by, at" take the genitive. {к} (k) "to, towards" takes the dative. {через} (cherez) "through" takes the accusative.
+
+{с} (s) "with" takes the instrumental: {с миром} (s mirom) "with peace". {о} (o) "about" takes the prepositional: {о слове} (o slove) "about the word".
+
+## {в} and {на}: place or destination
+
+For place, the prepositional: {в доме} (v dome) "in the house". For destination, the accusative: {в дом} (v dom) "into the house". The same holds for {на} (na) "on".
+
+## Soft endings
+
+Words with a soft consonant at the end change {а} to {я}, {у} to {ю}, {ы} to {и}. Feminine nouns in {-ь} have a pattern of their own.
+>
+<es
+El caso no es libre. La mayoría de las veces lo exige un verbo o una preposición.
+
+## Verbos
+
+{любить} (lyubit’) «amar» y {знать} (znat’) «conocer» piden el acusativo. {верить} (verit’) «creer», {служить} (sluzhit’) «servir» y {помогать} (pomogat’) «ayudar» piden el dativo: {верить Богу} (verit’ Bogu) «creer a Dios». {бояться} (boyat’sya) «temer» pide el genitivo: {бояться зла} (boyat’sya zla) «temer el mal».
+
+## Preposiciones
+
+{без} (bez) «sin», {от} (ot) «de, de parte de», {из} (iz) «de dentro de», {до} (do) «hasta» y {у} (u) «junto a» piden el genitivo. {к} (k) «hacia, a» pide el dativo. {через} (cherez) «a través de» pide el acusativo.
+
+{с} (s) «con» pide el instrumental: {с миром} (s mirom) «con paz». {о} (o) «sobre, acerca de» pide el prepositivo: {о слове} (o slove) «sobre la palabra».
+
+## {в} y {на}: lugar o destino
+
+Con lugar, prepositivo: {в доме} (v dome) «dentro de la casa». Con destino, acusativo: {в дом} (v dom) «hacia dentro de la casa». Lo mismo vale para {на} (na) «sobre».
+
+## Finales blandos
+
+Los que terminan en consonante blanda cambian {а} por {я}, {у} por {ю}, {ы} por {и}. Los femeninos en {-ь} tienen su propio modelo.
+>
+v любить: amar | to love | amar
+v верить: crer, acreditar | to believe | creer
+v служить: servir | to serve | servir
+v помогать: ajudar | to help | ayudar
+v бояться: temer | to fear | temer
+v без: sem | without | sin
+v от: de, da parte de | from | de, de parte de
+v к: para, em direção a | to, towards | hacia, a
+v через: através de, por meio de | through | a través de, por medio de
+v с: com | with | con
+v на: sobre, em | on | sobre, en
+v дождь: chuva | rain | lluvia
+r Aprenda verbo e preposição junto com o caso que pedem. | Learn verbs and prepositions together with the case they take. | Aprende el verbo y la preposición junto con el caso que piden.
+r {в} e {на}: prepositivo para lugar, acusativo para destino. | {в} and {на}: prepositional for place, accusative for destination. | {в} y {на}: prepositivo para lugar, acusativo para destino.
+r {верить} e {служить} pedem o dativo. | {верить} and {служить} take the dative. | {верить} y {служить} piden el dativo.
+n Uma vogal de apoio | A supporting vowel | Una vocal de apoyo :: Antes de certos grupos de consoantes a preposição ganha {о}: {ко Мне} (ko Mne) «a mim», {во тьме} (vo t’me) «nas trevas», {со Мною} (so Mnoyu) «comigo». O caso não muda. | Before certain groups of consonants the preposition gains {о}: {ко Мне} (ko Mne) "to me", {во тьме} (vo t’me) "in the darkness", {со Мною} (so Mnoyu) "with me". The case does not change. | Ante ciertos grupos de consonantes la preposición gana {о}: {ко Мне} (ko Mne) «a mí», {во тьме} (vo t’me) «en las tinieblas», {со Мною} (so Mnoyu) «conmigo». El caso no cambia.
+x никто не приходит к Отцу, как только через Меня [JHN.14.6] :: nikto ne prikhodit k Ottsu, kak tol’ko cherez Menya :: Ninguém vem ao Pai senão por mim. | No one comes to the Father except through me. | Nadie viene al Padre sino por mí.
+x Кто не со Мною, тот против Меня [MAT.12.30] :: Kto ne so Mnoyu, tot protiv Menya :: Quem não está comigo está contra mim. | Whoever is not with me is against me. | El que no está conmigo está contra mí.
+x Не можете служить Богу и маммоне [MAT.6.24] :: Ne mozhete sluzhit’ Bogu i mammone :: Não podeis servir a Deus e às riquezas. | You cannot serve God and mammon. | No podéis servir a Dios y a las riquezas.
+t Finais moles no singular | Soft endings in the singular | Finales blandos en singular
+h Caso | Case | Caso || Masculino | Masculine | Masculino || Feminino -я | Feminine -я | Femenino -я || Feminino -ь | Feminine -ь | Femenino -ь
+- nominativo | nominative | nominativo || дождь || земля || жизнь
+- genitivo | genitive | genitivo || дождя || земли || жизни
+- dativo | dative | dativo || дождю || земле || жизни
+- acusativo | accusative | acusativo || дождь || землю || жизнь
+- instrumental || дождём || землёй || жизнью
+- prepositivo | prepositional | prepositivo || дожде || земле || жизни
+? «Ele entrou na casa»: qual forma diz o destino? | "He went into the house": which form gives the destination? | «Él entró en la casa»: ¿qué forma dice el destino? :: в дом ;; в доме ;; из дома :: Movimento para dentro pede {в} com acusativo. {в доме} diz só o lugar. | Movement into a place takes {в} with the accusative. {в доме} gives only the place. | El movimiento hacia dentro pide {в} con acusativo. {в доме} dice solo el lugar.
+_ Complete com {Бог}: «верить ___» («crer em Deus»). | Fill in with {Бог}: "верить ___" ("to believe God"). | Completa con {Бог}: «верить ___» («creer a Dios»). :: Богу :: {верить} pede o dativo. | {верить} takes the dative. | {верить} pide el dativo. :: O dativo masculino termina em {-у}. | The masculine dative ends in {-у}. | El dativo masculino termina en {-у}.
+? Qual forma vem depois de {без} «sem»? | Which form comes after {без} "without"? | ¿Qué forma va tras {без} «sin»? :: веры ;; веру ;; верой :: {без} pede o genitivo: {без веры} «sem fé». | {без} takes the genitive: {без веры} "without faith". | {без} pide el genitivo: {без веры} «sin fe».
+& Ligue a preposição ao caso que ela pede. | Match the preposition with the case it takes. | Une la preposición con el caso que pide. :: от «de» | от "from" | от «de» = genitivo | genitive | genitivo ;; к «para» | к "towards" | к «hacia» = dativo | dative | dativo ;; через «através de» | через "through" | через «a través de» = acusativo | accusative | acusativo ;; с «com» | с "with" | с «con» = instrumental :: Cada preposição traz o seu caso, e o final do nome o confirma. | Each preposition brings its case, and the end of the noun confirms it. | Cada preposición trae su caso, y el final del nombre lo confirma.
+
+# Seres vivos e coisas | Living beings and things | Seres vivos y cosas
+~ люблю Бога, вижу свет
+@ caso
+% MAT.22.37, MAT.5.44, GEN.1.4
+<pt
+No acusativo, o russo separa quem é vivo do que não é. O português faz algo parecido quando diz «amar a Deus», com «a».
+
+## Masculino singular
+
+Coisa: o acusativo é igual ao nominativo. {я вижу свет} (ya vizhu svet) «vejo a luz». Pessoa ou animal: é igual ao genitivo. {я люблю Бога} (ya lyublyu Boga) «amo a Deus», {я вижу отца} (ya vizhu ottsa) «vejo o pai».
+
+## Plural
+
+No plural a regra vale para os três gêneros: {я вижу книги} (ya vizhu knigi) «vejo os livros», mas {я вижу учеников} (ya vizhu uchenikov) «vejo os discípulos» e {я вижу сестёр} (ya vizhu sestyor) «vejo as irmãs».
+
+Feminino singular em {-а} não entra nessa divisão: {сестру} (sestru) «irmã» e {воду} (vodu) «água» têm o mesmo final {-у}.
+
+## O genitivo plural
+
+É o mais variado. Masculinos duros têm {-ов}: {законов} (zakonov) «das leis». Muitas palavras moles, e as em {ж}, {ш}, {щ}, {ч}, têm {-ей}: {царей} (tsarey) «dos reis». Femininos em {-а} e neutros em {-о} perdem a vogal: {книг} (knig) «dos livros», {слов} (slov) «das palavras».
+
+## Os outros casos
+
+São iguais para os três gêneros: dativo {-ам}, instrumental {-ами}, prepositivo {-ах}.
+>
+<en
+In the accusative, Russian separates what is alive from what is not. English has no such distinction in its nouns.
+
+## Masculine singular
+
+A thing: the accusative is the same as the nominative. {я вижу свет} (ya vizhu svet) "I see the light". A person or animal: it is the same as the genitive. {я люблю Бога} (ya lyublyu Boga) "I love God", {я вижу отца} (ya vizhu ottsa) "I see the father".
+
+## Plural
+
+In the plural the rule covers all three genders: {я вижу книги} (ya vizhu knigi) "I see the books", but {я вижу учеников} (ya vizhu uchenikov) "I see the disciples" and {я вижу сестёр} (ya vizhu sestyor) "I see the sisters".
+
+The feminine singular in {-а} stays out of this: {сестру} (sestru) "sister" and {воду} (vodu) "water" have the same ending {-у}.
+
+## The genitive plural
+
+It is the most varied one. Hard masculine nouns have {-ов}: {законов} (zakonov) "of the laws". Many soft words, and those in {ж}, {ш}, {щ}, {ч}, have {-ей}: {царей} (tsarey) "of the kings". Feminine nouns in {-а} and neuter ones in {-о} lose the vowel: {книг} (knig) "of the books", {слов} (slov) "of the words".
+
+## The other cases
+
+They are the same for all three genders: dative {-ам}, instrumental {-ами}, prepositional {-ах}.
+>
+<es
+En acusativo, el ruso separa lo vivo de lo que no lo es. El español hace algo parecido con la preposición «a»: «veo la luz», pero «veo al padre».
+
+## Masculino singular
+
+Cosa: el acusativo es igual al nominativo. {я вижу свет} (ya vizhu svet) «veo la luz». Persona o animal: es igual al genitivo. {я люблю Бога} (ya lyublyu Boga) «amo a Dios», {я вижу отца} (ya vizhu ottsa) «veo al padre».
+
+## Plural
+
+En plural la regla vale para los tres géneros: {я вижу книги} (ya vizhu knigi) «veo los libros», pero {я вижу учеников} (ya vizhu uchenikov) «veo a los discípulos» y {я вижу сестёр} (ya vizhu sestyor) «veo a las hermanas».
+
+El femenino singular en {-а} queda fuera de esta división: {сестру} (sestru) «hermana» y {воду} (vodu) «agua» tienen el mismo final {-у}.
+
+## El genitivo plural
+
+Es el más variado. Los masculinos duros tienen {-ов}: {законов} (zakonov) «de las leyes». Muchas palabras blandas, y las en {ж}, {ш}, {щ}, {ч}, tienen {-ей}: {царей} (tsarey) «de los reyes». Los femeninos en {-а} y los neutros en {-о} pierden la vocal: {книг} (knig) «de los libros», {слов} (slov) «de las palabras».
+
+## Los otros casos
+
+Son iguales para los tres géneros: dativo {-ам}, instrumental {-ами}, prepositivo {-ах}.
+>
+v видеть: ver | to see | ver
+v сестра: irmã | sister | hermana
+v возлюби=возлюбить: ama! (solene) | love! (solemn) | ¡ama! (solemne)
+v всякий: todo, qualquer | every, any | todo, cualquier
+v увидел=увидеть: viu | saw | vio
+v хороший: bom | good | bueno
+v твой: teu | your | tu
+v ваш: vosso | your (plural) | vuestro
+v любите=любить: amai! | love! | ¡amad!
+r Masculino singular vivo: acusativo igual ao genitivo. Coisa: igual ao nominativo. | Living masculine singular: accusative same as genitive. Thing: same as nominative. | Masculino singular vivo: acusativo igual al genitivo. Cosa: igual al nominativo.
+r No plural, a mesma divisão vale para os três gêneros. | In the plural, the same split covers all three genders. | En plural, la misma división vale para los tres géneros.
+r Dativo, instrumental e prepositivo plural: {-ам}, {-ами}, {-ах}. | Dative, instrumental and prepositional plural: {-ам}, {-ами}, {-ах}. | Dativo, instrumental y prepositivo plural: {-ам}, {-ами}, {-ах}.
+n Gente e povo | People and a people | Gente y pueblo :: {люди} (lyudi) «pessoas» conta como vivo: {я вижу людей} (ya vizhu lyudey). {народ} (narod) «povo» designa um grupo e conta como coisa: {я вижу народ} (ya vizhu narod). | {люди} (lyudi) "people" counts as living: {я вижу людей} (ya vizhu lyudey). {народ} (narod) "a people" names a group and counts as a thing: {я вижу народ} (ya vizhu narod). | {люди} (lyudi) «personas» cuenta como vivo: {я вижу людей} (ya vizhu lyudey). {народ} (narod) «pueblo» designa un grupo y cuenta como cosa: {я вижу народ} (ya vizhu narod).
+x возлюби Господа Бога твоего [MAT.22.37] :: vozlyubi Gospoda Boga tvoyego :: Ama o Senhor teu Deus. | Love the Lord your God. | Ama al Señor tu Dios.
+x любите врагов ваших [MAT.5.44] :: lyubite vragov vashikh :: Amai os vossos inimigos. | Love your enemies. | Amad a vuestros enemigos.
+x И увидел Бог свет, что он хорош [GEN.1.4] :: I uvidel Bog svet, chto on khorosh :: E Deus viu a luz, que ela era boa. | And God saw the light, that it was good. | Y vio Dios la luz, que era buena.
+t O plural nos seis casos | The plural in the six cases | El plural en los seis casos
+h Caso | Case | Caso || Coisa | Thing | Cosa || Pessoa | Person | Persona || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro
+- nominativo | nominative | nominativo || законы || ученики || книги || слова
+- genitivo | genitive | genitivo || законов || учеников || книг || слов
+- dativo | dative | dativo || законам || ученикам || книгам || словам
+- acusativo | accusative | acusativo || законы || учеников || книги || слова
+- instrumental || законами || учениками || книгами || словами
+- prepositivo | prepositional | prepositivo || законах || учениках || книгах || словах
+? Escolha o acusativo de {ученики} em «Я вижу ___». | Choose the accusative of {ученики} in "Я вижу ___". | Elige el acusativo de {ученики} en «Я вижу ___». :: учеников ;; ученики ;; ученикам :: Os discípulos são pessoas: o acusativo plural é igual ao genitivo. | The disciples are people: the accusative plural is the same as the genitive. | Los discípulos son personas: el acusativo plural es igual al genitivo.
+_ Complete com {брат} no singular: «Он любит ___» («Ele ama o irmão»). | Fill in with {брат} in the singular: "Он любит ___" ("He loves his brother"). | Completa con {брат} en singular: «Он любит ___» («Él ama a su hermano»). :: брата :: Um irmão é um ser vivo. | A brother is a living being. | Un hermano es un ser vivo. :: O acusativo masculino de um ser vivo é igual ao genitivo: {-а}. | The masculine accusative of a living being is the same as the genitive: {-а}. | El acusativo masculino de un ser vivo es igual al genitivo: {-а}.
+? Em qual frase o objeto é igual ao nominativo? | In which sentence is the object the same as the nominative? | ¿En qué frase el objeto es igual al nominativo? :: Я вижу дом. ;; Я вижу сына. ;; Я вижу воду. :: {дом} é coisa e masculino: não muda no acusativo. | {дом} is a thing and masculine: it does not change in the accusative. | {дом} es cosa y masculino: no cambia en acusativo.
+& Ligue o nome ao genitivo plural. | Match the noun with its genitive plural. | Une el nombre con su genitivo plural. :: закон = законов ;; царь = царей ;; книга = книг ;; человек = людей :: Dura: {-ов}; mole: {-ей}; feminino em {-а}: sem vogal. {человек} usa o plural {люди}. | Hard: {-ов}; soft: {-ей}; feminine in {-а}: no vowel. {человек} uses the plural {люди}. | Dura: {-ов}; blanda: {-ей}; femenino en {-а}: sin vocal. {человек} usa el plural {люди}.

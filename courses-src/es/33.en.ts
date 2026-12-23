@@ -2,142 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 33,
-  title: T('Ordinal numerals'),
-  subtitle: T('primero–décimo — kings, days and chapters'),
-  section: T('Numerals'),
-  body: C(`## Only up to {décimo}
+  title: T('Sentences within sentences'),
+  subtitle: T('dice que viene, dijo que venía'),
+  section: T('Numbers and the sentence'),
+  bibleRef: ['JHN.3.2', 'JHN.11.25'],
+  body: C(`One sentence can enter another, joined by a word such as {que} "that", {porque} "because" or {cuando} "when". This is a subordinate clause.
 
-Spanish has distinct ordinals only up to **10**: {primero} · {segundo} · {tercero} · {cuarto} · {quinto} · {sexto} · {séptimo} · {octavo} · {noveno} · {décimo} "tenth". Beyond that, use the cardinal: {el capítulo once} "chapter eleven" · {el siglo veinte} "the twentieth century".
+## The links
 
-A historical exception: {el siglo XIII} "the 13th century" (ordinals in Roman numerals survived for centuries and kings).
+{porque} gives the cause, {cuando} the time, {si} the condition, {aunque} "although, even if" an obstacle that does not prevent.
 
-## Agreement and apocope
+## Purpose
 
-Ordinals agree in gender and number: {primera} "first" · {segundas} · {terceros} · {cuartas}.
+With the same subject, {para} + infinitive: {estudio para aprender} "I study in order to learn". With different subjects, {para que} + subjunctive: {hablo para que entiendas} "I speak so that you may understand".
 
-Only {primero} and {tercero} apocopate before a masculine singular noun: {primer día} "the first day" (Gen 1:5) · {tercer día} (1 Cor 15:4) · {el primer apóstol} · {el tercer mandamiento}.
+## aunque
 
-## Fixed formulas
+With the indicative, the fact is taken as certain: {aunque llueve, salgo} "although it is raining, I am going out". With the subjunctive, it is a possibility: {aunque llueva, saldré} "even if it rains, I will go out".
 
-• {en primer lugar} "firstly" (apocope required).
-• {por primera vez} "for the first time" (no apocope, since {vez} is feminine).
-• {Felipe II} = {Felipe segundo} "Philip the Second" — kings and popes use lowercase ordinals; the Roman numeral is uppercase and abbreviated.
+## Telling what someone said
 
-## Ordinal vs cardinal in practice
+When "said" is in the past, the verb steps back, much as in English. The present goes to the imperfect: "{Vengo}" → {dijo que venía}. The future goes to the conditional: "{Vendré}" → {dijo que vendría}. The preterite goes to {había} + participle: "{Vine}" → {dijo que había venido}. The word {que} cannot be dropped as "that" can.
 
-Do not use an ordinal where Portuguese uses a cardinal:
+## Orders and questions
 
-• {el primero de enero} "January 1st".
-• Page: {página doce} "page twelve" (not «duodécima»).
-
-But do use ordinals for: days of the week ({el tercer día}), centuries ({el siglo primero}), ranking ({llegó segundo}).
-
-Ex.: {En el primer día de la semana} "on the first day of the week" (John 1:1 in its Passover context).`),
+An order goes to the subjunctive: "{Ven}" → {le dijo que viniera} "he told him to come". A yes-or-no question takes {si}: {preguntó si venía} "he asked whether he was coming".`),
   vocab: [
-    V('primero', 'primero', 'first'),
-    V('primer día', 'primero', 'first day (apocope!)'),
-    V('tercer día', 'tercero', 'third day (apocope!)'),
-    V('décimo', 'décimo', 'tenth (then cardinals!)'),
-    V('primera vez', 'primero', 'first time (no apocope!)'),
-    V('en primer lugar', 'primero', 'firstly'),
-    V('el tercer mandamiento', 'tercero', 'the third commandment'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete: "el ___ día" (the first day)'),
-    answer: 'primer',
-    hint: T('Apocope of "primero" before masculine.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: "al ___ día" (on the third day, 1 Cor 15:4)'),
-      answer: 'tercer',
-      hint: T('Apocope of "tercero" before masculine.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('How do you say "chapter 15"?'),
-      options: [
-        T('{el capítulo quince}'),
-        T('{el capítulo XV}'),
-        T('{el capítulo décimoquinto}'),
-        T('{el quince capítulo}'),
-      ],
-      answer: 0,
-      hint: T('Rule §1: above the 10th, use the cardinal.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the full form to the apocopated one'),
-      pairs: [
-        { a: T('{primero}'), b: T('{primer}') },
-        { a: T('{tercero}'), b: T('{tercer}') },
-        { a: T('{cuarto}'), b: T('{cuarto} (no apocope!)') },
-        { a: T('{décimo}'), b: T('{décimo} (no apocope!)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('que', 'que', 'that'),
+    V('porque', 'porque', 'because'),
+    V('aunque', 'aunque', 'although, even if'),
+    V('estudiar', 'estudiar', 'to study'),
+    V('contestar', 'contestar', 'to answer'),
+    V('prometer', 'prometer', 'to promise'),
+    V('señal', 'señal', 'sign'),
+    V('muerto', 'muerto', 'dead'),
+    V('resurrección', 'resurrección', 'resurrection'),
+    V('ayer', 'ayer', 'yesterday'),
   ],
   rules: [
-    { n: '1', text: T('Proper ordinals only to 10; above that, cardinal: el capítulo once.') },
-    {
-      n: '2',
-      text: T(
-        'Only primero and tercero apocopate before a masculine singular: primer día, tercer día.',
-      ),
-    },
-    { n: '3', text: T('Ordinals agree: primera, segundas, terceros, cuartas.') },
-    {
-      n: '4',
-      text: T('For dates, chapters, verses and pages, use the cardinal, not the ordinal.'),
-    },
+    { n: '1', text: T('Same subject: {para} + infinitive. Another subject: {para que} + subjunctive.') },
+    { n: '2', text: T('"{Vengo}" → {dijo que venía}. "{Vendré}" → {dijo que vendría}.') },
+    { n: '3', text: T('A reported order: {le dijo que} + past subjunctive.') },
   ],
   notes: [
-    {
-      label: T('Cardinal for the number'),
-      text: T(
-        'From "the first" on, the rule flips: the ordinal is {article + ordinal} and the cardinal becomes "number". {el capítulo once} is the one place the swap looks inverted, because the old ordinal survived in {el siglo XIII}.',
-      ),
-    },
+    { label: T('The pointing words shift'), text: T('Along with the verb, the person and the time change: "{Te veré mañana}" → {dijo que me vería al día siguiente} "he said he would see me the next day". The Reina-Valera usually quotes the direct words after a colon.') },
   ],
   examples: [
-    { text: '{el primer día}', gloss: T('The first day (Gen 1:5 — apocope of primero).') },
-    { text: '{al tercer día}', gloss: T('On the third day (1 Cor 15:4 — apocope of tercero).') },
-    { text: '{el capítulo once}', gloss: T('Chapter eleven (cardinal above 10!).') },
-    { text: '{en primer lugar}', gloss: T('Firstly (fixed apocope).') },
+    { text: 'sabemos que has venido de Dios como maestro', gloss: T('We know that you have come from God as a teacher.') },
+    { text: 'el que cree en mí, aunque esté muerto, vivirá', gloss: T('Whoever believes in me, even if he is dead, will live.') },
+    { text: 'Jesús prometió que volvería.', gloss: T('Jesus promised that he would return.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Proper ordinals'),
-      head: [T('Cardinal'), T('Ordinal (m. sg.)'), T('Apocope'), T('f. sg.')],
-      rows: [
-        ['1', '{primero}', '{primer}', '{primera}'],
-        ['2', '{segundo}', '—', '{segunda}'],
-        ['3', '{tercero}', '{tercer}', '{tercera}'],
-        ['4', '{cuarto}', '—', '{cuarta}'],
-        ['5', '{quinto}', '—', '{quinta}'],
-        ['6', '{sexto}', '—', '{sexta}'],
-        ['7', '{séptimo}', '—', '{séptima}'],
-        ['8', '{octavo}', '—', '{octava}'],
-        ['9', '{noveno}', '—', '{novena}'],
-        ['10', '{décimo}', '—', '{décima}'],
-        ['11', '{once}', '—', '—'],
-        ['20', '{veinte}', '—', '—'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Where to use an ordinal and where not'),
-      head: [T('Context'), T('Form'), T('Example')],
-      rows: [
-        [T('days of the week'), 'ordinal', '{el tercer día}'],
-        [T('centuries'), 'ordinal', '{el siglo primero}'],
-        [T('chapters, verses'), 'cardinal', '{el capítulo once}'],
-        [T('pages'), 'cardinal', '{página doce}'],
-        [T('dates'), 'cardinal', '{el primero de enero}'],
-        [T('ranking'), 'ordinal', '{llegó segundo}'],
-        [T('kings, popes'), 'ordinal', '{Felipe segundo}'],
-      ],
-    },
+    { caption: T('From direct to reported speech'), head: [T('What was said'), T('How it is told'), T('Change')], rows: [['Vengo', 'Dijo que venía', T('present → imperfect')], ['Vendré', 'Dijo que vendría', T('future → conditional')], ['Vine', 'Dijo que había venido', T('preterite → {había} + participle')], ['¡Ven!', 'Le dijo que viniera', T('order → subjunctive')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Peter said yesterday: "Vengo". You report: {Pedro dijo que ___}.'), options: [T('venía'), T('vendría'), T('vengo')], answer: 0, explanation: T('The present steps back to the imperfect. {vendría} would come from "Vendré".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with the conditional of {volver}: "Dijo: Volveré. Dijo que ___".'), answer: 'volvería', hint: T('The whole infinitive as base.'), explanation: T('The future, told in the past, becomes conditional.') },
+    { kind: 'choose', prompt: T('I study and I learn. Which sentence is right?'), options: [T('Estudio para aprender'), T('Estudio para que aprendo'), T('Estudio para aprendo')], answer: 0, explanation: T('With the same subject, {para} goes with the infinitive.') },
+    { kind: 'match', prompt: T('Match the word with the idea.'), pairs: [{ a: 'porque', b: T('cause') }, { a: 'para que', b: T('purpose') }, { a: 'si', b: T('condition') }, { a: 'aunque', b: T('obstacle that does not prevent') }], answer: [0, 1, 2, 3], explanation: T('The linking word already announces what kind of clause follows.') },
   ],
 };

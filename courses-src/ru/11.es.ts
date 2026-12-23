@@ -2,65 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 11,
-  title: T('Pronombres y posesivos'),
-  subtitle: T('я — его — свой: ¿quién posee?'),
-  section: T('Los pronombres y los numerales'),
-  body: C(
-    'Los pronombres personales se declinan en seis casos. Formas comunes: я: меня, мне, мной, обо мне; ты: тебя, тебе, тобой, о тебе; он/она/оно: его/её, ему/ей, им/ею/им, о нём/ней/нём. Los pronombres que designan personas son animados, por lo que el acusativo de он es его, no он. Tras preposición, los pronombres masculino y neutro reciben н inicial: у него, с ним, о нём. Los adjetivos posesivos concuerdan con la cosa poseída: мой, моя, моё, мои; твой; наш; ваш; его y её. El reflexivo свой significa «propio» y remite al sujeto: Я люблю свою жену, «amo a mi propia esposa». En Отче наш, наш concuerda con el vocativo Отче.',
-  ),
+  title: T('Pronombres personales y posesivos'),
+  subtitle: T('я, меня, мне; мой, его, свой'),
+  section: T('Pronombres y numerales'),
+  bibleRef: ['JHN.1.11', 'JHN.10.27', 'JHN.14.27'],
+  body: C(`Los pronombres personales también tienen casos, como «yo, me, mí» en español.
+
+## Yo, tú, él
+
+El genitivo y el acusativo son iguales: {меня} «me, de mí», {тебя} «te», {его} «lo», {её} «la», {нас}, {вас}, {их} «los, las». El dativo es {мне}, {тебе}, {ему}, {ей}, {нам}, {вам}, {им}: {я даю вам} «yo os doy».
+
+{вы} sirve para varias personas y también para una sola, con respeto.
+
+## La {н} tras preposición
+
+{он}, {она}, {оно} y {они} ganan {н-} tras una preposición: {его}, pero {у него} «junto a él»; {им}, pero {с ним} «con él».
+
+## Mi, tu, su
+
+{мой}, {твой}, {наш}, {ваш} cambian con el nombre: {мой дом}, {моя вера}, {наше слово}. En cambio, {его} «de él», {её} «de ella» y {их} «de ellos» quedan iguales: {его дом}, {его вера}.
+
+## {свой}
+
+{свой} indica que la cosa es del propio sujeto. {Он любит своего брата}: el hermano es suyo propio. {Он любит его брата}: el hermano es de otro hombre. En español «su hermano» deja la duda; el ruso la resuelve.`),
   vocab: [
-    V('меня', 'я', 'me'),
-    V('его', 'он', 'él; suyo'),
-    V('о нём', 'он', 'acerca de él'),
-    V('мой', 'мой', 'mío'),
+    V('ты', 'ты', 'tú'),
+    V('мы', 'мы', 'nosotros'),
+    V('вы', 'вы', 'vosotros, ustedes; usted'),
+    V('они', 'они', 'ellos, ellas'),
+    V('мой', 'мой', 'mi'),
     V('наш', 'наш', 'nuestro'),
-    V('свою', 'свой', 'propia'),
-    V('себя', 'себя', 'a sí mismo'),
-    V('у него', 'он', 'junto a él'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En «у него», ¿qué forma aparece?'),
-    options: [T('он'), T('него'), T('им')],
-    answer: 1,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('Completa: Отче ___'), answer: 'наш' },
-    { kind: 'fill', prompt: T('Completa: о ___ (acerca de él)'), answer: 'нём' },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué significa свой?'),
-      options: [T('de otra persona'), T('propio del sujeto'), T('imposible')],
-      answer: 1,
-    },
+    V('свой', 'свой', 'el propio (del sujeto)'),
+    V('давать', 'давать', 'dar'),
+    V('крест', 'крест', 'cruz'),
+    V('принять', 'принять', 'recibir, aceptar'),
   ],
   rules: [
-    { n: '1', text: T('Tras preposición, los pronombres masculino y neutro reciben {н} inicial.') },
+    { n: '1', text: T('Genitivo y acusativo son iguales: {меня}, {тебя}, {его}, {её}, {нас}, {вас}, {их}.') },
+    { n: '2', text: T('Tras preposición, la tercera persona gana {н-}: {у него}, {к ней}, {с ними}.') },
+    { n: '3', text: T('Los posesivos {его}, {её}, {их} no cambian ni ganan {н-}: {у его брата}.') },
   ],
   notes: [
-    {
-      label: T('El posesivo sigue la referencia'),
-      text: T(
-        'En {Отче наш}, {наш} concuerda con el vocativo {Отче}, no con un sustantivo en nominativo. El posesivo sigue a la palabra a la que se refiere, no su posición en la frase.',
-      ),
-    },
+    { label: T('Mayúsculas de respeto'), text: T('La Biblia Sinodal escribe con mayúscula los pronombres que se refieren a Dios y a Jesús: {Он}, {Его}, {Мой}. Eso ayuda a saber de quién se habla.') },
   ],
   examples: [
-    { text: 'Я люблю свою жену', gloss: T('Amo a mi propia esposa') },
-    { text: 'Он любит её жену', gloss: T('Él ama a la esposa de ella') },
+    { text: 'мир Мой даю вам', translit: 'mir Moy dayu vam', gloss: T('Mi paz os doy.') },
+    { text: 'Я знаю их; и они идут за Мною', translit: 'Ya znayu ikh; i oni idut za Mnoyu', gloss: T('Yo las conozco, y ellas me siguen.') },
+    { text: 'Пришел к своим, и свои Его не приняли', translit: 'Prishel k svoim, i svoi Yego ne prinyali', gloss: T('Vino a los suyos, y los suyos no lo recibieron.') },
   ],
   tables: [
-    {
-      caption: T('Pronombres personales'),
-      head: ['Caso', 'я', 'ты', 'он/она/оно'],
-      rows: [
-        ['Nominativo', 'я', 'ты', 'он/она/оно'],
-        ['Genitivo', 'меня', 'тебя', 'его/её'],
-        ['Dativo', 'мне', 'тебе', 'ему/ей'],
-        ['Acusativo', 'меня', 'тебя', 'его/её'],
-        ['Instrumental', 'мной', 'тобой', 'им/ею'],
-        ['Preposicional', 'обо мне', 'о тебе', 'о нём/ней/нём'],
-      ],
-    },
+    { caption: T('Los pronombres personales'), head: [T('Nominativo'), T('Genitivo y acusativo'), T('Dativo'), 'Instrumental', T('Prepositivo')], rows: [['я', 'меня', 'мне', 'мной', 'обо мне'], ['ты', 'тебя', 'тебе', 'тобой', 'о тебе'], ['он, оно', 'его', 'ему', 'им', 'о нём'], ['она', 'её', 'ей', 'ей', 'о ней'], ['мы', 'нас', 'нам', 'нами', 'о нас'], ['вы', 'вас', 'вам', 'вами', 'о вас'], ['они', 'их', 'им', 'ими', 'о них']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Él ama a su propio hermano»:'), options: [T('Он любит его брата.'), T('Он любит свой брат.'), T('Он любит своего брата.')], answer: 2, explanation: T('{свой} apunta al sujeto, y el acusativo de una persona es igual al genitivo: {своего брата}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon {мы} en dativo: «Он даёт ___ хлеб» («Él nos da pan»).'), answer: 'нам', hint: T('Rima con el dativo de {вы}.'), explanation: T('El dativo de {мы} es {нам}, como {вам} es el de {вы}.') },
+    { kind: 'choose', prompt: T('«Junto a él» es:'), options: [T('у его'), T('у ему'), T('у него')], answer: 2, explanation: T('Tras preposición, el pronombre {его} gana {н-}.') },
+    { kind: 'match', prompt: T('Une el pronombre con su dativo.'), pairs: [{ a: 'я', b: 'мне' }, { a: 'ты', b: 'тебе' }, { a: 'он', b: 'ему' }, { a: 'они', b: 'им' }], answer: [0, 1, 2, 3], explanation: T('El dativo responde a {кому?} «¿a quién?».') },
   ],
 };

@@ -2,160 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 20,
-  section: T('Pronome'),
-  title: T('Pronomes: pessoa, posse, apontar, perguntar'),
-  subtitle: T('ο διδάσκαλός μου — αυτός — εκείνος — ποιος'),
-  body: C(`## O possessivo vem depois
+  title: T('«O», «um» ou nada'),
+  subtitle: T('ο άνθρωπος, ένας άνθρωπος, άνθρωποι'),
+  section: T('O nome e o artigo'),
+  bibleRef: ['LUK.15.11'],
+  body: C(`O grego tem artigo definido, artigo indefinido e, muitas vezes, nenhum artigo.
 
-**{μου}, {σου}, {μας}, {σας} não são palavras autônomas**: grudam na palavra anterior e mudam de acento conforme o que encontra. Duas construções, mesmo sentido: {ο διδάσκαλός μου} e {μου διδάσκαλός}. A segunda é rara e enfática; a primeira é a normal.
+## Um, uma
 
-O possuidor de um substantivo é o único possessivo que flexiona em gênero. {του}, {της}, {του} vêm da fusão de {τού} com o artigo, e é por isso que {του} faz duas coisas: «o meu» e «de». Um pronome e uma preposição na mesma forma.
+{ένας} é masculino, {μία} ou {μια} é feminino, {ένα} é neutro: {ένας άνθρωπος} «um homem», {μια γυναίκα} «uma mulher», {ένα παιδί} «uma criança». No acusativo o masculino é {έναν}: {βλέπω έναν άνθρωπο}. É a mesma palavra do número «um».
 
-## αυτός é forte, εκείνος é fraco
+## No plural não existe
 
-O sistema demonstrativo tem duas séries. A forte é {αυτός}, {αυτή}, {αυτό}, mais {τούτος} e {αυτούτος}, com {τ-} à frente. A fraca é {εκείνος}, {εκείνη}, {εκείνο}, com {κ-}. A forte aponta para o que está perto ou para o que se acabou de dizer; a fraca aponta para o que está longe ou para o que se sabe de outra fonte.
+«Uns, umas» se diz sem artigo ou com {μερικοί} «alguns»: {έχω φίλους} «tenho amigos».
 
-No uso restrito de hoje, só o par {αυτός} e {εκείνος} sobrevive, e a distinção é de contexto e não de distância: {αυτός} introduz quem entra em cena, {εκείνος} introduz quem já estava em cena. {Αυτός είναι ο φίλος μου}, «este aqui é o meu amigo». Trocar um pelo outro muda a história, não só o tom.
+## Quando não se põe nada
 
-## Perguntar pessoa, perguntar coisa, e depois
+Com profissão ou papel: {είναι δάσκαλος} «é professor». Com quantidade indefinida: {θέλω ψωμί} «quero pão». Com {έχω} e coisas abstratas: {έχω ελπίδα} «tenho esperança».
 
-O grego separa duas perguntas que o português junta em uma só. {ποιος} é masculino e pergunta por uma pessoa: {ποιος είναι αυτός;}, «quem é ele?». {τι} é neutro e pergunta por uma coisa: {τι είναι αυτό;}, «o que é isto?». Nenhum dos dois flexiona.
+## Quando se põe ο, η, το
 
-A distinção é produtiva. {Ποιος έφαγε το φαγητό;} pergunta quem foi o agente. {Τι έφαγε ο Γιώργος;} pergunta o que foi a comida. Com o mesmo verbo e a mesma estrutura sintática, o grego muda a resposta só por causa da palavra.
+Com nome próprio, {ο Παύλος}; com possessivo, {ο φίλος μου}; com ideias em geral, {η αγάπη} «o amor»; com um grupo inteiro, {οι άνθρωποι} «os homens, as pessoas em geral».
 
-E há um segundo par, que é de tipo e não de identidade: {ποιο είδους} não existe no grego moderno, e no lugar dele se usa {τι είδους}. Quem traduz do latim procura {ποιο} para dizer «de que tipo» e encontra {τι είδους}, que é a fórmula.
-{που} é o relativo do grego moderno, e não flexiona: {ο φίλος που έρχεται}, «o amigo que vem». Ele vale para pessoa e para coisa, e é por isso que o grego não distingue «cujo» de «que» como o português distingue.
+## Adjetivo com artigo
 
-O que não se pode é tratar {ότι} como {που}. {Πιστεύω ότι έρχεται} é uma oração declarativa inteira: o verbo {έρχεται} está fora do relativo. {Πιστεύω που έρχεται} não significa nada, porque o {που} exige um substantivo antes. A diferença é gramatical, não de estilo.
-
-## Onde os pronomes aparecem na Bíblia
-
-> Ἐγώ εἰμι τὸ φῶς τοῦ κόσμου· ὁ ἀκολουθῶν ἐμοὶ οὐ μὴ περιπατήσῃ ἐν τῇ σκοτίᾳ, ἀλλ᾽ ἕξει τὸ φῶς τῆς ζωῆς.
-
-{Ἐγώ} aparece sozinho, sem verbo conjugado à vista, e isso é permitido: o verbo {ἐστί} foi absorvido por {εἰμί}, que é mais forte que qualquer forma verbal. O {μοι} enclítico vem depois de {ἀκολουθῶν} e pertence a {ἐμοί}: a pessoa que segue o verbo, não a que está em pé na frase. É o possessivo na sua forma mais pura: colado ao verbo que vem logo antes. `),
+O artigo pode transformar o adjetivo em nome: {οι φτωχοί} «os pobres», {το καλό} «o bem».`),
   vocab: [
-    V('ο διδάσκαλός μου', 'ο διδάσκαλός μου', 'o meu professor'),
-    V('μου', 'μου', 'meu, de mim'),
-    V('σου', 'σου', 'teu, de ti'),
-    V('μας', 'μας', 'nosso'),
-    V('σας', 'σας', 'vosso'),
-    V('αυτός', 'αυτός', 'este, este mesmo'),
-    V('εκείνος', 'εκείνος', 'aquele'),
-    V('τούτος', 'τούτος', 'este (literário)'),
-    V('ποιος', 'ποιος', 'quem; qual'),
-    V('τι', 'τι', 'o quê; que'),
-    V('που', 'που', 'que (relativo)'),
-    V('ότι', 'ότι', 'que (oração)'),
-    V('ο φίλος', 'φίλος', 'o amigo'),
-    V('το φαγητό', 'το φαγητό', 'a comida'),
-    V('πιστεύω', 'πιστεύω', 'creio'),
-    V('ο Γιώργος', 'ο Γιώργος', 'o Jorge'),
+    V('ένας', 'ένας', 'um'),
+    V('μία', 'ένας', 'uma'),
+    V('μερικοί', 'μερικοί', 'alguns'),
+    V('φτωχός', 'φτωχός', 'pobre'),
+    V('πλούσιος', 'πλούσιος', 'rico'),
+    V('γιατρός', 'γιατρός', 'médico'),
+    V('βασιλιάς', 'βασιλιάς', 'rei'),
+    V('προφήτης', 'προφήτης', 'profeta'),
+    V('χωριό', 'χωριό', 'aldeia'),
+    V('ιστορία', 'ιστορία', 'história'),
   ],
   rules: [
-    { n: '§1', text: T('O possessivo μου/σου/μας/σας vem depois da palavra que ele modifica.') },
-    {
-      n: '§2',
-      text: T('αυτός é a série forte e εκείνος a fraca: a primeira introduz, a segunda remete.'),
-    },
-    {
-      n: '§3',
-      text: T('ποιος pergunta por uma pessoa, τι por uma coisa, e nenhum dos dois flexiona.'),
-    },
-    {
-      n: '§4',
-      text: T('που é relativo e ότι é complemento de verbo: as duas frases são diferentes.'),
-    },
+    { n: '1', text: T('{ένας}, {μία}, {ένα}; acusativo masculino {έναν}.') },
+    { n: '2', text: T('Profissão depois de {είμαι}: sem artigo.') },
+    { n: '3', text: T('Nome próprio, possessivo e ideia geral: com artigo definido.') },
   ],
   notes: [
-    {
-      label: T('Dativo'),
-      text: T(
-        'μου, σου, μας e σας são as quatro palavras que sobraram do dativo grego. Continuam clíticas, perdem o acento e mudam de forma conforme a palavra seguinte.',
-      ),
-    },
-    {
-      label: T('Koiné'),
-      text: T(
-        'ἐμοί e σοί na Bíblia são formas do grego antigo, com acento próprio e flexão completa. O grego moderno reduziu tudo a μου e σου, que são enclíticos e não se movem.',
-      ),
-    },
+    { label: T('O grego antigo não tinha «um»'), text: T('O grego do Novo Testamento em geral deixava o nome sozinho, ou punha {τις} «certo» depois dele: {ἄνθρωπός τις} «certo homem». O grego de hoje usa {ένας}.') },
   ],
   examples: [
-    { text: 'ο διδάσκαλός μου έρχεται', gloss: T('o meu professor vem') },
-    { text: 'οι γονείς σου έχουν έρθει', gloss: T('os teus pais vieram') },
-    { text: 'αυτός είναι ο φίλος μου', gloss: T('este aqui é o meu amigo') },
-    { text: 'εκείνος έφυγε χθες', gloss: T('aquele saiu ontem') },
-    { text: 'ποιος είναι αυτός;', gloss: T('quem é ele?') },
-    { text: 'τι είναι αυτό;', gloss: T('o que é isto?') },
-    { text: 'ο φίλος που έρχεται', gloss: T('o amigo que vem') },
-    { text: 'πιστεύω ότι έρχεται', gloss: T('creio que ele vem') },
+    { text: 'ἄνθρωπός τις εἶχεν δύο υἱούς', translit: 'ánthropós tis íkhen dhío iús', gloss: T('Grego antigo: Certo homem tinha dois filhos.') },
+    { text: 'Ένας άνθρωπος είχε δύο γιους.', translit: 'énas ánthropos íkhe dhío yus', gloss: T('Grego de hoje: Um homem tinha dois filhos.') },
+    { text: 'Ο Λουκάς ήταν γιατρός.', translit: 'o lukás ítan yatrós', gloss: T('Lucas era médico.') },
   ],
   tables: [
-    {
-      caption: T('Pessoais e posses correspondentes'),
-      head: ['Πρόσωπο', 'Ονομαστική', 'Κλητική', 'Αιτιατική'],
-      rows: [
-        ['πρώτο', 'εγώ', 'εμένα', 'εγώ'],
-        ['δεύτερο', 'εσύ', 'εσένα', 'εσύ'],
-        ['τρίτο', 'αυτός', 'αυτόν', 'αυτός'],
-      ],
-    },
-    {
-      caption: T('Determinantes interrogativos'),
-      head: ['Λέξη', 'Λειτουργία'],
-      rows: [
-        ['ποιος', 'άνθρωπος'],
-        ['τι', 'πράγμα'],
-        ['πού', 'τόπος'],
-        ['πότε', 'χρόνος'],
-        ['πόσο', 'ποσότης'],
-        ['πώς', 'τρόπος'],
-      ],
-    },
-    {
-      caption: T('As duas séries demonstrativas'),
-      head: ['Σειρά', 'Αρσενικόν', 'Θηλυκόν', 'Ουδέτερον'],
-      rows: [
-        ['ισχυρή', 'αυτός', 'αυτή', 'αυτό'],
-        ['ασθενής', 'εκείνος', 'εκείνη', 'εκείνο'],
-        ['λόγιο', 'τούτος', 'αύτη', 'τούτο'],
-      ],
-    },
+    { caption: T('O artigo indefinido'), head: [T('Caso'), T('Masculino'), T('Feminino'), T('Neutro')], rows: [[T('nominativo'), 'ένας φίλος', 'μια φίλη', 'ένα βιβλίο'], [T('acusativo'), 'έναν φίλο', 'μια φίλη', 'ένα βιβλίο']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual palavra pergunta por uma pessoa?'),
-    options: [T('τι'), T('ποιος'), T('που'), T('ότι')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('«Maria é professora» é:'), options: [T('Μαρία είναι η δασκάλα.'), T('Η Μαρία είναι ένας δασκάλα.'), T('Η Μαρία είναι δασκάλα.')], answer: 2, explanation: T('O nome próprio leva {η}, e a profissão fica sem artigo.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('ο διδάσκαλός ___ έρχεται (possessivo)'),
-      answer: 'μου',
-      hint: T('Clítico de primeira pessoa'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual pronome introduz quem remete a algo já conhecido?'),
-      options: [T('αυτός'), T('εκείνος'), T('τούτος'), T('ποιος')],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Pergunta correspondente'),
-      pairs: [
-        { a: 'ποιος', b: T('quem') },
-        { a: 'τι', b: T('o quê') },
-        { a: 'πώς', b: T('como') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('___ είναι αυτό; (indique a palavra grega que pergunta por pessoa)'),
-      answer: 'Ποιος',
-      hint: T('Primeira letra maiúscula'),
-    },
+    { kind: 'fill', prompt: T('Ponha «um»: «Βλέπω ___ άγγελο» («vejo um anjo»).'), answer: 'έναν', hint: T('Masculino, no acusativo.'), explanation: T('O objeto masculino pede {έναν}, com {ν}.') },
+    { kind: 'choose', prompt: T('{οι φτωχοί} quer dizer:'), options: [T('um pobre'), T('a pobreza'), T('os pobres')], answer: 2, explanation: T('O artigo plural faz do adjetivo o nome de um grupo.') },
+    { kind: 'match', prompt: T('Ligue o nome a «um, uma».'), pairs: [{ a: 'προφήτης', b: 'ένας' }, { a: 'ιστορία', b: 'μία' }, { a: 'χωριό', b: 'ένα' }], answer: [0, 1, 2], explanation: T('{-ης} é masculino, {-α} feminino e {-ο} neutro.') },
   ],
 };

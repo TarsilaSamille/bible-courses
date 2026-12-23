@@ -2,91 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 13,
-  title: T('Imperative'),
-  subtitle: T('μίλα! — μίλησε!'),
+  title: T('The future: θα'),
+  subtitle: T('θα γράψω, θα έρθει'),
   section: T('The verb'),
-  body: C(`## The imperative has no tense
+  bibleRef: ['MAT.22.37', 'JHN.11.25'],
+  body: C(`If you learnt {να γράψω}, you already have the future: just replace {να} with {θα}.
 
-The Greek imperative is the only form that stays the same in every person: it does not change with the subject. So anyone who cannot tell ο πατήρ from πατέρας or πατήρ will read a noun as if it were a verb — and the whole sentence changes meaning.
+## How it is formed
 
-## Present or aorist: the difference is real, not formal
+{θα γράψω} "I will write", {θα γράψεις} "you will write", {θα έρθει} "he will come", {θα δούμε} "we will see". {θα} does not change; only the verb ending does.
 
-μίλα! "speak!" is the present: behaviour, the PAY. μίλησε! "speak now!" is the aorist: a concrete act, already decided. Portuguese renders both with the same imperative, which is why the choice of aorist in Greek is data, not decoration: the text is saying the thing will happen.
+## Once or always
 
-In practice the aorist appears when someone faces the speaker (πες μου "tell me", δώσε μου "give me") and in the near future: φέρε μου τὸ βιβλίον "bring me the book" is aorist, not φέρετε. Greek handles what Portuguese handles with "go and get", which looks like a future but is an order.
+The choice is the same as before. {Αύριο θα γράψω στον Παύλο} "tomorrow I will write to Paul", once. {Θα γράφω κάθε μέρα} "I will write every day", repeated.
 
-## The plural is easy; the pronoun is the problem
+## To be and to have
 
-μιλάμε, μιλάτε; μιλήσαμε, μιλήσατε. ελάστε! "come!"; αγαπάτε αλλήλους! "love one another!".
+{είμαι} and {έχω} have a single form: {θα είμαι} "I will be", {θα έχω} "I will have".
 
-The postposed pronoun is not an oddity: πες μου "tell me", δώσε μου "give me", άφησέ μη "let me go". In the second person it is μου: δώσε μου. Elsewhere it is με, σε, μας, σας: δώσε με, δώσε σε, δώσε μας, δώσε σας. ο πατήρ μου and πατήρ μου are the same phrase; the strong position is only emphasis.
+## The negative
 
-## Negation comes first
+{δεν} comes before {θα}: {Δεν θα πάω} "I will not go".
 
-μη and μην, before the verb: μη λές! "do not say!", μην πεις! "do not say!". The idiomatic and stronger form is ποτέ μην: Ποτέ μην πεις! "Never say!". Compare ancient Greek, which also allowed the negation after the verb (μὴ λέγε) — the position changed in modern Greek.
+## The ancient future
 
-## Reading criterion
-
-Whenever a verb is in the imperative, ask: present or aorist? The answer tells you routine or accomplished fact. And watch the μη after άφησε: there the μη is pronominal ("me"), not negation.`),
+New Testament Greek made the future in a single word, with an s: {ἀγαπήσεις} "you shall love". Today the same syllable appears after {θα}: {θα αγαπήσεις}. {θα} was born from the verb {θέλω} "I want" together with {να}.`),
   vocab: [
-    V('μίλα', 'μιλώ', 'speak!'),
-    V('μίλαμε', 'μιλώ', 'let us speak'),
-    V('μίλησε', 'μιλώ', 'speak now!'),
-    V('μιλήσαμε', 'μιλώ', 'let us speak now'),
-    V('πες', 'λέω', 'say!'),
-    V('έλα', 'έρχομαι', 'come!'),
-    V('ελάστε', 'έρχομαι', 'come! (pl.)'),
-    V('μη μιλήσεις', 'μιλώ', 'do not speak'),
-    V('πες μου', 'λέω', 'tell me'),
-    V('φάε', 'τρώω', 'eat!'),
-    V('πήγε', 'πάω', 'go!'),
-    V('πιστεψε', 'πιστεύω', 'believe!'),
-    V('αλλήλους', 'αλλήλους', 'one another'),
-    V('μην', 'μη', 'not (negation)'),
+    V('θα', 'θα', 'future particle'),
+    V('αύριο', 'αύριο', 'tomorrow'),
+    V('κάθε', 'κάθε', 'every, each'),
+    V('μέρα', 'μέρα', 'day'),
+    V('πάντα', 'πάντα', 'always'),
+    V('νύχτα', 'νύχτα', 'night'),
+    V('μαζί', 'μαζί', 'together'),
+    V('περιμένω', 'περιμένω', 'to wait'),
+    V('γυρίζω', 'γυρίζω', 'to return'),
+    V('χαρά', 'χαρά', 'joy'),
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which is an aorist imperative?'),
-    options: [T('μίλα'), T('μίλησε'), T('μιλάτε'), T('θα μιλήσετε')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Speak! I want to speak'),
-      answer: 'μίλα',
-      hint: T('Present imperative'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which is the inclusive plural?'),
-      options: [T('μίλα'), T('μιλάτε'), T('μιλήσαμε'), T('μη μιλάς')],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match function'),
-      pairs: [
-        { a: 'έλα!', b: T('call') },
-        { a: 'μη φύγεις', b: T('forbid') },
-        { a: 'πες μου', b: T('postposed pronoun') },
-      ],
-      answer: ['a1', 'a2', 'a3'],
-    },
+  rules: [
+    { n: '1', text: T('Future: {θα} + the same form that follows {να}.') },
+    { n: '2', text: T('Single action: {θα γράψω}. Repeated: {θα γράφω}.') },
+    { n: '3', text: T('Negative: {δεν θα} + verb.') },
   ],
-  rules: [{ n: '§1', text: T('Singular and plural need distinct forms.') }],
   notes: [
-    { label: T('Koine'), text: T('πίστευσον is Koine aorist; its modern equivalent is πίστεψε.') },
+    { label: T('Two words for "day"'), text: T('{ημέρα} and {μέρα} are the same word. The short form is the more common in conversation: {κάθε μέρα} "every day". After {κάθε} the noun is singular.') },
   ],
-  examples: [{ text: 'αγαπάτε αλλήλους', gloss: T('love one another') }],
+  examples: [
+    { text: 'ἀγαπήσεις κύριον τὸν θεόν σου', translit: 'aghapísis kírion ton theón su', gloss: T('Ancient Greek: You shall love the Lord your God.') },
+    { text: 'Θα αγαπήσεις τον Κύριο, τον Θεό σου.', translit: 'tha aghapísis ton kírio, ton theó su', gloss: T('The same in today\'s Greek: You shall love the Lord, your God.') },
+    { text: 'Αύριο θα είμαστε όλοι μαζί.', translit: 'ávrio tha ímaste óli mazí', gloss: T('Tomorrow we will all be together.') },
+  ],
   tables: [
-    {
-      caption: T('Imperative'),
-      head: ['Aspecto', 'Singular', '1º plural'],
-      rows: [
-        ['presente', 'μίλα!', 'μιλάμε!'],
-        ['aoristo', 'μίλησε!', 'μιλήσαμε!'],
-      ],
-    },
+    { caption: T('Once and repeated'), head: [T('Verb'), T('Once'), T('Repeated')], rows: [['γράφω', 'θα γράψω', 'θα γράφω'], ['διαβάζω', 'θα διαβάσω', 'θα διαβάζω'], ['μιλάω', 'θα μιλήσω', 'θα μιλάω'], ['βλέπω', 'θα δω', 'θα βλέπω'], ['έρχομαι', 'θα έρθω', 'θα έρχομαι']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"The Lord will come" is:'), options: [T('Ο Κύριος να έρθει.'), T('Ο Κύριος θα έρθει.'), T('Ο Κύριος θα ήρθε.')], answer: 1, explanation: T('{θα} makes the future and takes the form that follows {να}: {έρθει}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Put it in the future: "Αύριο ___ δω τον αδελφό μου" ("tomorrow I will see my brother").'), answer: 'θα', hint: T('The future particle.'), explanation: T('{θα} comes before the verb and does not change with the person.') },
+    { kind: 'choose', prompt: T('Which sentence speaks of a future habit?'), options: [T('Θα διαβάσω αύριο.'), T('Θα διαβάζω κάθε μέρα.'), T('Διάβασα χθες.')], answer: 1, explanation: T('The present stem after {θα} shows repetition, and {κάθε μέρα} confirms it.') },
+    { kind: 'match', prompt: T('Match the present with the future.'), pairs: [{ a: 'βλέπω', b: 'θα δω' }, { a: 'λέω', b: 'θα πω' }, { a: 'τρώω', b: 'θα φάω' }, { a: 'είμαι', b: 'θα είμαι' }], answer: [0, 1, 2, 3], explanation: T('The future uses the past stem; {είμαι} uses the same form as the present.') },
   ],
 };

@@ -2,131 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  title: T('Los sustantivos'),
-  subtitle: T('siempre con el género memorizado'),
-  section: T('Los sustantivos'),
-  body: C(`## El sustantivo español
+  title: T('El género de los nombres'),
+  subtitle: T('la verdad, el problema, la mano'),
+  section: T('El nombre'),
+  bibleRef: ['MAT.6.13', 'EPH.2.8'],
+  body: C(`Todo nombre español es masculino o femenino, también el de las cosas. El artículo y el adjetivo lo muestran.
 
-Todo sustantivo español es **masculino o femenino**: no hay neutro como en latín. El género es gramatical, no natural: {la mesa} es femenino, pero {el mesa} significa «la mesa de juego» (¡juego de mesa!). Por eso el consejo de Hill: aprende siempre el sustantivo **con su artículo** — {la leche}, no solo {leche}.
+## El final ayuda
 
-Los sustantivos son además **contables o incontables**, y por eso forman o no plural: {casa}/{casas}, pero {agua}/{aguas} (el «agua» es contable en español: dos aguas).
+En general, {-o} es masculino y {-a} es femenino: {el libro}, {la casa}. Son femeninos los nombres en {-ción}, {-dad} y {-tud}: {la oración}, {la verdad}, {la multitud}. Son masculinos los nombres en {-aje}: {el viaje}.
 
-## Distribución por género
+## Fuera de la regla
 
-**Masculinos**: días de la semana ({el lunes}, {el domingo}), meses ({el enero}, {el julio}), estaciones ({el verano}), puntos cardinales ({el norte}), sustantivos en {-o}, {-or} ({el amor}, {el señor}), {-aje} ({el viaje}), {-ambre} ({el hombre}), {-ete} ({el poeta}), {-ista} ({el profeta} — ¡masculino pese a la -a!).
+{la mano} es femenino. {el día} es masculino, y también varios nombres en {-ma} que vienen del griego: {el problema}, {el tema}, {el idioma}.
 
-**Femeninos**: letras del alfabeto ({la a}, {la e}), horas ({la una}, {las tres} «las tres»), sustantivos en {-a}, {-ción/-sión} ({la nación}, {la canción}), {-dad/-tad} ({la verdad}, {la ciudad}), {-umbre} ({la costumbre}), {-ie} ({la serie}), {-esa} ({la princesa}), {-ista} ({la artista} — ¡aquí femenino!).
+## Personas
 
-## Las trampas
+{-o} pasa a {-a}: {el hijo}, {la hija}. Otros tienen palabra propia: {el hombre}, {la mujer}; {el rey}, {la reina}. Algunos solo cambian el artículo: {el testigo} si es varón y {la testigo} si es mujer.
 
-• {el día} «día» — ¡masculino en -a!
-• {el mapa}, {el clima}, {el problema}, {el tema} — griegos en {-ma}, casi todos masculinizados.
-• {la mano} «mano», {la foto} «foto», {la moto} «moto» — femeninos en -o.
-• {el radio} «el aparato de radio» frente a {la radio} «la radiodifusión» (América): un mismo sustantivo con dos géneros y dos sentidos.
-• {la tía} «tía» — femenino en -t.
+## Un nombre, dos sentidos
 
-## Sustantivos de persona
-
-La persona puede ser {el} o {la} según el referente: {el padre} «el padre» / {la madre} «la madre» · {el rey} «el rey» / {la reina} «la reina». María lleva {la} porque es mujer por naturaleza, no por regla.
-
-## Europa × América
-
-El género no cambia entre España y América. Lo que cambia es el **vocalismo** de algunos sustantivos: España {ordenador}, {coche}, {orden}; América {computadora}, {carro}, {comanda}. En ambos mundos, la Biblia se lee en la norma castellana.`),
+{el orden} es la buena disposición de las cosas, {la orden} es el mandato. {el capital} es el dinero, {la capital} es la ciudad.`),
   vocab: [
-    V('el día', 'día', 'el día (¡masc. en -a!)'),
-    V('la mano', 'mano', 'la mano (¡fem. en -o!)'),
-    V('el problema', 'problema', 'el problema (¡griego!)'),
-    V('la verdad', 'verdad', 'la verdad (¡-dad!)'),
-    V('las tres', 'tres', 'las tres'),
-    V('la palabra', 'palabra', 'la palabra (Jn 1.1)'),
-    V('el santo', 'santo', 'el santo'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Género de «día» y de «mano»?'),
-    options: [
-      T('Femenino y masculino (por la terminación)'),
-      T('Masculino y femenino (¡excepciones!)'),
-      T('Los dos masculinos'),
-      T('Los dos femeninos'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa con el artículo: ___ verdad (verdad)'),
-      answer: 'la',
-      hint: T('La terminación -dad es femenina.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué sustantivo es MASCULINO aunque termine en -a?'),
-      options: [T('la mesa'), T('el día'), T('la canción'), T('la ventana')],
-      answer: 1,
-      hint: T('Regla de trampas §3.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el género con el sustantivo'),
-      pairs: [
-        { a: T('masculinos (-o)'), b: T('{el problema}') },
-        { a: T('femininos (-a)'), b: T('{la mano}') },
-        { a: T('masculinos (-e)'), b: T('{el hombre} (-ambre)') },
-        { a: T('femininos (-dad)'), b: T('{la verdad} (-dad)') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
+    V('mano', 'mano', 'parte del cuerpo con cinco dedos'),
+    V('oración', 'oración', 'palabras dirigidas a Dios; frase'),
+    V('viaje', 'viaje', 'recorrido de un lugar a otro'),
+    V('problema', 'problema', 'dificultad'),
+    V('hija', 'hija', 'mujer respecto de sus padres'),
+    V('reina', 'reina', 'mujer que gobierna un reino'),
+    V('testigo', 'testigo', 'quien vio algo y lo cuenta'),
+    V('poder', 'poder', 'fuerza, autoridad'),
+    V('gracia', 'gracia', 'favor que no se merece'),
+    V('multitud', 'multitud', 'gran número de personas'),
   ],
   rules: [
-    { n: '1', text: T('Aprende el sustantivo CON género y artículo: la leche, no solo leche.') },
-    {
-      n: '2',
-      text: T('Días, meses, estaciones, puntos cardinales, horas y letras son reglas seguras.'),
-    },
-    { n: '3', text: T('Los griegos en -ma son masculinos: el problema, el clima, el mapa.') },
-    { n: '4', text: T('-ista sirve para los dos géneros: el profeta / la artista.') },
+    { n: '1', text: T('{-ción}, {-dad}, {-tud}: femeninos. {-aje}: masculino.') },
+    { n: '2', text: T('{la mano} es femenino; {el día} y {el problema} son masculinos.') },
+    { n: '3', text: T('El artículo puede cambiar el sentido: {el orden}, {la orden}.') },
   ],
   notes: [
-    {
-      label: T('El sustantivo va casi siempre con artículo'),
-      text: T(
-        'La regla se cumple aun donde parece excepción: {Dios} lleva artículo, {cielo} lo lleva. La ausencia marca lo abstracto ({universo}, {amor}) o un predicado ({Dios es amor}).',
-      ),
-    },
+    { label: T('Atención a estos'), text: T('El final no dice el género de estos, y varios tienen el género contrario en otras lenguas cercanas: {la leche}, {la sangre}, {la sal}, {la nariz}, {el árbol}, {el dolor}, {el color}, {el puente}.') },
   ],
   examples: [
-    { text: '{el día}', gloss: T('El día (¡masc. en -a!)') },
-    { text: '{la mano}', gloss: T('La mano (¡fem. en -o!)') },
-    { text: '{las tres}', gloss: T('Las tres (¡las horas son femeninas!)') },
-    { text: '{la palabra}', gloss: T('La palabra (Jn 1.1).') },
+    { text: 'porque tuyo es el reino, y el poder, y la gloria', gloss: T('Pues a ti te pertenecen el reinado, la fuerza y la honra.') },
+    { text: 'Porque por gracia sois salvos por medio de la fe', gloss: T('Dios los salva como regalo, cuando creen.') },
+    { text: 'La mano del rey es fuerte.', gloss: T('El rey tiene la mano firme.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Terminaciones que deciden el género'),
-      head: [T('Terminación'), T('Género'), T('Ejemplos')],
-      rows: [
-        ['-o', 'masc.', '{el libro}, {el amor}'],
-        ['-a', 'fem.', '{la casa}, {la nación}'],
-        ['-ción / -sión', 'fem.', '{la nación}, {la canción}'],
-        ['-dad / -tad', 'fem.', '{la verdad}, {la ciudad}'],
-        ['-umbre', 'fem.', '{la costumbre}, {la costumbre}'],
-        ['-aje / -ante / -iente', 'masc.', '{el viaje}, {el estudiante}'],
-        ['-or', 'masc.', '{el amor}, {el señor}'],
-        ['-ista', 'ambos', '{el profeta} / {la artista}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Trampas de género'),
-      head: [T('Sustantivo'), T('Género real'), T('Por qué engaña')],
-      rows: [
-        ['{el día}', 'masc.', T('-a')],
-        ['{la mano}', 'fem.', T('-o')],
-        ['{el problema}', 'masc.', T('griego -ma')],
-        ['{la ciudad}', 'fem.', T('-ad parece masc.')],
-        ['{la mano}', 'fem.', T('vocal inicial')],
-        ['{el}', 'masc.', T('género de la palabra, no del referente')],
-      ],
-    },
+    { caption: T('El final y el género'), head: [T('Final'), T('Género'), T('Ejemplo')], rows: [['-ción', T('femenino'), 'la oración'], ['-dad', T('femenino'), 'la verdad'], ['-tud', T('femenino'), 'la multitud'], ['-aje', T('masculino'), 'el viaje'], [T('-ma (del griego)'), T('masculino'), 'el problema']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cuál de estos nombres es masculino?'), options: [T('oración'), T('mano'), T('idioma')], answer: 2, explanation: T('{idioma} viene del griego y es masculino, a pesar de la {-a}. {mano} es femenino, a pesar de la {-o}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon el artículo definido: «___ verdad».'), answer: 'la', hint: T('Mira el final en -dad.'), explanation: T('Los nombres en {-dad} son femeninos: {la verdad}.') },
+    { kind: 'choose', prompt: T('{la orden del rey} es:'), options: [T('la buena disposición del palacio'), T('el dinero del rey'), T('lo que el rey manda')], answer: 2, explanation: T('Con {la}, {orden} es un mandato. Con {el}, es la disposición de las cosas.') },
+    { kind: 'match', prompt: T('Une el masculino con el femenino.'), pairs: [{ a: 'el hijo', b: 'la hija' }, { a: 'el hombre', b: 'la mujer' }, { a: 'el rey', b: 'la reina' }, { a: 'el testigo', b: 'la testigo' }], answer: [0, 1, 2, 3], explanation: T('Unos cambian el final, otros tienen palabra propia, y {testigo} solo cambia el artículo.') },
   ],
 };
