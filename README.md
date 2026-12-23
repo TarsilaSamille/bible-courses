@@ -3,7 +3,8 @@
 Fontes editoriais, ferramentas de geração e cursos publicados, separados do
 aplicativo. Este repositório é a fonte de verdade de todo o conteúdo de cursos:
 
-- `courses-src/<id>/` contém as lições editáveis, uma por idioma.
+- `licoes/` contém os originais, com os três idiomas lado a lado ([formato](licoes/LEIAME.md)).
+- `courses-src/<id>/` é gerado de `licoes/`, um arquivo por lição e idioma.
 - `courses/<id>.json` contém o formato publicado que os consumidores carregam.
 - `scripts/` valida as fontes e gera/valida os arquivos publicados.
 
@@ -34,9 +35,8 @@ schema/course.schema.json
 
 ## Autoria e geração
 
-Leia [`courses-src/AUTORAR-CURSOS.md`](courses-src/AUTORAR-CURSOS.md) antes de
-editar uma lição. Fontes por idioma são a origem editorial; não edite os JSON
-publicados à mão quando o curso tiver fontes em `courses-src/`.
+Leia [`licoes/LEIAME.md`](licoes/LEIAME.md) antes de editar uma lição. Não edite
+`courses-src/` nem os JSON publicados à mão: `bun run licoes <curso>` gera os dois.
 
 ```bash
 bun run build:course -- zh --only 9

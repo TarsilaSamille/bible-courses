@@ -7,7 +7,7 @@ import path from 'node:path';
 
 const RAIZ = path.join(import.meta.dir, '..', '..');
 const SITE = path.join(process.env.MESTRADO_ROOT ?? path.join(RAIZ, '..'), 'scriptorium');
-const CONTEUDO = ['courses-src', 'courses', 'manifest.json'];
+const CONTEUDO = ['licoes', 'courses-src', 'courses', 'manifest.json'];
 
 const git = (cwd: string, a: string[], env: Record<string, string> = {}) => {
   const r = spawnSync('git', a, { cwd, encoding: 'utf8', env: { ...process.env, ...env } });

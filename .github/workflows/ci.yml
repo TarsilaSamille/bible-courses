@@ -32,5 +32,8 @@ jobs:
       - name: Verificar integridade (manifest sha256)
         run: bun run check:integrity
 
+      - name: Verificar sincronia lições -> fontes
+        run: bun run check:licoes
+
       - name: Verificar sincronia fontes -> JSON
         run: bun run check:sources

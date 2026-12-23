@@ -1,5 +1,8 @@
 # Como escrever lições de curso
 
+> Os originais ficam em [`licoes/`](../licoes/LEIAME.md), e os arquivos desta pasta são
+> gerados por `bun run licoes <curso>`. O que segue descreve o formato gerado.
+
 Cada lição é escrita em **três arquivos**, um por idioma, e o merger junta as
 três cópias em `courses/<id>.json`.
 

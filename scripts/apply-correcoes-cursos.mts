@@ -7,7 +7,7 @@
  *     --no-publish     corrige e confere, mas não publica
  *     --so-publicar    sem JSONs: publica o que já está corrigido aqui
  *
- * Corrige courses-src/, remonta courses/ e o manifesto, confere e publica: main
+ * Corrige as lições (licoes/ e courses-src/), remonta courses/ e o manifesto, confere e publica: main
  * do bible-courses e o ponteiro do submódulo no site. O aplicativo do celular lê
  * os cursos do site, então não precisa de passo próprio.
  * Com uma correção recusada, nada é gravado.
@@ -17,6 +17,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { Conflito, definir, LANGS, lerTexto, moverResposta, remover, substituir, type Lang } from './lib/fonte.mts';
 import { exportar } from './lib/exportar.mts';
+import { compilar, doPublicado, emTexto, fontes as fontesDeLicoes, LICOES } from './lib/licoes.mts';
 import { impedimento, publicar } from './lib/publicar.mts';
 
 const RAIZ = path.join(import.meta.dir, '..');
@@ -185,6 +186,20 @@ try {
   for (const a of mudadas) fs.writeFileSync(a, fontes.get(a)!);
   for (const c of cursos) rodar('scripts/build-course.mts', c, '--force');
   exportar([...cursos]);
+  // licoes/ é o original: recebe a correção e tem que gerar as mesmas fontes.
+  for (const c of cursos) {
+    const antes = compilar(c);
+    if (!antes.L.length) continue;
+    for (const f of new Set(antes.onde)) originais.set(path.join(LICOES, f), fs.readFileSync(path.join(LICOES, f), 'utf8'));
+    for (const [f, t] of emTexto(doPublicado(c), antes)) fs.writeFileSync(path.join(LICOES, f), t);
+    const depois = compilar(c);
+    if (depois.erros.length) throw new Error(`${c}: ${depois.erros.join('\n')}`);
+    for (const [f, t] of fontesDeLicoes(depois.L)) {
+      const arq = path.join(RAIZ, 'courses-src', c, f);
+      if (!originais.has(arq)) originais.set(arq, fs.readFileSync(arq, 'utf8'));
+      fs.writeFileSync(arq, t);
+    }
+  }
   for (const c of cursos) rodar('scripts/build-course.mts', c, '--check');
   rodar('check:content');
 } catch (e) {
