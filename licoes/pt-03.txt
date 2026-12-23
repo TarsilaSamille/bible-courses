@@ -1,0 +1,1041 @@
+# O adjetivo e seus graus | The adjective and its degrees | El adjetivo y sus grados
+~ mais forte, tão forte quanto, o melhor, muito bom
+@ adv
+% MRK.1.7, MAT.12.6, 1CO.13.13, GEN.1.31
+<pt
+O adjetivo diz como algo é e combina com o nome: {roupa nova}, {céus novos}. Em geral vem depois do nome; antes, soa mais solene: {verdes pastos}.
+
+## Comparar
+
+Mais: {mais forte do que eu}. Menos: {menos forte do que ele}. Igual: {tão forte quanto ele} ou {tão forte como ele}. Em {do que}, o {do} pode faltar: {mais forte que eu}.
+
+## Os quatro irregulares
+
+{bom} faz {melhor}; {mau} e {ruim} fazem {pior}; {grande} faz {maior}; {pequeno} faz {menor}. São iguais no masculino e no feminino: {o maior templo}, {a maior casa}. A norma evita {mais bom} e {mais grande} na comparação simples.
+
+## O primeiro de um grupo
+
+Com artigo: {o filho mais novo}, {o maior destes}, {a melhor roupa}. O grupo vem com {de}.
+
+## Muito alto grau
+
+{muito bom}, ou o final {-íssimo}: {alto}, {altíssimo}; {santo}, {santíssimo}. {o Altíssimo} é um título de Deus. {ótimo} é «muito bom», e {péssimo} é «muito ruim».
+>
+<en
+The adjective says what something is like and agrees with the noun: {roupa nova} "new clothing", {céus novos} "new heavens". It usually follows the noun; before it, it sounds more solemn: {verdes pastos} "green pastures".
+
+## Comparing
+
+More: {mais forte do que eu} "stronger than I". Less: {menos forte do que ele} "less strong than he". Equal: {tão forte quanto ele} or {tão forte como ele} "as strong as he". In {do que} "than", {do} may be left out: {mais forte que eu}.
+
+## The four irregular ones
+
+{bom} makes {melhor} "better"; {mau} and {ruim} make {pior} "worse"; {grande} makes {maior} "bigger, greater"; {pequeno} makes {menor} "smaller". They are the same for masculine and feminine: {o maior templo}, {a maior casa}. The standard avoids {mais bom} and {mais grande} in a simple comparison.
+
+## First in a group
+
+With the article: {o filho mais novo} "the youngest son", {o maior destes} "the greatest of these", {a melhor roupa} "the best clothing". The group comes with {de}.
+
+## Very high degree
+
+{muito bom} "very good", or the ending {-íssimo}: {alto}, {altíssimo} "very high"; {santo}, {santíssimo} "most holy". {o Altíssimo} "the Most High" is a title of God. {ótimo} is "very good", and {péssimo} is "very bad".
+>
+<es
+El adjetivo dice cómo es algo y concuerda con el nombre: {roupa nova} «ropa nueva», {céus novos} «cielos nuevos». En general va después del nombre; antes, suena más solemne: {verdes pastos}.
+
+## Comparar
+
+Más: {mais forte do que eu} «más fuerte que yo». Menos: {menos forte do que ele}. Igual: {tão forte quanto ele} o {tão forte como ele} «tan fuerte como él». En {do que}, el {do} puede faltar: {mais forte que eu}.
+
+## Los cuatro irregulares
+
+{bom} hace {melhor} «mejor»; {mau} y {ruim} hacen {pior} «peor»; {grande} hace {maior} «mayor, más grande»; {pequeno} hace {menor} «menor, más pequeño». Son iguales en masculino y femenino: {o maior templo}, {a maior casa}. La norma evita {mais bom} y {mais grande} en la comparación simple, aunque en español «más grande» sea correcto.
+
+## El primero de un grupo
+
+Con artículo: {o filho mais novo} «el hijo menor», {o maior destes} «el mayor de estos», {a melhor roupa} «la mejor ropa». El grupo va con {de}.
+
+## Muy alto grado
+
+{muito bom} «muy bueno», o el final {-íssimo}: {alto}, {altíssimo}; {santo}, {santíssimo}. {o Altíssimo} es un título de Dios. {ótimo} es «muy bueno», y {péssimo} es «muy malo».
+>
+v forte: que tem força | strong | fuerte
+v grande: de tamanho elevado | big, great | grande
+v pequeno: de tamanho reduzido | small | pequeño
+v melhor: mais bom | better, best | mejor
+v pior: mais ruim | worse, worst | peor
+v maior: mais elevado em tamanho ou valor | bigger, greater | mayor
+v menor: mais reduzido | smaller, lesser | menor
+v novo: que existe há pouco | new, young | nuevo, joven
+v templo: casa de culto | temple | templo
+v roupa: o que se veste | clothing | ropa
+r {mais} ou {menos} + adjetivo + {do que}. | {mais} or {menos} + adjective + {do que}. | {mais} o {menos} + adjetivo + {do que}.
+r {tão} + adjetivo + {quanto} ou {como}. | {tão} + adjective + {quanto} or {como}. | {tão} + adjetivo + {quanto} o {como}.
+r Artigo + {mais} + adjetivo + {de}: o primeiro do grupo. | Article + {mais} + adjective + {de}: first in the group. | Artículo + {mais} + adjetivo + {de}: el primero del grupo.
+n O lugar muda o sentido | Place changes meaning | El lugar cambia el sentido :: {um homem pobre} não tem dinheiro; {um pobre homem} inspira pena. {um grande homem} é notável; {um homem grande} é alto e forte. | {um homem pobre} has no money; {um pobre homem} stirs pity. {um grande homem} is a great man; {um homem grande} is a large one. | {um homem pobre} no tiene dinero; {um pobre homem} da pena. {um grande homem} es notable; {um homem grande} es alto y corpulento.
+x aquele que é mais forte do que eu [MRK.1.7] :: Alguém que tem mais força que eu. | The one who is stronger than I. | Aquel que es más fuerte que yo.
+x está aqui quem é maior do que o templo [MAT.12.6] :: Aqui está alguém acima do templo. | One greater than the temple is here. | Aquí está quien es mayor que el templo.
+x mas o maior destes é o amor [1CO.13.13] :: Dos três, o amor está acima. | But the greatest of these is love. | Pero el mayor de estos es el amor.
+x eis que era muito bom [GEN.1.31] :: Vejam: tudo era ótimo. | Behold, it was very good. | He aquí que era muy bueno.
+t Os irregulares | The irregular ones | Los irregulares
+h Adjetivo | Adjective | Adjetivo || Comparação | Comparison | Comparación || No grupo | In the group | En el grupo || Grau muito alto | Very high degree | Grado muy alto
+- bom || melhor || o melhor || ótimo
+- mau, ruim || pior || o pior || péssimo
+- grande || maior || o maior || enorme
+- pequeno || menor || o menor || mínimo
+? Qual frase está na norma? | Which sentence follows the standard? | ¿Qué frase sigue la norma? :: Esta casa é maior do que aquela. ;; Esta casa é mais maior do que aquela. ;; Esta casa é maiora do que aquela. :: {maior} já contém «mais» e não muda no feminino. | {maior} already contains "more" and does not change in the feminine. | {maior} ya contiene «más» y no cambia en femenino.
+_ Complete com a comparação de {bom}: «O vinho novo é ___ do que o velho». | Fill in with the comparison of {bom}: "O vinho novo é ___ do que o velho". | Completa con la comparación de {bom}: «O vinho novo é ___ do que o velho». :: melhor :: É irregular, sem {mais}. | It is irregular, without {mais}. | Es irregular, sin {mais}. :: {bom} faz {melhor}, igual nos dois gêneros. | {bom} makes {melhor}, the same in both genders. | {bom} hace {melhor}, igual en los dos géneros.
+? {o filho mais novo} quer dizer que: | {o filho mais novo} means that: | {o filho mais novo} quiere decir que: :: nenhum outro filho da casa é mais novo | no other son of the house is younger | ningún otro hijo de la casa es más joven ;; os filhos têm a mesma idade | the sons are the same age | los hijos tienen la misma edad ;; o filho é muito velho | the son is very old | el hijo es muy viejo :: O artigo com {mais} põe alguém em primeiro lugar no grupo. | The article with {mais} puts someone first in the group. | El artículo con {mais} pone a alguien en primer lugar en el grupo.
+& Ligue a frase ao grau. | Match the phrase with the degree. | Une la frase con el grado. :: tão santo quanto ele = igual | equal | igual ;; menos santo do que ele = menos | less | menos ;; o mais santo de todos = o primeiro do grupo | first in the group | el primero del grupo ;; santíssimo = grau muito alto, sem comparar | very high degree, no comparison | grado muy alto, sin comparar :: As palavras em volta do adjetivo mostram o grau. | The words around the adjective show the degree. | Las palabras alrededor del adjetivo muestran el grado.
+
+# O passado antes do passado e a ação em curso | The past before the past and the action in progress | El pasado antes del pasado y la acción en curso
+~ dissera, tinha dito, estava dormindo
+@ verbo
+% MAT.26.75, MRK.5.33, MAT.8.24, MAT.28.20
+<pt
+Além de {falou} e {falava}, há formas que situam uma ação em relação a outra.
+
+## O mais-que-perfeito
+
+É o passado anterior a outro passado: {tinha acontecido} «aconteceu antes». Forma-se com {tinha} ou {havia} + particípio, que aqui não muda: {ela tinha falado}.
+
+## A forma de uma palavra
+
+A Almeida usa também {dissera} «tinha dito», {fizera} «tinha feito», {mandara} «tinha mandado». Tira-se o {-m} do «eles» do perfeito: {disseram}, {dissera}. Hoje ela vive na escrita; na fala diz-se {tinha dito}.
+
+## estar + -ndo
+
+O gerúndio, em {-ando}, {-endo}, {-indo}, mostra a ação em curso: {estava dormindo}. Sozinho, liga duas ações: {E ele, despertando, repreendeu o vento}.
+
+## tenho falado
+
+{tenho} + particípio diz, no português de hoje, o que se repete até agora: {tenho orado} «venho orando nestes dias». Um fato único pede {falei}. Na Almeida o uso é mais largo: {eu vos tenho mandado} é «eu mandei a vocês».
+>
+<en
+Besides {falou} and {falava}, there are forms that place one action in relation to another.
+
+## The pluperfect
+
+It is the past before another past: {tinha acontecido} "had happened". It is made with {tinha} or {havia} + participle, which does not change here: {ela tinha falado} "she had spoken".
+
+## The one-word form
+
+The Almeida also uses {dissera} "had said", {fizera} "had done", {mandara} "had ordered". Take the {-m} off the "they" form of the perfect: {disseram}, {dissera}. Today it lives in writing; in speech one says {tinha dito}.
+
+## estar + -ndo
+
+The gerund, in {-ando}, {-endo}, {-indo}, shows the action in progress: {estava dormindo} "was sleeping". On its own it links two actions: {E ele, despertando, repreendeu o vento} "and he, waking up, rebuked the wind".
+
+## tenho falado
+
+{tenho} + participle looks like English "I have spoken", but in today's Portuguese it tells what keeps happening up to now: {tenho orado} "I have been praying lately". A single event takes {falei}. In the Almeida the use is wider: {eu vos tenho mandado} is "I have commanded you".
+>
+<es
+Además de {falou} y {falava}, hay formas que sitúan una acción respecto de otra.
+
+## El pluscuamperfecto
+
+Es el pasado anterior a otro pasado: {tinha acontecido} «había sucedido». Se forma con {tinha} o {havia} + participio, que aquí no cambia: {ela tinha falado} «ella había hablado».
+
+## La forma de una palabra
+
+La Almeida usa también {dissera} «había dicho», {fizera} «había hecho», {mandara} «había mandado». Se quita la {-m} al «ellos» del perfecto: {disseram}, {dissera}. Cuidado: se parece a «dijera», pero no es subjuntivo. Hoy vive en la escritura; en el habla se dice {tinha dito}.
+
+## estar + -ndo
+
+El gerundio, en {-ando}, {-endo}, {-indo}, muestra la acción en curso: {estava dormindo} «estaba durmiendo». Solo, enlaza dos acciones: {E ele, despertando, repreendeu o vento} «y él, despertando, reprendió al viento».
+
+## tenho falado
+
+{tenho} + participio se parece a «he hablado», pero en el portugués de hoy dice lo que se repite hasta ahora: {tenho orado} «vengo orando estos días». Un hecho único pide {falei}. En la Almeida el uso es más amplio: {eu vos tenho mandado} es «os he mandado».
+>
+v dissera=dizer: tinha dito | had said | había dicho
+v fizera=fazer: tinha feito | had done, had made | había hecho
+v acontecer: suceder | to happen | suceder
+v dormir: repousar em sono | to sleep | dormir
+v despertar: acordar | to wake up | despertar
+v guardar: conservar; cumprir | to keep | guardar
+v mandar: ordenar; enviar | to command; to send | mandar
+v lembrar: trazer à memória | to remember, to remind | recordar
+v chorar: derramar lágrimas | to weep | llorar
+v galo: ave que canta de manhã | rooster | gallo
+r Passado antes de outro passado: {tinha} + particípio, ou {-ra}. | Past before another past: {tinha} + participle, or {-ra}. | Pasado antes de otro pasado: {tinha} + participio, o {-ra}.
+r Depois de {ter}, o particípio não muda. | After {ter}, the participle does not change. | Tras {ter}, el participio no cambia.
+r {estar} + {-ndo}: ação em curso. | {estar} + {-ndo}: action in progress. | {estar} + {-ndo}: acción en curso.
+n Disseram: qual deles? | Disseram: which one? | Disseram: ¿cuál de ellos? :: No «eles», o perfeito e a forma de uma palavra são iguais: {disseram} pode ser «falaram» ou «tinham falado». O contexto decide. | In "they", the perfect and the one-word form are the same: {disseram} may be "they said" or "they had said". The context decides. | En «ellos», el perfecto y la forma de una palabra son iguales: {disseram} puede ser «dijeron» o «habían dicho». El contexto decide.
+x E lembrou-se Pedro das palavras de Jesus, que lhe dissera [MAT.26.75] :: Pedro recordou o que Jesus tinha dito a ele antes. | And Peter remembered the words of Jesus, who had said to him. | Y Pedro se acordó de las palabras de Jesús, que le había dicho.
+x a mulher, que sabia o que lhe tinha acontecido [MRK.5.33] :: Ela conhecia o que antes se passou com ela. | The woman, who knew what had happened to her. | La mujer, que sabía lo que le había sucedido.
+x ele, porém, estava dormindo [MAT.8.24] :: Mas ele dormia naquele momento. | But he was sleeping. | Pero él estaba durmiendo.
+t Quatro olhares sobre o passado | Four views of the past | Cuatro miradas sobre el pasado
+h Forma | Form | Forma || O que mostra | What it shows | Qué muestra
+- ele falou || fato completo | complete event | hecho completo
+- ele falava || costume ou cenário | habit or background | costumbre o escenario
+- ele tinha falado, falara || antes de outro passado | before another past | antes de otro pasado
+- ele estava falando || em curso naquele momento | in progress at that moment | en curso en ese momento
+? Em {Ele viu que a mãe saíra}, o que aconteceu primeiro? | In {Ele viu que a mãe saíra}, what happened first? | En {Ele viu que a mãe saíra}, ¿qué ocurrió primero? :: a mãe saiu | the mother left | la madre salió ;; ele viu | he saw | él vio ;; as duas coisas ao mesmo tempo | both at once | las dos cosas a la vez :: {saíra} é «tinha saído», anterior a {viu}. | {saíra} is "had left", earlier than {viu}. | {saíra} es «había salido», anterior a {viu}.
+_ Troque {dissera} por duas palavras: «ele tinha ___». | Replace {dissera} with two words: "ele tinha ___". | Cambia {dissera} por dos palabras: «ele tinha ___». :: dito :: É o particípio irregular do verbo. | It is the irregular participle of the verb. | Es el participio irregular del verbo. :: {dissera} e {tinha dito} dizem o mesmo; {dizer} faz {dito}. | {dissera} and {tinha dito} say the same; {dizer} makes {dito}. | {dissera} y {tinha dito} dicen lo mismo; {dizer} hace {dito}.
+? No português de hoje, {tenho lido o livro} diz: | In today's Portuguese, {tenho lido o livro} says: | En el portugués de hoy, {tenho lido o livro} dice: :: venho lendo, várias vezes até agora | I have been reading it, several times up to now | vengo leyéndolo, varias veces hasta ahora ;; li uma vez, ontem | I read it once, yesterday | lo leí una vez, ayer ;; vou ler amanhã | I will read it tomorrow | lo leeré mañana :: {tenho} + particípio marca repetição até o presente. | {tenho} + participle marks repetition up to the present. | {tenho} + participio marca repetición hasta el presente.
+& Ligue a forma de uma palavra à de duas. | Match the one-word form with the two-word form. | Une la forma de una palabra con la de dos. :: fizera = tinha feito ;; vira = tinha visto ;; viera = tinha vindo ;; mandara = tinha mandado :: As duas dizem «antes de outro passado». | Both say "before another past". | Las dos dicen «antes de otro pasado».
+
+# O futuro e a hipótese | The future and the hypothesis | El futuro y la hipótesis
+~ se ele vier, virei; se eu soubesse, diria
+@ modo
+% JHN.11.21, PSA.23.4, MAT.12.7, REV.1.8
+<pt
+Já vimos {se} com o futuro do subjuntivo. Falta a hipótese irreal, a do que não é ou não foi.
+
+## O imperfeito do subjuntivo
+
+Tira-se {-ram} do «eles» do perfeito e põe-se {-sse}: {falaram}, {falasse}; {souberam}, {soubesse}; {tiveram}, {tivesse}; {foram}, {fosse}. Com {nós} e {vós}: {falássemos}, {falásseis}.
+
+## Três tipos de hipótese
+
+Possível no futuro: {Se ele vier, falarei com ele}. Verbo em futuro do subjuntivo e futuro.
+
+Irreal agora: {Se eu soubesse, diria}. Verbo em {-sse} e condicional. Não sei, por isso não digo.
+
+Irreal no passado: {se tu estivesses aqui, meu irmão não teria morrido}. O segundo verbo é {teria} + particípio: o fato já aconteceu de outro modo.
+
+## ainda que
+
+Também pede subjuntivo: {Ainda que eu andasse pelo vale}, {não temeria}. Imagina-se o pior caso, e a resposta é o condicional.
+
+## haver de
+
+{há de vir} é «virá», com tom de certeza. {hei de cantar} é «cantarei com certeza».
+
+## como se
+
+Compara com algo irreal: {falava como se fosse rei}.
+>
+<en
+We have seen {se} with the future subjunctive. What remains is the unreal hypothesis, about what is not or was not so.
+
+## The imperfect subjunctive
+
+Take {-ram} off the "they" form of the perfect and add {-sse}: {falaram}, {falasse}; {souberam}, {soubesse}; {tiveram}, {tivesse}; {foram}, {fosse}. With {nós} and {vós}: {falássemos}, {falásseis}.
+
+## Three kinds of hypothesis
+
+Possible in the future: {Se ele vier, falarei com ele} "if he comes, I will speak with him". Future subjunctive and future.
+
+Unreal now: {Se eu soubesse, diria} "if I knew, I would say". Verb in {-sse} and conditional. I do not know, so I do not say.
+
+Unreal in the past: {se tu estivesses aqui, meu irmão não teria morrido} "if you had been here, my brother would not have died". The second verb is {teria} + participle: things already happened otherwise.
+
+## ainda que
+
+"Even if" also takes the subjunctive: {Ainda que eu andasse pelo vale} "even if I walked through the valley", {não temeria} "I would not fear". One imagines the worst case, and the answer is the conditional.
+
+## haver de
+
+{há de vir} is "is to come, shall come", with a tone of certainty. {hei de cantar} is "I shall surely sing".
+
+## como se
+
+It compares with something unreal: {falava como se fosse rei} "he spoke as if he were king".
+>
+<es
+Ya vimos {se} con el futuro de subjuntivo. Falta la hipótesis irreal, la de lo que no es o no fue.
+
+## El imperfecto de subjuntivo
+
+Se quita {-ram} al «ellos» del perfecto y se pone {-sse}: {falaram}, {falasse} «hablase, hablara»; {souberam}, {soubesse}; {tiveram}, {tivesse}; {foram}, {fosse}. Con {nós} y {vós}: {falássemos}, {falásseis}.
+
+## Tres tipos de hipótesis
+
+Posible en el futuro: {Se ele vier, falarei com ele} «si viene, hablaré con él». Futuro de subjuntivo y futuro.
+
+Irreal ahora: {Se eu soubesse, diria} «si supiera, lo diría». Verbo en {-sse} y condicional. No lo sé, y por eso no lo digo.
+
+Irreal en el pasado: {se tu estivesses aqui, meu irmão não teria morrido} «si hubieras estado aquí, mi hermano no habría muerto». El segundo verbo es {teria} + participio: las cosas ya ocurrieron de otro modo.
+
+## ainda que
+
+«Aunque» también pide subjuntivo: {Ainda que eu andasse pelo vale} «aunque anduviera por el valle», {não temeria} «no temería». Se imagina el peor caso, y la respuesta es el condicional.
+
+## haver de
+
+{há de vir} es «ha de venir, vendrá», con tono de certeza. {hei de cantar} es «cantaré con certeza».
+
+## como se
+
+Compara con algo irreal: {falava como se fosse rei} «hablaba como si fuera rey».
+>
+v soubesse=saber: tivesse conhecimento | knew (subjunctive) | supiera
+v fosse=ser: tivesse tal natureza | were (subjunctive) | fuera
+v andar: caminhar | to walk | andar
+v sombra: lugar sem luz direta | shadow | sombra
+v ainda que: mesmo que | even if, though | aunque
+v morrer: deixar de viver | to die | morir
+v condenar: declarar culpado | to condemn | condenar
+v inocente: sem culpa | innocent | inocente
+v como se: do modo que seria se | as if | como si
+v talvez: pode ser que | perhaps | tal vez
+r Futuro possível: {se} + futuro do subjuntivo + futuro. | Possible future: {se} + future subjunctive + future. | Futuro posible: {se} + futuro de subjuntivo + futuro.
+r Irreal agora: {se} + {-sse} + condicional. | Unreal now: {se} + {-sse} + conditional. | Irreal ahora: {se} + {-sse} + condicional.
+r Irreal no passado: {teria} + particípio na resposta. | Unreal in the past: {teria} + participle in the answer. | Irreal en el pasado: {teria} + participio en la respuesta.
+n Se tivesse estado | Se tivesse estado | Se tivesse estado :: Hoje a hipótese irreal no passado prefere {tivesse} + particípio também depois de {se}: {se tu tivesses estado aqui}. A Almeida diz {se tu estivesses aqui} com o mesmo sentido em João 11.21. | Today the unreal past hypothesis prefers {tivesse} + participle after {se} too: {se tu tivesses estado aqui}. The Almeida says {se tu estivesses aqui} with the same meaning in John 11:21. | Hoy la hipótesis irreal en el pasado prefiere {tivesse} + participio también tras {se}: {se tu tivesses estado aqui}. La Almeida dice {se tu estivesses aqui} con el mismo sentido en Juan 11.21.
+x se tu estivesses aqui, meu irmão não teria morrido [JHN.11.21] :: Tu não estavas, e por isso ele morreu. | If you had been here, my brother would not have died. | Si hubieras estado aquí, mi hermano no habría muerto.
+x Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum [PSA.23.4] :: Mesmo passando pelo vale escuro, eu não teria medo. | Even if I walked through the valley of the shadow of death, I would fear no evil. | Aunque anduviera por el valle de sombra de muerte, no temería mal alguno.
+x que é, e que era, e que há de vir [REV.1.8] :: Que existe, que existia e que virá. | Who is, and who was, and who is to come. | Que es, y que era, y que ha de venir.
+t As três hipóteses | The three hypotheses | Las tres hipótesis
+h Tipo | Type | Tipo || Depois de se | After se | Después de se || Resposta | Answer | Respuesta
+- possível no futuro | possible in the future | posible en el futuro || se ele vier || falarei
+- irreal agora | unreal now | irreal ahora || se eu soubesse || diria
+- irreal no passado | unreal in the past | irreal en el pasado || se eu tivesse sabido || teria dito
+? {Se eu fosse rei, daria pão a todos} diz que: | {Se eu fosse rei, daria pão a todos} says that: | {Se eu fosse rei, daria pão a todos} dice que: :: não sou rei | I am not a king | no soy rey ;; fui rei | I was a king | fui rey ;; serei rei amanhã | I will be king tomorrow | seré rey mañana :: {-sse} com condicional fala do que não é real agora. | {-sse} with the conditional speaks of what is not real now. | {-sse} con condicional habla de lo que no es real ahora.
+_ Complete: «Se ele ___ a verdade, falaria» (saber). | Fill in: "Se ele ___ a verdade, falaria" (saber: "if he knew the truth, he would speak"). | Completa: «Se ele ___ a verdade, falaria» (saber: «si supiera la verdad, hablaría»). :: soubesse :: Parta do «eles» do perfeito e ponha {-sse}. | Start from the "they" perfect and add {-sse}. | Parte del «ellos» del perfecto y pon {-sse}. :: {souberam} sem {-ram}, com {-sse}, dá {soubesse}. | {souberam} without {-ram}, with {-sse}, gives {soubesse}. | {souberam} sin {-ram}, con {-sse}, da {soubesse}.
+? Qual frase fala de algo ainda possível? | Which sentence speaks of something still possible? | ¿Qué frase habla de algo todavía posible? :: Se ele vier, ficaremos. ;; Se ele viesse, ficaríamos. ;; Se ele tivesse vindo, teríamos ficado. :: O futuro do subjuntivo deixa a porta aberta; as outras formas imaginam o que não se espera ou já não ocorreu. | The future subjunctive leaves the matter open; the other forms imagine what is not expected or did not happen. | El futuro de subjuntivo deja abierta la posibilidad; las otras formas imaginan lo que no se espera o no ocurrió.
+& Ligue o começo ao final. | Match the beginning with the end. | Une el comienzo con el final. :: Se tu vieres amanhã, = eu te verei ;; Se tu viesses hoje, = eu te veria ;; Se tu tivesses vindo ontem, = eu te teria visto :: Cada tipo de hipótese tem seu par de tempos. | Each kind of hypothesis has its pair of tenses. | Cada tipo de hipótesis tiene su par de tiempos.
+
+# Os verbos dar e poder | The verbs dar and poder | Los verbos dar y poder
+~ dou, dá, dê, dei; posso, pôde, puder
+@ verbo
+% JHN.10.11, JHN.15.5, MRK.6.37, PHP.4.13
+<pt
+Dois verbos curtos, irregulares e cheios de usos.
+
+## dar
+
+Presente: {dou}, {dás}, {dá}, {damos}, {dais}, {dão}. Perfeito: {dei}, {deste}, {deu}, {demos}, {destes}, {deram}. Subjuntivo: {dê}, {deem}. Ordem a {vós}: {dai}.
+
+## O acento distingue
+
+{dá} é verbo, {da} é {de} + {a}. {dê} é verbo, {de} é preposição.
+
+## O que se dá
+
+Quem recebe vem com {a} ou {lhe}: {deu pão aos pobres}, {deu-lhes pão}. Há expressões fixas: {dar fruto} «produzir», {dar graças} «agradecer», {dar à luz} «ter um filho».
+
+## poder
+
+{posso}, {podes}, {pode}, {podemos}, {podeis}, {podem}. Depois vem o infinitivo, sem preposição: {ninguém pode servir a dois senhores}. Diz capacidade ou permissão.
+
+## pode e pôde
+
+{pode} é presente. {pôde}, com som fechado, é passado: «conseguiu». O acento é obrigatório.
+
+## poder e puder
+
+{poder} é o infinitivo. {puder} é futuro do subjuntivo, tirado de {puderam}: {quando eu puder}. Como nome, {o poder} é a força.
+>
+<en
+Two short verbs, irregular and full of uses.
+
+## dar
+
+"To give". Present: {dou}, {dás}, {dá}, {damos}, {dais}, {dão}. Perfect: {dei}, {deste}, {deu}, {demos}, {destes}, {deram}. Subjunctive: {dê}, {deem}. Command to {vós}: {dai}.
+
+## The accent tells them apart
+
+{dá} "gives" is a verb, {da} "of the" is {de} + {a}. {dê} is a verb, {de} "of" is a preposition.
+
+## What is given
+
+The receiver comes with {a} or {lhe}: {deu pão aos pobres} "he gave bread to the poor", {deu-lhes pão} "he gave them bread". There are set phrases: {dar fruto} "bear fruit", {dar graças} "give thanks", {dar à luz} "give birth".
+
+## poder
+
+"Can, may". {posso}, {podes}, {pode}, {podemos}, {podeis}, {podem}. The infinitive follows with no preposition: {ninguém pode servir a dois senhores} "no one can serve two masters". It tells ability or permission.
+
+## pode and pôde
+
+{pode} is present, "can". {pôde}, with a closed sound, is past, "was able to". The accent is required.
+
+## poder and puder
+
+{poder} is the infinitive. {puder} is future subjunctive, taken from {puderam}: {quando eu puder} "when I can". As a noun, {o poder} is "power".
+>
+<es
+Dos verbos cortos, irregulares y llenos de usos.
+
+## dar
+
+Presente: {dou}, {dás}, {dá}, {damos}, {dais}, {dão}. Perfecto: {dei}, {deste}, {deu}, {demos}, {destes}, {deram}. Subjuntivo: {dê}, {deem}. Orden a {vós}: {dai} «dad».
+
+## El acento distingue
+
+{dá} «da» es verbo, {da} «de la» es {de} + {a}. {dê} «dé» es verbo, {de} es preposición.
+
+## Lo que se da
+
+Quien recibe va con {a} o {lhe}: {deu pão aos pobres} «dio pan a los pobres», {deu-lhes pão} «les dio pan». Hay expresiones fijas: {dar fruto}, {dar graças} «dar gracias», {dar à luz} «dar a luz».
+
+## poder
+
+{posso} «puedo», {podes}, {pode}, {podemos}, {podeis}, {podem}. Después va el infinitivo, sin preposición: {ninguém pode servir a dois senhores} «nadie puede servir a dos señores». Dice capacidad o permiso.
+
+## pode y pôde
+
+{pode} es presente, «puede». {pôde}, con sonido cerrado, es pasado, «pudo». El acento es obligatorio.
+
+## poder y puder
+
+{poder} es el infinitivo. {puder} es futuro de subjuntivo, sacado de {puderam}: {quando eu puder} «cuando pueda». Como nombre, {o poder} es «el poder», la fuerza.
+>
+v dar: entregar, oferecer | to give | dar
+v poder: ser capaz; ter permissão | can, to be able | poder
+v pôde=poder: conseguiu | was able to | pudo
+v puder=poder: for capaz (futuro) | can (future subjunctive) | pueda (en el futuro)
+v fruto: o que a planta produz; resultado | fruit | fruto
+v comer: tomar alimento | to eat | comer
+v servir: trabalhar para alguém | to serve | servir
+v senhor: dono; quem manda | master, lord | señor
+v pobre: quem tem pouco | poor | pobre
+v ouvidos=ouvido: órgãos que ouvem; atenção | ears | oídos
+r {dar} algo {a} alguém: {deu-lhe pão}. | {dar} something {a} someone: {deu-lhe pão}. | {dar} algo {a} alguien: {deu-lhe pão}.
+r {poder} + infinitivo, sem preposição. | {poder} + infinitive, with no preposition. | {poder} + infinitivo, sin preposición.
+r {pode} hoje, {pôde} ontem. | {pode} today, {pôde} yesterday. | {pode} hoy, {pôde} ayer.
+n Dar ouvidos | Dar ouvidos | Dar ouvidos :: {dar ouvidos a} é «prestar atenção, crer no que se ouve»: {não deis ouvidos à mentira}. {deis} é «vós» no subjuntivo, usado na proibição. | {dar ouvidos a} is "to listen to, pay heed": {não deis ouvidos à mentira} "do not listen to lies". {deis} is {vós} in the subjunctive, used to forbid. | {dar ouvidos a} es «prestar oídos, hacer caso»: {não deis ouvidos à mentira} «no prestéis oídos a la mentira». {deis} es {vós} en subjuntivo, usado en la prohibición.
+x o bom Pastor dá a sua vida pelas ovelhas [JHN.10.11] :: O bom pastor entrega a vida por seu rebanho. | The good shepherd gives his life for the sheep. | El buen pastor da su vida por las ovejas.
+x sem mim nada podereis fazer [JHN.15.5] :: Longe de mim não conseguireis fazer coisa alguma. | Without me you will be able to do nothing. | Sin mí nada podréis hacer.
+x Dai-lhes vós de comer. [MRK.6.37] :: Vocês mesmos, deem comida a eles. | You yourselves give them something to eat. | Dadles vosotros de comer.
+x Posso todas as coisas naquele que me fortalece. [PHP.4.13] :: Sou capaz de tudo por meio de quem me dá força. | I can do all things in him who strengthens me. | Todo lo puedo en aquel que me fortalece.
+t dar e poder com «ele» | dar and poder with "he" | dar y poder con «él»
+h Tempo | Tense | Tiempo || dar || poder
+- presente | present | presente || dá || pode
+- perfeito | perfect | perfecto || deu || pôde
+- imperfeito | imperfect | imperfecto || dava || podia
+- futuro | future | futuro || dará || poderá
+- presente do subjuntivo | present subjunctive | presente de subjuntivo || dê || possa
+- futuro do subjuntivo | future subjunctive | futuro de subjuntivo || der || puder
+- imperfeito do subjuntivo | imperfect subjunctive | imperfecto de subjuntivo || desse || pudesse
+? Qual frase fala do passado? | Which sentence speaks of the past? | ¿Qué frase habla del pasado? :: Ele pôde ver o rei. ;; Ele pode ver o rei. ;; Ele poderá ver o rei. :: {pôde}, com acento circunflexo, é o perfeito. | {pôde}, with a circumflex, is the perfect. | {pôde}, con acento circunflejo, es el perfecto.
+_ Complete: «Quando eu ___, irei» (poder). | Fill in: "Quando eu ___, irei" (poder: "when I can, I will go"). | Completa: «Quando eu ___, irei» (poder: «cuando pueda, iré»). :: puder :: Tempo futuro depois de {quando}. | A future time after {quando}. | Tiempo futuro tras {quando}. :: É o futuro do subjuntivo, tirado de {puderam}. | It is the future subjunctive, taken from {puderam}. | Es el futuro de subjuntivo, sacado de {puderam}.
+? Em {Que Deus te dê paz}, {dê} é: | In {Que Deus te dê paz}, {dê} is: | En {Que Deus te dê paz}, {dê} es: :: verbo no subjuntivo | a verb in the subjunctive | verbo en subjuntivo ;; preposição | a preposition | preposición ;; verbo no passado | a verb in the past | verbo en pasado :: O acento e o desejo com {que} mostram o verbo {dar}. | The accent and the wish with {que} show the verb {dar}. | El acento y el deseo con {que} muestran el verbo {dar}.
+& Ligue a expressão ao sentido. | Match the expression with its meaning. | Une la expresión con su sentido. :: dar à luz = ter um filho | to give birth | tener un hijo ;; dar graças = agradecer | to thank | agradecer ;; dar fruto = produzir | to be productive | producir ;; dar ouvidos = prestar atenção | to pay heed | hacer caso :: Com esses nomes, {dar} forma um sentido novo, que se aprende inteiro. | With these nouns {dar} forms a new meaning, learned as a whole. | Con esos nombres {dar} forma un sentido nuevo, que se aprende entero.
+
+# Ligar frases iguais: e, mas, ou, pois | Joining equal clauses: e, mas, ou, pois | Unir frases iguales: e, mas, ou, pois
+~ e, nem, mas, porém, ou, pois, portanto
+@ con
+% ROM.6.23, MRK.10.27, ROM.5.1, PSA.22.8
+<pt
+As conjunções coordenativas ligam duas frases que valem por si.
+
+## Somar
+
+{e} soma. A Bíblia começa muitas frases com {E}, para levar a história adiante: {E disse Deus}. {nem} soma negativas.
+
+## Opor
+
+{mas} abre a segunda frase: {morreu, mas vive}. {porém}, {contudo} e {todavia} dizem o mesmo em tom formal e têm lugar livre: {Jesus, porém, olhando para eles, disse}. Não confunda {mas} «porém» com {mais} «em maior quantidade».
+
+## Escolher
+
+{ou} dá uma opção. Repetido, mostra os dois lados: {ou vivamos ou morramos}.
+
+## Explicar e concluir
+
+{porque} e {porquanto} dão a razão. {portanto} e {logo} dão a conclusão: {Penso, logo existo}.
+
+## Os dois pois
+
+Antes do verbo, no começo da frase, {pois} explica, como {porque}: {livre-o, pois nele tem prazer}. Depois do verbo, entre vírgulas, {pois} conclui, como {portanto}: {Sendo, pois, justificados pela fé, temos paz com Deus}. {pois} não é «mas».
+>
+<en
+Coordinating conjunctions join two clauses that stand on their own.
+
+## Adding
+
+{e} "and" adds. The Bible starts many sentences with {E}, to carry the story on: {E disse Deus} "and God said". {nem} "nor" adds negatives.
+
+## Opposing
+
+{mas} "but" opens the second clause: {morreu, mas vive} "he died, but he lives". {porém}, {contudo} and {todavia} say the same in a formal tone and are free in their place: {Jesus, porém, olhando para eles, disse} "but Jesus, looking at them, said". Do not confuse {mas} "but" with {mais} "more".
+
+## Choosing
+
+{ou} "or" gives an option. Repeated, it shows both sides: {ou vivamos ou morramos} "whether we live or die".
+
+## Explaining and concluding
+
+{porque} and {porquanto} "because, for" give the reason. {portanto} and {logo} "therefore" give the conclusion: {Penso, logo existo} "I think, therefore I am".
+
+## The two kinds of pois
+
+Before the verb, at the start of the clause, {pois} explains, like {porque}: {livre-o, pois nele tem prazer} "let him rescue him, for he delights in him". After the verb, between commas, {pois} concludes, like {portanto}: {Sendo, pois, justificados pela fé, temos paz com Deus} "being therefore justified by faith, we have peace with God". {pois} is not "but".
+>
+<es
+Las conjunciones coordinantes unen dos frases que valen por sí mismas.
+
+## Sumar
+
+{e} «y» suma. No cambia ante «i». La Biblia empieza muchas frases con {E}, para llevar adelante la historia: {E disse Deus} «y dijo Dios». {nem} «ni» suma negativas.
+
+## Oponer
+
+{mas} abre la segunda frase: {morreu, mas vive} «murió, pero vive». Sirve también para «sino». {porém}, {contudo} y {todavia} dicen lo mismo en tono formal y tienen lugar libre: {Jesus, porém, olhando para eles, disse} «pero Jesús, mirándolos, dijo». {todavia} no es «todavía». No confundas {mas} «pero» con {mais} «más».
+
+## Elegir
+
+{ou} «o» da una opción. Repetido, muestra los dos lados: {ou vivamos ou morramos} «ya vivamos, ya muramos».
+
+## Explicar y concluir
+
+{porque} y {porquanto} dan la razón. {portanto} y {logo} «por tanto, luego» dan la conclusión: {Penso, logo existo} «pienso, luego existo».
+
+## Los dos pois
+
+Antes del verbo, al comienzo de la frase, {pois} explica, como {porque}: {livre-o, pois nele tem prazer} «líbrelo, pues en él se complace». Después del verbo, entre comas, {pois} concluye, como {portanto}: {Sendo, pois, justificados pela fé, temos paz com Deus} «justificados, pues, por la fe, tenemos paz con Dios». {pois} no es «pero».
+>
+v mas: porém | but | pero, sino
+v porém: mas | however, but | pero, sin embargo
+v todavia: mas, ainda assim | yet, nevertheless | sin embargo
+v ou: indica opção | or | o
+v pois: porque; portanto | for; therefore | pues
+v porque: pela razão de que | because | porque
+v portanto: por isso | therefore | por tanto
+v justificados=justificar: declarados justos | justified | justificados
+v salário: pagamento do trabalho | wages | salario
+v prazer: alegria, gosto | pleasure, delight | placer
+r {mas} abre a frase; {porém} pode vir depois da primeira palavra. | {mas} opens the clause; {porém} may come after the first word. | {mas} abre la frase; {porém} puede ir tras la primera palabra.
+r {pois} no começo da frase: «porque». | {pois} at the start of the clause: "for, because". | {pois} al comienzo de la frase: «porque».
+r {pois} depois do verbo, entre vírgulas: «portanto». | {pois} after the verb, between commas: "therefore". | {pois} tras el verbo, entre comas: «por tanto».
+n Logo | Logo | Logo :: {logo} tem dois usos. Como advérbio de tempo, é «em pouco tempo»: {ele virá logo}. Entre duas frases, é «portanto»: {creio, logo falo}. | {logo} has two uses. As an adverb of time it is "soon": {ele virá logo} "he will come soon". Between two clauses it is "therefore": {creio, logo falo} "I believe, therefore I speak". | {logo} tiene dos usos. Como adverbio de tiempo es «pronto»: {ele virá logo} «vendrá pronto». Entre dos frases es «luego, por tanto»: {creio, logo falo} «creo, luego hablo».
+x mas o dom gratuito de Deus é a vida eterna [ROM.6.23] :: Porém, o presente de Deus é viver para sempre. | But the free gift of God is eternal life. | Pero el don gratuito de Dios es la vida eterna.
+x Jesus, porém, olhando para eles, disse [MRK.10.27] :: Mas Jesus olhou para eles e falou. | But Jesus, looking at them, said. | Pero Jesús, mirándolos, dijo.
+x livre-o, pois nele tem prazer [PSA.22.8] :: Que o salve, porque gosta dele. | Let him rescue him, for he delights in him. | Líbrelo, pues en él se complace.
+x Sendo, pois, justificados pela fé, temos paz com Deus [ROM.5.1] :: Portanto, declarados justos pela fé, estamos em paz com Deus. | Being therefore justified by faith, we have peace with God. | Justificados, pues, por la fe, tenemos paz con Dios.
+t O que cada uma faz | What each one does | Lo que hace cada una
+h Função | Role | Función || Conjunções | Conjunctions | Conjunciones
+- somar | adding | sumar || e, nem
+- opor | opposing | oponer || mas, porém, contudo, todavia
+- escolher | choosing | elegir || ou
+- explicar | explaining | explicar || porque, porquanto, pois
+- concluir | concluding | concluir || portanto, logo; pois + vírgulas | portanto, logo; pois + commas | portanto, logo; pois + comas
+? Em {Orai, pois o dia está perto}, {pois} quer dizer: | In {Orai, pois o dia está perto}, {pois} means: | En {Orai, pois o dia está perto}, {pois} quiere decir: :: porque | because | porque ;; mas | but | pero ;; ou | or | o :: Está no começo da segunda frase e dá a razão da ordem. | It is at the start of the second clause and gives the reason for the command. | Está al comienzo de la segunda frase y da la razón de la orden.
+_ Ponha a palavra de oposição de três letras: «Ele caiu, ___ não morreu». | Add the three-letter word of opposition: "Ele caiu, ___ não morreu" ("he fell but did not die"). | Pon la palabra de oposición de tres letras: «Ele caiu, ___ não morreu» («cayó, pero no murió»). :: mas :: Não a confunda com a palavra de quantidade. | Do not confuse it with the word of quantity. | No la confundas con la palabra de cantidad. :: {mas} opõe duas frases; {mais} fala de quantidade. | {mas} opposes two clauses; {mais} speaks of quantity. | {mas} opone dos frases; {mais} habla de cantidad.
+? Em {Vinde, pois, e vede}, {pois} equivale a: | In {Vinde, pois, e vede}, {pois} is equivalent to: | En {Vinde, pois, e vede}, {pois} equivale a: :: portanto ;; todavia ;; porquanto :: Depois do verbo e entre vírgulas, {pois} conclui. | After the verb and between commas, {pois} concludes. | Tras el verbo y entre comas, {pois} concluye.
+& Ligue a conjunção à função. | Match the conjunction with its role. | Une la conjunción con su función. :: ou = escolher | choosing | elegir ;; porém = opor | opposing | oponer ;; porquanto = explicar | explaining | explicar ;; portanto = concluir | concluding | concluir :: Cada conjunção mostra a relação entre as duas frases. | Each conjunction shows the relation between the two clauses. | Cada conjunción muestra la relación entre las dos frases.
+
+# Ligar uma frase dentro de outra | Joining one clause inside another | Unir una frase dentro de otra
+~ que, porque, quando, embora, para que, antes que
+@ con
+% JHN.20.31, JHN.11.25, MAT.26.34, ACT.13.28
+<pt
+As conjunções subordinativas põem uma frase a serviço de outra. Muitas delas decidem o modo do verbo.
+
+## que
+
+Depois de {saber}, {dizer}, {ver} e {crer}, {que} apresenta um fato, no indicativo: {sei que ele vive}. Depois de {querer} e {pedir}, apresenta um desejo, no subjuntivo: {quero que ele viva}.
+
+## Causa
+
+{porque} pede indicativo. {como} no começo da frase também é causa: {Como era tarde, ficaram}.
+
+## Finalidade
+
+{para que} e {a fim de que} pedem subjuntivo: {para que creiais}.
+
+## Concessão
+
+{embora} e {ainda que} apresentam um obstáculo que não impede o resto. Pedem subjuntivo: {ainda que esteja morto, viverá}.
+
+## Tempo
+
+{quando} e {logo que} pedem indicativo no passado e futuro do subjuntivo no futuro: {quando veio}, {quando vier}. {antes que} pede subjuntivo: {antes que o galo cante}.
+
+## Consequência
+
+{tão} … {que} e {de tal maneira que} levam indicativo quando contam o resultado: {de tal maneira que deu}.
+>
+<en
+Subordinating conjunctions put one clause at the service of another. Many of them decide the mood of the verb.
+
+## que
+
+After {saber}, {dizer}, {ver} and {crer}, {que} "that" introduces a fact, in the indicative: {sei que ele vive} "I know that he lives". After {querer} and {pedir} it introduces a wish, in the subjunctive: {quero que ele viva} "I want him to live".
+
+## Cause
+
+{porque} "because" takes the indicative. {como} at the start of a sentence is also cause: {Como era tarde, ficaram} "as it was late, they stayed".
+
+## Purpose
+
+{para que} and {a fim de que} "so that" take the subjunctive: {para que creiais} "so that you may believe".
+
+## Concession
+
+{embora} and {ainda que} "although, even though" introduce an obstacle that does not stop the rest. They take the subjunctive: {ainda que esteja morto, viverá} "though he be dead, he will live".
+
+## Time
+
+{quando} "when" and {logo que} "as soon as" take the indicative in the past and the future subjunctive in the future: {quando veio} "when he came", {quando vier} "when he comes". {antes que} "before" takes the subjunctive: {antes que o galo cante} "before the rooster crows".
+
+## Result
+
+{tão} … {que} "so … that" and {de tal maneira que} "in such a way that" take the indicative when they tell the result: {de tal maneira que deu} "in such a way that he gave".
+>
+<es
+Las conjunciones subordinantes ponen una frase al servicio de otra. Muchas de ellas deciden el modo del verbo.
+
+## que
+
+Después de {saber}, {dizer}, {ver} y {crer}, {que} presenta un hecho, en indicativo: {sei que ele vive} «sé que él vive». Después de {querer} y {pedir}, presenta un deseo, en subjuntivo: {quero que ele viva} «quiero que él viva».
+
+## Causa
+
+{porque} pide indicativo. {como} al comienzo de la frase también es causa: {Como era tarde, ficaram} «como era tarde, se quedaron».
+
+## Finalidad
+
+{para que} y {a fim de que} piden subjuntivo: {para que creiais} «para que creáis».
+
+## Concesión
+
+{embora} y {ainda que} «aunque» presentan un obstáculo que no impide lo demás. Piden subjuntivo: {ainda que esteja morto, viverá} «aunque esté muerto, vivirá».
+
+## Tiempo
+
+{quando} y {logo que} «en cuanto» piden indicativo en el pasado y futuro de subjuntivo en el futuro: {quando veio} «cuando vino», {quando vier} «cuando venga». {antes que} pide subjuntivo: {antes que o galo cante} «antes que cante el gallo».
+
+## Consecuencia
+
+{tão} … {que} «tan … que» y {de tal maneira que} llevan indicativo cuando cuentan el resultado: {de tal maneira que deu} «de tal manera que dio».
+>
+v embora: ainda que | although | aunque
+v antes que: em tempo anterior a | before | antes que
+v logo que: assim que | as soon as | en cuanto
+v enquanto: durante o tempo em que | while | mientras
+v como: porque; do modo que | as; like | como
+v tão: em tal grau | so | tan
+v morto: sem vida | dead | muerto
+v viver: ter vida | to live | vivir
+v cantar: emitir som musical | to sing, to crow | cantar
+v fim: finalidade; término | purpose; end | fin
+r {para que}, {embora}, {ainda que}, {antes que}: subjuntivo. | {para que}, {embora}, {ainda que}, {antes que}: subjunctive. | {para que}, {embora}, {ainda que}, {antes que}: subjuntivo.
+r {porque}: indicativo. | {porque}: indicative. | {porque}: indicativo.
+r {quando}: indicativo no passado, futuro do subjuntivo no futuro. | {quando}: indicative in the past, future subjunctive in the future. | {quando}: indicativo en el pasado, futuro de subjuntivo en el futuro.
+n Embora sozinho | Embora on its own | Embora solo :: Depois de {ir} ou {mandar}, {embora} é advérbio e quer dizer «para longe daqui»: {ele foi embora} «partiu». Sem outra frase, não é conjunção. | After {ir} or {mandar}, {embora} is an adverb meaning "away": {ele foi embora} "he went away". Without a second clause it is not a conjunction. | Después de {ir} o {mandar}, {embora} es adverbio y expresa partida: {ele foi embora} «se fue». Sin otra frase, no es conjunción.
+x para que creiais que Jesus é o Cristo [JHN.20.31] :: Com o fim de que vocês creiam que Jesus é o Cristo. | So that you may believe that Jesus is the Christ. | Para que creáis que Jesús es el Cristo.
+x quem crê em mim, ainda que esteja morto, viverá [JHN.11.25] :: Mesmo morto, quem crê em mim terá vida. | Whoever believes in me, though he be dead, will live. | El que cree en mí, aunque esté muerto, vivirá.
+x antes que o galo cante, três vezes me negarás [MAT.26.34] :: Dirás três vezes que não me conheces, e só depois o galo cantará. | Before the rooster crows, you will deny me three times. | Antes que cante el gallo, me negarás tres veces.
+x embora não achassem alguma causa de morte [ACT.13.28] :: Apesar de não encontrarem motivo para a morte. | Although they found no cause for death. | Aunque no hallaron causa alguna de muerte.
+t A conjunção e o modo | The conjunction and the mood | La conjunción y el modo
+h Relação | Relation | Relación || Conjunção | Conjunction | Conjunción || Modo | Mood | Modo
+- causa | cause | causa || porque, como || indicativo | indicative | indicativo
+- finalidade | purpose | finalidad || para que || subjuntivo | subjunctive | subjuntivo
+- concessão | concession | concesión || embora, ainda que || subjuntivo | subjunctive | subjuntivo
+- tempo anterior | earlier time | tiempo anterior || antes que || subjuntivo | subjunctive | subjuntivo
+- resultado | result | resultado || tão … que || indicativo | indicative | indicativo
+? Qual frase está na norma? | Which sentence follows the standard? | ¿Qué frase sigue la norma? :: Embora seja tarde, fico. ;; Embora é tarde, fico. ;; Embora será tarde, fico. :: {embora} pede subjuntivo: {seja}. | {embora} takes the subjunctive: {seja}. | {embora} pide subjuntivo: {seja}.
+_ Complete: «Ele fala para que todos ___» (ouvir). | Fill in: "Ele fala para que todos ___" (ouvir: "so that all may hear"). | Completa: «Ele fala para que todos ___» (ouvir: «para que todos oigan»). :: ouçam ;; oiçam :: Parta de {ouço}. | Start from {ouço}. | Parte de {ouço}. :: {para que} pede subjuntivo, e {ouço} dá {ouça}, {ouçam}. | {para que} takes the subjunctive, and {ouço} gives {ouça}, {ouçam}. | {para que} pide subjuntivo, y {ouço} da {ouça}, {ouçam}.
+? Em {Como chovia, ficamos em casa}, {como} mostra: | In {Como chovia, ficamos em casa}, {como} shows: | En {Como chovia, ficamos em casa}, {como} muestra: :: causa | cause | causa ;; comparação | comparison | comparación ;; finalidade | purpose | finalidad :: No começo da frase, {como} pode valer «porque»: a chuva é a razão de ficar. | At the start of a sentence {como} can mean "because": the rain is the reason for staying. | Al comienzo de la frase, {como} puede valer «porque»: la lluvia es la razón de quedarse.
+& Ligue a conjunção à relação. | Match the conjunction with the relation. | Une la conjunción con la relación. :: porque = causa | cause | causa ;; a fim de que = finalidade | purpose | finalidad ;; embora = obstáculo que não impede | obstacle that does not stop | obstáculo que no impide ;; logo que = tempo | time | tiempo :: Conhecer a relação ajuda a escolher o modo do verbo. | Knowing the relation helps to choose the mood of the verb. | Conocer la relación ayuda a elegir el modo del verbo.
+
+# A ordem das palavras | Word order | El orden de las palabras
+~ Perto está o Senhor
+@ sint
+% GEN.1.1, JHN.14.6, PHP.4.5, MAT.6.11
+<pt
+A ordem mais comum é sujeito, verbo, objeto: {O pastor guia as ovelhas}. O final do verbo permite outras ordens, e a Bíblia as usa muito.
+
+## Verbo antes do sujeito
+
+É frequente com verbos de dizer e de aparecer: {Disse-lhe Jesus}, {veio um homem}, {subiam as ondas}. Na narrativa também: {criou Deus os céus}. Para achar o sujeito, pergunte quem faz e veja com quem o verbo combina.
+
+## Começar pelo que importa
+
+Lugar, tempo ou qualidade podem abrir a frase: {Perto está o Senhor}. O objeto também: {O pão nosso de cada dia dá-nos hoje}. O começo ganha relevo.
+
+## O final
+
+A informação nova costuma ficar no fim. {O livro está na mesa} responde a «onde está o livro?». {Na mesa está o livro} responde a «o que está na mesa?».
+
+## é que, foi quem
+
+Para destacar uma parte, a língua usa {ser}: {Foi Pedro quem falou} «Pedro, e não outro». Na pergunta, {é que} reforça: {Onde é que ele está?}.
+
+## A vírgula
+
+Não se põe vírgula entre o sujeito e o verbo, mesmo se o sujeito é longo.
+>
+<en
+The most common order is subject, verb, object: {O pastor guia as ovelhas} "the shepherd guides the sheep". The verb ending allows other orders, and the Bible uses them a lot.
+
+## Verb before subject
+
+It is frequent with verbs of saying and appearing: {Disse-lhe Jesus} "Jesus said to him", {veio um homem} "a man came", {subiam as ondas} "the waves were rising". In narrative too: {criou Deus os céus} "God created the heavens". To find the subject, ask who acts and see what the verb agrees with.
+
+## Starting with what matters
+
+Place, time or quality can open the sentence: {Perto está o Senhor} "near is the Lord". So can the object: {O pão nosso de cada dia dá-nos hoje} "our daily bread give us today". The beginning gains weight.
+
+## The end
+
+New information usually goes last. {O livro está na mesa} answers "where is the book?". {Na mesa está o livro} answers "what is on the table?".
+
+## é que, foi quem
+
+To highlight one part, the language uses {ser}: {Foi Pedro quem falou} "it was Peter who spoke". In a question, {é que} reinforces: {Onde é que ele está?} "where is he?".
+
+## The comma
+
+No comma goes between subject and verb, even if the subject is long.
+>
+<es
+El orden más común es sujeto, verbo, objeto: {O pastor guia as ovelhas} «el pastor guía las ovejas». El final del verbo permite otros órdenes, y la Biblia los usa mucho.
+
+## Verbo antes del sujeto
+
+Es frecuente con verbos de decir y de aparecer: {Disse-lhe Jesus} «le dijo Jesús», {veio um homem} «vino un hombre», {subiam as ondas} «subían las olas». En la narración también: {criou Deus os céus} «creó Dios los cielos». Para hallar el sujeto, pregunta quién actúa y mira con quién concuerda el verbo.
+
+## Empezar por lo que importa
+
+Lugar, tiempo o cualidad pueden abrir la frase: {Perto está o Senhor} «cerca está el Señor». El objeto también: {O pão nosso de cada dia dá-nos hoje} «el pan nuestro de cada día dánoslo hoy». El comienzo gana relieve.
+
+## El final
+
+La información nueva suele quedar al final. {O livro está na mesa} responde a «¿dónde está el libro?». {Na mesa está o livro} responde a «¿qué hay en la mesa?».
+
+## é que, foi quem
+
+Para destacar una parte, la lengua usa {ser}: {Foi Pedro quem falou} «fue Pedro quien habló». En la pregunta, {é que} refuerza: {Onde é que ele está?} «¿dónde está?».
+
+## La coma
+
+No se pone coma entre el sujeto y el verbo, aunque el sujeto sea largo.
+>
+v perto: a pequena distância | near | cerca
+v criar: fazer existir | to create | crear
+v terra: solo; mundo | earth, land | tierra
+v guiar: conduzir | to guide | guiar
+v onda: movimento da água | wave | ola
+v subir: ir para cima | to go up | subir
+v cair: ir ao chão | to fall | caer
+v responder: dar resposta | to answer | responder
+v perguntar: fazer pergunta | to ask (a question) | preguntar
+v ficar: permanecer; tornar-se | to stay; to become | quedarse
+r Ordem comum: sujeito, verbo, objeto. | Common order: subject, verb, object. | Orden común: sujeto, verbo, objeto.
+r O verbo combina com o sujeito, onde quer que ele esteja. | The verb agrees with the subject, wherever it stands. | El verbo concuerda con el sujeto, esté donde esté.
+r {Foi} … {quem} destaca uma pessoa. | {Foi} … {quem} highlights a person. | {Foi} … {quem} destaca a una persona.
+n O sujeito no fim | The subject at the end | El sujeto al final :: Com o sujeito no fim é fácil esquecer o plural. A norma pede {Vieram dois homens}, e não {Veio dois homens}, embora a segunda se ouça na fala. | With the subject at the end it is easy to forget the plural. The standard asks for {Vieram dois homens} "two men came", not {Veio dois homens}, though the second is heard in speech. | Con el sujeto al final es fácil olvidar el plural. La norma pide {Vieram dois homens} «vinieron dos hombres», y no {Veio dois homens}, aunque lo segundo se oiga en el habla.
+x No princípio, criou Deus os céus e a terra. [GEN.1.1] :: No começo, Deus fez o céu e a terra. | In the beginning God created the heavens and the earth. | En el principio creó Dios los cielos y la tierra.
+x Perto está o Senhor. [PHP.4.5] :: O Senhor está próximo. | The Lord is near. | Cerca está el Señor.
+x Disse-lhe Jesus: Eu sou o caminho [JHN.14.6] :: Jesus disse a ele que é o caminho. | Jesus said to him: I am the way. | Le dijo Jesús: Yo soy el camino.
+t A mesma ideia, outro destaque | The same idea, another emphasis | La misma idea, otro énfasis
+h Frase | Sentence | Frase || O que se destaca | What stands out | Qué se destaca
+- Deus criou a terra. || ordem comum | common order | orden común
+- No princípio, criou Deus a terra. || o tempo | the time | el tiempo
+- Foi Deus quem criou a terra. || quem agiu | who acted | quién actuó
+- Foi a terra que Deus criou. || o que foi criado | what was created | qué fue creado
+? Qual é o sujeito de {Chamou o rei os servos}? | What is the subject of {Chamou o rei os servos}? | ¿Cuál es el sujeto de {Chamou o rei os servos}? :: o rei ;; os servos ;; chamou :: {Chamou} está no singular e combina com {o rei}. | {Chamou} is singular and agrees with {o rei}. | {Chamou} está en singular y concuerda con {o rei}.
+_ Complete com {vir} no perfeito: «Ontem ___ três homens». | Fill in with {vir} in the perfect: "Ontem ___ três homens". | Completa con {vir} en perfecto: «Ontem ___ três homens». :: vieram :: O sujeito está no fim. | The subject is at the end. | El sujeto está al final. :: O verbo combina com {três homens}, mesmo antes dele. | The verb agrees with {três homens}, even when it comes first. | El verbo concuerda con {três homens}, aunque vaya antes.
+? Que frase destaca quem agiu? | Which sentence highlights who acted? | ¿Qué frase destaca quién actuó? :: Foi Maria quem viu Jesus. ;; Foi ontem que Maria viu Jesus. ;; Maria viu Jesus ontem. :: {Foi} põe em relevo o que vem logo depois: {Maria}. | {Foi} brings out what comes right after it: {Maria}. | {Foi} pone de relieve lo que viene enseguida: {Maria}.
+& Ligue a pergunta à resposta natural. | Match the question with the natural answer. | Une la pregunta con la respuesta natural. :: Onde está o rei? = O rei está no templo. ;; Quem chegou? = Chegou o pastor. ;; Quando veio o rei? = O rei veio ontem. :: A informação pedida costuma ficar no fim da resposta. | The information asked for usually stands at the end of the answer. | La información pedida suele quedar al final de la respuesta.
+
+# Verbos que pedem preposição | Verbs that need a preposition | Verbos que piden preposición
+~ crer em, obedecer a, lembrar-se de
+@ sint
+% ACT.5.29, JHN.14.1, MAT.26.75, MAT.21.3
+<pt
+Alguns verbos se ligam direto ao nome: {vejo a casa}. Outros pedem uma preposição fixa. Isso se chama regência, e convém aprender o verbo já com ela.
+
+## Com em
+
+{crer em}, {confiar em}, {pensar em}: {credes em Deus, crede também em mim}. Lembre as uniões: {nele}, {no Senhor}.
+
+## Com a
+
+{obedecer a}, {servir a} «trabalhar para»: {obedecer a Deus}. Com pronome, {lhe}: {até o vento e o mar lhe obedecem}. {perdoar} separa a ofensa e a pessoa: {perdoar a dívida}, {perdoar ao devedor}.
+
+## Com de
+
+{precisar de}, {gostar de}, {lembrar-se de}, {esquecer-se de}: {o Senhor precisa deles}. Sem {se}, {lembrar} e {esquecer} ficam diretos: {esqueci o livro}.
+
+## Com com
+
+{concordar com}, {falar com}, {sonhar com}.
+
+## amar a Deus
+
+{amar} é direto: {amo meu pai}. Mas com {Deus} a tradição põe {a}: {amar a Deus}.
+
+## No relativo
+
+A preposição vai antes de {que} ou {quem}: {o Deus em quem creio}, {o pão de que preciso}. A fala muitas vezes a deixa cair; a norma a conserva.
+>
+<en
+Some verbs link directly to the noun: {vejo a casa} "I see the house". Others need a fixed preposition. It is best to learn the verb together with it, as in English "wait for", "listen to".
+
+## With em
+
+{crer em} "believe in", {confiar em} "trust in", {pensar em} "think of": {credes em Deus, crede também em mim} "you believe in God, believe also in me". Remember the joined forms: {nele} "in him", {no Senhor} "in the Lord".
+
+## With a
+
+{obedecer a} "obey", {servir a} "serve": {obedecer a Deus}. With a pronoun, {lhe}: {até o vento e o mar lhe obedecem} "even the wind and the sea obey him". {perdoar} separates the offence and the person: {perdoar a dívida} "forgive the debt", {perdoar ao devedor} "forgive the debtor".
+
+## With de
+
+{precisar de} "need", {gostar de} "like", {lembrar-se de} "remember", {esquecer-se de} "forget": {o Senhor precisa deles} "the Lord needs them". Without {se}, {lembrar} and {esquecer} are direct: {esqueci o livro} "I forgot the book".
+
+## With com
+
+{concordar com} "agree with", {falar com} "speak with", {sonhar com} "dream of".
+
+## amar a Deus
+
+{amar} is direct: {amo meu pai} "I love my father". But with {Deus} tradition adds {a}: {amar a Deus} "to love God".
+
+## In the relative
+
+The preposition goes before {que} or {quem}: {o Deus em quem creio} "the God in whom I believe", {o pão de que preciso} "the bread I need". Speech often drops it; the standard keeps it.
+>
+<es
+Algunos verbos se unen directamente al nombre: {vejo a casa} «veo la casa». Otros piden una preposición fija. Eso se llama régimen, y conviene aprender el verbo ya con ella.
+
+## Con em
+
+{crer em} «creer en», {confiar em} «confiar en», {pensar em} «pensar en»: {credes em Deus, crede também em mim} «creéis en Dios, creed también en mí». Recuerda las uniones: {nele} «en él», {no Senhor} «en el Señor».
+
+## Con a
+
+{obedecer a}, {servir a}: {obedecer a Deus} «obedecer a Dios». Con pronombre, {lhe}: {até o vento e o mar lhe obedecem}. {perdoar} separa la ofensa y la persona: {perdoar a dívida} «perdonar la deuda», {perdoar ao devedor} «perdonar al deudor».
+
+## Con de
+
+{precisar de} «necesitar», {gostar de} «gustar», {lembrar-se de} «acordarse de», {esquecer-se de} «olvidarse de»: {o Senhor precisa deles} «el Señor los necesita». Sin {se}, {lembrar} y {esquecer} van directos: {esqueci o livro} «olvidé el libro».
+
+## Con com
+
+{concordar com} «estar de acuerdo con», {falar com} «hablar con», {sonhar com} «soñar con».
+
+## amar a Deus
+
+{amar} es directo, sin «a» aunque sea una persona: {amo meu pai} «amo a mi padre». Pero con {Deus} la tradición pone {a}: {amar a Deus}.
+
+## En el relativo
+
+La preposición va antes de {que} o {quem}: {o Deus em quem creio} «el Dios en quien creo», {o pão de que preciso} «el pan que necesito». El habla muchas veces la omite; la norma la conserva.
+>
+v obedecer: cumprir a ordem | to obey | obedecer
+v confiar: ter confiança | to trust | confiar
+v pensar: formar ideias | to think | pensar
+v precisar: ter necessidade | to need | necesitar
+v gostar: achar bom | to like | gustar
+v lembrar-se=lembrar: ter na memória | to remember | acordarse
+v esquecer: perder da memória | to forget | olvidar
+v concordar: ter a mesma opinião | to agree | estar de acuerdo
+v sonhar: ter sonhos | to dream | soñar
+v devedor: quem deve | debtor | deudor
+r {crer}, {confiar}, {pensar} + {em}. | {crer}, {confiar}, {pensar} + {em}. | {crer}, {confiar}, {pensar} + {em}.
+r {precisar}, {gostar}, {lembrar-se}, {esquecer-se} + {de}. | {precisar}, {gostar}, {lembrar-se}, {esquecer-se} + {de}. | {precisar}, {gostar}, {lembrar-se}, {esquecer-se} + {de}.
+r {obedecer} + {a}; com pronome, {lhe}. | {obedecer} + {a}; with a pronoun, {lhe}. | {obedecer} + {a}; con pronombre, {lhe}.
+n O verbo gostar | The verb gostar | El verbo gostar :: Quem sente é o sujeito, e o que agrada vem com {de}: {eu gosto de pão}, {gosto dele}. | The one who feels is the subject, as in English "I like", but {de} is added: {eu gosto de pão} "I like bread", {gosto dele} "I like him". | Quien siente es el sujeto, al revés que en «me gusta el pan»: {eu gosto de pão} «me gusta el pan», {gosto dele} «me gusta él».
+x Mais importa obedecer a Deus do que aos homens. [ACT.5.29] :: É mais importante cumprir a ordem de Deus que a dos homens. | It matters more to obey God than men. | Más importa obedecer a Dios que a los hombres.
+x credes em Deus, crede também em mim [JHN.14.1] :: Vocês têm fé em Deus; tenham fé em mim também. | You believe in God, believe also in me. | Creéis en Dios, creed también en mí.
+x E lembrou-se Pedro das palavras de Jesus [MAT.26.75] :: As palavras de Jesus voltaram à memória de Pedro. | And Peter remembered the words of Jesus. | Y Pedro se acordó de las palabras de Jesús.
+x o Senhor precisa deles [MAT.21.3] :: Eles são necessários ao Senhor. | The Lord needs them. | El Señor los necesita.
+t Verbo e preposição | Verb and preposition | Verbo y preposición
+h Verbo | Verb | Verbo || Preposição | Preposition | Preposición || Exemplo | Example | Ejemplo
+- crer || em || Creio em Deus.
+- confiar || em || Confio nele.
+- obedecer || a || Obedeço ao pai.
+- precisar || de || Preciso de pão.
+- lembrar-se || de || Lembrou-se da palavra.
+- concordar || com || Concordo contigo.
+? Qual frase está na norma? | Which sentence follows the standard? | ¿Qué frase sigue la norma? :: Confio nele. ;; Confio em ele. ;; Confio dele. :: {confiar} pede {em}, e {em} + {ele} se juntam. | {confiar} takes {em}, and {em} + {ele} join. | {confiar} pide {em}, y {em} + {ele} se unen.
+_ Complete com a preposição: «Nós precisamos ___ ti». | Fill in with the preposition: "Nós precisamos ___ ti" ("we need you"). | Completa con la preposición: «Nós precisamos ___ ti» («te necesitamos»). :: de :: É a mesma de {gostar}. | It is the same as for {gostar}. | Es la misma de {gostar}. :: {precisar} pede {de} antes do que falta. | {precisar} takes {de} before what is lacking. | {precisar} pide {de} ante lo que falta.
+? {o Deus em quem creio} leva {em} porque: | {o Deus em quem creio} has {em} because: | {o Deus em quem creio} lleva {em} porque: :: crer pede em | crer takes em | crer pide em ;; Deus pede em | Deus takes em | Deus pide em ;; quem é plural | quem is plural | quem es plural :: A preposição do verbo passa para antes do relativo. | The preposition of the verb moves in front of the relative. | La preposición del verbo pasa delante del relativo.
+& Ligue o verbo ao complemento. | Match the verb with its complement. | Une el verbo con su complemento. :: Eu creio = em ti ;; Eu me esqueci = da porta aberta ;; Eu concordo = com ele ;; Eu obedeço = à lei :: Cada verbo pede sua preposição: {em}, {de}, {com}, {a}. | Each verb takes its preposition: {em}, {de}, {com}, {a}. | Cada verbo pide su preposición: {em}, {de}, {com}, {a}.
+
+# Leitura: o Salmo 23 | Reading: Psalm 23 | Lectura: el Salmo 23
+~ O SENHOR é o meu pastor
+@ leit
+% PSA.23.1-6
+<pt
+O salmo tem seis versículos e muda de voz no meio. Veja como o verbo mostra isso.
+
+## Versículos 1 a 3: fala-se de Deus
+
+{O SENHOR é o meu pastor; nada me faltará}: um presente e um futuro. {Deitar-me faz} é ordem antiga para «faz-me deitar». {guia-me} e {Refrigera} são presente com sujeito «ele», o Senhor. {guia-me} poderia parecer ordem, mas aqui conta o que o pastor faz.
+
+## Versículo 4: fala-se com Deus
+
+{Ainda que eu andasse} é imperfeito do subjuntivo, e {não temeria} é condicional: um caso imaginado. A razão vem no presente: {porque tu estás comigo}. Agora Deus é {tu}. {a tua vara e o teu cajado me consolam}: dois sujeitos, verbo no plural.
+
+## Versículo 5
+
+{Preparas} e {unges} têm {-s}, a marca de {tu}. {perante mim} é «diante de mim». {transborda} tem como sujeito {o meu cálice}.
+
+## Versículo 6
+
+Volta o futuro: {me seguirão}, plural por causa de {a bondade e a misericórdia}, e {habitarei}, «eu». {por longos dias} é «por muito tempo».
+>
+<en
+The psalm has six verses and changes voice in the middle. See how the verb shows it.
+
+## Verses 1 to 3: speaking about God
+
+{O SENHOR é o meu pastor; nada me faltará} "the LORD is my shepherd; I shall lack nothing": a present and a future. {Deitar-me faz} is an old order for "makes me lie down". {guia-me} "guides me" and {Refrigera} "refreshes" are present with the subject "he", the Lord. {guia-me} could look like a command, but here it tells what the shepherd does.
+
+## Verse 4: speaking to God
+
+{Ainda que eu andasse} "even if I walked" is imperfect subjunctive, and {não temeria} "I would not fear" is conditional: an imagined case. The reason comes in the present: {porque tu estás comigo} "for you are with me". Now God is {tu}. {a tua vara e o teu cajado me consolam} "your rod and your staff comfort me": two subjects, plural verb.
+
+## Verse 5
+
+{Preparas} "you prepare" and {unges} "you anoint" have {-s}, the mark of {tu}. {perante mim} is "before me". {transborda} "overflows" has {o meu cálice} "my cup" as its subject.
+
+## Verse 6
+
+The future returns: {me seguirão} "will follow me", plural because of {a bondade e a misericórdia}, and {habitarei} "I will dwell". {por longos dias} is "for long days, for a long time".
+>
+<es
+El salmo tiene seis versículos y cambia de voz en medio. Mira cómo lo muestra el verbo.
+
+## Versículos 1 a 3: se habla de Dios
+
+{O SENHOR é o meu pastor; nada me faltará} «el SEÑOR es mi pastor; nada me faltará»: un presente y un futuro. {Deitar-me faz} es un orden antiguo para «me hace acostarme». {guia-me} «me guía» y {Refrigera} «refresca» son presente con sujeto «él», el Señor. {guia-me} podría parecer una orden, pero aquí cuenta lo que hace el pastor.
+
+## Versículo 4: se habla con Dios
+
+{Ainda que eu andasse} «aunque anduviera» es imperfecto de subjuntivo, y {não temeria} es condicional: un caso imaginado. La razón va en presente: {porque tu estás comigo}. Ahora Dios es {tu}. {a tua vara e o teu cajado me consolam} «tu vara y tu cayado me consuelan»: dos sujetos, verbo en plural.
+
+## Versículo 5
+
+{Preparas} y {unges} tienen {-s}, la marca de {tu}. {perante mim} es «delante de mí». {transborda} «rebosa» tiene como sujeto {o meu cálice} «mi copa».
+
+## Versículo 6
+
+Vuelve el futuro: {me seguirão} «me seguirán», plural por {a bondade e a misericórdia}, y {habitarei} «habitaré», «yo». {por longos dias} es «por mucho tiempo».
+>
+v deitar: pôr em posição de repouso | to lay down | acostar
+v alma: vida interior da pessoa | soul | alma
+v veredas=vereda: caminhos estreitos | paths | sendas
+v justiça: qualidade do que é justo | righteousness, justice | justicia
+v vara: bastão fino | rod | vara
+v cajado: bastão de pastor | staff | cayado
+v perante: diante de | before, in front of | ante, delante de
+v inimigos=inimigo: os que nos querem mal | enemies | enemigos
+v óleo: líquido para ungir | oil | aceite
+v cálice: copo com pé | cup | copa
+v transborda=transbordar: passa da borda | overflows | rebosa
+v habitar: morar | to dwell | habitar
+r {ele} nos versículos 1 a 3; {tu} nos versículos 4 e 5. | {ele} in verses 1 to 3; {tu} in verses 4 and 5. | {ele} en los versículos 1 a 3; {tu} en los versículos 4 y 5.
+r O {-s} de {Preparas} e {unges} marca {tu}. | The {-s} of {Preparas} and {unges} marks {tu}. | La {-s} de {Preparas} y {unges} marca {tu}.
+r Dois sujeitos ligados por {e} pedem verbo no plural. | Two subjects joined by {e} take a plural verb. | Dos sujetos unidos por {e} piden verbo en plural.
+n Certamente que | Certamente que | Certamente que :: No versículo 6, o {que} depois de {Certamente} só reforça a certeza. Sem ele, o sentido é o mesmo. | In verse 6, the {que} after {Certamente} "surely" only strengthens the certainty. Without it the meaning is the same. | En el versículo 6, el {que} tras {Certamente} «ciertamente» solo refuerza la certeza. Sin él, el sentido es el mismo.
+x Refrigera a minha alma [PSA.23.3] :: Ele me dá novo ânimo. | He refreshes my soul. | Refresca mi alma.
+x a tua vara e o teu cajado me consolam [PSA.23.4] :: Os teus dois bastões me dão conforto. | Your rod and your staff comfort me. | Tu vara y tu cayado me consuelan.
+x unges a minha cabeça com óleo, o meu cálice transborda [PSA.23.5] :: Derramas óleo na minha cabeça, e meu copo passa da borda. | You anoint my head with oil, my cup overflows. | Unges mi cabeza con aceite, mi copa rebosa.
+x habitarei na Casa do SENHOR por longos dias [PSA.23.6] :: Vou morar na casa do Senhor por muito tempo. | I will dwell in the house of the LORD for long days. | Habitaré en la casa del SEÑOR por largos días.
+t Os verbos do salmo | The verbs of the psalm | Los verbos del salmo
+h Versículo | Verse | Versículo || Forma | Form | Forma || Quem | Who | Quién || Tempo | Tense | Tiempo
+- 1 || faltará || nada || futuro | future | futuro
+- 2 || guia || ele, o Senhor | he, the Lord | él, el Señor || presente | present | presente
+- 4 || andasse || eu || imperfeito do subjuntivo | imperfect subjunctive | imperfecto de subjuntivo
+- 4 || temeria || eu || condicional | conditional | condicional
+- 5 || preparas || tu || presente | present | presente
+- 6 || seguirão || a bondade e a misericórdia || futuro | future | futuro
+? Em que versículo o salmista passa a falar com Deus? | In which verse does the psalmist start speaking to God? | ¿En qué versículo empieza el salmista a hablar con Dios? :: no 4 | in 4 | en el 4 ;; no 2 | in 2 | en el 2 ;; no 6 | in 6 | en el 6 :: No versículo 4 aparecem {tu}, {tua} e {teu}. | In verse 4 {tu}, {tua} and {teu} appear. | En el versículo 4 aparecen {tu}, {tua} y {teu}.
+_ Complete: «A paz e a alegria me ___» (seguir, futuro). | Fill in: "A paz e a alegria me ___" (seguir, future). | Completa: «A paz e a alegria me ___» (seguir, futuro). :: seguirão :: São dois sujeitos. | There are two subjects. | Son dos sujetos. :: Dois sujeitos pedem plural, como no versículo 6. | Two subjects take the plural, as in verse 6. | Dos sujetos piden plural, como en el versículo 6.
+? Por que {temeria} está no condicional? | Why is {temeria} in the conditional? | ¿Por qué {temeria} está en condicional? :: porque responde a um caso imaginado | because it answers an imagined case | porque responde a un caso imaginado ;; porque conta um fato passado | because it tells a past event | porque cuenta un hecho pasado ;; porque é uma ordem | because it is a command | porque es una orden :: {Ainda que eu andasse} imagina a situação, e {temeria} diz o que aconteceria. | {Ainda que eu andasse} imagines the situation, and {temeria} says what would happen. | {Ainda que eu andasse} imagina la situación, y {temeria} dice lo que ocurriría.
+& Ligue o verbo ao seu sujeito no salmo. | Match the verb with its subject in the psalm. | Une el verbo con su sujeto en el salmo. :: consolam = a tua vara e o teu cajado ;; transborda = o meu cálice ;; unges = tu ;; habitarei = eu :: O final do verbo e o plural mostram o sujeito de cada um. | The verb ending and the plural show the subject of each. | El final del verbo y el plural muestran el sujeto de cada uno.
+
+# Leitura: Marcos 4.35-41 | Reading: Mark 4:35-41 | Lectura: Marcos 4.35-41
+~ Cala-te, aquieta-te
+@ leit
+% MRK.4.35-41
+<pt
+A tempestade no mar reúne quase tudo o que estudamos.
+
+## A partida
+
+{sendo já tarde} é gerúndio: «como já era tarde». {Passemos} é o subjuntivo de «nós», um convite: «vamos passar». {o levaram consigo}: {o} é Jesus, e {consigo} é «com eles».
+
+## O perigo
+
+{levantou-se grande temporal}: o perfeito conta o fato, e o sujeito vem depois. {subiam as ondas} e {se enchia de água}: o imperfeito mostra o que ia acontecendo. {ele estava na popa dormindo}: ação em curso.
+
+## O pedido
+
+{despertaram-no}: depois de som nasal, {o} vira {no}. {não te importa que pereçamos?} «não te preocupa que a gente morra?»: {importa que} leva subjuntivo.
+
+## A ordem
+
+{repreendeu o vento e disse ao mar}: o primeiro verbo é direto, o segundo pede {a}. {Cala-te, aquieta-te} são ordens a {tu}. {houve grande bonança}: {haver} «existir», no singular.
+
+## A pergunta
+
+{Por que sois tão tímidos?} fala com {vós}. No fim, {até o vento e o mar lhe obedecem}: {até} mostra espanto, o verbo está no plural, e {lhe} é «a ele», porque {obedecer} pede {a}.
+>
+<en
+The storm at sea brings together almost everything we have studied.
+
+## The departure
+
+{sendo já tarde} is a gerund: "it being already late". {Passemos} is the subjunctive of "we", an invitation: "let us cross". {o levaram consigo} "they took him with them": {o} is Jesus, and {consigo} is "with them".
+
+## The danger
+
+{levantou-se grande temporal} "a great storm arose": the perfect tells the event, and the subject comes after. {subiam as ondas} "the waves were rising" and {se enchia de água} "was filling with water": the imperfect shows what was going on. {ele estava na popa dormindo} "he was in the stern sleeping": action in progress.
+
+## The plea
+
+{despertaram-no} "they woke him": after a nasal sound {o} becomes {no}. {não te importa que pereçamos?} "do you not care that we are perishing?": {importa que} takes the subjunctive.
+
+## The command
+
+{repreendeu o vento e disse ao mar} "he rebuked the wind and said to the sea": the first verb is direct, the second takes {a}. {Cala-te, aquieta-te} "be silent, be still" are commands to {tu}. {houve grande bonança} "there was a great calm": {haver} "there to be", in the singular.
+
+## The question
+
+{Por que sois tão tímidos?} "why are you so timid?" speaks to {vós}. At the end, {até o vento e o mar lhe obedecem} "even the wind and the sea obey him": {até} shows amazement, the verb is plural, and {lhe} is "to him", because {obedecer} takes {a}.
+>
+<es
+La tempestad en el mar reúne casi todo lo que estudiamos.
+
+## La partida
+
+{sendo já tarde} es gerundio: «siendo ya tarde». {Passemos} es el subjuntivo de «nosotros», una invitación: «pasemos». {o levaram consigo} «lo llevaron consigo»: {o} es Jesús, y {consigo} es «con ellos».
+
+## El peligro
+
+{levantou-se grande temporal} «se levantó un gran temporal»: el perfecto cuenta el hecho, y el sujeto va después. {subiam as ondas} «subían las olas» y {se enchia de água} «se llenaba de agua»: el imperfecto muestra lo que iba ocurriendo. {ele estava na popa dormindo} «él estaba en la popa durmiendo»: acción en curso.
+
+## La súplica
+
+{despertaram-no} «lo despertaron»: tras sonido nasal, {o} pasa a {no}. {não te importa que pereçamos?} «¿no te importa que perezcamos?»: {importa que} lleva subjuntivo.
+
+## La orden
+
+{repreendeu o vento e disse ao mar} «reprendió al viento y dijo al mar»: el primer verbo va directo, el segundo pide {a}. {Cala-te, aquieta-te} «calla, sosiégate» son órdenes a {tu}. {houve grande bonança} «hubo gran bonanza»: {haver} «existir», en singular.
+
+## La pregunta
+
+{Por que sois tão tímidos?} «¿por qué sois tan tímidos?» habla con {vós}. Al final, {até o vento e o mar lhe obedecem} «hasta el viento y el mar le obedecen»: {até} muestra asombro, el verbo está en plural, y {lhe} es «a él», porque {obedecer} pide {a}.
+>
+v temporal: tempestade forte | storm | temporal
+v popa: parte de trás do barco | stern | popa
+v almofada: objeto macio para a cabeça | cushion | almohada
+v mestre: quem ensina | teacher, master | maestro
+v repreender: advertir com firmeza | to rebuke | reprender
+v bonança: calma do mar | calm | bonanza
+v tímidos=tímido: medrosos | timid, fearful (plural) | tímidos
+v temor: medo, respeito profundo | fear, awe | temor
+v passar: ir de um lado a outro | to pass, to cross | pasar
+v barco: embarcação | boat | barco
+v importar: ter importância | to matter | importar
+r {Passemos}: o subjuntivo de «nós» convida. | {Passemos}: the subjunctive of "we" invites. | {Passemos}: el subjuntivo de «nosotros» invita.
+r Perfeito para os fatos: {levantou-se}; imperfeito para o cenário: {subiam}. | Perfect for events: {levantou-se}; imperfect for the setting: {subiam}. | Perfecto para los hechos: {levantou-se}; imperfecto para el escenario: {subiam}.
+r Depois de som nasal, {o} vira {no}: {despertaram-no}. | After a nasal sound, {o} becomes {no}: {despertaram-no}. | Tras sonido nasal, {o} pasa a {no}: {despertaram-no}.
+n Tímidos e temor | Tímidos and temor | Tímidos y temor :: Jesus pergunta por que são {tímidos}, «medrosos». No versículo seguinte eles sentem {um grande temor}, que aqui é medo com respeito diante dele. | Jesus asks why they are {tímidos} "fearful". In the next verse they feel {um grande temor} "a great fear", which here is awe before him. | Jesús pregunta por qué son {tímidos}, «miedosos». En el versículo siguiente sienten {um grande temor} «un gran temor», que aquí es miedo con respeto ante él.
+x Passemos para a outra margem. [MRK.4.35] :: Vamos para o outro lado do mar. | Let us cross to the other side. | Pasemos a la otra orilla.
+x Mestre, não te importa que pereçamos? [MRK.4.38] :: Mestre, não te preocupa a nossa morte? | Teacher, do you not care that we are perishing? | Maestro, ¿no te importa que perezcamos?
+x E o vento se aquietou, e houve grande bonança. [MRK.4.39] :: O vento parou, e o mar ficou muito calmo. | And the wind grew still, and there was a great calm. | Y el viento se calmó, y hubo gran bonanza.
+x quem é este que até o vento e o mar lhe obedecem? [MRK.4.41] :: Que homem é esse, se o próprio mar cumpre sua ordem? | Who is this, that even the wind and the sea obey him? | ¿Quién es este, que hasta el viento y el mar le obedecen?
+t As formas do trecho | The forms of the passage | Las formas del pasaje
+h Versículo | Verse | Versículo || Forma | Form | Forma || O que é | What it is | Qué es
+- 35 || Passemos || convite a «nós» | invitation to "us" | invitación a «nosotros»
+- 37 || subiam || imperfeito, cenário | imperfect, setting | imperfecto, escenario
+- 38 || dormindo || gerúndio, em curso | gerund, in progress | gerundio, en curso
+- 38 || pereçamos || subjuntivo, «nós» | subjunctive, "we" | subjuntivo, «nosotros»
+- 39 || Cala-te || ordem a tu | command to tu | orden a tu
+- 40 || sois || presente, vós | present, vós | presente, vós
+? A quem Jesus diz {Cala-te}? | To whom does Jesus say {Cala-te}? | ¿A quién dice Jesús {Cala-te}? :: ao mar | to the sea | al mar ;; aos discípulos | to the disciples | a los discípulos ;; à multidão | to the crowd | a la multitud :: O versículo diz {disse ao mar}, e {te} é singular. | The verse says {disse ao mar}, and {te} is singular. | El versículo dice {disse ao mar}, y {te} es singular.
+_ Junte o pronome {o}: «despertaram» + {o} dá «despertaram-___». | Attach the pronoun {o}: "despertaram" + {o} gives "despertaram-___". | Une el pronombre {o}: «despertaram» + {o} da «despertaram-___». :: no :: O verbo termina em som nasal. | The verb ends in a nasal sound. | El verbo termina en sonido nasal. :: Depois de {-m}, {o} vira {no}. | After {-m}, {o} becomes {no}. | Tras {-m}, {o} pasa a {no}.
+? Por que o texto diz {subiam as ondas}, e não {subiram}? | Why does the text say {subiam as ondas} and not {subiram}? | ¿Por qué el texto dice {subiam as ondas} y no {subiram}? :: para mostrar a ação em andamento | to show the action going on | para mostrar la acción en marcha ;; para falar do futuro | to speak of the future | para hablar del futuro ;; para dar uma ordem | to give a command | para dar una orden :: O imperfeito põe o leitor dentro da cena, enquanto as ondas sobem. | The imperfect puts the reader inside the scene, while the waves are rising. | El imperfecto pone al lector dentro de la escena, mientras suben las olas.
+& Ligue a fala a quem fala. | Match the words with the speaker or speakers. | Une las palabras con quien las dice. :: Não te importa que pereçamos? = os discípulos, no perigo | the disciples, in danger | los discípulos, en el peligro ;; Ainda não tendes fé? = Jesus, depois da bonança | Jesus, after the calm | Jesús, después de la bonanza ;; Quem é este? = os discípulos, uns aos outros | the disciples, to one another | los discípulos, unos a otros :: {tendes} fala com {vós}, os discípulos; {pereçamos} fala de «nós», quem está no barco. | {tendes} speaks to {vós}, the disciples; {pereçamos} speaks of "us", those in the boat. | {tendes} habla con {vós}, los discípulos; {pereçamos} habla de «nosotros», los que están en el barco.

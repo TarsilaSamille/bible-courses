@@ -1,0 +1,1162 @@
+# A voz passiva | The passive voice | La voz pasiva
+~ foi dada, serão consolados, abre-se a porta
+@ sint
+% JHN.1.17, MAT.5.4, MAT.4.4, MAT.7.8
+<pt
+Na voz ativa, o sujeito age: {Deus fez a terra}. Na passiva, o sujeito recebe a ação: {a terra foi feita por Deus}.
+
+## ser + particípio
+
+O tempo fica em {ser}: {é dada}, {foi dada}, {será dada}. O particípio combina com o sujeito: {a lei foi dada}, {os céus foram feitos}. Quem age vem com {por}: {por Moisés}, {pelo profeta}.
+
+## Como se forma o particípio
+
+{-ar} faz {-ado}: {amado}. {-er} e {-ir} fazem {-ido}: {recebido}, {partido}. Vários são irregulares: {feito}, {dito}, {escrito}, {visto}, {aberto}, {posto}.
+
+## foi aberta, está aberta
+
+{ser} conta a ação: {a porta foi aberta}. {estar} mostra o resultado: {a porta está aberta}. Por isso a Bíblia diz {Está escrito}: o texto está ali, pronto.
+
+## A passiva com se
+
+Sem dizer quem age, usa-se {se}: {abre-se a porta} «a porta é aberta». Na norma escrita, o verbo combina com a coisa: {vendem-se casas} «casas são vendidas». Na fala do Brasil ouve-se muito {vende-se casas}.
+>
+<en
+In the active voice the subject acts: {Deus fez a terra} "God made the earth". In the passive, the subject receives the action: {a terra foi feita por Deus} "the earth was made by God".
+
+## ser + participle
+
+The tense stays in {ser}: {é dada} "is given", {foi dada} "was given", {será dada} "will be given". The participle agrees with the subject: {a lei foi dada} "the law was given", {os céus foram feitos} "the heavens were made". The one who acts comes with {por} "by": {por Moisés}, {pelo profeta}.
+
+## How to form the participle
+
+{-ar} makes {-ado}: {amado} "loved". {-er} and {-ir} make {-ido}: {recebido}, {partido}. Several are irregular: {feito} "made", {dito} "said", {escrito} "written", {visto} "seen", {aberto} "opened", {posto} "put".
+
+## foi aberta, está aberta
+
+{ser} tells the action: {a porta foi aberta} "the door was opened". {estar} shows the result: {a porta está aberta} "the door is open". That is why the Bible says {Está escrito} "it is written": the text is there, complete.
+
+## The passive with se
+
+Without saying who acts, use {se}: {abre-se a porta} "the door is opened". In the written standard the verb agrees with the thing: {vendem-se casas} "houses are sold". In Brazilian speech {vende-se casas} is often heard.
+>
+<es
+En la voz activa el sujeto actúa: {Deus fez a terra} «Dios hizo la tierra». En la pasiva, el sujeto recibe la acción: {a terra foi feita por Deus} «la tierra fue hecha por Dios».
+
+## ser + participio
+
+El tiempo queda en {ser}: {é dada} «es dada», {foi dada} «fue dada», {será dada} «será dada». El participio concuerda con el sujeto: {a lei foi dada}, {os céus foram feitos}. Quien actúa va con {por}: {por Moisés}, {pelo profeta}.
+
+## Cómo se forma el participio
+
+{-ar} hace {-ado}: {amado}. {-er} e {-ir} hacen {-ido}: {recebido}, {partido}. Varios son irregulares: {feito} «hecho», {dito} «dicho», {escrito}, {visto}, {aberto} «abierto», {posto} «puesto».
+
+## foi aberta, está aberta
+
+{ser} cuenta la acción: {a porta foi aberta} «la puerta fue abierta». {estar} muestra el resultado: {a porta está aberta} «la puerta está abierta». Por eso la Biblia dice {Está escrito}: el texto está ahí, completo.
+
+## La pasiva con se
+
+Sin decir quién actúa, se usa {se}: {abre-se a porta} «se abre la puerta». En la norma escrita el verbo concuerda con la cosa: {vendem-se casas} «se venden casas». En el habla de Brasil se oye mucho {vende-se casas}.
+>
+v lei: norma, mandamento | law | ley
+v dada=dar: entregue | given (feminine) | dada
+v escrito=escrever: posto em letras | written | escrito
+v dito=dizer: falado | said | dicho
+v aberta=abrir: não fechada | open, opened (feminine) | abierta
+v consolados=consolar: confortados | comforted (plural) | consolados
+v achado=achar: encontrado | found | hallado
+v profeta: quem fala em nome de Deus | prophet | profeta
+v vender: dar em troca de dinheiro | to sell | vender
+v servo: quem serve | servant | siervo
+r {ser} leva o tempo; o particípio combina com o sujeito. | {ser} carries the tense; the participle agrees with the subject. | {ser} lleva el tiempo; el participio concuerda con el sujeto.
+r Quem age vem com {por}. | The one who acts comes with {por}. | Quien actúa va con {por}.
+r {foi aberta} é ação; {está aberta} é resultado. | {foi aberta} is an action; {está aberta} is a result. | {foi aberta} es acción; {está aberta} es resultado.
+n Dois particípios | Two participles | Dos participios :: Alguns verbos têm dois particípios. Com {ser} costuma ir o curto: {foi entregue}, {foi aceito}. Com {ter}, a norma prefere o longo: {tinha entregado}. | Some verbs have two participles. With {ser} the short one is usual: {foi entregue} "was handed over", {foi aceito} "was accepted". With {ter} the standard prefers the long one: {tinha entregado} "had handed over". | Algunos verbos tienen dos participios. Con {ser} suele ir el corto: {foi entregue} «fue entregado», {foi aceito} «fue aceptado». Con {ter}, la norma prefiere el largo: {tinha entregado} «había entregado».
+x a lei foi dada por Moisés [JHN.1.17] :: Moisés deu a lei. | The law was given through Moses. | La ley fue dada por Moisés.
+x eles serão consolados [MAT.5.4] :: Eles receberão consolo. | They will be comforted. | Ellos serán consolados.
+x Está escrito: Nem só de pão viverá o homem [MAT.4.4] :: O texto diz: o homem não viverá apenas de pão. | It is written: Man shall not live by bread alone. | Está escrito: No solo de pan vivirá el hombre.
+x ao que bate, se abre [MAT.7.8] :: Para quem bate, a porta é aberta. | To the one who knocks, it is opened. | Al que llama, se le abre.
+t Da ativa à passiva | From active to passive | De la activa a la pasiva
+h Tempo | Tense | Tiempo || Ativa | Active | Activa || Passiva | Passive | Pasiva
+- presente | present | presente || Deus dá a paz || a paz é dada por Deus
+- perfeito | perfect | perfecto || Moisés deu a lei || a lei foi dada por Moisés
+- imperfeito | imperfect | imperfecto || o servo abria as portas || as portas eram abertas pelo servo
+- futuro | future | futuro || Deus consolará os tristes || os tristes serão consolados por Deus
+? Qual é a passiva de {O rei escreveu as cartas}? | What is the passive of {O rei escreveu as cartas}? | ¿Cuál es la pasiva de {O rei escreveu as cartas}? :: As cartas foram escritas pelo rei. ;; As cartas foram escrito pelo rei. ;; As cartas são escritas pelo rei. :: O perfeito passa para {ser}, e {escritas} combina com {cartas}. | The perfect moves to {ser}, and {escritas} agrees with {cartas}. | El perfecto pasa a {ser}, y {escritas} concuerda con {cartas}.
+_ Complete: «A porta foi ___ pelo servo» (abrir, particípio). | Fill in: "A porta foi ___ pelo servo" (abrir, participle). | Completa: «A porta foi ___ pelo servo» (abrir, participio). :: aberta :: É irregular e feminino. | It is irregular and feminine. | Es irregular y femenino. :: {abrir} faz {aberto}, e o feminino combina com {a porta}. | {abrir} makes {aberto}, and the feminine agrees with {a porta}. | {abrir} hace {aberto}, y el femenino concuerda con {a porta}.
+? O que {a mesa está posta} mostra? | What does {a mesa está posta} show? | ¿Qué muestra {a mesa está posta}? :: o resultado, a mesa pronta | the result, the table ready | el resultado, la mesa lista ;; quem arrumou a mesa | who set the table | quién puso la mesa ;; uma ação futura | a future action | una acción futura :: {estar} + particípio mostra o estado que ficou depois da ação. | {estar} + participle shows the state left after the action. | {estar} + participio muestra el estado que quedó tras la acción.
+& Ligue o verbo ao seu particípio. | Match the verb with its participle. | Une el verbo con su participio. :: dizer = dito ;; ver = visto ;; pôr = posto ;; crer = crido :: Os três primeiros são irregulares; {crido} segue a regra de {-er}. | The first three are irregular; {crido} follows the {-er} rule. | Los tres primeros son irregulares; {crido} sigue la regla de {-er}.
+
+# Por, para e a crase | Por, para and the crase | Por, para y la crasis
+~ por amor, para o bem, à luz
+@ con
+% JHN.14.6, PSA.23.2-3, GEN.1.5, MAT.6.13
+<pt
+Preposições são palavras curtas que ligam. Três delas pedem atenção.
+
+## por
+
+Diz a causa, o meio, quem age e o lugar por onde se passa: {por amor do seu nome}, {foi feito por ele}, {pelo vale}. {senão por mim} é «a não ser através de mim».
+
+## para
+
+Diz o destino, a finalidade e a quem algo se destina: {para a outra margem}, {para testemunho}, {pão para os pobres}. Antes de verbo no infinitivo, é «com o fim de»: {saiu para semear}.
+
+## a + a dá à
+
+A preposição {a} «para, em direção a» se funde com o artigo {a}. Essa fusão chama-se crase e se marca com acento grave: {à luz}, {às trevas}. Também com {aquele}: {àquele}.
+
+## A prova do masculino
+
+Troque a palavra feminina por uma masculina. Se aparece {ao}, escreve-se {à}: {foi ao templo}, logo {foi à casa do rei}.
+
+## Onde não há crase
+
+Sem artigo feminino não há crase: antes de masculino, {a pé}; antes de verbo, {a falar}; antes do artigo {uma}. Em {a águas tranquilas}, o {a} está no singular e o nome no plural: é só preposição.
+>
+<en
+Prepositions are short linking words. Three of them need care.
+
+## por
+
+It gives the cause, the means, the one who acts and the place passed through: {por amor do seu nome} "for his name's sake", {foi feito por ele} "was made by him", {pelo vale} "through the valley". {senão por mim} is "except through me".
+
+## para
+
+It gives the destination, the purpose and the one something is meant for: {para a outra margem} "to the other side", {para testemunho} "for a witness", {pão para os pobres} "bread for the poor". Before an infinitive it is "in order to": {saiu para semear} "he went out to sow".
+
+## a + a gives à
+
+The preposition {a} "to" fuses with the article {a} "the". This fusion is called crase and is marked with a grave accent: {à luz} "to the light", {às trevas} "to the darkness". Also with {aquele} "that": {àquele}.
+
+## The masculine test
+
+Replace the feminine word with a masculine one. If {ao} appears, write {à}: {foi ao templo} "he went to the temple", so {foi à casa do rei} "he went to the king's house".
+
+## Where there is no crase
+
+Without a feminine article there is no crase: before a masculine, {a pé} "on foot"; before a verb, {a falar}; before the article {uma}. In {a águas tranquilas} "to still waters", {a} is singular and the noun is plural: it is only the preposition.
+>
+<es
+Las preposiciones son palabras cortas que enlazan. Tres de ellas piden atención.
+
+## por
+
+Dice la causa, el medio, quien actúa y el lugar por donde se pasa: {por amor do seu nome} «por amor de su nombre», {foi feito por ele} «fue hecho por él», {pelo vale} «por el valle». {senão por mim} es «sino por mí».
+
+## para
+
+Dice el destino, la finalidad y a quién se destina algo: {para a outra margem} «a la otra orilla», {para testemunho} «para testimonio», {pão para os pobres} «pan para los pobres». Ante infinitivo es «con el fin de»: {saiu para semear} «salió a sembrar».
+
+## a + a da à
+
+La preposición {a} se funde con el artículo {a} «la». Esa fusión se llama crasis y se marca con acento grave: {à luz} «a la luz», {às trevas} «a las tinieblas». También con {aquele} «aquel»: {àquele}. El español escribe las dos palabras: «a la».
+
+## La prueba del masculino
+
+Cambia la palabra femenina por una masculina. Si aparece {ao} «al», se escribe {à}: {foi ao templo} «fue al templo», luego {foi à casa do rei} «fue a la casa del rey».
+
+## Dónde no hay crasis
+
+Sin artículo femenino no hay crasis: ante masculino, {a pé} «a pie»; ante verbo, {a falar}; ante el artículo {uma}. En {a águas tranquilas} «a aguas tranquilas», {a} está en singular y el nombre en plural: es solo preposición.
+>
+v por: por causa de; através de | by, through, for | por
+v para: com destino a; a fim de | to, for, in order to | para
+v à: a + a | to the (feminine) | a la
+v margem: beira | side, shore | orilla
+v vale: terra baixa entre montes | valley | valle
+v testemunho: declaração de quem viu | witness, testimony | testimonio
+v tentação: provação; convite ao mal | temptation | tentación
+v senão: a não ser | except | sino
+v tranquilas=tranquilo: calmas | still, calm (feminine plural) | tranquilas
+v noite: tempo sem sol | night | noche
+r {por}: causa, meio, agente, passagem. {para}: destino e finalidade. | {por}: cause, means, agent, passage. {para}: destination and purpose. | {por}: causa, medio, agente, paso. {para}: destino y finalidad.
+r {a} + {a} dá {à}; {a} + {as} dá {às}. | {a} + {a} gives {à}; {a} + {as} gives {às}. | {a} + {a} da {à}; {a} + {as} da {às}.
+r Se com um masculino se diz {ao}, com o feminino se escreve {à}. | If a masculine noun takes {ao}, the feminine takes {à}. | Si con un masculino se dice {ao}, con el femenino se escribe {à}.
+n Antes do possessivo | Before a possessive | Ante el posesivo :: Antes de {minha}, {tua}, {sua} no singular, o artigo é livre no Brasil, e a crase também: {à sua casa} e {a sua casa} estão certos para «em direção a». | Before singular {minha}, {tua}, {sua} the article is optional in Brazil, and so is the crase: {à sua casa} and {a sua casa} are both right for "to his house". | Ante {minha}, {tua}, {sua} en singular, el artículo es libre en Brasil, y la crasis también: {à sua casa} y {a sua casa} son correctos para «a su casa».
+x Ninguém vem ao Pai senão por mim. [JHN.14.6] :: Só se chega ao Pai através de mim. | No one comes to the Father except through me. | Nadie viene al Padre sino por mí.
+x E Deus chamou à luz Dia [GEN.1.5] :: Deus deu à claridade o nome de Dia. | And God called the light Day. | Y Dios llamó a la luz Día.
+x não nos induzas à tentação [MAT.6.13] :: Não nos leves para a provação. | Do not lead us into temptation. | No nos lleves a la tentación.
+x guia-me pelas veredas da justiça por amor do seu nome [PSA.23.3] :: Conduz-me por caminhos retos, por causa do seu nome. | He leads me along the paths of righteousness for his name's sake. | Me guía por sendas de justicia por amor de su nombre.
+t Com crase e sem crase | With and without crase | Con crasis y sin crasis
+h Frase | Phrase | Frase || Por quê | Why | Por qué
+- voltou à terra || a + artigo a | a + article a | a + artículo a
+- às três horas || a + artigo as | a + article as | a + artículo as
+- voltou ao mar || masculino: ao | masculine: ao | masculino: ao
+- começou a orar || verbo não leva artigo aqui | no article before this verb | sin artículo ante este verbo
+- foi a uma casa || uma já ocupa o lugar do artigo | uma already fills the article's place | uma ya ocupa el lugar del artículo
+? Qual frase está escrita certo? | Which sentence is written correctly? | ¿Qué frase está bien escrita? :: Ele voltou à cidade. ;; Ele veio à pé. ;; Ele começou à falar. :: Com masculino seria {ao campo}, logo {à cidade}. {pé} é masculino e {falar} é verbo. | With a masculine noun it would be {ao campo}, so {à cidade}. {pé} is masculine and {falar} is a verb. | Con masculino sería {ao campo}, luego {à cidade}. {pé} es masculino y {falar} es verbo.
+_ Junte a preposição {a} ao artigo: «Ele deu água ___ ovelhas». | Join the preposition {a} to the article: "Ele deu água ___ ovelhas" ("he gave water to the sheep"). | Une la preposición {a} al artículo: «Ele deu água ___ ovelhas» («dio agua a las ovejas»). :: às :: {ovelhas} é feminino plural. | {ovelhas} is feminine plural. | {ovelhas} es femenino plural. :: Com masculino seria {aos servos}; com feminino é {às ovelhas}. | With a masculine it would be {aos servos}; with a feminine it is {às ovelhas}. | Con masculino sería {aos servos}; con femenino es {às ovelhas}.
+? Em {Ele saiu para semear}, {para} diz: | In {Ele saiu para semear}, {para} tells: | En {Ele saiu para semear}, {para} dice: :: a finalidade | the purpose | la finalidad ;; a causa | the cause | la causa ;; quem age | who acts | quién actúa :: Antes de infinitivo, {para} quer dizer «com o fim de». | Before an infinitive, {para} means "in order to". | Ante infinitivo, {para} quiere decir «con el fin de».
+& Ligue a expressão ao valor da preposição. | Match the phrase with the value of the preposition. | Une la expresión con el valor de la preposición. :: feito por ele = quem age | who acts | quién actúa ;; andou pelo vale = lugar de passagem | place passed through | lugar de paso ;; pão para os pobres = a quem se destina | who it is for | a quién se destina ;; morreu por falta de água = causa | cause | causa :: {por} tem vários valores; o contexto escolhe um. | {por} has several values; the context picks one. | {por} tiene varios valores; el contexto elige uno.
+
+# O gênero do substantivo | The gender of nouns | El género del sustantivo
+~ o problema, a mão, a bondade, o mandamento
+@ sub
+% 1CO.13.13, PSA.23.6, JHN.13.34
+<pt
+{-o} e {-a} ajudam, mas muitos nomes têm outros finais. Alguns finais dão boa pista.
+
+## Finais femininos
+
+{-dade}: {a bondade}, {a verdade}. {-ção}: {a nação}, {a tentação}. {-gem}: {a margem}, {a viagem}. {-eza}: {a tristeza}. {-ice}: {a velhice}.
+
+## Finais masculinos
+
+{-mento}: {o mandamento}, {o casamento}. {-or} em geral: {o amor}, {o temor}. Um grupo de palavras vindas do grego em {-ma}: {o problema}, {o tema}, {o sistema}.
+
+## -ão não decide
+
+Nomes concretos em {-ão} são muitas vezes masculinos: {o pão}, {o coração}, {o chão}. Mas {a mão} e {a multidão} são femininos.
+
+## Pessoas e animais
+
+O feminino se faz de várias maneiras: {filho}, {filha}; {pastor}, {pastora}; {irmão}, {irmã}. Às vezes a palavra é outra: {homem}, {mulher}; {pai}, {mãe}; {boi}, {vaca}; {rei}, {rainha}. {profeta} é masculino, e o feminino é {profetisa}.
+
+## Uma forma para os dois
+
+{o jovem}, {a jovem}; {o estudante}, {a estudante}: só o artigo muda.
+>
+<en
+{-o} and {-a} help, but many nouns end otherwise. Some endings give a good clue.
+
+## Feminine endings
+
+{-dade}: {a bondade} "goodness", {a verdade} "truth". {-ção}: {a nação} "nation", {a tentação} "temptation". {-gem}: {a margem} "shore", {a viagem} "journey". {-eza}: {a tristeza} "sadness". {-ice}: {a velhice} "old age".
+
+## Masculine endings
+
+{-mento}: {o mandamento} "commandment", {o casamento} "marriage". {-or} as a rule: {o amor} "love", {o temor} "fear". A group of words from Greek in {-ma}: {o problema} "problem", {o tema} "theme", {o sistema} "system".
+
+## -ão does not decide
+
+Concrete nouns in {-ão} are often masculine: {o pão} "bread", {o coração} "heart", {o chão} "ground". But {a mão} "hand" and {a multidão} "crowd" are feminine.
+
+## People and animals
+
+The feminine is made in several ways: {filho}, {filha} "son, daughter"; {pastor}, {pastora}; {irmão}, {irmã} "brother, sister". Sometimes it is another word: {homem}, {mulher} "man, woman"; {pai}, {mãe} "father, mother"; {boi}, {vaca} "ox, cow"; {rei}, {rainha} "king, queen". {profeta} "prophet" is masculine, and the feminine is {profetisa}.
+
+## One form for both
+
+{o jovem}, {a jovem} "young man, young woman"; {o estudante}, {a estudante}: only the article changes.
+>
+<es
+{-o} y {-a} ayudan, pero muchos nombres tienen otros finales. Algunos finales dan buena pista.
+
+## Finales femeninos
+
+{-dade}: {a bondade} «la bondad», {a verdade}. {-ção}: {a nação} «la nación», {a tentação}. {-gem}: {a margem} «la orilla», {a viagem} «el viaje». {-eza}: {a tristeza}. {-ice}: {a velhice} «la vejez».
+
+## Finales masculinos
+
+{-mento}: {o mandamento}, {o casamento} «el casamiento». {-or} en general: {o amor}, {o temor}. Un grupo de palabras venidas del griego en {-ma}: {o problema}, {o tema}, {o sistema}.
+
+## -ão no decide
+
+Los nombres concretos en {-ão} son muchas veces masculinos: {o pão} «el pan», {o coração} «el corazón», {o chão} «el suelo». Pero {a mão} «la mano» y {a multidão} «la multitud» son femeninos.
+
+## Personas y animales
+
+El femenino se hace de varias maneras: {filho}, {filha} «hijo, hija»; {pastor}, {pastora}; {irmão}, {irmã} «hermano, hermana». A veces la palabra es otra: {homem}, {mulher}; {pai}, {mãe} «padre, madre»; {boi}, {vaca} «buey, vaca»; {rei}, {rainha} «rey, reina». {profeta} es masculino, y el femenino es {profetisa}.
+
+## Una forma para los dos
+
+{o jovem}, {a jovem} «el joven, la joven»; {o estudante}, {a estudante}: solo cambia el artículo.
+>
+v bondade: qualidade de quem é bom | goodness | bondad
+v misericórdia: compaixão que age | mercy | misericordia
+v esperança: confiança no que virá | hope | esperanza
+v mandamento: ordem de Deus | commandment | mandamiento
+v mão: parte do corpo com dedos | hand | mano
+v coração: centro da pessoa | heart | corazón
+v multidão: muita gente junta | crowd | multitud
+v mulher: pessoa do sexo feminino | woman | mujer
+v irmã=irmão: filha dos mesmos pais | sister | hermana
+v rainha: mulher que reina | queen | reina
+r {-dade}, {-ção}, {-gem}: feminino, em geral. Uma exceção é {o coração}. | {-dade}, {-ção}, {-gem}: feminine, as a rule. One exception is {o coração}. | {-dade}, {-ção}, {-gem}: femenino, en general. Una excepción es {o coração}.
+r {-mento}: masculino. | {-mento}: masculine. | {-mento}: masculino.
+r {-ão} pode ser dos dois gêneros: {o pão}, {a mão}. | {-ão} can be either gender: {o pão}, {a mão}. | {-ão} puede ser de los dos géneros: {o pão}, {a mão}.
+n Cuidado com o final | Do not trust the ending | Cuidado con el parecido :: {o dia}, {o mapa} e {o planeta} terminam em {-a} e são masculinos. {a tribo} termina em {-o} e é feminino. | {o dia} "day", {o mapa} "map" and {o planeta} "planet" end in {-a} and are masculine. {a tribo} "tribe" ends in {-o} and is feminine. | Varios nombres cambian de género respecto del español: {o leite} «la leche», {o sangue} «la sangre», {o sal} «la sal», {a árvore} «el árbol», {a ponte} «el puente». Como en español, {o dia} es masculino y {a tribo} es femenino.
+x a fé, a esperança e o amor, estes três [1CO.13.13] :: Os três: a confiança, a esperança e o amor. | Faith, hope and love, these three. | La fe, la esperanza y el amor, estos tres.
+x a bondade e a misericórdia me seguirão [PSA.23.6] :: O bem e a compaixão irão comigo. | Goodness and mercy will follow me. | La bondad y la misericordia me seguirán.
+x Um novo mandamento vos dou [JHN.13.34] :: Dou a vocês uma ordem nova. | A new commandment I give you. | Un mandamiento nuevo os doy.
+t Finais e gênero | Endings and gender | Finales y género
+h Final | Ending | Final || Gênero | Gender | Género || Exemplo | Example | Ejemplo
+- -dade || feminino | feminine | femenino || a bondade
+- -ção || feminino | feminine | femenino || a nação
+- -gem || feminino | feminine | femenino || a viagem
+- -mento || masculino | masculine | masculino || o mandamento
+- -or || quase sempre masculino | mostly masculine | casi siempre masculino || o temor (a dor, a cor)
+- -ão || dos dois | either | de los dos || o pão, a mão
+? Qual artigo está certo? | Which article is right? | ¿Qué artículo es correcto? :: o casamento ;; a casamento ;; as casamento :: {-mento} forma nomes masculinos. | {-mento} forms masculine nouns. | {-mento} forma nombres masculinos.
+_ Ponha o artigo definido: «___ mão do pai». | Add the definite article: "___ mão do pai" ("the father's hand"). | Pon el artículo definido: «___ mão do pai» («la mano del padre»). :: a :: Este nome em -ão é feminino. | This noun in -ão is feminine. | Este nombre en -ão es femenino. :: {mão} é feminino, apesar do final: {a mão}, {as mãos}. | {mão} is feminine despite its ending: {a mão}, {as mãos}. | {mão} es femenino a pesar del final: {a mão}, {as mãos}.
+? Em qual par só o artigo mostra a diferença? | In which pair does only the article show the difference? | ¿En qué par solo el artículo muestra la diferencia? :: o jovem, a jovem ;; o rei, a rainha ;; o irmão, a irmã :: {jovem} tem a mesma forma para homem e mulher. | {jovem} has the same form for a man and a woman. | {jovem} tiene la misma forma para hombre y mujer.
+& Ligue o masculino ao feminino. | Match the masculine with the feminine. | Une el masculino con el femenino. :: homem = mulher ;; irmão = irmã ;; profeta = profetisa ;; boi = vaca :: Dois pares mudam o final e dois trocam a palavra inteira. | Two pairs change the ending and two change the whole word. | Dos pares cambian el final y dos cambian la palabra entera.
+
+# O plural | The plural | El plural
+~ homens, luzes, irmãos, pães, corações
+@ sub
+% MRK.6.38, REV.21.5, JHN.1.4, PSA.23.2
+<pt
+Depois de vogal, basta {-s}: {casa}, {casas}; {rei}, {reis}; {réu}, {réus}. O final {-ão} é um caso à parte. O resto depende da consoante final.
+
+## -r, -z e -s
+
+Ganham {-es}: {pastor}, {pastores}; {luz}, {luzes}; {deus}, {deuses}. Quando a força não cai na última sílaba, o nome em {-s} não muda: {o lápis}, {os lápis}.
+
+## -m
+
+Vira {-ns}: {homem}, {homens}; {jovem}, {jovens}.
+
+## -l
+
+O {-l} vira {-is}: {sinal}, {sinais}; {fiel}, {fiéis}; {sol}, {sóis}. Em {-il} há dois caminhos: {barril}, {barris}, com força no fim; {fácil}, {fáceis}, com força antes.
+
+## -ão
+
+Há três plurais. {-ões} é o mais comum: {coração}, {corações}; {nação}, {nações}. {-ãos} aparece em {mão}, {mãos}; {irmão}, {irmãos}; {cristão}, {cristãos}. {-ães} aparece em {pão}, {pães}; {cão}, {cães}; {capitão}, {capitães}. A diferença vem do latim e se aprende palavra por palavra.
+>
+<en
+After a vowel, {-s} is enough: {casa}, {casas}; {rei}, {reis} "kings"; {réu}, {réus} "accused". The ending {-ão} is a case apart. The rest depends on the final consonant.
+
+## -r, -z and -s
+
+They add {-es}: {pastor}, {pastores} "shepherds"; {luz}, {luzes} "lights"; {deus}, {deuses} "gods". When the stress is not on the last syllable, a noun in {-s} does not change: {o lápis}, {os lápis} "pencil, pencils".
+
+## -m
+
+It becomes {-ns}: {homem}, {homens} "men"; {jovem}, {jovens} "young people".
+
+## -l
+
+{-l} becomes {-is}: {sinal}, {sinais} "signs"; {fiel}, {fiéis} "faithful"; {sol}, {sóis} "suns". For {-il} there are two paths: {barril}, {barris} "barrels", stressed at the end; {fácil}, {fáceis} "easy", stressed earlier.
+
+## -ão
+
+There are three plurals. {-ões} is the most common: {coração}, {corações} "hearts"; {nação}, {nações} "nations". {-ãos} appears in {mão}, {mãos} "hands"; {irmão}, {irmãos} "brothers"; {cristão}, {cristãos} "Christians". {-ães} appears in {pão}, {pães} "loaves"; {cão}, {cães} "dogs"; {capitão}, {capitães} "captains". The difference comes from Latin and is learned word by word.
+>
+<es
+Tras vocal basta {-s}: {casa}, {casas}; {rei}, {reis} «reyes»; {réu}, {réus} «reos». El final {-ão} es un caso aparte. Lo demás depende de la consonante final.
+
+## -r, -z y -s
+
+Añaden {-es}: {pastor}, {pastores}; {luz}, {luzes} «luces», con z; {deus}, {deuses} «dioses». Cuando la fuerza no cae en la última sílaba, el nombre en {-s} no cambia: {o lápis}, {os lápis}.
+
+## -m
+
+Pasa a {-ns}: {homem}, {homens} «hombres»; {jovem}, {jovens} «jóvenes».
+
+## -l
+
+La {-l} pasa a {-is}: {sinal}, {sinais} «señales»; {fiel}, {fiéis} «fieles»; {sol}, {sóis} «soles». En {-il} hay dos caminos: {barril}, {barris}, con fuerza al final; {fácil}, {fáceis}, con fuerza antes.
+
+## -ão
+
+Hay tres plurales, y el español ayuda a elegir. {-ões} es el más común y suele responder a «-ones»: {coração}, {corações} «corazones»; {nação}, {nações} «naciones». {-ãos} suele responder a «-anos»: {mão}, {mãos} «manos»; {irmão}, {irmãos} «hermanos»; {cristão}, {cristãos}. {-ães} suele responder a «-anes»: {pão}, {pães} «panes»; {cão}, {cães} «canes»; {capitão}, {capitães}.
+>
+v pães=pão: vários alimentos de farinha | loaves | panes
+v peixes=peixe: animais da água | fish (plural) | peces
+v homens=homem: pessoas; varões | men | hombres
+v sinal: marca; milagre que ensina | sign | señal
+v fiéis=fiel: leais, dignos de fé | faithful (plural) | fieles
+v nação: povo com terra e lei | nation | nación
+v irmãos=irmão: filhos dos mesmos pais | brothers | hermanos
+v pastos=pasto: campos de erva | pastures | pastos
+v rei: quem governa um reino | king | rey
+v palavras=palavra: o que se diz | words | palabras
+r {-r}, {-z}: + {-es}. {-m}: {-ns}. {-l}: {-is}. | {-r}, {-z}: + {-es}. {-m}: {-ns}. {-l}: {-is}. | {-r}, {-z}: + {-es}. {-m}: {-ns}. {-l}: {-is}.
+r {-ão} faz {-ões}, {-ãos} ou {-ães}; {-ões} é o mais comum. | {-ão} makes {-ões}, {-ãos} or {-ães}; {-ões} is the most common. | {-ão} hace {-ões}, {-ãos} o {-ães}; {-ões} es el más común.
+r O adjetivo segue as mesmas regras: {fiel}, {fiéis}; {verde}, {verdes}. | The adjective follows the same rules: {fiel}, {fiéis}; {verde}, {verdes}. | El adjetivo sigue las mismas reglas: {fiel}, {fiéis}; {verde}, {verdes}.
+n Só no plural | Only in the plural | Solo en plural :: {trevas} «escuridão» e {núpcias} «casamento» se usam no plural, e o verbo acompanha: {as trevas não a compreenderam}. | {trevas} "darkness" and {núpcias} "wedding" are used in the plural, and the verb follows: {as trevas não a compreenderam}. | {trevas} «tinieblas» y {núpcias} «nupcias» se usan en plural, y el verbo acompaña: {as trevas não a compreenderam}.
+x Cinco pães e dois peixes. [MRK.6.38] :: A comida que havia para a multidão. | Five loaves and two fish. | Cinco panes y dos peces.
+x estas palavras são verdadeiras e fiéis [REV.21.5] :: O que foi dito é certo e digno de confiança. | These words are true and faithful. | Estas palabras son verdaderas y fieles.
+x Deitar-me faz em verdes pastos [PSA.23.2] :: Ele me faz descansar em campos verdes. | He makes me lie down in green pastures. | Me hace descansar en verdes pastos.
+t Do singular ao plural | From singular to plural | Del singular al plural
+h Final | Ending | Final || Singular || Plural
+- -r || pastor || pastores
+- -z || cruz || cruzes
+- -m || homem || homens
+- -al || sinal || sinais
+- -el || fiel || fiéis
+- -ão || nação || nações
+- -ão || mão || mãos
+- -ão || pão || pães
+? Qual é o plural de {luz}? | What is the plural of {luz}? | ¿Cuál es el plural de {luz}? :: luzes ;; luces ;; luzs :: O {z} fica e ganha {-es}. | The {z} stays and adds {-es}. | La {z} se queda y añade {-es}.
+_ Plural de {irmão}: «os ___». | Plural of {irmão}: "os ___". | Plural de {irmão}: «os ___». :: irmãos :: Faz o mesmo plural de {mão}. | It makes the same plural as {mão}. | Hace el mismo plural que {mão}. :: {irmão} e {mão} só ganham {-s}. | {irmão} and {mão} just add {-s}. | {irmão} y {mão} solo añaden {-s}.
+? Qual frase está certa? | Which phrase is right? | ¿Qué frase es correcta? :: os homens fiéis ;; os homems fiéis ;; os homens fiels :: {-m} vira {-ns}, e {-el} vira {-éis}. | {-m} becomes {-ns}, and {-el} becomes {-éis}. | {-m} pasa a {-ns}, y {-el} pasa a {-éis}.
+& Ligue o singular ao plural. | Match the singular with the plural. | Une el singular con el plural. :: pão = pães ;; coração = corações ;; cristão = cristãos ;; sinal = sinais :: Os três nomes em {-ão} mostram os três plurais possíveis. | The three nouns in {-ão} show the three possible plurals. | Los tres nombres en {-ão} muestran los tres plurales posibles.
+
+# Contar e medir | Counting and measuring | Contar y medir
+~ muito pão, muitos pães, um copo de água
+@ art
+% LUK.15.17, MRK.6.43, JHN.14.2, JHN.1.14
+<pt
+Há coisas que se contam, como {peixe}, e coisas que se medem, como {água} e {graça}.
+
+## Uma palavra, dois usos
+
+{pão} pode ser a substância ou a peça. Em {abundância de pão}, é o alimento em geral. Em {cinco pães}, são unidades. O português não põe artigo no primeiro caso: {comer pão}, {beber água}.
+
+## Medida + de
+
+Para medir usa-se um nome de quantidade com {de}: {um copo de água}, {um pedaço de pão}, {doze cestos cheios de pedaços}. O mesmo {de} vem depois de {cheio}: {cheio de graça}.
+
+## muito, pouco, quanto
+
+Antes de nome, eles combinam: {muita água}, {muitos peixes}, {pouca fé}, {Quantos pães tendes?}. {um pouco de} não muda: {um pouco de água}.
+
+## todo
+
+No Brasil, {todo homem} é «cada homem, qualquer homem», e {toda a terra}, com artigo, é «a terra inteira». {todos os dias} é «cada dia».
+
+## há
+
+Para dizer que algo existe, usa-se {haver} no singular, mesmo com plural: {há muitas moradas}, {havia dois barcos}. Na fala do Brasil, {ter} faz esse papel: {tem muita gente aqui}.
+>
+<en
+Some things are counted, like {peixe} "fish", and some are measured, like {água} "water" and {graça} "grace".
+
+## One word, two uses
+
+{pão} can be the substance or the piece. In {abundância de pão} "plenty of bread" it is food in general. In {cinco pães} "five loaves" they are units. Portuguese puts no article in the first case: {comer pão} "to eat bread", {beber água} "to drink water".
+
+## Measure + de
+
+To measure, use a noun of quantity with {de}: {um copo de água} "a glass of water", {um pedaço de pão} "a piece of bread", {doze cestos cheios de pedaços} "twelve baskets full of pieces". The same {de} follows {cheio}: {cheio de graça} "full of grace".
+
+## muito, pouco, quanto
+
+Before a noun they agree: {muita água} "much water", {muitos peixes} "many fish", {pouca fé} "little faith", {Quantos pães tendes?} "how many loaves do you have?". {um pouco de} does not change: {um pouco de água} "a little water".
+
+## todo
+
+In Brazil, {todo homem} is "every man", and {toda a terra}, with the article, is "the whole earth". {todos os dias} is "every day".
+
+## há
+
+To say that something exists, use {haver} in the singular, even with a plural: {há muitas moradas} "there are many dwellings", {havia dois barcos} "there were two boats". In Brazilian speech {ter} plays this part: {tem muita gente aqui} "there are many people here".
+>
+<es
+Hay cosas que se cuentan, como {peixe} «pez», y cosas que se miden, como {água} y {graça} «gracia».
+
+## Una palabra, dos usos
+
+{pão} puede ser la sustancia o la pieza. En {abundância de pão} «abundancia de pan» es el alimento en general. En {cinco pães} «cinco panes» son unidades. El portugués no pone artículo en el primer caso: {comer pão} «comer pan», {beber água} «beber agua».
+
+## Medida + de
+
+Para medir se usa un nombre de cantidad con {de}: {um copo de água} «un vaso de agua», {um pedaço de pão} «un pedazo de pan», {doze cestos cheios de pedaços} «doce cestos llenos de pedazos». El mismo {de} sigue a {cheio}: {cheio de graça} «lleno de gracia».
+
+## muito, pouco, quanto
+
+Ante nombre, concuerdan: {muita água} «mucha agua», {muitos peixes} «muchos peces», {pouca fé} «poca fe», {Quantos pães tendes?} «¿cuántos panes tenéis?». {um pouco de} no cambia: {um pouco de água} «un poco de agua».
+
+## todo
+
+En Brasil, {todo homem} es «todo hombre, cualquiera», y {toda a terra}, con artículo, es «la tierra entera». {todos os dias} es «todos los días».
+
+## há
+
+Para decir que algo existe se usa {haver} en singular, aun con plural, como «hay»: {há muitas moradas} «hay muchas moradas», {havia dois barcos} «había dos barcos». En el habla de Brasil, {ter} hace ese papel: {tem muita gente aqui} «hay mucha gente aquí».
+>
+v muito: em grande quantidade | much, many | mucho
+v pouco: em pequena quantidade | little, few | poco
+v quanto: que quantidade | how much, how many | cuánto
+v cheio: sem espaço vazio | full | lleno
+v copo: vaso para beber | glass, cup | vaso
+v pedaço: parte de um todo | piece | pedazo
+v cesto: recipiente trançado | basket | cesto
+v abundância: grande quantidade | plenty | abundancia
+v morada: lugar onde se mora | dwelling | morada
+v haver: existir | there to be | haber
+v graça: favor dado sem merecimento | grace | gracia
+r {muito}, {pouco} e {quanto} combinam com o nome que vem depois. | {muito}, {pouco} and {quanto} agree with the noun that follows. | {muito}, {pouco} y {quanto} concuerdan con el nombre que sigue.
+r Quantidade + {de} + nome sem artigo: {um copo de água}. | Quantity + {de} + noun with no article: {um copo de água}. | Cantidad + {de} + nombre sin artículo: {um copo de água}.
+r {haver} «existir» fica no singular: {há}, {havia}, {houve}. | {haver} "there is, there are" stays singular: {há}, {havia}, {houve}. | {haver} «existir» queda en singular: {há}, {havia}, {houve}.
+n Todo homem na Almeida | Todo homem in the Almeida | Todo homem en la Almeida :: João 1.9 diz que a luz {alumia a todo homem}: cada pessoa, sem exceção, e não «o homem inteiro». Mas a Almeida também usa o artigo com o sentido de «cada», como se faz em Portugal: {toda a palavra}, em Mateus 4.4, é «cada palavra». | John 1:9 says that the light {alumia a todo homem} "gives light to every man": each person, not "the whole man". But the Almeida also uses the article with the meaning "every", as Portugal does: {toda a palavra} in Matthew 4:4 is "every word". | Juan 1.9 dice que la luz {alumia a todo homem} «alumbra a todo hombre»: a cada persona, y no «al hombre entero». Pero la Almeida también usa el artículo con el sentido de «cada», como se hace en Portugal: {toda a palavra}, en Mateo 4.4, es «cada palabra».
+x Quantos trabalhadores de meu pai têm abundância de pão [LUK.15.17] :: Muitos empregados de meu pai têm comida de sobra. | How many of my father's workers have plenty of bread. | Cuántos trabajadores de mi padre tienen abundancia de pan.
+x doze cestos cheios de pedaços de pão [MRK.6.43] :: Doze cestos com sobras de pão até a borda. | Twelve baskets full of pieces of bread. | Doce cestos llenos de pedazos de pan.
+x Na casa de meu Pai há muitas moradas [JHN.14.2] :: Existem muitos lugares na casa de meu Pai. | In my Father's house there are many dwellings. | En la casa de mi Padre hay muchas moradas.
+x cheio de graça e de verdade [JHN.1.14] :: Repleto de favor e de verdade. | Full of grace and truth. | Lleno de gracia y de verdad.
+t Contar ou medir | Counting or measuring | Contar o medir
+h Medir | Measuring | Medir || Contar | Counting | Contar
+- muito pão || muitos pães
+- pouca água || poucas ovelhas
+- quanta graça! || quantos cestos?
+- um pouco de sal || um grão de sal
+- um copo de água || dois copos
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Havia muitas ovelhas no campo. ;; Haviam muitas ovelhas no campo. ;; Havia muito ovelhas no campo. :: {haver} «existir» fica no singular, e {muitas} combina com {ovelhas}. | {haver} "there to be" stays singular, and {muitas} agrees with {ovelhas}. | {haver} «existir» queda en singular, y {muitas} concuerda con {ovelhas}.
+_ Complete: «Ele tinha ___ fé» (pouco). | Fill in: "Ele tinha ___ fé" (pouco: "he had little faith"). | Completa: «Ele tinha ___ fé» (pouco: «tenía poca fe»). :: pouca :: {fé} é feminino. | {fé} is feminine. | {fé} es femenino. :: Antes de nome, {pouco} combina: {pouca fé}. | Before a noun, {pouco} agrees: {pouca fé}. | Ante nombre, {pouco} concuerda: {pouca fé}.
+? No Brasil, {toda a cidade} quer dizer: | In Brazil, {toda a cidade} means: | En Brasil, {toda a cidade} quiere decir: :: a cidade inteira | the whole city | la ciudad entera ;; cada cidade | every city | cada ciudad ;; muitas cidades | many cities | muchas ciudades :: Com artigo, {todo} no singular é «inteiro». Sem artigo, {toda cidade} é «cada cidade». | With the article, singular {todo} is "whole". Without it, {toda cidade} is "every city". | Con artículo, {todo} en singular es «entero». Sin artículo, {toda cidade} es «cada ciudad».
+& Ligue a medida ao que se mede. | Match the measure with what is measured. | Une la medida con lo que se mide. :: um copo = de água | of water | de agua ;; um pedaço = de pão | of bread | de pan ;; um rebanho = de ovelhas | of sheep | de ovejas ;; uma hora = de espera | of waiting | de espera :: Depois da medida vem {de} e o nome sem artigo. | After the measure comes {de} and the noun without an article. | Tras la medida va {de} y el nombre sin artículo.
+
+# Como nascem as palavras | How words are born | Cómo nacen las palabras
+~ pescador, misericordioso, barquinho, desobedecer
+@ sub
+% MAT.4.19, MAT.5.7, MRK.4.36, LUK.15.17
+<pt
+Uma palavra pode gerar outras com um pedaço no fim, o sufixo, ou no começo, o prefixo. Quem conhece alguns deles entende palavras novas sem dicionário.
+
+## Quem faz
+
+{-dor}: {pescar}, {pescador}; {trabalhar}, {trabalhador}; {salvar}, {salvador}. {-eiro}: {carpinteiro}, {pedreiro} «quem trabalha com pedra e cal».
+
+## O nome da ação
+
+{-ção}: {salvar}, {salvação}; {criar}, {criação}. {-mento}: {mandar}, {mandamento}; {nascer}, {nascimento}.
+
+## O nome da qualidade
+
+{-dade}: {bom}, {bondade}; {santo}, {santidade}. {-eza}: {triste}, {tristeza}; {pobre}, {pobreza}.
+
+## Adjetivos
+
+{-oso} é «cheio de»: {misericordioso}, {poderoso}. {-vel} é «que se pode»: {amar}, {amável}; {crer}, {crível}.
+
+## Pequeno
+
+{-inho}: {barco}, {barquinho}; {filho}, {filhinho}. Mostra tamanho e também carinho.
+
+## No começo
+
+{des-} e {in-} negam: {desobedecer}, {injusto}. {in-} muda conforme a letra: {impuro}, {imortal}, {ilegal}, {irregular}. {re-} repete ou traz de volta: {reviver}, {renascer}.
+>
+<en
+A word can produce others with a piece at the end, the suffix, or at the start, the prefix. Knowing a few of them lets you understand new words without a dictionary.
+
+## The doer
+
+{-dor}: {pescar} "to fish", {pescador} "fisherman"; {trabalhar} "to work", {trabalhador} "worker"; {salvar} "to save", {salvador} "saviour". {-eiro}: {carpinteiro} "carpenter", {pedreiro} "bricklayer", from {pedra} "stone".
+
+## The name of the action
+
+{-ção}: {salvar}, {salvação} "salvation"; {criar} "create", {criação} "creation". {-mento}: {mandar} "command", {mandamento} "commandment"; {nascer} "be born", {nascimento} "birth".
+
+## The name of the quality
+
+{-dade}: {bom} "good", {bondade} "goodness"; {santo} "holy", {santidade} "holiness". {-eza}: {triste} "sad", {tristeza}; {pobre} "poor", {pobreza}.
+
+## Adjectives
+
+{-oso} is "full of": {misericordioso} "merciful", {poderoso} "mighty". {-vel} is "-able": {amar}, {amável} "lovable, kind"; {crer}, {crível} "believable".
+
+## Small
+
+{-inho}: {barco} "boat", {barquinho} "little boat"; {filho}, {filhinho} "little son". It shows size and also affection.
+
+## At the start
+
+{des-} and {in-} negate: {desobedecer} "disobey", {injusto} "unjust". {in-} changes with the next letter: {impuro} "impure", {imortal} "immortal", {ilegal}, {irregular}. {re-} repeats or brings back: {reviver} "live again", {renascer} "be reborn".
+>
+<es
+Una palabra puede dar otras con una pieza al final, el sufijo, o al principio, el prefijo. Quien conoce algunos entiende palabras nuevas sin diccionario.
+
+## Quien hace
+
+{-dor}: {pescar}, {pescador}; {trabalhar} «trabajar», {trabalhador} «trabajador»; {salvar}, {salvador}. {-eiro}, el «-ero» español: {carpinteiro} «carpintero», {pedreiro} «albañil», de {pedra} «piedra».
+
+## El nombre de la acción
+
+{-ção}, el «-ción» español: {salvar}, {salvação}; {criar} «crear», {criação}. {-mento}, el «-miento» español: {mandar}, {mandamento}; {nascer} «nacer», {nascimento}.
+
+## El nombre de la cualidad
+
+{-dade}, el «-dad» español: {bom} «bueno», {bondade}; {santo}, {santidade}. {-eza}: {triste}, {tristeza}; {pobre}, {pobreza}.
+
+## Adjetivos
+
+{-oso} es «lleno de»: {misericordioso}, {poderoso}. {-vel} es «que se puede»: {amar}, {amável} «amable»; {crer}, {crível} «creíble».
+
+## Pequeño
+
+{-inho}: {barco}, {barquinho} «barquito»; {filho}, {filhinho} «hijito». Muestra tamaño y también cariño.
+
+## Al principio
+
+{des-} e {in-} niegan: {desobedecer}, {injusto}. {in-} cambia según la letra: {impuro}, {imortal} «inmortal», {ilegal}, {irregular}. {re-} repite o trae de vuelta: {reviver} «revivir», {renascer} «renacer».
+>
+v pescador: quem pesca | fisherman | pescador
+v trabalhador: quem trabalha | worker | trabajador
+v salvação: ato de salvar | salvation | salvación
+v misericordioso: cheio de compaixão | merciful | misericordioso
+v barquinho=barco: barco pequeno | little boat | barquito
+v pobreza: falta de bens | poverty | pobreza
+v santidade: qualidade de santo | holiness | santidad
+v desobedecer: não cumprir a ordem | to disobey | desobedecer
+v injusto: contrário à justiça | unjust | injusto
+v reviver: voltar a viver | to live again | revivir
+r {-dor} e {-eiro}: quem faz. | {-dor} and {-eiro}: the doer. | {-dor} y {-eiro}: quien hace.
+r {-oso}: cheio de. {-vel}: que se pode. | {-oso}: full of. {-vel}: that can be. | {-oso}: lleno de. {-vel}: que se puede.
+r {in-} vira {im-} antes de {p} e {b}, e {i-} antes de {l}, {m} e {r}. | {in-} becomes {im-} before {p} and {b}, and {i-} before {l}, {m} and {r}. | {in-} pasa a {im-} ante {p} y {b}, y a {i-} ante {l}, {m} y {r}.
+n Nem todo re- repete | Not every re- repeats | No todo re- repite :: Em {receber} e {responder}, o começo {re-} não quer dizer «de novo» no português de hoje. O sentido se aprende inteiro. | In {receber} "receive" and {responder} "answer", the opening {re-} does not mean "again" in today's Portuguese. Learn the word whole. | En {receber} «recibir» y {responder}, el comienzo {re-} no quiere decir «de nuevo» en el portugués de hoy. El sentido se aprende entero.
+x eu vos farei pescadores de homens [MAT.4.19] :: Farei de vocês gente que busca pessoas. | I will make you fishers of men. | Os haré pescadores de hombres.
+x bem-aventurados os misericordiosos [MAT.5.7] :: Felizes os que têm compaixão. | Blessed are the merciful. | Bienaventurados los misericordiosos.
+x havia também com ele outros barquinhos [MRK.4.36] :: Outros barcos pequenos iam junto. | There were other little boats with him too. | Había también con él otras barquitas.
+t Sufixos úteis | Useful suffixes | Sufijos útiles
+h Sufixo | Suffix | Sufijo || Sentido | Meaning | Sentido || Base || Resultado | Result | Resultado
+- -dor || quem faz | the doer | quien hace || semear || semeador
+- -ção || ação | action | acción || criar || criação
+- -dade || qualidade | quality | cualidad || santo || santidade
+- -eza || qualidade | quality | cualidad || puro || pureza
+- -oso || cheio de | full of | lleno de || poder || poderoso
+- -inho || pequeno, querido | small, dear | pequeño, querido || barco || barquinho
+? O que é um {semeador}? | What is a {semeador}? | ¿Qué es un {semeador}? :: quem semeia | one who sows | quien siembra ;; o ato de semear | the act of sowing | el acto de sembrar ;; um campo pequeno | a small field | un campo pequeño :: {-dor} indica quem faz a ação do verbo. | {-dor} marks the one who does the action of the verb. | {-dor} indica quien hace la acción del verbo.
+_ Escreva o contrário de {justo}: «Isso é ___». | Write the opposite of {justo}: "Isso é ___". | Escribe el contrario de {justo}: «Isso é ___». :: injusto :: Use um prefixo de negação. | Use a negative prefix. | Usa un prefijo de negación. :: Antes de {j}, o prefixo fica {in-}. | Before {j} the prefix stays {in-}. | Ante {j} el prefijo queda {in-}.
+? Qual palavra está bem formada? | Which word is well formed? | ¿Qué palabra está bien formada? :: impuro ;; inpuro ;; ipuro :: Antes de {p}, {in-} se escreve {im-}. | Before {p}, {in-} is written {im-}. | Ante {p}, {in-} se escribe {im-}.
+& Ligue a base à palavra que nasce dela. | Match the base with the word born from it. | Une la base con la palabra que nace de ella. :: pobre = pobreza ;; salvar = salvação ;; poder = poderoso ;; nascer = nascimento :: Duas nomeiam ação, uma nomeia qualidade e uma é adjetivo. | Two name an action, one names a quality and one is an adjective. | Dos nombran una acción, una nombra una cualidad y una es adjetivo.
+
+# Os outros pronomes | The other pronouns | Los otros pronombres
+~ meu, teu, seu; este, aquele; alguém; cujo
+@ pron
+% JHN.1.6, JHN.14.1, LUK.15.24, JHN.1.12
+<pt
+Há pronomes que dizem de quem é, qual é e quem é, sem repetir o nome.
+
+## Os possessivos
+
+{meu}, {teu}, {seu}, {nosso}, {vosso}, {seu}. Combinam com a coisa possuída: {meu pai}, {minha casa}, {vossos filhos}. No Brasil, o artigo antes deles é livre: {minha casa} ou {a minha casa}. Portugal costuma pôr o artigo.
+
+## seu ou dele
+
+{seu} pode ser «dele», «dela», «deles» ou «de você». Para deixar claro, usa-se {dele}, {dela}, {deles}, {delas} depois do nome: {a casa dela}.
+
+## este, esse, aquele
+
+Na norma, {este} aponta o que está perto de quem fala, {esse} o que está perto de quem ouve, {aquele} o que está longe dos dois. {isto}, {isso}, {aquilo} não têm nome ao lado. Juntam-se a {de} e {em}: {deste}, {nesse}. Com {a}, só se juntam {aquele}, {aquela} e {aquilo}: {àquele}.
+
+## Os indefinidos
+
+{alguém} e {ninguém} são para pessoas; {algo} e {nada}, para coisas. {cada} não muda. {tudo} fica sozinho: {tudo sofre}; {todo} acompanha nome.
+
+## Os relativos
+
+{que} é o mais usado. {quem}, com preposição, é para pessoas: {de quem eu dizia}. {cujo} é «do qual», e combina com o que vem depois: {cujo nome}, {cuja filha}.
+>
+<en
+Some pronouns say whose, which one and who, without repeating the noun.
+
+## The possessives
+
+{meu} "my", {teu} "your", {seu} "his, her, your", {nosso} "our", {vosso} "your" plural, {seu} "their". They agree with the thing possessed: {meu pai} "my father", {minha casa} "my house", {vossos filhos} "your children". In Brazil the article before them is optional: {minha casa} or {a minha casa}. Portugal normally uses it.
+
+## seu or dele
+
+{seu} can be "his", "her", "their" or "your" with {você}. To be clear, use {dele}, {dela}, {deles}, {delas} after the noun: {a casa dela} "her house".
+
+## este, esse, aquele
+
+In the standard, {este} points to what is near the speaker, {esse} to what is near the listener, {aquele} to what is far from both. {isto}, {isso}, {aquilo} have no noun beside them. They join with {de} and {em}: {deste} "of this", {nesse} "in that". With {a}, only {aquele}, {aquela} and {aquilo} join: {àquele} "to that".
+
+## The indefinites
+
+{alguém} "someone" and {ninguém} "no one" are for people; {algo} "something" and {nada} "nothing", for things. {cada} "each" does not change. {tudo} "everything" stands alone: {tudo sofre} "bears all things"; {todo} goes with a noun.
+
+## The relatives
+
+{que} "who, which, that" is the most used. {quem}, with a preposition, is for people: {de quem eu dizia} "of whom I was saying". {cujo} is "whose", and agrees with what follows: {cujo nome} "whose name", {cuja filha} "whose daughter".
+>
+<es
+Hay pronombres que dicen de quién es, cuál es y quién es, sin repetir el nombre.
+
+## Los posesivos
+
+{meu} «mi, mío», {teu} «tu, tuyo», {seu} «su, suyo», {nosso}, {vosso} «vuestro», {seu}. Concuerdan con la cosa poseída, también en género: {meu pai} «mi padre», {minha casa} «mi casa», {vossos filhos} «vuestros hijos». En Brasil el artículo delante es libre, cosa que el español no hace: {minha casa} o {a minha casa}. Portugal suele ponerlo.
+
+## seu o dele
+
+{seu} puede ser «de él», «de ella», «de ellos» o «de usted». Para aclarar se usa {dele}, {dela}, {deles}, {delas} después del nombre: {a casa dela} «la casa de ella».
+
+## este, esse, aquele
+
+En la norma, {este} señala lo cercano a quien habla, {esse} lo cercano a quien escucha, {aquele} lo lejano a los dos. {isto}, {isso}, {aquilo} «esto, eso, aquello» no llevan nombre al lado. Se unen a {de} y {em}: {deste} «de este», {nesse} «en ese». Con {a} solo se unen {aquele}, {aquela} y {aquilo}: {àquele} «a aquel».
+
+## Los indefinidos
+
+{alguém} «alguien» y {ninguém} «nadie» son para personas; {algo} y {nada}, para cosas. {cada} no cambia. {tudo} «todo» va solo: {tudo sofre} «todo lo sufre»; {todo} acompaña a un nombre.
+
+## Los relativos
+
+{que} es el más usado. {quem}, con preposición, es para personas: {de quem eu dizia} «de quien yo decía». {cujo} es «cuyo», y concuerda con lo que sigue: {cujo nome}, {cuja filha} «cuya hija».
+>
+v meu: que me pertence | my, mine | mi, mío
+v vosso: que pertence a vós | your (plural) | vuestro
+v seu: dele, dela, de você | his, her, their, your | su, suyo
+v este: o que está aqui | this | este
+v aquele: o que está lá | that (over there) | aquel
+v alguém: uma pessoa qualquer | someone | alguien
+v tudo: todas as coisas | everything | todo
+v cada: um por um | each | cada
+v cujo: do qual, de quem | whose | cuyo
+v varão: homem | man | varón
+r O possessivo combina com a coisa possuída, não com o dono. | The possessive agrees with the thing possessed, not with the owner. | El posesivo concuerda con la cosa poseída, no con el dueño.
+r {este} perto de mim, {esse} perto de ti, {aquele} longe de nós. | {este} near me, {esse} near you, {aquele} far from us. | {este} cerca de mí, {esse} cerca de ti, {aquele} lejos de nosotros.
+r Depois de {cujo} vem o nome, sem artigo. | After {cujo} comes the noun, with no article. | Tras {cujo} va el nombre, sin artículo.
+n Na fala | In speech | En el habla :: No Brasil, a conversa mistura {este} e {esse}, e {cujo} quase não se ouve. Na leitura da Bíblia, a distinção e o {cujo} continuam úteis. | In Brazil, conversation mixes {este} and {esse}, and {cujo} is hardly heard. For reading the Bible, the distinction and {cujo} are still useful. | En Brasil la conversación mezcla {este} y {esse}, y {cujo} casi no se oye. Para leer la Biblia, la distinción y {cujo} siguen siendo útiles.
+x Houve um homem enviado de Deus, cujo nome era João. [JHN.1.6] :: Existiu um homem que Deus mandou; o nome dele era João. | There was a man sent from God, whose name was John. | Hubo un hombre enviado de Dios, cuyo nombre era Juan.
+x Não se turbe o vosso coração [JHN.14.1] :: Não se perturbe o coração de vocês. | Do not let your heart be troubled. | No se turbe vuestro corazón.
+x este meu filho estava morto e reviveu [LUK.15.24] :: Meu filho aqui tinha morrido e voltou a viver. | This son of mine was dead and came to life again. | Este hijo mío estaba muerto y revivió.
+x tudo sofre, tudo crê, tudo espera, tudo suporta [1CO.13.7] :: O amor aguenta, crê e espera em todas as coisas. | It bears all things, believes all things, hopes all things, endures all things. | Todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.
+t Os possessivos | The possessives | Los posesivos
+h Dono | Owner | Dueño || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Plural
+- eu || meu || minha || meus, minhas
+- tu || teu || tua || teus, tuas
+- ele, ela, você || seu || sua || seus, suas
+- nós || nosso || nossa || nossos, nossas
+- vós || vosso || vossa || vossos, vossas
+- eles, elas, vocês || seu || sua || seus, suas
+? João fala do livro de Maria. Qual frase não deixa dúvida? | João speaks of Maria's book. Which sentence leaves no doubt? | João habla del libro de Maria. ¿Qué frase no deja duda? :: João leu o livro dela. ;; João leu o seu livro. ;; João leu o livro dele. :: {dela} só pode ser de uma mulher. {seu} poderia ser do próprio João ou de {você}. | {dela} can only refer to a woman. {seu} could be John's own or {você}'s. | {dela} solo puede ser de una mujer. {seu} podría ser del propio João o de {você}.
+_ Complete: «uma mulher ___ filha era doente» (posse). | Fill in: "uma mulher ___ filha era doente" (possession: "a woman whose daughter was ill"). | Completa: «uma mulher ___ filha era doente» (posesión: «una mujer cuya hija estaba enferma»). :: cuja :: Combine com {filha}. | Make it agree with {filha}. | Haz que concuerde con {filha}. :: {cujo} combina com a coisa possuída, e {filha} é feminino. | {cujo} agrees with the thing possessed, and {filha} is feminine. | {cujo} concuerda con lo poseído, y {filha} es femenino.
+? Qual frase usa {tudo} ou {todo} corretamente? | Which sentence uses {tudo} or {todo} correctly? | ¿Qué frase usa bien {tudo} o {todo}? :: Deus fez tudo. ;; Deus fez tudo homem. ;; Deus fez tudos os homens. :: {tudo} fica sozinho e não muda. Com nome usa-se {todo}: {todo homem}, {todos os homens}. | {tudo} stands alone and does not change. With a noun use {todo}: {todo homem}, {todos os homens}. | {tudo} va solo y no cambia. Con nombre se usa {todo}: {todo homem}, {todos os homens}.
+& Ligue a forma às suas partes. | Match the form with its parts. | Une la forma con sus partes. :: deste = de + este ;; naquele = em + aquele ;; àquele = a + aquele ;; nisso = em + isso :: O demonstrativo se junta à preposição, como o artigo. | The demonstrative joins the preposition, as the article does. | El demostrativo se une a la preposición, como el artículo.
+
+# O advérbio: como se forma | The adverb: how it is formed | El adverbio: cómo se forma
+~ mansamente, fielmente, bem, depressa
+@ adv
+% PSA.23.2, LUK.15.22, 1CO.13.12, MAT.8.8
+<pt
+O advérbio diz como, quando, onde ou quanto. Ele não muda em gênero nem em número.
+
+## Adjetivo + -mente
+
+Põe-se o adjetivo no feminino e junta-se {-mente}: {manso}, {mansa}, {mansamente} «com calma». Se o adjetivo tem uma forma só, junta-se direto: {fiel}, {fielmente}; {alegre}, {alegremente}.
+
+## O acento some
+
+{fácil}, {facilmente}; {único}, {unicamente}; {público}, {publicamente}. A força passa para {-men-}, e o acento gráfico cai. O til fica: {cristão}, {cristãmente}.
+
+## Dois seguidos
+
+Só o último leva {-mente}: {clara e simplesmente} «de modo claro e simples».
+
+## Os curtos
+
+Muitos advérbios não têm {-mente}: {bem}, {mal}, {hoje}, {ontem}, {aqui}, {ali}, {logo}, {cedo}, {tarde}, {sempre}, {depressa}. Há também grupos de palavras: {de repente}, {às vezes}, {face a face}, {em verdade}.
+
+## muito
+
+Antes de nome, {muito} combina: {muitas casas}. Antes de adjetivo ou junto de verbo, é advérbio e não muda: {casas muito altas}, {elas choraram muito}.
+>
+<en
+The adverb says how, when, where or how much. It does not change for gender or number.
+
+## Adjective + -mente
+
+Put the adjective in the feminine and add {-mente}, the English "-ly": {manso}, {mansa}, {mansamente} "gently". If the adjective has a single form, add it directly: {fiel}, {fielmente} "faithfully"; {alegre}, {alegremente} "joyfully".
+
+## The accent disappears
+
+{fácil}, {facilmente} "easily"; {único}, {unicamente} "only"; {público}, {publicamente} "publicly". The stress moves to {-men-}, and the written accent drops. The tilde stays: {cristão}, {cristãmente} "in a Christian way".
+
+## Two in a row
+
+Only the last one takes {-mente}: {clara e simplesmente} "clearly and simply".
+
+## The short ones
+
+Many adverbs have no {-mente}: {bem} "well", {mal} "badly", {hoje} "today", {ontem} "yesterday", {aqui} "here", {ali} "there", {logo} "soon", {cedo} "early", {tarde} "late", {sempre} "always", {depressa} "quickly". There are also groups of words: {de repente} "suddenly", {às vezes} "sometimes", {face a face} "face to face", {em verdade} "truly".
+
+## muito
+
+Before a noun, {muito} agrees: {muitas casas} "many houses". Before an adjective or with a verb it is an adverb and does not change: {casas muito altas} "very tall houses", {elas choraram muito} "they wept a lot".
+>
+<es
+El adverbio dice cómo, cuándo, dónde o cuánto. No cambia en género ni en número.
+
+## Adjetivo + -mente
+
+Se pone el adjetivo en femenino y se une {-mente}: {manso}, {mansa}, {mansamente}. Si el adjetivo tiene una sola forma, se une directamente: {fiel}, {fielmente}; {alegre}, {alegremente}.
+
+## El acento desaparece
+
+{fácil}, {facilmente}; {único}, {unicamente}; {público}, {publicamente}. La fuerza pasa a {-men-}, y el acento escrito cae; el español, en cambio, lo guarda: «fácilmente». La tilde nasal se queda: {cristão}, {cristãmente} «cristianamente».
+
+## Dos seguidos
+
+Solo el último lleva {-mente}, como en español: {clara e simplesmente} «clara y sencillamente».
+
+## Los cortos
+
+Muchos adverbios no llevan {-mente}: {bem} «bien», {mal}, {hoje} «hoy», {ontem} «ayer», {aqui}, {ali} «allí», {logo} «pronto», {cedo} «temprano», {tarde}, {sempre} «siempre», {depressa} «deprisa». Hay también grupos de palabras: {de repente}, {às vezes} «a veces», {face a face} «cara a cara», {em verdade} «en verdad».
+
+## muito
+
+Ante nombre, {muito} concuerda: {muitas casas} «muchas casas». Ante adjetivo o junto a verbo es adverbio y no cambia: {casas muito altas} «casas muy altas», {elas choraram muito} «ellas lloraron mucho». El portugués usa la misma palabra para «muy» y «mucho».
+>
+v mansamente: com calma | gently | mansamente
+v fielmente: com lealdade | faithfully | fielmente
+v depressa: com rapidez | quickly | deprisa
+v somente: apenas | only | solamente
+v bem: de modo bom | well | bien
+v logo: em pouco tempo | soon | pronto
+v cedo: antes da hora comum | early | temprano
+v tarde: depois da hora comum | late | tarde
+v agora: neste momento | now | ahora
+v então: nesse tempo; nesse caso | then | entonces
+r Feminino do adjetivo + {-mente}. | Feminine of the adjective + {-mente}. | Femenino del adjetivo + {-mente}.
+r O acento gráfico cai: {fácil}, {facilmente}. | The written accent drops: {fácil}, {facilmente}. | El acento escrito cae: {fácil}, {facilmente}.
+r {muito} antes de adjetivo não muda. | {muito} before an adjective does not change. | {muito} ante adjetivo no cambia.
+n Mal e mau | Mal and mau | Mal y mau :: {mal} é o contrário de {bem}: {falou mal}. {mau} é o contrário de {bom}: {um homem mau}. No Brasil soam quase iguais; troque por {bem} ou {bom} para decidir. | {mal} is the opposite of {bem}: {falou mal} "he spoke badly". {mau} is the opposite of {bom}: {um homem mau} "a bad man". In Brazil they sound almost the same; swap in {bem} or {bom} to decide. | {mal} es lo contrario de {bem}: {falou mal} «habló mal». {mau} es lo contrario de {bom}: {um homem mau} «un hombre malo». En Brasil suenan casi igual; cambia por {bem} o {bom} para decidir.
+x guia-me mansamente a águas tranquilas [PSA.23.2] :: Conduz-me com calma até águas paradas. | He gently leads me to still waters. | Me guía mansamente a aguas tranquilas.
+x Trazei depressa a melhor roupa [LUK.15.22] :: Tragam rápido a roupa mais bonita. | Quickly bring the best robe. | Traed deprisa la mejor ropa.
+x mas, então, veremos face a face [1CO.13.12] :: Mas, nesse dia, veremos de frente. | But then we shall see face to face. | Pero entonces veremos cara a cara.
+x dize somente uma palavra [MAT.8.8] :: Fala apenas uma palavra. | Just say one word. | Di solamente una palabra.
+t Do adjetivo ao advérbio | From adjective to adverb | Del adjetivo al adverbio
+h Adjetivo | Adjective | Adjetivo || Feminino | Feminine | Femenino || Advérbio | Adverb | Adverbio
+- claro || clara || claramente
+- santo || santa || santamente
+- justo || justa || justamente
+- fácil || fácil || facilmente
+- feliz || feliz || felizmente
+- suave || suave || suavemente
+? Qual é o advérbio de {único}? | What is the adverb of {único}? | ¿Cuál es el adverbio de {único}? :: unicamente ;; únicamente ;; unicomente :: Usa-se o feminino {única}, e o acento cai. | The feminine {única} is used, and the accent drops. | Se usa el femenino {única}, y el acento cae.
+_ Forme o advérbio de {justo}: «Ele julga ___». | Form the adverb of {justo}: "Ele julga ___" ("he judges justly"). | Forma el adverbio de {justo}: «Ele julga ___» («juzga con justicia»). :: justamente :: Passe primeiro pelo feminino. | Go through the feminine first. | Pasa primero por el femenino. :: {justa} + {-mente} dá {justamente}. | {justa} + {-mente} gives {justamente}. | {justa} + {-mente} da {justamente}.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: As águas são muito tranquilas. ;; As águas são muitas tranquilas. ;; As águas são muita tranquilas. :: Antes de adjetivo, {muito} é advérbio e não muda. | Before an adjective, {muito} is an adverb and does not change. | Ante adjetivo, {muito} es adverbio y no cambia.
+& Ligue o advérbio ao contrário. | Match the adverb with its opposite. | Une el adverbio con su contrario. :: bem = mal ;; cedo = tarde ;; sempre = nunca ;; aqui = ali :: São advérbios curtos, sem {-mente}. | They are short adverbs, without {-mente}. | Son adverbios cortos, sin {-mente}.
+
+# O advérbio: o lugar na frase | The adverb: its place in the sentence | El adverbio: el lugar en la frase
+~ já não existe, só Pedro, agora conheço
+@ adv
+% REV.21.1, MRK.4.41, LUK.15.21, 1CO.13.12
+<pt
+O advérbio tem mais liberdade que outras palavras, mas o lugar muda o destaque e, às vezes, o sentido.
+
+## Tempo no começo ou no fim
+
+{Ontem ele chegou}, {Ele chegou ontem}. No começo, o tempo vira cenário. A Almeida separa com vírgulas: {agora, conheço em parte}.
+
+## Modo depois do verbo
+
+O «como» costuma vir logo depois do verbo: {falou claramente}, {guia-me mansamente}.
+
+## sempre, nunca, já, ainda
+
+Costumam vir antes do verbo: {nunca morrerá}, {ainda estava longe}. {já} é «desde agora» ou «antes disto»: {já chegou}.
+
+## já não e não mais
+
+{já não existe} «deixou de existir». A fala do Brasil prefere {não existe mais}. As duas dizem que algo acabou.
+
+## só e até
+
+Ficam junto da palavra que destacam. {Só Pedro viu Jesus}: ninguém mais viu. {Pedro viu só Jesus}: não viu mais ninguém. {até} é «inclusive»: {até o vento e o mar lhe obedecem}.
+
+## muito
+
+Vem antes do adjetivo e depois do verbo: {muito bom}, {chorou muito}.
+>
+<en
+The adverb has more freedom than other words, but its place changes the emphasis and sometimes the meaning.
+
+## Time at the start or the end
+
+{Ontem ele chegou}, {Ele chegou ontem} "he arrived yesterday". At the start, the time becomes the setting. The Almeida sets it off with commas: {agora, conheço em parte} "now I know in part".
+
+## Manner after the verb
+
+The "how" usually comes right after the verb: {falou claramente} "he spoke clearly", {guia-me mansamente} "he gently leads me".
+
+## sempre, nunca, já, ainda
+
+They usually come before the verb: {nunca morrerá} "will never die", {ainda estava longe} "was still far off". {já} is "already" or "now": {já chegou} "he has already arrived".
+
+## já não and não mais
+
+{já não existe} "no longer exists". Brazilian speech prefers {não existe mais}. Both say that something is over.
+
+## só and até
+
+They stand next to the word they highlight. {Só Pedro viu Jesus} "only Peter saw Jesus": no one else saw him. {Pedro viu só Jesus} "Peter saw only Jesus": he saw no one else. {até} is "even": {até o vento e o mar lhe obedecem} "even the wind and the sea obey him".
+
+## muito
+
+It comes before the adjective and after the verb: {muito bom} "very good", {chorou muito} "wept a lot".
+>
+<es
+El adverbio tiene más libertad que otras palabras, pero el lugar cambia el énfasis y, a veces, el sentido.
+
+## Tiempo al principio o al final
+
+{Ontem ele chegou}, {Ele chegou ontem} «llegó ayer». Al principio, el tiempo se vuelve escenario. La Almeida lo separa con comas: {agora, conheço em parte} «ahora conozco en parte».
+
+## Modo después del verbo
+
+El «cómo» suele ir justo después del verbo: {falou claramente} «habló claramente», {guia-me mansamente}.
+
+## sempre, nunca, já, ainda
+
+Suelen ir antes del verbo: {nunca morrerá} «nunca morirá», {ainda estava longe} «todavía estaba lejos». {já} es «ya»: {já chegou} «ya llegó».
+
+## já não y não mais
+
+{já não existe} «ya no existe». El habla de Brasil prefiere {não existe mais}, literalmente «no existe más». Las dos dicen que algo terminó.
+
+## só y até
+
+Van junto a la palabra que destacan. {Só Pedro viu Jesus} «solo Pedro vio a Jesús»: nadie más lo vio. {Pedro viu só Jesus} «Pedro vio solo a Jesús»: no vio a nadie más. {até} es «hasta, incluso»: {até o vento e o mar lhe obedecem} «hasta el viento y el mar le obedecen».
+
+## muito
+
+Va antes del adjetivo y después del verbo: {muito bom} «muy bueno», {chorou muito} «lloró mucho».
+>
+v já: desde agora; antes disto | already; now | ya
+v ainda: até agora | still, yet | todavía
+v só: apenas | only | solo
+v até: inclusive; não além de | even; until | hasta, incluso
+v longe: a grande distância | far | lejos
+v parte: porção de um todo | part | parte
+v digno: que merece | worthy | digno
+v chegar: vir ao lugar de destino | to arrive | llegar
+v existir: ter existência | to exist | existir
+v vento: ar em movimento | wind | viento
+v mar: grande água salgada | sea | mar
+r {só} e {até} ficam junto da palavra destacada. | {só} and {até} stand next to the highlighted word. | {só} y {até} van junto a la palabra destacada.
+r {já não} + verbo diz o mesmo que {não} + verbo + {mais}. | {já não} + verb says the same as {não} + verb + {mais}. | {já não} + verbo dice lo mismo que {não} + verbo + {mais}.
+r {muito} antes do adjetivo, depois do verbo. | {muito} before the adjective, after the verb. | {muito} antes del adjetivo, después del verbo.
+n O adjetivo só | The adjective só | El adjetivo só :: {só} também é adjetivo, «sozinho», e então tem plural: {eles estão sós}. O advérbio «apenas» não muda: {só eles vieram}. | {só} is also an adjective, "alone", and then has a plural: {eles estão sós} "they are alone". The adverb "only" does not change: {só eles vieram} "only they came". | {só} también es adjetivo, «solo, sin compañía», y entonces tiene plural: {eles estão sós} «están solos». El adverbio «solamente» no cambia: {só eles vieram} «solo ellos vinieron».
+x o mar já não existe [REV.21.1] :: O mar deixou de existir. | The sea no longer exists. | El mar ya no existe.
+x até o vento e o mar lhe obedecem [MRK.4.41] :: O vento e o mar também cumprem suas ordens. | Even the wind and the sea obey him. | Hasta el viento y el mar le obedecen.
+x já não sou digno de ser chamado teu filho [LUK.15.21] :: Não mereço mais o nome de teu filho. | I am no longer worthy to be called your son. | Ya no soy digno de ser llamado tu hijo.
+x agora, conheço em parte [1CO.13.12] :: Por enquanto, meu conhecimento é incompleto. | Now I know in part. | Ahora conozco en parte.
+t O lugar habitual | The usual place | El lugar habitual
+h Tipo | Type | Tipo || Lugar | Place | Lugar || Exemplo | Example | Ejemplo
+- tempo | time | tiempo || começo ou fim | start or end | principio o final || Hoje ele veio.
+- modo | manner | modo || depois do verbo | after the verb | después del verbo || Falou bem.
+- frequência | frequency | frecuencia || antes do verbo | before the verb | antes del verbo || Ele sempre ora.
+- destaque | emphasis | énfasis || junto da palavra | next to the word | junto a la palabra || Só Deus sabe.
+? Qual frase diz que ninguém mais orou? | Which sentence says that no one else prayed? | ¿Qué frase dice que nadie más oró? :: Só Maria orou. ;; Maria só orou. ;; Maria orou só ontem. :: {só} antes de {Maria} limita a pessoa. Antes de {orou}, limita a ação. | {só} before {Maria} limits the person. Before {orou} it limits the action. | {só} ante {Maria} limita la persona. Ante {orou} limita la acción.
+_ Complete com o sentido de «inclusive»: «___ os reis vieram». | Fill in with the meaning "even": "___ os reis vieram". | Completa con el sentido de «incluso»: «___ os reis vieram». :: até :: Tem três letras e acento. | It has three letters and an accent. | Tiene tres letras y acento. :: {até} junto de {os reis} mostra que nem eles faltaram. | {até} next to {os reis} shows that they came too, beyond expectation. | {até} junto a {os reis} muestra que ni ellos faltaron.
+? {Ele já não mora aqui} quer dizer: | {Ele já não mora aqui} means: | {Ele já não mora aqui} quiere decir: :: morava e deixou de morar | he used to live here and stopped | vivía aquí y se mudó ;; nunca morou | he never lived here | nunca vivió aquí ;; vai morar em breve | he will live here soon | va a vivir aquí pronto :: {já não} marca que algo terminou. | {já não} marks that something has ended. | {já não} marca que algo terminó.
+& Ligue a frase ao seu sentido. | Match the phrase with its meaning. | Une la frase con su sentido. :: já não chora = não chora mais ;; ainda não chora = não chora por enquanto ;; nunca chora = não chora em tempo nenhum ;; só chora = não faz outra coisa :: O advérbio antes do verbo muda o sentido inteiro. | The adverb before the verb changes the whole meaning. | El adverbio ante el verbo cambia todo el sentido.
+
+# A negação | Negation | La negación
+~ não, nunca, ninguém, nada, nem
+@ adv
+% LUK.15.16, JHN.1.18, MAT.6.15, REV.21.4
+<pt
+{não} vem antes do verbo: {não temo}. Se há pronome pequeno, ele fica entre os dois: {não o viu}.
+
+## As palavras negativas
+
+{ninguém}, {nada}, {nunca}, {nenhum}. Antes do verbo, elas bastam: {ninguém lhe dava nada}. Depois do verbo, pedem {não} antes: {não vi ninguém}, {não disse nada}. As duas negativas não se anulam; elas se reforçam.
+
+## nem
+
+{nem} é «e não»: {nem pranto, nem clamor, nem dor}. Também quer dizer «nem sequer»: {nem Pedro entendeu}.
+
+## sem e senão
+
+{sem} é a falta: {sem ele}. {senão} é «a não ser»: {ninguém vem senão por mim}. Separado, {se não} é condição: {se não vier}.
+
+## algum depois do nome
+
+{mal algum} quer dizer «nenhum mal». Antes do nome, {algum mal} é positivo: «um mal qualquer».
+
+## A Almeida antiga
+
+Às vezes o pronome vem antes de {não}: {vos não perdoará} em lugar de {não vos perdoará}. É ordem antiga, com o mesmo sentido.
+
+## Na fala
+
+No Brasil ouve-se {não vou não}. O segundo {não} reforça.
+>
+<en
+{não} comes before the verb: {não temo} "I do not fear". If there is a small pronoun, it stands between the two: {não o viu} "did not see him".
+
+## The negative words
+
+{ninguém} "no one", {nada} "nothing", {nunca} "never", {nenhum} "no, none". Before the verb they are enough: {ninguém lhe dava nada} "no one gave him anything". After the verb they need {não} in front: {não vi ninguém} "I saw no one", {não disse nada} "he said nothing". Unlike standard English, the two negatives do not cancel out; they reinforce each other.
+
+## nem
+
+{nem} is "nor": {nem pranto, nem clamor, nem dor} "nor weeping, nor crying, nor pain". It also means "not even": {nem Pedro entendeu} "not even Peter understood".
+
+## sem and senão
+
+{sem} is "without": {sem ele} "without him". {senão} is "except": {ninguém vem senão por mim} "no one comes except through me". Written apart, {se não} is a condition: {se não vier} "if he does not come".
+
+## algum after the noun
+
+{mal algum} means "no evil". Before the noun, {algum mal} is positive: "some evil".
+
+## The older Almeida
+
+Sometimes the pronoun comes before {não}: {vos não perdoará} instead of {não vos perdoará} "will not forgive you". It is an old order with the same meaning.
+
+## In speech
+
+In Brazil one hears {não vou não} "I'm not going". The second {não} reinforces.
+>
+<es
+{não} va antes del verbo: {não temo} «no temo». Si hay pronombre pequeño, queda entre los dos: {não o viu} «no lo vio».
+
+## Las palabras negativas
+
+{ninguém} «nadie», {nada}, {nunca}, {nenhum} «ningún, ninguno». Antes del verbo bastan: {ninguém lhe dava nada} «nadie le daba nada». Después del verbo piden {não} delante: {não vi ninguém} «no vi a nadie», {não disse nada} «no dijo nada». Funciona como en español.
+
+## nem
+
+{nem} es «ni»: {nem pranto, nem clamor, nem dor} «ni llanto, ni clamor, ni dolor». También quiere decir «ni siquiera»: {nem Pedro entendeu} «ni Pedro entendió».
+
+## sem y senão
+
+{sem} es «sin»: {sem ele} «sin él». {senão} es «sino, excepto»: {ninguém vem senão por mim} «nadie viene sino por mí». Separado, {se não} es condición: {se não vier} «si no viene».
+
+## algum después del nombre
+
+{mal algum} quiere decir «ningún mal», como «mal alguno». Antes del nombre, {algum mal} es positivo: «algún mal».
+
+## La Almeida antigua
+
+A veces el pronombre va antes de {não}: {vos não perdoará} en lugar de {não vos perdoará} «no os perdonará». Es un orden antiguo, con el mismo sentido.
+
+## En el habla
+
+En Brasil se oye {não vou não} «no voy, no». El segundo {não} refuerza.
+>
+v não: palavra que nega | no, not | no
+v nenhum: nem um só | no, none | ningún, ninguno
+v nem: e não | nor, not even | ni
+v dor: sofrimento | pain | dolor
+v pranto: choro | weeping | llanto
+v clamor: grito de sofrimento | crying | clamor
+v morte: fim da vida | death | muerte
+v ofensas=ofensa: faltas contra alguém | offences | ofensas
+v visto=ver: enxergado | seen | visto
+v entender: compreender | to understand | entender
+r {não} + pronome + verbo. | {não} + pronoun + verb. | {não} + pronombre + verbo.
+r Negativa depois do verbo pede {não} antes. | A negative word after the verb needs {não} in front. | Negativa después del verbo pide {não} antes.
+r {nem} liga negativas: {nem} … {nem} … | {nem} links negatives: {nem} … {nem} … | {nem} enlaza negativas: {nem} … {nem} …
+n Alguém em João 1.18 | Alguém in John 1:18 | Alguém en Juan 1.18 :: {Deus nunca foi visto por alguém} usa {alguém} depois da negação, como no português antigo. Hoje se diz {por ninguém}. | {Deus nunca foi visto por alguém} "no one has ever seen God" uses {alguém} after the negation, as in older Portuguese. Today one says {por ninguém}. | {Deus nunca foi visto por alguém} «Dios nunca fue visto por nadie» usa {alguém} tras la negación, como en el portugués antiguo. Hoy se dice {por ninguém}.
+x ninguém lhe dava nada [LUK.15.16] :: Nenhuma pessoa dava coisa alguma a ele. | No one gave him anything. | Nadie le daba nada.
+x Deus nunca foi visto por alguém. [JHN.1.18] :: Ninguém jamais viu a Deus. | No one has ever seen God. | Nadie ha visto jamás a Dios.
+x não haverá mais morte, nem pranto, nem clamor, nem dor [REV.21.4] :: Acabarão a morte, o choro, o grito e o sofrimento. | There will be no more death, nor weeping, nor crying, nor pain. | No habrá más muerte, ni llanto, ni clamor, ni dolor.
+x também vosso Pai vos não perdoará as vossas ofensas [MAT.6.15] :: Vosso Pai também não perdoará as faltas de vocês. | Your Father will not forgive your offences either. | Tampoco vuestro Padre os perdonará vuestras ofensas.
+t Antes ou depois do verbo | Before or after the verb | Antes o después del verbo
+h Antes | Before | Antes || Depois | After | Después || Sentido | Meaning | Sentido
+- Ninguém veio. || Não veio ninguém. || nenhuma pessoa veio | no one came | nadie vino
+- Nada faltou. || Não faltou nada. || tudo estava lá | nothing was missing | no faltó nada
+- Nunca menti. || Não menti nunca. || em tempo nenhum | I never lied | nunca mentí
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Não vi ninguém. ;; Vi ninguém. ;; Vi não ninguém. :: {ninguém} está depois do verbo, e por isso {não} vem antes. | {ninguém} is after the verb, so {não} comes before it. | {ninguém} está después del verbo, y por eso {não} va antes.
+_ Complete com «nenhuma pessoa», numa palavra: «___ conhece o futuro». | Fill in with "no one": "___ conhece o futuro". | Completa con «ninguna persona», en una palabra: «___ conhece o futuro». :: ninguém :: É o contrário de {alguém}. | It is the opposite of {alguém}. | Es lo contrario de {alguém}. :: Antes do verbo, {ninguém} basta para negar. | Before the verb, {ninguém} is enough to negate. | Antes del verbo, {ninguém} basta para negar.
+? {não temo mal algum} quer dizer: | {não temo mal algum} means: | {não temo mal algum} quiere decir: :: não temo nenhum mal | I fear no evil | no temo ningún mal ;; temo um certo mal | I fear a certain evil | temo cierto mal ;; não temo todos, só alguns | I do not fear all evils, only some | no temo todos, solo algunos :: Depois do nome, {algum} é negativo. | After the noun, {algum} is negative. | Después del nombre, {algum} es negativo.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: nem = e não | nor | ni ;; sem = na falta de | without | sin ;; senão = a não ser | except | sino, excepto ;; se não = no caso de não | if not | si no :: {senão}, junto, é exceção; {se não}, separado, é condição. | {senão}, one word, is an exception; {se não}, two words, is a condition. | {senão}, junto, es excepción; {se não}, separado, es condición.
+
+# Os números | Numbers | Los números
+~ dois, duas, doze, duzentos, primeiro
+@ art
+% LUK.15.4, JHN.21.11, MRK.6.44, GEN.1.5
+<pt
+Os números que contam são cardinais; os que põem em ordem são ordinais.
+
+## Os que têm feminino
+
+{um}, {uma}; {dois}, {duas}; e as centenas de duzentos a novecentos: {duzentos}, {duzentas}. {dois filhos}, {duas ovelhas}. De {três} a {cem} e em {mil}, a forma é uma só, salvo quando acaba em {um} ou {dois}: {vinte e duas casas}.
+
+## cem e cento
+
+{cem} é o número redondo: {cem ovelhas}. Com algo a mais, {cento e}: {cento e um}.
+
+## O e que liga
+
+Põe-se {e} entre centena, dezena e unidade: {cento e cinquenta e três}. O português repete o {e}.
+
+## mil e milhão
+
+{mil} não muda: {cinco mil homens}. {milhão} é nome, tem plural e pede {de}: {dois milhões de pessoas}.
+
+## Os ordinais
+
+{primeiro}, {segundo}, {terceiro}, {quarto}, {quinto}, {sexto}, {sétimo}, {oitavo}, {nono}, {décimo}. Combinam com o nome: {terceira vez}. Costumam vir antes; em Gênesis vêm depois, {o dia primeiro}.
+
+## Grupos
+
+{uma dúzia} são doze. {ambos} é «os dois»: {ambos vieram}.
+>
+<en
+Numbers that count are cardinals; numbers that put in order are ordinals.
+
+## Those with a feminine
+
+{um}, {uma} "one"; {dois}, {duas} "two"; and the hundreds from two hundred to nine hundred: {duzentos}, {duzentas}. {dois filhos} "two sons", {duas ovelhas} "two sheep". From {três} to {cem} and in {mil} there is one form, except when it ends in {um} or {dois}: {vinte e duas casas} "twenty-two houses".
+
+## cem and cento
+
+{cem} is the round number: {cem ovelhas} "a hundred sheep". With something more, {cento e}: {cento e um} "a hundred and one".
+
+## The linking e
+
+Put {e} "and" between hundreds, tens and units: {cento e cinquenta e três} "a hundred and fifty-three". Portuguese repeats the {e}.
+
+## mil and milhão
+
+{mil} "thousand" does not change: {cinco mil homens} "five thousand men". {milhão} "million" is a noun, has a plural and takes {de}: {dois milhões de pessoas} "two million people".
+
+## The ordinals
+
+{primeiro}, {segundo}, {terceiro}, {quarto}, {quinto}, {sexto}, {sétimo}, {oitavo}, {nono}, {décimo}: "first" to "tenth". They agree with the noun: {terceira vez} "third time". They usually come before it; in Genesis they come after, {o dia primeiro} "the first day".
+
+## Groups
+
+{uma dúzia} is a dozen. {ambos} is "both": {ambos vieram} "both came".
+>
+<es
+Los números que cuentan son cardinales; los que ordenan son ordinales.
+
+## Los que tienen femenino
+
+{um}, {uma} «uno, una»; {dois}, {duas} «dos»; y las centenas de doscientos a novecientos: {duzentos}, {duzentas}. {dois filhos} «dos hijos», {duas ovelhas} «dos ovejas»: en español «dos» no cambia. De {três} a {cem} y en {mil} hay una sola forma, salvo cuando acaba en {um} o {dois}: {vinte e duas casas} «veintidós casas».
+
+## cem y cento
+
+{cem} es el número redondo: {cem ovelhas} «cien ovejas». Con algo más, {cento e}: {cento e um} «ciento uno».
+
+## La e que enlaza
+
+Se pone {e} «y» entre centena, decena y unidad: {cento e cinquenta e três} «ciento cincuenta y tres». El portugués repite la {e}.
+
+## mil y milhão
+
+{mil} no cambia: {cinco mil homens} «cinco mil hombres». {milhão} «millón» es nombre, tiene plural y pide {de}: {dois milhões de pessoas} «dos millones de personas».
+
+## Los ordinales
+
+{primeiro}, {segundo}, {terceiro}, {quarto}, {quinto}, {sexto}, {sétimo}, {oitavo}, {nono}, {décimo}: de «primero» a «décimo». Concuerdan con el nombre: {terceira vez} «tercera vez». Suelen ir antes; en Génesis van después, {o dia primeiro} «el día primero».
+
+## Grupos
+
+{uma dúzia} son doce. {ambos} es «los dos»: {ambos vieram} «ambos vinieron».
+>
+v dois: 2 | two | dos
+v cinco: 5 | five | cinco
+v doze: 12 | twelve | doce
+v cem: 100 | a hundred | cien
+v mil: 1.000 | thousand | mil
+v milhão: mil vezes mil | million | millón
+v primeiro: que vem antes de todos | first | primero
+v terceira=terceiro: que vem depois da segunda | third (feminine) | tercera
+v dúzia: grupo de doze | dozen | docena
+v ambos: os dois | both | ambos
+v vez: ocasião | time, occasion | vez
+r {dois}, {duas} e {duzentos}, {duzentas} combinam com o nome. | {dois}, {duas} and {duzentos}, {duzentas} agree with the noun. | {dois}, {duas} y {duzentos}, {duzentas} concuerdan con el nombre.
+r {e} entre centena, dezena e unidade. | {e} between hundreds, tens and units. | {e} entre centena, decena y unidad.
+r {milhão} pede {de} antes do nome; {mil} não pede. | {milhão} takes {de} before the noun; {mil} does not. | {milhão} pide {de} ante el nombre; {mil} no.
+n Dezesseis e bilhão | Dezesseis and bilhão | Dezesseis y bilhão :: No Brasil escreve-se {dezesseis}, {dezessete}, {dezenove}; em Portugal, {dezasseis}, {dezassete}, {dezanove}. {bilhão} no Brasil são mil milhões. | Brazil writes {dezesseis} "16", {dezessete} "17", {dezenove} "19"; Portugal writes {dezasseis}, {dezassete}, {dezanove}. {bilhão} in Brazil is a thousand million. | En Brasil se escribe {dezesseis} «16», {dezessete} «17», {dezenove} «19»; en Portugal, {dezasseis}, {dezassete}, {dezanove}. {bilhão} en Brasil son mil millones, no un «billón» español.
+x tendo cem ovelhas e perdendo uma delas [LUK.15.4] :: Se tem 100 ovelhas e perde 1. | Having a hundred sheep and losing one of them. | Teniendo cien ovejas y perdiendo una de ellas.
+x cento e cinquenta e três grandes peixes [JHN.21.11] :: 153 peixes grandes. | A hundred and fifty-three large fish. | Ciento cincuenta y tres peces grandes.
+x eram quase cinco mil homens [MRK.6.44] :: Perto de 5.000 homens. | They were almost five thousand men. | Eran casi cinco mil hombres.
+x E foi a tarde e a manhã: o dia primeiro. [GEN.1.5] :: Houve tarde e manhã, o primeiro dia. | And there was evening and morning: the first day. | Y fue la tarde y la mañana: el día primero.
+t Números úteis | Useful numbers | Números útiles
+h Número | Number | Número || Cardinal || Ordinal
+- 1 || um, uma || primeiro
+- 2 || dois, duas || segundo
+- 3 || três || terceiro
+- 7 || sete || sétimo
+- 10 || dez || décimo
+- 12 || doze || décimo segundo
+- 40 || quarenta || quadragésimo
+- 100 || cem || centésimo
+? «200 ovelhas» se lê: | "200 sheep" is read: | «200 ovejas» se lee: :: duzentas ovelhas ;; duzentos ovelhas ;; dois cem ovelhas :: As centenas combinam com o nome, e {ovelhas} é feminino. | The hundreds agree with the noun, and {ovelhas} is feminine. | Las centenas concuerdan con el nombre, y {ovelhas} es femenino.
+_ Escreva o número 2: «___ mulheres vieram». | Write the number 2: "___ mulheres vieram". | Escribe el número 2: «___ mulheres vieram». :: duas :: {mulheres} é feminino. | {mulheres} is feminine. | {mulheres} es femenino. :: O número 2 tem feminino em português: {dois homens}, {duas mulheres}. | The number 2 has a feminine in Portuguese: {dois homens}, {duas mulheres}. | El número 2 tiene femenino en portugués: {dois homens}, {duas mulheres}.
+? Qual está certo? | Which one is right? | ¿Cuál es correcto? :: três milhões de homens ;; três milhões homens ;; três milhão de homens :: {milhão} é nome: vai ao plural e pede {de}. | {milhão} is a noun: it goes to the plural and takes {de}. | {milhão} es nombre: va al plural y pide {de}.
+& Ligue o cardinal ao ordinal. | Match the cardinal with the ordinal. | Une el cardinal con el ordinal. :: três = terceiro ;; cinco = quinto ;; sete = sétimo ;; nove = nono :: Os ordinais até dez são palavras próprias e se decoram. | The ordinals up to ten are words of their own and are memorized. | Los ordinales hasta diez son palabras propias y se memorizan.

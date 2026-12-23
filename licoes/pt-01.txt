@@ -1,0 +1,990 @@
+@@ art O artigo e o número | Article and number | El artículo y el número
+@@ verbo O verbo: forma e tempo | The verb: form and tense | El verbo: forma y tiempo
+@@ leit Leitura | Reading | Lectura
+@@ modo Os modos do verbo | The moods of the verb | Los modos del verbo
+@@ pron Os pronomes | Pronouns | Los pronombres
+@@ sint A frase | The sentence | La frase
+@@ con As palavras de ligação | Linking words | Las palabras de enlace
+@@ sub O substantivo | The noun | El sustantivo
+@@ adv O adjetivo e o advérbio | Adjective and adverb | El adjetivo y el adverbio
+
+# O artigo, o gênero e o número | Article, gender and number | El artículo, el género y el número
+~ o livro, a casa, os livros, as casas
+@ art
+% JHN.1.1, JHN.1.5, PSA.23.1
+<pt
+Em português todo substantivo, a palavra que dá nome às coisas, é masculino ou feminino. O artigo mostra qual: {o livro} é masculino, {a casa} é feminino.
+
+## O artigo definido
+
+{o}, {a}, {os}, {as} apontam algo já conhecido: {o Verbo}, {a luz}, {os céus}, {as trevas}. O artigo combina com o nome em gênero e em número.
+
+## O artigo indefinido
+
+{um}, {uma}, {uns}, {umas} apresentam algo novo: {um homem} «certo homem», {uma mesa} «certa mesa».
+
+## O gênero e o número
+
+Em geral, nome em {-o} é masculino e nome em {-a} é feminino. Com outros finais, aprende-se o nome junto do artigo: {a luz}, {o pastor}, {a carne}. Depois de vogal, o plural ganha {-s}: {casa}, {casas}.
+
+## O artigo que se junta
+
+O artigo se une às preposições {de}, {em}, {a} e {por}: {de} + {o} dá {do}, {em} + {o} dá {no}, {a} + {o} dá {ao}, {por} + {o} dá {pelo}. A Bíblia começa assim: {No princípio}, isto é, {em} + {o} {princípio}. Não se escreve separado.
+>
+<en
+Every Portuguese noun, the word that names a thing, is masculine or feminine. The article shows which: {o livro} "the book" is masculine, {a casa} "the house" is feminine.
+
+## The definite article
+
+{o}, {a}, {os}, {as} are all "the": {o Verbo} "the Word", {a luz} "the light", {os céus} "the heavens", {as trevas} "the darkness". The article agrees with the noun in gender and number.
+
+## The indefinite article
+
+{um}, {uma} are "a, an" and {uns}, {umas} are "some": {um homem} "a man", {uma mesa} "a table".
+
+## Gender and number
+
+As a rule, a noun in {-o} is masculine and one in {-a} is feminine. With other endings, learn the noun together with its article: {a luz} "the light", {o pastor} "the shepherd", {a carne} "the flesh". After a vowel, the plural adds {-s}: {casa}, {casas}.
+
+## The article that joins
+
+The article merges with the prepositions {de} "of", {em} "in", {a} "to" and {por} "by": {de} + {o} gives {do}, {em} + {o} gives {no}, {a} + {o} gives {ao}, {por} + {o} gives {pelo}. The Bible opens this way: {No princípio} "in the beginning", that is, {em} + {o} {princípio}. They are not written apart.
+>
+<es
+En portugués todo sustantivo, la palabra que nombra las cosas, es masculino o femenino. El artículo muestra cuál: {o livro} «el libro» es masculino, {a casa} «la casa» es femenino.
+
+## El artículo definido
+
+{o}, {a}, {os}, {as} son «el, la, los, las»: {o Verbo} «el Verbo», {a luz} «la luz», {os céus} «los cielos», {as trevas} «las tinieblas». El artículo concuerda con el nombre en género y número.
+
+## El artículo indefinido
+
+{um}, {uma}, {uns}, {umas} son «un, una, unos, unas»: {um homem} «un hombre», {uma mesa} «una mesa».
+
+## El género y el número
+
+En general, el nombre en {-o} es masculino y el nombre en {-a} es femenino. Con otros finales, aprende el nombre junto con su artículo: {a luz} «la luz», {o pastor} «el pastor», {a carne} «la carne». Tras vocal, el plural añade {-s}: {casa}, {casas}.
+
+## El artículo que se une
+
+El artículo se une a las preposiciones {de}, {em} «en», {a} y {por}: {de} + {o} da {do}, {em} + {o} da {no}, {a} + {o} da {ao}, {por} + {o} da {pelo}. El español solo une «del» y «al». La Biblia empieza así: {No princípio} «en el principio», es decir, {em} + {o} {princípio}. No se escribe separado.
+>
+v livro: obra escrita | book | libro
+v casa: moradia | house | casa
+v princípio: começo | beginning | principio
+v verbo: palavra | word; verb | palabra; verbo
+v luz: claridade | light | luz
+v trevas: escuridão | darkness | tinieblas
+v pastor: quem cuida das ovelhas | shepherd | pastor
+v mesa: móvel para comer | table | mesa
+v céus=céu: o alto, onde Deus habita | heavens | cielos
+v homem: pessoa; varão | man | hombre
+r O artigo combina com o nome: {o livro}, {os livros}, {a casa}, {as casas}. | The article agrees with the noun: {o livro}, {os livros}, {a casa}, {as casas}. | El artículo concuerda con el nombre: {o livro}, {os livros}, {a casa}, {as casas}.
+r Depois de vogal, em geral, o plural ganha {-s}. | After a vowel, the plural usually adds {-s}. | Tras vocal, en general, el plural añade {-s}.
+r {de}, {em}, {a} e {por} se juntam ao artigo: {do}, {no}, {ao}, {pelo}. | {de}, {em}, {a} and {por} merge with the article: {do}, {no}, {ao}, {pelo}. | {de}, {em}, {a} y {por} se unen al artículo: {do}, {no}, {ao}, {pelo}.
+n Nomes em -a masculinos | Masculine nouns in -a | Nombres masculinos en -a :: O final ajuda, mas não decide: {o dia} é masculino e termina em {-a}. O artigo é o guia seguro. | The ending helps but does not decide: {o dia} "the day" is masculine and ends in {-a}. The article is the safe guide. | El final ayuda, pero no decide: {o dia} «el día» es masculino y termina en {-a}. El artículo es la guía segura.
+x No princípio, era o Verbo [JHN.1.1] :: No começo, a Palavra já existia. | In the beginning was the Word. | En el principio era el Verbo.
+x a luz resplandece nas trevas [JHN.1.5] :: A claridade brilha na escuridão. | The light shines in the darkness. | La luz resplandece en las tinieblas.
+x O SENHOR é o meu pastor [PSA.23.1] :: É o SENHOR quem cuida de mim. | The LORD is my shepherd. | El SEÑOR es mi pastor.
+t As uniões com o artigo | Joining with the article | Las uniones con el artículo
+h Preposição | Preposition | Preposición || + o || + a || + os || + as
+- de || do || da || dos || das
+- em || no || na || nos || nas
+- a || ao || à || aos || às
+- por || pelo || pela || pelos || pelas
+? Qual é o plural de {o livro}? | What is the plural of {o livro}? | ¿Cuál es el plural de {o livro}? :: os livros ;; o livros ;; as livros :: O artigo e o nome vão juntos para o plural, e {livro} é masculino. | Article and noun go to the plural together, and {livro} is masculine. | El artículo y el nombre pasan juntos al plural, y {livro} es masculino.
+_ Junte {em} ao artigo: «a luz ___ trevas». | Join {em} to the article: "a luz ___ trevas" ("the light in the darkness"). | Une {em} al artículo: «a luz ___ trevas» («la luz en las tinieblas»). :: nas :: {trevas} é feminino plural. | {trevas} is feminine plural. | {trevas} es femenino plural. :: {em} + {as} dá {nas}. | {em} + {as} gives {nas}. | {em} + {as} da {nas}.
+? Como se sabe que {luz} é feminino? | How do you know that {luz} is feminine? | ¿Cómo se sabe que {luz} es femenino? :: pelo artigo: a luz | by the article: a luz | por el artículo: a luz ;; pela letra z | by the letter z | por la letra z ;; pelo plural em -s | by the plural in -s | por el plural en -s :: O final em consoante não mostra o gênero, mas {a} mostra. | The final consonant does not show the gender, but {a} does. | La consonante final no muestra el género, pero {a} sí.
+& Ligue a união às duas partes. | Match the joined form with its two parts. | Une la forma con sus dos partes. :: do = de + o ;; na = em + a ;; ao = a + o ;; pela = por + a :: A preposição e o artigo viram uma palavra só. | Preposition and article become a single word. | La preposición y el artículo forman una sola palabra.
+
+# Sete verbos essenciais | Seven essential verbs | Siete verbos esenciales
+~ sou, estou, tenho, vou, venho, faço, digo
+@ verbo
+% JHN.14.5-6, PSA.23.4, MRK.4.40
+<pt
+{ser}, {estar}, {ter}, {ir}, {vir}, {fazer} e {dizer} são irregulares e aparecem em quase toda página.
+
+## As pessoas
+
+O verbo muda com quem age: {eu}, {tu}, {ele}, {nós}, {vós}, {eles}. A Almeida usa {tu} para falar com um só e {vós} para falar com vários. No Brasil de hoje, o mais comum é {você} e {vocês}, com o verbo na forma de {ele} e {eles}: {vós sois} diz o mesmo que {vocês são}.
+
+## ser e estar
+
+{ser} diz o que alguém é: {Deus é amor}. {estar} diz onde ou em que estado se está: {tu estás comigo}, {ele está triste}.
+
+## ter, ir, vir
+
+{tenho fé} «possuo fé». {vou} é o movimento para lá, {venho} é o movimento para cá: {ninguém vem ao Pai}.
+
+## O acento que mostra o plural
+
+{ele tem}, {eles têm}; {ele vem}, {eles vêm}. O som é quase o mesmo no Brasil, e a escrita marca o plural com acento circunflexo.
+
+## O pronome pode faltar
+
+O final do verbo já mostra a pessoa: {sou}, {tens}, {fazemos}. Por isso {eu} e {tu} podem faltar.
+>
+<en
+{ser} "be", {estar} "be", {ter} "have", {ir} "go", {vir} "come", {fazer} "do" and {dizer} "say" are irregular and appear on almost every page.
+
+## The persons
+
+The verb changes with the one who acts: {eu} "I", {tu} "you", {ele} "he", {nós} "we", {vós} "you" plural, {eles} "they". The Almeida Bible uses {tu} to one person and {vós} to several, like "thou" and "ye" in old English. In Brazil today, {você} and {vocês} are more common, with the verb form of {ele} and {eles}: {vós sois} says the same as {vocês são} "you are".
+
+## ser and estar
+
+Both are "to be". {ser} says what someone is: {Deus é amor} "God is love". {estar} says where or in what state: {tu estás comigo} "you are with me", {ele está triste} "he is sad".
+
+## ter, ir, vir
+
+{tenho fé} "I have faith". {vou} is movement away, {venho} is movement towards here: {ninguém vem ao Pai} "no one comes to the Father".
+
+## The accent that shows the plural
+
+{ele tem}, {eles têm}; {ele vem}, {eles vêm}. In Brazil they sound almost the same, and writing marks the plural with a circumflex.
+
+## The pronoun may be left out
+
+The ending already shows the person: {sou} "I am", {tens} "you have", {fazemos} "we do". So {eu} and {tu} may be left out.
+>
+<es
+{ser}, {estar}, {ter} «tener», {ir}, {vir} «venir», {fazer} «hacer» y {dizer} «decir» son irregulares y aparecen en casi todas las páginas.
+
+## Las personas
+
+El verbo cambia según quién actúa: {eu} «yo», {tu} «tú», {ele} «él», {nós} «nosotros», {vós} «vosotros», {eles} «ellos». La Biblia Almeida usa {tu} para uno y {vós} para varios. En el Brasil de hoy lo más común es {você} y {vocês}, con el verbo en la forma de {ele} y {eles}, como «usted» y «ustedes»: {vós sois} dice lo mismo que {vocês são}.
+
+## ser y estar
+
+Se reparten el trabajo casi como en español. {ser} dice lo que alguien es: {Deus é amor} «Dios es amor». {estar} dice dónde o en qué estado: {tu estás comigo} «tú estás conmigo», {ele está triste} «él está triste».
+
+## ter, ir, vir
+
+{tenho fé} «tengo fe». {vou} es ir hacia allá, {venho} es venir hacia acá: {ninguém vem ao Pai} «nadie viene al Padre».
+
+## El acento que muestra el plural
+
+{ele tem}, {eles têm}; {ele vem}, {eles vêm}. En Brasil suenan casi igual, y la escritura marca el plural con acento circunflejo.
+
+## El pronombre puede faltar
+
+El final ya muestra la persona: {sou} «soy», {tens} «tienes», {fazemos} «hacemos». Por eso {eu} y {tu} pueden faltar.
+>
+v ser: ter tal natureza | to be (what one is) | ser
+v estar: achar-se em lugar ou estado | to be (where, how) | estar
+v ter: possuir | to have | tener
+v ir: mover-se para lá | to go | ir
+v vir: mover-se para cá | to come | venir
+v fazer: realizar, criar | to do, to make | hacer
+v dizer: falar, afirmar | to say | decir
+v caminho: via, estrada | way | camino
+v verdade: o que é real e certo | truth | verdad
+v fé: confiança em Deus | faith | fe
+r {ser} para o que se é; {estar} para lugar e estado. | {ser} for what one is; {estar} for place and state. | {ser} para lo que se es; {estar} para lugar y estado.
+r {você} pede a forma de {ele}; {vocês}, a de {eles}. | {você} takes the form of {ele}; {vocês}, that of {eles}. | {você} pide la forma de {ele}; {vocês}, la de {eles}.
+r {tem}, {vem} no singular; {têm}, {vêm} no plural. | {tem}, {vem} in the singular; {têm}, {vêm} in the plural. | {tem}, {vem} en singular; {têm}, {vêm} en plural.
+n Duas vezes vimos | Two kinds of vimos | Dos veces vimos :: {vimos} é «nós» do verbo {vir} no presente. A mesma forma é o passado de {ver}: em João 1.14, {vimos a sua glória} é «enxergamos». | {vimos} is the "we" form of {vir} in the present. The same form is the past of {ver}: in John 1:14, {vimos a sua glória} is "we saw his glory". | {vimos} es la forma de «nosotros» de {vir} en presente. La misma forma es el pasado de {ver}: en Juan 1.14, {vimos a sua glória} es «vimos su gloria».
+x Eu sou o caminho, e a verdade, e a vida. [JHN.14.6] :: Sou eu a via, a verdade e a vida. | I am the way, and the truth, and the life. | Yo soy el camino, y la verdad, y la vida.
+x porque tu estás comigo [PSA.23.4] :: Pois tu me acompanhas. | For you are with me. | Porque tú estás conmigo.
+x Ainda não tendes fé? [MRK.4.40] :: Vocês ainda não têm confiança? | Do you still have no faith? | ¿Todavía no tenéis fe?
+x nós não sabemos para onde vais [JHN.14.5] :: Não sabemos qual é o teu destino. | We do not know where you are going. | No sabemos adónde vas.
+t O presente dos sete verbos | The present of the seven verbs | El presente de los siete verbos
+h Verbo | Verb | Verbo || eu || tu || ele, você || nós || vós || eles, vocês
+- ser || sou || és || é || somos || sois || são
+- estar || estou || estás || está || estamos || estais || estão
+- ter || tenho || tens || tem || temos || tendes || têm
+- ir || vou || vais || vai || vamos || ides || vão
+- vir || venho || vens || vem || vimos || vindes || vêm
+- fazer || faço || fazes || faz || fazemos || fazeis || fazem
+- dizer || digo || dizes || diz || dizemos || dizeis || dizem
+? {vós tendes} diz o mesmo que: | {vós tendes} says the same as: | {vós tendes} dice lo mismo que: :: vocês têm ;; você tem ;; nós temos :: {vós} fala com vários, e hoje isso se diz com {vocês}. | {vós} speaks to several people, and today that is said with {vocês}. | {vós} habla a varios, y hoy eso se dice con {vocês}.
+_ Complete: «Nós ___ filhos de Deus» (ser, presente). | Fill in: "Nós ___ filhos de Deus" (ser, present). | Completa: «Nós ___ filhos de Deus» (ser, presente). :: somos :: A pessoa é «nós». | The person is "we". | La persona es «nosotros». :: {somos} é a forma de {nós} do verbo {ser}. | {somos} is the {nós} form of {ser}. | {somos} es la forma de {nós} del verbo {ser}.
+? Qual frase diz onde alguém se acha agora? | Which sentence says where someone is now? | ¿Qué frase dice dónde se halla alguien ahora? :: Ele está no barco. ;; Ele é pastor. ;; Ele é bom. :: O lugar de uma pessoa pede {estar}; as outras frases dizem o que ele é. | A person's place takes {estar}; the other sentences say what he is. | El lugar de una persona pide {estar}; las otras frases dicen lo que él es.
+& Ligue o verbo à pessoa. | Match the verb with its person. | Une el verbo con la persona. :: venho = eu ;; dizes = tu ;; vêm = eles ;; ides = vós :: O final do verbo mostra quem age, mesmo sem pronome. | The ending shows who acts, even without a pronoun. | El final del verbo muestra quién actúa, aun sin pronombre.
+
+# O presente dos verbos | The present tense | El presente de los verbos
+~ amo, recebo, parto; creio, ouço, sei
+@ verbo
+% JHN.21.15, MAT.7.8, PSA.22.2, JHN.8.12
+<pt
+Os verbos do português se dividem em três famílias, conforme o final do infinitivo, a forma sem pessoa: {-ar}, {-er}, {-ir}.
+
+## As três famílias
+
+Tira-se o final e põe-se a terminação da pessoa. {amar}: {amo}, {amas}, {ama}. {receber}: {recebo}, {recebes}, {recebe}. {partir} «ir embora; quebrar em partes»: {parto}, {partes}, {parte}.
+
+## vós
+
+O {vós} da Almeida termina em {-ais}, {-eis}, {-is}: {amais}, {recebeis}, {partis}. Quem lê a Bíblia precisa reconhecer essas formas, mesmo sem usá-las na fala.
+
+## Os que mudam em «eu»
+
+{ouvir} faz {ouço}, {pedir} faz {peço}, {seguir} faz {sigo}, {conhecer} faz {conheço}, {saber} faz {sei}, {poder} faz {posso}. Nas outras pessoas, {ouves}, {pedes}, {segues} e {conheces} são regulares na escrita.
+
+## crer e ver
+
+{creio}, {crês}, {crê}, {cremos}, {credes}, {creem}. {vejo}, {vês}, {vê}, {vemos}, {vedes}, {veem}.
+
+## Para que serve
+
+O presente diz o que vale em geral: {aquele que pede recebe}. Para algo em andamento agora, o Brasil prefere {estar} + {-ndo}: {estou lendo} «leio neste momento».
+>
+<en
+Portuguese verbs fall into three families, by the ending of the infinitive, the form with no person: {-ar}, {-er}, {-ir}.
+
+## The three families
+
+Take off that ending and add the ending of the person. {amar} "love": {amo}, {amas}, {ama}. {receber} "receive": {recebo}, {recebes}, {recebe}. {partir} "leave; break": {parto}, {partes}, {parte}.
+
+## vós
+
+The {vós} of the Almeida Bible ends in {-ais}, {-eis}, {-is}: {amais}, {recebeis}, {partis}. A Bible reader needs to recognize these forms, even without using them in speech.
+
+## Those that change in "I"
+
+{ouvir} "hear" makes {ouço}, {pedir} "ask" makes {peço}, {seguir} "follow" makes {sigo}, {conhecer} "know" makes {conheço}, {saber} "know a fact" makes {sei}, {poder} "can" makes {posso}. In the other persons, {ouves}, {pedes}, {segues} and {conheces} are regular in writing.
+
+## crer and ver
+
+{crer} "believe": {creio}, {crês}, {crê}, {cremos}, {credes}, {creem}. {ver} "see": {vejo}, {vês}, {vê}, {vemos}, {vedes}, {veem}.
+
+## What it is for
+
+The present says what holds in general: {aquele que pede recebe} "the one who asks receives". For something going on right now, Brazil prefers {estar} + {-ndo}: {estou lendo} "I am reading".
+>
+<es
+Los verbos portugueses se dividen en tres familias, según el final del infinitivo, la forma sin persona: {-ar}, {-er}, {-ir}.
+
+## Las tres familias
+
+Se quita ese final y se pone la terminación de la persona. {amar}: {amo}, {amas}, {ama}. {receber} «recibir»: {recebo}, {recebes}, {recebe}. {partir} «irse; partir»: {parto}, {partes}, {parte}.
+
+## vós
+
+El {vós} de la Biblia Almeida termina en {-ais}, {-eis}, {-is}: {amais}, {recebeis}, {partis}. Se parece mucho a «amáis, recibís, partís», pero sin acento escrito.
+
+## Los que cambian en «yo»
+
+{ouvir} «oír» hace {ouço}, {pedir} hace {peço}, {seguir} hace {sigo}, {conhecer} «conocer» hace {conheço}, {saber} hace {sei}, {poder} hace {posso}. En las otras personas, {ouves}, {pedes}, {segues} y {conheces} son regulares en la escritura.
+
+## crer y ver
+
+{crer} «creer»: {creio}, {crês}, {crê}, {cremos}, {credes}, {creem}. {ver}: {vejo}, {vês}, {vê}, {vemos}, {vedes}, {veem}.
+
+## Para qué sirve
+
+El presente dice lo que vale en general: {aquele que pede recebe} «el que pide recibe». Para algo en curso ahora, Brasil prefiere {estar} + {-ndo}: {estou lendo} «estoy leyendo».
+>
+v amar: querer bem | to love | amar
+v receber: aceitar o que é dado | to receive | recibir
+v partir: ir embora; quebrar em partes | to leave; to break | irse; partir
+v ouvir: escutar | to hear | oír
+v pedir: solicitar | to ask for | pedir
+v seguir: ir atrás de | to follow | seguir
+v conhecer: ter contato com alguém ou algo | to know (a person or place) | conocer
+v saber: ter certeza de um fato | to know (a fact) | saber
+v crer: acreditar | to believe | creer
+v ver: enxergar | to see | ver
+v clamar: chamar em voz alta | to cry out | clamar
+r «Eu» em {-o} nas três famílias: {amo}, {recebo}, {parto}. | "I" in {-o} in the three families: {amo}, {recebo}, {parto}. | «Yo» en {-o} en las tres familias: {amo}, {recebo}, {parto}.
+r «Vós»: {-ais}, {-eis}, {-is}. | Plural "you" with {vós}: {-ais}, {-eis}, {-is}. | «Vosotros»: {-ais}, {-eis}, {-is}.
+r {creem} e {veem} têm dois «e» e nenhum acento. | {creem} and {veem} have a double "e" and no accent. | {creem} y {veem} llevan dos «e» y ningún acento.
+n A grafia antiga | The older spelling | La grafía antigua :: Edições impressas antes do Acordo Ortográfico trazem {crêem} e {vêem}, com acento. É a mesma palavra. | Editions printed before the spelling reform have {crêem} and {vêem}, with an accent. It is the same word. | Las ediciones impresas antes de la reforma ortográfica traen {crêem} y {vêem}, con acento. Es la misma palabra.
+x tu sabes que te amo [JHN.21.15] :: Tens certeza de que te quero bem. | You know that I love you. | Tú sabes que te amo.
+x aquele que pede recebe [MAT.7.8] :: Quem solicita alcança. | The one who asks receives. | El que pide recibe.
+x eu clamo de dia, e tu não me ouves [PSA.22.2] :: Chamo de dia, e não me escutas. | I cry out by day, and you do not hear me. | Clamo de día, y tú no me oyes.
+t O presente regular | The regular present | El presente regular
+h Pessoa | Person | Persona || amar || receber || partir
+- eu || amo || recebo || parto
+- tu || amas || recebes || partes
+- ele, você || ama || recebe || parte
+- nós || amamos || recebemos || partimos
+- vós || amais || recebeis || partis
+- eles, vocês || amam || recebem || partem
+? Quem age em {credes}? | Who acts in {credes}? | ¿Quién actúa en {credes}? :: vós ;; tu ;; eles :: {-des} marca {vós} em alguns verbos curtos: {credes}, {vedes}, {tendes}. | {-des} marks {vós} in some short verbs: {credes}, {vedes}, {tendes}. | {-des} marca {vós} en algunos verbos cortos: {credes}, {vedes}, {tendes}.
+_ Complete: «Eu ___ a tua voz» (ouvir, presente). | Fill in: "Eu ___ a tua voz" (ouvir, present: "I hear your voice"). | Completa: «Eu ___ a tua voz» (ouvir, presente: «oigo tu voz»). :: ouço ;; oiço :: Leva cedilha. | It has a cedilla. | Lleva cedilla. :: {ouvir} muda em «eu»: {ouço}. As outras pessoas têm v: {ouves}, {ouve}. | {ouvir} changes in "I": {ouço}. The other persons keep the v: {ouves}, {ouve}. | {ouvir} cambia en «yo»: {ouço}. Las otras personas tienen v: {ouves}, {ouve}.
+? «Eles creem» se escreve: | "They believe" is written: | «Ellos creen» se escribe: :: eles creem ;; eles crêm ;; eles crem :: A forma tem dois «e» e, na grafia atual, nenhum acento. | The form has a double "e" and, in today's spelling, no accent. | La forma lleva dos «e» y, en la grafía actual, ningún acento.
+& Ligue cada forma ao seu infinitivo. | Match each form with its infinitive. | Une cada forma con su infinitivo. :: sigo = seguir ;; peço = pedir ;; sei = saber ;; vejo = ver :: São verbos que mudam em «eu», e por isso convém decorar essa forma. | These verbs change in "I", so that form is worth memorizing. | Son verbos que cambian en «yo», y por eso conviene memorizar esa forma.
+
+# O passado: amou e amava | The past: amou and amava | El pasado: amou y amava
+~ falou, falava; foi, era; veio, vinha
+@ verbo
+% JHN.3.16, JHN.1.4, JHN.1.11, 1CO.13.11
+<pt
+O português conta o passado sobretudo com dois tempos. Eles não diferem na distância no tempo, e sim no modo de olhar o fato.
+
+## O perfeito: fato completo
+
+{amou}, {recebeu}, {partiu}. O pretérito perfeito mostra a ação como um todo terminado: {Deus amou o mundo}. É ele que faz a história andar.
+
+## O imperfeito: cenário e costume
+
+{amava}, {recebia}, {partia}. O pretérito imperfeito mostra a ação por dentro, sem dizer o fim. Serve para o que durava, para o costume e para a descrição: {falava como menino} «costumava falar assim».
+
+## As terminações do imperfeito
+
+{-ar} faz {-ava}: {falava}, {falávamos}. {-er} e {-ir} fazem {-ia}: {recebia}, {partia}. Irregulares há poucos: {era} de {ser}, {tinha} de {ter}, {vinha} de {vir}, {punha} de {pôr}.
+
+## Perfeitos irregulares
+
+{foi}, {esteve}, {teve}, {veio}, {fez}, {disse}, {viu}, {deu}. São muito comuns nas narrativas. {disse} é «ele falou» e também «eu falei».
+
+## amamos
+
+No Brasil, «nós» é igual no presente e no perfeito dos verbos regulares: {amamos}, {recebemos}, {partimos}. O contexto decide. Em Portugal, o perfeito em {-ar} leva acento: {amámos}.
+>
+<en
+Portuguese tells the past mainly with two tenses. They do not differ in how long ago something happened, but in how the event is viewed.
+
+## The perfect: a complete event
+
+{amou} "loved", {recebeu} "received", {partiu} "left". The perfect past shows the action as a finished whole: {Deus amou o mundo} "God loved the world". It moves the story forward.
+
+## The imperfect: background and habit
+
+{amava}, {recebia}, {partia}. The imperfect past shows the action from inside, without telling its end. It serves for what was going on, for habit and for description: {falava como menino} "I used to talk like a child".
+
+## The endings of the imperfect
+
+{-ar} makes {-ava}: {falava}, {falávamos}. {-er} and {-ir} make {-ia}: {recebia}, {partia}. Few are irregular: {era} from {ser}, {tinha} from {ter}, {vinha} from {vir}, {punha} from {pôr} "put".
+
+## Irregular perfects
+
+{foi} "was; went", {esteve} "was", {teve} "had", {veio} "came", {fez} "did, made", {disse} "said", {viu} "saw", {deu} "gave". They are very common in narrative. {disse} is both "he said" and "I said".
+
+## amamos
+
+In Brazil, "we" is the same in the present and the perfect of regular verbs: {amamos} "we love, we loved", {recebemos}, {partimos}. The context decides. In Portugal the perfect in {-ar} has an accent: {amámos}.
+>
+<es
+El portugués cuenta el pasado sobre todo con dos tiempos. No se distinguen por la distancia en el tiempo, sino por la manera de mirar el hecho.
+
+## El perfecto: hecho completo
+
+{amou} «amó», {recebeu} «recibió», {partiu} «partió». El pretérito perfecto muestra la acción como un todo terminado: {Deus amou o mundo} «Dios amó al mundo». Hace avanzar la historia. En muchos casos cubre también «ha amado».
+
+## El imperfecto: fondo y costumbre
+
+{amava}, {recebia}, {partia}. El imperfecto muestra la acción por dentro, sin decir el final. Sirve para lo que duraba, para la costumbre y para la descripción: {falava como menino} «hablaba como niño».
+
+## Las terminaciones del imperfecto
+
+{-ar} hace {-ava}: {falava}, {falávamos}. {-er} e {-ir} hacen {-ia}: {recebia}, {partia}. Hay pocos irregulares: {era} de {ser}, {tinha} de {ter}, {vinha} de {vir}, {punha} de {pôr} «poner».
+
+## Perfectos irregulares
+
+{foi} «fue», {esteve} «estuvo», {teve} «tuvo», {veio} «vino», {fez} «hizo», {disse} «dijo», {viu} «vio», {deu} «dio». Son muy comunes en la narración. {disse} es «él dijo» y también «yo dije».
+
+## amamos
+
+En Brasil, «nosotros» es igual en el presente y en el perfecto de los verbos regulares: {amamos}, {recebemos}, {partimos}, como «amamos» en español. El contexto decide. En Portugal, el perfecto en {-ar} lleva acento: {amámos}.
+>
+v mundo: a terra e quem nela vive | world | mundo
+v vida: existência | life | vida
+v menino: criança do sexo masculino | boy, child | niño
+v falar: usar palavras | to speak | hablar
+v pôr: colocar | to put | poner
+v dar: entregar | to give | dar
+v filho: quem nasceu de alguém | son | hijo
+v ontem: no dia antes de hoje | yesterday | ayer
+v sempre: em todo tempo | always | siempre
+v quando: no tempo em que | when | cuando
+r Fato completo: perfeito. Cenário, costume, descrição: imperfeito. | Complete event: perfect. Background, habit, description: imperfect. | Hecho completo: perfecto. Fondo, costumbre, descripción: imperfecto.
+r Imperfeito: {-ava} em {-ar}, {-ia} em {-er} e {-ir}. | Imperfect: {-ava} for {-ar}, {-ia} for {-er} and {-ir}. | Imperfecto: {-ava} en {-ar}, {-ia} en {-er} e {-ir}.
+r {-aram}, {-eram}, {-iram} são o «eles» do perfeito: {amaram}, {receberam}, {partiram}. | {-aram}, {-eram}, {-iram} are the "they" of the perfect: {amaram}, {receberam}, {partiram}. | {-aram}, {-eram}, {-iram} son el «ellos» del perfecto: {amaram}, {receberam}, {partiram}.
+n foi: dois verbos | foi: two verbs | foi: dos verbos :: {foi} pertence a {ser} e a {ir}. {foi pastor} é de {ser}; {foi para a casa} é de {ir}. | {foi} belongs to {ser} and to {ir}. {foi pastor} "he was a shepherd" is from {ser}; {foi para a casa} "he went to the house" is from {ir}. | {foi} pertenece a {ser} y a {ir}, como «fue». {foi pastor} «fue pastor» es de {ser}; {foi para a casa} «fue a la casa» es de {ir}.
+x Deus amou o mundo de tal maneira [JHN.3.16] :: Deus teve tão grande amor pelo mundo. | God loved the world in such a way. | De tal manera amó Dios al mundo.
+x a vida era a luz dos homens [JHN.1.4] :: A vida iluminava os homens. | The life was the light of men. | La vida era la luz de los hombres.
+x Quando eu era menino, falava como menino [1CO.13.11] :: Na infância, eu falava como criança. | When I was a child, I talked like a child. | Cuando yo era niño, hablaba como niño.
+x os seus não o receberam [JHN.1.11] :: O seu povo não o acolheu. | His own did not receive him. | Los suyos no lo recibieron.
+t Os dois passados | The two pasts | Los dos pasados
+h Pessoa | Person | Persona || falar, perfeito | falar, perfect | falar, perfecto || falar, imperfeito | falar, imperfect | falar, imperfecto || receber, perfeito | receber, perfect | receber, perfecto || receber, imperfeito | receber, imperfect | receber, imperfecto
+- eu || falei || falava || recebi || recebia
+- tu || falaste || falavas || recebeste || recebias
+- ele, você || falou || falava || recebeu || recebia
+- nós || falamos || falávamos || recebemos || recebíamos
+- vós || falastes || faláveis || recebestes || recebíeis
+- eles, vocês || falaram || falavam || receberam || recebiam
+t Perfeito e imperfeito de verbos comuns, com «ele» | Perfect and imperfect of common verbs, with "he" | Perfecto e imperfecto de verbos comunes, con «él»
+h Verbo | Verb | Verbo || Perfeito | Perfect | Perfecto || Imperfeito | Imperfect | Imperfecto
+- ser || foi || era
+- ter || teve || tinha
+- vir || veio || vinha
+- fazer || fez || fazia
+- dizer || disse || dizia
+- ver || viu || via
+? {eles creram} mostra: | {eles creram} shows: | {eles creram} muestra: :: um fato completo | a complete event | un hecho completo ;; um costume antigo | an old habit | una costumbre antigua ;; um fato futuro | a future event | un hecho futuro :: {-eram} é o «eles» do perfeito. O costume seria {criam}. | {-eram} is the "they" of the perfect. The habit would be {criam}. | {-eram} es el «ellos» del perfecto. La costumbre sería {criam}.
+_ Complete com o costume: «Ele sempre ___ aos pobres» (falar). | Fill in with the habit: "Ele sempre ___ aos pobres" (falar: "he always used to speak to the poor"). | Completa con la costumbre: «Ele sempre ___ aos pobres» (falar: «siempre hablaba a los pobres»). :: falava :: É o imperfeito. | It is the imperfect. | Es el imperfecto. :: Costume no passado pede imperfeito, e {-ar} faz {-ava}. | A past habit takes the imperfect, and {-ar} makes {-ava}. | La costumbre en el pasado pide imperfecto, y {-ar} hace {-ava}.
+? Em {Ontem ele foi para casa}, {foi} vem de: | In {Ontem ele foi para casa}, {foi} comes from: | En {Ontem ele foi para casa}, {foi} viene de: :: ir ;; ser ;; ficar :: Há movimento para um lugar, e por isso é o verbo {ir}. | There is movement to a place, so it is the verb {ir}. | Hay movimiento hacia un lugar, y por eso es el verbo {ir}.
+& Ligue o perfeito ao imperfeito do mesmo verbo. | Match the perfect with the imperfect of the same verb. | Une el perfecto con el imperfecto del mismo verbo. :: veio = vinha ;; fez = fazia ;; disse = dizia ;; teve = tinha :: Os pares são de {vir}, {fazer}, {dizer} e {ter}. | The pairs come from {vir}, {fazer}, {dizer} and {ter}. | Los pares son de {vir}, {fazer}, {dizer} y {ter}.
+
+# Leitura: João 1.1-5 | Reading: John 1:1-5 | Lectura: Juan 1.1-5
+~ No princípio, era o Verbo
+@ leit
+% JHN.1.1-5
+<pt
+Leia os cinco versículos devagar. Quase todos os verbos já são conhecidos.
+
+## Versículos 1 e 2
+
+{No princípio, era o Verbo}: {era} é o imperfeito de {ser}. Sozinho, sem dizer o quê, ele vale «existia». O sujeito, {o Verbo} «a Palavra», vem depois. Em {estava com Deus}, o imperfeito de {estar} fala de companhia. Em {o Verbo era Deus}, {era} volta a dizer o que alguém é.
+
+## Versículo 3
+
+{Todas as coisas foram feitas por ele}: {foram} é o perfeito de {ser}, e {feitas} é o particípio de {fazer}, a forma que diz o resultado da ação. {feitas} é feminino plural como {coisas}. Quem faz vem depois de {por}. No fim, {se fez} quer dizer «foi feito».
+
+## Versículo 4
+
+{Nele} é {em} + {ele}. O verbo {estava} vem antes do sujeito {a vida}.
+
+## Versículo 5
+
+{resplandece} é presente: a luz brilha ainda. {compreenderam} é perfeito, com sujeito {as trevas}. O pequeno {a}, antes do verbo, não é artigo: é o pronome que retoma {a luz}.
+>
+<en
+Read the five verses slowly. You already know almost all the verbs.
+
+## Verses 1 and 2
+
+{No princípio, era o Verbo} "in the beginning was the Word": {era} is the imperfect of {ser}. On its own, without saying what, it means "existed". The subject, {o Verbo} "the Word", comes after. In {estava com Deus} "was with God", the imperfect of {estar} speaks of company. In {o Verbo era Deus} "the Word was God", {era} says again what someone is.
+
+## Verse 3
+
+{Todas as coisas foram feitas por ele} "all things were made by him": {foram} is the perfect of {ser}, and {feitas} is the participle of {fazer}, the form that gives the result of the action. {feitas} is feminine plural like {coisas}. The maker comes after {por} "by". At the end, {se fez} means "was made".
+
+## Verse 4
+
+{Nele} is {em} + {ele}, "in him". The verb {estava} comes before the subject {a vida}.
+
+## Verse 5
+
+{resplandece} "shines" is present: the light is still shining. {compreenderam} "grasped" is perfect, and its subject is {as trevas}. The little {a} before the verb is not the article: it is the pronoun "it", which picks up {a luz}.
+>
+<es
+Lee los cinco versículos despacio. Ya conoces casi todos los verbos.
+
+## Versículos 1 y 2
+
+{No princípio, era o Verbo} «en el principio era el Verbo»: {era} es el imperfecto de {ser}. Solo, sin decir qué, vale «existía». El sujeto, {o Verbo}, viene después. En {estava com Deus} «estaba con Dios», el imperfecto de {estar} habla de compañía. En {o Verbo era Deus} «el Verbo era Dios», {era} vuelve a decir lo que alguien es.
+
+## Versículo 3
+
+{Todas as coisas foram feitas por ele} «todas las cosas fueron hechas por él»: {foram} es el perfecto de {ser}, y {feitas} es el participio de {fazer}, la forma que dice el resultado de la acción. {feitas} es femenino plural como {coisas}. Quien hace viene después de {por}. Al final, {se fez} quiere decir «fue hecho».
+
+## Versículo 4
+
+{Nele} es {em} + {ele}, «en él». El verbo {estava} va antes del sujeto {a vida}.
+
+## Versículo 5
+
+{resplandece} es presente: la luz brilla todavía. {compreenderam} «comprendieron» es perfecto, con sujeto {as trevas}. La pequeña {a}, antes del verbo, no es artículo: es el pronombre «la», que retoma {a luz}.
+>
+v coisas=coisa: tudo o que existe | things | cosas
+v feitas=feito: criadas, realizadas | made (feminine plural) | hechas
+v resplandece=resplandecer: brilha | shines | resplandece
+v compreenderam=compreender: entenderam; abrangeram | grasped, understood | comprendieron
+v nada: coisa nenhuma | nothing | nada
+v sem: na falta de | without | sin
+v com: na companhia de | with | con
+v nele: em + ele | in him | en él
+v todas=todo: a totalidade | all (feminine plural) | todas
+r {era} sem complemento, no começo de João, vale «existia». | {era} with nothing after it but its subject, at the start of John, means "existed". | {era} sin complemento, al comienzo de Juan, vale «existía».
+r O particípio depois de {ser} combina com o sujeito: {coisas} … {feitas}. | The participle after {ser} agrees with the subject: {coisas} … {feitas}. | El participio tras {ser} concuerda con el sujeto: {coisas} … {feitas}.
+r O sujeito pode vir depois do verbo: {estava a vida}. | The subject may follow the verb: {estava a vida}. | El sujeto puede ir después del verbo: {estava a vida}.
+n Verbo e palavra | Verbo and palavra | Verbo y palavra :: Aqui {Verbo} não é termo de gramática. Vem do latim {verbum} «palavra», e várias traduções modernas dizem {a Palavra}. | Here {Verbo} is not a grammar term. It comes from Latin {verbum} "word", and several modern translations say {a Palavra}. | Aquí {Verbo} no es término de gramática. Viene del latín {verbum} «palabra», y varias traducciones modernas dicen {a Palavra}.
+x o Verbo estava com Deus, e o Verbo era Deus [JHN.1.1] :: A Palavra estava junto de Deus e era Deus. | The Word was with God, and the Word was God. | El Verbo estaba con Dios, y el Verbo era Dios.
+x Todas as coisas foram feitas por ele [JHN.1.3] :: Foi ele quem fez tudo. | All things were made by him. | Todas las cosas fueron hechas por él.
+x Nele, estava a vida [JHN.1.4] :: A vida estava nele. | In him was life. | En él estaba la vida.
+x as trevas não a compreenderam [JHN.1.5] :: A escuridão não entendeu a luz. | The darkness did not grasp it. | Las tinieblas no la comprendieron.
+t Os verbos do trecho | The verbs of the passage | Los verbos del pasaje
+h Versículo | Verse | Versículo || Forma | Form | Forma || Infinitivo | Infinitive | Infinitivo || Tempo | Tense | Tiempo
+- 1 || era || ser || imperfeito | imperfect | imperfecto
+- 1 || estava || estar || imperfeito | imperfect | imperfecto
+- 3 || foram || ser || perfeito | perfect | perfecto
+- 3 || se fez || fazer || perfeito | perfect | perfecto
+- 5 || resplandece || resplandecer || presente | present | presente
+- 5 || compreenderam || compreender || perfeito | perfect | perfecto
+? Em {as trevas não a compreenderam}, {a} retoma: | In {as trevas não a compreenderam}, {a} picks up: | En {as trevas não a compreenderam}, {a} retoma: :: a luz ;; as trevas ;; o princípio :: É pronome feminino singular, e o versículo acabou de falar de {a luz}. | It is a feminine singular pronoun, and the verse has just spoken of {a luz}. | Es un pronombre femenino singular, y el versículo acaba de hablar de {a luz}.
+_ Complete: «Os céus foram ___ por Deus» (fazer, particípio). | Fill in: "Os céus foram ___ por Deus" (fazer, participle). | Completa: «Os céus foram ___ por Deus» (fazer, participio). :: feitos :: Combine com {os céus}. | Make it agree with {os céus}. | Haz que concuerde con {os céus}. :: {céus} é masculino plural, e o particípio acompanha. | {céus} is masculine plural, and the participle follows it. | {céus} es masculino plural, y el participio lo acompaña.
+? Quem é o sujeito de {Nele, estava a vida}? | What is the subject of {Nele, estava a vida}? | ¿Cuál es el sujeto de {Nele, estava a vida}? :: a vida ;; nele ;; Deus :: {a vida} é o que estava. {nele} diz onde. | {a vida} is what was there. {nele} says where. | {a vida} es lo que estaba. {nele} dice dónde.
+& Ligue a forma ao que ela faz no texto. | Match the form with what it does in the text. | Une la forma con lo que hace en el texto. :: era Deus = diz o que o Verbo é | says what the Word is | dice lo que el Verbo es ;; estava com Deus = diz a companhia | tells the company | dice la compañía ;; por ele = diz quem fez | tells who made | dice quién hizo ;; resplandece = fala do presente | speaks of the present | habla del presente :: Cada peça curta do texto tem uma função que já vimos. | Each short piece of the text has a role already seen. | Cada pieza corta del texto tiene una función ya vista.
+
+# Leitura: o Pai-Nosso e o Salmo 22 | Reading: the Lord's Prayer and Psalm 22 | Lectura: el Padrenuestro y el Salmo 22
+~ Pai nosso, que estás nos céus
+@ leit
+% MAT.6.9-13, PSA.22.1-2
+<pt
+As duas orações falam a Deus com {tu}. Por isso aparecem {estás}, {teu}, {tua}.
+
+## O começo
+
+{Pai nosso}: o possessivo vem depois do nome, com tom solene. O comum é {nosso Pai}. {que estás nos céus} concorda com {tu}.
+
+## Três pedidos em forma de desejo
+
+{santificado seja o teu nome}, {Venha o teu Reino}, {Seja feita a tua vontade}. {seja} e {venha} são de {ser} e {vir} no subjuntivo, o modo do desejo: «que venha». O sujeito vem no fim de cada frase. {feita} é feminino por causa de {vontade}, e {santificado} é masculino por causa de {nome}.
+
+## Três pedidos diretos
+
+{dá-nos}, {Perdoa-nos}, {livra-nos}: ordem ou pedido a {tu}, com {nos} «a nós» preso ao verbo. No pedido negativo, a forma muda: {não nos induzas} «não nos leves». E {nós perdoamos} é um presente comum.
+
+## O Salmo 22
+
+{por que me desamparaste?} «por que me abandonaste?»: {-aste} é o {tu} do perfeito. Na pergunta, {por que} são duas palavras no Brasil e nesta Almeida; Portugal escreve {porque}. Na resposta, {porque} é uma só. Depois vem o presente do sofrimento: {eu clamo}, {tu não me ouves}.
+>
+<en
+Both prayers speak to God with {tu}, the "thou" of older English. That is why we find {estás}, {teu}, {tua}.
+
+## The opening
+
+{Pai nosso} "our Father": the possessive follows the noun, with a solemn tone. The usual order is {nosso Pai}. {que estás nos céus} "who are in heaven" agrees with {tu}.
+
+## Three requests as wishes
+
+{santificado seja o teu nome} "hallowed be your name", {Venha o teu Reino} "your kingdom come", {Seja feita a tua vontade} "your will be done". {seja} and {venha} are {ser} and {vir} in the subjunctive, the mood of wishes. The subject comes at the end of each clause. {feita} is feminine because of {vontade}, and {santificado} is masculine because of {nome}.
+
+## Three direct requests
+
+{dá-nos} "give us", {Perdoa-nos} "forgive us", {livra-nos} "deliver us": a command or request to {tu}, with {nos} "us" attached to the verb. In a negative request the form changes: {não nos induzas} "do not lead us". And {nós perdoamos} "we forgive" is an ordinary present.
+
+## Psalm 22
+
+{por que me desamparaste?} "why have you forsaken me?": {-aste} is the {tu} of the perfect. In a question, {por que} "why" is two words in Brazil and in this Almeida; Portugal writes {porque}. In the answer, {porque} "because" is one. Then comes the present of suffering: {eu clamo} "I cry out", {tu não me ouves} "you do not hear me".
+>
+<es
+Las dos oraciones hablan a Dios con {tu}. Por eso aparecen {estás}, {teu} «tuyo, tu», {tua} «tuya, tu».
+
+## El comienzo
+
+{Pai nosso} «Padre nuestro»: el posesivo va después del nombre, con tono solemne. Lo común es {nosso Pai}. {que estás nos céus} concuerda con {tu}.
+
+## Tres peticiones en forma de deseo
+
+{santificado seja o teu nome} «santificado sea tu nombre», {Venha o teu Reino} «venga tu reino», {Seja feita a tua vontade} «hágase tu voluntad». {seja} y {venha} son de {ser} y {vir} en subjuntivo, el modo del deseo. El sujeto va al final de cada frase. {feita} es femenino por {vontade}, y {santificado} es masculino por {nome}.
+
+## Tres peticiones directas
+
+{dá-nos} «danos», {Perdoa-nos} «perdónanos», {livra-nos} «líbranos»: orden o petición a {tu}, con {nos} unido al verbo por un guion. En la petición negativa cambia la forma: {não nos induzas} «no nos lleves». Y {nós perdoamos} es un presente común.
+
+## El Salmo 22
+
+{por que me desamparaste?} «¿por qué me abandonaste?»: {-aste} es el {tu} del perfecto. En la pregunta, {por que} son dos palabras, sin acento, en Brasil y en esta Almeida; Portugal escribe {porque}. En la respuesta, {porque} es una sola. Después viene el presente del sufrimiento: {eu clamo}, {tu não me ouves}.
+>
+v nome: palavra que designa alguém | name | nombre
+v reino: domínio de um rei | kingdom | reino
+v vontade: o que se quer | will | voluntad
+v pão: alimento de farinha; sustento | bread | pan
+v hoje: neste dia | today | hoy
+v perdoar: não cobrar a ofensa | to forgive | perdonar
+v dívidas=dívida: o que se deve | debts | deudas
+v livrar: pôr a salvo | to deliver | librar
+v mal: o contrário do bem | evil | mal
+v desamparaste=desamparar: abandonaste | you forsook | desamparaste
+r {seja}, {venha} no começo da frase exprimem desejo. | {seja}, {venha} at the start of a sentence express a wish. | {seja}, {venha} al comienzo de la frase expresan deseo.
+r O particípio combina com o nome: {santificado} … {nome}, {feita} … {vontade}. | The participle agrees with the noun: {santificado} … {nome}, {feita} … {vontade}. | El participio concuerda con el nombre: {santificado} … {nome}, {feita} … {vontade}.
+r Pergunta: {por que}. Resposta: {porque}. | Question: {por que}. Answer: {porque}. | Pregunta: {por que}. Respuesta: {porque}.
+n O fim da oração | The end of the prayer | El final de la oración :: Em {teu é o Reino}, {teu} vem primeiro para dar destaque: «o Reino é teu». | In {teu é o Reino}, {teu} comes first for emphasis: "yours is the kingdom". | En {teu é o Reino}, {teu} va primero para destacar: «tuyo es el Reino».
+x Venha o teu Reino. Seja feita a tua vontade [MAT.6.10] :: Que o teu Reino chegue; que se cumpra o que tu queres. | May your kingdom come; may your will be done. | Venga tu Reino; hágase tu voluntad.
+x O pão nosso de cada dia dá-nos hoje. [MAT.6.11] :: Concede-nos hoje o alimento diário. | Give us today our daily bread. | Danos hoy nuestro pan de cada día.
+x assim como nós perdoamos aos nossos devedores [MAT.6.12] :: Como também perdoamos a quem nos deve. | As we also forgive our debtors. | Así como nosotros perdonamos a nuestros deudores.
+x Deus meu, Deus meu, por que me desamparaste? [PSA.22.1] :: Meu Deus, por que me abandonaste? | My God, my God, why have you forsaken me? | Dios mío, Dios mío, ¿por qué me desamparaste?
+t As formas do Pai-Nosso | The forms of the Lord's Prayer | Las formas del Padrenuestro
+h Forma | Form | Forma || Infinitivo | Infinitive | Infinitivo || Função | Role | Función
+- seja || ser || desejo | wish | deseo
+- venha || vir || desejo | wish | deseo
+- dá || dar || pedido a {tu} | request to {tu} | petición a {tu}
+- perdoa || perdoar || pedido a {tu} | request to {tu} | petición a {tu}
+- não induzas || induzir || pedido negativo | negative request | petición negativa
+- perdoamos || perdoar || presente, «nós» | present, "we" | presente, «nosotros»
+? Por que {feita} é feminino em {Seja feita a tua vontade}? | Why is {feita} feminine in {Seja feita a tua vontade}? | ¿Por qué {feita} es femenino en {Seja feita a tua vontade}? :: porque vontade é feminino | because vontade is feminine | porque vontade es femenino ;; porque quem ora é mulher | because the one praying is a woman | porque quien ora es mujer ;; porque seja é feminino | because seja is feminine | porque seja es femenino :: O particípio combina com o sujeito, {a tua vontade}. | The participle agrees with the subject, {a tua vontade}. | El participio concuerda con el sujeto, {a tua vontade}.
+_ Complete com um desejo: «Que ___ o teu Reino!» (vir). | Fill in with a wish: "Que ___ o teu Reino!" (vir). | Completa con un deseo: «Que ___ o teu Reino!» (vir). :: venha :: É o subjuntivo do verbo, como na oração. | It is the subjunctive of the verb, as in the prayer. | Es el subjuntivo del verbo, como en la oración. :: O desejo pede o subjuntivo: {vir} faz {venha}. | A wish takes the subjunctive: {vir} makes {venha}. | El deseo pide subjuntivo: {vir} hace {venha}.
+? Qual frase é um presente comum, sem pedido? | Which phrase is an ordinary present, with no request? | ¿Qué frase es un presente común, sin petición? :: nós perdoamos ;; perdoa-nos ;; livra-nos do mal :: {nós perdoamos} conta o que fazemos. As outras duas pedem algo a Deus. | {nós perdoamos} tells what we do. The other two ask God for something. | {nós perdoamos} cuenta lo que hacemos. Las otras dos piden algo a Dios.
+& Ligue o começo ao final de cada pedido. | Match the beginning with the end of each request. | Une el comienzo con el final de cada petición. :: Santificado seja = o teu nome ;; Seja feita = a tua vontade ;; livra-nos = do mal ;; dá-nos hoje = o pão :: {santificado} é masculino como {nome}; {feita} é feminino como {vontade}. | {santificado} is masculine like {nome}; {feita} is feminine like {vontade}. | {santificado} es masculino como {nome}; {feita} es femenino como {vontade}.
+
+# O subjuntivo e o futuro do subjuntivo | The subjunctive and the future subjunctive | El subjuntivo y el futuro de subjuntivo
+~ que ele venha, quando ele vier
+@ modo
+% JHN.3.16, JHN.14.3, MAT.16.24
+<pt
+O indicativo afirma um fato: {ele vem}. O subjuntivo fala de desejo, dúvida ou finalidade: {quero que ele venha}.
+
+## O presente do subjuntivo
+
+Parte-se da forma de «eu» e troca-se a vogal: {amo}, {ame}; {recebo}, {receba}; {parto}, {parta}. O irregular também passa: {tenho}, {tenha}; {faço}, {faça}; {digo}, {diga}; {venho}, {venha}. Fogem à regra {seja}, {esteja}, {vá}, {haja}, {saiba}, {dê}, {queira}.
+
+## Onde aparece
+
+Depois de {que} com desejo ou ordem, e depois de {para que}: {para que todo aquele que nele crê não pereça}.
+
+## O futuro do subjuntivo
+
+O português guarda uma forma própria para a condição ou o tempo que ainda vem. Tira-se {-am} do «eles» do perfeito: {falaram}, {falar}; {vieram}, {vier}; {fizeram}, {fizer}; {foram}, {for}; {tiveram}, {tiver}; {quiseram}, {quiser}.
+
+Usa-se depois de {se}, {quando}, {onde} e {quem}, com sentido futuro: {se eu for}, {quando orares}, {onde eu estiver}. É forma viva: no Brasil se diz {se Deus quiser} todo dia.
+
+Nos verbos regulares, {falar} do futuro do subjuntivo é igual ao infinitivo.
+>
+<en
+The indicative states a fact: {ele vem} "he comes". The subjunctive speaks of wish, doubt or purpose: {quero que ele venha} "I want him to come".
+
+## The present subjunctive
+
+Start from the "I" form and switch the vowel: {amo}, {ame}; {recebo}, {receba}; {parto}, {parta}. Irregular stems carry over: {tenho}, {tenha}; {faço}, {faça}; {digo}, {diga}; {venho}, {venha}. These go their own way: {seja}, {esteja}, {vá}, {haja}, {saiba}, {dê}, {queira}.
+
+## Where it appears
+
+After {que} "that" with a wish or command, and after {para que} "so that": {para que todo aquele que nele crê não pereça} "so that everyone who believes in him may not perish".
+
+## The future subjunctive
+
+Portuguese has a form of its own for a condition or a time still to come. Take {-am} off the "they" form of the perfect: {falaram}, {falar}; {vieram}, {vier}; {fizeram}, {fizer}; {foram}, {for}; {tiveram}, {tiver}; {quiseram}, {quiser}.
+
+Use it after {se} "if", {quando} "when", {onde} "where" and {quem} "whoever", with future meaning: {se eu for} "if I go", {quando orares} "when you pray", {onde eu estiver} "where I am". English uses the plain present here. The form is alive: {se Deus quiser} "God willing" is everyday Brazilian speech.
+
+In regular verbs, the future subjunctive {falar} looks like the infinitive.
+>
+<es
+El indicativo afirma un hecho: {ele vem} «él viene». El subjuntivo habla de deseo, duda o finalidad: {quero que ele venha} «quiero que venga».
+
+## El presente de subjuntivo
+
+Se parte de la forma de «yo» y se cambia la vocal: {amo}, {ame}; {recebo}, {receba}; {parto}, {parta}. El irregular también pasa: {tenho}, {tenha}; {faço}, {faça}; {digo}, {diga}; {venho}, {venha}. Van por su cuenta {seja}, {esteja}, {vá}, {haja}, {saiba}, {dê}, {queira}.
+
+## Dónde aparece
+
+Después de {que} con deseo u orden, y después de {para que}: {para que todo aquele que nele crê não pereça} «para que todo el que cree en él no perezca».
+
+## El futuro de subjuntivo
+
+El portugués conserva una forma propia para la condición o el tiempo que aún viene. Se quita {-am} al «ellos» del perfecto: {falaram}, {falar}; {vieram}, {vier}; {fizeram}, {fizer}; {foram}, {for}; {tiveram}, {tiver}; {quiseram}, {quiser}.
+
+Se usa después de {se} «si», {quando}, {onde} «donde» y {quem} «quien», con sentido futuro: {se eu for} «si voy», {quando orares} «cuando ores», {onde eu estiver} «donde yo esté». En español esa forma («viniere, fuere») casi ha desaparecido; en portugués está viva: {se Deus quiser} «si Dios quiere» se dice cada día.
+
+En los verbos regulares, {falar} del futuro de subjuntivo es igual al infinitivo.
+>
+v pereça=perecer: se perca, morra | may perish | perezca
+v para que: com o fim de que | so that | para que
+v se: no caso de | if | si
+v onde: no lugar em que | where | donde
+v quem: a pessoa que | who, whoever | quien
+v querer: ter vontade de | to want | querer
+v preparar: deixar pronto | to prepare | preparar
+v lugar: espaço, posição | place | lugar
+v eterna=eterno: sem fim | eternal (feminine) | eterna
+v orar: falar com Deus | to pray | orar
+r {para que} pede subjuntivo. | {para que} takes the subjunctive. | {para que} pide subjuntivo.
+r Condição ou tempo futuro depois de {se} e {quando}: futuro do subjuntivo. | Future condition or time after {se} and {quando}: future subjunctive. | Condición o tiempo futuro tras {se} y {quando}: futuro de subjuntivo.
+r Futuro do subjuntivo: «eles» do perfeito sem {-am}. | Future subjunctive: the "they" perfect without {-am}. | Futuro de subjuntivo: el «ellos» del perfecto sin {-am}.
+n for: ser e ir | for: ser and ir | for: ser e ir :: Como {foram} é de {ser} e de {ir}, {for} também é dos dois: {se eu for} «se eu partir» em João 14.3; {se for bom}, «no caso de ser bom». | Since {foram} belongs to {ser} and {ir}, so does {for}: {se eu for} "if I go" in John 14:3; {se for bom} "if it is good". | Como {foram} es de {ser} y de {ir}, {for} también es de los dos: {se eu for} «si me voy» en Juan 14.3; {se for bom} «si es bueno».
+x não pereça, mas tenha a vida eterna [JHN.3.16] :: Não se perca, e sim viva para sempre. | May not perish but have eternal life. | No perezca, sino que tenga vida eterna.
+x se eu for e vos preparar lugar, virei outra vez [JHN.14.3] :: No caso de eu ir e arrumar um lugar para vocês, voltarei. | If I go and prepare a place for you, I will come again. | Si me voy y os preparo lugar, vendré otra vez.
+x Se alguém quiser vir após mim [MAT.16.24] :: Quem tiver vontade de me seguir. | If anyone wants to come after me. | Si alguno quiere venir en pos de mí.
+t As duas formas | The two forms | Las dos formas
+h Pessoa | Person | Persona || vir, presente do subjuntivo | vir, present subjunctive | vir, presente de subjuntivo || vir, futuro do subjuntivo | vir, future subjunctive | vir, futuro de subjuntivo || falar, futuro do subjuntivo | falar, future subjunctive | falar, futuro de subjuntivo
+- eu || venha || vier || falar
+- tu || venhas || vieres || falares
+- ele, você || venha || vier || falar
+- nós || venhamos || viermos || falarmos
+- vós || venhais || vierdes || falardes
+- eles, vocês || venham || vierem || falarem
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Quando ele vier, falaremos. ;; Quando ele vem, falaremos. ;; Quando ele venha, falaremos. :: Tempo futuro depois de {quando} pede o futuro do subjuntivo. | A future time after {quando} takes the future subjunctive. | Un tiempo futuro tras {quando} pide futuro de subjuntivo.
+_ Complete: «Se Deus ___, partiremos amanhã» (querer). | Fill in: "Se Deus ___, partiremos amanhã" (querer: "God willing, we will leave tomorrow"). | Completa: «Se Deus ___, partiremos amanhã» (querer: «si Dios quiere, partiremos mañana»). :: quiser :: Parta do «eles» do perfeito. | Start from the "they" form of the perfect. | Parte del «ellos» del perfecto. :: Tira-se {-am} de {quiseram} e fica {quiser}. | Take {-am} off {quiseram} and {quiser} remains. | Se quita {-am} de {quiseram} y queda {quiser}.
+? {para que tenhais paz} diz: | {para que tenhais paz} says: | {para que tenhais paz} dice: :: uma finalidade | a purpose | una finalidad ;; uma pergunta | a question | una pregunta ;; um fato passado | a past event | un hecho pasado :: {para que} apresenta o fim que se deseja, com o verbo no subjuntivo. | {para que} introduces the intended goal, with the verb in the subjunctive. | {para que} presenta el fin que se desea, con el verbo en subjuntivo.
+& Ligue o «eles» do perfeito ao futuro do subjuntivo. | Match the "they" perfect with the future subjunctive. | Une el «ellos» del perfecto con el futuro de subjuntivo. :: fizeram = fizer ;; foram = for ;; tiveram = tiver ;; disseram = disser :: A regra é uma só: sai {-am}. | There is one rule: {-am} goes away. | La regla es una sola: se quita {-am}.
+
+# O imperativo | The imperative | El imperativo
+~ pede, peça, pedi; não temas
+@ modo
+% MAT.7.7, MRK.4.39, JHN.21.16, LUK.1.30
+<pt
+O imperativo dá ordem, conselho ou faz pedido. A forma depende de quem ouve.
+
+## tu e vós
+
+Tira-se o {-s} do presente. {tu amas}, {ama!}; {tu recebes}, {recebe!}. {vós amais}, {amai!}; {vós recebeis}, {recebei!}; {vós pedis}, {pedi!}. É assim que a Almeida fala: {buscai} «procurem», {batei} «batam».
+
+## você e vocês
+
+Usa-se o presente do subjuntivo: {ame!}, {amem!}; {receba!}, {recebam!}; {peça!}, {peçam!}. Para «nós» também: {oremos!} «vamos orar».
+
+## Verbos irregulares
+
+{ser}: {sê}, {sede}. {ir}: {vai}, {ide}. {vir}: {vem}, {vinde}. {ter}: {tem}, {tende}. {fazer} e {dizer} têm {faze} ou {faz}, {dize} ou {diz}.
+
+## A proibição
+
+Com {não}, todas as pessoas usam o subjuntivo: {não temas} para {tu}, {não temais} para {vós}, {não tema} para {você}.
+
+## No Brasil de hoje
+
+Para um grupo, diz-se {falem}, não {falai}. Na conversa, muitos dizem {fala!} mesmo a quem tratam por {você}. Na escrita cuidada, {você} pede {fale}.
+>
+<en
+The imperative gives an order or advice, or makes a request. The form depends on who is listening.
+
+## tu and vós
+
+Take the {-s} off the present. {tu amas}, {ama!} "love!"; {tu recebes}, {recebe!} "receive!". {vós amais}, {amai!}; {vós recebeis}, {recebei!}; {vós pedis}, {pedi!} "ask!". This is how the Almeida Bible speaks: {buscai} "seek", {batei} "knock", to several people.
+
+## você and vocês
+
+Use the present subjunctive: {ame!}, {amem!}; {receba!}, {recebam!}; {peça!}, {peçam!}. For "we" too: {oremos!} "let us pray".
+
+## The irregular ones
+
+{ser}: {sê}, {sede}. {ir}: {vai}, {ide}. {vir}: {vem}, {vinde}. {ter}: {tem}, {tende}. {fazer} and {dizer} have {faze} or {faz}, {dize} or {diz}.
+
+## Forbidding
+
+With {não}, every person uses the subjunctive: {não temas} "do not fear" for {tu}, {não temais} for {vós}, {não tema} for {você}.
+
+## In Brazil today
+
+To a group one says {falem} "speak", not {falai}. In conversation many say {fala!} even to someone they call {você}. In careful writing, {você} takes {fale}.
+>
+<es
+El imperativo da una orden o un consejo, o hace una petición. La forma depende de quién escucha.
+
+## tu y vós
+
+Se quita la {-s} del presente. {tu amas}, {ama!} «¡ama!»; {tu recebes}, {recebe!} «¡recibe!». {vós amais}, {amai!} «¡amad!»; {vós recebeis}, {recebei!}; {vós pedis}, {pedi!} «¡pedid!». Así habla la Biblia Almeida: {buscai} «buscad», {batei} «llamad a la puerta».
+
+## você y vocês
+
+Se usa el presente de subjuntivo: {ame!}, {amem!}; {receba!}, {recebam!}; {peça!}, {peçam!}. Para «nosotros» también: {oremos!} «oremos».
+
+## Los irregulares
+
+{ser}: {sê}, {sede}. {ir}: {vai}, {ide}. {vir}: {vem}, {vinde}. {ter}: {tem}, {tende}. {fazer} y {dizer} tienen {faze} o {faz}, {dize} o {diz}.
+
+## La prohibición
+
+Con {não}, todas las personas usan el subjuntivo, como en español: {não temas} para {tu}, {não temais} para {vós}, {não tema} para {você}.
+
+## En el Brasil de hoy
+
+A un grupo se le dice {falem} «hablen», no {falai}. En la conversación muchos dicen {fala!} incluso a quien tratan de {você}. En la escritura cuidada, {você} pide {fale}.
+>
+v buscai=buscar: procurai, procurem | seek (to several) | buscad
+v batei=bater: dai pancadas na porta | knock (to several) | llamad (a la puerta)
+v encontrar: achar | to find | encontrar
+v temer: ter medo | to fear | temer
+v cala-te=calar: fica em silêncio | be silent | cállate
+v aquieta-te=aquietar: sossega | be still | aquiétate
+v apascenta=apascentar: leva ao pasto, cuida | feed, tend | apacienta
+v ovelhas=ovelha: animais do rebanho | sheep (plural) | ovejas
+v vinde=vir: venham | come (to several) | venid
+v ide=ir: vão | go (to several) | id
+r {tu} e {vós}: presente sem {-s}. | {tu} and {vós}: the present without {-s}. | {tu} y {vós}: el presente sin {-s}.
+r {você}, {vocês} e {nós}: subjuntivo. | {você}, {vocês} and {nós}: subjunctive. | {você}, {vocês} y {nós}: subjuntivo.
+r Depois de {não}, subjuntivo para todos. | After {não}, the subjunctive for everyone. | Tras {não}, subjuntivo para todos.
+n Pedi | Pedi | Pedi :: Em Mateus 7.7, {Pedi} é ordem a {vós}: «peçam». A mesma forma é também «eu pedi», no passado. O contexto e os verbos vizinhos, {buscai} e {batei}, mostram a ordem. | In Matthew 7:7, {Pedi} is a command to {vós}: "ask". The same form is also "I asked". The context and the neighbours {buscai} and {batei} show that it is a command. | En Mateo 7.7, {Pedi} es una orden a {vós}: «pedid». La misma forma es también «yo pedí». El contexto y los vecinos {buscai} y {batei} muestran la orden.
+x buscai e encontrareis [MAT.7.7] :: Procurem e vocês acharão. | Seek and you will find. | Buscad y hallaréis.
+x Cala-te, aquieta-te. [MRK.4.39] :: Fica em silêncio, sossega. | Be silent, be still. | Calla, sosiégate.
+x Apascenta as minhas ovelhas. [JHN.21.16] :: Cuida do meu rebanho. | Tend my sheep. | Apacienta mis ovejas.
+x Maria, não temas [LUK.1.30] :: Maria, não tenhas medo. | Mary, do not be afraid. | María, no temas.
+t Afirmar e proibir com falar | Commanding and forbidding with falar | Mandar y prohibir con falar
+h A quem | To whom | A quién || Ordem | Command | Orden || Proibição | Prohibition | Prohibición
+- tu || fala || não fales
+- você || fale || não fale
+- nós || falemos || não falemos
+- vós || falai || não faleis
+- vocês || falem || não falem
+? Como se manda um grupo falar no Brasil de hoje? | How do you tell a group to speak in Brazil today? | ¿Cómo se manda hablar a un grupo en el Brasil de hoy? :: falem ;; falai ;; fala :: {falem} é a forma de {vocês}. {falai} é de {vós}, viva na Bíblia. | {falem} is the {vocês} form. {falai} belongs to {vós}, alive in the Bible. | {falem} es la forma de {vocês}. {falai} es de {vós}, viva en la Biblia.
+_ Diga a vários, com {vós}: «___ os vossos inimigos» (amar). | Say it to several people, with {vós}: "___ os vossos inimigos" (amar: "love your enemies"). | Dilo a varios, con {vós}: «___ os vossos inimigos» (amar: «amad a vuestros enemigos»). :: amai :: É o presente sem o {-s}. | It is the present without the {-s}. | Es el presente sin la {-s}. :: Tira-se o {-s} de {amais}. | Take the {-s} off {amais}. | Se quita la {-s} de {amais}.
+? Qual é a proibição para {vós}? | Which is the prohibition for {vós}? | ¿Cuál es la prohibición para {vós}? :: não temais ;; não temeis ;; não temei :: Com {não} usa-se o subjuntivo: {temais}. {temeis} é o presente que afirma. | With {não} the subjunctive is used: {temais}. {temeis} is the present that states a fact. | Con {não} se usa el subjuntivo: {temais}. {temeis} es el presente que afirma.
+& Ligue a forma antiga à forma com {vocês}. | Match the old form with the {vocês} form. | Une la forma antigua con la de {vocês}. :: vinde = venham ;; ide = vão ;; pedi = peçam ;; buscai = busquem :: À esquerda está {vós}, à direita {vocês}, para o mesmo grupo. | On the left is {vós}, on the right {vocês}, for the same group. | A la izquierda está {vós}, a la derecha {vocês}, para el mismo grupo.
+
+# O futuro, o condicional e a mesóclise | The future, the conditional and mesoclisis | El futuro, el condicional y la mesóclisis
+~ falarei, falaria, dir-lhe-ei
+@ pron
+% PSA.23.1, PSA.23.4, LUK.15.18, MAT.7.7
+<pt
+Estes dois tempos nascem do infinitivo inteiro mais um final.
+
+## O futuro
+
+{falar} + {-ei}, {-ás}, {-á}, {-emos}, {-eis}, {-ão}: {falarei}, {falarás}, {falará}. Serve às três famílias. Só três verbos comuns encurtam: {farei} de {fazer}, {direi} de {dizer}, {trarei} de {trazer}. Na conversa do Brasil, diz-se mais {vou falar}.
+
+## O condicional
+
+{falar} + {-ia}, {-ias}, {-ia}, {-íamos}, {-íeis}, {-iam}: {falaria}. A gramática o chama de futuro do pretérito. Diz o que aconteceria: {não temeria mal algum} «eu não teria medo».
+
+## A mesóclise
+
+Nesses dois tempos, a língua formal não prende o pronome no fim do verbo. Ele vai para antes, {lhe direi}, ou entra no meio, entre o infinitivo e o final: {dir-lhe-ei} «direi a ele». Isso se chama mesóclise. Para ler, tire o pronome do meio: {dar-vos-ei} é {darei} + {vos}, «darei a vocês».
+
+## Onde aparece
+
+É comum na Almeida, sobretudo no começo da frase. Se uma palavra como {não} vem antes, o pronome fica antes do verbo: {não lhe direi}. Hoje a mesóclise vive em textos muito formais.
+>
+<en
+These two tenses are built from the whole infinitive plus an ending.
+
+## The future
+
+{falar} + {-ei}, {-ás}, {-á}, {-emos}, {-eis}, {-ão}: {falarei} "I will speak", {falarás}, {falará}. It serves all three families. Only three common verbs shorten: {farei} from {fazer}, {direi} from {dizer}, {trarei} from {trazer} "bring". In Brazilian conversation {vou falar} "I am going to speak" is more usual.
+
+## The conditional
+
+{falar} + {-ia}, {-ias}, {-ia}, {-íamos}, {-íeis}, {-iam}: {falaria} "I would speak". Brazilian grammars call it the future of the past. It says what would happen: {não temeria mal algum} "I would fear no evil".
+
+## Mesoclisis
+
+In these two tenses, formal Portuguese does not attach the pronoun to the end of the verb. It goes before, {lhe direi}, or steps into the middle, between the infinitive and the ending: {dir-lhe-ei} "I will tell him". This is called mesoclisis. To read it, take the pronoun out of the middle: {dar-vos-ei} is {darei} + {vos}, "I will give you".
+
+## Where it appears
+
+It is common in the Almeida Bible, above all at the start of a clause. If a word like {não} comes first, the pronoun stands before the verb: {não lhe direi} "I will not tell him". Today mesoclisis lives in very formal writing.
+>
+<es
+Estos dos tiempos nacen del infinitivo entero más un final.
+
+## El futuro
+
+{falar} + {-ei}, {-ás}, {-á}, {-emos}, {-eis}, {-ão}: {falarei} «hablaré», {falarás}, {falará}. Sirve a las tres familias. Solo tres verbos comunes se acortan: {farei} de {fazer}, {direi} de {dizer}, {trarei} de {trazer} «traer». En la conversación de Brasil se dice más {vou falar} «voy a hablar», sin la «a».
+
+## El condicional
+
+{falar} + {-ia}, {-ias}, {-ia}, {-íamos}, {-íeis}, {-iam}: {falaria} «hablaría». La gramática brasileña lo llama futuro del pretérito. Dice lo que ocurriría: {não temeria mal algum} «no temería mal alguno».
+
+## La mesóclisis
+
+En estos dos tiempos, la lengua formal no une el pronombre al final del verbo. Va antes, {lhe direi}, o entra en medio, entre el infinitivo y el final: {dir-lhe-ei} «le diré». Eso se llama mesóclisis. Para leer, saca el pronombre del medio: {dar-vos-ei} es {darei} + {vos}, «os daré».
+
+## Dónde aparece
+
+Es común en la Biblia Almeida, sobre todo al comienzo de la frase. Si antes hay una palabra como {não}, el pronombre va antes del verbo: {não lhe direi} «no le diré». Hoy la mesóclisis vive en textos muy formales.
+>
+v faltará=faltar: deixará de haver | will be lacking | faltará
+v trazer: levar para cá | to bring | traer
+v levantar-me=levantar: pôr-me de pé | to get up | levantarme
+v pai: quem gera um filho | father | padre
+v porta: entrada | door | puerta
+v abrir: descerrar | to open | abrir
+v algum: um qualquer; depois do nome, nenhum | some; after the noun, no | alguno
+v lhe: a ele, a ela | to him, to her | le
+v vos: a vós, a vocês | you, to you (plural) | os
+v amanhã: no dia seguinte | tomorrow | mañana
+r Futuro e condicional: infinitivo + {-ei} … ou {-ia} … | Future and conditional: infinitive + {-ei} … or {-ia} … | Futuro y condicional: infinitivo + {-ei} … o {-ia} …
+r Radicais curtos: {far-}, {dir-}, {trar-}. | Short stems: {far-}, {dir-}, {trar-}. | Raíces cortas: {far-}, {dir-}, {trar-}.
+r Mesóclise: infinitivo + pronome + final, só no futuro e no condicional. | Mesoclisis: infinitive + pronoun + ending, only in the future and the conditional. | Mesóclisis: infinitivo + pronombre + final, solo en el futuro y el condicional.
+n Quando o r cai | When the r drops | Cuando cae la r :: Com {o}, {a}, {os}, {as}, o {r} do infinitivo cai e o pronome ganha {l}: {perdê-la-á} é «vai perdê-la» em Mateus 16.25. | With {o}, {a}, {os}, {as}, the {r} of the infinitive drops and the pronoun gains an {l}: {perdê-la-á} "will lose it" in Matthew 16:25. | Con {o}, {a}, {os}, {as}, la {r} del infinitivo cae y el pronombre gana {l}: {perdê-la-á} «la perderá» en Mateo 16.25.
+x nada me faltará [PSA.23.1] :: Terei tudo de que preciso. | I shall lack nothing. | Nada me faltará.
+x Levantar-me-ei, e irei ter com meu pai, e dir-lhe-ei [LUK.15.18] :: Vou me levantar, vou procurar meu pai e vou dizer a ele. | I will get up, and go to my father, and say to him. | Me levantaré, e iré a mi padre, y le diré.
+x Pedi, e dar-se-vos-á [MAT.7.7] :: Peçam, e será dado a vocês. | Ask, and it will be given to you. | Pedid, y se os dará.
+x não temeria mal algum [PSA.23.4] :: Eu não teria medo de nenhum mal. | I would fear no evil. | No temería mal alguno.
+t Desmontar a mesóclise | Taking mesoclisis apart | Desmontar la mesóclisis
+h Forma | Form | Forma || Partes | Parts | Partes || Hoje | Today | Hoy
+- dir-lhe-ei || direi + lhe || vou dizer a ele
+- dar-vos-ei || darei + vos || vou dar a vocês
+- levantar-me-ei || levantarei + me || vou me levantar
+- abrir-se-á || abrirá + se || vai se abrir
+? {dar-te-ei} diz o mesmo que: | {dar-te-ei} says the same as: | {dar-te-ei} dice lo mismo que: :: eu te darei ;; ele te dará ;; eu te dava :: O final {-ei} é de «eu» no futuro, e {te} está no meio. | The ending {-ei} is "I" in the future, and {te} is in the middle. | El final {-ei} es de «yo» en el futuro, y {te} está en medio.
+_ Complete com o futuro: «Eu ___ a verdade» (dizer, uma palavra). | Fill in with the future: "Eu ___ a verdade" (dizer, one word: "I will tell the truth"). | Completa con el futuro: «Eu ___ a verdade» (dizer, una palabra: «diré la verdad»). :: direi :: O radical é curto. | The stem is short. | La raíz es corta. :: {dizer} encurta no futuro: {dir-} + {-ei}. | {dizer} shortens in the future: {dir-} + {-ei}. | {dizer} se acorta en el futuro: {dir-} + {-ei}.
+? Em que tempo está {temeria}? | What tense is {temeria}? | ¿En qué tiempo está {temeria}? :: condicional | conditional | condicional ;; imperfeito | imperfect | imperfecto ;; futuro | future | futuro :: É o infinitivo {temer} + {-ia}. O imperfeito seria {temia}. | It is the infinitive {temer} + {-ia}. The imperfect would be {temia}. | Es el infinitivo {temer} + {-ia}. El imperfecto sería {temia}.
+& Ligue a mesóclise à forma com o pronome antes. | Match the mesoclisis with the form that has the pronoun first. | Une la mesóclisis con la forma que lleva el pronombre antes. :: dir-lhe-ei = lhe direi ;; dar-me-ás = me darás ;; dar-nos-ia = nos daria ;; levantar-se-ão = se levantarão :: O sentido é o mesmo; muda o lugar do pronome. | The meaning is the same; the pronoun changes place. | El sentido es el mismo; cambia el lugar del pronombre.
+
+# O pronome antes e depois do verbo | The pronoun before and after the verb | El pronombre antes y después del verbo
+~ me viu, viu-me, para vê-lo
+@ pron
+% JHN.1.11, JHN.14.6, JHN.14.2, LUK.15.20
+<pt
+Os pronomes pequenos acompanham o verbo: {me}, {te}, {se}, {o}, {a}, {lhe}, {nos}, {vos}, {os}, {as}, {lhes}.
+
+## o ou lhe
+
+{o} e {a} são quem recebe a ação direta: {viu-o} «viu ele». {lhe} é «a ele, a ela»: {disse-lhe} «disse a ele». {me}, {te}, {nos}, {vos} servem para os dois usos.
+
+## Depois do verbo
+
+Na escrita formal, o pronome não abre a frase: {Disse-lhe Jesus}. O hífen o prende ao verbo.
+
+## Antes do verbo
+
+{não}, {nunca}, {que}, {quem}, {quando} e {se} puxam o pronome para antes: {não o receberam}, {quem me segue}. No Brasil, o pronome antes é o mais natural mesmo sem essas palavras, e a fala até começa com ele: {Me dá um pão}.
+
+## lo e no
+
+Depois de {-r}, {-s} e {-z}, essa letra cai e {o} vira {lo}: {amar} + {o} dá {amá-lo}. Depois de som nasal, vira {no}: {levaram-no}.
+
+## Dois pronomes juntos
+
+A Bíblia antiga funde dois: {vo-lo} é {vos} + {o}, «isso a vocês»; {lho} é {lhe} + {o}, «isso a ele».
+>
+<en
+The small pronouns go with the verb: {me} "me", {te} "you", {se} "himself, itself", {o} "him, it", {a} "her, it", {lhe} "to him, to her", {nos} "us", {vos} "you" plural, {os}, {as} "them", {lhes} "to them".
+
+## o or lhe
+
+{o} and {a} receive the action directly: {viu-o} "saw him". {lhe} is "to him, to her": {disse-lhe} "said to him". {me}, {te}, {nos}, {vos} serve both uses.
+
+## After the verb
+
+In formal writing the pronoun does not open the sentence: {Disse-lhe Jesus} "Jesus said to him". The hyphen ties it to the verb.
+
+## Before the verb
+
+{não}, {nunca} "never", {que}, {quem}, {quando} and {se} pull the pronoun in front: {não o receberam} "did not receive him", {quem me segue} "whoever follows me". In Brazil the pronoun in front is the most natural even without those words, and speech even starts with it: {Me dá um pão} "give me a loaf".
+
+## lo and no
+
+After {-r}, {-s} and {-z}, that letter drops and {o} becomes {lo}: {amar} + {o} gives {amá-lo} "to love him". After a nasal sound it becomes {no}: {levaram-no} "they took him".
+
+## Two pronouns together
+
+The older Bible fuses two: {vo-lo} is {vos} + {o}, "it to you"; {lho} is {lhe} + {o}, "it to him".
+>
+<es
+Los pronombres pequeños acompañan al verbo: {me}, {te}, {se}, {o} «lo», {a} «la», {lhe} «le», {nos}, {vos} «os», {os} «los», {as} «las», {lhes} «les».
+
+## o o lhe
+
+{o} y {a} reciben la acción directa: {viu-o} «lo vio». {lhe} es «a él, a ella»: {disse-lhe} «le dijo». {me}, {te}, {nos}, {vos} sirven para los dos usos.
+
+## Después del verbo
+
+En la escritura formal el pronombre no abre la frase: {Disse-lhe Jesus} «le dijo Jesús». El guion lo une al verbo. El español hace lo contrario y dice «le dijo».
+
+## Antes del verbo
+
+{não}, {nunca}, {que}, {quem}, {quando} y {se} atraen el pronombre hacia delante: {não o receberam} «no lo recibieron», {quem me segue} «quien me sigue». En Brasil, el pronombre delante es lo más natural aun sin esas palabras, y el habla hasta empieza con él: {Me dá um pão} «dame un pan».
+
+## lo y no
+
+Tras {-r}, {-s} y {-z}, esa letra cae y {o} pasa a {lo}: {amar} + {o} da {amá-lo} «amarlo». Tras sonido nasal, pasa a {no}: {levaram-no} «lo llevaron». Este {no} no es negación.
+
+## Dos pronombres juntos
+
+La Biblia antigua funde dos: {vo-lo} es {vos} + {o}, «os lo»; {lho} es {lhe} + {o}, «se lo».
+>
+v o: ele, isso, como objeto do verbo | him, it | lo
+v lhes=lhe: a eles, a elas | to them | les
+v comigo: em minha companhia | with me | conmigo
+v contigo: em tua companhia | with you | contigo
+v consigo: em sua própria companhia | with himself, with them | consigo
+v conosco: em nossa companhia | with us | con nosotros
+v beijou=beijar: tocou com os lábios | kissed | besó
+v ninguém: nenhuma pessoa | no one | nadie
+v nunca: em tempo nenhum | never | nunca
+v levar: conduzir para lá | to take | llevar
+r {o}, {a} para o objeto direto; {lhe} para «a ele, a ela». | {o}, {a} for the direct object; {lhe} for "to him, to her". | {o}, {a} para el objeto directo; {lhe} para «a él, a ella».
+r Na escrita formal, a frase não começa com pronome pequeno. | In formal writing, a sentence does not start with a small pronoun. | En la escritura formal, la frase no empieza con pronombre pequeño.
+r Palavra negativa, {que}, {quem}, {quando}, {se}: pronome antes. | Negative word, {que}, {quem}, {quando}, {se}: pronoun first. | Palabra negativa, {que}, {quem}, {quando}, {se}: pronombre antes.
+n Vesti-lho | Vesti-lho | Vesti-lho :: Em Lucas 15.22, o pai diz {vesti-lho}: {vesti} é ordem a {vós}, e {lho} é «a ele» + «isso». Em português atual: {vistam nele}. | In Luke 15:22 the father says {vesti-lho}: {vesti} is a command to {vós}, and {lho} is "to him" + "it". In today's Portuguese: {vistam nele} "put it on him". | En Lucas 15.22 el padre dice {vesti-lho}: {vesti} es orden a {vós}, y {lho} es «se lo». En portugués actual: {vistam nele} «pónganselo».
+x os seus não o receberam [JHN.1.11] :: O seu povo não acolheu a ele. | His own did not receive him. | Los suyos no lo recibieron.
+x Disse-lhe Jesus: Eu sou o caminho [JHN.14.6] :: Jesus falou a ele: Sou eu o caminho. | Jesus said to him: I am the way. | Le dijo Jesús: Yo soy el camino.
+x eu vo-lo teria dito [JHN.14.2] :: Eu teria dito isso a vocês. | I would have told you so. | Yo os lo habría dicho.
+x e, correndo, lançou-se-lhe ao pescoço, e o beijou [LUK.15.20] :: Correu, abraçou-o pelo pescoço e deu-lhe um beijo. | And, running, he threw himself on his neck and kissed him. | Y, corriendo, se echó a su cuello y lo besó.
+t Os pronomes pequenos | The small pronouns | Los pronombres pequeños
+h Pessoa | Person | Persona || Objeto direto | Direct object | Objeto directo || «A alguém» | "To someone" | «A alguien» || Com «com» | With "with" | Con «con»
+- eu || me || me || comigo
+- tu || te || te || contigo
+- ele, ela || o, a || lhe || com ele, com ela
+- nós || nos || nos || conosco
+- vós || vos || vos || convosco
+- eles, elas || os, as || lhes || com eles, com elas
+? Qual frase segue a escrita formal? | Which sentence follows formal writing? | ¿Qué frase sigue la escritura formal? :: Ele não o viu. ;; Ele não viu-o. ;; O viu ele não. :: {não} puxa o pronome para antes do verbo. | {não} pulls the pronoun in front of the verb. | {não} atrae el pronombre delante del verbo.
+_ Troque {a Pedro} por um pronome: «Jesus disse a Pedro» fica «Jesus ___ disse». | Replace {a Pedro} with a pronoun: "Jesus disse a Pedro" becomes "Jesus ___ disse". | Cambia {a Pedro} por un pronombre: «Jesus disse a Pedro» pasa a «Jesus ___ disse». :: lhe :: É «a ele». | It is "to him". | Es «a él». :: {a Pedro} responde a «a quem?», e por isso é {lhe}. | {a Pedro} answers "to whom?", so it is {lhe}. | {a Pedro} responde a «¿a quién?», y por eso es {lhe}.
+? {amar} + {o} dá: | {amar} + {o} gives: | {amar} + {o} da: :: amá-lo ;; amar-o ;; amá-no :: O {-r} cai e {o} vira {lo}. O acento guarda a força da vogal. | The {-r} drops and {o} becomes {lo}. The accent keeps the stress on the vowel. | La {-r} cae y {o} pasa a {lo}. El acento guarda la fuerza de la vocal.
+& Ligue o pronome ao sentido. | Match the pronoun with its meaning. | Une el pronombre con su sentido. :: conosco = em nossa companhia | with us | con nosotros ;; lhes = a eles | to them | a ellos ;; vo-lo = isso a vocês | it to you | eso a vosotros ;; lho = isso a ele | it to him | eso a él :: Os dois últimos juntam dois pronomes numa palavra. | The last two join two pronouns in one word. | Los dos últimos juntan dos pronombres en una palabra.

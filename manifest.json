@@ -86,11 +86,11 @@
       "id": "pt",
       "lang": "pt",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g2b4a71c7",
+      "contentVersion": "1.0.0+gbb14a5be",
       "lessons": 31,
       "file": "courses/pt.json",
-      "bytes": 761863,
-      "sha256": "d5d1b717544f2cb6"
+      "bytes": 455632,
+      "sha256": "db518f0a7c0b85d5"
     },
     {
       "id": "pt-gram",
