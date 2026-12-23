@@ -2,165 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 18,
-  section: T('El adjetivo y el adverbio'),
   title: T('El adverbio: cómo se forma'),
-  subtitle: T('lenta, lentamente, y los que no tienen -mente'),
-  body: C(`## El -mente de los femeninos
+  subtitle: T('mansamente, fielmente, bem, depressa'),
+  section: T('El adjetivo y el adverbio'),
+  bibleRef: ['PSA.23.2', 'LUK.15.22', '1CO.13.12', 'MAT.8.8'],
+  body: C(`El adverbio dice cómo, cuándo, dónde o cuánto. No cambia en género ni en número.
 
-El adverbio regular se forma con el adjetivo en femenino más el sufijo {-mente}. {Lenta} da {lentamente}, {firme} da {firmemente}, {fácil} da {facilmente}, {geral} da {geralmente}, {constante} da {constantemente}. La regla es tan productiva que apenas tiene excepción: en el texto bíblico, ver {-mente} basta para saber que hay un adjetivo escondido detrás.
+## Adjetivo + -mente
 
-Lo que merece atención es que el camino no siempre muestra el paso del femenino. {Geral} no tiene marca de femenino en portugués, y aun así da {geralmente}; {bonito} da {bonitamente} sin que exista {bonita} usada como adjetivo suelto. El latín hacía lo mismo con los adverbios en {-e}, y el portugués cambió ese sufijo por {-mente}.
+Se pone el adjetivo en femenino y se une {-mente}: {manso}, {mansa}, {mansamente}. Si el adjetivo tiene una sola forma, se une directamente: {fiel}, {fielmente}; {alegre}, {alegremente}.
 
-## Los irregulares y los que no tienen -mente
+## El acento desaparece
 
-Una lista hay que aprenderla, y es corta. Calidad: {bem}, {mal}, {melhor}, {pior}. Tiempo: {cedo}, {tarde}, {depressa}, {agora}, {hoje}, {ontem}, {amanhã}, {sempre}, {nunca}, {jamais}. Lugar: {aqui}, {ali}, {lá}, {perto}, {longe}, {fora}, {dentro}. Y cantidad y duda: {bastante}, {demais}, {talvez}, {certamente}, {apenas}, {já}.
+{fácil}, {facilmente}; {único}, {unicamente}; {público}, {publicamente}. La fuerza pasa a {-men-}, y el acento escrito cae; el español, en cambio, lo guarda: «fácilmente». La tilde nasal se queda: {cristão}, {cristãmente} «cristianamente».
 
-Esos adverbios no derivan de nada, y por eso solo la lectura los fija. {Bem} y {mal} son los más frecuentes de todos, y el texto bíblico los opone con frecuencia: {bem-aventurados}, {não me fazes bem}.
+## Dos seguidos
 
-## El adverbio que también es adjetivo
+Solo el último lleva {-mente}, como en español: {clara e simplesmente} «clara y sencillamente».
 
-Hay palabras que hacen los dos papeles sin cambiar de forma. {Livre} es adjetivo en {homem livre} y adverbio en {falou livre}; {forte} es adjetivo en {homem forte} y adverbio en {falou forte}; lo mismo con {firme}, {certo}, {claro}, {primeiro}, {único}, {mesmo}, {verdadeiro}, {alto}.
+## Los cortos
 
-La prueba es corta: ¿puede la palabra ir detrás de un sustantivo? Si puede, es adjetivo; si solo puede estar junto al verbo, es adverbio. {Independente} es adjetivo y admite {um homem independente}; {independentemente} es adverbio y no admite nada delante. El portugués no flexiona el adverbio, y por eso los dos son palabras distintas y no la misma palabra en dos papeles.
+Muchos adverbios no llevan {-mente}: {bem} «bien», {mal}, {hoje} «hoy», {ontem} «ayer», {aqui}, {ali} «allí», {logo} «pronto», {cedo} «temprano», {tarde}, {sempre} «siempre», {depressa} «deprisa». Hay también grupos de palabras: {de repente}, {às vezes} «a veces», {face a face} «cara a cara», {em verdade} «en verdad».
 
-## Criterio de lectura
+## muito
 
-Con cualquier adverbio, pregúntate: ¿se formó de un adjetivo, y cuál? ¿O es irregular, y entonces hay que saberlo de memoria? ¿Y la forma es la misma que la de un adjetivo?
-
-El Salmo 84 termina con una bendición sobre quien «anda rectamente»: {retamente} es el adjetivo {reto} en femenino más {-mente}, y el sufijo {mente} hace ahí el trabajo que el griego ἡγημένως hacía con una sola forma. Quien reconoce el {-mente} lee el adverbio como una derivación y no como una palabra suelta.`),
+Ante nombre, {muito} concuerda: {muitas casas} «muchas casas». Ante adjetivo o junto a verbo es adverbio y no cambia: {casas muito altas} «casas muy altas», {elas choraram muito} «ellas lloraron mucho». El portugués usa la misma palabra para «muy» y «mucho».`),
   vocab: [
-    V('lentamente', 'lenta', 'lentamente'),
-    V('firmemente', 'firme', 'firmemente'),
-    V('facilmente', 'fácil', 'fácilmente'),
-    V('geralmente', 'geral', 'generalmente'),
-    V('bonitamente', 'bonito', 'bonitamente'),
-    V('independentemente', 'independentemente', 'independientemente'),
-    V('livre', 'livre', 'livre (adjetivo y adverbio)'),
-    V('forte', 'forte', 'fuerte (adjetivo y adverbio)'),
-    V('bem', 'bem', 'bien'),
-    V('mal', 'mal', 'mal'),
+    V('mansamente', 'mansamente', 'mansamente'),
+    V('fielmente', 'fielmente', 'fielmente'),
     V('depressa', 'depressa', 'deprisa'),
+    V('somente', 'somente', 'solamente'),
+    V('bem', 'bem', 'bien'),
+    V('logo', 'logo', 'pronto'),
     V('cedo', 'cedo', 'temprano'),
-    V('sempre', 'sempre', 'siempre'),
-    V('nunca', 'nunca', 'nunca'),
-    V('já', 'já', 'ya'),
+    V('tarde', 'tarde', 'tarde'),
+    V('agora', 'agora', 'ahora'),
+    V('então', 'então', 'entonces'),
   ],
   rules: [
-    { n: '§1', text: T('El adverbio regular se forma con el adjetivo en femenino más {-mente}.') },
-    {
-      n: '§2',
-      text: T(
-        'Los adverbios irregulares no derivan de nada y hay que aprenderlos: {bem}, {mal}, {cedo}, {tarde}, {depressa}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'Adjetivo y adverbio pueden tener la misma forma; la prueba es si la palabra puede ir detrás de un sustantivo.',
-      ),
-    },
-    { n: '§4', text: T('El portugués no flexiona el adverbio: ni por número ni por género.') },
-    {
-      n: '§5',
-      text: T(
-        'Ver {-mente} en el texto es ver un adjetivo escondido: el adverbio es siempre una derivación.',
-      ),
-    },
+    { n: '1', text: T('Femenino del adjetivo + {-mente}.') },
+    { n: '2', text: T('El acento escrito cae: {fácil}, {facilmente}.') },
+    { n: '3', text: T('{muito} ante adjetivo no cambia.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'El griego bíblico usa pocos adverbios en {-mente} y muchos en {-ως}, como ἁγνῶς. El portugués necesita una palabra para cada uno, y el traductor elige la que el griego dejó implícita.',
-      ),
-    },
-    {
-      label: T('Pariente falso'),
-      text: T(
-        'No toda palabra terminada en {-mente} se comporta igual: {momentaneamente} y {fundamentalmente} son adverbios de verdad, y la prueba sigue siendo la misma, ir detrás de un sustantivo.',
-      ),
-    },
+    { label: T('Mal y mau'), text: T('{mal} es lo contrario de {bem}: {falou mal} «habló mal». {mau} es lo contrario de {bom}: {um homem mau} «un hombre malo». En Brasil suenan casi igual; cambia por {bem} o {bom} para decidir.') },
   ],
   examples: [
-    { text: 'Falou lentamente.', gloss: T('{lenta} en femenino más {-mente}.') },
-    {
-      text: 'A verdade é obviamente simples.',
-      gloss: T('{obviamente} viene de {obvia} en femenino.'),
-    },
-    { text: 'Chegou cedo demais.', gloss: T('Adverbio irregular, sin derivación.') },
-    { text: 'Era um homem livre.', gloss: T('{livre} como adjetivo: va detrás del sustantivo.') },
-    {
-      text: 'Falou livre.',
-      gloss: T('{livre} como adverbio: no puede ir detrás de un sustantivo.'),
-    },
-    {
-      text: 'independentemente do preço.',
-      gloss: T('Adverbio que no flexiona y no admite artículo.'),
-    },
-    { text: 'Ele dormiu bem.', gloss: T('Adverbio irregular de cualidad.') },
-    { text: 'Sabe isso claramente.', gloss: T('{claramente} de {clara} más {-mente}.') },
+    { text: 'guia-me mansamente a águas tranquilas', gloss: T('Me guía mansamente a aguas tranquilas.') },
+    { text: 'Trazei depressa a melhor roupa', gloss: T('Traed deprisa la mejor ropa.') },
+    { text: 'mas, então, veremos face a face', gloss: T('Pero entonces veremos cara a cara.') },
+    { text: 'dize somente uma palavra', gloss: T('Di solamente una palabra.') },
   ],
   tables: [
-    {
-      caption: T('Formación del adverbio'),
-      head: ['Adjetivo', 'Feminino', 'Advérbio'],
-      rows: [
-        ['lento', 'lenta', 'lentamente'],
-        ['firme', 'firme', 'firmemente'],
-        ['geral', 'geral', 'geralmente'],
-        ['independente', 'independente', 'independentemente'],
-      ],
-    },
-    {
-      caption: T('Adverbios irregulares'),
-      head: ['Grupo', 'Formas'],
-      rows: [
-        ['qualidade', 'bem, mal'],
-        ['tempo', 'cedo, tarde, depressa, sempre, nunca'],
-        ['lugar', 'aqui, ali, lá, perto, longe'],
-        ['quantidade', 'bastante, demais, apenas, já'],
-      ],
-    },
-    {
-      caption: T('Adjetivo o adverbio'),
-      head: ['Palavra', 'Adjetivo', 'Advérbio'],
-      rows: [
-        ['livre', 'homem livre', 'falou livre'],
-        ['forte', 'homem forte', 'falou forte'],
-        ['claro', 'dia claro', 'viu claro'],
-        ['mesmo', 'o mesmo dia', 'faz o mesmo'],
-      ],
-    },
+    { caption: T('Del adjetivo al adverbio'), head: [T('Adjetivo'), T('Femenino'), T('Adverbio')], rows: [['claro', 'clara', 'claramente'], ['santo', 'santa', 'santamente'], ['justo', 'justa', 'justamente'], ['fácil', 'fácil', 'facilmente'], ['feliz', 'feliz', 'felizmente'], ['suave', 'suave', 'suavemente']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cómo se forma el adverbio de {lenta}?'),
-    options: [T('lentamente'), T('lento-mente'), T('lentido'), T('lenteza')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('¿Cuál es el adverbio de {único}?'), options: [T('unicamente'), T('únicamente'), T('unicomente')], answer: 0, explanation: T('Se usa el femenino {única}, y el acento cae.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{cedo} es un adverbio ______.'),
-      answer: 'irregular',
-      hint: T('No sale de ningún adjetivo.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «homem livre», {livre} es:'),
-      options: [T('un adjetivo'), T('un adverbio'), T('un pronombre'), T('un numeral')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la frase con lo que la palabra es en ella.'),
-      pairs: [
-        { a: T('homem livre'), b: T('adjetivo') },
-        { a: T('falou livre'), b: T('advérbio') },
-        { a: T('falou claramente'), b: T('advérbio') },
-        { a: T('dia claro'), b: T('adjetivo') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Forma el adverbio de {justo}: «Ele julga ___» («juzga con justicia»).'), answer: 'justamente', hint: T('Pasa primero por el femenino.'), explanation: T('{justa} + {-mente} da {justamente}.') },
+    { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('As águas são muito tranquilas.'), T('As águas são muitas tranquilas.'), T('As águas são muita tranquilas.')], answer: 0, explanation: T('Ante adjetivo, {muito} es adverbio y no cambia.') },
+    { kind: 'match', prompt: T('Une el adverbio con su contrario.'), pairs: [{ a: 'bem', b: 'mal' }, { a: 'cedo', b: 'tarde' }, { a: 'sempre', b: 'nunca' }, { a: 'aqui', b: 'ali' }], answer: [0, 1, 2, 3], explanation: T('Son adverbios cortos, sin {-mente}.') },
   ],
 };

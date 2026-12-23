@@ -2,170 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 26,
-  section: T('Connectives'),
-  title: T('Conjunctions: coordinate'),
-  subtitle: T('e, mas, pois, and the comma that decides the reading'),
-  body: C(`## The e that does three things
+  title: T('Joining equal clauses: e, mas, ou, pois'),
+  subtitle: T('e, nem, mas, porém, ou, pois, portanto'),
+  section: T('Linking words'),
+  bibleRef: ['ROM.6.23', 'MRK.10.27', 'ROM.5.1', 'PSA.22.8'],
+  body: C(`Coordinating conjunctions join two clauses that stand on their own.
 
-The conjunction {e} is the commonest in Portuguese and it does three different jobs. It **adds**: {Deus amou o mundo e deu o seu Filho}. It **alternates**: {Não é branco nem preto}. And it **opens** the sentence, where there is no addition at all: {E viu Deus tudo o que tinha feito, e eis que era muito bom}.
+## Adding
 
-The third use is the one biblical text uses most, and it is the one translators lose. In Gn 1:31 the {e} at the start of the clause has nothing to add: the whole sentence is a single act.
+{e} "and" adds. The Bible starts many sentences with {E}, to carry the story on: {E disse Deus} "and God said". {nem} "nor" adds negatives.
 
-## Opposition and conclusion
+## Opposing
 
-Adversatives set one clause against another: {mas}, {porém}, {contudo}, {todavia}, {entretanto}. Between them there is a difference of register, not of sense: {mas} is the strongest and the commonest in narrative; {porém} and {contudo} are more formal; {todavia} is the most literary.
+{mas} "but" opens the second clause: {morreu, mas vive} "he died, but he lives". {porém}, {contudo} and {todavia} say the same in a formal tone and are free in their place: {Jesus, porém, olhando para eles, disse} "but Jesus, looking at them, said". Do not confuse {mas} "but" with {mais} "more".
 
-Conclusives close an argument: {logo}, {portanto}, {por isso}, {de sorte que}. And there is the classic Portuguese confusion: {pois} is the old adversative, and so it means {mas}, not {porque}. In 1611 text, {pois} after a comma is {but}: {Não foi possível levá-lo, pois estava morto}.
+## Choosing
 
-## The comma that decides
+{ou} "or" gives an option. Repeated, it shows both sides: {ou vivamos ou morramos} "whether we live or die".
 
-The comma before {e} is not required, and what it does is change the sense. In {vou à loja e comprei pão} there are two actions of the same person: he went and he bought. In {vou à loja, e comprei pão} the first clause is a plan and the second is a contrary decision, and the comma separates two people.
+## Explaining and concluding
 
-The same happens with {mas}. {Era pobre, mas honesto} sets two qualities on the same person. {Era pobre, mas não era honesto} says something else, and the comma is what separates the negation.
+{porque} and {porquanto} "because, for" give the reason. {portanto} and {logo} "therefore" give the conclusion: {Penso, logo existo} "I think, therefore I am".
 
-## Reading criterion
+## The two kinds of pois
 
-With any conjunction, ask: does it add, oppose or conclude? Is there a comma before it? And does the sentence need it to make sense, or only to breathe?
-
-John 1:14 begins with {E o Verbo se fez carne}: the {e} adds nothing, it marks the start of the clause, and it is the same function as the {e} of {eis que era muito bom} in the first chapter. A translator who puts {e} in the middle of a clause has introduced an addition the text does not have.`),
+Before the verb, at the start of the clause, {pois} explains, like {porque}: {livre-o, pois nele tem prazer} "let him rescue him, for he delights in him". After the verb, between commas, {pois} concludes, like {portanto}: {Sendo, pois, justificados pela fé, temos paz com Deus} "being therefore justified by faith, we have peace with God". {pois} is not "but".`),
   vocab: [
-    V('e', 'e', 'e (conjunction)'),
-    V('mas', 'mas', 'mas'),
-    V('porém', 'porém', 'porém'),
-    V('contudo', 'contudo', 'contudo'),
-    V('todavia', 'todavia', 'todavia'),
-    V('logo', 'logo', 'logo'),
-    V('portanto', 'portanto', 'portanto'),
-    V('por isso', 'isso', 'por isso'),
-    V('pois', 'pois', 'pois (old adversative)'),
-    V('porque', 'porque', 'porque'),
-    V('nem', 'nem', 'neither'),
+    V('mas', 'mas', 'but'),
+    V('porém', 'porém', 'however, but'),
+    V('todavia', 'todavia', 'yet, nevertheless'),
     V('ou', 'ou', 'or'),
-    V('então', 'então', 'then'),
-    V('mas sim', 'mas', 'but rather'),
-    V('a soma', 'soma', 'addition'),
-    V('a oposição', 'oposição', 'opposition'),
+    V('pois', 'pois', 'for; therefore'),
+    V('porque', 'porque', 'because'),
+    V('portanto', 'portanto', 'therefore'),
+    V('justificados', 'justificar', 'justified'),
+    V('salário', 'salário', 'wages'),
+    V('prazer', 'prazer', 'pleasure, delight'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T('{E} adds ({e}), alternates ({nem}, {ou}) and opens the sentence ({E viu Deus}).'),
-    },
-    {
-      n: '§2',
-      text: T(
-        'The adversatives set one clause against another: {mas}, {porém}, {contudo}, {todavia}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T('The conclusives close an argument: {logo}, {portanto}, {por isso}, {de sorte que}.'),
-    },
-    { n: '§4', text: T('{Pois} is the old adversative and means {mas}, not {porque}.') },
-    {
-      n: '§5',
-      text: T(
-        'A comma before {e} changes the sense: it separates two actions of one person from two contrary actions.',
-      ),
-    },
+    { n: '1', text: T('{mas} opens the clause; {porém} may come after the first word.') },
+    { n: '2', text: T('{pois} at the start of the clause: "for, because".') },
+    { n: '3', text: T('{pois} after the verb, between commas: "therefore".') },
   ],
   notes: [
-    {
-      label: T('Biblical × everyday'),
-      text: T(
-        'Greek coordinates the period with particles: {δέ} adds, {ἀλλά} opposes, {γάρ} explains, {οὖν} concludes. Portuguese renders each with one word, and the choice between {mas} and {porém} belongs to the translator.',
-      ),
-    },
-    {
-      label: T('The sentence-initial e'),
-      text: T(
-        'The {e} that opens a sentence is not addition: it is a particle of rhythm. In popular Portuguese it appears where Greek would have {δέ}.',
-      ),
-    },
+    { label: T('Logo'), text: T('{logo} has two uses. As an adverb of time it is "soon": {ele virá logo} "he will come soon". Between two clauses it is "therefore": {creio, logo falo} "I believe, therefore I speak".') },
   ],
   examples: [
-    {
-      text: 'E viu Deus tudo o que tinha feito.',
-      gloss: T('{E} at the start of the clause, adding nothing.'),
-    },
-    { text: 'Amou e deu a vida.', gloss: T('Two actions of the same subject.') },
-    { text: 'Não é prata nem ouro.', gloss: T('{Nem} alternates and negates.') },
-    { text: 'Era pobre, mas honesto.', gloss: T('Two qualities of the same person.') },
-    { text: 'Era pobre, mas não era honesto.', gloss: T('The comma changes the sense.') },
-    { text: 'Choveu; logo, fomos para dentro.', gloss: T('Explicit conclusion.') },
-    {
-      text: 'Não foi possível levá-lo, pois estava morto.',
-      gloss: T('{Pois} in the sense of {mas}.'),
-    },
-    { text: 'Ou vens, ou ficas.', gloss: T('{Ou} strengthens the alternative.') },
+    { text: 'mas o dom gratuito de Deus é a vida eterna', gloss: T('But the free gift of God is eternal life.') },
+    { text: 'Jesus, porém, olhando para eles, disse', gloss: T('But Jesus, looking at them, said.') },
+    { text: 'livre-o, pois nele tem prazer', gloss: T('Let him rescue him, for he delights in him.') },
+    { text: 'Sendo, pois, justificados pela fé, temos paz com Deus', gloss: T('Being therefore justified by faith, we have peace with God.') },
   ],
   tables: [
-    {
-      caption: T('Adversatives'),
-      head: ['Conjunção', 'Registro', 'Exemplo'],
-      rows: [
-        ['mas', 'todos', 'era pobre, mas honesto'],
-        ['porém', 'formal', 'era pobre, porém honesto'],
-        ['contudo', 'formal', 'era pobre, contudo honesto'],
-        ['todavia', 'literário', 'era pobre, todavia honesto'],
-      ],
-    },
-    {
-      caption: T('Conclusives'),
-      head: ['Conjunção', 'O que faz', 'Exemplo'],
-      rows: [
-        ['logo', 'fecha o raciocínio', 'logo, viu Deus'],
-        ['portanto', 'formal', 'portanto, viu Deus'],
-        ['por isso', 'marca a causa no fundo', 'por isso viu Deus'],
-        ['pois', 'explica, com valor de porque', 'pois viu Deus'],
-      ],
-    },
-    {
-      caption: T('The comma with e'),
-      head: ['Com vírgula', 'Sem vírgula', 'Diferença'],
-      rows: [
-        [
-          'vou à loja, e comprei pão.',
-          'vou à loja e comprei pão.',
-          'atitude contrária contra ação única',
-        ],
-        [
-          'era pobre, mas não era honesto.',
-          'era pobre, mas honesto.',
-          'negação contra característica',
-        ],
-      ],
-    },
+    { caption: T('What each one does'), head: [T('Role'), T('Conjunctions')], rows: [[T('adding'), 'e, nem'], [T('opposing'), 'mas, porém, contudo, todavia'], [T('choosing'), 'ou'], [T('explaining'), 'porque, porquanto, pois'], [T('concluding'), T('portanto, logo; pois + commas')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In “não foi possível levá-lo, pois estava morto”, {pois} means:'),
-    options: [T('but'), T('because'), T('therefore'), T('then')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('In {Orai, pois o dia está perto}, {pois} means:'), options: [T('but'), T('or'), T('because')], answer: 2, explanation: T('It is at the start of the second clause and gives the reason for the command.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{e} at the start of a clause is not ______, it is a particle of rhythm.'),
-      answer: 'soma',
-      hint: T('The sentence adds no two actions.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which conjunction is conclusive?'),
-      options: [T('portanto'), T('mas'), T('pois'), T('contudo')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the conjunction to its value.'),
-      pairs: [
-        { a: T('mas'), b: T('oposição') },
-        { a: T('logo'), b: T('conclusão') },
-        { a: T('pois'), b: T('oposição antiga') },
-        { a: T('nem'), b: T('alternativa negativa') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Add the three-letter word of opposition: "Ele caiu, ___ não morreu" ("he fell but did not die").'), answer: 'mas', hint: T('Do not confuse it with the word of quantity.'), explanation: T('{mas} opposes two clauses; {mais} speaks of quantity.') },
+    { kind: 'choose', prompt: T('In {Vinde, pois, e vede}, {pois} is equivalent to:'), options: [T('todavia'), T('porquanto'), T('portanto')], answer: 2, explanation: T('After the verb and between commas, {pois} concludes.') },
+    { kind: 'match', prompt: T('Match the conjunction with its role.'), pairs: [{ a: 'ou', b: T('choosing') }, { a: 'porém', b: T('opposing') }, { a: 'porquanto', b: T('explaining') }, { a: 'portanto', b: T('concluding') }], answer: [0, 1, 2, 3], explanation: T('Each conjunction shows the relation between the two clauses.') },
   ],
 };

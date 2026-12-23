@@ -2,171 +2,68 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 25,
+  title: T('Los verbos dar y poder'),
+  subtitle: T('dou, dá, dê, dei; posso, pôde, puder'),
   section: T('El verbo: forma y tiempo'),
-  title: T('El verbo: dar y poder'),
-  subtitle: T('dou, dá, dê, dei, y el dar que significa hacer'),
-  body: C(`## Las formas que solo estos dos tienen
+  bibleRef: ['JHN.10.11', 'JHN.15.5', 'MRK.6.37', 'PHP.4.13'],
+  body: C(`Dos verbos cortos, irregulares y llenos de usos.
 
-La mayoría de los verbos conjuga por regla, y {amar} sirve de modelo para todos. {Dar} y {poder} son las dos excepciones que todo el portugués aprendió sin querer, y no siguen regla ninguna: {dou}, {dá}, {dê}, {demos}, {dei}, {de}, {dão}. Al lado, {posso}, {podes}, {pode}, {podemos}, {podeis}, {podem}, y en el subjuntivo {possa}, {possas}, {possa}, {possamos}, {podais}, {possam}.
+## dar
 
-Lo que hay de verdad es una regla antigua que quedó: en {dar}, la primera persona del presente recibe una {-o} que el resto del verbo no tiene, y {poder} recibe {-ss-} en lugar de la {-d-} que tenía el latín. Los dos verbos son de la misma familia en latín, y la forma portuguesa es la que perdió ese sonido.
+Presente: {dou}, {dás}, {dá}, {damos}, {dais}, {dão}. Perfecto: {dei}, {deste}, {deu}, {demos}, {destes}, {deram}. Subjuntivo: {dê}, {deem}. Orden a {vós}: {dai} «dad».
 
-Quien traduce del griego se topa con esto, porque el griego también separa dar de poder: {δίδωμι} y {δύναμαι} son palabras distintas, y en portugués también, pero las flexiones son tan irregulares que la mano se bloquea antes que la cabeza.
+## El acento distingue
 
-## El dar que significa hacer
+{dá} «da» es verbo, {da} «de la» es {de} + {a}. {dê} «dé» es verbo, {de} es preposición.
 
-El verbo {dar} tiene en portugués un uso que el griego no tiene: forma perífrasis con otro verbo y significa {hacer}. {Dar de comer} es alimentar, {dar um jeito} es ordenar, {dar a volta} es rodear, {dar com os olhos em} es encontrarse con, {dar-se bem} es salir bien. En ese uso {dar} no entrega nada: hace la acción del otro verbo.
+## Lo que se da
 
-Por eso el Nuevo Testamento traducido al portugués tiene verbos que el griego no tiene como verbo principal. Donde el griego dice {πεῖναι}, el portugués dice {dar de comer}; donde el griego dice {ποιῆσαι}, el portugués dice {dar}, y la perífrasis traduce el sentido sin distorsionarlo.
+Quien recibe va con {a} o {lhe}: {deu pão aos pobres} «dio pan a los pobres», {deu-lhes pão} «les dio pan». Hay expresiones fijas: {dar fruto}, {dar graças} «dar gracias», {dar à luz} «dar a luz».
 
-## El dar en el Nuevo Testamento
+## poder
 
-Lc 15.22 narra una ropa con cuatro verbos: el padre {trouxe} la mejor túnica, {vestiu-o}, {meteu-lhe} un anillo en la mano y sandalias en los pies. Son cuatro verbos distintos para cuatro actos de vestir, y el griego hace lo mismo con cuatro verbos distintos, lo cual es raro: la narración quiere decir que el padre lo hizo todo con sus propias manos.
+{posso} «puedo», {podes}, {pode}, {podemos}, {podeis}, {podem}. Después va el infinitivo, sin preposición: {ninguém pode servir a dois senhores} «nadie puede servir a dos señores». Dice capacidad o permiso.
 
-En el mismo capítulo, el hijo menor pide los bienes de la herencia, y el padre dice que {dar} dinero a quien no sabe gastar es {dar} para nada. La perífrasis {dar com} aparece ahí con el sentido de {tirar}, y es el único sentido de {dar} que el griego no tiene.
+## pode y pôde
 
-## Criterio de lectura
+{pode} es presente, «puede». {pôde}, con sonido cerrado, es pasado, «pudo». El acento es obligatorio.
 
-Con cualquier forma de {dar} o {poder}, pregúntate: ¿qué persona es, y la forma está en la serie principal o en el pretérito? ¿Y el {dar} va solo o es perífrasis?
+## poder y puder
 
-En Lc 15.22 el texto llega con los verbos juntos, y ahí es donde aparece la perífrasis: el padre no {deu} un anillo, {meteu} un anillo. Quien traduce conservando verbo por verbo conserva la enumeración del original; quien escribe {deu} para todo borra los cuatro verbos y pierde las manos del padre, que es lo que el texto está contando.`),
+{poder} es el infinitivo. {puder} es futuro de subjuntivo, sacado de {puderam}: {quando eu puder} «cuando pueda». Como nombre, {o poder} es «el poder», la fuerza.`),
   vocab: [
-    V('dou', 'dar', 'doy'),
-    V('dá', 'dar', 'da'),
-    V('dê', 'dar', 'dé'),
-    V('dei', 'dar', 'di'),
-    V('dão', 'dar', 'dan'),
-    V('posso', 'poder', 'puedo'),
-    V('pode', 'poder', 'puede'),
-    V('podemos', 'poder', 'podemos'),
-    V('puder', 'poder', 'pude'),
-    V('dar de comer', 'dar', 'dar de comer'),
-    V('dar um jeito', 'dar', 'dar un jeito'),
-    V('dar a volta', 'dar', 'dar la vuelta'),
-    V('vestiu-o', 'vestir', 'lo vistió'),
-    V('meteu-lhe', 'meter', 'le puso'),
-    V('trouxe', 'trazer', 'trajo'),
+    V('dar', 'dar', 'dar'),
+    V('poder', 'poder', 'poder'),
+    V('pôde', 'poder', 'pudo'),
+    V('puder', 'poder', 'pueda (en el futuro)'),
+    V('fruto', 'fruto', 'fruto'),
+    V('comer', 'comer', 'comer'),
+    V('servir', 'servir', 'servir'),
+    V('senhor', 'senhor', 'señor'),
+    V('pobre', 'pobre', 'pobre'),
+    V('ouvidos', 'ouvido', 'oídos'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        '{Dar} y {poder} son irregulares en todas las personas: {dou}, {dá}, {dê}, {dei}, {dão}, {posso}, {pode}, {podemos}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{Dar} forma una perífrasis con otro verbo y significa {hacer}: {dar de comer}, {dar um jeito}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'Cuando el texto enumera acciones, {dar} se aparta ante {meteu} y {vestiu}, porque cada acción tiene su verbo.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T('El griego separa {δίδωμι} de {δύναμαι}; el portugués separa {dar} de {poder}.'),
-    },
-    {
-      n: '§5',
-      text: T(
-        'En narrativa, el verbo {dar} solo es raro: el texto prefiere el verbo exacto de la acción.',
-      ),
-    },
+    { n: '1', text: T('{dar} algo {a} alguien: {deu-lhe pão}.') },
+    { n: '2', text: T('{poder} + infinitivo, sin preposición.') },
+    { n: '3', text: T('{pode} hoy, {pôde} ayer.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'Las formas {dei}, {deu} y {dão} son las que aparecen a menudo en la Biblia, y las formas del subjuntivo {dê}, {dêmos} aparecen en los textos litúrgicos.',
-      ),
-    },
-    {
-      label: T('Por qué incomoda la perífrasis'),
-      text: T(
-        'La locución {dar} más verbo ocupa en portugués el lugar de un solo verbo griego. Al traducir, hay que decidir entre producir la locución o usar el verbo griego más próximo.',
-      ),
-    },
+    { label: T('Dar ouvidos'), text: T('{dar ouvidos a} es «prestar oídos, hacer caso»: {não deis ouvidos à mentira} «no prestéis oídos a la mentira». {deis} es {vós} en subjuntivo, usado en la prohibición.') },
   ],
   examples: [
-    { text: 'Dou a minha palavra.', gloss: T('Primera persona del presente, forma irregular.') },
-    { text: 'Que o Senhor te dê paz.', gloss: T('Imperativo del verbo {dar}, tercera persona.') },
-    { text: 'Não posso ir hoje.', gloss: T('{posso} es la primera persona de {poder}.') },
-    { text: 'Puder vir, virei.', gloss: T('{puder} es el pretérito perfecto de {poder}.') },
-    { text: 'Deu de comer aos famintos.', gloss: T('Perífrasis: {dar de} más infinitivo.') },
-    { text: 'Deu um jeito na casa.', gloss: T('{dar um jeito} significa ordenar.') },
-    { text: 'Meteu-lhe um anel na mão.', gloss: T('El verbo exacto, y no {deu}.') },
-    { text: 'Vestiu-o com a túnica.', gloss: T('Otra acción, otro verbo.') },
+    { text: 'o bom Pastor dá a sua vida pelas ovelhas', gloss: T('El buen pastor da su vida por las ovejas.') },
+    { text: 'sem mim nada podereis fazer', gloss: T('Sin mí nada podréis hacer.') },
+    { text: 'Dai-lhes vós de comer.', gloss: T('Dadles vosotros de comer.') },
+    { text: 'Posso todas as coisas naquele que me fortalece.', gloss: T('Todo lo puedo en aquel que me fortalece.') },
   ],
   tables: [
-    {
-      caption: T('El verbo dar'),
-      head: ['Pessoa', 'Presente', 'Pretérito'],
-      rows: [
-        ['eu', 'dou', 'dei'],
-        ['tu', 'dás', 'deste'],
-        ['ele/ela', 'dá', 'deu'],
-        ['nós', 'damos', 'demos'],
-        ['vós', 'dais', 'destes'],
-        ['eles/elas', 'dão', 'deram'],
-      ],
-    },
-    {
-      caption: T('El verbo poder'),
-      head: ['Pessoa', 'Presente', 'Subjuntivo'],
-      rows: [
-        ['eu', 'posso', 'possa'],
-        ['tu', 'podes', 'possas'],
-        ['ele/ela', 'pode', 'possa'],
-        ['nós', 'podemos', 'possamos'],
-        ['vós', 'podeis', 'podais'],
-        ['eles/elas', 'podem', 'possam'],
-      ],
-    },
-    {
-      caption: T('Dar como perífrasis'),
-      head: ['Locução', 'O que significa'],
-      rows: [
-        ['dar de comer', 'alimentar'],
-        ['dar de beber', 'dar para beber'],
-        ['dar um jeito', 'arrumar'],
-        ['dar a volta', 'contornar'],
-        ['dar-se bem', 'sair bem'],
-      ],
-    },
+    { caption: T('dar y poder con «él»'), head: [T('Tiempo'), 'dar', 'poder'], rows: [[T('presente'), 'dá', 'pode'], [T('perfecto'), 'deu', 'pôde'], [T('imperfecto'), 'dava', 'podia'], [T('futuro'), 'dará', 'poderá'], [T('presente de subjuntivo'), 'dê', 'possa'], [T('futuro de subjuntivo'), 'der', 'puder'], [T('imperfecto de subjuntivo'), 'desse', 'pudesse']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es la primera persona del presente de {dar}?'),
-    options: [T('dou'), T('dão'), T('dei'), T('dê')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('¿Qué frase habla del pasado?'), options: [T('Ele pode ver o rei.'), T('Ele pôde ver o rei.'), T('Ele poderá ver o rei.')], answer: 1, explanation: T('{pôde}, con acento circunflejo, es el perfecto.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{dar de comer} es una ______, y significa alimentar.'),
-      answer: 'perífrase',
-      hint: T('Aquí {dar} no entrega nada.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En Lc 15.22, el padre pone el anillo en la mano del hijo con:'),
-      options: [T('meteu-lhe'), T('deu-lhe'), T('lhe deu para'), T('entregou o anel a ele na mão')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la locución con su sentido.'),
-      pairs: [
-        { a: T('dar de comer'), b: T('alimentar') },
-        { a: T('dar um jeito'), b: T('arrumar') },
-        { a: T('dar a volta'), b: T('contornar') },
-        { a: T('dar-se bem'), b: T('sair bem') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Completa: «Quando eu ___, irei» (poder: «cuando pueda, iré»).'), answer: 'puder', hint: T('Tiempo futuro tras {quando}.'), explanation: T('Es el futuro de subjuntivo, sacado de {puderam}.') },
+    { kind: 'choose', prompt: T('En {Que Deus te dê paz}, {dê} es:'), options: [T('preposición'), T('verbo en subjuntivo'), T('verbo en pasado')], answer: 1, explanation: T('El acento y el deseo con {que} muestran el verbo {dar}.') },
+    { kind: 'match', prompt: T('Une la expresión con su sentido.'), pairs: [{ a: 'dar à luz', b: T('tener un hijo') }, { a: 'dar graças', b: T('agradecer') }, { a: 'dar fruto', b: T('producir') }, { a: 'dar ouvidos', b: T('hacer caso') }], answer: [0, 1, 2, 3], explanation: T('Con esos nombres {dar} forma un sentido nuevo, que se aprende entero.') },
   ],
 };

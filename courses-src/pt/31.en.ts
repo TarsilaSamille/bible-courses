@@ -2,160 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 31,
+  title: T('Reading: Mark 4:35-41'),
+  subtitle: T('Cala-te, aquieta-te'),
   section: T('Reading'),
-  title: T('Reading capstone: Mark 4:35-41'),
-  subtitle: T('passemos, adormeceu, cala-te, and reading verb, conjunction and adverb'),
-  body: C(`## The text
+  bibleRef: ['MRK.4.35-41'],
+  body: C(`The storm at sea brings together almost everything we have studied.
 
-The passage runs from nightfall to the silence after the storm, and it fits in seven verses. The part that matters here is in these lines: {E, ao anoitecer, disse aos seus discípulos: Passemos para o outro lado. E ele mesmo passou primeiro para o outro lado}. Then the boat was already nearly full: {de modo que já estava se enchendo de água}. And then, {ele, no meio da tempestade, adormeceu; e acordou, e repreendeu aos demônios, e disse-lhe: Cala-te, e saí!}. At the end, the only question: {Por que tendes por foro? Não haveis fé ainda?}
+## The departure
 
-Seven verses, thirty-odd verbs and a single question. Anyone who has read all of it now has enough pronouns, adverbs, conjunctions and verbs to read any chapter of the New Testament.
+{sendo já tarde} is a gerund: "it being already late". {Passemos} is the subjunctive of "we", an invitation: "let us cross". {o levaram consigo} "they took him with them": {o} is Jesus, and {consigo} is "with them".
 
-## Where the verb is and in which mood
+## The danger
 
-What stands out is the distribution. The **perfect past** carries the narrative: {disse}, {passou}, {levantou-se}, {adormeceu}, {acordou}, {repreendeu}, {saiu}, {cessou}, {disse}. Nine actions counted one at a time, each with its own verb in a single moment.
+{levantou-se grande temporal} "a great storm arose": the perfect tells the event, and the subject comes after. {subiam as ondas} "the waves were rising" and {se enchia de água} "was filling with water": the imperfect shows what was going on. {ele estava na popa dormindo} "he was in the stern sleeping": action in progress.
 
-The **imperfect** does the background work: it describes the state of the boat and of the storm while the counted actions go on. None of the actions described happened as an event; they are the conditions that were under way while the other nine went on, which is why a literal translation brings the imperfect in for the background of the scene. And there is a **subjunctive** in the first sentence, {passemos}, which is the imperative in disguise: the Greek says “let us go across”, and Portuguese writes it in the subjunctive.
+## The plea
 
-The real **imperative** is in {Cala-te, e saí}, and it is the only line in the text where Jesus speaks with power over something rather than asking a question.
+{despertaram-no} "they woke him": after a nasal sound {o} becomes {no}. {não te importa que pereçamos?} "do you not care that we are perishing?": {importa que} takes the subjunctive.
 
-## The conjunctions and the adverbs
+## The command
 
-The conjunctions of the passage are few, and each does one job. {E} adds six actions, {mas} sets Jesus's sleep against the state of the boat, {de modo que} explains the cause of the flooding. Nothing else.
+{repreendeu o vento e disse ao mar} "he rebuked the wind and said to the sea": the first verb is direct, the second takes {a}. {Cala-te, aquieta-te} "be silent, be still" are commands to {tu}. {houve grande bonança} "there was a great calm": {haver} "there to be", in the singular.
 
-The adverbs do the finer work. {Primeiro} marks order in the boat; {já} marks aspect and says the filling was already under way before Jesus woke; {meio} marks place inside the storm; {não} negates what they had; {ainda} negates after the denial.
+## The question
 
-## Reading criterion
-
-In any biblical text, ask: where is the verb, and is it perfect, imperfect, subjunctive or imperative? Where is the conjunction, and what does it link? Where is the adverb, and does it mark time, manner or aspect?
-
-Mark 4:35-41 is the cleanest example of reading done with three questions. The final question, {Por que tendes por foro?}, sets the whole text against the listener: the verb is in the present ({tendes}), the negation comes before it ({não haveis}), and the adverb {ainda} says that the lack of faith went on.`),
+{Por que sois tão tímidos?} "why are you so timid?" speaks to {vós}. At the end, {até o vento e o mar lhe obedecem} "even the wind and the sea obey him": {até} shows amazement, the verb is plural, and {lhe} is "to him", because {obedecer} takes {a}.`),
   vocab: [
-    V('o temporal', 'temporal', 'the storm'),
-    V('as ondas', 'onda', 'the waves'),
-    V('o barco', 'barco', 'the boat'),
-    V('adormeceu', 'adormecer', 'adormeceu'),
-    V('acordou', 'acordar', 'acordou'),
-    V('repreendeu', 'repreender', 'repreendeu'),
-    V('cessou', 'cessar', 'cessou'),
-    V('passou', 'passar', 'passed'),
-    V('levantou-se', 'levantar-se', 'levantou-se'),
-    V('disse', 'dizer', 'disse'),
-    V('calma-te', 'calar', 'silence!'),
-    V('passemos', 'passar', 'passemos'),
-    V('batiam', 'bater', 'batiam'),
-    V('o foro', 'foro', 'the helm'),
-    V('a tempestade', 'tempestade', 'the storm'),
-    V('tendes', 'ter', 'tendes'),
-    V('haveis', 'haver', 'haveis'),
+    V('temporal', 'temporal', 'storm'),
+    V('popa', 'popa', 'stern'),
+    V('almofada', 'almofada', 'cushion'),
+    V('mestre', 'mestre', 'teacher, master'),
+    V('repreender', 'repreender', 'to rebuke'),
+    V('bonança', 'bonança', 'calm'),
+    V('tímidos', 'tímido', 'timid, fearful (plural)'),
+    V('temor', 'temor', 'fear, awe'),
+    V('passar', 'passar', 'to pass, to cross'),
+    V('barco', 'barco', 'boat'),
+    V('importar', 'importar', 'to matter'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T('The perfect counts the action one by one: {disse}, {passou}, {adormeceu}.'),
-    },
-    { n: '§2', text: T('The imperfect does the background: {as ondas batiam}, {era}.') },
-    {
-      n: '§3',
-      text: T('The subjunctive {passemos} is the imperative in disguise: “let us go across”.'),
-    },
-    { n: '§4', text: T('The adverb {já} marks aspect: the action was already under way.') },
-    {
-      n: '§5',
-      text: T(
-        'Portuguese negation comes before the verb: {não haveis}, and {ainda} negates after the denial.',
-      ),
-    },
+    { n: '1', text: T('{Passemos}: the subjunctive of "we" invites.') },
+    { n: '2', text: T('Perfect for events: {levantou-se}; imperfect for the setting: {subiam}.') },
+    { n: '3', text: T('After a nasal sound, {o} becomes {no}: {despertaram-no}.') },
   ],
   notes: [
-    {
-      label: T('Biblical × everyday'),
-      text: T(
-        'Portuguese has no historical present of the kind English uses in narrative. That is why Mark 4 appears almost entirely in the perfect, and the reader has to know the whole action is inside narrated past time.',
-      ),
-    },
-    {
-      label: T('The adverb that is aspect'),
-      text: T(
-        '{Já} does not mark time: it marks that the action was already going on before another event. It is the same value Greek gives to {ἤδη}, and it is what carries the aspect of the verb.',
-      ),
-    },
+    { label: T('Tímidos and temor'), text: T('Jesus asks why they are {tímidos} "fearful". In the next verse they feel {um grande temor} "a great fear", which here is awe before him.') },
   ],
   examples: [
-    { text: 'Passemos para o outro lado.', gloss: T('Present subjunctive: “let us go across”.') },
-    { text: 'Ele mesmo passou primeiro.', gloss: T('Perfect and an adverb of order.') },
-    {
-      text: 'As ondas batiam contra o barco.',
-      gloss: T('Imperfect: the background of the scene.'),
-    },
-    { text: 'Já estava se enchendo de água.', gloss: T('Imperfect with {já}: aspect under way.') },
-    { text: 'Adormeceu no meio da tempestade.', gloss: T('Perfect with an adverb of place.') },
-    { text: 'Cala-te, e saí!', gloss: T('Imperative with a clitic: the only line of power.') },
-    { text: 'Por que tendes por foro?', gloss: T('Present indicative inside a question.') },
-    { text: 'Não haveis fé ainda?', gloss: T('Negation before the verb, {ainda} after it.') },
+    { text: 'Passemos para a outra margem.', gloss: T('Let us cross to the other side.') },
+    { text: 'Mestre, não te importa que pereçamos?', gloss: T('Teacher, do you not care that we are perishing?') },
+    { text: 'E o vento se aquietou, e houve grande bonança.', gloss: T('And the wind grew still, and there was a great calm.') },
+    { text: 'quem é este que até o vento e o mar lhe obedecem?', gloss: T('Who is this, that even the wind and the sea obey him?') },
   ],
   tables: [
-    {
-      caption: T('The verbs of the passage'),
-      head: ['Modo', 'Verbos', 'O que faz'],
-      rows: [
-        ['perfeito', 'disse, passou, levantou-se, adormeceu, acordou', 'conta a ação uma a uma'],
-        ['imperfeito', 'batiam, era', 'faz o fundo da cena'],
-        ['subjuntivo', 'passemos', 'imperativo disfarçado'],
-        ['imperativo', 'cala-te, saí', 'a única ordem do trecho'],
-        ['presente', 'tendes, haveis', 'a pergunta final'],
-      ],
-    },
-    {
-      caption: T('The adverbs'),
-      head: ['Advérbio', 'O que marca', 'Trecho'],
-      rows: [
-        ['primeiro', 'ordem', 'passou primeiro'],
-        ['já', 'aspecto', 'já estava se enchendo'],
-        ['meio', 'lugar', 'no meio da tempestade'],
-        ['não', 'negação', 'não haveis'],
-        ['ainda', 'negação posterior', 'ainda'],
-      ],
-    },
-    {
-      caption: T('The conjunctions'),
-      head: ['Conjunção', 'Quantas vezes', 'O que liga'],
-      rows: [
-        ['e', 'seis', 'ações seguidas'],
-        ['mas', 'uma', 'o sono contra o estado do barco'],
-        ['de modo que', 'uma', 'a causa da inundação'],
-      ],
-    },
+    { caption: T('The forms of the passage'), head: [T('Verse'), T('Form'), T('What it is')], rows: [['35', 'Passemos', T('invitation to "us"')], ['37', 'subiam', T('imperfect, setting')], ['38', 'dormindo', T('gerund, in progress')], ['38', 'pereçamos', T('subjunctive, "we"')], ['39', 'Cala-te', T('command to tu')], ['40', 'sois', T('present, vós')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In “as ondas batiam contra o barco”, the verb is in the:'),
-    options: [T('imperfect'), T('perfect'), T('future'), T('subjunctive')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('To whom does Jesus say {Cala-te}?'), options: [T('to the disciples'), T('to the sea'), T('to the crowd')], answer: 1, explanation: T('The verse says {disse ao mar}, and {te} is singular.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('In “{calma-te, e saí}”, the verb is in the ______.'),
-      answer: 'imperativo',
-      hint: T('It is the only order Jesus gives in the passage.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In “já estava se enchendo de água”, the adverb {já} marks:'),
-      options: [T('aspect'), T('place'), T('order'), T('negation')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the verb to the mood.'),
-      pairs: [
-        { a: T('passou'), b: T('perfeito') },
-        { a: T('batiam'), b: T('imperfeito') },
-        { a: T('passemos'), b: T('subjuntivo') },
-        { a: T('calma-te'), b: T('imperativo') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Attach the pronoun {o}: "despertaram" + {o} gives "despertaram-___".'), answer: 'no', hint: T('The verb ends in a nasal sound.'), explanation: T('After {-m}, {o} becomes {no}.') },
+    { kind: 'choose', prompt: T('Why does the text say {subiam as ondas} and not {subiram}?'), options: [T('to speak of the future'), T('to show the action going on'), T('to give a command')], answer: 1, explanation: T('The imperfect puts the reader inside the scene, while the waves are rising.') },
+    { kind: 'match', prompt: T('Match the words with the speaker or speakers.'), pairs: [{ a: 'Não te importa que pereçamos?', b: T('the disciples, in danger') }, { a: 'Ainda não tendes fé?', b: T('Jesus, after the calm') }, { a: 'Quem é este?', b: T('the disciples, to one another') }], answer: [0, 1, 2], explanation: T('{tendes} speaks to {vós}, the disciples; {pereçamos} speaks of "us", those in the boat.') },
   ],
 };

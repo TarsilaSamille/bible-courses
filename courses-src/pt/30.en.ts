@@ -2,158 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 30,
+  title: T('Reading: Psalm 23'),
+  subtitle: T('O SENHOR é o meu pastor'),
   section: T('Reading'),
-  title: T('Reading: Psalm 23 in literal translation'),
-  subtitle: T('apacentará, pastorear-me-á, and what each inflection carries'),
-  body: C(`## The whole psalm
+  bibleRef: ['PSA.23.1-6'],
+  body: C(`The psalm has six verses and changes voice in the middle. See how the verb shows it.
 
-Psalm 23 in Almeida has six verses and twenty-one verbs. It is very little text, and it is enough to see biblical Portuguese at work: {O SENHOR é o meu pastor; nada me faltará. Descansará em lugares de delícias; pastorear-me-á. Ainda que andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo; o teu cajado e o teu bastão me-console. Tu preparas diante de mim uma mesa na presença dos meus adversários; ungiste com óleo a minha cabeça; o meu cálice transborda. Certamente que o bem e a misericórdia me seguirão todos os dias da minha vida; e habitarei na casa do SENHOR por longos dias.}
+## Verses 1 to 3: speaking about God
 
-Anyone reading that in present-day Portuguese recognises half the verbs. The reason is not that the language is hard: it is that the biblical inflection is older.
+{O SENHOR é o meu pastor; nada me faltará} "the LORD is my shepherd; I shall lack nothing": a present and a future. {Deitar-me faz} is an old order for "makes me lie down". {guia-me} "guides me" and {Refrigera} "refreshes" are present with the subject "he", the Lord. {guia-me} could look like a command, but here it tells what the shepherd does.
 
-## The tense of every verb
+## Verse 4: speaking to God
 
-The verbs of the psalm fall into four series, and each series says something. The **present** appears in {é}, {estás} and {preparas}: that is the scene, and the present is the tense of certainty. The **future** appears in {Descansará}, {pastorear-me-á} and {seguirão}: three facts the text gives as certain. The **subjunctive** appears in {andasse} and {temeria}: two actions that do not happen. And the **perfect** appears in {ungiste}: an action done and counted.
+{Ainda que eu andasse} "even if I walked" is imperfect subjunctive, and {não temeria} "I would not fear" is conditional: an imagined case. The reason comes in the present: {porque tu estás comigo} "for you are with me". Now God is {tu}. {a tua vara e o teu cajado me consolam} "your rod and your staff comfort me": two subjects, plural verb.
 
-The verb that opens the second part, {Descansará}, is the most interesting of all: it is future in form and present in sense, because the psalm is speaking of a whole life as if it were one now.
+## Verse 5
 
-## What literalness preserves
+{Preparas} "you prepare" and {unges} "you anoint" have {-s}, the mark of {tu}. {perante mim} is "before me". {transborda} "overflows" has {o meu cálice} "my cup" as its subject.
 
-Literal translation preserves three things that smooth translation loses. The first is the generic negation: {nada me faltará} is not “will not lack”, it is “in no circumstance will I lack”, and Greek uses a negation that holds for a whole life. The second is the subjunctive of hypothesis: {Ainda que andasse} is the imperfect subjunctive, the form that says “even though I were walking”, not “even though I walked yesterday”.
+## Verse 6
 
-The third is mesoclasis: {pastorear-me-á}. The pronoun {me} sits between the root and the ending, and anyone who does not know the form reads three words where there was one verb. A translator who renders it as {me vai pastorear} has made the text clearer and lost the signal that the whole clause is a single verb.
-
-## Reading criterion
-
-With any verb of a biblical text, ask: is it present, future, perfect or subjunctive? And is the inflection marking time, or only shape? And is the form one that present-day Portuguese still uses?
-
-Psalm 23 is the cleanest example there is of what inflection carries. {É} and {Descansará} stand in the same verse six words apart, and neither is the tense a present-day Portuguese would choose. Literalness is not an antique: it is the map of the inflection the text uses.`),
+The future returns: {me seguirão} "will follow me", plural because of {a bondade e a misericórdia}, and {habitarei} "I will dwell". {por longos dias} is "for long days, for a long time".`),
   vocab: [
-    V('o pastor', 'pastor', 'o pastor'),
-    V('o SENHOR', 'SENHOR', 'the LORD'),
-    V('Descansará', 'descansar', 'Descansará'),
-    V('apacentará', 'apacentar', 'apacentará'),
-    V('pastorear-me-á', 'pastorear', 'pastorear-me-á'),
-    V('andasse', 'andar', 'andasse'),
-    V('temeria', 'temer', 'temeria'),
-    V('estás', 'estar', 'estás'),
-    V('preparas', 'preparar', 'preparas'),
-    V('ungiste', 'ungir', 'ungiste'),
-    V('transborda', 'transbordar', 'transborda'),
-    V('seguirão', 'seguir', 'seguirão'),
-    V('habitarei', 'habitar', 'habitarei'),
-    V('o bem', 'bem', 'o bem'),
-    V('a misericórdia', 'misericórdia', 'a misericórdia'),
-    V('a casa do SENHOR', 'casa', 'a casa do SENHOR'),
+    V('deitar', 'deitar', 'to lay down'),
+    V('alma', 'alma', 'soul'),
+    V('veredas', 'vereda', 'paths'),
+    V('justiça', 'justiça', 'righteousness, justice'),
+    V('vara', 'vara', 'rod'),
+    V('cajado', 'cajado', 'staff'),
+    V('perante', 'perante', 'before, in front of'),
+    V('inimigos', 'inimigo', 'enemies'),
+    V('óleo', 'óleo', 'oil'),
+    V('cálice', 'cálice', 'cup'),
+    V('transborda', 'transbordar', 'overflows'),
+    V('habitar', 'habitar', 'to dwell'),
   ],
   rules: [
-    { n: '§1', text: T('The present marks certainty: {é}, {estás}, {preparas}.') },
-    {
-      n: '§2',
-      text: T(
-        'The future in the psalm marks an expected fact: {Descansará}, {pastorear-me-á}, {seguirão}.',
-      ),
-    },
-    { n: '§3', text: T('The past subjunctive marks hypothesis: {andasse}, {temeria}.') },
-    { n: '§4', text: T('The perfect marks a done and counted action: {ungiste}.') },
-    {
-      n: '§5',
-      text: T(
-        'Biblical inflection is older than that of present-day Portuguese, and that is why old text has to be read with care.',
-      ),
-    },
+    { n: '1', text: T('{ele} in verses 1 to 3; {tu} in verses 4 and 5.') },
+    { n: '2', text: T('The {-s} of {Preparas} and {unges} marks {tu}.') },
+    { n: '3', text: T('Two subjects joined by {e} take a plural verb.') },
   ],
   notes: [
-    {
-      label: T('Biblical × everyday'),
-      text: T(
-        '{Apacentará} and {pastorear-me-á} are forms present-day Portuguese does not use. A translation that modernises them looks more faithful to the reader and is less faithful to the Greek.',
-      ),
-    },
-    {
-      label: T('Keep the inflection'),
-      text: T(
-        'The old inflection is not overkill: in Greek, each of those forms is information. Turning {Descansará} into {descansa} changes the tense of the verb and loses the speech.',
-      ),
-    },
+    { label: T('Certamente que'), text: T('In verse 6, the {que} after {Certamente} "surely" only strengthens the certainty. Without it the meaning is the same.') },
   ],
   examples: [
-    { text: 'O SENHOR é o meu pastor.', gloss: T('Present: the tense of certainty.') },
-    {
-      text: 'Descansará em lugares de delícias.',
-      gloss: T('Future: the text gives the fact as certain.'),
-    },
-    { text: 'Ainda que andasse pelo vale.', gloss: T('Imperfect subjunctive: hypothesis.') },
-    { text: 'Não temeria mal algum.', gloss: T('Imperfect conditional: hypothesis denied.') },
-    { text: 'Tu preparas diante de mim uma mesa.', gloss: T('Present: the scene of the verse.') },
-    { text: 'Ungiste com óleo a minha cabeça.', gloss: T('Perfect past: action done.') },
-    {
-      text: 'O meu cálice transborda.',
-      gloss: T('Present: the verb describes instead of narrating.'),
-    },
-    { text: 'Habitarei na casa do SENHOR.', gloss: T('Future: the verb closes the psalm.') },
+    { text: 'Refrigera a minha alma', gloss: T('He refreshes my soul.') },
+    { text: 'a tua vara e o teu cajado me consolam', gloss: T('Your rod and your staff comfort me.') },
+    { text: 'unges a minha cabeça com óleo, o meu cálice transborda', gloss: T('You anoint my head with oil, my cup overflows.') },
+    { text: 'habitarei na Casa do SENHOR por longos dias', gloss: T('I will dwell in the house of the LORD for long days.') },
   ],
   tables: [
-    {
-      caption: T('The verbs of the psalm, by tense'),
-      head: ['Tempo', 'Verbos', 'O que marca'],
-      rows: [
-        ['presente', 'é, estás, preparas', 'certeza da cena'],
-        ['futuro', 'Descansará, pastorear-me-á, seguirão', 'fato esperado como certo'],
-        ['subjuntivo', 'andasse, temeria', 'hipótese'],
-        ['perfeito', 'ungiste', 'ação feita e contada'],
-        ['futuro', 'habitarei', 'o salmo fecha no futuro'],
-      ],
-    },
-    {
-      caption: T('Archaic forms'),
-      head: ['Forma', 'Significado', 'Uso atual'],
-      rows: [
-        ['Descansará', 'descansará', 'em uso'],
-        ['apacentará', 'pastoreará', 'arcaico'],
-        ['pastorear-me-á', 'me pastoreará', 'arcaico'],
-        ['ungiste', 'ungiste', 'em uso'],
-      ],
-    },
-    {
-      caption: T('What the inflection carries'),
-      head: ['Série', 'O que diz', 'Exemplo'],
-      rows: [
-        ['negação genérica', 'nunca, em nenhum caso', 'nada me faltará'],
-        ['hipótese', 'caso contrário, mesmo que', 'Ainda que andasse'],
-        ['certeza', 'é assim, não pode ser diferente', 'é o meu pastor'],
-      ],
-    },
+    { caption: T('The verbs of the psalm'), head: [T('Verse'), T('Form'), T('Who'), T('Tense')], rows: [['1', 'faltará', 'nada', T('future')], ['2', 'guia', T('he, the Lord'), T('present')], ['4', 'andasse', 'eu', T('imperfect subjunctive')], ['4', 'temeria', 'eu', T('conditional')], ['5', 'preparas', 'tu', T('present')], ['6', 'seguirão', 'a bondade e a misericórdia', T('future')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In “Ainda que andasse”, {andasse} is in the:'),
-    options: [T('past subjunctive'), T('future'), T('perfect'), T('present indicative')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('In which verse does the psalmist start speaking to God?'), options: [T('in 4'), T('in 2'), T('in 6')], answer: 0, explanation: T('In verse 4 {tu}, {tua} and {teu} appear.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{Descansará} is a verb in the ______, with a sense of certainty.'),
-      answer: 'futuro',
-      hint: T('The text gives the fact as certain.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In “nada me faltará”, the negation is:'),
-      options: [T('generic'), T('punctual'), T('interrogative'), T('concessive')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the verb to its tense.'),
-      pairs: [
-        { a: T('é'), b: T('presente') },
-        { a: T('Descansará'), b: T('futuro') },
-        { a: T('andasse'), b: T('subjuntivo') },
-        { a: T('ungiste'), b: T('perfeito') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Fill in: "A paz e a alegria me ___" (seguir, future).'), answer: 'seguirão', hint: T('There are two subjects.'), explanation: T('Two subjects take the plural, as in verse 6.') },
+    { kind: 'choose', prompt: T('Why is {temeria} in the conditional?'), options: [T('because it answers an imagined case'), T('because it tells a past event'), T('because it is a command')], answer: 0, explanation: T('{Ainda que eu andasse} imagines the situation, and {temeria} says what would happen.') },
+    { kind: 'match', prompt: T('Match the verb with its subject in the psalm.'), pairs: [{ a: 'consolam', b: 'a tua vara e o teu cajado' }, { a: 'transborda', b: 'o meu cálice' }, { a: 'unges', b: 'tu' }, { a: 'habitarei', b: 'eu' }], answer: [0, 1, 2, 3], explanation: T('The verb ending and the plural show the subject of each.') },
   ],
 };

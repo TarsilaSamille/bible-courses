@@ -3,186 +3,60 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 8,
   title: T('The third declension'),
-  subtitle: T('{rex, regis} — the nominative lies, the genitive does not'),
+  subtitle: T('rex, regis; nomen, nominis'),
   section: T('Declensions and the verb sum'),
-  body: C(`## How to recognise it
+  bibleRef: ['JHN.19.19', 'GEN.1.4', 'MAT.28.19'],
+  body: C(`The third declension gathers nouns of all three genders, and the nominative has no fixed ending: {rex} "king", {homo} "man, human being", {nomen} "name".
 
-The third declension is the most populous in Latin: it holds the most abstract vocabulary, agent nouns, and the -ium neuters. It is recognised by a pair of properties that suffice to classify any word:
+## The genitive shows the stem
 
-1. The **nominative** ends in a consonant, or in {-as}, {-os}, {-er}, {-or}, {-es} — {rex}, {civitas}, {canis}, {miles}, {lumen};
-2. The **genitive singular** ends in {-is} or {-os} — {regis}, {civitatis}, {canis}, {militis}, {luminis}.
+The genitive ends in {-is}. Take that off and you have the stem: {rex, regis}, stem {reg-}; {homo, hominis}, stem {homin-}. The other cases grow from it: {regem}, {hominem}. So learn each noun with its genitive and gender.
 
-If you see an {-is} in the genitive singular, it is a third declension almost always. That is why the third-declension paradigm is the one learned first.
+## Masculine and feminine
 
-## The theme: two vowels at stake
+Accusative in {-em}, dative in {-i}, ablative in {-e}. In the plural, {-es} serves both nominative and accusative: {reges}.
 
-The real difficulty of the third declension is the **imperfect stem**, and the problem is visible already in {rex, regis}. The theme is {reg-}, and the nominative has {e} + {x}; in the genitive {e} + {i} appears. What is happening is that {x} stands for a {ks} that Latin writes now as {x}, now as {c} — so the same theme has two guises.
+## Neuter
 
-Simplified: the genitive singular shows the theme plus {is}. Compare:
+Like every neuter, they have the same nominative and accusative: {nomen}. In the plural they end in {-a}: {nomina}.
 
-- {rex, regis} — theme {reg-}, but the nominative has {x};
-- {miles, militis} — theme {mīlit-} (long vowel);
-- {lumen, luminis} — theme {lūmin-} (long vowel).
+## The group with -i-
 
-In the last two the theme vowel is long, so the {i} of the genitive is short and the form is heavier.
-
-## The plural
-
-The plural replaces the end of the theme with {ēs} and lengthens the final vowel. The problem shows up in the **nominative and genitive plural**, which follow different themes:
-
-| Singular | Gen. sg. | Nom. pl. | Gen. pl. |
-|---|---|---|---|
-| rēx | rēgis | rēgēs | rēgum |
-| mīles | mīlitis | mīlitēs | mīlitum |
-| lūmen | lūminis | lūmina | lūminum |
-| pars | partis | partēs | partium |
-| canis | canis | canēs | canum |
-
-Look at {pars} → {partium} and {canis} → {canum}: some themes take {i} before the suffix {um}, others do not. The historical reason is that some themes had an {i} in their ancestry and others did not. There is no rule — only the form.
-
-## The -ius nouns
-
-A group of neuters has {i} in the genitive singular and {ium} in the plural: {bellum, belli} but {bellōrum}, {verbum, verbī} but {verbōrum}, {civis, civis} but {cīvium}, {hostis, hostis} but {hostium}. These are the **i-stems**, and their forms are perfectly regular once you know the rule: genitive and dative plural take {i} + {um}.
-
-The most famous member of the group is {civitas} «city» — and it is precisely the word the Vulgate uses when it speaks of the city of {Hierusalem}: {Ierusalem, quae est civitas Iudaeae}.
-
-## What the Vulgate does with the third declension
-
-The nouns that dominate the New Testament in Latin are nearly all third declension: {lux} and {lumen}, {caro} «flesh», {salvator} «saviour», {pax} «peace», {fides} «faith», {spes} «hope», {mors} «death». Learn the third declension and you learn the central vocabulary of Christian belief.`),
+Some nouns have a genitive plural in {-ium}: {mons, montis} "mountain", {montium}; {nox, noctis} "night", {noctium}. Neuters like {mare, maris} "sea" have the ablative in {-i} and the plural in {-ia}: {mari}, {maria}.`),
   vocab: [
-    V('rex', 'rex', 'king (x = ks)'),
-    V('regnum', 'regnum', 'kingdom'),
-    V('corpus', 'corpus', 'body'),
-    V('lumen', 'lumen', 'light'),
-    V('miles', 'miles', 'soldier'),
-    V('canis', 'canis', 'dog'),
-    V('gens', 'gens', 'nation, people'),
-    V('urbs', 'urbs', 'city'),
-    V('pars', 'pars', 'part (i-stem)'),
-    V('mors', 'mors', 'death'),
-    V('amor', 'amor', 'love'),
-    V('pastor', 'pastor', 'shepherd'),
-    V('flos', 'flos', 'flower'),
-    V('nomen', 'nomen', 'name'),
-    V('hostis', 'hostis', 'enemy (i-stem)'),
-    V('civitas', 'civitas', 'city, state'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What does the genitive {regis} reveal about the form {rex}?'),
-    options: [
-      T('That the theme is {reg-} and the {x} of the nominative hides a {ks}'),
-      T('That {rex} is second declension'),
-      T('That {rex} is a verb'),
-      T('That the genitive never matches the theme'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Which of these i-stems has a genitive plural in {ium}?'),
-      options: [T('{canum}'), T('{mīlitum}'), T('{cīvium}'), T('{rēgum}')],
-      answer: 2,
-      hint: T('Rule §4: i-stems take {i} before the suffix {um}.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Genitive singular of {corpus}: corp_ _'),
-      answer: 'corporis',
-      hint: T('Theme {corpor-} + {is}, with short {u}: «corpŏris».'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the nominative to the genitive singular'),
-      pairs: [
-        { a: T('lumen'), b: T('lūminis — long-vowel theme') },
-        { a: T('civitas'), b: T('civitatis — simple theme') },
-        { a: T('miles'), b: T('mīlitis — as in mīles mīlitum') },
-        { a: T('flos'), b: T('flōris — x for the sake of Greek z') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('rex', 'rex', 'king (m., gen. regis)'),
+    V('homo', 'homo', 'man, human being (m., gen. hominis)'),
+    V('pater', 'pater', 'father (m., gen. patris)'),
+    V('mater', 'mater', 'mother (f., gen. matris)'),
+    V('frater', 'frater', 'brother (m., gen. fratris)'),
+    V('caro', 'caro', 'flesh (f., gen. carnis)'),
+    V('veritas', 'veritas', 'truth (f., gen. veritatis)'),
+    V('civitas', 'civitas', 'city (f., gen. civitatis)'),
+    V('nomen', 'nomen', 'name (n., gen. nominis)'),
+    V('mons', 'mons', 'mountain (m., gen. montis)'),
+    V('nox', 'nox', 'night (f., gen. noctis)'),
+    V('mare', 'mare', 'sea (n., gen. maris)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('A consonant nominative plus a genitive singular in {-is} = third declension.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'The genitive singular is theme + {is}: it is the surest way to find the real theme.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The nominative {x} can hide a {c} or a {g}: {rex} = {regs}, {flos} = {flōs} (Greek φλόξ).',
-      ),
-    },
-    {
-      n: '4',
-      text: T('In i-stems, genitive and dative plural take {i} before {um}: {cīvium}, {hostium}.'),
-    },
-    {
-      n: '5',
-      text: T('In the plural, dative and ablative are identical in {ibus}: {rēgibus}, {civibus}.'),
-    },
+    { n: '1', text: T('Genitive minus {-is}: the stem of the noun.') },
+    { n: '2', text: T('Masculine and feminine: {-em}, {-i}, {-e}; plural {-es}.') },
+    { n: '3', text: T('Neuter: nominative and accusative alike, plural in {-a}.') },
   ],
   notes: [
-    {
-      label: T('Merging the themes:'),
-      text: T(
-        'Latin has, in almost every noun, three themes: the **nominal** (from the nominative), the **genital** (from the genitive) and the **vocative** (from the singular). Latin is a **three-theme language**, and that is why the dative singular never leaves the nominative theme: {rēgī} comes from {rēx} + {ī}, not from {reg-}.',
-      ),
-    },
-    {
-      label: T('Beware of:'),
-      text: T(
-        'Some i-stems only reveal their nature in the plural. Latin has them in {pars}, {mīles}, {cīvis} and {equus} — they all behave differently. The only way is to learn them: {partium} and {mīlitum} go their own ways, and the text gives no warning.',
-      ),
-    },
+    { label: T('Do not mix up the endings'), text: T('{-is} is genitive singular in the third ({regis} "of the king"), but dative and ablative plural in the first and second ({servis} "to the servants"). Knowing the noun\'s declension avoids the mistake.') },
   ],
   examples: [
-    { text: 'rex', gloss: T('king (nominative singular)') },
-    { text: 'regis', gloss: T('of the king (gen. sg.) — it shows the theme') },
-    { text: 'regem', gloss: T('the king (accusative singular)') },
-    { text: 'rege', gloss: T('by the king (abl. sg.), short {e}') },
-    { text: 'regum', gloss: T('of the kings (genitive plural)') },
-    { text: 'regibus', gloss: T('to the kings, with the kings (dat./abl. pl.)') },
-    { text: 'lumen', gloss: T('light — pure neuter, nom. = acc.') },
-    { text: 'corpus', gloss: T('body — theme {corpor-}, short {u}') },
-    { text: 'civitas', gloss: T('city — «the city of Judaea»') },
-    { text: 'pars', gloss: T('part — genitive plural {partium}') },
+    { text: 'Jesus Nazarenus, Rex Judæorum', gloss: T('Jesus the Nazarene, King of the Jews.') },
+    { text: 'Et vidit Deus lucem', gloss: T('And God saw the light.') },
+    { text: 'in nomine Patris, et Filii', gloss: T('In the name of the Father and of the Son.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Third declension: {rex, regis} (consonant theme)'),
-      head: [T('Case'), T('Singular'), T('Plural')],
-      rows: [
-        ['Nom.', 'rēx', 'rēgēs'],
-        ['Voc.', 'rēx', 'rēgēs'],
-        ['Gen.', 'rēgis', 'rēgum'],
-        ['Dat.', 'rēgī', 'rēgibus'],
-        ['Acu.', 'rēgem', 'rēgēs'],
-        ['Abl.', 'rēge', 'rēgibus'],
-      ],
-    },
-    {
-      caption: T(
-        'Table 2 — Third declension: i-stem ({civis, civis}) and neuter ({lumen, luminis})',
-      ),
-      head: [T('Case'), T('i-stem'), T('Neuter'), T('Note')],
-      rows: [
-        ['Nom.', 'civis', 'lūmen', T('pure neuter')],
-        ['Gen.', 'civis', 'lūminis', T('short {i} or long here?')],
-        ['Dat.', 'civi', 'lūminī', T('= ablative')],
-        ['Acu.', 'civem', 'lūmen', T('= nominative')],
-        ['Abl.', 'cive', 'lūmine', T('short {e}')],
-        ['Gen. pl.', 'cīvium', 'lūminum', T('the i-stem {i}')],
-        ['Nom. pl.', 'civēs', 'lūmina', T('neuter: short {a}')],
-      ],
-    },
+    { caption: T('The third declension'), head: [T('Case'), 'Sing. m., f.', 'Plur. m., f.', 'Sing. n.', 'Plur. n.'], rows: [[T('Nominative'), 'rex', 'reges', 'nomen', 'nomina'], [T('Genitive'), 'regis', 'regum', 'nominis', 'nominum'], [T('Dative'), 'regi', 'regibus', 'nomini', 'nominibus'], [T('Accusative'), 'regem', 'reges', 'nomen', 'nomina'], [T('Ablative'), 'rege', 'regibus', 'nomine', 'nominibus']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What is the stem of {homo, hominis}?'), options: [T('hom-'), T('homo-'), T('homin-')], answer: 2, explanation: T('Take {-is} off the genitive. The nominative alone misleads.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "in ___ Patris" ("in the name of the Father"; use {nomen}).'), answer: 'nomine', hint: T('Ablative singular, with the stem of the genitive.'), explanation: T('The stem is {nomin-}, and the ablative of this declension ends in {-e}.') },
+    { kind: 'choose', prompt: T('{lucem} is:'), options: [T('nominative singular'), T('genitive plural'), T('accusative singular')], answer: 2, explanation: T('{-em} is the accusative singular. The nominative is {lux}, and a genitive plural would end in {-um}.') },
+    { kind: 'match', prompt: T('Match the nominative with the genitive.'), pairs: [{ a: 'rex', b: 'regis' }, { a: 'caro', b: 'carnis' }, { a: 'mons', b: 'montis' }, { a: 'veritas', b: 'veritatis' }], answer: [0, 1, 2, 3], explanation: T('The genitive reveals the stem the nominative hides.') },
   ],
 };

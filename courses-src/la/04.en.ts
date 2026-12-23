@@ -2,192 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  title: T('First and second declension adjectives and the verb sum'),
-  subtitle: T('{bonus, -a, -um} agrees with the noun; {sum, es, est}'),
+  title: T('The adjective and the verb sum'),
+  subtitle: T('bonus, bona, bonum; sum, es, est'),
   section: T('Declensions and the verb sum'),
-  body: C(`## One adjective, three endings
+  bibleRef: ['MAT.5.14', 'JHN.10.11', 'GEN.1.31'],
+  body: C(`The adjective describes the noun and agrees with it in gender, number and case.
 
-In Latin a single adjective has **three** reference forms — one per gender — and agreement is what selects which one. {Bonus} is masculine, {bona} feminine, {bonum} neuter. The same noun {verbum} can take all three:
+## Three forms
 
-{Verbum bonum} «the good word»;
-{Verb bona} «the good (deed)»;
-{Pueri boni} «the good boys».
+{bonus} is masculine, {bona} feminine, {bonum} neuter: "good". {bonus} and {bonum} follow the second declension, and {bona} follows the first: {servus bonus}, {via bona}, {verbum bonum}.
 
-The adjective agrees with the noun in **gender, number and case**. Its endings are identical to the noun's: a first/second declension adjective behaves exactly like {bonus} — {bonā} is feminine ablative, {bonīs} is dative plural for any gender.
+## Agreeing is not rhyming
 
-One trap: in Vulgate texts adjectives like {sanctus} can be substantivised and turn into nouns — {sancti} «the holy ones», {sanctum} «the holy thing». Context decides.
+{propheta} ends in {-a} but is masculine. So one says {propheta bonus}. What counts is the gender, not the sound of the ending.
 
-## Sum: the most irregular verb there is
+## The verb sum
 
-{sum} «to be» is the verb you will meet most and the most irregular: its root is {es-} (hence {sum}, {es}, {sunt}), which produces a series of forms that look like nothing else:
+{sum} is "I am": {servus sum} "I am a servant", {in via sum} "I am on the road". The past is {eram} "I was", and the future is {ero} "I will be".
 
-| Person | Present | Imperfect | Perfect |
-|---|---|---|---|
-| I | sum | eram | fui |
-| you | es | eras | fuisti |
-| he/she | est | erat | fuit |
-| we | sumus | eramus | fuimus |
-| you | estis | eratis | fuistis |
-| they | sunt | erant | fuerunt |
+## The predicate
 
-Notice: {sum} + {b} = {sub}: {sub-} is the prefix of {suble-} «to survive» and of {sub-} «under». There {sub} is the only clue that the verb has the root {es}.
+What is said of the subject with {sum} goes in the nominative: {Deus bonus est} "God is good". The verb may be missing when the meaning is clear.
 
-## Est, erat, erat
+## The adjective alone
 
-The Vulgate uses {sum} more in the **imperfect** than in the present, because Latin prefers to narrate a continuous action over a bare state. The Gospel of John opens with three imperfects followed by a present — and the shift is deliberate:
-
-{In principio erat Verbum} «In the beginning **was** the Word» — duration without a beginning;
-{Et Verbum erat apud Deum} «and the Word **was** with God» — coexistence;
-{Et Deus erat Verbum} «and God **was** the Word» — identification;
-{Hic erat et hic est et hic venturus est} «He **was** here, and **is** here, and is coming here» (Revelation 1:4).
-
-The move from {erat} to {est} marks the passage from eternity into time. If you notice that {sum} is the one verb with no supine stem, you will understand why translators always render it «to be» and never «to exist».`),
+It can become a noun: {bonum} "the good", {bona} "good things, goods", {boni} "good people".`),
   vocab: [
-    V('bonus', 'bonus', 'good (masc.)'),
-    V('bona', 'bonus', 'good (fem.)'),
-    V('malus', 'malus', 'bad (masc.)'),
-    V('magnus', 'magnus', 'great'),
-    V('parvus', 'parvus', 'small'),
-    V('verus', 'verus', 'true'),
-    V('primus', 'primus', 'first'),
-    V('pulcher', 'pulcher', 'beautiful'),
+    V('sum', 'sum', 'to be (inf. esse)'),
+    V('bonus', 'bonus', 'good'),
+    V('malus', 'malus', 'bad, evil'),
+    V('magnus', 'magnus', 'great, large'),
+    V('multus', 'multus', 'much, many'),
     V('sanctus', 'sanctus', 'holy'),
-    V('sum', 'sum', 'to be'),
-    V('es', 'sum', 'you are (2nd sg.)'),
-    V('est', 'sum', 'he is (3rd sg.)'),
-    V('sunt', 'sum', 'they are'),
-    V('erat', 'sum', 'he was (imperfect)'),
-    V('fuit', 'sum', 'he was (perfect)'),
-    V('Deus', 'Deus', 'God'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {puella bona rosam amat}, what agrees and why?'),
-    options: [
-      T('{bona} agrees with {puella}: feminine singular nominative'),
-      T('{bona} agrees with {rosam}: feminine singular accusative'),
-      T('{bona} agrees with {amat}: present verb'),
-      T('{bona} agrees with nothing: it is an adverb'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Why do {sunt} and {est} not resemble each other, if the verb is the same?'),
-      options: [
-        T('Because {sum} is irregular: its root is {es-}'),
-        T('Because they belong to two different declensions'),
-        T('Because {sunt} is a noun'),
-        T('Because the Vulgate spells it irregularly'),
-      ],
-      answer: 0,
-      hint: T('Rule §4.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Imperfect of {sum}, third person singular: e_a_'),
-      answer: 'erat',
-      hint: T('The form appears in {In principio erat Verbum}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match {bonus} to the matching agreement'),
-      pairs: [
-        { a: T('bonus'), b: T('masc. nom. singular') },
-        { a: T('bonum'), b: T('neut. nom./acc. singular') },
-        { a: T('bonae'), b: T('fem. gen./dat. singular') },
-        { a: T('bonis'), b: T('dat./abl. plural, any gender') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('verus', 'verus', 'true'),
+    V('beatus', 'beatus', 'happy, blessed'),
+    V('meus', 'meus', 'my'),
+    V('tuus', 'tuus', 'your (one person)'),
+    V('non', 'non', 'not'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        "An adjective agrees with its noun in gender, number and case — and its endings are the noun's endings.",
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'A first/second declension adjective has three reference forms: {bonus}, {bona}, {bonum}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('Adjective position is free: {puer bonus} and {bonus puer} say the same thing.'),
-    },
-    {
-      n: '4',
-      text: T(
-        '{sum} has the root {es-} and no regular form: the only way is to memorise the whole paradigm.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Latin uses the imperfect of {sum} for duration without a beginning; the present, for a bounded state.',
-      ),
-    },
+    { n: '1', text: T('The adjective copies the gender, number and case of the noun.') },
+    { n: '2', text: T('With {sum}, the predicate goes in the nominative.') },
+    { n: '3', text: T('{sum}, {es}, {est}, {sumus}, {estis}, {sunt}.') },
   ],
   notes: [
-    {
-      label: T('Clue to the root:'),
-      text: T(
-        'If in a word you recognise {es-} followed by something, it is probably a form of {sum}: {praesens} «present» (from *praesum*, I am present), {absens}, {potens}. It is the one word family that keeps the root {es-} alive in Latin.',
-      ),
-    },
-    {
-      label: T('Substantivised adjective:'),
-      text: T(
-        'When an adjective loses its noun, it becomes a noun: {bonum} «the good thing», {sancti} «the holy ones», {electi} «the chosen». In {Tu solus bonus in bonis} (Mark 10:18), {bonus} is substantival: «only you are good».',
-      ),
-    },
+    { label: T('My, your, our'), text: T('{meus}, {tuus}, {noster} "our" and {vester} "your (plural)" are adjectives: {via mea}, {verbum tuum}, {Pater noster}. They agree with the thing possessed.') },
   ],
   examples: [
-    { text: 'bonus', gloss: T('good (masc. nom. singular)') },
-    { text: 'bona', gloss: T('good (fem. nom. singular)') },
-    { text: 'bonum', gloss: T('good (neuter), or «the good thing»') },
-    { text: 'sum', gloss: T('I am') },
-    { text: 'es', gloss: T('you are (2nd singular)') },
-    { text: 'est', gloss: T('he/she is (3rd singular)') },
-    { text: 'sunt', gloss: T('they are') },
-    { text: 'erat', gloss: T('he/she was (imperfect)') },
-    { text: 'fuit', gloss: T('he/she was (perfect)') },
-    {
-      text: 'In principio erat Verbum',
-      gloss: T('«In the beginning was the Word» — {erat}, not {est}'),
-    },
+    { text: 'Ego sum pastor bonus.', gloss: T('I am the good shepherd.') },
+    { text: 'Vos estis lux mundi.', gloss: T('You are the light of the world.') },
+    { text: 'et erant valde bona', gloss: T('And they were very good.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — First and second declension adjectives: {bonus, -a, -um}'),
-      head: [T('Case'), T('Masc.'), T('Fem.'), T('Neut.')],
-      rows: [
-        ['Nom.', 'bonŭs', 'bonă', 'bonum'],
-        ['Voc.', 'bonĭ', 'bonă', 'bonum'],
-        ['Gen.', 'bonī', 'bonāe', 'bonī'],
-        ['Dat.', 'bonō', 'bonāe', 'bonō'],
-        ['Acu.', 'bonum', 'bonam', 'bonum'],
-        ['Abl.', 'bonō', 'bonā', 'bonō'],
-        ['Nom. pl.', 'bonī', 'bonae', 'bonă'],
-        ['Acu. pl.', 'bonōs', 'bonās', 'bonă'],
-        ['Dat./Abl. pl.', 'bonīs', 'bonīs', 'bonīs'],
-      ],
-    },
-    {
-      caption: T('Table 2 — The verb {sum}: present, imperfect, perfect'),
-      head: [T('Person'), T('Present'), T('Imperfect'), T('Perfect')],
-      rows: [
-        [T('1st sg.'), 'sum', 'eram', 'fui'],
-        [T('2nd sg.'), 'es', 'eras', 'fuisti'],
-        [T('3rd sg.'), 'est', 'erat', 'fuit'],
-        [T('1st pl.'), 'sumus', 'eramus', 'fuimus'],
-        [T('2nd pl.'), 'estis', 'eratis', 'fuistis'],
-        [T('3rd pl.'), 'sunt', 'erant', 'fuerunt'],
-      ],
-    },
+    { caption: T('The verb sum'), head: [T('Person'), T('Present'), T('Past'), T('Future')], rows: [[T('I'), 'sum', 'eram', 'ero'], [T('you (one)'), 'es', 'eras', 'eris'], [T('he, she, it'), 'est', 'erat', 'erit'], [T('we'), 'sumus', 'eramus', 'erimus'], [T('you (several)'), 'estis', 'eratis', 'eritis'], [T('they'), 'sunt', 'erant', 'erunt']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"Good prophet" is:'), options: [T('propheta bona'), T('propheta bonus'), T('propheta bonum')], answer: 1, explanation: T('{propheta} is masculine, although it ends in {-a}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Nos servi Domini ___" ("we are servants of the Lord").'), answer: 'sumus', hint: T('Present, first person plural.'), explanation: T('The present of {sum} for "we" is {sumus}.') },
+    { kind: 'choose', prompt: T('{erit} is:'), options: [T('he was'), T('he will be'), T('he is')], answer: 1, explanation: T('The future has {i}: {eris}, {erit}. The past has {a}: {eras}, {erat}.') },
+    { kind: 'match', prompt: T('Match the noun with the adjective that agrees.'), pairs: [{ a: 'servus', b: 'bonus' }, { a: 'via', b: 'bona' }, { a: 'verbum', b: 'bonum' }, { a: 'servos', b: 'bonos' }], answer: [0, 1, 2, 3], explanation: T('{servus} is masculine, {via} feminine, {verbum} neuter, and {servos} is masculine accusative plural.') },
   ],
 };

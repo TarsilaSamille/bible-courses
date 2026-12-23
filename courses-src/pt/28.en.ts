@@ -2,166 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 28,
-  section: T('Syntax'),
-  title: T('The information that goes to the end'),
-  subtitle: T('ontem comprou-se um livro, and the order that settles the sense'),
-  body: C(`## The end of the sentence is what is new
+  title: T('Word order'),
+  subtitle: T('Perto está o Senhor'),
+  section: T('The sentence'),
+  bibleRef: ['GEN.1.1', 'JHN.14.6', 'PHP.4.5', 'MAT.6.11'],
+  body: C(`The most common order is subject, verb, object: {O pastor guia as ovelhas} "the shepherd guides the sheep". The verb ending allows other orders, and the Bible uses them a lot.
 
-Neutral Portuguese is subject, verb, object. Whatever leaves that neutral order goes to the end, and what goes to the end is the **new** information: {Um livro foi comprado} puts the verb last; {Ontem comprou-se um livro} puts the time last, and the time is what the listener did not know. In {Foi ele quem viu}, the pronoun {ele} goes to the end because he is what stands out.
+## Verb before subject
 
-It holds for subject, object and adverbial alike: {Ao professor entreguei o livro} and {Entreguei o livro ao professor} are the same proposition, and the order decides which of the three is the new information. Portuguese has three positions available for the object, and so does Greek: the information goes where the speaker wants the listener to look.
+It is frequent with verbs of saying and appearing: {Disse-lhe Jesus} "Jesus said to him", {veio um homem} "a man came", {subiam as ondas} "the waves were rising". In narrative too: {criou Deus os céus} "God created the heavens". To find the subject, ask who acts and see what the verb agrees with.
 
-## The ambiguity that order resolves
+## Starting with what matters
 
-An isolated word settles nothing, which is why order is content. In {Vi o homem de longe}, {de longe} can modify the verb ({vi} from afar) or the noun ({o homem} who was far away). Two different sentences with the same words.
+Place, time or quality can open the sentence: {Perto está o Senhor} "near is the Lord". So can the object: {O pão nosso de cada dia dá-nos hoje} "our daily bread give us today". The beginning gains weight.
 
-The second reading is settled with {que}: {Vi o homem que estava longe}. The first, with an explicit adverb of place: {Vi o homem à distância}. Biblical text bets on the order, and what the translator needs to know is which of the two the Greek wanted.
+## The end
 
-## Topicalisation as a parenthesis
+New information usually goes last. {O livro está na mesa} answers "where is the book?". {Na mesa está o livro} answers "what is on the table?".
 
-What is old and already known can be set aside between commas, like a parenthesis, and the main information stays at the end. {O homem, que era pobre, deu o livro} sets the poverty aside; what is new is the gift. The same goes for the adverb: {No terceiro dia, ele ressuscitou}.
+## é que, foi quem
 
-That is why the position of the demonstratives matters so much. {Isto} points at what is being discussed now, {isso} at what is already in the context of the conversation, {aquilo} at what is outside it. And the pronouns {tudo}, {nada}, {alguém} work the same way: they do not point outside the sentence, they point at what has already been said.
+To highlight one part, the language uses {ser}: {Foi Pedro quem falou} "it was Peter who spoke". In a question, {é que} reinforces: {Onde é que ele está?} "where is he?".
 
-## É que, and the reading criterion
+## The comma
 
-There is a construction popular Portuguese uses a lot and older text uses little: {é que}. In {É que eu não quis dizer isso}, the {é que} does not join a subject to a verb: it introduces the explanation once the rest of the sentence is already standing. The rule is that {é que} only comes after a sentence that already holds together, and never at the start of an explanation.
-
-In any sentence, ask: what is the new information? Is it at the end? And what was set aside between commas?
-
-Matthew 3:3 says {preparai o caminho do Senhor, endireitai as suas veredas}: the image goes to the end, and it is the new information, because what the reader already knew was that there was a Lord. The verb stays in the middle, and it is the position of the noun that carries the emphasis of the verse.`),
+No comma goes between subject and verb, even if the subject is long.`),
   vocab: [
-    V('a topicalização', 'topicalização', 'topicalisation'),
-    V('a informação nova', 'informação', 'the new information'),
-    V('a ordem neutra', 'ordem', 'the neutral order'),
-    V('um livro foi comprado', 'comprar', 'um livro foi comprado'),
-    V('Ontem comprou-se um livro', 'comprar', 'ontem comprou-se um livro'),
-    V('Foi ele quem viu', 'ver', 'foi ele quem viu'),
-    V('o homem que estava longe', 'longe', 'o homem que estava longe'),
-    V('à distância', 'distância', 'à distância'),
-    V('isto', 'isto', 'isto'),
-    V('isso', 'isso', 'isso'),
-    V('aquilo', 'aquilo', 'aquilo'),
-    V('os parênteses', 'parênteses', 'the parentheses'),
-    V('é que', 'é que', 'é que'),
-    V('o parêntese', 'parêntese', 'the parenthesis'),
+    V('perto', 'perto', 'near'),
+    V('criar', 'criar', 'to create'),
+    V('terra', 'terra', 'earth, land'),
+    V('guiar', 'guiar', 'to guide'),
+    V('onda', 'onda', 'wave'),
+    V('subir', 'subir', 'to go up'),
+    V('cair', 'cair', 'to fall'),
+    V('responder', 'responder', 'to answer'),
+    V('perguntar', 'perguntar', 'to ask (a question)'),
+    V('ficar', 'ficar', 'to stay; to become'),
   ],
   rules: [
-    { n: '§1', text: T('The neutral order of Portuguese is subject, verb, object.') },
-    { n: '§2', text: T('New information goes to the end: {ontem comprou-se um livro}.') },
-    { n: '§3', text: T('What is already known can go between commas, as a parenthesis.') },
-    {
-      n: '§4',
-      text: T(
-        '{Isto} points at the matter under discussion, {isso} at the context, {aquilo} at what is outside it.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        '{É que} only appears after a sentence that already holds together, and never at the start.',
-      ),
-    },
+    { n: '1', text: T('Common order: subject, verb, object.') },
+    { n: '2', text: T('The verb agrees with the subject, wherever it stands.') },
+    { n: '3', text: T('{Foi} … {quem} highlights a person.') },
   ],
   notes: [
-    {
-      label: T('Biblical × everyday'),
-      text: T(
-        'Greek and Hebrew mark focus with case and with the particle, and Portuguese marks it with position. That is why a topic construction in Greek does not always come out topicalised in Portuguese.',
-      ),
-    },
-    {
-      label: T('Why order matters'),
-      text: T(
-        'The isolated word settles nothing: {vi o homem de longe} has two readings. Anyone reading only the words does not know which one the text meant, and the order is what says it.',
-      ),
-    },
+    { label: T('The subject at the end'), text: T('With the subject at the end it is easy to forget the plural. The standard asks for {Vieram dois homens} "two men came", not {Veio dois homens}, though the second is heard in speech.') },
   ],
   examples: [
-    { text: 'Um livro foi comprado.', gloss: T('Neutral order: what is new is the verb.') },
-    { text: 'Ontem comprou-se um livro.', gloss: T('Topicalised time: what is new is the time.') },
-    {
-      text: 'Foi ele quem viu o homem.',
-      gloss: T('The topicalised pronoun highlights the agent.'),
-    },
-    {
-      text: 'Entreguei o livro ao professor.',
-      gloss: T('The indirect object at the end is what is new.'),
-    },
-    { text: 'Vi o homem de longe.', gloss: T('Two possible readings for the same words.') },
-    { text: 'Vi o homem que estava longe.', gloss: T('The ambiguity resolved with {que}.') },
-    {
-      text: 'O homem, que era pobre, deu o livro.',
-      gloss: T('The poverty goes between commas: it is a parenthesis.'),
-    },
-    {
-      text: 'É que eu não quis dizer isso.',
-      gloss: T('The {é que} introduces the explanation after the sentence.'),
-    },
+    { text: 'No princípio, criou Deus os céus e a terra.', gloss: T('In the beginning God created the heavens and the earth.') },
+    { text: 'Perto está o Senhor.', gloss: T('The Lord is near.') },
+    { text: 'Disse-lhe Jesus: Eu sou o caminho', gloss: T('Jesus said to him: I am the way.') },
   ],
   tables: [
-    {
-      caption: T('Neutral order and marked order'),
-      head: ['Ordem', 'Frase', 'O que é novo'],
-      rows: [
-        ['neutra', 'comprou-se um livro', 'o ato de comprar'],
-        ['topicalizada', 'ontem comprou-se um livro', 'o tempo'],
-        ['topicalizada', 'comprou-se ontem o livro', 'o objeto'],
-        ['topicalizada', 'foi ele quem comprou', 'o sujeito'],
-      ],
-    },
-    {
-      caption: T('Parenthesis'),
-      head: ['O que é antigo', 'Onde vai', 'Frase'],
-      rows: [
-        ['a pobreza do homem', 'entre vírgulas', 'o homem, que era pobre, deu o livro'],
-        ['o tempo', 'no começo', 'no terceiro dia ele ressuscitou'],
-        ['a qualidade', 'entre vírgulas', 'a lei, que era santa, foi lida'],
-      ],
-    },
-    {
-      caption: T('Demonstratives as pointers'),
-      head: ['Pronome', 'Aponta para'],
-      rows: [
-        ['isto', 'o que se discute agora'],
-        ['isso', 'o que já está no contexto'],
-        ['aquilo', 'o que está fora da conversa'],
-      ],
-    },
+    { caption: T('The same idea, another emphasis'), head: [T('Sentence'), T('What stands out')], rows: [['Deus criou a terra.', T('common order')], ['No princípio, criou Deus a terra.', T('the time')], ['Foi Deus quem criou a terra.', T('who acted')], ['Foi a terra que Deus criou.', T('what was created')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In “ontem comprou-se um livro”, the new information is:'),
-    options: [T('the time'), T('the verb'), T('the subject'), T('the place')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('What is the subject of {Chamou o rei os servos}?'), options: [T('os servos'), T('o rei'), T('chamou')], answer: 1, explanation: T('{Chamou} is singular and agrees with {o rei}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('New information always goes to the ______ of the sentence.'),
-      answer: 'fim',
-      hint: T('It is the marked position of Portuguese.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence resolves the ambiguity of {vi o homem de longe}?'),
-      options: [
-        T('vi o homem que estava longe'),
-        T('vi o homem de longe ontem'),
-        T('vi ontem o homem de longe'),
-        T('vi o homem longe'),
-      ],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the pronoun to what it points at.'),
-      pairs: [
-        { a: T('isto'), b: T('o que se discute agora') },
-        { a: T('isso'), b: T('o que já está no contexto') },
-        { a: T('aquilo'), b: T('o que está fora da conversa') },
-      ],
-      answer: ['a', 'b', 'c'],
-    },
+    { kind: 'fill', prompt: T('Fill in with {vir} in the perfect: "Ontem ___ três homens".'), answer: 'vieram', hint: T('The subject is at the end.'), explanation: T('The verb agrees with {três homens}, even when it comes first.') },
+    { kind: 'choose', prompt: T('Which sentence highlights who acted?'), options: [T('Foi ontem que Maria viu Jesus.'), T('Foi Maria quem viu Jesus.'), T('Maria viu Jesus ontem.')], answer: 1, explanation: T('{Foi} brings out what comes right after it: {Maria}.') },
+    { kind: 'match', prompt: T('Match the question with the natural answer.'), pairs: [{ a: 'Onde está o rei?', b: 'O rei está no templo.' }, { a: 'Quem chegou?', b: 'Chegou o pastor.' }, { a: 'Quando veio o rei?', b: 'O rei veio ontem.' }], answer: [0, 1, 2], explanation: T('The information asked for usually stands at the end of the answer.') },
   ],
 };

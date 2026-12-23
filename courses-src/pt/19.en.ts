@@ -2,169 +2,69 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
-  section: T('The adjective and the adverb'),
-  title: T('The adverb: position'),
-  subtitle: T('ontem cheguei tarde, and the adverb that closes the sentence'),
-  body: C(`## The adverb that closes the sentence
+  title: T('The adverb: its place in the sentence'),
+  subtitle: T('já não existe, só Pedro, agora conheço'),
+  section: T('Adjective and adverb'),
+  bibleRef: ['REV.21.1', 'MRK.4.41', 'LUK.15.21', '1CO.13.12'],
+  body: C(`The adverb has more freedom than other words, but its place changes the emphasis and sometimes the meaning.
 
-The adverb of modifying circumstance has a fixed place: it comes at the end of the clause. {Ouvi tudo claramente}, {Saiu ontem à noite}, {Ficou ali por três dias}. Anyone who puts that adverb in the middle is calling attention to it, and anyone who puts it at the front is doing something else, which is fixing the time.
+## Time at the start or the end
 
-What closes the clause is the circumstance, not the quality. In {Falei com ele ontem} the adverb says when, and so it closes. In {Ontem falei com ele} the same adverb opens the sentence, and the information left at the end becomes the listener.
+{Ontem ele chegou}, {Ele chegou ontem} "he arrived yesterday". At the start, the time becomes the setting. The Almeida sets it off with commas: {agora, conheço em parte} "now I know in part".
 
-## The adverb of definite time opens the sentence
+## Manner after the verb
 
-Definite time is what pins the action to a point: {ontem}, {hoje}, {amanhã}, {na terça-feira}, {naquele dia}. When the adverb is of that type it may go at the front, and there it highlights the time and leaves the rest of the sentence for later. {Ontem cheguei tarde} puts the time in front; {Cheguei tarde ontem} puts the action in front.
+The "how" usually comes right after the verb: {falou claramente} "he spoke clearly", {guia-me mansamente} "he gently leads me".
 
-The contrast is the same one you hear in ordinary Portuguese: {Ontem saí de casa} and {Saí de casa ontem} say the same thing, and the first sounds more informative because it highlights the day.
+## sempre, nunca, já, ainda
 
-## The order verb, object, adverb
+They usually come before the verb: {nunca morrerá} "will never die", {ainda estava longe} "was still far off". {já} is "already" or "now": {já chegou} "he has already arrived".
 
-When the sentence has all three, the order is verb, object, adverb: {O mestre explicou a lição lentamente}, {Jesus amou os seus até o fim}, {Li o livro inteiro}. Moving the adverb into the middle gives emphasis and nothing else: {Ele explicou lentamente a lição} sounds like a line built for effect.
+## já não and não mais
 
-The neutral position is therefore the last one, and a translator should put it there unless the Greek original stretches the same emphasis. At the end is the pattern; in the middle is emphasis; at the front is time.
+{já não existe} "no longer exists". Brazilian speech prefers {não existe mais}. Both say that something is over.
 
-## Não ... nunca: a correlation
+## só and até
 
-Some adverbs do not work alone. {Nunca} and {jamais} require {não} before them, and the negation covers both: {Não vi nunca}, {Não vi jamais}. The same holds with {nem}: {Nem vi}, and the sentence grows stronger when the verb is negative too: {Nem vi, nem ouvi}.
+They stand next to the word they highlight. {Só Pedro viu Jesus} "only Peter saw Jesus": no one else saw him. {Pedro viu só Jesus} "Peter saw only Jesus": he saw no one else. {até} is "even": {até o vento e o mar lhe obedecem} "even the wind and the sea obey him".
 
-The point is that {não ... nunca} is a correlation, not two negations. Rendering each word as a separate negation duplicates what is there: Greek and Hebrew already mark the negation once, and Portuguese needs the two words because the adverb is what carries the sense.
+## muito
 
-## Reading criterion
-
-In any sentence with an adverb, ask: which adverb is it? Is it at the end, in the middle or at the front? And is it definite time? Three questions, and the position is explained.
-
-Psalm 5:4 puts {pela manhã} twice, at the front of both clauses, and the second time the time is already known. A translator keeps that position instead of scattering it, and the reader senses that the whole psalm is one request repeated at daybreak.`),
+It comes before the adjective and after the verb: {muito bom} "very good", {chorou muito} "wept a lot".`),
   vocab: [
-    V('ontem', 'ontem', 'ontem'),
-    V('hoje', 'hoje', 'hoje'),
-    V('amanhã', 'amanhã', 'amanhã'),
-    V('claramente', 'clara', 'claramente'),
-    V('tarde', 'tarde', 'tarde'),
-    V('cedo', 'cedo', 'cedo'),
-    V('juntos', 'junto', 'juntos'),
-    V('ali', 'ali', 'ali'),
-    V('então', 'então', 'então'),
-    V('sempre', 'sempre', 'sempre'),
-    V('jamais', 'jamais', 'jamais'),
-    V('nem', 'nem', 'nem'),
-    V('não', 'não', 'não'),
-    V('nunca', 'nunca', 'nunca'),
-    V('pela manhã', 'manhã', 'pela manhã'),
+    V('já', 'já', 'already; now'),
+    V('ainda', 'ainda', 'still, yet'),
+    V('só', 'só', 'only'),
+    V('até', 'até', 'even; until'),
+    V('longe', 'longe', 'far'),
+    V('parte', 'parte', 'part'),
+    V('digno', 'digno', 'worthy'),
+    V('chegar', 'chegar', 'to arrive'),
+    V('existir', 'existir', 'to exist'),
+    V('vento', 'vento', 'wind'),
+    V('mar', 'mar', 'sea'),
   ],
   rules: [
-    { n: '§1', text: T('The adverb of modifying circumstance goes at the end of the clause.') },
-    {
-      n: '§2',
-      text: T('The adverb of definite time can go at the front, and there it highlights the time.'),
-    },
-    {
-      n: '§3',
-      text: T('With verb, object and adverb, the neutral order is verb, object, adverb.'),
-    },
-    { n: '§4', text: T('{Nunca} and {jamais} need {não} before them: the negation covers both.') },
-    {
-      n: '§5',
-      text: T('An adverb in the middle of the sentence marks emphasis, not a neutral position.'),
-    },
+    { n: '1', text: T('{só} and {até} stand next to the highlighted word.') },
+    { n: '2', text: T('{já não} + verb says the same as {não} + verb + {mais}.') },
+    { n: '3', text: T('{muito} before the adjective, after the verb.') },
   ],
   notes: [
-    {
-      label: T('Biblical × everyday'),
-      text: T(
-        'Greek and Hebrew let the adverb sit anywhere, because they are free-order languages. Portuguese does not: every position carries an effect, and the effect is what the translator decides.',
-      ),
-    },
-    {
-      label: T('Double negator'),
-      text: T(
-        'In {não vi jamais}, a Portuguese reader does not hear two negations: the second negates the adverb, not the verb. The same holds for {não é possível}.',
-      ),
-    },
+    { label: T('The adjective só'), text: T('{só} is also an adjective, "alone", and then has a plural: {eles estão sós} "they are alone". The adverb "only" does not change: {só eles vieram} "only they came".') },
   ],
   examples: [
-    { text: 'Ontem cheguei tarde.', gloss: T('Definite time opening the sentence.') },
-    { text: 'Cheguei tarde ontem.', gloss: T('Same content, with the action in the foreground.') },
-    { text: 'Ouvi tudo claramente.', gloss: T('Modifying circumstance closing the clause.') },
-    {
-      text: 'O mestre explicou a lição lentamente.',
-      gloss: T('Neutral order: verb, object, adverb.'),
-    },
-    { text: 'Saiu ontem à noite.', gloss: T('Two adverbs of time, at the end.') },
-    { text: 'Não vi jamais.', gloss: T('Correlation: {não} plus {jamais}.') },
-    { text: 'Nem vi, nem ouvi.', gloss: T('Verb and adverb both negative.') },
-    {
-      text: 'Pela manhã, ó Senhor, ouvirás a minha voz.',
-      gloss: T('Psalm 5:4: time at the front of the clause.'),
-    },
+    { text: 'o mar já não existe', gloss: T('The sea no longer exists.') },
+    { text: 'até o vento e o mar lhe obedecem', gloss: T('Even the wind and the sea obey him.') },
+    { text: 'já não sou digno de ser chamado teu filho', gloss: T('I am no longer worthy to be called your son.') },
+    { text: 'agora, conheço em parte', gloss: T('Now I know in part.') },
   ],
   tables: [
-    {
-      caption: T('Position of the adverb'),
-      head: ['Posição', 'Exemplo', 'O que destaca'],
-      rows: [
-        ['no início', 'Ontem cheguei tarde.', 'o tempo'],
-        ['no meio', 'Ele explicou lentamente a lição.', 'a circunstância'],
-        ['no fim', 'Ouvi tudo claramente.', 'nada: é a posição neutra'],
-      ],
-    },
-    {
-      caption: T('The order of the three'),
-      head: ['Verbo', 'Objeto', 'Advérbio'],
-      rows: [
-        ['O mestre explicou', 'a lição', 'lentamente'],
-        ['Jesus amou', 'os seus', 'até o fim'],
-        ['Li', 'o livro', 'inteiro'],
-      ],
-    },
-    {
-      caption: T('Negative correlation'),
-      head: ['Advérbio', 'O que vem antes', 'Exemplo'],
-      rows: [
-        ['nunca', 'não', 'não vi nunca'],
-        ['jamais', 'não', 'não vi jamais'],
-        ['nem', 'verbo negativo', 'nem vi'],
-        ['tampouco', 'também', 'nem eu, tampouco'],
-      ],
-    },
+    { caption: T('The usual place'), head: [T('Type'), T('Place'), T('Example')], rows: [[T('time'), T('start or end'), 'Hoje ele veio.'], [T('manner'), T('after the verb'), 'Falou bem.'], [T('frequency'), T('before the verb'), 'Ele sempre ora.'], [T('emphasis'), T('next to the word'), 'Só Deus sabe.']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Where does the adverb of modifying circumstance go?'),
-    options: [
-      T('at the end of the clause'),
-      T('always at the front'),
-      T('before the verb'),
-      T('between the article and the noun'),
-    ],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('Which sentence says that no one else prayed?'), options: [T('Maria só orou.'), T('Só Maria orou.'), T('Maria orou só ontem.')], answer: 1, explanation: T('{só} before {Maria} limits the person. Before {orou} it limits the action.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{nunca} requires {não} before it, and the two form a ______.'),
-      answer: 'correlação',
-      hint: T('They are not two independent negations.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In “ouvi tudo claramente”, the adverb is:'),
-      options: [
-        T('at the end'),
-        T('at the front'),
-        T('in the middle of the clause'),
-        T('glued to the verb'),
-      ],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the position to what it highlights.'),
-      pairs: [
-        { a: T('no início'), b: T('o tempo') },
-        { a: T('no meio'), b: T('a circunstância') },
-        { a: T('no fim'), b: T('nada: é a posição neutra') },
-      ],
-      answer: ['a', 'b', 'c'],
-    },
+    { kind: 'fill', prompt: T('Fill in with the meaning "even": "___ os reis vieram".'), answer: 'até', hint: T('It has three letters and an accent.'), explanation: T('{até} next to {os reis} shows that they came too, beyond expectation.') },
+    { kind: 'choose', prompt: T('{Ele já não mora aqui} means:'), options: [T('he never lived here'), T('he used to live here and stopped'), T('he will live here soon')], answer: 1, explanation: T('{já não} marks that something has ended.') },
+    { kind: 'match', prompt: T('Match the phrase with its meaning.'), pairs: [{ a: 'já não chora', b: 'não chora mais' }, { a: 'ainda não chora', b: 'não chora por enquanto' }, { a: 'nunca chora', b: 'não chora em tempo nenhum' }, { a: 'só chora', b: 'não faz outra coisa' }], answer: [0, 1, 2, 3], explanation: T('The adverb before the verb changes the whole meaning.') },
   ],
 };

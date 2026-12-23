@@ -2,168 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 18,
-  section: T('The adjective and the adverb'),
   title: T('The adverb: how it is formed'),
-  subtitle: T('lenta, lentamente, and the ones with no -mente'),
-  body: C(`## The -mente of the feminines
+  subtitle: T('mansamente, fielmente, bem, depressa'),
+  section: T('Adjective and adverb'),
+  bibleRef: ['PSA.23.2', 'LUK.15.22', '1CO.13.12', 'MAT.8.8'],
+  body: C(`The adverb says how, when, where or how much. It does not change for gender or number.
 
-The regular adverb is formed with the adjective in the feminine plus the suffix {-mente}. {Lenta} gives {lentamente}, {firme} gives {firmemente}, {fácil} gives {facilmente}, {geral} gives {geralmente}, {constante} gives {constantemente}. The rule is so productive that it barely has exceptions: in biblical text, seeing {-mente} is enough to know that an adjective is hidden behind it.
+## Adjective + -mente
 
-What deserves attention is that the path does not always show the feminine step. {Geral} has no feminine marker in Portuguese and still gives {geralmente}; {bonito} gives {bonitamente} without there being a {bonita} used as an adjective on its own. Latin did the same with adverbs in {-e}, and Portuguese swapped that suffix for {-mente}.
+Put the adjective in the feminine and add {-mente}, the English "-ly": {manso}, {mansa}, {mansamente} "gently". If the adjective has a single form, add it directly: {fiel}, {fielmente} "faithfully"; {alegre}, {alegremente} "joyfully".
 
-## The irregular ones and the ones with no -mente
+## The accent disappears
 
-One list has to be learned, and it is short. Quality: {bem}, {mal}, {melhor}, {pior}. Time: {cedo}, {tarde}, {depressa}, {agora}, {hoje}, {ontem}, {amanhã}, {sempre}, {nunca}, {jamais}. Place: {aqui}, {ali}, {lá}, {perto}, {longe}, {fora}, {dentro}. And quantity and doubt: {bastante}, {demais}, {talvez}, {certamente}, {apenas}, {já}.
+{fácil}, {facilmente} "easily"; {único}, {unicamente} "only"; {público}, {publicamente} "publicly". The stress moves to {-men-}, and the written accent drops. The tilde stays: {cristão}, {cristãmente} "in a Christian way".
 
-These adverbs derive from nothing, and that is why only reading fixes them. {Bem} and {mal} are the commonest of all, and biblical text sets them against each other often: {bem-aventurados}, {não me fazes bem}.
+## Two in a row
 
-## The adverb that is also an adjective
+Only the last one takes {-mente}: {clara e simplesmente} "clearly and simply".
 
-Some words do both jobs without changing form. {Livre} is an adjective in {homem livre} and an adverb in {falou livre}; {forte} is an adjective in {homem forte} and an adverb in {falou forte}; the same holds for {firme}, {certo}, {claro}, {primeiro}, {único}, {mesmo}, {verdadeiro}, {alto}.
+## The short ones
 
-The test is short: can the word come after a noun? If it can, it is an adjective; if it can only sit next to the verb, it is an adverb. {Independente} is an adjective and accepts {um homem independente}; {independentemente} is an adverb and accepts nothing before it. Portuguese does not inflect the adverb, and that is why the two are different words and not one word in two roles.
+Many adverbs have no {-mente}: {bem} "well", {mal} "badly", {hoje} "today", {ontem} "yesterday", {aqui} "here", {ali} "there", {logo} "soon", {cedo} "early", {tarde} "late", {sempre} "always", {depressa} "quickly". There are also groups of words: {de repente} "suddenly", {às vezes} "sometimes", {face a face} "face to face", {em verdade} "truly".
 
-## Reading criterion
+## muito
 
-With any adverb, ask: was it formed from an adjective, and which one? Or is it irregular, and then it has to be known by heart? And is the form the same as an adjective's?
-
-Psalm 84 ends with a blessing on whoever “walks uprightly”: {retamente} is the adjective {reto} in the feminine plus {-mente}, and the suffix {mente} is doing there the work Greek ἡγημένως did with a single form. Anyone who spots the {-mente} reads the adverb as a derivation and not as a separate word.`),
+Before a noun, {muito} agrees: {muitas casas} "many houses". Before an adjective or with a verb it is an adverb and does not change: {casas muito altas} "very tall houses", {elas choraram muito} "they wept a lot".`),
   vocab: [
-    V('lentamente', 'lenta', 'lentamente'),
-    V('firmemente', 'firme', 'firmemente'),
-    V('facilmente', 'fácil', 'facilmente'),
-    V('geralmente', 'geral', 'geralmente'),
-    V('bonitamente', 'bonito', 'bonitamente'),
-    V('independentemente', 'independentemente', 'independentemente'),
-    V('livre', 'livre', 'livre (adjective and adverb)'),
-    V('forte', 'forte', 'forte (adjective and adverb)'),
-    V('bem', 'bem', 'bem'),
-    V('mal', 'mal', 'mal'),
-    V('depressa', 'depressa', 'depressa'),
-    V('cedo', 'cedo', 'cedo'),
-    V('sempre', 'sempre', 'sempre'),
-    V('nunca', 'nunca', 'nunca'),
-    V('já', 'já', 'já'),
+    V('mansamente', 'mansamente', 'gently'),
+    V('fielmente', 'fielmente', 'faithfully'),
+    V('depressa', 'depressa', 'quickly'),
+    V('somente', 'somente', 'only'),
+    V('bem', 'bem', 'well'),
+    V('logo', 'logo', 'soon'),
+    V('cedo', 'cedo', 'early'),
+    V('tarde', 'tarde', 'late'),
+    V('agora', 'agora', 'now'),
+    V('então', 'então', 'then'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T('The regular adverb is formed with the feminine of the adjective plus {-mente}.'),
-    },
-    {
-      n: '§2',
-      text: T(
-        'Irregular adverbs derive from nothing and have to be learned: {bem}, {mal}, {cedo}, {tarde}, {depressa}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'Adjective and adverb can share a form; the test is whether the word can come after a noun.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T('Portuguese does not inflect the adverb: neither by number nor by gender.'),
-    },
-    {
-      n: '§5',
-      text: T(
-        'Seeing {-mente} in the text is seeing a hidden adjective: an adverb is always a derivation.',
-      ),
-    },
+    { n: '1', text: T('Feminine of the adjective + {-mente}.') },
+    { n: '2', text: T('The written accent drops: {fácil}, {facilmente}.') },
+    { n: '3', text: T('{muito} before an adjective does not change.') },
   ],
   notes: [
-    {
-      label: T('Biblical × everyday'),
-      text: T(
-        'Biblical Greek uses few adverbs in {-mente} and many in {-ως}, such as ἁγνῶς. Portuguese needs a word for each, and the translator chooses the one the Greek left implicit.',
-      ),
-    },
-    {
-      label: T('False relative'),
-      text: T(
-        'Not every word ending in {-mente} behaves the same: {momentaneamente} and {fundamentalmente} are real adverbs, and the test is still the same, coming after a noun.',
-      ),
-    },
+    { label: T('Mal and mau'), text: T('{mal} is the opposite of {bem}: {falou mal} "he spoke badly". {mau} is the opposite of {bom}: {um homem mau} "a bad man". In Brazil they sound almost the same; swap in {bem} or {bom} to decide.') },
   ],
   examples: [
-    { text: 'Falou lentamente.', gloss: T('{lenta} in the feminine plus {-mente}.') },
-    {
-      text: 'A verdade é obviamente simples.',
-      gloss: T('{obviamente} comes from {obvia} in the feminine.'),
-    },
-    { text: 'Chegou cedo demais.', gloss: T('Irregular adverb, with no derivation.') },
-    { text: 'Era um homem livre.', gloss: T('{livre} as adjective: it comes after the noun.') },
-    { text: 'Falou livre.', gloss: T('{livre} as adverb: it cannot come after a noun.') },
-    {
-      text: 'independentemente do preço.',
-      gloss: T('An adverb that does not inflect and takes no article.'),
-    },
-    { text: 'Ele dormiu bem.', gloss: T('Irregular adverb of quality.') },
-    { text: 'Sabe isso claramente.', gloss: T('{claramente} from {clara} plus {-mente}.') },
+    { text: 'guia-me mansamente a águas tranquilas', gloss: T('He gently leads me to still waters.') },
+    { text: 'Trazei depressa a melhor roupa', gloss: T('Quickly bring the best robe.') },
+    { text: 'mas, então, veremos face a face', gloss: T('But then we shall see face to face.') },
+    { text: 'dize somente uma palavra', gloss: T('Just say one word.') },
   ],
   tables: [
-    {
-      caption: T('Forming the adverb'),
-      head: ['Adjetivo', 'Feminino', 'Advérbio'],
-      rows: [
-        ['lento', 'lenta', 'lentamente'],
-        ['firme', 'firme', 'firmemente'],
-        ['geral', 'geral', 'geralmente'],
-        ['independente', 'independente', 'independentemente'],
-      ],
-    },
-    {
-      caption: T('Irregular adverbs'),
-      head: ['Grupo', 'Formas'],
-      rows: [
-        ['qualidade', 'bem, mal'],
-        ['tempo', 'cedo, tarde, depressa, sempre, nunca'],
-        ['lugar', 'aqui, ali, lá, perto, longe'],
-        ['quantidade', 'bastante, demais, apenas, já'],
-      ],
-    },
-    {
-      caption: T('Adjective or adverb'),
-      head: ['Palavra', 'Adjetivo', 'Advérbio'],
-      rows: [
-        ['livre', 'homem livre', 'falou livre'],
-        ['forte', 'homem forte', 'falou forte'],
-        ['claro', 'dia claro', 'viu claro'],
-        ['mesmo', 'o mesmo dia', 'faz o mesmo'],
-      ],
-    },
+    { caption: T('From adjective to adverb'), head: [T('Adjective'), T('Feminine'), T('Adverb')], rows: [['claro', 'clara', 'claramente'], ['santo', 'santa', 'santamente'], ['justo', 'justa', 'justamente'], ['fácil', 'fácil', 'facilmente'], ['feliz', 'feliz', 'felizmente'], ['suave', 'suave', 'suavemente']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('How is the adverb of {lenta} formed?'),
-    options: [T('lentamente'), T('lento-mente'), T('lentido'), T('lenteza')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('What is the adverb of {único}?'), options: [T('unicamente'), T('únicamente'), T('unicomente')], answer: 0, explanation: T('The feminine {única} is used, and the accent drops.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{cedo} is an ______ adverb.'),
-      answer: 'irregular',
-      hint: T('It comes from no adjective.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In “homem livre”, {livre} is:'),
-      options: [T('an adjective'), T('an adverb'), T('a pronoun'), T('a numeral')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the phrase to what the word is in it.'),
-      pairs: [
-        { a: T('homem livre'), b: T('adjetivo') },
-        { a: T('falou livre'), b: T('advérbio') },
-        { a: T('falou claramente'), b: T('advérbio') },
-        { a: T('dia claro'), b: T('adjetivo') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Form the adverb of {justo}: "Ele julga ___" ("he judges justly").'), answer: 'justamente', hint: T('Go through the feminine first.'), explanation: T('{justa} + {-mente} gives {justamente}.') },
+    { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('As águas são muito tranquilas.'), T('As águas são muitas tranquilas.'), T('As águas são muita tranquilas.')], answer: 0, explanation: T('Before an adjective, {muito} is an adverb and does not change.') },
+    { kind: 'match', prompt: T('Match the adverb with its opposite.'), pairs: [{ a: 'bem', b: 'mal' }, { a: 'cedo', b: 'tarde' }, { a: 'sempre', b: 'nunca' }, { a: 'aqui', b: 'ali' }], answer: [0, 1, 2, 3], explanation: T('They are short adverbs, without {-mente}.') },
   ],
 };

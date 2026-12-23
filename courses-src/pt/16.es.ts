@@ -2,180 +2,67 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 16,
+  title: T('Cómo nacen las palabras'),
+  subtitle: T('pescador, misericordioso, barquinho, desobedecer'),
   section: T('El sustantivo'),
-  title: T('El sustantivo y la derivación'),
-  subtitle: T('casa, caseiro, livraria, y el re- de reconciliou'),
-  body: C(`## Sufijo sobre sustantivo
+  bibleRef: ['MAT.4.19', 'MAT.5.7', 'MRK.4.36', 'LUK.15.17'],
+  body: C(`Una palabra puede dar otras con una pieza al final, el sufijo, o al principio, el prefijo. Quien conoce algunos entiende palabras nuevas sin diccionario.
 
-El sufijo se junta a un nombre y produce otro nombre, casi siempre pasando de {-ário} a {-eiro}, o de {-o} a {-ura}. {Livro} da {livraria}, {papel} da {papelaria}, {fruta} da {frutaria}, {açúcar} da {açucararia}. {Pão} da {padeiro}, y {-eiro} forma a quien trabaja con la cosa.
+## Quien hace
 
-La regla que vale es esta: {-ário} forma el lugar donde se compra o se guarda la cosa, {-eiro} forma a quien trabaja con ella, y {-ura} forma el resultado de una acción. {Casa} da {casarão} por el camino de {-ão}, y {casa} da {caseiro} por el camino de {-eiro}.
+{-dor}: {pescar}, {pescador}; {trabalhar} «trabajar», {trabalhador} «trabajador»; {salvar}, {salvador}. {-eiro}, el «-ero» español: {carpinteiro} «carpintero», {pedreiro} «albañil», de {pedra} «piedra».
 
-## Sufijo sobre verbo
+## El nombre de la acción
 
-El verbo también pasa a sustantivo, y hay dos caminos. El primero es el más productivo: el sustantivo es la primera o la segunda persona del presente, con {-o} en su lugar. {Cantar} da {canto}, {estudar} da {estudo}, {governar} da {governo}, {pensar} da {pensamento}. El segundo camino usa {-mento} o {-ura} y ya no tiene relación con la persona: {mover} da {movimento}, {escrever} da {escritura}, {lavar} da {lavanderia}.
+{-ção}, el «-ción» español: {salvar}, {salvação}; {criar} «crear», {criação}. {-mento}, el «-miento» español: {mandar}, {mandamento}; {nascer} «nacer», {nascimento}.
 
-Cuando los dos caminos existen para el mismo verbo, decide el sentido: {o estudo} es la actividad, y {os estudos} son los libros y las investigaciones; {o banho} es el acto y {os banhos} son las ocasiones de bañarse.
+## El nombre de la cualidad
 
-## Prefijo: dirección y negación
+{-dade}, el «-dad» español: {bom} «bueno», {bondade}; {santo}, {santidade}. {-eza}: {triste}, {tristeza}; {pobre}, {pobreza}.
 
-El prefijo entra delante y cambia la dirección del verbo o del nombre. El grupo de {des-} deshace: {desfazer}, {descartar}, {descobrir}. El grupo de {in-} y {-im-} niega o vuelve hacia dentro: {inútil}, {imenso}, {imortal}. El grupo de {re-} trae de vuelta: {rever}, {refazer}, {reconciliar}. Y están los que marcan posición: {sublinhado}, {superior}, {antecedente}, {entregar}, {transportar}.
+## Adjetivos
 
-Esa última familia es la que más aparece en el texto, porque {ante-}, {entre-}, {trans-} y {circum-} dicen posición en relación a algo, y quien conoce la familia lee la palabra sin parar.
+{-oso} es «lleno de»: {misericordioso}, {poderoso}. {-vel} es «que se puede»: {amar}, {amável} «amable»; {crer}, {crível} «creíble».
 
-## Criterio de lectura
+## Pequeño
 
-Con cualquier palabra que no conoces, parte en dos o tres trozos y pregunta qué hace cada uno. {Reconciliar} es {re-} más {-ciliar}: vuelve al estado anterior. {Sobrelevar} es {sobre-} más {-levar}: pone por encima. {Contra-} es {contra-} más {-r}, y dice lo contrario.
+{-inho}: {barco}, {barquinho} «barquito»; {filho}, {filhinho} «hijito». Muestra tamaño y también cariño.
 
-En 2 Cor 5.19, el verbo del texto es {reconciliou}. El prefijo {re-} dice que algo vuelve al estado en que estaba, y eso es lo que hace la reconciliación: las dos partes vuelven a aceptarse. Quien conoce el prefijo ya leyó el versículo antes de llegar al verbo, y así una palabra desconocida deja de ser un obstáculo.`),
+## Al principio
+
+{des-} e {in-} niegan: {desobedecer}, {injusto}. {in-} cambia según la letra: {impuro}, {imortal} «inmortal», {ilegal}, {irregular}. {re-} repite o trae de vuelta: {reviver} «revivir», {renascer} «renacer».`),
   vocab: [
-    V('o sufixo', 'sufixo', 'el sufijo'),
-    V('o prefixo', 'prefixo', 'el prefijo'),
-    V('a derivação', 'derivação', 'la derivación'),
-    V('o livro', 'livro', 'el libro'),
-    V('a livraria', 'livraria', 'la librería'),
-    V('o papel', 'papel', 'el papel'),
-    V('a papelaria', 'papelaria', 'la papelería'),
-    V('o padeiro', 'padeiro', 'el panadero'),
-    V('o canto', 'canto', 'el canto'),
-    V('o estudo', 'estudo', 'el estudio'),
-    V('o movimento', 'movimento', 'el movimiento'),
-    V('inútil', 'inútil', 'inútil'),
-    V('reconciliou', 'reconciliar', 'reconcilió'),
-    V('desfazer', 'desfazer', 'deshacer'),
-    V('antecedente', 'antecedente', 'antecedente'),
+    V('pescador', 'pescador', 'pescador'),
+    V('trabalhador', 'trabalhador', 'trabajador'),
+    V('salvação', 'salvação', 'salvación'),
+    V('misericordioso', 'misericordioso', 'misericordioso'),
+    V('barquinho', 'barco', 'barquito'),
+    V('pobreza', 'pobreza', 'pobreza'),
+    V('santidade', 'santidade', 'santidad'),
+    V('desobedecer', 'desobedecer', 'desobedecer'),
+    V('injusto', 'injusto', 'injusto'),
+    V('reviver', 'reviver', 'revivir'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'El sufijo {-ário} forma el lugar donde se compra o se guarda la cosa; {-eiro}, quien trabaja con ella; {-ura}, el resultado de la acción.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'Muchos sustantivos verbales son la primera o la segunda persona del presente: {cantar} da {canto}, {governar} da {governo}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        '{-mento} y {-ura} forman sustantivos de acción sin relación con la persona del verbo: {mover} da {movimento}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'El prefijo cambia la dirección o niega: {des-} deshace, {in-} niega, {re-} trae de vuelta, {sub-} pone debajo.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'Una palabra desconocida se lee por partes: la raíz dice qué es, el prefijo y el sufijo dicen qué se le hace.',
-      ),
-    },
+    { n: '1', text: T('{-dor} y {-eiro}: quien hace.') },
+    { n: '2', text: T('{-oso}: lleno de. {-vel}: que se puede.') },
+    { n: '3', text: T('{in-} pasa a {im-} ante {p} y {b}, y a {i-} ante {l}, {m} y {r}.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'Los prefijos del Nuevo Testamento son pocos y productivos: {reconciliar}, {anunciar}, {entregar}, {advogar}. Los mismos prefijos forman media docena de palabras en cualquier portugués.',
-      ),
-    },
-    {
-      label: T('Lo que la sufijación no hace'),
-      text: T(
-        'No toda palabra transparente es intuitiva: {livraria} no es el lugar donde vive el libro, y {lavanderia} no es el lugar donde se lava, sino donde se lava la ropa. La forma ayuda, y el sentido sigue viniendo del contexto.',
-      ),
-    },
+    { label: T('No todo re- repite'), text: T('En {receber} «recibir» y {responder}, el comienzo {re-} no quiere decir «de nuevo» en el portugués de hoy. El sentido se aprende entero.') },
   ],
   examples: [
-    {
-      text: 'Comprou o livro na livraria.',
-      gloss: T('{-ário} forma el lugar donde se compra el libro.'),
-    },
-    { text: 'O padeiro assou o pão.', gloss: T('{-eiro} forma quien trabaja con el pan.') },
-    {
-      text: 'O canto da assembleia.',
-      gloss: T('El verbo {cantar} que pasó a sustantivo en {-o}.'),
-    },
-    {
-      text: 'Estudou a lei a vida inteira.',
-      gloss: T('{o estudo} como actividad, no como libro.'),
-    },
-    {
-      text: 'A água está em movimento.',
-      gloss: T('{-mento} sin relación con la persona del verbo.'),
-    },
-    { text: 'Nada era inútil.', gloss: T('El prefijo {in-} niega la cualidad.') },
-    { text: 'Refizeram a viagem.', gloss: T('El prefijo {re-} trae de vuelta lo ya hecho.') },
-    {
-      text: 'Entregaram o livro a ele.',
-      gloss: T('El prefijo {entre-} marca posición en relación a alguien.'),
-    },
+    { text: 'eu vos farei pescadores de homens', gloss: T('Os haré pescadores de hombres.') },
+    { text: 'bem-aventurados os misericordiosos', gloss: T('Bienaventurados los misericordiosos.') },
+    { text: 'havia também com ele outros barquinhos', gloss: T('Había también con él otras barquitas.') },
   ],
   tables: [
-    {
-      caption: T('Sufijo sobre sustantivo'),
-      head: ['Sufixo', 'Resultado', 'Exemplos'],
-      rows: [
-        ['-ário', 'lugar de compra ou guarda', 'livraria, papelaria, açucararia'],
-        ['-eiro', 'quem trabalha com', 'padeiro, atravessador, lancheiro'],
-        ['-ura', 'resultado da ação', 'escultura, pintura, costura'],
-      ],
-    },
-    {
-      caption: T('Sufijo sobre verbo'),
-      head: ['Sufixo', 'Exemplo', 'O que produz'],
-      rows: [
-        ['-o', 'canto, estudo, governo', 'primeira ou segunda pessoa do presente'],
-        ['-mento', 'movimento, nascimento', 'ação considerada em si'],
-        ['-ura', 'escritura, lavanderia', 'resultado ou lugar da ação'],
-      ],
-    },
-    {
-      caption: T('Prefijos'),
-      head: ['Prefixo', 'Valor', 'Exemplos'],
-      rows: [
-        ['des-', 'desfaz', 'descartar, desfazer'],
-        ['in-/im-', 'nega', 'inútil, imenso'],
-        ['re-', 'traz de volta', 'rever, reconciliar'],
-        ['sub-, super-', 'posição', 'sublinhado, superior'],
-        ['ante-, entre-, trans-', 'posição em relação', 'antecedente, entregar, transportar'],
-      ],
-    },
+    { caption: T('Sufijos útiles'), head: [T('Sufijo'), T('Sentido'), 'Base', T('Resultado')], rows: [['-dor', T('quien hace'), 'semear', 'semeador'], ['-ção', T('acción'), 'criar', 'criação'], ['-dade', T('cualidad'), 'santo', 'santidade'], ['-eza', T('cualidad'), 'puro', 'pureza'], ['-oso', T('lleno de'), 'poder', 'poderoso'], ['-inho', T('pequeño, querido'), 'barco', 'barquinho']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué sufijo forma el lugar donde se compran libros?'),
-    options: [T('-ário'), T('-eiro'), T('-ura'), T('-mento')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('¿Qué es un {semeador}?'), options: [T('el acto de sembrar'), T('quien siembra'), T('un campo pequeño')], answer: 1, explanation: T('{-dor} indica quien hace la acción del verbo.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{cantar} da el sustantivo ______.'),
-      answer: 'canto',
-      hint: T('Primera persona del presente.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('El prefijo {re-} en {reconciliou} significa:'),
-      options: [T('trae de vuelta'), T('deshace'), T('niega'), T('marca posición abajo')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el prefijo con su valor.'),
-      pairs: [
-        { a: T('des-'), b: T('desfaz') },
-        { a: T('in-'), b: T('nega') },
-        { a: T('re-'), b: T('traz de volta') },
-        { a: T('entre-'), b: T('posição em relação') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Escribe el contrario de {justo}: «Isso é ___».'), answer: 'injusto', hint: T('Usa un prefijo de negación.'), explanation: T('Ante {j} el prefijo queda {in-}.') },
+    { kind: 'choose', prompt: T('¿Qué palabra está bien formada?'), options: [T('inpuro'), T('impuro'), T('ipuro')], answer: 1, explanation: T('Ante {p}, {in-} se escribe {im-}.') },
+    { kind: 'match', prompt: T('Une la base con la palabra que nace de ella.'), pairs: [{ a: 'pobre', b: 'pobreza' }, { a: 'salvar', b: 'salvação' }, { a: 'poder', b: 'poderoso' }, { a: 'nascer', b: 'nascimento' }], answer: [0, 1, 2, 3], explanation: T('Dos nombran una acción, una nombra una cualidad y una es adjetivo.') },
   ],
 };

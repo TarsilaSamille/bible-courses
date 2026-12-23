@@ -2,241 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 15,
-  title: T('Demonstrativos e o pronome relativo'),
-  subtitle: T(
-    '{hic, iste, ille, ipse}; {quī, quae, quod} — o dedo que aponta e a dobradiça da oração',
-  ),
-  section: T('Pronomes e sintaxe do período'),
-  body: C(`## A mão que aponta
+  title: T('Demonstrativos e o relativo'),
+  subtitle: T('hic, iste, ille, ipse; qui, quæ, quod'),
+  section: T('Pronomes e frases ligadas'),
+  bibleRef: ['MAT.26.26', 'JHN.1.9', 'JHN.4.18'],
+  body: C(`Demonstrativo é a palavra que aponta. O relativo é a palavra que liga uma segunda frase a um nome.
 
-O latim tem três palavras para dizer «este», e a escolha entre elas é geográfica e emocional. {hic} é o que está **perto de quem fala**: {hic liber} «este livro» mostra um livro na mão do orador. {iste} é o que está **perto de quem ouve**: {iste liber} «esse livro» é o livro nas mãos do interlocutor. {ille} é o que está **longe de ambos**: {ille liber} «aquele livro» aponta para o fundo da sala.
+## Apontar
 
-{ipse} acrescenta uma camada: significa «o próprio», «o mesmo». {Ipse} sobre um pronome o reforça o pronome,, {ipse} intensifica o nome: {ipsa verba} «as próprias palavras», e {ipse Dominus} «o Senhor mesmo», numa frase de Políbio que se tornou proverbio.
+{hic}, {hæc}, {hoc} é «este», perto de quem fala. {ille}, {illa}, {illud} é «aquele». {iste} é «esse», perto de quem ouve, e na Vulgata muitas vezes vale só «este». {ipse} dá destaque: {ipse venit} «ele mesmo veio».
 
-Os três se declinam em {-ius} no Genitivo e {-ī} no Dativo:
+## Sem nome
 
-| Pronome | Valor | Nom. sg. | Gen. sg. | Dat. sg. | Ac. sg. |
-|---|---|---|---|---|---|
-| hic, haec, hoc | este, junto a mim | hic | huius | huic | hoc |
-| iste, ista, istud | esse, junto a ti | iste | istius | istī | istud |
-| ille, illa, illud | aquele, longe | ille | illius | illī | illud |
-| ipse, ipsa, ipsum | o próprio | ipse | ipsius | ipsī | ipsum |
+Sozinhos, eles viram «ele, isto»: {ille dixit} «ele disse», {hæc dixit} «disse estas coisas».
 
-O plural regular continua {-ī}: {hī}, {istae}, {illī}, {ipsī}. Repare em uma assimetria que só o latim tem: os demonstrativos absorveram o possessive em Genitivo — {huius} «dele», {istius} «teu», {illius} «dele». Em português e espanhol essa função pertence ao artigo; em latim, ao Genitivo.
+## O relativo
 
-## O demonstrativo fraco: {eius, ea, eius}
+{qui} (masculino), {quæ} (feminino), {quod} (neutro) é «que, quem, o qual».
 
-{Is, ea, id} é o demonstrativo de terceira pessoa: {is puer} «aquele menino», {ea puella} «aquela menina», {id verbum} «aquela palavra». Quem o usa sozinho, o latim traduz por «ele»:
+## A regra
 
-{Erus mihi, quod unum habeo} «o meu marido, que é a única coisa que tenho» (Eclesiastes 9:9) — o antecedente de {quod} não é visível, mas o verbo {habeō} mostra que é masculino.
+O relativo toma o gênero e o número do nome que retoma. O caso depende do papel dele na própria frase. Em {servus quem video} «o servo que vejo», {quem} é masculino singular por causa de {servus}, e acusativo porque é o objeto de {video}.
 
-E o Genitivo {eius} é tão comum que quase virou pronome: {eius} significa «dele, dela, disso» com substantivo implícito. {Amicus {eius}} «o amigo dele» se traduz literalmente «o amigo daquele».
+## De quem
 
-## O relativo: {quī, quae, quod}
-
-O pronome relativo faz três coisas ao mesmo tempo: liga duas orações, funciona como pronombre dentro da sua oração e concorda com o antecedente em gênero e número. Ele tem formas de primeira e segunda declinação, com uma série de formas que não repete nada:
-
-| Caso | Masculino | Feminino | Neutro | Plural (todos os gêneros) |
-|---|---|---|---|---|
-| Nom. | quī | quae | quod | quī |
-| Gen. | cuiŭs | cuiŭs | cuiŭs | quōrum |
-| Dat. | cuiī | cuiī | cuiī | quibus |
-| Ac. | quem | quam | quod | quōs |
-| Abl. | quō | quā | quō | quibus |
-
-O Genitivo {cuiŭs} e o Dativo {cuiī} são os realmente métricos: não há {quīus} nem {queī}, e a Vulgata os repete tal cual. O Dativo e o Ablativo plural são {quibus} para todos os gêneros — {quibus hominibus} «a certos homens», {quibus de rebus} «acerca de certas coisas».
-
-## Duas regras, e elas resolvem quase tudo
-
-**Primeira regra: o relativo concorda com o antecedente em gênero e número; a sua função é dele mesmo.**
-
-{Mulier quam {vīdī}} «a mulher que eu vi» — o antecedente {mulier} é feminino, logo o relativo é {quam}; e como {quam} é Acusativo, o relativo é objeto de {vīdī}. Trocar o objeto pelo sujeito troca o caso: {Mulier quae me {vīdit}} «a mulher que me viu».
-
-{Liber, quem amat, est bonus} «o livro que ele ama é bom» — o antecedente {liber} é masculino, o relativo repete {quem} no Acusativo por causa de {amat}, e o caso em nada coincide com o do antecedente. Essa é afreedom que assusta iniciantes: os dois não precisam concordar em caso.
-
-**Segunda regra: o relativo se prende ao substantivo mais próximo compatível, e o resto da oração pertence ao relativo.**
-
-{Uxorem {cuius} patrem vīdī} «a mulher cujo pai eu vi» — o Genitivo {cuius} rege {patrem}, e o Acusativo {vīdī} fica com o verbo. Repare que a frase traz {vīdī} «eu vi» e não {vīdit} «ele viu»: o relativo tem de sujar a primeira pessoa.
-
-O Genitivo relativo é tão produtivo que a Vulgata o usa em expressões fixas: {cuius est} «cujo é», {cuius honor} «cuja honra», {in cuius potestāte est} «está sob o poder de quem».
-
-## Leitura
-
-{Ecce {agnus Dei} — ou {Ecce {agnus Dei, qui {tollit} peccata mundi}}} «Eis o Cordeiro de Deus, que tira o pecado do mundo» (João 1:29) — o relativo {qui} repete o gênero masculino de {agnus}, e seu Acusativo {tollit} é objeto do verbo. A segunda oração inteira, {qui tollit peccata mundi}, é o que se pode apagar: a cena de João sem o relativo já funciona.
-
-{Unus {ex} vobis} «um de vós» — {ex} mais o Genitivo {vobīs} «de vós» é a fórmula de escolha, e {ex} mais Ablativo é procedencia: {ex {Domīnō}} «do Senhor».
-
-{Veni, vidi, vici} «vim, vi, venci» — a raiz do estilo latino, com a relação implícita em todas as orações: «vim [e vi que o inimigo estava lá]».
-
-{Ego sum via, veritas et vita} — {via}, {veritās}, {vita} são três substantivos que podem ser lidos como três relativos sem antecedente: «a via que leva, a verdade que liberta, a vida que dá».
-
-## O essencial
-
-Os demonstrativos organizam o espaço e a distância: {hic} perto de mim, {iste} perto de ti, {ille} longe, {ipse} «o próprio». O relativo {quī, quae, quod} liga orações, e sua única trava é dupla: concorda em gênero e número com o antecedente, mas fica no caso que a sua própria sintaxe exige. Gênero e número vêm do substantivo; o caso vem do verbo.`),
+{cujus} é «cujo, de quem», e {cui} é «a quem», nos três gêneros.`),
   vocab: [
-    V('hic', 'hic', 'este (junto a mim)'),
-    V('haec', 'hic', 'esta (f.)'),
-    V('hoc', 'hic', 'isto, este (n.)'),
-    V('iste', 'iste', 'esse (junto a ti)'),
-    V('ille', 'ille', 'aquele, distante'),
-    V('ipse', 'ipse', 'o próprio, ele mesmo'),
-    V('ipsum', 'ipse', 'o próprio (n.)'),
-    V('huius', 'hic', 'deste (gen. sg.)'),
-    V('illius', 'ille', 'daquele, dele (gen. sg.)'),
-    V('eius', 'is', 'dele, dela, disso'),
-    V('is', 'is', 'ele (pronominal), esse'),
-    V('quī', 'qui', 'que (nom. sg. m.)'),
-    V('cuius', 'qui', 'cujo, de quem'),
-    V('cuī', 'qui', 'a quem, para quem'),
-    V('quem', 'qui', 'que (ac. sg. m.)'),
-    V('quibus', 'qui', 'a quem, de quem (dat./abl. pl.)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {Mulier quam vīdī}, o que determina o caso de {quam}?'),
-    options: [
-      T('A função dentro da oração do relativo: {quam} é objeto de {vīdī}'),
-      T('O caso do antecedente {mulier}, que é Genitivo'),
-      T('O número: {quam} é plural'),
-      T('A preposição implícita {cum}'),
-    ],
-    answer: 0,
-    hint: T('Regra §2: o relativo concorda em gênero e número, não em caso.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Genitivo singular de {quī}: cui_ _'),
-      answer: 'us',
-      hint: T('A forma é {cuius}, para todos os gêneros.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T(
-        'Em {Estote prudentes sicut serpentes et simplices sicut columbae}, {simplices} é:',
-      ),
-      options: [
-        T('Um adjetivo substantivado, com {prudentēs} no mesmo caso e gênero'),
-        T('Um pronome relativo sem antecedente'),
-        T('Um comparativo de {simplus}'),
-        T('Um numeral cardinal'),
-      ],
-      answer: 0,
-      hint: T('{simplicēs} é um adjetivo; os adjetivos neutros plurais se usam por substantivo.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o pronome ao seu valor'),
-      pairs: [
-        { a: T('hic liber'), b: T('este livro (o que eu tenho na mão)') },
-        { a: T('iste liber'), b: T('esse livro (o que você tem na mão)') },
-        { a: T('ille liber'), b: T('aquele livro (longe dos dois)') },
-        { a: T('ipse Dominus'), b: T('o Senhor mesmo, com ênfase') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Genitivo relativo de {frūctus}: ___ meus'),
-      answer: 'cuius',
-      hint: T('O genitivo relativo é {cuius} para todos os gêneros.'),
-    },
+    V('hic', 'hic', 'este'),
+    V('iste', 'iste', 'esse, este'),
+    V('ille', 'ille', 'aquele, ele'),
+    V('ipse', 'ipse', 'ele mesmo, o próprio'),
+    V('qui', 'qui', 'que, quem'),
+    V('quem', 'qui', 'que, a quem (acusativo)'),
+    V('cujus', 'qui', 'cujo, de quem'),
+    V('bibo', 'bibo', 'beber (inf. bibere)'),
+    V('illumino', 'illumino', 'iluminar'),
+    V('vir', 'vir', 'homem, marido (m., gen. viri)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{hic} fica junto a quem fala, {iste} junto a quem ouve, {ille} longe de ambos; {ipse} acrescenta «o próprio».',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'O relativo concorda com o antecedente em gênero e número, mas o caso é determinado pela sua própria função na oração.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{cuius} (Genitivo) e {cuī} (Dativo) são as formas mais distintivas do latim: não têm paralelas em nenhum outro pronome.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'O Dativo e o Ablativo plural do relativo são {quibus} para todos os gêneros: {quibus hominibus} «a certos homens».',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'A oração introduzida por {quod} nunca traz antecedente expresso: ele é o conteúdo da oração principal.',
-      ),
-    },
+    { n: '1', text: T('{hic} perto, {ille} longe, {ipse} com destaque.') },
+    { n: '2', text: T('Relativo: gênero e número do nome retomado, caso da própria frase.') },
+    { n: '3', text: T('Muitos pronomes fazem o genitivo em {-jus} ou {-ius} e o dativo em {-i}: {hujus}, {illius}, {cujus}; {illi}, {cui}.') },
   ],
   notes: [
-    {
-      label: T('O Genitivo absorveu o possessivo.'),
-      text: T(
-        'Em português e espanhol o possessivo é uma palavra: «meu», «tuo», «seu». Em latim não há palavra para isso: quem diz «o pai **dele**» diz {pater {eius}} ou {pater {huius}}, com um Genitivo que pode ser de qualquer Demonstrativo. Daí a frequência de {eius} na Vulgata: {dilectus meus} e {diLECTus meus et {dilecta mea}} (Cântico 1:1) revela a origem da forma romance «dile-t-o» — o latim tinha um genitivo possessivo que virou pronome.',
-      ),
-    },
-    {
-      label: T('O relativo é a dobradiça da oração.'),
-      text: T(
-        'Os egípcios e os idiomas semânticos marcam as relações com partículas: «eu **que** vou», «a casa **em que** moro». O latim faz o mesmo com um pronome que trabalha como substantivo. A consequência prática é que **você pode apagar qualquer oração de relativo sem quebrar o sentido essential**: {Ecce agnus Dei} e {Ecce agnus Dei qui tollit peccata mundi} dizem a mesma coisa. É por isso que os textos bíblicos curtos, os provérbios e as orações litúrgicas alternam as duas formas — e é por isso que o relativo é tão fácil de reconhecer quando você lê: você vê {qui} ou {quae} e já sabe que há uma oração escondida do outro lado.',
-      ),
-    },
+    { label: T('Hic, este ou aqui'), text: T('{hic} pode ser também o advérbio «aqui», escrito igual. Em {Hic est Filius meus} é «este»; em {non est hic} é «aqui».') },
   ],
   examples: [
-    { text: 'hic liber', gloss: T('este livro (o que eu tenho)') },
-    { text: 'iste liber', gloss: T('esse livro (o que você tem)') },
-    { text: 'ille liber', gloss: T('aquele livro (longe)') },
-    { text: 'ipse Dominus', gloss: T('o Senhor mesmo (ênfase)') },
-    { text: 'pater eius', gloss: T('o pai dele (Genitivo possessivo)') },
-    { text: 'Mulier quam vīdī', gloss: T('a mulher que eu vi (relativo = objeto)') },
-    { text: 'Mulier quae me vīdit', gloss: T('a mulher que me viu (relativo = sujeito)') },
-    { text: 'Uxorem cuius patrem vīdī', gloss: T('a mulher cujo pai eu vi (Genitivo relativo)') },
-    { text: 'Ecce agnus Dei', gloss: T('«eis o Cordeiro de Deus» (Jo 1:29)') },
-    { text: 'Unus ex vobis', gloss: T('um de vós ({ex} + Genitivo)') },
+    { text: 'hoc est corpus meum', gloss: T('Isto é o meu corpo.') },
+    { text: 'Erat lux vera, quæ illuminat omnem hominem', gloss: T('Era a luz verdadeira, que ilumina todo homem.') },
+    { text: 'et nunc, quem habes, non est tuus vir', gloss: T('E o que agora tens não é teu marido.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Os quatro demonstrativos: {hic}, {iste}, {ille}, {ipse}'),
-      head: [
-        T('Caso'),
-        T('hic, haec, hoc'),
-        T('iste, ista, istud'),
-        T('ille, illa, illud'),
-        T('ipse, ipsa, ipsum'),
-      ],
-      rows: [
-        [
-          'Nominativo sg.',
-          'hic, haec, hoc',
-          'iste, ista, istud',
-          'ille, illa, illud',
-          'ipse, ipsa, ipsum',
-        ],
-        ['Genitivo sg.', 'huius', 'istius', 'illius', 'ipsius'],
-        ['Dativo sg.', 'huic', 'istī', 'illī', 'ipsī'],
-        ['Acusativo sg.', 'hoc', 'istud', 'illud', 'ipsum'],
-        ['Ablativo sg.', 'hōc', 'istō', 'illō', 'ipsō'],
-        ['Nominativo pl.', 'hī', 'istae', 'illī', 'ipsī'],
-        ['Genitivo pl.', 'hōrum', 'istōrum', 'illōrum', 'ipsōrum'],
-        ['Dativo/Ablativo pl.', 'hīs', 'istīs', 'illīs', 'ipsīs'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — O relativo {quī, quae, quod}'),
-      head: [T('Caso'), T('Masc.'), T('Fem.'), T('Neutro'), T('Plural (todos)')],
-      rows: [
-        ['Nominativo', 'quī', 'quae', 'quod', 'quī'],
-        ['Genitivo', 'cuius', 'cuius', 'cuius', 'quōrum'],
-        ['Dativo', 'cuī', 'cuī', 'cuī', 'quibus'],
-        ['Acusativo', 'quem', 'quam', 'quod', 'quōs'],
-        ['Ablativo', 'quō', 'quā', 'quō', 'quibus'],
-      ],
-    },
+    { caption: T('Hic e ille no singular'), head: [T('Caso'), 'hic m.', 'hic f.', 'hic n.', 'ille m.', 'ille f.', 'ille n.'], rows: [[T('Nominativo'), 'hic', 'hæc', 'hoc', 'ille', 'illa', 'illud'], [T('Genitivo'), 'hujus', 'hujus', 'hujus', 'illius', 'illius', 'illius'], [T('Dativo'), 'huic', 'huic', 'huic', 'illi', 'illi', 'illi'], [T('Acusativo'), 'hunc', 'hanc', 'hoc', 'illum', 'illam', 'illud'], [T('Ablativo'), 'hoc', 'hac', 'hoc', 'illo', 'illa', 'illo']] },
+    { caption: T('O relativo'), head: [T('Caso'), 'Sing. m.', 'Sing. f.', 'Sing. n.', 'Plur. m.', 'Plur. f.', 'Plur. n.'], rows: [[T('Nominativo'), 'qui', 'quæ', 'quod', 'qui', 'quæ', 'quæ'], [T('Genitivo'), 'cujus', 'cujus', 'cujus', 'quorum', 'quarum', 'quorum'], [T('Dativo'), 'cui', 'cui', 'cui', 'quibus', 'quibus', 'quibus'], [T('Acusativo'), 'quem', 'quam', 'quod', 'quos', 'quas', 'quæ'], [T('Ablativo'), 'quo', 'qua', 'quo', 'quibus', 'quibus', 'quibus']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Em {lux quæ illuminat}, por que {quæ} e não {quam}?'), options: [T('é o sujeito de {illuminat}'), T('é o objeto de {illuminat}'), T('{lux} é neutro')], answer: 0, explanation: T('É a luz que ilumina, e o sujeito vai no nominativo. {lux} é feminino, daí {quæ}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «aqua ___ bibo» («a água que bebo»).'), answer: 'quam', hint: T('Feminino singular, e é o objeto direto de {bibo}.'), explanation: T('{aqua} dá o feminino singular, e {bibo} pede acusativo.') },
+    { kind: 'choose', prompt: T('«Este homem» é:'), options: [T('hic homo'), T('hoc homo'), T('hæc homo')], answer: 0, explanation: T('{homo} é masculino, e o masculino é {hic}.') },
+    { kind: 'match', prompt: T('Ligue o pronome ao sentido.'), pairs: [{ a: 'hic', b: T('este') }, { a: 'ille', b: T('aquele') }, { a: 'ipse', b: T('ele mesmo') }, { a: 'cujus', b: T('cujo') }], answer: [0, 1, 2, 3], explanation: T('{hic} e {ille} apontam, {ipse} destaca, e {cujus} é o genitivo do relativo.') },
   ],
 };

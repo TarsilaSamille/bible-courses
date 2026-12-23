@@ -2,214 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 18,
-  title: T('O ablativo absoluto'),
-  subtitle: T('{urbe captā}: a cidade tomada, o pretor chegou'),
-  section: T('O ablativo absoluto'),
-  body: C(`## A ideia
+  title: T('Particípios e o ablativo absoluto'),
+  subtitle: T('amans, amatus; clauso ostio'),
+  section: T('Particípios, gerúndio e condição'),
+  bibleRef: ['JHN.19.30', 'MAT.6.6', 'MAT.17.5'],
+  body: C(`O particípio é um verbo em forma de adjetivo. Tem tempo e voz, como o verbo, e concorda com um nome, como o adjetivo.
 
-O ablativo absoluto é uma cláusula curta que funciona como um adverbial: dois ou mais ablativos, quase sempre um nome e um participio, que descrevem uma circunstância **independente** da proposição principal. Ele não tem sujeito nem objeto próprios, não é regido pelo verbo principal e pode ser traduzido por um gerúndio, por uma subordinada ou por um substantivo abstrato.
+## Três particípios
 
-| Peças | Exemplo | Função |
-|---|---|---|
-| Nome em ablativo | \`{urbe}\` | quem sofre ou realiza a ação |
-| Participio em ablativo | \`{captā}\` | a ação, com valor de perfectivo |
-| Nome + aposto | \`{me duce}\` | «sob o meu comando» |
-| Nome + adjetivo | \`{cōnsule vivo}\` | «com o cônsul vivo», «enquanto o cônsul viver» |
+O presente é ativo: {amans, amantis} «que ama, amando». O perfeito é passivo: {amatus} «amado». O futuro é ativo: {amaturus} «que vai amar».
 
-Em {urbe captā} o ablativo {urbe} é um **participio passivo** substantivado: literalmente «pela cidade, having sido tomada». O sentido é «tomada a cidade». O ablativo, aqui, não é instrumento nem meio: é o que os gramáticos chamam de ablativo **absoluto** justamente porque se basta sozinho, sem regência verbal.
+## Nos depoentes
 
-## Participio em ablativo: tempo e aspecto
+O perfeito deles tem sentido ativo: {locutus} «tendo falado», {secutus} «tendo seguido».
 
-O tempo do participio que serve de predicado do ablativo absoluto é o passado, mas a força da frase muda com o contexto:
+## O particípio na frase
 
-- **Perfectivo, anterior**: {urbs capta} = «tomada a cidade» — o efeito está feito.
-- **Simultâneo ou permanente**: {Christō regnante} = «sob o reinado de Cristo», {me adiuvante} = «com a minha ajuda».
-- **Futuro com o gerundivo**: {moritūrō praeside} = «sob a presidência de quem vai morrer» — mais raro.
+{Petrus videns dixit} é «Pedro, vendo, disse». O particípio concorda com {Petrus}, sujeito da frase.
 
-Quando não há verbo explícito, o ablativo simples funciona como um verdadeiro absoluto: {mē adiūte} «com a minha ajuda», {tē gubernante} «sendo tu o guia».
+## O ablativo absoluto
 
-## Como o português traduz
+Às vezes o particípio acompanha um nome que está fora do resto da frase. Então nome e particípio vão os dois para o ablativo: {clauso ostio} «fechada a porta», «depois de fechar a porta». Com o particípio presente, a ação é simultânea: {Petro loquente} «enquanto Pedro falava».
 
-A tradução é sempre uma decisão, não um cálculo:
+## Como traduzir
 
-- {urbe captā, magistrātus vēnit} → «Uma vez tomada a cidade, o pretor chegou».
-- {Deō volente} → «se Deus quiser» ou «com a permissão de Deus».
-- {me duce} → «sob a minha liderança».
-- {ōrtō sōle} → «ao nascer o sol» ou «com o sol já nascido».
-
-## Aplicação na Vulgata
-
-Marcos 16:2 diz: {Et orto iam sole, veniebant ad eum} «E, já tendo o sol nascido, iam vinham a ele». O ablativo absoluto {ōrtō sōle} vem no pretérito mais-que-perfeito, traduzido aqui pelo gerúndio español «habiendo salido». Repare que a oração principal {veniebant} «vinham» é a que carrega o sentido principal; {ōrtō sōle} só marca o tempo da ação. É essa inversão — a circunstância vem **antes** do verbo — que você vai encontrar com frequência nos evangelhos.
-
-Em Lucas 2:44, {quaerentes illum in festo} usa o mesmo mecanismo com o substantivo {festum} e um participio substantivado: «procurando-o por entre a festa».
-
-## Exercício de leitura
-
-Em Atos 1:9, {Et dum diceret, hoc dictum est ei} combina gerúndio e ablativo absoluto ({hoc dictum est} «isto foi dito»), o que mostra que as duas construções se encaixam na mesma frase sem colidir.
-
-## Tabela de conjugação útil
-
-O que você precisa para montar um absoluto é apenas o ablativo singular do participio. Vale memorizar o padrão de {captus, -a, -um} e {regnāns}:
-
-| Participio | Nom. | Gen. | Abl. sg. | Glosa |
-|---|---|---|---|---|
-| captus | captă | captī | captō | «tomado» |
-| regnāns | regnāns | regnantis | regnante | «reinando» |
-| vīvus | vīvŭs | vīvī | vīvō | «vivo» |
-| missus | missŭs | missī | missō | «enviado» |
-| dictum | dictum | dictī | dictō | «dito» |
-
-Observe que a forma do ablativo singular termina em {ō} na 3.ª conjugação e em {e} na 1.ª e na 2.ª — a mesma alternância que você já conhece do ablativo dos substantivos.`),
+Tente «depois que», «enquanto» ou «tendo». Quem fechou a porta não é dito; o contexto informa.`),
   vocab: [
-    V('urbs', 'urbs', 'cidade'),
-    V('capio', 'capio', 'tomar, capturar'),
-    V('captus', 'capio', 'tomado, capturado (part. pass.)'),
-    V('magistratus', 'magistratus', 'pretor, magistrado'),
-    V('venio', 'venio', 'vir'),
-    V('Deus', 'Deus', 'Deus'),
-    V('volens', 'volo', 'querendo (part. pres.)'),
-    V('sol', 'sol', 'sol'),
-    V('orior', 'orior', 'nascer, levantar-se'),
-    V('ortus', 'orior', 'nascido, levantado (part.)'),
-    V('dux', 'dux', 'líder, comandante'),
-    V('adiuvo', 'adiuvo', 'ajudar'),
-    V('guberno', 'guberno', 'governar, guiar'),
-    V('tempus', 'tempus', 'tempo, ocasião'),
-    V('verbum', 'verbum', 'palavra'),
-    V('Dominus', 'Dominus', 'o Senhor'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {urbe captā, magistrātus vēnit}, o que {-ā} em {captā} demonstra?'),
-    options: [
-      T('Que é o sujeito gramatical da oração'),
-      T('Que {captā} é um participio no ablativo, predicado do absoluto'),
-      T('Que {captā} é o objeto direto de {magistrātus}'),
-      T('Que {urbe} é um ablativo de meio'),
-    ],
-    answer: 1,
-    hint: T('Regra §1: o ablativo absoluto se basta sozinho.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Ablativo singular de {captus} (particípio de {capio}): capt_'),
-      answer: 'captō',
-      hint: T('3.ª conjugação: o ablativo singular do participio termina em -ō.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Como se traduz melhor {Deō volente}?'),
-      options: [
-        T('«Deus quer» (proposição principal)'),
-        T('«se Deus quiser» (condição concessiva)'),
-        T('«pelo Deus querente» (instrumento)'),
-        T('«o Deus quer que» (finalidade)'),
-      ],
-      answer: 1,
-      hint: T('Regra §2: o absoluto não tem verbo principal; o sentido vem do contexto.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada ablativo absoluto à sua tradução'),
-      pairs: [
-        { a: T('{urbe captā}'), b: T('tomada a cidade') },
-        { a: T('{me duce}'), b: T('sob a minha liderança') },
-        { a: T('{ōrtō sōle}'), b: T('ao nascer o sol') },
-        { a: T('{hoc dictum est}'), b: T('isto foi dito') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T(
-        'Em {Et orto iam sole, veniebant ad eum} (Mc 16:2), qual proposição carrega o sentido principal?',
-      ),
-      options: [T('{orto iam sole}'), T('{veniebant ad eum}'), T('{iam}'), T('{ad eum}')],
-      answer: 1,
-      hint: T('O absoluto é circunstância; a proposição verbal é a principal.'),
-    },
+    V('amans', 'amo', 'que ama, amando'),
+    V('videns', 'video', 'vendo'),
+    V('dicens', 'dico', 'dizendo'),
+    V('locutus', 'loquor', 'tendo falado'),
+    V('clausus', 'claudo', 'fechado'),
+    V('ostium', 'ostium', 'porta, entrada (n.)'),
+    V('caput', 'caput', 'cabeça (n., gen. capitis)'),
+    V('inclino', 'inclino', 'inclinar'),
+    V('trado', 'trado', 'entregar (inf. tradere)'),
+    V('adhuc', 'adhuc', 'ainda'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O ablativo absoluto é uma cláusula nominal: nome (ou adjetivo substantivado) + participio, ambos em ablativo, sem regência verbal.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'O tempo do participio é o passado, mas o valor é o de uma circunstância: anterior, simultânea ou permanente, conforme o contexto.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'A terminação do ablativo singular do participio é {-e} na 1.ª e na 2.ª conjugação e {-ō} na 3.ª.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Nome + aposto também forma absoluto: {me duce} = «sob a minha liderança», e {mē adiūte} = «com a minha ajuda», sem participio.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Em orações com verbo principal, o absoluto vem normalmente antes dele: {urbe captā, magistrātus vēnit} = «Tomada a cidade, o pretor chegou».',
-      ),
-    },
+    { n: '1', text: T('Particípio presente: ativo. Perfeito: passivo, menos nos depoentes.') },
+    { n: '2', text: T('Ablativo absoluto: nome + particípio, os dois no ablativo.') },
+    { n: '3', text: T('Com perfeito, a ação é anterior; com presente, simultânea.') },
   ],
   notes: [
-    {
-      label: T('Absoluto e ablativo oblíquo'),
-      text: T(
-        'Nem todo ablativo é absoluto. {Rosā puer amat} traz ablativo oblíquo regido por {amat} — é o meio da ação. {Rosā captā, puer vēnit} traz ablativo absoluto: nada na oração principal depende dele. O teste é sintático: se o ablativo é regido por algum elemento da proposição principal, é oblíquo; se fica solto, é absoluto.',
-      ),
-    },
-    {
-      label: T('Heródoto, História III, 32'),
-      text: T(
-        'Na passagem mais famosa do ablativo absoluto, {ūrbē expugnātā, ...}: a cidade sendo tomada. Toda a oração seguinte fica suspensa sem sujeito próprio, porque o assunto já foi gasto pela circunstância.',
-      ),
-    },
+    { label: T('Como se declina amans'), text: T('{amans} segue a terceira declinação: {amantem}, {amanti}, {amantes}. No ablativo absoluto o singular termina em {-e}: {loquente}.') },
   ],
   examples: [
-    { text: 'urbe captā', gloss: T('tomada a cidade') },
-    { text: 'Deō volente', gloss: T('se Deus quiser, com a permissão de Deus') },
-    { text: 'me duce', gloss: T('sob a minha liderança') },
-    { text: 'mē adiūte', gloss: T('com a minha ajuda') },
-    { text: 'Christō regnante', gloss: T('sob o reinado de Cristo') },
-    { text: 'ōrtō sōle', gloss: T('ao nascer o sol, com o sol já nascido') },
-    { text: 'cōnsule vivo', gloss: T('enquanto o cônsul viver') },
-    { text: 'eo tempore', gloss: T('naquele tempo') },
-    { text: 'hoc dictum est ei', gloss: T('isto foi dito a ele') },
-    { text: 'tāē gubernante', gloss: T('sendo tu o guia') },
+    { text: 'Et inclinato capite tradidit spiritum.', gloss: T('E, inclinada a cabeça, entregou o espírito.') },
+    { text: 'et clauso ostio, ora Patrem tuum', gloss: T('E, fechada a porta, ora a teu Pai.') },
+    { text: 'Adhuc eo loquente, ecce nubes lucida obumbravit eos.', gloss: T('Enquanto ele ainda falava, eis que uma nuvem luminosa os cobriu.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — O ablativo absoluto: elementos e tradução'),
-      head: [T('Estrutura'), T('Exemplo'), T('Tradução')],
-      rows: [
-        ['nome + participio passivo', T('a cidade tomada'), '{urbe captā}'],
-        ['nome + participio presente', T('reinando Cristo'), '{Christō regnante}'],
-        ['pronombre + substantivo', T('com a minha ajuda'), '{me adiuvante}'],
-        ['ablativo simples', T('en certo tempo'), '{eo tempore}'],
-        ['particípio + ablativo', T('isto foi dito a ele'), '{hoc dictum est ei}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Ablativo singular dos particípios que você mais usa'),
-      head: [T('Particípio'), T('1.ª conj.'), T('2.ª conj.'), T('3.ª conj.')],
-      rows: [
-        [T('amans'), T('amante'), T('amante'), T('amante')],
-        [T('monens'), T('monente'), T('monente'), T('monente')],
-        [T('regnans'), T('regnante'), T('regnante'), T('regnante')],
-        [T('videns'), T('vidente'), T('vidente'), T('vidente')],
-        [T('dictus'), T('dicente'), T('dicente'), T('dicto')],
-      ],
-    },
+    { caption: T('Os particípios'), head: [T('Verbo'), T('Presente ativo'), T('Perfeito'), T('Futuro ativo')], rows: [['amo', 'amans, amantis', 'amatus', 'amaturus'], ['habeo', 'habens, habentis', 'habitus', 'habiturus'], ['mitto', 'mittens, mittentis', 'missus', 'missurus'], ['audio', 'audiens, audientis', 'auditus', 'auditurus'], ['loquor', 'loquens, loquentis', 'locutus', 'locuturus']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{Verbo audito, servus venit}. O que aconteceu primeiro?'), options: [T('a palavra foi ouvida'), T('o servo veio'), T('as duas coisas juntas')], answer: 0, explanation: T('{audito} é particípio perfeito, e o perfeito mostra uma ação anterior.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «Petro ___» («enquanto Pedro falava»; use {loquor}).'), answer: 'loquente', hint: T('Particípio presente, no mesmo caso de {Petro}.'), explanation: T('Ação simultânea pede particípio presente, e no ablativo absoluto ele termina em {-e}.') },
+    { kind: 'choose', prompt: T('Qual destes grupos pode ser um ablativo absoluto?'), options: [T('clauso ostio'), T('clausum ostium'), T('clausa ostia')], answer: 0, explanation: T('Só {clauso ostio} tem nome e particípio no ablativo. Os outros são nominativo ou acusativo.') },
+    { kind: 'match', prompt: T('Ligue o particípio ao sentido.'), pairs: [{ a: 'amans', b: T('que ama') }, { a: 'amatus', b: T('amado') }, { a: 'amaturus', b: T('que vai amar') }, { a: 'locutus', b: T('tendo falado') }], answer: [0, 1, 2, 3], explanation: T('{locutus} é de um depoente, por isso é ativo; {amatus} é passivo.') },
   ],
 };

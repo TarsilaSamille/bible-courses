@@ -2,178 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 12,
-  title: T('Por, para y crasis'),
-  subtitle: T('causa, finalidad y a + a = à'),
-  section: T('Los conectivos'),
-  body: C(`## Por y para: una preposición, cinco sentidos
+  title: T('Por, para y la crasis'),
+  subtitle: T('por amor, para o bem, à luz'),
+  section: T('Las palabras de enlace'),
+  bibleRef: ['JHN.14.6', 'PSA.23.2-3', 'GEN.1.5', 'MAT.6.13'],
+  body: C(`Las preposiciones son palabras cortas que enlazan. Tres de ellas piden atención.
 
-**Por** introduce causa, agente, medio, cambio y duración: {por amor} (causa), {por Deus} (agente), {por meio de} (medio), {por dois dias} (duración), {por mil reais} (cambio). **Para** introduce destino, finalidad, dirección y plazo: {para Deus} (destino), {para orar} (finalidad), {para amanhã} (plazo).
+## por
 
-Lo que decide es el contexto, y la misma construcción cambia de sentido: {por mim} puede ser «por mi causa» o «en mi opinión», mientras {para mim} es «para mi bien» o «en mi opinión». Son dos caras de una misma idea —**opinión**— con la preposición cambiada.
+Dice la causa, el medio, quien actúa y el lugar por donde se pasa: {por amor do seu nome} «por amor de su nombre», {foi feito por ele} «fue hecho por él», {pelo vale} «por el valle». {senão por mim} es «sino por mí».
 
-El punto para quien traduce es que el griego y el hebreo marcan esas relaciones con casos (genitivo, dativo, acusativo) y el portugués con preposiciones. Traducir caso por caso sin entender la función es donde se pierde la traducción bíblica: πορεύεσθε εἰς πᾶσαν τὴν γῆν tiene un genitivo (τὴν γῆν, «de toda la tierra») y un acusativo (πᾶσαν, «toda»), y el portugués lo resuelve con una «a» y una «en».
+## para
 
-## La crasis es la fusión de a + a
+Dice el destino, la finalidad y a quién se destina algo: {para a outra margem} «a la otra orilla», {para testemunho} «para testimonio», {pão para os pobres} «pan para los pobres». Ante infinitivo es «con el fin de»: {saiu para semear} «salió a sembrar».
 
-La crasis es la fusión del artículo {a} con la preposición {a}: {vou à igreja}, {às três horas}, {à noite}. No ocurre en tres casos que quien aprende memoriza mal:
+## a + a da à
 
-No ocurre delante de verbo: {vou orar}, no {vou à orar}. No ocurre delante de palabra masculina determinada: {dei a uma cruz}, porque {a + o} daría {ao}, y {um} es indeterminado, así que queda {a}. No ocurre delante de pronombre personal: {falou a ela}, no {falou à ela}.
+La preposición {a} se funde con el artículo {a} «la». Esa fusión se llama crasis y se marca con acento grave: {à luz} «a la luz», {às trevas} «a las tinieblas». También con {aquele} «aquel»: {àquele}. El español escribe las dos palabras: «a la».
 
-Y está el caso del nombre propio: ¿{vou a Roma} o {vou à Roma}? La crasis con nombre propio femenino se acepta en la escritura, pero el uso varía y el portugués europeo prefiere {a Roma}. El punto práctico: la crasis nunca es obligatoria, y nadie yerra por no usarla.
+## La prueba del masculino
 
-## La trampa del italiano
+Cambia la palabra femenina por una masculina. Si aparece {ao} «al», se escribe {à}: {foi ao templo} «fue al templo», luego {foi à casa do rei} «fue a la casa del rey».
 
-El portugués toma preposiciones de todas partes —{ir a}, {vir de}—, y el italiano también ({andare a}, {venire da}). Eso crea una tentación concreta: producir crasis por imitación del italiano, viendo {a} + {la} y escribiendo {à}. Pero el italiano no tiene crasis: {a la} no es una fusión, y la correspondencia entre italiano y portugués está en el valor de la preposición, no en su forma.
+## Dónde no hay crasis
 
-Quien produce crasis por analogía con el italiano escribe mal el portugués y además añade un problema que el original no tenía.
-
-## Criterio de lectura
-
-Con cualquier preposición, pregúntate: ¿cuál es la función en el griego (qué caso)? ¿Es {por} causa, agente, medio, cambio o duración? ¿Es {para} destino, finalidad, dirección o plazo? ¿Y hay {a + a} fundido, o solo {a}? La tercera respuesta decide la crasis y las dos primeras deciden la preposición. Juntas resuelven la frase.`),
+Sin artículo femenino no hay crasis: ante masculino, {a pé} «a pie»; ante verbo, {a falar}; ante el artículo {uma}. En {a águas tranquilas} «a aguas tranquilas», {a} está en singular y el nombre en plural: es solo preposición.`),
   vocab: [
     V('por', 'por', 'por'),
     V('para', 'para', 'para'),
-    V('por amor', 'amor', 'por amor'),
-    V('por Deus', 'Deus', 'por Dios'),
-    V('para orar', 'orar', 'para orar'),
-    V('para amanhã', 'amanhã', 'para mañana'),
-    V('vou à igreja', 'ir', 'voy a la iglesia'),
-    V('a uma cruz', 'cruz', 'a una cruz'),
-    V('por nós', 'nós', 'por nosotros'),
-    V('daria a vida', 'dar', 'daría la vida'),
-    V('a', 'a', 'a (preposición)'),
-    V('à', 'a', 'a la (a + a, crasis)'),
-    V('igreja', 'igreja', 'iglesia'),
-    V('orar', 'orar', 'orar'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué oración usa {por} como causa?'),
-    options: [
-      T('Cristo murió por nosotros.'),
-      T('Voy para la ciudad.'),
-      T('Salí para orar.'),
-      T('Se quedó por tres días.'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa: «voy ___ iglesia».'),
-      answer: 'à',
-      hint: T('a + a forma una sola palabra.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Dónde no hay crasis?'),
-      options: [
-        T('voy a la iglesia'),
-        T('voy a una mujer'),
-        T('entrego a María'),
-        T('llegó a las cinco'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona preposición y sentido.'),
-      pairs: [
-        { a: T('por (agente)'), b: T('agente') },
-        { a: T('para'), b: T('finalidad') },
-        { a: T('por (causa)'), b: T('causa') },
-      ],
-      answer: ['a', 'b', 'c'],
-    },
+    V('à', 'à', 'a la'),
+    V('margem', 'margem', 'orilla'),
+    V('vale', 'vale', 'valle'),
+    V('testemunho', 'testemunho', 'testimonio'),
+    V('tentação', 'tentação', 'tentación'),
+    V('senão', 'senão', 'sino'),
+    V('tranquilas', 'tranquilo', 'tranquilas'),
+    V('noite', 'noite', 'noche'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'La crasis es la fusión de {a} (preposición) con {a} (artículo): {a + o = ao}, {a + as = às}, {a + a = à}. Donde falta la segunda {a} no hay crasis: {a uma cruz}, {a minha casa}, {a Deus}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'No hay crasis ante verbo ({vou à orar} no existe), ante pronombre personal ({falou à ela} no existe) y ante numeral cardinal ({a três dias}, no {às três dias} cuando {três} es numeral).',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'La crasis exige el artículo definido, no cualquier {a}: {a uma cruz} se queda sin crasis porque {um} es indeterminado, y {a minha casa} se queda sin crasis porque {meu} es determinante. Con {a} determinado viene la crasis: {ao homem}, {à cidade}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        '{por} cubre causa, agente, medio, cambio y duración: {por amor}, {por Deus}, {por meio de}, {por dois dias}, {por mil reais}. {para} cubre destino, finalidad, dirección y plazo: {para Deus}, {para orar}, {para amanhã}. El par {por mim} y {para mim} cambia de sentido: el primero es opinión, el segundo beneficio.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'El griego y el hebreo marcan esas relaciones con casos ({πορεύεσθε εἰς πᾶσαν τὴν γῆν}: {πᾶσαν} acusativo, {τὴν γῆν} genitivo), y el portugués resuelve con preposición y artículo: {por todo o mundo}. Decide la función, no la forma que sugiere el caso.',
-      ),
-    },
+    { n: '1', text: T('{por}: causa, medio, agente, paso. {para}: destino y finalidad.') },
+    { n: '2', text: T('{a} + {a} da {à}; {a} + {as} da {às}.') },
+    { n: '3', text: T('Si con un masculino se dice {ao}, con el femenino se escribe {à}.') },
   ],
   notes: [
-    {
-      label: T('No fuerces'),
-      text: T(
-        'Muchas traducciones bíblicas usan «a Deus» sin crasis, y está bien: ahí {a} es preposición, no artículo. Nadie yerra por no usar crasis, porque la crasis es facultativa en todos los casos en que el uso corriente la admite.',
-      ),
-    },
-    {
-      label: T('La trampa del italiano'),
-      text: T(
-        'El italiano tiene {a la}, que no es ninguna fusión, y ver esa forma lleva a escribir {à}. La correspondencia entre italiano y portugués está en el valor de la preposición, nunca en la forma: quien traduce por analogía con el italiano escribe mal en portugués.',
-      ),
-    },
+    { label: T('Ante el posesivo'), text: T('Ante {minha}, {tua}, {sua} en singular, el artículo es libre en Brasil, y la crasis también: {à sua casa} y {a sua casa} son correctos para «a su casa».') },
   ],
   examples: [
-    { text: 'Cristo morreu por nós.', gloss: T('{por} como causa, con {nós} como beneficiario.') },
-    { text: 'Entregou a vida por o povo.', gloss: T('{por} como causa beneficente inmediata.') },
-    { text: 'Foi criado por Deus.', gloss: T('{por} como agente de la pasiva.') },
-    { text: 'Ficou por três dias.', gloss: T('{por} como duración.') },
-    { text: 'Vou para a cidade.', gloss: T('{para} como destino.') },
-    { text: 'Saí para orar.', gloss: T('{para} como finalidad.') },
-    { text: 'Vou à igreja.', gloss: T('{a} más {a}: la crasis.') },
-    { text: 'Dei a uma cruz.', gloss: T('Sin crasis, porque {um} es indeterminado.') },
-    { text: 'Falou a ela.', gloss: T('Sin crasis, porque {ela} es pronombre.') },
+    { text: 'Ninguém vem ao Pai senão por mim.', gloss: T('Nadie viene al Padre sino por mí.') },
+    { text: 'E Deus chamou à luz Dia', gloss: T('Y Dios llamó a la luz Día.') },
+    { text: 'não nos induzas à tentação', gloss: T('No nos lleves a la tentación.') },
+    { text: 'guia-me pelas veredas da justiça por amor do seu nome', gloss: T('Me guía por sendas de justicia por amor de su nombre.') },
   ],
   tables: [
-    {
-      caption: T('Los cinco valores de {por}'),
-      head: ['Valor', 'Exemplo', 'Referência'],
-      rows: [
-        ['causa', 'por amor', '—'],
-        ['agente', 'por Deus', 'passiva de ser'],
-        ['meio', 'por meio de', '—'],
-        ['troca', 'por mil reais', '—'],
-        ['duração', 'por três dias', '—'],
-      ],
-    },
-    {
-      caption: T('Los cuatro valores de {para}'),
-      head: ['Valor', 'Exemplo', 'Referência'],
-      rows: [
-        ['destino', 'para Deus', '—'],
-        ['finalidade', 'para orar', '—'],
-        ['direção', 'para o norte', '—'],
-        ['prazo', 'para amanhã', '—'],
-      ],
-    },
-    {
-      caption: T('Dónde hay crasis y dónde no'),
-      head: ['Caso', 'Forma', 'Exemplo'],
-      rows: [
-        ['artigo determinado', 'há crase', 'ao homem, à cidade'],
-        ['verbo', 'não há crase', 'vou orar'],
-        ['pronome pessoal', 'não há crase', 'falou a ela'],
-        ['indefinido', 'não há crase', 'a uma cruz'],
-      ],
-    },
+    { caption: T('Con crasis y sin crasis'), head: [T('Frase'), T('Por qué')], rows: [['voltou à terra', T('a + artículo a')], ['às três horas', T('a + artículo as')], ['voltou ao mar', T('masculino: ao')], ['começou a orar', T('sin artículo ante este verbo')], ['foi a uma casa', T('uma ya ocupa el lugar del artículo')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué frase está bien escrita?'), options: [T('Ele voltou à cidade.'), T('Ele veio à pé.'), T('Ele começou à falar.')], answer: 0, explanation: T('Con masculino sería {ao campo}, luego {à cidade}. {pé} es masculino y {falar} es verbo.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Une la preposición {a} al artículo: «Ele deu água ___ ovelhas» («dio agua a las ovejas»).'), answer: 'às', hint: T('{ovelhas} es femenino plural.'), explanation: T('Con masculino sería {aos servos}; con femenino es {às ovelhas}.') },
+    { kind: 'choose', prompt: T('En {Ele saiu para semear}, {para} dice:'), options: [T('la finalidad'), T('la causa'), T('quién actúa')], answer: 0, explanation: T('Ante infinitivo, {para} quiere decir «con el fin de».') },
+    { kind: 'match', prompt: T('Une la expresión con el valor de la preposición.'), pairs: [{ a: 'feito por ele', b: T('quién actúa') }, { a: 'andou pelo vale', b: T('lugar de paso') }, { a: 'pão para os pobres', b: T('a quién se destina') }, { a: 'morreu por falta de água', b: T('causa') }], answer: [0, 1, 2, 3], explanation: T('{por} tiene varios valores; el contexto elige uno.') },
   ],
 };

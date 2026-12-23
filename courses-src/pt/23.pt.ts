@@ -2,159 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 23,
+  title: T('O passado antes do passado e a ação em curso'),
+  subtitle: T('dissera, tinha dito, estava dormindo'),
   section: T('O verbo: forma e tempo'),
-  title: T('O verbo: o aspecto verbal'),
-  subtitle: T('falou, falava, tinha falado, e o que a flexão faz'),
-  body: C(`## O perfeito e o imperfeito
+  bibleRef: ['MAT.26.75', 'MRK.5.33', 'MAT.8.24', 'MAT.28.20'],
+  body: C(`Além de {falou} e {falava}, há formas que situam uma ação em relação a outra.
 
-Os dois passados do português não se distinguem por tempo, e sim por aspecto. O **perfeito** apresenta a ação como inteira e concluída: {falou}, {escreveu}, {chegou}. O **imperfeito** apresenta a ação como happening, como processo em curso ou como costume: {falava}, {escrevia}, {chegava sempre cedo}.
+## O mais-que-perfeito
 
-A diferença aparece melhor num exemplo com os dois verbos: {Ele saiu quando eu chegava}. O {chegou} é perfeito porque a chegada está inteira; o {chegava} é imperfeito porque o texto quer dizer que eu já estava a caminho e a chegada ainda não tinha terminado. O aspecto do português não responde a pergunta, responde a pergunta quanto.
+É o passado anterior a outro passado: {tinha acontecido} «aconteceu antes». Forma-se com {tinha} ou {havia} + particípio, que aqui não muda: {ela tinha falado}.
 
-## O aspecto composto
+## A forma de uma palavra
 
-O português também tem aspecto composto, e ele vem do latim. O **mais-que-perfeito** é {tinha falado} ou {havia falado}: os dois significam a mesma coisa, e o segundo é a forma mais literária e mais próxima do original latino. Ele aparece em narrativas e é a forma que o português usa para dizer que a ação já tinha terminado antes de outra começar.
+A Almeida usa também {dissera} «tinha dito», {fizera} «tinha feito», {mandara} «tinha mandado». Tira-se o {-m} do «eles» do perfeito: {disseram}, {dissera}. Hoje ela vive na escrita; na fala diz-se {tinha dito}.
 
-Há ainda um futuro composto com o mesmo material: {quando eu tiver falado com ele}, em que o verbo {ter} no futuro faz a perífrase. É a única maneira de dizer «ter falado» como evento futuro, e é a forma que a locução {ter de} usa por baixo.
+## estar + -ndo
 
-## O imperfeito que fala do futuro
+O gerúndio, em {-ando}, {-endo}, {-indo}, mostra a ação em curso: {estava dormindo}. Sozinho, liga duas ações: {E ele, despertando, repreendeu o vento}.
 
-A regra que mais engana em leitura bíblica é que o **imperfeito também serve para o futuro**. No português, o futuro do passado é imperfeito: {Ele ia sair quando chegou}, {Eu ia visitá-lo}, {A chuva ia cair}.
+## tenho falado
 
-Isso é uma relíquia do sistema português e acontece porque o verbolatin {-amābam} tinha futuro e imperfecto na mesma forma. Em português a forma {ia} serve ao mesmo tempo de futuro e de imperfeito. O que o texto diz é que a ação ia começar, mas o contexto interrompe.
-
-Para o tradutor, a consequência é prática: uma forma de futuro no grego, uma forma de imperfeito no português. Se o grego usa o futuro para dizer o que vai acontecer, o português usa o imperfeito, e quem traduz com o futuro perde o corte.
-
-## O que ler
-
-Em qualquer verbo no passado, pergunte: é perfeito ou imperfeito? E se é mais-que-perfeito, a ação já tinha terminado? E o texto está falando do passado ou do futuro do passado?
-
-O Salmo 118.6 abre com um presente: o Senhor {é} a força e o cântico de quem fala. Quem traduz do grego encontra ali um perfeito, e precisa entender que o grego daquela forma pode querer dizer {é}. É o aspecto resolvendo o tempo: o português resolve com {é}, e quem escreve {foi} trocou a certeza da frase por uma notícia.`),
+{tenho} + particípio diz, no português de hoje, o que se repete até agora: {tenho orado} «venho orando nestes dias». Um fato único pede {falei}. Na Almeida o uso é mais largo: {eu vos tenho mandado} é «eu mandei a vocês».`),
   vocab: [
-    V('falou', 'falar', 'falou'),
-    V('falava', 'falar', 'falava'),
-    V('havia falado', 'falar', 'havia falado'),
-    V('tinha falado', 'falar', 'tinha falado'),
-    V('chegou', 'chegar', 'chegou'),
-    V('chegava', 'chegar', 'chegava'),
-    V('ia sair', 'sair', 'ia sair'),
-    V('escreveu', 'escrever', 'escreveu'),
-    V('escrevia', 'escrever', 'escrevia'),
-    V('o aspecto', 'aspecto', 'o aspecto'),
-    V('o perfeito', 'perfeito', 'o perfeito'),
-    V('o imperfeito', 'imperfeito', 'o imperfeito'),
-    V('o mais-que-perfeito', 'mais-que-perfeito', 'o mais-que-perfeito'),
-    V('o futuro', 'futuro', 'o futuro'),
-    V('o verbo', 'verbo', 'o verbo'),
+    V('dissera', 'dizer', 'tinha dito'),
+    V('fizera', 'fazer', 'tinha feito'),
+    V('acontecer', 'acontecer', 'suceder'),
+    V('dormir', 'dormir', 'repousar em sono'),
+    V('despertar', 'despertar', 'acordar'),
+    V('guardar', 'guardar', 'conservar; cumprir'),
+    V('mandar', 'mandar', 'ordenar; enviar'),
+    V('lembrar', 'lembrar', 'trazer à memória'),
+    V('chorar', 'chorar', 'derramar lágrimas'),
+    V('galo', 'galo', 'ave que canta de manhã'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T('O perfeito apresenta a ação como inteira e concluída: {falou}, {chegou}.'),
-    },
-    {
-      n: '§2',
-      text: T(
-        'O imperfeito apresenta a ação como processo em curso ou como costume: {falava}, {chegava sempre cedo}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'O mais-que-perfeito é {tinha falado} ou {havia falado}, e indica ação já terminada antes de outra começar.',
-      ),
-    },
-    { n: '§4', text: T('O imperfeito também expressa futuro do passado: {ia sair}, {ia chover}.') },
-    {
-      n: '§5',
-      text: T('O aspecto não indica tempo: indica se a ação está inteira ou em processo.'),
-    },
+    { n: '1', text: T('Passado antes de outro passado: {tinha} + particípio, ou {-ra}.') },
+    { n: '2', text: T('Depois de {ter}, o particípio não muda.') },
+    { n: '3', text: T('{estar} + {-ndo}: ação em curso.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'O grego faz o mesmo com o aoristo e o imperfeito, e é por isso que a tradução literal conserva as duas formas sem esforço. O problema aparece quando o grego usa o perfeito com valor de presente.',
-      ),
-    },
-    {
-      label: T('Forma literária'),
-      text: T(
-        '{havia falado} é mais literário e mais antigo do que {tinha falado}. Nas traduções de 1611 aparece o {havia}; na linguagem de hoje quase só o {ter}.',
-      ),
-    },
+    { label: T('Disseram: qual deles?'), text: T('No «eles», o perfeito e a forma de uma palavra são iguais: {disseram} pode ser «falaram» ou «tinham falado». O contexto decide.') },
   ],
   examples: [
-    { text: 'Ele saiu quando eu chegava.', gloss: T('Perfeito e imperfeito na mesma frase.') },
-    { text: 'Falou a verdade.', gloss: T('Ação inteira.') },
-    { text: 'Falava toda noite.', gloss: T('Costume, com o imperfecto.') },
-    { text: 'Ele tinha falado antes.', gloss: T('Mais-que-perfeito: a ação já tinha terminado.') },
-    { text: 'Ele ia sair quando chegou.', gloss: T('Imperfeito com valor de futuro do passado.') },
-    { text: 'A chuva ia cair.', gloss: T('O que ia acontecer e foi interrompido.') },
-    { text: 'Havia falado com ele.', gloss: T('Forma mais literária do mesmo tempo.') },
-    { text: 'Quando eu tiver falado, saio.', gloss: T('Futuro composto com o mesmo {ter}.') },
+    { text: 'E lembrou-se Pedro das palavras de Jesus, que lhe dissera', gloss: T('Pedro recordou o que Jesus tinha dito a ele antes.') },
+    { text: 'a mulher, que sabia o que lhe tinha acontecido', gloss: T('Ela conhecia o que antes se passou com ela.') },
+    { text: 'ele, porém, estava dormindo', gloss: T('Mas ele dormia naquele momento.') },
   ],
   tables: [
-    {
-      caption: T('Perfeito e imperfeito'),
-      head: ['Aspecto', 'Exemplo', 'O que apresenta'],
-      rows: [
-        ['perfeito', 'falou', 'ação inteira e concluída'],
-        ['imperfeito', 'falava', 'ação em curso'],
-        ['imperfeito', 'falava toda noite', 'costume'],
-        ['mais-que-perfeito', 'tinha falado', 'ação terminada antes de outra'],
-      ],
-    },
-    {
-      caption: T('O aspecto na narrativa'),
-      head: ['Frase', 'Verbo', 'Aspecto'],
-      rows: [
-        ['Ele saiu quando eu chegava.', 'saiu', 'perfeito'],
-        ['Ele saiu quando eu chegava.', 'chegava', 'imperfeito'],
-        ['Ele tinha chegado antes.', 'tinha chegado', 'mais-que-perfeito'],
-      ],
-    },
-    {
-      caption: T('Os tempos do português'),
-      head: ['Tempo', 'Forma', 'Exemplo'],
-      rows: [
-        ['presente', 'falo', 'falo agora'],
-        ['perfeito', 'falei', 'falei ontem'],
-        ['imperfeito', 'falava', 'falava antes'],
-        ['mais-que-perfeito', 'tinha falado', 'tinha falado ontem'],
-        ['futuro', 'falarei', 'falarei amanhã'],
-        ['condicional', 'falaria', 'falaria se pudesse'],
-      ],
-    },
+    { caption: T('Quatro olhares sobre o passado'), head: [T('Forma'), T('O que mostra')], rows: [['ele falou', T('fato completo')], ['ele falava', T('costume ou cenário')], ['ele tinha falado, falara', T('antes de outro passado')], ['ele estava falando', T('em curso naquele momento')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual verbo apresenta a ação como inteira?'),
-    options: [T('chegou'), T('chegava'), T('chegaria'), T('havia chegado')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('Em {Ele viu que a mãe saíra}, o que aconteceu primeiro?'), options: [T('ele viu'), T('as duas coisas ao mesmo tempo'), T('a mãe saiu')], answer: 2, explanation: T('{saíra} é «tinha saído», anterior a {viu}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('O {ia sair} é um imperfeito com valor de ______.'),
-      answer: 'futuro',
-      hint: T('É o futuro do passado.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual forma é o mais-que-perfeito?'),
-      options: [T('tinha falado'), T('falou'), T('falava'), T('falaria')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o aspecto ao exemplo.'),
-      pairs: [
-        { a: T('perfeito'), b: T('chegou') },
-        { a: T('imperfeito'), b: T('chegava') },
-        { a: T('mais-que-perfeito'), b: T('tinha chegado') },
-      ],
-      answer: ['a', 'b', 'c'],
-    },
+    { kind: 'fill', prompt: T('Troque {dissera} por duas palavras: «ele tinha ___».'), answer: 'dito', hint: T('É o particípio irregular do verbo.'), explanation: T('{dissera} e {tinha dito} dizem o mesmo; {dizer} faz {dito}.') },
+    { kind: 'choose', prompt: T('No português de hoje, {tenho lido o livro} diz:'), options: [T('li uma vez, ontem'), T('vou ler amanhã'), T('venho lendo, várias vezes até agora')], answer: 2, explanation: T('{tenho} + particípio marca repetição até o presente.') },
+    { kind: 'match', prompt: T('Ligue a forma de uma palavra à de duas.'), pairs: [{ a: 'fizera', b: 'tinha feito' }, { a: 'vira', b: 'tinha visto' }, { a: 'viera', b: 'tinha vindo' }, { a: 'mandara', b: 'tinha mandado' }], answer: [0, 1, 2, 3], explanation: T('As duas dizem «antes de outro passado».') },
   ],
 };

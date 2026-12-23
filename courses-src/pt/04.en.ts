@@ -2,183 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  title: T('Past: perfect and imperfect'),
-  subtitle: T('falou × falava: event and scene'),
+  title: T('The past: amou and amava'),
+  subtitle: T('falou, falava; foi, era; veio, vinha'),
   section: T('The verb: form and tense'),
-  body: C(`## Fact and scene: the two lights of the past
+  bibleRef: ['JHN.3.16', 'JHN.1.4', 'JHN.1.11', '1CO.13.11'],
+  body: C(`Portuguese tells the past mainly with two tenses. They do not differ in how long ago something happened, but in how the event is viewed.
 
-Portuguese talks about the past with two verbs that have different jobs. The **perfect** presents the past as a bounded event: {falou}, {partiu}, {houve}, {chegou}. The **imperfect** presents a scene, a habit or a state in progress: {falava}, {partia}, {havia}, {morava}. When both appear in one sentence, the text gains narrative: {enquanto ele falava, o anjo entrou}.
+## The perfect: a complete event
 
-The image that works: the imperfect is the set, the perfect is what happens on it. {Chovia quando saímos} has the same design as {enquanto pregava, veio o anjo} — circumstance in the imperfect, event in the perfect.
+{amou} "loved", {recebeu} "received", {partiu} "left". The perfect past shows the action as a finished whole: {Deus amou o mundo} "God loved the world". It moves the story forward.
 
-And this has to be said carefully: the distinction is not the same as Greek. Ancient Greek has the aorist (εἶπε, spoke once) and the imperfect (ἐλάλου, was speaking), and biblical Portuguese rendered the aorist with the perfect. But ancient Greek also used the imperfect for habitual action and the aorist for repeated action, without the translation always distinguishing. Reading the translation as if it were a mechanical correspondence loses what the Greek had.
+## The imperfect: background and habit
 
-## The pluperfect: the past that has passed
+{amava}, {recebia}, {partia}. The imperfect past shows the action from inside, without telling its end. It serves for what was going on, for habit and for description: {falava como menino} "I used to talk like a child".
 
-The **pluperfect** ({tinha dito}, {havia chegado}) marks a past action as earlier than another past action. It only exists when there are two pasts, and it is what lets you say {quando ele chegou, eu já tinha saído} without ambiguity.
+## The endings of the imperfect
 
-It is a more formal tense, common in historical and long narrative texts, and rare in speech. In biblical translation it shows up where Greek had a pluperfect (ἐτύγχανε, "had met"), and translating it as {tinha encontrado} is usually better than {encontrou}.
+{-ar} makes {-ava}: {falava}, {falávamos}. {-er} and {-ir} make {-ia}: {recebia}, {partia}. Few are irregular: {era} from {ser}, {tinha} from {ter}, {vinha} from {vir}, {punha} from {pôr} "put".
 
-## John 1:1: was, and nothing more
+## Irregular perfects
 
-In John 1:1, {era} (ἦν) is imperfect in Greek, and the imperfect describes continuous existence. The sentence contrasts two times on purpose: the Word was with God, and everything that exists was created afterwards, in the time that begins at Genesis 1:1. The Greek verb of creation is {ἐγένετο} ({foi}, perfect), and that is why the contrast is {era} against {foi}.
+{foi} "was; went", {esteve} "was", {teve} "had", {veio} "came", {fez} "did, made", {disse} "said", {viu} "saw", {deu} "gave". They are very common in narrative. {disse} is both "he said" and "I said".
 
-Translating both as {era} erases the contrast; translating {ἦν} as {existia} and {ἐγένετο} as {foi} shows what the Greek is doing. The Almeida rendering gets it right by using {era} for {ἦν} and {foi} for {ἐγένετο} — but the reading that concludes every Greek imperfect means "eternal" is wrong, because Greek also used the imperfect for what is simply continuous.
+## amamos
 
-## Reading criterion
-
-In any past-tense sentence, ask: is the verb bounded (perfect) or in progress (imperfect)? Is there a pluperfect, the past of the past? And is the original Greek in the aorist, the imperfect or the perfect — three things Portuguese sometimes renders with the same word? The answer is the difference between reading a text and translating a text.`),
+In Brazil, "we" is the same in the present and the perfect of regular verbs: {amamos} "we love, we loved", {recebemos}, {partimos}. The context decides. In Portugal the perfect in {-ar} has an accent: {amámos}.`),
   vocab: [
-    V('falou', 'falar', 'he spoke (perfect)'),
-    V('falava', 'falar', 'he spoke (imperfect)'),
-    V('era', 'ser', 'he was'),
-    V('foi', 'ser', 'he was'),
-    V('disse', 'dizer', 'he said'),
-    V('havia', 'haver', 'there was'),
-    V('tinha', 'ter', 'he had'),
-    V('haviam', 'haver', 'they had'),
-    V('partiu', 'partir', 'he departed (perfect)'),
-    V('partia', 'partir', 'he was departing (imperfect)'),
-    V('houve', 'haver', 'there was (perfect)'),
-    V('Verbo', 'Verbo', 'the Word (Logos)'),
-    V('Jesus', 'Jesus', 'Jesus'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In “Jesus spoke with them”, the verb is:'),
-    options: [T('imperfect'), T('perfect'), T('future'), T('infinitive')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: “In the beginning, ___ the Word”.'),
-      answer: 'era',
-      hint: T('Imperfect form of ser.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence presents a single event?'),
-      options: [
-        T('The crowd was shouting.'),
-        T('Jesus said: “I have come”.'),
-        T('Love remained.'),
-        T('We were waiting.'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match form to value.'),
-      pairs: [
-        { a: T('said'), b: T('event') },
-        { a: T('argued'), b: T('scene in progress') },
-        { a: T('had said'), b: T('prior past') },
-      ],
-      answer: ['a', 'b', 'c'],
-    },
+    V('mundo', 'mundo', 'world'),
+    V('vida', 'vida', 'life'),
+    V('menino', 'menino', 'boy, child'),
+    V('falar', 'falar', 'to speak'),
+    V('pôr', 'pôr', 'to put'),
+    V('dar', 'dar', 'to give'),
+    V('filho', 'filho', 'son'),
+    V('ontem', 'ontem', 'yesterday'),
+    V('sempre', 'sempre', 'always'),
+    V('quando', 'quando', 'when'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'The perfect is the past as a bounded event: {falou}, {partiu}, {houve}. The imperfect is a scene, a habit or a state in progress: {falava}, {partia}, {havia}. In one sentence, the imperfect is the set and the perfect is what happens on it.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'The pluperfect ({tinha dito}, {havia chegado}) exists only with two pasts, and it is what says that one of them comes before the other: {quando ele chegou, eu já tinha saído}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        '{ἦν} ({era}) is imperfect and {ἐγένετο} ({foi}) is aorist: the verse contrasts what never began with what began, and rendering both as {era} flattens the contrast with Genesis 1:1.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'Ancient Greek used the imperfect for simple continuation too, and the aorist for repeated action. Saying that every Greek imperfect means “eternal” settles John 1:1 and breaks John 3:16, where {creram} is an imperfect of habit.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        '{enquanto ele falava, o anjo entrou} has both tenses in one sentence: {falava} is circumstance ({ἐλάλου}) and {entrou} is event ({εἶσελθεν}). That pair is what gives the sentence its narrative.',
-      ),
-    },
+    { n: '1', text: T('Complete event: perfect. Background, habit, description: imperfect.') },
+    { n: '2', text: T('Imperfect: {-ava} for {-ar}, {-ia} for {-er} and {-ir}.') },
+    { n: '3', text: T('{-aram}, {-eram}, {-iram} are the "they" of the perfect: {amaram}, {receberam}, {partiram}.') },
   ],
   notes: [
-    {
-      label: T('Biblical translation'),
-      text: T(
-        '{Era} in John 1:1 preserves the Greek contrast between the time of the Logos and creation, but it does not alone prove a Portuguese tense: {era} in Portuguese also covers habitual past.',
-      ),
-    },
-    {
-      label: T('Where Greek helps'),
-      text: T(
-        'Where Greek had a pluperfect ({ἐτύγχανε}, “had met”), {tinha encontrado} is better than {encontrou}: only Portuguese keeps the {tinha} that says the meeting came first.',
-      ),
-    },
+    { label: T('foi: two verbs'), text: T('{foi} belongs to {ser} and to {ir}. {foi pastor} "he was a shepherd" is from {ser}; {foi para a casa} "he went to the house" is from {ir}.') },
   ],
   examples: [
-    {
-      text: 'No princípio era o Verbo.',
-      gloss: T('{ἦν}: continued existence, the time of the Logos.'),
-    },
-    { text: 'E todas as coisas foram feitas por ele.', gloss: T('{ἐγένετο}: aorist, what began.') },
-    {
-      text: 'Deus disse: “Haja luz”; e houve luz.',
-      gloss: T('Two punctual perfects in sequence.'),
-    },
-    {
-      text: 'Enquanto ele falava, o anjo entrou.',
-      gloss: T('Imperfect of setting and perfect of event.'),
-    },
-    {
-      text: 'Muitos creram naquilo.',
-      gloss: T('{creram} is an imperfect of habit, not of event.'),
-    },
-    { text: 'Jesus falava com eles.', gloss: T('Imperfect describing what customarily happened.') },
-    {
-      text: 'Quando ele chegou, eu já tinha saído.',
-      gloss: T('Two pasts: the pluperfect marks the earlier one.'),
-    },
-    { text: 'A multidão gritava.', gloss: T('Scene in progress, with an effect of duration.') },
-    {
-      text: 'A lei foi dada por Moisés.',
-      gloss: T('Perfect: an event with the agent expressed by {por}.'),
-    },
+    { text: 'Deus amou o mundo de tal maneira', gloss: T('God loved the world in such a way.') },
+    { text: 'a vida era a luz dos homens', gloss: T('The life was the light of men.') },
+    { text: 'Quando eu era menino, falava como menino', gloss: T('When I was a child, I talked like a child.') },
+    { text: 'os seus não o receberam', gloss: T('His own did not receive him.') },
   ],
   tables: [
-    {
-      caption: T('The three past tenses'),
-      head: ['Tempo', 'Forma', 'Exemplo'],
-      rows: [
-        ['perfeito', 'falou', 'Deus falou'],
-        ['imperfeito', 'falava', 'Jesus falava'],
-        ['mais-que-perfeito', 'tinha falado', 'eu já tinha saído'],
-      ],
-    },
-    {
-      caption: T('Perfect and imperfect in the same Greek'),
-      head: ['Grego', 'Tempo', 'Português'],
-      rows: [
-        ['ἦν', 'imperfecto', 'era'],
-        ['ἐγένετο', 'aoristo', 'foi'],
-        ['ἐλάλου', 'imperfecto', 'falava'],
-      ],
-    },
-    {
-      caption: T('One sentence with both tenses'),
-      head: ['Tempo', 'Trecho', 'O que faz'],
-      rows: [
-        ['imperfeito', 'enquanto ele falava', 'circunstância'],
-        ['perfeito', 'o anjo entrou', 'evento'],
-      ],
-    },
+    { caption: T('The two pasts'), head: [T('Person'), T('falar, perfect'), T('falar, imperfect'), T('receber, perfect'), T('receber, imperfect')], rows: [['eu', 'falei', 'falava', 'recebi', 'recebia'], ['tu', 'falaste', 'falavas', 'recebeste', 'recebias'], ['ele, você', 'falou', 'falava', 'recebeu', 'recebia'], ['nós', 'falamos', 'falávamos', 'recebemos', 'recebíamos'], ['vós', 'falastes', 'faláveis', 'recebestes', 'recebíeis'], ['eles, vocês', 'falaram', 'falavam', 'receberam', 'recebiam']] },
+    { caption: T('Perfect and imperfect of common verbs, with "he"'), head: [T('Verb'), T('Perfect'), T('Imperfect')], rows: [['ser', 'foi', 'era'], ['ter', 'teve', 'tinha'], ['vir', 'veio', 'vinha'], ['fazer', 'fez', 'fazia'], ['dizer', 'disse', 'dizia'], ['ver', 'viu', 'via']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{eles creram} shows:'), options: [T('an old habit'), T('a complete event'), T('a future event')], answer: 1, explanation: T('{-eram} is the "they" of the perfect. The habit would be {criam}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with the habit: "Ele sempre ___ aos pobres" (falar: "he always used to speak to the poor").'), answer: 'falava', hint: T('It is the imperfect.'), explanation: T('A past habit takes the imperfect, and {-ar} makes {-ava}.') },
+    { kind: 'choose', prompt: T('In {Ontem ele foi para casa}, {foi} comes from:'), options: [T('ser'), T('ir'), T('ficar')], answer: 1, explanation: T('There is movement to a place, so it is the verb {ir}.') },
+    { kind: 'match', prompt: T('Match the perfect with the imperfect of the same verb.'), pairs: [{ a: 'veio', b: 'vinha' }, { a: 'fez', b: 'fazia' }, { a: 'disse', b: 'dizia' }, { a: 'teve', b: 'tinha' }], answer: [0, 1, 2, 3], explanation: T('The pairs come from {vir}, {fazer}, {dizer} and {ter}.') },
   ],
 };

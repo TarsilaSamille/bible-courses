@@ -2,145 +2,68 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 20,
+  title: T('A negação'),
+  subtitle: T('não, nunca, ninguém, nada, nem'),
   section: T('O adjetivo e o advérbio'),
-  title: T('O advérbio: negação'),
-  subtitle: T('não pode, pode não, e a próclise que não se nega'),
-  body: C(`## O que nega
+  bibleRef: ['LUK.15.16', 'JHN.1.18', 'MAT.6.15', 'REV.21.4'],
+  body: C(`{não} vem antes do verbo: {não temo}. Se há pronome pequeno, ele fica entre os dois: {não o viu}.
 
-O {não} nega o verbo, e é por isso que ele aparece sempre antes dele. Os outros nega outras coisas: {nunca} e {jamais} negam tempo, {nada} nega coisa, {ninguém} nega pessoa, {nenhum} nega o indefinido, {nem} soma uma segunda negação e {tampouco} diz que a coisa é menos do que se pensava.
+## As palavras negativas
 
-Cada um nega um elemento, e por isso podem se acumular: {Não vi ninguém}, {Nunca vi ninguém}, {Não vi nada nunca}. Isso não é redundância, é ênfase: cada advérbio nega um elemento diferente da frase.
+{ninguém}, {nada}, {nunca}, {nenhum}. Antes do verbo, elas bastam: {ninguém lhe dava nada}. Depois do verbo, pedem {não} antes: {não vi ninguém}, {não disse nada}. As duas negativas não se anulam; elas se reforçam.
 
-## A próclise do não
+## nem
 
-O {não} tem duas posições, e a diferença é real. Em {Ele não pode vir}, o {não} nega o fato: ele é incapaz. Em {Ele pode não vir}, o {não} nega o arriving: ele é capaz, e o que ele não faz é vir. O mesmo par existe com o condicional: {não deveria} diz que ele não deve; {deveria não} diz que ele deve abster-se.
+{nem} é «e não»: {nem pranto, nem clamor, nem dor}. Também quer dizer «nem sequer»: {nem Pedro entendeu}.
 
-A regra é que o {não} vem antes do verbo quando o que se nega é a primeira informação da frase. Ele vai depois do verbo quando a informação principal já está dada e o {não} modifica o infinitivo ou o que vem depois.
+## sem e senão
 
-## Onde o não se pendura
+{sem} é a falta: {sem ele}. {senão} é «a não ser»: {ninguém vem senão por mim}. Separado, {se não} é condição: {se não vier}.
 
-O {não} também pode entrar dentro de uma subordinada. {Não sei se ele vem} tem o {não} no verbo principal e a subordinada fica depois; {Não acredito que ele venha} tem o {não} no verbo principal e o subjuntivo na subordinada. E há o caso inverso, em que a negação está na subordinada: {Os que não creram}.
+## algum depois do nome
 
-É aí que a tradução bíblica engana com mais frequência, porque o grego e o hebraico põem a negação num ponto fixo da frase e o português precisa reorganizar. O que não pode é deslocar a negação para fora do que ela nega.
+{mal algum} quer dizer «nenhum mal». Antes do nome, {algum mal} é positivo: «um mal qualquer».
 
-## O que ler
+## A Almeida antiga
 
-Em qualquer frase com {não}, pergunte: o que está sendo negado, o verbo, o tempo, a coisa, a pessoa ou o indefinido? E o {não} está antes ou depois do verbo?
+Às vezes o pronome vem antes de {não}: {vos não perdoará} em lugar de {não vos perdoará}. É ordem antiga, com o mesmo sentido.
 
-João 15.25 diz que se cumpram as palavras da lei «as quais {não creram}»: a negação está dentro do relativo e não no verbo principal da frase. É o caso em que a negação bíblica fica presa ao pronome relativo, e em português ela aparece exatamente no mesmo lugar.`),
+## Na fala
+
+No Brasil ouve-se {não vou não}. O segundo {não} reforça.`),
   vocab: [
-    V('não', 'não', 'não'),
-    V('nunca', 'nunca', 'nunca'),
-    V('jamais', 'jamais', 'jamais'),
-    V('nada', 'nada', 'nada'),
-    V('ninguém', 'ninguém', 'ninguém'),
-    V('nenhum', 'nenhum', 'nenhum'),
-    V('nem', 'nem', 'nem'),
-    V('tampouco', 'tampouco', 'tampouco'),
-    V('não pode', 'poder', 'não pode'),
-    V('pode não', 'poder', 'pode não'),
-    V('não sabia', 'saber', 'não sabia'),
-    V('não creram', 'crer', 'não creram'),
-    V('a lei', 'lei', 'a lei'),
-    V('o verbo', 'verbo', 'o verbo'),
-    V('a negação', 'negação', 'a negação'),
+    V('não', 'não', 'palavra que nega'),
+    V('nenhum', 'nenhum', 'nem um só'),
+    V('nem', 'nem', 'e não'),
+    V('dor', 'dor', 'sofrimento'),
+    V('pranto', 'pranto', 'choro'),
+    V('clamor', 'clamor', 'grito de sofrimento'),
+    V('morte', 'morte', 'fim da vida'),
+    V('ofensas', 'ofensa', 'faltas contra alguém'),
+    V('visto', 'ver', 'enxergado'),
+    V('entender', 'entender', 'compreender'),
   ],
   rules: [
-    { n: '§1', text: T('{Não} nega o verbo e por isso vem antes dele.') },
-    {
-      n: '§2',
-      text: T(
-        '{Nunca} e {jamais} negam tempo, {nada} nega coisa, {ninguém} nega pessoa, {nenhum} nega o indefinido.',
-      ),
-    },
-    { n: '§3', text: T('{Não pode} nega o fato e {pode não} nega o que se faz.') },
-    { n: '§4', text: T('A negação pode ficar dentro da subordinada: {os que não creram}.') },
-    { n: '§5', text: T('A negação nunca sai do que nega, seja em português ou na tradução.') },
+    { n: '1', text: T('{não} + pronome + verbo.') },
+    { n: '2', text: T('Negativa depois do verbo pede {não} antes.') },
+    { n: '3', text: T('{nem} liga negativas: {nem} … {nem} …') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'O hebraico biblical tem partícula de negação ({lo}, {al}), e o grego usa {μή} e {οὐκ}. Os três marcam a negação uma vez só, e o português às vezes precisa de duas palavras para dizer a mesma coisa.',
-      ),
-    },
-    {
-      label: T('Negação dupla'),
-      text: T(
-        'Em {não é possível}, a segunda negação não nega nada: ela reforça. Por isso {não é possível} é mais enfático do que {é impossível}.',
-      ),
-    },
+    { label: T('Alguém em João 1.18'), text: T('{Deus nunca foi visto por alguém} usa {alguém} depois da negação, como no português antigo. Hoje se diz {por ninguém}.') },
   ],
   examples: [
-    { text: 'Ele não pode vir.', gloss: T('O {não} nega o fato: ele é incapaz.') },
-    { text: 'Ele pode não vir.', gloss: T('O {não} nega o vir, não a capacidade.') },
-    { text: 'Não deveria falar.', gloss: T('Negação do verbo principal.') },
-    { text: 'Deveria não falar.', gloss: T('Ele deve abster-se de falar.') },
-    { text: 'Não sei se ele vem.', gloss: T('A subordinada fica depois, inteira.') },
-    { text: 'Nunca vi ninguém.', gloss: T('Duas negações, dois elementos negados.') },
-    { text: 'Nem ele, tampouco eu.', gloss: T('A segunda negação é mais fraca que a primeira.') },
-    { text: 'Os que não creram.', gloss: T('A negação presa ao pronome relativo.') },
+    { text: 'ninguém lhe dava nada', gloss: T('Nenhuma pessoa dava coisa alguma a ele.') },
+    { text: 'Deus nunca foi visto por alguém.', gloss: T('Ninguém jamais viu a Deus.') },
+    { text: 'não haverá mais morte, nem pranto, nem clamor, nem dor', gloss: T('Acabarão a morte, o choro, o grito e o sofrimento.') },
+    { text: 'também vosso Pai vos não perdoará as vossas ofensas', gloss: T('Vosso Pai também não perdoará as faltas de vocês.') },
   ],
   tables: [
-    {
-      caption: T('Cada advérbio nega um elemento'),
-      head: ['Advérbio', 'O que nega', 'Exemplo'],
-      rows: [
-        ['não', 'o verbo', 'não viu'],
-        ['nunca, jamais', 'o tempo', 'nunca viu'],
-        ['nada', 'a coisa', 'não viu nada'],
-        ['ninguém', 'a pessoa', 'não viu ninguém'],
-        ['nenhum', 'o indefinido', 'não viu nenhum livro'],
-      ],
-    },
-    {
-      caption: T('As duas posições do não'),
-      head: ['Posição', 'Frase', 'O que se nega'],
-      rows: [
-        ['antes do verbo', 'Ele não pode vir.', 'o fato: ele é incapaz'],
-        ['depois do verbo', 'Ele pode não vir.', 'o vir: ele é capaz, mas não vem'],
-      ],
-    },
-    {
-      caption: T('Negação por elemento'),
-      head: ['Grau', 'Frase', 'Explicação'],
-      rows: [
-        ['fraca', 'Não vi.', 'nega o verbo'],
-        ['média', 'Não vi nada.', 'nega também a coisa'],
-        ['forte', 'Não vi nunca nada.', 'nega verbo, tempo e coisa'],
-        ['máxima', 'Não vi jamais nada de ninguém.', 'nega tudo, um elemento por vez'],
-      ],
-    },
+    { caption: T('Antes ou depois do verbo'), head: [T('Antes'), T('Depois'), T('Sentido')], rows: [['Ninguém veio.', 'Não veio ninguém.', T('nenhuma pessoa veio')], ['Nada faltou.', 'Não faltou nada.', T('tudo estava lá')], ['Nunca menti.', 'Não menti nunca.', T('em tempo nenhum')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em “ele pode não vir”, o que é negado?'),
-    options: [T('o vir'), T('a capacidade'), T('o tempo'), T('a pessoa')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('Vi ninguém.'), T('Vi não ninguém.'), T('Não vi ninguém.')], answer: 2, explanation: T('{ninguém} está depois do verbo, e por isso {não} vem antes.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Em “{não pode}”, o {não} nega o ______.'),
-      answer: 'fato',
-      hint: T('Ele é incapaz.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual advérbio nega pessoa?'),
-      options: [T('ninguém'), T('nada'), T('nunca'), T('nenhum')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o advérbio ao que ele nega.'),
-      pairs: [
-        { a: T('não'), b: T('o verbo') },
-        { a: T('nada'), b: T('a coisa') },
-        { a: T('ninguém'), b: T('a pessoa') },
-        { a: T('nunca'), b: T('o tempo') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Complete com «nenhuma pessoa», numa palavra: «___ conhece o futuro».'), answer: 'ninguém', hint: T('É o contrário de {alguém}.'), explanation: T('Antes do verbo, {ninguém} basta para negar.') },
+    { kind: 'choose', prompt: T('{não temo mal algum} quer dizer:'), options: [T('temo um certo mal'), T('não temo todos, só alguns'), T('não temo nenhum mal')], answer: 2, explanation: T('Depois do nome, {algum} é negativo.') },
+    { kind: 'match', prompt: T('Ligue a palavra ao sentido.'), pairs: [{ a: 'nem', b: T('e não') }, { a: 'sem', b: T('na falta de') }, { a: 'senão', b: T('a não ser') }, { a: 'se não', b: T('no caso de não') }], answer: [0, 1, 2, 3], explanation: T('{senão}, junto, é exceção; {se não}, separado, é condição.') },
   ],
 };

@@ -2,158 +2,69 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
+  title: T('O advérbio: o lugar na frase'),
+  subtitle: T('já não existe, só Pedro, agora conheço'),
   section: T('O adjetivo e o advérbio'),
-  title: T('O advérbio: posição'),
-  subtitle: T('ontem cheguei tarde, e o advérbio que fecha a frase'),
-  body: C(`## O advérbio que fecha a frase
+  bibleRef: ['REV.21.1', 'MRK.4.41', 'LUK.15.21', '1CO.13.12'],
+  body: C(`O advérbio tem mais liberdade que outras palavras, mas o lugar muda o destaque e, às vezes, o sentido.
 
-O advérbio de circunstância modificadora tem posição fixa: vem no fim da oração. {Ouvi tudo claramente}, {Saiu ontem à noite}, {Ficou ali por três dias}. Quem põe esse advérbio no meio da frase chama atenção para ele, e quem o põe no começo está fazendo outro uso, que é o de determinar o tempo.
+## Tempo no começo ou no fim
 
-O que fecha a oração é a circunstância, não a qualidade. Em {Falei com ele ontem}, o advérbio diz quando e por isso fecha. Em {Ontem falei com ele}, o mesmo advérbio abre a frase, e a informação que fica no fim passa a ser o interlocutor.
+{Ontem ele chegou}, {Ele chegou ontem}. No começo, o tempo vira cenário. A Almeida separa com vírgulas: {agora, conheço em parte}.
 
-## O advérbio de tempo definido abre a frase
+## Modo depois do verbo
 
-Tempo definido é o que localiza a ação num ponto: {ontem}, {hoje}, {amanhã}, {na terça-feira}, {naquele dia}. Quando o advérbio é desse tipo, ele pode ir no início, e nessa posição destaca o tempo e deixa o resto da frase para depois. {Ontem cheguei tarde} põe o tempo em primeiro plano; {Cheguei tarde ontem} põe a ação em primeiro plano.
+O «como» costuma vir logo depois do verbo: {falou claramente}, {guia-me mansamente}.
 
-O contraste é o mesmo do português coloquial: {Ontem saí de casa} e {Saí de casa ontem} dizem a mesma coisa, e a primeira soa mais informativa porque destaca o dia.
+## sempre, nunca, já, ainda
 
-## A ordem verbo, objeto, advérbio
+Costumam vir antes do verbo: {nunca morrerá}, {ainda estava longe}. {já} é «desde agora» ou «antes disto»: {já chegou}.
 
-Quando a frase tem os três, a ordem é verbo, objeto, advérbio: {O mestre explicou a lição lentamente}, {Jesus amou os seus até o fim}, {Li o livro inteiro}. Inverter o advérbio para o meio dá ênfase e nada mais: {Ele explicou lentamente a lição} soa como frase de efeito.
+## já não e não mais
 
-A posição neutra é, portanto, a última, e quem traduz deve colocá-la ali por omissão, salvo se o grego original esticar a mesma ênfase. No fim é o padrão; no meio é marca de ênfase; no começo, marca de tempo.
+{já não existe} «deixou de existir». A fala do Brasil prefere {não existe mais}. As duas dizem que algo acabou.
 
-## Não ... nunca: uma correlação
+## só e até
 
-Há advérbios que não funcionam sozinhos. {Nunca} e {jamais} pedem {não} antes, e a negação vale para os dois: {Não vi nunca}, {Não vi jamais}. O mesmo vale com {nem}: {Nem vi}, e a frase fica mais forte quando o verbo também é negativo: {Nem vi, nem ouvi}.
+Ficam junto da palavra que destacam. {Só Pedro viu Jesus}: ninguém mais viu. {Pedro viu só Jesus}: não viu mais ninguém. {até} é «inclusive»: {até o vento e o mar lhe obedecem}.
 
-O ponto é que {não ... nunca} é uma correlação, não duas negações. Traduzir cada palavra por uma negação produz duplicação: o grego e o hebraico já marcam a negação uma vez só, e o português precisa das duas palavras porque o advérbio é que carrega o sentido.
+## muito
 
-## O que ler
-
-Em qualquer frase com advérbio, pergunte: qual é o advérbio? Ele está no fim, no meio ou no começo? E ele é de tempo definido? Três perguntas, e a posição fica explicada.
-
-O Salmo 5.4 põe {pela manhã} duas vezes, no começo das duas orações, e a segunda vez o tempo já é conhecido. Quem traduz preserva essa posição em vez de espalhá-la, e o leitor percebe que o salmo inteiro é um pedido que se repete ao amanhecer.`),
+Vem antes do adjetivo e depois do verbo: {muito bom}, {chorou muito}.`),
   vocab: [
-    V('ontem', 'ontem', 'ontem'),
-    V('hoje', 'hoje', 'hoje'),
-    V('amanhã', 'amanhã', 'amanhã'),
-    V('claramente', 'clara', 'claramente'),
-    V('tarde', 'tarde', 'tarde'),
-    V('cedo', 'cedo', 'cedo'),
-    V('juntos', 'junto', 'juntos'),
-    V('ali', 'ali', 'ali'),
-    V('então', 'então', 'então'),
-    V('sempre', 'sempre', 'sempre'),
-    V('jamais', 'jamais', 'jamais'),
-    V('nem', 'nem', 'nem'),
-    V('não', 'não', 'não'),
-    V('nunca', 'nunca', 'nunca'),
-    V('pela manhã', 'manhã', 'pela manhã'),
+    V('já', 'já', 'desde agora; antes disto'),
+    V('ainda', 'ainda', 'até agora'),
+    V('só', 'só', 'apenas'),
+    V('até', 'até', 'inclusive; não além de'),
+    V('longe', 'longe', 'a grande distância'),
+    V('parte', 'parte', 'porção de um todo'),
+    V('digno', 'digno', 'que merece'),
+    V('chegar', 'chegar', 'vir ao lugar de destino'),
+    V('existir', 'existir', 'ter existência'),
+    V('vento', 'vento', 'ar em movimento'),
+    V('mar', 'mar', 'grande água salgada'),
   ],
   rules: [
-    { n: '§1', text: T('O advérbio de circunstância modificadora vai no fim da oração.') },
-    {
-      n: '§2',
-      text: T('O advérbio de tempo definido pode ir no início, e nessa posição destaca o tempo.'),
-    },
-    { n: '§3', text: T('Com verbo, objeto e advérbio, a ordem neutra é verbo, objeto, advérbio.') },
-    { n: '§4', text: T('{Nunca} e {jamais} pedem {não} antes: a negação vale para os dois.') },
-    { n: '§5', text: T('Advérbio no meio da frase é marca de ênfase, e não posição neutra.') },
+    { n: '1', text: T('{só} e {até} ficam junto da palavra destacada.') },
+    { n: '2', text: T('{já não} + verbo diz o mesmo que {não} + verbo + {mais}.') },
+    { n: '3', text: T('{muito} antes do adjetivo, depois do verbo.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'O grego e o hebraico permitem o advérbio em qualquer posição, porque são línguas de ordem livre. O português não: cada posição carrega um efeito, e é esse efeito que o tradutor decide.',
-      ),
-    },
-    {
-      label: T('Duplo negador'),
-      text: T(
-        'Em {não vi jamais}, quem lêmp Portuguese não entende duas negações: a segunda nega o advérbio, não o verbo. O mesmo vale para {não é possível}.',
-      ),
-    },
+    { label: T('O adjetivo só'), text: T('{só} também é adjetivo, «sozinho», e então tem plural: {eles estão sós}. O advérbio «apenas» não muda: {só eles vieram}.') },
   ],
   examples: [
-    { text: 'Ontem cheguei tarde.', gloss: T('Tempo definido abrindo a frase.') },
-    { text: 'Cheguei tarde ontem.', gloss: T('O mesmo conteúdo, com a ação em primeiro plano.') },
-    { text: 'Ouvi tudo claramente.', gloss: T('Circunstância modificadora fechando a oração.') },
-    {
-      text: 'O mestre explicou a lição lentamente.',
-      gloss: T('Ordem neutra: verbo, objeto, advérbio.'),
-    },
-    { text: 'Saiu ontem à noite.', gloss: T('Dois advérbios de tempo, no fim.') },
-    { text: 'Não vi jamais.', gloss: T('Correlação: {não} mais {jamais}.') },
-    { text: 'Nem vi, nem ouvi.', gloss: T('Verbo e advérbio negativos juntos.') },
-    {
-      text: 'Pela manhã, ó Senhor, ouvirás a minha voz.',
-      gloss: T('Salmo 5.4: tempo no início da oração.'),
-    },
+    { text: 'o mar já não existe', gloss: T('O mar deixou de existir.') },
+    { text: 'até o vento e o mar lhe obedecem', gloss: T('O vento e o mar também cumprem suas ordens.') },
+    { text: 'já não sou digno de ser chamado teu filho', gloss: T('Não mereço mais o nome de teu filho.') },
+    { text: 'agora, conheço em parte', gloss: T('Por enquanto, meu conhecimento é incompleto.') },
   ],
   tables: [
-    {
-      caption: T('Posição do advérbio'),
-      head: ['Posição', 'Exemplo', 'O que destaca'],
-      rows: [
-        ['no início', 'Ontem cheguei tarde.', 'o tempo'],
-        ['no meio', 'Ele explicou lentamente a lição.', 'a circunstância'],
-        ['no fim', 'Ouvi tudo claramente.', 'nada: é a posição neutra'],
-      ],
-    },
-    {
-      caption: T('A ordem dos três'),
-      head: ['Verbo', 'Objeto', 'Advérbio'],
-      rows: [
-        ['O mestre explicou', 'a lição', 'lentamente'],
-        ['Jesus amou', 'os seus', 'até o fim'],
-        ['Li', 'o livro', 'inteiro'],
-      ],
-    },
-    {
-      caption: T('Correlação negativa'),
-      head: ['Advérbio', 'O que vem antes', 'Exemplo'],
-      rows: [
-        ['nunca', 'não', 'não vi nunca'],
-        ['jamais', 'não', 'não vi jamais'],
-        ['nem', 'verbo negativo', 'nem vi'],
-        ['tampouco', 'também', 'nem eu, tampouco'],
-      ],
-    },
+    { caption: T('O lugar habitual'), head: [T('Tipo'), T('Lugar'), T('Exemplo')], rows: [[T('tempo'), T('começo ou fim'), 'Hoje ele veio.'], [T('modo'), T('depois do verbo'), 'Falou bem.'], [T('frequência'), T('antes do verbo'), 'Ele sempre ora.'], [T('destaque'), T('junto da palavra'), 'Só Deus sabe.']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Onde vai o advérbio de circunstância modificadora?'),
-    options: [
-      T('no fim da oração'),
-      T('sempre no início'),
-      T('antes do verbo'),
-      T('entre o artigo e o substantivo'),
-    ],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('Qual frase diz que ninguém mais orou?'), options: [T('Maria só orou.'), T('Só Maria orou.'), T('Maria orou só ontem.')], answer: 1, explanation: T('{só} antes de {Maria} limita a pessoa. Antes de {orou}, limita a ação.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{nunca} exige {não} antes, e os dois formam uma ______.'),
-      answer: 'correlação',
-      hint: T('Não são duas negações independentes.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em “ouvi tudo claramente”, o advérbio está:'),
-      options: [T('no fim'), T('no início'), T('no meio da oração'), T('colado ao verbo')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a posição ao que ela destaca.'),
-      pairs: [
-        { a: T('no início'), b: T('o tempo') },
-        { a: T('no meio'), b: T('a circunstância') },
-        { a: T('no fim'), b: T('nada: é a posição neutra') },
-      ],
-      answer: ['a', 'b', 'c'],
-    },
+    { kind: 'fill', prompt: T('Complete com o sentido de «inclusive»: «___ os reis vieram».'), answer: 'até', hint: T('Tem três letras e acento.'), explanation: T('{até} junto de {os reis} mostra que nem eles faltaram.') },
+    { kind: 'choose', prompt: T('{Ele já não mora aqui} quer dizer:'), options: [T('nunca morou'), T('morava e deixou de morar'), T('vai morar em breve')], answer: 1, explanation: T('{já não} marca que algo terminou.') },
+    { kind: 'match', prompt: T('Ligue a frase ao seu sentido.'), pairs: [{ a: 'já não chora', b: 'não chora mais' }, { a: 'ainda não chora', b: 'não chora por enquanto' }, { a: 'nunca chora', b: 'não chora em tempo nenhum' }, { a: 'só chora', b: 'não faz outra coisa' }], answer: [0, 1, 2, 3], explanation: T('O advérbio antes do verbo muda o sentido inteiro.') },
   ],
 };

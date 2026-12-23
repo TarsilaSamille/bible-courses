@@ -2,183 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  title: T('Passado: perfeito e imperfeito'),
-  subtitle: T('falou × falava: evento e cenário'),
+  title: T('O passado: amou e amava'),
+  subtitle: T('falou, falava; foi, era; veio, vinha'),
   section: T('O verbo: forma e tempo'),
-  body: C(`## Fato e cena: as duas luzes do passado
+  bibleRef: ['JHN.3.16', 'JHN.1.4', 'JHN.1.11', '1CO.13.11'],
+  body: C(`O português conta o passado sobretudo com dois tempos. Eles não diferem na distância no tempo, e sim no modo de olhar o fato.
 
-O português fala do passado com dois verbos que têm ofícios diferentes. O **perfeito** apresenta o passado como evento delimitado: {falou}, {partiu}, {houve}, {chegou}. O **imperfeto** apresenta cena, hábito ou estado em curso: {falava}, {partia}, {havia}, {morava}. Quando os dois aparecem na mesma frase, o texto ganha narrativa: {enquanto ele falava, o anjo entrou}.
+## O perfeito: fato completo
 
-A imagem que funciona: o imperfeito é o cenário, e o perfeito é o que acontece nele. {Chovia quando saímos} tem o mesmo desenho de {enquanto pregava, veio o anjo} — circunstância no imperfeito, fato no perfeito.
+{amou}, {recebeu}, {partiu}. O pretérito perfeito mostra a ação como um todo terminado: {Deus amou o mundo}. É ele que faz a história andar.
 
-E é preciso dizer isto com cuidado: essa distinção não é a mesma do grego. O grego antigo tem aoristo ({εἶπε}, fala uma vez) e imperfeito ({ἐλάλου}, falava), e o português bíblico buscou o aoristo pelo perfeito. Mas o grego antigo também usava o imperfeito para ação habitual e o aoristo para ação repetida, sem que a tradução tenha sempre distinguido. Ler a tradução como se fosse correspondência mecânica perde a nuance do grego.
+## O imperfeito: cenário e costume
 
-## O mais-que-perfeito: o passado que já passou
+{amava}, {recebia}, {partia}. O pretérito imperfeito mostra a ação por dentro, sem dizer o fim. Serve para o que durava, para o costume e para a descrição: {falava como menino} «costumava falar assim».
 
-O **mais-que-perfeito** ({tinha dito}, {havia chegado}) marca a ação passada como anterior a outra ação pasada. Ele só existe quando há dois passados, e é o que permite dizer {quando ele chegou, eu já tinha saído} sem ambiguidade.
+## As terminações do imperfeito
 
-É um tempo mais formal, comum em textos históricos e narrativos longos, e raro na fala. Em tradução bíblica ele aparece quando o grego tinha pluscuamperfecto ({ἐτύγχανε} = «tinha se encontrado»), e a tradução por {tinha encontrado} costuma ser melhor do que por {encontrou}.
+{-ar} faz {-ava}: {falava}, {falávamos}. {-er} e {-ir} fazem {-ia}: {recebia}, {partia}. Irregulares há poucos: {era} de {ser}, {tinha} de {ter}, {vinha} de {vir}, {punha} de {pôr}.
 
-## João 1:1: era, e nada mais
+## Perfeitos irregulares
 
-Em João 1:1, {era} ({ἦν}) é imperfeto no grego, e o imperfeito descreve existência contínua. A frase contrasta dois tempos de propósito: o Verbo era com Deus, e tudo o que existe foi criado depois, no tempo que começa em Gênesis 1:1. O verbo grego da criação é {ἐγένετο} ({foi}, perfeito), e é por isso que o contraste é {era} contra {foi}.
+{foi}, {esteve}, {teve}, {veio}, {fez}, {disse}, {viu}, {deu}. São muito comuns nas narrativas. {disse} é «ele falou» e também «eu falei».
 
-Traduzir os dois por {era} apaga o contraste; traduzir {ἦν} por {existia} e {ἐγένετο} por {foi} mostra o que o grego está fazendo. A tradução Almeida, ao usar {era} para {ἦν} e {foi} para {ἐγένετο}, acerta — mas a leitura que permite concluir que todo imperfeito grego significa "eterno" está errada, porque o grego usava o imperfeito também para o que é simplesmente contínuo.
+## amamos
 
-## O que ler
-
-Em qualquer frase com passado, pergunte: o verbo é delimitado (perfeito) ou em curso (imperfeto)? E há mais-que-perfeito, que é o passado do passado? E o grego original está no aoristo, no imperfeito ou no perfeito — três coisas que o português traduze às vezes com a mesma palavra? A resposta é a diferença entre ler o texto e traduzir o texto.`),
+No Brasil, «nós» é igual no presente e no perfeito dos verbos regulares: {amamos}, {recebemos}, {partimos}. O contexto decide. Em Portugal, o perfeito em {-ar} leva acento: {amámos}.`),
   vocab: [
-    V('falou', 'falar', 'ele falou (perfeito)'),
-    V('falava', 'falar', 'ele falava (imperfeito)'),
-    V('era', 'ser', 'ele era'),
-    V('foi', 'ser', 'ele foi'),
-    V('disse', 'dizer', 'ele disse'),
-    V('havia', 'haver', 'havia'),
-    V('tinha', 'ter', 'tinha'),
-    V('haviam', 'haver', 'haviam'),
-    V('partiu', 'partir', 'ele partiu (perfeito)'),
-    V('partia', 'partir', 'ele partia (imperfeito)'),
-    V('houve', 'haver', 'houve (perfeito)'),
-    V('Verbo', 'Verbo', 'o Verbo (Logos)'),
-    V('Jesus', 'Jesus', 'Jesus'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em “Jesus falava com eles”, o verbo está no:'),
-    options: [T('imperfeito'), T('perfeito'), T('futuro'), T('infinitivo')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: “No princípio, ___ o Verbo”.'),
-      answer: 'era',
-      hint: T('Forma de ser no imperfeito.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase apresenta um evento pontual?'),
-      options: [
-        T('A multidão gritava.'),
-        T('Jesus disse: “Vim”.'),
-        T('O amor permanecia.'),
-        T('Nós esperávamos.'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a forma ao valor.'),
-      pairs: [
-        { a: T('disse'), b: T('evento') },
-        { a: T('discutia'), b: T('cena em curso') },
-        { a: T('tinha dito'), b: T('passado anterior') },
-      ],
-      answer: ['a', 'b', 'c'],
-    },
+    V('mundo', 'mundo', 'a terra e quem nela vive'),
+    V('vida', 'vida', 'existência'),
+    V('menino', 'menino', 'criança do sexo masculino'),
+    V('falar', 'falar', 'usar palavras'),
+    V('pôr', 'pôr', 'colocar'),
+    V('dar', 'dar', 'entregar'),
+    V('filho', 'filho', 'quem nasceu de alguém'),
+    V('ontem', 'ontem', 'no dia antes de hoje'),
+    V('sempre', 'sempre', 'em todo tempo'),
+    V('quando', 'quando', 'no tempo em que'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'Perfeito é passado como evento delimitado: {falou}, {partiu}, {houve}. Imperfeito é cena, hábito ou estado em curso: {falava}, {partia}, {havia}. Na mesma frase, o imperfeito é o cenário e o perfeito é o que acontece nele.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'O mais-que-perfeito ({tinha dito}, {havia chegado}) só existe com dois passados, e é o que diz que um deles é anterior ao outro: {quando ele chegou, eu já tinha saído}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        '{ἦν} ({era}) é imperfeito e {ἐγένετο} ({foi}) é aoristo: o versículo contrasta o que não começou com o que começou, e traduzir os dois por {era} apaga o contraste com Gênesis 1.1.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'O grego antigo usava o imperfeito também para o simples contínuo, e o aoristo para ação repetida. Dizer que todo imperfeito grego significa “eterno” resolve João 1:1 e quebra Jo 3:16, onde {creram} é imperfeito de hábito.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        '{enquanto ele falava, o anjo entrou} tem os dois tempos na mesma frase: {falava} é circunstância ({ἐλάλου}) e {entrou} é evento ({εἶσελθεν}). É esse par que faz a frase ter narrativa.',
-      ),
-    },
+    { n: '1', text: T('Fato completo: perfeito. Cenário, costume, descrição: imperfeito.') },
+    { n: '2', text: T('Imperfeito: {-ava} em {-ar}, {-ia} em {-er} e {-ir}.') },
+    { n: '3', text: T('{-aram}, {-eram}, {-iram} são o «eles» do perfeito: {amaram}, {receberam}, {partiram}.') },
   ],
   notes: [
-    {
-      label: T('Tradução bíblica'),
-      text: T(
-        '{Era} em João 1:1 preserva o contraste grego entre o tempo do Logos e a criação, mas não prova sozinho um tempo verbal português: {era} em português também cobre o passado habitual.',
-      ),
-    },
-    {
-      label: T('Quando o grego ajuda'),
-      text: T(
-        'Onde o grego tinha pluscuamperfecto ({ἐτύγχανε}, «tinha encontrado»), {tinha encontrado} é melhor que {encontrou}: só o português guarda o {tinha} que diz que o encontro veio antes.',
-      ),
-    },
+    { label: T('foi: dois verbos'), text: T('{foi} pertence a {ser} e a {ir}. {foi pastor} é de {ser}; {foi para a casa} é de {ir}.') },
   ],
   examples: [
-    { text: 'No princípio era o Verbo.', gloss: T('{ἦν}: existência contínua, tempo do Logos.') },
-    {
-      text: 'E todas as coisas foram feitas por ele.',
-      gloss: T('{ἐγένετο}: aoristo, o que começou.'),
-    },
-    {
-      text: 'Deus disse: “Haja luz”; e houve luz.',
-      gloss: T('Dois perfeitos pontuais em sequência.'),
-    },
-    {
-      text: 'Enquanto ele falava, o anjo entrou.',
-      gloss: T('Imperfeito de cenário e perfeito de evento.'),
-    },
-    { text: 'Muitos creram naquilo.', gloss: T('{creram} é imperfeito de hábito, não de evento.') },
-    {
-      text: 'Jesus falava com eles.',
-      gloss: T('Imperfeito descrevendo o que costumeiramente acontecia.'),
-    },
-    {
-      text: 'Quando ele chegou, eu já tinha saído.',
-      gloss: T('Dois passados: o mais-que-perfeito marca o anterior.'),
-    },
-    { text: 'A multidão gritava.', gloss: T('Cena em curso, com efeito de duração.') },
-    {
-      text: 'A lei foi dada por Moisés.',
-      gloss: T('Perfeito: evento com agente expresso por {por}.'),
-    },
+    { text: 'Deus amou o mundo de tal maneira', gloss: T('Deus teve tão grande amor pelo mundo.') },
+    { text: 'a vida era a luz dos homens', gloss: T('A vida iluminava os homens.') },
+    { text: 'Quando eu era menino, falava como menino', gloss: T('Na infância, eu falava como criança.') },
+    { text: 'os seus não o receberam', gloss: T('O seu povo não o acolheu.') },
   ],
   tables: [
-    {
-      caption: T('Os três tempos do passado'),
-      head: ['Tempo', 'Forma', 'Exemplo'],
-      rows: [
-        ['perfeito', 'falou', 'Deus falou'],
-        ['imperfeito', 'falava', 'Jesus falava'],
-        ['mais-que-perfeito', 'tinha falado', 'eu já tinha saído'],
-      ],
-    },
-    {
-      caption: T('Perfeito e imperfeito no mesmo grego'),
-      head: ['Grego', 'Tempo', 'Português'],
-      rows: [
-        ['ἦν', 'imperfecto', 'era'],
-        ['ἐγένετο', 'aoristo', 'foi'],
-        ['ἐλάλου', 'imperfecto', 'falava'],
-      ],
-    },
-    {
-      caption: T('A mesma frase com os dois tempos'),
-      head: ['Tempo', 'Trecho', 'O que faz'],
-      rows: [
-        ['imperfeito', 'enquanto ele falava', 'circunstância'],
-        ['perfeito', 'o anjo entrou', 'evento'],
-      ],
-    },
+    { caption: T('Os dois passados'), head: [T('Pessoa'), T('falar, perfeito'), T('falar, imperfeito'), T('receber, perfeito'), T('receber, imperfeito')], rows: [['eu', 'falei', 'falava', 'recebi', 'recebia'], ['tu', 'falaste', 'falavas', 'recebeste', 'recebias'], ['ele, você', 'falou', 'falava', 'recebeu', 'recebia'], ['nós', 'falamos', 'falávamos', 'recebemos', 'recebíamos'], ['vós', 'falastes', 'faláveis', 'recebestes', 'recebíeis'], ['eles, vocês', 'falaram', 'falavam', 'receberam', 'recebiam']] },
+    { caption: T('Perfeito e imperfeito de verbos comuns, com «ele»'), head: [T('Verbo'), T('Perfeito'), T('Imperfeito')], rows: [['ser', 'foi', 'era'], ['ter', 'teve', 'tinha'], ['vir', 'veio', 'vinha'], ['fazer', 'fez', 'fazia'], ['dizer', 'disse', 'dizia'], ['ver', 'viu', 'via']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{eles creram} mostra:'), options: [T('um costume antigo'), T('um fato completo'), T('um fato futuro')], answer: 1, explanation: T('{-eram} é o «eles» do perfeito. O costume seria {criam}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com o costume: «Ele sempre ___ aos pobres» (falar).'), answer: 'falava', hint: T('É o imperfeito.'), explanation: T('Costume no passado pede imperfeito, e {-ar} faz {-ava}.') },
+    { kind: 'choose', prompt: T('Em {Ontem ele foi para casa}, {foi} vem de:'), options: [T('ser'), T('ir'), T('ficar')], answer: 1, explanation: T('Há movimento para um lugar, e por isso é o verbo {ir}.') },
+    { kind: 'match', prompt: T('Ligue o perfeito ao imperfeito do mesmo verbo.'), pairs: [{ a: 'veio', b: 'vinha' }, { a: 'fez', b: 'fazia' }, { a: 'disse', b: 'dizia' }, { a: 'teve', b: 'tinha' }], answer: [0, 1, 2, 3], explanation: T('Os pares são de {vir}, {fazer}, {dizer} e {ter}.') },
   ],
 };

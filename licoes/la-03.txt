@@ -1,0 +1,1115 @@
+# Para que o subjuntivo serve | What the subjunctive is for | Para qué sirve el subjuntivo
+~ ut videat, ne videat, cum esset, eamus
+@ part
+% JHN.10.10, MAT.7.1, GEN.1.26, 1CO.13.11
+<pt
+Você já viu o subjuntivo em desejos e em condições irreais. Ele aparece também em frases que dependem de outra.
+
+## Finalidade
+
+{ut} com subjuntivo é «para que»: {venio ut te videam} «venho para te ver». Para negar usa-se {ne}: {ne videat} «para que não veja». A Vulgata também diz {ut non}.
+
+## Resultado
+
+Depois de {ita}, {tam} ou {sic}, {ut} mostra a consequência: {ita clamavit ut omnes audirent} «gritou tanto que todos ouviram». Aqui a negação é {ut non}.
+
+## Cum
+
+{cum} com subjuntivo é «quando» ou «como, já que»: {cum esset servus} «quando era servo». Não o confunda com a preposição, que vem com ablativo.
+
+## Convite
+
+Na primeira pessoa do plural, o subjuntivo convida: {eamus} «vamos», {oremus} «oremos».
+
+## Presente ou imperfeito
+
+Se o verbo principal está no presente ou no futuro, usa-se em geral o presente: {venio ut videam}. Se está no passado, o imperfeito: {veni ut viderem} «vim para ver». Quando {veni} quer dizer «vim e estou aqui», o presente também é possível: {veni ut habeant}.
+>
+<en
+You have met the subjunctive in wishes and in unreal conditions. It also appears in clauses that depend on another.
+
+## Purpose
+
+{ut} with the subjunctive is "so that, in order to": {venio ut te videam} "I come to see you". The negative is {ne}: {ne videat} "so that he may not see". The Vulgate also says {ut non}.
+
+## Result
+
+After {ita}, {tam} or {sic}, {ut} shows the consequence: {ita clamavit ut omnes audirent} "he shouted so loudly that all heard". Here the negative is {ut non}.
+
+## Cum
+
+{cum} with the subjunctive is "when" or "since": {cum esset servus} "when he was a servant". Do not confuse it with the preposition, which comes with the ablative.
+
+## Invitation
+
+In the first person plural, the subjunctive invites: {eamus} "let us go", {oremus} "let us pray".
+
+## Present or imperfect
+
+If the main verb is present or future, the present is generally used: {venio ut videam}. If it is past, the imperfect: {veni ut viderem} "I came to see". When {veni} means "I have come and am here", the present is also possible: {veni ut habeant}.
+>
+<es
+Ya viste el subjuntivo en deseos y en condiciones irreales. Aparece también en frases que dependen de otra.
+
+## Finalidad
+
+{ut} con subjuntivo es «para que»: {venio ut te videam} «vengo para verte». Para negar se usa {ne}: {ne videat} «para que no vea». La Vulgata también dice {ut non}.
+
+## Resultado
+
+Después de {ita}, {tam} o {sic}, {ut} muestra la consecuencia: {ita clamavit ut omnes audirent} «gritó tanto que todos oyeron». Aquí la negación es {ut non}.
+
+## Cum
+
+{cum} con subjuntivo es «cuando» o «como, ya que»: {cum esset servus} «cuando era siervo». No lo confundas con la preposición, que va con ablativo.
+
+## Invitación
+
+En la primera persona del plural, el subjuntivo invita: {eamus} «vamos», {oremus} «oremos».
+
+## Presente o imperfecto
+
+Si el verbo principal está en presente o en futuro, se usa en general el presente: {venio ut videam}. Si está en pasado, el imperfecto: {veni ut viderem} «vine para ver». Cuando {veni} quiere decir «he venido y estoy aquí», el presente también es posible: {veni ut habeant}.
+>
+v ut: para que; de modo que; como | so that; that; as | para que; de modo que; como
+v ne: para que não | so that not, lest | para que no
+v ita: assim, de tal modo | so, in such a way | así, de tal modo
+v tam: tão | so (to such a degree) | tan
+v oro: orar (inf. orare) | to pray (inf. orare) | orar (inf. orare)
+v clamo: gritar, clamar (inf. clamare) | to shout, to cry out (inf. clamare) | gritar, clamar (inf. clamare)
+v imago: imagem (f., gen. imaginis) | image (f., gen. imaginis) | imagen (f., gen. imaginis)
+v similitudo: semelhança (f., gen. similitudinis) | likeness (f., gen. similitudinis) | semejanza (f., gen. similitudinis)
+v parvulus: criança pequena (m.) | little child (m.) | niño pequeño (m.)
+r {ut} + subjuntivo: finalidade ou resultado. | {ut} + subjunctive: purpose or result. | {ut} + subjuntivo: finalidad o resultado.
+r {cum} + subjuntivo: quando, já que. {cum} + ablativo: com. | {cum} + subjunctive: when, since. {cum} + ablative: with. | {cum} + subjuntivo: cuando, ya que. {cum} + ablativo: con.
+r Em geral, principal no presente: subjuntivo presente; no passado: imperfeito. | As a rule, main verb present: present subjunctive; past: imperfect. | En general, principal en presente: subjuntivo presente; en pasado: imperfecto.
+n Ut com indicativo | Ut with the indicative | Ut con indicativo :: Com indicativo, ou sem verbo, {ut} é «como» ou «assim que»: {ut parvulus} «como criança», {ut audivit} «assim que ouviu». O modo do verbo resolve a dúvida. | With the indicative, or with no verb, {ut} is "as" or "as soon as": {ut parvulus} "as a child", {ut audivit} "as soon as he heard". The mood of the verb settles the doubt. | Con indicativo, o sin verbo, {ut} es «como» o «en cuanto»: {ut parvulus} «como niño», {ut audivit} «en cuanto oyó». El modo del verbo resuelve la duda.
+x Ego veni ut vitam habeant [JHN.10.10] :: Eu vim para que tenham vida. | I came so that they may have life. | Yo vine para que tengan vida.
+x Nolite judicare, ut non judicemini. [MAT.7.1] :: Não julgueis, para que não sejais julgados. | Do not judge, so that you may not be judged. | No juzguéis, para que no seáis juzgados.
+x Faciamus hominem ad imaginem et similitudinem nostram [GEN.1.26] :: Façamos o homem à nossa imagem e semelhança. | Let us make man in our image and likeness. | Hagamos al hombre a nuestra imagen y semejanza.
+x Cum essem parvulus, loquebar ut parvulus [1CO.13.11] :: Quando eu era criança, falava como criança. | When I was a child, I spoke as a child. | Cuando yo era niño, hablaba como niño.
+t Usos do subjuntivo | Uses of the subjunctive | Usos del subjuntivo
+h Uso | Use | Uso || Latim | Latin | Latín || Sentido | Meaning | Sentido
+- finalidade | purpose | finalidad || ut veniat || para que venha | so that he may come | para que venga
+- finalidade negativa | negative purpose | finalidad negativa || ne veniat || para que não venha | so that he may not come | para que no venga
+- resultado | result | resultado || ita ut veniat || de modo que vem | so that he comes | de modo que viene
+- tempo ou causa | time or cause | tiempo o causa || cum veniret || quando vinha | when he was coming | cuando venía
+- convite | invitation | invitación || veniamus || venhamos | let us come | vengamos
+? Em {loquebar ut parvulus}, {ut} quer dizer: | In {loquebar ut parvulus}, {ut} means: | En {loquebar ut parvulus}, {ut} quiere decir: :: como | as | como ;; para que | so that | para que ;; quando | when | cuando :: Sem subjuntivo depois dele, {ut} compara: «como uma criança». | With no subjunctive after it, {ut} compares: "as a child". | Sin subjuntivo detrás, {ut} compara: «como un niño».
+_ Complete: «Venio ut te ___» («venho para te ver»; use {video}). | Fill in: "Venio ut te ___" ("I come to see you"; use {video}). | Completa: «Venio ut te ___» («vengo para verte»; usa {video}). :: videam :: Subjuntivo presente, primeira pessoa do singular. | Present subjunctive, first person singular. | Subjuntivo presente, primera persona del singular. :: A finalidade pede {ut} com subjuntivo. Como {venio} é presente, usa-se o presente. | Purpose calls for {ut} with the subjunctive. Since {venio} is present, the present is used. | La finalidad pide {ut} con subjuntivo. Como {venio} es presente, se usa el presente.
+? {Cum esset in terra} é: | {Cum esset in terra} is: | {Cum esset in terra} es: :: quando estava na terra | when he was on earth | cuando estaba en la tierra ;; com ele na terra | with him on earth | con él en la tierra ;; para que estivesse na terra | so that he might be on earth | para que estuviera en la tierra :: {cum} seguido de verbo no subjuntivo é «quando». Como preposição, viria com um ablativo. | {cum} followed by a subjunctive verb is "when". As a preposition it would come with an ablative. | {cum} seguido de verbo en subjuntivo es «cuando». Como preposición, iría con un ablativo.
+& Ligue o latim ao sentido. | Match the Latin with its meaning. | Une el latín con su sentido. :: ut videat = para que veja | so that he may see | para que vea ;; ne videat = para que não veja | so that he may not see | para que no vea ;; videamus = vejamos | let us see | veamos ;; cum videret = quando via | when he was seeing | cuando veía :: {ut} afirma a finalidade, {ne} a nega, {-mus} no subjuntivo convida, e {cum} marca o tempo. | {ut} states the purpose, {ne} denies it, {-mus} in the subjunctive invites, and {cum} marks the time. | {ut} afirma la finalidad, {ne} la niega, {-mus} en subjuntivo invita, y {cum} marca el tiempo.
+
+# Comparativo e superlativo | Comparative and superlative | Comparativo y superlativo
+~ fortis, fortior, fortissimus
+@ dec
+% JHN.14.28, 1CO.13.13, 1CO.15.9
+<pt
+O latim costuma marcar a comparação no próprio adjetivo, sem palavra separada para «mais».
+
+## O comparativo
+
+À base juntam-se {-ior} para masculino e feminino, e {-ius} para o neutro: {fortis}, {fortior} «mais forte», {fortius}. Ele segue a terceira declinação: {fortiorem}, {fortiores}. Mas o ablativo é em {-e} e o neutro plural em {-a}: {fortiore}, {fortiora}.
+
+## Do que
+
+Há dois modos. Com {quam}, o segundo termo fica no mesmo caso do primeiro: {Petrus fortior est quam Paulus}. Sem {quam}, vai no ablativo: {Petrus fortior est Paulo}. A Vulgata usa às vezes {super} com acusativo.
+
+## O superlativo
+
+{-issimus} é «o mais» ou «muito»: {fortissimus} «o mais forte, fortíssimo». Adjetivos em {-er} fazem {-errimus}: {pulcher}, {pulcherrimus} «belíssimo». Alguns em {-ilis} fazem {-illimus}: {facilis}, {facillimus} «facílimo».
+
+## Os irregulares
+
+São os mais usados: {bonus}, {melior}, {optimus}; {malus}, {pejor}, {pessimus}; {magnus}, {major}, {maximus}; {parvus}, {minor}, {minimus}.
+
+## O melhor de todos
+
+O grupo comparado vai no genitivo: {minimus Apostolorum} «o menor dos apóstolos».
+>
+<en
+Latin usually marks comparison on the adjective itself, with no separate word for "more".
+
+## The comparative
+
+To the stem add {-ior} for masculine and feminine, and {-ius} for the neuter: {fortis}, {fortior} "stronger", {fortius}. It follows the third declension: {fortiorem}, {fortiores}. But the ablative is in {-e} and the neuter plural in {-a}: {fortiore}, {fortiora}.
+
+## Than
+
+There are two ways. With {quam}, the second term stays in the same case as the first: {Petrus fortior est quam Paulus}. Without {quam}, it goes in the ablative: {Petrus fortior est Paulo}. The Vulgate sometimes uses {super} with the accusative.
+
+## The superlative
+
+{-issimus} is "most" or "very": {fortissimus} "strongest, very strong". Adjectives in {-er} have {-errimus}: {pulcher}, {pulcherrimus} "most beautiful". Some in {-ilis} have {-illimus}: {facilis}, {facillimus} "very easy".
+
+## The irregular ones
+
+They are the most used: {bonus}, {melior}, {optimus}; {malus}, {pejor}, {pessimus}; {magnus}, {major}, {maximus}; {parvus}, {minor}, {minimus}.
+
+## The best of all
+
+The group compared goes in the genitive: {minimus Apostolorum} "the least of the apostles".
+>
+<es
+El latín suele marcar la comparación en el propio adjetivo, sin palabra aparte para «más».
+
+## El comparativo
+
+A la base se añade {-ior} para masculino y femenino, y {-ius} para el neutro: {fortis}, {fortior} «más fuerte», {fortius}. Sigue la tercera declinación: {fortiorem}, {fortiores}. Pero el ablativo es en {-e} y el neutro plural en {-a}: {fortiore}, {fortiora}.
+
+## Que
+
+Hay dos modos. Con {quam}, el segundo término queda en el mismo caso que el primero: {Petrus fortior est quam Paulus}. Sin {quam}, va en ablativo: {Petrus fortior est Paulo}. La Vulgata usa a veces {super} con acusativo.
+
+## El superlativo
+
+{-issimus} es «el más» o «muy»: {fortissimus} «el más fuerte, fortísimo». Los adjetivos en {-er} hacen {-errimus}: {pulcher}, {pulcherrimus} «bellísimo». Algunos en {-ilis} hacen {-illimus}: {facilis}, {facillimus} «facilísimo».
+
+## Los irregulares
+
+Son los más usados: {bonus}, {melior}, {optimus}; {malus}, {pejor}, {pessimus}; {magnus}, {major}, {maximus}; {parvus}, {minor}, {minimus}.
+
+## El mejor de todos
+
+El grupo comparado va en genitivo: {minimus Apostolorum} «el menor de los apóstoles».
+>
+v quam: do que | than | que (en comparación)
+v fortior=fortis: mais forte | stronger | más fuerte
+v melior=bonus: melhor | better | mejor
+v major=magnus: maior | greater | mayor
+v minor=parvus: menor | smaller, less | menor
+v pejor=malus: pior | worse | peor
+v parvus: pequeno | small | pequeño
+v pulcher: belo | beautiful | bello
+v facilis: fácil | easy | fácil
+v misericordia: misericórdia (f.) | mercy (f.) | misericordia (f.)
+r Comparativo: {-ior} para masculino e feminino, {-ius} para neutro. | Comparative: {-ior} for masculine and feminine, {-ius} for neuter. | Comparativo: {-ior} para masculino y femenino, {-ius} para neutro.
+r «Do que»: {quam}, ou o ablativo sozinho. | "Than": {quam}, or the ablative alone. | «Que»: {quam}, o el ablativo solo.
+r Superlativo: {-issimus}, {-errimus}, {-illimus}. | Superlative: {-issimus}, {-errimus}, {-illimus}. | Superlativo: {-issimus}, {-errimus}, {-illimus}.
+n Comparativo por superlativo | Comparative for superlative | Comparativo por superlativo :: Em 1 Coríntios 13:13 a Vulgata usa {major} com genitivo para três coisas: {major autem horum est caritas}. O sentido é «a maior delas». | In 1 Corinthians 13:13 the Vulgate uses {major} with a genitive for three things: {major autem horum est caritas}. The meaning is "the greatest of these". | En 1 Corintios 13:13 la Vulgata usa {major} con genitivo para tres cosas: {major autem horum est caritas}. El sentido es «la mayor de ellas».
+x quia Pater major me est [JHN.14.28] :: Porque o Pai é maior do que eu. | For the Father is greater than I. | Porque el Padre es mayor que yo.
+x Quoniam melior est misericordia tua super vitas [PSA.62.4] :: Pois a tua misericórdia é melhor do que as vidas. | For your mercy is better than lives. | Porque tu misericordia es mejor que las vidas.
+x Ego enim sum minimus Apostolorum [1CO.15.9] :: Pois eu sou o menor dos apóstolos. | For I am the least of the apostles. | Pues yo soy el menor de los apóstoles.
+t Os graus do adjetivo | Degrees of the adjective | Los grados del adjetivo
+h Adjetivo | Adjective | Adjetivo || Comparativo | Comparative | Comparativo || Superlativo | Superlative | Superlativo || Sentido | Meaning | Sentido
+- fortis || fortior, fortius || fortissimus || forte | strong | fuerte
+- altus || altior, altius || altissimus || alto | high | alto
+- pulcher || pulchrior, pulchrius || pulcherrimus || belo | beautiful | bello
+- facilis || facilior, facilius || facillimus || fácil | easy | fácil
+- bonus || melior, melius || optimus || bom | good | bueno
+- malus || pejor, pejus || pessimus || mau | bad | malo
+- magnus || major, majus || maximus || grande | great | grande
+- parvus || minor, minus || minimus || pequeno | small | pequeño
+? Em {Pater major me est}, por que {me}? | In {Pater major me est}, why {me}? | En {Pater major me est}, ¿por qué {me}? :: é ablativo, «do que eu» | it is ablative, "than I" | es ablativo, «que yo» ;; é objeto direto | it is the direct object | es objeto directo ;; é sujeito de {est} | it is the subject of {est} | es sujeto de {est} :: Sem {quam}, o segundo termo da comparação vai no ablativo. | Without {quam}, the second term of the comparison goes in the ablative. | Sin {quam}, el segundo término de la comparación va en ablativo.
+_ Complete: «Petrus ___ est quam servus» («Pedro é mais forte do que o servo»; use {fortis}). | Fill in: "Petrus ___ est quam servus" ("Peter is stronger than the servant"; use {fortis}). | Completa: «Petrus ___ est quam servus» («Pedro es más fuerte que el siervo»; usa {fortis}). :: fortior :: Comparativo masculino, nominativo. | Masculine comparative, nominative. | Comparativo masculino, nominativo. :: À base {fort-} junta-se o final do comparativo masculino e feminino. | The masculine and feminine comparative ending is added to the stem {fort-}. | A la base {fort-} se añade el final del comparativo masculino y femenino.
+? «Palavra mais forte» ({verbum}, neutro) é: | "A stronger word" ({verbum}, neuter) is: | «Palabra más fuerte» ({verbum}, neutro) es: :: verbum fortius ;; verbum fortior ;; verbum fortissimum :: O comparativo neutro termina em {-ius}. {fortissimum} é superlativo. | The neuter comparative ends in {-ius}. {fortissimum} is superlative. | El comparativo neutro termina en {-ius}. {fortissimum} es superlativo.
+& Ligue o adjetivo ao comparativo. | Match the adjective with its comparative. | Une el adjetivo con su comparativo. :: bonus = melior ;; malus = pejor ;; magnus = major ;; parvus = minor :: Estes quatro mudam de base, como «bom» e «melhor». | These four change their stem, like "good" and "better". | Estos cuatro cambian de base, como «bueno» y «mejor».
+
+# Leitura: Ave Maria e Magnificat | Reading: Ave Maria and Magnificat | Lectura: Ave María y Magníficat
+~ Ave gratia plena; Magnificat anima mea
+@ leit
+% LUK.1.28, LUK.1.42, LUK.1.46-49
+<pt
+As duas passagens estão em Lucas 1. A primeira parte da oração Ave Maria une a saudação do anjo (1:28) e a de Isabel (1:42).
+
+## A saudação do anjo
+
+{Ave} é «salve». {gratia plena}: {plena} «cheia» é feminino, porque se fala com Maria, e {gratia} é ablativo, «de graça». Em {Dominus tecum} falta o verbo: «o Senhor é contigo». {benedicta tu} «bendita és tu» também dispensa o verbo.
+
+## A saudação de Isabel
+
+{fructus ventris tui}: {fructus} é nominativo da quarta declinação, e {ventris} é genitivo de {venter} «ventre».
+
+## O canto de Maria
+
+{Magnificat} «engrandece» é presente, e o sujeito é {anima mea}. {Dominum} é o objeto direto. Depois vêm perfeitos: {exsultavit} «exultou», {respexit} «olhou para», {fecit} «fez». {ancillæ suæ} é genitivo, «da sua serva».
+
+## O futuro
+
+{beatam me dicent omnes generationes}: {dicent} é futuro, «dirão». {beatam} concorda com {me}, e os dois são acusativos: «me chamarão feliz».
+>
+<en
+Both passages are in Luke 1. The first part of the prayer Ave Maria joins the greeting of the angel (1:28) and that of Elizabeth (1:42).
+
+## The greeting of the angel
+
+{Ave} is "hail". {gratia plena}: {plena} "full" is feminine, because Mary is addressed, and {gratia} is ablative, "of grace". In {Dominus tecum} the verb is missing: "the Lord is with you". {benedicta tu} "blessed are you" does without the verb too.
+
+## The greeting of Elizabeth
+
+{fructus ventris tui}: {fructus} is a fourth-declension nominative, and {ventris} is the genitive of {venter} "womb".
+
+## The song of Mary
+
+{Magnificat} "magnifies" is present, and the subject is {anima mea}. {Dominum} is the direct object. Then come perfects: {exsultavit} "rejoiced", {respexit} "looked upon", {fecit} "did". {ancillæ suæ} is genitive, "of his servant".
+
+## The future
+
+{beatam me dicent omnes generationes}: {dicent} is future, "will say". {beatam} agrees with {me}, and both are accusative: "will call me blessed".
+>
+<es
+Los dos pasajes están en Lucas 1. La primera parte de la oración Ave María une el saludo del ángel (1:28) y el de Isabel (1:42).
+
+## El saludo del ángel
+
+{Ave} es «salve». {gratia plena}: {plena} «llena» es femenino, porque se habla con María, y {gratia} es ablativo, «de gracia». En {Dominus tecum} falta el verbo: «el Señor está contigo». {benedicta tu} «bendita tú» también prescinde del verbo.
+
+## El saludo de Isabel
+
+{fructus ventris tui}: {fructus} es nominativo de la cuarta declinación, y {ventris} es genitivo de {venter} «vientre».
+
+## El canto de María
+
+{Magnificat} «engrandece» es presente, y el sujeto es {anima mea}. {Dominum} es el objeto directo. Luego vienen perfectos: {exsultavit} «se alegró», {respexit} «miró», {fecit} «hizo». {ancillæ suæ} es genitivo, «de su sierva».
+
+## El futuro
+
+{beatam me dicent omnes generationes}: {dicent} es futuro, «dirán». {beatam} concuerda con {me}, y los dos son acusativos: «me llamarán feliz».
+>
+v ave: salve | hail | salve
+v plenus: cheio (com ablativo ou genitivo) | full (with ablative or genitive) | lleno (con ablativo o genitivo)
+v benedictus: bendito | blessed | bendito
+v mulier: mulher (f., gen. mulieris) | woman (f., gen. mulieris) | mujer (f., gen. mulieris)
+v venter: ventre (m., gen. ventris) | womb, belly (m., gen. ventris) | vientre (m., gen. ventris)
+v magnifico: engrandecer | to magnify, to praise | engrandecer
+v exsulto: exultar, alegrar-se | to rejoice, to leap for joy | exultar, alegrarse
+v respicio: olhar para (perf. respexi) | to look at (perf. respexi) | mirar (perf. respexi)
+v humilitas: humildade, condição humilde (f., gen. humilitatis) | lowliness (f., gen. humilitatis) | humildad, condición humilde (f., gen. humilitatis)
+v ancilla: serva (f.) | maidservant (f.) | sierva (f.)
+v generatio: geração (f., gen. generationis) | generation (f., gen. generationis) | generación (f., gen. generationis)
+r O verbo {sum} pode faltar: {Dominus tecum}, {benedicta tu}. | The verb {sum} can be missing: {Dominus tecum}, {benedicta tu}. | El verbo {sum} puede faltar: {Dominus tecum}, {benedicta tu}.
+r O predicado de um acusativo vai no acusativo: {beatam me dicent}. | The predicate of an accusative is accusative: {beatam me dicent}. | El predicado de un acusativo va en acusativo: {beatam me dicent}.
+r {magnificat} é presente; o perfeito seria {magnificavit}. | {magnificat} is present; the perfect would be {magnificavit}. | {magnificat} es presente; el perfecto sería {magnificavit}.
+n O resto da Ave Maria | The rest of the Ave Maria | El resto del Ave María :: A segunda parte não está em Lucas; é oração da Igreja: {Sancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc et in hora mortis nostræ}. {ora} é imperativo, e {pro} pede ablativo. | The second part is not in Luke; it is a prayer of the Church: {Sancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc et in hora mortis nostræ}. {ora} is imperative, and {pro} takes the ablative. | La segunda parte no está en Lucas; es oración de la Iglesia: {Sancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc et in hora mortis nostræ}. {ora} es imperativo, y {pro} pide ablativo.
+x Ave gratia plena: Dominus tecum: benedicta tu in mulieribus. [LUK.1.28] :: Salve, cheia de graça; o Senhor é contigo; bendita és tu entre as mulheres. | Hail, full of grace; the Lord is with you; blessed are you among women. | Salve, llena de gracia; el Señor está contigo; bendita tú entre las mujeres.
+x et benedictus fructus ventris tui [LUK.1.42] :: E bendito é o fruto do teu ventre. | And blessed is the fruit of your womb. | Y bendito el fruto de tu vientre.
+x Magnificat anima mea Dominum [LUK.1.46] :: A minha alma engrandece o Senhor. | My soul magnifies the Lord. | Mi alma engrandece al Señor.
+x ecce enim ex hoc beatam me dicent omnes generationes [LUK.1.48] :: Pois eis que desde agora todas as gerações me chamarão feliz. | For behold, from now on all generations will call me blessed. | Pues he aquí que desde ahora todas las generaciones me llamarán feliz.
+t Verbos do Magnificat | Verbs of the Magnificat | Verbos del Magníficat
+h Verbo | Verb | Verbo || Tempo | Tense | Tiempo || Sentido | Meaning | Sentido
+- magnificat || presente | present | presente || engrandece | magnifies | engrandece
+- exsultavit || perfeito | perfect | perfecto || exultou | rejoiced | se alegró
+- respexit || perfeito | perfect | perfecto || olhou para | looked upon | miró
+- dicent || futuro | future | futuro || dirão | will say | dirán
+- fecit || perfeito | perfect | perfecto || fez | did | hizo
+? Em {Magnificat anima mea Dominum}, quem engrandece? | In {Magnificat anima mea Dominum}, who magnifies? | En {Magnificat anima mea Dominum}, ¿quién engrandece? :: a alma de Maria | the soul of Mary | el alma de María ;; o Senhor | the Lord | el Señor ;; o anjo | the angel | el ángel :: {anima mea} é nominativo, o sujeito. {Dominum} é acusativo, o objeto. | {anima mea} is nominative, the subject. {Dominum} is accusative, the object. | {anima mea} es nominativo, el sujeto. {Dominum} es acusativo, el objeto.
+_ Complete a saudação a Maria: «Ave gratia ___» (use {plenus}). | Complete the greeting to Mary: "Ave gratia ___" (use {plenus}). | Completa el saludo a María: «Ave gratia ___» (usa {plenus}). :: plena :: O adjetivo concorda com a pessoa saudada. | The adjective agrees with the person greeted. | El adjetivo concuerda con la persona saludada. :: Fala-se com uma mulher, por isso o adjetivo é feminino. {gratia} é o ablativo que o completa. | A woman is addressed, so the adjective is feminine. {gratia} is the ablative that completes it. | Se habla con una mujer, por eso el adjetivo es femenino. {gratia} es el ablativo que lo completa.
+? {dicent} é: | {dicent} is: | {dicent} es: :: dirão | they will say | dirán ;; dizem | they say | dicen ;; disseram | they said | dijeron :: {dico} é da terceira conjugação, com futuro em {-ent}. O presente é {dicunt}. | {dico} is of the third conjugation, with future in {-ent}. The present is {dicunt}. | {dico} es de la tercera conjugación, con futuro en {-ent}. El presente es {dicunt}.
+& Ligue o texto ao sentido. | Match the text with its meaning. | Une el texto con su sentido. :: gratia plena = cheia de graça | full of grace | llena de gracia ;; Dominus tecum = o Senhor é contigo | the Lord is with you | el Señor está contigo ;; anima mea = a minha alma | my soul | mi alma ;; ventris tui = do teu ventre | of your womb | de tu vientre :: {gratia} e {tecum} têm ablativo, {anima mea} é nominativo e {ventris tui} é genitivo. | {gratia} and {tecum} have the ablative, {anima mea} is nominative and {ventris tui} is genitive. | {gratia} y {tecum} tienen ablativo, {anima mea} es nominativo y {ventris tui} es genitivo.
+
+# Mandar, pedir e proibir | Commanding, asking and forbidding | Mandar, pedir y prohibir
+~ audi! audite! noli timere!
+@ verb
+% PSA.21.2, LUK.2.10, JHN.4.7, EXO.20.13
+<pt
+O imperativo dá ordem ou faz pedido. O vocativo diz a quem se fala.
+
+## As formas
+
+Para «tu», tira-se {-re} do infinitivo: {amare}, {ama}; {audire}, {audi}; {mittere}, {mitte}. Para «vós» junta-se {-te}: {amate}, {audite}. Na terceira conjugação o {e} vira {i}: {mittite}.
+
+## Os curtos
+
+Quatro verbos perdem a vogal final com «tu»: {dic} «dize», {duc} «conduz», {fac} «faze», {fer} «leva». O verbo {sum} faz {esto} «sê» e {estote} «sede».
+
+## Os depoentes
+
+A forma de «tu» parece um infinitivo: {sequere me} «segue-me». A de «vós» é {sequimini}.
+
+## Proibir
+
+O modo mais comum é {noli}, para um, ou {nolite}, para vários, com infinitivo: {noli timere} «não temas». Também se usa {ne} com o presente do subjuntivo ou com uma forma em {-eris}: {ne timeas}, {ne discesseris} «não te afastes».
+
+## Os mandamentos
+
+Eles usam {non} com o futuro: {non occides} «não matarás».
+>
+<en
+The imperative gives a command or makes a request. The vocative says who is being addressed.
+
+## The forms
+
+For one person, take {-re} off the infinitive: {amare}, {ama}; {audire}, {audi}; {mittere}, {mitte}. For several, add {-te}: {amate}, {audite}. In the third conjugation {e} becomes {i}: {mittite}.
+
+## The short ones
+
+Four verbs lose the final vowel for one person: {dic} "say", {duc} "lead", {fac} "do", {fer} "carry". The verb {sum} has {esto} "be" and {estote} "be", to several.
+
+## Deponents
+
+The form for one person looks like an infinitive: {sequere me} "follow me". For several it is {sequimini}.
+
+## Forbidding
+
+The most common way is {noli}, to one, or {nolite}, to several, with an infinitive: {noli timere} "do not be afraid". {ne} is also used with the present subjunctive or with a form in {-eris}: {ne timeas}, {ne discesseris} "do not go away".
+
+## The commandments
+
+They use {non} with the future: {non occides} "you shall not kill".
+>
+<es
+El imperativo da una orden o hace una petición. El vocativo dice a quién se habla.
+
+## Las formas
+
+Para «tú», se quita {-re} del infinitivo: {amare}, {ama}; {audire}, {audi}; {mittere}, {mitte}. Para «vosotros» se añade {-te}: {amate}, {audite}. En la tercera conjugación la {e} pasa a {i}: {mittite}.
+
+## Los cortos
+
+Cuatro verbos pierden la vocal final con «tú»: {dic} «di», {duc} «conduce», {fac} «haz», {fer} «lleva». El verbo {sum} hace {esto} «sé» y {estote} «sed».
+
+## Los deponentes
+
+La forma de «tú» parece un infinitivo: {sequere me} «sígueme». La de «vosotros» es {sequimini}.
+
+## Prohibir
+
+El modo más común es {noli}, a uno, o {nolite}, a varios, con infinitivo: {noli timere} «no temas». También se usa {ne} con el presente de subjuntivo o con una forma en {-eris}: {ne timeas}, {ne discesseris} «no te alejes».
+
+## Los mandamientos
+
+Usan {non} con el futuro: {non occides} «no matarás».
+>
+v noli=nolo: não (+ infinitivo), a um | do not (+ infinitive), to one person | no (+ infinitivo), a uno
+v nolite=nolo: não (+ infinitivo), a vários | do not (+ infinitive), to several | no (+ infinitivo), a varios
+v estote=sum: sede | be, to several | sed
+v duco: conduzir (inf. ducere) | to lead (inf. ducere) | conducir (inf. ducere)
+v fero: levar, carregar (inf. ferre) | to carry, to bear (inf. ferre) | llevar (inf. ferre)
+v occido: matar (inf. occidere) | to kill (inf. occidere) | matar (inf. occidere)
+v derelinquo: abandonar (perf. dereliqui) | to forsake (perf. dereliqui) | abandonar (perf. dereliqui)
+v discedo: afastar-se (perf. discessi) | to go away (perf. discessi) | alejarse (perf. discessi)
+v quare: por que | why | por qué
+v auxilium: ajuda, socorro (n.) | help (n.) | ayuda, auxilio (n.)
+r Imperativo de «tu»: infinitivo sem {-re}. De «vós»: com {-te}. | Imperative to one: infinitive without {-re}. To several: with {-te}. | Imperativo de «tú»: infinitivo sin {-re}. De «vosotros»: con {-te}.
+r {noli} ou {nolite} + infinitivo proíbe. | {noli} or {nolite} + infinitive forbids. | {noli} o {nolite} + infinitivo prohíbe.
+r {dic}, {duc}, {fac}, {fer} não têm vogal final. | {dic}, {duc}, {fac}, {fer} have no final vowel. | {dic}, {duc}, {fac}, {fer} no tienen vocal final.
+n O número dos Salmos | The numbering of the Psalms | El número de los Salmos :: O salmo que começa {Deus, Deus meus} é o 21 na Vulgata e o 22 na maioria das Bíblias modernas. Em boa parte do livro a diferença é de um número. | The psalm that begins {Deus, Deus meus} is 21 in the Vulgate and 22 in most modern Bibles. Through much of the book the difference is one number. | El salmo que empieza {Deus, Deus meus} es el 21 en la Vulgata y el 22 en la mayoría de las Biblias modernas. En buena parte del libro la diferencia es de un número.
+x Deus, Deus meus, respice in me: quare me dereliquisti? [PSA.21.2] :: Deus, meu Deus, olha para mim: por que me abandonaste? | God, my God, look at me: why have you forsaken me? | Dios, Dios mío, mírame: ¿por qué me has abandonado?
+x Da mihi bibere. [JHN.4.7] :: Dá-me de beber. | Give me something to drink. | Dame de beber.
+x Nolite timere [LUK.2.10] :: Não temais. | Do not be afraid. | No temáis.
+x Non occides. [EXO.20.13] :: Não matarás. | You shall not kill. | No matarás.
+t O imperativo | The imperative | El imperativo
+h Verbo | Verb | Verbo || A um | To one | A uno || A vários | To several | A varios || Sentido | Meaning | Sentido
+- amo || ama || amate || amar | love | amar
+- habeo || habe || habete || ter | have | tener
+- mitto || mitte || mittite || enviar | send | enviar
+- audio || audi || audite || ouvir | hear | oír
+- facio || fac || facite || fazer | do | hacer
+- dico || dic || dicite || dizer | say | decir
+- sum || es, esto || este, estote || ser | be | ser
+- sequor || sequere || sequimini || seguir | follow | seguir
+? «Vinde!», a vários, é: | "Come!", to several, is: | «¡Venid!» es: :: Venite! ;; Veni! ;; Venitis! :: O imperativo de «vós» termina em {-te}. {venitis} é o presente, «vindes». | The imperative to several ends in {-te}. {venitis} is the present, "you come". | El imperativo de «vosotros» termina en {-te}. {venitis} es el presente, «venís».
+_ Complete, falando a uma pessoa: «___ timere, Maria» («não temas, Maria»). | Fill in, speaking to one person: "___ timere, Maria" ("do not be afraid, Mary"). | Completa, hablando a una persona: «___ timere, Maria» («no temas, María»). :: Noli :: Vem antes do infinitivo e é singular. | It comes before the infinitive and is singular. | Va antes del infinitivo y es singular. :: Para proibir a uma pessoa usa-se {noli} com infinitivo; a várias, {nolite}. | To forbid one person use {noli} with the infinitive; several, {nolite}. | Para prohibir a una persona se usa {noli} con infinitivo; a varias, {nolite}.
+? {Sequere me!} é: | {Sequere me!} is: | {Sequere me!} es: :: Segue-me! | Follow me! | ¡Sígueme! ;; Ele me segue. | He follows me. | Él me sigue. ;; Eu sigo. | I follow. | Yo sigo. :: {sequor} é depoente, e a sua forma de ordem a «tu» termina em {-re}. | {sequor} is deponent, and its command form to one person ends in {-re}. | {sequor} es deponente, y su forma de orden a «tú» termina en {-re}.
+& Ligue a ordem ao sentido. | Match the command with its meaning. | Une la orden con su sentido. :: dic = dize | say | di ;; fac = faze | do | haz ;; audi = ouve | hear | oye ;; duc = conduz | lead | conduce :: {dic}, {fac} e {duc} são formas curtas; {audi} é o infinitivo sem {-re}. | {dic}, {fac} and {duc} are short forms; {audi} is the infinitive without {-re}. | {dic}, {fac} y {duc} son formas cortas; {audi} es el infinitivo sin {-re}.
+
+# Leitura: 1 Coríntios 13 | Reading: 1 Corinthians 13 | Lectura: 1 Corintios 13
+~ Caritas patiens est, benigna est
+@ leit
+% 1CO.13.1, 1CO.13.4-8, 1CO.13.11-13
+<pt
+O capítulo tem três partes: uma série de «se», uma lista de verbos curtos e uma comparação entre agora e depois.
+
+## Versículo 1
+
+{Si linguis hominum loquar}: {loquar} é subjuntivo do depoente {loquor}. {linguis} é ablativo do instrumento, «com as línguas». {habeam} também é subjuntivo, e {caritatem} é o seu objeto. {factus sum velut æs sonans}: «tornei-me como bronze que soa». {æs} é neutro singular.
+
+## Versículos 4 a 8
+
+{Caritas patiens est}: {patiens} é particípio usado como adjetivo, «paciente». No versículo 7, {omnia} é objeto direto de quatro verbos: {suffert}, {credit}, {sperat}, {sustinet}. {numquam excidit} é «nunca acaba».
+
+## Versículo 11
+
+{Cum essem parvulus} abre a lembrança. Os imperfeitos {loquebar}, {sapiebam}, {cogitabam} mostram hábito. O perfeito {evacuavi} conta o fim deles.
+
+## Versículos 12 e 13
+
+{nunc} «agora» e {tunc} «então» organizam a frase: {cognosco} é presente, {cognoscam} é futuro. {cognitus sum} é passivo, «fui conhecido». Em {tria hæc}, o neutro plural resume {fides, spes, caritas}.
+>
+<en
+The chapter has three parts: a series of "ifs", a list of short verbs and a comparison between now and later.
+
+## Verse 1
+
+{Si linguis hominum loquar}: {loquar} is the subjunctive of the deponent {loquor}. {linguis} is an ablative of instrument, "with the tongues". {habeam} is subjunctive too, and {caritatem} is its object. {factus sum velut æs sonans}: "I have become like sounding bronze". {æs} is neuter singular.
+
+## Verses 4 to 8
+
+{Caritas patiens est}: {patiens} is a participle used as an adjective, "patient". In verse 7, {omnia} is the direct object of four verbs: {suffert}, {credit}, {sperat}, {sustinet}. {numquam excidit} is "never fails".
+
+## Verse 11
+
+{Cum essem parvulus} opens the memory. The imperfects {loquebar}, {sapiebam}, {cogitabam} show habit. The perfect {evacuavi} tells how they ended.
+
+## Verses 12 and 13
+
+{nunc} "now" and {tunc} "then" organize the sentence: {cognosco} is present, {cognoscam} is future. {cognitus sum} is passive, "I was known". In {tria hæc}, the neuter plural sums up {fides, spes, caritas}.
+>
+<es
+El capítulo tiene tres partes: una serie de «si», una lista de verbos cortos y una comparación entre ahora y después.
+
+## Versículo 1
+
+{Si linguis hominum loquar}: {loquar} es subjuntivo del deponente {loquor}. {linguis} es ablativo de instrumento, «con las lenguas». {habeam} también es subjuntivo, y {caritatem} es su objeto. {factus sum velut æs sonans}: «me he vuelto como bronce que suena». {æs} es neutro singular.
+
+## Versículos 4 a 8
+
+{Caritas patiens est}: {patiens} es participio usado como adjetivo, «paciente». En el versículo 7, {omnia} es objeto directo de cuatro verbos: {suffert}, {credit}, {sperat}, {sustinet}. {numquam excidit} es «nunca se acaba».
+
+## Versículo 11
+
+{Cum essem parvulus} abre el recuerdo. Los imperfectos {loquebar}, {sapiebam}, {cogitabam} muestran hábito. El perfecto {evacuavi} cuenta su final.
+
+## Versículos 12 y 13
+
+{nunc} «ahora» y {tunc} «entonces» organizan la frase: {cognosco} es presente, {cognoscam} es futuro. {cognitus sum} es pasivo, «fui conocido». En {tria hæc}, el neutro plural resume {fides, spes, caritas}.
+>
+v lingua: língua (f.) | tongue, language (f.) | lengua (f.)
+v æs: bronze (n., gen. æris) | bronze (n., gen. æris) | bronce (n., gen. æris)
+v velut: como | like | como
+v patiens: paciente | patient | paciente
+v benignus: bondoso | kind | bondadoso
+v suffero: suportar | to bear | soportar
+v spero: esperar (inf. sperare) | to hope (inf. sperare) | esperar (inf. sperare)
+v sustineo: suportar, perseverar | to endure | soportar, perseverar
+v excido: cair, acabar | to fall away, to fail | caer, acabarse
+v speculum: espelho (n.) | mirror (n.) | espejo (n.)
+v facies: face, rosto (f., gen. faciei) | face (f., gen. faciei) | cara, rostro (f., gen. faciei)
+v tunc: então | then | entonces
+r Ablativo sem preposição pode ser o instrumento: {linguis}, «com as línguas». | An ablative with no preposition can be the instrument: {linguis}, "with the tongues". | El ablativo sin preposición puede ser el instrumento: {linguis}, «con las lenguas».
+r Imperfeito para hábito, perfeito para o ato que o encerra. | Imperfect for a habit, perfect for the act that ends it. | Imperfecto para el hábito, perfecto para el acto que lo termina.
+r O neutro plural resume nomes de coisas: {tria hæc}. | The neuter plural sums up names of things: {tria hæc}. | El neutro plural resume nombres de cosas: {tria hæc}.
+n Caritas | Caritas | Caritas :: {caritas} vem de {carus} «caro, querido». Na Vulgata traduz muitas vezes a palavra grega para o amor de Deus e do próximo. Daí vem «caridade», que hoje tem sentido mais estreito. | {caritas} comes from {carus} "dear". In the Vulgate it often translates the Greek word for the love of God and neighbour. From it comes "charity", which today has a narrower meaning. | {caritas} viene de {carus} «caro, querido». En la Vulgata traduce muchas veces la palabra griega para el amor de Dios y del prójimo. De ahí viene «caridad», que hoy tiene un sentido más estrecho.
+x Caritas patiens est, benigna est. [1CO.13.4] :: O amor é paciente, é bondoso. | Love is patient, is kind. | El amor es paciente, es bondadoso.
+x omnia suffert, omnia credit, omnia sperat, omnia sustinet [1CO.13.7] :: Tudo suporta, tudo crê, tudo espera, tudo aguenta. | It bears all things, believes all things, hopes all things, endures all things. | Todo lo soporta, todo lo cree, todo lo espera, todo lo aguanta.
+x Videmus nunc per speculum in ænigmate: tunc autem facie ad faciem. [1CO.13.12] :: Agora vemos por espelho, em enigma; mas então, face a face. | Now we see through a mirror, in a riddle; but then, face to face. | Ahora vemos por espejo, en enigma; pero entonces, cara a cara.
+x tria hæc: major autem horum est caritas [1CO.13.13] :: Estas três coisas; mas a maior delas é o amor. | These three; but the greatest of these is love. | Estas tres cosas; pero la mayor de ellas es el amor.
+t Agora e então | Now and then | Ahora y entonces
+h Forma | Form | Forma || Análise | Analysis | Análisis || Sentido | Meaning | Sentido
+- videmus || presente | present | presente || vemos | we see | vemos
+- cognosco || presente | present | presente || conheço | I know | conozco
+- cognoscam || futuro | future | futuro || conhecerei | I will know | conoceré
+- cognitus sum || perfeito passivo | perfect passive | perfecto pasivo || fui conhecido | I was known | fui conocido
+- manent || presente | present | presente || permanecem | they remain | permanecen
+? No versículo 7, qual é o papel de {omnia}? | In verse 7, what is the role of {omnia}? | En el versículo 7, ¿cuál es el papel de {omnia}? :: objeto direto dos verbos | direct object of the verbs | objeto directo de los verbos ;; sujeito dos verbos | subject of the verbs | sujeto de los verbos ;; vocativo | vocative | vocativo :: O sujeito é {caritas}, e por isso os verbos estão no singular. {omnia} é aquilo que o amor suporta, crê, espera. | The subject is {caritas}, which is why the verbs are singular. {omnia} is what love bears, believes, hopes. | El sujeto es {caritas}, y por eso los verbos están en singular. {omnia} es lo que el amor soporta, cree, espera.
+_ Complete: «Caritas numquam ___» («o amor nunca acaba»; use {excido}, presente). | Fill in: "Caritas numquam ___" ("love never fails"; use {excido}, present). | Completa: «Caritas numquam ___» («el amor nunca se acaba»; usa {excido}, presente). :: excidit :: Terceira pessoa do singular, terceira conjugação. | Third person singular, third conjugation. | Tercera persona del singular, tercera conjugación. :: O sujeito é {Caritas}, singular, e o presente desta conjugação termina em {-it}. | The subject is {Caritas}, singular, and the present of this conjugation ends in {-it}. | El sujeto es {Caritas}, singular, y el presente de esta conjugación termina en {-it}.
+? Por que o versículo 11 usa {loquebar}, e não {locutus sum}? | Why does verse 11 use {loquebar}, not {locutus sum}? | ¿Por qué el versículo 11 usa {loquebar}, y no {locutus sum}? :: fala de um hábito do passado | it speaks of a past habit | habla de un hábito del pasado ;; fala de um só ato | it speaks of a single act | habla de un solo acto ;; fala do futuro | it speaks of the future | habla del futuro :: {-ba-} é o imperfeito, o passado que durava ou se repetia. | {-ba-} is the imperfect, the past that lasted or was repeated. | {-ba-} es el imperfecto, el pasado que duraba o se repetía.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: credit = crê | believes | cree ;; sperat = espera | hopes | espera ;; manent = permanecem | remain | permanecen ;; videmus = vemos | we see | vemos :: {-t} é «ele, ela», {-nt} é «eles» e {-mus} é «nós». | {-t} is "he, she, it", {-nt} is "they" and {-mus} is "we". | {-t} es «él, ella», {-nt} es «ellos» y {-mus} es «nosotros».
+
+# O advérbio | The adverb | El adverbio
+~ bene, vere, fortiter, hodie
+@ adv
+% JHN.4.17, MAT.27.54, PHP.4.4, REV.22.20
+<pt
+O advérbio diz como, quando ou onde algo acontece. Ele não tem gênero, número nem caso, e por isso não concorda com nada.
+
+## Do adjetivo ao advérbio
+
+Adjetivos em {-us}, {-a}, {-um} costumam trocar o final por {-e}: {verus}, {vere} «verdadeiramente»; {sanctus}, {sancte}. Adjetivos da terceira usam {-iter}, ou {-er} depois de {-nt-}: {fortis}, {fortiter} «com força»; {sapiens}, {sapienter} «sabiamente».
+
+## Os irregulares
+
+{bonus} faz {bene} «bem», {malus} faz {male} «mal», {facilis} faz {facile} «facilmente», {multus} faz {multum} «muito».
+
+## Mais e muito
+
+O comparativo do advérbio é o neutro do adjetivo: {fortius} «com mais força», {melius} «melhor». O superlativo termina em {-e}: {fortissime}.
+
+## Tempo
+
+{hodie} «hoje», {heri} «ontem», {cras} «amanhã», {nunc} «agora», {semper} «sempre», {cito} «logo, depressa».
+
+## Lugar
+
+O latim separa três perguntas: {ubi} «onde», {quo} «para onde», {unde} «de onde». As respostas seguem: {hic} «aqui», {huc} «para cá», {hinc} «daqui».
+>
+<en
+The adverb says how, when or where something happens. It has no gender, number or case, so it agrees with nothing.
+
+## From adjective to adverb
+
+Adjectives in {-us}, {-a}, {-um} usually change the ending to {-e}: {verus}, {vere} "truly"; {sanctus}, {sancte}. Third-declension adjectives use {-iter}, or {-er} after {-nt-}: {fortis}, {fortiter} "strongly"; {sapiens}, {sapienter} "wisely".
+
+## The irregular ones
+
+{bonus} gives {bene} "well", {malus} gives {male} "badly", {facilis} gives {facile} "easily", {multus} gives {multum} "much".
+
+## More and most
+
+The comparative of the adverb is the neuter of the adjective: {fortius} "more strongly", {melius} "better". The superlative ends in {-e}: {fortissime}.
+
+## Time
+
+{hodie} "today", {heri} "yesterday", {cras} "tomorrow", {nunc} "now", {semper} "always", {cito} "soon, quickly".
+
+## Place
+
+Latin separates three questions: {ubi} "where", {quo} "where to", {unde} "where from". The answers match: {hic} "here", {huc} "to here", {hinc} "from here".
+>
+<es
+El adverbio dice cómo, cuándo o dónde sucede algo. No tiene género, número ni caso, y por eso no concuerda con nada.
+
+## Del adjetivo al adverbio
+
+Los adjetivos en {-us}, {-a}, {-um} suelen cambiar el final por {-e}: {verus}, {vere} «verdaderamente»; {sanctus}, {sancte}. Los de la tercera usan {-iter}, o {-er} después de {-nt-}: {fortis}, {fortiter} «con fuerza»; {sapiens}, {sapienter} «sabiamente».
+
+## Los irregulares
+
+{bonus} hace {bene} «bien», {malus} hace {male} «mal», {facilis} hace {facile} «fácilmente», {multus} hace {multum} «mucho».
+
+## Más y muy
+
+El comparativo del adverbio es el neutro del adjetivo: {fortius} «con más fuerza», {melius} «mejor». El superlativo termina en {-e}: {fortissime}.
+
+## Tiempo
+
+{hodie} «hoy», {heri} «ayer», {cras} «mañana», {nunc} «ahora», {semper} «siempre», {cito} «pronto, deprisa».
+
+## Lugar
+
+El latín separa tres preguntas: {ubi} «dónde», {quo} «adónde», {unde} «de dónde». Las respuestas siguen: {hic} «aquí», {huc} «hacia acá», {hinc} «de aquí».
+>
+v bene: bem | well | bien
+v male: mal | badly | mal
+v vere: verdadeiramente | truly | verdaderamente
+v semper: sempre | always | siempre
+v cito: logo, depressa | soon, quickly | pronto, deprisa
+v heri: ontem | yesterday | ayer
+v cras: amanhã | tomorrow | mañana
+v ubi: onde | where | dónde, donde
+v unde: de onde | from where | de dónde
+v huc: para cá | to here | hacia acá
+v valde: muito | very, greatly | muy, mucho
+v sapiens: sábio (gen. sapientis) | wise (gen. sapientis) | sabio (gen. sapientis)
+r Adjetivo da 1.ª e 2.ª: advérbio em {-e}. Da 3.ª: em {-iter} ou {-nter}. | 1st and 2nd declension adjective: adverb in {-e}. 3rd: in {-iter} or {-nter}. | Adjetivo de la 1.ª y 2.ª: adverbio en {-e}. De la 3.ª: en {-iter} o {-nter}.
+r Comparativo do advérbio: {-ius}. Superlativo: {-issime}. | Comparative of the adverb: {-ius}. Superlative: {-issime}. | Comparativo del adverbio: {-ius}. Superlativo: {-issime}.
+r {ubi} onde, {quo} para onde, {unde} de onde. | {ubi} where, {quo} where to, {unde} where from. | {ubi} dónde, {quo} adónde, {unde} de dónde.
+n Advérbio ou adjetivo | Adverb or adjective | Adverbio o adjetivo :: {melius} pode ser «melhor» como adjetivo neutro ({verbum melius} «palavra melhor») ou como advérbio ({melius facit} «faz melhor»). Veja se a palavra acompanha um nome ou um verbo. | {melius} can be "better" as a neuter adjective ({verbum melius} "a better word") or as an adverb ({melius facit} "he does it better"). See whether it goes with a noun or a verb. | {melius} puede ser «mejor» como adjetivo neutro ({verbum melius} «palabra mejor») o como adverbio ({melius facit} «lo hace mejor»). Mira si acompaña a un nombre o a un verbo.
+x Bene dixisti, quia non habeo virum [JHN.4.17] :: Disseste bem: não tenho marido. | You have said well: I have no husband. | Bien dijiste: no tengo marido.
+x Vere Filius Dei erat iste. [MAT.27.54] :: Verdadeiramente este era Filho de Deus. | Truly this was the Son of God. | Verdaderamente este era Hijo de Dios.
+x Gaudete in Domino semper [PHP.4.4] :: Alegrai-vos sempre no Senhor. | Rejoice in the Lord always. | Alegraos siempre en el Señor.
+x Etiam venio cito [REV.22.20] :: Sim, venho logo. | Yes, I am coming soon. | Sí, vengo pronto.
+t Do adjetivo ao advérbio | From adjective to adverb | Del adjetivo al adverbio
+h Adjetivo | Adjective | Adjetivo || Advérbio | Adverb | Adverbio || Comparativo | Comparative | Comparativo || Superlativo | Superlative | Superlativo
+- verus || vere || verius || verissime
+- fortis || fortiter || fortius || fortissime
+- sapiens || sapienter || sapientius || sapientissime
+- bonus || bene || melius || optime
+- malus || male || pejus || pessime
+- multus || multum || plus || plurimum
+? Qual é o advérbio de {fortis}? | What is the adverb from {fortis}? | ¿Cuál es el adverbio de {fortis}? :: fortiter ;; fortis ;; fortem :: Adjetivos da terceira declinação formam o advérbio com {-iter}. {fortem} é acusativo. | Third-declension adjectives form the adverb with {-iter}. {fortem} is accusative. | Los adjetivos de la tercera declinación forman el adverbio con {-iter}. {fortem} es acusativo.
+_ Complete: «Servus ___ fecit» («o servo fez mal»; de {malus}). | Fill in: "Servus ___ fecit" ("the servant did it badly"; from {malus}). | Completa: «Servus ___ fecit» («el siervo lo hizo mal»; de {malus}). :: male :: É advérbio e não muda com o sujeito. | It is an adverb and does not change with the subject. | Es adverbio y no cambia con el sujeto. :: O advérbio de {malus} é {male}, assim como o de {bonus} é {bene}. | The adverb of {malus} is {male}, just as that of {bonus} is {bene}. | El adverbio de {malus} es {male}, así como el de {bonus} es {bene}.
+? «Para onde vais?» é: | "Where are you going?" is: | «¿Adónde vas?» es: :: Quo vadis? ;; Ubi vadis? ;; Unde vadis? :: Movimento para um lugar pede {quo}. {ubi} é «onde», parado, e {unde} é «de onde». | Movement to a place calls for {quo}. {ubi} is "where", at rest, and {unde} is "where from". | El movimiento a un lugar pide {quo}. {ubi} es «dónde», en reposo, y {unde} es «de dónde».
+& Ligue o advérbio ao sentido. | Match the adverb with its meaning. | Une el adverbio con su sentido. :: heri = ontem | yesterday | ayer ;; hodie = hoje | today | hoy ;; cras = amanhã | tomorrow | mañana ;; semper = sempre | always | siempre :: São advérbios de tempo e têm uma só forma. | They are adverbs of time and have a single form. | Son adverbios de tiempo y tienen una sola forma.
+
+# Partículas e contagem | Particles and counting | Partículas y conteo
+~ enim, autem, -que, nonne; semel, bis, ter
+@ adv
+% PSA.21.20, MAT.26.22, MAT.26.34, GEN.1.3
+<pt
+Partículas são palavras curtas que ligam frases ou dão o tom da pergunta. Muitas não abrem a frase.
+
+## No segundo lugar
+
+{enim} «pois», {autem} «mas, ora», {vero} «porém» e {quoque} «também» vêm depois da primeira palavra ou grupo: {Tu autem} «mas tu». Em português elas costumam passar para o começo.
+
+## No começo
+
+{sed} «mas», {nam} «pois» e {et} «e» costumam abrir a frase. {ergo} e {igitur} «portanto» variam de lugar.
+
+## Colada ao fim
+
+{-que} é «e», preso à segunda palavra: {cælum terraque} «o céu e a terra». Assim, {dixitque} é «e disse».
+
+## Aos pares
+
+{et … et} «tanto … como», {neque … neque} «nem … nem».
+
+## Perguntas
+
+{-ne} pergunta sem sugerir a resposta: {Venitne?} «ele veio?». {nonne} espera «sim», e {num} ou {numquid} espera em geral «não».
+
+## Quantas vezes
+
+{semel} «uma vez», {bis} «duas vezes», {ter} «três vezes», {quater} «quatro vezes». São advérbios e não se declinam.
+>
+<en
+Particles are short words that link sentences or set the tone of a question. Many do not open the sentence.
+
+## In second place
+
+{enim} "for", {autem} "but, now", {vero} "however" and {quoque} "also" come after the first word or group: {Tu autem} "but you". In English they usually move to the front.
+
+## At the start
+
+{sed} "but", {nam} "for" and {et} "and" usually open the sentence. {ergo} and {igitur} "therefore" vary their place.
+
+## Attached at the end
+
+{-que} is "and", fixed to the second word: {cælum terraque} "heaven and earth". So {dixitque} is "and he said".
+
+## In pairs
+
+{et … et} "both … and", {neque … neque} "neither … nor".
+
+## Questions
+
+{-ne} asks without suggesting the answer: {Venitne?} "did he come?". {nonne} expects "yes", and {num} or {numquid} generally expects "no".
+
+## How many times
+
+{semel} "once", {bis} "twice", {ter} "three times", {quater} "four times". They are adverbs and are not declined.
+>
+<es
+Las partículas son palabras cortas que unen frases o dan el tono de la pregunta. Muchas no abren la frase.
+
+## En el segundo lugar
+
+{enim} «pues», {autem} «pero, ahora bien», {vero} «sin embargo» y {quoque} «también» van después de la primera palabra o grupo: {Tu autem} «pero tú». En español suelen pasar al comienzo.
+
+## Al comienzo
+
+{sed} «pero», {nam} «pues» y {et} «y» suelen abrir la frase. {ergo} e {igitur} «por tanto» varían de lugar.
+
+## Unida al final
+
+{-que} es «y», pegado a la segunda palabra: {cælum terraque} «el cielo y la tierra». Así, {dixitque} es «y dijo».
+
+## En parejas
+
+{et … et} «tanto … como», {neque … neque} «ni … ni».
+
+## Preguntas
+
+{-ne} pregunta sin sugerir la respuesta: {Venitne?} «¿vino?». {nonne} espera «sí», y {num} o {numquid} espera en general «no».
+
+## Cuántas veces
+
+{semel} «una vez», {bis} «dos veces», {ter} «tres veces», {quater} «cuatro veces». Son adverbios y no se declinan.
+>
+v enim: pois, porque | for | pues, porque
+v autem: mas, ora | but, now | pero, ahora bien
+v vero: porém; na verdade | however; in truth | sin embargo; en verdad
+v quoque: também | also, too | también
+v sed: mas | but | pero, sino
+v nam: pois | for | pues
+v ergo: portanto, então | therefore, so | por tanto, entonces
+v neque: nem, e não | nor, and not | ni, y no
+v nonne: não é verdade que…? | is it not so that…? | ¿no es verdad que…?
+v numquid: será que…? | surely not…? | ¿acaso…?
+v ter: três vezes | three times | tres veces
+v nego: negar (inf. negare) | to deny (inf. negare) | negar (inf. negare)
+r {enim}, {autem}, {vero} e {quoque} não abrem a frase. | {enim}, {autem}, {vero} and {quoque} do not open the sentence. | {enim}, {autem}, {vero} y {quoque} no abren la frase.
+r {-que} liga a palavra em que está presa à anterior. | {-que} links the word it is fixed to with the one before. | {-que} une la palabra a la que va pegado con la anterior.
+r {nonne} espera «sim»; {num} e {numquid} esperam em geral «não». | {nonne} expects "yes"; {num} and {numquid} generally expect "no". | {nonne} espera «sí»; {num} y {numquid} esperan en general «no».
+n Setenta vezes sete | Seventy times seven | Setenta veces siete :: Em Mateus 18:21-22 Pedro pergunta {usque septies?} «até sete vezes?». Jesus responde {usque septuagies septies}. {septies} segue o padrão de {-ies} para números maiores, como {decies} «dez vezes». | In Matthew 18:21-22 Peter asks {usque septies?} "up to seven times?". Jesus answers {usque septuagies septies}. {septies} follows the {-ies} pattern of higher numbers, like {decies} "ten times". | En Mateo 18:21-22 Pedro pregunta {usque septies?} «¿hasta siete veces?». Jesús responde {usque septuagies septies}. {septies} sigue el modelo de {-ies} de los números mayores, como {decies} «diez veces».
+x Tu autem, Domine, ne elongaveris auxilium tuum a me [PSA.21.20] :: Mas tu, Senhor, não afastes de mim o teu socorro. | But you, Lord, do not take your help far from me. | Pero tú, Señor, no alejes de mí tu auxilio.
+x Numquid ego sum Domine? [MAT.26.22] :: Será que sou eu, Senhor? | Surely it is not I, Lord? | ¿Acaso soy yo, Señor?
+x antequam gallus cantet, ter me negabis [MAT.26.34] :: Antes que o galo cante, tu me negarás três vezes. | Before the cock crows, you will deny me three times. | Antes de que el gallo cante, me negarás tres veces.
+x Dixitque Deus: Fiat lux. [GEN.1.3] :: E Deus disse: haja luz. | And God said: let there be light. | Y dijo Dios: haya luz.
+t O lugar das partículas | The place of the particles | El lugar de las partículas
+h Partícula | Particle | Partícula || Sentido | Meaning | Sentido || Lugar | Place | Lugar
+- sed || mas | but | pero || começo | start | comienzo
+- autem || mas, ora | but, now | pero, ahora bien || segundo | second | segundo
+- nam || pois | for | pues || começo | start | comienzo
+- enim || pois | for | pues || segundo | second | segundo
+- quoque || também | also | también || depois da palavra destacada | after the word stressed | tras la palabra destacada
+- -que || e | and | y || colada ao fim | attached at the end | unida al final
+? A pergunta {Nonne Petrus venit?} espera a resposta: | The question {Nonne Petrus venit?} expects the answer: | La pregunta {Nonne Petrus venit?} espera la respuesta: :: sim | yes | sí ;; não | no | no ;; nenhuma das duas | neither | ninguna de las dos :: {nonne} contém {non}, como «não é que Pedro veio?», e espera um «sim». | {nonne} contains {non}, like "did not Peter come?", and expects a "yes". | {nonne} contiene {non}, como «¿no vino Pedro?», y espera un «sí».
+_ Complete: «Petrus ___ negavit» («Pedro negou três vezes»). | Fill in: "Petrus ___ negavit" ("Peter denied three times"). | Completa: «Petrus ___ negavit» («Pedro negó tres veces»). :: ter :: Advérbio de número, não {tres}. | Number adverb, not {tres}. | Adverbio de número, no {tres}. :: {tres} conta coisas; {ter} conta quantas vezes. | {tres} counts things; {ter} counts how many times. | {tres} cuenta cosas; {ter} cuenta cuántas veces.
+? Qual frase põe a partícula no lugar certo? | Which sentence has the particle in the right place? | ¿Qué frase pone la partícula en su lugar? :: Deus enim bonus est. ;; Enim Deus bonus est. ;; Deus bonus est enim. :: {enim} vem em segundo lugar, depois da primeira palavra. | {enim} comes in second place, after the first word. | {enim} va en segundo lugar, tras la primera palabra.
+& Ligue a partícula ao sentido. | Match the particle with its meaning. | Une la partícula con su sentido. :: enim = pois | for | pues ;; ergo = portanto | therefore | por tanto ;; quoque = também | also | también ;; neque = nem | nor | ni :: {enim} explica, {ergo} conclui, {quoque} acrescenta e {neque} nega de novo. | {enim} explains, {ergo} concludes, {quoque} adds and {neque} denies again. | {enim} explica, {ergo} concluye, {quoque} añade y {neque} niega de nuevo.
+
+# O subjuntivo completo | The whole subjunctive | El subjuntivo completo
+~ amem, amarem, amaverim, amavissem
+@ verb
+% JHN.13.12, JHN.17.3, PSA.21.25, JHN.11.32
+<pt
+O subjuntivo tem quatro tempos. Você já conhece três. Falta o perfeito, e então o quadro se fecha.
+
+## Os dois da base do presente
+
+O presente troca a vogal: {amem}, {habeam}, {mittam}, {audiam}. O imperfeito é o infinitivo com o final da pessoa: {amarem}, {haberem}, {mitterem}, {audirem}.
+
+## Os dois da base do perfeito
+
+O perfeito junta {-erim}: {amaverim}, {fecerim}. O mais-que-perfeito junta {-issem}: {amavissem}, {fecissem}.
+
+## Na passiva
+
+Presente e imperfeito usam os finais passivos: {amer}, {ametur}; {amarer}, {amaretur}. Os outros dois usam o particípio: {amatus sim}, {amatus essem}.
+
+## Perfeito e futuro perfeito
+
+Eles se parecem muito: {fecerit} pode ser os dois. Só «eu» os separa: {fecerim} é subjuntivo, {fecero} é futuro perfeito. {si} e a promessa de algo que virá indicam o futuro.
+
+## Quando aparece o perfeito
+
+Em perguntas dependentes, {scio quid feceris} «sei o que fizeste», e em proibições com {ne}, {ne discesseris} «não te afastes».
+>
+<en
+The subjunctive has four tenses. You already know three. The perfect is missing, and with it the picture is complete.
+
+## The two from the present stem
+
+The present changes the vowel: {amem}, {habeam}, {mittam}, {audiam}. The imperfect is the infinitive with the personal ending: {amarem}, {haberem}, {mitterem}, {audirem}.
+
+## The two from the perfect stem
+
+The perfect adds {-erim}: {amaverim}, {fecerim}. The pluperfect adds {-issem}: {amavissem}, {fecissem}.
+
+## In the passive
+
+Present and imperfect use the passive endings: {amer}, {ametur}; {amarer}, {amaretur}. The other two use the participle: {amatus sim}, {amatus essem}.
+
+## Perfect and future perfect
+
+They look very much alike: {fecerit} can be either. Only "I" separates them: {fecerim} is subjunctive, {fecero} is future perfect. {si} and the promise of something to come point to the future.
+
+## When the perfect appears
+
+In dependent questions, {scio quid feceris} "I know what you did", and in prohibitions with {ne}, {ne discesseris} "do not go away".
+>
+<es
+El subjuntivo tiene cuatro tiempos. Ya conoces tres. Falta el perfecto, y con él se completa el cuadro.
+
+## Los dos de la base del presente
+
+El presente cambia la vocal: {amem}, {habeam}, {mittam}, {audiam}. El imperfecto es el infinitivo con el final de la persona: {amarem}, {haberem}, {mitterem}, {audirem}.
+
+## Los dos de la base del perfecto
+
+El perfecto añade {-erim}: {amaverim}, {fecerim}. El pluscuamperfecto añade {-issem}: {amavissem}, {fecissem}.
+
+## En la pasiva
+
+Presente e imperfecto usan los finales pasivos: {amer}, {ametur}; {amarer}, {amaretur}. Los otros dos usan el participio: {amatus sim}, {amatus essem}.
+
+## Perfecto y futuro perfecto
+
+Se parecen mucho: {fecerit} puede ser los dos. Solo «yo» los separa: {fecerim} es subjuntivo, {fecero} es futuro perfecto. {si} y la promesa de algo que vendrá indican el futuro.
+
+## Cuándo aparece el perfecto
+
+En preguntas dependientes, {scio quid feceris} «sé qué hiciste», y en prohibiciones con {ne}, {ne discesseris} «no te alejes».
+>
+v fecerim=facio: que eu tenha feito | that I did, have done | que yo haya hecho
+v venisset=venio: tivesse vindo | had come | hubiera venido
+v cognosco: conhecer (perf. cognovi) | to know, to get to know (perf. cognovi) | conocer (perf. cognovi)
+v solus: só, único | only, alone | solo, único
+v exaudio: ouvir, atender | to hear, to grant | oír, atender
+v clamarem=clamo: clamasse, clamava | I was crying out | clamara, clamaba
+v lavo: lavar (perf. lavi) | to wash (perf. lavi) | lavar (perf. lavi)
+v pes: pé (m., gen. pedis) | foot (m., gen. pedis) | pie (m., gen. pedis)
+v surgo: levantar-se (perf. surrexi) | to get up (perf. surrexi) | levantarse (perf. surrexi)
+r Imperfeito: infinitivo presente + {-m}, {-s}, {-t}. | Imperfect: present infinitive + {-m}, {-s}, {-t}. | Imperfecto: infinitivo presente + {-m}, {-s}, {-t}.
+r Perfeito: base do perfeito + {-erim}. | Perfect: perfect stem + {-erim}. | Perfecto: base del perfecto + {-erim}.
+r Mais-que-perfeito: base do perfeito + {-issem}. | Pluperfect: perfect stem + {-issem}. | Pluscuamperfecto: base del perfecto + {-issem}.
+n Cum e os dois passados | Cum and the two pasts | Cum y los dos pasados :: {cum clamarem} é «quando eu clamava», ao mesmo tempo. {cum venisset} é «quando tinha vindo, depois de vir», antes. O tempo do subjuntivo mostra a ordem dos fatos. | {cum clamarem} is "when I was crying out", at the same time. {cum venisset} is "when he had come", before. The tense of the subjunctive shows the order of events. | {cum clamarem} es «cuando yo clamaba», al mismo tiempo. {cum venisset} es «cuando hubo venido, después de venir», antes. El tiempo del subjuntivo muestra el orden de los hechos.
+x Scitis quid fecerim vobis? [JHN.13.12] :: Sabeis o que vos fiz? | Do you know what I have done for you? | ¿Sabéis lo que os he hecho?
+x ut cognoscant te, solum Deum verum [JHN.17.3] :: Que conheçam a ti, o único Deus verdadeiro. | That they may know you, the only true God. | Que te conozcan a ti, el único Dios verdadero.
+x et cum clamarem ad eum, exaudivit me [PSA.21.25] :: E, quando eu clamava a ele, ouviu-me. | And when I cried out to him, he heard me. | Y cuando yo clamaba a él, me escuchó.
+x Maria ergo, cum venisset ubi erat Jesus [JHN.11.32] :: Maria, então, quando chegou aonde Jesus estava. | So when Mary had come to where Jesus was. | María, entonces, cuando llegó adonde estaba Jesús.
+t O subjuntivo ativo, «ele» | The active subjunctive, "he" | El subjuntivo activo, «él»
+h Tempo | Tense | Tiempo || amo || habeo || mitto || audio || sum
+- Presente | Present | Presente || amet || habeat || mittat || audiat || sit
+- Imperfeito | Imperfect | Imperfecto || amaret || haberet || mitteret || audiret || esset
+- Perfeito | Perfect | Perfecto || amaverit || habuerit || miserit || audiverit || fuerit
+- Mais-que-perfeito | Pluperfect | Pluscuamperfecto || amavisset || habuisset || misisset || audivisset || fuisset
+t O subjuntivo passivo de amo | The passive subjunctive of amo | El subjuntivo pasivo de amo
+h Pessoa | Person | Persona || Presente | Present | Presente || Imperfeito | Imperfect | Imperfecto || Perfeito | Perfect | Perfecto || Mais-que-perfeito | Pluperfect | Pluscuamperfecto
+- eu | I | yo || amer || amarer || amatus sim || amatus essem
+- tu | you (one) | tú || ameris || amareris || amatus sis || amatus esses
+- ele | he | él || ametur || amaretur || amatus sit || amatus esset
+- nós | we | nosotros || amemur || amaremur || amati simus || amati essemus
+- vós, vocês | you (several) | vosotros || amemini || amaremini || amati sitis || amati essetis
+- eles | they | ellos || amentur || amarentur || amati sint || amati essent
+? Qual destas formas é o perfeito do subjuntivo? | Which of these forms is the perfect subjunctive? | ¿Cuál de estas formas es el perfecto de subjuntivo? :: fecerim ;; fecero ;; feceram :: {fecero} é futuro perfeito e {feceram} é mais-que-perfeito do indicativo. A marca do subjuntivo aqui é {-erim}. | {fecero} is future perfect and {feceram} is pluperfect indicative. The mark of the subjunctive here is {-erim}. | {fecero} es futuro perfecto y {feceram} es pluscuamperfecto de indicativo. La marca del subjuntivo aquí es {-erim}.
+_ Escreva o imperfeito do subjuntivo de {mitto}, «eu»: ___ | Write the imperfect subjunctive of {mitto}, "I": ___ | Escribe el imperfecto de subjuntivo de {mitto}, «yo»: ___ :: mitterem :: Parta do infinitivo presente. | Start from the present infinitive. | Parte del infinitivo presente. :: O infinitivo é {mittere}, e «eu» acrescenta {-m}. | The infinitive is {mittere}, and "I" adds {-m}. | El infinitivo es {mittere}, y «yo» añade {-m}.
+? {venisset} é: | {venisset} is: | {venisset} es: :: mais-que-perfeito do subjuntivo | pluperfect subjunctive | pluscuamperfecto de subjuntivo ;; imperfeito do subjuntivo | imperfect subjunctive | imperfecto de subjuntivo ;; perfeito do subjuntivo | perfect subjunctive | perfecto de subjuntivo :: {-isse-} sobre a base do perfeito marca esse tempo. O imperfeito seria {veniret}. | {-isse-} on the perfect stem marks this tense. The imperfect would be {veniret}. | {-isse-} sobre la base del perfecto marca este tiempo. El imperfecto sería {veniret}.
+& Ligue a forma ao tempo do subjuntivo. | Match the form with the subjunctive tense. | Une la forma con el tiempo del subjuntivo. :: amem = presente | present | presente ;; amarem = imperfeito | imperfect | imperfecto ;; amaverim = perfeito | perfect | perfecto ;; amavissem = mais-que-perfeito | pluperfect | pluscuamperfecto :: Os dois primeiros partem do presente, e os dois últimos da base {amav-}. | The first two start from the present, and the last two from the stem {amav-}. | Los dos primeros parten del presente, y los dos últimos de la base {amav-}.
+
+# A pergunta dentro da frase | The question inside a sentence | La pregunta dentro de la frase
+~ nescio quid faciat; interrogavit quid hæc essent
+@ pron
+% JHN.15.15, LUK.15.26, JHN.12.35, JHN.14.5
+<pt
+«Quem é ele?» é uma pergunta direta. «Não sei quem ele é» guarda a mesma pergunta dentro de outra frase: é a pergunta indireta.
+
+## O modo
+
+No latim clássico, o verbo da pergunta indireta vai para o subjuntivo: {Quis est?} «quem é?», mas {nescio quis sit} «não sei quem é». Em português o verbo continua no indicativo.
+
+## As palavras que perguntam
+
+{quis} «quem», {quid} «o que», {ubi} «onde», {quo} «para onde», {unde} «de onde», {quando} «quando», {quomodo} «como», {quare} «por que». {num} e {an} podem ser «se»: {nescio an veniat} «não sei se vem».
+
+## A escolha do tempo
+
+Depende do verbo principal. Com presente ou futuro: {scio quid faciat} «sei o que faz», {scio quid fecerit} «sei o que fez». Com passado: {sciebam quid faceret} «sabia o que fazia», {sciebam quid fecisset} «sabia o que tinha feito».
+
+## A regra em uma linha
+
+Mesmo tempo: presente ou imperfeito. Antes: perfeito ou mais-que-perfeito.
+>
+<en
+"Who is he?" is a direct question. "I do not know who he is" keeps the same question inside another sentence: it is the indirect question.
+
+## The mood
+
+In classical Latin the verb of the indirect question goes in the subjunctive: {Quis est?} "who is it?", but {nescio quis sit} "I do not know who it is". English does not change the mood; it changes the word order.
+
+## The question words
+
+{quis} "who", {quid} "what", {ubi} "where", {quo} "where to", {unde} "where from", {quando} "when", {quomodo} "how", {quare} "why". {num} and {an} can be "whether": {nescio an veniat} "I do not know whether he is coming".
+
+## Choosing the tense
+
+It depends on the main verb. With present or future: {scio quid faciat} "I know what he is doing", {scio quid fecerit} "I know what he did". With a past: {sciebam quid faceret} "I knew what he was doing", {sciebam quid fecisset} "I knew what he had done".
+
+## The rule in one line
+
+Same time: present or imperfect. Earlier: perfect or pluperfect.
+>
+<es
+«¿Quién es él?» es una pregunta directa. «No sé quién es» guarda la misma pregunta dentro de otra frase: es la pregunta indirecta.
+
+## El modo
+
+En el latín clásico, el verbo de la pregunta indirecta va en subjuntivo: {Quis est?} «¿quién es?», pero {nescio quis sit} «no sé quién es». En español el verbo sigue en indicativo.
+
+## Las palabras que preguntan
+
+{quis} «quién», {quid} «qué», {ubi} «dónde», {quo} «adónde», {unde} «de dónde», {quando} «cuándo», {quomodo} «cómo», {quare} «por qué». {num} y {an} pueden ser «si»: {nescio an veniat} «no sé si viene».
+
+## La elección del tiempo
+
+Depende del verbo principal. Con presente o futuro: {scio quid faciat} «sé qué hace», {scio quid fecerit} «sé qué hizo». Con pasado: {sciebam quid faceret} «sabía qué hacía», {sciebam quid fecisset} «sabía qué había hecho».
+
+## La regla en una línea
+
+Mismo tiempo: presente o imperfecto. Antes: perfecto o pluscuamperfecto.
+>
+v nescio: não saber (inf. nescire) | not to know (inf. nescire) | no saber (inf. nescire)
+v interrogo: perguntar (inf. interrogare) | to ask (inf. interrogare) | preguntar (inf. interrogare)
+v quid=quis: o que | what | qué
+v quando: quando | when | cuándo
+v quomodo: como | how | cómo
+v an: se, ou | whether, or | si, o
+v qualis: de que tipo, qual | of what kind | de qué clase, cuál
+v ambulo: andar (inf. ambulare) | to walk (inf. ambulare) | andar (inf. ambulare)
+v amicus: amigo (m.) | friend (m.) | amigo (m.)
+r Pergunta indireta clássica: verbo no subjuntivo. | Classical indirect question: verb in the subjunctive. | Pregunta indirecta clásica: verbo en subjuntivo.
+r Principal no presente: {faciat}, {fecerit}. | Main verb present: {faciat}, {fecerit}. | Principal en presente: {faciat}, {fecerit}.
+r Principal no passado: {faceret}, {fecisset}. | Main verb past: {faceret}, {fecisset}. | Principal en pasado: {faceret}, {fecisset}.
+n A Vulgata alterna | The Vulgate alternates | La Vulgata alterna :: Em João 12:35 está {nescit quo vadat}, com subjuntivo. Em João 14:5 está {nescimus quo vadis}, com indicativo. Os dois usos aparecem na Bíblia latina, com o mesmo sentido. | John 12:35 has {nescit quo vadat}, with the subjunctive. John 14:5 has {nescimus quo vadis}, with the indicative. Both uses appear in the Latin Bible, with the same meaning. | En Juan 12:35 está {nescit quo vadat}, con subjuntivo. En Juan 14:5 está {nescimus quo vadis}, con indicativo. Los dos usos aparecen en la Biblia latina, con el mismo sentido.
+x servus nescit quid faciat dominus ejus [JHN.15.15] :: O servo não sabe o que faz o seu senhor. | The servant does not know what his master is doing. | El siervo no sabe qué hace su señor.
+x et interrogavit quid hæc essent [LUK.15.26] :: E perguntou o que era aquilo. | And he asked what these things were. | Y preguntó qué era aquello.
+x et qui ambulat in tenebris, nescit quo vadat [JHN.12.35] :: E quem anda nas trevas não sabe para onde vai. | And whoever walks in darkness does not know where he is going. | Y el que anda en tinieblas no sabe adónde va.
+x Domine, nescimus quo vadis [JHN.14.5] :: Senhor, não sabemos para onde vais. | Lord, we do not know where you are going. | Señor, no sabemos adónde vas.
+t A sequência dos tempos | The sequence of tenses | La secuencia de los tiempos
+h Verbo principal | Main verb | Verbo principal || Mesmo tempo | Same time | Mismo tiempo || Antes | Earlier | Antes
+- scio (presente) | scio (present) | scio (presente) || quid faciat || quid fecerit
+- sciam (futuro) | sciam (future) | sciam (futuro) || quid faciat || quid fecerit
+- sciebam (imperfeito) | sciebam (imperfect) | sciebam (imperfecto) || quid faceret || quid fecisset
+- interrogavi (perfeito) | interrogavi (perfect) | interrogavi (perfecto) || quid faceret || quid fecisset
+? Complete no modo clássico: {Interrogavit quid Petrus …} («perguntou o que Pedro fazia»). | Complete in the classical way: {Interrogavit quid Petrus …} ("he asked what Peter was doing"). | Completa al modo clásico: {Interrogavit quid Petrus …} («preguntó qué hacía Pedro»). :: faceret ;; faciat ;; fecerit :: O verbo principal está no passado e as ações são simultâneas, o que pede o imperfeito do subjuntivo. | The main verb is past and the actions are simultaneous, which calls for the imperfect subjunctive. | El verbo principal está en pasado y las acciones son simultáneas, lo que pide el imperfecto de subjuntivo.
+_ Complete no modo clássico: «Nescio quis ___» («não sei quem é»; use {sum}). | Fill in, the classical way: "Nescio quis ___" ("I do not know who he is"; use {sum}). | Completa al modo clásico: «Nescio quis ___» («no sé quién es»; usa {sum}). :: sit :: Subjuntivo presente, terceira pessoa. | Present subjunctive, third person. | Subjuntivo presente, tercera persona. :: {nescio} é presente e a pergunta fala do mesmo momento: subjuntivo presente. | {nescio} is present and the question speaks of the same moment: present subjunctive. | {nescio} es presente y la pregunta habla del mismo momento: subjuntivo presente.
+? {Scio quid feceris} é: | {Scio quid feceris} is: | {Scio quid feceris} es: :: sei o que fizeste | I know what you did | sé qué hiciste ;; sei o que fazes | I know what you are doing | sé qué haces ;; sabia o que fazias | I knew what you were doing | sabía qué hacías :: {feceris} é perfeito do subjuntivo: a ação veio antes de {scio}. | {feceris} is perfect subjunctive: the action came before {scio}. | {feceris} es perfecto de subjuntivo: la acción fue anterior a {scio}.
+& Ligue a palavra que pergunta ao sentido. | Match the question word with its meaning. | Une la palabra que pregunta con su sentido. :: quis = quem | who | quién ;; quando = quando | when | cuándo ;; quomodo = como | how | cómo ;; quare = por que | why | por qué :: As mesmas palavras servem à pergunta direta e à indireta. | The same words serve direct and indirect questions. | Las mismas palabras sirven a la pregunta directa y a la indirecta.
+
+# Como ler uma frase longa | How to read a long sentence | Cómo leer una frase larga
+~ cum, ut, quia, qui: achar o verbo principal | cum, ut, quia, qui: finding the main verb | cum, ut, quia, qui: hallar el verbo principal
+@ pron
+% LUK.15.20, JHN.3.16, MAT.7.7
+<pt
+Uma frase longa é feita de partes curtas. O trabalho é separá-las e achar a que se sustenta sozinha.
+
+## Três tipos
+
+A frase simples tem um verbo conjugado: {Dominus venit}. A coordenada junta duas iguais com {et}, {sed} ou outra ligação: {venit et vidit}. A subordinada depende de outra e começa com uma palavra de aviso: {cum}, {ut}, {quia}, {si}, {qui}.
+
+## O método
+
+Primeiro, marque os verbos conjugados. Depois, marque as palavras de aviso. O verbo que não depende de nenhuma delas é o principal.
+
+## Um exemplo
+
+Em {Cum autem adhuc longe esset, vidit illum pater ipsius}, há dois verbos. {esset} depende de {cum}. O principal é {vidit}, e o sujeito é {pater ipsius}: «quando ainda estava longe, seu pai o viu».
+
+## Palavras de dois usos
+
+{cum} com ablativo é «com», e com verbo é «quando». {quod} pode ser «que, o qual» ou «porque». {ut} pode ser «para que» ou «como». O que vem depois decide.
+>
+<en
+A long sentence is made of short parts. The work is to separate them and find the one that stands on its own.
+
+## Three types
+
+A simple sentence has one conjugated verb: {Dominus venit}. A coordinate one joins two equals with {et}, {sed} or another link: {venit et vidit}. A subordinate clause depends on another and begins with a warning word: {cum}, {ut}, {quia}, {si}, {qui}.
+
+## The method
+
+First, mark the conjugated verbs. Then mark the warning words. The verb that depends on none of them is the main one.
+
+## An example
+
+In {Cum autem adhuc longe esset, vidit illum pater ipsius}, there are two verbs. {esset} depends on {cum}. The main one is {vidit}, and its subject is {pater ipsius}: "when he was still far off, his father saw him".
+
+## Words with two uses
+
+{cum} with an ablative is "with", and with a verb is "when". {quod} can be "which, that" or "because". {ut} can be "so that" or "as". What follows decides.
+>
+<es
+Una frase larga está hecha de partes cortas. El trabajo es separarlas y hallar la que se sostiene sola.
+
+## Tres tipos
+
+La frase simple tiene un verbo conjugado: {Dominus venit}. La coordinada junta dos iguales con {et}, {sed} u otro enlace: {venit et vidit}. La subordinada depende de otra y empieza con una palabra de aviso: {cum}, {ut}, {quia}, {si}, {qui}.
+
+## El método
+
+Primero, marca los verbos conjugados. Después, marca las palabras de aviso. El verbo que no depende de ninguna de ellas es el principal.
+
+## Un ejemplo
+
+En {Cum autem adhuc longe esset, vidit illum pater ipsius}, hay dos verbos. {esset} depende de {cum}. El principal es {vidit}, y su sujeto es {pater ipsius}: «cuando todavía estaba lejos, su padre lo vio».
+
+## Palabras de dos usos
+
+{cum} con ablativo es «con», y con verbo es «cuando». {quod} puede ser «que, el cual» o «porque». {ut} puede ser «para que» o «como». Lo que sigue decide.
+>
+v longe: longe | far off | lejos
+v dum: enquanto | while | mientras
+v postquam: depois que | after | después de que
+v antequam: antes que | before | antes de que
+v etsi: ainda que | even if, although | aunque
+v pereo: perecer, perder-se (inf. perire) | to perish, to be lost (inf. perire) | perecer, perderse (inf. perire)
+v peto: pedir (inf. petere) | to ask for (inf. petere) | pedir (inf. petere)
+v unigenitus: único, unigênito | only, only-begotten | único, unigénito
+v æternus: eterno | eternal | eterno
+r Ache primeiro os verbos conjugados. | First find the conjugated verbs. | Busca primero los verbos conjugados.
+r O verbo principal não depende de {cum}, {ut}, {quia}, {si} nem {qui}. | The main verb does not depend on {cum}, {ut}, {quia}, {si} or {qui}. | El verbo principal no depende de {cum}, {ut}, {quia}, {si} ni {qui}.
+r Infinitivo e particípio não contam como verbo principal. | Infinitives and participles do not count as the main verb. | El infinitivo y el participio no cuentan como verbo principal.
+n Uma frase dentro da outra | One clause inside another | Una frase dentro de otra :: Em {omnis qui credit in eum, non pereat}, a frase {qui credit in eum} fica no meio. Pule-a e leia o resto: {omnis non pereat}. Depois volte a ela. | In {omnis qui credit in eum, non pereat}, the clause {qui credit in eum} sits in the middle. Skip it and read the rest: {omnis non pereat}. Then go back to it. | En {omnis qui credit in eum, non pereat}, la frase {qui credit in eum} queda en medio. Sáltala y lee el resto: {omnis non pereat}. Después vuelve a ella.
+x Petite, et dabitur vobis [MAT.7.7] :: Pedi, e vos será dado. | Ask, and it will be given to you. | Pedid, y se os dará.
+x Cum autem adhuc longe esset, vidit illum pater ipsius [LUK.15.20] :: Quando ele ainda estava longe, seu pai o viu. | While he was still far off, his father saw him. | Cuando todavía estaba lejos, su padre lo vio.
+x ut omnis qui credit in eum, non pereat, sed habeat vitam æternam [JHN.3.16] :: Para que todo o que crê nele não pereça, mas tenha a vida eterna. | So that everyone who believes in him may not perish but have eternal life. | Para que todo el que cree en él no perezca, sino que tenga vida eterna.
+t Palavras que abrem uma subordinada | Words that open a subordinate clause | Palabras que abren una subordinada
+h Palavra | Word | Palabra || Sentido | Meaning | Sentido || Exemplo | Example | Ejemplo
+- cum || quando, já que | when, since | cuando, ya que || cum esset
+- ut || para que | so that | para que || ut habeat
+- quia || porque, que | because, that | porque, que || quia venit
+- si || se | if | si || si credis
+- dum || enquanto | while | mientras || dum loquitur
+- postquam || depois que | after | después de que || postquam venit
+- qui || que, quem | who, which | que, quien || qui credit
+? Em {Cum Petrus venisset, Maria surrexit}, qual é o verbo principal? | In {Cum Petrus venisset, Maria surrexit}, which is the main verb? | En {Cum Petrus venisset, Maria surrexit}, ¿cuál es el verbo principal? :: surrexit ;; venisset ;; os dois | both | los dos :: {venisset} depende de {cum}. {surrexit} se sustenta sozinho: «Maria se levantou». | {venisset} depends on {cum}. {surrexit} stands on its own: "Mary got up". | {venisset} depende de {cum}. {surrexit} se sostiene solo: «María se levantó».
+_ Complete com a palavra de aviso: «Venio ___ te videam» («venho para te ver»). | Fill in the warning word: "Venio ___ te videam" ("I come to see you"). | Completa con la palabra de aviso: «Venio ___ te videam» («vengo para verte»). :: ut :: Mostra finalidade e vem com subjuntivo. | It shows purpose and comes with the subjunctive. | Muestra finalidad y va con subjuntivo. :: {ut} com o subjuntivo {videam} diz para que se vem. | {ut} with the subjunctive {videam} says why one comes. | {ut} con el subjuntivo {videam} dice para qué se viene.
+? Em {cum Petro venit}, {cum} é: | In {cum Petro venit}, {cum} is: | En {cum Petro venit}, {cum} es: :: com | with | con ;; quando | when | cuando ;; já que | since | ya que :: Depois dele vem um ablativo, {Petro}. É a preposição. | An ablative follows it, {Petro}. It is the preposition. | Detrás viene un ablativo, {Petro}. Es la preposición.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: dum = enquanto | while | mientras ;; postquam = depois que | after | después de que ;; antequam = antes que | before | antes de que ;; etsi = ainda que | even if | aunque :: As três primeiras falam de tempo, e {etsi} fala de algo que não impede o resto. | The first three speak of time, and {etsi} of something that does not prevent the rest. | Las tres primeras hablan de tiempo, y {etsi} de algo que no impide lo demás.
+
+# Leitura: Romanos 8 | Reading: Romans 8 | Lectura: Romanos 8
+~ si Deus pro nobis, quis contra nos?
+@ leit
+% ROM.8.1-2, ROM.8.28, ROM.8.31, ROM.8.35, ROM.8.37-39
+<pt
+Este capítulo reúne quase tudo o que você estudou. Lemos alguns versículos.
+
+## Versículos 1 e 2
+
+{Nihil … damnationis est iis}: {nihil} com genitivo é «nada de». {iis} é dativo, «para os». {Lex} «lei» é feminino e sujeito de {liberavit}. {a lege} é o mesmo nome no ablativo, e {peccati et mortis} são genitivos.
+
+## Versículo 28
+
+{diligentibus Deum} é particípio presente no dativo plural, com objeto próprio: «aos que amam a Deus». {cooperantur} é depoente: todas as coisas «cooperam».
+
+## Versículo 31
+
+{Quid ergo dicemus}: {dicemus} é futuro. Na condição que segue não há verbo; subentende-se {est}.
+
+## Versículo 35
+
+{Quis nos separabit}: futuro em {-bit}. {a caritate} é ablativo de separação.
+
+## Versículos 37 a 39
+
+{superamus} «vencemos» é presente, e {dilexit} «amou» é perfeito. Em {Certus sum enim quia}, {quia} é «que». Depois de tantos {neque}, o verbo {poterit} «poderá» fica no singular, e completa-se com {separare}.
+>
+<en
+This chapter gathers nearly everything you have studied. We read a few verses.
+
+## Verses 1 and 2
+
+{Nihil … damnationis est iis}: {nihil} with a genitive is "nothing of, no". {iis} is dative, "for those". {Lex} "law" is feminine and the subject of {liberavit}. {a lege} is the same noun in the ablative, and {peccati et mortis} are genitives.
+
+## Verse 28
+
+{diligentibus Deum} is a present participle in the dative plural, with its own object: "for those who love God". {cooperantur} is deponent: all things "work together".
+
+## Verse 31
+
+{Quid ergo dicemus}: {dicemus} is future. The condition that follows has no verb; {est} is understood.
+
+## Verse 35
+
+{Quis nos separabit}: future in {-bit}. {a caritate} is an ablative of separation.
+
+## Verses 37 to 39
+
+{superamus} "we overcome" is present, and {dilexit} "loved" is perfect. In {Certus sum enim quia}, {quia} is "that". After so many {neque}, the verb {poterit} "will be able" is singular, and {separare} completes it.
+>
+<es
+Este capítulo reúne casi todo lo que has estudiado. Leemos algunos versículos.
+
+## Versículos 1 y 2
+
+{Nihil … damnationis est iis}: {nihil} con genitivo es «nada de». {iis} es dativo, «para los». {Lex} «ley» es femenino y sujeto de {liberavit}. {a lege} es el mismo nombre en ablativo, y {peccati et mortis} son genitivos.
+
+## Versículo 28
+
+{diligentibus Deum} es participio presente en dativo plural, con objeto propio: «a los que aman a Dios». {cooperantur} es deponente: todas las cosas «cooperan».
+
+## Versículo 31
+
+{Quid ergo dicemus}: {dicemus} es futuro. En la condición que sigue no hay verbo; se sobrentiende {est}.
+
+## Versículo 35
+
+{Quis nos separabit}: futuro en {-bit}. {a caritate} es ablativo de separación.
+
+## Versículos 37 a 39
+
+{superamus} «vencemos» es presente, y {dilexit} «amó» es perfecto. En {Certus sum enim quia}, {quia} es «que». Después de tantos {neque}, el verbo {poterit} «podrá» queda en singular, y se completa con {separare}.
+>
+v lex: lei (f., gen. legis) | law (f., gen. legis) | ley (f., gen. legis)
+v mors: morte (f., gen. mortis) | death (f., gen. mortis) | muerte (f., gen. mortis)
+v damnatio: condenação (f., gen. damnationis) | condemnation (f., gen. damnationis) | condenación (f., gen. damnationis)
+v cooperor: cooperar | to work together | cooperar
+v separo: separar (inf. separare) | to separate (inf. separare) | separar (inf. separare)
+v tribulatio: tribulação (f., gen. tribulationis) | trouble, distress (f., gen. tribulationis) | tribulación (f., gen. tribulationis)
+v supero: vencer (inf. superare) | to overcome (inf. superare) | vencer (inf. superare)
+v certus: certo, seguro | certain, sure | cierto, seguro
+v propter: por causa de (+ acusativo) | because of (+ accusative) | por causa de (+ acusativo)
+v creatura: criatura, criação (f.) | creature, creation (f.) | criatura, creación (f.)
+r {nihil} + genitivo: «nada de». | {nihil} + genitive: "no, nothing of". | {nihil} + genitivo: «nada de».
+r O particípio pode ter objeto próprio: {diligentibus Deum}. | A participle can have its own object: {diligentibus Deum}. | El participio puede tener objeto propio: {diligentibus Deum}.
+r Separar, livrar + {a}, {ab} + ablativo. | Separate, free + {a}, {ab} + ablative. | Separar, librar + {a}, {ab} + ablativo.
+n An em lista de perguntas | An in a list of questions | An en una lista de preguntas :: No versículo 35, cada {an} abre uma nova possibilidade: {tribulatio? an angustia? an fames?} «a tribulação? ou a angústia? ou a fome?». | In verse 35, each {an} opens a new possibility: {tribulatio? an angustia? an fames?} "trouble? or anguish? or hunger?". | En el versículo 35, cada {an} abre una nueva posibilidad: {tribulatio? an angustia? an fames?} «¿la tribulación? ¿o la angustia? ¿o el hambre?».
+x Lex enim spiritus vitæ in Christo Jesu liberavit me a lege peccati et mortis. [ROM.8.2] :: Pois a lei do espírito da vida em Cristo Jesus me livrou da lei do pecado e da morte. | For the law of the spirit of life in Christ Jesus has freed me from the law of sin and death. | Porque la ley del espíritu de vida en Cristo Jesús me libró de la ley del pecado y de la muerte.
+x diligentibus Deum omnia cooperantur in bonum [ROM.8.28] :: Para os que amam a Deus, todas as coisas cooperam para o bem. | For those who love God, all things work together for good. | A los que aman a Dios, todas las cosas cooperan para el bien.
+x Quis ergo nos separabit a caritate Christi? [ROM.8.35] :: Quem, pois, nos separará do amor de Cristo? | Who then will separate us from the love of Christ? | ¿Quién, pues, nos separará del amor de Cristo?
+x Sed in his omnibus superamus propter eum qui dilexit nos. [ROM.8.37] :: Mas em todas estas coisas vencemos por causa daquele que nos amou. | But in all these things we overcome because of him who loved us. | Pero en todas estas cosas vencemos por causa de aquel que nos amó.
+t Verbos de Romanos 8 | Verbs of Romans 8 | Verbos de Romanos 8
+h Verbo | Verb | Verbo || Análise | Analysis | Análisis || Sentido | Meaning | Sentido
+- liberavit || perfeito | perfect | perfecto || livrou | freed | libró
+- cooperantur || presente, depoente | present, deponent | presente, deponente || cooperam | work together | cooperan
+- dicemus || futuro | future | futuro || diremos | we will say | diremos
+- separabit || futuro | future | futuro || separará | will separate | separará
+- superamus || presente | present | presente || vencemos | we overcome | vencemos
+- dilexit || perfeito | perfect | perfecto || amou | loved | amó
+- poterit || futuro | future | futuro || poderá | will be able | podrá
+? Em {diligentibus Deum}, por que {Deum} está no acusativo? | In {diligentibus Deum}, why is {Deum} accusative? | En {diligentibus Deum}, ¿por qué {Deum} está en acusativo? :: é o objeto do particípio | it is the object of the participle | es el objeto del participio ;; é o sujeito da frase | it is the subject of the sentence | es el sujeto de la frase ;; concorda com {diligentibus} | it agrees with {diligentibus} | concuerda con {diligentibus} :: O particípio continua a ser verbo e pode ter objeto direto. {diligentibus} é dativo plural. | The participle is still a verb and can have a direct object. {diligentibus} is dative plural. | El participio sigue siendo verbo y puede tener objeto directo. {diligentibus} es dativo plural.
+_ Complete: «liberavit me a ___ peccati» («livrou-me da lei do pecado»; use {lex}). | Fill in: "liberavit me a ___ peccati" ("he freed me from the law of sin"; use {lex}). | Completa: «liberavit me a ___ peccati» («me libró de la ley del pecado»; usa {lex}). :: lege :: Terceira declinação, singular, no caso que {a} pede. | Third declension, singular, in the case {a} takes. | Tercera declinación, singular, en el caso que pide {a}. :: {a} pede ablativo; a base de {lex, legis} é {leg-}. | {a} takes the ablative; the stem of {lex, legis} is {leg-}. | {a} pide ablativo; la base de {lex, legis} es {leg-}.
+? {separabit} é: | {separabit} is: | {separabit} es: :: separará | will separate | separará ;; separava | was separating | separaba ;; separou | separated | separó :: {-bit} é futuro da primeira conjugação. O imperfeito é {separabat} e o perfeito {separavit}. | {-bit} is the future of the first conjugation. The imperfect is {separabat} and the perfect {separavit}. | {-bit} es futuro de la primera conjugación. El imperfecto es {separabat} y el perfecto {separavit}.
+& Ligue o texto ao sentido. | Match the text with its meaning. | Une el texto con su sentido. :: pro nobis = por nós | for us | por nosotros ;; contra nos = contra nós | against us | contra nosotros ;; propter eum = por causa dele | because of him | por causa de él ;; a caritate = do amor | from the love | del amor :: {pro} e {a} pedem ablativo; {contra} e {propter} pedem acusativo. | {pro} and {a} take the ablative; {contra} and {propter} take the accusative. | {pro} y {a} piden ablativo; {contra} y {propter} piden acusativo.

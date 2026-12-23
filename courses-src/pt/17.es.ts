@@ -2,180 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 17,
+  title: T('Los otros pronombres'),
+  subtitle: T('meu, teu, seu; este, aquele; alguém; cujo'),
   section: T('Los pronombres'),
-  title: T('Pronombres: el sistema entero'),
-  subtitle: T('meu, teu, seu, este, aquele, algum, y la diferencia de los dos sistemas'),
-  body: C(`## Los pronombres personales y la partícula que llegó a pronombre
+  bibleRef: ['JHN.1.6', 'JHN.14.1', 'LUK.15.24', 'JHN.1.12'],
+  body: C(`Hay pronombres que dicen de quién es, cuál es y quién es, sin repetir el nombre.
 
-Los pronombres personales se dividen en tónicos y átonos. Los tónicos son {eu}, {tu}, {ele/ela}, {nós}, {vós}, {eles/elas}, y existen solos, con sentido pleno. Los átonos son {me}, {te}, {o/a}, {se}, {nos}, {vos}, {lhe/lhes}, y no existen solos: solo entran pegados al verbo.
+## Los posesivos
 
-La cliticización es lo que produjo esa división. En portugués antiguo, {dar-vo-lo} quería decir «dar a usted el libro»: el pronombre era una pieza autónoma y el verbo venía al final. El latín había hecho lo mismo con {mihi} y {tibi}. El proceso es viejo, y las reformas ortográficas del siglo XX no lo inventaron: lo que había sido pronombre pasó a ser partícula en el portugués estándar, y en Portugal y en Brasil el pronombre solo dejó de existir.
+{meu} «mi, mío», {teu} «tu, tuyo», {seu} «su, suyo», {nosso}, {vosso} «vuestro», {seu}. Concuerdan con la cosa poseída, también en género: {meu pai} «mi padre», {minha casa} «mi casa», {vossos filhos} «vuestros hijos». En Brasil el artículo delante es libre, cosa que el español no hace: {minha casa} o {a minha casa}. Portugal suele ponerlo.
 
-## Los posesivos y la pelea entre teu e seu
+## seu o dele
 
-El posesivo va antes del sustantivo y concuerda con el dueño, no con la cosa: {meu livro}, {minha casa}, {meus livros}, {minhas casas}. Después del sustantivo solo entran {dele}, {dela}, {deles}, {delas}, y en esa posición el posesivo ya es pronombre: {o livro dele}.
+{seu} puede ser «de él», «de ella», «de ellos» o «de usted». Para aclarar se usa {dele}, {dela}, {deles}, {delas} después del nombre: {a casa dela} «la casa de ella».
 
-{Teu} y {seu} siguen siendo pronombres completos, y por eso tienen dos formas: {o teu} y {a tua}, {o meu} y {a minha}. {Seu} es el más ambiguo: en {o seu pai} puede ser el padre del hablante o el del oyente. Con {tu}, el {seu} tiende a ser del hablante; con {você}, del oyente, y la ambigüedad la resuelve el contexto, no la forma.
+## este, esse, aquele
 
-## Los demostrativos: un sistema de tres distancias
+En la norma, {este} señala lo cercano a quien habla, {esse} lo cercano a quien escucha, {aquele} lo lejano a los dos. {isto}, {isso}, {aquilo} «esto, eso, aquello» no llevan nombre al lado. Se unen a {de} y {em}: {deste} «de este», {nesse} «en ese». Con {a} solo se unen {aquele}, {aquela} y {aquilo}: {àquele} «a aquel».
 
-El portugués tiene demostrativos para tres posiciones, y eso es lo que lo distingue del español. {Este} es lo que está cerca del hablante, {esse} es lo que está lejos del hablante, y {aquele} es lo que está lejos del oyente. El español resuelve con dos, {este} y {ese}, y tiene que recurir a {aquel} para lo que está lejos del oyente.
+## Los indefinidos
 
-La misma lógica vale para los pronombres demostrativos: {isto}, {isso}, {aquilo}. Y vale para el tiempo: {nesta semana} es la semana del hablante, {nessa semana} la del oyente, {naquela semana} la de un tercero.
+{alguém} «alguien» y {ninguém} «nadie» son para personas; {algo} y {nada}, para cosas. {cada} no cambia. {tudo} «todo» va solo: {tudo sofre} «todo lo sufre»; {todo} acompaña a un nombre.
 
-## Indefinidos y relativos
+## Los relativos
 
-Los indefinidos dan cantidad o cualidad sin identificar: {algum}, {nenhum}, {todo}, {cada}, {qual}, {outro}, {tudo}. {Algum} queda negado por {nenhum}, que es el {algum} negado por completo, y {todo} va antes del sustantivo o después, con efecto distinto: {todo homem} dice que todos los hombres tienen la propiedad; {o homem todo} dice que el hombre entero la tiene.
-
-Los relativos abren la subordinada y valen por un nombre anterior: {que}, {qual}, {cujo}, {quem}, {onde}, {quando}, {como}. {Que} es el más común y vale por persona y por cosa; {quem} solo por persona; {cujo} liga un nombre a un poseedor, y por eso concuerda con el dueño ({cujo pai}, {cujo nome}).
-
-## Criterio de lectura
-
-En Jn 3.16, {que todo aquele que crê nele não pereça}: {todo aquele que} es un indefinido ({todo}) más un relativo ({que}) más un demostrativo ({aquele}) funcionando como sustantivo. Tres clases de pronombre en una sola palabra, y la frase entera se sostiene sobre esa pila.
-
-Con cualquier pronombre, pregúntate: ¿es tónico o átono? ¿Es posesivo, demostrativo, indefinido o relativo? Y si es demostrativo, ¿a qué distancia está? Con las tres respuestas el pronombre queda cerrado, y el texto deja de tener pronombres que explicar.`),
+{que} es el más usado. {quem}, con preposición, es para personas: {de quem eu dizia} «de quien yo decía». {cujo} es «cuyo», y concuerda con lo que sigue: {cujo nome}, {cuja filha} «cuya hija».`),
   vocab: [
-    V('eu', 'eu', 'yo'),
-    V('tu', 'tu', 'tú'),
-    V('ele', 'ele', 'él/ella'),
-    V('nós', 'nós', 'nosotros'),
-    V('eles', 'eles', 'ellos/ellas'),
-    V('meu', 'meu', 'mi'),
-    V('teu', 'teu', 'tu'),
-    V('seu', 'seu', 'su'),
-    V('dele', 'dele', 'suyo/de ella'),
-    V('este', 'este', 'este (cerca del hablante)'),
-    V('esse', 'esse', 'ese (lejos del hablante)'),
-    V('aquele', 'aquele', 'aquél (lejos del oyente)'),
-    V('isto', 'isto', 'esto'),
-    V('aquilo', 'aquilo', 'aquello'),
-    V('algum', 'algum', 'algún'),
-    V('todo', 'todo', 'todo'),
+    V('meu', 'meu', 'mi, mío'),
+    V('vosso', 'vosso', 'vuestro'),
+    V('seu', 'seu', 'su, suyo'),
+    V('este', 'este', 'este'),
+    V('aquele', 'aquele', 'aquel'),
+    V('alguém', 'alguém', 'alguien'),
+    V('tudo', 'tudo', 'todo'),
     V('cada', 'cada', 'cada'),
+    V('cujo', 'cujo', 'cuyo'),
+    V('varão', 'varão', 'varón'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T('Los pronombres tónicos existen solos: {eu}, {tu}, {ele}, {nós}, {vós}, {eles}.'),
-    },
-    {
-      n: '§2',
-      text: T('Los átonos existen solo pegados al verbo: {me}, {te}, {o}, {se}, {nos}, {lhe}.'),
-    },
-    {
-      n: '§3',
-      text: T(
-        'El posesivo concuerda con el dueño, no con la cosa: {meu}, {minha}, {meus}, {minhas}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'El demostrativo tiene tres posiciones: {este} cerca, {esse} lejos, {aquele} lejos del oyente.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'Los relativos abren la subordinada y valen por un nombre: {que}, {quem}, {cujo}, {onde}, {quando}.',
-      ),
-    },
+    { n: '1', text: T('El posesivo concuerda con la cosa poseída, no con el dueño.') },
+    { n: '2', text: T('{este} cerca de mí, {esse} cerca de ti, {aquele} lejos de nosotros.') },
+    { n: '3', text: T('Tras {cujo} va el nombre, sin artículo.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'El portugués bíblico, con {vos} y {meu}, es la norma y no el arcaísmo. Las reformas ortográficas del siglo XX cambiaron la gramática, no la Biblia: un texto de 1611 sigue siendo legible.',
-      ),
-    },
-    {
-      label: T('Lo que resuelve el griego'),
-      text: T(
-        'El griego tiene tres demostrativos, y cada uno fija la distancia respecto del hablante. El portugués da una palabra a cada uno, así que la traducción conserva la información y a veces pierde la distancia.',
-      ),
-    },
+    { label: T('En el habla'), text: T('En Brasil la conversación mezcla {este} y {esse}, y {cujo} casi no se oye. Para leer la Biblia, la distinción y {cujo} siguen siendo útiles.') },
   ],
   examples: [
-    {
-      text: 'Ele deu-me o livro.',
-      gloss: T('Pronombre tónico {Ele} y átono {me} en la misma frase.'),
-    },
-    { text: 'O teu nome.', gloss: T('Posesivo con artículo definido: {teu} más {nome}.') },
-    {
-      text: 'A tua casa é minha.',
-      gloss: T('{teu} se completa en dos formas: {o teu} y {a tua}.'),
-    },
-    { text: 'Isto é o que pedi.', gloss: T('Demostrativo de primera persona: {isto}.') },
-    { text: 'Aquilo disse o profeta.', gloss: T('Demostrativo de tercera persona: {aquilo}.') },
-    { text: 'Nenhuma árvore deu fruto.', gloss: T('Indefinido negado: {nenhum}.') },
-    {
-      text: 'Cada homem trae sua cruz.',
-      gloss: T('{cada} distribuye, y no totaliza como {todo}.'),
-    },
-    { text: 'O rei cujo nome é eterno.', gloss: T('{cujo} liga el relativo al posesivo.') },
+    { text: 'Houve um homem enviado de Deus, cujo nome era João.', gloss: T('Hubo un hombre enviado de Dios, cuyo nombre era Juan.') },
+    { text: 'Não se turbe o vosso coração', gloss: T('No se turbe vuestro corazón.') },
+    { text: 'este meu filho estava morto e reviveu', gloss: T('Este hijo mío estaba muerto y revivió.') },
+    { text: 'tudo sofre, tudo crê, tudo espera, tudo suporta', gloss: T('Todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.') },
   ],
   tables: [
-    {
-      caption: T('Pronombres personales'),
-      head: ['Pessoa', 'Tônico', 'Átono'],
-      rows: [
-        ['eu', 'eu', 'me'],
-        ['tu', 'tu', 'te'],
-        ['ele/ela', 'ele/ela', 'o/a, lhe'],
-        ['nós', 'nós', 'nos'],
-        ['vós', 'vós', 'vos'],
-        ['eles/elas', 'eles/elas', 'os/as, lhes'],
-      ],
-    },
-    {
-      caption: T('Demostrativos: tres posiciones'),
-      head: ['Posição', 'Adjetivo', 'Pronome'],
-      rows: [
-        ['perto de quem fala', 'este', 'isto'],
-        ['longe de quem fala', 'esse', 'isso'],
-        ['longe de quem ouve', 'aquele', 'aquilo'],
-      ],
-    },
-    {
-      caption: T('Relativos'),
-      head: ['Pronome', 'Vale por', 'Exemplo'],
-      rows: [
-        ['{que}', 'pessoa ou coisa', 'o livro que li'],
-        ['{quem}', 'pessoa', 'aquele que viu'],
-        ['{cujo}', 'posse', 'cujo pai'],
-        ['{onde}, {quando}, {como}', 'lugar, tempo, modo', 'onde mora'],
-      ],
-    },
+    { caption: T('Los posesivos'), head: [T('Dueño'), T('Masculino'), T('Femenino'), 'Plural'], rows: [['eu', 'meu', 'minha', 'meus, minhas'], ['tu', 'teu', 'tua', 'teus, tuas'], ['ele, ela, você', 'seu', 'sua', 'seus, suas'], ['nós', 'nosso', 'nossa', 'nossos, nossas'], ['vós', 'vosso', 'vossa', 'vossos, vossas'], ['eles, elas, vocês', 'seu', 'sua', 'seus, suas']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué pronombre es el demostrativo de lo que está lejos del oyente?'),
-    options: [T('aquele'), T('este'), T('esse'), T('esse mesmo')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('João habla del libro de Maria. ¿Qué frase no deja duda?'), options: [T('João leu o seu livro.'), T('João leu o livro dele.'), T('João leu o livro dela.')], answer: 2, explanation: T('{dela} solo puede ser de una mujer. {seu} podría ser del propio João o de {você}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('El posesivo concuerda con ______, no con la cosa.'),
-      answer: 'o dono',
-      hint: T('{meu} y {minha} cambian con el dueño.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «o livro que li», {que} es:'),
-      options: [T('relativo'), T('demostrativo'), T('indefinido'), T('posesivo')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el pronombre con su valor.'),
-      pairs: [
-        { a: T('este'), b: T('perto de quem fala') },
-        { a: T('esse'), b: T('longe de quem fala') },
-        { a: T('aquele'), b: T('longe de quem ouve') },
-        { a: T('cada'), b: T('distribui') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Completa: «uma mulher ___ filha era doente» (posesión: «una mujer cuya hija estaba enferma»).'), answer: 'cuja', hint: T('Haz que concuerde con {filha}.'), explanation: T('{cujo} concuerda con lo poseído, y {filha} es femenino.') },
+    { kind: 'choose', prompt: T('¿Qué frase usa bien {tudo} o {todo}?'), options: [T('Deus fez tudo homem.'), T('Deus fez tudos os homens.'), T('Deus fez tudo.')], answer: 2, explanation: T('{tudo} va solo y no cambia. Con nombre se usa {todo}: {todo homem}, {todos os homens}.') },
+    { kind: 'match', prompt: T('Une la forma con sus partes.'), pairs: [{ a: 'deste', b: 'de + este' }, { a: 'naquele', b: 'em + aquele' }, { a: 'àquele', b: 'a + aquele' }, { a: 'nisso', b: 'em + isso' }], answer: [0, 1, 2, 3], explanation: T('El demostrativo se une a la preposición, como el artículo.') },
   ],
 };

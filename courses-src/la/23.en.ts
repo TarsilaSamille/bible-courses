@@ -2,189 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 23,
-  title: T('Reading: the Hail Mary and the Magnificat'),
-  subtitle: T('{Ave Maria, grātiā plēna} — two Latin prayers to read and dissect'),
-  section: T('Reading'),
-  body: C(`## The texts
+  title: T('Reading: Ave Maria and Magnificat'),
+  subtitle: T('Ave gratia plena; Magnificat anima mea'),
+  section: T('Readings from the Vulgate'),
+  bibleRef: ['LUK.1.28', 'LUK.1.42', 'LUK.1.46-49'],
+  body: C(`Both passages are in Luke 1. The first part of the prayer Ave Maria joins the greeting of the angel (1:28) and that of Elizabeth (1:42).
 
-> **Ave Maria, grātiā plēna, Dominus tecum. Benedicta tu in mūlieribus.**
+## The greeting of the angel
 
-> **Magnificat anima mea Dominum. Et exsultāvit spīritus meus in Deō salūtārī meō.**
+{Ave} is "hail". {gratia plena}: {plena} "full" is feminine, because Mary is addressed, and {gratia} is ablative, "of grace". In {Dominus tecum} the verb is missing: "the Lord is with you". {benedicta tu} "blessed are you" does without the verb too.
 
-The first is the opening of Luke 1:28; the second is the song of Luke 1:46-55. Neither began as a prayer: both are narrative sentences that tradition turned into a devotion. That makes them excellent reading material, because the syntax is ordinary biblical narrative, not liturgical formula.
+## The greeting of Elizabeth
 
-## Ave Maria, grātiā plēna
+{fructus ventris tui}: {fructus} is a fourth-declension nominative, and {ventris} is the genitive of {venter} "womb".
 
-| Form | Analysis | Value |
-|---|---|---|
-| {ave} | interjection, from {āvē} | hail |
-| {grātiā plēna} | ablative of quality, no preposition | «full of grace» |
-| {Dominus} | nominative, subject of an implied {adest} | «the Lord» |
-| {tecum} | pronoun + {cum} | «with you» |
-| {benedicta} | perfect participle, feminine ablative | «blessed» |
-| {in mūlieribus} | {in} + ablative | «among women» |
+## The song of Mary
 
-Two constructions deserve attention. **The prepositionless ablative**: {grātiā plēna} states the quality of the person described, exactly like {virō doctus} «a learned man». And {tecum} is {cum tecum}: the preposition follows the pronoun, as in {mecum}, {secum}, {nobiscum}, {vobiscum} — a rule for pronouns only, never for nouns ({cum rēgē} «with the king»).
+{Magnificat} "magnifies" is present, and the subject is {anima mea}. {Dominum} is the direct object. Then come perfects: {exsultavit} "rejoiced", {respexit} "looked upon", {fecit} "did". {ancillæ suæ} is genitive, "of his servant".
 
-## Magnificat anima mea Dominum
+## The future
 
-{Magnificat} is the third person perfect of {magnificō}: «the soul magnifies». {anima} is the subject, {mea} the possessive, {Dominum} the accusative object. That is all: the sentence has subject, verb and object in the simplest possible Latin order.
-
-The next verse changes the picture: {Et exsultāvit spīritus meus in Deō salūtārī meō}. {Exsultāvit} is the same perfect form but **intransitive**, with {in} + ablative ({in Deō} «in God»). The verb takes a different case because it means something different: transitives govern the accusative, intransitives the ablative, the dative, or whatever preposition the dictionary lists.
-
-## Comparative reading
-
-Compare Mary’s sentence in Luke 1:28 with the angel’s in Luke 1:19: {Erat mihi — et nunc erit}. The construction is identical, so memorising the Magnificat fixes a pattern you meet all through the Vulgate.
-
-## What to take away
-
-You read four words with four different grammars: {grātiā} (ablative of quality), {tecum} (postposed {cum}), {Dominum} (accusative) and {in Deō} (ablative of direction). Once you see the function, the translation follows.`),
+{beatam me dicent omnes generationes}: {dicent} is future, "will say". {beatam} agrees with {me}, and both are accusative: "will call me blessed".`),
   vocab: [
-    V('ave', 'ave', 'hail! (interjection)'),
-    V('grātiā', 'gratia', 'grace (abl. of quality)'),
-    V('plēna', 'plenus', 'full (abl. f. sg.)'),
-    V('tecum', 'cum', 'with you ({cum} + pronoun)'),
-    V('benedicta', 'benedico', 'blessed (perf. part. abl. f.)'),
-    V('mūlieribus', 'mulier', 'women (dat./abl. pl.)'),
-    V('magnificāt', 'magnifico', 'magnifies (3rd sg. perf.)'),
-    V('anima', 'anima', 'soul (nom. sg.)'),
-    V('dominum', 'dominus', 'the Lord (acc. sg.)'),
-    V('exsultāvit', 'exsulto', 'rejoiced (3rd sg. perf., intr.)'),
-    V('spīritus', 'spiritus', 'spirit (nom. sg.)'),
-    V('salūtāri', 'salutaris', 'saving (abl. sg.)'),
-    V('humilitātem', 'humilitas', 'humility (acc. sg.)'),
-    V('ancillae', 'ancilla', 'handmaid (gen. sg.)'),
-    V('recordātor', 'recordator', 'remembering (gen. sg.)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {grātiā plēna}, what is the function of the ablative?'),
-    options: [
-      T('Ablative of quality, without a preposition'),
-      T('Ablative of means, with {ā}'),
-      T('Ablative of agent, with {ā} or {ab}'),
-      T('Ablative of place, with {in}'),
-    ],
-    answer: 0,
-    hint: T('Rule §1: quality is expressed without a preposition.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete with {cum}: ___ vobiscum = «with you»'),
-      answer: 'nobiscum',
-      hint: T('{nos} + {bis} + {cum}.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {exsultāvit spīritus meus in Deō}, why is {in Deō} ablative?'),
-      options: [
-        T('Because {exsultāvit} is intransitive: there is no direct object'),
-        T('Because {in} always governs the accusative'),
-        T('Because {spīritus} is feminine'),
-        T('Because {Deus} is a dative of purpose'),
-      ],
-      answer: 0,
-      hint: T('Rule §2: the case follows the function, not the noun.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('What is the accusative of {Dominus} in the Magnificat?'),
-      answer: 'Dominum',
-      hint: T('It is the direct object of {magnificat}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the form to its function'),
-      pairs: [
-        { a: T('grātiā plēna'), b: T('ablative of quality') },
-        { a: T('tecum'), b: T('{cum} postposed to the pronoun') },
-        { a: T('Dominum'), b: T('accusative object') },
-        { a: T('in mūlieribus'), b: T('{in} + ablative of place') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('ave', 'ave', 'hail'),
+    V('plenus', 'plenus', 'full (with ablative or genitive)'),
+    V('benedictus', 'benedictus', 'blessed'),
+    V('mulier', 'mulier', 'woman (f., gen. mulieris)'),
+    V('venter', 'venter', 'womb, belly (m., gen. ventris)'),
+    V('magnifico', 'magnifico', 'to magnify, to praise'),
+    V('exsulto', 'exsulto', 'to rejoice, to leap for joy'),
+    V('respicio', 'respicio', 'to look at (perf. respexi)'),
+    V('humilitas', 'humilitas', 'lowliness (f., gen. humilitatis)'),
+    V('ancilla', 'ancilla', 'maidservant (f.)'),
+    V('generatio', 'generatio', 'generation (f., gen. generationis)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('The ablative of quality takes no preposition: {virō doctus} «a learned man».'),
-    },
-    {
-      n: '2',
-      text: T(
-        'The case follows the verb’s function: transitives take the accusative, intransitives the ablative or the dative.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'With an oblique pronoun {cum} follows and fuses: {mecum}, {secum}, {nobiscum}, {vobiscum}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'The perfect is the commonest form in the Vulgate; in narrative, nearly everything is perfect.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{in} + accusative marks direction, {in} + ablative marks static location: {in cāsam} «into the house», {in cāsā} «at home».',
-      ),
-    },
+    { n: '1', text: T('The verb {sum} can be missing: {Dominus tecum}, {benedicta tu}.') },
+    { n: '2', text: T('The predicate of an accusative is accusative: {beatam me dicent}.') },
+    { n: '3', text: T('{magnificat} is present; the perfect would be {magnificavit}.') },
   ],
   notes: [
-    {
-      label: T('A prayer that was not a prayer'),
-      text: T(
-        'The {Hail Mary} is Gabriel’s blessing in Luke 1:28, and the {Magnificat} is Mary’s song in 1:46. Both are indicative perfect narrative sentences. Translate them as prayers and you will misread {Dominum}: the text says «the Lord is with her» (subject {Dominus}, implied verb {adest}), not «Lord» as a vocative.',
-      ),
-    },
-    {
-      label: T('Liturgical texts diverge'),
-      text: T(
-        'The Latin liturgy cut the second half of the Magnificat and replaced {tecum} with {tēcum adiuvāre} «to be with you». Translations vary over «among women» (a partitive genitive in older Portuguese) and over the verb of {benedicta}. The biblical text is always the better reference.',
-      ),
-    },
+    { label: T('The rest of the Ave Maria'), text: T('The second part is not in Luke; it is a prayer of the Church: {Sancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc et in hora mortis nostræ}. {ora} is imperative, and {pro} takes the ablative.') },
   ],
   examples: [
-    { text: 'grātiā plēna', gloss: T('full of grace (abl. of quality)') },
-    { text: 'Dominus tecum', gloss: T('the Lord is with you (subject + enclitic {cum})') },
-    { text: 'benedicta tu in mūlieribus', gloss: T('blessed among women') },
-    { text: 'magnificat anima mea Dominum', gloss: T('my soul magnifies the Lord') },
-    {
-      text: 'respexit humilitātem ancillae suae',
-      gloss: T('he looked on the humility of his handmaid'),
-    },
-    { text: 'recordātor fideī suae', gloss: T('remembering his faithfulness') },
-    { text: 'mecum', gloss: T('with me ({cum} + {mē})') },
-    { text: 'in cāsā', gloss: T('at home (place)') },
+    { text: 'Ave gratia plena: Dominus tecum: benedicta tu in mulieribus.', gloss: T('Hail, full of grace; the Lord is with you; blessed are you among women.') },
+    { text: 'et benedictus fructus ventris tui', gloss: T('And blessed is the fruit of your womb.') },
+    { text: 'Magnificat anima mea Dominum', gloss: T('My soul magnifies the Lord.') },
+    { text: 'ecce enim ex hoc beatam me dicent omnes generationes', gloss: T('For behold, from now on all generations will call me blessed.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Forms in the Magnificat'),
-      head: [T('Latin'), T('Function'), T('Portuguese')],
-      rows: [
-        ['magnificāt', 'verbo, 3.ª sg. perf. de {magnificō}', 'magnifica'],
-        ['anima mea', 'sujeito + possessivo', 'a minha alma'],
-        ['Dominum', 'objeto direto', 'o Senhor'],
-        ['exsultāvit', 'verbo intransitivo, perf.', 'exultou'],
-        ['in Deō', '{in} + ablativo', 'em Deus'],
-        ['salūtārī meō', 'ablativo adjective + possessivo', 'meu salvador'],
-      ],
-    },
-    {
-      caption: T('Table 2 — {cum} with a pronoun and with a noun'),
-      head: [T('Type'), T('Latin'), T('Portuguese')],
-      rows: [
-        ['Pronome oblíquo', 'mecum', 'contigo'],
-        ['Pronome oblíquo', 'secum', 'consigo'],
-        ['Pronome oblíquo', 'nobiscum', 'conosco'],
-        ['Pronome oblíquo', 'vobiscum', 'convosco'],
-        ['Substantivo', '{cum rēgē}', 'com o rei'],
-      ],
-    },
+    { caption: T('Verbs of the Magnificat'), head: [T('Verb'), T('Tense'), T('Meaning')], rows: [['magnificat', T('present'), T('magnifies')], ['exsultavit', T('perfect'), T('rejoiced')], ['respexit', T('perfect'), T('looked upon')], ['dicent', T('future'), T('will say')], ['fecit', T('perfect'), T('did')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('In {Magnificat anima mea Dominum}, who magnifies?'), options: [T('the Lord'), T('the angel'), T('the soul of Mary')], answer: 2, explanation: T('{anima mea} is nominative, the subject. {Dominum} is accusative, the object.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete the greeting to Mary: "Ave gratia ___" (use {plenus}).'), answer: 'plena', hint: T('The adjective agrees with the person greeted.'), explanation: T('A woman is addressed, so the adjective is feminine. {gratia} is the ablative that completes it.') },
+    { kind: 'choose', prompt: T('{dicent} is:'), options: [T('they say'), T('they said'), T('they will say')], answer: 2, explanation: T('{dico} is of the third conjugation, with future in {-ent}. The present is {dicunt}.') },
+    { kind: 'match', prompt: T('Match the text with its meaning.'), pairs: [{ a: 'gratia plena', b: T('full of grace') }, { a: 'Dominus tecum', b: T('the Lord is with you') }, { a: 'anima mea', b: T('my soul') }, { a: 'ventris tui', b: T('of your womb') }], answer: [0, 1, 2, 3], explanation: T('{gratia} and {tecum} have the ablative, {anima mea} is nominative and {ventris tui} is genitive.') },
   ],
 };

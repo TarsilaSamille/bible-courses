@@ -2,174 +2,69 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 21,
+  title: T('Los números'),
+  subtitle: T('dois, duas, doze, duzentos, primeiro'),
   section: T('El artículo y el número'),
-  title: T('El numeral'),
-  subtitle: T('cinco pães, dois discípulos, y la meia dúzia que es femenino'),
-  body: C(`## Cardinales: la cuenta y el dinero
+  bibleRef: ['LUK.15.4', 'JHN.21.11', 'MRK.6.44', 'GEN.1.5'],
+  body: C(`Los números que cuentan son cardinales; los que ordenan son ordinales.
 
-Los cardinales cuentan: {um}, {dois}, {três}, {quatro}, {cinco}, {dez}, {onze}, {dezasseis}, {vinte}, {cem}, {mil}. Pasado el mil, el portugués tiene tres escalas, y no son las mismas en Portugal y en Brasil: un millón son mil millones en Portugal, y un billón son mil millones en Brasil. Quien traduce un número de población tiene que saber de qué lado está escribiendo.
+## Los que tienen femenino
 
-El dinero tiene su propia cuenta: {cinco reais} sin artículo, {cem reais}, {mil reais}. Para billetes y monedas hay además la forma contable, {uma nota de dois reais}, y a contar por billete.
+{um}, {uma} «uno, una»; {dois}, {duas} «dos»; y las centenas de doscientos a novecientos: {duzentos}, {duzentas}. {dois filhos} «dos hijos», {duas ovelhas} «dos ovejas»: en español «dos» no cambia. De {três} a {cem} y en {mil} hay una sola forma, salvo cuando acaba en {um} o {dois}: {vinte e duas casas} «veintidós casas».
 
-## Ordinales y el sufijo que los salva
+## cem y cento
 
-Los ordinales indican posición: {primeiro}, {segundo}, {terceiro}, {quarto}, {quinto}, {décimo}, {vigésimo}, {centésimo}. La regla tiene dos mitades, y la segunda es la que salva: el cardinal se vuelve ordinal con el sufijo {-ésimo}, y quien no sepa la serie completa por lo menos sabe la regla. {Vinte} da {vigésimo}, {cem} da {centésimo}.
+{cem} es el número redondo: {cem ovelhas} «cien ovejas». Con algo más, {cento e}: {cento e um} «ciento uno».
 
-Los irregulares son pocos y se aprenden de memoria: {segundo}, {quinto}, {nono}, {décimo}. El resto se construye: {vigésimo primeiro} para el 21.º, {centésimo décimo} para el 110.º.
+## La e que enlaza
 
-## Colectivos: contar por nombre
+Se pone {e} «y» entre centena, decena y unidad: {cento e cinquenta e três} «ciento cincuenta y tres». El portugués repite la {e}.
 
-Hay numerales colectivos, y cuentan un grupo por el nombre del grupo: {um par de meias}, {uma dúzia de ovos}, {uma multidão de gente}, {uma fila de pessoas}, {um molho de louças}.
+## mil y milhão
 
-Siempre traen el nombre que viene detrás, y por eso la partícula {de} es obligatoria: {um par de}, {uma dúzia de}, {uma fila de}. La concordancia es con el nombre del grupo, no con la cosa: {um par de meias} porque el par es masculino, {meia dúzia de ovos} porque la docena y media es femenina, y ese es el detalle que casi todo el mundo pierde.
+{mil} no cambia: {cinco mil homens} «cinco mil hombres». {milhão} «millón» es nombre, tiene plural y pide {de}: {dois milhões de pessoas} «dos millones de personas».
 
-## Concordancia y dinero
+## Los ordinales
 
-El numeral concuerda con el sustantivo: {os dois discípulos}, {as duas irmãs}, {os três livros}, {as três casas}. Con {um} y {una} desaparece el artículo: {um homem}, {uma casa}, y la forma indefinida pasa a hacer de artículo.
+{primeiro}, {segundo}, {terceiro}, {quarto}, {quinto}, {sexto}, {sétimo}, {oitavo}, {nono}, {décimo}: de «primero» a «décimo». Concuerdan con el nombre: {terceira vez} «tercera vez». Suelen ir antes; en Génesis van después, {o dia primeiro} «el día primero».
 
-El conteo del dinero es el lugar donde el portugués economiza: {cinco reais}, {cem euros}, {mil dólares}, sin plural y sin artículo. Pero cuando la cosa es contable y viene después del número, el sustantivo va al plural: {dois livros}, {três casas}.
+## Grupos
 
-## Criterio de lectura
-
-Con cualquier número, pregúntate: ¿es cardinal o ordinal? ¿Es colectivo, y cuál es el nombre del grupo? ¿Y lo que viene detrás está en plural?
-
-Jn 6.9 pone {cinco pães} frente a {dois peixes}: los dos son cardinales, los dos llevan el sustantivo en plural, y la diferencia entre ellos es lo que la narración usará después. Un traductor que escribe {cinco pão} ya perdió la cuenta, y la cuenta es lo que el texto está contando.`),
+{uma dúzia} son doce. {ambos} es «los dos»: {ambos vieram} «ambos vinieron».`),
   vocab: [
-    V('um', 'um', 'uno'),
     V('dois', 'dois', 'dos'),
     V('cinco', 'cinco', 'cinco'),
-    V('dez', 'dez', 'diez'),
-    V('vinte', 'vinte', 'veinte'),
+    V('doze', 'doze', 'doce'),
     V('cem', 'cem', 'cien'),
     V('mil', 'mil', 'mil'),
-    V('milhões', 'milhão', 'millones'),
-    V('o primeiro', 'primeiro', 'el primero'),
-    V('o segundo', 'segundo', 'el segundo'),
-    V('o décimo', 'décimo', 'el décimo'),
-    V('um par de', 'par', 'un par de'),
-    V('meia dúzia de', 'dúzia', 'media docena de'),
-    V('uma dúzia de', 'dúzia', 'una docena de'),
-    V('os dois discípulos', 'discípulo', 'los dos discípulos'),
+    V('milhão', 'milhão', 'millón'),
+    V('primeiro', 'primeiro', 'primero'),
+    V('terceira', 'terceiro', 'tercera'),
+    V('dúzia', 'dúzia', 'docena'),
+    V('ambos', 'ambos', 'ambos'),
+    V('vez', 'vez', 'vez'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T('El cardinal cuenta: {um}, {dois}, {cinco}, {dez}, {vinte}, {cem}, {mil}.'),
-    },
-    {
-      n: '§2',
-      text: T(
-        'El ordinal indica posición y se forma, por regla, con el sufijo {-ésimo}: {vigésimo}, {centésimo}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'El colectivo cuenta el grupo por el nombre del grupo y exige {de}: {uma dúzia de ovos}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T('El colectivo concuerda con el nombre del grupo: {meia dúzia} es femenino.'),
-    },
-    { n: '§5', text: T('El dinero no va al plural: {cinco reais}, {cem euros}, {mil dólares}.') },
+    { n: '1', text: T('{dois}, {duas} y {duzentos}, {duzentas} concuerdan con el nombre.') },
+    { n: '2', text: T('{e} entre centena, decena y unidad.') },
+    { n: '3', text: T('{milhão} pide {de} ante el nombre; {mil} no.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'El griego y el hebreo marcan el número en el sustantivo, no en el numeral: es el nombre el que va al plural. El portugués hace lo contrario, y el traductor tiene que invertir el camino.',
-      ),
-    },
-    {
-      label: T('Portugal × Brasil'),
-      text: T(
-        'Un millón, un billón y un billón largo no significan lo mismo en los dos países. La traducción bíblica casi nunca depende de números grandes, y por eso la divergencia aparece poco.',
-      ),
-    },
+    { label: T('Dezesseis y bilhão'), text: T('En Brasil se escribe {dezesseis} «16», {dezessete} «17», {dezenove} «19»; en Portugal, {dezasseis}, {dezassete}, {dezanove}. {bilhão} en Brasil son mil millones, no un «billón» español.') },
   ],
   examples: [
-    { text: 'Cinco pães e dois peixes.', gloss: T('Dos cardinales, dos plurales.') },
-    { text: 'Os dois discípulos partiram.', gloss: T('El numeral concuerda con {discípulos}.') },
-    { text: 'As duas irmãs ficaram.', gloss: T('Femenino plural por causa de {irmãs}.') },
-    { text: 'Uma dúzia de ovos.', gloss: T('Colectivo: el grupo se llama {dúzia}, femenino.') },
-    { text: 'Meia dúzia de ovos.', gloss: T('Colectivo con {meia}: sigue siendo femenino.') },
-    { text: 'O décimo dia.', gloss: T('Ordinal regular, con el sufijo {-ésimo}.') },
-    { text: 'O centésimo salmo.', gloss: T('{cem} más {-ésimo}.') },
-    { text: 'Cem reais na mesa.', gloss: T('Dinero: sin artículo y sin plural.') },
+    { text: 'tendo cem ovelhas e perdendo uma delas', gloss: T('Teniendo cien ovejas y perdiendo una de ellas.') },
+    { text: 'cento e cinquenta e três grandes peixes', gloss: T('Ciento cincuenta y tres peces grandes.') },
+    { text: 'eram quase cinco mil homens', gloss: T('Eran casi cinco mil hombres.') },
+    { text: 'E foi a tarde e a manhã: o dia primeiro.', gloss: T('Y fue la tarde y la mañana: el día primero.') },
   ],
   tables: [
-    {
-      caption: T('Cardinales'),
-      head: ['Número', 'Cardinal', 'Observação'],
-      rows: [
-        ['1', 'um, uma', 'o artigo indefinido absorve o artigo'],
-        ['2', 'dois, duas', 'o substantivo vai ao plural'],
-        ['5', 'cinco', 'idem'],
-        ['16', 'dezasseis', 'prefixo dez- mais seis'],
-        ['20', 'vinte', 'vinte e um'],
-        ['100', 'cem', 'cem mil'],
-        ['1000', 'mil', 'mil e um'],
-      ],
-    },
-    {
-      caption: T('Ordinales'),
-      head: ['Posição', 'Ordinal', 'Como se forma'],
-      rows: [
-        ['1º', 'primeiro', 'irregular'],
-        ['2º', 'segundo', 'irregular'],
-        ['3º', 'terceiro', 'irregular'],
-        ['5º', 'quinto', 'irregular'],
-        ['10º', 'décimo', 'dez + ésimo'],
-        ['20º', 'vigésimo', 'vinte + ésimo'],
-        ['100º', 'centésimo', 'cem + ésimo'],
-      ],
-    },
-    {
-      caption: T('Colectivos y conteo de dinero'),
-      head: ['Construção', 'Concordância', 'Exemplo'],
-      rows: [
-        ['um par de', 'masculino', 'um par de meias'],
-        ['meia dúzia de', 'feminino', 'meia dúzia de ovos'],
-        ['uma dúzia de', 'feminino', 'uma dúzia de ovos'],
-        ['numeral + dinheiro', 'sem plural', 'cinco reais, cem euros'],
-      ],
-    },
+    { caption: T('Números útiles'), head: [T('Número'), 'Cardinal', 'Ordinal'], rows: [['1', 'um, uma', 'primeiro'], ['2', 'dois, duas', 'segundo'], ['3', 'três', 'terceiro'], ['7', 'sete', 'sétimo'], ['10', 'dez', 'décimo'], ['12', 'doze', 'décimo segundo'], ['40', 'quarenta', 'quadragésimo'], ['100', 'cem', 'centésimo']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es el plural correcto?'),
-    options: [
-      T('os dois discípulos'),
-      T('os dois discípulo'),
-      T('os dois discipulo'),
-      T('o dois discípulos'),
-    ],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('«200 ovejas» se lee:'), options: [T('duzentas ovelhas'), T('duzentos ovelhas'), T('dois cem ovelhas')], answer: 0, explanation: T('Las centenas concuerdan con el nombre, y {ovelhas} es femenino.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{meia dúzia} es ______, y por eso se dice meia dúzia de ovos.'),
-      answer: 'feminino',
-      hint: T('Concuerda con el nombre del grupo.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué construcción es correcta con dinero?'),
-      options: [T('cinco reais'), T('cinco reaes'), T('os cinco reaes'), T('cinco de reais')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el cardinal con el ordinal.'),
-      pairs: [
-        { a: T('cinco'), b: T('quinto') },
-        { a: T('dez'), b: T('décimo') },
-        { a: T('vinte'), b: T('vigésimo') },
-        { a: T('cem'), b: T('centésimo') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Escribe el número 2: «___ mulheres vieram».'), answer: 'duas', hint: T('{mulheres} es femenino.'), explanation: T('El número 2 tiene femenino en portugués: {dois homens}, {duas mulheres}.') },
+    { kind: 'choose', prompt: T('¿Cuál es correcto?'), options: [T('três milhões de homens'), T('três milhões homens'), T('três milhão de homens')], answer: 0, explanation: T('{milhão} es nombre: va al plural y pide {de}.') },
+    { kind: 'match', prompt: T('Une el cardinal con el ordinal.'), pairs: [{ a: 'três', b: 'terceiro' }, { a: 'cinco', b: 'quinto' }, { a: 'sete', b: 'sétimo' }, { a: 'nove', b: 'nono' }], answer: [0, 1, 2, 3], explanation: T('Los ordinales hasta diez son palabras propias y se memorizan.') },
   ],
 };

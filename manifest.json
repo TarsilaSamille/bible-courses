@@ -36,11 +36,11 @@
       "id": "la",
       "lang": "la",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gfcda0ee1",
+      "contentVersion": "1.0.0+gdc5f1242",
       "lessons": 31,
       "file": "courses/la.json",
-      "bytes": 1088313,
-      "sha256": "03567977be152980"
+      "bytes": 487544,
+      "sha256": "afc3ea67c34adc95"
     },
     {
       "id": "es",

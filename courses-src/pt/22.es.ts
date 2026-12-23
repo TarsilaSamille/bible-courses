@@ -2,164 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 22,
+  title: T('El adjetivo y sus grados'),
+  subtitle: T('mais forte, tão forte quanto, o melhor, muito bom'),
   section: T('El adjetivo y el adverbio'),
-  title: T('El adjetivo: grado'),
-  subtitle: T('bom, melhor, ótimo, y la locución que prefiere el texto'),
-  body: C(`## Los tres grados
+  bibleRef: ['MRK.1.7', 'MAT.12.6', '1CO.13.13', 'GEN.1.31'],
+  body: C(`El adjetivo dice cómo es algo y concuerda con el nombre: {roupa nova} «ropa nueva», {céus novos} «cielos nuevos». En general va después del nombre; antes, suena más solemne: {verdes pastos}.
 
-El adjetivo tiene tres grados, y el comparativo y el superlativo salen por regla. El comparativo de superioridad usa {mais}: {mais alto}, {mais forte}, {mais antigo}. El de inferioridad usa {menos}: {menos difícil}, {menor}. El de igualdad usa {tão} y {como}: {tão alto como}, {tão bom como}. Y está además el comparativo de cantidad, {muito}, el más común en el habla: {muito alto}, {muito bom}.
+## Comparar
 
-El superlativo sale del comparativo con {o} delante: {o mais alto}, {o mais forte}. La forma más común en el texto es la de intensidad, con {muito} y sin artículo: {muito alto}, {tão alto}, {bem alto}, {tão}. Ninguna flexiona, y por eso el portugués no distingue el superlativo masculino del femenino.
+Más: {mais forte do que eu} «más fuerte que yo». Menos: {menos forte do que ele}. Igual: {tão forte quanto ele} o {tão forte como ele} «tan fuerte como él». En {do que}, el {do} puede faltar: {mais forte que eu}.
 
-## Los irregulares
+## Los cuatro irregulares
 
-Una lista corta rompe la regla, y hay que memorizarla. {Bom} da {melhor} y {ótimo}. {Mau} dá {pior} y {péssimo}. {Grande} dá {maior} y {máximo}. {Pequeno} dá {menor} y {mínimo}. {Bom} además acepta {melhor} como superlativo, lo que da la construcción más antigua del portugués: {o melhor dos homens}.
+{bom} hace {melhor} «mejor»; {mau} y {ruim} hacen {pior} «peor»; {grande} hace {maior} «mayor, más grande»; {pequeno} hace {menor} «menor, más pequeño». Son iguales en masculino y femenino: {o maior templo}, {a maior casa}. La norma evita {mais bom} y {mais grande} en la comparación simple, aunque en español «más grande» sea correcto.
 
-Lo mismo con {muito} y {pouco}, que son palabras de grado: {muito bom}, {pouco bom}, {muito pior}. Y con {bastante}, que es palabra de cantidad y no de grado: {bastante gente}, y que en el texto antiguo aparece a menudo como verbo, {bastou}, con el sentido de «fue suficiente».
+## El primero de un grupo
 
-## La locución adjetiva
+Con artículo: {o filho mais novo} «el hijo menor», {o maior destes} «el mayor de estos», {a melhor roupa} «la mejor ropa». El grupo va con {de}.
 
-El portugués tiene un camino más largo para decir lo mismo, y el texto bíblico lo usa más que el otro. En vez de {ser importante}, el texto dice {ter importância}; en vez de {ser preciso}, dice {ser necessário}; en vez de {ele é fiel}, dice {ele se mostra fiel}. La locución adjetiva es lo que permite decir {é necessário que} y {é bom que} sin cambiar de construcción.
+## Muy alto grado
 
-La ventaja es la regencia: {bom} solo no exige nada, pero {é bom vir} ya exige infinitivo, y {é bom que ele venha} exige una oración entera en subjuntivo. La locución, por tanto, no es adorno: es lo que rige el verbo que viene después, y es lo que el traductor tiene que producir donde el griego tiene un verbo como {δέει}.
-
-El punto que hay que vigilar es doble. Primero, la locución admite las dos formas, y decide el sentido: {é bom que} es evaluación, {é bom vir} es consejo. Segundo, lo que rige el verbo siguiente es la locución y no el sustantivo, que es distinto del latín y del griego.
-
-## Criterio de lectura
-
-Con cualquier adjetivo, pregúntate: ¿está en positivo, en comparativo o en superlativo? ¿Es regular o irregular? ¿Y el texto usa el adjetivo solo o dentro de una locución?
-
-En 1 Cor 13.13, {o maior deles é o amor} es un superlativo con {o} delante, y es el único de los tres grados que aparece en la frase. El texto no dice que el amor sea mayor que la fe, sino que entre los tres ocupa el primer lugar: es superlativo, no comparativo, y la diferencia entre las dos cosas es el sentido del versículo.`),
+{muito bom} «muy bueno», o el final {-íssimo}: {alto}, {altíssimo}; {santo}, {santíssimo}. {o Altíssimo} es un título de Dios. {ótimo} es «muy bueno», y {péssimo} es «muy malo».`),
   vocab: [
-    V('o adjetivo', 'adjetivo', 'el adjetivo'),
-    V('bom', 'bom', 'bueno'),
-    V('melhor', 'bom', 'mejor'),
-    V('ótimo', 'bom', 'óptimo'),
-    V('mau', 'mau', 'malo'),
-    V('pior', 'mau', 'peor'),
+    V('forte', 'forte', 'fuerte'),
     V('grande', 'grande', 'grande'),
-    V('maior', 'grande', 'mayor'),
     V('pequeno', 'pequeno', 'pequeño'),
-    V('menor', 'pequeno', 'menor'),
-    V('muito', 'muito', 'muy'),
-    V('tão', 'tão', 'tan'),
-    V('mais', 'mais', 'más'),
-    V('é bom que', 'bom', 'es bueno que'),
-    V('é necessário', 'necessário', 'es necesario'),
-    V('o amor', 'amor', 'el amor'),
+    V('melhor', 'melhor', 'mejor'),
+    V('pior', 'pior', 'peor'),
+    V('maior', 'maior', 'mayor'),
+    V('menor', 'menor', 'menor'),
+    V('novo', 'novo', 'nuevo, joven'),
+    V('templo', 'templo', 'templo'),
+    V('roupa', 'roupa', 'ropa'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'El comparativo de superioridad usa {mais}: {mais alto}; el de inferioridad usa {menos}: {menos difícil}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T('El superlativo regular sale del comparativo con {o} delante: {o mais alto}.'),
-    },
-    {
-      n: '§3',
-      text: T('Los irregulares son pocos: {melhor}, {pior}, {maior}, {menor}, {ótimo}, {péssimo}.'),
-    },
-    {
-      n: '§4',
-      text: T(
-        'La locución adjetiva rige el verbo que viene después: {é bom que} exige subjuntivo, {é bom} exige infinitivo.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T('El superlativo no flexiona en portugués: {o mais alto} vale para los dos géneros.'),
-    },
+    { n: '1', text: T('{mais} o {menos} + adjetivo + {do que}.') },
+    { n: '2', text: T('{tão} + adjetivo + {quanto} o {como}.') },
+    { n: '3', text: T('Artículo + {mais} + adjetivo + {de}: el primero del grupo.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'El griego y el hebreo comparan con partícula, y el portugués compara con {mais}, {menos} o {tão}. Donde el griego dice {μᾶλλον}, el portugués dice {mais}.',
-      ),
-    },
-    {
-      label: T('Cuidado con el sentido'),
-      text: T(
-        'En {o maior deles é o amor}, el superlativo indica posición entre tres, no comparación entre dos. Traducirlo por {mais amoroso} cambia el sentido del versículo.',
-      ),
-    },
+    { label: T('El lugar cambia el sentido'), text: T('{um homem pobre} no tiene dinero; {um pobre homem} da pena. {um grande homem} es notable; {um homem grande} es alto y corpulento.') },
   ],
   examples: [
-    { text: 'Ele é mais alto que o irmão.', gloss: T('Comparativo de superioridad con {mais}.') },
-    { text: 'É tão forte como o pai.', gloss: T('Comparativo de igualdad con {tão} y {como}.') },
-    { text: 'É o melhor aluno.', gloss: T('Superlativo irregular de {bom}.') },
-    { text: 'Isto é muito importante.', gloss: T('Comparativo de intensidad con {muito}.') },
-    { text: 'Ele é um homem bom.', gloss: T('Positivo, sin grado alguno.') },
-    { text: 'É necessário que todos venham.', gloss: T('Locución adjetiva que exige subjuntivo.') },
-    { text: 'É bom vir cedo.', gloss: T('Locución con infinitivo: consejo, no evaluación.') },
-    { text: 'O maior deles é o amor.', gloss: T('Superlativo con {o} delante.') },
+    { text: 'aquele que é mais forte do que eu', gloss: T('Aquel que es más fuerte que yo.') },
+    { text: 'está aqui quem é maior do que o templo', gloss: T('Aquí está quien es mayor que el templo.') },
+    { text: 'mas o maior destes é o amor', gloss: T('Pero el mayor de estos es el amor.') },
+    { text: 'eis que era muito bom', gloss: T('He aquí que era muy bueno.') },
   ],
   tables: [
-    {
-      caption: T('Los tres grados'),
-      head: ['Grau', 'Exemplo', 'Como se forma'],
-      rows: [
-        ['positivo', 'alto', 'o próprio adjetivo'],
-        ['comparativo', 'mais alto', 'mais + adjetivo'],
-        ['comparativo', 'menos difícil', 'menos + adjetivo'],
-        ['comparativo', 'tão alto como', 'tão + adjetivo + como'],
-        ['superlativo', 'o mais alto', 'o + comparativo'],
-      ],
-    },
-    {
-      caption: T('Irregulares'),
-      head: ['Positivo', 'Comparativo', 'Superlativo'],
-      rows: [
-        ['bom', 'melhor', 'o melhor, ótimo'],
-        ['mau', 'pior', 'o pior, péssimo'],
-        ['grande', 'maior', 'o maior, máximo'],
-        ['pequeno', 'menor', 'o menor, mínimo'],
-      ],
-    },
-    {
-      caption: T('Locución adjetiva'),
-      head: ['Locução', 'O que vem depois', 'Exemplo'],
-      rows: [
-        ['é bom que', 'subjuntivo', 'é bom que ele venha'],
-        ['é necessário', 'subjuntivo', 'é necessário que ouçam'],
-        ['tem importância', 'complemento', 'tem importância para todos'],
-        ['é importante', 'complemento', 'é importante para todos'],
-      ],
-    },
+    { caption: T('Los irregulares'), head: [T('Adjetivo'), T('Comparación'), T('En el grupo'), T('Grado muy alto')], rows: [['bom', 'melhor', 'o melhor', 'ótimo'], ['mau, ruim', 'pior', 'o pior', 'péssimo'], ['grande', 'maior', 'o maior', 'enorme'], ['pequeno', 'menor', 'o menor', 'mínimo']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es el comparativo de {bom}?'),
-    options: [T('melhor'), T('mais bom'), T('bomente'), T('o bom')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('¿Qué frase sigue la norma?'), options: [T('Esta casa é mais maior do que aquela.'), T('Esta casa é maior do que aquela.'), T('Esta casa é maiora do que aquela.')], answer: 1, explanation: T('{maior} ya contiene «más» y no cambia en femenino.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('«É bom que ele ___» necesita un verbo en ______.'),
-      answer: 'subjuntivo',
-      hint: T('Es la locución la que rige el verbo.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «o maior deles é o amor», {maior} es:'),
-      options: [T('superlativo'), T('comparativo'), T('positivo'), T('locución adjetiva')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el positivo con el comparativo.'),
-      pairs: [
-        { a: T('bom'), b: T('melhor') },
-        { a: T('mau'), b: T('pior') },
-        { a: T('grande'), b: T('maior') },
-        { a: T('pequeno'), b: T('menor') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Completa con la comparación de {bom}: «O vinho novo é ___ do que o velho».'), answer: 'melhor', hint: T('Es irregular, sin {mais}.'), explanation: T('{bom} hace {melhor}, igual en los dos géneros.') },
+    { kind: 'choose', prompt: T('{o filho mais novo} quiere decir que:'), options: [T('los hijos tienen la misma edad'), T('ningún otro hijo de la casa es más joven'), T('el hijo es muy viejo')], answer: 1, explanation: T('El artículo con {mais} pone a alguien en primer lugar en el grupo.') },
+    { kind: 'match', prompt: T('Une la frase con el grado.'), pairs: [{ a: 'tão santo quanto ele', b: T('igual') }, { a: 'menos santo do que ele', b: T('menos') }, { a: 'o mais santo de todos', b: T('el primero del grupo') }, { a: 'santíssimo', b: T('grado muy alto, sin comparar') }], answer: [0, 1, 2, 3], explanation: T('Las palabras alrededor del adjetivo muestran el grado.') },
   ],
 };

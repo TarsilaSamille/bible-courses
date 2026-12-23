@@ -2,165 +2,68 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 29,
-  section: T('A sintaxe'),
-  title: T('Regência: os verbos que travam'),
-  subtitle: T('confiar em, concordar com, lembrar-se de, e os que mudam'),
-  body: C(`## O verbo que vem sem preposição e o que a exige
+  title: T('Verbos que pedem preposição'),
+  subtitle: T('crer em, obedecer a, lembrar-se de'),
+  section: T('A frase'),
+  bibleRef: ['ACT.5.29', 'JHN.14.1', 'MAT.26.75', 'MAT.21.3'],
+  body: C(`Alguns verbos se ligam direto ao nome: {vejo a casa}. Outros pedem uma preposição fixa. Isso se chama regência, e convém aprender o verbo já com ela.
 
-Regência é a preposição que um verbo exige antes do complemento. Alguns verbos dispensam a preposição: {confio nele} dá {confio} e {confio em você}; {concordo com ele} dá {concordo} e {concordo com você}. A preposição não é enfeite: sem ela o verbo fica sem objeto, e o leitor percebe que falta alguma coisa.
+## Com em
 
-O que trava o leitor de texto é o contrário: verbos que **exigem** preposição e que a gramática não avisa. {depender de}, {proceder de}, {necessitar de}, {participar de}, {visar a}, {ater-se a}, {lembrar-se de}, {esquecer-se de}, {reportar-se a}. Todos esses verbos nascem com uma preposição colada, e a preposição é parte da palavra tanto quanto a raiz.
+{crer em}, {confiar em}, {pensar em}: {credes em Deus, crede também em mim}. Lembre as uniões: {nele}, {no Senhor}.
 
-## O grupo do com e o grupo do de
+## Com a
 
-Os verbos de concordância pedem {com}: {concordar com}, {lidiar com}, {conformar-se com}, {coincidir com}. Os verbos de necessidade e de participação pedem {de}: {necessitar de}, {participar de}, {tratar de}, {fazer-se de}, {dar-se de}. Os verbos de direção pedem {a}: {visar a}, {assistir a}, {proteger a}.
+{obedecer a}, {servir a} «trabalhar para»: {obedecer a Deus}. Com pronome, {lhe}: {até o vento e o mar lhe obedecem}. {perdoar} separa a ofensa e a pessoa: {perdoar a dívida}, {perdoar ao devedor}.
 
-A preposição não é decorativa: ela diz que o verbo é relacional ou não. {concordar} sem {com} parece incompleto porque o verbo é relacional; {participar} sem {de} o mesmo. E o grego resolve isso com caso, não com preposição: quem traduz caso por caso sem saber qual é a preposição escreve errado em português e ainda elimina a informação.
+## Com de
 
-## Os que mudam de preposição
+{precisar de}, {gostar de}, {lembrar-se de}, {esquecer-se de}: {o Senhor precisa deles}. Sem {se}, {lembrar} e {esquecer} ficam diretos: {esqueci o livro}.
 
-Há verbos que mudam de preposição conforme o sentido, e são eles que produzem as traduções erradas. {Assistir} a uma IEnumerator é estar presente; {assistir} de doente é ter a doença. {Informar} alguém é avisar alguém; {informar} sobre algo é relatar. {Visar} a um alvo é apontar para ele; {visar} a um fim é ter por objetivo.
+## Com com
 
-A regra prática: quando o verbo tem duas construções, o que decide é o complemento. Se o complemento é pessoa, a preposição costuma ser direta ou {a}; se é coisa ou assunto, costuma ser {sobre}, {em} ou {de}.
+{concordar com}, {falar com}, {sonhar com}.
 
-## O que ler
+## amar a Deus
 
-Em qualquer verbo transitivo, pergunte: qual é a preposição que ele exige? E o verbo tem mais de uma regência? E o complemento que vem depois é pessoa, coisa ou assunto?
+{amar} é direto: {amo meu pai}. Mas com {Deus} a tradição põe {a}: {amar a Deus}.
 
-Em Atos 2.38 o verbo é {sede bautizados}, e não há preposição nenhuma: o participio serve de verbo e o substantivo {todos} é o sujeito. A frase é curta porque o grego também não tinha preposição, e quem traduz acrescentando uma produz uma palavra que o original não tem.`),
+## No relativo
+
+A preposição vai antes de {que} ou {quem}: {o Deus em quem creio}, {o pão de que preciso}. A fala muitas vezes a deixa cair; a norma a conserva.`),
   vocab: [
-    V('a regência', 'regência', 'government (of verbs)'),
-    V('confiar em', 'confiar', 'confiar em'),
-    V('concordar com', 'concordar', 'concordar com'),
-    V('depender de', 'depender', 'depender de'),
-    V('lembrar-se de', 'lembrar-se', 'lembrar-se de'),
-    V('esquecer-se de', 'esquecer-se', 'esquecer-se de'),
-    V('necessitar de', 'necessitar', 'necessitar de'),
-    V('participar de', 'participar', 'participar de'),
-    V('proceder de', 'proceder', 'proceder de'),
-    V('visar a', 'visar', 'visar a'),
-    V('assistir a', 'assistir', 'assistir a'),
-    V('implicar em', 'implicar', 'implicar em'),
-    V('ater-se a', 'ater-se', 'ater-se a'),
-    V('reportar-se a', 'reportar-se', 'reportar-se a'),
-    V('informar sobre', 'informar', 'informar sobre'),
-    V('o complemento', 'complemento', 'the complement'),
+    V('obedecer', 'obedecer', 'cumprir a ordem'),
+    V('confiar', 'confiar', 'ter confiança'),
+    V('pensar', 'pensar', 'formar ideias'),
+    V('precisar', 'precisar', 'ter necessidade'),
+    V('gostar', 'gostar', 'achar bom'),
+    V('lembrar-se', 'lembrar', 'ter na memória'),
+    V('esquecer', 'esquecer', 'perder da memória'),
+    V('concordar', 'concordar', 'ter a mesma opinião'),
+    V('sonhar', 'sonhar', 'ter sonhos'),
+    V('devedor', 'devedor', 'quem deve'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'Regência é a preposição que o verbo exige: {confiar em}, {concordar com}, {depender de}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'Verbos de concordância pedem {com}; de necessidade e participação pedem {de}; de direção pedem {a}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'Alguns verbos mudam de preposição conforme o sentido: {assistir a} e {assistir de}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'Quando o verbo tem duas regências, o complemento decide: pessoa pede {a}, assunto pede {sobre} ou {em}.',
-      ),
-    },
-    { n: '§5', text: T('Nem todo verbo transitivo pede preposição: {sede bautizados} dispensa.') },
+    { n: '1', text: T('{crer}, {confiar}, {pensar} + {em}.') },
+    { n: '2', text: T('{precisar}, {gostar}, {lembrar-se}, {esquecer-se} + {de}.') },
+    { n: '3', text: T('{obedecer} + {a}; com pronome, {lhe}.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'O grego e o hebraico marcam a relação por caso e por partícula, e o português por preposição. Traduzir caso por caso sem saber qual é a preposição produz frase que parece correcta e não significa o mesmo.',
-      ),
-    },
-    {
-      label: T('Cuidado com assistir'),
-      text: T(
-        '{Assistir} a uma reunião é estar presente; {assistir} doente é ter a doença. A mesma palavra com duas regências opostas é o que faz a leitura bíblica tropeçar em que {assistir} significa estar doente.',
-      ),
-    },
+    { label: T('O verbo gostar'), text: T('Quem sente é o sujeito, e o que agrada vem com {de}: {eu gosto de pão}, {gosto dele}.') },
   ],
   examples: [
-    { text: 'Confio em Deus.', gloss: T('Verbo com preposição obrigatória.') },
-    { text: 'Concordo com a tua leitura.', gloss: T('Verbo relacional: pede {com}.') },
-    { text: 'Depende da vontade dele.', gloss: T('Regência fixa: {de}.') },
-    { text: 'Lembrei-me da promessa.', gloss: T('{Lembrar-se} exige {de}.') },
-    { text: 'Esqueceu-se de tudo.', gloss: T('O mesmo grupo de {esquecer-se de}.') },
-    { text: 'Necessitava de descanso.', gloss: T('{De} na regência, não {para}.') },
-    { text: 'Assistiu à reunião.', gloss: T('Um dos sentidos de {assistir}.') },
-    { text: 'Assistiu de febre.', gloss: T('O outro sentido: estar doente.') },
+    { text: 'Mais importa obedecer a Deus do que aos homens.', gloss: T('É mais importante cumprir a ordem de Deus que a dos homens.') },
+    { text: 'credes em Deus, crede também em mim', gloss: T('Vocês têm fé em Deus; tenham fé em mim também.') },
+    { text: 'E lembrou-se Pedro das palavras de Jesus', gloss: T('As palavras de Jesus voltaram à memória de Pedro.') },
+    { text: 'o Senhor precisa deles', gloss: T('Eles são necessários ao Senhor.') },
   ],
   tables: [
-    {
-      caption: T('Regência por grupo'),
-      head: ['Grupo', 'Preposição', 'Verbos'],
-      rows: [
-        ['concordância', 'com', 'concordar com, coincidir com, conformar-se com'],
-        ['necessidade', 'de', 'necessitar de, tratar de, fazer-se de'],
-        ['participação', 'de', 'participar de, assistir de'],
-        ['direção', 'a', 'visar a, assister a, proteger a'],
-        ['origem', 'de', 'proceder de, resultar de, advir de'],
-        ['confiança', 'em', 'confiar em, crer em, insistir em'],
-      ],
-    },
-    {
-      caption: T('Verbos com duas regências'),
-      head: ['Verbo', 'Primeira regência', 'Segunda regência'],
-      rows: [
-        ['assistir', 'assistir a (estar presente)', 'assistir de (ter a doença)'],
-        ['informar', 'informar alguém', 'informar sobre algo'],
-        ['visar', 'visar a um alvo', 'visar a um fim'],
-        ['implicar', 'implicar em algo', 'implicar algo'],
-        ['proceder', 'proceder de algo', 'proceder bem'],
-      ],
-    },
-    {
-      caption: T('O que decide a preposição'),
-      head: ['Complemento', 'Preposição típica', 'Exemplo'],
-      rows: [
-        ['pessoa', 'a ou direta', 'assistir ao pai'],
-        ['assunto', 'sobre, em, de', 'informar sobre o caso'],
-        ['origem', 'de', 'proceder de Deus'],
-        ['finalidade', 'a', 'visar ao bem'],
-      ],
-    },
+    { caption: T('Verbo e preposição'), head: [T('Verbo'), T('Preposição'), T('Exemplo')], rows: [['crer', 'em', 'Creio em Deus.'], ['confiar', 'em', 'Confio nele.'], ['obedecer', 'a', 'Obedeço ao pai.'], ['precisar', 'de', 'Preciso de pão.'], ['lembrar-se', 'de', 'Lembrou-se da palavra.'], ['concordar', 'com', 'Concordo contigo.']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual construção está correta?'),
-    options: [T('confio em Deus'), T('confio de Deus'), T('confio com Deus'), T('confio a Deus')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('Qual frase está na norma?'), options: [T('Confio em ele.'), T('Confio dele.'), T('Confio nele.')], answer: 2, explanation: T('{confiar} pede {em}, e {em} + {ele} se juntam.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{concordar} exige a preposição ______.'),
-      answer: 'com',
-      hint: T('É um verbo relacional.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em “assistiu de febre”, {assistir} significa:'),
-      options: [T('ter a doença'), T('estar presente'), T('olhar para'), T('pedir ajuda')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o verbo à preposição.'),
-      pairs: [
-        { a: T('concordar com'), b: T('com') },
-        { a: T('necessitar de'), b: T('de') },
-        { a: T('visar a'), b: T('a') },
-        { a: T('confiar em'), b: T('em') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Complete com a preposição: «Nós precisamos ___ ti».'), answer: 'de', hint: T('É a mesma de {gostar}.'), explanation: T('{precisar} pede {de} antes do que falta.') },
+    { kind: 'choose', prompt: T('{o Deus em quem creio} leva {em} porque:'), options: [T('Deus pede em'), T('quem é plural'), T('crer pede em')], answer: 2, explanation: T('A preposição do verbo passa para antes do relativo.') },
+    { kind: 'match', prompt: T('Ligue o verbo ao complemento.'), pairs: [{ a: 'Eu creio', b: 'em ti' }, { a: 'Eu me esqueci', b: 'da porta aberta' }, { a: 'Eu concordo', b: 'com ele' }, { a: 'Eu obedeço', b: 'à lei' }], answer: [0, 1, 2, 3], explanation: T('Cada verbo pede sua preposição: {em}, {de}, {com}, {a}.') },
   ],
 };

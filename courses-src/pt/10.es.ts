@@ -2,168 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('Pronombres y colocación'),
-  subtitle: T('me, te, o, lhe'),
+  title: T('El pronombre antes y después del verbo'),
+  subtitle: T('me viu, viu-me, para vê-lo'),
   section: T('Los pronombres'),
-  body: C(`## Pronombres átonos: la regla y la excepción
+  bibleRef: ['JHN.1.11', 'JHN.14.6', 'JHN.14.2', 'LUK.15.20'],
+  body: C(`Los pronombres pequeños acompañan al verbo: {me}, {te}, {se}, {o} «lo», {a} «la», {lhe} «le», {nos}, {vos} «os», {os} «los», {as} «las», {lhes} «les».
 
-Los pronombres átonos indican objeto, dirección o complemento: me, te, o/a, nos, vos, lhe, se. En el portugués Brazilian normalmente van antes del verbo: {me dá}, {não me viu}, {me contou}. En el portugués europeo pueden ir después: {dá-me}, {viu-me}.
+## o o lhe
 
-Las posiciones se llaman **próclisis** (antes) y **enclisis** (después), y no son al azar: en frase con negativo, con interrogación o en ciertas subordinadas, la próclisis es prácticamente obligatoria. {Não me viu} y no {não viu-me}; {Quem me viu?} y no {Quem viu-me?}. Es decir, en los contextos que más importan en un texto bíblico —pregunta y negación— la posición ya está decidida.
+{o} y {a} reciben la acción directa: {viu-o} «lo vio». {lhe} es «a él, a ella»: {disse-lhe} «le dijo». {me}, {te}, {nos}, {vos} sirven para los dos usos.
 
-## Qué cambia después de -r, -s, -z
+## Después del verbo
 
-El sistema tiene una excepción por forma verbal: tras un verbo terminado en -r, -s, -z, el {o/a} se vuelve {lo/la} y puede ir al final: {amá-lo}, {vê-lo}, {fazê-lo}. Por eso {lo/la} es la forma típica del portugués con verbo transitivo directo terminado en -r.
+En la escritura formal el pronombre no abre la frase: {Disse-lhe Jesus} «le dijo Jesús». El guion lo une al verbo. El español hace lo contrario y dice «le dijo».
 
-La regla tiene excepciones que vale la pena memorizar: el infinitivo terminado en -r mantiene el {o} —{para amá-lo}— y el gerundio también. Lo que no cambia es el sustantivo: {dar o livro} y {dar-lhe o livro} son cosas distintas, y la segunda lleva los dos pronombres.
+## Antes del verbo
 
-## lhe: indirecto, y no sustituto
+{não}, {nunca}, {que}, {quem}, {quando} y {se} atraen el pronombre hacia delante: {não o receberam} «no lo recibieron», {quem me segue} «quien me sigue». En Brasil, el pronombre delante es lo más natural aun sin esas palabras, y el habla hasta empieza con él: {Me dá um pão} «dame un pan».
 
-lhe es pronombre indirecto: {Deus lhe deu} significa «Dios le dio a él». No sustituye al objeto directo, y por eso {lhe dar o livro} está mal: lo correcto es {dar-lhe o livro}, con el objeto directo {o livro} explícito.
+## lo y no
 
-En portugués antiguo y en el bíblico, {lhe} puede llevar también el sentido de a y de: {lhe peço}, {retira-lhe o coração}. El hebreo usa sufijo de dativo (-lô) y de genitivo, y es a ese recurso que corresponden estas formas, como el dativo de persona del italiano (lección 11). El plural de {lhe} es lhes: {Deus lhes deu} «Dios les dio a ellos».
+Tras {-r}, {-s} y {-z}, esa letra cae y {o} pasa a {lo}: {amar} + {o} da {amá-lo} «amarlo». Tras sonido nasal, pasa a {no}: {levaram-no} «lo llevaron». Este {no} no es negación.
 
-## La mesóclisis existe, es rara y es bíblica
+## Dos pronombres juntos
 
-{dir-me-ás} es **mesóclisis**: el pronombre aparece entre dos elementos del verbo ({dir} + {me} + {ás}). Es la forma más antigua y más literaria, y aparece en la Biblia en portugués arcaizante y en traducciones antiguas. Nadie habla así; todo el mundo lo entiende cuando lo ve.
-
-## Criterio de lectura
-
-Con cualquier pronombre, pregúntate tres cosas: ¿es átono (me, te, se) o tónico (eu, tu, ele)? ¿Es directo ({o livro}) o indirecto ({a ele})? ¿Está antes (próclisis) o después (enclisis)? Si respondes las tres, el pronombre está resuelto. Lo demás es convención de estilo, y el contexto decide.`),
+La Biblia antigua funde dos: {vo-lo} es {vos} + {o}, «os lo»; {lho} es {lhe} + {o}, «se lo».`),
   vocab: [
-    V('me', 'me', 'me'),
-    V('te', 'te', 'te'),
     V('o', 'o', 'lo'),
-    V('lhe', 'lhe', 'le'),
-    V('nos', 'nos', 'nos'),
-    V('amá-lo', 'amar', 'amarlo'),
-    V('fi-lo', 'fazer', 'hacerlo'),
-    V('dizendo-lhe', 'dizer', 'diciéndole'),
-    V('dir-me-ás', 'dizer', 'me dirás'),
-    V('vê-lo', 'ver', 'verlo'),
-    V('dá-me', 'dar', 'dame (enclítico)'),
-    V('lo', 'o', 'lo (objeto masculino)'),
-    V('consigo', 'consigo', 'consigo (reflexivo)'),
-    V('Deus', 'Deus', 'Dios'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Completa: «amar + o» = ____.'),
-    answer: 'amá-lo',
-    hint: T('O se convierte en lo tras r.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('En «Dios le dio», le es:'),
-      options: [T('objeto directo'), T('complemento indirecto'), T('sujeto'), T('adverbio')],
-      answer: 1,
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál es la forma brasileña más común?'),
-      options: [T('dame'), T('dame'), T('dame'), T('darme')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona pronombre y función.'),
-      pairs: [
-        { a: T('me'), b: T('objeto directo') },
-        { a: T('le'), b: T('indirecto') },
-        { a: T('consigo'), b: T('reflexivo') },
-      ],
-      answer: ['a', 'b', 'c'],
-    },
+    V('lhes', 'lhe', 'les'),
+    V('comigo', 'comigo', 'conmigo'),
+    V('contigo', 'contigo', 'contigo'),
+    V('consigo', 'consigo', 'consigo'),
+    V('conosco', 'conosco', 'con nosotros'),
+    V('beijou', 'beijar', 'besó'),
+    V('ninguém', 'ninguém', 'nadie'),
+    V('nunca', 'nunca', 'nunca'),
+    V('levar', 'levar', 'llevar'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'El pronombre átono va antes del verbo en portugués de Brasil ({me dá}) y puede ir después en portugués europeo y literario ({dá-me}). Con negativo o interrogación la proclisis es obligatoria: {não me viu}, {Quem me viu?}, y no {não viu-me}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'Después de verbo en {-r}, {-s} o {-z}, el {o} se vuelve {lo} y la {a} se vuelve {la}: {amá-lo}, {vê-lo}, {fazê-la}. El infinitivo en {-r} es la excepción, porque ya termina en {o}: {para amá-lo}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        '{lhe} es indirecto y no sustituye al objeto directo: {Deus lhe deu a lei} es correcto, y {lhe dar o livro} no lo es, porque el {o} del objeto desaparece. El plural de {lhe} es {lhes}: {Deus lhes deu}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        '{consigo}, {contigo}, {conosco} y {convosco} nunca se unen al verbo: el {con} se vuelve {com} y la forma es siempre separada. Es la excepción del sistema a la que ninguna regla de cliticización llega.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        '{dar-lhe o livro} lleva los dos pronombres: {dar} + {lhe} + {o}. {Dá-lho} fusiona {lhe} y {o} en {lho} dentro de una sola palabra, y es la forma que usa el portugués bíblico arcaico.',
-      ),
-    },
+    { n: '1', text: T('{o}, {a} para el objeto directo; {lhe} para «a él, a ella».') },
+    { n: '2', text: T('En la escritura formal, la frase no empieza con pronombre pequeño.') },
+    { n: '3', text: T('Palabra negativa, {que}, {quem}, {quando}, {se}: pronombre antes.') },
   ],
   notes: [
-    {
-      label: T('Dialecto y estilo'),
-      text: T(
-        '{me dá} no es error: es el estándar de Brasil. {Dá-me} es tradicional en Portugal y en la escritura literaria, y es la forma que conserva la traducción bíblica arcaica.',
-      ),
-    },
-    {
-      label: T('El dativo del griego'),
-      text: T(
-        '{lhe} corresponde al dativo griego ({δίδω + ἡμῖν}) y al sufijo hebreo {-לֹ}. Donde el portugués bíblico escribe {a nós} o {para nós}, es el dativo del original lo que el traductor está expresando con una preposición.',
-      ),
-    },
+    { label: T('Vesti-lho'), text: T('En Lucas 15.22 el padre dice {vesti-lho}: {vesti} es orden a {vós}, y {lho} es «se lo». En portugués actual: {vistam nele} «pónganselo».') },
   ],
   examples: [
-    {
-      text: 'Deus lhe deu a lei.',
-      gloss: T('{lhe} indirecto, {a lei} el objeto directo explícito.'),
-    },
-    { text: 'Deus lhes deu a lei.', gloss: T('El plural de {lhe} es {lhes}.') },
-    { text: 'Ele me contou tudo.', gloss: T('Proclisis: el pronombre antes del verbo.') },
-    { text: 'Contou-me tudo.', gloss: T('Enclisis: la misma función, otro orden.') },
-    { text: 'Não me viu chegar.', gloss: T('Con negativo, la proclisis es obligatoria.') },
-    { text: 'Quem me viu?', gloss: T('Con interrogación, la proclisis también.') },
-    { text: 'Vi-o na rua.', gloss: T('Después de {-r}, el {o} se vuelve {lo}.') },
-    { text: 'Queria vê-lo.', gloss: T('El infinitivo en {-r} conserva el {o} de {vê-lo}.') },
-    { text: 'Fale comigo.', gloss: T('{comigo} nunca se une al verbo.') },
+    { text: 'os seus não o receberam', gloss: T('Los suyos no lo recibieron.') },
+    { text: 'Disse-lhe Jesus: Eu sou o caminho', gloss: T('Le dijo Jesús: Yo soy el camino.') },
+    { text: 'eu vo-lo teria dito', gloss: T('Yo os lo habría dicho.') },
+    { text: 'e, correndo, lançou-se-lhe ao pescoço, e o beijou', gloss: T('Y, corriendo, se echó a su cuello y lo besó.') },
   ],
   tables: [
-    {
-      caption: T('Proclisis, enclisis y mesóclisis'),
-      head: ['Contexto', 'Brasil', 'Portugal / literário'],
-      rows: [
-        ['afirmativo', 'me dá', 'dá-me'],
-        ['negativo', 'não me viu', 'não me viu'],
-        ['interrogativo', 'Quem me viu?', 'Quem me viu?'],
-        ['antigo', 'me dirás', 'dir-me-ás'],
-      ],
-    },
-    {
-      caption: T('Lo que cambia después de {-r}, {-s}, {-z}'),
-      head: ['Verbo', 'Sem clítico', 'Com clítico'],
-      rows: [
-        ['amar', 'amar o livro', 'amá-lo'],
-        ['ver', 'ver a casa', 'vê-la'],
-        ['fazer', 'fazer o pão', 'fazê-lo'],
-      ],
-    },
-    {
-      caption: T('Pronombres que no se unen'),
-      head: ['Forma', 'Vem de', 'Por que não gruda'],
-      rows: [
-        ['consigo', 'com + sigo', 'o {con} vira {com}'],
-        ['conosco', 'com + nós', 'idem'],
-        ['convosco', 'com + vós', 'idem'],
-      ],
-    },
+    { caption: T('Los pronombres pequeños'), head: [T('Persona'), T('Objeto directo'), T('«A alguien»'), T('Con «con»')], rows: [['eu', 'me', 'me', 'comigo'], ['tu', 'te', 'te', 'contigo'], ['ele, ela', 'o, a', 'lhe', 'com ele, com ela'], ['nós', 'nos', 'nos', 'conosco'], ['vós', 'vos', 'vos', 'convosco'], ['eles, elas', 'os, as', 'lhes', 'com eles, com elas']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué frase sigue la escritura formal?'), options: [T('Ele não viu-o.'), T('Ele não o viu.'), T('O viu ele não.')], answer: 1, explanation: T('{não} atrae el pronombre delante del verbo.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Cambia {a Pedro} por un pronombre: «Jesus disse a Pedro» pasa a «Jesus ___ disse».'), answer: 'lhe', hint: T('Es «a él».'), explanation: T('{a Pedro} responde a «¿a quién?», y por eso es {lhe}.') },
+    { kind: 'choose', prompt: T('{amar} + {o} da:'), options: [T('amar-o'), T('amá-lo'), T('amá-no')], answer: 1, explanation: T('La {-r} cae y {o} pasa a {lo}. El acento guarda la fuerza de la vocal.') },
+    { kind: 'match', prompt: T('Une el pronombre con su sentido.'), pairs: [{ a: 'conosco', b: T('con nosotros') }, { a: 'lhes', b: T('a ellos') }, { a: 'vo-lo', b: T('eso a vosotros') }, { a: 'lho', b: T('eso a él') }], answer: [0, 1, 2, 3], explanation: T('Los dos últimos juntan dos pronombres en una palabra.') },
   ],
 };

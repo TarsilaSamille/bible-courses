@@ -2,162 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
-  title: T('O alfabeto e a pronúncia do latim'),
-  subtitle: T('v = «u» de {vicus}, c e g, h muda — como soa'),
+  title: T('O alfabeto e a pronúncia'),
+  subtitle: T('lux, pax, cælum, agnus'),
   section: T('O alfabeto e a pronúncia'),
-  body: C(`## A face do alfabeto
+  bibleRef: ['GEN.1.3', 'LUK.2.14'],
+  body: C(`O latim se escreve com o nosso alfabeto. Esta edição da Vulgata, a Bíblia latina, junta {ae} em {æ} e {oe} em {œ}, e escreve {j} onde outros livros põem {i}: {Jesus} ou {Iesus}.
 
-O latim usa as 23 letras do alfabeto latino, sem {j}, sem {u} consonantal e sem {w}. Não há acentos: o que distingue {a} de {ă}, ou {e} de {ĕ}, é apenas a posição na sílaba. Para o principiante basta saber que vogais breves e longas mudam o peso da sílaba:
+## Dois modos de ler
 
-- {ă} seguida de uma só consoante: {ă-mat};
-- {ā} seguida de duas ou mais: {āc-tus};
-- {ē} longa quase sempre fechada: {rēg-num}; {ĕ} breve aberta: {lĕ-git};
-- {ŏ} em pausa, {ō} dentro de palavra: {ĕ-gŏ}, {flō-rum}.
+Há a pronúncia da Igreja, próxima do italiano, e a clássica, reconstruída pelos estudiosos. Aqui seguimos a da Igreja.
 
-Quem fala português ou espanhol vai errar em seis pontos:
+## As vogais
 
-{c} = {k} ante {a, o, u}; = «g» ante {e, i, y}: {Cĭ-vĭtas}, Cēsar;
-{g} = {g} ante {a, o, u}; = «j» ante {e, i, y}: {genus}, {Gĕnĕ-sis};
-{h} é sempre muda: {homo} lê-se «ômo», habet «ábet»;
-{v} soa como o {u} de {vicus}: {vĕ-nĕ-rĕ}, {vŏ-cābŭlum};
-{i} e {u} são consoantes antes de vogal: {iam}, {uă-tĕr};
-{x} vale {cs}: {dix-it}, axis.
+{a}, {e}, {i}, {o}, {u} soam sempre claras. {æ} e {œ} soam como «é»: {cælum} «céu».
 
-## Vogais e semivogais
+## As consoantes
 
-As cinco vogais {a, e, i, o, u} formam ditongos e hiatos. {ae} e {oe} não são ditongos: são grafias alternativas de {a} e {e} longas, e {ei} nunca é ditongo — é {e̱i}, e breve mais i. Em {deus} pronuncia-se «deus» com o {e} breve: é o exemplo mais famoso do latim e a prova de que o grego θεός não sobreviveu intacto.
+Antes de {e}, {i}, {æ} e {œ}, o {c} soa «tch», como em {pacem} «paz», e o {g} soa «dj», como em {regina} «rainha». Nos outros casos são duros: {corpus} «corpo». {gn} soa «nh»: {agnus} «cordeiro». {ti} antes de vogal soa em geral «tsi»: {gratia} «graça». O {j} soa como o «i» de «iate», e o {h} costuma ser mudo.
 
-## O que ler em voz alta
+## A sílaba forte
 
-Diga sem hesitar:
-
-{Deus} — viam — {Deus verbum} — {Deus verbum caro} — {In principio erat Verbum}.
-
-Cada palavra já está marcada: o que aparece clicável na tela deixa você consultar a glosa passando o mouse.`),
+Palavra de duas sílabas tem força na primeira: TÉR-ra. Nas mais longas, ela cai na penúltima, se esta é longa, como em pec-CÁ-tum, ou na sílaba anterior, como em Á-ni-ma.`),
   vocab: [
-    V('Deus', 'Deus', 'Deus'),
-    V('Dominus', 'Dominus', 'Senhor'),
-    V('verbum', 'verbum', 'palavra'),
-    V('homo', 'homo', 'homem (h muda)'),
-    V('via', 'via', 'caminho, via'),
-    V('lux', 'lux', 'luz'),
-    V('terra', 'terra', 'terra'),
-    V('aqua', 'aqua', 'água'),
-    V('mater', 'mater', 'mãe'),
-    V('pater', 'pater', 'pai'),
-    V('filius', 'filius', 'filho'),
-    V('vita', 'vita', 'vida'),
-    V('mundus', 'mundus', 'mundo'),
-    V('cor', 'cor', 'coração'),
-    V('genus', 'genus', 'gente, raça (g = j)'),
-    V('vicus', 'vicus', 'aldeia (v = u)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Como soa o {v} de {vicus}?'),
-    options: [
-      T('Como o «v» de «viva» em português'),
-      T('Como o «u» de «você»'),
-      T('Muda'),
-      T('Como o «b» de «bom»'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Em {genus} «gente, raça», o {g} inicial soa como…'),
-      options: [
-        T('{g} dura, como em {gallus}'),
-        T('meia-vogal, como o «i» de «gente»'),
-        T('{k} dura'),
-        T('{h} brasileira'),
-      ],
-      answer: 1,
-      hint: T('Regra §1: {g} antes de {e, i}.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Escreva com letra latina o som «ômo» de {homo}: h_ _ _o'),
-      answer: 'omo',
-      hint: T('O {h} do latim nunca soa.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a palavra ao seu valor>'),
-      pairs: [
-        { a: T('Civitas'), b: T('«ki» — c = k ante i') },
-        { a: T('Dixit'), b: T('«dicsit» — x = cs') },
-        { a: T('Habet'), b: T('«ábet» — h muda') },
-        { a: T('Genus'), b: T('«yenus» — g = j ante e') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('lux', 'lux', 'luz (f., gen. lucis)'),
+    V('pax', 'pax', 'paz (f., gen. pacis)'),
+    V('cælum', 'cælum', 'céu (n.)'),
+    V('terra', 'terra', 'terra (f.)'),
+    V('agnus', 'agnus', 'cordeiro (m.)'),
+    V('gratia', 'gratia', 'graça (f.)'),
+    V('regina', 'regina', 'rainha (f.)'),
+    V('corpus', 'corpus', 'corpo (n., gen. corporis)'),
+    V('anima', 'anima', 'alma (f.)'),
+    V('peccatum', 'peccatum', 'pecado (n.)'),
   ],
   rules: [
-    { n: '1', text: T('{c} e {g} mudam de valor diante de {e, i, y}: {genus} soa «yenus».') },
-    { n: '2', text: T('{h} nunca soa e {v} sempre soa como {u}: habet, {vicus}.') },
-    {
-      n: '3',
-      text: T('Vogal breve seguida de uma só consoante; vogal longa seguida de duas ou mais.'),
-    },
-    {
-      n: '4',
-      text: T('{ae} e {oe} são vogais longas, nunca ditongos; {ei} é {e} breve mais {i}.'),
-    },
-    {
-      n: '5',
-      text: T('{i} e {u} viram consoantes [j] e [w] antes de vogal: {iam} «já», {uăter}.'),
-    },
+    { n: '1', text: T('{æ} e {œ} soam «é».') },
+    { n: '2', text: T('{c} e {g} mudam de som antes de {e}, {i}, {æ} e {œ}.') },
+    { n: '3', text: T('Com duas sílabas, a força cai na primeira.') },
   ],
   notes: [
-    {
-      label: T('Cuidado:'),
-      text: T(
-        'A ortografia latina não usa maiúsculas como marca de nome próprio. A Vulgata escreve {Dominus} e {Deus} com inicial maiúscula porque é um livro — não porque a palavra o exija. Siga a convenção onde for mais prático, sem crer que existe uma regra de santidade na letra.',
-      ),
-    },
-    {
-      label: T('Origem:'),
-      text: T(
-        '{Deus} vem do grego θεός e já tinha abreviado a pronúncia; por isso o {e} é breve. Palavras de origem grega conservam uma peculiaridade: Cēsar, {poēta}, {nēmō}.',
-      ),
-    },
+    { label: T('A pronúncia clássica'), text: T('Nela {c} e {g} são duros em toda posição, {v} soa como o «u» de «quatro», e {æ} soa «ai». Assim {cælum} é «cáilum».') },
   ],
   examples: [
-    { text: 'Deus', gloss: T('Deus.') },
-    { text: 'Dominus', gloss: T('O Senhor.') },
-    { text: 'verbum', gloss: T('palavra (latim neutro, 2.ª decl.)') },
-    { text: 'homo', gloss: T('homem — «ômo»') },
-    { text: 'via', gloss: T('caminho, «via»') },
-    { text: 'lux', gloss: T('luz') },
-    { text: 'terra', gloss: T('terra, país') },
-    { text: 'mater', gloss: T('mãe — «máter»') },
-    { text: 'filius', gloss: T('filho') },
-    { text: 'cor', gloss: T('coração') },
+    { text: 'Fiat lux.', gloss: T('Haja luz.') },
+    { text: 'in terra pax hominibus', gloss: T('Na terra paz aos homens.') },
+    { text: 'Ecce agnus Dei', gloss: T('Eis o cordeiro de Deus.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Consoantes de valor enganoso'),
-      head: [T('Letra'), T('Valor'), T('Exemplo')],
-      rows: [
-        ['c', T('k ante a, o, u; «g» ante e, i, y'), 'Civĭtas, Cēsar'],
-        ['g', T('«g» ante a, o, u; «j» ante e, i, y'), 'Galla, genus'],
-        ['h', T('muda'), 'homo, habet'],
-        ['v', T('soa como «u» (labial)'), 'vicus, vōx'],
-        ['x', T('vale «cs»'), 'dixit, axis'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Vogais: breve e longa'),
-      head: [T('Vogal'), T('Breve'), T('Longa')],
-      rows: [
-        ['a', 'ăgrĭ', 'māter'],
-        ['e', 'rĕgĕna', 'rēgnum'],
-        ['i', 'fĭlĭus', 'vīnum'],
-        ['o', 'mŏdŭs', 'nōvus'],
-        ['u', 'pŭer', 'cūr'],
-      ],
-    },
+    { caption: T('Sons da pronúncia da Igreja'), head: [T('Letra'), T('Som'), T('Exemplo')], rows: [['æ, œ', T('é'), 'cælum'], ['c + e, i, æ, œ', T('tch'), 'pacem'], ['g + e, i, æ, œ', T('dj'), 'regina'], ['gn', T('nh'), 'agnus'], [T('ti + vogal'), T('tsi'), 'gratia'], ['sc + e, i', T('x de xícara'), 'scio'], ['ch', T('k'), 'Christus']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Na pronúncia da Igreja, o {c} de {pacem} soa:'), options: [T('k'), T('tch'), T('s')], answer: 1, explanation: T('Depois do {c} vem {e}, e aí ele fica «tch».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escreva em latim «luz»: «Fiat ___».'), answer: 'lux', hint: T('Tem três letras e termina em som «ks».'), explanation: T('{lux} é «luz». O {x} latino soa «ks».') },
+    { kind: 'choose', prompt: T('Onde cai a força em {terra}?'), options: [T('na última sílaba'), T('na primeira sílaba'), T('nas duas por igual')], answer: 1, explanation: T('Palavras de duas sílabas têm a força na primeira.') },
+    { kind: 'match', prompt: T('Ligue a palavra ao som na pronúncia da Igreja.'), pairs: [{ a: 'cælum', b: T('tchélum') }, { a: 'agnus', b: T('ánhus') }, { a: 'gratia', b: T('grátsia') }, { a: 'corpus', b: T('córpus') }], answer: [0, 1, 2, 3], explanation: T('{c} é «tch» antes de {æ}, mas duro antes de {o}; {gn} e {ti} + vogal têm som próprio.') },
   ],
 };

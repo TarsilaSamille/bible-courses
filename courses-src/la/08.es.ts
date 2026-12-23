@@ -3,188 +3,60 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 8,
   title: T('La tercera declinación'),
-  subtitle: T('{rex, regis} — el nominativo engaña, el genitivo no'),
+  subtitle: T('rex, regis; nomen, nominis'),
   section: T('Declinaciones y el verbo sum'),
-  body: C(`## Cómo se reconoce
+  bibleRef: ['JHN.19.19', 'GEN.1.4', 'MAT.28.19'],
+  body: C(`La tercera declinación reúne nombres de los tres géneros, y el nominativo no tiene un final fijo: {rex} «rey», {homo} «hombre», {nomen} «nombre».
 
-La tercera declinación es la más poblada del latín: contiene el vocabulario más abstracto, los nombres de agente y los neutros en {-ium}. Se reconoce por un par de propiedades que bastan para clasificar cualquier palabra:
+## El genitivo muestra la base
 
-1. El **nominativo** termina en consonante, o en {-as}, {-os}, {-er}, {-or}, {-es} — {rex}, {civitas}, {canis}, {miles}, {lumen};
-2. El **genitivo singular** termina en {-is} o {-os} — {regis}, {civitatis}, {canis}, {militis}, {luminis}.
+El genitivo termina en {-is}. Quita ese final y tienes la base: {rex, regis}, base {reg-}; {homo, hominis}, base {homin-}. Los demás casos nacen de ella: {regem}, {hominem}. Por eso se aprende el nombre con el genitivo y el género.
 
-Si ves un {-is} en el genitivo singular, es tercera declinación casi siempre. Por eso la tabla de la tercera es la que se memoriza primero.
+## Masculinos y femeninos
 
-## El tema: dos vocales en juego
+Acusativo en {-em}, dativo en {-i}, ablativo en {-e}. En plural, {-es} sirve al nominativo y al acusativo: {reges}.
 
-La dificultad real de la tercera está en el **imperfecto**, y el problema se ve ya en {rex, regis}. El tema es {reg-}, y el nominativo tiene {e} + {x}; en el genitivo aparece {e} + {i}. Lo que ocurre es que la {x} representa una {ks} que el latín unas veces escribe {x} y otras {c} — así que el mismo tema tiene dos disfraces.
+## Neutros
 
-Simplificando: el genitivo singular muestra el tema más el {is}. Compara:
+Como todo neutro, tienen nominativo y acusativo iguales: {nomen}. En plural terminan en {-a}: {nomina}.
 
-- {rex, regis} — tema {reg-}, pero el nominativo tiene {x};
-- {miles, militis} — tema {mīlit-} (vocal larga);
-- {lumen, luminis} — tema {lūmin-} (vocal larga).
+## El grupo con -i-
 
-En los dos últimos la vocal del tema es larga, y por eso la {i} del genitivo es breve y la forma pesa más.
-
-## El plural
-
-El plural cambia el final del tema por {ēs} y alarga la vocal final. El problema aparece en el **nominativo y el genitivo plural**, que siguen temas distintos:
-
-| Singular | Gen. sg. | Nom. pl. | Gen. pl. |
-|---|---|---|---|
-| rēx | rēgis | rēgēs | rēgum |
-| mīles | mīlitis | mīlitēs | mīlitum |
-| lūmen | lūminis | lūmina | lūminum |
-| pars | partis | partēs | partium |
-| canis | canis | canēs | canum |
-
-Fíjate en {pars} → {partium} y en {canis} → {canum}: unos temas añaden {i} antes del sufijo {um} y otros no. La razón histórica es que algunos temas tenían {i} en su origen y otros no. No hay regla — solo la forma.
-
-## Los sustantivos en -ius
-
-Un grupo de neutros tiene {i} en el genitivo singular e {ium} en el plural: {bellum, belli} pero {bellōrum}, {verbum, verbī} pero {verbōrum}, {civis, civis} pero {cīvium}, {hostis, hostis} pero {hostium}. Son los **i-stem**, y sus formas son regulares una vez aprendida la regla: genitivo y dativo plural llevan {i} + {um}.
-
-El sustantivo más famoso del grupo es {civitas} «ciudad» — y es precisamente el que usa la Vulgata al hablar de la ciudad de {Hierusalem}: {Ierusalem, quae est civitas Iudaeae}.
-
-## Qué hace la Vulgata con la tercera declinación
-
-Los nombres que dominan el Nuevo Testamento en latín son casi todos de tercera: {lux} y {lumen}, {caro} «carne», {salvator} «salvador», {pax} «paz», {fides} «fe», {spes} «esperanza», {mors} «muerte». Si aprendes la tercera declinación, aprendes el vocabulario central de la fe cristiana.`),
+Algunos nombres tienen genitivo plural en {-ium}: {mons, montis} «monte», {montium}; {nox, noctis} «noche», {noctium}. Neutros como {mare, maris} «mar» tienen ablativo en {-i} y plural en {-ia}: {mari}, {maria}.`),
   vocab: [
-    V('rex', 'rex', 'rey (x = cs)'),
-    V('regnum', 'regnum', 'reino'),
-    V('corpus', 'corpus', 'cuerpo'),
-    V('lumen', 'lumen', 'luz, claridad'),
-    V('miles', 'miles', 'soldado'),
-    V('canis', 'canis', 'perro'),
-    V('gens', 'gens', 'nación, gente'),
-    V('urbs', 'urbs', 'ciudad'),
-    V('pars', 'pars', 'parte (i-stem)'),
-    V('mors', 'mors', 'muerte'),
-    V('amor', 'amor', 'amor'),
-    V('pastor', 'pastor', 'pastor'),
-    V('flos', 'flos', 'flor'),
-    V('nomen', 'nomen', 'nombre'),
-    V('hostis', 'hostis', 'enemigo (i-stem)'),
-    V('civitas', 'civitas', 'ciudad, estado'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué revela el genitivo {regis} sobre la forma {rex}?'),
-    options: [
-      T('Que el tema es {reg-} y la {x} del nominativo esconde un {cs}'),
-      T('Que {rex} es de segunda declinación'),
-      T('Que {rex} es un verbo'),
-      T('Que el genitivo nunca coincide con el tema'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál de estos i-stem tiene genitivo plural en {ium}?'),
-      options: [T('{canum}'), T('{mīlitum}'), T('{cīvium}'), T('{rēgum}')],
-      answer: 2,
-      hint: T('Regla §4: los i-stem llevan {i} antes del sufijo {um}.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Genitivo singular de {corpus}: corp_ _'),
-      answer: 'corporis',
-      hint: T('Tema {corpor-} + {is}, con {u} breve: «corpŏris».'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el nominativo con el genitivo singular'),
-      pairs: [
-        { a: T('lumen'), b: T('lūminis — tema con vocal larga') },
-        { a: T('civitas'), b: T('civitatis — tema simple') },
-        { a: T('miles'), b: T('mīlitis — como en mīles mīlitum') },
-        { a: T('flos'), b: T('flōris — x por el z griego') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('rex', 'rex', 'rey (m., gen. regis)'),
+    V('homo', 'homo', 'hombre, ser humano (m., gen. hominis)'),
+    V('pater', 'pater', 'padre (m., gen. patris)'),
+    V('mater', 'mater', 'madre (f., gen. matris)'),
+    V('frater', 'frater', 'hermano (m., gen. fratris)'),
+    V('caro', 'caro', 'carne (f., gen. carnis)'),
+    V('veritas', 'veritas', 'verdad (f., gen. veritatis)'),
+    V('civitas', 'civitas', 'ciudad (f., gen. civitatis)'),
+    V('nomen', 'nomen', 'nombre (n., gen. nominis)'),
+    V('mons', 'mons', 'monte (m., gen. montis)'),
+    V('nox', 'nox', 'noche (f., gen. noctis)'),
+    V('mare', 'mare', 'mar (n., gen. maris)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Nominativo en consonante + genitivo singular en {-is} = tercera declinación.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'El genitivo singular es tema + {is}: es la forma más segura de hallar el tema real.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'La {x} del nominativo puede esconder {c} o {g}: {rex} = {regs}, {flos} = {flōs} (griego φλόξ).',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'En los i-stem, el genitivo y el dativo plural llevan {i} antes de {um}: {cīvium}, {hostium}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T('En plural, dativo y ablativo son idénticos en {ibus}: {rēgibus}, {civibus}.'),
-    },
+    { n: '1', text: T('Genitivo sin {-is}: la base del nombre.') },
+    { n: '2', text: T('Masculino y femenino: {-em}, {-i}, {-e}; plural {-es}.') },
+    { n: '3', text: T('Neutro: nominativo y acusativo iguales, plural en {-a}.') },
   ],
   notes: [
-    {
-      label: T('La suma de los temas:'),
-      text: T(
-        'El latín tiene, en casi todos los sustantivos, tres temas: el **nominal** (del nominativo), el **genital** (del genitivo) y el **vocativo** (del singular). El latín es una **lengua de tres temas**, y por eso el dativo singular nunca sale del tema del nominativo: {rēgī} viene de {rēx} + {ī}, no de {reg-}.',
-      ),
-    },
-    {
-      label: T('Cuidado con:'),
-      text: T(
-        'Algunos i-stem solo revelan su naturaleza en el plural. El latín los tiene en {pars}, {mīles}, {cīvis} y {equus} — y todos se comportan de manera distinta. La única forma es aprenderlos: {partium} y {mīlitum} van por su lado, y el texto no avisa.',
-      ),
-    },
+    { label: T('No confundas los finales'), text: T('{-is} es genitivo singular en la tercera ({regis} «del rey»), pero dativo y ablativo plural en la primera y la segunda ({servis} «a los siervos»). Saber la declinación del nombre evita el error.') },
   ],
   examples: [
-    { text: 'rex', gloss: T('rey (nom. singular)') },
-    { text: 'regis', gloss: T('del rey (gen. singular) — el tema a la vista') },
-    { text: 'regem', gloss: T('al rey (acus. singular)') },
-    { text: 'rege', gloss: T('por el rey (abl. singular), {e} breve') },
-    { text: 'regum', gloss: T('de los reyes (gen. plural)') },
-    { text: 'regibus', gloss: T('a los reyes, con los reyes (dat./abl. pl.)') },
-    { text: 'lumen', gloss: T('luz — neutro puro, nom. = acus.') },
-    { text: 'corpus', gloss: T('cuerpo — tema {corpor-}, {u} breve') },
-    { text: 'civitas', gloss: T('ciudad — «la ciudad de Judea»') },
-    { text: 'pars', gloss: T('parte — genitivo plural {partium}') },
+    { text: 'Jesus Nazarenus, Rex Judæorum', gloss: T('Jesús Nazareno, Rey de los Judíos.') },
+    { text: 'Et vidit Deus lucem', gloss: T('Y Dios vio la luz.') },
+    { text: 'in nomine Patris, et Filii', gloss: T('En el nombre del Padre y del Hijo.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Tercera declinación: {rex, regis} (tema consonante)'),
-      head: [T('Caso'), T('Singular'), T('Plural')],
-      rows: [
-        ['Nom.', 'rēx', 'rēgēs'],
-        ['Voc.', 'rēx', 'rēgēs'],
-        ['Gen.', 'rēgis', 'rēgum'],
-        ['Dat.', 'rēgī', 'rēgibus'],
-        ['Acu.', 'rēgem', 'rēgēs'],
-        ['Abl.', 'rēge', 'rēgibus'],
-      ],
-    },
-    {
-      caption: T(
-        'Tabla 2 — Tercera declinación: i-stem ({civis, civis}) y neutro ({lumen, luminis})',
-      ),
-      head: [T('Caso'), T('i-stem'), T('Neutro'), T('Nota')],
-      rows: [
-        ['Nom.', 'civis', 'lūmen', T('neutro puro')],
-        ['Gen.', 'civis', 'lūminis', T('¿aquí {i} breve o larga?')],
-        ['Dat.', 'civi', 'lūminī', T('= ablativo')],
-        ['Acu.', 'civem', 'lūmen', T('= nominativo')],
-        ['Abl.', 'cive', 'lūmine', T('{e} breve')],
-        ['Gen. pl.', 'cīvium', 'lūminum', T('la {i} de los i-stem')],
-        ['Nom. pl.', 'civēs', 'lūmina', T('neutro: {a} breve')],
-      ],
-    },
+    { caption: T('La tercera declinación'), head: [T('Caso'), 'Sing. m., f.', 'Plur. m., f.', 'Sing. n.', 'Plur. n.'], rows: [[T('Nominativo'), 'rex', 'reges', 'nomen', 'nomina'], [T('Genitivo'), 'regis', 'regum', 'nominis', 'nominum'], [T('Dativo'), 'regi', 'regibus', 'nomini', 'nominibus'], [T('Acusativo'), 'regem', 'reges', 'nomen', 'nomina'], [T('Ablativo'), 'rege', 'regibus', 'nomine', 'nominibus']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cuál es la base de {homo, hominis}?'), options: [T('hom-'), T('homo-'), T('homin-')], answer: 2, explanation: T('Se quita {-is} del genitivo. El nominativo, solo, engaña.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «in ___ Patris» («en nombre del Padre»; usa {nomen}).'), answer: 'nomine', hint: T('Ablativo singular, con la base del genitivo.'), explanation: T('La base es {nomin-}, y el ablativo de esta declinación termina en {-e}.') },
+    { kind: 'choose', prompt: T('{lucem} es:'), options: [T('nominativo singular'), T('genitivo plural'), T('acusativo singular')], answer: 2, explanation: T('{-em} es el acusativo singular. El nominativo es {lux} y un genitivo plural terminaría en {-um}.') },
+    { kind: 'match', prompt: T('Une el nominativo con el genitivo.'), pairs: [{ a: 'rex', b: 'regis' }, { a: 'caro', b: 'carnis' }, { a: 'mons', b: 'montis' }, { a: 'veritas', b: 'veritatis' }], answer: [0, 1, 2, 3], explanation: T('El genitivo revela la base que el nominativo esconde.') },
   ],
 };

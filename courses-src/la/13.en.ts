@@ -3,189 +3,62 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 13,
   title: T('The fourth and fifth declensions'),
-  subtitle: T('{manus, -ūs} and {diēs, -eīs} — the two declensions that close the system'),
+  subtitle: T('fructus, manus, cornu; dies, fides'),
   section: T('Declensions and the verb sum'),
-  body: C(`## The fourth declension
+  bibleRef: ['LUK.23.46', 'PSA.117.24', '1CO.13.13'],
+  body: C(`These two declensions have few nouns, but very common ones.
 
-The fourth gathers almost only masculine and neuter nouns, and its theme ends in *-u*. The model is {manus, -ūs} «hand»; {manus} is ambiguous, and gender shows in the nominative: masculine {manus}, neuter {manus, -ūs}, like {genus} «kind, race» and {corpus} «body».
+## The fourth: fructus
 
-The theme vowel is long almost everywhere, so nominative and genitive look alike: {manus} against {manūs}. The dative singular takes {uī} and the ablative {ū} so that the genitive {ūs} stays free.
+Nominative and genitive are both written {fructus} "fruit". Nearly all cases have {u}: {fructum}, {fructui}, {fructuum}. Most are masculine: {spiritus} "spirit", {vultus} "face". {manus} "hand" is feminine: {manus mea}.
 
-| Case | Singular | Plural |
-|---|---|---|
-| Nom. | manŭs | manūs |
-| Gen. | manūs | manuum |
-| Dat. | manuī | manibus |
-| Acc. | manum | manūs |
-| Abl. | manū | manibus |
+## Neuters of the fourth
 
-The accusative plural repeats the nominative plural, as in the first and second: {canī} «dogs», {manūs} «hands».
+They are rare: {cornu} "horn", {genu} "knee". The plural ends in {-ua}: {cornua}.
 
-## The fifth declension
+## The fifth: dies
 
-The fifth ends in {-ēs} and is almost entirely feminine. The model is {diēs, diēī} «day», which may be masculine or feminine; {rēs, reī} «thing, matter», {spēs, speī} «hope» and {fidēs, fideī} «faith» are feminine.
+{dies} "day", genitive {diei}. The {e} appears in every case. {res} "thing", {fides} "faith" and {spes} "hope" are feminine.
 
-| Case | Singular | Plural |
-|---|---|---|
-| Nom. | diēs | diēs |
-| Gen. | diēī | diērum |
-| Dat. | diēī | diēbus |
-| Acc. | diem | diēs |
-| Abl. | diē | diēbus |
+## The gender of dies
 
-Only the accusative {diem} and the ablative {diē} differ, and both are short: the heavy forms are the genitive and dative {diēī}.
+{dies} is usually masculine. In the singular it can also be feminine, above all for an appointed day: {in illa die} "on that day".
 
-## Reading
+## Domus
 
-{Īn manūs tuās} «into your hands» (Luke 23:46) — preposition plus ablative of place without motion, the fixed liturgical phrase. {Per omnia saecula saeculōrum} «for all ages of ages» — fourth-declension plural with a genitive on a genitive. {Fidēs, spēs, caritās} «faith, hope, love» (1 Corinthians 13:13) — three fifth-declension nouns in a row.
-
-## What to take away
-
-Fourth and fifth close the system without inventing new endings: {-ibus} repeats the third, {-ēs} repeats nothing, and every plural still ends in {-s}.`),
+{domus} "house" is feminine and mixes the fourth and the second: accusative {domum}, ablative {domo}, genitive {domus}.`),
   vocab: [
-    V('manus', 'manus', 'hand (nom. sg.)'),
-    V('manūs', 'manus', 'of the hand (gen. sg.) / hands (nom. and acc. pl.)'),
-    V('manuī', 'manus', 'to the hand (dat. sg.)'),
-    V('manum', 'manus', 'the hand (acc. sg.)'),
-    V('manuum', 'manus', 'of the hands (gen. pl.)'),
-    V('manibus', 'manus', 'to the hands (dat. pl.) / with the hands (abl. pl.)'),
-    V('cornu', 'cornu', 'horn, corner (of the moon)'),
-    V('genus', 'genus', 'kind, race, class'),
-    V('corpus', 'corpus', 'body'),
-    V('diēs', 'dies', 'day'),
-    V('diēī', 'dies', 'of the day (gen. sg.)'),
-    V('diēbus', 'dies', 'on the days (dat./abl. pl.)'),
-    V('rēs', 'res', 'thing, matter, deed'),
-    V('spēs', 'spes', 'hope'),
-    V('fidēs', 'fides', 'faith, trust, loyalty'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {in manibus}, what case is {manibus} and why?'),
-    options: [
-      T('Ablative plural: after {in}, the place where takes the ablative'),
-      T('Dative plural: {in} governs the dative'),
-      T('Genitive plural: {-ibus} is genitive in this declension'),
-      T('Accusative plural: nominative and accusative are identical'),
-    ],
-    answer: 0,
-    hint: T('Rule §2: {-ibus} is ambiguous, but the preposition decides.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Genitive singular of {manus}: man_'),
-      answer: 'ūs',
-      hint: T('It is the nominative ending, but with the long vowel.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which phrase uses the ablative of place?'),
-      options: [
-        T('{in manibus tuīs} — in your hands'),
-        T('{manum tuam tenet} — he holds your hand'),
-        T('{manus puerī} — the boy’s hand'),
-        T('{manibus dat} — he gave the hands'),
-      ],
-      answer: 0,
-      hint: T('Rule §3: place where takes {in} plus ablative.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Translate {fīdēs, spēs, caritās}.'),
-      answer: 'faith, hope, love',
-      hint: T('Three feminine nouns of the fifth declension.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the form to its case'),
-      pairs: [
-        { a: T('manuī'), b: T('dative singular (4th)') },
-        { a: T('manū'), b: T('ablative singular (4th)') },
-        { a: T('diēī'), b: T('genitive singular (5th)') },
-        { a: T('manuum'), b: T('genitive plural (4th)') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('fructus', 'fructus', 'fruit (m., gen. fructus)'),
+    V('manus', 'manus', 'hand (f., gen. manus)'),
+    V('spiritus', 'spiritus', 'spirit, breath (m., gen. spiritus)'),
+    V('cornu', 'cornu', 'horn (n., gen. cornus)'),
+    V('domus', 'domus', 'house (f., gen. domus)'),
+    V('dies', 'dies', 'day (m. or f., gen. diei)'),
+    V('res', 'res', 'thing (f., gen. rei)'),
+    V('fides', 'fides', 'faith (f., gen. fidei)'),
+    V('spes', 'spes', 'hope (f., gen. spei)'),
+    V('caritas', 'caritas', 'love, charity (f., gen. caritatis)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('The fourth declension takes {-u} themes: {manus}, {genus}, {corpus}, {cornu}.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'Dative and ablative plural end in {-ibus}, as in the first and third: {puellīs}, {rēgibus}, {manibus}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The fifth declension is nearly all feminine, with {-ē} themes: {rēs, reī}, {spēs, speī}, {fidēs, fideī}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Nominative and accusative plural coincide in every declension; the final vowel marks the function: {puellās} accusative, {puellae} genitive or dative.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Only {diēs} and a few nouns ({sēs, merīdiēs, aliēs}...) are gender-ambiguous; the rest reveal gender in the nominative.',
-      ),
-    },
+    { n: '1', text: T('Fourth: genitive {-us}, accusative {-um}, ablative {-u}.') },
+    { n: '2', text: T('Fifth: genitive {-ei}, accusative {-em}, ablative {-e}.') },
+    { n: '3', text: T('{manus} and {domus} are feminine, in spite of the ending {-us}.') },
   ],
   notes: [
-    {
-      label: T('The macron marks a long vowel, not an extra syllable.'),
-      text: T(
-        'Vulgate texts appear without macrons. They are here so that you can see that {manus} and {manūs} share vowel and syllable but differ in weight. People transcribing Latin today usually leave them out.',
-      ),
-    },
-    {
-      label: T('The fifth declension is nearly a tomb.'),
-      text: T(
-        'Of the thousands of nouns that once existed, the fifth keeps very few in use: {rēs}, {spēs}, {fidēs}, {quiēs} «rest», {pēs} «foot», {sēs} «seat» and {āles} «wing». They form the {fidēs, spēs, caritās} of 1 Corinthians 13 and the {quiēs} of the Beatitudes. Learn the whole paradigm and a full declension comes almost free.',
-      ),
-    },
+    { label: T('One -us, three declensions'), text: T('{servus} is second, {fructus} fourth and {corpus} third. The genitive separates them: {servi}, {fructus}, {corporis}.') },
   ],
   examples: [
-    { text: 'in manūs tuās', gloss: T('into your hands (Luke 23:46)') },
-    { text: 'per omnia saecula saeculōrum', gloss: T('for all ages of ages (liturgical)') },
-    { text: 'fīdēs, spēs, caritās', gloss: T('faith, hope, love (1Cor 13:13)') },
-    { text: 'manus tuae', gloss: T('your hands (gen. pl.)') },
-    { text: 'diei illius', gloss: T('of that day (gen. sg. + gen. sg.)') },
-    { text: 'rēs pūblica', gloss: T('the commonwealth, public affairs') },
-    { text: 'spēs nostra', gloss: T('our hope (nom. sg.)') },
-    { text: 'in manibus eius', gloss: T('in his hands (masculine possessor)') },
+    { text: 'Pater, in manus tuas commendo spiritum meum.', gloss: T('Father, into your hands I commit my spirit.') },
+    { text: 'Hæc est dies quam fecit Dominus', gloss: T('This is the day that the Lord has made.') },
+    { text: 'Nunc autem manent fides, spes, caritas', gloss: T('But now faith, hope and love remain.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Fourth declension: {manus, -ūs}'),
-      head: [T('Case'), T('Singular'), T('Plural')],
-      rows: [
-        ['Nominativo', 'manus', 'manūs'],
-        ['Vocativo', 'manus', 'manūs'],
-        ['Genitivo', 'manūs', 'manuum'],
-        ['Dativo', 'manuī', 'manibus'],
-        ['Acusativo', 'manum', 'manūs'],
-        ['Ablativo', 'manū', 'manibus'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Fifth declension: {diēs, -eīs}'),
-      head: [T('Case'), T('Singular'), T('Plural')],
-      rows: [
-        ['Nominativo', 'diēs', 'diēs'],
-        ['Vocativo', 'diēs', 'diēs'],
-        ['Genitivo', 'diēī', 'diērum'],
-        ['Dativo', 'diēī', 'diēbus'],
-        ['Acusativo', 'diem', 'diēs'],
-        ['Ablativo', 'diē', 'diēbus'],
-      ],
-    },
+    { caption: T('Fourth and fifth declensions'), head: [T('Case'), 'Sing.', 'Plur.', 'Sing. n.', 'Plur. n.', 'Sing.', 'Plur.'], rows: [[T('Nominative'), 'fructus', 'fructus', 'cornu', 'cornua', 'dies', 'dies'], [T('Genitive'), 'fructus', 'fructuum', 'cornus', 'cornuum', 'diei', 'dierum'], [T('Dative'), 'fructui', 'fructibus', 'cornu', 'cornibus', 'diei', 'diebus'], [T('Accusative'), 'fructum', 'fructus', 'cornu', 'cornua', 'diem', 'dies'], [T('Ablative'), 'fructu', 'fructibus', 'cornu', 'cornibus', 'die', 'diebus']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"My hand" is:'), options: [T('manus meus'), T('manus mea'), T('manus meum')], answer: 1, explanation: T('{manus} is feminine, and the adjective agrees with the gender, not the sound.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Servus in ___ est" ("the servant is in the house"; use {domus}).'), answer: 'domo', hint: T('This case follows the second declension.'), explanation: T('{in} for place takes the ablative, and that of {domus} is {domo}.') },
+    { kind: 'choose', prompt: T('What is the genitive singular of {fides}?'), options: [T('fidem'), T('fidei'), T('fidis')], answer: 1, explanation: T('{fides} belongs to the fifth declension, which makes its genitive singular in {-ei}.') },
+    { kind: 'match', prompt: T('Match the form of {fructus} with its meaning.'), pairs: [{ a: 'fructum', b: T('the fruit (direct object)') }, { a: 'fructui', b: T('to the fruit') }, { a: 'fructuum', b: T('of the fruits') }, { a: 'fructibus', b: T('to the fruits') }], answer: [0, 1, 2, 3], explanation: T('{-um} is accusative singular, and {-uum}, with two {u}s, is genitive plural.') },
   ],
 };

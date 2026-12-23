@@ -2,205 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('The perfect and its irregularities'),
-  subtitle: T('{amāvit, fēcit, dīxit} — the tense that counts from the end backwards'),
-  section: T('Verbs, tenses and first texts'),
-  body: C(`## What the perfect means
+  title: T('The perfect'),
+  subtitle: T('amavi, feci, dixi, scripsi'),
+  section: T('Verb tenses and moods'),
+  bibleRef: ['GEN.1.1', 'JHN.19.22', 'JHN.1.14'],
+  body: C(`The perfect tells what happened and was completed. It covers "I loved" and also "I have loved".
 
-Portuguese uses the perfect for two things: the past ({amei}) and the present ({já amei}). Latin, having more tenses, separates the two ideas:
+## The endings
 
-- The **imperfect** shows the action from within, under way: {amābat} «loved»;
-- The **perfect** shows the whole action, seen from its end: {amāvit} «loved».
+As a set they mark this tense and serve all four conjugations: {-i}, {-isti}, {-it}, {-imus}, {-istis}, {-erunt}. So: {amavi} "I loved", {amavisti} "you loved", {amaverunt} "they loved".
 
-The picture is of a line travelled to its end: from {amāvit} you know that {amāre} happened. The Vulgate uses the perfect throughout to narrate facts, which is why Genesis in Latin sounds dry and vigorous: {In principio creavit Deus caelum et terram}.
+## The stem
 
-## The perfect stem
+The perfect stem cannot always be guessed from the present. The first conjugation usually has {-av-}: {amo}, {amavi}. The fourth, {-iv-}: {audio}, {audivi}. Many of the second have {-u-}: {habeo}, {habui}. The others are learned one by one: {facio}, {feci}; {dico}, {dixi}; {mitto}, {misi}; {video}, {vidi}; {do}, {dedi}.
 
-The perfect has a stem of its own (the supine), which appears in no other form. For {amāre} the stem is {amātum}; for {facere} it is {factum}; for {dīcere} it is {dīctum}. The present never shows this stem — only the third singular and the third plural, and the participle.
+## The parts of the verb
 
-The perfect endings are peculiar and blend with nothing else:
+That is why the dictionary gives four forms: {amo, amare, amavi, amatum}. The third is the perfect.
 
-| Person | Ending | {amāre} | {facere} |
-|---|---|---|---|
-| 1st sg. | -ī | amāvī | fēcī |
-| 2nd sg. | -istī | amāvistī | fēcistī |
-| 3rd sg. | -it | amāvit | fēcit |
-| 1st pl. | -imus | amāvimus | fēcimus |
-| 2nd pl. | -istis | amāvistis | fēcistis |
-| 3rd pl. | -ērunt | amāvērunt | fēcērunt |
+## Two neighbouring tenses
 
-The third plural is {ērunt} or {-ēre}: the Vulgate almost always prefers {ērunt}, easier to say and to write.
-
-## The verbs that break the pattern
-
-Many verbs, high frequent, do not form the perfect from the supine stem. These are the **irregular perfects**, and they are worth more than the pattern:
-
-| Infinitive | Perfect | Note |
-|---|---|---|
-| facere | fēcī | long {i}; the commonest verb in Latin |
-| dīcere | dīxī | {x} in place of {ct} |
-| scrībere | scrīpsī | {ps} in place of {pt} |
-| legere | lēgī | long {i}, no {c} |
-| capere | cēpī | long {i}, no {c} |
-| dare | dedī | doubled {d} |
-
-Notice that almost all the irregulars have a long {ī} in the first singular — {fēcī}, {dīxī}, {lēgī}, {cēpī}, {dedī}. That is what lets you recognise them from a distance. The only exception is {bibī} «I drank», where the vowel is already long.
-
-## The pluperfect
-
-If the perfect already looks towards the end, the **pluperfect** ({fuerat}) looks at a moment before that end: «had been done» before something else took place. It is formed with the **perfect participle** plus {erat}:
-
-{Mundus ante omnia factus {erat}} «The world had been created before all things»;
-{Quod {erat} ab initio, quod {audimus} a vobis} «that which was from the beginning, which we have heard from you» (1 John 1:1).
-
-Note the pair in {1 John 1:1}: Latin renders the Greek περὶ οὗ ἀκηκόαμεν with {quod erat} plus the verb {audire} in the perfect, and the result is a phrase that sounds odd in Portuguese and is impeccable in Latin.`),
+The same stem forms the pluperfect, in {-eram}: {amaveram} "I had loved", and the future perfect, in {-ero}: {amavero} "I will have loved".`),
   vocab: [
-    V('amavit', 'amo', 'he/she loved'),
-    V('fecit', 'facio', 'he/she did, made'),
-    V('dixit', 'dico', 'he/she said'),
-    V('scripsit', 'scribo', 'he/she wrote'),
-    V('legit', 'lego', 'he read; also chose'),
-    V('vixit', 'vivo', 'he/she lived'),
-    V('cepit', 'capio', 'he/she took'),
-    V('bibit', 'bibo', 'he/she drank'),
-    V('fuit', 'sum', 'he was (irregular perfect of sum)'),
-    V('erat', 'sum', 'he/she was (imperfect)'),
-    V('fuerat', 'sum', 'he/she had been (pluperfect)'),
-    V('factus', 'facio', 'made (participle of facio)'),
-    V('creavit', 'creo', 'he/she created'),
-    V('missus', 'mitto', 'sent (participle of mitto)'),
-    V('vidit', 'video', 'he/she saw'),
-    V('audivit', 'audio', 'he/she heard'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T(
-      'In {In principio creavit Deus caelum et terram}, what does the perfect {creavit} suggest it is NOT?',
-    ),
-    options: [
-      T('That the creation is still going on now'),
-      T('That the creation was an event with a defined beginning and end'),
-      T('That the creation has not happened yet'),
-      T('That the creation was done for a purpose'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Why are {fēcī}, {dīxī}, {lēgī} and {cēpī} easy to recognise?'),
-      options: [
-        T('They all have a long {i} in the first singular'),
-        T('They all end in {ct}'),
-        T('They all have {s} in the supine'),
-        T('They all belong to the second conjugation'),
-      ],
-      answer: 0,
-      hint: T('Rule §3.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Third person plural of the perfect of {facere}: feci_ _'),
-      answer: 'fecerunt',
-      hint: T('The Vulgate prefers the ending {-ērunt} to {-ēre}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the verb to its tense'),
-      pairs: [
-        { a: T('amābat'), b: T('imperfect: action under way') },
-        { a: T('amāvit'), b: T('perfect: whole action') },
-        { a: T('factus erat'), b: T('pluperfect passive: «had been made»') },
-        { a: T('fuit'), b: T('irregular perfect of {sum}: «he was»') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('creo', 'creo', 'to create (perf. creavi)'),
+    V('do', 'do', 'to give (perf. dedi)'),
+    V('video', 'video', 'to see (perf. vidi)'),
+    V('scribo', 'scribo', 'to write (perf. scripsi)'),
+    V('habito', 'habito', 'to dwell (perf. habitavi)'),
+    V('diligo', 'diligo', 'to love (perf. dilexi)'),
+    V('misi', 'mitto', 'I sent'),
+    V('fui', 'sum', 'I was, I have been'),
+    V('feci', 'facio', 'I made, I did'),
+    V('dixi', 'dico', 'I said'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The perfect shows the whole action seen from its end; the imperfect, the action seen from within.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'The supine is the theme exclusive to the perfect: it appears only in the 3rd sg./pl. and the participle.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Irregular perfects almost always have a long {ī} in the first singular: {fēcī}, {lēgī}, {cēpī}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('The pluperfect is {perfect participle} + {erat}, never a suffix of its own.'),
-    },
-    {
-      n: '5',
-      text: T(
-        'The Vulgate prefers {-ērunt} to {-ēre} in the third plural: easier to write and to pronounce.',
-      ),
-    },
+    { n: '1', text: T('Perfect endings: {-i}, {-isti}, {-it}, {-imus}, {-istis}, {-erunt}.') },
+    { n: '2', text: T('The third part of the verb in the dictionary is the perfect.') },
+    { n: '3', text: T('Same stem: {-eram} "had", {-ero} "will have".') },
   ],
   notes: [
-    {
-      label: T('Why Latin has so many tenses:'),
-      text: T(
-        'Latin does not distinguish tense (when) from aspect (how). It encodes the **relation of the narrated period to the point of view**. A Greek speaker stumbles in translating, and Jerome improvises: sometimes he writes {ērunt} for {ēre}, sometimes he lets the Greek speak. The result is a Latin richer than Greek and a little more irregular.',
-      ),
-    },
-    {
-      label: T('The supine in Portugal:'),
-      text: T(
-        'The supine is alive in Portuguese ({vi, viu, vista}) and practically dead in Spanish. In Latin it is the central piece of the perfect: without it, {amāre} and {amātum} would have no visible link, and the perfect {amāvit} would look arbitrary.',
-      ),
-    },
+    { label: T('Perfect and imperfect side by side'), text: T('{vocavit} "he called" tells one act. {vocabat} "he was calling, he used to call" shows a habit or an act in progress. Watch the {v} and the {b}.') },
   ],
   examples: [
-    { text: 'amavit', gloss: T('he/she loved (perfect)') },
-    { text: 'fecit', gloss: T('he/she did — irregular long {i}') },
-    { text: 'dixit', gloss: T('he/she said — {x} for {ct}') },
-    { text: 'legit', gloss: T('he/she read; also «chose»') },
-    { text: 'vixit', gloss: T('he/she lived') },
-    { text: 'fuit', gloss: T('he was — {fuit} from {sum}') },
-    { text: 'fuerat', gloss: T('he had been (pluperfect)') },
-    { text: 'factus', gloss: T('made — {fact-} + suffix {-us}') },
-    { text: 'creavit', gloss: T('he created — Genesis 1:1') },
-    {
-      text: 'In principio creavit Deus caelum et terram',
-      gloss: T('«In the beginning God created heaven and earth»'),
-    },
+    { text: 'In principio creavit Deus', gloss: T('In the beginning God created.') },
+    { text: 'Quod scripsi, scripsi.', gloss: T('What I have written, I have written.') },
+    { text: 'et habitavit in nobis: et vidimus gloriam ejus', gloss: T('And he dwelt among us, and we saw his glory.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — The perfect system: indicative, future and supine perfect'),
-      head: [T('Person'), T('Perfect'), T('Perf. fut. (or old future)'), T('Supine')],
-      rows: [
-        [T('1st sg.'), 'amāvī', 'amāverō', 'amātum'],
-        [T('2nd sg.'), 'amāvistī', 'amāveris', 'amātūrum'],
-        [T('3rd sg.'), 'amāvit', 'amāverit', '—'],
-        [T('1st pl.'), 'amāvimus', 'amāverimus', '—'],
-        [T('2nd pl.'), 'amāvistis', 'amāveritis', '—'],
-        [T('3rd pl.'), 'amāvērunt', 'amāverint', '—'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Verbs with irregular perfects'),
-      head: [T('Infinitive'), T('1st sg.'), T('3rd sg.'), T('Participle')],
-      rows: [
-        ['facere', 'fēcī', 'fēcit', 'factus'],
-        ['dīcere', 'dīxī', 'dīxit', 'dīctus'],
-        ['scrībere', 'scrīpsī', 'scrīpsit', 'scrīptus'],
-        ['legere', 'lēgī', 'lēgit', 'lēctus'],
-        ['capere', 'cēpī', 'cēpit', 'captus'],
-        ['dare', 'dedī', 'dedit', 'datus'],
-        ['bibere', 'bibī', 'bibit', 'bībitus'],
-        ['vīvere', 'vīxī', 'vīxit', 'vīctus'],
-      ],
-    },
+    { caption: T('The perfect'), head: [T('Person'), 'amo', 'facio', 'dico', 'sum'], rows: [[T('I'), 'amavi', 'feci', 'dixi', 'fui'], [T('you (one)'), 'amavisti', 'fecisti', 'dixisti', 'fuisti'], [T('he, she, it'), 'amavit', 'fecit', 'dixit', 'fuit'], [T('we'), 'amavimus', 'fecimus', 'diximus', 'fuimus'], [T('you (several)'), 'amavistis', 'fecistis', 'dixistis', 'fuistis'], [T('they'), 'amaverunt', 'fecerunt', 'dixerunt', 'fuerunt']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{viderat} is:'), options: [T('he saw'), T('he had seen'), T('he will have seen')], answer: 1, explanation: T('The perfect stem {vid-} with {-erat} forms the pluperfect.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Deus hominem ___" ("God made man"; use {facio}).'), answer: 'fecit', hint: T('Perfect, third person singular; the vowel of the stem changes.'), explanation: T('The perfect of {facio} has the stem {fec-}, and "he" ends in {-it}.') },
+    { kind: 'choose', prompt: T('"You said", to one person, is:'), options: [T('dixistis'), T('dixisti'), T('dixit')], answer: 1, explanation: T('{-isti} is "you" for one person, and {-istis} for several.') },
+    { kind: 'match', prompt: T('Match the present with the perfect.'), pairs: [{ a: 'mitto', b: 'misi' }, { a: 'do', b: 'dedi' }, { a: 'sum', b: 'fui' }, { a: 'scribo', b: 'scripsi' }], answer: [0, 1, 2, 3], explanation: T('These perfects do not follow the {amavi} model and are learned one by one.') },
   ],
 };

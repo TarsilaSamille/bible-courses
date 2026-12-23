@@ -2,172 +2,69 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
+  title: T('El adverbio: el lugar en la frase'),
+  subtitle: T('já não existe, só Pedro, agora conheço'),
   section: T('El adjetivo y el adverbio'),
-  title: T('El adverbio: posición'),
-  subtitle: T('ontem cheguei tarde, y el adverbio que cierra la frase'),
-  body: C(`## El adverbio que cierra la frase
+  bibleRef: ['REV.21.1', 'MRK.4.41', 'LUK.15.21', '1CO.13.12'],
+  body: C(`El adverbio tiene más libertad que otras palabras, pero el lugar cambia el énfasis y, a veces, el sentido.
 
-El adverbio de circunstancia modificadora tiene un sitio fijo: va al final de la oración. {Ouvi tudo claramente}, {Saiu ontem à noite}, {Ficou ali por três dias}. Quien pone ese adverbio en medio llama la atención sobre él, y quien lo pone al principio está haciendo otra cosa, que es fijar el tiempo.
+## Tiempo al principio o al final
 
-Lo que cierra la oración es la circunstancia, no la cualidad. En {Falei com ele ontem} el adverbio dice cuándo, y por eso cierra. En {Ontem falei com ele} el mismo adverbio abre la frase, y la información que queda al final pasa a ser el interlocutor.
+{Ontem ele chegou}, {Ele chegou ontem} «llegó ayer». Al principio, el tiempo se vuelve escenario. La Almeida lo separa con comas: {agora, conheço em parte} «ahora conozco en parte».
 
-## El adverbio de tiempo definido abre la frase
+## Modo después del verbo
 
-Tiempo definido es lo que fija la acción en un punto: {ontem}, {hoje}, {amanhã}, {na terça-feira}, {naquele dia}. Cuando el adverbio es de ese tipo puede ir al principio, y ahí destaca el tiempo y deja el resto de la frase para después. {Ontem cheguei tarde} pone el tiempo en primer plano; {Cheguei tarde ontem} pone la acción en primer plano.
+El «cómo» suele ir justo después del verbo: {falou claramente} «habló claramente», {guia-me mansamente}.
 
-El contraste es el mismo del portugués colloquial: {Ontem saí de casa} y {Saí de casa ontem} dicen lo mismo, y la primera suena más informativa porque destaca el día.
+## sempre, nunca, já, ainda
 
-## El orden verbo, objeto, adverbio
+Suelen ir antes del verbo: {nunca morrerá} «nunca morirá», {ainda estava longe} «todavía estaba lejos». {já} es «ya»: {já chegou} «ya llegó».
 
-Cuando la frase tiene los tres, el orden es verbo, objeto, adverbio: {O mestre explicou a lição lentamente}, {Jesus amou os seus até o fim}, {Li o livro inteiro}. Mover el adverbio al medio da énfasis y nada más: {Ele explicou lentamente a lição} suena a frase de efecto.
+## já não y não mais
 
-La posición neutra es, por tanto, la última, y quien traduce debe ponerla ahí salvo que el griego original estire el mismo énfasis. Al final es el patrón; en medio, énfasis; al principio, tiempo.
+{já não existe} «ya no existe». El habla de Brasil prefiere {não existe mais}, literalmente «no existe más». Las dos dicen que algo terminó.
 
-## Não ... nunca: una correlación
+## só y até
 
-Hay adverbios que no funcionan solos. {Nunca} y {jamais} exigen {não} delante, y la negación vale para los dos: {Não vi nunca}, {Não vi jamais}. Lo mismo con {nem}: {Nem vi}, y la frase se refuerza cuando el verbo también es negativo: {Nem vi, nem ouvi}.
+Van junto a la palabra que destacan. {Só Pedro viu Jesus} «solo Pedro vio a Jesús»: nadie más lo vio. {Pedro viu só Jesus} «Pedro vio solo a Jesús»: no vio a nadie más. {até} es «hasta, incluso»: {até o vento e o mar lhe obedecem} «hasta el viento y el mar le obedecen».
 
-El punto es que {não ... nunca} es una correlación, no dos negaciones. Traducir cada palabra por una negación duplica lo que ya está: el griego y el hebreo marcan la negación una sola vez, y el portugués necesita las dos palabras porque el adverbio es el que carga el sentido.
+## muito
 
-## Criterio de lectura
-
-En cualquier frase con adverbio, pregúntate: ¿cuál es el adverbio? ¿Está al final, en medio o al principio? ¿Y es de tiempo definido? Tres preguntas, y la posición queda explicada.
-
-El Salmo 5.4 pone {pela manhã} dos veces, al principio de las dos oraciones, y la segunda vez el tiempo ya se conoce. Quien traduce conserva esa posición en vez de dispersarla, y el lector percibe que todo el salmo es una petición que se repite al amanecer.`),
+Va antes del adjetivo y después del verbo: {muito bom} «muy bueno», {chorou muito} «lloró mucho».`),
   vocab: [
-    V('ontem', 'ontem', 'ayer'),
-    V('hoje', 'hoje', 'hoy'),
-    V('amanhã', 'amanhã', 'mañana'),
-    V('claramente', 'clara', 'claramente'),
-    V('tarde', 'tarde', 'tarde'),
-    V('cedo', 'cedo', 'temprano'),
-    V('juntos', 'junto', 'juntos'),
-    V('ali', 'ali', 'allí'),
-    V('então', 'então', 'entonces'),
-    V('sempre', 'sempre', 'siempre'),
-    V('jamais', 'jamais', 'jamás'),
-    V('nem', 'nem', 'ni'),
-    V('não', 'não', 'no'),
-    V('nunca', 'nunca', 'nunca'),
-    V('pela manhã', 'manhã', 'por la mañana'),
+    V('já', 'já', 'ya'),
+    V('ainda', 'ainda', 'todavía'),
+    V('só', 'só', 'solo'),
+    V('até', 'até', 'hasta, incluso'),
+    V('longe', 'longe', 'lejos'),
+    V('parte', 'parte', 'parte'),
+    V('digno', 'digno', 'digno'),
+    V('chegar', 'chegar', 'llegar'),
+    V('existir', 'existir', 'existir'),
+    V('vento', 'vento', 'viento'),
+    V('mar', 'mar', 'mar'),
   ],
   rules: [
-    { n: '§1', text: T('El adverbio de circunstancia modificadora va al final de la oración.') },
-    {
-      n: '§2',
-      text: T('El adverbio de tiempo definido puede ir al principio, y ahí destaca el tiempo.'),
-    },
-    {
-      n: '§3',
-      text: T('Con verbo, objeto y adverbio, el orden neutro es verbo, objeto, adverbio.'),
-    },
-    { n: '§4', text: T('{Nunca} y {jamais} exigen {não} delante: la negación vale para los dos.') },
-    {
-      n: '§5',
-      text: T('Un adverbio en medio de la frase marca énfasis, y no una posición neutra.'),
-    },
+    { n: '1', text: T('{só} y {até} van junto a la palabra destacada.') },
+    { n: '2', text: T('{já não} + verbo dice lo mismo que {não} + verbo + {mais}.') },
+    { n: '3', text: T('{muito} antes del adjetivo, después del verbo.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'El griego y el hebreo dejan el adverbio en cualquier posición, porque son lenguas de orden libre. El portugués no: cada posición carga un efecto, y ese efecto es lo que decide el traductor.',
-      ),
-    },
-    {
-      label: T('Doble negador'),
-      text: T(
-        'En {não vi jamais}, quien lee portugués no oye dos negaciones: la segunda niega al adverbio, no al verbo. Lo mismo vale para {não é possível}.',
-      ),
-    },
+    { label: T('El adjetivo só'), text: T('{só} también es adjetivo, «solo, sin compañía», y entonces tiene plural: {eles estão sós} «están solos». El adverbio «solamente» no cambia: {só eles vieram} «solo ellos vinieron».') },
   ],
   examples: [
-    { text: 'Ontem cheguei tarde.', gloss: T('Tiempo definido abriendo la frase.') },
-    {
-      text: 'Cheguei tarde ontem.',
-      gloss: T('El mismo contenido, con la acción en primer plano.'),
-    },
-    { text: 'Ouvi tudo claramente.', gloss: T('Circunstancia modificadora cerrando la oración.') },
-    {
-      text: 'O mestre explicou a lição lentamente.',
-      gloss: T('Orden neutro: verbo, objeto, adverbio.'),
-    },
-    { text: 'Saiu ontem à noite.', gloss: T('Dos adverbios de tiempo, al final.') },
-    { text: 'Não vi jamais.', gloss: T('Correlación: {não} más {jamais}.') },
-    { text: 'Nem vi, nem ouvi.', gloss: T('Verbo y adverbio los dos negativos.') },
-    {
-      text: 'Pela manhã, ó Senhor, ouvirás a minha voz.',
-      gloss: T('Salmo 5.4: tiempo al principio de la oración.'),
-    },
+    { text: 'o mar já não existe', gloss: T('El mar ya no existe.') },
+    { text: 'até o vento e o mar lhe obedecem', gloss: T('Hasta el viento y el mar le obedecen.') },
+    { text: 'já não sou digno de ser chamado teu filho', gloss: T('Ya no soy digno de ser llamado tu hijo.') },
+    { text: 'agora, conheço em parte', gloss: T('Ahora conozco en parte.') },
   ],
   tables: [
-    {
-      caption: T('Posición del adverbio'),
-      head: ['Posição', 'Exemplo', 'O que destaca'],
-      rows: [
-        ['no início', 'Ontem cheguei tarde.', 'o tempo'],
-        ['no meio', 'Ele explicou lentamente a lição.', 'a circunstância'],
-        ['no fim', 'Ouvi tudo claramente.', 'nada: é a posição neutra'],
-      ],
-    },
-    {
-      caption: T('El orden de los tres'),
-      head: ['Verbo', 'Objeto', 'Advérbio'],
-      rows: [
-        ['O mestre explicou', 'a lição', 'lentamente'],
-        ['Jesus amou', 'os seus', 'até o fim'],
-        ['Li', 'o livro', 'inteiro'],
-      ],
-    },
-    {
-      caption: T('Correlación negativa'),
-      head: ['Advérbio', 'O que vem antes', 'Exemplo'],
-      rows: [
-        ['nunca', 'não', 'não vi nunca'],
-        ['jamais', 'não', 'não vi jamais'],
-        ['nem', 'verbo negativo', 'nem vi'],
-        ['tampouco', 'também', 'nem eu, tampouco'],
-      ],
-    },
+    { caption: T('El lugar habitual'), head: [T('Tipo'), T('Lugar'), T('Ejemplo')], rows: [[T('tiempo'), T('principio o final'), 'Hoje ele veio.'], [T('modo'), T('después del verbo'), 'Falou bem.'], [T('frecuencia'), T('antes del verbo'), 'Ele sempre ora.'], [T('énfasis'), T('junto a la palabra'), 'Só Deus sabe.']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Adónde va el adverbio de circunstancia modificadora?'),
-    options: [
-      T('al final de la oración'),
-      T('siempre al principio'),
-      T('antes del verbo'),
-      T('entre el artículo y el sustantivo'),
-    ],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('¿Qué frase dice que nadie más oró?'), options: [T('Maria só orou.'), T('Só Maria orou.'), T('Maria orou só ontem.')], answer: 1, explanation: T('{só} ante {Maria} limita la persona. Ante {orou} limita la acción.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{nunca} exige {não} delante, y los dos forman una ______.'),
-      answer: 'correlação',
-      hint: T('No son dos negaciones independientes.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «ouvi tudo claramente», el adverbio está:'),
-      options: [
-        T('al final'),
-        T('al principio'),
-        T('en medio de la oración'),
-        T('pegado al verbo'),
-      ],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la posición con lo que destaca.'),
-      pairs: [
-        { a: T('no início'), b: T('o tempo') },
-        { a: T('no meio'), b: T('a circunstância') },
-        { a: T('no fim'), b: T('nada: é a posição neutra') },
-      ],
-      answer: ['a', 'b', 'c'],
-    },
+    { kind: 'fill', prompt: T('Completa con el sentido de «incluso»: «___ os reis vieram».'), answer: 'até', hint: T('Tiene tres letras y acento.'), explanation: T('{até} junto a {os reis} muestra que ni ellos faltaron.') },
+    { kind: 'choose', prompt: T('{Ele já não mora aqui} quiere decir:'), options: [T('nunca vivió aquí'), T('vivía aquí y se mudó'), T('va a vivir aquí pronto')], answer: 1, explanation: T('{já não} marca que algo terminó.') },
+    { kind: 'match', prompt: T('Une la frase con su sentido.'), pairs: [{ a: 'já não chora', b: 'não chora mais' }, { a: 'ainda não chora', b: 'não chora por enquanto' }, { a: 'nunca chora', b: 'não chora em tempo nenhum' }, { a: 'só chora', b: 'não faz outra coisa' }], answer: [0, 1, 2, 3], explanation: T('El adverbio ante el verbo cambia todo el sentido.') },
   ],
 };

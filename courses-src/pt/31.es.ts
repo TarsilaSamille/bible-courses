@@ -2,157 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 31,
+  title: T('Lectura: Marcos 4.35-41'),
+  subtitle: T('Cala-te, aquieta-te'),
   section: T('Lectura'),
-  title: T('Capstone de lectura: Marcos 4, 35-41'),
-  subtitle: T('passemos, adormeceu, cala-te, y leer verbo, conjunción y adverbio'),
-  body: C(`## El texto
+  bibleRef: ['MRK.4.35-41'],
+  body: C(`La tempestad en el mar reúne casi todo lo que estudiamos.
 
-El pasaje va del anochecer al silencio después de la tormenta, y cabe en siete versículos. La parte que importa aquí está en estas frases: {E, ao anoitecer, disse aos seus discípulos: Passemos para o outro lado. E ele mesmo passou primeiro para o outro lado}. Después, la barca ya estaba casi llena: {de modo que já estava se enchendo de água}. Y entonces, {ele, no meio da tempestade, adormeceu; e acordou, e repreendeu aos demônios, e disse-lhe: Cala-te, e saí!}. Al final, la única pregunta: {Por que tendes por foro? Não haveis fé ainda?}
+## La partida
 
-Son siete versículos, treinta y tantos verbos y una sola pregunta. Quien lo haya leído ya tiene pronombres, adverbios, conjunciones y verbos suficientes para leer cualquier capítulo del Nuevo Testamento.
+{sendo já tarde} es gerundio: «siendo ya tarde». {Passemos} es el subjuntivo de «nosotros», una invitación: «pasemos». {o levaram consigo} «lo llevaron consigo»: {o} es Jesús, y {consigo} es «con ellos».
 
-## Dónde está el verbo y en qué modo
+## El peligro
 
-Lo que llama la atención es la distribución. El **pretérito perfecto** domina la narrativa: {disse}, {passou}, {levantou-se}, {adormeceu}, {acordou}, {repreendeu}, {saiu}, {cessou}, {disse}. Son nueve acciones contadas una a una, y cada una con su verbo en un solo momento.
+{levantou-se grande temporal} «se levantó un gran temporal»: el perfecto cuenta el hecho, y el sujeto va después. {subiam as ondas} «subían las olas» y {se enchia de água} «se llenaba de agua»: el imperfecto muestra lo que iba ocurriendo. {ele estava na popa dormindo} «él estaba en la popa durmiendo»: acción en curso.
 
-El **imperfecto** hace el trabajo de fondo: describe el estado de la barca y de la tormenta mientras suceden las acciones contadas. Ninguna de las acciones descritas ocurrió como suceso; son las condiciones que estaban en curso mientras las otras nueve sucedían, y por eso la traducción literal trae el imperfecto para el fondo de la escena. Y hay un **subjuntivo** en la primera frase, {passemos}, que es el imperativo disfrazado: el griego dice «vamos a pasar», y el portugués lo escribe en subjuntivo.
+## La súplica
 
-El **imperativo** de verdad está en {Cala-te, e saí}, y es la única frase del texto en que Jesús habla con poder sobre algo, y no con una pregunta.
+{despertaram-no} «lo despertaron»: tras sonido nasal, {o} pasa a {no}. {não te importa que pereçamos?} «¿no te importa que perezcamos?»: {importa que} lleva subjuntivo.
 
-## Las conjunciones y los adverbios
+## La orden
 
-Las conjunciones del pasaje son pocas, y cada una cumple una función. {E} suma seis acciones, {mas} opone el sueño de Jesús al estado de la barca, {de modo que} explica la causa de la inundación. Nada más.
+{repreendeu o vento e disse ao mar} «reprendió al viento y dijo al mar»: el primer verbo va directo, el segundo pide {a}. {Cala-te, aquieta-te} «calla, sosiégate» son órdenes a {tu}. {houve grande bonança} «hubo gran bonanza»: {haver} «existir», en singular.
 
-Los adverbios hacen el trabajo fino. {Primeiro} marca el orden en la barca; {já} marca el aspecto y dice que el llenado ya estaba en curso antes de que Jesús despertara; {meio} marca el lugar dentro de la tormenta; {não} niega lo que ellos tenían; {ainda} niega después de la negación.
+## La pregunta
 
-## Criterio de lectura
-
-En cualquier texto bíblico, pregúntate: ¿dónde está el verbo, y es perfecto, imperfecto, subjuntivo o imperativo? ¿Dónde está la conjunción, y qué liga? ¿Dónde está el adverbio, y marca tiempo, modo o aspecto?
-
-Mc 4.35-41 es el ejemplo más limpio de lectura hecha con tres preguntas. La pregunta final, {Por que tendes por foro?}, pone todo el texto contra el oyente: el verbo está en presente ({tendes}), la negación va antes ({não haveis}), y el adverbio {ainda} dice que la falta de fe continuaba.`),
+{Por que sois tão tímidos?} «¿por qué sois tan tímidos?» habla con {vós}. Al final, {até o vento e o mar lhe obedecem} «hasta el viento y el mar le obedecen»: {até} muestra asombro, el verbo está en plural, y {lhe} es «a él», porque {obedecer} pide {a}.`),
   vocab: [
-    V('o temporal', 'temporal', 'la tormenta'),
-    V('as ondas', 'onda', 'las olas'),
-    V('o barco', 'barco', 'la barca'),
-    V('adormeceu', 'adormecer', 'se durmió'),
-    V('acordou', 'acordar', 'despertó'),
-    V('repreendeu', 'repreender', 'reprendió'),
-    V('cessou', 'cessar', 'cesó'),
-    V('passou', 'passar', 'pasó'),
-    V('levantou-se', 'levantar-se', 'se levantó'),
-    V('disse', 'dizer', 'dijo'),
-    V('calma-te', 'calar', '¡cállate!'),
-    V('passemos', 'passar', 'pasemos'),
-    V('batiam', 'bater', 'golpeaban'),
-    V('o foro', 'foro', 'el timón'),
-    V('a tempestade', 'tempestade', 'la tempestad'),
-    V('tendes', 'ter', 'tenéis'),
-    V('haveis', 'haver', 'habéis'),
+    V('temporal', 'temporal', 'temporal'),
+    V('popa', 'popa', 'popa'),
+    V('almofada', 'almofada', 'almohada'),
+    V('mestre', 'mestre', 'maestro'),
+    V('repreender', 'repreender', 'reprender'),
+    V('bonança', 'bonança', 'bonanza'),
+    V('tímidos', 'tímido', 'tímidos'),
+    V('temor', 'temor', 'temor'),
+    V('passar', 'passar', 'pasar'),
+    V('barco', 'barco', 'barco'),
+    V('importar', 'importar', 'importar'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T('El pretérito perfecto cuenta la acción una a una: {disse}, {passou}, {adormeceu}.'),
-    },
-    { n: '§2', text: T('El imperfecto hace el fondo: {as ondas batiam}, {era}.') },
-    { n: '§3', text: T('El subjuntivo {passemos} es el imperativo disfrazado: «vamos a pasar».') },
-    { n: '§4', text: T('El adverbio {já} marca aspecto: la acción ya estaba en curso.') },
-    {
-      n: '§5',
-      text: T(
-        'La negación en portugués va antes del verbo: {não haveis}, y {ainda} niega después de la negación.',
-      ),
-    },
+    { n: '1', text: T('{Passemos}: el subjuntivo de «nosotros» invita.') },
+    { n: '2', text: T('Perfecto para los hechos: {levantou-se}; imperfecto para el escenario: {subiam}.') },
+    { n: '3', text: T('Tras sonido nasal, {o} pasa a {no}: {despertaram-no}.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'El portugués no tiene el presente histórico que usa el inglés en la narrativa. Por eso Marcos 4 aparece casi todo en el perfecto, y el lector tiene que saber que toda la acción está dentro del pasado narrado.',
-      ),
-    },
-    {
-      label: T('El adverbio que es aspecto'),
-      text: T(
-        '{Já} no marca tiempo: marca que la acción ya estaba en curso antes de otro suceso. Es el mismo valor que el griego da a {ἤδη}, y es lo que lleva el aspecto del verbo.',
-      ),
-    },
+    { label: T('Tímidos y temor'), text: T('Jesús pregunta por qué son {tímidos}, «miedosos». En el versículo siguiente sienten {um grande temor} «un gran temor», que aquí es miedo con respeto ante él.') },
   ],
   examples: [
-    { text: 'Passemos para o outro lado.', gloss: T('Subjuntivo presente: «vamos a pasar».') },
-    { text: 'Ele mesmo passou primeiro.', gloss: T('Pretérito perfecto y adverbio de orden.') },
-    { text: 'As ondas batiam contra o barco.', gloss: T('Imperfecto: el fondo de la escena.') },
-    { text: 'Já estava se enchendo de água.', gloss: T('Imperfecto con {já}: aspecto en curso.') },
-    {
-      text: 'Adormeceu no meio da tempestade.',
-      gloss: T('Pretérito perfecto con adverbio de lugar.'),
-    },
-    { text: 'Cala-te, e saí!', gloss: T('Imperativo con clítico: la única frase de poder.') },
-    { text: 'Por que tendes por foro?', gloss: T('Presente del indicativo en una pregunta.') },
-    { text: 'Não haveis fé ainda?', gloss: T('Negación antes del verbo, {ainda} después.') },
+    { text: 'Passemos para a outra margem.', gloss: T('Pasemos a la otra orilla.') },
+    { text: 'Mestre, não te importa que pereçamos?', gloss: T('Maestro, ¿no te importa que perezcamos?') },
+    { text: 'E o vento se aquietou, e houve grande bonança.', gloss: T('Y el viento se calmó, y hubo gran bonanza.') },
+    { text: 'quem é este que até o vento e o mar lhe obedecem?', gloss: T('¿Quién es este, que hasta el viento y el mar le obedecen?') },
   ],
   tables: [
-    {
-      caption: T('Los verbos del pasaje'),
-      head: ['Modo', 'Verbos', 'O que faz'],
-      rows: [
-        ['perfeito', 'disse, passou, levantou-se, adormeceu, acordou', 'conta a ação uma a uma'],
-        ['imperfeito', 'batiam, era', 'faz o fundo da cena'],
-        ['subjuntivo', 'passemos', 'imperativo disfarçado'],
-        ['imperativo', 'cala-te, saí', 'a única ordem do trecho'],
-        ['presente', 'tendes, haveis', 'a pergunta final'],
-      ],
-    },
-    {
-      caption: T('Los adverbios'),
-      head: ['Advérbio', 'O que marca', 'Trecho'],
-      rows: [
-        ['primeiro', 'ordem', 'passou primeiro'],
-        ['já', 'aspecto', 'já estava se enchendo'],
-        ['meio', 'lugar', 'no meio da tempestade'],
-        ['não', 'negação', 'não haveis'],
-        ['ainda', 'negação posterior', 'ainda'],
-      ],
-    },
-    {
-      caption: T('Las conjunciones'),
-      head: ['Conjunção', 'Quantas vezes', 'O que liga'],
-      rows: [
-        ['e', 'seis', 'ações seguidas'],
-        ['mas', 'uma', 'o sono contra o estado do barco'],
-        ['de modo que', 'uma', 'a causa da inundação'],
-      ],
-    },
+    { caption: T('Las formas del pasaje'), head: [T('Versículo'), T('Forma'), T('Qué es')], rows: [['35', 'Passemos', T('invitación a «nosotros»')], ['37', 'subiam', T('imperfecto, escenario')], ['38', 'dormindo', T('gerundio, en curso')], ['38', 'pereçamos', T('subjuntivo, «nosotros»')], ['39', 'Cala-te', T('orden a tu')], ['40', 'sois', T('presente, vós')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En «as ondas batiam contra o barco», el verbo está en el:'),
-    options: [T('imperfecto'), T('perfecto'), T('futuro'), T('subjuntivo')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('¿A quién dice Jesús {Cala-te}?'), options: [T('a los discípulos'), T('al mar'), T('a la multitud')], answer: 1, explanation: T('El versículo dice {disse ao mar}, y {te} es singular.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('En «{calma-te, e saí}», el verbo está en ______.'),
-      answer: 'imperativo',
-      hint: T('Es la única orden que da Jesús en el pasaje.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «já estava se enchendo de água», el adverbio {já} marca:'),
-      options: [T('aspecto'), T('lugar'), T('orden'), T('negación')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el verbo con el modo.'),
-      pairs: [
-        { a: T('passou'), b: T('perfeito') },
-        { a: T('batiam'), b: T('imperfeito') },
-        { a: T('passemos'), b: T('subjuntivo') },
-        { a: T('calma-te'), b: T('imperativo') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Une el pronombre {o}: «despertaram» + {o} da «despertaram-___».'), answer: 'no', hint: T('El verbo termina en sonido nasal.'), explanation: T('Tras {-m}, {o} pasa a {no}.') },
+    { kind: 'choose', prompt: T('¿Por qué el texto dice {subiam as ondas} y no {subiram}?'), options: [T('para hablar del futuro'), T('para mostrar la acción en marcha'), T('para dar una orden')], answer: 1, explanation: T('El imperfecto pone al lector dentro de la escena, mientras suben las olas.') },
+    { kind: 'match', prompt: T('Une las palabras con quien las dice.'), pairs: [{ a: 'Não te importa que pereçamos?', b: T('los discípulos, en el peligro') }, { a: 'Ainda não tendes fé?', b: T('Jesús, después de la bonanza') }, { a: 'Quem é este?', b: T('los discípulos, unos a otros') }], answer: [0, 1, 2], explanation: T('{tendes} habla con {vós}, los discípulos; {pereçamos} habla de «nosotros», los que están en el barco.') },
   ],
 };

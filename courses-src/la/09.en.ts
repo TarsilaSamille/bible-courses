@@ -3,192 +3,60 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 9,
   title: T('Personal and reflexive pronouns'),
-  subtitle: T('{ego, tu, is, nos} — and the {se} that renders a whole Greek clause'),
-  section: T('Pronouns and sentence syntax'),
-  body: C(`## The three persons
+  subtitle: T('ego, tu, nos, vos; is, ea, id; se'),
+  section: T('Pronouns and linked clauses'),
+  bibleRef: ['JHN.10.30', 'PSA.22.4', 'JHN.1.11'],
+  body: C(`Since the verb already shows the person, the subject pronoun appears for emphasis or contrast: {venio} "I come", {ego venio} "I am the one who comes".
 
-Latin has personal pronouns for three persons, in six forms each — exactly like Portuguese. What changes is the case:
+## I and you
 
-| | I | you | he/she | we | you | they |
-|---|---|---|---|---|---|---|
-| nom. | ego | tu | is, ea | nos | vos | eī, eae |
-| acc. | mē | tē | eum, eam | nōs | vōs
-| abl. | mē | tē | eō, eā | nōbīs | vōbīs | eīs, eīs |
+{ego} "I" and {tu} "you" have their own form for each case: {me} "me", {mihi} "to me", {te} "you", {tibi} "to you". {nos} and {vos} serve as subject and object; {nobis} and {vobis} are "to us" and "to you" for several people.
 
-{Is, ea, id} is the starting point: Latin, like Portuguese, has no grammatical gender in the pronoun. Gender comes from the referent — {is} may be «he» or «she», {eum} may be «the man» or «the city» (in which case {eam}).
+## He, she, it
 
-Notice that {eis} serves both dative and ablative, and that the plural {eī} and {eīs} are identical. That is why context does all the work: in {Deus est lux vobis} the {vobis} is dative; in {Deus est lux apud vos} it is ablative.
+{is}, {ea}, {id} have three genders. {eum} is "him", {eam} is "her". The genitive {ejus} "his, her, its" and the dative {ei} "to him, to her" serve all three genders in the singular.
 
-## Ego sum via veritas et vita
+## With cum
 
-The Gospel of John places the pronoun {ego} at the head of the seven great declarations of Jesus, and the Greek εγώ is emphatic by nature. Latin usually achieves the same effect through word order, but the Vulgate keeps the initial position, because {ego} in Latin is **not emphatic**: it is simply the first-person pronoun.
+The preposition {cum} is attached behind these pronouns: {mecum} "with me", {tecum} "with you", {nobiscum}, {vobiscum}.
 
-{Ego sum via veritas et vita} «I am the way, the truth and the life» (John 14:6);
-{Ego sum lux mundi} «I am the light of the world» (John 8:12).
+## The reflexive se
 
-The {sum} here is plain {sum}, without {ei}: in Latin the pronoun {ego} does away with the copula. Compare Greek, which would have ἐγώ εἰμι.
-
-## The reflexive pronoun {se}
-
-Latin has a single reflexive pronoun for all three persons: {se}, from {sui}, and it is always **accusative**: {se} or {sē} (which differ only when the pronoun stands alone). It can only have the subject as antecedent:
-
-{Pueri {se} amant} — the boys love **themselves**;
-{Pueri {se} amant} — the boys are loved **by one another** (Latin allows both readings!);
-{Pueri {sē} vetant} — the boys forbid themselves (here {e} is long, syncopated).
-
-Latin does the same thing with an indirect pronoun, {sibi}, which governs the dative:
-
-{Pueri {sibi} cavas faciunt} «the boys make ditches for themselves».
-
-## What the {se} does in the Vulgate
-
-The Latin {se} is more powerful than its Greek antecedent. Compare:
-
-{ἐὰν οὐκ ἀποστείλῃ τὴν υἱὸν} → {Si non miserit Filium suum}
-{ἀπέστειλεν ὁ θεὸς τὸν υἱὸν αὐτοῦ} → {Misit Deus Filium suum}
-
-In the first verse the Greek has the **aorist subjunctive**; in the second the **aorist indicative**. The Vulgate does not distinguish them: it writes {miserit} in both. The Latin reader has to recover the mood from context, because the form is identical. That is Latin's genius and its limit at once: one form for two values.`),
+{se} points back to the subject: {Petrus se videt} "Peter sees himself". In {Petrus eum videt}, he sees someone else. The same holds for {suus} and {ejus}: {filium suum videt} is "he sees his own son", and {filium ejus videt} is "he sees the other man's son".`),
   vocab: [
     V('ego', 'ego', 'I'),
-    V('tu', 'tu', 'you (sing.)'),
-    V('is', 'is', 'he'),
-    V('ea', 'ea', 'she'),
-    V('id', 'id', 'it'),
-    V('eos', 'is', 'them (masc. acc.)'),
-    V('eis', 'is', 'to them, for them'),
-    V('nos', 'nos', 'we'),
-    V('vobis', 'vos', 'to you (pl.)'),
-    V('sui', 'sui', 'of himself, his'),
-    V('sibi', 'sibi', 'for himself, to himself'),
-    V('se', 'se', 'himself (reflexive)'),
-    V('meus', 'meus', 'my'),
-    V('tuus', 'tuus', 'your (sing.)'),
-    V('suus', 'suus', 'his, her, its'),
-    V('eius', 'eius', 'his, her, of it'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {Deus est lux vobis}, what does {vobis} express?'),
-    options: [
-      T('Dative: «to you» — {lux} is the object'),
-      T('Ablative: «with you»'),
-      T('Nominative: «you are»'),
-      T('Genitive: «of you»'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('What is the restriction on the reflexive pronoun {se}?'),
-      options: [
-        T("It can only have the clause's subject as antecedent"),
-        T('It can only appear in the plural'),
-        T('It can never be dative'),
-        T('It needs an explicit nominal antecedent'),
-      ],
-      answer: 0,
-      hint: T('Rule §3.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Dative plural of {tu} (you): vo_ _'),
-      answer: 'vobis',
-      hint: T('It is the form in {Deus est lux vobis}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the pronoun to the case'),
-      pairs: [
-        { a: T('eum'), b: T('masculine accusative singular') },
-        { a: T('eis'), b: T('dat. or abl. plural') },
-        { a: T('eae'), b: T('feminine nominative plural') },
-        { a: T('sibi'), b: T('reflexive dative: «for himself»') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('tu', 'tu', 'you (one person)'),
+    V('nos', 'nos', 'we, us'),
+    V('vos', 'vos', 'you (several)'),
+    V('is', 'is', 'he, that one'),
+    V('mihi', 'ego', 'to me'),
+    V('tibi', 'tu', 'to you'),
+    V('ejus', 'is', 'his, her, its'),
+    V('suus', 'suus', 'his own, her own, their own'),
+    V('mecum', 'ego', 'with me'),
+    V('tecum', 'tu', 'with you'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Latin marks no gender in the pronoun: {is} covers he and she; gender comes from the referent.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{eis}, {eis} and {eis} serve both dative and ablative plural; only the verb says which.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        "The reflexive {se} is always accusative and can only reflect the clause's own subject.",
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'The indirect reflexive is {sibi} and governs the dative: {sibi} facere «to do for oneself».',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'The third-person possessive is {suus} for the subject and {eius} for a non-subject referent.',
-      ),
-    },
+    { n: '1', text: T('{cum} attaches to the pronoun: {mecum}, {tecum}, {nobiscum}.') },
+    { n: '2', text: T('{se} points back to the subject; {eum} and {eam} are someone else.') },
+    { n: '3', text: T('{suus} belongs to the subject; {ejus} to someone else.') },
   ],
   notes: [
-    {
-      label: T('sui vs eius:'),
-      text: T(
-        'Rendering «his» always as {suus} is a common error. In {Ego sum via veritas et vita} the {sua} is {suus}, because the referent is the subject; in {Amavit verbum suum} the referent may be someone else, and Latin writes {eius}.',
-      ),
-    },
-    {
-      label: T('Loss of mood:'),
-      text: T(
-        'Latin merges the Greek aorist indicative and aorist subjunctive into a single form ({miserit}). This is called *syncretism* and is common to all of Latin. The practical consequence: in a conditional like {Si non venerit, non videbit}, only the translation tells you whether it is a condition or a narration.',
-      ),
-    },
+    { label: T('Se in singular and plural'), text: T('{se} and {sibi} serve for "himself", "herself" and "themselves": {Judæi se vident} can be "the Jews see themselves". There is no nominative, because the reflexive is not a subject.') },
   ],
   examples: [
-    { text: 'ego', gloss: T('I (nominative)') },
-    { text: 'tu', gloss: T('you (nominative)') },
-    { text: 'is', gloss: T('he (masc. nominative)') },
-    { text: 'eum', gloss: T('him (accusative masculine)') },
-    { text: 'eis', gloss: T('to them (dat.); of/with them (abl.)') },
-    { text: 'vobis', gloss: T('to you (dat.) / with you (abl.)') },
-    { text: 'se', gloss: T('himself, themselves (acc.)') },
-    { text: 'sibi', gloss: T('for himself (dative)') },
-    { text: 'sui', gloss: T('of himself, his (genitive)') },
-    { text: 'Ego sum via veritas et vita', gloss: T('«I am the way, the truth and the life»') },
+    { text: 'Ego et Pater unum sumus.', gloss: T('I and the Father are one.') },
+    { text: 'quoniam tu mecum es', gloss: T('For you are with me.') },
+    { text: 'et sui eum non receperunt', gloss: T('And his own did not receive him.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Personal pronouns'),
-      head: [T('Person'), T('1st'), T('2nd'), T('3rd masc.'), T('3rd fem.')],
-      rows: [
-        ['Nom.', 'egŏ', 'tŭ', 'is', 'eă'],
-        ['Acu.', 'mē', 'tē', 'eum', 'eam'],
-        ['Abl.', 'mē', 'tē', 'eō', 'eā'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Possessive pronouns'),
-      head: [T('Person'), T('Singular'), T('Plural'), T('Example')],
-      rows: [
-        [
-          T('1st person'),
-          'meŭs, mea, meum',
-          'noster, nostra, nostrum',
-          '{Filium} meum «meu Filho»',
-        ],
-        [T('2nd person'), 'tuŭs, tua, tuum', 'vester, vestra, vestrum', '{Pater} tuus «teu Pai»'],
-        [T('3rd person'), 'suŭs, sua, suum', 'eius, eorum, earum', '{Verbum} suum «sua Palavra»'],
-      ],
-    },
+    { caption: T('Personal pronouns'), head: [T('Case'), T('I'), T('you (one)'), T('we'), T('you (several)'), T('reflexive')], rows: [[T('Nominative'), 'ego', 'tu', 'nos', 'vos', T('(none)')], [T('Genitive'), 'mei', 'tui', 'nostri, nostrum', 'vestri, vestrum', 'sui'], [T('Dative'), 'mihi', 'tibi', 'nobis', 'vobis', 'sibi'], [T('Accusative'), 'me', 'te', 'nos', 'vos', 'se'], [T('Ablative'), 'me', 'te', 'nobis', 'vobis', 'se']] },
+    { caption: T('The pronoun is, ea, id'), head: [T('Case'), 'm.', 'f.', 'n.', 'm. pl.', 'f. pl.', 'n. pl.'], rows: [[T('Nominative'), 'is', 'ea', 'id', 'ei, ii', 'eæ', 'ea'], [T('Genitive'), 'ejus', 'ejus', 'ejus', 'eorum', 'earum', 'eorum'], [T('Dative'), 'ei', 'ei', 'ei', 'eis, iis', 'eis, iis', 'eis, iis'], [T('Accusative'), 'eum', 'eam', 'id', 'eos', 'eas', 'ea'], [T('Ablative'), 'eo', 'ea', 'eo', 'eis, iis', 'eis, iis', 'eis, iis']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{Petrus filium suum amat}. Whose son is it?'), options: [T('Peter\'s'), T('another man\'s'), T('the speaker\'s')], answer: 0, explanation: T('{suus} points back to the subject. For another man\'s son it would be {filium ejus}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Dominus ___ est" ("the Lord is with you", to one person).'), answer: 'tecum', hint: T('Preposition and pronoun form a single word.'), explanation: T('The ablative of {tu} is {te}, and {cum} attaches behind it.') },
+    { kind: 'choose', prompt: T('{Maria eam videt} is:'), options: [T('Mary sees another woman'), T('Mary sees herself'), T('Mary sees a man')], answer: 0, explanation: T('{eam} is feminine and does not point back to the subject. "Herself" would be {se}.') },
+    { kind: 'match', prompt: T('Match the dative with its meaning.'), pairs: [{ a: 'mihi', b: T('to me') }, { a: 'nobis', b: T('to us') }, { a: 'vobis', b: T('to you (several)') }, { a: 'ei', b: T('to him') }], answer: [0, 1, 2, 3], explanation: T('The dative shows to whom something is given or said.') },
   ],
 };

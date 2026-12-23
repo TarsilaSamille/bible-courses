@@ -2,193 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 13,
-  title: T('La cuarta y la quinta declinaciones'),
-  subtitle: T('{manus, -ūs} y {diēs, -eīs} — las dos declinaciones que cierran el sistema'),
+  title: T('La cuarta y la quinta declinación'),
+  subtitle: T('fructus, manus, cornu; dies, fides'),
   section: T('Declinaciones y el verbo sum'),
-  body: C(`## La cuarta declinación
+  bibleRef: ['LUK.23.46', 'PSA.117.24', '1CO.13.13'],
+  body: C(`Estas dos declinaciones tienen pocos nombres, pero muy usados.
 
-La cuarta reúne casi solo masculinos y neutros, y su tema termina en *-u*. El modelo es {manus, -ūs} «mano»; {manus} es ambiguo, y el género aparece en el nominativo: {manus} masculino, {manus, -ūs} neutro, como {genus} «género, estirpe» y {corpus} «cuerpo».
+## La cuarta: fructus
 
-La vocal del tema es larga en casi todo el paradigma, y por eso el nominativo y el genitivo se parecen: {manus} frente a {manūs}. El dativo singular recibe {uī} y el ablativo {ū}, para que el genitivo {ūs} quede libre.
+El nominativo y el genitivo se escriben {fructus} «fruto». Casi todos los casos tienen {u}: {fructum}, {fructui}, {fructuum}. La mayoría es masculina: {spiritus} «espíritu», {vultus} «rostro». {manus} «mano» es femenino: {manus mea}.
 
-| Caso | Singular | Plural |
-|---|---|---|
-| Nom. | manŭs | manūs |
-| Gen. | manūs | manuum |
-| Dat. | manuī | manibus |
-| Ac. | manum | manūs |
-| Abl. | manū | manibus |
+## Neutros de la cuarta
 
-El acusativo plural repite el nominativo plural, como en la primera y en la segunda: {canī} «perros», {manūs} «manos».
+Son raros: {cornu} «cuerno», {genu} «rodilla». El plural termina en {-ua}: {cornua}.
 
-## La quinta declinación
+## La quinta: dies
 
-La quinta termina en {-ēs} y es casi toda femenina. El modelo es {diēs, diēī} «día», que puede ser masculino o femenino; {rēs, reī} «cosa, asunto», {spēs, speī} «esperanza» y {fidēs, fideī} «fe» son femeninos.
+{dies} «día», genitivo {diei}. La {e} aparece en todos los casos. {res} «cosa», {fides} «fe» y {spes} «esperanza» son femeninos.
 
-| Caso | Singular | Plural |
-|---|---|---|
-| Nom. | diēs | diēs |
-| Gen. | diēī | diērum |
-| Dat. | diēī | diēbus |
-| Ac. | diem | diēs |
-| Abl. | diē | diēbus |
+## El género de dies
 
-Solo el acusativo {diem} y el ablativo {diē} se diferencian, y ambos son breves: las formas largas son el genitivo y el dativo {diēī}.
+{dies} suele ser masculino. En singular puede ser también femenino, sobre todo para un día señalado: {in illa die} «en aquel día».
 
-## Lectura
+## Domus
 
-{Īn manūs tuās} «en tus manos» (Lc 23:46) — preposición más ablativo de lugar sin movimiento, la frase litúrgica fija. {Per omnia saecula saeculōrum} «por todos los siglos de los siglos» — plural de cuarta con genitivo sobre genitivo. {Fidēs, spēs, caritās} «fe, esperanza, amor» (1Co 13:13) — tres sustantivos de quinta seguidos.
-
-## Lo esencial
-
-Cuarta y quinta cierran el sistema sin inventar terminaciones nuevas: {-ibus} repite la tercera, {-ēs} no repite nada, y todo plural sigue en {-s}.`),
+{domus} «casa» es femenino y mezcla la cuarta y la segunda: acusativo {domum}, ablativo {domo}, genitivo {domus}.`),
   vocab: [
-    V('manus', 'manus', 'mano (nom. sg.)'),
-    V('manūs', 'manus', 'de la mano (gen. sg.) / manos (nom. y ac. pl.)'),
-    V('manuī', 'manus', 'a la mano (dat. sg.)'),
-    V('manum', 'manus', 'la mano (ac. sg.)'),
-    V('manuum', 'manus', 'de las manos (gen. pl.)'),
-    V('manibus', 'manus', 'a las manos (dat. pl.) / con las manos (abl. pl.)'),
-    V('cornu', 'cornu', 'cuerno, cuerno de la luna'),
-    V('genus', 'genus', 'género, estirpe, clase'),
-    V('corpus', 'corpus', 'cuerpo'),
-    V('diēs', 'dies', 'día'),
-    V('diēī', 'dies', 'del día (gen. sg.)'),
-    V('diēbus', 'dies', 'en los días (dat./abl. pl.)'),
-    V('rēs', 'res', 'cosa, asunto, realidad'),
-    V('spēs', 'spes', 'esperanza'),
-    V('fidēs', 'fides', 'fe, confianza, fidelidad'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {in manibus}, ¿qué caso es {manibus} y por qué?'),
-    options: [
-      T('Ablativo plural: tras {in}, el lugar donde lleva ablativo'),
-      T('Dativo plural: {in} rige el dativo'),
-      T('Genitivo plural: {-ibus} es genitivo en esta declinación'),
-      T('Acusativo plural: el nominativo y el acusativo son iguales'),
-    ],
-    answer: 0,
-    hint: T('Regla §2: {-ibus} es ambiguo, pero la preposición lo resuelve.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Genitivo singular de {manus}: man_'),
-      answer: 'ūs',
-      hint: T('Es la terminación del nominativo, pero con la vocal larga.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué frase usa ablativo de lugar?'),
-      options: [
-        T('{in manibus tuīs} — en tus manos'),
-        T('{manum tuam tenet} — sostiene tu mano'),
-        T('{manus puerī} — la mano del niño'),
-        T('{manibus dat} — dio las manos'),
-      ],
-      answer: 0,
-      hint: T('Regla §3: lugar donde pide {in} más ablativo.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Traduce {fīdēs, spēs, caritās}.'),
-      answer: 'faith, hope, love',
-      hint: T('Tres sustantivos femeninos de la quinta declinación.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la forma con su caso'),
-      pairs: [
-        { a: T('manuī'), b: T('dativo singular (4.ª)') },
-        { a: T('manū'), b: T('ablativo singular (4.ª)') },
-        { a: T('diēī'), b: T('genitivo singular (5.ª)') },
-        { a: T('manuum'), b: T('genitivo plural (4.ª)') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('fructus', 'fructus', 'fruto (m., gen. fructus)'),
+    V('manus', 'manus', 'mano (f., gen. manus)'),
+    V('spiritus', 'spiritus', 'espíritu, soplo (m., gen. spiritus)'),
+    V('cornu', 'cornu', 'cuerno (n., gen. cornus)'),
+    V('domus', 'domus', 'casa (f., gen. domus)'),
+    V('dies', 'dies', 'día (m. o f., gen. diei)'),
+    V('res', 'res', 'cosa (f., gen. rei)'),
+    V('fides', 'fides', 'fe (f., gen. fidei)'),
+    V('spes', 'spes', 'esperanza (f., gen. spei)'),
+    V('caritas', 'caritas', 'amor, caridad (f., gen. caritatis)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('La cuarta declinación lleva temas en {-u}: {manus}, {genus}, {corpus}, {cornu}.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'Dativo y ablativo plural terminan en {-ibus}, como en la primera y la tercera: {puellīs}, {rēgibus}, {manibus}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'La quinta declinación es casi toda femenina y tiene temas en {-ē}: {rēs, reī}, {spēs, speī}, {fidēs, fideī}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Nominativo y acusativo plural coinciden en toda declinación; la vocal final marca la función: {puellās} acusativo, {puellae} genitivo o dativo.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Solo {diēs} y pocos nombres ({sēs, merīdiēs, aliēs}...) son ambiguos en género; los demás lo revelan por el nominativo.',
-      ),
-    },
+    { n: '1', text: T('Cuarta: genitivo {-us}, acusativo {-um}, ablativo {-u}.') },
+    { n: '2', text: T('Quinta: genitivo {-ei}, acusativo {-em}, ablativo {-e}.') },
+    { n: '3', text: T('{manus} y {domus} son femeninos, a pesar del final {-us}.') },
   ],
   notes: [
-    {
-      label: T('La barra marca vocal larga, no una sílaba extra.'),
-      text: T(
-        'Los textos de la Vulgata aparecen sin barras. Están aquí para que veas que {manus} y {manūs} comparten vocal y sílaba, pero difieren en peso. Quien transcribe latín hoy suele omitirlas.',
-      ),
-    },
-    {
-      label: T('La quinta declinación es casi una tumba.'),
-      text: T(
-        'De miles de sustantivos que existieron, la quinta conserva muy pocos en uso: {rēs}, {spēs}, {fidēs}, {quiēs} «quieto», {pēs} «pie», {sēs} «sede» y {āles} «ala». Forman el {fidēs, spēs, caritās} de 1 Corintios 13 y el {quiēs} de las bienaventuranzas. Aprende el paradigma entero y una declinación completa sale casi gratis.',
-      ),
-    },
+    { label: T('Un -us, tres declinaciones'), text: T('{servus} es de la segunda, {fructus} de la cuarta y {corpus} de la tercera. El genitivo los separa: {servi}, {fructus}, {corporis}.') },
   ],
   examples: [
-    { text: 'in manūs tuās', gloss: T('en tus manos (Lc 23:46)') },
-    {
-      text: 'per omnia saecula saeculōrum',
-      gloss: T('por todos los siglos de los siglos (litúrgico)'),
-    },
-    { text: 'fīdēs, spēs, caritās', gloss: T('fe, esperanza, amor (1Co 13:13)') },
-    { text: 'manus tuae', gloss: T('tus manos (gen. pl.)') },
-    { text: 'diei illius', gloss: T('de aquel día (gen. sg. + gen. sg.)') },
-    { text: 'rēs pūblica', gloss: T('el Estado, la cosa pública') },
-    { text: 'spēs nostra', gloss: T('nuestra esperanza (nom. sg.)') },
-    { text: 'in manibus eius', gloss: T('en sus manos (posesor masculino)') },
+    { text: 'Pater, in manus tuas commendo spiritum meum.', gloss: T('Padre, en tus manos encomiendo mi espíritu.') },
+    { text: 'Hæc est dies quam fecit Dominus', gloss: T('Este es el día que hizo el Señor.') },
+    { text: 'Nunc autem manent fides, spes, caritas', gloss: T('Ahora, pues, permanecen la fe, la esperanza y el amor.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Cuarta declinación: {manus, -ūs}'),
-      head: [T('Caso'), T('Singular'), T('Plural')],
-      rows: [
-        ['Nominativo', 'manus', 'manūs'],
-        ['Vocativo', 'manus', 'manūs'],
-        ['Genitivo', 'manūs', 'manuum'],
-        ['Dativo', 'manuī', 'manibus'],
-        ['Acusativo', 'manum', 'manūs'],
-        ['Ablativo', 'manū', 'manibus'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Quinta declinación: {diēs, -eīs}'),
-      head: [T('Caso'), T('Singular'), T('Plural')],
-      rows: [
-        ['Nominativo', 'diēs', 'diēs'],
-        ['Vocativo', 'diēs', 'diēs'],
-        ['Genitivo', 'diēī', 'diērum'],
-        ['Dativo', 'diēī', 'diēbus'],
-        ['Acusativo', 'diem', 'diēs'],
-        ['Ablativo', 'diē', 'diēbus'],
-      ],
-    },
+    { caption: T('Cuarta y quinta declinación'), head: [T('Caso'), 'Sing.', 'Plur.', 'Sing. n.', 'Plur. n.', 'Sing.', 'Plur.'], rows: [[T('Nominativo'), 'fructus', 'fructus', 'cornu', 'cornua', 'dies', 'dies'], [T('Genitivo'), 'fructus', 'fructuum', 'cornus', 'cornuum', 'diei', 'dierum'], [T('Dativo'), 'fructui', 'fructibus', 'cornu', 'cornibus', 'diei', 'diebus'], [T('Acusativo'), 'fructum', 'fructus', 'cornu', 'cornua', 'diem', 'dies'], [T('Ablativo'), 'fructu', 'fructibus', 'cornu', 'cornibus', 'die', 'diebus']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Mi mano» es:'), options: [T('manus meus'), T('manus mea'), T('manus meum')], answer: 1, explanation: T('{manus} es femenino, y el adjetivo concuerda con el género, no con el sonido.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Servus in ___ est» («el siervo está en la casa»; usa {domus}).'), answer: 'domo', hint: T('Este caso sigue la segunda declinación.'), explanation: T('{in} de lugar pide ablativo, y el de {domus} es {domo}.') },
+    { kind: 'choose', prompt: T('¿Cuál es el genitivo singular de {fides}?'), options: [T('fidem'), T('fidei'), T('fidis')], answer: 1, explanation: T('{fides} es de la quinta declinación, que hace el genitivo singular en {-ei}.') },
+    { kind: 'match', prompt: T('Une la forma de {fructus} con su sentido.'), pairs: [{ a: 'fructum', b: T('el fruto (objeto directo)') }, { a: 'fructui', b: T('al fruto') }, { a: 'fructuum', b: T('de los frutos') }, { a: 'fructibus', b: T('a los frutos') }], answer: [0, 1, 2, 3], explanation: T('{-um} es acusativo singular, y {-uum}, con dos {u}, es genitivo plural.') },
   ],
 };

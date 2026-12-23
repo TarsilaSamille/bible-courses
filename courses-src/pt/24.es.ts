@@ -2,170 +2,67 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 24,
-  section: T('El verbo: los modos'),
-  title: T('El verbo: futuro y condicional'),
-  subtitle: T('direi, farei, y el se eu fosse que el griego no tiene'),
-  body: C(`## Dos maneras de decir el futuro
+  title: T('El futuro y la hipótesis'),
+  subtitle: T('se ele vier, virei; se eu soubesse, diria'),
+  section: T('Los modos del verbo'),
+  bibleRef: ['JHN.11.21', 'PSA.23.4', 'MAT.12.7', 'REV.1.8'],
+  body: C(`Ya vimos {se} con el futuro de subjuntivo. Falta la hipótesis irreal, la de lo que no es o no fue.
 
-El portugués tiene dos futuros y usa el primero para casi todo. El futuro **sintético** se forma con el infinitivo más las terminaciones: {falarei}, {virei}, {terei}. El futuro **perifrástico** usa el verbo {ir} más el infinitivo: {vou falar}, {irei falar}, {hei de falar}.
+## El imperfecto de subjuntivo
 
-El sintético está muriendo, y la regla de lo que sobrevive es corta: sigue vivo en los verbos cuya primera persona del presente termina en vocal o en {-r}. {Digo} da {direi}, {faço} dá {farei}, {vou} dá {irei}, {tenho} dá {terei}, {posso} dá {poderei}, {vejo} dá {verei}, {serei} viene de {ser}. Fuera de ahí, el portugués dice {vou falar}.
+Se quita {-ram} al «ellos» del perfecto y se pone {-sse}: {falaram}, {falasse} «hablase, hablara»; {souberam}, {soubesse}; {tiveram}, {tivesse}; {foram}, {fosse}. Con {nós} y {vós}: {falássemos}, {falásseis}.
 
-Eso es lo que el texto bíblico conserva del portugués más antiguo: las formas {direi}, {farei}, {virei} y {poderei} aparecen en la Biblia con una frecuencia que el portugués de hoy no soportaría.
+## Tres tipos de hipótesis
 
-## El condicional: la forma más antigua del portugués
+Posible en el futuro: {Se ele vier, falarei com ele} «si viene, hablaré con él». Futuro de subjuntivo y futuro.
 
-El condicional es la más antigua de las formas que el portugués conserva del latín, y es la más usada en el Nuevo Testamento. Tiene tres momentos. El **simple** es {se eu fosse}, que indica el pasado irreal: algo que no ocurrió. El **compuesto** es {se eu tivesse feito}, que retrocede un paso: el pasado del irreal. Y el **posterior** es {eu faria}, que es el futuro dentro de la hipótesis: lo que haría si fuera el caso.
+Irreal ahora: {Se eu soubesse, diria} «si supiera, lo diría». Verbo en {-sse} y condicional. No lo sé, y por eso no lo digo.
 
-A los tres momentos corresponden tres verbos en la frase, y el portugués resuelve con una sola forma lo que el griego resuelve con tres modos. Un solo {se} condicional abre los tres: {Se eu fosse rico, viajaria e teria tempo}.
+Irreal en el pasado: {se tu estivesses aqui, meu irmão não teria morrido} «si hubieras estado aquí, mi hermano no habría muerto». El segundo verbo es {teria} + participio: las cosas ya ocurrieron de otro modo.
 
-## El condicional que traduce el optativo
+## ainda que
 
-El griego tiene un modo entero que el portugués no tiene: el **optativo**. Sirve para el deseo, la hipótesis y la finalidad expresa. El portugués lo traduce por {que} más subjuntivo o por {se} más condicional, y por eso el Nuevo Testamento en portugués tiene mucho más {se} que el griego.
+«Aunque» también pide subjuntivo: {Ainda que eu andasse pelo vale} «aunque anduviera por el valle», {não temeria} «no temería». Se imagina el peor caso, y la respuesta es el condicional.
 
-Lo que el traductor tiene que decidir es el punto de vista. {Se alguém virá} es el futuro del griego con sentido de hipótesis; en portugués la misma construcción es {se alguém vier} más presente. El griego dice una cosa, el portugués dice otra, y la decisión es del traductor y no de la flexión.
+## haver de
 
-## Criterio de lectura
+{há de vir} es «ha de venir, vendrá», con tono de certeza. {hei de cantar} es «cantaré con certeza».
 
-Con cualquier verbo en futuro o en condicional, pregúntate: ¿es futuro o hipótesis? ¿El futuro es sintético o perifrástico? ¿Y el condicional está en el irreal, en el irreal anterior o en el futuro de la hipótesis?
+## como se
 
-Jn 14.3 dice {se eu for e vos preparar lugar, virei e vos tomarei}: el {se} trae el subjuntivo, y {virei} y {tomarei} son sintéticos porque {vir} y {tomar} todavía viven bajo la regla de la vocal y del {-r}. Una frase con los dos futuros y la hipótesis, que es toda la página que explica por qué importa la forma antigua.`),
+Compara con algo irreal: {falava como se fosse rei} «hablaba como si fuera rey».`),
   vocab: [
-    V('vou falar', 'falar', 'voy a hablar (futuro perifrástico)'),
-    V('falarei', 'falar', 'falaré (futuro sintético)'),
-    V('direi', 'dizer', 'diré'),
-    V('farei', 'fazer', 'haré'),
-    V('virei', 'vir', 'vendré'),
-    V('terei', 'ter', 'tendré'),
-    V('poderei', 'poder', 'podré'),
-    V('se eu fosse', 'ser', 'si yo fuera'),
-    V('se eu tivesse feito', 'fazer', 'si yo hubiera hecho'),
-    V('eu faria', 'fazer', 'yo haría'),
-    V('viajaria', 'viajar', 'viajaría'),
-    V('se alguém vier', 'vir', 'si alguien viene'),
-    V('o condicional', 'condicional', 'el condicional'),
-    V('o futuro', 'futuro', 'el futuro'),
-    V('o optativo', 'optativo', 'el optativo'),
+    V('soubesse', 'saber', 'supiera'),
+    V('fosse', 'ser', 'fuera'),
+    V('andar', 'andar', 'andar'),
+    V('sombra', 'sombra', 'sombra'),
+    V('ainda que', 'ainda que', 'aunque'),
+    V('morrer', 'morrer', 'morir'),
+    V('condenar', 'condenar', 'condenar'),
+    V('inocente', 'inocente', 'inocente'),
+    V('como se', 'como se', 'como si'),
+    V('talvez', 'talvez', 'tal vez'),
   ],
   rules: [
-    { n: '§1', text: T('El futuro perifrástico es {ir} más infinitivo: {vou falar}.') },
-    {
-      n: '§2',
-      text: T(
-        'El futuro sintético sobrevive en los verbos cuya primera persona termina en vocal o en {-r}: {direi}, {farei}, {poderei}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'El condicional tiene tres momentos: el irreal {se fosse}, el irreal anterior {se tivesse feito} y el futuro dentro de la hipótesis {faria}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'El griego resuelve hipótesis y deseo con el optativo; el portugués los resuelve con {se} más condicional.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'El futuro perifrástico no flexiona, y por eso el portugués actual casi no flexiona el futuro.',
-      ),
-    },
+    { n: '1', text: T('Futuro posible: {se} + futuro de subjuntivo + futuro.') },
+    { n: '2', text: T('Irreal ahora: {se} + {-sse} + condicional.') },
+    { n: '3', text: T('Irreal en el pasado: {teria} + participio en la respuesta.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'El texto bíblico conserva el futuro sintético en formas que el habla de hoy ya no usa: {darei}, {verei}, {terei}. Una traducción modernizada borra esas formas.',
-      ),
-    },
-    {
-      label: T('Cortesía en el condicional'),
-      text: T(
-        'El condicional es también la forma de la cortesía: {gostaria}, {poderia}, {viria}. En portugués bíblico, y en cualquier portugués, es un tiempo con tres valores: hipótesis, futuro del pasado y delicadeza.',
-      ),
-    },
+    { label: T('Se tivesse estado'), text: T('Hoy la hipótesis irreal en el pasado prefiere {tivesse} + participio también tras {se}: {se tu tivesses estado aqui}. La Almeida dice {se tu estivesses aqui} con el mismo sentido en Juan 11.21.') },
   ],
   examples: [
-    { text: 'Vou falar amanhã.', gloss: T('Futuro perifrástico, el más común.') },
-    {
-      text: 'Direi a verdade.',
-      gloss: T('Futuro sintético, vivo porque {digo} termina en vocal.'),
-    },
-    { text: 'Se eu fosse rico, viajaria.', gloss: T('Irreal simple más futuro de la hipótesis.') },
-    {
-      text: 'Se eu tivesse estudado, teria passado.',
-      gloss: T('Irreal anterior más futuro compuesto.'),
-    },
-    { text: 'Ele disse que viria.', gloss: T('Condicional como futuro del pasado.') },
-    { text: 'Gostaria de saber.', gloss: T('Condicional como cortesía.') },
-    { text: 'Se alguém vier, avise.', gloss: T('Subjuntivo detrás de {se}, no condicional.') },
-    { text: 'Se eu for, virei.', gloss: T('Hipótesis en subjuntivo y futuro sintético.') },
+    { text: 'se tu estivesses aqui, meu irmão não teria morrido', gloss: T('Si hubieras estado aquí, mi hermano no habría muerto.') },
+    { text: 'Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum', gloss: T('Aunque anduviera por el valle de sombra de muerte, no temería mal alguno.') },
+    { text: 'que é, e que era, e que há de vir', gloss: T('Que es, y que era, y que ha de venir.') },
   ],
   tables: [
-    {
-      caption: T('Los dos futuros'),
-      head: ['Tipo', 'Exemplo', 'Quando aparece'],
-      rows: [
-        ['sintético', 'falarei', 'só nos verbos de 1ª pessoa em vogal ou -r'],
-        ['perifrástico', 'vou falar', 'em quase todo o resto'],
-        ['perifrástico formal', 'hei de falar', 'em registro escrito'],
-      ],
-    },
-    {
-      caption: T('Os três momentos do condicional'),
-      head: ['Momento', 'Exemplo', 'O que indica'],
-      rows: [
-        ['irreal', 'se eu fosse', 'passado que não aconteceu'],
-        ['irreal anterior', 'se eu tivesse feito', 'passado anterior ao irreal'],
-        ['posterior', 'eu faria', 'o que viria a ser dentro da hipótese'],
-      ],
-    },
-    {
-      caption: T('Futuro sintético vivo'),
-      head: ['Presente', 'Futuro'],
-      rows: [
-        ['digo', 'direi'],
-        ['faço', 'farei'],
-        ['vou', 'irei'],
-        ['tenho', 'terei'],
-        ['posso', 'poderei'],
-        ['vejo', 'verei'],
-        ['serei', 'serei'],
-      ],
-    },
+    { caption: T('Las tres hipótesis'), head: [T('Tipo'), T('Después de se'), T('Respuesta')], rows: [[T('posible en el futuro'), 'se ele vier', 'falarei'], [T('irreal ahora'), 'se eu soubesse', 'diria'], [T('irreal en el pasado'), 'se eu tivesse sabido', 'teria dito']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es el futuro sintético de {fazer}?'),
-    options: [T('farei'), T('fazerei'), T('vou fazer'), T('faço-ei')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('{Se eu fosse rei, daria pão a todos} dice que:'), options: [T('no soy rey'), T('fui rey'), T('seré rey mañana')], answer: 0, explanation: T('{-sse} con condicional habla de lo que no es real ahora.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{se eu tivesse feito} es el momento ______ del condicional.'),
-      answer: 'irreal anterior',
-      hint: T('Es el pasado del irreal.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «vou falar amanhã», el futuro es:'),
-      options: [T('perifrástico'), T('sintético'), T('condicional'), T('subjuntivo')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el presente con el futuro sintético.'),
-      pairs: [
-        { a: T('digo'), b: T('direi') },
-        { a: T('faço'), b: T('farei') },
-        { a: T('posso'), b: T('poderei') },
-        { a: T('vejo'), b: T('verei') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Completa: «Se ele ___ a verdade, falaria» (saber: «si supiera la verdad, hablaría»).'), answer: 'soubesse', hint: T('Parte del «ellos» del perfecto y pon {-sse}.'), explanation: T('{souberam} sin {-ram}, con {-sse}, da {soubesse}.') },
+    { kind: 'choose', prompt: T('¿Qué frase habla de algo todavía posible?'), options: [T('Se ele vier, ficaremos.'), T('Se ele viesse, ficaríamos.'), T('Se ele tivesse vindo, teríamos ficado.')], answer: 0, explanation: T('El futuro de subjuntivo deja abierta la posibilidad; las otras formas imaginan lo que no se espera o no ocurrió.') },
+    { kind: 'match', prompt: T('Une el comienzo con el final.'), pairs: [{ a: 'Se tu vieres amanhã,', b: 'eu te verei' }, { a: 'Se tu viesses hoje,', b: 'eu te veria' }, { a: 'Se tu tivesses vindo ontem,', b: 'eu te teria visto' }], answer: [0, 1, 2], explanation: T('Cada tipo de hipótesis tiene su par de tiempos.') },
   ],
 };

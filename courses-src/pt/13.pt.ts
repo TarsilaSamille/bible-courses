@@ -2,171 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 13,
+  title: T('O gênero do substantivo'),
+  subtitle: T('o problema, a mão, a bondade, o mandamento'),
   section: T('O substantivo'),
-  title: T('O substantivo: gênero e formação'),
-  subtitle: T('o problema, a mão, e por que a terminação não decide'),
-  body: C(`## O gênero não está na terminação
+  bibleRef: ['1CO.13.13', 'PSA.23.6', 'JHN.13.34'],
+  body: C(`{-o} e {-a} ajudam, mas muitos nomes têm outros finais. Alguns finais dão boa pista.
 
-O gênero do substantivo português é **lexical**: cada nome tem um sexo que o dicionário registra, e a terminação apenas concorda com ele. {o problema} é masculino apesar do {-a}, {a mão} é feminino apesar do {-ão}, {o dia} e {o mapa} são masculino sem nenhum sinal, e {a foto} é feminino com um sinal fraco.
+## Finais femininos
 
-A regra do {-o} e do {-a} serve para a maioria dos casos, e por isso funciona na leitura corrente. Ela falha justamente onde o texto mora: {o Verbo} é masculino, {o livro} é masculino, {o pão} é masculino, e nenhum deles entrega o gênero pela terminação.
+{-dade}: {a bondade}, {a verdade}. {-ção}: {a nação}, {a tentação}. {-gem}: {a margem}, {a viagem}. {-eza}: {a tristeza}. {-ice}: {a velhice}.
 
-## Os três recursos que marcam o gênero
+## Finais masculinos
 
-O texto diz o gênero três vezes, e nenhuma das três exige dicionário. O **artigo** é o primeiro, e vale na primeira ocorrência: {o} ou {a}. O **sufixo** é o segundo, quando existe, porque {-ção} e {-dade} chegam com o gênero embutido. E a **concordância** é a terceira, e a mais forte das três, porque vem de longe: um adjetivo, um particípio ou um verbo flexionado que concorda com o substantivo provam o gênero mesmo que a frase esteja a dez palavras de distância.
+{-mento}: {o mandamento}, {o casamento}. {-or} em geral: {o amor}, {o temor}. Um grupo de palavras vindas do grego em {-ma}: {o problema}, {o tema}, {o sistema}.
 
-Em Mt 7.25, {a casa não caiu} e {aquela casa não caiu} repetem verbo e substantivo: o gênero está no verbo, e quem leu o artigo {a} não precisou dele para nada.
+## -ão não decide
 
-## Os pares que nenhum sinal resolve
+Nomes concretos em {-ão} são muitas vezes masculinos: {o pão}, {o coração}, {o chão}. Mas {a mão} e {a multidão} são femininos.
 
-Há pares em que nada na palavra ajuda. {o coma} e {a coma} são o mesmo conjunto de letras: um é o estado em que a pessoa está, o outro é a unidade de massa, e o gênero é o único sinal disponível. {o homem} e {a mulher} são o par mais conhecido, e nem a terminação nem o número resolvem: é o gênero que separa os dois nomes. O mesmo acontece em {o animal} e {a fêmea}, e em {o irmão} e {a irmã}.
+## Pessoas e animais
 
-Os sufixos também mentem: {-ário} é masculino em {o cardápio} e {o vocabulário}, e feminino em {a enciclopédia} e {a livraria}. E {-ão} não diz nada sobre o gênero, já que {o coração}, {o órgão}, {a mão} e {a multidão} convivem na mesma página.
+O feminino se faz de várias maneiras: {filho}, {filha}; {pastor}, {pastora}; {irmão}, {irmã}. Às vezes a palavra é outra: {homem}, {mulher}; {pai}, {mãe}; {boi}, {vaca}; {rei}, {rainha}. {profeta} é masculino, e o feminino é {profetisa}.
 
-Quando nenhum sinal ajuda, o contexto semântico decide: ninguém hesita diante de {o dia} ou {a noite}, porque o significado já traz o gênero.
+## Uma forma para os dois
 
-## O que ler
-
-Em qualquer substantivo, pergunte: o artigo diz o gênero? O sufixo, quando existe, promete o mesmo? E o adjetivo, o particípio ou o verbo mais adiante confirma? Três respostas coincidentes fecham o gênero sem dicionário, e é assim que se lê um capítulo inteiro sem parar em cada nome.
-
-Em João 1.1, {o Verbo} é masculino porque λόγος é masculino no grego; {a Palavra} é uma escolha de tradutor, legítima, que troca o gênero do original pelo gênero da palavra que usa. É a escolha que precisa ser vista, e não deixada passar.`),
+{o jovem}, {a jovem}; {o estudante}, {a estudante}: só o artigo muda.`),
   vocab: [
-    V('o problema', 'problema', 'o problema (masculino, apesar do -a)'),
-    V('a mão', 'mão', 'a mão (feminino, apesar do -ão)'),
-    V('o dia', 'dia', 'o dia'),
-    V('o mapa', 'mapa', 'o mapa'),
-    V('a foto', 'foto', 'a foto'),
-    V('o substantivo', 'substantivo', 'o substantivo'),
-    V('o gênero', 'gênero', 'o gênero'),
-    V('a terminação', 'terminação', 'a terminação'),
-    V('o artigo', 'artigo', 'o artigo'),
-    V('o sufixo', 'sufixo', 'o sufixo'),
-    V('a concordância', 'concordância', 'a concordância'),
-    V('o adjetivo', 'adjetivo', 'o adjetivo'),
-    V('o Verbo', 'Verbo', 'o Verbo'),
-    V('a palavra', 'palavra', 'a palavra'),
+    V('bondade', 'bondade', 'qualidade de quem é bom'),
+    V('misericórdia', 'misericórdia', 'compaixão que age'),
+    V('esperança', 'esperança', 'confiança no que virá'),
+    V('mandamento', 'mandamento', 'ordem de Deus'),
+    V('mão', 'mão', 'parte do corpo com dedos'),
+    V('coração', 'coração', 'centro da pessoa'),
+    V('multidão', 'multidão', 'muita gente junta'),
+    V('mulher', 'mulher', 'pessoa do sexo feminino'),
+    V('irmã', 'irmão', 'filha dos mesmos pais'),
+    V('rainha', 'rainha', 'mulher que reina'),
   ],
   rules: [
-    { n: '§1', text: T('O gênero do substantivo é lexical: o sufixo sugere, mas não decide.') },
-    {
-      n: '§2',
-      text: T(
-        '{-dade}, {-ção}, {-mento}, {-ura} e {-ência} formam quase sempre femininos, e servem para deduzir o gênero de um nome novo.',
-      ),
-    },
-    { n: '§3', text: T('{-or}, {-eiro}, {-ista} e {-ante} formam quase sempre masculinos.') },
-    {
-      n: '§4',
-      text: T(
-        'O artigo e a concordância com adjetivo, particípio ou verbo provam o gênero dentro do próprio texto.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'Na tradução o gênero segue o original: λόγος é masculino, e por isso se escreve {o Verbo}.',
-      ),
-    },
+    { n: '1', text: T('{-dade}, {-ção}, {-gem}: feminino, em geral. Uma exceção é {o coração}.') },
+    { n: '2', text: T('{-mento}: masculino.') },
+    { n: '3', text: T('{-ão} pode ser dos dois gêneros: {o pão}, {a mão}.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'João 1.1 traz {o Verbo} no masculino, que é o mais fiel ao grego. {a Palavra} não é erro: é uma escolha que troca o gênero do original pelo gênero da palavra escolhida.',
-      ),
-    },
-    {
-      label: T('Lexical × morfológico'),
-      text: T(
-        'O latim flexiona o adjetivo em três terminações para um só gênero ({bonus}, {bona}, {bonum}). O português flexiona em duas ({bom}, {boa}), e o substantivo fica com o gênero guardado no dicionário.',
-      ),
-    },
+    { label: T('Cuidado com o final'), text: T('{o dia}, {o mapa} e {o planeta} terminam em {-a} e são masculinos. {a tribo} termina em {-o} e é feminino.') },
   ],
   examples: [
-    {
-      text: 'O Verbo se fez carne.',
-      gloss: T('João 1.14: masculino por concordância e por herança do grego.'),
-    },
-    { text: 'Deus amou o mundo.', gloss: T('{o mundo} é masculino sem sinal na terminação.') },
-    { text: 'A mão tremia.', gloss: T('Feminino que o {-ão} não anuncia.') },
-    {
-      text: 'O mapa estava dobrado.',
-      gloss: T('Masculino confirmado pela concordância com {dobrado}.'),
-    },
-    { text: 'A casa não caiu.', gloss: T('Mt 7.25: o gênero vem do verbo, longe do substantivo.') },
-    {
-      text: 'A palavra permaneceu.',
-      gloss: T('Feminino lexical; o grego correspondente é masculino.'),
-    },
-    { text: 'Os problemas crescem.', gloss: T('O artigo {os} resolve o gênero do plural.') },
-    {
-      text: 'Uma fotografia nova.',
-      gloss: T('O {-a} concorda com o gênero; se não concordasse, o resto manda.'),
-    },
+    { text: 'a fé, a esperança e o amor, estes três', gloss: T('Os três: a confiança, a esperança e o amor.') },
+    { text: 'a bondade e a misericórdia me seguirão', gloss: T('O bem e a compaixão irão comigo.') },
+    { text: 'Um novo mandamento vos dou', gloss: T('Dou a vocês uma ordem nova.') },
   ],
   tables: [
-    {
-      caption: T('Sufixos que prometem feminino'),
-      head: ['Sufixo', 'Exemplos'],
-      rows: [
-        ['-dade', 'liberdade, bondade, verdade'],
-        ['-ção', 'salvação, criação, tradição'],
-        ['-mento', 'movimento, casamento, fundamento'],
-      ],
-    },
-    {
-      caption: T('Sufixos que prometem masculino'),
-      head: ['Sufixo', 'Exemplos'],
-      rows: [
-        ['-or', 'cantor, tradutor, Senhor'],
-        ['-eiro', 'primeiro, brasileiro, padeiro'],
-        ['-ista', 'cristiano, batista, romancista'],
-      ],
-    },
-    {
-      caption: T('Os três recursos'),
-      head: ['Recurso', 'Exemplo', 'Força'],
-      rows: [
-        ['artigo', 'o problema', 'forte'],
-        ['sufixo', 'a salvação', 'média'],
-        ['concordância', 'caiu com a casa', 'decisiva'],
-      ],
-    },
+    { caption: T('Finais e gênero'), head: [T('Final'), T('Gênero'), T('Exemplo')], rows: [['-dade', T('feminino'), 'a bondade'], ['-ção', T('feminino'), 'a nação'], ['-gem', T('feminino'), 'a viagem'], ['-mento', T('masculino'), 'o mandamento'], ['-or', T('quase sempre masculino'), 'o temor (a dor, a cor)'], ['-ão', T('dos dois'), 'o pão, a mão']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual destes substantivos é feminino?'),
-    options: [T('a mão'), T('o problema'), T('o mapa'), T('o dia')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('Qual artigo está certo?'), options: [T('a casamento'), T('o casamento'), T('as casamento')], answer: 1, explanation: T('{-mento} forma nomes masculinos.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('O sufixo {-ção} forma substantivos ______.'),
-      answer: 'femininos',
-      hint: T('Compare {salvação} com {tradutor}.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Por que João 1.1 traduz λόγος por {o Verbo} e não por {a Palavra}?'),
-      options: [
-        T('λόγος é masculino no grego'),
-        T('o português antigo não tinha gênero'),
-        T('o grego não distingue gênero'),
-        T('a Almeida traduz palavra por palavra'),
-      ],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o sufixo ao gênero que ele sugere.'),
-      pairs: [
-        { a: T('-dade'), b: T('feminino') },
-        { a: T('-or'), b: T('masculino') },
-        { a: T('-mento'), b: T('feminino') },
-        { a: T('-ista'), b: T('masculino') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Ponha o artigo definido: «___ mão do pai».'), answer: 'a', hint: T('Este nome em -ão é feminino.'), explanation: T('{mão} é feminino, apesar do final: {a mão}, {as mãos}.') },
+    { kind: 'choose', prompt: T('Em qual par só o artigo mostra a diferença?'), options: [T('o rei, a rainha'), T('o jovem, a jovem'), T('o irmão, a irmã')], answer: 1, explanation: T('{jovem} tem a mesma forma para homem e mulher.') },
+    { kind: 'match', prompt: T('Ligue o masculino ao feminino.'), pairs: [{ a: 'homem', b: 'mulher' }, { a: 'irmão', b: 'irmã' }, { a: 'profeta', b: 'profetisa' }, { a: 'boi', b: 'vaca' }], answer: [0, 1, 2, 3], explanation: T('Dois pares mudam o final e dois trocam a palavra inteira.') },
   ],
 };

@@ -2,169 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 11,
-  title: T('Voz passiva'),
-  subtitle: T('foi escrito, é amado, vendem-se casas'),
-  section: T('A sintaxe'),
-  body: C(`## A passiva que mostra o resultado
+  title: T('A voz passiva'),
+  subtitle: T('foi dada, serão consolados, abre-se a porta'),
+  section: T('A frase'),
+  bibleRef: ['JHN.1.17', 'MAT.5.4', 'MAT.4.4', 'MAT.7.8'],
+  body: C(`Na voz ativa, o sujeito age: {Deus fez a terra}. Na passiva, o sujeito recebe a ação: {a terra foi feita por Deus}.
 
-A passiva analítica usa ser ou estar + particípio: {foi escrito}, {é amado}, {será salvo}. O particípio **concorda com o sujeito**: {a palavra foi escrita}, {os livros foram escritos}, {as casas foram vendidas}. E o agente, quando aparece, vem com **por**: {foi criado por Deus}, {foi buscado por Maria}.
+## ser + particípio
 
-Aqui está o ponto que quase todo mundo perde: ser e estar não são sinônimos aqui. ser + particípio marca fato consumado e resultado — {foi criado por Deus}, {a lei foi dada} — e é a forma da narrativa bíblica. estar + particípio marca estado no presente ou ação em curso: {está escrito}, {está ferido}, {estava sentado}. Traduzir «foi escrito» por «está escrito» troca um fato por um estado, e isso é uma diferença, não uma sinonímia.
+O tempo fica em {ser}: {é dada}, {foi dada}, {será dada}. O particípio combina com o sujeito: {a lei foi dada}, {os céus foram feitos}. Quem age vem com {por}: {por Moisés}, {pelo profeta}.
 
-A passiva de ser ainda tem um tempo que a de estar não tem: o passado ({foi, foram}) e o futuro ({será, serão}). Por isso {será salvo} é frase bíblica comum, e {está salvo} apenas descreve um momento.
+## Como se forma o particípio
 
-## vendem-se casas: o se que é partícula
+{-ar} faz {-ado}: {amado}. {-er} e {-ir} fazem {-ido}: {recebido}, {partido}. Vários são irregulares: {feito}, {dito}, {escrito}, {visto}, {aberto}, {posto}.
 
-A construção pronominal com se pode ser passiva: {vendem-se casas}, {aluga-se o quarto}. Repare que o verbo concorda com o sujeito ({casas}, plural), o que prova que não há um «se» de objeto: se houvesse objeto, o singular seria {vende-se uma casa}.
+## foi aberta, está aberta
 
-Nem todo {se} é passivo. {arrependeu-se} é **reflexivo**, porque o sujeito pratica e sofre a ação ao mesmo tempo: ele se arrepende, e o arrependimento é dele. O teste é simples — pergunte quem pratica a ação. Se é o próprio sujeito, {se} é reflexivo; se é outro, {se} é partícula.
+{ser} conta a ação: {a porta foi aberta}. {estar} mostra o resultado: {a porta está aberta}. Por isso a Bíblia diz {Está escrito}: o texto está ali, pronto.
 
-E há um caso intermediário, o se pronominal de terceira pessoa: {lavou-se} pode ser «lavou-se» (reflexivo) ou «foi lavado» (passivo). A informação que resolve vem de fora da frase, de quem conta.
+## A passiva com se
 
-## A escolha de ser ou estar depende do foco
-
-O que decide é foco, resultado e estado, não tradução automática. A narrativa bíblica favorece ser ({foram enviados}, {foi aberto}), a descrição de uma cena favorece estar ({estava sentado}, {estava escrito na parede}). A escolha muda o tempo verbal disponível, e por isso o tradutor precisa decidir antes de escolher a palavra.
-
-## O que ler
-
-Em qualquer frase com {ser} ou {estar}, pergunte: é fato (ser) ou estado (estar)? O {por} está presente? E o {se} é reflexivo ou partícula? Com essas três respostas, a passiva do português cabe em uma linha — e a tradução de {foram enviados} por {se enviaram} deixa de acontecer.`),
+Sem dizer quem age, usa-se {se}: {abre-se a porta} «a porta é aberta». Na norma escrita, o verbo combina com a coisa: {vendem-se casas} «casas são vendidas». Na fala do Brasil ouve-se muito {vende-se casas}.`),
   vocab: [
-    V('escrito', 'escrever', 'escrito'),
-    V('salvo', 'salvar', 'salvo'),
-    V('crucificado', 'crucificar', 'crucificado'),
-    V('consumado', 'consumar', 'consumado'),
-    V('vendem-se', 'vender', 'vendem-se'),
-    V('diz-se', 'dizer', 'diz-se'),
-    V('arrependeu-se', 'arrepender-se', 'arrependeu-se'),
-    V('por Deus', 'por', 'por Deus'),
-    V('foi morto', 'matar', 'foi morto'),
-    V('ser', 'ser', 'ser (verbo auxiliar)'),
-    V('estar', 'estar', 'estar (verbo auxiliar)'),
-    V('se', 'se', 'se (partícula pronominal)'),
-    V('por', 'por', 'por (agente da passiva)'),
-    V('casas', 'casa', 'casas'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em “vendem-se casas”, o verbo concorda com:'),
-    options: [T('casas'), T('o se'), T('venda'), T('nada')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: “a lei foi escrita ___ Deus”.'),
-      answer: 'por',
-      hint: T('Indica agente da passiva.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase é reflexiva?'),
-      options: [
-        T('A lei foi escrita.'),
-        T('Ele se arrependeu.'),
-        T('As casas vendem-se.'),
-        T('A cidade foi fundada.'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue construção e sentido.'),
-      pairs: [
-        { a: T('foi escrito'), b: T('passiva') },
-        { a: T('vende-se'), b: T('se passivo') },
-        { a: T('arrependeu-se'), b: T('se reflexivo') },
-      ],
-      answer: ['a', 'b', 'c'],
-    },
+    V('lei', 'lei', 'norma, mandamento'),
+    V('dada', 'dar', 'entregue'),
+    V('escrito', 'escrever', 'posto em letras'),
+    V('dito', 'dizer', 'falado'),
+    V('aberta', 'abrir', 'não fechada'),
+    V('consolados', 'consolar', 'confortados'),
+    V('achado', 'achar', 'encontrado'),
+    V('profeta', 'profeta', 'quem fala em nome de Deus'),
+    V('vender', 'vender', 'dar em troca de dinheiro'),
+    V('servo', 'servo', 'quem serve'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        '{a palavra foi escrita} e {os livros foram escritos} mostram que o particípio concorda com o sujeito: {escrita} com {palavra} e {escritos} com {livros}. É isso que separa {foi escrito} de {foram escritos}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{ser} mais particípio marca fato consumado e tem os tempos {foi} e {será}: {foi criado por Deus}, {será salvo}. {estar} mais particípio marca estado e fica no presente e no passado: {está escrito}, {estava sentado}. {Está salvo} descreve um estado; {foi salvo} narra um fato.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'O agente da passiva de {ser} entra com {por}: {foi criado por Deus}, {foi buscado por Maria}. A de {estar} não tem agente: ninguém diz {está escrito por Deus}, porque {estar} não narra.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'Em {vendem-se casas} o verbo concorda com o sujeito ({casas}, plural). Com objeto a concordância seria {vende-se uma casa}, e é essa diferença que prova que o {se} é partícula apassivadora e não pronome objeto.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'O teste do {se} é a pergunta de quem pratica: em {arrependeu-se} é o próprio sujeito, e o {se} é reflexivo; em {lavou-se} pode ser reflexivo ou partícula, e quem decide é quem conta a história, não a frase.',
-      ),
-    },
+    { n: '1', text: T('{ser} leva o tempo; o particípio combina com o sujeito.') },
+    { n: '2', text: T('Quem age vem com {por}.') },
+    { n: '3', text: T('{foi aberta} é ação; {está aberta} é resultado.') },
   ],
   notes: [
-    {
-      label: T('Bíblico'),
-      text: T(
-        '{Está consumado} (Jo 19:30) destaca o estado; {foi crucificado} destaca o processo e admite agente com {por}. A escolha muda o tempo verbal disponível, e é por isso que se decide antes de escolher a palavra.',
-      ),
-    },
-    {
-      label: T('O grego decide o tempo'),
-      text: T(
-        'O grego passa do aoristo ao perfeito ({ἐγένετο}, {γέγονεν}) na mesma passagem de Jo 19:30, e o português precisa escolher entre {foi} e {está}. A escolha de {ser} ou {estar} segue o que o grego está fazendo, não a preferência do tradutor.',
-      ),
-    },
+    { label: T('Dois particípios'), text: T('Alguns verbos têm dois particípios. Com {ser} costuma ir o curto: {foi entregue}, {foi aceito}. Com {ter}, a norma prefere o longo: {tinha entregado}.') },
   ],
   examples: [
-    {
-      text: 'A palavra foi escrita por Deus.',
-      gloss: T('Passiva de {ser}: fato, com agente por {por}.'),
-    },
-    { text: 'Os livros foram escritos.', gloss: T('{escritos} concorda com {livros}.') },
-    { text: 'A lei está escrita na pedra.', gloss: T('{estar} mais particípio: estado.') },
-    { text: 'Ele está ferido.', gloss: T('Estado, não processo.') },
-    { text: 'Estava sentado à direita.', gloss: T('Passado de {estar}: cena.') },
-    { text: 'Ele se arrependeu.', gloss: T('{se} reflexivo: o próprio sujeito pratica.') },
-    { text: 'Vendem-se casas.', gloss: T('{se} partícula: o verbo concorda com {casas}.') },
-    { text: 'Aluga-se o quarto.', gloss: T('Com objeto, o {se} seria pronome.') },
-    { text: 'Serão salvos.', gloss: T('Futuro que só a passiva de {ser} tem.') },
+    { text: 'a lei foi dada por Moisés', gloss: T('Moisés deu a lei.') },
+    { text: 'eles serão consolados', gloss: T('Eles receberão consolo.') },
+    { text: 'Está escrito: Nem só de pão viverá o homem', gloss: T('O texto diz: o homem não viverá apenas de pão.') },
+    { text: 'ao que bate, se abre', gloss: T('Para quem bate, a porta é aberta.') },
   ],
   tables: [
-    {
-      caption: T('As duas passivas'),
-      head: ['Estrutura', 'Marca', 'Exemplo'],
-      rows: [
-        ['ser + particípio', 'fato consumado', 'foi escrito'],
-        ['estar + particípio', 'estado', 'está escrito'],
-        ['ser + particípio + por', 'fato com agente', 'foi criado por Deus'],
-      ],
-    },
-    {
-      caption: T('Os tempos que cada uma tem'),
-      head: ['Auxiliar', 'Passado', 'Futuro'],
-      rows: [
-        ['ser', 'foi, foram', 'será, serão'],
-        ['estar', 'estava, estavam', '—'],
-      ],
-    },
-    {
-      caption: T('O {se} que confunde'),
-      head: ['Frase', 'Tipo de {se}', 'Teste'],
-      rows: [
-        ['arrependeu-se', 'reflexivo', 'o sujeito pratica'],
-        ['lavou-se', 'ambíguo', 'quem conta decide'],
-        ['vendem-se casas', 'partícula', 'o verbo concorda'],
-      ],
-    },
+    { caption: T('Da ativa à passiva'), head: [T('Tempo'), T('Ativa'), T('Passiva')], rows: [[T('presente'), 'Deus dá a paz', 'a paz é dada por Deus'], [T('perfeito'), 'Moisés deu a lei', 'a lei foi dada por Moisés'], [T('imperfeito'), 'o servo abria as portas', 'as portas eram abertas pelo servo'], [T('futuro'), 'Deus consolará os tristes', 'os tristes serão consolados por Deus']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual é a passiva de {O rei escreveu as cartas}?'), options: [T('As cartas foram escrito pelo rei.'), T('As cartas são escritas pelo rei.'), T('As cartas foram escritas pelo rei.')], answer: 2, explanation: T('O perfeito passa para {ser}, e {escritas} combina com {cartas}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «A porta foi ___ pelo servo» (abrir, particípio).'), answer: 'aberta', hint: T('É irregular e feminino.'), explanation: T('{abrir} faz {aberto}, e o feminino combina com {a porta}.') },
+    { kind: 'choose', prompt: T('O que {a mesa está posta} mostra?'), options: [T('quem arrumou a mesa'), T('uma ação futura'), T('o resultado, a mesa pronta')], answer: 2, explanation: T('{estar} + particípio mostra o estado que ficou depois da ação.') },
+    { kind: 'match', prompt: T('Ligue o verbo ao seu particípio.'), pairs: [{ a: 'dizer', b: 'dito' }, { a: 'ver', b: 'visto' }, { a: 'pôr', b: 'posto' }, { a: 'crer', b: 'crido' }], answer: [0, 1, 2, 3], explanation: T('Os três primeiros são irregulares; {crido} segue a regra de {-er}.') },
   ],
 };

@@ -2,200 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  section: T('Declinaciones y el verbo sum'),
   title: T('Los verbos esenciales'),
-  subtitle: T('eo, venio, sum, habeo, facio, dico: los verbos que sostienen casi toda oración'),
-  body: C(`## Doce verbos, y dos sin regla
+  subtitle: T('eo, venio, habeo, facio, dico, possum, volo'),
+  section: T('Los tiempos del verbo y los modos'),
+  bibleRef: ['JHN.14.28', 'JHN.15.5', 'JHN.4.17'],
+  body: C(`El final del verbo latino dice quién actúa, y por eso el pronombre puede faltar: {venio} «vengo», {venis} «vienes».
 
-Un verbo latino regular quita la terminación y devuelve una nueva: en {amo}, {amas}, {amat}, el tema {ama-} no se mueve. Los esenciales no tienen tema fijo: {eo}, {venio}, {sum}, {habeo}, {facio}, {dico}, {video}, {audio}, {edo}, {bibo}, {dormio}, {morior}, {nascor}, {lego}, {scribo}, {loquor}, {vestio}, {possum}, {volo}, {scio}, {fero}, {pono} son formas que ninguna regla produce, y son lo que se lee en cada página.
+## Los finales de las personas
 
-Son pocos y pesan mucho. {eo} ir, {venio} venir, {sum} ser, {habeo} tener, {facio} hacer, {dico} decir, {video} ver, {audio} oír, {edo} comer, {bibo} beber, {dormio} dormir, {morior} morir, {nascor} nacer, {lego} leer, {scribo} escribir, {loquor} hablar, {vestio} vestir, {possum} poder, {volo} querer, {scio} saber, {fero} llevar, {pono} poner cubren casi todo lo que se dice en un capítulo de Evangelio.
+Se repiten en casi todos los verbos: {-o} o {-m} «yo», {-s} «tú», {-t} «él, ella», {-mus} «nosotros», {-tis} «vosotros», {-nt} «ellos, ellas».
 
-## sum: el verbo sin presente regular
+## Ir y venir
 
-{sum} es el verbo más irregular del latín: {sum}, {es}, {est}, {sumus}, {estis}, {sunt}. El imperfecto es {eram}, {eras}, {erat}, {eramus}, {eratis}, {erant}, y el futuro {ero}, {eris}, {erit}, {erimus}, {eritis}, {erunt}. No hay tema común entre el presente y el imperfecto: es memorizar, no deducir.
+{eo} «voy» es corto e irregular: {eo}, {is}, {it}, {imus}, {itis}, {eunt}. La Vulgata usa mucho {vado}, con el mismo sentido. {venio} es «vengo».
 
-{sum} también es el auxiliar del perfecto pasivo: {amatus sum}, {amatus es}, {amatus est}. El participio concuerda con el sujeto, y {sum} cierra la cláusula. El portugués traduce por «fue amado», pero el latín dice «amado es»: el verbo ser carga el tiempo.
+## Tener, hacer, decir
 
-## eo y venio: ir y venir
+{habeo} «tengo», {facio} «hago», {dico} «digo». El diccionario latino presenta el verbo por esta forma de «yo», y no por el infinitivo.
 
-{eo} «ir» es irregular en presente: {eo}, {is}, {it}, {imus}, {itis}, {eunt}. El imperfecto es {ibam}, {ibas}, {ibat}, {ibamus}, {ibatis}, {ibant}, y el futuro {ibo}, {ibis}, {ibit}, {ibimus}, {ibitis}, {ibunt}. El tema cambia de {i-} a {ib-}: es la marca del verbo.
+## Poder y querer
 
-{venio} «venir» es regular en la 4.ª conjugación: {venio}, {venis}, {venit}, {venimus}, {venitis}, {veniunt}. El imperfecto es {veniebam}, {veniebas}, {veniebat}, {veniebamus}, {veniebatis}, {veniebant}, y el futuro {veniam}, {venies}, {veniet}, {veniemus}, {venietis}, {venient}. La diferencia de sentido es la del portugués: {eo} indica movimiento hacia fuera, {venio} hacia dentro.
+{possum} «puedo» es pariente de {sum}: {potes}, {potest}, {possumus}. {volo} es «quiero», {vis} «quieres», {vult} «quiere». Los dos piden infinitivo: {venire possum} «puedo venir».
 
-## En la Biblia
+## Dónde y adónde
 
-Juan 1:1 comienza con {erat}: {In principio erat Verbum}, en el principio era el Verbo. {erat} es el imperfecto de {sum}, 3.ª persona del singular. Y Juan 1:3 cierra con {factum est}, el perfecto pasivo de {facio}: todas las cosas fueron hechas. El latín que comienza con {erat} termina con {factum est}: el Verbo ya era, y todo lo demás fue hecho.
-
-Marcos 4:39 trae {tacere}, «callar»: es el infinitivo de {taceo}, «estar callado». El versículo entero muestra el método: el latín coloca la orden de Jesús en infinitivo para decir que el mar no responde a la orden, sino a Cristo.`),
+{in} + ablativo es lugar: {in terra} «en la tierra». {in} + acusativo es movimiento: {in terram} «a la tierra».`),
   vocab: [
-    V('eo', 'eo', 'yo voy'),
-    V('venio', 'venio', 'venir'),
-    V('veni', 'venio', 'ven'),
-    V('sum', 'sum', 'ser'),
-    V('eram', 'sum', 'era'),
-    V('habeo', 'habeo', 'tener'),
-    V('habebam', 'habeo', 'tenía'),
-    V('facio', 'facio', 'hacer'),
-    V('feci', 'facio', 'hice'),
-    V('dico', 'dico', 'decir'),
-    V('dixi', 'dico', 'dije'),
-    V('video', 'video', 'ver'),
-    V('vidi', 'video', 'vi'),
-    V('audio', 'audio', 'oír'),
-    V('audivi', 'audio', 'oí'),
-    V('edo', 'edo', 'comer'),
-    V('bibo', 'bibo', 'beber'),
-    V('dormio', 'dormio', 'dormir'),
-    V('morior', 'morior', 'morir'),
-    V('nascor', 'nascor', 'nacer'),
-    V('lego', 'lego', 'leer'),
-    V('scribo', 'scribo', 'escribir'),
-    V('loquor', 'loquor', 'hablar'),
-    V('vestio', 'vestio', 'vestir'),
-    V('possum', 'possum', 'poder'),
-    V('volo', 'volo', 'querer'),
-    V('scio', 'scio', 'saber'),
-    V('fero', 'fero', 'llevar'),
-    V('pono', 'pono', 'poner'),
+    V('eo', 'eo', 'ir (inf. ire)'),
+    V('vado', 'vado', 'ir (inf. vadere)'),
+    V('venio', 'venio', 'venir (inf. venire)'),
+    V('habeo', 'habeo', 'tener (inf. habere)'),
+    V('facio', 'facio', 'hacer (inf. facere)'),
+    V('dico', 'dico', 'decir (inf. dicere)'),
+    V('possum', 'possum', 'poder (inf. posse)'),
+    V('volo', 'volo', 'querer (inf. velle)'),
+    V('scio', 'scio', 'saber (inf. scire)'),
+    V('nihil', 'nihil', 'nada'),
+    V('quo', 'quo', 'adónde'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        '{sum} es el verbo más irregular: {sum}, {es}, {est}, {sumus}, {estis}, {sunt}. Imperfecto {eram}, {eras}, {erat}. Futuro {ero}, {eris}, {erit}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{sum} es el auxiliar del perfecto pasivo: {amatus sum}, {amatus es}, {amatus est}. El participio concuerda con el sujeto.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        '{eo} es irregular en presente: {eo}, {is}, {it}, {imus}, {itis}, {eunt}. Imperfecto {ibam}, {ibas}, {ibat}. Futuro {ibo}, {ibis}, {ibit}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        '{venio} es regular en la 4.ª conjugación: {venio}, {venis}, {venit}, {venimus}, {venitis}, {veniunt}. Imperfecto {veniebam}, {veniebas}, {veniebat}.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'Juan 1:1 usa {erat} (imperfecto de {sum}) y Juan 1:3 usa {factum est} (perfecto pasivo de {facio}): el Verbo ya era, y todo lo demás fue hecho.',
-      ),
-    },
+    { n: '1', text: T('Finales: {-o} o {-m}, {-s}, {-t}, {-mus}, {-tis}, {-nt}.') },
+    { n: '2', text: T('{possum} y {volo} + infinitivo.') },
+    { n: '3', text: T('{in} + ablativo: dónde. {in} + acusativo: adónde.') },
   ],
   notes: [
-    {
-      label: T('El eo que no es «ir»'),
-      text: T(
-        '{eo} indica movimiento hacia fuera, {venio} hacia dentro. Quien traduce los dos por «ir» pierde la dirección. El imperfecto de {eo} es {ibam}, no {eobam}: el tema cambia.',
-      ),
-    },
-    {
-      label: T('El sum que no es «ser»'),
-      text: T(
-        '{sum} es el verbo «ser», pero también el auxiliar del perfecto pasivo. En {amatus sum}, {sum} carga el tiempo y el participio carga el estado.',
-      ),
-    },
+    { label: T('Venit tiene dos tiempos'), text: T('{venit} puede ser «viene» o «vino». La escritura es la misma, y el contexto decide.') },
   ],
   examples: [
-    {
-      text: 'In principio erat Verbum',
-      gloss: T('Jn 1:1 — {erat} es imperfecto de {sum}: el Verbo ya era.'),
-    },
-    {
-      text: 'et Verbum erat apud Deum',
-      gloss: T('Jn 1:1 — {erat} con {apud}: el Verbo estaba junto de Dios.'),
-    },
-    {
-      text: 'omnia per ipsum facta sunt',
-      gloss: T(
-        'Jn 1:3 — {facta sunt} es perfecto pasivo de {facio}: todas las cosas fueron hechas.',
-      ),
-    },
-    { text: 'eo ad te', gloss: T('{eo} con {ad}: voy a ti.') },
-    { text: 'venio ad te', gloss: T('{venio} con {ad}: vengo a ti.') },
-    { text: 'habeo unum filium', gloss: T('{habeo} con objeto directo: tengo un hijo.') },
-    { text: 'dico vobis', gloss: T('{dico} con dativo: os digo.') },
-    { text: 'video caelum', gloss: T('{video} con objeto directo: veo el cielo.') },
-    { text: 'audio vocem', gloss: T('{audio} con objeto directo: oigo la voz.') },
-    { text: 'tacere', gloss: T('Mc 4:39 — infinitivo de {taceo}: callar.') },
+    { text: 'Vado, et venio ad vos.', gloss: T('Voy, y vengo a vosotros.') },
+    { text: 'sine me nihil potestis facere', gloss: T('Sin mí no podéis hacer nada.') },
+    { text: 'Non habeo virum.', gloss: T('No tengo marido.') },
   ],
   tables: [
-    {
-      caption: T('Presente e imperfecto de sum'),
-      head: [T('Persona'), T('Presente'), T('Imperfecto'), T('Futuro')],
-      rows: [
-        [T('1.ª sing.'), 'sum', 'eram', 'ero'],
-        [T('2.ª sing.'), 'es', 'eras', 'eris'],
-        [T('3.ª sing.'), 'est', 'erat', 'erit'],
-        [T('1.ª pl.'), 'sumus', 'eramus', 'erimus'],
-        [T('2.ª pl.'), 'estis', 'eratis', 'eritis'],
-        [T('3.ª pl.'), 'sunt', 'erant', 'erunt'],
-      ],
-    },
-    {
-      caption: T('Presente e imperfecto de eo'),
-      head: [T('Persona'), T('Presente'), T('Imperfecto'), T('Futuro')],
-      rows: [
-        [T('1.ª sing.'), 'eo', 'ibam', 'ibo'],
-        [T('2.ª sing.'), 'is', 'ibas', 'ibis'],
-        [T('3.ª sing.'), 'it', 'ibat', 'ibit'],
-        [T('1.ª pl.'), 'imus', 'ibamus', 'ibimus'],
-        [T('2.ª pl.'), 'itis', 'ibatis', 'ibitis'],
-        [T('3.ª pl.'), 'eunt', 'ibant', 'ibunt'],
-      ],
-    },
-    {
-      caption: T('Presente e imperfecto de venio'),
-      head: [T('Persona'), T('Presente'), T('Imperfecto'), T('Futuro')],
-      rows: [
-        [T('1.ª sing.'), 'venio', 'veniebam', 'veniam'],
-        [T('2.ª sing.'), 'venis', 'veniebas', 'venies'],
-        [T('3.ª sing.'), 'venit', 'veniebat', 'veniet'],
-        [T('1.ª pl.'), 'venimus', 'veniebamus', 'veniemus'],
-        [T('2.ª pl.'), 'venitis', 'veniebatis', 'venietis'],
-        [T('3.ª pl.'), 'veniunt', 'veniebant', 'venient'],
-      ],
-    },
+    { caption: T('El presente de los verbos esenciales'), head: [T('Verbo'), T('yo'), T('tú'), T('él, ella'), T('nosotros'), T('vosotros'), T('ellos')], rows: [[T('ir'), 'eo', 'is', 'it', 'imus', 'itis', 'eunt'], [T('venir'), 'venio', 'venis', 'venit', 'venimus', 'venitis', 'veniunt'], [T('tener'), 'habeo', 'habes', 'habet', 'habemus', 'habetis', 'habent'], [T('hacer'), 'facio', 'facis', 'facit', 'facimus', 'facitis', 'faciunt'], [T('decir'), 'dico', 'dicis', 'dicit', 'dicimus', 'dicitis', 'dicunt'], [T('poder'), 'possum', 'potes', 'potest', 'possumus', 'potestis', 'possunt'], [T('querer'), 'volo', 'vis', 'vult', 'volumus', 'vultis', 'volunt']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {In principio erat Verbum}, ¿cuál es el tiempo de {erat}?'),
-    options: [T('Presente'), T('Imperfecto'), T('Futuro'), T('Perfecto')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('«Podemos» es:'), options: [T('potestis'), T('possunt'), T('possumus')], answer: 2, explanation: T('{-mus} es el final de «nosotros». En {possum}, como en {sum}, aparece en {-umus}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T(
-        'Completa "omnia per ipsum ___" con el perfecto pasivo de {facio} para "fue hecho".',
-      ),
-      answer: 'facta sunt',
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el verbo con su imperfecto.'),
-      pairs: [
-        { a: T('{eo}'), b: T('{ibam}') },
-        { a: T('{venio}'), b: T('{veniebam}') },
-        { a: T('{sum}'), b: T('{eram}') },
-        { a: T('{habeo}'), b: T('{habebam}') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál es el futuro de {sum} en 1.ª persona?'),
-      options: [T('{ero}'), T('{sum}'), T('{eram}'), T('{erit}')],
-      answer: 0,
-    },
+    { kind: 'fill', prompt: T('Completa: «Servi ad dominum ___» («los siervos vienen al señor»; usa {venio}).'), answer: 'veniunt', hint: T('Presente, tercera persona del plural.'), explanation: T('«Ellos» termina en {-nt}, y {venio} pone {-u-} antes.') },
+    { kind: 'choose', prompt: T('{Servus in terram venit} habla de:'), options: [T('permanencia en la tierra'), T('salida de la tierra'), T('movimiento a la tierra')], answer: 2, explanation: T('{in} con el acusativo {terram} muestra adónde se va.') },
+    { kind: 'match', prompt: T('Une el latín con su sentido.'), pairs: [{ a: 'eunt', b: T('van') }, { a: 'dicunt', b: T('dicen') }, { a: 'volunt', b: T('quieren') }, { a: 'faciunt', b: T('hacen') }], answer: [0, 1, 2, 3], explanation: T('Todos terminan en {-nt}, «ellos». La base muestra el verbo.') },
   ],
 };

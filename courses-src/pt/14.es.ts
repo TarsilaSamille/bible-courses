@@ -2,159 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
+  title: T('El plural'),
+  subtitle: T('homens, luzes, irmãos, pães, corações'),
   section: T('El sustantivo'),
-  title: T('El plural: las dos reglas y las excepciones'),
-  subtitle: T('irmãos, mãos, pães, y el réu que pasa a réus'),
-  body: C(`## La regla general
+  bibleRef: ['MRK.6.38', 'REV.21.5', 'JHN.1.4', 'PSA.23.2'],
+  body: C(`Tras vocal basta {-s}: {casa}, {casas}; {rei}, {reis} «reyes»; {réu}, {réus} «reos». El final {-ão} es un caso aparte. Lo demás depende de la consonante final.
 
-El plural cambia la terminación: {-o} pasa a {-os}, {-a} a {-as}, {-ão} a {-ões}, {-l} a {-is}. Funciona en casi todo: {livro/livros}, {casa/casas}, {irmão/irmãos}, {animal/animais}, {país/países}.
+## -r, -z y -s
 
-Súmale una segunda regla, corta: los sustantivos en {-r} y {-z} pierden esa letra en el plural. {homem/homens}, {rapaz/rapazes}, {luz/luzes}.
+Añaden {-es}: {pastor}, {pastores}; {luz}, {luzes} «luces», con z; {deus}, {deuses} «dioses». Cuando la fuerza no cae en la última sílaba, el nombre en {-s} no cambia: {o lápis}, {os lápis}.
 
-## Los tres grupos de {-ão}
+## -m
 
-{-ão} es el único caso en que la regla general no basta. Se divide en tres grupos, y hay que saber de qué grupo es cada nombre. El primero da {-ãos}: {mão/mãos}, {órgão/órgãos}, {coração/corações}, {órfão/órfãos}, {bênção/bênçãos}. El segundo da {-ães}: {pão/pães}, {cã/cães}, {alemão/alemães}, {capitão/capitães}, {sacristão/sacristães}. El tercero da {-ões}: {irmão/irmãos}, {avião/aviões}, {limão/limões}, {tijolo/tijolos}, {algodão/algodões}.
+Pasa a {-ns}: {homem}, {homens} «hombres»; {jovem}, {jovens} «jóvenes».
 
-Lo que separa los dos primeros del tercero no es la terminación: es lo que designa el nombre. {-ãos} y {-ães} designan casi siempre cosas y partes del cuerpo. {-ões} designan casi siempre personas y agentes: {irmão}, {cristão}, {comandante}. Cuando no se sabe de qué grupo es un nombre, se pregunta si aquello es persona o cosa, y la mayor parte de los casos se resuelve así.
+## -l
 
-## El plural que no cambia nada
+La {-l} pasa a {-is}: {sinal}, {sinais} «señales»; {fiel}, {fiéis} «fieles»; {sol}, {sóis} «soles». En {-il} hay dos caminos: {barril}, {barris}, con fuerza al final; {fácil}, {fáceis}, con fuerza antes.
 
-Hay un grupo en el que el plural no añade ninguna letra. El más conocido es {o réu}, cuyo plural es {os réus}: sin {s}, con la {u} intacta, igual que en el singular. {O rei} da {os reis} y {o pai} da {os pais}, donde el plural cambia la {-i} del singular por {-eis}.
+## -ão
 
-Otro grupo cambia la vocal y no la terminación: {o homem} da {os homens}, y {o boi} da {os bois}.
-
-Lo que esto cuesta al leer es poco y lo que rinde es mucho. Las {bênçãos} de un salmo, los {irmãos} de una comunidad y los {homens} de un pueblo son tres plurales del mismo {-ão} o casi, y el griego decide cuál usar, porque cada uno corresponde a una forma griega distinta.
-
-## Criterio de lectura
-
-Con cualquier sustantivo que ya apareció en singular, pregúntate: si termina en {-ão}, ¿de qué grupo es? Y si no termina, ¿el plural cambia la terminación, cambia la vocal o no cambia nada? Con la respuesta, el plural queda cerrado, y el texto se puede leer sin volver al sustantivo para comprobar.`),
+Hay tres plurales, y el español ayuda a elegir. {-ões} es el más común y suele responder a «-ones»: {coração}, {corações} «corazones»; {nação}, {nações} «naciones». {-ãos} suele responder a «-anos»: {mão}, {mãos} «manos»; {irmão}, {irmãos} «hermanos»; {cristão}, {cristãos}. {-ães} suele responder a «-anes»: {pão}, {pães} «panes»; {cão}, {cães} «canes»; {capitão}, {capitães}.`),
   vocab: [
-    V('o irmão', 'irmão', 'o irmão'),
-    V('os irmãos', 'irmão', 'os irmãos'),
-    V('a mão', 'mão', 'a mão'),
-    V('as mãos', 'mão', 'as mãos'),
-    V('o pão', 'pão', 'o pão'),
-    V('os pães', 'pão', 'os pães'),
-    V('o órgão', 'órgão', 'o órgão'),
-    V('a bênção', 'bênção', 'a bênção'),
-    V('as bênçãos', 'bênção', 'as bênçãos'),
-    V('o homem', 'homem', 'o homem'),
-    V('os homens', 'homem', 'os homens'),
-    V('o réu', 'réu', 'o réu'),
-    V('os réus', 'réu', 'os réus'),
-    V('o plural', 'plural', 'el plural'),
-    V('a terminação', 'terminação', 'la terminación'),
+    V('pães', 'pão', 'panes'),
+    V('peixes', 'peixe', 'peces'),
+    V('homens', 'homem', 'hombres'),
+    V('sinal', 'sinal', 'señal'),
+    V('fiéis', 'fiel', 'fieles'),
+    V('nação', 'nação', 'nación'),
+    V('irmãos', 'irmão', 'hermanos'),
+    V('pastos', 'pasto', 'pastos'),
+    V('rei', 'rei', 'rey'),
+    V('palavras', 'palavra', 'palabras'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'El plural regular cambia la terminación: {-o} en {-os}, {-a} en {-as}, {-ão} en {-ões}, {-l} en {-is}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'Los sustantivos en {-r} y {-z} pierden esa letra en el plural: {homem/homens}, {luz/luzes}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T('{-ão} se divide en tres grupos, y el plural sale en {-ãos}, {-ães} o {-ões}.'),
-    },
-    {
-      n: '§4',
-      text: T(
-        '{-ãos} y {-ães} designan en general cosas y partes del cuerpo; {-ões} designa en general personas y agentes.',
-      ),
-    },
-    { n: '§5', text: T('Algunos plurales no añaden nada: {réu/reus}, {rei/reis}, {mês/meses}.') },
+    { n: '1', text: T('{-r}, {-z}: + {-es}. {-m}: {-ns}. {-l}: {-is}.') },
+    { n: '2', text: T('{-ão} hace {-ões}, {-ãos} o {-ães}; {-ões} es el más común.') },
+    { n: '3', text: T('El adjetivo sigue las mismas reglas: {fiel}, {fiéis}; {verde}, {verdes}.') },
   ],
   notes: [
-    {
-      label: T('Griego × portugués'),
-      text: T(
-        'El griego también marca el plural, pero en la terminación: {παῖς} y {παῖδες}. El portugués suele añadir {-s}, y por eso una traducción literal no siempre lleva el plural griego a la forma portuguesa.',
-      ),
-    },
-    {
-      label: T('Registro'),
-      text: T(
-        'Los tres grupos de {-ão} son los mismos en Portugal y en Brasil; lo que varía es el uso en palabras raras, y ahí decide el diccionario de la edición.',
-      ),
-    },
+    { label: T('Solo en plural'), text: T('{trevas} «tinieblas» y {núpcias} «nupcias» se usan en plural, y el verbo acompaña: {as trevas não a compreenderam}.') },
   ],
   examples: [
-    { text: 'Viver em união como irmãos.', gloss: T('{-ão} del tercer grupo: {irmãos}.') },
-    { text: 'As mãos estavam limpas.', gloss: T('{-ão} del primer grupo: {mãos}.') },
-    { text: 'Partiu o pão em dois.', gloss: T('{-ão} del segundo grupo: {pães}.') },
-    { text: 'O corpo e seus órgãos.', gloss: T('{-ãos}, y el plural no avisa de nada.') },
-    {
-      text: 'Recebeu as bênçãos do Senhor.',
-      gloss: T('Plural de {bênção}, frecuente en los salmos.'),
-    },
-    { text: 'Os homens foram chamados.', gloss: T('Cambia la vocal, no la terminación.') },
-    { text: 'Os réus esperavam o julgamento.', gloss: T('Plural sin {s}: {réus}.') },
-    { text: 'Percorreu todos os países.', gloss: T('{-l} pasa a {-is}: {países}.') },
+    { text: 'Cinco pães e dois peixes.', gloss: T('Cinco panes y dos peces.') },
+    { text: 'estas palavras são verdadeiras e fiéis', gloss: T('Estas palabras son verdaderas y fieles.') },
+    { text: 'Deitar-me faz em verdes pastos', gloss: T('Me hace descansar en verdes pastos.') },
   ],
   tables: [
-    {
-      caption: T('Los tres grupos de {-ão}'),
-      head: ['Grupo', 'Plural', 'Exemplos'],
-      rows: [
-        ['-ãos', 'coisas e partes do corpo', 'mão/mãos, órgão/órgãos, bênção/bênçãos'],
-        ['-ães', 'coisas e gentílicos', 'pão/pães, cã/cães, alemão/alemães'],
-        ['-ões', 'pessoas e agentes', 'irmão/irmãos, avião/aviões, limão/limões'],
-      ],
-    },
-    {
-      caption: T('Plurales que no cambian la terminación'),
-      head: ['Singular', 'Plural', 'O que acontece'],
-      rows: [
-        ['o réu', 'os réus', 'nada muda'],
-        ['o rei', 'os reis', 'o -i vira -eis'],
-        ['o mês', 'os meses', 'cai o -s'],
-      ],
-    },
-    {
-      caption: T('Terminaciones que cambian en el plural'),
-      head: ['Terminação', 'Plural', 'Exemplos'],
-      rows: [
-        ['-l', '-is', 'país/países, animal/animais'],
-        ['-r', 'sem r', 'homem/homens, flor/flores'],
-        ['-z', 'sem z', 'luz/luzes, rapaz/rapazes'],
-      ],
-    },
+    { caption: T('Del singular al plural'), head: [T('Final'), 'Singular', 'Plural'], rows: [['-r', 'pastor', 'pastores'], ['-z', 'cruz', 'cruzes'], ['-m', 'homem', 'homens'], ['-al', 'sinal', 'sinais'], ['-el', 'fiel', 'fiéis'], ['-ão', 'nação', 'nações'], ['-ão', 'mão', 'mãos'], ['-ão', 'pão', 'pães']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es el plural de {o irmão}?'),
-    options: [T('os irmãos'), T('os irmãos'), T('os irmãos com s'), T('os mãos')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('¿Cuál es el plural de {luz}?'), options: [T('luces'), T('luzs'), T('luzes')], answer: 2, explanation: T('La {z} se queda y añade {-es}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('El plural de {o pão} es os ______.'),
-      answer: 'pães',
-      hint: T('Segundo grupo de {-ão}.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál de estos plurales no cambia la terminación?'),
-      options: [T('os réus'), T('os reis'), T('os meses'), T('os homens')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el singular con el plural.'),
-      pairs: [
-        { a: T('o irmão'), b: T('os irmãos') },
-        { a: T('a mão'), b: T('as mãos') },
-        { a: T('o pão'), b: T('os pães') },
-        { a: T('o réu'), b: T('os réus') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Plural de {irmão}: «os ___».'), answer: 'irmãos', hint: T('Hace el mismo plural que {mão}.'), explanation: T('{irmão} y {mão} solo añaden {-s}.') },
+    { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('os homems fiéis'), T('os homens fiels'), T('os homens fiéis')], answer: 2, explanation: T('{-m} pasa a {-ns}, y {-el} pasa a {-éis}.') },
+    { kind: 'match', prompt: T('Une el singular con el plural.'), pairs: [{ a: 'pão', b: 'pães' }, { a: 'coração', b: 'corações' }, { a: 'cristão', b: 'cristãos' }, { a: 'sinal', b: 'sinais' }], answer: [0, 1, 2, 3], explanation: T('Los tres nombres en {-ão} muestran los tres plurales posibles.') },
   ],
 };

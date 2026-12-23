@@ -2,186 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
-  title: T('Primer texto: Juan 1:1-5 en la Vulgata'),
-  subtitle: T('Once versículos, tres verbos — cómo ordena la Vulgata una frase'),
-  section: T('Verbos, tiempos y primeros textos'),
-  body: C(`## El texto
+  title: T('Lectura: Juan 1:1-5'),
+  subtitle: T('In principio erat Verbum'),
+  section: T('Lecturas de la Vulgata'),
+  bibleRef: ['JHN.1.1-5'],
+  body: C(`Estos cinco versículos usan frases cortas y pocas palabras. Lee cada uno en voz alta antes de ver la explicación.
 
-Lectura de la Vulgata, Juan 1:1-5:
+## Versículo 1
 
-> In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum.
-> Hoc erat in principio apud Deum.
-> Omnia per ipsum facta sunt, et sine ipso factum est nihil quod est.
-> In ipso vita erat, et vita erat lux hominum.
-> Et lux in tenebris lucet, et tenebrae eam non comprehenderunt.
+{In principio}: {in} con ablativo, «en el principio». {erat Verbum}: {Verbum} es el sujeto, y {erat} es el imperfecto de {sum}. {apud Deum}: {apud} «junto a» pide acusativo. En {Deus erat Verbum}, los dos nombres están en nominativo. El sujeto sigue siendo {Verbum}, de quien se habla desde el comienzo: «la Palabra era Dios».
 
-## Análisis de la primera frase
+## Versículos 2 y 3
 
-**In principio erat Verbum.** Tres palabras y tres funciones: {In} con ablativo = «en», {principio} = ablativo de lugar, {erat} = verbo {sum} en tercera del imperfecto, {Verbum} = sujeto en nominativo. El orden es {adverbio + verbo + sujeto} — el inverso al nuestro, y el orden más antiguo y literario.
+{Hoc} «este» es neutro y retoma {Verbum}.
 
-**et Verbum erat apud Deum.** ¿Cambió la vocal consonante de {et} ante {Verbum}? No: el copista simplemente reprodujo el griego, donde la regla es firme, y en latín la forma alternativa {Verbum} simplemente suena mejor. Fíjate en la repetición de {erat}: el verbo no varía, el sujeto sí. En latín rara vez se usa un pronombre para lo que el sustantivo ya ha dicho.
+{Omnia} «todas las cosas» es neutro plural. Por eso {facta sunt} «fueron hechas» también está en neutro plural. {per ipsum} es «por medio de él», con acusativo. {sine ipso} es «sin él», con ablativo.
 
-**et Deus erat Verbum.** Aquí la construcción cambia de figura. {Deus} en nominativo y {Verbum} sin artículo en nominativo: es una predicación de identidad, una ecuación. En latín eso se hace con {sum} y sin auxiliar alguno — {Deus erat Verbum} «Dios era la Palabra».
+## Versículos 4 y 5
 
-## El orden de palabras que prefiere el latín
-
-Compara los dos sistemas:
-
-| Concepto | Griego | Latín |
-|---|---|---|
-| neutro (prosa) | verbo en 2.º lugar | — |
-| verbo | al final de la oración | posición libre |
-| sujeto | va después | va antes |
-
-Lo que para el griego es la norma, para el latín es solo el tono literario: en prosa corriente el latín también pone el verbo en segundo lugar, como en {Deus verbum erat}.
-
-## Sine ipso factum est nihil
-
-Esta es la frase más elegante de la Vulgata, y todo en ella es ablativo. {Sine} rige el ablativo {ipso}; {nihil} es el sujeto, {quod est} la oración relativa que delimita el nada, y {factum est} el verbo {facere} en perfecto pasivo. El verbo {sum} aparece dos veces con sentidos distintos: el {est} de la relativa es {sum} simple, y el {est} de {factum est} es solo el auxiliar del pasivo.
-
-Fíjate en la negación: {nihil} es el acusativo neutro de {nihil}, y precisamente por ser neutro puede ser sujeto. Si fuera {nemo}, el sujeto tendría que ser {nemo} y el verbo quedaría {nihil factum est}.`),
+{lux hominum} es «la luz de los hombres»: {hominum} es genitivo plural. {lucet} «brilla» está en presente, en medio de verbos en pasado: la luz sigue brillando. {tenebræ} «las tinieblas» suele ir en plural, y el verbo lo acompaña: {comprehenderunt} «comprendieron». {eam} «la» se refiere a {lux}, que es femenino.`),
   vocab: [
-    V('Verbum', 'verbum', 'palabra, Verbo'),
-    V('principium', 'principium', 'principio, comienzo'),
-    V('in', 'in', 'en, dentro de (+ abl.)'),
-    V('apud', 'apud', 'junto a, cerca de'),
-    V('Deus', 'Deus', 'Dios'),
-    V('omnia', 'omnia', 'todas las cosas'),
-    V('per', 'per', 'por, a través de'),
-    V('sine', 'sine', 'sin (+ abl.)'),
-    V('vita', 'vita', 'vida'),
-    V('lux', 'lux', 'luz'),
-    V('tenebrae', 'tenebrae', 'tinieblas'),
-    V('lucet', 'luceo', 'brilla (de {lux})'),
-    V('comprehendunt', 'comprehendo', 'alcanzan, comprenden'),
-    V('mundus', 'mundus', 'mundo'),
-    V('factus', 'facio', 'hecho, formado (part. de {facio})'),
-    V('homo', 'homo', 'hombre, ser humano'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {In principio erat Verbum}, ¿cuál es la función de {principio}?'),
-    options: [
-      T('Ablativo de lugar, regido por {in}'),
-      T('Genitivo, «del principio»'),
-      T('Acusativo, objeto de {erat}'),
-      T('Dativo, «al principio»'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('¿Por qué {Deus erat Verbum} es una ecuación y no una metáfora?'),
-      options: [
-        T('Los dos términos están en el mismo caso: nominativo'),
-        T('El verbo {erat} es el mismo que en las dos cláusulas anteriores'),
-        T('No hay artículo, y el latín no lo usaría en una metáfora'),
-        T('Porque {Verbum} es el único sustantivo neutro del versículo'),
-      ],
-      answer: 0,
-      hint: T('Regla §4.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('En {sine ipso factum est nihil}, ¿qué caso rige {sine}? (una palabra)'),
-      answer: 'ablativo',
-      hint: T('Es el mismo caso que {principio} en {In principio}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el verbo con lo que hace en el versículo 1'),
-      pairs: [
-        { a: T('In'), b: T('preposición, siempre con ablativo') },
-        { a: T('erat'), b: T('verbo {sum} en imperfecto, 3.ª sing.') },
-        { a: T('apud'), b: T('preposición, siempre con acusativo') },
-        { a: T('et'), b: T('conjunción, «y»') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('principium', 'principium', 'principio (n.)'),
+    V('apud', 'apud', 'junto a (+ acusativo)'),
+    V('omnia', 'omnis', 'todas las cosas'),
+    V('ipse', 'ipse', 'él mismo'),
+    V('facta', 'facio', 'hechas'),
+    V('hominum', 'homo', 'de los hombres'),
+    V('luceo', 'luceo', 'brillar (inf. lucere)'),
+    V('tenebræ', 'tenebræ', 'tinieblas (f. pl.)'),
+    V('comprehendo', 'comprehendo', 'comprender, agarrar (inf. comprehendere)'),
+    V('et', 'et', 'y'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{in}, {sine}, {cum}, {per} rigen el ablativo; {apud}, {ad}, {per} con sentido de movimiento rigen el acusativo.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('El imperfecto de {sum} expresa duración sin comienzo — el tiempo que no empieza.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'La ecuación se hace con {sum} entre dos términos del mismo caso: {Deus erat Verbum}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('El latín evita pronombres redundantes: repite el sustantivo, no el {is}/{ea}/{id}.'),
-    },
-    {
-      n: '5',
-      text: T(
-        'En {factum est} el {est} es solo auxiliar del pasivo; en {nihil quod est} ese mismo {est} es {sum} simple.',
-      ),
-    },
+    { n: '1', text: T('{apud} pide acusativo: {apud Deum}.') },
+    { n: '2', text: T('El verbo y el participio siguen el neutro plural: {omnia facta sunt}.') },
+    { n: '3', text: T('El pronombre tiene el género de la palabra que sustituye: {lux}, femenino, {eam}.') },
   ],
   notes: [
-    {
-      label: T('λόγος:'),
-      text: T(
-        'El griego original de {Verbum} es λόγος — palabra que en griego significa tanto «palabra» como «relación», «orden», «razón». Jerónimo no lo tradujo por {sermo} «sermón» ni por {verbum} en sentido retórico: mantuvo {Verbum} porque en latín el término ya cargaba la tensión entre palabra dicha y palabra cumplida. Fíjate en que {per ipsum} repite el {Verbum} sin nombrarlo, y {quod est} traduce λόγος una segunda vez.',
-      ),
-    },
-    {
-      label: T('Tiempo verbal:'),
-      text: T(
-        'El latín no tiene los tiempos que tiene el portugués. Lo que existe es el **aspecto**: el perfecto {non comprehenderunt} muestra la acción entera desde su final, el imperfecto {erat} muestra el proceso desde dentro. Traducir siempre por un solo tiempo del portugués aplana el latín más de lo debido.',
-      ),
-    },
+    { label: T('Comprender o vencer'), text: T('{comprehendere} es primero «agarrar» y después «entender». Por eso las traducciones de Juan 1:5 se dividen entre «no la comprendieron» y «no la vencieron».') },
   ],
   examples: [
-    { text: 'In principio', gloss: T('«en el principio» — {in} + ablativo') },
-    { text: 'erat Verbum', gloss: T('«era la Palabra» — verbo antes del sujeto') },
-    { text: 'apud Deum', gloss: T('«junto a Dios» — {apud} + acusativo') },
-    { text: 'Deus erat Verbum', gloss: T('«Dios era la Palabra» — ecuación') },
-    {
-      text: 'Hoc erat in principio apud Deum',
-      gloss: T('«Esto era en el principio junto a Dios»'),
-    },
-    { text: 'Omnia per ipsum facta sunt', gloss: T('«Todas las cosas fueron hechas por él»') },
-    { text: 'sine ipso', gloss: T('«sin él» — {sine} + ablativo') },
-    { text: 'factum est nihil', gloss: T('«se hizo nada» — {nihil} es sujeto neutro') },
-    { text: 'lux hominum', gloss: T('«luz de los hombres» — genitivo de posesión') },
-    {
-      text: 'tenebrae eam non comprehenderunt',
-      gloss: T('«las tinieblas no lo alcanzaron» — {eam} = la luz'),
-    },
+    { text: 'In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum.', gloss: T('En el principio era la Palabra, y la Palabra estaba junto a Dios, y la Palabra era Dios.') },
+    { text: 'Omnia per ipsum facta sunt', gloss: T('Todas las cosas fueron hechas por medio de él.') },
+    { text: 'et vita erat lux hominum', gloss: T('Y la vida era la luz de los hombres.') },
+    { text: 'et lux in tenebris lucet, et tenebræ eam non comprehenderunt', gloss: T('Y la luz brilla en las tinieblas, y las tinieblas no la comprendieron.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Análisis de {In principio erat Verbum}'),
-      head: [T('Palabra'), T('Caso'), T('Función'), T('Glosa')],
-      rows: [
-        ['In', T('—'), T('preposición'), 'em, no (+ ablativo)'],
-        ['principio', T('ablativo sing.'), T('lugar'), 'no princípio'],
-        ['erat', T('3.ª sing.'), T('verbo {sum}, imperfecto'), 'era'],
-        ['Verbum', T('nominativo sing.'), T('sujeto'), 'a Palavra'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Verbos de {In principio} a {non comprehenderunt}'),
-      head: [T('Forma'), T('Lema'), T('Tiempo y modo'), T('Traducción')],
-      rows: [
-        ['erat', 'sum', T('indicativo imperfecto'), 'era'],
-        ['est', 'sum', T('indicativo presente'), 'é'],
-        ['sunt', 'sum', T('indicativo presente'), 'foram feitos'],
-        ['factum est', 'facio', T('perfecto pasivo'), 'foi feito'],
-        ['lucet', 'luceo', T('indicativo presente'), 'brilha'],
-        ['comprehenderunt', 'comprehendo', T('indicativo perfecto'), 'alcançaram'],
-      ],
-    },
+    { caption: T('Preposición y caso en el texto'), head: [T('Texto'), T('Caso'), T('Sentido')], rows: [['in principio', T('ablativo'), T('en el principio')], ['apud Deum', T('acusativo'), T('junto a Dios')], ['per ipsum', T('acusativo'), T('por medio de él')], ['sine ipso', T('ablativo'), T('sin él')], ['in tenebris', T('ablativo'), T('en las tinieblas')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Por qué el texto dice {facta sunt}, con {-a}?'), options: [T('concuerda con el femenino {vita}'), T('concuerda con el neutro plural {omnia}'), T('concuerda con {ipsum}')], answer: 1, explanation: T('{Omnia} es el sujeto, y el final {-a} aquí es neutro plural.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa el versículo: «In ___ erat Verbum» (de {principium}).'), answer: 'principio', hint: T('Tiempo «en que», ablativo singular.'), explanation: T('{in} de lugar o tiempo pide ablativo, y en la segunda declinación termina en {-o}.') },
+    { kind: 'choose', prompt: T('¿A qué se refiere {eam} en el versículo 5?'), options: [T('a las tinieblas'), T('a la luz'), T('al principio')], answer: 1, explanation: T('{eam} es femenino singular, como {lux}. {tenebræ} es el sujeto y está en plural.') },
+    { kind: 'match', prompt: T('Une el verbo con su sentido.'), pairs: [{ a: 'erat', b: T('era') }, { a: 'lucet', b: T('brilla') }, { a: 'facta sunt', b: T('fueron hechas') }, { a: 'comprehenderunt', b: T('comprendieron') }], answer: [0, 1, 2, 3], explanation: T('{lucet} es el único de estos verbos en presente.') },
   ],
 };

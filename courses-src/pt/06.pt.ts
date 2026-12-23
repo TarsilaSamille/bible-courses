@@ -2,183 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
-  title: T('Pai-Nosso e Salmo 22'),
-  subtitle: T('ora, perdão e sofrimento'),
+  title: T('Leitura: o Pai-Nosso e o Salmo 22'),
+  subtitle: T('Pai nosso, que estás nos céus'),
   section: T('Leitura'),
-  body: C(`## O Pai-Nosso tem três tempos
+  bibleRef: ['MAT.6.9-13', 'PSA.22.1-2'],
+  body: C(`As duas orações falam a Deus com {tu}. Por isso aparecem {estás}, {teu}, {tua}.
 
-O Pai-Nosso alterna invocação, pedidos e instrução, e cada parte usa um tempo diferente. A invocação é declarativa e presente: {Pai nosso que estás nos céus}. Os pedidos são desejos, e desejo é **subjuntivo**: {santificado seja o teu nome}, {venha o teu reino}, {seja feita a tua vontade}. A instrução volta ao **imperativo** e ao presente: {o pão nosso de cada dia dá-nos hoje}.
+## O começo
 
-Repare no padrão: os três pedidos centrais do Pai-Nosso são justamente os três subjuntivos. Não é retórica — é gramática. Um pedido é, por definição, algo que se quer e ainda não se tem, e em português (como em grego, com ἐλθέτω) o subjuntivo marca exatamente isso. Traduzir {seja} por {é} muda um pedido em uma afirmação.
+{Pai nosso}: o possessivo vem depois do nome, com tom solene. O comum é {nosso Pai}. {que estás nos céus} concorda com {tu}.
 
-## Dá-nos: verbo e pronome colados
+## Três pedidos em forma de desejo
 
-{o pão nosso de cada dia dá-nos hoje} tem {dá-nos} — verbo + pronome nos, na mesma palavra. A forma é {dá} + {nos} grudados, e é a marca do português clítico. O paralelo grego é ἐπιδίδου ἡμῖν (δίδω + ἡμῖν), com o pronome no **dativo**, e é ele que diz "a nós" e não "nós".
+{santificado seja o teu nome}, {Venha o teu Reino}, {Seja feita a tua vontade}. {seja} e {venha} são de {ser} e {vir} no subjuntivo, o modo do desejo: «que venha». O sujeito vem no fim de cada frase. {feita} é feminino por causa de {vontade}, e {santificado} é masculino por causa de {nome}.
 
-O registro também importa: {dá-nos} é a forma que o português europeu usa, e a forma brasileira corrente é {dá pra nós} ou {nos dá}. São a mesma função com três registros, e o tradutor escolhe conforme o público — sem alterar o sentido.
+## Três pedidos diretos
 
-## Perdoemos: subjuntivo em frase de narração
+{dá-nos}, {Perdoa-nos}, {livra-nos}: ordem ou pedido a {tu}, com {nos} «a nós» preso ao verbo. No pedido negativo, a forma muda: {não nos induzas} «não nos leves». E {nós perdoamos} é um presente comum.
 
-{perdoa-nos as nossas dívidas, assim como nós também perdoamos aos nossos devedores} traz {perdoamos} no presente do subjuntivo, e não {perdoamos} indicativo nem {perdoámos} perfeito. A frase é narração ("assim como nós também perdoamos"), mas o verbo é subjuntivo.
+## O Salmo 22
 
-Por quê? Porque o grego de Mt 6:12 usa ἀφῆτε (aoristo, presente do subjuntivo) e o fato é subjuntivo, porque a oração não afirma que perdoamos — ela pede que perdoemos. A diferença entre {perdoamos} (afirmação) e {perdoemos} (pedido) é a diferença entre dizer e rezar, e o português biblical preserva.
-
-E repare no {aos}: é {a + os} contra o dativo grego, o que mostra que a preposição em português está cumprindo o papel do caso.
-
-## O Salmo 22: a pergunta que é lamento
-
-O Salmo 22 começa com {Deus meu, Deus meu, por que me desamparaste?} — e é exatamente essa frase que Jesus pronuncia na cruz (Mt 27:46; Mc 15:34). O {por que} não é uma pergunta por informação: é um lamento. A pergunta retórica em hebraico (אַלְמָה, alamá) e em grego (ἱνατί, hinati) é o mesmo grito: onde está você.
-
-A diferença entre a pergunta e o lamento está no que segue. No Salmo, o versículo 2 muda o tom: {mas tu, Senhor, estás longe}; e a partir daí o tom muda para louvor. Jesus, na cruz, não tem os versículos seguintes — Ele fica na pergunta. Copiar o Salmo inteiro para a cruz é ler um hino que Ele não cantou naquele momento.
-
-## O que ler
-
-Em cada oração do Pai-Nosso, pergunte: é afirmação (indicativo), pedido (subjuntivo) ou ordem (imperativo)? E no Salmo 22, {por que} é pergunta por informação ou lamento? A resposta muda mais a leitura do que qualquer palavra isolada.`),
+{por que me desamparaste?} «por que me abandonaste?»: {-aste} é o {tu} do perfeito. Na pergunta, {por que} são duas palavras no Brasil e nesta Almeida; Portugal escreve {porque}. Na resposta, {porque} é uma só. Depois vem o presente do sofrimento: {eu clamo}, {tu não me ouves}.`),
   vocab: [
-    V('estás', 'estar', 'estás'),
-    V('santificado', 'santificar', 'santificado'),
-    V('dá-nos', 'dar', 'dá-nos'),
-    V('perdoa', 'perdoar', 'perdoa'),
-    V('dívidas', 'dívida', 'dívidas'),
-    V('desamparaste', 'desamparar', 'desamparaste'),
-    V('entregou', 'entregar', 'entregou'),
-    V('pão', 'pão', 'pão'),
-    V('reino', 'reino', 'reino'),
-    V('tribulação', 'tribulação', 'tribulação'),
-    V('perdoar', 'perdoar', 'perdoar'),
-    V('nome', 'nome', 'nome'),
-    V('céus', 'céu', 'céus (plural)'),
-    V('hoje', 'hoje', 'hoje'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('O que {nos} significa em “nos céus”?'),
-    options: [T('Pronome objeto'), T('em + os'), T('Verbo'), T('Adjetivo')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: “___ nosso de cada dia”.'),
-      answer: 'pão',
-      hint: T('Alimento essencial.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em “Deus meu, Deus meu”, a repetição cria:'),
-      options: [T('uma pergunta direta'), T('uma oração'), T('uma comparação'), T('um futuro')],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue pedido e resposta.'),
-      pairs: [
-        { a: T('santificado seja'), b: T('santificado seja') },
-        { a: T('venha'), b: T('venha') },
-        { a: T('seja feita'), b: T('seja feita') },
-      ],
-      answer: ['a', 'b', 'c'],
-    },
+    V('nome', 'nome', 'palavra que designa alguém'),
+    V('reino', 'reino', 'domínio de um rei'),
+    V('vontade', 'vontade', 'o que se quer'),
+    V('pão', 'pão', 'alimento de farinha; sustento'),
+    V('hoje', 'hoje', 'neste dia'),
+    V('perdoar', 'perdoar', 'não cobrar a ofensa'),
+    V('dívidas', 'dívida', 'o que se deve'),
+    V('livrar', 'livrar', 'pôr a salvo'),
+    V('mal', 'mal', 'o contrário do bem'),
+    V('desamparaste', 'desamparar', 'abandonaste'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'Em {santificado seja o teu nome} e {venha o teu reino}, o verbo está no subjuntivo: a oração não afirma nada, ela pede. O grego de Mt 6:9 e 6:10 usa o mesmo modo ({ἁγιασθήτω}, {ἐλθέτω}).',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{dá-nos} é {dá} + {nos} colados, e {perdoa-nos} é {perdoa} + {nos}: o hífen da escrita mostra a junção que a fala esconde. Traduzir por {nos dá} mantém o sentido e desfaz a forma.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        '{perdoamos} afirma e {perdoemos} pede. A oração {assim como nós também perdoamos} traz {perdoamos} porque narra uma prática, e é a forma do grego (ἀφῆτε) que obriga a {perdoemos} na oração do pedido.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        '{não} mais verbo no subjuntivo é a fórmula do imperativo negativo: {não temas}, {não faltes}, {não leveis}. A forma {não temas} vem do subjuntivo, e não do futuro: {não temais} e {não temeram} são a mesma fórmula.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        '{por que} em {Deus meu, Deus meu, por que me desamparaste?} não pede informação: é lamento. O hebraico ({אַלְמָה}) e o grego ({ἱνατί}) que Jesus cita são a mesma pergunta retórica, e a resposta do Salmo (v. 2) é o que Jesus na cruz não tem.',
-      ),
-    },
+    { n: '1', text: T('{seja}, {venha} no começo da frase exprimem desejo.') },
+    { n: '2', text: T('O particípio combina com o nome: {santificado} … {nome}, {feita} … {vontade}.') },
+    { n: '3', text: T('Pergunta: {por que}. Resposta: {porque}.') },
   ],
   notes: [
-    {
-      label: T('Leitura'),
-      text: T(
-        'O Salmo 22 é oração de sofrimento antes de ser usado isoladamente como passagem. O v. 1 é o grito, o v. 2 já vira louvor, e Jesus na cruz fica no v. 1 (Mt 27:46; Mc 15:34).',
-      ),
-    },
-    {
-      label: T('Registro'),
-      text: T(
-        '{dá-nos} é a forma do português europeu. As correntes no Brasil são {dá pra nós} e {nos dá}: três registros para a mesma função, e a escolha é do tradutor conforme o público.',
-      ),
-    },
+    { label: T('O fim da oração'), text: T('Em {teu é o Reino}, {teu} vem primeiro para dar destaque: «o Reino é teu».') },
   ],
   examples: [
-    {
-      text: 'Pai nosso que estás nos céus.',
-      gloss: T('Presente declarativo: a oração afirma, não pede.'),
-    },
-    { text: 'Santificado seja o teu nome.', gloss: T('Subjuntivo: pedido, não afirmação.') },
-    { text: 'Venha o teu reino.', gloss: T('O mesmo subjuntivo, agora com {venha}.') },
-    { text: 'Não nos leveis à tentação.', gloss: T('Imperativo negativo: {não} mais subjuntivo.') },
-    {
-      text: 'O pão nosso de cada dia dá-nos hoje.',
-      gloss: T('Verbo e pronome na mesma palavra, mais o imperativo.'),
-    },
-    { text: 'Perdoa-nos as nossas dívidas.', gloss: T('{nos} é o objeto colado ao verbo.') },
-    {
-      text: 'Assim como nós também perdoamos.',
-      gloss: T('{perdoamos} é afirmação, e por isso indicativo.'),
-    },
-    {
-      text: 'Deus meu, Deus meu, por que me desamparaste?',
-      gloss: T('A pergunta que é lamento (Salmo 22:1).'),
-    },
-    {
-      text: 'Mas tu, Senhor, estás longe.',
-      gloss: T('O v. 2 muda o tom: daqui em diante é louvor.'),
-    },
+    { text: 'Venha o teu Reino. Seja feita a tua vontade', gloss: T('Que o teu Reino chegue; que se cumpra o que tu queres.') },
+    { text: 'O pão nosso de cada dia dá-nos hoje.', gloss: T('Concede-nos hoje o alimento diário.') },
+    { text: 'assim como nós perdoamos aos nossos devedores', gloss: T('Como também perdoamos a quem nos deve.') },
+    { text: 'Deus meu, Deus meu, por que me desamparaste?', gloss: T('Meu Deus, por que me abandonaste?') },
   ],
   tables: [
-    {
-      caption: T('Os três tempos do Pai-Nosso'),
-      head: ['Parte', 'Tempo', 'Exemplo'],
-      rows: [
-        ['invocação', 'presente', 'que estás nos céus'],
-        ['pedido', 'subjuntivo', 'venha o teu reino'],
-        ['instrução', 'imperativo', 'dá-nos hoje'],
-      ],
-    },
-    {
-      caption: T('Afirmar e pedir, lado a lado'),
-      head: ['Verbo', 'O que faz', 'Exemplo'],
-      rows: [
-        ['perdoamos', 'afirma', 'assim como perdoamos'],
-        ['perdoemos', 'pede', 'perdoa-nos'],
-        ['perdoai', 'manda', 'perdoai aos outros'],
-      ],
-    },
-    {
-      caption: T('Verbo com pronome colado'),
-      head: ['Forma', 'Separação', 'Pronome'],
-      rows: [
-        ['dá-nos', 'dá + nos', 'nos'],
-        ['perdoa-nos', 'perdoa + nos', 'nos'],
-        ['entregou-lho', 'entregou + lho', 'lhe + o'],
-      ],
-    },
+    { caption: T('As formas do Pai-Nosso'), head: [T('Forma'), T('Infinitivo'), T('Função')], rows: [['seja', 'ser', T('desejo')], ['venha', 'vir', T('desejo')], ['dá', 'dar', T('pedido a {tu}')], ['perdoa', 'perdoar', T('pedido a {tu}')], ['não induzas', 'induzir', T('pedido negativo')], ['perdoamos', 'perdoar', T('presente, «nós»')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Por que {feita} é feminino em {Seja feita a tua vontade}?'), options: [T('porque vontade é feminino'), T('porque quem ora é mulher'), T('porque seja é feminino')], answer: 0, explanation: T('O particípio combina com o sujeito, {a tua vontade}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com um desejo: «Que ___ o teu Reino!» (vir).'), answer: 'venha', hint: T('É o subjuntivo do verbo, como na oração.'), explanation: T('O desejo pede o subjuntivo: {vir} faz {venha}.') },
+    { kind: 'choose', prompt: T('Qual frase é um presente comum, sem pedido?'), options: [T('nós perdoamos'), T('perdoa-nos'), T('livra-nos do mal')], answer: 0, explanation: T('{nós perdoamos} conta o que fazemos. As outras duas pedem algo a Deus.') },
+    { kind: 'match', prompt: T('Ligue o começo ao final de cada pedido.'), pairs: [{ a: 'Santificado seja', b: 'o teu nome' }, { a: 'Seja feita', b: 'a tua vontade' }, { a: 'livra-nos', b: 'do mal' }, { a: 'dá-nos hoje', b: 'o pão' }], answer: [0, 1, 2, 3], explanation: T('{santificado} é masculino como {nome}; {feita} é feminino como {vontade}.') },
   ],
 };

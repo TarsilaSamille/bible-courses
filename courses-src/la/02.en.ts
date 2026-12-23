@@ -3,180 +3,59 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 2,
   title: T('The first declension'),
-  subtitle: T('{puella, puellae} — six forms, six jobs'),
+  subtitle: T('terra, terræ, terram'),
   section: T('Declensions and the verb sum'),
-  body: C(`## The -a theme
+  bibleRef: ['GEN.1.1', 'LUK.1.28', 'JHN.14.6'],
+  body: C(`In Latin, the ending of a noun shows its role in the sentence. These endings are the cases, and the full set is the declension. Latin has no article: {terra} is "earth", "the earth" or "an earth".
 
-Almost every Latin feminine noun ends in {a}: {puella} «girl», {rosa} «rose», {via} «way», {tabula} «tablet», {família} «family». This declension is the easiest and the most frequent, which is why it comes first in every method.
+## The cases
 
-The theme is the stem plus the nominative {a}: from {puella} the theme is {puellā-}. You slot the case-and-number endings onto that theme:
+The nominative is the subject: {puella} "the girl". The accusative is the direct object: {puellam}. The genitive is "of": {puellæ} "of the girl". The dative is "to, for": {puellæ} "to the girl". The ablative says with what, from where or where, often with a preposition: {in terra} "on earth". The vocative calls someone: {Maria!}
 
-| Number | Case | Ending | Form |
-|---|---|---|---|
-| singular | nominative | -a | puellă |
-| singular | vocative | -a | puellă |
-| singular | genitive | -ae | puellāe |
-| singular | dative | -ae | puellāe |
-| singular | accusative | -am | puellām |
-| singular | ablative | -ā | puellā |
+## Word order is free
 
-The macron marks a long vowel: in {puellām} the {a} is long and the accent rests on it.
+{Puella aquam portat} and {aquam puella portat} say the same thing: "the girl carries water". The one who carries is {puella}, because {aquam} is in the accusative.
 
-## The plural
+## Gender
 
-The plural replaces {a} with {ae} and lengthens short themes with {i}: {puellae} «girls», {viae} «ways», {tabulae} «tablets». In first-declension feminines the plural accusative ends in {ās}: {puellās} «the girls» — the same ending as the singular accusative, plus the s.
+Nearly all nouns of this declension are feminine. A few are masculine because they refer to men: {propheta} "prophet", {nauta} "sailor".
 
-Note a detail that saves a lot of work: genitive and dative are **identical** throughout the declension, {ae} in the singular and {īs} in the plural. Context decides which is which.
+## Identical forms
 
-## How context picks the case
-
-- Genitive: possession or relation — the rose {puellae ROSAE} «of the girl».
-- Dative: recipient — {puellae ROSAM dat} «he gives the rose to the girl».
-- Accusative: direct object — {puellam rosam amat} «the girl loves the rose».
-- Ablative: means, place, agent — {rosā puer amat} «the boy loves with the rose».
-
-Accusative and ablative are the two doors of the verb: choose the meaning and the case follows.
-
-## A reading exercise
-
-In the Vulgate of Luke, Mary's song (Luke 1:46) repeats the same noun in different cases:
-
-{Et magnificat anima mea Dominum} «And my soul magnifies the Lord» — {anima} is nominative, the subject.
-{Et exsultavit spiritus meus in Deo salutari meo} «and my spirit rejoiced in God, my Saviour» — {Deo} is ablative of place without {in}.
-{Quia respexit humilitatem ancillae suae} «because he regarded the lowliness of his handmaid» — {humilitatem} is accusative, governed by {respexit} «he regarded».`),
+{terræ} can be "of the earth", "to the earth" or "the lands". The words around it decide.`),
   vocab: [
-    V('puella', 'puella', 'girl'),
-    V('rosa', 'rosa', 'rose'),
-    V('via', 'via', 'way, road'),
-    V('tabula', 'tabula', 'tablet, document'),
-    V('porta', 'porta', 'door'),
-    V('aqua', 'aqua', 'water'),
-    V('terra', 'terra', 'earth'),
-    V('familia', 'familia', 'family'),
-    V('provincia', 'provincia', 'province'),
-    V('schola', 'schola', 'school'),
-    V('stella', 'stella', 'star'),
-    V('luna', 'luna', 'moon'),
-    V('amica', 'amica', 'female friend'),
-    V('anima', 'anima', 'soul'),
-    V('maria', 'maria', 'Mary (of the Magnificat)'),
-    V('ancilla', 'ancilla', 'handmaid'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {puellās}, what is the case and why?'),
-    options: [
-      T('Genitive plural: it ends in -ās'),
-      T('Accusative plural: -ās is the first-declension plural accusative'),
-      T('Dative plural: -īs'),
-      T('Ablative plural: -īs'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Genitive singular of {via}: via_'),
-      answer: 'viae',
-      hint: T('Genitive and dative are identical: -ae.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {puellae rosam dat}, what function does {puellae} have?'),
-      options: [
-        T('Genitive: possession'),
-        T('Dative: recipient'),
-        T('Accusative: direct object'),
-        T('Ablative: means'),
-      ],
-      answer: 1,
-      hint: T('Rule §3: the recipient takes the dative.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match {tabula} to the matching case'),
-      pairs: [
-        { a: T('tabulam'), b: T('accusative singular') },
-        { a: T('tabula (liber est bonus)'), b: T('nominative singular') },
-        { a: T('o tabula, audi me'), b: T('vocative singular (also -a)') },
-        { a: T('tabularum'), b: T('genitive plural') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('puella', 'puella', 'girl (f.)'),
+    V('aqua', 'aqua', 'water (f.)'),
+    V('vita', 'vita', 'life (f.)'),
+    V('via', 'via', 'way, road (f.)'),
+    V('ecclesia', 'ecclesia', 'church, assembly (f.)'),
+    V('gloria', 'gloria', 'glory (f.)'),
+    V('propheta', 'propheta', 'prophet (m.)'),
+    V('portat', 'porto', 'carries'),
+    V('amat', 'amo', 'loves'),
+    V('videt', 'video', 'sees'),
+    V('in', 'in', 'in, on'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('The first declension gathers the -a feminines; the theme is the stem plus {ā}.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'Genitive and dative share one form throughout the declension: {ae} in the singular, {īs} in the plural.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Plural accusative {-ās} and plural ablative {-īs} are the two doors of the verb: direct object on one side, means on the other.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'The singular accusative {-am} separates the object from the singular ablative {-ā}: the macron is the only test.',
-      ),
-    },
-    { n: '5', text: T('Nominative and vocative coincide in -a; only context tells them apart.') },
+    { n: '1', text: T('Subject in {-a}, direct object in {-am}.') },
+    { n: '2', text: T('In the plural: subject in {-æ}, direct object in {-as}.') },
+    { n: '3', text: T('The dictionary gives nominative and genitive: {terra, terræ}.') },
   ],
   notes: [
-    {
-      label: T('Latin macron:'),
-      text: T(
-        'Vulgate texts come printed with no macrons at all. They are here so that you can see the long vowel; if a word appears without a macron on screen, the sound is identical. People writing Latin today normally leave them all off rather than triple the alphabet on the keyboard.',
-      ),
-    },
-    {
-      label: T('Isolating language:'),
-      text: T(
-        '{Puella pulchra rosam habet}: the beautiful girl has a rose. Portuguese would say «the girl has a beautiful rose» — the adjective moves depending on the noun it modifies. Latin word order is freer, and it is **agreement**, not position, that ties the adjective to its noun.',
-      ),
-    },
+    { label: T('Nominative and ablative'), text: T('In the singular both are written {terra}. After a preposition, as in {in terra}, it is not the subject. Some books mark the ablative with a line over the {a}; the Vulgate does not.') },
   ],
   examples: [
-    { text: 'puella', gloss: T('the girl (nominative singular)') },
-    { text: 'puellae', gloss: T('of the girl, or to the girl (gen./dat. singular)') },
-    { text: 'puellam', gloss: T('the girl (accusative singular)') },
-    { text: 'puellā', gloss: T('by the girl, with the girl (ablative singular)') },
-    { text: 'puellarum', gloss: T('of the girls (genitive plural)') },
-    { text: 'puellis', gloss: T('to the girls, with the girls (dat./abl. plural)') },
-    { text: 'rosa', gloss: T('rose') },
-    { text: 'rosam', gloss: T('the rose (object)') },
-    { text: 'via', gloss: T('way (nom.), «way of life»') },
-    { text: 'ancilla', gloss: T('handmaid — in Luke 1:48 Mary calls herself an {ancilla}') },
+    { text: 'In principio creavit Deus cælum et terram.', gloss: T('In the beginning God created heaven and earth.') },
+    { text: 'Ego sum via, et veritas, et vita.', gloss: T('I am the way, and the truth, and the life.') },
+    { text: 'Puella aquam portat.', gloss: T('The girl carries water.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — First declension: {puella, -ae}'),
-      head: [T('Case'), T('Singular'), T('Plural')],
-      rows: [
-        ['Nominativo', 'puellă', 'puellae'],
-        ['Vocativo', 'puellă', 'puellae'],
-        ['Genitivo', 'puellāe', 'puellārum'],
-        ['Dativo', 'puellāe', 'puellīs'],
-        ['Acusativo', 'puellām', 'puellās'],
-        ['Ablativo', 'puellā', 'puellīs'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Other first-declension themes: what changes'),
-      head: [T('Nom. sing.'), T('Gen. sing.'), T('Abl. sing.'), T('Note')],
-      rows: [
-        ['rosa', 'rosae', 'rosā', T('short, no {i} in the plural')],
-        ['via', 'viae', 'viā', T('same')],
-        ['tabula', 'tabulae', 'tabulā', T('with {i}: {tabulīs}')],
-        ['familia', 'familiae', 'familiā', T('the {i} is short: {familiaris}')],
-      ],
-    },
+    { caption: T('The first declension: terra'), head: [T('Case'), T('Role'), T('Singular'), T('Plural')], rows: [[T('Nominative'), T('subject'), 'terra', 'terræ'], [T('Genitive'), T('of'), 'terræ', 'terrarum'], [T('Dative'), T('to, for'), 'terræ', 'terris'], [T('Accusative'), T('direct object'), 'terram', 'terras'], [T('Ablative'), T('with, from, in'), 'terra', 'terris'], [T('Vocative'), T('calling'), 'terra', 'terræ']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('In {Aquam puella portat}, what is the role of {aquam}?'), options: [T('subject'), T('vocative'), T('direct object')], answer: 2, explanation: T('The ending {-am} is the accusative singular. Its place in the sentence does not change that.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Maria ___ amat" ("Mary loves life"; use {vita}).'), answer: 'vitam', hint: T('It is the direct object, singular.'), explanation: T('The direct object goes in the accusative, which in the first declension singular ends in {-am}.') },
+    { kind: 'choose', prompt: T('{terrarum} is:'), options: [T('of the land'), T('to the lands'), T('of the lands')], answer: 2, explanation: T('{-arum} is the genitive plural of the first declension.') },
+    { kind: 'match', prompt: T('Match the form of {via} with its meaning.'), pairs: [{ a: 'viam', b: T('the way (direct object)') }, { a: 'viarum', b: T('of the ways') }, { a: 'vias', b: T('the ways (direct object)') }, { a: 'viis', b: T('to the ways') }], answer: [0, 1, 2, 3], explanation: T('{-am} and {-as} are accusatives, {-arum} is genitive and {-is} serves the dative and ablative plural.') },
   ],
 };

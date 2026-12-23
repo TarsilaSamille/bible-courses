@@ -2,175 +2,68 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 27,
-  section: T('Los conectivos'),
-  title: T('Conjunciones: subordinantes'),
-  subtitle: T('porque, embora, para que, y el régimen que exige cada una'),
-  body: C(`## Causa y consecuencia
+  title: T('Unir una frase dentro de otra'),
+  subtitle: T('que, porque, quando, embora, para que, antes que'),
+  section: T('Las palabras de enlace'),
+  bibleRef: ['JHN.20.31', 'JHN.11.25', 'MAT.26.34', 'ACT.13.28'],
+  body: C(`Las conjunciones subordinantes ponen una frase al servicio de otra. Muchas de ellas deciden el modo del verbo.
 
-La causa responde a por qué: {porque}, {como}, {já que}, {visto que}, {uma vez que}. La diferencia entre ellas es de registro y de posición, no de sentido: {porque} puede abrir la frase o ir detrás del verbo, y las otras casi solo la abren.
+## que
 
-La consecuencia responde a y entonces: {por isso}, {de sorte que}, {de modo que}, {portanto}, {por conseguinte}. El griego resuelve esas con dos partículas, {διό} y {ἄρα}, y el portugués elige qué palabra usar.
+Después de {saber}, {dizer}, {ver} y {crer}, {que} presenta un hecho, en indicativo: {sei que ele vive} «sé que él vive». Después de {querer} y {pedir}, presenta un deseo, en subjuntivo: {quero que ele viva} «quiero que él viva».
 
-## Condición y concesión
+## Causa
 
-Condición: {se}, {caso}, {salvo que}, {desde que}, {conforme}, {dado que}. Concesión: {embora}, {ainda que}, {mesmo que}, {se bem que}, {por mais que}, {conquanto}. Las dos ponen el hecho en el mismo plano y se oponen con palabras distintas.
+{porque} pide indicativo. {como} al comienzo de la frase también es causa: {Como era tarde, ficaram} «como era tarde, se quedaron».
 
-El punto que más cuesta es la regla de {embora}. La conectiva concessiva {embora} **no admite {que} ni verbo conjugado**: se escribe {embora fosse}, nunca {embora que fosse}. Cuando la subordinada es más larga, el verbo va al subjuntivo y la conjunción desaparece: {Ainda que fosse difícil, ele foi}. El griego, que es una sola palabra, no tiene esa prohibición.
+## Finalidad
 
-## Finalidad, tiempo y comparación
+{para que} y {a fim de que} piden subjuntivo: {para que creiais} «para que creáis».
 
-Finalidad: {para que}, {a fim de que}, {com}, {para} más infinitivo. Tiempo: {quando}, {enquanto}, {antes que}, {depois que}, {assim que}, {logo que}. Comparación: {como}, {do que}, {que}. Conformidad: {conforme}, {segundo}, {como}.
+## Concesión
 
-Lo que cambia entre ellas es el tiempo del verbo: {quando eu vier} es futuro del subjuntivo, {quando eu vim} es pretérito; {depois que eu vier} también es futuro, y esa diferencia es la que hace {depois}; {enquanto} pide presente, {enquanto eu vivia}.
+{embora} y {ainda que} «aunque» presentan un obstáculo que no impide lo demás. Piden subjuntivo: {ainda que esteja morto, viverá} «aunque esté muerto, vivirá».
 
-## Criterio de lectura
+## Tiempo
 
-Con cualquier subordinada, pregúntate: ¿cuál es el valor, causa, consecuencia, condición, concesión, finalidad, tiempo, comparación o conformidad? ¿Y el verbo está en indicativo, subjuntivo o infinitivo? ¿Y la conjunción admite {que} o exige verbo directo?
+{quando} y {logo que} «en cuanto» piden indicativo en el pasado y futuro de subjuntivo en el futuro: {quando veio} «cuando vino», {quando vier} «cuando venga». {antes que} pide subjuntivo: {antes que o galo cante} «antes que cante el gallo».
 
-Jn 3.16 trae {para que todo aquele que crê nele não pereça}: es finalidad, y la pareja {para que} es la marca. El griego pone ὅπως en el mismo sitio, y el portugués lo tradujo por {para que}, que es la forma que hace visible la finalidad en la frase.`),
+## Consecuencia
+
+{tão} … {que} «tan … que» y {de tal maneira que} llevan indicativo cuando cuentan el resultado: {de tal maneira que deu} «de tal manera que dio».`),
   vocab: [
-    V('porque', 'porque', 'porque'),
-    V('como', 'como', 'como (causa)'),
-    V('por isso', 'isso', 'por eso'),
-    V('de sorte que', 'sorte', 'de suerte que'),
-    V('se', 'se', 'si (condición)'),
-    V('caso', 'caso', 'caso'),
     V('embora', 'embora', 'aunque'),
-    V('ainda que', 'ainda', 'aun cuando'),
-    V('mesmo que', 'mesmo', 'aunque'),
-    V('para que', 'para', 'para que'),
-    V('a fim de que', 'fim', 'a fin de que'),
-    V('quando', 'quando', 'cuando'),
+    V('antes que', 'antes que', 'antes que'),
+    V('logo que', 'logo que', 'en cuanto'),
     V('enquanto', 'enquanto', 'mientras'),
-    V('depois que', 'depois', 'después de que'),
-    V('conforme', 'conforme', 'conforme'),
-    V('segundo', 'segundo', 'según'),
-    V('a concessão', 'concessão', 'la concesión'),
-    V('a finalidade', 'finalidade', 'la finalidad'),
+    V('como', 'como', 'como'),
+    V('tão', 'tão', 'tan'),
+    V('morto', 'morto', 'muerto'),
+    V('viver', 'viver', 'vivir'),
+    V('cantar', 'cantar', 'cantar'),
+    V('fim', 'fim', 'fin'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'Causa: {porque}, {como}, {já que}, {visto que}. Consequência: {por isso}, {de sorte que}, {portanto}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{Embora} não admite {que} nem verbo conjugado: {embora fosse}, nunca {embora que fosse}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T('Condição e concessão admitem verbo no subjuntivo: {se vier}, {ainda que fosse}.'),
-    },
-    {
-      n: '§4',
-      text: T('Tempo muda o verbo: {quando eu vier} é futuro, {quando eu vim} é pretérito.'),
-    },
-    {
-      n: '§5',
-      text: T('Conformidade: {conforme}, {segundo}, {como}; comparação: {como}, {do que}, {que}.'),
-    },
+    { n: '1', text: T('{para que}, {embora}, {ainda que}, {antes que}: subjuntivo.') },
+    { n: '2', text: T('{porque}: indicativo.') },
+    { n: '3', text: T('{quando}: indicativo en el pasado, futuro de subjuntivo en el futuro.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'El griego marca cada valor con una partícula distinta ({ὅτι}, {ἵνα}, {εἰ}, {ἀν}, {ὡς}, {ὅπως}, {καθώς}) y el hebreo usa construcciones con partículas. El portugués usa una palabra por valor, y la traducción elige cuál.',
-      ),
-    },
-    {
-      label: T('Donde el griego es más económico'),
-      text: T(
-        'Donde el griego tiene {ἵνα} más subjuntivo, el portugués tiene {para que} más subjuntivo: dos palabras por una. Donde el griego tiene {εἰ} más indicativo, el portugués tiene {se} más subjuntivo, y el verbo cambia de tiempo.',
-      ),
-    },
+    { label: T('Embora solo'), text: T('Después de {ir} o {mandar}, {embora} es adverbio y expresa partida: {ele foi embora} «se fue». Sin otra frase, no es conjunción.') },
   ],
   examples: [
-    { text: 'Não vi, porque chovia.', gloss: T('Causa con {porque} después del verbo.') },
-    { text: 'Chovia; por isso não saímos.', gloss: T('Consequência com {por isso}.') },
-    { text: 'Se vier, avise-me.', gloss: T('Condição com o verbo no subjuntivo.') },
-    { text: 'Embora fosse difícil, ele foi.', gloss: T('Concessión sin {que}: esa es la regla.') },
-    { text: 'Ainda que fosse difícil, ele foi.', gloss: T('La misma idea con otra conjunción.') },
-    { text: 'Vem para que eu te veja.', gloss: T('Finalidad con {para que} más subjuntivo.') },
-    { text: 'Quando eu vier, aviso.', gloss: T('Tiempo: futuro del subjuntivo.') },
-    { text: 'Conforme o testemunho, basta.', gloss: T('Conformidad con {conforme}.') },
+    { text: 'para que creiais que Jesus é o Cristo', gloss: T('Para que creáis que Jesús es el Cristo.') },
+    { text: 'quem crê em mim, ainda que esteja morto, viverá', gloss: T('El que cree en mí, aunque esté muerto, vivirá.') },
+    { text: 'antes que o galo cante, três vezes me negarás', gloss: T('Antes que cante el gallo, me negarás tres veces.') },
+    { text: 'embora não achassem alguma causa de morte', gloss: T('Aunque no hallaron causa alguna de muerte.') },
   ],
   tables: [
-    {
-      caption: T('Os valores e suas palavras'),
-      head: ['Valor', 'Conjunções'],
-      rows: [
-        ['causa', 'porque, como, já que, visto que'],
-        ['consequência', 'por isso, de sorte que, portanto'],
-        ['condição', 'se, caso, salvo que, desde que'],
-        ['concessão', 'embora, ainda que, mesmo que, por mais que'],
-        ['finalidade', 'para que, a fim de que, com'],
-        ['tempo', 'quando, enquanto, antes que, depois que, assim que'],
-        ['comparação', 'como, do que, que'],
-        ['conformidade', 'conforme, segundo, como'],
-      ],
-    },
-    {
-      caption: T('O regime de cada uma'),
-      head: ['Conjunção', 'O que vem depois'],
-      rows: [
-        ['porque', 'indicativo ou qualquer tempo'],
-        ['se', 'futuro do subjuntivo ou imperfeito'],
-        ['embora', 'subjuntivo, sem que'],
-        ['para que', 'subjuntivo'],
-        ['quando', 'futuro do subjuntivo no futuro'],
-        ['como', 'indicativo'],
-      ],
-    },
-    {
-      caption: T('Concessivas e o verbo'),
-      head: ['Forma', 'Verbo', 'Correto?'],
-      rows: [
-        ['embora', 'fosse', 'sim'],
-        ['embora que', 'fosse', 'não'],
-        ['ainda que', 'fosse', 'sim'],
-        ['mesmo que', 'fosse', 'sim'],
-        ['por mais que', 'fosse', 'sim'],
-      ],
-    },
+    { caption: T('La conjunción y el modo'), head: [T('Relación'), T('Conjunción'), T('Modo')], rows: [[T('causa'), 'porque, como', T('indicativo')], [T('finalidad'), 'para que', T('subjuntivo')], [T('concesión'), 'embora, ainda que', T('subjuntivo')], [T('tiempo anterior'), 'antes que', T('subjuntivo')], [T('resultado'), 'tão … que', T('indicativo')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué construcción es correcta?'),
-    options: [
-      T('embora fosse difícil'),
-      T('embora que fosse difícil'),
-      T('embora que difícil fosse'),
-      T('embora difícil que fosse'),
-    ],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('¿Qué frase sigue la norma?'), options: [T('Embora seja tarde, fico.'), T('Embora é tarde, fico.'), T('Embora será tarde, fico.')], answer: 0, explanation: T('{embora} pide subjuntivo: {seja}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{para que} exige un verbo en ______.'),
-      answer: 'subjuntivo',
-      hint: T('Es la marca de la finalidad.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «conforme o testemunho», {conforme} es:'),
-      options: [T('conformidad'), T('causa'), T('concesión'), T('comparación')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la conjunción con su valor.'),
-      pairs: [
-        { a: T('porque'), b: T('causa') },
-        { a: T('embora'), b: T('concessão') },
-        { a: T('para que'), b: T('finalidade') },
-        { a: T('conforme'), b: T('conformidade') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Completa: «Ele fala para que todos ___» (ouvir: «para que todos oigan»).'), answer: ['ouçam', 'oiçam'], hint: T('Parte de {ouço}.'), explanation: T('{para que} pide subjuntivo, y {ouço} da {ouça}, {ouçam}.') },
+    { kind: 'choose', prompt: T('En {Como chovia, ficamos em casa}, {como} muestra:'), options: [T('causa'), T('comparación'), T('finalidad')], answer: 0, explanation: T('Al comienzo de la frase, {como} puede valer «porque»: la lluvia es la razón de quedarse.') },
+    { kind: 'match', prompt: T('Une la conjunción con la relación.'), pairs: [{ a: 'porque', b: T('causa') }, { a: 'a fim de que', b: T('finalidad') }, { a: 'embora', b: T('obstáculo que no impide') }, { a: 'logo que', b: T('tiempo') }], answer: [0, 1, 2, 3], explanation: T('Conocer la relación ayuda a elegir el modo del verbo.') },
   ],
 };

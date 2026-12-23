@@ -2,153 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 30,
+  title: T('Leitura: o Salmo 23'),
+  subtitle: T('O SENHOR é o meu pastor'),
   section: T('Leitura'),
-  title: T('Leitura: o Salmo 23 na tradução literal'),
-  subtitle: T('apacentará, pastorear-me-á, e o que cada flexão carrega'),
-  body: C(`## O salmo inteiro
+  bibleRef: ['PSA.23.1-6'],
+  body: C(`O salmo tem seis versículos e muda de voz no meio. Veja como o verbo mostra isso.
 
-O Salmo 23 na Almeida tem seis versículos e vinte e um verbos. É pouco texto, e é o suficiente para ver o português bíblico funcionando: {O SENHOR é o meu pastor; nada me faltará. Descansará em lugares de delícias; pastorear-me-á. Ainda que andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo; o teu cajado e o teu bastão me-console. Tu preparas diante de mim uma mesa na presença dos meus adversários; ungiste com óleo a minha cabeça; o meu cálice transborda. Certamente que o bem e a misericórdia me seguirão todos os dias da minha vida; e habitarei na casa do SENHOR por longos dias.}
+## Versículos 1 a 3: fala-se de Deus
 
-Quem lê esse texto num português de hoje não reconhece metade dos verbos. E o motivo não é a dificuldade da língua: é que a flexão biblical é mais antiga.
+{O SENHOR é o meu pastor; nada me faltará}: um presente e um futuro. {Deitar-me faz} é ordem antiga para «faz-me deitar». {guia-me} e {Refrigera} são presente com sujeito «ele», o Senhor. {guia-me} poderia parecer ordem, mas aqui conta o que o pastor faz.
 
-## O tempo de cada verbo
+## Versículo 4: fala-se com Deus
 
-Os verbos do salmo se distribuem em quatro séries, e cada série diz alguma coisa. O **presente** aparece em {é}, {estás} e {preparas}: é a cena, e o presente é o tempo da certeza. O **futuro** aparece em {Descansará}, {pastorear-me-á} e {seguirão}: são três fatos que o texto dá como certos. O **imperfeito** aparece em {andasse} e {temeria}: são duas ações que não acontecem. E o **pretérito perfeito** aparece em {ungiste}: uma ação feita, contada.
+{Ainda que eu andasse} é imperfeito do subjuntivo, e {não temeria} é condicional: um caso imaginado. A razão vem no presente: {porque tu estás comigo}. Agora Deus é {tu}. {a tua vara e o teu cajado me consolam}: dois sujeitos, verbo no plural.
 
-O verbo que abre a segunda parte, {Descansará}, é o mais interessante: é futuro pela forma e presente pelo sentido, porque o salmo está falando de uma vida inteira como se fosse um agora.
+## Versículo 5
 
-## O que a literalidade preserva
+{Preparas} e {unges} têm {-s}, a marca de {tu}. {perante mim} é «diante de mim». {transborda} tem como sujeito {o meu cálice}.
 
-A tradução literal preserva três coisas que a tradução feita perde. A primeira é a negação genérica: {nada me faltará} não é {não vai faltar}, é {em nenhuma circunstância faltar}, e o grego usa uma negação que vale para toda a vida. A segunda é o subjuntivo de hipótese: {Ainda que andasse} é o imperfeito do subjuntivo, e é a forma que diz "mesmo que eu estivesse andando", não "mesmo que eu andasse ontem".
+## Versículo 6
 
-A terceira é a mesóclise: {pastorear-me-á}. O pronome {me} está entre o radical e a terminação, e quem não conhece a forma lê três palavras onde havia um verbo. Quem traduz por {me vai pastorear} fez o texto mais claro e perdeu o sinal de que a oração toda é um único verbo.
-
-## O que ler
-
-Em qualquer verbo de um texto bíblico, pergunte: é presente, futuro, perfeito ou subjuntivo? E a flexão está marcando tempo ou apenas som? E a forma é a que o português de hoje ainda usa?
-
-O Salmo 23 é o exemplo mais limpo que existe para o que a flexão carrega. {É} e {Descansará} estão no mesmo versículo a seis palavras de distância, e nenhum dos dois é o tempo que um português de hoje escolheria. A literalidade não é antigalha: é o mapa da flexão que o texto usa.`),
+Volta o futuro: {me seguirão}, plural por causa de {a bondade e a misericórdia}, e {habitarei}, «eu». {por longos dias} é «por muito tempo».`),
   vocab: [
-    V('o pastor', 'pastor', 'o pastor'),
-    V('o SENHOR', 'SENHOR', 'o SENHOR'),
-    V('Descansará', 'descansar', 'descansará'),
-    V('apacentará', 'apacentar', 'apacentará'),
-    V('pastorear-me-á', 'pastorear', 'pastorear-me-á'),
-    V('andasse', 'andar', 'andasse'),
-    V('temeria', 'temer', 'temeria'),
-    V('estás', 'estar', 'estás'),
-    V('preparas', 'preparar', 'preparas'),
-    V('ungiste', 'ungir', 'ungiste'),
-    V('transborda', 'transbordar', 'transborda'),
-    V('seguirão', 'seguir', 'seguirão'),
-    V('habitarei', 'habitar', 'habitarei'),
-    V('o bem', 'bem', 'o bem'),
-    V('a misericórdia', 'misericórdia', 'a misericórdia'),
-    V('a casa do SENHOR', 'casa', 'a casa do SENHOR'),
+    V('deitar', 'deitar', 'pôr em posição de repouso'),
+    V('alma', 'alma', 'vida interior da pessoa'),
+    V('veredas', 'vereda', 'caminhos estreitos'),
+    V('justiça', 'justiça', 'qualidade do que é justo'),
+    V('vara', 'vara', 'bastão fino'),
+    V('cajado', 'cajado', 'bastão de pastor'),
+    V('perante', 'perante', 'diante de'),
+    V('inimigos', 'inimigo', 'os que nos querem mal'),
+    V('óleo', 'óleo', 'líquido para ungir'),
+    V('cálice', 'cálice', 'copo com pé'),
+    V('transborda', 'transbordar', 'passa da borda'),
+    V('habitar', 'habitar', 'morar'),
   ],
   rules: [
-    { n: '§1', text: T('O presente marca certeza: {é}, {estás}, {preparas}.') },
-    {
-      n: '§2',
-      text: T('O futuro no salmo marca fato esperado: {Descansará}, {pastorear-me-á}, {seguirão}.'),
-    },
-    { n: '§3', text: T('O subjuntivo do passado marca hipótese: {andasse}, {temeria}.') },
-    { n: '§4', text: T('O perfeito marca ação feita e contada: {ungiste}.') },
-    {
-      n: '§5',
-      text: T(
-        'A flexão bíblica é mais antiga que a do português de hoje, e é por isso que o texto antigo precisa ser lido com atenção.',
-      ),
-    },
+    { n: '1', text: T('{ele} nos versículos 1 a 3; {tu} nos versículos 4 e 5.') },
+    { n: '2', text: T('O {-s} de {Preparas} e {unges} marca {tu}.') },
+    { n: '3', text: T('Dois sujeitos ligados por {e} pedem verbo no plural.') },
   ],
   notes: [
-    {
-      label: T('Bíblico × cotidiano'),
-      text: T(
-        'O {apacentará} e o {pastorear-me-á} são formas que o português de hoje não usa. Uma tradução que os moderniza parece mais fiel ao leitor e é menos fiel ao grego.',
-      ),
-    },
-    {
-      label: T('Preserve a flexão'),
-      text: T(
-        'A flexão antiga não é exagero: em grego, cada uma dessas formas é uma informação. Trocar {Descansará} por {descansa} muda o tempo do verbo e perde a fala.',
-      ),
-    },
+    { label: T('Certamente que'), text: T('No versículo 6, o {que} depois de {Certamente} só reforça a certeza. Sem ele, o sentido é o mesmo.') },
   ],
   examples: [
-    { text: 'O SENHOR é o meu pastor.', gloss: T('Presente: é o tempo da certeza.') },
-    {
-      text: 'Descansará em lugares de delícias.',
-      gloss: T('Futuro: o texto dá o fato como certo.'),
-    },
-    { text: 'Ainda que andasse pelo vale.', gloss: T('Imperfeito do subjuntivo: hipótese.') },
-    { text: 'Não temeria mal algum.', gloss: T('Imperfeito do condicional: hipótese negada.') },
-    { text: 'Tu preparas diante de mim uma mesa.', gloss: T('Presente: a cena do versículo.') },
-    { text: 'Ungiste com óleo a minha cabeça.', gloss: T('Pretérito perfeito: ação feita.') },
-    { text: 'O meu cálice transborda.', gloss: T('Presente: o verbo descreve e não narra.') },
-    { text: 'Habitarei na casa do SENHOR.', gloss: T('Futuro: o verbo fecha o salmo.') },
+    { text: 'Refrigera a minha alma', gloss: T('Ele me dá novo ânimo.') },
+    { text: 'a tua vara e o teu cajado me consolam', gloss: T('Os teus dois bastões me dão conforto.') },
+    { text: 'unges a minha cabeça com óleo, o meu cálice transborda', gloss: T('Derramas óleo na minha cabeça, e meu copo passa da borda.') },
+    { text: 'habitarei na Casa do SENHOR por longos dias', gloss: T('Vou morar na casa do Senhor por muito tempo.') },
   ],
   tables: [
-    {
-      caption: T('Os verbos do salmo, por tempo'),
-      head: ['Tempo', 'Verbos', 'O que marca'],
-      rows: [
-        ['presente', 'é, estás, preparas', 'certeza da cena'],
-        ['futuro', 'Descansará, pastorear-me-á, seguirão', 'fato esperado como certo'],
-        ['subjuntivo', 'andasse, temeria', 'hipótese'],
-        ['perfeito', 'ungiste', 'ação feita e contada'],
-        ['futuro', 'habitarei', 'o salmo fecha no futuro'],
-      ],
-    },
-    {
-      caption: T('Formas arcaicas'),
-      head: ['Forma', 'Significado', 'Uso atual'],
-      rows: [
-        ['Descansará', 'descansará', 'em uso'],
-        ['apacentará', 'pastoreará', 'arcaico'],
-        ['pastorear-me-á', 'me pastoreará', 'arcaico'],
-        ['ungiste', 'ungiste', 'em uso'],
-      ],
-    },
-    {
-      caption: T('O que a flexão carrega'),
-      head: ['Série', 'O que diz', 'Exemplo'],
-      rows: [
-        ['negação genérica', 'nunca, em nenhum caso', 'nada me faltará'],
-        ['hipótese', 'caso contrário, mesmo que', 'Ainda que andasse'],
-        ['certeza', 'é assim, não pode ser diferente', 'é o meu pastor'],
-      ],
-    },
+    { caption: T('Os verbos do salmo'), head: [T('Versículo'), T('Forma'), T('Quem'), T('Tempo')], rows: [['1', 'faltará', 'nada', T('futuro')], ['2', 'guia', T('ele, o Senhor'), T('presente')], ['4', 'andasse', 'eu', T('imperfeito do subjuntivo')], ['4', 'temeria', 'eu', T('condicional')], ['5', 'preparas', 'tu', T('presente')], ['6', 'seguirão', 'a bondade e a misericórdia', T('futuro')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em “Ainda que andasse”, {andasse} está no:'),
-    options: [T('subjuntivo do passado'), T('futuro'), T('perfeito'), T('presente do indicativo')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('Em que versículo o salmista passa a falar com Deus?'), options: [T('no 4'), T('no 2'), T('no 6')], answer: 0, explanation: T('No versículo 4 aparecem {tu}, {tua} e {teu}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('{Descansará} é um verbo no ______, com sentido de certeza.'),
-      answer: 'futuro',
-      hint: T('O texto dá o fato como certo.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em “nada me faltará”, a negação é:'),
-      options: [T('genérica'), T('pontual'), T('interrogativa'), T('concessiva')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o verbo ao seu tempo.'),
-      pairs: [
-        { a: T('é'), b: T('presente') },
-        { a: T('Descansará'), b: T('futuro') },
-        { a: T('andasse'), b: T('subjuntivo') },
-        { a: T('ungiste'), b: T('perfeito') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
+    { kind: 'fill', prompt: T('Complete: «A paz e a alegria me ___» (seguir, futuro).'), answer: 'seguirão', hint: T('São dois sujeitos.'), explanation: T('Dois sujeitos pedem plural, como no versículo 6.') },
+    { kind: 'choose', prompt: T('Por que {temeria} está no condicional?'), options: [T('porque responde a um caso imaginado'), T('porque conta um fato passado'), T('porque é uma ordem')], answer: 0, explanation: T('{Ainda que eu andasse} imagina a situação, e {temeria} diz o que aconteceria.') },
+    { kind: 'match', prompt: T('Ligue o verbo ao seu sujeito no salmo.'), pairs: [{ a: 'consolam', b: 'a tua vara e o teu cajado' }, { a: 'transborda', b: 'o meu cálice' }, { a: 'unges', b: 'tu' }, { a: 'habitarei', b: 'eu' }], answer: [0, 1, 2, 3], explanation: T('O final do verbo e o plural mostram o sujeito de cada um.') },
   ],
 };
