@@ -2,158 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 31,
-  title: T("Capstone: Lord's Prayer (Matt 6:9-13)"),
-  subtitle: T('Πάτερ ἡμῶν — all grammar in one prayer'),
+  title: T('Reading: the Lord\'s Prayer (Matthew 6:9-13)'),
+  subtitle: T('πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς'),
   section: T('Readings'),
-  body: C(`## The invocation
+  bibleRef: ['MAT.6.9-13'],
+  body: C(`The prayer brings together nearly everything: cases, imperatives, aorists and pronouns.
 
-{Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς} — "Our Father in heaven": vocative {Πάτερ} (ch. 13), possessive {ἡμῶν} (ch. 14), and article-with-preposition acting as relative — {ὁ ἐν τοῖς οὐρανοῖς} "he [who is] in heaven" (ch. 26, article substantivizing a prepositional phrase). Three chapters in the first line: the whole course lives in this prayer.
+## The address
 
-## Be, come, be-done: the three "lets"
+{πάτερ} is the vocative of {πατήρ}. {ὁ ἐν τοῖς οὐρανοῖς} "the one in heaven": the article turns a phrase with a preposition into a description.
 
-{ἁγιασθήτω τὸ ὄνομά σου} — "hallowed be thy name": 3rd-sg. aorist passive imperative (chs. 9 + 19). {ἐλθέτω ἡ βασιλεία σου} — "thy kingdom come": 2nd-aorist imperative of {ἔρχομαι} ({ἐλθ-}, ch. 18). {γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς} — "thy will be done, as in heaven and on earth": passive aorist imperative of {γίνομαι} + comparison with {ὡς}.
+## Three requests in "let it"
 
-The three petitions ask one thing in a spiral (John's style, ch. 28): name hallowed, kingdom come, will done — God acting, we receiving. All in the 3rd person: one does not order God in the 2nd ("hallow!"), one asks in the 3rd ("be it hallowed"). Grammar teaches reverence.
+{ἁγιασθήτω τὸ ὄνομά σου}, {ἐλθάτω ἡ βασιλεία σου}, {γενηθήτω τὸ θέλημά σου}. These are third-person aorist imperatives, with {-τω}. The verb comes first, and the subject ends in {σου} "your". {ἁγιασθήτω} is passive: "may it be made holy".
 
-## Give, forgive, lead-not, deliver
+## The requests to "you"
 
-{τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον} — "give us today our daily bread": object + {δὸς}, 2nd-aorist imperative of {δίδωμι} (ch. 12), dative {ἡμῖν}, adverb {σήμερον}. {ἐπιούσιος} "daily / needful" is a hapax — a word existing only here (and Luke 11:3): lexicographers debate {ἐπί + οὐσία} ("for subsistence") vs {ἐπι-ιέναι} ("for the [coming] day"). The learned doubt changes nothing of the prayer.
+{δὸς ἡμῖν} "give us" and {ἄφες ἡμῖν} "forgive us" are aorist imperatives. {ὡς καὶ ἡμεῖς ἀφήκαμεν}: the aorist says "as we too have forgiven".
 
-{καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν, ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν} — "and forgive us our debts, as we too have forgiven": imperative {ἄφες} (2nd aorist of {ἀφίημι}, "let go") + perfect {ἀφήκαμεν} ("we stand having forgiven" — resulting state, ch. 15). Matthew says "debts" ({ὀφειλήματα}); Luke says "sins" ({ἁμαρτίας}, Luke 11:4) — comparing versions lights up both.
+{μὴ εἰσενέγκῃς} is the prohibition with {μή} and the aorist subjunctive, from {εἰσφέρω} "bring in". {ῥῦσαι} "rescue" is an aorist middle imperative of {ῥύομαι}.
 
-{καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν, ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ} — "and lead us not into temptation, but deliver us from the Evil One": {μή} + aorist subjunctive (prohibition, ch. 8) + middle imperative {ῥῦσαι} ("deliver for us", interest middle). {τοῦ πονηροῦ} — masculine ("the Evil One") or neuter ("evil")? Grammar allows both; tradition prays both.`),
+## The end
+
+{ἀπὸ τοῦ πονηροῦ} can be "from evil" or "from the evil one": the genitive is the same in the neuter and the masculine.`),
   vocab: [
-    V('Πάτερ', 'πατήρ', 'Father! (voc.)'),
-    V('ἁγιασθήτω', 'ἁγιάζω', 'hallowed be it'),
-    V('ἐλθέτω', 'ἔρχομαι', 'let it come'),
-    V('γενηθήτω', 'γίνομαι', 'be it done'),
+    V('ἁγιάζω', 'ἁγιάζω', 'to make holy'),
     V('θέλημα', 'θέλημα', 'will'),
-    V('ἐπιούσιος', 'ἐπιούσιος', 'daily (hapax)'),
-    V('δὸς', 'δίδωμι', 'give!'),
+    V('ἐπιούσιος', 'ἐπιούσιος', 'daily (meaning uncertain)'),
     V('σήμερον', 'σήμερον', 'today'),
-    V('ἄφες', 'ἀφίημι', 'forgive! let go!'),
-    V('ὀφειλήματα', 'ὀφείλημα', 'debts'),
-    V('ἀφήκαμεν', 'ἀφίημι', 'we have forgiven'),
-    V('ὀφειλέταις', 'ὀφειλέτης', 'to debtors'),
-    V('εἰσενέγκῃς', 'ἐσφέρω', 'you lead'),
-    V('πειρασμόν', 'πειρασμός', 'temptation'),
-    V('ῥῦσαι', 'ῥύομαι', 'deliver!'),
-    V('πονηροῦ', 'πονηρός', 'of the Evil One / of evil'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"ἁγιασθήτω" stands in the 3rd person (not 2nd) because…'),
-    options: [
-      T('God is asked ("be it hallowed"), not ordered'),
-      T('2nd person does not exist in the imperative'),
-      T('It is μή prohibition'),
-      T('The subject is plural'),
-    ],
-    answer: 0,
-    hint: T('Mood and reverence — rule §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete δίδωμι\'s imperative: ___ ἡμῖν ("give us", Matt 6:11).'),
-      answer: 'δὸς',
-      hint: T("δίδωμι's 2nd aorist: shortest form."),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"ἀφήκαμεν" (perfect) grounds the plea "ἄφες" because…'),
-      options: [
-        T('Prior state ("having forgiven") authorizes the present'),
-        T('It is disguised future'),
-        T('It rhymes with ἄφες'),
-        T('It is a metrical demand'),
-      ],
-      answer: 0,
-      hint: T('Grounding perfect — rule §3.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each form to its analysis.'),
-      pairs: [
-        { a: 'Πάτερ', b: 'vocativo' },
-        { a: 'γενηθήτω', b: 'imperativo passivo' },
-        { a: 'ἀφήκαμεν', b: 'perfeito' },
-        { a: 'ῥῦσαι', b: 'imperativo médio' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('ὀφείλημα', 'ὀφείλημα', 'debt'),
+    V('ὀφειλέτης', 'ὀφειλέτης', 'debtor'),
+    V('εἰσφέρω', 'εἰσφέρω', 'to bring in'),
+    V('πειρασμός', 'πειρασμός', 'temptation, testing'),
+    V('ῥύομαι', 'ῥύομαι', 'to rescue'),
+    V('ὡς', 'ὡς', 'as, like'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'God is asked in the 3rd person ("be it hallowed"), not ordered in the 2nd. Mood carries reverence.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Article + prepositional phrase = implied relative: {ὁ ἐν τοῖς οὐρανοῖς} "he who is in heaven".',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Perfect {ἀφήκαμεν} grounds the plea: "we having forgiven, forgive us". Prior state authorizes the present.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Hapax ({ἐπιούσιος}) and ambiguity ({τοῦ πονηροῦ}) are normal in real text: grammar circumscribes, tradition decides.',
-      ),
-    },
+    { n: '1', text: T('{-θήτω} is the aorist passive imperative for "he, it": {ἁγιασθήτω}.') },
+    { n: '2', text: T('The positive requests are imperatives; the negative one is {μή} + aorist subjunctive.') },
+    { n: '3', text: T('Article + phrase with a preposition describes the noun: {ὁ ἐν τοῖς οὐρανοῖς}.') },
   ],
   notes: [
-    {
-      label: T('ΤΕΤΕΛΕΣΤΑΙ:'),
-      text: T(
-        '"It is finished" (John 19:30, passive perfect) — the cross\'s last word in resulting-state tense. You read thirty chapters to arrive here: every form in this prayer passed through your hands.',
-      ),
-    },
-    {
-      label: T('Luke 11:'),
-      text: T(
-        'Luke carries the short version (11:2-4): no "be it done", "sins" for "debts" ({ἁμαρτίας} for {ὀφειλήματα}). Compare both end to end — the final comparative-reading exam.',
-      ),
-    },
+    { label: T('The bread {ἐπιούσιος}'), text: T('{ἐπιούσιος} is an extremely rare word and its meaning is debated: "for today", "for tomorrow", "necessary". Old Latin tradition helped to fix "daily".') },
   ],
   examples: [
-    { text: '{Πάτερ ἡμῶν}', gloss: T('our Father (vocative + possessive)') },
-    { text: '{ὁ ἐν τοῖς οὐρανοῖς}', gloss: T('he who is in heaven (article-relative)') },
-    { text: '{ἁγιασθήτω}', gloss: T('hallowed be it (3rd sg. passive)') },
-    { text: '{ἐλθέτω}', gloss: T('come (2nd aorist of ἔρχομαι)') },
-    { text: '{γενηθήτω}', gloss: T('be it done (passive of γίνομαι)') },
-    { text: '{δὸς ἡμῖν}', gloss: T('give us (δίδωμι imperative + dative)') },
-    { text: '{ἄφες ἡμῖν}', gloss: T('forgive us (2nd aorist)') },
-    { text: '{ἀφήκαμεν}', gloss: T('we have forgiven (grounding perfect)') },
-    { text: '{μὴ εἰσενέγκῃς}', gloss: T('do not lead (prohibition)') },
-    { text: '{ῥῦσαι ἡμᾶς}', gloss: T('deliver us (middle imperative)') },
+    { text: 'πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς, ἁγιασθήτω τὸ ὄνομά σου', translit: 'pater hēmōn ho en tois ouranois, hagiasthētō to onoma sou', gloss: T('Our Father in heaven, may your name be made holy.') },
+    { text: 'ἐλθάτω ἡ βασιλεία σου, γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς', translit: 'elthatō hē basileia sou, genēthētō to thelēma sou, hōs en ouranō kai epi gēs', gloss: T('May your kingdom come, may your will be done, as in heaven, so on earth.') },
+    { text: 'τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον', translit: 'ton arton hēmōn ton epiousion dos hēmin sēmeron', gloss: T('Give us today our daily bread.') },
+    { text: 'ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ', translit: 'alla rhysai hēmas apo tou ponērou', gloss: T('But rescue us from evil.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Petitions and their grammar'),
-      head: [T('Petition'), T('Key form'), T('Chapters')],
-      rows: [
-        ['{ἁγιασθήτω}', 'imperativo aor. pass. 3ª', '9 + 19'],
-        ['{ἐλθέτω}', 'imperativo aor. 2º', '9 + 18'],
-        ['{γενηθήτω}', 'imperativo aor. pass. 3ª', '9 + 19'],
-        ['{δὸς}', 'imperativo aor. 2º de δίδωμι', '9 + 12'],
-        ['{ἄφες}', 'imperativo aor. 2º de ἀφίημι', '9 + 18'],
-        ['{ἀφήκαμεν}', 'perfeito', '15'],
-        ['{μὴ εἰσενέγκῃς}', 'proibição (μή + subj.)', '8'],
-        ['{ῥῦσαι}', 'imperativo médio', '9 + 17'],
-      ],
-    },
+    { caption: T('The verbs of the prayer'), head: [T('Form'), T('Verb'), T('Parsing'), T('Meaning')], rows: [['ἁγιασθήτω', 'ἁγιάζω', T('aorist passive imperative, "it"'), T('may it be made holy')], ['ἐλθάτω', 'ἔρχομαι', T('aorist active imperative, "it"'), T('may it come')], ['γενηθήτω', 'γίνομαι', T('aorist imperative, passive in form, "it"'), T('may it be done')], ['δός', 'δίδωμι', T('aorist active imperative, "you"'), T('give')], ['ἄφες', 'ἀφίημι', T('aorist active imperative, "you"'), T('forgive')], ['εἰσενέγκῃς', 'εἰσφέρω', T('aorist active subjunctive, "you"'), T('(do not) bring in')], ['ῥῦσαι', 'ῥύομαι', T('aorist middle imperative, "you"'), T('rescue')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Why is {εἰσενέγκῃς} in the subjunctive?'), options: [T('It comes after {ἵνα}.'), T('It is a negative request with {μή} in the aorist.'), T('It is a question.')], answer: 1, explanation: T('To forbid in the aorist, Greek uses {μή} with the subjunctive in the second person.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in "to us", dative: "τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ___ σήμερον".'), answer: 'ἡμῖν', hint: T('"We" begins with {η}, not {υ}.'), explanation: T('The one who receives the bread is in the dative plural: {ἡμῖν}.') },
+    { kind: 'choose', prompt: T('The subject of {ἐλθάτω ἡ βασιλεία σου} is:'), options: [T('"you", the Father'), T('ἡ βασιλεία σου'), T('"we"')], answer: 1, explanation: T('{-τω} is third person, and {ἡ βασιλεία} is nominative: "may your kingdom come".') },
+    { kind: 'match', prompt: T('Match the verb with its object or subject in the prayer.'), pairs: [{ a: 'ἁγιασθήτω', b: 'τὸ ὄνομά σου' }, { a: 'γενηθήτω', b: 'τὸ θέλημά σου' }, { a: 'δός', b: 'τὸν ἄρτον' }, { a: 'ἄφες', b: 'τὰ ὀφειλήματα' }], answer: [0, 1, 2, 3], explanation: T('The first two have a subject, in the "it" form; the last two have an object, in the accusative.') },
   ],
 };

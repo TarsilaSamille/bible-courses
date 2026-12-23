@@ -1,0 +1,943 @@
+@@ esc Escrita e sons | Writing and sounds | Escritura y sonidos
+@@ num Números e tempo | Numbers and time | Números y tiempo
+@@ pron Pronomes e perguntas | Pronouns and questions | Pronombres y preguntas
+@@ sint A frase | The sentence | La frase
+@@ verb O verbo | The verb | El verbo
+@@ adj Adjetivos e advérbios | Adjectives and adverbs | Adjetivos y adverbios
+@@ part O chinês escrito | Written Chinese | El chino escrito
+@@ leit Leituras | Readings | Lecturas
+
+# Os caracteres | Characters | Los caracteres
+~ 人 · 口 · 日 · 木 · 明
+@ esc
+% JHN.1.4, MAT.5.14
+<pt
+O chinês se escreve com caracteres. Em geral, cada caractere vale uma sílaba e tem um sentido: {人} (rén) «pessoa», {口} (kǒu) «boca», {日} (rì) «sol, dia», {木} (mù) «árvore, madeira». O desenho não diz com exatidão como se lê, e por isso se aprende cada caractere junto com o som.
+
+## Os traços
+
+Um traço é uma linha feita sem levantar a caneta. {人} (rén) tem dois traços e {木} (mù) tem quatro. {口} (kǒu) tem três: o lado de cima e o lado direito são um traço só, dobrado.
+
+Escreve-se de cima para baixo e da esquerda para a direita. Quando duas linhas se cruzam, a horizontal costuma vir primeiro, como em {十} (shí) «dez».
+
+## As partes
+
+Muitos caracteres são feitos de outros. {明} (míng) «claro» junta {日} (rì) e {月} (yuè) «lua». {休} (xiū) «descansar» junta {木} (mù) e {亻}, a forma estreita de {人} (rén).
+
+## Sentido e som
+
+Em grande parte dos caracteres, um lado sugere o sentido e o outro sugere o som. Em {妈} (mā) «mãe», {女} (nǚ) «mulher» dá o sentido e {马} (mǎ) «cavalo» empresta apenas o som. A parte pela qual o dicionário classifica o caractere se chama radical: em {妈} (mā) é {女} (nǚ).
+>
+<en
+Chinese is written with characters. As a rule, each character stands for one syllable and has a meaning: {人} (rén) "person", {口} (kǒu) "mouth", {日} (rì) "sun, day", {木} (mù) "tree, wood". The drawing does not say exactly how it is read, so each character is learned together with its sound.
+
+## The strokes
+
+A stroke is a line made without lifting the pen. {人} (rén) has two strokes and {木} (mù) has four. {口} (kǒu) has three: the top side and the right side are one single bent stroke.
+
+Write from top to bottom and from left to right. When two lines cross, the horizontal one usually comes first, as in {十} (shí) "ten".
+
+## The parts
+
+Many characters are made of others. {明} (míng) "bright" joins {日} (rì) and {月} (yuè) "moon". {休} (xiū) "to rest" joins {木} (mù) and {亻}, the narrow form of {人} (rén).
+
+## Meaning and sound
+
+In a large share of characters, one side hints at the meaning and the other hints at the sound. In {妈} (mā) "mother", {女} (nǚ) "woman" gives the meaning and {马} (mǎ) "horse" lends only its sound. The part by which the dictionary files a character is called the radical: in {妈} (mā) it is {女} (nǚ).
+>
+<es
+El chino se escribe con caracteres. En general, cada carácter vale una sílaba y tiene un sentido: {人} (rén) «persona», {口} (kǒu) «boca», {日} (rì) «sol, día», {木} (mù) «árbol, madera». El dibujo no dice con exactitud cómo se lee, y por eso cada carácter se aprende junto con su sonido.
+
+## Los trazos
+
+Un trazo es una línea hecha sin levantar el lápiz. {人} (rén) tiene dos trazos y {木} (mù) tiene cuatro. {口} (kǒu) tiene tres: el lado de arriba y el lado derecho son un solo trazo, doblado.
+
+Se escribe de arriba abajo y de izquierda a derecha. Cuando dos líneas se cruzan, la horizontal suele ir primero, como en {十} (shí) «diez».
+
+## Las partes
+
+Muchos caracteres están hechos de otros. {明} (míng) «claro» une {日} (rì) y {月} (yuè) «luna». {休} (xiū) «descansar» une {木} (mù) y {亻}, la forma estrecha de {人} (rén).
+
+## Sentido y sonido
+
+En gran parte de los caracteres, un lado sugiere el sentido y el otro sugiere el sonido. En {妈} (mā) «madre», {女} (nǚ) «mujer» da el sentido y {马} (mǎ) «caballo» presta solo el sonido. La parte por la que el diccionario clasifica el carácter se llama radical: en {妈} (mā) es {女} (nǚ).
+>
+v 人: pessoa (rén) | person (rén) | persona (rén)
+v 口: boca (kǒu) | mouth (kǒu) | boca (kǒu)
+v 日: sol, dia (rì) | sun, day (rì) | sol, día (rì)
+v 月: lua, mês (yuè) | moon, month (yuè) | luna, mes (yuè)
+v 木: árvore, madeira (mù) | tree, wood (mù) | árbol, madera (mù)
+v 水: água (shuǐ) | water (shuǐ) | agua (shuǐ)
+v 火: fogo (huǒ) | fire (huǒ) | fuego (huǒ)
+v 山: monte (shān) | mountain (shān) | monte (shān)
+v 女: mulher, feminino (nǚ) | woman, female (nǚ) | mujer, femenino (nǚ)
+v 明: claro, brilhante (míng) | bright (míng) | claro, brillante (míng)
+r Em geral, um caractere vale uma sílaba. | As a rule, one character stands for one syllable. | En general, un carácter vale una sílaba.
+r Ordem dos traços: de cima para baixo, da esquerda para a direita. | Stroke order: top to bottom, left to right. | Orden de los trazos: de arriba abajo, de izquierda a derecha.
+r O radical é a parte que classifica o caractere no dicionário. | The radical is the part that files the character in the dictionary. | El radical es la parte que clasifica el carácter en el diccionario.
+n Simplificado e tradicional | Simplified and traditional | Simplificado y tradicional :: Alguns caracteres têm duas formas. «Porta» é {门} (mén) na escrita simplificada, usada na China continental, e {門} (mén) na tradicional, usada em Taiwan e Hong Kong. O som e o sentido são os mesmos. | Some characters have two forms. "Door" is {门} (mén) in the simplified script, used in mainland China, and {門} (mén) in the traditional one, used in Taiwan and Hong Kong. Sound and meaning are the same. | Algunos caracteres tienen dos formas. «Puerta» es {门} (mén) en la escritura simplificada, usada en China continental, y {門} (mén) en la tradicional, usada en Taiwán y Hong Kong. El sonido y el sentido son los mismos.
+x 这生命就是人的光 [JHN.1.4] :: Zhè shēngmìng jiù shì rén de guāng :: Esta vida é a luz das pessoas. | This life is the light of people. | Esta vida es la luz de las personas.
+x 你们是世上的光。 [MAT.5.14] :: Nǐmen shì shìshàng de guāng. :: Vós sois a luz do mundo. | You are the light of the world. | Vosotros sois la luz del mundo.
+x 山 · 水 · 火 :: shān · shuǐ · huǒ :: monte, água, fogo | mountain, water, fire | monte, agua, fuego
+t Caracteres feitos de partes | Characters made of parts | Caracteres hechos de partes
+h Caractere | Character | Carácter || Partes | Parts | Partes || Pinyin || Sentido | Meaning | Sentido
+- 明 || 日 + 月 || míng || claro | bright | claro
+- 休 || 亻 + 木 || xiū || descansar | to rest | descansar
+- 林 || 木 + 木 || lín || bosque | woods | bosque
+- 好 || 女 + 子 || hǎo || bom | good | bueno
+- 妈 || 女 + 马 || mā || mãe | mother | madre
+? Em {妈} (mā), qual parte sugere o som? | In {妈} (mā), which part hints at the sound? | En {妈} (mā), ¿qué parte sugiere el sonido? :: 马 (mǎ) ;; 女 (nǚ) ;; 口 (kǒu) :: {马} (mǎ) se lê quase como {妈} (mā); {女} (nǚ) dá o sentido, porque mãe é mulher. | {马} (mǎ) is read almost like {妈} (mā); {女} (nǚ) gives the meaning, since a mother is a woman. | {马} (mǎ) se lee casi como {妈} (mā); {女} (nǚ) da el sentido, porque una madre es mujer.
+_ Escreva em chinês o caractere que significa «bom»: ___ | Write in Chinese the character that means "good": ___ | Escribe en chino el carácter que significa «bueno»: ___ :: 好 :: Tem duas partes; a da esquerda é «mulher». | It has two parts; the one on the left is "woman". | Tiene dos partes; la de la izquierda es «mujer». :: {好} (hǎo) é feito de {女} (nǚ) e {子} (zǐ). | {好} (hǎo) is made of {女} (nǚ) and {子} (zǐ). | {好} (hǎo) está hecho de {女} (nǚ) y {子} (zǐ).
+? {日} (rì) é {口} (kǒu) com mais uma linha horizontal no meio. Quantos traços tem? | {日} (rì) is {口} (kǒu) with one more horizontal line in the middle. How many strokes does it have? | {日} (rì) es {口} (kǒu) con una línea horizontal más en el medio. ¿Cuántos trazos tiene? :: 4 ;; 3 ;; 5 :: {口} (kǒu) tem três traços, porque o canto superior direito se faz sem levantar a caneta. Com mais um, são quatro. | {口} (kǒu) has three strokes, because the top right corner is made without lifting the pen. One more makes four. | {口} (kǒu) tiene tres trazos, porque la esquina superior derecha se hace sin levantar el lápiz. Con uno más, son cuatro.
+& Ligue o caractere ao sentido. | Match the character with its meaning. | Une el carácter con su sentido. :: 山 = monte | mountain | monte ;; 水 = água | water | agua ;; 火 = fogo | fire | fuego ;; 口 = boca | mouth | boca :: Estes quatro aparecem também como parte de muitos outros caracteres. | These four also appear as parts of many other characters. | Estos cuatro aparecen también como parte de muchos otros caracteres.
+
+# Pinyin: as letras e os sons | Pinyin: letters and sounds | Pinyin: las letras y los sonidos
+~ qī · chī · xī · nǚ
+@ esc
+% JHN.20.19, JHN.14.6
+<pt
+O pinyin escreve o som do mandarim com letras latinas. As letras são conhecidas, mas várias têm outro valor.
+
+## O sopro
+
+{b}, {d} e {g} soam como «p», «t» e «c» em «pá», «tá» e «cá». {p}, {t} e {k} são os mesmos sons seguidos de um sopro de ar. {爸} (bà) «pai» não tem sopro; {怕} (pà) «temer» tem.
+
+## Língua à frente
+
+Em {j}, {q} e {x} a língua fica baixa, atrás dos dentes, e o meio dela sobe. {q} lembra o «tch» de «tchau», com sopro: {七} (qī) «sete». {j} é o mesmo sem sopro. {x} lembra um «ch» de «chá» bem leve: {西} (xī) «oeste».
+
+## Língua para trás
+
+Em {zh}, {ch}, {sh} e {r} a ponta da língua se levanta para trás: {吃} (chī) «comer», {诗} (shī) «poema, salmo». Depois dessas letras, e de {z}, {c} e {s}, o {i} não soa «i»: ele só prolonga a consoante.
+
+## O ü
+
+Diga «i» com os lábios em bico, como para «u». Esse é o som de {女} (nǚ). Logo depois de {j}, {q}, {x} e {y}, os dois pontos somem, mas o som continua: {去} (qù) «ir» se diz com {ü}.
+>
+<en
+Pinyin writes the sound of Mandarin with Latin letters. The letters are familiar, but several have another value.
+
+## The puff of air
+
+{p}, {t} and {k} have a puff of air, as in "pie", "tie" and "kite". {b}, {d} and {g} have none, like the consonants after s in "spy", "sty" and "sky". {爸} (bà) "father" has no puff; {怕} (pà) "to fear" has one.
+
+## Tongue forward
+
+In {j}, {q} and {x} the tongue tip stays low, behind the teeth, and the middle of the tongue rises. {q} is close to the "ch" of "cheese", with a puff: {七} (qī) "seven". {j} is the same without the puff. {x} is close to a light "sh" in "she": {西} (xī) "west".
+
+## Tongue back
+
+In {zh}, {ch}, {sh} and {r} the tongue tip lifts toward the back: {吃} (chī) "to eat", {诗} (shī) "poem, psalm". After these, and after {z}, {c} and {s}, the {i} does not sound like "ee": it only prolongs the consonant.
+
+## The ü
+
+Say "ee" with your lips rounded as for "oo". That is the sound in {女} (nǚ). Right after {j}, {q}, {x} and {y} the two dots disappear, but the sound stays: {去} (qù) "to go" is said with {ü}.
+>
+<es
+El pinyin escribe el sonido del mandarín con letras latinas. Las letras son conocidas, pero varias tienen otro valor.
+
+## El soplo
+
+{b}, {d} y {g} suenan como «p», «t» y «c» en «pan», «tan» y «can». {p}, {t} y {k} son los mismos sonidos seguidos de un soplo de aire. {爸} (bà) «padre» no tiene soplo; {怕} (pà) «temer» sí.
+
+## Lengua adelante
+
+En {j}, {q} y {x} la punta de la lengua queda baja, detrás de los dientes, y el medio sube. {q} se parece a la «ch» de «chico», con soplo: {七} (qī) «siete». {j} es lo mismo sin soplo. {x} es un silbido suave, como una «ch» que no llega a cerrarse: {西} (xī) «oeste».
+
+## Lengua atrás
+
+En {zh}, {ch}, {sh} y {r} la punta de la lengua se levanta hacia atrás: {吃} (chī) «comer», {诗} (shī) «poema, salmo». Después de esas letras, y de {z}, {c} y {s}, la {i} no suena «i»: solo prolonga la consonante.
+
+## La ü
+
+Di «i» con los labios redondeados, como para «u». Ese es el sonido de {女} (nǚ). Justo después de {j}, {q}, {x} e {y} los dos puntos desaparecen, pero el sonido sigue: {去} (qù) «ir» se dice con {ü}.
+>
+v 爸: pai (bà) | father, dad (bà) | papá (bà)
+v 怕: temer (pà) | to fear (pà) | temer (pà)
+v 大: grande (dà) | big (dà) | grande (dà)
+v 他: ele (tā) | he (tā) | él (tā)
+v 七: sete (qī) | seven (qī) | siete (qī)
+v 西: oeste (xī) | west (xī) | oeste (xī)
+v 吃: comer (chī) | to eat (chī) | comer (chī)
+v 诗: poema, salmo (shī) | poem, psalm (shī) | poema, salmo (shī)
+v 去: ir (qù) | to go (qù) | ir (qù)
+v 平安: paz (píng'ān) | peace (píng'ān) | paz (píng'ān)
+r {b}, {d}, {g}, {j}, {zh}, {z}: sem sopro. {p}, {t}, {k}, {q}, {ch}, {c}: com sopro. | {b}, {d}, {g}, {j}, {zh}, {z}: no puff. {p}, {t}, {k}, {q}, {ch}, {c}: with a puff. | {b}, {d}, {g}, {j}, {zh}, {z}: sin soplo. {p}, {t}, {k}, {q}, {ch}, {c}: con soplo.
+r {c} soa «ts» com sopro, nunca «k». | {c} sounds like "ts" with a puff, never "k". | {c} suena «ts» con soplo, nunca «k».
+r A letra {u} logo depois de {j}, {q}, {x} ou {y} se lê {ü}. | The letter {u} right after {j}, {q}, {x} or {y} is read {ü}. | La letra {u} justo después de {j}, {q}, {x} o {y} se lee {ü}.
+n O apóstrofo | The apostrophe | El apóstrofo :: Em {平安} (píng'ān) o apóstrofo separa as duas sílabas: píng + ān. Ele aparece quando a segunda sílaba começa com {a}, {e} ou {o}. | In {平安} (píng'ān) the apostrophe separates the two syllables: píng + ān. It appears when the second syllable begins with {a}, {e} or {o}. | En {平安} (píng'ān) el apóstrofo separa las dos sílabas: píng + ān. Aparece cuando la segunda sílaba empieza con {a}, {e} u {o}.
+x 愿你们平安！ [JHN.20.19] :: Yuàn nǐmen píng'ān! :: Paz seja convosco! | May you have peace! | ¡Paz a vosotros!
+x 我就是道路、真理、生命 [JHN.14.6] :: Wǒ jiù shì dàolù, zhēnlǐ, shēngmìng :: Eu sou o caminho, a verdade, a vida. | I am the way, the truth, the life. | Yo soy el camino, la verdad, la vida.
+x 他去。 :: Tā qù. :: Ele vai. | He goes. | Él va.
+t Pares que se confundem | Pairs that get confused | Pares que se confunden
+h Letra | Letter | Letra || Exemplo | Example | Ejemplo || Pinyin || Como se faz | How it is made | Cómo se hace
+- b || 爸 || bà || sem sopro | no puff | sin soplo
+- p || 怕 || pà || com sopro | with a puff | con soplo
+- x || 西 || xī || língua à frente | tongue forward | lengua adelante
+- sh || 诗 || shī || língua para trás | tongue back | lengua atrás
+- q || 七 || qī || à frente, com sopro | forward, with a puff | adelante, con soplo
+- ch || 吃 || chī || para trás, com sopro | back, with a puff | atrás, con soplo
+? O que distingue {p} de {b} em pinyin? | What sets {p} apart from {b} in pinyin? | ¿Qué distingue {p} de {b} en pinyin? :: o sopro de ar | the puff of air | el soplo de aire ;; a posição da língua | the position of the tongue | la posición de la lengua ;; o tom da sílaba | the tone of the syllable | el tono de la sílaba :: Os dois se fazem com os lábios; {p} solta ar depois, {b} não. | Both are made with the lips; {p} releases air afterwards, {b} does not. | Los dos se hacen con los labios; {p} suelta aire después, {b} no.
+_ Escreva o caractere chinês que se lê qù e significa «ir»: ___ | Write the Chinese character read qù, meaning "to go": ___ | Escribe el carácter chino que se lee qù y significa «ir»: ___ :: 去 :: É o verbo da frase «Ele vai», nos exemplos. | It is the verb of the sentence "He goes" in the examples. | Es el verbo de la frase «Él va», en los ejemplos. :: Em {去} (qù), o u se lê {ü}, porque vem depois de {q}. | In {去} (qù), the u is read {ü}, because it comes after {q}. | En {去} (qù), la u se lee {ü}, porque va después de {q}.
+? Em qual destas palavras a ponta da língua se levanta para trás? | In which of these words does the tongue tip lift toward the back? | ¿En cuál de estas palabras se levanta la punta de la lengua hacia atrás? :: 吃 (chī) ;; 七 (qī) ;; 西 (xī) :: {zh}, {ch}, {sh} e {r} são os sons de língua para trás; {q} e {x} são de língua à frente. | {zh}, {ch}, {sh} and {r} are the tongue-back sounds; {q} and {x} are tongue-forward. | {zh}, {ch}, {sh} y {r} son los sonidos de lengua atrás; {q} y {x} son de lengua adelante.
+& Ligue o caractere ao pinyin. | Match the character with its pinyin. | Une el carácter con su pinyin. :: 爸 = bà ;; 怕 = pà ;; 西 = xī ;; 诗 = shī :: Dois pares próximos: com e sem sopro, e língua à frente e para trás. | Two close pairs: with and without a puff, and tongue forward and back. | Dos pares cercanos: con y sin soplo, y lengua adelante y atrás.
+
+# Os quatro tons | The four tones | Los cuatro tonos
+~ mā · má · mǎ · mà
+@ esc
+% JHN.10.30, 1JN.4.19
+<pt
+Em mandarim, a melodia da sílaba faz parte da palavra. Mudar o tom é mudar de palavra.
+
+## Os quatro
+
+O primeiro tom é alto e reto: {妈} (mā) «mãe». O segundo sobe, como quem pergunta «hã?»: {麻} (má) «cânhamo». O terceiro é baixo e, no fim da frase, sobe um pouco: {马} (mǎ) «cavalo». O quarto cai de repente, como uma ordem: {骂} (mà) «xingar».
+
+Há ainda o tom neutro, curto e fraco, sem sinal: {吗} (ma), a palavrinha que fecha perguntas.
+
+## Pares para treinar
+
+{买} (mǎi) é «comprar» e {卖} (mài) é «vender». {主} (zhǔ) é «Senhor» e {住} (zhù) é «morar». As letras são iguais; só o tom separa.
+
+## Tons que mudam na fala
+
+Dois terceiros tons seguidos: o primeiro se diz no segundo tom. {你好} (nǐ hǎo) «olá» soa ní hǎo.
+
+{不} (bù) «não» passa ao segundo tom antes de um quarto: {不是} (bù shì) «não é» soa bú shì.
+
+{一} (yī) «um» passa ao segundo tom antes de um quarto e ao quarto tom antes dos outros: {一天} (yī tiān) «um dia» soa yì tiān. Nos ordinais e nas datas, fica no primeiro tom. O pinyin continua a ser escrito com o tom original.
+>
+<en
+In Mandarin the melody of the syllable is part of the word. Change the tone and you change the word.
+
+## The four
+
+The first tone is high and level: {妈} (mā) "mother". The second rises, like someone asking "huh?": {麻} (má) "hemp". The third is low and, at the end of a sentence, rises a little: {马} (mǎ) "horse". The fourth falls sharply, like a command: {骂} (mà) "to scold".
+
+There is also the neutral tone, short and weak, with no mark: {吗} (ma), the little word that closes questions.
+
+## Pairs to practise
+
+{买} (mǎi) is "to buy" and {卖} (mài) is "to sell". {主} (zhǔ) is "Lord" and {住} (zhù) is "to live, to dwell". The letters are the same; only the tone separates them.
+
+## Tones that change in speech
+
+Two third tones in a row: the first is said in the second tone. {你好} (nǐ hǎo) "hello" sounds like ní hǎo.
+
+{不} (bù) "not" moves to the second tone before a fourth: {不是} (bù shì) "is not" sounds like bú shì.
+
+{一} (yī) "one" moves to the second tone before a fourth, and to the fourth tone before the others: {一天} (yī tiān) "one day" sounds like yì tiān. In ordinals and dates it stays in the first tone. Pinyin is still written with the original tone.
+>
+<es
+En mandarín, la melodía de la sílaba es parte de la palabra. Cambiar el tono es cambiar de palabra.
+
+## Los cuatro
+
+El primer tono es alto y plano: {妈} (mā) «madre». El segundo sube, como quien pregunta «¿eh?»: {麻} (má) «cáñamo». El tercero es bajo y, al final de la frase, sube un poco: {马} (mǎ) «caballo». El cuarto cae de golpe, como una orden: {骂} (mà) «insultar».
+
+Hay además un tono neutro, corto y débil, sin marca: {吗} (ma), la palabrita que cierra preguntas.
+
+## Pares para practicar
+
+{买} (mǎi) es «comprar» y {卖} (mài) es «vender». {主} (zhǔ) es «Señor» y {住} (zhù) es «vivir, habitar». Las letras son iguales; solo el tono las separa.
+
+## Tonos que cambian al hablar
+
+Dos terceros tonos seguidos: el primero se dice en segundo tono. {你好} (nǐ hǎo) «hola» suena ní hǎo.
+
+{不} (bù) «no» pasa al segundo tono ante un cuarto: {不是} (bù shì) «no es» suena bú shì.
+
+{一} (yī) «uno» pasa al segundo tono ante un cuarto, y al cuarto tono ante los demás: {一天} (yī tiān) «un día» suena yì tiān. En los ordinales y las fechas se queda en el primer tono. El pinyin se sigue escribiendo con el tono original.
+>
+v 妈: mãe, mamãe (mā) | mum, mother (mā) | mamá (mā)
+v 马: cavalo (mǎ) | horse (mǎ) | caballo (mǎ)
+v 买: comprar (mǎi) | to buy (mǎi) | comprar (mǎi)
+v 卖: vender (mài) | to sell (mài) | vender (mài)
+v 主: Senhor (zhǔ) | Lord (zhǔ) | Señor (zhǔ)
+v 住: morar (zhù) | to live, to dwell (zhù) | vivir, habitar (zhù)
+v 你: tu, você (nǐ) | you (one person) (nǐ) | tú (nǐ)
+v 我: eu (wǒ) | I (wǒ) | yo (wǒ)
+v 不: não (bù) | not (bù) | no (bù)
+v 一: um (yī) | one (yī) | uno (yī)
+v 天: dia, céu (tiān) | day, heaven (tiān) | día, cielo (tiān)
+r 1.º alto (ā), 2.º sobe (á), 3.º baixo (ǎ), 4.º cai (à). | 1st high (ā), 2nd rises (á), 3rd low (ǎ), 4th falls (à). | 1.º alto (ā), 2.º sube (á), 3.º bajo (ǎ), 4.º cae (à).
+r 3.º + 3.º se fala 2.º + 3.º. | 3rd + 3rd is spoken 2nd + 3rd. | 3.º + 3.º se dice 2.º + 3.º.
+r {不} (bù) soa bú antes de um quarto tom. | {不} (bù) sounds like bú before a fourth tone. | {不} (bù) suena bú ante un cuarto tono.
+n Onde fica o sinal | Where the mark goes | Dónde va la marca :: O sinal vai sobre {a} ou {e}, se houver: {好} (hǎo). Em {ou}, vai sobre o {o}: {口} (kǒu). Nos outros casos, sobre a última vogal: {水} (shuǐ). | The mark goes on {a} or {e}, if there is one: {好} (hǎo). In {ou} it goes on the {o}: {口} (kǒu). Otherwise it goes on the last vowel: {水} (shuǐ). | La marca va sobre {a} o {e}, si la hay: {好} (hǎo). En {ou} va sobre la {o}: {口} (kǒu). En los demás casos, sobre la última vocal: {水} (shuǐ).
+x 我与父原为一。 [JHN.10.30] :: Wǒ yǔ Fù yuán wéi yī. :: Eu e o Pai somos um. | I and the Father are one. | Yo y el Padre somos uno.
+x 我们爱，因为神先爱我们。 [1JN.4.19] :: Wǒmen ài, yīnwèi Shén xiān ài wǒmen. :: Nós amamos porque Deus nos amou primeiro. | We love because God loved us first. | Nosotros amamos porque Dios nos amó primero.
+x 妈妈买马吗？ :: Māma mǎi mǎ ma? :: A mamãe compra um cavalo? | Is mum buying a horse? | ¿Mamá compra un caballo?
+t A mesma sílaba, cinco palavras | The same syllable, five words | La misma sílaba, cinco palabras
+h Tom | Tone | Tono || Pinyin || Caractere | Character | Carácter || Sentido | Meaning | Sentido
+- 1.º, alto | 1st, high | 1.º, alto || mā || 妈 || mãe | mother | madre
+- 2.º, sobe | 2nd, rising | 2.º, sube || má || 麻 || cânhamo | hemp | cáñamo
+- 3.º, baixo | 3rd, low | 3.º, bajo || mǎ || 马 || cavalo | horse | caballo
+- 4.º, cai | 4th, falling | 4.º, cae || mà || 骂 || xingar | to scold | insultar
+- neutro | neutral | neutro || ma || 吗 || partícula de pergunta | question particle | partícula de pregunta
+? Qual destas palavras está no quarto tom? | Which of these words is in the fourth tone? | ¿Cuál de estas palabras está en el cuarto tono? :: 卖 (mài) ;; 买 (mǎi) ;; 妈 (mā) :: O sinal à marca a queda: {卖} (mài) «vender». {买} (mǎi) tem o terceiro tom. | The mark à shows the fall: {卖} (mài) "to sell". {买} (mǎi) has the third tone. | La marca à señala la caída: {卖} (mài) «vender». {买} (mǎi) tiene el tercer tono.
+_ Digite o número (1 a 4) do tom de {天} (tiān): ___ | Type the number (1 to 4) of the tone of {天} (tiān): ___ | Escribe el número (1 a 4) del tono de {天} (tiān): ___ :: 1 :: O sinal é uma linha reta. | The mark is a level line. | La marca es una línea recta. :: A linha reta sobre a vogal é o tom alto e reto. | The level line over the vowel is the high, level tone. | La línea recta sobre la vocal es el tono alto y plano.
+? Como se pronuncia {你好} (nǐ hǎo) na fala? | How is {你好} (nǐ hǎo) pronounced in speech? | ¿Cómo se pronuncia {你好} (nǐ hǎo) al hablar? :: ní hǎo ;; nì hǎo ;; nǐ háo :: Diante de outro terceiro tom, o primeiro sobe, como um segundo tom. | Before another third tone, the first one rises like a second tone. | Ante otro tercer tono, el primero sube como un segundo tono.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 买 (mǎi) = comprar | to buy | comprar ;; 卖 (mài) = vender | to sell | vender ;; 主 (zhǔ) = Senhor | Lord | Señor ;; 住 (zhù) = morar | to dwell | habitar :: Em cada par as letras são iguais, e o tom decide o sentido. | In each pair the letters are the same, and the tone decides the meaning. | En cada par las letras son iguales, y el tono decide el sentido.
+
+# Sem espaços entre as palavras | No spaces between words | Sin espacios entre palabras
+~ 起初，神创造天地。
+@ esc
+% GEN.1.1, JHN.14.6
+<pt
+O chinês não separa as palavras com espaço: {神创造天地} (Shén chuàngzào tiāndì) «Deus cria céu e terra». Quem lê precisa descobrir onde cada palavra acaba.
+
+## Uma ou duas sílabas
+
+As palavras muito comuns costumam ter um caractere: {神} (Shén) «Deus», {爱} (ài) «amar», {道} (dào) «caminho, Palavra». Muitas outras têm dois: {生命} (shēngmìng) «vida», {创造} (chuàngzào) «criar», {门徒} (méntú) «discípulo».
+
+## Juntar sentidos
+
+Nas palavras de dois caracteres, o sentido das partes ajuda. {天使} (tiānshǐ) «anjo» é {天} (tiān) «céu» mais {使} (shǐ) «enviado». {道路} (dàolù) «caminho» junta dois caracteres de sentido próximo.
+
+## Nomes próprios
+
+Nos nomes estrangeiros, os caracteres valem só pelo som: {耶稣} (Yēsū) «Jesus», {约翰} (Yuēhàn) «João». Não procure sentido em cada parte. O pinyin usa maiúscula; o caractere não muda.
+
+## A pontuação ajuda
+
+A vírgula {，} separa partes da frase. A vírgula de lista {、} separa coisas da mesma lista: {道路、真理、生命} (dàolù, zhēnlǐ, shēngmìng). O ponto final é um pequeno círculo: {。}.
+>
+<en
+Chinese does not separate words with spaces: {神创造天地} (Shén chuàngzào tiāndì) "God creates heaven and earth". The reader has to find where each word ends.
+
+## One or two syllables
+
+Very common words often have one character: {神} (Shén) "God", {爱} (ài) "to love", {道} (dào) "way, Word". Many others have two: {生命} (shēngmìng) "life", {创造} (chuàngzào) "to create", {门徒} (méntú) "disciple".
+
+## Joining meanings
+
+In two-character words the meaning of the parts helps. {天使} (tiānshǐ) "angel" is {天} (tiān) "heaven" plus {使} (shǐ) "envoy". {道路} (dàolù) "way" joins two characters of close meaning.
+
+## Proper names
+
+In foreign names the characters count only for their sound: {耶稣} (Yēsū) "Jesus", {约翰} (Yuēhàn) "John". Do not look for a meaning in each part. Pinyin uses a capital letter; the character does not change.
+
+## Punctuation helps
+
+The comma {，} separates parts of a sentence. The list comma {、} separates things in the same list: {道路、真理、生命} (dàolù, zhēnlǐ, shēngmìng). The full stop is a small circle: {。}.
+>
+<es
+El chino no separa las palabras con espacios: {神创造天地} (Shén chuàngzào tiāndì) «Dios crea cielo y tierra». Quien lee tiene que descubrir dónde acaba cada palabra.
+
+## Una o dos sílabas
+
+Las palabras muy comunes suelen tener un carácter: {神} (Shén) «Dios», {爱} (ài) «amar», {道} (dào) «camino, Palabra». Muchas otras tienen dos: {生命} (shēngmìng) «vida», {创造} (chuàngzào) «crear», {门徒} (méntú) «discípulo».
+
+## Unir sentidos
+
+En las palabras de dos caracteres, el sentido de las partes ayuda. {天使} (tiānshǐ) «ángel» es {天} (tiān) «cielo» más {使} (shǐ) «enviado». {道路} (dàolù) «camino» une dos caracteres de sentido cercano.
+
+## Nombres propios
+
+En los nombres extranjeros, los caracteres valen solo por el sonido: {耶稣} (Yēsū) «Jesús», {约翰} (Yuēhàn) «Juan». No busques sentido en cada parte. El pinyin usa mayúscula; el carácter no cambia.
+
+## La puntuación ayuda
+
+La coma {，} separa partes de la frase. La coma de lista {、} separa cosas de la misma lista: {道路、真理、生命} (dàolù, zhēnlǐ, shēngmìng). El punto final es un círculo pequeño: {。}.
+>
+v 神: Deus (Shén) | God (Shén) | Dios (Shén)
+v 爱: amar, amor (ài) | to love, love (ài) | amar, amor (ài)
+v 道: caminho, Palavra (dào) | way, Word (dào) | camino, Palabra (dào)
+v 起初: no princípio (qǐchū) | in the beginning (qǐchū) | en el principio (qǐchū)
+v 创造: criar (chuàngzào) | to create (chuàngzào) | crear (chuàngzào)
+v 天地: céu e terra (tiāndì) | heaven and earth (tiāndì) | cielo y tierra (tiāndì)
+v 天使: anjo (tiānshǐ) | angel (tiānshǐ) | ángel (tiānshǐ)
+v 门徒: discípulo (méntú) | disciple (méntú) | discípulo (méntú)
+v 生命: vida (shēngmìng) | life (shēngmìng) | vida (shēngmìng)
+v 真理: verdade (zhēnlǐ) | truth (zhēnlǐ) | verdad (zhēnlǐ)
+v 耶稣: Jesus (Yēsū) | Jesus (Yēsū) | Jesús (Yēsū)
+r Não há espaço entre as palavras; a maioria tem um ou dois caracteres. | There is no space between words; most have one or two characters. | No hay espacio entre las palabras; la mayoría tiene uno o dos caracteres.
+r Nos nomes estrangeiros, os caracteres indicam o som. | In foreign names the characters show the sound. | En los nombres extranjeros, los caracteres indican el sonido.
+r {、} separa itens de uma lista; {，} separa partes da frase. | {、} separates items in a list; {，} separates parts of the sentence. | {、} separa elementos de una lista; {，} separa partes de la frase.
+n Como achar o corte | How to find the break | Cómo hallar el corte :: Marque primeiro o que já conhece, como {神} (Shén) e {耶稣} (Yēsū). O que sobra entre duas palavras conhecidas costuma ser uma palavra de dois caracteres. | Mark first what you already know, such as {神} (Shén) and {耶稣} (Yēsū). What is left between two known words is often a two-character word. | Marca primero lo que ya conoces, como {神} (Shén) y {耶稣} (Yēsū). Lo que queda entre dos palabras conocidas suele ser una palabra de dos caracteres.
+x 起初，神创造天地。 [GEN.1.1] :: Qǐchū, Shén chuàngzào tiāndì. :: No princípio, Deus criou o céu e a terra. | In the beginning God created heaven and earth. | En el principio Dios creó el cielo y la tierra.
+x 太初有道，道与神同在，道就是神。 [JHN.1.1] :: Tàichū yǒu Dào, Dào yǔ Shén tóng zài, Dào jiù shì Shén. :: No princípio havia a Palavra; a Palavra estava com Deus; a Palavra era Deus. | In the beginning was the Word; the Word was with God; the Word was God. | En el principio existía la Palabra; la Palabra estaba con Dios; la Palabra era Dios.
+x 有一个人，是从神那里差来的，名叫约翰。 [JHN.1.6] :: Yǒu yī gè rén, shì cóng Shén nàlǐ chāi lái de, míng jiào Yuēhàn. :: Houve um homem enviado da parte de Deus, chamado João. | There was a man sent from God, named John. | Hubo un hombre enviado de parte de Dios, llamado Juan.
+t Gênesis 1.1, palavra por palavra | Genesis 1:1, word by word | Génesis 1:1, palabra por palabra
+h Palavra | Word | Palabra || Pinyin || Sentido | Meaning | Sentido
+- 起初 || qǐchū || no princípio | in the beginning | en el principio
+- 神 || Shén || Deus | God | Dios
+- 创造 || chuàngzào || criar | to create | crear
+- 天地 || tiāndì || céu e terra | heaven and earth | cielo y tierra
+? Qual é o corte certo de {耶稣爱门徒} (Yēsū ài méntú) «Jesus ama os discípulos»? | What is the right way to divide {耶稣爱门徒} (Yēsū ài méntú) "Jesus loves the disciples"? | ¿Cuál es el corte correcto de {耶稣爱门徒} (Yēsū ài méntú) «Jesús ama a los discípulos»? :: 耶稣 / 爱 / 门徒 ;; 耶 / 稣爱 / 门徒 ;; 耶稣 / 爱门 / 徒 :: {耶稣} (Yēsū) e {门徒} (méntú) têm dois caracteres cada um; {爱} (ài) é uma palavra sozinha. | {耶稣} (Yēsū) and {门徒} (méntú) have two characters each; {爱} (ài) is a word by itself. | {耶稣} (Yēsū) y {门徒} (méntú) tienen dos caracteres cada uno; {爱} (ài) es una palabra sola.
+_ Complete Gênesis 1.1 com «criar»: «起初，神___天地。» | Complete Genesis 1:1 with "to create": "起初，神___天地。" | Completa Génesis 1:1 con «crear»: «起初，神___天地。» :: 创造 ;; 創造 :: É uma palavra de dois caracteres. | It is a two-character word. | Es una palabra de dos caracteres. :: {创造} (chuàngzào) fica entre quem age, {神} (Shén), e aquilo que é feito, {天地} (tiāndì). | {创造} (chuàngzào) stands between the one who acts, {神} (Shén), and what is made, {天地} (tiāndì). | {创造} (chuàngzào) queda entre quien actúa, {神} (Shén), y lo que es hecho, {天地} (tiāndì).
+? O que o sinal {、} separa em {道路、真理、生命} (dàolù, zhēnlǐ, shēngmìng)? | What does the mark {、} separate in {道路、真理、生命} (dàolù, zhēnlǐ, shēngmìng)? | ¿Qué separa el signo {、} en {道路、真理、生命} (dàolù, zhēnlǐ, shēngmìng)? :: itens de uma lista | items in a list | elementos de una lista ;; duas frases completas | two complete sentences | dos frases completas ;; as sílabas de uma palavra | the syllables of a word | las sílabas de una palabra :: São três nomes seguidos na mesma lista. | They are three nouns in a row in the same list. | Son tres nombres seguidos en la misma lista.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 天使 (tiānshǐ) = anjo | angel | ángel ;; 门徒 (méntú) = discípulo | disciple | discípulo ;; 真理 (zhēnlǐ) = verdade | truth | verdad ;; 生命 (shēngmìng) = vida | life | vida :: As quatro têm dois caracteres e funcionam como uma palavra só. | All four have two characters and work as a single word. | Las cuatro tienen dos caracteres y funcionan como una sola palabra.
+
+# Contar com classificadores | Counting with classifiers | Contar con clasificadores
+~ 一个人 · 一本书 · 五个饼
+@ num
+% MAT.14.17, PSA.1.3, LUK.15.4
+<pt
+Entre o número e o nome, o chinês põe uma palavra pequena, o classificador. Parece o nosso «folha» em «duas folhas de papel», mas em chinês quase todo nome contado pede um.
+
+## Os números de 1 a 10
+
+{一} (yī), {二} (èr), {三} (sān), {四} (sì), {五} (wǔ), {六} (liù), {七} (qī), {八} (bā), {九} (jiǔ), {十} (shí). Depois de dez, soma-se: {十二} (shí'èr) é doze. Antes de dez, multiplica-se: {二十} (èrshí) é vinte, {二十三} (èrshísān) é vinte e três.
+
+## A ordem
+
+Número + classificador + nome: {一个人} (yī gè rén) «uma pessoa», {五个饼} (wǔ gè bǐng) «cinco pães». O nome não muda no plural.
+
+## Os mais úteis
+
+{个} (gè) é o geral e serve para pessoas e muitas coisas. {位} (wèi) é para pessoas, com respeito: {一位先生} (yī wèi xiānsheng) «um senhor». {本} (běn) é para livros: {一本书} (yī běn shū). {条} (tiáo) é para coisas compridas: {一条鱼} (yī tiáo yú) «um peixe», {一条路} (yī tiáo lù) «um caminho». {只} (zhī) é para muitos animais: {一只羊} (yī zhī yáng) «uma ovelha». {棵} (kē) é para plantas: {一棵树} (yī kē shù) «uma árvore».
+
+## Dois
+
+Diante de classificador, «dois» é {两} (liǎng), não {二} (èr): {两个人} (liǎng gè rén) «duas pessoas».
+>
+<en
+Between the number and the noun Chinese puts a small word, the classifier. It is like "sheets" in "two sheets of paper", but in Chinese almost every counted noun needs one.
+
+## Numbers 1 to 10
+
+{一} (yī), {二} (èr), {三} (sān), {四} (sì), {五} (wǔ), {六} (liù), {七} (qī), {八} (bā), {九} (jiǔ), {十} (shí). After ten you add: {十二} (shí'èr) is twelve. Before ten you multiply: {二十} (èrshí) is twenty, {二十三} (èrshísān) is twenty-three.
+
+## The order
+
+Number + classifier + noun: {一个人} (yī gè rén) "one person", {五个饼} (wǔ gè bǐng) "five loaves". The noun does not change in the plural.
+
+## The most useful ones
+
+{个} (gè) is the general one and serves for people and many things. {位} (wèi) is for people, with respect: {一位先生} (yī wèi xiānsheng) "a gentleman". {本} (běn) is for books: {一本书} (yī běn shū). {条} (tiáo) is for long things: {一条鱼} (yī tiáo yú) "a fish", {一条路} (yī tiáo lù) "a road". {只} (zhī) is for many animals: {一只羊} (yī zhī yáng) "a sheep". {棵} (kē) is for plants: {一棵树} (yī kē shù) "a tree".
+
+## Two
+
+Before a classifier "two" is {两} (liǎng), not {二} (èr): {两个人} (liǎng gè rén) "two people".
+>
+<es
+Entre el número y el nombre, el chino pone una palabra pequeña, el clasificador. Se parece a «hojas» en «dos hojas de papel», pero en chino casi todo nombre contado pide uno.
+
+## Los números del 1 al 10
+
+{一} (yī), {二} (èr), {三} (sān), {四} (sì), {五} (wǔ), {六} (liù), {七} (qī), {八} (bā), {九} (jiǔ), {十} (shí). Después de diez se suma: {十二} (shí'èr) es doce. Antes de diez se multiplica: {二十} (èrshí) es veinte, {二十三} (èrshísān) es veintitrés.
+
+## El orden
+
+Número + clasificador + nombre: {一个人} (yī gè rén) «una persona», {五个饼} (wǔ gè bǐng) «cinco panes». El nombre no cambia en plural.
+
+## Los más útiles
+
+{个} (gè) es el general y sirve para personas y muchas cosas. {位} (wèi) es para personas, con respeto: {一位先生} (yī wèi xiānsheng) «un señor». {本} (běn) es para libros: {一本书} (yī běn shū). {条} (tiáo) es para cosas largas: {一条鱼} (yī tiáo yú) «un pez», {一条路} (yī tiáo lù) «un camino». {只} (zhī) es para muchos animales: {一只羊} (yī zhī yáng) «una oveja». {棵} (kē) es para plantas: {一棵树} (yī kē shù) «un árbol».
+
+## Dos
+
+Ante un clasificador, «dos» es {两} (liǎng), no {二} (èr): {两个人} (liǎng gè rén) «dos personas».
+>
+v 个: classificador geral (gè) | general classifier (gè) | clasificador general (gè)
+v 位: classificador de pessoas (respeito) (wèi) | classifier for people (respect) (wèi) | clasificador de personas (respeto) (wèi)
+v 本: classificador de livros (běn) | classifier for books (běn) | clasificador de libros (běn)
+v 条: classificador de coisas compridas (tiáo) | classifier for long things (tiáo) | clasificador de cosas largas (tiáo)
+v 只: classificador de animais (zhī) | classifier for animals (zhī) | clasificador de animales (zhī)
+v 棵: classificador de plantas (kē) | classifier for plants (kē) | clasificador de plantas (kē)
+v 两: dois (ao contar) (liǎng) | two (when counting) (liǎng) | dos (al contar) (liǎng)
+v 书: livro (shū) | book (shū) | libro (shū)
+v 饼: pão achatado (bǐng) | flat loaf (bǐng) | pan plano (bǐng)
+v 鱼: peixe (yú) | fish (yú) | pez (yú)
+v 羊: ovelha (yáng) | sheep (yáng) | oveja (yáng)
+v 树: árvore (shù) | tree (shù) | árbol (shù)
+r Número + classificador + nome. | Number + classifier + noun. | Número + clasificador + nombre.
+r O nome fica igual no singular e no plural. | The noun is the same in singular and plural. | El nombre queda igual en singular y plural.
+r «Dois» antes de classificador é {两} (liǎng). | "Two" before a classifier is {两} (liǎng). | «Dos» ante clasificador es {两} (liǎng).
+n Na dúvida, {个} (gè) | When in doubt, {个} (gè) | En la duda, {个} (gè) :: Quando não souber o classificador de um nome, use {个} (gè). Pode não ser o melhor, mas costuma ser entendido. Atenção também a {只} (zhī): lido zhǐ, em outro tom, é «só, apenas». | When you do not know the classifier of a noun, use {个} (gè). It may not be the best, but it is usually understood. Watch {只} (zhī) too: read zhǐ, in another tone, it is "only". | Cuando no sepas el clasificador de un nombre, usa {个} (gè). Puede no ser el mejor, pero suele entenderse. Atención también a {只} (zhī): leído zhǐ, en otro tono, es «solo, solamente».
+x 我们这里只有五个饼，两条鱼。 [MAT.14.17] :: Wǒmen zhèlǐ zhǐ yǒu wǔ gè bǐng, liǎng tiáo yú. :: Aqui só temos cinco pães e dois peixes. | We have only five loaves and two fish here. | Aquí solo tenemos cinco panes y dos peces.
+x 他要像一棵树栽在溪水旁 [PSA.1.3] :: Tā yào xiàng yī kē shù zāi zài xīshuǐ páng :: Ele será como uma árvore plantada junto ao ribeiro. | He will be like a tree planted beside a stream. | Será como un árbol plantado junto al arroyo.
+x 一个人有两个儿子。 [LUK.15.11] :: Yī gè rén yǒu liǎng gè érzi. :: Um homem tinha dois filhos. | A man had two sons. | Un hombre tenía dos hijos.
+t Classificadores | Classifiers | Clasificadores
+h Classificador | Classifier | Clasificador || Para | For | Para || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
+- 个 (gè) || geral | general | general || 一个人 (yī gè rén) || uma pessoa | one person | una persona
+- 本 (běn) || livros | books | libros || 一本书 (yī běn shū) || um livro | one book | un libro
+- 条 (tiáo) || coisas compridas | long things | cosas largas || 一条鱼 (yī tiáo yú) || um peixe | one fish | un pez
+- 只 (zhī) || animais | animals | animales || 一只羊 (yī zhī yáng) || uma ovelha | one sheep | una oveja
+- 棵 (kē) || plantas | plants | plantas || 一棵树 (yī kē shù) || uma árvore | one tree | un árbol
+? «Duas pessoas» é: | "Two people" is: | «Dos personas» es: :: 两个人 (liǎng gè rén) ;; 二个人 (èr gè rén) ;; 两人个 (liǎng rén gè) :: Antes de classificador usa-se {两} (liǎng), e o classificador fica entre o número e o nome. | Before a classifier use {两} (liǎng), and the classifier stands between number and noun. | Ante clasificador se usa {两} (liǎng), y el clasificador va entre el número y el nombre.
+_ Ponha o classificador próprio de livros: «一___书» («um livro»). | Add the classifier used for books: "一___书" ("one book"). | Pon el clasificador propio de libros: «一___书» («un libro»). :: 本 :: Parece «árvore» com um tracinho embaixo. | It looks like "tree" with a short line at the bottom. | Parece «árbol» con una rayita abajo. :: Livros se contam com {本} (běn). | Books are counted with {本} (běn). | Los libros se cuentan con {本} (běn).
+? Que número é {二十三} (èrshísān)? | What number is {二十三} (èrshísān)? | ¿Qué número es {二十三} (èrshísān)? :: 23 ;; 203 ;; 32 :: Dois dezes e mais três: {二十} (èrshí) e {三} (sān). | Two tens plus three: {二十} (èrshí) and {三} (sān). | Dos dieces más tres: {二十} (èrshí) y {三} (sān).
+& Ligue o classificador ao nome que combina. | Match the classifier with the noun that fits. | Une el clasificador con el nombre que combina. :: 一位 (yī wèi) = 先生 (xiānsheng) ;; 一条 (yī tiáo) = 鱼 (yú) ;; 一只 (yī zhī) = 羊 (yáng) ;; 一棵 (yī kē) = 树 (shù) :: {位} (wèi) mostra respeito por pessoas; {条} (tiáo), {只} (zhī) e {棵} (kē) vão com peixes, ovelhas e árvores. | {位} (wèi) shows respect for people; {条} (tiáo), {只} (zhī) and {棵} (kē) go with fish, sheep and trees. | {位} (wèi) muestra respeto por personas; {条} (tiáo), {只} (zhī) y {棵} (kē) van con peces, ovejas y árboles.
+
+# Pronomes e demonstrativos | Pronouns and demonstratives | Pronombres y demostrativos
+~ 我 · 你 · 他 · 这 · 那
+@ pron
+% JHN.8.12, JHN.1.2, MAT.5.13
+<pt
+Os pronomes são poucos e não mudam de forma. {我} (wǒ) serve para «eu» e para «me»; {他} (tā) serve para «ele» e «o».
+
+## As pessoas
+
+{我} (wǒ) «eu», {你} (nǐ) «tu, você», {他} (tā) «ele», {她} (tā) «ela», {它} (tā) «isso» (coisa ou animal). Os três últimos soam igual e só se distinguem na escrita. {您} (nín) é o «você» de respeito na fala moderna.
+
+## O plural
+
+Junta-se {们} (men): {我们} (wǒmen) «nós», {你们} (nǐmen) «vós, vocês», {他们} (tāmen) «eles». {们} (men) vai com pessoas, não com coisas, e não se usa junto de número: {两个人} (liǎng gè rén), sem {们} (men).
+
+## Este e aquele
+
+{这} (zhè) é «este» e {那} (nà) é «aquele». Vêm antes do classificador, e o classificador antes do nome: {这个人} (zhège rén) «esta pessoa», {那本书} (nà běn shū) «aquele livro». Com {些} (xiē) vira plural: {这些人} (zhèxiē rén) «estas pessoas».
+
+Na Bíblia o classificador pode faltar: {这道} (zhè dào) «esta Palavra», {那光} (nà guāng) «aquela luz».
+
+## Aqui e lá
+
+{这里} (zhèlǐ) é «aqui» e {那里} (nàlǐ) é «ali, lá».
+>
+<en
+The pronouns are few and do not change form. {我} (wǒ) serves for "I" and for "me"; {他} (tā) serves for "he" and "him".
+
+## The persons
+
+{我} (wǒ) "I", {你} (nǐ) "you", {他} (tā) "he", {她} (tā) "she", {它} (tā) "it" (thing or animal). The last three sound the same and differ only in writing. {您} (nín) is the respectful "you" of modern speech.
+
+## The plural
+
+Add {们} (men): {我们} (wǒmen) "we", {你们} (nǐmen) "you" (several), {他们} (tāmen) "they". {们} (men) goes with people, not with things, and is not used together with a number: {两个人} (liǎng gè rén), without {们} (men).
+
+## This and that
+
+{这} (zhè) is "this" and {那} (nà) is "that". They come before the classifier, and the classifier before the noun: {这个人} (zhège rén) "this person", {那本书} (nà běn shū) "that book". With {些} (xiē) it becomes plural: {这些人} (zhèxiē rén) "these people".
+
+In the Bible the classifier may be missing: {这道} (zhè dào) "this Word", {那光} (nà guāng) "that light".
+
+## Here and there
+
+{这里} (zhèlǐ) is "here" and {那里} (nàlǐ) is "there".
+>
+<es
+Los pronombres son pocos y no cambian de forma. {我} (wǒ) sirve para «yo» y para «me»; {他} (tā) sirve para «él» y «lo».
+
+## Las personas
+
+{我} (wǒ) «yo», {你} (nǐ) «tú», {他} (tā) «él», {她} (tā) «ella», {它} (tā) «ello» (cosa o animal). Los tres últimos suenan igual y solo se distinguen en la escritura. {您} (nín) es el «usted» del habla moderna.
+
+## El plural
+
+Se añade {们} (men): {我们} (wǒmen) «nosotros», {你们} (nǐmen) «vosotros, ustedes», {他们} (tāmen) «ellos». {们} (men) va con personas, no con cosas, y no se usa junto a un número: {两个人} (liǎng gè rén), sin {们} (men).
+
+## Este y aquel
+
+{这} (zhè) es «este» y {那} (nà) es «aquel». Van antes del clasificador, y el clasificador antes del nombre: {这个人} (zhège rén) «esta persona», {那本书} (nà běn shū) «aquel libro». Con {些} (xiē) pasa a plural: {这些人} (zhèxiē rén) «estas personas».
+
+En la Biblia el clasificador puede faltar: {这道} (zhè dào) «esta Palabra», {那光} (nà guāng) «aquella luz».
+
+## Aquí y allí
+
+{这里} (zhèlǐ) es «aquí» y {那里} (nàlǐ) es «allí».
+>
+v 我: eu, me (wǒ) | I, me (wǒ) | yo, me (wǒ)
+v 你: tu, você (nǐ) | you (nǐ) | tú (nǐ)
+v 他: ele, o (tā) | he, him (tā) | él, lo (tā)
+v 她: ela, a (tā) | she, her (tā) | ella, la (tā)
+v 我们: nós (wǒmen) | we, us (wǒmen) | nosotros (wǒmen)
+v 你们: vós, vocês (nǐmen) | you (several) (nǐmen) | vosotros, ustedes (nǐmen)
+v 他们: eles (tāmen) | they, them (tāmen) | ellos (tāmen)
+v 自己: si mesmo (zìjǐ) | oneself (zìjǐ) | sí mismo (zìjǐ)
+v 这: este, esta (zhè) | this (zhè) | este, esta (zhè)
+v 那: aquele, aquela (nà) | that (nà) | aquel, aquella (nà)
+v 这里: aqui (zhèlǐ) | here (zhèlǐ) | aquí (zhèlǐ)
+v 光: luz (guāng) | light (guāng) | luz (guāng)
+r O pronome tem a mesma forma como sujeito e como objeto. | A pronoun has the same form as subject and as object. | El pronombre tiene la misma forma como sujeto y como objeto.
+r {这} (zhè) ou {那} (nà) + classificador + nome. | {这} (zhè) or {那} (nà) + classifier + noun. | {这} (zhè) o {那} (nà) + clasificador + nombre.
+r {们} (men) marca o plural de pronomes e de pessoas, sem número junto. | {们} (men) marks the plural of pronouns and of people, with no number beside it. | {们} (men) marca el plural de pronombres y de personas, sin número al lado.
+n Deus e os animais | God and animals | Dios y los animales :: A versão União, em caracteres simplificados, usa {他} (tā) também para Deus. Para animais, esta edição escreve {牠} (tā), que se lê do mesmo jeito. | The Union Version in simplified characters also uses {他} (tā) for God. For animals this edition writes {牠} (tā), read the same way. | La Versión Unión en caracteres simplificados usa {他} (tā) también para Dios. Para los animales, esta edición escribe {牠} (tā), que se lee igual.
+x 这道太初与神同在。 [JHN.1.2] :: Zhè Dào tàichū yǔ Shén tóng zài. :: Esta Palavra, no princípio, estava com Deus. | This Word was with God in the beginning. | Esta Palabra, en el principio, estaba con Dios.
+x 我是世界的光。 [JHN.8.12] :: Wǒ shì shìjiè de guāng. :: Eu sou a luz do mundo. | I am the light of the world. | Yo soy la luz del mundo.
+x 你们是世上的盐。 [MAT.5.13] :: Nǐmen shì shìshàng de yán. :: Vós sois o sal da terra. | You are the salt of the earth. | Vosotros sois la sal de la tierra.
+x 我爱这本书。 :: Wǒ ài zhè běn shū. :: Eu amo este livro. | I love this book. | Amo este libro.
+t Pronomes pessoais | Personal pronouns | Pronombres personales
+h Pessoa | Person | Persona || Singular || Plural
+- 1.ª | 1st | 1.ª || 我 (wǒ) || 我们 (wǒmen)
+- 2.ª | 2nd | 2.ª || 你 (nǐ) || 你们 (nǐmen)
+- 3.ª, masculino ou misto | 3rd, masculine or mixed | 3.ª, masculino o mixto || 他 (tā) || 他们 (tāmen)
+- 3.ª, feminino | 3rd, feminine | 3.ª, femenino || 她 (tā) || 她们 (tāmen)
+? «Este livro» é: | "This book" is: | «Este libro» es: :: 这本书 (zhè běn shū) ;; 书这本 (shū zhè běn) ;; 这书本 (zhè shū běn) :: O demonstrativo vem primeiro, depois o classificador, depois o nome. | The demonstrative comes first, then the classifier, then the noun. | El demostrativo va primero, luego el clasificador, luego el nombre.
+_ Complete Mateus 5.14 com «vós»: «___是世上的光。» | Complete Matthew 5:14 with "you" (several people): "___是世上的光。" | Completa Mateo 5:14 con «vosotros»: «___是世上的光。» :: 你们 ;; 你們 :: Dois caracteres; o segundo marca o plural. | Two characters; the second marks the plural. | Dos caracteres; el segundo marca el plural. :: Jesus fala a várias pessoas, por isso o pronome leva {们} (men). | Jesus is speaking to several people, so the pronoun takes {们} (men). | Jesús habla a varias personas, por eso el pronombre lleva {们} (men).
+? Como se distinguem {他} (tā) e {她} (tā)? | How are {他} (tā) and {她} (tā) told apart? | ¿Cómo se distinguen {他} (tā) y {她} (tā)? :: só na escrita | only in writing | solo en la escritura ;; pelo tom | by the tone | por el tono ;; pela posição na frase | by position in the sentence | por la posición en la frase :: As duas se leem do mesmo jeito. {她} (tā) tem {女} (nǚ) «mulher» à esquerda. | Both are read the same way. {她} (tā) has {女} (nǚ) "woman" on the left. | Las dos se leen igual. {她} (tā) tiene {女} (nǚ) «mujer» a la izquierda.
+& Ligue o pronome ao sentido. | Match the pronoun with its meaning. | Une el pronombre con su sentido. :: 我们 (wǒmen) = nós | we | nosotros ;; 他们 (tāmen) = eles | they | ellos ;; 这里 (zhèlǐ) = aqui | here | aquí ;; 自己 (zìjǐ) = si mesmo | oneself | sí mismo :: {们} (men) aparece nos dois plurais, e {这} (zhè) «este» aparece em «aqui». | {们} (men) appears in the two plurals, and {这} (zhè) "this" appears in "here". | {们} (men) aparece en los dos plurales, y {这} (zhè) «este» aparece en «aquí».
+
+# O verbo {是} (shì) e a frase com adjetivo | The verb {是} (shì) and sentences with adjectives | El verbo {是} (shì) y la frase con adjetivo
+~ 我是好牧人。
+@ sint
+% JHN.10.11, 1JN.4.8, 1CO.13.4
+<pt
+{是} (shì) liga dois nomes: A {是} (shì) B. Não muda com a pessoa nem com o tempo: serve para «sou», «és», «é», «era».
+
+## Nome com nome
+
+{我是好牧人} (wǒ shì hǎo mùrén) «eu sou o bom pastor». Não há artigo: {好牧人} (hǎo mùrén) pode ser «um bom pastor» ou «o bom pastor», e o contexto decide.
+
+## Mais força
+
+{就是} (jiù shì) afirma com firmeza que são a mesma coisa: {道就是神} (dào jiù shì Shén) «a Palavra é Deus».
+
+## Com adjetivo, sem {是} (shì)
+
+Quando se descreve com adjetivo, o normal é não usar {是} (shì). O adjetivo já faz o papel do verbo, com {很} (hěn) antes: {山很高} (shān hěn gāo) «o monte é alto». {很} (hěn) quer dizer «muito», mas aqui, sem força na voz, quase só completa a frase. Na Bíblia aparece também {甚} (shèn) «muito», mais literário.
+
+## Exceção aparente
+
+Em 1 Coríntios 13.4 lemos {爱是恒久忍耐} (ài shì héngjiǔ rěnnài) «o amor é paciente por muito tempo». Ali {是} (shì) põe em destaque o que o amor é. Numa descrição simples e neutra, prefira {很} (hěn).
+>
+<en
+{是} (shì) links two nouns: A {是} (shì) B. It does not change with person or tense: it serves for "am", "are", "is", "was".
+
+## Noun with noun
+
+{我是好牧人} (wǒ shì hǎo mùrén) "I am the good shepherd". There is no article: {好牧人} (hǎo mùrén) can be "a good shepherd" or "the good shepherd", and the context decides.
+
+## More force
+
+{就是} (jiù shì) states firmly that they are the same thing: {道就是神} (dào jiù shì Shén) "the Word is God".
+
+## With an adjective, no {是} (shì)
+
+When you describe with an adjective, the normal thing is not to use {是} (shì). The adjective already does the work of the verb, with {很} (hěn) before it: {山很高} (shān hěn gāo) "the mountain is high". {很} (hěn) means "very", but here, without stress, it hardly does more than complete the sentence. The Bible also has {甚} (shèn) "very", more literary.
+
+## An apparent exception
+
+In 1 Corinthians 13:4 we read {爱是恒久忍耐} (ài shì héngjiǔ rěnnài) "love is long-suffering". There {是} (shì) highlights what love is. In a simple, neutral description, prefer {很} (hěn).
+>
+<es
+{是} (shì) une dos nombres: A {是} (shì) B. No cambia con la persona ni con el tiempo: sirve para «soy», «eres», «es», «era».
+
+## Nombre con nombre
+
+{我是好牧人} (wǒ shì hǎo mùrén) «yo soy el buen pastor». No hay artículo: {好牧人} (hǎo mùrén) puede ser «un buen pastor» o «el buen pastor», y el contexto decide.
+
+## Más fuerza
+
+{就是} (jiù shì) afirma con firmeza que son la misma cosa: {道就是神} (dào jiù shì Shén) «la Palabra es Dios».
+
+## Con adjetivo, sin {是} (shì)
+
+Cuando se describe con un adjetivo, lo normal es no usar {是} (shì). El adjetivo ya hace el papel del verbo, con {很} (hěn) delante: {山很高} (shān hěn gāo) «el monte es alto». {很} (hěn) quiere decir «muy», pero aquí, sin fuerza en la voz, casi solo completa la frase. En la Biblia aparece también {甚} (shèn) «muy», más literario.
+
+## Una excepción aparente
+
+En 1 Corintios 13:4 leemos {爱是恒久忍耐} (ài shì héngjiǔ rěnnài) «el amor es paciente por mucho tiempo». Allí {是} (shì) destaca lo que el amor es. En una descripción simple y neutra, prefiere {很} (hěn).
+>
+v 是: ser (shì) | to be (shì) | ser (shì)
+v 就是: é justamente (jiù shì) | is precisely (jiù shì) | es justamente (jiù shì)
+v 好: bom (hǎo) | good (hǎo) | bueno (hǎo)
+v 牧人: pastor (mùrén) | shepherd (mùrén) | pastor (mùrén)
+v 世界: mundo (shìjiè) | world (shìjiè) | mundo (shìjiè)
+v 很: muito (hěn) | very (hěn) | muy (hěn)
+v 甚: muito (literário) (shèn) | very (literary) (shèn) | muy (literario) (shèn)
+v 高: alto (gāo) | high, tall (gāo) | alto (gāo)
+v 小: pequeno (xiǎo) | small (xiǎo) | pequeño (xiǎo)
+v 粮: pão, alimento (liáng) | bread, food (liáng) | pan, alimento (liáng)
+r Nome + {是} (shì) + nome. | Noun + {是} (shì) + noun. | Nombre + {是} (shì) + nombre.
+r Nome + {很} (hěn) + adjetivo, sem {是} (shì). | Noun + {很} (hěn) + adjective, without {是} (shì). | Nombre + {很} (hěn) + adjetivo, sin {是} (shì).
+r {是} (shì) não muda com pessoa nem tempo. | {是} (shì) does not change with person or tense. | {是} (shì) no cambia con la persona ni con el tiempo.
+n Adjetivo sem {很} (hěn) | Adjective without {很} (hěn) | Adjetivo sin {很} (hěn) :: Sem {很} (hěn), a frase curta soa como comparação: {山高} (shān gāo) sugere «o monte é mais alto (que outra coisa)». | Without {很} (hěn) the short sentence sounds like a comparison: {山高} (shān gāo) suggests "the mountain is higher (than something else)". | Sin {很} (hěn), la frase corta suena a comparación: {山高} (shān gāo) sugiere «el monte es más alto (que otra cosa)».
+x 我是好牧人；好牧人为羊舍命。 [JHN.10.11] :: Wǒ shì hǎo mùrén; hǎo mùrén wèi yáng shě mìng. :: Eu sou o bom pastor; o bom pastor dá a vida pelas ovelhas. | I am the good shepherd; the good shepherd gives his life for the sheep. | Yo soy el buen pastor; el buen pastor da la vida por las ovejas.
+x 神就是爱 [1JN.4.8] :: Shén jiù shì ài :: Deus é amor. | God is love. | Dios es amor.
+x 神看着一切所造的都甚好。 [GEN.1.31] :: Shén kànzhe yīqiè suǒ zào de dōu shèn hǎo. :: Deus viu que tudo o que tinha feito era muito bom. | God saw that all he had made was very good. | Dios vio que todo lo que había hecho era muy bueno.
+x 这本书很好。 :: Zhè běn shū hěn hǎo. :: Este livro é bom. | This book is good. | Este libro es bueno.
+t Dois modos de dizer «é» | Two ways to say "is" | Dos modos de decir «es»
+h O que vem depois | What follows | Lo que sigue || Palavra | Word | Palabra || Exemplo | Example | Ejemplo
+- nome | noun | nombre || 是 (shì) || 我是好牧人 (wǒ shì hǎo mùrén)
+- nome, com ênfase | noun, with emphasis | nombre, con énfasis || 就是 (jiù shì) || 神就是爱 (Shén jiù shì ài)
+- adjetivo | adjective | adjetivo || 很 (hěn) || 山很高 (shān hěn gāo)
+? «Este livro é bom», numa descrição neutra: | "This book is good", in a neutral description: | «Este libro es bueno», en una descripción neutra: :: 这本书很好 (zhè běn shū hěn hǎo) ;; 这本书是好 (zhè běn shū shì hǎo) ;; 是这本书好 (shì zhè běn shū hǎo) :: Com adjetivo usa-se {很} (hěn), não {是} (shì). | With an adjective use {很} (hěn), not {是} (shì). | Con adjetivo se usa {很} (hěn), no {是} (shì).
+_ Complete com «ser»: «神就___爱» («Deus é amor»). | Fill in with "to be": "神就___爱" ("God is love"). | Completa con «ser»: «神就___爱» («Dios es amor»). :: 是 :: O verbo que liga dois nomes. | The verb that links two nouns. | El verbo que une dos nombres. :: {神} (Shén) e {爱} (ài) são ligados por {是} (shì); {就} (jiù) dá firmeza. | {神} (Shén) and {爱} (ài) are linked by {是} (shì); {就} (jiù) adds firmness. | {神} (Shén) y {爱} (ài) van unidos por {是} (shì); {就} (jiù) da firmeza.
+? Que forma tem {是} (shì) em «nós éramos»? | What form does {是} (shì) take in "we were"? | ¿Qué forma tiene {是} (shì) en «nosotros éramos»? :: 是 (shì), sem mudança | 是 (shì), unchanged | 是 (shì), sin cambio ;; 是 (shì) + 们 (men) ;; 很 (hěn) :: O verbo chinês não muda com a pessoa nem com o tempo. | The Chinese verb does not change with person or tense. | El verbo chino no cambia con la persona ni con el tiempo.
+& Ligue o começo ao fim da frase. | Match the beginning with the end of the sentence. | Une el comienzo con el final de la frase. :: 神就是 (Shén jiù shì) = 爱 (ài) ;; 山很 (shān hěn) = 高 (gāo) ;; 五个 (wǔ gè) = 饼 (bǐng) :: Depois de {是} (shì) vem um nome; depois de {很} (hěn), um adjetivo; depois de {个} (gè), a coisa contada. | After {是} (shì) comes a noun; after {很} (hěn), an adjective; after {个} (gè), the thing counted. | Después de {是} (shì) va un nombre; después de {很} (hěn), un adjetivo; después de {个} (gè), la cosa contada.
+
+# A ordem das palavras | Word order | El orden de las palabras
+~ 神爱世人。
+@ sint
+% JHN.3.16, JHN.14.4, JHN.3.2
+<pt
+Como as palavras não mudam de forma, a posição mostra quem faz o quê.
+
+## Sujeito, verbo, objeto
+
+A ordem básica é a mesma do português: {神爱世人} (Shén ài shìrén) «Deus ama as pessoas do mundo». {他爱我} (tā ài wǒ) é «ele me ama» e {我爱他} (wǒ ài tā) é «eu o amo». O pronome objeto fica normalmente depois do verbo, e não antes, como o nosso «me».
+
+## Tempo e lugar antes do verbo
+
+Quando e onde a ação acontece vêm antes do verbo: {我今天在家看书} (wǒ jīntiān zài jiā kàn shū) «hoje eu leio em casa». A palavra de tempo pode ficar antes ou depois do sujeito: {今天我…} (jīntiān wǒ …) ou {我今天…} (wǒ jīntiān …). Em português essas palavras costumam ir para o fim; em chinês, não.
+
+Em João 3.2, Nicodemos {夜里来见耶稣} (yèlǐ lái jiàn Yēsū): «de noite», «vem ver», «Jesus».
+
+## O assunto na frente
+
+O chinês gosta de pôr primeiro o assunto, aquilo de que se fala, e depois o comentário. Em João 14.4, {那条路，你们也知道} (nà tiáo lù, nǐmen yě zhīdào) é, ao pé da letra, «aquele caminho, vós também conheceis». O objeto veio para a frente, e a vírgula mostra a pausa.
+>
+<en
+Since words do not change form, position shows who does what.
+
+## Subject, verb, object
+
+The basic order is the same as in English: {神爱世人} (Shén ài shìrén) "God loves the people of the world". {他爱我} (tā ài wǒ) is "he loves me" and {我爱他} (wǒ ài tā) is "I love him". The pronoun does not change its form; only its place changes.
+
+## Time and place before the verb
+
+When and where the action happens come before the verb: {我今天在家看书} (wǒ jīntiān zài jiā kàn shū) "I read at home today". The time word can stand before or after the subject: {今天我…} (jīntiān wǒ …) or {我今天…} (wǒ jīntiān …). English often leaves these words to the end; Chinese does not.
+
+In John 3:2 Nicodemus {夜里来见耶稣} (yèlǐ lái jiàn Yēsū): "by night", "comes to see", "Jesus".
+
+## The topic in front
+
+Chinese likes to put the topic first, the thing being talked about, and then the comment. In John 14:4, {那条路，你们也知道} (nà tiáo lù, nǐmen yě zhīdào) is, word for word, "that road, you also know". The object has moved to the front, and the comma shows the pause.
+>
+<es
+Como las palabras no cambian de forma, la posición muestra quién hace qué.
+
+## Sujeto, verbo, objeto
+
+El orden básico es el mismo del español: {神爱世人} (Shén ài shìrén) «Dios ama a la gente del mundo». {他爱我} (tā ài wǒ) es «él me ama» y {我爱他} (wǒ ài tā) es «yo lo amo». El pronombre objeto va normalmente después del verbo, y no antes, como nuestro «me».
+
+## Tiempo y lugar antes del verbo
+
+Cuándo y dónde ocurre la acción van antes del verbo: {我今天在家看书} (wǒ jīntiān zài jiā kàn shū) «hoy leo en casa». La palabra de tiempo puede ir antes o después del sujeto: {今天我…} (jīntiān wǒ …) o {我今天…} (wǒ jīntiān …). En español esas palabras van a menudo al final; en chino, no.
+
+En Juan 3:2, Nicodemo {夜里来见耶稣} (yèlǐ lái jiàn Yēsū): «de noche», «viene a ver», «a Jesús».
+
+## El tema delante
+
+Al chino le gusta poner primero el tema, aquello de lo que se habla, y luego el comentario. En Juan 14:4, {那条路，你们也知道} (nà tiáo lù, nǐmen yě zhīdào) es, al pie de la letra, «aquel camino, vosotros también lo conocéis». El objeto pasó al frente, y la coma muestra la pausa.
+>
+v 世人: pessoas do mundo (shìrén) | people of the world (shìrén) | gente del mundo (shìrén)
+v 今天: hoje (jīntiān) | today (jīntiān) | hoy (jīntiān)
+v 今日: hoje (literário) (jīnrì) | today (literary) (jīnrì) | hoy (literario) (jīnrì)
+v 夜里: de noite (yèlǐ) | at night (yèlǐ) | de noche (yèlǐ)
+v 家: casa, família (jiā) | home, family (jiā) | casa, familia (jiā)
+v 看: olhar, ler (kàn) | to look, to read (kàn) | mirar, leer (kàn)
+v 见: ver, encontrar-se com (jiàn) | to see, to meet (jiàn) | ver, encontrarse con (jiàn)
+v 知道: saber, conhecer (zhīdào) | to know (zhīdào) | saber, conocer (zhīdào)
+v 路: caminho (lù) | road, way (lù) | camino (lù)
+v 和: e, com (entre nomes) (hé) | and, with (between nouns) (hé) | y, con (entre nombres) (hé)
+r Sujeito + tempo + lugar + verbo + objeto. | Subject + time + place + verb + object. | Sujeto + tiempo + lugar + verbo + objeto.
+r O pronome objeto fica depois do verbo. | The object pronoun stands after the verb. | El pronombre objeto va después del verbo.
+r O assunto pode vir na frente, seguido de vírgula. | The topic can come first, followed by a comma. | El tema puede ir delante, seguido de coma.
+n A palavra {和} (hé) | The word {和} (hé) | La palabra {和} (hé) :: {和} (hé) liga nomes: {耶稣和门徒} (Yēsū hé méntú) «Jesus e os discípulos». Entre duas frases não se põe {和} (hé); basta a vírgula. | {和} (hé) links nouns: {耶稣和门徒} (Yēsū hé méntú) "Jesus and the disciples". Between two sentences {和} (hé) is not used; a comma is enough. | {和} (hé) une nombres: {耶稣和门徒} (Yēsū hé méntú) «Jesús y los discípulos». Entre dos frases no se pone {和} (hé); basta la coma.
+x 神爱世人 [JHN.3.16] :: Shén ài shìrén :: Deus ama as pessoas do mundo. | God loves the people of the world. | Dios ama a la gente del mundo.
+x 我往哪里去，你们知道；那条路，你们也知道 [JHN.14.4] :: Wǒ wǎng nǎlǐ qù, nǐmen zhīdào; nà tiáo lù, nǐmen yě zhīdào :: Para onde vou, vós sabeis; aquele caminho, vós também conheceis. | Where I am going, you know; that road, you also know. | Adónde voy, vosotros lo sabéis; aquel camino, también lo conocéis.
+x 我认识我的羊，我的羊也认识我 [JHN.10.14] :: Wǒ rènshi wǒ de yáng, wǒ de yáng yě rènshi wǒ :: Eu conheço as minhas ovelhas, e as minhas ovelhas me conhecem. | I know my sheep, and my sheep know me. | Yo conozco a mis ovejas, y mis ovejas me conocen.
+x 他今天在家。 :: Tā jīntiān zài jiā. :: Hoje ele está em casa. | He is at home today. | Hoy él está en casa.
+t A frase em ordem | The sentence in order | La frase en orden
+h Sujeito | Subject | Sujeto || Tempo | Time | Tiempo || Lugar | Place | Lugar || Verbo e objeto | Verb and object | Verbo y objeto
+- 我 (wǒ) || 今天 (jīntiān) || 在家 (zài jiā) || 看书 (kàn shū)
+- eu | I | yo || hoje | today | hoy || em casa | at home | en casa || leio um livro | read a book | leo un libro
+? «Ele me ama» é: | "He loves me" is: | «Él me ama» es: :: 他爱我 (tā ài wǒ) ;; 我爱他 (wǒ ài tā) ;; 他我爱 (tā wǒ ài) :: Quem ama vem antes do verbo; quem é amado vem depois. | The one who loves comes before the verb; the one loved comes after. | Quien ama va antes del verbo; quien es amado, después.
+_ Complete João 3.16 com «pessoas do mundo»: «神爱___» | Complete John 3:16 with "people of the world": "神爱___" | Completa Juan 3:16 con «gente del mundo»: «神爱___» :: 世人 :: Dois caracteres; o último é «pessoa». | Two characters; the last one is "person". | Dos caracteres; el último es «persona». :: O objeto fica depois do verbo {爱} (ài). | The object stands after the verb {爱} (ài). | El objeto va después del verbo {爱} (ài).
+? Onde se põe {今天} (jīntiān) em {我看书} (wǒ kàn shū)? | Where do you put {今天} (jīntiān) in {我看书} (wǒ kàn shū)? | ¿Dónde se pone {今天} (jīntiān) en {我看书} (wǒ kàn shū)? :: antes de 看 (kàn) | before 看 (kàn) | antes de 看 (kàn) ;; depois de 书 (shū) | after 书 (shū) | después de 书 (shū) ;; entre 看 (kàn) e 书 (shū) | between 看 (kàn) and 书 (shū) | entre 看 (kàn) y 书 (shū) :: A palavra de tempo vem antes do verbo: {我今天看书} (wǒ jīntiān kàn shū). | The time word comes before the verb: {我今天看书} (wǒ jīntiān kàn shū). | La palabra de tiempo va antes del verbo: {我今天看书} (wǒ jīntiān kàn shū).
+& Ligue a frase ao sentido. | Match the sentence with its meaning. | Une la frase con su sentido. :: 我爱他 (wǒ ài tā) = eu o amo | I love him | yo lo amo ;; 他爱我 (tā ài wǒ) = ele me ama | he loves me | él me ama ;; 神爱我们 (Shén ài wǒmen) = Deus nos ama | God loves us | Dios nos ama ;; 我们爱神 (wǒmen ài Shén) = nós amamos a Deus | we love God | nosotros amamos a Dios :: Só a posição mostra quem ama e quem é amado. | Only position shows who loves and who is loved. | Solo la posición muestra quién ama y quién es amado.
+
+# Os verbos mais usados | The most common verbs | Los verbos más usados
+~ 有 · 来 · 去 · 说 · 听 · 信
+@ verb
+% JHN.10.27, JHN.10.28, JHN.14.1
+<pt
+O verbo chinês tem uma forma só. {我信} (wǒ xìn), {你信} (nǐ xìn), {他们信} (tāmen xìn): «creio», «crês», «creem». Quem age se vê pelo sujeito, e o tempo, pelo contexto.
+
+## {有} (yǒu): ter e haver
+
+Com uma pessoa antes, é «ter»: {我有书} (wǒ yǒu shū) «tenho um livro». Sem ninguém antes, ou com um lugar, é «haver»: {有光} (yǒu guāng) «há luz».
+
+## Vir e ir
+
+{来} (lái) é «vir» para perto de quem fala; {去} (qù) é «ir» para longe.
+
+## Tentar e conseguir
+
+{看} (kàn) é «olhar» e {听} (tīng) é «escutar». Com {见} (jiàn) no fim, o ato dá resultado: {看见} (kànjiàn) «ver», {听见} (tīngjiàn) «ouvir». Pode-se olhar sem ver.
+
+## {给} (gěi): dar a alguém
+
+Quem recebe vem logo depois do verbo, e a coisa vem em seguida: {我给你水} (wǒ gěi nǐ shuǐ) «eu te dou água».
+
+## Verbo e objeto juntos
+
+Alguns verbos pedem um objeto mesmo quando não se diz qual. «Comer», sem dizer o quê, é {吃饭} (chī fàn), ao pé da letra «comer arroz».
+>
+<en
+A Chinese verb has a single form. {我信} (wǒ xìn), {你信} (nǐ xìn), {他们信} (tāmen xìn): "I believe", "you believe", "they believe". The subject shows who acts, and the context shows the time.
+
+## {有} (yǒu): to have and there is
+
+With a person before it, it is "to have": {我有书} (wǒ yǒu shū) "I have a book". With no one before it, or with a place, it is "there is": {有光} (yǒu guāng) "there is light".
+
+## Come and go
+
+{来} (lái) is "to come" toward the speaker; {去} (qù) is "to go" away.
+
+## Trying and succeeding
+
+{看} (kàn) is "to look" and {听} (tīng) is "to listen". With {见} (jiàn) at the end, the act gets a result: {看见} (kànjiàn) "to see", {听见} (tīngjiàn) "to hear". One can look without seeing.
+
+## {给} (gěi): to give to someone
+
+The receiver comes right after the verb, and the thing follows: {我给你水} (wǒ gěi nǐ shuǐ) "I give you water".
+
+## Verb and object together
+
+Some verbs want an object even when you do not say which. "To eat", without saying what, is {吃饭} (chī fàn), literally "to eat rice".
+>
+<es
+El verbo chino tiene una sola forma. {我信} (wǒ xìn), {你信} (nǐ xìn), {他们信} (tāmen xìn): «creo», «crees», «creen». Quién actúa se ve por el sujeto, y el tiempo, por el contexto.
+
+## {有} (yǒu): tener y haber
+
+Con una persona delante, es «tener»: {我有书} (wǒ yǒu shū) «tengo un libro». Sin nadie delante, o con un lugar, es «haber»: {有光} (yǒu guāng) «hay luz».
+
+## Venir e ir
+
+{来} (lái) es «venir» hacia quien habla; {去} (qù) es «ir» lejos.
+
+## Intentar y lograr
+
+{看} (kàn) es «mirar» y {听} (tīng) es «escuchar». Con {见} (jiàn) al final, el acto da resultado: {看见} (kànjiàn) «ver», {听见} (tīngjiàn) «oír». Se puede mirar sin ver.
+
+## {给} (gěi): dar a alguien
+
+Quien recibe va justo después del verbo, y luego va la cosa: {我给你水} (wǒ gěi nǐ shuǐ) «te doy agua».
+
+## Verbo y objeto juntos
+
+Algunos verbos piden un objeto aunque no se diga cuál. «Comer», sin decir qué, es {吃饭} (chī fàn), al pie de la letra «comer arroz».
+>
+v 有: ter, haver (yǒu) | to have, there is (yǒu) | tener, haber (yǒu)
+v 来: vir (lái) | to come (lái) | venir (lái)
+v 去: ir (qù) | to go (qù) | ir (qù)
+v 说: dizer (shuō) | to say (shuō) | decir (shuō)
+v 听: escutar (tīng) | to listen (tīng) | escuchar (tīng)
+v 听见: ouvir (tīngjiàn) | to hear (tīngjiàn) | oír (tīngjiàn)
+v 看见: ver (kànjiàn) | to see (kànjiàn) | ver (kànjiàn)
+v 信: crer (xìn) | to believe (xìn) | creer (xìn)
+v 喝: beber (hē) | to drink (hē) | beber (hē)
+v 给: dar (gěi) | to give (gěi) | dar (gěi)
+v 声音: voz, som (shēngyīn) | voice, sound (shēngyīn) | voz, sonido (shēngyīn)
+v 永生: vida eterna (yǒngshēng) | eternal life (yǒngshēng) | vida eterna (yǒngshēng)
+r O verbo tem a mesma forma para todas as pessoas. | The verb has the same form for all persons. | El verbo tiene la misma forma para todas las personas.
+r {看见} (kànjiàn), {听见} (tīngjiàn): {见} (jiàn) indica que se conseguiu perceber. | {看见} (kànjiàn), {听见} (tīngjiàn): {见} (jiàn) shows that the perception succeeded. | {看见} (kànjiàn), {听见} (tīngjiàn): {见} (jiàn) indica que se logró percibir.
+r {给} (gěi) + pessoa + coisa. | {给} (gěi) + person + thing. | {给} (gěi) + persona + cosa.
+n {听} (tīng) também é obedecer | {听} (tīng) can also mean obey | {听} (tīng) también es obedecer :: Em {听你的话} (tīng nǐ de huà), «escutar as tuas palavras», {听} (tīng) pode querer dizer «obedecer», como o nosso «dar ouvidos». | In {听你的话} (tīng nǐ de huà), "listen to your words", {听} (tīng) can mean "obey", as in "listen to your father". | En {听你的话} (tīng nǐ de huà), «escuchar tus palabras», {听} (tīng) puede querer decir «obedecer», como en «hazme caso».
+x 我的羊听我的声音，我也认识他们，他们也跟着我。 [JHN.10.27] :: Wǒ de yáng tīng wǒ de shēngyīn, wǒ yě rènshi tāmen, tāmen yě gēnzhe wǒ. :: As minhas ovelhas ouvem a minha voz; eu as conheço, e elas me seguem. | My sheep listen to my voice; I know them, and they follow me. | Mis ovejas escuchan mi voz; yo las conozco, y ellas me siguen.
+x 你们信神，也当信我。 [JHN.14.1] :: Nǐmen xìn Shén, yě dāng xìn wǒ. :: Credes em Deus; crede também em mim. | You believe in God; believe also in me. | Creéis en Dios; creed también en mí.
+x 神说：“要有光”，就有了光。 [GEN.1.3] :: Shén shuō: "Yào yǒu guāng", jiù yǒu le guāng. :: Deus disse: «Haja luz», e houve luz. | God said, "Let there be light", and there was light. | Dios dijo: «Haya luz», y hubo luz.
+x 请你给我水喝。 [JHN.4.7] :: Qǐng nǐ gěi wǒ shuǐ hē. :: Por favor, dá-me água para beber. | Please give me water to drink. | Por favor, dame agua para beber.
+t Olhar e ver | Looking and seeing | Mirar y ver
+h Ato | Act | Acto || Sentido | Meaning | Sentido || Resultado | Result | Resultado || Sentido | Meaning | Sentido
+- 看 (kàn) || olhar | to look | mirar || 看见 (kànjiàn) || ver | to see | ver
+- 听 (tīng) || escutar | to listen | escuchar || 听见 (tīngjiàn) || ouvir | to hear | oír
+? «Eu te dou água» é: | "I give you water" is: | «Te doy agua» es: :: 我给你水 (wǒ gěi nǐ shuǐ) ;; 我你给水 (wǒ nǐ gěi shuǐ) ;; 你给我水 (nǐ gěi wǒ shuǐ) :: Quem dá vem antes de {给} (gěi); quem recebe vem logo depois. | The giver comes before {给} (gěi); the receiver comes right after. | Quien da va antes de {给} (gěi); quien recibe, justo después.
+_ Complete João 14.1 com «crer»: «你们___神» («vós credes em Deus»). | Complete John 14:1 with "to believe": "你们___神" ("you believe in God"). | Completa Juan 14:1 con «creer»: «你们___神» («vosotros creéis en Dios»). :: 信 :: Um caractere: «pessoa» à esquerda, «fala» à direita. | One character: "person" on the left, "speech" on the right. | Un carácter: «persona» a la izquierda, «habla» a la derecha. :: {信} (xìn) vem direto antes do objeto, sem preposição. | {信} (xìn) comes right before the object, with no preposition. | {信} (xìn) va directamente antes del objeto, sin preposición.
+? Em {有光} (yǒu guāng), {有} (yǒu) quer dizer: | In {有光} (yǒu guāng), {有} (yǒu) means: | En {有光} (yǒu guāng), {有} (yǒu) quiere decir: :: haver | there is | haber ;; ser | to be (something) | ser ;; ver | to see | ver :: Não há dono da luz antes do verbo; por isso é «haver», não «ter». | No owner of the light stands before the verb, so it is "there is", not "to have". | No hay dueño de la luz antes del verbo; por eso es «haber», no «tener».
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: 来 (lái) = vir | to come | venir ;; 去 (qù) = ir | to go | ir ;; 说 (shuō) = dizer | to say | decir ;; 喝 (hē) = beber | to drink | beber :: {喝} (hē) tem {口} (kǒu) «boca» à esquerda, uma pista do sentido. | {喝} (hē) has {口} (kǒu) "mouth" on the left, a clue to the meaning. | {喝} (hē) tiene {口} (kǒu) «boca» a la izquierda, una pista del sentido.
+
+# Negar: {不} (bù) e {没} (méi) | Saying no: {不} (bù) and {没} (méi) | Negar: {不} (bù) y {没} (méi)
+~ 我不怕。他没有来。
+@ verb
+% JHN.1.5, JHN.2.3, PSA.23.1
+<pt
+O chinês tem duas negações principais, e as duas vêm antes do verbo.
+
+## {不} (bù)
+
+{不} (bù) nega o que é geral, o presente, o futuro ou a vontade: {我不怕} (wǒ bù pà) «não temo», {他不来} (tā bù lái) «ele não vem» ou «não quer vir». Nega também {是} (shì) e os adjetivos: {他不是我的朋友} (tā bù shì wǒ de péngyou) «ele não é meu amigo», {不好} (bù hǎo) «não é bom».
+
+## {没} (méi) e {没有} (méiyǒu)
+
+{没} (méi) é a negação de {有} (yǒu) «ter, haver»: {我没有书} (wǒ méiyǒu shū) «não tenho livro». Não se diz {不} (bù) com {有} (yǒu).
+
+Antes de outro verbo, {没} (méi) ou {没有} (méiyǒu) diz que algo não aconteceu: {他没有来} (tā méiyǒu lái) «ele não veio».
+
+## A mesma frase, dois sentidos
+
+{他不吃} (tā bù chī) é «ele não come» ou «não quer comer». {他没吃} (tā méi chī) é «ele não comeu».
+
+## Proibir
+
+{不要} (bùyào) é «não faças»: {不要怕} (bùyào pà) «não temas». {不可} (bùkě) é mais solene, comum nos mandamentos: {不可杀人} (bùkě shā rén) «não matarás».
+
+## Ainda não
+
+{还没有} (hái méiyǒu) é «ainda não»: {时候还没有到} (shíhou hái méiyǒu dào) «a hora ainda não chegou».
+>
+<en
+Chinese has two main negatives, and both come before the verb.
+
+## {不} (bù)
+
+{不} (bù) denies what is general, the present, the future or the will: {我不怕} (wǒ bù pà) "I do not fear", {他不来} (tā bù lái) "he is not coming" or "he will not come". It also denies {是} (shì) and adjectives: {他不是我的朋友} (tā bù shì wǒ de péngyou) "he is not my friend", {不好} (bù hǎo) "not good".
+
+## {没} (méi) and {没有} (méiyǒu)
+
+{没} (méi) is the negative of {有} (yǒu) "to have, there is": {我没有书} (wǒ méiyǒu shū) "I have no book". You do not say {不} (bù) with {有} (yǒu).
+
+Before another verb, {没} (méi) or {没有} (méiyǒu) denies that something happened: {他没有来} (tā méiyǒu lái) "he did not come".
+
+## The same sentence, two meanings
+
+{他不吃} (tā bù chī) is "he does not eat" or "he does not want to eat". {他没吃} (tā méi chī) is "he did not eat".
+
+## Forbidding
+
+{不要} (bùyào) is "do not": {不要怕} (bùyào pà) "do not fear". {不可} (bùkě) is more solemn, common in the commandments: {不可杀人} (bùkě shā rén) "you shall not kill".
+
+## Not yet
+
+{还没有} (hái méiyǒu) is "not yet": {时候还没有到} (shíhou hái méiyǒu dào) "the hour has not yet come".
+>
+<es
+El chino tiene dos negaciones principales, y las dos van antes del verbo.
+
+## {不} (bù)
+
+{不} (bù) niega lo general, el presente, el futuro o la voluntad: {我不怕} (wǒ bù pà) «no temo», {他不来} (tā bù lái) «él no viene» o «no quiere venir». Niega también {是} (shì) y los adjetivos: {他不是我的朋友} (tā bù shì wǒ de péngyou) «él no es mi amigo», {不好} (bù hǎo) «no es bueno».
+
+## {没} (méi) y {没有} (méiyǒu)
+
+{没} (méi) es la negación de {有} (yǒu) «tener, haber»: {我没有书} (wǒ méiyǒu shū) «no tengo libro». No se dice {不} (bù) con {有} (yǒu).
+
+Ante otro verbo, {没} (méi) o {没有} (méiyǒu) dice que algo no ocurrió: {他没有来} (tā méiyǒu lái) «él no vino».
+
+## La misma frase, dos sentidos
+
+{他不吃} (tā bù chī) es «él no come» o «no quiere comer». {他没吃} (tā méi chī) es «él no comió».
+
+## Prohibir
+
+{不要} (bùyào) es «no hagas»: {不要怕} (bùyào pà) «no temas». {不可} (bùkě) es más solemne, común en los mandamientos: {不可杀人} (bùkě shā rén) «no matarás».
+
+## Todavía no
+
+{还没有} (hái méiyǒu) es «todavía no»: {时候还没有到} (shíhou hái méiyǒu dào) «la hora todavía no ha llegado».
+>
+v 不: não (bù) | not (bù) | no (bù)
+v 没: não (passado; com {有} (yǒu)) (méi) | not (past; with {有} (yǒu)) (méi) | no (pasado; con {有} (yǒu)) (méi)
+v 没有: não ter, não haver (méiyǒu) | not to have, there is not (méiyǒu) | no tener, no haber (méiyǒu)
+v 不要: não (ordem) (bùyào) | do not (bùyào) | no (orden) (bùyào)
+v 不可: não se deve (bùkě) | must not (bùkě) | no se debe (bùkě)
+v 还: ainda (hái) | still, yet (hái) | todavía (hái)
+v 黑暗: trevas (hēi'àn) | darkness (hēi'àn) | tinieblas (hēi'àn)
+v 却: porém, contudo (què) | yet, however (què) | pero, sin embargo (què)
+v 接受: aceitar, receber (jiēshòu) | to accept (jiēshòu) | aceptar, recibir (jiēshòu)
+v 时候: hora, momento (shíhou) | time, moment (shíhou) | hora, momento (shíhou)
+v 到: chegar (dào) | to arrive (dào) | llegar (dào)
+v 朋友: amigo (péngyou) | friend (péngyou) | amigo (péngyou)
+r {不} (bù) + verbo ou adjetivo: presente, futuro, vontade, costume. | {不} (bù) + verb or adjective: present, future, will, habit. | {不} (bù) + verbo o adjetivo: presente, futuro, voluntad, costumbre.
+r {没} (méi) ou {没有} (méiyǒu) + verbo: não aconteceu. | {没} (méi) or {没有} (méiyǒu) + verb: it did not happen. | {没} (méi) o {没有} (méiyǒu) + verbo: no ocurrió.
+r {有} (yǒu) se nega com {没} (méi). | {有} (yǒu) is negated with {没} (méi). | {有} (yǒu) se niega con {没} (méi).
+n O tom de {不} (bù) | The tone of {不} (bù) | El tono de {不} (bù) :: Em {不是} (bù shì) e {不要} (bùyào) o segundo caractere tem o quarto tom, e por isso {不} (bù) soa bú. Em {不可} (bùkě) e {不怕} (bù pà) veja o tom seguinte: {可} (kě) tem o terceiro, {怕} (pà) o quarto. | In {不是} (bù shì) and {不要} (bùyào) the second character has the fourth tone, so {不} (bù) sounds like bú. In {不可} (bùkě) and {不怕} (bù pà) look at the next tone: {可} (kě) has the third, {怕} (pà) the fourth. | En {不是} (bù shì) y {不要} (bùyào) el segundo carácter tiene el cuarto tono, y por eso {不} (bù) suena bú. En {不可} (bùkě) y {不怕} (bù pà) mira el tono siguiente: {可} (kě) tiene el tercero, {怕} (pà) el cuarto.
+x 黑暗却不接受光。 [JHN.1.5] :: Hēi'àn què bù jiēshòu guāng. :: As trevas, porém, não aceitam a luz. | Yet the darkness does not accept the light. | Pero las tinieblas no aceptan la luz.
+x 他们没有酒了。 [JHN.2.3] :: Tāmen méiyǒu jiǔ le. :: Eles não têm mais vinho. | They have no more wine. | Ya no tienen vino.
+x 我的时候还没有到。 [JHN.2.4] :: Wǒ de shíhou hái méiyǒu dào. :: A minha hora ainda não chegou. | My hour has not yet come. | Mi hora todavía no ha llegado.
+x 马利亚，不要怕！ [LUK.1.30] :: Mǎlìyà, bùyào pà! :: Maria, não temas! | Mary, do not be afraid! | ¡María, no temas!
+t {不} (bù) ou {没} (méi) | {不} (bù) or {没} (méi) | {不} (bù) o {没} (méi)
+h Frase | Sentence | Frase || Pinyin || Sentido | Meaning | Sentido
+- 他不来。 || Tā bù lái. || ele não vem | he is not coming | él no viene
+- 他没有来。 || Tā méiyǒu lái. || ele não veio | he did not come | él no vino
+- 他没有书。 || Tā méiyǒu shū. || ele não tem livro | he has no book | él no tiene libro
+- 他不是门徒。 || Tā bù shì méntú. || ele não é discípulo | he is not a disciple | él no es discípulo
+? «Ele não veio» (o fato não aconteceu) é: | "He did not come" (it did not happen) is: | «Él no vino» (el hecho no ocurrió) es: :: 他没有来 (tā méiyǒu lái) ;; 他不来 (tā bù lái) ;; 他不要来 (tā bùyào lái) :: {没有} (méiyǒu) antes do verbo nega um fato passado. {不} (bù) fala do presente, do futuro ou da vontade. | {没有} (méiyǒu) before the verb denies a past fact. {不} (bù) speaks of the present, the future or the will. | {没有} (méiyǒu) ante el verbo niega un hecho pasado. {不} (bù) habla del presente, del futuro o de la voluntad.
+_ Complete João 1.5: «黑暗却___接受光» («as trevas não aceitam a luz»). | Complete John 1:5: "黑暗却___接受光" ("the darkness does not accept the light"). | Completa Juan 1:5: «黑暗却___接受光» («las tinieblas no aceptan la luz»). :: 不 :: A frase está no presente; um caractere. | The sentence is in the present; one character. | La frase está en presente; un carácter. :: {不} (bù) nega o presente ou a vontade: elas não aceitam. | {不} (bù) denies the present or the will: it does not accept. | {不} (bù) niega el presente o la voluntad: no la aceptan.
+? Qual é a negação de {我有书} (wǒ yǒu shū)? | What is the negative of {我有书} (wǒ yǒu shū)? | ¿Cuál es la negación de {我有书} (wǒ yǒu shū)? :: 我没有书 (wǒ méiyǒu shū) ;; 我不有书 (wǒ bù yǒu shū) ;; 我不是书 (wǒ bù shì shū) :: O verbo {有} (yǒu) só aceita {没} (méi). | The verb {有} (yǒu) takes only {没} (méi). | El verbo {有} (yǒu) solo acepta {没} (méi).
+& Ligue a negação ao sentido. | Match the negative with its meaning. | Une la negación con su sentido. :: 不是 (bù shì) = não é | is not | no es ;; 没有 (méiyǒu) = não ter | not to have | no tener ;; 不要 (bùyào) = não faças | do not | no hagas ;; 还没有 (hái méiyǒu) = ainda não | not yet | todavía no :: {没} (méi) vai com {有} (yǒu), e {还} (hái) acrescenta «ainda». | {没} (méi) goes with {有} (yǒu), and {还} (hái) adds "yet". | {没} (méi) va con {有} (yǒu), y {还} (hái) añade «todavía».

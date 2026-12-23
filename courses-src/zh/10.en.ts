@@ -2,121 +2,68 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  section: T('Verb'),
-  title: T('Negation: {不} and {没}'),
-  subtitle: T('Two words for "not", and the choice between them shows what is being negated'),
-  body: C(`
-## Chinese negates outside the verb
+  title: T('Saying no: {不} (bù) and {没} (méi)'),
+  subtitle: T('我不怕。他没有来。'),
+  section: T('The verb'),
+  bibleRef: ['JHN.1.5', 'JHN.2.3', 'PSA.23.1'],
+  body: C(`Chinese has two main negatives, and both come before the verb.
 
-Portuguese puts "not" before the verb: "I **did not** eat". Chinese puts a character **before** the verb: {wǒ méi chī} is "I did not eat", and {wǒ bù chī} is "I do not eat" — the negation of habit, not of the past.
+## {不} (bù)
 
-The position is the same in both: before the verb, glued to it. {bù} and {méi} are particles, not words with meaning of their own. {wǒ bù} alone means nothing; {bù} alone means nothing either.
+{不} (bù) denies what is general, the present, the future or the will: {我不怕} (wǒ bù pà) "I do not fear", {他不来} (tā bù lái) "he is not coming" or "he will not come". It also denies {是} (shì) and adjectives: {他不是我的朋友} (tā bù shì wǒ de péngyou) "he is not my friend", {不好} (bù hǎo) "not good".
 
-## Two words, one difference
+## {没} (méi) and {没有} (méiyǒu)
 
-The difference is time, and nothing else.
+{没} (méi) is the negative of {有} (yǒu) "to have, there is": {我没有书} (wǒ méiyǒu shū) "I have no book". You do not say {不} (bù) with {有} (yǒu).
 
-- **{bù}** negates present and future. {wǒ bù chī} — "I do not eat". {tā bù shì péngyou} — "he is not my friend".
-- **{méi}** negates past and existence. {wǒ méi qù} — "I did not go". {zhèlǐ méi rén} — "there is nobody here".
+Before another verb, {没} (méi) or {没有} (méiyǒu) denies that something happened: {他没有来} (tā méiyǒu lái) "he did not come".
 
-Using {bù} for a past event is not wrong in a way the listener catches at once — it sounds like someone still learning. The reverse also misfires: {wǒ méi chī} meaning "I am not eating" is acceptable, but "I am not a son" has no shape at all.
+## The same sentence, two meanings
 
-## The rule that avoids the mistake
+{他不吃} (tā bù chī) is "he does not eat" or "he does not want to eat". {他没吃} (tā méi chī) is "he did not eat".
 
-**Verb or noun: {bù}. Adjective, almost always: {bù}. Verb or noun in the past: {méi}.**
+## Forbidding
 
-In Portuguese the "not" is the same word; in Chinese it changes according to what follows. So {tā bù hǎo} ("he is not good") and {tā méi lái} ("he did not come") are not one construction with words swapped.
+{不要} (bùyào) is "do not": {不要怕} (bùyào pà) "do not fear". {不可} (bùkě) is more solemn, common in the commandments: {不可杀人} (bùkě shā rén) "you shall not kill".
 
-## What this changes when reading
+## Not yet
 
-Negation is where the translator slips, because Greek is negative constantly — and the {和合本} uses {bù} and {méi} with a consistency that shows when it is translating and when it is adapting. In 1 John 1:9, {rúguǒ wǒmen zì chēng wǒmen méi zuò zuì} — "if we confess that we have not sinned". The construction {méi zuò} is {méi} on a verb, and {zuò} is "to commit": {méi} standing where the Greek has the aorist.
-
-The opposite error is the common one in biblical reading: treating {bù} as if it negated the past, and concluding the event happened. In Chinese present and past are different words, and negation follows the tense of the verb, not the mood of the context.`),
+{还没有} (hái méiyǒu) is "not yet": {时候还没有到} (shíhou hái méiyǒu dào) "the hour has not yet come".`),
   vocab: [
-    V('bù', '不', 'not (before a verb or adjective; present and future)'),
-    V('méi', '没', 'not (before a verb or noun; past and existence)'),
-    V('shì', '是', 'to be (shì)'),
-    V('yǒu', '有', 'to have, there is (yǒu)'),
-    V('qù', '去', 'to go (qù)'),
-    V('lái', '来', 'to come (lái)'),
-    V('hǎo', '好', 'good (hǎo)'),
-    V('rén', '人', 'person (rén)'),
+    V('不', '不', 'not (bù)'),
+    V('没', '没', 'not (past; with {有} (yǒu)) (méi)'),
+    V('没有', '没有', 'not to have, there is not (méiyǒu)'),
+    V('不要', '不要', 'do not (bùyào)'),
+    V('不可', '不可', 'must not (bùkě)'),
+    V('还', '还', 'still, yet (hái)'),
+    V('黑暗', '黑暗', 'darkness (hēi\'àn)'),
+    V('却', '却', 'yet, however (què)'),
+    V('接受', '接受', 'to accept (jiēshòu)'),
+    V('时候', '时候', 'time, moment (shíhou)'),
+    V('到', '到', 'to arrive (dào)'),
+    V('朋友', '朋友', 'friend (péngyou)'),
   ],
   rules: [
-    { n: '1', text: T('Negation comes before the verb: {wǒ bù chī}, never "wǒ chī bù".') },
-    { n: '2', text: T('{bù} negates present and future; {méi} negates past and existence.') },
-    { n: '3', text: T('A verb or noun in the past takes {méi}: {wǒ méi qù}.') },
-    { n: '4', text: T('{bù} before an adjective is the rule: {tā bù hǎo}.') },
-    { n: '5', text: T('{bù} and {méi} never stand alone: they are particles.') },
+    { n: '1', text: T('{不} (bù) + verb or adjective: present, future, will, habit.') },
+    { n: '2', text: T('{没} (méi) or {没有} (méiyǒu) + verb: it did not happen.') },
+    { n: '3', text: T('{有} (yǒu) is negated with {没} (méi).') },
   ],
   notes: [
-    {
-      label: T('Chinese "to be" has no negative of its own'),
-      text: T(
-        '{shì} negates with {bù} and keeps its place: {tā bù shì}, never {shì bù}. The position of {bù} is always before the verb.',
-      ),
-    },
-    {
-      label: T('The mistake everyone makes once'),
-      text: T(
-        '{wǒ méi} is "I do not have" — {méi} negating {yǒu}, the verb. {wǒ bù yǒu} means the same but sounds rare: {yǒu} there is not the verb, it is the noun "possession".',
-      ),
-    },
+    { label: T('The tone of {不} (bù)'), text: T('In {不是} (bù shì) and {不要} (bùyào) the second character has the fourth tone, so {不} (bù) sounds like bú. In {不可} (bùkě) and {不怕} (bù pà) look at the next tone: {可} (kě) has the third, {怕} (pà) the fourth.') },
   ],
   examples: [
-    { text: '我不吃', gloss: T('wǒ bù chī — I do not eat (present)') },
-    { text: '我沒去', gloss: T('wǒ méi qù — I did not go (past)') },
-    { text: '這裡沒人', gloss: T('zhèlǐ méi rén — there is nobody here') },
-    { text: '他不是我朋友', gloss: T('tā bù shì péngyou — he is not my friend') },
+    { text: '黑暗却不接受光。', translit: 'Hēi\'àn què bù jiēshòu guāng.', gloss: T('Yet the darkness does not accept the light.') },
+    { text: '他们没有酒了。', translit: 'Tāmen méiyǒu jiǔ le.', gloss: T('They have no more wine.') },
+    { text: '我的时候还没有到。', translit: 'Wǒ de shíhou hái méiyǒu dào.', gloss: T('My hour has not yet come.') },
+    { text: '马利亚，不要怕！', translit: 'Mǎlìyà, bùyào pà!', gloss: T('Mary, do not be afraid!') },
   ],
   tables: [
-    {
-      caption: T('The same negation in four tenses'),
-      head: [T('Phrase'), T('Particle'), T('Tense negated'), T('English')],
-      rows: [
-        [T('{wǒ} {bù} {chī}'), T('{bù}'), T('present'), T('I do not eat')],
-        [T('{wǒ} {méi} {qù}'), T('{méi}'), T('past'), T('I did not go')],
-        [T('{wǒ} {bù} {qù}'), T('{bù}'), T('future'), T('I will not go')],
-        [T('{zhèlǐ} {méi} {rén}'), T('{méi}'), T('existence'), T('there is nobody here')],
-      ],
-    },
-    {
-      caption: T('The same verb with both particles'),
-      head: [T('Phrase'), T('Meaning'), T('Tense')],
-      rows: [
-        [T('{wǒ} {bù} {chī}'), T('I do not eat, I am not going to eat'), T('present/future')],
-        [T('{wǒ} {méi} {chī}'), T('I did not eat'), T('past')],
-      ],
-    },
+    { caption: T('{不} (bù) or {没} (méi)'), head: [T('Sentence'), 'Pinyin', T('Meaning')], rows: [['他不来。', 'Tā bù lái.', T('he is not coming')], ['他没有来。', 'Tā méiyǒu lái.', T('he did not come')], ['他没有书。', 'Tā méiyǒu shū.', T('he has no book')], ['他不是门徒。', 'Tā bù shì méntú.', T('he is not a disciple')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {我沒去}, which particle negates the past?'),
-    options: [T('{不}'), T('{沒}'), T('{是}'), T('{去}')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('"He did not come" (it did not happen) is:'), options: [T('他不来 (tā bù lái)'), T('他没有来 (tā méiyǒu lái)'), T('他不要来 (tā bùyào lái)')], answer: 1, explanation: T('{没有} (méiyǒu) before the verb denies a past fact. {不} (bù) speaks of the present, the future or the will.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "he is not my friend" with the particle: 他____我朋友'),
-      answer: '不',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the particle to what it negates'),
-      pairs: [
-        { a: T('{不}'), b: T('present and future') },
-        { a: T('{沒}'), b: T('past and existence') },
-        { a: T('{是}'), b: T('the verb "to be"; does not negate') },
-        { a: T('{有}'), b: T('the verb "to have"; falls under {沒}') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('To say "there is nobody here", which form?'),
-      options: [T('{這裡不人}'), T('{這裡沒人}'), T('{這裡人沒}'), T('{沒這裡人}')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Complete John 1:5: "黑暗却___接受光" ("the darkness does not accept the light").'), answer: '不', hint: T('The sentence is in the present; one character.'), explanation: T('{不} (bù) denies the present or the will: it does not accept.') },
+    { kind: 'choose', prompt: T('What is the negative of {我有书} (wǒ yǒu shū)?'), options: [T('我不有书 (wǒ bù yǒu shū)'), T('我没有书 (wǒ méiyǒu shū)'), T('我不是书 (wǒ bù shì shū)')], answer: 1, explanation: T('The verb {有} (yǒu) takes only {没} (méi).') },
+    { kind: 'match', prompt: T('Match the negative with its meaning.'), pairs: [{ a: '不是 (bù shì)', b: T('is not') }, { a: '没有 (méiyǒu)', b: T('not to have') }, { a: '不要 (bùyào)', b: T('do not') }, { a: '还没有 (hái méiyǒu)', b: T('not yet') }], answer: [0, 1, 2, 3], explanation: T('{没} (méi) goes with {有} (yǒu), and {还} (hái) adds "yet".') },
   ],
 };

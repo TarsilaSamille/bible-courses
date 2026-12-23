@@ -2,168 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 27,
-  title: T('Relative and demonstratives'),
-  subtitle: T('ὅς, οὗτος, ἐκεῖνος: pointing back and near'),
-  section: T('Syntax'),
-  body: C(`## The relative serves two masters
+  title: T('"Who, this, that"'),
+  subtitle: T('ὅς, οὗτος, ἐκεῖνος'),
+  section: T('The sentence'),
+  bibleRef: ['JHN.1.2', 'JHN.1.9', 'JHN.2.22', 'MRK.4.35', 'JHN.15.20'],
+  body: C(`The relative ties a clause to a noun. The demonstratives point.
 
-The relative pronoun ({ὅς} "who/which", {ἥ}, {ὅ}) agrees with its antecedent in gender and number, but takes its case from its OWN clause. {μακάριοί εἰσιν οἳ πενθοῦσιν} "blessed are those who mourn" (Matt 5:4): {οἳ} is masculine plural like the implied antecedent ("those"), but nominative as subject of {πενθοῦσιν}. While in {ὃ ἐὰν αἰτήσητε} "whatever you ask" (John 14:13), {ὃ} is neuter (antecedent: "things") and accusative (object of {αἰτήσητε}).
+## The relative {ὅς}, {ἥ}, {ὅ}
 
-This double loyalty resolves long sentences: find the antecedent (gender/number) and the subordinate function (case). The relative's genitive marks possession — {οὗ} "whose": {οὗ τὸ ὑπόδημα} "whose sandal [I am unworthy to untie]" (Mark 1:7). And dative with preposition anchors theological places: {ἐν ᾧ} "in whom" (Paul's incorporation formula).
+It takes the gender and number of the noun it refers to, but its case depends on its role in its own clause. In {τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς} "the word that Jesus spoke", {λόγῳ} is dative and {ὅν} is accusative, because it is the object of {εἶπεν}.
 
-## Demonstratives: near and far
+## Do not confuse
 
-{οὗτος} "this" points near; {ἐκεῖνος} "that" points far — in space, time or discourse. {οὗτός ἐστιν ὁ υἱός μου} "this is my Son" (Matt 3:17, the Father points at Jesus present); {ἐν ἐκείνῃ τῇ ἡμέρᾳ} "on that day" (the eschatological Day, distant and dreaded).
+The relative has a rough breathing and an accent: {ἥ} "who, which", but {ἡ} "the"; {ὅ} "which, what", but {ὁ} "the".
 
-Both decline with the article fused to the stem: {οὗτος, αὕτη, τοῦτο}; {ἐκεῖνος, ἐκείνη, ἐκεῖνο}. Neuter {τοῦτο} "this" opens formulas: {τοῦτο ποιεῖτε} "do this" (Luke 22:19). And {ἐκεῖνος} became late Greek's emphatic "he" — where Classical used a pronoun, Koine uses {ἐκεῖνος}.
+## {οὗτος} and {ἐκεῖνος}
 
-## αὐτός, third time
+{οὗτος}, {αὕτη}, {τοῦτο} is "this"; {ἐκεῖνος}, {ἐκείνη}, {ἐκεῖνο} is "that". With a noun they stand outside the article: {οὗτος ὁ ἄνθρωπος} or {ὁ ἄνθρωπος οὗτος} "this man". Alone they work as pronouns: {οὗτος ἦν ἐν ἀρχῇ} "this one was in the beginning".
 
-Ch. 14 gave the three roles; here, the commonest contexts. Intensive with proper names: {αὐτὸς Δαυίδ} "David himself" (Mark 12:36). Oblique pronoun in prepositional chains: {δι᾽ αὐτοῦ} "through him" (John 1:3, {πάντα δι᾽ αὐτοῦ ἐγένετο} "all things were made through him"), {ἐν αὐτῷ} "in him", {σὺν αὐτοῖς} "with them".
+## Attraction
 
-And the indefinite-relative: {ὃς ἄν} / {ὅστις} + subjunctive = "whoever": {ὃς ἐὰν θέλῃ} "whoever wishes" (Mark 8:34, ch. 24). The relative with {ἄν} generalizes — from "that which" to "whatever".`),
+Sometimes the relative takes the case of the noun beside it. In {τοῦ λόγου οὗ ἐγὼ εἶπον} "the word that I said", one would expect {ὅν}.`),
   vocab: [
-    V('ὅς', 'ὅς', 'who, which'),
-    V('ἥ', 'ὅς', 'who (fem.)'),
-    V('ὅ', 'ὅς', 'that which'),
-    V('οἵ', 'ὅς', 'those who'),
-    V('οὗ', 'ὅς', 'whose'),
+    V('ὅς', 'ὅς', 'who, which, that'),
     V('οὗτος', 'οὗτος', 'this'),
-    V('αὕτη', 'οὗτος', 'this (fem.)'),
-    V('τοῦτο', 'οὗτος', 'this (thing)'),
     V('ἐκεῖνος', 'ἐκεῖνος', 'that'),
-    V('ἐκείνη', 'ἐκεῖνος', 'that (fem.)'),
-    V('ὅστις', 'ὅστις', 'whoever'),
-    V('ὑπόδημα', 'ὑπόδημα', 'sandal'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In "οἳ πενθοῦσιν", the relative is masculine plural because…'),
-    options: [
-      T('It agrees with the antecedent ("those")'),
-      T('It is subject, and subjects are masculine'),
-      T('πενθέω governs masculine'),
-      T('Every relative is masculine plural'),
-    ],
-    answer: 0,
-    hint: T('Gender/number from antecedent; case from clause — rule §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the genitive: ___ τὸ ὑπόδημα ("whose sandal", Mark 1:7).'),
-      answer: 'οὗ',
-      hint: T('Relative genitive = possession — rule §2.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"ἐν ἐκείνῃ τῇ ἡμέρᾳ" uses ἐκεῖνος (not οὗτος) because…'),
-      options: [
-        T('The eschatological Day is distant and dreaded'),
-        T('ἡμέρα is masculine'),
-        T('οὗτος lacks feminine'),
-        T('It is dative of possession'),
-      ],
-      answer: 0,
-      hint: T('Near vs far: the Day is always ἐκεῖνος — rule §3.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each form to its class.'),
-      pairs: [
-        { a: 'οἵ', b: 'relativo' },
-        { a: 'οὗτος', b: 'demonstrativo perto' },
-        { a: 'ἐκεῖνος', b: 'demonstrativo longe' },
-        { a: 'τίς', b: 'interrogativo' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('ἀληθινός', 'ἀληθινός', 'true, genuine'),
+    V('φωτίζω', 'φωτίζω', 'to give light to'),
+    V('γραφή', 'γραφή', 'scripture, writing'),
+    V('μνημονεύω', 'μνημονεύω', 'to remember'),
+    V('δοῦλος', 'δοῦλος', 'slave, servant'),
+    V('ὅσος', 'ὅσος', 'as much as, all that'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Relative: gender and number from the antecedent; case from its own clause. Two questions, two answers.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Relative genitive = possession ("whose"): {οὗ}, {ἧς}. Dative + preposition anchors formulas ({ἐν ᾧ}).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{οὗτος} = near (space, time, discourse); {ἐκεῖνος} = far. The Day is always {ἐκείνη ἡ ἡμέρα}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Relative + ἄν generalizes: {ὃς ἄν} "whoever". Without ἄν, the relative is definite.',
-      ),
-    },
+    { n: '1', text: T('Relative: gender and number of the noun it refers to; case from its own clause.') },
+    { n: '2', text: T('{οὗτος} and {ἐκεῖνος} with a noun: outside the article.') },
+    { n: '3', text: T('The {τ-} of {τοῦτο} is missing in the masculine and feminine nominative: {οὗτος}, {αὕτη}, {οὗτοι}, {αὗται}.') },
   ],
   notes: [
-    {
-      label: T('Attraction:'),
-      text: T(
-        'Sometimes the relative is "attracted" into its antecedent\'s case: a Classical phenomenon, rare in Koine, but found in Acts. If the case looks wrong, suspect attraction before suspecting the text.',
-      ),
-    },
-    {
-      label: T('ὅδε:'),
-      text: T(
-        'A third demonstrative, {ὅδε} "this here", is vanishingly rare in the New Testament. Recognize and move on: {οὗτος} and {ἐκεῖνος} suffice.',
-      ),
-    },
+    { label: T('{Αὕτη} or {αὐτή}'), text: T('Only the marks separate {αὕτη} "this" from {αὐτή} "she herself". The first has a rough breathing and the accent at the start; the second, a smooth one and the accent at the end.') },
   ],
   examples: [
-    { text: '{οἳ πενθοῦσιν}', gloss: T('those who mourn (Matt 5:4)') },
-    { text: '{ὃ ἐὰν αἰτήσητε}', gloss: T('whatever you ask (John 14:13)') },
-    { text: '{οὗτός ἐστιν}', gloss: T('this is (Matt 3:17)') },
-    { text: '{ἐν ἐκείνῃ τῇ ἡμέρᾳ}', gloss: T('on that day (eschatological)') },
-    { text: '{οὗ τὸ ὑπόδημα}', gloss: T('whose sandal (Mark 1:7)') },
-    { text: '{πάντα δι᾽ αὐτοῦ}', gloss: T('all things through him (John 1:3)') },
-    { text: '{αὐτὸς Δαυίδ}', gloss: T('David himself (Mark 12:36)') },
-    { text: '{τοῦτο ποιεῖτε}', gloss: T('do this (Luke 22:19)') },
-    { text: '{ἐν ᾧ}', gloss: T('in whom (incorporation formula)') },
-    { text: '{ὃς ἐὰν θέλῃ}', gloss: T('whoever wishes (Mark 8:34)') },
+    { text: 'οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν θεόν', translit: 'houtos ēn en archē pros ton theon', gloss: T('This one was in the beginning with God.') },
+    { text: 'τὸ φῶς τὸ ἀληθινόν, ὃ φωτίζει πάντα ἄνθρωπον', translit: 'to phōs to alēthinon, ho phōtizei panta anthrōpon', gloss: T('the true light, which gives light to every person') },
+    { text: 'ἐπίστευσαν τῇ γραφῇ καὶ τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς', translit: 'episteusan tē graphē kai tō logō hon eipen ho Iēsous', gloss: T('They believed the Scripture and the word that Jesus spoke.') },
+    { text: 'ἐν ἐκείνῃ τῇ ἡμέρᾳ', translit: 'en ekeinē tē hēmera', gloss: T('on that day') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Relative ὅς (singular)'),
-      head: [T('Case'), T('Masc.'), T('Fem.'), T('Neuter')],
-      rows: [
-        [T('Nominative'), '{ὅς}', '{ἥ}', '{ὅ}'],
-        [T('Genitive'), '{οὗ}', 'ἧς', '{οὗ}'],
-        [T('Dative'), '{ᾧ}', 'ᾗ', '{ᾧ}'],
-        [T('Accusative'), '{ὅν}', 'ἥν', '{ὅ}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Relative ὅς (plural)'),
-      head: [T('Case'), T('Masc.'), T('Fem.'), T('Neuter')],
-      rows: [
-        [T('Nominative'), '{οἵ}', '{αἵ}', '{ἅ}'],
-        [T('Genitive'), '{ὧν}', '{ὧν}', '{ὧν}'],
-        [T('Dative'), '{οἷς}', '{αἷς}', '{οἷς}'],
-        [T('Accusative'), '{οὕς}', '{ἅς}', '{ἅ}'],
-      ],
-    },
-    {
-      caption: T('Table 3 — Demonstratives (nominative)'),
-      head: [T('Pronoun'), T('Masc.'), T('Fem.'), T('Neuter')],
-      rows: [
-        ['este', '{οὗτος}', '{αὕτη}', '{τοῦτο}'],
-        ['aquele', '{ἐκεῖνος}', '{ἐκείνη}', '{ἐκεῖνο}'],
-      ],
-    },
+    { caption: T('The relative'), head: [T('Case'), T('Masculine'), T('Feminine'), T('Neuter')], rows: [[T('nominative singular'), 'ὅς', 'ἥ', 'ὅ'], [T('genitive singular'), 'οὗ', 'ἧς', 'οὗ'], [T('dative singular'), 'ᾧ', 'ᾗ', 'ᾧ'], [T('accusative singular'), 'ὅν', 'ἥν', 'ὅ'], [T('nominative plural'), 'οἵ', 'αἵ', 'ἅ'], [T('genitive plural'), 'ὧν', 'ὧν', 'ὧν'], [T('dative plural'), 'οἷς', 'αἷς', 'οἷς'], [T('accusative plural'), 'οὕς', 'ἅς', 'ἅ']] },
+    { caption: T('οὗτος "this"'), head: [T('Case'), T('Masculine'), T('Feminine'), T('Neuter')], rows: [[T('nominative singular'), 'οὗτος', 'αὕτη', 'τοῦτο'], [T('genitive singular'), 'τούτου', 'ταύτης', 'τούτου'], [T('dative singular'), 'τούτῳ', 'ταύτῃ', 'τούτῳ'], [T('accusative singular'), 'τοῦτον', 'ταύτην', 'τοῦτο'], [T('nominative plural'), 'οὗτοι', 'αὗται', 'ταῦτα'], [T('genitive plural'), 'τούτων', 'τούτων', 'τούτων'], [T('dative plural'), 'τούτοις', 'ταύταις', 'τούτοις'], [T('accusative plural'), 'τούτους', 'ταύτας', 'ταῦτα']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('In {τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς}, why is {ὅν} accusative?'), options: [T('It is the object of {εἶπεν}.'), T('It copies the case of {λόγῳ}.'), T('It is the subject of {εἶπεν}.')], answer: 0, explanation: T('The case of the relative comes from its own clause: Jesus spoke what? The word.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in the relative: "ἡ ἐντολὴ ___ ἔχομεν" ("the commandment that we have").'), answer: ['ἥν', 'ἣν'], hint: T('Feminine singular, and it is the object of {ἔχομεν}.'), explanation: T('The gender comes from {ἐντολή}; the accusative, from its role as object.') },
+    { kind: 'choose', prompt: T('How do you say "this world"?'), options: [T('ὁ κόσμος οὗτος'), T('ὁ αὐτὸς κόσμος'), T('ἐκεῖνος ὁ κόσμος')], answer: 0, explanation: T('{οὗτος} stands outside the article. {ὁ αὐτὸς κόσμος} is "the same world" and {ἐκεῖνος} is "that".') },
+    { kind: 'match', prompt: T('Match the word with its meaning.'), pairs: [{ a: 'ἡ', b: T('the (article)') }, { a: 'ἥ', b: T('which (relative)') }, { a: 'αὕτη', b: T('this') }, { a: 'αὐτή', b: T('she herself') }], answer: [0, 1, 2, 3], explanation: T('Accent and breathing are the only difference in each pair.') },
   ],
 };

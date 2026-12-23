@@ -2,183 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 20,
-  title: T('Líquidos y aoristo pasivo'),
-  subtitle: T('ἤγγειλα, ἔμεινα — y el -θη- que vuelve pasivo todo verbo'),
+  title: T('Verbos en λ, μ, ν, ρ y el aoristo pasivo'),
+  subtitle: T('ἔμεινεν, ἀπέστειλεν; ἐβαπτίσθη, ἠγέρθη'),
   section: T('El verbo'),
-  body: C(`## Líquidos: futuro sin sigma y aoristo
+  bibleRef: ['JHN.3.17', 'MRK.1.9', 'MRK.16.6', 'LUK.15.24'],
+  body: C(`Son dos formaciones sin la {σ} de {ἔλυσα}.
 
-Los verbos de raíz líquida ({λ, μ, ν, ρ}) rechazan el futuro/aoristo {σ}: en lugar de eso, alargan la vocal de la raíz.{ἀγγέλλω} → futuro {ἀγγελῶ}, aoristo {ἤγγειλα};{μένω} → {μενῶ}, {ἔμεινα};{σπείρω} → {σπερῶ}, {ἔσπειρα};{κρίνω} → {κρινῶ}, {ἔκρινα};{ἀποστέλλω} → {ἀποστελῶ}, {ἀπέστειλα}.
+## Raíz en {λ}, {μ}, {ν}, {ρ}
 
-El alargamiento sigue la receta: {ε} se convierte en {ει} ({στέλλω} → {ἔστειλα}), {α} se convierte en {η} ({φαίνω} → {ἔφηνα}).El futuro, sin σ que lo sostenga, se contrae como en el cap.17 ({μενῶ}).En lectura, futuro circunflejo + aoristo de vocal larga sin σ = verbo líquido.
+Estos verbos pierden por lo general la {σ} del aoristo y alargan la vocal: {μένω}, {ἔμεινα} «permanecí»; {ἀγγέλλω}, {ἤγγειλα} «anuncié»; {ἀποστέλλω}, {ἀπέστειλα} «envié»; {κρίνω}, {ἔκρινα} «juzgué». Los finales son los de siempre: {-α}, {-ας}, {-ε(ν)}. En un verbo compuesto, el aumento va después de la preposición: {ἀπ-έ-στειλα}.
 
-## El aoristo pasivo -θη-
+## El aoristo pasivo
 
-La voz pasiva aoristo usa el sufijo {-θη-} + terminaciones secundarias activas: {ἐλύθην, ἐλύθης, ἐλύθη, ἐλύθημεν, ἐλύθητε,ἐλύθησαν} "Me soltaron...".Sin sigma, sin kappa: {θ} es la firma.
+En la voz pasiva el sujeto recibe la acción. La señal en el aoristo es {-θη-}: {ἐλύθην}, {ἐλύθης}, {ἐλύθη}, {ἐλύθημεν}, {ἐλύθητε}, {ἐλύθησαν}. Así {ἐβαπτίσθη} «fue bautizado», {ἐσώθη} «fue salvado».
 
-El aoristo pasivo lleva los eventos teológicos centrales: {ἐγεννήθη} "nació" (toda la genealogía de Mateo 1), {ἐγράφη} "fue escrito" (Juan 20:31), {ἠγέρθη} "resucitó" (Mateo 28:6),{ἐσώθη} "fue salvo", {ἐβαπτίσθη} "fue bautizado" (Marcos 1:9).
+## Por quién
 
-El agente de la pasiva viene con {ὑπό} + genitivo: {ἐβαπτίσθη ὑπὸ Ἰωάννου} "fue bautizado por Juan".Sin agente expresado, el griego prefiere la pasiva donde el inglés usa "-self" o intransitivo: {ἠγέρθη} = "él se levantó / fue resucitado".
+Quien actúa va con {ὑπό} + genitivo: {ἐβαπτίσθη ὑπὸ Ἰωάννου} «fue bautizado por Juan».
 
-## El segundo aoristo pasivo (en -η-)
+## {-θη-} no siempre es pasivo
 
-Algunos verbos hacen el aoristo pasivo sin {θ}, con {-η-} solo: {γράφω} → {ἐγράφην} "Fui escrito", {στέλλω} → {ἐστάλην} "Fui enviado", {χαίρω} →{ἐχάρην} "Me alegré", {σπείρω} → {ἐσπάρην} "Fui sembrado".Las terminaciones coinciden con el conjunto -θη-.
-
-En la práctica, memorice las formas tal como vienen: {ἐγράφη} (Juan 20:31), {ἀπεστάλην} "fui enviado" (Juan 5:36), {ἐφάνη} "apareció" (de {φαίνω}, Marcos 16:12).Pocos formularios cubren casi todos los sucesos.`),
+Algunos verbos tienen {-θη-} con sentido activo: {ἀπεκρίθη} «respondió», {ἐφοβήθησαν} «tuvieron miedo», {ἐπορεύθη} «fue, partió».`),
   vocab: [
-    V('ἐλύθην', 'λύω', 'fui desatado'),
-    V('ἐλύθη', 'λύω', 'fue desatado'),
-    V('ἐλύθησαν', 'λύω', 'fueron desatados'),
-    V('ἤγγειλα', 'ἀγγέλλω', 'anuncié'),
-    V('ἔμεινα', 'μένω', 'permanecí'),
-    V('ἔσπειρα', 'σπείρω', 'sembré'),
-    V('ἔκρινα', 'κρίνω', 'juzgué'),
-    V('ἐγεννήθη', 'γεννάω', 'nació'),
-    V('ἐγράφη', 'γράφω', 'fue escrito'),
-    V('ἠγέρθη', 'ἐγείρω', 'resucitó'),
-    V('ἐσώθη', 'σῴζω', 'fue salvo'),
-    V('ἐβαπτίσθη', 'βαπτίζω', 'fue bautizado'),
-    V('ἀπεκρίθη', 'ἀποκρίνομαι', 'respondió'),
-    V('ἐφάνη', 'φαίνω', 'apareció'),
-    V('ὑπό', 'ὑπό', 'por (agente)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"ἐλύθησαν" es…'),
-    options: [
-      T('Aoristo pasivo, 3.ª pl.'),
-      T('Aoristo activo, 3.ª pl.'),
-      T('Imperfecto medio'),
-      T('Perfecto activo'),
-    ],
-    answer: 0,
-    hint: T('θ + terminaciones activas = pasiva — regla §2.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el 3er singular: ἐλύ___ ("fue desatado").'),
-      answer: 'θη',
-      hint: T('Sufijo aoristo pasivo: -θη-.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"ἤγγειλα" carece de σ porque…'),
-      options: [
-        T('Es un verbo líquido: alarga la vocal en lugar de tomar sigma'),
-        T('Es 2.º aoristo'),
-        T('Es presente histórico'),
-        T('Perdió la σ por error'),
-      ],
-      answer: 0,
-      hint: T('Vástago λ: los líquidos se alargan — regla §1.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada forma con su voz/tiempo.'),
-      pairs: [
-        { a: 'ἔλυσα', b: 'aoristo ativo' },
-        { a: 'ἐλύθην', b: 'aoristo passivo' },
-        { a: 'ἐγράφη', b: 'passivo 2º' },
-        { a: 'ἤγγειλα', b: 'aoristo líquido' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('μένω', 'μένω', 'permanecer'),
+    V('ἀποστέλλω', 'ἀποστέλλω', 'enviar'),
+    V('ἀγγέλλω', 'ἀγγέλλω', 'anunciar'),
+    V('ἐγείρω', 'ἐγείρω', 'levantar, despertar'),
+    V('ἀποκρίνομαι', 'ἀποκρίνομαι', 'responder'),
+    V('ὑπό', 'ὑπό', 'por (con genitivo)'),
+    V('νεκρός', 'νεκρός', 'muerto'),
+    V('ὧδε', 'ὧδε', 'aquí'),
+    V('εὑρέθη', 'εὑρίσκω', 'fue hallado'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Líquidos (λ, μ, ν, ρ): sin σ;alargan la vocal (ε→ει, α→η);Futuro circunflejo contratado.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Aoristo pasivo = raíz + θη + terminaciones secundarias activas.θ traiciona la voz.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'Agente pasivo: ὑπό + genitivo ({ὑπὸ Ἰωάννου}).Sin agente, traducido por contexto (a menudo reflexivo en inglés).',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '2do aoristo pasivo: desnudo -η-, no θ ({ἐγράφην}, {ἐστάλην}).Pocas formas, memorizar en bloque.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{ἠγέρθη} abarca «resucitó» y «fue resucitado»: la ambigüedad es teológica, no gramatical — conserva ambas.',
-      ),
-    },
+    { n: '1', text: T('Raíz en {λ}, {μ}, {ν}, {ρ}: aoristo en {-α} sin {σ}, con vocal alargada.') },
+    { n: '2', text: T('Aoristo pasivo: aumento + raíz + {-θη-} + {-ν}, {-ς}, nada, {-μεν}, {-τε}, {-σαν}.') },
+    { n: '3', text: T('Agente de la pasiva: {ὑπό} + genitivo.') },
   ],
   notes: [
-    {
-      label: T('Deponencia:'),
-      text: T(
-        'Los verbos declarantes usan formas pasivas con sentido activo: {ἀπεκρίθη} "respondió", {ἐφοβήθη} "temió", {ἠρνήσατο} "negó".El aoristo pasivo es la puerta de entrada a la deponencia — cap.20 lo profundiza.',
-      ),
-    },
-    {
-      label: T('θ vs σ:'),
-      text: T(
-        '{ἐλύθην} (pasivo, con θ) vs {ἔλυσα} (activo, con σ): las dos consonantes dividen las voces del aoristo.Frente a θ + terminaciones activas, lee pasiva sin dudarlo.',
-      ),
-    },
+    { label: T('Pasivo sin {θ}'), text: T('Algunos verbos tienen solo {-η-}: {ἐγράφη} «fue escrito», de {γράφω}. Los finales son los mismos. {ἐχάρησαν} «se alegraron», de {χαίρω}, tiene esa forma y sentido activo.') },
   ],
   examples: [
-    { text: '{ἠγέρθη ἀπὸ τῶν νεκρῶν}', gloss: T('resucitó de entre los muertos (Mt 28:6)') },
-    { text: '{ἐγεννήθη ἐν Βηθλεέμ}', gloss: T('nació en Belén (Mt 2:1)') },
-    { text: '{ἐγράφη εἰς μαρτυρίαν}', gloss: T('fue escrito para testimonio (Jn 20:31)') },
-    { text: '{ἐβαπτίσθη ὑπὸ Ἰωάννου}', gloss: T('fue bautizado por Juan (Mc 1:9; agente ὑπό)') },
-    { text: '{ἐσώθη ἀπὸ τῶν ἐχθρῶν}', gloss: T('fue salvado de los enemigos') },
-    { text: '{ἤγγειλαν αὐτοῖς}', gloss: T('les anunciaron (aoristo líquido)') },
-    { text: '{ἔμεινεν μετ᾽ αὐτῶν}', gloss: T('permaneció con ellos (Jn 1:39)') },
-    { text: '{ἀπεστάλην}', gloss: T('fui enviado (2.ª pasiva; Jn 5:36)') },
-    { text: '{ἐφάνη αὐτοῖς}', gloss: T('se les apareció (Mc 16:12)') },
-    { text: '{ἐσπάρη εἰς τὰς ἀκάνθας}', gloss: T('fue sembrado entre espinos (Mt 13:7)') },
+    { text: 'ἀπέστειλεν ὁ θεὸς τὸν υἱὸν εἰς τὸν κόσμον', translit: 'apesteilen ho theos ton hyion eis ton kosmon', gloss: T('Dios envió al Hijo al mundo.') },
+    { text: 'καὶ ἐβαπτίσθη εἰς τὸν Ἰορδάνην ὑπὸ Ἰωάννου', translit: 'kai ebaptisthē eis ton Iordanēn hypo Iōannou', gloss: T('Y fue bautizado en el Jordán por Juan.') },
+    { text: 'ἠγέρθη, οὐκ ἔστιν ὧδε', translit: 'ēgerthē, ouk estin hōde', gloss: T('Ha resucitado, no está aquí.') },
+    { text: 'ἦν ἀπολωλὼς καὶ εὑρέθη', translit: 'ēn apolōlōs kai heurethē', gloss: T('Estaba perdido y fue hallado.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Aoristo pasivo de λύω'),
-      head: [T('Persona'), T('Forma'), T('Traducción')],
-      rows: [
-        ['1ª sg.', '{ἐλύθην}', 'fui libertado'],
-        ['2ª sg.', '{ἐλύθης}', 'foste libertado'],
-        ['3ª sg.', '{ἐλύθη}', 'foi libertado'],
-        ['1ª pl.', '{ἐλύθημεν}', 'fomos libertados'],
-        ['2ª pl.', '{ἐλύθητε}', 'fostes libertados'],
-        ['3ª pl.', '{ἐλύθησαν}', 'foram libertados'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Líquidos: alargamiento en futuro y aoristo'),
-      head: [T('Presente'), T('Futuro'), T('Aoristo')],
-      rows: [
-        ['{ἀγγέλλω}', '{ἀγγελῶ}', '{ἤγγειλα}'],
-        ['{μένω}', '{μενῶ}', '{ἔμεινα}'],
-        ['{σπείρω}', '{σπερῶ}', '{ἔσπειρα}'],
-        ['{κρίνω}', '{κρινῶ}', '{ἔκρινα}'],
-        ['{ἀποστέλλω}', '{ἀποστελῶ}', '{ἀπέστειλα}'],
-      ],
-    },
-    {
-      caption: T('Tabla 3 — Segundo aoristo pasivo (sin θ)'),
-      head: [T('Verbo'), T('Forma'), T('Sentido')],
-      rows: [
-        ['{γράφω}', '{ἐγράφην}', 'fui escrito'],
-        ['{στέλλω}', '{ἐστάλην}', 'fui enviado'],
-        ['{φαίνω}', '{ἐφάνη}', 'apareci'],
-        ['{σπείρω}', '{ἐσπάρην}', 'fui semeado'],
-        ['{χαίρω}', '{ἐχάρην}', 'alegrei-me'],
-      ],
-    },
+    { caption: T('El aoristo sin σ y el pasivo'), head: [T('Persona'), T('μένω, aoristo'), T('λύω, aoristo pasivo')], rows: [[T('yo'), 'ἔμεινα', 'ἐλύθην'], [T('tú'), 'ἔμεινας', 'ἐλύθης'], [T('él, ella'), 'ἔμεινε(ν)', 'ἐλύθη'], [T('nosotros'), 'ἐμείναμεν', 'ἐλύθημεν'], [T('vosotros'), 'ἐμείνατε', 'ἐλύθητε'], [T('ellos, ellas'), 'ἔμειναν', 'ἐλύθησαν']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{ἐβαπτίσθησαν} quiere decir:'), options: [T('bautizaron'), T('fue bautizado'), T('fueron bautizados')], answer: 2, explanation: T('{-θη-} es pasivo aquí, y {-σαν} es «ellos».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon {μένω} en aoristo, «yo»: ___'), answer: 'ἔμεινα', hint: T('No hay {σ}; la {ε} de la raíz pasa a {ει}.'), explanation: T('La raíz termina en {ν}: la {σ} cae y la vocal se alarga. «Permanecí».') },
+    { kind: 'choose', prompt: T('En Marcos 1:9, ¿qué indica {ὑπὸ Ἰωάννου}?'), options: [T('quién fue bautizado'), T('dónde fue el bautismo'), T('quién bautizó')], answer: 2, explanation: T('{ὑπό} con genitivo muestra el agente de la voz pasiva: «por Juan».') },
+    { kind: 'match', prompt: T('Une el presente con el aoristo.'), pairs: [{ a: 'ἀποστέλλω', b: 'ἀπέστειλα' }, { a: 'ἀγγέλλω', b: 'ἤγγειλα' }, { a: 'κρίνω', b: 'ἔκρινα' }, { a: 'ἀποκρίνομαι', b: 'ἀπεκρίθην' }], answer: [0, 1, 2, 3], explanation: T('Los tres primeros son activos sin {σ}; {ἀπεκρίθην} tiene {-θη-} y quiere decir «respondí».') },
   ],
 };

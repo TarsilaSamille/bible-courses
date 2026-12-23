@@ -1,0 +1,970 @@
+# O infinitivo e o primeiro particípio | The infinitive and a first participle | El infinitivo y un primer participio
+~ λύειν, λῦσαι; ὁ πιστεύων
+@ verbo
+% MAT.6.24, MAT.5.17, JHN.3.30, JHN.6.47
+<pt
+O infinitivo dá o nome da ação, sem dizer a pessoa: «soltar». O particípio é um adjetivo feito de verbo: «que solta, soltando».
+
+## As formas do infinitivo
+
+O presente termina em {-ειν}: {λύειν} «soltar», {ἀκούειν} «ouvir». O aoristo termina em {-σαι}, sem aumento: {λῦσαι}, {ἀκοῦσαι}. De {εἰμί} é {εἶναι}. Nos contratos há fusão: {ποιεῖν}, {ἀγαπᾶν}.
+
+## Onde aparece
+
+Depois de {δύναται} «pode», de {θέλω} «quero» e de {δεῖ} «é preciso»: {δύναται ἀκούειν} «pode ouvir». Com verbo de movimento, diz a finalidade: {ἦλθον πληρῶσαι} «vim para cumprir».
+
+## Quem faz a ação
+
+Se o infinitivo tem sujeito próprio, ele vai em geral no acusativo: {ἐκεῖνον δεῖ αὐξάνειν} «é preciso que ele cresça».
+
+## O particípio com artigo
+
+{πιστεύων} é «que crê». Com artigo vira pessoa: {ὁ πιστεύων} «aquele que crê», {οἱ πιστεύοντες} «os que creem».
+
+## A negação
+
+Infinitivo e particípio se negam em geral com {μή}: {ὁ μὴ πιστεύων} «aquele que não crê».
+>
+<en
+The infinitive names the action without telling the person: "to loose". The participle is an adjective made from a verb: "loosing, who looses".
+
+## The forms of the infinitive
+
+The present ends in {-ειν}: {λύειν} "to loose", {ἀκούειν} "to hear". The aorist ends in {-σαι}, with no augment: {λῦσαι}, {ἀκοῦσαι}. From {εἰμί} it is {εἶναι}. Contract verbs merge: {ποιεῖν}, {ἀγαπᾶν}.
+
+## Where it appears
+
+After {δύναται} "is able", {θέλω} "I want" and {δεῖ} "it is necessary": {δύναται ἀκούειν} "he can hear". With a verb of motion it tells the purpose: {ἦλθον πληρῶσαι} "I came to fulfil".
+
+## Who does the action
+
+If the infinitive has its own subject, that is usually in the accusative: {ἐκεῖνον δεῖ αὐξάνειν} "he must increase".
+
+## The participle with an article
+
+{πιστεύων} is "believing". With an article it becomes a person: {ὁ πιστεύων} "the one who believes", {οἱ πιστεύοντες} "those who believe".
+
+## The negative
+
+Infinitive and participle are usually negated with {μή}: {ὁ μὴ πιστεύων} "the one who does not believe".
+>
+<es
+El infinitivo da el nombre de la acción, sin decir la persona: «soltar». El participio es un adjetivo hecho de verbo: «que suelta, soltando».
+
+## Las formas del infinitivo
+
+El presente termina en {-ειν}: {λύειν} «soltar», {ἀκούειν} «oír». El aoristo termina en {-σαι}, sin aumento: {λῦσαι}, {ἀκοῦσαι}. De {εἰμί} es {εἶναι}. En los contractos hay fusión: {ποιεῖν}, {ἀγαπᾶν}.
+
+## Dónde aparece
+
+Después de {δύναται} «puede», de {θέλω} «quiero» y de {δεῖ} «es necesario»: {δύναται ἀκούειν} «puede oír». Con verbo de movimiento, dice la finalidad: {ἦλθον πληρῶσαι} «vine a cumplir».
+
+## Quién hace la acción
+
+Si el infinitivo tiene sujeto propio, este va por lo general en acusativo: {ἐκεῖνον δεῖ αὐξάνειν} «es necesario que él crezca».
+
+## El participio con artículo
+
+{πιστεύων} es «que cree». Con artículo pasa a ser persona: {ὁ πιστεύων} «el que cree», {οἱ πιστεύοντες} «los que creen».
+
+## La negación
+
+El infinitivo y el participio se niegan por lo general con {μή}: {ὁ μὴ πιστεύων} «el que no cree».
+>
+v δύναμαι: poder | to be able | poder
+v θέλω: querer | to want | querer
+v δεῖ: é preciso | it is necessary | es necesario
+v δουλεύω: servir (como escravo) | to serve (as a slave) | servir (como esclavo)
+v καταλύω: destruir, abolir | to destroy, to abolish | destruir, abolir
+v αὐξάνω: crescer | to grow, to increase | crecer
+v ἦλθον=ἔρχομαι: vim | I came | vine
+v ἀλλά: mas | but | sino, pero
+v οὐδείς: ninguém | no one | nadie
+r Infinitivo ativo: presente {-ειν}, aoristo {-σαι}. | Active infinitive: present {-ειν}, aorist {-σαι}. | Infinitivo activo: presente {-ειν}, aoristo {-σαι}.
+r Presente e aoristo no infinitivo diferem no ponto de vista, não no tempo. | In the infinitive, present and aorist differ in point of view, not in time. | En el infinitivo, presente y aoristo difieren en el punto de vista, no en el tiempo.
+r Artigo + particípio: «aquele que…». | Article + participle: "the one who…". | Artículo + participio: «el que…».
+n O infinitivo flexionado | A subject for the infinitive | El sujeto del infinitivo :: O português pode dizer «é preciso crescermos», com a pessoa no infinitivo. O grego deixa o infinitivo sem pessoa e põe quem age no acusativo: {δεῖ ἡμᾶς αὐξάνειν}. | English says "it is necessary for us to grow", with "for". Greek needs no such word; the one who acts is in the accusative: {δεῖ ἡμᾶς αὐξάνειν}. | El español cambia de modo: «es necesario que crezcamos». El griego deja el infinitivo sin persona y pone a quien actúa en acusativo: {δεῖ ἡμᾶς αὐξάνειν}.
+x Οὐδεὶς δύναται δυσὶ κυρίοις δουλεύειν [MAT.6.24] :: oudeis dynatai dysi kyriois douleuein :: Ninguém pode servir a dois senhores. | No one can serve two masters. | Nadie puede servir a dos señores.
+x οὐκ ἦλθον καταλῦσαι ἀλλὰ πληρῶσαι [MAT.5.17] :: ouk ēlthon katalysai alla plērōsai :: Não vim abolir, mas cumprir. | I did not come to abolish but to fulfil. | No vine a abolir, sino a cumplir.
+x ἐκεῖνον δεῖ αὐξάνειν [JHN.3.30] :: ekeinon dei auxanein :: É preciso que ele cresça. | He must increase. | Es necesario que él crezca.
+x ὁ πιστεύων ἔχει ζωὴν αἰώνιον [JHN.6.47] :: ho pisteuōn echei zōēn aiōnion :: Aquele que crê tem vida eterna. | The one who believes has eternal life. | El que cree tiene vida eterna.
+t Infinitivos ativos | Active infinitives | Infinitivos activos
+h Verbo | Verb | Verbo || Presente | Present | Presente || Aoristo | Aorist | Aoristo
+- λύω || λύειν || λῦσαι
+- ἀκούω || ἀκούειν || ἀκοῦσαι
+- γράφω || γράφειν || γράψαι
+- ποιέω || ποιεῖν || ποιῆσαι
+- ἀγαπάω || ἀγαπᾶν || ἀγαπῆσαι
+- πληρόω || πληροῦν || πληρῶσαι
+? Em {οὐκ ἦλθον καταλῦσαι}, o infinitivo indica: | In {οὐκ ἦλθον καταλῦσαι}, the infinitive shows: | En {οὐκ ἦλθον καταλῦσαι}, el infinitivo indica: :: finalidade | purpose | finalidad ;; causa | cause | causa ;; lugar | place | lugar :: Depois de verbo de movimento, o infinitivo diz para que se veio. | After a verb of motion, the infinitive tells what one came for. | Tras un verbo de movimiento, el infinitivo dice para qué se vino.
+_ Ponha {ἀκούω} no infinitivo presente: «δύναται ___» («pode ouvir»). | Put {ἀκούω} in the present infinitive: "δύναται ___" ("he can hear"). | Pon {ἀκούω} en infinitivo presente: «δύναται ___» («puede oír»). :: ἀκούειν :: Tire o {-ω} e ponha um final de três letras. | Take off {-ω} and add a three-letter ending. | Quita {-ω} y pon un final de tres letras. :: O infinitivo presente ativo termina em {-ειν}. | The present active infinitive ends in {-ειν}. | El infinitivo presente activo termina en {-ειν}.
+? {ὁ μὴ πιστεύων} quer dizer: | {ὁ μὴ πιστεύων} means: | {ὁ μὴ πιστεύων} quiere decir: :: aquele que não crê | the one who does not believe | el que no cree ;; não creias! | do not believe! | ¡no creas! ;; ele não creu | he did not believe | él no creyó :: Artigo com particípio designa uma pessoa, e {μή} nega o particípio. | Article with participle points to a person, and {μή} negates the participle. | El artículo con participio designa a una persona, y {μή} niega el participio.
+& Ligue o infinitivo presente ao aoristo. | Match the present infinitive with the aorist. | Une el infinitivo presente con el aoristo. :: λύειν = λῦσαι ;; γράφειν = γράψαι ;; ποιεῖν = ποιῆσαι ;; πληροῦν = πληρῶσαι :: O aoristo mostra o {σ}, que em {γράψαι} está dentro do {ψ}. | The aorist shows its {σ}, which in {γράψαι} is inside the {ψ}. | El aoristo muestra la {σ}, que en {γράψαι} está dentro de la {ψ}.
+
+# Quatro verbos irregulares: εἰμί, οἶδα, φημί, ἔρχομαι | Four irregular verbs: εἰμί, οἶδα, φημί, ἔρχομαι | Cuatro verbos irregulares: εἰμί, οἶδα, φημί, ἔρχομαι
+~ ἦν, οἶδα, ἔφη, ἔρχεται
+@ verbo
+% JHN.1.10, JHN.9.25, JHN.4.25, JHN.14.3
+<pt
+Estes verbos fogem do modelo de {λύω} e aparecem em toda parte.
+
+## {εἰμί} no passado e no futuro
+
+O imperfeito é {ἤμην}, {ἦς}, {ἦν}, {ἦμεν}, {ἦτε}, {ἦσαν}: «eu era, tu eras». Este verbo não tem aoristo; {ἦν} serve para «era», «estava» e «foi». O futuro é {ἔσομαι} «serei», {ἔσται} «será», {ἔσονται} «serão».
+
+## {οἶδα}
+
+Quer dizer «sei». A forma é de perfeito, mas o sentido é presente: {οἶδα}, {οἶδας}, {οἶδεν}, {οἴδαμεν}, {οἴδατε}, {οἴδασιν}.
+
+## {φημί}
+
+É outro verbo para «dizer». Encontram-se sobretudo {φησίν} «diz» e {ἔφη} «disse».
+
+## {ἔρχομαι}
+
+Quer dizer «vir, ir». Seus finais são outros: {ἔρχομαι}, {ἔρχῃ}, {ἔρχεται}, {ἐρχόμεθα}, {ἔρχεσθε}, {ἔρχονται}. São os finais da voz média. Muitos verbos têm só formas médias no presente e se traduzem como ativos: {γίνομαι} «tornar-se», {δύναμαι} «poder», {πορεύομαι} «ir».
+>
+<en
+These verbs depart from the {λύω} pattern and appear everywhere.
+
+## {εἰμί} in the past and the future
+
+The imperfect is {ἤμην}, {ἦς}, {ἦν}, {ἦμεν}, {ἦτε}, {ἦσαν}: "I was, you were". This verb has no aorist; {ἦν} is simply "was". The future is {ἔσομαι} "I will be", {ἔσται} "he will be", {ἔσονται} "they will be".
+
+## {οἶδα}
+
+It means "I know". The form is a perfect but the meaning is present: {οἶδα}, {οἶδας}, {οἶδεν}, {οἴδαμεν}, {οἴδατε}, {οἴδασιν}.
+
+## {φημί}
+
+This is another verb for "say". You mostly meet {φησίν} "he says" and {ἔφη} "he said".
+
+## {ἔρχομαι}
+
+It means "come, go". Its endings are different: {ἔρχομαι}, {ἔρχῃ}, {ἔρχεται}, {ἐρχόμεθα}, {ἔρχεσθε}, {ἔρχονται}. These are the endings of the middle voice. Many verbs have only middle forms in the present and are translated as active: {γίνομαι} "become", {δύναμαι} "be able", {πορεύομαι} "go".
+>
+<es
+Estos verbos se apartan del modelo de {λύω} y aparecen por todas partes.
+
+## {εἰμί} en pasado y en futuro
+
+El imperfecto es {ἤμην}, {ἦς}, {ἦν}, {ἦμεν}, {ἦτε}, {ἦσαν}: «yo era, tú eras». Este verbo no tiene aoristo; {ἦν} sirve para «era», «estaba» y «fue». El futuro es {ἔσομαι} «seré», {ἔσται} «será», {ἔσονται} «serán».
+
+## {οἶδα}
+
+Quiere decir «sé». La forma es de perfecto, pero el sentido es presente: {οἶδα}, {οἶδας}, {οἶδεν}, {οἴδαμεν}, {οἴδατε}, {οἴδασιν}.
+
+## {φημί}
+
+Es otro verbo para «decir». Se encuentran sobre todo {φησίν} «dice» y {ἔφη} «dijo».
+
+## {ἔρχομαι}
+
+Quiere decir «venir, ir». Sus finales son otros: {ἔρχομαι}, {ἔρχῃ}, {ἔρχεται}, {ἐρχόμεθα}, {ἔρχεσθε}, {ἔρχονται}. Son los finales de la voz media. Muchos verbos tienen solo formas medias en el presente y se traducen como activos: {γίνομαι} «llegar a ser», {δύναμαι} «poder», {πορεύομαι} «ir».
+>
+v οἶδα: saber | to know | saber
+v φημί: dizer, afirmar | to say, to affirm | decir, afirmar
+v ἔρχομαι: vir, ir | to come, to go | venir, ir
+v πορεύομαι: ir, caminhar | to go, to travel | ir, caminar
+v τυφλός: cego | blind | ciego
+v ἄρτι: agora | now | ahora
+v πάλιν: de novo | again | de nuevo
+v ἔσται=εἰμί: será | he, she, it will be | será
+v ἦσαν=εἰμί: eram, estavam | they were | eran, estaban
+r {ἦν} é «era, estava»; {ἔσται} é «será». | {ἦν} is "was"; {ἔσται} is "will be". | {ἦν} es «era, estaba»; {ἔσται} es «será».
+r {οἶδα} tem forma de perfeito e sentido de presente: «sei». | {οἶδα} has a perfect form and a present meaning: "I know". | {οἶδα} tiene forma de perfecto y sentido de presente: «sé».
+r Finais médios do presente: {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}. | Middle endings of the present: {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}. | Finales medios del presente: {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}.
+n Palavras que se apoiam | Words that lean | Palabras que se apoyan :: No presente, {εἰμί} se apoia na palavra anterior e muitas vezes perde o acento: {κύριός ἐστιν}. É o que se chama enclítica. A forma {εἶ} «és» não faz isso. Depois de {οὐκ}, ou quando quer dizer «existe», escreve-se {ἔστιν}. | In the present, {εἰμί} leans on the word before it and often loses its accent: {κύριός ἐστιν}. Such a word is called enclitic. The form {εἶ} "you are" does not do this. After {οὐκ}, or when it means "exists", it is written {ἔστιν}. | En presente, {εἰμί} se apoya en la palabra anterior y muchas veces pierde el acento: {κύριός ἐστιν}. Es lo que se llama enclítica. La forma {εἶ} «eres» no hace esto. Después de {οὐκ}, o cuando quiere decir «existe», se escribe {ἔστιν}.
+x ἐν τῷ κόσμῳ ἦν [JHN.1.10] :: en tō kosmō ēn :: Ele estava no mundo. | He was in the world. | Estaba en el mundo.
+x ἓν οἶδα, ὅτι τυφλὸς ὢν ἄρτι βλέπω [JHN.9.25] :: hen oida, hoti typhlos ōn arti blepō :: Uma coisa sei: eu era cego e agora vejo. | One thing I know: I was blind and now I see. | Una cosa sé: yo era ciego y ahora veo.
+x οἶδα ὅτι Μεσσίας ἔρχεται [JHN.4.25] :: oida hoti Messias erchetai :: Sei que vem o Messias. | I know that the Messiah is coming. | Sé que viene el Mesías.
+x πάλιν ἔρχομαι [JHN.14.3] :: palin erchomai :: Venho outra vez. | I am coming again. | Vengo otra vez.
+t Formas para reconhecer | Forms to recognize | Formas para reconocer
+h Pessoa | Person | Persona || εἰμί, imperfeito | εἰμί, imperfect | εἰμί, imperfecto || εἰμί, futuro | εἰμί, future | εἰμί, futuro || οἶδα || ἔρχομαι
+- eu | I | yo || ἤμην || ἔσομαι || οἶδα || ἔρχομαι
+- tu | you (one) | tú || ἦς || ἔσῃ || οἶδας || ἔρχῃ
+- ele, ela | he, she, it | él, ella || ἦν || ἔσται || οἶδε(ν) || ἔρχεται
+- nós | we | nosotros || ἦμεν || ἐσόμεθα || οἴδαμεν || ἐρχόμεθα
+- vós | you (several) | vosotros || ἦτε || ἔσεσθε || οἴδατε || ἔρχεσθε
+- eles, elas | they | ellos, ellas || ἦσαν || ἔσονται || οἴδασι(ν) || ἔρχονται
+? {οἴδαμεν} quer dizer: | {οἴδαμεν} means: | {οἴδαμεν} quiere decir: :: sabemos | we know | sabemos ;; vimos | we saw | vimos ;; dizemos | we say | decimos :: {οἶδα} tem sentido presente, e {-μεν} é «nós». | {οἶδα} has a present meaning, and {-μεν} is "we". | {οἶδα} tiene sentido presente, y {-μεν} es «nosotros».
+_ Ponha {ἔρχομαι} na forma de «ele», presente: «ὁ κύριος ___». | Put {ἔρχομαι} in the "he" form, present: "ὁ κύριος ___". | Pon {ἔρχομαι} en la forma de «él», presente: «ὁ κύριος ___». :: ἔρχεται :: O final médio de «ele» tem {τ}. | The middle "he" ending has {τ}. | El final medio de «él» tiene {τ}. :: O final médio da terceira pessoa é {-εται}: «o Senhor vem». | The middle third-person ending is {-εται}: "the Lord comes". | El final medio de tercera persona es {-εται}: «el Señor viene».
+? Qual forma é futuro? | Which form is future? | ¿Qué forma es futuro? :: ἔσται ;; ἦν ;; ἐστίν :: {ἔσται} «será». {ἦν} é passado e {ἐστίν} é presente. | {ἔσται} "will be". {ἦν} is past and {ἐστίν} is present. | {ἔσται} «será». {ἦν} es pasado y {ἐστίν} es presente.
+& Ligue a forma ao sentido. | Match the form with its meaning. | Une la forma con su sentido. :: ἔφη = ele disse | he said | él dijo ;; ἦσαν = eles eram | they were | ellos eran ;; οἶδας = tu sabes | you know | tú sabes ;; ἔρχονται = eles vêm | they are coming | ellos vienen :: Os finais {-σαν}, {-ας} e {-ονται} mostram a pessoa; {ἔφη} se aprende inteiro. | The endings {-σαν}, {-ας} and {-ονται} show the person; {ἔφη} is learned whole. | Los finales {-σαν}, {-ας} y {-ονται} muestran la persona; {ἔφη} se aprende entero.
+
+# Verbos em -μι | Verbs in -μι | Verbos en -μι
+~ δίδωμι, τίθημι, ἵστημι
+@ verbo
+% JHN.14.27, JHN.3.16, JHN.10.11, LUK.24.36
+<pt
+Um grupo pequeno e muito usado termina em {-μι}: {δίδωμι} «dar», {τίθημι} «pôr», {ἵστημι} «pôr de pé».
+
+## O presente
+
+A primeira sílaba se repete com {ι}: {δί-δω-μι}, {τί-θη-μι}. No singular os finais são {-μι}, {-ς}, {-σι(ν)}: {δίδωμι}, {δίδως}, {δίδωσιν}. No plural a vogal fica breve: {δίδομεν}, {δίδοτε}, {διδόασιν}.
+
+## O aoristo com {κ}
+
+Em vez de {σ}, dois deles têm {κ} no singular e, no Novo Testamento, em geral também no plural: {ἔδωκα} «dei», {ἔδωκεν} «deu», {ἔθηκα} «pus», {ἔθηκεν} «pôs». A repetição some, porque pertence ao presente.
+
+## Os dois aoristos de {ἵστημι}
+
+{ἔστησα} é «pus de pé», com objeto. {ἔστην} é «fiquei de pé», sem objeto: {ἔστη ἐν μέσῳ} «ele ficou de pé no meio».
+
+## Os compostos
+
+Com preposição na frente, surgem verbos muito comuns: {ἀφίημι} «deixar, perdoar», {παραδίδωμι} «entregar», {ἀνίστημι} «levantar».
+>
+<en
+A small, very common group ends in {-μι}: {δίδωμι} "give", {τίθημι} "put", {ἵστημι} "make stand".
+
+## The present
+
+The first syllable is repeated with {ι}: {δί-δω-μι}, {τί-θη-μι}. In the singular the endings are {-μι}, {-ς}, {-σι(ν)}: {δίδωμι}, {δίδως}, {δίδωσιν}. In the plural the vowel is short: {δίδομεν}, {δίδοτε}, {διδόασιν}.
+
+## The aorist with {κ}
+
+Instead of {σ}, two of them have {κ} in the singular and, in the New Testament, usually in the plural too: {ἔδωκα} "I gave", {ἔδωκεν} "he gave", {ἔθηκα} "I put", {ἔθηκεν} "he put". The repeated syllable is gone, because it belongs to the present.
+
+## The two aorists of {ἵστημι}
+
+{ἔστησα} is "I made stand", with an object. {ἔστην} is "I stood", without an object: {ἔστη ἐν μέσῳ} "he stood in the middle".
+
+## Compounds
+
+With a preposition in front they give very common verbs: {ἀφίημι} "leave, forgive", {παραδίδωμι} "hand over", {ἀνίστημι} "raise".
+>
+<es
+Un grupo pequeño y muy usado termina en {-μι}: {δίδωμι} «dar», {τίθημι} «poner», {ἵστημι} «poner en pie».
+
+## El presente
+
+La primera sílaba se repite con {ι}: {δί-δω-μι}, {τί-θη-μι}. En singular los finales son {-μι}, {-ς}, {-σι(ν)}: {δίδωμι}, {δίδως}, {δίδωσιν}. En plural la vocal es breve: {δίδομεν}, {δίδοτε}, {διδόασιν}.
+
+## El aoristo con {κ}
+
+En vez de {σ}, dos de ellos tienen {κ} en singular y, en el Nuevo Testamento, por lo general también en plural: {ἔδωκα} «di», {ἔδωκεν} «dio», {ἔθηκα} «puse», {ἔθηκεν} «puso». La repetición desaparece, porque pertenece al presente.
+
+## Los dos aoristos de {ἵστημι}
+
+{ἔστησα} es «puse en pie», con objeto. {ἔστην} es «me puse en pie», sin objeto: {ἔστη ἐν μέσῳ} «se puso en pie en medio».
+
+## Los compuestos
+
+Con preposición delante surgen verbos muy comunes: {ἀφίημι} «dejar, perdonar», {παραδίδωμι} «entregar», {ἀνίστημι} «levantar».
+>
+v δίδωμι: dar | to give | dar
+v τίθημι: pôr | to put | poner
+v ἵστημι: pôr de pé, ficar de pé | to make stand, to stand | poner en pie, estar en pie
+v ἀφίημι: deixar, perdoar | to leave, to forgive | dejar, perdonar
+v παραδίδωμι: entregar | to hand over | entregar
+v ἀνίστημι: levantar, ressuscitar | to raise, to rise | levantar, resucitar
+v εἰρήνη: paz | peace | paz
+v ψυχή: vida, alma | life, soul | vida, alma
+v πρόβατον: ovelha | sheep | oveja
+v ὑπέρ: por, em favor de (com genitivo) | for, on behalf of (with genitive) | por, en favor de (con genitivo)
+r Presente singular: {-μι}, {-ς}, {-σι(ν)}, com a primeira sílaba repetida. | Present singular: {-μι}, {-ς}, {-σι(ν)}, with the first syllable repeated. | Presente singular: {-μι}, {-ς}, {-σι(ν)}, con la primera sílaba repetida.
+r Aoristo com {κ}: {ἔδωκα}, {ἔθηκα}. | Aorist with {κ}: {ἔδωκα}, {ἔθηκα}. | Aoristo con {κ}: {ἔδωκα}, {ἔθηκα}.
+r {ἔστησα}: pus de pé. {ἔστην}: fiquei de pé. | {ἔστησα}: I made stand. {ἔστην}: I stood. | {ἔστησα}: puse en pie. {ἔστην}: me puse en pie.
+n Dois imperativos para guardar | Two imperatives to keep | Dos imperativos para guardar :: {δός} «dá!» vem de {δίδωμι}, e {ἄφες} «deixa! perdoa!» vem de {ἀφίημι}. Os dois são aoristos e estão no Pai-Nosso. | {δός} "give!" comes from {δίδωμι}, and {ἄφες} "leave! forgive!" comes from {ἀφίημι}. Both are aorists and stand in the Lord's Prayer. | {δός} «¡da!» viene de {δίδωμι}, y {ἄφες} «¡deja! ¡perdona!» viene de {ἀφίημι}. Los dos son aoristos y están en el Padrenuestro.
+x εἰρήνην τὴν ἐμὴν δίδωμι ὑμῖν [JHN.14.27] :: eirēnēn tēn emēn didōmi hymin :: A minha paz vos dou. | My peace I give to you. | Mi paz os doy.
+x τὸν υἱὸν τὸν μονογενῆ ἔδωκεν [JHN.3.16] :: ton hyion ton monogenē edōken :: Deu o Filho único. | He gave the only Son. | Dio al Hijo único.
+x ὁ ποιμὴν ὁ καλὸς τὴν ψυχὴν αὐτοῦ τίθησιν ὑπὲρ τῶν προβάτων [JHN.10.11] :: ho poimēn ho kalos tēn psychēn autou tithēsin hyper tōn probatōn :: O bom pastor dá a sua vida pelas ovelhas. | The good shepherd lays down his life for the sheep. | El buen pastor da su vida por las ovejas.
+x αὐτὸς ἔστη ἐν μέσῳ αὐτῶν [LUK.24.36] :: autos estē en mesō autōn :: Ele mesmo se pôs no meio deles. | He himself stood among them. | Él mismo se puso en medio de ellos.
+t O presente em -μι | The present in -μι | El presente en -μι
+h Pessoa | Person | Persona || δίδωμι || τίθημι || ἵστημι
+- eu | I | yo || δίδωμι || τίθημι || ἵστημι
+- tu | you (one) | tú || δίδως || τίθης || ἵστης
+- ele, ela | he, she, it | él, ella || δίδωσι(ν) || τίθησι(ν) || ἵστησι(ν)
+- nós | we | nosotros || δίδομεν || τίθεμεν || ἵσταμεν
+- vós | you (several) | vosotros || δίδοτε || τίθετε || ἵστατε
+- eles, elas | they | ellos, ellas || διδόασι(ν) || τιθέασι(ν) || ἱστᾶσι(ν)
+? {δίδωσιν} quer dizer: | {δίδωσιν} means: | {δίδωσιν} quiere decir: :: ele dá | he gives | él da ;; eles dão | they give | ellos dan ;; ele deu | he gave | él dio :: {-σιν} aqui é o final de «ele». «Eles dão» é {διδόασιν}, e «ele deu» é {ἔδωκεν}. | {-σιν} here is the "he" ending. "They give" is {διδόασιν}, and "he gave" is {ἔδωκεν}. | {-σιν} aquí es el final de «él». «Ellos dan» es {διδόασιν}, y «él dio» es {ἔδωκεν}.
+_ Ponha {δίδωμι} no aoristo, «eu»: ___ | Put {δίδωμι} in the aorist, "I": ___ | Pon {δίδωμι} en aoristo, «yo»: ___ :: ἔδωκα :: Aumento, sem repetição, e {κ} no lugar do {σ}. | Augment, no repeated syllable, and {κ} instead of {σ}. | Aumento, sin repetición, y {κ} en lugar de {σ}. :: {ἔ} + {δω} + {κα}: «dei». | {ἔ} + {δω} + {κα}: "I gave". | {ἔ} + {δω} + {κα}: «di».
+? Qual forma quer dizer «fiquei de pé», sem objeto? | Which form means "I stood", without an object? | ¿Qué forma quiere decir «me puse en pie», sin objeto? :: ἔστην ;; ἔστησα ;; ἵστημι :: {ἔστησα} pede objeto: «pus alguém de pé». {ἵστημι} é presente. | {ἔστησα} needs an object: "I made someone stand". {ἵστημι} is present. | {ἔστησα} pide objeto: «puse a alguien en pie». {ἵστημι} es presente.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: ἀφίημι = perdoar | to forgive | perdonar ;; παραδίδωμι = entregar | to hand over | entregar ;; τίθημι = pôr | to put | poner ;; ἀνίστημι = levantar | to raise | levantar :: A preposição da frente muda o sentido: {παρα-} com «dar» forma «entregar», {ἀν-} com «pôr de pé» forma «levantar». | The preposition in front changes the meaning: {παρα-} with "give" makes "hand over", {ἀν-} with "make stand" makes "raise". | La preposición de delante cambia el sentido: {παρα-} con «dar» forma «entregar», {ἀν-} con «poner en pie» forma «levantar».
+
+# A terceira declinação | The third declension | La tercera declinación
+~ σάρξ, σαρκός; πνεῦμα, πνεύματος
+@ nome
+% JHN.1.14, JHN.4.24, JHN.3.6, MAT.28.19
+<pt
+A terceira declinação reúne nomes dos três gêneros. O nominativo costuma esconder o radical; o genitivo o mostra.
+
+## Achar o radical
+
+Tire {-ος} do genitivo: {σάρξ}, {σαρκός} dá {σαρκ-} «carne». {πνεῦμα}, {πνεύματος} dá {πνευματ-} «espírito». Por isso o dicionário traz as duas formas.
+
+## Os finais
+
+Depois do radical vêm {-ος}, {-ι}, {-α} no singular e {-ες}, {-ων}, {-σι(ν)}, {-ας} no plural: {σαρκός}, {σαρκί}, {σάρκα}. No dativo plural o {σ} se funde: {σαρκ} + {σίν} dá {σαρξίν}.
+
+## Neutros em {-μα}
+
+São muitos: {ὄνομα} «nome», {σῶμα} «corpo», {αἷμα} «sangue», {θέλημα} «vontade». Nominativo e acusativo são iguais, e o plural é em {-ατα}: {ὀνόματα}.
+
+## Família
+
+{πατήρ} «pai» perde o {ε} em alguns casos: {πατρός}, {πατρί}, mas {πατέρα}. Assim também {μήτηρ} «mãe».
+
+## Nomes como {πόλις}
+
+{πόλις} «cidade» e {πίστις} «fé» têm genitivo em {-εως}: {πόλεως}, {πίστεως}. São femininos.
+>
+<en
+The third declension gathers nouns of all three genders. The nominative tends to hide the stem; the genitive shows it.
+
+## Finding the stem
+
+Take {-ος} off the genitive: {σάρξ}, {σαρκός} gives {σαρκ-} "flesh". {πνεῦμα}, {πνεύματος} gives {πνευματ-} "spirit". That is why the dictionary lists both forms.
+
+## The endings
+
+After the stem come {-ος}, {-ι}, {-α} in the singular and {-ες}, {-ων}, {-σι(ν)}, {-ας} in the plural: {σαρκός}, {σαρκί}, {σάρκα}. In the dative plural the {σ} merges: {σαρκ} + {σίν} gives {σαρξίν}.
+
+## Neuters in {-μα}
+
+There are many: {ὄνομα} "name", {σῶμα} "body", {αἷμα} "blood", {θέλημα} "will". Nominative and accusative are the same, and the plural is in {-ατα}: {ὀνόματα}.
+
+## Family
+
+{πατήρ} "father" loses its {ε} in some cases: {πατρός}, {πατρί}, but {πατέρα}. {μήτηρ} "mother" does the same.
+
+## Nouns like {πόλις}
+
+{πόλις} "city" and {πίστις} "faith" have a genitive in {-εως}: {πόλεως}, {πίστεως}. They are feminine.
+>
+<es
+La tercera declinación reúne nombres de los tres géneros. El nominativo suele esconder la raíz; el genitivo la muestra.
+
+## Hallar la raíz
+
+Quita {-ος} del genitivo: {σάρξ}, {σαρκός} da {σαρκ-} «carne». {πνεῦμα}, {πνεύματος} da {πνευματ-} «espíritu». Por eso el diccionario trae las dos formas.
+
+## Los finales
+
+Tras la raíz vienen {-ος}, {-ι}, {-α} en singular y {-ες}, {-ων}, {-σι(ν)}, {-ας} en plural: {σαρκός}, {σαρκί}, {σάρκα}. En el dativo plural la {σ} se funde: {σαρκ} + {σίν} da {σαρξίν}.
+
+## Neutros en {-μα}
+
+Son muchos: {ὄνομα} «nombre», {σῶμα} «cuerpo», {αἷμα} «sangre», {θέλημα} «voluntad». Nominativo y acusativo son iguales, y el plural es en {-ατα}: {ὀνόματα}.
+
+## Familia
+
+{πατήρ} «padre» pierde la {ε} en algunos casos: {πατρός}, {πατρί}, pero {πατέρα}. Así también {μήτηρ} «madre».
+
+## Nombres como {πόλις}
+
+{πόλις} «ciudad» y {πίστις} «fe» tienen genitivo en {-εως}: {πόλεως}, {πίστεως}. Son femeninos.
+>
+v σάρξ: carne | flesh | carne
+v πνεῦμα: espírito, vento | spirit, wind | espíritu, viento
+v ὄνομα: nome | name | nombre
+v σῶμα: corpo | body | cuerpo
+v αἷμα: sangue | blood | sangre
+v μήτηρ: mãe | mother | madre
+v πόλις: cidade | city | ciudad
+v πίστις: fé | faith | fe
+v χάρις: graça | grace | gracia
+v ὕδωρ: água | water | agua
+v νύξ: noite | night | noche
+r Radical: genitivo singular sem {-ος}. | Stem: genitive singular without {-ος}. | Raíz: genitivo singular sin {-ος}.
+r Nomes em {-μα}, genitivo {-ματος}, são neutros. | Nouns in {-μα}, genitive {-ματος}, are neuter. | Los nombres en {-μα}, genitivo {-ματος}, son neutros.
+r Nomes em {-ις}, genitivo {-εως}, são quase todos femininos. | Nouns in {-ις}, genitive {-εως}, are nearly all feminine. | Los nombres en {-ις}, genitivo {-εως}, son casi todos femeninos.
+n Espírito e vento | Spirit and wind | Espíritu y viento :: {πνεῦμα} pode ser «espírito» ou «vento». Em João 3:8 a mesma palavra aparece com os dois sentidos. O artigo é {τό}, porque o gênero da palavra é neutro; isso é gramática, não descrição. | {πνεῦμα} can be "spirit" or "wind". In John 3:8 the same word appears in both senses. The article is {τό}, because the word is grammatically neuter; that is grammar, not description. | {πνεῦμα} puede ser «espíritu» o «viento». En Juan 3:8 la misma palabra aparece con los dos sentidos. El artículo es {τό}, porque el género de la palabra es neutro; eso es gramática, no descripción.
+x καὶ ὁ λόγος σὰρξ ἐγένετο [JHN.1.14] :: kai ho logos sarx egeneto :: E a Palavra se fez carne. | And the Word became flesh. | Y la Palabra se hizo carne.
+x πνεῦμα ὁ θεός [JHN.4.24] :: pneuma ho theos :: Deus é espírito. | God is spirit. | Dios es espíritu.
+x τὸ γεγεννημένον ἐκ τῆς σαρκὸς σάρξ ἐστιν [JHN.3.6] :: to gegennēmenon ek tēs sarkos sarx estin :: O que nasceu da carne é carne. | What is born of the flesh is flesh. | Lo que ha nacido de la carne es carne.
+x εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος [MAT.28.19] :: eis to onoma tou patros kai tou hyiou kai tou hagiou pneumatos :: em nome do Pai e do Filho e do Espírito Santo | in the name of the Father and of the Son and of the Holy Spirit | en el nombre del Padre y del Hijo y del Espíritu Santo
+t A terceira declinação | The third declension | La tercera declinación
+h Caso | Case | Caso || σάρξ || πνεῦμα || πατήρ || πόλις
+- nominativo singular | nominative singular | nominativo singular || σάρξ || πνεῦμα || πατήρ || πόλις
+- genitivo singular | genitive singular | genitivo singular || σαρκός || πνεύματος || πατρός || πόλεως
+- dativo singular | dative singular | dativo singular || σαρκί || πνεύματι || πατρί || πόλει
+- acusativo singular | accusative singular | acusativo singular || σάρκα || πνεῦμα || πατέρα || πόλιν
+- nominativo plural | nominative plural | nominativo plural || σάρκες || πνεύματα || πατέρες || πόλεις
+- genitivo plural | genitive plural | genitivo plural || σαρκῶν || πνευμάτων || πατέρων || πόλεων
+- dativo plural | dative plural | dativo plural || σαρξί(ν) || πνεύμασι(ν) || πατράσι(ν) || πόλεσι(ν)
+- acusativo plural | accusative plural | acusativo plural || σάρκας || πνεύματα || πατέρας || πόλεις
+? Que forma mostra o radical de {σάρξ}? | Which form shows the stem of {σάρξ}? | ¿Qué forma muestra la raíz de {σάρξ}? :: o genitivo {σαρκός} | the genitive {σαρκός} | el genitivo {σαρκός} ;; o nominativo {σάρξ} | the nominative {σάρξ} | el nominativo {σάρξ} ;; o dativo plural {σαρξίν} | the dative plural {σαρξίν} | el dativo plural {σαρξίν} :: Sem o {-ος} fica {σαρκ-}. No nominativo e no dativo plural o {κ} está fundido com o {σ}. | Without {-ος} you have {σαρκ-}. In the nominative and the dative plural the {κ} is merged with {σ}. | Sin {-ος} queda {σαρκ-}. En el nominativo y en el dativo plural la {κ} está fundida con la {σ}.
+_ Ponha {πατήρ} no genitivo singular: «ὁ υἱὸς τοῦ ___». | Put {πατήρ} in the genitive singular: "ὁ υἱὸς τοῦ ___". | Pon {πατήρ} en genitivo singular: «ὁ υἱὸς τοῦ ___». :: πατρός ;; πατρὸς :: O {ε} do radical some. | The {ε} of the stem disappears. | La {ε} de la raíz desaparece. :: {πατρ-} + {-ός}: {ὁ υἱὸς τοῦ πατρός} «o filho do pai». | {πατρ-} + {-ός}: {ὁ υἱὸς τοῦ πατρός} "the son of the father". | {πατρ-} + {-ός}: {ὁ υἱὸς τοῦ πατρός} «el hijo del padre».
+? Qual artigo acompanha {ὄνομα} no nominativo? | Which article goes with {ὄνομα} in the nominative? | ¿Qué artículo acompaña a {ὄνομα} en nominativo? :: τό ;; ἡ ;; ὁ :: Os nomes em {-μα} com genitivo em {-ματος} são neutros. | Nouns in {-μα} with a genitive in {-ματος} are neuter. | Los nombres en {-μα} con genitivo en {-ματος} son neutros.
+& Ligue o nominativo ao genitivo. | Match the nominative with the genitive. | Une el nominativo con el genitivo. :: πνεῦμα = πνεύματος ;; σάρξ = σαρκός ;; πόλις = πόλεως ;; μήτηρ = μητρός :: O genitivo revela o radical que o nominativo esconde. | The genitive reveals the stem that the nominative hides. | El genitivo revela la raíz que el nominativo esconde.
+
+# Os pronomes pessoais | Personal pronouns | Los pronombres personales
+~ ἐγώ, σύ, αὐτός
+@ pron
+% JHN.15.16, 1CO.12.5, 1TH.4.16, JHN.1.5
+<pt
+Os pronomes também têm casos.
+
+## Eu e tu
+
+{ἐγώ} «eu» tem {μου} «meu, de mim», {μοι} «a mim», {με} «me». {σύ} «tu» tem {σου}, {σοι}, {σε}. As formas {ἐμοῦ}, {ἐμοί}, {ἐμέ}, e também {σοῦ}, {σοί}, {σέ} com acento, dão mais força e são comuns depois de preposição.
+
+## Nós e vós
+
+{ἡμεῖς} «nós» e {ὑμεῖς} «vós» só diferem na primeira letra. {η} é «nós», {υ} é «vós»: {ἡμῶν} «nosso», {ὑμῶν} «vosso».
+
+## O possessivo
+
+Para «meu pai» o grego diz «o pai de mim»: {ὁ πατήρ μου}.
+
+## Os três usos de {αὐτός}
+
+Sozinho, fora do nominativo, {αὐτός} é o nosso «ele, ela»: {αὐτόν} «o», {αὐτῇ} «a ela», {αὐτοῦ} «dele». Junto de um nome, mas sem artigo logo antes, é «mesmo, em pessoa»: {αὐτὸς ὁ κύριος} «o próprio Senhor». Logo depois do artigo, é «o mesmo»: {ὁ αὐτὸς κύριος} «o mesmo Senhor».
+
+## O gênero segue a palavra
+
+{αὐτό} em João 1:5 retoma {τὸ φῶς}, neutro, embora em português se diga «ela», a luz.
+>
+<en
+Pronouns have cases too.
+
+## I and you
+
+{ἐγώ} "I" has {μου} "my, of me", {μοι} "to me", {με} "me". {σύ} "you" has {σου}, {σοι}, {σε}. The forms {ἐμοῦ}, {ἐμοί}, {ἐμέ}, and also {σοῦ}, {σοί}, {σέ} with an accent, are stronger and are common after prepositions.
+
+## We and you (several)
+
+{ἡμεῖς} "we" and {ὑμεῖς} "you" differ only in the first letter. {η} is "we", {υ} is "you": {ἡμῶν} "our", {ὑμῶν} "your".
+
+## The possessive
+
+For "my father" Greek says "the father of me": {ὁ πατήρ μου}.
+
+## The three uses of {αὐτός}
+
+Alone and outside the nominative, {αὐτός} is our "him, her, it": {αὐτόν} "him", {αὐτῇ} "to her", {αὐτοῦ} "his". Next to a noun but without an article right before it, it is "himself": {αὐτὸς ὁ κύριος} "the Lord himself". Right after the article, it is "the same": {ὁ αὐτὸς κύριος} "the same Lord".
+
+## Gender follows the word
+
+{αὐτό} in John 1:5 refers back to {τὸ φῶς}, a neuter; here English "it" fits well.
+>
+<es
+Los pronombres también tienen casos.
+
+## Yo y tú
+
+{ἐγώ} «yo» tiene {μου} «mi, de mí», {μοι} «a mí», {με} «me». {σύ} «tú» tiene {σου}, {σοι}, {σε}. Las formas {ἐμοῦ}, {ἐμοί}, {ἐμέ}, y también {σοῦ}, {σοί}, {σέ} con acento, dan más fuerza y son comunes tras preposición.
+
+## Nosotros y vosotros
+
+{ἡμεῖς} «nosotros» y {ὑμεῖς} «vosotros» solo difieren en la primera letra. {η} es «nosotros», {υ} es «vosotros»: {ἡμῶν} «nuestro», {ὑμῶν} «vuestro».
+
+## El posesivo
+
+Para «mi padre» el griego dice «el padre de mí»: {ὁ πατήρ μου}.
+
+## Los tres usos de {αὐτός}
+
+Solo y fuera del nominativo, {αὐτός} es nuestro «él, ella»: {αὐτόν} «lo», {αὐτῇ} «a ella», {αὐτοῦ} «de él». Junto a un nombre, pero sin artículo justo antes, es «mismo, en persona»: {αὐτὸς ὁ κύριος} «el Señor mismo». Justo después del artículo, es «el mismo» de identidad: {ὁ αὐτὸς κύριος} «el mismo Señor».
+
+## El género sigue a la palabra
+
+{αὐτό} en Juan 1:5 retoma {τὸ φῶς}, neutro, aunque en español se diga «ella», la luz.
+>
+v ἡμεῖς: nós | we | nosotros
+v ὑμεῖς: vós, vocês | you (several) | vosotros, ustedes
+v αὐτός: ele; mesmo | he; self, same | él; mismo
+v μου=ἐγώ: meu, de mim | my, of me | mi, de mí
+v σε=σύ: te | you (object) | te
+v ἐκλέγομαι: escolher | to choose | escoger
+v καταλαμβάνω: alcançar, dominar | to seize, to overcome | alcanzar, dominar
+v οὕτως: assim | thus, so | así
+v πρός: para, junto de (com acusativo) | to, with (with accusative) | hacia, junto a (con acusativo)
+r {ἡμ-} é «nós»; {ὑμ-} é «vós». | {ἡμ-} is "we"; {ὑμ-} is "you" (several). | {ἡμ-} es «nosotros»; {ὑμ-} es «vosotros».
+r Pronome sujeito aparece para destacar ou contrastar. | A subject pronoun appears for emphasis or contrast. | El pronombre sujeto aparece para destacar o contrastar.
+r {αὐτὸς ὁ}: «o próprio». {ὁ αὐτός}: «o mesmo». | {αὐτὸς ὁ}: "himself". {ὁ αὐτός}: "the same". | {αὐτὸς ὁ}: «él en persona». {ὁ αὐτός}: «el mismo, no otro».
+n {Αὐτός} como sujeito | {Αὐτός} as a subject | {Αὐτός} como sujeto :: No nominativo e sem nome, {αὐτός} dá destaque: «ele mesmo» ou apenas «ele», com força. Em 1 João 4:19, {αὐτὸς πρῶτος ἠγάπησεν ἡμᾶς} é «ele nos amou primeiro». | In the nominative without a noun, {αὐτός} gives emphasis: "he himself" or just a strong "he". In 1 John 4:19, {αὐτὸς πρῶτος ἠγάπησεν ἡμᾶς} is "he loved us first". | En nominativo y sin nombre, {αὐτός} da énfasis: «él mismo» o solo «él», con fuerza. En 1 Juan 4:19, {αὐτὸς πρῶτος ἠγάπησεν ἡμᾶς} es «él nos amó primero».
+x οὐχ ὑμεῖς με ἐξελέξασθε, ἀλλ’ ἐγὼ ἐξελεξάμην ὑμᾶς [JHN.15.16] :: ouch hymeis me exelexasthe, all’ egō exelexamēn hymas :: Não fostes vós que me escolhestes; fui eu que vos escolhi. | You did not choose me, but I chose you. | No me escogisteis vosotros a mí, sino que yo os escogí a vosotros.
+x ὁ αὐτὸς κύριος [1CO.12.5] :: ho autos kyrios :: o mesmo Senhor | the same Lord | el mismo Señor
+x αὐτὸς ὁ κύριος … καταβήσεται ἀπ’ οὐρανοῦ [1TH.4.16] :: autos ho kyrios … katabēsetai ap’ ouranou :: O próprio Senhor descerá do céu. | The Lord himself will come down from heaven. | El Señor mismo descenderá del cielo.
+x ἡ σκοτία αὐτὸ οὐ κατέλαβεν [JHN.1.5] :: hē skotia auto ou katelaben :: A escuridão não a dominou. | The darkness did not overcome it. | La oscuridad no la dominó.
+t Os pronomes pessoais | Personal pronouns | Los pronombres personales
+h Caso | Case | Caso || eu | I | yo || tu | you (one) | tú || nós | we | nosotros || vós | you (several) | vosotros
+- nominativo | nominative | nominativo || ἐγώ || σύ || ἡμεῖς || ὑμεῖς
+- genitivo | genitive | genitivo || ἐμοῦ, μου || σοῦ, σου || ἡμῶν || ὑμῶν
+- dativo | dative | dativo || ἐμοί, μοι || σοί, σοι || ἡμῖν || ὑμῖν
+- acusativo | accusative | acusativo || ἐμέ, με || σέ, σε || ἡμᾶς || ὑμᾶς
+t αὐτός: ele, ela, isso | αὐτός: he, she, it | αὐτός: él, ella, ello
+h Caso | Case | Caso || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro
+- nominativo singular | nominative singular | nominativo singular || αὐτός || αὐτή || αὐτό
+- genitivo singular | genitive singular | genitivo singular || αὐτοῦ || αὐτῆς || αὐτοῦ
+- dativo singular | dative singular | dativo singular || αὐτῷ || αὐτῇ || αὐτῷ
+- acusativo singular | accusative singular | acusativo singular || αὐτόν || αὐτήν || αὐτό
+- nominativo plural | nominative plural | nominativo plural || αὐτοί || αὐταί || αὐτά
+- genitivo plural | genitive plural | genitivo plural || αὐτῶν || αὐτῶν || αὐτῶν
+- dativo plural | dative plural | dativo plural || αὐτοῖς || αὐταῖς || αὐτοῖς
+- acusativo plural | accusative plural | acusativo plural || αὐτούς || αὐτάς || αὐτά
+? {ὁ αὐτὸς λόγος} quer dizer: | {ὁ αὐτὸς λόγος} means: | {ὁ αὐτὸς λόγος} quiere decir: :: a mesma palavra | the same word | la misma palabra, no otra ;; a palavra dele | his word | la palabra de él ;; a própria palavra, em si | the word itself | la palabra en sí :: Logo depois do artigo, {αὐτός} é «o mesmo». «A palavra em si» seria {αὐτὸς ὁ λόγος}. | Right after the article, {αὐτός} is "the same". "The word itself" would be {αὐτὸς ὁ λόγος}. | Justo tras el artículo, {αὐτός} es «el mismo, no otro». «La palabra en sí» sería {αὐτὸς ὁ λόγος}.
+_ Complete com «nosso», genitivo de {ἡμεῖς}: «ὁ πατὴρ ___». | Fill in "our", the genitive of {ἡμεῖς}: "ὁ πατὴρ ___". | Completa con «nuestro», genitivo de {ἡμεῖς}: «ὁ πατὴρ ___». :: ἡμῶν :: O final é o do genitivo plural. | The ending is that of the genitive plural. | El final es el del genitivo plural. :: {ἡμῶν} é «de nós». Com {υ}, {ὑμῶν}, seria «de vós». | {ἡμῶν} is "of us". With {υ}, {ὑμῶν}, it would be "of you". | {ἡμῶν} es «de nosotros». Con {υ}, {ὑμῶν}, sería «de vosotros».
+? Em {ἡ σκοτία αὐτὸ οὐ κατέλαβεν}, {αὐτό} retoma: | In {ἡ σκοτία αὐτὸ οὐ κατέλαβεν}, {αὐτό} refers to: | En {ἡ σκοτία αὐτὸ οὐ κατέλαβεν}, {αὐτό} retoma: :: τὸ φῶς ;; ἡ σκοτία ;; ὁ λόγος :: {αὐτό} é neutro, e o único nome neutro entre os três é {φῶς}. | {αὐτό} is neuter, and the only neuter noun of the three is {φῶς}. | {αὐτό} es neutro, y el único nombre neutro de los tres es {φῶς}.
+& Ligue o pronome ao sentido. | Match the pronoun with its meaning. | Une el pronombre con su sentido. :: μοι = a mim | to me | a mí ;; ἡμῖν = a nós | to us | a nosotros ;; ὑμῖν = a vós | to you (several) | a vosotros ;; αὐτῇ = a ela | to her | a ella :: Todos são dativos, o caso de «a quem». | All are datives, the "to whom" case. | Todos son dativos, el caso de «a quién».
+
+# O perfeito | The perfect | El perfecto
+~ πεπίστευκα, γέγραπται, τετέλεσται
+@ verbo
+% JHN.11.27, JHN.19.30, 2TI.4.7, JHN.20.18, MAT.4.4
+<pt
+O perfeito olha para um estado presente que resulta de algo anterior.
+
+## A forma
+
+A primeira consoante se repete com {ε}, e no ativo entra um {κ}: {λύω}, {λέλυκα}; {πιστεύω}, {πεπίστευκα} «cri e creio». Essa repetição se chama redobro. As consoantes {φ}, {θ}, {χ} se repetem como {π}, {τ}, {κ}: {φανερόω}, {πεφανέρωκα}. Verbo que começa por vogal a alonga.
+
+## O sentido
+
+{γέγραπται} é «está escrito»: foi escrito, e o texto está aí. {τετέλεσται} é «está consumado». A tradução varia: «tenho crido», «creio», «está escrito». Escolha pelo contexto.
+
+## Perfeito e aoristo
+
+O aoristo {ἔγραψα} conta o fato: «escrevi». O perfeito {γέγραφα} põe a atenção no resultado.
+
+## Perfeitos sem {κ}
+
+Alguns não têm {κ}: {γέγονα} de {γίνομαι}, {ἀκήκοα} «tenho ouvido» de {ἀκούω}. {ἑώρακα} «tenho visto» vem de {ὁράω}.
+>
+<en
+The perfect looks at a present state that results from something earlier.
+
+## The form
+
+The first consonant is repeated with {ε}, and the active adds {κ}: {λύω}, {λέλυκα}; {πιστεύω}, {πεπίστευκα} "I have come to believe". This repetition is called reduplication. The consonants {φ}, {θ}, {χ} are repeated as {π}, {τ}, {κ}: {φανερόω}, {πεφανέρωκα}. A verb that begins with a vowel lengthens it.
+
+## The meaning
+
+{γέγραπται} is "it is written": it was written, and the text stands. {τετέλεσται} is "it is finished". The translation varies: "I have believed", "I believe", "it is written". Choose by the context.
+
+## Perfect and aorist
+
+The aorist {ἔγραψα} reports the fact: "I wrote". The perfect {γέγραφα} turns attention to the result. English "I have written" is often close, though not always.
+
+## Perfects without {κ}
+
+Some have no {κ}: {γέγονα} from {γίνομαι}, {ἀκήκοα} "I have heard" from {ἀκούω}. {ἑώρακα} "I have seen" comes from {ὁράω}.
+>
+<es
+El perfecto mira a un estado presente que resulta de algo anterior.
+
+## La forma
+
+La primera consonante se repite con {ε}, y en el activo entra una {κ}: {λύω}, {λέλυκα}; {πιστεύω}, {πεπίστευκα} «he creído y creo». Esa repetición se llama reduplicación. Las consonantes {φ}, {θ}, {χ} se repiten como {π}, {τ}, {κ}: {φανερόω}, {πεφανέρωκα}. El verbo que empieza por vocal la alarga.
+
+## El sentido
+
+{γέγραπται} es «está escrito»: fue escrito, y el texto está ahí. {τετέλεσται} es «está cumplido». La traducción varía: «he creído», «creo», «está escrito». Elige por el contexto.
+
+## Perfecto y aoristo
+
+El aoristo {ἔγραψα} cuenta el hecho: «escribí». El perfecto {γέγραφα} pone la atención en el resultado.
+
+## Perfectos sin {κ}
+
+Algunos no tienen {κ}: {γέγονα} de {γίνομαι}, {ἀκήκοα} «he oído» de {ἀκούω}. {ἑώρακα} «he visto» viene de {ὁράω}.
+>
+v τελέω: terminar, cumprir | to finish, to complete | terminar, cumplir
+v ὁράω: ver | to see | ver
+v τηρέω: guardar | to keep | guardar
+v φανερόω: manifestar | to reveal, to make known | manifestar
+v δρόμος: corrida | race, course | carrera
+v Χριστός: Cristo, ungido | Christ, anointed one | Cristo, ungido
+v γέγραπται=γράφω: está escrito | it is written | está escrito
+v γέγονα=γίνομαι: tornei-me | I have become | he llegado a ser
+v ἀκήκοα=ἀκούω: tenho ouvido | I have heard | he oído
+r Perfeito ativo: redobro com {ε} + radical + {-κα}. | Perfect active: reduplication with {ε} + stem + {-κα}. | Perfecto activo: reduplicación con {ε} + raíz + {-κα}.
+r Aoristo conta o fato; perfeito mostra o estado que resulta dele. | The aorist reports the fact; the perfect shows the state that results. | El aoristo cuenta el hecho; el perfecto muestra el estado que resulta.
+r {φ}, {θ}, {χ} se redobram como {π}, {τ}, {κ}. | {φ}, {θ}, {χ} are reduplicated as {π}, {τ}, {κ}. | {φ}, {θ}, {χ} se reduplican como {π}, {τ}, {κ}.
+n Aumento ou redobro | Augment or reduplication | Aumento o reduplicación :: Verbo cujo radical começa por duas consoantes muitas vezes tem só {ε-} no perfeito: {ἔγνωκα} «conheço, tenho conhecido», de {γινώσκω}. O {κ} é a pista. Mas {ἔδωκα} e {ἔθηκα} também têm {κ} e são aoristos; os perfeitos são {δέδωκα} e {τέθεικα}. | A verb whose stem begins with two consonants often has just {ε-} in the perfect: {ἔγνωκα} "I have come to know", from {γινώσκω}. The {κ} is the clue. But {ἔδωκα} and {ἔθηκα} also have {κ} and are aorists; the perfects are {δέδωκα} and {τέθεικα}. | El verbo cuya raíz empieza por dos consonantes tiene muchas veces solo {ε-} en el perfecto: {ἔγνωκα} «conozco, he conocido», de {γινώσκω}. La {κ} es la pista. Pero {ἔδωκα} y {ἔθηκα} también tienen {κ} y son aoristos; los perfectos son {δέδωκα} y {τέθεικα}.
+x ἐγὼ πεπίστευκα ὅτι σὺ εἶ ὁ Χριστός [JHN.11.27] :: egō pepisteuka hoti sy ei ho Christos :: Eu creio que tu és o Cristo. | I have come to believe that you are the Christ. | Yo he creído que tú eres el Cristo.
+x εἶπεν· τετέλεσται [JHN.19.30] :: eipen: tetelestai :: Ele disse: «Está consumado». | He said, "It is finished". | Dijo: «Está cumplido».
+x τὸν δρόμον τετέλεκα, τὴν πίστιν τετήρηκα [2TI.4.7] :: ton dromon teteleka, tēn pistin tetērēka :: Terminei a corrida, guardei a fé. | I have finished the race, I have kept the faith. | He terminado la carrera, he guardado la fe.
+x ἑώρακα τὸν κύριον [JHN.20.18] :: heōraka ton kyrion :: Vi o Senhor. | I have seen the Lord. | He visto al Señor.
+t O perfeito ativo | The perfect active | El perfecto activo
+h Pessoa | Person | Persona || λύω || πιστεύω
+- eu | I | yo || λέλυκα || πεπίστευκα
+- tu | you (one) | tú || λέλυκας || πεπίστευκας
+- ele, ela | he, she, it | él, ella || λέλυκε(ν) || πεπίστευκε(ν)
+- nós | we | nosotros || λελύκαμεν || πεπιστεύκαμεν
+- vós | you (several) | vosotros || λελύκατε || πεπιστεύκατε
+- eles, elas | they | ellos, ellas || λελύκασι(ν) || πεπιστεύκασι(ν)
+? {γέγραπται} põe a atenção em quê? | What does {γέγραπται} draw attention to? | ¿En qué pone la atención {γέγραπται}? :: no estado presente: está escrito | the present state: it is written | el estado presente: está escrito ;; no ato de escrever em andamento | the act of writing in progress | el acto de escribir en curso ;; num texto que será escrito | a text that will be written | un texto que será escrito :: O redobro {γε-} marca o perfeito, que olha para o resultado que permanece. | The reduplication {γε-} marks the perfect, which looks at the result that stands. | La reduplicación {γε-} marca el perfecto, que mira al resultado que permanece.
+_ Ponha {λύω} no perfeito ativo, «eu»: ___ | Put {λύω} in the perfect active, "I": ___ | Pon {λύω} en perfecto activo, «yo»: ___ :: λέλυκα :: Redobre o {λ} com {ε} e acrescente o final com {κ}. | Repeat the {λ} with {ε} and add the ending with {κ}. | Repite la {λ} con {ε} y añade el final con {κ}. :: {λε} + {λυ} + {κα}: «tenho soltado, soltei». | {λε} + {λυ} + {κα}: "I have loosed". | {λε} + {λυ} + {κα}: «he soltado».
+? Qual destas formas é perfeito? | Which of these forms is a perfect? | ¿Cuál de estas formas es perfecto? :: δέδωκα ;; ἔδωκα ;; δίδωμι :: {δέδωκα} tem redobro com {ε}. {ἔδωκα} tem aumento e é aoristo; {δίδωμι} é presente, com {ι}. | {δέδωκα} has reduplication with {ε}. {ἔδωκα} has an augment and is aorist; {δίδωμι} is present, with {ι}. | {δέδωκα} tiene reduplicación con {ε}. {ἔδωκα} tiene aumento y es aoristo; {δίδωμι} es presente, con {ι}.
+& Ligue o perfeito ao verbo do dicionário. | Match the perfect with the dictionary verb. | Une el perfecto con el verbo del diccionario. :: ἑώρακα = ὁράω ;; ἀκήκοα = ἀκούω ;; γέγονα = γίνομαι ;; ἔγνωκα = γινώσκω :: São perfeitos frequentes que não seguem o modelo de {λέλυκα}; aprenda-os inteiros. | These are frequent perfects that do not follow the pattern of {λέλυκα}; learn them whole. | Son perfectos frecuentes que no siguen el modelo de {λέλυκα}; apréndelos enteros.
+
+# Comparar, e uma leitura: Marcos 1:7-8 | Comparing, and a reading: Mark 1:7-8 | Comparar, y una lectura: Marcos 1:7-8
+~ ἰσχυρός, ἰσχυρότερος; μέγας, μείζων
+@ verbo
+% MRK.1.7-8, JHN.14.28, MAT.11.11
+<pt
+O comparativo diz «mais forte», «maior».
+
+## A forma
+
+A regular é {-τερος}: {ἰσχυρός} «forte», {ἰσχυρότερος} «mais forte». {μέγας} «grande» tem {μείζων} «maior», {πολύς} «muito» tem {πλείων} «mais», {ἀγαθός} tem {κρείττων} «melhor».
+
+## «Do que»
+
+O segundo termo vai no genitivo: {μείζων μου} «maior do que eu». Também se usa {ἤ} «do que», com o mesmo caso nos dois termos.
+
+## A leitura
+
+João Batista fala em Marcos 1:7: {ἔρχεται ὁ ἰσχυρότερός μου ὀπίσω μου}. O verbo {ἔρχεται} vem primeiro. O sujeito é o comparativo com artigo, «o mais forte». O primeiro {μου} é o termo da comparação, «do que eu»; o segundo depende de {ὀπίσω} «depois de».
+
+No versículo 8 há dois contrastes. {ἐγώ} se opõe a {αὐτός}, e {ἐβάπτισα}, aoristo, se opõe a {βαπτίσει}, futuro: o radical {βαπτι-}, um {σ} e os finais do presente. O meio também muda: {ὕδατι} «com água», dativo sem preposição, e {ἐν πνεύματι ἁγίῳ} «em Espírito Santo».
+>
+<en
+The comparative says "stronger", "greater".
+
+## The form
+
+The regular one is {-τερος}: {ἰσχυρός} "strong", {ἰσχυρότερος} "stronger". {μέγας} "great" has {μείζων} "greater", {πολύς} "much" has {πλείων} "more", {ἀγαθός} has {κρείττων} "better".
+
+## "Than"
+
+The second term goes in the genitive: {μείζων μου} "greater than I". Greek also uses {ἤ} "than", with the same case on both sides.
+
+## The reading
+
+John the Baptist speaks in Mark 1:7: {ἔρχεται ὁ ἰσχυρότερός μου ὀπίσω μου}. The verb {ἔρχεται} comes first. The subject is the comparative with an article, "the stronger one". The first {μου} is the term of comparison, "than I"; the second depends on {ὀπίσω} "after".
+
+Verse 8 has two contrasts. {ἐγώ} stands against {αὐτός}, and {ἐβάπτισα}, an aorist, against {βαπτίσει}, a future: the stem {βαπτι-}, a {σ} and the endings of the present. The means changes too: {ὕδατι} "with water", a dative without preposition, and {ἐν πνεύματι ἁγίῳ} "in the Holy Spirit".
+>
+<es
+El comparativo dice «más fuerte», «mayor».
+
+## La forma
+
+La regular es {-τερος}: {ἰσχυρός} «fuerte», {ἰσχυρότερος} «más fuerte». {μέγας} «grande» tiene {μείζων} «mayor», {πολύς} «mucho» tiene {πλείων} «más», {ἀγαθός} tiene {κρείττων} «mejor».
+
+## «Que»
+
+El segundo término va en genitivo: {μείζων μου} «mayor que yo». También se usa {ἤ} «que», con el mismo caso en los dos términos.
+
+## La lectura
+
+Juan el Bautista habla en Marcos 1:7: {ἔρχεται ὁ ἰσχυρότερός μου ὀπίσω μου}. El verbo {ἔρχεται} va primero. El sujeto es el comparativo con artículo, «el más fuerte». El primer {μου} es el término de la comparación, «que yo»; el segundo depende de {ὀπίσω} «detrás de».
+
+En el versículo 8 hay dos contrastes. {ἐγώ} se opone a {αὐτός}, y {ἐβάπτισα}, aoristo, se opone a {βαπτίσει}, futuro: la raíz {βαπτι-}, una {σ} y los finales del presente. El medio también cambia: {ὕδατι} «con agua», dativo sin preposición, y {ἐν πνεύματι ἁγίῳ} «en Espíritu Santo».
+>
+v ἰσχυρός: forte | strong | fuerte
+v μέγας: grande | great, large | grande
+v μείζων=μέγας: maior | greater | mayor
+v πολύς: muito | much, many | mucho
+v μικρός: pequeno | small | pequeño
+v ὀπίσω: atrás de, depois de | behind, after | detrás de
+v ἱκανός: digno, capaz | worthy, sufficient | digno, capaz
+v ἱμάς: correia | strap, thong | correa
+v ὑπόδημα: sandália | sandal | sandalia
+v ἤ: ou; do que | or; than | o; que
+r Comparativo regular: {-τερος}, {-τέρα}, {-τερον}. | Regular comparative: {-τερος}, {-τέρα}, {-τερον}. | Comparativo regular: {-τερος}, {-τέρα}, {-τερον}.
+r «Do que»: genitivo, ou {ἤ} com o mesmo caso. | "Than": genitive, or {ἤ} with the same case. | «Que»: genitivo, o {ἤ} con el mismo caso.
+r O dativo sem preposição pode indicar o meio: {ὕδατι} «com água». | A dative without preposition can show the means: {ὕδατι} "with water". | El dativo sin preposición puede indicar el medio: {ὕδατι} «con agua».
+n Comparativo com sentido de superlativo | Comparative with superlative sense | Comparativo con sentido de superlativo :: No Novo Testamento o comparativo às vezes vale por «o mais… de todos». Em Marcos 9:34 os discípulos discutem {τίς μείζων}, «quem era o maior». | In the New Testament the comparative sometimes stands for "the most… of all". In Mark 9:34 the disciples argue about {τίς μείζων}, "who was the greatest". | En el Nuevo Testamento el comparativo vale a veces por «el más… de todos». En Marcos 9:34 los discípulos discuten {τίς μείζων}, «quién era el mayor».
+x ἔρχεται ὁ ἰσχυρότερός μου ὀπίσω μου [MRK.1.7] :: erchetai ho ischyroteros mou opisō mou :: Depois de mim vem aquele que é mais forte do que eu. | After me comes the one who is stronger than I. | Detrás de mí viene el que es más fuerte que yo.
+x οὗ οὐκ εἰμὶ ἱκανὸς κύψας λῦσαι τὸν ἱμάντα τῶν ὑποδημάτων αὐτοῦ [MRK.1.7] :: hou ouk eimi hikanos kypsas lysai ton himanta tōn hypodēmatōn autou :: de quem não sou digno de, abaixando-me, desatar a correia das sandálias | whose sandal strap I am not worthy to stoop down and untie | de quien no soy digno de agacharme a desatar la correa de las sandalias
+x ἐγὼ ἐβάπτισα ὑμᾶς ὕδατι, αὐτὸς δὲ βαπτίσει ὑμᾶς ἐν πνεύματι ἁγίῳ [MRK.1.8] :: egō ebaptisa hymas hydati, autos de baptisei hymas en pneumati hagiō :: Eu vos batizei com água, mas ele vos batizará em Espírito Santo. | I baptized you with water, but he will baptize you in the Holy Spirit. | Yo os bauticé con agua, pero él os bautizará en Espíritu Santo.
+x ὁ πατὴρ μείζων μού ἐστιν [JHN.14.28] :: ho patēr meizōn mou estin :: O Pai é maior do que eu. | The Father is greater than I. | El Padre es mayor que yo.
+t Comparativos | Comparatives | Comparativos
+h Adjetivo | Adjective | Adjetivo || Comparativo | Comparative | Comparativo || Sentido | Meaning | Sentido
+- ἰσχυρός || ἰσχυρότερος || mais forte | stronger | más fuerte
+- μικρός || μικρότερος || menor | smaller | más pequeño
+- μέγας || μείζων || maior | greater | mayor
+- πολύς || πλείων || mais | more | más
+- ἀγαθός || κρείττων || melhor | better | mejor
+- κακός || χείρων || pior | worse | peor
+? Em {ὁ πατὴρ μείζων μού ἐστιν}, por que {μου} está no genitivo? | In {ὁ πατὴρ μείζων μού ἐστιν}, why is {μου} in the genitive? | En {ὁ πατὴρ μείζων μού ἐστιν}, ¿por qué {μου} está en genitivo? :: É o termo da comparação: «do que eu». | It is the term of comparison: "than I". | Es el término de la comparación: «que yo». ;; É posse: «meu». | It is possession: "my". | Es posesión: «mi». ;; É o objeto do verbo. | It is the object of the verb. | Es el objeto del verbo. :: Depois de comparativo, o genitivo sozinho equivale a «do que». | After a comparative, the genitive alone means "than". | Tras un comparativo, el genitivo solo equivale a «que».
+_ Forme o comparativo de {μικρός}, no nominativo masculino: ___ | Form the comparative of {μικρός}, masculine nominative: ___ | Forma el comparativo de {μικρός}, en nominativo masculino: ___ :: μικρότερος :: É regular, como o de {ἰσχυρός}. | It is regular, like that of {ἰσχυρός}. | Es regular, como el de {ἰσχυρός}. :: Radical {μικρο-} + {-τερος}: «menor». | Stem {μικρο-} + {-τερος}: "smaller". | Raíz {μικρο-} + {-τερος}: «más pequeño».
+? Em Marcos 1:8, {βαπτίσει} é: | In Mark 1:8, {βαπτίσει} is: | En Marcos 1:8, {βαπτίσει} es: :: futuro, «ele batizará» | future, "he will baptize" | futuro, «él bautizará» ;; aoristo, «ele batizou» | aorist, "he baptized" | aoristo, «él bautizó» ;; presente, «ele batiza» | present, "he baptizes" | presente, «él bautiza» :: Tem {σ} e final {-ει}, sem aumento. O presente seria {βαπτίζει}. | It has {σ} and the ending {-ει}, with no augment. The present would be {βαπτίζει}. | Tiene {σ} y final {-ει}, sin aumento. El presente sería {βαπτίζει}.
+& Ligue o adjetivo ao comparativo. | Match the adjective with its comparative. | Une el adjetivo con su comparativo. :: μέγας = μείζων ;; πολύς = πλείων ;; ἀγαθός = κρείττων ;; ἰσχυρός = ἰσχυρότερος :: Os três primeiros são irregulares, como «maior» e «melhor»; o último segue a regra. | The first three are irregular, like "better" from "good"; the last follows the rule. | Los tres primeros son irregulares, como «mayor» y «mejor»; el último sigue la regla.
+
+# O futuro e a voz média | The future and the middle voice | El futuro y la voz media
+~ λύσω, λύσομαι; ἔσται, ὄψονται
+@ verbo
+% JHN.8.32, MAT.1.21, MAT.6.21, MAT.5.8
+<pt
+O futuro ativo é fácil de formar: um {σ} entre o radical e os finais do presente.
+
+## Futuro ativo
+
+{λύω}, {λύσω} «soltarei», {λύσεις}, {λύσει}. As consoantes se fundem com o {σ} como no aoristo, mas sem aumento: {γράψω}, {διώξω}, {βαπτίσω}. O contrato alonga a vogal: {ἀγαπήσω}, {ποιήσω}.
+
+## O que é voz média
+
+Na voz ativa o sujeito age. Na média ele age e está envolvido no que faz: age em si, para si ou em seu interesse. Os finais são {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}. O futuro médio é {λύσομαι}.
+
+## Ativo no presente, médio no futuro
+
+Vários verbos comuns têm presente ativo e futuro com finais médios, traduzido como ativo: {γινώσκω}, {γνώσομαι} «conhecerei»; {λαμβάνω}, {λήμψομαι} «receberei»; {ὁράω}, {ὄψομαι} «verei». O mesmo faz {εἰμί}: {ἔσομαι}.
+
+## Futuro que manda
+
+Como em português, o futuro pode ser ordem: {καλέσεις τὸ ὄνομα αὐτοῦ Ἰησοῦν} «chamarás o seu nome Jesus».
+>
+<en
+The future active is easy to form: a {σ} between the stem and the endings of the present.
+
+## Future active
+
+{λύω}, {λύσω} "I will loose", {λύσεις}, {λύσει}. Consonants merge with {σ} as in the aorist, but there is no augment: {γράψω}, {διώξω}, {βαπτίσω}. Contract verbs lengthen the vowel: {ἀγαπήσω}, {ποιήσω}.
+
+## What the middle voice is
+
+In the active voice the subject acts. In the middle the subject acts and is involved in the action: on, for or in the interest of oneself. The endings are {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}. The future middle is {λύσομαι}.
+
+## Active in the present, middle in the future
+
+Several common verbs have an active present and a future with middle endings, translated as active: {γινώσκω}, {γνώσομαι} "I will know"; {λαμβάνω}, {λήμψομαι} "I will receive"; {ὁράω}, {ὄψομαι} "I will see". {εἰμί} does the same: {ἔσομαι}.
+
+## A future that commands
+
+As with English "you shall", the future can be an order: {καλέσεις τὸ ὄνομα αὐτοῦ Ἰησοῦν} "you shall call his name Jesus".
+>
+<es
+El futuro activo es fácil de formar: una {σ} entre la raíz y los finales del presente.
+
+## Futuro activo
+
+{λύω}, {λύσω} «soltaré», {λύσεις}, {λύσει}. Las consonantes se funden con la {σ} como en el aoristo, pero sin aumento: {γράψω}, {διώξω}, {βαπτίσω}. El contracto alarga la vocal: {ἀγαπήσω}, {ποιήσω}.
+
+## Qué es la voz media
+
+En la voz activa el sujeto actúa. En la media actúa y está implicado en lo que hace: en sí, para sí o en su interés. Los finales son {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}. El futuro medio es {λύσομαι}.
+
+## Activo en presente, medio en futuro
+
+Varios verbos comunes tienen presente activo y futuro con finales medios, que se traduce como activo: {γινώσκω}, {γνώσομαι} «conoceré»; {λαμβάνω}, {λήμψομαι} «recibiré»; {ὁράω}, {ὄψομαι} «veré». Lo mismo hace {εἰμί}: {ἔσομαι}.
+
+## Futuro que manda
+
+Como en español, el futuro puede ser orden: {καλέσεις τὸ ὄνομα αὐτοῦ Ἰησοῦν} «llamarás su nombre Jesús».
+>
+v ἐλευθερόω: libertar | to set free | liberar
+v λαμβάνω: tomar, receber | to take, to receive | tomar, recibir
+v λαός: povo | people | pueblo
+v θησαυρός: tesouro | treasure | tesoro
+v ἐκεῖ: ali, lá | there | allí
+v ὅπου: onde | where | donde
+v ὄψομαι=ὁράω: verei | I will see | veré
+v γνώσομαι=γινώσκω: conhecerei | I will know | conoceré
+v ἀπό: de, desde (com genitivo) | from (with genitive) | de, desde (con genitivo)
+r Futuro ativo: radical + {σ} + finais do presente, sem aumento. | Future active: stem + {σ} + present endings, no augment. | Futuro activo: raíz + {σ} + finales del presente, sin aumento.
+r Futuro médio: radical + {σ} + {-ομαι}, {-ῃ}, {-εται}… | Future middle: stem + {σ} + {-ομαι}, {-ῃ}, {-εται}… | Futuro medio: raíz + {σ} + {-ομαι}, {-ῃ}, {-εται}…
+r Se o futuro é só médio, traduza-o como ativo: {ὄψονται} «verão». | If the future is only middle, translate it as active: {ὄψονται} "they will see". | Si el futuro es solo medio, tradúcelo como activo: {ὄψονται} «verán».
+n Verbos em {λ}, {μ}, {ν}, {ρ} | Verbs in {λ}, {μ}, {ν}, {ρ} | Verbos en {λ}, {μ}, {ν}, {ρ} :: Se o radical termina em {λ}, {μ}, {ν} ou {ρ}, o futuro em geral não mostra o {σ} e se conjuga como {ποιῶ}: {μένω} «permaneço», {μενῶ} «permanecerei». O acento distingue as duas formas. | If the stem ends in {λ}, {μ}, {ν} or {ρ}, the future usually shows no {σ} and is conjugated like {ποιῶ}: {μένω} "I remain", {μενῶ} "I will remain". The accent tells the two apart. | Si la raíz termina en {λ}, {μ}, {ν} o {ρ}, el futuro por lo general no muestra la {σ} y se conjuga como {ποιῶ}: {μένω} «permanezco», {μενῶ} «permaneceré». El acento distingue las dos formas.
+x καὶ ἡ ἀλήθεια ἐλευθερώσει ὑμᾶς [JHN.8.32] :: kai hē alētheia eleutherōsei hymas :: E a verdade vos libertará. | And the truth will set you free. | Y la verdad os hará libres.
+x αὐτὸς γὰρ σώσει τὸν λαὸν αὐτοῦ [MAT.1.21] :: autos gar sōsei ton laon autou :: Pois ele salvará o seu povo. | For he will save his people. | Pues él salvará a su pueblo.
+x ἐκεῖ ἔσται καὶ ἡ καρδία σου [MAT.6.21] :: ekei estai kai hē kardia sou :: Ali estará também o teu coração. | There your heart will be also. | Allí estará también tu corazón.
+x αὐτοὶ τὸν θεὸν ὄψονται [MAT.5.8] :: autoi ton theon opsontai :: Eles verão a Deus. | They will see God. | Ellos verán a Dios.
+t O futuro | The future | El futuro
+h Pessoa | Person | Persona || Ativo | Active | Activo || Médio | Middle | Medio || ὁράω
+- eu | I | yo || λύσω || λύσομαι || ὄψομαι
+- tu | you (one) | tú || λύσεις || λύσῃ || ὄψῃ
+- ele, ela | he, she, it | él, ella || λύσει || λύσεται || ὄψεται
+- nós | we | nosotros || λύσομεν || λυσόμεθα || ὀψόμεθα
+- vós | you (several) | vosotros || λύσετε || λύσεσθε || ὄψεσθε
+- eles, elas | they | ellos, ellas || λύσουσι(ν) || λύσονται || ὄψονται
+? {ὄψονται}, de {ὁράω}, é: | {ὄψονται}, from {ὁράω}, is: | {ὄψονται}, de {ὁράω}, es: :: futuro médio, «eles verão» | future middle, "they will see" | futuro medio, «ellos verán» ;; futuro ativo, «eles verão» | future active, "they will see" | futuro activo, «ellos verán» ;; presente médio, «eles se veem» | present middle, "they see themselves" | presente medio, «ellos se ven» :: O final {-ονται} é médio, embora a tradução seja ativa. O presente de {ὁράω} tem outro radical. | The ending {-ονται} is middle, though the translation is active. The present of {ὁράω} has another stem. | El final {-ονται} es medio, aunque la traducción sea activa. El presente de {ὁράω} tiene otra raíz.
+_ Ponha {γράφω} no futuro ativo, «eu»: ___ | Put {γράφω} in the future active, "I": ___ | Pon {γράφω} en futuro activo, «yo»: ___ :: γράψω :: {φ} + {σ} se escrevem com uma só letra. | {φ} + {σ} are written with a single letter. | {φ} + {σ} se escriben con una sola letra. :: {φσ} dá {ψ}, e não há aumento: «escreverei». | {φσ} gives {ψ}, and there is no augment: "I will write". | {φσ} da {ψ}, y no hay aumento: «escribiré».
+? Qual forma quer dizer «ele libertará»? | Which form means "he will set free"? | ¿Qué forma quiere decir «él liberará»? :: ἐλευθερώσει ;; ἐλευθεροῖ ;; ἠλευθέρωσεν :: O futuro tem {σ} e não tem aumento. As outras são presente e aoristo. | The future has {σ} and no augment. The others are present and aorist. | El futuro tiene {σ} y no tiene aumento. Las otras son presente y aoristo.
+& Ligue o presente ao futuro. | Match the present with the future. | Une el presente con el futuro. :: λαμβάνω = λήμψομαι ;; γινώσκω = γνώσομαι ;; ὁράω = ὄψομαι ;; εἰμί = ἔσομαι :: Os quatro têm futuro com finais médios e tradução ativa. | All four have a future with middle endings and an active translation. | Los cuatro tienen futuro con finales medios y traducción activa.
+
+# O aoristo segundo | The second aorist | El aoristo segundo
+~ ἦλθεν, ἔλαβον, εἶδον, ἔγνω
+@ verbo
+% JHN.1.10-11, MAT.2.2, JHN.12.21, MRK.2.17
+<pt
+Alguns dos verbos mais usados fazem o aoristo sem {σ}. Eles mudam o radical, como «trago» e «trouxe».
+
+## A forma
+
+{λαμβάνω} «recebo» tem {ἔλαβον} «recebi». Há aumento, um radical novo e finais iguais aos do imperfeito: {ἔλαβον}, {ἔλαβες}, {ἔλαβεν}. O que separa os dois é o radical: {ἐλάμβανον} «recebia», {ἔλαβον} «recebi».
+
+## O sentido é o mesmo
+
+«Primeiro» e «segundo» são dois jeitos de formar, não dois significados.
+
+## Radicais bem diferentes
+
+{ἔρχομαι}, {ἦλθον} «vim»; {ὁράω}, {εἶδον} «vi»; {λέγω}, {εἶπον} «disse»; {ἐσθίω}, {ἔφαγον} «comi».
+
+## Fora do indicativo
+
+O aumento cai: {λαβεῖν} «receber», {ἐλθεῖν} «vir», {ἰδεῖν} «ver», {εἰπεῖν} «dizer». O infinitivo leva circunflexo no fim.
+
+## {ἔγνων}
+
+{γινώσκω} tem {ἔγνων}, {ἔγνως}, {ἔγνω}, {ἔγνωμεν}, {ἔγνωτε}, {ἔγνωσαν}, com vogal longa em todas as pessoas.
+>
+<en
+Some of the most used verbs form the aorist without {σ}. They change the stem, like English "take" and "took".
+
+## The form
+
+{λαμβάνω} "I receive" has {ἔλαβον} "I received". There is an augment, a new stem and the same endings as the imperfect: {ἔλαβον}, {ἔλαβες}, {ἔλαβεν}. What separates the two is the stem: {ἐλάμβανον} "I was receiving", {ἔλαβον} "I received".
+
+## The meaning is the same
+
+"First" and "second" are two ways of forming the tense, not two meanings.
+
+## Very different stems
+
+{ἔρχομαι}, {ἦλθον} "I came"; {ὁράω}, {εἶδον} "I saw"; {λέγω}, {εἶπον} "I said"; {ἐσθίω}, {ἔφαγον} "I ate".
+
+## Outside the indicative
+
+The augment drops: {λαβεῖν} "to receive", {ἐλθεῖν} "to come", {ἰδεῖν} "to see", {εἰπεῖν} "to say". The infinitive has a circumflex at the end.
+
+## {ἔγνων}
+
+{γινώσκω} has {ἔγνων}, {ἔγνως}, {ἔγνω}, {ἔγνωμεν}, {ἔγνωτε}, {ἔγνωσαν}, with a long vowel in every person.
+>
+<es
+Algunos de los verbos más usados forman el aoristo sin {σ}. Cambian la raíz, como «traigo» y «traje».
+
+## La forma
+
+{λαμβάνω} «recibo» tiene {ἔλαβον} «recibí». Hay aumento, una raíz nueva y finales iguales a los del imperfecto: {ἔλαβον}, {ἔλαβες}, {ἔλαβεν}. Lo que separa a los dos es la raíz: {ἐλάμβανον} «recibía», {ἔλαβον} «recibí».
+
+## El sentido es el mismo
+
+«Primero» y «segundo» son dos modos de formarlo, no dos significados.
+
+## Raíces muy distintas
+
+{ἔρχομαι}, {ἦλθον} «vine»; {ὁράω}, {εἶδον} «vi»; {λέγω}, {εἶπον} «dije»; {ἐσθίω}, {ἔφαγον} «comí».
+
+## Fuera del indicativo
+
+El aumento cae: {λαβεῖν} «recibir», {ἐλθεῖν} «venir», {ἰδεῖν} «ver», {εἰπεῖν} «decir». El infinitivo lleva circunflejo al final.
+
+## {ἔγνων}
+
+{γινώσκω} tiene {ἔγνων}, {ἔγνως}, {ἔγνω}, {ἔγνωμεν}, {ἔγνωτε}, {ἔγνωσαν}, con vocal larga en todas las personas.
+>
+v ἔλαβον=λαμβάνω: recebi, receberam | I received, they received | recibí, recibieron
+v εἶδον=ὁράω: vi, viram | I saw, they saw | vi, vieron
+v εἶπον=λέγω: disse, disseram | I said, they said | dije, dijeron
+v ἔσχον=ἔχω: tive, tiveram | I had, they had | tuve, tuvieron
+v παραλαμβάνω: receber, acolher | to receive, to welcome | recibir, acoger
+v εὑρίσκω: achar | to find | hallar
+v πίπτω: cair | to fall | caer
+v ἀποθνῄσκω: morrer | to die | morir
+v προσκυνέω: prostrar-se, adorar | to bow down, to worship | postrarse, adorar
+v ἴδιος: próprio | one's own | propio
+v ἁμαρτωλός: pecador | sinner | pecador
+r Aoristo segundo: aumento + radical próprio + {-ον}, {-ες}, {-ε(ν)}. | Second aorist: augment + its own stem + {-ον}, {-ες}, {-ε(ν)}. | Aoristo segundo: aumento + raíz propia + {-ον}, {-ες}, {-ε(ν)}.
+r Os finais são os do imperfeito; o radical decide. | The endings are those of the imperfect; the stem decides. | Los finales son los del imperfecto; la raíz decide.
+r Infinitivo do aoristo segundo ativo: {-εῖν}, sem aumento. | Second aorist active infinitive: {-εῖν}, no augment. | Infinitivo del aoristo segundo activo: {-εῖν}, sin aumento.
+n Finais misturados | Mixed endings | Finales mezclados :: No Novo Testamento, o aoristo segundo às vezes recebe finais com {α}: {εἶπαν} «disseram» ao lado de {εἶπον}. {φέρω} «levar» tem {ἤνεγκα}, com {α}, e {ἤνεγκαν} «levaram». O sentido não muda. | In the New Testament, the second aorist sometimes takes endings with {α}: {εἶπαν} "they said" beside {εἶπον}. {φέρω} "carry" has {ἤνεγκα}, with {α}, and {ἤνεγκαν} "they carried". The meaning does not change. | En el Nuevo Testamento, el aoristo segundo recibe a veces finales con {α}: {εἶπαν} «dijeron» al lado de {εἶπον}. {φέρω} «llevar» tiene {ἤνεγκα}, con {α}, y {ἤνεγκαν} «llevaron». El sentido no cambia.
+x εἰς τὰ ἴδια ἦλθεν, καὶ οἱ ἴδιοι αὐτὸν οὐ παρέλαβον [JHN.1.11] :: eis ta idia ēlthen, kai hoi idioi auton ou parelabon :: Veio para o que era seu, e os seus não o receberam. | He came to what was his own, and his own people did not receive him. | Vino a lo suyo, y los suyos no lo recibieron.
+x ὁ κόσμος αὐτὸν οὐκ ἔγνω [JHN.1.10] :: ho kosmos auton ouk egnō :: O mundo não o conheceu. | The world did not know him. | El mundo no lo conoció.
+x ἤλθομεν προσκυνῆσαι αὐτῷ [MAT.2.2] :: ēlthomen proskynēsai autō :: Viemos adorá-lo. | We came to worship him. | Vinimos a adorarlo.
+x θέλομεν τὸν Ἰησοῦν ἰδεῖν [JHN.12.21] :: thelomen ton Iēsoun idein :: Queremos ver Jesus. | We want to see Jesus. | Queremos ver a Jesús.
+t Aoristos segundos frequentes | Frequent second aorists | Aoristos segundos frecuentes
+h Presente | Present | Presente || Aoristo | Aorist | Aoristo || Infinitivo aoristo | Aorist infinitive | Infinitivo aoristo || Sentido | Meaning | Sentido
+- λαμβάνω || ἔλαβον || λαβεῖν || receber | to receive | recibir
+- ἔρχομαι || ἦλθον || ἐλθεῖν || vir | to come | venir
+- ὁράω || εἶδον || ἰδεῖν || ver | to see | ver
+- λέγω || εἶπον || εἰπεῖν || dizer | to say | decir
+- ἔχω || ἔσχον || σχεῖν || ter | to have | tener
+- ἐσθίω || ἔφαγον || φαγεῖν || comer | to eat | comer
+- εὑρίσκω || εὗρον || εὑρεῖν || achar | to find | hallar
+- πίπτω || ἔπεσον || πεσεῖν || cair | to fall | caer
+- ἀποθνῄσκω || ἀπέθανον || ἀποθανεῖν || morrer | to die | morir
+? Qual forma é aoristo, «ele recebeu»? | Which form is aorist, "he received"? | ¿Qué forma es aoristo, «él recibió»? :: ἔλαβεν ;; ἐλάμβανεν ;; λαμβάνει :: O radical do aoristo é {λαβ-}. {λαμβαν-} é o do presente e do imperfeito. | The aorist stem is {λαβ-}. {λαμβαν-} is that of the present and imperfect. | La raíz del aoristo es {λαβ-}. {λαμβαν-} es la del presente y el imperfecto.
+_ Ponha {ἔρχομαι} no infinitivo aoristo: «θέλω ___» («quero vir»). | Put {ἔρχομαι} in the aorist infinitive: "θέλω ___" ("I want to come"). | Pon {ἔρχομαι} en infinitivo aoristo: «θέλω ___» («quiero venir»). :: ἐλθεῖν :: Parte de {ἦλθον}, sem o aumento. | Start from {ἦλθον}, without the augment. | Parte de {ἦλθον}, sin el aumento. :: Sem aumento, o radical é {ἐλθ-}; o final é {-εῖν}. | Without the augment, the stem is {ἐλθ-}; the ending is {-εῖν}. | Sin aumento, la raíz es {ἐλθ-}; el final es {-εῖν}.
+? A diferença entre aoristo primeiro e segundo está: | The difference between first and second aorist lies in: | La diferencia entre aoristo primero y segundo está: :: na forma | the form | en la forma ;; no sentido | the meaning | en el sentido ;; no tempo: um é mais antigo | the time: one is earlier | en el tiempo: uno es más antiguo :: São dois modos de formar o mesmo tempo, como «took» e «walked» em inglês. | They are two ways of forming the same tense, like "took" and "walked". | Son dos modos de formar el mismo tiempo, como «took» y «walked» en inglés.
+& Ligue o presente ao aoristo. | Match the present with the aorist. | Une el presente con el aoristo. :: ὁράω = εἶδον ;; λέγω = εἶπον ;; ἐσθίω = ἔφαγον ;; πίπτω = ἔπεσον :: São radicais que não se adivinham a partir do presente; aprenda o par. | These stems cannot be guessed from the present; learn the pair. | Son raíces que no se adivinan a partir del presente; aprende el par.
+
+# Verbos em λ, μ, ν, ρ e o aoristo passivo | Verbs in λ, μ, ν, ρ and the aorist passive | Verbos en λ, μ, ν, ρ y el aoristo pasivo
+~ ἔμεινεν, ἀπέστειλεν; ἐβαπτίσθη, ἠγέρθη
+@ verbo
+% JHN.3.17, MRK.1.9, MRK.16.6, LUK.15.24
+<pt
+São duas formações sem o {σ} de {ἔλυσα}.
+
+## Radical em {λ}, {μ}, {ν}, {ρ}
+
+Esses verbos em geral perdem o {σ} do aoristo e alongam a vogal: {μένω}, {ἔμεινα} «permaneci»; {ἀγγέλλω}, {ἤγγειλα} «anunciei»; {ἀποστέλλω}, {ἀπέστειλα} «enviei»; {κρίνω}, {ἔκρινα} «julguei». Os finais são os de sempre: {-α}, {-ας}, {-ε(ν)}. Num verbo composto, o aumento fica depois da preposição: {ἀπ-έ-στειλα}.
+
+## O aoristo passivo
+
+Na voz passiva o sujeito sofre a ação. O sinal no aoristo é {-θη-}: {ἐλύθην}, {ἐλύθης}, {ἐλύθη}, {ἐλύθημεν}, {ἐλύθητε}, {ἐλύθησαν}. Assim {ἐβαπτίσθη} «foi batizado», {ἐσώθη} «foi salvo».
+
+## Por quem
+
+Quem age vem com {ὑπό} + genitivo: {ἐβαπτίσθη ὑπὸ Ἰωάννου} «foi batizado por João».
+
+## {-θη-} nem sempre é passivo
+
+Alguns verbos têm {-θη-} com sentido ativo: {ἀπεκρίθη} «respondeu», {ἐφοβήθησαν} «tiveram medo», {ἐπορεύθη} «foi, partiu».
+>
+<en
+These are two formations without the {σ} of {ἔλυσα}.
+
+## Stems in {λ}, {μ}, {ν}, {ρ}
+
+These verbs usually lose the {σ} of the aorist and lengthen the vowel: {μένω}, {ἔμεινα} "I remained"; {ἀγγέλλω}, {ἤγγειλα} "I announced"; {ἀποστέλλω}, {ἀπέστειλα} "I sent"; {κρίνω}, {ἔκρινα} "I judged". The endings are the usual ones: {-α}, {-ας}, {-ε(ν)}. In a compound verb the augment goes after the preposition: {ἀπ-έ-στειλα}.
+
+## The aorist passive
+
+In the passive voice the subject undergoes the action. Its sign in the aorist is {-θη-}: {ἐλύθην}, {ἐλύθης}, {ἐλύθη}, {ἐλύθημεν}, {ἐλύθητε}, {ἐλύθησαν}. So {ἐβαπτίσθη} "he was baptized", {ἐσώθη} "he was saved".
+
+## By whom
+
+The one who acts comes with {ὑπό} + genitive: {ἐβαπτίσθη ὑπὸ Ἰωάννου} "he was baptized by John".
+
+## {-θη-} is not always passive
+
+Some verbs have {-θη-} with an active meaning: {ἀπεκρίθη} "he answered", {ἐφοβήθησαν} "they were afraid", {ἐπορεύθη} "he went".
+>
+<es
+Son dos formaciones sin la {σ} de {ἔλυσα}.
+
+## Raíz en {λ}, {μ}, {ν}, {ρ}
+
+Estos verbos pierden por lo general la {σ} del aoristo y alargan la vocal: {μένω}, {ἔμεινα} «permanecí»; {ἀγγέλλω}, {ἤγγειλα} «anuncié»; {ἀποστέλλω}, {ἀπέστειλα} «envié»; {κρίνω}, {ἔκρινα} «juzgué». Los finales son los de siempre: {-α}, {-ας}, {-ε(ν)}. En un verbo compuesto, el aumento va después de la preposición: {ἀπ-έ-στειλα}.
+
+## El aoristo pasivo
+
+En la voz pasiva el sujeto recibe la acción. La señal en el aoristo es {-θη-}: {ἐλύθην}, {ἐλύθης}, {ἐλύθη}, {ἐλύθημεν}, {ἐλύθητε}, {ἐλύθησαν}. Así {ἐβαπτίσθη} «fue bautizado», {ἐσώθη} «fue salvado».
+
+## Por quién
+
+Quien actúa va con {ὑπό} + genitivo: {ἐβαπτίσθη ὑπὸ Ἰωάννου} «fue bautizado por Juan».
+
+## {-θη-} no siempre es pasivo
+
+Algunos verbos tienen {-θη-} con sentido activo: {ἀπεκρίθη} «respondió», {ἐφοβήθησαν} «tuvieron miedo», {ἐπορεύθη} «fue, partió».
+>
+v μένω: permanecer | to remain | permanecer
+v ἀποστέλλω: enviar | to send | enviar
+v ἀγγέλλω: anunciar | to announce | anunciar
+v ἐγείρω: levantar, despertar | to raise, to wake | levantar, despertar
+v ἀποκρίνομαι: responder | to answer | responder
+v ὑπό: por (com genitivo) | by (with genitive) | por (con genitivo)
+v νεκρός: morto | dead | muerto
+v ὧδε: aqui | here | aquí
+v εὑρέθη=εὑρίσκω: foi achado | he was found | fue hallado
+r Radical em {λ}, {μ}, {ν}, {ρ}: aoristo em {-α} sem {σ}, com vogal alongada. | Stem in {λ}, {μ}, {ν}, {ρ}: aorist in {-α} without {σ}, with a lengthened vowel. | Raíz en {λ}, {μ}, {ν}, {ρ}: aoristo en {-α} sin {σ}, con vocal alargada.
+r Aoristo passivo: aumento + radical + {-θη-} + {-ν}, {-ς}, nada, {-μεν}, {-τε}, {-σαν}. | Aorist passive: augment + stem + {-θη-} + {-ν}, {-ς}, nothing, {-μεν}, {-τε}, {-σαν}. | Aoristo pasivo: aumento + raíz + {-θη-} + {-ν}, {-ς}, nada, {-μεν}, {-τε}, {-σαν}.
+r Agente da passiva: {ὑπό} + genitivo. | Agent of the passive: {ὑπό} + genitive. | Agente de la pasiva: {ὑπό} + genitivo.
+n Passivo sem {θ} | Passive without {θ} | Pasivo sin {θ} :: Alguns verbos têm só {-η-}: {ἐγράφη} «foi escrito», de {γράφω}. Os finais são os mesmos. {ἐχάρησαν} «alegraram-se», de {χαίρω}, tem essa forma e sentido ativo. | Some verbs have just {-η-}: {ἐγράφη} "it was written", from {γράφω}. The endings are the same. {ἐχάρησαν} "they rejoiced", from {χαίρω}, has this form with an active meaning. | Algunos verbos tienen solo {-η-}: {ἐγράφη} «fue escrito», de {γράφω}. Los finales son los mismos. {ἐχάρησαν} «se alegraron», de {χαίρω}, tiene esa forma y sentido activo.
+x ἀπέστειλεν ὁ θεὸς τὸν υἱὸν εἰς τὸν κόσμον [JHN.3.17] :: apesteilen ho theos ton hyion eis ton kosmon :: Deus enviou o Filho ao mundo. | God sent the Son into the world. | Dios envió al Hijo al mundo.
+x καὶ ἐβαπτίσθη εἰς τὸν Ἰορδάνην ὑπὸ Ἰωάννου [MRK.1.9] :: kai ebaptisthē eis ton Iordanēn hypo Iōannou :: E foi batizado no Jordão por João. | And he was baptized in the Jordan by John. | Y fue bautizado en el Jordán por Juan.
+x ἠγέρθη, οὐκ ἔστιν ὧδε [MRK.16.6] :: ēgerthē, ouk estin hōde :: Ele ressuscitou, não está aqui. | He has been raised, he is not here. | Ha resucitado, no está aquí.
+x ἦν ἀπολωλὼς καὶ εὑρέθη [LUK.15.24] :: ēn apolōlōs kai heurethē :: Estava perdido e foi achado. | He was lost and was found. | Estaba perdido y fue hallado.
+t O aoristo sem σ e o passivo | The aorist without σ and the passive | El aoristo sin σ y el pasivo
+h Pessoa | Person | Persona || μένω, aoristo | μένω, aorist | μένω, aoristo || λύω, aoristo passivo | λύω, aorist passive | λύω, aoristo pasivo
+- eu | I | yo || ἔμεινα || ἐλύθην
+- tu | you (one) | tú || ἔμεινας || ἐλύθης
+- ele, ela | he, she, it | él, ella || ἔμεινε(ν) || ἐλύθη
+- nós | we | nosotros || ἐμείναμεν || ἐλύθημεν
+- vós | you (several) | vosotros || ἐμείνατε || ἐλύθητε
+- eles, elas | they | ellos, ellas || ἔμειναν || ἐλύθησαν
+? {ἐβαπτίσθησαν} quer dizer: | {ἐβαπτίσθησαν} means: | {ἐβαπτίσθησαν} quiere decir: :: foram batizados | they were baptized | fueron bautizados ;; batizaram | they baptized | bautizaron ;; foi batizado | he was baptized | fue bautizado :: {-θη-} é passivo aqui, e {-σαν} é «eles». | {-θη-} is passive here, and {-σαν} is "they". | {-θη-} es pasivo aquí, y {-σαν} es «ellos».
+_ Ponha {μένω} no aoristo, «eu»: ___ | Put {μένω} in the aorist, "I": ___ | Pon {μένω} en aoristo, «yo»: ___ :: ἔμεινα :: Não há {σ}; o {ε} do radical passa a {ει}. | There is no {σ}; the {ε} of the stem becomes {ει}. | No hay {σ}; la {ε} de la raíz pasa a {ει}. :: O radical termina em {ν}: o {σ} cai e a vogal se alonga. «Permaneci». | The stem ends in {ν}: the {σ} drops and the vowel lengthens. "I remained". | La raíz termina en {ν}: la {σ} cae y la vocal se alarga. «Permanecí».
+? Em Marcos 1:9, o que {ὑπὸ Ἰωάννου} indica? | In Mark 1:9, what does {ὑπὸ Ἰωάννου} show? | En Marcos 1:9, ¿qué indica {ὑπὸ Ἰωάννου}? :: quem batizou | who did the baptizing | quién bautizó ;; quem foi batizado | who was baptized | quién fue bautizado ;; onde foi o batismo | where the baptism was | dónde fue el bautismo :: {ὑπό} com genitivo mostra o agente da voz passiva: «por João». | {ὑπό} with the genitive shows the agent of the passive: "by John". | {ὑπό} con genitivo muestra el agente de la voz pasiva: «por Juan».
+& Ligue o presente ao aoristo. | Match the present with the aorist. | Une el presente con el aoristo. :: ἀποστέλλω = ἀπέστειλα ;; ἀγγέλλω = ἤγγειλα ;; κρίνω = ἔκρινα ;; ἀποκρίνομαι = ἀπεκρίθην :: Os três primeiros são ativos sem {σ}; {ἀπεκρίθην} tem {-θη-} e quer dizer «respondi». | The first three are active without {σ}; {ἀπεκρίθην} has {-θη-} and means "I answered". | Los tres primeros son activos sin {σ}; {ἀπεκρίθην} tiene {-θη-} y quiere decir «respondí».

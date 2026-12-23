@@ -2,166 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 27,
-  title: T('Relativo e demonstrativos'),
-  subtitle: T('ὅς, οὗτος, ἐκεῖνος: apontar para trás e para perto'),
-  section: T('Sintaxe'),
-  body: C(`## O relativo obedece a dois senhores
+  title: T('«Que, este, aquele»'),
+  subtitle: T('ὅς, οὗτος, ἐκεῖνος'),
+  section: T('A frase'),
+  bibleRef: ['JHN.1.2', 'JHN.1.9', 'JHN.2.22', 'MRK.4.35', 'JHN.15.20'],
+  body: C(`O relativo liga uma frase a um nome. Os demonstrativos apontam.
 
-O pronome relativo ({ὅς} «o qual», {ἥ}, {ὅ}) concorda com o antecedente em gênero e número, mas recebe o caso da SUA própria oração. {μακάριοί εἰσιν οἳ πενθοῦσιν} «bem-aventurados os que choram» (Mt 5.4): {οἳ} é masculino plural como o antecedente implícito («os»), mas nominativo porque é sujeito de {πενθοῦσιν}. Já em {ὃ ἐὰν αἰτήσητε} «o que pedirdes» (Jo 14.13), {ὃ} é neutro (antecedente: «coisas») e acusativo (objeto de {αἰτήσητε}).
+## O relativo {ὅς}, {ἥ}, {ὅ}
 
-Essa dupla fidelidade resolve frases longas: ache o antecedente (gênero/número) e a função na subordinada (caso). O genitivo do relativo indica posse — {οὗ} «cujo, de quem»: {οὗ τὸ ὑπόδημα} «de quem a sandália [não sou digno de desatar]» (Mc 1.7). E o dativo com preposição ancora lugares teológicos: {ἐν ᾧ} «no qual» (Jo 15.9? {μεῖνον}? o clássico é Rm 5.12? melhor exemplo seguro: {ἐν ᾧ} «no qual» como fórmula paulina de incorporação).
+Toma o gênero e o número do nome que retoma, mas o caso depende do seu papel na própria frase. Em {τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς} «na palavra que Jesus disse», {λόγῳ} é dativo e {ὅν} é acusativo, porque é o objeto de {εἶπεν}.
 
-## Demonstrativos: perto e longe
+## Não confunda
 
-{οὗτος} «este» aponta o próximo; {ἐκεῖνος} «aquele» aponta o distante — no espaço, no tempo ou no discurso. {οὗτός ἐστιν ὁ υἱός μου} «este é o meu filho» (Mt 3.17, o Pai aponta Jesus presente); {ἐν ἐκείνῃ τῇ ἡμέρᾳ} «naquele dia» (o Dia escatológico, distante e temido).
+O relativo tem espírito áspero e acento: {ἥ} «que», mas {ἡ} «a»; {ὅ} «que, o que», mas {ὁ} «o».
 
-Ambos declinam com o artigo fundido ao tema: {οὗτος, αὕτη, τοῦτο}; {ἐκεῖνος, ἐκείνη, ἐκεῖνο}. O neutro {τοῦτο} «isto» abre fórmulas: {τοῦτο ποιεῖτε} «fazei isto» (Lc 22.19). E {ἐκεῖνος} virou o «ele» enfático do grego tardio — onde o clássico usaria pronome, o koiné usa {ἐκεῖνος}.
+## {οὗτος} e {ἐκεῖνος}
 
-## αὐτός, pela terceira vez
+{οὗτος}, {αὕτη}, {τοῦτο} é «este»; {ἐκεῖνος}, {ἐκείνη}, {ἐκεῖνο} é «aquele». Com nome, ficam fora do artigo: {οὗτος ὁ ἄνθρωπος} ou {ὁ ἄνθρωπος οὗτος} «este homem». Sozinhos, valem como pronome: {οὗτος ἦν ἐν ἀρχῇ} «este estava no princípio».
 
-O cap. 14 deu os três papéis; aqui, os contextos que mais aparecem. Intensivo com nome próprio: {αὐτὸς Δαυίδ} «o próprio Davi» (Mc 12.36). Pronome oblíquo em cadeias preposicionais: {δι᾽ αὐτοῦ} «por meio dele» (Jo 1.3, {πάντα δι᾽ αὐτοῦ ἐγένετο} «todas as coisas foram feitas por meio dele»), {ἐν αὐτῷ} «nele», {σὺν αὐτοῖς} «com eles».
+## Atração
 
-E o indefinido-relativo: {ὃς ἄν} / {ὅστις} + subjuntivo = «quem quer que»: {ὃς ἐὰν θέλῃ} «quem quiser» (Mc 8.34, cap. 24). O relativo com {ἄν} generaliza — de «o que» para «todo o que».`),
+Às vezes o relativo pega o caso do nome vizinho. Em {τοῦ λόγου οὗ ἐγὼ εἶπον} «da palavra que eu disse» esperava-se {ὅν}.`),
   vocab: [
-    V('ὅς', 'ὅς', 'o qual, que'),
-    V('ἥ', 'ὅς', 'a qual'),
-    V('ὅ', 'ὅς', 'o que'),
-    V('οἵ', 'ὅς', 'os que'),
-    V('οὗ', 'ὅς', 'cujo, de quem'),
+    V('ὅς', 'ὅς', 'que, quem'),
     V('οὗτος', 'οὗτος', 'este'),
-    V('αὕτη', 'οὗτος', 'esta'),
-    V('τοῦτο', 'οὗτος', 'isto'),
     V('ἐκεῖνος', 'ἐκεῖνος', 'aquele'),
-    V('ἐκείνη', 'ἐκεῖνος', 'aquela'),
-    V('ὅστις', 'ὅστις', 'quem quer que'),
-    V('ὑπόδημα', 'ὑπόδημα', 'sandália'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em «οἳ πενθοῦσιν», o relativo é masculino plural porque…'),
-    options: [
-      T('Concorda com o antecedente («os»)'),
-      T('É sujeito, e sujeitos são masculinos'),
-      T('πενθέω rege masculino'),
-      T('Todo relativo é masculino plural'),
-    ],
-    answer: 0,
-    hint: T('Gênero/número do antecedente; caso da oração — regra §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete o genitivo: ___ τὸ ὑπόδημα («de quem a sandália», Mc 1.7).'),
-      answer: 'οὗ',
-      hint: T('Genitivo do relativo = posse — regra §2.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('«ἐν ἐκείνῃ τῇ ἡμέρᾳ» usa ἐκεῖνος (e não οὗτος) porque…'),
-      options: [
-        T('O Dia escatológico é distante e temido'),
-        T('ἡμέρα é masculina'),
-        T('οὗτος não tem feminino'),
-        T('É dativo de posse'),
-      ],
-      answer: 0,
-      hint: T('Perto × longe: o Dia é sempre ἐκεῖνος — regra §3.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada forma à sua classe.'),
-      pairs: [
-        { a: 'οἵ', b: 'relativo' },
-        { a: 'οὗτος', b: 'demonstrativo perto' },
-        { a: 'ἐκεῖνος', b: 'demonstrativo longe' },
-        { a: 'τίς', b: 'interrogativo' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('ἀληθινός', 'ἀληθινός', 'verdadeiro'),
+    V('φωτίζω', 'φωτίζω', 'iluminar'),
+    V('γραφή', 'γραφή', 'escritura'),
+    V('μνημονεύω', 'μνημονεύω', 'lembrar-se'),
+    V('δοῦλος', 'δοῦλος', 'escravo, servo'),
+    V('ὅσος', 'ὅσος', 'quanto, tudo o que'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Relativo: gênero e número do antecedente; caso da própria oração. Duas perguntas, duas respostas.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Genitivo do relativo = posse («cujo»): {οὗ}, {ἧς}. Dativo + preposição ancora fórmulas ({ἐν ᾧ}).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{οὗτος} = próximo (espaço, tempo, discurso); {ἐκεῖνος} = distante. O Dia é sempre {ἐκείνη ἡ ἡμέρα}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('Relativo + ἄν generaliza: {ὃς ἄν} «quem quer que». Sem ἄν, o relativo é definido.'),
-    },
+    { n: '1', text: T('Relativo: gênero e número do nome retomado; caso conforme a própria frase.') },
+    { n: '2', text: T('{οὗτος} e {ἐκεῖνος} com nome: fora do artigo.') },
+    { n: '3', text: T('O {τ-} de {τοῦτο} falta no nominativo masculino e no feminino: {οὗτος}, {αὕτη}, {οὗτοι}, {αὗται}.') },
   ],
   notes: [
-    {
-      label: T('Atração:'),
-      text: T(
-        'Às vezes o relativo é «atraído» para o caso do antecedente ({ὧν} em vez de {ἅ}): fenômeno clássico, raro no koiné, mas aparece em Atos. Se o caso parecer errado, suspeite de atração antes de suspeitar do texto.',
-      ),
-    },
-    {
-      label: T('ὅδε:'),
-      text: T(
-        'Terceiro demonstrativo, {ὅδε} «este aqui», é raríssimo no Novo Testamento (Ap 2.1? na prática, quase só em citações). Reconheça e siga: {οὗτος} e {ἐκεῖνος} bastam.',
-      ),
-    },
+    { label: T('{Αὕτη} ou {αὐτή}'), text: T('Só os sinais separam {αὕτη} «esta» de {αὐτή} «ela mesma». A primeira tem espírito áspero e acento no começo; a segunda, brando e acento no fim.') },
   ],
   examples: [
-    { text: '{οἳ πενθοῦσιν}', gloss: T('os que choram (Mt 5.4)') },
-    { text: '{ὃ ἐὰν αἰτήσητε}', gloss: T('o que pedirdes (Jo 14.13)') },
-    { text: '{οὗτός ἐστιν}', gloss: T('este é (Mt 3.17)') },
-    { text: '{ἐν ἐκείνῃ τῇ ἡμέρᾳ}', gloss: T('naquele dia (escatológico)') },
-    { text: '{οὗ τὸ ὑπόδημα}', gloss: T('de quem a sandália (Mc 1.7)') },
-    { text: '{πάντα δι᾽ αὐτοῦ}', gloss: T('todas as coisas por meio dele (Jo 1.3)') },
-    { text: '{αὐτὸς Δαυίδ}', gloss: T('o próprio Davi (Mc 12.36)') },
-    { text: '{τοῦτο ποιεῖτε}', gloss: T('fazei isto (Lc 22.19)') },
-    { text: '{ἐν ᾧ}', gloss: T('no qual (fórmula de incorporação)') },
-    { text: '{ὃς ἐὰν θέλῃ}', gloss: T('quem quiser (Mc 8.34)') },
+    { text: 'οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν θεόν', translit: 'houtos ēn en archē pros ton theon', gloss: T('Este estava no princípio com Deus.') },
+    { text: 'τὸ φῶς τὸ ἀληθινόν, ὃ φωτίζει πάντα ἄνθρωπον', translit: 'to phōs to alēthinon, ho phōtizei panta anthrōpon', gloss: T('a luz verdadeira, que ilumina todo ser humano') },
+    { text: 'ἐπίστευσαν τῇ γραφῇ καὶ τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς', translit: 'episteusan tē graphē kai tō logō hon eipen ho Iēsous', gloss: T('Creram na Escritura e na palavra que Jesus disse.') },
+    { text: 'ἐν ἐκείνῃ τῇ ἡμέρᾳ', translit: 'en ekeinē tē hēmera', gloss: T('naquele dia') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Relativo ὅς (singular)'),
-      head: [T('Caso'), T('Masc.'), T('Fem.'), T('Neutro')],
-      rows: [
-        [T('Nominativo'), '{ὅς}', '{ἥ}', '{ὅ}'],
-        [T('Genitivo'), '{οὗ}', 'ἧς', '{οὗ}'],
-        [T('Dativo'), '{ᾧ}', 'ᾗ', '{ᾧ}'],
-        [T('Acusativo'), '{ὅν}', 'ἥν', '{ὅ}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Relativo ὅς (plural)'),
-      head: [T('Caso'), T('Masc.'), T('Fem.'), T('Neutro')],
-      rows: [
-        [T('Nominativo'), '{οἵ}', '{αἵ}', '{ἅ}'],
-        [T('Genitivo'), '{ὧν}', '{ὧν}', '{ὧν}'],
-        [T('Dativo'), '{οἷς}', '{αἷς}', '{οἷς}'],
-        [T('Acusativo'), '{οὕς}', '{ἅς}', '{ἅ}'],
-      ],
-    },
-    {
-      caption: T('Tabela 3 — Demonstrativos (nominativo)'),
-      head: [T('Pronome'), T('Masc.'), T('Fem.'), T('Neutro')],
-      rows: [
-        ['este', '{οὗτος}', '{αὕτη}', '{τοῦτο}'],
-        ['aquele', '{ἐκεῖνος}', '{ἐκείνη}', '{ἐκεῖνο}'],
-      ],
-    },
+    { caption: T('O relativo'), head: [T('Caso'), T('Masculino'), T('Feminino'), T('Neutro')], rows: [[T('nominativo singular'), 'ὅς', 'ἥ', 'ὅ'], [T('genitivo singular'), 'οὗ', 'ἧς', 'οὗ'], [T('dativo singular'), 'ᾧ', 'ᾗ', 'ᾧ'], [T('acusativo singular'), 'ὅν', 'ἥν', 'ὅ'], [T('nominativo plural'), 'οἵ', 'αἵ', 'ἅ'], [T('genitivo plural'), 'ὧν', 'ὧν', 'ὧν'], [T('dativo plural'), 'οἷς', 'αἷς', 'οἷς'], [T('acusativo plural'), 'οὕς', 'ἅς', 'ἅ']] },
+    { caption: T('οὗτος «este»'), head: [T('Caso'), T('Masculino'), T('Feminino'), T('Neutro')], rows: [[T('nominativo singular'), 'οὗτος', 'αὕτη', 'τοῦτο'], [T('genitivo singular'), 'τούτου', 'ταύτης', 'τούτου'], [T('dativo singular'), 'τούτῳ', 'ταύτῃ', 'τούτῳ'], [T('acusativo singular'), 'τοῦτον', 'ταύτην', 'τοῦτο'], [T('nominativo plural'), 'οὗτοι', 'αὗται', 'ταῦτα'], [T('genitivo plural'), 'τούτων', 'τούτων', 'τούτων'], [T('dativo plural'), 'τούτοις', 'ταύταις', 'τούτοις'], [T('acusativo plural'), 'τούτους', 'ταύτας', 'ταῦτα']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Em {τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς}, por que {ὅν} é acusativo?'), options: [T('É o objeto de {εἶπεν}.'), T('Copia o caso de {λόγῳ}.'), T('É o sujeito de {εἶπεν}.')], answer: 0, explanation: T('O caso do relativo vem da sua própria frase: Jesus disse o quê? A palavra.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com o relativo: «ἡ ἐντολὴ ___ ἔχομεν» («o mandamento que temos»).'), answer: ['ἥν', 'ἣν'], hint: T('Feminino singular, e é o objeto de {ἔχομεν}.'), explanation: T('O gênero vem de {ἐντολή}; o acusativo, do papel de objeto.') },
+    { kind: 'choose', prompt: T('Como se diz «este mundo»?'), options: [T('ὁ κόσμος οὗτος'), T('ὁ αὐτὸς κόσμος'), T('ἐκεῖνος ὁ κόσμος')], answer: 0, explanation: T('{οὗτος} fica fora do artigo. {ὁ αὐτὸς κόσμος} é «o mesmo mundo» e {ἐκεῖνος} é «aquele».') },
+    { kind: 'match', prompt: T('Ligue a palavra ao sentido.'), pairs: [{ a: 'ἡ', b: T('a (artigo)') }, { a: 'ἥ', b: T('que (relativo)') }, { a: 'αὕτη', b: T('esta') }, { a: 'αὐτή', b: T('ela mesma') }], answer: [0, 1, 2, 3], explanation: T('O acento e o espírito são a única diferença em cada dupla.') },
   ],
 };

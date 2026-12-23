@@ -2,175 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  title: T('Adjetivos 2-1-2'),
-  subtitle: T('ἀγαθός, -ή, -όν: concordância e posição'),
-  section: T('O substantivo'),
-  body: C(`## Um adjetivo, três declinações
+  title: T('Nomes em -ος e -ον: a segunda declinação'),
+  subtitle: T('λόγος, ἔργον'),
+  section: T('O nome e o artigo'),
+  bibleRef: ['MRK.2.28', 'MRK.4.4', 'GEN.1.1', 'JHN.9.38'],
+  body: C(`A segunda declinação tem dois modelos: nomes em {-ος}, quase todos masculinos, e nomes em {-ον}, neutros.
 
-Os adjetivos mais frequentes do Novo Testamento seguem o modelo 2-1-2: o masculino usa as terminações da 2ª declinação ({ἀγαθός}, como {λόγος}), o feminino usa as da 1ª ({ἀγαθή}, como {ἀλήθεια}) e o neutro volta à 2ª ({ἀγαθόν}, como {ἔργον}). O dicionário registra o trio completo — {ἀγαθός, -ή, -όν} — e com ele você declina todas as formas.
+## O masculino
 
-O feminino segue a regra do alfa do cap. 2: depois de ρ, ε ou ι, ele termina em {-α} ({δίκαιος, -α, -ον}; {μικρός, -ά, -όν}); nos demais casos, em {-η} ({ἀγαθός, -ή, -όν}; {ἅγιος, -α, -ον}). Repare: {ἅγιος} tem o radical terminado em iota, então o feminino é {ἁγία}, com alfa puro.
+{λόγος} (logos) «palavra»: {λόγου}, {λόγῳ}, {λόγον}. No plural: {λόγοι}, {λόγων}, {λόγοις}, {λόγους}. Compare com o artigo {τοῦ}, {τῷ}, {τόν}: os finais se parecem muito.
 
-## Concordância total
+## O neutro
 
-O adjetivo concorda com o substantivo em gênero, número E caso — as três categorias ao mesmo tempo. {ὁ ἀγαθὸς λόγος} (masc. sg. nom.), {ἡ ἁγία γραφή} (fem. sg. nom.), {τὰ καλὰ ἔργα} (neut. pl. nom./ac.). Errar uma das três quebra a concordância, e o ouvido grego percebia na hora.
+{ἔργον} (ergon) «obra» só difere do masculino em dois casos. O nominativo e o acusativo são iguais: {ἔργον} no singular, {ἔργα} (erga) no plural.
 
-Na leitura, a concordância é sua aliada: diante de um adjetivo, procure o substantivo do mesmo gênero, número e caso — quase sempre é o vizinho mais próximo com as mesmas terminações. Em frases longas de Paulo, esse pareamento resolve metade da sintaxe.
+## Neutro plural com verbo no singular
 
-## Atributivo, predicativo e substantivado
+Quando o sujeito é neutro plural, o verbo costuma ficar no singular. Marcos 4:4 diz {ἦλθεν τὰ πετεινά} (ēlthen ta peteina), com o verbo no singular, para «as aves vieram».
 
-Vale para adjetivos tudo o que o cap. 1 disse sobre o artigo: com artigo repetido, o adjetivo qualifica ({ὁ λόγος ὁ ἀγαθός} «a boa palavra»); sem artigo junto a substantivo articulado, ele predica ({ὁ λόγος ἀγαθός} «a palavra é boa»). O grego dispensa o verbo «ser» no presente — a posição faz o trabalho.
+## Para chamar alguém
 
-E sem substantivo algum, o adjetivo com artigo vira substantivo: {οἱ ἀγαθοί} «os bons», {τὸ ἀγαθόν} «o bem», {οἱ πτωχοί} «os pobres» (Mt 5.3). Esse uso substantivo é frequentíssimo: {ὁ δίκαιος} «o justo», {τὰ κρυπτά} «as coisas ocultas». Sempre que vir artigo + adjetivo sem substantivo por perto, traduza como substantivo.`),
+Há um quinto caso, o vocativo, para falar com alguém. Nos nomes em {-ος} o singular termina em {-ε}: {κύριε} (kyrie) «Senhor!».
+
+## Femininos em {-ος}
+
+Alguns nomes em {-ος} são femininos e levam artigo feminino: {ἡ ὁδός} (hē hodos) «o caminho», {ἡ ἔρημος} (hē erēmos) «o deserto».`),
   vocab: [
-    V('ἀγαθός', 'ἀγαθός', 'bom'),
-    V('ἀγαθή', 'ἀγαθός', 'boa (fem.)'),
-    V('ἀγαθόν', 'ἀγαθός', 'bom (neut.)'),
-    V('ἅγιος', 'ἅγιος', 'santo (masc.)'),
-    V('ἁγία', 'ἅγιος', 'santa (fem.)'),
-    V('δίκαιος', 'δίκαιος', 'justo'),
-    V('δικαία', 'δίκαιος', 'justa (fem.)'),
-    V('καλός', 'καλός', 'belo, bom'),
-    V('μικρός', 'μικρός', 'pequeno'),
-    V('πονηρός', 'πονηρός', 'mau, maligno'),
-    V('νεκρός', 'νεκρός', 'morto'),
-    V('πιστός', 'πιστός', 'fiel'),
-    V('μακάριος', 'μακάριος', 'bem-aventurado'),
-    V('ἄλλος', 'ἄλλος', 'outro'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual é a forma feminina de «ἀγαθός» (bom)?'),
-    options: [T('ἀγαθή'), T('ἀγαθά'), T('ἀγαθόν'), T('ἀγαθοῦ')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('«ὁ δοῦλος ὁ ἀγαθός» significa…'),
-      options: [
-        T('O servo é bom (predicativo)'),
-        T('O bom servo (atributivo)'),
-        T('Do bom servo (genitivo)'),
-        T('Ó bom servo (vocativo)'),
-      ],
-      answer: 1,
-      hint: T('O artigo se repetiu antes do adjetivo — regra §4.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete o dativo feminino singular: ___ γραφῇ («à santa Escritura», de ἅγιος).'),
-      answer: 'ἁγίᾳ',
-      hint: T('Dativo singular da 1ª declinação: iota subscrito.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada forma ao seu gênero.'),
-      pairs: [
-        { a: 'ἀγαθοί', b: 'masc. pl.' },
-        { a: 'ἀγαθαί', b: 'fem. pl.' },
-        { a: 'ἀγαθά', b: 'neut. pl.' },
-        { a: 'δικαίαν', b: 'fem. sg. ac.' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('κύριος', 'κύριος', 'senhor'),
+    V('υἱός', 'υἱός', 'filho'),
+    V('οὐρανός', 'οὐρανός', 'céu'),
+    V('ἄρτος', 'ἄρτος', 'pão'),
+    V('ἔργον', 'ἔργον', 'obra'),
+    V('τέκνον', 'τέκνον', 'filho, criança'),
+    V('σάββατον', 'σάββατον', 'sábado'),
+    V('πετεινόν', 'πετεινόν', 'ave'),
+    V('ὁδός', 'ὁδός', 'caminho'),
+    V('ἔρημος', 'ἔρημος', 'deserto'),
+    V('ἀγρός', 'ἀγρός', 'campo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Adjetivo 2-1-2: masculino = 2ª declinação, feminino = 1ª, neutro = 2ª. O dicionário dá o trio ({καλός, -ή, -όν}).',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Feminino em -α depois de ρ, ε, ι ({δικαία}, {μικρά}, {ἁγία}); em -η nos demais casos ({ἀγαθή}, {καλή}).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Concordância tripla: o adjetivo iguala o substantivo em gênero, número e caso, sem exceção.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Artigo repetido = atributivo; artigo só no substantivo = predicativo (sem verbo «ser» no presente).',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Artigo + adjetivo sem substantivo = substantivo: {οἱ νεκροί} «os mortos», {τὸ λοιπόν} «quanto ao resto».',
-      ),
-    },
+    { n: '1', text: T('Nomes em {-ος}: genitivo {-ου}, dativo {-ῳ}, acusativo {-ον}.') },
+    { n: '2', text: T('Neutros: nominativo e acusativo iguais, e plural em {-α}.') },
+    { n: '3', text: T('Sujeito neutro plural pede em geral o verbo no singular.') },
   ],
   notes: [
-    {
-      label: T('Pegadinha:'),
-      text: T(
-        '{πονηρός} e {πολύς}? {πολύς, πολλή, πολύ} é irregular e volta no cap. 16. Já {μέγας, μεγάλη, μέγα} também foge do 2-1-2 — guarde os dois para o capítulo dos comparativos.',
-      ),
-    },
-    {
-      label: T('No texto:'),
-      text: T(
-        '{ἅγιος} ocorre com o artigo substantivado em {οἱ ἅγιοι} «os santos» — designação comum dos cristãos nas cartas de Paulo (Rm 1.7; 1Co 1.2).',
-      ),
-    },
+    { label: T('Filho do homem'), text: T('{ὁ υἱὸς τοῦ ἀνθρώπου} (ho hyios tou anthrōpou) tem dois artigos, um para cada nome. {ἄνθρωπος} é «ser humano»; para o homem em contraste com a mulher há outra palavra, {ἀνήρ} (anēr).') },
   ],
   examples: [
-    { text: '{ἅγιον ὄνομα}', gloss: T('santo nome (neutro sg.)') },
-    { text: '{ἡ ἁγία γραφή}', gloss: T('a santa Escritura (fem. com alfa puro)') },
-    { text: '{ὁ δοῦλος ὁ ἀγαθός}', gloss: T('o bom servo (atributivo; Mt 25.21)') },
-    { text: '{πιστὸς ὁ λόγος}', gloss: T('fiel é a palavra (predicativo; 1Tm 1.15)') },
-    {
-      text: '{μακάριοι οἱ πτωχοί}',
-      gloss: T('bem-aventurados os pobres (adjetivo substantivado)'),
-    },
-    { text: '{τὰ κρυπτὰ φανερά}', gloss: T('as coisas ocultas [são] manifestas (Mc 4.22)') },
-    { text: '{ἀγαθὴ συνείδησις}', gloss: T('boa consciência (fem. sg.; 1Tm 1.5)') },
-    { text: '{δικαίᾳ κρίσει}', gloss: T('com justo juízo (dativo fem.; Jo 7.24)') },
-    { text: '{πονηρὰ γενεά}', gloss: T('geração má (fem.; Mt 12.39)') },
-    { text: '{καλὸν ἔργον}', gloss: T('boa obra (neutro; Mt 26.10)') },
+    { text: 'κύριός ἐστιν ὁ υἱὸς τοῦ ἀνθρώπου καὶ τοῦ σαββάτου', translit: 'kyrios estin ho hyios tou anthrōpou kai tou sabbatou', gloss: T('O Filho do Homem é senhor também do sábado.') },
+    { text: 'ἐποίησεν ὁ θεὸς τὸν οὐρανὸν καὶ τὴν γῆν', translit: 'epoiēsen ho theos ton ouranon kai tēn gēn', gloss: T('Deus fez o céu e a terra.') },
+    { text: 'ἐγώ εἰμι ὁ ἄρτος τῆς ζωῆς', translit: 'egō eimi ho artos tēs zōēs', gloss: T('Eu sou o pão da vida.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — ἀγαθός no singular'),
-      head: [T('Caso'), T('Masc.'), T('Fem.'), T('Neutro')],
-      rows: [
-        [T('Nominativo'), '{ἀγαθός}', '{ἀγαθή}', '{ἀγαθόν}'],
-        [T('Genitivo'), 'ἀγαθοῦ', 'ἀγαθῆς', 'ἀγαθοῦ'],
-        [T('Dativo'), 'ἀγαθῷ', 'ἀγαθῇ', 'ἀγαθῷ'],
-        [T('Acusativo'), 'ἀγαθόν', 'ἀγαθήν', '{ἀγαθόν}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — ἀγαθός no plural'),
-      head: [T('Caso'), T('Masc.'), T('Fem.'), T('Neutro')],
-      rows: [
-        [T('Nominativo'), '{ἀγαθοί}', '{ἀγαθαί}', '{ἀγαθά}'],
-        [T('Genitivo'), 'ἀγαθῶν', 'ἀγαθῶν', 'ἀγαθῶν'],
-        [T('Dativo'), 'ἀγαθοῖς', 'ἀγαθαῖς', 'ἀγαθοῖς'],
-        [T('Acusativo'), 'ἀγαθούς', 'ἀγαθάς', '{ἀγαθά}'],
-      ],
-    },
-    {
-      caption: T('Tabela 3 — Feminino em -α: δικαία'),
-      head: [T('Caso'), T('Singular'), T('Plural')],
-      rows: [
-        [T('Nominativo'), '{δικαία}', '{δίκαιαι}'],
-        [T('Genitivo'), 'δικαίας', 'δικαίων'],
-        [T('Dativo'), 'δικαίᾳ', 'δικαίαις'],
-        [T('Acusativo'), 'δικαίαν', 'δικαίας'],
-      ],
-    },
+    { caption: T('A segunda declinação'), head: [T('Caso'), 'λόγος', 'λόγοι (plural)', 'ἔργον', 'ἔργα (plural)'], rows: [[T('nominativo'), 'λόγος', 'λόγοι', 'ἔργον', 'ἔργα'], [T('genitivo'), 'λόγου', 'λόγων', 'ἔργου', 'ἔργων'], [T('dativo'), 'λόγῳ', 'λόγοις', 'ἔργῳ', 'ἔργοις'], [T('acusativo'), 'λόγον', 'λόγους', 'ἔργον', 'ἔργα'], [T('vocativo'), 'λόγε', 'λόγοι', 'ἔργον', 'ἔργα']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Em {τὸν οὐρανόν}, qual é o caso?'), options: [T('nominativo'), T('acusativo'), T('genitivo')], answer: 1, explanation: T('{τόν} e o final {-ον} do masculino marcam o objeto.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Ponha {κύριος} no genitivo singular: «ὁ λόγος τοῦ ___».'), answer: 'κυρίου', hint: T('O final é igual ao do artigo {τοῦ}.'), explanation: T('Genitivo em {-ου}: {ὁ λόγος τοῦ κυρίου} «a palavra do Senhor». O acento passa para o {ί}.') },
+    { kind: 'choose', prompt: T('Qual é o plural de {τὸ ἔργον}?'), options: [T('οἱ ἔργοι'), T('τὰ ἔργα'), T('αἱ ἔργαι')], answer: 1, explanation: T('{ἔργον} é neutro: artigo {τά} e final {-α}.') },
+    { kind: 'match', prompt: T('Ligue o singular ao plural do mesmo caso.'), pairs: [{ a: 'ὁ λόγος', b: 'οἱ λόγοι' }, { a: 'τοῦ λόγου', b: 'τῶν λόγων' }, { a: 'τῷ λόγῳ', b: 'τοῖς λόγοις' }, { a: 'τὸν λόγον', b: 'τοὺς λόγους' }], answer: [0, 1, 2, 3], explanation: T('O artigo e o nome mudam juntos, caso por caso.') },
   ],
 };

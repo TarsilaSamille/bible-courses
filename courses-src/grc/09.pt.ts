@@ -2,183 +2,67 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  title: T('Subjuntivo e Optativo'),
-  subtitle: T('ἵνα λύῃ: o modo do projeto e do desejo'),
+  title: T('O subjuntivo e o optativo'),
+  subtitle: T('ἵνα πιστεύητε; μὴ γένοιτο'),
   section: T('O verbo'),
-  body: C(`## O indicativo não basta
+  bibleRef: ['JHN.20.31', 'JHN.3.17', '1JN.4.7', 'ROM.6.2', 'LUK.1.38'],
+  body: C(`O subjuntivo fala do que se quer, se espera ou pode acontecer, como em «para que creiais».
 
-O indicativo declara fatos ({λύει} «ele liberta»). Mas a vida — e o Novo Testamento — falam também de projetos, ordens, temores e desejos: «para que liberte», «não toques», «queira Deus». Para isso o grego tem dois modos oblíquos: o subjuntivo (possibilidade, finalidade, exortação) e o optativo (desejo, potencialidade remota). Ambos usam o tema verbal sem aumento — o aumento, lembra o cap. 7, é privilégio do indicativo.
+## A forma
 
-## O subjuntivo: vogais longas
+A vogal do final fica longa: {λύομεν} «soltamos», {λύωμεν} (lyōmen) «soltemos»; {λύετε}, {λύητε} (lyēte). No aoristo há {σ}, mas não há aumento: {λύσω}, {λύσῃς}, {λύσῃ} (lysō, lysēs, lysē).
 
-O subjuntivo do presente se forma alongando a vogal temática: {ο} vira {ω} e {ε} vira {η}. Paradigma ativo: {λύω, λύῃς, λύῃ, λύωμεν, λύητε, λύωσι(ν)}. Repare que a 1ª sg. ({λύω}) é idêntica à do indicativo — a ambiguidade se desfaz pelo contexto (conjunção {ἵνα}, {ὅπως}, {ἐάν}, {μή}).
+## Presente ou aoristo
 
-O subjuntivo aoristo usa o tema do aoristo com as mesmas vogais longas: {λύσω, λύσῃς, λύσῃ, λύσωμεν, λύσητε, λύσωσι(ν)}. A diferença entre presente e aoristo no subjuntivo é só de aspecto (processo × ato), nunca de tempo: {ἵνα λύῃ} «para que vá libertando» × {ἵνα λύσῃ} «para que liberte (de uma vez)».
+Aqui a diferença não é de tempo. O presente vê a ação em andamento; o aoristo a vê como um todo.
 
-## Onde o subjuntivo aparece
+## Depois de {ἵνα}
 
-Quatro construções cobrem quase tudo: finalidade com {ἵνα} ou {ὅπως} ({ἵνα σωθῇ} «para que seja salvo»); condição futura com {ἐάν} + subjuntivo ({ἐὰν εἴπῃς} «se disseres»); proibição com {μή} + aoristo subjuntivo ({μὴ φοβηθῇς} «não temas»); exortação na 1ª pessoa do plural ({ἄγωμεν} «vamos!», {διέλθωμεν} «passemos para a outra margem», Mc 4.35). Some-se a isso o deliberativo («que faremos?» — {τί ποιήσωμεν}, At 2.37).
+{ἵνα} (hina) «para que» pede em geral subjuntivo: {ἵνα πιστεύητε} (hina pisteuēte) «para que creiais».
 
-## O optativo: o modo do desejo
+## Vamos!
 
-O optativo é raro no Novo Testamento — cerca de 70 ocorrências — mas inconfundível: leva o ditongo {οι} nas terminações ({λύοιμι, λύοις, λύοι, λύοιμεν, λύοιτε, λύοιεν}). Ele exprime desejo ({γένοιτο} «que assim seja!», a fórmula paulina de horror: {μὴ γένοιτο} «de jeito nenhum!», Rm 6.2) e possibilidade remota em condições («se alguém viesse…»).
+Na forma de «nós», ele convida: {ἀγαπῶμεν ἀλλήλους} (agapōmen allēlous) «amemos uns aos outros».
 
-Na leitura, basta reconhecer: {εἴη} (optativo de {εἰμί}), {γένοιτο}, {δῴη} («queira dar», 2Tm 1.16), {ποιήσειεν}. São sempre momentos de solenidade ou emoção — o autor trocou o indicativo pelo modo do desejo de propósito.`),
+## A negação
+
+Com o subjuntivo é {μή} (mē), não {οὐ}.
+
+## O optativo
+
+Exprime desejo e é raro no Novo Testamento. A forma mais comum é {γένοιτο} (genoito) «aconteça», de {γίνομαι} (ginomai). Paulo a usa para rejeitar uma ideia: {μὴ γένοιτο} (mē genoito) «de modo nenhum!».`),
   vocab: [
     V('ἵνα', 'ἵνα', 'para que'),
-    V('ὅπως', 'ὅπως', 'para que, como'),
-    V('ἐάν', 'ἐάν', 'se (condição)'),
-    V('μή', 'μή', 'não (proibição)'),
-    V('λύῃς', 'λύω', 'que tu libertes'),
-    V('λύῃ', 'λύω', 'que ele liberte'),
-    V('λύσω', 'λύω', 'que eu liberte (aor.)'),
-    V('λύσῃ', 'λύω', 'que ele liberte (aor.)'),
-    V('λύοιμι', 'λύω', 'pudesse eu libertar'),
-    V('γένοιτο', 'γίνομαι', 'que assim seja!'),
-    V('εἴη', 'εἰμί', 'seja (opt.)'),
-    V('σωθῇ', 'σῴζω', 'seja salvo'),
-    V('φοβηθῇς', 'φοβέομαι', 'temas (subj.)'),
-    V('ἄγωμεν', 'ἄγω', 'vamos! (exort.)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«ἵνα λύσῃ» está em que modo e tempo?'),
-    options: [
-      T('Indicativo presente'),
-      T('Subjuntivo aoristo'),
-      T('Optativo presente'),
-      T('Imperativo aoristo'),
-    ],
-    answer: 1,
-    hint: T('{ἵνα} + vogal longa + sigma de aoristo.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T(
-        'Complete a 2ª pessoa do singular do subjuntivo presente: λύ___ («que tu libertes»).',
-      ),
-      answer: 'ῃς',
-      hint: T('Vogal temática alongada ε→η + ς.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('«μὴ γένοιτο» (Rm 6.2) exprime…'),
-      options: [
-        T('Ordem direta'),
-        T('Desejo de horror («que isso nunca aconteça»)'),
-        T('Condição futura'),
-        T('Narração passada'),
-      ],
-      answer: 1,
-      hint: T('Optativo + μή: o modo do desejo — regra §5.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada forma ao seu modo.'),
-      pairs: [
-        { a: 'λύῃ', b: 'subjuntivo' },
-        { a: 'λύοι', b: 'optativo' },
-        { a: 'λύει', b: 'indicativo' },
-        { a: 'λῦε', b: 'imperativo' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('μή', 'μή', 'não'),
+    V('ἐάν', 'ἐάν', 'se'),
+    V('ἀλλήλων', 'ἀλλήλων', 'uns aos outros'),
+    V('γίνομαι', 'γίνομαι', 'tornar-se, acontecer'),
+    V('κρίνω', 'κρίνω', 'julgar'),
+    V('σώζω', 'σώζω', 'salvar'),
+    V('ῥῆμα', 'ῥῆμα', 'palavra, dito'),
+    V('κατά', 'κατά', 'segundo, conforme'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Subjuntivo = vogais longas (ω/η) sem aumento. Diante de η/ω + conjunção de projeto ({ἵνα}, {ἐάν}, {μή}), leia subjuntivo.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'No subjuntivo, presente × aoristo = aspecto (processo × ato), nunca tempo cronológico.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Proibição: {μή} + subjuntivo aoristo ({μὴ φοβηθῇς}). É a negação padrão de ordens no NT.',
-      ),
-    },
-    { n: '4', text: T('Exortação: 1ª pl. do subjuntivo sem partícula ({ἄγωμεν} «vamos!»).') },
-    {
-      n: '5',
-      text: T(
-        'Optativo = ditongo οι nas terminações. No NT, quase só desejos ({γένοιτο}, {εἴη}) e potenciais remotos.',
-      ),
-    },
+    { n: '1', text: T('Subjuntivo: vogal longa no final, {ω} ou {η}.') },
+    { n: '2', text: T('O subjuntivo aoristo não tem aumento.') },
+    { n: '3', text: T('O indicativo se nega em geral com {οὐ}; o subjuntivo, com {μή}.') },
   ],
   notes: [
-    {
-      label: T('Armadilha:'),
-      text: T(
-        '{λύω} (1ª sg.) pode ser indicativo («liberto») ou subjuntivo («que eu liberte»). Sem {ἵνα}, {ἐάν} ou {μή} por perto, assuma indicativo; com elas, subjuntivo.',
-      ),
-    },
-    {
-      label: T('Economia:'),
-      text: T(
-        'Não decore o optativo inteiro: decore {γένοιτο}, {εἴη} e o ditongo οι. Com isso você resolve 90% das ocorrências do Novo Testamento.',
-      ),
-    },
+    { label: T('A negação forte'), text: T('{οὐ μή} (ou mē) com subjuntivo aoristo nega com força o que virá: {οὐ μὴ περιπατήσῃ ἐν τῇ σκοτίᾳ} (ou mē peripatēsē en tē skotia), João 8:12, «de modo nenhum andará na escuridão».') },
   ],
   examples: [
-    { text: '{ἵνα σωθῇ}', gloss: T('para que seja salvo (finalidade; Mt 18.11)') },
-    { text: '{ἐὰν εἴπῃς}', gloss: T('se disseres (condição futura)') },
-    { text: '{μὴ φοβηθῇς}', gloss: T('não temas (proibição; Mt 1.20)') },
-    { text: '{διέλθωμεν}', gloss: T('passemos para a outra margem! (exortação; Mc 4.35)') },
-    { text: '{τί ποιήσωμεν}', gloss: T('que faremos? (deliberativo; At 2.37)') },
-    { text: '{μὴ γένοιτο}', gloss: T('de jeito nenhum! (optativo de horror; Rm 6.2)') },
-    { text: '{εἴη τὸ ὄνομά σου}', gloss: T('seja o teu nome… (desejo; cf. Mt 6.9)') },
-    { text: '{δῴη ἔλεος}', gloss: T('conceda ele misericórdia (2Tm 1.16)') },
-    { text: '{ἵνα λύσῃ}', gloss: T('para que liberte de uma vez (aoristo: ato)') },
-    { text: '{ἵνα μένῃ}', gloss: T('para que permaneça (presente: processo; Jo 15.16)') },
+    { text: 'ταῦτα δὲ γέγραπται ἵνα πιστεύητε', translit: 'tauta de gegraptai hina pisteuēte', gloss: T('Mas estas coisas estão escritas para que creiais.') },
+    { text: 'ἵνα σωθῇ ὁ κόσμος δι’ αὐτοῦ', translit: 'hina sōthē ho kosmos di’ autou', gloss: T('para que o mundo seja salvo por ele') },
+    { text: 'Ἀγαπητοί, ἀγαπῶμεν ἀλλήλους', translit: 'agapētoi, agapōmen allēlous', gloss: T('Amados, amemos uns aos outros.') },
+    { text: 'γένοιτό μοι κατὰ τὸ ῥῆμά σου', translit: 'genoito moi kata to rhēma sou', gloss: T('Aconteça comigo segundo a tua palavra.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Subjuntivo presente ativo de λύω'),
-      head: [T('Pessoa'), T('Forma'), T('Pista')],
-      rows: [
-        ['1ª sg.', '{λύω}', '= indicativo; contexto decide'],
-        ['2ª sg.', '{λύῃς}', 'η longo'],
-        ['3ª sg.', '{λύῃ}', 'η longo'],
-        ['1ª pl.', '{λύωμεν}', 'ω longo'],
-        ['2ª pl.', '{λύητε}', 'η longo'],
-        ['3ª pl.', '{λύωσι(ν)}', 'ω longo'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Subjuntivo aoristo ativo de λύω'),
-      head: [T('Pessoa'), T('Forma'), T('Sentido')],
-      rows: [
-        ['1ª sg.', '{λύσω}', 'que eu liberte'],
-        ['2ª sg.', '{λύσῃς}', 'que tu libertes'],
-        ['3ª sg.', '{λύσῃ}', 'que ele liberte'],
-        ['1ª pl.', '{λύσωμεν}', 'libertemos!'],
-        ['2ª pl.', '{λύσητε}', 'que vós liberteis'],
-        ['3ª pl.', '{λύσωσι(ν)}', 'que eles libertem'],
-      ],
-    },
-    {
-      caption: T('Tabela 3 — Optativo presente ativo de λύω'),
-      head: [T('Pessoa'), T('Forma'), T('Sentido')],
-      rows: [
-        ['1ª sg.', '{λύοιμι}', 'pudesse eu libertar'],
-        ['2ª sg.', '{λύοις}', 'pudesses libertar'],
-        ['3ª sg.', '{λύοι}', 'pudesse ele libertar'],
-        ['1ª pl.', '{λύοιμεν}', 'pudéssemos libertar'],
-        ['2ª pl.', '{λύοιτε}', 'pudésseis libertar'],
-        ['3ª pl.', '{λύοιεν}', 'pudessem libertar'],
-      ],
-    },
+    { caption: T('O subjuntivo'), head: [T('Pessoa'), T('Presente'), T('Aoristo'), 'εἰμί'], rows: [[T('eu'), 'λύω', 'λύσω', 'ὦ'], [T('tu'), 'λύῃς', 'λύσῃς', 'ᾖς'], [T('ele, ela'), 'λύῃ', 'λύσῃ', 'ᾖ'], [T('nós'), 'λύωμεν', 'λύσωμεν', 'ὦμεν'], [T('vós'), 'λύητε', 'λύσητε', 'ἦτε'], [T('eles, elas'), 'λύωσι(ν)', 'λύσωσι(ν)', 'ὦσι(ν)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Em {ἵνα πιστεύητε}, o que mostra que é subjuntivo?'), options: [T('a vogal longa {η}'), T('um aumento'), T('um {σ}')], answer: 0, explanation: T('O indicativo é {πιστεύετε}, com {ε}; o subjuntivo tem {η}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Ponha {λύω} no subjuntivo presente, «nós»: «ἵνα ___» («para que soltemos»).'), answer: 'λύωμεν', hint: T('Alongue a vogal de {λύομεν}.'), explanation: T('O {ο} do indicativo vira {ω} no subjuntivo.') },
+    { kind: 'choose', prompt: T('{μὴ γένοιτο} em Romanos 6:2 serve para:'), options: [T('rejeitar uma ideia'), T('dar uma ordem a alguém'), T('contar um fato passado')], answer: 0, explanation: T('É optativo, o modo do desejo: «que isso não aconteça!».') },
+    { kind: 'match', prompt: T('Ligue o indicativo ao subjuntivo da mesma pessoa.'), pairs: [{ a: 'λύεις', b: 'λύῃς' }, { a: 'λύει', b: 'λύῃ' }, { a: 'λύετε', b: 'λύητε' }, { a: 'λύουσιν', b: 'λύωσιν' }], answer: [0, 1, 2, 3], explanation: T('{ει} vira {ῃ}, {ε} vira {η} e {ου} vira {ω}.') },
   ],
 };

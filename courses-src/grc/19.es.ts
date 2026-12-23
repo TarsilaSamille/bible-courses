@@ -2,179 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
-  title: T('Segundo aoristo'),
-  subtitle: T('ἔλιπον, εἶδον, ἔγνων: el aoristo sin sigma'),
+  title: T('El aoristo segundo'),
+  subtitle: T('ἦλθεν, ἔλαβον, εἶδον, ἔγνω'),
   section: T('El verbo'),
-  body: C(`## El otro aoristo
+  bibleRef: ['JHN.1.10-11', 'MAT.2.2', 'JHN.12.21', 'MRK.2.17'],
+  body: C(`Algunos de los verbos más usados forman el aoristo sin {σ}. Cambian la raíz, como «traigo» y «traje».
 
-No todos los aoristo usan {σ}.Una familia de verbos, precisamente la más frecuente, forma el pasado perfectivo con una raíz diferente, sin sigma, pero con las terminaciones secundarias del imperfecto: {ἔλιπον, ἔλιπες, ἔλιπε, ἐλίπομεν, ἐλίπετε,ἔλιπον}.Este es el segundo aoristo (fuerte), contra el primer aoristo (sigmático) del cap.7.
+## La forma
 
-Sin sigma que delate el tiempo, el diccionario debe proporcionar la raíz: las partes principales de un verbo crecen hasta formar seis partes (presente, futuro, aoristo, perfecto…).{λέγω} → {ἐρῶ}, {εἶπον}, {εἴρηκα};{ὁράω} → {ὄψομαι}, {εἶδον}, {ἑώρακα}.Sin las partes principales, el segundo aoristo es impredecible: memorízalas.
+{λαμβάνω} «recibo» tiene {ἔλαβον} «recibí». Hay aumento, una raíz nueva y finales iguales a los del imperfecto: {ἔλαβον}, {ἔλαβες}, {ἔλαβεν}. Lo que separa a los dos es la raíz: {ἐλάμβανον} «recibía», {ἔλαβον} «recibí».
 
-## Los seis gigantes (y amigos)
+## El sentido es el mismo
 
-Seis verbos representan la mayoría de los aoristos segundos del Nuevo Testamento: {λείπω} → {ἔλιπον} "Me fui";{ὁράω} → {εἶδον} "Vi" (aumento en la raíz {ἰδ-}: {ἐ-ἰδ-ον});{γινώσκω} → {ἔγνων} "Lo sabía";{ἔχω} → {ἔσχον} "Tuve";{λαμβάνω} → {ἔλαβον} "Tomé";{πάσχω} → {ἔπαθον} "Sufrí".
+«Primero» y «segundo» son dos modos de formarlo, no dos significados.
 
-Uniéndolos: {φέρω} → {ἤνεγκον} "Traje" (el más irregular de todos, tres raíces: {φερ-}, {ἐνεγκ-}, {ἐνεχθ-});{ἐσθίω} → {ἔφαγον} "comí";{πίνω} → {ἔπιον} "bebí";{πίπτω} → {ἔπεσον} "Me caí";{φεύγω} → {ἔφυγον} "Huí";{εὑρίσκω} → {εὗρον} "Encontré".
+## Raíces muy distintas
 
-##Reconocer sin memorizarlo todo
+{ἔρχομαι}, {ἦλθον} «vine»; {ὁράω}, {εἶδον} «vi»; {λέγω}, {εἶπον} «dije»; {ἐσθίω}, {ἔφαγον} «comí».
 
-Tres pistas traicionan al segundo aoristo.Primero: aumento + raíz diferente del presente + terminaciones imperfectas ({ἔ-λαβ-ον} contra {λαμβάν-ω}).Segundo: el infinitivo {-εῖν} ({λιπεῖν}, {ἰδεῖν}, {λαβεῖν}, {παθεῖν}) — sólo el segundo aoristo se ve así.Tercero: el participio {-ών, -οῦσα, -όν} ({λιπών}, {ἰδών}, {λαβών}) — inconfundible.
+## Fuera del indicativo
 
-En la lectura, {εἶδον} y {ἔλαβεν} aparecen cientos de veces (Cena: {λαβὼν ἄρτον} "habiendo tomado pan", Mateo 26:26; resurrección: {εἶδον τὸν κύριον} "He visto al Señor",Juan 20:25).Cada reparación gigante desbloquea páginas enteras.`),
+El aumento cae: {λαβεῖν} «recibir», {ἐλθεῖν} «venir», {ἰδεῖν} «ver», {εἰπεῖν} «decir». El infinitivo lleva circunflejo al final.
+
+## {ἔγνων}
+
+{γινώσκω} tiene {ἔγνων}, {ἔγνως}, {ἔγνω}, {ἔγνωμεν}, {ἔγνωτε}, {ἔγνωσαν}, con vocal larga en todas las personas.`),
   vocab: [
-    V('ἔλιπον', 'λείπω', 'dejé'),
-    V('εἶδον', 'ὁράω', 'vi'),
-    V('ἔγνων', 'γινώσκω', 'conocí'),
-    V('ἔσχον', 'ἔχω', 'tuve'),
-    V('ἔλαβον', 'λαμβάνω', 'tomé'),
-    V('ἔπαθον', 'πάσχω', 'padecí'),
-    V('εἶπον', 'λέγω', 'dije'),
-    V('ἤνεγκον', 'φέρω', 'traje'),
-    V('ἔφαγον', 'ἐσθίω', 'comí'),
-    V('ἔπιον', 'πίνω', 'bebí'),
-    V('ἔπεσον', 'πίπτω', 'caí'),
-    V('εὗρον', 'εὑρίσκω', 'hallé'),
-    V('λαβών', 'λαμβάνω', 'habiendo tomado'),
-    V('ἰδών', 'ὁράω', 'habiendo visto'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"ἔλαβον" es 2do aoristo (no imperfecto) porque…'),
-    options: [
-      T('Usa un tema distinto (λαβ-) al del presente (λαμβαν-)'),
-      T('Tiene sigma'),
-      T('Carece de aumento'),
-      T('Termina en -ον'),
-    ],
-    answer: 0,
-    hint: T('Mismas terminaciones que la raíz imperfecta, diferente — regla §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el infinitivo segundo aoristo: λαβ___ ("haber tomado").'),
-      answer: 'εῖν',
-      hint: T('El infinitivo segundo aoristo termina en -εῖν — regla §2.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"εἶδον τὸν κύριον" (Juan 20:25): el verbo ver se encuentra en…'),
-      options: [
-        T('2.º aoristo de ὁράω'),
-        T('Imperfecto de βλέπω'),
-        T('1.er aoristo de ὁράω'),
-        T('Perfecto de βλέπω'),
-      ],
-      answer: 0,
-      hint: T('Supleción ὁράω/βλέπω: aoristo = εἶδον.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada aoristo con su presente.'),
-      pairs: [
-        { a: 'ἔσχον', b: 'ἔχω' },
-        { a: 'ἔπαθον', b: 'πάσχω' },
-        { a: 'εἶπον', b: 'λέγω' },
-        { a: 'ἤνεγκον', b: 'φέρω' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('ἔλαβον', 'λαμβάνω', 'recibí, recibieron'),
+    V('εἶδον', 'ὁράω', 'vi, vieron'),
+    V('εἶπον', 'λέγω', 'dije, dijeron'),
+    V('ἔσχον', 'ἔχω', 'tuve, tuvieron'),
+    V('παραλαμβάνω', 'παραλαμβάνω', 'recibir, acoger'),
+    V('εὑρίσκω', 'εὑρίσκω', 'hallar'),
+    V('πίπτω', 'πίπτω', 'caer'),
+    V('ἀποθνῄσκω', 'ἀποθνῄσκω', 'morir'),
+    V('προσκυνέω', 'προσκυνέω', 'postrarse, adorar'),
+    V('ἴδιος', 'ἴδιος', 'propio'),
+    V('ἁμαρτωλός', 'ἁμαρτωλός', 'pecador'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '2do aoristo = aumento + su propia raíz (sin σ) + terminaciones imperfectas.La raíz no se puede deducir: memorizar las partes principales.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '-εῖν infinitivo ({λαβεῖν}) y -ών participio ({λαβών}) pertenecen exclusivamente al segundo aoristo.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Los seis gigantes ({ἔλιπον}, {εἶδον}, {ἔγνων}, {ἔσχον}, {ἔλαβον}, {ἔπαθον}) cubren la mayoría de los sucesos.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Sentido idéntico al 1er aoristo (acto completado).La diferencia es puramente morfológica, nunca semántica.',
-      ),
-    },
+    { n: '1', text: T('Aoristo segundo: aumento + raíz propia + {-ον}, {-ες}, {-ε(ν)}.') },
+    { n: '2', text: T('Los finales son los del imperfecto; la raíz decide.') },
+    { n: '3', text: T('Infinitivo del aoristo segundo activo: {-εῖν}, sin aumento.') },
   ],
   notes: [
-    {
-      label: T('Triple λέγω:'),
-      text: T(
-        '{λέγω} tiene tres pasados en uso: imperfecto {ἔλεγεν} ("seguía diciendo"), segundo aoristo {εἶπον} ("dijo") y perfecto {εἴρηκα} ("he dicho").Tres raíces ({λεγ-}, {ἐπ-}, {ἐρ-}) para un verbo: suplementación en estado puro.',
-      ),
-    },
-    {
-      label: T('ὁράω vs βλέπω:'),
-      text: T(
-        'En presente, "ver" es {βλέπω};en el aoristo, {εἶδον} (de {ὁράω}).Los dos verbos comparten un paradigma como si fuera uno: otro complemento para memorizar como un bloque.',
-      ),
-    },
+    { label: T('Finales mezclados'), text: T('En el Nuevo Testamento, el aoristo segundo recibe a veces finales con {α}: {εἶπαν} «dijeron» al lado de {εἶπον}. {φέρω} «llevar» tiene {ἤνεγκα}, con {α}, y {ἤνεγκαν} «llevaron». El sentido no cambia.') },
   ],
   examples: [
-    { text: '{εἶδον τὸν κύριον}', gloss: T('he visto al Señor (Jn 20:25)') },
-    { text: '{λαβὼν ἄρτον}', gloss: T('habiendo tomado pan (Mt 26:26)') },
-    { text: '{ἔπαθεν ὑπὲρ ὑμῶν}', gloss: T('padeció por vosotros (1 Pe 2:21)') },
-    { text: '{ἔσχον χαρὰν}', gloss: T('tuve gozo (3 Jn 4)') },
-    { text: '{ἔγνω αὐτόν}', gloss: T('lo conoció (Jn 1:10)') },
-    { text: '{ἤνεγκαν αὐτῷ}', gloss: T('le trajeron (de φέρω; Mc 1:32)') },
-    { text: '{ἔφαγον καὶ ἐχορτάσθησαν}', gloss: T('comieron y se saciaron (Mc 6:42)') },
-    { text: '{ἔπεσεν ἐπὶ πρόσωπον}', gloss: T('cayó sobre su rostro (Mt 26:39)') },
-    { text: '{εὗρον τὸ παιδίον}', gloss: T('hallaron al niño (Mt 2:11)') },
-    { text: '{ἰδὲ ὁ ἀμνός}', gloss: T('¡he aquí el Cordero! (imperativo; Jn 1:29)') },
+    { text: 'εἰς τὰ ἴδια ἦλθεν, καὶ οἱ ἴδιοι αὐτὸν οὐ παρέλαβον', translit: 'eis ta idia ēlthen, kai hoi idioi auton ou parelabon', gloss: T('Vino a lo suyo, y los suyos no lo recibieron.') },
+    { text: 'ὁ κόσμος αὐτὸν οὐκ ἔγνω', translit: 'ho kosmos auton ouk egnō', gloss: T('El mundo no lo conoció.') },
+    { text: 'ἤλθομεν προσκυνῆσαι αὐτῷ', translit: 'ēlthomen proskynēsai autō', gloss: T('Vinimos a adorarlo.') },
+    { text: 'θέλομεν τὸν Ἰησοῦν ἰδεῖν', translit: 'thelomen ton Iēsoun idein', gloss: T('Queremos ver a Jesús.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 - 2do aoristo de λείπω'),
-      head: [T('Persona'), T('Forma'), T('Traducción')],
-      rows: [
-        ['1ª sg.', '{ἔλιπον}', 'deixei'],
-        ['2ª sg.', '{ἔλιπες}', 'deixaste'],
-        ['3ª sg.', '{ἔλιπε(ν)}', 'deixou'],
-        ['1ª pl.', '{ἐλίπομεν}', 'deixamos'],
-        ['2ª pl.', '{ἐλίπετε}', 'deixastes'],
-        ['3ª pl.', '{ἔλιπον}', 'deixaram'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Los gigantes y sus temas'),
-      head: [
-        T('Presente'),
-        { 0: 'A', 1: 'o', 2: 'r', 3: 'i', 4: 's', 5: 't', 6: 'o', 7: ' ', 8: '2', 9: 'º' },
-        T('Sentido'),
-      ],
-      rows: [
-        ['{λείπω}', '{ἔλιπον}', 'deixei'],
-        ['{ὁράω}', '{εἶδον}', 'vi'],
-        ['{γινώσκω}', '{ἔγνων}', 'conheci'],
-        ['{ἔχω}', '{ἔσχον}', 'tive'],
-        ['{λαμβάνω}', '{ἔλαβον}', 'tomei'],
-        ['{πάσχω}', '{ἔπαθον}', 'sofri'],
-      ],
-    },
-    {
-      caption: T('Tabla 3 — Formas nominales del segundo aoristo'),
-      head: [T('Forma'), T('Ejemplo'), T('Pista')],
-      rows: [
-        ['Infinitivo', '{λιπεῖν}, {ἰδεῖν}', 'terminação -εῖν'],
-        ['Particípio masc.', '{λιπών}, {ἰδών}', '-ών, -οῦσα, -όν'],
-        ['Imperativo 2ª sg.', '{λάβε}, {ἰδέ}', 'forma curta, sem σ'],
-      ],
-    },
+    { caption: T('Aoristos segundos frecuentes'), head: [T('Presente'), T('Aoristo'), T('Infinitivo aoristo'), T('Sentido')], rows: [['λαμβάνω', 'ἔλαβον', 'λαβεῖν', T('recibir')], ['ἔρχομαι', 'ἦλθον', 'ἐλθεῖν', T('venir')], ['ὁράω', 'εἶδον', 'ἰδεῖν', T('ver')], ['λέγω', 'εἶπον', 'εἰπεῖν', T('decir')], ['ἔχω', 'ἔσχον', 'σχεῖν', T('tener')], ['ἐσθίω', 'ἔφαγον', 'φαγεῖν', T('comer')], ['εὑρίσκω', 'εὗρον', 'εὑρεῖν', T('hallar')], ['πίπτω', 'ἔπεσον', 'πεσεῖν', T('caer')], ['ἀποθνῄσκω', 'ἀπέθανον', 'ἀποθανεῖν', T('morir')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué forma es aoristo, «él recibió»?'), options: [T('ἐλάμβανεν'), T('ἔλαβεν'), T('λαμβάνει')], answer: 1, explanation: T('La raíz del aoristo es {λαβ-}. {λαμβαν-} es la del presente y el imperfecto.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon {ἔρχομαι} en infinitivo aoristo: «θέλω ___» («quiero venir»).'), answer: 'ἐλθεῖν', hint: T('Parte de {ἦλθον}, sin el aumento.'), explanation: T('Sin aumento, la raíz es {ἐλθ-}; el final es {-εῖν}.') },
+    { kind: 'choose', prompt: T('La diferencia entre aoristo primero y segundo está:'), options: [T('en el sentido'), T('en la forma'), T('en el tiempo: uno es más antiguo')], answer: 1, explanation: T('Son dos modos de formar el mismo tiempo, como «took» y «walked» en inglés.') },
+    { kind: 'match', prompt: T('Une el presente con el aoristo.'), pairs: [{ a: 'ὁράω', b: 'εἶδον' }, { a: 'λέγω', b: 'εἶπον' }, { a: 'ἐσθίω', b: 'ἔφαγον' }, { a: 'πίπτω', b: 'ἔπεσον' }], answer: [0, 1, 2, 3], explanation: T('Son raíces que no se adivinan a partir del presente; aprende el par.') },
   ],
 };

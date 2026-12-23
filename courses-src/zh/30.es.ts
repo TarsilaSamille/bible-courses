@@ -2,229 +2,57 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 30,
-  section: T('Lectura'),
-  title: T('Leer Proverbios: pares de versos y el libro de pocas palabras'),
-  subtitle: T(
-    'El verso de Proverbios es media frase, y el libro entero se reconstruye con unas pocas decenas de sustantivos',
-  ),
-  body: C(`
-## Un libro donde nadie habla
+  title: T('Lectura: Proverbios 10'),
+  subtitle: T('恨能挑启争端；爱能遮掩一切过错。'),
+  section: T('Lecturas'),
+  bibleRef: ['PRO.10.1', 'PRO.10.4', 'PRO.10.12'],
+  body: C(`En Proverbios 10 la mayoría de los versículos tiene dos mitades, separadas por {；}. La segunda responde a la primera, en general por contraste. Si una palabra es desconocida, busca la que ocupa el mismo lugar en la otra mitad.
 
-En Génesis alguien habla y alguien responde. En Proverbios no hay nadie. No hay narrador, no hay diálogo, y ninguna línea trae el "y dijo" que abre cada escena del Antiguo Testamento. Cada verso es una afirmación sobre dos cosas, y cada cosa tiene dos caras.
+## Proverbios 10:1
 
-**El primer verso del libro es el modelo.** La versión-union escribe {zhìhuì zhī zǐ shǐ fùqīn kuàilè; yúmào zhī zǐ jiào mǔqīn yōuchóu}: "el hijo sabio alebra al padre, el hijo insensato llena de pena a la madre". El punto y coma separa dos frases completas, y no una frase en dos partes. La segunda vuelve en el verso siguiente, casi palabra por palabra, con el mismo mensaje y casi las mismas palabras. Quien lee un solo verso ha leído la mitad, y quien traduce verso por verso produce un portugués que parece un texto repetido — porque lo está.
+{智慧之子使父亲欢乐；愚昧之子叫母亲担忧。} (zhìhuì zhī zǐ shǐ fùqīn huānlè; yúmèi zhī zǐ jiào mǔqīn dānyōu.) Las dos mitades tienen el mismo molde: tipo de hijo + «hacer» + padre o madre + sentimiento. {智慧} (zhìhuì) «sabiduría» se opone a {愚昧} (yúmèi) «necedad»; {欢乐} (huānlè) «alegrarse», a {担忧} (dānyōu) «preocuparse». {使} (shǐ) y {叫} (jiào) hacen el mismo trabajo y varían solo por estilo.
 
-## La repetición que el traductor no corrigió
+## Proverbios 10:4
 
-Un traductor con más fluidez traduciría mejor el hebreo. Cambiaría el segundo "el hijo insensato llena de pena a la madre" por una paráfrasis, para que el portugués no se repita, y el libro ganaría en fluidez y perdería el argumento entero. La repetición es la prueba de que el libro habla de una regla y no de dos casos concretos.
+{手懒的，要受贫穷；手勤的，却要富足。} (shǒu lǎn de, yào shòu pínqióng; shǒu qín de, què yào fùzú.) No está la palabra «persona»: {手懒的} (shǒu lǎn de) es «quien tiene mano perezosa». {却} (què) va después de ese sujeto y marca el giro.
 
-Y el patrón se repite a lo largo de Proverbios: un verso enuncia la regla, el verso siguiente aplica la regla a otro caso, y el par es lo que significa algo. Esto vale para casi todos los capítulos, y vale en particular para los capítulos diez a trece, donde el libro alterna sin parar entre {zhìhuì zhī zǐ} y {yúmào zhī zǐ}, entre {zhìhuì rén} y {yúmào rén}, y la diferencia entre los dos nombres es el argumento entero de cada par.
+## Proverbios 10:12
 
-**El verso de Proverbios no es una frase: es media frase, y el par de versos es la unidad de lectura.**
-
-## El sustantivo vuelve, el verbo cambia
-
-Aquí está la regla de construcción del libro, y es sencilla de enunciar y difícil de aplicar. El par de versos en mandarín trae casi siempre los mismos dos sustantivos, uno en cada mitad, y el verbo es lo que cambia de un lado al otro.
-
-**Vuelva a leer Proverbios 10:1 y mire solo los verbos.** En la primera mitad el verbo es {shǐ}, "hacer", y en la segunda es {jiào}, "llenar, causar". La construcción es exactamente la misma en los dos lados: hijo, verbo, padre o madre. El sustantivo {zhī zǐ}, "el hijo", vuelve en las dos mitades; el par {fùqīn} y {mǔqīn} cambia de lugar; y los dos verbos son dos verbos. La gramática de la frase es idéntica en los dos lados y el sentido es opuesto, y el mandarín no tiene nada que diga eso.
-
-El mismo desenho aparece en Proverbios 11:14, con el consejo de un lado y la ruina del otro, y en cada capítulo del libro con otro par de sustantivos. Quien no conoce el libro lee los dos lados como una repetición, y por eso la lectura por construcción es obligatoria: las dos frases son iguales en gramática y opuestas en sentido.
-
-Quien traduce del portugués escribe "y donde hay muchos consejos hay seguridad", y la construcción entera pierde lo que estaban haciendo los dos verbos. Leyendo por construcción, la segunda mitad se vuelve una pregunta al lector: y en tu caso, ¿cuál de los dos verbos?
-
-El caso extremo es el verbo que sale de una mitad y entra en la otra. Donde el griego y el hebreo distribuyen dos verbos simétricos, el mandarín a veces deja una mitad solo con el sustantivo y lleva el verbo entero a la otra. El par sigue funcionando, y la asimetría es una elección del traductor, no un fallo.
-
-## El banco de palabras y la palabra que vale dos
-
-El libro entero se reconstruye con unas pocas decenas de sustantivos: {xīn}, el corazón, {kǒu}, la boca, {shǒu}, la mano, {yǎn}, el ojo, {jiā}, la casa, {xiōng}, el hermano, {fù}, el padre, {zǐ}, el hijo, {qī}, la esposa, {jīn}, el oro, {huǒ}, el fuego, {shuǐ}, el agua, {lù}, el camino. Los verbos son aún menos: {shī}, perder, {dé}, ganar, {zhī}, gobernar, {shǒu}, guardar, {zǒu}, andar, {jiàn}, ver.
-
-Y hay un efecto secundario que el lector tiene que saber. Como el banco es pequeño, una misma palabra mandarín vuelve en proverbios cuyo original hebreo no tiene nada que ver. {shēngmìng} y {xìngmìng} son las dos palabras chinas para "vida": la primera es la vida como duración, la segunda es la vida como destino. Son el mismo {mìng} con dos prefijos, y el hebreo también tiene dos palabras distintas. Traducir del mandarín al hebreo palabra por palabra, sin mirar el original, produce equivalencias falsas.
-
-Lo mismo vale para {lù}: en un verso es el camino que se pisa, en el siguiente es el modo de vivir. {xīn} es el corazón en un verso y la mente en el siguiente. El criterio es el otro sustantivo de la mitad: si el otro sustantivo es concreto, el valor es concreto; si es otro término abstracto, el valor es abstracto.
-
-El procedimiento de lectura cabe en cuatro pasos, y vale también para los Salmos. Lea cuatro versos a la vez. Halle los dos sustantivos que se oponen. Vea qué verbo quedó en cada mitad. Después pregunte qué hace la segunda mitad con la primera, y esa pregunta, y no la traducción de cada palabra, es lo que produce el sentido de un capítulo.`),
+{恨能挑启争端；爱能遮掩一切过错。} (hèn néng tiǎoqǐ zhēngduān; ài néng zhēyǎn yīqiè guòcuò.) Aquí {恨} (hèn) «odio» y {爱} (ài) «amor» son sujetos, sin artículo ni cambio de forma. {能} (néng) aparece en las dos mitades: cada uno tiene su poder.`),
   vocab: [
-    V('zhìhuì', '智慧', 'sabiduría (zhìhuì)'),
-    V('yúmào', '愚昧', 'necedad, insensatez (yúmào)'),
-    V('fù', '父', 'padre (fù)'),
-    V('mǔ', '母', 'madre (mǔ)'),
-    V('kuàilè', '快樂', 'gozo, alegría (kuàilè)'),
-    V('yōuchóu', '忧愁', 'pena, aflicción (yōuchóu)'),
-    V('shǐ', '使', 'hacer, causar (shǐ)'),
-    V('jiào', '叫', 'llenar, causar; y gritar (jiào)'),
-    V('xīn', '心', 'corazón; el sustantivo que más aparece en el libro (xīn)'),
-    V('kǒu', '口', 'boca; y lo que la boca hace (kǒu)'),
-    V('lù', '路', 'camino; y modo de vivir, en los Proverbios (lù)'),
-    V('bì', '必', 'seguro; adverbio de necesidad (bì)'),
-    V('shēngmìng', '生命', 'vida, como duración (shēngmìng)'),
-    V('xìngmìng', '性命', 'vida, como destino (xìngmìng)'),
-    V('dé', '得', 'ganar, obtener (dé)'),
-    V('shī', '失', 'perder (shī)'),
+    V('箴言', '箴言', 'proverbio (zhēnyán)'),
+    V('智慧', '智慧', 'sabiduría, sabio (zhìhuì)'),
+    V('愚昧', '愚昧', 'necedad, necio (yúmèi)'),
+    V('欢乐', '欢乐', 'alegre, alegrarse (huānlè)'),
+    V('担忧', '担忧', 'preocuparse (dānyōu)'),
+    V('懒', '懒', 'perezoso (lǎn)'),
+    V('勤', '勤', 'diligente (qín)'),
+    V('贫穷', '贫穷', 'pobreza, pobre (pínqióng)'),
+    V('富足', '富足', 'tener abundancia (fùzú)'),
+    V('恨', '恨', 'odio, odiar (hèn)'),
+    V('遮掩', '遮掩', 'cubrir (zhēyǎn)'),
+    V('过错', '过错', 'falta, error (guòcuò)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El verso de Proverbios es media frase: lea de dos en dos, y el punto y coma marca el paso de una mitad a la otra.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Proverbios no tiene narrador ni diálogo: ninguna línea trae el "y dijo" que abre las escenas del Antiguo Testamento.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'La repetición literal entre versos consecutivos viene de la redacción hebrea, y el mandarín la conserva en vez de parafrasear.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'En el par de versos el sustantivo se repite y el verbo cambia; el verbo es lo que carga el contraste.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Una palabra mandarín puede valer dos palabras hebreas: {shēngmìng} y {xìngmìng} son las dos versiones de "vida".',
-      ),
-    },
+    { n: '1', text: T('{；} separa las dos mitades del proverbio.') },
+    { n: '2', text: T('Las palabras en el mismo lugar se corresponden, en general como contrarios.') },
+    { n: '3', text: T('Descripción + {的} (de) sin nombre: «quien es así».') },
   ],
   notes: [
-    {
-      label: T('Por qué la traducción repite'),
-      text: T(
-        'Repetir no es falta de estilo del traductor: es el argumento. Un verso enuncia la regla, el siguiente aplica la regla a otro caso, y quien recibe los dos en portugués parafraseado pierde la prueba de que se trata de la misma regla. Una traducción fiel de Proverbios parece mal escrita en portugués, y esa apariencia corresponde al original.',
-      ),
-    },
-    {
-      label: T('El verbo que sale de una mitad'),
-      text: T(
-        'En algunos pares el mandarín deja una mitad solo con el sustantivo y lleva el verbo entero a la otra. El par sigue funcionando y no falta nada. La asimetría aparece también en los Salmos, y es una elección de ritmo del traductor, no una omisión: lo que cambia es la cadencia del habla, no el sentido.',
-      ),
-    },
+    { label: T('Una palabra, varias funciones'), text: T('{爱} (ài) puede ser «amar» o «amor»; {恨} (hèn), «odiar» u «odio». La forma es la misma: el lugar en la frase decide.') },
   ],
   examples: [
-    {
-      text: '智慧之子使父親快樂；愚昧之子叫母親憂愁',
-      gloss: T(
-        'zhìhuì zhī zǐ shǐ fùqīn kuàilè; yúmào zhī zǐ jiào mǔqīn yōuchóu — el hijo sabio alegra al padre; el insensato llena de pena a la madre (Prov 10:1)',
-      ),
-    },
-    {
-      text: '使',
-      gloss: T('shǐ — hacer, causar: el verbo de la primera mitad de Proverbios 10:1'),
-    },
-    {
-      text: '叫',
-      gloss: T('jiào — llenar, causar: el verbo de la segunda mitad, con la misma construcción'),
-    },
-    { text: '生命', gloss: T('shēngmìng — la vida como duración: lo que corre y acaba') },
-    {
-      text: '性命',
-      gloss: T('xìngmìng — la vida como destino: lo que se puede perder de una vez'),
-    },
-    { text: '口', gloss: T('kǒu — boca; y lo que se habla por ella, y lo que se come por ella') },
-    { text: '路', gloss: T('lù — camino; y modo de vivir, y lo que uno hace con su vida') },
-    {
-      text: '當',
-      gloss: T('dāng — en el caso de, cuando; y lo que se debe hacer con lo que se tiene'),
-    },
+    { text: '智慧之子使父亲欢乐；愚昧之子叫母亲担忧。', translit: 'Zhìhuì zhī zǐ shǐ fùqīn huānlè; yúmèi zhī zǐ jiào mǔqīn dānyōu.', gloss: T('El hijo sabio alegra al padre; el hijo necio preocupa a la madre.') },
+    { text: '手懒的，要受贫穷；手勤的，却要富足。', translit: 'Shǒu lǎn de, yào shòu pínqióng; shǒu qín de, què yào fùzú.', gloss: T('El de mano perezosa sufrirá pobreza; el de mano diligente tendrá abundancia.') },
+    { text: '恨能挑启争端；爱能遮掩一切过错。', translit: 'Hèn néng tiǎoqǐ zhēngduān; ài néng zhēyǎn yīqiè guòcuò.', gloss: T('El odio provoca pleitos; el amor cubre todas las faltas.') },
   ],
   tables: [
-    {
-      caption: T('La anatomía de un par de versos'),
-      head: [T('Parte'), T('Qué trae'), T('Ejemplo'), T('Papel')],
-      rows: [
-        [
-          T('primera mitad'),
-          T('sustantivo, verbo, sustantivo'),
-          T('{zhìhuì zhī zǐ shǐ fùqīn kuàilè}'),
-          T('la regla'),
-        ],
-        [
-          T('segunda mitad'),
-          T('sustantivo opuesto, verbo, sustantivo'),
-          T('{yúmào zhī zǐ jiào mǔqīn yōuchóu}'),
-          T('la aplicación'),
-        ],
-        [T('el par entero'), T('las dos mitades juntas'), T('{zhìhuì … yúmào}'), T('el contraste')],
-      ],
-    },
-    {
-      caption: T('Una palabra, dos valores'),
-      head: [T('Palabra'), T('Un valor'), T('Otro valor'), T('Prueba')],
-      rows: [
-        [
-          T('{xīn}'),
-          T('el corazón, el interior'),
-          T('la mente, el entendimiento'),
-          T('el otro sustantivo decide el valor'),
-        ],
-        [
-          T('{lù}'),
-          T('el camino que se pisa'),
-          T('el modo de vivir'),
-          T('el otro sustantivo es concreto o abstracto'),
-        ],
-        [
-          T('{shēngmìng}'),
-          T('vida como duración'),
-          T('vida como destino: {xìngmìng}'),
-          T('el mismo {mìng} con dos prefijos'),
-        ],
-        [
-          T('{kǒu}'),
-          T('la boca, el órgano'),
-          T('lo que se habla por ella'),
-          T('el verbo vecino dice cuál es'),
-        ],
-      ],
-    },
+    { caption: T('Palabras que se responden'), head: [T('Versículo'), T('Primera mitad'), T('Segunda mitad')], rows: [['10.1', '智慧之子 (zhìhuì zhī zǐ)', '愚昧之子 (yúmèi zhī zǐ)'], ['10.1', '父亲 (fùqīn)', '母亲 (mǔqīn)'], ['10.1', '欢乐 (huānlè)', '担忧 (dānyōu)'], ['10.4', '懒 (lǎn)', '勤 (qín)'], ['10.4', '贫穷 (pínqióng)', '富足 (fùzú)'], ['10.12', '恨 (hèn)', '爱 (ài)']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {智慧之子使父親快樂；愚昧之子叫母親憂愁}, ¿qué cambia entre las dos mitades?'),
-    options: [
-      T('el sustantivo {zhī zǐ} vuelve, y el verbo y el objeto cambian'),
-      T('el sustantivo cambia y el verbo vuelve'),
-      T('cambia el sujeto, porque la segunda mitad trae otro'),
-      T('el adverbio de grado cambia de valor'),
-    ],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('En {手勤的，却要富足} (shǒu qín de, què yào fùzú), ¿quién es {手勤的} (shǒu qín de)?'), options: [T('quien trabaja con mano diligente'), T('la mano del padre'), T('quien no tiene manos')], answer: 0, explanation: T('{的} (de) sin nombre detrás quiere decir «el que es así».') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete el verbo de la primera mitad de Proverbios 10:1: 智慧之子____父親快樂'),
-      answer: '使',
-    },
-    {
-      kind: 'match',
-      prompt: T('Relacione la palabra mandarín con el par de valores que cubre'),
-      pairs: [
-        { a: T('{shēngmìng}'), b: T('vida como duración') },
-        { a: T('{xìngmìng}'), b: T('vida como destino') },
-        { a: T('{lù}'), b: T('camino y modo de vivir') },
-        { a: T('{xīn}'), b: T('corazón y mente') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T(
-        '¿Por qué la segunda mitad de un verso de Proverbios suele invertir el sustantivo y el verbo de la primera?',
-      ),
-      options: [
-        T('porque el sustantivo se repite y el verbo es lo que cambia'),
-        T('porque la segunda mitad es una pregunta al lector'),
-        T('porque el punto y coma invierte la frase'),
-        T('porque el traductor quiso variedad de estilo'),
-      ],
-      answer: 0,
-    },
+    { kind: 'fill', prompt: T('Completa Proverbios 10:12 con lo contrario de «odio»: «恨能挑启争端；___能遮掩一切过错。»'), answer: ['爱', '愛'], hint: T('Un carácter, muy usado en Juan.'), explanation: T('Las dos mitades se oponen palabra por palabra: {恨} (hèn) y {爱} (ài).') },
+    { kind: 'choose', prompt: T('En {智慧之子使父亲欢乐} (zhìhuì zhī zǐ shǐ fùqīn huānlè), ¿quién se alegra?'), options: [T('el padre'), T('el hijo'), T('la madre')], answer: 0, explanation: T('Después de {使} (shǐ), la persona nombrada hace el segundo verbo: {父亲} (fùqīn).') },
+    { kind: 'match', prompt: T('Une cada palabra con su contrario.'), pairs: [{ a: '智慧 (zhìhuì)', b: '愚昧 (yúmèi)' }, { a: '懒 (lǎn)', b: '勤 (qín)' }, { a: '贫穷 (pínqióng)', b: '富足 (fùzú)' }, { a: '欢乐 (huānlè)', b: '担忧 (dānyōu)' }], answer: [0, 1, 2, 3], explanation: T('Son los pares de Proverbios 10:1 y 10:4.') },
   ],
 };

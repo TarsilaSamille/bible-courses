@@ -2,121 +2,68 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  section: T('Verbo'),
-  title: T('Negación: {不} y {没}'),
-  subtitle: T('Dos palabras para decir "no", y la elección entre ellas muestra lo que se niega'),
-  body: C(`
-## El mandarín niega fuera del verbo
+  title: T('Negar: {不} (bù) y {没} (méi)'),
+  subtitle: T('我不怕。他没有来。'),
+  section: T('El verbo'),
+  bibleRef: ['JHN.1.5', 'JHN.2.3', 'PSA.23.1'],
+  body: C(`El chino tiene dos negaciones principales, y las dos van antes del verbo.
 
-El português pone el "no" antes del verbo: "yo **no** comí". El mandarín pone un carácter **antes** del verbo: {wǒ méi chī} es "yo no comí", y {wǒ bù chī} es "yo no como" — la negación del hábito, no del pasado.
+## {不} (bù)
 
-La posición es la misma en ambos: antes del verbo, pegado a él. {bù} y {méi} son partículas, no palabras con sentido propio. {wǒ bù} solo no significa nada; {bù} solo tampoco.
+{不} (bù) niega lo general, el presente, el futuro o la voluntad: {我不怕} (wǒ bù pà) «no temo», {他不来} (tā bù lái) «él no viene» o «no quiere venir». Niega también {是} (shì) y los adjetivos: {他不是我的朋友} (tā bù shì wǒ de péngyou) «él no es mi amigo», {不好} (bù hǎo) «no es bueno».
 
-## Dos palabras, una diferencia
+## {没} (méi) y {没有} (méiyǒu)
 
-La diferencia es el tiempo, y nada más.
+{没} (méi) es la negación de {有} (yǒu) «tener, haber»: {我没有书} (wǒ méiyǒu shū) «no tengo libro». No se dice {不} (bù) con {有} (yǒu).
 
-- **{bù}** niega presente y futuro. {wǒ bù chī} — "yo no como". {tā bù shì péngyou} — "él no es mi amigo".
-- **{méi}** niega pasado y existencia. {wǒ méi qù} — "yo no fui". {zhèlǐ méi rén} — "aquí no hay nadie".
+Ante otro verbo, {没} (méi) o {没有} (méiyǒu) dice que algo no ocurrió: {他没有来} (tā méiyǒu lái) «él no vino».
 
-Usar {bù} para un suceso pasado no es un error que quien escucha note enseguida — suena a alguien que todavía está aprendiendo. El revés también falla: {wǒ méi chī} con el sentido de "no estoy comiendo" es aceptable, pero "no soy hijo" no tiene forma alguna.
+## La misma frase, dos sentidos
 
-## La regla que evita el error
+{他不吃} (tā bù chī) es «él no come» o «no quiere comer». {他没吃} (tā méi chī) es «él no comió».
 
-**Verbo o sustantivo: {bù}. Adjetivo, casi siempre: {bù}. Verbo o sustantivo en pasado: {méi}.**
+## Prohibir
 
-En portugués el "no" es la misma palabra; en mandarín cambia según lo que sigue. Así que {tā bù hǎo} ("él no es bueno") y {tā méi lái} ("él no vino") no son una construcción con las palabras cambiadas.
+{不要} (bùyào) es «no hagas»: {不要怕} (bùyào pà) «no temas». {不可} (bùkě) es más solemne, común en los mandamientos: {不可杀人} (bùkě shā rén) «no matarás».
 
-## Qué cambia al leer
+## Todavía no
 
-La negación es donde el traductor resbala, porque el griego es negativo con frecuencia — y la {和合本} usa {bù} y {méi} con una coherencia que revela cuándo traduce y cuándo adapta. En 1 Juan 1:9, {rúguǒ wǒmen zì chēng wǒmen méi zuò zuì} — "si nos declaramos que no hemos pecado". La construcción {méi zuò} es {méi} sobre un verbo, y {zuò} es "cometer": {méi} donde el griego tiene el aoristo.
-
-El error contrario es el común en la lectura bíblica: tratar {bù} como si negara el pasado y concluir que el suceso ocurrió. En mandarín presente y pasado son palabras distintas, y la negación sigue el tiempo del verbo, no el tono del contexto.`),
+{还没有} (hái méiyǒu) es «todavía no»: {时候还没有到} (shíhou hái méiyǒu dào) «la hora todavía no ha llegado».`),
   vocab: [
-    V('bù', '不', 'no (ante verbo o adjetivo; presente y futuro)'),
-    V('méi', '没', 'no (ante verbo o sustantivo; pasado y existencia)'),
-    V('shì', '是', 'ser (shì)'),
-    V('yǒu', '有', 'tener, haber (yǒu)'),
-    V('qù', '去', 'ir (qù)'),
-    V('lái', '来', 'venir (lái)'),
-    V('hǎo', '好', 'bueno (hǎo)'),
-    V('rén', '人', 'persona (rén)'),
+    V('不', '不', 'no (bù)'),
+    V('没', '没', 'no (pasado; con {有} (yǒu)) (méi)'),
+    V('没有', '没有', 'no tener, no haber (méiyǒu)'),
+    V('不要', '不要', 'no (orden) (bùyào)'),
+    V('不可', '不可', 'no se debe (bùkě)'),
+    V('还', '还', 'todavía (hái)'),
+    V('黑暗', '黑暗', 'tinieblas (hēi\'àn)'),
+    V('却', '却', 'pero, sin embargo (què)'),
+    V('接受', '接受', 'aceptar, recibir (jiēshòu)'),
+    V('时候', '时候', 'hora, momento (shíhou)'),
+    V('到', '到', 'llegar (dào)'),
+    V('朋友', '朋友', 'amigo (péngyou)'),
   ],
   rules: [
-    { n: '1', text: T('La negación va antes del verbo: {wǒ bù chī}, nunca "wǒ chī bù".') },
-    { n: '2', text: T('{bù} niega presente y futuro; {méi} niega pasado y existencia.') },
-    { n: '3', text: T('Un verbo o sustantivo en pasado lleva {méi}: {wǒ méi qù}.') },
-    { n: '4', text: T('{bù} ante un adjetivo es la regla: {tā bù hǎo}.') },
-    { n: '5', text: T('{bù} y {méi} nunca van solos: son partículas.') },
+    { n: '1', text: T('{不} (bù) + verbo o adjetivo: presente, futuro, voluntad, costumbre.') },
+    { n: '2', text: T('{没} (méi) o {没有} (méiyǒu) + verbo: no ocurrió.') },
+    { n: '3', text: T('{有} (yǒu) se niega con {没} (méi).') },
   ],
   notes: [
-    {
-      label: T('El "ser" del mandarín no tiene negativo propio'),
-      text: T(
-        '{shì} se niega con {bù} y conserva su sitio: {tā bù shì}, nunca {shì bù}. La posición de {bù} es siempre antes del verbo.',
-      ),
-    },
-    {
-      label: T('El error que todo el mundo comete una vez'),
-      text: T(
-        '{wǒ méi} es "no tengo" — {méi} negando a {yǒu}, el verbo. {wǒ bù yǒu} significa lo mismo pero suena raro: ahí {yǒu} no es el verbo, es el sustantivo "posesión".',
-      ),
-    },
+    { label: T('El tono de {不} (bù)'), text: T('En {不是} (bù shì) y {不要} (bùyào) el segundo carácter tiene el cuarto tono, y por eso {不} (bù) suena bú. En {不可} (bùkě) y {不怕} (bù pà) mira el tono siguiente: {可} (kě) tiene el tercero, {怕} (pà) el cuarto.') },
   ],
   examples: [
-    { text: '我不吃', gloss: T('wǒ bù chī — yo no como (presente)') },
-    { text: '我沒去', gloss: T('wǒ méi qù — yo no fui (pasado)') },
-    { text: '這裡沒人', gloss: T('zhèlǐ méi rén — aquí no hay nadie') },
-    { text: '他不是我朋友', gloss: T('tā bù shì péngyou — él no es mi amigo') },
+    { text: '黑暗却不接受光。', translit: 'Hēi\'àn què bù jiēshòu guāng.', gloss: T('Pero las tinieblas no aceptan la luz.') },
+    { text: '他们没有酒了。', translit: 'Tāmen méiyǒu jiǔ le.', gloss: T('Ya no tienen vino.') },
+    { text: '我的时候还没有到。', translit: 'Wǒ de shíhou hái méiyǒu dào.', gloss: T('Mi hora todavía no ha llegado.') },
+    { text: '马利亚，不要怕！', translit: 'Mǎlìyà, bùyào pà!', gloss: T('¡María, no temas!') },
   ],
   tables: [
-    {
-      caption: T('La misma negación en cuatro tiempos'),
-      head: [T('Frase'), T('Partícula'), T('Tiempo negado'), T('Español')],
-      rows: [
-        [T('{wǒ} {bù} {chī}'), T('{bù}'), T('presente'), T('yo no como')],
-        [T('{wǒ} {méi} {qù}'), T('{méi}'), T('pasado'), T('yo no fui')],
-        [T('{wǒ} {bù} {qù}'), T('{bù}'), T('futuro'), T('yo no iré')],
-        [T('{zhèlǐ} {méi} {rén}'), T('{méi}'), T('existencia'), T('aquí no hay nadie')],
-      ],
-    },
-    {
-      caption: T('El mismo verbo con las dos partículas'),
-      head: [T('Frase'), T('Significado'), T('Tiempo')],
-      rows: [
-        [T('{wǒ} {bù} {chī}'), T('no como, no voy a comer'), T('presente/futuro')],
-        [T('{wǒ} {méi} {chī}'), T('no comí'), T('pasado')],
-      ],
-    },
+    { caption: T('{不} (bù) o {没} (méi)'), head: [T('Frase'), 'Pinyin', T('Sentido')], rows: [['他不来。', 'Tā bù lái.', T('él no viene')], ['他没有来。', 'Tā méiyǒu lái.', T('él no vino')], ['他没有书。', 'Tā méiyǒu shū.', T('él no tiene libro')], ['他不是门徒。', 'Tā bù shì méntú.', T('él no es discípulo')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {我沒去}, ¿qué partícula niega el pasado?'),
-    options: [T('{不}'), T('{沒}'), T('{是}'), T('{去}')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('«Él no vino» (el hecho no ocurrió) es:'), options: [T('他不来 (tā bù lái)'), T('他没有来 (tā méiyǒu lái)'), T('他不要来 (tā bùyào lái)')], answer: 1, explanation: T('{没有} (méiyǒu) ante el verbo niega un hecho pasado. {不} (bù) habla del presente, del futuro o de la voluntad.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa "él no es mi amigo" con la partícula: 他____我朋友'),
-      answer: '不',
-    },
-    {
-      kind: 'match',
-      prompt: T('Une la partícula con lo que niega'),
-      pairs: [
-        { a: T('{不}'), b: T('presente y futuro') },
-        { a: T('{沒}'), b: T('pasado y existencia') },
-        { a: T('{是}'), b: T('el verbo "ser"; no niega') },
-        { a: T('{有}'), b: T('el verbo "tener"; sigue la regla de {沒}') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Para decir "aquí no hay nadie", ¿qué forma?'),
-      options: [T('{這裡不人}'), T('{這裡沒人}'), T('{這裡人沒}'), T('{沒這裡人}')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Completa Juan 1:5: «黑暗却___接受光» («las tinieblas no aceptan la luz»).'), answer: '不', hint: T('La frase está en presente; un carácter.'), explanation: T('{不} (bù) niega el presente o la voluntad: no la aceptan.') },
+    { kind: 'choose', prompt: T('¿Cuál es la negación de {我有书} (wǒ yǒu shū)?'), options: [T('我不有书 (wǒ bù yǒu shū)'), T('我没有书 (wǒ méiyǒu shū)'), T('我不是书 (wǒ bù shì shū)')], answer: 1, explanation: T('El verbo {有} (yǒu) solo acepta {没} (méi).') },
+    { kind: 'match', prompt: T('Une la negación con su sentido.'), pairs: [{ a: '不是 (bù shì)', b: T('no es') }, { a: '没有 (méiyǒu)', b: T('no tener') }, { a: '不要 (bùyào)', b: T('no hagas') }, { a: '还没有 (hái méiyǒu)', b: T('todavía no') }], answer: [0, 1, 2, 3], explanation: T('{没} (méi) va con {有} (yǒu), y {还} (hái) añade «todavía».') },
   ],
 };

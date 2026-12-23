@@ -2,205 +2,57 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 31,
-  section: T('Leitura'),
-  title: T('O Salmo 119 lido por blocos: o acróstico e as seis palavras para "palavra"'),
-  subtitle: T(
-    'São 22 blocos de oito versos com a mesma inicial, e a inicial não é sentido: é estrutura',
-  ),
-  body: C(`
-## Um salmo que é um alfabeto
+  title: T('Leitura: Salmo 119'),
+  subtitle: T('你的话是我脚前的灯，是我路上的光。'),
+  section: T('Leituras'),
+  bibleRef: ['PSA.119.11', 'PSA.119.18', 'PSA.119.105'],
+  body: C(`O Salmo 119 é o mais longo da Bíblia: 176 versículos em 22 blocos de oito. Em hebraico, os oito versículos de um bloco começam com a mesma letra, e os blocos seguem o alfabeto. O chinês não tem alfabeto, e esse jogo se perde na tradução. O que se vê bem em chinês é outra coisa: muitos nomes para a palavra de Deus.
 
-O Salmo 119 não tem estrofe livre nem argumento. Ele é construído como um alfabeto: vinte e duas letras, cada uma com oito versos, cento e setenta e seis versos ao todo. A {和合本} preserva o acróstico, e cada bloco de oito começa pelo mesmo caractere.
+## Versículo 11
 
-**O Salmo 119 são 22 blocos de 8 versos, e o primeiro verso de cada bloco começa pelo mesmo caractere.**
+{我将你的话藏在心里} (wǒ jiāng nǐ de huà cáng zài xīnlǐ): {将} (jiāng) põe o objeto antes do verbo, como {把} (bǎ). O lugar vem depois do verbo, com {在} (zài)… {里} (lǐ). {免得我得罪你} (miǎnde wǒ dézuì nǐ) dá o propósito: «para que eu não peque contra ti».
 
-O que o leitor precisa entender é que esse caractere é arquitetura e não sentido. Ele não é o assunto do bloco, não é uma palavra do versículo, e não se traduz. Ele está ali porque o verso ocupa a posição do primeiro de uma sequência, e o tradutor teve de escrever uma frase começada por aquela letra. Quem tentar arrancar um tema dele vai encontrar, em cada bloco, uma letra que não tem nada a ver com o que o bloco diz — e vai ler o bloco errado.
+## Versículo 18
 
-E o acróstico é invisível em português. A letra hebraica que organiza o original não se parece com nenhuma das vinte e duas letras chinesas que a organizam em Mandarin, e quem lê uma tradução portuguesa não vê nem pode ver a estrutura. Não há como descobrir lendo o texto em português: é preciso saber que ela está lá.
+{求你开我的眼睛} (qiú nǐ kāi wǒ de yǎnjing) é um pedido: {求} (qiú) «rogo» + {你} (nǐ) + o que se pede. {使我看出} (shǐ wǒ kànchū) tem {我} (wǒ) no meio: ele me abre os olhos, e eu vejo.
 
-## Um salmo com um só assunto
+## Versículo 105
 
-Lido bloco a bloco, o Salmo 119 parece a mesma frase cento e setenta e seis vezes. O substantivo volta em quase todos os versos, e o que muda é o verbo: {jì}, lembrar, {zūnshǒu}, guardar, {cōngmíng}, entender, {yìng}, responder, {cáng}, esconder dentro. O paralelismo dos outros Salmos é de dois lados, com duas coisas opostas; aqui ele é de um lado só, porque não há duas coisas para opor: há a palavra de Deus e o que o fiel faz com ela.
-
-**No Salmo 119 o substantivo se repete e não muda; o que muda é o verbo, e é o verbo que diz o que o fiel fez com a palavra.**
-
-O paralelo do paralelismo está em {lǜ}, a lei, e em {huà}, o que foi dito, e em {yǔ}, {cí}, {mìng}, {jiè}. São seis palavras chinesas para o que o hebraico distingue com precisão, e a escolha entre elas é do tradutor. O Mandarin escrito não tem seis palavras para "lei": tem uma para o preceito, uma para o método e uma para o conjunto de instruções. Quem traduz o verso inteiro como "a tua palavra" oito vezes seguidas não errou a gramática e apagou a distinção.
-
-O verso 11 é o exemplo mais limpo de tudo isso. A {和合本} escreve {wǒ jiāng nǐ de huà cáng zài xīn lǐ, miǎn wǒ dé zuì nǐ de}: "eu guardo as tuas palavras no coração, para eu não pecar contra ti". São {huà}, a palavra, e {cáng}, esconder, e {dé zuì}, pecar. Um único substantivo para "palavra", um verbo, e uma razão. A letra do acróstico está no começo do verso e não aparece no sentido.
-
-## O que a inicial obriga o tradutor a fazer
-
-A inicial ocupa uma casa que o português não tem. Ela vem antes do verbo e do objeto, é a primeira palavra do verso, e o tradutor não pode escolher o verbo que queria: só pode escolher a palavra que ocupa aquela casa. É por isso que o primeiro verso de cada bloco costuma começar por um verbo ou por um substantivo genérico, e é por isso que o segundo e o terceiro versos do bloco são, em regra, mais livres.
-
-**A inicial fixa a primeira palavra do verso e nada mais: a liberdade do tradutor está no interior do verso, não na borda.**
-
-O efeito colateral é que os oito versos de um bloco parecem mais parecidos entre si do que os oito versos do bloco seguinte. Não é repetição: é o resultado de oito frases que começam igual. E quando o tradutor escreve duas vezes a mesma palavra no mesmo verso, é porque a letra do começo e a palavra do meio estão sendo forçadas ao mesmo tempo, e ele resolve da maneira menos ruim.
-
-A leitura correta é em blocos de oito, nunca em versos soltos. Leia os oito, ache o que muda, e pergunte qual dos verbos está oposto a qual. O bloco do Salmo 119 é curto o bastante para caber numa tela e longo o bastante para que a pergunta valha a pena.
-
-## Três leituras que erram
-
-A primeira é a mais comum: ler um verso e achar que entendeu. Um verso de Salmo 119 sem o bloco é uma oração sem sujeito, porque o sujeito dos Salmos é sempre o mesmo e o verbo muda de um verso para o outro. A segunda é tentar fazer sentido da inicial: ela é o letra do alfabeto, não o tema do bloco. A terceira é traduzir as seis palavras pelo mesmo termo, e aí o leitor perde a diferença que o original fazia em cada verso.
-
-O que fica, depois disso, é o mais simples e o mais útil: no Salmo 119 não há informação nova a cada verso, há uma ação nova a cada verso. O substantivo é constante e o verbo conta. E é por isso que este salmo é o melhor lugar do livro para treinar a única coisa que a leitura em Mandarin exige de quem não tem o original: atenção à palavra que muda.`),
+{你的话} (nǐ de huà) é o sujeito de dois {是} (shì). Cada metade tem uma descrição com {的} (de): {我脚前的灯} (wǒ jiǎo qián de dēng) «a lâmpada diante dos meus pés», {我路上的光} (wǒ lùshàng de guāng) «a luz no meu caminho».`),
   vocab: [
-    V('jìng', '经', 'o tecido de instruções; e a Escritura (jìng)'),
-    V('lǜ', '律', 'o preceito de Deus; e o nome do Pentateuco (lǜ)'),
-    V('fǎ', '法', 'a lei, o método (fǎ)'),
-    V('huà', '话', 'o que foi dito; e o que alguém fala (huà)'),
-    V('yǔ', '语', 'a palavra, a língua (yǔ)'),
-    V('cí', '词', 'a palavra, o termo (cí)'),
-    V('mìng', '命', 'o decreto, a ordem; e o destino (mìng)'),
-    V('jiè', '诫', 'o preceito, a instrução (jiè)'),
-    V('lì', '例', 'o caso, a preceitual (lì)'),
-    V('jì', '记', 'lembrar, recordar (jì)'),
-    V('zūnshǒu', '遵守', 'guardar, obedecer (zūnshǒu)'),
-    V('cōngmíng', '聪明', 'entendimento; e sabedoria, no mesmo salmo (cōngmíng)'),
-    V('yìng', '应', 'responder; e o que se deve, no mesmo salmo (yìng)'),
-    V('cáng', '藏', 'esconder, guardar dentro (cáng)'),
-    V('xīn (coracao)', '心', 'o coração: onde a palavra é guardada no verso 11 (xīn)'),
+    V('律法', '律法', 'lei (lǜfǎ)'),
+    V('法度', '法度', 'testemunho, estatuto (fǎdù)'),
+    V('训词', '训词', 'preceito (xùncí)'),
+    V('律例', '律例', 'decreto (lǜlì)'),
+    V('命令', '命令', 'mandamento (mìnglìng)'),
+    V('典章', '典章', 'ordenança, juízo (diǎnzhāng)'),
+    V('话', '话', 'palavra (huà)'),
+    V('灯', '灯', 'lâmpada (dēng)'),
+    V('脚', '脚', 'pé (jiǎo)'),
+    V('藏', '藏', 'esconder, guardar (cáng)'),
+    V('眼睛', '眼睛', 'olho (yǎnjing)'),
+    V('免得', '免得', 'para que não (miǎnde)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O Salmo 119 tem 22 blocos de 8 versos, e o primeiro verso de cada bloco começa pelo mesmo caractere.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'O caractere do acróstico é estrutura e não sentido: não é o assunto do bloco e não se traduz.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'No Salmo 119 o substantivo se repete e não muda; o que muda é o verbo, e é ele que diz o que o fiel fez com a palavra.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Seis palavras chinesas traduzem o que o hebraico distingue: {lǜ}, {huà}, {yǔ}, {cí}, {mìng} e {jiè}.',
-      ),
-    },
-    { n: '5', text: T('Leia o salmo em blocos de oito, nunca em versos soltos.') },
+    { n: '1', text: T('{求你} (qiú nǐ) + verbo: pedido a Deus.') },
+    { n: '2', text: T('{将} (jiāng) + objeto + verbo + {在} (zài) + lugar.') },
+    { n: '3', text: T('{免得} (miǎnde) apresenta o que se quer evitar.') },
   ],
   notes: [
-    {
-      label: T('O acróstico desaparece na tradução'),
-      text: T(
-        'A letra hebraica que organiza o original não se parece com nenhuma das vinte e duas letras chinesas que a organizam em Mandarin. Quem lê uma tradução portuguesa não vê a estrutura e não pode deduzi-la do texto. É informação que existe no livro em Mandarin e não existe em nenhuma tradução, e por isso o leitor precisa tê-la antes de começar.',
-      ),
-    },
-    {
-      label: T('Seis palavras, uma só ideia'),
-      text: T(
-        'No Salmo 119 o substantivo muda de nome quase a cada verso, e o Mandarin oferece poucas opções: a lei, a palavra, a instrução, o decreto. Traduzir tudo por "palavra" é gramaticalmente correto e apaga a distinção que o hebraico fazia. O mesmo Mandarin vale para o oposto: {cōngmíng} é entendimento numa metade e sabedoria na outra.',
-      ),
-    },
+    { label: T('Pistas no desenho'), text: T('{话} (huà) e {训词} (xùncí) trazem {讠}, a forma estreita de «fala». {律法} (lǜfǎ) e {法度} (fǎdù) têm {法} (fǎ) «lei, método» em comum.') },
   ],
   examples: [
-    {
-      text: '我將你的話藏在心裏，免得我得罪你的',
-      gloss: T(
-        'wǒ jiāng nǐ de huà cáng zài xīn lǐ, miǎn wǒ dé zuì nǐ de — eu guardo as tuas palavras no coração, para não pecar contra ti (Sl 119:11): um substantivo e dois verbos',
-      ),
-    },
-    {
-      text: '你的話',
-      gloss: T('nǐ de huà — as tuas palavras: {huà} é "o que foi dito", e não "o que tu pensas"'),
-    },
-    {
-      text: '藏在心裏',
-      gloss: T('cáng zài xīn lǐ — guardado no coração: {cáng} e {lǐ}, o interior como lugar'),
-    },
-    {
-      text: '得罪',
-      gloss: T('dé zuì — pecar, ofender: um verbo de duas palavras, e o mais comum do salmo'),
-    },
-    { text: '律', gloss: T('lǜ — o preceito; e, maiúsculo, o nome dos cinco livros de Moisés') },
-    { text: '經', gloss: T('jìng — o tecido de instruções; e o nome da Escritura') },
-    {
-      text: '誡命',
-      gloss: T(
-        'jiè mìng — o mandamento: a palavra mais solene do salmo, reservada a poucos versos',
-      ),
-    },
+    { text: '你的话是我脚前的灯，是我路上的光。', translit: 'Nǐ de huà shì wǒ jiǎo qián de dēng, shì wǒ lùshàng de guāng.', gloss: T('A tua palavra é lâmpada diante dos meus pés e luz no meu caminho.') },
+    { text: '我将你的话藏在心里，免得我得罪你。', translit: 'Wǒ jiāng nǐ de huà cáng zài xīnlǐ, miǎnde wǒ dézuì nǐ.', gloss: T('Guardo a tua palavra no coração, para não pecar contra ti.') },
+    { text: '求你开我的眼睛，使我看出你律法中的奇妙。', translit: 'Qiú nǐ kāi wǒ de yǎnjing, shǐ wǒ kànchū nǐ lǜfǎ zhōng de qímiào.', gloss: T('Abre os meus olhos, para que eu veja as maravilhas da tua lei.') },
   ],
   tables: [
-    {
-      caption: T('A estrutura do Salmo 119'),
-      head: [T('Nível'), T('O que é'), T('Quantos'), T('O que o leitor vê')],
-      rows: [
-        [
-          T('letra'),
-          T('o caractere fixo do bloco'),
-          T('22'),
-          T('o mesmo caractere no começo de cada bloco'),
-        ],
-        [
-          T('bloco'),
-          T('o grupo de versos da mesma letra'),
-          T('8'),
-          T('oito versos com a mesma inicial'),
-        ],
-        [T('verso'), T('a unidade isolada'), T('1'), T('nada: é a parte de dentro do bloco')],
-        [T('salmo'), T('o livro inteiro'), T('176'), T('22 blocos de 8')],
-      ],
-    },
-    {
-      caption: T('Seis palavras chinesas para "palavra"'),
-      head: [T('Palavra'), T('Nuance Mandarin'), T('Risco de traduzir tudo por "palavra"')],
-      rows: [
-        [T('{lǜ}'), T('o preceito de Deus (lǜ)'), T('e o nome do Pentateuco')],
-        [T('{jiè} {mìng}'), T('o mandamento, solene (jiè mìng)'), T('e a ordem dada por alguém')],
-        [T('{huà}'), T('o que foi dito (huà)'), T('e o que alguém fala agora')],
-        [T('{yǔ}'), T('a palavra, a língua (yǔ)'), T('e o que se entende')],
-        [T('{cí}'), T('o termo, a unidade de fala (cí)'), T('e o termo de um glossário')],
-        [T('{jìng}'), T('o tecido de instruções (jìng)'), T('e o nome da Escritura')],
-      ],
-    },
+    { caption: T('Nomes para a palavra de Deus'), head: [T('Palavra'), T('Sentido'), T('Versículo')], rows: [['律法 (lǜfǎ)', T('lei'), '119.1'], ['法度 (fǎdù)', T('testemunho'), '119.2'], ['训词 (xùncí)', T('preceito'), '119.4'], ['律例 (lǜlì)', T('decreto'), '119.5'], ['命令 (mìnglìng)', T('mandamento'), '119.6'], ['话 (huà)', T('palavra'), '119.9'], ['典章 (diǎnzhāng)', T('ordenança'), '119.13']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('No Salmo 119, o que a inicial de cada bloco é?'),
-    options: [
-      T('estrutura do alfabeto: ela ocupa a primeira palavra do verso e não é o assunto'),
-      T('o tema do bloco de oito versos'),
-      T('a tradução da letra hebraica correspondente'),
-      T('um resumo do que vem a seguir'),
-    ],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('Em {我将你的话藏在心里} (wǒ jiāng nǐ de huà cáng zài xīnlǐ), o que é guardado?'), options: [T('我 (wǒ)'), T('你的话 (nǐ de huà)'), T('心里 (xīnlǐ)')], answer: 1, explanation: T('{将} (jiāng) traz o objeto, {你的话} (nǐ de huà), para antes do verbo {藏} (cáng).') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete o verbo de Salmo 119:11: 我將你的話____在心裏'),
-      answer: '藏',
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a palavra do Salmo 119 ao seu valor Mandarin'),
-      pairs: [
-        { a: T('{lǜ}'), b: T('o preceito de Deus') },
-        { a: T('{huà}'), b: T('o que foi dito') },
-        { a: T('{cōngmíng}'), b: T('entendimento e sabedoria') },
-        { a: T('{dé} {zuì}'), b: T('pecar contra alguém') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Ao ler o Salmo 119, o que realmente muda de um verso para o outro?'),
-      options: [
-        T('o verbo: o substantivo se repete e o que o fiel faz com a palavra é o que muda'),
-        T('o substantivo: cada verso usa uma palavra diferente para "palavra"'),
-        T('o sujeito: cada verso traz um servo diferente'),
-        T('o tempo: cada verso avança um dia na história'),
-      ],
-      answer: 0,
-    },
+    { kind: 'fill', prompt: T('Complete o Salmo 119.105 com «luz»: «你的话是我脚前的灯，是我路上的___。»'), answer: '光', hint: T('É a palavra de «a luz do mundo».'), explanation: T('{灯} (dēng) é a lâmpada; {光} (guāng) é a luz que ela dá.') },
+    { kind: 'choose', prompt: T('O que o Salmo 119 tem em hebraico e o chinês não mostra?'), options: [T('versículos numerados'), T('blocos que seguem as letras do alfabeto'), T('vários nomes para a lei')], answer: 1, explanation: T('O chinês se escreve com caracteres, sem alfabeto. Os vários nomes para a lei se mantêm na tradução.') },
+    { kind: 'match', prompt: T('Ligue a palavra ao sentido.'), pairs: [{ a: '律法 (lǜfǎ)', b: T('lei') }, { a: '命令 (mìnglìng)', b: T('mandamento') }, { a: '灯 (dēng)', b: T('lâmpada') }, { a: '眼睛 (yǎnjing)', b: T('olho') }], answer: [0, 1, 2, 3], explanation: T('{灯} (dēng) tem {火} (huǒ) «fogo» à esquerda, uma pista do sentido.') },
   ],
 };

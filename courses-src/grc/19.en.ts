@@ -2,179 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
-  title: T('Second aorist'),
-  subtitle: T('ἔλιπον, εἶδον, ἔγνων: the sigmaless aorist'),
+  title: T('The second aorist'),
+  subtitle: T('ἦλθεν, ἔλαβον, εἶδον, ἔγνω'),
   section: T('The verb'),
-  body: C(`## The other aorist
+  bibleRef: ['JHN.1.10-11', 'MAT.2.2', 'JHN.12.21', 'MRK.2.17'],
+  body: C(`Some of the most used verbs form the aorist without {σ}. They change the stem, like English "take" and "took".
 
-Not every aorist uses {σ}. A family of verbs — precisely the most frequent — forms the perfective past with a different stem, sigmaless, but with the imperfect's secondary endings: {ἔλιπον, ἔλιπες, ἔλιπε, ἐλίπομεν, ἐλίπετε, ἔλιπον}. This is the second (strong) aorist, against the first (sigmatic) aorist of ch. 7.
+## The form
 
-With no sigma to betray the tense, the dictionary must supply the stem: a verb's principal parts grow to six pieces (present, future, aorist, perfect…). {λέγω} → {ἐρῶ}, {εἶπον}, {εἴρηκα}; {ὁράω} → {ὄψομαι}, {εἶδον}, {ἑώρακα}. Without principal parts, the 2nd aorist is unpredictable — memorize them.
+{λαμβάνω} "I receive" has {ἔλαβον} "I received". There is an augment, a new stem and the same endings as the imperfect: {ἔλαβον}, {ἔλαβες}, {ἔλαβεν}. What separates the two is the stem: {ἐλάμβανον} "I was receiving", {ἔλαβον} "I received".
 
-## The six giants (and friends)
+## The meaning is the same
 
-Six verbs account for most New Testament 2nd aorists: {λείπω} → {ἔλιπον} "I left"; {ὁράω} → {εἶδον} "I saw" (augment on the {ἰδ-} stem: {ἐ-ἰδ-ον}); {γινώσκω} → {ἔγνων} "I knew"; {ἔχω} → {ἔσχον} "I had"; {λαμβάνω} → {ἔλαβον} "I took"; {πάσχω} → {ἔπαθον} "I suffered".
+"First" and "second" are two ways of forming the tense, not two meanings.
 
-Joining them: {φέρω} → {ἤνεγκον} "I brought" (most irregular of all, three stems: {φερ-}, {ἐνεγκ-}, {ἐνεχθ-}); {ἐσθίω} → {ἔφαγον} "I ate"; {πίνω} → {ἔπιον} "I drank"; {πίπτω} → {ἔπεσον} "I fell"; {φεύγω} → {ἔφυγον} "I fled"; {εὑρίσκω} → {εὗρον} "I found".
+## Very different stems
 
-## Recognizing without memorizing everything
+{ἔρχομαι}, {ἦλθον} "I came"; {ὁράω}, {εἶδον} "I saw"; {λέγω}, {εἶπον} "I said"; {ἐσθίω}, {ἔφαγον} "I ate".
 
-Three clues betray the 2nd aorist. First: augment + different-from-present stem + imperfect endings ({ἔ-λαβ-ον} against {λαμβάν-ω}). Second: the {-εῖν} infinitive ({λιπεῖν}, {ἰδεῖν}, {λαβεῖν}, {παθεῖν}) — only the 2nd aorist looks like that. Third: the {-ών, -οῦσα, -όν} participle ({λιπών}, {ἰδών}, {λαβών}) — unmistakable.
+## Outside the indicative
 
-In reading, {εἶδον} and {ἔλαβεν} occur hundreds of times (Supper: {λαβὼν ἄρτον} "having taken bread", Matt 26:26; resurrection: {εἶδον τὸν κύριον} "I have seen the Lord", John 20:25). Every giant fixed unlocks whole pages.`),
+The augment drops: {λαβεῖν} "to receive", {ἐλθεῖν} "to come", {ἰδεῖν} "to see", {εἰπεῖν} "to say". The infinitive has a circumflex at the end.
+
+## {ἔγνων}
+
+{γινώσκω} has {ἔγνων}, {ἔγνως}, {ἔγνω}, {ἔγνωμεν}, {ἔγνωτε}, {ἔγνωσαν}, with a long vowel in every person.`),
   vocab: [
-    V('ἔλιπον', 'λείπω', 'I left'),
-    V('εἶδον', 'ὁράω', 'I saw'),
-    V('ἔγνων', 'γινώσκω', 'I knew'),
-    V('ἔσχον', 'ἔχω', 'I had'),
-    V('ἔλαβον', 'λαμβάνω', 'I took'),
-    V('ἔπαθον', 'πάσχω', 'I suffered'),
-    V('εἶπον', 'λέγω', 'I said'),
-    V('ἤνεγκον', 'φέρω', 'I brought'),
-    V('ἔφαγον', 'ἐσθίω', 'I ate'),
-    V('ἔπιον', 'πίνω', 'I drank'),
-    V('ἔπεσον', 'πίπτω', 'I fell'),
-    V('εὗρον', 'εὑρίσκω', 'I found'),
-    V('λαβών', 'λαμβάνω', 'having taken'),
-    V('ἰδών', 'ὁράω', 'having seen'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"ἔλαβον" is 2nd aorist (not imperfect) because…'),
-    options: [
-      T('It uses another stem (λαβ-) than the present (λαμβαν-)'),
-      T('It has sigma'),
-      T('It lacks augment'),
-      T('It ends in -ον'),
-    ],
-    answer: 0,
-    hint: T('Same endings as the imperfect, different stem — rule §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the 2nd-aorist infinitive: λαβ___ ("to have taken").'),
-      answer: 'εῖν',
-      hint: T('2nd-aorist infinitive ends in -εῖν — rule §2.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"εἶδον τὸν κύριον" (John 20:25): the seeing verb stands in the…'),
-      options: [
-        T('2nd aorist of ὁράω'),
-        T('Imperfect of βλέπω'),
-        T('1st aorist of ὁράω'),
-        T('Perfect of βλέπω'),
-      ],
-      answer: 0,
-      hint: T('ὁράω/βλέπω suppletion: aorist = εἶδον.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each aorist to its present.'),
-      pairs: [
-        { a: 'ἔσχον', b: 'ἔχω' },
-        { a: 'ἔπαθον', b: 'πάσχω' },
-        { a: 'εἶπον', b: 'λέγω' },
-        { a: 'ἤνεγκον', b: 'φέρω' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('ἔλαβον', 'λαμβάνω', 'I received, they received'),
+    V('εἶδον', 'ὁράω', 'I saw, they saw'),
+    V('εἶπον', 'λέγω', 'I said, they said'),
+    V('ἔσχον', 'ἔχω', 'I had, they had'),
+    V('παραλαμβάνω', 'παραλαμβάνω', 'to receive, to welcome'),
+    V('εὑρίσκω', 'εὑρίσκω', 'to find'),
+    V('πίπτω', 'πίπτω', 'to fall'),
+    V('ἀποθνῄσκω', 'ἀποθνῄσκω', 'to die'),
+    V('προσκυνέω', 'προσκυνέω', 'to bow down, to worship'),
+    V('ἴδιος', 'ἴδιος', 'one\'s own'),
+    V('ἁμαρτωλός', 'ἁμαρτωλός', 'sinner'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '2nd aorist = augment + its own (σ-less) stem + imperfect endings. The stem cannot be deduced: memorize principal parts.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '-εῖν infinitive ({λαβεῖν}) and -ών participle ({λαβών}) belong exclusively to the 2nd aorist.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The six giants ({ἔλιπον}, {εἶδον}, {ἔγνων}, {ἔσχον}, {ἔλαβον}, {ἔπαθον}) cover most occurrences.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Sense identical to the 1st aorist (completed act). The difference is purely morphological, never semantic.',
-      ),
-    },
+    { n: '1', text: T('Second aorist: augment + its own stem + {-ον}, {-ες}, {-ε(ν)}.') },
+    { n: '2', text: T('The endings are those of the imperfect; the stem decides.') },
+    { n: '3', text: T('Second aorist active infinitive: {-εῖν}, no augment.') },
   ],
   notes: [
-    {
-      label: T('Triple λέγω:'),
-      text: T(
-        '{λέγω} has three pasts in use: imperfect {ἔλεγεν} ("he kept saying"), 2nd aorist {εἶπον} ("he said") and perfect {εἴρηκα} ("I have said"). Three stems ({λεγ-}, {ἐπ-}, {ἐρ-}) for one verb — suppletion in pure state.',
-      ),
-    },
-    {
-      label: T('ὁράω vs βλέπω:'),
-      text: T(
-        'In the present, "to see" is {βλέπω}; in the aorist, {εἶδον} (from {ὁράω}). The two verbs share one paradigm as if one — another suppletion to memorize as a block.',
-      ),
-    },
+    { label: T('Mixed endings'), text: T('In the New Testament, the second aorist sometimes takes endings with {α}: {εἶπαν} "they said" beside {εἶπον}. {φέρω} "carry" has {ἤνεγκα}, with {α}, and {ἤνεγκαν} "they carried". The meaning does not change.') },
   ],
   examples: [
-    { text: '{εἶδον τὸν κύριον}', gloss: T('I have seen the Lord (John 20:25)') },
-    { text: '{λαβὼν ἄρτον}', gloss: T('having taken bread (Matt 26:26)') },
-    { text: '{ἔπαθεν ὑπὲρ ὑμῶν}', gloss: T('he suffered for you (1 Pet 2:21)') },
-    { text: '{ἔσχον χαρὰν}', gloss: T('I had joy (3 John 4)') },
-    { text: '{ἔγνω αὐτόν}', gloss: T('he knew him (John 1:10)') },
-    { text: '{ἤνεγκαν αὐτῷ}', gloss: T('they brought to him (from φέρω; Mark 1:32)') },
-    { text: '{ἔφαγον καὶ ἐχορτάσθησαν}', gloss: T('they ate and were filled (Mark 6:42)') },
-    { text: '{ἔπεσεν ἐπὶ πρόσωπον}', gloss: T('he fell on his face (Matt 26:39)') },
-    { text: '{εὗρον τὸ παιδίον}', gloss: T('they found the child (Matt 2:11)') },
-    { text: '{ἰδὲ ὁ ἀμνός}', gloss: T('behold the Lamb! (imperative; John 1:29)') },
+    { text: 'εἰς τὰ ἴδια ἦλθεν, καὶ οἱ ἴδιοι αὐτὸν οὐ παρέλαβον', translit: 'eis ta idia ēlthen, kai hoi idioi auton ou parelabon', gloss: T('He came to what was his own, and his own people did not receive him.') },
+    { text: 'ὁ κόσμος αὐτὸν οὐκ ἔγνω', translit: 'ho kosmos auton ouk egnō', gloss: T('The world did not know him.') },
+    { text: 'ἤλθομεν προσκυνῆσαι αὐτῷ', translit: 'ēlthomen proskynēsai autō', gloss: T('We came to worship him.') },
+    { text: 'θέλομεν τὸν Ἰησοῦν ἰδεῖν', translit: 'thelomen ton Iēsoun idein', gloss: T('We want to see Jesus.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — 2nd aorist of λείπω'),
-      head: [T('Person'), T('Form'), T('Translation')],
-      rows: [
-        ['1ª sg.', '{ἔλιπον}', 'deixei'],
-        ['2ª sg.', '{ἔλιπες}', 'deixaste'],
-        ['3ª sg.', '{ἔλιπε(ν)}', 'deixou'],
-        ['1ª pl.', '{ἐλίπομεν}', 'deixamos'],
-        ['2ª pl.', '{ἐλίπετε}', 'deixastes'],
-        ['3ª pl.', '{ἔλιπον}', 'deixaram'],
-      ],
-    },
-    {
-      caption: T('Table 2 — The giants and their stems'),
-      head: [
-        T('Present'),
-        { 0: 'A', 1: 'o', 2: 'r', 3: 'i', 4: 's', 5: 't', 6: 'o', 7: ' ', 8: '2', 9: 'º' },
-        T('Meaning'),
-      ],
-      rows: [
-        ['{λείπω}', '{ἔλιπον}', 'deixei'],
-        ['{ὁράω}', '{εἶδον}', 'vi'],
-        ['{γινώσκω}', '{ἔγνων}', 'conheci'],
-        ['{ἔχω}', '{ἔσχον}', 'tive'],
-        ['{λαμβάνω}', '{ἔλαβον}', 'tomei'],
-        ['{πάσχω}', '{ἔπαθον}', 'sofri'],
-      ],
-    },
-    {
-      caption: T('Table 3 — 2nd-aorist nominal forms'),
-      head: [T('Form'), T('Example'), T('Hint')],
-      rows: [
-        ['Infinitivo', '{λιπεῖν}, {ἰδεῖν}', 'terminação -εῖν'],
-        ['Particípio masc.', '{λιπών}, {ἰδών}', '-ών, -οῦσα, -όν'],
-        ['Imperativo 2ª sg.', '{λάβε}, {ἰδέ}', 'forma curta, sem σ'],
-      ],
-    },
+    { caption: T('Frequent second aorists'), head: [T('Present'), T('Aorist'), T('Aorist infinitive'), T('Meaning')], rows: [['λαμβάνω', 'ἔλαβον', 'λαβεῖν', T('to receive')], ['ἔρχομαι', 'ἦλθον', 'ἐλθεῖν', T('to come')], ['ὁράω', 'εἶδον', 'ἰδεῖν', T('to see')], ['λέγω', 'εἶπον', 'εἰπεῖν', T('to say')], ['ἔχω', 'ἔσχον', 'σχεῖν', T('to have')], ['ἐσθίω', 'ἔφαγον', 'φαγεῖν', T('to eat')], ['εὑρίσκω', 'εὗρον', 'εὑρεῖν', T('to find')], ['πίπτω', 'ἔπεσον', 'πεσεῖν', T('to fall')], ['ἀποθνῄσκω', 'ἀπέθανον', 'ἀποθανεῖν', T('to die')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which form is aorist, "he received"?'), options: [T('ἐλάμβανεν'), T('ἔλαβεν'), T('λαμβάνει')], answer: 1, explanation: T('The aorist stem is {λαβ-}. {λαμβαν-} is that of the present and imperfect.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Put {ἔρχομαι} in the aorist infinitive: "θέλω ___" ("I want to come").'), answer: 'ἐλθεῖν', hint: T('Start from {ἦλθον}, without the augment.'), explanation: T('Without the augment, the stem is {ἐλθ-}; the ending is {-εῖν}.') },
+    { kind: 'choose', prompt: T('The difference between first and second aorist lies in:'), options: [T('the meaning'), T('the form'), T('the time: one is earlier')], answer: 1, explanation: T('They are two ways of forming the same tense, like "took" and "walked".') },
+    { kind: 'match', prompt: T('Match the present with the aorist.'), pairs: [{ a: 'ὁράω', b: 'εἶδον' }, { a: 'λέγω', b: 'εἶπον' }, { a: 'ἐσθίω', b: 'ἔφαγον' }, { a: 'πίπτω', b: 'ἔπεσον' }], answer: [0, 1, 2, 3], explanation: T('These stems cannot be guessed from the present; learn the pair.') },
   ],
 };

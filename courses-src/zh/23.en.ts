@@ -2,181 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 23,
-  section: T('Verb'),
-  title: T('Verbs in series'),
-  subtitle: T(
-    'Verbs chained without a conjunction, and the order that says which came first and which is the purpose',
-  ),
-  body: C(`
-## The conjunction that is not there
+  title: T('Verbs in a row'),
+  subtitle: T('来看 · 进城买食物 · 使我躺卧'),
+  section: T('The verb'),
+  bibleRef: ['JHN.1.39', 'JHN.4.7', 'MAT.11.28'],
+  body: C(`Chinese puts two or more verbs in a row with no "to" or "and". Their order follows the order of the events.
 
-English needs a word to join two verbs: "I eat and go to sleep". Chinese joins them by juxtaposition: {wǒ chī fàn shuìjiào} means exactly that, with no "and", no comma, and no mark of any kind between the verbs. The absence of a conjunction is not a stylistic economy; it is the mark of the language.
+## Go or come to do
 
-The practical consequence is segmentation. Without spaces, nothing in the writing says where one verb ends and the next begins. {shuìjiào} is a single word: to sleep. But written inside the sentence it can be read as {shuì} + {jiào} exactly as easily as {chī fàn} is read as {chī} + {fàn}, and the boundary is in the ear of the reader, not on the page. It is the same problem as unspaced words, with a new consequence: when two verbs follow each other, you cannot know where the second one starts without understanding the sentence.
+First the movement, then the purpose: {来看} (lái kàn) "come to see", {去买} (qù mǎi) "go to buy", {来打水} (lái dǎ shuǐ) "come to draw water". In John 1:39 {你们来看} (nǐmen lái kàn) is "come and see".
 
-## The order of the verbs is the time
+## With what
 
-In Chinese verb order is not style: it is meaning. The position each verb occupies says when it happens. {chī fàn shuìjiào} is "eat, and then sleep", and the sequence is written into the word order. Reverse it and the meaning changes: {shuìjiào chī fàn} is "sleep, and then eat".
+The means comes first: {用手吃饭} (yòng shǒu chī fàn) "to eat with the hand", literally "use hand eat".
 
-That is not merely a phrase that sounds odd; it is a phrase nobody says. It is the same argument applied to the verb: Chinese order is not free. In English I can say "eat and sleep" or "sleep and eat" and nobody blinks, because the information sits in the verbs. In Chinese the information sits in the order, and for that reason the order does not negotiate.
+## One person, two roles
 
-## When order becomes purpose
+With {叫} (jiào), {使} (shǐ) and {请} (qǐng), the person in the middle is the object of the first verb and does the second: {他使我得安息} (tā shǐ wǒ dé ānxī) "he makes me have rest". {我} (wǒ) receives the action of {使} (shǐ) and is the one who rests.
 
-There is one case in which the second reading is not absurd, and it is the most useful thing in this section: when the second verb is lighter than the first. {qù mǎi shū} can be read as sequence, "I go, and then I buy a book", but the natural reading is another: to go **for the purpose of** buying a book, exactly like "go buy a book" in English. The second verb is in the service of the first.
+{使} (shǐ) is written style. {叫} (jiào), which we met as "to call", here is "to make, to have (someone do)". {请} (qǐng) is "to ask, to invite": {他请我吃饭} (tā qǐng wǒ chī fàn) "he invites me to eat".
 
-Context is what disambiguates, and there is always a clue. {wǒ qù xuéxiào, mǎi shū} puts a place in the middle: I go to school, then I buy the book, two distinct steps. {wǒ qù mǎi shū} has neither place nor duration: going is only the means, and buying is what matters.
+## Where {不} (bù) goes
 
-The verb of going and coming is the commonest case of this construction, and the easiest to misread: {wǒ qù kàn yīshēng} is "I am going to see the doctor", a single movement, with the doctor as the destination of the movement. It is not "I will go, and then I will see the doctor". Compare {kàn le yīshēng, zài kàn}: here the aspect particle {le} closes the first verb as a complete event, and {zài}, "again", opens the second, and only this arrangement is necessarily a sequence.
-
-And the rule for {le} applies: when the verbs form a chain with a single meaning, the closing mark does not appear. {wǒ qù kàn yīshēng} takes no {le}; {wǒ kàn le yīshēng} does.
-
-## The direction of {lái} and {qù} belongs to the speaker
-
-This is the point that cuts against every intuition of an English speaker. {lái} and {qù} do not describe movement in relation to a fixed place, but in relation to the speaker and the listener.
-
-{wǒ qù kàn nǐ} is "I am going to see you": I move away from you, or from anywhere, in order to reach where you are. {wǒ lái kàn nǐ} is "I have come to see you": I move toward you. If you are the host and I am at the door, {lái} is the right verb even if I have crossed the whole city; if I am already in the same room, {qù} is the verb of departure. What changes is not the distance covered but who is the reference point.
-
-This is also why the two verbs fit so well into a series, and why the direction is settled by the second verb: {qù} {kàn} and {lái} {kàn} mean "go to see" and "come to see", never "go and then see" nor "come and then see".
-
-In Scripture this construction appears where Greek appears as an invitation. John 1:46, in the {和合本}, has {lái kàn}, literally "come and see", two verbs in series with no conjunction. {lái} brings the interlocutor to Jesus; {kàn} is the only thing asked of him. The same gesture appears in Matthew 9:29, {guòlái}, "come here", and in John 4:34, {dào zhèlǐ lái}, "come here".`),
+The negative usually comes before the first verb: {我不去看} (wǒ bù qù kàn) "I am not going to see it".`),
   vocab: [
-    V('chī', '吃', 'to eat (chī)'),
-    V('shuìjiào', '睡覺', 'to sleep (shuìjiào)'),
-    V('mǎi', '買', 'to buy (mǎi)'),
-    V('shū', '書', 'book (shū)'),
-    V('kàn', '看', 'to see, to look (kàn)'),
-    V('yīshēng', '醫生', 'doctor (yīshēng)'),
-    V('lái', '来', 'to come (lái) — direction set by the speaker'),
-    V('qù', '去', 'to go (qù) — direction set by the speaker'),
-    V('le', '了', 'aspect particle for past or occurrence (le)'),
-    V('zài', '在', 'again, once more (zài)'),
+    V('进', '进', 'to enter (jìn)'),
+    V('出', '出', 'to go out (chū)'),
+    V('城', '城', 'city (chéng)'),
+    V('走', '走', 'to walk, to leave (zǒu)'),
+    V('用', '用', 'to use; with (yòng)'),
+    V('手', '手', 'hand (shǒu)'),
+    V('使', '使', 'to make, to cause (shǐ)'),
+    V('叫', '叫', 'to make, to have; to call (jiào)'),
+    V('请', '请', 'to ask, to invite (qǐng)'),
+    V('安息', '安息', 'rest, to rest (ānxī)'),
+    V('食物', '食物', 'food (shíwù)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Two verbs in a row make one sentence: {wǒ chī fàn shuìjiào} has neither conjunction nor comma.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Verb order is fixed and meaningful: the first one comes first in time. {shuìjiào chī fàn} is not {chī fàn shuìjiào}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'A lighter second verb signals purpose: {qù mǎi shū} is "go and buy", not "go, and then buy".',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{lái} and {qù} give the direction of the speaker relative to the listener, not relative to a fixed place.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{le} closes a complete and distinct verb; verbs chained in a series do not ask for it.',
-      ),
-    },
+    { n: '1', text: T('Movement + purpose: {来看} (lái kàn).') },
+    { n: '2', text: T('Means + action: {用} (yòng)… + verb.') },
+    { n: '3', text: T('{叫} (jiào), {使} (shǐ) or {请} (qǐng) + person + what they do.') },
   ],
   notes: [
-    {
-      label: T('Where the word boundary is'),
-      text: T(
-        'Without spaces, {shuìjiào} is a single word, and so is {chī fàn}: {chī} and {fàn} never stand alone. With chained verbs the problem grows, because every verb in the series can be read in pieces. Segmentation is lesson 4 and it still holds: what separates the words is meaning, not the space.',
-      ),
-    },
-    {
-      label: T('A complete sequence takes {le}, a series does not'),
-      text: T(
-        'If the verbs are separate and complete events, each one takes {le}: {wǒ chī le fàn, shuìjiào le}. If they are a chain with a single meaning — go see, come see, go buy — the series goes without {le}, and it is the absence of the particle that says there was no break between them.',
-      ),
-    },
+    { label: T('{去} (qù) at the end'), text: T('Sometimes the movement also appears at the end: in John 4:8 the disciples {进城买食物去了} (jìn chéng mǎi shíwù qù le), "went into the city to buy food". The meaning is the same.') },
   ],
   examples: [
-    { text: '我吃飯睡覺', gloss: T('wǒ chī fàn shuìjiào — I eat and go to sleep') },
-    { text: '睡覺吃飯', gloss: T('shuìjiào chī fàn — sleep, and then eat (order reversed)') },
-    { text: '去買書', gloss: T('qù mǎi shū — go buy a book (for the purpose)') },
-    { text: '我來看你', gloss: T('wǒ lái kàn nǐ — I have come to see you') },
+    { text: '你们来看。', translit: 'Nǐmen lái kàn.', gloss: T('Come and see.') },
+    { text: '有一个撒马利亚的妇人来打水。', translit: 'Yǒu yī gè Sāmǎlìyà de fùrén lái dǎ shuǐ.', gloss: T('A woman of Samaria came to draw water.') },
+    { text: '可以到我这里来，我就使你们得安息。', translit: 'Kěyǐ dào wǒ zhèlǐ lái, wǒ jiù shǐ nǐmen dé ānxī.', gloss: T('You may come to me, and I will give you rest.') },
+    { text: '起来，拿你的褥子走吧！', translit: 'Qǐlái, ná nǐ de rùzi zǒu ba!', gloss: T('Get up, take your mat and walk!') },
   ],
   tables: [
-    {
-      caption: T('The same order, read two ways'),
-      head: [T('Verb order'), T('Sequence reading'), T('Purpose reading')],
-      rows: [
-        [
-          T('{chī fàn} {shuìjiào}'),
-          T('I eat, then I sleep'),
-          T('I eat, and the second verb is the point'),
-        ],
-        [T('{shuìjiào} {chī fàn}'), T('I sleep, then I eat'), T('—')],
-        [T('{qù mǎi shū}'), T('I go, and then I buy a book'), T('I am going to buy a book')],
-        [
-          T('{qù xuéxiào mǎi shū}'),
-          T('I go to school, then I buy the book'),
-          T('I go to school to buy the book'),
-        ],
-      ],
-    },
-    {
-      caption: T('The direction of {lái} and {qù} belongs to the speaker'),
-      head: [T('Where the speaker is'), T('{lái}'), T('{qù}')],
-      rows: [
-        [
-          T('far from the listener, moving toward them'),
-          T('{wǒ lái kàn nǐ} — I have come to see you'),
-          T('{wǒ qù kàn nǐ} — I am going to see you'),
-        ],
-        [
-          T('in the same room as the listener'),
-          T('{wǒ lái kàn nǐ} — I come to see you before leaving'),
-          T('{wǒ qù kàn nǐ} — I go to see you, on the way out'),
-        ],
-      ],
-    },
+    { caption: T('Who does each verb'), head: [T('Sentence'), T('First verb'), T('Second verb')], rows: [['他来看。', '他 (tā)', '他 (tā)'], ['他用手吃饭。', '他 (tā)', '他 (tā)'], ['他使我得安息。', '他 (tā)', '我 (wǒ)'], ['他请我吃饭。', '他 (tā)', '我 (wǒ)']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {wǒ qù mǎi shū}, what does the series {qù mǎi shū} mean?'),
-    options: [
-      T('that I go, and then buy the book'),
-      T('that I am going for the purpose of buying the book'),
-      T('that I go and buy the book, and then come back'),
-      T('that I go, but buy nothing'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('In {他使我得安息} (tā shǐ wǒ dé ānxī), who rests?'), options: [T('他 (tā)'), T('both'), T('我 (wǒ)')], answer: 2, explanation: T('{我} (wǒ) is the object of {使} (shǐ) and does the second verb.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "I am going to see the doctor": 我____看醫生'),
-      answer: '去',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the verb series to what it means'),
-      pairs: [
-        { a: T('{wǒ chī fàn shuìjiào}'), b: T('I eat, and then I sleep') },
-        { a: T('{qù mǎi shū}'), b: T('go buy, for the purpose of buying') },
-        { a: T('{wǒ lái kàn nǐ}'), b: T('I have come to see you') },
-        { a: T('{wǒ qù kàn yīshēng}'), b: T('I am going to see the doctor') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('In Chinese, where is the "and" of "I eat and sleep"?'),
-      options: [
-        T('it is not there: the verbs simply follow one another'),
-        T('it comes before the second verb'),
-        T('it comes after the first verb'),
-        T('it comes once, at the end of the sentence'),
-      ],
-      answer: 0,
-    },
+    { kind: 'fill', prompt: T('Fill in "to buy": "门徒进城___食物" ("the disciples went into the city to buy food").'), answer: ['买', '買'], hint: T('Third tone; do not confuse it with "to sell".'), explanation: T('First they enter the city, then they buy: the order of the verbs is that of the events.') },
+    { kind: 'choose', prompt: T('"I am going to see" (go in order to see) is:'), options: [T('我看去和 (wǒ kàn qù hé)'), T('看我去 (kàn wǒ qù)'), T('我去看 (wǒ qù kàn)')], answer: 2, explanation: T('The movement comes before the purpose, with no linking word.') },
+    { kind: 'match', prompt: T('Match the phrase with its meaning.'), pairs: [{ a: '来打水 (lái dǎ shuǐ)', b: T('come to draw water') }, { a: '去买书 (qù mǎi shū)', b: T('go to buy books') }, { a: '请他来 (qǐng tā lái)', b: T('ask him to come') }, { a: '使他信 (shǐ tā xìn)', b: T('make him believe') }], answer: [0, 1, 2, 3], explanation: T('In the first two there is one person; in the last two, {他} (tā) does the second verb.') },
   ],
 };

@@ -2,112 +2,57 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
-  section: T('Writing'),
-  title: T('The character is a word, not a letter'),
-  subtitle: T(
-    'No character stands for a sound, and that is why learning goes from the shape to the whole',
-  ),
-  body: C(`## One character, one **word**
+  title: T('Characters'),
+  subtitle: T('人 · 口 · 日 · 木 · 明'),
+  section: T('Writing and sounds'),
+  bibleRef: ['JHN.1.4', 'MAT.5.14'],
+  body: C(`Chinese is written with characters. As a rule, each character stands for one syllable and has a meaning: {人} (rén) "person", {口} (kǒu) "mouth", {日} (rì) "sun, day", {木} (mù) "tree, wood". The drawing does not say exactly how it is read, so each character is learned together with its sound.
 
-In Portuguese, "a" is a letter and "casa" is four of them. In Chinese there is no such split: each character stands for a word or a piece of one. There is no separate "a", which is why nobody says someone "spells" in Chinese. One says {cá} {zi} {xiě}, "to compose characters".
+## The strokes
 
-The consequence reverses the Portuguese one. Recognising the sound of an English word tells you nothing about its meaning; recognising a Chinese character already tells you the meaning, even without understanding the sentence. A beginner reading {Zhōng} {guó} ("China") understands more at a glance than someone still memorising the pinyin alphabet.
+A stroke is a line made without lifting the pen. {人} (rén) has two strokes and {木} (mù) has four. {口} (kǒu) has three: the top side and the right side are one single bent stroke.
 
-## Why characters do not look like a code
+Write from top to bottom and from left to right. When two lines cross, the horizontal one usually comes first, as in {十} (shí) "ten".
 
-There is a temptation to read Chinese as a cipher: each character would be a swapped letter. It is not. A character is a word, and words combine as they do in any language. {nǐ} {hǎo} are two words, "you are good", not three letters.
+## The parts
 
-Nor were characters invented all at once. {日} and {月}, sun and moon, are the components of {明}, "bright", and recognising those combinations is what makes vocabulary grow fast.
+Many characters are made of others. {明} (míng) "bright" joins {日} (rì) and {月} (yuè) "moon". {休} (xiū) "to rest" joins {木} (mù) and {亻}, the narrow form of {人} (rén).
 
-## What writing brings to Bible reading
+## Meaning and sound
 
-Three things. The Union Version ({和合本}, 1919) used characters already current in nineteenth-century writing, so the old text reads today without sounding archaic. Biblical reference is book, chapter and verse, in the same order as in the West. And because each character is a word, a verse of John 1 has about twenty words in it: you can learn them one at a time.`),
+In a large share of characters, one side hints at the meaning and the other hints at the sound. In {妈} (mā) "mother", {女} (nǚ) "woman" gives the meaning and {马} (mǎ) "horse" lends only its sound. The part by which the dictionary files a character is called the radical: in {妈} (mā) it is {女} (nǚ).`),
   vocab: [
-    V('zhōng', '中', 'middle; centre; China (zhōngguó)'),
-    V('guó', '国', 'country (guó)'),
-    V('hǎo', '好', 'good (hǎo)'),
-    V('人', '人', 'person; people (rén)'),
-    V('日', '日', 'sun; day (rì)'),
-    V('月', '月', 'moon; month (yuè)'),
-    V('明', '明', 'bright; clear (míng)'),
-    V('cá', '字', 'character (zì)'),
-    V('xiě', '写', 'to write (xiě)'),
-    V('和合本', '和合本', 'the Union Version, Chinese Bible of 1919'),
+    V('人', '人', 'person (rén)'),
+    V('口', '口', 'mouth (kǒu)'),
+    V('日', '日', 'sun, day (rì)'),
+    V('月', '月', 'moon, month (yuè)'),
+    V('木', '木', 'tree, wood (mù)'),
+    V('水', '水', 'water (shuǐ)'),
+    V('火', '火', 'fire (huǒ)'),
+    V('山', '山', 'mountain (shān)'),
+    V('女', '女', 'woman, female (nǚ)'),
+    V('明', '明', 'bright (míng)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('One character stands for a word, not for a sound. There is no Chinese alphabet.'),
-    },
-    {
-      n: '2',
-      text: T('Recognising the character already yields the meaning — the opposite of Portuguese.'),
-    },
-    {
-      n: '3',
-      text: T('Recognising components (radicals) opens doors: {明} contains {日} and {月}.'),
-    },
+    { n: '1', text: T('As a rule, one character stands for one syllable.') },
+    { n: '2', text: T('Stroke order: top to bottom, left to right.') },
+    { n: '3', text: T('The radical is the part that files the character in the dictionary.') },
   ],
   notes: [
-    {
-      label: T('Which Chinese translation to use'),
-      text: T(
-        '{和合本} (Union Version, 1919) is the most widely read and uses characters already current in 19th-century writing, so the text does not sound archaic.',
-      ),
-    },
-    {
-      label: T('Mandarin or Cantonese'),
-      text: T(
-        'The course teaches Standard Chinese (putonghua), the language of {和合本} across the mainland. Cantonese uses almost the same characters and a different pronunciation.',
-      ),
-    },
+    { label: T('Simplified and traditional'), text: T('Some characters have two forms. "Door" is {门} (mén) in the simplified script, used in mainland China, and {門} (mén) in the traditional one, used in Taiwan and Hong Kong. Sound and meaning are the same.') },
   ],
   examples: [
-    { text: '中', gloss: T('centre; China') },
-    { text: '中国', gloss: T('China') },
-    { text: '好人', gloss: T('good person') },
-    { text: '明', gloss: T('bright (sun + moon)') },
-    { text: '写字', gloss: T('to write characters') },
+    { text: '这生命就是人的光', translit: 'Zhè shēngmìng jiù shì rén de guāng', gloss: T('This life is the light of people.') },
+    { text: '你们是世上的光。', translit: 'Nǐmen shì shìshàng de guāng.', gloss: T('You are the light of the world.') },
+    { text: '山 · 水 · 火', translit: 'shān · shuǐ · huǒ', gloss: T('mountain, water, fire') },
   ],
   tables: [
-    {
-      caption: T('Three characters broken down'),
-      head: [T('Character'), T('Component'), T('Meaning')],
-      rows: [
-        [T('明'), T('{日} + {月}'), T('sun + moon = bright')],
-        [T('好'), T('{女} + {子}'), T('woman + child = good')],
-        [T('和'), T('{禾} + {口}'), T('grain + mouth = harmony')],
-      ],
-    },
+    { caption: T('Characters made of parts'), head: [T('Character'), T('Parts'), 'Pinyin', T('Meaning')], rows: [['明', '日 + 月', 'míng', T('bright')], ['休', '亻 + 木', 'xiū', T('to rest')], ['林', '木 + 木', 'lín', T('woods')], ['好', '女 + 子', 'hǎo', T('good')], ['妈', '女 + 马', 'mā', T('mother')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What does {明} mean, and why?'),
-    options: [
-      T('Bright, because it joins sun and moon'),
-      T('Dark, because it is night'),
-      T('It has no meaning of its own'),
-      T('It only means "to write"'),
-    ],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('In {妈} (mā), which part hints at the sound?'), options: [T('女 (nǚ)'), T('马 (mǎ)'), T('口 (kǒu)')], answer: 1, explanation: T('{马} (mǎ) is read almost like {妈} (mā); {女} (nǚ) gives the meaning, since a mother is a woman.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Write the character for moon: ____'),
-      answer: '月',
-      hint: T('The same character also means "month".'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each character to its meaning'),
-      pairs: [
-        { a: T('{人}'), b: T('person') },
-        { a: T('{日}'), b: T('sun; day') },
-        { a: T('{好}'), b: T('good') },
-        { a: T('{字}'), b: T('character') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Write in Chinese the character that means "good": ___'), answer: '好', hint: T('It has two parts; the one on the left is "woman".'), explanation: T('{好} (hǎo) is made of {女} (nǚ) and {子} (zǐ).') },
+    { kind: 'choose', prompt: T('{日} (rì) is {口} (kǒu) with one more horizontal line in the middle. How many strokes does it have?'), options: [T('3'), T('4'), T('5')], answer: 1, explanation: T('{口} (kǒu) has three strokes, because the top right corner is made without lifting the pen. One more makes four.') },
+    { kind: 'match', prompt: T('Match the character with its meaning.'), pairs: [{ a: '山', b: T('mountain') }, { a: '水', b: T('water') }, { a: '火', b: T('fire') }, { a: '口', b: T('mouth') }], answer: [0, 1, 2, 3], explanation: T('These four also appear as parts of many other characters.') },
   ],
 };

@@ -2,195 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  section: T('The verb'),
-  title: T('The essential verbs'),
-  subtitle: T('ἔρχομαι, εἰμί, λέγω, ἐσθίω: the roots that hold the NT together'),
-  body: C(`## Six verbs no grammar argues with
+  title: T('Adjectives'),
+  subtitle: T('ἀγαθός, ἀγαθή, ἀγαθόν'),
+  section: T('Nouns and the article'),
+  bibleRef: ['JHN.10.11', 'ROM.7.12', '1CO.1.9', 'MAT.7.17'],
+  body: C(`The adjective agrees with its noun in gender, number and case.
 
-The New Testament rests on half a dozen verbs. {ἔρχομαι} "to come, go", {εἰμί} "to be", {γίνομαι} "to become, happen", {λέγω} "to say", {ἀκούω} "to hear" and {ἐσθίω} "to eat" appear in almost every verse, and none of them has a regular conjugation.
+## Endings you already know
 
-The difficulty of each is different. {εἰμί} does not follow the {-ω} paradigm: in the present it makes {εἰμί}, {εἶ}, {ἐστίν}, {ἐσμέν}, {ἐστέ}, {εἰσίν}, and in the imperfect {ἤμην}, {ἦς}, {ἦν}. It is the verb that closes the identity of things.
+{ἀγαθός} (agathos) "good" uses the second declension in the masculine and neuter, and the first in the feminine: {ἀγαθός}, {ἀγαθή}, {ἀγαθόν}. After {ε}, {ι} or {ρ}, the feminine has {α}: {ἅγιος}, {ἁγία}, {ἅγιον} (hagios, hagia, hagion) "holy".
 
-{ἔρχομαι} is deponent — it has only a middle — and changes its stem with the tense: present {ἔρχομαι}, imperfect {ἠρχόμην}, future {ἐλεύσομαι}, aorist {ἦλθον}. Three stems in one verb, and the aorist shares no letter with the present.
+## With the article or without it
 
-{γίνομαι} is the most treacherous: it looks like {γίνομαι}, is deponent, is the root of {γένους}, and yet the aorist comes out as {ἐγενόμην}. The sense of "happen" emerges from the same verb that makes "become": {ἐγένετο} answers both "he became" and "it happened".
+Position changes the meaning. If the adjective comes right after an article, it describes the noun: {ὁ ἀγαθὸς λόγος} (ho agathos logos) or {ὁ λόγος ὁ ἀγαθός}, "the good word". If it stands outside the article, it states something: {ὁ λόγος ἀγαθός} "the word is good". The verb "is" is understood.
 
-## εἰμί and ἔχω: to be and to have
+## Agreeing is not rhyming
 
-The Greek of the NT still has {εἰμί} where Hebrew uses {הָיָה}, and the parallel is exact: {ἦν} "was", as in John 1:1. But where Hebrew still has no verb "to have", Greek gained one: {ἔχω}. The translator who reads {ἔχω} as "have" loses the verb that says "be with", "possess" and "carry".
+The endings may differ. In {ἡ ὁδὸς ἡ ἁγία} (hē hodos hē hagia) "the holy way", {ὁδός} is feminine, and so is the adjective.
 
-{λέγω} and {ἐσθίω} are the same story in different degrees. Both change stem in the compound tenses: {εἶπον}, {ἐφάγον}, {φάγω}. What Portuguese keeps in the same infinitive ({dizer}, {comer}), Greek expresses with three pieces that are memorized separately.
+## The adjective alone
 
-## Aorist, perfect, and what translation loses
-
-{ἐσθίω} in the aorist is {ἐφάγον} — the finished "I ate". But the perfect changes everything: {ἐδήδοκα} carries the state of what has been eaten. In the bread dialogue of John 6, {ἐσθίει} and its derivatives continue the imperfective aspect.
-
-The distinction between {ἦλθον} and {ἐλήλυθα} says the same as "I came" and "I have been coming": one marks the event, the other the present state that comes from it. The reader who only uses the infinitive to look up the lexicon loses exactly that note.
-
-## In the Bible
-
-John 1:1 makes two verbs in five words: {Ἐν ἀρχῇ ἦν ὁ λόγος}. {ἦν} is the imperfect of {εἰμί} — the scene already given before the point of observation. And John 1:3 closes with {ἐγένετο}, {γίνομαι} again in the aorist, to mark the creation that was made. The Greek that begins with {ἦν} ends with {ἐγένετο}: the Word already was, and everything else happened.
-
-Mark 4:39 has {πεφίμωσο}, "be muzzled": it is the passive form of the aorist of {φιμόω}, "to muzzle". The whole verse shows the method: Greek places Jesus' command in the passive to say that the sea does not answer the command, but to Christ.`),
+With an article it becomes a noun: {οἱ ἅγιοι} (hoi hagioi) "the saints", {τὸ ἀγαθόν} (to agathon) "the good".`),
   vocab: [
-    V('ἔρχομαι', 'ἔρχομαι', 'to come, go (pres. deponent)'),
-    V('ἦλθον', 'ἔρχομαι', 'came (aorist)'),
-    V('εἰμί', 'εἰμί', 'to be'),
-    V('ἦν', 'εἰμί', 'was'),
-    V('γίνομαι', 'γίνομαι', 'to become'),
-    V('ἐγένετο', 'γίνομαι', 'happened'),
-    V('λέγω', 'λέγω', 'to say'),
-    V('εἶπον', 'λέγω', 'said (aorist)'),
-    V('ἐσθίω', 'ἐσθίω', 'to eat'),
-    V('ἐφάγον', 'ἐσθίω', 'ate (aorist)'),
-    V('ἔχω', 'ἔχω', 'to have'),
-    V('ἀκούω', 'ἀκούω', 'to hear'),
-    V('ἤκουσα', 'ἀκούω', 'heard (aorist)'),
-    V('βλέπω', 'βλέπω', 'to see'),
-    V('εἶδον', 'βλέπω', 'saw (aorist)'),
-    V('δίδωμι', 'δίδωμι', 'to give'),
-    V('ἔδωκα', 'δίδωμι', 'gave (aorist)'),
+    V('ἀγαθός', 'ἀγαθός', 'good'),
+    V('καλός', 'καλός', 'good, beautiful'),
+    V('ἅγιος', 'ἅγιος', 'holy'),
+    V('δίκαιος', 'δίκαιος', 'just, righteous'),
+    V('πιστός', 'πιστός', 'faithful'),
+    V('πονηρός', 'πονηρός', 'evil, bad'),
+    V('νόμος', 'νόμος', 'law'),
+    V('ἐντολή', 'ἐντολή', 'commandment'),
+    V('δένδρον', 'δένδρον', 'tree'),
+    V('καρπός', 'καρπός', 'fruit'),
+    V('ποιμήν', 'ποιμήν', 'shepherd'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        '{εἰμί} does not conjugate in {-ω}: present {εἰμί} — {εἶ} — {ἐστίν}; imperfect {ἤμην} — {ἦς} — {ἦν}. It is memorizing, not deducing.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'Deponent verbs have no active voice, but receive middle forms: {γίνομαι}, {ἔρχομαι}, {ἀποκρίνομαι}. The aorist of {ἔρχομαι} is {ἦλθον}, and does not derive from the present.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'The aorist of {ἐσθίω} is {ἐφάγον}, of {λέγω} is {εἶπον}, of {βλέπω} is {εἶδον}: three separate stems, three notes, one verb.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        '{ἦν} and {ἐγένετο} are not interchangeable: {ἦν} is scene (John 1:1), {ἐγένετο} is what happened at point X (John 1:3).',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'The Greek of the NT has no common verb "to have"; {ἔχω} covers "have", "possess" and "be with". In John 15:4 {ἔχω} tells the branch that it bears no fruit.',
-      ),
-    },
+    { n: '1', text: T('The adjective follows the noun in gender, number and case, even with a different ending.') },
+    { n: '2', text: T('Right after the article: it describes. {ὁ λόγος ὁ ἀγαθός} "the good word".') },
+    { n: '3', text: T('Outside the article: it states. {ὁ λόγος ἀγαθός} "the word is good".') },
   ],
   notes: [
-    {
-      label: T('The aorist that looks like a future'),
-      text: T(
-        '{ἐλεύσομαι} is the future of {ἔρχομαι}, but the present {ἔρχομαι} and the aorist {ἦλθον} share no stem. Whoever memorizes only the infinitive does not recognize the verb in the text.',
-      ),
-    },
-    {
-      label: T('The being that does not go like Latin'),
-      text: T(
-        'Greek says {ἦν οὖν ψυχή} "the soul was", where Latin/Portuguese struggles with {fuit anima}: {ἦν} describes the state that aggregates to the historical. When {ἐγένετο} replaces {ἦν} in the same verse, the clause starts narrating creation.',
-      ),
-    },
+    { label: T('Adjectives with two forms'), text: T('Some adjectives use one form for masculine and feminine. {αἰώνιος} (aiōnios) "eternal" is one of them: {ζωὴν αἰώνιον} (zōēn aiōnion) "eternal life".') },
   ],
   examples: [
-    {
-      text: 'Ἐν ἀρχῇ ἦν ὁ λόγος',
-      gloss: T(
-        'Jn 1:1 — {ἦν} is the imperfect of {εἰμί}: the Word already was before the discourse.',
-      ),
-    },
-    {
-      text: 'καὶ θεὸς ἦν ὁ λόγος',
-      gloss: T('Jn 1:1 — {ἦν} without article defends a nominal predicate: the Word was God.'),
-    },
-    {
-      text: 'πάντα δι᾽ αὐτοῦ ἐγένετο',
-      gloss: T('Jn 1:3 — {ἐγένετο} of {γίνομαι}: all things came to be.'),
-    },
-    {
-      text: 'ἔφαγεν ὁ λαός',
-      gloss: T('Ex 16:35 LXX — {ἔφαγεν} is the aorist of {ἐσθίω}: the manna was eaten.'),
-    },
-    {
-      text: 'ἦλθον οὖν μαθηταὶ αὐτοῦ',
-      gloss: T('Jn 4:8 — {ἦλθον} is the aorist of {ἔρχομαι}: they came.'),
-    },
-    {
-      text: 'οὕτως αἰεὶ λεγόμενα',
-      gloss: T('middle participle of {λέγω}: the things always said.'),
-    },
-    {
-      text: 'ἀκούσῃ ὃν ἐγὼ ἀκούω',
-      gloss: T('active future of {ἀκούω}: you will hear what I hear.'),
-    },
-    {
-      text: 'ἐδήδοκες φάγεσαι',
-      gloss: T('perfect + future of {ἐσθίω}: what has been eaten becomes the future food.'),
-    },
-    { text: 'ἔδωκεν αὐτοῖς', gloss: T('aorist of {δίδωμι}: he gave to them.') },
+    { text: 'ἐγώ εἰμι ὁ ποιμὴν ὁ καλός', translit: 'egō eimi ho poimēn ho kalos', gloss: T('I am the good shepherd.') },
+    { text: 'πιστὸς ὁ θεός', translit: 'pistos ho theos', gloss: T('God is faithful.') },
+    { text: 'ἡ ἐντολὴ ἁγία καὶ δικαία καὶ ἀγαθή', translit: 'hē entolē hagia kai dikaia kai agathē', gloss: T('The commandment is holy and just and good.') },
+    { text: 'πᾶν δένδρον ἀγαθὸν καρποὺς καλοὺς ποιεῖ', translit: 'pan dendron agathon karpous kalous poiei', gloss: T('Every good tree bears good fruit.') },
   ],
   tables: [
-    {
-      caption: T('The imperfect of εἰμί — the verb with no -ω'),
-      head: [T('Person'), T('Present'), T('Imperfect'), T('Future')],
-      rows: [
-        [T('1s'), T('{εἰμί}'), T('{ἤμην}'), T('{ἔσομαι}')],
-        [T('2s'), T('{εἶ}'), T('{ἦς}'), T('{ἔσῃ}')],
-        [T('3s'), T('{ἐστί(ν)}'), T('{ἦν}'), T('{ἔσται}')],
-        [T('1p'), T('{ἐσμέν}'), T('{ἦμεν}'), T('{ἐσόμεθα}')],
-        [T('2p'), T('{ἐστέ}'), T('{ἦτε}'), T('{ἔσεσθε}')],
-        [T('3p'), T('{εἰσί(ν)}'), T('{ἦσαν}'), T('{ἔσονται}')],
-      ],
-    },
-    {
-      caption: T('The strong aorists of NT deponents'),
-      head: [T('Verb'), T('Aorist'), T('Future'), T('Note')],
-      rows: [
-        [T('{ἔρχομαι}'), T('{ἦλθον}'), T('{ἐλεύσομαι}'), T('new stem')],
-        [T('{γίνομαι}'), T('{ἐγενόμην}'), T('{γενήσομαι}'), T('loses the present')],
-        [T('{ἀποκρίνομαι}'), T('{ἀπεκρινάμην}'), T('{ἀποκριθήσομαι}'), T('answer to a question')],
-        [T('{φοβέομαι}'), T('{ἐφοβήθην}'), T('{φοβηθήσομαι}'), T('common passive aorist')],
-      ],
-    },
+    { caption: T('ἀγαθός "good"'), head: [T('Case'), T('Masculine'), T('Feminine'), T('Neuter')], rows: [[T('nominative singular'), 'ἀγαθός', 'ἀγαθή', 'ἀγαθόν'], [T('genitive singular'), 'ἀγαθοῦ', 'ἀγαθῆς', 'ἀγαθοῦ'], [T('dative singular'), 'ἀγαθῷ', 'ἀγαθῇ', 'ἀγαθῷ'], [T('accusative singular'), 'ἀγαθόν', 'ἀγαθήν', 'ἀγαθόν'], [T('nominative plural'), 'ἀγαθοί', 'ἀγαθαί', 'ἀγαθά'], [T('genitive plural'), 'ἀγαθῶν', 'ἀγαθῶν', 'ἀγαθῶν'], [T('dative plural'), 'ἀγαθοῖς', 'ἀγαθαῖς', 'ἀγαθοῖς'], [T('accusative plural'), 'ἀγαθούς', 'ἀγαθάς', 'ἀγαθά']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {Ἐν ἀρχῇ ἦν ὁ λόγος}, what is the tense and number of {ἦν}?'),
-    options: [
-      T('Aorist, 1st singular'),
-      T('Imperfect, 3rd singular'),
-      T('Perfect, 3rd plural'),
-      T('Present, 3rd singular'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('What does {ὁ νόμος ἅγιος} mean?'), options: [T('the law of the holy one'), T('the holy law'), T('The law is holy.')], answer: 2, explanation: T('The adjective is outside the article, so the phrase states something, with "is" understood.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "πάντα δι᾽ αὐτοῦ ___" with the aorist of {γίνομαι} for "happened".'),
-      answer: 'ἐγένετο',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the verb to its aorist.'),
-      pairs: [
-        { a: T('{ἔρχομαι}'), b: T('{ἦλθον}') },
-        { a: T('{ἐσθίω}'), b: T('{ἐφάγον}') },
-        { a: T('{εἰμί}'), b: T('{ἤμην}') },
-        { a: T('{γίνομαι}'), b: T('{ἐγενόμην}') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('What is the aorist of {λέγω}?'),
-      options: [T('{ἐλέγομεν}'), T('{εἶπον}'), T('{ἐλογήθην}'), T('{λέξω}')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Use {ἅγιος} in the right form: "ἡ ἐντολὴ ἡ ___" ("the holy commandment").'), answer: 'ἁγία', hint: T('{ἐντολή} is feminine, and the adjective has {ι} before the ending.'), explanation: T('Feminine nominative singular; after {ι} the ending is {-α}, not {-η}.') },
+    { kind: 'choose', prompt: T('How do you say "the good shepherd"?'), options: [T('ὁ ποιμὴν καλός'), T('ὁ ποιμὴν ἡ καλή'), T('ὁ ποιμὴν ὁ καλός')], answer: 2, explanation: T('The repeated article ties the adjective to the noun. Without it the phrase says "the shepherd is good".') },
+    { kind: 'match', prompt: T('Match the noun with the adjective that agrees.'), pairs: [{ a: 'ὁ λόγος', b: 'ἀγαθός' }, { a: 'τὴν ζωήν', b: 'ἀγαθήν' }, { a: 'τὰ ἔργα', b: 'ἀγαθά' }, { a: 'τοῖς λόγοις', b: 'ἀγαθοῖς' }], answer: [0, 1, 2, 3], explanation: T('Gender, number and case are the same on both sides of each pair.') },
   ],
 };

@@ -2,200 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Imperfecto y (1er) Aoristo'),
-  subtitle: T('ἔλυον vs ἔλυσα: el pasado en dos aspectos'),
+  title: T('El pasado: imperfecto y aoristo'),
+  subtitle: T('ἔλυον, ἔλυσα'),
   section: T('El verbo'),
-  body: C(`## El aumento: la marca del pasado
+  bibleRef: ['JHN.3.16', 'MRK.2.13', 'LUK.17.27', 'ROM.4.3'],
+  body: C(`El griego tiene dos pasados muy usados. Los dos llevan una señal delante, el aumento.
 
-El imperfecto y el aoristo (como todo indicativo pasado) toman el aumento, un prefijo que apunta hacia atrás en el tiempo.Antes de una consonante, el aumento es silábico: {ἐ-} se agrega al frente ({λύω} → {ἔλυον}, {ἔλυσα}).Antes de una vocal, el aumento es temporal: la vocal inicial se alarga: {ἀ} se convierte en {ἠ} ({ἀκούω} → {ἤκουον}), {ἐ} se convierte en {ἠ} ({ἐλπίζω} → {ἤλπιζον}), {ο} se convierte en {ὠ}.
+## El aumento
 
-Sólo el indicativo lleva el aumento.El subjuntivo, el optativo, el imperativo, el infinitivo y el participio nunca lo usan, por lo que ver {ἐ-} al comienzo de un verbo ya te dice: pasado de indicativo.
+Ante consonante es una {ε-}: {λύω} (lyō) «suelto», {ἔλυον} (elyon) «soltaba». Si el verbo empieza por vocal, esta se alarga: {ἀκούω}, {ἤκουον} (ēkouon) «oía».
 
-## Lo imperfecto: el pasado que perduró
+## El imperfecto
 
-El imperfecto usa la raíz presente + aumento + terminaciones secundarias ({-ον, -ες, -ε, -ομεν, -ετε, -ον}).Paradigma: {ἔλυον, ἔλυες, ἔλυε(ν), ἐλύομεν, ἐλύετε, ἔλυον}.Tenga en cuenta que el 1er sg.y 3er pl.comparten la forma ({ἔλυον}): solo el contexto los distingue.
+Usa la raíz del presente: {ἔλυον}, {ἔλυες}, {ἔλυεν}. Muestra la acción en curso o repetida en el pasado: {ἐδίδασκεν} (edidasken) «enseñaba».
 
-El sentido es el transporte del presente al pasado: acción en curso ({ἐδίδασκεν} "estaba enseñando"), hábito ({ἐβάπτιζεν} "habitualmente bautizaba"), intento, escenografía.Mark pinta paisajes en imperfecto y dispara la acción en aoristo; alternar los dos correctamente es leer a Mark en el tempo correcto.
+## El aoristo
 
-## El 1er aoristo: el pasado puntual
+Pone una {σ} y finales con {α}: {ἔλυσα}, {ἔλυσας}, {ἔλυσεν}. Presenta la acción como un todo, sin mirarla por dentro: {ἐπίστευσεν} (episteusen) «creyó». No dice si fue rápida o larga, única o repetida.
 
-El primer aoristo (sigmático) usa la raíz verbal + {σα} + aumento + las mismas terminaciones secundarias: {ἔλυσα, ἔλυσας, ἔλυσε(ν), ἐλύσαμεν, ἐλύσατε,ἔλυσαν}.El {σ} de {σα} es la firma del tiempo: al ver sigma entre la raíz y la terminación, piense en el aoristo.
+## La {σ} y las consonantes
 
-El sentido es perfectivo: acción vista como un todo completado, sin interés en la duración.{ἐβάπτισεν} "bautizó" (el acto) versus {ἐβάπτιζεν} "estaba bautizando" (el hábito).En la narrativa, el aoristo lleva la columna vertebral de los acontecimientos: {ἦλθεν, εἶδεν, ἐνίκησεν}: vino, vio, conquistó.
+{π}, {β}, {φ} + {σ} dan {ψ}: {γράφω}, {ἔγραψα} (egrapsa). {κ}, {γ}, {χ} + {σ} dan {ξ}: {διώκω}, {ἐδίωξα} (ediōxa). {τ}, {δ}, {θ} y muchas veces {ζ} caen: {βαπτίζω}, {ἐβάπτισα} (ebaptisa).
 
-## Imperfecto vs aoristo en la práctica
+## Los contractos
 
-El contraste aparece en pares mínimos del propio Nuevo Testamento: {ἔλεγεν} "estaba diciendo" (proceso) vs {εἶπεν} "dijo" (acto);{ἐζήτουν} "buscaban" vs {εὗρον} "encontraron";{ἔτυπτον} "siguieron tocando" vs {ἤνοιξεν} "abrió".El imperfecto prepara, el aoristo ejecuta.
-
-Cuidado con el falso contraste: el aoristo NO necesariamente significa acción rápida o instantánea; significa acción vista como completa.{ἐβασίλευσεν} "reinó" puede abarcar cuarenta años;El punto es que el autor los presenta como un bloque terminado.`),
+La vocal se alarga ante la {σ}: {ἀγαπάω}, {ἠγάπησα} (ēgapēsa); {ποιέω}, {ἐποίησα} (epoiēsa).`),
   vocab: [
-    V('ἔλυον', 'λύω', 'yo desataba / ellos desataban (impf.)'),
-    V('ἔλυες', 'λύω', 'estabas perdiendo (impf.)'),
-    V('ἔλυε', 'λύω', 'estaba perdiendo (impf.)'),
-    V('ἔλυσα', 'λύω', 'solté (aor.)'),
-    V('ἔλυσας', 'λύω', 'soltaste (aor.)'),
-    V('ἔλυσε', 'λύω', 'soltó (aor.)'),
-    V('ἐλύσαμεν', 'λύω', 'desatamos (aor.)'),
-    V('ἔλυσαν', 'λύω', 'desataron (aor.)'),
-    V('ἐδίδασκεν', 'διδάσκω', 'él estaba enseñando (impf.)'),
-    V('ἔλεγεν', 'λέγω', 'estaba diciendo (impf.)'),
-    V('εἶπεν', 'λέγω', 'dijo (aor.)'),
-    V('ἐβάπτιζεν', 'βαπτίζω', 'estaba bautizando (impf.)'),
-    V('ἐβάπτισεν', 'βαπτίζω', 'él bautizó (aor.)'),
-    V('ἤκουσεν', 'ἀκούω', 'escuchó (aor.)'),
-    V('ἐπίστευσαν', 'πιστεύω', 'creyeron (aor.)'),
-    V('ἦλθεν', 'ἔρχομαι', 'él vino (aor.)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"ἔλυσαν" es imperfecto o aoristo, ¿y por qué?'),
-    options: [
-      T('Imperfecto (tema de presente)'),
-      T('Aoristo (sigma entre raíz y terminación)'),
-      T('Presente histórico'),
-      T('Perfecto sin reduplicación'),
-    ],
-    answer: 1,
-    hint: T('Busca la σ: ἔ-λυ-σ-αν.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el 3er imperfecto singular: ἔλυ___ ("estaba perdiendo").'),
-      answer: 'ε',
-      hint: T('Terminaciones secundarias: -ον, -ες, -ε…'),
-    },
-    {
-      kind: 'choose',
-      prompt: T(
-        'En Marcos 1:4-9, "ἐβάπτιζεν" (v.4) vs "ἐβάπτισεν" (v.9): el contraste aspectol es…',
-      ),
-      options: [
-        T('Hábito duradero vs acto puntual'),
-        T('Futuro vs pasado'),
-        T('Activa frente a pasiva'),
-        T('Comando vs descripción'),
-      ],
-      answer: 0,
-      hint: T('Juan siguió bautizando (hábito);Jesús fue bautizado (evento).'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada forma con su tiempo.'),
-      pairs: [
-        { a: 'ἐλύομεν', b: 'imperfeito' },
-        { a: 'ἐλύσαμεν', b: 'aoristo' },
-        { a: 'ἤκουσαν', b: 'aoristo (aumento temporal)' },
-        { a: 'λέγουσιν', b: 'presente (sem aumento!)' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('λύω', 'λύω', 'soltar, desatar'),
+    V('διδάσκω', 'διδάσκω', 'enseñar'),
+    V('διώκω', 'διώκω', 'perseguir'),
+    V('βαπτίζω', 'βαπτίζω', 'bautizar'),
+    V('ἐσθίω', 'ἐσθίω', 'comer'),
+    V('πίνω', 'πίνω', 'beber'),
+    V('κηρύσσω', 'κηρύσσω', 'proclamar'),
+    V('ὄχλος', 'ὄχλος', 'multitud'),
+    V('γάρ', 'γάρ', 'pues'),
+    V('δέ', 'δέ', 'pero, y'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Sólo el indicativo lleva el aumento.Un verbo con inicial {ἐ-} o vocal alargada = pasado de indicativo.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Imperfecto = raíz presente + aumento + terminaciones secundarias.El sentido: acción pasada, continua o habitual.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '1er aoristo = raíz + σα + aumento + terminaciones secundarias.La σ entre la raíz y la terminación es la firma.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Terminaciones secundarias activas: -ον, -ες, -ε, -ομεν, -ετε, -ον.Sirven imperfecto, aoristo y pluscuamperfecto.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Aoristo = acción completa (no necesariamente rápida).Imperfecto = acción en proceso.El par {ἔλεγεν}/{εἶπεν} lo resume.',
-      ),
-    },
+    { n: '1', text: T('Imperfecto: aumento + raíz del presente. Acción en curso o repetida.') },
+    { n: '2', text: T('Aoristo: aumento + {σ} + finales con {α}. Acción vista como un todo.') },
+    { n: '3', text: T('El verbo que empieza por {α} o {ε} suele tener aumento en {η}: {ἀγαπάω}, {ἠγάπησα}.') },
   ],
   notes: [
-    {
-      label: T('Matiz avanzado:'),
-      text: T(
-        'El aoristo tiene usos más allá del pasado puntual: ingresivo ({ἐπίστευσαν} "llegó a creer"), gnómico (verdades generales), incluso dramático.Este capítulo fija el uso narrativo;el resto emerge en la lectura.',
-      ),
-    },
-    {
-      label: T('Trampa:'),
-      text: T(
-        '{ἔλυον} puede ser el 1er sg.("Estaba perdiendo") o 3er lugar.("estaban perdiendo").Ante la ambigüedad, el sujeto o contexto explícito decide: nunca adivines desde el aislamiento.',
-      ),
-    },
+    { label: T('{Ἔλυον} tiene dos sujetos'), text: T('En el imperfecto, «yo» y «ellos» tienen la misma forma: {ἔλυον}. En el aoristo se separan: {ἔλυσα} «solté», {ἔλυσαν} «soltaron».') },
   ],
   examples: [
-    {
-      text: '{ἐδίδασκεν ἐν τῇ συναγωγῇ}',
-      gloss: T('estaba enseñando en la sinagoga (Marcos 1:21; paisaje)'),
-    },
-    { text: '{ἐξῆλθεν τὸ πνεῦμα}', gloss: T('el espíritu salió (aoristo: evento; Marcos 1:26)') },
-    { text: '{ἔλεγεν αὐτοῖς}', gloss: T('les seguía diciendo (proceso)') },
-    { text: '{εἶπεν αὐτοῖς}', gloss: T('les dijo (acto completado)') },
-    {
-      text: '{ἐβάπτιζεν ἐν τῇ ἐρήμῳ}',
-      gloss: T('estaba bautizando en el desierto (hábito; Marcos 1:4)'),
-    },
-    { text: '{ἐβάπτισεν αὐτόν}', gloss: T('lo bautizó (hecho; Marcos 1:9)') },
-    { text: '{ἤκουσαν τὴν φωνήν}', gloss: T('oyeron la voz (aumento temporal; Hch 9:7)') },
-    { text: '{ἐζήτουν αὐτὸν}', gloss: T('lo buscaban (intento en curso)') },
-    { text: '{εὗρον τὸ παιδίον}', gloss: T('encontraron al niño (resultado; Mateo 2:11)') },
-    {
-      text: '{ἐπίστευσαν εἰς αὐτόν}',
-      gloss: T('creyeron en él (aoristo ingresivo: "vinieron a creer"; Juan 2:11)'),
-    },
+    { text: 'ἠγάπησεν ὁ θεὸς τὸν κόσμον', translit: 'ēgapēsen ho theos ton kosmon', gloss: T('Dios amó al mundo.') },
+    { text: 'καὶ ἐδίδασκεν αὐτούς', translit: 'kai edidasken autous', gloss: T('Y les enseñaba.') },
+    { text: 'ἤσθιον, ἔπινον', translit: 'ēsthion, epinon', gloss: T('Comían, bebían.') },
+    { text: 'ἐπίστευσεν δὲ Ἀβραὰμ τῷ θεῷ', translit: 'episteusen de Abraam tō theō', gloss: T('Y Abraham creyó a Dios.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Imperfecto activo de λύω'),
-      head: [T('Persona'), T('Forma'), T('Traducción')],
-      rows: [
-        ['1ª sg.', '{ἔλυον}', 'eu libertava'],
-        ['2ª sg.', '{ἔλυες}', 'tu libertavas'],
-        ['3ª sg.', '{ἔλυε(ν)}', 'ele libertava'],
-        ['1ª pl.', '{ἐλύομεν}', 'nós libertávamos'],
-        ['2ª pl.', '{ἐλύετε}', 'vós libertáveis'],
-        ['3ª pl.', '{ἔλυον}', 'eles libertavam'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — 1er aoristo activo de λύω'),
-      head: [T('Persona'), T('Forma'), T('Traducción')],
-      rows: [
-        ['1ª sg.', '{ἔλυσα}', 'eu libertei'],
-        ['2ª sg.', '{ἔλυσας}', 'tu libertaste'],
-        ['3ª sg.', '{ἔλυσε(ν)}', 'ele libertou'],
-        ['1ª pl.', '{ἐλύσαμεν}', 'nós libertamos'],
-        ['2ª pl.', '{ἐλύσατε}', 'vós libertastes'],
-        ['3ª pl.', '{ἔλυσαν}', 'eles libertaram'],
-      ],
-    },
-    {
-      caption: T('Tabla 3 — Aumento temporal (verbo inicial de vocal)'),
-      head: [T('Presente'), T('Aumento'), T('Ejemplo pasado')],
-      rows: [
-        ['ἀκούω', 'ἀ → ἠ', '{ἤκουον} / {ἤκουσα}'],
-        ['ἐλπίζω', 'ἐ → ἠ', '{ἤλπιζον} / {ἤλπισα}'],
-        ['ὁράω', 'ὁ → ὡ', '{ἑώρων} / {εἶδον}'],
-      ],
-    },
+    { caption: T('λύω en el pasado'), head: [T('Persona'), T('Imperfecto'), T('Aoristo')], rows: [[T('yo'), 'ἔλυον', 'ἔλυσα'], [T('tú'), 'ἔλυες', 'ἔλυσας'], [T('él, ella'), 'ἔλυε(ν)', 'ἔλυσε(ν)'], [T('nosotros'), 'ἐλύομεν', 'ἐλύσαμεν'], [T('vosotros'), 'ἐλύετε', 'ἐλύσατε'], [T('ellos, ellas'), 'ἔλυον', 'ἔλυσαν']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué dice el aoristo sobre la acción?'), options: [T('Que fue rápida.'), T('Que todavía no ha acabado.'), T('La presenta como un todo.')], answer: 2, explanation: T('La duración y la repetición vienen del contexto; el aoristo no las informa.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon {βαπτίζω} en aoristo, «yo»: ___'), answer: 'ἐβάπτισα', hint: T('Aumento delante; la {ζ} cae ante la {σ}.'), explanation: T('Aumento {ἐ-}, caída de la {ζ} y final {-σα}: «bauticé».') },
+    { kind: 'choose', prompt: T('{ἐλύομεν} es:'), options: [T('aoristo, «nosotros»'), T('presente, «nosotros»'), T('imperfecto, «nosotros»')], answer: 2, explanation: T('Tiene aumento, así que no es presente; no tiene {σα}, así que no es aoristo.') },
+    { kind: 'match', prompt: T('Une el presente con el aoristo.'), pairs: [{ a: 'γράφω', b: 'ἔγραψα' }, { a: 'ἀκούω', b: 'ἤκουσα' }, { a: 'διώκω', b: 'ἐδίωξα' }, { a: 'ποιέω', b: 'ἐποίησα' }], answer: [0, 1, 2, 3], explanation: T('{φσ} da {ψ}, {κσ} da {ξ}, y la vocal del contracto se alarga.') },
   ],
 };

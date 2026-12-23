@@ -2,160 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 21,
-  section: T('Números'),
-  title: T('Numerales: {一}, {兩}, {幾} y la posición del clasificador'),
-  subtitle: T(
-    'El numeral va antes del clasificador, y "dos" tiene dos formas que no son intercambiables',
-  ),
-  body: C(`
-## Numeral, clasificador, sustantivo
+  title: T('Dos, cuántos, primero'),
+  subtitle: T('二 · 两 · 几 · 第一'),
+  section: T('Números y tiempo'),
+  bibleRef: ['MAT.15.34', 'MAT.18.20', 'JHN.2.1'],
+  body: C(`El chino tiene dos palabras para «dos» y dos para «cuánto». La elección depende del lugar en la frase.
 
-En {liǎng} {běn} {shū}, dos libros, el numeral {liǎng} dice *cuántos*, el clasificador {běn} dice *de qué tipo*, y {shū} es el sustantivo. Dos cosas quedan abiertas: cómo cambia de sonido el numeral y dónde se coloca.
+## {二} (èr) y {两} (liǎng)
 
-La primera es el comportamiento del numeral. Uno, dos y tres no son palabras estables: {yī} cambia de sonido según lo que sigue, y "dos" tiene dos formas que se confunden en casi todo contexto y divergen justo donde el contexto importa.
+{二} (èr) sirve para contar en voz alta, para números mayores y para el orden: {十二} (shí'èr), {二十} (èrshí), {第二} (dì-èr). {两} (liǎng) va antes de clasificador: {两个人} (liǎng gè rén), {两条鱼} (liǎng tiáo yú). Con cien se oyen los dos: {二百} (èrbǎi) y {两百} (liǎngbǎi).
 
-La segunda es la posición. El español dice "tres libros", sustantivo y luego numeral. El mandarín dice {sān} {běn} {shū}, **numeral, clasificador, sustantivo.** El orden es fijo, e invertirlo es un error, no una informalidad: {shū} {sān} {běn} no es mandarín.
+## {几} (jǐ) y {多少} (duōshǎo)
 
-## El uno cambia de sonido: {一} y la sandhi tonal
+{几} (jǐ) pregunta por un número pequeño y pide clasificador: {几个人} (jǐ gè rén) «¿cuántas personas?». {多少} (duōshǎo) sirve para cualquier cantidad, y el clasificador puede faltar: {多少人} (duōshǎo rén), {多少钱} (duōshǎo qián) «¿cuánto dinero?».
 
-{一} es el numeral más frecuente de la lengua y el menos predecible. La sílaba se lee {yī} cuando va sola o en posición neutra. Antes de otra sílaba el tono cambia, para no dejar dos tonos iguales pegados. La regla cabe en una línea:
+Fuera de pregunta, {几} (jǐ) es «algunos»: {几个人} (jǐ gè rén) «algunas personas». El contexto y la puntuación muestran cuál es.
 
-**{一} antes de un tono 4 se vuelve {yí}, 2º tono. Antes de tono 1, 2 o 3 se vuelve {yì}, 4º tono.**
+## El orden: {第} (dì)
 
-Los dos ejemplos más comunes son el uno reverso del otro. {yì} {tiān}, un día: {tiān} es tono 1, así que {一} baja a 4º tono. {yí} {gè}, una cosa: {gè} es tono 4, así que {一} sube a 2º tono. Se escribe {yī}; se pronuncia {yì} o {yí}.
+{第} (dì) antes del número forma el ordinal: {第一} (dì-yī) «primero», {第三} (dì-sān) «tercero». El clasificador sigue: {第一个人} (dì-yī gè rén) «la primera persona». En la Biblia, «primero» también es {头一} (tóu yī): {头一日} (tóu yī rì) «el primer día».
 
-Lo que importa para la lectura es que el carácter nunca cambia. Ningún manuscrito escribe {yí} donde otro escribe {yì}: la sandhi es un fenómeno del habla, no de la escritura. Quien lee nunca tiene que decidir; quien habla decide treinta veces por página.
+## Más o menos
 
-## "Dos" tiene dos formas: {兩} y {二}
-
-Este es el punto que casi ningún curso de mandarín explica bien, y que cualquier diccionario de frecuencias hace parecer arbitrario.
-
-**{兩} ({liǎng}) es la forma de sustantivo: aparece cuando hay un clasificador delante. {二} ({èr}) es la forma de número: aparece cuando el sustantivo ya trae su propio clasificador implícito, o cuando es fecha, teléfono, o posición en una lista.**
-
-- {liǎng} {běn} {shū}, dos libros. Clasificador {běn} presente: {兩}.
-- {èr} {yuè}, febrero. {月} es el mes y ya es el clasificador: {二}.
-- {dì} {èr}, segundo. Enumeración: {二}.
-- {èr} {shí} {sān}, veintitrés. Número compuesto: {二}.
-
-La regla práctica cabe en una prueba: si puedes señalar el clasificador en la frase, escribe {兩}. Si no hay clasificador ninguno, escribe {二}. Un lector fluido no piensa en reglas, pero se equivoca de formas distintas en los dos lados, y las dos son comunes en la Biblia.
-
-La cuenta básica es {yī} {èr} {sān} {sì} {wǔ} {liù} {qī} {bā} {jiǔ} {shí}. Después el sistema se cierra: {十} es el multiplicador, {shí} {yī} once, {èr} {shí} veinte, {sān} {shí} {liù} treinta y seis.
-
-El "y medio" es {半} ({bàn}), y va después del sustantivo, como {er}: {shí} {wǔ} {gè} {bàn}, quince y medio. No {bàn} {shí} {wǔ} {gè}.
-
-## {幾}, la posición, y el clasificador omitido
-
-{幾} ({jǐ}) es "cuántos" en la pregunta y "algunos" en la respuesta. {nǐ} {yǒu} {jǐ} {běn} {shū}?, ¿cuántos libros tienes? Es la pregunta más simple de la lengua y ya trae el numeral, el clasificador y el sustantivo, en ese orden. En la respuesta, {幾} {běn} significa "algunos libros", sin el {shū}: la elipsis es normal porque {běn} ya lo dice todo.
-
-El orden queda fijado aquí: numeral, clasificador, sustantivo. {sān} {běn} {shū}, tres libros. Y el clasificador puede desaparecer cuando el sustantivo es abstracto o cuando el contexto ya está claro: {sān tiān}, tres días, no {sān tiān} {rìzi}, porque aquí {天} ya es el sustantivo y lleva su propio clasificador. La omisión es natural, y por eso quien lee con atención tiene que saber contar cuántos clasificadores quedaron fuera.
-
-La ganancia bíblica está toda en la posición, y es inmediata. Juan 6:9, {yǒu} {yí} {gè} {háizi}, había un niño: numeral {一}, clasificador {個}, sustantivo {孩子}, exactamente en este orden, con la sandhi de {一} a {yí} porque {gè} es tono 4. Mateo 2:1, {yuē} {zài} {nà} {xiē} {rìzi}, por aquellos días: {約} es "alrededor de", y el sustantivo {日子} lleva {些}, un clasificador de grupos, "aquellos días". Mateo 14:21, {wǔ} {qiān}, cinco mil: {qiān} es el multiplicador de mil y ya es la unidad. Cuando la {和合本} escribe {五千} {人} más adelante, es porque allí volvió el sustantivo; la cifra sola prescinde del {個}.`),
+Dos números seguidos dan una idea aproximada: {两三个人} (liǎng sān gè rén) «dos o tres personas».`),
   vocab: [
-    V('一', '一', 'uno (yī; el tono cambia: yí, yì)'),
-    V('二', '二', 'dos como número, en fechas y series (èr)'),
-    V('兩', '两', 'dos antes de un clasificador (liǎng)'),
-    V('幾', '几', 'cuántos (pregunta) / algunos (respuesta) (jǐ)'),
-    V('個', '个', 'clasificador genérico (gè)'),
-    V('半', '半', 'medio; va después del sustantivo (bàn)'),
-    V('天', '天', 'día; también clasificador para días (tiān)'),
-    V('孩子', '孩子', 'niño, criatura (háizi)'),
+    V('二', '二', 'dos (número, orden) (èr)'),
+    V('两', '两', 'dos (con clasificador) (liǎng)'),
+    V('几', '几', 'cuántos; algunos (jǐ)'),
+    V('多少', '多少', 'cuánto, cuántos (duōshǎo)'),
+    V('第', '第', 'forma el ordinal (dì)'),
+    V('第一', '第一', 'primero (dì-yī)'),
+    V('头', '头', 'cabeza; primero (tóu)'),
+    V('次', '次', 'vez (cì)'),
+    V('钱', '钱', 'dinero (qián)'),
+    V('日子', '日子', 'día, días (rìzi)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El orden es fijo: numeral, clasificador, sustantivo. {sān běn shū}, nunca {shū sān běn}.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{兩} cuando hay un clasificador delante; {二} cuando no lo hay — fechas, {第二} y números compuestos.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{一} antes de un tono 4 se lee {yí} ({一個}); antes de tono 1, 2 o 3, {yì} ({一天}). El carácter no cambia.',
-      ),
-    },
-    { n: '4', text: T('{幾} pregunta "cuántos" y responde "algunos": {jǐ běn shū}.') },
-    { n: '5', text: T('{半} va después del sustantivo: {shí wǔ gè bàn}, no {bàn shí wǔ}.') },
+    { n: '1', text: T('{两} (liǎng) + clasificador; {二} (èr) en los números compuestos y en el orden.') },
+    { n: '2', text: T('{几} (jǐ) pide clasificador; {多少} (duōshǎo) puede prescindir de él.') },
+    { n: '3', text: T('{第} (dì) + número + clasificador + nombre.') },
   ],
   notes: [
-    {
-      label: T('Dónde falla el {兩}'),
-      text: T(
-        '{二} es obligatorio en {二月}, {二月十日} y {第二}. Un {兩} ahí le suena mal a quien escucha: {月} y {第} ya son la unidad y la posición, y no quieren clasificador.',
-      ),
-    },
-    {
-      label: T('No todo {兩} es numeral'),
-      text: T(
-        'A veces {兩} significa "ambos": {liǎng} {gè} {rén} "las dos personas", y {兩} solo es "los dos". En {兩} {běn} {shū} no hay duda: ahí {兩} cuenta. Pero {兩} {yī} {diǎn} (las dos en punto) no cuenta nada.',
-      ),
-    },
+    { label: T('El día siguiente'), text: T('{第二天} (dì-èr tiān) es, al pie de la letra, «el segundo día». En los relatos quiere decir muchas veces «al día siguiente».') },
   ],
   examples: [
-    { text: '一個孩子', gloss: T('yí ge háizi — un niño (Juan 6:9)') },
-    { text: '幾本書', gloss: T('jǐ běn shū — ¿cuántos libros?') },
-    { text: '兩本書', gloss: T('liǎng běn shū — dos libros') },
-    { text: '二月', gloss: T('èr yuè — febrero') },
+    { text: '耶稣说：“你们有多少饼？”他们说：“有七个，还有几条小鱼。”', translit: 'Yēsū shuō: "Nǐmen yǒu duōshǎo bǐng?" Tāmen shuō: "Yǒu qī gè, hái yǒu jǐ tiáo xiǎo yú."', gloss: T('Jesús dijo: «¿Cuántos panes tenéis?» Ellos dijeron: «Siete, y además unos pececillos.»') },
+    { text: '有两三个人奉我的名聚会', translit: 'yǒu liǎng sān gè rén fèng wǒ de míng jùhuì', gloss: T('hay dos o tres personas que se reúnen en mi nombre') },
+    { text: '第三日，在加利利的迦拿有娶亲的筵席', translit: 'Dì-sān rì, zài Jiālìlì de Jiāná yǒu qǔqīn de yánxí', gloss: T('Al tercer día hubo una fiesta de bodas en Caná de Galilea.') },
   ],
   tables: [
-    {
-      caption: T('El orden es fijo, e inverso al del español'),
-      head: [T('Español'), T('Mandarín'), T('Glosa')],
-      rows: [
-        [T('libros + dos'), T('{liǎng} {běn} {shū}'), T('dos libros')],
-        [T('libros + tres'), T('{sān} {běn} {shū}'), T('tres libros')],
-        [T('niños + cinco'), T('{wǔ} {gè} {háizi}'), T('cinco niños')],
-        [T('libros + cuántos'), T('{jǐ} {běn} {shū}'), T('¿cuántos libros?')],
-      ],
-    },
-    {
-      caption: T('Cuándo usar {兩} y cuándo usar {二}'),
-      head: [T('Forma'), T('Dónde aparece'), T('Ejemplo')],
-      rows: [
-        [T('{兩} {liǎng}'), T('con un clasificador delante'), T('{liǎng běn shū} dos libros')],
-        [T('{兩} {liǎng}'), T('con el clasificador {個}'), T('{liǎng gè rén} dos personas')],
-        [T('{二} {èr}'), T('mes y fecha'), T('{èr yuè} febrero')],
-        [T('{二} {èr}'), T('posición en una serie'), T('{dì èr} segundo')],
-        [T('{二} {èr}'), T('número compuesto mayor de 10'), T('{èr shí} veinte')],
-      ],
-    },
+    { caption: T('{二} (èr) o {两} (liǎng)'), head: [T('Uso'), T('Forma'), T('Sentido')], rows: [[T('con clasificador'), '两个人 (liǎng gè rén)', T('dos personas')], [T('número compuesto'), '十二 (shí\'èr)', T('doce')], [T('orden'), '第二 (dì-èr)', T('segundo')], [T('decena'), '二十 (èrshí)', T('veinte')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Para decir "segundo", ¿qué numeral usas?'),
-    options: [T('{兩}'), T('{二}'), T('{幾}'), T('{一}')],
-    answer: 1,
-    hint: T(
-      'Es posición en una serie, no sustantivo con clasificador: {第} ya ocupa el lugar del clasificador.',
-    ),
-  },
+  exercise: { kind: 'choose', prompt: T('«Dos peces» es:'), options: [T('两条鱼 (liǎng tiáo yú)'), T('二条鱼 (èr tiáo yú)'), T('第二条鱼 (dì-èr tiáo yú)')], answer: 0, explanation: T('Ante el clasificador {条} (tiáo), «dos» es {两} (liǎng). {第二条鱼} (dì-èr tiáo yú) sería «el segundo pez».') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa "tres libros" en el orden correcto: ____ 本 书'),
-      answer: '三',
-    },
-    {
-      kind: 'match',
-      prompt: T('Une la forma con su uso'),
-      pairs: [
-        { a: T('{兩 běn shū}'), b: T('dos libros') },
-        { a: T('{èr yuè}'), b: T('febrero') },
-        { a: T('{dì èr}'), b: T('segundo') },
-        { a: T('{jǐ běn}'), b: T('¿cuántos libros?') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuántos clasificadores aparecen en {兩本書}?'),
-      options: [T('ninguno'), T('uno'), T('dos'), T('tres')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Completa Juan 2:1: «___三日» («el tercer día»).'), answer: '第', hint: T('Va antes del número e indica el orden.'), explanation: T('Sin {第} (dì), {三日} (sān rì) sería una fecha o «tres días».') },
+    { kind: 'choose', prompt: T('¿Qué pregunta es incorrecta?'), options: [T('几人个？ (jǐ rén gè)'), T('几个人？ (jǐ gè rén)'), T('多少人？ (duōshǎo rén)')], answer: 0, explanation: T('El clasificador va entre {几} (jǐ) y el nombre.') },
+    { kind: 'match', prompt: T('Une la expresión con su sentido.'), pairs: [{ a: '第一 (dì-yī)', b: T('primero') }, { a: '多少钱 (duōshǎo qián)', b: T('cuánto dinero') }, { a: '两三个人 (liǎng sān gè rén)', b: T('dos o tres personas') }, { a: '第二 (dì-èr)', b: T('segundo') }], answer: [0, 1, 2, 3], explanation: T('{第} (dì) marca el orden; dos números juntos dan una cantidad aproximada.') },
   ],
 };

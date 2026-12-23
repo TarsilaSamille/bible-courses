@@ -2,152 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 17,
-  section: T('Adjetivo'),
-  title: T('Superlativo e excesso: {太} e {最}'),
-  subtitle: T(
-    '{太} vem antes do adjetivo e diz "demais"; {最} diz "o mais". Um avalia, o outro compara',
-  ),
-  body: C(`
-## {太}: o "demais" que vem antes do adjetivo
+  title: T('Comparar: {比} (bǐ), {最} (zuì) e {太} (tài)'),
+  subtitle: T('比万有都大 · 最大的是爱'),
+  section: T('Adjetivos e advérbios'),
+  bibleRef: ['1CO.13.13', 'JHN.10.29', 'EXO.18.18'],
+  body: C(`O adjetivo chinês não muda de forma. As palavras em volta fazem a comparação.
 
-{太} (tài) é um advérbio de grau, e a posição dele é antes do adjetivo: {tài guì le}, "está caro demais". Nunca depois: {guì tài} não existe, do mesmo modo que em português "caro demais" e não "demais caro".
+## Mais do que
 
-Sozinho, {太} já significa "demais": {tài hǎo} é "bom demais", sem mais nada. Com {了}, ele vira o padrão mais comum de todos os que produzem grau: {tài guì le}, "está caro demais". O que muda não é a intensidade, é o tempo. {tài guì} julga um preço, um estado que já existe; {tài guì le} diz que ficou, que subiu, que mudou. É a mesma partícula {了} de sempre.
+A {比} (bǐ) B + adjetivo: {约翰比彼得快} (Yuēhàn bǐ Bǐdé kuài) «João é mais rápido que Pedro». Não é preciso dizer «mais»: {比} (bǐ) já basta. Para reforçar, põe-se {更} (gèng) ou {还} (hái) antes do adjetivo: {更快} (gèng kuài), {还快} (hái kuài) «ainda mais rápido». Com {比} (bǐ) não se usa {很} (hěn).
 
-Um cuidado de sintaxe, porque {tài} e {le} não são do mesmo tipo de palavra: {太貴了} é um adjetivo com {太} e {了}; {他太累了} é o verbo {累}, "estar cansado", com {太} e {了}. O {了} fecha a mesma coisa nos dois casos, uma avaliação que agora é resultado.
+## O mais de todos
 
-## {最}: o superlativo, e também o "mais"
+{最} (zuì) + adjetivo: {最大} (zuì dà) «o maior». Diante de um nome entra {的} (de): {最大的诫命} (zuì dà de jièmìng) «o maior mandamento».
 
-{最} (zuì) também vem **antes** do adjetivo: {zuì hǎo de}, "o melhor". A posição é a mesma de {太}; o que muda é a conta que se está fazendo. {最} compara um conjunto: este é o melhor de todos, o mais caro da prateleira, o mais alto da sala. Precisa de {的} ou de um substantivo depois dele, porque superlativo sem termo de comparação fica solto: {zuì hǎo} ou {zuì hǎo de shū}, "o melhor dos livros", nunca {zuì hǎo de} sozinho.
+## Demais
 
-O {的} (de) é a marca do superlativo do mesmo jeito que o {了} é a marca da mudança: {zuì guì de} é um sintagma fechado, "o mais caro", e {了} raramente entra ali. {zuì guì le} existe, mas é raro, e quando aparece não é superlativo que virou mudança; é "passou a ser o mais caro", o que é outra coisa.
+{太} (tài) + adjetivo diz que passou da medida: {太重} (tài zhòng) «pesado demais». Na fala costuma fechar com {了} (le), e pode ser um elogio: {太好了} (tài hǎo le) «que ótimo!».
 
-## {太} avalia, {最} compara
+## Igual
 
-É a distinção que o leitor intermediário esquece, e é a mesma que o português faz com "demais" e "mais".
+{和} (hé)… {一样} (yīyàng) + adjetivo: {他和我一样高} (tā hé wǒ yīyàng gāo) «ele é tão alto quanto eu».
 
-{tài yǒuqù}, "interessante demais", quase sempre traz a crítica do ouvinte junto. {zuì yǒuqù}, "o mais interessante", não: é um elogio, ou uma escolha. É por isso que {tài} resiste a {bù}: {bù tài yǒuqù} é "não muito interessante", o oposto do superlativo e uma atenuação comum. {zuì}, esse, não admite negação, porque não há "não o mais" que signifique alguma coisa.
+## Graus
 
-A carga crítica de {tài} aparece melhor num contexto de limite: {nǐ bù néng tài lèi}, "você não pode estar exausto demais". O sentido é "não pode passar do ponto", e a proibição é sobre excesso, não sobre comparação. {nǐ bù néng zuì lèi} significaria outra coisa, e errada: significaria "você não pode ser o mais cansado", o que é absurdo.
-
-| Forma | Posição | Significado | O que carrega |
-| --- | --- | --- | --- |
-| {tài guì} | {tài} + adjetivo | "caro demais" | avaliação, em geral crítica |
-| {tài guì le} | {tài} + adjetivo + {le} | "ficou caro demais" | avaliação + mudança |
-| {zuì guì} | {zuì} + adjetivo | "o mais caro" | comparação, superlativo |
-| {zuì hǎo de} | {zuì} + adjetivo + {de} | "o melhor" | superlativo fechado |
-| {bù tài yǒuqù} | {bù} + {tài} + adjetivo | "não muito interessante" | atenuação |
-
-## A escala da intensidade
-
-{太} não é o degrau mais alto da intensidade: é um degrau do meio, e ele se mede contra os outros. Com {guì}, "caro", a ordem é {hěn guì}, "muito caro", {tài guì}, "caro demais", {fēicháng guì}, "extremamente caro", {jíqí guì} ou {tèbié guì}, "excepcionalmente caro". Todos antes do adjetivo, todos com a mesma posição: o Mandarin estratifica a intensidade dispondo as palavras em ordem, não flexionando o adjetivo como o português faz.
-
-A outra ponta da mesma ideia, com {guì}, vem do {de} de modo: {tài guì le} é "muito caro" como **mudança**, {guì de hěn} é "muito caro" como **estado** que continua. Um {了}, um {de}: a diferença é o que muda, não a intensidade.
-
-Na Escritura, os dois aparecem onde o grego escolheu os intensivos. Em João 3:16, a {和合本} tem {Shàngdì ài shìrén}, "Deus amou o mundo", e o {ài}, "amar", não leva {太} nem {最}: é amor simples, sem grau. Em João 3:30, o Mandarin tem {tā bìxū zēngzhǎng}, "ele deve crescer", e {bìxū} é {bì}, "deve", mais {xū}, "necessário": obrigação, não superlativo. O oposto do versículo, {què yào jiǎn xiǎo}, "mas eu devo diminuir", também não é {zuì}: os dois lados são ações, não graus. Quem lê {zuì} onde a {和合本} não põe {最} está traduzindo o hábito do mandarín, não o grego.`),
+Do fraco ao forte: {高} (gāo) em comparação, {很高} (hěn gāo) «alto», {更高} (gèng gāo) «mais alto», {最高} (zuì gāo) «o mais alto».`),
   vocab: [
-    V('tài', '太', 'demais, excessivamente (antes do adjetivo)'),
-    V('zuì', '最', 'o mais, superlativo (antes do adjetivo)'),
-    V('guì', '贵', 'caro (guì)'),
-    V('lèi', '累', 'cansado, exausto (lèi)'),
-    V('hǎo', '好', 'bom (hǎo)'),
-    V('de', '的', 'partícula que fecha o superlativo (de)'),
-    V('le', '了', 'partícula de aspecto: mudança (le)'),
-    V('hěn', '很', 'muito, grau neutro (hěn)'),
+    V('比', '比', 'do que (comparação) (bǐ)'),
+    V('更', '更', 'mais ainda (gèng)'),
+    V('最', '最', 'o mais (zuì)'),
+    V('太', '太', 'demais (tài)'),
+    V('重', '重', 'pesado (zhòng)'),
+    V('一样', '一样', 'igual (yīyàng)'),
+    V('诫命', '诫命', 'mandamento (jièmìng)'),
+    V('甜', '甜', 'doce (tián)'),
+    V('蜜', '蜜', 'mel (mì)'),
+    V('事', '事', 'assunto, coisa (shì)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('{tài} e {zuì} vêm antes do adjetivo: {tài guì le}, {zuì hǎo de}. Nunca depois.'),
-    },
-    { n: '2', text: T('{tài} sozinho já é "demais": {tài guì} é estado, {tài guì le} é mudança.') },
-    { n: '3', text: T('{zuì} é superlativo e pede {de} ou um substantivo: {zuì hǎo de shū}.') },
-    {
-      n: '4',
-      text: T('{tài} admite {bù} ({bù tài yǒuqù} = "não muito"); {zuì} não admite negação.'),
-    },
-    {
-      n: '5',
-      text: T(
-        'A escala é {hěn} < {tài} < {fēicháng} < {jíqí} ou {tèbié} — todos antes do adjetivo.',
-      ),
-    },
+    { n: '1', text: T('A + {比} (bǐ) + B + adjetivo, sem {很} (hěn).') },
+    { n: '2', text: T('{最} (zuì) + adjetivo: o grau mais alto.') },
+    { n: '3', text: T('{太} (tài) + adjetivo: passou da medida.') },
   ],
   notes: [
-    {
-      label: T('{太} é avaliação, não intensidade'),
-      text: T(
-        '{tài} traz quase sempre uma crítica junto — {tài guì} é caro demais, {tài lèi} é exausto demais. O superlativo {zuì} avalia o mesmo adjetivo sem crítica: {zuì guì} é só o mais caro da lista.',
-      ),
-    },
-    {
-      label: T('{太}...{了} e {得} são os dois "muito"'),
-      text: T(
-        '{tài guì le} é "muito caro" como mudança (lição 10); {guì de hěn} é "muito caro" como estado (lição 14). {了} marca o que mudou, {得} marca o que continua.',
-      ),
-    },
+    { label: T('«Não tão… quanto»'), text: T('Para a comparação negativa usa-se {没有} (méiyǒu): {彼得没有约翰快} (Bǐdé méiyǒu Yuēhàn kuài) «Pedro não é tão rápido quanto João».') },
   ],
   examples: [
-    { text: '太貴了', gloss: T('tài guì le — está caro demais') },
-    { text: '最好的', gloss: T('zuì hǎo de — o melhor') },
-    { text: '你不能太累', gloss: T('nǐ bù néng tài lèi — você não pode estar exausto demais') },
-    { text: '最有意思', gloss: T('zuì yǒu yìsi — o mais interessante') },
+    { text: '其中最大的是爱。', translit: 'Qízhōng zuì dà de shì ài.', gloss: T('O maior deles é o amor.') },
+    { text: '他比万有都大', translit: 'Tā bǐ wànyǒu dōu dà', gloss: T('Ele é maior do que tudo.') },
+    { text: '这事太重', translit: 'Zhè shì tài zhòng', gloss: T('Esta tarefa é pesada demais.') },
+    { text: '在我口中比蜜更甜！', translit: 'Zài wǒ kǒu zhōng bǐ mì gèng tián!', gloss: T('Na minha boca é mais doce que o mel!') },
   ],
   tables: [
-    {
-      caption: T('Excesso ou superlativo?'),
-      head: [T('Palavra'), T('O que faz'), T('Português')],
-      rows: [
-        [T('{太}'), T('avalia um excesso, geralmente com crítica'), T('demais')],
-        [T('{最}'), T('compara um conjunto e escolhe um'), T('o mais')],
-        [T('{很}'), T('grau neutro, sem carga'), T('muito')],
-        [T('{非常}'), T('grau alto, neutro'), T('muito, extremamente')],
-      ],
-    },
-    {
-      caption: T('A escala da intensidade com 贵'),
-      head: [T('Grau'), T('Frase'), T('Português')],
-      rows: [
-        [T('neutro'), T('{hěn guì}'), T('muito caro')],
-        [T('excesso'), T('{tài guì}'), T('caro demais')],
-        [T('muito alto'), T('{fēicháng guì}'), T('extremamente caro')],
-        [T('máximo'), T('{jíqí guì}'), T('excepcionalmente caro')],
-      ],
-    },
+    { caption: T('Os graus do adjetivo'), head: [T('Palavra'), T('Exemplo'), T('Sentido')], rows: [['很 (hěn)', '很大 (hěn dà)', T('grande')], ['更 (gèng)', '更大 (gèng dà)', T('maior ainda')], ['最 (zuì)', '最大 (zuì dà)', T('o maior')], ['太 (tài)', '太大 (tài dà)', T('grande demais')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {他太累了}, o que {太} está dizendo?'),
-    options: [
-      T('que ele é o mais cansado de todos'),
-      T('que ele está exausto demais'),
-      T('que ele está um pouco cansado'),
-      T('que ele está cansando agora'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('«João é mais rápido que Pedro» é:'), options: [T('彼得比约翰快 (Bǐdé bǐ Yuēhàn kuài)'), T('约翰快比彼得 (Yuēhàn kuài bǐ Bǐdé)'), T('约翰比彼得快 (Yuēhàn bǐ Bǐdé kuài)')], answer: 2, explanation: T('Quem ganha vem primeiro; {比} (bǐ) e o outro termo ficam antes do adjetivo.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "o melhor" com a palavra do superlativo: ____好的'),
-      answer: '最',
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada palavra ao que ela faz'),
-      pairs: [
-        { a: T('{太}'), b: T('excesso: demais, antes do adjetivo') },
-        { a: T('{最}'), b: T('superlativo: o mais') },
-        { a: T('{很}'), b: T('grau neutro: muito') },
-        { a: T('{了}'), b: T('partícula de aspecto: mudança') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Para dizer "o mais interessante", qual forma?'),
-      options: [T('{太有意思}'), T('{最有趣}'), T('{很有趣}'), T('{太最有趣}')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Complete com «o mais»: «其中___大的是爱» («o maior deles é o amor»).'), answer: '最', hint: T('É o grau mais alto.'), explanation: T('{最} (zuì) compara com todos os outros: fé, esperança e amor.') },
+    { kind: 'choose', prompt: T('Qual frase está errada?'), options: [T('他比我高 (tā bǐ wǒ gāo)'), T('他比我更高 (tā bǐ wǒ gèng gāo)'), T('他比我很高 (tā bǐ wǒ hěn gāo)')], answer: 2, explanation: T('Com {比} (bǐ) não se usa {很} (hěn). Para reforçar, use {更} (gèng).') },
+    { kind: 'match', prompt: T('Ligue a expressão ao sentido.'), pairs: [{ a: '太重 (tài zhòng)', b: T('pesado demais') }, { a: '更重 (gèng zhòng)', b: T('mais pesado') }, { a: '最重 (zuì zhòng)', b: T('o mais pesado') }, { a: '一样重 (yīyàng zhòng)', b: T('de igual peso') }], answer: [0, 1, 2, 3], explanation: T('O adjetivo {重} (zhòng) não muda; muda a palavra que vem antes.') },
   ],
 };

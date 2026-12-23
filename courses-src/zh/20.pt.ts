@@ -2,154 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 20,
-  section: T('Números'),
-  title: T('Tempo: anos, meses, dias e horas'),
-  subtitle: T('O tempo em chinês é sempre número mais palavra — e a data vem na ordem invertida'),
-  body: C(`
-## Número mais palavra, sem artigo
+  title: T('Dias, meses e horas'),
+  subtitle: T('年 · 月 · 日 · 今天'),
+  section: T('Números e tempo'),
+  bibleRef: ['GEN.1.5', 'GEN.1.31', 'JHN.4.40', 'HEB.13.8'],
+  body: C(`O chinês conta o tempo do maior para o menor: ano, mês, dia, hora.
 
-Em português o tempo é um substantivo com artigo e com plural: "os três dias". Em chinês não há artigo nenhum, e o tempo é sempre número colado na palavra: {sān tiān} é "três dias", {liǎng nián} é "dois anos", {yī gè yuè} é "um mês". A palavra que vem depois é que faz o trabalho que em português fazem o artigo e o plural: {tiān} sozinho é "dia", e {sān tiān} é "três dias" sem nada ter mudado na palavra.
+## A data
 
-O que muda, e muito, é o que vem depois da expressão. "Três dias" e "três dias atrás" não são a mesma construção em nenhuma das duas línguas, mas em chinês o que se segue é uma palavra inteira, {yǐqián} ou {yǐhòu}, com o seu próprio tom, e não um pedaço de preposição colado no substantivo.
+{二〇二六年十二月二十二日} (èr líng èr liù nián shí'èryuè èrshí'èr rì) é 22 de dezembro de 2026. O ano se lê algarismo por algarismo. Os meses são números: {一月} (yīyuè) «janeiro», {二月} (èryuè) «fevereiro», até {十二月} (shí'èryuè).
 
-## O ordinal é um prefixo, não um adjetivo
+## A semana
 
-Aqui está o contraste que mais derruba gente. Em português o ordinal **flexiona**: "terceiro dia", "décima seção", "primeiro ano", e o adjetivo muda de forma conforme o substantivo. No Mandarin não há nada que flexione. O ordinal é um **prefixo** colado ao número: {dì} + número + nome.
+{星期} (xīngqī) é «semana». De segunda a sábado, soma-se de um a seis: {星期一} (xīngqīyī) «segunda-feira». Domingo é {星期日} (xīngqīrì) ou {星期天} (xīngqītiān).
 
-{dì sān tiān} é "o terceiro dia". {dì shí jié} é "a décima seção". {dì yī nián} é "o primeiro ano". O {dì} é sempre o mesmo, idêntico, quer o número seja um ou mil; o que muda é o substantivo, que não flexiona. E {dì sān} sozinho não é "terceiro": é o numeral em cards, e o nome do que é numerado é obrigatório depois.
+## Dia: {日} (rì) e {天} (tiān)
 
-A {和合本} usa isso o tempo todo nos capítulos e versículos: "{第}{十}{二}{節}" é literalmente "a décima segunda seção", e no corpo do texto as datas de rei aparecem em ordinal puro, Daniel 9:2, {dì yī nián Belsazar wáng}, "no primeiro ano do rei Belsazar".
+{日} (rì) aparece nas datas e na Bíblia: {第三日} (dì-sān rì) «o terceiro dia». Na fala, conta-se com {天} (tiān): {两天} (liǎng tiān) «dois dias». {年} (nián) e {天} (tiān) dispensam classificador; {月} (yuè), ao contar, pede {个} (gè): {三个月} (sān gè yuè) «três meses».
 
-## A data é ano-mês-dia, nunca dia-mês-ano
+## Hora
 
-Este é o erro clássico de quem lê um calendário chinês pela primeira vez. A ordem é do **maior para o menor**: ano, depois mês, depois dia. {èr líng líng jiǔ nián shí yuè èr rì} é 2 de outubro de 2009, {nián} ano, {shí yuè} outubro, {èr rì} o segundo dia. Um português que traduz "2 de outubro de 2009" para "2009{年}10{月}2{日}" está certo; um que escreve "2009{年}2{月}10{日}" escreveu 10 de fevereiro sem querer.
+{三点} (sān diǎn) é «três horas» no relógio. {三个小时} (sān gè xiǎoshí) é a duração de três horas.
 
-O ano tem {nián} colado, o mês tem {yuè}, o dia tem {rì}. E o "de" do português não aparece: em 2009{年}10{月}2{日} não há nada que ligue o ano ao mês. Cada par é autossuficiente.
+## Quando e por quanto tempo
 
-## Horas e minutos: {點} e {分}, não dois-pontos
-
-A hora do dia também não é número mais dois-pontos. São **duas palavras**: {diǎn} para as horas e {fēn} para os minutos. {sān diǎn} é "três horas". {sān diǎn sān shí fēn} é "três horas e trinta", e {sān shí fēn} é "trinta minutos", não "meia hora", que em chinês é {bàn}: {sān diǎn bàn} é "três e meia".
-
-O "meio" é sempre {bàn}, colocado depois da hora. Não existe {3:30} escrito com dois-pontos na fala: ninguém diz {sān diǎn sān shí fēn} quando {sān diǎn bàn} diz o mesmo em quatro caracteres em vez de oito.
-
-A semana completa o quadro: {xīngqī} significa "semana" mas é usado para o dia da semana, numerado a partir da segunda, e {xīngqī yī} é segunda-feira, não domingo. A contagem é ocidental também: segunda é o dia um, domingo é o dia sete. {xīngqī rì} sem número é domingo, e isso já denuncia que o número é a informação.
-
-## Antes, depois e o mês que passou
-
-O tempo relativo é igual em quase tudo: {yǐqián} é "antes", {yǐhòu} é "depois", e as duas são palavras inteiras que fecham a frase depois do nome do tempo. Gênesis 7:4 tem {qī rì yǐhòu}, "depois de sete dias", com {qī rì} e {yǐhòu} lado a lado e nenhuma preposição entre os dois.
-
-O que muda é o passado próximo, que precisa de um classificador, e aqui ele ganha sentido novo em vez de ser mera gramática. {shàng gè yuè} é "o mês passado", e o {gè} é o mesmo {gè} genérico de {个}, agora preso a {yuè}. {shàng} é "o de cima", "o anterior". Um ano passado é {shàng gè nián}, e a analogia é direta: {gè} é o que segura a palavra de tempo e a transforma em "aquele mês".
-
-E o Mandarin não diz "o mês passado" como uma palavra única: diz "o mês" e põe {shàng} na frente. É o mesmo mecanismo de {bù} e {méi}: o tempo relativo mora na partícula, não no substantivo.`),
+«Quando» vem antes do verbo: {他今天来} (tā jīntiān lái). «Quanto tempo» vem depois: {他住了两天} (tā zhù le liǎng tiān) «ele ficou dois dias».`),
   vocab: [
-    V('nián', '年', 'ano (nián)'),
-    V('yuè', '月', 'mês (yuè)'),
-    V('rì', '日', 'dia (rì)'),
-    V('dì', '第', 'prefixo de ordinal (dì): o terceiro dia'),
-    V('xīngqī', '星期', 'semana; usado para o dia da semana (xīngqī)'),
-    V('diǎn', '点', 'hora do dia (diǎn)'),
-    V('fēn', '分', 'minuto (fēn)'),
-    V('bàn', '半', 'metade, meia (bàn)'),
+    V('年', '年', 'ano (nián)'),
+    V('月', '月', 'mês (yuè)'),
+    V('日', '日', 'dia (escrito) (rì)'),
+    V('天', '天', 'dia (falado) (tiān)'),
+    V('星期', '星期', 'semana (xīngqī)'),
+    V('点', '点', 'hora do relógio (diǎn)'),
+    V('小时', '小时', 'hora (duração) (xiǎoshí)'),
+    V('昨日', '昨日', 'ontem (zuórì)'),
+    V('明天', '明天', 'amanhã (míngtiān)'),
+    V('早晨', '早晨', 'manhã (zǎochen)'),
+    V('晚上', '晚上', 'noite, fim do dia (wǎnshang)'),
+    V('岁', '岁', 'anos de idade (suì)'),
   ],
   rules: [
-    { n: '1', text: T('Tempo é sempre número + palavra, sem artigo: {sān tiān} = "três dias".') },
-    {
-      n: '2',
-      text: T(
-        'Ordinal é {dì} + número + nome: {dì sān tiān} = "o terceiro dia". O substantivo não flexiona.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'A data é ano-mês-dia: {2009 nián 10 yuè 2 rì} é 2 de outubro de 2009, nunca dia-mês-ano.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Hora é {diǎn} e minuto é {fēn} — nunca dois-pontos: {sān diǎn bàn} = "três e meia".',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{yǐqián} e {yǐhòu} são palavras inteiras depois do tempo: {qī rì yǐhòu} = "depois de sete dias".',
-      ),
-    },
+    { n: '1', text: T('Do maior para o menor: ano, mês, dia, hora.') },
+    { n: '2', text: T('Quando: antes do verbo. Quanto tempo: depois do verbo.') },
+    { n: '3', text: T('{三月} (sānyuè) é «março»; {三个月} (sān gè yuè) são «três meses».') },
   ],
   notes: [
-    {
-      label: T('O "meio" vai depois, e é {bàn}'),
-      text: T(
-        '{bàn} significa "metade" e se junta à hora: {bàn} {gè} {xiǎoshí} é "meia hora", {bàn} {nián} é "meio ano". Nunca antes, como em português.',
-      ),
-    },
-    {
-      label: T('{星}{期}{一} é segunda, não domingo'),
-      text: T(
-        'A semana é numerada a partir da segunda, como no calendário ocidental: {xīngqī yī} é segunda-feira e {xīngqī liù} é sábado. {xīngqī rì} sem número é "domingo".',
-      ),
-    },
+    { label: T('A idade'), text: T('A idade se diz com {岁} (suì), sem {是} (shì) nem «ter»: {他三十岁} (tā sānshí suì) «ele tem trinta anos».') },
   ],
   examples: [
-    { text: '三天', gloss: T('sān tiān — três dias') },
-    { text: '第三天', gloss: T('dì sān tiān — o terceiro dia') },
-    { text: '三點半', gloss: T('sān diǎn bàn — três horas e meia') },
-    { text: '上個月', gloss: T('shàng gè yuè — o mês passado') },
+    { text: '有晚上，有早晨，这是头一日。', translit: 'Yǒu wǎnshang, yǒu zǎochen, zhè shì tóu yī rì.', gloss: T('Houve tarde e manhã: foi o primeiro dia.') },
+    { text: '他便在那里住了两天。', translit: 'Tā biàn zài nàlǐ zhù le liǎng tiān.', gloss: T('E ele ficou ali dois dias.') },
+    { text: '耶稣基督昨日、今日、一直到永远，是一样的。', translit: 'Yēsū Jīdū zuórì, jīnrì, yīzhí dào yǒngyuǎn, shì yīyàng de.', gloss: T('Jesus Cristo é o mesmo ontem, hoje e para sempre.') },
   ],
   tables: [
-    {
-      caption: T('Datas: a ordem invertida'),
-      head: [T('Formato'), T('chinês'), T('Português')],
-      rows: [
-        [T('ano-mês-dia'), T('2009年10月2日'), T('2 de outubro de 2009')],
-        [T('apenas o ano'), T('2009年'), T('em 2009')],
-        [T('apenas o mês'), T('10月'), T('em outubro')],
-        [T('mês e ano'), T('2009年10月'), T('em outubro de 2009')],
-        [T('dia e mês'), T('10月2日'), T('2 de outubro')],
-      ],
-    },
-    {
-      caption: T('Hora: duas palavras, não dois-pontos'),
-      head: [T('chinês'), T('Leitura'), T('Português')],
-      rows: [
-        [T('三點'), T('sān diǎn'), T('3 horas')],
-        [T('三點十五分'), T('sān diǎn shíwǔ fēn'), T('3h15')],
-        [T('三點半'), T('sān diǎn bàn'), T('3h30 — "meia hora"')],
-        [T('上午八點'), T('shàngwǔ bā diǎn'), T('8 da manhã')],
-      ],
-    },
+    { caption: T('Ponto no tempo e duração'), head: [T('Quando'), T('Sentido'), T('Quanto tempo'), T('Sentido')], rows: [['三月 (sānyuè)', T('março'), '三个月 (sān gè yuè)', T('três meses')], ['三日 (sān rì)', T('dia três'), '三天 (sān tiān)', T('três dias')], ['三点 (sān diǎn)', T('três horas em ponto'), '三个小时 (sān gè xiǎoshí)', T('três horas')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Como se escreve "o terceiro dia"?'),
-    options: [T('第三天'), T('三第天'), T('第三天日'), T('三三天')],
-    answer: 0,
-    hint: T('{dì} vem antes do número, e o nome do tempo vem depois.'),
-  },
+  exercise: { kind: 'choose', prompt: T('«Três meses» (duração) é:'), options: [T('三月 (sānyuè)'), T('月三个 (yuè sān gè)'), T('三个月 (sān gè yuè)')], answer: 2, explanation: T('Para contar meses põe-se {个} (gè); sem ele, {三月} (sānyuè) é o mês de março.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "2 de outubro de 2009" (ano-mês-dia): 2009____10月2日'),
-      answer: '年',
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a palavra ao que ela nomeia'),
-      pairs: [
-        { a: T('{nián} 年'), b: T('ano') },
-        { a: T('{yuè} 月'), b: T('mês') },
-        { a: T('{diǎn} 点'), b: T('hora do dia') },
-        { a: T('{fēn} 分'), b: T('minuto') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual é a forma de "três e meia" em Mandarin?'),
-      options: [T('{三點半}'), T('{三點三分}'), T('{半三點}'), T('{三點之半}')],
-      answer: 0,
-    },
+    { kind: 'fill', prompt: T('Complete João 4.40 com a palavra «dia» que se usa para contar: «他便在那里住了两___» («ele ficou ali dois dias»).'), answer: '天', hint: T('O mesmo caractere significa «céu».'), explanation: T('{两天} (liǎng tiān) é a duração, e por isso vem depois do verbo {住} (zhù).') },
+    { kind: 'choose', prompt: T('Em que ordem se escreve a data?'), options: [T('dia, mês, ano'), T('mês, dia, ano'), T('ano, mês, dia')], answer: 2, explanation: T('Vai do maior para o menor: {年} (nián), {月} (yuè), {日} (rì).') },
+    { kind: 'match', prompt: T('Ligue a palavra ao sentido.'), pairs: [{ a: '今天 (jīntiān)', b: T('hoje') }, { a: '明天 (míngtiān)', b: T('amanhã') }, { a: '昨日 (zuórì)', b: T('ontem') }, { a: '早晨 (zǎochen)', b: T('de manhã cedo') }], answer: [0, 1, 2, 3], explanation: T('{天} (tiān) e {日} (rì) querem dizer «dia» nas três primeiras.') },
   ],
 };

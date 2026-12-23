@@ -2,189 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
-  title: T('3ra declinación'),
-  subtitle: T('σάρξ, πνεῦμα, πατήρ: el genitivo revela la raíz'),
-  section: T('El sustantivo'),
-  body: C(`## La regla de oro
+  title: T('La tercera declinación'),
+  subtitle: T('σάρξ, σαρκός; πνεῦμα, πνεύματος'),
+  section: T('El nombre y el artículo'),
+  bibleRef: ['JHN.1.14', 'JHN.4.24', 'JHN.3.6', 'MAT.28.19'],
+  body: C(`La tercera declinación reúne nombres de los tres géneros. El nominativo suele esconder la raíz; el genitivo la muestra.
 
-La tercera declinación reúne todas las raíces consonantes, trayendo algunas de las palabras más importantes del Nuevo Testamento: {σάρξ} "carne", {πνεῦμα} "espíritu", {πατήρ} "padre", {μήτηρ} "madre", {ἀνήρ} "hombre, marido", {γυνή} "mujer",{χείρ} "mano", {σῶμα} "cuerpo", {ὄνομα} "nombre", {αἷμα} "sangre".
+## Hallar la raíz
 
-La regla de oro (Machen): suelta {-ος} del GENITIVO para encontrar la raíz.{σαρκός} menos {-ος} = {σαρκ-} — y de esa raíz provienen todas las formas: {σαρκί} (dat.), {σάρκα} (acc.), {σάρκες} (nom. pl.), {σαρκῶν} (gen. pl.).El nominativo por sí solo engaña ({σάρξ} oculta el {κ}; {πνεῦμα} oculta el {τ});el genitivo nunca miente.Por lo tanto, el diccionario siempre enumera el par: {σάρξ, σαρκός}.
+Quita {-ος} del genitivo: {σάρξ}, {σαρκός} da {σαρκ-} «carne». {πνεῦμα}, {πνεύματος} da {πνευματ-} «espíritu». Por eso el diccionario trae las dos formas.
 
-## Stop-stems: σάρξ como modelo
+## Los finales
 
-En raíces oclusivas ({κ}, {γ}, {χ}, {π}, {β}, {φ}, {τ}, {δ}, {θ}), el nominativo singular termina en {-ς} y el grupo consonante + {ς} produce la forma visible: {σαρκ-ς} → {σάρξ} (κ+ς=ξ),{ἐλπιδ-ς} → {ἐλπίς} (δ+ς=ς, δ cayendo).En dativo plural, la terminación universal de la tercera declinación es {-σι(ν)}: {σαρκ-σί} → {σαρξί(ν)}, {ἐλπίσι(ν)}, {πᾶσι(ν)} (de {πᾶς}).
+Tras la raíz vienen {-ος}, {-ι}, {-α} en singular y {-ες}, {-ων}, {-σι(ν)}, {-ας} en plural: {σαρκός}, {σαρκί}, {σάρκα}. En el dativo plural la {σ} se funde: {σαρκ} + {σίν} da {σαρξίν}.
 
-El acusativo singular cambia {-ς} por {-α}: {σάρκα}, {ἐλπίδα}, {χάριτα} ({χάρις, -ιτος}).El acusativo plural termina en {-ας}: {σάρκας}.Y el genitivo plural {-ῶν} con circunflejo, un viejo amigo de los caps.2-3, cierra el paradigma.
+## Neutros en {-μα}
 
-## Neutros en -μα
+Son muchos: {ὄνομα} «nombre», {σῶμα} «cuerpo», {αἷμα} «sangre», {θέλημα} «voluntad». Nominativo y acusativo son iguales, y el plural es en {-ατα}: {ὀνόματα}.
 
-Los neutros en {-μα} ({πνεῦμα}, {σῶμα}, {ὄνομα}, {αἷμα}, {ῥῆμα} "palabra hablada") forman el grupo de tercera declinación más dócil: raíz {-ματ-} ({πνεύματος} →{πνευματ-}), nominativo y acusativo idénticos, plural en {-α}: la regla de oro del neutro una vez más.Paradigma: {πνεῦμα, πνεύματος, πνεύματι, πνεῦμα / πνεύματα, πνευμάτων, πνεύμασι(ν),πνεύματα}.
+## Familia
 
-En la lectura, {ἐν πνεύματι} "en espíritu" (dativo de esfera) y {τὸ πνεῦμά μου} "mi espíritu" (Lucas 1:47) aparecen docenas de veces.Reconocer {-ματι} de memoria acelera a través de los Evangelios y de Pablo.
+{πατήρ} «padre» pierde la {ε} en algunos casos: {πατρός}, {πατρί}, pero {πατέρα}. Así también {μήτηρ} «madre».
 
-## El parentesco y los famosos irregulares
+## Nombres como {πόλις}
 
-{πατήρ, πατρός} "padre", {μήτηρ, μητρός} "madre", {θυγάτηρ, θυγατρός} "hija", {ἀνήρ, ἀνδρός}"hombre" y {γυνή, γυναικός} "mujer" tienen raíces graduadas ({πατερ-/πατρ-}, {ἀνερ-/ἀνδρ-}, {γυναικ-}): vocal completa en el nominativo, raíz reducida en otros lugares.El acusativo lo revela: {πατέρα}, {μητέρα}, {ἄνδρα}, {γυναῖκα}.
-
-Dos vocativos merecen su propio altar: {Πάτερ} "¡Padre!"(Mateo 6:9, {Πάτερ ἡμῶν}) y {ἄνδρες} "¡señores!"(plural de {ἀνήρ}, fórmula del habla en Hechos: {ἄνδρες ἀδελφοί} "¡hermanos!").`),
+{πόλις} «ciudad» y {πίστις} «fe» tienen genitivo en {-εως}: {πόλεως}, {πίστεως}. Son femeninos.`),
   vocab: [
     V('σάρξ', 'σάρξ', 'carne'),
-    V('σαρκός', 'σάρξ', 'de carne'),
-    V('σαρκί', 'σάρξ', 'en carne'),
-    V('σάρκες', 'σάρξ', 'carnes (pl.)'),
-    V('πνεῦμα', 'πνεῦμα', 'espíritu'),
-    V('πνεύματος', 'πνεῦμα', 'del espíritu'),
-    V('πνεύματι', 'πνεῦμα', 'en espíritu'),
-    V('σῶμα', 'σῶμα', 'body'),
-    V('ὄνομα', 'ὄνομα', 'name'),
+    V('πνεῦμα', 'πνεῦμα', 'espíritu, viento'),
+    V('ὄνομα', 'ὄνομα', 'nombre'),
+    V('σῶμα', 'σῶμα', 'cuerpo'),
     V('αἷμα', 'αἷμα', 'sangre'),
-    V('πατήρ', 'πατήρ', 'padre'),
-    V('πατρός', 'πατήρ', 'del padre'),
-    V('Πάτερ', 'πατήρ', '¡Padre! (voc.)'),
     V('μήτηρ', 'μήτηρ', 'madre'),
-    V('γυνή', 'γυνή', 'mujer'),
-    V('ἀνήρ', 'ἀνήρ', 'hombre, esposo'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es la raíz de "σάρξ" y cómo se encuentra?'),
-    options: [
-      T('σαρκ-, quitando -ος del genitivo σαρκός'),
-      T('σαρ-, quitando -ξ del nominativo'),
-      T('σαρκς-, sumando nominativo y genitivo'),
-      T('σα-, primera sílaba'),
-    ],
-    answer: 0,
-    hint: T('Regla de oro: la raíz proviene del genitivo - regla §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el dativo plural: σαρξ___ ("en carnes").'),
-      answer: 'ίν',
-      hint: T('Dativo plural universal de tercera declinación: -σι(ν).'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"πνεύματα" sólo puede ser…'),
-      options: [
-        T('Nominativo o acusativo plural (neutro en -α)'),
-        T('Genitivo singular'),
-        T('Dativo plural'),
-        T('Vocativo singular'),
-      ],
-      answer: 0,
-      hint: T('El plural neutro termina en -α: la regla de oro de los neutros.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada forma con su caso.'),
-      pairs: [
-        { a: 'πατρί', b: 'dativo' },
-        { a: 'πατέρα', b: 'acusativo' },
-        { a: 'Πάτερ', b: 'vocativo' },
-        { a: 'πνεύμασι', b: 'dativo plural' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('πόλις', 'πόλις', 'ciudad'),
+    V('πίστις', 'πίστις', 'fe'),
+    V('χάρις', 'χάρις', 'gracia'),
+    V('ὕδωρ', 'ὕδωρ', 'agua'),
+    V('νύξ', 'νύξ', 'noche'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Regla de oro: la raíz proviene del genitivo (caída -ος).Memorizar pares ({νύξ, νυκτός}; {χάρις, χάριτος}).',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Dativo universal plural: -σι(ν) ({σάρξ} → {σαρξίν}, {πατήρ} → {πατράσιν}, {πᾶς} → {πᾶσιν}).',
-      ),
-    },
-    {
-      n: '3',
-      text: T('Acusativo singular en -α ({σάρκα}, {ἐλπίδα});Acusativo plural en -ας ({σάρκας}).'),
-    },
-    {
-      n: '4',
-      text: T(
-        'Neutros en -μα: raíz -ματ-, nom.= acc., plural en -α.El grupo de tercera declinación más regular.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'El parentesco grada la raíz (πατερ-/πατρ-);acusativo ({πατέρα}, {ἄνδρα}) y vocativo ({Πάτερ}) delatan la forma.',
-      ),
-    },
+    { n: '1', text: T('Raíz: genitivo singular sin {-ος}.') },
+    { n: '2', text: T('Los nombres en {-μα}, genitivo {-ματος}, son neutros.') },
+    { n: '3', text: T('Los nombres en {-ις}, genitivo {-εως}, son casi todos femeninos.') },
   ],
   notes: [
-    {
-      label: T('Cómo analizar:'),
-      text: T(
-        'Frente a una forma desconocida, elimine la terminación candidata (-ος, -ι, -α, -ες, -ῶν, -σι) y pruebe el resto como raíz: {νυκτ-} + {-ός} = {νυκτός} → {νύξ} "noche".Tres segundos de prueba ahorran tres minutos de diccionario.',
-      ),
-    },
-    {
-      label: T('γυνή vs γύναι:'),
-      text: T(
-        'El vocativo de {γυνή} es {γύναι} — Jesús lo usa con María (Juan 2:4; 19:26).No es mala educación: el vocativo normal de la palabra, nuestra "señora".',
-      ),
-    },
+    { label: T('Espíritu y viento'), text: T('{πνεῦμα} puede ser «espíritu» o «viento». En Juan 3:8 la misma palabra aparece con los dos sentidos. El artículo es {τό}, porque el género de la palabra es neutro; eso es gramática, no descripción.') },
   ],
   examples: [
-    { text: '{ἐν σαρκὶ ἐληλυθότα}', gloss: T('venido en carne (dativo; 1 Jn 4:2)') },
-    { text: '{τὸ πνεῦμά μου}', gloss: T('mi espíritu (Lc 1:47)') },
-    { text: '{Πάτερ ἡμῶν}', gloss: T('Padre nuestro (vocativo; Mt 6:9)') },
-    { text: '{ἐν πνεύματι}', gloss: T('en espíritu (dativo de esfera)') },
-    { text: '{τὰ ῥήματα}', gloss: T('las palabras dichas (neutro plural)') },
-    { text: '{διὰ τοῦ αἵματος}', gloss: T('por medio de la sangre (genitivo; Heb 9:12)') },
-    { text: '{ἄνδρες ἀδελφοί}', gloss: T('¡hermanos! (vocativo plural; Hch 2:29)') },
-    { text: '{τῇ γυναικί}', gloss: T('a la mujer (dativo; Jn 4:27)') },
-    { text: '{ἐπὶ χεῖρας}', gloss: T('sobre las manos (acusativo plural de χείρ)') },
-    { text: '{πᾶσιν ἀνθρώποις}', gloss: T('a todos los hombres (dativo plural; 1 Tim 2:4)') },
+    { text: 'καὶ ὁ λόγος σὰρξ ἐγένετο', translit: 'kai ho logos sarx egeneto', gloss: T('Y la Palabra se hizo carne.') },
+    { text: 'πνεῦμα ὁ θεός', translit: 'pneuma ho theos', gloss: T('Dios es espíritu.') },
+    { text: 'τὸ γεγεννημένον ἐκ τῆς σαρκὸς σάρξ ἐστιν', translit: 'to gegennēmenon ek tēs sarkos sarx estin', gloss: T('Lo que ha nacido de la carne es carne.') },
+    { text: 'εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος', translit: 'eis to onoma tou patros kai tou hyiou kai tou hagiou pneumatos', gloss: T('en el nombre del Padre y del Hijo y del Espíritu Santo') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Vástago de parada: ἡ σάρξ'),
-      head: [T('Caso'), T('Singular'), T('Plural')],
-      rows: [
-        [T('Nominativo'), '{σάρξ}', '{σάρκες}'],
-        [T('Genitivo'), '{σαρκός}', '{σαρκῶν}'],
-        [T('Dativo'), '{σαρκί}', '{σαρξί(ν)}'],
-        [T('Acusativo'), '{σάρκα}', 'σάρκας'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Neutro en -μα: τὸ πνεῦμα'),
-      head: [T('Caso'), T('Singular'), T('Plural')],
-      rows: [
-        [T('Nominativo'), '{πνεῦμα}', '{πνεύματα}'],
-        [T('Genitivo'), '{πνεύματος}', 'πνευμάτων'],
-        [T('Dativo'), '{πνεύματι}', 'πνεύμασι(ν)'],
-        [T('Acusativo'), '{πνεῦμα}', '{πνεύματα}'],
-      ],
-    },
-    {
-      caption: T('Tabla 3 — Parentesco: ὁ πατήρ y ἡ γυνή'),
-      head: [
-        T('Caso'),
-        { 0: 'π', 1: 'α', 2: 'τ', 3: 'ή', 4: 'ρ' },
-        { 0: 'γ', 1: 'υ', 2: 'ν', 3: 'ή' },
-      ],
-      rows: [
-        [T('Nominativo'), '{πατήρ}', '{γυνή}'],
-        [T('Genitivo'), '{πατρός}', 'γυναικός'],
-        [T('Dativo'), '{πατρί}', 'γυναικί'],
-        [T('Acusativo'), '{πατέρα}', 'γυναῖκα'],
-        [T('Vocativo'), '{Πάτερ}', 'γύναι'],
-      ],
-    },
+    { caption: T('La tercera declinación'), head: [T('Caso'), 'σάρξ', 'πνεῦμα', 'πατήρ', 'πόλις'], rows: [[T('nominativo singular'), 'σάρξ', 'πνεῦμα', 'πατήρ', 'πόλις'], [T('genitivo singular'), 'σαρκός', 'πνεύματος', 'πατρός', 'πόλεως'], [T('dativo singular'), 'σαρκί', 'πνεύματι', 'πατρί', 'πόλει'], [T('acusativo singular'), 'σάρκα', 'πνεῦμα', 'πατέρα', 'πόλιν'], [T('nominativo plural'), 'σάρκες', 'πνεύματα', 'πατέρες', 'πόλεις'], [T('genitivo plural'), 'σαρκῶν', 'πνευμάτων', 'πατέρων', 'πόλεων'], [T('dativo plural'), 'σαρξί(ν)', 'πνεύμασι(ν)', 'πατράσι(ν)', 'πόλεσι(ν)'], [T('acusativo plural'), 'σάρκας', 'πνεύματα', 'πατέρας', 'πόλεις']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué forma muestra la raíz de {σάρξ}?'), options: [T('el nominativo {σάρξ}'), T('el dativo plural {σαρξίν}'), T('el genitivo {σαρκός}')], answer: 2, explanation: T('Sin {-ος} queda {σαρκ-}. En el nominativo y en el dativo plural la {κ} está fundida con la {σ}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon {πατήρ} en genitivo singular: «ὁ υἱὸς τοῦ ___».'), answer: ['πατρός', 'πατρὸς'], hint: T('La {ε} de la raíz desaparece.'), explanation: T('{πατρ-} + {-ός}: {ὁ υἱὸς τοῦ πατρός} «el hijo del padre».') },
+    { kind: 'choose', prompt: T('¿Qué artículo acompaña a {ὄνομα} en nominativo?'), options: [T('ἡ'), T('ὁ'), T('τό')], answer: 2, explanation: T('Los nombres en {-μα} con genitivo en {-ματος} son neutros.') },
+    { kind: 'match', prompt: T('Une el nominativo con el genitivo.'), pairs: [{ a: 'πνεῦμα', b: 'πνεύματος' }, { a: 'σάρξ', b: 'σαρκός' }, { a: 'πόλις', b: 'πόλεως' }, { a: 'μήτηρ', b: 'μητρός' }], answer: [0, 1, 2, 3], explanation: T('El genitivo revela la raíz que el nominativo esconde.') },
   ],
 };

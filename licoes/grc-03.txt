@@ -1,0 +1,1011 @@
+# Perfeito médio-passivo e futuro passivo | Perfect middle-passive and future passive | Perfecto medio-pasivo y futuro pasivo
+~ λέλυται, κέκριται; δοθήσεται
+@ verbo
+% MAT.7.7, MAT.5.7, JHN.3.18, 1CO.15.4
+<pt
+Faltam duas peças do quadro das vozes.
+
+## O perfeito médio-passivo
+
+Tem redobro, mas não tem {κ}, e os finais se juntam direto ao radical: {λέλυμαι}, {λέλυσαι}, {λέλυται}, {λελύμεθα}, {λέλυσθε}, {λέλυνται}. {κέκριται} é «está julgado», de {κρίνω}.
+
+Se o radical termina em consoante, ela se adapta ao final: {γράφω} tem {γέγραμμαι}, mas {γέγραπται} «está escrito».
+
+## O futuro passivo
+
+Junta o {-θη-} do aoristo passivo, o {σ} do futuro e os finais médios: {λυθήσομαι}, {λυθήσῃ}, {λυθήσεται}. Não há aumento: {ἐλύθην} «fui solto», {λυθήσομαι} «serei solto».
+
+{δίδωμι} dá {δοθήσεται} «será dado»; {σώζω} dá {σωθήσεται} «será salvo»; {ἐλεέω} «ter misericórdia» dá {ἐλεηθήσονται} «receberão misericórdia».
+
+## Médio ou passivo?
+
+No presente, no imperfeito e no perfeito, as duas vozes têm a mesma forma. {λύεται} pode ser «é solto» ou «solta para si». O contexto decide. No aoristo e no futuro elas se separam.
+>
+<en
+Two pieces of the voice system are still missing.
+
+## The perfect middle-passive
+
+It has reduplication but no {κ}, and the endings join directly to the stem: {λέλυμαι}, {λέλυσαι}, {λέλυται}, {λελύμεθα}, {λέλυσθε}, {λέλυνται}. {κέκριται} is "has been judged, stands judged", from {κρίνω}.
+
+If the stem ends in a consonant, it adapts to the ending: {γράφω} has {γέγραμμαι}, but {γέγραπται} "it is written".
+
+## The future passive
+
+It joins the {-θη-} of the aorist passive, the {σ} of the future and the middle endings: {λυθήσομαι}, {λυθήσῃ}, {λυθήσεται}. There is no augment: {ἐλύθην} "I was loosed", {λυθήσομαι} "I will be loosed".
+
+{δίδωμι} gives {δοθήσεται} "it will be given"; {σώζω} gives {σωθήσεται} "he will be saved"; {ἐλεέω} "have mercy" gives {ἐλεηθήσονται} "they will receive mercy".
+
+## Middle or passive?
+
+In the present, the imperfect and the perfect, the two voices share one form. {λύεται} can be "he is loosed" or "he looses for himself". The context decides. In the aorist and the future they separate.
+>
+<es
+Faltan dos piezas del cuadro de las voces.
+
+## El perfecto medio-pasivo
+
+Tiene reduplicación, pero no {κ}, y los finales se unen directamente a la raíz: {λέλυμαι}, {λέλυσαι}, {λέλυται}, {λελύμεθα}, {λέλυσθε}, {λέλυνται}. {κέκριται} es «está juzgado», de {κρίνω}.
+
+Si la raíz termina en consonante, esta se adapta al final: {γράφω} tiene {γέγραμμαι}, pero {γέγραπται} «está escrito».
+
+## El futuro pasivo
+
+Une el {-θη-} del aoristo pasivo, la {σ} del futuro y los finales medios: {λυθήσομαι}, {λυθήσῃ}, {λυθήσεται}. No hay aumento: {ἐλύθην} «fui soltado», {λυθήσομαι} «seré soltado».
+
+{δίδωμι} da {δοθήσεται} «será dado»; {σώζω} da {σωθήσεται} «será salvado»; {ἐλεέω} «tener misericordia» da {ἐλεηθήσονται} «recibirán misericordia».
+
+## ¿Medio o pasivo?
+
+En el presente, el imperfecto y el perfecto, las dos voces tienen la misma forma. {λύεται} puede ser «es soltado» o «suelta para sí». El contexto decide. En el aoristo y el futuro se separan.
+>
+v ἐλεέω: ter misericórdia | to have mercy | tener misericordia
+v κρούω: bater à porta | to knock | llamar a la puerta
+v ἀνοίγω: abrir | to open | abrir
+v ἤδη: já | already | ya
+v τρίτος: terceiro | third | tercero
+v δοθήσεται=δίδωμι: será dado | it will be given | será dado
+v κέκριται=κρίνω: está julgado | he stands judged | está juzgado
+v ἐγήγερται=ἐγείρω: está ressuscitado | he has been raised | ha sido resucitado
+v σωθήσεται=σώζω: será salvo | he will be saved | será salvado
+r Perfeito médio-passivo: redobro + radical + {-μαι}, {-σαι}, {-ται}. | Perfect middle-passive: reduplication + stem + {-μαι}, {-σαι}, {-ται}. | Perfecto medio-pasivo: reduplicación + raíz + {-μαι}, {-σαι}, {-ται}.
+r Futuro passivo: radical + {-θησ-} + {-ομαι}, sem aumento. | Future passive: stem + {-θησ-} + {-ομαι}, no augment. | Futuro pasivo: raíz + {-θησ-} + {-ομαι}, sin aumento.
+r Médio e passivo só têm formas separadas no aoristo e no futuro. | Middle and passive have separate forms only in the aorist and the future. | Medio y pasivo solo tienen formas separadas en el aoristo y el futuro.
+n Passiva sem agente | Passive without an agent | Pasiva sin agente :: Em Mateus 7:7, {δοθήσεται ὑμῖν} não diz quem dará. Muitos leitores entendem que é Deus, e o versículo 11 fala do Pai que dá. A gramática só mostra que a ação é recebida. | In Matthew 7:7, {δοθήσεται ὑμῖν} does not say who will give. Many readers understand God, and verse 11 speaks of the Father who gives. The grammar only shows that the action is received. | En Mateo 7:7, {δοθήσεται ὑμῖν} no dice quién dará. Muchos lectores entienden que es Dios, y el versículo 11 habla del Padre que da. La gramática solo muestra que la acción se recibe.
+x Αἰτεῖτε, καὶ δοθήσεται ὑμῖν [MAT.7.7] :: aiteite, kai dothēsetai hymin :: Pedi, e vos será dado. | Ask, and it will be given to you. | Pedid, y se os dará.
+x αὐτοὶ ἐλεηθήσονται [MAT.5.7] :: autoi eleēthēsontai :: Eles receberão misericórdia. | They will receive mercy. | Ellos recibirán misericordia.
+x ὁ μὴ πιστεύων ἤδη κέκριται [JHN.3.18] :: ho mē pisteuōn ēdē kekritai :: Quem não crê já está julgado. | The one who does not believe has already been judged. | El que no cree ya está juzgado.
+x ἐγήγερται τῇ ἡμέρᾳ τῇ τρίτῃ [1CO.15.4] :: egēgertai tē hēmera tē tritē :: Ressuscitou no terceiro dia. | He has been raised on the third day. | Resucitó al tercer día.
+t Duas formas passivas de λύω | Two passive forms of λύω | Dos formas pasivas de λύω
+h Pessoa | Person | Persona || Perfeito médio-passivo | Perfect middle-passive | Perfecto medio-pasivo || Futuro passivo | Future passive | Futuro pasivo
+- eu | I | yo || λέλυμαι || λυθήσομαι
+- tu | you (one) | tú || λέλυσαι || λυθήσῃ
+- ele, ela | he, she, it | él, ella || λέλυται || λυθήσεται
+- nós | we | nosotros || λελύμεθα || λυθησόμεθα
+- vós | you (several) | vosotros || λέλυσθε || λυθήσεσθε
+- eles, elas | they | ellos, ellas || λέλυνται || λυθήσονται
+? {σωθήσεται} quer dizer: | {σωθήσεται} means: | {σωθήσεται} quiere decir: :: será salvo | he will be saved | será salvado ;; foi salvo | he was saved | fue salvado ;; salvará | he will save | salvará :: {-θησ-} é o sinal do futuro passivo. «Foi salvo» é {ἐσώθη}, e «salvará» é {σώσει}. | {-θησ-} is the sign of the future passive. "He was saved" is {ἐσώθη}, and "he will save" is {σώσει}. | {-θησ-} es la señal del futuro pasivo. «Fue salvado» es {ἐσώθη}, y «salvará» es {σώσει}.
+_ Ponha {λύω} no perfeito médio-passivo, «ele»: ___ | Put {λύω} in the perfect middle-passive, "he": ___ | Pon {λύω} en perfecto medio-pasivo, «él»: ___ :: λέλυται :: Redobro, radical e um final com {τ}, sem {κ}. | Reduplication, stem and an ending with {τ}, no {κ}. | Reduplicación, raíz y un final con {τ}, sin {κ}. :: {λε} + {λυ} + {ται}: «está solto». | {λε} + {λυ} + {ται}: "he has been loosed". | {λε} + {λυ} + {ται}: «está suelto».
+? Qual forma pode ser média ou passiva? | Which form can be middle or passive? | ¿Qué forma puede ser media o pasiva? :: λύεται ;; λυθήσεται ;; λύσεται :: No presente as duas vozes são iguais. {λύσεται} é futuro médio e {λυθήσεται} é futuro passivo. | In the present the two voices are the same. {λύσεται} is future middle and {λυθήσεται} is future passive. | En el presente las dos voces son iguales. {λύσεται} es futuro medio y {λυθήσεται} es futuro pasivo.
+& Ligue a forma à descrição. | Match the form with its description. | Une la forma con su descripción. :: ἐλύθη = aoristo passivo | aorist passive | aoristo pasivo ;; λυθήσεται = futuro passivo | future passive | futuro pasivo ;; λέλυται = perfeito médio-passivo | perfect middle-passive | perfecto medio-pasivo ;; λέλυκεν = perfeito ativo | perfect active | perfecto activo :: O aumento marca o aoristo, {-θησ-} o futuro passivo, o redobro os dois perfeitos, e o {κ} o ativo. | The augment marks the aorist, {-θησ-} the future passive, reduplication both perfects, and {κ} the active. | El aumento marca el aoristo, {-θησ-} el futuro pasivo, la reduplicación los dos perfectos, y la {κ} el activo.
+
+# O particípio presente | The present participle | El participio presente
+~ λύων, λύουσα, λῦον
+@ verbo
+% JHN.3.16, MRK.1.16, MRK.1.3, JHN.9.25
+<pt
+O particípio é verbo e adjetivo ao mesmo tempo. Tem tempo e voz, e também gênero, número e caso.
+
+## As formas
+
+{λύων} é masculino, {λύουσα} feminino, {λῦον} neutro. O masculino e o neutro seguem a terceira declinação, com {-οντ-}: {λύοντος}, {λύοντι}, {λύοντα}. O feminino segue a primeira: {λυούσης}, {λυούσῃ}, {λύουσαν}. O médio-passivo é em {-μενος}: {λυόμενος}, {λυομένη}, {λυόμενον}. De {εἰμί}: {ὤν}, {οὖσα}, {ὄν}.
+
+## Com artigo
+
+Designa quem faz a ação: {πᾶς ὁ πιστεύων} «todo aquele que crê».
+
+## Sem artigo
+
+Em geral diz as circunstâncias: {παράγων εἶδεν} «passando, viu». O particípio concorda com quem faz a ação: em {παράγων}, com o sujeito de {εἶδεν}.
+
+## O tempo
+
+O particípio presente costuma acompanhar o verbo principal no mesmo momento, seja qual for o tempo desse verbo. O sentido pode ser «enquanto», «porque», «embora»: em {τυφλὸς ὢν ἄρτι βλέπω}, «cego que eu era, agora vejo», quem mostra o contraste é o contexto.
+>
+<en
+The participle is verb and adjective at once. It has tense and voice, and also gender, number and case.
+
+## The forms
+
+{λύων} is masculine, {λύουσα} feminine, {λῦον} neuter. Masculine and neuter follow the third declension, with {-οντ-}: {λύοντος}, {λύοντι}, {λύοντα}. The feminine follows the first: {λυούσης}, {λυούσῃ}, {λύουσαν}. The middle-passive is in {-μενος}: {λυόμενος}, {λυομένη}, {λυόμενον}. From {εἰμί}: {ὤν}, {οὖσα}, {ὄν}.
+
+## With an article
+
+It points to the one who does the action: {πᾶς ὁ πιστεύων} "everyone who believes".
+
+## Without an article
+
+It usually gives the circumstances: {παράγων εἶδεν} "passing by, he saw". The participle agrees with the one who does the action: {παράγων} agrees with the subject of {εἶδεν}.
+
+## The time
+
+The present participle usually goes along with the main verb at the same moment, whatever the tense of that verb. The sense may be "while", "because", "although": in {τυφλὸς ὢν ἄρτι βλέπω}, "blind as I was, now I see", it is the context that shows the contrast.
+>
+<es
+El participio es verbo y adjetivo a la vez. Tiene tiempo y voz, y también género, número y caso.
+
+## Las formas
+
+{λύων} es masculino, {λύουσα} femenino, {λῦον} neutro. El masculino y el neutro siguen la tercera declinación, con {-οντ-}: {λύοντος}, {λύοντι}, {λύοντα}. El femenino sigue la primera: {λυούσης}, {λυούσῃ}, {λύουσαν}. El medio-pasivo es en {-μενος}: {λυόμενος}, {λυομένη}, {λυόμενον}. De {εἰμί}: {ὤν}, {οὖσα}, {ὄν}.
+
+## Con artículo
+
+Designa a quien hace la acción: {πᾶς ὁ πιστεύων} «todo el que cree».
+
+## Sin artículo
+
+Por lo general dice las circunstancias: {παράγων εἶδεν} «pasando, vio». El participio concuerda con quien hace la acción: {παράγων}, con el sujeto de {εἶδεν}.
+
+## El tiempo
+
+El participio presente suele acompañar al verbo principal en el mismo momento, sea cual sea el tiempo de ese verbo. El sentido puede ser «mientras», «porque», «aunque»: en {τυφλὸς ὢν ἄρτι βλέπω}, «ciego como era, ahora veo», es el contexto el que muestra el contraste.
+>
+v πᾶς: todo | every, all | todo
+v παράγω: passar | to pass by | pasar
+v βοάω: clamar | to cry out | clamar
+v θάλασσα: mar | sea | mar
+v ὤν=εἰμί: sendo, estando | being | siendo, estando
+v ζῶν=ζάω: que vive, vivo | living | que vive, vivo
+v ἐρχόμενος=ἔρχομαι: que vem | coming | que viene
+v παρά: junto a (com acusativo) | beside, along (with accusative) | junto a (con acusativo)
+v εἰς: para, em (com acusativo) | into, to (with accusative) | a, hacia (con acusativo)
+r Masculino e neutro com {-οντ-}; feminino com {-ουσ-}. | Masculine and neuter with {-οντ-}; feminine with {-ουσ-}. | Masculino y neutro con {-οντ-}; femenino con {-ουσ-}.
+r Médio-passivo: {-μενος}, {-μένη}, {-μενον}, como {ἀγαθός}. | Middle-passive: {-μενος}, {-μένη}, {-μενον}, like {ἀγαθός}. | Medio-pasivo: {-μενος}, {-μένη}, {-μενον}, como {ἀγαθός}.
+r Com artigo, o particípio designa alguém; sem artigo, em geral descreve a circunstância. | With an article the participle points to someone; without it, it usually describes the circumstance. | Con artículo, el participio designa a alguien; sin artículo, por lo general describe la circunstancia.
+n Uma forma igual ao verbo | A form that looks like the verb | Una forma igual al verbo :: {λύουσιν} pode ser «eles soltam» ou o dativo plural do particípio, «aos que soltam». Em João 1:12, {τοῖς πιστεύουσιν} tem artigo: é o particípio, «aos que creem». | {λύουσιν} can be "they loose" or the dative plural of the participle, "to those who loose". In John 1:12, {τοῖς πιστεύουσιν} has an article: it is the participle, "to those who believe". | {λύουσιν} puede ser «ellos sueltan» o el dativo plural del participio, «a los que sueltan». En Juan 1:12, {τοῖς πιστεύουσιν} tiene artículo: es el participio, «a los que creen».
+x ἵνα πᾶς ὁ πιστεύων εἰς αὐτὸν … ἔχῃ ζωὴν αἰώνιον [JHN.3.16] :: hina pas ho pisteuōn eis auton … echē zōēn aiōnion :: para que todo aquele que nele crê tenha vida eterna | so that everyone who believes in him may have eternal life | para que todo el que cree en él tenga vida eterna
+x παράγων παρὰ τὴν θάλασσαν τῆς Γαλιλαίας εἶδεν Σίμωνα [MRK.1.16] :: paragōn para tēn thalassan tēs Galilaias eiden Simōna :: Passando junto ao mar da Galileia, viu Simão. | Passing along by the Sea of Galilee, he saw Simon. | Pasando junto al mar de Galilea, vio a Simón.
+x φωνὴ βοῶντος ἐν τῇ ἐρήμῳ [MRK.1.3] :: phōnē boōntos en tē erēmō :: Voz de alguém que clama no deserto. | A voice of one crying out in the desert. | Voz de uno que clama en el desierto.
+t O particípio presente ativo | The present active participle | El participio presente activo
+h Caso | Case | Caso || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro
+- nominativo singular | nominative singular | nominativo singular || λύων || λύουσα || λῦον
+- genitivo singular | genitive singular | genitivo singular || λύοντος || λυούσης || λύοντος
+- dativo singular | dative singular | dativo singular || λύοντι || λυούσῃ || λύοντι
+- acusativo singular | accusative singular | acusativo singular || λύοντα || λύουσαν || λῦον
+- nominativo plural | nominative plural | nominativo plural || λύοντες || λύουσαι || λύοντα
+- genitivo plural | genitive plural | genitivo plural || λυόντων || λυουσῶν || λυόντων
+- dativo plural | dative plural | dativo plural || λύουσι(ν) || λυούσαις || λύουσι(ν)
+- acusativo plural | accusative plural | acusativo plural || λύοντας || λυούσας || λύοντα
+? Em {φωνὴ βοῶντος}, por que o particípio está no genitivo? | In {φωνὴ βοῶντος}, why is the participle in the genitive? | En {φωνὴ βοῶντος}, ¿por qué el participio está en genitivo? :: É «de alguém que clama». | It is "of one crying out". | Es «de uno que clama». ;; Concorda com {φωνή}. | It agrees with {φωνή}. | Concuerda con {φωνή}. ;; É o objeto do verbo. | It is the object of the verb. | Es el objeto del verbo. :: {φωνή} é nominativo feminino; {βοῶντος} é genitivo masculino e diz de quem é a voz. | {φωνή} is feminine nominative; {βοῶντος} is masculine genitive and tells whose voice it is. | {φωνή} es nominativo femenino; {βοῶντος} es genitivo masculino y dice de quién es la voz.
+_ Ponha {πιστεύω} no particípio presente, masculino plural: «οἱ ___» («os que creem»). | Put {πιστεύω} in the present participle, masculine plural: "οἱ ___" ("those who believe"). | Pon {πιστεύω} en participio presente, masculino plural: «οἱ ___» («los que creen»). :: πιστεύοντες :: Compare com {λύοντες}. | Compare {λύοντες}. | Compara con {λύοντες}. :: Nominativo plural da terceira declinação: {-οντ-} + {-ες}. | Third-declension nominative plural: {-οντ-} + {-ες}. | Nominativo plural de la tercera declinación: {-οντ-} + {-ες}.
+? Em {παράγων … εἶδεν Σίμωνα}, quem passava? | In {παράγων … εἶδεν Σίμωνα}, who was passing by? | En {παράγων … εἶδεν Σίμωνα}, ¿quién pasaba? :: o sujeito de {εἶδεν} | the subject of {εἶδεν} | el sujeto de {εἶδεν} ;; Simão | Simon | Simón ;; o texto não mostra | the text does not show | el texto no lo muestra :: {παράγων} é nominativo, como o sujeito. {Σίμωνα} é acusativo. | {παράγων} is nominative, like the subject. {Σίμωνα} is accusative. | {παράγων} es nominativo, como el sujeto. {Σίμωνα} es acusativo.
+& Ligue o artigo ao particípio que concorda. | Match the article with the participle that agrees. | Une el artículo con el participio que concuerda. :: ὁ = λύων ;; ἡ = λύουσα ;; τοῦ = λύοντος ;; τούς = λύοντας :: Artigo e particípio têm o mesmo gênero, número e caso. | Article and participle have the same gender, number and case. | Artículo y participio tienen el mismo género, número y caso.
+
+# Os particípios aoristo e perfeito | The aorist and perfect participles | Los participios aoristo y perfecto
+~ λύσας, λαβών, λυθείς, λελυκώς
+@ verbo
+% MRK.14.22, MAT.2.10, JHN.20.29, EPH.2.8
+<pt
+Estes particípios contam o que aconteceu junto do verbo principal, muitas vezes antes dele.
+
+## O aoristo
+
+O ativo é {λύσας}, {λύσασα}, {λῦσαν}: «tendo soltado». Não há aumento. O aoristo segundo tem o radical próprio e finais como os de {λύων}: {λαβών}, {λαβοῦσα}, {λαβόν} «tendo tomado». O passivo é {λυθείς}, {λυθεῖσα}, {λυθέν} «tendo sido solto».
+
+## O tempo
+
+Em geral a ação vem antes do verbo principal: {ἰδόντες τὸν ἀστέρα ἐχάρησαν} «ao verem a estrela, alegraram-se». Mas pode ser a mesma ação: {ἀποκριθεὶς εἶπεν} é «respondendo, disse», e não duas falas.
+
+## Vários em fila
+
+Este trecho de Marcos 14:22 tem dois particípios e dois verbos: {λαβὼν ἄρτον εὐλογήσας ἔκλασεν καὶ ἔδωκεν}. Em português podemos dizer «tomou pão, abençoou, partiu-o e o deu».
+
+## O perfeito
+
+Mostra um estado: {λελυκώς}, {λελυκυῖα}, {λελυκός} no ativo; {λελυμένος}, {-μένη}, {-μένον} no médio-passivo. {σεσῳσμένοι} é «salvos», pessoas que foram salvas e nesse estado se encontram.
+>
+<en
+These participles tell what happened around the main verb, often before it.
+
+## The aorist
+
+The active is {λύσας}, {λύσασα}, {λῦσαν}: "having loosed". There is no augment. The second aorist has its own stem and endings like those of {λύων}: {λαβών}, {λαβοῦσα}, {λαβόν} "having taken". The passive is {λυθείς}, {λυθεῖσα}, {λυθέν} "having been loosed".
+
+## The time
+
+Usually the action comes before the main verb: {ἰδόντες τὸν ἀστέρα ἐχάρησαν} "when they saw the star, they rejoiced". But it may be the same action: {ἀποκριθεὶς εἶπεν} is "answering, he said", not two speeches.
+
+## Several in a row
+
+This part of Mark 14:22 has two participles and two verbs: {λαβὼν ἄρτον εὐλογήσας ἔκλασεν καὶ ἔδωκεν}. In English we can say "he took bread, blessed, broke it and gave it".
+
+## The perfect
+
+It shows a state: {λελυκώς}, {λελυκυῖα}, {λελυκός} in the active; {λελυμένος}, {-μένη}, {-μένον} in the middle-passive. {σεσῳσμένοι} is "saved", people who were saved and are in that state.
+>
+<es
+Estos participios cuentan lo que pasó junto al verbo principal, muchas veces antes de él.
+
+## El aoristo
+
+El activo es {λύσας}, {λύσασα}, {λῦσαν}: «habiendo soltado». No hay aumento. El aoristo segundo tiene su propia raíz y finales como los de {λύων}: {λαβών}, {λαβοῦσα}, {λαβόν} «habiendo tomado». El pasivo es {λυθείς}, {λυθεῖσα}, {λυθέν} «habiendo sido soltado».
+
+## El tiempo
+
+Por lo general la acción va antes del verbo principal: {ἰδόντες τὸν ἀστέρα ἐχάρησαν} «al ver la estrella, se alegraron». Pero puede ser la misma acción: {ἀποκριθεὶς εἶπεν} es «respondiendo, dijo», y no dos discursos.
+
+## Varios en fila
+
+Esta parte de Marcos 14:22 tiene dos participios y dos verbos: {λαβὼν ἄρτον εὐλογήσας ἔκλασεν καὶ ἔδωκεν}. En español podemos decir «tomó pan, bendijo, lo partió y lo dio».
+
+## El perfecto
+
+Muestra un estado: {λελυκώς}, {λελυκυῖα}, {λελυκός} en el activo; {λελυμένος}, {-μένη}, {-μένον} en el medio-pasivo. {σεσῳσμένοι} es «salvados», personas que fueron salvadas y están en ese estado.
+>
+v εὐλογέω: bendizer | to bless | bendecir
+v εὐχαριστέω: dar graças | to give thanks | dar gracias
+v κλάω: partir (o pão) | to break (bread) | partir (el pan)
+v ἀστήρ: estrela | star | estrella
+v χαίρω: alegrar-se | to rejoice | alegrarse
+v μακάριος: feliz, bem-aventurado | blessed, happy | feliz, bienaventurado
+v λαβών=λαμβάνω: tendo tomado | having taken | habiendo tomado
+v ἰδών=ὁράω: tendo visto | having seen | habiendo visto
+v εἰπών=λέγω: tendo dito | having said | habiendo dicho
+r Particípio aoristo: sem aumento, muitas vezes para uma ação anterior. | Aorist participle: no augment, often for an earlier action. | Participio aoristo: sin aumento, muchas veces para una acción anterior.
+r Aoristo segundo: {-ών}, {-οῦσα}, {-όν}, com acento no final. | Second aorist: {-ών}, {-οῦσα}, {-όν}, with the accent on the ending. | Aoristo segundo: {-ών}, {-οῦσα}, {-όν}, con el acento en el final.
+r Perfeito: redobro e sentido de estado. | Perfect: reduplication and the sense of a state. | Perfecto: reduplicación y sentido de estado.
+n Dois verbos na Ceia | Two verbs at the Supper | Dos verbos en la Cena :: Sobre o pão, Marcos 14:22 diz {εὐλογήσας} «tendo bendito», e Lucas 22:19 diz {εὐχαριστήσας} «tendo dado graças». Marcos usa {εὐχαριστήσας} no versículo seguinte, sobre o cálice. | Over the bread, Mark 14:22 says {εὐλογήσας} "having blessed", and Luke 22:19 says {εὐχαριστήσας} "having given thanks". Mark uses {εὐχαριστήσας} in the next verse, over the cup. | Sobre el pan, Marcos 14:22 dice {εὐλογήσας} «habiendo bendecido», y Lucas 22:19 dice {εὐχαριστήσας} «habiendo dado gracias». Marcos usa {εὐχαριστήσας} en el versículo siguiente, sobre la copa.
+x λαβὼν ἄρτον εὐλογήσας ἔκλασεν καὶ ἔδωκεν αὐτοῖς [MRK.14.22] :: labōn arton eulogēsas eklasen kai edōken autois :: Tomou pão, abençoou, partiu e lhes deu. | He took bread, blessed, broke it and gave it to them. | Tomó pan, bendijo, lo partió y se lo dio.
+x ἰδόντες δὲ τὸν ἀστέρα ἐχάρησαν χαρὰν μεγάλην σφόδρα [MAT.2.10] :: idontes de ton astera echarēsan charan megalēn sphodra :: Ao verem a estrela, alegraram-se com imensa alegria. | When they saw the star, they rejoiced with very great joy. | Al ver la estrella, se alegraron con inmensa alegría.
+x μακάριοι οἱ μὴ ἰδόντες καὶ πιστεύσαντες [JHN.20.29] :: makarioi hoi mē idontes kai pisteusantes :: Felizes os que não viram e creram. | Blessed are those who have not seen and have believed. | Felices los que no vieron y creyeron.
+x τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως [EPH.2.8] :: tē gar chariti este sesōsmenoi dia pisteōs :: Pois pela graça estais salvos, por meio da fé. | For by grace you have been saved, through faith. | Pues por la gracia estáis salvados, por medio de la fe.
+t Particípios no nominativo | Participles in the nominative | Participios en nominativo
+h Tempo e voz | Tense and voice | Tiempo y voz || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro || Genitivo masculino | Masculine genitive | Genitivo masculino
+- aoristo ativo | aorist active | aoristo activo || λύσας || λύσασα || λῦσαν || λύσαντος
+- aoristo segundo ativo | second aorist active | aoristo segundo activo || λαβών || λαβοῦσα || λαβόν || λαβόντος
+- aoristo passivo | aorist passive | aoristo pasivo || λυθείς || λυθεῖσα || λυθέν || λυθέντος
+- perfeito ativo | perfect active | perfecto activo || λελυκώς || λελυκυῖα || λελυκός || λελυκότος
+- perfeito médio-passivo | perfect middle-passive | perfecto medio-pasivo || λελυμένος || λελυμένη || λελυμένον || λελυμένου
+? Qual particípio é aoristo passivo? | Which participle is aorist passive? | ¿Qué participio es aoristo pasivo? :: λυθείς ;; λύσας ;; λελυμένος :: O {θ} vem do sinal passivo {-θη-}. {λύσας} é ativo e {λελυμένος}, com redobro, é perfeito. | The {θ} comes from the passive sign {-θη-}. {λύσας} is active and {λελυμένος}, with reduplication, is perfect. | La {θ} viene de la señal pasiva {-θη-}. {λύσας} es activo y {λελυμένος}, con reduplicación, es perfecto.
+_ Ponha {λαμβάνω} no particípio aoristo, nominativo masculino singular: ___ | Put {λαμβάνω} in the aorist participle, masculine nominative singular: ___ | Pon {λαμβάνω} en participio aoristo, nominativo masculino singular: ___ :: λαβών :: Parte de {ἔλαβον}, sem o aumento. | Start from {ἔλαβον}, without the augment. | Parte de {ἔλαβον}, sin el aumento. :: Radical {λαβ-} + {-ών}, com acento no final: «tendo tomado». | Stem {λαβ-} + {-ών}, with the accent on the ending: "having taken". | Raíz {λαβ-} + {-ών}, con el acento en el final: «habiendo tomado».
+? Em Efésios 2:8, {ἐστε σεσῳσμένοι} apresenta: | In Ephesians 2:8, {ἐστε σεσῳσμένοι} presents: | En Efesios 2:8, {ἐστε σεσῳσμένοι} presenta: :: um estado que resulta de uma ação | a state resulting from an action | un estado que resulta de una acción ;; uma ordem | a command | una orden ;; uma ação futura | a future action | una acción futura :: É {εἰμί} no presente com particípio perfeito passivo: «estais salvos». | It is {εἰμί} in the present with a perfect passive participle: "you have been saved and are so". | Es {εἰμί} en presente con participio perfecto pasivo: «estáis salvados».
+& Ligue o particípio ao verbo do dicionário. | Match the participle with the dictionary verb. | Une el participio con el verbo del diccionario. :: ἰδών = ὁράω ;; ἐλθών = ἔρχομαι ;; εἰπών = λέγω ;; ἀποκριθείς = ἀποκρίνομαι :: O particípio usa o radical do aoristo: {εἶδον}, {ἦλθον}, {εἶπον}, {ἀπεκρίθην}. | The participle uses the aorist stem: {εἶδον}, {ἦλθον}, {εἶπον}, {ἀπεκρίθην}. | El participio usa la raíz del aoristo: {εἶδον}, {ἦλθον}, {εἶπον}, {ἀπεκρίθην}.
+
+# O genitivo absoluto e o infinitivo com artigo | The genitive absolute and the infinitive with article | El genitivo absoluto y el infinitivo con artículo
+~ αὐτοῦ λαλοῦντος; ἐν τῷ σπείρειν
+@ sint
+% MRK.5.35, MRK.1.32, MRK.4.4-6, MRK.1.14, JHN.17.5
+<pt
+O grego tem dois modos compactos de dizer «quando», «enquanto», «porque».
+
+## O genitivo absoluto
+
+São duas palavras no genitivo, um nome ou pronome e um particípio, com sujeito próprio em geral diferente do da frase: {αὐτοῦ λαλοῦντος ἔρχονται} «enquanto ele falava, chegam alguns». Quem fala é um; quem chega são outros.
+
+Com particípio presente o sentido costuma ser «enquanto». Com aoristo, «depois que, quando»: {ὀψίας γενομένης} «quando a tarde chegou».
+
+## O infinitivo com artigo
+
+Com o artigo neutro, o infinitivo vira nome e aceita preposição.
+
+{ἐν τῷ σπείρειν} «ao semear, enquanto semeava». {διὰ τὸ μὴ ἔχειν ῥίζαν} «por não ter raiz». {μετὰ τὸ παραδοθῆναι} «depois de ser entregue». {πρὸ τοῦ εἶναι} «antes de existir». {εἰς τό} com infinitivo diz em geral a finalidade, «para».
+
+## Quem age
+
+O sujeito desse infinitivo vai no acusativo: {μετὰ τὸ παραδοθῆναι τὸν Ἰωάννην} «depois que João foi entregue».
+>
+<en
+Greek has two compact ways of saying "when", "while", "because".
+
+## The genitive absolute
+
+It is two words in the genitive, a noun or pronoun and a participle, with a subject of its own, usually different from that of the sentence: {αὐτοῦ λαλοῦντος ἔρχονται} "while he was speaking, some people come". One is speaking; others arrive.
+
+With a present participle the sense is usually "while". With an aorist, "after, when": {ὀψίας γενομένης} "when evening came".
+
+## The infinitive with an article
+
+With the neuter article, the infinitive becomes a noun and accepts a preposition.
+
+{ἐν τῷ σπείρειν} "in sowing, while he sowed". {διὰ τὸ μὴ ἔχειν ῥίζαν} "because it had no root". {μετὰ τὸ παραδοθῆναι} "after being handed over". {πρὸ τοῦ εἶναι} "before being". {εἰς τό} with an infinitive usually tells the purpose, "in order to".
+
+## Who acts
+
+The subject of this infinitive is in the accusative: {μετὰ τὸ παραδοθῆναι τὸν Ἰωάννην} "after John was handed over".
+>
+<es
+El griego tiene dos modos compactos de decir «cuando», «mientras», «porque».
+
+## El genitivo absoluto
+
+Son dos palabras en genitivo, un nombre o pronombre y un participio, con sujeto propio, por lo general distinto del de la frase: {αὐτοῦ λαλοῦντος ἔρχονται} «mientras él hablaba, llegan algunos». Uno habla; otros llegan.
+
+Con participio presente el sentido suele ser «mientras». Con aoristo, «después que, cuando»: {ὀψίας γενομένης} «cuando llegó la tarde».
+
+## El infinitivo con artículo
+
+Con el artículo neutro, el infinitivo se vuelve nombre y acepta preposición.
+
+{ἐν τῷ σπείρειν} «al sembrar, mientras sembraba». {διὰ τὸ μὴ ἔχειν ῥίζαν} «por no tener raíz». {μετὰ τὸ παραδοθῆναι} «después de ser entregado». {πρὸ τοῦ εἶναι} «antes de existir». {εἰς τό} con infinitivo dice por lo general la finalidad, «para».
+
+## Quién actúa
+
+El sujeto de este infinitivo va en acusativo: {μετὰ τὸ παραδοθῆναι τὸν Ἰωάννην} «después de que Juan fue entregado».
+>
+v ἔτι: ainda | still, yet | todavía
+v ὀψία: tarde, anoitecer | evening | tarde, anochecer
+v σπείρω: semear | to sow | sembrar
+v ῥίζα: raiz | root | raíz
+v ἥλιος: sol | sun | sol
+v διά: por causa de (com acusativo) | because of (with accusative) | a causa de (con acusativo)
+v μετά: depois de (com acusativo) | after (with accusative) | después de (con acusativo)
+v πρό: antes de (com genitivo) | before (with genitive) | antes de (con genitivo)
+v ξηραίνω: secar | to dry up | secar
+r Genitivo absoluto: nome ou pronome + particípio, os dois no genitivo. | Genitive absolute: noun or pronoun + participle, both in the genitive. | Genitivo absoluto: nombre o pronombre + participio, los dos en genitivo.
+r {ἐν τῷ}: enquanto. {διὰ τό}: porque. {μετὰ τό}: depois. {πρὸ τοῦ}: antes. | {ἐν τῷ}: while. {διὰ τό}: because. {μετὰ τό}: after. {πρὸ τοῦ}: before. | {ἐν τῷ}: mientras. {διὰ τό}: porque. {μετὰ τό}: después. {πρὸ τοῦ}: antes.
+r O sujeito do infinitivo vai no acusativo. | The subject of the infinitive is in the accusative. | El sujeto del infinitivo va en acusativo.
+n Nem sempre tão absoluto | Not always so absolute | No siempre tan absoluto :: A regra clássica pede um sujeito que não apareça no resto da frase. No Novo Testamento isso às vezes não se cumpre: a mesma pessoa do genitivo volta depois em outro caso. Traduza do mesmo jeito. | The classical rule asks for a subject that does not appear in the rest of the sentence. In the New Testament this is sometimes not kept: the person in the genitive comes back later in another case. Translate it the same way. | La regla clásica pide un sujeto que no aparezca en el resto de la frase. En el Nuevo Testamento esto a veces no se cumple: la misma persona del genitivo vuelve después en otro caso. Traduce del mismo modo.
+x ἔτι αὐτοῦ λαλοῦντος ἔρχονται ἀπὸ τοῦ ἀρχισυναγώγου [MRK.5.35] :: eti autou lalountos erchontai apo tou archisynagōgou :: Enquanto ele ainda falava, chegam alguns da casa do chefe da sinagoga. | While he was still speaking, some people come from the synagogue leader's house. | Mientras él todavía hablaba, llegan algunos de casa del jefe de la sinagoga.
+x Ὀψίας δὲ γενομένης, ὅτε ἔδυ ὁ ἥλιος [MRK.1.32] :: opsias de genomenēs, hote edy ho hēlios :: Quando a tarde chegou, depois que o sol se pôs | When evening came, once the sun had set | Cuando llegó la tarde, cuando se puso el sol
+x διὰ τὸ μὴ ἔχειν ῥίζαν ἐξηράνθη [MRK.4.6] :: dia to mē echein rhizan exēranthē :: Por não ter raiz, secou. | Because it had no root, it withered. | Por no tener raíz, se secó.
+x πρὸ τοῦ τὸν κόσμον εἶναι [JHN.17.5] :: pro tou ton kosmon einai :: antes que o mundo existisse | before the world existed | antes de que el mundo existiera
+t Preposição + artigo + infinitivo | Preposition + article + infinitive | Preposición + artículo + infinitivo
+h Expressão | Phrase | Expresión || Sentido | Meaning | Sentido || Exemplo | Example | Ejemplo
+- ἐν τῷ || enquanto, ao | while, in | mientras, al || ἐν τῷ σπείρειν
+- διὰ τό || porque, por | because | porque, por || διὰ τὸ μὴ ἔχειν
+- μετὰ τό || depois de | after | después de || μετὰ τὸ παραδοθῆναι
+- πρὸ τοῦ || antes de | before | antes de || πρὸ τοῦ εἶναι
+- εἰς τό || para | in order to | para || εἰς τὸ σῶσαι
+? Em {ἔτι αὐτοῦ λαλοῦντος ἔρχονται}, quem fala? | In {ἔτι αὐτοῦ λαλοῦντος ἔρχονται}, who is speaking? | En {ἔτι αὐτοῦ λαλοῦντος ἔρχονται}, ¿quién habla? :: a pessoa indicada por {αὐτοῦ} | the person shown by {αὐτοῦ} | la persona indicada por {αὐτοῦ} ;; os que chegam | those who arrive | los que llegan ;; todos ao mesmo tempo | everyone at once | todos a la vez :: O pronome e o particípio estão no genitivo singular e formam um par. Os que chegam são o sujeito de {ἔρχονται}. | The pronoun and the participle are genitive singular and form a pair. Those who arrive are the subject of {ἔρχονται}. | El pronombre y el participio están en genitivo singular y forman un par. Los que llegan son el sujeto de {ἔρχονται}.
+_ Complete com o artigo: «διὰ ___ μὴ ἔχειν ῥίζαν» («por não ter raiz»). | Fill in the article: "διὰ ___ μὴ ἔχειν ῥίζαν" ("because it had no root"). | Completa con el artículo: «διὰ ___ μὴ ἔχειν ῥίζαν» («por no tener raíz»). :: τό ;; τὸ :: O infinitivo conta como nome neutro singular; o caso aqui é acusativo. | The infinitive counts as a neuter singular noun; the case here is accusative. | El infinitivo cuenta como nombre neutro singular; el caso aquí es acusativo. :: {διά} no sentido de «por causa de» pede acusativo, e o artigo neutro é {τό}. | {διά} meaning "because of" takes the accusative, and the neuter article is {τό}. | {διά} en el sentido de «a causa de» pide acusativo, y el artículo neutro es {τό}.
+? {μετὰ τὸ παραδοθῆναι τὸν Ἰωάννην} quer dizer: | {μετὰ τὸ παραδοθῆναι τὸν Ἰωάννην} means: | {μετὰ τὸ παραδοθῆναι τὸν Ἰωάννην} quiere decir: :: depois que João foi entregue | after John was handed over | después de que Juan fue entregado ;; antes que João fosse entregue | before John was handed over | antes de que Juan fuera entregado ;; porque João foi entregue | because John was handed over | porque Juan fue entregado :: {μετά} com acusativo é «depois de», e {τὸν Ἰωάννην} é o sujeito do infinitivo passivo. | {μετά} with the accusative is "after", and {τὸν Ἰωάννην} is the subject of the passive infinitive. | {μετά} con acusativo es «después de», y {τὸν Ἰωάννην} es el sujeto del infinitivo pasivo.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: ἐν τῷ λέγειν = ao dizer | while saying | al decir ;; διὰ τὸ λέγειν = por dizer | because of saying | por decir ;; μετὰ τὸ λέγειν = depois de dizer | after saying | después de decir ;; πρὸ τοῦ λέγειν = antes de dizer | before saying | antes de decir :: O infinitivo é o mesmo; a preposição e o caso do artigo mudam o sentido. | The infinitive is the same; the preposition and the case of the article change the meaning. | El infinitivo es el mismo; la preposición y el caso del artículo cambian el sentido.
+
+# As frases com «se» | Sentences with "if" | Las frases con «si»
+~ εἰ, ἐάν, ἄν
+@ sint
+% MAT.4.3, JHN.8.31, JHN.11.21, JHN.5.46
+<pt
+O grego tem duas palavras para «se» e três modelos principais.
+
+## {εἰ} com indicativo
+
+{εἰ υἱὸς εἶ τοῦ θεοῦ} «se és Filho de Deus». Quem fala toma a condição como ponto de partida do argumento. Isso não quer dizer que ela seja verdadeira, nem que se deva traduzir por «já que».
+
+## {ἐάν} com subjuntivo
+
+{ἐάν} «se» aponta para algo aberto, que pode acontecer: {ἐὰν ὑμεῖς μείνητε} «se vós permanecerdes». O outro verbo pode estar no presente, no futuro ou no imperativo.
+
+## {εἰ} com passado, e {ἄν}
+
+É a condição contrária ao fato. {εἰ} vem com um passado do indicativo, e a outra parte tem em geral {ἄν}, que não se traduz sozinho: {εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν} «se estivesses aqui, não teria morrido». O imperfeito fala muitas vezes do presente, e o aoristo, do passado.
+
+## A não ser
+
+{εἰ μή} é «a não ser, exceto», e {ἐὰν μή}, «se não, a menos que».
+>
+<en
+Greek has two words for "if" and three main patterns.
+
+## {εἰ} with the indicative
+
+{εἰ υἱὸς εἶ τοῦ θεοῦ} "if you are God's Son". The speaker takes the condition as the starting point of the argument. That does not mean it is true, nor that it should be translated "since".
+
+## {ἐάν} with the subjunctive
+
+{ἐάν} "if" points to something open that may happen: {ἐὰν ὑμεῖς μείνητε} "if you remain". The other verb can be present, future or imperative.
+
+## {εἰ} with a past tense, and {ἄν}
+
+This is the condition contrary to fact. {εἰ} comes with a past indicative, and the other part usually has {ἄν}, which is not translated on its own: {εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν} "if you had been here, he would not have died". The imperfect often speaks of the present, and the aorist of the past.
+
+## Unless
+
+{εἰ μή} is "except", and {ἐὰν μή}, "unless".
+>
+<es
+El griego tiene dos palabras para «si» y tres modelos principales.
+
+## {εἰ} con indicativo
+
+{εἰ υἱὸς εἶ τοῦ θεοῦ} «si eres Hijo de Dios». Quien habla toma la condición como punto de partida del argumento. Eso no quiere decir que sea verdadera, ni que se deba traducir por «ya que».
+
+## {ἐάν} con subjuntivo
+
+{ἐάν} «si» apunta a algo abierto, que puede pasar: {ἐὰν ὑμεῖς μείνητε} «si vosotros permanecéis». El otro verbo puede estar en presente, en futuro o en imperativo.
+
+## {εἰ} con pasado, y {ἄν}
+
+Es la condición contraria al hecho. {εἰ} va con un pasado de indicativo, y la otra parte tiene por lo general {ἄν}, que no se traduce por sí solo: {εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν} «si hubieras estado aquí, no habría muerto». El imperfecto habla muchas veces del presente, y el aoristo, del pasado.
+
+## A no ser
+
+{εἰ μή} es «a no ser, excepto», y {ἐὰν μή}, «si no, a menos que».
+>
+v εἰ: se | if | si
+v ἄν: partícula de condição | particle of condition | partícula de condición
+v ἀληθῶς: verdadeiramente | truly | verdaderamente
+v ἀδελφός: irmão | brother | hermano
+v λίθος: pedra | stone | piedra
+v Μωϋσῆς: Moisés | Moses | Moisés
+v ἐμός: meu | my | mío
+v μείνητε=μένω: permaneçais | you may remain | permanezcáis
+v ἀπέθανεν=ἀποθνῄσκω: morreu | he died | murió
+r {εἰ} + indicativo: condição tomada como base do argumento. | {εἰ} + indicative: condition taken as the basis of the argument. | {εἰ} + indicativo: condición tomada como base del argumento.
+r {ἐάν} + subjuntivo: condição aberta. | {ἐάν} + subjunctive: open condition. | {ἐάν} + subjuntivo: condición abierta.
+r {εἰ} + passado, com {ἄν} na outra parte: contrário ao fato. | {εἰ} + past, with {ἄν} in the other part: contrary to fact. | {εἰ} + pasado, con {ἄν} en la otra parte: contrario al hecho.
+n A palavra {ἐάν} | The word {ἐάν} | La palabra {ἐάν} :: {ἐάν} nasceu da união de {εἰ} com {ἄν}. Às vezes {ἄν} ou {ἐάν} aparece junto de «quem»: {ὃς ἄν} com subjuntivo é «quem quer que». | {ἐάν} came from joining {εἰ} and {ἄν}. Sometimes {ἄν} or {ἐάν} stands beside "who": {ὃς ἄν} with the subjunctive is "whoever". | {ἐάν} nació de la unión de {εἰ} con {ἄν}. A veces {ἄν} o {ἐάν} aparece junto a «quien»: {ὃς ἄν} con subjuntivo es «quienquiera que».
+x εἰ υἱὸς εἶ τοῦ θεοῦ, εἰπὲ ἵνα οἱ λίθοι οὗτοι ἄρτοι γένωνται [MAT.4.3] :: ei hyios ei tou theou, eipe hina hoi lithoi houtoi artoi genōntai :: Se és Filho de Deus, dize que estas pedras se tornem pães. | If you are God's Son, tell these stones to become loaves of bread. | Si eres Hijo de Dios, di que estas piedras se vuelvan panes.
+x ἐὰν ὑμεῖς μείνητε ἐν τῷ λόγῳ τῷ ἐμῷ, ἀληθῶς μαθηταί μού ἐστε [JHN.8.31] :: ean hymeis meinēte en tō logō tō emō, alēthōs mathētai mou este :: Se permanecerdes na minha palavra, sois verdadeiramente meus discípulos. | If you remain in my word, you are truly my disciples. | Si permanecéis en mi palabra, sois verdaderamente mis discípulos.
+x κύριε, εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν ὁ ἀδελφός μου [JHN.11.21] :: kyrie, ei ēs hōde, ouk an apethanen ho adelphos mou :: Senhor, se estivesses aqui, meu irmão não teria morrido. | Lord, if you had been here, my brother would not have died. | Señor, si hubieras estado aquí, mi hermano no habría muerto.
+x εἰ γὰρ ἐπιστεύετε Μωϋσεῖ, ἐπιστεύετε ἂν ἐμοί [JHN.5.46] :: ei gar episteuete Mōysei, episteuete an emoi :: Pois, se crêsseis em Moisés, creríeis em mim. | For if you believed Moses, you would believe me. | Pues si creyerais a Moisés, me creeríais a mí.
+t Três modelos | Three patterns | Tres modelos
+h Com «se» | With "if" | Con «si» || Outra parte | Other part | Otra parte || Sentido | Meaning | Sentido
+- εἰ + indicativo | εἰ + indicative | εἰ + indicativo || vários tempos e modos | various tenses and moods | varios tiempos y modos || base do argumento | basis of the argument | base del argumento
+- ἐάν + subjuntivo | ἐάν + subjunctive | ἐάν + subjuntivo || presente, futuro, imperativo | present, future, imperative | presente, futuro, imperativo || condição aberta | open condition | condición abierta
+- εἰ + passado do indicativo | εἰ + past indicative | εἰ + pasado de indicativo || passado do indicativo, em geral com ἄν | past indicative, usually with ἄν | pasado de indicativo, por lo general con ἄν || contrário ao fato | contrary to fact | contrario al hecho
+? Marta diz {εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν}. O que a frase supõe? | Martha says {εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν}. What does the sentence assume? | Marta dice {εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν}. ¿Qué supone la frase? :: Que Jesus não estava lá. | That Jesus was not there. | Que Jesús no estaba allí. ;; Que Jesus estava lá. | That Jesus was there. | Que Jesús estaba allí. ;; Que o irmão não morreu. | That the brother did not die. | Que el hermano no murió. :: {εἰ} com passado e {ἄν} na outra parte falam do que não aconteceu. | {εἰ} with a past tense and {ἄν} in the other part speak of what did not happen. | {εἰ} con pasado y {ἄν} en la otra parte hablan de lo que no ocurrió.
+_ Complete com a palavra para «se» que pede subjuntivo: «___ μείνητε». | Fill in the word for "if" that takes the subjunctive: "___ μείνητε". | Completa con la palabra para «si» que pide subjuntivo: «___ μείνητε». :: ἐάν ;; ἐὰν :: Tem três letras. | It has three letters. | Tiene tres letras. :: {μείνητε} é subjuntivo, com {η}; a condição aberta começa por {ἐάν}. | {μείνητε} is subjunctive, with {η}; an open condition begins with {ἐάν}. | {μείνητε} es subjuntivo, con {η}; la condición abierta empieza por {ἐάν}.
+? O que diz {εἰ υἱὸς εἶ τοῦ θεοῦ} sobre a verdade da condição? | What does {εἰ υἱὸς εἶ τοῦ θεοῦ} say about the truth of the condition? | ¿Qué dice {εἰ υἱὸς εἶ τοῦ θεοῦ} sobre la verdad de la condición? :: Toma-a como base, sem provar nada. | It takes it as a basis, proving nothing. | La toma como base, sin probar nada. ;; Afirma que é falsa. | It states that it is false. | Afirma que es falsa. ;; Diz que é futura. | It says that it is future. | Dice que es futura. :: {εἰ} com indicativo presente põe a condição como ponto de partida; o contexto diz o resto. | {εἰ} with the present indicative sets the condition as a starting point; the context tells the rest. | {εἰ} con indicativo presente pone la condición como punto de partida; el contexto dice lo demás.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: ἐὰν πιστεύσῃς = se creres | if you come to believe | si llegas a creer ;; εἰ πιστεύεις = se crês | if you believe | si crees ;; ὃς ἂν πιστεύσῃ = quem quer que creia | whoever believes | quienquiera que crea ;; εἰ μή = exceto | except | excepto :: {ἐάν} e {ἄν} acompanham o subjuntivo; {εἰ} acompanha aqui o indicativo. | {ἐάν} and {ἄν} go with the subjunctive; {εἰ} goes here with the indicative. | {ἐάν} y {ἄν} acompañan al subjuntivo; {εἰ} acompaña aquí al indicativo.
+
+# Contar o que se disse, e perguntar | Reporting speech, and asking | Contar lo dicho, y preguntar
+~ λέγει ὅτι…; τίς; ποῦ; πῶς;
+@ sint
+% JHN.4.19, MRK.8.29, MRK.4.38, 1CO.12.29, JHN.4.1
+<pt
+Há dois modos de contar o que alguém disse ou pensou.
+
+## Com {ὅτι}
+
+{θεωρῶ ὅτι προφήτης εἶ σύ} «vejo que és profeta». O grego conserva o tempo da fala original. João 4:1 diz que os fariseus {ἤκουσαν… ὅτι Ἰησοῦς… βαπτίζει}: o verbo é presente, mas dizemos «ouviram que Jesus batizava».
+
+{ὅτι} também pode abrir uma citação direta. Nesse caso equivale a dois-pontos e aspas, e não se traduz.
+
+## Com infinitivo
+
+{τίνα με λέγετε εἶναι;} «quem dizeis que eu sou?». O sujeito do infinitivo é {με}, acusativo, e {τίνα} acompanha o caso.
+
+## Palavras de pergunta
+
+{τίς} «quem?», {τί} «o quê? por quê?», {ποῦ} «onde?», {πῶς} «como?», {πότε} «quando?», {πόθεν} «de onde?».
+
+## Que resposta se espera?
+
+Com {οὐ}, a pergunta espera «sim»: {οὐ μέλει σοι;} «não te importas?». Com {μή}, espera «não»: {μὴ πάντες ἀπόστολοι;} «serão todos apóstolos?».
+>
+<en
+There are two ways of reporting what someone said or thought.
+
+## With {ὅτι}
+
+{θεωρῶ ὅτι προφήτης εἶ σύ} "I see that you are a prophet". Greek keeps the tense of the original words. John 4:1 says that the Pharisees {ἤκουσαν… ὅτι Ἰησοῦς… βαπτίζει}: the verb is present, but we say "heard that Jesus was baptizing".
+
+{ὅτι} can also open a direct quotation. Then it works like quotation marks and is not translated.
+
+## With an infinitive
+
+{τίνα με λέγετε εἶναι;} "who do you say that I am?". The subject of the infinitive is {με}, accusative, and {τίνα} matches its case.
+
+## Question words
+
+{τίς} "who?", {τί} "what? why?", {ποῦ} "where?", {πῶς} "how?", {πότε} "when?", {πόθεν} "from where?".
+
+## Which answer is expected?
+
+With {οὐ}, the question expects "yes": {οὐ μέλει σοι;} "don't you care?". With {μή}, it expects "no": {μὴ πάντες ἀπόστολοι;} "are all apostles?", that is, "not all are, are they?".
+>
+<es
+Hay dos modos de contar lo que alguien dijo o pensó.
+
+## Con {ὅτι}
+
+{θεωρῶ ὅτι προφήτης εἶ σύ} «veo que eres profeta». El griego conserva el tiempo de las palabras originales. Juan 4:1 dice que los fariseos {ἤκουσαν… ὅτι Ἰησοῦς… βαπτίζει}: el verbo es presente, pero decimos «oyeron que Jesús bautizaba».
+
+{ὅτι} también puede abrir una cita directa. En ese caso equivale a dos puntos y comillas, y no se traduce.
+
+## Con infinitivo
+
+{τίνα με λέγετε εἶναι;} «¿quién decís que soy yo?». El sujeto del infinitivo es {με}, acusativo, y {τίνα} sigue su caso.
+
+## Palabras de pregunta
+
+{τίς} «¿quién?», {τί} «¿qué? ¿por qué?», {ποῦ} «¿dónde?», {πῶς} «¿cómo?», {πότε} «¿cuándo?», {πόθεν} «¿de dónde?».
+
+## ¿Qué respuesta se espera?
+
+Con {οὐ}, la pregunta espera «sí»: {οὐ μέλει σοι;} «¿no te importa?». Con {μή}, espera «no»: {μὴ πάντες ἀπόστολοι;} «¿acaso son todos apóstoles?».
+>
+v τίς: quem? qual? | who? which? | ¿quién? ¿cuál?
+v ποῦ: onde? | where? | ¿dónde?
+v πῶς: como? | how? | ¿cómo?
+v πότε: quando? | when? | ¿cuándo?
+v πόθεν: de onde? | from where? | ¿de dónde?
+v θεωρέω: ver, perceber | to see, to perceive | ver, percibir
+v μέλει: importa | it matters | importa
+v ἀπόστολος: apóstolo, enviado | apostle, messenger | apóstol, enviado
+v διδάσκαλος: mestre | teacher | maestro
+v ἀπόλλυμι: destruir; perecer | to destroy; to perish | destruir; perecer
+r Depois de {ὅτι}, o grego guarda o tempo da fala original. | After {ὅτι}, Greek keeps the tense of the original words. | Tras {ὅτι}, el griego guarda el tiempo de las palabras originales.
+r Pergunta com {οὐ}: espera «sim». Com {μή}: espera «não». | Question with {οὐ}: expects "yes". With {μή}: expects "no". | Pregunta con {οὐ}: espera «sí». Con {μή}: espera «no».
+r {τίς} com acento agudo pergunta; {τις} sem acento é «alguém, algum». | {τίς} with an acute asks; {τις} without an accent is "someone, some". | {τίς} con acento agudo pregunta; {τις} sin acento es «alguien, algún».
+n {Μήτι}, a pergunta hesitante | {Μήτι}, the hesitant question | {Μήτι}, la pregunta vacilante :: {μήτι} espera em geral «não», mas pode mostrar dúvida. A samaritana diz em João 4:29: {μήτι οὗτός ἐστιν ὁ Χριστός;} «será este o Cristo?». O tom é de quem começa a considerar a ideia. | {μήτι} usually expects "no" but can show doubt. The Samaritan woman says in John 4:29: {μήτι οὗτός ἐστιν ὁ Χριστός;} "could this be the Christ?". The tone is that of someone beginning to consider the idea. | {μήτι} espera por lo general «no», pero puede mostrar duda. La samaritana dice en Juan 4:29: {μήτι οὗτός ἐστιν ὁ Χριστός;} «¿será este el Cristo?». El tono es de quien empieza a considerar la idea.
+x κύριε, θεωρῶ ὅτι προφήτης εἶ σύ [JHN.4.19] :: kyrie, theōrō hoti prophētēs ei sy :: Senhor, vejo que és profeta. | Sir, I see that you are a prophet. | Señor, veo que eres profeta.
+x ὑμεῖς δὲ τίνα με λέγετε εἶναι; [MRK.8.29] :: hymeis de tina me legete einai? :: E vós, quem dizeis que eu sou? | But you, who do you say that I am? | Y vosotros, ¿quién decís que soy yo?
+x διδάσκαλε, οὐ μέλει σοι ὅτι ἀπολλύμεθα; [MRK.4.38] :: didaskale, ou melei soi hoti apollymetha? :: Mestre, não te importa que estejamos perecendo? | Teacher, don't you care that we are perishing? | Maestro, ¿no te importa que estemos pereciendo?
+x μὴ πάντες ἀπόστολοι; [1CO.12.29] :: mē pantes apostoloi? :: Serão todos apóstolos? | Are all apostles? | ¿Acaso son todos apóstoles?
+t τίς, τί: quem? o quê? | τίς, τί: who? what? | τίς, τί: ¿quién? ¿qué?
+h Caso | Case | Caso || Masculino e feminino | Masculine and feminine | Masculino y femenino || Neutro | Neuter | Neutro
+- nominativo singular | nominative singular | nominativo singular || τίς || τί
+- genitivo singular | genitive singular | genitivo singular || τίνος || τίνος
+- dativo singular | dative singular | dativo singular || τίνι || τίνι
+- acusativo singular | accusative singular | acusativo singular || τίνα || τί
+- nominativo plural | nominative plural | nominativo plural || τίνες || τίνα
+- genitivo plural | genitive plural | genitivo plural || τίνων || τίνων
+- dativo plural | dative plural | dativo plural || τίσι(ν) || τίσι(ν)
+- acusativo plural | accusative plural | acusativo plural || τίνας || τίνα
+? {μὴ πάντες προφῆται;} espera qual resposta? | Which answer does {μὴ πάντες προφῆται;} expect? | ¿Qué respuesta espera {μὴ πάντες προφῆται;}? :: não | no | no ;; sim | yes | sí ;; o nome de alguém | someone's name | el nombre de alguien :: Pergunta com {μή} espera «não»: nem todos são profetas. | A question with {μή} expects "no": not all are prophets. | Una pregunta con {μή} espera «no»: no todos son profetas.
+_ Complete com «onde?»: «___ ἐστιν ὁ βασιλεύς;» («onde está o rei?»). | Fill in "where?": "___ ἐστιν ὁ βασιλεύς;" ("where is the king?"). | Completa con «¿dónde?»: «___ ἐστιν ὁ βασιλεύς;» («¿dónde está el rey?»). :: ποῦ :: Começa por {π} e tem circunflexo. | It begins with {π} and has a circumflex. | Empieza por {π} y tiene circunflejo. :: {ποῦ} pergunta o lugar; {πῶς} pergunta o modo. | {ποῦ} asks about place; {πῶς} asks about manner. | {ποῦ} pregunta por el lugar; {πῶς} pregunta por el modo.
+? Em {τίνα με λέγετε εἶναι;}, por que {με} é acusativo? | In {τίνα με λέγετε εἶναι;}, why is {με} accusative? | En {τίνα με λέγετε εἶναι;}, ¿por qué {με} es acusativo? :: É o sujeito do infinitivo {εἶναι}. | It is the subject of the infinitive {εἶναι}. | Es el sujeto del infinitivo {εἶναι}. ;; É o sujeito de {λέγετε}. | It is the subject of {λέγετε}. | Es el sujeto de {λέγετε}. ;; Indica posse. | It shows possession. | Indica posesión. :: O sujeito do infinitivo vai no acusativo: «que eu sou». O sujeito de {λέγετε} é «vós». | The subject of an infinitive is accusative: "that I am". The subject of {λέγετε} is "you". | El sujeto del infinitivo va en acusativo: «que yo soy». El sujeto de {λέγετε} es «vosotros».
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: τίς = quem? | who? | ¿quién? ;; πῶς = como? | how? | ¿cómo? ;; πόθεν = de onde? | from where? | ¿de dónde? ;; πότε = quando? | when? | ¿cuándo? :: Três delas começam por {π}; o final ajuda a separá-las: {-θεν} indica origem. | Three of them begin with {π}; the ending helps to tell them apart: {-θεν} shows origin. | Tres de ellas empiezan por {π}; el final ayuda a separarlas: {-θεν} indica origen.
+
+# «Que, este, aquele» | "Who, this, that" | «Que, este, aquel»
+~ ὅς, οὗτος, ἐκεῖνος
+@ sint
+% JHN.1.2, JHN.1.9, JHN.2.22, MRK.4.35, JHN.15.20
+<pt
+O relativo liga uma frase a um nome. Os demonstrativos apontam.
+
+## O relativo {ὅς}, {ἥ}, {ὅ}
+
+Toma o gênero e o número do nome que retoma, mas o caso depende do seu papel na própria frase. Em {τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς} «na palavra que Jesus disse», {λόγῳ} é dativo e {ὅν} é acusativo, porque é o objeto de {εἶπεν}.
+
+## Não confunda
+
+O relativo tem espírito áspero e acento: {ἥ} «que», mas {ἡ} «a»; {ὅ} «que, o que», mas {ὁ} «o».
+
+## {οὗτος} e {ἐκεῖνος}
+
+{οὗτος}, {αὕτη}, {τοῦτο} é «este»; {ἐκεῖνος}, {ἐκείνη}, {ἐκεῖνο} é «aquele». Com nome, ficam fora do artigo: {οὗτος ὁ ἄνθρωπος} ou {ὁ ἄνθρωπος οὗτος} «este homem». Sozinhos, valem como pronome: {οὗτος ἦν ἐν ἀρχῇ} «este estava no princípio».
+
+## Atração
+
+Às vezes o relativo pega o caso do nome vizinho. Em {τοῦ λόγου οὗ ἐγὼ εἶπον} «da palavra que eu disse» esperava-se {ὅν}.
+>
+<en
+The relative ties a clause to a noun. The demonstratives point.
+
+## The relative {ὅς}, {ἥ}, {ὅ}
+
+It takes the gender and number of the noun it refers to, but its case depends on its role in its own clause. In {τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς} "the word that Jesus spoke", {λόγῳ} is dative and {ὅν} is accusative, because it is the object of {εἶπεν}.
+
+## Do not confuse
+
+The relative has a rough breathing and an accent: {ἥ} "who, which", but {ἡ} "the"; {ὅ} "which, what", but {ὁ} "the".
+
+## {οὗτος} and {ἐκεῖνος}
+
+{οὗτος}, {αὕτη}, {τοῦτο} is "this"; {ἐκεῖνος}, {ἐκείνη}, {ἐκεῖνο} is "that". With a noun they stand outside the article: {οὗτος ὁ ἄνθρωπος} or {ὁ ἄνθρωπος οὗτος} "this man". Alone they work as pronouns: {οὗτος ἦν ἐν ἀρχῇ} "this one was in the beginning".
+
+## Attraction
+
+Sometimes the relative takes the case of the noun beside it. In {τοῦ λόγου οὗ ἐγὼ εἶπον} "the word that I said", one would expect {ὅν}.
+>
+<es
+El relativo une una frase a un nombre. Los demostrativos señalan.
+
+## El relativo {ὅς}, {ἥ}, {ὅ}
+
+Toma el género y el número del nombre que retoma, pero el caso depende de su papel en su propia frase. En {τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς} «en la palabra que dijo Jesús», {λόγῳ} es dativo y {ὅν} es acusativo, porque es el objeto de {εἶπεν}.
+
+## No confundas
+
+El relativo tiene espíritu áspero y acento: {ἥ} «que», pero {ἡ} «la»; {ὅ} «que, lo que», pero {ὁ} «el».
+
+## {οὗτος} y {ἐκεῖνος}
+
+{οὗτος}, {αὕτη}, {τοῦτο} es «este»; {ἐκεῖνος}, {ἐκείνη}, {ἐκεῖνο} es «aquel». Con nombre, quedan fuera del artículo: {οὗτος ὁ ἄνθρωπος} o {ὁ ἄνθρωπος οὗτος} «este hombre». Solos, valen como pronombre: {οὗτος ἦν ἐν ἀρχῇ} «este estaba en el principio».
+
+## Atracción
+
+A veces el relativo toma el caso del nombre vecino. En {τοῦ λόγου οὗ ἐγὼ εἶπον} «de la palabra que yo dije» se esperaba {ὅν}.
+>
+v ὅς: que, quem | who, which, that | que, quien
+v οὗτος: este | this | este
+v ἐκεῖνος: aquele | that | aquel
+v ἀληθινός: verdadeiro | true, genuine | verdadero
+v φωτίζω: iluminar | to give light to | iluminar
+v γραφή: escritura | scripture, writing | escritura
+v μνημονεύω: lembrar-se | to remember | recordar
+v δοῦλος: escravo, servo | slave, servant | esclavo, siervo
+v ὅσος: quanto, tudo o que | as much as, all that | cuanto, todo lo que
+r Relativo: gênero e número do nome retomado; caso conforme a própria frase. | Relative: gender and number of the noun it refers to; case from its own clause. | Relativo: género y número del nombre retomado; caso según su propia frase.
+r {οὗτος} e {ἐκεῖνος} com nome: fora do artigo. | {οὗτος} and {ἐκεῖνος} with a noun: outside the article. | {οὗτος} y {ἐκεῖνος} con nombre: fuera del artículo.
+r O {τ-} de {τοῦτο} falta no nominativo masculino e no feminino: {οὗτος}, {αὕτη}, {οὗτοι}, {αὗται}. | The {τ-} of {τοῦτο} is missing in the masculine and feminine nominative: {οὗτος}, {αὕτη}, {οὗτοι}, {αὗται}. | La {τ-} de {τοῦτο} falta en el nominativo masculino y femenino: {οὗτος}, {αὕτη}, {οὗτοι}, {αὗται}.
+n {Αὕτη} ou {αὐτή} | {Αὕτη} or {αὐτή} | {Αὕτη} o {αὐτή} :: Só os sinais separam {αὕτη} «esta» de {αὐτή} «ela mesma». A primeira tem espírito áspero e acento no começo; a segunda, brando e acento no fim. | Only the marks separate {αὕτη} "this" from {αὐτή} "she herself". The first has a rough breathing and the accent at the start; the second, a smooth one and the accent at the end. | Solo los signos separan {αὕτη} «esta» de {αὐτή} «ella misma». La primera tiene espíritu áspero y acento al comienzo; la segunda, suave y acento al final.
+x οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν θεόν [JHN.1.2] :: houtos ēn en archē pros ton theon :: Este estava no princípio com Deus. | This one was in the beginning with God. | Este estaba en el principio con Dios.
+x τὸ φῶς τὸ ἀληθινόν, ὃ φωτίζει πάντα ἄνθρωπον [JHN.1.9] :: to phōs to alēthinon, ho phōtizei panta anthrōpon :: a luz verdadeira, que ilumina todo ser humano | the true light, which gives light to every person | la luz verdadera, que ilumina a todo ser humano
+x ἐπίστευσαν τῇ γραφῇ καὶ τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς [JHN.2.22] :: episteusan tē graphē kai tō logō hon eipen ho Iēsous :: Creram na Escritura e na palavra que Jesus disse. | They believed the Scripture and the word that Jesus spoke. | Creyeron la Escritura y la palabra que dijo Jesús.
+x ἐν ἐκείνῃ τῇ ἡμέρᾳ [MRK.4.35] :: en ekeinē tē hēmera :: naquele dia | on that day | en aquel día
+t O relativo | The relative | El relativo
+h Caso | Case | Caso || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro
+- nominativo singular | nominative singular | nominativo singular || ὅς || ἥ || ὅ
+- genitivo singular | genitive singular | genitivo singular || οὗ || ἧς || οὗ
+- dativo singular | dative singular | dativo singular || ᾧ || ᾗ || ᾧ
+- acusativo singular | accusative singular | acusativo singular || ὅν || ἥν || ὅ
+- nominativo plural | nominative plural | nominativo plural || οἵ || αἵ || ἅ
+- genitivo plural | genitive plural | genitivo plural || ὧν || ὧν || ὧν
+- dativo plural | dative plural | dativo plural || οἷς || αἷς || οἷς
+- acusativo plural | accusative plural | acusativo plural || οὕς || ἅς || ἅ
+t οὗτος «este» | οὗτος "this" | οὗτος «este»
+h Caso | Case | Caso || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro
+- nominativo singular | nominative singular | nominativo singular || οὗτος || αὕτη || τοῦτο
+- genitivo singular | genitive singular | genitivo singular || τούτου || ταύτης || τούτου
+- dativo singular | dative singular | dativo singular || τούτῳ || ταύτῃ || τούτῳ
+- acusativo singular | accusative singular | acusativo singular || τοῦτον || ταύτην || τοῦτο
+- nominativo plural | nominative plural | nominativo plural || οὗτοι || αὗται || ταῦτα
+- genitivo plural | genitive plural | genitivo plural || τούτων || τούτων || τούτων
+- dativo plural | dative plural | dativo plural || τούτοις || ταύταις || τούτοις
+- acusativo plural | accusative plural | acusativo plural || τούτους || ταύτας || ταῦτα
+? Em {τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς}, por que {ὅν} é acusativo? | In {τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς}, why is {ὅν} accusative? | En {τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς}, ¿por qué {ὅν} es acusativo? :: É o objeto de {εἶπεν}. | It is the object of {εἶπεν}. | Es el objeto de {εἶπεν}. ;; Copia o caso de {λόγῳ}. | It copies the case of {λόγῳ}. | Copia el caso de {λόγῳ}. ;; É o sujeito de {εἶπεν}. | It is the subject of {εἶπεν}. | Es el sujeto de {εἶπεν}. :: O caso do relativo vem da sua própria frase: Jesus disse o quê? A palavra. | The case of the relative comes from its own clause: Jesus spoke what? The word. | El caso del relativo viene de su propia frase: ¿qué dijo Jesús? La palabra.
+_ Complete com o relativo: «ἡ ἐντολὴ ___ ἔχομεν» («o mandamento que temos»). | Fill in the relative: "ἡ ἐντολὴ ___ ἔχομεν" ("the commandment that we have"). | Completa con el relativo: «ἡ ἐντολὴ ___ ἔχομεν» («el mandamiento que tenemos»). :: ἥν ;; ἣν :: Feminino singular, e é o objeto de {ἔχομεν}. | Feminine singular, and it is the object of {ἔχομεν}. | Femenino singular, y es el objeto de {ἔχομεν}. :: O gênero vem de {ἐντολή}; o acusativo, do papel de objeto. | The gender comes from {ἐντολή}; the accusative, from its role as object. | El género viene de {ἐντολή}; el acusativo, del papel de objeto.
+? Como se diz «este mundo»? | How do you say "this world"? | ¿Cómo se dice «este mundo»? :: ὁ κόσμος οὗτος ;; ὁ αὐτὸς κόσμος ;; ἐκεῖνος ὁ κόσμος :: {οὗτος} fica fora do artigo. {ὁ αὐτὸς κόσμος} é «o mesmo mundo» e {ἐκεῖνος} é «aquele». | {οὗτος} stands outside the article. {ὁ αὐτὸς κόσμος} is "the same world" and {ἐκεῖνος} is "that". | {οὗτος} queda fuera del artículo. {ὁ αὐτὸς κόσμος} es «el mismo mundo» y {ἐκεῖνος} es «aquel».
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: ἡ = a (artigo) | the (article) | la (artículo) ;; ἥ = que (relativo) | which (relative) | que (relativo) ;; αὕτη = esta | this | esta ;; αὐτή = ela mesma | she herself | ella misma :: O acento e o espírito são a única diferença em cada dupla. | Accent and breathing are the only difference in each pair. | El acento y el espíritu son la única diferencia en cada pareja.
+
+# Números e tempo | Numbers and time | Números y tiempo
+~ εἷς, δύο, τρεῖς; νυκτός; ὥρα τρίτη
+@ sint
+% MRK.12.29, JHN.2.1, JHN.3.2, MAT.4.2, MRK.15.25
+<pt
+Os primeiros números mudam de forma; os demais, até cem, quase todos são fixos.
+
+## Um, dois, três
+
+«Um» tem três gêneros: {εἷς}, {μία}, {ἕν}. Atenção aos sinais: {εἷς} «um», {εἰς} «para»; {ἕν} «um», {ἐν} «em». {δύο} «dois» só muda no dativo, {δυσίν}. {τρεῖς} «três» tem o neutro {τρία}. Com {οὐδέ} «nem» e {εἷς} se forma {οὐδείς}, {οὐδεμία}, {οὐδέν} «ninguém, nenhum, nada».
+
+## O caso marca o tempo
+
+O genitivo diz o período dentro do qual algo acontece: {νυκτός} «de noite». O dativo diz quando: {τῇ ἡμέρᾳ τῇ τρίτῃ} «no terceiro dia». O acusativo diz quanto tempo dura: {ἡμέρας τεσσεράκοντα} «durante quarenta dias».
+
+## As horas
+
+As doze horas do dia se contavam a partir do nascer do sol. A terceira hora fica perto das nove da manhã; a sexta, do meio-dia; a nona, das três da tarde. São medidas aproximadas, porque a luz do dia varia com a estação.
+>
+<en
+The first numbers change their form; the others, up to one hundred, are nearly all fixed.
+
+## One, two, three
+
+"One" has three genders: {εἷς}, {μία}, {ἕν}. Watch the marks: {εἷς} "one", {εἰς} "into"; {ἕν} "one", {ἐν} "in". {δύο} "two" changes only in the dative, {δυσίν}. {τρεῖς} "three" has the neuter {τρία}. From {οὐδέ} "nor" and {εἷς} comes {οὐδείς}, {οὐδεμία}, {οὐδέν} "no one, none, nothing".
+
+## Case marks time
+
+The genitive tells the period within which something happens: {νυκτός} "by night". The dative tells when: {τῇ ἡμέρᾳ τῇ τρίτῃ} "on the third day". The accusative tells how long: {ἡμέρας τεσσεράκοντα} "for forty days".
+
+## The hours
+
+The twelve hours of the day were counted from sunrise. The third hour is about nine in the morning; the sixth, about noon; the ninth, about three in the afternoon. These are approximate, because daylight varies with the season.
+>
+<es
+Los primeros números cambian de forma; los demás, hasta cien, son casi todos fijos.
+
+## Uno, dos, tres
+
+«Uno» tiene tres géneros: {εἷς}, {μία}, {ἕν}. Atención a los signos: {εἷς} «uno», {εἰς} «hacia»; {ἕν} «uno», {ἐν} «en». {δύο} «dos» solo cambia en el dativo, {δυσίν}. {τρεῖς} «tres» tiene el neutro {τρία}. De {οὐδέ} «ni» y {εἷς} se forma {οὐδείς}, {οὐδεμία}, {οὐδέν} «nadie, ninguno, nada».
+
+## El caso marca el tiempo
+
+El genitivo dice el período dentro del cual pasa algo: {νυκτός} «de noche». El dativo dice cuándo: {τῇ ἡμέρᾳ τῇ τρίτῃ} «al tercer día». El acusativo dice cuánto dura: {ἡμέρας τεσσεράκοντα} «durante cuarenta días».
+
+## Las horas
+
+Las doce horas del día se contaban desde la salida del sol. La tercera hora cae cerca de las nueve de la mañana; la sexta, del mediodía; la novena, de las tres de la tarde. Son medidas aproximadas, porque la luz del día varía con la estación.
+>
+v εἷς: um | one | uno
+v δύο: dois | two | dos
+v τρεῖς: três | three | tres
+v πέντε: cinco | five | cinco
+v ἑπτά: sete | seven | siete
+v δέκα: dez | ten | diez
+v δώδεκα: doze | twelve | doce
+v πρῶτος: primeiro | first | primero
+v δεύτερος: segundo | second | segundo
+v γάμος: casamento, festa de casamento | wedding | boda
+v νηστεύω: jejuar | to fast | ayunar
+r Tempo no genitivo: dentro de. No dativo: quando. No acusativo: por quanto tempo. | Time in the genitive: within. In the dative: when. In the accusative: how long. | Tiempo en genitivo: dentro de. En dativo: cuándo. En acusativo: por cuánto tiempo.
+r {εἷς}, {μία}, {ἕν} concorda com o nome. | {εἷς}, {μία}, {ἕν} agrees with the noun. | {εἷς}, {μία}, {ἕν} concuerda con el nombre.
+r Os ordinais se declinam como {ἀγαθός} ou {ἅγιος}: {τρίτος}, {τρίτη}, {τρίτον}. | Ordinals decline like {ἀγαθός} or {ἅγιος}: {τρίτος}, {τρίτη}, {τρίτον}. | Los ordinales se declinan como {ἀγαθός} o {ἅγιος}: {τρίτος}, {τρίτη}, {τρίτον}.
+n Contar incluindo o começo | Counting the first day too | Contar incluyendo el comienzo :: Na contagem antiga era comum incluir o dia inicial. Por isso {τῇ ἡμέρᾳ τῇ τρίτῃ} pode corresponder ao que chamamos «dois dias depois». | In ancient counting it was common to include the starting day. So {τῇ ἡμέρᾳ τῇ τρίτῃ} may correspond to what we call "two days later". | En la cuenta antigua era común incluir el día inicial. Por eso {τῇ ἡμέρᾳ τῇ τρίτῃ} puede corresponder a lo que llamamos «dos días después».
+x κύριος ὁ θεὸς ἡμῶν κύριος εἷς ἐστιν [MRK.12.29] :: kyrios ho theos hēmōn kyrios heis estin :: O Senhor nosso Deus é um só Senhor. | The Lord our God is one Lord. | El Señor nuestro Dios es un solo Señor.
+x τῇ ἡμέρᾳ τῇ τρίτῃ γάμος ἐγένετο [JHN.2.1] :: tē hēmera tē tritē gamos egeneto :: No terceiro dia houve um casamento. | On the third day there was a wedding. | Al tercer día hubo una boda.
+x οὗτος ἦλθεν πρὸς αὐτὸν νυκτός [JHN.3.2] :: houtos ēlthen pros auton nyktos :: Este veio a ele de noite. | This man came to him by night. | Este vino a él de noche.
+x νηστεύσας ἡμέρας τεσσεράκοντα [MAT.4.2] :: nēsteusas hēmeras tesserakonta :: tendo jejuado quarenta dias | having fasted for forty days | habiendo ayunado cuarenta días
+t Um, dois, três | One, two, three | Uno, dos, tres
+h Caso | Case | Caso || um | one (m.) | uno || uma | one (f.) | una || um (neutro) | one (n.) | uno (neutro) || dois | two | dos || três | three | tres || três (neutro) | three (n.) | tres (neutro)
+- nominativo | nominative | nominativo || εἷς || μία || ἕν || δύο || τρεῖς || τρία
+- genitivo | genitive | genitivo || ἑνός || μιᾶς || ἑνός || δύο || τριῶν || τριῶν
+- dativo | dative | dativo || ἑνί || μιᾷ || ἑνί || δυσί(ν) || τρισί(ν) || τρισί(ν)
+- acusativo | accusative | acusativo || ἕνα || μίαν || ἕν || δύο || τρεῖς || τρία
+? {ἡμέρας τεσσεράκοντα} em Mateus 4:2 é acusativo. O que indica? | {ἡμέρας τεσσεράκοντα} in Matthew 4:2 is accusative. What does it show? | {ἡμέρας τεσσεράκοντα} en Mateo 4:2 es acusativo. ¿Qué indica? :: quanto tempo durou | how long it lasted | cuánto duró ;; em que dia começou | which day it began | qué día empezó ;; em que parte do dia foi | what part of the day it was | en qué parte del día fue :: O acusativo de tempo diz a duração: quarenta dias de jejum. | The accusative of time gives the length: forty days of fasting. | El acusativo de tiempo dice la duración: cuarenta días de ayuno.
+_ Diga «de noite», com {νύξ} no genitivo: «ἦλθεν ___». | Say "by night", with {νύξ} in the genitive: "ἦλθεν ___". | Di «de noche», con {νύξ} en genitivo: «ἦλθεν ___». :: νυκτός :: O radical é {νυκτ-}. | The stem is {νυκτ-}. | La raíz es {νυκτ-}. :: Terceira declinação, genitivo em {-ός}: «veio de noite». | Third declension, genitive in {-ός}: "he came by night". | Tercera declinación, genitivo en {-ός}: «vino de noche».
+? {ὥρα τρίτη} em Marcos 15:25, contando do nascer do sol, é perto de: | {ὥρα τρίτη} in Mark 15:25, counting from sunrise, is about: | {ὥρα τρίτη} en Marcos 15:25, contando desde la salida del sol, es cerca de: :: nove da manhã | nine in the morning | las nueve de la mañana ;; três da manhã | three in the morning | las tres de la mañana ;; três da tarde | three in the afternoon | las tres de la tarde :: O dia começava por volta das seis; a terceira hora termina perto das nove. | The day began around six; the third hour ends at about nine. | El día empezaba hacia las seis; la tercera hora termina cerca de las nueve.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: εἷς = um (masculino) | one (masculine) | uno (masculino) ;; εἰς = para | into | hacia ;; ἕν = um (neutro) | one (neuter) | uno (neutro) ;; ἐν = em | in | en :: O espírito áspero marca o número; o brando marca a preposição. | The rough breathing marks the number; the smooth one marks the preposition. | El espíritu áspero marca el número; el suave marca la preposición.
+
+# Leitura: 1 João 1:1-4 | Reading: 1 John 1:1-4 | Lectura: 1 Juan 1:1-4
+~ Ὃ ἦν ἀπ’ ἀρχῆς
+@ leit
+% 1JN.1.1-4
+<pt
+A carta começa com uma frase longa, que só encontra o verbo principal no versículo 3.
+
+## Versículo 1
+
+{ὅ} «o que» aparece quatro vezes. É neutro, embora o tema seja {ὁ λόγος τῆς ζωῆς}. O primeiro é sujeito de {ἦν}; os outros são objeto. {ἀκηκόαμεν} e {ἑωράκαμεν} são perfeitos, «temos ouvido, temos visto». {ἐθεασάμεθα} «contemplamos» e {ἐψηλάφησαν} «apalparam» são aoristos. O sujeito de {ἐψηλάφησαν} é {αἱ χεῖρες ἡμῶν} «as nossas mãos».
+
+## Versículo 2
+
+É um parêntese. {ἐφανερώθη} «foi manifestada» é aoristo passivo e aparece no começo e no fim. Entre os dois há três verbos em «nós»: um perfeito, {ἑωράκαμεν}, e dois presentes, {μαρτυροῦμεν} e {ἀπαγγέλλομεν}.
+
+## Versículo 3
+
+Aqui chega o verbo principal, {ἀπαγγέλλομεν} «anunciamos», com a finalidade: {ἵνα… κοινωνίαν ἔχητε} «para que tenhais comunhão», subjuntivo presente.
+
+## Versículo 4
+
+{ᾖ πεπληρωμένη} junta o subjuntivo de {εἰμί} e o particípio perfeito passivo: «esteja completa».
+>
+<en
+The letter opens with a long sentence that reaches its main verb only in verse 3.
+
+## Verse 1
+
+{ὅ} "what" appears four times. It is neuter, although the theme is {ὁ λόγος τῆς ζωῆς}. The first is the subject of {ἦν}; the others are objects. {ἀκηκόαμεν} and {ἑωράκαμεν} are perfects, "we have heard, we have seen". {ἐθεασάμεθα} "we looked at" and {ἐψηλάφησαν} "touched" are aorists. The subject of {ἐψηλάφησαν} is {αἱ χεῖρες ἡμῶν} "our hands".
+
+## Verse 2
+
+This is a parenthesis. {ἐφανερώθη} "was revealed" is an aorist passive and stands at the start and at the end. Between them are three "we" verbs: a perfect, {ἑωράκαμεν}, and two presents, {μαρτυροῦμεν} and {ἀπαγγέλλομεν}.
+
+## Verse 3
+
+Here the main verb arrives, {ἀπαγγέλλομεν} "we announce", with its purpose: {ἵνα… κοινωνίαν ἔχητε} "so that you may have fellowship", present subjunctive.
+
+## Verse 4
+
+{ᾖ πεπληρωμένη} joins the subjunctive of {εἰμί} and the perfect passive participle: "may be complete".
+>
+<es
+La carta empieza con una frase larga, que solo encuentra su verbo principal en el versículo 3.
+
+## Versículo 1
+
+{ὅ} «lo que» aparece cuatro veces. Es neutro, aunque el tema sea {ὁ λόγος τῆς ζωῆς}. El primero es sujeto de {ἦν}; los otros son objeto. {ἀκηκόαμεν} y {ἑωράκαμεν} son perfectos, «hemos oído, hemos visto». {ἐθεασάμεθα} «contemplamos» y {ἐψηλάφησαν} «palparon» son aoristos. El sujeto de {ἐψηλάφησαν} es {αἱ χεῖρες ἡμῶν} «nuestras manos».
+
+## Versículo 2
+
+Es un paréntesis. {ἐφανερώθη} «fue manifestada» es aoristo pasivo y aparece al comienzo y al final. Entre los dos hay tres verbos en «nosotros»: un perfecto, {ἑωράκαμεν}, y dos presentes, {μαρτυροῦμεν} y {ἀπαγγέλλομεν}.
+
+## Versículo 3
+
+Aquí llega el verbo principal, {ἀπαγγέλλομεν} «anunciamos», con la finalidad: {ἵνα… κοινωνίαν ἔχητε} «para que tengáis comunión», subjuntivo presente.
+
+## Versículo 4
+
+{ᾖ πεπληρωμένη} une el subjuntivo de {εἰμί} y el participio perfecto pasivo: «esté completa».
+>
+v θεάομαι: contemplar | to look at, to behold | contemplar
+v ψηλαφάω: apalpar | to touch, to feel | palpar
+v χείρ: mão | hand | mano
+v ὀφθαλμός: olho | eye | ojo
+v μαρτυρέω: testemunhar | to bear witness | dar testimonio
+v ἀπαγγέλλω: anunciar | to announce | anunciar
+v κοινωνία: comunhão | fellowship | comunión
+v χαρά: alegria | joy | alegría
+v ὅστις: que, o qual | who, which | que, el cual
+v περί: sobre, a respeito de (com genitivo) | about (with genitive) | sobre, acerca de (con genitivo)
+r Ache primeiro o verbo principal; as frases com {ὅ} dependem dele. | Find the main verb first; the clauses with {ὅ} depend on it. | Busca primero el verbo principal; las frases con {ὅ} dependen de él.
+r {ἵνα} + subjuntivo dá a finalidade do anúncio e da escrita. | {ἵνα} + subjunctive gives the purpose of the announcing and the writing. | {ἵνα} + subjuntivo da la finalidad del anuncio y de la escritura.
+r {εἰμί} + particípio perfeito forma um perfeito em duas palavras. | {εἰμί} + perfect participle makes a perfect in two words. | {εἰμί} + participio perfecto forma un perfecto en dos palabras.
+n Por que o neutro? | Why the neuter? | ¿Por qué el neutro? :: O texto não explica por que {ὅ} é neutro. Muitos entendem que ele abarca tudo o que se anuncia: a pessoa, as palavras e os fatos. É interpretação; a gramática mostra apenas a forma neutra. | The text does not explain why {ὅ} is neuter. Many take it to cover everything announced: the person, the words and the events. That is interpretation; the grammar shows only the neuter form. | El texto no explica por qué {ὅ} es neutro. Muchos entienden que abarca todo lo que se anuncia: la persona, las palabras y los hechos. Es interpretación; la gramática muestra solo la forma neutra.
+x Ὃ ἦν ἀπ’ ἀρχῆς, ὃ ἀκηκόαμεν, ὃ ἑωράκαμεν τοῖς ὀφθαλμοῖς ἡμῶν [1JN.1.1] :: ho ēn ap’ archēs, ho akēkoamen, ho heōrakamen tois ophthalmois hēmōn :: O que era desde o princípio, o que temos ouvido, o que temos visto com os nossos olhos | What was from the beginning, what we have heard, what we have seen with our eyes | Lo que era desde el principio, lo que hemos oído, lo que hemos visto con nuestros ojos
+x καὶ ἡ ζωὴ ἐφανερώθη [1JN.1.2] :: kai hē zōē ephanerōthē :: E a vida foi manifestada. | And the life was revealed. | Y la vida fue manifestada.
+x ἵνα καὶ ὑμεῖς κοινωνίαν ἔχητε μεθ’ ἡμῶν [1JN.1.3] :: hina kai hymeis koinōnian echēte meth’ hēmōn :: para que também vós tenhais comunhão conosco | so that you too may have fellowship with us | para que también vosotros tengáis comunión con nosotros
+x ἵνα ἡ χαρὰ ἡμῶν ᾖ πεπληρωμένη [1JN.1.4] :: hina hē chara hēmōn ē peplērōmenē :: para que a nossa alegria esteja completa | so that our joy may be complete | para que nuestra alegría esté completa
+t Os verbos do texto | The verbs in the text | Los verbos del texto
+h Forma | Form | Forma || Verbo | Verb | Verbo || Análise | Parsing | Análisis || Sentido | Meaning | Sentido
+- ἀκηκόαμεν || ἀκούω || perfeito, «nós» | perfect, "we" | perfecto, «nosotros» || temos ouvido | we have heard | hemos oído
+- ἑωράκαμεν || ὁράω || perfeito, «nós» | perfect, "we" | perfecto, «nosotros» || temos visto | we have seen | hemos visto
+- ἐθεασάμεθα || θεάομαι || aoristo médio, «nós» | aorist middle, "we" | aoristo medio, «nosotros» || contemplamos | we looked at | contemplamos
+- ἐψηλάφησαν || ψηλαφάω || aoristo ativo, «eles, elas» | aorist active, "they" | aoristo activo, «ellos, ellas» || apalparam | they touched | palparon
+- ἐφανερώθη || φανερόω || aoristo passivo, «ele, ela» | aorist passive, "he, she, it" | aoristo pasivo, «él, ella» || foi manifestada | it was revealed | fue manifestada
+- ἀπαγγέλλομεν || ἀπαγγέλλω || presente ativo, «nós» | present active, "we" | presente activo, «nosotros» || anunciamos | we announce | anunciamos
+? Qual é o sujeito de {ἐψηλάφησαν}? | What is the subject of {ἐψηλάφησαν}? | ¿Cuál es el sujeto de {ἐψηλάφησαν}? :: αἱ χεῖρες ἡμῶν ;; τοῖς ὀφθαλμοῖς ἡμῶν ;; τοῦ λόγου τῆς ζωῆς :: {αἱ χεῖρες} é nominativo plural, e o verbo está em «eles, elas». Os outros são dativo e genitivo. | {αἱ χεῖρες} is nominative plural, and the verb is in the "they" form. The others are dative and genitive. | {αἱ χεῖρες} es nominativo plural, y el verbo está en «ellos, ellas». Los otros son dativo y genitivo.
+_ Complete o versículo 3 com {ἔχω} no subjuntivo presente, «vós»: «ἵνα καὶ ὑμεῖς κοινωνίαν ___». | Complete verse 3 with {ἔχω} in the present subjunctive, "you (several)": "ἵνα καὶ ὑμεῖς κοινωνίαν ___". | Completa el versículo 3 con {ἔχω} en subjuntivo presente, «vosotros»: «ἵνα καὶ ὑμεῖς κοινωνίαν ___». :: ἔχητε :: O indicativo é {ἔχετε}; alongue a vogal. | The indicative is {ἔχετε}; lengthen the vowel. | El indicativo es {ἔχετε}; alarga la vocal. :: Depois de {ἵνα} vem o subjuntivo, com {η}. | After {ἵνα} comes the subjunctive, with {η}. | Después de {ἵνα} viene el subjuntivo, con {η}.
+? {ἐφανερώθη} é: | {ἐφανερώθη} is: | {ἐφανερώθη} es: :: aoristo passivo | aorist passive | aoristo pasivo ;; perfeito ativo | perfect active | perfecto activo ;; futuro passivo | future passive | futuro pasivo :: Aumento {ἐ-} e {-θη} no fim: «foi manifestada». O perfeito ativo é {πεφανέρωκα}. | Augment {ἐ-} and {-θη} at the end: "was revealed". The perfect active is {πεφανέρωκα}. | Aumento {ἐ-} y {-θη} al final: «fue manifestada». El perfecto activo es {πεφανέρωκα}.
+& Ligue a forma ao tempo e modo. | Match the form with its tense and mood. | Une la forma con su tiempo y modo. :: ἀκηκόαμεν = perfeito | perfect | perfecto ;; ἐψηλάφησαν = aoristo | aorist | aoristo ;; μαρτυροῦμεν = presente | present | presente ;; ἦν = imperfeito | imperfect | imperfecto :: O redobro mostra o perfeito, o aumento com {σ} o aoristo, e a contração {ου} o presente. | Reduplication shows the perfect, the augment with {σ} the aorist, and the contraction {ου} the present. | La reduplicación muestra el perfecto, el aumento con {σ} el aoristo, y la contracción {ου} el presente.
+
+# Leitura: as bem-aventuranças (Mateus 5:3-10) | Reading: the Beatitudes (Matthew 5:3-10) | Lectura: las bienaventuranzas (Mateo 5:3-10)
+~ μακάριοι οἱ πτωχοὶ τῷ πνεύματι
+@ leit
+% MAT.5.3-10
+<pt
+Oito frases com o mesmo desenho: {μακάριοι} + artigo + quem, e depois {ὅτι} «porque» + promessa.
+
+## A primeira parte
+
+{μακάριοι} «felizes» vem primeiro e fora do artigo: é o que se afirma, e «são» fica subentendido. Quem são? Às vezes adjetivos com artigo, {οἱ πτωχοί} «os pobres», {οἱ πραεῖς} «os mansos». Às vezes particípios: {οἱ πενθοῦντες} «os que choram», presente ativo; {οἱ δεδιωγμένοι} «os que têm sido perseguidos», perfeito passivo.
+
+{τῷ πνεύματι} e {τῇ καρδίᾳ} são dativos que dizem em que aspecto: pobres «em espírito», limpos «de coração».
+
+## A promessa
+
+A primeira e a última têm presente: {αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν} «deles é o reino dos céus». As seis do meio têm futuro. Quatro são passivos, como {χορτασθήσονται} «serão saciados» e {κληθήσονται} «serão chamados». {κληρονομήσουσιν} «herdarão» é ativo, e {ὄψονται} «verão» é médio na forma.
+
+## O destaque
+
+{αὐτοί} não era necessário. Ele dá força: «são eles que».
+>
+<en
+Eight sentences with one design: {μακάριοι} + article + who, then {ὅτι} "because" + a promise.
+
+## The first part
+
+{μακάριοι} "blessed, happy" comes first and outside the article: it is what is stated, and "are" is understood. Who are they? Sometimes adjectives with an article, {οἱ πτωχοί} "the poor", {οἱ πραεῖς} "the meek". Sometimes participles: {οἱ πενθοῦντες} "those who mourn", present active; {οἱ δεδιωγμένοι} "those who have been persecuted", perfect passive.
+
+{τῷ πνεύματι} and {τῇ καρδίᾳ} are datives that tell in what respect: poor "in spirit", pure "in heart".
+
+## The promise
+
+The first and the last have a present: {αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν} "theirs is the kingdom of heaven". The six in between have a future. Four are passive, such as {χορτασθήσονται} "they will be filled" and {κληθήσονται} "they will be called". {κληρονομήσουσιν} "they will inherit" is active, and {ὄψονται} "they will see" is middle in form.
+
+## The emphasis
+
+{αὐτοί} was not needed. It adds force: "it is they who".
+>
+<es
+Ocho frases con el mismo diseño: {μακάριοι} + artículo + quién, y después {ὅτι} «porque» + promesa.
+
+## La primera parte
+
+{μακάριοι} «felices» va primero y fuera del artículo: es lo que se afirma, y «son» queda sobrentendido. ¿Quiénes son? A veces adjetivos con artículo, {οἱ πτωχοί} «los pobres», {οἱ πραεῖς} «los mansos». A veces participios: {οἱ πενθοῦντες} «los que lloran», presente activo; {οἱ δεδιωγμένοι} «los que han sido perseguidos», perfecto pasivo.
+
+{τῷ πνεύματι} y {τῇ καρδίᾳ} son dativos que dicen en qué aspecto: pobres «en espíritu», limpios «de corazón».
+
+## La promesa
+
+La primera y la última tienen presente: {αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν} «de ellos es el reino de los cielos». Las seis de en medio tienen futuro. Cuatro son pasivos, como {χορτασθήσονται} «serán saciados» y {κληθήσονται} «serán llamados». {κληρονομήσουσιν} «heredarán» es activo, y {ὄψονται} «verán» es medio en la forma.
+
+## El énfasis
+
+{αὐτοί} no era necesario. Da fuerza: «son ellos los que».
+>
+v πτωχός: pobre | poor | pobre
+v πραΰς: manso | meek, gentle | manso
+v πενθέω: chorar, estar de luto | to mourn | llorar, estar de luto
+v πεινάω: ter fome | to be hungry | tener hambre
+v διψάω: ter sede | to be thirsty | tener sed
+v δικαιοσύνη: justiça | righteousness, justice | justicia
+v ἐλεήμων: misericordioso | merciful | misericordioso
+v καθαρός: limpo, puro | clean, pure | limpio, puro
+v εἰρηνοποιός: pacificador | peacemaker | pacificador
+v κληρονομέω: herdar | to inherit | heredar
+v χορτάζω: saciar | to fill, to satisfy | saciar
+v παρακαλέω: consolar, exortar | to comfort, to urge | consolar, exhortar
+r Adjetivo fora do artigo, sem verbo: entende-se «são». | Adjective outside the article, with no verb: "are" is understood. | Adjetivo fuera del artículo, sin verbo: se entiende «son».
+r Artigo + adjetivo ou particípio diz de quem se fala. | Article + adjective or participle tells who is meant. | Artículo + adjetivo o participio dice de quién se habla.
+r O dativo pode dizer em que aspecto: {καθαροὶ τῇ καρδίᾳ}. | The dative can tell in what respect: {καθαροὶ τῇ καρδίᾳ}. | El dativo puede decir en qué aspecto: {καθαροὶ τῇ καρδίᾳ}.
+n A ordem dos versículos | The order of the verses | El orden de los versículos :: Na edição de Tischendorf, usada aqui, os mansos estão no versículo 4 e os que choram no 5. Muitas Bíblias trazem a ordem inversa, seguindo outros manuscritos. O texto de cada frase é o mesmo. | In Tischendorf's edition, used here, the meek are in verse 4 and those who mourn in verse 5. Many Bibles have the opposite order, following other manuscripts. The wording of each sentence is the same. | En la edición de Tischendorf, usada aquí, los mansos están en el versículo 4 y los que lloran en el 5. Muchas Biblias traen el orden inverso, siguiendo otros manuscritos. El texto de cada frase es el mismo.
+x μακάριοι οἱ πτωχοὶ τῷ πνεύματι, ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν [MAT.5.3] :: makarioi hoi ptōchoi tō pneumati, hoti autōn estin hē basileia tōn ouranōn :: Felizes os pobres em espírito, porque deles é o reino dos céus. | Blessed are the poor in spirit, for theirs is the kingdom of heaven. | Felices los pobres en espíritu, porque de ellos es el reino de los cielos.
+x μακάριοι οἱ πενθοῦντες, ὅτι αὐτοὶ παρακληθήσονται [MAT.5.5] :: makarioi hoi penthountes, hoti autoi paraklēthēsontai :: Felizes os que choram, porque eles serão consolados. | Blessed are those who mourn, for they will be comforted. | Felices los que lloran, porque ellos serán consolados.
+x μακάριοι οἱ καθαροὶ τῇ καρδίᾳ, ὅτι αὐτοὶ τὸν θεὸν ὄψονται [MAT.5.8] :: makarioi hoi katharoi tē kardia, hoti autoi ton theon opsontai :: Felizes os limpos de coração, porque eles verão a Deus. | Blessed are the pure in heart, for they will see God. | Felices los limpios de corazón, porque ellos verán a Dios.
+x μακάριοι οἱ εἰρηνοποιοί, ὅτι υἱοὶ θεοῦ κληθήσονται [MAT.5.9] :: makarioi hoi eirēnopoioi, hoti hyioi theou klēthēsontai :: Felizes os pacificadores, porque serão chamados filhos de Deus. | Blessed are the peacemakers, for they will be called children of God. | Felices los pacificadores, porque serán llamados hijos de Dios.
+t As promessas | The promises | Las promesas
+h Verbo | Verb | Verbo || Do dicionário | Dictionary form | Del diccionario || Forma | Form | Forma || Sentido | Meaning | Sentido
+- κληρονομήσουσιν || κληρονομέω || futuro ativo | future active | futuro activo || herdarão | they will inherit | heredarán
+- παρακληθήσονται || παρακαλέω || futuro passivo | future passive | futuro pasivo || serão consolados | they will be comforted | serán consolados
+- χορτασθήσονται || χορτάζω || futuro passivo | future passive | futuro pasivo || serão saciados | they will be filled | serán saciados
+- ἐλεηθήσονται || ἐλεέω || futuro passivo | future passive | futuro pasivo || receberão misericórdia | they will receive mercy | recibirán misericordia
+- ὄψονται || ὁράω || futuro médio | future middle | futuro medio || verão | they will see | verán
+- κληθήσονται || καλέω || futuro passivo | future passive | futuro pasivo || serão chamados | they will be called | serán llamados
+? {οἱ δεδιωγμένοι} é particípio de qual tempo e voz? | {οἱ δεδιωγμένοι} is a participle of which tense and voice? | ¿{οἱ δεδιωγμένοι} es participio de qué tiempo y voz? :: perfeito passivo | perfect passive | perfecto pasivo ;; presente ativo | present active | presente activo ;; aoristo passivo | aorist passive | aoristo pasivo :: O redobro {δε-} marca o perfeito e {-μένοι} o passivo, de {διώκω}. | The reduplication {δε-} marks the perfect and {-μένοι} the passive, from {διώκω}. | La reduplicación {δε-} marca el perfecto y {-μένοι} el pasivo, de {διώκω}.
+_ Complete com {καλέω} no futuro passivo, «eles»: «υἱοὶ θεοῦ ___». | Fill in {καλέω} in the future passive, "they": "υἱοὶ θεοῦ ___". | Completa con {καλέω} en futuro pasivo, «ellos»: «υἱοὶ θεοῦ ___». :: κληθήσονται :: O radical do passivo é {κλη-}. | The passive stem is {κλη-}. | La raíz del pasivo es {κλη-}. :: {κλη} + {θησ} + {ονται}: «serão chamados». | {κλη} + {θησ} + {ονται}: "they will be called". | {κλη} + {θησ} + {ονται}: «serán llamados».
+? O que diz o dativo em {πτωχοὶ τῷ πνεύματι}? | What does the dative tell in {πτωχοὶ τῷ πνεύματι}? | ¿Qué dice el dativo en {πτωχοὶ τῷ πνεύματι}? :: em que aspecto são pobres | in what respect they are poor | en qué aspecto son pobres ;; a quem eles dão | to whom they give | a quién dan ;; quando são pobres | when they are poor | cuándo son pobres :: É o mesmo uso de {τῇ καρδίᾳ}: «no espírito», «no coração». | It is the same use as {τῇ καρδίᾳ}: "in spirit", "in heart". | Es el mismo uso de {τῇ καρδίᾳ}: «en el espíritu», «en el corazón».
+& Ligue as pessoas à promessa. | Match the people with the promise. | Une las personas con la promesa. :: οἱ πενθοῦντες = παρακληθήσονται ;; οἱ ἐλεήμονες = ἐλεηθήσονται ;; οἱ καθαροὶ τῇ καρδίᾳ = τὸν θεὸν ὄψονται ;; οἱ πραεῖς = κληρονομήσουσιν τὴν γῆν :: Quem chora será consolado, quem tem misericórdia a recebe, os puros verão a Deus e os mansos herdarão a terra. | Those who mourn will be comforted, the merciful receive mercy, the pure will see God and the meek will inherit the earth. | Los que lloran serán consolados, los misericordiosos reciben misericordia, los limpios verán a Dios y los mansos heredarán la tierra.
+
+# Leitura: o Pai-Nosso (Mateus 6:9-13) | Reading: the Lord's Prayer (Matthew 6:9-13) | Lectura: el Padrenuestro (Mateo 6:9-13)
+~ πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς
+@ leit
+% MAT.6.9-13
+<pt
+A oração junta quase tudo: casos, imperativos, aoristos e pronomes.
+
+## O chamado
+
+{πάτερ} é o vocativo de {πατήρ}. {ὁ ἐν τοῖς οὐρανοῖς} «o que está nos céus»: o artigo faz de uma expressão com preposição uma descrição.
+
+## Três pedidos em «ele»
+
+{ἁγιασθήτω τὸ ὄνομά σου}, {ἐλθάτω ἡ βασιλεία σου}, {γενηθήτω τὸ θέλημά σου}. São imperativos aoristos de terceira pessoa, com {-τω}. O verbo vem primeiro, e o sujeito termina em {σου} «teu». {ἁγιασθήτω} é passivo: «seja santificado».
+
+## Os pedidos em «tu»
+
+{δὸς ἡμῖν} «dá-nos» e {ἄφες ἡμῖν} «perdoa-nos» são imperativos aoristos. {ὡς καὶ ἡμεῖς ἀφήκαμεν}: o aoristo diz «como também nós já perdoamos».
+
+{μὴ εἰσενέγκῃς} é a proibição com {μή} e subjuntivo aoristo, de {εἰσφέρω} «levar para dentro». {ῥῦσαι} «livra» é imperativo aoristo médio de {ῥύομαι}.
+
+## O fim
+
+{ἀπὸ τοῦ πονηροῦ} pode ser «do mal» ou «do Maligno»: o genitivo é igual no neutro e no masculino.
+>
+<en
+The prayer brings together nearly everything: cases, imperatives, aorists and pronouns.
+
+## The address
+
+{πάτερ} is the vocative of {πατήρ}. {ὁ ἐν τοῖς οὐρανοῖς} "the one in heaven": the article turns a phrase with a preposition into a description.
+
+## Three requests in "let it"
+
+{ἁγιασθήτω τὸ ὄνομά σου}, {ἐλθάτω ἡ βασιλεία σου}, {γενηθήτω τὸ θέλημά σου}. These are third-person aorist imperatives, with {-τω}. The verb comes first, and the subject ends in {σου} "your". {ἁγιασθήτω} is passive: "may it be made holy".
+
+## The requests to "you"
+
+{δὸς ἡμῖν} "give us" and {ἄφες ἡμῖν} "forgive us" are aorist imperatives. {ὡς καὶ ἡμεῖς ἀφήκαμεν}: the aorist says "as we too have forgiven".
+
+{μὴ εἰσενέγκῃς} is the prohibition with {μή} and the aorist subjunctive, from {εἰσφέρω} "bring in". {ῥῦσαι} "rescue" is an aorist middle imperative of {ῥύομαι}.
+
+## The end
+
+{ἀπὸ τοῦ πονηροῦ} can be "from evil" or "from the evil one": the genitive is the same in the neuter and the masculine.
+>
+<es
+La oración reúne casi todo: casos, imperativos, aoristos y pronombres.
+
+## La llamada
+
+{πάτερ} es el vocativo de {πατήρ}. {ὁ ἐν τοῖς οὐρανοῖς} «el que está en los cielos»: el artículo hace de una expresión con preposición una descripción.
+
+## Tres peticiones en «él»
+
+{ἁγιασθήτω τὸ ὄνομά σου}, {ἐλθάτω ἡ βασιλεία σου}, {γενηθήτω τὸ θέλημά σου}. Son imperativos aoristos de tercera persona, con {-τω}. El verbo va primero, y el sujeto termina en {σου} «tu». {ἁγιασθήτω} es pasivo: «sea santificado».
+
+## Las peticiones en «tú»
+
+{δὸς ἡμῖν} «danos» y {ἄφες ἡμῖν} «perdónanos» son imperativos aoristos. {ὡς καὶ ἡμεῖς ἀφήκαμεν}: el aoristo dice «como también nosotros hemos perdonado».
+
+{μὴ εἰσενέγκῃς} es la prohibición con {μή} y subjuntivo aoristo, de {εἰσφέρω} «llevar adentro». {ῥῦσαι} «libra» es imperativo aoristo medio de {ῥύομαι}.
+
+## El final
+
+{ἀπὸ τοῦ πονηροῦ} puede ser «del mal» o «del Maligno»: el genitivo es igual en neutro y en masculino.
+>
+v ἁγιάζω: santificar | to make holy | santificar
+v θέλημα: vontade | will | voluntad
+v ἐπιούσιος: de cada dia (sentido incerto) | daily (meaning uncertain) | de cada día (sentido incierto)
+v σήμερον: hoje | today | hoy
+v ὀφείλημα: dívida | debt | deuda
+v ὀφειλέτης: devedor | debtor | deudor
+v εἰσφέρω: levar para dentro | to bring in | llevar adentro
+v πειρασμός: tentação, provação | temptation, testing | tentación, prueba
+v ῥύομαι: livrar | to rescue | librar
+v ὡς: como | as, like | como
+r {-θήτω} é o imperativo aoristo passivo de «ele»: {ἁγιασθήτω}. | {-θήτω} is the aorist passive imperative for "he, it": {ἁγιασθήτω}. | {-θήτω} es el imperativo aoristo pasivo de «él»: {ἁγιασθήτω}.
+r Os pedidos afirmativos estão no imperativo; o negativo, em {μή} + subjuntivo aoristo. | The positive requests are imperatives; the negative one is {μή} + aorist subjunctive. | Las peticiones afirmativas están en imperativo; la negativa, en {μή} + subjuntivo aoristo.
+r Artigo + expressão com preposição descreve o nome: {ὁ ἐν τοῖς οὐρανοῖς}. | Article + phrase with a preposition describes the noun: {ὁ ἐν τοῖς οὐρανοῖς}. | Artículo + expresión con preposición describe al nombre: {ὁ ἐν τοῖς οὐρανοῖς}.
+n O pão {ἐπιούσιος} | The bread {ἐπιούσιος} | El pan {ἐπιούσιος} :: {ἐπιούσιος} é palavra raríssima, e seu sentido é discutido: «de hoje», «de amanhã», «necessário». A tradição latina antiga ajudou a fixar «de cada dia». | {ἐπιούσιος} is an extremely rare word and its meaning is debated: "for today", "for tomorrow", "necessary". Old Latin tradition helped to fix "daily". | {ἐπιούσιος} es una palabra rarísima, y su sentido se discute: «de hoy», «de mañana», «necesario». La antigua tradición latina ayudó a fijar «de cada día».
+x πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς, ἁγιασθήτω τὸ ὄνομά σου [MAT.6.9] :: pater hēmōn ho en tois ouranois, hagiasthētō to onoma sou :: Pai nosso que estás nos céus, santificado seja o teu nome. | Our Father in heaven, may your name be made holy. | Padre nuestro que estás en los cielos, santificado sea tu nombre.
+x ἐλθάτω ἡ βασιλεία σου, γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς [MAT.6.10] :: elthatō hē basileia sou, genēthētō to thelēma sou, hōs en ouranō kai epi gēs :: Venha o teu reino, faça-se a tua vontade, como no céu, também na terra. | May your kingdom come, may your will be done, as in heaven, so on earth. | Venga tu reino, hágase tu voluntad, como en el cielo, también en la tierra.
+x τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον [MAT.6.11] :: ton arton hēmōn ton epiousion dos hēmin sēmeron :: O nosso pão de cada dia nos dá hoje. | Give us today our daily bread. | Nuestro pan de cada día dánoslo hoy.
+x ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ [MAT.6.13] :: alla rhysai hēmas apo tou ponērou :: Mas livra-nos do mal. | But rescue us from evil. | Mas líbranos del mal.
+t Os verbos da oração | The verbs of the prayer | Los verbos de la oración
+h Forma | Form | Forma || Verbo | Verb | Verbo || Análise | Parsing | Análisis || Sentido | Meaning | Sentido
+- ἁγιασθήτω || ἁγιάζω || imperativo aoristo passivo, «ele» | aorist passive imperative, "it" | imperativo aoristo pasivo, «él» || seja santificado | may it be made holy | sea santificado
+- ἐλθάτω || ἔρχομαι || imperativo aoristo ativo, «ele» | aorist active imperative, "it" | imperativo aoristo activo, «él» || venha | may it come | venga
+- γενηθήτω || γίνομαι || imperativo aoristo passivo na forma, «ele» | aorist imperative, passive in form, "it" | imperativo aoristo pasivo en la forma, «él» || faça-se | may it be done | hágase
+- δός || δίδωμι || imperativo aoristo ativo, «tu» | aorist active imperative, "you" | imperativo aoristo activo, «tú» || dá | give | da
+- ἄφες || ἀφίημι || imperativo aoristo ativo, «tu» | aorist active imperative, "you" | imperativo aoristo activo, «tú» || perdoa | forgive | perdona
+- εἰσενέγκῃς || εἰσφέρω || subjuntivo aoristo ativo, «tu» | aorist active subjunctive, "you" | subjuntivo aoristo activo, «tú» || (não) leves para dentro | (do not) bring in | (no) lleves adentro
+- ῥῦσαι || ῥύομαι || imperativo aoristo médio, «tu» | aorist middle imperative, "you" | imperativo aoristo medio, «tú» || livra | rescue | libra
+? Por que {εἰσενέγκῃς} está no subjuntivo? | Why is {εἰσενέγκῃς} in the subjunctive? | ¿Por qué {εἰσενέγκῃς} está en subjuntivo? :: É pedido negativo com {μή} no aoristo. | It is a negative request with {μή} in the aorist. | Es petición negativa con {μή} en aoristo. ;; Vem depois de {ἵνα}. | It comes after {ἵνα}. | Va después de {ἵνα}. ;; É uma pergunta. | It is a question. | Es una pregunta. :: Para proibir no aoristo, o grego usa {μή} com subjuntivo na segunda pessoa. | To forbid in the aorist, Greek uses {μή} with the subjunctive in the second person. | Para prohibir en aoristo, el griego usa {μή} con subjuntivo en la segunda persona.
+_ Complete com «a nós», dativo: «τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ___ σήμερον». | Fill in "to us", dative: "τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ___ σήμερον". | Completa con «a nosotros», dativo: «τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ___ σήμερον». :: ἡμῖν :: «Nós» começa por {η}, não por {υ}. | "We" begins with {η}, not {υ}. | «Nosotros» empieza por {η}, no por {υ}. :: Quem recebe o pão vai no dativo plural: {ἡμῖν}. | The one who receives the bread is in the dative plural: {ἡμῖν}. | Quien recibe el pan va en dativo plural: {ἡμῖν}.
+? {ἐλθάτω ἡ βασιλεία σου} tem como sujeito: | The subject of {ἐλθάτω ἡ βασιλεία σου} is: | {ἐλθάτω ἡ βασιλεία σου} tiene como sujeto: :: ἡ βασιλεία σου ;; «tu», o Pai | "you", the Father | «tú», el Padre ;; «nós» | "we" | «nosotros» :: {-τω} é terceira pessoa, e {ἡ βασιλεία} é nominativo: «venha o teu reino». | {-τω} is third person, and {ἡ βασιλεία} is nominative: "may your kingdom come". | {-τω} es tercera persona, y {ἡ βασιλεία} es nominativo: «venga tu reino».
+& Ligue o verbo ao seu complemento ou sujeito na oração. | Match the verb with its object or subject in the prayer. | Une el verbo con su complemento o sujeto en la oración. :: ἁγιασθήτω = τὸ ὄνομά σου ;; γενηθήτω = τὸ θέλημά σου ;; δός = τὸν ἄρτον ;; ἄφες = τὰ ὀφειλήματα :: Os dois primeiros têm sujeito, em «ele»; os dois últimos têm objeto, no acusativo. | The first two have a subject, in the "it" form; the last two have an object, in the accusative. | Los dos primeros tienen sujeto, en «él»; los dos últimos tienen objeto, en acusativo.

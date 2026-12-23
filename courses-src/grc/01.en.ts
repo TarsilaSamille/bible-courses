@@ -2,235 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
-  title: T('The definite article'),
-  subtitle: T('ὁ, ἡ, τό — the most frequent word in the New Testament'),
-  section: T('The noun'),
-  body: C(`## What the article does
+  title: T('The alphabet and the marks'),
+  subtitle: T('α β γ δ ε … ω'),
+  section: T('Nouns and the article'),
+  bibleRef: ['JHN.1.1', 'MAT.1.1', 'REV.22.13'],
+  body: C(`New Testament Greek has 24 letters. You already know several: {α}, {ε}, {ι}, {κ}, {ο}, {τ}.
 
-In Koine Greek, the definite article {ὁ} (masculine), {ἡ} (feminine) and {τό} (neuter) accompanies the noun and agrees with it in gender, number and case. It is the most frequent word in the New Testament: nearly every major noun appears with the article — {ὁ θεός} "God", {ἡ βασιλεία} "the kingdom", {τὸ φῶς} "the light".
+## Letters that mislead
 
-Unlike English, Greek uses the article with proper names ({ὁ Ἰησοῦς} "Jesus"), with abstract concepts ({ἡ ἀλήθεια} "truth", {ἡ ἁμαρτία} "sin") and with words cited as examples. So when you read the Greek text, the article works like a signpost: where there is an article, there is a noun (or substantivized adjective) the author meant as determinate.
+{ρ} is r, not p. {ν} is n, not v. {η} is a long "e", and {ω} is a long "o". The letter s has two shapes: {σ} at the start and in the middle, {ς} at the end of a word. Both appear in {σοφός} (sophos) "wise".
 
-## The full declension
+## The sounds
 
-The article declines in every gender, number and case. Memorize this paradigm before anything else — it reappears, with small variations, in adjectives, pronouns and a good share of nominal endings.
+There is more than one way to pronounce Greek. This is the classroom way: {θ} sounds like "th" in "think", {φ} like f, {χ} like "ch" in Scottish "loch", and {γ} like "g" in "go". Before another {γ}, before {κ} or {χ}, {γ} sounds like n: {ἄγγελος} (angelos) "angel, messenger".
 
-In the singular, notice that masculine and neuter differ only in the nominative and accusative ({ὁ} vs {τό}, {τόν} vs {τό}); genitive and dative are identical in both genders. In the feminine, each case has its own form. Note also that the neuter accusative is always identical to the nominative — a rule holding for every neuter in the language, in any declension.
+## The breathings
 
-## The four cases, and what each one answers
+A word that begins with a vowel carries a mark. The smooth breathing has no sound: {ἀρχή} (archē) "beginning". The rough breathing is an h: {ἁμαρτία} (hamartia) "sin". On a diphthong the mark sits on the second vowel: {εὐαγγέλιον} (euangelion) "gospel".
 
-Greek does not mark subject, possession or recipient with a preposition: it marks them with the **ending**. There are four cases, and each one answers a different question.
+## Accents and punctuation
 
-**Nominative — who does the action?** It is the subject, and it matches the subject article: {ὁ λόγος} "the word" / *the Word* / *la Palabra*. In {ὁ λόγος ἦν}, what stands in the nominative is {ὁ λόγος}.
-
-**Genitive — of whom?** Possession, origin, relation: {λόγος τοῦ θεοῦ} "the word **of** God" / *the word **of** God* / *la palabra **de** Dios*. English and Portuguese settle this with "of"; Greek does it with the ending {τοῦ}.
-
-**Dative — to whom?** Recipient, interest, means: {λόγος τῷ θεῷ} "the word **to** God" / *the word **to** God* / *la palabra **a** Dios*. Mind this: the "to" usually disappears in translation — "the word God gave" is a dative rendered without any preposition.
-
-**Accusative — what?** It is the direct object: {τὸν λόγον} "I see **the** word" / *I see **the** word* / *veo **la** palabra*. It is the only one of the four that Portuguese normally keeps without a preposition, with the article when the object is determinate.
-
-The neuter catch: {τό} is nominative **and** accusative at the same time. The form tells you nothing — the function in the sentence does. Compare {θεὸς ἦν ὁ λόγος}, with {θεός} in the nominative (subject), and {ἐθεώρουν τὸν θεόν}, with {θεόν} in the accusative (object): same noun, different shapes purely because of the case.
-
-## Attributive or predicate?
-
-The position of the article decides the meaning of the adjective. When the adjective carries the article along, it qualifies the noun directly (attributive position): {ὁ λόγος ὁ ἀγαθός} or {ὁ ἀγαθὸς λόγος} "the good word". When the noun has the article but the adjective does not, the adjective becomes the predicate: {ὁ λόγος ἀγαθός} "the word is good".
-
-This distinction is one of the most useful exegetical tools in Greek: in {θεὸς ἦν ὁ λόγος} (John 1:1), {θεός} stands without the article (predicate — "the Word was divine") while {ὁ λόγος} has it (the determinate subject). The article tells you who is who in the sentence.
-
-## Four positions of the adjective, four senses
-
-The same word changes meaning according to its position relative to the article — and this holds for any noun, not only for the article:
-
-**A · Attributive** — {ὁ ἀγαθὸς λόγος} or {ὁ λόγος ὁ ἀγαθός} → "the good word"
-**B · Predicative** — {ὁ λόγος ἀγαθός} → "the word is good"
-**C · Genitive** — {ἡ ἀγαθὴ λέξις τοῦ θεοῦ} → "of the good word (of God)"
-**D · Vocative** — {ὁ ἀγαθὲ θεέ} → "O good God"
-
-**A · Attributive** is the common case: the adjective comes with its own article and qualifies the noun directly. It is the only one of the four with nothing to decide.
-
-**B · Predicative** is when the noun has an article and the adjective does not. The adjective stops qualifying and starts **asserting** something about the noun — which is why the translation gains a verb that is not in the Greek: {ἀγαθός} becomes "is good". Miss this and you read "the good word" where the Greek says "the word is good".
-
-**C · Genitive** happens between two nouns joined by the genitive: the second modifies the first. Note that {τοῦ θεοῦ} is genitive — the very ending of the genitive article in Table 1.
-
-**D · Vocative** is direct address: the article has no dedicated vocative form (Greek uses the interjection {ὦ}, "O", or the nominative itself), and for most nouns the nominative also serves as vocative — as with {ὁ θεός} in Heb 1.8, "O God" (while 2nd-declension masculine singular nouns take {-ε}, like {θεέ} or {κύριε}).
-
-## When English drops the article
-
-Not every Greek article becomes an English article. With proper names we usually omit it: {ὁ Παῦλος} is "Paul", not "the Paul". With abstracts it depends on context: {ἡ ζωή} may be "the life" or simply "life". And there is a use with no direct equivalent: the article can substantivize any word — {τὸ πιστεύειν} is "the believing", the infinitive treated as a noun. The translator decides case by case; the student only needs to recognize the structure.`),
+The acute {ά}, the grave {ὰ} and the circumflex {ᾶ} show the stressed syllable. The Greek semicolon is our question mark, and the raised dot works like a colon or a semicolon.`),
   vocab: [
-    V('ὁ', 'ὁ', 'the (masc. sg. art.)'),
-    V('ἡ', 'ὁ', 'the (fem. sg. art.)'),
-    V('τό', 'ὁ', 'the (neut. sg. art.)'),
-    V('τόν', 'ὁ', 'the (masc. acc. sg. art.)'),
-    V('τήν', 'ὁ', 'the (fem. acc. sg. art.)'),
-    V('οἱ', 'ὁ', 'the (masc. pl. art.)'),
-    V('αἱ', 'ὁ', 'the (fem. pl. art.)'),
-    V('τά', 'ὁ', 'the (neut. pl. art.)'),
-    V('θεός', 'θεός', 'God, god'),
-    V('λόγος', 'λόγος', 'word, speech'),
-    V('βασιλεία', 'βασιλεία', 'kingdom'),
-    V('ζωή', 'ζωή', 'life'),
-    V('φῶς', 'φῶς', 'light'),
-    V('υἱός', 'υἱός', 'son'),
-    V('πνεῦμα', 'πνεῦμα', 'spirit, wind'),
-    V('κόσμος', 'κόσμος', 'world'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What is the feminine nominative singular article?'),
-    options: [T('ὁ'), T('ἡ'), T('τό'), T('τήν')],
-    answer: 1,
-    hint: T('It is the form accompanying feminine nouns as subject.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T(
-        'Fill in the masculine accusative singular article: ___ λόγον ("the word", as object).',
-      ),
-      answer: 'τόν',
-      hint: T('Table 1: nominative {ὁ} → accusative with -ν.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In "ὁ λόγος ἀγαθός", the construction is…'),
-      options: [
-        T('Attributive: "the good word"'),
-        T('Predicate: "the word is good"'),
-        T('Genitive: "of the good word"'),
-        T('Vocative: "O good word"'),
-      ],
-      answer: 1,
-      hint: T('The adjective did not repeat the article — rule §2.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each form to its (singular) case.'),
-      pairs: [
-        { a: 'τοῦ', b: 'genitivo' },
-        { a: 'τῷ', b: 'dativo' },
-        { a: 'τῆς', b: 'genitivo fem.' },
-        { a: 'τόν', b: 'acusativo masc.' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('λόγος', 'λόγος', 'word'),
+    V('θεός', 'θεός', 'God'),
+    V('ἀρχή', 'ἀρχή', 'beginning'),
+    V('ἄγγελος', 'ἄγγελος', 'angel, messenger'),
+    V('ἁμαρτία', 'ἁμαρτία', 'sin'),
+    V('εὐαγγέλιον', 'εὐαγγέλιον', 'gospel, good news'),
+    V('σοφός', 'σοφός', 'wise'),
+    V('βίβλος', 'βίβλος', 'book'),
+    V('καί', 'καί', 'and'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The article agrees with its noun in gender, number and case — never translate it alone, always with the noun it accompanies.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Adjective WITH repeated article = attributive ("the good word"); adjective WITHOUT article beside an articulated noun = predicate ("the word is good").',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The genitive plural is τῶν in all three genders; the masculine and neuter dative plural is τοῖς. These forms recur in adjectives and pronouns.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Proper names and abstracts take the article in Greek ({ὁ Ἰησοῦς}, {ἡ ζωή}), even when the translation drops it.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'The article substantivizes any word: adjectives ({οἱ ἀγαθοί} "the good"), adverbs, phrases, even whole clauses.',
-      ),
-    },
+    { n: '1', text: T('{ς} stands at the end of a word; elsewhere use {σ}.') },
+    { n: '2', text: T('Rough breathing {ἁ}: an h. Smooth breathing {ἀ}: no sound.') },
+    { n: '3', text: T('{γγ} is read "ng", as in {ἄγγελος}.') },
   ],
   notes: [
-    {
-      label: T('Caution:'),
-      text: T(
-        'The nominative with the article can function as a vocative, i.e. as direct address: {ὁ θεός} in Heb 1:8 addresses God ("O God"), it does not describe him. Context decides.',
-      ),
-    },
-    {
-      label: T('Note:'),
-      text: T(
-        '{ὁ αὐτός} means "the same" — the adjective {αὐτός} with the article changes meaning entirely compared to predicate use. Such pronouns return in ch. 14.',
-      ),
-    },
+    { label: T('The iota under the letter'), text: T('In {ᾳ}, {ῃ} and {ῳ} there is a small iota under the vowel. It is not pronounced in this classroom reading, so the romanization leaves it out: {ἀρχῇ} (archē). But it tells forms apart, so look for it.') },
   ],
   examples: [
-    { text: '{ὁ θεός}', gloss: T('God (John 1:1: {θεὸς ἦν ὁ λόγος})') },
-    { text: '{ἡ βασιλεία}', gloss: T('the kingdom — {ἡ βασιλεία τοῦ θεοῦ} "the kingdom of God"') },
-    { text: '{τὸ φῶς}', gloss: T('the light — {τὸ φῶς τοῦ κόσμου} "the light of the world"') },
-    { text: '{ὁ υἱός}', gloss: T('the son — {ὁ υἱὸς τοῦ ἀνθρώπου} "the Son of Man"') },
-    { text: '{ἡ ζωή}', gloss: T('life — {ἐγώ εἰμι ἡ ζωή} "I am the life" (John 14:6)') },
-    { text: '{τὸ πνεῦμα}', gloss: T('the spirit — {τὸ πνεῦμα τὸ ἅγιον} "the Holy Spirit"') },
-    { text: '{ὁ λόγος ὁ ἀγαθός}', gloss: T('the good word (attributive: repeated article)') },
-    {
-      text: '{ὁ λόγος ἀγαθός}',
-      gloss: T('the word is good (predicate: no article on the adjective)'),
-    },
-    { text: '{οἱ μαθηταί}', gloss: T('the disciples (masculine nominative plural)') },
-    { text: '{ταῖς ἐκκλησίαις}', gloss: T('to the churches (feminine dative plural)') },
+    { text: 'Ἐν ἀρχῇ ἦν ὁ λόγος', translit: 'en archē ēn ho logos', gloss: T('In the beginning was the Word.') },
+    { text: 'Βίβλος γενέσεως Ἰησοῦ Χριστοῦ', translit: 'biblos geneseōs Iēsou Christou', gloss: T('Book of the origin of Jesus Christ') },
+    { text: 'ἡ ἀρχὴ καὶ τὸ τέλος', translit: 'hē archē kai to telos', gloss: T('the beginning and the end') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — The article, singular'),
-      head: [T('Case'), T('Masc.'), T('Fem.'), T('Neuter')],
-      rows: [
-        [T('Nominative'), '{ὁ}', '{ἡ}', '{τό}'],
-        [T('Genitive'), 'τοῦ', 'τῆς', 'τοῦ'],
-        [T('Dative'), 'τῷ', 'τῇ', 'τῷ'],
-        [T('Accusative'), '{τόν}', '{τήν}', '{τό}'],
-      ],
-    },
-    {
-      caption: T('Table 2 — The article, plural'),
-      head: [T('Case'), T('Masc.'), T('Fem.'), T('Neuter')],
-      rows: [
-        [T('Nominative'), '{οἱ}', '{αἱ}', '{τά}'],
-        [T('Genitive'), 'τῶν', 'τῶν', 'τῶν'],
-        [T('Dative'), 'τοῖς', 'ταῖς', 'τοῖς'],
-        [T('Accusative'), 'τούς', 'τάς', '{τά}'],
-      ],
-    },
-    {
-      caption: T('Table 3 — The four cases and what each one is equivalent to'),
-      head: [T('Case'), T('Question'), T('Equivalent to'), T('Greek example')],
-      rows: [
-        [
-          T('Nominative'),
-          T('who does the action?'),
-          T('the (subject)'),
-          '{ὁ λόγος} «a palavra / the Word / la Palabra»',
-        ],
-        [
-          T('Genitive'),
-          T('of whom?'),
-          T('of'),
-          '{λόγος τοῦ θεοῦ} «a palavra de Deus / the word of God / la palabra de Dios»',
-        ],
-        [
-          T('Dative'),
-          T('to whom?'),
-          T('a, para — to — a (omitido a veces)'),
-          '{λόγος τῷ θεῷ} «a palavra a Deus / the word to God / la palabra a Dios»',
-        ],
-        [
-          T('Accusative'),
-          T('what? (direct object)'),
-          T('the (object)'),
-          '{τὸν λόγον} «eu vejo a palavra / I see the word / veo la palabra»',
-        ],
-      ],
-    },
+    { caption: T('The 24 letters'), head: [T('Letter'), T('Name'), T('Romanization')], rows: [['Α α', T('alpha'), 'a'], ['Β β', 'beta', 'b'], ['Γ γ', T('gamma'), 'g'], ['Δ δ', 'delta', 'd'], ['Ε ε', T('epsilon'), 'e'], ['Ζ ζ', 'zeta', 'z'], ['Η η', 'eta', 'ē'], ['Θ θ', T('theta'), 'th'], ['Ι ι', 'iota', 'i'], ['Κ κ', T('kappa'), 'k'], ['Λ λ', 'lambda', 'l'], ['Μ μ', T('mu'), 'm'], ['Ν ν', T('nu'), 'n'], ['Ξ ξ', T('xi'), 'x'], ['Ο ο', T('omicron'), 'o'], ['Π π', 'pi', 'p'], ['Ρ ρ', T('rho'), 'r, rh'], ['Σ σ ς', 'sigma', 's'], ['Τ τ', 'tau', 't'], ['Υ υ', T('upsilon'), 'y, u'], ['Φ φ', T('phi'), 'ph'], ['Χ χ', T('chi'), 'ch'], ['Ψ ψ', 'psi', 'ps'], ['Ω ω', T('omega'), 'ō']] },
+    { caption: T('Common diphthongs'), head: [T('Diphthong'), T('Romanization'), T('Approximate sound')], rows: [['αι', 'ai', T('"ai" in "aisle"')], ['ει', 'ei', T('"ei" in "eight"')], ['οι', 'oi', T('"oi" in "oil"')], ['αυ', 'au', T('"ow" in "cow"')], ['ευ', 'eu', T('"e" + "oo", run together')], ['ου', 'ou', T('"oo" in "food"')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which of these words begins with an h sound?'), options: [T('ἀρχή'), T('ἁμαρτία'), T('ἄγγελος')], answer: 1, explanation: T('{ἁμαρτία} has the rough breathing on the alpha; the other two have the smooth one, which is silent.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write the word {λόγος} in Latin letters: ___'), answer: 'logos', hint: T('Five letters, one for each Greek letter.'), explanation: T('{λ} l, {ό} o, {γ} g, {ο} o, {ς} s: {λόγος} "word".') },
+    { kind: 'choose', prompt: T('What does the mark {;} show at the end of a Greek sentence?'), options: [T('a command'), T('a question'), T('a list that goes on')], answer: 1, explanation: T('The Greek semicolon corresponds to our question mark.') },
+    { kind: 'match', prompt: T('Match the letter with its romanization.'), pairs: [{ a: 'θ', b: 'th' }, { a: 'φ', b: 'ph' }, { a: 'χ', b: 'ch' }, { a: 'ψ', b: 'ps' }], answer: [0, 1, 2, 3], explanation: T('Each is a single letter in Greek but takes two in Latin letters.') },
   ],
 };

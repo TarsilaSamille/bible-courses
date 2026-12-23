@@ -2,169 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 22,
-  title: T('Particípio presente'),
-  subtitle: T('λύων, λύουσα, λῦον: o verbo que declina'),
+  title: T('O particípio presente'),
+  subtitle: T('λύων, λύουσα, λῦον'),
   section: T('O verbo'),
-  body: C(`## A forma mais usada do Novo Testamento
+  bibleRef: ['JHN.3.16', 'MRK.1.16', 'MRK.1.3', 'JHN.9.25'],
+  body: C(`O particípio é verbo e adjetivo ao mesmo tempo. Tem tempo e voz, e também gênero, número e caso.
 
-O particípio presente é a forma verbal mais frequente do Novo Testamento depois do indicativo: {λέγων}, {πιστεύων}, {ἀκούοντες}, {ὤν}. Ele usa o tema do presente e indica ação simultânea à do verbo principal — «dizendo», «crendo», «sendo». Quem domina este capítulo lê metade das frases subordinadas do texto.
+## As formas
 
-## Morfologia: dois modelos
+{λύων} é masculino, {λύουσα} feminino, {λῦον} neutro. O masculino e o neutro seguem a terceira declinação, com {-οντ-}: {λύοντος}, {λύοντι}, {λύοντα}. O feminino segue a primeira: {λυούσης}, {λυούσῃ}, {λύουσαν}. O médio-passivo é em {-μενος}: {λυόμενος}, {λυομένη}, {λυόμενον}. De {εἰμί}: {ὤν}, {οὖσα}, {ὄν}.
 
-O particípio ativo segue a 3ª declinação no masculino e no neutro, e a 1ª no feminino. Tema {λυοντ-}: nominativo {λύων} (masc.), {λύουσα} (fem.), {λῦον} (neutro); genitivo {λύοντος}, {λυούσης}, {λύοντος}; plural {λύοντες}, {λύουσαι}, {λύοντα}. O {-ντ-} do tema aparece em todos os casos menos no nominativo masculino singular — a regra de ouro do cap. 13 aplicada ao verbo.
+## Com artigo
 
-O particípio médio é manso: declina-se como adjetivo 2-1-2 (cap. 4): {λυόμενος, λυομένη, λυόμενον}, genitivo {λυομένου, λυομένης, λυομένου}. Verbos depoentes usam-no com sentido ativo: {ἐρχόμενος} «vindo», {πορευόμενος} «indo», {ἀποκρινόμενος} «respondendo».
+Designa quem faz a ação: {πᾶς ὁ πιστεύων} «todo aquele que crê».
 
-## Os três empregos (com os oito usos circunstanciais)
+## Sem artigo
 
-Primeiro, adjetival: concorda com o substantivo e o qualifica — {ὁ λόγος ὁ μένων} «a palavra que permanece» (Jo 5.38). Segundo, substantivado com artigo: {ὁ πιστεύων} «o que crê», {οἱ ἀκούοντες} «os que ouvem», {τὰ ὄντα} «as coisas existentes».
+Em geral diz as circunstâncias: {παράγων εἶδεν} «passando, viu». O particípio concorda com quem faz a ação: em {παράγων}, com o sujeito de {εἶδεν}.
 
-Terceiro, o circunstancial (adverbial) — o mais rico. Sem conjunção, o particípio comprime uma oração inteira, e o contexto diz qual: temporal ({πορευόμενοι ἐκήρυσσον} «indo, pregavam» = «enquanto iam»), causal ({εἰδὼς ὅτι} «sabendo que» = «porque sabia»), concessivo ({ὢν υἱός} «sendo Filho, ainda assim…», Hb 5.8), condicional, modal ({χαίροντες} «com alegria»), final, de meio e de circunstância concomitante ({ἦλθεν κηρύσσων} «veio pregando»).
+## O tempo
 
-## O presente simultâneo
-
-Regra de tempo relativo: o particípio presente é simultâneo ao verbo principal, seja ele qual for. {λέγων} acompanha verbos de dizer no mesmo instante; {βλέποντες οὐ βλέπουσιν} «vendo, não veem» (Mt 13.13, presente + presente); {πιστεύων ἔχει} «quem crê tem» (Jo 3.36, crer e ter simultâneos). Se a ação é anterior, o grego usa o aoristo (cap. 22) — a escolha do tempo do particípio é informação, não enfeite.`),
+O particípio presente costuma acompanhar o verbo principal no mesmo momento, seja qual for o tempo desse verbo. O sentido pode ser «enquanto», «porque», «embora»: em {τυφλὸς ὢν ἄρτι βλέπω}, «cego que eu era, agora vejo», quem mostra o contraste é o contexto.`),
   vocab: [
-    V('λύων', 'λύω', 'o que liberta'),
-    V('λύουσα', 'λύω', 'a que liberta'),
-    V('λῦον', 'λύω', 'o que liberta (neut.)'),
-    V('λύοντος', 'λύω', 'do que liberta'),
-    V('λύοντες', 'λύω', 'os que libertam'),
-    V('λυόμενος', 'λύω', 'libertando-se'),
-    V('πιστεύων', 'πιστεύω', 'o que crê'),
-    V('ἀκούοντες', 'ἀκούω', 'os que ouvem'),
-    V('λέγων', 'λέγω', 'dizendo'),
-    V('ὤν', 'εἰμί', 'sendo'),
-    V('ὄντος', 'εἰμί', 'de sendo'),
-    V('ἐρχόμενος', 'ἔρχομαι', 'vindo'),
-    V('μένων', 'μένω', 'permanecendo'),
-    V('κηρύσσων', 'κηρύσσω', 'pregando'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«λύοντος» está em que caso, e por quê?'),
-    options: [
-      T('Genitivo (tema -ντ- da 3ª declinação)'),
-      T('Dativo (iota subscrito)'),
-      T('Acusativo plural'),
-      T('Nominativo feminino'),
-    ],
-    answer: 0,
-    hint: T('O -ντ- do tema aparece fora do nominativo — regra §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete o nominativo feminino: λύου___ («a que liberta»).'),
-      answer: 'σα',
-      hint: T('Feminino da 1ª declinação: -σα.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('«ἦλθεν κηρύσσων» (Mc 1.39): o particípio é…'),
-      options: [
-        T('Circunstancial concomitante («veio pregando»)'),
-        T('Genitivo absoluto'),
-        T('Substantivado'),
-        T('Predicativo do objeto'),
-      ],
-      answer: 0,
-      hint: T('Mesmo sujeito, ação simultânea que acompanha — regra §4.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada forma à sua análise.'),
-      pairs: [
-        { a: 'λύοντος', b: 'gen. masc.' },
-        { a: 'λύουσα', b: 'nom. fem.' },
-        { a: 'λυόμενον', b: 'ac. médio' },
-        { a: 'ὄντα', b: 'ac. de εἰμί' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('πᾶς', 'πᾶς', 'todo'),
+    V('παράγω', 'παράγω', 'passar'),
+    V('βοάω', 'βοάω', 'clamar'),
+    V('θάλασσα', 'θάλασσα', 'mar'),
+    V('ὤν', 'εἰμί', 'sendo, estando'),
+    V('ζῶν', 'ζάω', 'que vive, vivo'),
+    V('ἐρχόμενος', 'ἔρχομαι', 'que vem'),
+    V('παρά', 'παρά', 'junto a (com acusativo)'),
+    V('εἰς', 'εἰς', 'para, em (com acusativo)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Particípio ativo presente: tema + -ντ- (3ª declinação no masc./neutro, 1ª no fem.). O -ντ- some só no nominativo masc. sg.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Particípio médio: 2-1-2 manso ({-μενος, -μενη, -μενον}). Depoentes usam-no com sentido ativo.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Tempo relativo: presente = simultâneo ao verbo principal, qualquer que seja o tempo dele.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Três empregos: adjetival, substantivado (com artigo) e circunstancial (oito usos, sem conjunção).',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'O particípio concorda com o dono da ação em gênero, número e caso — a pista para achar o sujeito dele.',
-      ),
-    },
+    { n: '1', text: T('Masculino e neutro com {-οντ-}; feminino com {-ουσ-}.') },
+    { n: '2', text: T('Médio-passivo: {-μενος}, {-μένη}, {-μενον}, como {ἀγαθός}.') },
+    { n: '3', text: T('Com artigo, o particípio designa alguém; sem artigo, em geral descreve a circunstância.') },
   ],
   notes: [
-    {
-      label: T('Genitivo absoluto:'),
-      text: T(
-        'Se o dono da ação do particípio NÃO é o sujeito da oração, ele vem em genitivo absoluto — construção do próximo capítulo. {λύοντος αὐτοῦ} «enquanto ele libertava».',
-      ),
-    },
-    {
-      label: T('ὤν onipresente:'),
-      text: T(
-        'O particípio de {εἰμί} ({ὤν, οὖσα, ὄν}, gen. {ὄντος}) aparece em fórmulas como {τὰ ὄντα} «as coisas existentes» (Rm 4.17) e {ὁ ὢν} «o que é» (Ap 1.4). Decore o paradigma inteiro.',
-      ),
-    },
+    { label: T('Uma forma igual ao verbo'), text: T('{λύουσιν} pode ser «eles soltam» ou o dativo plural do particípio, «aos que soltam». Em João 1:12, {τοῖς πιστεύουσιν} tem artigo: é o particípio, «aos que creem».') },
   ],
   examples: [
-    { text: '{ὁ πιστεύων}', gloss: T('o que crê (substantivado; Jo 3.16)') },
-    { text: '{οἱ ἀκούοντες}', gloss: T('os que ouvem (plural substantivado)') },
-    { text: '{ἦλθεν κηρύσσων}', gloss: T('veio pregando (concomitante; Mc 1.39)') },
-    { text: '{βλέποντες οὐ βλέπουσιν}', gloss: T('vendo, não veem (Mt 13.13)') },
-    { text: '{πιστεύων ἔχει}', gloss: T('quem crê tem (simultâneo; Jo 3.36)') },
-    { text: '{ὢν υἱός}', gloss: T('sendo Filho (concessivo; Hb 5.8)') },
-    { text: '{ὁ λόγος ὁ μένων}', gloss: T('a palavra que permanece (adjetival; Jo 5.38)') },
-    { text: '{πορευόμενοι ἐκήρυσσον}', gloss: T('indo, pregavam (temporal; Mc 16.20)') },
-    { text: '{λέγων αὐτοῖς}', gloss: T('dizendo-lhes (transição narrativa)') },
-    { text: '{ἐρχόμενος πρὸς αὐτόν}', gloss: T('vindo ter com ele (depoente; Jo 3.2)') },
+    { text: 'ἵνα πᾶς ὁ πιστεύων εἰς αὐτὸν … ἔχῃ ζωὴν αἰώνιον', translit: 'hina pas ho pisteuōn eis auton … echē zōēn aiōnion', gloss: T('para que todo aquele que nele crê tenha vida eterna') },
+    { text: 'παράγων παρὰ τὴν θάλασσαν τῆς Γαλιλαίας εἶδεν Σίμωνα', translit: 'paragōn para tēn thalassan tēs Galilaias eiden Simōna', gloss: T('Passando junto ao mar da Galileia, viu Simão.') },
+    { text: 'φωνὴ βοῶντος ἐν τῇ ἐρήμῳ', translit: 'phōnē boōntos en tē erēmō', gloss: T('Voz de alguém que clama no deserto.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Particípio presente ativo de λύω'),
-      head: [T('Caso'), T('Masc.'), T('Fem.'), T('Neutro')],
-      rows: [
-        [T('Nominativo'), '{λύων}', '{λύουσα}', '{λῦον}'],
-        [T('Genitivo'), '{λύοντος}', 'λυούσης', '{λύοντος}'],
-        [T('Dativo'), 'λύοντι', 'λυούσῃ', 'λύοντι'],
-        [T('Acusativo'), 'λύοντα', 'λύουσαν', '{λῦον}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Particípio presente médio de λύω'),
-      head: [T('Caso'), T('Masc.'), T('Fem.'), T('Neutro')],
-      rows: [
-        [T('Nominativo'), '{λυόμενος}', '{λυομένη}', '{λυόμενον}'],
-        [T('Genitivo'), 'λυομένου', 'λυομένης', 'λυομένου'],
-        [T('Acusativo'), 'λυόμενον', 'λυομένην', '{λυόμενον}'],
-      ],
-    },
+    { caption: T('O particípio presente ativo'), head: [T('Caso'), T('Masculino'), T('Feminino'), T('Neutro')], rows: [[T('nominativo singular'), 'λύων', 'λύουσα', 'λῦον'], [T('genitivo singular'), 'λύοντος', 'λυούσης', 'λύοντος'], [T('dativo singular'), 'λύοντι', 'λυούσῃ', 'λύοντι'], [T('acusativo singular'), 'λύοντα', 'λύουσαν', 'λῦον'], [T('nominativo plural'), 'λύοντες', 'λύουσαι', 'λύοντα'], [T('genitivo plural'), 'λυόντων', 'λυουσῶν', 'λυόντων'], [T('dativo plural'), 'λύουσι(ν)', 'λυούσαις', 'λύουσι(ν)'], [T('acusativo plural'), 'λύοντας', 'λυούσας', 'λύοντα']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Em {φωνὴ βοῶντος}, por que o particípio está no genitivo?'), options: [T('Concorda com {φωνή}.'), T('É «de alguém que clama».'), T('É o objeto do verbo.')], answer: 1, explanation: T('{φωνή} é nominativo feminino; {βοῶντος} é genitivo masculino e diz de quem é a voz.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Ponha {πιστεύω} no particípio presente, masculino plural: «οἱ ___» («os que creem»).'), answer: 'πιστεύοντες', hint: T('Compare com {λύοντες}.'), explanation: T('Nominativo plural da terceira declinação: {-οντ-} + {-ες}.') },
+    { kind: 'choose', prompt: T('Em {παράγων … εἶδεν Σίμωνα}, quem passava?'), options: [T('Simão'), T('o sujeito de {εἶδεν}'), T('o texto não mostra')], answer: 1, explanation: T('{παράγων} é nominativo, como o sujeito. {Σίμωνα} é acusativo.') },
+    { kind: 'match', prompt: T('Ligue o artigo ao particípio que concorda.'), pairs: [{ a: 'ὁ', b: 'λύων' }, { a: 'ἡ', b: 'λύουσα' }, { a: 'τοῦ', b: 'λύοντος' }, { a: 'τούς', b: 'λύοντας' }], answer: [0, 1, 2, 3], explanation: T('Artigo e particípio têm o mesmo gênero, número e caso.') },
   ],
 };

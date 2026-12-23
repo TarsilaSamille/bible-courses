@@ -2,173 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 17,
-  title: T('Comparatives and reading: Mark 1'),
-  subtitle: T('μείζων, πλείων, κρείττων — and the first continuous reading'),
+  title: T('Comparing, and a reading: Mark 1:7-8'),
+  subtitle: T('ἰσχυρός, ἰσχυρότερος; μέγας, μείζων'),
   section: T('The verb'),
-  body: C(`## Comparing in Greek
+  bibleRef: ['MRK.1.7-8', 'JHN.14.28', 'MAT.11.11'],
+  body: C(`The comparative says "stronger", "greater".
 
-The regular comparative joins {-τερος, -τερα, -ον} to the adjective stem: {μικρός} → {μικρότερος} "smaller", {ἰσχυρός} → {ἰσχυρότερος} "stronger", {σοφός} → {σοφώτερος} "wiser". The superlative joins {-τατος, -τάτη, -ον}: {μικρότατος} "least", {ἁγιώτατος} "most holy" (Jude 20, {τῇ ἁγιωτάτῃ πίστι} "your most holy faith"). Declension follows ch. 4's 2-1-2.
+## The form
 
-The comparison's second term goes to the genitive ({μείζων μου} "greater than I") or comes with {ἤ} "than" + same case. The genitive of comparison is elegant and frequent: {ὁ πατήρ μου μείζων μού ἐστιν} "my Father is greater than I" (John 14:28).
+The regular one is {-τερος}: {ἰσχυρός} "strong", {ἰσχυρότερος} "stronger". {μέγας} "great" has {μείζων} "greater", {πολύς} "much" has {πλείων} "more", {ἀγαθός} has {κρείττων} "better".
 
-## The irregulars you already met
+## "Than"
 
-The most-used adjectives escape the rule — and you have stumbled on them already: {μέγας} → {μείζων} "greater" (superlative {μέγιστος}), {πολύς} → {πλείων} "more" ({πλεῖστοι} "very many"), {ἀγαθός} → {κρείττων} "better" ({κράτιστος} "most excellent" — Theophilus's title in Luke 1:3, {κράτιστε}), {κακός} → {χείρων} "worse" (2 Tim 3:13, {ἐπὶ τὸ χεῖρον} "from bad to worse"), {μικρός} → {ἐλάττων} "lesser" beside regular {μικρότερος}.
+The second term goes in the genitive: {μείζων μου} "greater than I". Greek also uses {ἤ} "than", with the same case on both sides.
 
-The Greek superlative also has elative use — no comparison, just intensity: {ἐλάχιστος} "very small", {πρῶτος} "first of all". Facing a superlative with no second term, translate with "very" or "-est".
+## The reading
 
-## Guided reading: Mark 1:2-11
+John the Baptist speaks in Mark 1:7: {ἔρχεται ὁ ἰσχυρότερός μου ὀπίσω μου}. The verb {ἔρχεται} comes first. The subject is the comparative with an article, "the stronger one". The first {μου} is the term of comparison, "than I"; the second depends on {ὀπίσω} "after".
 
-Time to read continuous text. Mark 1 opens with Isaiah and closes with the baptism — and nearly all of chs. 1–15's grammar appears in these verses. Read slowly, recognizing each form.
-
-{Ἰδοὺ ἀποστέλλω τὸν ἄγγελόν μου πρὸ προσώπου σου} — "Behold, I send my messenger before you": present ({ἀποστέλλω}) with future force, accusative as object, possessive enclitic {μου}.
-
-{φωνὴ βοῶντος ἐν τῇ ἐρήμῳ} — "a voice of one crying in the wilderness": substantivized participle in the genitive ({βοῶντος}, from {βοάω}), dative of place.
-
-{Ἑτοιμάσατε τὴν ὁδὸν κυρίου} — "Prepare the way of the Lord": aorist plural imperative, genitive of possession.
-
-{ἐγένετο Ἰωάννης βαπτίζων} — "John appeared baptizing": middle aorist of {γίνομαι} + present participle (simultaneous action).
-
-{σὺ εἶ ὁ υἱός μου ὁ ἀγαπητός} — "you are my Son, the beloved": emphatic pronoun + predicate with repeated article (ch. 4!).`),
+Verse 8 has two contrasts. {ἐγώ} stands against {αὐτός}, and {ἐβάπτισα}, an aorist, against {βαπτίσει}, a future: the stem {βαπτι-}, a {σ} and the endings of the present. The means changes too: {ὕδατι} "with water", a dative without preposition, and {ἐν πνεύματι ἁγίῳ} "in the Holy Spirit".`),
   vocab: [
+    V('ἰσχυρός', 'ἰσχυρός', 'strong'),
+    V('μέγας', 'μέγας', 'great, large'),
     V('μείζων', 'μέγας', 'greater'),
-    V('μέγιστος', 'μέγας', 'greatest'),
-    V('πλείων', 'πολύς', 'more'),
-    V('κρείττων', 'ἀγαθός', 'better'),
-    V('χείρων', 'κακός', 'worse'),
-    V('ἐλάττων', 'μικρός', 'lesser'),
-    V('μικρότερος', 'μικρός', 'smaller (reg.)'),
-    V('ἤ', 'ἤ', 'than, or'),
-    V('Ἰδοὺ', 'ὁράω', 'behold!'),
-    V('ἄγγελος', 'ἄγγελος', 'messenger, angel'),
-    V('ἔρημος', 'ἔρημος', 'wilderness'),
-    V('βοάω', 'βοάω', 'to cry out'),
-    V('ἑτοιμάζω', 'ἑτοιμάζω', 'to prepare'),
-    V('ἀγαπητός', 'ἀγαπητός', 'beloved'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"μείζων μου" uses the genitive because…'),
-    options: [
-      T('It is genitive of comparison (second term)'),
-      T('Every comparative governs possessive genitive'),
-      T('μου is always genitive'),
-      T('It is dative of interest'),
-    ],
-    answer: 0,
-    hint: T("Comparison's second term: genitive or ἤ — rule §2."),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('"κράτιστε Θεόφιλε" (Luke 1:3) is…'),
-      options: [
-        T('Superlative vocative (honorific title)'),
-        T('Comparative nominative'),
-        T('Genitive of comparison'),
-        T('Accusative of duration'),
-      ],
-      answer: 0,
-      hint: T('κράτιστος = superlative of ἀγαθός; final -ε = vocative.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete the regular comparative: μικρ___ ("smaller").'),
-      answer: 'ότερος',
-      hint: T('Regular comparative suffix: -τερος.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each comparative to its positive.'),
-      pairs: [
-        { a: 'μείζων', b: 'μέγας' },
-        { a: 'πλείων', b: 'πολύς' },
-        { a: 'κρείττων', b: 'ἀγαθός' },
-        { a: 'χείρων', b: 'κακός' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('πολύς', 'πολύς', 'much, many'),
+    V('μικρός', 'μικρός', 'small'),
+    V('ὀπίσω', 'ὀπίσω', 'behind, after'),
+    V('ἱκανός', 'ἱκανός', 'worthy, sufficient'),
+    V('ἱμάς', 'ἱμάς', 'strap, thong'),
+    V('ὑπόδημα', 'ὑπόδημα', 'sandal'),
+    V('ἤ', 'ἤ', 'or; than'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Regular comparative: -τερος; superlative: -τατος. 2-1-2 declension, like the positive.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Second term: genitive ({μείζων μου}) or ἤ + same case. With no second term, superlative = elative ("very").',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Five irregulars rule the text: {μείζων}, {πλείων}, {κρείττων}, {χείρων}, {ἐλάττων}. Memorize all five.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'In continuous reading, each form must be recognized — not translated word by word. Flow before precision.',
-      ),
-    },
+    { n: '1', text: T('Regular comparative: {-τερος}, {-τέρα}, {-τερον}.') },
+    { n: '2', text: T('"Than": genitive, or {ἤ} with the same case.') },
+    { n: '3', text: T('A dative without preposition can show the means: {ὕδατι} "with water".') },
   ],
   notes: [
-    {
-      label: T('Reading method:'),
-      text: T(
-        'On the first continuous reading, underline only what you recognize (articles, cases, tenses) and guess the rest from context. On the second, check vocabulary. Reading Greek is recognize first, translate second.',
-      ),
-    },
-    {
-      label: T('μᾶλλον:'),
-      text: T(
-        'The adverb {μᾶλλον} "more, rather" makes comparisons with no adjective: {μᾶλλον ἤ} "rather than". Paul uses it in dilemmas (to live or depart, Phil 1:23).',
-      ),
-    },
+    { label: T('Comparative with superlative sense'), text: T('In the New Testament the comparative sometimes stands for "the most… of all". In Mark 9:34 the disciples argue about {τίς μείζων}, "who was the greatest".') },
   ],
   examples: [
-    { text: '{μείζων μου}', gloss: T('greater than I (genitive of comparison)') },
-    {
-      text: '{ὁ πατήρ μου μείζων μού ἐστιν}',
-      gloss: T('my Father is greater than I (John 14:28)'),
-    },
-    { text: '{κράτιστε Θεόφιλε}', gloss: T('most excellent Theophilus (vocative; Luke 1:3)') },
-    { text: '{πλεῖον}', gloss: T('more (substantivized neuter; Matt 5:20)') },
-    { text: '{ἐπὶ τὸ χεῖρον}', gloss: T('from bad to worse (2 Tim 3:13)') },
-    { text: '{Ἰδοὺ ἀποστέλλω}', gloss: T('behold, I send (futuristic present; Mark 1:2)') },
-    { text: '{φωνὴ βοῶντος}', gloss: T('voice of one crying (participle; Mark 1:3)') },
-    { text: '{Ἑτοιμάσατε}', gloss: T('prepare! (aorist imperative; Mark 1:3)') },
-    { text: '{ἐγένετο Ἰωάννης}', gloss: T('John appeared (middle aorist; Mark 1:4)') },
-    { text: '{σὺ εἶ ὁ υἱός μου}', gloss: T('you are my Son (Mark 1:11)') },
+    { text: 'ἔρχεται ὁ ἰσχυρότερός μου ὀπίσω μου', translit: 'erchetai ho ischyroteros mou opisō mou', gloss: T('After me comes the one who is stronger than I.') },
+    { text: 'οὗ οὐκ εἰμὶ ἱκανὸς κύψας λῦσαι τὸν ἱμάντα τῶν ὑποδημάτων αὐτοῦ', translit: 'hou ouk eimi hikanos kypsas lysai ton himanta tōn hypodēmatōn autou', gloss: T('whose sandal strap I am not worthy to stoop down and untie') },
+    { text: 'ἐγὼ ἐβάπτισα ὑμᾶς ὕδατι, αὐτὸς δὲ βαπτίσει ὑμᾶς ἐν πνεύματι ἁγίῳ', translit: 'egō ebaptisa hymas hydati, autos de baptisei hymas en pneumati hagiō', gloss: T('I baptized you with water, but he will baptize you in the Holy Spirit.') },
+    { text: 'ὁ πατὴρ μείζων μού ἐστιν', translit: 'ho patēr meizōn mou estin', gloss: T('The Father is greater than I.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Regular comparative and superlative'),
-      head: [T('Positive'), T('Comparative'), T('Superlative')],
-      rows: [
-        ['{μικρός}', '{μικρότερος}', 'μικρότατος'],
-        ['{ἰσχυρός}', '{ἰσχυρότερος}', 'ἰσχυρότατος'],
-        ['{σοφός}', '{σοφώτερος}', 'σοφώτατος'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Essential irregulars'),
-      head: [T('Positive'), T('Comparative'), T('Superlative')],
-      rows: [
-        ['{μέγας}', '{μείζων}', 'μέγιστος'],
-        ['{πολύς}', '{πλείων}', 'πλεῖστος'],
-        ['{ἀγαθός}', '{κρείττων}', 'κράτιστος'],
-        ['{κακός}', '{χείρων}', 'χείριστος'],
-        ['{μικρός}', '{ἐλάττων}', 'ἐλάχιστος'],
-      ],
-    },
+    { caption: T('Comparatives'), head: [T('Adjective'), T('Comparative'), T('Meaning')], rows: [['ἰσχυρός', 'ἰσχυρότερος', T('stronger')], ['μικρός', 'μικρότερος', T('smaller')], ['μέγας', 'μείζων', T('greater')], ['πολύς', 'πλείων', T('more')], ['ἀγαθός', 'κρείττων', T('better')], ['κακός', 'χείρων', T('worse')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('In {ὁ πατὴρ μείζων μού ἐστιν}, why is {μου} in the genitive?'), options: [T('It is possession: "my".'), T('It is the object of the verb.'), T('It is the term of comparison: "than I".')], answer: 2, explanation: T('After a comparative, the genitive alone means "than".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Form the comparative of {μικρός}, masculine nominative: ___'), answer: 'μικρότερος', hint: T('It is regular, like that of {ἰσχυρός}.'), explanation: T('Stem {μικρο-} + {-τερος}: "smaller".') },
+    { kind: 'choose', prompt: T('In Mark 1:8, {βαπτίσει} is:'), options: [T('aorist, "he baptized"'), T('present, "he baptizes"'), T('future, "he will baptize"')], answer: 2, explanation: T('It has {σ} and the ending {-ει}, with no augment. The present would be {βαπτίζει}.') },
+    { kind: 'match', prompt: T('Match the adjective with its comparative.'), pairs: [{ a: 'μέγας', b: 'μείζων' }, { a: 'πολύς', b: 'πλείων' }, { a: 'ἀγαθός', b: 'κρείττων' }, { a: 'ἰσχυρός', b: 'ἰσχυρότερος' }], answer: [0, 1, 2, 3], explanation: T('The first three are irregular, like "better" from "good"; the last follows the rule.') },
   ],
 };

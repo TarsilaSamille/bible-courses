@@ -3,184 +3,58 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 16,
   title: T('El perfecto'),
-  subtitle: T('λέλυκα, γέγραπται: el pasado aún vigente'),
+  subtitle: T('πεπίστευκα, γέγραπται, τετέλεσται'),
   section: T('El verbo'),
-  body: C(`## Estado presente, acción pasada
+  bibleRef: ['JHN.11.27', 'JHN.19.30', '2TI.4.7', 'JHN.20.18', 'MAT.4.4'],
+  body: C(`El perfecto mira a un estado presente que resulta de algo anterior.
 
-El perfecto griego fusiona dos tiempos en uno: describe un estado presente resultante de una acción pasada.{γέγραπται} "está escrito": alguien escribió (pasado) y el texto sigue siendo válido (presente).{ἕστηκα} "Estoy de pie" - Me levanté (pasado) y permanezco (presente).{οἶδα} "Lo sé" - Vi (pasado) y sé (presente).
+## La forma
 
-De ahí que el perfecto traduzca tan bien las fórmulas de autoridad: {γέγραπται} (Mateo 4:4) no informa que "escribieron", sino que "está escrito y es vinculante";{εἴρηκα} "He dicho" (Juan 14:25) sella la palabra como definitiva;{πεπίστευκα} “He creído y creo” (Juan 6:69) confiesa la fe permanente.
+La primera consonante se repite con {ε}, y en el activo entra una {κ}: {λύω}, {λέλυκα}; {πιστεύω}, {πεπίστευκα} «he creído y creo». Esa repetición se llama reduplicación. Las consonantes {φ}, {θ}, {χ} se repiten como {π}, {τ}, {κ}: {φανερόω}, {πεφανέρωκα}. El verbo que empieza por vocal la alarga.
 
-## Reduplicación
+## El sentido
 
-La marca del perfecto es la reduplicación: la consonante inicial se repite con {ε}.{λυ-} → {λε-λυ-κα};{γραφ-} → {γε-γραφ-α};{πεμπ-} → {πε-πομφ-α} (con la consonante no aspirada coincidente: φ→π, θ→τ, χ→κ).Los verbos con inicial de vocal se alargan en lugar de reduplicarse ({ἀγαπάω} → {ἠγάπηκα});Los verbos {ζ} y los compuestos de preposición usan aumento + reduplicación interna ({ζητέω} → {ἐζήτηκα}).
+{γέγραπται} es «está escrito»: fue escrito, y el texto está ahí. {τετέλεσται} es «está cumplido». La traducción varía: «he creído», «creo», «está escrito». Elige por el contexto.
 
-Las terminaciones activas son propias: {-κα, -κας, -κε, -καμεν, -κατε, -κασι}.El infinitivo {λελυκέναι} y el participio {λελυκώς, λελυκυῖα, λελυκός} completan el sistema: el participio perfecto, declinado como adjetivo, pinta los estados resultantes ({ἑστώς} "de pie", Hechos7:55).
+## Perfecto y aoristo
 
-## Los tiempos del sistema perfecto
+El aoristo {ἔγραψα} cuenta el hecho: «escribí». El perfecto {γέγραφα} pone la atención en el resultado.
 
-El sistema tiene tres tiempos.El perfecto ({λέλυκα}) es el estado presente.El pluscuamperfecto ({ἐλελύκειν}) es el estado pasado: "había desatado / estaba desatado", con terminaciones aumentadas y secundarias, como un imperfecto del perfecto.El futuro perfecto ("habré desatado") es extremadamente raro en el Nuevo Testamento y puede ignorarse en la lectura.
+## Perfectos sin {κ}
 
-En la voz media, el perfecto no necesita conectivos: raíz + terminaciones medias directamente ({λέλυμαι, λέλυσαι, λέλυται, λελύμεθα, λέλυσθε, λέλυνται}).{γέγραπται} y {πεπλήρωται} "se ha cumplido" son los dos ejemplos que encontrarás semanalmente.El sistema pasivo medio completo espera el cap.20.
-
-## Perfectos convertidos en presente
-
-Algunos perfectos lexicalizados con sentido presente y vida propia: {οἶδα} "Lo sé" (cap. 11), {ἕστηκα} "Estoy de pie" (cap. 12), {πέποιθα} "Confío" (de {πείθω}, "haber sido persuadido" = "confiar"),{γέγονα} "Me he convertido en / soy" (de {γίνομαι}), {μέμνημαι} "Recuerdo" (en medio, de {μιμνήσκω}).Demuestran la lógica del tiempo: el perfecto describe estados tan bien que algunos se convirtieron en estados permanentes de la lengua.`),
+Algunos no tienen {κ}: {γέγονα} de {γίνομαι}, {ἀκήκοα} «he oído» de {ἀκούω}. {ἑώρακα} «he visto» viene de {ὁράω}.`),
   vocab: [
-    V('λέλυκα', 'λύω', 'he desatado'),
-    V('λέλυκε', 'λύω', 'ha desatado'),
-    V('λέλυμαι', 'λύω', 'estoy desatado'),
-    V('λέλυται', 'λύω', 'está desatado'),
-    V('λελυκώς', 'λύω', 'habiendo desatado'),
+    V('τελέω', 'τελέω', 'terminar, cumplir'),
+    V('ὁράω', 'ὁράω', 'ver'),
+    V('τηρέω', 'τηρέω', 'guardar'),
+    V('φανερόω', 'φανερόω', 'manifestar'),
+    V('δρόμος', 'δρόμος', 'carrera'),
+    V('Χριστός', 'Χριστός', 'Cristo, ungido'),
     V('γέγραπται', 'γράφω', 'está escrito'),
-    V('γέγραφα', 'γράφω', 'he escrito'),
-    V('πεπίστευκα', 'πιστεύω', 'he creído'),
-    V('ἕστηκα', 'ἵστημι', 'estoy en pie'),
-    V('πέποιθα', 'πείθω', 'confío'),
     V('γέγονα', 'γίνομαι', 'he llegado a ser'),
-    V('οἶδα', 'οἶδα', 'sé, conozco'),
-    V('τετέλεσται', 'τελέω', 'consumado es'),
-    V('πεπλήρωται', 'πληρόω', 'está cumplido'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"γέγραπται" (Mateo 4:4) se traduce mejor…'),
-    options: [
-      T('"Está escrito" (estado presente)'),
-      T('"Escribieron" (acto pasado)'),
-      T('"Escribirán" (futuro)'),
-      T('"¡Escribe!" (mandato)'),
-    ],
-    answer: 0,
-    hint: T('Perfecto = estado presente de acción pasada – regla §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el 3er singular: λέλυ___ ("ha desatado").'),
-      answer: 'κε',
-      hint: T('Sus propias terminaciones: -κα, -κας, -κε…'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('La reduplicación en "γέγραφα" es...'),
-      options: [
-        T('γε- (consonante + ε)'),
-        T('γη- (alargamiento)'),
-        T('ἐ-γε (doble aumento)'),
-        T('No hay reduplicación'),
-      ],
-      answer: 0,
-      hint: T('Consonante inicial + ε — regla §2.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada forma con su tiempo.'),
-      pairs: [
-        { a: 'λέλυκα', b: 'perfeito' },
-        { a: 'ἐλελύκει', b: 'mais-que-perfeito' },
-        { a: 'λέλυται', b: 'perfeito médio' },
-        { a: 'ἔλυσε', b: 'aoristo' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('ἀκήκοα', 'ἀκούω', 'he oído'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Perfecto = estado presente de acción pasada.Traducir por el estado ("está escrito"), no por el acto ("escribieron").',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Reduplicación: consonante inicial + ε ({λελυ-}, {γεγραφ-});la vocal inicial se alarga ({ἠγάπηκα});Los verbos ζ usan la raíz ἐ- + ({ἐζήτηκα}).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Sus propias terminaciones activas: -κα, -κας, -κε, -καμεν, -κατε, -κασι.La -κ- delata el tiempo.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Pluscuamperfecto = perfecto + aumento + terminaciones secundarias ("había perdido").',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Perfecto medio sin conectivo: {λέλυμαι}, {γέγραπται}, {πεπλήρωται}.Las formas medias más útiles del Nuevo Testamento.',
-      ),
-    },
+    { n: '1', text: T('Perfecto activo: reduplicación con {ε} + raíz + {-κα}.') },
+    { n: '2', text: T('El aoristo cuenta el hecho; el perfecto muestra el estado que resulta.') },
+    { n: '3', text: T('{φ}, {θ}, {χ} se reduplican como {π}, {τ}, {κ}.') },
   ],
   notes: [
-    {
-      label: T('Traducción:'),
-      text: T(
-        'El inglés rara vez dice "está escrito" para {γέγραπται} sin que suene bíblico, que es exactamente el registro: fórmula de cita solemne.Mantén la solemnidad;"estaba escrito" borra el efecto.',
-      ),
-    },
-    {
-      label: T('Intensivo:'),
-      text: T(
-        'Lo perfecto con fuerza intensiva pinta estados consumados: {τετέλεσται} "¡consumado es!"(Juan 19:30): la última palabra de la cruz, en pasivo perfecto.El tiempo es la teología.',
-      ),
-    },
+    { label: T('Aumento o reduplicación'), text: T('El verbo cuya raíz empieza por dos consonantes tiene muchas veces solo {ε-} en el perfecto: {ἔγνωκα} «conozco, he conocido», de {γινώσκω}. La {κ} es la pista. Pero {ἔδωκα} y {ἔθηκα} también tienen {κ} y son aoristos; los perfectos son {δέδωκα} y {τέθεικα}.') },
   ],
   examples: [
-    { text: '{γέγραπται}', gloss: T('está escrito (Mt 4:4; fórmula de autoridad)') },
-    { text: '{εἴρηκα ὑμῖν}', gloss: T('os he dicho (Jn 14:25; palabra sellada)') },
-    { text: '{πεπίστευκα}', gloss: T('hemos creído y creemos (Jn 6:69)') },
-    { text: '{ἕστηκα ἐνώπιον}', gloss: T('estoy delante (Hch 26:16)') },
-    { text: '{πέποιθα ἐπὶ κύριον}', gloss: T('confío en el Señor (Flp 2:24)') },
-    { text: '{γέγονα Ἰουδαίοις}', gloss: T('me he hecho judío (1 Cor 9:20)') },
-    { text: '{πεπλήρωται ὁ καιρός}', gloss: T('el tiempo se ha cumplido (Mc 1:15)') },
-    { text: '{μεμένηκεν}', gloss: T('permanece (de μένω; Jn 8:31)') },
-    { text: '{ᾔδεισαν αὐτόν}', gloss: T('lo conocían (pluscuamperfecto; Lc 24:16)') },
-    { text: '{ἑστῶτα ἐκ δεξιῶν}', gloss: T('estando de pie a la diestra (participio; Hch 7:55)') },
+    { text: 'ἐγὼ πεπίστευκα ὅτι σὺ εἶ ὁ Χριστός', translit: 'egō pepisteuka hoti sy ei ho Christos', gloss: T('Yo he creído que tú eres el Cristo.') },
+    { text: 'εἶπεν· τετέλεσται', translit: 'eipen: tetelestai', gloss: T('Dijo: «Está cumplido».') },
+    { text: 'τὸν δρόμον τετέλεκα, τὴν πίστιν τετήρηκα', translit: 'ton dromon teteleka, tēn pistin tetērēka', gloss: T('He terminado la carrera, he guardado la fe.') },
+    { text: 'ἑώρακα τὸν κύριον', translit: 'heōraka ton kyrion', gloss: T('He visto al Señor.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Perfecto activo de λύω'),
-      head: [T('Persona'), T('Forma'), T('Traducción')],
-      rows: [
-        ['1ª sg.', '{λέλυκα}', 'tenho libertado'],
-        ['2ª sg.', '{λέλυκας}', 'tens libertado'],
-        ['3ª sg.', '{λέλυκε(ν)}', 'tem libertado'],
-        ['1ª pl.', '{λελύκαμεν}', 'temos libertado'],
-        ['2ª pl.', '{λελύκατε}', 'tendes libertado'],
-        ['3ª pl.', '{λελύκασι(ν)}', 'têm libertado'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Perfecto medio de λύω'),
-      head: [T('Persona'), T('Forma'), T('Traducción')],
-      rows: [
-        ['1ª sg.', '{λέλυμαι}', 'estou liberto'],
-        ['2ª sg.', 'λέλυσαι', 'estás liberto'],
-        ['3ª sg.', '{λέλυται}', 'está liberto'],
-        ['1ª pl.', 'λελύμεθα', 'estamos libertos'],
-        ['2ª pl.', 'λέλυσθε', 'estais libertos'],
-        ['3ª pl.', 'λέλυνται', 'estão libertos'],
-      ],
-    },
-    {
-      caption: T('Tabla 3 — Pluscuamperfecto activo y medio'),
-      head: [T('Persona'), T('Activo'), T('Medio')],
-      rows: [
-        ['1ª sg.', '{ἐλελύκειν}', 'ἐλελύμην'],
-        ['3ª sg.', '{ἐλελύκει}', 'ἐλέλυτο'],
-        ['3ª pl.', 'ἐλελύκεσαν', 'ἐλέλυντο'],
-      ],
-    },
+    { caption: T('El perfecto activo'), head: [T('Persona'), 'λύω', 'πιστεύω'], rows: [[T('yo'), 'λέλυκα', 'πεπίστευκα'], [T('tú'), 'λέλυκας', 'πεπίστευκας'], [T('él, ella'), 'λέλυκε(ν)', 'πεπίστευκε(ν)'], [T('nosotros'), 'λελύκαμεν', 'πεπιστεύκαμεν'], [T('vosotros'), 'λελύκατε', 'πεπιστεύκατε'], [T('ellos, ellas'), 'λελύκασι(ν)', 'πεπιστεύκασι(ν)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿En qué pone la atención {γέγραπται}?'), options: [T('el acto de escribir en curso'), T('el estado presente: está escrito'), T('un texto que será escrito')], answer: 1, explanation: T('La reduplicación {γε-} marca el perfecto, que mira al resultado que permanece.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon {λύω} en perfecto activo, «yo»: ___'), answer: 'λέλυκα', hint: T('Repite la {λ} con {ε} y añade el final con {κ}.'), explanation: T('{λε} + {λυ} + {κα}: «he soltado».') },
+    { kind: 'choose', prompt: T('¿Cuál de estas formas es perfecto?'), options: [T('ἔδωκα'), T('δέδωκα'), T('δίδωμι')], answer: 1, explanation: T('{δέδωκα} tiene reduplicación con {ε}. {ἔδωκα} tiene aumento y es aoristo; {δίδωμι} es presente, con {ι}.') },
+    { kind: 'match', prompt: T('Une el perfecto con el verbo del diccionario.'), pairs: [{ a: 'ἑώρακα', b: 'ὁράω' }, { a: 'ἀκήκοα', b: 'ἀκούω' }, { a: 'γέγονα', b: 'γίνομαι' }, { a: 'ἔγνωκα', b: 'γινώσκω' }], answer: [0, 1, 2, 3], explanation: T('Son perfectos frecuentes que no siguen el modelo de {λέλυκα}; apréndelos enteros.') },
   ],
 };

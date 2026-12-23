@@ -2,157 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 30,
-  title: T('Reading: Beatitudes (Matt 5:3-10)'),
-  subtitle: T('Μακάριοι… ὅτι — proclamation and promise'),
+  title: T('Reading: the Beatitudes (Matthew 5:3-10)'),
+  subtitle: T('μακάριοι οἱ πτωχοὶ τῷ πνεύματι'),
   section: T('Readings'),
-  body: C(`## The macarism's architecture
+  bibleRef: ['MAT.5.3-10'],
+  body: C(`Eight sentences with one design: {μακάριοι} + article + who, then {ὅτι} "because" + a promise.
 
-Each beatitude has two halves joined by {ὅτι} "for": proclamation in the present ({Μακάριοι οἱ πτωχοί} "blessed the poor") and promise in the future ({αὐτῶν ἐστιν ἡ βασιλεία} "theirs is the kingdom" / {αὐτοὶ παρακληθήσονται} "they shall be comforted"). Eight times the same frame, eight groups, eight futures — and the frame closes: 1st and 8th end in the present ({ἐστιν}); the kingdom is already theirs.
+## The first part
 
-{Μακάριοι} is not "happy" as feeling — it declares status before God, as in the Septuagint psalms ({μακάριος ἀνήρ} "blessed the man", Ps 1:1). {ἐστιν} often drops (nominal predicate, ch. 11): {Μακάριοι οἱ πτωχοί} = "[are] blessed the poor".
+{μακάριοι} "blessed, happy" comes first and outside the article: it is what is stated, and "are" is understood. Who are they? Sometimes adjectives with an article, {οἱ πτωχοί} "the poor", {οἱ πραεῖς} "the meek". Sometimes participles: {οἱ πενθοῦντες} "those who mourn", present active; {οἱ δεδιωγμένοι} "those who have been persecuted", perfect passive.
 
-## The subjects: substantivized participles
+{τῷ πνεύματι} and {τῇ καρδίᾳ} are datives that tell in what respect: poor "in spirit", pure "in heart".
 
-The blessed come as participles: {οἱ πενθοῦντες} "those who mourn", {οἱ πεινῶντες καὶ διψῶντες} "those who hunger and thirst", {οἱ δεδιωγμένοι} "those who have been persecuted" — the last a PERFECT passive participle: the state of the already-persecuted bearing its mark. {οἱ πραεῖς} "the meek" and {οἱ καθαροὶ} "the pure" use adjectives; {οἱ εἰρηνοποιοί} "the peacemakers" uses a compound noun ({εἰρήνη} + {ποιέω}).
+## The promise
 
-Datives limit and specify: {τῷ πνεύματι} "in spirit" (poor not in pocket but in spirit), {τῇ καρδίᾳ} "in heart" (located purity). Dative of respect — "as regards…".
+The first and the last have a present: {αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν} "theirs is the kingdom of heaven". The six in between have a future. Four are passive, such as {χορτασθήσονται} "they will be filled" and {κληθήσονται} "they will be called". {κληρονομήσουσιν} "they will inherit" is active, and {ὄψονται} "they will see" is middle in form.
 
-## The promises: Kingdom futures
+## The emphasis
 
-Apodoses speak future — nearly all divine passive (ch. 20): {παρακληθήσονται} "they shall be comforted", {χορτασθήσονται} "they shall be filled", {ἐλεηθήσονται} "they shall obtain mercy", {κληθήσονται} "they shall be called". The implicit agent is God: He comforts, fills, calls.
-
-Two exceptions teach: {αὐτῶν ἐστιν} (present — the kingdom already belongs) and {ὄψονται} "they shall see" (ACTIVE future of {ὁράω}: seeing God is the pure's act, not reception). And {κληρονομήσουσιν τὴν γῆν} "they shall inherit the earth" (v. 5) quotes LXX Ps 37:11 nearly word for word — Matthew anchors the promise in Scripture.`),
+{αὐτοί} was not needed. It adds force: "it is they who".`),
   vocab: [
-    V('μακάριοι', 'μακάριος', 'blessed, happy'),
-    V('πτωχοί', 'πτωχός', 'poor'),
-    V('πενθοῦντες', 'πενθέω', 'those who mourn'),
-    V('πραεῖς', 'πραΰς', 'meek'),
-    V('πεινῶντες', 'πεινάω', 'those who hunger'),
-    V('διψῶντες', 'διψάω', 'those who thirst'),
-    V('ἐλεήμονες', 'ἐλεήμων', 'merciful'),
-    V('καθαροί', 'καθαρός', 'pure, clean'),
-    V('εἰρηνοποιοί', 'εἰρηνοποιός', 'peacemakers'),
-    V('δεδιωγμένοι', 'διώκω', 'persecuted'),
-    V('παρακληθήσονται', 'παρακαλέω', 'they shall be comforted'),
-    V('χορτασθήσονται', 'χορτάζω', 'they shall be filled'),
-    V('ὄψονται', 'ὁράω', 'they shall see'),
-    V('κληρονομήσουσιν', 'κληρονομέω', 'they shall inherit'),
-    V('οὐρανῶν', 'οὐρανός', 'of the heavens'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"παρακληθήσονται" is future passive (not present) because…'),
-    options: [
-      T('It has -θη- (passive) + -σ- (future) before the ending'),
-      T('It ends in -ονται'),
-      T('It follows ὅτι'),
-      T('It is a participle'),
-    ],
-    answer: 0,
-    hint: T('θη + σ = future passive — chs. 19–20.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the dative: τῷ ___ ("in spirit", from πνεῦμα).'),
-      answer: 'πνεύματι',
-      hint: T('Neuter in -μα: dative in -ματι.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"οἱ δεδιωγμένοι" uses a perfect participle because…'),
-      options: [
-        T('It marks resulting state (persecuted bearing permanent mark)'),
-        T('It is shorter than the present'),
-        T('Present does not exist for this verb'),
-        T('μακάριοι requires it'),
-      ],
-      answer: 0,
-      hint: T('Perfect = resulting state — ch. 15.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each form to its analysis.'),
-      pairs: [
-        { a: 'πενθοῦντες', b: 'part. presente' },
-        { a: 'δεδιωγμένοι', b: 'part. perfeito' },
-        { a: 'ὄψονται', b: 'futuro ativo' },
-        { a: 'ἐστιν', b: 'presente (moldura)' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('πτωχός', 'πτωχός', 'poor'),
+    V('πραΰς', 'πραΰς', 'meek, gentle'),
+    V('πενθέω', 'πενθέω', 'to mourn'),
+    V('πεινάω', 'πεινάω', 'to be hungry'),
+    V('διψάω', 'διψάω', 'to be thirsty'),
+    V('δικαιοσύνη', 'δικαιοσύνη', 'righteousness, justice'),
+    V('ἐλεήμων', 'ἐλεήμων', 'merciful'),
+    V('καθαρός', 'καθαρός', 'clean, pure'),
+    V('εἰρηνοποιός', 'εἰρηνοποιός', 'peacemaker'),
+    V('κληρονομέω', 'κληρονομέω', 'to inherit'),
+    V('χορτάζω', 'χορτάζω', 'to fill, to satisfy'),
+    V('παρακαλέω', 'παρακαλέω', 'to comfort, to urge'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Macarism = proclamation (present) + ὅτι + promise (future). The 1st/8th frame closes in the present.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Subjects as substantivized participles; the perfect ({δεδιωγμένοι}) marks resulting state.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        "Passive futures = divine passive (God comforts, fills, calls). Active futures ({ὄψονται}) = the blessed's act.",
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Dative of respect limits the adjective: {τῷ πνεύματι}, {τῇ καρδίᾳ} — "as regards…".',
-      ),
-    },
+    { n: '1', text: T('Adjective outside the article, with no verb: "are" is understood.') },
+    { n: '2', text: T('Article + adjective or participle tells who is meant.') },
+    { n: '3', text: T('The dative can tell in what respect: {καθαροὶ τῇ καρδίᾳ}.') },
   ],
   notes: [
-    {
-      label: T('Luke vs Matthew:'),
-      text: T(
-        'Luke has four beatitudes with no limiting datives ({Μακάριοι οἱ πτωχοί} "the poor", Luke 6:20) + four woes ({οὐαὶ ὑμῖν} "woe to you"). Comparing versions is a classic exercise: Matthew spiritualizes, Luke socializes — grammar shows where each edited.',
-      ),
-    },
-    {
-      label: T('Sound:'),
-      text: T(
-        'Read all eight aloud, beating the Μακάριοι… ὅτι / Μακάριοι… ὅτι rhythm. The parallelism is mnemonic: ancient communities memorized the Sermon singing this cadence.',
-      ),
-    },
+    { label: T('The order of the verses'), text: T('In Tischendorf\'s edition, used here, the meek are in verse 4 and those who mourn in verse 5. Many Bibles have the opposite order, following other manuscripts. The wording of each sentence is the same.') },
   ],
   examples: [
-    { text: '{Μακάριοι οἱ πτωχοί}', gloss: T('blessed the poor (verbless: nominal predicate)') },
-    { text: '{αὐτῶν ἐστιν}', gloss: T('theirs it is (fronted possessive genitive)') },
-    { text: '{οἱ πενθοῦντες}', gloss: T('those who mourn (present participle)') },
-    { text: '{παρακληθήσονται}', gloss: T('they shall be comforted (future passive)') },
-    { text: '{κληρονομήσουσιν}', gloss: T('they shall inherit (active future; Ps 37:11)') },
-    { text: '{χορτασθήσονται}', gloss: T('they shall be filled (eschatological fullness)') },
-    { text: '{τῇ καρδίᾳ}', gloss: T('in heart (dative of respect)') },
-    { text: '{ὄψονται}', gloss: T('they shall see (future of ὁράω; promised theophany)') },
-    { text: '{κληθήσονται}', gloss: T('they shall be called (declared sonship)') },
-    { text: '{οἱ δεδιωγμένοι}', gloss: T('the persecuted (perfect: permanent mark)') },
+    { text: 'μακάριοι οἱ πτωχοὶ τῷ πνεύματι, ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν', translit: 'makarioi hoi ptōchoi tō pneumati, hoti autōn estin hē basileia tōn ouranōn', gloss: T('Blessed are the poor in spirit, for theirs is the kingdom of heaven.') },
+    { text: 'μακάριοι οἱ πενθοῦντες, ὅτι αὐτοὶ παρακληθήσονται', translit: 'makarioi hoi penthountes, hoti autoi paraklēthēsontai', gloss: T('Blessed are those who mourn, for they will be comforted.') },
+    { text: 'μακάριοι οἱ καθαροὶ τῇ καρδίᾳ, ὅτι αὐτοὶ τὸν θεὸν ὄψονται', translit: 'makarioi hoi katharoi tē kardia, hoti autoi ton theon opsontai', gloss: T('Blessed are the pure in heart, for they will see God.') },
+    { text: 'μακάριοι οἱ εἰρηνοποιοί, ὅτι υἱοὶ θεοῦ κληθήσονται', translit: 'makarioi hoi eirēnopoioi, hoti hyioi theou klēthēsontai', gloss: T('Blessed are the peacemakers, for they will be called children of God.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — The eight beatitudes'),
-      head: [T('Subject'), T('Promise'), T('Tense')],
-      rows: [
-        ['{οἱ πτωχοὶ τῷ πνεύματι}', '{αὐτῶν ἐστιν}', 'presente'],
-        ['{οἱ πενθοῦντες}', '{παρακληθήσονται}', 'fut. passivo'],
-        ['{οἱ πραεῖς}', '{κληρονομήσουσιν}', 'futuro ativo'],
-        ['{οἱ πεινῶντες}', '{χορτασθήσονται}', 'fut. passivo'],
-        ['{οἱ ἐλεήμονες}', '{ἐλεηθήσονται}', 'fut. passivo'],
-        ['{οἱ καθαροὶ τῇ καρδίᾳ}', '{ὄψονται}', 'futuro ativo'],
-        ['{οἱ εἰρηνοποιοί}', '{κληθήσονται}', 'fut. passivo'],
-        ['{οἱ δεδιωγμένοι}', '{αὐτῶν ἐστιν}', 'presente'],
-      ],
-    },
+    { caption: T('The promises'), head: [T('Verb'), T('Dictionary form'), T('Form'), T('Meaning')], rows: [['κληρονομήσουσιν', 'κληρονομέω', T('future active'), T('they will inherit')], ['παρακληθήσονται', 'παρακαλέω', T('future passive'), T('they will be comforted')], ['χορτασθήσονται', 'χορτάζω', T('future passive'), T('they will be filled')], ['ἐλεηθήσονται', 'ἐλεέω', T('future passive'), T('they will receive mercy')], ['ὄψονται', 'ὁράω', T('future middle'), T('they will see')], ['κληθήσονται', 'καλέω', T('future passive'), T('they will be called')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{οἱ δεδιωγμένοι} is a participle of which tense and voice?'), options: [T('perfect passive'), T('present active'), T('aorist passive')], answer: 0, explanation: T('The reduplication {δε-} marks the perfect and {-μένοι} the passive, from {διώκω}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in {καλέω} in the future passive, "they": "υἱοὶ θεοῦ ___".'), answer: 'κληθήσονται', hint: T('The passive stem is {κλη-}.'), explanation: T('{κλη} + {θησ} + {ονται}: "they will be called".') },
+    { kind: 'choose', prompt: T('What does the dative tell in {πτωχοὶ τῷ πνεύματι}?'), options: [T('in what respect they are poor'), T('to whom they give'), T('when they are poor')], answer: 0, explanation: T('It is the same use as {τῇ καρδίᾳ}: "in spirit", "in heart".') },
+    { kind: 'match', prompt: T('Match the people with the promise.'), pairs: [{ a: 'οἱ πενθοῦντες', b: 'παρακληθήσονται' }, { a: 'οἱ ἐλεήμονες', b: 'ἐλεηθήσονται' }, { a: 'οἱ καθαροὶ τῇ καρδίᾳ', b: 'τὸν θεὸν ὄψονται' }, { a: 'οἱ πραεῖς', b: 'κληρονομήσουσιν τὴν γῆν' }], answer: [0, 1, 2, 3], explanation: T('Those who mourn will be comforted, the merciful receive mercy, the pure will see God and the meek will inherit the earth.') },
   ],
 };

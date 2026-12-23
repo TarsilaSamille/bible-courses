@@ -2,173 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 11,
-  title: T('Infinitivo y Participio'),
-  subtitle: T('λύειν y λύων: el verbo convertido en sustantivo'),
+  title: T('El infinitivo y un primer participio'),
+  subtitle: T('λύειν, λῦσαι; ὁ πιστεύων'),
   section: T('El verbo'),
-  body: C(`## Descripción general de las formas nominales
+  bibleRef: ['MAT.6.24', 'MAT.5.17', 'JHN.3.30', 'JHN.6.47'],
+  body: C(`El infinitivo da el nombre de la acción, sin decir la persona: «soltar». El participio es un adjetivo hecho de verbo: «que suelta, soltando».
 
-El infinitivo y el participio son las formas nominales del verbo: tienen significado verbal (tiempo y voz) pero funcionan como nominales.El infinitivo funciona como sustantivo ({λύειν} "perder", como en "Quiero perder");el participio funciona como adjetivo ({λύων} "el que pierde", como en "el hombre que suelta").Este capítulo ofrece una descripción general;los participios ganan dos capítulos propios (21-22), tal es su importancia.
+## Las formas del infinitivo
 
-## El infinitivo y sus usos
+El presente termina en {-ειν}: {λύειν} «soltar», {ἀκούειν} «oír». El aoristo termina en {-σαι}, sin aumento: {λῦσαι}, {ἀκοῦσαι}. De {εἰμί} es {εἶναι}. En los contractos hay fusión: {ποιεῖν}, {ἀγαπᾶν}.
 
-La morfología es simple: presente activo {λύειν}, presente medio {λύεσθαι}, aoristo activo {λῦσαι}, aoristo pasivo {λυθῆναι}, perfecto {λελυκέναι}.Ninguna persona, ningún número, sólo tiempo (aspecto) y voz.
+## Dónde aparece
 
-Los usos: complemento de verbos como {θέλω} "desear", {δύναμαι} "poder", {μέλλω} "estar a punto de" ({θέλω λύειν} "deseo perder");infinitivo articular como sustantivo completo ({τὸ πιστεύειν} "creyendo", {τὸ ζῆν} "viviendo");resultado con {ὥστε} + infinitivo ({ὥστε πιστεῦσαι} "para que creyeran");y discurso indirecto ({ἔφη λῦσαι} "dijo que había desatado" - cap. 25).
+Después de {δύναται} «puede», de {θέλω} «quiero» y de {δεῖ} «es necesario»: {δύναται ἀκούειν} «puede oír». Con verbo de movimiento, dice la finalidad: {ἦλθον πληρῶσαι} «vine a cumplir».
 
-## El participio: el camaleón
+## Quién hace la acción
 
-El participio declina como un adjetivo (género, número, caso) y significa como un verbo (tiempo, voz).Las formas de {λύω}: presente activo {λύων, λύουσα, λῦον};aoristo activo {λύσας, λύσασα, λύσαν};perfecto {λελυκώς, λελυκυῖα, λελυκός};medio {λυόμενος, λυσάμενος};pasivo {λυθείς, λυθεῖσα, λυθέν}.
+Si el infinitivo tiene sujeto propio, este va por lo general en acusativo: {ἐκεῖνον δεῖ αὐξάνειν} «es necesario que él crezca».
 
-Tres empleos: adjetivo ("el {ὁ λύων} hombre"), sustantivizado ({οἱ πιστεύοντες} "los que creen", {ὁ κλέπτων} "el ladrón") y adverbial, los más frecuentes y ricos.El participio adverbial (circunstancial) no necesita conjunción y comprime cláusulas enteras: {ἀκούσας} "habiendo oído / cuando escuchó / porque escuchó".Tiempo relativo: aoristo = antes de la acción principal;presente = simultáneo.
+## El participio con artículo
 
-## Cómo leer un participio adverbial
+{πιστεύων} es «que cree». Con artículo pasa a ser persona: {ὁ πιστεύων} «el que cree», {οἱ πιστεύοντες} «los que creen».
 
-Frente a {λέγων}, {ἀκούσας}, {ἐλθών}, pregunte: ¿quién realiza la acción del participio?Si es el sujeto de la cláusula principal, es una circunstancia circunstancial simple, traducida por contexto: temporal ("cuando..."), causal ("porque..."), concesiva ("aunque..."), condicional ("si..."), modal ("...-ing"), final ("para...") o circunstancia concomitante.{ἀποκριθεὶς εἶπεν} "respondiendo, dijo" es tan común que se convirtió en una fórmula narrativa.
+## La negación
 
-Si el sujeto del participio difiere del de la cláusula principal, viene en genitivo absoluto: la construcción del cap.23. Por ahora, fija la regla de oro: el participio concuerda con el sustantivo al que se refiere y su caso señala al dueño de la acción.`),
+El infinitivo y el participio se niegan por lo general con {μή}: {ὁ μὴ πιστεύων} «el que no cree».`),
   vocab: [
-    V('λύειν', 'λύω', 'perder (inf.)'),
-    V('λύεσθαι', 'λύω', 'perderse (en.)'),
-    V('λῦσαι', 'λύω', 'haber desatado (aor. inf.)'),
-    V('λυθῆναι', 'λύω', 'haber sido soltado'),
-    V('λελυκέναι', 'λύω', 'haber soltado (perf.)'),
-    V('λύων', 'λύω', 'el que desata'),
-    V('λύσας', 'λύω', 'habiendo soltado'),
-    V('λυθείς', 'λύω', 'haber sido liberado'),
-    V('πιστεύων', 'πιστεύω', 'quien crea'),
-    V('λέγων', 'λέγω', 'dicho'),
-    V('ἀκούσας', 'ἀκούω', 'haber escuchado'),
-    V('ἐλθών', 'ἔρχομαι', 'habiendo venido'),
-    V('θέλω', 'θέλω', 'desear'),
     V('δύναμαι', 'δύναμαι', 'poder'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En "ὁ πιστεύων" (Juan 3:16), el participio es…'),
-    options: [
-      T('Sustantivizado: "el que cree"'),
-      T('circunstancial temporal'),
-      T('Genitivo absoluto'),
-      T('Complemento de θέλω'),
-    ],
-    answer: 0,
-    hint: T('Artículo + participio sin sustantivo = sustantivo - regla §5.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el infinitivo aoristo activo: λῦ___ ("haber desatado").'),
-      answer: 'σαι',
-      hint: T('1er aoristo: raíz + σα + ι.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"ἀκούσας ἐθαύμασεν" (Mateo 8:10): el participio aoristo señala acción…'),
-      options: [
-        T('Anterior a la acción principal ("habiendo oído")'),
-        T('Simultánea ("oyendo")'),
-        T('Más tarde ("escuchar")'),
-        T('Habitual ("solía escuchar")'),
-      ],
-      answer: 0,
-      hint: T('Tiempo relativo: aoristo = previo – regla §3.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada forma con su clase.'),
-      pairs: [
-        { a: 'λύειν', b: 'infinitivo' },
-        { a: 'λύων', b: 'particípio' },
-        { a: 'λύεις', b: 'indicativo' },
-        { a: 'λῦε', b: 'imperativo' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('θέλω', 'θέλω', 'querer'),
+    V('δεῖ', 'δεῖ', 'es necesario'),
+    V('δουλεύω', 'δουλεύω', 'servir (como esclavo)'),
+    V('καταλύω', 'καταλύω', 'destruir, abolir'),
+    V('αὐξάνω', 'αὐξάνω', 'crecer'),
+    V('ἦλθον', 'ἔρχομαι', 'vine'),
+    V('ἀλλά', 'ἀλλά', 'sino, pero'),
+    V('οὐδείς', 'οὐδείς', 'nadie'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Infinitivo = verbo-sustantivo (sin persona ni número). Participio = verbo-adjetivo (con género, número y caso).',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'El infinitivo articular es un sustantivo completo: {τὸ θέλειν} "dispuesto", {τοῦ πιστεύειν} "de creer".',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Tiempo relativo de los participios: aoristo = antes de la acción principal;presente = simultáneo;perfecto = estado resultante.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'El participio concuerda con el dueño de la acción.Si el propietario no es el sujeto de la cláusula, sigue el genitivo absoluto (cap. 23).',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Participio sustantivo con artículo = "el que...": {ὁ πιστεύων} "el que cree" (Juan 3:16).',
-      ),
-    },
+    { n: '1', text: T('Infinitivo activo: presente {-ειν}, aoristo {-σαι}.') },
+    { n: '2', text: T('En el infinitivo, presente y aoristo difieren en el punto de vista, no en el tiempo.') },
+    { n: '3', text: T('Artículo + participio: «el que…».') },
   ],
   notes: [
-    {
-      label: T('Avance:'),
-      text: T(
-        'Los capítulos 21–22 analizan cada participio con paradigmas completos y los ocho usos circunstanciales. Aquí basta reconocer las formas y la lógica del sujeto de la acción.',
-      ),
-    },
-    {
-      label: T('En el texto:'),
-      text: T(
-        '{λέγων} aparece más de 300 veces en el Nuevo Testamento: la palabra de transición narrativa por excelencia.Nunca lo traduzcas mecánicamente como "decir": el contexto exige "cuando dijo", "porque dijo", "al decir".',
-      ),
-    },
+    { label: T('El sujeto del infinitivo'), text: T('El español cambia de modo: «es necesario que crezcamos». El griego deja el infinitivo sin persona y pone a quien actúa en acusativo: {δεῖ ἡμᾶς αὐξάνειν}.') },
   ],
   examples: [
-    { text: '{θέλω λύειν}', gloss: T('Deseo perder (complementar)') },
-    { text: '{τὸ πιστεύειν}', gloss: T('creyendo (infinitivo sustantivizado)') },
-    { text: '{ὥστε πιστεῦσαι}', gloss: T('de modo que creyeron (resultado)') },
-    { text: '{ὁ πιστεύων}', gloss: T('el que cree (Juan 3:16)') },
-    { text: '{οἱ πιστεύοντες}', gloss: T('los que creen (plural sustantivado)') },
-    { text: '{λέγων αὐτοῖς}', gloss: T('diciéndoles (modal circunstancial)') },
-    { text: '{ἀκούσας ἐθαύμασεν}', gloss: T('Al oírlo, se maravilló (antes; Mateo 8:10)') },
-    { text: '{ἀποκριθεὶς εἶπεν}', gloss: T('respondiendo, dijo (fórmula narrativa)') },
-    { text: '{ἐλθὼν προσκύνησεν}', gloss: T('habiendo venido, adoró (Mateo 8:2)') },
-    { text: '{ὁ κλέπτων}', gloss: T('el ladrón, encendido."el que roba" (Efesios 4:28)') },
+    { text: 'Οὐδεὶς δύναται δυσὶ κυρίοις δουλεύειν', translit: 'oudeis dynatai dysi kyriois douleuein', gloss: T('Nadie puede servir a dos señores.') },
+    { text: 'οὐκ ἦλθον καταλῦσαι ἀλλὰ πληρῶσαι', translit: 'ouk ēlthon katalysai alla plērōsai', gloss: T('No vine a abolir, sino a cumplir.') },
+    { text: 'ἐκεῖνον δεῖ αὐξάνειν', translit: 'ekeinon dei auxanein', gloss: T('Es necesario que él crezca.') },
+    { text: 'ὁ πιστεύων ἔχει ζωὴν αἰώνιον', translit: 'ho pisteuōn echei zōēn aiōnion', gloss: T('El que cree tiene vida eterna.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Infinitivos de λύω'),
-      head: [T('Tiempo/Voz'), T('Forma'), T('Sentido')],
-      rows: [
-        ['Presente ativo', '{λύειν}', 'libertar'],
-        ['Presente médio', '{λύεσθαι}', 'libertar-se'],
-        ['Aoristo ativo', '{λῦσαι}', 'ter libertado'],
-        ['Aoristo médio', 'λύσασθαι', 'ter-se libertado'],
-        ['Aoristo passivo', '{λυθῆναι}', 'ter sido libertado'],
-        ['Perfeito ativo', '{λελυκέναι}', 'haver libertado'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Participios de λύω (nominativo)'),
-      head: [T('Tiempo'), T('Activo'), T('Medio'), T('Pasivo')],
-      rows: [
-        ['Presente', '{λύων, λύουσα, λῦον}', 'λυόμενος, -η, -ον', '—'],
-        ['Aoristo', '{λύσας, λύσασα, λύσαν}', 'λυσάμενος, -η, -ον', '{λυθείς, λυθεῖσα, λυθέν}'],
-        ['Perfeito', '{λελυκώς, λελυκυῖα, λελυκός}', 'λελυμένος, -η, -ον', '—'],
-      ],
-    },
+    { caption: T('Infinitivos activos'), head: [T('Verbo'), T('Presente'), T('Aoristo')], rows: [['λύω', 'λύειν', 'λῦσαι'], ['ἀκούω', 'ἀκούειν', 'ἀκοῦσαι'], ['γράφω', 'γράφειν', 'γράψαι'], ['ποιέω', 'ποιεῖν', 'ποιῆσαι'], ['ἀγαπάω', 'ἀγαπᾶν', 'ἀγαπῆσαι'], ['πληρόω', 'πληροῦν', 'πληρῶσαι']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('En {οὐκ ἦλθον καταλῦσαι}, el infinitivo indica:'), options: [T('causa'), T('lugar'), T('finalidad')], answer: 2, explanation: T('Tras un verbo de movimiento, el infinitivo dice para qué se vino.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon {ἀκούω} en infinitivo presente: «δύναται ___» («puede oír»).'), answer: 'ἀκούειν', hint: T('Quita {-ω} y pon un final de tres letras.'), explanation: T('El infinitivo presente activo termina en {-ειν}.') },
+    { kind: 'choose', prompt: T('{ὁ μὴ πιστεύων} quiere decir:'), options: [T('¡no creas!'), T('él no creyó'), T('el que no cree')], answer: 2, explanation: T('El artículo con participio designa a una persona, y {μή} niega el participio.') },
+    { kind: 'match', prompt: T('Une el infinitivo presente con el aoristo.'), pairs: [{ a: 'λύειν', b: 'λῦσαι' }, { a: 'γράφειν', b: 'γράψαι' }, { a: 'ποιεῖν', b: 'ποιῆσαι' }, { a: 'πληροῦν', b: 'πληρῶσαι' }], answer: [0, 1, 2, 3], explanation: T('El aoristo muestra la {σ}, que en {γράψαι} está dentro de la {ψ}.') },
   ],
 };

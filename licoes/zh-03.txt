@@ -1,0 +1,1010 @@
+# Dois, quantos, primeiro | Two, how many, first | Dos, cuántos, primero
+~ 二 · 两 · 几 · 第一
+@ num
+% MAT.15.34, MAT.18.20, JHN.2.1
+<pt
+O chinês tem duas palavras para «dois» e duas para «quanto». A escolha depende do lugar na frase.
+
+## {二} (èr) e {两} (liǎng)
+
+{二} (èr) serve para contar em voz alta, para números maiores e para a ordem: {十二} (shí'èr), {二十} (èrshí), {第二} (dì-èr). {两} (liǎng) vem antes de classificador: {两个人} (liǎng gè rén), {两条鱼} (liǎng tiáo yú). Com cem, os dois se ouvem: {二百} (èrbǎi) e {两百} (liǎngbǎi).
+
+## {几} (jǐ) e {多少} (duōshǎo)
+
+{几} (jǐ) pergunta por um número pequeno e pede classificador: {几个人} (jǐ gè rén) «quantas pessoas?». {多少} (duōshǎo) serve para qualquer quantidade, e o classificador pode faltar: {多少人} (duōshǎo rén), {多少钱} (duōshǎo qián) «quanto dinheiro?».
+
+Fora de pergunta, {几} (jǐ) é «alguns»: {几个人} (jǐ gè rén) «algumas pessoas». O contexto e a pontuação mostram qual é.
+
+## A ordem: {第} (dì)
+
+{第} (dì) antes do número faz o ordinal: {第一} (dì-yī) «primeiro», {第三} (dì-sān) «terceiro». O classificador continua: {第一个人} (dì-yī gè rén) «a primeira pessoa». Na Bíblia, «primeiro» também é {头一} (tóu yī): {头一日} (tóu yī rì) «o primeiro dia».
+
+## Mais ou menos
+
+Dois números seguidos dão uma ideia aproximada: {两三个人} (liǎng sān gè rén) «duas ou três pessoas».
+>
+<en
+Chinese has two words for "two" and two for "how many". The choice depends on the place in the sentence.
+
+## {二} (èr) and {两} (liǎng)
+
+{二} (èr) is for counting aloud, for larger numbers and for order: {十二} (shí'èr), {二十} (èrshí), {第二} (dì-èr). {两} (liǎng) comes before a classifier: {两个人} (liǎng gè rén), {两条鱼} (liǎng tiáo yú). With a hundred both are heard: {二百} (èrbǎi) and {两百} (liǎngbǎi).
+
+## {几} (jǐ) and {多少} (duōshǎo)
+
+{几} (jǐ) asks for a small number and takes a classifier: {几个人} (jǐ gè rén) "how many people?". {多少} (duōshǎo) serves for any amount, and the classifier may be missing: {多少人} (duōshǎo rén), {多少钱} (duōshǎo qián) "how much money?".
+
+Outside a question, {几} (jǐ) is "a few": {几个人} (jǐ gè rén) "a few people". Context and punctuation show which it is.
+
+## Order: {第} (dì)
+
+{第} (dì) before the number makes the ordinal: {第一} (dì-yī) "first", {第三} (dì-sān) "third". The classifier stays: {第一个人} (dì-yī gè rén) "the first person". In the Bible "first" is also {头一} (tóu yī): {头一日} (tóu yī rì) "the first day".
+
+## More or less
+
+Two numbers in a row give a rough idea: {两三个人} (liǎng sān gè rén) "two or three people".
+>
+<es
+El chino tiene dos palabras para «dos» y dos para «cuánto». La elección depende del lugar en la frase.
+
+## {二} (èr) y {两} (liǎng)
+
+{二} (èr) sirve para contar en voz alta, para números mayores y para el orden: {十二} (shí'èr), {二十} (èrshí), {第二} (dì-èr). {两} (liǎng) va antes de clasificador: {两个人} (liǎng gè rén), {两条鱼} (liǎng tiáo yú). Con cien se oyen los dos: {二百} (èrbǎi) y {两百} (liǎngbǎi).
+
+## {几} (jǐ) y {多少} (duōshǎo)
+
+{几} (jǐ) pregunta por un número pequeño y pide clasificador: {几个人} (jǐ gè rén) «¿cuántas personas?». {多少} (duōshǎo) sirve para cualquier cantidad, y el clasificador puede faltar: {多少人} (duōshǎo rén), {多少钱} (duōshǎo qián) «¿cuánto dinero?».
+
+Fuera de pregunta, {几} (jǐ) es «algunos»: {几个人} (jǐ gè rén) «algunas personas». El contexto y la puntuación muestran cuál es.
+
+## El orden: {第} (dì)
+
+{第} (dì) antes del número forma el ordinal: {第一} (dì-yī) «primero», {第三} (dì-sān) «tercero». El clasificador sigue: {第一个人} (dì-yī gè rén) «la primera persona». En la Biblia, «primero» también es {头一} (tóu yī): {头一日} (tóu yī rì) «el primer día».
+
+## Más o menos
+
+Dos números seguidos dan una idea aproximada: {两三个人} (liǎng sān gè rén) «dos o tres personas».
+>
+v 二: dois (número, ordem) (èr) | two (number, order) (èr) | dos (número, orden) (èr)
+v 两: dois (com classificador) (liǎng) | two (with classifier) (liǎng) | dos (con clasificador) (liǎng)
+v 几: quantos; alguns (jǐ) | how many; a few (jǐ) | cuántos; algunos (jǐ)
+v 多少: quanto, quantos (duōshǎo) | how much, how many (duōshǎo) | cuánto, cuántos (duōshǎo)
+v 第: forma o ordinal (dì) | makes ordinals (dì) | forma el ordinal (dì)
+v 第一: primeiro (dì-yī) | first (dì-yī) | primero (dì-yī)
+v 头: cabeça; primeiro (tóu) | head; first (tóu) | cabeza; primero (tóu)
+v 次: vez (cì) | time (occasion) (cì) | vez (cì)
+v 钱: dinheiro (qián) | money (qián) | dinero (qián)
+v 日子: dia, dias (rìzi) | day, days (rìzi) | día, días (rìzi)
+r {两} (liǎng) + classificador; {二} (èr) nos números compostos e na ordem. | {两} (liǎng) + classifier; {二} (èr) in compound numbers and for order. | {两} (liǎng) + clasificador; {二} (èr) en los números compuestos y en el orden.
+r {几} (jǐ) pede classificador; {多少} (duōshǎo) pode dispensá-lo. | {几} (jǐ) takes a classifier; {多少} (duōshǎo) can do without it. | {几} (jǐ) pide clasificador; {多少} (duōshǎo) puede prescindir de él.
+r {第} (dì) + número + classificador + nome. | {第} (dì) + number + classifier + noun. | {第} (dì) + número + clasificador + nombre.
+n O dia seguinte | The next day | El día siguiente :: {第二天} (dì-èr tiān) é, ao pé da letra, «o segundo dia». Nas narrativas quer dizer muitas vezes «no dia seguinte». | {第二天} (dì-èr tiān) is literally "the second day". In stories it often means "the next day". | {第二天} (dì-èr tiān) es, al pie de la letra, «el segundo día». En los relatos quiere decir muchas veces «al día siguiente».
+x 耶稣说：“你们有多少饼？”他们说：“有七个，还有几条小鱼。” [MAT.15.34] :: Yēsū shuō: "Nǐmen yǒu duōshǎo bǐng?" Tāmen shuō: "Yǒu qī gè, hái yǒu jǐ tiáo xiǎo yú." :: Jesus disse: «Quantos pães tendes?» Eles disseram: «Sete, e ainda alguns peixinhos.» | Jesus said, "How many loaves do you have?" They said, "Seven, and a few small fish." | Jesús dijo: «¿Cuántos panes tenéis?» Ellos dijeron: «Siete, y además unos pececillos.»
+x 有两三个人奉我的名聚会 [MAT.18.20] :: yǒu liǎng sān gè rén fèng wǒ de míng jùhuì :: há duas ou três pessoas que se reúnem em meu nome | two or three people gather in my name | hay dos o tres personas que se reúnen en mi nombre
+x 第三日，在加利利的迦拿有娶亲的筵席 [JHN.2.1] :: Dì-sān rì, zài Jiālìlì de Jiāná yǒu qǔqīn de yánxí :: No terceiro dia houve uma festa de casamento em Caná da Galileia. | On the third day there was a wedding feast at Cana in Galilee. | Al tercer día hubo una fiesta de bodas en Caná de Galilea.
+t {二} (èr) ou {两} (liǎng) | {二} (èr) or {两} (liǎng) | {二} (èr) o {两} (liǎng)
+h Uso | Use | Uso || Forma | Form | Forma || Sentido | Meaning | Sentido
+- com classificador | with classifier | con clasificador || 两个人 (liǎng gè rén) || duas pessoas | two people | dos personas
+- número composto | compound number | número compuesto || 十二 (shí'èr) || doze | twelve | doce
+- ordem | order | orden || 第二 (dì-èr) || segundo | second | segundo
+- dezena | tens | decena || 二十 (èrshí) || vinte | twenty | veinte
+? «Dois peixes» é: | "Two fish" is: | «Dos peces» es: :: 两条鱼 (liǎng tiáo yú) ;; 二条鱼 (èr tiáo yú) ;; 第二条鱼 (dì-èr tiáo yú) :: Antes do classificador {条} (tiáo), «dois» é {两} (liǎng). {第二条鱼} (dì-èr tiáo yú) seria «o segundo peixe». | Before the classifier {条} (tiáo), "two" is {两} (liǎng). {第二条鱼} (dì-èr tiáo yú) would be "the second fish". | Ante el clasificador {条} (tiáo), «dos» es {两} (liǎng). {第二条鱼} (dì-èr tiáo yú) sería «el segundo pez».
+_ Complete João 2.1: «___三日» («o terceiro dia»). | Complete John 2:1: "___三日" ("the third day"). | Completa Juan 2:1: «___三日» («el tercer día»). :: 第 :: Vem antes do número e indica a ordem. | It comes before the number and shows order. | Va antes del número e indica el orden. :: Sem {第} (dì), {三日} (sān rì) seria uma data ou «três dias». | Without {第} (dì), {三日} (sān rì) would be a date or "three days". | Sin {第} (dì), {三日} (sān rì) sería una fecha o «tres días».
+? Qual pergunta está errada? | Which question is wrong? | ¿Qué pregunta es incorrecta? :: 几人个？ (jǐ rén gè) ;; 几个人？ (jǐ gè rén) ;; 多少人？ (duōshǎo rén) :: O classificador fica entre {几} (jǐ) e o nome. | The classifier stands between {几} (jǐ) and the noun. | El clasificador va entre {几} (jǐ) y el nombre.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: 第一 (dì-yī) = primeiro | first | primero ;; 多少钱 (duōshǎo qián) = quanto dinheiro | how much money | cuánto dinero ;; 两三个人 (liǎng sān gè rén) = duas ou três pessoas | two or three people | dos o tres personas ;; 第二 (dì-èr) = segundo | second | segundo :: {第} (dì) marca a ordem; dois números juntos dão uma quantidade aproximada. | {第} (dì) marks order; two numbers together give a rough amount. | {第} (dì) marca el orden; dos números juntos dan una cantidad aproximada.
+
+# Perguntar | Asking questions | Preguntar
+~ 吗 · 谁 · 什么 · 哪里
+@ pron
+% JHN.11.26, JHN.18.38, JHN.14.5
+<pt
+A pergunta em chinês não muda a ordem das palavras. Há três modos de perguntar.
+
+## {吗} (ma) no fim
+
+Põe-se {吗} (ma) no fim de uma afirmação e ela vira pergunta de sim ou não: {你信} (nǐ xìn) «crês», {你信吗} (nǐ xìn ma) «crês?». A resposta repete o verbo: {我信} (wǒ xìn) ou {我不信} (wǒ bù xìn).
+
+## A palavra de pergunta no lugar da resposta
+
+{谁} (shéi) «quem», {什么} (shénme) «o quê», {哪里} (nǎlǐ) «onde», {怎样} (zěnyàng) e {怎么} (zěnme) «como», {为什么} (wèishénme) «por quê». Ficam onde ficaria a resposta: {他是谁} (tā shì shéi) é, palavra por palavra, «ele é quem?», e {你要什么} (nǐ yào shénme), «queres o quê?». Nessas perguntas, em geral, não se usa {吗} (ma).
+
+## Verbo + {不} (bù) + verbo
+
+Oferecem-se os dois lados: {你去不去} (nǐ qù bù qù) «vais ou não vais?». Em Mateus 12.10 perguntam a Jesus se curar no sábado {可以不可以} (kěyǐ bù kěyǐ) «é permitido ou não».
+
+## {呢} (ne)
+
+{呢} (ne) no fim suaviza a pergunta ou devolve a palavra: {你呢} (nǐ ne) «e tu?». Na Bíblia acompanha muitas perguntas com {什么} (shénme) e {怎么} (zěnme).
+>
+<en
+A question in Chinese does not change the word order. There are three ways to ask.
+
+## {吗} (ma) at the end
+
+Put {吗} (ma) at the end of a statement and it becomes a yes-or-no question: {你信} (nǐ xìn) "you believe", {你信吗} (nǐ xìn ma) "do you believe?". The answer repeats the verb: {我信} (wǒ xìn) or {我不信} (wǒ bù xìn).
+
+## The question word in the place of the answer
+
+{谁} (shéi) "who", {什么} (shénme) "what", {哪里} (nǎlǐ) "where", {怎样} (zěnyàng) and {怎么} (zěnme) "how", {为什么} (wèishénme) "why". They stand where the answer would stand: {他是谁} (tā shì shéi) is, word for word, "he is who?", and {你要什么} (nǐ yào shénme), "you want what?". These questions do not usually take {吗} (ma).
+
+## Verb + {不} (bù) + verb
+
+Both sides are offered: {你去不去} (nǐ qù bù qù) "are you going or not?". In Matthew 12:10 they ask Jesus whether healing on the Sabbath {可以不可以} (kěyǐ bù kěyǐ) "is allowed or not".
+
+## {呢} (ne)
+
+{呢} (ne) at the end softens the question or returns it: {你呢} (nǐ ne) "and you?". In the Bible it goes with many questions with {什么} (shénme) and {怎么} (zěnme).
+>
+<es
+La pregunta en chino no cambia el orden de las palabras. Hay tres modos de preguntar.
+
+## {吗} (ma) al final
+
+Se pone {吗} (ma) al final de una afirmación y se vuelve pregunta de sí o no: {你信} (nǐ xìn) «crees», {你信吗} (nǐ xìn ma) «¿crees?». La respuesta repite el verbo: {我信} (wǒ xìn) o {我不信} (wǒ bù xìn).
+
+## La palabra de pregunta en el lugar de la respuesta
+
+{谁} (shéi) «quién», {什么} (shénme) «qué», {哪里} (nǎlǐ) «dónde», {怎样} (zěnyàng) y {怎么} (zěnme) «cómo», {为什么} (wèishénme) «por qué». Van donde iría la respuesta: {他是谁} (tā shì shéi) es, palabra por palabra, «¿él es quién?», y {你要什么} (nǐ yào shénme), «¿quieres qué?». En esas preguntas, en general, no se usa {吗} (ma).
+
+## Verbo + {不} (bù) + verbo
+
+Se ofrecen los dos lados: {你去不去} (nǐ qù bù qù) «¿vas o no vas?». En Mateo 12:10 preguntan a Jesús si curar en sábado {可以不可以} (kěyǐ bù kěyǐ) «está permitido o no».
+
+## {呢} (ne)
+
+{呢} (ne) al final suaviza la pregunta o la devuelve: {你呢} (nǐ ne) «¿y tú?». En la Biblia acompaña muchas preguntas con {什么} (shénme) y {怎么} (zěnme).
+>
+v 吗: partícula de pergunta (ma) | question particle (ma) | partícula de pregunta (ma)
+v 谁: quem (shéi) | who (shéi) | quién (shéi)
+v 什么: o quê, que (shénme) | what (shénme) | qué (shénme)
+v 哪里: onde (nǎlǐ) | where (nǎlǐ) | dónde (nǎlǐ)
+v 怎么: como (zěnme) | how (zěnme) | cómo (zěnme)
+v 怎样: como, de que modo (zěnyàng) | how, in what way (zěnyàng) | cómo, de qué modo (zěnyàng)
+v 为什么: por quê (wèishénme) | why (wèishénme) | por qué (wèishénme)
+v 呢: partícula que suaviza (ne) | softening particle (ne) | partícula que suaviza (ne)
+v 知道: saber (zhīdào) | to know (zhīdào) | saber (zhīdào)
+v 路: caminho (lù) | road, way (lù) | camino (lù)
+r Afirmação + {吗} (ma): pergunta de sim ou não. | Statement + {吗} (ma): yes-or-no question. | Afirmación + {吗} (ma): pregunta de sí o no.
+r A palavra de pergunta fica no lugar da resposta. | The question word stands in the place of the answer. | La palabra de pregunta va en el lugar de la respuesta.
+r Com verbo + {不} (bù) + verbo não se usa {吗} (ma). | With verb + {不} (bù) + verb do not use {吗} (ma). | Con verbo + {不} (bù) + verbo no se usa {吗} (ma).
+n Não confundir | Do not confuse | No confundir :: {谁} (shéi) também se lê shuí. E não confunda {哪里} (nǎlǐ) «onde?», com terceiro tom e {口} (kǒu) à esquerda, com {那里} (nàlǐ) «ali». | {谁} (shéi) is also read shuí. And do not confuse {哪里} (nǎlǐ) "where?", with third tone and {口} (kǒu) on the left, with {那里} (nàlǐ) "there". | {谁} (shéi) también se lee shuí. Y no confundas {哪里} (nǎlǐ) «¿dónde?», con tercer tono y {口} (kǒu) a la izquierda, con {那里} (nàlǐ) «allí».
+x 你信这话吗？ [JHN.11.26] :: Nǐ xìn zhè huà ma? :: Crês nisto? | Do you believe this? | ¿Crees esto?
+x 真理是什么呢？ [JHN.18.38] :: Zhēnlǐ shì shénme ne? :: O que é a verdade? | What is truth? | ¿Qué es la verdad?
+x 我们不知道你往哪里去，怎么知道那条路呢？ [JHN.14.5] :: Wǒmen bù zhīdào nǐ wǎng nǎlǐ qù, zěnme zhīdào nà tiáo lù ne? :: Não sabemos para onde vais; como saberemos o caminho? | We do not know where you are going; how can we know the way? | No sabemos adónde vas; ¿cómo sabremos el camino?
+x 安息日治病可以不可以？ [MAT.12.10] :: Ānxīrì zhì bìng kěyǐ bù kěyǐ? :: É permitido curar no sábado? | Is it allowed to heal on the Sabbath? | ¿Está permitido curar en sábado?
+t Pergunta e resposta | Question and answer | Pregunta y respuesta
+h Pergunta | Question | Pregunta || Resposta | Answer | Respuesta || O que muda | What changes | Qué cambia
+- 他是谁？ || 他是约翰。 || 谁 (shéi) → 约翰 (Yuēhàn)
+- 你要什么？ || 我要水。 || 什么 (shénme) → 水 (shuǐ)
+- 他在哪里？ || 他在家。 || 哪里 (nǎlǐ) → 家 (jiā)
+- 你信吗？ || 我信。 || 吗 (ma) some | 吗 (ma) drops | 吗 (ma) desaparece
+? «Quem é ele?» é: | "Who is he?" is: | «¿Quién es él?» es: :: 他是谁？ (tā shì shéi) ;; 谁他是？ (shéi tā shì) ;; 是他谁？ (shì tā shéi) :: {谁} (shéi) fica no lugar da resposta, depois de {是} (shì). | {谁} (shéi) stands in the place of the answer, after {是} (shì). | {谁} (shéi) va en el lugar de la respuesta, después de {是} (shì).
+_ Complete João 11.26: «你信这话___？» («Crês nisto?») | Complete John 11:26: "你信这话___？" ("Do you believe this?") | Completa Juan 11:26: «你信这话___？» («¿Crees esto?») :: 吗 ;; 嗎 :: A resposta será sim ou não. | The answer will be yes or no. | La respuesta será sí o no. :: {吗} (ma) transforma a afirmação em pergunta de sim ou não. | {吗} (ma) turns the statement into a yes-or-no question. | {吗} (ma) convierte la afirmación en pregunta de sí o no.
+? Como se responde «sim» a {你去吗} (nǐ qù ma)? | How do you answer "yes" to {你去吗} (nǐ qù ma)? | ¿Cómo se responde «sí» a {你去吗} (nǐ qù ma)? :: 我去 (wǒ qù) ;; 我吗 (wǒ ma) ;; 我不去 (wǒ bù qù) :: Repete-se o verbo da pergunta. | You repeat the verb of the question. | Se repite el verbo de la pregunta.
+& Ligue a palavra de pergunta ao sentido. | Match the question word with its meaning. | Une la palabra de pregunta con su sentido. :: 谁 (shéi) = quem | who | quién ;; 哪里 (nǎlǐ) = onde | where | dónde ;; 怎么 (zěnme) = como | how | cómo ;; 为什么 (wèishénme) = por quê | why | por qué :: {为什么} (wèishénme) contém {什么} (shénme): ao pé da letra, «por causa de quê». | {为什么} (wèishénme) contains {什么} (shénme): literally, "for what". | {为什么} (wèishénme) contiene {什么} (shénme): al pie de la letra, «por qué cosa».
+
+# Verbos em sequência | Verbs in a row | Verbos en serie
+~ 来看 · 进城买食物 · 使我躺卧
+@ verb
+% JHN.1.39, JHN.4.7, MAT.11.28
+<pt
+O chinês põe dois ou mais verbos seguidos sem «para» nem «e». A ordem segue a ordem dos fatos.
+
+## Ir ou vir para fazer
+
+Primeiro o movimento, depois a finalidade: {来看} (lái kàn) «vir ver», {去买} (qù mǎi) «ir comprar», {来打水} (lái dǎ shuǐ) «vir tirar água». Em João 1.39, {你们来看} (nǐmen lái kàn) é «vinde e vede».
+
+## Com o quê
+
+O meio vem primeiro: {用手吃饭} (yòng shǒu chī fàn) «comer com a mão», ao pé da letra «usar mão comer».
+
+## Uma pessoa, dois papéis
+
+Com {叫} (jiào), {使} (shǐ) e {请} (qǐng), a pessoa do meio é objeto do primeiro verbo e faz o segundo: {他使我得安息} (tā shǐ wǒ dé ānxī) «ele faz que eu tenha descanso». {我} (wǒ) recebe a ação de {使} (shǐ) e é quem descansa.
+
+{使} (shǐ) é da escrita. {叫} (jiào), que já vimos como «chamar», aqui é «fazer, mandar». {请} (qǐng) é «pedir, convidar»: {他请我吃饭} (tā qǐng wǒ chī fàn) «ele me convida para comer».
+
+## Onde vai o {不} (bù)
+
+A negação costuma vir antes do primeiro verbo: {我不去看} (wǒ bù qù kàn) «não vou ver».
+>
+<en
+Chinese puts two or more verbs in a row with no "to" or "and". Their order follows the order of the events.
+
+## Go or come to do
+
+First the movement, then the purpose: {来看} (lái kàn) "come to see", {去买} (qù mǎi) "go to buy", {来打水} (lái dǎ shuǐ) "come to draw water". In John 1:39 {你们来看} (nǐmen lái kàn) is "come and see".
+
+## With what
+
+The means comes first: {用手吃饭} (yòng shǒu chī fàn) "to eat with the hand", literally "use hand eat".
+
+## One person, two roles
+
+With {叫} (jiào), {使} (shǐ) and {请} (qǐng), the person in the middle is the object of the first verb and does the second: {他使我得安息} (tā shǐ wǒ dé ānxī) "he makes me have rest". {我} (wǒ) receives the action of {使} (shǐ) and is the one who rests.
+
+{使} (shǐ) is written style. {叫} (jiào), which we met as "to call", here is "to make, to have (someone do)". {请} (qǐng) is "to ask, to invite": {他请我吃饭} (tā qǐng wǒ chī fàn) "he invites me to eat".
+
+## Where {不} (bù) goes
+
+The negative usually comes before the first verb: {我不去看} (wǒ bù qù kàn) "I am not going to see it".
+>
+<es
+El chino pone dos o más verbos seguidos sin «para» ni «y». El orden sigue el orden de los hechos.
+
+## Ir o venir a hacer
+
+Primero el movimiento, después la finalidad: {来看} (lái kàn) «venir a ver», {去买} (qù mǎi) «ir a comprar», {来打水} (lái dǎ shuǐ) «venir a sacar agua». En Juan 1:39, {你们来看} (nǐmen lái kàn) es «venid y ved».
+
+## Con qué
+
+El medio va primero: {用手吃饭} (yòng shǒu chī fàn) «comer con la mano», al pie de la letra «usar mano comer».
+
+## Una persona, dos papeles
+
+Con {叫} (jiào), {使} (shǐ) y {请} (qǐng), la persona del medio es objeto del primer verbo y hace el segundo: {他使我得安息} (tā shǐ wǒ dé ānxī) «él hace que yo tenga descanso». {我} (wǒ) recibe la acción de {使} (shǐ) y es quien descansa.
+
+{使} (shǐ) es de la escritura. {叫} (jiào), que ya vimos como «llamar», aquí es «hacer, mandar». {请} (qǐng) es «pedir, invitar»: {他请我吃饭} (tā qǐng wǒ chī fàn) «él me invita a comer».
+
+## Dónde va {不} (bù)
+
+La negación suele ir antes del primer verbo: {我不去看} (wǒ bù qù kàn) «no voy a ver».
+>
+v 进: entrar (jìn) | to enter (jìn) | entrar (jìn)
+v 出: sair (chū) | to go out (chū) | salir (chū)
+v 城: cidade (chéng) | city (chéng) | ciudad (chéng)
+v 走: andar, ir embora (zǒu) | to walk, to leave (zǒu) | andar, irse (zǒu)
+v 用: usar; com (yòng) | to use; with (yòng) | usar; con (yòng)
+v 手: mão (shǒu) | hand (shǒu) | mano (shǒu)
+v 使: fazer que, tornar (shǐ) | to make, to cause (shǐ) | hacer que (shǐ)
+v 叫: fazer, mandar; chamar (jiào) | to make, to have; to call (jiào) | hacer, mandar; llamar (jiào)
+v 请: pedir, convidar (qǐng) | to ask, to invite (qǐng) | pedir, invitar (qǐng)
+v 安息: descanso, descansar (ānxī) | rest, to rest (ānxī) | descanso, descansar (ānxī)
+v 食物: comida (shíwù) | food (shíwù) | comida (shíwù)
+r Movimento + finalidade: {来看} (lái kàn). | Movement + purpose: {来看} (lái kàn). | Movimiento + finalidad: {来看} (lái kàn).
+r Meio + ação: {用} (yòng)… + verbo. | Means + action: {用} (yòng)… + verb. | Medio + acción: {用} (yòng)… + verbo.
+r {叫} (jiào), {使} (shǐ) ou {请} (qǐng) + pessoa + o que ela faz. | {叫} (jiào), {使} (shǐ) or {请} (qǐng) + person + what they do. | {叫} (jiào), {使} (shǐ) o {请} (qǐng) + persona + lo que hace.
+n {去} (qù) no fim | {去} (qù) at the end | {去} (qù) al final :: Às vezes o movimento aparece também no fim: em João 4.8 os discípulos {进城买食物去了} (jìn chéng mǎi shíwù qù le), «foram à cidade comprar comida». O sentido é o mesmo. | Sometimes the movement also appears at the end: in John 4:8 the disciples {进城买食物去了} (jìn chéng mǎi shíwù qù le), "went into the city to buy food". The meaning is the same. | A veces el movimiento aparece también al final: en Juan 4:8 los discípulos {进城买食物去了} (jìn chéng mǎi shíwù qù le), «fueron a la ciudad a comprar comida». El sentido es el mismo.
+x 你们来看。 [JHN.1.39] :: Nǐmen lái kàn. :: Vinde e vede. | Come and see. | Venid y ved.
+x 有一个撒马利亚的妇人来打水。 [JHN.4.7] :: Yǒu yī gè Sāmǎlìyà de fùrén lái dǎ shuǐ. :: Uma mulher de Samaria veio tirar água. | A woman of Samaria came to draw water. | Una mujer de Samaria vino a sacar agua.
+x 可以到我这里来，我就使你们得安息。 [MAT.11.28] :: Kěyǐ dào wǒ zhèlǐ lái, wǒ jiù shǐ nǐmen dé ānxī. :: Podeis vir a mim, e eu vos darei descanso. | You may come to me, and I will give you rest. | Podéis venir a mí, y yo os daré descanso.
+x 起来，拿你的褥子走吧！ [JHN.5.8] :: Qǐlái, ná nǐ de rùzi zǒu ba! :: Levanta-te, pega a tua esteira e anda! | Get up, take your mat and walk! | ¡Levántate, toma tu camilla y anda!
+t Quem faz cada verbo | Who does each verb | Quién hace cada verbo
+h Frase | Sentence | Frase || Primeiro verbo | First verb | Primer verbo || Segundo verbo | Second verb | Segundo verbo
+- 他来看。 || 他 (tā) || 他 (tā)
+- 他用手吃饭。 || 他 (tā) || 他 (tā)
+- 他使我得安息。 || 他 (tā) || 我 (wǒ)
+- 他请我吃饭。 || 他 (tā) || 我 (wǒ)
+? Em {他使我得安息} (tā shǐ wǒ dé ānxī), quem descansa? | In {他使我得安息} (tā shǐ wǒ dé ānxī), who rests? | En {他使我得安息} (tā shǐ wǒ dé ānxī), ¿quién descansa? :: 我 (wǒ) ;; 他 (tā) ;; os dois | both | los dos :: {我} (wǒ) é o objeto de {使} (shǐ) e faz o segundo verbo. | {我} (wǒ) is the object of {使} (shǐ) and does the second verb. | {我} (wǒ) es el objeto de {使} (shǐ) y hace el segundo verbo.
+_ Complete com «comprar»: «门徒进城___食物» («os discípulos foram à cidade comprar comida»). | Fill in "to buy": "门徒进城___食物" ("the disciples went into the city to buy food"). | Completa con «comprar»: «门徒进城___食物» («los discípulos fueron a la ciudad a comprar comida»). :: 买 ;; 買 :: Terceiro tom; não confunda com «vender». | Third tone; do not confuse it with "to sell". | Tercer tono; no lo confundas con «vender». :: Primeiro se entra na cidade, depois se compra: a ordem dos verbos é a dos fatos. | First they enter the city, then they buy: the order of the verbs is that of the events. | Primero se entra en la ciudad, después se compra: el orden de los verbos es el de los hechos.
+? «Eu vou ver» (ir para ver) é: | "I am going to see" (go in order to see) is: | «Voy a ver» (ir para ver) es: :: 我去看 (wǒ qù kàn) ;; 我看去和 (wǒ kàn qù hé) ;; 看我去 (kàn wǒ qù) :: O movimento vem antes da finalidade, sem palavra de ligação. | The movement comes before the purpose, with no linking word. | El movimiento va antes de la finalidad, sin palabra de enlace.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: 来打水 (lái dǎ shuǐ) = vir tirar água | come to draw water | venir a sacar agua ;; 去买书 (qù mǎi shū) = ir comprar livros | go to buy books | ir a comprar libros ;; 请他来 (qǐng tā lái) = pedir que ele venha | ask him to come | pedirle que venga ;; 使他信 (shǐ tā xìn) = fazer que ele creia | make him believe | hacer que él crea :: Nas duas primeiras há uma só pessoa; nas duas últimas, {他} (tā) faz o segundo verbo. | In the first two there is one person; in the last two, {他} (tā) does the second verb. | En las dos primeras hay una sola persona; en las dos últimas, {他} (tā) hace el segundo verbo.
+
+# O sujeito que some e as fórmulas da Bíblia | The missing subject and Bible formulas | El sujeto que falta y las fórmulas de la Biblia
+~ 看哪！ · 阿们 · 直到永远
+@ sint
+% LUK.15.20, MAT.7.7, JHN.1.29
+<pt
+Em chinês o sujeito pode faltar quando já se sabe quem é. O verbo não dá pista, porque não muda; quem ajuda é o contexto.
+
+## A mesma pessoa continua
+
+Em Lucas 15.20 lemos {于是起来，往他父亲那里去} (yúshì qǐlái, wǎng tā fùqīn nàlǐ qù): «então se levantou e foi para o pai». Dois verbos e nenhum sujeito. É o filho mais novo, que falava no versículo anterior. Quando a pessoa muda, ela costuma ser nomeada: logo depois aparece {他父亲} (tā fùqīn).
+
+## Nas ordens e nos conselhos
+
+O sujeito pode faltar: {不要怕} (bùyào pà). Mas também pode ficar: {你们祈求} (nǐmen qíqiú) «pedi».
+
+## Fórmulas
+
+{看哪} (kàn na) «eis, vejam» chama a atenção. {有福了} (yǒu fú le) «feliz, bendito» fecha a primeira parte de cada bem-aventurança. {愿你们平安} (yuàn nǐmen píng'ān) «paz seja convosco» saúda. {直到永远} (zhídào yǒngyuǎn) «para sempre» encerra salmos e orações. {阿们} (āmen) «amém» só copia o som.
+
+## {吧} (ba)
+
+No fim da frase, {吧} (ba) deixa a ordem mais branda: {走吧} (zǒu ba) «vai, anda».
+>
+<en
+In Chinese the subject can be left out when we already know who it is. The verb gives no clue, because it does not change; the context helps.
+
+## The same person goes on
+
+In Luke 15:20 we read {于是起来，往他父亲那里去} (yúshì qǐlái, wǎng tā fùqīn nàlǐ qù): "so he got up and went to his father". Two verbs and no subject. It is the younger son, who was speaking in the verse before. When the person changes, they are usually named: right after, {他父亲} (tā fùqīn) appears.
+
+## In commands and advice
+
+The subject may be missing: {不要怕} (bùyào pà). But it may also stay: {你们祈求} (nǐmen qíqiú) "ask".
+
+## Formulas
+
+{看哪} (kàn na) "behold, look" draws attention. {有福了} (yǒu fú le) "blessed" closes the first part of each Beatitude. {愿你们平安} (yuàn nǐmen píng'ān) "peace be with you" is a greeting. {直到永远} (zhídào yǒngyuǎn) "forever" ends psalms and prayers. {阿们} (āmen) "amen" only copies the sound.
+
+## {吧} (ba)
+
+At the end of the sentence {吧} (ba) makes the command softer: {走吧} (zǒu ba) "go on, walk".
+>
+<es
+En chino el sujeto puede faltar cuando ya se sabe quién es. El verbo no da pistas, porque no cambia; ayuda el contexto.
+
+## La misma persona continúa
+
+En Lucas 15:20 leemos {于是起来，往他父亲那里去} (yúshì qǐlái, wǎng tā fùqīn nàlǐ qù): «entonces se levantó y fue a su padre». Dos verbos y ningún sujeto. Es el hijo menor, que hablaba en el versículo anterior. Cuando la persona cambia, suele nombrarse: justo después aparece {他父亲} (tā fùqīn).
+
+## En órdenes y consejos
+
+El sujeto puede faltar: {不要怕} (bùyào pà). Pero también puede quedarse: {你们祈求} (nǐmen qíqiú) «pedid».
+
+## Fórmulas
+
+{看哪} (kàn na) «he aquí, mirad» llama la atención. {有福了} (yǒu fú le) «dichoso, bendito» cierra la primera parte de cada bienaventuranza. {愿你们平安} (yuàn nǐmen píng'ān) «paz a vosotros» saluda. {直到永远} (zhídào yǒngyuǎn) «para siempre» termina salmos y oraciones. {阿们} (āmen) «amén» solo copia el sonido.
+
+## {吧} (ba)
+
+Al final de la frase, {吧} (ba) suaviza la orden: {走吧} (zǒu ba) «anda, camina».
+>
+v 于是: então, e assim (yúshì) | then, so (yúshì) | entonces, así (yúshì)
+v 起来: levantar-se (qǐlái) | to get up (qǐlái) | levantarse (qǐlái)
+v 往: para, em direção a (wǎng) | toward (wǎng) | hacia (wǎng)
+v 看哪: eis, vejam (kàn na) | behold (kàn na) | he aquí (kàn na)
+v 阿们: amém (āmen) | amen (āmen) | amén (āmen)
+v 永远: para sempre (yǒngyuǎn) | forever (yǒngyuǎn) | para siempre (yǒngyuǎn)
+v 直到: até (zhídào) | until (zhídào) | hasta (zhídào)
+v 祈求: pedir (em oração) (qíqiú) | to ask (in prayer) (qíqiú) | pedir (en oración) (qíqiú)
+v 寻找: procurar (xúnzhǎo) | to seek (xúnzhǎo) | buscar (xúnzhǎo)
+v 叩门: bater à porta (kòu mén) | to knock at the door (kòu mén) | llamar a la puerta (kòu mén)
+v 吧: suaviza a ordem (ba) | softens the command (ba) | suaviza la orden (ba)
+r Se a pessoa é a mesma da frase anterior, o sujeito pode faltar. | If the person is the same as in the sentence before, the subject may be missing. | Si la persona es la misma de la frase anterior, el sujeto puede faltar.
+r Se a pessoa muda, em geral ela é nomeada. | If the person changes, they are usually named. | Si la persona cambia, en general se nombra.
+r O verbo sozinho não diz quem age: volte ao último nome citado. | The verb alone does not say who acts: go back to the last person named. | El verbo solo no dice quién actúa: vuelve a la última persona nombrada.
+n A leitura de {哪} (nǎ) | How {哪} (nǎ) is read | La lectura de {哪} (nǎ) :: Em {看哪} (kàn na), o segundo caractere é uma exclamação curta, na. É o mesmo desenho de {哪里} (nǎlǐ) «onde?», com outro papel. | In {看哪} (kàn na) the second character is a short exclamation, na. It is the same drawing as in {哪里} (nǎlǐ) "where?", with another role. | En {看哪} (kàn na), el segundo carácter es una exclamación corta, na. Es el mismo dibujo de {哪里} (nǎlǐ) «¿dónde?», con otro papel.
+x 于是起来，往他父亲那里去。 [LUK.15.20] :: Yúshì qǐlái, wǎng tā fùqīn nàlǐ qù. :: Então se levantou e foi para o seu pai. | So he got up and went to his father. | Entonces se levantó y fue a su padre.
+x 你们祈求，就给你们；寻找，就寻见；叩门，就给你们开门。 [MAT.7.7] :: Nǐmen qíqiú, jiù gěi nǐmen; xúnzhǎo, jiù xúnjiàn; kòu mén, jiù gěi nǐmen kāi mén. :: Pedi e vos será dado; buscai e achareis; batei e a porta vos será aberta. | Ask and it will be given to you; seek and you will find; knock and the door will be opened to you. | Pedid y se os dará; buscad y hallaréis; llamad y se os abrirá la puerta.
+x 看哪，神的羔羊，除去…世人罪孽的！ [JHN.1.29] :: Kàn na, Shén de gāoyáng, chúqù… shìrén zuìniè de! :: Eis o Cordeiro de Deus, que tira o pecado do mundo! | Look, the Lamb of God, who takes away the sin of the world! | ¡He aquí el Cordero de Dios, que quita el pecado del mundo!
+t Fórmulas da Bíblia | Bible formulas | Fórmulas de la Biblia
+h Fórmula | Formula | Fórmula || Sentido | Meaning | Sentido || Onde aparece | Where it appears | Dónde aparece
+- 看哪 (kàn na) || eis | behold | he aquí || João 1.29 | John 1:29 | Juan 1:29
+- 有福了 (yǒu fú le) || feliz | blessed | dichoso || Mateus 5.3 | Matthew 5:3 | Mateo 5:3
+- 愿你们平安 (yuàn nǐmen píng'ān) || paz seja convosco | peace be with you | paz a vosotros || João 20.19 | John 20:19 | Juan 20:19
+- 直到永远 (zhídào yǒngyuǎn) || para sempre | forever | para siempre || Salmo 23.6 | Psalm 23:6 | Salmo 23:6
+? Em {于是起来，往他父亲那里去} (yúshì qǐlái, wǎng tā fùqīn nàlǐ qù), quem se levanta? | In {于是起来，往他父亲那里去} (yúshì qǐlái, wǎng tā fùqīn nàlǐ qù), who gets up? | En {于是起来，往他父亲那里去} (yúshì qǐlái, wǎng tā fùqīn nàlǐ qù), ¿quién se levanta? :: o filho mais novo, citado antes | the younger son, named before | el hijo menor, nombrado antes ;; o pai | the father | el padre ;; os criados | the servants | los criados :: O sujeito falta porque continua a mesma pessoa que falava. O pai é o destino. | The subject is missing because it is still the person who was speaking. The father is the destination. | El sujeto falta porque sigue la misma persona que hablaba. El padre es el destino.
+_ Complete com «amém», em dois caracteres: «直到永远。___！» | Fill in "amen", in two characters: "直到永远。___！" | Completa con «amén», en dos caracteres: «直到永远。___！» :: 阿们 ;; 阿們 ;; 阿门 ;; 阿門 :: Os caracteres só imitam o som; o segundo é o do plural «nós». | The characters only imitate the sound; the second is the one in the plural "we". | Los caracteres solo imitan el sonido; el segundo es el del plural «nosotros». :: {阿们} (āmen) vem do hebraico pelo som, e o sentido dos caracteres não conta. | {阿们} (āmen) comes from Hebrew by sound, and the meaning of the characters does not count. | {阿们} (āmen) viene del hebreo por el sonido, y el sentido de los caracteres no cuenta.
+? O que {吧} (ba) faz em {走吧} (zǒu ba)? | What does {吧} (ba) do in {走吧} (zǒu ba)? | ¿Qué hace {吧} (ba) en {走吧} (zǒu ba)? :: suaviza a ordem | softens the command | suaviza la orden ;; nega a ordem | negates the command | niega la orden ;; põe o verbo no passado | puts the verb in the past | pone el verbo en pasado :: {吧} (ba) no fim soa como convite ou incentivo. | {吧} (ba) at the end sounds like an invitation or encouragement. | {吧} (ba) al final suena a invitación o ánimo.
+& Ligue o verbo ao sentido, como em Mateus 7.7. | Match the verb with its meaning, as in Matthew 7:7. | Une el verbo con su sentido, como en Mateo 7:7. :: 祈求 (qíqiú) = pedir | to ask | pedir ;; 寻找 (xúnzhǎo) = buscar | to seek | buscar ;; 叩门 (kòu mén) = bater à porta | to knock | llamar a la puerta :: Depois de cada verbo vem {就} (jiù) e o resultado. | After each verb comes {就} (jiù) and the result. | Después de cada verbo va {就} (jiù) y el resultado.
+
+# Leitura: Salmo 23.1-4 | Reading: Psalm 23:1-4 | Lectura: Salmo 23:1-4
+~ 耶和华是我的牧者
+@ leit
+% PSA.23.1-4
+<pt
+O Salmo 23 usa frases curtas e, até o versículo 3, quase nenhuma palavra de ligação.
+
+## Versículo 1
+
+{耶和华是我的牧者} (Yēhéhuá shì wǒ de mùzhě) é A {是} (shì) B: «o Senhor é o meu pastor». {牧者} (mùzhě) é «aquele que pastoreia». Segue {我必不致缺乏} (wǒ bì bùzhì quēfá): {必} (bì) dá certeza, {不致} (bùzhì) é «não chegar a», e o verbo «faltar» vem sem objeto.
+
+## Versículo 2
+
+{他使我躺卧在青草地上} (tā shǐ wǒ tǎngwò zài qīng cǎodì shàng): {他} (tā) age, {我} (wǒ) se deita. O lugar vem depois do verbo, com {在} (zài)… {上} (shàng). Na segunda metade o sujeito falta: {领我} (lǐng wǒ)… «guia-me». Continua a ser {他} (tā).
+
+## Versículo 3
+
+{引导我走义路} (yǐndǎo wǒ zǒu yì lù): {我} (wǒ) é guiado e é quem anda. Antes disso está o motivo, {为自己的名} (wèi zìjǐ de míng) «por causa do seu próprio nome».
+
+## Versículo 4
+
+{虽然} (suīrán)… {也} (yě) é «ainda que… mesmo assim». E aqui algo muda: até o versículo 3 o salmo falava de {他} (tā); agora fala com {你} (nǐ): {你与我同在} (nǐ yǔ wǒ tóng zài) «tu estás comigo». No fim, {都} (dōu) reúne a vara e o cajado: ambos consolam.
+>
+<en
+Psalm 23 uses short sentences and, up to verse 3, hardly any linking words.
+
+## Verse 1
+
+{耶和华是我的牧者} (Yēhéhuá shì wǒ de mùzhě) is A {是} (shì) B: "the Lord is my shepherd". {牧者} (mùzhě) is "one who shepherds". Then comes {我必不致缺乏} (wǒ bì bùzhì quēfá): {必} (bì) gives certainty, {不致} (bùzhì) is "not come to the point of", and the verb "to lack" has no object.
+
+## Verse 2
+
+{他使我躺卧在青草地上} (tā shǐ wǒ tǎngwò zài qīng cǎodì shàng): {他} (tā) acts, {我} (wǒ) lies down. The place comes after the verb, with {在} (zài)… {上} (shàng). In the second half the subject is missing: {领我} (lǐng wǒ)… "leads me". It is still {他} (tā).
+
+## Verse 3
+
+{引导我走义路} (yǐndǎo wǒ zǒu yì lù): {我} (wǒ) is led and is the one who walks. Before it stands the reason, {为自己的名} (wèi zìjǐ de míng) "for his own name".
+
+## Verse 4
+
+{虽然} (suīrán)… {也} (yě) is "even though… still". And here something changes: up to verse 3 the psalm spoke about {他} (tā); now it speaks to {你} (nǐ): {你与我同在} (nǐ yǔ wǒ tóng zài) "you are with me". At the end {都} (dōu) gathers the rod and the staff: both give comfort.
+>
+<es
+El Salmo 23 usa frases cortas y, hasta el versículo 3, casi ninguna palabra de enlace.
+
+## Versículo 1
+
+{耶和华是我的牧者} (Yēhéhuá shì wǒ de mùzhě) es A {是} (shì) B: «el Señor es mi pastor». {牧者} (mùzhě) es «el que pastorea». Sigue {我必不致缺乏} (wǒ bì bùzhì quēfá): {必} (bì) da certeza, {不致} (bùzhì) es «no llegar a», y el verbo «faltar» va sin objeto.
+
+## Versículo 2
+
+{他使我躺卧在青草地上} (tā shǐ wǒ tǎngwò zài qīng cǎodì shàng): {他} (tā) actúa, {我} (wǒ) se acuesta. El lugar va después del verbo, con {在} (zài)… {上} (shàng). En la segunda mitad falta el sujeto: {领我} (lǐng wǒ)… «me guía». Sigue siendo {他} (tā).
+
+## Versículo 3
+
+{引导我走义路} (yǐndǎo wǒ zǒu yì lù): {我} (wǒ) es guiado y es quien camina. Antes está el motivo, {为自己的名} (wèi zìjǐ de míng) «por su propio nombre».
+
+## Versículo 4
+
+{虽然} (suīrán)… {也} (yě) es «aunque… aun así». Y aquí algo cambia: hasta el versículo 3 el salmo hablaba de {他} (tā); ahora habla con {你} (nǐ): {你与我同在} (nǐ yǔ wǒ tóng zài) «tú estás conmigo». Al final, {都} (dōu) reúne la vara y el cayado: ambos consuelan.
+>
+v 耶和华: o Senhor, Javé (Yēhéhuá) | the LORD, Yahweh (Yēhéhuá) | el Señor, Yahvé (Yēhéhuá)
+v 牧者: pastor (mùzhě) | shepherd (mùzhě) | pastor (mùzhě)
+v 缺乏: ter falta (quēfá) | to lack (quēfá) | carecer (quēfá)
+v 躺卧: deitar-se (tǎngwò) | to lie down (tǎngwò) | acostarse (tǎngwò)
+v 青草地: pasto verde (qīng cǎodì) | green pasture (qīng cǎodì) | prado verde (qīng cǎodì)
+v 领: conduzir (lǐng) | to lead (lǐng) | conducir (lǐng)
+v 灵魂: alma (línghún) | soul (línghún) | alma (línghún)
+v 引导: guiar (yǐndǎo) | to guide (yǐndǎo) | guiar (yǐndǎo)
+v 义路: caminho justo (yì lù) | right path (yì lù) | camino justo (yì lù)
+v 与: com, e (escrito) (yǔ) | with, and (written) (yǔ) | con, y (escrito) (yǔ)
+v 同在: estar junto (tóng zài) | to be together with (tóng zài) | estar junto (tóng zài)
+v 都: todos, ambos (dōu) | all, both (dōu) | todos, ambos (dōu)
+r O sujeito dito uma vez vale para as frases seguintes, até mudar. | A subject stated once holds for the following clauses, until it changes. | El sujeto dicho una vez vale para las frases siguientes, hasta que cambia.
+r {都} (dōu) fica antes do verbo e reúne o que veio antes. | {都} (dōu) stands before the verb and gathers what came before. | {都} (dōu) va antes del verbo y reúne lo anterior.
+r {与} (yǔ)… {同在} (tóng zài): estar com alguém. | {与} (yǔ)… {同在} (tóng zài): to be with someone. | {与} (yǔ)… {同在} (tóng zài): estar con alguien.
+n Motivo e favor: {为} (wèi) | Reason and benefit: {为} (wèi) | Motivo y favor: {为} (wèi) :: {为} (wèi) indica o motivo ou a quem se faz bem: em João 10.11 o pastor {为羊舍命} (wèi yáng shě mìng), «dá a vida pelas ovelhas». | {为} (wèi) shows the reason or the one who benefits: in John 10:11 the shepherd {为羊舍命} (wèi yáng shě mìng), "gives his life for the sheep". | {为} (wèi) indica el motivo o a quién se beneficia: en Juan 10:11 el pastor {为羊舍命} (wèi yáng shě mìng), «da la vida por las ovejas».
+x 耶和华是我的牧者，我必不致缺乏。 [PSA.23.1] :: Yēhéhuá shì wǒ de mùzhě, wǒ bì bùzhì quēfá. :: O Senhor é o meu pastor; nada me faltará. | The Lord is my shepherd; I shall not want. | El Señor es mi pastor; nada me faltará.
+x 他使我躺卧在青草地上，领我在可安歇的水边。 [PSA.23.2] :: Tā shǐ wǒ tǎngwò zài qīng cǎodì shàng, lǐng wǒ zài kě ānxiē de shuǐ biān. :: Ele me faz deitar em pastos verdes e me conduz junto a águas de descanso. | He makes me lie down in green pastures; he leads me beside restful waters. | Me hace descansar en prados verdes y me conduce junto a aguas de reposo.
+x 为自己的名引导我走义路。 [PSA.23.3] :: Wèi zìjǐ de míng yǐndǎo wǒ zǒu yì lù. :: Guia-me por caminhos justos por causa do seu nome. | He guides me on right paths for his own name. | Me guía por caminos justos por su propio nombre.
+x 我虽然行过死荫的幽谷，也不怕遭害，因为你与我同在 [PSA.23.4] :: Wǒ suīrán xíngguò sǐyìn de yōugǔ, yě bù pà zāo hài, yīnwèi nǐ yǔ wǒ tóng zài :: Ainda que eu passe pelo vale da sombra da morte, não temo mal algum, porque tu estás comigo. | Even though I pass through the valley of the shadow of death, I fear no harm, for you are with me. | Aunque pase por el valle de sombra de muerte, no temo mal alguno, porque tú estás conmigo.
+t Quem age em cada verbo | Who does each verb | Quién hace cada verbo
+h Versículo | Verse | Versículo || Verbo | Verb | Verbo || Quem age | Who acts | Quién actúa || Está escrito? | Is it written? | ¿Está escrito?
+- 1 || 缺乏 (quēfá) || 我 (wǒ) || sim | yes | sí
+- 2 || 使 (shǐ) || 他 (tā) || sim | yes | sí
+- 2 || 领 (lǐng) || 他 (tā) || não | no | no
+- 3 || 引导 (yǐndǎo) || 他 (tā) || não | no | no
+- 3 || 走 (zǒu) || 我 (wǒ) || sim, como objeto de 引导 (yǐndǎo) | yes, as the object of 引导 (yǐndǎo) | sí, como objeto de 引导 (yǐndǎo)
+? Com quem o salmo fala no versículo 4? | To whom does the psalm speak in verse 4? | ¿Con quién habla el salmo en el versículo 4? :: com Deus, chamado 你 (nǐ) | to God, called 你 (nǐ) | con Dios, llamado 你 (nǐ) ;; com as ovelhas | to the sheep | con las ovejas ;; com os inimigos | to the enemies | con los enemigos :: Nos versículos 1 a 3 Deus é {他} (tā); no 4 passa a ser {你} (nǐ). | In verses 1 to 3 God is {他} (tā); in verse 4 he becomes {你} (nǐ). | En los versículos 1 a 3 Dios es {他} (tā); en el 4 pasa a ser {你} (nǐ).
+_ Complete com «fazer que»: «他___我躺卧在青草地上» («ele me faz deitar em pastos verdes»), como está no versículo 2. | Fill in "to make": "他___我躺卧在青草地上" ("he makes me lie down in green pastures"), as in verse 2. | Completa con «hacer que»: «他___我躺卧在青草地上» («me hace descansar en prados verdes»), como está en el versículo 2. :: 使 :: Também aparece em «anjo». | It also appears in "angel". | También aparece en «ángel». :: {使} (shǐ) + {我} (wǒ) + o que eu faço. | {使} (shǐ) + {我} (wǒ) + what I do. | {使} (shǐ) + {我} (wǒ) + lo que yo hago.
+? Quem é o sujeito de {领我} (lǐng wǒ) «conduz-me», no versículo 2? | Who is the subject of {领我} (lǐng wǒ) "leads me", in verse 2? | ¿Quién es el sujeto de {领我} (lǐng wǒ) «me conduce», en el versículo 2? :: 他 (tā), dito na frase anterior | 他 (tā), stated in the clause before | 他 (tā), dicho en la frase anterior ;; 我 (wǒ) ;; 青草地 (qīng cǎodì) :: O sujeito não se repete porque continua o mesmo. | The subject is not repeated because it stays the same. | El sujeto no se repite porque sigue siendo el mismo.
+& Ligue as palavras do salmo ao sentido. | Match the words of the psalm with their meaning. | Une las palabras del salmo con su sentido. :: 牧者 (mùzhě) = pastor | shepherd | pastor ;; 灵魂 (línghún) = alma | soul | alma ;; 义路 (yì lù) = caminho justo | right path | camino justo ;; 同在 (tóng zài) = estar com | to be with | estar con :: {路} (lù) «caminho» e {在} (zài) «estar» já eram conhecidas e ajudam a adivinhar as novas. | {路} (lù) "road" and {在} (zài) "to be at" were already known and help to guess the new ones. | {路} (lù) «camino» y {在} (zài) «estar» ya eran conocidas y ayudan a adivinar las nuevas.
+
+# Frases em par: {若} (ruò)… {就} (jiù), {虽然} (suīrán)… {也} (yě) | Paired sentences: {若} (ruò)… {就} (jiù), {虽然} (suīrán)… {也} (yě) | Frases en pareja: {若} (ruò)… {就} (jiù), {虽然} (suīrán)… {也} (yě)
+~ 若 … 就 · 虽然 … 也 · 不是 … 乃是
+@ sint
+% JHN.14.15, JHN.11.25, MAT.5.17
+<pt
+Muitas frases da Bíblia chinesa têm duas metades, e cada metade traz uma palavra de aviso. Ao ver a primeira, espere a segunda.
+
+## Condição: {若} (ruò)… {就} (jiù)
+
+{若} (ruò) é «se»; {就} (jiù) é «então» e fica depois do sujeito, junto do verbo: {你若信，就必得救} (nǐ ruò xìn, jiù bì dé jiù) «se creres, serás salvo». {若} (ruò) também pode vir depois do sujeito, como aí. Na fala de hoje, «se» costuma ser {如果} (rúguǒ).
+
+## Concessão: {虽然} (suīrán)… {也} (yě)
+
+{虽然} (suīrán) é «embora»; {也} (yě) «mesmo assim» abre a segunda metade. Em vez de {也} (yě) pode vir {但是} (dànshì) ou {却} (què).
+
+## Correção: {不是} (bù shì)… {乃是} (nǎi shì)
+
+«Não é isto, mas aquilo»: nega-se uma coisa e afirma-se outra. {乃是} (nǎi shì) é da língua escrita; a fala usa {而是} (ér shì).
+
+## Todos: {凡} (fán)… {都} (dōu)
+
+{凡} (fán) é «todo aquele que»; {都} (dōu) ou {就} (jiù) vem depois: {凡信他的都得救} (fán xìn tā de dōu dé jiù) «todos os que creem nele são salvos».
+>
+<en
+Many sentences in the Chinese Bible have two halves, and each half carries a signal word. When you see the first, expect the second.
+
+## Condition: {若} (ruò)… {就} (jiù)
+
+{若} (ruò) is "if"; {就} (jiù) is "then" and stands after the subject, next to the verb: {你若信，就必得救} (nǐ ruò xìn, jiù bì dé jiù) "if you believe, you will be saved". {若} (ruò) too can come after the subject, as here. In today's speech "if" is usually {如果} (rúguǒ).
+
+## Concession: {虽然} (suīrán)… {也} (yě)
+
+{虽然} (suīrán) is "although"; {也} (yě) "even so" opens the second half. Instead of {也} (yě) there may be {但是} (dànshì) or {却} (què).
+
+## Correction: {不是} (bù shì)… {乃是} (nǎi shì)
+
+"Not this, but that": one thing is denied and another affirmed. {乃是} (nǎi shì) belongs to the written language; speech uses {而是} (ér shì).
+
+## Everyone: {凡} (fán)… {都} (dōu)
+
+{凡} (fán) is "everyone who, all that"; {都} (dōu) or {就} (jiù) comes after it: {凡信他的都得救} (fán xìn tā de dōu dé jiù) "all who believe in him are saved".
+>
+<es
+Muchas frases de la Biblia china tienen dos mitades, y cada mitad lleva una palabra de aviso. Al ver la primera, espera la segunda.
+
+## Condición: {若} (ruò)… {就} (jiù)
+
+{若} (ruò) es «si»; {就} (jiù) es «entonces» y va después del sujeto, junto al verbo: {你若信，就必得救} (nǐ ruò xìn, jiù bì dé jiù) «si crees, serás salvo». {若} (ruò) también puede ir después del sujeto, como ahí. En el habla de hoy, «si» suele ser {如果} (rúguǒ).
+
+## Concesión: {虽然} (suīrán)… {也} (yě)
+
+{虽然} (suīrán) es «aunque»; {也} (yě) «aun así» abre la segunda mitad. En lugar de {也} (yě) puede ir {但是} (dànshì) o {却} (què).
+
+## Corrección: {不是} (bù shì)… {乃是} (nǎi shì)
+
+«No esto, sino aquello»: se niega una cosa y se afirma otra. {乃是} (nǎi shì) es de la lengua escrita; el habla usa {而是} (ér shì).
+
+## Todos: {凡} (fán)… {都} (dōu)
+
+{凡} (fán) es «todo aquel que»; {都} (dōu) o {就} (jiù) va después: {凡信他的都得救} (fán xìn tā de dōu dé jiù) «todos los que creen en él son salvos».
+>
+v 若: se (ruò) | if (ruò) | si (ruò)
+v 就: então, logo (jiù) | then, at once (jiù) | entonces, enseguida (jiù)
+v 虽然: embora (suīrán) | although (suīrán) | aunque (suīrán)
+v 也: também; mesmo assim (yě) | also; even so (yě) | también; aun así (yě)
+v 乃是: e sim, mas é (nǎi shì) | but rather is (nǎi shì) | sino que es (nǎi shì)
+v 凡: todo aquele que (fán) | everyone who, all (fán) | todo aquel que (fán)
+v 遵守: guardar, obedecer (zūnshǒu) | to keep, to obey (zūnshǒu) | guardar, obedecer (zūnshǒu)
+v 命令: mandamento, ordem (mìnglìng) | command (mìnglìng) | mandamiento, orden (mìnglìng)
+v 得救: ser salvo (dé jiù) | to be saved (dé jiù) | ser salvo (dé jiù)
+v 成全: cumprir, completar (chéngquán) | to fulfil (chéngquán) | cumplir, completar (chéngquán)
+r {若} (ruò) abre a condição; {就} (jiù) abre o resultado. | {若} (ruò) opens the condition; {就} (jiù) opens the result. | {若} (ruò) abre la condición; {就} (jiù) abre el resultado.
+r {虽然} (suīrán) pede {也} (yě), {却} (què) ou {但是} (dànshì) na segunda metade. | {虽然} (suīrán) calls for {也} (yě), {却} (què) or {但是} (dànshì) in the second half. | {虽然} (suīrán) pide {也} (yě), {却} (què) o {但是} (dànshì) en la segunda mitad.
+r {不是} (bù shì) A {乃是} (nǎi shì) B: não A, mas B. | {不是} (bù shì) A {乃是} (nǎi shì) B: not A, but B. | {不是} (bù shì) A {乃是} (nǎi shì) B: no A, sino B.
+n O «se» que não aparece | The "if" that is not there | El «si» que no aparece :: {就} (jiù) sozinho já pode mostrar a condição. Em Mateus 7.7, {寻找，就寻见} (xúnzhǎo, jiù xúnjiàn) é «buscai e achareis», ou «se buscardes, achareis». | {就} (jiù) alone can already show the condition. In Matthew 7:7, {寻找，就寻见} (xúnzhǎo, jiù xúnjiàn) is "seek and you will find", or "if you seek, you will find". | {就} (jiù) solo ya puede mostrar la condición. En Mateo 7:7, {寻找，就寻见} (xúnzhǎo, jiù xúnjiàn) es «buscad y hallaréis», o «si buscáis, hallaréis».
+x 你们若爱我，就必遵守我的命令。 [JHN.14.15] :: Nǐmen ruò ài wǒ, jiù bì zūnshǒu wǒ de mìnglìng. :: Se me amais, guardareis os meus mandamentos. | If you love me, you will keep my commands. | Si me amáis, guardaréis mis mandamientos.
+x 信我的人虽然死了，也必复活 [JHN.11.25] :: Xìn wǒ de rén suīrán sǐ le, yě bì fùhuó :: Quem crê em mim, ainda que morra, ressuscitará. | The one who believes in me, even though he dies, will rise again. | El que cree en mí, aunque muera, resucitará.
+x 我来不是要废掉，乃是要成全。 [MAT.5.17] :: Wǒ lái bù shì yào fèidiào, nǎi shì yào chéngquán. :: Não vim para abolir, mas para cumprir. | I have not come to abolish but to fulfil. | No he venido a abolir, sino a cumplir.
+x 因为凡祈求的，就得着 [MAT.7.8] :: Yīnwèi fán qíqiú de, jiù dézháo :: Porque todo o que pede recebe. | For everyone who asks receives. | Porque todo el que pide recibe.
+t As duas metades | The two halves | Las dos mitades
+h Primeira | First | Primera || Segunda | Second | Segunda || Relação | Relation | Relación
+- 若 (ruò) || 就 (jiù) || condição | condition | condición
+- 虽然 (suīrán) || 也 (yě) || concessão | concession | concesión
+- 不是 (bù shì) || 乃是 (nǎi shì) || correção | correction | corrección
+- 凡 (fán) || 都 (dōu) || totalidade | totality | totalidad
+- 因为 (yīnwèi) || 所以 (suǒyǐ) || causa | cause | causa
+? Na frase «Não vim para abolir, mas para cumprir», qual par se usa? | In "I have not come to abolish but to fulfil", which pair is used? | En «No he venido a abolir, sino a cumplir», ¿qué par se usa? :: 不是 (bù shì)… 乃是 (nǎi shì) ;; 若 (ruò)… 就 (jiù) ;; 虽然 (suīrán)… 也 (yě) :: Nega-se a primeira parte e afirma-se a segunda. | The first part is denied and the second affirmed. | Se niega la primera parte y se afirma la segunda.
+_ Complete João 14.15 com «se»: «你们___爱我，就必遵守我的命令。» | Complete John 14:15 with "if": "你们___爱我，就必遵守我的命令。" | Completa Juan 14:15 con «si»: «你们___爱我，就必遵守我的命令。» :: 若 :: Um caractere, próprio da escrita; faz par com {就} (jiù). | One character, written style; it pairs with {就} (jiù). | Un carácter, propio de la escritura; forma pareja con {就} (jiù). :: {若} (ruò) vem depois do sujeito {你们} (nǐmen) e abre a condição. | {若} (ruò) comes after the subject {你们} (nǐmen) and opens the condition. | {若} (ruò) va después del sujeto {你们} (nǐmen) y abre la condición.
+? Depois de ler {虽然} (suīrán), o que se espera? | After reading {虽然} (suīrán), what do you expect? | Después de leer {虽然} (suīrán), ¿qué se espera? :: um contraste, com 也 (yě), 却 (què) ou 但是 (dànshì) | a contrast, with 也 (yě), 却 (què) or 但是 (dànshì) | un contraste, con 也 (yě), 却 (què) o 但是 (dànshì) ;; um resultado, com 所以 (suǒyǐ) | a result, with 所以 (suǒyǐ) | un resultado, con 所以 (suǒyǐ) ;; uma lista de nomes, com 和 (hé) | a list of nouns, with 和 (hé) | una lista de nombres, con 和 (hé) :: {虽然} (suīrán) admite um fato, e a segunda metade diz algo que contrasta com ele. | {虽然} (suīrán) grants a fact, and the second half says something that contrasts with it. | {虽然} (suīrán) admite un hecho, y la segunda mitad dice algo que contrasta con él.
+& Ligue a primeira palavra ao seu par. | Match the first word with its partner. | Une la primera palabra con su pareja. :: 若 (ruò) = 就 (jiù) ;; 虽然 (suīrán) = 也 (yě) ;; 不是 (bù shì) = 乃是 (nǎi shì) ;; 因为 (yīnwèi) = 所以 (suǒyǐ) :: Condição, concessão, correção e causa: cada relação tem o seu par mais comum. | Condition, concession, correction and cause: each relation has its most common pair. | Condición, concesión, corrección y causa: cada relación tiene su par más común.
+
+# {之} (zhī), {者} (zhě), {其} (qí) e {所} (suǒ) | {之} (zhī), {者} (zhě), {其} (qí) and {所} (suǒ) | {之} (zhī), {者} (zhě), {其} (qí) y {所} (suǒ)
+~ 天国之子 · 圣者 · 其中 · 所造的
+@ part
+% MAT.13.38, HEB.11.1, PSA.118.24, 1CO.13.13
+<pt
+Estas quatro palavras vêm do chinês antigo e continuam vivas na escrita formal e na Bíblia.
+
+## {之} (zhī): o «de» literário
+
+Faz o trabalho de {的} (de) entre descrição e nome: {天国之子} (tiānguó zhī zǐ) «os filhos do reino». Aparece também em expressões fixas, como {之前} (zhīqián) «antes de».
+
+## {者} (zhě): aquele que
+
+Vem depois de um verbo ou adjetivo e forma o nome da pessoa: {牧者} (mùzhě) «o que pastoreia», {圣者} (shèngzhě) «o Santo», {使者} (shǐzhě) «mensageiro, enviado».
+
+## {其} (qí): dele, disso
+
+Aponta para algo já citado: {其中} (qízhōng) «entre eles, no meio disso», {其次} (qícì) «o seguinte».
+
+## {所} (suǒ): aquilo que se faz
+
+{所} (suǒ) vem antes do verbo e aponta para o objeto dele, para aquilo que recebe a ação: {我所爱的} (wǒ suǒ ài de) «aquele que eu amo», {神所造的} (Shén suǒ zào de) «o que Deus fez». A ordem é: quem age + {所} (suǒ) + verbo + {的} (de). {所} (suǒ) é diferente de {者} (zhě), que aponta para quem age.
+>
+<en
+These four words come from ancient Chinese and are still alive in formal writing and in the Bible.
+
+## {之} (zhī): the literary "of"
+
+It does the work of {的} (de) between description and noun: {天国之子} (tiānguó zhī zǐ) "the sons of the kingdom". It also appears in set phrases, such as {之前} (zhīqián) "before".
+
+## {者} (zhě): the one who
+
+It comes after a verb or adjective and forms the name of the person: {牧者} (mùzhě) "one who shepherds", {圣者} (shèngzhě) "the Holy One", {使者} (shǐzhě) "messenger, envoy".
+
+## {其} (qí): his, its, of them
+
+It points to something already mentioned: {其中} (qízhōng) "among them, in it", {其次} (qícì) "the next".
+
+## {所} (suǒ): that which is done
+
+{所} (suǒ) comes before the verb and points to its object, to what receives the action: {我所爱的} (wǒ suǒ ài de) "the one I love", {神所造的} (Shén suǒ zào de) "what God made". The order is: doer + {所} (suǒ) + verb + {的} (de). {所} (suǒ) differs from {者} (zhě), which points to the doer.
+>
+<es
+Estas cuatro palabras vienen del chino antiguo y siguen vivas en la escritura formal y en la Biblia.
+
+## {之} (zhī): el «de» literario
+
+Hace el trabajo de {的} (de) entre descripción y nombre: {天国之子} (tiānguó zhī zǐ) «los hijos del reino». Aparece también en expresiones fijas, como {之前} (zhīqián) «antes de».
+
+## {者} (zhě): el que
+
+Va después de un verbo o adjetivo y forma el nombre de la persona: {牧者} (mùzhě) «el que pastorea», {圣者} (shèngzhě) «el Santo», {使者} (shǐzhě) «mensajero, enviado».
+
+## {其} (qí): su, de ello
+
+Señala algo ya nombrado: {其中} (qízhōng) «entre ellos, en medio de eso», {其次} (qícì) «el siguiente».
+
+## {所} (suǒ): aquello que se hace
+
+{所} (suǒ) va antes del verbo y señala su objeto, aquello que recibe la acción: {我所爱的} (wǒ suǒ ài de) «aquel a quien amo», {神所造的} (Shén suǒ zào de) «lo que Dios hizo». El orden es: quien actúa + {所} (suǒ) + verbo + {的} (de). {所} (suǒ) se distingue de {者} (zhě), que señala a quien actúa.
+>
+v 之: de (literário) (zhī) | of (literary) (zhī) | de (literario) (zhī)
+v 者: aquele que (zhě) | the one who (zhě) | el que (zhě)
+v 其: dele, disso (qí) | his, its, their (qí) | su, de ello (qí)
+v 所: o que (objeto do verbo) (suǒ) | what, whom (object of the verb) (suǒ) | lo que (objeto del verbo) (suǒ)
+v 其中: entre eles (qízhōng) | among them (qízhōng) | entre ellos (qízhōng)
+v 使者: mensageiro (shǐzhě) | messenger (shǐzhě) | mensajero (shǐzhě)
+v 圣者: o Santo (shèngzhě) | the Holy One (shèngzhě) | el Santo (shèngzhě)
+v 望: esperar, esperança (wàng) | to hope, hope (wàng) | esperar, esperanza (wàng)
+v 造: fazer, criar (zào) | to make (zào) | hacer, crear (zào)
+v 定: fixar, determinar (dìng) | to fix, to set (dìng) | fijar, determinar (dìng)
+v 事: coisa, assunto (shì) | thing, matter (shì) | cosa, asunto (shì)
+r Descrição + {之} (zhī) + nome, em estilo elevado. | Description + {之} (zhī) + noun, in elevated style. | Descripción + {之} (zhī) + nombre, en estilo elevado.
+r {者} (zhě) aponta para quem age ou é assim. | {者} (zhě) points to the one who acts or is so. | {者} (zhě) señala a quien actúa o es así.
+r Quem age + {所} (suǒ) + verbo + {的} (de): o objeto da ação. | Doer + {所} (suǒ) + verb + {的} (de): the object of the action. | Quien actúa + {所} (suǒ) + verbo + {的} (de): el objeto de la acción.
+n {所} (suǒ) em outras palavras | {所} (suǒ) in other words | {所} (suǒ) en otras palabras :: Em {所以} (suǒyǐ) «por isso», {所} (suǒ) já faz parte da palavra e não se analisa. Procure o molde {所} (suǒ) + verbo. | In {所以} (suǒyǐ) "therefore", {所} (suǒ) is part of the word and is not analysed. Look for the pattern {所} (suǒ) + verb. | En {所以} (suǒyǐ) «por eso», {所} (suǒ) ya es parte de la palabra y no se analiza. Busca el molde {所} (suǒ) + verbo.
+x 好种就是天国之子 [MAT.13.38] :: Hǎo zhǒng jiù shì tiānguó zhī zǐ :: A boa semente são os filhos do reino. | The good seed is the sons of the kingdom. | La buena semilla son los hijos del reino.
+x 信就是所望之事的实底 [HEB.11.1] :: Xìn jiù shì suǒ wàng zhī shì de shídǐ :: A fé é o fundamento das coisas que se esperam. | Faith is the foundation of the things hoped for. | La fe es el fundamento de las cosas que se esperan.
+x 这是耶和华所定的日子 [PSA.118.24] :: Zhè shì Yēhéhuá suǒ dìng de rìzi :: Este é o dia que o Senhor determinou. | This is the day that the Lord has set. | Este es el día que el Señor ha fijado.
+x 其中最大的是爱。 [1CO.13.13] :: Qízhōng zuì dà de shì ài. :: O maior deles é o amor. | The greatest of them is love. | El mayor de ellos es el amor.
+t As quatro partículas | The four particles | Las cuatro partículas
+h Palavra | Word | Palabra || Papel | Role | Papel || Exemplo | Example | Ejemplo || Na fala | In speech | En el habla
+- 之 (zhī) || liga ao nome | links to a noun | une al nombre || 天国之子 (tiānguó zhī zǐ) || 的 (de)
+- 者 (zhě) || quem age | the doer | quien actúa || 使者 (shǐzhě) || 的人 (de rén)
+- 其 (qí) || aponta para algo citado | points back | señala algo nombrado || 其中 (qízhōng) || 他的 (tā de), 他们的 (tāmen de)
+- 所 (suǒ) || o objeto do verbo | the object of the verb | el objeto del verbo || 神所造的 (Shén suǒ zào de) || (pode faltar) | (may be missing) | (puede faltar)
+? «O que eu amo» é: | "The one I love" is: | «Aquel a quien amo» es: :: 我所爱的 (wǒ suǒ ài de) ;; 所我爱的 (suǒ wǒ ài de) ;; 爱我的 (ài wǒ de) :: {所} (suǒ) fica logo antes do verbo, depois de quem age. {爱我的} (ài wǒ de) é «quem me ama». | {所} (suǒ) stands right before the verb, after the doer. {爱我的} (ài wǒ de) is "the one who loves me". | {所} (suǒ) va justo antes del verbo, después de quien actúa. {爱我的} (ài wǒ de) es «quien me ama».
+_ Complete o Salmo 118.24: «这是耶和华___定的日子» («este é o dia que o Senhor determinou»). | Complete Psalm 118:24: "这是耶和华___定的日子" ("this is the day that the Lord has set"). | Completa el Salmo 118:24: «这是耶和华___定的日子» («este es el día que el Señor ha fijado»). :: 所 :: Vem antes do verbo e aponta para o objeto dele, o dia. | It comes before the verb and points to its object, the day. | Va antes del verbo y señala su objeto, el día. :: O dia é aquilo que o Senhor determinou: o objeto de {定} (dìng). | The day is what the Lord has set: the object of {定} (dìng). | El día es lo que el Señor ha fijado: el objeto de {定} (dìng).
+? Que palavra da fala comum equivale a {之} (zhī) em {天国之子} (tiānguó zhī zǐ)? | Which everyday word equals {之} (zhī) in {天国之子} (tiānguó zhī zǐ)? | ¿Qué palabra del habla común equivale a {之} (zhī) en {天国之子} (tiānguó zhī zǐ)? :: 的 (de) ;; 是 (shì) ;; 在 (zài) :: Os dois ligam a descrição ao nome; {之} (zhī) é mais elevado. | Both link the description to the noun; {之} (zhī) is more elevated. | Los dos unen la descripción al nombre; {之} (zhī) es más elevado.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 牧者 (mùzhě) = quem pastoreia | one who shepherds | quien pastorea ;; 其中 (qízhōng) = entre eles | among them | entre ellos ;; 所造的 (suǒ zào de) = o que foi feito | what was made | lo que fue hecho ;; 天国之子 (tiānguó zhī zǐ) = filhos do reino | sons of the kingdom | hijos del reino :: {者} (zhě) mostra quem age, e {所} (suǒ) mostra o que recebe a ação. | {者} (zhě) shows the doer, and {所} (suǒ) shows what receives the action. | {者} (zhě) muestra a quien actúa, y {所} (suǒ) muestra lo que recibe la acción.
+
+# Advérbios: {都} (dōu), {只} (zhǐ), {才} (cái), {常常} (chángcháng) | Adverbs: {都} (dōu), {只} (zhǐ), {才} (cái), {常常} (chángcháng) | Adverbios: {都} (dōu), {只} (zhǐ), {才} (cái), {常常} (chángcháng)
+~ 都 · 也 · 只 · 才 · 又 · 常常
+@ adj
+% PHP.4.4, 1CO.13.8, JHN.20.29, MAT.26.37
+<pt
+Os advérbios chineses mais comuns têm lugar certo: depois do sujeito e antes do verbo ou adjetivo. Em geral não vão para o fim da frase.
+
+## {都} (dōu) e {也} (yě)
+
+{都} (dōu) «todos, ambos» reúne o que veio antes: {他们都来} (tāmen dōu lái) «todos eles vêm». {也} (yě) é «também»: {我也去} (wǒ yě qù) «eu também vou». Juntos, {也} (yě) vem primeiro: {他们也都来} (tāmen yě dōu lái).
+
+## {都} (dōu) com {不} (bù)
+
+A ordem muda o sentido. {他们都不信} (tāmen dōu bù xìn) é «nenhum deles crê». {他们不都信} (tāmen bù dōu xìn) é «nem todos creem».
+
+## {只} (zhǐ), {才} (cái) e {就} (jiù)
+
+{只} (zhǐ) é «só». {才} (cái) é «só então»: em João 20.29, Tomé viu e {才信} (cái xìn). {就} (jiù) é «logo, então», o contrário da demora de {才} (cái).
+
+## Quantas vezes
+
+{常常} (chángcháng) é «muitas vezes, sempre», {又} (yòu) é «de novo», {永远} (yǒngyuǎn) é «para sempre».
+
+## Quanto
+
+{很} (hěn), {甚} (shèn) e {极其} (jíqí) «extremamente» vão antes do adjetivo; {极其} (jíqí) e {甚} (shèn) são literários.
+>
+<en
+The most common Chinese adverbs have a fixed place: after the subject and before the verb or adjective. They do not usually go to the end of the sentence.
+
+## {都} (dōu) and {也} (yě)
+
+{都} (dōu) "all, both" gathers what came before: {他们都来} (tāmen dōu lái) "they are all coming". {也} (yě) is "also": {我也去} (wǒ yě qù) "I am going too". Together, {也} (yě) comes first: {他们也都来} (tāmen yě dōu lái).
+
+## {都} (dōu) with {不} (bù)
+
+The order changes the meaning. {他们都不信} (tāmen dōu bù xìn) is "none of them believes". {他们不都信} (tāmen bù dōu xìn) is "not all of them believe".
+
+## {只} (zhǐ), {才} (cái) and {就} (jiù)
+
+{只} (zhǐ) is "only". {才} (cái) is "only then": in John 20:29 Thomas saw and {才信} (cái xìn). {就} (jiù) is "at once, then", the opposite of the delay in {才} (cái).
+
+## How often
+
+{常常} (chángcháng) is "often, always", {又} (yòu) is "again", {永远} (yǒngyuǎn) is "forever".
+
+## How much
+
+{很} (hěn), {甚} (shèn) and {极其} (jíqí) "extremely" go before the adjective; {极其} (jíqí) and {甚} (shèn) are literary.
+>
+<es
+Los adverbios chinos más comunes tienen un lugar fijo: después del sujeto y antes del verbo o adjetivo. En general no van al final de la frase.
+
+## {都} (dōu) y {也} (yě)
+
+{都} (dōu) «todos, ambos» reúne lo anterior: {他们都来} (tāmen dōu lái) «todos ellos vienen». {也} (yě) es «también»: {我也去} (wǒ yě qù) «yo también voy». Juntos, {也} (yě) va primero: {他们也都来} (tāmen yě dōu lái).
+
+## {都} (dōu) con {不} (bù)
+
+El orden cambia el sentido. {他们都不信} (tāmen dōu bù xìn) es «ninguno de ellos cree». {他们不都信} (tāmen bù dōu xìn) es «no todos creen».
+
+## {只} (zhǐ), {才} (cái) y {就} (jiù)
+
+{只} (zhǐ) es «solo». {才} (cái) es «solo entonces»: en Juan 20:29, Tomás vio y {才信} (cái xìn). {就} (jiù) es «enseguida, entonces», lo contrario de la demora de {才} (cái).
+
+## Cuántas veces
+
+{常常} (chángcháng) es «a menudo, siempre», {又} (yòu) es «de nuevo», {永远} (yǒngyuǎn) es «para siempre».
+
+## Cuánto
+
+{很} (hěn), {甚} (shèn) y {极其} (jíqí) «sumamente» van antes del adjetivo; {极其} (jíqí) y {甚} (shèn) son literarios.
+>
+v 都: todos, ambos (dōu) | all, both (dōu) | todos, ambos (dōu)
+v 也: também (yě) | also (yě) | también (yě)
+v 只: só, apenas (zhǐ) | only (zhǐ) | solo, solamente (zhǐ)
+v 才: só então (cái) | only then (cái) | solo entonces (cái)
+v 又: de novo (yòu) | again (yòu) | de nuevo (yòu)
+v 常常: muitas vezes, sempre (chángcháng) | often, always (chángcháng) | a menudo, siempre (chángcháng)
+v 永远: para sempre (yǒngyuǎn) | forever (yǒngyuǎn) | para siempre (yǒngyuǎn)
+v 极其: extremamente (jíqí) | extremely (jíqí) | sumamente (jíqí)
+v 喜乐: alegria, alegrar-se (xǐlè) | joy, to rejoice (xǐlè) | alegría, alegrarse (xǐlè)
+v 难过: triste, aflito (nánguò) | sad, distressed (nánguò) | triste, afligido (nánguò)
+v 止息: cessar (zhǐxī) | to cease (zhǐxī) | cesar (zhǐxī)
+r Sujeito + advérbio + verbo. | Subject + adverb + verb. | Sujeto + adverbio + verbo.
+r {都不} (dōu bù): nenhum. {不都} (bù dōu): nem todos. | {都不} (dōu bù): none. {不都} (bù dōu): not all. | {都不} (dōu bù): ninguno. {不都} (bù dōu): no todos.
+r Quando se juntam, a ordem é {也} (yě) + {都} (dōu). | When they come together, the order is {也} (yě) + {都} (dōu). | Cuando se juntan, el orden es {也} (yě) + {都} (dōu).
+n Repetir para dar força | Repeating for force | Repetir para dar fuerza :: {常} (cháng) e {常常} (chángcháng) querem dizer quase o mesmo. Outros advérbios nascem da repetição, como {慢慢} (mànmàn) «devagar» e {快快} (kuàikuài) «depressa». | {常} (cháng) and {常常} (chángcháng) mean almost the same. Other adverbs are born from repetition, such as {慢慢} (mànmàn) "slowly" and {快快} (kuàikuài) "quickly". | {常} (cháng) y {常常} (chángcháng) quieren decir casi lo mismo. Otros adverbios nacen de la repetición, como {慢慢} (mànmàn) «despacio» y {快快} (kuàikuài) «rápido».
+x 你们要靠主常常喜乐。 [PHP.4.4] :: Nǐmen yào kào Zhǔ chángcháng xǐlè. :: Alegrai-vos sempre no Senhor. | Rejoice in the Lord always. | Alegraos siempre en el Señor.
+x 爱是永不止息。 [1CO.13.8] :: Ài shì yǒng bù zhǐxī. :: O amor nunca cessa. | Love never ceases. | El amor nunca cesa.
+x 你因看见了我才信；那没有看见就信的有福了。 [JHN.20.29] :: Nǐ yīn kànjiàn le wǒ cái xìn; nà méiyǒu kànjiàn jiù xìn de yǒu fú le. :: Tu só creste porque me viste; felizes os que creram sem ver. | You believed only because you saw me; blessed are those who believe without seeing. | Tú creíste solo porque me viste; dichosos los que creen sin ver.
+x 就忧愁起来，极其难过 [MAT.26.37] :: jiù yōuchóu qǐlái, jíqí nánguò :: começou a entristecer-se e ficou muito aflito | he began to grieve and was deeply distressed | comenzó a entristecerse y se afligió mucho
+t O lugar do advérbio | The place of the adverb | El lugar del adverbio
+h Sujeito | Subject | Sujeto || Advérbio | Adverb | Adverbio || Verbo | Verb | Verbo || Sentido | Meaning | Sentido
+- 他们 (tāmen) || 都 (dōu) || 来 (lái) || todos eles vêm | they all come | todos ellos vienen
+- 我 (wǒ) || 也 (yě) || 去 (qù) || eu também vou | I am going too | yo también voy
+- 他 (tā) || 常常 (chángcháng) || 哭 (kū) || ele chora muitas vezes | he often weeps | él llora a menudo
+- 他们 (tāmen) || 都不 (dōu bù) || 信 (xìn) || nenhum deles crê | none of them believes | ninguno de ellos cree
+? {他们不都信} (tāmen bù dōu xìn) quer dizer: | {他们不都信} (tāmen bù dōu xìn) means: | {他们不都信} (tāmen bù dōu xìn) quiere decir: :: nem todos creem | not all of them believe | no todos creen ;; nenhum deles crê | none of them believes | ninguno de ellos cree ;; todos creem | they all believe | todos creen :: {不} (bù) antes de {都} (dōu) nega o «todos». Para «nenhum», a ordem é {都不} (dōu bù). | {不} (bù) before {都} (dōu) negates the "all". For "none" the order is {都不} (dōu bù). | {不} (bù) antes de {都} (dōu) niega el «todos». Para «ninguno», el orden es {都不} (dōu bù).
+_ Complete com «também»: «我爱他，他___爱我。» («Eu o amo, e ele também me ama.») | Fill in "also": "我爱他，他___爱我。" ("I love him, and he also loves me.") | Completa con «también»: «我爱他，他___爱我。» («Yo lo amo, y él también me ama.») :: 也 :: Um caractere; faz par com {虽然} (suīrán) em outras frases. | One character; it pairs with {虽然} (suīrán) in other sentences. | Un carácter; forma pareja con {虽然} (suīrán) en otras frases. :: {也} (yě) fica depois do sujeito {他} (tā) e antes do verbo. | {也} (yě) stands after the subject {他} (tā) and before the verb. | {也} (yě) va después del sujeto {他} (tā) y antes del verbo.
+? Onde se põe {常常} (chángcháng) em {他哭} (tā kū)? | Where do you put {常常} (chángcháng) in {他哭} (tā kū)? | ¿Dónde se pone {常常} (chángcháng) en {他哭} (tā kū)? :: entre 他 (tā) e 哭 (kū) | between 他 (tā) and 哭 (kū) | entre 他 (tā) y 哭 (kū) ;; depois de 哭 (kū) | after 哭 (kū) | después de 哭 (kū) ;; no lugar de 哭 (kū) | in place of 哭 (kū) | en lugar de 哭 (kū) :: O advérbio vem depois do sujeito e antes do verbo: {他常常哭} (tā chángcháng kū). | The adverb comes after the subject and before the verb: {他常常哭} (tā chángcháng kū). | El adverbio va después del sujeto y antes del verbo: {他常常哭} (tā chángcháng kū).
+& Ligue o advérbio ao sentido. | Match the adverb with its meaning. | Une el adverbio con su sentido. :: 才 (cái) = só então | only then | solo entonces ;; 又 (yòu) = de novo | again | de nuevo ;; 永远 (yǒngyuǎn) = para sempre | forever | para siempre ;; 极其 (jíqí) = extremamente | extremely | sumamente :: Os três primeiros falam de tempo; {极其} (jíqí) fala de grau. | The first three speak of time; {极其} (jíqí) speaks of degree. | Los tres primeros hablan de tiempo; {极其} (jíqí) habla de grado.
+
+# Números grandes: {百} (bǎi), {千} (qiān), {万} (wàn) | Large numbers: {百} (bǎi), {千} (qiān), {万} (wàn) | Números grandes: {百} (bǎi), {千} (qiān), {万} (wàn)
+~ 五千 · 十四万四千 · 十分之一
+@ num
+% GEN.5.5, MRK.6.44, REV.7.4, LUK.18.12
+<pt
+Até mil, o chinês conta como nós. A diferença começa em dez mil.
+
+## As casas
+
+{百} (bǎi) é cem, {千} (qiān) é mil, {万} (wàn) é dez mil. Põe-se o número antes de cada casa: {三百} (sānbǎi) «300», {五千} (wǔqiān) «5.000», {九百三十} (jiǔbǎi sānshí) «930».
+
+## O grupo de dez mil
+
+O português agrupa de mil em mil; o chinês, de dez mil em dez mil. {一万} (yīwàn) é 10.000, {十万} (shíwàn) é 100.000 («dez dezenas de milhar»), {一百万} (yībǎi wàn) é um milhão. Em Apocalipse 7.4, {十四万四千} (shísì wàn sìqiān) é 14 × 10.000 + 4.000, ou seja, 144.000.
+
+Depois de {万} (wàn) vem {亿} (yì), cem milhões.
+
+## O zero no meio
+
+Quando falta uma casa no meio, diz-se {零} (líng) uma vez: {一百零五} (yībǎi líng wǔ) «105», {五千零一十} (wǔqiān líng yīshí) «5.010». Compare {一百一十} (yībǎi yīshí) «110», em que não falta nenhuma.
+
+## Frações
+
+Diz-se primeiro o todo e depois a parte: {十分之一} (shí fēn zhī yī) é, ao pé da letra, «de dez partes, uma»: um décimo.
+>
+<en
+Up to a thousand Chinese counts as we do. The difference begins at ten thousand.
+
+## The places
+
+{百} (bǎi) is a hundred, {千} (qiān) is a thousand, {万} (wàn) is ten thousand. Put the number before each place: {三百} (sānbǎi) "300", {五千} (wǔqiān) "5,000", {九百三十} (jiǔbǎi sānshí) "930".
+
+## The group of ten thousand
+
+English groups by thousands; Chinese groups by ten thousands. {一万} (yīwàn) is 10,000, {十万} (shíwàn) is 100,000 ("ten ten-thousands"), {一百万} (yībǎi wàn) is one million. In Revelation 7:4, {十四万四千} (shísì wàn sìqiān) is 14 × 10,000 + 4,000, that is, 144,000.
+
+After {万} (wàn) comes {亿} (yì), a hundred million.
+
+## Zero in the middle
+
+When a place in the middle is missing, {零} (líng) is said once: {一百零五} (yībǎi líng wǔ) "105", {五千零一十} (wǔqiān líng yīshí) "5,010". Compare {一百一十} (yībǎi yīshí) "110", where none is missing.
+
+## Fractions
+
+Say the whole first and then the part: {十分之一} (shí fēn zhī yī) is literally "of ten parts, one": one tenth.
+>
+<es
+Hasta mil, el chino cuenta como nosotros. La diferencia empieza en diez mil.
+
+## Las posiciones
+
+{百} (bǎi) es cien, {千} (qiān) es mil, {万} (wàn) es diez mil. Se pone el número antes de cada posición: {三百} (sānbǎi) «300», {五千} (wǔqiān) «5000», {九百三十} (jiǔbǎi sānshí) «930».
+
+## El grupo de diez mil
+
+El español agrupa de mil en mil; el chino, de diez mil en diez mil. {一万} (yīwàn) es 10 000, {十万} (shíwàn) es 100 000 («diez decenas de millar»), {一百万} (yībǎi wàn) es un millón. En Apocalipsis 7:4, {十四万四千} (shísì wàn sìqiān) es 14 × 10 000 + 4000, es decir, 144 000.
+
+Después de {万} (wàn) viene {亿} (yì), cien millones.
+
+## El cero en medio
+
+Cuando falta una posición en medio, se dice {零} (líng) una vez: {一百零五} (yībǎi líng wǔ) «105», {五千零一十} (wǔqiān líng yīshí) «5010». Compara {一百一十} (yībǎi yīshí) «110», donde no falta ninguna.
+
+## Fracciones
+
+Se dice primero el todo y después la parte: {十分之一} (shí fēn zhī yī) es, al pie de la letra, «de diez partes, una»: un décimo.
+>
+v 百: cem (bǎi) | hundred (bǎi) | cien (bǎi)
+v 千: mil (qiān) | thousand (qiān) | mil (qiān)
+v 万: dez mil (wàn) | ten thousand (wàn) | diez mil (wàn)
+v 亿: cem milhões (yì) | hundred million (yì) | cien millones (yì)
+v 零: zero (líng) | zero (líng) | cero (líng)
+v 分之: divide a fração (fēn zhī) | divides the fraction (fēn zhī) | divide la fracción (fēn zhī)
+v 约: cerca de (yuē) | about (yuē) | cerca de (yuē)
+v 共: ao todo (gòng) | in all (gòng) | en total (gòng)
+v 男人: homem (nánrén) | man (nánrén) | hombre (nánrén)
+v 岁: anos de idade (suì) | years of age (suì) | años de edad (suì)
+r Número + casa: {五千} (wǔqiān) é 5 × 1.000. | Number + place: {五千} (wǔqiān) is 5 × 1,000. | Número + posición: {五千} (wǔqiān) es 5 × 1000.
+r Casa vazia no meio: um {零} (líng). | Empty place in the middle: one {零} (líng). | Posición vacía en medio: un {零} (líng).
+r Fração: todo + {分之} (fēn zhī) + parte. | Fraction: whole + {分之} (fēn zhī) + part. | Fracción: todo + {分之} (fēn zhī) + parte.
+n Muitos sem conta | Beyond counting | Muchos sin cuenta :: {万} (wàn) também quer dizer «todo tipo de»: em João 1.3, {万物} (wànwù) é «todas as coisas», e {万民} (wànmín) é «todos os povos». | {万} (wàn) also means "all kinds of": in John 1:3, {万物} (wànwù) is "all things", and {万民} (wànmín) is "all peoples". | {万} (wàn) también quiere decir «todo tipo de»: en Juan 1:3, {万物} (wànwù) es «todas las cosas», y {万民} (wànmín) es «todos los pueblos».
+x 亚当共活了九百三十岁就死了。 [GEN.5.5] :: Yàdāng gòng huó le jiǔbǎi sānshí suì jiù sǐ le. :: Adão viveu ao todo novecentos e trinta anos e morreu. | Adam lived nine hundred and thirty years in all, and he died. | Adán vivió en total novecientos treinta años y murió.
+x 吃饼的男人共有五千。 [MRK.6.44] :: Chī bǐng de nánrén gòng yǒu wǔqiān. :: Os homens que comeram os pães eram cinco mil. | The men who ate the loaves were five thousand. | Los hombres que comieron los panes eran cinco mil.
+x 受印的数目有十四万四千。 [REV.7.4] :: Shòu yìn de shùmù yǒu shísì wàn sìqiān. :: O número dos que receberam o selo era cento e quarenta e quatro mil. | The number of those who were sealed was one hundred and forty-four thousand. | El número de los sellados era ciento cuarenta y cuatro mil.
+x 凡我所得的都捐上十分之一。 [LUK.18.12] :: Fán wǒ suǒ dé de dōu juān shàng shí fēn zhī yī. :: De tudo o que ganho dou um décimo. | Of all that I get I give a tenth. | De todo lo que gano doy la décima parte.
+t As casas | The places | Las posiciones
+h Chinês | Chinese | Chino || Pinyin || Algarismos | Digits | Cifras
+- 一百 || yībǎi || 100
+- 一千 || yīqiān || 1000
+- 一万 || yīwàn || 10 000
+- 十万 || shíwàn || 100 000
+- 一百万 || yībǎi wàn || 1 000 000
+- 一亿 || yīyì || 100 000 000
+? Que número é {三万} (sānwàn)? | What number is {三万} (sānwàn)? | ¿Qué número es {三万} (sānwàn)? :: 30 000 ;; 3000 ;; 300 000 :: {万} (wàn) vale dez mil, e três vezes dez mil são trinta mil. | {万} (wàn) is ten thousand, and three times ten thousand is thirty thousand. | {万} (wàn) vale diez mil, y tres veces diez mil son treinta mil.
+_ Complete 105: «一百___五». | Complete 105: "一百___五". | Completa 105: «一百___五». :: 零 ;; 〇 :: Falta a casa das dezenas. | The tens place is missing. | Falta la posición de las decenas. :: {零} (líng) avisa que a casa do meio está vazia. Sem ele, {一百五} (yībǎi wǔ) se entenderia como 150. | {零} (líng) warns that the place in the middle is empty. Without it, {一百五} (yībǎi wǔ) would be understood as 150. | {零} (líng) avisa que la posición de en medio está vacía. Sin él, {一百五} (yībǎi wǔ) se entendería como 150.
+? {三分之一} (sān fēn zhī yī) é: | {三分之一} (sān fēn zhī yī) is: | {三分之一} (sān fēn zhī yī) es: :: um terço | one third | un tercio ;; três décimos | three tenths | tres décimos ;; três e um | three and one | tres y uno :: Primeiro o todo, três partes; depois a parte, uma. | First the whole, three parts; then the part, one. | Primero el todo, tres partes; después la parte, una.
+& Ligue o número chinês aos algarismos. | Match the Chinese number with the digits. | Une el número chino con las cifras. :: 九百三十 (jiǔbǎi sānshí) = 930 ;; 五千 (wǔqiān) = 5000 ;; 一万 (yīwàn) = 10 000 ;; 五千零一十 (wǔqiān líng yīshí) = 5010 :: No último, {零} (líng) ocupa a casa vazia das centenas. | In the last one, {零} (líng) fills the empty hundreds place. | En el último, {零} (líng) ocupa la posición vacía de las centenas.
+
+# Leitura: Provérbios 10 | Reading: Proverbs 10 | Lectura: Proverbios 10
+~ 恨能挑启争端；爱能遮掩一切过错。
+@ leit
+% PRO.10.1, PRO.10.4, PRO.10.12
+<pt
+Em Provérbios 10, a maioria dos versículos tem duas metades, separadas por {；}. A segunda responde à primeira, em geral pelo contrário. Se uma palavra é desconhecida, procure a que ocupa o mesmo lugar na outra metade.
+
+## Provérbios 10.1
+
+{智慧之子使父亲欢乐；愚昧之子叫母亲担忧。} (zhìhuì zhī zǐ shǐ fùqīn huānlè; yúmèi zhī zǐ jiào mǔqīn dānyōu.) As duas metades têm o mesmo molde: tipo de filho + «fazer» + pai ou mãe + sentimento. {智慧} (zhìhuì) «sabedoria» se opõe a {愚昧} (yúmèi) «insensatez»; {欢乐} (huānlè) «alegrar-se», a {担忧} (dānyōu) «preocupar-se». {使} (shǐ) e {叫} (jiào) fazem o mesmo trabalho e variam só pelo estilo.
+
+## Provérbios 10.4
+
+{手懒的，要受贫穷；手勤的，却要富足。} (shǒu lǎn de, yào shòu pínqióng; shǒu qín de, què yào fùzú.) Não há a palavra «pessoa»: {手懒的} (shǒu lǎn de) é «quem tem mão preguiçosa». {却} (què) fica depois desse sujeito e marca a virada.
+
+## Provérbios 10.12
+
+{恨能挑启争端；爱能遮掩一切过错。} (hèn néng tiǎoqǐ zhēngduān; ài néng zhēyǎn yīqiè guòcuò.) Aqui {恨} (hèn) «ódio» e {爱} (ài) «amor» são sujeitos, sem artigo nem mudança de forma. {能} (néng) aparece nas duas metades: cada um tem o seu poder.
+>
+<en
+In Proverbs 10 most verses have two halves, separated by {；}. The second answers the first, usually by contrast. If a word is unknown, look for the one that fills the same place in the other half.
+
+## Proverbs 10:1
+
+{智慧之子使父亲欢乐；愚昧之子叫母亲担忧。} (zhìhuì zhī zǐ shǐ fùqīn huānlè; yúmèi zhī zǐ jiào mǔqīn dānyōu.) The two halves have the same pattern: kind of son + "make" + father or mother + feeling. {智慧} (zhìhuì) "wisdom" is opposed to {愚昧} (yúmèi) "folly"; {欢乐} (huānlè) "to be glad", to {担忧} (dānyōu) "to worry". {使} (shǐ) and {叫} (jiào) do the same work and vary only for style.
+
+## Proverbs 10:4
+
+{手懒的，要受贫穷；手勤的，却要富足。} (shǒu lǎn de, yào shòu pínqióng; shǒu qín de, què yào fùzú.) There is no word "person": {手懒的} (shǒu lǎn de) is "one with a lazy hand". {却} (què) stands after that subject and marks the turn.
+
+## Proverbs 10:12
+
+{恨能挑启争端；爱能遮掩一切过错。} (hèn néng tiǎoqǐ zhēngduān; ài néng zhēyǎn yīqiè guòcuò.) Here {恨} (hèn) "hatred" and {爱} (ài) "love" are subjects, with no article or change of form. {能} (néng) appears in both halves: each has its power.
+>
+<es
+En Proverbios 10 la mayoría de los versículos tiene dos mitades, separadas por {；}. La segunda responde a la primera, en general por contraste. Si una palabra es desconocida, busca la que ocupa el mismo lugar en la otra mitad.
+
+## Proverbios 10:1
+
+{智慧之子使父亲欢乐；愚昧之子叫母亲担忧。} (zhìhuì zhī zǐ shǐ fùqīn huānlè; yúmèi zhī zǐ jiào mǔqīn dānyōu.) Las dos mitades tienen el mismo molde: tipo de hijo + «hacer» + padre o madre + sentimiento. {智慧} (zhìhuì) «sabiduría» se opone a {愚昧} (yúmèi) «necedad»; {欢乐} (huānlè) «alegrarse», a {担忧} (dānyōu) «preocuparse». {使} (shǐ) y {叫} (jiào) hacen el mismo trabajo y varían solo por estilo.
+
+## Proverbios 10:4
+
+{手懒的，要受贫穷；手勤的，却要富足。} (shǒu lǎn de, yào shòu pínqióng; shǒu qín de, què yào fùzú.) No está la palabra «persona»: {手懒的} (shǒu lǎn de) es «quien tiene mano perezosa». {却} (què) va después de ese sujeto y marca el giro.
+
+## Proverbios 10:12
+
+{恨能挑启争端；爱能遮掩一切过错。} (hèn néng tiǎoqǐ zhēngduān; ài néng zhēyǎn yīqiè guòcuò.) Aquí {恨} (hèn) «odio» y {爱} (ài) «amor» son sujetos, sin artículo ni cambio de forma. {能} (néng) aparece en las dos mitades: cada uno tiene su poder.
+>
+v 箴言: provérbio (zhēnyán) | proverb (zhēnyán) | proverbio (zhēnyán)
+v 智慧: sabedoria, sábio (zhìhuì) | wisdom, wise (zhìhuì) | sabiduría, sabio (zhìhuì)
+v 愚昧: insensatez, tolo (yúmèi) | folly, foolish (yúmèi) | necedad, necio (yúmèi)
+v 欢乐: alegre, alegrar-se (huānlè) | glad, to be glad (huānlè) | alegre, alegrarse (huānlè)
+v 担忧: preocupar-se (dānyōu) | to worry (dānyōu) | preocuparse (dānyōu)
+v 懒: preguiçoso (lǎn) | lazy (lǎn) | perezoso (lǎn)
+v 勤: diligente (qín) | diligent (qín) | diligente (qín)
+v 贫穷: pobreza, pobre (pínqióng) | poverty, poor (pínqióng) | pobreza, pobre (pínqióng)
+v 富足: ter fartura (fùzú) | to be well off (fùzú) | tener abundancia (fùzú)
+v 恨: ódio, odiar (hèn) | hatred, to hate (hèn) | odio, odiar (hèn)
+v 遮掩: cobrir (zhēyǎn) | to cover (zhēyǎn) | cubrir (zhēyǎn)
+v 过错: falta, erro (guòcuò) | fault, wrong (guòcuò) | falta, error (guòcuò)
+r {；} separa as duas metades do provérbio. | {；} separates the two halves of the proverb. | {；} separa las dos mitades del proverbio.
+r Palavras no mesmo lugar se correspondem, em geral como contrários. | Words in the same place correspond, usually as opposites. | Las palabras en el mismo lugar se corresponden, en general como contrarios.
+r Descrição + {的} (de) sem nome: «quem é assim». | Description + {的} (de) with no noun: "the one who is so". | Descripción + {的} (de) sin nombre: «quien es así».
+n Uma palavra, várias funções | One word, several roles | Una palabra, varias funciones :: {爱} (ài) pode ser «amar» ou «amor»; {恨} (hèn), «odiar» ou «ódio». A forma é a mesma: o lugar na frase decide. | {爱} (ài) can be "to love" or "love"; {恨} (hèn), "to hate" or "hatred". The form is the same: the place in the sentence decides. | {爱} (ài) puede ser «amar» o «amor»; {恨} (hèn), «odiar» u «odio». La forma es la misma: el lugar en la frase decide.
+x 智慧之子使父亲欢乐；愚昧之子叫母亲担忧。 [PRO.10.1] :: Zhìhuì zhī zǐ shǐ fùqīn huānlè; yúmèi zhī zǐ jiào mǔqīn dānyōu. :: O filho sábio alegra o pai; o filho insensato preocupa a mãe. | A wise son makes his father glad; a foolish son makes his mother worry. | El hijo sabio alegra al padre; el hijo necio preocupa a la madre.
+x 手懒的，要受贫穷；手勤的，却要富足。 [PRO.10.4] :: Shǒu lǎn de, yào shòu pínqióng; shǒu qín de, què yào fùzú. :: Quem tem mão preguiçosa passará pobreza; quem tem mão diligente terá fartura. | The one with a lazy hand will suffer poverty; the one with a diligent hand will be well off. | El de mano perezosa sufrirá pobreza; el de mano diligente tendrá abundancia.
+x 恨能挑启争端；爱能遮掩一切过错。 [PRO.10.12] :: Hèn néng tiǎoqǐ zhēngduān; ài néng zhēyǎn yīqiè guòcuò. :: O ódio provoca brigas; o amor cobre todas as faltas. | Hatred stirs up strife; love covers all wrongs. | El odio provoca pleitos; el amor cubre todas las faltas.
+t Palavras que se respondem | Words that answer each other | Palabras que se responden
+h Versículo | Verse | Versículo || Primeira metade | First half | Primera mitad || Segunda metade | Second half | Segunda mitad
+- 10.1 || 智慧之子 (zhìhuì zhī zǐ) || 愚昧之子 (yúmèi zhī zǐ)
+- 10.1 || 父亲 (fùqīn) || 母亲 (mǔqīn)
+- 10.1 || 欢乐 (huānlè) || 担忧 (dānyōu)
+- 10.4 || 懒 (lǎn) || 勤 (qín)
+- 10.4 || 贫穷 (pínqióng) || 富足 (fùzú)
+- 10.12 || 恨 (hèn) || 爱 (ài)
+? Em {手勤的，却要富足} (shǒu qín de, què yào fùzú), quem é {手勤的} (shǒu qín de)? | In {手勤的，却要富足} (shǒu qín de, què yào fùzú), who is {手勤的} (shǒu qín de)? | En {手勤的，却要富足} (shǒu qín de, què yào fùzú), ¿quién es {手勤的} (shǒu qín de)? :: quem trabalha com mão diligente | one who works with a diligent hand | quien trabaja con mano diligente ;; a mão do pai | the father's hand | la mano del padre ;; quem não tem mãos | one who has no hands | quien no tiene manos :: {的} (de) sem nome depois quer dizer «aquele que é assim». | {的} (de) with no noun after it means "the one who is so". | {的} (de) sin nombre detrás quiere decir «el que es así».
+_ Complete Provérbios 10.12 com o contrário de «ódio»: «恨能挑启争端；___能遮掩一切过错。» | Complete Proverbs 10:12 with the opposite of "hatred": "恨能挑启争端；___能遮掩一切过错。" | Completa Proverbios 10:12 con lo contrario de «odio»: «恨能挑启争端；___能遮掩一切过错。» :: 爱 ;; 愛 :: Um caractere, muito usado em João. | One character, very common in John. | Un carácter, muy usado en Juan. :: As duas metades se opõem palavra por palavra: {恨} (hèn) e {爱} (ài). | The two halves are opposed word by word: {恨} (hèn) and {爱} (ài). | Las dos mitades se oponen palabra por palabra: {恨} (hèn) y {爱} (ài).
+? Em {智慧之子使父亲欢乐} (zhìhuì zhī zǐ shǐ fùqīn huānlè), quem se alegra? | In {智慧之子使父亲欢乐} (zhìhuì zhī zǐ shǐ fùqīn huānlè), who is glad? | En {智慧之子使父亲欢乐} (zhìhuì zhī zǐ shǐ fùqīn huānlè), ¿quién se alegra? :: o pai | the father | el padre ;; o filho | the son | el hijo ;; a mãe | the mother | la madre :: Depois de {使} (shǐ), a pessoa citada é quem faz o segundo verbo: {父亲} (fùqīn). | After {使} (shǐ), the person named does the second verb: {父亲} (fùqīn). | Después de {使} (shǐ), la persona nombrada hace el segundo verbo: {父亲} (fùqīn).
+& Ligue cada palavra ao seu contrário. | Match each word with its opposite. | Une cada palabra con su contrario. :: 智慧 (zhìhuì) = 愚昧 (yúmèi) ;; 懒 (lǎn) = 勤 (qín) ;; 贫穷 (pínqióng) = 富足 (fùzú) ;; 欢乐 (huānlè) = 担忧 (dānyōu) :: São os pares de Provérbios 10.1 e 10.4. | They are the pairs of Proverbs 10:1 and 10:4. | Son los pares de Proverbios 10:1 y 10:4.
+
+# Leitura: Salmo 119 | Reading: Psalm 119 | Lectura: Salmo 119
+~ 你的话是我脚前的灯，是我路上的光。
+@ leit
+% PSA.119.11, PSA.119.18, PSA.119.105
+<pt
+O Salmo 119 é o mais longo da Bíblia: 176 versículos em 22 blocos de oito. Em hebraico, os oito versículos de um bloco começam com a mesma letra, e os blocos seguem o alfabeto. O chinês não tem alfabeto, e esse jogo se perde na tradução. O que se vê bem em chinês é outra coisa: muitos nomes para a palavra de Deus.
+
+## Versículo 11
+
+{我将你的话藏在心里} (wǒ jiāng nǐ de huà cáng zài xīnlǐ): {将} (jiāng) põe o objeto antes do verbo, como {把} (bǎ). O lugar vem depois do verbo, com {在} (zài)… {里} (lǐ). {免得我得罪你} (miǎnde wǒ dézuì nǐ) dá o propósito: «para que eu não peque contra ti».
+
+## Versículo 18
+
+{求你开我的眼睛} (qiú nǐ kāi wǒ de yǎnjing) é um pedido: {求} (qiú) «rogo» + {你} (nǐ) + o que se pede. {使我看出} (shǐ wǒ kànchū) tem {我} (wǒ) no meio: ele me abre os olhos, e eu vejo.
+
+## Versículo 105
+
+{你的话} (nǐ de huà) é o sujeito de dois {是} (shì). Cada metade tem uma descrição com {的} (de): {我脚前的灯} (wǒ jiǎo qián de dēng) «a lâmpada diante dos meus pés», {我路上的光} (wǒ lùshàng de guāng) «a luz no meu caminho».
+>
+<en
+Psalm 119 is the longest in the Bible: 176 verses in 22 blocks of eight. In Hebrew the eight verses of a block begin with the same letter, and the blocks follow the alphabet. Chinese has no alphabet, and this play is lost in translation. What shows well in Chinese is something else: many names for the word of God.
+
+## Verse 11
+
+{我将你的话藏在心里} (wǒ jiāng nǐ de huà cáng zài xīnlǐ): {将} (jiāng) puts the object before the verb, like {把} (bǎ). The place comes after the verb, with {在} (zài)… {里} (lǐ). {免得我得罪你} (miǎnde wǒ dézuì nǐ) gives the purpose: "so that I may not sin against you".
+
+## Verse 18
+
+{求你开我的眼睛} (qiú nǐ kāi wǒ de yǎnjing) is a request: {求} (qiú) "I beg" + {你} (nǐ) + what is asked. {使我看出} (shǐ wǒ kànchū) has {我} (wǒ) in the middle: he opens my eyes, and I see.
+
+## Verse 105
+
+{你的话} (nǐ de huà) is the subject of two {是} (shì). Each half has a description with {的} (de): {我脚前的灯} (wǒ jiǎo qián de dēng) "the lamp before my feet", {我路上的光} (wǒ lùshàng de guāng) "the light on my road".
+>
+<es
+El Salmo 119 es el más largo de la Biblia: 176 versículos en 22 bloques de ocho. En hebreo, los ocho versículos de un bloque empiezan con la misma letra, y los bloques siguen el alfabeto. El chino no tiene alfabeto, y ese juego se pierde en la traducción. Lo que se ve bien en chino es otra cosa: muchos nombres para la palabra de Dios.
+
+## Versículo 11
+
+{我将你的话藏在心里} (wǒ jiāng nǐ de huà cáng zài xīnlǐ): {将} (jiāng) pone el objeto antes del verbo, como {把} (bǎ). El lugar va después del verbo, con {在} (zài)… {里} (lǐ). {免得我得罪你} (miǎnde wǒ dézuì nǐ) da el propósito: «para no pecar contra ti».
+
+## Versículo 18
+
+{求你开我的眼睛} (qiú nǐ kāi wǒ de yǎnjing) es un pedido: {求} (qiú) «ruego» + {你} (nǐ) + lo que se pide. {使我看出} (shǐ wǒ kànchū) tiene {我} (wǒ) en medio: él me abre los ojos, y yo veo.
+
+## Versículo 105
+
+{你的话} (nǐ de huà) es el sujeto de dos {是} (shì). Cada mitad tiene una descripción con {的} (de): {我脚前的灯} (wǒ jiǎo qián de dēng) «la lámpara delante de mis pies», {我路上的光} (wǒ lùshàng de guāng) «la luz en mi camino».
+>
+v 律法: lei (lǜfǎ) | law (lǜfǎ) | ley (lǜfǎ)
+v 法度: testemunho, estatuto (fǎdù) | testimony, statute (fǎdù) | testimonio, estatuto (fǎdù)
+v 训词: preceito (xùncí) | precept (xùncí) | precepto (xùncí)
+v 律例: decreto (lǜlì) | decree (lǜlì) | decreto (lǜlì)
+v 命令: mandamento (mìnglìng) | command (mìnglìng) | mandamiento (mìnglìng)
+v 典章: ordenança, juízo (diǎnzhāng) | ordinance, judgement (diǎnzhāng) | ordenanza, juicio (diǎnzhāng)
+v 话: palavra (huà) | word (huà) | palabra (huà)
+v 灯: lâmpada (dēng) | lamp (dēng) | lámpara (dēng)
+v 脚: pé (jiǎo) | foot (jiǎo) | pie (jiǎo)
+v 藏: esconder, guardar (cáng) | to hide, to store (cáng) | esconder, guardar (cáng)
+v 眼睛: olho (yǎnjing) | eye (yǎnjing) | ojo (yǎnjing)
+v 免得: para que não (miǎnde) | so that… not (miǎnde) | para que no (miǎnde)
+r {求你} (qiú nǐ) + verbo: pedido a Deus. | {求你} (qiú nǐ) + verb: a request to God. | {求你} (qiú nǐ) + verbo: pedido a Dios.
+r {将} (jiāng) + objeto + verbo + {在} (zài) + lugar. | {将} (jiāng) + object + verb + {在} (zài) + place. | {将} (jiāng) + objeto + verbo + {在} (zài) + lugar.
+r {免得} (miǎnde) apresenta o que se quer evitar. | {免得} (miǎnde) introduces what one wants to avoid. | {免得} (miǎnde) presenta lo que se quiere evitar.
+n Pistas no desenho | Clues in the drawing | Pistas en el dibujo :: {话} (huà) e {训词} (xùncí) trazem {讠}, a forma estreita de «fala». {律法} (lǜfǎ) e {法度} (fǎdù) têm {法} (fǎ) «lei, método» em comum. | {话} (huà) and {训词} (xùncí) have {讠}, the narrow form of "speech". {律法} (lǜfǎ) and {法度} (fǎdù) share {法} (fǎ) "law, method". | {话} (huà) y {训词} (xùncí) llevan {讠}, la forma estrecha de «habla». {律法} (lǜfǎ) y {法度} (fǎdù) tienen en común {法} (fǎ) «ley, método».
+x 你的话是我脚前的灯，是我路上的光。 [PSA.119.105] :: Nǐ de huà shì wǒ jiǎo qián de dēng, shì wǒ lùshàng de guāng. :: A tua palavra é lâmpada diante dos meus pés e luz no meu caminho. | Your word is the lamp before my feet and the light on my road. | Tu palabra es la lámpara delante de mis pies y la luz en mi camino.
+x 我将你的话藏在心里，免得我得罪你。 [PSA.119.11] :: Wǒ jiāng nǐ de huà cáng zài xīnlǐ, miǎnde wǒ dézuì nǐ. :: Guardo a tua palavra no coração, para não pecar contra ti. | I store your word in my heart, so that I may not sin against you. | Guardo tu palabra en el corazón, para no pecar contra ti.
+x 求你开我的眼睛，使我看出你律法中的奇妙。 [PSA.119.18] :: Qiú nǐ kāi wǒ de yǎnjing, shǐ wǒ kànchū nǐ lǜfǎ zhōng de qímiào. :: Abre os meus olhos, para que eu veja as maravilhas da tua lei. | Open my eyes, so that I may see the wonders in your law. | Abre mis ojos, para que yo vea las maravillas de tu ley.
+t Nomes para a palavra de Deus | Names for the word of God | Nombres para la palabra de Dios
+h Palavra | Word | Palabra || Sentido | Meaning | Sentido || Versículo | Verse | Versículo
+- 律法 (lǜfǎ) || lei | law | ley || 119.1
+- 法度 (fǎdù) || testemunho | testimony | testimonio || 119.2
+- 训词 (xùncí) || preceito | precept | precepto || 119.4
+- 律例 (lǜlì) || decreto | decree | decreto || 119.5
+- 命令 (mìnglìng) || mandamento | command | mandamiento || 119.6
+- 话 (huà) || palavra | word | palabra || 119.9
+- 典章 (diǎnzhāng) || ordenança | ordinance | ordenanza || 119.13
+? Em {我将你的话藏在心里} (wǒ jiāng nǐ de huà cáng zài xīnlǐ), o que é guardado? | In {我将你的话藏在心里} (wǒ jiāng nǐ de huà cáng zài xīnlǐ), what is stored? | En {我将你的话藏在心里} (wǒ jiāng nǐ de huà cáng zài xīnlǐ), ¿qué se guarda? :: 你的话 (nǐ de huà) ;; 我 (wǒ) ;; 心里 (xīnlǐ) :: {将} (jiāng) traz o objeto, {你的话} (nǐ de huà), para antes do verbo {藏} (cáng). | {将} (jiāng) brings the object, {你的话} (nǐ de huà), before the verb {藏} (cáng). | {将} (jiāng) trae el objeto, {你的话} (nǐ de huà), antes del verbo {藏} (cáng).
+_ Complete o Salmo 119.105 com «luz»: «你的话是我脚前的灯，是我路上的___。» | Complete Psalm 119:105 with "light": "你的话是我脚前的灯，是我路上的___。" | Completa el Salmo 119:105 con «luz»: «你的话是我脚前的灯，是我路上的___。» :: 光 :: É a palavra de «a luz do mundo». | It is the word in "the light of the world". | Es la palabra de «la luz del mundo». :: {灯} (dēng) é a lâmpada; {光} (guāng) é a luz que ela dá. | {灯} (dēng) is the lamp; {光} (guāng) is the light it gives. | {灯} (dēng) es la lámpara; {光} (guāng) es la luz que da.
+? O que o Salmo 119 tem em hebraico e o chinês não mostra? | What does Psalm 119 have in Hebrew that Chinese does not show? | ¿Qué tiene el Salmo 119 en hebreo que el chino no muestra? :: blocos que seguem as letras do alfabeto | blocks that follow the letters of the alphabet | bloques que siguen las letras del alfabeto ;; versículos numerados | numbered verses | versículos numerados ;; vários nomes para a lei | several names for the law | varios nombres para la ley :: O chinês se escreve com caracteres, sem alfabeto. Os vários nomes para a lei se mantêm na tradução. | Chinese is written with characters, without an alphabet. The several names for the law are kept in translation. | El chino se escribe con caracteres, sin alfabeto. Los varios nombres para la ley se mantienen en la traducción.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 律法 (lǜfǎ) = lei | law | ley ;; 命令 (mìnglìng) = mandamento | command | mandamiento ;; 灯 (dēng) = lâmpada | lamp | lámpara ;; 眼睛 (yǎnjing) = olho | eye | ojo :: {灯} (dēng) tem {火} (huǒ) «fogo» à esquerda, uma pista do sentido. | {灯} (dēng) has {火} (huǒ) "fire" on the left, a clue to the meaning. | {灯} (dēng) tiene {火} (huǒ) «fuego» a la izquierda, una pista del sentido.

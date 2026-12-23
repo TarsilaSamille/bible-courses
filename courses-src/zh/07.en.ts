@@ -2,93 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
-  section: T('Syntax'),
-  title: T('{是} and the subject-predicate sentence'),
-  subtitle: T('Not every sentence has a verb, and in Chinese that is normal'),
-  body: C(`## A sentence with no verb
+  title: T('The verb {是} (shì) and sentences with adjectives'),
+  subtitle: T('我是好牧人。'),
+  section: T('The sentence'),
+  bibleRef: ['JHN.10.11', '1JN.4.8', '1CO.13.4'],
+  body: C(`{是} (shì) links two nouns: A {是} (shì) B. It does not change with person or tense: it serves for "am", "are", "is", "was".
 
-After {wǒ} and {nǐ}, Mandarin can say {tā shì shīfu}, "he is a teacher". {shì} is the verb "to be", and it usually translates as "is". But it has a second use, more interesting and very frequent: {shì} **introduces a noun as description**, with no verb anywhere else in the sentence.
+## Noun with noun
 
-{wǒ shì shīfu} is "I am a teacher". {wǒ shì Zhāng} is "I am Zhang". In the second, {Zhāng} is neither a verb nor something predicated of: it is what you say of someone without needing the word "to be".
+{我是好牧人} (wǒ shì hǎo mùrén) "I am the good shepherd". There is no article: {好牧人} (hǎo mùrén) can be "a good shepherd" or "the good shepherd", and the context decides.
 
-## Psalm 23 and the sentence with no verb
+## More force
 
-Psalm 23 says, in the {和合本}, {yēhéhuá shì wǒ de yáng}, "Yahweh is my shepherd". Translated literally, the verb "is" looks thin. But in Mandarin the identifying {shì} is dropped all the time, and the phrase {shì wǒ de yáng} is "shepherd of mine", with no verb at all. All the weight sits in the {de}: {wǒ de} is a short genitive, "my", glued on without a space.
+{就是} (jiù shì) states firmly that they are the same thing: {道就是神} (dào jiù shì Shén) "the Word is God".
 
-Word-for-word translation produces nonsense. Recognising the noun phrase produces "The Lord is my shepherd" without effort.
+## With an adjective, no {是} (shì)
 
-## Three sentences that differ only in the verb
+When you describe with an adjective, the normal thing is not to use {是} (shì). The adjective already does the work of the verb, with {很} (hěn) before it: {山很高} (shān hěn gāo) "the mountain is high". {很} (hěn) means "very", but here, without stress, it hardly does more than complete the sentence. The Bible also has {甚} (shèn) "very", more literary.
 
-{shì} adds a noun as description. Compare: {tā shì shīfu}, he is a teacher; {tā zài nàlǐ}, he is there; and {tā lái le}, he came. The first identifies, the second says where, the third narrates what happened. All three have a verb, but only the first uses {shì}.`),
+## An apparent exception
+
+In 1 Corinthians 13:4 we read {爱是恒久忍耐} (ài shì héngjiǔ rěnnài) "love is long-suffering". There {是} (shì) highlights what love is. In a simple, neutral description, prefer {很} (hěn).`),
   vocab: [
-    V('shì', '是', 'to be; to identify (shì)'),
-    V('de', '的', 'short genitive: of (de)'),
-    V('羊', '羊', 'sheep; shepherd (yáng)'),
-    V('zài', '在', 'to be at (zài)'),
-    V('那里', '那里', 'there, that place (nàlǐ)'),
-    V('lái', '来', 'to come (lái)'),
-    V('耶和华', '耶和华', 'Yahweh (Yēhéhuá)'),
-    V('牧者', '牧者', 'shepherd (mùzhě)'),
+    V('是', '是', 'to be (shì)'),
+    V('就是', '就是', 'is precisely (jiù shì)'),
+    V('好', '好', 'good (hǎo)'),
+    V('牧人', '牧人', 'shepherd (mùrén)'),
+    V('世界', '世界', 'world (shìjiè)'),
+    V('很', '很', 'very (hěn)'),
+    V('甚', '甚', 'very (literary) (shèn)'),
+    V('高', '高', 'high, tall (gāo)'),
+    V('小', '小', 'small (xiǎo)'),
+    V('粮', '粮', 'bread, food (liáng)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('{shì} means "to be" in Portuguese, but in Mandarin it is also a describing verb.'),
-    },
-    { n: '2', text: T('{de} links possession with no verb: {wǒ de shū} = "my book".') },
-    { n: '3', text: T('{shì} identifies, {zài} locates, {lái} narrates — they are not synonyms.') },
+    { n: '1', text: T('Noun + {是} (shì) + noun.') },
+    { n: '2', text: T('Noun + {很} (hěn) + adjective, without {是} (shì).') },
+    { n: '3', text: T('{是} (shì) does not change with person or tense.') },
   ],
   notes: [
-    {
-      label: T('Why Psalm 23 misleads in literal translation'),
-      text: T(
-        '{yēhéhuá shì wǒ de yáng} is a four-word sentence. The Portuguese version adds "is my", three words Chinese does not have. The skill here is recognising the noun phrase, not memorising characters.',
-      ),
-    },
+    { label: T('Adjective without {很} (hěn)'), text: T('Without {很} (hěn) the short sentence sounds like a comparison: {山高} (shān gāo) suggests "the mountain is higher (than something else)".') },
   ],
   examples: [
-    { text: '他是老师', gloss: T('tā shì lǎoshī — he is a teacher') },
-    { text: '我在那里', gloss: T('wǒ zài nàlǐ — I am there') },
-    { text: '耶和华是我的牧者', gloss: T('Yēhéhuá shì wǒ de mùzhě — the Lord is my shepherd') },
+    { text: '我是好牧人；好牧人为羊舍命。', translit: 'Wǒ shì hǎo mùrén; hǎo mùrén wèi yáng shě mìng.', gloss: T('I am the good shepherd; the good shepherd gives his life for the sheep.') },
+    { text: '神就是爱', translit: 'Shén jiù shì ài', gloss: T('God is love.') },
+    { text: '神看着一切所造的都甚好。', translit: 'Shén kànzhe yīqiè suǒ zào de dōu shèn hǎo.', gloss: T('God saw that all he had made was very good.') },
+    { text: '这本书很好。', translit: 'Zhè běn shū hěn hǎo.', gloss: T('This book is good.') },
   ],
   tables: [
-    {
-      caption: T('Three verbs that are not interchangeable'),
-      head: [T('Verb'), T('Question it answers'), T('Example')],
-      rows: [
-        [T('{shì}'), T('What is he?'), T('{tā shì shīfu} he is a teacher')],
-        [T('{zài}'), T('Where is he?'), T('{tā zài nàlǐ} he is there')],
-        [T('{lái}'), T('What did he do?'), T('{tā lái le} he came')],
-      ],
-    },
+    { caption: T('Two ways to say "is"'), head: [T('What follows'), T('Word'), T('Example')], rows: [[T('noun'), '是 (shì)', '我是好牧人 (wǒ shì hǎo mùrén)'], [T('noun, with emphasis'), '就是 (jiù shì)', '神就是爱 (Shén jiù shì ài)'], [T('adjective'), '很 (hěn)', '山很高 (shān hěn gāo)']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {我在那里}, what does {在} do?'),
-    options: [
-      T('Identifies what he is'),
-      T('Indicates where he is'),
-      T('Marks past time'),
-      T('Links possession'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('"This book is good", in a neutral description:'), options: [T('这本书是好 (zhè běn shū shì hǎo)'), T('这本书很好 (zhè běn shū hěn hǎo)'), T('是这本书好 (shì zhè běn shū hǎo)')], answer: 1, explanation: T('With an adjective use {很} (hěn), not {是} (shì).') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "Yahweh is my shepherd" (耶和华____我的牧者): ____'),
-      answer: '是',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the verb to the question'),
-      pairs: [
-        { a: T('{shì}'), b: T('What is he?') },
-        { a: T('{zài}'), b: T('Where is he?') },
-        { a: T('{lái}'), b: T('What did he do?') },
-        { a: T('{的}'), b: T('Whose is it?') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Fill in with "to be": "神就___爱" ("God is love").'), answer: '是', hint: T('The verb that links two nouns.'), explanation: T('{神} (Shén) and {爱} (ài) are linked by {是} (shì); {就} (jiù) adds firmness.') },
+    { kind: 'choose', prompt: T('What form does {是} (shì) take in "we were"?'), options: [T('是 (shì) + 们 (men)'), T('是 (shì), unchanged'), T('很 (hěn)')], answer: 1, explanation: T('The Chinese verb does not change with person or tense.') },
+    { kind: 'match', prompt: T('Match the beginning with the end of the sentence.'), pairs: [{ a: '神就是 (Shén jiù shì)', b: '爱 (ài)' }, { a: '山很 (shān hěn)', b: '高 (gāo)' }, { a: '五个 (wǔ gè)', b: '饼 (bǐng)' }], answer: [0, 1, 2], explanation: T('After {是} (shì) comes a noun; after {很} (hěn), an adjective; after {个} (gè), the thing counted.') },
   ],
 };

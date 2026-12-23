@@ -2,184 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 18,
-  section: T('Verb'),
-  title: T('The passive: {被} and {把}'),
-  subtitle: T('The passive Chinese almost avoids, and the construction it uses instead'),
-  body: C(`
-## {被} marks the passive, and the agent comes after
+  title: T('{被} (bèi) and {把} (bǎ)'),
+  subtitle: T('被请 · 把羊赐给我'),
+  section: T('The verb'),
+  bibleRef: ['JHN.2.2', 'MAT.4.1', 'JHN.10.29'],
+  body: C(`Two words shift the focus of the sentence without changing the verb.
 
-English forms the passive with *be*: "he was beaten". Chinese has no such form. It uses the particle **{bèi}** ({被}) welded to the verb: {tā bèi dǎ le}, "he was beaten". The position is fixed, **subject + {bèi} + verb**, and {bèi} is not a governing preposition: it is a label.
+## {被} (bèi): the one who undergoes the action
 
-The point almost everyone misses is at the end of the sentence. English puts the agent before the participle, "he was beaten by John". Chinese puts it after the whole verb phrase, or not at all: {tā bèi dǎ le}, full stop, "he was beaten", and nobody knows by whom. When the agent does appear, it appears last: {shū bèi tā dǎ le}, "the book was beaten by him".
+{被} (bèi) makes the passive. The one who undergoes the action comes first; then {被} (bèi), the doer, and the verb: {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě) "Jesus was led by the Spirit into the desert". The doer may be missing: {他被请} (tā bèi qǐng) "he was invited".
 
-So the same information fits in both languages, in opposite positions. English front-loads the agent; Chinese postpones it. Anyone translating from English into Chinese who keeps the agent at the front produces a sentence that sounds like a translation.
+Often the event is bad for the one who undergoes it: {他被批评了} (tā bèi pīpíng le) "he was criticised". In the Bible it is also used for good events.
 
-## {把}: the pair with {被}
+## {把} (bǎ): what is done with the thing
 
-And that is why {bèi} is rare in speech: Chinese almost always says the same thing another way. Where English would reach for the passive, Chinese uses **{bǎ}** ({把}), which pulls the object forward and makes the thing being acted upon the point of the sentence.
+{把} (bǎ) puts the object before the verb and shows what happens to it: {我父把羊赐给我} (wǒ fù bǎ yáng cì gěi wǒ) "my Father has given me the sheep".
 
-{wǒ bǎ shū kàn le}, "I read the book". Subject + {bǎ} + object + verb. The object is what is being dealt with, and Chinese prefers to show the thing rather than the suffering of the subject.
+The verb does not stand alone: after it comes the result, the destination or {了} (le). {他把饼吃了} (tā bǎ bǐng chī le) "he ate up the bread". The object is something already known.
 
-Compare the equivalent passive: {shū bèi wǒ kàn le}, "the book was read by me". The two sentences say the same thing. The second marks that the book underwent the action; the first marks that the book is the object in **focus**. Chinese prefers the first almost always, which is why {bèi} shows up so much in written and expository text, in theological commentary, and so little in everyday speech.
+## {将} (jiāng)
 
-They are two members of a pair, and the choice between them is a choice of focus, not of meaning:
-
-- {bǎ} highlights the object: {wǒ bǎ shū kàn le}, "I read the book".
-- {bèi} highlights the subject undergoing the action: {shū bèi wǒ kàn le}, "the book was read by me".
-
-Use {bǎ} when the object is known and already in focus, which in practice is almost always. Use {bèi} when the subject undergoes the action, or when the agent is the important information and needs naming. Both constructions can coexist in one sentence with different subjects: {wǒ bǎ shū kàn le, tā bèi wǒ qù le háng}, "I read the book; he went to the bank for me". One clause with {bǎ}, one with {bèi}: the sentence is not lopsided, because each half highlights what it needs to.
-
-## {被} that makes: the causative use
-
-The most delicate point is that {bèi} also means "to make something happen", and the two readings look almost identical on the surface.
-
-{bèi} + noun = "to be something done by someone": {bèi tā kànjiàn}, "to be seen by him". {wǒ bèi tā pīpíng le}, "I was praised by him". Same word, same position, and nothing in the written form tells you whether the sentence is passive or causative. What decides it is the **nature of the verb**: in {bèi tā kànjiàn}, {tā} is the agent and {kànjiàn}, "see", is the action, and the subject of the sentence is the target. With a noun instead of a verb, the {bèi} construction is almost always causative: {bèi nà lóu} is literally "to be the result of knocking someone down", that is, "to be knocked down by someone"; {bèi shā rén}, "to be killed a murderer", means "to be murdered by someone", and the agent may be left out.
-
-And that is the use the {和合本} prefers when it translates the biblical passive. In Isaiah 53:3, {tā bèi wǒmen de zuì suǒ kǔ}, "he was afflicted by our sins". The {bèi} is passive; the agent, {wǒmen de zuì}, sits in the middle, inside a noun phrase, not at the end where English would put it. The {suǒ} turns the verb {kǔ}, "suffer", into an agent noun, and it is that construction, {bèi} plus nominalised agent plus {suǒ} plus verb, that biblical Chinese uses to mean "was afflicted by". Compare Matthew 27:46, {bèi dīng le}, "he was nailed": the same {bèi}, with no agent at all, because the cross is the implicit agent and naming it would be a scandal.
-
-## Negation with {被} and {把}
-
-Negation comes before the verb, and the position is fixed: {wǒ bù chī}, the particle glued to the verb. With {bèi} and {bǎ} the situation is different, because these two words displace the verb. In {tā bèi dǎ le}, {dǎ} is no longer glued to the subject: a particle stands between them. In {wǒ bǎ shū kàn le}, {kàn} has been pushed past the object. And the negation adjusts: it is still {méi} ({没}), not {bù}, and it enters before the {bèi} or the {bǎ}, {tā méi bèi dǎ}, "he was not beaten", {wǒ méi bǎ shū kàn wán}, "I did not read the whole book". Someone who writes {bù} out of habit where Chinese wants {méi} produces a sentence that sounds odd without anyone being able to say why.`),
+In the Bible {将} (jiāng) often does the work of {把} (bǎ). In John 3:16 God {将他的独生子赐给他们} (jiāng tā de dúshēngzǐ cì gěi tāmen) "gave them his only Son".`),
   vocab: [
-    V('被', '被', 'passive particle; with a noun, "to be done by" (bèi)'),
-    V('把', '把', 'particle that highlights the object and comes before the verb (bǎ)'),
-    V('打', '打', 'to beat; to do (dǎ)'),
-    V('书', '书', 'book (shū)'),
-    V('看', '看', 'to see; to read (kàn)'),
-    V('罪', '罪', 'sin (zuì)'),
-    V('所', '所', 'nominalizer "that which"; agent form of a verb (suǒ)'),
-    V('苦', '苦', 'to suffer; to be afflicted (kǔ)'),
+    V('被', '被', 'by (passive) (bèi)'),
+    V('把', '把', 'puts the object before the verb (bǎ)'),
+    V('将', '将', 'like {把} (bǎ), literary (jiāng)'),
+    V('赐', '赐', 'to grant (cì)'),
+    V('引', '引', 'to lead (yǐn)'),
+    V('圣灵', '圣灵', 'Holy Spirit (Shènglíng)'),
+    V('旷野', '旷野', 'desert, wilderness (kuàngyě)'),
+    V('批评', '批评', 'to criticise (pīpíng)'),
+    V('磐石', '磐石', 'rock (pánshí)'),
+    V('建造', '建造', 'to build (jiànzào)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The passive is subject + {bèi} + verb: {tā bèi dǎ le}. {bèi} is a label, not a preposition.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('The agent comes AFTER the verb phrase, or not at all: {shū bèi tā dǎ le}.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'The {bǎ} construction is subject + {bǎ} + object + verb, and replaces the passive in speech: {wǒ bǎ shū kàn le}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{bǎ} highlights the object; {bèi} highlights the subject undergoing the action. The choice is about focus, not meaning.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{bèi} + noun is causative, "to be done by": {bèi tā kànjiàn} is "to be seen by him".',
-      ),
-    },
+    { n: '1', text: T('Undergoer + {被} (bèi) + doer + verb.') },
+    { n: '2', text: T('Doer + {把} (bǎ) + thing + verb + result.') },
+    { n: '3', text: T('The negative comes before {被} (bèi) and {把} (bǎ).') },
   ],
   notes: [
-    {
-      label: T('The agent never comes first'),
-      text: T(
-        'English writes "he was beaten by John" and puts the agent up front. Chinese writes {shū bèi tā dǎ le} and puts the agent last. What is new information in English is anticipated; in Chinese it is postponed.',
-      ),
-    },
-    {
-      label: T('With {bèi} the negation is {méi}'),
-      text: T(
-        '{tā méi bèi dǎ} — "he was not beaten". {méi} enters before the {bèi}, not glued to the verb as in lesson 9, and {bù} sounds wrong there: {bèi} and {bǎ} displace the verb, and Chinese settles on the past negation.',
-      ),
-    },
+    { label: T('{将} (jiāng) has another use'), text: T('Before a verb, {将} (jiāng) can also point to the future: {将来} (jiānglái) is "the future". If a noun and then a verb follow, it equals {把} (bǎ).') },
   ],
   examples: [
-    { text: '他被打了', gloss: T('tā bèi dǎ le — he was beaten') },
-    { text: '書被他看了', gloss: T('shū bèi tā kàn le — the book was read by him') },
-    { text: '我把書看了', gloss: T('wǒ bǎ shū kàn le — I read the book') },
-    {
-      text: '他被我們的罪所苦',
-      gloss: T('tā bèi wǒmen de zuì suǒ kǔ — he was afflicted by our sins (Isaiah 53:3)'),
-    },
+    { text: '耶稣被圣灵引到旷野', translit: 'Yēsū bèi Shènglíng yǐn dào kuàngyě', gloss: T('Jesus was led by the Holy Spirit into the desert.') },
+    { text: '耶稣和他的门徒也被请去赴席。', translit: 'Yēsū hé tā de méntú yě bèi qǐng qù fùxí.', gloss: T('Jesus and his disciples were also invited to the feast.') },
+    { text: '我要把我的教会建造在这磐石上', translit: 'Wǒ yào bǎ wǒ de jiàohuì jiànzào zài zhè pánshí shàng', gloss: T('I will build my church on this rock.') },
+    { text: '将他的独生子赐给他们', translit: 'jiāng tā de dúshēngzǐ cì gěi tāmen', gloss: T('he gave them his only Son') },
   ],
   tables: [
-    {
-      caption: T('The same action in three constructions'),
-      head: [T('Sentence'), T('Construction'), T('What is highlighted'), T('English')],
-      rows: [
-        [
-          T('{wǒ kàn le shū}'),
-          T('subject — verb — object, the neutral form'),
-          T('the action'),
-          T('I read the book'),
-        ],
-        [
-          T('{wǒ bǎ shū kàn le}'),
-          T('{bǎ}: the object moves up before the verb'),
-          T('the object'),
-          T('I read the book, book in focus'),
-        ],
-        [
-          T('{shū bèi wǒ kàn le}'),
-          T('{bèi}: passive with explicit agent'),
-          T('the subject undergoing'),
-          T('the book was read by me'),
-        ],
-      ],
-    },
-    {
-      caption: T('{bèi} and {bǎ} side by side'),
-      head: [T('Particle'), T('Position'), T('Highlight'), T('When used')],
-      rows: [
-        [
-          T('{bèi}'),
-          T('subject + {bèi} + verb'),
-          T('the subject undergoes the action'),
-          T('when the agent must be named, or comes after'),
-        ],
-        [
-          T('{bǎ}'),
-          T('subject + {bǎ} + object + verb'),
-          T('the object is dealt with'),
-          T('when the object is already in focus — almost always'),
-        ],
-      ],
-    },
+    { caption: T('The same action, three focuses'), head: [T('Pattern'), T('Sentence'), T('Meaning')], rows: [[T('plain'), '他吃了饼 (tā chī le bǐng)', T('he ate bread')], [T('with 把 (bǎ)'), '他把饼吃了 (tā bǎ bǐng chī le)', T('he ate up the bread')], [T('with 被 (bèi)'), '饼被他吃了 (bǐng bèi tā chī le)', T('the bread was eaten by him')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {書被我看了}, what does {bèi} mark?'),
-    options: [
-      T('The object, pulled forward'),
-      T('The subject undergoing the action'),
-      T('The negation of the action'),
-      T('The tense of the action'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('In {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě), who leads?'), options: [T('圣灵 (Shènglíng)'), T('耶稣 (Yēsū)'), T('旷野 (kuàngyě)')], answer: 0, explanation: T('The doer comes right after {被} (bèi). Jesus, before {被} (bèi), is the one led.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "he was beaten" with the passive particle: 他____打了'),
-      answer: '被',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the construction to what it highlights'),
-      pairs: [
-        { a: T('{bèi}'), b: T('the subject undergoing the action') },
-        { a: T('{bǎ}'), b: T('the object in focus') },
-        { a: T('agent at the end of the phrase'), b: T('only possible with {bèi}') },
-        { a: T('{méi} before {bèi}'), b: T('the negation of the passive') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('To say "I read the book" in the most natural Chinese, which form?'),
-      options: [T('{書被我看了}'), T('{我把書看了}'), T('{被書我看了}'), T('{我書看了}')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Fill in: "他___饼吃了" ("he ate up the bread"); use the word that puts the object before the verb in ordinary speech.'), answer: '把', hint: T('The other word with this role belongs to biblical language.'), explanation: T('{把} (bǎ) brings the bread before the verb, and {了} (le) closes the action.') },
+    { kind: 'choose', prompt: T('{他被批评了} (tā bèi pīpíng le) means:'), options: [T('he was criticised'), T('he criticised someone'), T('he was not criticised')], answer: 0, explanation: T('With {被} (bèi) the subject undergoes the action.') },
+    { kind: 'match', prompt: T('Match the sentence with its meaning.'), pairs: [{ a: '他请我 (tā qǐng wǒ)', b: T('he invites me') }, { a: '他被请 (tā bèi qǐng)', b: T('he is invited') }, { a: '他把书给我 (tā bǎ shū gěi wǒ)', b: T('he gives me the book') }, { a: '书被他买了 (shū bèi tā mǎi le)', b: T('the book was bought by him') }], answer: [0, 1, 2, 3], explanation: T('See who stands before the verb and which word goes with it.') },
   ],
 };

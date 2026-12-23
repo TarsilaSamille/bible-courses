@@ -2,95 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
-  section: T('Pronouns'),
   title: T('Pronouns and demonstratives'),
-  subtitle: T(
-    'Mandarin saves words the way Portuguese does, and that is what makes it hard to read',
-  ),
-  body: C(`## Three pronouns, one form
+  subtitle: T('我 · 你 · 他 · 这 · 那'),
+  section: T('Pronouns and questions'),
+  bibleRef: ['JHN.8.12', 'JHN.1.2', 'MAT.5.13'],
+  body: C(`The pronouns are few and do not change form. {我} (wǒ) serves for "I" and for "me"; {他} (tā) serves for "he" and "him".
 
-Chinese has {wǒ} (I), {nǐ} (you) and {tā} (he). There is no gender and no formal register: the respectful "you" is the same {nǐ}, and the distinction sits in the verb.
+## The persons
 
-What makes reading hard is that **the pronoun is usually dropped**. In {tā shì shīfu}, "he is a teacher", the subject can go missing once context has identified it. Portuguese insists; Mandarin dispenses. Reading a verse, the fragment {chū} {qù} on its own does not say who, and biblical reading is full of dropped subjects.
+{我} (wǒ) "I", {你} (nǐ) "you", {他} (tā) "he", {她} (tā) "she", {它} (tā) "it" (thing or animal). The last three sound the same and differ only in writing. {您} (nín) is the respectful "you" of modern speech.
 
-## Demonstratives: where, not which
+## The plural
 
-Demonstratives are {zhè} (this, near) and {nà} (that, far), and they come after the noun: {zhè} {běn} {shū} is "this book", literally "book-this". There is no article and no gender, and {zhè} {shān} and {nà} {shān} are "this mountain" and "that mountain".
+Add {们} (men): {我们} (wǒmen) "we", {你们} (nǐmen) "you" (several), {他们} (tāmen) "they". {们} (men) goes with people, not with things, and is not used together with a number: {两个人} (liǎng gè rén), without {们} (men).
 
-Position matters because {zhè} {zhè} also means "this is": {wǒ} {zhè} {zhè} {shì} {shuō} {de} means "this is what I am saying".
+## This and that
 
-## The dropped subject in the Psalms
+{这} (zhè) is "this" and {那} (nà) is "that". They come before the classifier, and the classifier before the noun: {这个人} (zhège rén) "this person", {那本书} (nà běn shū) "that book". With {些} (xiē) it becomes plural: {这些人} (zhèxiē rén) "these people".
 
-The Psalms are the hardest case. A psalm like 23 is almost entirely noun phrases with no explicit verb, and in Mandarin that produces sentences that look incomplete to a Portuguese eye. Recognising the dropped subject and dropped verb is what separates reading from memorising characters.`),
+In the Bible the classifier may be missing: {这道} (zhè dào) "this Word", {那光} (nà guāng) "that light".
+
+## Here and there
+
+{这里} (zhèlǐ) is "here" and {那里} (nàlǐ) is "there".`),
   vocab: [
-    V('wǒ', '我', 'I (wǒ)'),
-    V('nǐ', '你', 'you (nǐ)'),
-    V('tā', '他', 'he; she (tā)'),
-    V('zhè', '这', 'this, near (zhè)'),
-    V('nà', '那', 'that, far (nà)'),
-    V('shì', '是', 'to be (shì)'),
-    V('出去', '出去', 'to go out (chūqù)'),
-    V('shān', '山', 'mountain (shān)'),
-    V('主', '主', 'Lord (zhǔ)'),
+    V('我', '我', 'I, me (wǒ)'),
+    V('你', '你', 'you (nǐ)'),
+    V('他', '他', 'he, him (tā)'),
+    V('她', '她', 'she, her (tā)'),
+    V('我们', '我们', 'we, us (wǒmen)'),
+    V('你们', '你们', 'you (several) (nǐmen)'),
+    V('他们', '他们', 'they, them (tāmen)'),
+    V('自己', '自己', 'oneself (zìjǐ)'),
+    V('这', '这', 'this (zhè)'),
+    V('那', '那', 'that (nà)'),
+    V('这里', '这里', 'here (zhèlǐ)'),
+    V('光', '光', 'light (guāng)'),
   ],
   rules: [
-    { n: '1', text: T('The subject pronoun is dropped when context supplies it.') },
-    { n: '2', text: T('There is no gender and no formal person: {tā} covers he and she.') },
-    { n: '3', text: T('Demonstratives come AFTER the noun: {zhè běn shū} = "this book".') },
-    { n: '4', text: T('{zhè zhè} also means "this is": {wǒ zhè zhè shì shuō de}.') },
+    { n: '1', text: T('A pronoun has the same form as subject and as object.') },
+    { n: '2', text: T('{这} (zhè) or {那} (nà) + classifier + noun.') },
+    { n: '3', text: T('{们} (men) marks the plural of pronouns and of people, with no number beside it.') },
   ],
   notes: [
-    {
-      label: T('Dropping is not optional'),
-      text: T(
-        'When the subject is dropped and nothing before identified it, the sentence is genuinely ambiguous. In the Psalms that happens every verse, which is why studying Psalms in Chinese starts with grammar, not with the text.',
-      ),
-    },
+    { label: T('God and animals'), text: T('The Union Version in simplified characters also uses {他} (tā) for God. For animals this edition writes {牠} (tā), read the same way.') },
   ],
   examples: [
-    { text: '他是老师', gloss: T('tā shì lǎoshī — he is a teacher') },
-    { text: '这本书', gloss: T('zhè běn shū — this book') },
-    { text: '那山', gloss: T('nà shān — that mountain') },
-    { text: '我这就是', gloss: T('wǒ zhè jiù shì — this is what I mean') },
+    { text: '这道太初与神同在。', translit: 'Zhè Dào tàichū yǔ Shén tóng zài.', gloss: T('This Word was with God in the beginning.') },
+    { text: '我是世界的光。', translit: 'Wǒ shì shìjiè de guāng.', gloss: T('I am the light of the world.') },
+    { text: '你们是世上的盐。', translit: 'Nǐmen shì shìshàng de yán.', gloss: T('You are the salt of the earth.') },
+    { text: '我爱这本书。', translit: 'Wǒ ài zhè běn shū.', gloss: T('I love this book.') },
   ],
   tables: [
-    {
-      caption: T('Where the pronoun shows and where it vanishes'),
-      head: [T('Sentence'), T('With pronoun'), T('Without pronoun')],
-      rows: [
-        [T('statement'), T('{wǒ shì shīfu} I am a teacher'), T('{wǒ} is required')],
-        [T('question'), T('{nǐ shì lǎoshī ma} are you a teacher?'), T('{nǐ} is required')],
-        [T('reply'), T('{shì de} yes'), T('just {shì}: the subject comes from context')],
-      ],
-    },
+    { caption: T('Personal pronouns'), head: [T('Person'), 'Singular', 'Plural'], rows: [[T('1st'), '我 (wǒ)', '我们 (wǒmen)'], [T('2nd'), '你 (nǐ)', '你们 (nǐmen)'], [T('3rd, masculine or mixed'), '他 (tā)', '他们 (tāmen)'], [T('3rd, feminine'), '她 (tā)', '她们 (tāmen)']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {这本书}, what does {这} do?'),
-    options: [
-      T('It comes before the noun, like an article'),
-      T('It comes after the noun, pointing at it'),
-      T('It is a verb'),
-      T('It is a numeral'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('"This book" is:'), options: [T('这本书 (zhè běn shū)'), T('书这本 (shū zhè běn)'), T('这书本 (zhè shū běn)')], answer: 0, explanation: T('The demonstrative comes first, then the classifier, then the noun.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "he" with the pronoun: ____ 是 老师 (he is a teacher)'),
-      answer: '他',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the pronoun to the person'),
-      pairs: [
-        { a: T('{我}'), b: T('I') },
-        { a: T('{你}'), b: T('you') },
-        { a: T('{他}'), b: T('he; she') },
-        { a: T('{这}'), b: T('this (near)') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Complete Matthew 5:14 with "you" (several people): "___是世上的光。"'), answer: ['你们', '你們'], hint: T('Two characters; the second marks the plural.'), explanation: T('Jesus is speaking to several people, so the pronoun takes {们} (men).') },
+    { kind: 'choose', prompt: T('How are {他} (tā) and {她} (tā) told apart?'), options: [T('only in writing'), T('by the tone'), T('by position in the sentence')], answer: 0, explanation: T('Both are read the same way. {她} (tā) has {女} (nǚ) "woman" on the left.') },
+    { kind: 'match', prompt: T('Match the pronoun with its meaning.'), pairs: [{ a: '我们 (wǒmen)', b: T('we') }, { a: '他们 (tāmen)', b: T('they') }, { a: '这里 (zhèlǐ)', b: T('here') }, { a: '自己 (zìjǐ)', b: T('oneself') }], answer: [0, 1, 2, 3], explanation: T('{们} (men) appears in the two plurals, and {这} (zhè) "this" appears in "here".') },
   ],
 };

@@ -2,159 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 25,
-  title: T('Condicionales'),
-  subtitle: T('εἰ, ἐάν, ἄν: tres grados de "si"'),
-  section: T('Sintaxis'),
-  body: C(`## Tres mundos posibles
+  title: T('Las frases con «si»'),
+  subtitle: T('εἰ, ἐάν, ἄν'),
+  section: T('La frase'),
+  bibleRef: ['MAT.4.3', 'JHN.8.31', 'JHN.11.21', 'JHN.5.46'],
+  body: C(`El griego tiene dos palabras para «si» y tres modelos principales.
 
-El griego distingue tres grados de condición, cada uno con su propia partícula y modo.La condición real ({εἰ} + indicativo) trata el caso como un hecho o una hipótesis abierta: {εἰ πιστεύεις} "si crees (y es un hecho...)".El eventual ({ἐάν} + subjuntivo) proyecta un futuro incierto: {ἐὰν ἀγαπᾶτέ με} "si me amas (siempre que lo hagas)" (Juan 14:15).Lo irreal ({εἰ} + pasado + {ἄν}) lamenta lo contrario del hecho: {εἰ ἤδειτε} "si supieras (pero no lo sabes)".
+## {εἰ} con indicativo
 
-El portugués ayuda: el eventual griego coincide con nuestro subjuntivo futuro ("se confesarmos", 1 Juan 1:9, {ἐὰν ὁμολογῶμεν}): el griego mantiene viva la forma que el portugués conserva.Y lo irreal usa imperfecto/aoristo como nuestro "si supieras...".
+{εἰ υἱὸς εἶ τοῦ θεοῦ} «si eres Hijo de Dios». Quien habla toma la condición como punto de partida del argumento. Eso no quiere decir que sea verdadera, ni que se deba traducir por «ya que».
 
-## Real, eventual, irreal
+## {ἐάν} con subjuntivo
 
-Real: {εἰ} + cualquier tiempo de indicativo, en prótasis y apódosis según lo requiera el sentido.{εἰ θεὸς ὑπὲρ ἡμῶν} "si Dios es por nosotros..." (Rom 8:31) — el apóstol asume el hecho y saca la consecuencia ({τίς καθ᾽ ἡμῶν;} "¿quién contra nosotros?").Juan 11:40 mezcla mundos a propósito: {οὐκ εἶπόν σοι ὅτι ἐὰν πιστεύσῃς;} "¿No os dije que si creéis…?".
+{ἐάν} «si» apunta a algo abierto, que puede pasar: {ἐὰν ὑμεῖς μείνητε} «si vosotros permanecéis». El otro verbo puede estar en presente, en futuro o en imperativo.
 
-Eventual: {ἐάν} (= {εἰ} + {ἄν}) + subjuntivo;Apodosis en futuro o imperativo.Condición del discipulado: {ἐὰν περιπατῶμεν ἐν τῷ φωτί} "si andamos en la luz..." (1 Juan 1:7), {ἐὰν ἀγαπᾶτέ με, τὰςἐντολάς μου τηρήσετε} "si me amáis, guardaréis mis mandamientos" (Juan 14:15).
+## {εἰ} con pasado, y {ἄν}
 
-Irreal: {εἰ} + imperfecto/aoristo + {ἄν} en ambos lados.Presente irreal ({εἰ ἦτε} "si fueras...", Juan 8:39) y pasado irreal ({εἰ ᾔδειτε} "si hubieras conocido...").{ἄν} marca lo incumplible; sin ello, la oración regresa al mundo real.
+Es la condición contraria al hecho. {εἰ} va con un pasado de indicativo, y la otra parte tiene por lo general {ἄν}, que no se traduce por sí solo: {εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν} «si hubieras estado aquí, no habría muerto». El imperfecto habla muchas veces del presente, y el aoristo, del pasado.
 
-## La cuarta clase y los deseos.
+## A no ser
 
-Sigue siendo la condición potencial remota ({εἰ} + optativo... {ἄν} + optativo: "si por casualidad..."), extremadamente rara en el Nuevo Testamento: basta con reconocer el optativo (cap. 8).Y mandamientos condicionales disfrazados: {ὃς ἐὰν θέλῃ} "el que quiera" (Marcos 8:34, relativo + {ἐάν} = eventual genérico), {ὅστις} + subjuntivo en bienaventuranzas invertidas.`),
+{εἰ μή} es «a no ser, excepto», y {ἐὰν μή}, «si no, a menos que».`),
   vocab: [
-    V('ἐάν', 'ἐάν', 'si (eventual)'),
-    V('εἰ', 'εἰ', 'si (real)'),
-    V('ἄν', 'ἄν', 'partícula potencial'),
-    V('ὁμολογῶμεν', 'ὁμολογέω', 'confesamos'),
-    V('περιπατῶμεν', 'περιπατέω', 'andamos'),
-    V('ἀγαπᾶτε', 'ἀγαπάω', 'amas'),
-    V('θέλῃς', 'θέλω', 'quieres'),
-    V('εἴπῃς', 'λέγω', 'dices'),
-    V('νίψω', 'νίπτω', 'lavo'),
-    V('ᾔδειτε', 'οἶδα', 'hubierais conocido'),
-    V('ὑπέρ', 'ὑπέρ', 'por, en favor de'),
-    V('φῶς', 'φῶς', 'luz'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"ἐὰν ὁμολογῶμεν" (1 Juan 1:9) es una… condición'),
-    options: [
-      T('Eventual (ἐάν + subjuntivo)'),
-      T('Real (εἰ + indicativo)'),
-      T('Irreal pasado'),
-      T('Potencial remoto'),
-    ],
-    answer: 0,
-    hint: T('ἐάν + subjuntivo = eventual — regla §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T(
-        'Completa la partícula de condición real: ___ θεὸς ὑπὲρ ἡμῶν ("si Dios es por nosotros", Rom 8:31).',
-      ),
-      answer: 'εἰ',
-      hint: T('Real = εἰ + indicativo.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"εἰ ἤδειτε" (sin ἄν) sería…'),
-      options: [
-        T('Hecho pasado, no lamento ("si sabías [como hecho]")'),
-        T('Irreal igualmente'),
-        T('Futuro eventual'),
-        T('Mandato directo'),
-      ],
-      answer: 0,
-      hint: T('No ἄν, no irreal — regla §4.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada oración con su clase.'),
-      pairs: [
-        { a: 'εἰ πιστεύεις', b: 'real' },
-        { a: 'ἐὰν πιστεύσῃς', b: 'eventual' },
-        { a: 'εἰ ᾔδεις ἄν', b: 'irreal' },
-        { a: 'ὃς ἐὰν θέλῃ', b: 'eventual genérica' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('εἰ', 'εἰ', 'si'),
+    V('ἄν', 'ἄν', 'partícula de condición'),
+    V('ἀληθῶς', 'ἀληθῶς', 'verdaderamente'),
+    V('ἀδελφός', 'ἀδελφός', 'hermano'),
+    V('λίθος', 'λίθος', 'piedra'),
+    V('Μωϋσῆς', 'Μωϋσῆς', 'Moisés'),
+    V('ἐμός', 'ἐμός', 'mío'),
+    V('μείνητε', 'μένω', 'permanezcáis'),
+    V('ἀπέθανεν', 'ἀποθνῄσκω', 'murió'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Real = εἰ + indicativo (hecho o hipótesis abierta).Eventual = ἐάν + subjuntivo (futuro incierto).Irreal = εἰ + pasado + ἄν.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{ἐάν} = fusionado εἰ + ἄν.Frente a ἐάν, espere subjuntivo;frente a εἰ + indicativo, hecho.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'El eventual coincide con el futuro subjuntivo portugués ("se andarmos").El portugués conserva lo que usa el griego.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('No ἄν, no irreal: εἰ + pasado sin ἄν describe hechos pasados, no arrepentimiento.'),
-    },
+    { n: '1', text: T('{εἰ} + indicativo: condición tomada como base del argumento.') },
+    { n: '2', text: T('{ἐάν} + subjuntivo: condición abierta.') },
+    { n: '3', text: T('{εἰ} + pasado, con {ἄν} en la otra parte: contrario al hecho.') },
   ],
   notes: [
-    {
-      label: T('ἐὰν vs ἄν:'),
-      text: T(
-        '{ἐάν} (con ε) abre la condición;lone {ἄν} marca potencialidad e irrealidad dentro de la cláusula.{ἐὰν θέλῃς δύνασαί με} "si quieres, puedes curarme" (Marcos 1:40): condición eventual con potencial apódosis.',
-      ),
-    },
-    {
-      label: T('Juan y el eventual:'),
-      text: T(
-        '1 Juan es la epístola {ἐάν}: 1:7, 1:9, 2:1, 3:21 — pruebas de comunión en condiciones eventuales ("si andamos...", "si confesamos...").Leer 1 Juan después de este capítulo es cosechar lo sembrado.',
-      ),
-    },
+    { label: T('La palabra {ἐάν}'), text: T('{ἐάν} nació de la unión de {εἰ} con {ἄν}. A veces {ἄν} o {ἐάν} aparece junto a «quien»: {ὃς ἄν} con subjuntivo es «quienquiera que».') },
   ],
   examples: [
-    { text: '{ἐὰν ὁμολογῶμεν}', gloss: T('si confesamos (1 Jn 1:9)') },
-    { text: '{ἐὰν περιπατῶμεν}', gloss: T('si andamos en luz (1 Jn 1:7)') },
-    { text: '{ἐὰν ἀγαπᾶτέ με}', gloss: T('si me amáis (Jn 14:15)') },
-    { text: '{εἰ θεὸς ὑπὲρ ἡμῶν}', gloss: T('si Dios es por nosotros (Rom 8:31)') },
-    { text: '{εἰ ἦτε}', gloss: T('si fuerais (irreal; Jn 8:39)') },
-    { text: '{εἰ ᾔδειτε}', gloss: T('si hubierais conocido (irreal pasado)') },
-    { text: '{ὃς ἐὰν θέλῃ}', gloss: T('el que quiera (eventual genérico; Mc 8:34)') },
-    { text: '{ἐὰν εἴπῃς}', gloss: T('si dices (futuro incierto)') },
-    { text: '{εἰ πιστεύεις}', gloss: T('si crees (hipótesis abierta)') },
-    { text: '{ἐὰν μὴ νίψω}', gloss: T('si no te lavo (Jn 13:8; eventual negativo)') },
+    { text: 'εἰ υἱὸς εἶ τοῦ θεοῦ, εἰπὲ ἵνα οἱ λίθοι οὗτοι ἄρτοι γένωνται', translit: 'ei hyios ei tou theou, eipe hina hoi lithoi houtoi artoi genōntai', gloss: T('Si eres Hijo de Dios, di que estas piedras se vuelvan panes.') },
+    { text: 'ἐὰν ὑμεῖς μείνητε ἐν τῷ λόγῳ τῷ ἐμῷ, ἀληθῶς μαθηταί μού ἐστε', translit: 'ean hymeis meinēte en tō logō tō emō, alēthōs mathētai mou este', gloss: T('Si permanecéis en mi palabra, sois verdaderamente mis discípulos.') },
+    { text: 'κύριε, εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν ὁ ἀδελφός μου', translit: 'kyrie, ei ēs hōde, ouk an apethanen ho adelphos mou', gloss: T('Señor, si hubieras estado aquí, mi hermano no habría muerto.') },
+    { text: 'εἰ γὰρ ἐπιστεύετε Μωϋσεῖ, ἐπιστεύετε ἂν ἐμοί', translit: 'ei gar episteuete Mōysei, episteuete an emoi', gloss: T('Pues si creyerais a Moisés, me creeríais a mí.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Las tres condicionales'),
-      head: [T('Clase'), T('Prótasis (si…)'), T('Apódosis (…entonces)')],
-      rows: [
-        ['Real', '{εἰ} + indicativo', 'qualquer modo'],
-        ['Eventual', '{ἐάν} + subjuntivo', 'futuro / imperativo'],
-        ['Irreal', '{εἰ} + passado + {ἄν}', 'passado + {ἄν}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2: Ejemplos por clase'),
-      head: [T('Clase'), T('Ejemplo'), T('Traducción')],
-      rows: [
-        ['Real', '{εἰ θεὸς ὑπὲρ ἡμῶν}', 'se Deus é por nós (Rm 8.31)'],
-        ['Eventual', '{ἐὰν ὁμολογῶμεν}', 'se confessarmos (1Jo 1.9)'],
-        ['Irreal pres.', '{εἰ ἦτε}', 'se fôsseis (Jo 8.39)'],
-        ['Irreal pass.', '{εἰ ᾔδειτε}', 'se tivésseis sabido'],
-      ],
-    },
+    { caption: T('Tres modelos'), head: [T('Con «si»'), T('Otra parte'), T('Sentido')], rows: [[T('εἰ + indicativo'), T('varios tiempos y modos'), T('base del argumento')], [T('ἐάν + subjuntivo'), T('presente, futuro, imperativo'), T('condición abierta')], [T('εἰ + pasado de indicativo'), T('pasado de indicativo, por lo general con ἄν'), T('contrario al hecho')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Marta dice {εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν}. ¿Qué supone la frase?'), options: [T('Que Jesús estaba allí.'), T('Que Jesús no estaba allí.'), T('Que el hermano no murió.')], answer: 1, explanation: T('{εἰ} con pasado y {ἄν} en la otra parte hablan de lo que no ocurrió.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con la palabra para «si» que pide subjuntivo: «___ μείνητε».'), answer: ['ἐάν', 'ἐὰν'], hint: T('Tiene tres letras.'), explanation: T('{μείνητε} es subjuntivo, con {η}; la condición abierta empieza por {ἐάν}.') },
+    { kind: 'choose', prompt: T('¿Qué dice {εἰ υἱὸς εἶ τοῦ θεοῦ} sobre la verdad de la condición?'), options: [T('Afirma que es falsa.'), T('La toma como base, sin probar nada.'), T('Dice que es futura.')], answer: 1, explanation: T('{εἰ} con indicativo presente pone la condición como punto de partida; el contexto dice lo demás.') },
+    { kind: 'match', prompt: T('Une la expresión con su sentido.'), pairs: [{ a: 'ἐὰν πιστεύσῃς', b: T('si llegas a creer') }, { a: 'εἰ πιστεύεις', b: T('si crees') }, { a: 'ὃς ἂν πιστεύσῃ', b: T('quienquiera que crea') }, { a: 'εἰ μή', b: T('excepto') }], answer: [0, 1, 2, 3], explanation: T('{ἐάν} y {ἄν} acompañan al subjuntivo; {εἰ} acompaña aquí al indicativo.') },
   ],
 };

@@ -2,232 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
-  title: T('O artigo definido'),
-  subtitle: T('ὁ, ἡ, τό — a palavra mais frequente do Novo Testamento'),
-  section: T('O substantivo'),
-  body: C(`## Para que serve o artigo
+  title: T('O alfabeto e os sinais'),
+  subtitle: T('α β γ δ ε … ω'),
+  section: T('O nome e o artigo'),
+  bibleRef: ['JHN.1.1', 'MAT.1.1', 'REV.22.13'],
+  body: C(`O grego do Novo Testamento tem 24 letras. Várias você já conhece: {α}, {ε}, {ι}, {κ}, {ο}, {τ}.
 
-Em grego koiné, o artigo definido {ὁ} (masculino), {ἡ} (feminino) e {τό} (neutro) acompanha o substantivo e concorda com ele em gênero, número e caso. Ele é a palavra mais frequente do Novo Testamento: quase todo substantivo importante aparece com artigo — {ὁ θεός} «Deus», {ἡ βασιλεία} «o reino», {τὸ φῶς} «a luz».
+## Letras que enganam
 
-Diferente do português, o grego usa o artigo com nomes próprios ({ὁ Ἰησοῦς} «Jesus»), com conceitos abstratos ({ἡ ἀλήθεια} «a verdade», {ἡ ἁμαρτία} «o pecado») e com palavras citadas como exemplo. Por isso, ao ler o texto grego, o artigo funciona como uma placa de sinalização: onde há artigo, há um substantivo (ou adjetivo substantivado) que o autor quis apontar como determinado.
+O {ρ} é r, não p. O {ν} é n, não v. O {η} é um «e» longo, e o {ω} é um «o» longo. O s tem duas formas: {σ} no começo e no meio, {ς} no fim da palavra. As duas aparecem em {σοφός} (sophos) «sábio».
 
-## A declinação completa
+## Os sons
 
-O artigo se declina em todos os gêneros, números e casos. Decore este paradigma antes de tudo — ele reaparece, com pequenas variações, nos adjetivos, nos pronomes e em boa parte das terminações nominais.
+Há mais de um modo de pronunciar. Aqui se segue o escolar: {θ} soa como o «th» inglês de «think», {φ} como f, {χ} como o «j» espanhol, e {γ} como em «gato». Antes de outro {γ}, de {κ} ou de {χ}, o {γ} soa como n: {ἄγγελος} (angelos) «anjo, mensageiro».
 
-No singular, repare que o masculino e o neutro só diferem no nominativo e no acusativo ({ὁ} × {τό}, {τόν} × {τό}); o genitivo e o dativo são iguais nos dois gêneros. No feminino, cada caso tem forma própria. Observe ainda que o acusativo neutro é sempre igual ao nominativo — regra que vale para todos os neutros da língua, em qualquer declinação.
+## Os espíritos
 
-## Os quatro casos, e o que cada um responde
+Palavra que começa por vogal leva um sinal. O espírito brando não tem som: {ἀρχή} (archē) «princípio». O áspero vale um h aspirado: {ἁμαρτία} (hamartia) «pecado». No ditongo, o sinal fica na segunda vogal: {εὐαγγέλιον} (euangelion) «evangelho».
 
-O grego não marca sujeito, posse nem destinatário com preposição: marca com a **terminação**. São quatro casos, e cada um responde a uma pergunta.
+## Acentos e pontuação
 
-**Nominativo — quem faz a ação?** É o sujeito, e corresponde ao artigo de sujeito: {ὁ λόγος} «a palavra» / *the Word* / *la Palabra*. Em {ὁ λόγος ἦν}, quem está no nominativo é {ὁ λόγος}.
-
-**Genitivo — de quem?** Posse, origem, relação: {λόγος τοῦ θεοῦ} «a palavra **de** Deus» / *the word **of** God* / *la palabra **de** Dios*. Em português e espanhol isso se resolve com «de»; em grego, com a terminação {τοῦ}.
-
-**Dativo — a quem?** Destinatário, interesse, meio: {λόγος τῷ θεῷ} «a palavra **a** Deus» / *the word **to** God* / *la palabra **a** Dios*. Cuidado: em português e espanhol o «a» do dativo quase sempre desaparece — «a palavra que Deus deu» é um dativo traduzido sem preposição nenhuma.
-
-**Acusativo — o quê?** É o objeto direto: {τὸν λόγον} «eu vejo **a** palavra» / *I see **the** word* / *veo **la** palabra*. É o único dos quatro que o português costuma manter sem preposição, com o artigo quando o objeto é determinado.
-
-A pegadinha do neutro: {τό} é nominativo **e** acusativo ao mesmo tempo. A forma não diz nada — quem diz é a função na frase. Compare {θεὸς ἦν ὁ λόγος}, com {θεός} em nominativo (sujeito), e {ἐθεώρουν τὸν θεόν}, com {θεόν} em acusativo (objeto): mesmo substantivo, formas diferentes só por causa do caso.
-
-## Atributivo ou predicativo?
-
-A posição do artigo decide o sentido do adjetivo. Quando o adjetivo vem acompanhado do artigo, ele qualifica diretamente o substantivo (posição atributiva): {ὁ λόγος ὁ ἀγαθός} ou {ὁ ἀγαθὸς λόγος} «a boa palavra». Quando o substantivo tem artigo mas o adjetivo não, o adjetivo vira predicado: {ὁ λόγος ἀγαθός} «a palavra é boa».
-
-Essa distinção é uma das ferramentas exegéticas mais úteis do grego: em {θεὸς ἦν ὁ λόγος} (Jo 1.1), {θεός} aparece sem artigo (predicativo — «a Palavra era divina») enquanto {ὁ λόγος} tem artigo (o sujeito determinado). O artigo, aqui, aponta quem é quem na frase.
-
-## Quatro posições do adjetivo, quatro sentidos
-
-A mesma palavra muda de sentido conforme a posição em relação ao artigo — e vale para qualquer substantivo, não só para o artigo:
-
-**A · Atributiva** — {ὁ ἀγαθὸς λόγος} ou {ὁ λόγος ὁ ἀγαθός} → «a boa palavra»
-**B · Predicativa** — {ὁ λόγος ἀγαθός} → «a palavra é boa»
-**C · Genitiva** — {ἡ ἀγαθὴ λέξις τοῦ θεοῦ} → «da boa palavra (de Deus)»
-**D · Vocativa** — {ὁ ἀγαθὲ θεέ} → «ó bom Deus»
-
-**A · Atributiva** é o caso comum: o adjetivo vem com artigo próprio e qualifica o substantivo diretamente. É o único dos quatro em que não há nada a decidir.
-
-**B · Predicativa** é quando o substantivo tem artigo e o adjetivo não tem. O adjetivo deixa de qualificar e passa a **afirmar** algo sobre o substantivo — por isso a tradução ganha um verbo que não existe no grego: {ἀγαθός} vira «é boa». Quem não perceber isso lê «a boa palavra» onde o grego diz «a palavra é boa».
-
-**C · Genitiva** acontece entre dois substantivos ligados pelo genitivo: o segundo modifica o primeiro. Repare que {τοῦ θεοῦ} está em genitivo — é a mesma terminação do artigo genitivo da Tabela 1.
-
-**D · Vocativa** é o chamado: o artigo não tem forma própria de vocativo (usa-se a interjeição {ὦ}, «ó», ou o próprio nominativo), e na maioria das palavras o nominativo também serve de vocativo — como {ὁ θεός} em Hb 1.8, «ó Deus» (enquanto o masculino singular da 2ª declinação tem vocativo em {-ε}, como {θεέ} ou {κύριε}).
-
-## Quando o português dispensa o artigo
-
-Nem todo artigo grego vira artigo em português. Com nomes próprios, normalmente o omitimos: {ὁ Παῦλος} traduz-se «Paulo», não «o Paulo». Com abstratos, depende do contexto: {ἡ ζωή} pode ser «a vida» ou simplesmente «vida». E há um uso sem equivalente direto: o artigo pode substantivar qualquer palavra — {τὸ πιστεύειν} é «o crer», o infinitivo tratado como substantivo. O tradutor decide caso a caso; o estudante precisa apenas reconhecer a estrutura.`),
+O agudo {ά}, o grave {ὰ} e o circunflexo {ᾶ} mostram a sílaba forte. O ponto e vírgula grego é o nosso ponto de interrogação, e o ponto no alto equivale a dois-pontos ou ponto e vírgula.`),
   vocab: [
-    V('ὁ', 'ὁ', 'o (art. masc. sg.)'),
-    V('ἡ', 'ὁ', 'a (art. fem. sg.)'),
-    V('τό', 'ὁ', 'o/a (art. neut. sg.)'),
-    V('τόν', 'ὁ', 'o (art. masc. ac. sg.)'),
-    V('τήν', 'ὁ', 'a (art. fem. ac. sg.)'),
-    V('οἱ', 'ὁ', 'os (art. masc. pl.)'),
-    V('αἱ', 'ὁ', 'as (art. fem. pl.)'),
-    V('τά', 'ὁ', 'os/as (art. neut. pl.)'),
-    V('θεός', 'θεός', 'Deus, deus'),
-    V('λόγος', 'λόγος', 'palavra, verbo'),
-    V('βασιλεία', 'βασιλεία', 'reino'),
-    V('ζωή', 'ζωή', 'vida'),
-    V('φῶς', 'φῶς', 'luz'),
-    V('υἱός', 'υἱός', 'filho'),
-    V('πνεῦμα', 'πνεῦμα', 'espírito, vento'),
-    V('κόσμος', 'κόσμος', 'mundo'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual é o artigo feminino do nominativo singular?'),
-    options: [T('ὁ'), T('ἡ'), T('τό'), T('τήν')],
-    answer: 1,
-    hint: T('É a forma que acompanha substantivos femininos no sujeito.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T(
-        'Complete com o artigo masculino acusativo singular: ___ λόγον («a palavra», como objeto).',
-      ),
-      answer: 'τόν',
-      hint: T('Tabela 1: nominativo {ὁ} → acusativo com -ν.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em «ὁ λόγος ἀγαθός», a construção é…'),
-      options: [
-        T('Atributiva: «a boa palavra»'),
-        T('Predicativa: «a palavra é boa»'),
-        T('Genitiva: «da boa palavra»'),
-        T('Vocativa: «ó boa palavra»'),
-      ],
-      answer: 1,
-      hint: T('O adjetivo não repetiu o artigo — regra §2.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada forma ao seu caso (singular).'),
-      pairs: [
-        { a: 'τοῦ', b: 'genitivo' },
-        { a: 'τῷ', b: 'dativo' },
-        { a: 'τῆς', b: 'genitivo fem.' },
-        { a: 'τόν', b: 'acusativo masc.' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('λόγος', 'λόγος', 'palavra'),
+    V('θεός', 'θεός', 'Deus'),
+    V('ἀρχή', 'ἀρχή', 'princípio'),
+    V('ἄγγελος', 'ἄγγελος', 'anjo, mensageiro'),
+    V('ἁμαρτία', 'ἁμαρτία', 'pecado'),
+    V('εὐαγγέλιον', 'εὐαγγέλιον', 'evangelho, boa notícia'),
+    V('σοφός', 'σοφός', 'sábio'),
+    V('βίβλος', 'βίβλος', 'livro'),
+    V('καί', 'καί', 'e'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O artigo concorda com o substantivo em gênero, número e caso — nunca se traduz isolado, sempre com o substantivo que acompanha.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Adjetivo COM artigo repetido = atributivo («a boa palavra»); adjetivo SEM artigo com substantivo articulado = predicativo («a palavra é boa»).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'O genitivo plural é τῶν nos três gêneros; o dativo plural masculino e neutro é τοῖς. Essas formas reaparecem em adjetivos e pronomes.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Nomes próprios e abstratos levam artigo em grego ({ὁ Ἰησοῦς}, {ἡ ζωή}), ainda que a tradução o dispense.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'O artigo substantiva qualquer palavra: adjetivo ({οἱ ἀγαθοί} «os bons»), advérbio, frase e até oração inteira.',
-      ),
-    },
+    { n: '1', text: T('{ς} fica no fim da palavra; nas outras posições usa-se {σ}.') },
+    { n: '2', text: T('Espírito áspero {ἁ}: h aspirado. Espírito brando {ἀ}: sem som.') },
+    { n: '3', text: T('{γγ} se lê «ng», como em {ἄγγελος}.') },
   ],
   notes: [
-    {
-      label: T('Atenção:'),
-      text: T(
-        'O nominativo com artigo pode funcionar como vocativo, isto é, como chamamento: {ὁ θεός} em Hb 1.8 dirige-se a Deus («ó Deus»), não o descreve. O contexto decide.',
-      ),
-    },
-    {
-      label: T('Curiosidade:'),
-      text: T(
-        '{ὁ αὐτός} significa «o mesmo» — o adjetivo {αὐτός} com artigo muda completamente de sentido em relação ao uso predicativo. Pronomes como esse voltam no cap. 14.',
-      ),
-    },
+    { label: T('O iota debaixo da letra'), text: T('Em {ᾳ}, {ῃ} e {ῳ} há um iota pequeno embaixo da vogal. Não se pronuncia nessa leitura escolar, e por isso a romanização não o mostra: {ἀρχῇ} (archē). Mas ele distingue formas e deve ser lido com os olhos.') },
   ],
   examples: [
-    { text: '{ὁ θεός}', gloss: T('Deus (Jo 1.1: {θεὸς ἦν ὁ λόγος})') },
-    { text: '{ἡ βασιλεία}', gloss: T('o reino — {ἡ βασιλεία τοῦ θεοῦ} «o reino de Deus»') },
-    { text: '{τὸ φῶς}', gloss: T('a luz — {τὸ φῶς τοῦ κόσμου} «a luz do mundo»') },
-    { text: '{ὁ υἱός}', gloss: T('o filho — {ὁ υἱὸς τοῦ ἀνθρώπου} «o Filho do Homem»') },
-    { text: '{ἡ ζωή}', gloss: T('a vida — {ἐγώ εἰμι ἡ ζωή} «eu sou a vida» (Jo 14.6)') },
-    { text: '{τὸ πνεῦμα}', gloss: T('o espírito — {τὸ πνεῦμα τὸ ἅγιον} «o Espírito Santo»') },
-    { text: '{ὁ λόγος ὁ ἀγαθός}', gloss: T('a boa palavra (atributivo: artigo repetido)') },
-    { text: '{ὁ λόγος ἀγαθός}', gloss: T('a palavra é boa (predicativo: sem artigo no adjetivo)') },
-    { text: '{οἱ μαθηταί}', gloss: T('os discípulos (nominativo plural masculino)') },
-    { text: '{ταῖς ἐκκλησίαις}', gloss: T('às igrejas (dativo plural feminino)') },
+    { text: 'Ἐν ἀρχῇ ἦν ὁ λόγος', translit: 'en archē ēn ho logos', gloss: T('No princípio era a Palavra.') },
+    { text: 'Βίβλος γενέσεως Ἰησοῦ Χριστοῦ', translit: 'biblos geneseōs Iēsou Christou', gloss: T('Livro da origem de Jesus Cristo') },
+    { text: 'ἡ ἀρχὴ καὶ τὸ τέλος', translit: 'hē archē kai to telos', gloss: T('o princípio e o fim') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — O artigo no singular'),
-      head: [T('Caso'), T('Masc.'), T('Fem.'), T('Neutro')],
-      rows: [
-        [T('Nominativo'), '{ὁ}', '{ἡ}', '{τό}'],
-        [T('Genitivo'), 'τοῦ', 'τῆς', 'τοῦ'],
-        [T('Dativo'), 'τῷ', 'τῇ', 'τῷ'],
-        [T('Acusativo'), '{τόν}', '{τήν}', '{τό}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — O artigo no plural'),
-      head: [T('Caso'), T('Masc.'), T('Fem.'), T('Neutro')],
-      rows: [
-        [T('Nominativo'), '{οἱ}', '{αἱ}', '{τά}'],
-        [T('Genitivo'), 'τῶν', 'τῶν', 'τῶν'],
-        [T('Dativo'), 'τοῖς', 'ταῖς', 'τοῖς'],
-        [T('Acusativo'), 'τούς', 'τάς', '{τά}'],
-      ],
-    },
-    {
-      caption: T('Tabela 3 — Os quatro casos, e o que cada um equivale'),
-      head: [T('Caso'), T('Pergunta'), T('Equivale a'), T('Exemplo no grego')],
-      rows: [
-        [
-          T('Nominativo'),
-          T('quem faz a ação?'),
-          T('o/a de sujeito'),
-          '{ὁ λόγος} «a palavra / the Word / la Palabra»',
-        ],
-        [
-          T('Genitivo'),
-          T('de quem?'),
-          T('de'),
-          '{λόγος τοῦ θεοῦ} «a palavra de Deus / the word of God / la palabra de Dios»',
-        ],
-        [
-          T('Dativo'),
-          T('a quem?'),
-          T('a, para — to — a (às vezes omitido)'),
-          '{λόγος τῷ θεῷ} «a palavra a Deus / the word to God / la palabra a Dios»',
-        ],
-        [
-          T('Acusativo'),
-          T('o quê? (objeto direto)'),
-          T('o/a de objeto direto'),
-          '{τὸν λόγον} «eu vejo a palavra / I see the word / veo la palabra»',
-        ],
-      ],
-    },
+    { caption: T('As 24 letras'), head: [T('Letra'), T('Nome'), T('Romanização')], rows: [['Α α', T('alfa'), 'a'], ['Β β', 'beta', 'b'], ['Γ γ', T('gama'), 'g'], ['Δ δ', 'delta', 'd'], ['Ε ε', T('épsilon'), 'e'], ['Ζ ζ', 'zeta', 'z'], ['Η η', 'eta', 'ē'], ['Θ θ', T('teta'), 'th'], ['Ι ι', 'iota', 'i'], ['Κ κ', T('capa'), 'k'], ['Λ λ', 'lambda', 'l'], ['Μ μ', T('mi'), 'm'], ['Ν ν', T('ni'), 'n'], ['Ξ ξ', T('csi'), 'x'], ['Ο ο', T('ômicron'), 'o'], ['Π π', 'pi', 'p'], ['Ρ ρ', T('rô'), 'r, rh'], ['Σ σ ς', 'sigma', 's'], ['Τ τ', 'tau', 't'], ['Υ υ', T('ípsilon'), 'y, u'], ['Φ φ', T('fi'), 'ph'], ['Χ χ', T('qui'), 'ch'], ['Ψ ψ', 'psi', 'ps'], ['Ω ω', T('ômega'), 'ō']] },
+    { caption: T('Os ditongos comuns'), head: [T('Ditongo'), T('Romanização'), T('Som aproximado')], rows: [['αι', 'ai', T('ai de «pai»')], ['ει', 'ei', T('ei de «lei»')], ['οι', 'oi', T('oi de «foi»')], ['αυ', 'au', T('au de «mau»')], ['ευ', 'eu', T('eu de «meu»')], ['ου', 'ou', T('u de «luz»')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual destas palavras começa com som de h?'), options: [T('ἀρχή'), T('ἁμαρτία'), T('ἄγγελος')], answer: 1, explanation: T('{ἁμαρτία} tem o espírito áspero sobre o alfa; as outras duas têm o brando, que não soa.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escreva em letras latinas a palavra {λόγος}: ___'), answer: 'logos', hint: T('Cinco letras, uma para cada letra grega.'), explanation: T('{λ} l, {ό} o, {γ} g, {ο} o, {ς} s: {λόγος} «palavra».') },
+    { kind: 'choose', prompt: T('O que indica o sinal {;} no fim de uma frase grega?'), options: [T('uma ordem'), T('uma pergunta'), T('uma lista que continua')], answer: 1, explanation: T('O ponto e vírgula grego corresponde ao nosso ponto de interrogação.') },
+    { kind: 'match', prompt: T('Ligue a letra à romanização.'), pairs: [{ a: 'θ', b: 'th' }, { a: 'φ', b: 'ph' }, { a: 'χ', b: 'ch' }, { a: 'ψ', b: 'ps' }], answer: [0, 1, 2, 3], explanation: T('Cada uma é uma só letra em grego, mas pede duas em letras latinas.') },
   ],
 };

@@ -2,208 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 22,
-  section: T('Pronouns'),
-  title: T('Interrogatives and the particle {嗎}'),
-  subtitle: T(
-    'The question inverts nothing: same order as the statement, and a particle at the end',
-  ),
-  body: C(`
-## The **question** does not move
+  title: T('Asking questions'),
+  subtitle: T('吗 · 谁 · 什么 · 哪里'),
+  section: T('Pronouns and questions'),
+  bibleRef: ['JHN.11.26', 'JHN.18.38', 'JHN.14.5'],
+  body: C(`A question in Chinese does not change the word order. There are three ways to ask.
 
-English marks the question by inversion. From "you like apples" you get "do you like apples?": the verb climbs into the subject's place and the interrogative shows in the shape of the sentence. Chinese does none of that. {nǐ xǐhuan píngguǒ}, you like apples, and {nǐ xǐhuan píngguǒ ma} are the same sentence: the same four elements, the same order, one particle at the end. Nothing climbed, nothing descended.
+## {吗} (ma) at the end
 
-The proof comes from verbs where inversion would change the meaning. "Do you eat apples?" and "Do you like apples?" happen to match Chinese, because both verbs take an object; but Chinese rejects "apples eat?" too, {píngguǒ chī}, a noun glued to a verb with no subject. That is neither a question nor a **statement**: it is the verbless sentence with a verb pushed into the middle, and it is wrong for exactly the same reason.
+Put {吗} (ma) at the end of a statement and it becomes a yes-or-no question: {你信} (nǐ xìn) "you believe", {你信吗} (nǐ xìn ma) "do you believe?". The answer repeats the verb: {我信} (wǒ xìn) or {我不信} (wǒ bù xìn).
 
-The mirror-image mistake is the one almost everyone makes: moving the subject to the end. {xǐhuan píngguǒ nǐ ma} is not Chinese, is not a question, and means nothing. Chinese has no delayed-subject sentence that English and Portuguese built; it has the fixed subject-verb-object order plus a particle that does the work of interrogation.
+## The question word in the place of the answer
 
-## {嗎}: one particle that does everything
+{谁} (shéi) "who", {什么} (shénme) "what", {哪里} (nǎlǐ) "where", {怎样} (zěnyàng) and {怎么} (zěnme) "how", {为什么} (wèishénme) "why". They stand where the answer would stand: {他是谁} (tā shì shéi) is, word for word, "he is who?", and {你要什么} (nǐ yào shénme), "you want what?". These questions do not usually take {吗} (ma).
 
-{ma} is the yes-or-no particle, and it is a single piece. Watch the same sentence in three states:
+## Verb + {不} (bù) + verb
 
-- statement — {nǐ xǐhuan píngguǒ}, "you like apples".
-- **negative** — {nǐ bù xǐhuan píngguǒ}, "you do not like apples": the negation is {bù}, and nothing else changes.
-- question — {nǐ xǐhuan píngguǒ ma}, "do you like apples?": the same sentence with {ma} at the end.
+Both sides are offered: {你去不去} (nǐ qù bù qù) "are you going or not?". In Matthew 12:10 they ask Jesus whether healing on the Sabbath {可以不可以} (kěyǐ bù kěyǐ) "is allowed or not".
 
-What changes is not the sentence but the type. That is why {ma} is the cheapest particle in the language, one syllable with no meaning of its own that still makes the whole difference.
+## {呢} (ne)
 
-One restriction follows, and it comes from position: {ma} needs a verb or an adjective to lean on. {nǐ lái ma} works, {nǐ hěn lèi ma} works, and {nǐ shì ma}, "are you?", works too, because {shì} is the verb that most readily takes {ma} in Mandarin: it links two noun phrases, and the question falls naturally on that link. What fails is {ma} with nothing to lean on at all: {nǐ ma} is not a question, it is noise.
-
-The second restriction is about type, not position: {ma} only closes a yes-or-no question. {nǐ yào qù nǎlǐ ma} is wrong, because the answer to a question about place cannot be yes or no. That is the practical test: if the answer can begin with "yes" or "no", use {ma}; if it cannot, leave it out.
-
-Chinese tells apart what English tells apart, by opposite means. English tells them apart by inverting; Chinese tells them apart by choosing a particle, or by choosing none at all.
-
-## The neutral question and the other two particles
-
-A question that does not expect a yes or a no does not need {ma}. {nǐ yào qù nǎlǐ}, "where are you going?", is complete: what marks the question is the intonation, which rises at the end, and the absence of {ma}. The same holds for {nǐ chī shénme} and {tā shì shéi}.
-
-In those cases Chinese has two other particles that English does not have:
-
-- {ne} is the particle of reference: it comes in when the question lands on something already mentioned, on what the other person just said. {nǐ shì shénme?} asks the name of someone who introduced themselves; {nǐ shì shénme ne?} asks the name of the *other* one. It points rather than interrogates.
-- {ba} is the particle of suggestion and confirmation: {zǒu ba} proposes, {hǎo ba} closes an agreement, {shì ba} asks the listener to confirm what was said.
-
-With three particles where English has one mouth, anyone translating out of English gets it wrong twice in the same paragraph: they put {ma} where there was intonation, and intonation where there was a particle.
-
-## The pronouns, the position, and Peter's question
-
-An interrogative pronoun occupies the place the noun would occupy, and the noun's place is before the verb, like any object. So position is not a detail here: it is the position of the noun.
-
-{wèishénme} is the only one that carries visible marking: it is wèi plus shénme, "for what" turned into "why". {duōshao} asks price and uncountable quantity, as in {duōshao qián}, how much; the relative that counts objects is {jǐ}, in {jǐ běn shū}. Both live in the same position, the noun's and before the verb, and neither takes {ma}.
-
-The biblical payoff is exact: John 6:68, {nǐ wǎng nǎlǐ qù}, "where are you going?", is Peter's question to Jesus. It is a question with no inversion, no {ma}, the pronoun in the noun's place and the verb at the end. Everyday speech adds the verb {yào} and says {nǐ yào dào nǎlǐ qù}; John 6:71 repeats the {yào}, {nǐ yào wǎng nǎlǐ qù}, and John 1:38 asks the same question after làbì, "Rabbi". Three questions, one sentence.
-
-And the {和合本} shows why the written form is worth learning: {shéi} has a spoken long form, shuí; {nǎlǐ} has a spoken nǎr; {zěnme} has the more formal written zěnyàng. The Bible always prints the written form. Anyone who learned by speaking recognises the sentence and not the character, and anyone who only reads never had the problem, because the question never moves.`),
+{呢} (ne) at the end softens the question or returns it: {你呢} (nǐ ne) "and you?". In the Bible it goes with many questions with {什么} (shénme) and {怎么} (zěnme).`),
   vocab: [
-    V('ma', '吗', 'yes-or-no question particle; always at the end (ma)'),
-    V('ne', '呢', 'reference particle: the question lands on something already said (ne)'),
-    V('ba', '吧', 'particle of suggestion and confirmation (ba)'),
-    V('shéi', '谁', 'who, someone (written form); spoken shuí (shéi)'),
-    V('shuí', '谁', 'spoken form of shéi, common outside the north (shuí)'),
-    V('shénme', '什么', 'what (shénme)'),
-    V('nǎlǐ', '哪里', 'where (written form); spoken nǎr (nǎlǐ)'),
-    V('nǎr', '哪儿', 'where, in speech (nǎr)'),
-    V('zěnme', '怎么', 'how (zěnme); the more formal written form is zěnyàng'),
-    V('duōshao', '多少', 'how much, what price (duōshao)'),
-    V('wèishénme', '为什么', 'why; it is wèi plus shénme (wèishénme)'),
-    V(
-      '和合本',
-      '和合本',
-      'the union translation of the Bible into Chinese, the written form this course follows',
-    ),
+    V('吗', '吗', 'question particle (ma)'),
+    V('谁', '谁', 'who (shéi)'),
+    V('什么', '什么', 'what (shénme)'),
+    V('哪里', '哪里', 'where (nǎlǐ)'),
+    V('怎么', '怎么', 'how (zěnme)'),
+    V('怎样', '怎样', 'how, in what way (zěnyàng)'),
+    V('为什么', '为什么', 'why (wèishénme)'),
+    V('呢', '呢', 'softening particle (ne)'),
+    V('知道', '知道', 'to know (zhīdào)'),
+    V('路', '路', 'road, way (lù)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The question keeps the order of the statement: {nǐ xǐhuan píngguǒ ma} is {nǐ xǐhuan píngguǒ} plus {ma} at the end. Nothing inverts.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{ma} closes a yes-or-no question and needs a verb or adjective before it: {nǐ lái ma}, never {nǐ shì ma}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('An open question drops {ma}: {nǐ yào qù nǎlǐ}, never {nǐ yào qù nǎlǐ ma}.'),
-    },
-    {
-      n: '4',
-      text: T(
-        'The interrogative pronoun takes the place of the noun, which is before the verb: {nǐ yào qù nǎlǐ}.',
-      ),
-    },
-    { n: '5', text: T('{ma} asks, {ne} refers back to what was said, {ba} proposes or confirms.') },
+    { n: '1', text: T('Statement + {吗} (ma): yes-or-no question.') },
+    { n: '2', text: T('The question word stands in the place of the answer.') },
+    { n: '3', text: T('With verb + {不} (bù) + verb do not use {吗} (ma).') },
   ],
   notes: [
-    {
-      label: T('Why {ma} will not close an open question'),
-      text: T(
-        '{nǐ yào qù nǎlǐ ma} is not Chinese: {nǎlǐ} asks for a place, and the answer cannot be yes or no. If you want {ma}, reformulate the question: {nǐ yào qù ma} — "are you going?".',
-      ),
-    },
-    {
-      label: T('The {和合本} writes what speech shortens'),
-      text: T(
-        '{shéi} (spoken shuí), {nǎlǐ} (spoken nǎr), {zěnme} (also written zěnyàng). The Bible almost always uses the written form, which is longer and clearer. A reader recognizes what they have already heard; a speaker recognizes the sentence and never the character.',
-      ),
-    },
+    { label: T('Do not confuse'), text: T('{谁} (shéi) is also read shuí. And do not confuse {哪里} (nǎlǐ) "where?", with third tone and {口} (kǒu) on the left, with {那里} (nàlǐ) "there".') },
   ],
   examples: [
-    { text: '你喜歡蘋果嗎', gloss: T('nǐ xǐhuan píngguǒ ma — do you like apples?') },
-    { text: '你是誰', gloss: T('nǐ shì shéi — who are you?') },
-    { text: '你要吃什麼', gloss: T('nǐ yào chī shénme — what are you going to eat?') },
-    { text: '你往哪裡去', gloss: T('nǐ wǎng nǎlǐ qù — where are you going? (John 6:68)') },
+    { text: '你信这话吗？', translit: 'Nǐ xìn zhè huà ma?', gloss: T('Do you believe this?') },
+    { text: '真理是什么呢？', translit: 'Zhēnlǐ shì shénme ne?', gloss: T('What is truth?') },
+    { text: '我们不知道你往哪里去，怎么知道那条路呢？', translit: 'Wǒmen bù zhīdào nǐ wǎng nǎlǐ qù, zěnme zhīdào nà tiáo lù ne?', gloss: T('We do not know where you are going; how can we know the way?') },
+    { text: '安息日治病可以不可以？', translit: 'Ānxīrì zhì bìng kěyǐ bù kěyǐ?', gloss: T('Is it allowed to heal on the Sabbath?') },
   ],
   tables: [
-    {
-      caption: T('One particle, three sentences'),
-      head: [T('Type'), T('Sentence'), T('Gloss')],
-      rows: [
-        [T('statement'), T('{nǐ} {xǐhuan} {píngguǒ}'), T('you like apples')],
-        [T('negative'), T('{nǐ} {bù} {xǐhuan} {píngguǒ}'), T('you do not like apples')],
-        [T('question'), T('{nǐ} {xǐhuan} {píngguǒ} {ma}'), T('do you like apples?')],
-      ],
-    },
-    {
-      caption: T('Three particles where English has one'),
-      head: [T('Particle'), T('What it does'), T('Where it goes'), T('Example')],
-      rows: [
-        [
-          T('{ma}'),
-          T('asks for yes or no'),
-          T('at the end, after the verb'),
-          T('{nǐ} {lái} {ma} are you coming?'),
-        ],
-        [
-          T('{ne}'),
-          T('asks about something already said'),
-          T('at the end, on what was cited'),
-          T('{nǐ} {shì} {shénme} {ne} and you?'),
-        ],
-        [
-          T('{ba}'),
-          T('proposes or confirms'),
-          T('at the end, on what is proposed'),
-          T('{wǒ} {men} {zǒu} {ba} shall we go?'),
-        ],
-      ],
-    },
-    {
-      caption: T('Interrogatives, all of them before the verb'),
-      head: [T('Pronoun'), T('Asks'), T('Example'), T('Note')],
-      rows: [
-        [T('{shéi}'), T('who'), T('{nǐ} {shì} {shéi}'), T('spoken form shuí')],
-        [T('{shénme}'), T('what'), T('{nǐ} {chī} {shénme}'), T('also asks "which"')],
-        [T('{nǎlǐ}'), T('where'), T('{nǐ} {qù} {nǎlǐ}'), T('spoken nǎr')],
-        [T('{zěnme}'), T('how'), T('{nǐ} {zěnme} {qù}'), T('also written zěnyàng')],
-        [T('{duōshao}'), T('how much'), T('{duōshao} {qián}'), T('price and uncountables')],
-        [T('{wèishénme}'), T('why'), T('{wèishénme} {bù} {qù}'), T('it is wèi plus shénme')],
-      ],
-    },
+    { caption: T('Question and answer'), head: [T('Question'), T('Answer'), T('What changes')], rows: [['他是谁？', '他是约翰。', '谁 (shéi) → 约翰 (Yuēhàn)'], ['你要什么？', '我要水。', '什么 (shénme) → 水 (shuǐ)'], ['他在哪里？', '他在家。', '哪里 (nǎlǐ) → 家 (jiā)'], ['你信吗？', '我信。', T('吗 (ma) drops')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('How do you ask "do you like apples?" in Chinese?'),
-    options: [
-      T('{nǐ xǐhuan píngguǒ ma}'),
-      T('{xǐhuan píngguǒ nǐ ma}'),
-      T('{ma nǐ xǐhuan píngguǒ}'),
-      T('{nǐ ma xǐhuan píngguǒ}'),
-    ],
-    answer: 0,
-    hint: T(
-      'The order does not change: the particle goes at the end and the subject stays where it was.',
-    ),
-  },
+  exercise: { kind: 'choose', prompt: T('"Who is he?" is:'), options: [T('谁他是？ (shéi tā shì)'), T('他是谁？ (tā shì shéi)'), T('是他谁？ (shì tā shéi)')], answer: 1, explanation: T('{谁} (shéi) stands in the place of the answer, after {是} (shì).') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the question "do you like apples?": 你喜歡蘋果____'),
-      answer: '嗎',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the interrogative pronoun to the question'),
-      pairs: [
-        { a: T('{shéi}'), b: T('who') },
-        { a: T('{shénme}'), b: T('what') },
-        { a: T('{nǎlǐ}'), b: T('where') },
-        { a: T('{zěnme}'), b: T('how') },
-        { a: T('{duōshao}'), b: T('how much') },
-      ],
-      answer: [0, 1, 2, 3, 4],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which of these is the correct question for "where are you going?"'),
-      options: [
-        T('{nǐ dào nǎlǐ ma}'),
-        T('{nǐ wǎng nǎlǐ qù}'),
-        T('{nǎlǐ nǐ qù}'),
-        T('{qù nǐ nǎlǐ}'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Complete John 11:26: "你信这话___？" ("Do you believe this?")'), answer: ['吗', '嗎'], hint: T('The answer will be yes or no.'), explanation: T('{吗} (ma) turns the statement into a yes-or-no question.') },
+    { kind: 'choose', prompt: T('How do you answer "yes" to {你去吗} (nǐ qù ma)?'), options: [T('我吗 (wǒ ma)'), T('我去 (wǒ qù)'), T('我不去 (wǒ bù qù)')], answer: 1, explanation: T('You repeat the verb of the question.') },
+    { kind: 'match', prompt: T('Match the question word with its meaning.'), pairs: [{ a: '谁 (shéi)', b: T('who') }, { a: '哪里 (nǎlǐ)', b: T('where') }, { a: '怎么 (zěnme)', b: T('how') }, { a: '为什么 (wèishénme)', b: T('why') }], answer: [0, 1, 2, 3], explanation: T('{为什么} (wèishénme) contains {什么} (shénme): literally, "for what".') },
   ],
 };

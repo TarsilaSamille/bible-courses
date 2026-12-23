@@ -2,91 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  section: T('Phonetics'),
   title: T('The four tones'),
-  subtitle: T('The same syllable, four meanings — tone is part of the word'),
-  body: C(`## What a tone is
+  subtitle: T('mā · má · mǎ · mà'),
+  section: T('Writing and sounds'),
+  bibleRef: ['JHN.10.30', '1JN.4.19'],
+  body: C(`In Mandarin the melody of the syllable is part of the word. Change the tone and you change the word.
 
-Mandarin is tonal: every syllable carries one of four tones, plus a neutral tone. Tone is not melody; it is relative pitch. Two identical syllables with different tones are different words, sometimes with opposite meanings.
+## The four
 
-The four tones are {ā}, first, high and level; {á}, second, rising; {ǎ}, third, dipping then rising; and {à}, fourth, falling sharply. The neutral tone, unmarked, belongs to short syllables and sounds like a half tone.
+The first tone is high and level: {妈} (mā) "mother". The second rises, like someone asking "huh?": {麻} (má) "hemp". The third is low and, at the end of a sentence, rises a little: {马} (mǎ) "horse". The fourth falls sharply, like a command: {骂} (mà) "to scold".
 
-The most cited example shows why this matters for translation: {mā} is "mother", {má} is "horse" and {mǎ} is "a game piece". Same writing, three unrelated words.
+There is also the neutral tone, short and weak, with no mark: {吗} (ma), the little word that closes questions.
 
-## The shortcut for the third tone
+## Pairs to practise
 
-For a reader there is a shortcut: **almost every third-tone syllable is written with {i} or {u}**. That is why {nǐ}, "you", and {hǎo}, "good", sound so unlike {nī} and {hāo}. The rule fails in a few cases, {ē} and {é}, which is enough to mislead anyone who leans on it alone.
+{买} (mǎi) is "to buy" and {卖} (mài) is "to sell". {主} (zhǔ) is "Lord" and {住} (zhù) is "to live, to dwell". The letters are the same; only the tone separates them.
 
-## Tone when reading the Bible
+## Tones that change in speech
 
-Chinese verses carry no tone marks, and the translator chose each one by sense. Anyone reading aloud has to recreate that choice. In John 1:1, {yǔ} is the verb "to be" in the third person, and the translator writes {是}: context settles what the writing does not say.`),
+Two third tones in a row: the first is said in the second tone. {你好} (nǐ hǎo) "hello" sounds like ní hǎo.
+
+{不} (bù) "not" moves to the second tone before a fourth: {不是} (bù shì) "is not" sounds like bú shì.
+
+{一} (yī) "one" moves to the second tone before a fourth, and to the fourth tone before the others: {一天} (yī tiān) "one day" sounds like yì tiān. In ordinals and dates it stays in the first tone. Pinyin is still written with the original tone.`),
   vocab: [
-    V('妈', '妈', 'mother (mā, tone 1)'),
-    V('马', '马', 'horse; a game piece (mǎ, tone 3)'),
-    V('nǐ', '你', 'you (nǐ, tone 3)'),
-    V('hǎo', '好', 'good (hǎo, tone 3)'),
-    V('是', '是', 'to be (shì, tone 4)'),
-    V('不', '不', 'not (bù, tone 4)'),
-    V('四', '四', 'four (sì, tone 4)'),
+    V('妈', '妈', 'mum, mother (mā)'),
+    V('马', '马', 'horse (mǎ)'),
+    V('买', '买', 'to buy (mǎi)'),
+    V('卖', '卖', 'to sell (mài)'),
+    V('主', '主', 'Lord (zhǔ)'),
+    V('住', '住', 'to live, to dwell (zhù)'),
+    V('你', '你', 'you (one person) (nǐ)'),
+    V('我', '我', 'I (wǒ)'),
+    V('不', '不', 'not (bù)'),
+    V('一', '一', 'one (yī)'),
+    V('天', '天', 'day, heaven (tiān)'),
   ],
   rules: [
-    { n: '1', text: T('Every syllable has one of four tones, or the neutral tone.') },
-    { n: '2', text: T('The third tone is almost always written with {i} or {u}: {nǐ} and {hǎo}.') },
-    {
-      n: '3',
-      text: T(
-        'Two third tones in a row: the first is pronounced low — {nǐ hǎo} sounds like "níhhǎo".',
-      ),
-    },
+    { n: '1', text: T('1st high (ā), 2nd rises (á), 3rd low (ǎ), 4th falls (à).') },
+    { n: '2', text: T('3rd + 3rd is spoken 2nd + 3rd.') },
+    { n: '3', text: T('{不} (bù) sounds like bú before a fourth tone.') },
   ],
   notes: [
-    {
-      label: T('Why the text carries no tone marks'),
-      text: T(
-        'The 1919 {和合本} writes without tone marks, following European custom. Modern editions add them.',
-      ),
-    },
+    { label: T('Where the mark goes'), text: T('The mark goes on {a} or {e}, if there is one: {好} (hǎo). In {ou} it goes on the {o}: {口} (kǒu). Otherwise it goes on the last vowel: {水} (shuǐ).') },
   ],
   examples: [
-    { text: '妈', gloss: T('mā — mother (tone 1)') },
-    { text: '马', gloss: T('mǎ — horse / piece (tone 3)') },
-    { text: '你好', gloss: T('nǐ hǎo — hello (two third tones)') },
+    { text: '我与父原为一。', translit: 'Wǒ yǔ Fù yuán wéi yī.', gloss: T('I and the Father are one.') },
+    { text: '我们爱，因为神先爱我们。', translit: 'Wǒmen ài, yīnwèi Shén xiān ài wǒmen.', gloss: T('We love because God loved us first.') },
+    { text: '妈妈买马吗？', translit: 'Māma mǎi mǎ ma?', gloss: T('Is mum buying a horse?') },
   ],
   tables: [
-    {
-      caption: T('The four tones'),
-      head: [T('Tone'), T('Mark'), T('Pitch'), T('Example')],
-      rows: [
-        [T('1'), T('{ā}'), T('high and level'), T('{mā} mother')],
-        [T('2'), T('{á}'), T('rising'), T('{má} horse')],
-        [T('3'), T('{ǎ}'), T('dips then rises'), T('{mǎ} piece')],
-        [T('4'), T('{à}'), T('falling'), T('{mà} four items')],
-      ],
-    },
+    { caption: T('The same syllable, five words'), head: [T('Tone'), 'Pinyin', T('Character'), T('Meaning')], rows: [[T('1st, high'), 'mā', '妈', T('mother')], [T('2nd, rising'), 'má', '麻', T('hemp')], [T('3rd, low'), 'mǎ', '马', T('horse')], [T('4th, falling'), 'mà', '骂', T('to scold')], [T('neutral'), 'ma', '吗', T('question particle')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {nǐ hǎo}, what happens to the first tone?'),
-    options: [
-      T('It stays on the third tone'),
-      T('It is pronounced low, so it does not collide'),
-      T('It changes to the first tone'),
-      T('It becomes the neutral tone'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('Which of these words is in the fourth tone?'), options: [T('卖 (mài)'), T('买 (mǎi)'), T('妈 (mā)')], answer: 0, explanation: T('The mark à shows the fall: {卖} (mài) "to sell". {买} (mǎi) has the third tone.') },
   exercises: [
-    { kind: 'fill', prompt: T('Write the accented vowel of "mother": m____'), answer: 'ā' },
-    {
-      kind: 'match',
-      prompt: T('Match the syllable to its tone'),
-      pairs: [
-        { a: T('{mā}'), b: T('tone 1 — mother') },
-        { a: T('{mà}'), b: T('tone 4 — falling') },
-        { a: T('{hǎo}'), b: T('tone 3 — dips then rises') },
-        { a: T('{má}'), b: T('tone 2 — rising') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Type the number (1 to 4) of the tone of {天} (tiān): ___'), answer: '1', hint: T('The mark is a level line.'), explanation: T('The level line over the vowel is the high, level tone.') },
+    { kind: 'choose', prompt: T('How is {你好} (nǐ hǎo) pronounced in speech?'), options: [T('ní hǎo'), T('nì hǎo'), T('nǐ háo')], answer: 0, explanation: T('Before another third tone, the first one rises like a second tone.') },
+    { kind: 'match', prompt: T('Match the word with its meaning.'), pairs: [{ a: '买 (mǎi)', b: T('to buy') }, { a: '卖 (mài)', b: T('to sell') }, { a: '主 (zhǔ)', b: T('Lord') }, { a: '住 (zhù)', b: T('to dwell') }], answer: [0, 1, 2, 3], explanation: T('In each pair the letters are the same, and the tone decides the meaning.') },
   ],
 };

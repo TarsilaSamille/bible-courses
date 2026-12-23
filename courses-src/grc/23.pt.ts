@@ -2,212 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 23,
-  title: T('Particípios aoristo e perfeito'),
-  subtitle: T('λύσας, λυθείς, λελυκώς: o passado que acompanha'),
+  title: T('Os particípios aoristo e perfeito'),
+  subtitle: T('λύσας, λαβών, λυθείς, λελυκώς'),
   section: T('O verbo'),
-  body: C(`## O aoristo anterior
+  bibleRef: ['MRK.14.22', 'MAT.2.10', 'JHN.20.29', 'EPH.2.8'],
+  body: C(`Estes particípios contam o que aconteceu junto do verbo principal, muitas vezes antes dele.
 
-Se o particípio presente é simultâneo (cap. 21), o particípio aoristo é anterior: a ação dele aconteceu antes da principal. {λαβὼν ἄρτον εὐλόγησεν} «tendo tomado pão, abençoou» (Mt 26.26) — primeiro tomou, depois abençoou. {ἀκούσας ἐθαύμασεν} «tendo ouvido, admirou-se» (Mt 8.10). {ἰδὼν ἐπίστευσεν} «tendo visto, creu» (Jo 20.8).
+## O aoristo
 
-Essa anterioridade organiza narrativas inteiras em cadeia: particípios aoristos empilham os antecedentes e o verbo principal dispara o evento — {ἐλθὼν προσκύνησεν} «vindo, prostrou-se» (Mt 8.2), {ἀναστὰς περιεπάτει} «levantando-se, andava» (Mc 2.12). Ler cadeias assim é ler Marcos em velocidade real.
+O ativo é {λύσας}, {λύσασα}, {λῦσαν}: «tendo soltado». Não há aumento. O aoristo segundo tem o radical próprio e finais como os de {λύων}: {λαβών}, {λαβοῦσα}, {λαβόν} «tendo tomado». O passivo é {λυθείς}, {λυθεῖσα}, {λυθέν} «tendo sido solto».
 
-## As formas do aoristo
+## O tempo
 
-Ativo (tema do aoristo + -ντ-): {λύσας} (masc.), {λύσασα} (fem.), {λῦσαν} (neut.); genitivo {λύσαντος}. O aoristo 2º segue o mesmo molde com o próprio tema: {λιπών, λιποῦσα, λιπόν}, genitivo {λιπόντος}; {ἰδών, ἰδοῦσα, ἰδόν}; {λαβών, λαβοῦσα, λαβόν}.
+Em geral a ação vem antes do verbo principal: {ἰδόντες τὸν ἀστέρα ἐχάρησαν} «ao verem a estrela, alegraram-se». Mas pode ser a mesma ação: {ἀποκριθεὶς εἶπεν} é «respondendo, disse», e não duas falas.
 
-Médio: {λυσάμενος, -η, -ον} (2-1-2 manso). Passivo: {λυθείς, λυθεῖσα, λυθέν}, genitivo {λυθέντος} — 3ª declinação como o ativo. {ἀποκριθείς} «tendo respondido» abre discursos ({ἀποκριθεὶς εἶπεν} «respondendo, disse», dezenas de vezes).
+## Vários em fila
 
-## O perfeito como estado
+Este trecho de Marcos 14:22 tem dois particípios e dois verbos: {λαβὼν ἄρτον εὐλογήσας ἔκλασεν καὶ ἔδωκεν}. Em português podemos dizer «tomou pão, abençoou, partiu-o e o deu».
 
-O particípio perfeito pinta estados resultantes: {λελυκώς, λελυκυῖα, λελυκός}, genitivo {λελυκότος} — «tendo libertado (e continua valendo)». {ἑστώς} «de pé» (At 7.55, Estêvão vê Jesus {ἑστῶτα}), {γεγραμμένον} «escrito» (neutro substantivado), {πεπληρωμένος} «cheio» (médio: {πεπληρωμένη χάριτος} «cheia de graça», Lc 1.28).
+## O perfeito
 
-O perfeito médio-passivo declina 2-1-2: {λελυμένος, -η, -ον}. E o futuro? O particípio futuro ({λύσων} «para libertar», {λυθησόμενος}) é raríssimo no Novo Testamento — reconheça a forma ({-σων}) e siga adiante.
-
-## Cadeias e fórmulas
-
-Três fórmulas narrativas valem ouro: {ἀποκριθεὶς εἶπεν} «respondendo, disse»; {ἰδὼν ἐπίστευσεν} «tendo visto, creu»; {λαβὼν εὐχαριστήσας ἔκλασεν} «tendo tomado, dado graças, partiu» (Mc 14.22, cadeia tripla). O aoristo empilha, o presente acompanha, o verbo principal resolve — esse é o ritmo da narrativa grega.`),
+Mostra um estado: {λελυκώς}, {λελυκυῖα}, {λελυκός} no ativo; {λελυμένος}, {-μένη}, {-μένον} no médio-passivo. {σεσῳσμένοι} é «salvos», pessoas que foram salvas e nesse estado se encontram.`),
   vocab: [
-    V('λύσας', 'λύω', 'tendo libertado'),
-    V('λύσαντος', 'λύω', 'de tendo libertado'),
-    V('λιπών', 'λείπω', 'tendo deixado'),
-    V('ἰδών', 'ὁράω', 'tendo visto'),
+    V('εὐλογέω', 'εὐλογέω', 'bendizer'),
+    V('εὐχαριστέω', 'εὐχαριστέω', 'dar graças'),
+    V('κλάω', 'κλάω', 'partir (o pão)'),
+    V('ἀστήρ', 'ἀστήρ', 'estrela'),
+    V('χαίρω', 'χαίρω', 'alegrar-se'),
+    V('μακάριος', 'μακάριος', 'feliz, bem-aventurado'),
     V('λαβών', 'λαμβάνω', 'tendo tomado'),
-    V('ἀκούσας', 'ἀκούω', 'tendo ouvido'),
-    V('ἐλθών', 'ἔρχομαι', 'tendo vindo'),
-    V('ἀποκριθείς', 'ἀποκρίνομαι', 'tendo respondido'),
-    V('λυθείς', 'λύω', 'tendo sido libertado'),
-    V('λυθέντος', 'λύω', 'de tendo sido libertado'),
-    V('λελυκώς', 'λύω', 'tendo libertado (perf.)'),
-    V('ἑστώς', 'ἵστημι', 'de pé'),
-    V('ἀναστάς', 'ἀνίστημι', 'tendo-se levantado'),
-    V('πεπληρωμένη', 'πληρόω', 'cheia'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«λαβὼν ἄρτον εὐλόγησεν» (Mt 26.26): a ordem dos eventos é…'),
-    options: [
-      T('Tomou primeiro, abençoou depois (anterioridade)'),
-      T('Abençoou enquanto tomava (simultâneo)'),
-      T('Tomará depois de abençoar (posterior)'),
-      T('As ações são idênticas'),
-    ],
-    answer: 0,
-    hint: T('Particípio aoristo = anterior — regra §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete o genitivo: λύσαν___ («de tendo libertado»).'),
-      answer: 'τος',
-      hint: T('Tema em -ντ-: λύσαν-τος.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('«λυθείς» é particípio…'),
-      options: [
-        T('Aoristo passivo («tendo sido libertado»)'),
-        T('Presente ativo'),
-        T('Perfeito ativo'),
-        T('Futuro médio'),
-      ],
-      answer: 0,
-      hint: T('Tema em -θεντ-: passivo — regra §2.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada particípio ao seu tempo.'),
-      pairs: [
-        { a: 'λύων', b: 'presente' },
-        { a: 'λύσας', b: 'aoristo' },
-        { a: 'λελυκώς', b: 'perfeito' },
-        { a: 'λυθείς', b: 'aoristo passivo' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('ἰδών', 'ὁράω', 'tendo visto'),
+    V('εἰπών', 'λέγω', 'tendo dito'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Particípio aoristo = ação anterior à principal. Cadeias de aoristos + verbo principal = esqueleto da narrativa.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Ativo em -ντ- (λύσας/λύσαντος, λιπών/λιπόντος); médio 2-1-2 (λυσάμενος); passivo em -ντ- com tema em -θεντ- (λυθείς/λυθέντος).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Particípio perfeito = estado resultante ({ἑστώς} «de pé», {γεγραμμένον} «escrito»).',
-      ),
-    },
-    {
-      n: '4',
-      text: T('Fórmulas narrativas ({ἀποκριθεὶς εἶπεν}) leem-se em bloco, sem analisar cada peça.'),
-    },
+    { n: '1', text: T('Particípio aoristo: sem aumento, muitas vezes para uma ação anterior.') },
+    { n: '2', text: T('Aoristo segundo: {-ών}, {-οῦσα}, {-όν}, com acento no final.') },
+    { n: '3', text: T('Perfeito: redobro e sentido de estado.') },
   ],
   notes: [
-    {
-      label: T('Aoristo × presente:'),
-      text: T(
-        '{ἀκούσας} (anterior: ouviu, depois agiu) × {ἀκούων} (simultâneo: ouvindo, ao mesmo tempo). Trocar um pelo outro muda a cronologia — o autor escolheu de propósito.',
-      ),
-    },
-    {
-      label: T('Genitivo dos particípios:'),
-      text: T(
-        '{λύσαντος}, {λυθέντος}, {λελυκότος}, {λιπόντος}: o genitivo revela o tema em -ντ- e prepara o genitivo absoluto do cap. 23. Decore um de cada.',
-      ),
-    },
+    { label: T('Dois verbos na Ceia'), text: T('Sobre o pão, Marcos 14:22 diz {εὐλογήσας} «tendo bendito», e Lucas 22:19 diz {εὐχαριστήσας} «tendo dado graças». Marcos usa {εὐχαριστήσας} no versículo seguinte, sobre o cálice.') },
   ],
   examples: [
-    { text: '{λαβὼν ἄρτον εὐλόγησεν}', gloss: T('tendo tomado pão, abençoou (Mt 26.26)') },
-    { text: '{ἀκούσας ἐθαύμασεν}', gloss: T('tendo ouvido, admirou-se (Mt 8.10)') },
-    { text: '{ἰδὼν ἐπίστευσεν}', gloss: T('tendo visto, creu (Jo 20.8)') },
-    { text: '{ἀποκριθεὶς εἶπεν}', gloss: T('respondendo, disse (fórmula)') },
-    { text: '{ἐλθὼν προσκύνησεν}', gloss: T('vindo, prostrou-se (Mt 8.2)') },
-    { text: '{ἀναστὰς περιεπάτει}', gloss: T('levantando-se, andava (Mc 2.12)') },
-    { text: '{ἑστῶτα ἐκ δεξιῶν}', gloss: T('de pé à direita (At 7.55)') },
-    { text: '{πεπληρωμένη χάριτος}', gloss: T('cheia de graça (Lc 1.28)') },
-    {
-      text: '{λαβὼν εὐχαριστήσας ἔκλασεν}',
-      gloss: T('tomando, agradecendo, partiu (cadeia tripla; Mc 14.22)'),
-    },
-    { text: '{λυθεὶς ἀπῆλθεν}', gloss: T('tendo sido solto, partiu (passivo anterior)') },
+    { text: 'λαβὼν ἄρτον εὐλογήσας ἔκλασεν καὶ ἔδωκεν αὐτοῖς', translit: 'labōn arton eulogēsas eklasen kai edōken autois', gloss: T('Tomou pão, abençoou, partiu e lhes deu.') },
+    { text: 'ἰδόντες δὲ τὸν ἀστέρα ἐχάρησαν χαρὰν μεγάλην σφόδρα', translit: 'idontes de ton astera echarēsan charan megalēn sphodra', gloss: T('Ao verem a estrela, alegraram-se com imensa alegria.') },
+    { text: 'μακάριοι οἱ μὴ ἰδόντες καὶ πιστεύσαντες', translit: 'makarioi hoi mē idontes kai pisteusantes', gloss: T('Felizes os que não viram e creram.') },
+    { text: 'τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως', translit: 'tē gar chariti este sesōsmenoi dia pisteōs', gloss: T('Pois pela graça estais salvos, por meio da fé.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Particípio aoristo ativo (λύσας e λιπών)'),
-      head: [
-        T('Caso'),
-        { 0: 'λ', 1: 'ύ', 2: 'σ', 3: 'α', 4: 'ς', 5: ' ', 6: '(', 7: '1', 8: 'º', 9: ')' },
-        { 0: 'λ', 1: 'ι', 2: 'π', 3: 'ώ', 4: 'ν', 5: ' ', 6: '(', 7: '2', 8: 'º', 9: ')' },
-      ],
-      rows: [
-        ['Nom. masc.', '{λύσας}', '{λιπών}'],
-        ['Nom. fem.', '{λύσασα}', 'λιποῦσα'],
-        ['Nom. neut.', '{λῦσαν}', 'λιπόν'],
-        ['Gen. masc.', '{λύσαντος}', 'λιπόντος'],
-        ['Gen. fem.', 'λυσάσης', 'λιπούσης'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Particípio aoristo passivo e perfeito'),
-      head: [
-        T('Caso'),
-        {
-          0: 'P',
-          1: 'a',
-          2: 's',
-          3: 's',
-          4: 'i',
-          5: 'v',
-          6: 'o',
-          7: ' ',
-          8: '(',
-          9: 'λ',
-          10: 'υ',
-          11: 'θ',
-          12: 'ε',
-          13: 'ί',
-          14: 'ς',
-          15: ')',
-        },
-        {
-          0: 'P',
-          1: 'e',
-          2: 'r',
-          3: 'f',
-          4: 'e',
-          5: 'i',
-          6: 't',
-          7: 'o',
-          8: ' ',
-          9: '(',
-          10: 'λ',
-          11: 'ε',
-          12: 'λ',
-          13: 'υ',
-          14: 'κ',
-          15: 'ώ',
-          16: 'ς',
-          17: ')',
-        },
-      ],
-      rows: [
-        ['Nom. masc.', '{λυθείς}', '{λελυκώς}'],
-        ['Nom. fem.', '{λυθεῖσα}', '{λελυκυῖα}'],
-        ['Nom. neut.', '{λυθέν}', '{λελυκός}'],
-        ['Gen. masc.', '{λυθέντος}', '{λελυκότος}'],
-      ],
-    },
+    { caption: T('Particípios no nominativo'), head: [T('Tempo e voz'), T('Masculino'), T('Feminino'), T('Neutro'), T('Genitivo masculino')], rows: [[T('aoristo ativo'), 'λύσας', 'λύσασα', 'λῦσαν', 'λύσαντος'], [T('aoristo segundo ativo'), 'λαβών', 'λαβοῦσα', 'λαβόν', 'λαβόντος'], [T('aoristo passivo'), 'λυθείς', 'λυθεῖσα', 'λυθέν', 'λυθέντος'], [T('perfeito ativo'), 'λελυκώς', 'λελυκυῖα', 'λελυκός', 'λελυκότος'], [T('perfeito médio-passivo'), 'λελυμένος', 'λελυμένη', 'λελυμένον', 'λελυμένου']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual particípio é aoristo passivo?'), options: [T('λύσας'), T('λελυμένος'), T('λυθείς')], answer: 2, explanation: T('O {θ} vem do sinal passivo {-θη-}. {λύσας} é ativo e {λελυμένος}, com redobro, é perfeito.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Ponha {λαμβάνω} no particípio aoristo, nominativo masculino singular: ___'), answer: 'λαβών', hint: T('Parte de {ἔλαβον}, sem o aumento.'), explanation: T('Radical {λαβ-} + {-ών}, com acento no final: «tendo tomado».') },
+    { kind: 'choose', prompt: T('Em Efésios 2:8, {ἐστε σεσῳσμένοι} apresenta:'), options: [T('uma ordem'), T('uma ação futura'), T('um estado que resulta de uma ação')], answer: 2, explanation: T('É {εἰμί} no presente com particípio perfeito passivo: «estais salvos».') },
+    { kind: 'match', prompt: T('Ligue o particípio ao verbo do dicionário.'), pairs: [{ a: 'ἰδών', b: 'ὁράω' }, { a: 'ἐλθών', b: 'ἔρχομαι' }, { a: 'εἰπών', b: 'λέγω' }, { a: 'ἀποκριθείς', b: 'ἀποκρίνομαι' }], answer: [0, 1, 2, 3], explanation: T('O particípio usa o radical do aoristo: {εἶδον}, {ἦλθον}, {εἶπον}, {ἀπεκρίθην}.') },
   ],
 };

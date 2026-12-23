@@ -2,155 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 13,
-  section: T('Syntax'),
-  title: T('Connectives: {而}, {但}{是}, {所}{以}, {因}{为}'),
-  subtitle: T('Four words that join clauses, and one of them does two jobs at once'),
-  body: C(`
-## One character, two jobs
+  title: T('Linking sentences: {因为} (yīnwèi), {所以} (suǒyǐ), {但} (dàn), {而} (ér)'),
+  subtitle: T('因为 · 所以 · 但 · 却 · 而'),
+  section: T('The sentence'),
+  bibleRef: ['1JN.4.19', 'JHN.4.24', 'LUK.15.24'],
+  body: C(`In Chinese two sentences can stand side by side with just a comma. When you want to show the relation between them, you use these words.
 
-In English "and" and "but" are different words, and you pick between them without thinking. Chinese has a character that covers both: **{ér}**. It means "and" in one clause and "but" in the next, and it is the **context**, not the form, that decides which one you are reading.
+## Cause and result
 
-The cleanest pair shows this: {ér jīn} is "and now": it adds, it continues. {rán'ér} is "but, however": it interrupts, it corrects what came before. The second uses the same {ér} with a prefix in front, and that alone is enough to turn it into contrast. There is no particle, no inflection, nothing that says "contradiction here"; the position of the rest of the sentence says it.
+{因为} (yīnwèi) is "because" and {所以} (suǒyǐ) is "so, therefore". English uses only one of the two; in Chinese they can come together: {因为他病了，所以他没有来} (yīnwèi tā bìng le, suǒyǐ tā méiyǒu lái) "he did not come because he fell ill". You can also use just one.
 
-So Chinese spends one word less than English on what English spends two words on, and that is why reading the Bible in Chinese forces a decision at every {ér}. A translator who reaches for {ér} out of habit produces a flatter text than the Greek original, which was skilled at opposition.
+The cause may come second, as in 1 John 4:19.
 
-## The explicit "but": {但是}
+## Contrast
 
-When the contrast is strong and deliberate, Chinese uses {dànshì}, two syllables, no possible ambiguity, "but". It is the word of the second plane, written out in full: {wǒ hěn lèi, dànshì wǒ yào qù} is "I am very tired, but I want to go". Compare {wǒ hěn lèi, ér wǒ yào qù}, which is the same idea with {ér} and sounds lighter, more literary.
+{但} (dàn) and {但是} (dànshì) are "but" and open the second sentence. {却} (què) is "yet" and has another place: it stands after the subject, next to the verb. {黑暗却不接受光} (hēi'àn què bù jiēshòu guāng): first "the darkness", then {却} (què).
 
-The practical rule for a reader: ordinary prose, contrast as the main point, {dànshì}. Poetic text, or a line whose neighbours are already full of parallelism, {ér} or {rán'ér}, because there the weight of a two-syllable {dànshì} would break the rhythm.
+## {而} (ér)
 
-Notice the comma: it comes before {dànshì} and before a contrastive {ér}, always. A contrastive connective is a pause, and a pause in Chinese is written with a comma.
+{而} (ér) belongs to the written language. It links verbs or adjectives and can add or oppose, depending on the meaning. {死而复活} (sǐ ér fùhuó) is "to die and live again": there it is a contrast.
 
-## Because and therefore: the fixed pair
+## Careful
 
-**{yīnwèi}** is "because" and **{suǒyǐ}** is "therefore". Both come at the beginning of the clause they govern, and they almost always come together: {yīnwèi} … {suǒyǐ} is a fixed pair, as natural as "because… therefore" in English.
-
-Here the news is good, after all that inversion: English and Chinese agree on this one. "Therefore I am going" and {suǒyǐ} {wǒ} {qù} put the same word in the same place. What differs is the direction: in English "because" is a subordination and "therefore" opens the main clause; in Chinese the two are symmetrical, each opening its own clause. {yīnwèi} {wǒ} {lèi}, {suǒyǐ} {wǒ} {bù} {qù}, "because I am tired, therefore I am not going", is a perfectly well-formed Chinese sentence, with the two connectives in parallel.
-
-And {suǒyǐ} on its own, with no {yīnwèi} in front, is perfectly normal: {suǒyǐ} {wǒ} {dào le}, "therefore I arrived". {yīnwèi} is the one that needs a reason behind it; {suǒyǐ} is the one that can open a sentence on its own.
-
-## Connective, subject, verb
-
-This is the mistake every English speaker makes on their second sentence in Chinese. A connective cannot be dropped into a free position the way an English one can: "because" and "therefore" in Chinese have a fixed place, and that place is **before the subject**.
-
-{yīnwèi} {wǒ} {lèi}, {suǒyǐ} {wǒ} {bù} {qù}.
-
-Connective, subject, verb. The connective precedes the subject, not the verb. Writing {wǒ} {yīnwèi} {lèi} sounds wrong for the same reason {wǒ} {suǒyǐ} {qù} does: you put the preposition after the subject. Anyone translating word for word produces "because I tired" and finds that nothing works, because Greek and English have the syntactic freedom Chinese does not.
-
-Two seconds on punctuation: the comma goes after {yīnwèi}, not before. {yīnwèi} {wǒ} {lèi}, not {yīnwèi}, {wǒ} {lèi}. And the {和合本} punctuates differently from the western convention in several verses containing {yīnwèi}; if your copy has a comma where the other does not, that is neither your mistake nor hers, it is an editorial convention.
-
-The hook that fixes all of it: in John 3:16 the {和合本} opens the verse with the connective. {yīnwèi} {shén} {ài} {shìrén}, "for God so loved the world". The whole verse begins with "because", and "loved" comes three words later. A Greek reader recognises the opening ὅτι; an English reader recognises the "for" at the front. Both languages agree, and Chinese makes it visible on the very first line. And in Proverbs 3:5, {nǐ} {yào} {zhuānxīn} {yǐkào} {Yēhéhuá}, "trust in the LORD", {yǐkào} is the verb, "to lean on": none of this works if the connective does not come in the right place in the clause.`),
+{和} (hé) links nouns. To link sentences do not use {和} (hé): use the comma or one of the words above.`),
   vocab: [
-    V('ér', '而', 'and, but (depends on context)'),
-    V('dànshì', '但是', 'but (explicit contrast)'),
-    V("rán'ér", '然而', 'but, however (formal contrast)'),
-    V('suǒyǐ', '所以', 'therefore, so'),
-    V('yīnwèi', '因为', 'because (comes at the start of the clause)'),
-    V('yǐkào', '倚靠', 'to lean on, to trust in (yǐkào)'),
-    V('lèi', '累', 'tired (lèi)'),
-    V('qù', '去', 'to go (qù)'),
-    V('ài', '爱', 'to love (ài)'),
+    V('因为', '因为', 'because (yīnwèi)'),
+    V('所以', '所以', 'so, therefore (suǒyǐ)'),
+    V('但', '但', 'but (dàn)'),
+    V('但是', '但是', 'but (dànshì)'),
+    V('却', '却', 'yet, however (què)'),
+    V('而', '而', 'and; but (written) (ér)'),
+    V('或', '或', 'or (huò)'),
+    V('死', '死', 'to die (sǐ)'),
+    V('复活', '复活', 'to rise from the dead (fùhuó)'),
+    V('有福', '有福', 'to be blessed (yǒu fú)'),
+    V('虚心', '虚心', 'humble, free of pride (xūxīn)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{ér} means "and" or "but" depending on context; {rán\'ér} forces the contrastive sense.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{dànshì} is the explicit "but" and always follows a comma: {wǒ hěn lèi, dànshì wǒ yào qù}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('{yīnwèi} and {suǒyǐ} open the clause, at the front, and form a fixed pair.'),
-    },
-    {
-      n: '4',
-      text: T('Fixed order: connective, subject, verb — never the connective after the subject.'),
-    },
-    { n: '5', text: T('The comma goes before a contrastive connective and after {yīnwèi}.') },
+    { n: '1', text: T('{因为} (yīnwèi) and {所以} (suǒyǐ) may appear together in one sentence.') },
+    { n: '2', text: T('{但} (dàn) opens the sentence; {却} (què) stands after the subject.') },
+    { n: '3', text: T('{和} (hé) links nouns, not sentences.') },
   ],
   notes: [
-    {
-      label: T('The "and" that turns into "but"'),
-      text: T(
-        '{ér jīn} is "and now", additive; {rán\'ér} is "but, however", cutting. Same character, opposite function — a translator has to choose at every occurrence.',
-      ),
-    },
-    {
-      label: T('Mind the punctuation of the {和合本}'),
-      text: T(
-        'The {和合本} sometimes punctuates differently from the western convention in verses containing {yīnwèi}. Compare two editions before concluding there is an error.',
-      ),
-    },
+    { label: T('The Beatitudes'), text: T('In Matthew 5:3-10 each verse has the same mould: "… {有福了} {因为} (yīnwèi)…". First comes who is blessed, then the reason.') },
   ],
   examples: [
-    {
-      text: '我很累但是我要去',
-      gloss: T('wǒ hěn lèi dànshì wǒ yào qù — I am very tired, but I want to go'),
-    },
-    { text: '因为神爱世人', gloss: T('yīnwèi shén ài shìrén — for God so loved the world') },
-    { text: '所以我今天不去', gloss: T('suǒyǐ wǒ jīntiān bù qù — therefore I am not going today') },
-    { text: '然而他依然来了', gloss: T("rán'ér tā yīrán lái le — but he came all the same") },
+    { text: '虚心的人有福了！因为天国是他们的。', translit: 'Xūxīn de rén yǒu fú le! Yīnwèi tiānguó shì tāmen de.', gloss: T('Blessed are the humble, because the kingdom of heaven is theirs.') },
+    { text: '神是个灵…所以拜他的必须用心灵和诚实拜他。', translit: 'Shén shì gè líng… suǒyǐ bài tā de bìxū yòng xīnlíng hé chéngshí bài tā.', gloss: T('God is spirit; therefore those who worship him must worship him in spirit and sincerity.') },
+    { text: '我这个儿子是死而复活，失而又得的。', translit: 'Wǒ zhège érzi shì sǐ ér fùhuó, shī ér yòu dé de.', gloss: T('This son of mine was dead and lives again, was lost and is found.') },
   ],
   tables: [
-    {
-      caption: T('The four connectives side by side'),
-      head: [T('Word'), T('Gloss'), T('Position'), T('Note')],
-      rows: [
-        [T('{ér}'), T('and / but'), T('front or middle'), T('context decides')],
-        [T('{dànshì}'), T('but'), T('start of the 2nd clause'), T('comma before')],
-        [T('{suǒyǐ}'), T('therefore'), T('start of the clause'), T('comes before the subject')],
-        [T('{yīnwèi}'), T('because'), T('start of the clause'), T('comma after')],
-      ],
-    },
-    {
-      caption: T('The order that cannot be negotiated'),
-      head: [T('Step'), T('Correct form'), T("English speaker's error")],
-      rows: [
-        [T('1st'), T('{yīnwèi} {wǒ} {lèi}'), T('{wǒ} {yīnwèi} {lèi}')],
-        [T('2nd'), T('{suǒyǐ} {wǒ} {bù} {qù}'), T('{wǒ} {suǒyǐ} {bù} {qù}')],
-      ],
-    },
+    { caption: T('Linking words'), head: [T('Word'), T('Meaning'), T('Place')], rows: [['因为 (yīnwèi)', T('because'), T('before the cause')], ['所以 (suǒyǐ)', T('therefore'), T('before the result')], ['但 (dàn)', T('but'), T('at the start of the second sentence')], ['却 (què)', T('yet'), T('after the subject')], ['和 (hé)', T('and, with'), T('between nouns')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {我很累，但是我要去}, which connective is the explicit "but"?'),
-    options: [T('{而}'), T('{所以}'), T('{但是}'), T('{因为}')],
-    answer: 2,
-  },
+  exercise: { kind: 'choose', prompt: T('Where does {却} (què) go in "yet the darkness does not accept the light"?'), options: [T('before 黑暗 (hēi\'àn)'), T('after 黑暗 (hēi\'àn)'), T('at the end of the sentence')], answer: 1, explanation: T('{却} (què) is an adverb: it comes after the subject and before the verb.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Open the clause with the connective: ____神爱世人'),
-      answer: '因为',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the connective to its function'),
-      pairs: [
-        { a: T('{而}'), b: T('and or but, depending on context') },
-        { a: T('{但是}'), b: T('explicit but, with a comma before') },
-        { a: T('{所以}'), b: T('therefore, at the start of the clause') },
-        { a: T('{因为}'), b: T('because, at the start of the clause') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which is the correct order for "I am tired, therefore I am not going"?'),
-      options: [
-        T('{wǒ} {lèi}, {suǒyǐ} {bù} {qù}'),
-        T('{lèi} {wǒ}, {suǒyǐ} {bù} {qù}'),
-        T('{suǒyǐ} {wǒ} {bù} {qù}'),
-        T('{wǒ} {suǒyǐ} {bù} {qù}'),
-      ],
-      answer: 2,
-    },
+    { kind: 'fill', prompt: T('Fill in "therefore", the word that pairs with {因为} (yīnwèi): "因为他病了，___他没有来。"'), answer: '所以', hint: T('It has two characters.'), explanation: T('The first part gives the cause with {因为} (yīnwèi); the second gives the result with {所以} (suǒyǐ).') },
+    { kind: 'choose', prompt: T('Which of these uses {和} (hé) well?'), options: [T('他来和我去 (tā lái hé wǒ qù)'), T('耶稣和门徒 (Yēsū hé méntú)'), T('他病了和没有来 (tā bìng le hé méiyǒu lái)')], answer: 1, explanation: T('{和} (hé) links two nouns. Between two sentences use a comma or another linking word.') },
+    { kind: 'match', prompt: T('Match the word with its meaning.'), pairs: [{ a: '因为 (yīnwèi)', b: T('because') }, { a: '所以 (suǒyǐ)', b: T('therefore') }, { a: '但是 (dànshì)', b: T('but') }, { a: '或 (huò)', b: T('or') }], answer: [0, 1, 2, 3], explanation: T('The first two show cause and result; {但是} (dànshì) shows contrast and {或} (huò) gives a choice.') },
   ],
 };

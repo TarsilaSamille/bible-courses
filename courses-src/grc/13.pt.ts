@@ -3,184 +3,59 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 13,
   title: T('Verbos em -μι'),
-  subtitle: T('δίδωμι, τίθημι, ἵστημι: a classe arcaica'),
+  subtitle: T('δίδωμι, τίθημι, ἵστημι'),
   section: T('O verbo'),
-  body: C(`## A classe mais antiga do verbo grego
+  bibleRef: ['JHN.14.27', 'JHN.3.16', 'JHN.10.11', 'LUK.24.36'],
+  body: C(`Um grupo pequeno e muito usado termina em {-μι}: {δίδωμι} «dar», {τίθημι} «pôr», {ἵστημι} «pôr de pé».
 
-Os verbos em {-μι} são o estrato mais arcaico do verbo grego — e incluem alguns dos mais frequentes do Novo Testamento: {δίδωμι} «dar», {τίθημι} «pôr», {ἵστημι} «pôr de pé / estar de pé», {ἵημι} «enviar, lançar». Eles são atemáticos (como {εἰμί} e {φημί} do cap. 11): o tema se liga direto à desinência, sem vogal temática.
+## O presente
 
-Duas marcas os denunciam: a reduplicação do presente (a sílaba inicial se repete com {ι}: {δι-δω-μι}, {τι-θη-μι}, {ἱ-στη-μι}) e as desinências próprias {-μι, -ς, -σι, -μεν, -τε, -ασι}. A 3ª sg. {-σι} com iota (δίδωσι) contra a 3ª sg. temática {-ει} (λύει) é o teste mais rápido.
+A primeira sílaba se repete com {ι}: {δί-δω-μι}, {τί-θη-μι}. No singular os finais são {-μι}, {-ς}, {-σι(ν)}: {δίδωμι}, {δίδως}, {δίδωσιν}. No plural a vogal fica breve: {δίδομεν}, {δίδοτε}, {διδόασιν}.
 
-## δίδωμι e τίθημι
+## O aoristo com {κ}
 
-Presente de {δίδωμι}: {δίδωμι, δίδως, δίδωσι(ν), δίδομεν, δίδοτε, διδόασι(ν)}. Repare a alternância vocálica: vogal longa no singular ({διδω-}), breve no plural ({διδο-}) — herança indo-europeia conservada. O imperfeito {ἐδίδουν} contrai {ε + ο} em {ου}.
+Em vez de {σ}, dois deles têm {κ} no singular e, no Novo Testamento, em geral também no plural: {ἔδωκα} «dei», {ἔδωκεν} «deu», {ἔθηκα} «pus», {ἔθηκεν} «pôs». A repetição some, porque pertence ao presente.
 
-O aoristo abandona a reduplicação e usa o tema puro + {κα}: {ἔδωκα, ἔδωκας, ἔδωκε(ν), ἐδώκαμεν, ἐδώκατε, ἔδωκαν}. Esse aoristo em {-κα} sem sigma é a terceira assinatura da classe. {τίθημι} segue o mesmo roteiro: {τίθημι, τίθης, τίθησι(ν)} → imperfeito {ἐτίθην} (plural {ἐτίθεμεν}) → aoristo {ἔθηκα}.
+## Os dois aoristos de {ἵστημι}
 
-## ἵστημι: um verbo, dois sentidos
+{ἔστησα} é «pus de pé», com objeto. {ἔστην} é «fiquei de pé», sem objeto: {ἔστη ἐν μέσῳ} «ele ficou de pé no meio».
 
-{ἵστημι} é o caso mais instrutivo. O presente e o aoristo 1º são transitivos («pôr de pé»): {ἵστημι}, {ἔστησα} ({ἔστησεν αὐτόν} «pô-lo de pé»). Mas o aoristo 2º {ἔστην} e o perfeito {ἕστηκα} são intransitivos («estar de pé, manter-se»): {ἔστη} «pôs-se de pé / ficou», {ἕστηκα} «estou de pé».
+## Os compostos
 
-A mesma raiz muda de voz conforme o tempo — fenômeno que os gramáticos chamam de transitividade variável. Em João 8.3 ({ἔστησαν αὐτὴν} «puseram-na de pé») × Atos 7.55 ({ἑστῶτα} «de pé»), o contraste decide a tradução.
-
-## Os verbos em -νυμι
-
-Um subgrupo menor usa o sufixo {-νυ-} no presente: {δείκνυμι} «mostrar» ({δείκνυς, δείκνυσι}), {ἀπόλλυμι} «destruir, perder», {ζεύγνυμι} «jungir». Fora do presente, eles se comportam como verbos regulares: aoristo {ἔδειξα}, futuro {δείξω}. Reconheça o {-νυ-} e trate o resto como tema comum.`),
+Com preposição na frente, surgem verbos muito comuns: {ἀφίημι} «deixar, perdoar», {παραδίδωμι} «entregar», {ἀνίστημι} «levantar».`),
   vocab: [
-    V('δίδωμι', 'δίδωμι', 'dou'),
-    V('δίδως', 'δίδωμι', 'dás'),
-    V('δίδωσι', 'δίδωμι', 'dá'),
-    V('ἔδωκα', 'δίδωμι', 'dei'),
-    V('ἔδωκεν', 'δίδωμι', 'deu'),
-    V('τίθημι', 'τίθημι', 'ponho'),
-    V('τίθησι', 'τίθημι', 'põe'),
-    V('ἔθηκα', 'τίθημι', 'pus'),
-    V('ἵστημι', 'ἵστημι', 'ponho de pé'),
-    V('ἔστησα', 'ἵστημι', 'pus de pé'),
-    V('ἔστη', 'ἵστημι', 'pôs-se de pé'),
-    V('ἕστηκα', 'ἵστημι', 'estou de pé'),
-    V('δείκνυμι', 'δείκνυμι', 'mostro'),
-    V('ἔδειξα', 'δείκνυμι', 'mostrei'),
-    V('ἀπόλλυμι', 'ἀπόλλυμι', 'destruo, perco'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«ἔδωκαν» é aoristo de qual verbo?'),
-    options: [T('δίδωμι (aoristo em -κα)'), T('λύω (aoristo sigmático)'), T('τίθημι'), T('ἵστημι')],
-    answer: 0,
-    hint: T('Tema δο- sem sigma + κα: assinatura -μι.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete a 3ª pessoa do singular do presente: διδώ___ («ele dá»).'),
-      answer: 'σι',
-      hint: T('Desinência própria dos -μι: -σι.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('«ἔστη» (Lc 1.11) é transitivo ou intransitivo?'),
-      options: [
-        T('Intransitivo: «pôs-se de pé» (aoristo 2º)'),
-        T('Transitivo: «pô-lo de pé»'),
-        T('Passivo: «foi posto»'),
-        T('Imperativo: «põe-te!»'),
-      ],
-      answer: 0,
-      hint: T('Aoristo 2º de ἵστημι = intransitivo — regra §4.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada forma à sua classe.'),
-      pairs: [
-        { a: 'διδόασι', b: 'presente -μι' },
-        { a: 'ἔθηκα', b: 'aoristo -κα' },
-        { a: 'ἔδειξα', b: 'aoristo regular' },
-        { a: 'λύουσι', b: 'presente temático' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('δίδωμι', 'δίδωμι', 'dar'),
+    V('τίθημι', 'τίθημι', 'pôr'),
+    V('ἵστημι', 'ἵστημι', 'pôr de pé, ficar de pé'),
+    V('ἀφίημι', 'ἀφίημι', 'deixar, perdoar'),
+    V('παραδίδωμι', 'παραδίδωμι', 'entregar'),
+    V('ἀνίστημι', 'ἀνίστημι', 'levantar, ressuscitar'),
+    V('εἰρήνη', 'εἰρήνη', 'paz'),
+    V('ψυχή', 'ψυχή', 'vida, alma'),
+    V('πρόβατον', 'πρόβατον', 'ovelha'),
+    V('ὑπέρ', 'ὑπέρ', 'por, em favor de (com genitivo)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Três assinaturas dos -μι: reduplicação com ι no presente, desinências próprias (-μι, -ς, -σι), aoristo em -κα sem sigma.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Alternância vocálica: vogal longa no singular ({δίδω-}), breve no plural ({δίδο-}). A 3ª pl. {-ασι} denuncia a classe.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'O aoristo abandona a reduplicação: tema puro + κα ({ἔδωκα}, {ἔθηκα}). Sem reduplicação e com κα, é -μι.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{ἵστημι}: presente/aoristo 1º transitivos; aoristo 2º/perfeito intransitivos. O tempo decide a voz.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Verbos em -νυμι ({δείκνυμι}) só são -μι no presente; fora dele, conjugam-se como regulares ({ἔδειξα}, {δείξω}).',
-      ),
-    },
+    { n: '1', text: T('Presente singular: {-μι}, {-ς}, {-σι(ν)}, com a primeira sílaba repetida.') },
+    { n: '2', text: T('Aoristo com {κ}: {ἔδωκα}, {ἔθηκα}.') },
+    { n: '3', text: T('{ἔστησα}: pus de pé. {ἔστην}: fiquei de pé.') },
   ],
   notes: [
-    {
-      label: T('Limpeza:'),
-      text: T(
-        '{ἀπόλλυμι} «destruir» aparece no presente médio {ἀπόλλυται} «perece» (Jo 3.16: {ἵνα μὴ ἀπόληται}) e no aoristo regular {ἀπώλεσα}. É o -νυμι mais frequente do Novo Testamento.',
-      ),
-    },
-    {
-      label: T('Frequência:'),
-      text: T(
-        '{δίδωμι} e {τίθημι} estão entre os 20 verbos mais frequentes do Novo Testamento. O esforço deste capítulo se paga em toda página.',
-      ),
-    },
+    { label: T('Dois imperativos para guardar'), text: T('{δός} «dá!» vem de {δίδωμι}, e {ἄφες} «deixa! perdoa!» vem de {ἀφίημι}. Os dois são aoristos e estão no Pai-Nosso.') },
   ],
   examples: [
-    { text: '{δίδωσιν αὐτοῖς}', gloss: T('dá-lhes (3ª sg.; Mc 6.41)') },
-    { text: '{ἔδωκεν αὐτοῖς ἐξουσίαν}', gloss: T('deu-lhes autoridade (aoristo; Mc 6.7)') },
-    { text: '{τίθησιν τὴν ψυχήν}', gloss: T('dá a vida (Jo 10.11; lit. «põe a alma»)') },
-    { text: '{ἔθηκεν αὐτὸν}', gloss: T('pô-lo (aoristo; Mc 15.46)') },
-    { text: '{ἔστησεν αὐτὸν}', gloss: T('pô-lo de pé (transitivo)') },
-    { text: '{ἔστη ἐνώπιον}', gloss: T('pôs-se diante (intransitivo; Lc 1.11)') },
-    { text: '{ἕστηκα ἐνώπιον}', gloss: T('estou de pé diante (perfeito; At 26.16)') },
-    { text: '{δεῖξον ἡμῖν}', gloss: T('mostra-nos (aoristo de δείκνυμι; Jo 14.8)') },
-    { text: '{διδόασιν δόματα}', gloss: T('dão dons (3ª pl.; Mt 7.11)') },
+    { text: 'εἰρήνην τὴν ἐμὴν δίδωμι ὑμῖν', translit: 'eirēnēn tēn emēn didōmi hymin', gloss: T('A minha paz vos dou.') },
+    { text: 'τὸν υἱὸν τὸν μονογενῆ ἔδωκεν', translit: 'ton hyion ton monogenē edōken', gloss: T('Deu o Filho único.') },
+    { text: 'ὁ ποιμὴν ὁ καλὸς τὴν ψυχὴν αὐτοῦ τίθησιν ὑπὲρ τῶν προβάτων', translit: 'ho poimēn ho kalos tēn psychēn autou tithēsin hyper tōn probatōn', gloss: T('O bom pastor dá a sua vida pelas ovelhas.') },
+    { text: 'αὐτὸς ἔστη ἐν μέσῳ αὐτῶν', translit: 'autos estē en mesō autōn', gloss: T('Ele mesmo se pôs no meio deles.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Presente ativo de δίδωμι'),
-      head: [T('Pessoa'), T('Forma'), T('Tradução')],
-      rows: [
-        ['1ª sg.', '{δίδωμι}', 'eu dou'],
-        ['2ª sg.', '{δίδως}', 'tu dás'],
-        ['3ª sg.', '{δίδωσι(ν)}', 'ele dá'],
-        ['1ª pl.', '{δίδομεν}', 'nós damos'],
-        ['2ª pl.', '{δίδοτε}', 'vós dais'],
-        ['3ª pl.', '{διδόασι(ν)}', 'eles dão'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Aoristo ativo de δίδωμι e τίθημι'),
-      head: [
-        T('Pessoa'),
-        { 0: 'δ', 1: 'ί', 2: 'δ', 3: 'ω', 4: 'μ', 5: 'ι' },
-        { 0: 'τ', 1: 'ί', 2: 'θ', 3: 'η', 4: 'μ', 5: 'ι' },
-      ],
-      rows: [
-        ['1ª sg.', '{ἔδωκα}', '{ἔθηκα}'],
-        ['2ª sg.', '{ἔδωκας}', '{ἔθηκας}'],
-        ['3ª sg.', '{ἔδωκε(ν)}', '{ἔθηκε(ν)}'],
-        ['1ª pl.', '{ἐδώκαμεν}', '{ἐθήκαμεν}'],
-        ['2ª pl.', '{ἐδώκατε}', '{ἐθήκατε}'],
-        ['3ª pl.', '{ἔδωκαν}', '{ἔθηκαν}'],
-      ],
-    },
-    {
-      caption: T('Tabela 3 — ἵστημι: transitivo × intransitivo'),
-      head: [T('Tempo'), T('Forma'), T('Sentido')],
-      rows: [
-        ['Presente', '{ἵστημι}', 'ponho de pé (trans.)'],
-        ['Aoristo 1º', '{ἔστησα}', 'pus de pé (trans.)'],
-        ['Aoristo 2º', '{ἔστην}', 'pus-me / fiquei (intrans.)'],
-        ['Perfeito', '{ἕστηκα}', 'estou de pé (intrans.)'],
-      ],
-    },
+    { caption: T('O presente em -μι'), head: [T('Pessoa'), 'δίδωμι', 'τίθημι', 'ἵστημι'], rows: [[T('eu'), 'δίδωμι', 'τίθημι', 'ἵστημι'], [T('tu'), 'δίδως', 'τίθης', 'ἵστης'], [T('ele, ela'), 'δίδωσι(ν)', 'τίθησι(ν)', 'ἵστησι(ν)'], [T('nós'), 'δίδομεν', 'τίθεμεν', 'ἵσταμεν'], [T('vós'), 'δίδοτε', 'τίθετε', 'ἵστατε'], [T('eles, elas'), 'διδόασι(ν)', 'τιθέασι(ν)', 'ἱστᾶσι(ν)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{δίδωσιν} quer dizer:'), options: [T('eles dão'), T('ele dá'), T('ele deu')], answer: 1, explanation: T('{-σιν} aqui é o final de «ele». «Eles dão» é {διδόασιν}, e «ele deu» é {ἔδωκεν}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Ponha {δίδωμι} no aoristo, «eu»: ___'), answer: 'ἔδωκα', hint: T('Aumento, sem repetição, e {κ} no lugar do {σ}.'), explanation: T('{ἔ} + {δω} + {κα}: «dei».') },
+    { kind: 'choose', prompt: T('Qual forma quer dizer «fiquei de pé», sem objeto?'), options: [T('ἔστησα'), T('ἔστην'), T('ἵστημι')], answer: 1, explanation: T('{ἔστησα} pede objeto: «pus alguém de pé». {ἵστημι} é presente.') },
+    { kind: 'match', prompt: T('Ligue o verbo ao sentido.'), pairs: [{ a: 'ἀφίημι', b: T('perdoar') }, { a: 'παραδίδωμι', b: T('entregar') }, { a: 'τίθημι', b: T('pôr') }, { a: 'ἀνίστημι', b: T('levantar') }], answer: [0, 1, 2, 3], explanation: T('A preposição da frente muda o sentido: {παρα-} com «dar» forma «entregar», {ἀν-} com «pôr de pé» forma «levantar».') },
   ],
 };

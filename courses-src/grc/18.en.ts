@@ -2,182 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 18,
-  title: T('Future active and middle'),
-  subtitle: T("λύσω, λύσομαι: tomorrow's σ and the middle voice"),
+  title: T('The future and the middle voice'),
+  subtitle: T('λύσω, λύσομαι; ἔσται, ὄψονται'),
   section: T('The verb'),
-  body: C(`## The sigmatic future
+  bibleRef: ['JHN.8.32', 'MAT.1.21', 'MAT.6.21', 'MAT.5.8'],
+  body: C(`The future active is easy to form: a {σ} between the stem and the endings of the present.
 
-The active future joins {σ} to the stem + present endings: {λύσω, λύσεις, λύσει, λύσομεν, λύσετε, λύσουσι(ν)}. It is the Greek verb's most transparent tense: seeing σ between stem and ending, with a short vowel, think future (the aorist has augment; the future never does).
+## Future active
 
-Contracts lengthen before σ (ch. 6): {ἀγαπήσω}, {ποιήσω}, {δηλώσω}. Consonant verbs fuse σ + consonant and lengthen the vowel: the future is contracted, with circumflex — {μένω} → {μενῶ}, {ἀγγέλλω} → {ἀγγελῶ}, {κρίνω} → {κρινῶ}. Facing a circumflexed future, rebuild: {μενῶ} = {μενε-σ-ω}.
+{λύω}, {λύσω} "I will loose", {λύσεις}, {λύσει}. Consonants merge with {σ} as in the aorist, but there is no augment: {γράψω}, {διώξω}, {βαπτίσω}. Contract verbs lengthen the vowel: {ἀγαπήσω}, {ποιήσω}.
 
-## The middle voice: acting for oneself
+## What the middle voice is
 
-The middle voice marks action directed at the subject: direct ({λούομαι} "I wash myself"), indirect ({πορίζομαι} "I acquire for myself") or causative. Present/future middle endings: {-μαι, -σαι, -ται, -μεθα, -σθε, -νται}. Middle future of {λύω}: {λύσομαι, λύσῃ, λύσεται, λυσόμεθα, λύσεσθε, λύσονται}.
+In the active voice the subject acts. In the middle the subject acts and is involved in the action: on, for or in the interest of oneself. The endings are {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}. The future middle is {λύσομαι}.
 
-Many New Testament futures are middle with active sense (deponent futures): {ἔρχομαι} → {ἐλεύσομαι} "I shall come", {γίνομαι} → {γενήσομαι}, {λαμβάνω} → {λήμψομαι}, {ἀκούω} → {ἀκούσομαι}. Never translate reflexively where the lexicon demands active: {ἐλεύσομαι} is "I shall come", never "I shall come myself".
+## Active in the present, middle in the future
 
-## Uses of the future
+Several common verbs have an active present and a future with middle endings, translated as active: {γινώσκω}, {γνώσομαι} "I will know"; {λαμβάνω}, {λήμψομαι} "I will receive"; {ὁράω}, {ὄψομαι} "I will see". {εἰμί} does the same: {ἔσομαι}.
 
-The future predicts ({σώσει τὸν λαόν} "he shall save the people", Matt 1:21), promises ({δώσω} "I shall give"), threatens, and commands solemnly (future as imperative: {ἀγαπήσεις} "you shall love", Matt 22:37 — the commandments). There is also the gnomic future (general truths) and the deliberative ("what shall I do?").
+## A future that commands
 
-{ἔσομαι}, future of {εἰμί} (ch. 11), deserves its own attention: {ἔσται} + dative means "there shall be" ({ἔσται σοι χαρά} "there shall be joy to you", Luke 1:14); {ἔσονται οἱ ἔσχατοι πρῶτοι} "the last shall be first" (Matt 19:30) inverts the world's order in solemn future.`),
+As with English "you shall", the future can be an order: {καλέσεις τὸ ὄνομα αὐτοῦ Ἰησοῦν} "you shall call his name Jesus".`),
   vocab: [
-    V('λύσω', 'λύω', 'I shall loose'),
-    V('λύσει', 'λύω', 'he shall loose'),
-    V('λύσομαι', 'λύω', 'I shall loose (mid.)'),
-    V('λύσεται', 'λύω', 'he shall loose (mid.)'),
-    V('σώσει', 'σῴζω', 'he shall save'),
-    V('δώσω', 'δίδωμι', 'I shall give'),
-    V('ἐλεύσομαι', 'ἔρχομαι', 'I shall come'),
-    V('λήμψομαι', 'λαμβάνω', 'I shall take'),
-    V('γενήσεται', 'γίνομαι', 'it shall happen'),
-    V('μενῶ', 'μένω', 'I shall remain'),
-    V('ἀγγελῶ', 'ἀγγέλλω', 'I shall announce'),
-    V('κρινῶ', 'κρίνω', 'I shall judge'),
-    V('ἔσται', 'εἰμί', 'he shall be, there shall be'),
-    V('ἔσονται', 'εἰμί', 'they shall be'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"λύσουσι" is future (not aorist) because…'),
-    options: [
-      T('It has σ and no augment'),
-      T('It ends in -ουσι'),
-      T('It follows ἵνα'),
-      T('It is a contracted form'),
-    ],
-    answer: 0,
-    hint: T('σ with no augment = future — rule §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the 3rd singular middle future: λύσε___ ("he shall loose").'),
-      answer: 'ται',
-      hint: T('Middle endings: -μαι, -σαι, -ται…'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"ἐλεύσομαι" translates "I shall come" (not "I shall come myself") because…'),
-      options: [
-        T('It is deponent future: middle form, active sense'),
-        T('The subject is plural'),
-        T('The augment is missing'),
-        T('It is aorist, not future'),
-      ],
-      answer: 0,
-      hint: T('Middle futures of deponent verbs = active sense — rule §4.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each form to its tense/voice.'),
-      pairs: [
-        { a: 'λύσει', b: 'futuro ativo' },
-        { a: 'λύσεται', b: 'futuro médio' },
-        { a: 'ἔλυσε', b: 'aoristo' },
-        { a: 'μενῶ', b: 'futuro contraído' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('ἐλευθερόω', 'ἐλευθερόω', 'to set free'),
+    V('λαμβάνω', 'λαμβάνω', 'to take, to receive'),
+    V('λαός', 'λαός', 'people'),
+    V('θησαυρός', 'θησαυρός', 'treasure'),
+    V('ἐκεῖ', 'ἐκεῖ', 'there'),
+    V('ὅπου', 'ὅπου', 'where'),
+    V('ὄψομαι', 'ὁράω', 'I will see'),
+    V('γνώσομαι', 'γινώσκω', 'I will know'),
+    V('ἀπό', 'ἀπό', 'from (with genitive)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Future = stem + σ + present endings. No augment, ever. σ with a short vowel betrays the tense.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Liquids fuse the σ away: contracted future with circumflex ({μενῶ}, {ἀγγελῶ}). Contracts lengthen but keep σ ({ἀγαπήσω}).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Middle voice = action for the subject. Endings: -μαι, -σαι, -ται, -μεθα, -σθε, -νται.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Middle futures with active sense ({ἐλεύσομαι}, {λήμψομαι}) translate as active. The lexicon rules.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{ἔσται} + dative = "there shall be" ({ἔσται σοι}). The future also commands solemnly ({ἀγαπήσεις}).',
-      ),
-    },
+    { n: '1', text: T('Future active: stem + {σ} + present endings, no augment.') },
+    { n: '2', text: T('Future middle: stem + {σ} + {-ομαι}, {-ῃ}, {-εται}…') },
+    { n: '3', text: T('If the future is only middle, translate it as active: {ὄψονται} "they will see".') },
   ],
   notes: [
-    {
-      label: T('Fine distinction:'),
-      text: T(
-        '{λύσει} (future, "he shall loose") vs {λῦσαι} (aorist infinitive, "to have loosed") vs {λύσῃ} (subjunctive/middle future). Diphthong and context decide — read the whole sentence before parsing.',
-      ),
-    },
-    {
-      label: T('Full middle voice:'),
-      text: T(
-        'This chapter opens the middle voice through the future; middle present and imperfect use the same endings ({λύομαι, ἐλυόμην}). The full middle-passive system closes in chs. 19–20.',
-      ),
-    },
+    { label: T('Verbs in {λ}, {μ}, {ν}, {ρ}'), text: T('If the stem ends in {λ}, {μ}, {ν} or {ρ}, the future usually shows no {σ} and is conjugated like {ποιῶ}: {μένω} "I remain", {μενῶ} "I will remain". The accent tells the two apart.') },
   ],
   examples: [
-    { text: '{σώσει τὸν λαὸν}', gloss: T('he shall save the people (Matt 1:21; future of σῴζω)') },
-    { text: '{πιστεύσουσιν}', gloss: T('they shall believe (3rd pl.; Mark 16:17)') },
-    { text: '{ἀγαπήσεις}', gloss: T('you shall love (future-imperative; Matt 22:37)') },
-    { text: '{ἔσονται πρῶτοι ἔσχατοι}', gloss: T('the first shall be last (Matt 19:30)') },
-    { text: '{ἐλεύσομαι πρὸς ὑμᾶς}', gloss: T('I shall come to you (deponent future)') },
-    { text: '{λήμψεται μισθόν}', gloss: T('he shall receive a reward (Matt 10:41)') },
-    { text: '{μενῶ μεθ᾽ ὑμῶν}', gloss: T('I shall remain with you (contracted future)') },
-    { text: '{κρινῶ ζῶντας}', gloss: T('I shall judge the living (future of κρίνω)') },
-    { text: '{γενήσεται}', gloss: T('it shall happen (middle future of γίνομαι)') },
-    { text: '{δώσω σοι}', gloss: T('I shall give you (future; Matt 16:19)') },
+    { text: 'καὶ ἡ ἀλήθεια ἐλευθερώσει ὑμᾶς', translit: 'kai hē alētheia eleutherōsei hymas', gloss: T('And the truth will set you free.') },
+    { text: 'αὐτὸς γὰρ σώσει τὸν λαὸν αὐτοῦ', translit: 'autos gar sōsei ton laon autou', gloss: T('For he will save his people.') },
+    { text: 'ἐκεῖ ἔσται καὶ ἡ καρδία σου', translit: 'ekei estai kai hē kardia sou', gloss: T('There your heart will be also.') },
+    { text: 'αὐτοὶ τὸν θεὸν ὄψονται', translit: 'autoi ton theon opsontai', gloss: T('They will see God.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Active future of λύω'),
-      head: [T('Person'), T('Form'), T('Translation')],
-      rows: [
-        ['1ª sg.', '{λύσω}', 'libertarei'],
-        ['2ª sg.', '{λύσεις}', 'libertarás'],
-        ['3ª sg.', '{λύσει}', 'libertará'],
-        ['1ª pl.', '{λύσομεν}', 'libertaremos'],
-        ['2ª pl.', '{λύσετε}', 'libertareis'],
-        ['3ª pl.', '{λύσουσι(ν)}', 'libertarão'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Middle future of λύω'),
-      head: [T('Person'), T('Form'), T('Translation')],
-      rows: [
-        ['1ª sg.', '{λύσομαι}', 'libertar-me-ei'],
-        ['2ª sg.', '{λύσῃ}', 'libertar-te-ás'],
-        ['3ª sg.', '{λύσεται}', 'libertar-se-á'],
-        ['1ª pl.', '{λυσόμεθα}', 'libertar-nos-emos'],
-        ['2ª pl.', '{λύσεσθε}', 'libertar-vos-eis'],
-        ['3ª pl.', '{λύσονται}', 'libertar-se-ão'],
-      ],
-    },
-    {
-      caption: T('Table 3 — Contracted futures (liquids)'),
-      head: [T('Present'), T('Future'), T('Meaning')],
-      rows: [
-        ['{μένω}', '{μενῶ}', 'permanecerei'],
-        ['{ἀγγέλλω}', '{ἀγγελῶ}', 'anunciarei'],
-        ['{κρίνω}', '{κρινῶ}', 'julgarei'],
-        ['{σπείρω}', '{σπερῶ}', 'semearei'],
-      ],
-    },
+    { caption: T('The future'), head: [T('Person'), T('Active'), T('Middle'), 'ὁράω'], rows: [[T('I'), 'λύσω', 'λύσομαι', 'ὄψομαι'], [T('you (one)'), 'λύσεις', 'λύσῃ', 'ὄψῃ'], [T('he, she, it'), 'λύσει', 'λύσεται', 'ὄψεται'], [T('we'), 'λύσομεν', 'λυσόμεθα', 'ὀψόμεθα'], [T('you (several)'), 'λύσετε', 'λύσεσθε', 'ὄψεσθε'], [T('they'), 'λύσουσι(ν)', 'λύσονται', 'ὄψονται']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{ὄψονται}, from {ὁράω}, is:'), options: [T('future middle, "they will see"'), T('future active, "they will see"'), T('present middle, "they see themselves"')], answer: 0, explanation: T('The ending {-ονται} is middle, though the translation is active. The present of {ὁράω} has another stem.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Put {γράφω} in the future active, "I": ___'), answer: 'γράψω', hint: T('{φ} + {σ} are written with a single letter.'), explanation: T('{φσ} gives {ψ}, and there is no augment: "I will write".') },
+    { kind: 'choose', prompt: T('Which form means "he will set free"?'), options: [T('ἐλευθερώσει'), T('ἐλευθεροῖ'), T('ἠλευθέρωσεν')], answer: 0, explanation: T('The future has {σ} and no augment. The others are present and aorist.') },
+    { kind: 'match', prompt: T('Match the present with the future.'), pairs: [{ a: 'λαμβάνω', b: 'λήμψομαι' }, { a: 'γινώσκω', b: 'γνώσομαι' }, { a: 'ὁράω', b: 'ὄψομαι' }, { a: 'εἰμί', b: 'ἔσομαι' }], answer: [0, 1, 2, 3], explanation: T('All four have a future with middle endings and an active translation.') },
   ],
 };

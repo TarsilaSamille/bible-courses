@@ -2,82 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  section: T('Fonética'),
-  title: T('Sem espaços: onde acaba a palavra'),
-  subtitle: T('Três caracteres formam quase sempre uma palavra, e o contexto decide'),
-  body: C(`## O problema
+  title: T('Sem espaços entre as palavras'),
+  subtitle: T('起初，神创造天地。'),
+  section: T('Escrita e sons'),
+  bibleRef: ['GEN.1.1', 'JHN.14.6'],
+  body: C(`O chinês não separa as palavras com espaço: {神创造天地} (Shén chuàngzào tiāndì) «Deus cria céu e terra». Quem lê precisa descobrir onde cada palavra acaba.
 
-O Mandarin é escrito sem espaços entre palavras. Um principiante vê {我爱你} e não sabe se isso é uma palavra, duas ou três. A boa notícia: na prática, **quase todas as palavras têm dois ou três caracteres**, e em geral se agrupam de dois em dois.
+## Uma ou duas sílabas
 
-{Mā ma} são dois caracteres e uma palavra: "mãe". {Chī fàn} também: "comer". A dificuldade aparece nas palavras de quatro ou mais caracteres, como {Shàngchuán}, e é aí que o vocabulário salva: se você reconhece os componentes, reconhece a palavra.
+As palavras muito comuns costumam ter um caractere: {神} (Shén) «Deus», {爱} (ài) «amar», {道} (dào) «caminho, Palavra». Muitas outras têm dois: {生命} (shēngmìng) «vida», {创造} (chuàngzào) «criar», {门徒} (méntú) «discípulo».
 
-## Três regras que resolvem o caso comum
+## Juntar sentidos
 
-A primeira: {wǒ}, "eu", {nǐ}, "você", e {tā}, "ele", são palavras de um só caractere, e quase todo o resto se agrupa em pares. A segunda: locução e palavra composta de quatro caracteres separam-se em dois pares, como {xīn ài}, "amor genuíno", ou {měi lì}, "beleza". A terceira: não existe separação entre {的} e o que vem antes. {wǒ} + {的} + {shū} é "o meu livro", e o {的} é uma partícula de vínculo, como um "de" português colado.
+Nas palavras de dois caracteres, o sentido das partes ajuda. {天使} (tiānshǐ) «anjo» é {天} (tiān) «céu» mais {使} (shǐ) «enviado». {道路} (dàolù) «caminho» junta dois caracteres de sentido próximo.
 
-## Números, nomes e títulos na leitura da Bíblia
+## Nomes próprios
 
-Números de versículo e referências são um alívio: {约翰} {3} {16} lê-se "Yīnyà sān shíliù", e a pessoa que procura passa direto. Já os nomes próprios compostos, como o de Israel, e os títulos podem demorar mais: muitos começam por {主}, que é o nome de Deus. Decore-se os nomes em bloco, e não caractere solto.`),
+Nos nomes estrangeiros, os caracteres valem só pelo som: {耶稣} (Yēsū) «Jesus», {约翰} (Yuēhàn) «João». Não procure sentido em cada parte. O pinyin usa maiúscula; o caractere não muda.
+
+## A pontuação ajuda
+
+A vírgula {，} separa partes da frase. A vírgula de lista {、} separa coisas da mesma lista: {道路、真理、生命} (dàolù, zhēnlǐ, shēngmìng). O ponto final é um pequeno círculo: {。}.`),
   vocab: [
-    V('wǒ', '我', 'eu (wǒ)'),
-    V('ài', '爱', 'amar (ài)'),
-    V('nǐ', '你', 'você (nǐ)'),
-    V('tā', '他', 'ele (tā)'),
-    V('的', '的', 'partícula de vínculo (de)'),
-    V('shū', '书', 'livro (shū)'),
-    V('fàn', '吃饭', 'comer (chī fàn)'),
-    V('约翰', '约翰', 'João (Yuēhàn)'),
-    V('主', '主', 'Senhor; dono (zhǔ)'),
+    V('神', '神', 'Deus (Shén)'),
+    V('爱', '爱', 'amar, amor (ài)'),
+    V('道', '道', 'caminho, Palavra (dào)'),
+    V('起初', '起初', 'no princípio (qǐchū)'),
+    V('创造', '创造', 'criar (chuàngzào)'),
+    V('天地', '天地', 'céu e terra (tiāndì)'),
+    V('天使', '天使', 'anjo (tiānshǐ)'),
+    V('门徒', '门徒', 'discípulo (méntú)'),
+    V('生命', '生命', 'vida (shēngmìng)'),
+    V('真理', '真理', 'verdade (zhēnlǐ)'),
+    V('耶稣', '耶稣', 'Jesus (Yēsū)'),
   ],
   rules: [
-    { n: '1', text: T('Palavras têm quase sempre dois ou três caracteres.') },
-    { n: '2', text: T('{我} {你} {他} são palavras de um só caractere; o resto, em pares.') },
-    { n: '3', text: T('A partícula {的} liga sem espaço: {wǒ de shū} = "o meu livro".') },
-    { n: '4', text: T('Palavras de quatro caracteres normalmente se dividem em dois pares.') },
+    { n: '1', text: T('Não há espaço entre as palavras; a maioria tem um ou dois caracteres.') },
+    { n: '2', text: T('Nos nomes estrangeiros, os caracteres indicam o som.') },
+    { n: '3', text: T('{、} separa itens de uma lista; {，} separa partes da frase.') },
   ],
   notes: [
-    {
-      label: T('O pinyin ajuda a separar'),
-      text: T(
-        'As edições com pinyin separam cada sílaba — {shàng} {chuán} — o que mostra onde acaba a sílaba e, com o hábito, onde acaba a palavra.',
-      ),
-    },
+    { label: T('Como achar o corte'), text: T('Marque primeiro o que já conhece, como {神} (Shén) e {耶稣} (Yēsū). O que sobra entre duas palavras conhecidas costuma ser uma palavra de dois caracteres.') },
   ],
   examples: [
-    { text: '妈妈', gloss: T('mā ma — mãe (dois dos mesmos caracteres)') },
-    { text: '我的书', gloss: T('wǒ de shū — o meu livro') },
-    { text: '吃饭', gloss: T('chī fàn — comer') },
-    { text: '爱心', gloss: T('xīn ài — amor genuíno') },
+    { text: '起初，神创造天地。', translit: 'Qǐchū, Shén chuàngzào tiāndì.', gloss: T('No princípio, Deus criou o céu e a terra.') },
+    { text: '太初有道，道与神同在，道就是神。', translit: 'Tàichū yǒu Dào, Dào yǔ Shén tóng zài, Dào jiù shì Shén.', gloss: T('No princípio havia a Palavra; a Palavra estava com Deus; a Palavra era Deus.') },
+    { text: '有一个人，是从神那里差来的，名叫约翰。', translit: 'Yǒu yī gè rén, shì cóng Shén nàlǐ chāi lái de, míng jiào Yuēhàn.', gloss: T('Houve um homem enviado da parte de Deus, chamado João.') },
   ],
   tables: [
-    {
-      caption: T('Onde acaba a palavra'),
-      head: [T('Escrito'), T('Separado'), T('Significado')],
-      rows: [
-        [T('{我爱你}'), T('{wǒ} {ài} {nǐ}'), T('eu amo você — três palavras')],
-        [T('{吃饭}'), T('{chī} {fàn}'), T('comer — uma palavra')],
-        [T('{我的书}'), T('{wǒ} {的} {shū}'), T('o meu livro — três palavras')],
-      ],
-    },
+    { caption: T('Gênesis 1.1, palavra por palavra'), head: [T('Palavra'), 'Pinyin', T('Sentido')], rows: [['起初', 'qǐchū', T('no princípio')], ['神', 'Shén', T('Deus')], ['创造', 'chuàngzào', T('criar')], ['天地', 'tiāndì', T('céu e terra')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {我的书}, o que é {的}?'),
-    options: [T('Um verbo'), T('Uma partícula de vínculo'), T('Um pronome'), T('Um numeral')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('Qual é o corte certo de {耶稣爱门徒} (Yēsū ài méntú) «Jesus ama os discípulos»?'), options: [T('耶 / 稣爱 / 门徒'), T('耶稣 / 爱 / 门徒'), T('耶稣 / 爱门 / 徒')], answer: 1, explanation: T('{耶稣} (Yēsū) e {门徒} (méntú) têm dois caracteres cada um; {爱} (ài) é uma palavra sozinha.') },
   exercises: [
-    { kind: 'fill', prompt: T('Complete "amar": 吃____ (comer) e ____爱 (amar)'), answer: '饭' },
-    {
-      kind: 'match',
-      prompt: T('Ligue a palavra ao sentido'),
-      pairs: [
-        { a: T('{我}'), b: T('eu') },
-        { a: T('{书}'), b: T('livro') },
-        { a: T('{吃饭}'), b: T('comer') },
-        { a: T('{主}'), b: T('Senhor; dono') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Complete Gênesis 1.1 com «criar»: «起初，神___天地。»'), answer: ['创造', '創造'], hint: T('É uma palavra de dois caracteres.'), explanation: T('{创造} (chuàngzào) fica entre quem age, {神} (Shén), e aquilo que é feito, {天地} (tiāndì).') },
+    { kind: 'choose', prompt: T('O que o sinal {、} separa em {道路、真理、生命} (dàolù, zhēnlǐ, shēngmìng)?'), options: [T('duas frases completas'), T('itens de uma lista'), T('as sílabas de uma palavra')], answer: 1, explanation: T('São três nomes seguidos na mesma lista.') },
+    { kind: 'match', prompt: T('Ligue a palavra ao sentido.'), pairs: [{ a: '天使 (tiānshǐ)', b: T('anjo') }, { a: '门徒 (méntú)', b: T('discípulo') }, { a: '真理 (zhēnlǐ)', b: T('verdade') }, { a: '生命 (shēngmìng)', b: T('vida') }], answer: [0, 1, 2, 3], explanation: T('As quatro têm dois caracteres e funcionam como uma palavra só.') },
   ],
 };

@@ -2,96 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
-  section: T('Pronomes'),
   title: T('Pronomes e demonstrativos'),
-  subtitle: T('O Mandarin economiza como o português — e é isso que o torna difícil de ler'),
-  body: C(`## Três pronomes, um só
+  subtitle: T('我 · 你 · 他 · 这 · 那'),
+  section: T('Pronomes e perguntas'),
+  bibleRef: ['JHN.8.12', 'JHN.1.2', 'MAT.5.13'],
+  body: C(`Os pronomes são poucos e não mudam de forma. {我} (wǒ) serve para «eu» e para «me»; {他} (tā) serve para «ele» e «o».
 
-O chinês tem {wǒ} (eu), {nǐ} (você) e {tā} (ele). Não há distinção de gênero nem de formalidade: o "você" respeitoso é o mesmo {nǐ}, e a distinção está no verbo.
+## As pessoas
 
-O ponto que complica a leitura é que **o pronome costuma ser omitido**. Em {tā shì shīfu}, "ele é professor", o sujeito pode ser omitido se o contexto já disse quem é. O português obriga; o Mandarin dispensa. Lendo um versículo, o grupo {chū} {qù} por si só não diz "quem", e a leitura bíblica está cheia de sujeito omitido.
+{我} (wǒ) «eu», {你} (nǐ) «tu, você», {他} (tā) «ele», {她} (tā) «ela», {它} (tā) «isso» (coisa ou animal). Os três últimos soam igual e só se distinguem na escrita. {您} (nín) é o «você» de respeito na fala moderna.
 
-## Demonstrativos: onde, não qual
+## O plural
 
-Os demonstrativos são {zhè} (este, perto) e {nà} (esse, longe), e vêm depois do substantivo: {zhè} {běn} {shū} é "este livro", literalmente "livro-este". Não há artigo nem gênero, e {zhè} {shān} e {nà} {shān} são "esta montanha" e "aquela montanha".
+Junta-se {们} (men): {我们} (wǒmen) «nós», {你们} (nǐmen) «vós, vocês», {他们} (tāmen) «eles». {们} (men) vai com pessoas, não com coisas, e não se usa junto de número: {两个人} (liǎng gè rén), sem {们} (men).
 
-A posição importa porque {zhè} {zhè} também significa "isto é": {wǒ} {zhè} {zhè} {shì} {shuō} {de} quer dizer "isto é o que estou a dizer".
+## Este e aquele
 
-## A omissão do sujeito nos Salmos
+{这} (zhè) é «este» e {那} (nà) é «aquele». Vêm antes do classificador, e o classificador antes do nome: {这个人} (zhège rén) «esta pessoa», {那本书} (nà běn shū) «aquele livro». Com {些} (xiē) vira plural: {这些人} (zhèxiē rén) «estas pessoas».
 
-Os Salmos são o caso mais duro. Salmos como o 23 são quase todos sintagmas nominais sem verbo explícito, e em Mandarin isso produz frases que parecem incompletas ao olho português. Reconhecer a omissão do sujeito e do verbo é o que separa quem está a ler de quem está a decorar caracteres.`),
+Na Bíblia o classificador pode faltar: {这道} (zhè dào) «esta Palavra», {那光} (nà guāng) «aquela luz».
+
+## Aqui e lá
+
+{这里} (zhèlǐ) é «aqui» e {那里} (nàlǐ) é «ali, lá».`),
   vocab: [
-    V('wǒ', '我', 'eu (wǒ)'),
-    V('nǐ', '你', 'você (nǐ)'),
-    V('tā', '他', 'ele; ela (tā)'),
-    V('zhè', '这', 'este, perto (zhè)'),
-    V('nà', '那', 'esse, longe (nà)'),
-    V('shì', '是', 'ser (shì)'),
-    V('出去', '出去', 'sair (chūqù)'),
-    V('shān', '山', 'montanha (shān)'),
-    V('主', '主', 'Senhor (zhǔ)'),
+    V('我', '我', 'eu, me (wǒ)'),
+    V('你', '你', 'tu, você (nǐ)'),
+    V('他', '他', 'ele, o (tā)'),
+    V('她', '她', 'ela, a (tā)'),
+    V('我们', '我们', 'nós (wǒmen)'),
+    V('你们', '你们', 'vós, vocês (nǐmen)'),
+    V('他们', '他们', 'eles (tāmen)'),
+    V('自己', '自己', 'si mesmo (zìjǐ)'),
+    V('这', '这', 'este, esta (zhè)'),
+    V('那', '那', 'aquele, aquela (nà)'),
+    V('这里', '这里', 'aqui (zhèlǐ)'),
+    V('光', '光', 'luz (guāng)'),
   ],
   rules: [
-    { n: '1', text: T('O pronome do sujeito é omitido quando o contexto já o diz.') },
-    { n: '2', text: T('Não há gênero nem pessoa formal: {tā} serve para ele e para ela.') },
-    {
-      n: '3',
-      text: T('Os demonstratives vêm DEPOIS do substantivo: {zhè běn shū} = "este livro".'),
-    },
-    { n: '4', text: T('{zhè zhè} também significa "isto é": {wǒ zhè zhè shì shuō de}.') },
+    { n: '1', text: T('O pronome tem a mesma forma como sujeito e como objeto.') },
+    { n: '2', text: T('{这} (zhè) ou {那} (nà) + classificador + nome.') },
+    { n: '3', text: T('{们} (men) marca o plural de pronomes e de pessoas, sem número junto.') },
   ],
   notes: [
-    {
-      label: T('Omitir não é opcional'),
-      text: T(
-        'Quando o sujeito é omitido e nada antes o identificou, a frase fica realmente ambígua. Nos Salmos isso acontece a cada versículo, e é por isso que o estudo de Salmos em chinês começa pela gramática e não pelo texto.',
-      ),
-    },
+    { label: T('Deus e os animais'), text: T('A versão União, em caracteres simplificados, usa {他} (tā) também para Deus. Para animais, esta edição escreve {牠} (tā), que se lê do mesmo jeito.') },
   ],
   examples: [
-    { text: '他是老师', gloss: T('tā shì lǎoshī — ele é professor') },
-    { text: '这本书', gloss: T('zhè běn shū — este livro') },
-    { text: '那山', gloss: T('nà shān — aquela montanha') },
-    { text: '我这就是', gloss: T('wǒ zhè jiù shì — isto é o que eu digo') },
+    { text: '这道太初与神同在。', translit: 'Zhè Dào tàichū yǔ Shén tóng zài.', gloss: T('Esta Palavra, no princípio, estava com Deus.') },
+    { text: '我是世界的光。', translit: 'Wǒ shì shìjiè de guāng.', gloss: T('Eu sou a luz do mundo.') },
+    { text: '你们是世上的盐。', translit: 'Nǐmen shì shìshàng de yán.', gloss: T('Vós sois o sal da terra.') },
+    { text: '我爱这本书。', translit: 'Wǒ ài zhè běn shū.', gloss: T('Eu amo este livro.') },
   ],
   tables: [
-    {
-      caption: T('Onde o pronome aparece e onde some'),
-      head: [T('Frase'), T('Com pronome'), T('Sem pronome')],
-      rows: [
-        [T('afirmação'), T('{wǒ shì shīfu} eu sou professor'), T('{wǒ} é obrigatório')],
-        [T('pergunta'), T('{nǐ shì lǎoshī ma} você é professor?'), T('{nǐ} é obrigatório')],
-        [T('resposta'), T('{shì de} sim'), T('{shì} basta: o sujeito vem do contexto')],
-      ],
-    },
+    { caption: T('Pronomes pessoais'), head: [T('Pessoa'), 'Singular', 'Plural'], rows: [[T('1.ª'), '我 (wǒ)', '我们 (wǒmen)'], [T('2.ª'), '你 (nǐ)', '你们 (nǐmen)'], [T('3.ª, masculino ou misto'), '他 (tā)', '他们 (tāmen)'], [T('3.ª, feminino'), '她 (tā)', '她们 (tāmen)']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {这本书}, o que {这} faz?'),
-    options: [
-      T('Vem antes do substantivo, como artigo'),
-      T('Vem depois do substantivo, a apontar'),
-      T('É um verbo'),
-      T('É um numeral'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('«Este livro» é:'), options: [T('这本书 (zhè běn shū)'), T('书这本 (shū zhè běn)'), T('这书本 (zhè shū běn)')], answer: 0, explanation: T('O demonstrativo vem primeiro, depois o classificador, depois o nome.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "ele" com o pronome: ____ 是 老师 (ele é professor)'),
-      answer: '他',
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o pronome à pessoa'),
-      pairs: [
-        { a: T('{我}'), b: T('eu') },
-        { a: T('{你}'), b: T('você') },
-        { a: T('{他}'), b: T('ele; ela') },
-        { a: T('{这}'), b: T('este (perto)') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Complete Mateus 5.14 com «vós»: «___是世上的光。»'), answer: ['你们', '你們'], hint: T('Dois caracteres; o segundo marca o plural.'), explanation: T('Jesus fala a várias pessoas, por isso o pronome leva {们} (men).') },
+    { kind: 'choose', prompt: T('Como se distinguem {他} (tā) e {她} (tā)?'), options: [T('só na escrita'), T('pelo tom'), T('pela posição na frase')], answer: 0, explanation: T('As duas se leem do mesmo jeito. {她} (tā) tem {女} (nǚ) «mulher» à esquerda.') },
+    { kind: 'match', prompt: T('Ligue o pronome ao sentido.'), pairs: [{ a: '我们 (wǒmen)', b: T('nós') }, { a: '他们 (tāmen)', b: T('eles') }, { a: '这里 (zhèlǐ)', b: T('aqui') }, { a: '自己 (zìjǐ)', b: T('si mesmo') }], answer: [0, 1, 2, 3], explanation: T('{们} (men) aparece nos dois plurais, e {这} (zhè) «este» aparece em «aqui».') },
   ],
 };

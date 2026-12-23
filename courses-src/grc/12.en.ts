@@ -2,196 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 12,
-  title: T('Irregular verbs'),
-  subtitle: T('εἰμί, οἶδα, φημί: the three you will meet daily'),
+  title: T('Four irregular verbs: εἰμί, οἶδα, φημί, ἔρχομαι'),
+  subtitle: T('ἦν, οἶδα, ἔφη, ἔρχεται'),
   section: T('The verb'),
-  body: C(`## Why the most-used are the strangest
+  bibleRef: ['JHN.1.10', 'JHN.9.25', 'JHN.4.25', 'JHN.14.3'],
+  body: C(`These verbs depart from the {λύω} pattern and appear everywhere.
 
-In languages, the most frequent verbs are the most irregular — through sheer use they resist regularization ("to be", "to go" in English; ser/estar/ir in Portuguese). Greek is no different: {εἰμί} "to be", {οἶδα} "to know" and {φημί} "to say" escape the paradigms, and precisely therefore appear on nearly every New Testament page. Memorizing all three is the course's highest-yield investment.
+## {εἰμί} in the past and the future
 
-## εἰμί: to be
+The imperfect is {ἤμην}, {ἦς}, {ἦν}, {ἦμεν}, {ἦτε}, {ἦσαν}: "I was, you were". This verb has no aorist; {ἦν} is simply "was". The future is {ἔσομαι} "I will be", {ἔσται} "he will be", {ἔσονται} "they will be".
 
-{εἰμί} is athematic: it joins stem directly to endings, with no thematic vowel. Present: {εἰμί, εἶ, ἐστί(ν), ἐσμέν, ἐστέ, εἰσί(ν)}. Note that {ἐστί} loses its accent in certain positions (turning enclitic), a pronunciation detail manuscripts record inconsistently.
+## {οἶδα}
 
-The imperfect uses temporal augment on the {ἐσ-} stem: {ἤμην, ἦς, ἦν, ἦμεν, ἦτε, ἦσαν}. {ἦν} ("was") opens John's prologue ({ἐν ἀρχῇ ἦν ὁ λόγος}) and countless narratives. The future is {ἔσομαι} — a middle form with active sense, heralding the middle voice of ch. 17.
+It means "I know". The form is a perfect but the meaning is present: {οἶδα}, {οἶδας}, {οἶδεν}, {οἴδαμεν}, {οἴδατε}, {οἴδασιν}.
 
-For reference: imperative {ἔστω} "let it be!" (3rd sg.; Matt 5:37), infinitive {εἶναι}, participle {ὤν, οὖσα, ὄν} ("being" — crucial in reading, ch. 21).
+## {φημί}
 
-## οἶδα: the perfect with present sense
+This is another verb for "say". You mostly meet {φησίν} "he says" and {ἔφη} "he said".
 
-{οἶδα} "I know" is, in form, a perfect (root {ἰδ-} lengthened to {οι-}): but it means present, because "to have seen" equals "to know". Paradigm: {οἶδα, οἶδας, οἶδε(ν), οἴδαμεν, οἴδατε, οἴδασι(ν)}. The pluperfect {ᾔδη} "I knew" and future {εἰδήσω} "I shall know" complete the picture.
+## {ἔρχομαι}
 
-The logic "perfect = resulting present state" returns in ch. 15 for all verbs. {οἶδα} is the limiting case: so lexicalized as a present that it grew its own future. Keep the formula: to see (aorist {εἶδον}) → to have seen = to know ({οἶδα}).
-
-## φημί: saying in direct discourse
-
-{φημί} "I say, affirm" is athematic in the present: {φημί, φῄς, φησί(ν), φαμέν, φατέ, φασί(ν)}. The imperfect {ἔφην} "he said" introduces speeches in solemn narrative. In the New Testament it is less frequent than {λέγω}, but appears in citation formulas and Acts.
-
-In practice, {φημί} matters less for frequency than for pattern: it teaches recognizing athematic verbs — stem glued to ending, no thematic vowel — preparing the ground for the {-μι} verbs of ch. 12.`),
+It means "come, go". Its endings are different: {ἔρχομαι}, {ἔρχῃ}, {ἔρχεται}, {ἐρχόμεθα}, {ἔρχεσθε}, {ἔρχονται}. These are the endings of the middle voice. Many verbs have only middle forms in the present and are translated as active: {γίνομαι} "become", {δύναμαι} "be able", {πορεύομαι} "go".`),
   vocab: [
-    V('εἰμί', 'εἰμί', 'I am'),
-    V('εἶ', 'εἰμί', 'you are'),
-    V('ἐστίν', 'εἰμί', 'he is'),
-    V('ἐσμέν', 'εἰμί', 'we are'),
-    V('εἰσίν', 'εἰμί', 'they are'),
-    V('ἤμην', 'εἰμί', 'I was'),
-    V('ἦν', 'εἰμί', 'he was'),
+    V('οἶδα', 'οἶδα', 'to know'),
+    V('φημί', 'φημί', 'to say, to affirm'),
+    V('ἔρχομαι', 'ἔρχομαι', 'to come, to go'),
+    V('πορεύομαι', 'πορεύομαι', 'to go, to travel'),
+    V('τυφλός', 'τυφλός', 'blind'),
+    V('ἄρτι', 'ἄρτι', 'now'),
+    V('πάλιν', 'πάλιν', 'again'),
+    V('ἔσται', 'εἰμί', 'he, she, it will be'),
     V('ἦσαν', 'εἰμί', 'they were'),
-    V('ἔσομαι', 'εἰμί', 'I shall be'),
-    V('εἶναι', 'εἰμί', 'to be (inf.)'),
-    V('ὤν', 'εἰμί', 'being (part.)'),
-    V('οἶδα', 'οἶδα', 'I know'),
-    V('οἶδε', 'οἶδα', 'he knows'),
-    V('ᾔδη', 'οἶδα', 'he knew'),
-    V('φημί', 'φημί', 'I say'),
-    V('φησίν', 'φημί', 'he says'),
-    V('ἔφη', 'φημί', 'he said'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"ἦν" (John 1:1) is which form of "εἰμί"?'),
-    options: [T('3rd sg. imperfect'), T('3rd sg. present'), T('1st sg. future'), T('Infinitive')],
-    answer: 0,
-    hint: T('Temporal augment (ἐ→ἠ) + contracted ἐσ- stem.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the 3rd plural present: εἰ___ ("they are").'),
-      answer: 'σίν',
-      hint: T('Table 1: the full form is εἰσίν.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"οἶδα" means present ("I know") though perfect in form, because…'),
-      options: [
-        T('"To have seen" equals "to know" (resulting state)'),
-        T('It is a scribal error'),
-        T('The Greek perfect is always present'),
-        T('The augment is missing'),
-      ],
-      answer: 0,
-      hint: T('Perfect logic: resulting present state — rule §2.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each form to its verb.'),
-      pairs: [
-        { a: 'ἦσαν', b: 'εἰμί (impf.)' },
-        { a: 'ᾔδη', b: 'οἶδα (mqp.)' },
-        { a: 'φησίν', b: 'φημί (pres.)' },
-        { a: 'ἔσομαι', b: 'εἰμί (fut.)' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Athematic verbs ({εἰμί}, {φημί}) skip the thematic vowel: stem + ending directly.'),
-    },
-    {
-      n: '2',
-      text: T(
-        '{οἶδα} is perfect in form and present in sense ("to have seen" = "to know"). The pluperfect {ᾔδειν/ᾔδη} means past.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The future of {εἰμί} is {ἔσομαι} (middle form, active sense). Keep it: it recurs in promises and prophecies.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'The participle of {εἰμί} — {ὤν, οὖσα, ὄν} "being" — is a daily reading word, returning in ch. 21.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'With a nominal predicate, Greek drops {ἐστί} in the present: {μακάριοι οἱ πτωχοί} "blessed [are] the poor".',
-      ),
-    },
+    { n: '1', text: T('{ἦν} is "was"; {ἔσται} is "will be".') },
+    { n: '2', text: T('{οἶδα} has a perfect form and a present meaning: "I know".') },
+    { n: '3', text: T('Middle endings of the present: {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}.') },
   ],
   notes: [
-    {
-      label: T('Pronunciation:'),
-      text: T(
-        '{ἐστί} keeps its accent at sentence end; mid-sentence it usually loses it (editors vary). Never let accentuation decide the parsing: the form is the same.',
-      ),
-    },
-    {
-      label: T('Economy:'),
-      text: T(
-        '{εἰμί} alone accounts for about 7% of all New Testament words. Every form in this chapter you fix will be read hundreds of times.',
-      ),
-    },
+    { label: T('Words that lean'), text: T('In the present, {εἰμί} leans on the word before it and often loses its accent: {κύριός ἐστιν}. Such a word is called enclitic. The form {εἶ} "you are" does not do this. After {οὐκ}, or when it means "exists", it is written {ἔστιν}.') },
   ],
   examples: [
-    { text: '{ἐν ἀρχῇ ἦν ὁ λόγος}', gloss: T('in the beginning was the Word (John 1:1)') },
-    { text: '{ἐγώ εἰμι ἡ ζωή}', gloss: T('I am the life (John 14:6; emphasis on ἐγώ)') },
-    { text: '{ἔσονται δύο}', gloss: T('they shall be two (future; Matt 19:5)') },
-    { text: '{οἴδατε τὴν ὥραν}', gloss: T('you know the hour (2nd pl.; Matt 24:42)') },
-    {
-      text: '{ᾔδει τί ἔμελλεν}',
-      gloss: T('he knew what was about to happen (pluperfect; John 6:6)'),
-    },
-    { text: '{φησὶν αὐτοῖς}', gloss: T('he says to them (historical present of φημί)') },
-    { text: '{ἔφη αὐτῷ}', gloss: T('he said to him (imperfect; Mark 1:41)') },
-    { text: '{ἔστω ναὶ ναί}', gloss: T('let it be yes, yes (3rd sg. imperative; Matt 5:37)') },
-    { text: '{ὢν υἱός}', gloss: T('being Son (participle; Heb 5:8)') },
-    {
-      text: '{εἰσὶν οἱ λέγοντες}',
-      gloss: T('they are those who say (periphrastic with participle)'),
-    },
+    { text: 'ἐν τῷ κόσμῳ ἦν', translit: 'en tō kosmō ēn', gloss: T('He was in the world.') },
+    { text: 'ἓν οἶδα, ὅτι τυφλὸς ὢν ἄρτι βλέπω', translit: 'hen oida, hoti typhlos ōn arti blepō', gloss: T('One thing I know: I was blind and now I see.') },
+    { text: 'οἶδα ὅτι Μεσσίας ἔρχεται', translit: 'oida hoti Messias erchetai', gloss: T('I know that the Messiah is coming.') },
+    { text: 'πάλιν ἔρχομαι', translit: 'palin erchomai', gloss: T('I am coming again.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Present of εἰμί'),
-      head: [T('Person'), T('Form'), T('Translation')],
-      rows: [
-        ['1ª sg.', '{εἰμί}', 'eu sou'],
-        ['2ª sg.', '{εἶ}', 'tu és'],
-        ['3ª sg.', '{ἐστί(ν)}', 'ele é'],
-        ['1ª pl.', '{ἐσμέν}', 'nós somos'],
-        ['2ª pl.', '{ἐστέ}', 'vós sois'],
-        ['3ª pl.', '{εἰσί(ν)}', 'eles são'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Imperfect of εἰμί'),
-      head: [T('Person'), T('Form'), T('Translation')],
-      rows: [
-        ['1ª sg.', '{ἤμην}', 'eu era'],
-        ['2ª sg.', '{ἦς}', 'tu eras'],
-        ['3ª sg.', '{ἦν}', 'ele era'],
-        ['1ª pl.', 'ἦμεν', 'nós éramos'],
-        ['2ª pl.', 'ἦτε', 'vós éreis'],
-        ['3ª pl.', 'ἦσαν', 'eles eram'],
-      ],
-    },
-    {
-      caption: T('Table 3 — οἶδα and φημί (present)'),
-      head: [
-        T('Person'),
-        { 0: 'ο', 1: 'ἶ', 2: 'δ', 3: 'α', 4: ' ', 5: '«', 6: 's', 7: 'e', 8: 'i', 9: '»' },
-        { 0: 'φ', 1: 'η', 2: 'μ', 3: 'ί', 4: ' ', 5: '«', 6: 'd', 7: 'i', 8: 'g', 9: 'o', 10: '»' },
-      ],
-      rows: [
-        ['1ª sg.', '{οἶδα}', '{φημί}'],
-        ['2ª sg.', '{οἶδας}', '{φῄς}'],
-        ['3ª sg.', '{οἶδε(ν)}', '{φησί(ν)}'],
-        ['1ª pl.', '{οἴδαμεν}', 'φαμέν'],
-        ['2ª pl.', '{οἴδατε}', 'φατέ'],
-        ['3ª pl.', '{οἴδασι(ν)}', 'φασί(ν)'],
-      ],
-    },
+    { caption: T('Forms to recognize'), head: [T('Person'), T('εἰμί, imperfect'), T('εἰμί, future'), 'οἶδα', 'ἔρχομαι'], rows: [[T('I'), 'ἤμην', 'ἔσομαι', 'οἶδα', 'ἔρχομαι'], [T('you (one)'), 'ἦς', 'ἔσῃ', 'οἶδας', 'ἔρχῃ'], [T('he, she, it'), 'ἦν', 'ἔσται', 'οἶδε(ν)', 'ἔρχεται'], [T('we'), 'ἦμεν', 'ἐσόμεθα', 'οἴδαμεν', 'ἐρχόμεθα'], [T('you (several)'), 'ἦτε', 'ἔσεσθε', 'οἴδατε', 'ἔρχεσθε'], [T('they'), 'ἦσαν', 'ἔσονται', 'οἴδασι(ν)', 'ἔρχονται']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{οἴδαμεν} means:'), options: [T('we know'), T('we saw'), T('we say')], answer: 0, explanation: T('{οἶδα} has a present meaning, and {-μεν} is "we".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Put {ἔρχομαι} in the "he" form, present: "ὁ κύριος ___".'), answer: 'ἔρχεται', hint: T('The middle "he" ending has {τ}.'), explanation: T('The middle third-person ending is {-εται}: "the Lord comes".') },
+    { kind: 'choose', prompt: T('Which form is future?'), options: [T('ἔσται'), T('ἦν'), T('ἐστίν')], answer: 0, explanation: T('{ἔσται} "will be". {ἦν} is past and {ἐστίν} is present.') },
+    { kind: 'match', prompt: T('Match the form with its meaning.'), pairs: [{ a: 'ἔφη', b: T('he said') }, { a: 'ἦσαν', b: T('they were') }, { a: 'οἶδας', b: T('you know') }, { a: 'ἔρχονται', b: T('they are coming') }], answer: [0, 1, 2, 3], explanation: T('The endings {-σαν}, {-ας} and {-ονται} show the person; {ἔφη} is learned whole.') },
   ],
 };

@@ -2,162 +2,66 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  section: T('Verbo'),
-  title: T('Los verbos esenciales'),
-  subtitle: T('{chī}, {shuō}, {lái}, {qù}, {yǒu}, {shì}: los verbos que sostienen casi toda frase'),
-  body: C(`## El verbo que no cambia
+  title: T('Los verbos más usados'),
+  subtitle: T('有 · 来 · 去 · 说 · 听 · 信'),
+  section: T('El verbo'),
+  bibleRef: ['JHN.10.27', 'JHN.10.28', 'JHN.14.1'],
+  body: C(`El verbo chino tiene una sola forma. {我信} (wǒ xìn), {你信} (nǐ xìn), {他们信} (tāmen xìn): «creo», «crees», «creen». Quién actúa se ve por el sujeto, y el tiempo, por el contexto.
 
-El verbo en mandarín no cambia para decir quién habla ni cuándo. {chī} es «comer» en la primera persona y en la tercera, ayer y mañana: {wǒ chī}, {tā chī}, {zuótiān wǒ chī}. Lo que cambia el sentido no está en el verbo, está en la partícula que viene después de él.
+## {有} (yǒu): tener y haber
 
-Eso cambia lo que «verbo esencial» quiere decir. En portugués, esencial es el verbo que se conjuga en toda frase. En mandarín, es el que lleva el sentido y recibe las partículas: {shì} ser, {yǒu} tener y haber, {shuō} decir, {tīng} oír, {kàn} ver, {lái} venir, {qù} ir, {chī} comer, {hē} beber, {zuò} hacer, {gěi} dar, {zhīdào} saber, {xiǎng} pensar, {shuì} dormir, {dú} leer, {xiě} escribir, {zǒu} andar cubren casi todo lo que se dice en un capítulo de Evangelio.
+Con una persona delante, es «tener»: {我有书} (wǒ yǒu shū) «tengo un libro». Sin nadie delante, o con un lugar, es «haber»: {有光} (yǒu guāng) «hay luz».
 
-## {shì} y {yǒu}: los dos que el portugués separa mal
+## Venir e ir
 
-{shì} une dos nombres: {wǒ shì xuésheng}, «yo soy estudiante». No dice existencia. La existencia es de {yǒu}: {yǒu yī běn shū}, «hay un libro», y {wǒ yǒu shū}, «tengo libro».
+{来} (lái) es «venir» hacia quien habla; {去} (qù) es «ir» lejos.
 
-El portugués reparte el campo en cuatro verbos, «ser», «estar», «haber» y «tener», y el mandarín en dos. Donde el portugués dice «hay», el mandarín dice {yǒu}; donde dice «es», dice {shì}. Quien traduce «Dios es» por {yǒu} escribe «hay Dios», y la frase deja de ser una identificación.
+## Intentar y lograr
 
-El negativo separa otra vez los dos: {shì} niega con {bù}, y {yǒu} niega con {méi}, nunca con {bù}: {bù shì}, {méi yǒu}.
+{看} (kàn) es «mirar» y {听} (tīng) es «escuchar». Con {见} (jiàn) al final, el acto da resultado: {看见} (kànjiàn) «ver», {听见} (tīngjiàn) «oír». Se puede mirar sin ver.
 
-## Lo que viene después del verbo
+## {给} (gěi): dar a alguien
 
-Como el verbo no flexiona, el aspecto viene de tres partículas que quedan detrás de él. {le} cierra la situación: {wǒ chī le}, «comí». {guo} marca la experiencia: {wǒ chī guo}, «ya comí alguna vez». {zhe} marca lo que continúa: {tā kàn zhe shū}, «él está leyendo».
+Quien recibe va justo después del verbo, y luego va la cosa: {我给你水} (wǒ gěi nǐ shuǐ) «te doy agua».
 
-Las tres ocupan el mismo lugar y no se mezclan. El verbo {chī} es el mismo en los tres casos, y es la partícula la que dice si la acción acabó, si ya pasó alguna vez o si todavía corre.
+## Verbo y objeto juntos
 
-## En la Biblia
-
-Juan 1:1 abre con {yǒu}: {tàichū yǒu dào}, «en el principio había el Verbo». El griego dice {ἦν ὁ λόγος}, y {ἦν} es existencia, no identificación. El mandarín elige {yǒu} y no {shì}, y la elección es la misma que separa «hay» de «es».
-
-Marcos 4:39 trae dos órdenes con la partícula de lo acabado: {zhù le ba! jìng le ba!}, «¡cállate! ¡cálmate!». El {le} en una orden no dice que ocurrió: dice que lo que se manda es que la cosa esté terminada. El mismo versículo cierra con {píngjìng le}, «quedó calmo», y es el mismo {le} diciendo que la situación está completa.`),
+Algunos verbos piden un objeto aunque no se diga cuál. «Comer», sin decir qué, es {吃饭} (chī fàn), al pie de la letra «comer arroz».`),
   vocab: [
-    V('chī', '吃', 'comer'),
-    V('hē', '喝', 'beber'),
-    V('shuō', '说', 'decir'),
-    V('tīng', '听', 'oír'),
-    V('kàn', '看', 'ver'),
-    V('lái', '来', 'venir'),
-    V('qù', '去', 'ir'),
-    V('shì', '是', 'ser'),
-    V('yǒu', '有', 'tener, haber'),
-    V('zuò', '做', 'hacer'),
-    V('gěi', '给', 'dar'),
-    V('zhīdào', '知道', 'saber'),
-    V('xiǎng', '想', 'pensar, querer'),
-    V('shuì', '睡', 'dormir'),
-    V('dú', '读', 'leer'),
-    V('xiě', '写', 'escribir'),
-    V('zǒu', '走', 'andar'),
-    V('ài', '爱', 'amar'),
-    V('le', '了', 'partícula de lo acabado'),
+    V('有', '有', 'tener, haber (yǒu)'),
+    V('来', '来', 'venir (lái)'),
+    V('去', '去', 'ir (qù)'),
+    V('说', '说', 'decir (shuō)'),
+    V('听', '听', 'escuchar (tīng)'),
+    V('听见', '听见', 'oír (tīngjiàn)'),
+    V('看见', '看见', 'ver (kànjiàn)'),
+    V('信', '信', 'creer (xìn)'),
+    V('喝', '喝', 'beber (hē)'),
+    V('给', '给', 'dar (gěi)'),
+    V('声音', '声音', 'voz, sonido (shēngyīn)'),
+    V('永生', '永生', 'vida eterna (yǒngshēng)'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T('El verbo no flexiona: {wǒ chī}, {tā chī} y {zuótiān wǒ chī} tienen la misma forma.'),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{shì} une dos nombres; la existencia es de {yǒu}. {wǒ shì xuésheng} «soy estudiante», {yǒu shū} «hay libro».',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        '{yǒu} niega con {méi}, nunca con {bù}: {méi yǒu}, y no {bù yǒu}. {shì} niega con {bù}: {bù shì}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'El aspecto viene después del verbo: {le} cierra, {guo} marca la experiencia, {zhe} marca lo que continúa.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'En una orden, {le} dice que lo mandado debe estar terminado: {zhù le ba}, «cállate».',
-      ),
-    },
+    { n: '1', text: T('El verbo tiene la misma forma para todas las personas.') },
+    { n: '2', text: T('{看见} (kànjiàn), {听见} (tīngjiàn): {见} (jiàn) indica que se logró percibir.') },
+    { n: '3', text: T('{给} (gěi) + persona + cosa.') },
   ],
   notes: [
-    {
-      label: T('El yǒu que no es «tener»'),
-      text: T(
-        '{yǒu} cubre posesión y existencia a la vez: {wǒ yǒu shū} «tengo libro» y {yǒu shū} «hay libro» usan el mismo verbo. El portugués separa «ter» de «haber» y obliga a elegir sujeto; el mandarín no.',
-      ),
-    },
-    {
-      label: T('El shì que no es cópula de adjetivo'),
-      text: T(
-        '{shì} no entra antes de adjetivo: «él es alto» es {tā gāo}, sin {shì}. Con {shì} la frase se vuelve identificación: {tā shì gāo} solo se lee si {gāo} es un nombre, como el apellido Gao.',
-      ),
-    },
+    { label: T('{听} (tīng) también es obedecer'), text: T('En {听你的话} (tīng nǐ de huà), «escuchar tus palabras», {听} (tīng) puede querer decir «obedecer», como en «hazme caso».') },
   ],
   examples: [
-    { text: '起初有道', gloss: T('Jn 1:1 — {有} es existencia: en el principio había el Verbo.') },
-    { text: '神愛世人', gloss: T('Jn 3:16 — {愛} sin marca de tiempo: «Dios amó al mundo».') },
-    { text: '住口吧! 靜了吧!', gloss: T('Mc 4:39 — {了} en la orden: que esté terminado.') },
-    { text: '我吃了', gloss: T('{了} cierra la situación: comí.') },
-    { text: '我吃過', gloss: T('{過} marca la experiencia: ya comí alguna vez.') },
-    { text: '他看著這本書', gloss: T('{著} marca lo que continúa: está leyendo.') },
-    { text: '我是學生', gloss: T('{是} liga dos nombres.') },
-    { text: '有一本書', gloss: T('{有} dice existencia: hay un libro.') },
-    { text: '沒有', gloss: T('{有} niega con {沒有}, no con {不}.') },
+    { text: '我的羊听我的声音，我也认识他们，他们也跟着我。', translit: 'Wǒ de yáng tīng wǒ de shēngyīn, wǒ yě rènshi tāmen, tāmen yě gēnzhe wǒ.', gloss: T('Mis ovejas escuchan mi voz; yo las conozco, y ellas me siguen.') },
+    { text: '你们信神，也当信我。', translit: 'Nǐmen xìn Shén, yě dāng xìn wǒ.', gloss: T('Creéis en Dios; creed también en mí.') },
+    { text: '神说：“要有光”，就有了光。', translit: 'Shén shuō: "Yào yǒu guāng", jiù yǒu le guāng.', gloss: T('Dios dijo: «Haya luz», y hubo luz.') },
+    { text: '请你给我水喝。', translit: 'Qǐng nǐ gěi wǒ shuǐ hē.', gloss: T('Por favor, dame agua para beber.') },
   ],
   tables: [
-    {
-      caption: T('Los esenciales y lo que reciben'),
-      head: [T('Verbo'), T('Sentido'), T('Negativo'), T('Ejemplo')],
-      rows: [
-        [T('{chī}'), T('comer'), '{bù chī}', '{wǒ chī le}'],
-        [T('{shuō}'), T('decir'), '{bù shuō}', '{tā shuō le}'],
-        [T('{kàn}'), T('ver'), '{bù kàn}', '{kàn zhe}'],
-        [T('{lái}'), T('venir'), '{bù lái}', '{lái le}'],
-        [T('{shì}'), T('ser'), '{bù shì}', '{wǒ shì}'],
-        [T('{yǒu}'), T('tener, haber'), '{méi yǒu}', '{yǒu shū}'],
-        [T('{qù}'), T('ir'), '{bù qù}', '{qù guo}'],
-      ],
-    },
-    {
-      caption: T('Las tres partículas de aspecto'),
-      head: [T('Partícula'), T('Sentido'), T('Ejemplo')],
-      rows: [
-        [T('{le}'), T('situación cerrada'), '{wǒ chī le}'],
-        [T('{guo}'), T('experiencia'), '{wǒ chī guo}'],
-        [T('{zhe}'), T('en curso'), '{tā kàn zhe shū}'],
-      ],
-    },
+    { caption: T('Mirar y ver'), head: [T('Acto'), T('Sentido'), T('Resultado'), T('Sentido')], rows: [['看 (kàn)', T('mirar'), '看见 (kànjiàn)', T('ver')], ['听 (tīng)', T('escuchar'), '听见 (tīngjiàn)', T('oír')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {tàichū yǒu dào}, ¿qué verbo elige el mandarín para {ἦν}?'),
-    options: [T('{shì}'), T('{yǒu}'), T('{lái}'), T('{zuò}')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('«Te doy agua» es:'), options: [T('我给你水 (wǒ gěi nǐ shuǐ)'), T('我你给水 (wǒ nǐ gěi shuǐ)'), T('你给我水 (nǐ gěi wǒ shuǐ)')], answer: 0, explanation: T('Quien da va antes de {给} (gěi); quien recibe, justo después.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete «{zhù ___ ba}» con la partícula que cierra la orden en Mc 4:39.'),
-      answer: 'le',
-    },
-    {
-      kind: 'match',
-      prompt: T('Une el verbo con su negativo.'),
-      pairs: [
-        { a: T('{shì}'), b: T('{bù shì}') },
-        { a: T('{yǒu}'), b: T('{méi yǒu}') },
-        { a: T('{chī}'), b: T('{bù chī}') },
-        { a: T('{lái}'), b: T('{bù lái}') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué partícula marca «ya pasó alguna vez»?'),
-      options: [T('{le}'), T('{guo}'), T('{zhe}'), T('{ba}')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Completa Juan 14:1 con «creer»: «你们___神» («vosotros creéis en Dios»).'), answer: '信', hint: T('Un carácter: «persona» a la izquierda, «habla» a la derecha.'), explanation: T('{信} (xìn) va directamente antes del objeto, sin preposición.') },
+    { kind: 'choose', prompt: T('En {有光} (yǒu guāng), {有} (yǒu) quiere decir:'), options: [T('haber'), T('ser'), T('ver')], answer: 0, explanation: T('No hay dueño de la luz antes del verbo; por eso es «haber», no «tener».') },
+    { kind: 'match', prompt: T('Une el verbo con su sentido.'), pairs: [{ a: '来 (lái)', b: T('venir') }, { a: '去 (qù)', b: T('ir') }, { a: '说 (shuō)', b: T('decir') }, { a: '喝 (hē)', b: T('beber') }], answer: [0, 1, 2, 3], explanation: T('{喝} (hē) tiene {口} (kǒu) «boca» a la izquierda, una pista del sentido.') },
   ],
 };

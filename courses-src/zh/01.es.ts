@@ -2,106 +2,57 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
-  section: T('Escritura'),
-  title: T('El ideograma es una palabra, no una letra'),
-  subtitle: T(
-    'Ningún carácter representa un sonido, y por eso el aprendizaje va de la forma al conjunto',
-  ),
-  body: C(`## Un carácter, una **palabra**
+  title: T('Los caracteres'),
+  subtitle: T('人 · 口 · 日 · 木 · 明'),
+  section: T('Escritura y sonidos'),
+  bibleRef: ['JHN.1.4', 'MAT.5.14'],
+  body: C(`El chino se escribe con caracteres. En general, cada carácter vale una sílaba y tiene un sentido: {人} (rén) «persona», {口} (kǒu) «boca», {日} (rì) «sol, día», {木} (mù) «árbol, madera». El dibujo no dice con exactitud cómo se lee, y por eso cada carácter se aprende junto con su sonido.
 
-En portugués, "a" es una letra y "casa" son cuatro. En chino no existe esa separación: cada carácter vale por una palabra o por un pedazo de ella. No hay una "a" suelta, y por eso nadie dice que alguien "escriba con letras" en chino: se dice {cá} {zi} {xiě}, "componer caracteres".
+## Los trazos
 
-La consecuencia es la inversa de la portuguesa. Reconocer el sonido de una palabra inglesa no dice nada sobre su significado; reconocer un carácter chino ya dice el significado, aunque no se entienda la frase. Quien empieza leyendo {Zhōng} {guó} ("China") entiende más de un vistazo que quien sigue memorizando el alfabeto pinyin.
+Un trazo es una línea hecha sin levantar el lápiz. {人} (rén) tiene dos trazos y {木} (mù) tiene cuatro. {口} (kǒu) tiene tres: el lado de arriba y el lado derecho son un solo trazo, doblado.
 
-## Por qué los caracteres no parecen un código
+Se escribe de arriba abajo y de izquierda a derecha. Cuando dos líneas se cruzan, la horizontal suele ir primero, como en {十} (shí) «diez».
 
-Hay quien lee el chino como un cifrado: cada carácter sería una letra cambiada. No lo es. Un carácter es una palabra, y las palabras se combinan como en cualquier lengua. {nǐ} {hǎo} son dos palabras, "tú eres bueno", no tres letras.
+## Las partes
 
-Los caracteres tampoco se inventaron de una vez. {日} y {月}, sol y luna, son los componentes de {明}, "claro", y reconocer esas combinaciones es lo que hace crecer rápido el vocabulario.
+Muchos caracteres están hechos de otros. {明} (míng) «claro» une {日} (rì) y {月} (yuè) «luna». {休} (xiū) «descansar» une {木} (mù) y {亻}, la forma estrecha de {人} (rén).
 
-## Qué trae la escritura a la lectura bíblica
+## Sentido y sonido
 
-Tres cosas. La Versión Unión ({和合本}, 1919) usó caracteres ya corrientes en la escritura del siglo XIX, así que el texto antiguo se lee hoy sin sonar arcaico. La referencia bíblica es libro, capítulo y versículo, en el mismo orden que en Occidente. Y como cada carácter es una palabra, un versículo de Juan 1 tiene unas veinte palabras: se pueden aprender una a una.`),
+En gran parte de los caracteres, un lado sugiere el sentido y el otro sugiere el sonido. En {妈} (mā) «madre», {女} (nǚ) «mujer» da el sentido y {马} (mǎ) «caballo» presta solo el sonido. La parte por la que el diccionario clasifica el carácter se llama radical: en {妈} (mā) es {女} (nǚ).`),
   vocab: [
-    V('zhōng', '中', 'medio; centro; China (zhōngguó)'),
-    V('guó', '国', 'país (guó)'),
-    V('hǎo', '好', 'bueno (hǎo)'),
-    V('人', '人', 'persona; gente (rén)'),
-    V('日', '日', 'sol; día (rì)'),
-    V('月', '月', 'luna; mes (yuè)'),
-    V('明', '明', 'claro; brillante (míng)'),
-    V('cá', '字', 'carácter (zì)'),
-    V('xiě', '写', 'escribir (xiě)'),
-    V('和合本', '和合本', 'la Unión, Biblia china de 1919'),
+    V('人', '人', 'persona (rén)'),
+    V('口', '口', 'boca (kǒu)'),
+    V('日', '日', 'sol, día (rì)'),
+    V('月', '月', 'luna, mes (yuè)'),
+    V('木', '木', 'árbol, madera (mù)'),
+    V('水', '水', 'agua (shuǐ)'),
+    V('火', '火', 'fuego (huǒ)'),
+    V('山', '山', 'monte (shān)'),
+    V('女', '女', 'mujer, femenino (nǚ)'),
+    V('明', '明', 'claro, brillante (míng)'),
   ],
   rules: [
-    { n: '1', text: T('Un carácter representa una palabra, no un sonido. No hay alfabeto chino.') },
-    { n: '2', text: T('Reconocer el carácter ya da el significado: lo contrario del portugués.') },
-    {
-      n: '3',
-      text: T('Reconocer los componentes (radicales) abre puertas: {明} contiene {日} y {月}.'),
-    },
+    { n: '1', text: T('En general, un carácter vale una sílaba.') },
+    { n: '2', text: T('Orden de los trazos: de arriba abajo, de izquierda a derecha.') },
+    { n: '3', text: T('El radical es la parte que clasifica el carácter en el diccionario.') },
   ],
   notes: [
-    {
-      label: T('Qué traducción china usar'),
-      text: T(
-        '{和合本} (Unión, 1919) es la más leída y usa caracteres ya corrientes en la escritura del siglo XIX, así que el texto no suena arcaico.',
-      ),
-    },
-    {
-      label: T('Mandarín o cantonés'),
-      text: T(
-        'El curso enseña mandarín estándar (putonghua), la lengua de {和合本} en la península. El cantonés usa casi los mismos caracteres y otra pronunciación.',
-      ),
-    },
+    { label: T('Simplificado y tradicional'), text: T('Algunos caracteres tienen dos formas. «Puerta» es {门} (mén) en la escritura simplificada, usada en China continental, y {門} (mén) en la tradicional, usada en Taiwán y Hong Kong. El sonido y el sentido son los mismos.') },
   ],
   examples: [
-    { text: '中', gloss: T('centro; China') },
-    { text: '中国', gloss: T('China') },
-    { text: '好人', gloss: T('persona buena') },
-    { text: '明', gloss: T('claro (sol + luna)') },
-    { text: '写字', gloss: T('escribir caracteres') },
+    { text: '这生命就是人的光', translit: 'Zhè shēngmìng jiù shì rén de guāng', gloss: T('Esta vida es la luz de las personas.') },
+    { text: '你们是世上的光。', translit: 'Nǐmen shì shìshàng de guāng.', gloss: T('Vosotros sois la luz del mundo.') },
+    { text: '山 · 水 · 火', translit: 'shān · shuǐ · huǒ', gloss: T('monte, agua, fuego') },
   ],
   tables: [
-    {
-      caption: T('Tres caracteres descompuestos'),
-      head: [T('Carácter'), T('Componente'), T('Sentido')],
-      rows: [
-        [T('明'), T('{日} + {月}'), T('sol + luna = claro')],
-        [T('好'), T('{女} + {子}'), T('mujer + hijo = bueno')],
-        [T('和'), T('{禾} + {口}'), T('grano + boca = armonía')],
-      ],
-    },
+    { caption: T('Caracteres hechos de partes'), head: [T('Carácter'), T('Partes'), 'Pinyin', T('Sentido')], rows: [['明', '日 + 月', 'míng', T('claro')], ['休', '亻 + 木', 'xiū', T('descansar')], ['林', '木 + 木', 'lín', T('bosque')], ['好', '女 + 子', 'hǎo', T('bueno')], ['妈', '女 + 马', 'mā', T('madre')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué significa {明} y por qué?'),
-    options: [
-      T('Claro, porque une sol y luna'),
-      T('Oscuro, porque es la noche'),
-      T('No tiene significado propio'),
-      T('Solo significa "escribir"'),
-    ],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('En {妈} (mā), ¿qué parte sugiere el sonido?'), options: [T('女 (nǚ)'), T('马 (mǎ)'), T('口 (kǒu)')], answer: 1, explanation: T('{马} (mǎ) se lee casi como {妈} (mā); {女} (nǚ) da el sentido, porque una madre es mujer.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Escribe el carácter de la luna: ____'),
-      answer: '月',
-      hint: T('El mismo carácter significa también "mes".'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Une el carácter con su sentido'),
-      pairs: [
-        { a: T('{人}'), b: T('persona') },
-        { a: T('{日}'), b: T('sol; día') },
-        { a: T('{好}'), b: T('bueno') },
-        { a: T('{字}'), b: T('carácter') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Escribe en chino el carácter que significa «bueno»: ___'), answer: '好', hint: T('Tiene dos partes; la de la izquierda es «mujer».'), explanation: T('{好} (hǎo) está hecho de {女} (nǚ) y {子} (zǐ).') },
+    { kind: 'choose', prompt: T('{日} (rì) es {口} (kǒu) con una línea horizontal más en el medio. ¿Cuántos trazos tiene?'), options: [T('3'), T('4'), T('5')], answer: 1, explanation: T('{口} (kǒu) tiene tres trazos, porque la esquina superior derecha se hace sin levantar el lápiz. Con uno más, son cuatro.') },
+    { kind: 'match', prompt: T('Une el carácter con su sentido.'), pairs: [{ a: '山', b: T('monte') }, { a: '水', b: T('agua') }, { a: '火', b: T('fuego') }, { a: '口', b: T('boca') }], answer: [0, 1, 2, 3], explanation: T('Estos cuatro aparecen también como parte de muchos otros caracteres.') },
   ],
 };

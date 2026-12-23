@@ -2,168 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 16,
-  section: T('Verb'),
-  title: T('Saying: {說} and the punctuation of direct speech'),
-  subtitle: T(
-    'The generic verb, the noun for "word", and the punctuation the {和}{合}{本} borrowed from the West in the nineteenth century',
-  ),
-  body: C(`
-## One verb, one noun, two characters
+  title: T('Saying and quoting'),
+  subtitle: T('耶稣对他说：“……”'),
+  section: T('The verb'),
+  bibleRef: ['JHN.14.5-6', 'MAT.16.15-16'],
+  body: C(`The stories of the Bible are full of speech. Chinese introduces it with few words.
 
-Chinese has two characters for what Portuguese resolves with a single root, *say*. **{shuō}** is the verb: "to say", "to speak", the generic verb that does all the work. {Tā shuō} is "he says"; {wǒ shuō} is "I say"; and {shuō} on its own, with an understood subject, already means "to speak" in the plain sense of talking. **{huà}** is the noun: "word", "speech", the **thing** that was said, not the act of saying it.
+## {说} (shuō) and the person spoken to
 
-They are different characters with different sounds, and that is exactly why they are worth stopping on. You do not decode {huà} when you meet {shuō}: two signs, two pronunciations, two words. The character is the word, and the sound travels with it; there is no way to know one and not the other.
+{说} (shuō) is "to say". The person who listens comes before the verb, with {对} (duì): {耶稣对他说} (Yēsū duì tā shuō) "Jesus said to him". The person is not placed right after {说} (shuō).
 
-Together they form a word: **{shuōhuà}**, {shuō} + {huà}, "to speak", in the everyday sense of talking. {Wǒ shuōhuà} is "I speak"; {tā gēn wǒ shuōhuà} is "he speaks with me".
+## Other verbs
 
-There is a third, more elevated and more ancient: **{yán}**, "word, discourse". It hardly appears alone in everyday speech, but it lives inside words such as {yǔyán}, {yǔ} + {yán}, "language", and {yányǔ}, {yán} + {yǔ}, "words, discourse", the object of study of linguistics. {Yán} is the semantic field: from that root come both the word and the idea of a message. {Shuō} is the act; {yán} is the thing and the subject matter.
+{告诉} (gàosu) is "to tell" and, unlike {说} (shuō), takes the person right after it: {我告诉你们} (wǒ gàosu nǐmen) "I tell you". {问} (wèn) is "to ask": {他问耶稣} (tā wèn Yēsū) "he asked Jesus". {回答} (huídá) is "to answer", often followed by {说} (shuō): {彼得回答说} (Bǐdé huídá shuō).
 
-## Direct speech and the punctuation it requires
+## To be called
 
-Direct speech in Chinese has a shape very close to your own: {shuō}, or **{duì}** … {shuō}, comes in, a colon, and the speech itself arrives inside quotation marks.
+{叫} (jiào) is "to call, to be called": {他叫约翰} (tā jiào Yuēhàn) "he is called John". Stories also have {名叫} (míng jiào), "by name".
 
-{tā shuō: "…"}, "he said: …".
+## Quotation marks
 
-Here the {和合本} departs from what your trained eye expects. Chinese quotation marks are {「 」}, straight strokes, the frame of an open square, and when the text carries speech inside speech they alternate with {« »}. The convention is: first level {「 」}, second level {« »}, and the Western marks {""} simply have no place in traditional Chinese text. None of this is typographic decoration: these are characters with name and function, like everything else.
-
-And there is a historical detail that explains why a nineteenth-century Chinese text has colons and quotation marks at all: punctuation did not exist in the tradition. The system was devised by the American missionary Dwight Whitney in 1870, for the translation he was preparing. Before that, Chinese biblical text was written with no punctuation whatsoever, and the pauses were left to the reader.
-
-The contrast with English is worth drawing, because English uses colons and quotation marks too, and the agreement is real rather than inherited: each tradition solved the same problem the same way, because direct speech is direct speech. The difference is only convention: which characters open the quotation, and how the inner level is marked.
-
-## Saying A to B: {對} and {告}{訴}
-
-The fine detail: Chinese resolves with two constructions what Portuguese resolves with one.
-
-{duì} means "toward", "to", in the sense of a target: {duì} {wǒ} is "to me", {duì} {shén} is "to God". With {shuō} it gives "to say to someone": {tā} {duì} {wǒ} {shuō}, "he told me", literally "he, toward me, said". {Wǒ} {duì} {tā} {shuō} is "I told him". The {duì} marks the addressee, and nothing more.
-
-**{gàosu}** is stronger: "to tell, to relate". It is not {shuō} with an extra object; it is a different verb, carrying the idea of **transmitting**: {wǒ} {gàosu} {nǐ}, "I tell you", with the weight of "I let you know", "I inform you". The difference is fine, and that fine difference is what separates the two verbs: {shuō} is neutral and assumes nothing, while {gàosu} assumes the other does not yet know and that you are carrying the news to him.
-
-The question/answer pair closes the set. {wèn} is "to ask", and {回}{答}, {huí} + {dá}, is "to answer", literally "to give back": {huí} means "back", and the verb means "to hand the answer back". Alone, {dá} is an old or colloquial form of "to answer", common in {fǎn} {dá}, "to reply", and it does not survive well in running text.
-
-## Psalm 12:6 and the noun that ties it together
-
-Psalm 12:6 in the {和合本} says: {Yēhéhuá} {de} {huàyǔ}, "the words of the LORD", and then repeats the same word in the same sentence: "pure words".
-
-Look at the construction: {de} links the possessive noun to the name of the possessor. What matters here is the noun, not the verb. The verse does not say "the LORD *said*", that would be {shuō}; it says "the words of the LORD", {huàyǔ}, {huà} + {yán}. Greek and Portuguese also use the noun, and the three languages agree for a reason that is not coincidence: what the psalmist asserts is not that God spoke, but that what came out of God is word, and word carries a weight that everyday speech does not.
-
-The pair {shuō} and {huà} is in play throughout Scripture, and almost always on both sides of the same sentence. Mark 1:14 gives plain {shuō}: {Yēsū} {jìn le} {huìtáng}, "and he entered the synagogue", and the preaching that follows is the {shuō}. Verb where the verb belongs, noun where the noun belongs: the {和合本} keeps the distinction even where Greek blurs it.`),
+After {说} (shuō) come a colon and the speech in quotation marks: {说：“……”} (shuō). A speech inside another takes a different kind of mark; this edition uses {『』}, and books from mainland China use ‘ ’.`),
   vocab: [
-    V('shuō', '说', 'to say, to speak (the generic verb)'),
-    V('huà', '话', 'word, speech (noun)'),
-    V('shuōhuà', '说话', 'to speak (to talk)'),
-    V('duì', '对', 'toward; with {shuō}, "to say to someone"'),
-    V('gàosu', '告诉', 'to tell someone, to inform'),
-    V('wèn', '问', 'to ask'),
-    V('huídá', '回答', 'to answer ({huí} + {dá})'),
-    V('yán', '言', 'word, discourse (semantic field)'),
+    V('说', '说', 'to say (shuō)'),
+    V('对', '对', 'to (a person) (duì)'),
+    V('告诉', '告诉', 'to tell (gàosu)'),
+    V('问', '问', 'to ask (wèn)'),
+    V('回答', '回答', 'to answer (huídá)'),
+    V('叫', '叫', 'to call, to be called (jiào)'),
+    V('名叫', '名叫', 'by name, called (míng jiào)'),
+    V('话', '话', 'word, speech (huà)'),
+    V('请', '请', 'please; to ask (qǐng)'),
+    V('基督', '基督', 'Christ (Jīdū)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '{shuō} is the verb "to say"; {huà} is the noun "word". Different characters, different sounds.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Direct speech: {shuō}, a colon, and the speech inside quotation marks — {「 」} at the first level, {« »} at the second.',
-      ),
-    },
-    { n: '3', text: T('{duì … shuō} marks the addressee: {tā duì wǒ shuō}, "he told me".') },
-    {
-      n: '4',
-      text: T(
-        '{gàosu} assumes the transmission of something new; {shuō} is neutral and assumes nothing.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{回答} is "to give the answer back" ({huí} = "back"); {dá} alone is an old or colloquial form.',
-      ),
-    },
+    { n: '1', text: T('{对} (duì) + person + {说} (shuō).') },
+    { n: '2', text: T('{告诉} (gàosu) + person, without {对} (duì).') },
+    { n: '3', text: T('After {说} (shuō): a colon and quotation marks.') },
   ],
   notes: [
-    {
-      label: T('What Whitney did, and why it matters'),
-      text: T(
-        'The punctuation of the {和合本} was devised by Dwight Whitney in 1870. Before it, Chinese biblical text had no punctuation at all. Colons and Chinese quotation marks are a deliberate import, not a tradition.',
-      ),
-    },
-    {
-      label: T('{yán} lives inside words'),
-      text: T(
-        '{yán} hardly appears alone. It sits in {yǔyán} "language" and {yányǔ} "discourse". Learning {shuō} is learning the act; learning {yán} is learning the field.',
-      ),
-    },
+    { label: T('"Truly I tell you"'), text: T('In John, Jesus repeats {我实实在在地告诉你们} (wǒ shíshí-zàizài de gàosu nǐmen). {实在} (shízài) is "truly", and doubling it makes it solemn.') },
   ],
   examples: [
-    {
-      text: '他說：「耶穌是彌賽亞。」',
-      gloss: T('tā shuō: "Yēsū shì Mísàiyà" — he said: "Jesus is the Messiah."'),
-    },
-    { text: '他對我說', gloss: T('tā duì wǒ shuō — he told me') },
-    { text: '我告訴你', gloss: T('wǒ gàosu nǐ — I tell you, I let you know') },
-    { text: '耶和華的話語', gloss: T('Yēhéhuá de huàyǔ — the words of the LORD') },
+    { text: '耶稣说：“你们说我是谁？”', translit: 'Yēsū shuō: "Nǐmen shuō wǒ shì shéi?"', gloss: T('Jesus said, "Who do you say I am?"') },
+    { text: '多马对他说', translit: 'Duōmǎ duì tā shuō', gloss: T('Thomas said to him') },
+    { text: '我实实在在地告诉你们，信的人有永生。', translit: 'Wǒ shíshí-zàizài de gàosu nǐmen, xìn de rén yǒu yǒngshēng.', gloss: T('Truly I tell you, the one who believes has eternal life.') },
+    { text: '他名叫约翰。', translit: 'Tā míng jiào Yuēhàn.', gloss: T('His name is John.') },
   ],
   tables: [
-    {
-      caption: T('The field of "to say" in six verbs'),
-      head: [T('Word'), T('Class'), T('What it adds')],
-      rows: [
-        [T('{shuō}'), T('verb'), T('nothing — it is the generic one')],
-        [T('{huà}'), T('noun'), T('the thing said, not the act')],
-        [T('{duì … shuō}'), T('verb + preposition'), T('the addressee: "to say A to B"')],
-        [T('{gàosu}'), T('verb'), T('transmitting what the other does not know')],
-        [T('{wèn}'), T('verb'), T('to ask')],
-        [T('{huídá}'), T('verb'), T('to give the answer back')],
-      ],
-    },
-    {
-      caption: T('Direct speech: what matches and what does not'),
-      head: [T('Element'), T('English'), T('Chinese / {和合本}')],
-      rows: [
-        [T('verb'), T('said'), T('{shuō}')],
-        [T('separator'), T('colon'), T('colon — the same')],
-        [T('quotes level 1'), T('""'), T('{「 」}')],
-        [T('quotes level 2'), T("''"), T('{« »}')],
-      ],
-    },
+    { caption: T('Where the person goes'), head: [T('Verb'), T('Pattern'), T('Meaning')], rows: [['说 (shuō)', '对他说 (duì tā shuō)', T('to say to him')], ['告诉 (gàosu)', '告诉他 (gàosu tā)', T('to tell him')], ['问 (wèn)', '问他 (wèn tā)', T('to ask him')], ['回答 (huídá)', '回答他 (huídá tā)', T('to answer him')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {他對我說}, what does the {對} mark?'),
-    options: [
-      T('the content of the speech'),
-      T('the addressee'),
-      T('the tense of the verb'),
-      T('the mood of the sentence'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('"Jesus said to him" is:'), options: [T('耶稣说他对 (Yēsū shuō tā duì)'), T('耶稣对他说 (Yēsū duì tā shuō)'), T('对耶稣他说 (duì Yēsū tā shuō)')], answer: 1, explanation: T('The listener comes with {对} (duì) before {说} (shuō).') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "he told me" with the preposition of addressee: 他____我說'),
-      answer: '對',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the word to what it adds'),
-      pairs: [
-        { a: T('{shuō}'), b: T('the generic verb "to say", adds nothing') },
-        { a: T('{huà}'), b: T('the noun "word", the thing said') },
-        { a: T('{gàosu}'), b: T('to tell someone: transmitting something new') },
-        { a: T('{回答}'), b: T('to "give back" the answer ({huí} = "back")') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('To say "the words of the LORD" (Psalm 12:6), which form?'),
-      options: [T('{耶和華的話語}'), T('{耶和華說}'), T('{告訴耶和華}'), T('{問耶和華}')],
-      answer: 0,
-    },
+    { kind: 'fill', prompt: T('Fill in "to tell", in two characters: "我___你们" ("I tell you").'), answer: ['告诉', '告訴'], hint: T('This verb takes the person right after it.'), explanation: T('{告诉} (gàosu) is followed directly by {你们} (nǐmen), without {对} (duì).') },
+    { kind: 'choose', prompt: T('Which verb takes {对} (duì) before the person?'), options: [T('告诉 (gàosu)'), T('说 (shuō)'), T('问 (wèn)')], answer: 1, explanation: T('{说} (shuō) does not take the person right after it; {告诉} (gàosu) and {问} (wèn) do.') },
+    { kind: 'match', prompt: T('Match the verb with its meaning.'), pairs: [{ a: '问 (wèn)', b: T('to ask') }, { a: '回答 (huídá)', b: T('to answer') }, { a: '告诉 (gàosu)', b: T('to tell') }, { a: '叫 (jiào)', b: T('to be called') }], answer: [0, 1, 2, 3], explanation: T('{问} (wèn), {叫} (jiào) and {告诉} (gàosu) have {口} (kǒu) "mouth" somewhere in them.') },
   ],
 };

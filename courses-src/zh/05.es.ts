@@ -2,94 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  section: T('Números'),
-  title: T('Contar: clasificadores y la forma —er'),
-  subtitle: T('Ningún número va solo; cada sustantivo pide el suyo'),
-  body: C(`## Ningún número se basta solo
+  title: T('Contar con clasificadores'),
+  subtitle: T('一个人 · 一本书 · 五个饼'),
+  section: T('Números y tiempo'),
+  bibleRef: ['MAT.14.17', 'PSA.1.3', 'LUK.15.4'],
+  body: C(`Entre el número y el nombre, el chino pone una palabra pequeña, el clasificador. Se parece a «hojas» en «dos hojas de papel», pero en chino casi todo nombre contado pide uno.
 
-En portugués, "dos libros" es "libros" más "dos". En chino el número casi siempre está **incompleto**: {liǎng} {běn} {shū}, dos libros, donde {běn} es el *clasificador*, una palabra que nombra la categoría y la forma de lo que se cuenta. El número dice cuánto; el clasificador dice qué.
+## Los números del 1 al 10
 
-Hay unos cien clasificadores y no hace falta aprenderlos todos. Los pocos que resuelven casi todo son: {个} (gè, el genérico, el de serie cuando nada más manda), {本} (běn, para libros y objetos con páginas), {只} (zhī, para animales), {位} (wèi, para personas, con cortesía), {张} (zhāng, para hojas). Cada uno tiene un motivo: {本} viene de *raíz*, y un {本} era un rollo de bambú; {只} viene de *una sola pata* y cuenta las patas de un bicho; {张} es el *estirar* de una hoja. El motivo casi siempre explica la regla.
+{一} (yī), {二} (èr), {三} (sān), {四} (sì), {五} (wǔ), {六} (liù), {七} (qī), {八} (bā), {九} (jiǔ), {十} (shí). Después de diez se suma: {十二} (shí'èr) es doce. Antes de diez se multiplica: {二十} (èrshí) es veinte, {二十三} (èrshísān) es veintitrés.
 
-## La forma {er}
+## El orden
 
-Tras el número, el sustantivo puede tomar una forma terminada en {er}: {liǎng} {běn} {shū} y {yī} {běn} {shū}, dos libros, un libro. El {er} es un eco del mandarín hablado antiguo y aparece sobre todo con uno, dos y algunos: {yī} {zhī} {yā}, "una gallina".
+Número + clasificador + nombre: {一个人} (yī gè rén) «una persona», {五个饼} (wǔ gè bǐng) «cinco panes». El nombre no cambia en plural.
 
-Esto **no** es el plural portugués. {shū} no se vuelve "libros": el plural ya está en el {er}, y {shū} es el mismo sustantivo en las dos frases. Un principiante traduciendo del portugués llega a {shū} {sān}, "libros tres", y se equivoca, porque el sustantivo no tiene sitio después del número.
+## Los más útiles
 
-La confusión tiene un origen: este {er} de plural no es la {érhuà} del capítulo inicial. Aquel cuenta; este solo suaviza el sonido. Son dos cosas distintas que los cursos de chino suelen juntar, y el mandarín hablado las trata de otro modo: en Pekín el plural antiguo sobrevive, en otros dialectos ha desaparecido.
+{个} (gè) es el general y sirve para personas y muchas cosas. {位} (wèi) es para personas, con respeto: {一位先生} (yī wèi xiānsheng) «un señor». {本} (běn) es para libros: {一本书} (yī běn shū). {条} (tiáo) es para cosas largas: {一条鱼} (yī tiáo yú) «un pez», {一条路} (yī tiáo lù) «un camino». {只} (zhī) es para muchos animales: {一只羊} (yī zhī yáng) «una oveja». {棵} (kē) es para plantas: {一棵树} (yī kē shù) «un árbol».
 
-## Números y recuento en los Salmos
+## Dos
 
-Los números aparecen por todas partes en los Salmos y los evangelios: "tres días", "doscientos", "muchos años". Y la aritmética de Ezequiel 3, {sì shí} {nián}, {sì shí} {nián} {hé} {sān} {gè} {yuè}, muestra el otro lado del clasificador: los tres términos cuentan la misma unidad y usan el mismo {个}, y es la ausencia del numeral en el tercero lo que revela que {个} es lo que se repite. Un traductor que traduce cada término por su valor pierde ese recuento. Leer eso sin saber clasificadores es una pared.`),
+Ante un clasificador, «dos» es {两} (liǎng), no {二} (èr): {两个人} (liǎng gè rén) «dos personas».`),
   vocab: [
-    V('个', '个', 'clasificador genérico (gè)'),
-    V('běn', '本', 'clasificador para libros (běn)'),
-    V('zhǐ', '只', 'clasificador para animales (zhī)'),
-    V('zhāng', '张', 'clasificador para hojas (zhāng)'),
-    V('位', '位', 'clasificador cortés para personas (wèi)'),
-    V('liǎng', '两', 'dos (liǎng)'),
-    V('sān', '三', 'tres (sān)'),
-    V('shū', '书', 'libro (shū)'),
-    V('数字', '数字', 'número (shùzì)'),
+    V('个', '个', 'clasificador general (gè)'),
+    V('位', '位', 'clasificador de personas (respeto) (wèi)'),
+    V('本', '本', 'clasificador de libros (běn)'),
+    V('条', '条', 'clasificador de cosas largas (tiáo)'),
+    V('只', '只', 'clasificador de animales (zhī)'),
+    V('棵', '棵', 'clasificador de plantas (kē)'),
+    V('两', '两', 'dos (al contar) (liǎng)'),
+    V('书', '书', 'libro (shū)'),
+    V('饼', '饼', 'pan plano (bǐng)'),
+    V('鱼', '鱼', 'pez (yú)'),
+    V('羊', '羊', 'oveja (yáng)'),
+    V('树', '树', 'árbol (shù)'),
   ],
   rules: [
-    { n: '1', text: T('El número nunca va solo: viene con un clasificador.') },
-    { n: '2', text: T('{两} "dos" se usa solo con clasificador; {二} es el "dos" abstracto.') },
-    {
-      n: '3',
-      text: T('La forma {—er} marca plural con uno, dos y algunos: {yī běn shū} = "un libro".'),
-    },
-    {
-      n: '4',
-      text: T('El sustantivo nunca cambia: el plural está en el {er}, no en el sustantivo.'),
-    },
+    { n: '1', text: T('Número + clasificador + nombre.') },
+    { n: '2', text: T('El nombre queda igual en singular y plural.') },
+    { n: '3', text: T('«Dos» ante clasificador es {两} (liǎng).') },
   ],
   notes: [
-    {
-      label: T('El "tres" entre corchetes en Ezequiel'),
-      text: T(
-        'En la {和合本}, {三} aparece entre corchetes en Ezequiel 3,2 porque el sustantivo {三} significa "número", no el numeral. Es un recordatorio del traductor, no una edición del texto.',
-      ),
-    },
+    { label: T('En la duda, {个} (gè)'), text: T('Cuando no sepas el clasificador de un nombre, usa {个} (gè). Puede no ser el mejor, pero suele entenderse. Atención también a {只} (zhī): leído zhǐ, en otro tono, es «solo, solamente».') },
   ],
   examples: [
-    { text: '两个', gloss: T('liǎng gè — dos (cosas pequeñas)') },
-    { text: '三本', gloss: T('sān běn — tres libros') },
-    { text: '三只', gloss: T('sān zhī — tres animales') },
-    { text: '一张', gloss: T('yì zhāng — una hoja') },
+    { text: '我们这里只有五个饼，两条鱼。', translit: 'Wǒmen zhèlǐ zhǐ yǒu wǔ gè bǐng, liǎng tiáo yú.', gloss: T('Aquí solo tenemos cinco panes y dos peces.') },
+    { text: '他要像一棵树栽在溪水旁', translit: 'Tā yào xiàng yī kē shù zāi zài xīshuǐ páng', gloss: T('Será como un árbol plantado junto al arroyo.') },
+    { text: '一个人有两个儿子。', translit: 'Yī gè rén yǒu liǎng gè érzi.', gloss: T('Un hombre tenía dos hijos.') },
   ],
   tables: [
-    {
-      caption: T('El mismo número, clasificadores distintos'),
-      head: [T('Clasificador'), T('Para'), T('Ejemplo')],
-      rows: [
-        [T('{个} gè'), T('cosas pequeñas o abstractas'), T('{yī gè rén} una persona')],
-        [T('{本} běn'), T('libros, registros'), T('{sān běn shū} tres libros')],
-        [T('{只} zhī'), T('animales'), T('{yī zhī gǒu} un perro')],
-        [T('{位} wèi'), T('personas, con cortesía'), T('{yī wèi xiānsheng} un caballero')],
-      ],
-    },
+    { caption: T('Clasificadores'), head: [T('Clasificador'), T('Para'), T('Ejemplo'), T('Sentido')], rows: [['个 (gè)', T('general'), '一个人 (yī gè rén)', T('una persona')], ['本 (běn)', T('libros'), '一本书 (yī běn shū)', T('un libro')], ['条 (tiáo)', T('cosas largas'), '一条鱼 (yī tiáo yú)', T('un pez')], ['只 (zhī)', T('animales'), '一只羊 (yī zhī yáng)', T('una oveja')], ['棵 (kē)', T('plantas'), '一棵树 (yī kē shù)', T('un árbol')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué clasificador completa {三 ____ 鸡}?'),
-    options: [T('{本}'), T('{只}'), T('{张}'), T('{个}')],
-    answer: 1,
-    hint: T('{鸡} es una gallina, y los animales tienen su propio clasificador.'),
-  },
+  exercise: { kind: 'choose', prompt: T('«Dos personas» es:'), options: [T('二个人 (èr gè rén)'), T('两人个 (liǎng rén gè)'), T('两个人 (liǎng gè rén)')], answer: 2, explanation: T('Ante clasificador se usa {两} (liǎng), y el clasificador va entre el número y el nombre.') },
   exercises: [
-    { kind: 'fill', prompt: T('Escribe el numeral de "tres" en caracteres: ____'), answer: '三' },
-    {
-      kind: 'match',
-      prompt: T('Une el sustantivo con su clasificador'),
-      pairs: [
-        { a: T('libro {书}'), b: T('{本}') },
-        { a: T('perro {狗}'), b: T('{只}') },
-        { a: T('página {页}'), b: T('{张}') },
-        { a: T('persona {人}'), b: T('{个}') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Pon el clasificador propio de libros: «一___书» («un libro»).'), answer: '本', hint: T('Parece «árbol» con una rayita abajo.'), explanation: T('Los libros se cuentan con {本} (běn).') },
+    { kind: 'choose', prompt: T('¿Qué número es {二十三} (èrshísān)?'), options: [T('203'), T('32'), T('23')], answer: 2, explanation: T('Dos dieces más tres: {二十} (èrshí) y {三} (sān).') },
+    { kind: 'match', prompt: T('Une el clasificador con el nombre que combina.'), pairs: [{ a: '一位 (yī wèi)', b: '先生 (xiānsheng)' }, { a: '一条 (yī tiáo)', b: '鱼 (yú)' }, { a: '一只 (yī zhī)', b: '羊 (yáng)' }, { a: '一棵 (yī kē)', b: '树 (shù)' }], answer: [0, 1, 2, 3], explanation: T('{位} (wèi) muestra respeto por personas; {条} (tiáo), {只} (zhī) y {棵} (kē) van con peces, ovejas y árboles.') },
   ],
 };

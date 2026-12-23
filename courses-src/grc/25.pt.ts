@@ -2,159 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 25,
-  title: T('Condicionais'),
-  subtitle: T('εἰ, ἐάν, ἄν: três graus de «se»'),
-  section: T('Sintaxe'),
-  body: C(`## Três mundos possíveis
+  title: T('As frases com «se»'),
+  subtitle: T('εἰ, ἐάν, ἄν'),
+  section: T('A frase'),
+  bibleRef: ['MAT.4.3', 'JHN.8.31', 'JHN.11.21', 'JHN.5.46'],
+  body: C(`O grego tem duas palavras para «se» e três modelos principais.
 
-O grego distingue três graus de condição, cada um com partícula e modo próprios. A condição real ({εἰ} + indicativo) trata o caso como fato ou hipótese aberta: {εἰ πιστεύεις} «se crês (e é fato que…)». A eventual ({ἐάν} + subjuntivo) projeta futuro incerto: {ἐὰν ἀγαπᾶτέ με} «se me amardes (quando amardes)» (Jo 14.15). A irreal ({εἰ} + passado + {ἄν}) lamenta o contrário do fato: {εἰ ἤδειτε} «se soubésseis (mas não sabeis)».
+## {εἰ} com indicativo
 
-O português ajuda: a eventual grega corresponde ao nosso futuro do subjuntivo («se confessarmos», 1Jo 1.9, {ἐὰν ὁμολογῶμεν}) — o grego conserva viva a forma que o português mantém. E a irreal usa o imperfeito/aoristo como o nosso «se soubesse…».
+{εἰ υἱὸς εἶ τοῦ θεοῦ} «se és Filho de Deus». Quem fala toma a condição como ponto de partida do argumento. Isso não quer dizer que ela seja verdadeira, nem que se deva traduzir por «já que».
 
-## Real, eventual, irreal
+## {ἐάν} com subjuntivo
 
-Real: {εἰ} + qualquer tempo do indicativo, na prótase e na apódose conforme o sentido. {εἰ θεὸς ὑπὲρ ἡμῶν} «se Deus é por nós…» (Rm 8.31) — o apóstolo assume o fato e extrai a consequência ({τίς καθ᾽ ἡμῶν;} «quem contra nós?»). Jo 11.40 mistura os mundos de propósito: {οὐκ εἶπόν σοι ὅτι ἐὰν πιστεύσῃς;} «não te disse que, se creres…?».
+{ἐάν} «se» aponta para algo aberto, que pode acontecer: {ἐὰν ὑμεῖς μείνητε} «se vós permanecerdes». O outro verbo pode estar no presente, no futuro ou no imperativo.
 
-Eventual: {ἐάν} (= {εἰ} + {ἄν}) + subjuntivo; apódose em futuro ou imperativo. É a condição do discipulado: {ἐὰν περιπατῶμεν ἐν τῷ φωτί} «se andarmos na luz…» (1Jo 1.7), {ἐὰν ἀγαπᾶτέ με, τὰς ἐντολάς μου τηρήσετε} «se me amardes, guardareis os meus mandamentos» (Jo 14.15).
+## {εἰ} com passado, e {ἄν}
 
-Irreal: {εἰ} + imperfeito/aoristo + {ἄν} nos dois lados. Presente irreal ({εἰ ἦτε} «se fôsseis…», Jo 8.39) e passado irreal ({εἰ ᾔδειτε} «se tivésseis sabido…»). O {ἄν} marca o irrealizável — sem ele, a frase volta ao mundo real.
+É a condição contrária ao fato. {εἰ} vem com um passado do indicativo, e a outra parte tem em geral {ἄν}, que não se traduz sozinho: {εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν} «se estivesses aqui, não teria morrido». O imperfeito fala muitas vezes do presente, e o aoristo, do passado.
 
-## A quarta classe e os desejos
+## A não ser
 
-Resta a condição potencial remota ({εἰ} + optativo … {ἄν} + optativo: «se por acaso…»), raríssima no Novo Testamento — basta reconhecer o optativo (cap. 8). E os comandos condicionais disfarçados: {ὃς ἐὰν θέλῃ} «quem quiser» (Mc 8.34, relativo + {ἐάν} = eventual genérica), {ὅστις} + subjuntivo nas bem-aventuranças invertidas.`),
+{εἰ μή} é «a não ser, exceto», e {ἐὰν μή}, «se não, a menos que».`),
   vocab: [
-    V('ἐάν', 'ἐάν', 'se (eventual)'),
-    V('εἰ', 'εἰ', 'se (real)'),
-    V('ἄν', 'ἄν', 'partícula potencial'),
-    V('ὁμολογῶμεν', 'ὁμολογέω', 'confessemos'),
-    V('περιπατῶμεν', 'περιπατέω', 'andemos'),
-    V('ἀγαπᾶτε', 'ἀγαπάω', 'ameis'),
-    V('θέλῃς', 'θέλω', 'quiseres'),
-    V('εἴπῃς', 'λέγω', 'disseres'),
-    V('νίψω', 'νίπτω', 'lavar'),
-    V('ᾔδειτε', 'οἶδα', 'tivésseis sabido'),
-    V('ὑπέρ', 'ὑπέρ', 'por, em favor de'),
-    V('φῶς', 'φῶς', 'luz'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«ἐὰν ὁμολογῶμεν» (1Jo 1.9) é condição…'),
-    options: [
-      T('Eventual (ἐάν + subjuntivo)'),
-      T('Real (εἰ + indicativo)'),
-      T('Irreal passada'),
-      T('Potencial remota'),
-    ],
-    answer: 0,
-    hint: T('ἐάν + subjuntivo = eventual — regra §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T(
-        'Complete a partícula da condição real: ___ θεὸς ὑπὲρ ἡμῶν («se Deus é por nós», Rm 8.31).',
-      ),
-      answer: 'εἰ',
-      hint: T('Real = εἰ + indicativo.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('«εἰ ἤδειτε» (sem ἄν) seria…'),
-      options: [
-        T('Fato passado, não lamento («se sabíeis»)'),
-        T('Irreal do mesmo jeito'),
-        T('Eventual futura'),
-        T('Ordem direta'),
-      ],
-      answer: 0,
-      hint: T('Sem ἄν não há irreal — regra §4.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada frase à sua classe.'),
-      pairs: [
-        { a: 'εἰ πιστεύεις', b: 'real' },
-        { a: 'ἐὰν πιστεύσῃς', b: 'eventual' },
-        { a: 'εἰ ᾔδεις ἄν', b: 'irreal' },
-        { a: 'ὃς ἐὰν θέλῃ', b: 'eventual genérica' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('εἰ', 'εἰ', 'se'),
+    V('ἄν', 'ἄν', 'partícula de condição'),
+    V('ἀληθῶς', 'ἀληθῶς', 'verdadeiramente'),
+    V('ἀδελφός', 'ἀδελφός', 'irmão'),
+    V('λίθος', 'λίθος', 'pedra'),
+    V('Μωϋσῆς', 'Μωϋσῆς', 'Moisés'),
+    V('ἐμός', 'ἐμός', 'meu'),
+    V('μείνητε', 'μένω', 'permaneçais'),
+    V('ἀπέθανεν', 'ἀποθνῄσκω', 'morreu'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Real = εἰ + indicativo (fato ou hipótese aberta). Eventual = ἐάν + subjuntivo (futuro incerto). Irreal = εἰ + passado + ἄν.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{ἐάν} = εἰ + ἄν fundidos. Diante de ἐάν, espere subjuntivo; diante de εἰ + indicativo, fato.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'A eventual equivale ao futuro do subjuntivo português («se andarmos»). O português conserva o que o grego usa.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('Sem ἄν não há irreal: εἰ + passado sem ἄν descreve fato passado, não lamento.'),
-    },
+    { n: '1', text: T('{εἰ} + indicativo: condição tomada como base do argumento.') },
+    { n: '2', text: T('{ἐάν} + subjuntivo: condição aberta.') },
+    { n: '3', text: T('{εἰ} + passado, com {ἄν} na outra parte: contrário ao fato.') },
   ],
   notes: [
-    {
-      label: T('ἐὰν × ἄν:'),
-      text: T(
-        '{ἐάν} (com ε) abre a condição; {ἄν} sozinho marca potencialidade e irrealidade dentro da frase. {ἐὰν θέλῃς δύνασαί με} «se quiseres, podes curar-me» (Mc 1.40): condição eventual com apódose potencial.',
-      ),
-    },
-    {
-      label: T('João e o eventual:'),
-      text: T(
-        '1 João é a carta do {ἐάν}: 1.7, 1.9, 2.1, 3.21 — testes de comunhão em condição eventual («se andarmos…», «se confessarmos…»). Ler 1Jo depois deste capítulo é colher o plantado.',
-      ),
-    },
+    { label: T('A palavra {ἐάν}'), text: T('{ἐάν} nasceu da união de {εἰ} com {ἄν}. Às vezes {ἄν} ou {ἐάν} aparece junto de «quem»: {ὃς ἄν} com subjuntivo é «quem quer que».') },
   ],
   examples: [
-    { text: '{ἐὰν ὁμολογῶμεν}', gloss: T('se confessarmos (1Jo 1.9)') },
-    { text: '{ἐὰν περιπατῶμεν}', gloss: T('se andarmos na luz (1Jo 1.7)') },
-    { text: '{ἐὰν ἀγαπᾶτέ με}', gloss: T('se me amardes (Jo 14.15)') },
-    { text: '{εἰ θεὸς ὑπὲρ ἡμῶν}', gloss: T('se Deus é por nós (Rm 8.31)') },
-    { text: '{εἰ ἦτε}', gloss: T('se fôsseis (irreal; Jo 8.39)') },
-    { text: '{εἰ ᾔδειτε}', gloss: T('se tivésseis sabido (irreal passado)') },
-    { text: '{ὃς ἐὰν θέλῃ}', gloss: T('quem quiser (eventual genérica; Mc 8.34)') },
-    { text: '{ἐὰν εἴπῃς}', gloss: T('se disseres (futuro incerto)') },
-    { text: '{εἰ πιστεύεις}', gloss: T('se crês (hipótese aberta)') },
-    { text: '{ἐὰν μὴ νίψω}', gloss: T('se eu não lavar (Jo 13.8; eventual negativa)') },
+    { text: 'εἰ υἱὸς εἶ τοῦ θεοῦ, εἰπὲ ἵνα οἱ λίθοι οὗτοι ἄρτοι γένωνται', translit: 'ei hyios ei tou theou, eipe hina hoi lithoi houtoi artoi genōntai', gloss: T('Se és Filho de Deus, dize que estas pedras se tornem pães.') },
+    { text: 'ἐὰν ὑμεῖς μείνητε ἐν τῷ λόγῳ τῷ ἐμῷ, ἀληθῶς μαθηταί μού ἐστε', translit: 'ean hymeis meinēte en tō logō tō emō, alēthōs mathētai mou este', gloss: T('Se permanecerdes na minha palavra, sois verdadeiramente meus discípulos.') },
+    { text: 'κύριε, εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν ὁ ἀδελφός μου', translit: 'kyrie, ei ēs hōde, ouk an apethanen ho adelphos mou', gloss: T('Senhor, se estivesses aqui, meu irmão não teria morrido.') },
+    { text: 'εἰ γὰρ ἐπιστεύετε Μωϋσεῖ, ἐπιστεύετε ἂν ἐμοί', translit: 'ei gar episteuete Mōysei, episteuete an emoi', gloss: T('Pois, se crêsseis em Moisés, creríeis em mim.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — As três condicionais'),
-      head: [T('Classe'), T('Prótase (se…)'), T('Apódose (…então)')],
-      rows: [
-        ['Real', '{εἰ} + indicativo', 'qualquer modo'],
-        ['Eventual', '{ἐάν} + subjuntivo', 'futuro / imperativo'],
-        ['Irreal', '{εἰ} + passado + {ἄν}', 'passado + {ἄν}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Exemplos por classe'),
-      head: [T('Classe'), T('Exemplo'), T('Tradução')],
-      rows: [
-        ['Real', '{εἰ θεὸς ὑπὲρ ἡμῶν}', 'se Deus é por nós (Rm 8.31)'],
-        ['Eventual', '{ἐὰν ὁμολογῶμεν}', 'se confessarmos (1Jo 1.9)'],
-        ['Irreal pres.', '{εἰ ἦτε}', 'se fôsseis (Jo 8.39)'],
-        ['Irreal pass.', '{εἰ ᾔδειτε}', 'se tivésseis sabido'],
-      ],
-    },
+    { caption: T('Três modelos'), head: [T('Com «se»'), T('Outra parte'), T('Sentido')], rows: [[T('εἰ + indicativo'), T('vários tempos e modos'), T('base do argumento')], [T('ἐάν + subjuntivo'), T('presente, futuro, imperativo'), T('condição aberta')], [T('εἰ + passado do indicativo'), T('passado do indicativo, em geral com ἄν'), T('contrário ao fato')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Marta diz {εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν}. O que a frase supõe?'), options: [T('Que Jesus estava lá.'), T('Que Jesus não estava lá.'), T('Que o irmão não morreu.')], answer: 1, explanation: T('{εἰ} com passado e {ἄν} na outra parte falam do que não aconteceu.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com a palavra para «se» que pede subjuntivo: «___ μείνητε».'), answer: ['ἐάν', 'ἐὰν'], hint: T('Tem três letras.'), explanation: T('{μείνητε} é subjuntivo, com {η}; a condição aberta começa por {ἐάν}.') },
+    { kind: 'choose', prompt: T('O que diz {εἰ υἱὸς εἶ τοῦ θεοῦ} sobre a verdade da condição?'), options: [T('Afirma que é falsa.'), T('Toma-a como base, sem provar nada.'), T('Diz que é futura.')], answer: 1, explanation: T('{εἰ} com indicativo presente põe a condição como ponto de partida; o contexto diz o resto.') },
+    { kind: 'match', prompt: T('Ligue a expressão ao sentido.'), pairs: [{ a: 'ἐὰν πιστεύσῃς', b: T('se creres') }, { a: 'εἰ πιστεύεις', b: T('se crês') }, { a: 'ὃς ἂν πιστεύσῃ', b: T('quem quer que creia') }, { a: 'εἰ μή', b: T('exceto') }], answer: [0, 1, 2, 3], explanation: T('{ἐάν} e {ἄν} acompanham o subjuntivo; {εἰ} acompanha aqui o indicativo.') },
   ],
 };

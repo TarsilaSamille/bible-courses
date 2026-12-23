@@ -2,177 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('Imperative'),
-  subtitle: T('λῦε vs λῦσον: commanding process or act'),
+  title: T('The imperative'),
+  subtitle: T('πίστευε, πίστευσον'),
   section: T('The verb'),
-  body: C(`## Command with aspect
+  bibleRef: ['MRK.1.15', 'MRK.5.36', 'LUK.8.50', 'JHN.2.19', 'MRK.4.9'],
+  body: C(`The imperative gives orders and advice and makes requests, also to God.
 
-The Greek imperative orders, exhorts, beseeches and invites — and, like every Greek verb, carries aspect. The present imperative commands continuing or maintaining a process ({μετανοεῖτε} "live in repentance", {προσεύχεσθε} "live praying"); the aorist imperative commands executing an act ({ἔγειρε} "rise!", {πίστευσον} "believe!", Acts 16:31). The famous {μετανοεῖτε} of Mark 1:15 stands in the present: "live in repentance", not "repent once".
+## To one and to several
 
-In reading practice, translations rarely mark the difference — the student must perceive it. Facing two imperatives, ask: does the author want a permanent state (present) or a punctual decision (aorist)?
+In the present: {λῦε} (lye) "loose" to one person, {λύετε} (lyete) to several. In the aorist: {λῦσον} (lyson), {λύσατε} (lysate). There is no augment.
 
-## The imperative persons
+## Present and aorist
 
-The imperative has 2nd and 3rd persons (one does not command oneself in the singular). The present active 2nd sg. is the verb's shortest form: {λῦε} (stem + ε, no ending). The 3rd sg. takes {-τω}: {λυέτω} "let him loose!", {λυσάτω} in the aorist. The 2nd pl. coincides with the indicative ({λύετε}, {λύσατε}) — only context and punctuation reveal the command. The 3rd pl. ends in {-ντων}: {λυόντων}, {λυσάντων}.
+The present asks for the action as a process or habit; the aorist asks for it as a whole. The choice may be only a point of view. The same words of Jesus to Jairus appear as {πίστευε} (pisteue) in Mark 5:36 and {πίστευσον} (pisteuson) in Luke 8:50.
 
-In the middle voice, the 2nd sg. ends in {-ου} ({λύου}, {φοβοῦ}), a form returning in the deponent verbs of ch. 11.
+## The third person
 
-## Prohibiting in Greek
+Greek can also command "him": {ἀκουέτω} (akouetō) "let him hear", {λυσάτω} (lysatō) "let him loose".
 
-Negating the imperative has its own rule, constantly tested and constantly in the text. To forbid a punctual act: {μή} + aorist subjunctive ({μὴ φοβηθῇς} "do not fear", Matt 1:20; {μὴ κρίνετε} "do not judge", Matt 7:1 — here present, "do not live judging"). To forbid continuing something: {μή} + present imperative ({μὴ μεριμνᾶτε} "do not be anxious", Matt 6:31).
+## Forbidding
 
-The pair sums up aspect logic even in negation: stop doing (present) vs do not even start / count it undone (aorist). {μὴ θησαυρίζετε} "do not store up" (habit to abandon) vs {μὴ φοβηθῇς} "do not even fear" (act to avoid).`),
+There are two ways: {μή} + present imperative, {μὴ φοβοῦ} (mē phobou) "do not fear"; and {μή} + aorist subjunctive, {μὴ νομίσητε} (mē nomisēte) "do not think".
+
+## The plural looks like the indicative
+
+{πιστεύετε} can be "you believe" or "believe!". The context decides.`),
   vocab: [
-    V('λῦε', 'λύω', 'loose! (pres.)'),
-    V('λῦσον', 'λύω', 'loose! (aor.)'),
-    V('λύετε', 'λύω', 'loose! (pl.)'),
-    V('λύσατε', 'λύω', 'loose! (pl., aor.)'),
-    V('λυέτω', 'λύω', 'let him loose!'),
-    V('μετανοεῖτε', 'μετανοέω', 'repent'),
-    V('πίστευσον', 'πιστεύω', 'believe!'),
-    V('ἔγειρε', 'ἐγείρω', 'rise!'),
-    V('μή', 'μή', 'not (prohibition)'),
-    V('φοβοῦ', 'φοβέομαι', 'fear! / do not fear!'),
-    V('αἰτεῖτε', 'αἰτέω', 'ask!'),
-    V('γενηθήτω', 'γίνομαι', 'let it be done!'),
-    V('ἐλθέτω', 'ἔρχομαι', 'let him come!'),
-    V('ὕπαγε', 'ὑπάγω', 'go!'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('"μετανοεῖτε" (Mark 1:15) stands in the present because…'),
-    options: [
-      T('Repentance is a state to maintain, not a single act'),
-      T('The aorist does not exist for this verb'),
-      T('It is an order given only to the apostles'),
-      T('Present and aorist are interchangeable'),
-    ],
-    answer: 0,
-    hint: T('Present imperative = process to maintain — rule §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the aorist 2nd singular: λῦ___ ("loose!", decisively).'),
-      answer: 'σον',
-      hint: T('1st aorist: stem + σ + ον.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"μὴ κρίνετε" (Matt 7:1) negates with the present because…'),
-      options: [
-        T('It forbids a habit to drop ("do not live judging")'),
-        T('The aorist would be grammatically wrong'),
-        T('It is an unexplained exception'),
-        T('μή only combines with the present'),
-      ],
-      answer: 0,
-      hint: T('μή + present = stop doing — rule §4.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each form to its description.'),
-      pairs: [
-        { a: 'λῦε', b: '2ª sg. pres.' },
-        { a: 'λῦσον', b: '2ª sg. aor.' },
-        { a: 'λυέτω', b: '3ª sg. pres.' },
-        { a: 'λύου', b: '2ª sg. média' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('μετανοέω', 'μετανοέω', 'to repent'),
+    V('φοβέομαι', 'φοβέομαι', 'to fear'),
+    V('νομίζω', 'νομίζω', 'to think, to suppose'),
+    V('αἰτέω', 'αἰτέω', 'to ask for'),
+    V('ἀκολουθέω', 'ἀκολουθέω', 'to follow'),
+    V('ἑτοιμάζω', 'ἑτοιμάζω', 'to prepare'),
+    V('μόνον', 'μόνον', 'only'),
+    V('ναός', 'ναός', 'temple, sanctuary'),
+    V('οὖς', 'οὖς', 'ear'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Present imperative = process to maintain; aorist imperative = act to execute. The tense choice is the message.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Present 2nd sg. is the shortest form ({λῦε}, {βλέπε}); 3rd sg. takes -τω; 3rd pl. takes -ντων.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Imperative 2nd pl. = indicative 2nd pl. in form ({λύετε}). Only context reveals the command.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Prohibition: {μή} + aorist subjunctive (act) or {μή} + present imperative (habit to drop).',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'In the NT, the 3rd-person imperative translates as "let him…": {ἐλθέτω} "come!", {γενηθήτω} "be it done!".',
-      ),
-    },
+    { n: '1', text: T('Aorist: {-σον} to one person, {-σατε} to several.') },
+    { n: '2', text: T('Prohibition: {μή} + present imperative or {μή} + aorist subjunctive.') },
+    { n: '3', text: T('The ending {-τω} is a third-person command: "let him…".') },
   ],
   notes: [
-    {
-      label: T('Subtlety:'),
-      text: T(
-        '{ἄφες} (Matt 8:22) and {ἄφετε} (Matt 19:14, "let them come to me") are the same verb ({ἀφίημι}, ch. 12) in different tenses: punctual act vs permanent attitude. Aspect decides the translation.',
-      ),
-    },
-    {
-      label: T('Politeness:'),
-      text: T(
-        'The Greek imperative is not rude per se: requests to God ({δός}, "give us", Matt 6:11) and pleas ({ἐλέησόν με}, "have mercy on me") use the same mood as orders. Tone comes from context, not form.',
-      ),
-    },
+    { label: T('Not always "stop"'), text: T('{μή} with the present imperative sometimes asks to stop something already begun, sometimes forbids in general. The form alone does not decide; the scene shows it.') },
   ],
   examples: [
-    { text: '{μετανοεῖτε}', gloss: T('repent (present: state; Mark 1:15)') },
-    { text: '{πίστευσον}', gloss: T('believe! (aorist: decision; Acts 16:31)') },
-    { text: '{ἔγειρε καὶ περιπάτει}', gloss: T('rise and walk! (Matt 9:5)') },
-    { text: '{μὴ φοβοῦ}', gloss: T('do not fear! (Luke 1:30)') },
-    { text: '{μὴ κρίνετε}', gloss: T('do not judge (present: habit; Matt 7:1)') },
-    { text: '{αἰτεῖτε καὶ δοθήσεται}', gloss: T('ask and it shall be given (Matt 7:7)') },
-    { text: '{γενηθήτω τὸ θέλημά σου}', gloss: T('may your will be done (3rd sg.; Matt 6:10)') },
-    { text: '{ἐλθέτω ἡ βασιλεία σου}', gloss: T('may your kingdom come (Matt 6:10)') },
-    { text: '{ὕπαγε εἰς εἰρήνην}', gloss: T('go in peace (Mark 5:34)') },
-    { text: '{ἄφες τοὺς νεκρούς}', gloss: T('leave the dead (aorist: act; Matt 8:22)') },
+    { text: 'μετανοεῖτε καὶ πιστεύετε ἐν τῷ εὐαγγελίῳ', translit: 'metanoeite kai pisteuete en tō euangeliō', gloss: T('Repent and believe in the gospel.') },
+    { text: 'μὴ φοβοῦ, μόνον πίστευε', translit: 'mē phobou, monon pisteue', gloss: T('Do not fear, only believe.') },
+    { text: 'λύσατε τὸν ναὸν τοῦτον', translit: 'lysate ton naon touton', gloss: T('Destroy this temple.') },
+    { text: 'ὃς ἔχει ὦτα ἀκούειν, ἀκουέτω', translit: 'hos echei ōta akouein, akouetō', gloss: T('He who has ears to hear, let him hear.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Present active imperative of λύω'),
-      head: [T('Person'), T('Form'), T('Translation')],
-      rows: [
-        ['2ª sg.', '{λῦε}', 'liberta! (continua)'],
-        ['3ª sg.', '{λυέτω}', 'liberte ele!'],
-        ['2ª pl.', '{λύετε}', 'libertai!'],
-        ['3ª pl.', '{λυόντων}', 'libertem eles!'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Aorist active imperative of λύω'),
-      head: [T('Person'), T('Form'), T('Translation')],
-      rows: [
-        ['2ª sg.', '{λῦσον}', 'liberta! (de uma vez)'],
-        ['3ª sg.', '{λυσάτω}', 'liberte ele!'],
-        ['2ª pl.', '{λύσατε}', 'libertai!'],
-        ['3ª pl.', '{λυσάντων}', 'libertem eles!'],
-      ],
-    },
-    {
-      caption: T('Table 3 — Present middle imperative'),
-      head: [T('Person'), T('Form'), T('Translation')],
-      rows: [
-        ['2ª sg.', '{λύου}', 'liberta-te!'],
-        ['3ª sg.', '{λυέσθω}', 'liberte-se ele!'],
-        ['2ª pl.', '{λύεσθε}', 'libertai-vos!'],
-      ],
-    },
+    { caption: T('The imperative of λύω'), head: [T('Person'), T('Present'), T('Aorist')], rows: [[T('you (one)'), 'λῦε', 'λῦσον'], [T('he, she, it'), 'λυέτω', 'λυσάτω'], [T('you (several)'), 'λύετε', 'λύσατε'], [T('they'), 'λυέτωσαν', 'λυσάτωσαν']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{ἀκουέτω} means:'), options: [T('hear! (to several)'), T('let him hear'), T('he was hearing')], answer: 1, explanation: T('{-τω} is the third-person imperative ending.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Put {πιστεύω} in the aorist imperative, to one person: ___'), answer: 'πίστευσον', hint: T('Compare {λῦσον}.'), explanation: T('Stem + {-σον}, with no augment: "believe!".') },
+    { kind: 'choose', prompt: T('Which sentence is a prohibition?'), options: [T('οὐκ ἀκούετε'), T('μὴ νομίσητε'), T('λύσατε')], answer: 1, explanation: T('{μή} with the aorist subjunctive forbids. {οὐκ ἀκούετε} only denies a fact: "you do not hear".') },
+    { kind: 'match', prompt: T('Match the present imperative with the aorist.'), pairs: [{ a: 'λῦε', b: 'λῦσον' }, { a: 'λυέτω', b: 'λυσάτω' }, { a: 'λύετε', b: 'λύσατε' }, { a: 'πίστευε', b: 'πίστευσον' }], answer: [0, 1, 2, 3], explanation: T('The aorist adds {σ}; the person stays the same in each pair.') },
   ],
 };

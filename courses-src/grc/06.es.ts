@@ -2,170 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
-  title: T('Presente de indicativo en voz activa'),
-  subtitle: T('λύω: el paradigma que abre el verbo griego'),
+  title: T('El presente y el verbo «ser»'),
+  subtitle: T('λέγω, λέγεις, λέγει'),
   section: T('El verbo'),
-  body: C(`## Cuatro preguntas en cada forma verbal
+  bibleRef: ['JHN.9.38', 'JHN.6.47', 'MAT.5.14', 'JHN.10.27', 'JHN.16.31'],
+  body: C(`El verbo griego cambia de final según la persona. El diccionario lo presenta en la forma de «yo» del presente: {λέγω} (legō) «digo».
 
-Cada forma verbal griega responde a cuatro preguntas: persona y número (¿quién?), tiempo y aspecto (¿cuándo y cómo?), voz (¿quién actúa?) y modo (¿hecho, deseo u orden?).{λύουσιν} responde de inmediato: tercera persona del plural, tiempo presente, voz activa, modo indicativo — "ellos sueltan".Este capítulo construye la primera de estas formas, la más simple y frecuente: el presente de indicativo en voz activa.
+## Los finales
 
-El verbo modelo es {λύω} "desatar, desatar", un verbo regular {-ω} sin sorpresas fonéticas.Con él aprendes las seis terminaciones personales, que se repiten (adaptadas) en cada tiempo del indicativo activo.
+{λέγω}, {λέγεις}, {λέγει}, {λέγομεν}, {λέγετε}, {λέγουσι} (legō, legeis, legei, legomen, legete, legousi). Quita {-ω} y pon los finales: {πιστεύω} (pisteuō) «creo», {πιστεύομεν} «creemos». El final de «ellos» puede ganar una {ν}: {λέγουσιν}.
 
-## Los seis finales
+## El pronombre es opcional
 
-El presente se construye como raíz + vocal temática + terminación personal.La raíz de {λύω} es {λυ-};la vocal temática alterna entre {ο} (antes de {μ} y {ν}: {λύομεν}, {λύουσι}) y {ε} (en otros lugares: {λύεις}, {λύει}, {λύετε}).Fusionados con las terminaciones, producen las seis formas paradigmáticas.
+El final ya dice la persona. {ἐγώ} (egō) «yo» y {σύ} (sy) «tú» aparecen para destacar.
 
-Tenga en cuenta el segundo singular {-εις} y el tercero {-ει}: el diptongo final marca a la persona, no el tiempo.Y el tercer plural termina en {-ουσι}, a menudo con nu móvil - {λύουσι(ν)} - como en el cap.3.
+## Qué dice el presente
 
-## El presente no es sólo "ahora"
+Muestra la acción en curso, repetida o general. {ἀκούω} (akouō) puede ser «oigo» o «estoy oyendo». El contexto elige.
 
-El presente griego expresa un aspecto imperfectivo (una acción vista como continua o repetida) más que el tiempo del reloj.Por lo tanto, cubre varios sentidos en inglés: acción en progreso ({βλέπω} "estoy viendo"), hábito ({προσεύχεται} "él habitualmente ora"), intento ({πείθουσιν} "están tratando de persuadir", el llamado presente conativo), incluso futuro cercano ({ἔρχομαι}"Ya voy").
+## El verbo «ser»
 
-También está el presente histórico, querido por los narradores: a mitad de la historia, en el pasado, el autor cambia repentinamente al presente — {καὶ λέγει αὐτῷ} "y le dice" (Marcos 1,40).Mark hace esto más de 150 veces.El efecto es cinematográfico: la escena comienza a transcurrir ante los ojos del lector.
+Es irregular: {εἰμί}, {εἶ}, {ἐστίν}, {ἐσμέν}, {ἐστέ}, {εἰσίν} (eimi, ei, estin, esmen, este, eisin). Cubre «ser» y «estar».
 
-## Cómo estudiar un verbo
+## Negar
 
-El diccionario enumera el verbo por el primer presente singular ({λύω}, {πιστεύω}, {ἔχω}), la forma básica de la que deriva todo el presente.Pero un verbo completo también requiere el futuro, aoristo y perfecto (las llamadas partes principales), que aparecen en capítulos posteriores.Por ahora, memoriza el siguiente paradigma hasta que puedas decirlo sin dudarlo: es el esqueleto de todo lo que te espera.`),
+Se pone {οὐ} (ou) antes del verbo. Ante vocal con espíritu suave es {οὐκ}; con áspero, {οὐχ}: {οὐκ ἀκούω} «no oigo».`),
   vocab: [
-    V('λύω', 'λύω', 'soltar, desatar'),
-    V('λύεις', 'λύω', 'tu pierdes'),
-    V('λύει', 'λύω', 'el pierde'),
-    V('λύομεν', 'λύω', 'desatamos'),
-    V('λύετε', 'λύω', 'tú (pl.) suelto'),
-    V('λύουσι', 'λύω', 'ellos pierden'),
     V('λέγω', 'λέγω', 'decir'),
-    V('βλέπω', 'βλέπω', 'ver'),
     V('πιστεύω', 'πιστεύω', 'creer'),
+    V('ἀκούω', 'ἀκούω', 'oír'),
     V('ἔχω', 'ἔχω', 'tener'),
-    V('γινώσκω', 'γινώσκω', 'saber'),
-    V('λαμβάνω', 'λαμβάνω', 'tomar, recibir'),
-    V('πέμπω', 'πέμπω', 'enviar'),
+    V('γινώσκω', 'γινώσκω', 'conocer'),
     V('γράφω', 'γράφω', 'escribir'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es la tercera persona del plural de "λύω" en presente?'),
-    options: [T('λύει'), T('λύετε'), T('λύουσι(ν)'), T('λύομεν')],
-    answer: 2,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el 1er plural: ___ ("perdemos", de λύω).'),
-      answer: 'λύομεν',
-      hint: T('Vocal temática ο antes de μ: λυ-ο-μεν.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En "καὶ λέγει αὐτῷ" (Marcos 1:40), las señales presentes…'),
-      options: [
-        T('acción habitual'),
-        T('Presente histórico (viveza narrativa)'),
-        T('comando directo'),
-        T('Cierto futuro'),
-      ],
-      answer: 1,
-      hint: T('La historia es pasado y el verbo vino en presente - regla §4.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada forma con su persona.'),
-      pairs: [
-        { a: 'λύεις', b: '2ª sg.' },
-        { a: 'λύετε', b: '2ª pl.' },
-        { a: 'λύομεν', b: '1ª pl.' },
-        { a: 'λύει', b: '3ª sg.' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('βλέπω', 'βλέπω', 'ver, mirar'),
+    V('εἰμί', 'εἰμί', 'ser, estar'),
+    V('οὐ', 'οὐ', 'no'),
+    V('ἀμήν', 'ἀμήν', 'amén, en verdad'),
+    V('σύ', 'σύ', 'tú'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Presente = raíz + vocal temática (ο antes de μ/ν, ε en otros lugares) + terminación personal.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'El diccionario enumera el verbo por el 1er sg.presente ({γράφω}, {πέμπω});de ahí surge todo el presente regular.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Aspecto imperfectivo: el presente muestra una acción habitual o en curso, no simplemente "ahora".',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Presente histórico: los narradores (Marcos sobre todo) utilizan la narrativa del presente medio pasado para darle viveza.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'El 3er pl.a menudo lleva ν móvil ({λέγουσιν});ignorarlo en el análisis, como en el cap.3.',
-      ),
-    },
+    { n: '1', text: T('Presente: {-ω}, {-εις}, {-ει}, {-ομεν}, {-ετε}, {-ουσι(ν)}.') },
+    { n: '2', text: T('{οὐ} ante consonante, {οὐκ} ante espíritu suave, {οὐχ} ante áspero.') },
+    { n: '3', text: T('Una pregunta puede tener las mismas palabras que la afirmación; el signo {;} la distingue.') },
   ],
   notes: [
-    {
-      label: T('Cómo memorizar:'),
-      text: T(
-        'Diga el paradigma en voz alta, marcando el ritmo 1-2-3 / 1-2-3: λύω, λύεις, λύει — λύομεν, λύετε, λύουσι.El oído fija las terminaciones más rápido que el ojo.',
-      ),
-    },
-    {
-      label: T('En el texto:'),
-      text: T(
-        '{λέγω} es el verbo más frecuente en el Nuevo Testamento después de {εἰμί}, y casi siempre aparece como el presente histórico ({λέγει}) en las narrativas.Cada {λέγει} que reconozcas es una victoria de lectura.',
-      ),
-    },
+    { label: T('Oír con genitivo'), text: T('{ἀκούω} puede llevar en genitivo aquello o aquel que se oye: {τῆς φωνῆς μου ἀκούουσιν} (tēs phōnēs mou akouousin), «oyen mi voz». Ese «de» no se traduce.') },
   ],
   examples: [
-    { text: '{βλέπω τὸ φῶς}', gloss: T('Veo la luz (1er sg.)') },
-    { text: '{πιστεύεις εἰς τὸν υἱόν}', gloss: T('Â¿Crees en el Hijo?(2do sg.; Juan 9:35)') },
-    { text: '{ὁ κύριος γινώσκει}', gloss: T('el Señor lo sabe (3er sg.)') },
-    { text: '{ἔχομεν εἰρήνην}', gloss: T('tenemos paz (1.ª pl.; Rom 5:1)') },
-    { text: '{τί ζητεῖτε}', gloss: T('¿Qué estás buscando?(2do pl.; Juan 1:38)') },
-    { text: '{λέγουσιν αὐτῷ}', gloss: T('le dicen (3.ª pl. con ν móvil)') },
-    { text: '{καὶ λέγει αὐτῷ}', gloss: T('y le dice (presente histórico; Marcos 1:40)') },
-    { text: '{ἔρχομαι πρὸς ὑμᾶς}', gloss: T('Voy hacia ti (presente con fuerza futura)') },
-    {
-      text: '{ὁ πατὴρ ἀγαπᾷ τὸν υἱόν}',
-      gloss: T('el Padre ama al Hijo (hábito/estado; Juan 3:35)'),
-    },
-    { text: '{τί ποιεῖτε}', gloss: T('¿qué estás haciendo?(2da pl.)') },
+    { text: 'πιστεύω, κύριε', translit: 'pisteuō, kyrie', gloss: T('Creo, Señor.') },
+    { text: 'Ὑμεῖς ἐστε τὸ φῶς τοῦ κόσμου', translit: 'hymeis este to phōs tou kosmou', gloss: T('Vosotros sois la luz del mundo.') },
+    { text: 'ἄρτι πιστεύετε;', translit: 'arti pisteuete?', gloss: T('¿Ahora creéis?') },
+    { text: 'ἀμὴν ἀμὴν λέγω ὑμῖν', translit: 'amēn amēn legō hymin', gloss: T('En verdad, en verdad os digo.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Presente activo de λύω'),
-      head: [T('Persona'), T('Forma'), T('Traducción')],
-      rows: [
-        ['1ª sg.', '{λύω}', 'eu liberto'],
-        ['2ª sg.', '{λύεις}', 'tu libertas'],
-        ['3ª sg.', '{λύει}', 'ele liberta'],
-        ['1ª pl.', '{λύομεν}', 'nós libertamos'],
-        ['2ª pl.', '{λύετε}', 'vós libertais'],
-        ['3ª pl.', '{λύουσι(ν)}', 'eles libertam'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Finales personales actuales'),
-      head: [T('Persona'), T('Singular'), T('Plural')],
-      rows: [
-        ['1ª pessoa', '{-ω}', '{-ομεν}'],
-        ['2ª pessoa', '{-εις}', '{-ετε}'],
-        ['3ª pessoa', '{-ει}', '{-ουσι(ν)}'],
-      ],
-    },
+    { caption: T('El presente'), head: [T('Persona'), 'λέγω', 'πιστεύω', 'εἰμί'], rows: [[T('yo'), 'λέγω', 'πιστεύω', 'εἰμί'], [T('tú'), 'λέγεις', 'πιστεύεις', 'εἶ'], [T('él, ella'), 'λέγει', 'πιστεύει', 'ἐστί(ν)'], [T('nosotros'), 'λέγομεν', 'πιστεύομεν', 'ἐσμέν'], [T('vosotros'), 'λέγετε', 'πιστεύετε', 'ἐστέ'], [T('ellos, ellas'), 'λέγουσι(ν)', 'πιστεύουσι(ν)', 'εἰσί(ν)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{ἀκούουσιν} quiere decir:'), options: [T('ellos oyen'), T('vosotros oís'), T('nosotros oímos')], answer: 0, explanation: T('{-ουσιν} es el final de «ellos, ellas».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon {λέγω} en la forma de «nosotros», presente: «ἡμεῖς ___».'), answer: 'λέγομεν', hint: T('El final tiene cuatro letras y termina en {ν}.'), explanation: T('«Nosotros» en el presente termina en {-ομεν}.') },
+    { kind: 'choose', prompt: T('¿Cuál es correcto para «no tengo»? {ἔχω} empieza con espíritu suave.'), options: [T('οὐκ ἔχω'), T('οὐχ ἔχω'), T('οὐ ἔχω')], answer: 0, explanation: T('Ante vocal con espíritu suave, la negación es {οὐκ}.') },
+    { kind: 'match', prompt: T('Une la forma de {εἰμί} con la persona.'), pairs: [{ a: 'εἶ', b: T('tú') }, { a: 'ἐστίν', b: T('él, ella') }, { a: 'ἐσμέν', b: T('nosotros') }, { a: 'ἐστέ', b: T('vosotros') }], answer: [0, 1, 2, 3], explanation: T('En {ἐσμέν} y {ἐστέ} todavía se ven los finales {-μεν} y {-τε}.') },
   ],
 };

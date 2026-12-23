@@ -2,181 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 18,
-  section: T('Verbo'),
-  title: T('El pasivo: {被} y {把}'),
-  subtitle: T('El pasivo que el mandarín casi evita, y la construcción que usa en su lugar'),
-  body: C(`
-## {被} marca el pasivo, y el agente va después
+  title: T('{被} (bèi) y {把} (bǎ)'),
+  subtitle: T('被请 · 把羊赐给我'),
+  section: T('El verbo'),
+  bibleRef: ['JHN.2.2', 'MAT.4.1', 'JHN.10.29'],
+  body: C(`Dos palabras cambian el foco de la frase sin cambiar el verbo.
 
-El portugués forma el pasivo con el verbo *ser*: "ele foi batido". El mandarín no tiene esa forma. Usa la partícula **{bèi}** ({被}) pegada al verbo: {tā bèi dǎ le}, "fue batido". La posición es fija, **sujeto + {bèi} + verbo**, y el {bèi} no es una preposición de regencia: es una etiqueta.
+## {被} (bèi): quien sufre la acción
 
-El punto que casi todo el mundo pierde está al final de la frase. En portugués el agente va antes del participio, "fue batido por João". En mandarín va después de todo el sintagma verbal, o no va: {tā bèi dǎ le}, punto final, "fue batido", y nadie sabe por quién. Cuando el agente aparece, aparece al final: {shū bèi tā dǎ le}, "el libro fue batido por él".
+{被} (bèi) hace la voz pasiva. Quien sufre la acción va primero; luego {被} (bèi), quien actúa, y el verbo: {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě) «Jesús fue llevado por el Espíritu al desierto». Quien actúa puede faltar: {他被请} (tā bèi qǐng) «él fue invitado».
 
-O sea: la misma información cabe en los dos idiomas, en posiciones opuestas. El portugués adelanta el agente; el mandarín lo aplaza. Quien traduce del portugués al mandarín y deja el agente al principio produce una frase que suena a traducción.
+Muchas veces el hecho es malo para quien lo sufre: {他被批评了} (tā bèi pīpíng le) «él fue criticado». En la Biblia también se usa para hechos buenos.
 
-## {把}: el par con {被}
+## {把} (bǎ): lo que se hace con la cosa
 
-Y esa es la razón de que {bèi} sea raro en el habla: el mandarín casi siempre dice lo mismo de otro modo. Donde el portugués recurriría al pasivo, el mandarín usa **{bǎ}** ({把}), que sube el objeto y convierte la cosa tratada en el punto de la frase.
+{把} (bǎ) pone el objeto antes del verbo y muestra lo que le pasa: {我父把羊赐给我} (wǒ fù bǎ yáng cì gěi wǒ) «mi Padre me ha dado las ovejas».
 
-{wǒ bǎ shū kàn le}, "yo leí el libro". Sujeto + {bǎ} + objeto + verbo. El objeto es lo que se trata, y al mandarín le gusta mostrar la cosa más que la pasión del sujeto.
+El verbo no va solo: después viene el resultado, el destino o {了} (le). {他把饼吃了} (tā bǎ bǐng chī le) «él se comió el pan». El objeto es algo ya conocido.
 
-Compara con el pasivo equivalente: {shū bèi wǒ kàn le}, "el libro fue leído por mí". Las dos frases dicen lo mismo. La segunda marca que el libro sufrió la acción; la primera marca que el libro es el objeto en **foco**. El mandarín prefiere la primera casi siempre, y por eso el {bèi} aparece tanto en texto escrito y expositivo, en comentario teológico, y tan poco en el habla cotidiana.
+## {将} (jiāng)
 
-Son dos miembros de un par, y la elección entre ellos es una elección de foco, no de sentido:
-
-- {bǎ} destaca el objeto: {wǒ bǎ shū kàn le}, "yo leí el libro".
-- {bèi} destaca el sujeto que sufre la acción: {shū bèi wǒ kàn le}, "el libro fue leído por mí".
-
-Se usa {bǎ} cuando el objeto es conocido y ya está en foco, lo que en la práctica es casi siempre. Se usa {bèi} cuando el sujeto sufre la acción, o cuando el agente es la información importante y hay que nombrarlo. Las dos construcciones pueden convivir en una misma frase con sujetos distintos: {wǒ bǎ shū kàn le, tā bèi wǒ qù le háng}, "yo leí el libro; él fue al banco por mí". Una subordinada con {bǎ}, otra con {bèi}: la frase no queda desequilibrada, porque cada mitad destaca lo que necesita destacar.
-
-## {被} que hace: el uso causativo
-
-El punto más delicado es que el {bèi} también significa "hacer algo", y las dos lecturas son casi idénticas en la superficie.
-
-{bèi} + sustantivo = "ser algo hecho por alguien": {bèi tā kànjiàn}, "ser visto por él". {wǒ bèi tā pīpíng le}, "yo fui elogiado por él". Misma palabra, misma posición, y nada en la forma escrita dice si la frase es pasiva o causativa. Lo que decide es la **naturaleza del verbo**: en {bèi tā kànjiàn}, {tā} es el agente y {kànjiàn}, "ver", es la acción, y el sujeto de la frase es el objetivo. Con sustantivo en lugar de verbo, la construcción con {bèi} es casi siempre causativa: {bèi nà lóu} es literalmente "ser el resultado de derribar a alguien", es decir, "ser derribado por alguien"; {bèi shā rén}, "ser muerto asesino", quiere decir "ser asesinado por alguien", y el agente puede omitirse.
-
-Y es ese uso el que la {和合本} prefiere al traducir el pasivo bíblico. En Isaías 53:3, {tā bèi wǒmen de zuì suǒ kǔ}, "fue angustiado por nuestros pecados". El {bèi} es pasivo; el agente, {wǒmen de zuì}, está en medio, dentro de un sustantivo, y no al final como lo pondría el portugués. El {suǒ} convierte el verbo {kǔ}, "sufrir", en sustantivo agentivo, y es esa construcción, {bèi} más agente nominalizado más {suǒ} más verbo, la que el chino bíblico usa para decir "fue angustiado por". Compara con Mateo 27:46, {bèi dīng le}, "fue clavado": el mismo {bèi}, sin agente alguno, porque la cruz es el agente implícito y nombrarlo sería un escándalo.
-
-## La negación con {被} y {把}
-
-La negación va antes del verbo, y la posición es fija: {wǒ bù chī}, la partícula pegada al verbo. Con {bèi} y {bǎ} la situación es otra, porque esas dos palabras desplazan el verbo de sitio. En {tā bèi dǎ le}, el {dǎ} ya no está pegado al sujeto: hay una partícula entre los dos. En {wǒ bǎ shū kàn le}, el {kàn} fue empujado más allá del objeto. Y la negación se adapta: sigue siendo {méi} ({没}), no {bù}, y entra antes del {bèi} o del {bǎ}, {tā méi bèi dǎ}, "no fue batido", {wǒ méi bǎ shū kàn wán}, "no leí el libro entero". Quien escribe {bù} por costumbre donde el mandarín exige {méi} produce una frase que suena rara sin que nadie sepa decir por qué.`),
+En la Biblia, {将} (jiāng) hace muchas veces el papel de {把} (bǎ). En Juan 3:16, Dios {将他的独生子赐给他们} (jiāng tā de dúshēngzǐ cì gěi tāmen) «les dio a su Hijo único».`),
   vocab: [
-    V('被', '被', 'partícula pasiva; con sustantivo, "ser hecho por" (bèi)'),
-    V('把', '把', 'partícula que destaca el objeto y va antes del verbo (bǎ)'),
-    V('打', '打', 'golpear; hacer (dǎ)'),
-    V('书', '书', 'libro (shū)'),
-    V('看', '看', 'ver; leer (kàn)'),
-    V('罪', '罪', 'pecado (zuì)'),
-    V('所', '所', 'nominalizador "aquello que"; forma agente de un verbo (suǒ)'),
-    V('苦', '苦', 'sufrir; ser angustiado (kǔ)'),
+    V('被', '被', 'ser (pasiva), por (bèi)'),
+    V('把', '把', 'pone el objeto antes del verbo (bǎ)'),
+    V('将', '将', 'como {把} (bǎ), literario (jiāng)'),
+    V('赐', '赐', 'conceder (cì)'),
+    V('引', '引', 'guiar, llevar (yǐn)'),
+    V('圣灵', '圣灵', 'Espíritu Santo (Shènglíng)'),
+    V('旷野', '旷野', 'desierto (kuàngyě)'),
+    V('批评', '批评', 'criticar (pīpíng)'),
+    V('磐石', '磐石', 'roca (pánshí)'),
+    V('建造', '建造', 'construir (jiànzào)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El pasivo es sujeto + {bèi} + verbo: {tā bèi dǎ le}. El {bèi} es etiqueta, no preposición.',
-      ),
-    },
-    { n: '2', text: T('El agente va DESPUÉS del sintagma verbal, o no va: {shū bèi tā dǎ le}.') },
-    {
-      n: '3',
-      text: T(
-        'La construcción con {bǎ} es sujeto + {bǎ} + objeto + verbo, y sustituye al pasivo en el habla: {wǒ bǎ shū kàn le}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'El {bǎ} destaca el objeto; el {bèi} destaca el sujeto que sufre la acción. La elección es de foco, no de sentido.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{bèi} + sustantivo es causativo, "ser hecho por": {bèi tā kànjiàn} es "ser visto por él".',
-      ),
-    },
+    { n: '1', text: T('Quien sufre + {被} (bèi) + quien actúa + verbo.') },
+    { n: '2', text: T('Quien actúa + {把} (bǎ) + cosa + verbo + resultado.') },
+    { n: '3', text: T('La negación va antes de {被} (bèi) y de {把} (bǎ).') },
   ],
   notes: [
-    {
-      label: T('El agente nunca va antes'),
-      text: T(
-        'El portugués escribe "fue batido por João" y pone el agente delante. El mandarín escribe {shū bèi tā dǎ le} y pone el agente al final. Lo que es información nueva en portugués se adelanta; en mandarín se aplaza.',
-      ),
-    },
-    {
-      label: T('Con {bèi} la negación es {méi}'),
-      text: T(
-        '{tā méi bèi dǎ} — "no fue batido". El {méi} entra antes del {bèi}, no pegado al verbo como en la lección 9, y el {bù} suena mal ahí: el {bèi} y el {bǎ} desplazan el verbo, y el mandarín se queda con la negación de pasado.',
-      ),
-    },
+    { label: T('{将} (jiāng) tiene otro uso'), text: T('Ante un verbo, {将} (jiāng) también puede indicar futuro: {将来} (jiānglái) es «el futuro». Si después va un nombre y luego un verbo, equivale a {把} (bǎ).') },
   ],
   examples: [
-    { text: '他被打了', gloss: T('tā bèi dǎ le — fue batido') },
-    { text: '書被他看了', gloss: T('shū bèi tā kàn le — el libro fue leído por él') },
-    { text: '我把書看了', gloss: T('wǒ bǎ shū kàn le — yo leí el libro') },
-    {
-      text: '他被我們的罪所苦',
-      gloss: T('tā bèi wǒmen de zuì suǒ kǔ — fue angustiado por nuestros pecados (Isaías 53:3)'),
-    },
+    { text: '耶稣被圣灵引到旷野', translit: 'Yēsū bèi Shènglíng yǐn dào kuàngyě', gloss: T('Jesús fue llevado por el Espíritu Santo al desierto.') },
+    { text: '耶稣和他的门徒也被请去赴席。', translit: 'Yēsū hé tā de méntú yě bèi qǐng qù fùxí.', gloss: T('Jesús y sus discípulos también fueron invitados al banquete.') },
+    { text: '我要把我的教会建造在这磐石上', translit: 'Wǒ yào bǎ wǒ de jiàohuì jiànzào zài zhè pánshí shàng', gloss: T('Edificaré mi iglesia sobre esta roca.') },
+    { text: '将他的独生子赐给他们', translit: 'jiāng tā de dúshēngzǐ cì gěi tāmen', gloss: T('les dio a su Hijo único') },
   ],
   tables: [
-    {
-      caption: T('La misma acción en tres construcciones'),
-      head: [T('Frase'), T('Construcción'), T('Lo que se destaca'), T('Portugués')],
-      rows: [
-        [
-          T('{wǒ kàn le shū}'),
-          T('sujeto — verbo — objeto, la forma neutra'),
-          T('la acción'),
-          T('yo leí el libro'),
-        ],
-        [
-          T('{wǒ bǎ shū kàn le}'),
-          T('{bǎ}: el objeto sube antes del verbo'),
-          T('el objeto'),
-          T('yo leí el libro, con el libro en foco'),
-        ],
-        [
-          T('{shū bèi wǒ kàn le}'),
-          T('{bèi}: pasivo con agente explícito'),
-          T('el sujeto que sufre'),
-          T('el libro fue leído por mí'),
-        ],
-      ],
-    },
-    {
-      caption: T('{bèi} y {bǎ} lado a lado'),
-      head: [T('Partícula'), T('Posición'), T('Realce'), T('Cuándo se usa')],
-      rows: [
-        [
-          T('{bèi}'),
-          T('sujeto + {bèi} + verbo'),
-          T('el sujeto sufre la acción'),
-          T('cuando hay que nombrar al agente, o va después'),
-        ],
-        [
-          T('{bǎ}'),
-          T('sujeto + {bǎ} + objeto + verbo'),
-          T('el objeto es tratado'),
-          T('cuando el objeto ya está en foco — casi siempre'),
-        ],
-      ],
-    },
+    { caption: T('La misma acción, tres focos'), head: [T('Molde'), T('Frase'), T('Sentido')], rows: [[T('simple'), '他吃了饼 (tā chī le bǐng)', T('él comió pan')], [T('con 把 (bǎ)'), '他把饼吃了 (tā bǎ bǐng chī le)', T('él se comió el pan')], [T('con 被 (bèi)'), '饼被他吃了 (bǐng bèi tā chī le)', T('el pan fue comido por él')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {書被我看了}, ¿qué marca el {bèi}?'),
-    options: [
-      T('El objeto, subido al frente'),
-      T('El paso del sujeto, que sufre la acción'),
-      T('La negación de la acción'),
-      T('El tiempo de la acción'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('En {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě), ¿quién guía?'), options: [T('圣灵 (Shènglíng)'), T('耶稣 (Yēsū)'), T('旷野 (kuàngyě)')], answer: 0, explanation: T('Quien actúa va justo después de {被} (bèi). Jesús, antes de {被} (bèi), es quien es llevado.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa "fue batido" con la partícula del pasivo: 他____打了'),
-      answer: '被',
-    },
-    {
-      kind: 'match',
-      prompt: T('Une la construcción con lo que destaca'),
-      pairs: [
-        { a: T('{bèi}'), b: T('el sujeto que sufre la acción') },
-        { a: T('{bǎ}'), b: T('el objeto en foco') },
-        { a: T('agente al final del sintagma'), b: T('solo es posible con {bèi}') },
-        { a: T('{méi} antes del {bèi}'), b: T('la negación del pasivo') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Para decir "yo leí el libro" de la manera más natural del mandarín, ¿qué forma?'),
-      options: [T('{書被我看了}'), T('{我把書看了}'), T('{被書我看了}'), T('{我書看了}')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Completa: «他___饼吃了» («él se comió el pan»); usa la palabra que pone el objeto antes del verbo en el habla común.'), answer: '把', hint: T('La otra palabra con ese papel es del lenguaje bíblico.'), explanation: T('{把} (bǎ) trae el pan antes del verbo, y {了} (le) cierra la acción.') },
+    { kind: 'choose', prompt: T('{他被批评了} (tā bèi pīpíng le) quiere decir:'), options: [T('él fue criticado'), T('él criticó a alguien'), T('él no fue criticado')], answer: 0, explanation: T('Con {被} (bèi), el sujeto sufre la acción.') },
+    { kind: 'match', prompt: T('Une la frase con su sentido.'), pairs: [{ a: '他请我 (tā qǐng wǒ)', b: T('él me invita') }, { a: '他被请 (tā bèi qǐng)', b: T('él es invitado') }, { a: '他把书给我 (tā bǎ shū gěi wǒ)', b: T('él me da el libro') }, { a: '书被他买了 (shū bèi tā mǎi le)', b: T('el libro fue comprado por él') }], answer: [0, 1, 2, 3], explanation: T('Mira quién está antes del verbo y qué palabra lo acompaña.') },
   ],
 };

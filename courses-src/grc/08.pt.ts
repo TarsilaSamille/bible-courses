@@ -2,192 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Imperfeito e Aoristo (1º)'),
-  subtitle: T('ἔλυον × ἔλυσα: o passado em dois aspectos'),
+  title: T('O passado: imperfeito e aoristo'),
+  subtitle: T('ἔλυον, ἔλυσα'),
   section: T('O verbo'),
-  body: C(`## O aumento: a marca do passado
+  bibleRef: ['JHN.3.16', 'MRK.2.13', 'LUK.17.27', 'ROM.4.3'],
+  body: C(`O grego tem dois passados muito usados. Os dois levam um sinal na frente, o aumento.
 
-O imperfeito e o aoristo (como todo passado do indicativo) levam aumento — um prefixo que aponta para trás no tempo. Diante de consoante, o aumento é silábico: acrescenta-se {ἐ-} ao início ({λύω} → {ἔλυον}, {ἔλυσα}). Diante de vogal, o aumento é temporal: a vogal inicial se alonga — {ἀ} vira {ἠ} ({ἀκούω} → {ἤκουον}), {ἐ} vira {ἠ} ({ἐλπίζω} → {ἤλπιζον}), {ο} vira {ὠ}.
+## O aumento
 
-Só o indicativo leva aumento. Subjuntivo, optativo, imperativo, infinitivo e particípio nunca o usam — por isso, ao ver {ἐ-} no início de um verbo, você já sabe: é indicativo passado.
+Antes de consoante, é um {ε-}: {λύω} (lyō) «solto», {ἔλυον} (elyon) «soltava». Se o verbo começa por vogal, ela se alonga: {ἀκούω}, {ἤκουον} (ēkouon) «ouvia».
 
-## O imperfeito: o passado que durava
+## O imperfeito
 
-O imperfeito usa o tema do presente + aumento + terminações secundárias ({-ον, -ες, -ε, -ομεν, -ετε, -ον}). Paradigma: {ἔλυον, ἔλυες, ἔλυε(ν), ἐλύομεν, ἐλύετε, ἔλυον}. Repare que a 1ª sg. e a 3ª pl. têm a mesma forma ({ἔλυον}) — só o contexto distingue.
+Usa o radical do presente: {ἔλυον}, {ἔλυες}, {ἔλυεν}. Mostra a ação em curso ou repetida no passado: {ἐδίδασκεν} (edidasken) «ensinava».
 
-O sentido é o do presente transportado ao passado: ação em curso ({ἐδίδασκεν} «ensinava, estava ensinando»), hábito ({ἐβάπτιζεν} «costumava batizar»), tentativa, descrição de cenário. Marcos pinta cenários no imperfeito e dispara a ação no aoristo — saber alternar os dois é ler Marcos no ritmo certo.
+## O aoristo
 
-## O aoristo 1º: o passado pontual
+Põe um {σ} e finais com {α}: {ἔλυσα}, {ἔλυσας}, {ἔλυσεν}. Apresenta a ação como um todo, sem olhar por dentro: {ἐπίστευσεν} (episteusen) «creu». Ele não diz se ela foi rápida ou demorada, única ou repetida.
 
-O aoristo primeiro (ou sigmático) usa o tema verbal + {σα} + aumento + as mesmas terminações secundárias: {ἔλυσα, ἔλυσας, ἔλυσε(ν), ἐλύσαμεν, ἐλύσατε, ἔλυσαν}. O {σ} do {σα} é a assinatura do tempo — vendo sigma entre tema e terminação, pense aoristo.
+## O {σ} e as consoantes
 
-O sentido é perfectivo: a ação vista como um todo concluído, sem interesse pela duração. {ἐβάπτισεν} «batizou» (o ato), contra {ἐβάπτιζεν} «batizava» (o costume). Em narrativa, o aoristo carrega a espinha dorsal dos eventos: {ἦλθεν, εἶδεν, ἐνίκησεν} — veio, viu, venceu.
+{π}, {β}, {φ} + {σ} dão {ψ}: {γράφω}, {ἔγραψα} (egrapsa). {κ}, {γ}, {χ} + {σ} dão {ξ}: {διώκω}, {ἐδίωξα} (ediōxa). {τ}, {δ}, {θ} e muitas vezes {ζ} caem: {βαπτίζω}, {ἐβάπτισα} (ebaptisa).
 
-## Imperfeito × aoristo na prática
+## Os contratos
 
-O contraste aparece em pares mínimos do próprio Novo Testamento: {ἔλεγεν} «dizia, ia dizendo» (processo) × {εἶπεν} «disse» (ato); {ἐζήτουν} «procuravam» × {εὗρον} «acharam»; {ἔτυπτον} «batiam» × {ἤνοιξεν} «abriu». O imperfeito prepara, o aoristo executa.
-
-Cuidado com um falso contraste: o aoristo NÃO significa necessariamente ação rápida ou instantânea — significa ação vista como completa. {ἐβασίλευσεν} «reinou» pode cobrir quarenta anos; o ponto é que o autor os apresenta como um bloco concluído.`),
+A vogal se alonga antes do {σ}: {ἀγαπάω}, {ἠγάπησα} (ēgapēsa); {ποιέω}, {ἐποίησα} (epoiēsa).`),
   vocab: [
-    V('ἔλυον', 'λύω', 'eu/eles libertava(m) (impf.)'),
-    V('ἔλυες', 'λύω', 'tu libertavas (impf.)'),
-    V('ἔλυε', 'λύω', 'ele libertava (impf.)'),
-    V('ἔλυσα', 'λύω', 'eu libertei (aor.)'),
-    V('ἔλυσας', 'λύω', 'tu libertaste (aor.)'),
-    V('ἔλυσε', 'λύω', 'ele libertou (aor.)'),
-    V('ἐλύσαμεν', 'λύω', 'nós libertamos (aor.)'),
-    V('ἔλυσαν', 'λύω', 'eles libertaram (aor.)'),
-    V('ἐδίδασκεν', 'διδάσκω', 'ensinava (impf.)'),
-    V('ἔλεγεν', 'λέγω', 'dizia (impf.)'),
-    V('εἶπεν', 'λέγω', 'disse (aor.)'),
-    V('ἐβάπτιζεν', 'βαπτίζω', 'batizava (impf.)'),
-    V('ἐβάπτισεν', 'βαπτίζω', 'batizou (aor.)'),
-    V('ἤκουσεν', 'ἀκούω', 'ouviu (aor.)'),
-    V('ἐπίστευσαν', 'πιστεύω', 'creram (aor.)'),
-    V('ἦλθεν', 'ἔρχομαι', 'veio (aor.)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«ἔλυσαν» é imperfeito ou aoristo, e por quê?'),
-    options: [
-      T('Imperfeito (tema do presente)'),
-      T('Aoristo (sigma entre tema e terminação)'),
-      T('Presente histórico'),
-      T('Perfeito sem reduplicação'),
-    ],
-    answer: 1,
-    hint: T('Procure o σ: ἔ-λυ-σ-αν.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete a 3ª pessoa do singular do imperfeito: ἔλυ___ («ele libertava»).'),
-      answer: 'ε',
-      hint: T('Terminações secundárias: -ον, -ες, -ε…'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em Mc 1.4-9, «ἐβάπτιζεν» (v.4) × «ἐβάπτισεν» (v.9): o contraste aspectual é…'),
-      options: [
-        T('Hábito duradouro × ato pontual'),
-        T('Futuro × passado'),
-        T('Ativo × passivo'),
-        T('Ordem × descrição'),
-      ],
-      answer: 0,
-      hint: T('João batizava (costume); Jesus foi batizado (evento).'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada forma ao seu tempo.'),
-      pairs: [
-        { a: 'ἐλύομεν', b: 'imperfeito' },
-        { a: 'ἐλύσαμεν', b: 'aoristo' },
-        { a: 'ἤκουσαν', b: 'aoristo (aumento temporal)' },
-        { a: 'λέγουσιν', b: 'presente (sem aumento!)' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('λύω', 'λύω', 'soltar, desatar'),
+    V('διδάσκω', 'διδάσκω', 'ensinar'),
+    V('διώκω', 'διώκω', 'perseguir'),
+    V('βαπτίζω', 'βαπτίζω', 'batizar'),
+    V('ἐσθίω', 'ἐσθίω', 'comer'),
+    V('πίνω', 'πίνω', 'beber'),
+    V('κηρύσσω', 'κηρύσσω', 'proclamar'),
+    V('ὄχλος', 'ὄχλος', 'multidão'),
+    V('γάρ', 'γάρ', 'pois'),
+    V('δέ', 'δέ', 'mas, e'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Só o indicativo leva aumento. Verbo com {ἐ-} inicial ou vogal alongada = passado do indicativo.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Imperfeito = tema do presente + aumento + terminações secundárias. Sentido: ação passada em curso ou habitual.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Aoristo 1º = tema + σα + aumento + terminações secundárias. O σ entre tema e terminação é a assinatura.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Terminações secundárias ativas: -ον, -ες, -ε, -ομεν, -ετε, -ον. Servem ao imperfeito, ao aoristo e ao mais-que-perfeito.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Aoristo = ação completa (não necessariamente rápida). Imperfeito = ação em processo. O par {ἔλεγεν}/{εἶπεν} resume tudo.',
-      ),
-    },
+    { n: '1', text: T('Imperfeito: aumento + radical do presente. Ação em curso ou repetida.') },
+    { n: '2', text: T('Aoristo: aumento + {σ} + finais com {α}. Ação vista como um todo.') },
+    { n: '3', text: T('Verbo que começa por {α} ou {ε} tem aumento em {η}, na maioria dos casos: {ἀγαπάω}, {ἠγάπησα}.') },
   ],
   notes: [
-    {
-      label: T('Nuance avançada:'),
-      text: T(
-        'O aoristo tem usos além do passado pontual: ingressivo ({ἐπίστευσαν} «passaram a crer»), gnômico (verdades gerais) e até dramático. O capítulo fixa o uso narrativo; os demais aparecem na leitura.',
-      ),
-    },
-    {
-      label: T('Armadilha:'),
-      text: T(
-        '{ἔλυον} pode ser 1ª sg. («eu libertava») ou 3ª pl. («eles libertavam»). Diante da ambiguidade, o sujeito explícito ou o contexto decidem — nunca chute pelo isolamento.',
-      ),
-    },
+    { label: T('{Ἔλυον} tem dois sujeitos'), text: T('No imperfeito, «eu» e «eles» têm a mesma forma: {ἔλυον}. No aoristo eles se separam: {ἔλυσα} «eu soltei», {ἔλυσαν} «eles soltaram».') },
   ],
   examples: [
-    { text: '{ἐδίδασκεν ἐν τῇ συναγωγῇ}', gloss: T('ensinava na sinagoga (Mc 1.21; cenário)') },
-    { text: '{ἐξῆλθεν τὸ πνεῦμα}', gloss: T('saiu o espírito (aoristo: evento; Mc 1.26)') },
-    { text: '{ἔλεγεν αὐτοῖς}', gloss: T('dizia-lhes, ia dizendo (processo)') },
-    { text: '{εἶπεν αὐτοῖς}', gloss: T('disse-lhes (ato concluído)') },
-    { text: '{ἐβάπτιζεν ἐν τῇ ἐρήμῳ}', gloss: T('batizava no deserto (hábito; Mc 1.4)') },
-    { text: '{ἐβάπτισεν αὐτόν}', gloss: T('batizou-o (ato; Mc 1.9)') },
-    { text: '{ἤκουσαν τὴν φωνήν}', gloss: T('ouviram a voz (aumento temporal; At 9.7)') },
-    { text: '{ἐζήτουν αὐτὸν}', gloss: T('procuravam-no (tentativa em curso)') },
-    { text: '{εὗρον τὸ παιδίον}', gloss: T('acharam o menino (resultado; Mt 2.11)') },
-    {
-      text: '{ἐπίστευσαν εἰς αὐτόν}',
-      gloss: T('creram nele (aoristo ingressivo: «passaram a crer»; Jo 2.11)'),
-    },
+    { text: 'ἠγάπησεν ὁ θεὸς τὸν κόσμον', translit: 'ēgapēsen ho theos ton kosmon', gloss: T('Deus amou o mundo.') },
+    { text: 'καὶ ἐδίδασκεν αὐτούς', translit: 'kai edidasken autous', gloss: T('E ele os ensinava.') },
+    { text: 'ἤσθιον, ἔπινον', translit: 'ēsthion, epinon', gloss: T('Comiam, bebiam.') },
+    { text: 'ἐπίστευσεν δὲ Ἀβραὰμ τῷ θεῷ', translit: 'episteusen de Abraam tō theō', gloss: T('E Abraão creu em Deus.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Imperfeito ativo de λύω'),
-      head: [T('Pessoa'), T('Forma'), T('Tradução')],
-      rows: [
-        ['1ª sg.', '{ἔλυον}', 'eu libertava'],
-        ['2ª sg.', '{ἔλυες}', 'tu libertavas'],
-        ['3ª sg.', '{ἔλυε(ν)}', 'ele libertava'],
-        ['1ª pl.', '{ἐλύομεν}', 'nós libertávamos'],
-        ['2ª pl.', '{ἐλύετε}', 'vós libertáveis'],
-        ['3ª pl.', '{ἔλυον}', 'eles libertavam'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Aoristo 1º ativo de λύω'),
-      head: [T('Pessoa'), T('Forma'), T('Tradução')],
-      rows: [
-        ['1ª sg.', '{ἔλυσα}', 'eu libertei'],
-        ['2ª sg.', '{ἔλυσας}', 'tu libertaste'],
-        ['3ª sg.', '{ἔλυσε(ν)}', 'ele libertou'],
-        ['1ª pl.', '{ἐλύσαμεν}', 'nós libertamos'],
-        ['2ª pl.', '{ἐλύσατε}', 'vós libertastes'],
-        ['3ª pl.', '{ἔλυσαν}', 'eles libertaram'],
-      ],
-    },
-    {
-      caption: T('Tabela 3 — Aumento temporal (verbo em vogal)'),
-      head: [T('Presente'), T('Aumento'), T('Exemplo passado')],
-      rows: [
-        ['ἀκούω', 'ἀ → ἠ', '{ἤκουον} / {ἤκουσα}'],
-        ['ἐλπίζω', 'ἐ → ἠ', '{ἤλπιζον} / {ἤλπισα}'],
-        ['ὁράω', 'ὁ → ὡ', '{ἑώρων} / {εἶδον}'],
-      ],
-    },
+    { caption: T('λύω no passado'), head: [T('Pessoa'), T('Imperfeito'), T('Aoristo')], rows: [[T('eu'), 'ἔλυον', 'ἔλυσα'], [T('tu'), 'ἔλυες', 'ἔλυσας'], [T('ele, ela'), 'ἔλυε(ν)', 'ἔλυσε(ν)'], [T('nós'), 'ἐλύομεν', 'ἐλύσαμεν'], [T('vós'), 'ἐλύετε', 'ἐλύσατε'], [T('eles, elas'), 'ἔλυον', 'ἔλυσαν']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('O que diz o aoristo sobre a ação?'), options: [T('Que ela foi rápida.'), T('Que ela ainda não acabou.'), T('Ele a apresenta como um todo.')], answer: 2, explanation: T('A duração e a repetição vêm do contexto; o aoristo não as informa.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Ponha {βαπτίζω} no aoristo, «eu»: ___'), answer: 'ἐβάπτισα', hint: T('Aumento na frente; o {ζ} cai diante do {σ}.'), explanation: T('Aumento {ἐ-}, queda do {ζ} e final {-σα}: «batizei».') },
+    { kind: 'choose', prompt: T('{ἐλύομεν} é:'), options: [T('aoristo, «nós»'), T('presente, «nós»'), T('imperfeito, «nós»')], answer: 2, explanation: T('Tem aumento, então não é presente; não tem {σα}, então não é aoristo.') },
+    { kind: 'match', prompt: T('Ligue o presente ao aoristo.'), pairs: [{ a: 'γράφω', b: 'ἔγραψα' }, { a: 'ἀκούω', b: 'ἤκουσα' }, { a: 'διώκω', b: 'ἐδίωξα' }, { a: 'ποιέω', b: 'ἐποίησα' }], answer: [0, 1, 2, 3], explanation: T('{φσ} dá {ψ}, {κσ} dá {ξ}, e a vogal do contrato se alonga.') },
   ],
 };

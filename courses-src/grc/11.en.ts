@@ -2,173 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 11,
-  title: T('Infinitive and Participle'),
-  subtitle: T('λύειν and λύων: the verb turned noun'),
+  title: T('The infinitive and a first participle'),
+  subtitle: T('λύειν, λῦσαι; ὁ πιστεύων'),
   section: T('The verb'),
-  body: C(`## Overview of nominal forms
+  bibleRef: ['MAT.6.24', 'MAT.5.17', 'JHN.3.30', 'JHN.6.47'],
+  body: C(`The infinitive names the action without telling the person: "to loose". The participle is an adjective made from a verb: "loosing, who looses".
 
-Infinitive and participle are the verb's nominal forms: they carry verbal meaning (tense and voice) but function as nominals. The infinitive works as a noun ({λύειν} "to loose", as in "I want to loose"); the participle works as an adjective ({λύων} "the one loosing", as in "the man who looses"). This chapter gives the overview; participles earn two chapters of their own (21–22), such is their importance.
+## The forms of the infinitive
 
-## The infinitive and its uses
+The present ends in {-ειν}: {λύειν} "to loose", {ἀκούειν} "to hear". The aorist ends in {-σαι}, with no augment: {λῦσαι}, {ἀκοῦσαι}. From {εἰμί} it is {εἶναι}. Contract verbs merge: {ποιεῖν}, {ἀγαπᾶν}.
 
-The morphology is simple: present active {λύειν}, present middle {λύεσθαι}, aorist active {λῦσαι}, aorist passive {λυθῆναι}, perfect {λελυκέναι}. No person, no number — only tense (aspect) and voice.
+## Where it appears
 
-The uses: complement of verbs like {θέλω} "to wish", {δύναμαι} "to be able", {μέλλω} "to be about to" ({θέλω λύειν} "I wish to loose"); articular infinitive as a full noun ({τὸ πιστεύειν} "believing", {τὸ ζῆν} "living"); result with {ὥστε} + infinitive ({ὥστε πιστεῦσαι} "so that they believed"); and indirect discourse ({ἔφη λῦσαι} "he said he had loosed" — ch. 25).
+After {δύναται} "is able", {θέλω} "I want" and {δεῖ} "it is necessary": {δύναται ἀκούειν} "he can hear". With a verb of motion it tells the purpose: {ἦλθον πληρῶσαι} "I came to fulfil".
 
-## The participle: the chameleon
+## Who does the action
 
-The participle declines like an adjective (gender, number, case) and means like a verb (tense, voice). The forms of {λύω}: present active {λύων, λύουσα, λῦον}; active aorist {λύσας, λύσασα, λύσαν}; perfect {λελυκώς, λελυκυῖα, λελυκός}; middle {λυόμενος, λυσάμενος}; passive {λυθείς, λυθεῖσα, λυθέν}.
+If the infinitive has its own subject, that is usually in the accusative: {ἐκεῖνον δεῖ αὐξάνειν} "he must increase".
 
-Three employments: adjectival ("the {ὁ λύων} man"), substantivized ({οἱ πιστεύοντες} "those who believe", {ὁ κλέπτων} "the thief") and adverbial — the most frequent and richest. The adverbial (circumstantial) participle needs no conjunction and compresses whole clauses: {ἀκούσας} "having heard / when he heard / because he heard". Relative time: aorist = prior to the main action; present = simultaneous.
+## The participle with an article
 
-## How to read an adverbial participle
+{πιστεύων} is "believing". With an article it becomes a person: {ὁ πιστεύων} "the one who believes", {οἱ πιστεύοντες} "those who believe".
 
-Facing {λέγων}, {ἀκούσας}, {ἐλθών}, ask: who performs the participle's action? If it is the main clause's subject, it is a simple circumstantial — translate by context: temporal ("when…"), causal ("because…"), concessive ("although…"), conditional ("if…"), modal ("…-ing"), final ("in order to…") or attendant circumstance. {ἀποκριθεὶς εἶπεν} "answering, he said" is so common it became a narrative formula.
+## The negative
 
-If the participle's subject differs from the main clause's, it comes in the genitive absolute — the construction of ch. 23. For now, fix the golden rule: the participle agrees with the noun it refers to, and its case points to the action's owner.`),
+Infinitive and participle are usually negated with {μή}: {ὁ μὴ πιστεύων} "the one who does not believe".`),
   vocab: [
-    V('λύειν', 'λύω', 'to loose (inf.)'),
-    V('λύεσθαι', 'λύω', 'to loose oneself (inf.)'),
-    V('λῦσαι', 'λύω', 'to have loosed (aor. inf.)'),
-    V('λυθῆναι', 'λύω', 'to have been loosed'),
-    V('λελυκέναι', 'λύω', 'to have loosed (perf.)'),
-    V('λύων', 'λύω', 'the one loosing'),
-    V('λύσας', 'λύω', 'having loosed'),
-    V('λυθείς', 'λύω', 'having been loosed'),
-    V('πιστεύων', 'πιστεύω', 'whoever believes'),
-    V('λέγων', 'λέγω', 'saying'),
-    V('ἀκούσας', 'ἀκούω', 'having heard'),
-    V('ἐλθών', 'ἔρχομαι', 'having come'),
-    V('θέλω', 'θέλω', 'to wish'),
     V('δύναμαι', 'δύναμαι', 'to be able'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In "ὁ πιστεύων" (John 3:16), the participle is…'),
-    options: [
-      T('Substantivized: "whoever believes"'),
-      T('Temporal circumstantial'),
-      T('Genitive absolute'),
-      T('Complement of θέλω'),
-    ],
-    answer: 0,
-    hint: T('Article + participle with no noun = noun — rule §5.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the active aorist infinitive: λῦ___ ("to have loosed").'),
-      answer: 'σαι',
-      hint: T('1st aorist: stem + σα + ι.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"ἀκούσας ἐθαύμασεν" (Matt 8:10): the aorist participle signals action…'),
-      options: [
-        T('Prior to the main one ("having heard")'),
-        T('Simultaneous ("hearing")'),
-        T('Later ("to hear")'),
-        T('Habitual ("he used to hear")'),
-      ],
-      answer: 0,
-      hint: T('Relative time: aorist = prior — rule §3.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each form to its class.'),
-      pairs: [
-        { a: 'λύειν', b: 'infinitivo' },
-        { a: 'λύων', b: 'particípio' },
-        { a: 'λύεις', b: 'indicativo' },
-        { a: 'λῦε', b: 'imperativo' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('θέλω', 'θέλω', 'to want'),
+    V('δεῖ', 'δεῖ', 'it is necessary'),
+    V('δουλεύω', 'δουλεύω', 'to serve (as a slave)'),
+    V('καταλύω', 'καταλύω', 'to destroy, to abolish'),
+    V('αὐξάνω', 'αὐξάνω', 'to grow, to increase'),
+    V('ἦλθον', 'ἔρχομαι', 'I came'),
+    V('ἀλλά', 'ἀλλά', 'but'),
+    V('οὐδείς', 'οὐδείς', 'no one'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Infinitive = verb-noun (no person/number). Participle = verb-adjective (with gender/number/case).',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Articular infinitive is a full noun: {τὸ θέλειν} "willing", {τοῦ πιστεύειν} "of believing".',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Relative time of participles: aorist = prior to the main action; present = simultaneous; perfect = resulting state.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        "The participle agrees with the action's owner. If the owner is not the clause subject, the genitive absolute follows (ch. 23).",
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Substantivized participle with article = "the one who…": {ὁ πιστεύων} "whoever believes" (John 3:16).',
-      ),
-    },
+    { n: '1', text: T('Active infinitive: present {-ειν}, aorist {-σαι}.') },
+    { n: '2', text: T('In the infinitive, present and aorist differ in point of view, not in time.') },
+    { n: '3', text: T('Article + participle: "the one who…".') },
   ],
   notes: [
-    {
-      label: T('Preview:'),
-      text: T(
-        'Chapters 21–22 dissect each participle with full paradigms and the eight circumstantial uses. Here, recognizing the forms and the action-owner logic suffices.',
-      ),
-    },
-    {
-      label: T('In the text:'),
-      text: T(
-        '{λέγων} occurs over 300 times in the New Testament — the narrative transition word par excellence. Never translate it mechanically as "saying": context demands "when he said", "because he said", "in saying".',
-      ),
-    },
+    { label: T('A subject for the infinitive'), text: T('English says "it is necessary for us to grow", with "for". Greek needs no such word; the one who acts is in the accusative: {δεῖ ἡμᾶς αὐξάνειν}.') },
   ],
   examples: [
-    { text: '{θέλω λύειν}', gloss: T('I wish to loose (complement)') },
-    { text: '{τὸ πιστεύειν}', gloss: T('believing (substantivized infinitive)') },
-    { text: '{ὥστε πιστεῦσαι}', gloss: T('so that they believed (result)') },
-    { text: '{ὁ πιστεύων}', gloss: T('whoever believes (John 3:16)') },
-    { text: '{οἱ πιστεύοντες}', gloss: T('those who believe (substantivized plural)') },
-    { text: '{λέγων αὐτοῖς}', gloss: T('saying to them (modal circumstantial)') },
-    { text: '{ἀκούσας ἐθαύμασεν}', gloss: T('having heard, he marveled (prior; Matt 8:10)') },
-    { text: '{ἀποκριθεὶς εἶπεν}', gloss: T('answering, he said (narrative formula)') },
-    { text: '{ἐλθὼν προσκύνησεν}', gloss: T('having come, he worshiped (Matt 8:2)') },
-    { text: '{ὁ κλέπτων}', gloss: T('the thief, lit. "the one stealing" (Eph 4:28)') },
+    { text: 'Οὐδεὶς δύναται δυσὶ κυρίοις δουλεύειν', translit: 'oudeis dynatai dysi kyriois douleuein', gloss: T('No one can serve two masters.') },
+    { text: 'οὐκ ἦλθον καταλῦσαι ἀλλὰ πληρῶσαι', translit: 'ouk ēlthon katalysai alla plērōsai', gloss: T('I did not come to abolish but to fulfil.') },
+    { text: 'ἐκεῖνον δεῖ αὐξάνειν', translit: 'ekeinon dei auxanein', gloss: T('He must increase.') },
+    { text: 'ὁ πιστεύων ἔχει ζωὴν αἰώνιον', translit: 'ho pisteuōn echei zōēn aiōnion', gloss: T('The one who believes has eternal life.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Infinitives of λύω'),
-      head: [T('Tense/Voice'), T('Form'), T('Meaning')],
-      rows: [
-        ['Presente ativo', '{λύειν}', 'libertar'],
-        ['Presente médio', '{λύεσθαι}', 'libertar-se'],
-        ['Aoristo ativo', '{λῦσαι}', 'ter libertado'],
-        ['Aoristo médio', 'λύσασθαι', 'ter-se libertado'],
-        ['Aoristo passivo', '{λυθῆναι}', 'ter sido libertado'],
-        ['Perfeito ativo', '{λελυκέναι}', 'haver libertado'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Participles of λύω (nominative)'),
-      head: [T('Tense'), T('Active'), T('Middle'), T('Passive')],
-      rows: [
-        ['Presente', '{λύων, λύουσα, λῦον}', 'λυόμενος, -η, -ον', '—'],
-        ['Aoristo', '{λύσας, λύσασα, λύσαν}', 'λυσάμενος, -η, -ον', '{λυθείς, λυθεῖσα, λυθέν}'],
-        ['Perfeito', '{λελυκώς, λελυκυῖα, λελυκός}', 'λελυμένος, -η, -ον', '—'],
-      ],
-    },
+    { caption: T('Active infinitives'), head: [T('Verb'), T('Present'), T('Aorist')], rows: [['λύω', 'λύειν', 'λῦσαι'], ['ἀκούω', 'ἀκούειν', 'ἀκοῦσαι'], ['γράφω', 'γράφειν', 'γράψαι'], ['ποιέω', 'ποιεῖν', 'ποιῆσαι'], ['ἀγαπάω', 'ἀγαπᾶν', 'ἀγαπῆσαι'], ['πληρόω', 'πληροῦν', 'πληρῶσαι']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('In {οὐκ ἦλθον καταλῦσαι}, the infinitive shows:'), options: [T('cause'), T('place'), T('purpose')], answer: 2, explanation: T('After a verb of motion, the infinitive tells what one came for.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Put {ἀκούω} in the present infinitive: "δύναται ___" ("he can hear").'), answer: 'ἀκούειν', hint: T('Take off {-ω} and add a three-letter ending.'), explanation: T('The present active infinitive ends in {-ειν}.') },
+    { kind: 'choose', prompt: T('{ὁ μὴ πιστεύων} means:'), options: [T('do not believe!'), T('he did not believe'), T('the one who does not believe')], answer: 2, explanation: T('Article with participle points to a person, and {μή} negates the participle.') },
+    { kind: 'match', prompt: T('Match the present infinitive with the aorist.'), pairs: [{ a: 'λύειν', b: 'λῦσαι' }, { a: 'γράφειν', b: 'γράψαι' }, { a: 'ποιεῖν', b: 'ποιῆσαι' }, { a: 'πληροῦν', b: 'πληρῶσαι' }], answer: [0, 1, 2, 3], explanation: T('The aorist shows its {σ}, which in {γράψαι} is inside the {ψ}.') },
   ],
 };

@@ -2,167 +2,66 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  section: T('Verb'),
-  title: T('The essential verbs'),
-  subtitle: T(
-    '{chī}, {shuō}, {lái}, {qù}, {yǒu}, {shì}: the verbs that hold almost every sentence up',
-  ),
-  body: C(`## The verb that does not change
+  title: T('The most common verbs'),
+  subtitle: T('有 · 来 · 去 · 说 · 听 · 信'),
+  section: T('The verb'),
+  bibleRef: ['JHN.10.27', 'JHN.10.28', 'JHN.14.1'],
+  body: C(`A Chinese verb has a single form. {我信} (wǒ xìn), {你信} (nǐ xìn), {他们信} (tāmen xìn): "I believe", "you believe", "they believe". The subject shows who acts, and the context shows the time.
 
-The Mandarin verb does not change to say who speaks or when. {chī} is "eat" in the first person and the third, yesterday and tomorrow: {wǒ chī}, {tā chī}, {zuótiān wǒ chī}. What changes the meaning is not in the verb, it is in the particle that comes after it.
+## {有} (yǒu): to have and there is
 
-That changes what "essential verb" means. In Portuguese, the essential verb is the one that conjugates in every sentence. In Mandarin, it is the one that carries the meaning and takes the particles: {shì} to be, {yǒu} to have and there to be, {shuō} to say, {tīng} to hear, {kàn} to see, {lái} to come, {qù} to go, {chī} to eat, {hē} to drink, {zuò} to do, {gěi} to give, {zhīdào} to know, {xiǎng} to think, {shuì} to sleep, {dú} to read, {xiě} to write, {zǒu} to walk cover almost everything said in a chapter of a Gospel.
+With a person before it, it is "to have": {我有书} (wǒ yǒu shū) "I have a book". With no one before it, or with a place, it is "there is": {有光} (yǒu guāng) "there is light".
 
-## {shì} and {yǒu}: the two Portuguese splits badly
+## Come and go
 
-{shì} links two nouns: {wǒ shì xuésheng}, "I am a student". It does not state existence. Existence belongs to {yǒu}: {yǒu yī běn shū}, "there is a book", and {wǒ yǒu shū}, "I have a book".
+{来} (lái) is "to come" toward the speaker; {去} (qù) is "to go" away.
 
-Portuguese divides the field into four verbs, "ser", "estar", "haver" and "ter", and Mandarin into two. Where Portuguese says "there is", Mandarin says {yǒu}; where it says "is", it says {shì}. Whoever translates "God is" as {yǒu} writes "there is a God", and the sentence stops being an identification.
+## Trying and succeeding
 
-The negative separates the two again: {shì} negates with {bù}, and {yǒu} negates with {méi}, never with {bù}: {bù shì}, {méi yǒu}.
+{看} (kàn) is "to look" and {听} (tīng) is "to listen". With {见} (jiàn) at the end, the act gets a result: {看见} (kànjiàn) "to see", {听见} (tīngjiàn) "to hear". One can look without seeing.
 
-## What comes after the verb
+## {给} (gěi): to give to someone
 
-Since the verb does not inflect, the aspect comes from three particles that stand behind it. {le} closes the situation: {wǒ chī le}, "I ate". {guo} marks the experience: {wǒ chī guo}, "I have eaten before". {zhe} marks what continues: {tā kàn zhe shū}, "he is reading".
+The receiver comes right after the verb, and the thing follows: {我给你水} (wǒ gěi nǐ shuǐ) "I give you water".
 
-The three take the same place and do not mix. The verb {chī} is the same in all three cases, and it is the particle that says whether the action is over, has ever happened, or is still running.
+## Verb and object together
 
-## In the Bible
-
-John 1:1 opens with {yǒu}: {tàichū yǒu dào}, "in the beginning there was the Word". Greek says {ἦν ὁ λόγος}, and {ἦν} is existence, not identification. Mandarin chooses {yǒu} and not {shì}, and the choice is the same one that separates "there is" from "is".
-
-Mark 4:39 has two commands with the particle of the finished: {zhù le ba! jìng le ba!}, "be silent! be still!". The {le} in a command does not say it happened: it says that what is commanded is that the thing be over. The same verse closes with {píngjìng le}, "it became calm", and it is the same {le} saying the situation is complete.`),
+Some verbs want an object even when you do not say which. "To eat", without saying what, is {吃饭} (chī fàn), literally "to eat rice".`),
   vocab: [
-    V('chī', '吃', 'to eat'),
-    V('hē', '喝', 'to drink'),
-    V('shuō', '说', 'to say'),
-    V('tīng', '听', 'to hear'),
-    V('kàn', '看', 'to see'),
-    V('lái', '来', 'to come'),
-    V('qù', '去', 'to go'),
-    V('shì', '是', 'to be'),
-    V('yǒu', '有', 'to have, there to be'),
-    V('zuò', '做', 'to do'),
-    V('gěi', '给', 'to give'),
-    V('zhīdào', '知道', 'to know'),
-    V('xiǎng', '想', 'to think, to want'),
-    V('shuì', '睡', 'to sleep'),
-    V('dú', '读', 'to read'),
-    V('xiě', '写', 'to write'),
-    V('zǒu', '走', 'to walk'),
-    V('ài', '爱', 'to love'),
-    V('le', '了', 'particle of the finished'),
+    V('有', '有', 'to have, there is (yǒu)'),
+    V('来', '来', 'to come (lái)'),
+    V('去', '去', 'to go (qù)'),
+    V('说', '说', 'to say (shuō)'),
+    V('听', '听', 'to listen (tīng)'),
+    V('听见', '听见', 'to hear (tīngjiàn)'),
+    V('看见', '看见', 'to see (kànjiàn)'),
+    V('信', '信', 'to believe (xìn)'),
+    V('喝', '喝', 'to drink (hē)'),
+    V('给', '给', 'to give (gěi)'),
+    V('声音', '声音', 'voice, sound (shēngyīn)'),
+    V('永生', '永生', 'eternal life (yǒngshēng)'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'The verb does not inflect: {wǒ chī}, {tā chī} and {zuótiān wǒ chī} have the same shape.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{shì} links two nouns; existence belongs to {yǒu}. {wǒ shì xuésheng} "I am a student", {yǒu shū} "there is a book".',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        '{yǒu} negates with {méi}, never with {bù}: {méi yǒu}, not {bù yǒu}. {shì} negates with {bù}: {bù shì}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'The aspect comes after the verb: {le} closes, {guo} marks experience, {zhe} marks what continues.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T('In a command, {le} says the order is to be finished: {zhù le ba}, "be silent".'),
-    },
+    { n: '1', text: T('The verb has the same form for all persons.') },
+    { n: '2', text: T('{看见} (kànjiàn), {听见} (tīngjiàn): {见} (jiàn) shows that the perception succeeded.') },
+    { n: '3', text: T('{给} (gěi) + person + thing.') },
   ],
   notes: [
-    {
-      label: T('The yǒu that is not "have"'),
-      text: T(
-        '{yǒu} covers possession and existence at once: {wǒ yǒu shū} "I have a book" and {yǒu shū} "there is a book" use the same verb. Portuguese separates "ter" from "haver" and forces a choice of subject; Mandarin does not.',
-      ),
-    },
-    {
-      label: T('The shì that is not the adjective copula'),
-      text: T(
-        '{shì} does not come before an adjective: "he is tall" is {tā gāo}, with no {shì}. With {shì} the sentence becomes an identification: {tā shì gāo} only reads if {gāo} is a name, as in the surname Gao.',
-      ),
-    },
+    { label: T('{听} (tīng) can also mean obey'), text: T('In {听你的话} (tīng nǐ de huà), "listen to your words", {听} (tīng) can mean "obey", as in "listen to your father".') },
   ],
   examples: [
-    {
-      text: '起初有道',
-      gloss: T('Jo 1:1 — {有} is existence: in the beginning there was the Word.'),
-    },
-    { text: '神愛世人', gloss: T('Jo 3:16 — {愛} with no time marker: "God loved the world".') },
-    { text: '住口吧! 靜了吧!', gloss: T('Mc 4:39 — {了} in the order: let it be finished.') },
-    { text: '我吃了', gloss: T('{了} closes the situation: I ate.') },
-    { text: '我吃過', gloss: T('{過} marks experience: I have eaten before.') },
-    { text: '他看著這本書', gloss: T('{著} marks what continues: he is reading.') },
-    { text: '我是學生', gloss: T('{是} links two names.') },
-    { text: '有一本書', gloss: T('{有} says existence: there is a book.') },
-    { text: '沒有', gloss: T('{有} negates with {沒有}, not with {不}.') },
+    { text: '我的羊听我的声音，我也认识他们，他们也跟着我。', translit: 'Wǒ de yáng tīng wǒ de shēngyīn, wǒ yě rènshi tāmen, tāmen yě gēnzhe wǒ.', gloss: T('My sheep listen to my voice; I know them, and they follow me.') },
+    { text: '你们信神，也当信我。', translit: 'Nǐmen xìn Shén, yě dāng xìn wǒ.', gloss: T('You believe in God; believe also in me.') },
+    { text: '神说：“要有光”，就有了光。', translit: 'Shén shuō: "Yào yǒu guāng", jiù yǒu le guāng.', gloss: T('God said, "Let there be light", and there was light.') },
+    { text: '请你给我水喝。', translit: 'Qǐng nǐ gěi wǒ shuǐ hē.', gloss: T('Please give me water to drink.') },
   ],
   tables: [
-    {
-      caption: T('The essentials and what they take'),
-      head: [T('Verb'), T('Meaning'), T('Negative'), T('Example')],
-      rows: [
-        [T('{chī}'), T('to eat'), '{bù chī}', '{wǒ chī le}'],
-        [T('{shuō}'), T('to say'), '{bù shuō}', '{tā shuō le}'],
-        [T('{kàn}'), T('to see'), '{bù kàn}', '{kàn zhe}'],
-        [T('{lái}'), T('to come'), '{bù lái}', '{lái le}'],
-        [T('{shì}'), T('to be'), '{bù shì}', '{wǒ shì}'],
-        [T('{yǒu}'), T('to have, there to be'), '{méi yǒu}', '{yǒu shū}'],
-        [T('{qù}'), T('to go'), '{bù qù}', '{qù guo}'],
-      ],
-    },
-    {
-      caption: T('The three aspect particles'),
-      head: [T('Particle'), T('Meaning'), T('Example')],
-      rows: [
-        [T('{le}'), T('situation closed'), '{wǒ chī le}'],
-        [T('{guo}'), T('experience'), '{wǒ chī guo}'],
-        [T('{zhe}'), T('under way'), '{tā kàn zhe shū}'],
-      ],
-    },
+    { caption: T('Looking and seeing'), head: [T('Act'), T('Meaning'), T('Result'), T('Meaning')], rows: [['看 (kàn)', T('to look'), '看见 (kànjiàn)', T('to see')], ['听 (tīng)', T('to listen'), '听见 (tīngjiàn)', T('to hear')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {tàichū yǒu dào}, which verb does Mandarin choose for {ἦν}?'),
-    options: [T('{shì}'), T('{yǒu}'), T('{lái}'), T('{zuò}')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('"I give you water" is:'), options: [T('我给你水 (wǒ gěi nǐ shuǐ)'), T('我你给水 (wǒ nǐ gěi shuǐ)'), T('你给我水 (nǐ gěi wǒ shuǐ)')], answer: 0, explanation: T('The giver comes before {给} (gěi); the receiver comes right after.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "{zhù ___ ba}" with the particle that closes the command in Mark 4:39.'),
-      answer: 'le',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the verb to its negative.'),
-      pairs: [
-        { a: T('{shì}'), b: T('{bù shì}') },
-        { a: T('{yǒu}'), b: T('{méi yǒu}') },
-        { a: T('{chī}'), b: T('{bù chī}') },
-        { a: T('{lái}'), b: T('{bù lái}') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which particle marks "has ever happened"?'),
-      options: [T('{le}'), T('{guo}'), T('{zhe}'), T('{ba}')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Complete John 14:1 with "to believe": "你们___神" ("you believe in God").'), answer: '信', hint: T('One character: "person" on the left, "speech" on the right.'), explanation: T('{信} (xìn) comes right before the object, with no preposition.') },
+    { kind: 'choose', prompt: T('In {有光} (yǒu guāng), {有} (yǒu) means:'), options: [T('there is'), T('to be (something)'), T('to see')], answer: 0, explanation: T('No owner of the light stands before the verb, so it is "there is", not "to have".') },
+    { kind: 'match', prompt: T('Match the verb with its meaning.'), pairs: [{ a: '来 (lái)', b: T('to come') }, { a: '去 (qù)', b: T('to go') }, { a: '说 (shuō)', b: T('to say') }, { a: '喝 (hē)', b: T('to drink') }], answer: [0, 1, 2, 3], explanation: T('{喝} (hē) has {口} (kǒu) "mouth" on the left, a clue to the meaning.') },
   ],
 };

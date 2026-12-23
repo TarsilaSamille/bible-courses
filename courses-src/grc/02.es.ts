@@ -2,210 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 2,
-  title: T('1.ª declinación — femeninos'),
-  subtitle: T('ἀλήθεια, δόξα, ὥρα: el genitivo revela el grupo'),
-  section: T('El sustantivo'),
-  body: C(`## Tres declinaciones, un punto de partida
+  title: T('El artículo y los casos'),
+  subtitle: T('ὁ, ἡ, τό'),
+  section: T('El nombre y el artículo'),
+  bibleRef: ['JHN.1.1-5', 'JHN.8.12'],
+  body: C(`El artículo griego acompaña al nombre y muestra tres cosas: género, número y caso.
 
-El griego tiene tres declinaciones: tres familias de terminaciones de sustantivos y adjetivos.El primero reúne sustantivos mayoritariamente femeninos, y comenzamos aquí: sus terminaciones son regulares, y el vocabulario de este grupo ({ἀλήθεια} "verdad", {δόξα} "gloria", {ζωή} "vida", {ἐκκλησία} "iglesia") se encuentra entre los más frecuentes del Nuevo Testamento.
+## Tres géneros
 
-El truco para identificar el grupo de un sustantivo es fijarse en el genitivo singular: termina en {-ης} o {-ας}.El diccionario siempre imprime el genitivo junto al nominativo ({ἀλήθεια, -ας}) precisamente porque esa forma elimina toda duda.
+{ὁ} (ho) es masculino: {ὁ λόγος} (ho logos) «la palabra». {ἡ} (hē) es femenino: {ἡ ζωή} (hē zōē) «la vida». {τό} (to) es neutro: {τὸ φῶς} (to phōs) «la luz». El género es de la palabra griega y puede ser otro en español.
 
-## Femeninos en -η y -α
+## Qué es un caso
 
-Hay dos subgrupos femeninos.Las palabras en {-η} ({ἀλήθεια}, {γραφή}, {φωνή}) mantienen {-η} en todo el singular: genitivo {ἀληθείας}, dativo {ἀληθείᾳ}, acusativo{ἀλήθειαν}.Tenga en cuenta el subíndice iota en el dativo ({ᾳ}), la marca registrada de la primera declinación.
+Caso es la forma que toma la palabra según su papel en la frase. El nominativo marca el sujeto: {ὁ κόσμος} (ho kosmos) «el mundo». El genitivo responde a «de quién, de qué»: {τοῦ κόσμου} (tou kosmou) «del mundo». El dativo responde a «a quién, en qué»: {τῷ κόσμῳ} (tō kosmō) «al mundo». El acusativo marca el objeto: {τὸν κόσμον} (ton kosmon).
 
-Palabras en {-α} divididas.Después de {ρ}, {ε} o {ι} (el llamado alfa puro), {-α} se mantiene en singular: {ἡμέρα, ἡμέρας}, {δόξα, δόξης}, {οἰκία}.En otros lugares se alterna el singular: nominativo y acusativo en {-α}, genitivo y dativo en {-η}: {θάλασσα, θαλάσσης}, {ὥρα, ὥρας}.Esta alternancia es una herencia del dialecto jónico y aparece constantemente en el Nuevo Testamento.
+## El orden es libre
 
-## Un plural para todos
+Como la forma ya dice el papel, el sujeto puede ir al final. En {θεὸς ἦν ὁ λόγος} (theos ēn ho logos), el artículo está con {λόγος}: ese es el sujeto. La frase dice «la Palabra era Dios».
 
-Buenas noticias: en plural, los tres grupos femeninos son idénticos: nominativo {-αι}, genitivo {-ῶν}, dativo {-αις}, acusativo {-ας}.El genitivo plural {-ῶν}, con omega y circunflejo, es inconfundible y recurrente en la 2ª declinación y en los adjetivos.Memorice el plural una vez y servirá para cada palabra de este capítulo.
+## No hay «un»
 
-## Masculinos de la 1ª declinación.
-
-Algunos masculinos usan terminaciones de primera declinación: las de {-ας} ({προφήτης, -ου}, {νεανίας, -ου}) y las de {-ης} ({μαθητής, -ου}).El nominativo singular termina en {-ς}, como en la segunda declinación masculina, pero el genitivo singular termina en {-ου}; una vez más, el genitivo revela el grupo.El plural de estos masculinos coincide con el femenino ({μαθηταί, μαθητῶν}).`),
+El griego no tiene artículo indefinido. {ἄνθρωπος} (anthrōpos) solo puede ser «hombre» o «un hombre».`),
   vocab: [
-    V('ἀλήθεια', 'ἀλήθεια', 'verdad'),
-    V('ἀληθείας', 'ἀλήθεια', 'de verdad (gen.)'),
-    V('δόξα', 'δόξα', 'gloria'),
+    V('ὁ', 'ὁ', 'el, la'),
+    V('κόσμος', 'κόσμος', 'mundo'),
     V('ζωή', 'ζωή', 'vida'),
-    V('φωνή', 'φωνή', 'voz'),
-    V('γραφή', 'γραφή', 'escritura, Escritura'),
-    V('ἐκκλησία', 'ἐκκλησία', 'iglesia'),
-    V('βασιλεία', 'βασιλεία', 'reino'),
-    V('ἡμέρα', 'ἡμέρα', 'día'),
-    V('ὥρα', 'ὥρα', 'hora'),
-    V('εἰρήνη', 'εἰρήνη', 'paz'),
-    V('ψυχή', 'ψυχή', 'alma, vida'),
-    V('μαθητής', 'μαθητής', 'discípulo'),
-    V('μαθητοῦ', 'μαθητής', 'del discípulo (gen.)'),
-    V('προφήτης', 'προφήτης', 'profeta'),
-    V('νεανίας', 'νεανίας', 'joven'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es el genitivo singular de "ἀλήθεια"?'),
-    options: [T('ἀληθείας'), T('ἀληθεῖαι'), T('ἀληθείᾳ'), T('ἀλήθειαν')],
-    answer: 0,
-    hint: T('Una palabra -η: el genitivo singular termina en -ης.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el dativo plural: ταῖς ___ ("a las verdades").'),
-      answer: 'ἀληθείαις',
-      hint: T('El dativo plural de la primera declinación termina en -αις.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('"ὥρας" (de ὥρα) es un genitivo en -ας porque…'),
-      options: [
-        T('ὥρα tiene alfa pura'),
-        T('ὥρα tiene alfa impura (después de ω)'),
-        T('ὥρα es masculino'),
-        T('ὥρα es la 2da declinación'),
-      ],
-      answer: 1,
-      hint: T('Alfa puro sólo después de ρ, ε, ι — regla §2.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada forma con su caso.'),
-      pairs: [
-        { a: 'μαθητοῦ', b: 'gen. sg. masc.' },
-        { a: 'μαθητῇ', b: 'dat. sg. masc.' },
-        { a: 'μαθηταί', b: 'nom. pl. masc.' },
-        { a: 'ἀληθειῶν', b: 'gen. pl. fem.' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('φῶς', 'φῶς', 'luz'),
+    V('ἄνθρωπος', 'ἄνθρωπος', 'ser humano, hombre'),
+    V('σκοτία', 'σκοτία', 'oscuridad, tinieblas'),
+    V('ἦν', 'εἰμί', 'era, estaba'),
+    V('ἐν', 'ἐν', 'en (con dativo)'),
+    V('ἐγώ', 'ἐγώ', 'yo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El genitivo singular identifica el grupo: {-ης} para palabras -η e impuras-α;{-ας} para palabras puras-α.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Alfa es puro después de ρ, ε, ι ({ἡμέρα}, {δόξα}, {οἰκία});en otros lugares el singular alterna -α/-η ({ὥρα, ὥρας}).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'El dativo singular de la primera declinación lleva un subíndice de iota: {ἀληθείᾳ}, {δόξῃ}, {μαθητῇ}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        "Los masculinos en {-ας}/{-ης} forman el genitivo en {-ου} ({μαθητοῦ}, {προφήτου}) y un plural idéntico al de los femeninos.",
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'El plural es uno para todo el capítulo: {-αι}, {-ῶν}, {-αις}, {-ας}.El {-ῶν} con circunflejo no se puede confundir con nada.',
-      ),
-    },
+    { n: '1', text: T('El artículo concuerda con el nombre en género, número y caso.') },
+    { n: '2', text: T('Nominativo: sujeto. Genitivo: «de». Dativo: «a, en». Acusativo: objeto.') },
+    { n: '3', text: T('En el neutro, el nominativo y el acusativo son iguales: {τό}, {τά}.') },
   ],
   notes: [
-    {
-      label: T('Cómo memorizar:'),
-      text: T(
-        'Memoriza siempre el par nominativo + genitivo ({γραφή, -ῆς}; {θάλασσα, -ης}; {μαθητής, -οῦ}).Sólo el genitivo distingue lo puro de lo impuro -α, y lo masculino de lo femenino; sólo el nominativo engaña.',
-      ),
-    },
-    {
-      label: T('En el texto:'),
-      text: T(
-        '{ἡμέρα} aparece más de 300 veces en el Nuevo Testamento, casi siempre en acusativo de duración ({νύκτα καὶ ἡμέραν}).Reconocer el caso de memoria ahorra viajes de diccionario.',
-      ),
-    },
+    { label: T('Artículo con nombres de persona'), text: T('El griego suele poner artículo ante nombres propios: {ὁ Ἰησοῦς} (ho Iēsous). El español general dice solo «Jesús», y por eso el artículo desaparece en la traducción.') },
   ],
   examples: [
-    { text: '{ἡ ἀλήθεια ἐλευθεροῖ}', gloss: T('la verdad hace libres (cf. Juan 8:32)') },
-    { text: '{δόξα τῷ θεῷ}', gloss: T('gloria a Dios (dativo de interés)') },
-    { text: '{ἡ βασιλεία τῶν οὐρανῶν}', gloss: T('el reino de los cielos (genitivo plural)') },
-    { text: '{ἡμέραν καὶ νύκτα}', gloss: T('día y noche (acusativo de duración)') },
-    { text: '{σὺν τῇ ἐκκλησίᾳ}', gloss: T('con la iglesia (dativo con subíndice iota)') },
-    { text: '{φωνὴ βοῶντος}', gloss: T('voz del que clama (genitivo de la fuente; Marcos 1:3)') },
-    { text: '{ὁ μαθητὴς βλέπει}', gloss: T('el discípulo ve (nominativo masculino singular)') },
-    { text: '{οἱ προφῆται λέγουσιν}', gloss: T('los profetas dicen (nominativo plural)') },
-    { text: '{ταῖς ψυχαῖς}', gloss: T('a las almas (dativo femenino plural)') },
-    { text: '{τὴν εἰρήνην}', gloss: T('paz (acusativo: {εἰρήνη, -ης})') },
+    { text: 'ἐγώ εἰμι τὸ φῶς τοῦ κόσμου', translit: 'egō eimi to phōs tou kosmou', gloss: T('Yo soy la luz del mundo.') },
+    { text: 'καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει', translit: 'kai to phōs en tē skotia phainei', gloss: T('Y la luz brilla en la oscuridad.') },
+    { text: 'καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων', translit: 'kai hē zōē ēn to phōs tōn anthrōpōn', gloss: T('Y la vida era la luz de los seres humanos.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Femenino en -η: ἡ ἀλήθεια'),
-      head: [T('Caso'), T('Singular'), T('Plural')],
-      rows: [
-        [T('Nominativo'), '{ἡ ἀλήθεια}', '{αἱ ἀλήθειαι}'],
-        [T('Genitivo'), 'τῆς ἀληθείας', 'τῶν ἀληθειῶν'],
-        [T('Dativo'), 'τῇ ἀληθείᾳ', 'ταῖς ἀληθείαις'],
-        [T('Acusativo'), 'τὴν ἀλήθειαν', 'τὰς ἀληθείας'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Femenino en -α: ἡ δόξα y ἡ ὥρα'),
-      head: [
-        T('Caso'),
-        {
-          0: 'α',
-          1: ' ',
-          2: 'p',
-          3: 'u',
-          4: 'r',
-          5: 'o',
-          6: ' ',
-          7: '(',
-          8: 'δ',
-          9: 'ό',
-          10: 'ξ',
-          11: 'α',
-          12: ')',
-        },
-        {
-          0: 'α',
-          1: ' ',
-          2: 'i',
-          3: 'm',
-          4: 'p',
-          5: 'u',
-          6: 'r',
-          7: 'o',
-          8: ' ',
-          9: '(',
-          10: 'ὥ',
-          11: 'ρ',
-          12: 'α',
-          13: ')',
-        },
-      ],
-      rows: [
-        [T('Nominativo'), '{ἡ δόξα}', '{ἡ ὥρα}'],
-        [T('Genitivo'), 'τῆς δόξης', 'τῆς ὥρας'],
-        [T('Dativo'), 'τῇ δόξῃ', 'τῇ ὥρᾳ'],
-        [T('Acusativo'), 'τὴν δόξαν', 'τὴν ὥραν'],
-      ],
-    },
-    {
-      caption: T('Tabla 3 — Masculino en -ης: ὁ μαθητής'),
-      head: [T('Caso'), T('Singular'), T('Plural')],
-      rows: [
-        [T('Nominativo'), '{ὁ μαθητής}', '{οἱ μαθηταί}'],
-        [T('Genitivo'), 'τοῦ μαθητοῦ', 'τῶν μαθητῶν'],
-        [T('Dativo'), 'τῷ μαθητῇ', 'τοῖς μαθηταῖς'],
-        [T('Acusativo'), 'τὸν μαθητήν', 'τοὺς μαθητάς'],
-      ],
-    },
+    { caption: T('El artículo definido'), head: [T('Caso'), T('Masculino'), T('Femenino'), T('Neutro')], rows: [[T('nominativo singular'), 'ὁ', 'ἡ', 'τό'], [T('genitivo singular'), 'τοῦ', 'τῆς', 'τοῦ'], [T('dativo singular'), 'τῷ', 'τῇ', 'τῷ'], [T('acusativo singular'), 'τόν', 'τήν', 'τό'], [T('nominativo plural'), 'οἱ', 'αἱ', 'τά'], [T('genitivo plural'), 'τῶν', 'τῶν', 'τῶν'], [T('dativo plural'), 'τοῖς', 'ταῖς', 'τοῖς'], [T('acusativo plural'), 'τούς', 'τάς', 'τά']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué quiere decir {τοῦ κόσμου}?'), options: [T('al mundo'), T('los mundos'), T('del mundo')], answer: 2, explanation: T('{τοῦ} es genitivo singular, el caso de «de».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon el artículo en dativo: «ἐν ___ σκοτίᾳ» («en la oscuridad»).'), answer: 'τῇ', hint: T('{σκοτία} es femenino, aquí en singular.'), explanation: T('El dativo femenino singular del artículo es {τῇ}, con una iota debajo.') },
+    { kind: 'choose', prompt: T('¿Cuál es el sujeto de {θεὸς ἦν ὁ λόγος}?'), options: [T('θεός'), T('ἦν'), T('ὁ λόγος')], answer: 2, explanation: T('El artículo {ὁ} señala el sujeto aunque vaya al final: «la Palabra era Dios».') },
+    { kind: 'match', prompt: T('Une el artículo con su descripción.'), pairs: [{ a: 'ὁ', b: T('sujeto, masculino singular') }, { a: 'τήν', b: T('objeto, femenino singular') }, { a: 'τῶν', b: T('genitivo plural') }, { a: 'ταῖς', b: T('dativo, femenino plural') }], answer: [0, 1, 2, 3], explanation: T('{τῶν} sirve para los tres géneros; los otros tres muestran también el género.') },
   ],
 };

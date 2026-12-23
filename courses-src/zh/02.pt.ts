@@ -2,86 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 2,
-  section: T('Escrita'),
-  title: T('Pinyin: ler sem saber falar'),
-  subtitle: T('A romanização que torna o charset procurável no teclado'),
-  body: C(`## Para que serve o pinyin
+  title: T('Pinyin: as letras e os sons'),
+  subtitle: T('qī · chī · xī · nǚ'),
+  section: T('Escrita e sons'),
+  bibleRef: ['JHN.20.19', 'JHN.14.6'],
+  body: C(`O pinyin escreve o som do mandarim com letras latinas. As letras são conhecidas, mas várias têm outro valor.
 
-O pinyin é a romanização oficial do chinês, aprovada em 1958. Ele não é uma língua: é o mapa entre a letra que se digita e o caractere que se vê. Quem está no teclado do celular precisa dele; quem lê caracteres não precisa.
+## O sopro
 
-São duas propriedades que o tornam útil a quem está a aprender. A primeira: **é fonético e regular**, cada letra corresponde sempre ao mesmo som, e as iniciais e as finais têm uma lista fechada. Com uma ressalva que os cursos de chinês omitem: cada letra tem um som, mas o mesmo som pode ter duas letras. O {sh} e o {x} soam quase iguais, o {n} e o {l} também, e só o contexto os distingue. A regra corre num sentido só. A segunda: **o mesmo caractere pode ter várias leituras**, mas quase sempre uma só. {行} é {xíng}, "andar", ou {háng}, "fileira", e decide o contexto.
+{b}, {d} e {g} soam como «p», «t» e «c» em «pá», «tá» e «cá». {p}, {t} e {k} são os mesmos sons seguidos de um sopro de ar. {爸} (bà) «pai» não tem sopro; {怕} (pà) «temer» tem.
 
-## As iniciais e as finais
+## Língua à frente
 
-As iniciais, o som que vem antes, são vinte e uma: {b p m f d t n l g k h j q x zh ch sh r z c s}. Quatro delas se escrevem com duas letras, {zh}, {ch}, {sh} e {r}, e é por isso que a conta confunde: vinte e um sons, mas dezessete símbolos se cada par contar como um. O {r} não é o "r" de outras línguas; é retroflexo, falado com a ponta da língua curvada, e é o motivo de {zh ch sh r} existirem como grupo. As finais, o som que vem depois, são mais numerosas, e é aí que o Mandarin obriga a pensar: {i}, {u} e {ü} aparecem escritos assim depois de {j q x y}, e {yu} ocupa o lugar de {ü}.
+Em {j}, {q} e {x} a língua fica baixa, atrás dos dentes, e o meio dela sobe. {q} lembra o «tch» de «tchau», com sopro: {七} (qī) «sete». {j} é o mesmo sem sopro. {x} lembra um «ch» de «chá» bem leve: {西} (xī) «oeste».
 
-O {ü} é o som de "você" em Mandarin. Depois de {j q x y} escreve-se {u}: {jū} vale {jü}, {yuè} vale {yüe}. Fora desse grupo, o Mandarin não tem esse som.
+## Língua para trás
 
-## O que o pinyin resolve na leitura da Bíblia
+Em {zh}, {ch}, {sh} e {r} a ponta da língua se levanta para trás: {吃} (chī) «comer», {诗} (shī) «poema, salmo». Depois dessas letras, e de {z}, {c} e {s}, o {i} não soa «i»: ele só prolonga a consoante.
 
-O pinyin torna os textos chineses procuráveis por som: quem ouviu {Yēsū} numa pregação pode escrever {耶稣} no teclado. Também permite verificar a pronúncia de um nome próprio isolado, coisa que o contexto nem sempre revela.`),
+## O ü
+
+Diga «i» com os lábios em bico, como para «u». Esse é o som de {女} (nǚ). Logo depois de {j}, {q}, {x} e {y}, os dois pontos somem, mas o som continua: {去} (qù) «ir» se diz com {ü}.`),
   vocab: [
-    V('xíng', '行', 'andar (xíng); fileira (háng)'),
-    V('和合', '和合', 'união; conjunto (héhé)'),
-    V('字', '字', 'caractere (zì)'),
-    V('拼音', '拼音', 'romanização (pīnyīn)'),
-    V('声母', '声母', 'som inicial (shēngmǔ)'),
-    V('韵母', '韵母', 'som final (yùnmǔ)'),
-    V('耶稣', '耶稣', 'Jesus (Yēsū)'),
-    V('北', '北', 'norte (běi)'),
-    V('白', '白', 'branco; dizer (bái)'),
+    V('爸', '爸', 'pai (bà)'),
+    V('怕', '怕', 'temer (pà)'),
+    V('大', '大', 'grande (dà)'),
+    V('他', '他', 'ele (tā)'),
+    V('七', '七', 'sete (qī)'),
+    V('西', '西', 'oeste (xī)'),
+    V('吃', '吃', 'comer (chī)'),
+    V('诗', '诗', 'poema, salmo (shī)'),
+    V('去', '去', 'ir (qù)'),
+    V('平安', '平安', 'paz (píng\'ān)'),
   ],
   rules: [
-    { n: '1', text: T('Pinyin é fonético: cada letra tem sempre o mesmo som.') },
-    { n: '2', text: T('As iniciais são dezessete; {zh}, {ch} {sh} e {r} são casos especiais.') },
-    { n: '3', text: T('Depois de {j q x y}, o {ü} escreve-se {u}: {jū} = {jü}, {yuè} = {yüe}.') },
-    { n: '4', text: T('Um mesmo caractere pode ter mais de uma leitura; o contexto decide.') },
+    { n: '1', text: T('{b}, {d}, {g}, {j}, {zh}, {z}: sem sopro. {p}, {t}, {k}, {q}, {ch}, {c}: com sopro.') },
+    { n: '2', text: T('{c} soa «ts» com sopro, nunca «k».') },
+    { n: '3', text: T('A letra {u} logo depois de {j}, {q}, {x} ou {y} se lê {ü}.') },
   ],
   notes: [
-    {
-      label: T('Pinyin não é pronúncia de diccionario'),
-      text: T(
-        'O pinyin escreve o som, mas não marca o tom. Por isso {ma} pode ser {mā} (mãe), {má} (cavalo) ou {mǎ} (peça de xadrez) — a lição 3 trata disso.',
-      ),
-    },
+    { label: T('O apóstrofo'), text: T('Em {平安} (píng\'ān) o apóstrofo separa as duas sílabas: píng + ān. Ele aparece quando a segunda sílaba começa com {a}, {e} ou {o}.') },
   ],
   examples: [
-    { text: '北', gloss: T('běi — norte') },
-    { text: '白', gloss: T('bái — branco') },
-    { text: '行', gloss: T('xíng — andar; háng — fileira') },
+    { text: '愿你们平安！', translit: 'Yuàn nǐmen píng\'ān!', gloss: T('Paz seja convosco!') },
+    { text: '我就是道路、真理、生命', translit: 'Wǒ jiù shì dàolù, zhēnlǐ, shēngmìng', gloss: T('Eu sou o caminho, a verdade, a vida.') },
+    { text: '他去。', translit: 'Tā qù.', gloss: T('Ele vai.') },
   ],
   tables: [
-    {
-      caption: T('Iniciais do pinyin'),
-      head: [T('Grupo'), T('Letras'), T('Som')],
-      rows: [
-        [T('Bilabial'), T('{b} {p} {m}'), T('lábios')],
-        [T('Dental'), T('{d} {t} {n} {l}'), T('língua nos dentes')],
-        [T('Velar'), T('{g} {k} {h}'), T('fundo da boca')],
-        [T('Palatal'), T('{j} {q} {x}'), T('palato')],
-        [T('Retroflexo'), T('{zh} {ch} {sh} {r}'), T('líquia dobrada')],
-      ],
-    },
+    { caption: T('Pares que se confundem'), head: [T('Letra'), T('Exemplo'), 'Pinyin', T('Como se faz')], rows: [['b', '爸', 'bà', T('sem sopro')], ['p', '怕', 'pà', T('com sopro')], ['x', '西', 'xī', T('língua à frente')], ['sh', '诗', 'shī', T('língua para trás')], ['q', '七', 'qī', T('à frente, com sopro')], ['ch', '吃', 'chī', T('para trás, com sopro')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Depois de {j}, o {ü} escreve-se como?'),
-    options: [T('{v}'), T('{u}'), T('{ü}'), T('{yu}')],
-    answer: 1,
-    hint: T('Vale para {j q x y}. Depois de outras, mantém-se o {ü}.'),
-  },
+  exercise: { kind: 'choose', prompt: T('O que distingue {p} de {b} em pinyin?'), options: [T('a posição da língua'), T('o tom da sílaba'), T('o sopro de ar')], answer: 2, explanation: T('Os dois se fazem com os lábios; {p} solta ar depois, {b} não.') },
   exercises: [
-    { kind: 'fill', prompt: T('Escreva o caractere do norte, lido {běi}: ____'), answer: '北' },
-    {
-      kind: 'match',
-      prompt: T('Ligue a inicial ao grupo'),
-      pairs: [
-        { a: T('{b} {p} {m}'), b: T('bilabial (lábios)') },
-        { a: T('{g} {k} {h}'), b: T('velar (fundo da boca)') },
-        { a: T('{zh} {ch} {sh}'), b: T('retroflexo') },
-        { a: T('{j} {q} {x}'), b: T('palatal (palato)') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Escreva o caractere chinês que se lê qù e significa «ir»: ___'), answer: '去', hint: T('É o verbo da frase «Ele vai», nos exemplos.'), explanation: T('Em {去} (qù), o u se lê {ü}, porque vem depois de {q}.') },
+    { kind: 'choose', prompt: T('Em qual destas palavras a ponta da língua se levanta para trás?'), options: [T('七 (qī)'), T('西 (xī)'), T('吃 (chī)')], answer: 2, explanation: T('{zh}, {ch}, {sh} e {r} são os sons de língua para trás; {q} e {x} são de língua à frente.') },
+    { kind: 'match', prompt: T('Ligue o caractere ao pinyin.'), pairs: [{ a: '爸', b: 'bà' }, { a: '怕', b: 'pà' }, { a: '西', b: 'xī' }, { a: '诗', b: 'shī' }], answer: [0, 1, 2, 3], explanation: T('Dois pares próximos: com e sem sopro, e língua à frente e para trás.') },
   ],
 };

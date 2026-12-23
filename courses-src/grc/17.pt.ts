@@ -2,170 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 17,
-  title: T('Comparativos e leitura: Mc 1'),
-  subtitle: T('μείζων, πλείων, κρείττων — e a primeira leitura corrida'),
+  title: T('Comparar, e uma leitura: Marcos 1:7-8'),
+  subtitle: T('ἰσχυρός, ἰσχυρότερος; μέγας, μείζων'),
   section: T('O verbo'),
-  body: C(`## Comparar em grego
+  bibleRef: ['MRK.1.7-8', 'JHN.14.28', 'MAT.11.11'],
+  body: C(`O comparativo diz «mais forte», «maior».
 
-O comparativo regular junta {-τερος, -τερα, -ον} ao tema do adjetivo: {μικρός} → {μικρότερος} «menor», {ἰσχυρός} → {ἰσχυρότερος} «mais forte», {σοφός} → {σοφώτερος} «mais sábio». O superlativo junta {-τατος, -τάτη, -ον}: {μικρότατος} «mínimo», {ἁγιώτατος} «santíssimo» (Jd 20, {τῇ ἁγιωτάτῃ πίστι} «a santíssima fé»). A declinação segue o 2-1-2 do cap. 4.
+## A forma
 
-O segundo termo da comparação vai ao genitivo ({μείζων μου} «maior do que eu») ou vem com {ἤ} «do que» + mesmo caso ({κρείττων ἐστὶν ἤ}…). O genitivo de comparação é elegante e frequente: {ὁ πατήρ μου μείζων μού ἐστιν} «meu Pai é maior do que eu» (Jo 14.28).
+A regular é {-τερος}: {ἰσχυρός} «forte», {ἰσχυρότερος} «mais forte». {μέγας} «grande» tem {μείζων} «maior», {πολύς} «muito» tem {πλείων} «mais», {ἀγαθός} tem {κρείττων} «melhor».
 
-## Os irregulares que você já conhece
+## «Do que»
 
-Os adjetivos mais usados fogem da regra — e você já tropeçou neles: {μέγας} → {μείζων} «maior» (superlativo {μέγιστος}), {πολύς} → {πλείων} «mais, mais numeroso» ({πλεῖστοι} «muitíssimos»), {ἀγαθός} → {κρείττων} «melhor» ({κράτιστος} «ótimo» — título de Teófilo em Lc 1.3, {κράτιστε}), {κακός} → {χείρων} «pior» (2Tm 3.13, {ἐπὶ τὸ χεῖρον} «para pior»), {μικρός} → {ἐλάττων} «menor» ao lado do regular {μικρότερος}.
+O segundo termo vai no genitivo: {μείζων μου} «maior do que eu». Também se usa {ἤ} «do que», com o mesmo caso nos dois termos.
 
-O superlativo grego tem ainda o uso elativo — sem comparação, só intensidade: {ἐλάχιστος} «muitíssimo pequeno», {πρῶτος} «primeiríssimo». Diante de superlativo sem segundo termo, traduza com «muito» ou «-íssimo».
+## A leitura
 
-## Leitura guiada: Marcos 1.2-11
+João Batista fala em Marcos 1:7: {ἔρχεται ὁ ἰσχυρότερός μου ὀπίσω μου}. O verbo {ἔρχεται} vem primeiro. O sujeito é o comparativo com artigo, «o mais forte». O primeiro {μου} é o termo da comparação, «do que eu»; o segundo depende de {ὀπίσω} «depois de».
 
-Chegou a hora de ler texto corrido. Marcos 1 abre com Isaías e fecha com o batismo — e quase toda a gramática dos caps. 1–15 aparece nestes versos. Leia devagar, reconhecendo cada forma.
-
-{Ἰδοὺ ἀποστέλλω τὸν ἄγγελόν μου πρὸ προσώπου σου} — «Eis que envio o meu mensageiro diante de ti»: presente ({ἀποστέλλω}) com valor de futuro, acusativo como objeto, {μου} possessivo enclítico.
-
-{φωνὴ βοῶντος ἐν τῇ ἐρήμῳ} — «voz do que clama no deserto»: particípio substantivado no genitivo ({βοῶντος}, de {βοάω}), dativo de lugar.
-
-{Ἑτοιμάσατε τὴν ὁδὸν κυρίου} — «Preparai o caminho do Senhor»: imperativo aoristo plural, genitivo de posse.
-
-{ἐγένετο Ἰωάννης βαπτίζων} — «apareceu João batizando»: aoristo médio de {γίνομαι} + particípio presente (ação simultânea).
-
-{σὺ εἶ ὁ υἱός μου ὁ ἀγαπητός} — «tu és o meu Filho, o amado»: pronome enfático + predicativo com artigo repetido (cap. 4!).`),
+No versículo 8 há dois contrastes. {ἐγώ} se opõe a {αὐτός}, e {ἐβάπτισα}, aoristo, se opõe a {βαπτίσει}, futuro: o radical {βαπτι-}, um {σ} e os finais do presente. O meio também muda: {ὕδατι} «com água», dativo sem preposição, e {ἐν πνεύματι ἁγίῳ} «em Espírito Santo».`),
   vocab: [
+    V('ἰσχυρός', 'ἰσχυρός', 'forte'),
+    V('μέγας', 'μέγας', 'grande'),
     V('μείζων', 'μέγας', 'maior'),
-    V('μέγιστος', 'μέγας', 'máximo'),
-    V('πλείων', 'πολύς', 'mais numeroso'),
-    V('κρείττων', 'ἀγαθός', 'melhor'),
-    V('χείρων', 'κακός', 'pior'),
-    V('ἐλάττων', 'μικρός', 'menor'),
-    V('μικρότερος', 'μικρός', 'menor (reg.)'),
-    V('ἤ', 'ἤ', 'do que, ou'),
-    V('Ἰδοὺ', 'ὁράω', 'eis!'),
-    V('ἄγγελος', 'ἄγγελος', 'mensageiro, anjo'),
-    V('ἔρημος', 'ἔρημος', 'deserto'),
-    V('βοάω', 'βοάω', 'clamar'),
-    V('ἑτοιμάζω', 'ἑτοιμάζω', 'preparar'),
-    V('ἀγαπητός', 'ἀγαπητός', 'amado'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«μείζων μου» usa genitivo porque…'),
-    options: [
-      T('É genitivo de comparação (segundo termo)'),
-      T('Todo comparativo rege genitivo possessivo'),
-      T('μου é sempre genitivo'),
-      T('É dativo de interesse'),
-    ],
-    answer: 0,
-    hint: T('Segundo termo da comparação: genitivo ou ἤ — regra §2.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('«κράτιστε Θεόφιλε» (Lc 1.3) é…'),
-      options: [
-        T('Vocativo superlativo (título honorífico)'),
-        T('Nominativo comparativo'),
-        T('Genitivo de comparação'),
-        T('Acusativo de duração'),
-      ],
-      answer: 0,
-      hint: T('κράτιστος = superlativo de ἀγαθός; -ε final = vocativo.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete o comparativo regular: μικρ___ («menor»).'),
-      answer: 'ότερος',
-      hint: T('Sufixo do comparativo regular: -τερος.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada comparativo ao seu positivo.'),
-      pairs: [
-        { a: 'μείζων', b: 'μέγας' },
-        { a: 'πλείων', b: 'πολύς' },
-        { a: 'κρείττων', b: 'ἀγαθός' },
-        { a: 'χείρων', b: 'κακός' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('πολύς', 'πολύς', 'muito'),
+    V('μικρός', 'μικρός', 'pequeno'),
+    V('ὀπίσω', 'ὀπίσω', 'atrás de, depois de'),
+    V('ἱκανός', 'ἱκανός', 'digno, capaz'),
+    V('ἱμάς', 'ἱμάς', 'correia'),
+    V('ὑπόδημα', 'ὑπόδημα', 'sandália'),
+    V('ἤ', 'ἤ', 'ou; do que'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Comparativo regular: -τερος; superlativo: -τατος. Declinação 2-1-2, como o positivo.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Segundo termo: genitivo ({μείζων μου}) ou ἤ + mesmo caso. Sem segundo termo, superlativo = elativo («muitíssimo»).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Cinco irregulares mandam no texto: {μείζων}, {πλείων}, {κρείττων}, {χείρων}, {ἐλάττων}. Decore os cinco.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Na leitura corrida, cada forma deve ser reconhecida — não traduzida palavra por palavra. Ritmo antes de precisão.',
-      ),
-    },
+    { n: '1', text: T('Comparativo regular: {-τερος}, {-τέρα}, {-τερον}.') },
+    { n: '2', text: T('«Do que»: genitivo, ou {ἤ} com o mesmo caso.') },
+    { n: '3', text: T('O dativo sem preposição pode indicar o meio: {ὕδατι} «com água».') },
   ],
   notes: [
-    {
-      label: T('Método de leitura:'),
-      text: T(
-        "Na primeira leitura corrida, sublinhe apenas o que reconhece (artigos, casos, tempos) e chute o resto pelo contexto. Na segunda, confira o vocabulário. Ler grego é reconnaître d'abord, traduire ensuite.",
-      ),
-    },
-    {
-      label: T('μᾶλλον:'),
-      text: T(
-        'O advérbio {μᾶλλον} «mais, antes» faz comparações sem adjetivo: {μᾶλλον ἤ} «antes que». Paulo o usa em dilemas ({μᾶλλον} viver ou partir, Fp 1.23).',
-      ),
-    },
+    { label: T('Comparativo com sentido de superlativo'), text: T('No Novo Testamento o comparativo às vezes vale por «o mais… de todos». Em Marcos 9:34 os discípulos discutem {τίς μείζων}, «quem era o maior».') },
   ],
   examples: [
-    { text: '{μείζων μου}', gloss: T('maior do que eu (genitivo de comparação)') },
-    { text: '{ὁ πατήρ μου μείζων μού ἐστιν}', gloss: T('meu Pai é maior do que eu (Jo 14.28)') },
-    { text: '{κράτιστε Θεόφιλε}', gloss: T('ó excelentíssimo Teófilo (vocativo; Lc 1.3)') },
-    { text: '{πλεῖον}', gloss: T('mais (neutro substantivado; Mt 5.20)') },
-    { text: '{ἐπὶ τὸ χεῖρον}', gloss: T('para pior (2Tm 3.13)') },
-    { text: '{Ἰδοὺ ἀποστέλλω}', gloss: T('eis que envio (presente futurístico; Mc 1.2)') },
-    { text: '{φωνὴ βοῶντος}', gloss: T('voz do que clama (particípio; Mc 1.3)') },
-    { text: '{Ἑτοιμάσατε}', gloss: T('preparai! (imperativo aoristo; Mc 1.3)') },
-    { text: '{ἐγένετο Ἰωάννης}', gloss: T('apareceu João (aoristo médio; Mc 1.4)') },
-    { text: '{σὺ εἶ ὁ υἱός μου}', gloss: T('tu és o meu Filho (Mc 1.11)') },
+    { text: 'ἔρχεται ὁ ἰσχυρότερός μου ὀπίσω μου', translit: 'erchetai ho ischyroteros mou opisō mou', gloss: T('Depois de mim vem aquele que é mais forte do que eu.') },
+    { text: 'οὗ οὐκ εἰμὶ ἱκανὸς κύψας λῦσαι τὸν ἱμάντα τῶν ὑποδημάτων αὐτοῦ', translit: 'hou ouk eimi hikanos kypsas lysai ton himanta tōn hypodēmatōn autou', gloss: T('de quem não sou digno de, abaixando-me, desatar a correia das sandálias') },
+    { text: 'ἐγὼ ἐβάπτισα ὑμᾶς ὕδατι, αὐτὸς δὲ βαπτίσει ὑμᾶς ἐν πνεύματι ἁγίῳ', translit: 'egō ebaptisa hymas hydati, autos de baptisei hymas en pneumati hagiō', gloss: T('Eu vos batizei com água, mas ele vos batizará em Espírito Santo.') },
+    { text: 'ὁ πατὴρ μείζων μού ἐστιν', translit: 'ho patēr meizōn mou estin', gloss: T('O Pai é maior do que eu.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Comparativo e superlativo regulares'),
-      head: [T('Positivo'), T('Comparativo'), T('Superlativo')],
-      rows: [
-        ['{μικρός}', '{μικρότερος}', 'μικρότατος'],
-        ['{ἰσχυρός}', '{ἰσχυρότερος}', 'ἰσχυρότατος'],
-        ['{σοφός}', '{σοφώτερος}', 'σοφώτατος'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Irregulares essenciais'),
-      head: [T('Positivo'), T('Comparativo'), T('Superlativo')],
-      rows: [
-        ['{μέγας}', '{μείζων}', 'μέγιστος'],
-        ['{πολύς}', '{πλείων}', 'πλεῖστος'],
-        ['{ἀγαθός}', '{κρείττων}', 'κράτιστος'],
-        ['{κακός}', '{χείρων}', 'χείριστος'],
-        ['{μικρός}', '{ἐλάττων}', 'ἐλάχιστος'],
-      ],
-    },
+    { caption: T('Comparativos'), head: [T('Adjetivo'), T('Comparativo'), T('Sentido')], rows: [['ἰσχυρός', 'ἰσχυρότερος', T('mais forte')], ['μικρός', 'μικρότερος', T('menor')], ['μέγας', 'μείζων', T('maior')], ['πολύς', 'πλείων', T('mais')], ['ἀγαθός', 'κρείττων', T('melhor')], ['κακός', 'χείρων', T('pior')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Em {ὁ πατὴρ μείζων μού ἐστιν}, por que {μου} está no genitivo?'), options: [T('É posse: «meu».'), T('É o objeto do verbo.'), T('É o termo da comparação: «do que eu».')], answer: 2, explanation: T('Depois de comparativo, o genitivo sozinho equivale a «do que».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Forme o comparativo de {μικρός}, no nominativo masculino: ___'), answer: 'μικρότερος', hint: T('É regular, como o de {ἰσχυρός}.'), explanation: T('Radical {μικρο-} + {-τερος}: «menor».') },
+    { kind: 'choose', prompt: T('Em Marcos 1:8, {βαπτίσει} é:'), options: [T('aoristo, «ele batizou»'), T('presente, «ele batiza»'), T('futuro, «ele batizará»')], answer: 2, explanation: T('Tem {σ} e final {-ει}, sem aumento. O presente seria {βαπτίζει}.') },
+    { kind: 'match', prompt: T('Ligue o adjetivo ao comparativo.'), pairs: [{ a: 'μέγας', b: 'μείζων' }, { a: 'πολύς', b: 'πλείων' }, { a: 'ἀγαθός', b: 'κρείττων' }, { a: 'ἰσχυρός', b: 'ἰσχυρότερος' }], answer: [0, 1, 2, 3], explanation: T('Os três primeiros são irregulares, como «maior» e «melhor»; o último segue a regra.') },
   ],
 };

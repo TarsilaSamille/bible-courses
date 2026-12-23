@@ -2,158 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 31,
-  title: T('Capstone: Pai-Nosso (Mt 6:9-13)'),
-  subtitle: T('Πάτερ ἡμῶν — toda a gramática numa oração'),
+  title: T('Leitura: o Pai-Nosso (Mateus 6:9-13)'),
+  subtitle: T('πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς'),
   section: T('Leituras'),
-  body: C(`## A invocação
+  bibleRef: ['MAT.6.9-13'],
+  body: C(`A oração junta quase tudo: casos, imperativos, aoristos e pronomes.
 
-{Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς} — «Pai nosso que estás nos céus»: vocativo {Πάτερ} (cap. 13), possessivo {ἡμῶν} (cap. 14) e o artigo com preposição funcionando como relativo — {ὁ ἐν τοῖς οὐρανοῖς} «o [que está] nos céus» (cap. 26, artigo substantivando frase preposicional). Três capítulos na primeira linha: o curso inteiro mora nesta oração.
+## O chamado
 
-## Seja, venha, faça-se: os três «que»
+{πάτερ} é o vocativo de {πατήρ}. {ὁ ἐν τοῖς οὐρανοῖς} «o que está nos céus»: o artigo faz de uma expressão com preposição uma descrição.
 
-{ἁγιασθήτω τὸ ὄνομά σου} — «santificado seja o teu nome»: imperativo aoristo passivo, 3ª sg. (caps. 9 + 19). {ἐλθέτω ἡ βασιλεία σου} — «venha o teu reino»: imperativo do aoristo 2º de {ἔρχομαι} ({ἐλθ-}, cap. 18). {γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς} — «seja feita a tua vontade, como no céu e na terra»: imperativo aoristo passivo de {γίνομαι} + comparação com {ὡς}.
+## Três pedidos em «ele»
 
-As três petições pedem a mesma coisa em espiral (o estilo de João, cap. 28): nome santificado, reino vindo, vontade feita — Deus agindo, nós recebendo. Todas na 3ª pessoa: nem se ordena a Deus na 2ª («santifica!»), pede-se na 3ª («seja santificado»). A gramática ensina a reverência.
+{ἁγιασθήτω τὸ ὄνομά σου}, {ἐλθάτω ἡ βασιλεία σου}, {γενηθήτω τὸ θέλημά σου}. São imperativos aoristos de terceira pessoa, com {-τω}. O verbo vem primeiro, e o sujeito termina em {σου} «teu». {ἁγιασθήτω} é passivo: «seja santificado».
 
-## Dá, perdoa, não induzas, livra
+## Os pedidos em «tu»
 
-{τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον} — «o pão nosso de cada dia dá-nos hoje»: objeto + {δὸς}, imperativo aoristo 2º de {δίδωμι} (cap. 12), dativo {ἡμῖν}, advérbio {σήμερον}. {ἐπιούσιος} «de cada dia / necessário» é hapax — palavra que só existe aqui (e em Lc 11.3): os lexicógrafos debatem se vem de {ἐπί + οὐσία} («para a subsistência») ou {ἐπι-ιέναι} («para o [dia] seguinte»). A dúvida erudita não muda a prece.
+{δὸς ἡμῖν} «dá-nos» e {ἄφες ἡμῖν} «perdoa-nos» são imperativos aoristos. {ὡς καὶ ἡμεῖς ἀφήκαμεν}: o aoristo diz «como também nós já perdoamos».
 
-{καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν, ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν} — «e perdoa-nos as dívidas, como também nós perdoamos»: imperativo {ἄφες} (aoristo 2º de {ἀφίημι}, «deixa ir») + perfeito {ἀφήκαμεν} («temos perdoado» — estado resultante, cap. 15). Mateus diz «dívidas» ({ὀφειλήματα}); Lucas diz «pecados» ({ἁμαρτίας}, Lc 11.4) — a comparação das versões ilumina as duas.
+{μὴ εἰσενέγκῃς} é a proibição com {μή} e subjuntivo aoristo, de {εἰσφέρω} «levar para dentro». {ῥῦσαι} «livra» é imperativo aoristo médio de {ῥύομαι}.
 
-{καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν, ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ} — «e não nos induzas em tentação, mas livra-nos do Maligno»: {μή} + subjuntivo aoristo (proibição, cap. 8) + imperativo médio {ῥῦσαι} («livra para nós», médio de interesse). {τοῦ πονηροῦ} — masculino («do Maligno») ou neutro («do mal»)? A gramática admite os dois; a tradição reza os dois.`),
+## O fim
+
+{ἀπὸ τοῦ πονηροῦ} pode ser «do mal» ou «do Maligno»: o genitivo é igual no neutro e no masculino.`),
   vocab: [
-    V('Πάτερ', 'πατήρ', 'Pai! (voc.)'),
-    V('ἁγιασθήτω', 'ἁγιάζω', 'santificado seja'),
-    V('ἐλθέτω', 'ἔρχομαι', 'venha'),
-    V('γενηθήτω', 'γίνομαι', 'seja feita'),
+    V('ἁγιάζω', 'ἁγιάζω', 'santificar'),
     V('θέλημα', 'θέλημα', 'vontade'),
-    V('ἐπιούσιος', 'ἐπιούσιος', 'de cada dia (hapax)'),
-    V('δὸς', 'δίδωμι', 'dá!'),
+    V('ἐπιούσιος', 'ἐπιούσιος', 'de cada dia (sentido incerto)'),
     V('σήμερον', 'σήμερον', 'hoje'),
-    V('ἄφες', 'ἀφίημι', 'perdoa! deixa!'),
-    V('ὀφειλήματα', 'ὀφείλημα', 'dívidas'),
-    V('ἀφήκαμεν', 'ἀφίημι', 'temos perdoado'),
-    V('ὀφειλέταις', 'ὀφειλέτης', 'aos devedores'),
-    V('εἰσενέγκῃς', 'ἐσφέρω', 'induzas'),
-    V('πειρασμόν', 'πειρασμός', 'tentação'),
-    V('ῥῦσαι', 'ῥύομαι', 'livra!'),
-    V('πονηροῦ', 'πονηρός', 'do Maligno / do mal'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«ἁγιασθήτω» está na 3ª pessoa (e não na 2ª) porque…'),
-    options: [
-      T('A Deus pede-se («seja santificado»), não se ordena'),
-      T('A 2ª pessoa não existe no imperativo'),
-      T('É proibição com μή'),
-      T('O sujeito é plural'),
-    ],
-    answer: 0,
-    hint: T('Modo e reverência — regra §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete o imperativo de δίδωμι: ___ ἡμῖν («dá-nos», Mt 6.11).'),
-      answer: 'δὸς',
-      hint: T('Aoristo 2º de δίδωμι: forma curtíssima.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('«ἀφήκαμεν» (perfeito) funda o pedido «ἄφες» porque…'),
-      options: [
-        T('Estado anterior («tendo perdoado») autoriza o presente'),
-        T('É futuro disfarçado'),
-        T('Rima com ἄφες'),
-        T('É exigência métrica'),
-      ],
-      answer: 0,
-      hint: T('Perfeito fundante — regra §3.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada forma à sua análise.'),
-      pairs: [
-        { a: 'Πάτερ', b: 'vocativo' },
-        { a: 'γενηθήτω', b: 'imperativo passivo' },
-        { a: 'ἀφήκαμεν', b: 'perfeito' },
-        { a: 'ῥῦσαι', b: 'imperativo médio' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('ὀφείλημα', 'ὀφείλημα', 'dívida'),
+    V('ὀφειλέτης', 'ὀφειλέτης', 'devedor'),
+    V('εἰσφέρω', 'εἰσφέρω', 'levar para dentro'),
+    V('πειρασμός', 'πειρασμός', 'tentação, provação'),
+    V('ῥύομαι', 'ῥύομαι', 'livrar'),
+    V('ὡς', 'ὡς', 'como'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'A Deus pede-se na 3ª pessoa («seja santificado»), não se ordena na 2ª. O modo carrega a reverência.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Artigo + frase preposicional = relativo implícito: {ὁ ἐν τοῖς οὐρανοῖς} «o que está nos céus».',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Perfeito {ἀφήκαμεν} funda o pedido: «tendo nós perdoado, perdoa-nos». Estado anterior autoriza o presente.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Hapax ({ἐπιούσιος}) e ambiguidade ({τοῦ πονηροῦ}) são normais no texto real: a gramática circunscreve, a tradição decide.',
-      ),
-    },
+    { n: '1', text: T('{-θήτω} é o imperativo aoristo passivo de «ele»: {ἁγιασθήτω}.') },
+    { n: '2', text: T('Os pedidos afirmativos estão no imperativo; o negativo, em {μή} + subjuntivo aoristo.') },
+    { n: '3', text: T('Artigo + expressão com preposição descreve o nome: {ὁ ἐν τοῖς οὐρανοῖς}.') },
   ],
   notes: [
-    {
-      label: T('ΤΕΤΕΛΕΣΤΑΙ:'),
-      text: T(
-        '«Está consumado» (Jo 19.30, perfeito passivo) — a última palavra da cruz no tempo do estado resultante. Você leu trinta capítulos para chegar aqui: toda forma desta oração passou pelas suas mãos.',
-      ),
-    },
-    {
-      label: T('Lucas 11:'),
-      text: T(
-        'Lucas traz a versão curta (11.2-4): sem «seja feita», com «pecados» em vez de «dívidas», e {ἁμαρτίας} em vez de {ὀφειλήματα}. Compare as duas de ponta a ponta — é a prova final de leitura comparada.',
-      ),
-    },
+    { label: T('O pão {ἐπιούσιος}'), text: T('{ἐπιούσιος} é palavra raríssima, e seu sentido é discutido: «de hoje», «de amanhã», «necessário». A tradição latina antiga ajudou a fixar «de cada dia».') },
   ],
   examples: [
-    { text: '{Πάτερ ἡμῶν}', gloss: T('Pai nosso (vocativo + possessivo)') },
-    { text: '{ὁ ἐν τοῖς οὐρανοῖς}', gloss: T('o que está nos céus (artigo-relativo)') },
-    { text: '{ἁγιασθήτω}', gloss: T('santificado seja (3ª sg. passiva)') },
-    { text: '{ἐλθέτω}', gloss: T('venha (aoristo 2º de ἔρχομαι)') },
-    { text: '{γενηθήτω}', gloss: T('seja feita (passiva de γίνομαι)') },
-    { text: '{δὸς ἡμῖν}', gloss: T('dá-nos (imperativo de δίδωμι + dativo)') },
-    { text: '{ἄφες ἡμῖν}', gloss: T('perdoa-nos (aoristo 2º)') },
-    { text: '{ἀφήκαμεν}', gloss: T('temos perdoado (perfeito fundante)') },
-    { text: '{μὴ εἰσενέγκῃς}', gloss: T('não induzas (proibição)') },
-    { text: '{ῥῦσαι ἡμᾶς}', gloss: T('livra-nos (imperativo médio)') },
+    { text: 'πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς, ἁγιασθήτω τὸ ὄνομά σου', translit: 'pater hēmōn ho en tois ouranois, hagiasthētō to onoma sou', gloss: T('Pai nosso que estás nos céus, santificado seja o teu nome.') },
+    { text: 'ἐλθάτω ἡ βασιλεία σου, γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς', translit: 'elthatō hē basileia sou, genēthētō to thelēma sou, hōs en ouranō kai epi gēs', gloss: T('Venha o teu reino, faça-se a tua vontade, como no céu, também na terra.') },
+    { text: 'τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον', translit: 'ton arton hēmōn ton epiousion dos hēmin sēmeron', gloss: T('O nosso pão de cada dia nos dá hoje.') },
+    { text: 'ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ', translit: 'alla rhysai hēmas apo tou ponērou', gloss: T('Mas livra-nos do mal.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — As petições e sua gramática'),
-      head: [T('Petição'), T('Forma-chave'), T('Capítulos')],
-      rows: [
-        ['{ἁγιασθήτω}', 'imperativo aor. pass. 3ª', '9 + 19'],
-        ['{ἐλθέτω}', 'imperativo aor. 2º', '9 + 18'],
-        ['{γενηθήτω}', 'imperativo aor. pass. 3ª', '9 + 19'],
-        ['{δὸς}', 'imperativo aor. 2º de δίδωμι', '9 + 12'],
-        ['{ἄφες}', 'imperativo aor. 2º de ἀφίημι', '9 + 18'],
-        ['{ἀφήκαμεν}', 'perfeito', '15'],
-        ['{μὴ εἰσενέγκῃς}', 'proibição (μή + subj.)', '8'],
-        ['{ῥῦσαι}', 'imperativo médio', '9 + 17'],
-      ],
-    },
+    { caption: T('Os verbos da oração'), head: [T('Forma'), T('Verbo'), T('Análise'), T('Sentido')], rows: [['ἁγιασθήτω', 'ἁγιάζω', T('imperativo aoristo passivo, «ele»'), T('seja santificado')], ['ἐλθάτω', 'ἔρχομαι', T('imperativo aoristo ativo, «ele»'), T('venha')], ['γενηθήτω', 'γίνομαι', T('imperativo aoristo passivo na forma, «ele»'), T('faça-se')], ['δός', 'δίδωμι', T('imperativo aoristo ativo, «tu»'), T('dá')], ['ἄφες', 'ἀφίημι', T('imperativo aoristo ativo, «tu»'), T('perdoa')], ['εἰσενέγκῃς', 'εἰσφέρω', T('subjuntivo aoristo ativo, «tu»'), T('(não) leves para dentro')], ['ῥῦσαι', 'ῥύομαι', T('imperativo aoristo médio, «tu»'), T('livra')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Por que {εἰσενέγκῃς} está no subjuntivo?'), options: [T('Vem depois de {ἵνα}.'), T('É pedido negativo com {μή} no aoristo.'), T('É uma pergunta.')], answer: 1, explanation: T('Para proibir no aoristo, o grego usa {μή} com subjuntivo na segunda pessoa.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com «a nós», dativo: «τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ___ σήμερον».'), answer: 'ἡμῖν', hint: T('«Nós» começa por {η}, não por {υ}.'), explanation: T('Quem recebe o pão vai no dativo plural: {ἡμῖν}.') },
+    { kind: 'choose', prompt: T('{ἐλθάτω ἡ βασιλεία σου} tem como sujeito:'), options: [T('«tu», o Pai'), T('ἡ βασιλεία σου'), T('«nós»')], answer: 1, explanation: T('{-τω} é terceira pessoa, e {ἡ βασιλεία} é nominativo: «venha o teu reino».') },
+    { kind: 'match', prompt: T('Ligue o verbo ao seu complemento ou sujeito na oração.'), pairs: [{ a: 'ἁγιασθήτω', b: 'τὸ ὄνομά σου' }, { a: 'γενηθήτω', b: 'τὸ θέλημά σου' }, { a: 'δός', b: 'τὸν ἄρτον' }, { a: 'ἄφες', b: 'τὰ ὀφειλήματα' }], answer: [0, 1, 2, 3], explanation: T('Os dois primeiros têm sujeito, em «ele»; os dois últimos têm objeto, no acusativo.') },
   ],
 };

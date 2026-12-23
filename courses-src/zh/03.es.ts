@@ -2,89 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  section: T('Fonética'),
   title: T('Los cuatro tonos'),
-  subtitle: T('La misma sílaba, cuatro significados: el tono es parte de la palabra'),
-  body: C(`## Qué es el tono
+  subtitle: T('mā · má · mǎ · mà'),
+  section: T('Escritura y sonidos'),
+  bibleRef: ['JHN.10.30', '1JN.4.19'],
+  body: C(`En mandarín, la melodía de la sílaba es parte de la palabra. Cambiar el tono es cambiar de palabra.
 
-El mandarín es una lengua tonal: cada sílaba lleva uno de cuatro tonos, más un tono neutro. El tono no es melodía, es altura relativa. Dos sílabas idénticas con tonos distintos son palabras distintas, a veces de sentido opuesto.
+## Los cuatro
 
-Los cuatro tonos son {ā}, primero, alto y plano; {á}, segundo, ascendente; {ǎ}, tercero, cae y sube; y {à}, cuarto, descendente. El tono neutro, sin marca, es el de las sílabas cortas y suena a medio tono.
+El primer tono es alto y plano: {妈} (mā) «madre». El segundo sube, como quien pregunta «¿eh?»: {麻} (má) «cáñamo». El tercero es bajo y, al final de la frase, sube un poco: {马} (mǎ) «caballo». El cuarto cae de golpe, como una orden: {骂} (mà) «insultar».
 
-El ejemplo más citado muestra por qué importa para traducir: {mā} es "madre", {má} es "caballo" y {mǎ} es "ficha de ajedrez". Misma escritura, tres palabras sin relación.
+Hay además un tono neutro, corto y débil, sin marca: {吗} (ma), la palabrita que cierra preguntas.
 
-## El atajo del tercer tono
+## Pares para practicar
 
-Para quien lee hay un atajo: **casi toda sílaba de tercer tono se escribe con {i} o {u}**. Por eso {nǐ}, "tú", y {hǎo}, "bueno", suenan tan distinto de {nī} y {hāo}. La regla falla en pocos casos, {ē} y {é}, lo que basta para engañar a quien se apoya solo en ella.
+{买} (mǎi) es «comprar» y {卖} (mài) es «vender». {主} (zhǔ) es «Señor» y {住} (zhù) es «vivir, habitar». Las letras son iguales; solo el tono las separa.
 
-## El tono al leer la Biblia
+## Tonos que cambian al hablar
 
-Los versículos chinos no llevan ninguna marca de tono, y el traductor eligió cada uno por el sentido. Quien lee en voz alta tiene que recrear esa elección. En Juan 1:1, {yǔ} es el verbo "ser" en tercera persona, y el traductor escribe {是}: el contexto resuelve lo que la escritura no dice.`),
+Dos terceros tonos seguidos: el primero se dice en segundo tono. {你好} (nǐ hǎo) «hola» suena ní hǎo.
+
+{不} (bù) «no» pasa al segundo tono ante un cuarto: {不是} (bù shì) «no es» suena bú shì.
+
+{一} (yī) «uno» pasa al segundo tono ante un cuarto, y al cuarto tono ante los demás: {一天} (yī tiān) «un día» suena yì tiān. En los ordinales y las fechas se queda en el primer tono. El pinyin se sigue escribiendo con el tono original.`),
   vocab: [
-    V('妈', '妈', 'madre (mā, tono 1)'),
-    V('马', '马', 'caballo; ficha de ajedrez (mǎ, tono 3)'),
-    V('nǐ', '你', 'tú (nǐ, tono 3)'),
-    V('hǎo', '好', 'bueno (hǎo, tono 3)'),
-    V('是', '是', 'ser (shì, tono 4)'),
-    V('不', '不', 'no (bù, tono 4)'),
-    V('四', '四', 'cuatro (sì, tono 4)'),
+    V('妈', '妈', 'mamá (mā)'),
+    V('马', '马', 'caballo (mǎ)'),
+    V('买', '买', 'comprar (mǎi)'),
+    V('卖', '卖', 'vender (mài)'),
+    V('主', '主', 'Señor (zhǔ)'),
+    V('住', '住', 'vivir, habitar (zhù)'),
+    V('你', '你', 'tú (nǐ)'),
+    V('我', '我', 'yo (wǒ)'),
+    V('不', '不', 'no (bù)'),
+    V('一', '一', 'uno (yī)'),
+    V('天', '天', 'día, cielo (tiān)'),
   ],
   rules: [
-    { n: '1', text: T('Cada sílaba tiene uno de cuatro tonos, o tono neutro.') },
-    { n: '2', text: T('El tercer tono casi siempre se escribe con {i} o {u}: {nǐ} y {hǎo}.') },
-    {
-      n: '3',
-      text: T('Dos tercer tonos seguidos, el primero se pronuncia bajo: {nǐ hǎo} suena "níhhǎo".'),
-    },
+    { n: '1', text: T('1.º alto (ā), 2.º sube (á), 3.º bajo (ǎ), 4.º cae (à).') },
+    { n: '2', text: T('3.º + 3.º se dice 2.º + 3.º.') },
+    { n: '3', text: T('{不} (bù) suena bú ante un cuarto tono.') },
   ],
   notes: [
-    {
-      label: T('Por qué el texto no lleva tonos'),
-      text: T(
-        'La {和合本} de 1919 escribe sin marcas de tono, por influencia de la costumbre europea. Las ediciones modernas las añaden.',
-      ),
-    },
+    { label: T('Dónde va la marca'), text: T('La marca va sobre {a} o {e}, si la hay: {好} (hǎo). En {ou} va sobre la {o}: {口} (kǒu). En los demás casos, sobre la última vocal: {水} (shuǐ).') },
   ],
   examples: [
-    { text: '妈', gloss: T('mā — madre (tono 1)') },
-    { text: '马', gloss: T('mǎ — caballo / pieza (tono 3)') },
-    { text: '你好', gloss: T('nǐ hǎo — hola (dos terceros)') },
+    { text: '我与父原为一。', translit: 'Wǒ yǔ Fù yuán wéi yī.', gloss: T('Yo y el Padre somos uno.') },
+    { text: '我们爱，因为神先爱我们。', translit: 'Wǒmen ài, yīnwèi Shén xiān ài wǒmen.', gloss: T('Nosotros amamos porque Dios nos amó primero.') },
+    { text: '妈妈买马吗？', translit: 'Māma mǎi mǎ ma?', gloss: T('¿Mamá compra un caballo?') },
   ],
   tables: [
-    {
-      caption: T('Los cuatro tonos'),
-      head: [T('Tono'), T('Marca'), T('Altura'), T('Ejemplo')],
-      rows: [
-        [T('1'), T('{ā}'), T('alto y plano'), T('{mā} madre')],
-        [T('2'), T('{á}'), T('ascendente'), T('{má} caballo')],
-        [T('3'), T('{ǎ}'), T('cae y sube'), T('{mǎ} ficha')],
-        [T('4'), T('{à}'), T('descendente'), T('{mà} cuatro cosas')],
-      ],
-    },
+    { caption: T('La misma sílaba, cinco palabras'), head: [T('Tono'), 'Pinyin', T('Carácter'), T('Sentido')], rows: [[T('1.º, alto'), 'mā', '妈', T('madre')], [T('2.º, sube'), 'má', '麻', T('cáñamo')], [T('3.º, bajo'), 'mǎ', '马', T('caballo')], [T('4.º, cae'), 'mà', '骂', T('insultar')], [T('neutro'), 'ma', '吗', T('partícula de pregunta')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {nǐ hǎo}, ¿qué pasa con el primer tono?'),
-    options: [
-      T('Se queda en el tercer tono'),
-      T('Se pronuncia bajo, para no chocar'),
-      T('Cambia al primer tono'),
-      T('Se vuelve tono neutro'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('¿Cuál de estas palabras está en el cuarto tono?'), options: [T('卖 (mài)'), T('买 (mǎi)'), T('妈 (mā)')], answer: 0, explanation: T('La marca à señala la caída: {卖} (mài) «vender». {买} (mǎi) tiene el tercer tono.') },
   exercises: [
-    { kind: 'fill', prompt: T('Escribe la vocal acentuada de "madre": m____'), answer: 'ā' },
-    {
-      kind: 'match',
-      prompt: T('Une la sílaba con su tono'),
-      pairs: [
-        { a: T('{mā}'), b: T('tono 1 — madre') },
-        { a: T('{mà}'), b: T('tono 4 — descendente') },
-        { a: T('{hǎo}'), b: T('tono 3 — cae y sube') },
-        { a: T('{má}'), b: T('tono 2 — ascendente') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Escribe el número (1 a 4) del tono de {天} (tiān): ___'), answer: '1', hint: T('La marca es una línea recta.'), explanation: T('La línea recta sobre la vocal es el tono alto y plano.') },
+    { kind: 'choose', prompt: T('¿Cómo se pronuncia {你好} (nǐ hǎo) al hablar?'), options: [T('ní hǎo'), T('nì hǎo'), T('nǐ háo')], answer: 0, explanation: T('Ante otro tercer tono, el primero sube como un segundo tono.') },
+    { kind: 'match', prompt: T('Une la palabra con su sentido.'), pairs: [{ a: '买 (mǎi)', b: T('comprar') }, { a: '卖 (mài)', b: T('vender') }, { a: '主 (zhǔ)', b: T('Señor') }, { a: '住 (zhù)', b: T('habitar') }], answer: [0, 1, 2, 3], explanation: T('En cada par las letras son iguales, y el tono decide el sentido.') },
   ],
 };

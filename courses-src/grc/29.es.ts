@@ -3,167 +3,59 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 29,
   title: T('Lectura: 1 Juan 1:1-4'),
-  subtitle: T('ὃ ἦν ἀπ᾽ ἀρχῆς — el prólogo en espiral'),
+  subtitle: T('Ὃ ἦν ἀπ’ ἀρχῆς'),
   section: T('Lecturas'),
-  body: C(`## Un período de cuatro versículos
+  bibleRef: ['1JN.1.1-4'],
+  body: C(`La carta empieza con una frase larga, que solo encuentra su verbo principal en el versículo 3.
 
-El prólogo de 1 Juan es un solo aliento sintáctico: el verbo principal ({ἀπαγγέλλομεν} «anunciamos») solo llega en el v. 3, tras una cascada de relativos. Juan escribe en espiral — repite, retoma, profundiza. Seguir la espiral es el ejercicio de este capítulo.
+## Versículo 1
 
-{Ὃ ἦν ἀπ᾽ ἀρχῆς, ὃ ἀκηκόαμεν, ὃ ἑωράκαμεν τοῖς ὀφθαλμοῖς ἡμῶν, ὃ ἐθεασάμεθα καὶ αἱ χεῖρες ἡμῶν ἐψηλάφησαν} — cuatro relativos neutros ({ὃ} «lo que») que apilan testimonio: era (imperfecto {ἦν}), hemos oído (perfecto {ἀκηκόαμεν}), hemos visto (perfecto {ἑωράκαμεν}), contemplamos (aoristo {ἐθεασάμεθα}), apalparon con nuestras manos (aoristo {ἐψηλάφησαν}). De lo general a lo táctil: ser, oír, ver, contemplar, tocar.
+{ὅ} «lo que» aparece cuatro veces. Es neutro, aunque el tema sea {ὁ λόγος τῆς ζωῆς}. El primero es sujeto de {ἦν}; los otros son objeto. {ἀκηκόαμεν} y {ἑωράκαμεν} son perfectos, «hemos oído, hemos visto». {ἐθεασάμεθα} «contemplamos» y {ἐψηλάφησαν} «palparon» son aoristos. El sujeto de {ἐψηλάφησαν} es {αἱ χεῖρες ἡμῶν} «nuestras manos».
 
-{περὶ τοῦ λόγου τῆς ζωῆς} — «acerca de la Palabra de la vida»: doble genitivo regido por {περί} + genitivo. El {λόγος} de Jn 1.1 reaparece, ahora «de la vida».
+## Versículo 2
 
-## Manifestación y proclamación
+Es un paréntesis. {ἐφανερώθη} «fue manifestada» es aoristo pasivo y aparece al comienzo y al final. Entre los dos hay tres verbos en «nosotros»: un perfecto, {ἑωράκαμεν}, y dos presentes, {μαρτυροῦμεν} y {ἀπαγγέλλομεν}.
 
-{καὶ ἡ ζωὴ ἐφανερώθη} — «y la vida sePatentizó»: aoristo pasivo (cap. 19), el evento de la encarnación en un solo verbo. Sigue la tríada del testimonio apostólico: {ἑωράκαμεν καὶ μαρτυροῦμεν καὶ ἀπαγγέλλομεν} «hemos visto, damos testimonio y anunciamos» — perfecto (experiencia acumulada), presente (testimonio continuo), presente (proclamación continua).
+## Versículo 3
 
-{τὴν ζωὴν τὴν αἰώνιον ἥτις ἦν πρὸς τὸν πατέρα} — «la vida eterna, que estaba con el Padre»: relativo compuesto {ἥτις} («que», enfático) + imperfecto + {πρός} + acusativo («junto a», relación cara a cara — el mismo {πρός} de Jn 1.1, {πρὸς τὸν θεόν}).
+Aquí llega el verbo principal, {ἀπαγγέλλομεν} «anunciamos», con la finalidad: {ἵνα… κοινωνίαν ἔχητε} «para que tengáis comunión», subjuntivo presente.
 
-## Para que tengáis comunión
+## Versículo 4
 
-{ἵνα καὶ ὑμεῖς κοινωνίαν ἔχητε μεθ᾽ ἡμῶν} — «para que también vosotros tengáis comunión con nosotros»: {ἵνα} + subjuntivo presente (proceso continuo, cap. 8), {κοινωνίαν} «comunión, participación» como objeto, {μεθ᾽ ἡμῶν} «con nosotros». La finalidad de la proclamación es la comunión — y la comunión se despliega: {μετὰ τοῦ πατρὸς καὶ μετὰ τοῦ υἱοῦ αὐτοῦ} «con el Padre y con su Hijo».
-
-{καὶ ταῦτα γράφομεν ἡμεῖς ἵνα ἡ χαρὰ ἡμῶν ᾖ πεπληρωμένη} — «y esto os escribimos para que nuestro gozo esté completo»: {ᾖ} (¡subjuntivo de {εἰμί}!) + participio perfecto {πεπληρωμένη} formando una perífrasis («estécompletedo»). El prólogo cierra con un gozo en estado resultante — perfecto incluso en el sentimiento.`),
+{ᾖ πεπληρωμένη} une el subjuntivo de {εἰμί} y el participio perfecto pasivo: «esté completa».`),
   vocab: [
-    V('ἀκηκόαμεν', 'ἀκούω', 'hemos oído'),
-    V('ἑωράκαμεν', 'ὁράω', 'hemos visto'),
-    V('ἐθεασάμεθα', 'θεάομαι', 'contemplamos'),
-    V('ἐψηλάφησαν', 'ψηλαφάω', 'tocaron'),
-    V('ἐφανερώθη', 'φανερόω', 'se patentizó'),
-    V('μαρτυροῦμεν', 'μαρτυρέω', 'damos testimonio'),
-    V('ἀπαγγέλλομεν', 'ἀπαγγέλλω', 'anunciamos'),
-    V('κοινωνία', 'κοινωνία', 'comunión'),
-    V('ἔχητε', 'ἔχω', 'tengáis'),
-    V('ᾖ', 'εἰμί', 'sea (subj.)'),
-    V('πεπληρωμένη', 'πληρόω', 'completada'),
+    V('θεάομαι', 'θεάομαι', 'contemplar'),
+    V('ψηλαφάω', 'ψηλαφάω', 'palpar'),
+    V('χείρ', 'χείρ', 'mano'),
     V('ὀφθαλμός', 'ὀφθαλμός', 'ojo'),
-    V('ἀρχή', 'ἀρχή', 'principio'),
-    V('αἰώνιος', 'αἰώνιος', 'eterno'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('«ἀκηκόαμεν» es perfecto (y no presente) porque…'),
-    options: [
-      T('Tiene reduplicación (ἀκ-ηκο-) con sentido de experiencia acumulada'),
-      T('Termina en -μεν'),
-      T('Viene después de ὅ'),
-      T('Es verbo contracto'),
-    ],
-    answer: 0,
-    hint: T('Reduplicación + experiencia = perfecto — regla §2.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete el verbo principal del prólogo: ἀπαγγέλλο___ («anunciamos», 1ª pl.).'),
-      answer: 'μεν',
-      hint: T('Presente 1ª plural: -μεν.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('«ᾖ πεπληρωμένη» es…'),
-      options: [
-        T('Perífrasis: subjuntivo de εἰμί + participio perfecto'),
-        T('Aoristo pasivo simple'),
-        T('Imperativo presente'),
-        T('Infinitivo articulado'),
-      ],
-      answer: 0,
-      hint: T('Dos verbos, un sentido de estado deseado — regla §3.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relacione cada forma con su tiempo.'),
-      pairs: [
-        { a: 'ἦν', b: 'imperfeito' },
-        { a: 'ἑωράκαμεν', b: 'perfeito' },
-        { a: 'ἐθεασάμεθα', b: 'aoristo' },
-        { a: 'ἔχητε', b: 'subjuntivo' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('μαρτυρέω', 'μαρτυρέω', 'dar testimonio'),
+    V('ἀπαγγέλλω', 'ἀπαγγέλλω', 'anunciar'),
+    V('κοινωνία', 'κοινωνία', 'comunión'),
+    V('χαρά', 'χαρά', 'alegría'),
+    V('ὅστις', 'ὅστις', 'que, el cual'),
+    V('περί', 'περί', 'sobre, acerca de (con genitivo)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Lectura followed: busque primero el verbo principal ({ἀπαγγέλλομεν}, v. 3); todo lo demás orbita en torno a él.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Perfectos de percepción ({ἀκηκόαμεν}, {ἑωράκαμεν}) = experiencia acumulada que autoriza el testimonio.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{ᾖ} + participio perfecto forma una perífrasis de estado deseado («esté completo»).',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{πρός} + acusativo entre personas = relación cara a cara ({πρὸς τὸν πατέρα}, {πρὸς τὸν θεόν}).',
-      ),
-    },
+    { n: '1', text: T('Busca primero el verbo principal; las frases con {ὅ} dependen de él.') },
+    { n: '2', text: T('{ἵνα} + subjuntivo da la finalidad del anuncio y de la escritura.') },
+    { n: '3', text: T('{εἰμί} + participio perfecto forma un perfecto en dos palabras.') },
   ],
   notes: [
-    {
-      label: T('Atracción del relativo:'),
-      text: T(
-        '{ἥτις} es femenino por atracción a {ζωήν} («la vida, que…»), aunque el antecedente lógico sea neutro. Juan prefiere la concordancia de sentido a la mecánica — cap. 26, nota de la atracción.',
-      ),
-    },
-    {
-      label: T('ἀπ᾽ ἀρχῆς:'),
-      text: T(
-        '{ἀπ᾽ ἀρχῆς} «desde el principio» hace eco a {ἐν ἀρχῇ} de Jn 1.1 con una preposición distinta: Juan enlaza la carta con el evangelio en la primera frase. {ἀπό} + genitivo marca origen en el tiempo.',
-      ),
-    },
+    { label: T('¿Por qué el neutro?'), text: T('El texto no explica por qué {ὅ} es neutro. Muchos entienden que abarca todo lo que se anuncia: la persona, las palabras y los hechos. Es interpretación; la gramática muestra solo la forma neutra.') },
   ],
   examples: [
-    { text: '{ὃ ἦν ἀπ᾽ ἀρχῆς}', gloss: T('lo que era desde el principio') },
-    { text: '{ὃ ἀκηκόαμεν}', gloss: T('lo que hemos oído (perfecto)') },
-    { text: '{περὶ τοῦ λόγου}', gloss: T('acerca de la Palabra (doble genitivo)') },
-    { text: '{ἡ ζωὴ ἐφανερώθη}', gloss: T('la vida se patentizó (aoristo pasivo)') },
-    {
-      text: '{μαρτυροῦμεν καὶ ἀπαγγέλλομεν}',
-      gloss: T('damos testimonio y anunciamos (presentes)'),
-    },
-    { text: '{ἥτις ἦν πρὸς τὸν πατέρα}', gloss: T('que estaba con el Padre') },
-    { text: '{κοινωνίαν ἔχητε}', gloss: T('tengáis comunión (subjuntivo)') },
-    { text: '{μεθ᾽ ἡμῶν}', gloss: T('con nosotros (elisión: μετὰ → μεθ᾽)') },
-    { text: '{ᾖ πεπληρωμένη}', gloss: T('esté completo (perífrasis)') },
-    { text: '{τοῖς ὀφθαλμοῖς ἡμῶν}', gloss: T('con nuestros ojos (dativo instrumental)') },
+    { text: 'Ὃ ἦν ἀπ’ ἀρχῆς, ὃ ἀκηκόαμεν, ὃ ἑωράκαμεν τοῖς ὀφθαλμοῖς ἡμῶν', translit: 'ho ēn ap’ archēs, ho akēkoamen, ho heōrakamen tois ophthalmois hēmōn', gloss: T('Lo que era desde el principio, lo que hemos oído, lo que hemos visto con nuestros ojos') },
+    { text: 'καὶ ἡ ζωὴ ἐφανερώθη', translit: 'kai hē zōē ephanerōthē', gloss: T('Y la vida fue manifestada.') },
+    { text: 'ἵνα καὶ ὑμεῖς κοινωνίαν ἔχητε μεθ’ ἡμῶν', translit: 'hina kai hymeis koinōnian echēte meth’ hēmōn', gloss: T('para que también vosotros tengáis comunión con nosotros') },
+    { text: 'ἵνα ἡ χαρὰ ἡμῶν ᾖ πεπληρωμένη', translit: 'hina hē chara hēmōn ē peplērōmenē', gloss: T('para que nuestra alegría esté completa') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Tiempos del testimonio (1Jn 1.1)'),
-      head: [T('Forma'), T('Tiempo'), T('Matiz')],
-      rows: [
-        ['{ἦν}', 'imperfeito', 'era (existência contínua)'],
-        ['{ἀκηκόαμεν}', 'perfeito', 'temos ouvido (experiência)'],
-        ['{ἑωράκαμεν}', 'perfeito', 'temos visto (experiência)'],
-        ['{ἐθεασάμεθα}', 'aoristo', 'contemplamos (ato)'],
-        ['{ἐψηλάφησαν}', 'aoristo', 'apalparam (ato)'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Relativos del prólogo'),
-      head: [T('Forma'), T('Análisis'), T('Función')],
-      rows: [
-        ['{ὃ ἦν}', 'neutro sg.', 'o que era'],
-        ['{ὃ ἀκηκόαμεν}', 'neutro sg.', 'o que ouvimos'],
-        ['{ἥτις ἦν}', 'fem. (atração à ζωή)', 'a qual estava'],
-        ['{ἵνα … ἔχητε}', 'subjuntivo', 'para que tenhais'],
-      ],
-    },
+    { caption: T('Los verbos del texto'), head: [T('Forma'), T('Verbo'), T('Análisis'), T('Sentido')], rows: [['ἀκηκόαμεν', 'ἀκούω', T('perfecto, «nosotros»'), T('hemos oído')], ['ἑωράκαμεν', 'ὁράω', T('perfecto, «nosotros»'), T('hemos visto')], ['ἐθεασάμεθα', 'θεάομαι', T('aoristo medio, «nosotros»'), T('contemplamos')], ['ἐψηλάφησαν', 'ψηλαφάω', T('aoristo activo, «ellos, ellas»'), T('palparon')], ['ἐφανερώθη', 'φανερόω', T('aoristo pasivo, «él, ella»'), T('fue manifestada')], ['ἀπαγγέλλομεν', 'ἀπαγγέλλω', T('presente activo, «nosotros»'), T('anunciamos')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cuál es el sujeto de {ἐψηλάφησαν}?'), options: [T('τοῖς ὀφθαλμοῖς ἡμῶν'), T('τοῦ λόγου τῆς ζωῆς'), T('αἱ χεῖρες ἡμῶν')], answer: 2, explanation: T('{αἱ χεῖρες} es nominativo plural, y el verbo está en «ellos, ellas». Los otros son dativo y genitivo.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa el versículo 3 con {ἔχω} en subjuntivo presente, «vosotros»: «ἵνα καὶ ὑμεῖς κοινωνίαν ___».'), answer: 'ἔχητε', hint: T('El indicativo es {ἔχετε}; alarga la vocal.'), explanation: T('Después de {ἵνα} viene el subjuntivo, con {η}.') },
+    { kind: 'choose', prompt: T('{ἐφανερώθη} es:'), options: [T('perfecto activo'), T('futuro pasivo'), T('aoristo pasivo')], answer: 2, explanation: T('Aumento {ἐ-} y {-θη} al final: «fue manifestada». El perfecto activo es {πεφανέρωκα}.') },
+    { kind: 'match', prompt: T('Une la forma con su tiempo y modo.'), pairs: [{ a: 'ἀκηκόαμεν', b: T('perfecto') }, { a: 'ἐψηλάφησαν', b: T('aoristo') }, { a: 'μαρτυροῦμεν', b: T('presente') }, { a: 'ἦν', b: T('imperfecto') }], answer: [0, 1, 2, 3], explanation: T('La reduplicación muestra el perfecto, el aumento con {σ} el aoristo, y la contracción {ου} el presente.') },
   ],
 };

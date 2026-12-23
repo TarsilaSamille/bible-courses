@@ -2,74 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  section: T('Sintaxis'),
-  title: T('El orden SVO, que no es el nuestro'),
-  subtitle: T('El mandarín pone el verbo en medio, y el contexto sostiene la frase'),
-  body: C(`## El verbo va en medio
+  title: T('El orden de las palabras'),
+  subtitle: T('神爱世人。'),
+  section: T('La frase'),
+  bibleRef: ['JHN.3.16', 'JHN.14.4', 'JHN.3.2'],
+  body: C(`Como las palabras no cambian de forma, la posición muestra quién hace qué.
 
-El portugués dice "yo como una manzana": **sujeto, verbo, objeto**. El mandarín dice {wǒ chī píngguǒ}, lo mismo con {chī} en medio. Parece idéntico, y la diferencia aparece en lo que viene después. El portugués puede adelantar el objeto, "ayer me lo comí"; en mandarín el objeto se queda tras el verbo, y también el adverbio: {wǒ zuótiān chī le tā}.
+## Sujeto, verbo, objeto
 
-El orden es siempre sujeto, verbo, objeto, y nunca se invierte. Por eso no se puede adelantar una frase como el portugués permite.
+El orden básico es el mismo del español: {神爱世人} (Shén ài shìrén) «Dios ama a la gente del mundo». {他爱我} (tā ài wǒ) es «él me ama» y {我爱他} (wǒ ài tā) es «yo lo amo». El pronombre objeto va normalmente después del verbo, y no antes, como nuestro «me».
 
-## El objeto indirecto va primero
+## Tiempo y lugar antes del verbo
 
-Con dos complementos, el indirecto va primero: {wǒ gěi tā yī běn shū} es "le doy un libro". {gěi} marca "dar" y {tā} es el objeto indirecto. El portugués sería "le doy un libro a él"; el orden de los complementos es el contrario, y quien traduzca por la sintaxis portuguesa lo invierte todo.
+Cuándo y dónde ocurre la acción van antes del verbo: {我今天在家看书} (wǒ jīntiān zài jiā kàn shū) «hoy leo en casa». La palabra de tiempo puede ir antes o después del sujeto: {今天我…} (jīntiān wǒ …) o {我今天…} (wǒ jīntiān …). En español esas palabras van a menudo al final; en chino, no.
 
-## Sin sujeto, la frase es un enigma
+En Juan 3:2, Nicodemo {夜里来见耶稣} (yèlǐ lái jiàn Yēsū): «de noche», «viene a ver», «a Jesús».
 
-Con el verbo en medio y el sujeto omitido, un grupo aislado como {chī le} no significa nada: ¿quién comió? El contexto es obligatorio. Por eso la lectura bíblica en chino se hace por capítulos y no por versículos, y por eso los Salmos, tan llenos de sintagmas nominales, son más difíciles que la prosa de los Evangelios.`),
+## El tema delante
+
+Al chino le gusta poner primero el tema, aquello de lo que se habla, y luego el comentario. En Juan 14:4, {那条路，你们也知道} (nà tiáo lù, nǐmen yě zhīdào) es, al pie de la letra, «aquel camino, vosotros también lo conocéis». El objeto pasó al frente, y la coma muestra la pausa.`),
   vocab: [
-    V('chī', '吃', 'comer (chī)'),
-    V('gěi', '给', 'dar (gěi)'),
-    V('本', '本', 'libro; clasificador (běn)'),
-    V('昨天', '昨天', 'ayer (zuótiān)'),
+    V('世人', '世人', 'gente del mundo (shìrén)'),
+    V('今天', '今天', 'hoy (jīntiān)'),
+    V('今日', '今日', 'hoy (literario) (jīnrì)'),
+    V('夜里', '夜里', 'de noche (yèlǐ)'),
+    V('家', '家', 'casa, familia (jiā)'),
+    V('看', '看', 'mirar, leer (kàn)'),
+    V('见', '见', 'ver, encontrarse con (jiàn)'),
+    V('知道', '知道', 'saber, conocer (zhīdào)'),
+    V('路', '路', 'camino (lù)'),
+    V('和', '和', 'y, con (entre nombres) (hé)'),
   ],
   rules: [
-    { n: '1', text: T('El orden es siempre sujeto — verbo — objeto, nunca se invierte.') },
-    { n: '2', text: T('Con dos complementos, el indirecto va primero: {wǒ gěi tā yī běn shū}.') },
-    { n: '3', text: T('Sin sujeto explícito, el contexto debe decir quién actúa.') },
+    { n: '1', text: T('Sujeto + tiempo + lugar + verbo + objeto.') },
+    { n: '2', text: T('El pronombre objeto va después del verbo.') },
+    { n: '3', text: T('El tema puede ir delante, seguido de coma.') },
   ],
   notes: [
-    {
-      label: T('Lea por capítulos, no por versículos'),
-      text: T(
-        'En una lengua donde el sujeto se omite y el verbo no cierra la frase, el versículo aislado pierde lo que lo hace legible. El capítulo es la unidad de sentido.',
-      ),
-    },
+    { label: T('La palabra {和} (hé)'), text: T('{和} (hé) une nombres: {耶稣和门徒} (Yēsū hé méntú) «Jesús y los discípulos». Entre dos frases no se pone {和} (hé); basta la coma.') },
   ],
   examples: [
-    { text: '我吃苹果', gloss: T('wǒ chī píngguǒ — yo como una manzana') },
-    { text: '我昨天吃了它', gloss: T('wǒ zuótiān chī le tā — yo lo comí ayer') },
-    { text: '我给他一本书', gloss: T('wǒ gěi tā yī běn shū — le doy un libro') },
+    { text: '神爱世人', translit: 'Shén ài shìrén', gloss: T('Dios ama a la gente del mundo.') },
+    { text: '我往哪里去，你们知道；那条路，你们也知道', translit: 'Wǒ wǎng nǎlǐ qù, nǐmen zhīdào; nà tiáo lù, nǐmen yě zhīdào', gloss: T('Adónde voy, vosotros lo sabéis; aquel camino, también lo conocéis.') },
+    { text: '我认识我的羊，我的羊也认识我', translit: 'Wǒ rènshi wǒ de yáng, wǒ de yáng yě rènshi wǒ', gloss: T('Yo conozco a mis ovejas, y mis ovejas me conocen.') },
+    { text: '他今天在家。', translit: 'Tā jīntiān zài jiā.', gloss: T('Hoy él está en casa.') },
   ],
   tables: [
-    {
-      caption: T('Los mismos dos complementos en órdenes opuestas'),
-      head: [T('Lengua'), T('Orden de los complementos'), T('Ejemplo')],
-      rows: [
-        [T('portugués'), T('objeto antes del indirecto'), T('doy un libro a él')],
-        [T('chino'), T('indirecto antes del objeto'), T('{wǒ gěi tā yī běn shū}')],
-      ],
-    },
+    { caption: T('La frase en orden'), head: [T('Sujeto'), T('Tiempo'), T('Lugar'), T('Verbo y objeto')], rows: [['我 (wǒ)', '今天 (jīntiān)', '在家 (zài jiā)', '看书 (kàn shū)'], [T('yo'), T('hoy'), T('en casa'), T('leo un libro')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {我给他一本书}, ¿cuál es el verbo?'),
-    options: [T('{我}'), T('{给}'), T('{他}'), T('{本}')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('«Él me ama» es:'), options: [T('我爱他 (wǒ ài tā)'), T('他我爱 (tā wǒ ài)'), T('他爱我 (tā ài wǒ)')], answer: 2, explanation: T('Quien ama va antes del verbo; quien es amado, después.') },
   exercises: [
-    { kind: 'fill', prompt: T('Completa "yo como" con el verbo: 我____ (comer)'), answer: '吃' },
-    {
-      kind: 'match',
-      prompt: T('Une la palabra con su función en la frase'),
-      pairs: [
-        { a: T('{我}'), b: T('sujeto') },
-        { a: T('{吃}'), b: T('verbo') },
-        { a: T('{昨天}'), b: T('adverbio de tiempo') },
-        { a: T('{本}'), b: T('clasificador') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Completa Juan 3:16 con «gente del mundo»: «神爱___»'), answer: '世人', hint: T('Dos caracteres; el último es «persona».'), explanation: T('El objeto va después del verbo {爱} (ài).') },
+    { kind: 'choose', prompt: T('¿Dónde se pone {今天} (jīntiān) en {我看书} (wǒ kàn shū)?'), options: [T('después de 书 (shū)'), T('entre 看 (kàn) y 书 (shū)'), T('antes de 看 (kàn)')], answer: 2, explanation: T('La palabra de tiempo va antes del verbo: {我今天看书} (wǒ jīntiān kàn shū).') },
+    { kind: 'match', prompt: T('Une la frase con su sentido.'), pairs: [{ a: '我爱他 (wǒ ài tā)', b: T('yo lo amo') }, { a: '他爱我 (tā ài wǒ)', b: T('él me ama') }, { a: '神爱我们 (Shén ài wǒmen)', b: T('Dios nos ama') }, { a: '我们爱神 (wǒmen ài Shén)', b: T('nosotros amamos a Dios') }], answer: [0, 1, 2, 3], explanation: T('Solo la posición muestra quién ama y quién es amado.') },
   ],
 };

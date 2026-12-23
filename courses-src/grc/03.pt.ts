@@ -2,168 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  title: T('2ª declinação'),
-  subtitle: T('λόγος e ἔργον: masculinos em -ος, neutros em -ον'),
-  section: T('O substantivo'),
-  body: C(`## A declinação dos nomes em -ος
+  title: T('Nomes em -η e -α: a primeira declinação'),
+  subtitle: T('φωνή, ἡμέρα, δόξα'),
+  section: T('O nome e o artigo'),
+  bibleRef: ['JHN.14.6', '1JN.4.8', 'JHN.8.32'],
+  body: C(`Declinação é um grupo de nomes que muda de caso com as mesmas terminações. A primeira reúne sobretudo femininos.
 
-A segunda declinação abriga a maioria dos substantivos masculinos do Novo Testamento: {λόγος} «palavra», {ἄνθρωπος} «ser humano», {θεός} «Deus», {κόσμος} «mundo», {οὐρανός} «céu», {ἀπόστολος} «apóstolo». O nominativo singular termina em {-ς} e o tema termina em omicron — daí as terminações começarem todas por {ο}: genitivo {-ου}, dativo {-ῳ}, acusativo {-ον}.
+## Três modelos
 
-No plural, o nominativo masculino termina em {-οι} ({λόγοι}), forma que você reconhecerá de longe depois de alguma leitura. O genitivo plural {-ων} e o dativo plural {-οις} são os mesmos da 1ª declinação com a vogal temática {ο}. Compare {τῶν λόγων} com {τῶν ἀληθειῶν} do capítulo anterior: a estrutura é idêntica, só muda a vogal.
+O que muda é a vogal no singular. {φωνή} (phōnē) «voz» mantém o {η} até o fim: {φωνῆς}, {φωνῇ}, {φωνήν}. {ἡμέρα} (hēmera) «dia» mantém o {α}, porque vem depois de {ε}, {ι} ou {ρ}: {ἡμέρας}, {ἡμέρᾳ}, {ἡμέραν}. {δόξα} (doxa) «glória» mistura: {δόξα}, {δόξης}, {δόξῃ}, {δόξαν}.
 
-## Os neutros em -ον
+## O plural é um só
 
-Todos os neutros mais comuns pertencem à 2ª declinação: {ἔργον} «obra», {τέκνον} «filho», {δῶρον} «dom», {ἱερόν} «templo», {πρόβατον} «ovelha». A regra de ouro dos neutros vale aqui em cheio: nominativo igual ao acusativo nos dois números, e plural em {-α} — {τὰ ἔργα} «as obras».
+Os três modelos têm {-αι}, {-ῶν}, {-αις}, {-ας}. O genitivo plural leva circunflexo no fim: {ἡμερῶν} (hēmerōn) «dos dias».
 
-Na prática, essa regra resolve ambiguidades: ao encontrar {τὸ τέκνον}, você sabe que pode ser sujeito ou objeto — e o verbo da frase dirá qual é. Já {τὰ τέκνα} só pode ser nominativo ou acusativo plural, nunca genitivo ou dativo. O {-α} final é a assinatura dos neutros.
+## Uma forma, dois casos
 
-## A ordem das palavras
+{ἡμέρας} pode ser «do dia» ou «dias» como objeto. O artigo decide: {τῆς ἡμέρας} (tēs hēmeras) «do dia», {τὰς ἡμέρας} (tas hēmeras) «os dias».
 
-O grego não depende da ordem para marcar sujeito e objeto — os casos fazem esse trabalho. Por isso a ordem é mais livre que em português e carrega ênfase: o elemento enfático costuma vir primeiro. Em {τὸν λόγον βλέπω}, o objeto vem antes do verbo porque é nele que está o foco («é A PALAVRA que vejo»).
+## Masculinos em {-ης}
 
-Há, porém, uma tendência estável: artigo antes do substantivo, preposição antes do seu complemento, e o verbo com frequência no fim em narrativa solene (imitando o hebraico da Septuaginta). Não decore regras rígidas de ordem; leia os casos e deixe a ênfase aparecer.
-
-## O ni eufônico
-
-Certas palavras ganham um {ν} final móvel (ni eufônico) diante de vogal ou no fim da frase: {λέγουσιν} em vez de {λέγουσι}, {ἐστίν} em vez de {ἐστί}. O dativo plural {-σι(ν)} e verbos na 3ª pessoa do plural usam esse {ν} com frequência. Não muda o sentido nem o caso — é apenas eufonia, e os manuscritos variam. Ao analisar a forma, ignore o {ν} final móvel.`),
+Alguns nomes de pessoa são masculinos: {ὁ προφήτης} (ho prophētēs) «o profeta», {ὁ μαθητής} (ho mathētēs) «o discípulo». O genitivo singular deles é em {-ου}: {τοῦ προφήτου}.`),
   vocab: [
-    V('λόγος', 'λόγος', 'palavra'),
-    V('λόγου', 'λόγος', 'da palavra (gen.)'),
-    V('λόγον', 'λόγος', 'a palavra (ac.)'),
-    V('ἄνθρωπος', 'ἄνθρωπος', 'ser humano'),
-    V('θεός', 'θεός', 'Deus'),
-    V('κόσμος', 'κόσμος', 'mundo'),
-    V('οὐρανός', 'οὐρανός', 'céu'),
-    V('νόμος', 'νόμος', 'lei'),
-    V('ἀπόστολος', 'ἀπόστολος', 'apóstolo'),
-    V('δοῦλος', 'δοῦλος', 'servo, escravo'),
-    V('ἔργον', 'ἔργον', 'obra'),
-    V('ἔργα', 'ἔργον', 'obras (pl.)'),
-    V('τέκνον', 'τέκνον', 'filho, criança'),
-    V('δῶρον', 'δῶρον', 'dom, presente'),
-    V('ἱερόν', 'ἱερόν', 'templo'),
-    V('οἶκος', 'οἶκος', 'casa'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Qual é o acusativo singular de «ὁ ἄνθρωπος»? (digite em grego)'),
-    answer: 'ἄνθρωπον',
-    hint: T('2ª declinação masculina: acrescente {-ον} ao tema.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('«τὰ ἔργα» está em que caso e número?'),
-      options: [
-        T('Nominativo ou acusativo plural'),
-        T('Genitivo singular'),
-        T('Dativo plural'),
-        T('Vocativo singular'),
-      ],
-      answer: 0,
-      hint: T('Neutro plural em -α: só pode ser nominativo ou acusativo (regra §2).'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete o genitivo plural: τῶν ___ («das palavras», de λόγος).'),
-      answer: 'λόγων',
-      hint: T('Genitivo plural da 2ª: tema + -ων.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada forma ao seu caso (singular).'),
-      pairs: [
-        { a: 'λόγου', b: 'genitivo' },
-        { a: 'λόγῳ', b: 'dativo' },
-        { a: 'ἔργῳ', b: 'dativo neutro' },
-        { a: 'λόγους', b: 'acusativo plural' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('φωνή', 'φωνή', 'voz, som'),
+    V('ἡμέρα', 'ἡμέρα', 'dia'),
+    V('δόξα', 'δόξα', 'glória'),
+    V('ἀλήθεια', 'ἀλήθεια', 'verdade'),
+    V('ἀγάπη', 'ἀγάπη', 'amor'),
+    V('γῆ', 'γῆ', 'terra'),
+    V('καρδία', 'καρδία', 'coração'),
+    V('ὥρα', 'ὥρα', 'hora'),
+    V('βασιλεία', 'βασιλεία', 'reino, reinado'),
+    V('προφήτης', 'προφήτης', 'profeta'),
+    V('μαθητής', 'μαθητής', 'discípulo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Masculinos da 2ª: nominativo em {-ς}, genitivo em {-ου}. O tema termina em omicron em todas as formas.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Regra de ouro dos neutros: nominativo = acusativo em ambos os números; plural sempre em {-α}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Os casos — não a ordem — marcam sujeito e objeto. A ordem diferente do esperado indica ênfase, não função nova.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'O ν final em {λέγουσιν}, {ἐστίν}, {-σι(ν)} é móvel e eufônico: ignore-o na análise morfológica.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Genitivo plural {-ων} e dativo plural {-οις}: as mesmas posições do artigo (τῶν, τοῖς) com o tema do substantivo.',
-      ),
-    },
+    { n: '1', text: T('Depois de {ε}, {ι} ou {ρ}, o singular mantém o {α}: {ἡμέρα}, {ἡμέρας}.') },
+    { n: '2', text: T('Tipo {δόξα}: {η} no genitivo e no dativo, {α} no nominativo e no acusativo.') },
+    { n: '3', text: T('Plural comum a todos: {-αι}, {-ῶν}, {-αις}, {-ας}.') },
   ],
   notes: [
-    {
-      label: T('Falso cognato:'),
-      text: T(
-        '{ὁ νόμος} significa «lei», não «nomo»; {ἡ δόξα} é «glória», não «doxa» no sentido moderno. Desconfie de terminações familiares com sentido estranho.',
-      ),
-    },
-    {
-      label: T('No texto:'),
-      text: T(
-        '{ἄνθρωπος} quase nunca significa «homem» (macho) no Novo Testamento — significa «ser humano». {ὁ υἱὸς τοῦ ἀνθρώπου} é «o Filho do Homem», título de Jesus, não descrição de gênero.',
-      ),
-    },
+    { label: T('Artigo com ideias'), text: T('O grego costuma dizer {ἡ ἀλήθεια} e {ἡ ἀγάπη}, com artigo, como o português «a verdade» e «o amor».') },
   ],
   examples: [
-    { text: '{ἐν ἀρχῇ ἦν ὁ λόγος}', gloss: T('no princípio era a Palavra (Jo 1.1)') },
-    { text: '{ὁ θεὸς ἀγαπᾷ τὸν κόσμον}', gloss: T('Deus ama o mundo (acusativo como objeto)') },
-    { text: '{μακάριοι οἱ πτωχοί}', gloss: T('bem-aventurados os pobres (Mt 5.3)') },
-    { text: '{τὰ τέκνα τοῦ θεοῦ}', gloss: T('os filhos de Deus (neutro plural + genitivo)') },
-    { text: '{ἐκ τῶν ἔργων}', gloss: T('pelas obras (genitivo plural neutro)') },
-    { text: '{τοῖς ἀνθρώποις}', gloss: T('aos homens (dativo plural)') },
-    { text: '{οἱ οὐρανοὶ καὶ ἡ γῆ}', gloss: T('os céus e a terra (sujeito composto)') },
-    { text: '{τὸν ἄρτον ἡμῶν}', gloss: T('o nosso pão (acusativo + possessivo; Mt 6.11)') },
-    { text: '{διὰ τοῦ νόμου}', gloss: T('por meio da lei (preposição + genitivo)') },
-    { text: '{λέγουσιν αὐτῷ}', gloss: T('dizem-lhe (verbo + dativo; repare o ν móvel)') },
+    { text: 'ἐγώ εἰμι ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή', translit: 'egō eimi hē hodos kai hē alētheia kai hē zōē', gloss: T('Eu sou o caminho, a verdade e a vida.') },
+    { text: 'ὁ θεὸς ἀγάπη ἐστίν', translit: 'ho theos agapē estin', gloss: T('Deus é amor.') },
+    { text: 'καὶ γνώσεσθε τὴν ἀλήθειαν', translit: 'kai gnōsesthe tēn alētheian', gloss: T('E conhecereis a verdade.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Masculino: ὁ λόγος'),
-      head: [T('Caso'), T('Singular'), T('Plural')],
-      rows: [
-        [T('Nominativo'), '{ὁ λόγος}', '{οἱ λόγοι}'],
-        [T('Genitivo'), 'τοῦ λόγου', 'τῶν λόγων'],
-        [T('Dativo'), 'τῷ λόγῳ', 'τοῖς λόγοις'],
-        [T('Acusativo'), '{τὸν λόγον}', 'τοὺς λόγους'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — Neutro: τὸ ἔργον'),
-      head: [T('Caso'), T('Singular'), T('Plural')],
-      rows: [
-        [T('Nominativo'), '{τὸ ἔργον}', '{τὰ ἔργα}'],
-        [T('Genitivo'), 'τοῦ ἔργου', 'τῶν ἔργων'],
-        [T('Dativo'), 'τῷ ἔργῳ', 'τοῖς ἔργοις'],
-        [T('Acusativo'), '{τὸ ἔργον}', '{τὰ ἔργα}'],
-      ],
-    },
+    { caption: T('A primeira declinação'), head: [T('Caso'), 'φωνή', 'ἡμέρα', 'δόξα', 'προφήτης'], rows: [[T('nominativo singular'), 'φωνή', 'ἡμέρα', 'δόξα', 'προφήτης'], [T('genitivo singular'), 'φωνῆς', 'ἡμέρας', 'δόξης', 'προφήτου'], [T('dativo singular'), 'φωνῇ', 'ἡμέρᾳ', 'δόξῃ', 'προφήτῃ'], [T('acusativo singular'), 'φωνήν', 'ἡμέραν', 'δόξαν', 'προφήτην'], [T('nominativo plural'), 'φωναί', 'ἡμέραι', 'δόξαι', 'προφῆται'], [T('genitivo plural'), 'φωνῶν', 'ἡμερῶν', 'δοξῶν', 'προφητῶν'], [T('dativo plural'), 'φωναῖς', 'ἡμέραις', 'δόξαις', 'προφήταις'], [T('acusativo plural'), 'φωνάς', 'ἡμέρας', 'δόξας', 'προφήτας']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual é o genitivo singular de {δόξα}?'), options: [T('δόξης'), T('δόξας'), T('δόξῃ')], answer: 0, explanation: T('Depois de {ξ}, o genitivo e o dativo têm {η}. {δόξας} é acusativo plural e {δόξῃ} é dativo.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Ponha {φωνή} no acusativo: «τὴν ___».'), answer: 'φωνήν', hint: T('O acusativo singular acrescenta uma letra.'), explanation: T('O acusativo singular da primeira declinação termina em {ν}.') },
+    { kind: 'choose', prompt: T('O que quer dizer {τῆς ἡμέρας}?'), options: [T('do dia'), T('os dias'), T('ao dia')], answer: 0, explanation: T('{τῆς} é genitivo singular. «Os dias» como objeto seria {τὰς ἡμέρας}.') },
+    { kind: 'match', prompt: T('Ligue a forma ao caso.'), pairs: [{ a: 'φωνή', b: T('nominativo singular') }, { a: 'φωνῆς', b: T('genitivo singular') }, { a: 'φωνῇ', b: T('dativo singular') }, { a: 'φωνάς', b: T('acusativo plural') }], answer: [0, 1, 2, 3], explanation: T('O iota embaixo do {η} marca o dativo; {-ας} com este nome é acusativo plural.') },
   ],
 };

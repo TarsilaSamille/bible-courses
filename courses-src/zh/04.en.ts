@@ -2,86 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  section: T('Phonetics'),
-  title: T('No spaces: where the word ends'),
-  subtitle: T('Three characters almost always form one word, and context decides'),
-  body: C(`## The problem
+  title: T('No spaces between words'),
+  subtitle: T('起初，神创造天地。'),
+  section: T('Writing and sounds'),
+  bibleRef: ['GEN.1.1', 'JHN.14.6'],
+  body: C(`Chinese does not separate words with spaces: {神创造天地} (Shén chuàngzào tiāndì) "God creates heaven and earth". The reader has to find where each word ends.
 
-Mandarin is written without spaces between words. A beginner sees {我爱你} and cannot tell whether that is one word, two or three. The good news: in practice **almost every word is two or three characters**, and they group in twos.
+## One or two syllables
 
-{Mā ma} is one word, "mother". {Chī fàn} is one word too, "to eat". Difficulty shows up in four-character words such as {Shàngchuán}, and there vocabulary saves you: recognise the parts and you recognise the word.
+Very common words often have one character: {神} (Shén) "God", {爱} (ài) "to love", {道} (dào) "way, Word". Many others have two: {生命} (shēngmìng) "life", {创造} (chuàngzào) "to create", {门徒} (méntú) "disciple".
 
-## Three rules that handle the common case
+## Joining meanings
 
-First: {wǒ}, "I", {nǐ}, "you", and {tā}, "he", are single-character words, and nearly everything else pairs up. Second: a four-character word splits into two pairs, as {xīn ài}, "true love", or {měi lì}, "beauty". Third: there is no space before {的}. {wǒ} + {的} + {shū} is "my book", and {的} is a linking particle, a Portuguese "de" glued on.
+In two-character words the meaning of the parts helps. {天使} (tiānshǐ) "angel" is {天} (tiān) "heaven" plus {使} (shǐ) "envoy". {道路} (dàolù) "way" joins two characters of close meaning.
 
-## Numbers, names and titles when reading the Bible
+## Proper names
 
-Verse numbers are a relief: {约翰} {3} {16} reads "Yīnyà sān shíliù", and someone looking it up goes straight there. Compound proper nouns, such as the one for Israel, and titles can take longer: many begin with {主}, the divine name. Learn those names as whole units rather than character by character.`),
+In foreign names the characters count only for their sound: {耶稣} (Yēsū) "Jesus", {约翰} (Yuēhàn) "John". Do not look for a meaning in each part. Pinyin uses a capital letter; the character does not change.
+
+## Punctuation helps
+
+The comma {，} separates parts of a sentence. The list comma {、} separates things in the same list: {道路、真理、生命} (dàolù, zhēnlǐ, shēngmìng). The full stop is a small circle: {。}.`),
   vocab: [
-    V('wǒ', '我', 'I (wǒ)'),
-    V('ài', '爱', 'to love (ài)'),
-    V('nǐ', '你', 'you (nǐ)'),
-    V('tā', '他', 'he (tā)'),
-    V('的', '的', 'linking particle (of)'),
-    V('shū', '书', 'book (shū)'),
-    V('fàn', '吃饭', 'to eat (chī fàn)'),
-    V('约翰', '约翰', 'John (Yuēhàn)'),
-    V('主', '主', 'Lord; master (zhǔ)'),
+    V('神', '神', 'God (Shén)'),
+    V('爱', '爱', 'to love, love (ài)'),
+    V('道', '道', 'way, Word (dào)'),
+    V('起初', '起初', 'in the beginning (qǐchū)'),
+    V('创造', '创造', 'to create (chuàngzào)'),
+    V('天地', '天地', 'heaven and earth (tiāndì)'),
+    V('天使', '天使', 'angel (tiānshǐ)'),
+    V('门徒', '门徒', 'disciple (méntú)'),
+    V('生命', '生命', 'life (shēngmìng)'),
+    V('真理', '真理', 'truth (zhēnlǐ)'),
+    V('耶稣', '耶稣', 'Jesus (Yēsū)'),
   ],
   rules: [
-    { n: '1', text: T('Words almost always have two or three characters.') },
-    { n: '2', text: T('{我} {你} {he} are single-character words; the rest pair up.') },
-    { n: '3', text: T('The particle {的} joins with no space: {wǒ de shū} = "my book".') },
-    { n: '4', text: T('Four-character words normally split into two pairs.') },
+    { n: '1', text: T('There is no space between words; most have one or two characters.') },
+    { n: '2', text: T('In foreign names the characters show the sound.') },
+    { n: '3', text: T('{、} separates items in a list; {，} separates parts of the sentence.') },
   ],
   notes: [
-    {
-      label: T('Pinyin helps you split'),
-      text: T(
-        'Pinyin editions put a space at every syllable — {shàng} {chuán} — which shows where the syllable ends and, with practice, where the word does.',
-      ),
-    },
+    { label: T('How to find the break'), text: T('Mark first what you already know, such as {神} (Shén) and {耶稣} (Yēsū). What is left between two known words is often a two-character word.') },
   ],
   examples: [
-    { text: '妈妈', gloss: T('mā ma — mother (two of the same character)') },
-    { text: '我的书', gloss: T('wǒ de shū — my book') },
-    { text: '吃饭', gloss: T('chī fàn — to eat') },
-    { text: '爱心', gloss: T('xīn ài — genuine love') },
+    { text: '起初，神创造天地。', translit: 'Qǐchū, Shén chuàngzào tiāndì.', gloss: T('In the beginning God created heaven and earth.') },
+    { text: '太初有道，道与神同在，道就是神。', translit: 'Tàichū yǒu Dào, Dào yǔ Shén tóng zài, Dào jiù shì Shén.', gloss: T('In the beginning was the Word; the Word was with God; the Word was God.') },
+    { text: '有一个人，是从神那里差来的，名叫约翰。', translit: 'Yǒu yī gè rén, shì cóng Shén nàlǐ chāi lái de, míng jiào Yuēhàn.', gloss: T('There was a man sent from God, named John.') },
   ],
   tables: [
-    {
-      caption: T('Where the word ends'),
-      head: [T('Written'), T('Split'), T('Meaning')],
-      rows: [
-        [T('{我爱你}'), T('{wǒ} {ài} {nǐ}'), T('I love you — three words')],
-        [T('{吃饭}'), T('{chī} {fàn}'), T('to eat — one word')],
-        [T('{我的书}'), T('{wǒ} {的} {shū}'), T('my book — three words')],
-      ],
-    },
+    { caption: T('Genesis 1:1, word by word'), head: [T('Word'), 'Pinyin', T('Meaning')], rows: [['起初', 'qǐchū', T('in the beginning')], ['神', 'Shén', T('God')], ['创造', 'chuàngzào', T('to create')], ['天地', 'tiāndì', T('heaven and earth')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {我的书}, what is {的}?'),
-    options: [T('A verb'), T('A linking particle'), T('A pronoun'), T('A numeral')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('What is the right way to divide {耶稣爱门徒} (Yēsū ài méntú) "Jesus loves the disciples"?'), options: [T('耶 / 稣爱 / 门徒'), T('耶稣 / 爱 / 门徒'), T('耶稣 / 爱门 / 徒')], answer: 1, explanation: T('{耶稣} (Yēsū) and {门徒} (méntú) have two characters each; {爱} (ài) is a word by itself.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "to eat": 吃____ (to eat) and ____爱 (to love)'),
-      answer: '饭',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each word to its meaning'),
-      pairs: [
-        { a: T('{我}'), b: T('I') },
-        { a: T('{书}'), b: T('book') },
-        { a: T('{吃饭}'), b: T('to eat') },
-        { a: T('{主}'), b: T('Lord; master') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    { kind: 'fill', prompt: T('Complete Genesis 1:1 with "to create": "起初，神___天地。"'), answer: ['创造', '創造'], hint: T('It is a two-character word.'), explanation: T('{创造} (chuàngzào) stands between the one who acts, {神} (Shén), and what is made, {天地} (tiāndì).') },
+    { kind: 'choose', prompt: T('What does the mark {、} separate in {道路、真理、生命} (dàolù, zhēnlǐ, shēngmìng)?'), options: [T('two complete sentences'), T('items in a list'), T('the syllables of a word')], answer: 1, explanation: T('They are three nouns in a row in the same list.') },
+    { kind: 'match', prompt: T('Match the word with its meaning.'), pairs: [{ a: '天使 (tiānshǐ)', b: T('angel') }, { a: '门徒 (méntú)', b: T('disciple') }, { a: '真理 (zhēnlǐ)', b: T('truth') }, { a: '生命 (shēngmìng)', b: T('life') }], answer: [0, 1, 2, 3], explanation: T('All four have two characters and work as a single word.') },
   ],
 };

@@ -2,193 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
-  section: T('Sintaxe'),
-  title: T('O possessivo e a partícula {的}'),
-  subtitle: T('Uma partícula onde o português põe artigo, adjetivo e preposição ao mesmo tempo'),
-  body: C(`
-## Uma partícula no lugar do artigo e do adjetivo
+  title: T('A partícula {的} (de)'),
+  subtitle: T('我的羊 · 世界的光 · 信他的人'),
+  section: T('A frase'),
+  bibleRef: ['JHN.10.14', 'JHN.8.12', 'JHN.3.18'],
+  body: C(`{的} (de) liga ao nome tudo o que o descreve. A regra é uma só: a descrição vem antes, {的} (de) no meio, o nome no fim.
 
-"O meu livro" tem duas peças: o artigo, que existe porque o substantivo é contável, e o pronome possessivo, que diz de quem é. O Mandarin não tem nenhuma das duas. Ele escreve **{wǒ de shū}**, {wǒ}, a partícula {de} e {shū}, e a mesma frase vale para dez mil livros diferentes.
+## De quem
 
-Isso é economia, não escassez de informação: {de} não diz "cujo", diz **de quem**. {tā de shū} é o livro dele, {wǒ de shū} é o meu, {Zhāng de shū} é o do Zhang. Três palavras trocadas e o sistema continua funcionando, sem artigo, sem gênero, sem concordância.
+{我的羊} (wǒ de yáng) «minhas ovelhas», {世界的光} (shìjiè de guāng) «a luz do mundo». A ordem é contrária à do português: primeiro o dono, depois a coisa.
 
-A posição é a de um genitivo: **{substantivo} + {de} + {substantivo}**. Quem vem primeiro é o possuidor, e quem vem segundo é o possuído. Em "o livro do Zhang" o Zhang é possuidor e o livro é possuído, e a ordem do Mandarin é a mesma do português. O que muda é o resto: em vez de um sintagma de duas palavras com uma preposição explícita, o Mandarin tem uma partícula que não se traduz por palavra e se reconhece pela posição.
+## Como é
 
-## Três usos, uma partícula
+Com adjetivo de duas sílabas ou com {很} (hěn): {很高的山} (hěn gāo de shān) «um monte muito alto». Adjetivo curto e comum dispensa {的} (de): {好牧人} (hǎo mùrén), {新书} (xīn shū) «livro novo».
 
-Só um deles é posse.
+## Uma frase inteira
 
-Posse. {wǒ de shū}, o meu livro. O possuidor vem antes, o possuído depois, e a {de} está no meio dos dois. É o uso mais comum e o único que funciona com pronome.
+O que em português vem depois com «que» vem aqui antes do nome: {信他的人} (xìn tā de rén) «a pessoa que crê nele», {我给他的书} (wǒ gěi tā de shū) «o livro que eu lhe dei».
 
-Atributo, ou descrição. {hóngsè de huā}: {hóngsè} é "vermelho", {huā} é "flor", e a {de} liga um adjetivo a um substantivo. {Zhōngguó de dúzhě}, "leitor chinês", com {Zhōngguó}, China, no lugar do adjetivo.
+## Sem o nome
 
-Aqui está a inversão que assusta todo iniciante: em português o atributo vem depois do substantivo, "flor vermelha", em Mandarin vem antes, "vermelha flor". Quem traduz por correspondência palavra a palavra escreve {huā hóngsè} e soa a alguém falando ao contrário. É a ordem de {hóngsè de huā} invertida, e o Mandarin não admite essa inversão: em toda a língua, e não só aqui, ele prefere qualificar antes e nomear depois.
+Se o nome se entende, ele some e {的} (de) fica: {信他的} (xìn tā de) «os que creem nele», {是我的} (shì wǒ de) «é meu».
 
-Finalidade. {dúshū de fāngfǎ}, "o método de ler livros": {dúshū} é uma ação, {fāngfǎ} é "método", e a {de} liga não uma coisa a outra mas um fazer a um nome. É o uso mais avançado, e o contexto é o único sinal: se {de} segue um substantivo concreto e modificado, é posse; se segue um verbo, é finalidade. Em {tā yǒu yí ge dúshū de fāngfǎ}, "ele tem um método de ler", a {de} está depois do verbo {yǒu}, longe do possuidor, e o ouvinte entende.
+## Quando falta {的} (de)
 
-## O possessivo depois do verbo
-
-A {de} também aparece onde o grego colocaria um genitivo de passagem. O objeto indireto vem antes do verbo: {wǒ gěi tā de shū}, "o livro que lhe dei". O {gěi}, "dar", está no meio; o objeto indireto {tā}, "a ele", vem antes dele; e a {de}, presa a {tā}, diz a quem o livro pertence depois da ação: o livro dele, não meu, ainda que eu o esteja dando.
-
-É o mesmo mecanismo de {tā de shū}, com uma diferença de posição que o português não tem: aqui a {de} vem depois do verbo, não antes. O Mandarin tem as duas ordens e sabe qual usar. {wǒ de shū}, possessivo de frente. {wǒ gěi tā de shū}, possessivo de trás, colado ao pronome que o carrega.
-
-### Quando a {de} é obrigatória
-
-Entre pronomes possessivos a {de} **não é opcional**: {wǒ de shū} é gramatical e {wǒ shū} está errado. Não é que {wǒ} fique sem sentido sozinho; é que {wǒ} ali já não é pronome, é **prefixo de nome próprio**. {wǒ} significa "eu" quando está sozinho, mas dentro de {wǒ shū} está gramaticalmente fundido ao substantivo, e nesse lugar o Mandarin escreve a partícula.
-
-A fala relaxada e os textos antigos omitem essa {de} à vontade. Você vai ouvir {wǒ shū} na rua e ler {wǒ shū} num clássico do século XX sem que ninguém estranhe. Nos registros coloquiais e na escrita literária tradicional a omissão é comum, principalmente quando o possuidor é um nome de família ou quando o substantivo vem logo em seguida: {Zhāng de shū} e {Zhāng shū} aparecem com frequências diferentes conforme a fonte. A regra da gramática moderna é {de} obrigatória; a regra da vida real é {de} omitível. Nenhuma das duas é erro por si.
-
-### {de} e {dé}: o mesmo som
-
-{de} e {dé} são o mesmo som transcrito e **caracteres diferentes**, e a posição diz qual é qual.
-
-- {de}, entre dois nomes: {wǒ de shū}, "o meu livro". É partícula, não tem sentido próprio, vai entre substantivos.
-- {dé}, depois de um adjetivo: {kuài dé}, "rápido de um jeito", isto é, "muito rápido". Vem depois do adjetivo e diz como, não de quem.
-
-A regra de bolso é curta: se o que vem depois é substantivo, é {de}; se o que vem antes é adjetivo, é {dé}. {hóngsè de huā} é {de}; {kuài dé} é {dé}. Confundir as duas não é um erro de sentido, é um erro de som: o ouvinte ouve {de} e espera um nome, e recebe uma coisa que ele não consegue ligar a nada.
-
-## O Salmo 23:1 e a partícula que faltava
-
-O versículo mais citado da Bíblia em Mandarin é uma demonstração de {de}: {Yēhéhuá shì wǒ de mùzhě}, "o Senhor é o meu pastor".
-
-Desmonte a frase: {Yēhéhuá} é o nome próprio, {shì} é o verbo "ser", e o resto é o predicado nominal. O que o Mandarin faz aqui é tratar {wǒ de mùzhě} como uma unidade: "aquilo que é meu, que é pastor". O possessivo {wǒ de} não é um aposto colado em {mùzhě}; é um sintagma que funciona como uma coisa só. Repare por que o Mandarin diz "o meu pastor" e não "o pastor meu": não é falta de liberdade, é porque {de} já resolveu a ligação. Em Mandarin o possessivo vem antes do nome por default, e a {de} é o que torna esse antes irreversível.
-
-E repare no que a {de} faz sobre o original. O Salmo 23:1 em grego tem o pronome possessivo grudado ao substantivo, "pastor meu", sem partícula nenhuma. É o sufixo pronominal, recurso que o hebraico usa o tempo todo e que o grego herdou. O Mandarin perdeu esse caminho: não há como colar um pronome a um substantivo. A {和合本} acrescenta {de} porque precisa, e não porque o tradutor quisesse dizer mais. É a mesma informação transportada pelo meio disponível em cada língua.`),
+Com parentes, é comum omitir: {我父} (wǒ fù) «meu Pai», {他母亲} (tā mǔqīn) «a mãe dele».`),
   vocab: [
-    V('de', '的', 'partícula de posse e de atributo (de)'),
-    V('shū', '书', 'livro (shū)'),
-    V('huā', '花', 'flor (huā)'),
-    V('hóngsè', '红色', 'vermelho (hóngsè)'),
-    V('dúzhě', '读者', 'leitor (dúzhě)'),
-    V('fāngfǎ', '方法', 'método (fāngfǎ)'),
-    V('gěi', '给', 'dar, para (gěi)'),
-    V('mùzhě', '牧者', 'pastor (mùzhě)'),
+    V('的', '的', 'liga a descrição ao nome (de)'),
+    V('儿子', '儿子', 'filho (érzi)'),
+    V('独生子', '独生子', 'filho único (dúshēngzǐ)'),
+    V('父亲', '父亲', 'pai (fùqīn)'),
+    V('母亲', '母亲', 'mãe (mǔqīn)'),
+    V('名字', '名字', 'nome (míngzi)'),
+    V('新', '新', 'novo (xīn)'),
+    V('真', '真', 'verdadeiro (zhēn)'),
+    V('葡萄树', '葡萄树', 'videira (pútaoshù)'),
+    V('羊', '羊', 'ovelha (yáng)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Posse: **{substantivo} + {de} + {substantivo}** — {wǒ de shū}, o meu livro. O possuidor vem primeiro.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Atributo: o adjetivo vai ANTES do substantivo — {hóngsè de huā}, flor vermelha. O contrário do português.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Se a palavra antes da {de} é um verbo, é finalidade — {dúshū de fāngfǎ}, o método de ler.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Depois do verbo, a {de} marca o possuidor: {wǒ gěi tā de shū}, o livro que lhe dei.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{de} entre pronome e substantivo é obrigatória: {wǒ shū} está errado, {wǒ de shū} está certo. A fala relaxada às vezes omite.',
-      ),
-    },
+    { n: '1', text: T('Descrição + {的} (de) + nome.') },
+    { n: '2', text: T('Dono primeiro, coisa depois: {世界的光} (shìjiè de guāng).') },
+    { n: '3', text: T('A frase que descreve fica antes do nome: {信他的人} (xìn tā de rén).') },
   ],
   notes: [
-    {
-      label: T('{de} e {dé}: mesmo som, posições opostas'),
-      text: T(
-        '{de} liga dois nomes e vai no meio: {hóngsè de huā}. {dé} segue um adjetivo e diz modo: {kuài dé}, rápido de um jeito. A posição diz qual é qual — antes de substantivo é {de}, depois de adjetivo é {dé}.',
-      ),
-    },
-    {
-      label: T('A partícula que o grego não tinha'),
-      text: T(
-        'O hebraico e o grego usam sufixo pronominal — "pastor meu" sem partícula. O Mandarin perdeu esse recurso, e a {de} é a reconstrução da ligação. Por isso o Salmo 23:1 em {和合本} tem uma palavra a mais do que o grego, e quer dizer exatamente a mesma coisa.',
-      ),
-    },
+    { label: T('Achar o centro'), text: T('Diante de uma frase longa, procure o último {的} (de) e olhe a palavra seguinte: em geral ela é o nome principal, e o que vem antes o descreve.') },
   ],
   examples: [
-    { text: '我的书', gloss: T('wǒ de shū — o meu livro') },
-    { text: '红色的花', gloss: T('hóngsè de huā — flor vermelha') },
-    { text: '我给他的书', gloss: T('wǒ gěi tā de shū — o livro que lhe dei') },
-    { text: '耶和华是我的牧者', gloss: T('Yēhéhuá shì wǒ de mùzhě — o Senhor é o meu pastor') },
+    { text: '信他的人，不被定罪', translit: 'Xìn tā de rén, bù bèi dìng zuì', gloss: T('Quem crê nele não é condenado.') },
+    { text: '你是基督，是永生神的儿子。', translit: 'Nǐ shì Jīdū, shì yǒngshēng Shén de érzi.', gloss: T('Tu és o Cristo, o Filho do Deus vivo.') },
+    { text: '你的道就是真理。', translit: 'Nǐ de dào jiù shì zhēnlǐ.', gloss: T('A tua palavra é a verdade.') },
+    { text: '这是我给他的书。', translit: 'Zhè shì wǒ gěi tā de shū.', gloss: T('Este é o livro que eu lhe dei.') },
   ],
   tables: [
-    {
-      caption: T('A mesma partícula em três lugares'),
-      head: [T('Frase'), T('O que liga'), T('Glosa'), T('Ordem')],
-      rows: [
-        [
-          T('{wǒ} {de} {shū}'),
-          T('possuidor e possuído'),
-          T('o meu livro'),
-          T('atributo depois do nome'),
-        ],
-        [
-          T('{hóngsè} {de} {huā}'),
-          T('descrição e substantivo'),
-          T('flor vermelha'),
-          T('atributo ANTES do nome'),
-        ],
-        [
-          T('{dúshū} {de} {fāngfǎ}'),
-          T('verbo e nome'),
-          T('método de ler'),
-          T('a {de} vai depois do verbo'),
-        ],
-      ],
-    },
-    {
-      caption: T('Onde a ordem se inverte'),
-      head: [T('Função'), T('Português'), T('Mandarim')],
-      rows: [
-        [T('posse'), T('o livro **meu**'), T('{wǒ de} {shū}')],
-        [T('atributo'), T('flor **vermelha**'), T('{hóngsè de} {huā}')],
-        [T('posseivo de objeto'), T('o livro **que lhe dei**'), T('{wǒ gěi} {tā de} {shū}')],
-      ],
-    },
+    { caption: T('O que vem antes de {的} (de)'), head: [T('Descrição'), T('Nome'), T('Sentido')], rows: [['我的 (wǒ de)', '羊 (yáng)', T('minhas ovelhas')], ['世界的 (shìjiè de)', '光 (guāng)', T('a luz do mundo')], ['很高的 (hěn gāo de)', '山 (shān)', T('um monte muito alto')], ['信他的 (xìn tā de)', '人 (rén)', T('a pessoa que crê nele')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Como se escreve "leitor chinês" em Mandarin, com o atributo na posição correta?'),
-    options: [
-      T('{dúzhě Zhōngguó}'),
-      T('{Zhōngguó de dúzhě}'),
-      T('{dúzhě de Zhōngguó}'),
-      T('{de Zhōngguó dúzhě}'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('«A luz do mundo» é:'), options: [T('光的世界 (guāng de shìjiè)'), T('的世界光 (de shìjiè guāng)'), T('世界的光 (shìjiè de guāng)')], answer: 2, explanation: T('O que descreve vem antes: «mundo» + {的} (de) + «luz». {光的世界} (guāng de shìjiè) seria «o mundo da luz».') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "o meu livro" com a partícula: 我____书'),
-      answer: '的',
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a partícula à sua função'),
-      pairs: [
-        { a: T('{wǒ de shū}'), b: T('posse: o meu livro') },
-        { a: T('{hóngsè de huā}'), b: T('atributo: flor vermelha') },
-        { a: T('{dúshū de fāngfǎ}'), b: T('finalidade: método de ler') },
-        { a: T('{kuài dé}'), b: T('modo, depois do adjetivo — é o outro caractere') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual forma diz "o livro que lhe dei", com o possuidor depois do verbo?'),
-      options: [
-        T('{de shū wǒ gěi tā}'),
-        T('{wǒ gěi shū tā}'),
-        T('{wǒ gěi tā de shū}'),
-        T('{tā de wǒ gěi shū}'),
-      ],
-      answer: 2,
-    },
+    { kind: 'fill', prompt: T('Complete João 10.14: «我认识我___羊» («conheço as minhas ovelhas»).'), answer: '的', hint: T('Fica entre o dono e a coisa.'), explanation: T('{我} (wǒ) + {的} (de) é «meu, minha».') },
+    { kind: 'choose', prompt: T('Em {我给他的书} (wǒ gěi tā de shū), qual é o nome principal?'), options: [T('我 (wǒ)'), T('他 (tā)'), T('书 (shū)')], answer: 2, explanation: T('É «o livro que eu lhe dei»: {我给他} (wǒ gěi tā) descreve o livro.') },
+    { kind: 'match', prompt: T('Ligue a expressão ao sentido.'), pairs: [{ a: '他的书 (tā de shū)', b: T('o livro dele') }, { a: '他给我的书 (tā gěi wǒ de shū)', b: T('o livro que ele me deu') }, { a: '信他的人 (xìn tā de rén)', b: T('quem crê nele') }, { a: '他信的人 (tā xìn de rén)', b: T('a pessoa em quem ele crê') }], answer: [0, 1, 2, 3], explanation: T('Nas duas últimas a ordem de {信} (xìn) e {他} (tā) muda quem crê.') },
   ],
 };

@@ -2,136 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 15,
-  section: T('Verbo'),
-  title: T('Advérbio de modo: {得} (de) e {一}{下} (yíxià)'),
-  subtitle: T(
-    'Duas partículas que vão depois do verbo e mudam o que ele diz — sem mudar a ordem das palavras',
-  ),
-  body: C(`
-## O advérbio que vem depois do verbo
+  title: T('Como se faz: {地} (de) e {得} (de)'),
+  subtitle: T('慢慢地说 · 说得好'),
+  section: T('O verbo'),
+  bibleRef: ['JAS.1.19', 'GAL.5.7', 'JHN.20.4'],
+  body: C(`Três palavrinhas soam igual, de, em tom neutro, e se escrevem de modo diferente. {的} (de) liga ao nome. As outras duas ligam ao verbo.
 
-O Mandarin não tem advérbio de modo no lugar que o português usa. Em português o advérbio entra antes do verbo: "caminha devagar", "fala bem". Em Mandarin ele entra depois do verbo e antes do objeto, e para isso existe uma partícula: {de}.
+## {地} (de): antes do verbo
 
-**Verbo ou adjetivo + {de} + complemento.** {pǎo} {de} {kuài} é "corre rápido", {shuō} {de} {hǎo} é "fala bem", {hóng} {de} {fā} {zǐ} é "vermelho de um jeito que dá roxo", literalmente "vermelho até". O {de} é fixo: vem sempre colado, nunca separado, e o complemento vem sempre depois dele. Um {de} solto, sem complemento depois, não é Mandarin.
+Modo + {地} (de) + verbo. Parece o nosso «-mente»: {慢慢地说} (mànmàn de shuō) «falar devagar», {快快地听} (kuàikuài de tīng) «escutar depressa». É comum repetir o adjetivo: {慢慢} (mànmàn), {快快} (kuàikuài). Diz com que atitude se age.
 
-O {de} de modo e o {de} de posse têm a mesma pronúncia, {de} de tom neutro, e o mesmo caractere. O que decide qual dos dois você está lendo é a posição: {de} depois de um substantivo é posse, {de} depois de um verbo ou adjetivo é modo. O contexto também desempata, mas o critério é a posição.
+## {得} (de): depois do verbo
 
-## {de} intensificado: de "muito" a "tão... que"
+Verbo + {得} (de) + adjetivo. Avalia o resultado: {你说得好} (nǐ shuō de hǎo) «falaste bem», {他跑得很快} (tā pǎo de hěn kuài) «ele corre muito rápido». Nesse uso não há {了} (le) depois do verbo.
 
-Para "muito" o Mandarin tem uma palavra inteira: {hěn}, que vem antes do adjetivo. {hěn} {lěng} é "muito frio". E {de} depois do adjetivo faz mais do que isso: {lěng} {de} {hěn} é "é muito frio" com um peso que {hěn} {lěng} não alcança. É "tão frio que…", e costuma vir com resultado. {hóng} {de} {fā} {zǐ} é o exemplo extremo: "tão vermelho que fica roxo".
+## A diferença
 
-A distinção prática: {hěn} é o "muito" de todo dia, o que soa natural em qualquer frase. {de} + adjetivo é mais forte, mais literário, e aparece onde o português traduziria por "tão… que", por "a ponto de", ou por um superlativo. Em leitura bíblica os dois aparecem no mesmo versículo, em níveis diferentes, e vale saber qual dos dois traduziu o quê.
+Em {慢慢地说} (mànmàn de shuō), pede-se um jeito de falar. Em {说得慢} (shuō de màn), julga-se como a pessoa falou. O primeiro serve bem para ordens e conselhos; o segundo, para comentários.
 
-## O verbo {dé}, e a partícula {yíxià}
+## Um pouco
 
-*{dé}* tem um segundo uso, e é o verbo "obter, conseguir". {wǒ} {dé} {le} {yī} {běn} {shū} é "consegui um livro", e nesse caso {dé} é o verbo principal da frase, com {le} como partícula de aspecto. Três caracteres, três papéis: {de} advérbio, {dé} verbo, {le} aspecto. O Mandarin gosta de homógrafos, e este aqui é dos mais produtivos.
-
-A segunda partícula é **{yíxià}**, literalmente "um{下}", "um pouco". Ela vai depois do verbo e diz "uma vez", "um instante", "dê uma": {shuō} {yíxià} é "diga (um instante)", {kàn} {yíxià} é "dê uma olhada". A posição é a mesma da partícula de aspecto {le}: verbo, depois partícula. {shuō} {yíxià} {le}, "eu disse, um instante, e acabei".
-
-## A ordem, e o erro de quem traduz do português
-
-A regra inteira cabe numa linha: **verbo, advérbio, objeto.** {mànmàn} {de} {zǒu} é "caminhar devagar"; {wǒ} {mài} {mànmàn} {de} {zǒu} é "eu caminho devagar", com o advérbio depois do verbo e antes do objeto, e o {de} entre o advérbio e o verbo. Em português seria "devagar eu caminho" ou "eu devagar caminho", que ninguém escreve. Quem traduz do português por correspondência palavra a palavra escreve "eu caminho devagar lento" e produz uma frase que soa errado sem que ninguém consiga apontar por quê.
-
-O ganho bíblico está em três versículos. Em João 1:1, {tàichū} {yǒu} {dào}, "no princípio era o Verbo": o {tàichū} é "o começo de", {tài} com o {chū} "sair", e é a palavra que traduz o grego ἐν ἀρχῇ semioticamente, como um advérbio de tempo derivado, não como uma preposição. Em Salmo 119:105, {nǐ} {de} {huà} {jí} {dà}, "a tua palavra é muito grande": o {jí} {dà} é um predicativo de grau, o Mandarin dizendo "palavra + grande ao extremo" onde o hebraico diz "a teu verbo é imenso". E em Hebreus 12:2, {wàng} {zhe}, "olhando para": o {zhe} é a mesma partícula de estado contínuo que já apareceu com {tā} {zhe}, e marca um verbo mantido em curso enquanto outra coisa acontece.`),
+{一下} (yīxià) depois do verbo deixa a ação breve ou o pedido mais leve: {看一下} (kàn yīxià) «dar uma olhada». É da fala de hoje.`),
   vocab: [
-    V('de', '得', 'partícula de modo/estado depois de verbo ou adjetivo (de)'),
-    V('yíxià', '一下', 'uma vez, um instante, um pouco (depois do verbo)'),
-    V('hěn', '很', 'muito (antes do adjetivo)'),
-    V('pǎo', '跑', 'correr (pǎo)'),
-    V('kuài', '快', 'rápido, rápido (kuài)'),
-    V('shuō', '说', 'dizer, falar (shuō)'),
-    V('hóng', '红', 'vermelho (hóng)'),
-    V('dé', '得', 'obter, conseguir (verbo; com {le} de aspecto)'),
+    V('地', '地', 'modo, antes do verbo (de)'),
+    V('得', '得', 'avaliação, depois do verbo (de)'),
+    V('快', '快', 'rápido (kuài)'),
+    V('慢', '慢', 'lento (màn)'),
+    V('跑', '跑', 'correr (pǎo)'),
+    V('更', '更', 'mais, ainda mais (gèng)'),
+    V('动怒', '动怒', 'irar-se (dòngnù)'),
+    V('先', '先', 'primeiro, antes (xiān)'),
+    V('坟墓', '坟墓', 'sepulcro (fénmù)'),
+    V('一下', '一下', 'um pouco, rapidinho (yīxià)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O advérbio de modo vai depois do verbo ou adjetivo: {pǎo de kuài}, nunca "kuài pǎo".',
-      ),
-    },
-    { n: '2', text: T('{de} de modo é sempre seguido de complemento: {de} sozinho não diz nada.') },
-    {
-      n: '3',
-      text: T('{hěn} antes do adjetivo é o "muito" comum; {de} depois é mais forte, "tão… que".'),
-    },
-    { n: '4', text: T('{yíxià} vai depois do verbo, na posição da partícula de aspecto {le}.') },
-    { n: '5', text: T('A ordem é verbo, advérbio, objeto: {wǒ mài mànmàn de zǒu}.') },
+    { n: '1', text: T('Modo + {地} (de) + verbo.') },
+    { n: '2', text: T('Verbo + {得} (de) + avaliação.') },
+    { n: '3', text: T('{的} (de) vai antes de nome, não de verbo.') },
   ],
   notes: [
-    {
-      label: T('Três caracteres, três papéis'),
-      text: T(
-        '{de} como advérbio de modo, {dé} como verbo "obter" e {le} como partícula de aspecto vivem na mesma frase: {wǒ dé le yī běn shū}.',
-      ),
-    },
-    {
-      label: T('{de} e {zhe} depois do verbo'),
-      text: T(
-        '{de} diz como algo é feito; {zhe} marca estado em curso. {wàng zhe} é "olhando para", não "olhar de certo modo".',
-      ),
-    },
+    { label: T('Os mesmos caracteres, outro som'), text: T('Sozinho, {地} (dì) é «terra, chão», como em {天地} (tiāndì). E {得} (dé) é «obter», como em {得生命} (dé shēngmìng) «obter vida».') },
   ],
   examples: [
-    { text: '跑得快', gloss: T('pǎo de kuài — corre rápido') },
-    { text: '慢慢地说', gloss: T('mànmàn de shuō — fala devagar') },
-    { text: '冷得很', gloss: T('lěng de hěn — é muito frio') },
-    { text: '我看一下', gloss: T('wǒ kàn yíxià — eu dou uma olhada') },
+    { text: '快快地听，慢慢地说，慢慢地动怒', translit: 'kuàikuài de tīng, mànmàn de shuō, mànmàn de dòngnù', gloss: T('prontos para ouvir, lentos para falar, lentos para se irar') },
+    { text: '你们向来跑得好', translit: 'Nǐmen xiànglái pǎo de hǎo', gloss: T('Vós sempre correstes bem.') },
+    { text: '那门徒比彼得跑得更快，先到了坟墓', translit: 'Nà méntú bǐ Bǐdé pǎo de gèng kuài, xiān dào le fénmù', gloss: T('Aquele discípulo correu mais rápido que Pedro e chegou primeiro ao sepulcro.') },
   ],
   tables: [
-    {
-      caption: T('Onde cada advérbio de modo fica'),
-      head: [T('Estrutura'), T('Exemplo'), T('Português')],
-      rows: [
-        [T('verbo + {de} + adjetivo'), T('{pǎo} {de} {kuài}'), T('corre rápido')],
-        [T('adjetivo + {de} + {hěn}'), T('{lěng} {de} {hěn}'), T('é muito frio')],
-        [T('verbo + {de} + verbo'), T('{mànmàn} {de} {zǒu}'), T('caminha devagar')],
-        [T('verbo + {yíxià}'), T('{kàn} {yíxià}'), T('dê uma olhada')],
-      ],
-    },
-    {
-      caption: T('Verbo, advérbio, objeto — e onde o português erraria'),
-      head: [T('Passo'), T('Mandarin'), T('Erro de tradução')],
-      rows: [
-        [T('verbo'), T('{wǒ} {mài}'), T('—')],
-        [T('advérbio'), T('{mànmàn} {de}'), T('{mài} {mànmàn}')],
-        [T('objeto'), T('{zǒu}'), T('{mànmàn} {zǒu}')],
-      ],
-    },
+    { caption: T('As três formas de escrever «de»'), head: [T('Caractere'), T('Molde'), T('Exemplo')], rows: [['的', T('descrição + de + nome'), '我的书 (wǒ de shū)'], ['地', T('modo + de + verbo'), '慢慢地说 (mànmàn de shuō)'], ['得', T('verbo + de + avaliação'), '说得好 (shuō de hǎo)']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual forma diz "fala bem"?'),
-    options: [T('{好地说}'), T('{说得好}'), T('{说很快}'), T('{好说}')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('«Falaste bem» é:'), options: [T('你说得好 (nǐ shuō de hǎo)'), T('你好地说 (nǐ hǎo de shuō)'), T('你说好的 (nǐ shuō hǎo de)')], answer: 0, explanation: T('O juízo sobre a ação vem depois do verbo, com {得} (de).') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "corre rápido": 跑____快'),
-      answer: '得',
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a partícula ao que ela faz'),
-      pairs: [
-        { a: T('{得}'), b: T('advérbio de modo, depois do verbo') },
-        { a: T('{很}'), b: T('o "muito" comum, antes do adjetivo') },
-        { a: T('{一下}'), b: T('"um instante", depois do verbo') },
-        { a: T('{了}'), b: T('aspecto, logo depois do verbo') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em {我得了一本书}, o que {得} é?'),
-      options: [
-        T('advérbio de modo'),
-        T('verbo principal, "obter"'),
-        T('partícula de negação'),
-        T('partícula possessive'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Escolha entre 的, 地 e 得: «慢慢___说» («falar devagar»).'), answer: '地', hint: T('O que vem depois da lacuna é um verbo.'), explanation: T('Modo antes do verbo pede {地} (de).') },
+    { kind: 'choose', prompt: T('Em {他跑得很快} (tā pǎo de hěn kuài), o que {得} (de) apresenta?'), options: [T('como ele corre'), T('para onde ele corre'), T('com quem ele corre')], answer: 0, explanation: T('Depois de {得} (de) vem a avaliação: {很快} (hěn kuài) «muito rápido».') },
+    { kind: 'match', prompt: T('Ligue a expressão ao sentido.'), pairs: [{ a: '快快地听 (kuàikuài de tīng)', b: T('escutar depressa') }, { a: '跑得快 (pǎo de kuài)', b: T('correr rápido') }, { a: '说得好 (shuō de hǎo)', b: T('falar bem') }, { a: '看一下 (kàn yīxià)', b: T('dar uma olhada') }], answer: [0, 1, 2, 3], explanation: T('Antes do verbo, {地} (de); depois dele, {得} (de) ou {一下} (yīxià).') },
   ],
 };

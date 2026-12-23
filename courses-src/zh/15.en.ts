@@ -2,141 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 15,
-  section: T('Verb'),
-  title: T('Adverbs of manner: {得} (de) and {一}{下} (yíxià)'),
-  subtitle: T(
-    'Two particles that follow the verb and change what it says without changing word order',
-  ),
-  body: C(`
-## The adverb that comes after the verb
+  title: T('How it is done: {地} (de) and {得} (de)'),
+  subtitle: T('慢慢地说 · 说得好'),
+  section: T('The verb'),
+  bibleRef: ['JAS.1.19', 'GAL.5.7', 'JHN.20.4'],
+  body: C(`Three little words sound the same, de, in the neutral tone, and are written differently. {的} (de) links to a noun. The other two link to a verb.
 
-Chinese has no adverb of manner in the slot Portuguese uses. In Portuguese the adverb comes before the verb: "walk slowly", "speak well". In Chinese it comes after the verb and before the object, and a particle exists to put it there: {de}.
+## {地} (de): before the verb
 
-**Verb or adjective + {de} + complement.** {pǎo} {de} {kuài} is "runs fast", {shuō} {de} {hǎo} is "speaks well", {hóng} {de} {fā} {zǐ} is "red to the point of purple", literally "red until". The {de} is fixed: it always clings to the verb, never separates, and the complement always follows it. A bare {de} with no complement after it is not Chinese.
+Manner + {地} (de) + verb. It is like the ending "-ly": {慢慢地说} (mànmàn de shuō) "to speak slowly", {快快地听} (kuàikuài de tīng) "to listen quickly". Repeating the adjective is common: {慢慢} (mànmàn), {快快} (kuàikuài). It tells the attitude of the one who acts.
 
-The manner {de} and the possessive {de} have the same pronunciation, {de} with a neutral tone, and the same character. What decides which one you are reading is position: {de} after a noun is possession, {de} after a verb or adjective is manner. Context settles it too, but position is the criterion.
+## {得} (de): after the verb
 
-## Intensified {de}: from "very" to "so... that"
+Verb + {得} (de) + adjective. It judges the result: {你说得好} (nǐ shuō de hǎo) "you have spoken well", {他跑得很快} (tā pǎo de hěn kuài) "he runs very fast". In this use there is no {了} (le) after the verb.
 
-For "very" Chinese has a whole word: {hěn}, which comes before the adjective. {hěn} {lěng} is "very cold". And {de} after the adjective does more than that: {lěng} {de} {hěn} is "is very cold" with a weight {hěn} {lěng} cannot reach. It is "so cold that…", and it often carries a result. {hóng} {de} {fā} {zǐ} is the extreme case: "so red it turns purple".
+## The difference
 
-The practical distinction: {hěn} is the everyday "very", the one that sounds natural anywhere. {de} + adjective is stronger, more literary, and shows up where Portuguese would say "so… that", "almost", or a superlative. In biblical reading you will meet both in the same verse, at different levels, and it is worth knowing which one translated what.
+In {慢慢地说} (mànmàn de shuō) a way of speaking is asked for. In {说得慢} (shuō de màn) we judge how the person spoke. The first suits commands and advice; the second suits comments.
 
-## The verb {dé}, and the particle **{yíxià}**
+## A little
 
-*{dé}* has a second use, and it is the verb "to obtain, to get". {wǒ} {dé} {le} {yī} {běn} {shū} is "I got a book", and there {dé} is the main verb of the sentence, with {le} as the aspect particle. Three characters, three jobs: {de} as adverb, {dé} as verb, {le} as aspect. Chinese is fond of homographs, and this is one of the most productive.
-
-The second particle is {yíxià}, literally "one {下}", "a little". It goes after the verb and means "once", "for a moment", "have a look": {shuō} {yíxià} is "say (for a moment)", {kàn} {yíxià} is "have a look". The position is the same as that of the aspect particle {le}: verb, then particle. {shuō} {yíxià} {le}, "I said it once and was done".
-
-## The order, and the mistake of translating from Portuguese
-
-The whole rule fits on one line: **verb, adverb, object.** {mànmàn} {de} {zǒu} is "to walk slowly"; {wǒ} {mài} {mànmàn} {de} {zǒu} is "I walk slowly", with the adverb after the verb and before the object, and the {de} between the adverb and the verb. In Portuguese this would be "slowly I walk" or "I slowly walk", which nobody writes. Anyone translating from Portuguese word for word writes "I walk slowly slow" and produces a sentence that sounds wrong with nobody able to say why.
-
-The biblical gain sits in three verses. John 1:1, {tàichū} {yǒu} {dào}, "in the beginning was the Word": {tàichū} is "the beginning of", {tài} with the {chū} "to go out", and it is the word that renders Greek ἐν ἀρχῇ semantically, as a derived time adverb rather than a preposition. Psalm 119:105, {nǐ} {de} {huà} {jí} {dà}, "your word is very great": {jí} {dà} is a degree predicate, Chinese saying "word + extremely great" where Hebrew says "your word is immense". And Hebrews 12:2, {wàng} {zhe}, "looking to": the {zhe} is that same continuous-state particle already seen with {tā} {zhe}, marking a verb held in progress while something else happens.`),
+{一下} (yīxià) after the verb makes the action brief or the request softer: {看一下} (kàn yīxià) "to have a look". It belongs to today's speech.`),
   vocab: [
-    V('de', '得', 'manner/state particle after a verb or adjective (de)'),
-    V('yíxià', '一下', 'once, for a moment, a little (after the verb)'),
-    V('hěn', '很', 'very (before the adjective)'),
-    V('pǎo', '跑', 'to run (pǎo)'),
-    V('kuài', '快', 'fast, quick (kuài)'),
-    V('shuō', '说', 'to say, to speak (shuō)'),
-    V('hóng', '红', 'red (hóng)'),
-    V('dé', '得', 'to obtain, to get (verb; with aspect {le})'),
+    V('地', '地', 'manner, before the verb (de)'),
+    V('得', '得', 'judgement, after the verb (de)'),
+    V('快', '快', 'fast, quick (kuài)'),
+    V('慢', '慢', 'slow (màn)'),
+    V('跑', '跑', 'to run (pǎo)'),
+    V('更', '更', 'more, even more (gèng)'),
+    V('动怒', '动怒', 'to get angry (dòngnù)'),
+    V('先', '先', 'first, before (xiān)'),
+    V('坟墓', '坟墓', 'tomb (fénmù)'),
+    V('一下', '一下', 'a bit, briefly (yīxià)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The adverb of manner goes after the verb or adjective: {pǎo de kuài}, never "kuài pǎo".',
-      ),
-    },
-    {
-      n: '2',
-      text: T('The manner {de} always takes a complement after it: {de} alone says nothing.'),
-    },
-    {
-      n: '3',
-      text: T(
-        '{hěn} before an adjective is the everyday "very"; {de} after it is stronger, "so… that".',
-      ),
-    },
-    { n: '4', text: T('{yíxià} goes after the verb, in the slot of the aspect particle {le}.') },
-    { n: '5', text: T('The order is verb, adverb, object: {wǒ mài mànmàn de zǒu}.') },
+    { n: '1', text: T('Manner + {地} (de) + verb.') },
+    { n: '2', text: T('Verb + {得} (de) + judgement.') },
+    { n: '3', text: T('{的} (de) goes before a noun, not a verb.') },
   ],
   notes: [
-    {
-      label: T('Three characters, three jobs'),
-      text: T(
-        '{de} as manner adverb, {dé} as the verb "to get" and {le} as aspect particle all live in the same sentence: {wǒ dé le yī běn shū}.',
-      ),
-    },
-    {
-      label: T('{de} and {zhe} after the verb'),
-      text: T(
-        '{de} says how something is done; {zhe} marks an ongoing state. {wàng zhe} is "looking to", not "looking in a certain manner".',
-      ),
-    },
+    { label: T('The same characters, another sound'), text: T('On its own {地} (dì) is "earth, ground", as in {天地} (tiāndì). And {得} (dé) is "to obtain", as in {得生命} (dé shēngmìng) "to obtain life".') },
   ],
   examples: [
-    { text: '跑得快', gloss: T('pǎo de kuài — he runs fast') },
-    { text: '慢慢地说', gloss: T('mànmàn de shuō — speak slowly') },
-    { text: '冷得很', gloss: T('lěng de hěn — it is very cold') },
-    { text: '我看一下', gloss: T('wǒ kàn yíxià — let me have a look') },
+    { text: '快快地听，慢慢地说，慢慢地动怒', translit: 'kuàikuài de tīng, mànmàn de shuō, mànmàn de dòngnù', gloss: T('quick to listen, slow to speak, slow to get angry') },
+    { text: '你们向来跑得好', translit: 'Nǐmen xiànglái pǎo de hǎo', gloss: T('You had always been running well.') },
+    { text: '那门徒比彼得跑得更快，先到了坟墓', translit: 'Nà méntú bǐ Bǐdé pǎo de gèng kuài, xiān dào le fénmù', gloss: T('That disciple ran faster than Peter and reached the tomb first.') },
   ],
   tables: [
-    {
-      caption: T('Where each manner adverb sits'),
-      head: [T('Structure'), T('Example'), T('English')],
-      rows: [
-        [T('verb + {de} + adjective'), T('{pǎo} {de} {kuài}'), T('runs fast')],
-        [T('adjective + {de} + {hěn}'), T('{lěng} {de} {hěn}'), T('it is very cold')],
-        [T('adverb + {de} + verb'), T('{mànmàn} {de} {zǒu}'), T('walks slowly')],
-        [T('verb + {yíxià}'), T('{kàn} {yíxià}'), T('have a look')],
-      ],
-    },
-    {
-      caption: T('Verb, adverb, object — and where English would slip'),
-      head: [T('Slot'), T('Chinese'), T('Misplaced form')],
-      rows: [
-        [T('verb'), T('{wǒ} {mài}'), T('—')],
-        [T('adverb'), T('{mànmàn} {de}'), T('{mài} {mànmàn}')],
-        [T('object'), T('{zǒu}'), T('{mànmàn} {zǒu}')],
-      ],
-    },
+    { caption: T('The three ways of writing "de"'), head: [T('Character'), T('Pattern'), T('Example')], rows: [['的', T('description + de + noun'), '我的书 (wǒ de shū)'], ['地', T('manner + de + verb'), '慢慢地说 (mànmàn de shuō)'], ['得', T('verb + de + judgement'), '说得好 (shuō de hǎo)']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which form says "speaks well"?'),
-    options: [T('{好地说}'), T('{说得好}'), T('{说很快}'), T('{好说}')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('"You have spoken well" is:'), options: [T('你说得好 (nǐ shuō de hǎo)'), T('你好地说 (nǐ hǎo de shuō)'), T('你说好的 (nǐ shuō hǎo de)')], answer: 0, explanation: T('The judgement on the action comes after the verb, with {得} (de).') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "runs fast": 跑____快'),
-      answer: '得',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the particle to what it does'),
-      pairs: [
-        { a: T('{得}'), b: T('manner adverb, after the verb') },
-        { a: T('{很}'), b: T('the everyday "very", before the adjective') },
-        { a: T('{一下}'), b: T('"for a moment", after the verb') },
-        { a: T('{了}'), b: T('aspect, right after the verb') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {我得了一本书}, what is {得}?'),
-      options: [
-        T('a manner adverb'),
-        T('the main verb, "to get"'),
-        T('a negation particle'),
-        T('a possessive particle'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Choose among 的, 地 and 得: "慢慢___说" ("to speak slowly").'), answer: '地', hint: T('What follows the gap is a verb.'), explanation: T('Manner before the verb takes {地} (de).') },
+    { kind: 'choose', prompt: T('In {他跑得很快} (tā pǎo de hěn kuài), what does {得} (de) introduce?'), options: [T('how he runs'), T('where he runs to'), T('whom he runs with')], answer: 0, explanation: T('After {得} (de) comes the judgement: {很快} (hěn kuài) "very fast".') },
+    { kind: 'match', prompt: T('Match the phrase with its meaning.'), pairs: [{ a: '快快地听 (kuàikuài de tīng)', b: T('to listen quickly') }, { a: '跑得快 (pǎo de kuài)', b: T('to run fast') }, { a: '说得好 (shuō de hǎo)', b: T('to speak well') }, { a: '看一下 (kàn yīxià)', b: T('to have a look') }], answer: [0, 1, 2, 3], explanation: T('Before the verb, {地} (de); after it, {得} (de) or {一下} (yīxià).') },
   ],
 };

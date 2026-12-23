@@ -2,218 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 28,
-  section: T('Verb'),
-  title: T('Adverbs: the open class, {shèn} and the {-地} that turns into a noun'),
-  subtitle: T(
-    'Mandarin makes adverbs freely, and the character that makes them is the same one that names the ground',
-  ),
-  body: C(`
-## A class that does not close
+  title: T('Adverbs: {都} (dōu), {只} (zhǐ), {才} (cái), {常常} (chángcháng)'),
+  subtitle: T('都 · 也 · 只 · 才 · 又 · 常常'),
+  section: T('Adjectives and adverbs'),
+  bibleRef: ['PHP.4.4', '1CO.13.8', 'JHN.20.29', 'MAT.26.37'],
+  body: C(`The most common Chinese adverbs have a fixed place: after the subject and before the verb or adjective. They do not usually go to the end of the sentence.
 
-Noun, verb, adjective and adverb are the four open classes of the language: Mandarin creates a new word in them whenever it needs one, and the count does not close. The other classes are short and countable, and that is why they become tables. The adverb sits on the open side, and the proof is that half of the adverbs in the biblical text are a single syllable glued to an adjective or to a verb.
+## {都} (dōu) and {也} (yě)
 
-The adverb enters in two positions and only two. Before the adjective, it is degree: {hěn} {lěng}, {tài} {guì}, {zuì} {hǎo}. Before the verb, it is time or aspect: {wèi} {lái}, {yǐ} {qù}, {huò} {shì} {huò}. And there is a third position, after the verb, which exists for one thing alone.
+{都} (dōu) "all, both" gathers what came before: {他们都来} (tāmen dōu lái) "they are all coming". {也} (yě) is "also": {我也去} (wǒ yě qù) "I am going too". Together, {也} (yě) comes first: {他们也都来} (tāmen yě dōu lái).
 
-**The adverb enters before the verb or before the adjective. The manner {de} is the only one that enters after.**
+## {都} (dōu) with {不} (bù)
 
-## {-地}: the same sound, three jobs
+The order changes the meaning. {他们都不信} (tāmen dōu bù xìn) is "none of them believes". {他们不都信} (tāmen bù dōu xìn) is "not all of them believe".
 
-Mandarin has two pieces that sound alike and are not the same piece — the possessive particle and the manner adverb. The possessive particle is written {de}, with the character that means "target", and the manner adverb is written {dì}, with the character that means "place". Romanisation erases the difference, and that is why every explanation of adverbs in Mandarin sounds harder than it is: there are two pieces, and the writing says which is which.
+## {只} (zhǐ), {才} (cái) and {就} (jiù)
 
-**The manner {dì} does the same work the possessive particle does and sits in the same slot.** After the verb or the adjective, {dì}, then the complement. {zǒu} {de} {kuài}, {dào} {de} {zhí}, {gōng} {zuò} {de} {hǎo}. What changes is what the complement is: an adverb in the first case, a noun in the second. Without {dì} after the verb the sentence is wrong, and {zǒu kuài} is not Mandarin.
+{只} (zhǐ) is "only". {才} (cái) is "only then": in John 20:29 Thomas saw and {才信} (cái xìn). {就} (jiù) is "at once, then", the opposite of the delay in {才} (cái).
 
-The second job is the most surprising and the most useful. The same {dì} turns a verb or an adjective into a noun, with nothing changing position: {xīn} {dì} is "the place of the heart", that is, the heart; {jìng} {dì} is "the place of silence", that is, the mind; {fú} {dì} is "a place of happiness". Anyone who meets {xīndì} in a book and translates it as "the location of the heart" has read three words where there was one.
+## How often
 
-The third job is the ordinary noun: {dì} is the earth, the ground, the place. {quán} {dì} is "all the earth", {dì} {fāng} is "place", {tiān} {dì} is "heaven and earth". All three live in the same character, and what separates them is position: after a verb or an adjective it is a manner marker or a noun of action; on its own or before another noun it is the ground.
+{常常} (chángcháng) is "often, always", {又} (yòu) is "again", {永远} (yǒngyuǎn) is "forever".
 
-## One-syllable adverbs in the old text
+## How much
 
-Spoken Mandarin uses {hěn}, {tài} and {zuì}, and the Union Version uses almost none of the three: the bilingual translator of 1919 was translating into written Mandarin, and written Mandarin has other adverbs of degree. **Its "very" is {shèn}, its "rather" is {pō} and its "extremely" is {jí}.** All three are a single syllable, and not one of them is derived from anything: there is no verb inside and no noun inside.
-
-The temporal adverbs are the same case. {wèi} is "not yet", {yǐ} is "already", and both come glued to the verb: {wèi} {dào}, {yǐ} {jīng}. The two synchronise with negation: {bù} {wèi} {lái} is the "not yet", {bù} {yǐ} {qù} is the "no longer", and anyone who builds the sentence without them loses the information.
-
-The third group appears only in written text: {yì}, "also", and {fù}, "again", siblings of {yě} and {zài} in speech. And {huò}, which can be "perhaps" or "or", depending on what follows. These are what make an old text sound old, and none of them turns up in a conversation.
-
-## What the biblical text does without an adverb
-
-The practical finding is that the Union Version almost never uses the derived {-地}. Where the verb already says how, the adverb is redundant, and the bilingual translator knew it. Isaiah 6:3 writes {wàn jūn zhī Yēhéhuá chōngmǎn quán dì}: "the Lord of hosts fills the whole earth", with the verb {chōngmǎn}, "to fill", and no manner adverb at all, because {chōngmǎn} already contains its own.
-
-What he does use are the degree adverbs of the written register and the quantifiers, which are not adverbs and do the same work. Psalm 19:1 opens with {zhū tiān shùshuō Shén de róngyào}: {zhū} is "all the", the same work {fán} and {xián} do, and not one numeral enters the sentence. Proverbs 14:23 brings {fán} and {bì}: "everyone who toils and bears a burden will surely have food", and the adverb is {bì}, "surely", one syllable glued to the verb {yǒu}.
-
-The reading lesson is short and it holds for the whole Psalter: when the old translator writes a degree adverb, he is rendering a Hebrew intensifier and not adding a rhetorical shield. Recognising the word as an adverb, and not as a noun or a verb, is what leaves the sentence in Portuguese with the right strength.`),
+{很} (hěn), {甚} (shèn) and {极其} (jíqí) "extremely" go before the adjective; {极其} (jíqí) and {甚} (shèn) are literary.`),
   vocab: [
-    V('shèn', '甚', 'very, much more; degree adverb of written Mandarin (shèn)'),
-    V('pō', '颇', 'rather, fairly; degree adverb of written Mandarin (pō)'),
-    V('jí', '极', 'extremely; degree adverb (jí)'),
-    V('yì', '亦', 'also; adverb of written Mandarin, sibling of yě (yì)'),
-    V('fù', '复', 'again, once more; written Mandarin (fù)'),
-    V('huò', '或', 'perhaps, or; adverb of uncertainty (huò)'),
-    V('wèi', '未', 'not yet; temporal adverb (wèi)'),
-    V('yǐ', '已', 'already; temporal adverb (yǐ)'),
-    V('bì', '必', 'surely; adverb of necessity (bì)'),
-    V('xián', '咸', 'all, everyone; quantifier of written Mandarin (xián)'),
-    V('zhū', '诸', 'all the; plural quantifier of written Mandarin (zhū)'),
-    V('dì (modo)', '地', 'manner marker; same sound as the possessive particle (dì)'),
-    V('dì (nominalizador)', '地', 'turns a verb or an adjective into a noun (dì)'),
-    V('dì (lugar)', '地', 'earth, ground, place; the ordinary noun (dì)'),
-    V('xīndì', '心地', 'the heart; literally "place of the heart" (xīndì)'),
-    V('jìngdì', '境地', 'the mind, the state of spirit; "place of silence" (jìngdì)'),
+    V('都', '都', 'all, both (dōu)'),
+    V('也', '也', 'also (yě)'),
+    V('只', '只', 'only (zhǐ)'),
+    V('才', '才', 'only then (cái)'),
+    V('又', '又', 'again (yòu)'),
+    V('常常', '常常', 'often, always (chángcháng)'),
+    V('永远', '永远', 'forever (yǒngyuǎn)'),
+    V('极其', '极其', 'extremely (jíqí)'),
+    V('喜乐', '喜乐', 'joy, to rejoice (xǐlè)'),
+    V('难过', '难过', 'sad, distressed (nánguò)'),
+    V('止息', '止息', 'to cease (zhǐxī)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The adverb enters before the verb or before the adjective. The manner {de} is the only one that enters after.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'The possessive particle is written {de} and the manner adverb is written {dì}: same sound, different characters.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'After a verb or an adjective, {dì} makes a manner adverb or a noun of action; on its own, it is the earth.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{shèn}, {pō} and {jí} are the degree adverbs of written Mandarin, in place of {hěn}, {tài} and {zuì} of speech.',
-      ),
-    },
-    {
-      n: '5',
-      text: T('{wèi} and {yǐ} are temporal and come glued to the verb: {wèi dào}, {yǐ jīng}.'),
-    },
+    { n: '1', text: T('Subject + adverb + verb.') },
+    { n: '2', text: T('{都不} (dōu bù): none. {不都} (bù dōu): not all.') },
+    { n: '3', text: T('When they come together, the order is {也} (yě) + {都} (dōu).') },
   ],
   notes: [
-    {
-      label: T('The {-地} the old text does not use'),
-      text: T(
-        'The derived suffix {-地} is productive in speech and almost absent from the Union Version. The reason is not poverty: it is register. The bilingual translator of 1919 was rendering Hebrew into written Mandarin, and in that register the verb {chōngmǎn} already contains its own adverb. Where Greek puts a participle, Mandarin writes a verb and nothing else.',
-      ),
-    },
-    {
-      label: T('Quantifiers that are not numerals'),
-      text: T(
-        '{zhū}, {xián}, {fán} and {jiē} say "all" with no numeral at all: there is no {yī}, no {liǎng}, no classifier. They are written Mandarin alternative to the numeral phrase, and they turn up where Hebrew has a plural that is not a number.',
-      ),
-    },
+    { label: T('Repeating for force'), text: T('{常} (cháng) and {常常} (chángcháng) mean almost the same. Other adverbs are born from repetition, such as {慢慢} (mànmàn) "slowly" and {快快} (kuàikuài) "quickly".') },
   ],
   examples: [
-    { text: '慢慢地走', gloss: T('mànmàn de zǒu — to walk slowly: {dì} of manner') },
-    {
-      text: '心地',
-      gloss: T('xīndì — the heart; literally "place of the heart", with {dì} as nominaliser'),
-    },
-    {
-      text: '萬軍之耶和華充滿全地',
-      gloss: T(
-        'wàn jūn zhī Yēhéhuá chōngmǎn quán dì — the Lord of hosts fills the whole earth (Isa 6:3): no manner adverb',
-      ),
-    },
-    {
-      text: '諸天述說神的榮耀',
-      gloss: T(
-        'zhū tiān shùshuō Shén de róngyào — the heavens declare the glory of God (Ps 19:1): {zhū} is "all the"',
-      ),
-    },
-    { text: '必', gloss: T('bì — surely, necessarily: an adverb glued to the verb {yǒu}') },
-    {
-      text: '尚',
-      gloss: T('shàng — still, yet; adverb of written Mandarin, sibling of {hái} in speech'),
-    },
-    {
-      text: '境',
-      gloss: T('jìng — boundary, territory; in {jìngdì} it means "state of spirit", not place'),
-    },
+    { text: '你们要靠主常常喜乐。', translit: 'Nǐmen yào kào Zhǔ chángcháng xǐlè.', gloss: T('Rejoice in the Lord always.') },
+    { text: '爱是永不止息。', translit: 'Ài shì yǒng bù zhǐxī.', gloss: T('Love never ceases.') },
+    { text: '你因看见了我才信；那没有看见就信的有福了。', translit: 'Nǐ yīn kànjiàn le wǒ cái xìn; nà méiyǒu kànjiàn jiù xìn de yǒu fú le.', gloss: T('You believed only because you saw me; blessed are those who believe without seeing.') },
+    { text: '就忧愁起来，极其难过', translit: 'jiù yōuchóu qǐlái, jíqí nánguò', gloss: T('he began to grieve and was deeply distressed') },
   ],
   tables: [
-    {
-      caption: T('One character, three jobs'),
-      head: [T('Job'), T('What it does'), T('Example'), T('Gloss')],
-      rows: [
-        [
-          T('manner adverb'),
-          T('says how the verb happens'),
-          T('{zǒu} {de} {kuài}'),
-          T('runs fast'),
-        ],
-        [
-          T('noun of action'),
-          T('turns a verb or an adjective into a noun'),
-          T('{xīndì}, {jìngdì}'),
-          T('the heart; the mind'),
-        ],
-        [T('noun'), T('names the earth and the place'), T('{quán} {dì}'), T('all the earth')],
-      ],
-    },
-    {
-      caption: T('Degree adverbs: those of speech and those of the text'),
-      head: [T('Adverb'), T('Register'), T('Enters'), T('Example')],
-      rows: [
-        [T('{hěn}'), T('speech'), T('before the adjective'), T('{hěn} {lěng}')],
-        [T('{tài}'), T('speech and writing'), T('before the adjective'), T('{tài} {guì le}')],
-        [T('{zuì}'), T('speech and writing'), T('before the adjective'), T('{zuì} {hǎo}')],
-        [T('{shèn}'), T('written'), T('before the adjective or the verb'), T('{shèn} {cháng}')],
-        [T('{pō}'), T('written'), T('before the adjective'), T('{pō} {wēn}')],
-        [T('{jí}'), T('written'), T('before the adjective'), T('{jí} {zhòng}')],
-      ],
-    },
-    {
-      caption: T('Quantifiers that dispense with the numeral'),
-      head: [T('Word'), T('Meaning'), T('Example')],
-      rows: [
-        [T('{zhū}'), T('all the, with a plural'), T('{zhū} {tiān} all the heavens')],
-        [T('{xián}'), T('all, without a plural'), T('{xián} {wú} {liǎngzhǎng}')],
-        [T('{fán}'), T('everyone, everything that'), T('{fán} {yǒu} {xuèqì de rén}')],
-        [T('{jiē}'), T('all; closes the pair with {fán}'), T('{fán} … {jiē}')],
-      ],
-    },
+    { caption: T('The place of the adverb'), head: [T('Subject'), T('Adverb'), T('Verb'), T('Meaning')], rows: [['他们 (tāmen)', '都 (dōu)', '来 (lái)', T('they all come')], ['我 (wǒ)', '也 (yě)', '去 (qù)', T('I am going too')], ['他 (tā)', '常常 (chángcháng)', '哭 (kū)', T('he often weeps')], ['他们 (tāmen)', '都不 (dōu bù)', '信 (xìn)', T('none of them believes')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {心地}, what is the {dì} doing?'),
-    options: [
-      T('it turns the noun {xīn} into a noun of place: "the place of the heart"'),
-      T('it marks the manner adverb after the verb'),
-      T('it says the noun is possessive'),
-      T('it marks the negation of the verb'),
-    ],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('{他们不都信} (tāmen bù dōu xìn) means:'), options: [T('none of them believes'), T('not all of them believe'), T('they all believe')], answer: 1, explanation: T('{不} (bù) before {都} (dōu) negates the "all". For "none" the order is {都不} (dōu bù).') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T(
-        'Complete with the degree adverb of written Mandarin: 我____想他, I miss him very much',
-      ),
-      answer: '甚',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the adverb to what it is'),
-      pairs: [
-        { a: T('{shèn}'), b: T('degree, written Mandarin') },
-        { a: T('{wèi}'), b: T('temporal: not yet') },
-        { a: T('{bì}'), b: T('necessity: surely') },
-        { a: T('{dì}'), b: T('turns a verb or an adjective into a noun') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {萬軍之耶和華充滿全地}, where is the manner adverb?'),
-      options: [
-        T('there is none: the verb {chōngmǎn} already says how'),
-        T('it is in {quán}, before the noun'),
-        T('it is in {wàn}, before the numeral'),
-        T('it comes after {chōngmǎn}'),
-      ],
-      answer: 0,
-    },
+    { kind: 'fill', prompt: T('Fill in "also": "我爱他，他___爱我。" ("I love him, and he also loves me.")'), answer: '也', hint: T('One character; it pairs with {虽然} (suīrán) in other sentences.'), explanation: T('{也} (yě) stands after the subject {他} (tā) and before the verb.') },
+    { kind: 'choose', prompt: T('Where do you put {常常} (chángcháng) in {他哭} (tā kū)?'), options: [T('after 哭 (kū)'), T('between 他 (tā) and 哭 (kū)'), T('in place of 哭 (kū)')], answer: 1, explanation: T('The adverb comes after the subject and before the verb: {他常常哭} (tā chángcháng kū).') },
+    { kind: 'match', prompt: T('Match the adverb with its meaning.'), pairs: [{ a: '才 (cái)', b: T('only then') }, { a: '又 (yòu)', b: T('again') }, { a: '永远 (yǒngyuǎn)', b: T('forever') }, { a: '极其 (jíqí)', b: T('extremely') }], answer: [0, 1, 2, 3], explanation: T('The first three speak of time; {极其} (jíqí) speaks of degree.') },
   ],
 };

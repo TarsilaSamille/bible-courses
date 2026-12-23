@@ -2,214 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 15,
-  title: T('Pronomes pessoais'),
-  subtitle: T('ἐγώ, σύ, αὐτός: ênfase e os três papéis de αὐτός'),
-  section: T('Pronomes'),
-  body: C(`## Por que pronome, se o verbo já diz?
+  title: T('Os pronomes pessoais'),
+  subtitle: T('ἐγώ, σύ, αὐτός'),
+  section: T('Os pronomes'),
+  bibleRef: ['JHN.15.16', '1CO.12.5', '1TH.4.16', 'JHN.1.5'],
+  body: C(`Os pronomes também têm casos.
 
-Em grego, {λέγω} já significa «eu digo» e {λέγεις} já significa «tu dizes» — o pronome explícito é redundante para a gramática. Por isso, sempre que {ἐγώ} ou {σύ} aparecem como sujeito, há ênfase ou contraste: {σὺ εἶ ὁ υἱός μου} «TU és o meu filho» (Mc 1.11, no batismo), {ἐγὼ οὐκ εἰμὶ ἄξιος} «EU não sou digno» (Mt 3.11). O pronome é um holofote: onde ele cai, está o foco.
+## Eu e tu
 
-A mesma lógica vale para {ἐγώ εἰμι} «EU SOU» (Jo 8.58) — com ou sem predicado, a fórmula evoca o Nome divino de Êxodo 3.14 na Septuaginta ({ἐγώ εἰμι ὁ ὤν}). Reconhecer a ênfase é metade da exegese desses versos.
+{ἐγώ} «eu» tem {μου} «meu, de mim», {μοι} «a mim», {με} «me». {σύ} «tu» tem {σου}, {σοι}, {σε}. As formas {ἐμοῦ}, {ἐμοί}, {ἐμέ}, e também {σοῦ}, {σοί}, {σέ} com acento, dão mais força e são comuns depois de preposição.
 
-## ἐγώ e σύ: tônicas e enclíticas
+## Nós e vós
 
-Os pronomes de 1ª e 2ª pessoa têm formas tônicas (com acento próprio, enfáticas) e formas enclíticas curtas (sem acento, apoiadas na palavra anterior). {ἐμοῦ} × {μου}, {ἐμοί} × {μοι}, {ἐμέ} × {με}; {σοῦ} × {σου}, {σοί} × {σοι}, {σέ} × {σε}.
+{ἡμεῖς} «nós» e {ὑμεῖς} «vós» só diferem na primeira letra. {η} é «nós», {υ} é «vós»: {ἡμῶν} «nosso», {ὑμῶν} «vosso».
 
-Na prática do Novo Testamento, as enclíticas dominam como possessivos e objetos: {ὁ υἱός μου} «o meu filho», {λέγω σοι} «digo-te», {μετὰ σοῦ} «contigo». As tônicas aparecem em contraste ({σὺ λέγεις} «És TU que dizes», Jo 18.37), depois de preposições enfáticas e em paralelismos. Regra prática: enclítica = uso neutro; tônica = atenção.
+## O possessivo
 
-O plural ({ἡμεῖς}, {ὑμεῖς}) segue a mesma lógica, com formas plenas em todos os casos: {ἡμῶν} «nosso», {ὑμῖν} «a vós», {ἡμᾶς} «a nós». O Pai-Nosso usa o possessivo ({Πάτερ ἡμῶν}); já {ὑμεῖς} enfático abre contrastes como Mt 5.13 ({ὑμεῖς ἐστε τὸ ἅλας} «VÓS sois o sal»).
+Para «meu pai» o grego diz «o pai de mim»: {ὁ πατήρ μου}.
 
-## αὐτός em três papéis
+## Os três usos de {αὐτός}
 
-{αὐτός} é o coringa pronominal, com três empregos distintos que a posição revela. Primeiro, adjetivo intensivo junto a substantivo articulado: {αὐτὸς ὁ κύριος} «o PRÓPRIO Senhor» (1Ts 4.16), {αὐτὸς ἐγώ} «eu MESMO».
+Sozinho, fora do nominativo, {αὐτός} é o nosso «ele, ela»: {αὐτόν} «o», {αὐτῇ} «a ela», {αὐτοῦ} «dele». Junto de um nome, mas sem artigo logo antes, é «mesmo, em pessoa»: {αὐτὸς ὁ κύριος} «o próprio Senhor». Logo depois do artigo, é «o mesmo»: {ὁ αὐτὸς κύριος} «o mesmo Senhor».
 
-Segundo, pronome de 3ª pessoa nos casos oblíquos (o grego não tem «ele» no nominativo — usa {ἐκεῖνος} ou o artigo): {αὐτόν} «a ele», {αὐτῇ} «a ela», {αὐτῶν} «deles». {εἶδεν αὐτόν} «viu-o»; {μετ᾽ αὐτῶν} «com eles».
+## O gênero segue a palavra
 
-Terceiro, com artigo, significa «o mesmo»: {ὁ αὐτὸς} «o mesmo» (1Co 1.10, {τὸ αὐτὸ λέγητε} «digais a mesma coisa»), {ἐπὶ τὸ αὐτό} «juntos, no mesmo lugar» (At 2.1). Três posições, três sentidos — e a confusão entre eles é a armadilha clássica deste capítulo.`),
+{αὐτό} em João 1:5 retoma {τὸ φῶς}, neutro, embora em português se diga «ela», a luz.`),
   vocab: [
-    V('ἐγώ', 'ἐγώ', 'eu (ênfase)'),
-    V('ἐμοῦ', 'ἐγώ', 'de mim (tônica)'),
-    V('μου', 'ἐγώ', 'meu, me'),
-    V('μοι', 'ἐγώ', 'a mim, me'),
-    V('ἡμεῖς', 'ἐγώ', 'nós'),
-    V('ἡμῶν', 'ἐγώ', 'nosso, de nós'),
-    V('σύ', 'σύ', 'tu (ênfase)'),
-    V('σοῦ', 'σύ', 'de ti (tônica)'),
-    V('σου', 'σύ', 'teu, te'),
-    V('σοι', 'σύ', 'a ti'),
-    V('αὐτός', 'αὐτός', 'o próprio, mesmo'),
-    V('αὐτόν', 'αὐτός', 'a ele, o'),
-    V('αὐτῶν', 'αὐτός', 'deles'),
-    V('ἑαυτόν', 'ἑαυτοῦ', 'a si mesmo'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em «σὺ εἶ ὁ υἱός μου» (Mc 1.11), o «σύ» explícito indica…'),
-    options: [
-      T('Ênfase solene («TU és»)'),
-      T('Erro de concordância'),
-      T('Plural majestático'),
-      T('Sujeito indeterminado'),
-    ],
-    answer: 0,
-    hint: T('Verbo + pronome explícito = holofote — regra §1.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete a enclítica possessiva: ὁ υἱός ___ («o meu filho»).'),
-      answer: 'μου',
-      hint: T('Genitivo enclítico de ἐγώ: Tabela 1.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('«ὁ αὐτὸς λόγος» significa…'),
-      options: [
-        T('A mesma palavra'),
-        T('A própria palavra (intensivo)'),
-        T('Ele disse a palavra'),
-        T('A palavra dele'),
-      ],
-      answer: 0,
-      hint: T('Com artigo antes: «o mesmo» — regra §5.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada forma de αὐτός ao seu papel.'),
-      pairs: [
-        { a: 'αὐτὸς ὁ κύριος', b: 'intensivo' },
-        { a: 'εἶδεν αὐτόν', b: 'pronome' },
-        { a: 'τὸ αὐτό', b: '«o mesmo»' },
-        { a: 'μετ᾽ αὐτῶν', b: 'pronome' },
-      ],
-      answer: [
-        { 0: '0', 1: '-', 2: '0' },
-        { 0: '1', 1: '-', 2: '1' },
-        { 0: '2', 1: '-', 2: '2' },
-        { 0: '3', 1: '-', 2: '3' },
-      ],
-    },
+    V('ἡμεῖς', 'ἡμεῖς', 'nós'),
+    V('ὑμεῖς', 'ὑμεῖς', 'vós, vocês'),
+    V('αὐτός', 'αὐτός', 'ele; mesmo'),
+    V('μου', 'ἐγώ', 'meu, de mim'),
+    V('σε', 'σύ', 'te'),
+    V('ἐκλέγομαι', 'ἐκλέγομαι', 'escolher'),
+    V('καταλαμβάνω', 'καταλαμβάνω', 'alcançar, dominar'),
+    V('οὕτως', 'οὕτως', 'assim'),
+    V('πρός', 'πρός', 'para, junto de (com acusativo)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Pronome explícito como sujeito = ênfase ou contraste. Sem ênfase, o verbo sozinho basta.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Enclíticas ({μου}, {σου}, {με}, {σε}) = uso neutro (posse, objeto). Tônicas ({ἐμοῦ}, {σοί}) = atenção e contraste.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('αὐτός sem artigo + substantivo articulado = «o próprio» ({αὐτὸς ὁ κύριος}).'),
-    },
-    {
-      n: '4',
-      text: T('αὐτός nos oblíquos sem artigo por perto = pronome «ele/ela» ({αὐτόν}, {αὐτῶν}).'),
-    },
-    {
-      n: '5',
-      text: T('ὁ αὐτός (com artigo) = «o mesmo» ({ἐπὶ τὸ αὐτό} «juntos»). A posição decide tudo.'),
-    },
+    { n: '1', text: T('{ἡμ-} é «nós»; {ὑμ-} é «vós».') },
+    { n: '2', text: T('Pronome sujeito aparece para destacar ou contrastar.') },
+    { n: '3', text: T('{αὐτὸς ὁ}: «o próprio». {ὁ αὐτός}: «o mesmo».') },
   ],
   notes: [
-    {
-      label: T('Fonética:'),
-      text: T(
-        'Enclíticas ganham acento quando a palavra anterior é oxítona ou quando duas enclíticas se empilham ({ἄκουσόν μου} «ouve-me»). Os editores marcam esses acentos — não os confunda com formas tônicas.',
-      ),
-    },
-    {
-      label: T('Reflexivo:'),
-      text: T(
-        'Para «a si mesmo», o grego compõe {ἑαυτόν} (αὐτός + prefixo reflexivo): {ἑαυτὸν ἐταπείνωσεν} «humilhou-se a si mesmo» (Fp 2.8). O cap. 26 (demonstrativos) completa o quadro pronominal.',
-      ),
-    },
+    { label: T('{Αὐτός} como sujeito'), text: T('No nominativo e sem nome, {αὐτός} dá destaque: «ele mesmo» ou apenas «ele», com força. Em 1 João 4:19, {αὐτὸς πρῶτος ἠγάπησεν ἡμᾶς} é «ele nos amou primeiro».') },
   ],
   examples: [
-    { text: '{σὺ εἶ ὁ υἱός μου}', gloss: T('tu és o meu filho (ênfase; Mc 1.11)') },
-    { text: '{ἐγώ εἰμι}', gloss: T('EU SOU (Jo 8.58; fórmula divina)') },
-    { text: '{ὑμεῖς ἐστε τὸ ἅλας}', gloss: T('vós sois o sal (contraste; Mt 5.13)') },
-    { text: '{ὁ υἱός μου}', gloss: T('o meu filho (enclítica possessiva)') },
-    { text: '{λέγω σοι}', gloss: T('digo-te (objeto enclítico)') },
-    { text: '{αὐτὸς ὁ κύριος}', gloss: T('o próprio Senhor (intensivo; 1Ts 4.16)') },
-    { text: '{εἶδεν αὐτόν}', gloss: T('viu-o (pronome oblíquo)') },
-    { text: '{μετ᾽ αὐτῶν}', gloss: T('com eles (genitivo plural)') },
-    { text: '{τὸ αὐτὸ λέγητε}', gloss: T('digais a mesma coisa (1Co 1.10)') },
-    { text: '{ἐπὶ τὸ αὐτό}', gloss: T('juntos, no mesmo lugar (At 2.1)') },
+    { text: 'οὐχ ὑμεῖς με ἐξελέξασθε, ἀλλ’ ἐγὼ ἐξελεξάμην ὑμᾶς', translit: 'ouch hymeis me exelexasthe, all’ egō exelexamēn hymas', gloss: T('Não fostes vós que me escolhestes; fui eu que vos escolhi.') },
+    { text: 'ὁ αὐτὸς κύριος', translit: 'ho autos kyrios', gloss: T('o mesmo Senhor') },
+    { text: 'αὐτὸς ὁ κύριος … καταβήσεται ἀπ’ οὐρανοῦ', translit: 'autos ho kyrios … katabēsetai ap’ ouranou', gloss: T('O próprio Senhor descerá do céu.') },
+    { text: 'ἡ σκοτία αὐτὸ οὐ κατέλαβεν', translit: 'hē skotia auto ou katelaben', gloss: T('A escuridão não a dominou.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — ἐγώ (1ª pessoa)'),
-      head: [
-        T('Caso'),
-        { 0: 'S', 1: 'g', 2: '.', 3: ' ', 4: 't', 5: 'ô', 6: 'n', 7: 'i', 8: 'c', 9: 'a' },
-        {
-          0: 'S',
-          1: 'g',
-          2: '.',
-          3: ' ',
-          4: 'e',
-          5: 'n',
-          6: 'c',
-          7: 'l',
-          8: 'í',
-          9: 't',
-          10: 'i',
-          11: 'c',
-          12: 'a',
-        },
-        T('Plural'),
-      ],
-      rows: [
-        [T('Nominativo'), '{ἐγώ}', '—', '{ἡμεῖς}'],
-        [T('Genitivo'), '{ἐμοῦ}', '{μου}', '{ἡμῶν}'],
-        [T('Dativo'), '{ἐμοί}', '{μοι}', '{ἡμῖν}'],
-        [T('Acusativo'), '{ἐμέ}', '{με}', '{ἡμᾶς}'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — σύ (2ª pessoa)'),
-      head: [
-        T('Caso'),
-        { 0: 'S', 1: 'g', 2: '.', 3: ' ', 4: 't', 5: 'ô', 6: 'n', 7: 'i', 8: 'c', 9: 'a' },
-        {
-          0: 'S',
-          1: 'g',
-          2: '.',
-          3: ' ',
-          4: 'e',
-          5: 'n',
-          6: 'c',
-          7: 'l',
-          8: 'í',
-          9: 't',
-          10: 'i',
-          11: 'c',
-          12: 'a',
-        },
-        T('Plural'),
-      ],
-      rows: [
-        [T('Nominativo'), '{σύ}', '—', '{ὑμεῖς}'],
-        [T('Genitivo'), '{σοῦ}', '{σου}', '{ὑμῶν}'],
-        [T('Dativo'), '{σοί}', '{σοι}', '{ὑμῖν}'],
-        [T('Acusativo'), '{σέ}', '{σε}', '{ὑμᾶς}'],
-      ],
-    },
-    {
-      caption: T('Tabela 3 — αὐτός (declina como adjetivo 2-1-2)'),
-      head: [T('Caso'), T('Masc.'), T('Fem.'), T('Neutro')],
-      rows: [
-        [T('Nominativo'), '{αὐτός}', '{αὐτή}', '{αὐτό}'],
-        [T('Genitivo'), '{αὐτοῦ}', '{αὐτῆς}', '{αὐτοῦ}'],
-        [T('Dativo'), '{αὐτῷ}', '{αὐτῇ}', '{αὐτῷ}'],
-        [T('Acusativo'), '{αὐτόν}', 'αὐτήν', '{αὐτό}'],
-      ],
-    },
+    { caption: T('Os pronomes pessoais'), head: [T('Caso'), T('eu'), T('tu'), T('nós'), T('vós')], rows: [[T('nominativo'), 'ἐγώ', 'σύ', 'ἡμεῖς', 'ὑμεῖς'], [T('genitivo'), 'ἐμοῦ, μου', 'σοῦ, σου', 'ἡμῶν', 'ὑμῶν'], [T('dativo'), 'ἐμοί, μοι', 'σοί, σοι', 'ἡμῖν', 'ὑμῖν'], [T('acusativo'), 'ἐμέ, με', 'σέ, σε', 'ἡμᾶς', 'ὑμᾶς']] },
+    { caption: T('αὐτός: ele, ela, isso'), head: [T('Caso'), T('Masculino'), T('Feminino'), T('Neutro')], rows: [[T('nominativo singular'), 'αὐτός', 'αὐτή', 'αὐτό'], [T('genitivo singular'), 'αὐτοῦ', 'αὐτῆς', 'αὐτοῦ'], [T('dativo singular'), 'αὐτῷ', 'αὐτῇ', 'αὐτῷ'], [T('acusativo singular'), 'αὐτόν', 'αὐτήν', 'αὐτό'], [T('nominativo plural'), 'αὐτοί', 'αὐταί', 'αὐτά'], [T('genitivo plural'), 'αὐτῶν', 'αὐτῶν', 'αὐτῶν'], [T('dativo plural'), 'αὐτοῖς', 'αὐταῖς', 'αὐτοῖς'], [T('acusativo plural'), 'αὐτούς', 'αὐτάς', 'αὐτά']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{ὁ αὐτὸς λόγος} quer dizer:'), options: [T('a mesma palavra'), T('a palavra dele'), T('a própria palavra, em si')], answer: 0, explanation: T('Logo depois do artigo, {αὐτός} é «o mesmo». «A palavra em si» seria {αὐτὸς ὁ λόγος}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com «nosso», genitivo de {ἡμεῖς}: «ὁ πατὴρ ___».'), answer: 'ἡμῶν', hint: T('O final é o do genitivo plural.'), explanation: T('{ἡμῶν} é «de nós». Com {υ}, {ὑμῶν}, seria «de vós».') },
+    { kind: 'choose', prompt: T('Em {ἡ σκοτία αὐτὸ οὐ κατέλαβεν}, {αὐτό} retoma:'), options: [T('τὸ φῶς'), T('ἡ σκοτία'), T('ὁ λόγος')], answer: 0, explanation: T('{αὐτό} é neutro, e o único nome neutro entre os três é {φῶς}.') },
+    { kind: 'match', prompt: T('Ligue o pronome ao sentido.'), pairs: [{ a: 'μοι', b: T('a mim') }, { a: 'ἡμῖν', b: T('a nós') }, { a: 'ὑμῖν', b: T('a vós') }, { a: 'αὐτῇ', b: T('a ela') }], answer: [0, 1, 2, 3], explanation: T('Todos são dativos, o caso de «a quem».') },
   ],
 };

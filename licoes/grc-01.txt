@@ -1,0 +1,1021 @@
+@@ nome O nome e o artigo | Nouns and the article | El nombre y el artículo
+@@ verbo O verbo | The verb | El verbo
+@@ pron Os pronomes | Pronouns | Los pronombres
+@@ sint A frase | The sentence | La frase
+@@ leit Leituras | Readings | Lecturas
+
+# O alfabeto e os sinais | The alphabet and the marks | El alfabeto y los signos
+~ α β γ δ ε … ω
+@ nome
+% JHN.1.1, MAT.1.1, REV.22.13
+<pt
+O grego do Novo Testamento tem 24 letras. Várias você já conhece: {α}, {ε}, {ι}, {κ}, {ο}, {τ}.
+
+## Letras que enganam
+
+O {ρ} é r, não p. O {ν} é n, não v. O {η} é um «e» longo, e o {ω} é um «o» longo. O s tem duas formas: {σ} no começo e no meio, {ς} no fim da palavra. As duas aparecem em {σοφός} (sophos) «sábio».
+
+## Os sons
+
+Há mais de um modo de pronunciar. Aqui se segue o escolar: {θ} soa como o «th» inglês de «think», {φ} como f, {χ} como o «j» espanhol, e {γ} como em «gato». Antes de outro {γ}, de {κ} ou de {χ}, o {γ} soa como n: {ἄγγελος} (angelos) «anjo, mensageiro».
+
+## Os espíritos
+
+Palavra que começa por vogal leva um sinal. O espírito brando não tem som: {ἀρχή} (archē) «princípio». O áspero vale um h aspirado: {ἁμαρτία} (hamartia) «pecado». No ditongo, o sinal fica na segunda vogal: {εὐαγγέλιον} (euangelion) «evangelho».
+
+## Acentos e pontuação
+
+O agudo {ά}, o grave {ὰ} e o circunflexo {ᾶ} mostram a sílaba forte. O ponto e vírgula grego é o nosso ponto de interrogação, e o ponto no alto equivale a dois-pontos ou ponto e vírgula.
+>
+<en
+New Testament Greek has 24 letters. You already know several: {α}, {ε}, {ι}, {κ}, {ο}, {τ}.
+
+## Letters that mislead
+
+{ρ} is r, not p. {ν} is n, not v. {η} is a long "e", and {ω} is a long "o". The letter s has two shapes: {σ} at the start and in the middle, {ς} at the end of a word. Both appear in {σοφός} (sophos) "wise".
+
+## The sounds
+
+There is more than one way to pronounce Greek. This is the classroom way: {θ} sounds like "th" in "think", {φ} like f, {χ} like "ch" in Scottish "loch", and {γ} like "g" in "go". Before another {γ}, before {κ} or {χ}, {γ} sounds like n: {ἄγγελος} (angelos) "angel, messenger".
+
+## The breathings
+
+A word that begins with a vowel carries a mark. The smooth breathing has no sound: {ἀρχή} (archē) "beginning". The rough breathing is an h: {ἁμαρτία} (hamartia) "sin". On a diphthong the mark sits on the second vowel: {εὐαγγέλιον} (euangelion) "gospel".
+
+## Accents and punctuation
+
+The acute {ά}, the grave {ὰ} and the circumflex {ᾶ} show the stressed syllable. The Greek semicolon is our question mark, and the raised dot works like a colon or a semicolon.
+>
+<es
+El griego del Nuevo Testamento tiene 24 letras. Varias ya las conoces: {α}, {ε}, {ι}, {κ}, {ο}, {τ}.
+
+## Letras que engañan
+
+La {ρ} es r, no p. La {ν} es n, no v. La {η} es una «e» larga, y la {ω} es una «o» larga. La s tiene dos formas: {σ} al comienzo y en medio, {ς} al final de la palabra. Las dos aparecen en {σοφός} (sophos) «sabio».
+
+## Los sonidos
+
+Hay más de un modo de pronunciar. Aquí se sigue el escolar: {θ} suena como la «z» de España, {φ} como f, {χ} como la «j», y {γ} como en «gato». Ante otra {γ}, ante {κ} o {χ}, la {γ} suena como n: {ἄγγελος} (angelos) «ángel, mensajero».
+
+## Los espíritus
+
+La palabra que empieza por vocal lleva un signo. El espíritu suave no tiene sonido: {ἀρχή} (archē) «principio». El áspero vale una h aspirada: {ἁμαρτία} (hamartia) «pecado». En el diptongo, el signo va sobre la segunda vocal: {εὐαγγέλιον} (euangelion) «evangelio».
+
+## Acentos y puntuación
+
+El agudo {ά}, el grave {ὰ} y el circunflejo {ᾶ} muestran la sílaba fuerte. El punto y coma griego es nuestro signo de interrogación, y el punto alto equivale a dos puntos o a punto y coma.
+>
+v λόγος: palavra | word | palabra
+v θεός: Deus | God | Dios
+v ἀρχή: princípio | beginning | principio
+v ἄγγελος: anjo, mensageiro | angel, messenger | ángel, mensajero
+v ἁμαρτία: pecado | sin | pecado
+v εὐαγγέλιον: evangelho, boa notícia | gospel, good news | evangelio, buena noticia
+v σοφός: sábio | wise | sabio
+v βίβλος: livro | book | libro
+v καί: e | and | y
+r {ς} fica no fim da palavra; nas outras posições usa-se {σ}. | {ς} stands at the end of a word; elsewhere use {σ}. | {ς} va al final de la palabra; en las demás posiciones se usa {σ}.
+r Espírito áspero {ἁ}: h aspirado. Espírito brando {ἀ}: sem som. | Rough breathing {ἁ}: an h. Smooth breathing {ἀ}: no sound. | Espíritu áspero {ἁ}: h aspirada. Espíritu suave {ἀ}: sin sonido.
+r {γγ} se lê «ng», como em {ἄγγελος}. | {γγ} is read "ng", as in {ἄγγελος}. | {γγ} se lee «ng», como en {ἄγγελος}.
+n O iota debaixo da letra | The iota under the letter | La iota debajo de la letra :: Em {ᾳ}, {ῃ} e {ῳ} há um iota pequeno embaixo da vogal. Não se pronuncia nessa leitura escolar, e por isso a romanização não o mostra: {ἀρχῇ} (archē). Mas ele distingue formas e deve ser lido com os olhos. | In {ᾳ}, {ῃ} and {ῳ} there is a small iota under the vowel. It is not pronounced in this classroom reading, so the romanization leaves it out: {ἀρχῇ} (archē). But it tells forms apart, so look for it. | En {ᾳ}, {ῃ} y {ῳ} hay una iota pequeña debajo de la vocal. No se pronuncia en esta lectura escolar, y por eso la romanización no la muestra: {ἀρχῇ} (archē). Pero distingue formas, así que conviene fijarse en ella.
+x Ἐν ἀρχῇ ἦν ὁ λόγος [JHN.1.1] :: en archē ēn ho logos :: No princípio era a Palavra. | In the beginning was the Word. | En el principio era la Palabra.
+x Βίβλος γενέσεως Ἰησοῦ Χριστοῦ [MAT.1.1] :: biblos geneseōs Iēsou Christou :: Livro da origem de Jesus Cristo | Book of the origin of Jesus Christ | Libro del origen de Jesucristo
+x ἡ ἀρχὴ καὶ τὸ τέλος [REV.22.13] :: hē archē kai to telos :: o princípio e o fim | the beginning and the end | el principio y el fin
+t As 24 letras | The 24 letters | Las 24 letras
+h Letra | Letter | Letra || Nome | Name | Nombre || Romanização | Romanization | Romanización
+- Α α || alfa | alpha | alfa || a
+- Β β || beta || b
+- Γ γ || gama | gamma | gamma || g
+- Δ δ || delta || d
+- Ε ε || épsilon | epsilon | épsilon || e
+- Ζ ζ || zeta || z
+- Η η || eta || ē
+- Θ θ || teta | theta | theta || th
+- Ι ι || iota || i
+- Κ κ || capa | kappa | kappa || k
+- Λ λ || lambda || l
+- Μ μ || mi | mu | mi || m
+- Ν ν || ni | nu | ni || n
+- Ξ ξ || csi | xi | xi || x
+- Ο ο || ômicron | omicron | ómicron || o
+- Π π || pi || p
+- Ρ ρ || rô | rho | rho || r, rh
+- Σ σ ς || sigma || s
+- Τ τ || tau || t
+- Υ υ || ípsilon | upsilon | ípsilon || y, u
+- Φ φ || fi | phi | fi || ph
+- Χ χ || qui | chi | ji || ch
+- Ψ ψ || psi || ps
+- Ω ω || ômega | omega | omega || ō
+t Os ditongos comuns | Common diphthongs | Los diptongos comunes
+h Ditongo | Diphthong | Diptongo || Romanização | Romanization | Romanización || Som aproximado | Approximate sound | Sonido aproximado
+- αι || ai || ai de «pai» | "ai" in "aisle" | ai de «aire»
+- ει || ei || ei de «lei» | "ei" in "eight" | ei de «rey»
+- οι || oi || oi de «foi» | "oi" in "oil" | oi de «hoy»
+- αυ || au || au de «mau» | "ow" in "cow" | au de «causa»
+- ευ || eu || eu de «meu» | "e" + "oo", run together | eu de «deuda»
+- ου || ou || u de «luz» | "oo" in "food" | u de «luz»
+? Qual destas palavras começa com som de h? | Which of these words begins with an h sound? | ¿Cuál de estas palabras empieza con sonido de h? :: ἁμαρτία ;; ἀρχή ;; ἄγγελος :: {ἁμαρτία} tem o espírito áspero sobre o alfa; as outras duas têm o brando, que não soa. | {ἁμαρτία} has the rough breathing on the alpha; the other two have the smooth one, which is silent. | {ἁμαρτία} tiene el espíritu áspero sobre la alfa; las otras dos tienen el suave, que no suena.
+_ Escreva em letras latinas a palavra {λόγος}: ___ | Write the word {λόγος} in Latin letters: ___ | Escribe en letras latinas la palabra {λόγος}: ___ :: logos :: Cinco letras, uma para cada letra grega. | Five letters, one for each Greek letter. | Cinco letras, una por cada letra griega. :: {λ} l, {ό} o, {γ} g, {ο} o, {ς} s: {λόγος} «palavra». | {λ} l, {ό} o, {γ} g, {ο} o, {ς} s: {λόγος} "word". | {λ} l, {ό} o, {γ} g, {ο} o, {ς} s: {λόγος} «palabra».
+? O que indica o sinal {;} no fim de uma frase grega? | What does the mark {;} show at the end of a Greek sentence? | ¿Qué indica el signo {;} al final de una frase griega? :: uma pergunta | a question | una pregunta ;; uma ordem | a command | una orden ;; uma lista que continua | a list that goes on | una lista que sigue :: O ponto e vírgula grego corresponde ao nosso ponto de interrogação. | The Greek semicolon corresponds to our question mark. | El punto y coma griego corresponde a nuestro signo de interrogación.
+& Ligue a letra à romanização. | Match the letter with its romanization. | Une la letra con su romanización. :: θ = th ;; φ = ph ;; χ = ch ;; ψ = ps :: Cada uma é uma só letra em grego, mas pede duas em letras latinas. | Each is a single letter in Greek but takes two in Latin letters. | Cada una es una sola letra en griego, pero pide dos en letras latinas.
+
+# O artigo e os casos | The article and the cases | El artículo y los casos
+~ ὁ, ἡ, τό
+@ nome
+% JHN.1.1-5, JHN.8.12
+<pt
+O artigo grego acompanha o nome e mostra três coisas: gênero, número e caso.
+
+## Três gêneros
+
+{ὁ} (ho) é masculino: {ὁ λόγος} (ho logos) «a palavra». {ἡ} (hē) é feminino: {ἡ ζωή} (hē zōē) «a vida». {τό} (to) é neutro: {τὸ φῶς} (to phōs) «a luz». O gênero é da palavra grega e pode ser outro em português.
+
+## O que é um caso
+
+Caso é a forma que a palavra toma conforme o papel na frase. O nominativo marca o sujeito: {ὁ κόσμος} (ho kosmos) «o mundo». O genitivo responde a «de quem, de quê»: {τοῦ κόσμου} (tou kosmou) «do mundo». O dativo responde a «a quem, em quê»: {τῷ κόσμῳ} (tō kosmō) «ao mundo». O acusativo marca o objeto: {τὸν κόσμον} (ton kosmon).
+
+## A ordem é livre
+
+Como a forma já diz o papel, o sujeito pode vir no fim. Em {θεὸς ἦν ὁ λόγος} (theos ēn ho logos), o artigo está com {λόγος}: ele é o sujeito. A frase diz «a Palavra era Deus».
+
+## Não há «um»
+
+O grego não tem artigo indefinido. {ἄνθρωπος} (anthrōpos) sozinho pode ser «homem» ou «um homem».
+>
+<en
+The Greek article goes with the noun and shows three things: gender, number and case.
+
+## Three genders
+
+{ὁ} (ho) is masculine: {ὁ λόγος} (ho logos) "the word". {ἡ} (hē) is feminine: {ἡ ζωή} (hē zōē) "life". {τό} (to) is neuter: {τὸ φῶς} (to phōs) "the light". Gender belongs to the Greek word, not to the thing: "word" is not a "he" in English.
+
+## What a case is
+
+Case is the form a word takes according to its role in the sentence. The nominative marks the subject: {ὁ κόσμος} (ho kosmos) "the world". The genitive answers "of whom, of what": {τοῦ κόσμου} (tou kosmou) "of the world". The dative answers "to whom, in what": {τῷ κόσμῳ} (tō kosmō) "to the world". The accusative marks the object: {τὸν κόσμον} (ton kosmon).
+
+## Word order is free
+
+Since the form already tells the role, the subject can come last. In {θεὸς ἦν ὁ λόγος} (theos ēn ho logos) the article is with {λόγος}, so that is the subject. The sentence says "the Word was God".
+
+## There is no "a"
+
+Greek has no indefinite article. {ἄνθρωπος} (anthrōpos) alone can be "man" or "a man".
+>
+<es
+El artículo griego acompaña al nombre y muestra tres cosas: género, número y caso.
+
+## Tres géneros
+
+{ὁ} (ho) es masculino: {ὁ λόγος} (ho logos) «la palabra». {ἡ} (hē) es femenino: {ἡ ζωή} (hē zōē) «la vida». {τό} (to) es neutro: {τὸ φῶς} (to phōs) «la luz». El género es de la palabra griega y puede ser otro en español.
+
+## Qué es un caso
+
+Caso es la forma que toma la palabra según su papel en la frase. El nominativo marca el sujeto: {ὁ κόσμος} (ho kosmos) «el mundo». El genitivo responde a «de quién, de qué»: {τοῦ κόσμου} (tou kosmou) «del mundo». El dativo responde a «a quién, en qué»: {τῷ κόσμῳ} (tō kosmō) «al mundo». El acusativo marca el objeto: {τὸν κόσμον} (ton kosmon).
+
+## El orden es libre
+
+Como la forma ya dice el papel, el sujeto puede ir al final. En {θεὸς ἦν ὁ λόγος} (theos ēn ho logos), el artículo está con {λόγος}: ese es el sujeto. La frase dice «la Palabra era Dios».
+
+## No hay «un»
+
+El griego no tiene artículo indefinido. {ἄνθρωπος} (anthrōpos) solo puede ser «hombre» o «un hombre».
+>
+v ὁ: o, a | the | el, la
+v κόσμος: mundo | world | mundo
+v ζωή: vida | life | vida
+v φῶς: luz | light | luz
+v ἄνθρωπος: ser humano, homem | human being, man | ser humano, hombre
+v σκοτία: escuridão, trevas | darkness | oscuridad, tinieblas
+v ἦν=εἰμί: era, estava | was | era, estaba
+v ἐν: em (com dativo) | in (with dative) | en (con dativo)
+v ἐγώ: eu | I | yo
+r O artigo concorda com o nome em gênero, número e caso. | The article agrees with the noun in gender, number and case. | El artículo concuerda con el nombre en género, número y caso.
+r Nominativo: sujeito. Genitivo: «de». Dativo: «a, em». Acusativo: objeto. | Nominative: subject. Genitive: "of". Dative: "to, in". Accusative: object. | Nominativo: sujeto. Genitivo: «de». Dativo: «a, en». Acusativo: objeto.
+r No neutro, o nominativo e o acusativo são iguais: {τό}, {τά}. | In the neuter, nominative and accusative are the same: {τό}, {τά}. | En el neutro, el nominativo y el acusativo son iguales: {τό}, {τά}.
+n Artigo com nomes de pessoa | Article with personal names | Artículo con nombres de persona :: O grego costuma pôr artigo diante de nomes próprios: {ὁ Ἰησοῦς} (ho Iēsous). Em português o uso do artigo com nome de pessoa varia de região para região, e nas traduções da Bíblia ele em geral não aparece. | Greek often puts the article before proper names: {ὁ Ἰησοῦς} (ho Iēsous). English does not say "the Jesus", so the article is dropped in translation. | El griego suele poner artículo ante nombres propios: {ὁ Ἰησοῦς} (ho Iēsous). El español general dice solo «Jesús», y por eso el artículo desaparece en la traducción.
+x ἐγώ εἰμι τὸ φῶς τοῦ κόσμου [JHN.8.12] :: egō eimi to phōs tou kosmou :: Eu sou a luz do mundo. | I am the light of the world. | Yo soy la luz del mundo.
+x καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει [JHN.1.5] :: kai to phōs en tē skotia phainei :: E a luz brilha na escuridão. | And the light shines in the darkness. | Y la luz brilla en la oscuridad.
+x καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων [JHN.1.4] :: kai hē zōē ēn to phōs tōn anthrōpōn :: E a vida era a luz dos seres humanos. | And the life was the light of human beings. | Y la vida era la luz de los seres humanos.
+t O artigo definido | The definite article | El artículo definido
+h Caso | Case | Caso || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro
+- nominativo singular | nominative singular | nominativo singular || ὁ || ἡ || τό
+- genitivo singular | genitive singular | genitivo singular || τοῦ || τῆς || τοῦ
+- dativo singular | dative singular | dativo singular || τῷ || τῇ || τῷ
+- acusativo singular | accusative singular | acusativo singular || τόν || τήν || τό
+- nominativo plural | nominative plural | nominativo plural || οἱ || αἱ || τά
+- genitivo plural | genitive plural | genitivo plural || τῶν || τῶν || τῶν
+- dativo plural | dative plural | dativo plural || τοῖς || ταῖς || τοῖς
+- acusativo plural | accusative plural | acusativo plural || τούς || τάς || τά
+? O que quer dizer {τοῦ κόσμου}? | What does {τοῦ κόσμου} mean? | ¿Qué quiere decir {τοῦ κόσμου}? :: do mundo | of the world | del mundo ;; ao mundo | to the world | al mundo ;; os mundos | the worlds | los mundos :: {τοῦ} é genitivo singular, o caso de «de». | {τοῦ} is genitive singular, the "of" case. | {τοῦ} es genitivo singular, el caso de «de».
+_ Ponha o artigo no dativo: «ἐν ___ σκοτίᾳ» («na escuridão»). | Add the article in the dative: "ἐν ___ σκοτίᾳ" ("in the darkness"). | Pon el artículo en dativo: «ἐν ___ σκοτίᾳ» («en la oscuridad»). :: τῇ :: {σκοτία} é feminino, aqui no singular. | {σκοτία} is feminine, here in the singular. | {σκοτία} es femenino, aquí en singular. :: O dativo feminino singular do artigo é {τῇ}, com iota embaixo. | The feminine singular dative of the article is {τῇ}, with an iota below. | El dativo femenino singular del artículo es {τῇ}, con una iota debajo.
+? Qual é o sujeito de {θεὸς ἦν ὁ λόγος}? | What is the subject of {θεὸς ἦν ὁ λόγος}? | ¿Cuál es el sujeto de {θεὸς ἦν ὁ λόγος}? :: ὁ λόγος ;; θεός ;; ἦν :: O artigo {ὁ} aponta o sujeito, mesmo no fim: «a Palavra era Deus». | The article {ὁ} points out the subject even at the end: "the Word was God". | El artículo {ὁ} señala el sujeto aunque vaya al final: «la Palabra era Dios».
+& Ligue o artigo à sua descrição. | Match the article with its description. | Une el artículo con su descripción. :: ὁ = sujeito, masculino singular | subject, masculine singular | sujeto, masculino singular ;; τήν = objeto, feminino singular | object, feminine singular | objeto, femenino singular ;; τῶν = genitivo plural | genitive plural | genitivo plural ;; ταῖς = dativo, feminino plural | dative, feminine plural | dativo, femenino plural :: {τῶν} serve aos três gêneros; os outros três mostram também o gênero. | {τῶν} serves all three genders; the other three also show the gender. | {τῶν} sirve para los tres géneros; los otros tres muestran también el género.
+
+# Nomes em -η e -α: a primeira declinação | Nouns in -η and -α: the first declension | Nombres en -η y -α: la primera declinación
+~ φωνή, ἡμέρα, δόξα
+@ nome
+% JHN.14.6, 1JN.4.8, JHN.8.32
+<pt
+Declinação é um grupo de nomes que muda de caso com as mesmas terminações. A primeira reúne sobretudo femininos.
+
+## Três modelos
+
+O que muda é a vogal no singular. {φωνή} (phōnē) «voz» mantém o {η} até o fim: {φωνῆς}, {φωνῇ}, {φωνήν}. {ἡμέρα} (hēmera) «dia» mantém o {α}, porque vem depois de {ε}, {ι} ou {ρ}: {ἡμέρας}, {ἡμέρᾳ}, {ἡμέραν}. {δόξα} (doxa) «glória» mistura: {δόξα}, {δόξης}, {δόξῃ}, {δόξαν}.
+
+## O plural é um só
+
+Os três modelos têm {-αι}, {-ῶν}, {-αις}, {-ας}. O genitivo plural leva circunflexo no fim: {ἡμερῶν} (hēmerōn) «dos dias».
+
+## Uma forma, dois casos
+
+{ἡμέρας} pode ser «do dia» ou «dias» como objeto. O artigo decide: {τῆς ἡμέρας} (tēs hēmeras) «do dia», {τὰς ἡμέρας} (tas hēmeras) «os dias».
+
+## Masculinos em {-ης}
+
+Alguns nomes de pessoa são masculinos: {ὁ προφήτης} (ho prophētēs) «o profeta», {ὁ μαθητής} (ho mathētēs) «o discípulo». O genitivo singular deles é em {-ου}: {τοῦ προφήτου}.
+>
+<en
+A declension is a group of nouns that change case with the same endings. The first one is mostly feminine.
+
+## Three patterns
+
+What changes is the vowel in the singular. {φωνή} (phōnē) "voice" keeps {η} throughout: {φωνῆς}, {φωνῇ}, {φωνήν}. {ἡμέρα} (hēmera) "day" keeps {α}, because it comes after {ε}, {ι} or {ρ}: {ἡμέρας}, {ἡμέρᾳ}, {ἡμέραν}. {δόξα} (doxa) "glory" mixes them: {δόξα}, {δόξης}, {δόξῃ}, {δόξαν}.
+
+## One plural
+
+All three patterns have {-αι}, {-ῶν}, {-αις}, {-ας}. The genitive plural has a circumflex at the end: {ἡμερῶν} (hēmerōn) "of the days".
+
+## One form, two cases
+
+{ἡμέρας} can be "of the day" or "days" as an object. The article decides: {τῆς ἡμέρας} (tēs hēmeras) "of the day", {τὰς ἡμέρας} (tas hēmeras) "the days".
+
+## Masculines in {-ης}
+
+Some words for people are masculine: {ὁ προφήτης} (ho prophētēs) "the prophet", {ὁ μαθητής} (ho mathētēs) "the disciple". Their genitive singular ends in {-ου}: {τοῦ προφήτου}.
+>
+<es
+Una declinación es un grupo de nombres que cambian de caso con las mismas terminaciones. La primera reúne sobre todo femeninos.
+
+## Tres modelos
+
+Lo que cambia es la vocal en singular. {φωνή} (phōnē) «voz» mantiene la {η} hasta el final: {φωνῆς}, {φωνῇ}, {φωνήν}. {ἡμέρα} (hēmera) «día» mantiene la {α}, porque va después de {ε}, {ι} o {ρ}: {ἡμέρας}, {ἡμέρᾳ}, {ἡμέραν}. {δόξα} (doxa) «gloria» mezcla: {δόξα}, {δόξης}, {δόξῃ}, {δόξαν}.
+
+## Un solo plural
+
+Los tres modelos tienen {-αι}, {-ῶν}, {-αις}, {-ας}. El genitivo plural lleva circunflejo al final: {ἡμερῶν} (hēmerōn) «de los días».
+
+## Una forma, dos casos
+
+{ἡμέρας} puede ser «del día» o «días» como objeto. El artículo decide: {τῆς ἡμέρας} (tēs hēmeras) «del día», {τὰς ἡμέρας} (tas hēmeras) «los días».
+
+## Masculinos en {-ης}
+
+Algunos nombres de persona son masculinos: {ὁ προφήτης} (ho prophētēs) «el profeta», {ὁ μαθητής} (ho mathētēs) «el discípulo». Su genitivo singular es en {-ου}: {τοῦ προφήτου}.
+>
+v φωνή: voz, som | voice, sound | voz, sonido
+v ἡμέρα: dia | day | día
+v δόξα: glória | glory | gloria
+v ἀλήθεια: verdade | truth | verdad
+v ἀγάπη: amor | love | amor
+v γῆ: terra | earth, land | tierra
+v καρδία: coração | heart | corazón
+v ὥρα: hora | hour | hora
+v βασιλεία: reino, reinado | kingdom, reign | reino, reinado
+v προφήτης: profeta | prophet | profeta
+v μαθητής: discípulo | disciple | discípulo
+r Depois de {ε}, {ι} ou {ρ}, o singular mantém o {α}: {ἡμέρα}, {ἡμέρας}. | After {ε}, {ι} or {ρ}, the singular keeps {α}: {ἡμέρα}, {ἡμέρας}. | Tras {ε}, {ι} o {ρ}, el singular mantiene la {α}: {ἡμέρα}, {ἡμέρας}.
+r Tipo {δόξα}: {η} no genitivo e no dativo, {α} no nominativo e no acusativo. | Type {δόξα}: {η} in genitive and dative, {α} in nominative and accusative. | Tipo {δόξα}: {η} en genitivo y dativo, {α} en nominativo y acusativo.
+r Plural comum a todos: {-αι}, {-ῶν}, {-αις}, {-ας}. | Plural shared by all: {-αι}, {-ῶν}, {-αις}, {-ας}. | Plural común a todos: {-αι}, {-ῶν}, {-αις}, {-ας}.
+n Artigo com ideias | Article with ideas | Artículo con ideas :: O grego costuma dizer {ἡ ἀλήθεια} e {ἡ ἀγάπη}, com artigo, como o português «a verdade» e «o amor». | Greek often says {ἡ ἀλήθεια} and {ἡ ἀγάπη} with the article, where English says plain "truth" and "love". | El griego suele decir {ἡ ἀλήθεια} y {ἡ ἀγάπη}, con artículo, como el español «la verdad» y «el amor».
+x ἐγώ εἰμι ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή [JHN.14.6] :: egō eimi hē hodos kai hē alētheia kai hē zōē :: Eu sou o caminho, a verdade e a vida. | I am the way and the truth and the life. | Yo soy el camino, la verdad y la vida.
+x ὁ θεὸς ἀγάπη ἐστίν [1JN.4.8] :: ho theos agapē estin :: Deus é amor. | God is love. | Dios es amor.
+x καὶ γνώσεσθε τὴν ἀλήθειαν [JHN.8.32] :: kai gnōsesthe tēn alētheian :: E conhecereis a verdade. | And you will know the truth. | Y conoceréis la verdad.
+t A primeira declinação | The first declension | La primera declinación
+h Caso | Case | Caso || φωνή || ἡμέρα || δόξα || προφήτης
+- nominativo singular | nominative singular | nominativo singular || φωνή || ἡμέρα || δόξα || προφήτης
+- genitivo singular | genitive singular | genitivo singular || φωνῆς || ἡμέρας || δόξης || προφήτου
+- dativo singular | dative singular | dativo singular || φωνῇ || ἡμέρᾳ || δόξῃ || προφήτῃ
+- acusativo singular | accusative singular | acusativo singular || φωνήν || ἡμέραν || δόξαν || προφήτην
+- nominativo plural | nominative plural | nominativo plural || φωναί || ἡμέραι || δόξαι || προφῆται
+- genitivo plural | genitive plural | genitivo plural || φωνῶν || ἡμερῶν || δοξῶν || προφητῶν
+- dativo plural | dative plural | dativo plural || φωναῖς || ἡμέραις || δόξαις || προφήταις
+- acusativo plural | accusative plural | acusativo plural || φωνάς || ἡμέρας || δόξας || προφήτας
+? Qual é o genitivo singular de {δόξα}? | What is the genitive singular of {δόξα}? | ¿Cuál es el genitivo singular de {δόξα}? :: δόξης ;; δόξας ;; δόξῃ :: Depois de {ξ}, o genitivo e o dativo têm {η}. {δόξας} é acusativo plural e {δόξῃ} é dativo. | After {ξ}, genitive and dative have {η}. {δόξας} is accusative plural and {δόξῃ} is dative. | Tras {ξ}, el genitivo y el dativo tienen {η}. {δόξας} es acusativo plural y {δόξῃ} es dativo.
+_ Ponha {φωνή} no acusativo: «τὴν ___». | Put {φωνή} in the accusative: "τὴν ___". | Pon {φωνή} en acusativo: «τὴν ___». :: φωνήν :: O acusativo singular acrescenta uma letra. | The accusative singular adds one letter. | El acusativo singular añade una letra. :: O acusativo singular da primeira declinação termina em {ν}. | The accusative singular of the first declension ends in {ν}. | El acusativo singular de la primera declinación termina en {ν}.
+? O que quer dizer {τῆς ἡμέρας}? | What does {τῆς ἡμέρας} mean? | ¿Qué quiere decir {τῆς ἡμέρας}? :: do dia | of the day | del día ;; os dias | the days | los días ;; ao dia | to the day | al día :: {τῆς} é genitivo singular. «Os dias» como objeto seria {τὰς ἡμέρας}. | {τῆς} is genitive singular. "The days" as an object would be {τὰς ἡμέρας}. | {τῆς} es genitivo singular. «Los días» como objeto sería {τὰς ἡμέρας}.
+& Ligue a forma ao caso. | Match the form with the case. | Une la forma con el caso. :: φωνή = nominativo singular | nominative singular | nominativo singular ;; φωνῆς = genitivo singular | genitive singular | genitivo singular ;; φωνῇ = dativo singular | dative singular | dativo singular ;; φωνάς = acusativo plural | accusative plural | acusativo plural :: O iota embaixo do {η} marca o dativo; {-ας} com este nome é acusativo plural. | The iota under {η} marks the dative; {-ας} with this noun is accusative plural. | La iota debajo de la {η} marca el dativo; {-ας} con este nombre es acusativo plural.
+
+# Nomes em -ος e -ον: a segunda declinação | Nouns in -ος and -ον: the second declension | Nombres en -ος y -ον: la segunda declinación
+~ λόγος, ἔργον
+@ nome
+% MRK.2.28, MRK.4.4, GEN.1.1, JHN.9.38
+<pt
+A segunda declinação tem dois modelos: nomes em {-ος}, quase todos masculinos, e nomes em {-ον}, neutros.
+
+## O masculino
+
+{λόγος} (logos) «palavra»: {λόγου}, {λόγῳ}, {λόγον}. No plural: {λόγοι}, {λόγων}, {λόγοις}, {λόγους}. Compare com o artigo {τοῦ}, {τῷ}, {τόν}: os finais se parecem muito.
+
+## O neutro
+
+{ἔργον} (ergon) «obra» só difere do masculino em dois casos. O nominativo e o acusativo são iguais: {ἔργον} no singular, {ἔργα} (erga) no plural.
+
+## Neutro plural com verbo no singular
+
+Quando o sujeito é neutro plural, o verbo costuma ficar no singular. Marcos 4:4 diz {ἦλθεν τὰ πετεινά} (ēlthen ta peteina), com o verbo no singular, para «as aves vieram».
+
+## Para chamar alguém
+
+Há um quinto caso, o vocativo, para falar com alguém. Nos nomes em {-ος} o singular termina em {-ε}: {κύριε} (kyrie) «Senhor!».
+
+## Femininos em {-ος}
+
+Alguns nomes em {-ος} são femininos e levam artigo feminino: {ἡ ὁδός} (hē hodos) «o caminho», {ἡ ἔρημος} (hē erēmos) «o deserto».
+>
+<en
+The second declension has two patterns: nouns in {-ος}, nearly all masculine, and nouns in {-ον}, neuter.
+
+## The masculine
+
+{λόγος} (logos) "word": {λόγου}, {λόγῳ}, {λόγον}. In the plural: {λόγοι}, {λόγων}, {λόγοις}, {λόγους}. Compare the article {τοῦ}, {τῷ}, {τόν}: the endings are very similar.
+
+## The neuter
+
+{ἔργον} (ergon) "work" differs from the masculine in only two cases. Nominative and accusative are the same: {ἔργον} in the singular, {ἔργα} (erga) in the plural.
+
+## Neuter plural with a singular verb
+
+When the subject is neuter plural, the verb is usually singular. Mark 4:4 says {ἦλθεν τὰ πετεινά} (ēlthen ta peteina), with a singular verb for "the birds came".
+
+## Calling someone
+
+There is a fifth case, the vocative, for speaking to someone. In nouns in {-ος} the singular ends in {-ε}: {κύριε} (kyrie) "Lord!".
+
+## Feminines in {-ος}
+
+Some nouns in {-ος} are feminine and take the feminine article: {ἡ ὁδός} (hē hodos) "the way", {ἡ ἔρημος} (hē erēmos) "the desert".
+>
+<es
+La segunda declinación tiene dos modelos: nombres en {-ος}, casi todos masculinos, y nombres en {-ον}, neutros.
+
+## El masculino
+
+{λόγος} (logos) «palabra»: {λόγου}, {λόγῳ}, {λόγον}. En plural: {λόγοι}, {λόγων}, {λόγοις}, {λόγους}. Compara con el artículo {τοῦ}, {τῷ}, {τόν}: los finales se parecen mucho.
+
+## El neutro
+
+{ἔργον} (ergon) «obra» solo difiere del masculino en dos casos. El nominativo y el acusativo son iguales: {ἔργον} en singular, {ἔργα} (erga) en plural.
+
+## Neutro plural con verbo en singular
+
+Cuando el sujeto es neutro plural, el verbo suele ir en singular. Marcos 4:4 dice {ἦλθεν τὰ πετεινά} (ēlthen ta peteina), con el verbo en singular, para «las aves vinieron».
+
+## Para llamar a alguien
+
+Hay un quinto caso, el vocativo, para hablar a alguien. En los nombres en {-ος} el singular termina en {-ε}: {κύριε} (kyrie) «¡Señor!».
+
+## Femeninos en {-ος}
+
+Algunos nombres en {-ος} son femeninos y llevan artículo femenino: {ἡ ὁδός} (hē hodos) «el camino», {ἡ ἔρημος} (hē erēmos) «el desierto».
+>
+v κύριος: senhor | lord | señor
+v υἱός: filho | son | hijo
+v οὐρανός: céu | heaven, sky | cielo
+v ἄρτος: pão | bread | pan
+v ἔργον: obra | work | obra
+v τέκνον: filho, criança | child | hijo, niño
+v σάββατον: sábado | sabbath | sábado
+v πετεινόν: ave | bird | ave
+v ὁδός: caminho | way, road | camino
+v ἔρημος: deserto | desert | desierto
+v ἀγρός: campo | field | campo
+r Nomes em {-ος}: genitivo {-ου}, dativo {-ῳ}, acusativo {-ον}. | Nouns in {-ος}: genitive {-ου}, dative {-ῳ}, accusative {-ον}. | Nombres en {-ος}: genitivo {-ου}, dativo {-ῳ}, acusativo {-ον}.
+r Neutros: nominativo e acusativo iguais, e plural em {-α}. | Neuters: nominative and accusative the same, and plural in {-α}. | Neutros: nominativo y acusativo iguales, y plural en {-α}.
+r Sujeito neutro plural pede em geral o verbo no singular. | A neuter plural subject usually takes a singular verb. | El sujeto neutro plural pide por lo general el verbo en singular.
+n Filho do homem | Son of Man | Hijo del hombre :: {ὁ υἱὸς τοῦ ἀνθρώπου} (ho hyios tou anthrōpou) tem dois artigos, um para cada nome. {ἄνθρωπος} é «ser humano»; para o homem em contraste com a mulher há outra palavra, {ἀνήρ} (anēr). | {ὁ υἱὸς τοῦ ἀνθρώπου} (ho hyios tou anthrōpou) has two articles, one for each noun. {ἄνθρωπος} is "human being"; for a man as opposed to a woman there is another word, {ἀνήρ} (anēr). | {ὁ υἱὸς τοῦ ἀνθρώπου} (ho hyios tou anthrōpou) tiene dos artículos, uno para cada nombre. {ἄνθρωπος} es «ser humano»; para el hombre en contraste con la mujer hay otra palabra, {ἀνήρ} (anēr).
+x κύριός ἐστιν ὁ υἱὸς τοῦ ἀνθρώπου καὶ τοῦ σαββάτου [MRK.2.28] :: kyrios estin ho hyios tou anthrōpou kai tou sabbatou :: O Filho do Homem é senhor também do sábado. | The Son of Man is lord also of the sabbath. | El Hijo del Hombre es señor también del sábado.
+x ἐποίησεν ὁ θεὸς τὸν οὐρανὸν καὶ τὴν γῆν [GEN.1.1 LXX] :: epoiēsen ho theos ton ouranon kai tēn gēn :: Deus fez o céu e a terra. | God made the heaven and the earth. | Dios hizo el cielo y la tierra.
+x ἐγώ εἰμι ὁ ἄρτος τῆς ζωῆς [JHN.6.48] :: egō eimi ho artos tēs zōēs :: Eu sou o pão da vida. | I am the bread of life. | Yo soy el pan de la vida.
+t A segunda declinação | The second declension | La segunda declinación
+h Caso | Case | Caso || λόγος || λόγοι (plural) || ἔργον || ἔργα (plural)
+- nominativo | nominative | nominativo || λόγος || λόγοι || ἔργον || ἔργα
+- genitivo | genitive | genitivo || λόγου || λόγων || ἔργου || ἔργων
+- dativo | dative | dativo || λόγῳ || λόγοις || ἔργῳ || ἔργοις
+- acusativo | accusative | acusativo || λόγον || λόγους || ἔργον || ἔργα
+- vocativo | vocative | vocativo || λόγε || λόγοι || ἔργον || ἔργα
+? Em {τὸν οὐρανόν}, qual é o caso? | In {τὸν οὐρανόν}, what is the case? | En {τὸν οὐρανόν}, ¿cuál es el caso? :: acusativo | accusative | acusativo ;; nominativo | nominative | nominativo ;; genitivo | genitive | genitivo :: {τόν} e o final {-ον} do masculino marcam o objeto. | {τόν} and the masculine ending {-ον} mark the object. | {τόν} y el final {-ον} del masculino marcan el objeto.
+_ Ponha {κύριος} no genitivo singular: «ὁ λόγος τοῦ ___». | Put {κύριος} in the genitive singular: "ὁ λόγος τοῦ ___". | Pon {κύριος} en genitivo singular: «ὁ λόγος τοῦ ___». :: κυρίου :: O final é igual ao do artigo {τοῦ}. | The ending matches the article {τοῦ}. | El final es igual al del artículo {τοῦ}. :: Genitivo em {-ου}: {ὁ λόγος τοῦ κυρίου} «a palavra do Senhor». O acento passa para o {ί}. | Genitive in {-ου}: {ὁ λόγος τοῦ κυρίου} "the word of the Lord". The accent moves to {ί}. | Genitivo en {-ου}: {ὁ λόγος τοῦ κυρίου} «la palabra del Señor». El acento pasa a la {ί}.
+? Qual é o plural de {τὸ ἔργον}? | What is the plural of {τὸ ἔργον}? | ¿Cuál es el plural de {τὸ ἔργον}? :: τὰ ἔργα ;; οἱ ἔργοι ;; αἱ ἔργαι :: {ἔργον} é neutro: artigo {τά} e final {-α}. | {ἔργον} is neuter: article {τά} and ending {-α}. | {ἔργον} es neutro: artículo {τά} y final {-α}.
+& Ligue o singular ao plural do mesmo caso. | Match the singular with the plural of the same case. | Une el singular con el plural del mismo caso. :: ὁ λόγος = οἱ λόγοι ;; τοῦ λόγου = τῶν λόγων ;; τῷ λόγῳ = τοῖς λόγοις ;; τὸν λόγον = τοὺς λόγους :: O artigo e o nome mudam juntos, caso por caso. | Article and noun change together, case by case. | El artículo y el nombre cambian juntos, caso por caso.
+
+# Os adjetivos | Adjectives | Los adjetivos
+~ ἀγαθός, ἀγαθή, ἀγαθόν
+@ nome
+% JHN.10.11, ROM.7.12, 1CO.1.9, MAT.7.17
+<pt
+O adjetivo concorda com o nome em gênero, número e caso.
+
+## Finais que você já conhece
+
+{ἀγαθός} (agathos) «bom» usa a segunda declinação no masculino e no neutro, e a primeira no feminino: {ἀγαθός}, {ἀγαθή}, {ἀγαθόν}. Depois de {ε}, {ι} ou {ρ}, o feminino tem {α}: {ἅγιος}, {ἁγία}, {ἅγιον} (hagios, hagia, hagion) «santo».
+
+## Com o artigo ou sem ele
+
+A posição muda o sentido. Se o adjetivo vem logo depois de um artigo, ele descreve o nome: {ὁ ἀγαθὸς λόγος} (ho agathos logos) ou {ὁ λόγος ὁ ἀγαθός}, «a boa palavra». Se fica fora do artigo, ele afirma algo: {ὁ λόγος ἀγαθός} «a palavra é boa». O verbo «ser» fica subentendido.
+
+## Concordar não é rimar
+
+Os finais podem ser diferentes. Em {ἡ ὁδὸς ἡ ἁγία} (hē hodos hē hagia) «o caminho santo», {ὁδός} é feminino, e o adjetivo também.
+
+## O adjetivo sozinho
+
+Com artigo, ele vira nome: {οἱ ἅγιοι} (hoi hagioi) «os santos», {τὸ ἀγαθόν} (to agathon) «o bem».
+>
+<en
+The adjective agrees with its noun in gender, number and case.
+
+## Endings you already know
+
+{ἀγαθός} (agathos) "good" uses the second declension in the masculine and neuter, and the first in the feminine: {ἀγαθός}, {ἀγαθή}, {ἀγαθόν}. After {ε}, {ι} or {ρ}, the feminine has {α}: {ἅγιος}, {ἁγία}, {ἅγιον} (hagios, hagia, hagion) "holy".
+
+## With the article or without it
+
+Position changes the meaning. If the adjective comes right after an article, it describes the noun: {ὁ ἀγαθὸς λόγος} (ho agathos logos) or {ὁ λόγος ὁ ἀγαθός}, "the good word". If it stands outside the article, it states something: {ὁ λόγος ἀγαθός} "the word is good". The verb "is" is understood.
+
+## Agreeing is not rhyming
+
+The endings may differ. In {ἡ ὁδὸς ἡ ἁγία} (hē hodos hē hagia) "the holy way", {ὁδός} is feminine, and so is the adjective.
+
+## The adjective alone
+
+With an article it becomes a noun: {οἱ ἅγιοι} (hoi hagioi) "the saints", {τὸ ἀγαθόν} (to agathon) "the good".
+>
+<es
+El adjetivo concuerda con el nombre en género, número y caso.
+
+## Finales que ya conoces
+
+{ἀγαθός} (agathos) «bueno» usa la segunda declinación en masculino y neutro, y la primera en femenino: {ἀγαθός}, {ἀγαθή}, {ἀγαθόν}. Tras {ε}, {ι} o {ρ}, el femenino tiene {α}: {ἅγιος}, {ἁγία}, {ἅγιον} (hagios, hagia, hagion) «santo».
+
+## Con el artículo o sin él
+
+La posición cambia el sentido. Si el adjetivo va justo después de un artículo, describe al nombre: {ὁ ἀγαθὸς λόγος} (ho agathos logos) o {ὁ λόγος ὁ ἀγαθός}, «la buena palabra». Si queda fuera del artículo, afirma algo: {ὁ λόγος ἀγαθός} «la palabra es buena». El verbo «ser» queda sobrentendido.
+
+## Concordar no es rimar
+
+Los finales pueden ser distintos. En {ἡ ὁδὸς ἡ ἁγία} (hē hodos hē hagia) «el camino santo», {ὁδός} es femenino, y el adjetivo también.
+
+## El adjetivo solo
+
+Con artículo se vuelve nombre: {οἱ ἅγιοι} (hoi hagioi) «los santos», {τὸ ἀγαθόν} (to agathon) «el bien».
+>
+v ἀγαθός: bom | good | bueno
+v καλός: bom, belo | good, beautiful | bueno, hermoso
+v ἅγιος: santo | holy | santo
+v δίκαιος: justo | just, righteous | justo
+v πιστός: fiel | faithful | fiel
+v πονηρός: mau | evil, bad | malo
+v νόμος: lei | law | ley
+v ἐντολή: mandamento | commandment | mandamiento
+v δένδρον: árvore | tree | árbol
+v καρπός: fruto | fruit | fruto
+v ποιμήν: pastor | shepherd | pastor
+r O adjetivo segue o gênero, o número e o caso do nome, mesmo com final diferente. | The adjective follows the noun in gender, number and case, even with a different ending. | El adjetivo sigue el género, el número y el caso del nombre, aunque el final sea distinto.
+r Logo depois do artigo: descreve. {ὁ λόγος ὁ ἀγαθός} «a boa palavra». | Right after the article: it describes. {ὁ λόγος ὁ ἀγαθός} "the good word". | Justo tras el artículo: describe. {ὁ λόγος ὁ ἀγαθός} «la buena palabra».
+r Fora do artigo: afirma. {ὁ λόγος ἀγαθός} «a palavra é boa». | Outside the article: it states. {ὁ λόγος ἀγαθός} "the word is good". | Fuera del artículo: afirma. {ὁ λόγος ἀγαθός} «la palabra es buena».
+n Adjetivos de duas formas | Adjectives with two forms | Adjetivos de dos formas :: Alguns adjetivos usam a mesma forma no masculino e no feminino. {αἰώνιος} (aiōnios) «eterno» é um deles: {ζωὴν αἰώνιον} (zōēn aiōnion) «vida eterna». | Some adjectives use one form for masculine and feminine. {αἰώνιος} (aiōnios) "eternal" is one of them: {ζωὴν αἰώνιον} (zōēn aiōnion) "eternal life". | Algunos adjetivos usan la misma forma en masculino y femenino. {αἰώνιος} (aiōnios) «eterno» es uno de ellos: {ζωὴν αἰώνιον} (zōēn aiōnion) «vida eterna».
+x ἐγώ εἰμι ὁ ποιμὴν ὁ καλός [JHN.10.11] :: egō eimi ho poimēn ho kalos :: Eu sou o bom pastor. | I am the good shepherd. | Yo soy el buen pastor.
+x πιστὸς ὁ θεός [1CO.1.9] :: pistos ho theos :: Deus é fiel. | God is faithful. | Dios es fiel.
+x ἡ ἐντολὴ ἁγία καὶ δικαία καὶ ἀγαθή [ROM.7.12] :: hē entolē hagia kai dikaia kai agathē :: O mandamento é santo, justo e bom. | The commandment is holy and just and good. | El mandamiento es santo, justo y bueno.
+x πᾶν δένδρον ἀγαθὸν καρποὺς καλοὺς ποιεῖ [MAT.7.17] :: pan dendron agathon karpous kalous poiei :: Toda árvore boa dá bons frutos. | Every good tree bears good fruit. | Todo árbol bueno da buenos frutos.
+t ἀγαθός «bom» | ἀγαθός "good" | ἀγαθός «bueno»
+h Caso | Case | Caso || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Neutro | Neuter | Neutro
+- nominativo singular | nominative singular | nominativo singular || ἀγαθός || ἀγαθή || ἀγαθόν
+- genitivo singular | genitive singular | genitivo singular || ἀγαθοῦ || ἀγαθῆς || ἀγαθοῦ
+- dativo singular | dative singular | dativo singular || ἀγαθῷ || ἀγαθῇ || ἀγαθῷ
+- acusativo singular | accusative singular | acusativo singular || ἀγαθόν || ἀγαθήν || ἀγαθόν
+- nominativo plural | nominative plural | nominativo plural || ἀγαθοί || ἀγαθαί || ἀγαθά
+- genitivo plural | genitive plural | genitivo plural || ἀγαθῶν || ἀγαθῶν || ἀγαθῶν
+- dativo plural | dative plural | dativo plural || ἀγαθοῖς || ἀγαθαῖς || ἀγαθοῖς
+- acusativo plural | accusative plural | acusativo plural || ἀγαθούς || ἀγαθάς || ἀγαθά
+? O que quer dizer {ὁ νόμος ἅγιος}? | What does {ὁ νόμος ἅγιος} mean? | ¿Qué quiere decir {ὁ νόμος ἅγιος}? :: A lei é santa. | The law is holy. | La ley es santa. ;; a lei do santo | the law of the holy one | la ley del santo ;; a santa lei | the holy law | la santa ley :: O adjetivo está fora do artigo, então a frase afirma algo, com «é» subentendido. | The adjective is outside the article, so the phrase states something, with "is" understood. | El adjetivo está fuera del artículo, así que la frase afirma algo, con «es» sobrentendido.
+_ Use {ἅγιος} na forma certa: «ἡ ἐντολὴ ἡ ___» («o mandamento santo»). | Use {ἅγιος} in the right form: "ἡ ἐντολὴ ἡ ___" ("the holy commandment"). | Usa {ἅγιος} en la forma correcta: «ἡ ἐντολὴ ἡ ___» («el mandamiento santo»). :: ἁγία :: {ἐντολή} é feminino, e o adjetivo tem {ι} antes do final. | {ἐντολή} is feminine, and the adjective has {ι} before the ending. | {ἐντολή} es femenino, y el adjetivo tiene {ι} antes del final. :: Nominativo feminino singular; depois de {ι} o final é {-α}, não {-η}. | Feminine nominative singular; after {ι} the ending is {-α}, not {-η}. | Nominativo femenino singular; tras {ι} el final es {-α}, no {-η}.
+? Como se diz «o bom pastor»? | How do you say "the good shepherd"? | ¿Cómo se dice «el buen pastor»? :: ὁ ποιμὴν ὁ καλός ;; ὁ ποιμὴν καλός ;; ὁ ποιμὴν ἡ καλή :: O artigo repetido liga o adjetivo ao nome. Sem ele a frase diz «o pastor é bom». | The repeated article ties the adjective to the noun. Without it the phrase says "the shepherd is good". | El artículo repetido une el adjetivo al nombre. Sin él la frase dice «el pastor es bueno».
+& Ligue o nome ao adjetivo que concorda. | Match the noun with the adjective that agrees. | Une el nombre con el adjetivo que concuerda. :: ὁ λόγος = ἀγαθός ;; τὴν ζωήν = ἀγαθήν ;; τὰ ἔργα = ἀγαθά ;; τοῖς λόγοις = ἀγαθοῖς :: Gênero, número e caso são os mesmos nos dois membros de cada par. | Gender, number and case are the same on both sides of each pair. | Género, número y caso son los mismos en los dos lados de cada par.
+
+# O presente e o verbo «ser» | The present and the verb "to be" | El presente y el verbo «ser»
+~ λέγω, λέγεις, λέγει
+@ verbo
+% JHN.9.38, JHN.6.47, MAT.5.14, JHN.10.27, JHN.16.31
+<pt
+O verbo grego muda de final conforme a pessoa. O dicionário o apresenta na forma de «eu» do presente: {λέγω} (legō) «digo».
+
+## Os finais
+
+{λέγω}, {λέγεις}, {λέγει}, {λέγομεν}, {λέγετε}, {λέγουσι} (legō, legeis, legei, legomen, legete, legousi). Tire o {-ω} e ponha os finais: {πιστεύω} (pisteuō) «creio», {πιστεύομεν} «cremos». O final de «eles» pode ganhar um {ν}: {λέγουσιν}.
+
+## O pronome é opcional
+
+O final já diz a pessoa. {ἐγώ} (egō) «eu» e {σύ} (sy) «tu» aparecem para dar destaque.
+
+## O que o presente diz
+
+Ele mostra a ação em andamento, repetida ou geral. {ἀκούω} (akouō) pode ser «ouço» ou «estou ouvindo». O contexto escolhe.
+
+## O verbo «ser»
+
+É irregular: {εἰμί}, {εἶ}, {ἐστίν}, {ἐσμέν}, {ἐστέ}, {εἰσίν} (eimi, ei, estin, esmen, este, eisin). Cobre «ser» e «estar».
+
+## Negar
+
+Põe-se {οὐ} (ou) antes do verbo. Antes de vogal com espírito brando é {οὐκ}; com áspero, {οὐχ}: {οὐκ ἀκούω} «não ouço».
+>
+<en
+The Greek verb changes its ending with the person. The dictionary lists it in the "I" form of the present: {λέγω} (legō) "I say".
+
+## The endings
+
+{λέγω}, {λέγεις}, {λέγει}, {λέγομεν}, {λέγετε}, {λέγουσι} (legō, legeis, legei, legomen, legete, legousi). Take off {-ω} and add the endings: {πιστεύω} (pisteuō) "I believe", {πιστεύομεν} "we believe". The "they" ending may gain a {ν}: {λέγουσιν}.
+
+## The pronoun is optional
+
+The ending already tells the person. {ἐγώ} (egō) "I" and {σύ} (sy) "you" appear for emphasis.
+
+## What the present says
+
+It shows the action in progress, repeated or general. {ἀκούω} (akouō) can be "I hear" or "I am hearing". The context chooses.
+
+## The verb "to be"
+
+It is irregular: {εἰμί}, {εἶ}, {ἐστίν}, {ἐσμέν}, {ἐστέ}, {εἰσίν} (eimi, ei, estin, esmen, este, eisin).
+
+## Saying no
+
+Put {οὐ} (ou) before the verb. Before a vowel with smooth breathing it is {οὐκ}; with rough breathing, {οὐχ}: {οὐκ ἀκούω} "I do not hear".
+>
+<es
+El verbo griego cambia de final según la persona. El diccionario lo presenta en la forma de «yo» del presente: {λέγω} (legō) «digo».
+
+## Los finales
+
+{λέγω}, {λέγεις}, {λέγει}, {λέγομεν}, {λέγετε}, {λέγουσι} (legō, legeis, legei, legomen, legete, legousi). Quita {-ω} y pon los finales: {πιστεύω} (pisteuō) «creo», {πιστεύομεν} «creemos». El final de «ellos» puede ganar una {ν}: {λέγουσιν}.
+
+## El pronombre es opcional
+
+El final ya dice la persona. {ἐγώ} (egō) «yo» y {σύ} (sy) «tú» aparecen para destacar.
+
+## Qué dice el presente
+
+Muestra la acción en curso, repetida o general. {ἀκούω} (akouō) puede ser «oigo» o «estoy oyendo». El contexto elige.
+
+## El verbo «ser»
+
+Es irregular: {εἰμί}, {εἶ}, {ἐστίν}, {ἐσμέν}, {ἐστέ}, {εἰσίν} (eimi, ei, estin, esmen, este, eisin). Cubre «ser» y «estar».
+
+## Negar
+
+Se pone {οὐ} (ou) antes del verbo. Ante vocal con espíritu suave es {οὐκ}; con áspero, {οὐχ}: {οὐκ ἀκούω} «no oigo».
+>
+v λέγω: dizer | to say | decir
+v πιστεύω: crer | to believe | creer
+v ἀκούω: ouvir | to hear | oír
+v ἔχω: ter | to have | tener
+v γινώσκω: conhecer | to know | conocer
+v γράφω: escrever | to write | escribir
+v βλέπω: ver, olhar | to see, to look | ver, mirar
+v εἰμί: ser, estar | to be | ser, estar
+v οὐ: não | not | no
+v ἀμήν: amém, em verdade | amen, truly | amén, en verdad
+v σύ: tu | you | tú
+r Presente: {-ω}, {-εις}, {-ει}, {-ομεν}, {-ετε}, {-ουσι(ν)}. | Present: {-ω}, {-εις}, {-ει}, {-ομεν}, {-ετε}, {-ουσι(ν)}. | Presente: {-ω}, {-εις}, {-ει}, {-ομεν}, {-ετε}, {-ουσι(ν)}.
+r {οὐ} antes de consoante, {οὐκ} antes de espírito brando, {οὐχ} antes de áspero. | {οὐ} before a consonant, {οὐκ} before a smooth breathing, {οὐχ} before a rough one. | {οὐ} ante consonante, {οὐκ} ante espíritu suave, {οὐχ} ante áspero.
+r Uma pergunta pode ter as mesmas palavras da afirmação; o sinal {;} a distingue. | A question can have the same words as a statement; the mark {;} tells them apart. | Una pregunta puede tener las mismas palabras que la afirmación; el signo {;} la distingue.
+n Ouvir com genitivo | Hearing with the genitive | Oír con genitivo :: {ἀκούω} pode levar no genitivo aquilo ou aquele que se ouve: {τῆς φωνῆς μου ἀκούουσιν} (tēs phōnēs mou akouousin), «ouvem a minha voz». Não se traduz esse «de». | {ἀκούω} can take the person or thing heard in the genitive: {τῆς φωνῆς μου ἀκούουσιν} (tēs phōnēs mou akouousin), "they hear my voice". The "of" is not translated. | {ἀκούω} puede llevar en genitivo aquello o aquel que se oye: {τῆς φωνῆς μου ἀκούουσιν} (tēs phōnēs mou akouousin), «oyen mi voz». Ese «de» no se traduce.
+x πιστεύω, κύριε [JHN.9.38] :: pisteuō, kyrie :: Creio, Senhor. | I believe, Lord. | Creo, Señor.
+x Ὑμεῖς ἐστε τὸ φῶς τοῦ κόσμου [MAT.5.14] :: hymeis este to phōs tou kosmou :: Vós sois a luz do mundo. | You are the light of the world. | Vosotros sois la luz del mundo.
+x ἄρτι πιστεύετε; [JHN.16.31] :: arti pisteuete? :: Agora credes? | Do you believe now? | ¿Ahora creéis?
+x ἀμὴν ἀμὴν λέγω ὑμῖν [JHN.6.47] :: amēn amēn legō hymin :: Em verdade, em verdade vos digo. | Truly, truly, I say to you. | En verdad, en verdad os digo.
+t O presente | The present | El presente
+h Pessoa | Person | Persona || λέγω || πιστεύω || εἰμί
+- eu | I | yo || λέγω || πιστεύω || εἰμί
+- tu | you (one) | tú || λέγεις || πιστεύεις || εἶ
+- ele, ela | he, she, it | él, ella || λέγει || πιστεύει || ἐστί(ν)
+- nós | we | nosotros || λέγομεν || πιστεύομεν || ἐσμέν
+- vós | you (several) | vosotros || λέγετε || πιστεύετε || ἐστέ
+- eles, elas | they | ellos, ellas || λέγουσι(ν) || πιστεύουσι(ν) || εἰσί(ν)
+? {ἀκούουσιν} quer dizer: | {ἀκούουσιν} means: | {ἀκούουσιν} quiere decir: :: eles ouvem | they hear | ellos oyen ;; vós ouvis | you (several) hear | vosotros oís ;; nós ouvimos | we hear | nosotros oímos :: {-ουσιν} é o final de «eles, elas». | {-ουσιν} is the "they" ending. | {-ουσιν} es el final de «ellos, ellas».
+_ Ponha {λέγω} na forma de «nós», presente: «ἡμεῖς ___». | Put {λέγω} in the "we" form, present: "ἡμεῖς ___". | Pon {λέγω} en la forma de «nosotros», presente: «ἡμεῖς ___». :: λέγομεν :: O final tem quatro letras e termina em {ν}. | The ending has four letters, the last one {ν}. | El final tiene cuatro letras y termina en {ν}. :: «Nós» no presente termina em {-ομεν}. | "We" in the present ends in {-ομεν}. | «Nosotros» en el presente termina en {-ομεν}.
+? Qual está certo para «não tenho»? {ἔχω} começa com espírito brando. | Which is right for "I do not have"? {ἔχω} begins with a smooth breathing. | ¿Cuál es correcto para «no tengo»? {ἔχω} empieza con espíritu suave. :: οὐκ ἔχω ;; οὐχ ἔχω ;; οὐ ἔχω :: Antes de vogal com espírito brando, a negação é {οὐκ}. | Before a vowel with smooth breathing, the negative is {οὐκ}. | Ante vocal con espíritu suave, la negación es {οὐκ}.
+& Ligue a forma de {εἰμί} à pessoa. | Match the form of {εἰμί} with the person. | Une la forma de {εἰμί} con la persona. :: εἶ = tu | you (one) | tú ;; ἐστίν = ele, ela | he, she, it | él, ella ;; ἐσμέν = nós | we | nosotros ;; ἐστέ = vós | you (several) | vosotros :: Em {ἐσμέν} e {ἐστέ} ainda se veem os finais {-μεν} e {-τε}. | In {ἐσμέν} and {ἐστέ} you can still see the endings {-μεν} and {-τε}. | En {ἐσμέν} y {ἐστέ} todavía se ven los finales {-μεν} y {-τε}.
+
+# Verbos contratos | Contract verbs | Verbos contractos
+~ ἀγαπῶ, ποιῶ, πληρῶ
+@ verbo
+% JHN.3.35, 1JN.4.19, JHN.21.15-17, MRK.2.7
+<pt
+Alguns verbos têm uma vogal no fim do radical: {ἀγαπάω} (agapaō) «amar», {ποιέω} (poieō) «fazer», {πληρόω} (plēroō) «encher, cumprir». No presente, essa vogal se funde com a do final.
+
+## O dicionário e o texto
+
+O dicionário traz a forma aberta, {ἀγαπάω}. No texto você encontra a fundida, {ἀγαπῶ} (agapō) «amo». O circunflexo é boa pista de fusão.
+
+## Verbos em {-άω}
+
+{α} com som de «o» dá {ω}: {ἀγαπῶμεν}. {α} com som de «e» dá {α}: {ἀγαπᾶτε}. O iota fica embaixo: {ἀγαπᾷ} (agapa) «ama».
+
+## Verbos em {-έω}
+
+São os mais numerosos. {ε} + {ε} dá {ει}: {ποιεῖτε}. {ε} + {ο} dá {ου}: {ποιοῦμεν}. Antes de vogal longa ou ditongo o {ε} some: {ποιῶ}, {ποιεῖ}.
+
+## Verbos em {-όω}
+
+{ο} + {ε} e {ο} + {ο} dão {ου}: {πληροῦτε}, {πληροῦμεν}. Com {ει} dá {οι}: {πληροῖ} (plēroi) «cumpre».
+>
+<en
+Some verbs have a vowel at the end of the stem: {ἀγαπάω} (agapaō) "love", {ποιέω} (poieō) "do, make", {πληρόω} (plēroō) "fill, fulfil". In the present that vowel merges with the one in the ending.
+
+## Dictionary and text
+
+The dictionary gives the open form, {ἀγαπάω}. In the text you meet the merged one, {ἀγαπῶ} (agapō) "I love". A circumflex is a good sign of merging.
+
+## Verbs in {-άω}
+
+{α} with an "o" sound gives {ω}: {ἀγαπῶμεν}. {α} with an "e" sound gives {α}: {ἀγαπᾶτε}. The iota goes below: {ἀγαπᾷ} (agapa) "he loves".
+
+## Verbs in {-έω}
+
+These are the most numerous. {ε} + {ε} gives {ει}: {ποιεῖτε}. {ε} + {ο} gives {ου}: {ποιοῦμεν}. Before a long vowel or a diphthong the {ε} disappears: {ποιῶ}, {ποιεῖ}.
+
+## Verbs in {-όω}
+
+{ο} + {ε} and {ο} + {ο} give {ου}: {πληροῦτε}, {πληροῦμεν}. With {ει} the result is {οι}: {πληροῖ} (plēroi) "he fulfils".
+>
+<es
+Algunos verbos tienen una vocal al final de la raíz: {ἀγαπάω} (agapaō) «amar», {ποιέω} (poieō) «hacer», {πληρόω} (plēroō) «llenar, cumplir». En el presente, esa vocal se funde con la del final.
+
+## El diccionario y el texto
+
+El diccionario trae la forma abierta, {ἀγαπάω}. En el texto encuentras la fundida, {ἀγαπῶ} (agapō) «amo». El circunflejo es una buena pista de fusión.
+
+## Verbos en {-άω}
+
+{α} con sonido de «o» da {ω}: {ἀγαπῶμεν}. {α} con sonido de «e» da {α}: {ἀγαπᾶτε}. La iota va debajo: {ἀγαπᾷ} (agapa) «ama».
+
+## Verbos en {-έω}
+
+Son los más numerosos. {ε} + {ε} da {ει}: {ποιεῖτε}. {ε} + {ο} da {ου}: {ποιοῦμεν}. Ante vocal larga o diptongo la {ε} desaparece: {ποιῶ}, {ποιεῖ}.
+
+## Verbos en {-όω}
+
+{ο} + {ε} y {ο} + {ο} dan {ου}: {πληροῦτε}, {πληροῦμεν}. Con {ει} da {οι}: {πληροῖ} (plēroi) «cumple».
+>
+v ἀγαπάω: amar | to love | amar
+v ποιέω: fazer | to do, to make | hacer
+v πληρόω: encher, cumprir | to fill, to fulfil | llenar, cumplir
+v λαλέω: falar | to speak | hablar
+v φιλέω: amar, querer bem | to love, to be fond of | amar, querer
+v ζητέω: buscar | to seek | buscar
+v καλέω: chamar | to call | llamar
+v ζάω: viver | to live | vivir
+v ὅτι: porque, que | because, that | porque, que
+v πατήρ: pai | father | padre
+r {ε} + {ε} dá {ει}; {ε} + {ο} dá {ου}. | {ε} + {ε} gives {ει}; {ε} + {ο} gives {ου}. | {ε} + {ε} da {ει}; {ε} + {ο} da {ου}.
+r {α} + {ε} dá {α}; {α} + {ο} dá {ω}. | {α} + {ε} gives {α}; {α} + {ο} gives {ω}. | {α} + {ε} da {α}; {α} + {ο} da {ω}.
+r {ο} + {ε} dá {ου}; {ο} + {ει} dá {οι}. | {ο} + {ε} gives {ου}; {ο} + {ει} gives {οι}. | {ο} + {ε} da {ου}; {ο} + {ει} da {οι}.
+n Dois verbos para amar | Two verbs for love | Dos verbos para amar :: Em João 21, Jesus pergunta com {ἀγαπᾷς} (agapas) e Pedro responde com {φιλῶ} (philō); na terceira vez Jesus também usa {φιλεῖς} (phileis). Os estudiosos discutem se há diferença de sentido ali. João usa os dois verbos para o amor do Pai pelo Filho. | In John 21 Jesus asks with {ἀγαπᾷς} (agapas) and Peter answers with {φιλῶ} (philō); the third time Jesus too uses {φιλεῖς} (phileis). Scholars debate whether a difference is meant there. John uses both verbs for the Father's love for the Son. | En Juan 21, Jesús pregunta con {ἀγαπᾷς} (agapas) y Pedro responde con {φιλῶ} (philō); la tercera vez Jesús también usa {φιλεῖς} (phileis). Los estudiosos discuten si allí hay diferencia de sentido. Juan usa los dos verbos para el amor del Padre al Hijo.
+x ὁ πατὴρ ἀγαπᾷ τὸν υἱόν [JHN.3.35] :: ho patēr agapa ton hyion :: O Pai ama o Filho. | The Father loves the Son. | El Padre ama al Hijo.
+x τί οὗτος οὕτως λαλεῖ; [MRK.2.7] :: ti houtos houtōs lalei? :: Por que este fala assim? | Why does this man speak like this? | ¿Por qué habla este así?
+x σὺ γινώσκεις ὅτι φιλῶ σε [JHN.21.17] :: sy ginōskeis hoti philō se :: Tu sabes que te amo. | You know that I love you. | Tú sabes que te amo.
+t O presente dos contratos | The present of contract verbs | El presente de los contractos
+h Pessoa | Person | Persona || ἀγαπάω || ποιέω || πληρόω
+- eu | I | yo || ἀγαπῶ || ποιῶ || πληρῶ
+- tu | you (one) | tú || ἀγαπᾷς || ποιεῖς || πληροῖς
+- ele, ela | he, she, it | él, ella || ἀγαπᾷ || ποιεῖ || πληροῖ
+- nós | we | nosotros || ἀγαπῶμεν || ποιοῦμεν || πληροῦμεν
+- vós | you (several) | vosotros || ἀγαπᾶτε || ποιεῖτε || πληροῦτε
+- eles, elas | they | ellos, ellas || ἀγαπῶσι(ν) || ποιοῦσι(ν) || πληροῦσι(ν)
+? {λαλοῦμεν} vem de qual verbo do dicionário? | Which dictionary verb does {λαλοῦμεν} come from? | ¿De qué verbo del diccionario viene {λαλοῦμεν}? :: λαλέω ;; λαλάω ;; λάλω :: {ου} em «nós» resulta aqui de {ε} + {ο}. Um verbo em {-άω} daria {-ῶμεν}, e um sem contração, {-ομεν}. | {ου} in "we" comes here from {ε} + {ο}. A verb in {-άω} would give {-ῶμεν}, and one without contraction, {-ομεν}. | {ου} en «nosotros» resulta aquí de {ε} + {ο}. Un verbo en {-άω} daría {-ῶμεν}, y uno sin contracción, {-ομεν}.
+_ Ponha {ποιέω} na forma de «vós», presente: ___ | Put {ποιέω} in the "you (several)" form, present: ___ | Pon {ποιέω} en la forma de «vosotros», presente: ___ :: ποιεῖτε :: Duas vogais iguais se encontram: {ε} + {ε}. | Two equal vowels meet: {ε} + {ε}. | Se encuentran dos vocales iguales: {ε} + {ε}. :: {ποιέ} + {ετε}: {ε} + {ε} dá {ει}, com circunflexo. | {ποιέ} + {ετε}: {ε} + {ε} gives {ει}, with a circumflex. | {ποιέ} + {ετε}: {ε} + {ε} da {ει}, con circunflejo.
+? «Tu amas» é: | "You love" (one person) is: | «Tú amas» es: :: ἀγαπᾷς ;; ἀγαπῶ ;; ἀγαπᾶτε :: O {ς} final marca «tu», e o iota do final {-εις} fica embaixo do {α}. | The final {ς} marks "you" (one), and the iota of {-εις} goes under the {α}. | La {ς} final marca «tú», y la iota de {-εις} va debajo de la {α}.
+& Ligue a forma aberta à fundida. | Match the open form with the merged one. | Une la forma abierta con la fundida. :: ἀγαπάομεν = ἀγαπῶμεν ;; ποιέομεν = ποιοῦμεν ;; ἀγαπάετε = ἀγαπᾶτε ;; πληρόει = πληροῖ :: {αο} dá {ω}, {εο} dá {ου}, {αε} dá {α}, {οει} dá {οι}. | {αο} gives {ω}, {εο} gives {ου}, {αε} gives {α}, {οει} gives {οι}. | {αο} da {ω}, {εο} da {ου}, {αε} da {α}, {οει} da {οι}.
+
+# O passado: imperfeito e aoristo | The past: imperfect and aorist | El pasado: imperfecto y aoristo
+~ ἔλυον, ἔλυσα
+@ verbo
+% JHN.3.16, MRK.2.13, LUK.17.27, ROM.4.3
+<pt
+O grego tem dois passados muito usados. Os dois levam um sinal na frente, o aumento.
+
+## O aumento
+
+Antes de consoante, é um {ε-}: {λύω} (lyō) «solto», {ἔλυον} (elyon) «soltava». Se o verbo começa por vogal, ela se alonga: {ἀκούω}, {ἤκουον} (ēkouon) «ouvia».
+
+## O imperfeito
+
+Usa o radical do presente: {ἔλυον}, {ἔλυες}, {ἔλυεν}. Mostra a ação em curso ou repetida no passado: {ἐδίδασκεν} (edidasken) «ensinava».
+
+## O aoristo
+
+Põe um {σ} e finais com {α}: {ἔλυσα}, {ἔλυσας}, {ἔλυσεν}. Apresenta a ação como um todo, sem olhar por dentro: {ἐπίστευσεν} (episteusen) «creu». Ele não diz se ela foi rápida ou demorada, única ou repetida.
+
+## O {σ} e as consoantes
+
+{π}, {β}, {φ} + {σ} dão {ψ}: {γράφω}, {ἔγραψα} (egrapsa). {κ}, {γ}, {χ} + {σ} dão {ξ}: {διώκω}, {ἐδίωξα} (ediōxa). {τ}, {δ}, {θ} e muitas vezes {ζ} caem: {βαπτίζω}, {ἐβάπτισα} (ebaptisa).
+
+## Os contratos
+
+A vogal se alonga antes do {σ}: {ἀγαπάω}, {ἠγάπησα} (ēgapēsa); {ποιέω}, {ἐποίησα} (epoiēsa).
+>
+<en
+Greek has two very common past tenses. Both carry a sign at the front, the augment.
+
+## The augment
+
+Before a consonant it is {ε-}: {λύω} (lyō) "I loose", {ἔλυον} (elyon) "I was loosing". If the verb begins with a vowel, the vowel lengthens: {ἀκούω}, {ἤκουον} (ēkouon) "I was hearing".
+
+## The imperfect
+
+It uses the present stem: {ἔλυον}, {ἔλυες}, {ἔλυεν}. It shows an action in progress or repeated in the past: {ἐδίδασκεν} (edidasken) "he was teaching, used to teach".
+
+## The aorist
+
+It adds {σ} and endings with {α}: {ἔλυσα}, {ἔλυσας}, {ἔλυσεν}. It presents the action as a whole, without looking inside it: {ἐπίστευσεν} (episteusen) "he believed". It does not say whether it was quick or long, single or repeated.
+
+## {σ} and the consonants
+
+{π}, {β}, {φ} + {σ} give {ψ}: {γράφω}, {ἔγραψα} (egrapsa). {κ}, {γ}, {χ} + {σ} give {ξ}: {διώκω}, {ἐδίωξα} (ediōxa). {τ}, {δ}, {θ} and often {ζ} drop out: {βαπτίζω}, {ἐβάπτισα} (ebaptisa).
+
+## Contract verbs
+
+The vowel lengthens before {σ}: {ἀγαπάω}, {ἠγάπησα} (ēgapēsa); {ποιέω}, {ἐποίησα} (epoiēsa).
+>
+<es
+El griego tiene dos pasados muy usados. Los dos llevan una señal delante, el aumento.
+
+## El aumento
+
+Ante consonante es una {ε-}: {λύω} (lyō) «suelto», {ἔλυον} (elyon) «soltaba». Si el verbo empieza por vocal, esta se alarga: {ἀκούω}, {ἤκουον} (ēkouon) «oía».
+
+## El imperfecto
+
+Usa la raíz del presente: {ἔλυον}, {ἔλυες}, {ἔλυεν}. Muestra la acción en curso o repetida en el pasado: {ἐδίδασκεν} (edidasken) «enseñaba».
+
+## El aoristo
+
+Pone una {σ} y finales con {α}: {ἔλυσα}, {ἔλυσας}, {ἔλυσεν}. Presenta la acción como un todo, sin mirarla por dentro: {ἐπίστευσεν} (episteusen) «creyó». No dice si fue rápida o larga, única o repetida.
+
+## La {σ} y las consonantes
+
+{π}, {β}, {φ} + {σ} dan {ψ}: {γράφω}, {ἔγραψα} (egrapsa). {κ}, {γ}, {χ} + {σ} dan {ξ}: {διώκω}, {ἐδίωξα} (ediōxa). {τ}, {δ}, {θ} y muchas veces {ζ} caen: {βαπτίζω}, {ἐβάπτισα} (ebaptisa).
+
+## Los contractos
+
+La vocal se alarga ante la {σ}: {ἀγαπάω}, {ἠγάπησα} (ēgapēsa); {ποιέω}, {ἐποίησα} (epoiēsa).
+>
+v λύω: soltar, desatar | to loose, to untie | soltar, desatar
+v διδάσκω: ensinar | to teach | enseñar
+v διώκω: perseguir | to pursue, to persecute | perseguir
+v βαπτίζω: batizar | to baptize | bautizar
+v ἐσθίω: comer | to eat | comer
+v πίνω: beber | to drink | beber
+v κηρύσσω: proclamar | to proclaim | proclamar
+v ὄχλος: multidão | crowd | multitud
+v γάρ: pois | for | pues
+v δέ: mas, e | but, and | pero, y
+r Imperfeito: aumento + radical do presente. Ação em curso ou repetida. | Imperfect: augment + present stem. Action in progress or repeated. | Imperfecto: aumento + raíz del presente. Acción en curso o repetida.
+r Aoristo: aumento + {σ} + finais com {α}. Ação vista como um todo. | Aorist: augment + {σ} + endings with {α}. Action seen as a whole. | Aoristo: aumento + {σ} + finales con {α}. Acción vista como un todo.
+r Verbo que começa por {α} ou {ε} tem aumento em {η}, na maioria dos casos: {ἀγαπάω}, {ἠγάπησα}. | A verb beginning with {α} or {ε} mostly has {η} as its augment: {ἀγαπάω}, {ἠγάπησα}. | El verbo que empieza por {α} o {ε} suele tener aumento en {η}: {ἀγαπάω}, {ἠγάπησα}.
+n {Ἔλυον} tem dois sujeitos | {Ἔλυον} has two subjects | {Ἔλυον} tiene dos sujetos :: No imperfeito, «eu» e «eles» têm a mesma forma: {ἔλυον}. No aoristo eles se separam: {ἔλυσα} «eu soltei», {ἔλυσαν} «eles soltaram». | In the imperfect, "I" and "they" share one form: {ἔλυον}. In the aorist they differ: {ἔλυσα} "I loosed", {ἔλυσαν} "they loosed". | En el imperfecto, «yo» y «ellos» tienen la misma forma: {ἔλυον}. En el aoristo se separan: {ἔλυσα} «solté», {ἔλυσαν} «soltaron».
+x ἠγάπησεν ὁ θεὸς τὸν κόσμον [JHN.3.16] :: ēgapēsen ho theos ton kosmon :: Deus amou o mundo. | God loved the world. | Dios amó al mundo.
+x καὶ ἐδίδασκεν αὐτούς [MRK.2.13] :: kai edidasken autous :: E ele os ensinava. | And he was teaching them. | Y les enseñaba.
+x ἤσθιον, ἔπινον [LUK.17.27] :: ēsthion, epinon :: Comiam, bebiam. | They were eating, they were drinking. | Comían, bebían.
+x ἐπίστευσεν δὲ Ἀβραὰμ τῷ θεῷ [ROM.4.3] :: episteusen de Abraam tō theō :: E Abraão creu em Deus. | And Abraham believed God. | Y Abraham creyó a Dios.
+t λύω no passado | λύω in the past | λύω en el pasado
+h Pessoa | Person | Persona || Imperfeito | Imperfect | Imperfecto || Aoristo | Aorist | Aoristo
+- eu | I | yo || ἔλυον || ἔλυσα
+- tu | you (one) | tú || ἔλυες || ἔλυσας
+- ele, ela | he, she, it | él, ella || ἔλυε(ν) || ἔλυσε(ν)
+- nós | we | nosotros || ἐλύομεν || ἐλύσαμεν
+- vós | you (several) | vosotros || ἐλύετε || ἐλύσατε
+- eles, elas | they | ellos, ellas || ἔλυον || ἔλυσαν
+? O que diz o aoristo sobre a ação? | What does the aorist say about the action? | ¿Qué dice el aoristo sobre la acción? :: Ele a apresenta como um todo. | It presents it as a whole. | La presenta como un todo. ;; Que ela foi rápida. | That it was quick. | Que fue rápida. ;; Que ela ainda não acabou. | That it is not finished yet. | Que todavía no ha acabado. :: A duração e a repetição vêm do contexto; o aoristo não as informa. | Length and repetition come from the context; the aorist does not tell them. | La duración y la repetición vienen del contexto; el aoristo no las informa.
+_ Ponha {βαπτίζω} no aoristo, «eu»: ___ | Put {βαπτίζω} in the aorist, "I": ___ | Pon {βαπτίζω} en aoristo, «yo»: ___ :: ἐβάπτισα :: Aumento na frente; o {ζ} cai diante do {σ}. | Augment at the front; {ζ} drops before {σ}. | Aumento delante; la {ζ} cae ante la {σ}. :: Aumento {ἐ-}, queda do {ζ} e final {-σα}: «batizei». | Augment {ἐ-}, loss of {ζ} and ending {-σα}: "I baptized". | Aumento {ἐ-}, caída de la {ζ} y final {-σα}: «bauticé».
+? {ἐλύομεν} é: | {ἐλύομεν} is: | {ἐλύομεν} es: :: imperfeito, «nós» | imperfect, "we" | imperfecto, «nosotros» ;; aoristo, «nós» | aorist, "we" | aoristo, «nosotros» ;; presente, «nós» | present, "we" | presente, «nosotros» :: Tem aumento, então não é presente; não tem {σα}, então não é aoristo. | It has an augment, so it is not present; it has no {σα}, so it is not aorist. | Tiene aumento, así que no es presente; no tiene {σα}, así que no es aoristo.
+& Ligue o presente ao aoristo. | Match the present with the aorist. | Une el presente con el aoristo. :: γράφω = ἔγραψα ;; ἀκούω = ἤκουσα ;; διώκω = ἐδίωξα ;; ποιέω = ἐποίησα :: {φσ} dá {ψ}, {κσ} dá {ξ}, e a vogal do contrato se alonga. | {φσ} gives {ψ}, {κσ} gives {ξ}, and the vowel of the contract verb lengthens. | {φσ} da {ψ}, {κσ} da {ξ}, y la vocal del contracto se alarga.
+
+# O subjuntivo e o optativo | The subjunctive and the optative | El subjuntivo y el optativo
+~ ἵνα πιστεύητε; μὴ γένοιτο
+@ verbo
+% JHN.20.31, JHN.3.17, 1JN.4.7, ROM.6.2, LUK.1.38
+<pt
+O subjuntivo fala do que se quer, se espera ou pode acontecer, como em «para que creiais».
+
+## A forma
+
+A vogal do final fica longa: {λύομεν} «soltamos», {λύωμεν} (lyōmen) «soltemos»; {λύετε}, {λύητε} (lyēte). No aoristo há {σ}, mas não há aumento: {λύσω}, {λύσῃς}, {λύσῃ} (lysō, lysēs, lysē).
+
+## Presente ou aoristo
+
+Aqui a diferença não é de tempo. O presente vê a ação em andamento; o aoristo a vê como um todo.
+
+## Depois de {ἵνα}
+
+{ἵνα} (hina) «para que» pede em geral subjuntivo: {ἵνα πιστεύητε} (hina pisteuēte) «para que creiais».
+
+## Vamos!
+
+Na forma de «nós», ele convida: {ἀγαπῶμεν ἀλλήλους} (agapōmen allēlous) «amemos uns aos outros».
+
+## A negação
+
+Com o subjuntivo é {μή} (mē), não {οὐ}.
+
+## O optativo
+
+Exprime desejo e é raro no Novo Testamento. A forma mais comum é {γένοιτο} (genoito) «aconteça», de {γίνομαι} (ginomai). Paulo a usa para rejeitar uma ideia: {μὴ γένοιτο} (mē genoito) «de modo nenhum!».
+>
+<en
+The subjunctive speaks of what is wanted, expected or possible, as in "so that you may believe".
+
+## The form
+
+The vowel of the ending is long: {λύομεν} "we loose", {λύωμεν} (lyōmen) "let us loose"; {λύετε}, {λύητε} (lyēte). In the aorist there is {σ} but no augment: {λύσω}, {λύσῃς}, {λύσῃ} (lysō, lysēs, lysē).
+
+## Present or aorist
+
+Here the difference is not one of time. The present sees the action in progress; the aorist sees it as a whole.
+
+## After {ἵνα}
+
+{ἵνα} (hina) "so that" usually takes the subjunctive: {ἵνα πιστεύητε} (hina pisteuēte) "so that you may believe".
+
+## Let us!
+
+In the "we" form it invites: {ἀγαπῶμεν ἀλλήλους} (agapōmen allēlous) "let us love one another".
+
+## The negative
+
+With the subjunctive it is {μή} (mē), not {οὐ}.
+
+## The optative
+
+It expresses a wish and is rare in the New Testament. The most common form is {γένοιτο} (genoito) "may it happen", from {γίνομαι} (ginomai). Paul uses it to reject an idea: {μὴ γένοιτο} (mē genoito) "by no means!".
+>
+<es
+El subjuntivo habla de lo que se quiere, se espera o puede pasar, como en «para que creáis».
+
+## La forma
+
+La vocal del final es larga: {λύομεν} «soltamos», {λύωμεν} (lyōmen) «soltemos»; {λύετε}, {λύητε} (lyēte). En el aoristo hay {σ}, pero no hay aumento: {λύσω}, {λύσῃς}, {λύσῃ} (lysō, lysēs, lysē).
+
+## Presente o aoristo
+
+Aquí la diferencia no es de tiempo. El presente ve la acción en curso; el aoristo la ve como un todo.
+
+## Después de {ἵνα}
+
+{ἵνα} (hina) «para que» pide por lo general subjuntivo: {ἵνα πιστεύητε} (hina pisteuēte) «para que creáis».
+
+## ¡Vamos!
+
+En la forma de «nosotros» invita: {ἀγαπῶμεν ἀλλήλους} (agapōmen allēlous) «amémonos unos a otros».
+
+## La negación
+
+Con el subjuntivo es {μή} (mē), no {οὐ}.
+
+## El optativo
+
+Expresa deseo y es raro en el Nuevo Testamento. La forma más común es {γένοιτο} (genoito) «suceda», de {γίνομαι} (ginomai). Pablo la usa para rechazar una idea: {μὴ γένοιτο} (mē genoito) «¡de ningún modo!».
+>
+v ἵνα: para que | so that, in order that | para que
+v μή: não | not | no
+v ἐάν: se | if | si
+v ἀλλήλων: uns aos outros | one another | unos a otros
+v γίνομαι: tornar-se, acontecer | to become, to happen | llegar a ser, suceder
+v κρίνω: julgar | to judge | juzgar
+v σώζω: salvar | to save | salvar
+v ῥῆμα: palavra, dito | word, saying | palabra, dicho
+v κατά: segundo, conforme | according to | según, conforme a
+r Subjuntivo: vogal longa no final, {ω} ou {η}. | Subjunctive: long vowel in the ending, {ω} or {η}. | Subjuntivo: vocal larga en el final, {ω} o {η}.
+r O subjuntivo aoristo não tem aumento. | The aorist subjunctive has no augment. | El subjuntivo aoristo no tiene aumento.
+r O indicativo se nega em geral com {οὐ}; o subjuntivo, com {μή}. | The indicative is usually negated with {οὐ}; the subjunctive, with {μή}. | El indicativo se niega por lo general con {οὐ}; el subjuntivo, con {μή}.
+n A negação forte | The strong negative | La negación fuerte :: {οὐ μή} (ou mē) com subjuntivo aoristo nega com força o que virá: {οὐ μὴ περιπατήσῃ ἐν τῇ σκοτίᾳ} (ou mē peripatēsē en tē skotia), João 8:12, «de modo nenhum andará na escuridão». | {οὐ μή} (ou mē) with the aorist subjunctive strongly denies something future: {οὐ μὴ περιπατήσῃ ἐν τῇ σκοτίᾳ} (ou mē peripatēsē en tē skotia), John 8:12, "will certainly not walk in the darkness". | {οὐ μή} (ou mē) con subjuntivo aoristo niega con fuerza lo que vendrá: {οὐ μὴ περιπατήσῃ ἐν τῇ σκοτίᾳ} (ou mē peripatēsē en tē skotia), Juan 8:12, «de ningún modo andará en la oscuridad».
+x ταῦτα δὲ γέγραπται ἵνα πιστεύητε [JHN.20.31] :: tauta de gegraptai hina pisteuēte :: Mas estas coisas estão escritas para que creiais. | But these things are written so that you may believe. | Pero estas cosas están escritas para que creáis.
+x ἵνα σωθῇ ὁ κόσμος δι’ αὐτοῦ [JHN.3.17] :: hina sōthē ho kosmos di’ autou :: para que o mundo seja salvo por ele | so that the world may be saved through him | para que el mundo sea salvado por él
+x Ἀγαπητοί, ἀγαπῶμεν ἀλλήλους [1JN.4.7] :: agapētoi, agapōmen allēlous :: Amados, amemos uns aos outros. | Beloved, let us love one another. | Amados, amémonos unos a otros.
+x γένοιτό μοι κατὰ τὸ ῥῆμά σου [LUK.1.38] :: genoito moi kata to rhēma sou :: Aconteça comigo segundo a tua palavra. | May it happen to me according to your word. | Suceda conmigo según tu palabra.
+t O subjuntivo | The subjunctive | El subjuntivo
+h Pessoa | Person | Persona || Presente | Present | Presente || Aoristo | Aorist | Aoristo || εἰμί
+- eu | I | yo || λύω || λύσω || ὦ
+- tu | you (one) | tú || λύῃς || λύσῃς || ᾖς
+- ele, ela | he, she, it | él, ella || λύῃ || λύσῃ || ᾖ
+- nós | we | nosotros || λύωμεν || λύσωμεν || ὦμεν
+- vós | you (several) | vosotros || λύητε || λύσητε || ἦτε
+- eles, elas | they | ellos, ellas || λύωσι(ν) || λύσωσι(ν) || ὦσι(ν)
+? Em {ἵνα πιστεύητε}, o que mostra que é subjuntivo? | In {ἵνα πιστεύητε}, what shows the subjunctive? | En {ἵνα πιστεύητε}, ¿qué muestra que es subjuntivo? :: a vogal longa {η} | the long vowel {η} | la vocal larga {η} ;; um aumento | an augment | un aumento ;; um {σ} | a {σ} | una {σ} :: O indicativo é {πιστεύετε}, com {ε}; o subjuntivo tem {η}. | The indicative is {πιστεύετε}, with {ε}; the subjunctive has {η}. | El indicativo es {πιστεύετε}, con {ε}; el subjuntivo tiene {η}.
+_ Ponha {λύω} no subjuntivo presente, «nós»: «ἵνα ___» («para que soltemos»). | Put {λύω} in the present subjunctive, "we": "ἵνα ___" ("so that we may loose"). | Pon {λύω} en subjuntivo presente, «nosotros»: «ἵνα ___» («para que soltemos»). :: λύωμεν :: Alongue a vogal de {λύομεν}. | Lengthen the vowel of {λύομεν}. | Alarga la vocal de {λύομεν}. :: O {ο} do indicativo vira {ω} no subjuntivo. | The {ο} of the indicative becomes {ω} in the subjunctive. | La {ο} del indicativo pasa a {ω} en el subjuntivo.
+? {μὴ γένοιτο} em Romanos 6:2 serve para: | {μὴ γένοιτο} in Romans 6:2 serves to: | {μὴ γένοιτο} en Romanos 6:2 sirve para: :: rejeitar uma ideia | reject an idea | rechazar una idea ;; dar uma ordem a alguém | give someone an order | dar una orden a alguien ;; contar um fato passado | report a past event | contar un hecho pasado :: É optativo, o modo do desejo: «que isso não aconteça!». | It is an optative, the mood of wishing: "may it not happen!". | Es optativo, el modo del deseo: «¡que no suceda!».
+& Ligue o indicativo ao subjuntivo da mesma pessoa. | Match the indicative with the subjunctive of the same person. | Une el indicativo con el subjuntivo de la misma persona. :: λύεις = λύῃς ;; λύει = λύῃ ;; λύετε = λύητε ;; λύουσιν = λύωσιν :: {ει} vira {ῃ}, {ε} vira {η} e {ου} vira {ω}. | {ει} becomes {ῃ}, {ε} becomes {η} and {ου} becomes {ω}. | {ει} pasa a {ῃ}, {ε} pasa a {η} y {ου} pasa a {ω}.
+
+# O imperativo | The imperative | El imperativo
+~ πίστευε, πίστευσον
+@ verbo
+% MRK.1.15, MRK.5.36, LUK.8.50, JHN.2.19, MRK.4.9
+<pt
+O imperativo dá ordens, conselhos e faz pedidos, também a Deus.
+
+## Para «tu» e para «vós»
+
+No presente: {λῦε} (lye) «solta», {λύετε} (lyete) «soltai». No aoristo: {λῦσον} (lyson), {λύσατε} (lysate). Não há aumento.
+
+## Presente e aoristo
+
+O presente pede a ação como processo ou hábito; o aoristo a pede como um todo. A escolha pode ser só de ponto de vista. A mesma fala de Jesus a Jairo aparece como {πίστευε} (pisteue) em Marcos 5:36 e {πίστευσον} (pisteuson) em Lucas 8:50.
+
+## A terceira pessoa
+
+O grego também manda em «ele»: {ἀκουέτω} (akouetō) «que ele ouça», {λυσάτω} (lysatō) «que ele solte».
+
+## Proibir
+
+Há dois modos: {μή} + imperativo presente, {μὴ φοβοῦ} (mē phobou) «não temas»; e {μή} + subjuntivo aoristo, {μὴ νομίσητε} (mē nomisēte) «não penseis».
+
+## «Vós» parece indicativo
+
+{πιστεύετε} pode ser «credes» ou «crede!». O contexto decide.
+>
+<en
+The imperative gives orders and advice and makes requests, also to God.
+
+## To one and to several
+
+In the present: {λῦε} (lye) "loose" to one person, {λύετε} (lyete) to several. In the aorist: {λῦσον} (lyson), {λύσατε} (lysate). There is no augment.
+
+## Present and aorist
+
+The present asks for the action as a process or habit; the aorist asks for it as a whole. The choice may be only a point of view. The same words of Jesus to Jairus appear as {πίστευε} (pisteue) in Mark 5:36 and {πίστευσον} (pisteuson) in Luke 8:50.
+
+## The third person
+
+Greek can also command "him": {ἀκουέτω} (akouetō) "let him hear", {λυσάτω} (lysatō) "let him loose".
+
+## Forbidding
+
+There are two ways: {μή} + present imperative, {μὴ φοβοῦ} (mē phobou) "do not fear"; and {μή} + aorist subjunctive, {μὴ νομίσητε} (mē nomisēte) "do not think".
+
+## The plural looks like the indicative
+
+{πιστεύετε} can be "you believe" or "believe!". The context decides.
+>
+<es
+El imperativo da órdenes, consejos y hace peticiones, también a Dios.
+
+## Para «tú» y para «vosotros»
+
+En presente: {λῦε} (lye) «suelta», {λύετε} (lyete) «soltad». En aoristo: {λῦσον} (lyson), {λύσατε} (lysate). No hay aumento.
+
+## Presente y aoristo
+
+El presente pide la acción como proceso o hábito; el aoristo la pide como un todo. La elección puede ser solo de punto de vista. Las mismas palabras de Jesús a Jairo aparecen como {πίστευε} (pisteue) en Marcos 5:36 y {πίστευσον} (pisteuson) en Lucas 8:50.
+
+## La tercera persona
+
+El griego también manda a «él»: {ἀκουέτω} (akouetō) «que oiga», {λυσάτω} (lysatō) «que suelte».
+
+## Prohibir
+
+Hay dos modos: {μή} + imperativo presente, {μὴ φοβοῦ} (mē phobou) «no temas»; y {μή} + subjuntivo aoristo, {μὴ νομίσητε} (mē nomisēte) «no penséis».
+
+## «Vosotros» parece indicativo
+
+{πιστεύετε} puede ser «creéis» o «¡creed!». El contexto decide.
+>
+v μετανοέω: arrepender-se | to repent | arrepentirse
+v φοβέομαι: temer | to fear | temer
+v νομίζω: pensar, supor | to think, to suppose | pensar, suponer
+v αἰτέω: pedir | to ask for | pedir
+v ἀκολουθέω: seguir | to follow | seguir
+v ἑτοιμάζω: preparar | to prepare | preparar
+v μόνον: somente | only | solamente
+v ναός: templo, santuário | temple, sanctuary | templo, santuario
+v οὖς: ouvido, orelha | ear | oído, oreja
+r Aoristo: {-σον} para um, {-σατε} para vários. | Aorist: {-σον} to one person, {-σατε} to several. | Aoristo: {-σον} para uno, {-σατε} para varios.
+r Proibição: {μή} + imperativo presente ou {μή} + subjuntivo aoristo. | Prohibition: {μή} + present imperative or {μή} + aorist subjunctive. | Prohibición: {μή} + imperativo presente o {μή} + subjuntivo aoristo.
+r O final {-τω} é ordem na terceira pessoa: «que ele…». | The ending {-τω} is a third-person command: "let him…". | El final {-τω} es orden en tercera persona: «que él…».
+n Nem sempre «para de» | Not always "stop" | No siempre «deja de» :: {μή} com imperativo presente às vezes pede que se pare algo já começado, às vezes proíbe em geral. A forma sozinha não decide; é a cena que mostra. | {μή} with the present imperative sometimes asks to stop something already begun, sometimes forbids in general. The form alone does not decide; the scene shows it. | {μή} con imperativo presente a veces pide dejar algo ya empezado, a veces prohíbe en general. La forma sola no decide; lo muestra la escena.
+x μετανοεῖτε καὶ πιστεύετε ἐν τῷ εὐαγγελίῳ [MRK.1.15] :: metanoeite kai pisteuete en tō euangeliō :: Arrependei-vos e crede no evangelho. | Repent and believe in the gospel. | Arrepentíos y creed en el evangelio.
+x μὴ φοβοῦ, μόνον πίστευε [MRK.5.36] :: mē phobou, monon pisteue :: Não temas, somente crê. | Do not fear, only believe. | No temas, solamente cree.
+x λύσατε τὸν ναὸν τοῦτον [JHN.2.19] :: lysate ton naon touton :: Destruí este templo. | Destroy this temple. | Destruid este templo.
+x ὃς ἔχει ὦτα ἀκούειν, ἀκουέτω [MRK.4.9] :: hos echei ōta akouein, akouetō :: Quem tem ouvidos para ouvir, ouça. | He who has ears to hear, let him hear. | El que tiene oídos para oír, oiga.
+t O imperativo de λύω | The imperative of λύω | El imperativo de λύω
+h Pessoa | Person | Persona || Presente | Present | Presente || Aoristo | Aorist | Aoristo
+- tu | you (one) | tú || λῦε || λῦσον
+- ele, ela | he, she, it | él, ella || λυέτω || λυσάτω
+- vós | you (several) | vosotros || λύετε || λύσατε
+- eles, elas | they | ellos, ellas || λυέτωσαν || λυσάτωσαν
+? {ἀκουέτω} quer dizer: | {ἀκουέτω} means: | {ἀκουέτω} quiere decir: :: que ele ouça | let him hear | que él oiga ;; ouvi! (vós) | hear! (to several) | ¡oíd! (vosotros) ;; ele ouvia | he was hearing | él oía :: {-τω} é o final de imperativo da terceira pessoa. | {-τω} is the third-person imperative ending. | {-τω} es el final de imperativo de tercera persona.
+_ Ponha {πιστεύω} no imperativo aoristo, para uma pessoa: ___ | Put {πιστεύω} in the aorist imperative, to one person: ___ | Pon {πιστεύω} en imperativo aoristo, para una persona: ___ :: πίστευσον :: Compare com {λῦσον}. | Compare {λῦσον}. | Compara con {λῦσον}. :: Radical + {-σον}, sem aumento: «crê!». | Stem + {-σον}, with no augment: "believe!". | Raíz + {-σον}, sin aumento: «¡cree!».
+? Qual frase é uma proibição? | Which sentence is a prohibition? | ¿Qué frase es una prohibición? :: μὴ νομίσητε ;; οὐκ ἀκούετε ;; λύσατε :: {μή} com subjuntivo aoristo proíbe. {οὐκ ἀκούετε} só nega um fato: «não ouvis». | {μή} with the aorist subjunctive forbids. {οὐκ ἀκούετε} only denies a fact: "you do not hear". | {μή} con subjuntivo aoristo prohíbe. {οὐκ ἀκούετε} solo niega un hecho: «no oís».
+& Ligue o imperativo presente ao aoristo. | Match the present imperative with the aorist. | Une el imperativo presente con el aoristo. :: λῦε = λῦσον ;; λυέτω = λυσάτω ;; λύετε = λύσατε ;; πίστευε = πίστευσον :: O aoristo acrescenta {σ}; a pessoa continua a mesma em cada par. | The aorist adds {σ}; the person stays the same in each pair. | El aoristo añade {σ}; la persona sigue siendo la misma en cada par.

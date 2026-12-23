@@ -2,160 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 11,
-  section: T('Verb'),
-  title: T('Aspect: the particle {了}'),
-  subtitle: T('It does not mark tense — it marks that the situation is over'),
-  body: C(`
-## {le} comes after the verb
+  title: T('{了} (le), {过} (guo) and {着} (zhe)'),
+  subtitle: T('耶稣哭了。'),
+  section: T('The verb'),
+  bibleRef: ['JHN.11.35', 'MAT.4.17', 'MAT.12.3'],
+  body: C(`The Chinese verb has no past or future. What it shows, with little words in the neutral tone, is how the action is presented: complete, experienced or under way.
 
-{bù} and {méi} sit before the verb, glued to it. {le} does the opposite: {le} goes after the verb, and {wǒ chī le} is "I ate".
+## {了} (le) after the verb: a complete action
 
-The pair binds what negates to what closes: **what negates goes in before the verb, what closes the situation goes in after it**. {wǒ méi chī le}, "I did not eat", carries both marks in their own places, and swapping either one destroys the phrase. Once negation takes the front and aspect takes the back, the middle of the phrase is free, and that is where time and place go.
+{他吃了饼} (tā chī le bǐng) "he ate the bread". The action is seen as a whole. Often that falls in the past, but not always: in {明天我吃了饭就去} (míngtiān wǒ chī le fàn jiù qù), "tomorrow, after eating, I will go", the meal has not happened yet.
 
-## {le} is not tense
+## {了} (le) at the end of the sentence: something changed
 
-The mistake a Portuguese speaker brings along is hunting for a conjugation. In Portuguese the past is inside the verb: "comi", "falou", "parti". In Mandarin the verb {chī} is the same in every situation: {wǒ chī} and {wǒ chī le} use exactly the same word. What changes is the particle, and what it says is not "past": it is that the situation, taken whole, is **complete**.
+{天国近了} (tiānguó jìn le) "the kingdom of heaven has come near": before, it was not near, and now it is. {他病了} (tā bìng le) "he has fallen ill".
 
-So the honest contrast is between the two forms without {le}:
+## {过} (guo): it has happened at some time
 
-- {wǒ chī} — "I eat", and nothing more. It may be what I do every day, or what I would do in some scenario. The action is under way, with no beginning and no end marked.
-- {wǒ chī le} — "I ate", and with it: the situation is over. The meal is finished, the topic closes.
+{我念过这本书} (wǒ niàn guo zhè běn shū) "I have read this book". It speaks of experience.
 
-A Portuguese speaker translates {wǒ chī} as "I ate" almost by reflex, and loses the information. The same Mandarin serves for "I eat" and for "I ate", and the context chooses between them, not the verb. And the opposite mistake is just as common: writing {le} everywhere, which is what produces the Mandarin of someone still learning, one complete sentence after another.
+## {着} (zhe): the situation goes on
 
-## When {le} does not appear
+{他们跟着我} (tāmen gēnzhe wǒ) "they follow me, they keep following me". The action or state lasts.
 
-Not every closed situation carries the particle. In {wǒ chīfàn shuìjiào}, "I eat, I sleep", there is no {le}, and the phrase is just as complete to the listener.
+## With {没有} (méiyǒu)
 
-The rule is **chaining**: when two verbs come in sequence and the second describes the action that follows, clearly ordered after the first, the marking of the second is dispensed with. {wǒ chīfàn} and then {shuìjiào}: the second action already says it comes next, and {le} would only waste ink. The same holds in {tā lái wǒ qù}.
-
-The criterion, in practice, is the linking particle's: when the actions form an ordered chain, Mandarin makes the ordering visible through word position and drops the closing marks. Filling in {le} on every verb of a narrative produces something nobody says.
-
-## {le} after an adjective
-
-After an adjective, {le} changes subject: it does not mark action, it marks **transition**. {wǒ hěn gāoxìng} is "I am glad", a neutral state, nothing new, the same today and tomorrow. {tā gāoxìng le} is "he became glad": there was a before in which he was not, and now he is. The {le} is the proof that something happened, which is why the comparison is worth making: the same word and the same four syllables around it already say everything, and one of them carries the event.
-
-## {le} in the Bible
-
-In the Bible this appears on a verb, in one of the best known verses of the book. John 19:30, in the {和合本}, ends with {chéng le}, "it is accomplished", "it has been fulfilled". {chéng} is "to become, to come to be", and the {le} closes a process: the work is done. The Greek original has no particle at all, {τετέλεσται}, and the {和合本} did not invent a tense that was not there; it marked in Mandarin what the Greek already marked in the verb, which was perfective.
-
-And the same chapter uses a verb, not a noun: in John 4:24, {jìngbài}, "to worship", is a verb, with the noun {zhǔ}, "Lord", as its object. {zhǔ zhī} is literally "the one who is Worshipper". Rendering {jìngbài} as "cult" or "worship" without a verb erases the action. Mark 1:15 has {shíjiān dào le}, "the time has come", where the {le} closes the verb {dào} after a subject who is not the speaker.`),
+{没} (méi) and {没有} (méiyǒu) drop the {了} (le) of complete action: {他没吃} (tā méi chī) "he did not eat". But {过} (guo) stays: {他没念过} (tā méi niàn guo) "he has never read it".`),
   vocab: [
-    V('le', '了', 'aspect particle: the situation is complete (after a verb or adjective)'),
-    V('chī', '吃', 'to eat (chī)'),
-    V('shuì', '睡', 'to sleep (shuì)'),
-    V('gāoxìng', '高兴', 'glad, delighted (gāoxìng)'),
-    V('hěn', '很', 'very (hěn)'),
-    V('chéng', '成', 'to become, to be fulfilled (chéng)'),
-    V('jìngbài', '敬拜', 'to worship (jìngbài)'),
-    V('dào', '到', 'to arrive (dào)'),
+    V('了', '了', 'complete action; change (le)'),
+    V('过', '过', 'experience (guo)'),
+    V('着', '着', 'ongoing state (zhe)'),
+    V('哭', '哭', 'to weep (kū)'),
+    V('念', '念', 'to read aloud, to read (niàn)'),
+    V('近', '近', 'near (jìn)'),
+    V('天国', '天国', 'kingdom of heaven (tiānguó)'),
+    V('明天', '明天', 'tomorrow (míngtiān)'),
+    V('跟', '跟', 'to follow (gēn)'),
+    V('病', '病', 'to fall ill; illness (bìng)'),
+    V('已经', '已经', 'already (yǐjīng)'),
   ],
   rules: [
-    { n: '1', text: T('Negation goes in before the verb and aspect after it: {wǒ bù} {chī le}.') },
-    { n: '2', text: T('{le} after a verb marks the situation as complete, not a tense.') },
-    {
-      n: '3',
-      text: T(
-        'Between two chained and ordered actions, {le} does not appear: {wǒ chīfàn shuìjiào}.',
-      ),
-    },
-    { n: '4', text: T('{le} after an adjective is change of state: {tā gāoxìng le}.') },
-    {
-      n: '5',
-      text: T('Without {le}, the verb does not say whether the situation ended: {wǒ chī} is open.'),
-    },
+    { n: '1', text: T('Verb + {了} (le): the action is seen as complete.') },
+    { n: '2', text: T('Sentence + {了} (le): the situation has changed.') },
+    { n: '3', text: T('To deny the fact: {没} (méi) + verb, without {了} (le).') },
   ],
   notes: [
-    {
-      label: T('Why "comi" and "como" are the same two syllables'),
-      text: T(
-        'In Portuguese the past is in the form of the verb. In Mandarin the verb {chī} does not change, and the particle is what says the situation is over. Look for the conjugation in Mandarin and you will not find it: Mandarin does not conjugate for the past.',
-      ),
-    },
-    {
-      label: T('The trap of the sequence'),
-      text: T(
-        'Filling in {le} on every verb of a narrative produces Mandarin nobody speaks. In {wǒ chīfàn shuìjiào} the second action is already ordered after the first, and {le} would only get in the way.',
-      ),
-    },
+    { label: T('{了} (le) is not obligatory'), text: T('A past fact can come without {了} (le). {神爱世人} (Shén ài shìrén) in John 3:16 speaks of something already done, and no little word appears.') },
   ],
   examples: [
-    { text: '我吃了', gloss: T('wǒ chī le — I ate; the situation is over') },
-    {
-      text: '我吃饭 睡觉',
-      gloss: T('wǒ chīfàn shuìjiào — I eat and I sleep (a sequence, without {le})'),
-    },
-    { text: '他高兴了', gloss: T('tā gāoxìng le — he became glad') },
-    { text: '成了', gloss: T('chéng le — it is accomplished') },
+    { text: '耶稣哭了。', translit: 'Yēsū kū le.', gloss: T('Jesus wept.') },
+    { text: '天国近了，你们应当悔改！', translit: 'Tiānguó jìn le, nǐmen yīngdāng huǐgǎi!', gloss: T('The kingdom of heaven has come near; repent!') },
+    { text: '你们没有念过吗？', translit: 'Nǐmen méiyǒu niàn guo ma?', gloss: T('Have you never read it?') },
+    { text: '他们也跟着我', translit: 'Tāmen yě gēnzhe wǒ', gloss: T('They also follow me.') },
   ],
   tables: [
-    {
-      caption: T('The same verb, with and without the particle'),
-      head: [T('Phrase'), T('Reading'), T('Nature of the situation')],
-      rows: [
-        [T('{wǒ} {chī}'), T('I eat'), T('open: habit, action with no marked beginning or end')],
-        [T('{wǒ} {chī le}'), T('I ate'), T('closed: the situation reached its end')],
-        [T('{tā} {gāoxìng}'), T('he is glad'), T('neutral state, nothing new')],
-        [T('{tā} {gāoxìng le}'), T('he became glad'), T('change of state: there was a before')],
-      ],
-    },
-    {
-      caption: T('Where the particle goes in, and where it does not'),
-      head: [T('Phrase'), T('Does {le} appear?'), T('Why')],
-      rows: [
-        [
-          T('{wǒ bù} {chī le}'),
-          T('yes'),
-          T('negation at the front, the particle closes the phrase'),
-        ],
-        [
-          T('{wǒ} {méi} {qù le}'),
-          T('yes'),
-          T('{méi} negates, {le} closes — each mark in its own place'),
-        ],
-        [T('{wǒ} {chīfàn} {shuìjiào}'), T('no'), T('two chained and ordered actions')],
-        [T('{shíjiān} {dào le}'), T('yes'), T('{le} closes the verb after a different subject')],
-      ],
-    },
+    { caption: T('The three little words'), head: [T('Word'), T('It shows'), T('Example'), T('Meaning')], rows: [['了 (le)', T('complete action'), '他吃了饼 (tā chī le bǐng)', T('he ate the bread')], ['过 (guo)', T('experience'), '他念过这本书 (tā niàn guo zhè běn shū)', T('he has read this book')], ['着 (zhe)', T('ongoing state'), '他跟着我 (tā gēnzhe wǒ)', T('he is following me')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {我吃了}, what does the particle {了} mark?'),
-    options: [
-      T('that the action is past'),
-      T('that the situation is complete'),
-      T('that it is a habit'),
-      T('that it is a negation'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('"He did not eat" is:'), options: [T('他没吃了 (tā méi chī le)'), T('他吃了 (tā chī le)'), T('他没吃 (tā méi chī)')], answer: 2, explanation: T('With {没} (méi) the fact did not happen, so the {了} (le) of complete action does not fit.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "he became glad" with the particle: 他高兴____'),
-      answer: '了',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the particle to what it does'),
-      pairs: [
-        { a: T('{了}'), b: T('closes the situation, after the verb') },
-        { a: T('{不}'), b: T('negates, before the verb') },
-        { a: T('{没}'), b: T('negates the past, before the verb') },
-        { a: T('{很}'), b: T('marks degree, before the adjective') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which phrase is correct?'),
-      options: [
-        T('{我吃饭了 睡觉了}'),
-        T('{我吃了饭 睡觉了}'),
-        T('{我吃饭 睡觉}'),
-        T('{我吃饭 睡觉了}'),
-      ],
-      answer: 2,
-    },
+    { kind: 'fill', prompt: T('Complete John 11:35: "耶稣哭___。" ("Jesus wept.")'), answer: '了', hint: T('The action is seen as complete.'), explanation: T('{了} (le) presents the weeping as a whole fact.') },
+    { kind: 'choose', prompt: T('What does {了} (le) show in {天国近了} (tiānguó jìn le)?'), options: [T('that the sentence is a question'), T('that the subject is plural'), T('that the situation has changed')], answer: 2, explanation: T('At the end of the sentence, {了} (le) points to a new situation: now it is near.') },
+    { kind: 'match', prompt: T('Match the form with its meaning.'), pairs: [{ a: '吃了 (chī le)', b: T('ate') }, { a: '吃过 (chī guo)', b: T('has eaten at some time') }, { a: '没吃 (méi chī)', b: T('did not eat') }, { a: '不吃 (bù chī)', b: T('will not eat') }], answer: [0, 1, 2, 3], explanation: T('{了} (le) and {过} (guo) come after the verb; the negatives come before.') },
   ],
 };
