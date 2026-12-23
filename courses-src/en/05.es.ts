@@ -2,102 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  title: T('Lectura: Juan 1:1 (KJV)'),
-  subtitle: T('In the beginning was the Word — lectura guiada de la KJV'),
+  title: T('Lectura: Juan 1:1-5'),
+  subtitle: T('In the beginning was the Word'),
   section: T('Lecturas'),
-  body: C(`## El texto y su registro
+  bibleRef: ['JHN.1.1-5'],
+  body: C(`Leamos la apertura del Evangelio de Juan en la KJV. Casi todo está en el pasado simple de {be}: {was}.
 
-KJV, 1611: {In the beginning was the Word, and the Word was with God, and the Word was God.}
+## Versículo 1
 
-El verso reúne varias estructuras: {was} como verbo irregular, {the Word} con artículo definido y mayúscula, {with} para una relación cercana y {was God} sin artículo ante {God}. Este último patrón hace eco del griego y contiene la afirmación culminante; no es una simple rareza arcaica. El registro es arcaizante, pero la gramática sigue siendo legible.
+{In the beginning was the Word}: el verbo {was} va antes del sujeto {the Word}. Eso da peso a la frase. El orden común sería {the Word was in the beginning}. {the Word was with God} dice con quién estaba. En {the Word was God}, el sujeto es {the Word}. {God} va sin artículo, porque funciona como nombre propio.
 
-## Lectura por capas
+## Versículos 2 y 3
 
-Primero localiza el verbo: {was} aparece en las tres cláusulas. Después identifica el sujeto: {the Word} vuelve en cada cláusula. Los complementos alternan: {in the beginning}, {with God}, {God}. Ese movimiento paralelo muestra identidad: {the Word was in the beginning, was with God, and was God}.
+{The same} quiere decir «este mismo», o sea, {he}. {All things were made by him} significa que él hizo todas las cosas: {were made} es «fueron hechas», y {by} muestra por quién. {without him} es «sin él». {was not any thing made} equivale a {nothing was made} «nada fue hecho».
 
-Lee Juan 1:5 y 1:14: {the light shineth} usa la terminación arcaica {shineth}; {was made flesh} combina pasiva con una afirmación teológica; {dwelt} significa “tomó residencia”, no necesariamente “levantó una tienda”. La glosa debe traducir la palabra; una nota más amplia puede mencionar la imagen del “tabernáculo”.`),
+## Versículos 4 y 5
+
+{In him was life}: otra vez el verbo antes del sujeto. {the light of men} es «la luz de los hombres».
+
+En el versículo 5 cambia el tiempo. {shineth} es presente, hoy {shines}: la luz sigue brillando. {comprehended} es pasado, y {not} va después del verbo: hoy se diría {did not comprehend it}. El margen de la KJV sugiere también el sentido de «recibir».`),
   vocab: [
-    V('beginning', 'beginning', 'principio'),
-    V('Word', 'word', 'Palabra'),
+    V('beginning', 'beginning', 'principio, comienzo'),
     V('with', 'with', 'con'),
-    V('flesh', 'flesh', 'carne'),
-    V('dwelt', 'dwell', 'moró'),
-    V('light', 'light', 'luz'),
-    V('grace', 'grace', 'gracia'),
-    V('truth', 'truth', 'verdad'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué significa dwelt en Juan 1:14?'),
-    options: [T('murió'), T('moró entre nosotros'), T('subió al cielo'), T('habló en público')],
-    answer: 1,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('Completa: “the Word ___ God” (Juan 1:1).'), answer: 'was' },
-    {
-      kind: 'match',
-      prompt: T('Relaciona palabra y glosa.'),
-      pairs: [
-        { a: 'beginning', b: T('principio') },
-        { a: 'flesh', b: T('carne') },
-        { a: 'truth', b: T('verdad') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué función tiene repetir the Word en las tres cláusulas?'),
-      options: [
-        T('Reforzar la identidad y crear paralelismo'),
-        T('Indicar tres palabras diferentes'),
-        T('Crear tres nuevos tiempos verbales'),
-        T('Eliminar el verbo was'),
-      ],
-      answer: 0,
-    },
+    V('without', 'without', 'sin'),
+    V('thing', 'thing', 'cosa'),
+    V('made', 'make', 'hecho'),
+    V('shine', 'shine', 'brillar'),
+    V('darkness', 'darkness', 'tinieblas, oscuridad'),
+    V('comprehend', 'comprehend', 'comprender, abarcar'),
+    V('by', 'by', 'por'),
+    V('nothing', 'nothing', 'nada'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'No leas cada was aisladamente: la repetición crea paralelismo y refuerza la identidad del sujeto.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('La KJV usa terminaciones en -eth; no las reproduzcas en el inglés contemporáneo.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'Dwelt aquí significa residir; la imagen del tabernáculo es resonancia contextual, no una acción literal de construcción.',
-      ),
-    },
+    { n: '1', text: T('La KJV puede poner el verbo antes del sujeto: {In him was life}.') },
+    { n: '2', text: T('{were made by him}: {by} presenta a quien hizo la acción.') },
+    { n: '3', text: T('{shineth} es presente; {comprehended} es pasado.') },
   ],
   notes: [
-    {
-      label: T('Registro:'),
-      text: T(
-        'La KJV es arcaizante, no el registro moderno. Léela para reconocer la gramática, no para imitar cada forma.',
-      ),
-    },
+    { label: T('La mayúscula'), text: T('{Word} «Verbo, Palabra» va con mayúscula porque aquí nombra a una persona. Para una palabra cualquiera se escribe {word}.') },
   ],
   examples: [
-    { text: '{was the Word}', gloss: T('era la Palabra') },
-    { text: '{with God}', gloss: T('con Dios: relación cercana') },
-    { text: '{dwelt among us}', gloss: T('moró entre nosotros') },
-    { text: '{was made flesh}', gloss: T('fue hecho carne') },
+    { text: 'In the beginning was the Word, and the Word was with God, and the Word was God', gloss: T('En el principio era el Verbo, y el Verbo estaba con Dios, y el Verbo era Dios.') },
+    { text: 'All things were made by him', gloss: T('Todas las cosas fueron hechas por él.') },
+    { text: 'In him was life; and the life was the light of men', gloss: T('En él estaba la vida, y la vida era la luz de los hombres.') },
+    { text: 'And the light shineth in darkness; and the darkness comprehended it not', gloss: T('Y la luz brilla en las tinieblas, y las tinieblas no la comprendieron.') },
   ],
   tables: [
-    {
-      caption: T('Mapa del verso'),
-      head: [T('Elemento'), T('Forma'), T('Valor')],
-      rows: [
-        [T('tiempo'), '{in the beginning}', T('punto de origen')],
-        [T('sujeto'), '{the Word}', T('referente determinado')],
-        [T('verbo'), '{was}', T('pasado irregular')],
-        [T('complemento'), '{with God}', T('relación')],
-      ],
-    },
+    { caption: T('De la KJV al inglés de hoy'), head: ['KJV', T('Hoy')], rows: [['in the beginning was the Word', 'the Word was in the beginning'], ['was not any thing made', 'nothing was made'], ['the light shineth', 'the light shines'], ['comprehended it not', 'did not comprehend it']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('En {In him was life}, ¿cuál es el sujeto?'), options: [T('him'), T('was'), T('life')], answer: 2, explanation: T('En el orden común sería {life was in him}: {life} es lo que estaba en él.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe la forma de hoy: «the light ___ in darkness» (KJV: {shineth}).'), answer: 'shines', hint: T('Cambia -eth por la terminación actual de {he, she, it}.'), explanation: T('{-eth} marca el presente de tercera persona, hoy {-s}.') },
+    { kind: 'choose', prompt: T('{comprehended it not} sería hoy:'), options: [T('does not comprehend it'), T('did not comprehended it'), T('did not comprehend it')], answer: 2, explanation: T('El pasado pasa a {did}, y {comprehend} queda en la forma base.') },
+    { kind: 'match', prompt: T('Une la expresión con su sentido.'), pairs: [{ a: 'the same', b: T('este mismo') }, { a: 'without him', b: T('sin él') }, { a: 'by him', b: T('por él') }, { a: 'with God', b: T('con Dios') }], answer: [0, 1, 2, 3], explanation: T('{with} y {without} son opuestos, y {by} muestra quién lo hizo.') },
   ],
 };

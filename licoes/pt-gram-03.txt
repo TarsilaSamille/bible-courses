@@ -1,0 +1,943 @@
+# A coordenação | Coordination | La coordinación
+~ e, mas, ou, portanto, pois
+@ periodo
+% MAT.26.41, 1CO.13.7, ROM.8.31
+<pt
+Num período composto, as orações podem ficar lado a lado, sem que uma seja termo da outra. São as orações coordenadas.
+
+## Sem conjunção
+
+A coordenada que não traz conjunção se chama assindética: {tudo crê, tudo espera}. A que traz se chama sindética.
+
+## Cinco relações
+
+A aditiva soma: {vigiai e orai}. A adversativa opõe: {o espírito está pronto, mas a carne é fraca}. A alternativa põe escolha ou revezamento: {ou fala, ou cala}. A conclusiva tira uma consequência: {creio, portanto falo}. A explicativa justifica o que se disse: {alegrai-vos, porque o Senhor está perto}.
+
+## As duas faces de {pois}
+
+Antes do verbo, no começo da oração, {pois} explica: {não temas, pois Deus está contigo}. Depois do verbo, isolado por vírgula, conclui: {Deus está contigo; não temas, pois}. No segundo caso equivale a {portanto}.
+>
+<en
+In a compound sentence, clauses can stand side by side, with neither one being a part of the other. These are coordinate clauses.
+
+## Without a conjunction
+
+A coordinate clause with no conjunction is called {assindética}: {tudo crê, tudo espera} "it believes all things, it hopes all things". One with a conjunction is called {sindética}.
+
+## Five relations
+
+The additive adds: {vigiai e orai} "watch and pray". The adversative opposes: {o espírito está pronto, mas a carne é fraca} "the spirit is ready, but the flesh is weak". The alternative sets a choice or takes turns: {ou fala, ou cala} "either speak or be silent". The conclusive draws a consequence: {creio, portanto falo} "I believe, therefore I speak". The explanatory justifies what was said: {alegrai-vos, porque o Senhor está perto} "rejoice, for the Lord is near".
+
+## The two faces of {pois}
+
+Before the verb, at the start of the clause, {pois} explains: {não temas, pois Deus está contigo} "do not fear, for God is with you". After the verb, set off by a comma, it concludes: {Deus está contigo; não temas, pois} "God is with you; do not fear, then". In the second case it equals {portanto} "therefore".
+>
+<es
+En un período compuesto, las oraciones pueden quedar una al lado de otra, sin que una sea término de la otra. Son las oraciones coordinadas.
+
+## Sin conjunción
+
+La coordinada que no lleva conjunción se llama {assindética}, asindética: {tudo crê, tudo espera} «todo lo cree, todo lo espera». La que lleva conjunción se llama {sindética}.
+
+## Cinco relaciones
+
+La aditiva suma: {vigiai e orai} «velad y orad». La adversativa opone: {o espírito está pronto, mas a carne é fraca} «el espíritu está pronto, pero la carne es débil». La alternativa pone elección o turno: {ou fala, ou cala} «o habla, o calla». La conclusiva saca una consecuencia: {creio, portanto falo} «creo, por tanto hablo». La explicativa justifica lo dicho: {alegrai-vos, porque o Senhor está perto} «alegraos, porque el Señor está cerca».
+
+## Las dos caras de {pois}
+
+Antes del verbo, al comienzo de la oración, {pois} explica: {não temas, pois Deus está contigo} «no temas, pues Dios está contigo». Después del verbo, aislado por coma, concluye: {Deus está contigo; não temas, pois} «Dios está contigo; no temas, pues». En el segundo caso equivale a {portanto} «por tanto».
+>
+v coordenada: oração que não é termo de outra | coordinate clause | coordinada
+v mas: porém | but | pero
+v ou: indica escolha | or | o
+v portanto: por isso, logo | therefore | por tanto
+v pois: porque; portanto | for; then | pues
+v espírito: parte imaterial da pessoa | spirit | espíritu
+v carne: o corpo, a natureza humana | flesh | carne
+v fraca=fraco: sem força | weak | débil
+v suporta=suportar: aguenta com paciência | endures | soporta
+r Coordenada: nenhuma oração é termo da outra. | Coordinate: neither clause is a part of the other. | Coordinada: ninguna oración es término de la otra.
+r {e} soma, {mas} opõe, {ou} alterna, {portanto} conclui, {porque} explica. | {e} adds, {mas} opposes, {ou} alternates, {portanto} concludes, {porque} explains. | {e} suma, {mas} opone, {ou} alterna, {portanto} concluye, {porque} explica.
+r {pois} antes do verbo explica; depois do verbo conclui. | {pois} before the verb explains; after the verb it concludes. | {pois} antes del verbo explica; después del verbo concluye.
+n O sentido decide | Meaning decides | Decide el sentido :: Às vezes {e} vale por {mas}: {chamei, e ninguém respondeu}. A forma é a da aditiva, mas a relação é de oposição. | Sometimes {e} has the force of {mas}: {chamei, e ninguém respondeu} "I called, and nobody answered". The form is additive, but the relation is one of contrast. | A veces {e} vale por {mas}: {chamei, e ninguém respondeu} «llamé, y nadie respondió». La forma es la de la aditiva, pero la relación es de oposición.
+x o espírito está pronto, mas a carne é fraca [MAT.26.41] :: A segunda oração é coordenada sindética adversativa. | The spirit is ready, but the flesh is weak. The second clause is coordinate, with a conjunction, adversative. | El espíritu está pronto, pero la carne es débil. La segunda oración es coordinada sindética adversativa.
+x tudo sofre, tudo crê, tudo espera, tudo suporta [1CO.13.7] :: Quatro orações assindéticas; em cada uma «tudo» é objeto direto. | It bears, believes, hopes and endures all things. Four clauses without conjunctions; in each one "tudo" is the direct object. | Todo lo sufre, todo lo cree, todo lo espera, todo lo soporta. Cuatro oraciones asindéticas; en cada una «tudo» es objeto directo.
+x Que diremos, pois, a estas coisas? [ROM.8.31] :: «Pois» vem depois do verbo e conclui. | What then shall we say to these things? "Pois" comes after the verb and concludes. | ¿Qué diremos, pues, a estas cosas? «Pois» va después del verbo y concluye.
+t As coordenadas sindéticas | Coordinate clauses with a conjunction | Las coordinadas sindéticas
+h Tipo | Type | Tipo || Relação | Relation | Relación || Conjunções | Conjunctions | Conjunciones
+- aditiva | additive | aditiva || soma | addition | suma || e, nem
+- adversativa | adversative | adversativa || oposição | contrast | oposición || mas, porém, contudo
+- alternativa | alternative | alternativa || escolha | choice | elección || ou, ora… ora
+- conclusiva | conclusive | conclusiva || consequência | consequence | consecuencia || logo, portanto
+- explicativa | explanatory | explicativa || justificativa | justification | justificación || porque, que, pois
+? Em {Que diremos, pois, a estas coisas?}, {pois} indica: | In {Que diremos, pois, a estas coisas?}, {pois} shows: | En {Que diremos, pois, a estas coisas?}, {pois} indica: :: conclusão | conclusion | conclusión ;; oposição | contrast | oposición ;; explicação | explanation | explicación :: Vem depois do verbo, entre vírgulas, e equivale a {portanto}. | It comes after the verb, between commas, and equals {portanto}. | Va después del verbo, entre comas, y equivale a {portanto}.
+_ Complete com a conjunção que oferece uma escolha: «Ele vem hoje ___ amanhã?» | Complete with the conjunction that offers a choice: "Ele vem hoje ___ amanhã?" ("Is he coming today or tomorrow?"). | Completa con la conjunción que ofrece una elección: «Ele vem hoje ___ amanhã?» («¿Viene hoy o mañana?»). :: ou :: Tem duas letras. | It has two letters. | Tiene dos letras. :: A alternativa liga duas possibilidades com {ou}. | The alternative joins two possibilities with {ou}. | La alternativa une dos posibilidades con {ou}.
+? {tudo crê, tudo espera}: que orações são essas? | {tudo crê, tudo espera}: what clauses are these? | {tudo crê, tudo espera}: ¿qué oraciones son? :: coordenadas sem conjunção | coordinate, without a conjunction | coordinadas sin conjunción ;; coordenadas alternativas | alternative coordinate | coordinadas alternativas ;; uma oração só | a single clause | una sola oración :: Há dois verbos e nenhuma conjunção: são coordenadas sem palavra de ligação. | There are two verbs and no conjunction: they are coordinate without a link word. | Hay dos verbos y ninguna conjunción: son coordinadas sin palabra de enlace.
+& Ligue a conjunção à relação. | Match the conjunction with the relation. | Une la conjunción con la relación. :: nem = soma, na negativa | addition, in the negative | suma, en negativo ;; porém = oposição | contrast | oposición ;; ou = escolha | choice | elección ;; portanto = conclusão | conclusion | conclusión :: {nem} vale por {e não}; {porém} vale por {mas}. | {nem} equals {e não} "and not"; {porém} equals {mas}. | {nem} equivale a {e não} «y no»; {porém} equivale a {mas}.
+
+# A pontuação | Punctuation | La puntuación
+~ Pai, pequei. Disse: Cala-te.
+@ periodo
+% LUK.15.21, JHN.14.6, MRK.4.39
+<pt
+A pontuação mostra como a frase está montada. A vírgula não marca simplesmente a pausa da respiração: ela separa termos.
+
+## Onde não entra a vírgula
+
+Não se separa o sujeito do verbo, nem o verbo do seu objeto. {Os discípulos seguiram Jesus} vai sem vírgula.
+
+## Onde entra
+
+Ela isola o vocativo, {Pai, pequei}; isola o aposto, {Davi, o rei, cantou}; separa itens de uma lista, {fé, esperança e amor}; marca o adjunto adverbial longo posto no começo, {naquele dia de festa, ele voltou}; e vem antes de {mas}.
+
+## Os outros sinais
+
+O ponto e vírgula separa partes maiores: {Eu sou a porta; quem entra vive}. Os dois-pontos anunciam uma fala, uma lista ou uma explicação. As aspas ou o travessão marcam a fala. Na Almeida, a fala vem só depois de dois-pontos, com maiúscula: {Disse-lhe Jesus: Vem}.
+>
+<en
+Punctuation shows how the sentence is put together. The comma does not simply mark a pause for breath: it separates parts.
+
+## Where the comma does not go
+
+The subject is not separated from the verb, nor the verb from its object. {Os discípulos seguiram Jesus} "The disciples followed Jesus" has no comma.
+
+## Where it goes
+
+It sets off the vocative, {Pai, pequei} "Father, I have sinned"; it sets off the apposition, {Davi, o rei, cantou} "David, the king, sang"; it separates items in a list, {fé, esperança e amor} "faith, hope and love"; it marks a long adverbial placed first, {naquele dia de festa, ele voltou} "on that feast day he came back"; and it comes before {mas} "but".
+
+## The other marks
+
+The semicolon separates larger parts: {Eu sou a porta; quem entra vive} "I am the door; whoever enters lives". The colon announces speech, a list or an explanation. Quotation marks or a dash mark speech. In the Almeida Bible, speech simply follows a colon, with a capital: {Disse-lhe Jesus: Vem} "Jesus said to him: Come".
+>
+<es
+La puntuación muestra cómo está armada la frase. La coma no marca simplemente la pausa de la respiración: separa términos.
+
+## Dónde no entra la coma
+
+No se separa el sujeto del verbo, ni el verbo de su objeto. {Os discípulos seguiram Jesus} «Los discípulos siguieron a Jesús» va sin coma.
+
+## Dónde entra
+
+Aísla el vocativo, {Pai, pequei} «Padre, pequé»; aísla la aposición, {Davi, o rei, cantou} «David, el rey, cantó»; separa elementos de una lista, {fé, esperança e amor} «fe, esperanza y amor»; marca el adjunto adverbial largo puesto al comienzo, {naquele dia de festa, ele voltou} «aquel día de fiesta, volvió»; y va antes de {mas} «pero».
+
+## Los otros signos
+
+El punto y coma separa partes mayores: {Eu sou a porta; quem entra vive} «Yo soy la puerta; quien entra vive». Los dos puntos anuncian un discurso, una lista o una explicación. Las comillas o la raya marcan el discurso. En la Almeida, el discurso va solo tras dos puntos, con mayúscula: {Disse-lhe Jesus: Vem} «Le dijo Jesús: Ven». El portugués no usa los signos de apertura «¿» y «¡».
+>
+v pontuação: uso dos sinais na escrita | punctuation | puntuación
+v ponto: sinal que fecha o período | full stop | punto
+v aspas: sinais que marcam citação ou fala | quotation marks | comillas
+v travessão: traço que marca a fala | dash | raya
+v pausa: parada breve | pause | pausa
+v céu: morada de Deus; firmamento | heaven, sky | cielo
+v cala-te=calar: fica em silêncio | be silent | cállate
+v aquieta-te=aquietar: fica quieto | be still | aquiétate
+r Não ponha vírgula entre sujeito e verbo nem entre verbo e objeto. | Do not put a comma between subject and verb or between verb and object. | No pongas coma entre sujeto y verbo ni entre verbo y objeto.
+r Vocativo e aposto explicativo ficam isolados por vírgulas. | The vocative and the explanatory apposition are set off by commas. | El vocativo y la aposición explicativa van aislados por comas.
+r Os dois-pontos anunciam o que vem: fala, lista ou explicação. | The colon announces what follows: speech, a list or an explanation. | Los dos puntos anuncian lo que viene: discurso, lista o explicación.
+n A vírgula muda o sentido | The comma changes the meaning | La coma cambia el sentido :: Em {Pedro, chama João}, falo com Pedro e dou uma ordem: {Pedro} é vocativo. Em {Pedro chama João}, falo de Pedro: ele é o sujeito. | In {Pedro, chama João} "Peter, call John", I am speaking to Peter and giving an order: {Pedro} is a vocative. In {Pedro chama João} "Peter calls John", I am speaking about Peter: he is the subject. | En {Pedro, chama João} «Pedro, llama a Juan», hablo con Pedro y doy una orden: {Pedro} es vocativo. En {Pedro chama João} «Pedro llama a Juan», hablo de Pedro: es el sujeto.
+x Pai, pequei contra o céu e perante ti [LUK.15.21] :: A vírgula isola o vocativo «Pai». | Father, I have sinned against heaven and before you. The comma sets off the vocative "Pai". | Padre, pequé contra el cielo y ante ti. La coma aísla el vocativo «Pai».
+x Eu sou o caminho, e a verdade, e a vida [JHN.14.6] :: A vírgula antes de cada «e» acompanha a repetição e dá peso a cada nome. | I am the way, and the truth, and the life. The comma before each "e" goes with the repetition and gives weight to each noun. | Yo soy el camino, y la verdad, y la vida. La coma antes de cada «e» acompaña la repetición y da peso a cada nombre.
+x disse ao mar: Cala-te, aquieta-te [MRK.4.39] :: Os dois-pontos anunciam a fala; a vírgula separa duas ordens. | He said to the sea: Be silent, be still. The colon announces the speech; the comma separates two commands. | Dijo al mar: Calla, aquiétate. Los dos puntos anuncian el discurso; la coma separa dos órdenes.
+t Usos da vírgula | Uses of the comma | Usos de la coma
+h Uso | Use | Uso || Exemplo | Example | Ejemplo
+- vocativo | vocative | vocativo || Maria, não temas.
+- aposto | apposition | aposición || João, o profeta, veio.
+- lista | list | lista || Viu a luz, o céu e a terra.
+- adjunto antecipado | adverbial placed first | adjunto antepuesto || No fim da longa noite, veio a luz.
+- oposição | contrast | oposición || Chamou, mas ninguém ouviu.
+? Alguém fala com Maria e lhe pede que não tema. Qual é a pontuação certa? | Someone is speaking to Mary and asks her not to fear. Which punctuation is right? | Alguien habla con María y le pide que no tema. ¿Cuál es la puntuación correcta? :: Maria, não temas. ;; Maria não temas. ;; Maria não, temas. :: {Maria} é vocativo e fica isolado por vírgula. | {Maria} is a vocative and is set off by a comma. | {Maria} es vocativo y va aislado por coma.
+_ O sinal que isola {Pai} em {Pai, pequei} se chama, em português, ___. | The mark that sets off {Pai} in {Pai, pequei} is called, in Portuguese, ___. | El signo que aísla {Pai} en {Pai, pequei} se llama, en portugués, ___. :: vírgula :: Palavra feminina e proparoxítona, com acento. | A feminine word stressed on the third syllable from the end, with an accent. | Palabra femenina y esdrújula, con acento. :: É o sinal que separa o vocativo do resto da frase. | It is the mark that separates the vocative from the rest of the sentence. | Es el signo que separa el vocativo del resto de la frase.
+? Em qual frase a vírgula está errada? | In which sentence is the comma wrong? | ¿En qué frase está mal la coma? :: Os discípulos, seguiram Jesus. ;; Pedro, o pescador, seguiu Jesus. ;; Ele chamou, mas ninguém veio. :: Ela separa o sujeito do verbo. Nas outras, isola um aposto e marca uma oposição. | It separates the subject from the verb. In the others it sets off an apposition and marks a contrast. | Separa el sujeto del verbo. En las otras, aísla una aposición y marca una oposición.
+& Por que há vírgula? | Why is there a comma? | ¿Por qué hay coma? :: Pedro, vem! = vocativo | vocative | vocativo ;; Paulo, o apóstolo, escreveu. = aposto | apposition | aposición ;; Trouxe pão, água e sal. = lista | list | lista ;; No fim daquele longo dia, ele voltou. = adjunto adverbial no começo | adverbial placed first | adjunto adverbial al comienzo :: Pergunte se o termo chama, explica, soma ou dá a circunstância. | Ask whether the part calls, explains, adds or gives the circumstance. | Pregunta si el término llama, explica, suma o da la circunstancia.
+
+# O sentido das palavras | The meaning of words | El sentido de las palabras
+~ luz e trevas, cela e sela
+@ sentido
+% LUK.15.12, LUK.1.35, JHN.1.5
+<pt
+A semântica estuda o sentido. As palavras se relacionam pelo que significam e também pelo som.
+
+## Pelo sentido
+
+Sinônimos têm sentido próximo: {alegria}, {júbilo}. Antônimos têm sentido oposto: {luz}, {trevas}. Um nome geral inclui os particulares: {animal} inclui {ovelha}.
+
+## Pelo som e pela escrita
+
+Homônimos têm som igual e sentidos diferentes. {são} pode ser verbo, «santo» ou «sadio». {cela} e {sela} soam igual, mas se escrevem de outro modo. Parônimos são só parecidos: {comprimento} é medida, {cumprimento} é saudação.
+
+## Uma palavra, vários sentidos
+
+Isso é polissemia. {casa} é edifício, mas em {casa de Davi} é família.
+
+## A ambiguidade
+
+Uma frase é ambígua quando aceita duas leituras. Em {Pedro viu o irmão no seu barco}, de quem é o barco? Para resolver, diga {no barco do irmão}.
+>
+<en
+Semantics studies meaning. Words are related by what they mean and also by how they sound.
+
+## By meaning
+
+Synonyms have a similar meaning: {alegria} "joy", {júbilo} "jubilation". Antonyms have opposite meanings: {luz} "light", {trevas} "darkness". A general noun includes particular ones: {animal} "animal" includes {ovelha} "sheep".
+
+## By sound and spelling
+
+Homonyms sound the same and have different meanings. {são} can be a verb, "they are", or mean "saint" or "healthy". {cela} "cell" and {sela} "saddle" sound alike but are spelled differently. Paronyms are only similar: {comprimento} is "length", {cumprimento} is "greeting".
+
+## One word, several meanings
+
+This is polysemy. {casa} is a building, but in {casa de Davi} "house of David" it is a family.
+
+## Ambiguity
+
+A sentence is ambiguous when it allows two readings. In {Pedro viu o irmão no seu barco} "Peter saw his brother in his boat", whose boat is it? To solve this, say {no barco do irmão} "in his brother's boat".
+>
+<es
+La semántica estudia el sentido. Las palabras se relacionan por lo que significan y también por el sonido.
+
+## Por el sentido
+
+Los sinónimos tienen un sentido próximo: {alegria} «alegría», {júbilo} «júbilo». Los antónimos tienen sentidos opuestos: {luz} «luz», {trevas} «tinieblas». Un nombre general incluye a los particulares: {animal} «animal» incluye {ovelha} «oveja».
+
+## Por el sonido y la escritura
+
+Los homónimos suenan igual y tienen sentidos distintos. {são} puede ser verbo, «son», o significar «san» o «sano». {cela} «celda» y {sela} «silla de montar» suenan igual, pero se escriben de otro modo. Los parónimos son solo parecidos: {comprimento} es «longitud», {cumprimento} es «saludo».
+
+## Una palabra, varios sentidos
+
+Eso es polisemia. {casa} es un edificio, pero en {casa de Davi} «casa de David» es una familia.
+
+## La ambigüedad
+
+Una frase es ambigua cuando admite dos lecturas. En {Pedro viu o irmão no seu barco} «Pedro vio a su hermano en su barca», ¿de quién es la barca? Para resolverlo, di {no barco do irmão} «en la barca del hermano».
+>
+v sinônimo: palavra de sentido próximo | synonym | sinónimo
+v antônimo: palavra de sentido oposto | antonym | antónimo
+v júbilo: grande alegria | jubilation | júbilo
+v alegria: contentamento | joy | alegría
+v fazenda: bens, posses; hoje, propriedade rural | goods; today, farm | hacienda, bienes
+v virtude: poder; hoje, qualidade moral | power; today, virtue | poder; hoy, virtud
+v varão: homem | man | varón
+v ovelha: fêmea do carneiro | sheep | oveja
+v cumprimento: saudação; ato de cumprir | greeting; fulfilment | saludo; cumplimiento
+r Sinônimo aproxima, antônimo opõe. | Synonyms are close, antonyms are opposed. | El sinónimo acerca, el antónimo opone.
+r Homônimo soa igual; parônimo soa parecido. | A homonym sounds the same; a paronym sounds similar. | El homónimo suena igual; el parónimo suena parecido.
+r Em texto antigo, confira se o sentido da palavra mudou. | In an old text, check whether the meaning of the word has changed. | En un texto antiguo, comprueba si el sentido de la palabra cambió.
+n Sentido próprio e figurado | Literal and figurative | Sentido propio y figurado :: O sentido próprio é o básico: {a porta da casa}. O figurado nasce do contexto: {a porta da salvação}. A escola chama o primeiro de denotação e o segundo de conotação. | The literal meaning is the basic one: {a porta da casa} "the door of the house". The figurative one comes from the context: {a porta da salvação} "the door of salvation". Schools call the first denotation and the second connotation. | El sentido propio es el básico: {a porta da casa} «la puerta de la casa». El figurado nace del contexto: {a porta da salvação} «la puerta de la salvación». La escuela llama al primero denotación y al segundo connotación.
+x dá-me a parte da fazenda que me pertence [LUK.15.12] :: Aqui «fazenda» são os bens da família, não uma propriedade rural. | Give me the share of the property that belongs to me. Here "fazenda" is the family's goods, not a farm. | Dame la parte de la hacienda que me pertenece. Aquí «fazenda» son los bienes de la familia, no una finca.
+x a virtude do Altíssimo te cobrirá com a sua sombra [LUK.1.35] :: «Virtude» tem aqui o sentido antigo de poder. | The power of the Most High will cover you with its shadow. Here "virtude" has its old sense of power. | El poder del Altísimo te cubrirá con su sombra. «Virtude» tiene aquí el sentido antiguo de poder.
+x a luz resplandece nas trevas [JHN.1.5] :: «Luz» e «trevas» são antônimos. | The light shines in the darkness. "Luz" and "trevas" are antonyms. | La luz resplandece en las tinieblas. «Luz» y «trevas» son antónimos.
+t Relações entre palavras | Relations between words | Relaciones entre palabras
+h Relação | Relation | Relación || Exemplo | Example | Ejemplo
+- sinônimos | synonyms | sinónimos || alegria, júbilo
+- antônimos | antonyms | antónimos || luz, trevas
+- homônimos | homonyms | homónimos || cela, sela
+- parônimos | paronyms | parónimos || comprimento, cumprimento
+- geral e particular | general and particular | general y particular || animal, ovelha
+? Em Lucas 15.12, o filho pede a sua parte da {fazenda}. O que é? | In Luke 15:12 the son asks for his share of the {fazenda}. What is it? | En Lucas 15.12, el hijo pide su parte de la {fazenda}. ¿Qué es? :: os bens da família | the family's goods | los bienes de la familia ;; um tecido | a piece of cloth | una tela ;; o governo da casa | the running of the house | el gobierno de la casa :: É o sentido antigo, de posses. Hoje a palavra lembra uma propriedade rural. | It is the old sense, possessions. Today the word suggests a farm. | Es el sentido antiguo, de posesiones. Hoy la palabra recuerda una finca rural.
+_ Em João 1.5, o antônimo de {luz} é ___. | In John 1:5, the antonym of {luz} is ___. | En Juan 1.5, el antónimo de {luz} es ___. :: trevas :: Costuma ser usado no plural. | It is usually used in the plural. | Suele usarse en plural. :: O versículo opõe as duas palavras: {a luz resplandece nas trevas}. | The verse sets the two words against each other: {a luz resplandece nas trevas}. | El versículo opone las dos palabras: {a luz resplandece nas trevas}.
+? Qual frase é ambígua? | Which sentence is ambiguous? | ¿Qué frase es ambigua? :: Ana falou com Rute sobre a sua filha. ;; Ana falou com Rute sobre a filha de Rute. ;; Ana falou com Rute sobre a colheita do trigo. :: {sua} pode indicar Ana ou Rute, e a frase não diz qual. | {sua} "her" can point to Ana or to Rute, and the sentence does not say which. | {sua} «su» puede indicar a Ana o a Rute, y la frase no dice a cuál.
+& Ligue o par à relação. | Match the pair with the relation. | Une el par con la relación. :: noite e dia = antônimos | antonyms | antónimos ;; alegria e júbilo = sinônimos | synonyms | sinónimos ;; cela e sela = homônimos | homonyms | homónimos ;; cumprimento e comprimento = parônimos | paronyms | parónimos :: As duas primeiras relações são de sentido; as duas últimas, de som e escrita. | The first two relations concern meaning; the last two, sound and spelling. | Las dos primeras relaciones son de sentido; las dos últimas, de sonido y escritura.
+
+# As figuras de linguagem | Figures of speech | Las figuras retóricas
+~ Eu sou a videira, vós, as varas
+@ sentido
+% PSA.42.1, JHN.15.5, MRK.4.41
+<pt
+Uma figura de linguagem usa a palavra ou a frase de modo menos comum para dar força ao que se diz. A Bíblia tem muitas, sobretudo na poesia.
+
+## Comparar
+
+A comparação traz uma palavra que liga os dois lados, como {como}: {ele é forte como um leão}. A metáfora diz que uma coisa é outra, sem essa palavra: {Eu sou a videira}.
+
+## Trocar ou dar vida
+
+A metonímia usa um nome por outro com que tem relação: {ler Isaías} é ler o livro dele. A personificação dá ação humana a coisas: {o vento obedece}.
+
+## Opor e exagerar
+
+A antítese aproxima opostos: {a luz e as trevas}. A hipérbole exagera: {chorei rios de lágrimas}.
+
+## Repetir e omitir
+
+A anáfora repete o começo: {tudo crê, tudo espera}. A elipse omite o que se entende. Em {eu sou a videira, vós, as varas}, falta {sois}; quando o verbo já apareceu antes, chama-se também zeugma.
+>
+<en
+A figure of speech uses a word or sentence in a less common way to give force to what is said. The Bible has many, above all in its poetry.
+
+## Comparing
+
+A simile has a word that links the two sides, such as {como} "like": {ele é forte como um leão} "he is strong like a lion". A metaphor says one thing is another, without that word: {Eu sou a videira} "I am the vine".
+
+## Swapping or giving life
+
+Metonymy uses one name for another related to it: {ler Isaías} "to read Isaiah" is to read his book. Personification gives human action to things: {o vento obedece} "the wind obeys".
+
+## Opposing and exaggerating
+
+Antithesis brings opposites together: {a luz e as trevas} "the light and the darkness". Hyperbole exaggerates: {chorei rios de lágrimas} "I wept rivers of tears".
+
+## Repeating and leaving out
+
+Anaphora repeats the beginning: {tudo crê, tudo espera} "it believes all things, it hopes all things". Ellipsis leaves out what is understood. In {eu sou a videira, vós, as varas} "I am the vine, you the branches", {sois} "are" is missing; when the verb has appeared before, this is also called zeugma.
+>
+<es
+Una figura retórica usa la palabra o la frase de modo menos común para dar fuerza a lo que se dice. La Biblia tiene muchas, sobre todo en la poesía.
+
+## Comparar
+
+La comparación, o símil, lleva una palabra que une los dos lados, como {como}: {ele é forte como um leão} «es fuerte como un león». La metáfora dice que una cosa es otra, sin esa palabra: {Eu sou a videira} «Yo soy la vid».
+
+## Cambiar o dar vida
+
+La metonimia usa un nombre por otro con el que tiene relación: {ler Isaías} «leer a Isaías» es leer su libro. La personificación da acción humana a las cosas: {o vento obedece} «el viento obedece».
+
+## Oponer y exagerar
+
+La antítesis acerca opuestos: {a luz e as trevas} «la luz y las tinieblas». La hipérbole exagera: {chorei rios de lágrimas} «lloré ríos de lágrimas».
+
+## Repetir y omitir
+
+La anáfora repite el comienzo: {tudo crê, tudo espera} «todo lo cree, todo lo espera». La elipsis omite lo que se entiende. En {eu sou a videira, vós, as varas} «yo soy la vid, vosotros los sarmientos», falta {sois}; cuando el verbo ya apareció antes, se llama también zeugma.
+>
+v comparação: aproximação com «como» | simile | comparación, símil
+v metáfora: comparação sem palavra de ligação | metaphor | metáfora
+v antítese: aproximação de opostos | antithesis | antítesis
+v hipérbole: exagero | hyperbole | hipérbole
+v videira: planta que dá uvas | vine | vid
+v varas=vara: ramos da videira | branches | sarmientos
+v cervo: veado | deer | ciervo
+v suspira=suspirar: deseja muito | sighs, longs | suspira
+v lágrima: gota que cai dos olhos | tear | lágrima
+r Com {como}: comparação. Sem ele: metáfora. | With {como}: simile. Without it: metaphor. | Con {como}: comparación. Sin él: metáfora.
+r Anáfora repete o começo; elipse omite o que se entende. | Anaphora repeats the beginning; ellipsis leaves out what is understood. | La anáfora repite el comienzo; la elipsis omite lo que se entiende.
+r Primeiro diga qual é a figura; depois, o que ela destaca. | First say which figure it is; then what it highlights. | Primero di cuál es la figura; después, qué destaca.
+n Dois lados da comparação | The two sides of a comparison | Los dos lados de la comparación :: Em {como o cervo brama}, o salmo compara o desejo da alma com a sede do animal. Pergunte sempre o que os dois lados têm em comum: aqui, a falta que se sente. | In {como o cervo brama} "as the deer cries", the psalm compares the longing of the soul with the animal's thirst. Ask each time what the two sides share: here, the lack that is felt. | En {como o cervo brama} «como el ciervo brama», el salmo compara el deseo del alma con la sed del animal. Pregunta siempre qué tienen en común los dos lados: aquí, la falta que se siente.
+x Como o cervo brama pelas correntes das águas [PSA.42.1] :: Comparação: a palavra «como» liga os dois lados. | As the deer cries for the streams of water. Simile: the word "como" links the two sides. | Como el ciervo brama por las corrientes de las aguas. Comparación: la palabra «como» une los dos lados.
+x Eu sou a videira, vós, as varas [JHN.15.5] :: Metáfora; na segunda parte há elipse de «sois». | I am the vine, you the branches. Metaphor; in the second part "sois" is left out. | Yo soy la vid, vosotros los sarmientos. Metáfora; en la segunda parte hay elipsis de «sois».
+x até o vento e o mar lhe obedecem [MRK.4.41] :: Personificação: o vento e o mar agem como quem ouve uma ordem. | Even the wind and the sea obey him. Personification: wind and sea act like someone who hears an order. | Hasta el viento y el mar le obedecen. Personificación: el viento y el mar actúan como quien oye una orden.
+t Algumas figuras | Some figures | Algunas figuras
+h Figura | Figure | Figura || O que faz | What it does | Qué hace || Exemplo | Example | Ejemplo
+- comparação | simile | comparación || aproxima com «como» | links with "como" | acerca con «como» || forte como um leão
+- metáfora | metaphor | metáfora || diz que um é o outro | says one is the other | dice que uno es otro || Eu sou a porta.
+- metonímia | metonymy | metonimia || usa um nome por outro | uses one name for another | usa un nombre por otro || ler Isaías
+- antítese | antithesis | antítesis || aproxima opostos | brings opposites together | acerca opuestos || luz e trevas
+- anáfora | anaphora | anáfora || repete o começo | repeats the beginning | repite el comienzo || tudo crê, tudo espera
+? {Eu sou a porta} é: | {Eu sou a porta} "I am the door" is: | {Eu sou a porta} «Yo soy la puerta» es: :: metáfora | a metaphor | metáfora ;; comparação | a simile | comparación ;; hipérbole | a hyperbole | hipérbole :: Diz que um é o outro, sem {como}. | It says one is the other, without {como}. | Dice que uno es otro, sin {como}.
+_ Em {vós, as varas}, a forma omitida do verbo {ser} é ___. | In {vós, as varas}, the omitted form of the verb {ser} is ___. | En {vós, as varas}, la forma omitida del verbo {ser} es ___. :: sois :: Presente, com o sujeito {vós}. | Present tense, with the subject {vós}. | Presente, con el sujeto {vós}. :: Com {eu} o verbo era {sou}; com {vós} a forma muda. | With {eu} the verb was {sou}; with {vós} the form changes. | Con {eu} el verbo era {sou}; con {vós} la forma cambia.
+? Que figura há em {ele é forte como um leão}? | What figure is there in {ele é forte como um leão}? | ¿Qué figura hay en {ele é forte como um leão}? :: comparação | simile | comparación ;; metáfora | metaphor | metáfora ;; antítese | antithesis | antítesis :: A palavra {como} aparece e liga {ele} a {leão}. | The word {como} is there and links {ele} to {leão}. | La palabra {como} aparece y une {ele} con {leão}.
+& Ligue o exemplo à figura. | Match the example with the figure. | Une el ejemplo con la figura. :: Tudo crê, tudo espera. = anáfora | anaphora | anáfora ;; Chorei rios de lágrimas. = hipérbole | hyperbole | hipérbole ;; O mar ouviu a ordem. = personificação | personification | personificación ;; Passou da morte para a vida. = antítese | antithesis | antítesis :: Repetição, exagero, ação humana dada a uma coisa e aproximação de opostos. | Repetition, exaggeration, human action given to a thing, and opposites brought together. | Repetición, exageración, acción humana dada a una cosa y acercamiento de opuestos.
+
+# A língua varia | Language varies | La lengua varía
+~ vós sois, vocês são, tu és
+@ sentido
+% MAT.5.13, MAT.11.28, MAT.6.15
+<pt
+Ninguém fala do mesmo modo em todo lugar e em toda situação. A variação é normal em qualquer língua.
+
+## Quatro tipos
+
+A histórica vem do tempo: a Almeida usa {varão}, hoje mais raro que {homem}. A regional vem do lugar: no Brasil se diz {estou orando}; em Portugal, sobretudo {estou a orar}. A social depende do grupo e da escola. A de situação vai do formal ao informal.
+
+## {tu}, {vós}, {você}, {vocês}
+
+A Almeida trata uma pessoa por {tu} e várias por {vós}. No Brasil, para várias pessoas, o comum é {vocês}. Ele se refere a quem ouve, mas leva o verbo na terceira pessoa: {vós sois}, {vocês são}.
+
+## O imperativo
+
+{vinde} é a forma de {vós}; {venham} é a de {vocês}. Na negação, {vós} usa o subjuntivo: {orai}, {não oreis}.
+
+## Certo ou adequado?
+
+A norma da escrita é uma variedade entre outras, a que se espera em textos formais.
+>
+<en
+Nobody speaks the same way in every place and every situation. Variation is normal in any language.
+
+## Four types
+
+Historical variation comes from time: the Almeida Bible uses {varão} "man", rarer today than {homem}. Regional variation comes from place: in Brazil people say {estou orando} "I am praying"; in Portugal, mostly {estou a orar}. Social variation depends on group and schooling. Situational variation runs from formal to informal.
+
+## {tu}, {vós}, {você}, {vocês}
+
+The Almeida Bible addresses one person as {tu} and several as {vós}. In Brazil the common form for several people is {vocês}. It refers to the hearers but takes the verb in the third person: {vós sois}, {vocês são} "you are".
+
+## The imperative
+
+{vinde} "come!" is the form for {vós}; {venham} is the one for {vocês}. In the negative, {vós} uses the subjunctive: {orai} "pray!", {não oreis} "do not pray!".
+
+## Correct or suitable?
+
+The written standard is one variety among others, the one expected in formal texts.
+>
+<es
+Nadie habla del mismo modo en todo lugar y en toda situación. La variación es normal en cualquier lengua.
+
+## Cuatro tipos
+
+La histórica viene del tiempo: la Almeida usa {varão} «varón», hoy más raro que {homem}. La regional viene del lugar: en Brasil se dice {estou orando} «estoy orando»; en Portugal, sobre todo {estou a orar}. La social depende del grupo y de la escuela. La de situación va de lo formal a lo informal.
+
+## {tu}, {vós}, {você}, {vocês}
+
+La Almeida trata a una persona de {tu} y a varias de {vós}. En Brasil, para varias personas, lo común es {vocês}. Se refiere a quien escucha, pero lleva el verbo en tercera persona, como «ustedes»: {vós sois} «vosotros sois», {vocês são} «ustedes son».
+
+## El imperativo
+
+{vinde} «venid» es la forma de {vós}; {venham} «vengan» es la de {vocês}. En la negación, {vós} usa el subjuntivo: {orai} «orad», {não oreis} «no oréis».
+
+## ¿Correcto o adecuado?
+
+La norma escrita es una variedad entre otras, la que se espera en los textos formales.
+>
+v variação: diferença de uso na língua | variation | variación
+v norma: modelo usado na escrita formal | standard | norma
+v vocês=você: as pessoas com quem se fala | you, plural | ustedes
+v vós: as pessoas com quem se fala, no uso antigo | you, plural, older use | vosotros
+v sal: o que dá sabor | salt | sal
+v cansados=cansado: sem forças | tired | cansados
+v oprimidos=oprimido: sob grande peso | oppressed | oprimidos
+v ide=ir: vão | go! | id
+r {vós} leva a segunda pessoa do plural; {vocês}, a terceira. | {vós} takes the second person plural; {vocês}, the third. | {vós} lleva la segunda persona del plural; {vocês}, la tercera.
+r Imperativo de {vós}: em geral, o presente sem {-s}. {orais} dá {orai}. Exceção: {sede}, de {ser}. | Imperative of {vós}: as a rule, the present without {-s}. {orais} gives {orai}. Exception: {sede}, from {ser}. | Imperativo de {vós}: en general, el presente sin {-s}. {orais} da {orai}. Excepción: {sede}, de {ser}.
+r Imperativo de {vocês}: use o presente do subjuntivo, {orem}. | Imperative of {vocês}: use the present subjunctive, {orem}. | Imperativo de {vocês}: usa el presente de subjuntivo, {orem}.
+n {fores} não é arcaísmo | {fores} is not archaic | {fores} no es arcaísmo :: {quando fores} é o futuro do subjuntivo de {ir} ou de {ser}, tempo vivo no português de hoje. O que mudou em boa parte do Brasil foi a pessoa: diz-se mais {quando você for}. | {quando fores} "when you go" is the future subjunctive of {ir} or {ser}, a living tense in today's Portuguese. What has changed in much of Brazil is the person: {quando você for} is more common. | {quando fores} «cuando vayas» es el futuro de subjuntivo de {ir} o de {ser}, tiempo vivo en el portugués de hoy. Lo que cambió en buena parte de Brasil fue la persona: se dice más {quando você for}.
+x Vós sois o sal da terra [MAT.5.13] :: No uso comum do Brasil: «Vocês são o sal da terra». | You are the salt of the earth. In common Brazilian usage: "Vocês são o sal da terra". | Vosotros sois la sal de la tierra. En el uso común de Brasil: «Vocês são o sal da terra».
+x Vinde a mim, todos os que estais cansados e oprimidos [MAT.11.28] :: Com «vocês»: «Venham a mim, todos os que estão cansados e oprimidos». | Come to me, all you who are tired and oppressed. With "vocês": "Venham a mim, todos os que estão cansados e oprimidos". | Venid a mí, todos los que estáis cansados y oprimidos. Con «vocês»: «Venham a mim, todos os que estão cansados e oprimidos».
+x também vosso Pai vos não perdoará as vossas ofensas [MAT.6.15] :: Ordem antiga; hoje, «não vos perdoará» ou «não lhes perdoará». | Neither will your Father forgive you your offences. Old order; today, "não vos perdoará" or "não lhes perdoará". | Tampoco vuestro Padre os perdonará vuestras ofensas. Orden antiguo; hoy, «não vos perdoará» o «não lhes perdoará».
+t De {vós} para {vocês} | From {vós} to {vocês} | De {vós} a {vocês}
+h Verbo | Verb | Verbo || vós, presente | vós, present | vós, presente || vocês, presente | vocês, present | vocês, presente || Ordem a vós | Command to vós | Orden a vós || Ordem a vocês | Command to vocês | Orden a vocês
+- orar || orais || oram || orai || orem
+- crer || credes || creem || crede || creiam
+- pedir || pedis || pedem || pedi || peçam
+- vir || vindes || vêm || vinde || venham
+- ir || ides || vão || ide || vão
+? {Orai!}, dito a várias pessoas com {vocês}, fica: | {Orai!} "Pray!", said to several people with {vocês}, becomes: | {Orai!} «¡Orad!», dicho a varias personas con {vocês}, queda: :: Orem! ;; Oram! ;; Ores! :: O imperativo de {vocês} vem do presente do subjuntivo. {oram} é presente do indicativo. | The imperative of {vocês} comes from the present subjunctive. {oram} is present indicative. | El imperativo de {vocês} viene del presente de subjuntivo. {oram} es presente de indicativo.
+_ Passe para {vocês}: {vós sois}, «vocês ___». | Change to {vocês}: {vós sois}, "vocês ___". | Pasa a {vocês}: {vós sois}, «vocês ___». :: são :: É a mesma forma de {eles}. | It is the same form as for {eles}. | Es la misma forma de {eles}. :: {vocês} leva o verbo na terceira pessoa do plural. | {vocês} takes the verb in the third person plural. | {vocês} lleva el verbo en tercera persona del plural.
+? Em {quando fores}, {fores} é: | In {quando fores}, {fores} is: | En {quando fores}, {fores} es: :: futuro do subjuntivo | future subjunctive | futuro de subjuntivo ;; futuro do pretérito | conditional | condicional ;; imperfeito do subjuntivo | imperfect subjunctive | imperfecto de subjuntivo :: Vem de {foram} sem {-am}, mais o {-es} de {tu}. O futuro do pretérito seria {irias} ou {serias}. | It comes from {foram} without {-am}, plus the {-es} of {tu}. The conditional would be {irias} or {serias}. | Viene de {foram} sin {-am}, más el {-es} de {tu}. El condicional sería {irias} o {serias}.
+& Ligue a ordem com {vós} à ordem com {vocês}. | Match the command with {vós} to the one with {vocês}. | Une la orden con {vós} con la orden con {vocês}. :: vinde = venham ;; ide = vão ;; crede = creiam ;; pedi = peçam :: O sentido é o mesmo; muda o modo de tratar quem ouve. | The meaning is the same; the way of addressing the hearers changes. | El sentido es el mismo; cambia el modo de tratar a quien escucha.
+
+# Tipos de sujeito e de predicado | Types of subject and predicate | Tipos de sujeto y de predicado
+~ Bateram à porta. Houve luz.
+@ termos
+% GEN.1.3, JHN.3.14, MAT.26.41
+<pt
+Além do sujeito simples, do composto e do oculto, há casos em que não se sabe quem é o sujeito ou em que ele não existe.
+
+## O sujeito indeterminado
+
+Alguém age, mas não se diz quem. Usa-se a terceira pessoa do plural sem referência, {bateram à porta}, ou {se} com verbo que não tem objeto direto: {vive-se bem aqui}, {precisa-se de ajuda}.
+
+## A oração sem sujeito
+
+O verbo é impessoal. É o caso dos fenômenos da natureza, {choveu}; de {haver} com o sentido de existir, {houve luz}; e de {fazer} com tempo, {faz dez anos}.
+
+## Uma oração como sujeito
+
+Em {convém orar}, o que convém? {orar}: a oração inteira é o sujeito.
+
+## Os três predicados
+
+O nominal tem verbo de ligação, e o núcleo é o predicativo: {a carne é fraca}. O verbal tem por núcleo um verbo de ação ou fato: {Jesus chorou}. O verbo-nominal tem os dois núcleos: {ela voltou alegre}, isto é, voltou e estava alegre.
+>
+<en
+Besides the simple, compound and understood subjects, there are cases in which we do not know who the subject is, or in which there is none.
+
+## The indefinite subject
+
+Someone acts, but we are not told who. Use the third person plural with no reference, {bateram à porta} "someone knocked at the door", or {se} with a verb that has no direct object: {vive-se bem aqui} "people live well here", {precisa-se de ajuda} "help is needed".
+
+## The clause without a subject
+
+The verb is impersonal. So it is with weather, {choveu} "it rained"; with {haver} meaning "there is", {houve luz} "there was light"; and with {fazer} for time, {faz dez anos} "it has been ten years". English puts "it" or "there" here; Portuguese puts nothing.
+
+## A clause as subject
+
+In {convém orar} "it is fitting to pray", what is fitting? {orar}: the whole clause is the subject.
+
+## The three predicates
+
+The nominal has a linking verb, and its head is the subject complement: {a carne é fraca} "the flesh is weak". The verbal has as its head a verb of action or event: {Jesus chorou} "Jesus wept". The verbal-nominal has both heads: {ela voltou alegre} "she came back happy", that is, she came back and was happy.
+>
+<es
+Además del sujeto simple, del compuesto y del oculto, hay casos en que no se sabe quién es el sujeto o en que no existe.
+
+## El sujeto indeterminado
+
+Alguien actúa, pero no se dice quién. Se usa la tercera persona del plural sin referencia, {bateram à porta} «llamaron a la puerta», o {se} con verbo que no tiene objeto directo: {vive-se bem aqui} «se vive bien aquí», {precisa-se de ajuda} «se necesita ayuda».
+
+## La oración sin sujeto
+
+El verbo es impersonal. Es el caso de los fenómenos de la naturaleza, {choveu} «llovió»; de {haver} con el sentido de existir, {houve luz} «hubo luz»; y de {fazer} con tiempo, {faz dez anos} «hace diez años».
+
+## Una oración como sujeto
+
+En {convém orar} «conviene orar», ¿qué conviene? {orar}: la oración entera es el sujeto.
+
+## Los tres predicados
+
+El nominal tiene verbo copulativo, y su núcleo es el predicativo: {a carne é fraca} «la carne es débil». El verbal tiene por núcleo un verbo de acción o hecho: {Jesus chorou} «Jesús lloró». El verbo-nominal tiene los dos núcleos: {ela voltou alegre} «ella volvió alegre», es decir, volvió y estaba alegre.
+>
+v indeterminado: que não se identifica | indefinite | indeterminado
+v convém=convir: é bom, é adequado | it is fitting | conviene
+v importa=importar: é necessário | it is necessary | importa, es necesario
+v chover: cair chuva | to rain | llover
+v voltar: vir ou ir de novo | to come back | volver
+v alegre: contente | happy | alegre
+v levantado=levantar: posto no alto | lifted up | levantado
+v pronto: preparado | ready | pronto, dispuesto
+r Indeterminado: alguém age, mas não se diz quem. Inexistente: ninguém age. | Indefinite: someone acts, but we are not told who. Non-existent: nobody acts. | Indeterminado: alguien actúa, pero no se dice quién. Inexistente: nadie actúa.
+r Predicado nominal: verbo de ligação mais predicativo. | Nominal predicate: linking verb plus subject complement. | Predicado nominal: verbo copulativo más predicativo.
+r Verbo-nominal: ação e característica no mesmo predicado. | Verbal-nominal: an action and a description in the same predicate. | Verbo-nominal: acción y característica en el mismo predicado.
+n Oculto não é indeterminado | Understood is not indefinite | Oculto no es indeterminado :: Em {os pastores vieram e viram o menino}, o sujeito de {viram} é oculto, porque o texto já disse quem são. Se nada no texto indica quem agiu, o sujeito é indeterminado. | In {os pastores vieram e viram o menino} "the shepherds came and saw the child", the subject of {viram} is understood, because the text has already said who they are. If nothing in the text shows who acted, the subject is indefinite. | En {os pastores vieram e viram o menino} «los pastores vinieron y vieron al niño», el sujeto de {viram} es oculto, porque el texto ya dijo quiénes son. Si nada en el texto indica quién actuó, el sujeto es indeterminado.
+x E houve luz. [GEN.1.3] :: Oração sem sujeito; «luz» é objeto direto de «houve». | And there was light. A clause with no subject; "luz" is the direct object of "houve". | Y hubo luz. Oración sin sujeto; «luz» es objeto directo de «houve».
+x importa que o Filho do Homem seja levantado [JHN.3.14] :: O que importa? A oração «que o Filho do Homem seja levantado» é o sujeito. | It is necessary that the Son of Man be lifted up. What is necessary? The clause "que o Filho do Homem seja levantado" is the subject. | Es necesario que el Hijo del Hombre sea levantado. ¿Qué importa? La oración «que o Filho do Homem seja levantado» es el sujeto.
+x o espírito está pronto, mas a carne é fraca [MAT.26.41] :: Dois predicados nominais: «está pronto» e «é fraca». | The spirit is ready, but the flesh is weak. Two nominal predicates: "está pronto" and "é fraca". | El espíritu está pronto, pero la carne es débil. Dos predicados nominales: «está pronto» y «é fraca».
+t Tipos de sujeito | Types of subject | Tipos de sujeto
+h Tipo | Type | Tipo || Exemplo | Example | Ejemplo || Sinal | Sign | Señal
+- simples | simple | simple || A luz veio. || um núcleo | one head | un núcleo
+- composto | compound | compuesto || O céu e a terra passarão. || dois núcleos | two heads | dos núcleos
+- oculto | understood | oculto || Pequei. || a terminação mostra a pessoa | the ending shows the person | la terminación muestra la persona
+- indeterminado | indefinite | indeterminado || Bateram à porta. || não se diz quem | we are not told who | no se dice quién
+- inexistente | non-existent | inexistente || Choveu muito. || verbo impessoal | impersonal verb | verbo impersonal
+? Em {choveu muito}, o sujeito é: | In {choveu muito} "it rained a lot", the subject is: | En {choveu muito} «llovió mucho», el sujeto es: :: inexistente | non-existent | inexistente ;; indeterminado | indefinite | indeterminado ;; oculto | understood | oculto :: Fenômeno da natureza: ninguém pratica o ato, e o verbo é impessoal. | Weather: nobody performs the act, and the verb is impersonal. | Fenómeno de la naturaleza: nadie realiza el acto, y el verbo es impersonal.
+_ Indetermine o sujeito com o presente de {viver}: «___-se bem nesta terra.» | Make the subject indefinite with the present of {viver}: "___-se bem nesta terra" ("People live well in this land"). | Indetermina el sujeto con el presente de {viver}: «___-se bem nesta terra» («Se vive bien en esta tierra»). :: Vive :: O verbo fica na terceira pessoa do singular. | The verb stays in the third person singular. | El verbo queda en tercera persona del singular. :: Sem objeto direto, {se} torna o sujeito indeterminado, e o verbo não vai ao plural. | With no direct object, {se} makes the subject indefinite, and the verb does not become plural. | Sin objeto directo, {se} hace indeterminado el sujeto, y el verbo no va en plural.
+? O predicado de {os discípulos voltaram alegres} é: | The predicate of {os discípulos voltaram alegres} "the disciples came back happy" is: | El predicado de {os discípulos voltaram alegres} «los discípulos volvieron alegres» es: :: verbo-nominal | verbal-nominal | verbo-nominal ;; verbal | verbal | verbal ;; nominal | nominal | nominal :: Tem dois núcleos: a ação {voltaram} e o predicativo {alegres}. | It has two heads: the action {voltaram} and the subject complement {alegres}. | Tiene dos núcleos: la acción {voltaram} y el predicativo {alegres}.
+& Ligue a oração ao tipo de sujeito. | Match the clause with the type of subject. | Une la oración con el tipo de sujeto. :: Bateram à porta. = indeterminado | indefinite | indeterminado ;; Houve festa. = inexistente | non-existent | inexistente ;; Cremos em Deus. = oculto | understood | oculto ;; O pai e o filho voltaram. = composto | compound | compuesto :: Pergunte se há alguém agindo e se o texto ou o verbo mostra quem é. | Ask whether anyone is acting and whether the text or the verb shows who. | Pregunta si hay alguien que actúa y si el texto o el verbo muestra quién es.
+
+# Objetos, complemento nominal e agente da passiva | Objects, noun complement and agent | Objetos, complemento nominal y agente de la pasiva
+~ eles verão a Deus, feito por ele
+@ termos
+% MAT.5.8, JHN.1.10, LUK.15.12
+<pt
+Estes termos completam um sentido. Para distingui-los, veja que palavra eles completam.
+
+## Os objetos
+
+Completam um verbo. O direto vem sem preposição pedida: {viu o filho}. O indireto vem com a preposição que o verbo pede: {obedeceu ao pai}. Um verbo pode ter os dois: {deu a parte ao filho}. Em {eles verão a Deus}, o {a} não é pedido por {ver}: trata-se de objeto direto preposicionado.
+
+## O complemento nominal
+
+Completa um substantivo ou adjetivo que pede preposição: {obediência à lei}, {cheio de graça}. Não o confunda com o adjunto adnominal. Se o termo indica quem age, é adjunto: {o amor da mãe pelo filho}, a mãe ama. Se indica quem recebe, é complemento: {o amor ao filho}.
+
+## O agente da passiva
+
+Na voz ativa, o sujeito age: {ele fez o mundo}. Na passiva, o sujeito recebe a ação, e quem age vem com {por}: {o mundo foi feito por ele}.
+>
+<en
+These parts complete a meaning. To tell them apart, see which word they complete.
+
+## The objects
+
+They complete a verb. The direct object comes without a required preposition: {viu o filho} "he saw his son". The indirect object comes with the preposition the verb requires: {obedeceu ao pai} "he obeyed his father". One verb can have both: {deu a parte ao filho} "he gave the share to his son". In {eles verão a Deus} "they will see God", the {a} is not required by {ver}: it is a direct object with a preposition.
+
+## The noun complement
+
+It completes a noun or adjective that requires a preposition: {obediência à lei} "obedience to the law", {cheio de graça} "full of grace". Do not confuse it with the noun modifier. If the part shows who acts, it is a modifier: {o amor da mãe pelo filho} "the mother's love for her son", the mother loves. If it shows who receives, it is a complement: {o amor ao filho} "love for one's son".
+
+## The agent
+
+In the active voice the subject acts: {ele fez o mundo} "he made the world". In the passive the subject receives the action, and the one who acts comes with {por} "by": {o mundo foi feito por ele} "the world was made by him".
+>
+<es
+Estos términos completan un sentido. Para distinguirlos, mira qué palabra completan.
+
+## Los objetos
+
+Completan un verbo. El directo va sin preposición pedida: {viu o filho} «vio a su hijo». El indirecto va con la preposición que pide el verbo: {obedeceu ao pai} «obedeció a su padre». Un verbo puede tener los dos: {deu a parte ao filho} «dio la parte al hijo». En {eles verão a Deus} «ellos verán a Dios», el verbo {ver} no pide el {a}: es objeto directo con preposición, normal en español con personas, pero poco común en portugués.
+
+## El complemento nominal
+
+Completa un sustantivo o adjetivo que pide preposición: {obediência à lei} «obediencia a la ley», {cheio de graça} «lleno de gracia». No lo confundas con el adjunto adnominal. Si el término indica quién actúa, es adjunto: {o amor da mãe pelo filho} «el amor de la madre por el hijo», la madre ama. Si indica quién recibe, es complemento: {o amor ao filho} «el amor al hijo».
+
+## El agente de la pasiva
+
+En la voz activa, el sujeto actúa: {ele fez o mundo} «él hizo el mundo». En la pasiva, el sujeto recibe la acción, y quien actúa va con {por} «por»: {o mundo foi feito por ele} «el mundo fue hecho por él».
+>
+v voz: forma do verbo que mostra se o sujeito age ou recebe | voice | voz
+v ativa=ativo: em que o sujeito age | active | activa
+v passiva=passivo: em que o sujeito recebe a ação | passive | pasiva
+v agente: quem pratica a ação | agent | agente
+v obediência: ato de obedecer | obedience | obediencia
+v feito=fazer: particípio de «fazer» | made, done | hecho
+v limpos=limpo: puros | clean, pure | limpios
+v conheceu=conhecer: teve conhecimento de | knew | conoció
+v pertence=pertencer: é de alguém | belongs | pertenece
+r Completa verbo: objeto. Completa nome: complemento nominal. | Completes a verb: object. Completes a noun: noun complement. | Completa verbo: objeto. Completa nombre: complemento nominal.
+r O objeto direto da ativa vira o sujeito da passiva. | The direct object of the active becomes the subject of the passive. | El objeto directo de la activa pasa a sujeto de la pasiva.
+r Quem age na passiva vem, em geral, com {por}. | The one who acts in the passive usually comes with {por}. | Quien actúa en la pasiva va, en general, con {por}.
+n {o amor de Deus} | {o amor de Deus} | {o amor de Deus} :: Fora do contexto, {o amor de Deus} aceita duas leituras. Se Deus ama, {de Deus} é adjunto adnominal. Se Deus é amado, é complemento nominal. {o amor a Deus} só aceita a segunda leitura. | Out of context, {o amor de Deus} "the love of God" allows two readings. If God loves, {de Deus} is a noun modifier. If God is loved, it is a noun complement. {o amor a Deus} "love for God" allows only the second. | Fuera de contexto, {o amor de Deus} «el amor de Dios» admite dos lecturas. Si Dios ama, {de Deus} es adjunto adnominal. Si Dios es amado, es complemento nominal. {o amor a Deus} «el amor a Dios» solo admite la segunda.
+x eles verão a Deus [MAT.5.8] :: «A Deus» é objeto direto preposicionado: «ver» não pede preposição. | They will see God. "A Deus" is a direct object with a preposition: "ver" does not require one. | Ellos verán a Dios. «A Deus» es objeto directo con preposición: «ver» no la pide.
+x o mundo foi feito por ele e o mundo não o conheceu [JHN.1.10] :: «Por ele» é agente da passiva; «o», antes de «conheceu», é objeto direto. | The world was made by him and the world did not know him. "Por ele" is the agent; "o", before "conheceu", is the direct object. | El mundo fue hecho por él y el mundo no lo conoció. «Por ele» es agente de la pasiva; «o», antes de «conheceu», es objeto directo.
+x E ele repartiu por eles a fazenda [LUK.15.12] :: A voz é ativa: «ele» age, e «por eles» quer dizer «entre eles». Não é agente da passiva. | And he divided the property among them. The voice is active: "ele" acts, and "por eles" means "among them". It is not an agent. | Y él repartió entre ellos la hacienda. La voz es activa: «ele» actúa, y «por eles» quiere decir «entre ellos». No es agente de la pasiva.
+t Da ativa à passiva | From active to passive | De la activa a la pasiva
+h Voz ativa | Active voice | Voz activa || Voz passiva | Passive voice | Voz pasiva
+- Deus criou a luz. || A luz foi criada por Deus.
+- O pai viu o filho. || O filho foi visto pelo pai.
+- Os pastores guardam a ovelha. || A ovelha é guardada pelos pastores.
+- Ele fará a paz. || A paz será feita por ele.
+? Em {eles verão a Deus}, {a Deus} é: | In {eles verão a Deus}, {a Deus} is: | En {eles verão a Deus}, {a Deus} es: :: objeto direto preposicionado | direct object with a preposition | objeto directo con preposición ;; objeto indireto | indirect object | objeto indirecto ;; complemento nominal | noun complement | complemento nominal :: {ver} é transitivo direto. A preposição aparece por ênfase ou reverência. | {ver} is a direct transitive verb. The preposition is there for emphasis or reverence. | {ver} es transitivo directo. La preposición aparece por énfasis o reverencia.
+_ Passe para a passiva: {Ele criou a luz}, «A luz foi ___ por ele». | Change to the passive: {Ele criou a luz} "He created light", "A luz foi ___ por ele". | Pasa a la pasiva: {Ele criou a luz} «Él creó la luz», «A luz foi ___ por ele». :: criada :: O particípio concorda com o sujeito da passiva. | The participle agrees with the subject of the passive. | El participio concuerda con el sujeto de la pasiva. :: {a luz} é feminino singular, e o particípio de {criar} toma essa forma. | {a luz} is feminine singular, and the participle of {criar} takes that form. | {a luz} es femenino singular, y el participio de {criar} toma esa forma.
+? Em {a obediência à lei}, {à lei} é: | In {a obediência à lei}, {à lei} is: | En {a obediência à lei}, {à lei} es: :: complemento nominal | noun complement | complemento nominal ;; objeto indireto | indirect object | objeto indirecto ;; agente da passiva | agent | agente de la pasiva :: Completa o nome {obediência}. Se completasse {obedecer}, seria objeto indireto. | It completes the noun {obediência}. If it completed {obedecer}, it would be an indirect object. | Completa el nombre {obediência}. Si completara {obedecer}, sería objeto indirecto.
+& Que termo está entre parênteses? | What part is in brackets? | ¿Qué término está entre paréntesis? :: Ela partiu (o pão). = objeto direto | direct object | objeto directo ;; Ela obedece (ao pai). = objeto indireto | indirect object | objeto indirecto ;; A luz foi feita (por Deus). = agente da passiva | agent | agente de la pasiva ;; Ele é fiel (à promessa). = complemento nominal | noun complement | complemento nominal :: {partiu} e {obedece} são verbos; {fiel} é adjetivo; {foi feita} é voz passiva. | {partiu} and {obedece} are verbs; {fiel} is an adjective; {foi feita} is passive. | {partiu} y {obedece} son verbos; {fiel} es adjetivo; {foi feita} es voz pasiva.
+
+# Leitura: o Pai-Nosso e os termos acessórios | Reading: the Lord's Prayer and the accessory parts | Lectura: el Padrenuestro y los términos accesorios
+~ O pão nosso de cada dia dá-nos hoje
+@ termos
+% MAT.6.9-13, LUK.1.32
+<pt
+Mateus 6.9-13 mostra bem os adjuntos, o vocativo e a ordem livre da frase.
+
+## O vocativo
+
+{Pai nosso, que estás nos céus} chama a Deus. Não é sujeito nem objeto: fica fora da estrutura da oração.
+
+## Sujeitos depois do verbo
+
+Em {venha o teu Reino}, o que deve vir? {o teu Reino} é o sujeito. Em {santificado seja o teu nome} e {seja feita a tua vontade}, a voz é passiva, e o sujeito também vem depois.
+
+## O objeto na frente
+
+{O pão nosso de cada dia dá-nos hoje} começa pelo objeto direto. O sujeito é oculto, {tu}. {nos} é objeto indireto. {hoje} é adjunto adverbial de tempo.
+
+## Os adjuntos adnominais
+
+Dentro do objeto, o núcleo é {pão}. {o}, {nosso} e {de cada dia} giram em torno dele: são adjuntos adnominais.
+
+## O aposto
+
+O Pai-Nosso não tem aposto. Lucas 1.32 tem: {o trono de Davi, seu pai}. {seu pai} explica quem é Davi.
+>
+<en
+Matthew 6:9-13 shows clearly the modifiers, the vocative and the free order of the sentence.
+
+## The vocative
+
+{Pai nosso, que estás nos céus} "Our Father, who are in heaven" calls on God. It is neither subject nor object: it stands outside the structure of the clause.
+
+## Subjects after the verb
+
+In {venha o teu Reino} "your Kingdom come", what is to come? {o teu Reino} is the subject. In {santificado seja o teu nome} "hallowed be your name" and {seja feita a tua vontade} "your will be done", the voice is passive, and the subject also comes after.
+
+## The object in front
+
+{O pão nosso de cada dia dá-nos hoje} "Give us today our daily bread" begins with the direct object. The subject is understood, {tu}. {nos} is the indirect object. {hoje} is an adverbial of time.
+
+## The noun modifiers
+
+Inside the object, the head is {pão}. {o}, {nosso} and {de cada dia} revolve around it: they are noun modifiers.
+
+## The apposition
+
+The prayer has no apposition. Luke 1:32 has one: {o trono de Davi, seu pai} "the throne of David, his father". {seu pai} explains who David is.
+>
+<es
+Mateo 6.9-13 muestra bien los adjuntos, el vocativo y el orden libre de la frase.
+
+## El vocativo
+
+{Pai nosso, que estás nos céus} «Padre nuestro, que estás en los cielos» llama a Dios. No es sujeto ni objeto: queda fuera de la estructura de la oración.
+
+## Sujetos después del verbo
+
+En {venha o teu Reino} «venga tu Reino», ¿qué debe venir? {o teu Reino} es el sujeto. En {santificado seja o teu nome} «santificado sea tu nombre» y {seja feita a tua vontade} «hágase tu voluntad», la voz es pasiva, y el sujeto también va después.
+
+## El objeto delante
+
+{O pão nosso de cada dia dá-nos hoje} «Danos hoy nuestro pan de cada día» empieza por el objeto directo. El sujeto es oculto, {tu}. {nos} es objeto indirecto. {hoje} es adjunto adverbial de tiempo.
+
+## Los adjuntos adnominales
+
+Dentro del objeto, el núcleo es {pão}. {o}, {nosso} y {de cada dia} giran en torno a él: son adjuntos adnominales.
+
+## La aposición
+
+El Padrenuestro no tiene aposición. Lucas 1.32 sí: {o trono de Davi, seu pai} «el trono de David, su padre». {seu pai} explica quién es David.
+>
+v pai: aquele que gera ou cria | father | padre
+v céus=céu: morada de Deus | heavens | cielos
+v santificado=santificar: tratado como santo | hallowed | santificado
+v venha=vir: chegue | may it come | venga
+v reino: governo de um rei | kingdom | reino
+v vontade: aquilo que se quer | will | voluntad
+v dívida: o que se deve | debt | deuda
+v trono: assento do rei | throne | trono
+v nome: palavra que designa alguém | name | nombre
+r Adjunto adnominal: acompanha um substantivo. Adjunto adverbial: dá a circunstância do verbo. | Noun modifier: goes with a noun. Adverbial: gives the circumstance of the verb. | Adjunto adnominal: acompaña a un sustantivo. Adjunto adverbial: da la circunstancia del verbo.
+r O aposto explica um nome e em geral fica entre vírgulas. | The apposition explains a noun and usually stands between commas. | La aposición explica un nombre y en general va entre comas.
+r O vocativo chama e não pertence ao sujeito nem ao predicado. | The vocative calls and belongs neither to the subject nor to the predicate. | El vocativo llama y no pertenece al sujeto ni al predicado.
+n {nos} e {nós} no texto | {nos} and {nós} in the text | {nos} y {nós} en el texto :: Em {perdoa-nos as nossas dívidas, assim como nós perdoamos}, {nos} completa o verbo e {nós}, com acento, é o sujeito. {perdoamos} está no presente do indicativo. | In {perdoa-nos as nossas dívidas, assim como nós perdoamos} "forgive us our debts, as we forgive", {nos} completes the verb and {nós}, with an accent, is the subject. {perdoamos} is in the present indicative. | En {perdoa-nos as nossas dívidas, assim como nós perdoamos} «perdónanos nuestras deudas, así como nosotros perdonamos», {nos} completa el verbo y {nós}, con acento, es el sujeto. {perdoamos} está en presente de indicativo.
+x Pai nosso, que estás nos céus [MAT.6.9] :: Vocativo; «nosso» é adjunto adnominal de «Pai». | Our Father, who are in heaven. Vocative; "nosso" is a noun modifier of "Pai". | Padre nuestro, que estás en los cielos. Vocativo; «nosso» es adjunto adnominal de «Pai».
+x O pão nosso de cada dia dá-nos hoje [MAT.6.11] :: Objeto direto antes do verbo; «hoje» é adjunto adverbial. | Give us today our daily bread. Direct object before the verb; "hoje" is an adverbial. | Danos hoy nuestro pan de cada día. Objeto directo antes del verbo; «hoje» es adjunto adverbial.
+x lhe dará o trono de Davi, seu pai [LUK.1.32] :: «Seu pai» é aposto de «Davi». | He will give him the throne of David, his father. "Seu pai" is in apposition to "Davi". | Le dará el trono de David, su padre. «Seu pai» es aposición de «Davi».
+t Mateus 6, termo a termo | Matthew 6, part by part | Mateo 6, término a término
+h Palavras | Words | Palabras || Função | Role | Función
+- Pai nosso || vocativo | vocative | vocativo
+- o teu Reino || sujeito de «venha» | subject of "venha" | sujeto de «venha»
+- a tua vontade || sujeito de «seja feita» | subject of "seja feita" | sujeto de «seja feita»
+- o pão nosso de cada dia || objeto direto de «dá» | direct object of "dá" | objeto directo de «dá»
+- hoje || adjunto adverbial de tempo | adverbial of time | adjunto adverbial de tiempo
+- na terra || adjunto adverbial de lugar | adverbial of place | adjunto adverbial de lugar
+? Em {venha o teu Reino}, {o teu Reino} é: | In {venha o teu Reino}, {o teu Reino} is: | En {venha o teu Reino}, {o teu Reino} es: :: sujeito | subject | sujeto ;; vocativo | vocative | vocativo ;; objeto direto | direct object | objeto directo :: É o Reino que deve vir. O sujeito está depois do verbo. | It is the Kingdom that is to come. The subject is after the verb. | Es el Reino lo que debe venir. El sujeto está después del verbo.
+_ O sujeito oculto de {livra-nos do mal} é o pronome ___. | The understood subject of {livra-nos do mal} "deliver us from evil" is the pronoun ___. | El sujeto oculto de {livra-nos do mal} «líbranos del mal» es el pronombre ___. :: tu :: Quem ora se dirige a uma só pessoa, na segunda do singular. | The prayer addresses one person, in the second person singular. | Quien ora se dirige a una sola persona, en segunda del singular. :: {livra} é o imperativo de {tu}. Com {vós} seria {livrai}. | {livra} is the imperative of {tu}. With {vós} it would be {livrai}. | {livra} es el imperativo de {tu}. Con {vós} sería {livrai}.
+? Em {o pão nosso}, {nosso} é: | In {o pão nosso}, {nosso} is: | En {o pão nosso}, {nosso} es: :: adjunto adnominal | noun modifier | adjunto adnominal ;; aposto | apposition | aposición ;; objeto indireto | indirect object | objeto indirecto :: O possessivo acompanha o substantivo {pão}, dentro do mesmo termo. | The possessive goes with the noun {pão}, inside the same part. | El posesivo acompaña al sustantivo {pão}, dentro del mismo término.
+& Ligue as palavras à sua função. | Match the words with their role. | Une las palabras con su función. :: hoje (dá-nos hoje) = adjunto adverbial | adverbial | adjunto adverbial ;; de cada dia (pão de cada dia) = adjunto adnominal | noun modifier | adjunto adnominal ;; seu pai (Davi, seu pai) = aposto | apposition | aposición ;; Pai nosso (Pai nosso, livra-nos) = vocativo | vocative | vocativo :: {hoje} se liga ao verbo; {de cada dia} e {seu pai} se ligam a nomes; {Pai nosso} chama. | {hoje} goes with the verb; {de cada dia} and {seu pai} go with nouns; {Pai nosso} calls. | {hoje} se une al verbo; {de cada dia} y {seu pai} se unen a nombres; {Pai nosso} llama.
+
+# Orações substantivas e adjetivas | Noun and relative clauses | Oraciones sustantivas y adjetivas
+~ tu sabes que te amo
+@ sentido
+% JHN.21.15, MRK.4.38, PHP.4.7
+<pt
+Na subordinação, uma oração é termo de outra. A que recebe esse termo se chama principal; a que serve de termo, subordinada.
+
+## A oração substantiva
+
+Faz o papel de um substantivo. Teste: troque-a por {isto}. {tu sabes que te amo} vira {tu sabes isto}: é o objeto direto, e por isso a oração é objetiva direta. {é bom que ores} vira {isto é bom}: a oração é subjetiva. Quem abre é uma conjunção integrante: {que} para o certo, {se} para a dúvida, {não sei se ele vem}.
+
+## A oração adjetiva
+
+Faz o papel de um adjetivo e se liga a um nome por um pronome relativo: {o homem que crê}. Teste: o relativo {que} se troca por {o qual}, {a qual}.
+
+## Com ou sem vírgula
+
+A restritiva limita o nome e vai sem vírgula: {os homens que creem viverão}, só esses. A explicativa acrescenta algo sobre o todo e vai entre vírgulas: {Deus, que é bom, perdoa}.
+>
+<en
+In subordination, one clause is a part of another. The one that receives this part is the main clause; the one that serves as the part is subordinate.
+
+## The noun clause
+
+It plays the role of a noun. Test: replace it with {isto} "this". {tu sabes que te amo} "you know that I love you" becomes {tu sabes isto}: it is the direct object, so the clause is a direct object clause. {é bom que ores} "it is good that you pray" becomes {isto é bom}: it is a subject clause. It opens with {que} "that" for what is certain, or {se} "whether" for doubt, {não sei se ele vem} "I do not know whether he is coming". Unlike English "that", {que} is normally not left out.
+
+## The relative clause
+
+It plays the role of an adjective and joins a noun through a relative pronoun: {o homem que crê} "the man who believes". Test: the relative {que} can be replaced by {o qual}, {a qual} "who, which".
+
+## With or without commas
+
+The restrictive clause limits the noun and has no commas: {os homens que creem viverão} "the men who believe will live", only those. The explanatory one adds something about the whole and stands between commas: {Deus, que é bom, perdoa} "God, who is good, forgives".
+>
+<es
+En la subordinación, una oración es término de otra. La que recibe ese término se llama principal; la que sirve de término, subordinada.
+
+## La oración sustantiva
+
+Hace el papel de un sustantivo. Prueba: cámbiala por {isto} «esto». {tu sabes que te amo} «tú sabes que te amo» pasa a {tu sabes isto}: es el objeto directo, y por eso la oración es objetiva directa. {é bom que ores} «es bueno que ores» pasa a {isto é bom}: la oración es subjetiva. La abre una conjunción: {que} «que» para lo cierto, {se} «si» para la duda, {não sei se ele vem} «no sé si viene».
+
+## La oración adjetiva
+
+Hace el papel de un adjetivo y se une a un nombre por un pronombre relativo: {o homem que crê} «el hombre que cree». Prueba: el relativo {que} se cambia por {o qual}, {a qual} «el cual, la cual».
+
+## Con coma o sin ella
+
+La restrictiva limita el nombre y va sin comas: {os homens que creem viverão} «los hombres que creen vivirán», solo esos. La explicativa añade algo sobre el todo y va entre comas: {Deus, que é bom, perdoa} «Dios, que es bueno, perdona».
+>
+v subordinada: oração que é termo de outra | subordinate clause | subordinada
+v principal: oração que recebe a subordinada | main clause | principal
+v relativo: pronome que retoma um nome | relative | relativo
+v sabes=saber: tens conhecimento | you know | sabes
+v pereçamos=perecer: morramos | that we perish | perezcamos
+v excede=exceder: vai além de | surpasses | excede
+v entendimento: capacidade de compreender | understanding | entendimiento
+v isto: esta coisa | this | esto
+r Troca por {isto}: substantiva. {que} trocado por {o qual}: adjetiva. | Replaceable by {isto}: noun clause. {que} replaceable by {o qual}: relative clause. | Se cambia por {isto}: sustantiva. {que} cambiado por {o qual}: adjetiva.
+r A substantiva recebe o nome da função que exerce. | A noun clause is named after the role it plays. | La sustantiva recibe el nombre de la función que cumple.
+r Sem vírgula, restringe; entre vírgulas, explica. | Without commas it restricts; between commas it explains. | Sin comas, restringe; entre comas, explica.
+n A função do relativo | The role of the relative | La función del relativo :: O pronome relativo também tem função na sua oração. Em {o homem que veio}, {que} é o sujeito de {veio}. Em {o homem que vi}, {que} é o objeto direto de {vi}. | The relative pronoun also has a role in its own clause. In {o homem que veio} "the man who came", {que} is the subject of {veio}. In {o homem que vi} "the man whom I saw", {que} is the direct object of {vi}. | El pronombre relativo también tiene función en su oración. En {o homem que veio} «el hombre que vino», {que} es el sujeto de {veio}. En {o homem que vi} «el hombre que vi», {que} es el objeto directo de {vi}.
+x tu sabes que te amo [JHN.21.15] :: «Que te amo» é objetiva direta: tu sabes isto. | You know that I love you. "Que te amo" is a direct object clause: you know this. | Tú sabes que te amo. «Que te amo» es objetiva directa: tú sabes esto.
+x não te importa que pereçamos? [MRK.4.38] :: «Que pereçamos» é subjetiva: isto não te importa? | Do you not care that we are perishing? "Que pereçamos" is a subject clause: does this not matter to you? | ¿No te importa que perezcamos? «Que pereçamos» es subjetiva: ¿esto no te importa?
+x a paz de Deus, que excede todo o entendimento [PHP.4.7] :: Adjetiva explicativa, com vírgula: «que» retoma «a paz de Deus». | The peace of God, which surpasses all understanding. Explanatory relative clause, with a comma: "que" refers back to "a paz de Deus". | La paz de Dios, que excede todo entendimiento. Adjetiva explicativa, con coma: «que» retoma «a paz de Deus».
+t As orações substantivas | Noun clauses | Las oraciones sustantivas
+h Tipo | Type | Tipo || Exemplo | Example | Ejemplo || Função | Role | Función
+- subjetiva | subject | subjetiva || É bom que ores. || sujeito | subject | sujeto
+- objetiva direta | direct object | objetiva directa || Sei que ele vive. || objeto direto | direct object | objeto directo
+- objetiva indireta | indirect object | objetiva indirecta || Preciso de que me ajudes. || objeto indireto | indirect object | objeto indirecto
+- completiva nominal | noun complement | completiva nominal || Tenho certeza de que ele vive. || complemento nominal | noun complement | complemento nominal
+- predicativa | predicative | predicativa || A verdade é que ele vive. || predicativo | subject complement | predicativo
+- apositiva | appositive | apositiva || Digo uma coisa: que ele vive. || aposto | apposition | aposición
+? Em {tu sabes que te amo}, {que te amo} é: | In {tu sabes que te amo}, {que te amo} is: | En {tu sabes que te amo}, {que te amo} es: :: objetiva direta | a direct object clause | objetiva directa ;; subjetiva | a subject clause | subjetiva ;; adjetiva | a relative clause | adjetiva :: Troca-se por {isto}: {tu sabes isto}. O sujeito é {tu}. | It can be replaced by {isto}: {tu sabes isto}. The subject is {tu}. | Se cambia por {isto}: {tu sabes isto}. El sujeto es {tu}.
+_ A dúvida é entre sim e não: «Não sei ___ ele vem.» | The doubt is between yes and no: "Não sei ___ ele vem" ("I do not know whether he is coming"). | La duda es entre sí y no: «Não sei ___ ele vem» («No sé si viene»). :: se :: Conjunção integrante de duas letras. | A two-letter conjunction that opens a noun clause. | Conjunción de dos letras que abre una sustantiva. :: Para o que é certo usa-se {que}; para a dúvida, {se}. | For what is certain use {que}; for doubt, {se}. | Para lo cierto se usa {que}; para la duda, {se}.
+? Em {a paz de Deus, que excede todo o entendimento}, a oração adjetiva é: | In {a paz de Deus, que excede todo o entendimento}, the relative clause is: | En {a paz de Deus, que excede todo o entendimento}, la oración adjetiva es: :: explicativa | explanatory | explicativa ;; restritiva | restrictive | restrictiva ;; subjetiva | a subject clause | subjetiva :: A vírgula mostra que ela diz algo sobre toda a paz de Deus, sem separar um tipo de paz. | The comma shows that it says something about the peace of God as a whole, without singling out one kind. | La coma muestra que dice algo sobre toda la paz de Dios, sin separar un tipo de paz.
+& Que tipo de oração {que} abre? | What type of clause does {que} open? | ¿Qué tipo de oración abre {que}? :: É bom que ores. = subjetiva | subject | subjetiva ;; Espero que venhas. = objetiva direta | direct object | objetiva directa ;; A verdade é que ele vive. = predicativa | predicative | predicativa ;; Vi o homem que crê. = adjetiva | relative | adjetiva :: As três primeiras se trocam por {isto}; na última, {que} retoma {o homem}. | The first three can be replaced by {isto}; in the last, {que} refers back to {o homem}. | Las tres primeras se cambian por {isto}; en la última, {que} retoma {o homem}.
+
+# Orações adverbiais: leitura de João 3.16 | Adverbial clauses: reading John 3:16 | Oraciones adverbiales: lectura de Juan 3.16
+~ de tal maneira que deu, para que tenha
+@ sentido
+% JHN.3.16, PSA.23.4, MAT.6.6
+<pt
+A oração adverbial faz o papel de um adjunto adverbial: dá a circunstância em que ocorre o que diz a principal.
+
+## O conectivo mostra o valor
+
+{porque} indica causa; {se}, condição; {quando}, tempo; {para que}, finalidade; {ainda que}, concessão, isto é, um obstáculo que não impede. {tal… que} e {tanto… que} indicam consequência.
+
+## João 3.16
+
+A oração principal é {Deus amou o mundo de tal maneira}. O {porque} do começo a liga ao que veio antes.
+
+{que deu o seu Filho unigênito} é consecutiva: {de tal maneira} anuncia o resultado.
+
+{para que todo aquele … não pereça} é final: diz com que propósito.
+
+{que nele crê} fica dentro da anterior. É adjetiva restritiva e se refere a {todo aquele}.
+
+{mas tenha a vida eterna} se coordena com {não pereça} e tem o mesmo valor final. Por isso os dois verbos estão no subjuntivo.
+>
+<en
+The adverbial clause plays the role of an adverbial: it gives the circumstance in which the main clause takes place.
+
+## The connector shows the value
+
+{porque} "because" shows cause; {se} "if", condition; {quando} "when", time; {para que} "so that", purpose; {ainda que} "even though", concession, that is, an obstacle that does not prevent. {tal… que} "such… that" and {tanto… que} "so much… that" show result.
+
+## John 3:16
+
+The main clause is {Deus amou o mundo de tal maneira} "God loved the world in such a way". The {porque} at the start links it to what came before.
+
+{que deu o seu Filho unigênito} "that he gave his only Son" is a result clause: {de tal maneira} announces the result.
+
+{para que todo aquele … não pereça} "so that everyone … may not perish" is a purpose clause: it says to what end.
+
+{que nele crê} "who believes in him" sits inside the previous one. It is a restrictive relative clause and refers to {todo aquele}.
+
+{mas tenha a vida eterna} "but may have eternal life" is coordinated with {não pereça} and has the same value of purpose. That is why both verbs are in the subjunctive.
+>
+<es
+La oración adverbial hace el papel de un adjunto adverbial: da la circunstancia en que ocurre lo que dice la principal.
+
+## El conector muestra el valor
+
+{porque} «porque» indica causa; {se} «si», condición; {quando} «cuando», tiempo; {para que} «para que», finalidad; {ainda que} «aunque», concesión, es decir, un obstáculo que no impide. {tal… que} «tal… que» y {tanto… que} «tanto… que» indican consecuencia.
+
+## Juan 3.16
+
+La oración principal es {Deus amou o mundo de tal maneira} «Dios amó al mundo de tal manera». El {porque} del comienzo la une con lo anterior.
+
+{que deu o seu Filho unigênito} «que dio a su Hijo unigénito» es consecutiva: {de tal maneira} anuncia el resultado.
+
+{para que todo aquele … não pereça} «para que todo aquel … no perezca» es final: dice con qué propósito.
+
+{que nele crê} «que en él cree» queda dentro de la anterior. Es adjetiva restrictiva y se refiere a {todo aquele}.
+
+{mas tenha a vida eterna} «sino que tenga la vida eterna» se coordina con {não pereça} y tiene el mismo valor final. Por eso los dos verbos están en subjuntivo.
+>
+v causa: motivo de um fato | cause | causa
+v condição: fato de que outro depende | condition | condición
+v finalidade: propósito | purpose | finalidad
+v concessão: obstáculo que não impede | concession | concesión
+v maneira: modo | way, manner | manera
+v unigênito: único filho | only-begotten | unigénito
+v pereça=perecer: morra, se perca | may perish | perezca
+v eterna=eterno: sem fim | eternal | eterna
+v aposento: quarto | room | aposento
+r Pergunte que circunstância a oração dá à principal; depois confira o conectivo. | Ask what circumstance the clause gives to the main one; then check the connector. | Pregunta qué circunstancia da la oración a la principal; luego comprueba el conector.
+r {para que} e {ainda que} pedem subjuntivo. | {para que} and {ainda que} take the subjunctive. | {para que} y {ainda que} piden subjuntivo.
+r {tal} ou {tanto} na principal anuncia uma consecutiva com {que}. | {tal} or {tanto} in the main clause announces a result clause with {que}. | {tal} o {tanto} en la principal anuncia una consecutiva con {que}.
+n {porque}: causa ou explicação? | {porque}: cause or explanation? | {porque}: ¿causa o explicación? :: Se diz o motivo do fato, é causal: {chorou porque perdeu o filho}. Se justifica uma ordem ou uma opinião, é explicativa, coordenada: {vem, porque te chamam}. Há casos em que as duas leituras são possíveis. | If it gives the reason for the event, it is causal: {chorou porque perdeu o filho} "he wept because he lost his son". If it justifies an order or an opinion, it is explanatory and coordinate: {vem, porque te chamam} "come, for they are calling you". In some cases both readings are possible. | Si dice el motivo del hecho, es causal: {chorou porque perdeu o filho} «lloró porque perdió a su hijo». Si justifica una orden o una opinión, es explicativa, coordinada: {vem, porque te chamam} «ven, porque te llaman». Hay casos en que las dos lecturas son posibles.
+x Deus amou o mundo de tal maneira que deu o seu Filho unigênito [JHN.3.16] :: Oração principal e consecutiva: «de tal maneira… que». | God loved the world in such a way that he gave his only Son. Main clause and result clause: "de tal maneira… que". | Dios amó al mundo de tal manera que dio a su Hijo unigénito. Oración principal y consecutiva: «de tal maneira… que».
+x Ainda que eu andasse pelo vale da sombra da morte, não temeria [PSA.23.4] :: Concessiva: o vale existe, mas não traz medo. | Even if I walked through the valley of the shadow of death, I would not fear. Concession: the valley is there, but it brings no fear. | Aunque anduviera por el valle de la sombra de la muerte, no temería. Concesiva: el valle existe, pero no trae miedo.
+x quando orares, entra no teu aposento [MAT.6.6] :: Temporal, com futuro do subjuntivo. | When you pray, go into your room. Time clause, with the future subjunctive. | Cuando ores, entra en tu aposento. Temporal, con futuro de subjuntivo.
+t As nove adverbiais | The nine adverbial clauses | Las nueve adverbiales
+h Tipo | Type | Tipo || Conectivo | Connector | Conector || Exemplo | Example | Ejemplo
+- causal | cause | causal || porque || Chorou porque o filho partiu.
+- condicional | condition | condicional || se || Se pedires, receberás.
+- temporal | time | temporal || quando || Quando chegou, dormiam.
+- final | purpose | final || para que || Fala para que ouçam.
+- concessiva | concession | concesiva || ainda que || Ainda que chova, irei.
+- consecutiva | result | consecutiva || tanto… que || Chorou tanto que adoeceu.
+- comparativa | comparison | comparativa || como || Brilhou como brilha o sol.
+- conformativa | accordance | conformativa || conforme || Fez conforme prometeu.
+- proporcional | proportion | proporcional || à medida que || Crescia à medida que ouvia.
+? Em João 3.16, {que deu o seu Filho unigênito} é: | In John 3:16, {que deu o seu Filho unigênito} is: | En Juan 3.16, {que deu o seu Filho unigênito} es: :: consecutiva | a result clause | consecutiva ;; final | a purpose clause | final ;; adjetiva | a relative clause | adjetiva :: {de tal maneira}, na principal, anuncia o resultado que {que} introduz. | {de tal maneira}, in the main clause, announces the result that {que} introduces. | {de tal maneira}, en la principal, anuncia el resultado que introduce {que}.
+_ Complete com a conjunção de condição: «___ me amardes, guardareis os meus mandamentos.» | Complete with the conjunction of condition: "___ me amardes, guardareis os meus mandamentos" ("If you love me, you will keep my commandments"). | Completa con la conjunción de condición: «___ me amardes, guardareis os meus mandamentos» («Si me amáis, guardaréis mis mandamientos»). :: Se :: Duas letras; pede aqui o futuro do subjuntivo. | Two letters; here it takes the future subjunctive. | Dos letras; pide aquí el futuro de subjuntivo. :: Guardar os mandamentos depende de amar: é uma condição. | Keeping the commandments depends on loving: it is a condition. | Guardar los mandamientos depende de amar: es una condición.
+? Em {para que todo aquele que nele crê não pereça}, {para que} indica: | In {para que todo aquele que nele crê não pereça}, {para que} shows: | En {para que todo aquele que nele crê não pereça}, {para que} indica: :: finalidade | purpose | finalidad ;; causa | cause | causa ;; tempo | time | tiempo :: Diz com que propósito o Filho foi dado, e pede subjuntivo. | It says for what purpose the Son was given, and it takes the subjunctive. | Dice con qué propósito fue dado el Hijo, y pide subjuntivo.
+& Ligue o conectivo ao seu valor. | Match the connector with its value. | Une el conector con su valor. :: quando = tempo | time | tiempo ;; ainda que = concessão | concession | concesión ;; para que = finalidade | purpose | finalidad ;; se = condição | condition | condición :: Cada conectivo abre uma circunstância para a oração principal. | Each connector opens a circumstance for the main clause. | Cada conector abre una circunstancia para la oración principal.
+
+# Leitura: a tempestade em Marcos 4.37-41 | Reading: the storm in Mark 4:37-41 | Lectura: la tempestad en Marcos 4.37-41
+~ houve grande bonança
+@ sentido
+% MRK.4.37-41
+<pt
+Para analisar um trecho longo, conte os verbos, separe as orações e classifique uma por uma.
+
+## Versículo 37
+
+Há três orações. {levantou-se grande temporal de vento}: o sujeito vem depois do verbo. {e subiam as ondas por cima do barco} é coordenada aditiva. {de maneira que já se enchia de água} é adverbial consecutiva.
+
+## Versículo 38
+
+{estava … dormindo} é locução verbal: uma oração. {dizendo-lhe} não traz conectivo e tem o verbo no gerúndio: é uma oração reduzida. Em {não te importa que pereçamos?}, {que pereçamos} é subjetiva.
+
+## Versículo 39
+
+{repreendeu o vento} tem objeto direto; {disse ao mar} tem objeto indireto. {Cala-te, aquieta-te} são duas ordens coordenadas. {houve grande bonança} não tem sujeito: {haver} significa existir.
+
+## Versículos 40 e 41
+
+{Por que sois tão tímidos?}: {tímidos} é predicativo, e o sujeito oculto é {vós}. Em {o vento e o mar lhe obedecem}, o sujeito é composto, e {lhe} é objeto indireto.
+>
+<en
+To analyse a long passage, count the verbs, separate the clauses and classify them one by one.
+
+## Verse 37
+
+There are three clauses. {levantou-se grande temporal de vento} "a great windstorm arose": the subject comes after the verb. {e subiam as ondas por cima do barco} "and the waves came up over the boat" is coordinate, additive. {de maneira que já se enchia de água} "so that it was already filling with water" is a result clause.
+
+## Verse 38
+
+{estava … dormindo} "was sleeping" is a verb phrase: one clause. {dizendo-lhe} "saying to him" has no connector and its verb is a gerund: it is a reduced clause. In {não te importa que pereçamos?} "do you not care that we are perishing?", {que pereçamos} is a subject clause.
+
+## Verse 39
+
+{repreendeu o vento} "he rebuked the wind" has a direct object; {disse ao mar} "he said to the sea" has an indirect object. {Cala-te, aquieta-te} "be silent, be still" are two coordinate commands. {houve grande bonança} "there was a great calm" has no subject: {haver} means "there is".
+
+## Verses 40 and 41
+
+{Por que sois tão tímidos?} "Why are you so fearful?": {tímidos} is the subject complement, and the understood subject is {vós}. In {o vento e o mar lhe obedecem} "the wind and the sea obey him", the subject is compound, and {lhe} is the indirect object.
+>
+<es
+Para analizar un pasaje largo, cuenta los verbos, separa las oraciones y clasifícalas una por una.
+
+## Versículo 37
+
+Hay tres oraciones. {levantou-se grande temporal de vento} «se levantó un gran temporal de viento»: el sujeto va después del verbo. {e subiam as ondas por cima do barco} «y subían las olas por encima de la barca» es coordinada aditiva. {de maneira que já se enchia de água} «de manera que ya se llenaba de agua» es adverbial consecutiva.
+
+## Versículo 38
+
+{estava … dormindo} «estaba durmiendo» es perífrasis verbal: una oración. {dizendo-lhe} «diciéndole» no lleva conector y tiene el verbo en gerundio: es una oración reducida. En {não te importa que pereçamos?} «¿no te importa que perezcamos?», {que pereçamos} es subjetiva.
+
+## Versículo 39
+
+{repreendeu o vento} «reprendió al viento» tiene objeto directo; {disse ao mar} «dijo al mar» tiene objeto indirecto. {Cala-te, aquieta-te} «calla, aquiétate» son dos órdenes coordinadas. {houve grande bonança} «hubo gran bonanza» no tiene sujeto: {haver} significa existir.
+
+## Versículos 40 y 41
+
+{Por que sois tão tímidos?} «¿Por qué sois tan miedosos?»: {tímidos} es predicativo, y el sujeto oculto es {vós}. En {o vento e o mar lhe obedecem} «el viento y el mar le obedecen», el sujeto es compuesto, y {lhe} es objeto indirecto.
+>
+v temporal: tempestade | storm | temporal
+v vento: ar em movimento | wind | viento
+v ondas=onda: elevações da água | waves | olas
+v popa: parte de trás do barco | stern | popa
+v almofada: objeto macio para apoiar a cabeça | cushion | almohada, cojín
+v repreendeu=repreender: censurou com firmeza | rebuked | reprendió
+v bonança: calma do mar | calm | bonanza
+v tímidos=tímido: medrosos | fearful | miedosos
+v mar: grande extensão de água salgada | sea | mar
+r Primeiro conte os verbos; a locução verbal conta como um. | First count the verbs; a verb phrase counts as one. | Primero cuenta los verbos; la perífrasis verbal cuenta como uno.
+r Oração reduzida: sem conectivo, com infinitivo, gerúndio ou particípio. | Reduced clause: no connector, with an infinitive, gerund or participle. | Oración reducida: sin conector, con infinitivo, gerundio o participio.
+r Classifique cada oração pela relação que tem com as outras. | Classify each clause by its relation to the others. | Clasifica cada oración por la relación que tiene con las otras.
+n Desenvolver a reduzida | Expanding the reduced clause | Desarrollar la reducida :: Para achar o valor de uma reduzida, ponha um conectivo. {despertando, repreendeu o vento} vira {quando despertou, repreendeu o vento}: o valor é de tempo. | To find the value of a reduced clause, add a connector. {despertando, repreendeu o vento} "waking, he rebuked the wind" becomes {quando despertou, repreendeu o vento} "when he woke, he rebuked the wind": the value is time. | Para hallar el valor de una reducida, pon un conector. {despertando, repreendeu o vento} «despertando, reprendió al viento» pasa a {quando despertou, repreendeu o vento} «cuando despertó, reprendió al viento»: el valor es de tiempo.
+x de maneira que já se enchia de água [MRK.4.37] :: Consecutiva: o resultado das ondas sobre o barco. | So that it was already filling with water. Result clause: the outcome of the waves over the boat. | De manera que ya se llenaba de agua. Consecutiva: el resultado de las olas sobre la barca.
+x repreendeu o vento e disse ao mar: Cala-te, aquieta-te [MRK.4.39] :: Quatro verbos, quatro orações: «repreendeu», «disse», «cala-te», «aquieta-te». | He rebuked the wind and said to the sea: Be silent, be still. Four verbs, four clauses: "repreendeu", "disse", "cala-te", "aquieta-te". | Reprendió al viento y dijo al mar: Calla, aquiétate. Cuatro verbos, cuatro oraciones: «repreendeu», «disse», «cala-te», «aquieta-te».
+x e houve grande bonança [MRK.4.39] :: Coordenada aditiva sem sujeito; «grande bonança» é objeto direto. | And there was a great calm. Additive coordinate clause with no subject; "grande bonança" is the direct object. | Y hubo gran bonanza. Coordinada aditiva sin sujeto; «grande bonança» es objeto directo.
+t Marcos 4 em orações | Mark 4 clause by clause | Marcos 4 en oraciones
+h Oração | Clause | Oración || Classificação | Classification | Clasificación
+- e subiam as ondas || coordenada aditiva | coordinate, additive | coordinada aditiva
+- de maneira que já se enchia de água || adverbial consecutiva | adverbial, result | adverbial consecutiva
+- dizendo-lhe || reduzida de gerúndio | reduced, with a gerund | reducida de gerundio
+- que pereçamos || substantiva subjetiva | noun clause, subject | sustantiva subjetiva
+- e houve grande bonança || coordenada aditiva, sem sujeito | coordinate, additive, no subject | coordinada aditiva, sin sujeto
+? Qual é o sujeito de {houve grande bonança}? | What is the subject of {houve grande bonança}? | ¿Cuál es el sujeto de {houve grande bonança}? :: não há sujeito | there is no subject | no hay sujeto ;; grande bonança ;; oculto: ele | understood: he | oculto: él :: {houve} significa existiu e é impessoal. {grande bonança} é objeto direto. | {houve} means "there was" and is impersonal. {grande bonança} is the direct object. | {houve} significa existió y es impersonal. {grande bonança} es objeto directo.
+_ Troque {o vento} por pronome: {repreendeu o vento}, «repreendeu-___». | Replace {o vento} with a pronoun: {repreendeu o vento}, "repreendeu-___" ("he rebuked it"). | Cambia {o vento} por un pronombre: {repreendeu o vento}, «repreendeu-___» («lo reprendió»). :: o :: Objeto direto, masculino, singular. | Direct object, masculine, singular. | Objeto directo, masculino, singular. :: {repreender} é transitivo direto; {lhe} serviria a {disse ao mar}. | {repreender} is a direct transitive verb; {lhe} would suit {disse ao mar}. | {repreender} es transitivo directo; {lhe} serviría para {disse ao mar}.
+? Quantas orações há em {repreendeu o vento e disse ao mar}? | How many clauses are there in {repreendeu o vento e disse ao mar}? | ¿Cuántas oraciones hay en {repreendeu o vento e disse ao mar}? :: duas, coordenadas | two, coordinate | dos, coordinadas ;; uma só | just one | una sola ;; duas, uma delas adjetiva | two, one of them relative | dos, una de ellas adjetiva :: Há dois verbos, {repreendeu} e {disse}, ligados por {e}. | There are two verbs, {repreendeu} and {disse}, joined by {e}. | Hay dos verbos, {repreendeu} y {disse}, unidos por {e}.
+& Ligue a oração à sua classificação. | Match the clause with its classification. | Une la oración con su clasificación. :: de maneira que já se enchia de água = adverbial consecutiva | adverbial, result | adverbial consecutiva ;; que pereçamos = substantiva subjetiva | noun clause, subject | sustantiva subjetiva ;; dizendo-lhe = reduzida de gerúndio | reduced, with a gerund | reducida de gerundio ;; e disse ao mar = coordenada aditiva | coordinate, additive | coordinada aditiva :: Veja o conectivo; se não houver, veja a forma do verbo. | Look at the connector; if there is none, look at the form of the verb. | Mira el conector; si no lo hay, mira la forma del verbo.

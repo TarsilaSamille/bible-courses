@@ -2,223 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 17,
+  title: T('Leitura: Salmo 23.1-4, termo a termo'),
+  subtitle: T('nada me faltará'),
   section: T('A oração e seus termos'),
-  title: T('Análise sintática completa'),
-  subtitle: T('Identificação ordenada dos termos'),
-  body: C(`**Visão geral.** Primeiro isolam-se {sujeito} e {predicado}; depois examinam-se os demais termos: em {criou Deus os céus}, o verbo {criou} vem antes do sujeito, e a ordem não altera a análise.
+  bibleRef: ['PSA.23.1-4'],
+  body: C(`Analise sempre na mesma ordem: ache o verbo, depois o sujeito, depois os complementos e, por fim, os adjuntos.
 
-**Regra 1.** O {determinante} não é núcleo: em {os céus}, o {os} é artigo e o núcleo é {céus}; o que responde a {o quê?} é o nome, não o artigo.
+## Versículo 1
 
-**Regra 2.** A {preposição exigida} decide entre {objeto indireto}, {complemento nominal} e {adjunto adverbial}: em {falou a Moisés}, quem exige {a} é o verbo {falar}.
+{O SENHOR é o meu pastor}. O verbo {é} é de ligação. O sujeito é {o SENHOR}, e {o meu pastor} é predicativo. Em {nada me faltará}, o verbo é {faltará}. O que não faltará? {nada}: esse é o sujeito. {me}, «a mim», é objeto indireto.
 
-**Regra 3.** O {teste do núcleo} separa artigo de objeto: se em {criou os céus} o {os} fosse o objeto, o nome {céus} ficaria sem núcleo e a frase não fecharia.
+## Versículo 2
 
-**Regra 4.** Cinco perguntas fecham a análise: o termo é **exigido** ou **acrescentado**? É **núcleo** ou **determinante**? **Concorda** com outro termo? A **preposição exigida** está presente? E o **sentido** confirma?
+{Deitar-me faz} é uma construção especial, com infinitivo, e fica fora desta análise. Em {guia-me mansamente a águas tranquilas}, o sujeito é oculto: ele, o SENHOR. {me} é objeto direto. {mansamente} é adjunto adverbial de modo, e {a águas tranquilas}, de lugar.
 
-**Aplicação.** Em {No princípio criou Deus os céus e a terra}: verbo {criou}, voz ativa, 3.ª pessoa do singular. Sujeito {Deus}, determinado e posposto. Predicado verbal {criou os céus e a terra}. Objetos diretos {os céus} e {a terra}. Adjunto adverbial {no princípio}, de tempo. Perceba que {os} e {a} são determinantes e não objetos, e é essa checagem de núcleo que separa {objeto direto} de {artigo}.
+## Versículo 3
 
-**Verificação.** Antes de dizer que um termo é algo, pergunte cinco vezes: ele é **exigido** ou **acrescentado**? Ele é **núcleo** ou **determinante**? Ele **concorda** com outro termo? A **preposição exigida** está presente? E o **sentido** no contexto confirma? Se qualquer uma das cinco falhar, a classificação está errada.`),
+{Refrigera a minha alma}. {a minha alma} é objeto direto de {refrigera}.
+
+## Versículo 4
+
+{não temeria mal algum}. O sujeito oculto é {eu}, e {mal algum} é objeto direto. Em {a tua vara e o teu cajado me consolam}, o sujeito é composto, e o verbo vai ao plural. {me} é objeto direto: quem consola, consola alguém.`),
   vocab: [
-    V('análise sintática', 'análise sintática', 'identificação ordenada dos termos'),
-    V('sujeito', 'sujeito', 'termo que responde a quem'),
-    V('predicado', 'predicado', 'o que se declara do sujeito'),
-    V('objeto direto', 'objeto direto', 'complemento do verbo sem preposição'),
-    V('objeto indireto', 'objeto indireto', 'complemento do verbo com preposição'),
-    V('complemento nominal', 'complemento nominal', 'complemento de um nome'),
-    V('adjunto', 'adjunto', 'termo que se pode retirar'),
-    V('período', 'período', 'sequência completa de orações'),
-    V('núcleo', 'núcleo', 'termo que dá sentido ao conjunto'),
-    V('os céus', 'os céus', 'artigo mais substantivo, e não objeto'),
+    V('análise', 'análise', 'exame das partes'),
+    V('nada', 'nada', 'coisa nenhuma'),
+    V('faltará', 'faltar', 'não haverá o necessário'),
+    V('guia', 'guiar', 'conduz, orienta'),
+    V('tranquilas', 'tranquilo', 'calmas'),
+    V('refrigera', 'refrigerar', 'refresca, alivia'),
+    V('alma', 'alma', 'parte espiritual da pessoa'),
+    V('vale', 'vale', 'terra baixa entre montes'),
+    V('justiça', 'justiça', 'retidão'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'Primeiro isolam-se {sujeito} e {predicado}; depois examinam-se os demais termos: em {criou Deus os céus}, o verbo {criou} vem antes do sujeito, e a ordem não altera a análise.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'O {determinante} não é núcleo: em {os céus}, o {os} é artigo e o núcleo é {céus}; o que responde a {o quê?} é o nome, não o artigo.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'A {preposição exigida} decide entre {objeto indireto}, {complemento nominal} e {adjunto adverbial}: em {falou a Moisés}, quem exige {a} é o verbo {falar}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'O {teste do núcleo} separa artigo de objeto: se em {criou os céus} o {os} fosse o objeto, o nome {céus} ficaria sem núcleo e a frase não fecharia.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'Cinco perguntas fecham a análise: o termo é **exigido** ou **acrescentado**? É **núcleo** ou **determinante**? **Concorda** com outro termo? A **preposição exigida** está presente? E o **sentido** confirma?',
-      ),
-    },
+    { n: '1', text: T('Ordem da análise: verbo, sujeito, complementos, adjuntos.') },
+    { n: '2', text: T('{me} pode ser objeto direto ou indireto: quem decide é o verbo.') },
+    { n: '3', text: T('Uma palavra negativa como {nada} pode ser o sujeito.') },
   ],
   notes: [
-    {
-      label: T('A ordem grega que não muda a análise'),
-      text: T(
-        'Em {No princípio criou Deus os céus e a terra}, a ordem grega (ὁ θεὸς ἐποίησεν τοὺς οὐρανοὺς) traz o sujeito depois do verbo e o adjunto no início, ao contrário do português atual. A análise é a mesma nos dois casos: o que muda é a posição, e é a posição que produz o erro do leitor ingênuo, não a estrutura.',
-      ),
-    },
-    {
-      label: T('Por que o teste do núcleo funciona'),
-      text: T(
-        'Todo sintagma tem um núcleo, e é o núcleo que responde à pergunta de conteúdo. Em {os céus}, {os} é determinante e {céus} é núcleo. Se o {os} fosse objeto direto, sobraria {céus} solto, e um nome solto não completa verbo nenhum. É por isso que o teste decide em uma linha o que a gramática demora três parágrafos a explicar.',
-      ),
-    },
+    { label: T('Como testar {me}'), text: T('Troque {me} pela terceira pessoa. {guia-o}: objeto direto. {nada lhe faltará}: objeto indireto. O português distingue {o} de {lhe}, e isso mostra a função.') },
   ],
   examples: [
-    {
-      text: 'No princípio criou Deus os céus e a terra.',
-      gloss: T(
-        'Sujeito {Deus} posposto; predicado verbal; dois objetos diretos; um adjunto de tempo.',
-      ),
-    },
-    {
-      text: 'Deus criou os céus e a terra.',
-      gloss: T('A mesma frase na ordem portuguesa: a análise não muda.'),
-    },
-    {
-      text: 'os sinais que o Senhor deu',
-      gloss: T('{que o Senhor deu} é adjetiva restritiva de {sinais}; o {os} é artigo.'),
-    },
-    {
-      text: 'o amor de Deus pelo mundo',
-      gloss: T('Dois complementos nominais: {de Deus} completa {amor} e {pelo mundo} também.'),
-    },
-    {
-      text: 'falou a Moisés e a Arão',
-      gloss: T('Dois objetos indiretos regidos pela preposição {a} que o verbo exige.'),
-    },
-    {
-      text: 'a palavra que é vida',
-      gloss: T('A oração adjetiva é o {predicativo} de {palavra}, via verbo {é}.'),
-    },
-    {
-      text: 'Jesus chorou no Getsêmani',
-      gloss: T('{no Getsêmani} é adjunto adverbial de lugar, e sai da frase sem quebrá-la.'),
-    },
-    {
-      text: 'o mundo foi criado por Deus',
-      gloss: T('{o mundo} é sujeito paciente e {por Deus} é o agente da passiva.'),
-    },
-    {
-      text: 'τῷ θεῷ δόξα',
-      gloss: T('No grego, {δόξα} é verbo e {τῷ θεῷ} o objeto indireto: o caso decide.'),
-    },
+    { text: 'O SENHOR é o meu pastor; nada me faltará', gloss: T('Predicativo na primeira oração; «nada» é sujeito na segunda.') },
+    { text: 'Refrigera a minha alma', gloss: T('Sujeito oculto, verbo transitivo direto, objeto direto.') },
+    { text: 'tu estás comigo', gloss: T('«Comigo» indica companhia: adjunto adverbial.') },
   ],
   tables: [
-    {
-      caption: T('As cinco perguntas da análise'),
-      head: [T('Pergunta'), T('Se {sim}'), T('Se {não}'), T('O que foi decidido')],
-      rows: [
-        [T('é exigido ou acrescentado?'), T('integrante'), T('acessório'), T('a espécie do termo')],
-        [
-          T('é núcleo ou determinante?'),
-          T('núcleo'),
-          T('determinante'),
-          T('a estrutura do sintagma'),
-        ],
-        [T('concorda com outro termo?'), T('concordante'), T('invariável'), T('gênero e número')],
-        [
-          T('a preposição exigida está presente?'),
-          T('integrante com preposição'),
-          T('sem regência'),
-          T('objeto ou complemento'),
-        ],
-        [
-          T('o sentido no contexto confirma?'),
-          T('confirmado'),
-          T('rever a classificação'),
-          T('a leitura final'),
-        ],
-      ],
-    },
-    {
-      caption: T('Como o verbo dá os termos'),
-      head: [T('Transitividade do verbo'), T('Termos que ele exige'), T('Exemplo'), T('Pergunta')],
-      rows: [
-        [T('{intransitivo}'), T('nenhum objeto'), T('{Jesus chorou}'), T('{chorou o quê?}')],
-        [T('{transitivo direto}'), T('objeto direto'), T('{criou os céus}'), T('{criou o quê?}')],
-        [
-          T('{transitivo indireto}'),
-          T('objeto indireto'),
-          T('{falou a Moisés}'),
-          T('{falou a quem?}'),
-        ],
-        [
-          T('{bitransitivo}'),
-          T('dois objetos'),
-          T('{deu o livro ao amigo}'),
-          T('{deu o quê? a quem?}'),
-        ],
-        [T('{auxiliar}'), T('nenhum, faz tempo'), T('{havia criado}'), T('{havia era o quê?}')],
-        [T('{de ligação}'), T('predicativo'), T('{Deus é bom}'), T('{é, o quê?}')],
-      ],
-    },
-    {
-      caption: T('Sintagma, núcleo e determinante'),
-      head: [T('Sintagma'), T('Núcleo'), T('Determinante'), T('Concordância')],
-      rows: [
-        [T('{os céus}'), T('{céus}'), T('{os}'), T('o artigo segue o nome')],
-        [T('{as maiores profetas}'), T('{profetas}'), T('{as}'), T('o adjetivo segue o nome')],
-        [T('{um homem novo}'), T('{homem}'), T('{um}'), T('o numeral segue o nome')],
-        [T('{do Senhor}'), T('{Senhor}'), T('{do}'), T('a preposição não concorda')],
-        [T('{muito bom}'), T('{bom}'), T('{muito}'), T('o advérbio não concorda')],
-        [T('{em Jerusalém}'), T('{Jerusalém}'), T('{em}'), T('o nome próprio não flexiona')],
-      ],
-    },
+    { caption: T('Quadro da análise'), head: [T('Oração'), T('Sujeito'), T('Complemento')], rows: [['O SENHOR é o meu pastor', 'o SENHOR', T('o meu pastor, predicativo')], ['nada me faltará', 'nada', T('me, objeto indireto')], ['guia-me', '(ele)', T('me, objeto direto')], ['não temeria mal algum', '(eu)', T('mal algum, objeto direto')], ['a tua vara e o teu cajado me consolam', 'a tua vara e o teu cajado', T('me, objeto direto')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {criou Deus os céus}, por que {os} não é objeto direto?'),
-    options: [
-      T('porque {os} é determinante, e o núcleo do sintagma é {céus}'),
-      T('porque {os} é verbo e {céus} é o sujeito'),
-      T('porque o verbo {criou} é intransitivo'),
-      T('porque {os} é artigo e artigo nunca é objeto'),
-    ],
-    answer: 0,
-    hint: T('Pergunte qual é o núcleo do sintagma: quem responde a {o quê?} é o núcleo.'),
-  },
+  exercise: { kind: 'choose', prompt: T('Em {nada me faltará}, {nada} é:'), options: [T('objeto direto'), T('adjunto adverbial'), T('sujeito')], answer: 2, explanation: T('O que não faltará? {nada}. É com ele que o verbo concorda.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Em {a palavra que é vida}, a oração {que é vida} é:'),
-      options: [
-        T('predicativo do sujeito, ligado pelo verbo {é}'),
-        T('objeto direto de {palavra}'),
-        T('adjunto adnominal de {palavra}'),
-        T('complemento nominal de {vida}'),
-      ],
-      answer: 0,
-      hint: T('O verbo {é} liga, e o que vem depois dele é o que se declara.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o termo à sua espécie.'),
-      pairs: [
-        { a: T('{Deus}'), b: T('sujeito') },
-        { a: T('{os céus}'), b: T('objeto direto') },
-        { a: T('{no princípio}'), b: T('adjunto adverbial') },
-        { a: T('{por Deus}'), b: T('agente da passiva') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Todo sintagma tem um ______, e é ele que responde à pergunta de conteúdo.'),
-      answer: 'núcleo',
-      hint: T('Em {os céus}, o núcleo é {céus}.'),
-    },
+    { kind: 'fill', prompt: T('Se o salmo falasse de «ele», {guia-me} seria «guia-___».'), answer: 'o', hint: T('É o pronome de objeto direto masculino.'), explanation: T('{guiar} é transitivo direto e pede {o}, não {lhe}.') },
+    { kind: 'choose', prompt: T('Qual é o sujeito de {Refrigera a minha alma}?'), options: [T('a minha alma'), T('oculto: eu'), T('oculto: ele, o SENHOR')], answer: 2, explanation: T('O verbo está na terceira pessoa e retoma {o SENHOR} do versículo 1. {a minha alma} recebe a ação.') },
+    { kind: 'match', prompt: T('Ligue as palavras do salmo à sua função.'), pairs: [{ a: 'o meu pastor', b: T('predicativo do sujeito') }, { a: 'mansamente', b: T('adjunto adverbial de modo') }, { a: 'a tua vara e o teu cajado', b: T('sujeito composto') }, { a: 'mal algum', b: T('objeto direto') }], answer: [0, 1, 2, 3], explanation: T('Volte ao verbo de cada oração e faça a pergunta a partir dele.') },
   ],
 };

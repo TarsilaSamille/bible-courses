@@ -2,91 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
-  title: T('Modals and passive voice'),
-  subtitle: T('must, may, shall — was made'),
+  title: T('Modals and the passive'),
+  subtitle: T('must, may, can; it was made'),
   section: T('The verb'),
-  body: C(`## Modals have one form
+  bibleRef: ['JHN.3.30', 'JHN.3.7', 'JHN.1.3'],
+  body: C(`Modals are short helping verbs that say whether something is possible, allowed or necessary.
 
-The modals {can/could}, {may/might}, {must}, {shall/should}, {will/would} and {ought} do not change form for person. They are followed by a bare infinitive: {can pray}, {must obey}, {may come}. In the past or unreal context, the auxiliary changes: {could go}, {should have helped}, {might come}.
+## The most common
 
-Their values are not interchangeable. {Can} marks ability or possibility; {may}, formal permission or uncertain possibility; {must}, strong obligation; {shall} appears in formal promises, instructions and Biblical formulas. In contemporary English, {will} normally expresses volition or prediction.
+{can} "be able to", {may} "be allowed to" or "perhaps will", {must} "have the duty to", {should} "it would be right to", {will} for the future.
 
-## Passive voice
+## How they work
 
-The passive uses {be} in every tense + participle: {is written}, {was healed}, {will be saved}. The agent may appear after {by}; when the patient or event matters more, {by} can be omitted: {The prisoner was released}.
+They take no {-s}, and the next verb stays in the base form, without {to}: {he must increase} "he has to become greater". They take {not} without {do}: {we cannot see}. In a question they come before the subject: {Can you hear?}.
 
-{Was made flesh} is both passive and a strong theological clause. In John 1:14, {was made} foregrounds the incarnation, while the divine agent need not be named. A passive does not mean “the action has no agent”; it changes information order.`),
+{must not} forbids: {you must not go} "it is forbidden". But {do not have to} says there is no need: {you do not have to go} "you may stay if you like".
+
+## The passive voice
+
+In the passive, the subject receives the action. It is formed with {be} + past participle. In regular verbs the participle is the same as the past: {called}. In irregular verbs it has to be learned: {make}, {made}; {write}, {written}; {give}, {given}.
+
+{God made the world} becomes {the world was made by God}.
+
+## Together
+
+Modal + {be} + participle: {it must be done} "someone has to do it".`),
   vocab: [
-    V('can', 'can', 'can'),
-    V('may', 'may', 'may'),
-    V('must', 'must', 'must'),
-    V('shall', 'shall', 'shall'),
-    V('should', 'should', 'should'),
-    V('was made', 'make', 'was made'),
-    V('is written', 'write', 'is written'),
-    V('will be saved', 'save', 'will be saved'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What construction is “was made flesh”?'),
-    options: [T('Active'), T('Passive: be + participle'), T('Reflexive'), T('Conditional')],
-    answer: 1,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('Complete: “She ___ pray” (she is able to pray).'), answer: 'can' },
-    {
-      kind: 'match',
-      prompt: T('Match modal and value.'),
-      pairs: [
-        { a: 'must', b: T('obligation') },
-        { a: 'may', b: T('permission') },
-        { a: 'should', b: T('advice') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence is correct?'),
-      options: [T('He must to go'), T('He must go'), T('He must went'), T('He must going')],
-      answer: 1,
-    },
+    V('can', 'can', 'to be able to'),
+    V('may', 'may', 'to be allowed to; perhaps will'),
+    V('must', 'must', 'to have the duty to'),
+    V('should', 'should', 'it would be right to'),
+    V('written', 'write', 'put into letters'),
+    V('given', 'give', 'handed over'),
+    V('born', 'born', 'brought into life'),
+    V('kill', 'kill', 'to take a life'),
+    V('increase', 'increase', 'to become greater'),
+    V('decrease', 'decrease', 'to become less'),
   ],
   rules: [
-    { n: '1', text: T('Never use to after a modal: He can help, not He can to help.') },
-    {
-      n: '2',
-      text: T(
-        'Base modal + have + participle locates a past action in modal time: She should have called.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('The passive auxiliary is be: is made, was made, will be made, not has made.'),
-    },
+    { n: '1', text: T('Modal + base form, without {to} and without {-s}.') },
+    { n: '2', text: T('Passive: {be} + participle; {by} shows who acts.') },
+    { n: '3', text: T('{must not} forbids; {do not have to} removes the need.') },
   ],
   notes: [
-    {
-      label: T('Register:'),
-      text: T(
-        'Shall has a formal or Biblical tone today. {Will} is normal in ordinary promises, while {should} advises rather than commands.',
-      ),
-    },
+    { label: T('shall and shalt'), text: T('In the KJV, {shall} is very common: {thou shalt not kill} is a command. In today\'s English it would be {do not kill} or {you must not kill}. {shall} lives on in invitations: {Shall we pray?} "Would you like us to pray?".') },
   ],
   examples: [
-    { text: '{Thou shalt not kill}', gloss: T('Thou shalt not kill — archaic/commandment') },
-    { text: '{The Word was made flesh}', gloss: T('The Word was made flesh — passive') },
-    { text: '{It shall be done}', gloss: T('It shall be done — shall + passive') },
+    { text: 'He must increase, but I must decrease', gloss: T('He has to become greater, and I have to become less.') },
+    { text: 'Ye must be born again', gloss: T('You all have to be born another time.') },
+    { text: 'Thou shalt not kill', gloss: T('Do not take a life.') },
+    { text: 'The letter was written by Paul.', gloss: T('Paul wrote the letter.') },
   ],
   tables: [
-    {
-      caption: T('Modal values'),
-      head: [T('Modal'), T('Typical value'), T('Example')],
-      rows: [
-        ['{can}', T('ability'), '{I can read}'],
-        ['{may}', T('permission'), '{You may enter}'],
-        ['{must}', T('obligation'), '{We must love}'],
-        ['{should}', T('advice/duty'), '{You should pray}'],
-      ],
-    },
+    { caption: T('From active to passive'), head: [T('Tense'), T('Active'), T('Passive')], rows: [[T('present'), 'they call him', 'he is called'], [T('past'), 'they called him', 'he was called'], [T('with a modal'), 'they must call him', 'he must be called']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('She can hear.'), T('She cans hear.'), T('She can to hear.')], answer: 0, explanation: T('A modal takes no {-s}, and the next verb comes without {to}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Turn into the passive: "God gave the law": "The law was ___ by God".'), answer: 'given', hint: T('Use the participle of the same verb.'), explanation: T('The passive is {be} + participle, and the participle of {give} is {given}, not {gave}.') },
+    { kind: 'choose', prompt: T('{You do not have to go} means:'), options: [T('there is no need for you to go'), T('you are forbidden to go'), T('you did not go')], answer: 0, explanation: T('{do not have to} removes the duty; it is {must not} that forbids.') },
+    { kind: 'match', prompt: T('Match the modal with the idea.'), pairs: [{ a: 'can', b: T('ability') }, { a: 'must', b: T('duty') }, { a: 'should', b: T('advice') }, { a: 'will', b: T('future') }], answer: [0, 1, 2, 3], explanation: T('Each modal adds an idea to the verb that follows.') },
   ],
 };

@@ -2,186 +2,66 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 16,
-  title: T('El artículo: dónde es obligatorio'),
-  subtitle: T('a, an, the — la regla que el portugués esconde'),
-  section: T('Sustantivos'),
-  body: C(`## La regla, que es más corta de lo que parece
+  title: T('Cuándo usar the'),
+  subtitle: T('the light, the first day, the poor'),
+  section: T('El nombre y el artículo'),
+  bibleRef: ['JHN.4.24', 'GEN.1.5', '1JN.4.8'],
+  body: C(`{the} avisa que quien oye sabe de qué se habla. La pregunta útil es: «¿cuál?». Si hay respuesta, usa {the}.
 
-El artículo {a} o {an} acompaña al **contable singular**, y solo eso: {a book}, {an idea}, {a city}, {the Word}. Cuando el sustantivo sale del singular, o cuando nunca fue contable, el artículo sale con él. No hay excepción a eso en la gramática del inglés: {books} sin artículo, {information} sin artículo, {water} sin artículo.
+## Ya se sabe cuál
 
-Lo que cambia es el motivo de cada ausencia, y hay dos. En el plural contable el artículo simplemente no se usa, porque la definitud ya está en el plural. En la masa en general tampoco se usa, porque la frase habla de todo lo que la palabra cubre y no de una parte: {Life is short} no recibe {a} ni {the}.
+Porque ya se dijo: {I saw a man. The man was old.} «Vi a un hombre. El hombre era viejo.» Porque la frase lo explica: {the light of the world}. Porque hay uno solo en ese lugar: {the sun} «el sol», {the door} «la puerta».
 
-## Por qué aparece el error
+También se usa con {first}, {last} y con el superlativo: {the first day} «el primer día», {the best} «el mejor».
 
-El portugués alterna sin una regla que el aprendiz pueda ver: "o pão" en general, pero "um pão" cuando se cuenta, "o amor", "a vida", "o Evangelho". Quien generaliza ese dibujo y lo aplica al inglés produce dos formas malas a la vez: {informations} y {the informations}.
+## the con plural
 
-Juan 1:1 en la KJV trae {the Word}, {the Word was with God} y {the Word was God}. El artículo acompaña a un sustantivo propio y singular, y toda la frase se sostiene sobre el mismo artículo. Marcos 4:41 trae {a great calm}: {calm} es contable y {a great calm} nombra un episodio, no una categoría.
+El plural lleva {the} cuando es definido: {the books on the table} «los libros que están sobre la mesa».
 
-## El par a y an
+## En general, sin the
 
-{A} va antes de sonido consonantal y {an} va antes de sonido vocal. La prueba es el sonido que sale, no la letra que está escrita: {an hour}, porque la {h} es muda; {a university}, porque la {y} ya trae el sonido /ju/.
+Para hablar de una clase entera o de una idea, plural e incontable van sin artículo: {books are useful} «los libros son útiles», {love is patient} «el amor es paciente». El español pone «el»; el inglés, no.
 
-Quien decide por la grafía escribe {a hour} y {a university}, y las dos se leen mal. En {hour} la {h} no suena; en {university} la {u} inicial suena a consonante.
+## Un grupo de personas
 
-## Donde la KJV omite el artículo
+{the} + adjetivo habla del grupo: {the poor} «los pobres». El verbo va en plural: {the poor are here}.
 
-1 Juan 4:24 dice que {they that worship him must worship him in spirit and in truth}. La palabra {worship} aparece dos veces sin artículo, porque la frase no habla de un culto concreto sino de todo lo que el culto abarca.
+## God
 
-Hebreos 11:1 abre con {Now faith is the substance of things hoped for}, y {faith} está sin artículo por la misma razón. {Charity} en 1 Corintios 13:4 abre la lista igual, con {Charity suffereth long}.
-
-Son tres masas en general, y ninguna puede recibir {a} ni {the} en la primera mención.`),
+{God} es nombre propio y va sin artículo: {God is love}. {a god} o {the gods} hablan de un dios o de dioses.`),
   vocab: [
-    V('a book', 'book', 'un libro'),
-    V('an idea', 'idea', 'una idea'),
-    V('a city', 'city', 'una ciudad'),
-    V('the Word', 'word', 'la Palabra'),
-    V('an hour', 'hour', 'una hora'),
-    V('a university', 'university', 'una universidad'),
-    V('an honest man', 'honest', 'un hombre honesto'),
-    V('a great calm', 'calm', 'una gran calma'),
-    V('in general', 'general', 'en general'),
-    V('article', 'article', 'artículo'),
-    V('the', 'the', 'el, la (determinado)'),
-    V('a', 'a', 'un, una (indefinido)'),
-    V('an', 'an', 'un, una (indefinido)'),
-    V('calm', 'calm', 'calma'),
-    V('worship', 'worship', 'adoración'),
-    V('faith', 'faith', 'fe'),
+    V('sun', 'sun', 'sol'),
+    V('door', 'door', 'puerta'),
+    V('table', 'table', 'mesa'),
+    V('first', 'first', 'primero'),
+    V('last', 'last', 'último'),
+    V('poor', 'poor', 'pobre'),
+    V('spirit', 'spirit', 'espíritu'),
+    V('worship', 'worship', 'adorar'),
+    V('heaven', 'heaven', 'cielo'),
+    V('night', 'night', 'noche'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El artículo indefinido (a, an) entra solo antes de un sustantivo contable en singular.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Un sustantivo en plural no lleva artículo, ni definido ni indefinido: books, no the books ni a books.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Una masa en general tampoco lleva artículo: life is short, music is a gift, water is life.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'La elección entre a y an se hace por el sonido: an hour, a university, an honest man.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'El artículo definido the entra antes de cualquier singular contable, de cualquier plural cuyo referente ya está fijado y de una masa que está determinada.',
-      ),
-    },
+    { n: '1', text: T('Si la pregunta «¿cuál?» tiene respuesta, usa {the}.') },
+    { n: '2', text: T('Clase en general: plural o incontable sin artículo.') },
+    { n: '3', text: T('El plural definido lleva {the}: {the books on the table}.') },
   ],
   notes: [
-    {
-      label: T('Bíblico:'),
-      text: T(
-        '1 Juan 4:24 omite el artículo en worship dos veces, Hebreos 11:1 lo omite en faith y 1 Corintios 13:4 lo omite en charity. La KJV lo hace porque son masas en general.',
-      ),
-    },
-    {
-      label: T('Diagnóstico:'),
-      text: T(
-        'Un artículo que falta donde el sustantivo es contable singular es un error; un artículo que sobra donde el sustantivo es plural o masa en general también. El exceso y la omisión tienen la misma causa.',
-      ),
-    },
+    { label: T('El sonido de the'), text: T('Ante consonante, la vocal es débil: {the door}. Ante sonido de vocal suena como «i»: {the hour}. La escritura no cambia.') },
   ],
   examples: [
-    { text: '{the Word}', gloss: T('la Palabra — contable singular, definido') },
-    { text: '{a great calm}', gloss: T('una gran calma') },
-    { text: '{an hour}', gloss: T('una hora — h muda') },
-    { text: '{a university}', gloss: T('una universidad — la u suena /ju/') },
-    {
-      text: '{Faith is the substance of things hoped for}',
-      gloss: T('La fe es la sustancia de las cosas esperadas'),
-    },
-    { text: '{Charity suffereth long}', gloss: T('El amor sufre largamente') },
-    {
-      text: '{books are on the shelf}',
-      gloss: T('los libros están en la estantería — plural sin artículo'),
-    },
-    { text: '{water is life}', gloss: T('el agua es vida — masa en general') },
-    { text: '{the water in the glass}', gloss: T('el agua del vaso — masa determinada, con the') },
-    { text: '{an honest man}', gloss: T('un hombre honesto') },
+    { text: 'God is a Spirit: and they that worship him must worship him in spirit and in truth', gloss: T('Dios es espíritu, y los que lo adoran deben adorarlo en espíritu y en verdad.') },
+    { text: 'And God called the light Day, and the darkness he called Night', gloss: T('Y Dios llamó a la luz Día, y a las tinieblas llamó Noche.') },
+    { text: 'The heavens declare the glory of God', gloss: T('Los cielos cuentan la gloria de Dios.') },
+    { text: 'Children need love.', gloss: T('Los niños necesitan amor.') },
   ],
   tables: [
-    {
-      caption: T('Dónde aparece el artículo'),
-      head: [T('Sustantivo'), T('Singular contable'), T('Plural'), T('Masa en general')],
-      rows: [
-        ['book', '{a book}', '{books}', T('—')],
-        ['city', '{a city}', '{cities}', T('—')],
-        ['idea', '{an idea}', '{ideas}', T('—')],
-        ['information', T('—'), T('—'), '{information}'],
-        ['water', T('—'), T('—'), '{water}'],
-        ['life', T('—'), T('—'), '{life}'],
-      ],
-    },
-    {
-      caption: T('a y an por sonoridad'),
-      head: [T('Sonido inicial'), T('Artículo'), T('Ejemplo')],
-      rows: [
-        [T('consonante'), '{a}', '{a book}'],
-        [T('vocal'), '{an}', '{an idea}'],
-        [T('h muda'), '{an}', '{an hour}'],
-        [T('u leída /ju/'), '{a}', '{a university}'],
-        [T('vocal aislada'), '{an}', '{an idea}'],
-      ],
-    },
+    { caption: T('Definido o general'), head: [T('Con the'), T('Sin the')], rows: [['the books on the table', 'books are useful'], ['the bread she made', 'bread is good'], ['the love of God', 'love is patient'], ['the children in the house', 'children need love']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál de las frases es correcta?'),
-    options: [
-      T('He gave me an useful advice'),
-      T('He gave me a useful piece of advice'),
-      T('He gave me many advices'),
-      T('He gave me an advice'),
-    ],
-    answer: 1,
-    hint: T('Advice es masa; para contar una unidad, usa a piece of.'),
-  },
+  exercise: { kind: 'choose', prompt: T('«Los niños necesitan amor», en general, es:'), options: [T('The children need the love.'), T('Children need love.'), T('The children needs love.')], answer: 1, explanation: T('Al hablar de toda la clase, plural e incontable van sin {the}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T("Elige el artículo: 'It took ___ hour.'"),
-      answer: 'an',
-      hint: T('La h de hour es muda: el sonido empieza por vocal.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T("Completa con el artículo definido: '___ water in the glass is cold.'"),
-      answer: 'The',
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el sustantivo con su artículo.'),
-      pairs: [
-        { a: 'a university', b: 'a' },
-        { a: 'an honest man', b: 'an' },
-        { a: 'a European', b: 'a' },
-        { a: 'an idea', b: 'an' },
-      ],
-      answer: ['0-0', '1-1', '2-0', '3-1'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué frase usa el artículo correctamente?'),
-      options: [
-        T('She drinks the water every day'),
-        T('She drinks water every day'),
-        T('She drinks waters every day'),
-        T('She drinks the waters every day'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Completa: «Close ___ door, please» («Cierra la puerta, por favor»).'), answer: 'the', hint: T('Quien oye sabe cuál es.'), explanation: T('Hay una puerta conocida, y la pregunta «¿cuál?» tiene respuesta.') },
+    { kind: 'choose', prompt: T('{the poor} quiere decir:'), options: [T('un hombre pobre'), T('las personas pobres'), T('la pobreza')], answer: 1, explanation: T('{the} + adjetivo nombra al grupo, con verbo en plural.') },
+    { kind: 'match', prompt: T('Une el ejemplo con el motivo.'), pairs: [{ a: 'the first day', b: T('número de orden') }, { a: 'the sun', b: T('es único') }, { a: 'the light of the world', b: T('la frase explica cuál') }, { a: 'God', b: T('nombre propio, sin artículo') }], answer: [0, 1, 2, 3], explanation: T('En cada {the} la pregunta «¿cuál?» tiene respuesta; {God} ya es un nombre.') },
   ],
 };

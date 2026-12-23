@@ -2,205 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  section: T('The words and their classes'),
   title: T('Noun, article and adjective'),
-  subtitle: T('Naming, determination and characterization'),
-  body: C(`**Overview.** The {noun} names and the {adjective} characterizes: in {Deus amou o mundo}, {Deus} and {mundo} are nouns and {amou} is a verb, with no adjective at all.
+  subtitle: T('a luz verdadeira, o bom Pastor'),
+  section: T('Words and word classes'),
+  bibleRef: ['JHN.1.9', 'JHN.10.11', 'MAT.5.3-5'],
+  body: C(`These three classes go together: the noun names, the article introduces and the adjective describes.
 
-**Rule 1.** The {definite article} {o} individualizes and the {indefinite} {um} presents one among many: {o mundo} is the world named, {um mundo} is one of many.
+## The noun
 
-**Rule 2.** The adjective {agrees} with the noun in gender and number, not with the article: in {as{profeitas} maiores}, {maiores} is feminine plural because of {profetas}.
+It names beings, things, qualities and actions: {pastor} "shepherd", {luz} "light", {bondade} "goodness", {choro} "weeping". A common noun fits the whole kind: {homem} "man". A proper noun names a single being and takes a capital: {João} "John".
 
-**Rule 3.** The {attributive} adjective stays attached to the noun and the {predicative} one is attached to the verb by a {copula}: {o velho filho} against {o filho é estudioso}.
+## The article
 
-**Rule 4.** A {common} noun takes an article and a {proper} noun normally does not: {o céu} and {os céus} take one, but {Deus} and {Moisés} do without.
+The definite article points to something known: {o}, {a}, {os}, {as} "the". The indefinite one presents something not yet identified: {um}, {uma} "a", {uns}, {umas} "some".
 
-**Application.** In {God created the heavens and the earth}, the Greek (ὁ θεὸς ἐποίησεν τοὺς οὐρανοὺς καὶ τὴν γῆν) carries an article before {céus} and {terra} and none before {Deus}. The proper noun does without the article; the common nouns take it. And in {os maiores profetas}, the adjective {maiores} is feminine plural because it agrees with {profetas}: if the noun were masculine, {os maiores} would come out the same way, and that is why nominal agreement always goes with the noun.
+## The adjective
 
-**Check.** Four questions assemble the noun phrase: what is the **head**, does the noun have an **article**, is the adjective **attributive** or **predicative**, and is the noun **proper** or **common**. A fifth settles agreement: the adjective agrees with the **noun**, never with the article. In {as{profeitas} maiores}, noun and article are both plural; if they disagreed, the article would be the wrong one, not the adjective.`),
+It says what the being is like and agrees with the noun: {a luz verdadeira} "the true light", {as boas obras} "the good works". Unlike English, it usually comes after. With some adjectives the position changes the meaning: {um grande homem} is a great man; {um homem grande} is a big man.
+
+## The article transforms
+
+With an article, another class can become a noun. In {os mansos herdarão a terra} "the meek will inherit the earth", the adjective {mansos} names people.`),
   vocab: [
     V('substantivo', 'substantivo', 'noun'),
-    V('artigo definido', 'artigo definido', 'definite article'),
-    V('artigo indefinido', 'artigo indefinido', 'indefinite article'),
+    V('artigo', 'artigo', 'article'),
     V('adjetivo', 'adjetivo', 'adjective'),
-    V('gênero', 'gênero', 'gender'),
-    V('número', 'número', 'number'),
-    V('concreto', 'concreto', 'concrete'),
-    V('abstrato', 'abstrato', 'abstract'),
-    V('os céus', 'os céus', 'article with a noun in the plural'),
-    V('maiores', 'maiores', 'adjective agreeing with {profetas}'),
+    V('luz', 'luz', 'light'),
+    V('verdadeira', 'verdadeiro', 'true'),
+    V('mansos', 'manso', 'meek'),
+    V('herdar', 'herdar', 'to inherit'),
+    V('profeta', 'profeta', 'prophet'),
+    V('obras', 'obra', 'works'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'The {noun} names and the {adjective} characterizes: in {Deus amou o mundo}, {Deus} and {mundo} are nouns and {amou} is a verb, with no adjective at all.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'The {definite article} {o} individualizes and the {indefinite} {um} presents one among many: {o mundo} is the world named, {um mundo} is one of many.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'The adjective {agrees} with the noun in gender and number, not with the article: in {as{profeitas} maiores}, {maiores} is feminine plural because of {profetas}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'The {attributive} adjective stays attached to the noun and the {predicative} one is attached to the verb by a {copula}: {o velho filho} against {o filho é estudioso}.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'A {common} noun takes an article and a {proper} noun normally does not: {o céu} and {os céus} take one, but {Deus} and {Moisés} do without.',
-      ),
-    },
+    { n: '1', text: T('The article and the adjective take the gender and number of the noun.') },
+    { n: '2', text: T('{o}, {a}, {os}, {as}: definite. {um}, {uma}, {uns}, {umas}: indefinite.') },
+    { n: '3', text: T('The article can turn another word into a noun.') },
   ],
   notes: [
-    {
-      label: T('The article Greek has and Portuguese often does not'),
-      text: T(
-        'Ancient Greek uses an article with almost every definite noun, including {θεός} in {ὁ θεός}. Portuguese dropped the article on proper nouns, and {Deus} stands alone in most of the biblical text. Where Greek writes {τοῦ θεοῦ} and Portuguese writes {de Deus}, the preposition is doing the work the article once did.',
-      ),
-    },
-    {
-      label: T('An adjective that changes function without changing form'),
-      text: T(
-        '{santo} is an adjective in {o santo de Deus} and a noun in {as santos obras}. The form is the same; what changes is the function, and the preposition or the article reveals it. That is why analysis runs from the phrase down to the word, not from the isolated word, which says nothing.',
-      ),
-    },
+    { label: T('Masculines in {-a}'), text: T('{profeta} "prophet", {problema} "problem" and {dia} "day" end in {-a} but are masculine: {os maiores profetas} "the greatest prophets", {um problema}. A woman who prophesies is {a profetisa}.') },
   ],
   examples: [
-    {
-      text: 'Deus criou os céus e a terra.',
-      gloss: T(
-        'Proper noun {Deus} without an article, common nouns {céus} and {terra} with the definite article.',
-      ),
-    },
-    {
-      text: 'o mundo perdido',
-      gloss: T(
-        'Definite article {o} with the common noun {mundo}; the adjective {perdido} is attributive.',
-      ),
-    },
-    {
-      text: 'um homem novo',
-      gloss: T(
-        'Indefinite article {um} with the noun {homem}; {novo} is attributive and agrees with {homem}.',
-      ),
-    },
-    {
-      text: 'a palavra da vida',
-      gloss: T('Article {a}, noun {palavra}, and {da} as preposition {de} joined to article {a}.'),
-    },
-    {
-      text: 'o Filho do Homem',
-      gloss: T(
-        'Noun {Filho} with a proper noun; {do Homem} carries the preposition {de} required by {filho}.',
-      ),
-    },
-    { text: 'Deus é bom', gloss: T('{Deus} subject, {é} copula, {bom} predicative adjective.') },
-    {
-      text: 'o bom pastor',
-      gloss: T(
-        'Adjective {bom} attributive, attached to the noun with no verb: {o} determines, {bom} characterizes.',
-      ),
-    },
-    {
-      text: 'os maiores profetas',
-      gloss: T(
-        'The adjective {maiores} is plural because it agrees with {profetas}, not with {os}.',
-      ),
-    },
-    {
-      text: 'o amor de Deus',
-      gloss: T('Abstract noun {amor}, which takes the preposition {de} required by {amor} itself.'),
-    },
+    { text: 'Ali estava a luz verdadeira', gloss: T('The true light was there. "Luz" is a feminine noun; "a" and "verdadeira" agree with it.') },
+    { text: 'Eu sou o bom Pastor', gloss: T('I am the good Shepherd. The adjective "bom" comes before the noun.') },
+    { text: 'Bem-aventurados os pobres de espírito', gloss: T('Blessed are the poor in spirit. "Pobres", with the article "os", works as a noun.') },
   ],
   tables: [
-    {
-      caption: T('Articles: what each one does'),
-      head: [T('Artigo'), T('Uso'), T('Exemplo')],
-      rows: [
-        [T('{o}, {a}'), T('individualiza o nome'), T('{o mundo}, {a palavra}')],
-        [T('{um}, {uma}'), T('apresenta um entre muitos'), T('{um mundo}, {um homem}')],
-        [T('{este}, {esta}'), T('aponta para o ouvinte'), T('{este mundo}')],
-        [T('{esse}, {aquele}'), T('aponta para o que se sabe'), T('{esse mundo}')],
-        [T('{todo}, {todos}'), T('generaliza'), T('{todos os homens}')],
-      ],
-    },
-    {
-      caption: T('Attributive and predicative adjective'),
-      head: [T('Tipo'), T('Onde está'), T('Como se reconhece'), T('Exemplo')],
-      rows: [
-        [
-          T('atributivo'),
-          T('ligado ao substantivo'),
-          T('sem verbo de ligação no meio'),
-          T('{o velho testamento}'),
-        ],
-        [
-          T('predicativo'),
-          T('ligado ao sujeito pelo verbo'),
-          T('após verbo de ligação'),
-          T('{o testamento é velho}'),
-        ],
-      ],
-    },
-    {
-      caption: T('Gender and number of nouns'),
-      head: [T('Tipo'), T('Singular'), T('Plural')],
-      rows: [
-        [T('masculino regular'), T('{leal}'), T('{leais}')],
-        [T('feminino regular'), T('{leal}'), T('{leais}')],
-        [T('masculino irregular'), T('{homem}'), T('{homens}')],
-        [T('feminino irregular'), T('{mulher}'), T('{mulheres}')],
-        [T('nome próprio'), T('{Deus}'), T('sem plural de uso corrente')],
-      ],
-    },
+    { caption: T('The article'), head: [T('Use'), T('Definite'), T('Indefinite')], rows: [[T('masculine singular'), 'o homem', 'um homem'], [T('feminine singular'), 'a palavra', 'uma palavra'], [T('masculine plural'), 'os homens', 'uns homens'], [T('feminine plural'), 'as palavras', 'umas palavras']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {as{profeitas} maiores}, the adjective {maiores} is feminine plural because:'),
-    options: [
-      T('it agrees with the noun {profetas}'),
-      T('it agrees with the article {as}'),
-      T('it is a comparative and therefore inflects'),
-      T('it takes its gender from the verb of the clause'),
-    ],
-    answer: 0,
-    hint: T('Nominal agreement is with the noun, never with the determiner.'),
-  },
+  exercise: { kind: 'choose', prompt: T('In {a luz verdadeira}, which word is the adjective?'), options: [T('verdadeira'), T('luz'), T('a')], answer: 0, explanation: T('{verdadeira} says what the light is like. {luz} is the noun and {a} is the article.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Which word is a proper noun?'),
-      options: [T('{Moisés}'), T('{pastor}'), T('{leal}'), T('{mansão}')],
-      answer: 0,
-      hint: T('A proper noun names a particular person and normally takes no article.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each adjective to its type in the sentence.'),
-      pairs: [
-        { a: T('{o velho testamento}'), b: T('attributive') },
-        { a: T('{o testamento é velho}'), b: T('subject predicative') },
-        { a: T('{Deus é fiel}'), b: T('predicative, with a copula') },
-        { a: T('{as santos obras}'), b: T('noun, without a proper name') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('In {um mundo novo}, the article ______ presents one among many.'),
-      answer: 'indefinido',
-      hint: T('{um} contrasts with {o}, which individualizes.'),
-    },
+    { kind: 'fill', prompt: T('Add the definite article: "Ouvimos ___ profetas" ("We heard the prophets").'), answer: 'os', hint: T('{profeta} ends in {-a} but is masculine.'), explanation: T('{profetas} is masculine plural, and the article agrees with it.') },
+    { kind: 'choose', prompt: T('In {os mansos herdarão a terra}, {mansos} works as:'), options: [T('a noun'), T('an article'), T('a verb')], answer: 0, explanation: T('The article {os} turns the adjective into a name for people.') },
+    { kind: 'match', prompt: T('Match the word with its class.'), pairs: [{ a: 'João', b: T('proper noun') }, { a: 'pastor', b: T('common noun') }, { a: 'uma', b: T('indefinite article') }, { a: 'verdadeira', b: T('adjective') }], answer: [0, 1, 2, 3], explanation: T('A proper noun names one being; a common noun fits the whole kind.') },
   ],
 };

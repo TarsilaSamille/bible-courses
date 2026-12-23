@@ -2,106 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('Condicionales 0–3'),
-  subtitle: T('if, unless, wish — cuatro grados de realidad'),
+  title: T('Las frases con if'),
+  subtitle: T('if you love me; if he were here'),
   section: T('El verbo'),
-  body: C(`## Cuatro grados
+  bibleRef: ['JHN.14.15', 'JHN.8.42', 'JHN.11.21'],
+  body: C(`{if} es «si». La frase tiene dos partes: la condición y el resultado. El tiempo del verbo muestra si la condición es real o imaginada.
 
-El condicional cero expresa una verdad general: {If you sow, you reap}. El primero presenta una condición posible: {If you pray, God will hear}. El segundo sitúa presente y resultado en un pasado irreal: {If I had faith, I would move mountains}. El tercero presenta una condición pasada no realizada: {If he had called, I would have come}.
+## Siempre verdadero
 
-La tabla enseña un patrón por defecto, no una cárcel. El inglés bíblico puede emplear presentes en cláusulas orientadas al futuro: {he that heareth}. Puede tener valor atemporal o futuro; el contexto y la traducción deciden.
+{if} + presente, presente: {if you ask, you learn} «si preguntas, aprendes».
 
-## Formas y presupuestos
+## Posible en el futuro
 
-En el segundo y tercer condicional, el inglés suele usar {were} para todas las personas: {If I were you}, {If she were here}. En un pasado real, usa {was}: {I was tired}. {Unless} suele significar {if not}; un {if} positivo puede ser enfático: If you love me, keep my commands.
+{if} + presente, {will}: {if he comes, I will be glad} «si viene, me alegraré». Después de {if} va el presente, como en español.
 
-{Provided that}, {as long as}, {even if} y {otherwise} tienen valores distintos. Mantén separados el inglés contemporáneo y la KJV.`),
+## Imaginado ahora
+
+{if} + pasado, {would} + forma base: {if I had time, I would go} «si tuviera tiempo, iría». El pasado aquí marca distancia de lo real, no tiempo. Con {be}, la forma cuidada es {were} para todas las personas: {if he were here} «si él estuviera aquí».
+
+## Imaginado en el pasado
+
+{if} + {had} + participio, {would have} + participio: {if he had come, I would have seen him} «si hubiera venido, lo habría visto». Aquí {be} queda {had been}.
+
+## unless y wish
+
+{unless} es «a menos que»: {unless you help me, I cannot go}. {I wish} + pasado expresa pena: {I wish he were here} «ojalá estuviera aquí».`),
   vocab: [
     V('if', 'if', 'si'),
     V('unless', 'unless', 'a menos que'),
-    V('were', 'be', 'fuera/fueses'),
-    V('would come', 'come', 'vendría'),
-    V('had come', 'come', 'hubiera venido'),
-    V('sow', 'sow', 'sembrar'),
-    V('reap', 'reap', 'cosechar'),
-    V('as long as', 'as long as', 'mientras/con tal que'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T("Completa: 'If I ___ (be) you…'"),
-    answer: 'were',
-    hint: T('En lo irreal, were para todas las personas.'),
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('Completa la cláusula: If he ___, I will answer.'), answer: 'calls' },
-    {
-      kind: 'match',
-      prompt: T('Relaciona estructura y tipo.'),
-      pairs: [
-        { a: 'if + present + present', b: T('cero') },
-        { a: 'if + past + would', b: T('segundo') },
-        { a: 'if + had + would have', b: T('terceiro') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T("¿Qué frase es casi equivalente a 'unless you believe'?"),
-      options: [
-        T('If you do not believe'),
-        T('If you believe'),
-        T('When you believe'),
-        T('Although you believe'),
-      ],
-      answer: 0,
-    },
+    V('wish', 'wish', 'desear'),
+    V('would', 'would', 'forma del condicional'),
+    V('ask', 'ask', 'preguntar, pedir'),
+    V('learn', 'learn', 'aprender'),
+    V('commandment', 'commandment', 'mandamiento'),
+    V('died', 'die', 'murió, muerto'),
+    V('against', 'against', 'contra'),
+    V('glad', 'glad', 'contento'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Los condicionales cero describen regularidades; el primero al tercero tratan de personas y situaciones concretas.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'En el segundo y tercer condicional, aparece were con todas las personas cuando la situación es irreal.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        "Unless suele significar if not, pero la negación directa puede ser más enfática: If I don't know, nobody does.",
-      ),
-    },
+    { n: '1', text: T('Posible: {if} + presente, {will} + base.') },
+    { n: '2', text: T('Imaginado ahora: {if} + pasado, {would} + base.') },
+    { n: '3', text: T('Imaginado en el pasado: {if} + {had} + participio, {would have} + participio.') },
   ],
   notes: [
-    {
-      label: T('Bíblico:'),
-      text: T(
-        'Una forma presente en la KJV puede ser atemporal; no fuerces will dentro del versículo.',
-      ),
-    },
+    { label: T('Formas de la KJV'), text: T('En {my brother had not died} (Juan 11:21), {had} vale por {would have}: «mi hermano no habría muerto». Y {If God be for us} usa la forma base {be} en la condición; hoy se dice {if God is for us}.') },
   ],
   examples: [
-    { text: '{If I were you}', gloss: T('Si yo fuera tú — presente irreal') },
-    {
-      text: '{If he had come, we would have prayed}',
-      gloss: T('Si él hubiera venido, habríamos orado'),
-    },
-    { text: '{unless you believe}', gloss: T('a menos que creas / si no crees') },
+    { text: 'If ye love me, keep my commandments', gloss: T('Si me amáis, guardad mis mandamientos.') },
+    { text: 'If God were your Father, ye would love me', gloss: T('Si Dios fuera vuestro Padre, me amaríais.') },
+    { text: 'Lord, if thou hadst been here, my brother had not died', gloss: T('Señor, si hubieras estado aquí, mi hermano no habría muerto.') },
+    { text: 'If God be for us, who can be against us?', gloss: T('Si Dios está por nosotros, ¿quién puede estar contra nosotros?') },
   ],
   tables: [
-    {
-      caption: T('Patrones condicionales'),
-      head: [T('Tipo'), T('If +'), T('Resultado')],
-      rows: [
-        [T('0 — general'), 'present', 'present'],
-        [T('1 — real'), 'present', 'will + base'],
-        [T('2 — irreal'), 'past', 'would + base'],
-        [T('3 — pasado irreal'), 'had + participle', 'would have + participle'],
-      ],
-    },
+    { caption: T('Las condiciones'), head: [T('Tipo'), 'if', T('Resultado')], rows: [[T('siempre verdadero'), 'if you ask', 'you learn'], [T('posible'), 'if you ask', 'you will learn'], [T('imaginado ahora'), 'if you asked', 'you would learn'], [T('imaginado en el pasado'), 'if you had asked', 'you would have learned']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué frase imagina algo distinto en el pasado?'), options: [T('If he came, I would see him.'), T('If he had come, I would have seen him.'), T('If he comes, I will see him.')], answer: 1, explanation: T('{had come} y {would have seen} hablan de un pasado que no ocurrió.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con {come}: «If he ___, I will be glad» («Si viene, me alegraré»).'), answer: 'comes', hint: T('Tras {if}, presente, con el sujeto «él».'), explanation: T('La condición posible va en presente, y {he} pide {-s}. {will} va en la otra parte.') },
+    { kind: 'choose', prompt: T('{Unless you help me, I cannot go} quiere decir:'), options: [T('si me ayudas, no puedo ir'), T('si no me ayudas, no puedo ir'), T('me ayudas, pero no voy')], answer: 1, explanation: T('{unless} ya trae la negación: equivale a {if not}.') },
+    { kind: 'match', prompt: T('Une la condición con el resultado.'), pairs: [{ a: 'if you ask him tomorrow', b: 'he will answer' }, { a: 'if you asked him now', b: 'he would answer' }, { a: 'if you had asked him yesterday', b: 'he would have answered' }], answer: [0, 1, 2], explanation: T('El presente va con {will}, el pasado con {would}, y {had} + participio con {would have}.') },
   ],
 };

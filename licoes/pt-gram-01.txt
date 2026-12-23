@@ -1,0 +1,873 @@
+@@ classes As palavras e suas classes | Words and word classes | Las palabras y sus clases
+@@ flex A flexão e a concordância | Inflection and agreement | La flexión y la concordancia
+@@ termos A oração e seus termos | The clause and its parts | La oración y sus términos
+@@ reg A regência, a crase e os pronomes | Government, crasis and pronouns | El régimen, la crasis y los pronombres
+@@ periodo O período | The sentence | El período
+@@ sentido O sentido e as orações subordinadas | Meaning and subordinate clauses | El sentido y las oraciones subordinadas
+
+# As partes da palavra | The parts of a word | Las partes de la palabra
+~ in-feliz-mente, am-á-va-mos
+@ classes
+% PSA.23.6, MAT.11.28
+<pt
+Uma palavra costuma ser feita de partes menores, e cada parte traz uma informação. Essas partes se chamam morfemas.
+
+## O radical
+
+O radical guarda o sentido básico. {terra}, {terreno}, {terrestre} e {enterrar} têm em comum {terr-}. Palavras com o mesmo radical formam uma família.
+
+## Prefixo e sufixo
+
+O prefixo vem antes do radical: {in-} em {infeliz}. O sufixo vem depois: {-mente} em {felizmente}. Os dois criam uma palavra nova.
+
+## A desinência
+
+A desinência não cria palavra nova: só mostra a flexão. Em {meninas}, {-a} marca o feminino e {-s} marca o plural.
+
+## Dentro do verbo
+
+{amávamos} tem quatro partes. {am-} é o radical. {-á-} é a vogal temática, que mostra a conjugação: {-a-} em {amar}, {-e-} em {crer}, {-i-} em {ouvir}. {-va-} marca o tempo, o pretérito imperfeito. {-mos} marca a pessoa, «nós».
+>
+<en
+A word is usually made of smaller parts, and each part carries some information. These parts are called morphemes.
+
+## The root
+
+The root holds the basic meaning. {terra} "earth", {terreno} "plot of land", {terrestre} "earthly" and {enterrar} "to bury" share {terr-}. Words with the same root form a family.
+
+## Prefix and suffix
+
+The prefix comes before the root: {in-} in {infeliz} "unhappy". The suffix comes after it: {-mente} in {felizmente} "happily". Both create a new word.
+
+## The ending
+
+An ending does not create a new word: it only shows inflection. In {meninas} "girls", {-a} marks the feminine and {-s} marks the plural.
+
+## Inside the verb
+
+{amávamos} "we used to love" has four parts. {am-} is the root. {-á-} is the theme vowel, which shows the verb group: {-a-} in {amar} "to love", {-e-} in {crer} "to believe", {-i-} in {ouvir} "to hear". {-va-} marks the tense, the imperfect. {-mos} marks the person, "we".
+>
+<es
+Una palabra suele estar hecha de partes menores, y cada parte aporta una información. Esas partes se llaman morfemas.
+
+## La raíz
+
+La raíz guarda el sentido básico. {terra} «tierra», {terreno} «terreno», {terrestre} «terrestre» y {enterrar} «enterrar» tienen en común {terr-}. Las palabras con la misma raíz forman una familia.
+
+## Prefijo y sufijo
+
+El prefijo va antes de la raíz: {in-} en {infeliz} «infeliz». El sufijo va después: {-mente} en {felizmente} «felizmente». Los dos crean una palabra nueva.
+
+## La desinencia
+
+La desinencia no crea una palabra nueva: solo muestra la flexión. En {meninas} «niñas», {-a} marca el femenino y {-s} marca el plural.
+
+## Dentro del verbo
+
+{amávamos} «amábamos» tiene cuatro partes. {am-} es la raíz. {-á-} es la vocal temática, que muestra la conjugación: {-a-} en {amar} «amar», {-e-} en {crer} «creer», {-i-} en {ouvir} «oír». {-va-} marca el tiempo, el imperfecto. {-mos} marca la persona, «nosotros».
+>
+v palavra: unidade da língua com sentido próprio | word | palabra
+v radical: parte que guarda o sentido básico | root | raíz
+v prefixo: parte posta antes do radical | prefix | prefijo
+v sufixo: parte posta depois do radical | suffix | sufijo
+v desinência: final que mostra a flexão | ending | desinencia
+v terra: solo, chão; o mundo | earth, land | tierra
+v feliz: contente | happy | feliz
+v certamente: com certeza | certainly | ciertamente
+v aliviar: tornar mais leve | to relieve | aliviar
+r O radical guarda o sentido; os afixos criam palavras novas. | The root holds the meaning; prefixes and suffixes create new words. | La raíz guarda el sentido; los afijos crean palabras nuevas.
+r A desinência mostra gênero e número no nome, tempo e pessoa no verbo. | The ending shows gender and number in nouns, tense and person in verbs. | La desinencia muestra género y número en el nombre, tiempo y persona en el verbo.
+r A vogal temática mostra a conjugação: {-a-}, {-e-} ou {-i-}. | The theme vowel shows the verb group: {-a-}, {-e-} or {-i-}. | La vocal temática muestra la conjugación: {-a-}, {-e-} o {-i-}.
+n Sufixo ou desinência? | Suffix or ending? | ¿Sufijo o desinencia? :: Pergunte se surgiu outra palavra. {salvação} é outra palavra em relação a {salvar}: {-ção} é sufixo. {salvações} é a mesma palavra no plural. | Ask whether a different word has appeared. {salvação} "salvation" is a different word from {salvar} "to save": {-ção} is a suffix. {salvações} is the same word in the plural. | Pregunta si ha surgido otra palabra. {salvação} «salvación» es otra palabra respecto de {salvar} «salvar»: {-ção} es un sufijo. {salvações} es la misma palabra en plural.
+x Certamente que a bondade e a misericórdia me seguirão [PSA.23.6] :: «Certamente» é «certa» com o sufixo «-mente». | Certainly goodness and mercy will follow me. "Certamente" is "certa" with the suffix "-mente". | Ciertamente la bondad y la misericordia me seguirán. «Certamente» es «certa» con el sufijo «-mente».
+x eu vos aliviarei [MAT.11.28] :: Em «aliviarei», o final mostra o futuro e a pessoa «eu». | I will give you relief. In "aliviarei" the ending shows the future and the person "I". | Yo os aliviaré. En «aliviarei», el final muestra el futuro y la persona «yo».
+x As meninas cantavam. :: «-s» marca o plural; «-va-» marca o imperfeito. | The girls were singing. "-s" marks the plural; "-va-" marks the imperfect. | Las niñas cantaban. «-s» marca el plural; «-va-» marca el imperfecto.
+t Palavras divididas | Words divided | Palabras divididas
+h Palavra | Word | Palabra || Divisão | Division | División || Partes | Parts | Partes
+- infelizmente || in-feliz-mente || prefixo, radical, sufixo | prefix, root, suffix | prefijo, raíz, sufijo
+- terrestre || terr-estre || radical, sufixo | root, suffix | raíz, sufijo
+- meninas || menin-a-s || radical, gênero, número | root, gender, number | raíz, género, número
+- amávamos || am-á-va-mos || radical, vogal temática, tempo, pessoa | root, theme vowel, tense, person | raíz, vocal temática, tiempo, persona
+? Qual é o radical comum a {terreno}, {terrestre} e {enterrar}? | What root do {terreno}, {terrestre} and {enterrar} share? | ¿Qué raíz comparten {terreno}, {terrestre} y {enterrar}? :: terr- ;; en- ;; -ar :: {terr-} aparece nas três e traz a ideia de terra. | {terr-} appears in all three and carries the idea of earth. | {terr-} aparece en las tres y aporta la idea de tierra.
+_ Com o prefixo que nega, o contrário de {feliz} é ___. | With the negative prefix, the opposite of {feliz} is ___. | Con el prefijo que niega, lo contrario de {feliz} es ___. :: infeliz :: O mesmo prefixo de {injusto}. | The same prefix as in {injusto} "unjust". | El mismo prefijo de {injusto} «injusto». :: O prefixo {in-} nega o que o radical diz. | The prefix {in-} negates what the root says. | El prefijo {in-} niega lo que dice la raíz.
+? Em {amávamos}, o que mostra {-mos}? | In {amávamos}, what does {-mos} show? | En {amávamos}, ¿qué muestra {-mos}? :: a pessoa «nós» | the person "we" | la persona «nosotros» ;; o tempo passado | the past tense | el tiempo pasado ;; a conjugação | the verb group | la conjugación :: {-mos} é a desinência de número e pessoa. O tempo está em {-va-}. | {-mos} is the ending for number and person. The tense is in {-va-}. | {-mos} es la desinencia de número y persona. El tiempo está en {-va-}.
+& Ligue a parte da palavra ao seu nome. | Match the part of the word with its name. | Une la parte de la palabra con su nombre. :: in- (infeliz) = prefixo | prefix | prefijo ;; -mente (felizmente) = sufixo | suffix | sufijo ;; -s (meninas) = desinência de número | number ending | desinencia de número ;; -mos (amávamos) = desinência de número e pessoa | ending for number and person | desinencia de número y persona :: Prefixo e sufixo criam palavras; as desinências só as flexionam. | Prefix and suffix create words; endings only inflect them. | Prefijo y sufijo crean palabras; las desinencias solo las flexionan.
+
+# Como se formam as palavras | How words are formed | Cómo se forman las palabras
+~ desfazer, livraria, planalto
+@ classes
+% JAS.1.22, MAT.5.9
+<pt
+O português forma palavras de dois modos principais: a derivação parte de um só radical; a composição junta dois ou mais.
+
+## Derivação com afixos
+
+Na prefixal entra um prefixo: {fazer}, {desfazer}. Na sufixal entra um sufixo: {livro}, {livraria}. Na parassintética entram os dois ao mesmo tempo: {rico}, {enriquecer}. Não existe a palavra só com o prefixo nem só com o sufixo.
+
+## Derivação sem afixo
+
+Na regressiva, o verbo perde o final e dá um substantivo: {pescar}, {a pesca}; {chorar}, {o choro}. Na imprópria, a palavra muda de classe sem mudar de forma: {jantar} é verbo, {o jantar} é substantivo.
+
+## Composição
+
+Na justaposição, as palavras ficam inteiras: {passatempo}, {guarda-chuva}. Na aglutinação, uma delas perde algum som: {planalto} vem de {plano} e {alto}; {aguardente} vem de {água} e {ardente}.
+>
+<en
+Portuguese forms words in two main ways: derivation starts from a single root; compounding joins two or more.
+
+## Derivation with affixes
+
+In prefixal derivation a prefix is added: {fazer} "to do", {desfazer} "to undo". In suffixal derivation a suffix is added: {livro} "book", {livraria} "bookshop". In parasynthetic derivation both come in at once: {rico} "rich", {enriquecer} "to make rich". There is no word with the prefix alone or with the suffix alone.
+
+## Derivation without affixes
+
+In back-formation the verb loses its ending and gives a noun: {pescar} "to fish", {a pesca} "fishing"; {chorar} "to weep", {o choro} "weeping". In conversion the word changes class but not form: {jantar} "to dine" is a verb, {o jantar} "dinner" is a noun.
+
+## Compounding
+
+In juxtaposition the words stay whole: {passatempo} "pastime", {guarda-chuva} "umbrella". In agglutination one of them loses a sound: {planalto} "plateau" comes from {plano} "flat" and {alto} "high"; {aguardente} "spirits" comes from {água} "water" and {ardente} "burning".
+>
+<es
+El portugués forma palabras de dos modos principales: la derivación parte de una sola raíz; la composición junta dos o más.
+
+## Derivación con afijos
+
+En la prefijal entra un prefijo: {fazer} «hacer», {desfazer} «deshacer». En la sufijal entra un sufijo: {livro} «libro», {livraria} «librería». En la parasintética entran los dos a la vez: {rico} «rico», {enriquecer} «enriquecer». No existe la palabra solo con el prefijo ni solo con el sufijo.
+
+## Derivación sin afijo
+
+En la regresiva, el verbo pierde el final y da un sustantivo: {pescar} «pescar», {a pesca} «la pesca»; {chorar} «llorar», {o choro} «el llanto». En la impropia, la palabra cambia de clase sin cambiar de forma: {jantar} «cenar» es verbo, {o jantar} «la cena» es sustantivo.
+
+## Composición
+
+En la yuxtaposición, las palabras quedan enteras: {passatempo} «pasatiempo», {guarda-chuva} «paraguas». En la aglutinación, una de ellas pierde algún sonido: {planalto} «meseta» viene de {plano} «plano» y {alto} «alto»; {aguardente} «aguardiente» viene de {água} «agua» y {ardente} «ardiente».
+>
+v derivação: formação a partir de um só radical | derivation | derivación
+v composição: junção de dois ou mais radicais | compounding | composición
+v desfazer: anular o que foi feito | to undo | deshacer
+v enriquecer: tornar rico | to make rich | enriquecer
+v pesca: ato de pescar | fishing | pesca
+v choro: ato de chorar | weeping | llanto
+v cumpridores=cumpridor: os que cumprem | doers | cumplidores
+v ouvintes=ouvinte: os que ouvem | hearers | oyentes
+v pacificadores=pacificador: os que promovem a paz | peacemakers | pacificadores
+r Um só radical: derivação. Dois ou mais: composição. | One root: derivation. Two or more: compounding. | Una sola raíz: derivación. Dos o más: composición.
+r Prefixo e sufixo ao mesmo tempo, sem forma intermediária: parassintética. | Prefix and suffix at once, with no form in between: parasynthetic. | Prefijo y sufijo a la vez, sin forma intermedia: parasintética.
+r Palavras inteiras: justaposição. Perda de som: aglutinação. | Whole words: juxtaposition. A lost sound: agglutination. | Palabras enteras: yuxtaposición. Pérdida de sonido: aglutinación.
+n O hífen com {anti-} | The hyphen with {anti-} | El guion con {anti-} :: Antes de {s} e {r}, não há hífen e a letra dobra: {antissocial}. Antes de {i} e {h}, há hífen: {anti-inflamatório}, {anti-higiênico}. | Before {s} and {r} there is no hyphen and the letter doubles: {antissocial} "antisocial". Before {i} and {h} there is a hyphen: {anti-inflamatório} "anti-inflammatory", {anti-higiênico} "unhygienic". | Ante {s} y {r} no hay guion y la letra se dobla: {antissocial} «antisocial». Ante {i} y {h} hay guion: {anti-inflamatório} «antiinflamatorio», {anti-higiênico} «antihigiénico».
+x sede cumpridores da palavra e não somente ouvintes [JAS.1.22] :: «Cumpridor» vem de «cumprir», e «ouvinte» vem de «ouvir»: derivação sufixal. | Be doers of the word and not only hearers. "Cumpridor" comes from "cumprir" and "ouvinte" from "ouvir": suffixal derivation. | Sed cumplidores de la palabra y no solo oyentes. «Cumpridor» viene de «cumprir», y «ouvinte» viene de «ouvir»: derivación sufijal.
+x bem-aventurados os pacificadores [MAT.5.9] :: «Bem-aventurado» junta «bem» e «aventurado» sem perda de som: justaposição. | Blessed are the peacemakers. "Bem-aventurado" joins "bem" and "aventurado" with no lost sound: juxtaposition. | Bienaventurados los pacificadores. «Bem-aventurado» junta «bem» y «aventurado» sin pérdida de sonido: yuxtaposición.
+x O choro durou uma noite. :: «Choro» vem do verbo «chorar»: derivação regressiva. | The weeping lasted one night. "Choro" comes from the verb "chorar": back-formation. | El llanto duró una noche. «Choro» viene del verbo «chorar»: derivación regresiva.
+t Modos de formar palavras | Ways of forming words | Modos de formar palabras
+h Processo | Process | Proceso || Exemplo | Example | Ejemplo || Origem | Source | Origen
+- prefixal | prefixal | prefijal || desfazer || des-, fazer
+- sufixal | suffixal | sufijal || livraria || livro, -aria
+- parassintética | parasynthetic | parasintética || enriquecer || en-, rico, -ecer
+- regressiva | back-formation | regresiva || a pesca || pescar
+- imprópria | conversion | impropia || o jantar || jantar
+- justaposição | juxtaposition | yuxtaposición || passatempo || passa, tempo
+- aglutinação | agglutination | aglutinación || planalto || plano, alto
+? Como se formou {enriquecer}? | How was {enriquecer} formed? | ¿Cómo se formó {enriquecer}? :: por derivação parassintética | by parasynthetic derivation | por derivación parasintética ;; por composição | by compounding | por composición ;; por derivação regressiva | by back-formation | por derivación regresiva :: O prefixo {en-} e o sufixo {-ecer} entraram juntos no radical de {rico}. | The prefix {en-} and the suffix {-ecer} joined the root of {rico} together. | El prefijo {en-} y el sufijo {-ecer} entraron juntos en la raíz de {rico}.
+_ Forme o substantivo por derivação regressiva: {pescar}, a ___. | Form the noun by back-formation: {pescar}, a ___. | Forma el sustantivo por derivación regresiva: {pescar}, a ___. :: pesca :: Tire o final do verbo; não ponha sufixo. | Take off the verb ending; do not add a suffix. | Quita el final del verbo; no pongas sufijo. :: O verbo perdeu o {-r} e virou nome da ação. | The verb lost its {-r} and became the name of the action. | El verbo perdió la {-r} y pasó a nombrar la acción.
+? Por que {planalto} é aglutinação? | Why is {planalto} agglutination? | ¿Por qué {planalto} es aglutinación? :: porque {plano} perdeu som | because {plano} lost a sound | porque {plano} perdió un sonido ;; porque tem sufixo | because it has a suffix | porque tiene sufijo ;; porque as duas palavras ficaram inteiras | because both words stayed whole | porque las dos palabras quedaron enteras :: De {plano} sobrou {plan-}. Se ficasse inteiro, seria justaposição. | Only {plan-} is left of {plano}. If it had stayed whole, it would be juxtaposition. | De {plano} quedó {plan-}. Si quedara entero, sería yuxtaposición.
+& Ligue a palavra ao modo de formação. | Match the word with the way it was formed. | Une la palabra con su modo de formación. :: desfazer = prefixal | prefixal | prefijal ;; livraria = sufixal | suffixal | sufijal ;; passatempo = justaposição | juxtaposition | yuxtaposición ;; o choro = regressiva | back-formation | regresiva :: Procure primeiro quantos radicais há; depois veja o que foi posto ou tirado. | First see how many roots there are; then see what was added or removed. | Busca primero cuántas raíces hay; luego mira qué se añadió o se quitó.
+
+# Substantivo, artigo e adjetivo | Noun, article and adjective | Sustantivo, artículo y adjetivo
+~ a luz verdadeira, o bom Pastor
+@ classes
+% JHN.1.9, JHN.10.11, MAT.5.3-5
+<pt
+Estas três classes andam juntas: o substantivo dá o nome, o artigo o apresenta e o adjetivo o caracteriza.
+
+## O substantivo
+
+Dá nome a seres, coisas, qualidades e ações: {pastor}, {luz}, {bondade}, {choro}. O comum serve a toda a espécie: {homem}. O próprio nomeia um só ser e leva maiúscula: {João}.
+
+## O artigo
+
+O definido aponta algo conhecido: {o}, {a}, {os}, {as}. O indefinido apresenta algo ainda não identificado: {um}, {uma}, {uns}, {umas}.
+
+## O adjetivo
+
+Diz como é o ser e concorda com o substantivo: {a luz verdadeira}, {as boas obras}. Em geral vem depois. Com alguns, a posição muda o sentido: {um grande homem} é notável; {um homem grande} é alto.
+
+## O artigo transforma
+
+Com artigo, outra classe pode virar substantivo. Em {os mansos herdarão a terra}, o adjetivo {mansos} nomeia pessoas.
+>
+<en
+These three classes go together: the noun names, the article introduces and the adjective describes.
+
+## The noun
+
+It names beings, things, qualities and actions: {pastor} "shepherd", {luz} "light", {bondade} "goodness", {choro} "weeping". A common noun fits the whole kind: {homem} "man". A proper noun names a single being and takes a capital: {João} "John".
+
+## The article
+
+The definite article points to something known: {o}, {a}, {os}, {as} "the". The indefinite one presents something not yet identified: {um}, {uma} "a", {uns}, {umas} "some".
+
+## The adjective
+
+It says what the being is like and agrees with the noun: {a luz verdadeira} "the true light", {as boas obras} "the good works". Unlike English, it usually comes after. With some adjectives the position changes the meaning: {um grande homem} is a great man; {um homem grande} is a big man.
+
+## The article transforms
+
+With an article, another class can become a noun. In {os mansos herdarão a terra} "the meek will inherit the earth", the adjective {mansos} names people.
+>
+<es
+Estas tres clases van juntas: el sustantivo da el nombre, el artículo lo presenta y el adjetivo lo caracteriza.
+
+## El sustantivo
+
+Nombra seres, cosas, cualidades y acciones: {pastor} «pastor», {luz} «luz», {bondade} «bondad», {choro} «llanto». El común sirve para toda la especie: {homem} «hombre». El propio nombra a un solo ser y lleva mayúscula: {João} «Juan».
+
+## El artículo
+
+El definido señala algo conocido: {o}, {a}, {os}, {as} «el, la, los, las». El indefinido presenta algo aún no identificado: {um}, {uma}, {uns}, {umas} «un, una, unos, unas».
+
+## El adjetivo
+
+Dice cómo es el ser y concuerda con el sustantivo: {a luz verdadeira} «la luz verdadera», {as boas obras} «las buenas obras». En general va después. Con algunos, la posición cambia el sentido, como en español: {um grande homem} es notable; {um homem grande} es de gran tamaño.
+
+## El artículo transforma
+
+Con artículo, otra clase puede volverse sustantivo. En {os mansos herdarão a terra} «los mansos heredarán la tierra», el adjetivo {mansos} nombra personas.
+>
+v substantivo: palavra que dá nome | noun | sustantivo
+v artigo: palavra que apresenta o substantivo | article | artículo
+v adjetivo: palavra que caracteriza | adjective | adjetivo
+v luz: claridade | light | luz
+v verdadeira=verdadeiro: autêntica, real | true | verdadera
+v mansos=manso: brandos, pacíficos | meek | mansos
+v herdar: receber por herança | to inherit | heredar
+v profeta: quem fala em nome de Deus | prophet | profeta
+v obras=obra: aquilo que se faz | works | obras
+r O artigo e o adjetivo tomam o gênero e o número do substantivo. | The article and the adjective take the gender and number of the noun. | El artículo y el adjetivo toman el género y el número del sustantivo.
+r {o}, {a}, {os}, {as}: definido. {um}, {uma}, {uns}, {umas}: indefinido. | {o}, {a}, {os}, {as}: definite. {um}, {uma}, {uns}, {umas}: indefinite. | {o}, {a}, {os}, {as}: definido. {um}, {uma}, {uns}, {umas}: indefinido.
+r O artigo pode transformar outra palavra em substantivo. | The article can turn another word into a noun. | El artículo puede convertir otra palabra en sustantivo.
+n Masculinos em {-a} | Masculines in {-a} | Masculinos en {-a} :: {profeta}, {problema} e {dia} terminam em {-a}, mas são masculinos: {os maiores profetas}, {um problema}. A mulher que profetiza é {a profetisa}. | {profeta} "prophet", {problema} "problem" and {dia} "day" end in {-a} but are masculine: {os maiores profetas} "the greatest prophets", {um problema}. A woman who prophesies is {a profetisa}. | {profeta} «profeta», {problema} «problema» y {dia} «día» terminan en {-a}, pero son masculinos: {os maiores profetas} «los mayores profetas», {um problema}. La mujer que profetiza es {a profetisa}.
+x Ali estava a luz verdadeira [JHN.1.9] :: «Luz» é substantivo feminino; «a» e «verdadeira» concordam com ele. | The true light was there. "Luz" is a feminine noun; "a" and "verdadeira" agree with it. | Allí estaba la luz verdadera. «Luz» es sustantivo femenino; «a» y «verdadeira» concuerdan con él.
+x Eu sou o bom Pastor [JHN.10.11] :: O adjetivo «bom» vem antes do substantivo. | I am the good Shepherd. The adjective "bom" comes before the noun. | Yo soy el buen Pastor. El adjetivo «bom» va antes del sustantivo.
+x Bem-aventurados os pobres de espírito [MAT.5.3] :: «Pobres», com o artigo «os», funciona como substantivo. | Blessed are the poor in spirit. "Pobres", with the article "os", works as a noun. | Bienaventurados los pobres de espíritu. «Pobres», con el artículo «os», funciona como sustantivo.
+t O artigo | The article | El artículo
+h Uso | Use | Uso || Definido | Definite | Definido || Indefinido | Indefinite | Indefinido
+- masculino singular | masculine singular | masculino singular || o homem || um homem
+- feminino singular | feminine singular | femenino singular || a palavra || uma palavra
+- masculino plural | masculine plural | masculino plural || os homens || uns homens
+- feminino plural | feminine plural | femenino plural || as palavras || umas palavras
+? Em {a luz verdadeira}, qual palavra é o adjetivo? | In {a luz verdadeira}, which word is the adjective? | En {a luz verdadeira}, ¿qué palabra es el adjetivo? :: verdadeira ;; luz ;; a :: {verdadeira} diz como é a luz. {luz} é o substantivo, e {a} é o artigo. | {verdadeira} says what the light is like. {luz} is the noun and {a} is the article. | {verdadeira} dice cómo es la luz. {luz} es el sustantivo, y {a} es el artículo.
+_ Ponha o artigo definido: «Ouvimos ___ profetas.» | Add the definite article: "Ouvimos ___ profetas" ("We heard the prophets"). | Pon el artículo definido: «Ouvimos ___ profetas» («Oímos a los profetas»). :: os :: {profeta} termina em {-a}, mas é masculino. | {profeta} ends in {-a} but is masculine. | {profeta} termina en {-a}, pero es masculino. :: {profetas} é masculino plural, e o artigo concorda com ele. | {profetas} is masculine plural, and the article agrees with it. | {profetas} es masculino plural, y el artículo concuerda con él.
+? Em {os mansos herdarão a terra}, {mansos} funciona como: | In {os mansos herdarão a terra}, {mansos} works as: | En {os mansos herdarão a terra}, {mansos} funciona como: :: substantivo | a noun | sustantivo ;; artigo | an article | artículo ;; verbo | a verb | verbo :: O artigo {os} faz do adjetivo um nome de pessoas. | The article {os} turns the adjective into a name for people. | El artículo {os} hace del adjetivo un nombre de personas.
+& Ligue a palavra à sua classe. | Match the word with its class. | Une la palabra con su clase. :: João = substantivo próprio | proper noun | sustantivo propio ;; pastor = substantivo comum | common noun | sustantivo común ;; uma = artigo indefinido | indefinite article | artículo indefinido ;; verdadeira = adjetivo | adjective | adjetivo :: O próprio nomeia um só ser; o comum serve a toda a espécie. | A proper noun names one being; a common noun fits the whole kind. | El propio nombra a un solo ser; el común sirve para toda la especie.
+
+# Pronome, numeral e verbo | Pronoun, numeral and verb | Pronombre, numeral y verbo
+~ ele, dois filhos, disse
+@ classes
+% LUK.15.11, JHN.14.6, JHN.1.5
+<pt
+O pronome fica no lugar do nome ou o acompanha, o numeral conta e o verbo diz o que acontece.
+
+## O pronome
+
+O pessoal indica quem fala, com quem se fala e de quem se fala: {eu}, {tu}, {ele}. Essas são as formas do sujeito. As outras completam o verbo: {me}, {te}, {o}, {lhe}. Há ainda o possessivo, {meu}, {teu}; o demonstrativo, {este}, {aquele}; o indefinido, {ninguém}, {tudo}; o interrogativo, {quem?}; e o relativo, {que}, que retoma um nome: {o homem que crê}.
+
+## O numeral
+
+O cardinal conta: {dois filhos}. O ordinal ordena: {o primeiro dia}. O multiplicativo multiplica, {o dobro}, e o fracionário divide, {a metade}.
+
+## O verbo
+
+Indica ação, {correr}, estado, {ser}, ou fenômeno da natureza, {chover}. É a classe que mais varia: {digo}, {disseste} e {dirão} são formas de {dizer}, com pessoas e tempos diferentes.
+>
+<en
+A pronoun stands in place of a noun or goes with it, a numeral counts and a verb says what happens.
+
+## The pronoun
+
+The personal pronoun shows who speaks, who is spoken to and who is spoken about: {eu} "I", {tu} "you", {ele} "he". Those are the subject forms. The others complete the verb: {me} "me", {te} "you", {o} "him", {lhe} "to him". There are also the possessive, {meu} "my", {teu} "your"; the demonstrative, {este} "this", {aquele} "that"; the indefinite, {ninguém} "nobody", {tudo} "everything"; the interrogative, {quem?} "who?"; and the relative, {que} "who, which", which refers back to a noun: {o homem que crê} "the man who believes".
+
+## The numeral
+
+A cardinal counts: {dois filhos} "two sons". An ordinal gives the order: {o primeiro dia} "the first day". A multiplicative multiplies, {o dobro} "double", and a fractional divides, {a metade} "half".
+
+## The verb
+
+It shows an action, {correr} "to run", a state, {ser} "to be", or weather, {chover} "to rain". It is the class that varies most: {digo} "I say", {disseste} "you said" and {dirão} "they will say" are forms of {dizer}, with different persons and tenses.
+>
+<es
+El pronombre ocupa el lugar del nombre o lo acompaña, el numeral cuenta y el verbo dice lo que ocurre.
+
+## El pronombre
+
+El personal indica quién habla, con quién se habla y de quién se habla: {eu} «yo», {tu} «tú», {ele} «él». Esas son las formas del sujeto. Las otras completan el verbo: {me} «me», {te} «te», {o} «lo», {lhe} «le». Están además el posesivo, {meu} «mi», {teu} «tu»; el demostrativo, {este} «este», {aquele} «aquel»; el indefinido, {ninguém} «nadie», {tudo} «todo»; el interrogativo, {quem?} «¿quién?»; y el relativo, {que} «que», que retoma un nombre: {o homem que crê} «el hombre que cree».
+
+## El numeral
+
+El cardinal cuenta: {dois filhos} «dos hijos». El ordinal ordena: {o primeiro dia} «el primer día». El multiplicativo multiplica, {o dobro} «el doble», y el fraccionario divide, {a metade} «la mitad».
+
+## El verbo
+
+Indica acción, {correr} «correr», estado, {ser} «ser», o fenómeno de la naturaleza, {chover} «llover». Es la clase que más varía: {digo} «digo», {disseste} «dijiste» y {dirão} «dirán» son formas de {dizer}, con personas y tiempos distintos.
+>
+v pronome: palavra que substitui ou acompanha o nome | pronoun | pronombre
+v numeral: palavra que indica quantidade ou ordem | numeral | numeral
+v verbo: palavra que indica ação, estado ou fenômeno | verb | verbo
+v ninguém: nenhuma pessoa | nobody | nadie
+v filhos=filho: descendentes diretos | sons, children | hijos
+v resplandece=resplandecer: brilha muito | shines | resplandece
+v trevas: escuridão completa | darkness | tinieblas
+v dizer: falar, expressar | to say | decir
+v primeiro: que vem antes dos outros | first | primero
+r O pronome acompanha o nome ({meu pai}) ou o substitui ({ele}). | A pronoun goes with the noun ({meu pai} "my father") or replaces it ({ele}). | El pronombre acompaña al nombre ({meu pai} «mi padre») o lo sustituye ({ele}).
+r Cardinal conta; ordinal põe em ordem. | A cardinal counts; an ordinal puts in order. | El cardinal cuenta; el ordinal pone en orden.
+r O verbo varia em pessoa, número, tempo e modo. | The verb varies in person, number, tense and mood. | El verbo varía en persona, número, tiempo y modo.
+n {a}: artigo ou pronome? | {a}: article or pronoun? | {a}: ¿artículo o pronombre? :: Quando acompanha um substantivo e concorda com ele, é artigo: {a luz}. Junto do verbo, no lugar de um nome, é pronome: {as trevas não a compreenderam}. O mesmo vale para {o}. | When it goes with a noun and agrees with it, it is an article: {a luz} "the light". Next to a verb, in place of a noun, it is a pronoun: {as trevas não a compreenderam} "the darkness did not understand it". The same is true of {o}. | Cuando acompaña a un sustantivo y concuerda con él, es artículo: {a luz} «la luz». Junto al verbo, en lugar de un nombre, es pronombre: {as trevas não a compreenderam} «las tinieblas no la comprendieron». Lo mismo vale para {o}.
+x Um certo homem tinha dois filhos [LUK.15.11] :: «Dois» é numeral cardinal; «tinha» é o verbo. | A certain man had two sons. "Dois" is a cardinal numeral; "tinha" is the verb. | Un cierto hombre tenía dos hijos. «Dois» es numeral cardinal; «tinha» es el verbo.
+x Ninguém vem ao Pai senão por mim [JHN.14.6] :: «Ninguém» é pronome indefinido; «mim» é pronome pessoal. | No one comes to the Father except through me. "Ninguém" is an indefinite pronoun; "mim" is a personal pronoun. | Nadie viene al Padre sino por mí. «Ninguém» es pronombre indefinido; «mim» es pronombre personal.
+x a luz resplandece nas trevas, e as trevas não a compreenderam [JHN.1.5] :: O último «a» é pronome e retoma «a luz». | The light shines in the darkness, and the darkness did not understand it. The last "a" is a pronoun and refers back to "a luz". | La luz resplandece en las tinieblas, y las tinieblas no la comprendieron. El último «a» es pronombre y retoma «a luz».
+t Os pronomes pessoais | Personal pronouns | Los pronombres personales
+h Pessoa | Person | Persona || Sujeito | Subject | Sujeto || Complemento | Object | Complemento
+- 1ª singular | 1st singular | 1.ª singular || eu || me, mim
+- 2ª singular | 2nd singular | 2.ª singular || tu || te, ti
+- 3ª singular | 3rd singular | 3.ª singular || ele, ela || o, a, lhe
+- 1ª plural | 1st plural | 1.ª plural || nós || nos
+- 2ª plural | 2nd plural | 2.ª plural || vós || vos
+- 3ª plural | 3rd plural | 3.ª plural || eles, elas || os, as, lhes
+? Em {as trevas não a compreenderam}, {a} é: | In {as trevas não a compreenderam}, {a} is: | En {as trevas não a compreenderam}, {a} es: :: pronome | a pronoun | pronombre ;; artigo | an article | artículo ;; numeral | a numeral | numeral :: Está junto do verbo e no lugar de {a luz}. | It stands next to the verb and in place of {a luz}. | Está junto al verbo y en lugar de {a luz}.
+_ Troque {o filho} por um pronome: {o pai beijou o filho}, «o pai ___ beijou». | Replace {o filho} with a pronoun: {o pai beijou o filho} "the father kissed the son", "o pai ___ beijou". | Cambia {o filho} por un pronombre: {o pai beijou o filho} «el padre besó al hijo», «o pai ___ beijou». :: o :: Masculino singular; completa o verbo sem preposição. | Masculine singular; it completes the verb without a preposition. | Masculino singular; completa el verbo sin preposición. :: O pronome {o} retoma {o filho} e completa {beijou}. | The pronoun {o} refers back to {o filho} and completes {beijou}. | El pronombre {o} retoma {o filho} y completa {beijou}.
+? Em {o primeiro dia}, {primeiro} é numeral: | In {o primeiro dia}, {primeiro} is a numeral of this kind: | En {o primeiro dia}, {primeiro} es un numeral: :: ordinal | ordinal | ordinal ;; cardinal | cardinal | cardinal ;; fracionário | fractional | fraccionario :: Indica o lugar numa ordem. O cardinal seria {um}. | It shows a place in an order. The cardinal would be {um}. | Indica el lugar en un orden. El cardinal sería {um}.
+& Ligue o pronome ao seu tipo. | Match the pronoun with its type. | Une el pronombre con su tipo. :: ele = pessoal | personal | personal ;; teu = possessivo | possessive | posesivo ;; este = demonstrativo | demonstrative | demostrativo ;; ninguém = indefinido | indefinite | indefinido :: O possessivo indica posse, o demonstrativo aponta e o indefinido deixa a pessoa vaga. | The possessive shows possession, the demonstrative points and the indefinite leaves the person vague. | El posesivo indica posesión, el demostrativo señala y el indefinido deja vaga a la persona.
+
+# Advérbio, preposição, conjunção e interjeição | Adverb, preposition, conjunction and interjection | Adverbio, preposición, conjunción e interjección
+~ mansamente, com, porque, ah!
+@ classes
+% PSA.23.2, JHN.1.1, MAT.26.41
+<pt
+Estas quatro classes são invariáveis: não têm masculino, feminino nem plural.
+
+## O advérbio
+
+Modifica um verbo, um adjetivo ou outro advérbio. Indica tempo, {hoje}; lugar, {ali}; modo, {mansamente}; negação, {não}; intensidade, {muito}. Por ser invariável, diz-se {elas estão muito cansadas}.
+
+## A preposição
+
+Liga duas palavras e faz a segunda depender da primeira: {luz do mundo}, {creio em Deus}. As mais usadas são {a}, {com}, {de}, {em}, {para}, {por}, {sem} e {sobre}. Várias se juntam ao artigo: {de} + {o} dá {do}, {em} + {a} dá {na}, {por} + {o} dá {pelo}.
+
+## A conjunção
+
+Liga orações ou palavras de mesma função: {vigiai e orai}. Pode somar, {e}; opor, {mas}; explicar, {porque}; pôr condição, {se}.
+
+## A interjeição
+
+Expressa emoção numa só palavra: {ah!}, {ai!}, {oh!}.
+
+## As locuções
+
+Duas ou mais palavras podem valer por uma: {de manhã} vale por advérbio, {diante de} por preposição, {para que} por conjunção.
+>
+<en
+These four classes are invariable: they have no masculine, feminine or plural.
+
+## The adverb
+
+It modifies a verb, an adjective or another adverb. It shows time, {hoje} "today"; place, {ali} "there"; manner, {mansamente} "gently"; negation, {não} "not"; degree, {muito} "very". Since it does not vary, we say {elas estão muito cansadas} "they are very tired".
+
+## The preposition
+
+It links two words and makes the second depend on the first: {luz do mundo} "light of the world", {creio em Deus} "I believe in God". The most common are {a} "to", {com} "with", {de} "of", {em} "in", {para} "for", {por} "by", {sem} "without" and {sobre} "on". Several merge with the article: {de} + {o} gives {do}, {em} + {a} gives {na}, {por} + {o} gives {pelo}.
+
+## The conjunction
+
+It links clauses, or words with the same role: {vigiai e orai} "watch and pray". It can add, {e} "and"; oppose, {mas} "but"; explain, {porque} "because"; set a condition, {se} "if".
+
+## The interjection
+
+It expresses emotion in a single word: {ah!}, {ai!} "ouch, alas", {oh!}.
+
+## Set phrases
+
+Two or more words can do the work of one: {de manhã} "in the morning" acts as an adverb, {diante de} "before" as a preposition, {para que} "so that" as a conjunction.
+>
+<es
+Estas cuatro clases son invariables: no tienen masculino, femenino ni plural.
+
+## El adverbio
+
+Modifica un verbo, un adjetivo u otro adverbio. Indica tiempo, {hoje} «hoy»; lugar, {ali} «allí»; modo, {mansamente} «mansamente»; negación, {não} «no»; intensidad, {muito} «muy». Por ser invariable, se dice {elas estão muito cansadas} «ellas están muy cansadas».
+
+## La preposición
+
+Une dos palabras y hace que la segunda dependa de la primera: {luz do mundo} «luz del mundo», {creio em Deus} «creo en Dios». Las más usadas son {a} «a», {com} «con», {de} «de», {em} «en», {para} «para», {por} «por», {sem} «sin» y {sobre} «sobre». Varias se juntan con el artículo: {de} + {o} da {do}, {em} + {a} da {na}, {por} + {o} da {pelo}.
+
+## La conjunción
+
+Une oraciones o palabras de la misma función: {vigiai e orai} «velad y orad». Puede sumar, {e} «y»; oponer, {mas} «pero»; explicar, {porque} «porque»; poner condición, {se} «si».
+
+## La interjección
+
+Expresa emoción en una sola palabra: {ah!}, {ai!} «¡ay!», {oh!}.
+
+## Las locuciones
+
+Dos o más palabras pueden valer por una: {de manhã} «por la mañana» vale por adverbio, {diante de} «delante de» por preposición, {para que} «para que» por conjunción.
+>
+v advérbio: palavra que modifica verbo, adjetivo ou advérbio | adverb | adverbio
+v preposição: palavra que liga e subordina | preposition | preposición
+v conjunção: palavra que liga orações | conjunction | conjunción
+v interjeição: palavra que expressa emoção | interjection | interjección
+v mansamente: com brandura, devagar | gently | mansamente
+v vigiai=vigiar: ficai atentos | watch | velad
+v tentação: impulso para o mal | temptation | tentación
+v princípio: começo | beginning | principio
+v hoje: neste dia | today | hoy
+r O advérbio não concorda: {muito cansadas}, {muito cansado}. | The adverb does not agree: {muito cansadas}, {muito cansado}. | El adverbio no concuerda: {muito cansadas}, {muito cansado}.
+r A preposição faz uma palavra depender de outra. | A preposition makes one word depend on another. | La preposición hace que una palabra dependa de otra.
+r A conjunção liga orações ou termos de mesma função. | A conjunction links clauses or terms with the same role. | La conjunción une oraciones o términos de la misma función.
+n Quando {muito} varia | When {muito} varies | Cuándo varía {muito} :: Antes de substantivo, {muito} não é advérbio, e sim pronome indefinido, e concorda: {muita paz}, {muitas moradas}. Junto de adjetivo ou verbo fica {muito}. | Before a noun, {muito} is not an adverb but an indefinite pronoun, and it agrees: {muita paz} "much peace", {muitas moradas} "many dwellings". Next to an adjective or a verb it stays {muito}. | Ante sustantivo, {muito} no es adverbio, sino pronombre indefinido, y concuerda: {muita paz} «mucha paz», {muitas moradas} «muchas moradas». Junto a adjetivo o verbo queda {muito}.
+x guia-me mansamente a águas tranquilas [PSA.23.2] :: O advérbio «mansamente» diz de que modo ele guia; «a» é preposição. | He gently leads me to quiet waters. The adverb "mansamente" says how he leads; "a" is a preposition. | Me guía mansamente a aguas tranquilas. El adverbio «mansamente» dice de qué modo guía; «a» es preposición.
+x No princípio, era o Verbo [JHN.1.1] :: «No» é a preposição «em» unida ao artigo «o». | In the beginning was the Word. "No" is the preposition "em" joined to the article "o". | En el principio era el Verbo. «No» es la preposición «em» unida al artículo «o».
+x Vigiai e orai, para que não entreis em tentação [MAT.26.41] :: «E» soma duas ordens; «para que» indica a finalidade. | Watch and pray, so that you do not enter into temptation. "E" adds two commands; "para que" shows the purpose. | Velad y orad, para que no entréis en tentación. «E» suma dos órdenes; «para que» indica la finalidad.
+t Preposição com artigo | Preposition with article | Preposición con artículo
+h Preposição | Preposition | Preposición || + o || + a || + os || + as
+- de || do || da || dos || das
+- em || no || na || nos || nas
+- por || pelo || pela || pelos || pelas
+- a || ao || à || aos || às
+? Complete: «Elas estão ___ cansadas.» | Complete: "Elas estão ___ cansadas" ("They are very tired"). | Completa: «Elas estão ___ cansadas» («Ellas están muy cansadas»). :: muito ;; muitas ;; muita :: Junto do adjetivo {cansadas}, a palavra é advérbio e não varia. | Next to the adjective {cansadas}, the word is an adverb and does not vary. | Junto al adjetivo {cansadas}, la palabra es adverbio y no varía.
+_ Junte {por} + {o}: «andou ___ vale». | Join {por} + {o}: "andou ___ vale" ("walked through the valley"). | Junta {por} + {o}: «andou ___ vale» («anduvo por el valle»). :: pelo :: Começa como {pela}. | It begins like {pela}. | Empieza como {pela}. :: {por} se une ao artigo definido: {pelo}, {pela}, {pelos}, {pelas}. | {por} merges with the definite article: {pelo}, {pela}, {pelos}, {pelas}. | {por} se une al artículo definido: {pelo}, {pela}, {pelos}, {pelas}.
+? Em {vigiai e orai}, {e} é: | In {vigiai e orai}, {e} is: | En {vigiai e orai}, {e} es: :: conjunção | a conjunction | conjunción ;; preposição | a preposition | preposición ;; advérbio | an adverb | adverbio :: Liga duas orações sem que uma dependa da outra. | It links two clauses without making one depend on the other. | Une dos oraciones sin que una dependa de la otra.
+& Ligue a palavra à sua classe. | Match the word with its class. | Une la palabra con su clase. :: ali = advérbio | adverb | adverbio ;; sem = preposição | preposition | preposición ;; mas = conjunção | conjunction | conjunción ;; ah! = interjeição | interjection | interjección :: {ali} indica lugar, {sem} liga dois nomes, {mas} opõe e {ah!} expressa emoção. | {ali} shows place, {sem} links two nouns, {mas} opposes and {ah!} expresses emotion. | {ali} indica lugar, {sem} une dos nombres, {mas} opone y {ah!} expresa emoción.
+
+# Sujeito e predicado | Subject and predicate | Sujeto y predicado
+~ Jesus chorou. Disse Deus.
+@ termos
+% JHN.11.35, GEN.1.1, PSA.23.6
+<pt
+Uma oração se organiza em torno de um verbo. Seus dois termos essenciais são o sujeito e o predicado.
+
+## O sujeito
+
+É o termo com que o verbo concorda. Ache o verbo e pergunte quem ou o quê: em {a luz resplandece nas trevas}, o que resplandece? {a luz}. O resto, {resplandece nas trevas}, é o predicado: aquilo que se declara.
+
+## O núcleo
+
+É a palavra principal do sujeito. Em {a tua palavra permanece}, o núcleo é {palavra}. Com um núcleo, o sujeito é simples; com dois ou mais, composto: {a bondade e a misericórdia}.
+
+## O sujeito depois do verbo
+
+A ordem pode mudar. Em {criou Deus os céus}, quem criou foi {Deus}: ele é o sujeito, embora venha depois.
+
+## O sujeito oculto
+
+Às vezes a terminação do verbo já diz quem é. Em {pequei}, só pode ser {eu}. A escola chama esse sujeito de oculto ou desinencial.
+>
+<en
+A clause is built around a verb. Its two essential parts are the subject and the predicate.
+
+## The subject
+
+It is the part the verb agrees with. Find the verb and ask who or what: in {a luz resplandece nas trevas} "the light shines in the darkness", what shines? {a luz}. The rest, {resplandece nas trevas}, is the predicate: what is said about it.
+
+## The head
+
+It is the main word of the subject. In {a tua palavra permanece} "your word remains", the head is {palavra}. With one head the subject is simple; with two or more it is compound: {a bondade e a misericórdia} "goodness and mercy".
+
+## The subject after the verb
+
+The order can change more freely than in English. In {criou Deus os céus} "God created the heavens", the one who created is {Deus}: it is the subject, although it comes after.
+
+## The understood subject
+
+Sometimes the verb ending already says who it is. In {pequei} "I sinned", it can only be {eu}. Schools call this subject "oculto" (hidden).
+>
+<es
+Una oración se organiza en torno a un verbo. Sus dos términos esenciales son el sujeto y el predicado.
+
+## El sujeto
+
+Es el término con el que concuerda el verbo. Busca el verbo y pregunta quién o qué: en {a luz resplandece nas trevas} «la luz resplandece en las tinieblas», ¿qué resplandece? {a luz}. El resto, {resplandece nas trevas}, es el predicado: lo que se declara.
+
+## El núcleo
+
+Es la palabra principal del sujeto. En {a tua palavra permanece} «tu palabra permanece», el núcleo es {palavra}. Con un núcleo, el sujeto es simple; con dos o más, compuesto: {a bondade e a misericórdia} «la bondad y la misericordia».
+
+## El sujeto después del verbo
+
+El orden puede cambiar, como en español. En {criou Deus os céus} «creó Dios los cielos», quien creó fue {Deus}: es el sujeto, aunque vaya después.
+
+## El sujeto oculto
+
+A veces la terminación del verbo ya dice quién es. En {pequei} «pequé», solo puede ser {eu}. En español se llama también sujeto tácito.
+>
+v oração: enunciado organizado em torno de um verbo | clause | oración
+v sujeito: termo com que o verbo concorda | subject | sujeto
+v predicado: aquilo que se declara do sujeito | predicate | predicado
+v núcleo: palavra principal de um termo | head | núcleo
+v chorar: derramar lágrimas | to weep | llorar
+v criou=criar: fez existir | created | creó
+v bondade: qualidade de quem é bom | goodness | bondad
+v misericórdia: compaixão que perdoa | mercy | misericordia
+v pequei=pecar: cometi pecado | I sinned | pequé
+r Sujeito é o termo com que o verbo concorda, esteja antes ou depois dele. | The subject is the part the verb agrees with, whether it comes before or after. | El sujeto es el término con el que concuerda el verbo, esté antes o después.
+r Um núcleo: sujeito simples. Dois ou mais: sujeito composto. | One head: simple subject. Two or more: compound subject. | Un núcleo: sujeto simple. Dos o más: sujeto compuesto.
+r Sujeito oculto: não aparece, mas a terminação do verbo o mostra. | Understood subject: it is not written, but the verb ending shows it. | Sujeto oculto: no aparece, pero la terminación del verbo lo muestra.
+n O que não vale como regra | What is not a rule | Lo que no vale como regla :: O sujeito nem sempre pratica a ação. Em {o mundo foi feito por ele}, o sujeito é {o mundo}, que recebe a ação. O que decide é a concordância com o verbo. | The subject does not always perform the action. In {o mundo foi feito por ele} "the world was made by him", the subject is {o mundo}, which receives the action. What decides is agreement with the verb. | El sujeto no siempre realiza la acción. En {o mundo foi feito por ele} «el mundo fue hecho por él», el sujeto es {o mundo}, que recibe la acción. Lo que decide es la concordancia con el verbo.
+x Jesus chorou [JHN.11.35] :: Sujeito: «Jesus». Predicado: «chorou». | Jesus wept. Subject: "Jesus". Predicate: "chorou". | Jesús lloró. Sujeto: «Jesus». Predicado: «chorou».
+x No princípio, criou Deus os céus e a terra [GEN.1.1] :: Sujeito: «Deus», depois do verbo. O resto é o predicado. | In the beginning God created the heavens and the earth. Subject: "Deus", after the verb. The rest is the predicate. | En el principio creó Dios los cielos y la tierra. Sujeto: «Deus», después del verbo. El resto es el predicado.
+x a bondade e a misericórdia me seguirão [PSA.23.6] :: Sujeito composto, com dois núcleos: «bondade» e «misericórdia». | Goodness and mercy will follow me. Compound subject with two heads: "bondade" and "misericórdia". | La bondad y la misericordia me seguirán. Sujeto compuesto, con dos núcleos: «bondade» y «misericórdia».
+t Ache o sujeito | Find the subject | Encuentra el sujeto
+h Oração | Clause | Oración || Sujeito | Subject | Sujeto || Tipo | Type | Tipo
+- Jesus chorou. || Jesus || simples | simple | simple
+- Disse Deus: Haja luz. || Deus || simples, depois do verbo | simple, after the verb | simple, después del verbo
+- O céu e a terra passarão. || o céu e a terra || composto | compound | compuesto
+- Pequei contra o céu. || (eu) || oculto | understood | oculto
+? Em {perto está o Senhor}, qual é o sujeito? | In {perto está o Senhor} "the Lord is near", what is the subject? | En {perto está o Senhor} «cerca está el Señor», ¿cuál es el sujeto? :: o Senhor ;; perto ;; está :: Quem está perto? {o Senhor}. Ele vem depois do verbo, mas o verbo concorda com ele. | Who is near? {o Senhor}. It comes after the verb, but the verb agrees with it. | ¿Quién está cerca? {o Senhor}. Va después del verbo, pero el verbo concuerda con él.
+_ O sujeito oculto de {cremos em Deus} é o pronome ___. | The understood subject of {cremos em Deus} "we believe in God" is the pronoun ___. | El sujeto oculto de {cremos em Deus} «creemos en Dios» es el pronombre ___. :: nós :: Olhe a terminação {-mos}. | Look at the ending {-mos}. | Mira la terminación {-mos}. :: A desinência {-mos} é da primeira pessoa do plural. | The ending {-mos} is first person plural. | La desinencia {-mos} es de la primera persona del plural.
+? O sujeito de {a fé e o amor permanecem} é: | The subject of {a fé e o amor permanecem} "faith and love remain" is: | El sujeto de {a fé e o amor permanecem} «la fe y el amor permanecen» es: :: composto | compound | compuesto ;; simples | simple | simple ;; oculto | understood | oculto :: Há dois núcleos, {fé} e {amor}, e o verbo vai ao plural. | There are two heads, {fé} and {amor}, and the verb is plural. | Hay dos núcleos, {fé} y {amor}, y el verbo va en plural.
+& Ligue a oração ao seu sujeito. | Match the clause with its subject. | Une la oración con su sujeto. :: Disse Deus. = Deus ;; Chegaram os pastores. = os pastores ;; Creio na promessa. = eu, oculto | eu, understood | eu, oculto ;; Vieste cedo. = tu, oculto | tu, understood | tu, oculto :: Nas duas últimas, só a terminação do verbo mostra a pessoa. | In the last two, only the verb ending shows the person. | En las dos últimas, solo la terminación del verbo muestra la persona.
+
+# Os outros termos da oração | The other parts of the clause | Los otros términos de la oración
+~ Deus amou o mundo. Eu sou a luz.
+@ termos
+% JHN.3.16, JHN.8.12, JHN.1.3
+<pt
+Dentro do sujeito e do predicado há termos menores. Uns completam um sentido que ficaria em aberto; outros só acrescentam informação.
+
+## O que completa o verbo
+
+O objeto direto se liga ao verbo sem preposição: {Deus amou o mundo}. O objeto indireto se liga com preposição: {creio em Deus}.
+
+## Depois do verbo de ligação
+
+{ser}, {estar}, {parecer} e {ficar} podem ligar o sujeito a uma característica. Essa característica se chama {predicativo do sujeito}: {Deus é amor}.
+
+## Outros complementos
+
+O complemento nominal completa um nome: {o amor a Deus}. O agente da passiva diz quem faz a ação quando o sujeito a recebe: {o mundo foi feito por ele}.
+
+## Os acessórios
+
+O {adjunto adnominal} acompanha um substantivo: {o bom Pastor}. O adjunto adverbial dá a circunstância: {ele voltou cedo}. O aposto explica um nome: {Davi, o rei, cantou}.
+
+## O vocativo
+
+Chama alguém e fica fora do sujeito e do predicado: {Pai, pequei}.
+>
+<en
+Inside the subject and the predicate there are smaller parts. Some complete a meaning that would be left open; others only add information.
+
+## What completes the verb
+
+The direct object joins the verb without a preposition: {Deus amou o mundo} "God loved the world". The indirect object joins it with a preposition: {creio em Deus} "I believe in God".
+
+## After a linking verb
+
+{ser} and {estar} "to be", {parecer} "to seem" and {ficar} "to become" can link the subject to a description. That description is the subject complement, in Portuguese {predicativo do sujeito}: {Deus é amor} "God is love".
+
+## Other complements
+
+The noun complement completes a noun: {o amor a Deus} "love for God". The agent says who does the action when the subject receives it: {o mundo foi feito por ele} "the world was made by him".
+
+## The accessory parts
+
+The noun modifier, {adjunto adnominal}, goes with a noun: {o bom Pastor} "the good Shepherd". The adverbial gives the circumstance: {ele voltou cedo} "he came back early". The apposition explains a noun: {Davi, o rei, cantou} "David, the king, sang".
+
+## The vocative
+
+It calls someone and stands outside subject and predicate: {Pai, pequei} "Father, I have sinned".
+>
+<es
+Dentro del sujeto y del predicado hay términos menores. Unos completan un sentido que quedaría abierto; otros solo añaden información.
+
+## Lo que completa el verbo
+
+El objeto directo se une al verbo sin preposición: {Deus amou o mundo} «Dios amó al mundo». El objeto indirecto se une con preposición: {creio em Deus} «creo en Dios». En portugués, el objeto directo de persona suele ir sin la preposición «a».
+
+## Después del verbo copulativo
+
+{ser}, {estar}, {parecer} «parecer» y {ficar} «quedar» pueden unir el sujeto a una característica. Esa característica se llama {predicativo do sujeito}, el atributo de la gramática española: {Deus é amor} «Dios es amor».
+
+## Otros complementos
+
+El complemento nominal completa un nombre: {o amor a Deus} «el amor a Dios». El agente de la pasiva dice quién hace la acción cuando el sujeto la recibe: {o mundo foi feito por ele} «el mundo fue hecho por él».
+
+## Los accesorios
+
+El {adjunto adnominal} acompaña a un sustantivo: {o bom Pastor} «el buen Pastor». El adjunto adverbial, o complemento circunstancial, da la circunstancia: {ele voltou cedo} «volvió temprano». La aposición explica un nombre: {Davi, o rei, cantou} «David, el rey, cantó».
+
+## El vocativo
+
+Llama a alguien y queda fuera del sujeto y del predicado: {Pai, pequei} «Padre, pequé».
+>
+v objeto: termo que completa o verbo | object | objeto
+v complemento: termo que completa outro | complement | complemento
+v predicativo: característica ligada ao sujeito | subject complement | predicativo, atributo
+v adjunto: termo que acrescenta informação | modifier | adjunto
+v aposto: termo que explica um nome | apposition | aposición
+v vocativo: termo que chama alguém | vocative | vocativo
+v amou=amar: teve amor por | loved | amó
+v mundo: a terra e os seus habitantes | world | mundo
+v cedo: antes da hora | early | temprano
+r Sem preposição: objeto direto. Com preposição pedida pelo verbo: objeto indireto. | No preposition: direct object. With a preposition the verb requires: indirect object. | Sin preposición: objeto directo. Con preposición pedida por el verbo: objeto indirecto.
+r Depois de verbo de ligação vem o predicativo, não o objeto. | After a linking verb comes the subject complement, not an object. | Después del verbo copulativo va el predicativo, no el objeto.
+r Integrantes completam; acessórios acrescentam. O vocativo fica à parte. | Integral parts complete; accessory parts add. The vocative stands apart. | Los integrantes completan; los accesorios añaden. El vocativo queda aparte.
+n {estar} nem sempre liga | {estar} does not always link | {estar} no siempre une :: Em {o espírito está pronto}, {estar} é verbo de ligação e {pronto} é predicativo. Em {o livro está na mesa}, {na mesa} indica lugar: é adjunto adverbial. | In {o espírito está pronto} "the spirit is ready", {estar} is a linking verb and {pronto} is the subject complement. In {o livro está na mesa} "the book is on the table", {na mesa} shows place: it is an adverbial. | En {o espírito está pronto} «el espíritu está pronto», {estar} es verbo copulativo y {pronto} es predicativo. En {o livro está na mesa} «el libro está en la mesa», {na mesa} indica lugar: es adjunto adverbial.
+x Deus amou o mundo [JHN.3.16] :: «O mundo» completa «amou» sem preposição: objeto direto. | God loved the world. "O mundo" completes "amou" without a preposition: direct object. | Dios amó al mundo. «O mundo» completa «amou» sin preposición: objeto directo.
+x Eu sou a luz do mundo [JHN.8.12] :: «A luz do mundo» vem depois de verbo de ligação: predicativo do sujeito. | I am the light of the world. "A luz do mundo" follows a linking verb: subject complement. | Yo soy la luz del mundo. «A luz do mundo» va después de un verbo copulativo: predicativo del sujeto.
+x Todas as coisas foram feitas por ele [JHN.1.3] :: O sujeito «todas as coisas» recebe a ação; «por ele» é o agente da passiva. | All things were made by him. The subject "todas as coisas" receives the action; "por ele" is the agent. | Todas las cosas fueron hechas por él. El sujeto «todas as coisas» recibe la acción; «por ele» es el agente de la pasiva.
+t Os termos num exemplo | The parts, one example each | Los términos en un ejemplo
+h Termo | Part | Término || Exemplo | Example | Ejemplo || Palavras | Words | Palabras
+- objeto direto | direct object | objeto directo || Deus amou o mundo. || o mundo
+- objeto indireto | indirect object | objeto indirecto || Creio em Deus. || em Deus
+- predicativo do sujeito | subject complement | predicativo del sujeto || Deus é amor. || amor
+- complemento nominal | noun complement | complemento nominal || o amor a Deus || a Deus
+- agente da passiva | agent | agente de la pasiva || O mundo foi feito por ele. || por ele
+- adjunto adnominal | noun modifier | adjunto adnominal || o bom Pastor || o, bom
+- adjunto adverbial | adverbial | adjunto adverbial || Ele voltou cedo. || cedo
+- aposto | apposition | aposición || Davi, o rei, cantou. || o rei
+? Em {creio em Deus}, {em Deus} é: | In {creio em Deus}, {em Deus} is: | En {creio em Deus}, {em Deus} es: :: objeto indireto | indirect object | objeto indirecto ;; objeto direto | direct object | objeto directo ;; sujeito | subject | sujeto :: Completa o verbo com a preposição {em}. O sujeito é {eu}, oculto. | It completes the verb with the preposition {em}. The subject is {eu}, understood. | Completa el verbo con la preposición {em}. El sujeto es {eu}, oculto.
+_ Troque {a luz} por um pronome: {Deus criou a luz}, «Deus ___ criou». | Replace {a luz} with a pronoun: {Deus criou a luz} "God created light", "Deus ___ criou". | Cambia {a luz} por un pronombre: {Deus criou a luz} «Dios creó la luz», «Deus ___ criou». :: a :: Objeto direto, feminino, singular. | Direct object, feminine, singular. | Objeto directo, femenino, singular. :: O objeto direto feminino singular é retomado pelo pronome {a}. | A feminine singular direct object is taken up by the pronoun {a}. | El objeto directo femenino singular se retoma con el pronombre {a}.
+? Em {Deus é amor}, {amor} é: | In {Deus é amor}, {amor} is: | En {Deus é amor}, {amor} es: :: predicativo do sujeito | subject complement | predicativo del sujeto ;; objeto direto | direct object | objeto directo ;; adjunto adverbial | adverbial | adjunto adverbial :: {é} é verbo de ligação: une {Deus} ao que se diz dele. | {é} is a linking verb: it joins {Deus} to what is said about him. | {é} es verbo copulativo: une {Deus} con lo que se dice de él.
+& Que termo está entre parênteses? | What part is in brackets? | ¿Qué término está entre paréntesis? :: (Pai), pequei. = vocativo | vocative | vocativo ;; Davi, (o rei), cantou. = aposto | apposition | aposición ;; A luz foi feita (por Deus). = agente da passiva | agent | agente de la pasiva ;; Ele voltou (cedo). = adjunto adverbial | adverbial | adjunto adverbial :: O vocativo chama; o aposto explica; o agente faz a ação; o adjunto dá a circunstância. | The vocative calls; the apposition explains; the agent does the action; the adverbial gives the circumstance. | El vocativo llama; la aposición explica; el agente hace la acción; el adjunto da la circunstancia.
+
+# A concordância | Agreement | La concordancia
+~ as santas obras, eles herdarão
+@ flex
+% MAT.5.5, MAT.5.14, PSA.23.4
+<pt
+Concordar é tomar a mesma forma. Há dois casos: palavras que acompanham o nome e o verbo que acompanha o sujeito.
+
+## A concordância nominal
+
+Artigo, adjetivo, pronome e numeral tomam o gênero e o número do substantivo: {as santas obras}, {os meus dois filhos}. Quando um adjetivo se refere a dois nomes de gêneros diferentes, o plural é masculino: {o pai e a mãe estão cansados}.
+
+## A concordância verbal
+
+O verbo toma a pessoa e o número do sujeito: {eu creio}, {tu crês}, {eles creem}. O que vale é o núcleo: em {a voz dos profetas ecoa}, o núcleo é {voz}, singular.
+
+## Sujeito composto
+
+Antes do verbo, pede plural: {o céu e a terra passarão}. Depois do verbo, aceita o plural ou a concordância com o núcleo mais próximo: {passarão o céu e a terra} ou {passará o céu e a terra}.
+
+## O coletivo
+
+{povo} e {multidão} indicam muitos, mas são singulares: {o povo creu}.
+>
+<en
+To agree is to take the same form. There are two cases: words that go with the noun, and the verb that goes with the subject.
+
+## Noun agreement
+
+Article, adjective, pronoun and numeral take the gender and number of the noun: {as santas obras} "the holy works", {os meus dois filhos} "my two sons". English adjectives do not change; Portuguese ones do. When an adjective refers to two nouns of different genders, the plural is masculine: {o pai e a mãe estão cansados} "the father and the mother are tired".
+
+## Verb agreement
+
+The verb takes the person and number of the subject: {eu creio} "I believe", {tu crês} "you believe", {eles creem} "they believe". What counts is the head: in {a voz dos profetas ecoa} "the voice of the prophets echoes", the head is {voz}, singular.
+
+## Compound subject
+
+Before the verb it calls for the plural: {o céu e a terra passarão} "heaven and earth will pass away". After the verb it accepts the plural or agreement with the nearest head: {passarão o céu e a terra} or {passará o céu e a terra}.
+
+## Collectives
+
+{povo} "people" and {multidão} "crowd" refer to many but are singular: {o povo creu} "the people believed".
+>
+<es
+Concordar es tomar la misma forma. Hay dos casos: palabras que acompañan al nombre y el verbo que acompaña al sujeto.
+
+## La concordancia nominal
+
+Artículo, adjetivo, pronombre y numeral toman el género y el número del sustantivo: {as santas obras} «las santas obras», {os meus dois filhos} «mis dos hijos». Cuando un adjetivo se refiere a dos nombres de géneros distintos, el plural es masculino: {o pai e a mãe estão cansados} «el padre y la madre están cansados».
+
+## La concordancia verbal
+
+El verbo toma la persona y el número del sujeto: {eu creio} «yo creo», {tu crês} «tú crees», {eles creem} «ellos creen». Lo que vale es el núcleo: en {a voz dos profetas ecoa} «la voz de los profetas resuena», el núcleo es {voz}, singular.
+
+## Sujeto compuesto
+
+Antes del verbo pide plural: {o céu e a terra passarão} «el cielo y la tierra pasarán». Después del verbo acepta el plural o la concordancia con el núcleo más cercano: {passarão o céu e a terra} o {passará o céu e a terra}.
+
+## El colectivo
+
+{povo} «pueblo» y {multidão} «multitud» indican muchos, pero son singulares: {o povo creu} «el pueblo creyó».
+>
+v concordância: igualdade de forma entre termos | agreement | concordancia
+v gênero: masculino ou feminino | gender | género
+v número: singular ou plural | number | número
+v povo: conjunto de pessoas de um lugar | people | pueblo
+v multidão: grande número de pessoas | crowd | multitud
+v santas=santo: consagradas, puras | holy | santas
+v vara: haste de madeira | rod | vara
+v cajado: bastão do pastor | staff | cayado
+v consolam=consolar: dão conforto | comfort | consuelan
+r O que acompanha o nome toma o gênero e o número dele. | What goes with the noun takes its gender and number. | Lo que acompaña al nombre toma su género y su número.
+r O verbo concorda com o núcleo do sujeito. | The verb agrees with the head of the subject. | El verbo concuerda con el núcleo del sujeto.
+r Sujeito composto antes do verbo: verbo no plural. | Compound subject before the verb: plural verb. | Sujeto compuesto antes del verbo: verbo en plural.
+n Pessoas diferentes | Different persons | Personas distintas :: Se o sujeito composto inclui {eu}, o verbo vai para «nós»: {tu e eu cremos}, {meu pai e eu cremos}. | If the compound subject includes {eu}, the verb takes the "we" form: {tu e eu cremos} "you and I believe", {meu pai e eu cremos} "my father and I believe". | Si el sujeto compuesto incluye {eu}, el verbo va en la forma de «nosotros»: {tu e eu cremos} «tú y yo creemos», {meu pai e eu cremos} «mi padre y yo creemos».
+x a tua vara e o teu cajado me consolam [PSA.23.4] :: Sujeito composto, verbo no plural. Cada possessivo concorda com o seu nome. | Your rod and your staff comfort me. Compound subject, plural verb. Each possessive agrees with its own noun. | Tu vara y tu cayado me consuelan. Sujeto compuesto, verbo en plural. Cada posesivo concuerda con su nombre.
+x eles herdarão a terra [MAT.5.5] :: «Eles» é terceira pessoa do plural, e «herdarão» também. | They will inherit the earth. "Eles" is third person plural, and so is "herdarão". | Ellos heredarán la tierra. «Eles» es tercera persona del plural, y «herdarão» también.
+x Vós sois a luz do mundo [MAT.5.14] :: «Sois» concorda com «vós», não com «a luz». | You are the light of the world. "Sois" agrees with "vós", not with "a luz". | Vosotros sois la luz del mundo. «Sois» concuerda con «vós», no con «a luz».
+t {crer} com cada sujeito | {crer} with each subject | {crer} con cada sujeto
+h Sujeito | Subject | Sujeto || Presente | Present | Presente || Passado | Past | Pasado
+- eu || creio || cri
+- tu || crês || creste
+- ele, o povo || crê || creu
+- nós || cremos || cremos
+- vós || credes || crestes
+- eles || creem || creram
+? Complete: «O povo ___ na promessa.» | Complete: "O povo ___ na promessa" ("The people believed in the promise"). | Completa: «O povo ___ na promessa» («El pueblo creyó en la promesa»). :: creu ;; creram ;; creste :: {povo} indica muitas pessoas, mas é um nome no singular. | {povo} refers to many people but is a singular noun. | {povo} indica muchas personas, pero es un nombre en singular.
+_ Ponha {santo} na forma certa: «as ___ obras». | Put {santo} in the right form: "as ___ obras" ("the holy works"). | Pon {santo} en la forma correcta: «as ___ obras» («las santas obras»). :: santas :: O nome {obras} é feminino plural. | The noun {obras} is feminine plural. | El nombre {obras} es femenino plural. :: O adjetivo toma o gênero e o número de {obras}. | The adjective takes the gender and number of {obras}. | El adjetivo toma el género y el número de {obras}.
+? Complete: «O pai e a mãe estão ___.» | Complete: "O pai e a mãe estão ___" ("The father and the mother are tired"). | Completa: «O pai e a mãe estão ___» («El padre y la madre están cansados»). :: cansados ;; cansadas ;; cansada :: Com um nome masculino e um feminino, o adjetivo fica no masculino plural. | With one masculine and one feminine noun, the adjective is masculine plural. | Con un nombre masculino y uno femenino, el adjetivo queda en masculino plural.
+& Ligue o sujeito ao verbo. | Match the subject with the verb. | Une el sujeto con el verbo. :: eu = creio ;; tu = crês ;; o povo = crê ;; os discípulos = creem :: Cada forma traz a pessoa e o número do seu sujeito. | Each form carries the person and number of its subject. | Cada forma lleva la persona y el número de su sujeto.
+
+# A regência | Verbs and their prepositions | El régimen
+~ obedecer ao pai, crer em Deus
+@ reg
+% MRK.4.41, JHN.1.14, GEN.1.28
+<pt
+Regência é a relação entre uma palavra e o termo que a completa. A pergunta é: com preposição ou sem? E qual?
+
+## O verbo
+
+O intransitivo não pede complemento: {Jesus chorou}. O transitivo direto pede objeto sem preposição: {ouvir a voz}. O transitivo indireto pede preposição: {crer em Deus}, {obedecer ao pai}, {precisar de ajuda}. Alguns pedem os dois objetos: {dar o pão aos pobres}.
+
+## O pronome muda também
+
+O objeto direto de terceira pessoa é {o}, {a}: {ouço-o}. O indireto com {a} costuma ser {lhe}: {obedeço-lhe}. Com outras preposições usa-se {ele}: {creio nele}, {preciso dele}. A preposição se junta ao pronome; na escrita não se usa {em ele}.
+
+## O nome
+
+Nomes e adjetivos também têm regência: {obediência a}, {confiança em}, {cheio de}, {fiel a}. Muitos seguem o verbo da mesma família: {obedecer a}, {obediência a}.
+>
+<en
+Government is the relation between a word and the part that completes it. The question is: with a preposition or without? And which one?
+
+## The verb
+
+An intransitive verb needs no complement: {Jesus chorou} "Jesus wept". A direct transitive verb takes an object without a preposition: {ouvir a voz} "to hear the voice". An indirect transitive verb requires one: {crer em Deus} "to believe in God", {obedecer ao pai} "to obey the father", {precisar de ajuda} "to need help". The match with English is not exact: "obey" and "need" take no preposition. Some verbs take both objects: {dar o pão aos pobres} "to give the bread to the poor".
+
+## The pronoun changes too
+
+The third person direct object is {o}, {a}: {ouço-o} "I hear him". The indirect one with {a} is usually {lhe}: {obedeço-lhe} "I obey him". With other prepositions use {ele}: {creio nele} "I believe in him", {preciso dele} "I need him". The preposition merges with the pronoun; in writing {em ele} is not used.
+
+## The noun
+
+Nouns and adjectives also have their prepositions: {obediência a} "obedience to", {confiança em} "trust in", {cheio de} "full of", {fiel a} "faithful to". Many follow the verb of the same family: {obedecer a}, {obediência a}.
+>
+<es
+El régimen es la relación entre una palabra y el término que la completa. La pregunta es: ¿con preposición o sin ella? ¿Y cuál?
+
+## El verbo
+
+El intransitivo no pide complemento: {Jesus chorou} «Jesús lloró». El transitivo directo pide objeto sin preposición: {ouvir a voz} «oír la voz». El transitivo indirecto pide preposición: {crer em Deus} «creer en Dios», {obedecer ao pai} «obedecer al padre», {precisar de ajuda} «necesitar ayuda». No siempre coincide con el español: «necesitar» suele ir sin preposición. Algunos piden los dos objetos: {dar o pão aos pobres} «dar el pan a los pobres».
+
+## El pronombre cambia también
+
+El objeto directo de tercera persona es {o}, {a}: {ouço-o} «lo oigo». El indirecto con {a} suele ser {lhe}: {obedeço-lhe} «le obedezco». Con otras preposiciones se usa {ele}: {creio nele} «creo en él», {preciso dele} «lo necesito». La preposición se junta con el pronombre; en la escritura no se usa {em ele}.
+
+## El nombre
+
+Nombres y adjetivos también tienen régimen: {obediência a} «obediencia a», {confiança em} «confianza en», {cheio de} «lleno de», {fiel a} «fiel a». Muchos siguen al verbo de la misma familia: {obedecer a}, {obediência a}.
+>
+v regência: relação entre um termo e o seu complemento | government | régimen
+v obedecer: fazer o que é mandado | to obey | obedecer
+v crer: ter fé, acreditar | to believe | creer
+v precisar: ter necessidade | to need | necesitar
+v confiança: segurança posta em alguém | trust | confianza
+v cheio: repleto | full | lleno
+v fiel: leal, constante | faithful | fiel
+v graça: favor dado sem mérito | grace | gracia
+v abençoou=abençoar: deu a bênção | blessed | bendijo
+r Transitivo direto: sem preposição, pronome {o}, {a}. | Direct transitive: no preposition, pronoun {o}, {a}. | Transitivo directo: sin preposición, pronombre {o}, {a}.
+r Transitivo indireto com {a}: em geral, pronome {lhe}. | Indirect transitive with {a}: usually the pronoun {lhe}. | Transitivo indirecto con {a}: en general, pronombre {lhe}.
+r {em} + {ele} dá {nele}; {de} + {ele} dá {dele}. | {em} + {ele} gives {nele}; {de} + {ele} gives {dele}. | {em} + {ele} da {nele}; {de} + {ele} da {dele}.
+n {amar a Deus} | {amar a Deus} | {amar a Deus} :: {amar} é transitivo direto: {amar o próximo}. Com {Deus}, porém, costuma aparecer {a}: {amar a Deus}. O verbo não mudou; é um objeto direto preposicionado, usado por reverência ou clareza. | {amar} is a direct transitive verb: {amar o próximo} "to love one's neighbour". With {Deus}, however, {a} often appears: {amar a Deus} "to love God". The verb has not changed; it is a direct object with a preposition, used for reverence or clarity. | {amar} es transitivo directo: {amar o próximo} «amar al prójimo». Con {Deus}, sin embargo, suele aparecer {a}: {amar a Deus} «amar a Dios». El verbo no cambió; es un objeto directo con preposición, usado por reverencia o claridad.
+x até o vento e o mar lhe obedecem [MRK.4.41] :: Quem obedece, obedece a alguém: por isso «lhe», objeto indireto. | Even the wind and the sea obey him. In Portuguese one obeys "to" someone, hence "lhe", indirect object. | Hasta el viento y el mar le obedecen. Quien obedece, obedece a alguien: por eso «lhe», objeto indirecto.
+x Deus os abençoou [GEN.1.28] :: «Abençoar» é transitivo direto: por isso «os». | God blessed them. "Abençoar" is a direct transitive verb, hence "os". | Dios los bendijo. «Abençoar» es transitivo directo: por eso «os».
+x cheio de graça e de verdade [JHN.1.14] :: O adjetivo «cheio» pede «de». | Full of grace and truth. The adjective "cheio" requires "de". | Lleno de gracia y de verdad. El adjetivo «cheio» pide «de».
+t Regências frequentes | Common patterns | Regímenes frecuentes
+h Palavra | Word | Palabra || Preposição | Preposition | Preposición || Exemplo | Example | Ejemplo
+- ouvir || nenhuma | none | ninguna || ouvir a voz
+- obedecer || a || obedecer ao Senhor
+- crer || em || crer nele
+- precisar || de || precisar de paz
+- cheio || de || cheio de alegria
+- fiel || a || fiel à promessa
+? Complete: «Os filhos obedecem ___ pais.» | Complete: "Os filhos obedecem ___ pais" ("The children obey their parents"). | Completa: «Os filhos obedecem ___ pais» («Los hijos obedecen a los padres»). :: aos ;; dos ;; nos :: {obedecer} pede {a}, e {a} + {os} dá {aos}. | {obedecer} requires {a}, and {a} + {os} gives {aos}. | {obedecer} pide {a}, y {a} + {os} da {aos}.
+_ Junte {em} + {ele}: «Conheço Jesus e creio ___.» | Join {em} + {ele}: "Conheço Jesus e creio ___" ("I know Jesus and believe in him"). | Junta {em} + {ele}: «Conheço Jesus e creio ___» («Conozco a Jesús y creo en él»). :: nele :: É o masculino de {nela}. | It is the masculine of {nela}. | Es el masculino de {nela}. :: Na escrita, {em} se une ao pronome {ele}. | In writing, {em} merges with the pronoun {ele}. | En la escritura, {em} se une al pronombre {ele}.
+? Complete: «cheio ___ graça». | Complete: "cheio ___ graça" ("full of grace"). | Completa: «cheio ___ graça» («lleno de gracia»). :: de ;; em ;; a :: A preposição que {cheio} pede é {de}. | The preposition {cheio} requires is {de}. | La preposición que pide {cheio} es {de}.
+& Ligue o verbo à sua regência usual. | Match the verb with its usual pattern. | Une el verbo con su régimen usual. :: ouvir = sem preposição | no preposition | sin preposición ;; obedecer = com «a» | with "a" | con «a» ;; crer = com «em» | with "em" | con «em» ;; precisar = com «de» | with "de" | con «de» :: Cada verbo pede o seu complemento do seu modo; convém aprender os dois juntos. | Each verb takes its complement in its own way; it is best to learn both together. | Cada verbo pide su complemento a su modo; conviene aprender los dos juntos.
+
+# O lugar do pronome | Where the pronoun goes | El lugar del pronombre
+~ não me deixes, guia-me, levantar-me-ei
+@ reg
+% MAT.6.11-13, LUK.15.18
+<pt
+Os pronomes {me}, {te}, {se}, {o}, {lhe}, {nos} e {vos} não têm acento próprio e se apoiam no verbo. Podem ocupar três lugares.
+
+## Próclise: antes do verbo
+
+Certas palavras puxam o pronome para antes. São as negações, {não me deixes}; muitos advérbios, {hoje te vi}; os relativos, {o Deus que me guia}; as conjunções como {quando} e {porque}; e pronomes como {ninguém} e {quem}: {ninguém o viu}.
+
+## Ênclise: depois do verbo
+
+Na escrita formal, o período não começa com esse pronome. Por isso, {guia-me}, {dá-nos}. No Brasil, a fala começa livremente com ele: {me dá um pão}.
+
+## Mesóclise: no meio do verbo
+
+Só ocorre no futuro do presente e no futuro do pretérito, quando nada puxa o pronome: {levantar-me-ei}, {dar-lhe-ia}. É rara hoje, mas comum na Bíblia de Almeida. No futuro não se usa a ênclise.
+>
+<en
+The pronouns {me}, {te}, {se}, {o}, {lhe}, {nos} and {vos} have no stress of their own and lean on the verb. They can stand in three places.
+
+## Proclisis: before the verb
+
+Certain words draw the pronoun forward. They are negatives, {não me deixes} "do not leave me"; many adverbs, {hoje te vi} "today I saw you"; relatives, {o Deus que me guia} "the God who guides me"; conjunctions such as {quando} "when" and {porque} "because"; and pronouns such as {ninguém} "nobody" and {quem} "who": {ninguém o viu} "nobody saw him".
+
+## Enclisis: after the verb
+
+In formal writing a sentence does not begin with this pronoun. Hence {guia-me} "he guides me", {dá-nos} "give us". In Brazil, speech freely begins with it: {me dá um pão} "give me some bread".
+
+## Mesoclisis: inside the verb
+
+It occurs only in the future and the conditional, when nothing draws the pronoun forward: {levantar-me-ei} "I will get up", {dar-lhe-ia} "I would give him". It is rare today but common in the Almeida Bible. Enclisis is not used in these tenses.
+>
+<es
+Los pronombres {me}, {te}, {se}, {o}, {lhe}, {nos} y {vos} no tienen acento propio y se apoyan en el verbo. Pueden ocupar tres lugares.
+
+## Próclisis: antes del verbo
+
+Ciertas palabras atraen el pronombre antes del verbo. Son las negaciones, {não me deixes} «no me dejes»; muchos adverbios, {hoje te vi} «hoy te vi»; los relativos, {o Deus que me guia} «el Dios que me guía»; las conjunciones como {quando} «cuando» y {porque} «porque»; y pronombres como {ninguém} «nadie» y {quem} «quien»: {ninguém o viu} «nadie lo vio».
+
+## Énclisis: después del verbo
+
+En la escritura formal, el período no empieza con ese pronombre. Por eso, {guia-me} «me guía», {dá-nos} «danos». En español «me guía» es normal al comienzo; en portugués escrito, no. En Brasil, el habla empieza libremente con él: {me dá um pão} «dame un pan».
+
+## Mesóclisis: dentro del verbo
+
+Solo ocurre en el futuro y en el condicional, cuando nada atrae el pronombre: {levantar-me-ei} «me levantaré», {dar-lhe-ia} «le daría». Es rara hoy, pero común en la Biblia de Almeida. En esos tiempos no se usa la énclisis.
+>
+v próclise: pronome antes do verbo | proclisis | próclisis
+v ênclise: pronome depois do verbo | enclisis | énclisis
+v mesóclise: pronome no meio do verbo | mesoclisis | mesóclisis
+v deixes=deixar: abandones | leave | dejes
+v induzas=induzir: leves, conduzas | lead | induzcas
+v levantar: pôr de pé | to raise | levantar
+v pão: alimento de farinha assada | bread | pan
+v livra=livrar: liberta, salva | deliver | libra
+r Negação, relativo, conjunção subordinativa e indefinido puxam o pronome para antes. | Negatives, relatives, subordinating conjunctions and indefinites draw the pronoun before the verb. | Negación, relativo, conjunción subordinante e indefinido atraen el pronombre antes del verbo.
+r Na escrita formal, não comece o período com {me}, {te}, {se}, {o}, {lhe}. | In formal writing, do not begin a sentence with {me}, {te}, {se}, {o}, {lhe}. | En la escritura formal, no empieces el período con {me}, {te}, {se}, {o}, {lhe}.
+r A mesóclise só existe nos dois futuros do indicativo. | Mesoclisis exists only in the future and the conditional. | La mesóclisis solo existe en el futuro y en el condicional.
+n Não é mesóclise | Not mesoclisis | No es mesóclisis :: {falar-me} tem o pronome depois do infinitivo: é ênclise. {ele me deu} tem o pronome antes: é próclise. Na mesóclise há sempre um pedaço do verbo de cada lado: {falar-me-á}. | {falar-me} "to speak to me" has the pronoun after the infinitive: it is enclisis. {ele me deu} "he gave me" has it before: it is proclisis. In mesoclisis there is always a piece of the verb on each side: {falar-me-á} "he will speak to me". | {falar-me} «hablarme» tiene el pronombre después del infinitivo: es énclisis. {ele me deu} «él me dio» lo tiene antes: es próclisis. En la mesóclisis hay siempre un trozo del verbo a cada lado: {falar-me-á} «me hablará».
+x O pão nosso de cada dia dá-nos hoje [MAT.6.11] :: Ênclise: «nos» vem depois de «dá». | Give us today our daily bread. Enclisis: "nos" comes after "dá". | Danos hoy nuestro pan de cada día. Énclisis: «nos» va después de «dá».
+x não nos induzas à tentação [MAT.6.13] :: Próclise: a negação «não» puxa «nos» para antes. | Do not lead us into temptation. Proclisis: the negative "não" draws "nos" forward. | No nos induzcas a la tentación. Próclisis: la negación «não» atrae «nos» antes del verbo.
+x Levantar-me-ei, e irei ter com meu pai [LUK.15.18] :: Mesóclise: «me» fica entre «levantar» e «ei». | I will get up and go to my father. Mesoclisis: "me" stands between "levantar" and "ei". | Me levantaré e iré a mi padre. Mesóclisis: «me» queda entre «levantar» y «ei».
+t As três posições | The three positions | Las tres posiciones
+h Posição | Position | Posición || Lugar | Place | Lugar || Exemplo | Example | Ejemplo
+- próclise | proclisis | próclisis || antes | before | antes || Ninguém o viu.
+- mesóclise | mesoclisis | mesóclisis || no meio | inside | en medio || Dar-lhe-ei a coroa.
+- ênclise | enclisis | énclisis || depois | after | después || Guia-me.
+? Qual frase segue a norma da escrita? | Which sentence follows written usage? | ¿Qué frase sigue la norma escrita? :: Não me deixes. ;; Não deixes-me. ;; Me não deixes. :: {não} puxa o pronome para antes do verbo. | {não} draws the pronoun before the verb. | {não} atrae el pronombre antes del verbo.
+_ Complete com o pronome que corresponde a {nós}: «Livra-___ do mal.» | Complete with the pronoun that corresponds to {nós} "we": "Livra-___ do mal" ("Deliver us from evil"). | Completa con el pronombre que corresponde a {nós} «nosotros»: «Livra-___ do mal» («Líbranos del mal»). :: nos :: Escreve-se sem acento. | It is written without an accent. | Se escribe sin acento. :: {nós} é forma de sujeito. O complemento é {nos}, sem acento. | {nós} is the subject form. The object is {nos}, without an accent. | {nós} es forma de sujeto. El complemento es {nos}, sin acento.
+? No começo do período, com o futuro, a escrita formal pede: | At the start of a sentence, with the future, formal writing requires: | Al comienzo del período, con el futuro, la escritura formal pide: :: Dir-te-ei a verdade. ;; Te direi a verdade. ;; Direi-te a verdade. :: O pronome não abre o período nem vem depois do futuro: fica no meio. | The pronoun neither opens the sentence nor follows a future form: it goes inside. | El pronombre no abre el período ni va después del futuro: queda en medio.
+& Ligue o exemplo à posição do pronome. | Match the example with the position of the pronoun. | Une el ejemplo con la posición del pronombre. :: Guia-me. = ênclise | enclisis | énclisis ;; Ninguém me viu. = próclise | proclisis | próclisis ;; Levantar-me-ei. = mesóclise | mesoclisis | mesóclisis :: Veja se o pronome está depois, antes ou no meio do verbo. | See whether the pronoun is after, before or inside the verb. | Mira si el pronombre está después, antes o en medio del verbo.

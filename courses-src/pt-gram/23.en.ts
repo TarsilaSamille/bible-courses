@@ -2,220 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 23,
-  section: T('Meaning and subordination'),
-  title: T('Semantics'),
-  subtitle: T('Meaning, relations and ambiguity'),
-  body: C(`**Overview.** {Polysemy} gathers related senses: in {o Verbo}, the sense goes from {spoken word} to {revelação}, and the relation between them is historical.
+  title: T('The meaning of words'),
+  subtitle: T('luz e trevas, cela e sela'),
+  section: T('Meaning and subordinate clauses'),
+  bibleRef: ['LUK.15.12', 'LUK.1.35', 'JHN.1.5'],
+  body: C(`Semantics studies meaning. Words are related by what they mean and also by how they sound.
 
-**Rule 1.** {Homonymy} gathers independent senses with the same form: {banco} is the institution and also the seat, and there is no relation between the two senses.
+## By meaning
 
-**Rule 2.** {Paronymy} resembles forms and separates senses: {iminente} and {imigrante} look alike and say nothing of each other, and that is the criterion that separates paronymy from polysemy.
+Synonyms have a similar meaning: {alegria} "joy", {júbilo} "jubilation". Antonyms have opposite meanings: {luz} "light", {trevas} "darkness". A general noun includes particular ones: {animal} "animal" includes {ovelha} "sheep".
 
-**Rule 3.** Interpretation depends on {context}: in {No princípio era o Verbo}, the sense of {Verbo} is {revelação} because the context is that of the creation narrative.
+## By sound and spelling
 
-**Rule 4.** When you translate from a case language, the risk is {flattening} the sense: {λόγος} has four senses in Greek, and Portuguese {palavra} loses three.
+Homonyms sound the same and have different meanings. {são} can be a verb, "they are", or mean "saint" or "healthy". {cela} "cell" and {sela} "saddle" sound alike but are spelled differently. Paronyms are only similar: {comprimento} is "length", {cumprimento} is "greeting".
 
-**Application.** In {O Verbo se fez carne}, {Verbo} has a **metaphorical** sense (not {spoken word} but {revelação}), and {carne} has a **concrete and strong** sense: Greek uses {σάρξ}, which is stronger than {corpo}, and it names the whole human nature with its weakness. Rendering {carne} as {corpo} weakens the word, and the translation that does so loses what the Greek asserted.
+## One word, several meanings
 
-**Check.** For any key word, ask: what is the **sense** in context and not in the dictionary? What is the **referent**, that is, the thing being talked about? Does the context allow another **sense**? And did the translation keep the **polysemy** the original had? Four questions, and the translation stops flattening the text.`),
+This is polysemy. {casa} is a building, but in {casa de Davi} "house of David" it is a family.
+
+## Ambiguity
+
+A sentence is ambiguous when it allows two readings. In {Pedro viu o irmão no seu barco} "Peter saw his brother in his boat", whose boat is it? To solve this, say {no barco do irmão} "in his brother's boat".`),
   vocab: [
-    V('significado', 'significado', 'sense content of a form'),
-    V('sinonímia', 'sinonímia', 'closeness of senses'),
-    V('antonímia', 'antonímia', 'opposition of senses'),
-    V('polissemia', 'polissemia', 'several related senses'),
-    V('homonímia', 'homonímia', 'independent senses, same form'),
-    V('paronímia', 'paronímia', 'alike forms, unrelated senses'),
-    V('campo semântico', 'campo semântico', 'set of senses in one area'),
-    V('contexto', 'contexto', 'what decides the sense'),
-    V('λόγος', 'λόγος', 'Greek word with four senses'),
-    V('σάρξ', 'σάρξ', 'flesh in its strongest sense'),
+    V('sinônimo', 'sinônimo', 'synonym'),
+    V('antônimo', 'antônimo', 'antonym'),
+    V('júbilo', 'júbilo', 'jubilation'),
+    V('alegria', 'alegria', 'joy'),
+    V('fazenda', 'fazenda', 'goods; today, farm'),
+    V('virtude', 'virtude', 'power; today, virtue'),
+    V('varão', 'varão', 'man'),
+    V('ovelha', 'ovelha', 'sheep'),
+    V('cumprimento', 'cumprimento', 'greeting; fulfilment'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        '{Polysemy} gathers related senses: in {o Verbo}, the sense goes from {spoken word} to {revelação}, and the relation between them is historical.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{Homonymy} gathers independent senses with the same form: {banco} is the institution and also the seat, and there is no relation between the two senses.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        '{Paronymy} resembles forms and separates senses: {iminente} and {imigrante} look alike and say nothing of each other, and that is the criterion that separates paronymy from polysemy.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'Interpretation depends on {context}: in {No princípio era o Verbo}, the sense of {Verbo} is {revelação} because the context is that of the creation narrative.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'When you translate from a case language, the risk is {flattening} the sense: {λόγος} has four senses in Greek, and Portuguese {palavra} loses three.',
-      ),
-    },
+    { n: '1', text: T('Synonyms are close, antonyms are opposed.') },
+    { n: '2', text: T('A homonym sounds the same; a paronym sounds similar.') },
+    { n: '3', text: T('In an old text, check whether the meaning of the word has changed.') },
   ],
   notes: [
-    {
-      label: T('What case does and Portuguese does not'),
-      text: T(
-        '{Λόγος} in Greek can be {palavra}, {discurso}, {reason} and {revelação}: the four senses live in the same form, and case helps tell them apart. Portuguese rendered them {palavra}, {discurso}, {thought} and {Verbo}, making four words where Greek had one. Every rendering is a choice, and the translator has to know which one is being made.',
-      ),
-    },
-    {
-      label: T('The ambiguity grammar removes'),
-      text: T(
-        'In {Saiu o filho de Pedro}, it is ambiguous whether {filho} belongs to {Pedro} or whether {o filho} is the one who left. A comma after {Saiu} settles it: {Saiu, o filho de Pedro}, and the reading becomes single. Ancient Greek settled it by case and old Portuguese by the order of the terms; the ambiguity left today is the one punctuation reaches.',
-      ),
-    },
+    { label: T('Literal and figurative'), text: T('The literal meaning is the basic one: {a porta da casa} "the door of the house". The figurative one comes from the context: {a porta da salvação} "the door of salvation". Schools call the first denotation and the second connotation.') },
   ],
   examples: [
-    {
-      text: 'No princípio era o Verbo',
-      gloss: T('{Verbo} in a metaphorical sense: {revelação}, not {spoken word}.'),
-    },
-    {
-      text: 'o Verbo se fez carne',
-      gloss: T('{carne} in a strong sense: the whole human nature, as in {σάρξ}.'),
-    },
-    {
-      text: 'λόγος',
-      gloss: T('One Greek form with four senses: {palavra}, {discurso}, {reason} and {Verbo}.'),
-    },
-    {
-      text: 'o banco está cheio',
-      gloss: T('Homonymy if {banco} means the institution and the purse is in play.'),
-    },
-    {
-      text: 'sentou-se no banco',
-      gloss: T('The same {banco} is now the seat, and context resolved the ambiguity.'),
-    },
-    {
-      text: 'o iminente perigo',
-      gloss: T(
-        '{iminente} means about to happen, not {imigrante}, which is the one who comes from elsewhere.',
-      ),
-    },
-    {
-      text: 'a palavra de Deus',
-      gloss: T('Here {palavra} is the concrete sense; the revelation appears in {o Verbo}.'),
-    },
-    {
-      text: 'os Logos do Evangelho',
-      gloss: T('Here {logos} is the discourse, and not the word nor the reason.'),
-    },
-    {
-      text: 'Saiu, o filho de Pedro',
-      gloss: T('The comma removes the ambiguity: now we know that {o filho de Pedro} left.'),
-    },
+    { text: 'dá-me a parte da fazenda que me pertence', gloss: T('Give me the share of the property that belongs to me. Here "fazenda" is the family\'s goods, not a farm.') },
+    { text: 'a virtude do Altíssimo te cobrirá com a sua sombra', gloss: T('The power of the Most High will cover you with its shadow. Here "virtude" has its old sense of power.') },
+    { text: 'a luz resplandece nas trevas', gloss: T('The light shines in the darkness. "Luz" and "trevas" are antonyms.') },
   ],
   tables: [
-    {
-      caption: T('Polysemy, homonymy and paronymy'),
-      head: [T('Fenômeno'), T('O que reúne'), T('Há relação?'), T('Exemplo')],
-      rows: [
-        [
-          T('{polissemia}'),
-          T('sentidos relacionados'),
-          T('sim, histórica ou metafórica'),
-          T('{o Verbo}'),
-        ],
-        [T('{homonímia}'), T('sentidos independentes'), T('não'), T('{banco}')],
-        [
-          T('{paronímia}'),
-          T('formas assemelhadas'),
-          T('não, e os sentidos não se tocam'),
-          T('{iminente}, {imigrante}'),
-        ],
-        [
-          T('{sinonímia}'),
-          T('sentidos próximos'),
-          T('sim, por equivalência'),
-          T('{magnífico}, {excelente}'),
-        ],
-        [T('{antonímia}'), T('sentidos opostos'), T('sim, por oposição'), T('{amor}, {ódio}')],
-      ],
-    },
-    {
-      caption: T('The senses of {λόγος} and what each became'),
-      head: [T('Sentido grego'), T('Significa'), T('Português'), T('Onde aparece')],
-      rows: [
-        [T('{discurso}'), T('palavra articulada'), T('{palavra}'), T('{a palavra de Deus}')],
-        [T('{razão}'), T('pensamento, relação'), T('{razão}'), T('{o Logos se fez carne}')],
-        [T('{relação}'), T('o que liga duas coisas'), T('{palavra}'), T('{o Verbo eterno}')],
-        [T('{revelação}'), T('o que Deus diz de si'), T('{Verbo}'), T('{o Logos se fez carne}')],
-        [T('{conta}'), T('número, ordem'), T('{conta}'), T('{a conta das nation}')],
-      ],
-    },
-    {
-      caption: T('Sense relations and the risk of using them'),
-      head: [T('Relação'), T('Exemplo'), T('Serve para'), T('Cuidado')],
-      rows: [
-        [T('{sinônimos}'), T('{magnífico}, {excelente}'), T('variar o texto'), T('apaga a nuance')],
-        [T('{antônimos}'), T('{amor}, {ódio}'), T('marcar contraste'), T('nem sempre são exatos')],
-        [
-          T('{parônimos}'),
-          T('{eminente}, {iminente}'),
-          T('testar a atenção'),
-          T('troca-se por engano'),
-        ],
-        [T('{homonônimos}'), T('{ser}, {cér}'), T('desambiguar'), T('o contexto resolve')],
-        [T('{polônimos}'), T('{banco}, {mesa}'), T('checar o sentido'), T('depende do contexto')],
-      ],
-    },
+    { caption: T('Relations between words'), head: [T('Relation'), T('Example')], rows: [[T('synonyms'), 'alegria, júbilo'], [T('antonyms'), 'luz, trevas'], [T('homonyms'), 'cela, sela'], [T('paronyms'), 'comprimento, cumprimento'], [T('general and particular'), 'animal, ovelha']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {o Verbo}, {Verbo} has a metaphorical sense. That means:'),
-    options: [
-      T('{palavra} was transferred in sense, and the context sustains the transfer'),
-      T('{Verbo} is a homonym of {palavra}'),
-      T('{Verbo} has no sense at all, and context creates it'),
-      T('{Verbo} is a paronym of {palavra}'),
-    ],
-    answer: 0,
-    hint: T(
-      'A metaphorical sense grows out of another by comparison, and the image sustains the reading.',
-    ),
-  },
+  exercise: { kind: 'choose', prompt: T('In Luke 15:12 the son asks for his share of the {fazenda}. What is it?'), options: [T('a piece of cloth'), T('the running of the house'), T('the family\'s goods')], answer: 2, explanation: T('It is the old sense, possessions. Today the word suggests a farm.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('The pair {banco} (institution) and {banco} (seat) is an example of:'),
-      options: [
-        T('homonymy, because the senses are independent'),
-        T('polysemy, because there are several senses'),
-        T('paronymy, because the forms resemble'),
-        T('antonymy, because the senses oppose'),
-      ],
-      answer: 0,
-      hint: T(
-        'The test: is there any relation between the sense of the institution and of the seat?',
-      ),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each pair of words to the phenomenon it shows.'),
-      pairs: [
-        { a: T('{o Verbo}, {palavra}'), b: T('polysemy') },
-        { a: T('{banco} and {banco}'), b: T('homonymy') },
-        { a: T('{iminente} and {imigrante}'), b: T('paronymy') },
-        { a: T('{amor} and {ódio}'), b: T('antonymy') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('The gathering of related senses in one form is called ______.'),
-      answer: 'polissemia',
-      hint: T('That is the case of {o Verbo}, with {palavra} and {revelação}.'),
-    },
+    { kind: 'fill', prompt: T('In John 1:5, the antonym of {luz} is ___.'), answer: 'trevas', hint: T('It is usually used in the plural.'), explanation: T('The verse sets the two words against each other: {a luz resplandece nas trevas}.') },
+    { kind: 'choose', prompt: T('Which sentence is ambiguous?'), options: [T('Ana falou com Rute sobre a filha de Rute.'), T('Ana falou com Rute sobre a colheita do trigo.'), T('Ana falou com Rute sobre a sua filha.')], answer: 2, explanation: T('{sua} "her" can point to Ana or to Rute, and the sentence does not say which.') },
+    { kind: 'match', prompt: T('Match the pair with the relation.'), pairs: [{ a: 'noite e dia', b: T('antonyms') }, { a: 'alegria e júbilo', b: T('synonyms') }, { a: 'cela e sela', b: T('homonyms') }, { a: 'cumprimento e comprimento', b: T('paronyms') }], answer: [0, 1, 2, 3], explanation: T('The first two relations concern meaning; the last two, sound and spelling.') },
   ],
 };

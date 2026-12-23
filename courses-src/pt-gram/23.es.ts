@@ -2,218 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 23,
-  section: T('El sentido y la subordinación'),
-  title: T('Semántica'),
-  subtitle: T('Significado, relaciones y ambigüedad'),
-  body: C(`**Visión general.** La {polisemia} reúne sentidos relacionados: en {el Verbo}, el sentido va de {palabra dicha} a {revelación}, y la relación entre ellos es histórica.
+  title: T('El sentido de las palabras'),
+  subtitle: T('luz e trevas, cela e sela'),
+  section: T('El sentido y las oraciones subordinadas'),
+  bibleRef: ['LUK.15.12', 'LUK.1.35', 'JHN.1.5'],
+  body: C(`La semántica estudia el sentido. Las palabras se relacionan por lo que significan y también por el sonido.
 
-**Regla 1.** La {homonimia} reúne sentidos independientes con la misma forma: {banco} es la institución y también el asiento, y no hay relación entre los dos sentidos.
+## Por el sentido
 
-**Regla 2.** La {paronimia} se asemeja en las formas y separa los sentidos: {inminente} e {inmigrante} se parecen y nada dice el uno del otro, y ese es el criterio que separa paronimia de polisemia.
+Los sinónimos tienen un sentido próximo: {alegria} «alegría», {júbilo} «júbilo». Los antónimos tienen sentidos opuestos: {luz} «luz», {trevas} «tinieblas». Un nombre general incluye a los particulares: {animal} «animal» incluye {ovelha} «oveja».
 
-**Regla 3.** La interpretación depende del {contexto}: en {En el principio era el Verbo}, el sentido de {Verbo} es {revelación} porque el contexto es el del relato de la creación.
+## Por el sonido y la escritura
 
-**Regla 4.** Cuando se traduce de una lengua de casos, el riesgo es {aplanar} el sentido: {λόγος} tiene cuatro sentidos en griego, y el portugués {palabra} pierde tres.
+Los homónimos suenan igual y tienen sentidos distintos. {são} puede ser verbo, «son», o significar «san» o «sano». {cela} «celda» y {sela} «silla de montar» suenan igual, pero se escriben de otro modo. Los parónimos son solo parecidos: {comprimento} es «longitud», {cumprimento} es «saludo».
 
-**Aplicación.** En {El Verbo se hizo carne}, {Verbo} tiene sentido **metafórico** (no {palabra dicha} sino {revelación}), y {carne} tiene sentido **concreto e intenso**: el griego usa {σάρξ}, que es más fuerte que {cuerpo}, y significa la naturaleza humana entera con su debilidad. Traducir {carne} por {cuerpo} reduce la palabra, y la traducción que lo hace pierde lo que el griego afirmaba.
+## Una palabra, varios sentidos
 
-**Verificación.** Para cualquier palabra clave, pregunta: ¿cuál es el **sentido** en el contexto y no en el diccionario? ¿Cuál es la **referencia**, es decir, la cosa de la que se habla? ¿Permite el contexto otro **sentido**? Y ¿mantuvo la traducción la **polisemia** que tenía el original? Cuatro preguntas, y la traducción deja de aplanar el texto.`),
+Eso es polisemia. {casa} es un edificio, pero en {casa de Davi} «casa de David» es una familia.
+
+## La ambigüedad
+
+Una frase es ambigua cuando admite dos lecturas. En {Pedro viu o irmão no seu barco} «Pedro vio a su hermano en su barca», ¿de quién es la barca? Para resolverlo, di {no barco do irmão} «en la barca del hermano».`),
   vocab: [
-    V('significado', 'significado', 'contenido de sentido de una forma'),
-    V('sinonímia', 'sinonímia', 'aproximación de sentidos'),
-    V('antonímia', 'antonímia', 'oposición de sentidos'),
-    V('polissemia', 'polissemia', 'varios sentidos relacionados'),
-    V('homonímia', 'homonímia', 'sentidos independientes, misma forma'),
-    V('paronímia', 'paronímia', 'formas semejantes, sentidos sin relación'),
-    V('campo semântico', 'campo semântico', 'conjunto de sentidos de un área'),
-    V('contexto', 'contexto', 'lo que decide el sentido'),
-    V('λόγος', 'λόγος', 'palabra griega con cuatro sentidos'),
-    V('σάρξ', 'σάρξ', 'carne en su sentido más intenso'),
+    V('sinônimo', 'sinônimo', 'sinónimo'),
+    V('antônimo', 'antônimo', 'antónimo'),
+    V('júbilo', 'júbilo', 'júbilo'),
+    V('alegria', 'alegria', 'alegría'),
+    V('fazenda', 'fazenda', 'hacienda, bienes'),
+    V('virtude', 'virtude', 'poder; hoy, virtud'),
+    V('varão', 'varão', 'varón'),
+    V('ovelha', 'ovelha', 'oveja'),
+    V('cumprimento', 'cumprimento', 'saludo; cumplimiento'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'La {polisemia} reúne sentidos relacionados: en {el Verbo}, el sentido va de {palabra dicha} a {revelación}, y la relación entre ellos es histórica.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'La {homonimia} reúne sentidos independientes con la misma forma: {banco} es la institución y también el asiento, y no hay relación entre los dos sentidos.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'La {paronimia} se asemeja en las formas y separa los sentidos: {inminente} e {inmigrante} se parecen y nada dice el uno del otro, y ese es el criterio que separa paronimia de polisemia.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'La interpretación depende del {contexto}: en {En el principio era el Verbo}, el sentido de {Verbo} es {revelación} porque el contexto es el del relato de la creación.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'Cuando se traduce de una lengua de casos, el riesgo es {aplanar} el sentido: {λόγος} tiene cuatro sentidos en griego, y el portugués {palabra} pierde tres.',
-      ),
-    },
+    { n: '1', text: T('El sinónimo acerca, el antónimo opone.') },
+    { n: '2', text: T('El homónimo suena igual; el parónimo suena parecido.') },
+    { n: '3', text: T('En un texto antiguo, comprueba si el sentido de la palabra cambió.') },
   ],
   notes: [
-    {
-      label: T('Lo que el caso hace y el portugués no'),
-      text: T(
-        '{Λόγος} en griego puede ser {palabra}, {discurso}, {razón} y {revelación}: los cuatro sentidos conviven en la misma forma, y el caso ayuda a distinguirlos. El portugués los tradujo por {palabra}, {discurso}, {pensamiento} y {Verbo}, creando cuatro palabras donde el griego tenía una. Cada traducción es una decisión, y el traductor tiene que saber cuál está haciendo.',
-      ),
-    },
-    {
-      label: T('La ambigüedad que la gramática quita'),
-      text: T(
-        'En {Salió el hijo de Pedro}, es ambiguo si {hijo} pertenece a {Pedro} o si {el hijo} es el que salió. Una coma después de {salió} lo resuelve: {salió, el hijo de Pedro}, y la lectura queda única. El griego antiguo lo resolvía por el caso y el portugués antiguo por el orden de los términos; la ambigüedad que queda hoy es la que alcanza la puntuación.',
-      ),
-    },
+    { label: T('Sentido propio y figurado'), text: T('El sentido propio es el básico: {a porta da casa} «la puerta de la casa». El figurado nace del contexto: {a porta da salvação} «la puerta de la salvación». La escuela llama al primero denotación y al segundo connotación.') },
   ],
   examples: [
-    {
-      text: 'No princípio era o Verbo',
-      gloss: T('{Verbo} en sentido metafórico: {revelación}, no {palabra dicha}.'),
-    },
-    {
-      text: 'o Verbo se fez carne',
-      gloss: T('{carne} en sentido intenso: la naturaleza humana entera, como en {σάρξ}.'),
-    },
-    {
-      text: 'λόγος',
-      gloss: T('Una forma griega con cuatro sentidos: {palabra}, {discurso}, {razón} y {Verbo}.'),
-    },
-    {
-      text: 'o banco está cheio',
-      gloss: T('Homonimia si {banco} es la institución y está en juego la cartera.'),
-    },
-    {
-      text: 'sentou-se no banco',
-      gloss: T('El mismo {banco} ahora es el asiento, y el contexto resolvió la ambigüedad.'),
-    },
-    {
-      text: 'o iminente perigo',
-      gloss: T(
-        '{inminente} significa que va a ocurrir, no {inmigrante}, que es el que viene de fuera.',
-      ),
-    },
-    {
-      text: 'a palavra de Deus',
-      gloss: T('Aquí {palabra} es el sentido concreto; la revelación aparece en {el Verbo}.'),
-    },
-    {
-      text: 'os Logos do Evangelho',
-      gloss: T('Aquí {logos} es el discurso, y ni la palabra ni la razón.'),
-    },
-    {
-      text: 'Saiu, o filho de Pedro',
-      gloss: T('La coma quita la ambigüedad: ahora se sabe que {el hijo de Pedro} salió.'),
-    },
+    { text: 'dá-me a parte da fazenda que me pertence', gloss: T('Dame la parte de la hacienda que me pertenece. Aquí «fazenda» son los bienes de la familia, no una finca.') },
+    { text: 'a virtude do Altíssimo te cobrirá com a sua sombra', gloss: T('El poder del Altísimo te cubrirá con su sombra. «Virtude» tiene aquí el sentido antiguo de poder.') },
+    { text: 'a luz resplandece nas trevas', gloss: T('La luz resplandece en las tinieblas. «Luz» y «trevas» son antónimos.') },
   ],
   tables: [
-    {
-      caption: T('Polisemia, homonimia y paronimia'),
-      head: [T('Fenômeno'), T('O que reúne'), T('Há relação?'), T('Exemplo')],
-      rows: [
-        [
-          T('{polissemia}'),
-          T('sentidos relacionados'),
-          T('sim, histórica ou metafórica'),
-          T('{o Verbo}'),
-        ],
-        [T('{homonímia}'), T('sentidos independentes'), T('não'), T('{banco}')],
-        [
-          T('{paronímia}'),
-          T('formas assemelhadas'),
-          T('não, e os sentidos não se tocam'),
-          T('{iminente}, {imigrante}'),
-        ],
-        [
-          T('{sinonímia}'),
-          T('sentidos próximos'),
-          T('sim, por equivalência'),
-          T('{magnífico}, {excelente}'),
-        ],
-        [T('{antonímia}'), T('sentidos opostos'), T('sim, por oposição'), T('{amor}, {ódio}')],
-      ],
-    },
-    {
-      caption: T('Los sentidos de {λόγος} y en qué se convirtió cada uno'),
-      head: [T('Sentido grego'), T('Significa'), T('Português'), T('Onde aparece')],
-      rows: [
-        [T('{discurso}'), T('palavra articulada'), T('{palavra}'), T('{a palavra de Deus}')],
-        [T('{razão}'), T('pensamento, relação'), T('{razão}'), T('{o Logos se fez carne}')],
-        [T('{relação}'), T('o que liga duas coisas'), T('{palavra}'), T('{o Verbo eterno}')],
-        [T('{revelação}'), T('o que Deus diz de si'), T('{Verbo}'), T('{o Logos se fez carne}')],
-        [T('{conta}'), T('número, ordem'), T('{conta}'), T('{a conta das nation}')],
-      ],
-    },
-    {
-      caption: T('Relaciones de sentido y el riesgo de usarlas'),
-      head: [T('Relação'), T('Exemplo'), T('Serve para'), T('Cuidado')],
-      rows: [
-        [T('{sinônimos}'), T('{magnífico}, {excelente}'), T('variar o texto'), T('apaga a nuance')],
-        [T('{antônimos}'), T('{amor}, {ódio}'), T('marcar contraste'), T('nem sempre são exatos')],
-        [
-          T('{parônimos}'),
-          T('{eminente}, {iminente}'),
-          T('testar a atenção'),
-          T('troca-se por engano'),
-        ],
-        [T('{homonônimos}'), T('{ser}, {cér}'), T('desambiguar'), T('o contexto resolve')],
-        [T('{polônimos}'), T('{banco}, {mesa}'), T('checar o sentido'), T('depende do contexto')],
-      ],
-    },
+    { caption: T('Relaciones entre palabras'), head: [T('Relación'), T('Ejemplo')], rows: [[T('sinónimos'), 'alegria, júbilo'], [T('antónimos'), 'luz, trevas'], [T('homónimos'), 'cela, sela'], [T('parónimos'), 'comprimento, cumprimento'], [T('general y particular'), 'animal, ovelha']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {el Verbo}, {Verbo} tiene sentido metafórico. Eso quiere decir que:'),
-    options: [
-      T('{palabra} se transfirió de sentido, y el contexto sostiene la transferencia'),
-      T('{Verbo} es un homónimo de {palabra}'),
-      T('{Verbo} no tiene ningún sentido, y el contexto lo crea'),
-      T('{Verbo} es un parónimo de {palabra}'),
-    ],
-    answer: 0,
-    hint: T('Un sentido metafórico nace de otro por comparación, y la imagen sostiene la lectura.'),
-  },
+  exercise: { kind: 'choose', prompt: T('En Lucas 15.12, el hijo pide su parte de la {fazenda}. ¿Qué es?'), options: [T('una tela'), T('el gobierno de la casa'), T('los bienes de la familia')], answer: 2, explanation: T('Es el sentido antiguo, de posesiones. Hoy la palabra recuerda una finca rural.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('El par {banco} (institución) y {banco} (asiento) es ejemplo de:'),
-      options: [
-        T('homonimia, porque los sentidos son independientes'),
-        T('polisemia, porque hay varios sentidos'),
-        T('paronimia, porque las formas se parecen'),
-        T('antonimia, porque los sentidos se oponen'),
-      ],
-      answer: 0,
-      hint: T(
-        'La prueba: ¿hay alguna relación entre el sentido de la institución y el del asiento?',
-      ),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada par de palabras con el fenómeno que ilustra.'),
-      pairs: [
-        { a: T('{el Verbo}, {palabra}'), b: T('polisemia') },
-        { a: T('{banco} y {banco}'), b: T('homonimia') },
-        { a: T('{inminente} e {inmigrante}'), b: T('paronimia') },
-        { a: T('{amor} y {odio}'), b: T('antonimia') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('La reunión de sentidos relacionados en una misma forma se llama ______.'),
-      answer: 'polissemia',
-      hint: T('Es el caso de {el Verbo}, con {palabra} y {revelación}.'),
-    },
+    { kind: 'fill', prompt: T('En Juan 1.5, el antónimo de {luz} es ___.'), answer: 'trevas', hint: T('Suele usarse en plural.'), explanation: T('El versículo opone las dos palabras: {a luz resplandece nas trevas}.') },
+    { kind: 'choose', prompt: T('¿Qué frase es ambigua?'), options: [T('Ana falou com Rute sobre a filha de Rute.'), T('Ana falou com Rute sobre a colheita do trigo.'), T('Ana falou com Rute sobre a sua filha.')], answer: 2, explanation: T('{sua} «su» puede indicar a Ana o a Rute, y la frase no dice a cuál.') },
+    { kind: 'match', prompt: T('Une el par con la relación.'), pairs: [{ a: 'noite e dia', b: T('antónimos') }, { a: 'alegria e júbilo', b: T('sinónimos') }, { a: 'cela e sela', b: T('homónimos') }, { a: 'cumprimento e comprimento', b: T('parónimos') }], answer: [0, 1, 2, 3], explanation: T('Las dos primeras relaciones son de sentido; las dos últimas, de sonido y escritura.') },
   ],
 };

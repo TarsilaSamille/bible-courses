@@ -2,111 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Perfect tenses'),
-  subtitle: T('have seen, had seen — relation to the present'),
+  title: T('The perfect'),
+  subtitle: T('I have seen, he had seen'),
   section: T('The verb'),
-  body: C(`## The present perfect
+  bibleRef: ['JHN.14.9', 'ROM.3.23', '2TI.4.7'],
+  body: C(`The perfect links a past fact with another moment. It is formed with {have} + past participle.
 
-The present perfect combines past with present relevance: {I have read the book} may indicate present knowledge or experience. The action is complete, but the time of interest is now. It also accumulates experience: {She has visited Rome}.
+## The present perfect
 
-Normally, it cannot stand with a finished past-time expression: not {I have seen him yesterday}. Use {I saw him yesterday}. However, {has gone} can describe a destination result: {He has gone to Paris} may mean he is there or will not be back.
+{I have seen the Lord}: the fact is past, but it matters now. We do not say when. With {he}, {she} and {it}, use {has}: {he has come} "he came, and he is here".
 
-## Present and past perfect
+If a finished time is named, such as {yesterday} "the day before today", use the past simple: {I saw him yesterday}.
 
-The present perfect places one past event before another: {When I arrived, he had left}. English also uses {was/were} + participle: {It was written}. This is especially important in Biblical English, where tense often follows logic and discourse rather than a fixed timeline.
+So {I have seen} does not go together with a finished time.
 
-John 19:30, {It is finished}, and 2 Timothy 4:7, {I have fought the good fight}, should be translated without forcing their forms into one Portuguese tense. Context distinguishes resulting state, accumulated experience and narrative aspect.`),
+## Something that continues
+
+With {for} "during that length of time" or {since} "from that point on", the perfect says that something still lasts: {I have lived here for ten years} "I came ten years ago and I am still here".
+
+## The past perfect
+
+{had} + participle speaks of what happened before another past fact: {when he came, they had gone} "first they left, then he came".
+
+## been and gone
+
+{he has gone to Rome}: he went and is there. {he has been to Rome}: he went and came back.`),
   vocab: [
-    V('has seen', 'see', 'has seen'),
-    V('have believed', 'believe', 'have believed'),
-    V('had gone', 'go', 'had gone'),
-    V('is finished', 'finish', 'is finished'),
-    V('yesterday', 'yesterday', 'yesterday'),
-    V('experience', 'experience', 'experience'),
-    V('result', 'result', 'result'),
-    V('already', 'already', 'already'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which sentence is natural?'),
-    options: [
-      T('I have seen him yesterday'),
-      T('I saw him yesterday'),
-      T('I did saw him yesterday'),
-      T('I have saw him yesterday'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T("Complete: 'When she arrived, he ___ (leave).'"),
-      answer: 'had left',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match form and participle.'),
-      pairs: [
-        { a: 'speak', b: 'spoken' },
-        { a: 'say', b: 'said' },
-        { a: 'write', b: 'written' },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('What normally blocks the present perfect with yesterday?'),
-      options: [
-        T('The absence of an article'),
-        T('A finished past-time expression'),
-        T('The use of was'),
-        T('Negation'),
-      ],
-      answer: 1,
-    },
+    V('seen', 'see', 'noticed with the eyes'),
+    V('gone', 'go', 'moved away'),
+    V('been', 'be', 'existed; visited'),
+    V('kept', 'keep', 'held on to'),
+    V('fought', 'fight', 'struggled'),
+    V('since', 'since', 'from that time on'),
+    V('for', 'for', 'during a length of time'),
+    V('yesterday', 'yesterday', 'the day before today'),
+    V('sin', 'sin', 'to do wrong before God'),
+    V('faith', 'faith', 'trust in God'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Use the present perfect for a situation bearing on now: I have lost my keys. Use the simple past for a completed time: I lost them yesterday.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'The past perfect means more than simply past: it measures anteriority within a past narrative.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The participle is not always the past form: speak/spoken, say/said. Learn both when they differ.',
-      ),
-    },
+    { n: '1', text: T('Perfect: {have} or {has} + participle.') },
+    { n: '2', text: T('A finished time ({yesterday}) calls for the past simple.') },
+    { n: '3', text: T('{for} + length of time, {since} + starting point.') },
   ],
   notes: [
-    {
-      label: T('Caution:'),
-      text: T(
-        'Do not assume perfect maps onto a single Portuguese tense; its function is discourse-based.',
-      ),
-    },
+    { label: T('is risen, is come'), text: T('In the KJV, verbs of movement or change can use {be} in the perfect: {The Lord is risen}. Today we say {has risen}, that is, "came back to life and is alive".') },
   ],
   examples: [
-    { text: '{I have believed}', gloss: T('I have believed — experience/current state') },
-    { text: '{When I came, he had gone}', gloss: T('When I came, he had gone') },
-    { text: '{It is finished}', gloss: T('It is finished — resulting state') },
+    { text: 'he that hath seen me hath seen the Father', gloss: T('Whoever has seen me has seen the Father.') },
+    { text: 'For all have sinned', gloss: T('because everyone has done wrong before God') },
+    { text: 'I have finished my course, I have kept the faith', gloss: T('I have run my race to the end and stayed faithful.') },
+    { text: 'She had prayed before they came.', gloss: T('First she prayed; then they arrived.') },
   ],
   tables: [
-    {
-      caption: T('Tense choice'),
-      head: [T('Situation'), T('Form'), T('Value')],
-      rows: [
-        [T('yesterday'), '{saw}', T('finished past')],
-        [T('experience/result'), '{have seen}', T('present relevance')],
-        [T('earlier past'), '{had seen}', T('past perspective')],
-      ],
-    },
+    { caption: T('Past, perfect and past perfect'), head: [T('Tense'), T('Form'), T('When')], rows: [[T('past simple'), 'I saw', T('finished time')], [T('present perfect'), 'I have seen', T('past that matters now')], [T('past perfect'), 'I had seen', T('before another past')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('I have seen him yesterday.'), T('I have saw him yesterday.'), T('I saw him yesterday.')], answer: 2, explanation: T('{yesterday} is a finished time and calls for the past simple.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with the right form of {see}: "I have ___ the light".'), answer: 'seen', hint: T('After {have} comes the participle.'), explanation: T('{saw} is the past simple; the participle that goes with {have} is {seen}.') },
+    { kind: 'choose', prompt: T('{He has gone to Rome} means that he:'), options: [T('went and is back'), T('will go one day'), T('went and is there')], answer: 2, explanation: T('{gone} says the person left; for someone who came back, use {been}.') },
+    { kind: 'match', prompt: T('Match the beginning with the end.'), pairs: [{ a: 'He has lived here', b: 'since last year' }, { a: 'He moved here', b: 'in 2010' }, { a: 'He had lived there', b: 'before he moved here' }], answer: [0, 1, 2], explanation: T('{since} goes with what still lasts, {in 2010} is a finished time, and {had} speaks of what came earlier.') },
   ],
 };

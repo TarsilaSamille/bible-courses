@@ -2,179 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
-  title: T('El sustantivo: contable e incontables'),
-  subtitle: T('information, advice, furniture — la frontera que decide el idioma'),
-  section: T('Sustantivos'),
-  body: C(`## La frontera es del idioma, no de la lógica
+  title: T('Nombres contables e incontables'),
+  subtitle: T('a loaf, much bread, some advice'),
+  section: T('El nombre y el artículo'),
+  bibleRef: ['MRK.8.5', 'JHN.15.5', 'JAS.1.5'],
+  body: C(`Algunos nombres se cuentan: {one loaf} «un pan», {two loaves} «dos panes». Otros se ven como masa: {bread} «pan», {water} «agua». Estos no tienen plural ni llevan {a}.
 
-{Information} es contable en casi todo el português de la calle: "uma informação importante", "três informações". En inglés {information} no tiene plural, y {an information} no existe. Lo mismo vale para {advice}, {furniture}, {research}, {evidence}, {luggage} y {progress}. Quien traduce desde el portugués escribe {many informations} sin notar que está contando, en una lengua, algo que la otra no cuenta.
+## Los que sorprenden
 
-La regla cabe en una línea: **contable** es el sustantivo que el inglés marca con {a} o {an} en singular y pluraliza en plural; **incontable** es lo que se mide, no se cuenta. La pregunta que decide es {How many}, y la de la masa es {How much}.
+En inglés no se cuentan {advice} «consejo», {information} «información», {news} «noticia» y {furniture} «muebles». El verbo va en singular: {the news is good} «las noticias son buenas».
 
-Génesis 1:1 en la KJV trae {heaven and earth}: dos masas, sin artículo y sin plural. El portugués del mismo versículo diría "o céu e a terra", y el versículo siguiente muestra que el contexto vecino usa artículo y plural a voluntad; la ausencia en esas dos palabras no es omisión, es gramática.
+Para contar se usa {a piece of}: {a piece of advice} «un consejo», {two pieces of advice}.
 
-## El par que lo resuelve
+## Mucho y poco
 
-Cuando el sustantivo es incontable y la frase necesita una unidad, el inglés usa **a piece of** más el sustantivo en singular: {a piece of advice}, {a piece of furniture}, {a piece of information}. El nombre después de {of} vuelve al singular y no pluraliza, y {a piece of advices} está mal.
+{many} va con lo que se cuenta: {many people} «muchas personas». {much} va con lo que no se cuenta: {much water}. En la conversación, {much} aparece más en preguntas y negaciones; en la afirmación se prefiere {a lot of}, que sirve para los dos.
 
-El mismo mecanismo sirve para otras medidas: {an hour of study}, {a cup of water}, {a kilo of flour}, {a piece of bread}. Con cualquiera de ellas el verbo queda en singular, porque lo que se cuenta es la medida y no la cosa: {a piece of bread was on the table}.
+«Poco» es {few} con contables y {little} con incontables. Con {a}, el sentido es positivo: {a few friends} «algunos amigos», {a little time} «un poco de tiempo».
 
-Cuando el sustantivo ya es contable, el par sobra: {a piece of book} no existe, y lo que se quiere decir es {a book}.
+## some y any
 
-## Dónde aparece la masa en la KJV
-
-Juan 15:5 habla de {much fruit}, y la imagen es agrícola: la fruta se cuenta en unidades, pero la cantidad se nombra con {how much}. {Water}, {bread}, {wine}, {oil}, {money} y {love} son de la misma familia. Son palabras que el portugués tampoco cuenta, y por eso el error pasa inadvertido.
-
-Un sustantivo contable puede volverse masa en otro sentido. {Work} es contable en plural ({the works of the Lord}) e incontable en singular ({I have a lot of work}). El contexto decide cuál de los dos está en juego, y la forma que aparece en el texto dice cuál.
-
-## La pregunta que delata el error
-
-"How much information do you have?" y "How many informations do you have?" no son dos maneras de decir lo mismo. La primera está bien; la segunda es lo que un hablante de portugués produce por generalización, y aparece en carteles y en formularios.
-
-Cuando el sustantivo es masa, {a piece of} salva la frase en cualquier posición, y {an item of}, {a unit of} y {a piece of} hacen el mismo trabajo en registros más formales. La reparación es siempre la misma: **medir la masa en vez de contarla**.`),
+{some} «algún, un poco de» es común en la afirmación y al ofrecer: {I have some bread}. {any} es común en la pregunta y la negación: {Do you have any bread?}, {I do not have any books} «no tengo ningún libro».`),
   vocab: [
-    V('information', 'information', 'información'),
-    V('advice', 'advice', 'consejo'),
-    V('furniture', 'furniture', 'mobiliario'),
-    V('research', 'research', 'investigación'),
-    V('evidence', 'evidence', 'evidencia'),
-    V('luggage', 'luggage', 'equipaje'),
-    V('progress', 'progress', 'progreso'),
-    V('knowledge', 'knowledge', 'conocimiento'),
-    V('a piece of', 'piece', 'un trozo de'),
-    V('piece of advice', 'piece', 'un consejo'),
-    V('an hour of', 'hour', 'una hora de'),
-    V('how much', 'how much', 'cuánto (masa)'),
-    V('how many', 'how many', 'cuántos (conteo)'),
-    V('countable', 'countable', 'contable'),
-    V('uncountable', 'uncountable', 'incontable'),
+    V('bread', 'bread', 'pan'),
+    V('loaf', 'loaf', 'pan entero, hogaza'),
     V('water', 'water', 'agua'),
+    V('advice', 'advice', 'consejo'),
+    V('information', 'information', 'información'),
+    V('news', 'news', 'noticia'),
+    V('furniture', 'furniture', 'muebles'),
+    V('fruit', 'fruit', 'fruto, fruta'),
+    V('wisdom', 'wisdom', 'sabiduría'),
+    V('people', 'people', 'personas, pueblo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Un sustantivo incontable nunca lleva plural en {s}: many informations, three advices y an information están mal.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'El criterio es la pregunta: How many espera un conteo, How much espera una masa. Cada sustantivo responde a una de las dos.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Cuando la frase pide una unidad de una masa, el inglés inserta una medida (a piece of, an hour of) y pone el nombre en singular.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Con una medida, el verbo concuerda con la medida: a piece of bread was on the table.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Algunas palabras cambian de clase según el contexto: work en plural significa obras; work como masa significa trabajo.',
-      ),
-    },
+    { n: '1', text: T('Incontable: sin {a}, sin plural, verbo en singular.') },
+    { n: '2', text: T('{many} y {few} con contables; {much} y {little} con incontables.') },
+    { n: '3', text: T('Pregunta y negación: en general {any}. Afirmación y oferta: en general {some}.') },
   ],
   notes: [
-    {
-      label: T('Bíblico:'),
-      text: T(
-        'Génesis 1:1 trae heaven and earth sin artículo y sin plural. Ninguna de las dos palabras es contable en esa forma, y el versículo no omite nada.',
-      ),
-    },
-    {
-      label: T('Error común:'),
-      text: T(
-        'How many informations? no es una pregunta difícil en inglés; es la traducción mecánica de una pregunta que el portugués hace y el inglés no.',
-      ),
-    },
+    { label: T('people es plural'), text: T('{people} «personas» pide verbo en plural: {the people are here}. Para una sola se dice {one person} «una persona».') },
   ],
   examples: [
-    { text: '{a piece of advice}', gloss: T('un consejo (la masa medida)') },
-    { text: '{an information}', gloss: T('una información — mal: information es masa') },
-    { text: '{He gave me some good advice}', gloss: T('Me dio un buen consejo') },
-    { text: '{The furniture is old}', gloss: T('El mobiliario es viejo') },
-    { text: '{How much information do you have}', gloss: T('Cuánta información tienes') },
-    { text: '{two kilos of flour}', gloss: T('dos kilos de harina') },
-    { text: '{a piece of bread}', gloss: T('un trozo de pan') },
-    { text: '{the works of the Lord}', gloss: T('las obras del Señor — aquí work es contable') },
-    { text: '{much fruit}', gloss: T('mucho fruto') },
-    { text: '{three pieces of bread}', gloss: T('tres trozos de pan') },
+    { text: 'How many loaves have ye?', gloss: T('¿Cuántos panes tenéis?') },
+    { text: 'the same bringeth forth much fruit', gloss: T('Ese da mucho fruto.') },
+    { text: 'If any of you lack wisdom, let him ask of God', gloss: T('Si a alguno de vosotros le falta sabiduría, pídala a Dios.') },
+    { text: 'She gave me some good advice.', gloss: T('Ella me dio buenos consejos.') },
   ],
   tables: [
-    {
-      caption: T('Contable × incontable'),
-      head: [T('Clase'), T('Marca'), T('Pregunta'), T('Ejemplos')],
-      rows: [
-        [T('contable'), T('a/an + plural en s'), '{How many}', T('book, chair, city, sin')],
-        [
-          T('incontable'),
-          T('sin artículo ni plural'),
-          '{How much}',
-          T('information, advice, water, love'),
-        ],
-        [T('medido'), T('a piece of + singular'), T('—'), T('a piece of bread')],
-      ],
-    },
-    {
-      caption: T('Medidas que sustituyen el plural'),
-      head: [T('Medida'), T('Ejemplo'), T('Concordancia del verbo')],
-      rows: [
-        ['{a piece of}', '{a piece of advice}', T('singular')],
-        ['{an hour of}', '{an hour of silence}', T('singular')],
-        ['{a cup of}', '{a cup of water}', T('singular')],
-        ['{a kilo of}', '{a kilo of flour}', T('singular')],
-        ['{a bottle of}', '{a bottle of wine}', T('singular')],
-      ],
-    },
+    { caption: T('Cantidades'), head: [T('Sentido'), T('Contable'), T('Incontable')], rows: [[T('mucho'), 'many books', 'much water'], [T('mucho (común)'), 'a lot of books', 'a lot of water'], [T('algunos, un poco'), 'a few books', 'a little water'], [T('casi ninguno'), 'few books', 'little water']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál de las frases está correcta?'),
-    options: [
-      T('He gave me a good advice'),
-      T('He gave me a piece of good advice'),
-      T('He gave me many advices'),
-      T('He gave me two advices'),
-    ],
-    answer: 1,
-    hint: T('Advice es masa; para contarlo, usa a piece of.'),
-  },
+  exercise: { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('I need an information.'), T('I need some informations.'), T('I need some information.')], answer: 2, explanation: T('{information} no se cuenta: sin {an} y sin plural.') },
   exercises: [
-    { kind: 'fill', prompt: T("Completa: 'I have some ___ to tell you.'"), answer: 'advice' },
-    {
-      kind: 'fill',
-      prompt: T("Hazlo contable: 'I need some information' → 'I need a ___'"),
-      answer: 'piece of information',
-    },
-    {
-      kind: 'match',
-      prompt: T('Clasifica el sustantivo.'),
-      pairs: [
-        { a: 'advice', b: T('incontable') },
-        { a: 'city', b: T('contable') },
-        { a: 'furniture', b: T('incontable') },
-        { a: 'sin', b: T('contable') },
-      ],
-      answer: ['0-0', '1-1', '2-0', '3-1'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué pregunta es correcta para un sustantivo contable?'),
-      options: [
-        T('How much information do you have?'),
-        T('How many informations do you have?'),
-        T('How many information do you have?'),
-        T('How much informations do you have?'),
-      ],
-      answer: 2,
-    },
+    { kind: 'fill', prompt: T('Completa: «How ___ people came?» («¿Cuántas personas vinieron?»).'), answer: 'many', hint: T('{people} se cuenta.'), explanation: T('Con nombre contable en plural, la pregunta es {how many}.') },
+    { kind: 'choose', prompt: T('{I have a few friends} dice que la persona:'), options: [T('no tiene amigos'), T('tiene muchísimos amigos'), T('tiene algunos amigos')], answer: 2, explanation: T('{a few} es positivo: «algunos». Sin {a}, {few} sería «casi ninguno».') },
+    { kind: 'match', prompt: T('Une el comienzo con el nombre que encaja.'), pairs: [{ a: 'a', b: 'letter' }, { a: 'many', b: 'letters' }, { a: 'much', b: 'water' }, { a: 'an', b: 'angel' }], answer: [0, 1, 2, 3], explanation: T('{a} y {an} piden singular contable, {many} pide plural, y {much} pide nombre incontable.') },
   ],
 };

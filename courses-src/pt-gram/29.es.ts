@@ -2,265 +2,53 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 29,
-  section: T('La estructura del período'),
-  title: T('Análisis del período compuesto'),
-  subtitle: T('El procedimiento de análisis, paso a paso'),
-  body: C(`**Visión general.** Primero se cuentan los verbos: en {Dijo Jesús: «¿Quiénes son estos?»} hay dos, {dijo} y {son}, y por tanto dos oraciones.
+  title: T('Oraciones sustantivas y adjetivas'),
+  subtitle: T('tu sabes que te amo'),
+  section: T('El sentido y las oraciones subordinadas'),
+  bibleRef: ['JHN.21.15', 'MRK.4.38', 'PHP.4.7'],
+  body: C(`En la subordinación, una oración es término de otra. La que recibe ese término se llama principal; la que sirve de término, subordinada.
 
-**Regla 1.** Después se separa lo {independiente} de lo {dependiente}: el habla {¿Quiénes son estos?} completa el verbo {dijo}, y por eso es {sustantiva directa}.
+## La oración sustantiva
 
-**Regla 2.** Lo que completa un verbo de la principal es {sustantiva directa}, y lo que trae consecuencia es {adverbial consecutiva}: en {de modo que ya estaba llenándose}, el valor es de consecuencia.
+Hace el papel de un sustantivo. Prueba: cámbiala por {isto} «esto». {tu sabes que te amo} «tú sabes que te amo» pasa a {tu sabes isto}: es el objeto directo, y por eso la oración es objetiva directa. {é bom que ores} «es bueno que ores» pasa a {isto é bom}: la oración es subjetiva. La abre una conjunción: {que} «que» para lo cierto, {se} «si» para la duda, {não sei se ele vem} «no sé si viene».
 
-**Regla 3.** El {grado} se cuenta por la distancia: {Pasemos al otro lado} depende solo de {dijo} y es de primer grado; {¡Cállate! Y sal!} depende del habla y es de segundo grado.
+## La oración adjetiva
 
-**Regla 4.** El {habla reproducida} sin conectivo ocupa el lugar de la {sustantiva directa}: en {Y dijo: ¡Cállate!}, lo que es objeto de {dijo} es el habla entera, y no {Cállate}.
+Hace el papel de un adjetivo y se une a un nombre por un pronombre relativo: {o homem que crê} «el hombre que cree». Prueba: el relativo {que} se cambia por {o qual}, {a qual} «el cual, la cual».
 
-**Aplicación.** En {Dijo Jesús: «¿Quiénes son estos?»}, el período tiene **dos** oraciones: {Dijo Jesús} (principal, verbal) y {¿Quiénes son estos} (subordinada **sustantiva** directa, objeto de {dijo}). Dentro de la primera, {Jesús} es sujeto y {Dijo} el verbo. Dentro de la segunda, {estos} es sujeto, {son} verbo y {quién} pronombre interrogativo. Y el **habla** es el propio contenido de la subordinada, y el griego hace lo mismo con {τίς οὗτοί εἰσιν}.
+## Con coma o sin ella
 
-**Verificación.** Recorre seis pasos en orden. Uno: cuenta los verbos. Dos: separa lo {principal} de lo {subordinada}. Tres: pregunta a cada subordinada **qué** completa. Cuatro: si completa un verbo, es {sustantiva}; si caracteriza un nombre, es {adjetiva}; si indica circunstancia, es {adverbial}. Cinco: cuenta el {grado} por la distancia. Seis: nombra la función dentro de la principal. El análisis sale sin depender de la intuición.`),
+La restrictiva limita el nombre y va sin comas: {os homens que creem viverão} «los hombres que creen vivirán», solo esos. La explicativa añade algo sobre el todo y va entre comas: {Deus, que é bom, perdoa} «Dios, que es bueno, perdona».`),
   vocab: [
-    V('período composto', 'período composto', 'período con dos o más oraciones'),
-    V('verbo conjugado', 'verbo conjugado', 'marca el inicio de cada oración'),
-    V('oração coordenada', 'oração coordenada', 'independiente, del mismo grado'),
-    V('oração subordinada', 'oração subordinada', 'depende de un término de la principal'),
-    V('substantiva', 'substantiva', 'funciona como sustantivo'),
-    V('adjetiva', 'adjetiva', 'funciona como adjetivo'),
-    V('adverbial', 'adverbial', 'indica circunstancia'),
-    V('reduzida', 'reduzida', 'sin verbo conjugado propio'),
-    V('τίς οὗτοί εἰσιν', 'τίς οὗτοί εἰσιν', 'la pregunta de Jesús en griego'),
-    V('Cala-te! E saí!', 'Cala-te! E saí!', 'habla con dos coordinadas dentro'),
+    V('subordinada', 'subordinada', 'subordinada'),
+    V('principal', 'principal', 'principal'),
+    V('relativo', 'relativo', 'relativo'),
+    V('sabes', 'saber', 'sabes'),
+    V('pereçamos', 'perecer', 'perezcamos'),
+    V('excede', 'exceder', 'excede'),
+    V('entendimento', 'entendimento', 'entendimiento'),
+    V('isto', 'isto', 'esto'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'Primero se cuentan los verbos: en {Dijo Jesús: «¿Quiénes son estos?»} hay dos, {dijo} y {son}, y por tanto dos oraciones.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'Después se separa lo {independiente} de lo {dependiente}: el habla {¿Quiénes son estos?} completa el verbo {dijo}, y por eso es {sustantiva directa}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'Lo que completa un verbo de la principal es {sustantiva directa}, y lo que trae consecuencia es {adverbial consecutiva}: en {de modo que ya estaba llenándose}, el valor es de consecuencia.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'El {grado} se cuenta por la distancia: {Pasemos al otro lado} depende solo de {dijo} y es de primer grado; {¡Cállate! Y sal!} depende del habla y es de segundo grado.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'El {habla reproducida} sin conectivo ocupa el lugar de la {sustantiva directa}: en {Y dijo: ¡Cállate!}, lo que es objeto de {dijo} es el habla entera, y no {Cállate}.',
-      ),
-    },
+    { n: '1', text: T('Se cambia por {isto}: sustantiva. {que} cambiado por {o qual}: adjetiva.') },
+    { n: '2', text: T('La sustantiva recibe el nombre de la función que cumple.') },
+    { n: '3', text: T('Sin comas, restringe; entre comas, explica.') },
   ],
   notes: [
-    {
-      label: T('El procedimiento que sustituye a la intuición'),
-      text: T(
-        'El análisis sintáctico se vuelve fácil cuando la pregunta es siempre la misma: ¿qué completa esta oración? Si completa un verbo, es {sustantiva}. Si caracteriza un nombre, es {adjetiva}. Si indica tiempo, causa o finalidad, es {adverbial}. La pregunta no cambia de lección a lección, y por eso se memoriza el procedimiento: no el resultado.',
-      ),
-    },
-    {
-      label: T('El grado que la puntuación no revela'),
-      text: T(
-        'En Marcos 4, 38 el punto y coma separa dos coordinadas, y el punto y coma de Marcos 4, 37 separa la principal de una coordenada y de una subordinada. La misma puntuación marca cosas distintas, y por eso el grado se cuenta por la estructura y no por la señal. Quien cuenta el grado por la coma falla justo en los versículos más densos.',
-      ),
-    },
+    { label: T('La función del relativo'), text: T('El pronombre relativo también tiene función en su oración. En {o homem que veio} «el hombre que vino», {que} es el sujeto de {veio}. En {o homem que vi} «el hombre que vi», {que} es el objeto directo de {vi}.') },
   ],
   examples: [
-    {
-      text: 'Disse Jesus: «Quem são estes?»',
-      gloss: T('Dos oraciones: {Dijo Jesús} y el habla, que es {sustantiva directa}.'),
-    },
-    {
-      text: 'E, ao anoitecer, disse: Passemos para o outro lado',
-      gloss: T('El habla es {sustantiva directa} de primer grado, sin conectivo escrito.'),
-    },
-    {
-      text: 'de modo que já estava se enchendo de água',
-      gloss: T(
-        'Subordinada {adverbial consecutiva} de primer grado, introducida por {de modo que}.',
-      ),
-    },
-    {
-      text: 'Cala-te! E saí!',
-      gloss: T('Un habla con dos coordinadas dentro: {¡Cállate!} y {¡Sal!}.'),
-    },
-    {
-      text: 'o barco queDependent',
-      gloss: T('La oración {que Dependent} es {adjetiva restrictiva}: limita el nombre {barco}.'),
-    },
-    {
-      text: 'Vinde, e segui-me',
-      gloss: T('Dos coordinadas: {Venid} y {seguidme}, ambas independientes.'),
-    },
-    {
-      text: 'Creio, porque tu és o Filho',
-      gloss: T('Principal {Creo} y subordinada {adverbial causal} de primer grado.'),
-    },
-    {
-      text: 'É necessário que venhas',
-      gloss: T('La subordinada {sustantiva subjetiva} ocupa el lugar del sujeto de {es}.'),
-    },
-    {
-      text: 'τίς οὗτοί εἰσιν',
-      gloss: T('La pregunta griega que corresponde a {¿Quiénes son estos?}, con el mismo valor.'),
-    },
+    { text: 'tu sabes que te amo', gloss: T('Tú sabes que te amo. «Que te amo» es objetiva directa: tú sabes esto.') },
+    { text: 'não te importa que pereçamos?', gloss: T('¿No te importa que perezcamos? «Que pereçamos» es subjetiva: ¿esto no te importa?') },
+    { text: 'a paz de Deus, que excede todo o entendimento', gloss: T('La paz de Dios, que excede todo entendimiento. Adjetiva explicativa, con coma: «que» retoma «a paz de Deus».') },
   ],
   tables: [
-    {
-      caption: T('Los seis pasos del análisis'),
-      head: [T('Passo'), T('Pergunta'), T('O que se procura'), T('Exemplo')],
-      rows: [
-        [T('1'), T('quantos verbos há?'), T('o número de orações'), T('{disse}, {são}')],
-        [
-          T('2'),
-          T('qual é a principal?'),
-          T('a oração que os demais completam'),
-          T('{Disse Jesus}'),
-        ],
-        [
-          T('3'),
-          T('o que cada subordinada completa?'),
-          T('a função de cada uma'),
-          T('{Quem são estes}'),
-        ],
-        [
-          T('4'),
-          T('é substantiva, adjetiva ou adverbial?'),
-          T('o tipo'),
-          T('{substantiva direta}'),
-        ],
-        [T('5'), T('a que distância está da principal?'), T('o grau'), T('{primeiro grau}')],
-        [
-          T('6'),
-          T('que papel tem dentro da principal?'),
-          T('a função final'),
-          T('{objeto de disse}'),
-        ],
-      ],
-    },
-    {
-      caption: T('Subordinadas y qué completa cada una'),
-      head: [T('Tipo'), T('O que completa'), T('Pode ser trocada por'), T('Exemplo')],
-      rows: [
-        [
-          T('{substantiva direta}'),
-          T('objeto de um verbo'),
-          T('{isso}'),
-          T('{Creio que isto é verdade}'),
-        ],
-        [
-          T('{substantiva subjetiva}'),
-          T('sujeito de um verbo'),
-          T('{isso}'),
-          T('{É necessário que venhas}'),
-        ],
-        [
-          T('{substantiva predicativa}'),
-          T('complemento nominal'),
-          T('{isso}'),
-          T('{Certo é que ele veio}'),
-        ],
-        [
-          T('{adjetiva restritiva}'),
-          T('um nome, para limitar'),
-          T('{que}, {o qual}'),
-          T('{o barco que vias}'),
-        ],
-        [
-          T('{adjetiva explicativa}'),
-          T('um nome, para explicar'),
-          T('{que}, {o qual}'),
-          T('{o barco, que era velho}'),
-        ],
-        [
-          T('{adverbial causal}'),
-          T('a causa do que se afirma'),
-          T('{isso}'),
-          T('{não fui, porque era tarde}'),
-        ],
-        [
-          T('{adverbial final}'),
-          T('a finalidade do que se faz'),
-          T('{isso}'),
-          T('{vim para que vês}'),
-        ],
-      ],
-    },
-    {
-      caption: T('Grado de las oraciones en el período'),
-      head: [T('Grau'), T('Depende de'), T('Distância da principal'), T('Exemplo')],
-      rows: [
-        [T('primeiro'), T('da principal'), T('imediata'), T('{Passemos para o outro lado}')],
-        [T('segundo'), T('de uma subordinada'), T('uma oração dentro'), T('{Cala-te! E saí!}')],
-        [
-          T('terceiro'),
-          T('de uma do segundo grau'),
-          T('duas orações dentro'),
-          T('raro na Escritura'),
-        ],
-        [
-          T('{reduzida}'),
-          T('de qualquer termo'),
-          T('sem verbo próprio'),
-          T('{Caminhando para Ele}'),
-        ],
-        [T('{coordenada}'), T('da principal'), T('mesmo grau que a principal'), T('{E saiu}')],
-        [T('{principal}'), T('de nada'), T('ponto de partida'), T('{Disse Jesus}')],
-      ],
-    },
+    { caption: T('Las oraciones sustantivas'), head: [T('Tipo'), T('Ejemplo'), T('Función')], rows: [[T('subjetiva'), 'É bom que ores.', T('sujeto')], [T('objetiva directa'), 'Sei que ele vive.', T('objeto directo')], [T('objetiva indirecta'), 'Preciso de que me ajudes.', T('objeto indirecto')], [T('completiva nominal'), 'Tenho certeza de que ele vive.', T('complemento nominal')], [T('predicativa'), 'A verdade é que ele vive.', T('predicativo')], [T('apositiva'), 'Digo uma coisa: que ele vive.', T('aposición')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {Dijo Jesús: «¿Quiénes son estos?»}, el habla {¿Quiénes son estos?} es:'),
-    options: [
-      T('sustantiva directa de primer grado, objeto de {dijo}'),
-      T('oración principal, porque va después del verbo'),
-      T('adjetiva explicativa de {Jesús}'),
-      T('coordinada asindética de {Dijo Jesús}'),
-    ],
-    answer: 0,
-    hint: T('La pregunta que decide: ¿qué completa el habla? Completa el verbo {dijo}.'),
-  },
+  exercise: { kind: 'choose', prompt: T('En {tu sabes que te amo}, {que te amo} es:'), options: [T('subjetiva'), T('adjetiva'), T('objetiva directa')], answer: 2, explanation: T('Se cambia por {isto}: {tu sabes isto}. El sujeto es {tu}.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('En {de modo que ya estaba llenándose}, la subordinada es:'),
-      options: [
-        T('adverbial consecutiva, porque trae el resultado'),
-        T('sustantiva directa, porque completa un verbo'),
-        T('adjetiva restrictiva, porque limita un nombre'),
-        T('coordinada conclusiva, porque va después'),
-      ],
-      answer: 0,
-      hint: T('{De modo que} es el conectivo de las consecutivas.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el pasaje con el tipo de oración que contiene.'),
-      pairs: [
-        { a: T('{Venid, y seguidme}'), b: T('coordinada') },
-        { a: T('{¡Cállate! Y sal!}'), b: T('habla con dos coordinadas') },
-        { a: T('{Pasemos al otro lado}'), b: T('sustantiva directa de primer grado') },
-        { a: T('{porque tú eres el Hijo}'), b: T('adverbial causal') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('El número de oraciones de un período es el número de ______ que tiene.'),
-      answer: 'verbos',
-      hint: T('Dos verbos, dos oraciones.'),
-    },
+    { kind: 'fill', prompt: T('La duda es entre sí y no: «Não sei ___ ele vem» («No sé si viene»).'), answer: 'se', hint: T('Conjunción de dos letras que abre una sustantiva.'), explanation: T('Para lo cierto se usa {que}; para la duda, {se}.') },
+    { kind: 'choose', prompt: T('En {a paz de Deus, que excede todo o entendimento}, la oración adjetiva es:'), options: [T('restrictiva'), T('subjetiva'), T('explicativa')], answer: 2, explanation: T('La coma muestra que dice algo sobre toda la paz de Dios, sin separar un tipo de paz.') },
+    { kind: 'match', prompt: T('¿Qué tipo de oración abre {que}?'), pairs: [{ a: 'É bom que ores.', b: T('subjetiva') }, { a: 'Espero que venhas.', b: T('objetiva directa') }, { a: 'A verdade é que ele vive.', b: T('predicativa') }, { a: 'Vi o homem que crê.', b: T('adjetiva') }], answer: [0, 1, 2, 3], explanation: T('Las tres primeras se cambian por {isto}; en la última, {que} retoma {o homem}.') },
   ],
 };

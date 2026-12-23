@@ -2,110 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  title: T('Simple present'),
-  subtitle: T('he speaks — regular and negative patterns'),
+  title: T('The present simple'),
+  subtitle: T('I know, he knows, they do not know'),
   section: T('The verb'),
-  body: C(`## The present form
+  bibleRef: ['JHN.10.27', 'MAT.6.28', '1CO.13.4'],
+  body: C(`The present simple speaks of what happens in general, what is repeated and what is true: {we pray every day}.
 
-The simple present takes an -s form in the third-person singular. Regular forms add {-s}; final {-o, -ch, -sh, -ss, -x} and certain sibilants take {-es}. {know}, {go} and {do} use special forms: {knows}, {goes}, {does}.
+## A single ending
 
-{BE} is irregular: {I am}, {he is}, {they are}. In the present, {have} becomes {has}. The third person provides a quick agreement test.
+The base form serves for {I}, {you}, {we} and {they}. With {he}, {she} and {it}, add {-s}: {I know}, {he knows}.
 
-## The auxiliary {do}
+After {s}, {x}, {ch}, {sh} and {o}, use {-es}: {he teaches}, {he goes}. Consonant + {y} becomes {-ies}: {cry}, {he cries} "he calls out".
 
-In questions and negatives, third-person -s moves to {do/does}: {She sings} → {Does she sing?} → {She does not sing}. The main verb returns to its base form. After a fronted {do not}, however, the main verb keeps its ordinary present form: {I do believe}.
+## Saying no
 
-## Four values
+Use {do not} or {does not} + base form: {they do not hear}, {he does not hear}. The {-s} is already in {does}, so {hear} goes without it. Short form: {don't}, {doesn't}.
 
-One tense can express habit, truth, state and scheduled future. Compare {God is love} (truth), {the church prays} (habit), {she knows} (state) and {the train leaves tomorrow} (schedule). Biblical English may sound archaic, but the core system remains the same.`),
+## Asking
+
+{do} or {does} comes before the subject: {Do you know him?}, {Does he know you?}.
+
+## In the KJV
+
+The ending {-eth} is today's {-s}: {he believeth} is {he believes}. With {thou}, the ending is {-est}: {thou knowest} is {you know}. A negative could go without {do}: {they toil not} is {they do not toil} "they do not work hard".`),
   vocab: [
-    V('speak', 'speak', 'to speak'),
-    V('reads', 'read', 'reads'),
-    V('has', 'have', 'has'),
-    V('is', 'be', 'is'),
-    V('prays', 'pray', 'prays'),
-    V('knows', 'know', 'knows'),
-    V('does', 'do', 'does'),
-    V('comes', 'come', 'comes'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete: “The disciple ___ (pray) every day.”'),
-    answer: 'prays',
-    hint: T('Third-person singular.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Which form is correct?'),
-      options: [
-        T('She does not pray'),
-        T('She do not pray'),
-        T('She does not prays'),
-        T("She don't pray"),
-      ],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match form with time value.'),
-      pairs: [
-        { a: '{usually prays}', b: T('habit') },
-        { a: '{is with God}', b: T('state/truth') },
-        { a: '{leaves tomorrow}', b: T('schedule') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('In a question: “___ he speak?”'),
-      answer: 'Does',
-      hint: T('The auxiliary takes over third-person -s.'),
-    },
+    V('know', 'know', 'to have in mind; to be familiar with'),
+    V('hear', 'hear', 'to receive sound by the ear'),
+    V('believe', 'believe', 'to hold as true, to trust'),
+    V('follow', 'follow', 'to go after'),
+    V('pray', 'pray', 'to speak to God'),
+    V('teach', 'teach', 'to help someone learn'),
+    V('cry', 'cry', 'to call out; to weep'),
+    V('toil', 'toil', 'to work hard'),
+    V('grow', 'grow', 'to become bigger'),
+    V('voice', 'voice', 'sound made when speaking'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Third-person -s belongs to the verb, not always the subject: she read → she reads; they read → they read.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        "With do/does, the main verb takes the bare infinitive: Does he read?; He doesn't read.",
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'I believe means I have faith; I believe in expresses belief in someone or something.',
-      ),
-    },
+    { n: '1', text: T('{he, she, it} + verb with {-s} or {-es}.') },
+    { n: '2', text: T('Negative and question: {do} or {does} + base form.') },
+    { n: '3', text: T('{be} does not use {do}: {he is not}, {is he?}.') },
   ],
   notes: [
-    {
-      label: T('Register:'),
-      text: T(
-        "KJV forms such as heareth belong to that version's archaic style, not standard contemporary usage.",
-      ),
-    },
+    { label: T('The sound of -s'), text: T('After {p}, {t}, {k} and {f} it sounds like the s in "sun": {speaks}. After a vowel and other voiced sounds it buzzes as in {is}: {knows}, {hears}. In {teaches} it adds a syllable.') },
   ],
   examples: [
-    { text: '{God is love}', gloss: T('God is love — truth') },
-    { text: '{The church prays}', gloss: T('The church prays — habit') },
-    { text: '{Does he pray?}', gloss: T('Does he pray? — do-auxiliary') },
+    { text: 'My sheep hear my voice, and I know them, and they follow me', gloss: T('My sheep listen to me; I know them and they come after me.') },
+    { text: 'they toil not, neither do they spin', gloss: T('They do not work hard, and they do not make thread.') },
+    { text: 'Charity suffereth long, and is kind', gloss: T('Love is patient and kind.') },
+    { text: 'He does not know the way.', gloss: T('He has no idea of the way.') },
   ],
   tables: [
-    {
-      caption: T('Simple present'),
-      head: [T('Person'), T('Regular verb'), T('Example')],
-      rows: [
-        ['I/you/we/they', '{speak}', '{I speak}'],
-        ['he/she/it', '{speaks}', '{God speaks}'],
-        ['negativo', '{do/does not + base}', '{He does not speak}'],
-        ['interrogativo', '{Do/Does + subject + base?}', '{Does he speak?}'],
-      ],
-    },
+    { caption: T('The verb know'), head: [T('Subject'), T('Statement'), T('Negative'), T('Question')], rows: [['I', 'I know', 'I do not know', 'do I know?'], ['you', 'you know', 'you do not know', 'do you know?'], ['he, she, it', 'he knows', 'he does not know', 'does he know?'], ['we', 'we know', 'we do not know', 'do we know?'], ['they', 'they know', 'they do not know', 'do they know?']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('He does not hear.'), T('He does not hears.'), T('He do not hear.')], answer: 0, explanation: T('The {-s} appears once, in {does}; the main verb stays in the base form.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with {teach} in the present: "She ___ the children every day."'), answer: 'teaches', hint: T('The verb ends in ch and the subject is one woman.'), explanation: T('After {ch}, the ending for {he, she, it} is {-es}.') },
+    { kind: 'choose', prompt: T('{he believeth}, in the KJV, is today:'), options: [T('he believes'), T('he believed'), T('he is believed')], answer: 0, explanation: T('{-eth} marks the present of {he, she, it}, like today\'s {-s}.') },
+    { kind: 'match', prompt: T('Match the subject with the verb.'), pairs: [{ a: 'I', b: 'am here' }, { a: 'John', b: 'goes home' }, { a: 'the children', b: 'go home' }], answer: [0, 1, 2], explanation: T('{John} is {he} and takes {goes}; {the children} is {they} and takes {go}; {am} only goes with {I}.') },
   ],
 };

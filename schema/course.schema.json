@@ -215,6 +215,10 @@
               "text": {
                 "type": "string"
               },
+              "translit": {
+                "type": "string",
+                "description": "Leitura em letras latinas, igual nos três idiomas. Só em cursos de outra escrita."
+              },
               "gloss": {
                 "$ref": "#/$defs/cell"
               }

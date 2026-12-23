@@ -2,181 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 30,
-  title: T('La frase entera, en orden'),
-  subtitle: T('sujeto, verbo, objeto — la estructura que sostiene el resto'),
-  section: T('Sintaxis'),
-  body: C(`## Tres posiciones, y ninguna opción
+  title: T('El orden de la oración'),
+  subtitle: T('God so loved the world; give us bread; there was light'),
+  section: T('La oración'),
+  bibleRef: ['JHN.3.16', 'GEN.1.3', 'JHN.14.27'],
+  body: C(`El inglés marca quién hace qué por el orden, no por terminaciones.
 
-El orden de la frase inglesa es **sujeto, verbo, objeto**, y no varía. {The Lord is my shepherd}, {Jesus went to the city}, {They took the boat}.
+## Sujeto, verbo, objeto
 
-El portugués permite invertir el orden por finalidad ({traje el libro que pedí}) y por topicalización ({El libro, lo trajeron ayer}). El inglés permite las dos cosas, pero solo cuando la inversión está marcada: por una preposición, por {it} o por una expresión de tiempo. Sin marca el orden vuelve al patrón.
+{The father saw the son} y {the son saw the father} tienen las mismas palabras y sentidos opuestos. Por eso el orden es firme.
 
-Génesis 1:3 en la KJV muestra la inversión marcada: {And God said, Let there be light}. Después de un verbo de decir el orden se invierte y el pronombre {there} ocupa la posición del sujeto. Por eso el versículo suena extraño a quien todavía no conoce la construcción.
+## El resto de la frase
 
-## La negación abre el paso al auxiliar
+Lugar y tiempo van al final, en general en ese orden: {he taught the people there every day}. El adjetivo va antes del nombre y no tiene plural: {the good shepherds} «los buenos pastores».
 
-Toda negación del inglés pasa por un auxiliar. El presente y el pasado usan {do}: {I do not go}, {I did not go}. El perfecto usa {have}: {I have not gone}. El futuro usa {will}: {I will not go}. Los modales usan el modal mismo: {I cannot go}, {She must not go}.
+## Dos objetos
 
-En todos los casos el orden es el mismo: **auxiliar, {not}, verbo principal**. No hay posición alternativa, y el portugués tampoco la ofrece: la negación allí sigue al verbo, y por eso alguien escribe {I not go}.
+Con {give}, {tell}, {show} y {send} hay dos órdenes: {give him bread} o {give bread to him} «darle pan».
 
-Cuando el verbo principal es una cláusula entera, el {not} se queda entre el auxiliar y el verbo y el resto de la cláusula va al final: {I do not know what he wants}, nunca {I do not know what he wants not}.
+## Sujeto obligatorio
 
-## La pregunta invierte el auxiliar
+Sin otro sujeto, entra {it}: {it is late} «es tarde», {it rained} «llovió». «Hay» es {there is} o {there are}, según el nombre que sigue: {there is a lad here}, {there are two men}. En pasado, {there was} y {there were}.
 
-La pregunta de sí o no pone el auxiliar **antes** del sujeto: {Do you believe}, {Did he come}, {Have they finished}, {Will she go}. El auxiliar sube y el resto del orden se queda como estaba.
+## Inversión
 
-La pregunta con interrogativo pone el interrogativo en el lugar del objeto y mantiene el auxiliar delante: {Where do you live}, {What did he say}, {When will they arrive}. Traducir "¿Dónde vives?" y escribir {Where you live} deja la frase sin auxiliar.
-
-La tag question repite el auxiliar invertido al final de la frase: {You believe, do you?}, {He is not here, is he?}. La tag no es una pregunta nueva: es la misma inversión, desplazada al final.
-
-1 Juan 1:5 invierte el orden por otra razón: {If we love one another, God dwelleth in us}. La cláusula condicional abre la frase, y el verbo principal {dwelleth} vuelve a su sitio en la segunda mitad.
-
-## La prueba de las tres columnas
-
-Para analizar una frase el procedimiento es uno solo: escribe las posiciones en una línea y rellénalas. {Jesus | went | to the city} es sujeto, verbo, objeto indirecto. {Jesus | went | the city} es sujeto, verbo, objeto directo. {It | was | Jesus who went} es sujeto, verbo, sujeto predicativo, porque {It} ocupa la posición del sujeto y {Jesus} viene después del verbo.
-
-El procedimiento falla solo cuando hay verbo auxiliar, y ahí la regla es contar el auxiliar como verbo: {Jesus | has | gone | to the city} tiene cuatro posiciones, no tres.`),
+En el inglés de hoy, el auxiliar pasa al frente en preguntas y después de un negativo que abre la frase: {Never have I seen this} «nunca he visto esto». La KJV invierte más: {then spake Jesus}, {In him was life}. Busca el verbo y pregunta quién actúa.`),
   vocab: [
-    V('subject', 'subject', 'sujeto'),
-    V('verb', 'verb', 'verbo'),
-    V('object', 'object', 'objeto'),
-    V('do you believe', 'do', '¿crees?'),
-    V('did he come', 'do', '¿vino él?'),
-    V('where do you live', 'where', '¿dónde vives?'),
-    V('what did he say', 'what', '¿qué dijo?'),
-    V('God said', 'say', 'Dios dijo'),
-    V('let there be light', 'be', 'haya luz'),
-    V('If we love one another', 'love', 'si nos amamos unos a otros'),
-    V('God dwelleth in us', 'dwell', 'Dios mora en nosotros'),
-    V('has gone', 'go', 'se ha ido'),
-    V('do not know', 'know', 'no saber'),
-    V('predicate', 'predicate', 'predicativo'),
-    V('inversion', 'inversion', 'inversión'),
+    V('world', 'world', 'mundo'),
+    V('father', 'father', 'padre'),
+    V('son', 'son', 'hijo'),
+    V('show', 'show', 'mostrar'),
+    V('send', 'send', 'enviar'),
+    V('lad', 'lad', 'muchacho'),
+    V('good', 'good', 'bueno'),
+    V('peace', 'peace', 'paz'),
+    V('there', 'there', 'allí; en {there is}, «hay»'),
+    V('leave', 'leave', 'dejar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El orden de la frase es sujeto, verbo, objeto, y solo se invierte cuando la inversión está marcada.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Toda negación pasa por un auxiliar, y el orden es auxiliar, not, verbo principal.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'La pregunta de sí o no pone el auxiliar antes del sujeto; la pregunta con interrogativo lo pone en el lugar del objeto.',
-      ),
-    },
-    { n: '4', text: T('La tag question repite el auxiliar invertido al final de la frase.') },
-    {
-      n: '5',
-      text: T(
-        'Al analizar una frase con auxiliar, el auxiliar cuenta como verbo y la frase gana una posición.',
-      ),
-    },
+    { n: '1', text: T('Sujeto + verbo + objeto + lugar + tiempo.') },
+    { n: '2', text: T('Adjetivo antes del nombre, sin plural: {good men}.') },
+    { n: '3', text: T('«Hay»: {there is} + singular, {there are} + plural.') },
   ],
   notes: [
-    {
-      label: T('Bíblico:'),
-      text: T(
-        'Génesis 1:3 invierte el orden después de un verbo de decir, y 1 Juan 1:5 abre con una cláusula condicional. Las dos inversiones son marcas, no excepciones.',
-      ),
-    },
-    {
-      label: T('Diagnóstico:'),
-      text: T(
-        'Si la frase no tiene auxiliar, ni para negar ni para preguntar, lo que falta es la pieza que hace el trabajo. Es el mismo síntoma en dos contextos.',
-      ),
-    },
+    { label: T('have no es «hay»'), text: T('{have} pide un dueño: {the house has two doors} «la casa tiene dos puertas». Para decir que algo existe se usa {there}: {there are two doors} «hay dos puertas».') },
   ],
   examples: [
-    { text: '{The Lord is my shepherd}', gloss: T('el Señor es mi pastor') },
-    { text: '{And God said, Let there be light}', gloss: T('y Dios dijo: haya luz') },
-    { text: '{I do not go}', gloss: T('yo no voy') },
-    { text: '{I did not go}', gloss: T('yo no fui') },
-    { text: '{Do you believe}', gloss: T('¿crees?') },
-    { text: '{Where do you live}', gloss: T('¿dónde vives?') },
-    { text: '{What did he say}', gloss: T('¿qué dijo?') },
-    { text: '{You believe, do you}', gloss: T('¿tú crees, no?') },
-    {
-      text: '{If we love one another, God dwelleth in us}',
-      gloss: T('si nos amamos unos a otros, Dios mora en nosotros'),
-    },
-    { text: '{Jesus has gone to the city}', gloss: T('Jesús se ha ido a la ciudad') },
+    { text: 'For God so loved the world, that he gave his only begotten Son', gloss: T('Porque de tal manera amó Dios al mundo, que dio a su Hijo unigénito.') },
+    { text: 'And God said, Let there be light: and there was light', gloss: T('Y dijo Dios: haya luz. Y hubo luz.') },
+    { text: 'Peace I leave with you, my peace I give unto you', gloss: T('La paz os dejo, mi paz os doy.') },
+    { text: 'She sent them a letter yesterday.', gloss: T('Ella les envió una carta ayer.') },
   ],
   tables: [
-    {
-      caption: T('El orden canónico'),
-      head: [T('Posición'), T('Qué entra'), T('Ejemplo')],
-      rows: [
-        [T('1'), T('sujeto'), '{Jesus}'],
-        [T('2'), T('verbo'), '{went}'],
-        [T('3'), T('objeto indirecto'), '{to the city}'],
-        [T('1'), T('sujeto'), '{The Lord}'],
-        [T('2'), T('verbo (copula)'), '{is}'],
-        [T('3'), T('complemento'), '{my shepherd}'],
-      ],
-    },
-    {
-      caption: T('Los tres tipos de pregunta'),
-      head: [T('Tipo'), T('Orden'), T('Ejemplo')],
-      rows: [
-        [T('sí o no'), T('auxiliar + sujeto + verbo'), '{Do you believe}'],
-        [T('interrogativo'), T('interrogativo + auxiliar + sujeto + verbo'), '{Where do you live}'],
-        [T('tag'), T('frase + auxiliar invertido + pronombre'), '{You believe, do you}'],
-      ],
-    },
-    {
-      caption: T('Cuándo la inversión es legítima'),
-      head: [T('Marca'), T('Orden resultante'), T('Ejemplo')],
-      rows: [
-        [T('verbo de decir'), T('sujeto invertido'), '{And God said, Let there be light}'],
-        [T('cláusula condicional'), T('condicional primero'), '{If we love, God dwells in us}'],
-        [T('there'), T('{there} ocupa la posición del sujeto'), '{There is no fear}'],
-        [T('it como sujeto'), T('verbo después de {it}'), '{It was Jesus who went}'],
-        [T('negativo al principio'), T('auxiliar invertido'), '{Never have I seen such a thing}'],
-      ],
-    },
+    { caption: T('La frase en orden'), head: [T('Sujeto'), T('Verbo'), T('Objeto'), T('Lugar'), T('Tiempo')], rows: [['he', 'taught', 'the people', 'there', 'every day'], ['they', 'took', 'the bread', 'home', 'yesterday'], ['we', 'will read', 'the Psalm', 'in church', 'on Sunday']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué pregunta es correcta?'),
-    options: [
-      T('Where you live?'),
-      T('Where do you live?'),
-      T('Where you do live?'),
-      T('Where live you?'),
-    ],
-    answer: 1,
-    hint: T('El do sube delante del sujeto.'),
-  },
+  exercise: { kind: 'choose', prompt: T('¿Qué frase está en el orden correcto?'), options: [T('She read the letter at home yesterday.'), T('She read at home yesterday the letter.'), T('Read she the letter yesterday at home.')], answer: 0, explanation: T('El objeto queda junto al verbo; lugar y tiempo van al final.') },
   exercises: [
-    { kind: 'fill', prompt: T("Completa la pregunta: '___ he come?'"), answer: 'Did' },
-    { kind: 'fill', prompt: T("Completa la negación: 'I ___ know the answer.'"), answer: 'do not' },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el tipo de frase con el ejemplo.'),
-      pairs: [
-        { a: T('afirmativa'), b: '{He came early}' },
-        { a: T('negativa'), b: '{He did not come early}' },
-        { a: T('sí o no'), b: '{Did he come early}' },
-        { a: T('interrogativo'), b: '{When did he come}' },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál frase es correcta?'),
-      options: [
-        T('I not know him'),
-        T("I don't know him"),
-        T('I know not him'),
-        T('I do not know him'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Completa: «There ___ two men at the door» («Hay dos hombres a la puerta», ahora).'), answer: 'are', hint: T('{be} en presente; mira el número del nombre.'), explanation: T('El verbo concuerda con {two men}, que es plural.') },
+    { kind: 'choose', prompt: T('En {Peace I leave with you}, el sujeto es:'), options: [T('I'), T('peace'), T('you')], answer: 0, explanation: T('{Peace} es el objeto, puesto al frente para destacarlo. En el orden común: {I leave peace with you}.') },
+    { kind: 'match', prompt: T('Une dos frases con el mismo sentido.'), pairs: [{ a: 'Give him bread.', b: 'Give bread to him.' }, { a: 'Tell us the truth.', b: 'Tell the truth to us.' }, { a: 'Send me a letter.', b: 'Send a letter to me.' }], answer: [0, 1, 2], explanation: T('La persona puede ir justo después del verbo, sin {to}, o al final, con {to}.') },
   ],
 };

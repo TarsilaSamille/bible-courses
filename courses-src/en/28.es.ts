@@ -2,207 +2,66 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 28,
-  title: T('Conjunciones: porque, aunque, mientras'),
-  subtitle: T('because × so, although × though — los pares que el alumno invierte'),
-  section: T('Conectivos'),
-  body: C(`## Las coordinadas y qué hace cada una
+  title: T('Las conjunciones'),
+  subtitle: T('because, so, although, while'),
+  section: T('Conjunciones y números'),
+  bibleRef: ['1JN.4.19', 'PSA.23.4', 'JHN.9.4'],
+  body: C(`La conjunción une frases y muestra la relación entre ellas.
 
-El inglés tiene siete conjunciones coordinadas y casi todos los libros de gramática las memorizan por el acrónim FANBOYS: {and}, {but}, {or}, {nor}, {for}, {yet}, {so}.
+## Causa y consecuencia
 
-Dos de ellas necesitan aviso. {For} significa "porque" y no "por el bien de": {I stayed home, for I was ill}. Y {yet} significa "sin embargo" y nunca "todavía": {He is old, yet he works hard}.
+{because} «porque» trae la causa: {he wept because he was sad}. {so} «por eso» trae la consecuencia: {he was sad, so he wept}. Ante un nombre se usa {because of}: {because of the rain} «a causa de la lluvia».
 
-{I saw him, but he did not see me} es la estructura de contraste más común del inglés, y la posición del {but} es siempre la misma: entre las dos mitades de la frase, sin coma dentro.
+«Porque» en la respuesta es {because}; «por qué» en la pregunta es {why}.
 
-## Los dos pares que el alumno invierte
+## Contraste
 
-El primer par es {because} y {so}. {Because} da **causa** y {so} da **consecuencia**: {I stayed home because I was ill} y {I was ill, so I stayed home}. El aprendiz intercambia los dos con mucha frecuencia, y el efecto es invertir la lógica de la frase.
+{but} «pero», {although} y {though} «aunque»: {although he was tired, he went on}. Basta una conjunción, sin {but} en la segunda parte. Ante un nombre se usa {in spite of} «a pesar de».
 
-El segundo par es {although} y {because}. {Although} es concessiva y {because} es causal: {Although it rained, we went out} y {We went out because it did not rain}. Las dos abren la cláusula, y por eso la confusión pasa inadvertida.
+## Tiempo
 
-La KJV usa {though} y {yet} en la misma cláusula en Juan 12:37: {Though he had done so many miracles before them, yet they believed not in him}. Son las dos coordinadas trabajando juntas: {though} concede y {yet} contrapone.
+{when} «cuando», {while} «mientras», {before} «antes de que», {after} «después de que», {until} «hasta que». Para el futuro piden el presente: {when he comes, I will tell him} «cuando venga, se lo diré».
 
-2 Corintios 5:17 enlaza el par de la causa con {therefore}: {Therefore if any man be in Christ, he is a new creature}. El {therefore} del inglés es el {so} de consecuencia, y la frase entera es {because} más {so} escrito por extenso.
+## yet
 
-## While no es aunque
+{yet} tiene dos usos. Como conjunción es «sin embargo»: {he was poor, yet he gave}. Como adverbio es «todavía» en negaciones y preguntas: {not yet}.
 
-El error que más aparece en traducción es {while} traducido por "aunque". {While} significa **al mismo tiempo que**: {While I was at home, she called}. Para el sentido concessivo el inglés usa {while} en el sentido de "aunque" solo en inglés arcaico y bíblico, y aun así el lector contemporáneo lo entiende como temporal.
+## En la KJV
 
-La prueba es el tiempo de la segunda cláusula. Si es simultánea, {while} es temporal. Si es concessiva, es {although}.
-
-## Las cuatro formas de decir la misma condición
-
-La condicional tiene cuatro pares, y el Normalmente conoce uno. {If} y {unless} son el mismo par visto de dos lados: {If you come, I will stay} y {Unless you come, I will stay}. {Though} y {even though} difieren en énfasis: {even though} insiste en el contraste. {So that} y {in order that} introducen finalidad, y {as long as} y {provided that} introducen condición prolongada.
-
-Lo que cambia el sentido es siempre el mismo elemento: un {not} dentro del {if}, un {even} antes del {though}, un {long} dentro del {as long as}. La cláusula es idéntica.`),
+{for} une muchas frases con el sentido de «pues, porque»: {for thou art with me}. Hoy, en la conversación, se dice {because}.`),
   vocab: [
-    V('and', 'and', 'y'),
-    V('but', 'but', 'pero'),
-    V('or', 'or', 'o'),
-    V('nor', 'nor', 'ni'),
-    V('for', 'for', 'porque (arcaico)'),
-    V('yet', 'yet', 'sin embargo'),
-    V('so', 'so', 'así que'),
     V('because', 'because', 'porque'),
+    V('so', 'so', 'por eso'),
+    V('but', 'but', 'pero'),
     V('although', 'although', 'aunque'),
     V('though', 'though', 'aunque'),
     V('while', 'while', 'mientras'),
-    V('unless', 'unless', 'a menos que'),
-    V('even though', 'even', 'aun que'),
-    V('so that', 'so', 'para que'),
-    V('as long as', 'as long as', 'mientras, con tal que'),
-    V('therefore', 'therefore', 'por lo tanto'),
+    V('before', 'before', 'antes de (que)'),
+    V('after', 'after', 'después de (que)'),
+    V('tired', 'tired', 'cansado'),
+    V('rain', 'rain', 'lluvia'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'For significa porque y no por el bien de; yet significa sin embargo y nunca todavía.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Because da causa y so da consecuencia; intercambiar los dos invierte la lógica de la frase.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Although es concessiva y because es causal, y cualquiera de las dos puede abrir la cláusula.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'While significa al mismo tiempo que; para el sentido concessivo usa although o though.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'If y unless, though y even though, so that y in order that, as long as y provided that son pares que difieren en un solo elemento.',
-      ),
-    },
+    { n: '1', text: T('{because} + frase; {because of} + nombre.') },
+    { n: '2', text: T('{although} o {but}: uno solo por frase.') },
+    { n: '3', text: T('Tras {when}, {until}, {before} y {after}, el futuro se dice con el presente.') },
   ],
   notes: [
-    {
-      label: T('Bíblico:'),
-      text: T(
-        'Juan 12:37 trae Though y yet en la misma cláusula, y 2 Corintios 5:17 trae therefore, que es el par because y so escrito por extenso.',
-      ),
-    },
-    {
-      label: T('Diagnóstico:'),
-      text: T(
-        'Si alguien escribe "Aunque estaba enfermo, me quedé en casa", ha puesto donde un because. La prueba es preguntar cuál de las dos cláusulas explica a la otra.',
-      ),
-    },
+    { label: T('though y thought'), text: T('No confundas {though} «aunque» con {thought} «pensó, pensamiento» ni con {through} «a través de». La escritura se parece; el sonido, no.') },
   ],
   examples: [
-    { text: '{I stayed home, for I was ill}', gloss: T('me quedé en casa, porque estaba enfermo') },
-    { text: '{He is old, yet he works hard}', gloss: T('es viejo, sin embargo trabaja duro') },
-    {
-      text: '{I stayed home because I was ill}',
-      gloss: T('me quedé en casa porque estaba enfermo'),
-    },
-    { text: '{I was ill, so I stayed home}', gloss: T('estaba enfermo, así que me quedé en casa') },
-    { text: '{Although it rained, we went out}', gloss: T('aunque llovía, salimos') },
-    {
-      text: '{While I was at home, she called}',
-      gloss: T('mientras yo estaba en casa, ella llamó'),
-    },
-    {
-      text: '{Though he had done so many miracles, yet they believed not}',
-      gloss: T('aunque había hecho tantos milagros, aun así no creyeron'),
-    },
-    {
-      text: '{Therefore if any man be in Christ, he is a new creature}',
-      gloss: T('por lo tanto, si alguien está en Cristo, es nueva criatura'),
-    },
-    { text: '{Unless you come, I will stay}', gloss: T('a menos que vengas, me quedo') },
-    { text: '{even though he is tired}', gloss: T('aun que esté cansado') },
+    { text: 'We love him, because he first loved us', gloss: T('Nosotros lo amamos porque él nos amó primero.') },
+    { text: 'Yea, though I walk through the valley of the shadow of death, I will fear no evil', gloss: T('Aunque ande por el valle de la sombra de muerte, no temeré mal alguno.') },
+    { text: 'I must work the works of him that sent me, while it is day', gloss: T('Me es necesario hacer las obras del que me envió, mientras es de día.') },
+    { text: 'Wait here until she comes.', gloss: T('Espera aquí hasta que ella venga.') },
   ],
   tables: [
-    {
-      caption: T('Las coordinadas'),
-      head: [T('Conjunción'), T('Función'), T('Ejemplo')],
-      rows: [
-        ['{and}', T('suma'), '{He read and she wrote}'],
-        ['{but}', T('contraste'), '{He read but she wrote}'],
-        ['{or}', T('alternativa'), '{Do you read or write}'],
-        ['{nor}', T('negación acumulada'), '{neither read nor write}'],
-        ['{for}', T('causa, arcaico'), '{I stayed, for I was ill}'],
-        ['{yet}', T('contraste enfático'), '{He is old, yet he works}'],
-        ['{so}', T('consecuencia'), '{I was ill, so I stayed}'],
-      ],
-    },
-    {
-      caption: T('Los pares que el alumno invierte'),
-      head: [T('Par'), T('Primer sentido'), T('Segundo sentido')],
-      rows: [
-        ['{because} / {so}', T('causa'), T('consecuencia')],
-        ['{although} / {because}', T('concesiva'), T('causal')],
-        ['{if} / {unless}', T('hipótesis'), T('hipótesis negada')],
-        ['{though} / {even though}', T('concesiva'), T('concesiva enfática')],
-        ['{so that} / {in order that}', T('finalidad'), T('finalidad explícita')],
-      ],
-    },
-    {
-      caption: T('Cuándo la conjunción abre la cláusula'),
-      head: [T('Conjunción'), T('¿Puede abrir?'), T('Ejemplo')],
-      rows: [
-        ['{because}', T('sí'), '{Because it rained, we stayed}'],
-        ['{so}', T('sí, con coma'), '{It rained, so we stayed}'],
-        ['{although}', T('sí'), '{Although it rained, we went}'],
-        ['{though}', T('sí'), '{Though he asked, I refused}'],
-        ['{while}', T('sí, pero temporal'), '{While we waited, he called}'],
-      ],
-    },
+    { caption: T('Pares que se confunden'), head: [T('Ante frase'), T('Ante nombre'), T('Sentido')], rows: [['because it rained', 'because of the rain', T('causa')], ['although it rained', 'in spite of the rain', T('contraste')], ['while it rained', 'during the rain', T('tiempo')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál frase es correcta?'),
-    options: [
-      T('Because it rained, we stayed home'),
-      T('Although it rained, we stayed home'),
-      T('So it rained, we stayed home'),
-      T('While it rained, we stayed home'),
-    ],
-    answer: 1,
-    hint: T('La lluvia es el obstáculo, no la causa: usa although.'),
-  },
+  exercise: { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('Although he was tired, but he went on.'), T('Although he was tired, he went on.'), T('Because of he was tired, he slept.')], answer: 1, explanation: T('Con {although} no se usa {but}, y {because of} pide un nombre.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T("Completa la causa: 'I stayed home ___ I was ill.'"),
-      answer: 'because',
-    },
-    {
-      kind: 'fill',
-      prompt: T("Completa la consecuencia: 'I was ill, ___ I stayed home.'"),
-      answer: 'so',
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la conjunción con su función.'),
-      pairs: [
-        { a: 'although', b: T('concesiva') },
-        { a: 'because', b: T('causal') },
-        { a: 'unless', b: T('hipótesis negada') },
-        { a: 'so that', b: T('finalidad') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué frase usa while correctamente?'),
-      options: [
-        T('While he was poor, he was happy'),
-        T('While I read, he slept'),
-        T('While he was poor, he became rich'),
-        T('While the rain, we went out'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Completa: «He was ill, ___ he stayed at home» («Estaba enfermo, por eso se quedó en casa»).'), answer: 'so', hint: T('Trae la consecuencia; dos letras.'), explanation: T('{so} presenta la consecuencia; {because} presentaría la causa.') },
+    { kind: 'choose', prompt: T('«Cuando ella venga, se lo diré» es:'), options: [T('When she will come, I will tell her.'), T('When she comes, I will tell her.'), T('When she will come, I tell her.')], answer: 1, explanation: T('Tras {when}, el futuro se dice con el presente; {will} queda en la otra parte.') },
+    { kind: 'match', prompt: T('Une la conjunción con la idea.'), pairs: [{ a: 'because', b: T('causa') }, { a: 'so', b: T('consecuencia') }, { a: 'although', b: T('contraste') }, { a: 'while', b: T('tiempo') }], answer: [0, 1, 2, 3], explanation: T('Cada conjunción muestra una relación distinta entre las dos partes.') },
   ],
 };

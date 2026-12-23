@@ -2,202 +2,54 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 2,
+  title: T('Cómo se forman las palabras'),
+  subtitle: T('desfazer, livraria, planalto'),
   section: T('Las palabras y sus clases'),
-  title: T('Formación de palabras'),
-  subtitle: T('Derivación, composición y cambio de sentido'),
-  body: C(`**Visión general.** Hay cuatro procesos de formación, separados por cuántos radicales usan y qué tipo de unión: {prefijación}, {sufijación}, {composición} y {aglutinación}.
+  bibleRef: ['JAS.1.22', 'MAT.5.9'],
+  body: C(`El portugués forma palabras de dos modos principales: la derivación parte de una sola raíz; la composición junta dos o más.
 
-**Regla 1.** En la {prefijación} el sentido se invierte sin tocar la categoría: {des-} + {leal} = {desleal}, y {anti-} + {social} = {antisocial}.
+## Derivación con afijos
 
-**Regla 2.** En la {sufijación} cambia la categoría y se mantiene el sentido: {leal} + {-dade} = {lealdade}, {vapor} + {-oso} = {vaporoso}.
+En la prefijal entra un prefijo: {fazer} «hacer», {desfazer} «deshacer». En la sufijal entra un sufijo: {livro} «libro», {livraria} «librería». En la parasintética entran los dos a la vez: {rico} «rico», {enriquecer} «enriquecer». No existe la palabra solo con el prefijo ni solo con el sufijo.
 
-**Regla 3.** En la {composición} ambos radicales están enteros y el guion marca la unión: {guarda} + {chuva} = {guarda-chuva}, {passa} + {tempo} = {passatempo}.
+## Derivación sin afijo
 
-**Regla 4.** La prueba que separa {prefijo} de {sufijo}: el prefijo **invierte el sentido** y el sufijo **cambia la categoría**; {deslealdade} niega, {lealdade} nombra.
+En la regresiva, el verbo pierde el final y da un sustantivo: {pescar} «pescar», {a pesca} «la pesca»; {chorar} «llorar», {o choro} «el llanto». En la impropia, la palabra cambia de clase sin cambiar de forma: {jantar} «cenar» es verbo, {o jantar} «la cena» es sustantivo.
 
-**Aplicación.** En {el Verbo se hizo carne}, el sustantivo {Verbo} es {verbo} + {-o}: raíz {verb-}, sufijo {-o}, y ninguna terminación a la vista porque el nombre propio no la lleva. Es la {sufijación} la que hizo el nombre. Compárese con {passatempo}, que es {composición}: {passa} y {tempo} son dos radicales enteros, y ninguno se volvió nombre por separado. El mismo párrafo usa los dos procesos, y el número de radicales dice cuál es.
+## Composición
 
-**Verificación.** Haz tres preguntas: ¿cuántos radicales aparecen? ¿El **sentido** se invirtió o solo cambió la **categoría**? Y la base, sola, ¿ya es nombre? Una raíz con sentido invertido es {prefijación}; una raíz con categoría nueva es {sufijación}; dos raíces enteras son {composición}. Con esas tres, cualquier palabra nueva se analiza sin diccionario.`),
+En la yuxtaposición, las palabras quedan enteras: {passatempo} «pasatiempo», {guarda-chuva} «paraguas». En la aglutinación, una de ellas pierde algún sonido: {planalto} «meseta» viene de {plano} «plano» y {alto} «alto»; {aguardente} «aguardiente» viene de {água} «agua» y {ardente} «ardiente».`),
   vocab: [
     V('derivação', 'derivação', 'derivación'),
-    V('prefixação', 'prefixação', 'prefijación'),
-    V('sufixação', 'sufixação', 'sufijación'),
     V('composição', 'composição', 'composición'),
-    V('justaposição', 'justaposição', 'yuxtaposición'),
-    V('aglutinação', 'aglutinação', 'aglutinación'),
-    V('guarda-chuva', 'guarda-chuva', 'dos radicales enteros'),
-    V('passatempo', 'passatempo', 'dos raíces, sin guion'),
-    V('-dade', '-dade', 'sufijo que forma sustantivo'),
-    V('desleal', 'desleal', '{des-} más {leal}'),
+    V('desfazer', 'desfazer', 'deshacer'),
+    V('enriquecer', 'enriquecer', 'enriquecer'),
+    V('pesca', 'pesca', 'pesca'),
+    V('choro', 'choro', 'llanto'),
+    V('cumpridores', 'cumpridor', 'cumplidores'),
+    V('ouvintes', 'ouvinte', 'oyentes'),
+    V('pacificadores', 'pacificador', 'pacificadores'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'Hay cuatro procesos de formación, separados por cuántos radicales usan y qué tipo de unión: {prefijación}, {sufijación}, {composición} y {aglutinación}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'En la {prefijación} el sentido se invierte sin tocar la categoría: {des-} + {leal} = {desleal}, y {anti-} + {social} = {antisocial}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'En la {sufijación} cambia la categoría y se mantiene el sentido: {leal} + {-dade} = {lealdade}, {vapor} + {-oso} = {vaporoso}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'En la {composición} ambos radicales están enteros y el guion marca la unión: {guarda} + {chuva} = {guarda-chuva}, {passa} + {tempo} = {passatempo}.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'La prueba que separa {prefijo} de {sufijo}: el prefijo **invierte el sentido** y el sufijo **cambia la categoría**; {deslealdade} niega, {lealdade} nombra.',
-      ),
-    },
+    { n: '1', text: T('Una sola raíz: derivación. Dos o más: composición.') },
+    { n: '2', text: T('Prefijo y sufijo a la vez, sin forma intermedia: parasintética.') },
+    { n: '3', text: T('Palabras enteras: yuxtaposición. Pérdida de sonido: aglutinación.') },
   ],
   notes: [
-    {
-      label: T('El guion que no es unión de afijos'),
-      text: T(
-        '{passatempo} y {guarda-chuva} se escriben sin guion porque ninguna de las dos bases lo necesita. {anti-} sí lo exige en {antisocial}, por la colisión de vocales. El guion marca entonces {composición} en un caso y evita un encuentro fónico en el otro: dos papeles distintos, y solo el segundo tiene que ver con la unión.',
-      ),
-    },
-    {
-      label: T('La raíz que viene de fuera'),
-      text: T(
-        'El latín dejó raíces que el portugués ya no flexiona: {fides} en {fé}, {panis} en {pão}. En esos casos la raíz heredada aparece sola, sin sufijo y sin terminación visible, y es el léxico el que sostiene la palabra. No toda palabra portuguesa tiene afijo visible; algunas son la raíz pura.',
-      ),
-    },
+    { label: T('El guion con {anti-}'), text: T('Ante {s} y {r} no hay guion y la letra se dobla: {antissocial} «antisocial». Ante {i} y {h} hay guion: {anti-inflamatório} «antiinflamatorio», {anti-higiênico} «antihigiénico».') },
   ],
   examples: [
-    {
-      text: 'deslealdade',
-      gloss: T(
-        'Prefijo {des-} y sufijo {-dade} en una misma palabra: dos formaciones sobre la raíz {leal}.',
-      ),
-    },
-    {
-      text: 'lealdade',
-      gloss: T(
-        'Solo {sufijación}: la raíz {leal} sigue positiva y el {-dade} solo nombra la cualidad.',
-      ),
-    },
-    {
-      text: 'antisocial',
-      gloss: T(
-        'Prefijo {anti-} con guion obligatorio; la vocal final del prefijo chocaría con la inicial de la raíz.',
-      ),
-    },
-    {
-      text: 'vaporoso',
-      gloss: T('Sufijo {-oso} forma un adjetivo a partir del sustantivo {vapor}.'),
-    },
-    {
-      text: 'guarda-chuva',
-      gloss: T(
-        'Composición: {guarda} y {chuva} son dos radicales enteros, y el guion marca la unión.',
-      ),
-    },
-    {
-      text: 'passatempo',
-      gloss: T('Composición sin guion: {passa} y {tempo} no chocan por escrito.'),
-    },
-    {
-      text: 'fé',
-      gloss: T('Raíz heredada del latín {fides}, sin sufijo y sin terminación visible.'),
-    },
-    {
-      text: 'pão',
-      gloss: T('Del latín {panis}, con adaptación fónica: {a} en lugar de la {i} latina.'),
-    },
-    {
-      text: 'livraria',
-      gloss: T('Sufijo {-aria} que forma el lugar donde se ejerce el oficio de {livro}.'),
-    },
+    { text: 'sede cumpridores da palavra e não somente ouvintes', gloss: T('Sed cumplidores de la palabra y no solo oyentes. «Cumpridor» viene de «cumprir», y «ouvinte» viene de «ouvir»: derivación sufijal.') },
+    { text: 'bem-aventurados os pacificadores', gloss: T('Bienaventurados los pacificadores. «Bem-aventurado» junta «bem» y «aventurado» sin pérdida de sonido: yuxtaposición.') },
+    { text: 'O choro durou uma noite.', gloss: T('El llanto duró una noche. «Choro» viene del verbo «chorar»: derivación regresiva.') },
   ],
   tables: [
-    {
-      caption: T('Los cuatro procesos'),
-      head: [T('Processo'), T('Radicais'), T('O que muda'), T('Exemplo')],
-      rows: [
-        [T('{prefixação}'), T('um'), T('o sentido inverte'), T('{desleal}')],
-        [T('{sufixação}'), T('um'), T('a categoria muda'), T('{lealdade}')],
-        [T('{composição}'), T('dois inteiros'), T('nasce um sentido novo'), T('{guarda-chuva}')],
-        [
-          T('{aglutinação}'),
-          T('dois, um perdido'),
-          T('a base perde a forma'),
-          T('{homem} de {hominem}'),
-        ],
-      ],
-    },
-    {
-      caption: T('Sufijos que cambian de categoría'),
-      head: [T('Sufixo'), T('Base'), T('Categoria que sai')],
-      rows: [
-        [T('-dade'), T('{leal}'), T('substantivo: {lealdade}')],
-        [T('{-oso}'), T('{vapor}'), T('adjetivo: {vaporoso}')],
-        [T('{-mente}'), T('{rápido}'), T('advérbio: {rapidamente}')],
-        [T('{-ável}'), T('{amigar}'), T('adjetivo: {amigável}')],
-        [T('{-aria}'), T('{livro}'), T('substantivo: {livraria}')],
-        [T('{-eiro}'), T('{padre}'), T('substantivo: {padeiro}')],
-      ],
-    },
-    {
-      caption: T('Prefijos y lo que invierten'),
-      head: [T('Prefixo'), T('Base'), T('Resultado')],
-      rows: [
-        [T('{des-}'), T('{leal}'), T('tira a qualidade: {desleal}')],
-        [T('{in-}'), T('{numerável}'), T('nega: {inumerável}')],
-        [T('{anti-}'), T('{social}'), T('inverte: {antisocial}')],
-        [T('{re-}'), T('{fazer}'), T('repete: {refazer}')],
-        [T('{pre-}'), T('{ver}'), T('antecipa: {prever}')],
-      ],
-    },
+    { caption: T('Modos de formar palabras'), head: [T('Proceso'), T('Ejemplo'), T('Origen')], rows: [[T('prefijal'), 'desfazer', 'des-, fazer'], [T('sufijal'), 'livraria', 'livro, -aria'], [T('parasintética'), 'enriquecer', 'en-, rico, -ecer'], [T('regresiva'), 'a pesca', 'pescar'], [T('impropia'), 'o jantar', 'jantar'], [T('yuxtaposición'), 'passatempo', 'passa, tempo'], [T('aglutinación'), 'planalto', 'plano, alto']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué palabra está formada por {composición}?'),
-    options: [T('{deslealdade}'), T('{guarda-chuva}'), T('{vaporoso}'), T('{antisocial}')],
-    answer: 1,
-    hint: T('Cuenta los radicales enteros: {guarda} y {chuva} son dos.'),
-  },
+  exercise: { kind: 'choose', prompt: T('¿Cómo se formó {enriquecer}?'), options: [T('por composición'), T('por derivación regresiva'), T('por derivación parasintética')], answer: 2, explanation: T('El prefijo {en-} y el sufijo {-ecer} entraron juntos en la raíz de {rico}.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('¿Qué hace el prefijo {des-} en {desleal}?'),
-      options: [
-        T('invierte el sentido de la raíz sin cambiar la categoría'),
-        T('convierte la raíz en sustantivo'),
-        T('añade una terminación de número'),
-        T('une dos radicales enteros'),
-      ],
-      answer: 0,
-      hint: T('{leal} sigue siendo adjetivo en {desleal}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada proceso con la palabra que lo ilustra.'),
-      pairs: [
-        { a: T('{desleal}'), b: T('{prefijación}') },
-        { a: T('{lealdade}'), b: T('{sufijación}') },
-        { a: T('{passatempo}'), b: T('{composición}') },
-        { a: T('{rapidamente}'), b: T('sufijo que crea adverbio') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Hay ______ radicales enteros en {guarda-chuva}, y por eso se llama composición.'),
-      answer: 'dois',
-      hint: T('{guarda} y {chuva}.'),
-    },
+    { kind: 'fill', prompt: T('Forma el sustantivo por derivación regresiva: {pescar}, a ___.'), answer: 'pesca', hint: T('Quita el final del verbo; no pongas sufijo.'), explanation: T('El verbo perdió la {-r} y pasó a nombrar la acción.') },
+    { kind: 'choose', prompt: T('¿Por qué {planalto} es aglutinación?'), options: [T('porque tiene sufijo'), T('porque las dos palabras quedaron enteras'), T('porque {plano} perdió un sonido')], answer: 2, explanation: T('De {plano} quedó {plan-}. Si quedara entero, sería yuxtaposición.') },
+    { kind: 'match', prompt: T('Une la palabra con su modo de formación.'), pairs: [{ a: 'desfazer', b: T('prefijal') }, { a: 'livraria', b: T('sufijal') }, { a: 'passatempo', b: T('yuxtaposición') }, { a: 'o choro', b: T('regresiva') }], answer: [0, 1, 2, 3], explanation: T('Busca primero cuántas raíces hay; luego mira qué se añadió o se quitó.') },
   ],
 };

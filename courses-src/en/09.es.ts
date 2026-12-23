@@ -2,107 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  title: T('Futuro y formas progresivas'),
-  subtitle: T('will, shall, going to; be + -ing'),
+  title: T('El progresivo y el futuro'),
+  subtitle: T('he is teaching, he will come, we are going to pray'),
   section: T('El verbo'),
-  body: C(`## Tres sistemas de futuro
+  bibleRef: ['LUK.13.10', 'JHN.14.3', 'JHN.1.38'],
+  body: C(`El progresivo muestra la acción en curso. Se forma con {be} + verbo en {-ing}.
 
-{Will} es el futuro normal del inglés moderno: {I will pray}. También expresa voluntad, predicción o decisión espontánea: {I will answer}; {He will arrive tomorrow}.
+## Ahora
 
-{Be going to} suele partir de un plan presente o de indicios actuales: {I am going to pray}; {The glass is going to fall}. Una predicción basada en indicios suele ser más fuerte que un futuro simple con will.
+{he is teaching} «él está enseñando». Compara con el presente simple: {he teaches} «él enseña», en general. El español deja decir «¿qué buscas?» para ahora mismo; el inglés prefiere {What are you looking for?}.
 
-{Shall} es menos frecuente en el habla contemporánea cotidiana. Se mantiene en promesas formales, instrucciones, ofrecimientos y lenguaje bíblico: {I shall not want}. No conviertas automáticamente shall en un futuro gramatical separado: interpreta su fuerza en contexto.
+## En el pasado
 
-## Formas progresivas
+{was} o {were} + {-ing} da el escenario: {he was praying when they came} «él estaba orando cuando llegaron».
 
-{Be} + verbo + {-ing} presenta un suceso en curso, temporal o en desarrollo: {I am reading}; {They were praying}. El inglés también emplea esta forma para citas: {I am meeting her at six}.
+## Verbos que quedan en el simple
 
-Los verbos de estado normalmente no van en progresiva: {know}, {believe}, {want}, {belong}, {seem}. Algunos cambian de significado: {be knowing} suele sonar poco natural; {be thinking} expresa una consideración actual. En la Biblia, {is come} puede ser una forma presente arcaica, no una progresiva moderna: identifica el registro antes de analizar -ing.`),
+Los verbos de estado, como {know}, {believe}, {love} y {need} «necesitar», en general no van al progresivo: {I know him}, no {I am knowing him}.
+
+## El futuro
+
+{will} + forma base sirve para promesa, predicción y decisión tomada en el momento: {I will come again} «vendré otra vez». Forma corta: {I'll}. Negación: {will not}, {won't}.
+
+{be going to} + forma base habla de un plan o de algo que ya da señales: {we are going to pray} «vamos a orar».
+
+El progresivo también sirve para lo que ya está acordado: {they are coming tomorrow} «vienen mañana».`),
   vocab: [
-    V('will pray', 'pray', 'voy a orar'),
-    V('going to read', 'read', 'voy a leer'),
-    V('is reading', 'read', 'está leyendo'),
-    V('was coming', 'come', 'estaba viniendo'),
-    V('believe', 'believe', 'creer'),
-    V('know', 'know', 'saber'),
-    V('seem', 'seem', 'parecer'),
+    V('look for', 'look for', 'buscar'),
+    V('seek', 'seek', 'buscar'),
+    V('need', 'need', 'necesitar'),
+    V('again', 'again', 'otra vez'),
     V('tomorrow', 'tomorrow', 'mañana'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T("¿Por qué 'I am believing' suena mal?"),
-    options: [
-      T('Believe es verbo de estado'),
-      T('Falta un sujeto'),
-      T('Es una forma futura'),
-      T('Es correcto'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T("Plan: 'I ___ going to pray.'"), answer: 'am' },
-    {
-      kind: 'match',
-      prompt: T('Relaciona forma y uso.'),
-      pairs: [
-        { a: 'will', b: T('decisión/predicción') },
-        { a: 'going to', b: T('plan/indicio') },
-        { a: 'am -ing', b: T('acción en curso') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué frase describe indicios actuales?'),
-      options: [
-        T('The glass is going to fall'),
-        T('The glass falls tomorrow'),
-        T('I will be fall'),
-        T('The glass go to fall'),
-      ],
-      answer: 0,
-    },
+    V('now', 'now', 'ahora'),
+    V('prepare', 'prepare', 'preparar'),
+    V('place', 'place', 'lugar'),
+    V('promise', 'promise', 'promesa'),
+    V('rise', 'rise', 'levantarse, resucitar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'No uses la progresiva automáticamente con verbos de estado. {believe} describe una posición estable.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'La progresiva puede implicar algo temporal o en desarrollo: He is being patient se diferencia de He is patient.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Will no es automático en cláusulas con if/when. Compara: If I call, I will tell you; If you call, you tell me.',
-      ),
-    },
+    { n: '1', text: T('En curso: {be} + {-ing}.') },
+    { n: '2', text: T('Promesa o decisión del momento: {will}. Plan: {be going to}.') },
+    { n: '3', text: T('Los verbos de estado ({know}, {believe}) quedan en general en la forma simple.') },
   ],
   notes: [
-    {
-      label: T('Registro:'),
-      text: T('Shall e is come son fuertes señales de KJV/inglés arcaico en contexto bíblico.'),
-    },
+    { label: T('El presente simple en la KJV'), text: T('En 1611 el progresivo se usaba menos. {What seek ye?} (Juan 1:38) sería hoy {What are you looking for?}. {ye} es «vosotros».') },
   ],
   examples: [
-    { text: '{I shall not want}', gloss: T('no me faltará — promesa bíblica') },
-    { text: '{They were praying}', gloss: T('estaban orando — acción en curso') },
-    { text: '{I believe}', gloss: T('creo — estado, no progresiva') },
+    { text: 'I will come again, and receive you unto myself', gloss: T('Vendré otra vez y os recibiré conmigo.') },
+    { text: 'And he was teaching in one of the synagogues on the sabbath', gloss: T('Y él estaba enseñando en una de las sinagogas en sábado.') },
+    { text: 'Thy brother shall rise again', gloss: T('Tu hermano resucitará.') },
+    { text: 'We are going to read the Psalm tonight.', gloss: T('Vamos a leer el Salmo esta noche.') },
   ],
   tables: [
-    {
-      caption: T('Futuro y progresiva'),
-      head: [T('Forma'), T('Uso'), T('Ejemplo')],
-      rows: [
-        ['{will + base}', T('voluntad/predicción'), '{I will pray}'],
-        ['{be going to + base}', T('plan/indicio'), '{She is going to leave}'],
-        ['{be + -ing}', T('en curso/cita'), '{I am reading}'],
-      ],
-    },
+    { caption: T('Simple y progresivo'), head: [T('Tiempo'), T('Simple'), T('Progresivo')], rows: [[T('presente'), 'he prays', 'he is praying'], [T('pasado'), 'he prayed', 'he was praying'], [T('futuro'), 'he will pray', 'he will be praying']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué dices de quien ora en este momento?'), options: [T('He is praying.'), T('He prays every day.'), T('He praying now.')], answer: 0, explanation: T('La acción en curso pide {be} + {-ing}, y no puede faltar {be}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con {teach}: «He was ___ when we came» («Él estaba enseñando cuando llegamos»).'), answer: 'teaching', hint: T('Acción en curso en el pasado.'), explanation: T('{was} + {-ing} muestra la acción que ya estaba en curso.') },
+    { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('I know the truth.'), T('I am knowing the truth.'), T('I am know the truth.')], answer: 0, explanation: T('{know} es verbo de estado y queda en la forma simple.') },
+    { kind: 'match', prompt: T('Une la frase con la idea.'), pairs: [{ a: 'I will help you, I promise.', b: T('promesa') }, { a: 'He is going to buy a house next year.', b: T('plan') }, { a: 'He was sleeping.', b: T('acción pasada en curso') }, { a: 'He sleeps here every night.', b: T('hábito') }], answer: [0, 1, 2, 3], explanation: T('{will} promete, {going to} planea, {was} + {-ing} describe, y el presente simple habla de lo que se repite.') },
   ],
 };

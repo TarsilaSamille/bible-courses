@@ -2,226 +2,57 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 25,
-  section: T('El sentido y la subordinación'),
-  title: T('Variación lingüística'),
-  subtitle: T('Variación regional, social, histórica y diastrática'),
-  body: C(`**Visión general.** La variación {diatópica} es geográfica: en Portugal, {autocarro} donde en Brasil se dice {autobús}, y ninguna de las dos formas está mal.
+  title: T('La lengua varía'),
+  subtitle: T('vós sois, vocês são, tu és'),
+  section: T('El sentido y las oraciones subordinadas'),
+  bibleRef: ['MAT.5.13', 'MAT.11.28', 'MAT.6.15'],
+  body: C(`Nadie habla del mismo modo en todo lugar y en toda situación. La variación es normal en cualquier lengua.
 
-**Regla 1.** La variación {diastrática} es social, y lo que cambia es el {registro}: en {Venid} de un rey y en {ven} de un amigo, la forma es la misma y el tono cambia.
+## Cuatro tipos
 
-**Regla 2.** La variación {diafásica} es la del hablante en una situación: en {Está bien} para el médico y en {¿Qué tal?} para un amigo, el mismo sentido recibe formas distintas.
+La histórica viene del tiempo: la Almeida usa {varão} «varón», hoy más raro que {homem}. La regional viene del lugar: en Brasil se dice {estou orando} «estoy orando»; en Portugal, sobre todo {estou a orar}. La social depende del grupo y de la escuela. La de situación va de lo formal a lo informal.
 
-**Regla 3.** Una forma {arcaica} no es un error: en {Él os hablando, así}, el {hablando} es {gerundio} y no {participio}, y la forma es la del portugués antiguo.
+## {tu}, {vós}, {você}, {vocês}
 
-**Regla 4.** La prueba para distinguir {arcaísmo} de {error} es el uso: si la forma aparece en tres traducciones antiguas y en ningún texto contemporáneo, es un {arcaísmo}.
+La Almeida trata a una persona de {tu} y a varias de {vós}. En Brasil, para varias personas, lo común es {vocês}. Se refiere a quien escucha, pero lleva el verbo en tercera persona, como «ustedes»: {vós sois} «vosotros sois», {vocês são} «ustedes son».
 
-**Aplicación.** En {Si tú fuere perfecto, nadie te condenaría}, el {fueres} es una forma que el portugués del siglo XVI usaba como {subjuntivo}, y por eso Juan 3, 21 aparece como {si, después que, fuerdes}. El texto bíblico conserva un tiempo verbal que el portugués actual no tiene, y es lo que la traducción antigua conserva sin darse cuenta.
+## El imperativo
 
-**Verificación.** Para un texto antiguo, pregunta: ¿la forma que parece extraña es {arcaísmo} o {error}? ¿La palabra es {regional} o {desusada}? Y ¿mi objetivo es {traducir la forma} o {traducir el sentido}? Tres preguntas, y la decisión deja de ser arbitraria: en el texto bíblico lo habitual es traducir el sentido y dejar la marca de la forma antigua solo cuando aporta énfasis.`),
+{vinde} «venid» es la forma de {vós}; {venham} «vengan» es la de {vocês}. En la negación, {vós} usa el subjuntivo: {orai} «orad», {não oreis} «no oréis».
+
+## ¿Correcto o adecuado?
+
+La norma escrita es una variedad entre otras, la que se espera en los textos formales.`),
   vocab: [
-    V('diatópica', 'diatópica', 'variación geográfica'),
-    V('diastrática', 'diastrática', 'variación social'),
-    V('diafásica', 'diafásica', 'variación por situación'),
-    V('estilística', 'estilística', 'variación por estilo'),
-    V('registro', 'registro', 'nivel de formalidad'),
-    V('coloquial', 'coloquial', 'registro de la conversación'),
-    V('formal', 'formal', 'registro escrito y solemne'),
-    V('arcaísmo', 'arcaísmo', 'forma de un tiempo anterior'),
-    V('fores', 'fores', 'condicional arcaico de Juan 3, 21'),
-    V('autocarro', 'autocarro', 'forma portuguesa de {autobús}'),
+    V('variação', 'variação', 'variación'),
+    V('norma', 'norma', 'norma'),
+    V('vocês', 'você', 'ustedes'),
+    V('vós', 'vós', 'vosotros'),
+    V('sal', 'sal', 'sal'),
+    V('cansados', 'cansado', 'cansados'),
+    V('oprimidos', 'oprimido', 'oprimidos'),
+    V('ide', 'ir', 'id'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'La variación {diatópica} es geográfica: en Portugal, {autocarro} donde en Brasil se dice {autobús}, y ninguna de las dos formas está mal.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'La variación {diastrática} es social, y lo que cambia es el {registro}: en {Venid} de un rey y en {ven} de un amigo, la forma es la misma y el tono cambia.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'La variación {diafásica} es la del hablante en una situación: en {Está bien} para el médico y en {¿Qué tal?} para un amigo, el mismo sentido recibe formas distintas.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'Una forma {arcaica} no es un error: en {Él os hablando, así}, el {hablando} es {gerundio} y no {participio}, y la forma es la del portugués antiguo.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'La prueba para distinguir {arcaísmo} de {error} es el uso: si la forma aparece en tres traducciones antiguas y en ningún texto contemporáneo, es un {arcaísmo}.',
-      ),
-    },
+    { n: '1', text: T('{vós} lleva la segunda persona del plural; {vocês}, la tercera.') },
+    { n: '2', text: T('Imperativo de {vós}: en general, el presente sin {-s}. {orais} da {orai}. Excepción: {sede}, de {ser}.') },
+    { n: '3', text: T('Imperativo de {vocês}: usa el presente de subjuntivo, {orem}.') },
   ],
   notes: [
-    {
-      label: T('La forma antigua que aporta énfasis'),
-      text: T(
-        'El {fueres} de Juan 3, 21 no es una forma que el portugués dejó de usar por descuido: marca el tiempo del verbo principal en una lectura antigua, y el griego {ἐάν τις ἰδίῳ αὐτοῦ τηρῇ} usa el {ἐάν}, que es condicional. Donde la traducción antigua escribe {fueres}, está marcando algo que el {se} del portugués actual no marca, y por eso la forma antigua no es simplemente superflua.',
-      ),
-    },
-    {
-      label: T('Lo que no es variación sino error'),
-      text: T(
-        'No toda forma distinta es variación: si un texto moderno emplea {vos} en un contexto donde la norma del siglo no lo usaba, eso es un {error} de edición, no {diatopía}. El criterio es el uso documentado del período, y por eso leer un texto antiguo exige saber en qué siglo se escribió.',
-      ),
-    },
+    { label: T('{fores} no es arcaísmo'), text: T('{quando fores} «cuando vayas» es el futuro de subjuntivo de {ir} o de {ser}, tiempo vivo en el portugués de hoy. Lo que cambió en buena parte de Brasil fue la persona: se dice más {quando você for}.') },
   ],
   examples: [
-    {
-      text: 'Se tu fores perfeito',
-      gloss: T('{fueres} es el condicional arcaico de Juan 3, 21, y no una forma común.'),
-    },
-    {
-      text: 'Vinde e segui-me',
-      gloss: T(
-        '{Venid} es el imperativo de {venir}, y también el tratamiento antiguo que el portugués actual perdió.',
-      ),
-    },
-    {
-      text: 'o pão da vida',
-      gloss: T(
-        '{Pan} viene del latín {panis}, y el plural {panes} es un arcaísmo de número, no un error.',
-      ),
-    },
-    {
-      text: 'o Filho do Homem',
-      gloss: T(
-        'El {o} antes de {Hijo} es la forma del griego {τοῦ υἱοῦ}, que el portugués antiguo traducía literalmente.',
-      ),
-    },
-    {
-      text: '{autocarro}, {ônibus}',
-      gloss: T(
-        'Forma {diatópica}: {autocarro} en Portugal y {autobús} en Brasil, sin que ninguna esté mal.',
-      ),
-    },
-    {
-      text: 'Oxalá',
-      gloss: T(
-        'Forma {arcaica} todavía viva en el habla: significa {ojalá que}, y el uso actual es más raro.',
-      ),
-    },
-    {
-      text: 'Está bom, disse o médico',
-      gloss: T(
-        'Registro {formal} con el médico y registro {coloquial} con un amigo, el mismo día.',
-      ),
-    },
-    {
-      text: 'Vós estais salvos',
-      gloss: T('Forma bíblica de tratamiento, que la norma actual solo usa en el sur de Europa.'),
-    },
-    {
-      text: 'Κύριε, σῶσον',
-      gloss: T(
-        'La forma griega {κύριε} es vocativo, y el portugués antiguo escribía {Señor} con mayúscula.',
-      ),
-    },
+    { text: 'Vós sois o sal da terra', gloss: T('Vosotros sois la sal de la tierra. En el uso común de Brasil: «Vocês são o sal da terra».') },
+    { text: 'Vinde a mim, todos os que estais cansados e oprimidos', gloss: T('Venid a mí, todos los que estáis cansados y oprimidos. Con «vocês»: «Venham a mim, todos os que estão cansados e oprimidos».') },
+    { text: 'também vosso Pai vos não perdoará as vossas ofensas', gloss: T('Tampoco vuestro Padre os perdonará vuestras ofensas. Orden antiguo; hoy, «não vos perdoará» o «não lhes perdoará».') },
   ],
   tables: [
-    {
-      caption: T('Los cuatro tipos de variación'),
-      head: [T('Tipo'), T('O que varia'), T('Exemplo'), T('Onde se nota')],
-      rows: [
-        [T('{diatópica}'), T('o lugar'), T('{autocarro}, {ônibus}'), T('Portugal contra o Brasil')],
-        [T('{diastrática}'), T('o grupo social'), T('{tu}, {vós}'), T('família contra escola')],
-        [T('{diafásica}'), T('a situação'), T('{Está bem}, {E aí}'), T('médico contra amigo')],
-        [T('{estilística}'), T('o estilo'), T('{em uso}'), T('literário contra técnico')],
-      ],
-    },
-    {
-      caption: T('Arcaísmo y error: lo que los separa'),
-      head: [T('Caso'), T('O que é'), T('Exemplo'), T('Veredito')],
-      rows: [
-        [T('{forma antiga viva}'), T('arcaísmo'), T('{vós}, {fores}'), T('não corrigir')],
-        [
-          T('{forma de outro dialeto}'),
-          T('diatopia'),
-          T('{ônibus} em Portugal'),
-          T('não corrigir'),
-        ],
-        [
-          T('{forma de nenhum período}'),
-          T('erro de publicação'),
-          T('{nós} no texto grego'),
-          T('corrigir'),
-        ],
-        [
-          T('{forma do tradutor}'),
-          T('opção de tradução'),
-          T('{carne} por {corpo}'),
-          T('decidir pela força'),
-        ],
-        [
-          T('{desvio de sentido}'),
-          T('erro de tradução'),
-          T('{verbo} trocado por {substantivo}'),
-          T('corrigir'),
-        ],
-      ],
-    },
-    {
-      caption: T('Registros y lo que cada uno espera'),
-      head: [T('Registro'), T('Pessoa'), T('Tratamento'), T('Exemplo')],
-      rows: [
-        [T('{coloquial}'), T('íntima'), T('{tu}'), T('{Ei, vem cá!}')],
-        [T('{familiar}'), T('familia'), T('{você}'), T('{Vem aqui!}')],
-        [T('{formal}'), T('instituição'), T('{você}'), T('Solicito a presença')],
-        [T('{literário}'), T('texto antigo'), T('{tu} ou {vós}'), T('Amigo, chamado Senhor')],
-      ],
-    },
+    { caption: T('De {vós} a {vocês}'), head: [T('Verbo'), T('vós, presente'), T('vocês, presente'), T('Orden a vós'), T('Orden a vocês')], rows: [['orar', 'orais', 'oram', 'orai', 'orem'], ['crer', 'credes', 'creem', 'crede', 'creiam'], ['pedir', 'pedis', 'pedem', 'pedi', 'peçam'], ['vir', 'vindes', 'vêm', 'vinde', 'venham'], ['ir', 'ides', 'vão', 'ide', 'vão']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {Si tú fuere perfecto}, la forma {fueres} es:'),
-    options: [
-      T('un arcaísmo, no un error: es el condicional del portugués antiguo'),
-      T('un error de tipeo, porque {fueres} no existe'),
-      T('un dialecto aún hablado en el Norte'),
-      T('un error de régimen, porque se cambió el verbo {ser}'),
-    ],
-    answer: 0,
-    hint: T('La forma aparece en traducciones antiguas y en ninguna contemporánea: es arcaísmo.'),
-  },
+  exercise: { kind: 'choose', prompt: T('{Orai!} «¡Orad!», dicho a varias personas con {vocês}, queda:'), options: [T('Oram!'), T('Orem!'), T('Ores!')], answer: 1, explanation: T('El imperativo de {vocês} viene del presente de subjuntivo. {oram} es presente de indicativo.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('La variación entre {autocarro} y {autobús} es:'),
-      options: [
-        T('diatópica, porque cambia con el lugar'),
-        T('diastrática, porque cambia con la clase social'),
-        T('diafásica, porque cambia con la situación'),
-        T('estilística, porque cambia con el estilo'),
-      ],
-      answer: 0,
-      hint: T('Lo que cambia aquí es el país de quien habla.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada caso con el veredicto correcto.'),
-      pairs: [
-        { a: T('{vos} en una traducción antigua'), b: T('arcaísmo, no corregir') },
-        { a: T('{fueres} en Juan 3, 21'), b: T('arcaísmo que aporta énfasis') },
-        { a: T('{autobús} en Portugal'), b: T('diatopía, no corregir') },
-        { a: T('una forma que no es de ningún período'), b: T('error de edición') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('La variación que cambia con el {lugar} del hablante es la ______.'),
-      answer: 'diatópica',
-      hint: T('{autocarro} frente a {autobús}.'),
-    },
+    { kind: 'fill', prompt: T('Pasa a {vocês}: {vós sois}, «vocês ___».'), answer: 'são', hint: T('Es la misma forma de {eles}.'), explanation: T('{vocês} lleva el verbo en tercera persona del plural.') },
+    { kind: 'choose', prompt: T('En {quando fores}, {fores} es:'), options: [T('condicional'), T('futuro de subjuntivo'), T('imperfecto de subjuntivo')], answer: 1, explanation: T('Viene de {foram} sin {-am}, más el {-es} de {tu}. El condicional sería {irias} o {serias}.') },
+    { kind: 'match', prompt: T('Une la orden con {vós} con la orden con {vocês}.'), pairs: [{ a: 'vinde', b: 'venham' }, { a: 'ide', b: 'vão' }, { a: 'crede', b: 'creiam' }, { a: 'pedi', b: 'peçam' }], answer: [0, 1, 2, 3], explanation: T('El sentido es el mismo; cambia el modo de tratar a quien escucha.') },
   ],
 };

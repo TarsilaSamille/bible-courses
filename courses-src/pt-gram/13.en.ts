@@ -2,192 +2,54 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 13,
-  section: T('Word inflection and agreement'),
-  title: T('Phonology and accentuation'),
-  subtitle: T('Phonemes, syllables and stress'),
-  body: C(`**Overview.** The {vowel} is the nucleus of the syllable: in {Deus} the sound {e} alone forms a nucleus; in {Deus} the syllable {Deus} has its nucleus at {eu}.
+  title: T('Sounds, syllables and accents'),
+  subtitle: T('amor, vida, lâmpada'),
+  section: T('Inflection and agreement'),
+  bibleRef: ['PSA.119.105', 'PSA.23.5', 'LUK.2.14'],
+  body: C(`A letter is the written sign; a phoneme is the sound. {chave} "key" has five letters and four phonemes, because {ch} stands for a single sound.
 
-**Rule 1.** The stressed syllable can be the last, the next to last or the third from last: {casa} is oxytone, {casa} paroxytone and {casa} proparoxytone.
+## The stressed syllable
 
-**Rule 2.** The accent is compulsory in an oxytone ending in {a}, {e}, {o} followed by {s}, or {n}: in {pão}, {café}, {sofás}, {padrões}.
+It is the strongest in the word. If it is the last, the word is {oxítona}: {amor} "love". If it is the last but one, {paroxítona}: {vida} "life". If it is the third from the end, {proparoxítona}: {lâmpada} "lamp".
 
-**Rule 3.** The {differential} accent marks the difference between identical words: in {tem} and {têm}, the accent says {he has} from {they have}.
+## Which words take an accent
 
-**Rule 4.** Ancient Greek marks stress by position rather than by sound: {λόγος} is oxytone, {λόγου} paroxytone, and the same stress becomes a Portuguese accent or does not.
+All words stressed on the third from the end: {cálice} "cup", {médico} "doctor". Words stressed on the last, if they end in {-a}, {-e}, {-o}, with or without {-s}, or in {-em}, {-ens}: {Josué} "Joshua", {avó} "grandmother", {também} "also". Words stressed on the last but one with less common endings, such as {-l}, {-r}, {-n}, {-x}, {-i} and a diphthong: {fácil} "easy", {caráter} "character", {glória} "glory". Stressed one-syllable words in {-a}, {-e}, {-o}: {fé} "faith", {pó} "dust".
 
-**Application.** In {Ele tem razão}, the accent is **differential** and sits on the verb {tem}, not on a noun: the same form {tem} is written {têm} when the subject is plural. In {A versão 2.0 de Israel}, the {2.0} is a numeral with a temporal accent, not a personal name. Ancient Greek **had no graphic accent** like Portuguese: Greek accentuation is additive and marks stress with an acute or a grave depending on the syllable.
+## The marks
 
-**Check.** Ask three questions: how many syllables does the word have? Is the stressed one the last, the next to last or the third from last? Does the word end in a vowel, {n} or {s}? With those three, the compulsory accent follows. And be suspicious of a word that looks unaccented: if it is an oxytone ending in a vowel, {n} or {s}, the accent is compulsory and it is there.`),
+The acute marks an open stressed vowel, {avó}, or stressed {i} and {u}, {saída} "exit"; it also appears in the ending {-ém}, {também}. The circumflex marks a closed vowel, {avô} "grandfather". The tilde shows a nasal sound, {mãe} "mother". The grave shows crasis, {à}.`),
   vocab: [
-    V('fonema', 'fonema', 'smallest distinctive sound'),
-    V('vogal', 'vogal', 'sound forming the syllable nucleus'),
-    V('consoante', 'consoante', 'sound that cannot form a nucleus alone'),
-    V('sílaba', 'sílaba', 'group with one vowel as nucleus'),
-    V('tônica', 'tônica', 'syllable of greatest intensity'),
-    V('oxítona', 'oxítona', 'stress on the last syllable'),
-    V('paroxítona', 'paroxítona', 'stress on the next to last syllable'),
-    V('entonação', 'entonação', 'curve of the voice in speech'),
-    V('tem', 'tem', 'third person singular, no differential accent'),
-    V('têm', 'têm', 'third person plural, with differential accent'),
+    V('sílaba', 'sílaba', 'syllable'),
+    V('lâmpada', 'lâmpada', 'lamp'),
+    V('cálice', 'cálice', 'cup'),
+    V('glória', 'glória', 'glory'),
+    V('fé', 'fé', 'faith'),
+    V('avó', 'avó', 'grandmother'),
+    V('avô', 'avô', 'grandfather'),
+    V('chave', 'chave', 'key'),
+    V('também', 'também', 'also'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'The {vowel} is the nucleus of the syllable: in {Deus} the sound {e} alone forms a nucleus; in {Deus} the syllable {Deus} has its nucleus at {eu}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'The stressed syllable can be the last, the next to last or the third from last: {casa} is oxytone, {casa} paroxytone and {casa} proparoxytone.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'The accent is compulsory in an oxytone ending in {a}, {e}, {o} followed by {s}, or {n}: in {pão}, {café}, {sofás}, {padrões}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'The {differential} accent marks the difference between identical words: in {tem} and {têm}, the accent says {he has} from {they have}.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'Ancient Greek marks stress by position rather than by sound: {λόγος} is oxytone, {λόγου} paroxytone, and the same stress becomes a Portuguese accent or does not.',
-      ),
-    },
+    { n: '1', text: T('Every word stressed on the third syllable from the end takes an accent.') },
+    { n: '2', text: T('As a rule, a word stressed on the last but one and ending in {-a}, {-e}, {-o} or {-em}, with no final diphthong, takes no accent: {casa}, {homem}.') },
+    { n: '3', text: T('Acute: usually an open sound. Circumflex: closed sound.') },
   ],
   notes: [
-    {
-      label: T('The Greek accent that marks position, not sound'),
-      text: T(
-        'Ancient Greek was recessive: it wrote {λόγος} and {λόγου} with the same accent because Greek stress is recessive and the final syllable takes no accent. A translator has to decide whether to carry Greek stress into Portuguese, and almost never does: {logos} becomes {logotipo} or {Logos}, with the accent at the front. Greek stress is information, and transcription loses it.',
-      ),
-    },
-    {
-      label: T('The differential accent and what it saves'),
-      text: T(
-        'In {Ele tem razão} and {Eles têm razão}, only the accent tells one sentence from the other, and what it saves is the number of the subject. It is the only accent in Portuguese that does not mark stress: it marks contrast between two words spelled alike. Everything else in Greek accentuation is about where the voice strikes; this one is about who performs the action.',
-      ),
-    },
+    { label: T('Accents that tell words apart'), text: T('{pôde} "could" is past and {pode} "can" is present. {pôr} "to put" is a verb and {por} "by" is a preposition. {têm} "they have" and {vêm} "they come" are plural; {tem} and {vem} are singular.') },
   ],
   examples: [
-    { text: 'casa', gloss: T('Paroxytone: the stressed syllable is the next to last, {ca}.') },
-    {
-      text: 'cántaro',
-      gloss: T('Proparoxytone: the stressed syllable is the third from last, {cán}.'),
-    },
-    { text: 'sofá', gloss: T('Oxytone ending in {a}: the accent is compulsory.') },
-    { text: 'sofás', gloss: T('Oxytone ending in {s}: the accent is still compulsory.') },
-    {
-      text: 'pão',
-      gloss: T('Oxytone ending in {ão}: the accent sits on the {ã} and not on the {o}.'),
-    },
-    {
-      text: 'parcial',
-      gloss: T('Paroxytone ending in {l}: the accent is optional and normally not written.'),
-    },
-    {
-      text: 'Ele tem razão.',
-      gloss: T('No differential accent: the subject is {ele}, and the sentence is affirmative.'),
-    },
-    {
-      text: 'Eles têm razão.',
-      gloss: T('Differential accent present: the subject is {eles}, and the accent says so.'),
-    },
-    {
-      text: 'A versão 2.0 de Israel',
-      gloss: T('{2.0} is a numeral with a temporal accent, not a personal name.'),
-    },
+    { text: 'Lâmpada para os meus pés é tua palavra', gloss: T('Your word is a lamp to my feet. "Lâmpada" is stressed on the third syllable from the end. "Pés" is a stressed monosyllable in "-es".') },
+    { text: 'o meu cálice transborda', gloss: T('My cup overflows. "Cálice": the strong syllable is "cá", the third from the end.') },
+    { text: 'Glória a Deus nas alturas', gloss: T('Glory to God in the highest. "Glória" is stressed on the last but one and ends in a diphthong.') },
   ],
   tables: [
-    {
-      caption: T('Stress position and the accent'),
-      head: [T('Tipo'), T('Onde fica a tônica'), T('Acento'), T('Exemplo')],
-      rows: [
-        [T('{oxítona}'), T('última sílaba'), T('nem sempre'), T('{sofá}')],
-        [T('{paroxítona}'), T('penúltima sílaba'), T('às vezes'), T('{parcial}')],
-        [T('{proparoxítona}'), T('antepenúltima sílaba'), T('nunca'), T('{cântaro}')],
-        [T('{heptassílaba}'), T('sétima sílaba'), T('nunca'), T('{{exceção}}')],
-      ],
-    },
-    {
-      caption: T('Compulsory accent, by ending'),
-      head: [T('Termina em'), T('Tipo'), T('Acento'), T('Exemplo')],
-      rows: [
-        [T('{a}, {e}, {o}'), T('oxítona'), T('obrigatório'), T('{sofá}, {café}')],
-        [T('{n}, {s}'), T('oxítona'), T('obrigatório'), T('{padrões}, {sofás}')],
-        [T('{ão}'), T('oxítona'), T('obrigatório'), T('{pão}')],
-        [T('{i}, {u} sem {s}'), T('oxítona'), T('obrigatório'), T('{saí}, {argúi}')],
-        [T('consoante'), T('oxítona'), T('nunca'), T('{fúlgido}')],
-        [T('{l}'), T('paroxítona'), T('facultativo'), T('{parcial}')],
-        [T('{n}'), T('paroxítona'), T('facultativo'), T('{imenso}')],
-      ],
-    },
-    {
-      caption: T('Differential accent between identical words'),
-      head: [T('Sem acento'), T('Com acento'), T('Diferença'), T('Frase')],
-      rows: [
-        [T('{tem}'), T('{têm}'), T('singular e plural'), T('{ele tem}, {eles têm}')],
-        [T('{sou}'), T('{só}'), T('verbo e advérbio'), T('{sou fiel}, {só ele vem}')],
-        [T('{tu}'), T('{tú}'), T('pronome e advérbio'), T('{tu vens}, {aqui só tu}')],
-        [T('{ele}'), T('{éle}'), T('pronome e advérbio antigo'), T('{ele vai}, {éle próprio}')],
-        [T('{por}'), T('{pôr}'), T('preposição e verbo'), T('{por amor}, {vou pôr o sol}')],
-        [
-          T('{quase}'),
-          T('{quase}'),
-          T('advérbios em orações distintas'),
-          T('{quase três}, {quase não}'),
-        ],
-      ],
-    },
+    { caption: T('Where the stress falls'), head: [T('Name'), T('Stressed syllable'), T('No accent'), T('Accent')], rows: [['oxítona', T('last'), 'amor, feliz', 'avó, também'], ['paroxítona', T('last but one'), 'vida, homem', 'fácil, glória'], ['proparoxítona', T('third from the end'), T('none'), 'cálice, médico']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {sofás}, the accent is:'),
-    options: [
-      T('compulsory, because it is an oxytone ending in {s}'),
-      T('optional, as in every paroxytone'),
-      T('differential, because it distinguishes {sofa}'),
-      T('absent, because the word already has {s}'),
-    ],
-    answer: 0,
-    hint: T('An oxytone ending in {s} always takes the accent.'),
-  },
+  exercise: { kind: 'choose', prompt: T('{cálice} takes an accent because it is:'), options: [T('oxítona'), T('proparoxítona'), T('paroxítona')], answer: 1, explanation: T('The strong syllable is the third from the end, and all such words take an accent.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('The difference between {tem} and {têm} is marked by:'),
-      options: [
-        T('a differential accent, which says the number of the subject'),
-        T('a different vowel in the middle of the word'),
-        T('the ending {m} against {n}'),
-        T('the intonation of the sentence'),
-      ],
-      answer: 0,
-      hint: T('The two words are identical in writing apart from the accent.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each word to the stress pattern it has.'),
-      pairs: [
-        { a: T('{café}'), b: T('{oxytone}') },
-        { a: T('{parcial}'), b: T('{paroxytone}') },
-        { a: T('{cântaro}'), b: T('{proparoxytone}') },
-        { a: T('{imenso}'), b: T('paroxytone with an optional accent') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('undefined'),
-      answer: 'tônica',
-      hint: T('In {café}, the stressed syllable is {fé}.'),
-    },
+    { kind: 'fill', prompt: T('The accent is missing in "lampada" ("lamp"). Write it correctly: ___.'), answer: 'lâmpada', hint: T('Before {m}, the vowel has a closed sound.'), explanation: T('It is stressed on the third syllable from the end, and the closed vowel takes a circumflex.') },
+    { kind: 'choose', prompt: T('Why does {fácil} have an accent and {vida} not?'), options: [T('{fácil} is stressed on the last syllable'), T('{fácil} ends in {-l}'), T('{fácil} is an adjective')], answer: 1, explanation: T('Both are stressed on the last but one; the ending {-l} calls for an accent and {-a} does not.') },
+    { kind: 'match', prompt: T('Match the word with its type.'), pairs: [{ a: 'amor', b: 'oxítona' }, { a: 'vida', b: 'paroxítona' }, { a: 'médico', b: 'proparoxítona' }, { a: 'fé', b: T('stressed monosyllable') }], answer: [0, 1, 2, 3], explanation: T('Count the syllables from the end of the word.') },
   ],
 };

@@ -2,230 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 18,
-  section: T('La flexión de la palabra y la concordancia'),
-  title: T('Concordancia en detalle'),
-  subtitle: T('Casos especiales de verbos y nombres'),
-  body: C(`**Visión general.** En la construcción {impersonal}, {haber} permanece en tercera del singular: en {había muchas personas}, el {había} no concuerda con {personas}.
+  title: T('Casos especiales de concordancia'),
+  subtitle: T('havia trevas, faz dois anos, são três horas'),
+  section: T('La flexión y la concordancia'),
+  bibleRef: ['GEN.1.2', 'JHN.14.2', 'MRK.4.36'],
+  body: C(`En algunos casos el verbo no sigue la regla simple, porque no hay sujeto o porque es difícil de ver.
 
-**Regla 1.** {Haber} en el sentido de {existir} concuerda con el sujeto: en {había dos dioses}, el verbo va al plural porque son dos, y es ese sentido el que cambia la regla.
+## {haver} y {fazer}
 
-**Regla 2.** Un {sujeto oracional} no flexiona el verbo: en {Es necesario que vengas}, el {es} queda en tercera del singular incluso con una oración entera de sujeto.
+En el sentido de existir, {haver} no tiene sujeto y queda en singular: {havia muitos barcos} «había muchos barcos». {existir} tiene sujeto y concuerda: {existiam muitos barcos} «existían muchos barcos». {fazer}, para el tiempo pasado, también queda en singular: {faz dois anos} «hace dos años».
 
-**Regla 3.** Con sujeto {colectivo}, el verbo puede ir en singular o en plural según el sentido: en {el pueblo salió} actúa el todo, en {el pueblo salieron} actúan las partes.
+## {ser} en las horas
 
-**Regla 4.** La concordancia nominal va con el {nombre}: en portugués {as mesmas plataformas} («las mismas plataformas»), {mesmas} es femenino plural por concordar con {plataformas}, no con el artículo {as}.
+Concuerda con el número: {é uma hora} «es la una», {são três horas} «son las tres».
 
-**Aplicación.** En {Muchos de los que estaban oyendo decían unos a otros}, el sujeto {Muchos} es **indeterminado** y el verbo {decían} está en plural, lo que se permite porque el sujeto real es {los que estaban oyendo}. En griego, {πάντες} (todos) con sustantivo en plural exige el verbo en plural ({εἶδαν}), y es la concordancia griega, más rígida, la que elimina la ambigüedad que el portugués deja.
+## El pronombre {se}
 
-**Verificación.** Para cualquier verbo, pregunta: ¿cuál es el **sujeto** y es **simple**, **compuesto** o **colectivo**? Si es compuesto, ¿hay {y} o {ni}? Si es colectivo, ¿actúa el **todo** o la **parte**? Y ¿el verbo está en plural por un sujeto {indeterminado} u {oracional}? Para el adjetivo basta una pregunta: ¿con qué concuerda, con el **nombre** o con el **artículo**? Siempre con el nombre.`),
+Con verbo transitivo directo forma pasiva, y el verbo concuerda: {abriram-se as portas} «se abrieron las puertas». Con verbo que pide preposición, el sujeto es indeterminado, y el verbo queda en singular: {precisa-se de obreiros} «se necesitan obreros». En español ese verbo no lleva preposición y concuerda.
+
+## La mayoría
+
+{a maioria dos homens creu} «la mayoría de los hombres creyó» concuerda con {maioria}; {a maioria dos homens creram} concuerda con {homens}. Las dos se aceptan.
+
+## En el nombre
+
+{é proibida a entrada} «está prohibida la entrada», con artículo, concuerda. {é proibido entrada}, sin artículo, no varía.`),
   vocab: [
-    V('impessoal', 'impessoal', 'verbo sin sujeto identificable'),
-    V('haver', 'haver', 'verbo cuya concordancia cambia con el sentido'),
-    V('fazer', 'fazer', 'verbo que indica tiempo o construcción'),
-    V('dar', 'dar', 'verbo que indica un suceso'),
-    V('concordância verbal', 'concordância verbal', 'entre verbo y sujeto'),
-    V('concordância nominal', 'concordância nominal', 'entre nombre y sus modificadores'),
-    V('sujeito oracional', 'sujeito oracional', 'una oración entera como sujeto'),
-    V('pois', 'pois', 'conectivo conclusivo o causal'),
-    V('havia muitas pessoas', 'havia muitas pessoas', 'impersonal: el verbo no flexiona'),
-    V('havia dois deuses', 'havia dois deuses', 'sentido de existir: el verbo flexiona'),
+    V('existir', 'existir', 'existir'),
+    V('impessoal', 'impessoal', 'impersonal'),
+    V('maioria', 'maioria', 'mayoría'),
+    V('barco', 'barco', 'barco'),
+    V('obreiros', 'obreiro', 'obreros'),
+    V('abismo', 'abismo', 'abismo'),
+    V('moradas', 'morada', 'moradas'),
+    V('porta', 'porta', 'puerta'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'En la construcción {impersonal}, {haber} permanece en tercera del singular: en {había muchas personas}, el {había} no concuerda con {personas}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{Haber} en el sentido de {existir} concuerda con el sujeto: en {había dos dioses}, el verbo va al plural porque son dos, y es ese sentido el que cambia la regla.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'Un {sujeto oracional} no flexiona el verbo: en {Es necesario que vengas}, el {es} queda en tercera del singular incluso con una oración entera de sujeto.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'Con sujeto {colectivo}, el verbo puede ir en singular o en plural según el sentido: en {el pueblo salió} actúa el todo, en {el pueblo salieron} actúan las partes.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'La concordancia nominal va con el {nombre}: en portugués {as mesmas plataformas} («las mismas plataformas»), {mesmas} es femenino plural por concordar con {plataformas}, no con el artículo {as}.',
-      ),
-    },
+    { n: '1', text: T('{haver} con el sentido de existir: tercera persona del singular.') },
+    { n: '2', text: T('{se} con transitivo directo: el verbo concuerda con el sujeto pasivo.') },
+    { n: '3', text: T('{se} con verbo con preposición: verbo en singular.') },
   ],
   notes: [
-    {
-      label: T('Lo que la forma griega obliga y el portugués permite'),
-      text: T(
-        'En {πάντες εἶδαν}, la concordancia griega dice que el sujeto era plural y no admite duda. El portugués acepta {todos vieron} para uno y para muchos, y por eso {Muchos de los que oían decían} puede leerse de dos maneras. La gramática griega no es más rica: es más obligatoria, y esa obligación es lo que fuerza al traductor a decidir.',
-      ),
-    },
-    {
-      label: T('El sujeto colectivo y sus dos voces'),
-      text: T(
-        'En {el pueblo salió}, el {pueblo} es singular y el verbo es singular: actúa el todo. En {el pueblo salieron}, la forma del verbo cambia y con ella el sentido: actuaron las partes. El portugués acepta las dos, y el griego antiguo usa {λαός} en plural para las partes. Traducir exige decidir si el original hablaba del todo o de las partes, y esa decisión no aparece en la forma.',
-      ),
-    },
+    { label: T('El auxiliar también queda en singular'), text: T('En la perífrasis con {haver} existencial, el auxiliar no va en plural: {deve haver muitas moradas} «debe de haber muchas moradas», {pode haver dúvidas} «puede haber dudas». Con {existir}, sí: {devem existir muitas moradas}.') },
   ],
   examples: [
-    {
-      text: 'havia muitas pessoas na cidade',
-      gloss: T('{había} es impersonal y queda en tercera del singular, incluso con {personas}.'),
-    },
-    {
-      text: 'havia dois deuses',
-      gloss: T('Sentido de existir: {había} flexiona al plural porque son dos.'),
-    },
-    {
-      text: 'faz dois anos que não o vejo',
-      gloss: T('{hacer} aquí marca tiempo transcurrido, y por eso no flexiona.'),
-    },
-    {
-      text: 'É necessário que venhas',
-      gloss: T('Sujeto oracional: el {es} no flexiona pese a las dos oraciones.'),
-    },
-    {
-      text: 'o povo saiu',
-      gloss: T('Sujeto colectivo en singular: actúa el todo, y el verbo es singular.'),
-    },
-    {
-      text: 'o povo saíram',
-      gloss: T('El mismo sujeto con verbo plural: actuaron las partes del pueblo.'),
-    },
-    {
-      text: 'Muitos dos que estavam ouvindo diziam',
-      gloss: T(
-        'El sujeto real es la oración {los que estaban oyendo}, y es ella la que pide el plural.',
-      ),
-    },
-    {
-      text: 'os mesmos platforms',
-      gloss: T('{mismos} es masculino plural porque concuerda con {platforms}, y no con {los}.'),
-    },
-    {
-      text: 'πάντες εἶδαν',
-      gloss: T(
-        'El griego obliga al plural: {πάντες} y {εἶδαν} dicen ambos que el sujeto era plural.',
-      ),
-    },
+    { text: 'havia trevas sobre a face do abismo', gloss: T('Había tinieblas sobre la faz del abismo. «Trevas» es objeto directo de «havia», no sujeto.') },
+    { text: 'Na casa de meu Pai há muitas moradas', gloss: T('En la casa de mi Padre hay muchas moradas. Nombre en plural, «há» en singular.') },
+    { text: 'havia também com ele outros barquinhos', gloss: T('Había también con él otras barquitas. «Outros barquinhos» es plural, y «havia» queda en singular.') },
   ],
   tables: [
-    {
-      caption: T('Casos de concordancia verbal'),
-      head: [T('Caso'), T('Verbo'), T('Exemplo'), T('Porquê')],
-      rows: [
-        [
-          T('{impessoal}'),
-          T('3.ª do singular'),
-          T('{havia muitas pessoas}'),
-          T('o {haver} não tem sujeito'),
-        ],
-        [
-          T('{haver, sentido de existir}'),
-          T('concorda com o sujeito'),
-          T('{havia dois deuses}'),
-          T('o sentido é de plural'),
-        ],
-        [
-          T('{sujeito oracional}'),
-          T('3.ª do singular'),
-          T('{É necessário vir}'),
-          T('o sujeito é uma unidade'),
-        ],
-        [
-          T('{sujeito indeterminado}'),
-          T('3.ª do singular'),
-          T('{se diz que veio}'),
-          T('não se sabe quem'),
-        ],
-        [T('{sujeito coletivo, todo}'), T('singular'), T('{o povo saiu}'), T('age o conjunto')],
-        [T('{sujeito coletivo, partes}'), T('plural'), T('{o povo saíram}'), T('age a parte')],
-      ],
-    },
-    {
-      caption: T('Concordancia nominal: lo que manda'),
-      head: [T('Palavra'), T('Manda'), T('Exemplo'), T('Se discordar, quem errou')],
-      rows: [
-        [T('artigo'), T('o substantivo'), T('{os} em {os livros}'), T('o artigo')],
-        [T('adjetivo'), T('o substantivo'), T('{antigos} em {livros antigos}'), T('o adjetivo')],
-        [T('numeral'), T('o substantivo'), T('{dois} em {dois livros}'), T('o numeral')],
-        [T('pronome possessivo'), T('o substantivo'), T('{meus} em {meus livros}'), T('o pronome')],
-        [T('aposto'), T('o termo explicado'), T('{o velho Davi}'), T('o aposto')],
-        [T('verbo de ligação'), T('o sujeito'), T('{A palavra é bom}'), T('o predicativo')],
-      ],
-    },
-    {
-      caption: T('Verbos que a veces no flexionan'),
-      head: [T('Verbo'), T('Quando não flexiona'), T('Frase'), T('O que indica')],
-      rows: [
-        [
-          T('{haver}'),
-          T('no sentido de existir ou de clima'),
-          T('{havia muitas}'),
-          T('presença de algo'),
-        ],
-        [
-          T('{fazer}'),
-          T('quando indica tempo decorrido'),
-          T('{faz dois anos}'),
-          T('tempo que passou'),
-        ],
-        [T('{dar}'), T('em {dar três horas}'), T('{dar três horas}'), T('aproximação de tempo')],
-        [T('{ser}'), T('na locução {há de haver}'), T('{há de haver}'), T('obrigação')],
-        [T('{poder}'), T('com valor de aproximação'), T('{pode ser cem}'), T('certeza aproximada')],
-      ],
-    },
+    { caption: T('¿Singular o plural?'), head: [T('Ejemplo'), T('Por qué')], rows: [['Havia dois reis.', T('haver impersonal')], ['Existiam dois reis.', T('sujeto: dois reis')], ['Faz dez anos.', T('tiempo pasado, sin sujeto')], ['São dez horas.', T('ser concuerda con la hora')], ['Abriram-se as portas.', T('sujeto: as portas')], ['Precisa-se de obreiros.', T('sujeto indeterminado')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {había muchas personas}, el verbo {había} queda en singular porque:'),
-    options: [
-      T('es impersonal, y el {haber} de existir no flexiona'),
-      T('el sujeto {personas} es indirecto y por eso no cuenta'),
-      T('{muchas} es adjetivo y los adjetivos no flexionan el verbo'),
-      T('el verbo {había} es defectivo y tiene una sola forma'),
-    ],
-    answer: 0,
-    hint: T('Con {haber} en sentido de existir, el verbo flexiona: prueba {había dos}.'),
-  },
+  exercise: { kind: 'choose', prompt: T('Completa: «___ dois reis naquela terra» («Había dos reyes en aquella tierra»).'), options: [T('Havia'), T('Haviam'), T('Existia')], answer: 0, explanation: T('{haver} con sentido de existir queda en singular. {existir} pediría el plural.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('En {Es necesario que vengas}, el verbo {es} es singular porque:'),
-      options: [
-        T('el sujeto es una oración, y una oración cuenta como una unidad'),
-        T('el sujeto {necesario} es masculino singular'),
-        T('el verbo {vengas} está en subjuntivo'),
-        T('la oración {que vengas} es coordinada'),
-      ],
-      answer: 0,
-      hint: T('El sujeto oracional cuenta como un término, y un término pide el singular.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la oración con el caso de concordancia que tiene.'),
-      pairs: [
-        { a: T('{había muchas personas}'), b: T('impersonal, verbo en singular') },
-        { a: T('{había dos dioses}'), b: T('sentido de existir, verbo en plural') },
-        { a: T('{el pueblo salió}'), b: T('colectivo en el sentido del todo') },
-        { a: T('{Es necesario que vengas}'), b: T('sujeto oracional') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('El adjetivo concuerda con el ______, y nunca con el artículo.'),
-      answer: 'substantivo',
-      hint: T('En {as{profeitas} maiores}, lo que manda es {profetas}.'),
-    },
+    { kind: 'fill', prompt: T('Completa con {fazer} en presente: «___ dez anos que ele voltou» («Hace diez años que volvió»).'), answer: 'Faz', hint: T('El verbo no tiene sujeto.'), explanation: T('Para el tiempo pasado, {fazer} es impersonal y queda en singular.') },
+    { kind: 'choose', prompt: T('¿Cuál sigue la norma escrita?'), options: [T('Abriram-se as portas.'), T('Abriu-se as portas.'), T('Se abriram as portas.')], answer: 0, explanation: T('{as portas} es el sujeto de la pasiva con {se}, y el pronombre no abre el período.') },
+    { kind: 'match', prompt: T('Une la frase con la razón de la concordancia.'), pairs: [{ a: 'Havia muitos discípulos.', b: T('verbo sin sujeto, en singular') }, { a: 'Existiam muitos discípulos.', b: T('verbo que concuerda con el sujeto que va después') }, { a: 'Precisa-se de obreiros.', b: T('sujeto indeterminado con «se»') }, { a: 'São três horas.', b: T('verbo que concuerda con la hora') }], answer: [0, 1, 2, 3], explanation: T('{haver} y {existir} tienen el mismo sentido, pero construcciones distintas.') },
   ],
 };

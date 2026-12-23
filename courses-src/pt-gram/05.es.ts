@@ -2,195 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  section: T('Las palabras y sus clases'),
   title: T('Adverbio, preposición, conjunción e interjección'),
-  subtitle: T('Circunstancia, relación, coordinación y emoción'),
-  body: C(`**Visión general.** El {adverbio} es invariable: en {correu rapidamente}, {rapidamente} no concuerda con nada, y esa prueba lo separa del adjetivo {rápido}.
+  subtitle: T('mansamente, com, porque, ah!'),
+  section: T('Las palabras y sus clases'),
+  bibleRef: ['PSA.23.2', 'JHN.1.1', 'MAT.26.41'],
+  body: C(`Estas cuatro clases son invariables: no tienen masculino, femenino ni plural.
 
-**Regla 1.** La {preposición} liga dos términos y no flexiona: en {com Deus}, {com} liga el verbo al término que hace de objeto indirecto.
+## El adverbio
 
-**Regla 2.** La {conjunción} liga palabras u oraciones: en {Vinde e segui-me}, {e} liga dos oraciones independientes, y ninguna depende de la otra.
+Modifica un verbo, un adjetivo u otro adverbio. Indica tiempo, {hoje} «hoy»; lugar, {ali} «allí»; modo, {mansamente} «mansamente»; negación, {não} «no»; intensidad, {muito} «muy». Por ser invariable, se dice {elas estão muito cansadas} «ellas están muy cansadas».
 
-**Regla 3.** La {interjección} no se liga a nada: en {Aleluia}, la palabra va suelta, y es la pausa en lugar de la coma lo que la marca.
+## La preposición
 
-**Regla 4.** La prueba de las cuatro: ¿la palabra concuerda con algo? Si no, ¿**modifica**, **liga**, **coordena** o **expresa**? Y si liga oraciones, ¿son **independientes** o la segunda **depende** de la primera?
+Une dos palabras y hace que la segunda dependa de la primera: {luz do mundo} «luz del mundo», {creio em Deus} «creo en Dios». Las más usadas son {a} «a», {com} «con», {de} «de», {em} «en», {para} «para», {por} «por», {sem} «sin» y {sobre} «sobre». Varias se juntan con el artículo: {de} + {o} da {do}, {em} + {a} da {na}, {por} + {o} da {pelo}.
 
-**Aplicación.** En {Deus amou o mundo}, la oración tiene {Deus}, {amou} y {mundo}, y nada liga los términos: es la oración más neutra que existe. En {Deus amou este mundo}, el {este} es determinante, y la oración ganó artículo sin verbo. Compárese {muito} en {amou muito}, que modifica al verbo {amou}, y {muito bom}, donde {bom} es adjetivo: la misma forma, la función decidida por lo que tiene al lado.
+## La conjunción
 
-**Verificación.** Dos preguntas deciden la clase. Primera: ¿la palabra **concorda** con algún nombre? Si es así, es sustantivo o adjetivo, y has terminado. Si no, ¿**modifica**, **liga**, **coordena** o **expresa**? Y la segunda pregunta, la de las oraciones: si liga oraciones, ¿son **independientes** o la segunda **depende** de la primera? La primera elimina la mitad de las clases y la segunda decide las cuatro de este capítulo.`),
+Une oraciones o palabras de la misma función: {vigiai e orai} «velad y orad». Puede sumar, {e} «y»; oponer, {mas} «pero»; explicar, {porque} «porque»; poner condición, {se} «si».
+
+## La interjección
+
+Expresa emoción en una sola palabra: {ah!}, {ai!} «¡ay!», {oh!}.
+
+## Las locuciones
+
+Dos o más palabras pueden valer por una: {de manhã} «por la mañana» vale por adverbio, {diante de} «delante de» por preposición, {para que} «para que» por conjunción.`),
   vocab: [
     V('advérbio', 'advérbio', 'adverbio'),
     V('preposição', 'preposição', 'preposición'),
     V('conjunção', 'conjunção', 'conjunción'),
     V('interjeição', 'interjeição', 'interjección'),
-    V('circunstância', 'circunstância', 'circunstancia'),
-    V('coordenativa', 'coordenativa', 'conjunción coordinante'),
-    V('subordinativa', 'subordinativa', 'conjunción subordinante'),
-    V('aleluia', 'aleluia', 'interjección de alabanza'),
-    V('com', 'com', 'preposición que liga verbo y objeto indirecto'),
-    V('rapidamente', 'rapidamente', 'adverbio formado con {-mente}'),
+    V('mansamente', 'mansamente', 'mansamente'),
+    V('vigiai', 'vigiar', 'velad'),
+    V('tentação', 'tentação', 'tentación'),
+    V('princípio', 'princípio', 'principio'),
+    V('hoje', 'hoje', 'hoy'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'El {adverbio} es invariable: en {correu rapidamente}, {rapidamente} no concuerda con nada, y esa prueba lo separa del adjetivo {rápido}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'La {preposición} liga dos términos y no flexiona: en {com Deus}, {com} liga el verbo al término que hace de objeto indirecto.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'La {conjunción} liga palabras u oraciones: en {Vinde e segui-me}, {e} liga dos oraciones independientes, y ninguna depende de la otra.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'La {interjección} no se liga a nada: en {Aleluia}, la palabra va suelta, y es la pausa en lugar de la coma lo que la marca.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'La prueba de las cuatro: ¿la palabra concuerda con algo? Si no, ¿**modifica**, **liga**, **coordena** o **expresa**? Y si liga oraciones, ¿son **independientes** o la segunda **depende** de la primera?',
-      ),
-    },
+    { n: '1', text: T('El adverbio no concuerda: {muito cansadas}, {muito cansado}.') },
+    { n: '2', text: T('La preposición hace que una palabra dependa de otra.') },
+    { n: '3', text: T('La conjunción une oraciones o términos de la misma función.') },
   ],
   notes: [
-    {
-      label: T('El adverbio que flexiona'),
-      text: T(
-        'La regla de que el adverbio no flexiona vale para casi todo el portugués. Las excepciones son {hoje} y {amanhã}, que son adverbios y también flexionan: {hoje} frente a {hojes}. Son adverbios de tiempo, y por eso la regla los exceptúa por su nombre.',
-      ),
-    },
-    {
-      label: T('La palabra que liga y la que solo liga'),
-      text: T(
-        'No toda preposición liga igual: en {caminhou com Deus}, {com} liga el verbo con un nombre; en {caminhou durante a noite}, {durante} liga el verbo con otro adverbio. Y la conjunción liga siempre dos unidades del mismo tipo: dos oraciones, dos sustantivos, dos adjetivos.',
-      ),
-    },
+    { label: T('Cuándo varía {muito}'), text: T('Ante sustantivo, {muito} no es adverbio, sino pronombre indefinido, y concuerda: {muita paz} «mucha paz», {muitas moradas} «muchas moradas». Junto a adjetivo o verbo queda {muito}.') },
   ],
   examples: [
-    {
-      text: 'Deus amou o mundo',
-      gloss: T(
-        'Oración mínima: sujeto, verbo y objeto, sin ninguna de las cuatro palabras de este capítulo.',
-      ),
-    },
-    {
-      text: 'correu rapidamente',
-      gloss: T('{rapidamente} es adverbio: no concuerda con {correu}, y por eso es invariable.'),
-    },
-    {
-      text: 'um homem rápido',
-      gloss: T('{rápido} es adjetivo: concuerda en género y número con el sustantivo {homem}.'),
-    },
-    {
-      text: 'com Deus',
-      gloss: T('Preposición {com} ligando el verbo con el objeto indirecto {Deus}.'),
-    },
-    {
-      text: 'durante a noite',
-      gloss: T('Preposición {durante} ligando el verbo con un adverbio de tiempo.'),
-    },
-    {
-      text: 'Vinde e segui-me',
-      gloss: T('Conjunción {e} entre dos oraciones independientes: {Vinde} y {segui-me}.'),
-    },
-    {
-      text: 'não sei porque Ele me ama',
-      gloss: T(
-        'Conjunción {porque} abriendo subordinada y mostrando dependencia: solo la segunda oración obedece.',
-      ),
-    },
-    {
-      text: 'Aleluia',
-      gloss: T('Interjección: va suelta, entre el signo de exclamación y lo que sigue.'),
-    },
-    {
-      text: 'o Verbo se fez carne',
-      gloss: T('Verbo {fez} transitivo directo, con objeto {carne}; {se} pronombre reflexivo.'),
-    },
+    { text: 'guia-me mansamente a águas tranquilas', gloss: T('Me guía mansamente a aguas tranquilas. El adverbio «mansamente» dice de qué modo guía; «a» es preposición.') },
+    { text: 'No princípio, era o Verbo', gloss: T('En el principio era el Verbo. «No» es la preposición «em» unida al artículo «o».') },
+    { text: 'Vigiai e orai, para que não entreis em tentação', gloss: T('Velad y orad, para que no entréis en tentación. «E» suma dos órdenes; «para que» indica la finalidad.') },
   ],
   tables: [
-    {
-      caption: T('Las cuatro clases que no flexionan'),
-      head: [T('Classe'), T('O que faz'), T('Concorda?'), T('Exemplo')],
-      rows: [
-        [T('{advérbio}'), T('modifica verbo, adjetivo ou advérbio'), T('não'), T('{muito}')],
-        [T('{preposição}'), T('liga termo a termo'), T('não'), T('{com}')],
-        [T('{conjunção}'), T('liga palavras ou orações'), T('não'), T('{e}, {porque}')],
-        [T('{interjeição}'), T('exprime emoção'), T('não'), T('{ai}, {aleluia}')],
-      ],
-    },
-    {
-      caption: T('Conectivos y el valor que abren'),
-      head: [T('Valor'), T('Conectivos'), T('Exemplo')],
-      rows: [
-        [T('{aditivo}'), T('{e}, {nem}'), T('{veio e viu}')],
-        [T('{adversativo}'), T('{mas}, {porém}'), T('{veio, mas não viu}')],
-        [T('{alternativo}'), T('{ou}'), T('{ficou ou saiu}')],
-        [T('{conclusivo}'), T('{logo}, {portanto}'), T('{choveu, logo ficou}')],
-        [T('{explicativo}'), T('{porque}'), T('{ficou, porque era tarde}')],
-        [T('{causal}'), T('{porque}, {já que}'), T('{não fui, porque era tarde}')],
-        [T('{final}'), T('{para que}'), T('{vim para que vês}')],
-      ],
-    },
-    {
-      caption: T('Adverbios por la circunstancia'),
-      head: [T('Circunstância'), T('Advérbio'), T('Frase')],
-      rows: [
-        [T('tempo'), T('{ontem}'), T('{Ontem cheguei.}')],
-        [T('lugar'), T('{aqui}'), T('{Aqui estou.}')],
-        [T('modo'), T('{rapidamente}'), T('{Cheguei rapidamente.}')],
-        [T('intensidade'), T('{muito}'), T('{É muito bom.}')],
-        [T('negação'), T('{não}'), T('{Não vim.}')],
-        [T('afirmação'), T('{sim}'), T('{Sim, eu sei.}')],
-      ],
-    },
+    { caption: T('Preposición con artículo'), head: [T('Preposición'), '+ o', '+ a', '+ os', '+ as'], rows: [['de', 'do', 'da', 'dos', 'das'], ['em', 'no', 'na', 'nos', 'nas'], ['por', 'pelo', 'pela', 'pelos', 'pelas'], ['a', 'ao', 'à', 'aos', 'às']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {correu rapidamente}, {rapidamente} es adverbio porque:'),
-    options: [
-      T('no concuerda con {correu}, y su forma es única'),
-      T('concurda en género con el sujeto'),
-      T('es el núcleo de la oración, junto a {correu}'),
-      T('exige una preposición que lo enlace con {correu}'),
-    ],
-    answer: 0,
-    hint: T('Compara {rapidamente} con {rápido}, que flexiona.'),
-  },
+  exercise: { kind: 'choose', prompt: T('Completa: «Elas estão ___ cansadas» («Ellas están muy cansadas»).'), options: [T('muitas'), T('muita'), T('muito')], answer: 2, explanation: T('Junto al adjetivo {cansadas}, la palabra es adverbio y no varía.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('¿Qué palabra es {interjección}?'),
-      options: [T('{aleluia}'), T('{mas}'), T('{ontem}'), T('{contra}')],
-      answer: 0,
-      hint: T('No se liga a ninguna palabra de la oración.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada conectivo con el valor que abre.'),
-      pairs: [
-        { a: T('{e}'), b: T('adición') },
-        { a: T('{mas}'), b: T('oposición') },
-        { a: T('{logo}'), b: T('conclusión') },
-        { a: T('{porque}'), b: T('causa o explicación') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('La palabra que liga dos oraciones independientes es una ______.'),
-      answer: 'conjunção',
-      hint: T('Si liga y no flexiona, es conjunción.'),
-    },
+    { kind: 'fill', prompt: T('Junta {por} + {o}: «andou ___ vale» («anduvo por el valle»).'), answer: 'pelo', hint: T('Empieza como {pela}.'), explanation: T('{por} se une al artículo definido: {pelo}, {pela}, {pelos}, {pelas}.') },
+    { kind: 'choose', prompt: T('En {vigiai e orai}, {e} es:'), options: [T('preposición'), T('adverbio'), T('conjunción')], answer: 2, explanation: T('Une dos oraciones sin que una dependa de la otra.') },
+    { kind: 'match', prompt: T('Une la palabra con su clase.'), pairs: [{ a: 'ali', b: T('adverbio') }, { a: 'sem', b: T('preposición') }, { a: 'mas', b: T('conjunción') }, { a: 'ah!', b: T('interjección') }], answer: [0, 1, 2, 3], explanation: T('{ali} indica lugar, {sem} une dos nombres, {mas} opone y {ah!} expresa emoción.') },
   ],
 };

@@ -2,195 +2,66 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 28,
-  title: T('Conjunctions: because, although, while'),
-  subtitle: T('because × so, although × though — the pairs learners swap'),
-  section: T('Connectives'),
-  body: C(`## The coordinators and what each one does
+  title: T('Conjunctions'),
+  subtitle: T('because, so, although, while'),
+  section: T('Conjunctions and numbers'),
+  bibleRef: ['1JN.4.19', 'PSA.23.4', 'JHN.9.4'],
+  body: C(`A conjunction joins sentences and shows how they are related.
 
-English has seven coordinating conjunctions and most grammar books memorize them by the acronym FANBOYS: {and}, {but}, {or}, {nor}, {for}, {yet}, {so}.
+## Cause and result
 
-Two of them need a warning. {For} means "because" and not "for the sake of": {I stayed home, for I was ill}. And {yet} means "nevertheless" and never "yet": {He is old, yet he works hard}.
+{because} brings in the cause: {he wept because he was sad}. {so} brings in the result: {he was sad, so he wept}. Before a noun use {because of}: {because of the rain}.
 
-{I saw him, but he did not see me} is the commonest contrast structure in English, and the position of {but} is always the same: between the two halves of the sentence, with no comma inside it.
+{why} asks for the cause, and {because} answers it.
 
-## The two pairs learners swap
+## Contrast
 
-The first pair is {because} and {so}. {Because} gives **cause** and {so} gives **consequence**: {I stayed home because I was ill} and {I was ill, so I stayed home}. Learners swap the two very often, and the effect is to invert the logic of the sentence.
+{but}, {although} and {though} set two ideas against each other: {although he was tired, he went on} "he was tired, but this did not stop him". One conjunction is enough, with no {but} in the second part. Before a noun use {in spite of}.
 
-The second pair is {although} and {because}. {Although} is concessive and {because} is causal: {Although it rained, we went out} and {We went out because it did not rain}. Both open the clause, which is why the confusion goes unnoticed.
+## Time
 
-The KJV uses {though} and {yet} in the same clause in John 12:37: {Though he had done so many miracles before them, yet they believed not in him}. Those are the two coordinators working together: {though} concedes and {yet} contrasts.
+{when}, {while} "during the time that", {before}, {after}, {until} "up to the time that". When they speak of the future, they take the present: {when he comes, I will tell him}.
 
-2 Corinthians 5:17 links the pair of cause with {therefore}: {Therefore if any man be in Christ, he is a new creature}. The English {therefore} is the {so} of consequence, and the whole sentence is {because} plus {so} written out at length.
+## yet
 
-## While is not although
+{yet} has two uses. As a conjunction it is "but, even so": {he was poor, yet he gave}. As an adverb it is "up to now" in negatives and questions: {not yet}.
 
-The mistake that shows up most in translation is {while} rendered as "although". {While} means **at the same time as**: {While I was at home, she called}. For a concessive sense English uses {while} in the meaning of "although" only in archaic and biblical English, and even there a contemporary reader takes it as temporal.
+## In the KJV
 
-The test is the time of the second clause. If it is simultaneous, {while} is temporal. If it is concessive, it is {although}.
-
-## The four ways of saying one condition
-
-The conditional has four pairs, and a learner usually knows one. {If} and {unless} are one pair seen from two sides: {If you come, I will stay} and {Unless you come, I will stay}. {Though} and {even though} differ in emphasis: {even though} insists on the contrast. {So that} and {in order that} introduce purpose, and {as long as} and {provided that} introduce a prolonged condition.
-
-What changes the meaning is always the same element: a {not} inside the {if}, an {even} before the {though}, a {long} inside the {as long as}. The clause itself is identical.`),
+{for} joins many sentences with the meaning "since, because": {for thou art with me}. In today's conversation we say {because}.`),
   vocab: [
-    V('and', 'and', 'and'),
-    V('but', 'but', 'but'),
-    V('or', 'or', 'or'),
-    V('nor', 'nor', 'nor'),
-    V('for', 'for', 'because (archaic)'),
-    V('yet', 'yet', 'nevertheless'),
-    V('so', 'so', 'so'),
-    V('because', 'because', 'because'),
-    V('although', 'although', 'although'),
-    V('though', 'though', 'though'),
-    V('while', 'while', 'while'),
-    V('unless', 'unless', 'unless'),
-    V('even though', 'even', 'even though'),
-    V('so that', 'so', 'so that'),
-    V('as long as', 'as long as', 'as long as'),
-    V('therefore', 'therefore', 'therefore'),
+    V('because', 'because', 'for the reason that'),
+    V('so', 'so', 'for that reason'),
+    V('but', 'but', 'however'),
+    V('although', 'although', 'in spite of the fact that'),
+    V('though', 'though', 'although'),
+    V('while', 'while', 'during the time that'),
+    V('before', 'before', 'earlier than'),
+    V('after', 'after', 'later than'),
+    V('tired', 'tired', 'needing rest'),
+    V('rain', 'rain', 'water falling from the clouds'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('For means because and not for the sake of; yet means nevertheless and never yet.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'Because gives cause and so gives consequence; swapping the two inverts the logic of the sentence.',
-      ),
-    },
-    {
-      n: '3',
-      text: T('Although is concessive and because is causal, and either can open the clause.'),
-    },
-    {
-      n: '4',
-      text: T('While means at the same time as; for a concessive sense use although or though.'),
-    },
-    {
-      n: '5',
-      text: T(
-        'If and unless, though and even though, so that and in order that, as long as and provided that are pairs that differ by one single element.',
-      ),
-    },
+    { n: '1', text: T('{because} + sentence; {because of} + noun.') },
+    { n: '2', text: T('{although} or {but}: one per sentence.') },
+    { n: '3', text: T('After {when}, {until}, {before} and {after}, the future is said with the present.') },
   ],
   notes: [
-    {
-      label: T('Biblical:'),
-      text: T(
-        'John 12:37 has Though and yet in one clause, and 2 Corinthians 5:17 has therefore, which is the because and so pair written out.',
-      ),
-    },
-    {
-      label: T('Diagnosis:'),
-      text: T(
-        'If a learner writes "Although I was ill, I stayed home", they put although where because belongs. The test is to ask which of the two clauses explains the other.',
-      ),
-    },
+    { label: T('though and thought'), text: T('Do not mix up {though} "although" with {thought} "past of think" or {through} "from one side to the other". The spelling is similar; the sound is not.') },
   ],
   examples: [
-    { text: '{I stayed home, for I was ill}', gloss: T('I stayed home, for I was ill') },
-    { text: '{He is old, yet he works hard}', gloss: T('he is old, yet he works hard') },
-    { text: '{I stayed home because I was ill}', gloss: T('I stayed home because I was ill') },
-    { text: '{I was ill, so I stayed home}', gloss: T('I was ill, so I stayed home') },
-    { text: '{Although it rained, we went out}', gloss: T('Although it rained, we went out') },
-    { text: '{While I was at home, she called}', gloss: T('While I was at home, she called') },
-    {
-      text: '{Though he had done so many miracles, yet they believed not}',
-      gloss: T('though he had done so many miracles, yet they believed not'),
-    },
-    {
-      text: '{Therefore if any man be in Christ, he is a new creature}',
-      gloss: T('therefore if any man be in Christ, he is a new creature'),
-    },
-    { text: '{Unless you come, I will stay}', gloss: T('unless you come, I will stay') },
-    { text: '{even though he is tired}', gloss: T('even though he is tired') },
+    { text: 'We love him, because he first loved us', gloss: T('He loved us first, and that is why we love him.') },
+    { text: 'Yea, though I walk through the valley of the shadow of death, I will fear no evil', gloss: T('Even if I walk through the darkest valley, I will not be afraid.') },
+    { text: 'I must work the works of him that sent me, while it is day', gloss: T('As long as there is daylight, I have to do the work of the one who sent me.') },
+    { text: 'Wait here until she comes.', gloss: T('Do not leave before she arrives.') },
   ],
   tables: [
-    {
-      caption: T('The coordinators'),
-      head: [T('Conjunction'), T('Function'), T('Example')],
-      rows: [
-        ['{and}', T('addition'), '{He read and she wrote}'],
-        ['{but}', T('contrast'), '{He read but she wrote}'],
-        ['{or}', T('alternative'), '{Do you read or write}'],
-        ['{nor}', T('accumulated negation'), '{neither read nor write}'],
-        ['{for}', T('cause, archaic'), '{I stayed, for I was ill}'],
-        ['{yet}', T('emphatic contrast'), '{He is old, yet he works}'],
-        ['{so}', T('consequence'), '{I was ill, so I stayed}'],
-      ],
-    },
-    {
-      caption: T('The pairs learners swap'),
-      head: [T('Pair'), T('First sense'), T('Second sense')],
-      rows: [
-        ['{because} / {so}', T('cause'), T('consequence')],
-        ['{although} / {because}', T('concessive'), T('causal')],
-        ['{if} / {unless}', T('hypothesis'), T('denied hypothesis')],
-        ['{though} / {even though}', T('concessive'), T('emphatic concessive')],
-        ['{so that} / {in order that}', T('purpose'), T('explicit purpose')],
-      ],
-    },
-    {
-      caption: T('When the conjunction opens the clause'),
-      head: [T('Conjunction'), T('Can it open?'), T('Example')],
-      rows: [
-        ['{because}', T('yes'), '{Because it rained, we stayed}'],
-        ['{so}', T('yes, with a comma'), '{It rained, so we stayed}'],
-        ['{although}', T('yes'), '{Although it rained, we went}'],
-        ['{though}', T('yes'), '{Though he asked, I refused}'],
-        ['{while}', T('yes, but temporal'), '{While we waited, he called}'],
-      ],
-    },
+    { caption: T('Pairs that are easily mixed up'), head: [T('Before a sentence'), T('Before a noun'), T('Meaning')], rows: [['because it rained', 'because of the rain', T('cause')], ['although it rained', 'in spite of the rain', T('contrast')], ['while it rained', 'during the rain', T('time')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which sentence is correct?'),
-    options: [
-      T('Because it rained, we stayed home'),
-      T('Although it rained, we stayed home'),
-      T('So it rained, we stayed home'),
-      T('While it rained, we stayed home'),
-    ],
-    answer: 1,
-    hint: T('The rain is the obstacle, not the cause: use although.'),
-  },
+  exercise: { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('Although he was tired, but he went on.'), T('Although he was tired, he went on.'), T('Because of he was tired, he slept.')], answer: 1, explanation: T('{although} is not followed by {but}, and {because of} takes a noun.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T("Complete the cause: 'I stayed home ___ I was ill.'"),
-      answer: 'because',
-    },
-    {
-      kind: 'fill',
-      prompt: T("Complete the consequence: 'I was ill, ___ I stayed home.'"),
-      answer: 'so',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the conjunction to its function.'),
-      pairs: [
-        { a: 'although', b: T('concessive') },
-        { a: 'because', b: T('causal') },
-        { a: 'unless', b: T('denied hypothesis') },
-        { a: 'so that', b: T('purpose') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence uses while correctly?'),
-      options: [
-        T('While he was poor, he was happy'),
-        T('While I read, he slept'),
-        T('While he was poor, he became rich'),
-        T('While the rain, we went out'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Fill in with a two-letter word: "He was ill, ___ he stayed at home" (the second part is the result).'), answer: 'so', hint: T('It brings in the result.'), explanation: T('{so} introduces the result; {because} would introduce the cause.') },
+    { kind: 'choose', prompt: T('She has not come yet. Which sentence is right?'), options: [T('When she will come, I will tell her.'), T('When she comes, I will tell her.'), T('When she will come, I tell her.')], answer: 1, explanation: T('After {when}, the future is said with the present; {will} stays in the other part.') },
+    { kind: 'match', prompt: T('Match the conjunction with the idea.'), pairs: [{ a: 'because', b: T('cause') }, { a: 'so', b: T('result') }, { a: 'although', b: T('contrast') }, { a: 'while', b: T('time') }], answer: [0, 1, 2, 3], explanation: T('Each conjunction shows a different relation between the two parts.') },
   ],
 };

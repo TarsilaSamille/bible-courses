@@ -2,226 +2,57 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 25,
-  section: T('Meaning and subordination'),
-  title: T('Linguistic variation'),
-  subtitle: T('Regional, social, historical and diastratic variation'),
-  body: C(`**Overview.** {Diatopic} variation is geographical: in Portugal, {autocarro} where Brazil says {ônibus}, and neither form is wrong.
+  title: T('Language varies'),
+  subtitle: T('vós sois, vocês são, tu és'),
+  section: T('Meaning and subordinate clauses'),
+  bibleRef: ['MAT.5.13', 'MAT.11.28', 'MAT.6.15'],
+  body: C(`Nobody speaks the same way in every place and every situation. Variation is normal in any language.
 
-**Rule 1.** {Diastratic} variation is social, and what changes is the {register}: in {Vinde} from a king and {vem} from a friend, the form is the same and the tone changes.
+## Four types
 
-**Rule 2.** {Diaphasic} variation belongs to the speaker in a situation: in {Está bom} for the doctor and in {Como vai?} for a friend, the same sense takes different forms.
+Historical variation comes from time: the Almeida Bible uses {varão} "man", rarer today than {homem}. Regional variation comes from place: in Brazil people say {estou orando} "I am praying"; in Portugal, mostly {estou a orar}. Social variation depends on group and schooling. Situational variation runs from formal to informal.
 
-**Rule 3.** An {archaic} form is not a mistake: in {Ele vos falando, assim}, the {falando} is a {gerund} and not a {participle}, and the form is that of old Portuguese.
+## {tu}, {vós}, {você}, {vocês}
 
-**Rule 4.** The test for telling {archaism} from {error} is usage: if the form appears in three old translations and in no contemporary text, it is an {archaism}.
+The Almeida Bible addresses one person as {tu} and several as {vós}. In Brazil the common form for several people is {vocês}. It refers to the hearers but takes the verb in the third person: {vós sois}, {vocês são} "you are".
 
-**Application.** In {Se tu fores perfeito, ninguém te condenaria}, the {fores} is a form that sixteenth century Portuguese used as a {subjunctive}, and that is why John 3:21 appears as {se, depois que, fordes}. The biblical text preserves a verbal tense that current Portuguese does not have, and the old translation preserves it without noticing.
+## The imperative
 
-**Check.** For an old text, ask: is the form that looks strange an {archaism} or an {error}? Is the word {regional} or {obsolete}? And is my aim to {translate the form} or {translate the sense}? Three questions, and the decision stops being arbitrary: in biblical text the usual aim is to translate the sense and keep the mark of the old form only when it carries emphasis.`),
+{vinde} "come!" is the form for {vós}; {venham} is the one for {vocês}. In the negative, {vós} uses the subjunctive: {orai} "pray!", {não oreis} "do not pray!".
+
+## Correct or suitable?
+
+The written standard is one variety among others, the one expected in formal texts.`),
   vocab: [
-    V('diatópica', 'diatópica', 'geographical variation'),
-    V('diastrática', 'diastrática', 'social variation'),
-    V('diafásica', 'diafásica', 'variation by situation'),
-    V('estilística', 'estilística', 'variation by style'),
-    V('registro', 'registro', 'level of formality'),
-    V('coloquial', 'coloquial', 'register of conversation'),
-    V('formal', 'formal', 'written and solemn register'),
-    V('arcaísmo', 'arcaísmo', 'form of an earlier time'),
-    V('fores', 'fores', 'archaic conditional of John 3:21'),
-    V('autocarro', 'autocarro', 'Portuguese form of {ônibus}'),
+    V('variação', 'variação', 'variation'),
+    V('norma', 'norma', 'standard'),
+    V('vocês', 'você', 'you, plural'),
+    V('vós', 'vós', 'you, plural, older use'),
+    V('sal', 'sal', 'salt'),
+    V('cansados', 'cansado', 'tired'),
+    V('oprimidos', 'oprimido', 'oppressed'),
+    V('ide', 'ir', 'go!'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        '{Diatopic} variation is geographical: in Portugal, {autocarro} where Brazil says {ônibus}, and neither form is wrong.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{Diastratic} variation is social, and what changes is the {register}: in {Vinde} from a king and {vem} from a friend, the form is the same and the tone changes.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        '{Diaphasic} variation belongs to the speaker in a situation: in {Está bom} for the doctor and in {Como vai?} for a friend, the same sense takes different forms.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'An {archaic} form is not a mistake: in {Ele vos falando, assim}, the {falando} is a {gerund} and not a {participle}, and the form is that of old Portuguese.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'The test for telling {archaism} from {error} is usage: if the form appears in three old translations and in no contemporary text, it is an {archaism}.',
-      ),
-    },
+    { n: '1', text: T('{vós} takes the second person plural; {vocês}, the third.') },
+    { n: '2', text: T('Imperative of {vós}: as a rule, the present without {-s}. {orais} gives {orai}. Exception: {sede}, from {ser}.') },
+    { n: '3', text: T('Imperative of {vocês}: use the present subjunctive, {orem}.') },
   ],
   notes: [
-    {
-      label: T('The old form that carries emphasis'),
-      text: T(
-        'The {fores} of John 3:21 is not a form Portuguese stopped using by oversight: it marks the tense of the main verb in an old reading, and Greek {ἐάν τις ἰδίῳ αὐτοῦ τηρῇ} uses the {ἐάν}, which is conditional. Where the old translation writes {fores}, it is marking something the {se} of current Portuguese does not mark, and that is why the old form is not simply superfluous.',
-      ),
-    },
-    {
-      label: T('What is not variation but error'),
-      text: T(
-        'Not every different form is variation: if a modern text uses {vós} in a context where the norm of the century did not, that is a publishing {error}, not {diatopy}. The criterion is the documented usage of the period, and that is why reading an old text requires knowing which century it was written in.',
-      ),
-    },
+    { label: T('{fores} is not archaic'), text: T('{quando fores} "when you go" is the future subjunctive of {ir} or {ser}, a living tense in today\'s Portuguese. What has changed in much of Brazil is the person: {quando você for} is more common.') },
   ],
   examples: [
-    {
-      text: 'Se tu fores perfeito',
-      gloss: T('{fores} is the archaic conditional of John 3:21, and not a common form.'),
-    },
-    {
-      text: 'Vinde e segui-me',
-      gloss: T(
-        '{Vinde} is the imperative of {vir}, and also the old form of address current Portuguese has lost.',
-      ),
-    },
-    {
-      text: 'o pão da vida',
-      gloss: T(
-        '{Pão} comes from Latin {panis}, and the plural {pães} is an archaism of number, not an error.',
-      ),
-    },
-    {
-      text: 'o Filho do Homem',
-      gloss: T(
-        'The {o} before {Filho} is the form of Greek {τοῦ υἱοῦ}, which old Portuguese rendered literally.',
-      ),
-    },
-    {
-      text: '{autocarro}, {ônibus}',
-      gloss: T(
-        '{Diatopic} form: {autocarro} in Portugal and {ônibus} in Brazil, with neither wrong.',
-      ),
-    },
-    {
-      text: 'Oxalá',
-      gloss: T(
-        '{Archaic} form still alive in speech: it means {oxalá que}, and current use is rarer.',
-      ),
-    },
-    {
-      text: 'Está bom, disse o médico',
-      gloss: T(
-        '{Formal} register with the doctor and {colloquial} register with a friend, on the same day.',
-      ),
-    },
-    {
-      text: 'Vós estais salvos',
-      gloss: T('Biblical form of address, which the current norm only uses in Southern Europe.'),
-    },
-    {
-      text: 'Κύριε, σῶσον',
-      gloss: T(
-        'The Greek form {κύριε} is vocative, and old Portuguese wrote {Senhor} with a capital.',
-      ),
-    },
+    { text: 'Vós sois o sal da terra', gloss: T('You are the salt of the earth. In common Brazilian usage: "Vocês são o sal da terra".') },
+    { text: 'Vinde a mim, todos os que estais cansados e oprimidos', gloss: T('Come to me, all you who are tired and oppressed. With "vocês": "Venham a mim, todos os que estão cansados e oprimidos".') },
+    { text: 'também vosso Pai vos não perdoará as vossas ofensas', gloss: T('Neither will your Father forgive you your offences. Old order; today, "não vos perdoará" or "não lhes perdoará".') },
   ],
   tables: [
-    {
-      caption: T('The four kinds of variation'),
-      head: [T('Tipo'), T('O que varia'), T('Exemplo'), T('Onde se nota')],
-      rows: [
-        [T('{diatópica}'), T('o lugar'), T('{autocarro}, {ônibus}'), T('Portugal contra o Brasil')],
-        [T('{diastrática}'), T('o grupo social'), T('{tu}, {vós}'), T('família contra escola')],
-        [T('{diafásica}'), T('a situação'), T('{Está bem}, {E aí}'), T('médico contra amigo')],
-        [T('{estilística}'), T('o estilo'), T('{em uso}'), T('literário contra técnico')],
-      ],
-    },
-    {
-      caption: T('Archaicism and error: what separates them'),
-      head: [T('Caso'), T('O que é'), T('Exemplo'), T('Veredito')],
-      rows: [
-        [T('{forma antiga viva}'), T('arcaísmo'), T('{vós}, {fores}'), T('não corrigir')],
-        [
-          T('{forma de outro dialeto}'),
-          T('diatopia'),
-          T('{ônibus} em Portugal'),
-          T('não corrigir'),
-        ],
-        [
-          T('{forma de nenhum período}'),
-          T('erro de publicação'),
-          T('{nós} no texto grego'),
-          T('corrigir'),
-        ],
-        [
-          T('{forma do tradutor}'),
-          T('opção de tradução'),
-          T('{carne} por {corpo}'),
-          T('decidir pela força'),
-        ],
-        [
-          T('{desvio de sentido}'),
-          T('erro de tradução'),
-          T('{verbo} trocado por {substantivo}'),
-          T('corrigir'),
-        ],
-      ],
-    },
-    {
-      caption: T('Registers and what each one expects'),
-      head: [T('Registro'), T('Pessoa'), T('Tratamento'), T('Exemplo')],
-      rows: [
-        [T('{colloquial}'), T('intimate'), T('{tu}'), T('{Ei, vem cá!}')],
-        [T('{familiar}'), T('family'), T('{você}'), T('{Vem aqui!}')],
-        [T('{formal}'), T('instituição'), T('{você}'), T('Solicito a presença')],
-        [T('{literário}'), T('texto antigo'), T('{tu} ou {vós}'), T('Amigo, chamado Senhor')],
-      ],
-    },
+    { caption: T('From {vós} to {vocês}'), head: [T('Verb'), T('vós, present'), T('vocês, present'), T('Command to vós'), T('Command to vocês')], rows: [['orar', 'orais', 'oram', 'orai', 'orem'], ['crer', 'credes', 'creem', 'crede', 'creiam'], ['pedir', 'pedis', 'pedem', 'pedi', 'peçam'], ['vir', 'vindes', 'vêm', 'vinde', 'venham'], ['ir', 'ides', 'vão', 'ide', 'vão']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {Se tu fores perfeito}, the form {fores} is:'),
-    options: [
-      T('an archaism, not an error: it is the conditional of old Portuguese'),
-      T('a typing error, because {fores} does not exist'),
-      T('a dialect still spoken in the North'),
-      T('a government error, because the verb {ser} was swapped'),
-    ],
-    answer: 0,
-    hint: T('The form appears in old translations and in none contemporary: it is an archaism.'),
-  },
+  exercise: { kind: 'choose', prompt: T('{Orai!} "Pray!", said to several people with {vocês}, becomes:'), options: [T('Oram!'), T('Orem!'), T('Ores!')], answer: 1, explanation: T('The imperative of {vocês} comes from the present subjunctive. {oram} is present indicative.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('The variation between {autocarro} and {ônibus} is:'),
-      options: [
-        T('diatopic, because it changes with the place'),
-        T('diastratic, because it changes with the social class'),
-        T('diaphasic, because it changes with the situation'),
-        T('stylistic, because it changes with the style'),
-      ],
-      answer: 0,
-      hint: T('What changes here is the country of the speaker.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each case to the right verdict.'),
-      pairs: [
-        { a: T('{vós} in an old translation'), b: T('archaism, do not correct') },
-        { a: T('{fores} in John 3:21'), b: T('archaism that carries emphasis') },
-        { a: T('{ônibus} in Portugal'), b: T('diatopy, do not correct') },
-        { a: T('a form belonging to no period'), b: T('publishing error') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('The variation that changes with the {place} of the speaker is ______.'),
-      answer: 'diatópica',
-      hint: T('{autocarro} against {ônibus}.'),
-    },
+    { kind: 'fill', prompt: T('Change to {vocês}: {vós sois}, "vocês ___".'), answer: 'são', hint: T('It is the same form as for {eles}.'), explanation: T('{vocês} takes the verb in the third person plural.') },
+    { kind: 'choose', prompt: T('In {quando fores}, {fores} is:'), options: [T('conditional'), T('future subjunctive'), T('imperfect subjunctive')], answer: 1, explanation: T('It comes from {foram} without {-am}, plus the {-es} of {tu}. The conditional would be {irias} or {serias}.') },
+    { kind: 'match', prompt: T('Match the command with {vós} to the one with {vocês}.'), pairs: [{ a: 'vinde', b: 'venham' }, { a: 'ide', b: 'vão' }, { a: 'crede', b: 'creiam' }, { a: 'pedi', b: 'peçam' }], answer: [0, 1, 2, 3], explanation: T('The meaning is the same; the way of addressing the hearers changes.') },
   ],
 };

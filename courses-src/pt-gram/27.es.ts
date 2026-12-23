@@ -2,259 +2,54 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 27,
+  title: T('Objetos, complemento nominal y agente de la pasiva'),
+  subtitle: T('eles verão a Deus, feito por ele'),
   section: T('La oración y sus términos'),
-  title: T('Análisis de los términos integrantes'),
-  subtitle: T('Objetos, complemento nominal y agente de la pasiva'),
-  body: C(`**Visión general.** El {objeto directo} completa un verbo transitivo sin preposición: en {Dios creó los cielos}, {los cielos} es objeto directo, y la pregunta que lo revela es {¿qué?}.
+  bibleRef: ['MAT.5.8', 'JHN.1.10', 'LUK.15.12'],
+  body: C(`Estos términos completan un sentido. Para distinguirlos, mira qué palabra completan.
 
-**Regla 1.** El {objeto indirecto} lo introduce la preposición que el verbo exige: en {habló con Moisés}, {con} viene de {hablar}, y {Moisés} es el objeto indirecto.
+## Los objetos
 
-**Regla 2.** El {complemento nominal} completa un nombre y no un verbo: en {el amor de Dios}, quien exige la preposición {de} es el sustantivo {amor}.
+Completan un verbo. El directo va sin preposición pedida: {viu o filho} «vio a su hijo». El indirecto va con la preposición que pide el verbo: {obedeceu ao pai} «obedeció a su padre». Un verbo puede tener los dos: {deu a parte ao filho} «dio la parte al hijo». En {eles verão a Deus} «ellos verán a Dios», el verbo {ver} no pide el {a}: es objeto directo con preposición, normal en español con personas, pero poco común en portugués.
 
-**Regla 3.** El {agente de la pasiva} es sujeto de la construcción pasiva y viene con {por}: en {el mundo fue creado por Dios}, {por Dios} realiza la acción, y el paciente es {el mundo}.
+## El complemento nominal
 
-**Regla 4.** El orden de los objetos indirecto y directo sigue el régimen: en {Di el libro al amigo}, {el libro} va primero por el orden antiguo de los dos objetos.
+Completa un sustantivo o adjetivo que pide preposición: {obediência à lei} «obediencia a la ley», {cheio de graça} «lleno de gracia». No lo confundas con el adjunto adnominal. Si el término indica quién actúa, es adjunto: {o amor da mãe pelo filho} «el amor de la madre por el hijo», la madre ama. Si indica quién recibe, es complemento: {o amor ao filho} «el amor al hijo».
 
-**Aplicación.** En {τῷ θεῷ δόξα} ({a Dios gloria}), el caso es la clave: {τῷ θεῷ} está en **dativo** y es el **objeto indirecto** de {δόξα}, que en griego es verbo; {a Dios} es indirecto y {gloria} es sujeto. En portugués la oración aparece invertida ({gloria a Dios}), y quien traduce término a término pierde el hecho de que en griego el **sujeto está después** y el objeto indirecto **antes**.
+## El agente de la pasiva
 
-**Verificación.** Para cada término, pregunta: ¿completa un **verbo** o un **nombre**? Si completa un nombre, es **complemento nominal**. Si completa un verbo, ¿el verbo es **transitivo directo**, **indirecto** o **copulativo**? ¿Está presente la preposición exigida? Y en la **pasiva**, el término con {por} es **agente**, no objeto. Cuatro preguntas, y el término está clasificado.`),
+En la voz activa, el sujeto actúa: {ele fez o mundo} «él hizo el mundo». En la pasiva, el sujeto recibe la acción, y quien actúa va con {por} «por»: {o mundo foi feito por ele} «el mundo fue hecho por él».`),
   vocab: [
-    V('objeto direto', 'objeto direto', 'complemento del verbo sin preposición'),
-    V('objeto indireto', 'objeto indireto', 'complemento del verbo con preposición'),
-    V(
-      'objeto direto indireto',
-      'objeto direto indireto',
-      'el segundo objeto de un verbo bitransitivo',
-    ),
-    V('complemento nominal', 'complemento nominal', 'complemento de un nombre'),
-    V('agente da passiva', 'agente da passiva', 'sujeto de la construcción pasiva'),
-    V('preposição', 'preposição', 'liga verbo y complemento'),
-    V('transitividade', 'transitividade', 'grado de compleción del verbo'),
-    V('completar', 'completar', 'lo que hacen los términos integrantes'),
-    V('δόξα', 'δόξα', 'verbo griego, no sustantivo'),
-    V('τῷ θεῷ', 'τῷ θεῷ', 'dativo griego de {θεός}'),
+    V('voz', 'voz', 'voz'),
+    V('ativa', 'ativo', 'activa'),
+    V('passiva', 'passivo', 'pasiva'),
+    V('agente', 'agente', 'agente'),
+    V('obediência', 'obediência', 'obediencia'),
+    V('feito', 'fazer', 'hecho'),
+    V('limpos', 'limpo', 'limpios'),
+    V('conheceu', 'conhecer', 'conoció'),
+    V('pertence', 'pertencer', 'pertenece'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'El {objeto directo} completa un verbo transitivo sin preposición: en {Dios creó los cielos}, {los cielos} es objeto directo, y la pregunta que lo revela es {¿qué?}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'El {objeto indirecto} lo introduce la preposición que el verbo exige: en {habló con Moisés}, {con} viene de {hablar}, y {Moisés} es el objeto indirecto.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'El {complemento nominal} completa un nombre y no un verbo: en {el amor de Dios}, quien exige la preposición {de} es el sustantivo {amor}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'El {agente de la pasiva} es sujeto de la construcción pasiva y viene con {por}: en {el mundo fue creado por Dios}, {por Dios} realiza la acción, y el paciente es {el mundo}.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'El orden de los objetos indirecto y directo sigue el régimen: en {Di el libro al amigo}, {el libro} va primero por el orden antiguo de los dos objetos.',
-      ),
-    },
+    { n: '1', text: T('Completa verbo: objeto. Completa nombre: complemento nominal.') },
+    { n: '2', text: T('El objeto directo de la activa pasa a sujeto de la pasiva.') },
+    { n: '3', text: T('Quien actúa en la pasiva va, en general, con {por}.') },
   ],
   notes: [
-    {
-      label: T('El verbo griego que se volvió nombre en portugués'),
-      text: T(
-        'En {τῷ θεῷ δόξα}, {δόξα} es verbo en griego y {τῷ θεῷ} es su objeto indirecto; todo el grupo es una oración con verbo. El portugués {gloria a Dios} invirtió las posiciones y convirtió {δόξα} en sustantivo, con {a Dios} como complemento nominal. La estructura griega no sobrevive a la traducción, y por eso la lectura de Romanos 11, 36 cambia según la versión.',
-      ),
-    },
-    {
-      label: T('La preposición que el griego prescinde'),
-      text: T(
-        'El {dativo} griego se traduce ya por {a}, ya por {para}, ya sin preposición alguna: {τῷ θεῷ} pasó a {a Dios}, mientras {τῷ ἀνθρώπῳ} pasó a {para el hombre} en una versión y {al hombre} en otra. El caso es el mismo; el portugués tiene tres respuestas para él, y por eso el traductor tiene que decidir.',
-      ),
-    },
+    { label: T('{o amor de Deus}'), text: T('Fuera de contexto, {o amor de Deus} «el amor de Dios» admite dos lecturas. Si Dios ama, {de Deus} es adjunto adnominal. Si Dios es amado, es complemento nominal. {o amor a Deus} «el amor a Dios» solo admite la segunda.') },
   ],
   examples: [
-    {
-      text: 'Deus criou os céus e a terra.',
-      gloss: T('Dos objetos directos: {los cielos} y {la tierra}, unidos por {y}.'),
-    },
-    {
-      text: 'Deus deu o seu Filho ao mundo.',
-      gloss: T('Dos objetos: {su Hijo} directo y {al mundo} indirecto, regido por {dar}.'),
-    },
-    {
-      text: 'Falei a Moisés.',
-      gloss: T('Objeto indirecto {a Moisés}, con la preposición {a} que exige {hablar}.'),
-    },
-    {
-      text: 'Confiou nele.',
-      gloss: T('Objeto indirecto {nele}, con {en} fundido a {él} por crasis.'),
-    },
-    {
-      text: 'o amor de Deus',
-      gloss: T('Complemento nominal {de Dios}: el nombre {amor} exige la preposición.'),
-    },
-    {
-      text: 'a necessity of dying',
-      gloss: T(
-        'La {d} viene de {necesidad}, que exige la preposición, y no del verbo {necesitar}.',
-      ),
-    },
-    {
-      text: 'o mundo foi criado por Deus.',
-      gloss: T('Pasiva: {el mundo} es sujeto paciente y {por Dios} el agente.'),
-    },
-    {
-      text: 'a decisão do rei',
-      gloss: T('Complemento nominal {del rey}; el verbo {decidir} no está en la oración.'),
-    },
-    {
-      text: 'τῷ θεῷ δόξα',
-      gloss: T('En griego, {δόξα} es verbo y {τῷ θεῷ} el objeto indirecto en dativo.'),
-    },
+    { text: 'eles verão a Deus', gloss: T('Ellos verán a Dios. «A Deus» es objeto directo con preposición: «ver» no la pide.') },
+    { text: 'o mundo foi feito por ele e o mundo não o conheceu', gloss: T('El mundo fue hecho por él y el mundo no lo conoció. «Por ele» es agente de la pasiva; «o», antes de «conheceu», es objeto directo.') },
+    { text: 'E ele repartiu por eles a fazenda', gloss: T('Y él repartió entre ellos la hacienda. La voz es activa: «ele» actúa, y «por eles» quiere decir «entre ellos». No es agente de la pasiva.') },
   ],
   tables: [
-    {
-      caption: T('Términos integrantes por tipo de regente'),
-      head: [T('Regente'), T('Termo'), T('Como se reconhece'), T('Exemplo')],
-      rows: [
-        [
-          T('verbo transitivo direto'),
-          T('{objeto direto}'),
-          T('responde a {o que?}'),
-          T('{os céus} em {criou os céus}'),
-        ],
-        [
-          T('verbo transitivo indireto'),
-          T('{objeto indireto}'),
-          T('vem com preposição exigida'),
-          T('{a Moisés} em {falou a Moisés}'),
-        ],
-        [
-          T('verbo bitransitivo'),
-          T('dois objetos'),
-          T('direto e indireto'),
-          T('{dar} em {Deu o Filho ao mundo}'),
-        ],
-        [
-          T('verbo de ligação'),
-          T('{predicativo}'),
-          T('atribui qualidade'),
-          T('{bom} em {Deus é bom}'),
-        ],
-        [
-          T('nome'),
-          T('{complemento nominal}'),
-          T('completa o nome'),
-          T('{de Deus} em {o amor de Deus}'),
-        ],
-        [
-          T('construção passiva'),
-          T('{agente da passiva}'),
-          T('vem com {por}'),
-          T('{por Deus} em {criado por Deus}'),
-        ],
-      ],
-    },
-    {
-      caption: T('Objetos indirectos: pronombre o nombre'),
-      head: [T('Tipo'), T('Forma'), T('Frase'), T('Observação')],
-      rows: [
-        [
-          T('nome'),
-          T('artigo ou demonstrativo + substantivo'),
-          T('{falou a Moisés}'),
-          T('a preposição aparece'),
-        ],
-        [T('pronome oblíquo'), T('{lhe}, {them}, {nós}'), T('{falou-lhe}'), T('a preposição some')],
-        [T('pronominal'), T('{me}, {te}, {se}'), T('{falou-me}'), T('el pronombre se vuelve clítico')],
-        [
-          T('crase obrigatória'),
-          T('{a} + artigo {a}'),
-          T('{falou à árvore}'),
-          T('a crase fecha o conjunto'),
-        ],
-      ],
-    },
-    {
-      caption: T('El orden de los dos objetos'),
-      head: [T('Ordem'), T('Exemplo'), T('Qual vem primeiro'), T('Observação')],
-      rows: [
-        [
-          T('mais antiga'),
-          T('{dei o livro ao amigo}'),
-          T('o indireto'),
-          T('segue a ordem do latim'),
-        ],
-        [
-          T('mais comum hoje'),
-          T('{dei ao amigo o livro}'),
-          T('o direto'),
-          T('prevalece no uso corrente'),
-        ],
-        [
-          T('com pronome oblíquo'),
-          T('{dei-lhe o livro}'),
-          T('o pronome'),
-          T('o indireto vem por força'),
-        ],
-        [
-          T('com nome próprio'),
-          T('{vi-o ao Senhor}'),
-          T('o pronome'),
-          T('o nome próprio vem depois'),
-        ],
-      ],
-    },
+    { caption: T('De la activa a la pasiva'), head: [T('Voz activa'), T('Voz pasiva')], rows: [['Deus criou a luz.', 'A luz foi criada por Deus.'], ['O pai viu o filho.', 'O filho foi visto pelo pai.'], ['Os pastores guardam a ovelha.', 'A ovelha é guardada pelos pastores.'], ['Ele fará a paz.', 'A paz será feita por ele.']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {el amor de Dios}, el término {de Dios} es:'),
-    options: [
-      T('complemento nominal, porque completa el nombre {amor}'),
-      T('objeto indirecto de un verbo implícito'),
-      T('agente de la pasiva de {amor}'),
-      T('adjunto adnominal que caracteriza {amor}'),
-    ],
-    answer: 0,
-    hint: T('Quien exige la preposición es el sustantivo, no un verbo.'),
-  },
+  exercise: { kind: 'choose', prompt: T('En {eles verão a Deus}, {a Deus} es:'), options: [T('objeto directo con preposición'), T('objeto indirecto'), T('complemento nominal')], answer: 0, explanation: T('{ver} es transitivo directo. La preposición aparece por énfasis o reverencia.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('En {el mundo fue creado por Dios}, {por Dios} es:'),
-      options: [
-        T('agente de la pasiva, porque realiza la acción'),
-        T('objeto directo de {creado}'),
-        T('complemento nominal de {mundo}'),
-        T('adjunto adverbial de lugar'),
-      ],
-      answer: 0,
-      hint: T('En la pasiva, el término con {por} es quien actúa, no quien sufre.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada término con lo que lo exige.'),
-      pairs: [
-        { a: T('{los cielos} en {creó los cielos}'), b: T('verbo transitivo directo') },
-        { a: T('{a Moisés} en {habló con Moisés}'), b: T('verbo con preposición exigida') },
-        { a: T('{de Dios} en {el amor de Dios}'), b: T('el nombre {amor}') },
-        { a: T('{bueno} en {Dios es bueno}'), b: T('el verbo de enlace {es}') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('undefined'),
-      answer: 'complemento nominal',
-      hint: T('En {la palabra de Dios}, lo que se completa es {palavra}.'),
-    },
+    { kind: 'fill', prompt: T('Pasa a la pasiva: {Ele criou a luz} «Él creó la luz», «A luz foi ___ por ele».'), answer: 'criada', hint: T('El participio concuerda con el sujeto de la pasiva.'), explanation: T('{a luz} es femenino singular, y el participio de {criar} toma esa forma.') },
+    { kind: 'choose', prompt: T('En {a obediência à lei}, {à lei} es:'), options: [T('complemento nominal'), T('objeto indirecto'), T('agente de la pasiva')], answer: 0, explanation: T('Completa el nombre {obediência}. Si completara {obedecer}, sería objeto indirecto.') },
+    { kind: 'match', prompt: T('¿Qué término está entre paréntesis?'), pairs: [{ a: 'Ela partiu (o pão).', b: T('objeto directo') }, { a: 'Ela obedece (ao pai).', b: T('objeto indirecto') }, { a: 'A luz foi feita (por Deus).', b: T('agente de la pasiva') }, { a: 'Ele é fiel (à promessa).', b: T('complemento nominal') }], answer: [0, 1, 2, 3], explanation: T('{partiu} y {obedece} son verbos; {fiel} es adjetivo; {foi feita} es voz pasiva.') },
   ],
 };

@@ -2,153 +2,68 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 25,
-  title: T('El verbo: las doce combinaciones con have y do'),
-  subtitle: T('have gone × went — la distinción de aspecto'),
+  title: T('Preguntar y responder'),
+  subtitle: T('Do you believe? Yes, I do. Who came?'),
   section: T('El verbo'),
-  body: C(`## Un auxiliar, doce combinaciones
+  bibleRef: ['JHN.21.17', 'JHN.9.35', 'JHN.11.26-27'],
+  body: C(`La pregunta inglesa pide un auxiliar antes del sujeto. La respuesta corta usa el mismo auxiliar.
 
-El tiempo verbal del inglés no está en el verbo principal: está en el **auxiliar**. El auxiliar flexiona por persona y el verbo principal se queda en la forma que ese auxiliar exige, y doce combinaciones cubren casi todo.
+## Ya hay un auxiliar
 
-Con {be} hay dos: {am working}, {is working}, {are working}, {was working}, {were working}. Con {have} hay tres: {have worked}, {has worked}, {had worked}. Con {do} hay tres: {do work}, {does work}, {did work}. Con {will} y {shall} hay dos: {will go}, {shall go}. Con los modales hay dos: {can go}, {must go}.
+Cambia de lugar con el sujeto: {he is here} queda {Is he here?}; {they have come} queda {Have they come?}; {you can see} queda {Can you see?}.
 
-El verbo principal sigue siempre la misma lógica: {be} pide {ing}, {have} pide participio, y {do}, {will}, {shall} y los modales piden la base. Entendida esa columna, lo que queda es memorizar el auxiliar.
+## No hay auxiliar
 
-## El error que produce el portugués
+Entra {do}, {does} o {did}: {Do you believe?} «¿Crees?», {Did he answer?} «¿Él respondió?». La palabra de pregunta va antes de todo: {Where do you live?}, {Why did he weep?} «¿Por qué lloró?».
 
-El error más caro del hablante de portugués aquí es {I have went}. La frase está mal porque {went} es pasado y no participio: el participio de {go} es {gone}.
+## Cuando se pregunta por el sujeto
 
-El error tiene su causa en que el portugués tiene un solo tiempo para las dos funciones. "Eu fui" y "eu tenho ido" son frases distintas en portugués, y sin embargo el aprendiz agrupa las dos bajo un mismo verbo. No caben: {I went} dice que el hecho es pasado y está cerrado; {I have gone} dice que el hecho tiene un resultado que vale ahora.
+Si {who} o {what} es el sujeto, no entra {do}: {Who came?} «¿Quién vino?». Compara: {Who did you see?} «¿A quién viste?», donde {who} es el objeto.
 
-Juan 9:25 en la KJV trae exactamente ese par: {whereas I was blind, now I see}. El {was} mira hacia atrás y el {see} mira hacia ahora, y el mismo sujeto aparece en las dos mitades. El portugués leído por encima escribe "era ciego y veo"; el inglés hace la distinción dentro de la frase.
+## La respuesta corta
 
-## Tres maneras de decir que lo hiciste
+{Yes, I do.} {No, he didn't.} {Yes, they have.} Un simple «sí» puede sonar seco. En inglés se repite el auxiliar, no el verbo principal.
 
-Para un mismo evento el inglés ofrece tres o cuatro construcciones, y la elección es de aspecto y no de reloj. {I went} es el pasado simple: el evento pasó y se acabó. {I have gone} es el presente perfecto: el evento importa ahora, por su resultado. {I had gone} es el perfecto pasado: el evento viene antes de otro pasado. {I am going} es el continuo: la acción está en curso.
+## do para dar fuerza
 
-La pregunta que decide es **qué necesita saber quien escucha**: si necesita un punto en el tiempo, use el pasado; si necesita el resultado, use el perfecto. El portugués casi siempre prefiere el punto, y por eso {I have gone} suena raro al aprendiz y {I went} suena natural incluso cuando lo que importa es el resultado.
+{do} en la afirmación refuerza: {I do believe} «yo sí creo».
 
-## will, shall y los modales
+## En la KJV
 
-El futuro tiene más de una forma porque el inglés distingue tres intenciones. {Will} es decisión, predicción u oferta: {I will call you}. {Shall} aparece en la pregunta y en la oferta: {Shall we go?} Y {going to} es una intención anterior al momento de hablar: {I am going to call you}.
-
-Los modales no tienen participio ni pasado. {Can go} es presente, {could go} es pasado y {will be able to go} es futuro. Es la única familia en que el pasado es una forma separada sin {ed}, y resuelve la mayor parte de lo que el aprendiz llamaría irregularidad.`),
+El verbo principal podía ir directamente al frente: {Lovest thou me?} es {Do you love me?}. Las dos construcciones conviven en el texto.`),
   vocab: [
-    V('have worked', 'work', 'he trabajado'),
-    V('has worked', 'work', 'ha trabajado'),
-    V('had worked', 'work', 'había trabajado'),
-    V('am going', 'go', 'estoy yendo'),
-    V('have gone', 'go', 'me he ido'),
-    V('had gone', 'go', 'me había ido'),
-    V('will go', 'go', 'iré'),
-    V('shall go', 'go', '¿vamos?'),
-    V('can go', 'go', 'puede ir'),
-    V('must go', 'go', 'tiene que ir'),
-    V('do work', 'work', 'trabajo'),
-    V('did work', 'work', 'trabajé'),
-    V('I went', 'go', 'yo fui'),
-    V('were blind', 'be', 'era ciego'),
-    V('now I see', 'see', 'ahora veo'),
+    V('who', 'who', 'quién'),
+    V('what', 'what', 'qué'),
+    V('where', 'where', 'dónde'),
+    V('when', 'when', 'cuándo'),
+    V('why', 'why', 'por qué'),
+    V('how', 'how', 'cómo'),
+    V('live', 'live', 'vivir'),
+    V('yes', 'yes', 'sí'),
+    V('no', 'no', 'no'),
+    V('grieve', 'grieve', 'entristecer'),
   ],
   rules: [
-    { n: '1', text: T('El tiempo verbal está en el auxiliar, no en el verbo principal.') },
-    {
-      n: '2',
-      text: T(
-        'Be pide -ing, have pide participio, y do, will, shall y los modales piden la base del verbo.',
-      ),
-    },
-    { n: '3', text: T('I have went está mal: el participio de go es gone.') },
-    {
-      n: '4',
-      text: T(
-        'I went marca el pasado como cerrado; I have gone lo marca por el resultado que vale ahora.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Will es decisión o predicción, shall es oferta o pregunta, y going to es intención anterior a hablar.',
-      ),
-    },
+    { n: '1', text: T('Pregunta: auxiliar + sujeto + verbo.') },
+    { n: '2', text: T('{Who came?}: cuando {who} es el sujeto, sin {do}.') },
+    { n: '3', text: T('Respuesta corta: {yes} o {no} + sujeto + auxiliar.') },
   ],
   notes: [
-    {
-      label: T('Bíblico:'),
-      text: T(
-        'Juan 9:25 dice whereas I was blind, now I see: el pasado mira atrás y el presente mira hacia ahora, en la misma frase y con el mismo sujeto.',
-      ),
-    },
-    {
-      label: T('Diagnóstico:'),
-      text: T(
-        'Si alguien escribe I have went, el problema es el participio y no el tiempo. La forma went es pasado; el participio es gone, y es el participo lo que el auxiliar exige.',
-      ),
-    },
+    { label: T('Las dos formas en la KJV'), text: T('En Juan 9:35 ya aparece el auxiliar: {Dost thou believe on the Son of God?}, con {dost}, forma de {do} para {thou}. En Juan 11:26 falta: {Believest thou this?}.') },
   ],
   examples: [
-    { text: '{I went}', gloss: T('yo fui — pasado cerrado') },
-    { text: '{I have gone}', gloss: T('yo me he ido — el resultado vale ahora') },
-    { text: '{I had gone}', gloss: T('yo me había ido — antes de otro pasado') },
-    { text: '{I am going}', gloss: T('yo estoy yendo — en curso') },
-    { text: '{whereas I was blind, now I see}', gloss: T('era ciego, ahora veo') },
-    { text: '{He has worked here for ten years}', gloss: T('lleva diez años trabajando aquí') },
-    { text: '{They had already left}', gloss: T('ya se habían ido') },
-    { text: '{Shall we go}', gloss: T('¿vamos?') },
-    { text: '{I will call you}', gloss: T('te llamo') },
-    { text: '{I must go now}', gloss: T('tengo que irme ahora') },
+    { text: 'Simon, son of Jonas, lovest thou me?', gloss: T('Simón, hijo de Jonás, ¿me amas?') },
+    { text: 'Dost thou believe on the Son of God?', gloss: T('¿Crees tú en el Hijo de Dios?') },
+    { text: 'Believest thou this?', gloss: T('¿Crees esto?') },
+    { text: 'Did they hear him? Yes, they did.', gloss: T('¿Lo oyeron? Sí, lo oyeron.') },
   ],
   tables: [
-    {
-      caption: T('Las doce combinaciones'),
-      head: [T('Auxiliar'), T('Verbo principal'), T('Combinaciones')],
-      rows: [
-        ['{am / is / are}', '{+ing}', '{am working, is working, are working}'],
-        ['{was / were}', '{+ing}', '{was working, were working}'],
-        ['{have / has}', T('{+participle}'), '{have worked, has worked}'],
-        ['{had}', T('{+participle}'), '{had worked}'],
-        ['{do / does}', T('base'), '{do work, does work}'],
-        ['{did}', T('base'), '{did work}'],
-        ['{will / shall}', T('base'), '{will go, shall go}'],
-        ['{can / could}', T('base'), '{can go, could go}'],
-        ['{must}', T('base'), '{must go}'],
-      ],
-    },
-    {
-      caption: T('Cuatro maneras de hablar de un mismo evento'),
-      head: [T('Forma'), T('Qué dice'), T('Pregunta a la que responde')],
-      rows: [
-        ['{I went}', T('pasado simple'), T('¿cuándo ocurrió?')],
-        ['{I have gone}', T('presente perfecto'), T('¿y ahora cuál es el resultado?')],
-        ['{I had gone}', T('perfecto pasado'), T('¿qué había pasado antes?')],
-        ['{I am going}', T('continuo'), T('¿qué está pasando ahora?')],
-      ],
-    },
+    { caption: T('Pregunta y respuesta corta'), head: [T('Pregunta'), T('Respuesta: sí'), T('Respuesta: no')], rows: [['Do you know him?', 'Yes, I do.', 'No, I don\'t.'], ['Does she live here?', 'Yes, she does.', 'No, she doesn\'t.'], ['Did he come?', 'Yes, he did.', 'No, he didn\'t.'], ['Is he here?', 'Yes, he is.', 'No, he isn\'t.'], ['Have they gone?', 'Yes, they have.', 'No, they haven\'t.']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál frase es correcta?'),
-    options: [T('I have went'), T('I have gone'), T('I have go'), T('I am went')],
-    answer: 1,
-    hint: T('Después de have va el participio, que en go es gone.'),
-  },
+  exercise: { kind: 'choose', prompt: T('¿Qué pregunta es correcta en el inglés de hoy?'), options: [T('Where lives he now?'), T('Where does he live?'), T('Where does he lives?')], answer: 1, explanation: T('En el inglés de hoy entra {does}, y {live} queda en la forma base.') },
   exercises: [
-    { kind: 'fill', prompt: T("Completa: 'She ___ working.' (ahora)"), answer: 'is' },
-    { kind: 'fill', prompt: T("Completa: 'They ___ already left.'"), answer: 'have' },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el auxiliar con la forma que exige.'),
-      pairs: [
-        { a: '{have worked}', b: T('participio') },
-        { a: '{is working}', b: T('-ing') },
-        { a: '{will go}', b: T('base') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué frase dice que él todavía no ha llegado?'),
-      options: [T('He did not come'), T('He has not come'), T('He is not come'), T('He not came')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Completa: «Why ___ he weep?» («¿Por qué lloró?»).'), answer: 'did', hint: T('Auxiliar del pasado simple.'), explanation: T('{weep} está en la forma base, y el pasado aparece en {did}.') },
+    { kind: 'choose', prompt: T('En {Who called you?}, {who} es:'), options: [T('quien fue llamado'), T('quien llamó'), T('el lugar de la llamada')], answer: 1, explanation: T('Sin {did}, {who} es el sujeto y {you} es el objeto.') },
+    { kind: 'match', prompt: T('Une la pregunta con su respuesta corta.'), pairs: [{ a: 'Is he ill?', b: 'Yes, he is.' }, { a: 'Has he eaten?', b: 'Yes, he has.' }, { a: 'Can he walk?', b: 'Yes, he can.' }, { a: 'Does he work?', b: 'Yes, he does.' }], answer: [0, 1, 2, 3], explanation: T('La respuesta repite el auxiliar que abre la pregunta.') },
   ],
 };

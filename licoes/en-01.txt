@@ -1,0 +1,1002 @@
+@@ nome O nome e o artigo | Noun and article | El nombre y el artículo
+@@ verbo O verbo | The verb | El verbo
+@@ leit Leituras | Readings | Lecturas
+@@ sint A frase | The sentence | La oración
+@@ pron Os pronomes | Pronouns | Los pronombres
+@@ adv O advérbio | The adverb | El adverbio
+@@ prep As preposições | Prepositions | Las preposiciones
+@@ con Conjunções e números | Conjunctions and numbers | Conjunciones y números
+
+# Artigos e plural | Articles and plural | Artículos y plural
+~ a word, an hour, the words
+@ nome
+% GEN.1.4, JHN.1.6, LUK.15.4
+<pt
+O nome inglês não tem gênero gramatical. {the} serve para tudo: {the book} «o livro», {the house} «a casa», {the books} «os livros».
+
+## Um ou uma
+
+«Um» e «uma» são {a} ou {an}. Usa-se {a} antes de som de consoante: {a word} «uma palavra». Usa-se {an} antes de som de vogal: {an angel} «um anjo».
+
+O que conta é o som, não a letra. O {h} de {hour} é mudo, por isso {an hour} «uma hora». {university} começa com o som de {you}, por isso {a university} «uma universidade».
+
+## Conhecido ou novo
+
+{a} e {an} apresentam algo novo: {a man came} «veio um homem». {the} fala do que já se conhece: {the man spoke} «o homem falou».
+
+## O plural
+
+Em geral, acrescenta-se {-s}: {word}, {words}. Depois de {s}, {x}, {z}, {ch} e {sh}, acrescenta-se {-es}: {church}, {churches} «igrejas». Consoante + {y} vira {-ies}: {city}, {cities} «cidades». Vogal + {y} só ganha {-s}: {day}, {days} «dias».
+
+{a} e {an} não vão com plural. «Uns livros» é {some books}.
+>
+<en
+English nouns have no grammatical gender. {the} serves for everything: {the book}, {the house}, {the books}.
+
+## a or an
+
+For one thing that is not yet known, use {a} or {an}. Use {a} before a consonant sound: {a word}. Use {an} before a vowel sound: {an angel}.
+
+What counts is the sound, not the letter. The {h} of {hour} is silent, so we say {an hour}. {university} starts with the sound of {you}, so we say {a university}.
+
+## Known or new
+
+{a} and {an} introduce something new: {a man came} "some man, not yet known". {the} speaks of what is already known: {the man spoke} "that same man".
+
+## The plural
+
+As a rule, add {-s}: {word}, {words}. After {s}, {x}, {z}, {ch} and {sh}, add {-es}: {church}, {churches}. Consonant + {y} becomes {-ies}: {city}, {cities}. Vowel + {y} just takes {-s}: {day}, {days}.
+
+{a} and {an} do not go with a plural. For a few books not yet known, say {some books}.
+>
+<es
+El nombre inglés no tiene género gramatical. {the} sirve para todo: {the book} «el libro», {the house} «la casa», {the books} «los libros».
+
+## Un o una
+
+«Un» y «una» son {a} o {an}. Se usa {a} ante sonido de consonante: {a word} «una palabra». Se usa {an} ante sonido de vocal: {an angel} «un ángel».
+
+Lo que cuenta es el sonido, no la letra. La {h} de {hour} es muda, por eso {an hour} «una hora». {university} empieza con el sonido de {you}, por eso {a university} «una universidad».
+
+## Conocido o nuevo
+
+{a} y {an} presentan algo nuevo: {a man came} «vino un hombre». {the} habla de lo que ya se conoce: {the man spoke} «el hombre habló».
+
+## El plural
+
+En general se añade {-s}: {word}, {words}. Después de {s}, {x}, {z}, {ch} y {sh} se añade {-es}: {church}, {churches} «iglesias». Consonante + {y} pasa a {-ies}: {city}, {cities} «ciudades». Vocal + {y} solo gana {-s}: {day}, {days} «días».
+
+{a} y {an} no van con plural. «Unos libros» es {some books}.
+>
+v word: palavra | unit of speech or writing | palabra
+v book: livro | written pages bound together | libro
+v house: casa | building where people live | casa
+v man: homem | adult male person | hombre
+v light: luz | what lets us see | luz
+v day: dia | 24 hours, or the time of light | día
+v hour: hora | sixty minutes | hora
+v city: cidade | large town | ciudad
+v church: igreja | Christian community or its building | iglesia
+v angel: anjo | messenger of God | ángel
+r {the} não muda: serve ao singular e ao plural. | {the} does not change: it serves singular and plural. | {the} no cambia: sirve para singular y plural.
+r {a} antes de som de consoante, {an} antes de som de vogal, e só no singular. | {a} before a consonant sound, {an} before a vowel sound, and only in the singular. | {a} ante sonido de consonante, {an} ante sonido de vocal, y solo en singular.
+r Plural: {-s}; {-es} depois de {s}, {x}, {z}, {ch}, {sh}; consoante + {y} vira {-ies}. | Plural: {-s}; {-es} after {s}, {x}, {z}, {ch}, {sh}; consonant + {y} becomes {-ies}. | Plural: {-s}; {-es} tras {s}, {x}, {z}, {ch}, {sh}; consonante + {y} pasa a {-ies}.
+n O inglês antigo da KJV | The older English of the KJV | El inglés antiguo de la KJV :: Na Bíblia King James (KJV), de 1611, você encontra {an hundred} e {an house}. Hoje se diz {a hundred} «cem» e {a house} «uma casa», porque esse {h} se pronuncia. | In the King James Bible (KJV), of 1611, you will find {an hundred} and {an house}. Today we say {a hundred} "100" and {a house} "a home", because this {h} is pronounced. | En la Biblia King James (KJV), de 1611, encontrarás {an hundred} y {an house}. Hoy se dice {a hundred} «cien» y {a house} «una casa», porque esa {h} se pronuncia.
+x And God saw the light, that it was good [GEN.1.4] :: E Deus viu a luz, que era boa. | God looked at the light and saw that it was good. | Y Dios vio la luz, que era buena.
+x There was a man sent from God, whose name was John [JHN.1.6] :: Houve um homem enviado por Deus, cujo nome era João. | God sent a man called John. | Hubo un hombre enviado por Dios, cuyo nombre era Juan.
+x having an hundred sheep [LUK.15.4] :: Tendo cem ovelhas. | who has a hundred sheep | Teniendo cien ovejas.
+x The books are in the house. :: Os livros estão na casa. | The books we know about are inside the house. | Los libros están en la casa.
+t O plural regular | The regular plural | El plural regular
+h Final | Ending | Final || Singular || Plural
+- geral | general | general || word || words
+- s, x, z, ch, sh || church || churches
+- consoante + y | consonant + y | consonante + y || city || cities
+- vogal + y | vowel + y | vocal + y || day || days
+? Qual está certo? | Which one is right? | ¿Cuál es correcto? :: an hour ;; a hour ;; an university :: O {h} de {hour} é mudo e a palavra começa com som de vogal. {university} começa com som de consoante e pede {a}. | The {h} of {hour} is silent, so the word starts with a vowel sound. {university} starts with a consonant sound and takes {a}. | La {h} de {hour} es muda y la palabra empieza con sonido de vocal. {university} empieza con sonido de consonante y pide {a}.
+_ Ponha {city} no plural: «two ___» («duas cidades»). | Put {city} in the plural: "two ___". | Pon {city} en plural: «two ___» («dos ciudades»). :: cities :: Termina em consoante + y. | It ends in consonant + y. | Termina en consonante + y. :: Consoante + {y} vira {-ies}: {city}, {cities}. | Consonant + {y} becomes {-ies}: {city}, {cities}. | Consonante + {y} pasa a {-ies}: {city}, {cities}.
+? Qual frase fala de um homem que ainda não foi apresentado? | Which sentence speaks of a man not yet introduced? | ¿Qué frase habla de un hombre que aún no se ha presentado? :: A man came. ;; The man came. ;; The men came. :: {a} apresenta algo novo; {the} aponta para o que já se conhece. | {a} introduces something new; {the} points to what is already known. | {a} presenta algo nuevo; {the} señala lo que ya se conoce.
+& Ligue o singular ao plural. | Match the singular with the plural. | Une el singular con el plural. :: church = churches ;; body = bodies ;; day = days ;; box = boxes :: {ch} e {x} pedem {-es}, {body} troca {y} por {-ies}, e {day} tem vogal antes do {y}. | {ch} and {x} take {-es}, {body} changes {y} to {-ies}, and {day} has a vowel before the {y}. | {ch} y {x} piden {-es}, {body} cambia {y} por {-ies}, y {day} tiene vocal antes de la {y}.
+
+# Os verbos essenciais: be, have, do | The essential verbs: be, have, do | Los verbos esenciales: be, have, do
+~ I am, he has, she does
+@ verbo
+% JHN.14.6, JHN.3.36, 1JN.4.8
+<pt
+Três verbos sustentam o inglês: {be}, {have} e {do}. Eles têm sentido próprio e também ajudam os outros verbos.
+
+## be
+
+{I am}, {you are}, {he is}, {we are}, {they are}. {be} cobre «ser» e «estar»: {God is love} «Deus é amor», {he is here} «ele está aqui». Para negar, basta {not}: {he is not here}.
+
+Fome, sede, medo e idade usam {be}, onde o português usa «ter»: {I am hungry} «tenho fome», {I am twenty} «tenho vinte anos».
+
+## have
+
+{I have}, {you have}, {he has}, {we have}, {they have}. É o «ter» de posse: {she has a son} «ela tem um filho».
+
+## do
+
+{I do}, {you do}, {he does}, {we do}, {they do}. É «fazer», no sentido de agir: {do good} «fazer o bem». Para «fazer» no sentido de criar, usa-se {make}: {make bread} «fazer pão».
+
+## O sujeito aparece
+
+Em português dizemos «é bom» sem sujeito. Em inglês ele é necessário: {it is good}. {you} serve para «tu», «você», «vós» e «vocês».
+
+## As formas curtas
+
+Na fala e em textos informais: {I'm}, {he's}, {they're}, {isn't}, {aren't}.
+>
+<en
+Three verbs hold English up: {be}, {have} and {do}. They have a meaning of their own and also help the other verbs.
+
+## be
+
+{I am}, {you are}, {he is}, {we are}, {they are}. {be} tells what someone is or where someone is: {God is love}, {he is here}. To deny it, just add {not}: {he is not here}.
+
+Hunger, thirst, fear and age use {be}: {I am hungry} "I need food", {I am twenty} "my age is 20".
+
+## have
+
+{I have}, {you have}, {he has}, {we have}, {they have}. It speaks of what someone owns or is related to: {she has a son}.
+
+## do
+
+{I do}, {you do}, {he does}, {we do}, {they do}. It means to act: {do good} "act well towards others". To create something, use {make}: {make bread} "bake bread".
+
+## The subject is stated
+
+Many languages can say "is good" with no subject. In an English statement it is needed: {it is good}. {you} serves for one person and for several.
+
+## The short forms
+
+In speech and informal writing: {I'm}, {he's}, {they're}, {isn't}, {aren't}.
+>
+<es
+Tres verbos sostienen el inglés: {be}, {have} y {do}. Tienen sentido propio y además ayudan a los otros verbos.
+
+## be
+
+{I am}, {you are}, {he is}, {we are}, {they are}. {be} cubre «ser» y «estar»: {God is love} «Dios es amor», {he is here} «él está aquí». Para negar basta {not}: {he is not here}.
+
+Hambre, sed, miedo y edad usan {be}, donde el español usa «tener»: {I am hungry} «tengo hambre», {I am twenty} «tengo veinte años».
+
+## have
+
+{I have}, {you have}, {he has}, {we have}, {they have}. Es el «tener» de posesión: {she has a son} «ella tiene un hijo».
+
+## do
+
+{I do}, {you do}, {he does}, {we do}, {they do}. Es «hacer» en el sentido de actuar: {do good} «hacer el bien». Para «hacer» en el sentido de crear se usa {make}: {make bread} «hacer pan».
+
+## El sujeto aparece
+
+En español decimos «es bueno» sin sujeto. En inglés es necesario: {it is good}. {you} sirve para «tú», «usted», «vosotros» y «ustedes».
+
+## Las formas cortas
+
+En el habla y en textos informales: {I'm}, {he's}, {they're}, {isn't}, {aren't}.
+>
+v be: ser, estar | to exist; to be something or somewhere | ser, estar
+v have: ter | to own, to possess | tener
+v do: fazer, agir | to act, to carry out | hacer, actuar
+v make: fazer, criar | to create, to produce | hacer, crear
+v go: ir | to move away from here | ir
+v come: vir | to move towards here | venir
+v say: dizer | to speak words | decir
+v give: dar | to hand over freely | dar
+v life: vida | being alive | vida
+v truth: verdade | what is true | verdad
+r {be}: {am} com {I}, {is} com {he, she, it}, {are} com os outros. | {be}: {am} with {I}, {is} with {he, she, it}, {are} with the others. | {be}: {am} con {I}, {is} con {he, she, it}, {are} con los demás.
+r {have} vira {has}, e {do} vira {does}, com {he, she, it}. | {have} becomes {has}, and {do} becomes {does}, with {he, she, it}. | {have} pasa a {has}, y {do} pasa a {does}, con {he, she, it}.
+r A afirmação precisa de sujeito: {it is good}. | A statement needs its subject: {it is good}. | La afirmación necesita sujeto: {it is good}.
+n As formas antigas | The older forms | Las formas antiguas :: Na KJV, {thou} é «tu» e tem verbo próprio: {thou art} é {you are}, {thou hast} é {you have}. {he hath} é a forma antiga de {he has}. | In the KJV, {thou} is "you" for one person and has its own verb forms: {thou art} is {you are}, {thou hast} is {you have}. {he hath} is the older form of {he has}. | En la KJV, {thou} es «tú» y tiene verbo propio: {thou art} es {you are}, {thou hast} es {you have}. {he hath} es la forma antigua de {he has}.
+x I am the way, the truth, and the life [JHN.14.6] :: Eu sou o caminho, a verdade e a vida. | I am the road, what is true, and life itself. | Yo soy el camino, la verdad y la vida.
+x for God is love [1JN.4.8] :: Pois Deus é amor. | because God is love | Porque Dios es amor.
+x He that believeth on the Son hath everlasting life [JHN.3.36] :: Quem crê no Filho tem a vida eterna. | The one who believes in the Son has eternal life. | El que cree en el Hijo tiene vida eterna.
+x She is hungry, but she has bread. :: Ela tem fome, mas tem pão. | She needs food, but there is bread in her hands. | Ella tiene hambre, pero tiene pan.
+t be, have e do no presente | be, have and do in the present | be, have y do en presente
+h Sujeito | Subject | Sujeto || be || have || do
+- I || am || have || do
+- you || are || have || do
+- he, she, it || is || has || does
+- we || are || have || do
+- they || are || have || do
+? Como se diz «tenho fome»? | How do you say that you need food? | ¿Cómo se dice «tengo hambre»? :: I am hungry. ;; I have hungry. ;; I do hungry. :: Fome, sede e medo usam {be} com adjetivo. | Hunger, thirst and fear use {be} with an adjective. | Hambre, sed y miedo usan {be} con adjetivo.
+_ Complete com {have}: «He ___ two sons» («Ele tem dois filhos», presente). | Fill in with {have}: "He ___ two sons" (present). | Completa con {have}: «He ___ two sons» («Él tiene dos hijos», presente). :: has :: O sujeito é «ele». | The subject is one man. | El sujeto es «él». :: Com {he}, {she} e {it}, {have} vira {has}. | With {he}, {she} and {it}, {have} becomes {has}. | Con {he}, {she} e {it}, {have} pasa a {has}.
+? Qual frase está completa? | Which sentence is complete? | ¿Qué frase está completa? :: It is good. ;; Is good. ;; It good. :: A afirmação precisa do sujeito {it} e do verbo {is}. | A statement needs the subject {it} and the verb {is}. | La afirmación necesita el sujeto {it} y el verbo {is}.
+& Ligue a forma antiga à de hoje. | Match the older form with today's form. | Une la forma antigua con la de hoy. :: thou art = you are ;; thou hast = you have ;; he hath = he has :: {art} vem de {be}; {hast} e {hath} vêm de {have}. | {art} comes from {be}; {hast} and {hath} come from {have}. | {art} viene de {be}; {hast} y {hath} vienen de {have}.
+
+# O presente simples | The present simple | El presente simple
+~ I know, he knows, they do not know
+@ verbo
+% JHN.10.27, MAT.6.28, 1CO.13.4
+<pt
+O presente simples fala do que acontece em geral, do que se repete e do que é verdade: {we pray every day} «oramos todos os dias».
+
+## Uma só terminação
+
+A forma base serve para {I}, {you}, {we} e {they}. Com {he}, {she} e {it}, acrescenta-se {-s}: {I know}, {he knows} «ele conhece».
+
+Depois de {s}, {x}, {ch}, {sh} e {o}, usa-se {-es}: {he teaches} «ele ensina», {he goes} «ele vai». Consoante + {y} vira {-ies}: {cry}, {he cries} «ele clama».
+
+## Negar
+
+Usa-se {do not} ou {does not} + forma base: {they do not hear} «eles não ouvem», {he does not hear} «ele não ouve». O {-s} já está em {does}, e {hear} fica sem ele. Forma curta: {don't}, {doesn't}.
+
+## Perguntar
+
+{do} ou {does} vem antes do sujeito: {Do you know him?} «Você o conhece?», {Does he know you?} «Ele conhece você?».
+
+## Na KJV
+
+O final {-eth} equivale ao {-s} de hoje: {he believeth} é {he believes}. Com {thou}, o final é {-est}: {thou knowest} é {you know}. A negação podia dispensar {do}: {they toil not} é {they do not toil}.
+>
+<en
+The present simple speaks of what happens in general, what is repeated and what is true: {we pray every day}.
+
+## A single ending
+
+The base form serves for {I}, {you}, {we} and {they}. With {he}, {she} and {it}, add {-s}: {I know}, {he knows}.
+
+After {s}, {x}, {ch}, {sh} and {o}, use {-es}: {he teaches}, {he goes}. Consonant + {y} becomes {-ies}: {cry}, {he cries} "he calls out".
+
+## Saying no
+
+Use {do not} or {does not} + base form: {they do not hear}, {he does not hear}. The {-s} is already in {does}, so {hear} goes without it. Short form: {don't}, {doesn't}.
+
+## Asking
+
+{do} or {does} comes before the subject: {Do you know him?}, {Does he know you?}.
+
+## In the KJV
+
+The ending {-eth} is today's {-s}: {he believeth} is {he believes}. With {thou}, the ending is {-est}: {thou knowest} is {you know}. A negative could go without {do}: {they toil not} is {they do not toil} "they do not work hard".
+>
+<es
+El presente simple habla de lo que pasa en general, de lo que se repite y de lo que es verdad: {we pray every day} «oramos todos los días».
+
+## Una sola terminación
+
+La forma base sirve para {I}, {you}, {we} y {they}. Con {he}, {she} e {it} se añade {-s}: {I know}, {he knows} «él conoce».
+
+Tras {s}, {x}, {ch}, {sh} y {o} se usa {-es}: {he teaches} «él enseña», {he goes} «él va». Consonante + {y} pasa a {-ies}: {cry}, {he cries} «él clama».
+
+## Negar
+
+Se usa {do not} o {does not} + forma base: {they do not hear} «ellos no oyen», {he does not hear} «él no oye». La {-s} ya está en {does}, y {hear} va sin ella. Forma corta: {don't}, {doesn't}.
+
+## Preguntar
+
+{do} o {does} va antes del sujeto: {Do you know him?} «¿Lo conoces?», {Does he know you?} «¿Él te conoce?».
+
+## En la KJV
+
+El final {-eth} equivale a la {-s} de hoy: {he believeth} es {he believes}. Con {thou}, el final es {-est}: {thou knowest} es {you know}. La negación podía ir sin {do}: {they toil not} es {they do not toil}.
+>
+v know: conhecer, saber | to have in mind; to be familiar with | conocer, saber
+v hear: ouvir | to receive sound by the ear | oír
+v believe: crer | to hold as true, to trust | creer
+v follow: seguir | to go after | seguir
+v pray: orar | to speak to God | orar
+v teach: ensinar | to help someone learn | enseñar
+v cry: clamar, chorar | to call out; to weep | clamar, llorar
+v toil: trabalhar duro | to work hard | trabajar duro
+v grow: crescer | to become bigger | crecer
+v voice: voz | sound made when speaking | voz
+r {he, she, it} + verbo com {-s} ou {-es}. | {he, she, it} + verb with {-s} or {-es}. | {he, she, it} + verbo con {-s} o {-es}.
+r Negação e pergunta: {do} ou {does} + forma base. | Negative and question: {do} or {does} + base form. | Negación y pregunta: {do} o {does} + forma base.
+r {be} não usa {do}: {he is not}, {is he?}. | {be} does not use {do}: {he is not}, {is he?}. | {be} no usa {do}: {he is not}, {is he?}.
+n O som do -s | The sound of -s | El sonido de -s :: Depois de {p}, {t}, {k} e {f} ele soa como «s»: {speaks}. Depois de vogal e dos outros sons sonoros, vibra como em {is}: {knows}, {hears}. Em {teaches} forma uma sílaba a mais. | After {p}, {t}, {k} and {f} it sounds like the s in "sun": {speaks}. After a vowel and other voiced sounds it buzzes as in {is}: {knows}, {hears}. In {teaches} it adds a syllable. | Tras {p}, {t}, {k} y {f} suena como «s»: {speaks}. Tras vocal y otros sonidos sonoros vibra, como en {is}: {knows}, {hears}. En {teaches} forma una sílaba más.
+x My sheep hear my voice, and I know them, and they follow me [JHN.10.27] :: As minhas ovelhas ouvem a minha voz, e eu as conheço, e elas me seguem. | My sheep listen to me; I know them and they come after me. | Mis ovejas oyen mi voz, y yo las conozco, y me siguen.
+x they toil not, neither do they spin [MAT.6.28] :: Eles não trabalham nem fiam. | They do not work hard, and they do not make thread. | No trabajan ni hilan.
+x Charity suffereth long, and is kind [1CO.13.4] :: O amor é paciente e é bondoso. | Love is patient and kind. | El amor es paciente y es bondadoso.
+x He does not know the way. :: Ele não conhece o caminho. | He has no idea of the way. | Él no conoce el camino.
+t O verbo know | The verb know | El verbo know
+h Sujeito | Subject | Sujeto || Afirmação | Statement | Afirmación || Negação | Negative | Negación || Pergunta | Question | Pregunta
+- I || I know || I do not know || do I know?
+- you || you know || you do not know || do you know?
+- he, she, it || he knows || he does not know || does he know?
+- we || we know || we do not know || do we know?
+- they || they know || they do not know || do they know?
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: He does not hear. ;; He does not hears. ;; He do not hear. :: O {-s} aparece uma vez só, em {does}; o verbo principal fica na forma base. | The {-s} appears once, in {does}; the main verb stays in the base form. | La {-s} aparece una sola vez, en {does}; el verbo principal queda en la forma base.
+_ Complete com {teach} no presente: «She ___ the children» («Ela ensina as crianças»). | Fill in with {teach} in the present: "She ___ the children every day." | Completa con {teach} en presente: «She ___ the children» («Ella enseña a los niños»). :: teaches :: O verbo termina em ch e o sujeito é «ela». | The verb ends in ch and the subject is one woman. | El verbo termina en ch y el sujeto es «ella». :: Depois de {ch}, a terminação de {he, she, it} é {-es}. | After {ch}, the ending for {he, she, it} is {-es}. | Tras {ch}, la terminación de {he, she, it} es {-es}.
+? {he believeth}, na KJV, é hoje: | {he believeth}, in the KJV, is today: | {he believeth}, en la KJV, es hoy: :: he believes ;; he believed ;; he is believed :: {-eth} marca o presente de {he, she, it}, como o {-s} atual. | {-eth} marks the present of {he, she, it}, like today's {-s}. | {-eth} marca el presente de {he, she, it}, como la {-s} actual.
+& Ligue o sujeito ao verbo. | Match the subject with the verb. | Une el sujeto con el verbo. :: I = am here ;; John = goes home ;; the children = go home :: {John} é {he} e pede {goes}; {the children} é {they} e pede {go}; {am} só combina com {I}. | {John} is {he} and takes {goes}; {the children} is {they} and takes {go}; {am} only goes with {I}. | {John} es {he} y pide {goes}; {the children} es {they} y pide {go}; {am} solo combina con {I}.
+
+# O passado simples | The past simple | El pasado simple
+~ he said, he came, he did not go
+@ verbo
+% GEN.1.1, JHN.11.35, JHN.1.11
+<pt
+O passado simples conta o que aconteceu e terminou: {God created} «Deus criou», {he came} «ele veio». A forma é a mesma para todas as pessoas, menos em {be}.
+
+## Regulares: -ed
+
+{call}, {called} «chamou». Se o verbo termina em {e}, basta {-d}: {love}, {loved} «amou». Consoante + {y} vira {-ied}: {cry}, {cried}.
+
+Verbo curto que termina em uma vogal + uma consoante dobra a consoante: {stop}, {stopped} «parou». Em verbos mais longos, isso acontece quando a força cai no fim: {permit}, {permitted}. Em {visit} a força está no começo, por isso {visited}. As letras {w}, {x} e {y} não dobram.
+
+## Irregulares
+
+Muitos verbos comuns têm forma própria: {go}, {went}; {see}, {saw}; {say}, {said}; {give}, {gave}. Aprenda aos poucos.
+
+## was e were
+
+{be} tem duas formas: {was} com {I}, {he}, {she}, {it}; {were} com {you}, {we}, {they}.
+
+## Negar e perguntar
+
+Usa-se {did} + forma base: {he did not go} «ele não foi», {Did he go?} «Ele foi?». O passado já está em {did}. {be} dispensa {did}: {he was not here}.
+>
+<en
+The past simple tells what happened and is over: {God created}, {he came}. The form is the same for every person, except in {be}.
+
+## Regular verbs: -ed
+
+{call}, {called}. If the verb ends in {e}, just add {-d}: {love}, {loved}. Consonant + {y} becomes {-ied}: {cry}, {cried}.
+
+A short verb that ends in one vowel + one consonant doubles the consonant: {stop}, {stopped}. In longer verbs this happens when the stress falls at the end: {permit}, {permitted}. In {visit} the stress is at the start, so we write {visited}. The letters {w}, {x} and {y} do not double.
+
+## Irregular verbs
+
+Many common verbs have a form of their own: {go}, {went}; {see}, {saw}; {say}, {said}; {give}, {gave}. Learn them little by little.
+
+## was and were
+
+{be} has two forms: {was} with {I}, {he}, {she}, {it}; {were} with {you}, {we}, {they}.
+
+## Saying no and asking
+
+Use {did} + base form: {he did not go}, {Did he go?}. The past is already in {did}. {be} does without {did}: {he was not here}.
+>
+<es
+El pasado simple cuenta lo que ocurrió y terminó: {God created} «Dios creó», {he came} «él vino». La forma es la misma para todas las personas, menos en {be}.
+
+## Regulares: -ed
+
+{call}, {called} «llamó». Si el verbo termina en {e}, basta {-d}: {love}, {loved} «amó». Consonante + {y} pasa a {-ied}: {cry}, {cried}.
+
+Un verbo corto que termina en una vocal + una consonante dobla la consonante: {stop}, {stopped} «paró». En verbos más largos eso pasa cuando la fuerza cae al final: {permit}, {permitted}. En {visit} la fuerza está al principio, por eso {visited}. Las letras {w}, {x} e {y} no se doblan.
+
+## Irregulares
+
+Muchos verbos comunes tienen forma propia: {go}, {went}; {see}, {saw}; {say}, {said}; {give}, {gave}. Apréndelos poco a poco.
+
+## was y were
+
+{be} tiene dos formas: {was} con {I}, {he}, {she}, {it}; {were} con {you}, {we}, {they}.
+
+## Negar y preguntar
+
+Se usa {did} + forma base: {he did not go} «él no fue», {Did he go?} «¿Él fue?». El pasado ya está en {did}. {be} va sin {did}: {he was not here}.
+>
+v create: criar | to bring into being | crear
+v call: chamar | to name; to ask to come | llamar
+v love: amar | to care deeply for | amar
+v said=say: disse | spoke words | dijo
+v went=go: foi (ir) | moved away | fue (ir)
+v came=come: veio | moved towards here | vino
+v saw=see: viu | noticed with the eyes | vio
+v gave=give: deu | handed over | dio
+v wept=weep: chorou | shed tears | lloró
+v receive: receber | to accept, to be given | recibir
+r Regular: verbo + {-ed}, igual para todas as pessoas. | Regular: verb + {-ed}, the same for every person. | Regular: verbo + {-ed}, igual para todas las personas.
+r Negação e pergunta: {did} + forma base, também com os irregulares. | Negative and question: {did} + base form, with irregular verbs too. | Negación y pregunta: {did} + forma base, también con los irregulares.
+r {was}: {I, he, she, it}. {were}: {you, we, they}. | {was}: {I, he, she, it}. {were}: {you, we, they}. | {was}: {I, he, she, it}. {were}: {you, we, they}.
+n O passado na KJV | The past in the KJV | El pasado en la KJV :: Algumas formas mudaram: {spake} é hoje {spoke} «falou», e {brake} é {broke} «quebrou». A negação aparece sem {did}: {his own received him not} é {his own did not receive him}. | Some forms have changed: {spake} is today {spoke} "talked", and {brake} is {broke} "split into pieces". Negatives appear without {did}: {his own received him not} is {his own did not receive him}. | Algunas formas cambiaron: {spake} es hoy {spoke} «habló», y {brake} es {broke} «rompió». La negación aparece sin {did}: {his own received him not} es {his own did not receive him}.
+x In the beginning God created the heaven and the earth [GEN.1.1] :: No princípio Deus criou o céu e a terra. | At the very start, God made the sky and the world. | En el principio Dios creó el cielo y la tierra.
+x Jesus wept [JHN.11.35] :: Jesus chorou. | Jesus shed tears. | Jesús lloró.
+x He came unto his own, and his own received him not [JHN.1.11] :: Veio para o que era seu, e os seus não o receberam. | He came to his own people, but they did not accept him. | Vino a lo suyo, y los suyos no lo recibieron.
+x They did not see the star. :: Eles não viram a estrela. | The star was not noticed by them. | Ellos no vieron la estrella.
+t Passados irregulares frequentes | Common irregular pasts | Pasados irregulares frecuentes
+h Base || Passado | Past | Pasado || Sentido | Meaning | Sentido
+- go || went || ir | move away | ir
+- come || came || vir | move towards here | venir
+- see || saw || ver | notice with the eyes | ver
+- say || said || dizer | speak words | decir
+- give || gave || dar | hand over | dar
+- take || took || pegar, levar | get hold of, carry | tomar, llevar
+- know || knew || conhecer, saber | be familiar with | conocer, saber
+? Qual negação está certa? | Which negative is right? | ¿Qué negación es correcta? :: He did not go. ;; He did not went. ;; He not went. :: {did} já carrega o passado, e o verbo principal volta à forma base. | {did} already carries the past, and the main verb goes back to the base form. | {did} ya lleva el pasado, y el verbo principal vuelve a la forma base.
+_ Ponha {give} no passado simples: «God ___ his Son» («Deus deu o seu Filho»). | Put {give} in the past simple: "God ___ his Son". | Pon {give} en pasado simple: «God ___ his Son» («Dios dio a su Hijo»). :: gave :: É irregular: muda a vogal. | It is irregular: the vowel changes. | Es irregular: cambia la vocal. :: {give} não leva {-ed}: o passado é {gave}. | {give} does not take {-ed}: its past is {gave}. | {give} no lleva {-ed}: su pasado es {gave}.
+? Qual passado está escrito certo? | Which past form is spelled correctly? | ¿Qué pasado está bien escrito? :: stopped ;; stoped ;; visitted :: {stop} é curto e dobra o {p}. {visit} tem a força no começo e não dobra: {visited}. | {stop} is short and doubles the {p}. {visit} is stressed at the start and does not double: {visited}. | {stop} es corto y dobla la {p}. {visit} lleva la fuerza al principio y no dobla: {visited}.
+& Ligue a base ao passado. | Match the base with the past. | Une la base con el pasado. :: say = said ;; see = saw ;; take = took ;; cry = cried :: Os três primeiros são irregulares; {cry} é regular e troca {y} por {-ied}. | The first three are irregular; {cry} is regular and changes {y} to {-ied}. | Los tres primeros son irregulares; {cry} es regular y cambia {y} por {-ied}.
+
+# Leitura: João 1:1-5 | Reading: John 1:1-5 | Lectura: Juan 1:1-5
+~ In the beginning was the Word
+@ leit
+% JHN.1.1-5
+<pt
+Vamos ler a abertura do Evangelho de João na KJV. Quase tudo está no passado simples de {be}: {was}.
+
+## Versículo 1
+
+{In the beginning was the Word}: o verbo {was} vem antes do sujeito {the Word}. Isso dá peso à frase. A ordem comum seria {the Word was in the beginning}. {the Word was with God} diz com quem ele estava. Em {the Word was God}, o sujeito é {the Word}. {God} vai sem artigo, porque funciona como nome próprio.
+
+## Versículos 2 e 3
+
+{The same} quer dizer «este mesmo», ou seja, {he}. {All things were made by him} significa que ele fez todas as coisas: {were made} é «foram feitas», e {by} mostra por quem. {without him} é «sem ele». {was not any thing made} equivale a {nothing was made} «nada foi feito».
+
+## Versículos 4 e 5
+
+{In him was life}: outra vez o verbo antes do sujeito. {the light of men} é «a luz dos homens».
+
+No versículo 5 o tempo muda. {shineth} é presente, hoje {shines}: a luz continua a brilhar. {comprehended} é passado, e {not} vem depois do verbo: hoje se diria {did not comprehend it}. A margem da KJV sugere também o sentido de «receber».
+>
+<en
+Let us read the opening of John's Gospel in the KJV. Almost everything is in the past simple of {be}: {was}.
+
+## Verse 1
+
+{In the beginning was the Word}: the verb {was} comes before the subject {the Word}. This gives the sentence weight. The usual order would be {the Word was in the beginning}. {the Word was with God} says who he was with. In {the Word was God}, the subject is {the Word}. {God} has no article, because it works as a proper name.
+
+## Verses 2 and 3
+
+{The same} means "this very one", that is, {he}. {All things were made by him} means that he made all things: {were made} looks at the things that received the action, and {by} shows who did it. {without him} is "apart from him". {was not any thing made} is the same as {nothing was made}.
+
+## Verses 4 and 5
+
+{In him was life}: once more the verb comes before the subject. {the light of men} is "the light that people have".
+
+In verse 5 the tense changes. {shineth} is present, today {shines}: the light goes on shining. {comprehended} is past, and {not} comes after the verb: today we would say {did not comprehend it}. The margin of the KJV also suggests the meaning "receive".
+>
+<es
+Leamos la apertura del Evangelio de Juan en la KJV. Casi todo está en el pasado simple de {be}: {was}.
+
+## Versículo 1
+
+{In the beginning was the Word}: el verbo {was} va antes del sujeto {the Word}. Eso da peso a la frase. El orden común sería {the Word was in the beginning}. {the Word was with God} dice con quién estaba. En {the Word was God}, el sujeto es {the Word}. {God} va sin artículo, porque funciona como nombre propio.
+
+## Versículos 2 y 3
+
+{The same} quiere decir «este mismo», o sea, {he}. {All things were made by him} significa que él hizo todas las cosas: {were made} es «fueron hechas», y {by} muestra por quién. {without him} es «sin él». {was not any thing made} equivale a {nothing was made} «nada fue hecho».
+
+## Versículos 4 y 5
+
+{In him was life}: otra vez el verbo antes del sujeto. {the light of men} es «la luz de los hombres».
+
+En el versículo 5 cambia el tiempo. {shineth} es presente, hoy {shines}: la luz sigue brillando. {comprehended} es pasado, y {not} va después del verbo: hoy se diría {did not comprehend it}. El margen de la KJV sugiere también el sentido de «recibir».
+>
+v beginning: princípio, começo | start | principio, comienzo
+v with: com | in the company of | con
+v without: sem | not having; apart from | sin
+v thing: coisa | object, matter | cosa
+v made=make: feito | created, produced | hecho
+v shine: brilhar | to give out light | brillar
+v darkness: trevas, escuridão | absence of light | tinieblas, oscuridad
+v comprehend: compreender, abarcar | to understand; to take in | comprender, abarcar
+v by: por | shows who does the action | por
+v nothing: nada | not one thing | nada
+r A KJV pode pôr o verbo antes do sujeito: {In him was life}. | The KJV can put the verb before the subject: {In him was life}. | La KJV puede poner el verbo antes del sujeto: {In him was life}.
+r {were made by him}: {by} apresenta quem fez a ação. | {were made by him}: {by} introduces the one who did the action. | {were made by him}: {by} presenta a quien hizo la acción.
+r {shineth} é presente; {comprehended} é passado. | {shineth} is present; {comprehended} is past. | {shineth} es presente; {comprehended} es pasado.
+n A letra maiúscula | The capital letter | La mayúscula :: {Word} «Verbo, Palavra» vem com maiúscula porque aqui nomeia uma pessoa. Para uma palavra qualquer escreve-se {word}. | {Word} has a capital letter because here it names a person. For an ordinary unit of speech we write {word}. | {Word} «Verbo, Palabra» va con mayúscula porque aquí nombra a una persona. Para una palabra cualquiera se escribe {word}.
+x In the beginning was the Word, and the Word was with God, and the Word was God [JHN.1.1] :: No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. | The Word was there at the start; the Word was with God and was God. | En el principio era el Verbo, y el Verbo estaba con Dios, y el Verbo era Dios.
+x All things were made by him [JHN.1.3] :: Todas as coisas foram feitas por ele. | He made everything. | Todas las cosas fueron hechas por él.
+x In him was life; and the life was the light of men [JHN.1.4] :: Nele estava a vida, e a vida era a luz dos homens. | Life was in him, and that life gave light to people. | En él estaba la vida, y la vida era la luz de los hombres.
+x And the light shineth in darkness; and the darkness comprehended it not [JHN.1.5] :: E a luz brilha nas trevas, e as trevas não a compreenderam. | The light shines in the dark, and the dark did not take it in. | Y la luz brilla en las tinieblas, y las tinieblas no la comprendieron.
+t Da KJV ao inglês de hoje | From the KJV to today's English | De la KJV al inglés de hoy
+h KJV || Hoje | Today | Hoy
+- in the beginning was the Word || the Word was in the beginning
+- was not any thing made || nothing was made
+- the light shineth || the light shines
+- comprehended it not || did not comprehend it
+? Em {In him was life}, qual é o sujeito? | In {In him was life}, what is the subject? | En {In him was life}, ¿cuál es el sujeto? :: life ;; him ;; was :: Na ordem comum seria {life was in him}: {life} é o que estava nele. | In the usual order it would be {life was in him}: {life} is what was in him. | En el orden común sería {life was in him}: {life} es lo que estaba en él.
+_ Escreva a forma de hoje: «the light ___ in darkness» (KJV: {shineth}). | Write today's form: "the light ___ in darkness" (KJV: {shineth}). | Escribe la forma de hoy: «the light ___ in darkness» (KJV: {shineth}). :: shines :: Troque -eth pela terminação atual de {he, she, it}. | Replace -eth with today's ending for {he, she, it}. | Cambia -eth por la terminación actual de {he, she, it}. :: {-eth} marca o presente de terceira pessoa, hoje {-s}. | {-eth} marks the present for {he, she, it}, today {-s}. | {-eth} marca el presente de tercera persona, hoy {-s}.
+? {comprehended it not} seria hoje: | {comprehended it not} would be today: | {comprehended it not} sería hoy: :: did not comprehend it ;; does not comprehend it ;; did not comprehended it :: O passado vai para {did}, e {comprehend} fica na forma base. | The past moves to {did}, and {comprehend} stays in the base form. | El pasado pasa a {did}, y {comprehend} queda en la forma base.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: the same = este mesmo | this very one | este mismo ;; without him = sem ele | apart from him | sin él ;; by him = por ele | done through his action | por él ;; with God = com Deus | in God's company | con Dios :: {with} e {without} são opostos, e {by} mostra quem fez. | {with} and {without} are opposites, and {by} shows who did it. | {with} y {without} son opuestos, y {by} muestra quién lo hizo.
+
+# Modais e voz passiva | Modals and the passive | Modales y voz pasiva
+~ must, may, can; it was made
+@ verbo
+% JHN.3.30, JHN.3.7, JHN.1.3
+<pt
+Modais são verbos auxiliares curtos que dizem se algo é possível, permitido ou necessário.
+
+## Os mais usados
+
+{can} «poder, saber fazer», {may} «poder» de permissão ou possibilidade, {must} «ter de», {should} «deveria», {will} para o futuro.
+
+## Como funcionam
+
+Eles não ganham {-s}, e o verbo seguinte fica na forma base, sem {to}: {he must increase} «é necessário que ele cresça». Negam com {not}, sem {do}: {we cannot see} «não podemos ver». Na pergunta, vêm antes do sujeito: {Can you hear?} «Você consegue ouvir?».
+
+{must not} proíbe: {you must not go} «você não pode ir». Já {do not have to} diz que não é preciso: {you do not have to go} «você não precisa ir».
+
+## A voz passiva
+
+Na passiva, o sujeito recebe a ação. Forma-se com {be} + particípio, a forma do verbo que equivale a «feito, escrito». Nos regulares ele é igual ao passado: {called}. Nos irregulares, aprende-se: {make}, {made}; {write}, {written}; {give}, {given}.
+
+{God made the world} «Deus fez o mundo» vira {the world was made by God} «o mundo foi feito por Deus».
+
+## Juntos
+
+Modal + {be} + particípio: {it must be done} «isso tem de ser feito».
+>
+<en
+Modals are short helping verbs that say whether something is possible, allowed or necessary.
+
+## The most common
+
+{can} "be able to", {may} "be allowed to" or "perhaps will", {must} "have the duty to", {should} "it would be right to", {will} for the future.
+
+## How they work
+
+They take no {-s}, and the next verb stays in the base form, without {to}: {he must increase} "he has to become greater". They take {not} without {do}: {we cannot see}. In a question they come before the subject: {Can you hear?}.
+
+{must not} forbids: {you must not go} "it is forbidden". But {do not have to} says there is no need: {you do not have to go} "you may stay if you like".
+
+## The passive voice
+
+In the passive, the subject receives the action. It is formed with {be} + past participle. In regular verbs the participle is the same as the past: {called}. In irregular verbs it has to be learned: {make}, {made}; {write}, {written}; {give}, {given}.
+
+{God made the world} becomes {the world was made by God}.
+
+## Together
+
+Modal + {be} + participle: {it must be done} "someone has to do it".
+>
+<es
+Los modales son verbos auxiliares cortos que dicen si algo es posible, permitido o necesario.
+
+## Los más usados
+
+{can} «poder, saber hacer», {may} «poder» de permiso o posibilidad, {must} «tener que», {should} «debería», {will} para el futuro.
+
+## Cómo funcionan
+
+No ganan {-s}, y el verbo siguiente queda en la forma base, sin {to}: {he must increase} «es necesario que él crezca». Niegan con {not}, sin {do}: {we cannot see} «no podemos ver». En la pregunta van antes del sujeto: {Can you hear?} «¿Puedes oír?».
+
+{must not} prohíbe: {you must not go} «no debes ir». En cambio {do not have to} dice que no hace falta: {you do not have to go} «no tienes que ir».
+
+## La voz pasiva
+
+En la pasiva el sujeto recibe la acción. Se forma con {be} + participio, la forma del verbo que equivale a «hecho, escrito». En los regulares es igual al pasado: {called}. En los irregulares se aprende: {make}, {made}; {write}, {written}; {give}, {given}.
+
+{God made the world} «Dios hizo el mundo» pasa a {the world was made by God} «el mundo fue hecho por Dios».
+
+## Juntos
+
+Modal + {be} + participio: {it must be done} «hay que hacerlo».
+>
+v can: poder, conseguir | to be able to | poder, saber hacer
+v may: poder (permissão, possibilidade) | to be allowed to; perhaps will | poder (permiso, posibilidad)
+v must: ter de, dever | to have the duty to | tener que, deber
+v should: deveria | it would be right to | debería
+v written=write: escrito | put into letters | escrito
+v given=give: dado | handed over | dado
+v born: nascido | brought into life | nacido
+v kill: matar | to take a life | matar
+v increase: crescer, aumentar | to become greater | crecer, aumentar
+v decrease: diminuir | to become less | disminuir
+r Modal + forma base, sem {to} e sem {-s}. | Modal + base form, without {to} and without {-s}. | Modal + forma base, sin {to} y sin {-s}.
+r Passiva: {be} + particípio; {by} mostra quem age. | Passive: {be} + participle; {by} shows who acts. | Pasiva: {be} + participio; {by} muestra quién actúa.
+r {must not} proíbe; {do not have to} dispensa. | {must not} forbids; {do not have to} removes the need. | {must not} prohíbe; {do not have to} quita la obligación.
+n shall e shalt | shall and shalt | shall y shalt :: Na KJV, {shall} é muito comum: {thou shalt not kill} «não matarás» é uma ordem. No inglês de hoje, a ordem seria {do not kill} ou {you must not kill}. {shall} vive em convites: {Shall we pray?} «Vamos orar?». | In the KJV, {shall} is very common: {thou shalt not kill} is a command. In today's English it would be {do not kill} or {you must not kill}. {shall} lives on in invitations: {Shall we pray?} "Would you like us to pray?". | En la KJV, {shall} es muy común: {thou shalt not kill} «no matarás» es una orden. En el inglés de hoy sería {do not kill} o {you must not kill}. {shall} vive en invitaciones: {Shall we pray?} «¿Oramos?».
+x He must increase, but I must decrease [JHN.3.30] :: É necessário que ele cresça e que eu diminua. | He has to become greater, and I have to become less. | Es necesario que él crezca y que yo disminuya.
+x Ye must be born again [JHN.3.7] :: É necessário que nasçais de novo. | You all have to be born another time. | Es necesario que nazcáis de nuevo.
+x Thou shalt not kill [EXO.20.13] :: Não matarás. | Do not take a life. | No matarás.
+x The letter was written by Paul. :: A carta foi escrita por Paulo. | Paul wrote the letter. | La carta fue escrita por Pablo.
+t Da ativa à passiva | From active to passive | De la activa a la pasiva
+h Tempo | Tense | Tiempo || Ativa | Active | Activa || Passiva | Passive | Pasiva
+- presente | present | presente || they call him || he is called
+- passado | past | pasado || they called him || he was called
+- com modal | with a modal | con modal || they must call him || he must be called
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: She can hear. ;; She cans hear. ;; She can to hear. :: O modal não ganha {-s}, e o verbo seguinte vem sem {to}. | A modal takes no {-s}, and the next verb comes without {to}. | El modal no gana {-s}, y el verbo siguiente va sin {to}.
+_ Passe para a passiva: «God gave the law»: «The law was ___ by God». | Turn into the passive: "God gave the law": "The law was ___ by God". | Pasa a la pasiva: «God gave the law»: «The law was ___ by God». :: given :: Use o particípio do mesmo verbo. | Use the participle of the same verb. | Usa el participio del mismo verbo. :: A passiva é {be} + particípio, e o particípio de {give} é {given}, não {gave}. | The passive is {be} + participle, and the participle of {give} is {given}, not {gave}. | La pasiva es {be} + participio, y el participio de {give} es {given}, no {gave}.
+? {You do not have to go} quer dizer: | {You do not have to go} means: | {You do not have to go} quiere decir: :: você não precisa ir | there is no need for you to go | no hace falta que vayas ;; você está proibido de ir | you are forbidden to go | tienes prohibido ir ;; você não foi | you did not go | no fuiste :: {do not have to} tira a obrigação; quem proíbe é {must not}. | {do not have to} removes the duty; it is {must not} that forbids. | {do not have to} quita la obligación; quien prohíbe es {must not}.
+& Ligue o modal à ideia. | Match the modal with the idea. | Une el modal con la idea. :: can = capacidade | ability | capacidad ;; must = obrigação | duty | obligación ;; should = conselho | advice | consejo ;; will = futuro | future | futuro :: Cada modal acrescenta uma ideia ao verbo que vem depois. | Each modal adds an idea to the verb that follows. | Cada modal añade una idea al verbo que sigue.
+
+# Leitura: o Pai-Nosso e o Salmo 23 | Reading: the Lord's Prayer and Psalm 23 | Lectura: el Padrenuestro y el Salmo 23
+~ Our Father; thy kingdom come; thou art with me
+@ leit
+% MAT.6.9-13, PSA.23.1-6
+<pt
+Estes dois textos usam {thou}, o «tu» do inglês antigo. Conhecê-lo abre toda a KJV.
+
+## A família de thou
+
+{thou} é sujeito, {thee} é objeto, {thy} e {thine} são «teu, tua». Hoje tudo isso é {you}, {your} e {yours}. Na KJV, {thou} fala com uma pessoa, e {ye} com várias.
+
+O verbo acompanha {thou} com {-est} ou {-st}: {thou preparest} «tu preparas». {thou art} é «tu és» ou «tu estás».
+
+## O Pai-Nosso
+
+{which art in heaven}: hoje, {who are in heaven}. A KJV usa {which} também para pessoas.
+
+{Hallowed be thy name} e {Thy kingdom come} são pedidos: «santificado seja», «venha». O verbo fica na forma base, {be} e {come}, sem {-s}, porque se expressa um desejo.
+
+{Give us}, {forgive us} e {deliver us} são ordens ou pedidos diretos: a forma base, sem sujeito.
+
+## O Salmo 23
+
+{I shall not want} não é «não quererei». Aqui {want} tem o sentido antigo de «carecer»: nada me faltará.
+
+{he maketh}, {he leadeth}, {he restoreth} são presentes, hoje {makes}, {leads}, {restores}. {my cup runneth over} é «meu cálice transborda».
+
+No versículo 4 o salmo passa de {he} a {thou}: quem falava sobre Deus agora fala com Deus.
+>
+<en
+These two texts use {thou}, the older English "you" for one person. Knowing it opens up the whole KJV.
+
+## The family of thou
+
+{thou} is the subject, {thee} is the object, {thy} and {thine} show possession. Today all of this is {you}, {your} and {yours}. In the KJV, {thou} speaks to one person, and {ye} to several.
+
+The verb goes with {thou} by adding {-est} or {-st}: {thou preparest} "you prepare". {thou art} is "you are".
+
+## The Lord's Prayer
+
+{which art in heaven}: today, {who are in heaven}. The KJV uses {which} for people too.
+
+{Hallowed be thy name} and {Thy kingdom come} are wishes: "may your name be kept holy", "may your kingdom come". The verb stays in the base form, {be} and {come}, without {-s}, because a wish is expressed.
+
+{Give us}, {forgive us} and {deliver us} are direct commands or requests: the base form, with no subject.
+
+## Psalm 23
+
+{I shall not want} does not mean "I will not wish". Here {want} has its older meaning, "to lack": I will have all I need.
+
+{he maketh}, {he leadeth}, {he restoreth} are presents, today {makes}, {leads}, {restores}. {my cup runneth over} is "my cup overflows".
+
+In verse 4 the psalm moves from {he} to {thou}: the one who was speaking about God now speaks to God.
+>
+<es
+Estos dos textos usan {thou}, el «tú» del inglés antiguo. Conocerlo abre toda la KJV.
+
+## La familia de thou
+
+{thou} es sujeto, {thee} es objeto, {thy} y {thine} son «tu, tuyo». Hoy todo eso es {you}, {your} y {yours}. En la KJV, {thou} habla a una persona, y {ye} a varias.
+
+El verbo acompaña a {thou} con {-est} o {-st}: {thou preparest} «tú preparas». {thou art} es «tú eres» o «tú estás».
+
+## El Padrenuestro
+
+{which art in heaven}: hoy, {who are in heaven}. La KJV usa {which} también para personas.
+
+{Hallowed be thy name} y {Thy kingdom come} son peticiones: «santificado sea», «venga». El verbo queda en la forma base, {be} y {come}, sin {-s}, porque se expresa un deseo.
+
+{Give us}, {forgive us} y {deliver us} son órdenes o ruegos directos: la forma base, sin sujeto.
+
+## El Salmo 23
+
+{I shall not want} no es «no querré». Aquí {want} tiene el sentido antiguo de «carecer»: nada me faltará.
+
+{he maketh}, {he leadeth}, {he restoreth} son presentes, hoy {makes}, {leads}, {restores}. {my cup runneth over} es «mi copa rebosa».
+
+En el versículo 4 el salmo pasa de {he} a {thou}: quien hablaba sobre Dios ahora habla con Dios.
+>
+v heaven: céu | the place where God is | cielo
+v name: nome | what someone is called | nombre
+v kingdom: reino | land or rule of a king | reino
+v will: vontade | what someone wishes | voluntad
+v forgive: perdoar | to pardon | perdonar
+v shepherd: pastor | one who looks after sheep | pastor
+v want: carecer (antigo); querer (hoje) | to lack (older); to wish for (today) | carecer (antiguo); querer (hoy)
+v lead: guiar | to show the way | guiar
+v soul: alma | the inner self | alma
+v fear: temer | to be afraid of | temer
+v evil: mal | what is bad | mal
+v cup: cálice, copo | vessel for drinking | copa
+r {thou} sujeito, {thee} objeto, {thy} «teu»; hoje {you, you, your}. | {thou} subject, {thee} object, {thy} possessive; today {you, you, your}. | {thou} sujeto, {thee} objeto, {thy} «tu»; hoy {you, you, your}.
+r Desejo com a forma base: {Thy kingdom come}. | A wish with the base form: {Thy kingdom come}. | Deseo con la forma base: {Thy kingdom come}.
+r Ordem ou pedido: forma base sem sujeito, {Give us}. | Command or request: base form with no subject, {Give us}. | Orden o ruego: forma base sin sujeto, {Give us}.
+n thy ou thine | thy or thine | thy o thine :: Na KJV, {thine} aparece antes de vogal ou {h}, como {thine heart}, e também sozinho: {thine is the kingdom} «teu é o reino». Antes de consoante, o comum é {thy}: {thy rod}. | In the KJV, {thine} appears before a vowel sound or {h}, as in {thine heart}, and also on its own: {thine is the kingdom} "the kingdom is yours". Before a consonant, {thy} is usual: {thy rod}. | En la KJV, {thine} aparece ante vocal o {h}, como {thine heart}, y también solo: {thine is the kingdom} «tuyo es el reino». Ante consonante lo común es {thy}: {thy rod}.
+x Our Father which art in heaven, Hallowed be thy name [MAT.6.9] :: Pai nosso que estás no céu, santificado seja o teu nome. | Our Father in heaven, may your name be kept holy. | Padre nuestro que estás en el cielo, santificado sea tu nombre.
+x Give us this day our daily bread [MAT.6.11] :: Dá-nos hoje o nosso pão de cada dia. | Give us today the bread we need. | Danos hoy nuestro pan de cada día.
+x The LORD is my shepherd; I shall not want [PSA.23.1] :: O Senhor é o meu pastor; nada me faltará. | The Lord looks after me; I will lack nothing. | El Señor es mi pastor; nada me faltará.
+x I will fear no evil: for thou art with me [PSA.23.4] :: Não temerei mal algum, porque tu estás comigo. | I will not be afraid of harm, because you are with me. | No temeré mal alguno, porque tú estás conmigo.
+t A família de thou | The family of thou | La familia de thou
+h Função | Role | Función || KJV || Hoje | Today | Hoy
+- sujeito | subject | sujeto || thou || you
+- objeto | object | objeto || thee || you
+- posse, antes do nome | possessive, before the noun | posesión, ante el nombre || thy, thine || your
+- posse, sozinho | possessive, on its own | posesión, solo || thine || yours
+? Em {I shall not want}, {want} significa: | In {I shall not want}, {want} means: | En {I shall not want}, {want} significa: :: carecer | to lack | carecer ;; desejar | to desire | desear ;; pedir | to ask | pedir :: É o sentido antigo do verbo. Hoje {want} é «querer». | It is the older meaning of the verb. Today {want} is "to wish for". | Es el sentido antiguo del verbo. Hoy {want} es «querer».
+_ Escreva com a palavra de hoje: «___ kingdom come» (KJV: {Thy}). | Write it with today's word: "___ kingdom come" (KJV: {Thy}). | Escríbelo con la palabra de hoy: «___ kingdom come» (KJV: {Thy}). :: Your :: Possessivo de {you}, antes do nome. | The possessive of {you}, before the noun. | Posesivo de {you}, ante el nombre. :: {thy} é a forma antiga de {your}. {yours} se usa sozinho. | {thy} is the older form of {your}. {yours} is used on its own. | {thy} es la forma antigua de {your}. {yours} se usa solo.
+? Por que {Thy kingdom come} não tem {-s} em {come}? | Why is there no {-s} on {come} in {Thy kingdom come}? | ¿Por qué {Thy kingdom come} no lleva {-s} en {come}? :: porque expressa um desejo | because it expresses a wish | porque expresa un deseo ;; porque está no passado | because it is in the past | porque está en pasado ;; porque {kingdom} é plural | because {kingdom} is plural | porque {kingdom} es plural :: No desejo, o verbo fica na forma base: «venha o teu reino». | In a wish the verb stays in the base form: "may your kingdom come". | En el deseo el verbo queda en la forma base: «venga tu reino».
+& Ligue a KJV ao inglês de hoje. | Match the KJV with today's English. | Une la KJV con el inglés de hoy. :: thou art = you are ;; he leadeth = he leads ;; with thee = with you ;; thine is = yours is :: {-eth} vira {-s}, e a família de {thou} vira a família de {you}. | {-eth} becomes {-s}, and the family of {thou} becomes the family of {you}. | {-eth} pasa a {-s}, y la familia de {thou} pasa a la familia de {you}.
+
+# O perfeito | The perfect | El perfecto
+~ I have seen, he had seen
+@ verbo
+% JHN.14.9, ROM.3.23, 2TI.4.7
+<pt
+O perfeito liga um fato passado a outro momento. Forma-se com {have} + particípio.
+
+## O perfeito presente
+
+{I have seen the Lord} «eu vi o Senhor»: o fato é passado, mas importa agora. Não se diz quando. Com {he}, {she} e {it}, usa-se {has}: {he has come} «ele veio».
+
+Se há um momento terminado, como {yesterday} «ontem», usa-se o passado simples: {I saw him yesterday}.
+
+O português diz «vi» nos dois casos. E cuidado: {I have seen} não é «tenho visto», que em português indica repetição.
+
+## Algo que continua
+
+Com {for} «há, durante» ou {since} «desde», o perfeito diz que algo ainda dura: {I have lived here for ten years} «moro aqui há dez anos». O português usa o presente; o inglês, não.
+
+## O perfeito passado
+
+{had} + particípio fala do que aconteceu antes de outro fato passado: {when he came, they had gone} «quando ele chegou, eles já tinham ido».
+
+## been e gone
+
+{he has gone to Rome}: foi e está lá. {he has been to Rome}: foi e voltou.
+>
+<en
+The perfect links a past fact with another moment. It is formed with {have} + past participle.
+
+## The present perfect
+
+{I have seen the Lord}: the fact is past, but it matters now. We do not say when. With {he}, {she} and {it}, use {has}: {he has come} "he came, and he is here".
+
+If a finished time is named, such as {yesterday} "the day before today", use the past simple: {I saw him yesterday}.
+
+So {I have seen} does not go together with a finished time.
+
+## Something that continues
+
+With {for} "during that length of time" or {since} "from that point on", the perfect says that something still lasts: {I have lived here for ten years} "I came ten years ago and I am still here".
+
+## The past perfect
+
+{had} + participle speaks of what happened before another past fact: {when he came, they had gone} "first they left, then he came".
+
+## been and gone
+
+{he has gone to Rome}: he went and is there. {he has been to Rome}: he went and came back.
+>
+<es
+El perfecto une un hecho pasado con otro momento. Se forma con {have} + participio.
+
+## El perfecto presente
+
+{I have seen the Lord} «he visto al Señor»: el hecho es pasado, pero importa ahora. No se dice cuándo. Con {he}, {she} e {it} se usa {has}: {he has come} «él ha venido».
+
+Si hay un momento terminado, como {yesterday} «ayer», se usa el pasado simple: {I saw him yesterday}.
+
+{I have seen} se parece a «he visto», pero en muchas regiones el español prefiere «vi» también donde el inglés pide el perfecto.
+
+## Algo que continúa
+
+Con {for} «durante» o {since} «desde», el perfecto dice que algo todavía dura: {I have lived here for ten years} «vivo aquí desde hace diez años». El español usa el presente; el inglés, no.
+
+## El perfecto pasado
+
+{had} + participio habla de lo que ocurrió antes de otro hecho pasado: {when he came, they had gone} «cuando él llegó, ellos ya se habían ido».
+
+## been y gone
+
+{he has gone to Rome}: fue y está allí. {he has been to Rome}: fue y volvió.
+>
+v seen=see: visto | noticed with the eyes | visto
+v gone=go: ido | moved away | ido
+v been=be: sido, estado | existed; visited | sido, estado
+v kept=keep: guardado | held on to | guardado
+v fought=fight: combatido | struggled | combatido
+v since: desde | from that time on | desde
+v for: há, durante | during a length of time | durante, desde hace
+v yesterday: ontem | the day before today | ayer
+v sin: pecar | to do wrong before God | pecar
+v faith: fé | trust in God | fe
+r Perfeito: {have} ou {has} + particípio. | Perfect: {have} or {has} + participle. | Perfecto: {have} o {has} + participio.
+r Momento terminado ({yesterday}) pede passado simples. | A finished time ({yesterday}) calls for the past simple. | Un momento terminado ({yesterday}) pide pasado simple.
+r {for} + duração, {since} + ponto de partida. | {for} + length of time, {since} + starting point. | {for} + duración, {since} + punto de partida.
+n is risen, is come | is risen, is come | is risen, is come :: Na KJV, verbos de movimento ou mudança podem usar {be} no perfeito: {The Lord is risen}. Hoje se diz {has risen}. O sentido é «ressuscitou». | In the KJV, verbs of movement or change can use {be} in the perfect: {The Lord is risen}. Today we say {has risen}, that is, "came back to life and is alive". | En la KJV, los verbos de movimiento o cambio pueden usar {be} en el perfecto: {The Lord is risen}. Hoy se dice {has risen}. El sentido es «ha resucitado».
+x he that hath seen me hath seen the Father [JHN.14.9] :: Quem me viu, viu o Pai. | Whoever has seen me has seen the Father. | El que me ha visto a mí, ha visto al Padre.
+x For all have sinned [ROM.3.23] :: Porque todos pecaram. | because everyone has done wrong before God | Porque todos han pecado.
+x I have finished my course, I have kept the faith [2TI.4.7] :: Terminei a minha carreira, guardei a fé. | I have run my race to the end and stayed faithful. | He terminado mi carrera, he guardado la fe.
+x She had prayed before they came. :: Ela tinha orado antes de eles chegarem. | First she prayed; then they arrived. | Ella había orado antes de que llegaran.
+t Passado, perfeito e perfeito passado | Past, perfect and past perfect | Pasado, perfecto y perfecto pasado
+h Tempo | Tense | Tiempo || Forma | Form | Forma || Quando | When | Cuándo
+- passado simples | past simple | pasado simple || I saw || momento terminado | finished time | momento terminado
+- perfeito presente | present perfect | perfecto presente || I have seen || passado que importa agora | past that matters now | pasado que importa ahora
+- perfeito passado | past perfect | perfecto pasado || I had seen || antes de outro passado | before another past | antes de otro pasado
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: I saw him yesterday. ;; I have seen him yesterday. ;; I have saw him yesterday. :: {yesterday} é um momento terminado e pede o passado simples. | {yesterday} is a finished time and calls for the past simple. | {yesterday} es un momento terminado y pide el pasado simple.
+_ Complete com {see}: «I have ___ the light» («Eu vi a luz»). | Fill in with the right form of {see}: "I have ___ the light". | Completa con {see}: «I have ___ the light» («He visto la luz»). :: seen :: Depois de {have} vem o particípio. | After {have} comes the participle. | Después de {have} va el participio. :: {saw} é o passado simples; o particípio que acompanha {have} é {seen}. | {saw} is the past simple; the participle that goes with {have} is {seen}. | {saw} es el pasado simple; el participio que acompaña a {have} es {seen}.
+? {He has gone to Rome} significa que ele: | {He has gone to Rome} means that he: | {He has gone to Rome} significa que él: :: foi e está lá | went and is there | fue y está allí ;; foi e já voltou | went and is back | fue y ya volvió ;; irá um dia | will go one day | irá un día :: {gone} diz que a pessoa partiu; para quem voltou, usa-se {been}. | {gone} says the person left; for someone who came back, use {been}. | {gone} dice que la persona partió; para quien volvió se usa {been}.
+& Ligue o começo ao fim. | Match the beginning with the end. | Une el comienzo con el final. :: He has lived here = since last year ;; He moved here = in 2010 ;; He had lived there = before he moved here :: {since} acompanha o que ainda dura, {in 2010} é momento terminado, e {had} fala do que veio antes. | {since} goes with what still lasts, {in 2010} is a finished time, and {had} speaks of what came earlier. | {since} acompaña lo que todavía dura, {in 2010} es un momento terminado, y {had} habla de lo que vino antes.
+
+# O progressivo e o futuro | The progressive and the future | El progresivo y el futuro
+~ he is teaching, he will come, we are going to pray
+@ verbo
+% LUK.13.10, JHN.14.3, JHN.1.38
+<pt
+O progressivo mostra a ação em andamento. Forma-se com {be} + verbo em {-ing}.
+
+## Agora
+
+{he is teaching} «ele está ensinando». Compare com o presente simples: {he teaches} «ele ensina», em geral. O português deixa dizer «o que você procura?» para agora mesmo; o inglês prefere {What are you looking for?}.
+
+## No passado
+
+{was} ou {were} + {-ing} dá o cenário: {he was praying when they came} «ele estava orando quando eles chegaram».
+
+## Verbos que ficam no simples
+
+Verbos de estado, como {know}, {believe}, {love} e {need} «precisar», em geral não vão para o progressivo: {I know him}, não {I am knowing him}.
+
+## O futuro
+
+{will} + forma base serve para promessa, previsão e decisão tomada na hora: {I will come again} «virei outra vez». Forma curta: {I'll}. Negação: {will not}, {won't}.
+
+{be going to} + forma base fala de um plano ou de algo que já dá sinais: {we are going to pray} «vamos orar».
+
+O progressivo também serve para o que já está combinado: {they are coming tomorrow} «eles vêm amanhã».
+>
+<en
+The progressive shows an action in progress. It is formed with {be} + verb in {-ing}.
+
+## Now
+
+{he is teaching} "at this moment". Compare the present simple: {he teaches} "that is what he does in general". So for this very moment we ask {What are you looking for?} rather than "What do you look for?".
+
+## In the past
+
+{was} or {were} + {-ing} sets the scene: {he was praying when they came} "they came in the middle of his prayer".
+
+## Verbs that stay simple
+
+Verbs of state, such as {know}, {believe}, {love} and {need}, do not usually go into the progressive: {I know him}, not {I am knowing him}.
+
+## The future
+
+{will} + base form is for a promise, a prediction and a decision made on the spot: {I will come again} "I promise to return". Short form: {I'll}. Negative: {will not}, {won't}.
+
+{be going to} + base form speaks of a plan or of something that already gives signs: {we are going to pray} "that is our plan".
+
+The progressive also serves for what is already arranged: {they are coming tomorrow}.
+>
+<es
+El progresivo muestra la acción en curso. Se forma con {be} + verbo en {-ing}.
+
+## Ahora
+
+{he is teaching} «él está enseñando». Compara con el presente simple: {he teaches} «él enseña», en general. El español deja decir «¿qué buscas?» para ahora mismo; el inglés prefiere {What are you looking for?}.
+
+## En el pasado
+
+{was} o {were} + {-ing} da el escenario: {he was praying when they came} «él estaba orando cuando llegaron».
+
+## Verbos que quedan en el simple
+
+Los verbos de estado, como {know}, {believe}, {love} y {need} «necesitar», en general no van al progresivo: {I know him}, no {I am knowing him}.
+
+## El futuro
+
+{will} + forma base sirve para promesa, predicción y decisión tomada en el momento: {I will come again} «vendré otra vez». Forma corta: {I'll}. Negación: {will not}, {won't}.
+
+{be going to} + forma base habla de un plan o de algo que ya da señales: {we are going to pray} «vamos a orar».
+
+El progresivo también sirve para lo que ya está acordado: {they are coming tomorrow} «vienen mañana».
+>
+v look for: procurar | to try to find | buscar
+v seek: buscar | to look for | buscar
+v need: precisar | to require | necesitar
+v again: outra vez | one more time | otra vez
+v tomorrow: amanhã | the day after today | mañana
+v now: agora | at this moment | ahora
+v prepare: preparar | to make ready | preparar
+v place: lugar | spot, position | lugar
+v promise: promessa | word given that one will do something | promesa
+v rise: levantar-se, ressurgir | to get up; to come back to life | levantarse, resucitar
+r Em andamento: {be} + {-ing}. | In progress: {be} + {-ing}. | En curso: {be} + {-ing}.
+r Promessa ou decisão na hora: {will}. Plano: {be going to}. | Promise or decision on the spot: {will}. Plan: {be going to}. | Promesa o decisión del momento: {will}. Plan: {be going to}.
+r Verbos de estado ({know}, {believe}) ficam em geral na forma simples. | Verbs of state ({know}, {believe}) usually stay in the simple form. | Los verbos de estado ({know}, {believe}) quedan en general en la forma simple.
+n O presente simples na KJV | The present simple in the KJV | El presente simple en la KJV :: Em 1611 o progressivo era menos usado. {What seek ye?} (João 1:38) seria hoje {What are you looking for?}. {ye} é «vós». | In 1611 the progressive was less used. {What seek ye?} (John 1:38) would be today {What are you looking for?}. {ye} is "you" for several people. | En 1611 el progresivo se usaba menos. {What seek ye?} (Juan 1:38) sería hoy {What are you looking for?}. {ye} es «vosotros».
+x I will come again, and receive you unto myself [JHN.14.3] :: Virei outra vez e vos receberei para mim mesmo. | I promise to return and take you to be with me. | Vendré otra vez y os recibiré conmigo.
+x And he was teaching in one of the synagogues on the sabbath [LUK.13.10] :: E ele estava ensinando numa das sinagogas, no sábado. | On the day of rest he was giving a lesson in a synagogue. | Y él estaba enseñando en una de las sinagogas en sábado.
+x Thy brother shall rise again [JHN.11.23] :: Teu irmão há de ressurgir. | Your brother will live again. | Tu hermano resucitará.
+x We are going to read the Psalm tonight. :: Vamos ler o Salmo hoje à noite. | Our plan is to read the Psalm this evening. | Vamos a leer el Salmo esta noche.
+t Simples e progressivo | Simple and progressive | Simple y progresivo
+h Tempo | Tense | Tiempo || Simples | Simple | Simple || Progressivo | Progressive | Progresivo
+- presente | present | presente || he prays || he is praying
+- passado | past | pasado || he prayed || he was praying
+- futuro | future | futuro || he will pray || he will be praying
+? O que você diz de quem ora neste momento? | What do you say of someone who prays at this moment? | ¿Qué dices de quien ora en este momento? :: He is praying. ;; He prays every day. ;; He praying now. :: A ação em andamento pede {be} + {-ing}, e o {be} não pode faltar. | An action in progress takes {be} + {-ing}, and {be} cannot be left out. | La acción en curso pide {be} + {-ing}, y no puede faltar {be}.
+_ Complete com {teach}: «He was ___ when we came» («Ele estava ensinando quando chegamos»). | Fill in with the right form of {teach}: "He was ___ when we came" (action in progress). | Completa con {teach}: «He was ___ when we came» («Él estaba enseñando cuando llegamos»). :: teaching :: Ação em andamento no passado. | An action in progress in the past. | Acción en curso en el pasado. :: {was} + {-ing} mostra a ação que já estava em curso. | {was} + {-ing} shows the action that was already going on. | {was} + {-ing} muestra la acción que ya estaba en curso.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: I know the truth. ;; I am knowing the truth. ;; I am know the truth. :: {know} é verbo de estado e fica na forma simples. | {know} is a verb of state and stays in the simple form. | {know} es verbo de estado y queda en la forma simple.
+& Ligue a frase à ideia. | Match the sentence with the idea. | Une la frase con la idea. :: I will help you, I promise. = promessa | promise | promesa ;; He is going to buy a house next year. = plano | plan | plan ;; He was sleeping. = ação em curso no passado | past action in progress | acción pasada en curso ;; He sleeps here every night. = hábito | habit | hábito :: {will} promete, {going to} planeja, {was} + {-ing} descreve, e o presente simples fala do que se repete. | {will} promises, {going to} plans, {was} + {-ing} describes, and the present simple speaks of what is repeated. | {will} promete, {going to} planea, {was} + {-ing} describe, y el presente simple habla de lo que se repite.
+
+# As frases com if | Sentences with if | Las frases con if
+~ if you love me; if he were here
+@ verbo
+% JHN.14.15, JHN.8.42, JHN.11.21
+<pt
+{if} é «se». A frase tem duas partes: a condição e o resultado. O tempo do verbo mostra se a condição é real ou imaginada.
+
+## Sempre verdadeiro
+
+{if} + presente, presente: {if you ask, you learn} «se você pergunta, aprende».
+
+## Possível no futuro
+
+{if} + presente, {will}: {if he comes, I will be glad} «se ele vier, ficarei contente». Depois de {if}, o inglês usa o presente onde o português diz «vier».
+
+## Imaginado agora
+
+{if} + passado, {would} + forma base: {if I had time, I would go} «se eu tivesse tempo, iria». O passado aqui marca distância do real, não tempo. Com {be}, a forma cuidada é {were} para todas as pessoas: {if he were here} «se ele estivesse aqui».
+
+## Imaginado no passado
+
+{if} + {had} + particípio, {would have} + particípio: {if he had come, I would have seen him} «se ele tivesse vindo, eu o teria visto». Aqui {be} fica {had been}.
+
+## unless e wish
+
+{unless} é «a não ser que»: {unless you help me, I cannot go}. {I wish} + passado exprime pena: {I wish he were here} «quem dera ele estivesse aqui».
+>
+<en
+{if} brings in a condition. The sentence has two parts: the condition and the result. The tense shows whether the condition is real or imagined.
+
+## Always true
+
+{if} + present, present: {if you ask, you learn} "asking brings learning".
+
+## Possible in the future
+
+{if} + present, {will}: {if he comes, I will be glad}. Even though his coming is future, we use the present after {if}.
+
+## Imagined now
+
+{if} + past, {would} + base form: {if I had time, I would go} "but I have no time". The past here marks distance from what is real, not time. With {be}, the careful form is {were} for every person: {if he were here} "but he is not".
+
+## Imagined in the past
+
+{if} + {had} + participle, {would have} + participle: {if he had come, I would have seen him} "but he did not come". Here {be} becomes {had been}.
+
+## unless and wish
+
+{unless} is "if not": {unless you help me, I cannot go}. {I wish} + past expresses regret: {I wish he were here} "I am sorry that he is not here".
+>
+<es
+{if} es «si». La frase tiene dos partes: la condición y el resultado. El tiempo del verbo muestra si la condición es real o imaginada.
+
+## Siempre verdadero
+
+{if} + presente, presente: {if you ask, you learn} «si preguntas, aprendes».
+
+## Posible en el futuro
+
+{if} + presente, {will}: {if he comes, I will be glad} «si viene, me alegraré». Después de {if} va el presente, como en español.
+
+## Imaginado ahora
+
+{if} + pasado, {would} + forma base: {if I had time, I would go} «si tuviera tiempo, iría». El pasado aquí marca distancia de lo real, no tiempo. Con {be}, la forma cuidada es {were} para todas las personas: {if he were here} «si él estuviera aquí».
+
+## Imaginado en el pasado
+
+{if} + {had} + participio, {would have} + participio: {if he had come, I would have seen him} «si hubiera venido, lo habría visto». Aquí {be} queda {had been}.
+
+## unless y wish
+
+{unless} es «a menos que»: {unless you help me, I cannot go}. {I wish} + pasado expresa pena: {I wish he were here} «ojalá estuviera aquí».
+>
+v if: se | on condition that | si
+v unless: a não ser que | if not | a menos que
+v wish: desejar | to want something unlikely | desear
+v would: forma do condicional | marks an imagined result | forma del condicional
+v ask: perguntar, pedir | to put a question; to request | preguntar, pedir
+v learn: aprender | to gain knowledge | aprender
+v commandment: mandamento | order given by God | mandamiento
+v died=die: morreu, morrido | stopped living | murió, muerto
+v against: contra | in opposition to | contra
+v glad: contente | happy | contento
+r Possível: {if} + presente, {will} + base. | Possible: {if} + present, {will} + base. | Posible: {if} + presente, {will} + base.
+r Imaginado agora: {if} + passado, {would} + base. | Imagined now: {if} + past, {would} + base. | Imaginado ahora: {if} + pasado, {would} + base.
+r Imaginado no passado: {if} + {had} + particípio, {would have} + particípio. | Imagined in the past: {if} + {had} + participle, {would have} + participle. | Imaginado en el pasado: {if} + {had} + participio, {would have} + participio.
+n Formas da KJV | KJV forms | Formas de la KJV :: Em {my brother had not died} (João 11:21), {had} vale por {would have}: «meu irmão não teria morrido». E {If God be for us} usa a forma base {be} na condição; hoje se diz {if God is for us}. | In {my brother had not died} (John 11:21), {had} stands for {would have}: "my brother would still be alive". And {If God be for us} uses the base form {be} in the condition; today we say {if God is for us}. | En {my brother had not died} (Juan 11:21), {had} vale por {would have}: «mi hermano no habría muerto». Y {If God be for us} usa la forma base {be} en la condición; hoy se dice {if God is for us}.
+x If ye love me, keep my commandments [JHN.14.15] :: Se me amais, guardai os meus mandamentos. | If you love me, do what I command. | Si me amáis, guardad mis mandamientos.
+x If God were your Father, ye would love me [JHN.8.42] :: Se Deus fosse vosso Pai, vós me amaríeis. | You would love me if God were your Father, but he is not. | Si Dios fuera vuestro Padre, me amaríais.
+x Lord, if thou hadst been here, my brother had not died [JHN.11.21] :: Senhor, se tivesses estado aqui, meu irmão não teria morrido. | Lord, my brother would not have died if you had been here. | Señor, si hubieras estado aquí, mi hermano no habría muerto.
+x If God be for us, who can be against us? [ROM.8.31] :: Se Deus é por nós, quem pode ser contra nós? | If God is on our side, who can oppose us? | Si Dios está por nosotros, ¿quién puede estar contra nosotros?
+t As condições | The conditions | Las condiciones
+h Tipo | Type | Tipo || if || Resultado | Result | Resultado
+- sempre verdadeiro | always true | siempre verdadero || if you ask || you learn
+- possível | possible | posible || if you ask || you will learn
+- imaginado agora | imagined now | imaginado ahora || if you asked || you would learn
+- imaginado no passado | imagined in the past | imaginado en el pasado || if you had asked || you would have learned
+? Qual frase imagina algo diferente no passado? | Which sentence imagines a different past? | ¿Qué frase imagina algo distinto en el pasado? :: If he had come, I would have seen him. ;; If he came, I would see him. ;; If he comes, I will see him. :: {had come} e {would have seen} falam de um passado que não aconteceu. | {had come} and {would have seen} speak of a past that did not happen. | {had come} y {would have seen} hablan de un pasado que no ocurrió.
+_ Complete com {come}: «If he ___, I will be glad» («Se ele vier, ficarei contente»). | Fill in with {come}: "If he ___ tomorrow, I will be glad" (a real possibility). | Completa con {come}: «If he ___, I will be glad» («Si viene, me alegraré»). :: comes :: Depois de {if}, presente, com o sujeito «ele». | After {if}, use the present; the subject is one man. | Tras {if}, presente, con el sujeto «él». :: A condição possível fica no presente, e {he} pede {-s}. {will} vai na outra parte. | A possible condition stays in the present, and {he} takes {-s}. {will} goes in the other part. | La condición posible va en presente, y {he} pide {-s}. {will} va en la otra parte.
+? {Unless you help me, I cannot go} quer dizer: | {Unless you help me, I cannot go} means: | {Unless you help me, I cannot go} quiere decir: :: se você não me ajudar, não posso ir | if you do not help me, I cannot go | si no me ayudas, no puedo ir ;; se você me ajudar, não posso ir | if you help me, I cannot go | si me ayudas, no puedo ir ;; você me ajuda, mas não vou | you help me, but I do not go | me ayudas, pero no voy :: {unless} já traz a negação: equivale a {if not}. | {unless} already carries the negative: it is the same as {if not}. | {unless} ya trae la negación: equivale a {if not}.
+& Ligue a condição ao resultado. | Match the condition with the result. | Une la condición con el resultado. :: if you ask him tomorrow = he will answer ;; if you asked him now = he would answer ;; if you had asked him yesterday = he would have answered :: Presente vai com {will}, passado com {would}, e {had} + particípio com {would have}. | The present goes with {will}, the past with {would}, and {had} + participle with {would have}. | El presente va con {will}, el pasado con {would}, y {had} + participio con {would have}.

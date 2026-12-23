@@ -2,215 +2,57 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 15,
-  section: T('Word inflection and agreement'),
-  title: T('Verbal inflection'),
-  subtitle: T('Tenses, moods, voices and conjugation'),
-  body: C(`**Overview.** The verb inflects in person, number, tense and mood: in {Deus amou}, the form {amou} is third person singular of the preterite.
+  title: T('Tenses and moods'),
+  subtitle: T('amei, amava, amarei, se me amardes'),
+  section: T('Inflection and agreement'),
+  bibleRef: ['JHN.14.15', 'PSA.23.4', 'JHN.3.16'],
+  body: C(`Mood shows the speaker's attitude; tense places the event in time.
 
-**Rule 1.** The {indicative} presents certainty, the {subjunctive} presents doubt or purpose, and the {imperative} issues a command: in {Sei que ele sabe} against {Sei que ele saiba}.
+## The indicative
 
-**Rule 2.** The {active voice} presents the agent and the {passive} presents the patient: in {Deus criou} the agent is {Deus}; in {o mundo foi criado} the patient is {o mundo}.
+It presents the event as certain. The present is {amo} "I love". The {pretérito perfeito} is a finished past, {amei} "I loved". The imperfect is a past in progress or repeated, {amava} "I was loving, used to love". The pluperfect comes before another past, {amara} or {tinha amado} "I had loved". The future is {amarei} "I will love". The conditional, {amaria} "I would love", often depends on a condition. Brazilian grammar places it in the indicative.
 
-**Rule 3.** {Compound tenses} are formed with auxiliary plus participle: in {havia criado}, {havia} is the auxiliary and {criado} the participle, not another verb.
+## The subjunctive
 
-**Rule 4.** The {infinitive} and the {gerund} inflect neither person nor number: in {Para que me amar} the first is {amar} and the second {amando}, identical in both.
+It presents the event as a wish, a doubt or a possibility. The present is {que eu ame} "that I love", the imperfect is {se eu amasse} "if I loved" and the future is {se eu amar} "if I love", {quando eu amar} "when I love".
 
-**Application.** In {The Word became flesh}, the verb {se fez} is **passive** ({ser} + {feito}), and the patient is {o Verbo}. The original Greek (ἐγένετο σάρξ) uses the **aorist** and the **middle voice**, in which the verb is active in form and passive in sense: something **did** something, but what suffers is the Word. Rendering it as {o Verbo foi feito carne} is correct in Portuguese, and it hides that Greek had no passive here.
+## The imperative
 
-**Check.** To classify a verb, ask: **which tense** ({falou}, {falava}, {falarei})? **Which mood** ({fala}, {fale}, {fala!})? **Which voice** ({Deus criou}, {o mundo foi criado}, {ele se matou})? And is the **auxiliary** {ter} or {ser}? With those four, verbal inflection is fully described. And the participle is what gives the passive away: a participle without an auxiliary is not passive, it is an adjective.`),
+It gives an order or makes a request: {ama}, {amai} "love!", to one person or to several.
+
+## The non-finite forms
+
+They are the infinitive, {amar}; the gerund, {amando}; and the participle, {amado}. Alone, they do not show tense.`),
   vocab: [
-    V('tempo verbal', 'tempo verbal', 'moment of the action'),
-    V('modo verbal', 'modo verbal', 'attitude of the speaker'),
-    V('voz verbal', 'voz verbal', 'relation between subject and action'),
-    V('indicativo', 'indicativo', 'mood of certainty'),
-    V('subjuntivo', 'subjuntivo', 'mood of doubt and purpose'),
-    V('imperativo', 'imperativo', 'mood of command'),
-    V('infinitivo', 'infinitivo', 'form that does not inflect'),
-    V('particípio', 'particípio', 'form that builds the passive'),
-    V('se fez', 'se fez', 'irregular participle of {fazer}'),
-    V('ἐγένετο σάρξ', 'ἐγένετο σάρξ', 'aorist and middle voice in Greek'),
+    V('tempo', 'tempo', 'tense'),
+    V('modo', 'modo', 'mood'),
+    V('indicativo', 'indicativo', 'indicative'),
+    V('subjuntivo', 'subjuntivo', 'subjunctive'),
+    V('guardareis', 'guardar', 'you will keep'),
+    V('mandamentos', 'mandamento', 'commandments'),
+    V('temeria', 'temer', 'I would fear'),
+    V('mal', 'mal', 'evil'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'The verb inflects in person, number, tense and mood: in {Deus amou}, the form {amou} is third person singular of the preterite.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'The {indicative} presents certainty, the {subjunctive} presents doubt or purpose, and the {imperative} issues a command: in {Sei que ele sabe} against {Sei que ele saiba}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'The {active voice} presents the agent and the {passive} presents the patient: in {Deus criou} the agent is {Deus}; in {o mundo foi criado} the patient is {o mundo}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        '{Compound tenses} are formed with auxiliary plus participle: in {havia criado}, {havia} is the auxiliary and {criado} the participle, not another verb.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'The {infinitive} and the {gerund} inflect neither person nor number: in {Para que me amar} the first is {amar} and the second {amando}, identical in both.',
-      ),
-    },
+    { n: '1', text: T('Perfeito: finished event. Imperfect: ongoing or habitual event in the past.') },
+    { n: '2', text: T('After {se} and {quando}, with a future idea, use the future subjunctive.') },
+    { n: '3', text: T('{se} + imperfect subjunctive goes with the conditional: {se eu amasse, guardaria}.') },
   ],
   notes: [
-    {
-      label: T('The Greek middle voice Portuguese does not have'),
-      text: T(
-        'Ancient Greek has three voices and Portuguese has two. The Greek {middle voice} appears in verbs like {λύω}, where the subject is at once the doer and the sufferer; in {ἐγένετο} the verb is in the middle aorist, and the subject {Verbo} does something that suffers. Rendering it as the Portuguese passive inverts the position of the subject and makes the reader think {o Verbo} is the passive patient, when in Greek it is the agent who suffers.',
-      ),
-    },
-    {
-      label: T('The subjunctive Greek used more'),
-      text: T(
-        'Ancient Greek used the subjunctive where modern Portuguese uses the indicative or the future: the uncertainty of {ἴδω} appears where Portuguese says {sei}. Every rendering of these cases is a decision: keeping the Greek subjunctive sounds archaic in Portuguese, and replacing it with {se} plus indicative hides the logical force of the original.',
-      ),
-    },
+    { label: T('{amar}, two readings'), text: T('In regular verbs the future subjunctive looks the same as the personal infinitive: {amar}, {amares}, {amarmos}, {amardes}, {amarem}. The word before it decides: {se me amardes} "if you love me" is future subjunctive; {para amardes} "for you to love" is infinitive.') },
   ],
   examples: [
-    {
-      text: 'Deus amou o mundo.',
-      gloss: T('{amou} is preterite perfect, third person singular, active voice.'),
-    },
-    {
-      text: 'O mundo foi criado.',
-      gloss: T('Analytic passive voice: {foi} is auxiliary and {criado} the participle.'),
-    },
-    {
-      text: 'O Verbo se fez carne.',
-      gloss: T(
-        '{se fez} is a passive periphrasis with {ser} and the irregular participle {feito}.',
-      ),
-    },
-    {
-      text: 'Sei que ele sabe.',
-      gloss: T(
-        'Verb of judgement {sei}: what follows is indicative, because the fact is asserted.',
-      ),
-    },
-    {
-      text: 'Sei que ele saiba.',
-      gloss: T(
-        'With {é necessário} the same {que} takes the subjunctive, because the fact is not asserted.',
-      ),
-    },
-    {
-      text: 'Vinde e segui-me.',
-      gloss: T('{Vinde} and {segui} are imperatives: the order comes without a subject.'),
-    },
-    {
-      text: 'havia criado',
-      gloss: T('Pluperfect compound: {havia} is auxiliary and {criado} the participle.'),
-    },
-    {
-      text: 'Amar é obedecer.',
-      gloss: T('Two infinitives as parallel subjects, without person or number.'),
-    },
-    {
-      text: 'para que me amares',
-      gloss: T('{amar} in the subjunctive is required by {para que}: purpose is not fact.'),
-    },
+    { text: 'Se me amardes, guardareis os meus mandamentos', gloss: T('If you love me, you will keep my commandments. "Amardes" is future subjunctive; "guardareis" is future indicative.') },
+    { text: 'não temeria mal algum', gloss: T('I would fear no evil. "Temeria" is conditional, first person singular.') },
+    { text: 'Deus amou o mundo', gloss: T('God loved the world. "Amou" is pretérito perfeito: a finished event.') },
   ],
   tables: [
-    {
-      caption: T('Tenses of the indicative'),
-      head: [T('Tempo'), T('Singular'), T('Plural'), T('Uso típico')],
-      rows: [
-        [T('presente'), T('{ama}'), T('{amam}'), T('fato atual')],
-        [T('pretérito perfeito'), T('{amou}'), T('{amaram}'), T('fato concluído')],
-        [T('pretérito imperfeito'), T('{amava}'), T('{amavam}'), T('estado em curso')],
-        [T('futuro'), T('{amará}'), T('{amarão}'), T('projeção')],
-        [T('mais-que-perfeito'), T('{amara}'), T('{amaram}'), T('anterior a outro passado')],
-      ],
-    },
-    {
-      caption: T('Moods and what each one says'),
-      head: [T('Modo'), T('O que exprime'), T('Exemplo'), T('Sinal típico')],
-      rows: [
-        [T('{indicativo}'), T('certeza, fato'), T('{Ele sabe}'), T('{que} + indicativo')],
-        [
-          T('{subjuntivo}'),
-          T('dúvida, finalidade, desejo'),
-          T('{Ele saia}'),
-          T('{para que} + subjuntivo'),
-        ],
-        [T('{imperativo}'), T('comando, pedido'), T('{Sai}'), T('forma sem {-r}')],
-        [T('{infinitivo}'), T('ação sem sujeito'), T('{amar}'), T('{-r}')],
-        [T('{gerúndio}'), T('ação em curso'), T('{amando}'), T('{-ndo}')],
-      ],
-    },
-    {
-      caption: T('Voices: active, passive and the Greek middle'),
-      head: [T('Voz'), T('Quem aparece'), T('Como se marca'), T('Frase')],
-      rows: [
-        [T('{ativa}'), T('o agente'), T('verbo sem auxiliar'), T('{Deus criou}')],
-        [
-          T('{passiva analítica}'),
-          T('o paciente'),
-          T('{ser} ou {ter} + particípio'),
-          T('{o mundo foi criado}'),
-        ],
-        [T('{passiva sintética}'), T('o paciente'), T('{se} + verbo'), T('{se fez carne}')],
-        [T('{reflexiva}'), T('o mesmo agente'), T('{se} + verbo transitivo'), T('{ele se matou}')],
-        [
-          T('{média grega}'),
-          T('agente que sofre'),
-          T('não existe em português'),
-          T('{ἐγένετο σάρξ}'),
-        ],
-      ],
-    },
+    { caption: T('{amar} with "I"'), head: [T('Tense'), T('Indicative'), T('Subjunctive')], rows: [[T('present'), 'amo', 'que eu ame'], ['pretérito perfeito', 'amei', '–'], [T('imperfect'), 'amava', 'se eu amasse'], [T('pluperfect'), 'amara', '–'], [T('future'), 'amarei', '–'], [T('conditional'), 'amaria', '–'], [T('future subjunctive'), '–', 'se eu amar']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {O mundo foi criado}, what is {criado}?'),
-    options: [
-      T('a participle, which with {foi} forms the passive'),
-      T('a verb in the preterite, with meaning of its own'),
-      T('an adjective characterizing {o mundo}'),
-      T('an adverb of manner applied to the noun'),
-    ],
-    answer: 0,
-    hint: T('Without the {foi}, {criado} would only be an adjective.'),
-  },
+  exercise: { kind: 'choose', prompt: T('In {se me amardes}, {amardes} is:'), options: [T('future subjunctive'), T('future indicative'), T('imperfect subjunctive')], answer: 0, explanation: T('It follows {se} and speaks of a future condition. The imperfect would be {amásseis}.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('In {para que me amares}, the verb is in the subjunctive because:'),
-      options: [
-        T('{para que} expresses purpose, and purpose is not a fact'),
-        T('{me} is an indirect pronoun and requires the subjunctive'),
-        T('the subject {tu} is second person'),
-        T('{amar} is an infinitive and every infinitive takes the subjunctive'),
-      ],
-      answer: 0,
-      hint: T('The indicative asserts; the subjunctive expects.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each verb form to what it is.'),
-      pairs: [
-        { a: T('{amou}'), b: T('indicative preterite') },
-        { a: T('{amava}'), b: T('imperfect preterite') },
-        { a: T('{amará}'), b: T('indicative future') },
-        { a: T('{amando}'), b: T('gerund') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('undefined'),
-      answer: 'infinitivo',
-      hint: T('In {amar é obedecer}, both are infinitives.'),
-    },
+    { kind: 'fill', prompt: T('Complete with the present subjunctive of {amar}: "Deus quer que eu ___ o próximo" ("God wants me to love my neighbour").'), answer: 'ame', hint: T('Verbs in {-ar} change the theme vowel to {-e} in this tense.'), explanation: T('{querer que} requires the subjunctive because it expresses a wish.') },
+    { kind: 'choose', prompt: T('{Ele estava com Deus} "He was with God": what tense is {estava}?'), options: [T('imperfect'), T('pretérito perfeito'), T('pluperfect')], answer: 0, explanation: T('The ending {-ava} belongs to the imperfect: a state that lasts in the past.') },
+    { kind: 'match', prompt: T('Match the form with its tense.'), pairs: [{ a: 'amei', b: 'pretérito perfeito' }, { a: 'amava', b: T('imperfect') }, { a: 'amarei', b: T('future') }, { a: 'amaria', b: T('conditional') }], answer: [0, 1, 2, 3], explanation: T('{-va-} belongs to the imperfect, and {-ria} to the conditional.') },
   ],
 };

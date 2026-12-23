@@ -3,87 +3,63 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 6,
   title: T('Modales y voz pasiva'),
-  subtitle: T('must, may, shall — was made'),
+  subtitle: T('must, may, can; it was made'),
   section: T('El verbo'),
-  body: C(`## Los modales tienen una sola forma
+  bibleRef: ['JHN.3.30', 'JHN.3.7', 'JHN.1.3'],
+  body: C(`Los modales son verbos auxiliares cortos que dicen si algo es posible, permitido o necesario.
 
-Los modales {can/could}, {may/might}, {must}, {shall/should}, {will/would} y {ought} no cambian según la persona. Van seguidos de infinitivo sin to: {can pray}, {must obey}, {may come}. En pasado o contexto irreal cambia el auxiliar: {could go}, {should have helped}, {might come}.
+## Los más usados
 
-Sus valores no son intercambiables. {Can} expresa capacidad o posibilidad; {may}, permiso formal o posibilidad incierta; {must}, obligación fuerte; {shall} aparece en promesas formales, instrucciones y fórmulas bíblicas. En el inglés contemporáneo, {will} suele expresar voluntad o predicción.
+{can} «poder, saber hacer», {may} «poder» de permiso o posibilidad, {must} «tener que», {should} «debería», {will} para el futuro.
 
-## Voz pasiva
+## Cómo funcionan
 
-La pasiva emplea {be} en todos los tiempos + participio: {is written}, {was healed}, {will be saved}. El agente puede aparecer con {by}; si importa más el paciente o el suceso, {by} puede omitirse: {The prisoner was released}.
+No ganan {-s}, y el verbo siguiente queda en la forma base, sin {to}: {he must increase} «es necesario que él crezca». Niegan con {not}, sin {do}: {we cannot see} «no podemos ver». En la pregunta van antes del sujeto: {Can you hear?} «¿Puedes oír?».
 
-{Was made flesh} es a la vez pasiva y una afirmación teológica autorizada. En Juan 1:14, {was made} destaca la encarnación mientras el agente divino puede quedar sin nombrar. La pasiva no significa “no hay agente”: cambia el orden de la información.`),
+{must not} prohíbe: {you must not go} «no debes ir». En cambio {do not have to} dice que no hace falta: {you do not have to go} «no tienes que ir».
+
+## La voz pasiva
+
+En la pasiva el sujeto recibe la acción. Se forma con {be} + participio, la forma del verbo que equivale a «hecho, escrito». En los regulares es igual al pasado: {called}. En los irregulares se aprende: {make}, {made}; {write}, {written}; {give}, {given}.
+
+{God made the world} «Dios hizo el mundo» pasa a {the world was made by God} «el mundo fue hecho por Dios».
+
+## Juntos
+
+Modal + {be} + participio: {it must be done} «hay que hacerlo».`),
   vocab: [
-    V('can', 'can', 'poder'),
-    V('may', 'may', 'poder/permitir'),
-    V('must', 'must', 'deber'),
-    V('shall', 'shall', 'deberá/debe'),
-    V('should', 'should', 'debería/consejo'),
-    V('was made', 'make', 'fue hecho'),
-    V('is written', 'write', 'está escrito'),
-    V('will be saved', 'save', 'será salvado'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué construcción es “was made flesh”?'),
-    options: [T('activa'), T('pasiva: be + participio'), T('reflexiva'), T('condicional')],
-    answer: 1,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('Completa: “She ___ pray” (ella puede orar).'), answer: 'can' },
-    {
-      kind: 'match',
-      prompt: T('Relaciona modal y valor.'),
-      pairs: [
-        { a: 'must', b: T('obligación') },
-        { a: 'may', b: T('permiso') },
-        { a: 'should', b: T('consejo') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué frase es correcta?'),
-      options: [T('He must to go'), T('He must go'), T('He must went'), T('He must going')],
-      answer: 1,
-    },
+    V('can', 'can', 'poder, saber hacer'),
+    V('may', 'may', 'poder (permiso, posibilidad)'),
+    V('must', 'must', 'tener que, deber'),
+    V('should', 'should', 'debería'),
+    V('written', 'write', 'escrito'),
+    V('given', 'give', 'dado'),
+    V('born', 'born', 'nacido'),
+    V('kill', 'kill', 'matar'),
+    V('increase', 'increase', 'crecer, aumentar'),
+    V('decrease', 'decrease', 'disminuir'),
   ],
   rules: [
-    { n: '1', text: T('Nunca uses to después de un modal: He can help, no He can to help.') },
-    {
-      n: '2',
-      text: T(
-        'Modal base + have + participio sitúa una acción pasada en el tiempo modal: She should have called.',
-      ),
-    },
-    { n: '3', text: T('El auxiliar pasivo es be: is made, was made, will be made; no has made.') },
+    { n: '1', text: T('Modal + forma base, sin {to} y sin {-s}.') },
+    { n: '2', text: T('Pasiva: {be} + participio; {by} muestra quién actúa.') },
+    { n: '3', text: T('{must not} prohíbe; {do not have to} quita la obligación.') },
   ],
   notes: [
-    {
-      label: T('Registro:'),
-      text: T(
-        'Hoy shall tiene tono formal o bíblico. {Will} es normal en promesas cotidianas, mientras que {should} suele recomendar.',
-      ),
-    },
+    { label: T('shall y shalt'), text: T('En la KJV, {shall} es muy común: {thou shalt not kill} «no matarás» es una orden. En el inglés de hoy sería {do not kill} o {you must not kill}. {shall} vive en invitaciones: {Shall we pray?} «¿Oramos?».') },
   ],
   examples: [
-    { text: '{Thou shalt not kill}', gloss: T('No matarás — arcaico/mandamiento') },
-    { text: '{The Word was made flesh}', gloss: T('La Palabra fue hecha carne — pasiva') },
-    { text: '{It shall be done}', gloss: T('Será hecho — shall + pasiva') },
+    { text: 'He must increase, but I must decrease', gloss: T('Es necesario que él crezca y que yo disminuya.') },
+    { text: 'Ye must be born again', gloss: T('Es necesario que nazcáis de nuevo.') },
+    { text: 'Thou shalt not kill', gloss: T('No matarás.') },
+    { text: 'The letter was written by Paul.', gloss: T('La carta fue escrita por Pablo.') },
   ],
   tables: [
-    {
-      caption: T('Valores modales'),
-      head: [T('Modal'), T('Valor típico'), T('Ejemplo')],
-      rows: [
-        ['{can}', T('capacidad'), '{I can read}'],
-        ['{may}', T('permiso'), '{You may enter}'],
-        ['{must}', T('obligación'), '{We must love}'],
-        ['{should}', T('consejo/deber'), '{You should pray}'],
-      ],
-    },
+    { caption: T('De la activa a la pasiva'), head: [T('Tiempo'), T('Activa'), T('Pasiva')], rows: [[T('presente'), 'they call him', 'he is called'], [T('pasado'), 'they called him', 'he was called'], [T('con modal'), 'they must call him', 'he must be called']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('She can hear.'), T('She cans hear.'), T('She can to hear.')], answer: 0, explanation: T('El modal no gana {-s}, y el verbo siguiente va sin {to}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pasa a la pasiva: «God gave the law»: «The law was ___ by God».'), answer: 'given', hint: T('Usa el participio del mismo verbo.'), explanation: T('La pasiva es {be} + participio, y el participio de {give} es {given}, no {gave}.') },
+    { kind: 'choose', prompt: T('{You do not have to go} quiere decir:'), options: [T('no hace falta que vayas'), T('tienes prohibido ir'), T('no fuiste')], answer: 0, explanation: T('{do not have to} quita la obligación; quien prohíbe es {must not}.') },
+    { kind: 'match', prompt: T('Une el modal con la idea.'), pairs: [{ a: 'can', b: T('capacidad') }, { a: 'must', b: T('obligación') }, { a: 'should', b: T('consejo') }, { a: 'will', b: T('futuro') }], answer: [0, 1, 2, 3], explanation: T('Cada modal añade una idea al verbo que sigue.') },
   ],
 };

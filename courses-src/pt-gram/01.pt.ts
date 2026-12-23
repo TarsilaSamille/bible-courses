@@ -2,204 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
+  title: T('As partes da palavra'),
+  subtitle: T('in-feliz-mente, am-á-va-mos'),
   section: T('As palavras e suas classes'),
-  title: T('Morfologia: estrutura das palavras'),
-  subtitle: T('Radical, afixos e desinências'),
-  body: C(`**Visão geral.** A palavra tem três camadas: o {radical}, que carrega o sentido, e os {afixos}, que entram em volta dele.
+  bibleRef: ['PSA.23.6', 'MAT.11.28'],
+  body: C(`Uma palavra costuma ser feita de partes menores, e cada parte traz uma informação. Essas partes se chamam morfemas.
 
-**Regra 1.** O radical é o que sobra depois de tirar prefixo, sufixo e desinência: {palavr-} em {palavra}, {salv-} em {salvação}, {cans-} em {cansado}.
+## O radical
 
-**Regra 2.** O prefixo entra antes do radical e o sufixo depois: {des-} + {leal} dá {desleal}, e {leal} + {-dade} dá {lealdade}.
+O radical guarda o sentido básico. {terra}, {terreno}, {terrestre} e {enterrar} têm em comum {terr-}. Palavras com o mesmo radical formam uma família.
 
-**Regra 3.** Desinência é a parte que flexiona: {casa} e {casas} mudam de terminação, {falou} e {falamos} também, mas {cansado} é sempre {cansado}.
+## Prefixo e sufixo
 
-**Regra 4.** O teste é a troca da frase: se a forma muda quando você troca o sujeito, é desinência; se continua igual, é sufixo.
+O prefixo vem antes do radical: {in-} em {infeliz}. O sufixo vem depois: {-mente} em {felizmente}. Os dois criam uma palavra nova.
 
-**Aplicação.** Em {a palavra de Deus permanece}, a análise começa pelo fim da palavra: {palavra} perde a desinência {-a} e deixa {palavr-}. {Deus} é nome próprio e não recebe terminação visível, como {θεός} no grego de João 1, 1. {permanece} se abre em {permanec-} + {-e}, e o mesmo radical aparece no infinitivo {permanecer}: o que muda é a terminação, não o sentido.
+## A desinência
 
-**Verificação.** Faça três perguntas antes de classificar: qual é o **radical**, há **prefixo** antes dele, e o que **flexiona** quando a frase muda? Se flexiona, é desinência; se não, é sufixo. Errar essa distinção leva a escrever {cans-ado} como se flexionasse, e essa forma não existe: {cansado} é {cans-} + {-ado}, e o {-ado} é fixo.`),
+A desinência não cria palavra nova: só mostra a flexão. Em {meninas}, {-a} marca o feminino e {-s} marca o plural.
+
+## Dentro do verbo
+
+{amávamos} tem quatro partes. {am-} é o radical. {-á-} é a vogal temática, que mostra a conjugação: {-a-} em {amar}, {-e-} em {crer}, {-i-} em {ouvir}. {-va-} marca o tempo, o pretérito imperfeito. {-mos} marca a pessoa, «nós».`),
   vocab: [
-    V('radical', 'radical', 'radical'),
-    V('prefixo', 'prefixo', 'prefixo'),
-    V('sufixo', 'sufixo', 'sufixo'),
-    V('desinência', 'desinência', 'desinência'),
-    V('vogalia', 'vogalia', 'vogalia'),
-    V('derivação', 'derivação', 'derivação'),
-    V('deslealdade', 'deslealdade', 'deslealdade'),
-    V('inumerável', 'inumerável', 'inumerável'),
-    V('palavr-', 'palavr-', 'radical de {palavra}'),
-    V('cans-', 'cans-', 'radical de {cansado}'),
+    V('palavra', 'palavra', 'unidade da língua com sentido próprio'),
+    V('radical', 'radical', 'parte que guarda o sentido básico'),
+    V('prefixo', 'prefixo', 'parte posta antes do radical'),
+    V('sufixo', 'sufixo', 'parte posta depois do radical'),
+    V('desinência', 'desinência', 'final que mostra a flexão'),
+    V('terra', 'terra', 'solo, chão; o mundo'),
+    V('feliz', 'feliz', 'contente'),
+    V('certamente', 'certamente', 'com certeza'),
+    V('aliviar', 'aliviar', 'tornar mais leve'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'A palavra tem três camadas: o {radical}, que carrega o sentido, e os {afixos}, que entram em volta dele.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'O radical é o que sobra depois de tirar prefixo, sufixo e desinência: {palavr-} em {palavra}, {salv-} em {salvação}, {cans-} em {cansado}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'O prefixo entra antes do radical e o sufixo depois: {des-} + {leal} dá {desleal}, e {leal} + {-dade} dá {lealdade}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'Desinência é a parte que flexiona: {casa} e {casas} mudam de terminação, {falou} e {falamos} também, mas {cansado} é sempre {cansado}.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'O teste é a troca da frase: se a forma muda quando você troca o sujeito, é desinência; se continua igual, é sufixo.',
-      ),
-    },
+    { n: '1', text: T('O radical guarda o sentido; os afixos criam palavras novas.') },
+    { n: '2', text: T('A desinência mostra gênero e número no nome, tempo e pessoa no verbo.') },
+    { n: '3', text: T('A vogal temática mostra a conjugação: {-a-}, {-e-} ou {-i-}.') },
   ],
   notes: [
-    {
-      label: T('O hífen não é afixo'),
-      text: T(
-        '{guarda-chuva} é uma só palavra, formada de {guarda} e {chuva}: são dois radicais inteiros, e nenhum dos dois é afixo de {guardar}. Já {antisocial} leva {anti-}, que é prefixo, e o hífen aparece só porque a vogal final do prefixo colidiria com a inicial do radical.',
-      ),
-    },
-    {
-      label: T('O radical nem sempre aparece nu'),
-      text: T(
-        'Em {permanece}, o {e} final é desinência verbal e some em {permanecer}; em {cansado}, o {o} faz parte do sufixo {-ado} e não some nunca. O mesmo radical, dois destinos: é a flexão que diz qual dos dois é.',
-      ),
-    },
+    { label: T('Sufixo ou desinência?'), text: T('Pergunte se surgiu outra palavra. {salvação} é outra palavra em relação a {salvar}: {-ção} é sufixo. {salvações} é a mesma palavra no plural.') },
   ],
   examples: [
-    {
-      text: 'salvação',
-      gloss: T(
-        'Radical {salv-} com o sufixo {-ção}: o sentido de {salvar} convertido em nome de ação.',
-      ),
-    },
-    {
-      text: 'deslealdade',
-      gloss: T(
-        '{des-} nega e {-dade} nomeia a qualidade; o radical {leal} continua visível no meio.',
-      ),
-    },
-    { text: 'permanecer', gloss: T('O radical {permanec-} com a desinência {-er} do infinitivo.') },
-    {
-      text: 'permanece',
-      gloss: T('O mesmo radical {permanec-}, agora com a desinência verbal {-e}.'),
-    },
-    {
-      text: 'palavra',
-      gloss: T(
-        'Sem terminação visível no singular: o {a} final é desinência, e o plural {palavras} a confirma.',
-      ),
-    },
-    {
-      text: 'cansado',
-      gloss: T(
-        '{cans-} com o sufixo {-ado}; a forma não flexiona, e é por isso que o {o} não é desinência.',
-      ),
-    },
-    {
-      text: 'inumerável',
-      gloss: T(
-        '{in-} nega e {-ável} formata o adjetivo; o plural {inumeráveis} acrescenta {-s} à desinência.',
-      ),
-    },
-    {
-      text: 'antisocial',
-      gloss: T(
-        'Prefixo {anti-} com hífen: sem ele, o {i} do prefixo e o {s} do radical colidiriam.',
-      ),
-    },
-    {
-      text: 'Deus',
-      gloss: T(
-        'Nome próprio sem terminação visível, como {θεός} no grego: aqui o sentido não precisa de marca de número.',
-      ),
-    },
+    { text: 'Certamente que a bondade e a misericórdia me seguirão', gloss: T('«Certamente» é «certa» com o sufixo «-mente».') },
+    { text: 'eu vos aliviarei', gloss: T('Em «aliviarei», o final mostra o futuro e a pessoa «eu».') },
+    { text: 'As meninas cantavam.', gloss: T('«-s» marca o plural; «-va-» marca o imperfeito.') },
   ],
   tables: [
-    {
-      caption: T('As três camadas da palavra'),
-      head: [T('Camada'), T('Pergunta que a identifica'), T('Exemplo')],
-      rows: [
-        [T('radical'), T('Qual é o sentido nuclear?'), T('{salv-} em {salvação}')],
-        [T('prefixo'), T('O que vem antes do radical?'), T('{des-} em {deslealdade}')],
-        [T('sufixo'), T('O que vem depois do radical?'), T('{-dade} em {lealdade}')],
-        [T('desinência'), T('O que flexiona na frase?'), T('{-ão} em {salvação}')],
-      ],
-    },
-    {
-      caption: T('Flexão nominal e flexão verbal'),
-      head: [T('Forma'), T('O que marca'), T('Decomposição')],
-      rows: [
-        [T('{casa}'), T('substantivo singular'), T('radical {cas-} + {-a}')],
-        [T('{casas}'), T('substantivo plural regular'), T('{casa} + {-s}')],
-        [T('{salvação}'), T('substantivo singular'), T('radical {salv-} + {-ção}')],
-        [T('{salvações}'), T('substantivo plural irregular'), T('{salvação} + {-ões}')],
-        [T('{falou}'), T('verbo, 3.ª pessoa do singular'), T('radical {fal-} + {-ou}')],
-        [T('{falamos}'), T('verbo, 1.ª pessoa do plural'), T('radical {fal-} + {-amos}')],
-      ],
-    },
-    {
-      caption: T('Quando a palavra não flexiona'),
-      head: [T('Palavra'), T('Camada visível'), T('Teste')],
-      rows: [
-        [T('{Deus}'), T('radical {deus} sem terminação'), T('não recebe plural de uso corrente')],
-        [T('{Jesus}'), T('radical {jesus} sem terminação'), T('nome próprio de pessoa')],
-        [T('{hoje}'), T('radical {hoj-} de advérbio'), T('não varia com o resto da frase')],
-        [T('{ontem}'), T('radical {ontem} invariável'), T('não se flexiona')],
-      ],
-    },
+    { caption: T('Palavras divididas'), head: [T('Palavra'), T('Divisão'), T('Partes')], rows: [['infelizmente', 'in-feliz-mente', T('prefixo, radical, sufixo')], ['terrestre', 'terr-estre', T('radical, sufixo')], ['meninas', 'menin-a-s', T('radical, gênero, número')], ['amávamos', 'am-á-va-mos', T('radical, vogal temática, tempo, pessoa')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {cansado}, o que é o {o} final?'),
-    options: [
-      T('um sufixo, junto com {-ado}'),
-      T('uma desinência, porque a palavra flexiona'),
-      T('um prefixo, porque vem antes do radical'),
-      T('a vogalia da palavra'),
-    ],
-    answer: 0,
-    hint: T('Troque {cansado} por {cansar} e veja se o {o} sobrevive.'),
-  },
+  exercise: { kind: 'choose', prompt: T('Qual é o radical comum a {terreno}, {terrestre} e {enterrar}?'), options: [T('en-'), T('terr-'), T('-ar')], answer: 1, explanation: T('{terr-} aparece nas três e traz a ideia de terra.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual destes pares tem o mesmo radical?'),
-      options: [
-        T('{permanece} e {permanecer}'),
-        T('{casa} e {causa}'),
-        T('{leal} e {lealdade}'),
-        T('{cansado} e {cansar}'),
-      ],
-      answer: 0,
-      hint: T('Compare o que sobra depois de tirar os afixos.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue cada palavra à camada que ela exemplifica.'),
-      pairs: [
-        { a: T('{salvação}'), b: T('radical mais sufixo') },
-        { a: T('{desleal}'), b: T('radical mais prefixo') },
-        { a: T('{casas}'), b: T('desinência de número') },
-        { a: T('{guarda-chuva}'), b: T('dois radicais, sem afixo') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('O prefixo entra ______ do radical, e o sufixo depois.'),
-      answer: 'antes',
-      hint: T('{des-} vem antes de {leal}, e {-dade} vem depois.'),
-    },
+    { kind: 'fill', prompt: T('Com o prefixo que nega, o contrário de {feliz} é ___.'), answer: 'infeliz', hint: T('O mesmo prefixo de {injusto}.'), explanation: T('O prefixo {in-} nega o que o radical diz.') },
+    { kind: 'choose', prompt: T('Em {amávamos}, o que mostra {-mos}?'), options: [T('o tempo passado'), T('a pessoa «nós»'), T('a conjugação')], answer: 1, explanation: T('{-mos} é a desinência de número e pessoa. O tempo está em {-va-}.') },
+    { kind: 'match', prompt: T('Ligue a parte da palavra ao seu nome.'), pairs: [{ a: 'in- (infeliz)', b: T('prefixo') }, { a: '-mente (felizmente)', b: T('sufixo') }, { a: '-s (meninas)', b: T('desinência de número') }, { a: '-mos (amávamos)', b: T('desinência de número e pessoa') }], answer: [0, 1, 2, 3], explanation: T('Prefixo e sufixo criam palavras; as desinências só as flexionam.') },
   ],
 };

@@ -2,107 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
-  title: T('Articles and nouns'),
-  subtitle: T('a/an/the and plural formation'),
-  section: T('The noun'),
-  body: C(`## The article system
+  title: T('Articles and plural'),
+  subtitle: T('a word, an hour, the words'),
+  section: T('Noun and article'),
+  bibleRef: ['GEN.1.4', 'JHN.1.6', 'LUK.15.4'],
+  body: C(`English nouns have no grammatical gender. {the} serves for everything: {the book}, {the house}, {the books}.
 
-English distinguishes three functions that Portuguese expresses in different ways. {a/an} introduces something not yet identified; {the} points to something already identifiable to the listener or context; no article usually expresses generalization or a whole class.
+## a or an
 
-Choose {an} by sound, not spelling: {an hour} has a silent h; {a university} begins with a consonant sound. Proper names normally take no article: {Jesus}, {Mary}, {London}. General plurals likewise: {Birds fly}; {The birds in the cage fly} identifies a particular group.
+For one thing that is not yet known, use {a} or {an}. Use {a} before a consonant sound: {a word}. Use {an} before a vowel sound: {an angel}.
 
-## Number and countability
+What counts is the sound, not the letter. The {h} of {hour} is silent, so we say {an hour}. {university} starts with the sound of {you}, so we say {a university}.
 
-Regular plurals add {-s}; words ending in {-s, -sh, -ch, -x} add {-es}. If {y} follows a consonant, {-y} becomes {-ies}: {city} → {cities}. Some nouns are plural-only, such as {sheep}, and irregular plurals are common in Biblical texts: {man/men}, {woman/women}, {child/children}, {foot/feet}, {mouse/mice}.
+## Known or new
 
-## Reading method
+{a} and {an} introduce something new: {a man came} "some man, not yet known". {the} speaks of what is already known: {the man spoke} "that same man".
 
-First ask whether the noun is countable. Then decide whether the speaker presents one unspecified item, an identifiable item, or the whole class. In Biblical English, article choice also carries rhythm and focus: {the Word}, {the Father}, {the light} direct attention to a determinate referent.`),
+## The plural
+
+As a rule, add {-s}: {word}, {words}. After {s}, {x}, {z}, {ch} and {sh}, add {-es}: {church}, {churches}. Consonant + {y} becomes {-ies}: {city}, {cities}. Vowel + {y} just takes {-s}: {day}, {days}.
+
+{a} and {an} do not go with a plural. For a few books not yet known, say {some books}.`),
   vocab: [
-    V('the', 'the', 'the (definite)'),
-    V('a/an', 'a', 'a/an'),
-    V('Word', 'word', 'Word'),
-    V('light', 'light', 'light'),
-    V('shepherd', 'shepherd', 'shepherd'),
-    V('men', 'man', 'men'),
-    V('women', 'woman', 'women'),
-    V('children', 'child', 'children'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which form naturally completes: “I saw ___ shepherd”?'),
-    options: [
-      T('a (any shepherd)'),
-      T('the (an identified shepherd)'),
-      T('an (any shepherd)'),
-      T('no article'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('The plural of city is ___.'),
-      answer: 'cities',
-      hint: T('y after a consonant changes to -ies.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each use with an article.'),
-      pairs: [
-        { a: T('general'), b: T('no article') },
-        { a: T('identifiable'), b: T('the') },
-        { a: T('one unspecified'), b: T('a/an') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Why is it an hour?'),
-      options: [
-        T('because hour has a written final vowel'),
-        T('because the h in hour is silent'),
-        T('because every h is silent'),
-        T('because hour is plural'),
-      ],
-      answer: 1,
-    },
+    V('word', 'word', 'unit of speech or writing'),
+    V('book', 'book', 'written pages bound together'),
+    V('house', 'house', 'building where people live'),
+    V('man', 'man', 'adult male person'),
+    V('light', 'light', 'what lets us see'),
+    V('day', 'day', '24 hours, or the time of light'),
+    V('hour', 'hour', 'sixty minutes'),
+    V('city', 'city', 'large town'),
+    V('church', 'church', 'Christian community or its building'),
+    V('angel', 'angel', 'messenger of God'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Use a/an for one countable unit not yet identified; in questions and negatives, plurals require some: some books, not a books.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Use the when the referent is identifiable or when the plural means the whole set.'),
-    },
-    { n: '3', text: T('General plurals take no article; a bounded group normally takes the.') },
-    { n: '4', text: T('a/an follows pronunciation: an hour, a university.') },
+    { n: '1', text: T('{the} does not change: it serves singular and plural.') },
+    { n: '2', text: T('{a} before a consonant sound, {an} before a vowel sound, and only in the singular.') },
+    { n: '3', text: T('Plural: {-s}; {-es} after {s}, {x}, {z}, {ch}, {sh}; consonant + {y} becomes {-ies}.') },
   ],
   notes: [
-    {
-      label: T('Register:'),
-      text: T('Omitted articles and proper nouns are grammatical, not errors.'),
-    },
+    { label: T('The older English of the KJV'), text: T('In the King James Bible (KJV), of 1611, you will find {an hundred} and {an house}. Today we say {a hundred} "100" and {a house} "a home", because this {h} is pronounced.') },
   ],
   examples: [
-    { text: '{the Word}', gloss: T('the Word: a determinate referent') },
-    { text: '{a disciple}', gloss: T('a disciple: not yet identified') },
-    { text: '{Christians pray}', gloss: T('Christians pray: generalization') },
-    { text: '{the children in the house}', gloss: T('the children in the house: bounded group') },
+    { text: 'And God saw the light, that it was good', gloss: T('God looked at the light and saw that it was good.') },
+    { text: 'There was a man sent from God, whose name was John', gloss: T('God sent a man called John.') },
+    { text: 'having an hundred sheep', gloss: T('who has a hundred sheep') },
+    { text: 'The books are in the house.', gloss: T('The books we know about are inside the house.') },
   ],
   tables: [
-    {
-      caption: T('Articles and countability'),
-      head: [T('Context'), T('Use'), T('Example')],
-      rows: [
-        [T('One unspecified item'), T('a/an + singular'), '{a shepherd}'],
-        [T('Identifiable referent'), T('the + singular/plural'), '{the shepherd}'],
-        [T('A whole class'), T('plural without article'), '{Shepherds care for sheep}'],
-      ],
-    },
+    { caption: T('The regular plural'), head: [T('Ending'), 'Singular', 'Plural'], rows: [[T('general'), 'word', 'words'], ['s, x, z, ch, sh', 'church', 'churches'], [T('consonant + y'), 'city', 'cities'], [T('vowel + y'), 'day', 'days']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which one is right?'), options: [T('a hour'), T('an hour'), T('an university')], answer: 1, explanation: T('The {h} of {hour} is silent, so the word starts with a vowel sound. {university} starts with a consonant sound and takes {a}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Put {city} in the plural: "two ___".'), answer: 'cities', hint: T('It ends in consonant + y.'), explanation: T('Consonant + {y} becomes {-ies}: {city}, {cities}.') },
+    { kind: 'choose', prompt: T('Which sentence speaks of a man not yet introduced?'), options: [T('The man came.'), T('A man came.'), T('The men came.')], answer: 1, explanation: T('{a} introduces something new; {the} points to what is already known.') },
+    { kind: 'match', prompt: T('Match the singular with the plural.'), pairs: [{ a: 'church', b: 'churches' }, { a: 'body', b: 'bodies' }, { a: 'day', b: 'days' }, { a: 'box', b: 'boxes' }], answer: [0, 1, 2, 3], explanation: T('{ch} and {x} take {-es}, {body} changes {y} to {-ies}, and {day} has a vowel before the {y}.') },
   ],
 };

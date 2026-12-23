@@ -2,109 +2,68 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
-  title: T('Lectura: Padrenuestro y Salmo 23'),
-  subtitle: T('Our Father which art in heaven — lectura de un registro arcaico'),
+  title: T('Lectura: el Padrenuestro y el Salmo 23'),
+  subtitle: T('Our Father; thy kingdom come; thou art with me'),
   section: T('Lecturas'),
-  body: C(`## La KJV como ventana histórica
+  bibleRef: ['MAT.6.9-13', 'PSA.23.1-6'],
+  body: C(`Estos dos textos usan {thou}, el «tú» del inglés antiguo. Conocerlo abre toda la KJV.
 
-En Mateo 6:9 KJV: {Our Father which art in heaven, hallowed be thy name}. {Art} es un {are} arcaico; {thy} es un posesivo de segunda persona; {hallowed be} es una fórmula pasiva. No son errores del inglés contemporáneo. La forma actual es {Our Father who is in heaven, may your name be holy}.
+## La familia de thou
 
-{thou/thee/thy/thine} se dirigen formalmente a una sola persona; {you/your} puede dirigirse a una o a varias. El antiguo sistema de segunda persona singular hace visible la concordancia: {thou art}, {thou hast}, {thou shalt}. Formas como {art} y {hallowed} son marcadores de época.
+{thou} es sujeto, {thee} es objeto, {thy} y {thine} son «tu, tuyo». Hoy todo eso es {you}, {your} y {yours}. En la KJV, {thou} habla a una persona, y {ye} a varias.
 
-## Leer la oración por su estructura
+El verbo acompaña a {thou} con {-est} o {-st}: {thou preparest} «tú preparas». {thou art} es «tú eres» o «tú estás».
 
-La oración pasa de la invocación a las peticiones y solicitudes. {Give us this day our daily bread} coloca el imperativo ante el objeto indirecto. {Forgive us our debts, as we forgive our debtors} usa as para vincular el perdón humano y el divino.
+## El Padrenuestro
 
-El Salmo 23:1 tiene un registro poético distinto: {The LORD is my shepherd; I shall not want}. La metáfora no afirma que toda circunstancia sea indolora; afirma que el pastor suple lo necesario. {I shall not want} orienta una promesa futura, no dice que el salmista lo posea todo.`),
+{which art in heaven}: hoy, {who are in heaven}. La KJV usa {which} también para personas.
+
+{Hallowed be thy name} y {Thy kingdom come} son peticiones: «santificado sea», «venga». El verbo queda en la forma base, {be} y {come}, sin {-s}, porque se expresa un deseo.
+
+{Give us}, {forgive us} y {deliver us} son órdenes o ruegos directos: la forma base, sin sujeto.
+
+## El Salmo 23
+
+{I shall not want} no es «no querré». Aquí {want} tiene el sentido antiguo de «carecer»: nada me faltará.
+
+{he maketh}, {he leadeth}, {he restoreth} son presentes, hoy {makes}, {leads}, {restores}. {my cup runneth over} es «mi copa rebosa».
+
+En el versículo 4 el salmo pasa de {he} a {thou}: quien hablaba sobre Dios ahora habla con Dios.`),
   vocab: [
-    V('art', 'be', 'eres (arcaico)'),
-    V('thou', 'thou', 'tú (arcaico)'),
-    V('thee', 'thee', 'te (arcaico)'),
-    V('thy', 'thy', 'tu'),
-    V('hallowed', 'hallow', 'santificado'),
-    V('bread', 'bread', 'pan'),
+    V('heaven', 'heaven', 'cielo'),
+    V('name', 'name', 'nombre'),
+    V('kingdom', 'kingdom', 'reino'),
+    V('will', 'will', 'voluntad'),
+    V('forgive', 'forgive', 'perdonar'),
     V('shepherd', 'shepherd', 'pastor'),
-    V('shall not want', 'want', 'no faltará'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué es art en “which art”?'),
-    options: [
-      T('el sustantivo arte'),
-      T('2.ª persona arcaica de be'),
-      T('artículo'),
-      T('pasado de eat'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T('Moderniza: “Our Father which ___ in heaven”.'), answer: 'is' },
-    {
-      kind: 'match',
-      prompt: T('Relaciona expresión y glosa.'),
-      pairs: [
-        { a: 'thou', b: T('tú') },
-        { a: 'thy', b: T('tu') },
-        { a: 'hallowed', b: T('santificado') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('En I shall not want, ¿qué aporta shall?'),
-      options: [
-        T('Una obligación presente'),
-        T('Certeza/promesa futura'),
-        T('Pasado remoto'),
-        T('Condicional tercera'),
-      ],
-      answer: 1,
-    },
+    V('want', 'want', 'carecer (antiguo); querer (hoy)'),
+    V('lead', 'lead', 'guiar'),
+    V('soul', 'soul', 'alma'),
+    V('fear', 'fear', 'temer'),
+    V('evil', 'evil', 'mal'),
+    V('cup', 'cup', 'copa'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Lee toda forma arcaica como KJV o lenguaje litúrgico, salvo que el contexto indique una cita moderna.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'El shall de primera persona en una promesa bíblica expresa normalmente certeza o garantía divina, no una predicción cotidiana.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'La metáfora del pastor pertenece al poema; no la apliques mecánicamente a toda experiencia religiosa.',
-      ),
-    },
+    { n: '1', text: T('{thou} sujeto, {thee} objeto, {thy} «tu»; hoy {you, you, your}.') },
+    { n: '2', text: T('Deseo con la forma base: {Thy kingdom come}.') },
+    { n: '3', text: T('Orden o ruego: forma base sin sujeto, {Give us}.') },
   ],
   notes: [
-    {
-      label: T('Traducción:'),
-      text: T(
-        'Una traducción bíblica puede actualizar la sintaxis y conservar la imagen. Indica siempre cuándo se ha modernizado una forma.',
-      ),
-    },
+    { label: T('thy o thine'), text: T('En la KJV, {thine} aparece ante vocal o {h}, como {thine heart}, y también solo: {thine is the kingdom} «tuyo es el reino». Ante consonante lo común es {thy}: {thy rod}.') },
   ],
   examples: [
-    { text: '{thou art}', gloss: T('tú eres — arcaico') },
-    { text: '{hallowed be thy name}', gloss: T('santificado sea tu nombre — pasiva litúrgica') },
-    { text: '{daily bread}', gloss: T('pan de cada día') },
-    { text: '{I shall not want}', gloss: T('no me faltará — promesa') },
+    { text: 'Our Father which art in heaven, Hallowed be thy name', gloss: T('Padre nuestro que estás en el cielo, santificado sea tu nombre.') },
+    { text: 'Give us this day our daily bread', gloss: T('Danos hoy nuestro pan de cada día.') },
+    { text: 'The LORD is my shepherd; I shall not want', gloss: T('El Señor es mi pastor; nada me faltará.') },
+    { text: 'I will fear no evil: for thou art with me', gloss: T('No temeré mal alguno, porque tú estás conmigo.') },
   ],
   tables: [
-    {
-      caption: T('Segunda persona: KJV y uso actual'),
-      head: [T('Función'), T('KJV'), T('Actual')],
-      rows: [
-        [T('tú (singular)'), 'thou', 'you'],
-        [T('tu'), 'thy/thine', 'your'],
-        [T('eres'), 'art', 'are'],
-        [T('vosotros/plural'), 'ye', 'you'],
-      ],
-    },
+    { caption: T('La familia de thou'), head: [T('Función'), 'KJV', T('Hoy')], rows: [[T('sujeto'), 'thou', 'you'], [T('objeto'), 'thee', 'you'], [T('posesión, ante el nombre'), 'thy, thine', 'your'], [T('posesión, solo'), 'thine', 'yours']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('En {I shall not want}, {want} significa:'), options: [T('desear'), T('carecer'), T('pedir')], answer: 1, explanation: T('Es el sentido antiguo del verbo. Hoy {want} es «querer».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escríbelo con la palabra de hoy: «___ kingdom come» (KJV: {Thy}).'), answer: 'Your', hint: T('Posesivo de {you}, ante el nombre.'), explanation: T('{thy} es la forma antigua de {your}. {yours} se usa solo.') },
+    { kind: 'choose', prompt: T('¿Por qué {Thy kingdom come} no lleva {-s} en {come}?'), options: [T('porque está en pasado'), T('porque expresa un deseo'), T('porque {kingdom} es plural')], answer: 1, explanation: T('En el deseo el verbo queda en la forma base: «venga tu reino».') },
+    { kind: 'match', prompt: T('Une la KJV con el inglés de hoy.'), pairs: [{ a: 'thou art', b: 'you are' }, { a: 'he leadeth', b: 'he leads' }, { a: 'with thee', b: 'with you' }, { a: 'thine is', b: 'yours is' }], answer: [0, 1, 2, 3], explanation: T('{-eth} pasa a {-s}, y la familia de {thou} pasa a la familia de {you}.') },
   ],
 };

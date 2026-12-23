@@ -2,199 +2,54 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  section: T('As palavras e suas classes'),
   title: T('Pronome, numeral e verbo'),
-  subtitle: T('Substituição, contagem e ação'),
-  body: C(`**Visão geral.** O {pronome} substitui o nome e ocupa a função dele: em {todos viram}, {todos} vale por {todos os discípulos}, e o sujeito é {todos}, não {viram}.
+  subtitle: T('ele, dois filhos, disse'),
+  section: T('As palavras e suas classes'),
+  bibleRef: ['LUK.15.11', 'JHN.14.6', 'JHN.1.5'],
+  body: C(`O pronome fica no lugar do nome ou o acompanha, o numeral conta e o verbo diz o que acontece.
 
-**Regra 1.** O {numeral cardinal} diz quantidade ({três}) e o {ordinal} diz ordem ({terceiro}): {três testemunhas} conta, {a terceira testemunha} localiza.
+## O pronome
 
-**Regra 2.** O {verbo} é o núcleo da oração e flexiona-se em pessoa, número, tempo e modo: em {Jesus chorou}, o verbo {chorou} está na 3.ª pessoa do singular.
+O pessoal indica quem fala, com quem se fala e de quem se fala: {eu}, {tu}, {ele}. Essas são as formas do sujeito. As outras completam o verbo: {me}, {te}, {o}, {lhe}. Há ainda o possessivo, {meu}, {teu}; o demonstrativo, {este}, {aquele}; o indefinido, {ninguém}, {tudo}; o interrogativo, {quem?}; e o relativo, {que}, que retoma um nome: {o homem que crê}.
 
-**Regra 3.** O {verbo transitivo} exige complemento ({amou os seus amigos}) e o {intransitivo} não ({Jesus chorou}); o {auxiliar} faz tempo ou voz, não sentido próprio.
+## O numeral
 
-**Regra 4.** O grego dispensa o pronome sujeito porque {a forma do verbo} já diz quem age: em {ἐλθόντες} a pessoa está na terminação, e o português às vezes repete {eles}.
+O cardinal conta: {dois filhos}. O ordinal ordena: {o primeiro dia}. O multiplicativo multiplica, {o dobro}, e o fracionário divide, {a metade}.
 
-**Aplicação.** Em {Jesus chorou, e todos viram}, o verbo {chorou} é {intransitivo} no grego original (κλαίω não leva objeto), e {viram} é {transitivo} implícito: só o contexto diz o que viram. Repare no par {todos}/{viram}: o pronome {todos} é sujeito de {viram}, e é a forma verbal {viram} que diz que é plural. Em grego, {πάντες} εἶδαν e {εἶδον} dizem a mesma coisa com formas diferentes, e a escolha depende de quem é o sujeito.
+## O verbo
 
-**Verificação.** Quatro perguntas resolvem a classe gramatical: a palavra **concorda** com algo? Se concorda, ela nomeia ou caracteriza, e é substantivo ou adjetivo. Se não, ela **modifica**, **substitui**, **conta**, **liga** ou **ação**? E o verbo é {transitivo}, {intransitivo}, {auxiliar} ou {de ligação}? A pergunta da concordância elimina metade das dez classes de uma vez.`),
+Indica ação, {correr}, estado, {ser}, ou fenômeno da natureza, {chover}. É a classe que mais varia: {digo}, {disseste} e {dirão} são formas de {dizer}, com pessoas e tempos diferentes.`),
   vocab: [
-    V('pronome', 'pronome', 'pronome'),
-    V('numeral cardinal', 'numeral cardinal', 'numeral cardinal'),
-    V('numeral ordinal', 'numeral ordinal', 'numeral ordinal'),
-    V('verbo', 'verbo', 'verbo'),
-    V('pessoal', 'pessoal', 'pronome pessoal'),
-    V('possessivo', 'possessivo', 'pronome possessivo'),
-    V('demonstrativo', 'demonstrativo', 'pronome demonstrativo'),
-    V('relativo', 'relativo', 'pronome relativo'),
-    V('todos', 'todos', 'pronome que substitui o nome'),
-    V('chorou', 'chorou', 'verbo intransitivo no grego'),
+    V('pronome', 'pronome', 'palavra que substitui ou acompanha o nome'),
+    V('numeral', 'numeral', 'palavra que indica quantidade ou ordem'),
+    V('verbo', 'verbo', 'palavra que indica ação, estado ou fenômeno'),
+    V('ninguém', 'ninguém', 'nenhuma pessoa'),
+    V('filhos', 'filho', 'descendentes diretos'),
+    V('resplandece', 'resplandecer', 'brilha muito'),
+    V('trevas', 'trevas', 'escuridão completa'),
+    V('dizer', 'dizer', 'falar, expressar'),
+    V('primeiro', 'primeiro', 'que vem antes dos outros'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'O {pronome} substitui o nome e ocupa a função dele: em {todos viram}, {todos} vale por {todos os discípulos}, e o sujeito é {todos}, não {viram}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'O {numeral cardinal} diz quantidade ({três}) e o {ordinal} diz ordem ({terceiro}): {três testemunhas} conta, {a terceira testemunha} localiza.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'O {verbo} é o núcleo da oração e flexiona-se em pessoa, número, tempo e modo: em {Jesus chorou}, o verbo {chorou} está na 3.ª pessoa do singular.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'O {verbo transitivo} exige complemento ({amou os seus amigos}) e o {intransitivo} não ({Jesus chorou}); o {auxiliar} faz tempo ou voz, não sentido próprio.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'O grego dispensa o pronome sujeito porque {a forma do verbo} já diz quem age: em {ἐλθόντες} a pessoa está na terminação, e o português às vezes repete {eles}.',
-      ),
-    },
+    { n: '1', text: T('O pronome acompanha o nome ({meu pai}) ou o substitui ({ele}).') },
+    { n: '2', text: T('Cardinal conta; ordinal põe em ordem.') },
+    { n: '3', text: T('O verbo varia em pessoa, número, tempo e modo.') },
   ],
   notes: [
-    {
-      label: T('O pronome que o grego não escreve'),
-      text: T(
-        'O grego antigo quase nunca escreve pronome sujeito: {ἐλθόντες} quer dizer {eles vieram} porque a terminação {-οντες} já traz a pessoa. O português costuma precisar do pronome explícito, e é por isso que as traduções biblicas gregas trazem pronomes onde o grego não tem. Traduzir o que o grego marca pela forma seria apagar a informação.',
-      ),
-    },
-    {
-      label: T('Contar e localizar'),
-      text: T(
-        '{um}, {dois}, {três} contam e {primeiro}, {segundo}, {terceiro} localizam. Um ordinal traz quase sempre artigo, porque precisa de um nome para se apoiar: {o terceiro dia}. Um cardinal pode vir sozinho, como em {três contra ele}, em que o substantivo fica no singular e o numeral faz as vezes dele.',
-      ),
-    },
+    { label: T('{a}: artigo ou pronome?'), text: T('Quando acompanha um substantivo e concorda com ele, é artigo: {a luz}. Junto do verbo, no lugar de um nome, é pronome: {as trevas não a compreenderam}. O mesmo vale para {o}.') },
   ],
   examples: [
-    {
-      text: 'Jesus chorou, e todos viram.',
-      gloss: T(
-        '{chorou} é intransitivo e {viram} transitivo implícito; {todos} é sujeito elícito de {viram}.',
-      ),
-    },
-    {
-      text: 'três testemunhas',
-      gloss: T('Numeral cardinal {três} com substantivo no plural: o numeral concorda com o nome.'),
-    },
-    {
-      text: 'a terceira testemunha',
-      gloss: T(
-        'Numeral ordinal {terceiro} com artigo {a}: o ordinal precisa do nome para se apoiar.',
-      ),
-    },
-    {
-      text: 'Deus amou o mundo',
-      gloss: T(
-        'Verbo {amou} transitivo direto, com objeto {o mundo}; o sujeito {Deus} vem posposto.',
-      ),
-    },
-    {
-      text: 'ele mesmo',
-      gloss: T('Pronome {ele} em forma enfática, com {mesmo} funcionando como predicativo.'),
-    },
-    {
-      text: 'os seus amigos',
-      gloss: T('Pronome {seus} possessivo concordando com {amigos} em gênero e número.'),
-    },
-    {
-      text: 'este é o meu Filho',
-      gloss: T(
-        'Duas ocorrências de {ser} e dois pronomes: {este} demonstrativo, {meu} possessivo.',
-      ),
-    },
-    {
-      text: 'havia muitos',
-      gloss: T('{havia} é verbo auxiliar e {muitos} quantifica o sujeito elícito, que é {gente}.'),
-    },
-    {
-      text: 'o Verbo se fez carne',
-      gloss: T('{Verbo} substantivo próprio em maiúscula; {se} pronome reflexivo de {fez}.'),
-    },
+    { text: 'Um certo homem tinha dois filhos', gloss: T('«Dois» é numeral cardinal; «tinha» é o verbo.') },
+    { text: 'Ninguém vem ao Pai senão por mim', gloss: T('«Ninguém» é pronome indefinido; «mim» é pronome pessoal.') },
+    { text: 'a luz resplandece nas trevas, e as trevas não a compreenderam', gloss: T('O último «a» é pronome e retoma «a luz».') },
   ],
   tables: [
-    {
-      caption: T('Pronomes pessoais'),
-      head: [T('Pessoa'), T('Reto'), T('Oblíquo'), T('Reflexivo')],
-      rows: [
-        [T('1.ª'), T('{eu}'), T('{me}'), T('{me}')],
-        [T('2.ª'), T('{tu}'), T('{te}'), T('{te}')],
-        [T('3.ª'), T('{ele}'), T('{o}, {lhe}'), T('{se}')],
-        [T('1.ª plural'), T('{nós}'), T('{nos}'), T('{nos}')],
-        [T('2.ª plural'), T('{vós}'), T('{vos}'), T('{vos}')],
-        [T('3.ª plural'), T('{eles}'), T('{os}, {lhes}'), T('{se}')],
-      ],
-    },
-    {
-      caption: T('Numeral cardinal e ordinal'),
-      head: [T('Número'), T('Cardinal'), T('Ordinal')],
-      rows: [
-        [T('1'), T('{um}'), T('{primeiro}')],
-        [T('2'), T('{dois}'), T('{segundo}')],
-        [T('3'), T('{três}'), T('{terceiro}')],
-        [T('4'), T('{quatro}'), T('{quarto}')],
-        [T('10'), T('{dez}'), T('{décimo}')],
-      ],
-    },
-    {
-      caption: T('O verbo pela flexão'),
-      head: [T('Tempo'), T('Forma'), T('Pessoa e número')],
-      rows: [
-        [T('presente'), T('{ama}'), T('3.ª do singular')],
-        [T('pretérito'), T('{amou}'), T('3.ª do singular')],
-        [T('futuro'), T('{amará}'), T('3.ª do singular')],
-        [T('presente'), T('{amamos}'), T('1.ª do plural')],
-        [T('pretérito'), T('{amastes}'), T('2.ª do plural')],
-        [T('infinitivo'), T('{amar}'), T('não flexiona')],
-      ],
-    },
+    { caption: T('Os pronomes pessoais'), head: [T('Pessoa'), T('Sujeito'), T('Complemento')], rows: [[T('1ª singular'), 'eu', 'me, mim'], [T('2ª singular'), 'tu', 'te, ti'], [T('3ª singular'), 'ele, ela', 'o, a, lhe'], [T('1ª plural'), 'nós', 'nos'], [T('2ª plural'), 'vós', 'vos'], [T('3ª plural'), 'eles, elas', 'os, as, lhes']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {três testemunhas}, o numeral {três} é:'),
-    options: [
-      T('cardinal, porque diz quantidade'),
-      T('ordinal, porque vem antes do nome'),
-      T('pronome, porque substitui o nome'),
-      T('adjetivo, porque caracteriza o nome'),
-    ],
-    answer: 0,
-    hint: T('Se diz quantos são, é cardinal; se diz em que posição, é ordinal.'),
-  },
+  exercise: { kind: 'choose', prompt: T('Em {as trevas não a compreenderam}, {a} é:'), options: [T('artigo'), T('pronome'), T('numeral')], answer: 1, explanation: T('Está junto do verbo e no lugar de {a luz}.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual verbo é {intransitivo}?'),
-      options: [T('{chorou}'), T('{amou}'), T('{viu}'), T('{ouviu}')],
-      answer: 0,
-      hint: T('Pergunte o que o verbo completa: se nada, é intransitivo.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o pronome à função que ele exerce.'),
-      pairs: [
-        { a: T('{todos}'), b: T('sujeito elícito') },
-        { a: T('{me}'), b: T('objeto indireto') },
-        { a: T('{se}'), b: T('pronome reflexivo') },
-        { a: T('{os}'), b: T('artigo definido') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Em {Jesus chorou}, o verbo {chorou} está na ______ pessoa do singular.'),
-      answer: 'terceira',
-      hint: T('A forma {chorou} termina em {-ou}, a terminação da 3.ª pessoa.'),
-    },
+    { kind: 'fill', prompt: T('Troque {o filho} por um pronome: {o pai beijou o filho}, «o pai ___ beijou».'), answer: 'o', hint: T('Masculino singular; completa o verbo sem preposição.'), explanation: T('O pronome {o} retoma {o filho} e completa {beijou}.') },
+    { kind: 'choose', prompt: T('Em {o primeiro dia}, {primeiro} é numeral:'), options: [T('cardinal'), T('ordinal'), T('fracionário')], answer: 1, explanation: T('Indica o lugar numa ordem. O cardinal seria {um}.') },
+    { kind: 'match', prompt: T('Ligue o pronome ao seu tipo.'), pairs: [{ a: 'ele', b: T('pessoal') }, { a: 'teu', b: T('possessivo') }, { a: 'este', b: T('demonstrativo') }, { a: 'ninguém', b: T('indefinido') }], answer: [0, 1, 2, 3], explanation: T('O possessivo indica posse, o demonstrativo aponta e o indefinido deixa a pessoa vaga.') },
   ],
 };

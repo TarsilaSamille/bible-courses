@@ -2,96 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 12,
-  title: T('Phrasal verbs e preposições bíblicas'),
-  subtitle: T('put on, cast out, come unto — verbos compostos'),
-  section: T('Sintaxe'),
-  body: C(`## Verbo mais partícula
+  title: T('Verbo + partícula'),
+  subtitle: T('put on, cast out, get up, come unto'),
+  section: T('A frase'),
+  bibleRef: ['EPH.6.11', 'MRK.1.34', 'MAT.11.28'],
+  body: C(`O inglês junta um verbo curto a uma partícula, como {on}, {out}, {up}, e cria um verbo novo. São os {phrasal verbs}.
 
-Um phrasal verb combina verbo e partícula com sentido próprio. A partícula pode ser {on/off/up/out/in/away}, como em {put on}, {cast out}, {come in}, ou uma preposição lexical, como em {come unto} e {look upon}. Não aprenda a palavra isolada; memorize a unidade inteira com seu objeto típico.
+## O sentido do conjunto
 
-{Put on Christ} significa «vestir-se de Cristo», metáfora de um modo de viver transformado. {Put off the old man} exprime rejeitar uma identidade antiga. As duas são metáforas bíblicas, não instruções literais de vestuário.
+Às vezes ele é claro: {go out} «sair», {come in} «entrar», {sit down} «sentar-se». Outras vezes não se adivinha: {give up} «desistir», {find out} «descobrir». Aprenda o par como uma palavra só.
 
-## Partículas e objetos
+## Pares para começar
 
-Com objeto nominal, a partícula normalmente fica no lugar: {cast out demons}, {look at the house}. Com pronome, a partícula pode se deslocar em alguns usos informais britânicos: {look him at}; o inglês americano padrão costuma mantê-la antes do objeto. Com gerúndio também há variação: {put a coat on}.
+{put on} «vestir», {take off} «tirar a roupa», {get up} «levantar-se», {wake up} «acordar», {pick up} «apanhar», {go on} «continuar», {look after} «cuidar de».
 
-## Registro
+O tempo aparece no verbo; a partícula não muda: {she put on the coat}, {he got up} «ele se levantou».
 
-A KJV usa com frequência {unto} e {upon}; esses não são automaticamente phrasal verbs modernos. O inglês contemporâneo pode dizer {come to} ou {look at}. Registre a forma exata e o registro dela, para que uma tradução não achate o estilo original.`),
+## Na Bíblia
+
+A KJV tem muitos: {cast out} «expulsar», {rise up} «levantar-se», {take up} «tomar, erguer», {lay down} «entregar, pôr de lado».
+
+## Preposições antigas
+
+{unto} é o {to} de hoje, «a, para»: {come unto me} é {come to me}. {upon} é {on} «sobre» e ainda se usa em estilo elevado. Na passiva, {of} pode valer por {by}: {am known of mine} é «sou conhecido pelas minhas».`),
   vocab: [
-    V('put on', 'put on', 'revestir-se de'),
-    V('put off', 'put off', 'despojar-se de'),
+    V('put on', 'put on', 'vestir'),
+    V('take off', 'take off', 'tirar (roupa)'),
+    V('get up', 'get up', 'levantar-se'),
+    V('give up', 'give up', 'desistir'),
+    V('find out', 'find out', 'descobrir'),
     V('cast out', 'cast out', 'expulsar'),
-    V('come unto', 'come unto', 'vir a'),
-    V('fall away', 'fall away', 'apostatar/cair'),
-    V('hold fast', 'hold fast', 'reter firme'),
-    V('look after', 'look after', 'cuidar'),
-    V('look for', 'look for', 'procurar'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T("O que significa 'put on Christ'?"),
-    options: [
-      T('Colocar Cristo'),
-      T('Revestir-se de Cristo'),
-      T('Despir Cristo'),
-      T('Mirar a Cristo'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T("Complete: 'We must look ___ the Lord.'"), answer: 'for' },
-    {
-      kind: 'match',
-      prompt: T('Relacione unidade e sentido.'),
-      pairs: [
-        { a: 'cast out', b: T('expulsar') },
-        { a: 'look after', b: T('cuidar') },
-        { a: 'hold fast', b: T('reter') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual forma identifica melhor o registro KJV?'),
-      options: [T('come unto'), T('come to'), T('come at'), T('come by')],
-      answer: 0,
-    },
+    V('lay down', 'lay down', 'entregar, pôr de lado'),
+    V('look after', 'look after', 'cuidar de'),
+    V('unto', 'unto', 'a, para (antigo)'),
+    V('rest', 'rest', 'descanso'),
+    V('armour', 'armour', 'armadura'),
   ],
   rules: [
-    { n: '1', text: T('Aprenda a unidade inteira, não a partícula isolada: look for ≠ look.') },
-    {
-      n: '2',
-      text: T('Com objeto nominal, a partícula costuma ficar depois do verbo: look at him.'),
-    },
-    {
-      n: '3',
-      text: T('Não atualize KJV silenciosamente: {come unto} é registrável como forma arcaica.'),
-    },
+    { n: '1', text: T('Verbo + partícula é uma unidade: aprenda o sentido do par.') },
+    { n: '2', text: T('O tempo muda o verbo, não a partícula: {get up}, {got up}.') },
+    { n: '3', text: T('Na KJV, {unto} corresponde a {to}, e {upon} a {on}.') },
   ],
   notes: [
-    {
-      label: T('Tradução:'),
-      text: T(
-        'Atualizar o registro pode melhorar a compreensão, mas é necessário informar que isso foi feito.',
-      ),
-    },
+    { label: T('Verbo de uma palavra'), text: T('Muitos pares têm um sinônimo mais formal, de origem latina: {go on} e {continue}, {find out} e {discover}. Na conversa, o par é mais comum.') },
   ],
   examples: [
-    { text: '{put on Christ}', gloss: T('revestir-se de Cristo') },
-    { text: '{cast out demons}', gloss: T('expulsar demônios') },
-    { text: '{come unto me}', gloss: T('vinde a mim — KJV') },
-    { text: '{look for}', gloss: T('procurar') },
+    { text: 'Put on the whole armour of God', gloss: T('Revesti-vos de toda a armadura de Deus.') },
+    { text: 'and cast out many devils', gloss: T('E expulsou muitos demônios.') },
+    { text: 'Come unto me, all ye that labour and are heavy laden, and I will give you rest', gloss: T('Vinde a mim, todos os que estais cansados e sobrecarregados, e eu vos darei descanso.') },
+    { text: 'She got up early and went out.', gloss: T('Ela se levantou cedo e saiu.') },
   ],
   tables: [
-    {
-      caption: T('Unidades e valores'),
-      head: [T('Unidade'), T('Valor'), T('Registro')],
-      rows: [
-        ['{put on}', T('revestir-se de'), T('bíblico')],
-        ['{cast out}', T('expulsar'), T('bíblico')],
-        ['{come unto}', T('venir a'), T('arcaico/KJV')],
-      ],
-    },
+    { caption: T('Pares comuns'), head: [T('Par'), T('Sentido'), T('Passado')], rows: [['put on', T('vestir'), 'put on'], ['take off', T('tirar'), 'took off'], ['get up', T('levantar-se'), 'got up'], ['give up', T('desistir'), 'gave up'], ['find out', T('descobrir'), 'found out']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{He gave up} quer dizer:'), options: [T('ele desistiu'), T('ele deu algo'), T('ele subiu')], answer: 0, explanation: T('O par tem sentido próprio, que não é a soma de {give} e {up}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Ponha no passado: «He ___ up at six» ({get up}, «Ele se levantou às seis»).'), answer: 'got', hint: T('Muda a vogal do verbo; a partícula fica igual.'), explanation: T('{get} é irregular, com passado {got}, e {up} não muda.') },
+    { kind: 'choose', prompt: T('{Come unto me} é hoje:'), options: [T('Come to me.'), T('Come from me.'), T('Come with me.')], answer: 0, explanation: T('{unto} é a forma antiga de {to} e indica a direção.') },
+    { kind: 'match', prompt: T('Ligue o par ao seu contrário.'), pairs: [{ a: 'put on', b: 'take off' }, { a: 'go out', b: 'come in' }, { a: 'give up', b: 'go on' }, { a: 'stand up', b: 'sit down' }], answer: [0, 1, 2, 3], explanation: T('A partícula costuma indicar o movimento, e cada par aqui tem um oposto.') },
   ],
 };

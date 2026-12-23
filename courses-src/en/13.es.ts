@@ -2,104 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 13,
-  title: T('Capstone: discurso indirecto, relativos y tag questions'),
-  subtitle: T('He said that… — integración final'),
-  section: T('Sintaxis'),
-  body: C(`## Discurso indirecto
+  title: T('Contar lo que alguien dijo'),
+  subtitle: T('he said that he was alive; you know him, don\'t you?'),
+  section: T('La oración'),
+  bibleRef: ['LUK.24.23', 'JHN.20.18', 'MAT.16.13-15'],
+  body: C(`Cuando contamos lo que alguien dijo con {said} «dijo», el tiempo suele retroceder un paso.
 
-Tras un verbo de habla en pasado, el inglés suele hacer retroceso temporal: {He says he comes} → {He said he would come}; {He says he came} → {He said he had come}. Es concordancia gramatical, no un cambio de los hechos. El presente perfecto puede pasar a pasado perfecto: {has seen} → {had seen}. Si el hecho sigue siendo verdad, puede mantenerse el presente: {He said that God is love}.
+## El paso atrás
 
-{Say} normalmente no lleva objeto indirecto: {He said that...}. {Tell} sí: {He told them that...}. Ask y order a menudo emplean infinitivo: {He asked where they lived}; {He told them to go}.
+El presente pasa a pasado: {I know} queda {he said that he knew} «dijo que sabía». {will} pasa a {would}: {I will come} queda {he said he would come} «dijo que vendría». Pasado y perfecto pasan a {had} + participio: {I have seen} queda {he said he had seen}. {can} pasa a {could}.
 
-## Una capilla de gramática
+{that} puede salir. Y si el hecho sigue siendo verdad, también se acepta el presente: {he said that God is good}.
 
-Un párrafo integrador reúne artículos, tiempo, pasiva, relativo, condicional y phrasal verb: {The light that was made to shine before the nations was not put out by those who believed}. {That} restringe {the light}; {was made} es pasiva; {to shine} es infinitivo de finalidad; {those who believed} es relativo; {put out} es phrasal verb.
+## say y tell
 
-## Tag questions
+{tell} pide a la persona justo después: {he told me} «él me dijo». {say} va sin ella, o con {to}: {he said to me}.
 
-La etiqueta repite el auxiliar o cópula, no el verbo entero. {You believe, don't you?}; {He is good, isn't he?}; {They have gone, haven't they?}; {We were not late, were we?}. Enunciado positivo → etiqueta negativa; enunciado negativo → etiqueta positiva. Pronombre y auxiliar deben concordar.
+## Preguntas y órdenes
 
-La etiqueta busca contacto real con el interlocutor. {You are coming, aren't you?} solicita confirmación. En inglés literario puede aparecer en prosa formal, pero el estándar contemporáneo prefiere la pregunta normal sujeto-verbo.`),
+La pregunta contada pierde {do} y vuelve al orden común: {he asked where I lived} «preguntó dónde vivía yo». La pregunta de sí o no usa {if}. La orden usa {to}: {he told them to follow} «les dijo que siguieran».
+
+## La pregunta al final
+
+Donde decimos «¿verdad?», el inglés repite el auxiliar con el signo cambiado: {you know him, don't you?}, {he isn't here, is he?}. La frase afirmativa pide final negativo; la negativa pide final afirmativo.`),
   vocab: [
-    V('said that', 'say', 'dijo que'),
-    V('would come', 'come', 'vendría'),
-    V('had come', 'come', 'había venido'),
-    V('ask where', 'ask', 'preguntar dónde'),
-    V('tell to go', 'tell', 'decir que vaya'),
-    V("isn't he", 'be', '¿no es?'),
-    V("don't you", 'do', '¿no es verdad?'),
-    V("aren't you", 'be', '¿no estás?'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T("Completa: 'He is good, ___?'"),
-    answer: "isn't he",
-    hint: T('Un enunciado positivo lleva una tag negativa con el mismo auxiliar.'),
-  },
-  exercises: [
-    { kind: 'fill', prompt: T("Retroceso temporal: 'He said he would ___.'"), answer: 'come' },
-    {
-      kind: 'match',
-      prompt: T('Relaciona estructura y función.'),
-      pairs: [
-        { a: 'that was made', b: T('relativo + pasiva') },
-        { a: 'to shine', b: T('finalidad') },
-        { a: 'who believed', b: T('relativo restrictivo') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T("¿Qué tag es correcta para 'We were not late, ___?'"),
-      options: [T("weren't we?"), T("wasn't we?"), T("aren't we?"), T("don't we?")],
-      answer: 0,
-    },
+    V('tell', 'tell', 'decir a alguien, contar'),
+    V('told', 'tell', 'dijo, contó'),
+    V('asked', 'ask', 'preguntó, pidió'),
+    V('answer', 'answer', 'responder'),
+    V('could', 'could', 'podía, podría'),
+    V('knew', 'know', 'sabía, conocía'),
+    V('vision', 'vision', 'visión'),
+    V('alive', 'alive', 'vivo'),
+    V('disciple', 'disciple', 'discípulo'),
+    V('whether', 'whether', 'si (duda)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El discurso indirecto puede hacer retroceso temporal, pero el contenido original permanece: el tiempo indirecto es una visión presente del pasado, no un suceso nuevo.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Tag = auxiliar + pronombre, con polaridad opuesta. Usa el auxiliar principal, también en respuestas breves: Yes, I do.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Lee una frase integrada por capas e identifica estructura, tiempo, voz y léxico antes de traducir.',
-      ),
-    },
+    { n: '1', text: T('Con {said}: presente → pasado, {will} → {would}, {have} → {had}.') },
+    { n: '2', text: T('{tell} + persona; {say} sin persona o con {to}.') },
+    { n: '3', text: T('Pregunta final: mismo auxiliar, signo contrario.') },
   ],
   notes: [
-    {
-      label: T('Tarea final:'),
-      text: T(
-        'Lee el ejemplo integrado en voz alta, tapa las glosas e identifica cada estructura antes de comprobar.',
-      ),
-    },
+    { label: T('El habla directa en la KJV'), text: T('La KJV no usa comillas. Una mayúscula muestra dónde empieza el habla: {he saith unto them, But whom say ye that I am?}. {saith} es la forma antigua de {says}.') },
   ],
   examples: [
-    { text: '{He said that he would come}', gloss: T('Dijo que vendría') },
-    { text: '{The light that was made to shine}', gloss: T('La luz que fue hecha para brillar') },
-    { text: "{You believe, don't you?}", gloss: T('Tú crees, ¿no es verdad?') },
-    { text: "{I don't know, do you?}", gloss: T('No lo sé, ¿y tú?') },
+    { text: 'a vision of angels, which said that he was alive', gloss: T('Una visión de ángeles, que dijeron que él estaba vivo.') },
+    { text: 'told the disciples that she had seen the Lord', gloss: T('Contó a los discípulos que había visto al Señor.') },
+    { text: 'he asked his disciples, saying, Whom do men say that I the Son of man am?', gloss: T('Preguntó a sus discípulos: ¿quién dicen los hombres que soy yo, el Hijo del hombre?') },
+    { text: 'She told me that she would pray.', gloss: T('Ella me dijo que oraría.') },
   ],
   tables: [
-    {
-      caption: T('Mapa de integración final'),
-      head: [T('Estructura'), T('En el ejemplo'), T('Función')],
-      rows: [
-        [T('relativo restrictivo'), '{that was made}', T('identifica la luz')],
-        [T('infinitivo'), '{to shine}', T('finalidad')],
-        [T('relativo'), '{who believed}', T('restringe those')],
-        [T('phrasal verb'), '{put out}', T('apagar')],
-        [T('tag'), "{aren't you?}", T('busca contacto')],
-      ],
-    },
+    { caption: T('De lo dicho a lo contado'), head: [T('Palabras'), T('Contado')], rows: [['I know.', 'He said he knew.'], ['I am here.', 'He said he was there.'], ['I will come.', 'He said he would come.'], ['I have finished.', 'He said he had finished.'], ['Follow me!', 'He told them to follow him.']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{I come from God}, contado después de {he said}, queda:'), options: [T('he said he would come from God'), T('he said he came from God'), T('he said he come from God')], answer: 1, explanation: T('El presente retrocede al pasado simple. {would come} vendría de {will come}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Cuenta las palabras {I will come}: «He said he ___ come» («Dijo que vendría»).'), answer: 'would', hint: T('El auxiliar del futuro retrocede un paso.'), explanation: T('Después de {said}, {will} pasa a {would}.') },
+    { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('He said me the truth.'), T('He told me the truth.'), T('He told to me the truth.')], answer: 1, explanation: T('{tell} lleva a la persona justo después, sin {to}.') },
+    { kind: 'match', prompt: T('Une la frase con su pregunta final.'), pairs: [{ a: 'You are ready,', b: 'aren\'t you?' }, { a: 'You aren\'t ready,', b: 'are you?' }, { a: 'You came,', b: 'didn\'t you?' }, { a: 'You will come,', b: 'won\'t you?' }], answer: [0, 1, 2, 3], explanation: T('El final repite el auxiliar con el signo contrario; {came} es pasado y pide {did}.') },
   ],
 };

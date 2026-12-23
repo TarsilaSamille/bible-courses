@@ -2,186 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 17,
-  title: T('El artículo: el artículo cero'),
-  subtitle: T('go to school, by car, Teachers are — las cuatro omisiones'),
-  section: T('Sustantivos'),
-  body: C(`## Cuatro casos, y la lista es corta
+  title: T('Cuando no hay artículo'),
+  subtitle: T('go to church, by night, at home'),
+  section: T('El nombre y el artículo'),
+  bibleRef: ['JHN.13.30', 'MAT.4.4', '1CO.13.13'],
+  body: C(`Algunas expresiones de cada día van sin artículo, aunque se sepa cuál es el lugar.
 
-El hablante de portugués falla el artículo más por exceso que por falta, y el exceso tiene una causa: en portugués {the} aparece casi siempre. En inglés el artículo **desaparece** en cuatro situaciones, y solo cuatro. Aprendidas las cuatro, los errores paran.
+## Lugares por su función
 
-Son: plural genérico, masa generalizada, institución y {by} más medio de transporte. Cualquier otro sustantivo conserva su artículo, y que la lista sea corta es lo que la hace aprendible.
+{go to school} «ir a la escuela» para estudiar, {go to church} «ir a la iglesia» para el culto, {in prison} «en la cárcel» como preso, {in bed} «en la cama» para dormir. Cuenta la función, no el edificio. Si alguien solo visita el edificio, vuelve el artículo: {he went to the prison to see his brother}.
 
-## El plural genérico
+{home} «casa, hogar» va sin artículo y, con verbo de movimiento, también sin {to}: {go home} «ir a casa».
 
-{Teachers are} y {Books are} hablan de toda la clase, no de un miembro de ella. El plural ya dice "todos": el portugués diría "os professores que estão aqui" y el inglés dice {Teachers}.
+## Transporte, comidas y horas
 
-Proverbios 18:21 en la KJV pone los dos extremos uno al lado del otro: {Death and life are in the power of the tongue}. Los dos sustantivos van en plural genérico, sin artículo, y la frase vale para cualquier habla y para cualquier lengua.
+{by boat} «en barco», {by car} «en coche». {have dinner} «cenar». {at night} «de noche», {by day} «de día». Pero {in the morning} «por la mañana» lleva {the}.
 
-Cuando el sustantivo genérico es contable en singular, va en plural aunque haya un solo grupo: {Parents are responsible for their children}.
+## Nombres propios y lenguas
 
-## La masa generalizada
+{John}, {Rome}, {Egypt} y {Greek} «griego» van sin artículo. Los países con nombre plural o con una palabra como {states} llevan {the}: {the United States}.
 
-{Music is} y {Life is} hablan de todo el campo, no de un caso particular. Es el mismo movimiento del párrafo anterior con una diferencia: aquí el sustantivo ni siquiera es pluralizable, y el artículo tampoco viene.
+## La profesión lleva a
 
-1 Juan 1:5 dice {God is light, and there is no darkness in him at all}, y {light} y {darkness} son dos masas. Proverbios 15:3 dice {The eyes of the LORD are everywhere, beholding the evil and the good}, y {evil} y {good} son masas generalizadas; {the evil} passing a significar un mal concreto.
-
-El artículo definido vuelve en cuanto la masa queda determinada: {the water in the glass}, {the life of Christ}.
-
-## Las instituciones y el medio de transporte
-
-{Go to school} y {go to church} no significan ir a un edificio concreto sino usar lo que ofrece la institución. Con artículo la frase cambia de asunto y pasa a hablar del edificio: {go to the church} es ir a una iglesia concreta, la que está a la vista.
-
-La KJV muestra la institución en Marcos 1:21, con {And he went into the synagogue on the sabbath days}. El sentido de {synagogue} ahí es la comunidad reunida, no las paredes de la casa de oración.
-
-{By car}, {by train}, {by post} y {by hand} no llevan artículo ni preposición alternativa. Es {by} más el sustantivo en singular, y la construcción es tan automática como {a} más un nombre.
-
-2 Corintios 5:7 usa la misma llave con sustantivos abstractos: {we walk by faith, not by sight}. El {by} marca el medio, y el medio nunca lleva artículo.`),
+Aquí el español omite y el inglés exige: {he is a teacher} «él es maestro», {she was a prophet} «ella era profetisa».`),
   vocab: [
-    V('go to school', 'school', 'ir a la escuela (estudiar)'),
-    V('go to church', 'church', 'ir a la iglesia (cultuar)'),
-    V('go to the church', 'church', 'ir a una iglesia concreta'),
-    V('go to hospital', 'hospital', 'ir al hospital (tratarse)'),
-    V('go to prison', 'prison', 'ir a la prisión (estar preso)'),
-    V('by car', 'car', 'en coche'),
-    V('by train', 'train', 'en tren'),
-    V('by hand', 'hand', 'a mano'),
-    V('by post', 'post', 'por correo'),
-    V('by faith', 'faith', 'por la fe'),
-    V('in general', 'general', 'en general'),
-    V('light', 'light', 'luz'),
-    V('darkness', 'darkness', 'oscuridad'),
-    V('synagogue', 'synagogue', 'sinagoga'),
-    V('the tongue', 'tongue', 'la lengua'),
+    V('school', 'school', 'escuela'),
+    V('prison', 'prison', 'cárcel'),
+    V('bed', 'bed', 'cama'),
+    V('home', 'home', 'casa, hogar'),
+    V('boat', 'boat', 'barco'),
+    V('dinner', 'dinner', 'cena'),
+    V('morning', 'morning', 'mañana'),
+    V('teacher', 'teacher', 'maestro, profesor'),
+    V('alone', 'alone', 'solo'),
+    V('hope', 'hope', 'esperanza'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El artículo desaparece en cuatro casos: plural genérico, masa generalizada, institución usada como función y by más medio de transporte.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'En el plural genérico el sustantivo va en plural aunque haya un solo grupo: parents, students, children.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'En la masa generalizada no viene artículo, y vuelve en cuanto la masa queda determinada: water, pero the water in the glass.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Institución sin artículo significa la función (estudiar, cultuar, tratarse); con artículo significa el edificio.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'By más medio no lleva artículo ni preposición alternativa: by car, by train, by hand, by faith.',
-      ),
-    },
+    { n: '1', text: T('Lugar por su función, sin artículo: {go to church}, {in prison}.') },
+    { n: '2', text: T('{home} sin {the}; tras {go}, también sin {to}.') },
+    { n: '3', text: T('Profesión con {a} o {an}: {he is a teacher}.') },
   ],
   notes: [
-    {
-      label: T('Bíblico:'),
-      text: T(
-        'Proverbios 18:21 trae Death and life en plural genérico, 1 Juan 1:5 trae light y darkness como masas y Marcos 1:21 trae la institución. Tres casos distintos, y la KJV no señala ninguno.',
-      ),
-    },
-    {
-      label: T('Exceso:'),
-      text: T(
-        'The school is famous es el edificio; I go to school es el sistema. Cambiar uno por otro cambia el asunto de la frase, y es la confusión más común después del plural genérico.',
-      ),
-    },
+    { label: T('Días de la semana y meses'), text: T('Van sin artículo y con mayúscula: {on Sunday} «el domingo», {in May} «en mayo».') },
   ],
   examples: [
-    {
-      text: '{Teachers are responsible}',
-      gloss: T('los profesores son responsables — plural genérico'),
-    },
-    {
-      text: '{Music is a gift from God}',
-      gloss: T('la música es un don de Dios — masa generalizada'),
-    },
-    { text: '{go to school}', gloss: T('ir a la escuela, es decir, estudiar') },
-    { text: '{go to the school}', gloss: T('ir a una escuela concreta') },
-    { text: '{sent by post}', gloss: T('enviado por correo') },
-    { text: '{we walk by faith, not by sight}', gloss: T('caminamos por la fe, no por la vista') },
-    {
-      text: '{Death and life are in the power of the tongue}',
-      gloss: T('la muerte y la vida están en el poder de la lengua'),
-    },
-    {
-      text: '{beholding the evil and the good}',
-      gloss: T('contemplando el mal y el bien — masas generalizadas'),
-    },
-    { text: '{the water in the glass}', gloss: T('el agua del vaso — masa determinada') },
-    { text: '{he went into the synagogue}', gloss: T('entró en la sinagoga — institución') },
+    { text: 'went immediately out: and it was night', gloss: T('Salió en seguida; y era de noche.') },
+    { text: 'Man shall not live by bread alone', gloss: T('No solo de pan vivirá el hombre.') },
+    { text: 'And now abideth faith, hope, charity, these three', gloss: T('Y ahora permanecen la fe, la esperanza y el amor, estos tres.') },
+    { text: 'My brother is a teacher, and he goes home by boat.', gloss: T('Mi hermano es maestro y va a casa en barco.') },
   ],
   tables: [
-    {
-      caption: T('Los cuatro casos de artículo cero'),
-      head: [T('Caso'), T('Ejemplo'), T('Por qué no viene el artículo')],
-      rows: [
-        [T('plural genérico'), '{Teachers are honest}', T('el plural ya dice "todos"')],
-        [T('masa generalizada'), '{Music is beautiful}', T('la frase cubre todo el campo')],
-        [T('institución'), '{go to school}', T('la institución, no el edificio')],
-        [T('by + medio'), '{by car}', T('medio de transporte')],
-      ],
-    },
-    {
-      caption: T('Con artículo y sin artículo'),
-      head: [T('Con artículo'), T('Sin artículo'), T('Sentido')],
-      rows: [
-        ['{go to the church}', '{go to church}', T('edificio × culto')],
-        ['{go to the hospital}', '{go to hospital}', T('edificio × tratamiento')],
-        ['{go to the prison}', '{go to prison}', T('edificio × prisión')],
-        ['{go to the university}', '{go to university}', T('campus × estudio')],
-        ['{by post}', '{by hand}', T('medio: ninguno lleva artículo')],
-      ],
-    },
+    { caption: T('Con o sin artículo'), head: [T('Sin artículo'), T('Con artículo')], rows: [['at night', 'in the morning'], [T('in prison (preso)'), T('in the prison (visita)')], ['in Egypt', 'in the United States'], ['go home', 'go to the house']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué frase usa el artículo correctamente?'),
-    options: [
-      T('He goes to the school to study'),
-      T('He goes to school to study'),
-      T('He goes to the schools to study'),
-      T('He goes to school to study the school'),
-    ],
-    answer: 1,
-    hint: T('Con el sentido de estudiar, school no lleva artículo.'),
-  },
+  exercise: { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('She is teacher.'), T('She is the teacher of profession.'), T('She is a teacher.')], answer: 2, explanation: T('La profesión pide {a} o {an} en inglés.') },
   exercises: [
-    { kind: 'fill', prompt: T("Completa sin artículo: 'Music ___ beautiful.'"), answer: 'is' },
-    { kind: 'fill', prompt: T("Completa: 'She travels ___ car.'"), answer: 'by' },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el caso con el ejemplo.'),
-      pairs: [
-        { a: T('plural genérico'), b: '{Teachers are honest}' },
-        { a: T('masa generalizada'), b: '{Music is beautiful}' },
-        { a: T('institución'), b: '{go to school}' },
-        { a: T('by + medio'), b: '{by car}' },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿En qué frase hace falta el artículo?'),
-      options: [
-        T('I go to church every Sunday'),
-        T('I go to the church on Friday'),
-        T('I go to churches every Sunday'),
-        T('I go to church in the churches'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Completa con una palabra: «He works at ___ and sleeps by day» («Él trabaja de noche y duerme de día»).'), answer: 'night', hint: T('Lo contrario de {day}, sin artículo.'), explanation: T('{at night} va sin {the}, a diferencia de {in the morning}.') },
+    { kind: 'choose', prompt: T('«Ir a casa» es:'), options: [T('go to home'), T('go the home'), T('go home')], answer: 2, explanation: T('{home} tras {go} va sin {to} y sin {the}.') },
+    { kind: 'match', prompt: T('Une el comienzo con el final.'), pairs: [{ a: 'at', b: 'night' }, { a: 'in the', b: 'morning' }, { a: 'in', b: 'May' }, { a: 'on', b: 'Sunday' }], answer: [0, 1, 2, 3], explanation: T('Son expresiones fijas: {at night}, {in the morning}, {in May}, {on Sunday}.') },
   ],
 };

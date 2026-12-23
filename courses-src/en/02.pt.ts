@@ -2,217 +2,66 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 2,
+  title: T('Os verbos essenciais: be, have, do'),
+  subtitle: T('I am, he has, she does'),
   section: T('O verbo'),
-  title: T('Os verbos essenciais'),
-  subtitle: T('{go}, {come}, {be}, {have}, {do}, {say} e os catorze que resolvem quase tudo'),
-  body: C(`## Vinte verbos, três colunas cada
+  bibleRef: ['JHN.14.6', 'JHN.3.36', '1JN.4.8'],
+  body: C(`Três verbos sustentam o inglês: {be}, {have} e {do}. Eles têm sentido próprio e também ajudam os outros verbos.
 
-Um verbo regular tem uma regra só: no passado recebe {-ed}, e é isso. {work}, {worked}, {worked}; {love}, {loved}, {loved}; {open}, {opened}, {opened}. O irregular quebra a regra nas duas colunas ao mesmo tempo, e é por isso que {eat}, {ate}, {eaten} não se deduz de nada.
+## be
 
-O número é pequeno e o peso é grande. {be}, {have}, {do}, {go}, {come}, {say}, {get}, {make}, {know}, {think}, {take}, {see}, {give}, {find}, {tell}, {become}, {leave}, {feel}, {put} e {bring} cobrem mais da metade dos verbos que aparecem num capítulo de Evangelho em inglês. Quem conhece os vinte reconhece o resto por contexto, mesmo sem saber a forma.
+{I am}, {you are}, {he is}, {we are}, {they are}. {be} cobre «ser» e «estar»: {God is love} «Deus é amor», {he is here} «ele está aqui». Para negar, basta {not}: {he is not here}.
 
-O que muda de uma língua para outra é o que se guarda. O português guarda o infinitivo, o pretérito e o particípio, e quase todos os irregulares fazem os três com a mesma raiz: {falei}, {falado}, {parti}, {partido}, {vi}, {visto}. O inglês guarda o presente, o passado e o particípio, e nos irregulares o passado e o particípio costumam ser **duas palavras diferentes**: {go}, {went}, {gone}; {eat}, {ate}, {eaten}; {see}, {saw}, {seen}.
+Fome, sede, medo e idade usam {be}, onde o português usa «ter»: {I am hungry} «tenho fome», {I am twenty} «tenho vinte anos».
 
-## {Be}: o verbo que não tem forma fixa
+## have
 
-{Be} é o único verbo do inglês que muda de forma no presente conforme a pessoa: {I am}, {you are}, {he is}, {we are}, {they are}. O português resolve a mesma coisa com {sou}, {és}, {é}, {somos}, {são}, e o grego com {εἰμί}, que é uma forma só para todas as pessoas. São três soluções para o mesmo problema, e o inglês é o único que repete a palavra.
+{I have}, {you have}, {he has}, {we have}, {they have}. É o «ter» de posse: {she has a son} «ela tem um filho».
 
-No passado são duas: {I was}, {he was}, {they were}. No particípio, uma: {been}, mais o gerúndio {being}. São cinco formas para um verbo, e nenhuma delas se parece com a do presente: {am}, {is}, {are}, {was}, {were}, {been}, {being}.
+## do
 
-O erro que o texto bíblico provoca está em {be} contra {become}. João 1:14 diz {the Word became flesh}, e o grego é {ὁ λόγος σὰρξ ἐγένετο}, *aoristo* de {γίνομαι}, que é {become}. Traduzir por {was} conserva a forma simples e apaga o verbo que diz que algo passou a existir. {Was} e {became} não são sinônimos em inglês, ainda que a regra do português faça parecer que são.
+{I do}, {you do}, {he does}, {we do}, {they do}. É «fazer», no sentido de agir: {do good} «fazer o bem». Para «fazer» no sentido de criar, usa-se {make}: {make bread} «fazer pão».
 
-## Duas colunas, e não uma
+## O sujeito aparece
 
-O passado e o particípio dos irregulares são **duas colunas separadas**, e nem sempre coincidem. Quando coincidem, a mesma palavra serve nos dois tempos: {come}, {came}, {come}; {do}, {did}, {done}; {say}, {said}, {said}. Quando não coincidem, são duas palavras: {write}, {wrote}, {written}; {break}, {broke}, {broken}; {choose}, {chose}, {chosen}; {sing}, {sang}, {sung}.
+Em português dizemos «é bom» sem sujeito. Em inglês ele é necessário: {it is good}. {you} serve para «tu», «você», «vós» e «vocês».
 
-É a coluna do particípio que o leitor quase nunca tem à mão. Em {has eaten}, {gone}, {written}, {seen} e {taken}, o passado {ate}, {went}, {wrote}, {saw} e {took} são mais conhecidos, e quem troca uma pela outra escreve {has ate}, {has went}, {has saw}. O participio governa os tempos compostos e é o que mais aparece no texto.
+## As formas curtas
 
-## {Say}, {tell}, {speak}, {talk}: quatro verbos que o português junta em dois
-
-{say} é o que se diz com palavras, {tell} é o que se diz a alguém: {he said} e {he told Mary}. {speak} é o ato de falar, e {talk} é a conversa, que pode ser entre duas pessoas ou com a própria língua: {he spoke to the crowd}, {he talked with her}.
-
-{say} e {tell} formam o mesmo par que {falar} e {dizer} forma em português, mas invertido: em português {dizer} serve para os dois ({disse} e {contou}), e em inglês são dois verbos. No texto bíblico isso aparece em Marcos 1:30, onde {told} e {said} traduzem o mesmo verbo grego, {ἀπήγγειλαν}, e a tradução brasileira precisa escolher.
-
-## Na Bíblia
-
-KJV é a tradução que mais sofre com essa escolha, porque usa uma palavra inglesa para cada verbo grego. Marcos 4:39 traz {Peace, be still}, e o grego é {Σιωπήσον καὶ γαλάσσου}; em João 1:1, {In the beginning was the Word} traz {was} por {ἦν}; em João 1:14, {the Word became flesh} traz {became} por {ἐγένετο}. Três verbos gregos diferentes, três palavras inglesas diferentes, e é essa correspondência que o leitor precisa enxergar.`),
+Na fala e em textos informais: {I'm}, {he's}, {they're}, {isn't}, {aren't}.`),
   vocab: [
-    V('be', 'be', 'ser / estar'),
-    V('am', 'be', 'eu sou'),
-    V('is', 'be', 'ele é'),
-    V('were', 'be', 'nós éramos'),
-    V('been', 'be', 'sido'),
-    V('being', 'be', 'estando'),
-    V('go', 'go', 'ir'),
-    V('went', 'go', 'foi'),
-    V('gone', 'go', 'ido'),
-    V('come', 'come', 'vir'),
-    V('came', 'come', 'veio'),
+    V('be', 'be', 'ser, estar'),
     V('have', 'have', 'ter'),
-    V('has', 'have', 'ele tem'),
-    V('had', 'have', 'ele tinha'),
-    V('do', 'do', 'fazer'),
-    V('did', 'do', 'fez'),
-    V('done', 'do', 'feito'),
+    V('do', 'do', 'fazer, agir'),
+    V('make', 'make', 'fazer, criar'),
+    V('go', 'go', 'ir'),
+    V('come', 'come', 'vir'),
     V('say', 'say', 'dizer'),
-    V('eat', 'eat', 'comer'),
-    V('ate', 'eat', 'comeu'),
-    V('eaten', 'eat', 'comido'),
-    V('was', 'be', 'ele era'),
-    V('became', 'become', 'tornou-se'),
-    V('tell', 'tell', 'contar a alguém'),
-    V('told', 'tell', 'contou'),
+    V('give', 'give', 'dar'),
+    V('life', 'life', 'vida'),
+    V('truth', 'truth', 'verdade'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'Nos irregulares o passado e o particípio são duas colunas e nem sempre a mesma palavra: {go}, {went}, {gone}; {eat}, {ate}, {eaten}; {write}, {wrote}, {written}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{be} tem sete formas: {am}, {is}, {are}, {was}, {were}, {been}, {being}. Nenhum outro verbo do inglês muda de forma no presente conforme a pessoa.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'Depois de {does} e {did} volta o verbo na forma base: {he does go}, nunca {he does goes}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'Depois de um modal o verbo não flexiona: {can go}, {must go}, {will go}, {should go}. {goes} é impossível aí.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'João 1:1 tem {was} por {ἦν} e João 1:14 tem {became} por {ἐγένετο}. São verbos gregos diferentes e palavras inglesas diferentes; {was} e {became} não são sinônimos.',
-      ),
-    },
+    { n: '1', text: T('{be}: {am} com {I}, {is} com {he, she, it}, {are} com os outros.') },
+    { n: '2', text: T('{have} vira {has}, e {do} vira {does}, com {he, she, it}.') },
+    { n: '3', text: T('A afirmação precisa de sujeito: {it is good}.') },
   ],
   notes: [
-    {
-      label: T('O particípio que quase ninguém tem à mão'),
-      text: T(
-        'O passado irregular {ate}, {went}, {wrote}, {saw} e {took} é o mais conhecido, e o particípio {eaten}, {gone}, {written}, {seen} e {taken} é o que aparece nos tempos compostos. Trocá-los produz {has ate} e {has went}, que o leitor reconhece como errado mesmo sem saber a regra.',
-      ),
-    },
-    {
-      label: T('O que a KJV perde'),
-      text: T(
-        'Marcos 4:39 traz {Peace, be still}, e o grego é {Σιωπήσον καὶ γαλάσσου}, com {σιωπήσον} no imperativo aoristo. A KJV perdeu o aoristo e o português antigo também; quem lê o grego sabe que o verbo pede obediência imediata e não uma atmosfera de calma.',
-      ),
-    },
+    { label: T('As formas antigas'), text: T('Na KJV, {thou} é «tu» e tem verbo próprio: {thou art} é {you are}, {thou hast} é {you have}. {he hath} é a forma antiga de {he has}.') },
   ],
   examples: [
-    {
-      text: 'In the beginning was the Word.',
-      gloss: T('{was}: {be} no passado, traduzindo {ἦν} do grego.'),
-    },
-    {
-      text: 'And the Word became flesh.',
-      gloss: T('{became}: {become}, traduzindo {ἐγένετο}, que é outro verbo grego.'),
-    },
-    {
-      text: 'He has eaten the bread.',
-      gloss: T('{has eaten}: presente composto com {has} e o particípio.'),
-    },
-    {
-      text: 'They have gone to the mountain.',
-      gloss: T('{gone} é o particípio; o passado correspondente seria {went}.'),
-    },
-    { text: 'Peace, be still!', gloss: T('Imperativo de {be}, Mc 4:39.') },
-    { text: 'He told Mary everything.', gloss: T('{told} de {tell}: o que se diz a alguém.') },
-    { text: 'He said nothing.', gloss: T('{said} de {say}: o que se diz com palavras.') },
-    {
-      text: 'She does not go there.',
-      gloss: T('Depois de {does}, o verbo volta à forma base {go}.'),
-    },
-    {
-      text: 'They must go.',
-      gloss: T('Depois de um modal o verbo não flexiona: {go}, nunca {goes}.'),
-    },
-    {
-      text: 'I have written the letter.',
-      gloss: T('{written}: o particípio de {write}, e não {wrote}.'),
-    },
+    { text: 'I am the way, the truth, and the life', gloss: T('Eu sou o caminho, a verdade e a vida.') },
+    { text: 'for God is love', gloss: T('Pois Deus é amor.') },
+    { text: 'He that believeth on the Son hath everlasting life', gloss: T('Quem crê no Filho tem a vida eterna.') },
+    { text: 'She is hungry, but she has bread.', gloss: T('Ela tem fome, mas tem pão.') },
   ],
   tables: [
-    {
-      caption: T('Os verbos essenciais em três colunas'),
-      head: [T('Base'), T('Passado'), T('Particípio'), T('Português')],
-      rows: [
-        [T('{be}'), T('{was}'), T('{been}'), T('{ser / estar}')],
-        [T('{go}'), T('{went}'), T('{gone}'), T('{ir}')],
-        [T('{come}'), T('{came}'), T('{come}'), T('{vir}')],
-        [T('{have}'), T('{had}'), T('{had}'), T('{ter}')],
-        [T('{do}'), T('{did}'), T('{done}'), T('{fazer}')],
-        [T('{say}'), T('{said}'), T('{said}'), T('{dizer}')],
-        [T('{see}'), T('{saw}'), T('{seen}'), T('{ver}')],
-        [T('{take}'), T('{took}'), T('{taken}'), T('{tomar}')],
-        [T('{give}'), T('{gave}'), T('{given}'), T('{dar}')],
-        [T('{eat}'), T('{ate}'), T('{eaten}'), T('{comer}')],
-        [T('{write}'), T('{wrote}'), T('{written}'), T('{escrever}')],
-        [T('{break}'), T('{broke}'), T('{broken}'), T('{quebrar}')],
-      ],
-    },
-    {
-      caption: T('{Be} em todas as suas formas'),
-      head: [T('Tempo'), T('Forma'), T('Pessoa'), T('Exemplo')],
-      rows: [
-        [T('presente'), T('{am}'), T('{I}'), T('{I am}')],
-        [T('presente'), T('{are}'), T('{you / we / they}'), T('{they are}')],
-        [T('presente'), T('{is}'), T('{he / she}'), T('{he is}')],
-        [T('passado'), T('{was}'), T('{I / he / she / it}'), T('{he was}')],
-        [T('passado'), T('{were}'), T('{you / we / they}'), T('{they were}')],
-        [T('particípio'), T('{been}'), T('—'), T('{has been}')],
-        [T('gerúndio'), T('{being}'), T('—'), T('{is being made}')],
-      ],
-    },
-    {
-      caption: T('Quatro verbos que o português junta em dois'),
-      head: [T('Verbo'), T('O que significa'), T('Frase'), T('Português')],
-      rows: [
-        [T('{say}'), T('dizer com palavras'), T('{he said}'), T('{disse}')],
-        [T('{tell}'), T('contar a alguém'), T('{he told her}'), T('{contou a ela}')],
-        [T('{speak}'), T('falar, com tom oficial'), T('{he spoke}'), T('{falou}')],
-        [T('{talk}'), T('conversar'), T('{he talked}'), T('{conversou}')],
-      ],
-    },
+    { caption: T('be, have e do no presente'), head: [T('Sujeito'), 'be', 'have', 'do'], rows: [['I', 'am', 'have', 'do'], ['you', 'are', 'have', 'do'], ['he, she, it', 'is', 'has', 'does'], ['we', 'are', 'have', 'do'], ['they', 'are', 'have', 'do']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em "they have __ the bread", qual forma de {eat}?'),
-    options: [T('eat'), T('ate'), T('eaten'), T('eats')],
-    answer: 2,
-  },
+  exercise: { kind: 'choose', prompt: T('Como se diz «tenho fome»?'), options: [T('I have hungry.'), T('I do hungry.'), T('I am hungry.')], answer: 2, explanation: T('Fome, sede e medo usam {be} com adjetivo.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('O particípio de {write} é ______, e o passado é {wrote}.'),
-      answer: 'written',
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o verbo à sua forma na terceira coluna.'),
-      pairs: [
-        { a: T('{see}'), b: T('{seen}') },
-        { a: T('{take}'), b: T('{taken}') },
-        { a: T('{go}'), b: T('{gone}') },
-        { a: T('{give}'), b: T('{given}') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em "he ___ go every day", qual verbo completa corretamente?'),
-      options: [T('do'), T('does'), T('did'), T('doing')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Complete com {have}: «He ___ two sons» («Ele tem dois filhos», presente).'), answer: 'has', hint: T('O sujeito é «ele».'), explanation: T('Com {he}, {she} e {it}, {have} vira {has}.') },
+    { kind: 'choose', prompt: T('Qual frase está completa?'), options: [T('Is good.'), T('It good.'), T('It is good.')], answer: 2, explanation: T('A afirmação precisa do sujeito {it} e do verbo {is}.') },
+    { kind: 'match', prompt: T('Ligue a forma antiga à de hoje.'), pairs: [{ a: 'thou art', b: 'you are' }, { a: 'thou hast', b: 'you have' }, { a: 'he hath', b: 'he has' }], answer: [0, 1, 2], explanation: T('{art} vem de {be}; {hast} e {hath} vêm de {have}.') },
   ],
 };

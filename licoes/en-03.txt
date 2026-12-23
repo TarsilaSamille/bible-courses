@@ -1,0 +1,1143 @@
+# Comparar | Comparing | Comparar
+~ greater than, the greatest, as good as
+@ adv
+% 1CO.13.13, JHN.14.28, MAT.10.31
+<pt
+Para comparar dois, usa-se o comparativo. Para destacar um entre muitos, o superlativo.
+
+## Adjetivos curtos: -er, -est
+
+{old}, {older}, {the oldest} «velho, mais velho, o mais velho». «Do que» é {than}: {he is older than I am}. Uma vogal + uma consoante no fim dobram: {big}, {bigger}. Consoante + {y} vira {i}: {happy}, {happier}, {the happiest}.
+
+## Adjetivos longos: more, most
+
+{beautiful}, {more beautiful}, {the most beautiful}. Advérbios em {-ly} também: {more quickly}. Não se juntam as duas marcas: {more older} está errado.
+
+## Irregulares
+
+{good}, {better}, {the best}; {bad}, {worse}, {the worst}; {far}, {farther} «mais longe»; {much} e {many}, {more}, {the most}; {little}, {less}, {the least}.
+
+## Igual ou menos
+
+{as} + adjetivo + {as} diz que são iguais: {as white as snow} «branco como a neve». {not as} … {as} e {less} … {than} dizem que é menos: {less important than}.
+
+## O superlativo e the
+
+O adjetivo no superlativo costuma levar {the}, mas não depois de possessivo: {my best friend} «meu melhor amigo». O lugar vai com {in}, o grupo com {of}: {the oldest city in the world}, {the greatest of these}.
+>
+<en
+To compare two, use the comparative. To pick out one among many, use the superlative.
+
+## Short adjectives: -er, -est
+
+{old}, {older}, {the oldest}. The second item comes after {than}: {he is older than I am}. One vowel + one consonant at the end double: {big}, {bigger}. Consonant + {y} becomes {i}: {happy}, {happier}, {the happiest}.
+
+## Long adjectives: more, most
+
+{beautiful}, {more beautiful}, {the most beautiful}. Adverbs in {-ly} do the same: {more quickly}. Do not join the two marks: {more older} is wrong.
+
+## Irregular ones
+
+{good}, {better}, {the best}; {bad}, {worse}, {the worst}; {far}, {farther} "at a greater distance"; {much} and {many}, {more}, {the most}; {little}, {less}, {the least}.
+
+## Equal or less
+
+{as} + adjective + {as} says that two things are equal: {as white as snow} "white in the same degree". {not as} … {as} and {less} … {than} say that something has a lower degree: {less important than}.
+
+## The superlative and the
+
+An adjective in the superlative usually takes {the}, but not after a possessive: {my best friend}. The place goes with {in}, the group with {of}: {the oldest city in the world}, {the greatest of these}.
+>
+<es
+Para comparar dos se usa el comparativo. Para destacar uno entre muchos, el superlativo.
+
+## Adjetivos cortos: -er, -est
+
+{old}, {older}, {the oldest} «viejo, más viejo, el más viejo». «Que» es {than}: {he is older than I am}. Una vocal + una consonante al final se doblan: {big}, {bigger}. Consonante + {y} pasa a {i}: {happy}, {happier}, {the happiest}.
+
+## Adjetivos largos: more, most
+
+{beautiful}, {more beautiful}, {the most beautiful}. Los adverbios en {-ly} también: {more quickly}. No se juntan las dos marcas: {more older} está mal.
+
+## Irregulares
+
+{good}, {better}, {the best}; {bad}, {worse}, {the worst}; {far}, {farther} «más lejos»; {much} y {many}, {more}, {the most}; {little}, {less}, {the least}.
+
+## Igual o menos
+
+{as} + adjetivo + {as} dice que son iguales: {as white as snow} «blanco como la nieve». {not as} … {as} y {less} … {than} dicen que es menos: {less important than}.
+
+## El superlativo y the
+
+El adjetivo en superlativo suele llevar {the}, pero no después de posesivo: {my best friend} «mi mejor amigo». El lugar va con {in}, el grupo con {of}: {the oldest city in the world}, {the greatest of these}.
+>
+v than: do que | introduces the second item compared | que (al comparar)
+v greater=great: maior | more great | mayor, más grande
+v better=good: melhor | more good | mejor
+v best=good: o melhor | good above all others | el mejor
+v worse=bad: pior | more bad | peor
+v old: velho, antigo | having lived or existed long | viejo, antiguo
+v big: grande | large | grande
+v beautiful: bonito, belo | very pleasing to see | hermoso
+v less: menos | a smaller amount or degree | menos
+v sweet: doce | tasting like honey | dulce
+v snow: neve | frozen white rain | nieve
+r Curto: {-er than}, {the} + {-est}. Longo: {more} … {than}, {the most}. | Short: {-er than}, {the} + {-est}. Long: {more} … {than}, {the most}. | Corto: {-er than}, {the} + {-est}. Largo: {more} … {than}, {the most}.
+r Uma marca só: {older} ou {more}, não as duas juntas. | One mark at a time: {older} or {more}, not both together. | Una sola marca: {older} o {more}, no las dos juntas.
+r Igualdade: {as} + adjetivo + {as}. | Equality: {as} + adjective + {as}. | Igualdad: {as} + adjetivo + {as}.
+n Dois ou mais de dois | Two or more than two | Dos o más de dos :: Em 1 Coríntios 13:13 há três coisas, por isso {the greatest of these}. Em João 14:28 há dois, por isso {greater than}. No inglês antigo apareciam marcas duplas, como {most straitest} em Atos 26:5; hoje isso é erro. | In 1 Corinthians 13:13 there are three things, so we read {the greatest of these}. In John 14:28 there are two, so we read {greater than}. Older English had double marks, such as {most straitest} in Acts 26:5; today this is a mistake. | En 1 Corintios 13:13 hay tres cosas, por eso {the greatest of these}. En Juan 14:28 hay dos, por eso {greater than}. En el inglés antiguo aparecían marcas dobles, como {most straitest} en Hechos 26:5; hoy es un error.
+x but the greatest of these is charity [1CO.13.13] :: Mas o maior destes é o amor. | but love stands above the other two | Pero el mayor de ellos es el amor.
+x for my Father is greater than I [JHN.14.28] :: Pois meu Pai é maior do que eu. | because my Father is above me | Porque mi Padre es mayor que yo.
+x sweeter also than honey and the honeycomb [PSA.19.10] :: Mais doces também do que o mel e o favo. | with a taste better even than honey | Más dulces también que la miel y el panal.
+x This road is not as long as that one. :: Esta estrada não é tão longa quanto aquela. | That road is longer than this one. | Este camino no es tan largo como aquel.
+t Comparativo e superlativo | Comparative and superlative | Comparativo y superlativo
+h Adjetivo | Adjective | Adjetivo || Comparativo | Comparative | Comparativo || Superlativo | Superlative | Superlativo
+- old || older || the oldest
+- big || bigger || the biggest
+- happy || happier || the happiest
+- beautiful || more beautiful || the most beautiful
+- good || better || the best
+- bad || worse || the worst
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: This house is older than that one. ;; This house is more older than that one. ;; This house is older that that one. :: Basta {-er}, e a comparação continua com {than}. | {-er} is enough, and the comparison goes on with {than}. | Basta {-er}, y la comparación sigue con {than}.
+_ Complete com {good}: «Your idea is ___ than mine» («Sua ideia é melhor do que a minha»). | Fill in with the right form of {good}: "Your idea is ___ than mine". | Completa con {good}: «Your idea is ___ than mine» («Tu idea es mejor que la mía»). :: better :: É irregular e não usa {more}. | It is irregular and does not use {more}. | Es irregular y no usa {more}. :: O comparativo de {good} é {better}. | The comparative of {good} is {better}. | El comparativo de {good} es {better}.
+? {He is as old as John} quer dizer que ele e John: | {He is as old as John} means that he and John: | {He is as old as John} quiere decir que él y John: :: têm a mesma idade | are the same age | tienen la misma edad ;; têm idades diferentes | are of different ages | tienen edades distintas ;; são os mais velhos de todos | are the oldest of all | son los más viejos de todos :: {as} … {as} marca igualdade. | {as} … {as} marks equality. | {as} … {as} marca igualdad.
+& Ligue o adjetivo ao superlativo. | Match the adjective with its superlative. | Une el adjetivo con su superlativo. :: good = the best ;; bad = the worst ;; little = the least ;; much = the most :: Os quatro são irregulares e trocam de raiz ou de forma. | All four are irregular and change their root or form. | Los cuatro son irregulares y cambian de raíz o de forma.
+
+# Preposições de tempo e lugar | Prepositions of time and place | Preposiciones de tiempo y lugar
+~ in the morning, on the first day, at night
+@ prep
+% JHN.1.1, LUK.24.1, MAT.2.1, MRK.1.33
+<pt
+{in}, {on} e {at} dividem o que o português diz sobretudo com «em».
+
+## Tempo
+
+{in} vai com períodos: {in May} «em maio», {in the morning} «de manhã», {in the days of Herod} «nos dias de Herodes». {on} vai com dias: {on Sunday}, {on the first day}. {at} vai com um ponto exato: {at six} «às seis», {at noon} «ao meio-dia». Repare em {at night}.
+
+## Lugar
+
+{in} é «dentro de»: {in the house}, {in Jerusalem}. {on} é «sobre uma superfície»: {on the table}. {at} é um ponto: {at the door} «à porta».
+
+## Movimento
+
+{to} indica destino: {he went to Rome}. {into} mostra a entrada: {he went into the house}. {from} indica origem. {to} não vai com quem está parado: {he is in Rome}.
+
+{arrive} não usa {to}: {arrive in Rome} «chegar a Roma», {arrive at the door}.
+
+## Duração e limite
+
+{for three days} «por três dias», {since Monday} «desde segunda», {until Friday} «até sexta-feira» e {by Friday} «até sexta-feira, o mais tardar». {until} diz que a ação dura até lá; {by} dá o prazo.
+>
+<en
+{in}, {on} and {at} each look at time and space in a different way: as something that contains, as a surface or day, and as a point.
+
+## Time
+
+{in} goes with periods: {in May}, {in the morning}, {in the days of Herod}. {on} goes with days: {on Sunday}, {on the first day}. {at} goes with an exact point: {at six}, {at noon} "at 12 in the day". Notice {at night}.
+
+## Place
+
+{in} is "inside": {in the house}, {in Jerusalem}. {on} is "touching a surface": {on the table}. {at} is a point: {at the door}.
+
+## Movement
+
+{to} shows the destination: {he went to Rome}. {into} shows the entering: {he went into the house}. {from} shows the origin. {to} does not go with someone who stays still: {he is in Rome}.
+
+{arrive} does not use {to}: {arrive in Rome}, {arrive at the door}.
+
+## Length and limit
+
+{for three days} gives the length, {since Monday} the starting point. {until Friday} and {by Friday} both look to an end: {until} says that the action lasts up to that time; {by} gives the latest time for it to be done.
+>
+<es
+{in}, {on} y {at} se reparten lo que el español dice sobre todo con «en».
+
+## Tiempo
+
+{in} va con períodos: {in May} «en mayo», {in the morning} «por la mañana», {in the days of Herod} «en los días de Herodes». {on} va con días: {on Sunday}, {on the first day}. {at} va con un punto exacto: {at six} «a las seis», {at noon} «al mediodía». Fíjate en {at night}.
+
+## Lugar
+
+{in} es «dentro de»: {in the house}, {in Jerusalem}. {on} es «sobre una superficie»: {on the table}. {at} es un punto: {at the door} «a la puerta».
+
+## Movimiento
+
+{to} indica destino: {he went to Rome}. {into} muestra la entrada: {he went into the house}. {from} indica origen. {to} no va con quien está quieto: {he is in Rome}.
+
+{arrive} no usa {to}: {arrive in Rome} «llegar a Roma», {arrive at the door}.
+
+## Duración y límite
+
+{for three days} «durante tres días», {since Monday} «desde el lunes», {until Friday} «hasta el viernes» y {by Friday} «para el viernes, a más tardar». {until} dice que la acción dura hasta entonces; {by} da el plazo.
+>
+v in: em, dentro de | inside; during | en, dentro de
+v on: em, sobre | touching a surface; with days | en, sobre
+v at: em, a (ponto) | marks a point | en, a (punto)
+v into: para dentro de | to the inside of | hacia dentro de
+v from: de, desde | shows the origin | de, desde
+v until: até | up to a certain time | hasta
+v arrive: chegar | to reach a place | llegar
+v noon: meio-dia | 12 in the day | mediodía
+v week: semana | seven days | semana
+v wise: sábio | having good judgement | sabio
+r Tempo: {in} + período, {on} + dia, {at} + hora. | Time: {in} + period, {on} + day, {at} + hour. | Tiempo: {in} + período, {on} + día, {at} + hora.
+r Lugar: {in} dentro, {on} sobre, {at} num ponto. | Place: {in} inside, {on} on a surface, {at} at a point. | Lugar: {in} dentro, {on} sobre, {at} en un punto.
+r Destino: {to}; entrada: {into}; {arrive} com {in} ou {at}. | Destination: {to}; entering: {into}; {arrive} with {in} or {at}. | Destino: {to}; entrada: {into}; {arrive} con {in} o {at}.
+n in the beginning | in the beginning | in the beginning :: Em João 1:1, {in the beginning} é «no princípio», como período de tempo, e leva {the}. {at the beginning of the letter} é o ponto onde a carta começa. | In John 1:1, {in the beginning} sees the start as a period of time, and it has {the}. {at the beginning of the letter} is the point where the letter starts. | En Juan 1:1, {in the beginning} es «en el principio», como período de tiempo, y lleva {the}. {at the beginning of the letter} es el punto donde empieza la carta.
+x Now upon the first day of the week, very early in the morning [LUK.24.1] :: No primeiro dia da semana, bem cedo, de manhã. | At a very early hour on the first day of the week. | El primer día de la semana, muy de mañana.
+x Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king [MAT.2.1] :: Quando Jesus nasceu em Belém da Judeia, nos dias do rei Herodes. | When Jesus was born in Bethlehem, while Herod was king. | Cuando Jesús nació en Belén de Judea, en los días del rey Herodes.
+x And all the city was gathered together at the door [MRK.1.33] :: E toda a cidade estava reunida à porta. | The whole town had come to the entrance. | Y toda la ciudad estaba reunida a la puerta.
+x She arrived in Rome on Monday at noon. :: Ela chegou a Roma na segunda, ao meio-dia. | She reached Rome at 12 on Monday. | Ella llegó a Roma el lunes al mediodía.
+t in, on, at
+h Ideia | Idea | Idea || Tempo | Time | Tiempo || Lugar | Place | Lugar
+- in || in May, in the morning || in the house, in Rome
+- on || on Sunday, on the first day || on the table
+- at || at six, at noon, at night || at the door
+? «No domingo às seis» é: | Six o'clock, Sunday. Which is right? | «El domingo a las seis» es: :: on Sunday at six ;; in Sunday at six ;; at Sunday on six :: Dia pede {on}; hora pede {at}. | A day takes {on}; an hour takes {at}. | El día pide {on}; la hora pide {at}.
+_ Complete: «The book is ___ the table» («O livro está sobre a mesa»). | Fill in with a two-letter word: "The book is ___ the table" (it lies there, touching the top). | Completa: «The book is ___ the table» (dos letras: «El libro está sobre la mesa»). :: on :: Contato com uma superfície, em duas letras. | Contact with a surface. | Contacto con una superficie. :: {on} indica apoio sobre uma superfície. | {on} shows that something rests on a surface. | {on} indica apoyo sobre una superficie.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: They arrived in Rome. ;; They arrived to Rome. ;; They arrived into the Rome. :: {arrive} vai com {in} para cidades e países, não com {to}. | {arrive} goes with {in} for cities and countries, not with {to}. | {arrive} va con {in} para ciudades y países, no con {to}.
+& Ligue a frase à ideia. | Match the phrase with the idea. | Une la expresión con la idea. :: for two days = duração | length of time | duración ;; since Monday = ponto de partida | starting point | punto de partida ;; into the house = entrada | entering | entrada ;; from Rome = origem | origin | origen :: Cada preposição responde a uma pergunta: quanto tempo, desde quando, para dentro de onde, de onde. | Each preposition answers a question: how long, since when, to the inside of what, from where. | Cada preposición responde a una pregunta: cuánto tiempo, desde cuándo, hacia dentro de dónde, de dónde.
+
+# Verbos com sua preposição | Verbs and their prepositions | Verbos con su preposición
+~ believe in, listen to, wait for
+@ prep
+% JHN.14.1, JHN.3.36, PSA.27.14
+<pt
+Muitos verbos pedem uma preposição fixa. Ela nem sempre é a tradução da nossa, por isso se aprende junto com o verbo.
+
+## Pares para guardar
+
+{believe in God} «crer em Deus», {listen to me} «escute-me», {wait for him} «esperar por ele», {look at this} «olhar para isto», {look for} «procurar», {ask for bread} «pedir pão», {think about} «pensar em», {depend on} «depender de», {thank you for} «agradecer por», {belong to} «pertencer a».
+
+## Sem preposição em inglês
+
+{enter the house} «entrar na casa», {answer me} «responda-me», {obey God} «obedecer a Deus», {marry her} «casar-se com ela», {need help} «precisar de ajuda».
+
+## A preposição na pergunta
+
+Ela fica no fim: {What are you looking for?} «O que você está procurando?», {Who are you waiting for?} «Por quem você espera?».
+
+## Depois da preposição
+
+Se vem um verbo, ele fica em {-ing}: {thank you for coming} «obrigado por vir». Se vem um pronome, usa-se a forma de objeto: {wait for me}.
+
+## Muda a preposição, muda o sentido
+
+{look at} é olhar, {look for} é procurar, {look after} é cuidar.
+>
+<en
+Many verbs call for a fixed preposition. It cannot be guessed, so learn it together with the verb.
+
+## Pairs to keep
+
+{believe in God}, {listen to me}, {wait for him}, {look at this}, {look for} "try to find", {ask for bread}, {think about}, {depend on} "need the support of", {thank you for}, {belong to} "be owned by".
+
+## No preposition
+
+{enter the house} "go into it", {answer me} "give me a reply", {obey God} "do what he says", {marry her} "become her husband", {need help}. We do not say {enter in the house} or {answer to me} in today's ordinary English.
+
+## The preposition in a question
+
+It stays at the end: {What are you looking for?}, {Who are you waiting for?}.
+
+## After the preposition
+
+If a verb follows, it takes {-ing}: {thank you for coming}. If a pronoun follows, use the object form: {wait for me}.
+
+## A new preposition, a new meaning
+
+{look at} is to turn one's eyes to something, {look for} is to try to find it, {look after} is to take care of it.
+>
+<es
+Muchos verbos piden una preposición fija. No siempre es la traducción de la nuestra, por eso se aprende junto con el verbo.
+
+## Pares para guardar
+
+{believe in God} «creer en Dios», {listen to me} «escúchame», {wait for him} «esperarlo», {look at this} «mirar esto», {look for} «buscar», {ask for bread} «pedir pan», {think about} «pensar en», {depend on} «depender de», {thank you for} «agradecer por», {belong to} «pertenecer a».
+
+## Sin preposición en inglés
+
+{enter the house} «entrar en la casa», {answer me} «respóndeme», {obey God} «obedecer a Dios», {marry her} «casarse con ella», {need help} «necesitar ayuda».
+
+## La preposición en la pregunta
+
+Va al final: {What are you looking for?} «¿Qué estás buscando?», {Who are you waiting for?} «¿A quién esperas?».
+
+## Después de la preposición
+
+Si viene un verbo, va en {-ing}: {thank you for coming} «gracias por venir». Si viene un pronombre, se usa la forma de objeto: {wait for me}.
+
+## Cambia la preposición, cambia el sentido
+
+{look at} es mirar, {look for} es buscar, {look after} es cuidar.
+>
+v believe in: crer em | to trust in; to hold that someone exists | creer en
+v listen: escutar | to pay attention to sound | escuchar
+v wait: esperar | to stay until something happens | esperar
+v look at: olhar para | to turn one's eyes to | mirar
+v ask for: pedir | to request | pedir
+v think: pensar | to use the mind | pensar
+v depend: depender | to need the support of | depender
+v thank: agradecer | to say one is grateful | agradecer
+v belong: pertencer | to be owned by | pertenecer
+v obey: obedecer | to do what one is told | obedecer
+v enter: entrar em | to go into | entrar en
+r Aprenda o verbo com a preposição: {listen to}, {wait for}, {depend on}. | Learn the verb with its preposition: {listen to}, {wait for}, {depend on}. | Aprende el verbo con su preposición: {listen to}, {wait for}, {depend on}.
+r {enter}, {answer}, {obey} e {marry} levam o objeto direto. | {enter}, {answer}, {obey} and {marry} take their object directly. | {enter}, {answer}, {obey} y {marry} llevan el objeto directo.
+r Preposição + verbo em {-ing}. | Preposition + verb in {-ing}. | Preposición + verbo en {-ing}.
+n Outras preposições na KJV | Other prepositions in the KJV | Otras preposiciones en la KJV :: A KJV diz {believe on} ao lado de {believe in}, e {wait on the LORD} «esperar no Senhor». Hoje, {wait on} costuma ser «servir à mesa», e «esperar» é {wait for}. | The KJV says {believe on} as well as {believe in}, and {wait on the LORD}, that is, to look to him with patience. Today {wait on} is often "to serve at table", and to stay until someone comes is {wait for}. | La KJV dice {believe on} junto a {believe in}, y {wait on the LORD} «esperar en el Señor». Hoy {wait on} suele ser «servir la mesa», y «esperar» es {wait for}.
+x ye believe in God, believe also in me [JHN.14.1] :: Credes em Deus, crede também em mim. | You trust in God; trust in me too. | Creéis en Dios, creed también en mí.
+x He that believeth on the Son hath everlasting life [JHN.3.36] :: Quem crê no Filho tem a vida eterna. | Whoever believes in the Son has eternal life. | El que cree en el Hijo tiene vida eterna.
+x Wait on the LORD: be of good courage [PSA.27.14] :: Espera no Senhor, tem bom ânimo. | Be patient and trust the Lord; be brave. | Espera en el Señor, ten buen ánimo.
+x She thanked him for helping her. :: Ela lhe agradeceu por ajudá-la. | He helped her, and she said thank you. | Ella le agradeció por ayudarla.
+t Verbo e preposição | Verb and preposition | Verbo y preposición
+h Inglês | English | Inglés || Sentido | Meaning | Sentido
+- listen to || escutar | pay attention to | escuchar
+- wait for || esperar | stay until … comes | esperar
+- depend on || depender de | need the support of | depender de
+- belong to || pertencer a | be owned by | pertenecer a
+- enter (sem preposição) | enter (no preposition) | enter (sin preposición) || entrar em | go into | entrar en
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Listen to me. ;; Listen me. ;; Listen at me to. :: {listen} pede {to} antes da pessoa. | {listen} needs {to} before the person. | {listen} pide {to} antes de la persona.
+_ Complete: «It depends ___ the weather» («Depende do tempo»). | Fill in: "It depends ___ the weather" (the weather decides it). Use the short, everyday word. | Completa: «It depends ___ the weather» («Depende del tiempo»). :: on :: Duas letras; não é a tradução de «de». | Two letters. | Dos letras; no es la traducción de «de». :: A preposição fixa de {depend} é {on}. | The fixed preposition of {depend} is {on}. | La preposición fija de {depend} es {on}.
+? {I am looking for my son} quer dizer que eu: | {I am looking for my son} means that I: | {I am looking for my son} quiere decir que yo: :: estou procurando meu filho | am trying to find my son | estoy buscando a mi hijo ;; estou olhando para meu filho | have my eyes on my son | estoy mirando a mi hijo ;; estou cuidando do meu filho | am taking care of my son | estoy cuidando a mi hijo :: {look for} é procurar; olhar é {look at}, e cuidar é {look after}. | {look for} is to try to find; seeing is {look at}, and caring is {look after}. | {look for} es buscar; mirar es {look at}, y cuidar es {look after}.
+& Ligue o verbo à preposição. | Match the verb with its preposition. | Une el verbo con su preposición. :: believe = in God ;; belong = to the teacher ;; wait = for the bus ;; depend = on your help :: São pares fixos: {believe in}, {belong to}, {wait for}, {depend on}. | These are fixed pairs: {believe in}, {belong to}, {wait for}, {depend on}. | Son pares fijos: {believe in}, {belong to}, {wait for}, {depend on}.
+
+# As formas do verbo | The forms of the verb | Las formas del verbo
+~ speak, speaks, spoke, spoken, speaking
+@ verbo
+% JHN.10.11, PSA.23.5, JHN.7.46
+<pt
+Quase todo verbo inglês tem até cinco formas. Com elas e os auxiliares se montam todos os tempos.
+
+## As cinco
+
+Base: {speak}. Com {-s}: {speaks}. Passado: {spoke}. Particípio, que vai com {have} e na passiva: {spoken}. Forma em {-ing}: {speaking}. Nos regulares, passado e particípio são iguais: {called}, {called}. {be} é o que tem mais formas.
+
+## Famílias de irregulares
+
+Três vogais diferentes: {sing}, {sang}, {sung} «cantar»; {begin}, {began}, {begun} «começar».
+
+Passado e particípio iguais: {bring}, {brought}, {brought} «trazer»; {keep}, {kept}, {kept} «guardar»; {find}, {found}, {found} «achar».
+
+As três iguais: {put}, {put}, {put} «pôr»; {let}, {let}, {let} «deixar».
+
+Particípio igual à base: {come}, {came}, {come}; {run}, {ran}, {run} «correr».
+
+Particípio em {-en} ou {-n}: {give}, {gave}, {given}; {know}, {knew}, {known}.
+
+## Escrever -ing
+
+O {e} mudo cai: {make}, {making}. {see} e {be} guardam o {e}: {seeing}, {being}. Uma vogal + uma consoante, com força no fim, dobra: {run}, {running}. {ie} vira {y}: {lie}, {lying}.
+>
+<en
+Most English verbs have up to five forms. With them and the helping verbs we build all the tenses.
+
+## The five
+
+Base: {speak}. With {-s}: {speaks}. Past: {spoke}. Participle, which goes with {have} and in the passive: {spoken}. Form in {-ing}: {speaking}. In regular verbs past and participle are the same: {called}, {called}. {be} is the verb with the most forms.
+
+## Families of irregular verbs
+
+Three different vowels: {sing}, {sang}, {sung}; {begin}, {began}, {begun} "start".
+
+Past and participle the same: {bring}, {brought}, {brought} "carry here"; {keep}, {kept}, {kept}; {find}, {found}, {found}.
+
+All three the same: {put}, {put}, {put}; {let}, {let}, {let} "allow".
+
+Participle the same as the base: {come}, {came}, {come}; {run}, {ran}, {run}.
+
+Participle in {-en} or {-n}: {give}, {gave}, {given}; {know}, {knew}, {known}.
+
+## Writing -ing
+
+A silent {e} drops: {make}, {making}. {see} and {be} keep their {e}: {seeing}, {being}. One vowel + one consonant, with the stress at the end, doubles: {run}, {running}. {ie} becomes {y}: {lie}, {lying}.
+>
+<es
+Casi todo verbo inglés tiene hasta cinco formas. Con ellas y los auxiliares se arman todos los tiempos.
+
+## Las cinco
+
+Base: {speak}. Con {-s}: {speaks}. Pasado: {spoke}. Participio, que va con {have} y en la pasiva: {spoken}. Forma en {-ing}: {speaking}. En los regulares, pasado y participio son iguales: {called}, {called}. {be} es el que tiene más formas.
+
+## Familias de irregulares
+
+Tres vocales distintas: {sing}, {sang}, {sung} «cantar»; {begin}, {began}, {begun} «empezar».
+
+Pasado y participio iguales: {bring}, {brought}, {brought} «traer»; {keep}, {kept}, {kept} «guardar»; {find}, {found}, {found} «encontrar».
+
+Las tres iguales: {put}, {put}, {put} «poner»; {let}, {let}, {let} «dejar».
+
+Participio igual a la base: {come}, {came}, {come}; {run}, {ran}, {run} «correr».
+
+Participio en {-en} o {-n}: {give}, {gave}, {given}; {know}, {knew}, {known}.
+
+## Escribir -ing
+
+La {e} muda cae: {make}, {making}. {see} y {be} guardan la {e}: {seeing}, {being}. Una vocal + una consonante, con la fuerza al final, se dobla: {run}, {running}. {ie} pasa a {y}: {lie}, {lying}.
+>
+v speak: falar | to say words, to talk | hablar
+v sing: cantar | to make music with the voice | cantar
+v begin: começar | to start | empezar
+v bring: trazer | to carry here | traer
+v keep: guardar | to hold on to | guardar
+v find: achar, encontrar | to discover, to come upon | encontrar
+v put: pôr | to place | poner
+v let: deixar | to allow | dejar
+v run: correr | to move fast on foot | correr
+v lie: deitar-se, jazer | to rest flat | acostarse, yacer
+r O passado vai sozinho: {he spoke}. Particípio pede auxiliar: {he has spoken}. | The past stands alone: {he spoke}. The participle needs a helping verb: {he has spoken}. | El pasado va solo: {he spoke}. El participio pide auxiliar: {he has spoken}.
+r Aprenda o irregular em três formas: {sing}, {sang}, {sung}. | Learn an irregular verb in three forms: {sing}, {sang}, {sung}. | Aprende el irregular en tres formas: {sing}, {sang}, {sung}.
+r {-ing}: cai o {e} mudo; dobra a consoante em {running}. | {-ing}: a silent {e} drops; the consonant doubles in {running}. | {-ing}: cae la {e} muda; se dobla la consonante en {running}.
+n Formas antigas de verbos | Older verb forms | Formas antiguas de verbos :: Na KJV, {-est} acompanha {thou} e {-eth} acompanha {he}, {she}, {it}, com qualquer verbo comum: {thou preparest}, {he giveth}. {spake} é {spoke}, {bare} é {bore} «deu à luz, carregou», e {gat} é {got}. | In the KJV, {-est} goes with {thou} and {-eth} with {he}, {she}, {it}, for any ordinary verb: {thou preparest}, {he giveth}. {spake} is {spoke}, {bare} is {bore} "gave birth to, carried", and {gat} is {got}. | En la KJV, {-est} acompaña a {thou} y {-eth} a {he}, {she}, {it}, con cualquier verbo común: {thou preparest}, {he giveth}. {spake} es {spoke}, {bare} es {bore} «dio a luz, cargó», y {gat} es {got}.
+x the good shepherd giveth his life for the sheep [JHN.10.11] :: O bom pastor dá a sua vida pelas ovelhas. | The good shepherd gives up his life to save the sheep. | El buen pastor da su vida por las ovejas.
+x Thou preparest a table before me [PSA.23.5] :: Preparas uma mesa diante de mim. | You make a meal ready for me. | Preparas una mesa delante de mí.
+x Never man spake like this man [JHN.7.46] :: Nunca homem algum falou como este homem. | No one has ever spoken like him. | Jamás hombre alguno habló como este hombre.
+x They have begun to sing. :: Eles começaram a cantar. | Their singing has started. | Ellos han empezado a cantar.
+t Irregulares por família | Irregular verbs by family | Irregulares por familia
+h Base || Passado | Past | Pasado || Particípio | Participle | Participio || -ing
+- sing || sang || sung || singing
+- bring || brought || brought || bringing
+- put || put || put || putting
+- run || ran || run || running
+- write || wrote || written || writing
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: She has sung. ;; She has sang. ;; She sung yesterday. :: Com {has} vai o particípio {sung}; sozinho, no passado, vai {sang}. | With {has} goes the participle {sung}; alone, in the past, goes {sang}. | Con {has} va el participio {sung}; solo, en pasado, va {sang}.
+_ Escreva a forma em -ing de {make}: ___ | Write the -ing form of {make}: ___ | Escribe la forma en -ing de {make}: ___ :: making :: A última letra não se pronuncia. | The last letter is silent. | La última letra no se pronuncia. :: O {e} mudo cai antes de {-ing}. | The silent {e} drops before {-ing}. | La {e} muda cae ante {-ing}.
+? Qual verbo tem as três formas iguais? | Which verb is the same in all three forms? | ¿Qué verbo tiene las tres formas iguales? :: put ;; run ;; keep :: {put}, {put}, {put}. Já {run} faz {ran} no passado, e {keep} faz {kept}. | {put}, {put}, {put}. But {run} has the past {ran}, and {keep} has {kept}. | {put}, {put}, {put}. En cambio {run} hace {ran} en pasado, y {keep} hace {kept}.
+& Ligue o passado ao particípio. | Match the past with the participle. | Une el pasado con el participio. :: began = begun ;; came = come ;; brought = brought ;; knew = known :: Em {come} o particípio volta à base; em {bring} ele é igual ao passado. | In {come} the participle goes back to the base; in {bring} it is the same as the past. | En {come} el participio vuelve a la base; en {bring} es igual al pasado.
+
+# Perguntar e responder | Asking and answering | Preguntar y responder
+~ Do you believe? Yes, I do. Who came?
+@ verbo
+% JHN.21.17, JHN.9.35, JHN.11.26-27
+<pt
+A pergunta inglesa pede um auxiliar antes do sujeito. A resposta curta usa o mesmo auxiliar.
+
+## Um auxiliar já presente
+
+Ele troca de lugar com o sujeito: {he is here} fica {Is he here?}; {they have come} fica {Have they come?}; {you can see} fica {Can you see?}.
+
+## Nenhum auxiliar
+
+Entra {do}, {does} ou {did}: {Do you believe?} «Você crê?», {Did he answer?} «Ele respondeu?». A palavra de pergunta vem antes de tudo: {Where do you live?}, {Why did he weep?} «Por que ele chorou?».
+
+## Quando se pergunta pelo sujeito
+
+Se {who} ou {what} é o sujeito, não entra {do}: {Who came?} «Quem veio?». Compare: {Who did you see?} «Quem você viu?», em que {who} é o objeto.
+
+## A resposta curta
+
+{Yes, I do.} {No, he didn't.} {Yes, they have.} Só «sim» pode soar seco. No português repetimos o verbo, «creio»; no inglês repete-se o auxiliar.
+
+## do para dar força
+
+{do} na afirmação reforça: {I do believe} «eu creio, sim».
+
+## Na KJV
+
+O verbo principal podia ir direto para a frente: {Lovest thou me?} é {Do you love me?}. As duas construções convivem no texto.
+>
+<en
+An English question needs a helping verb before the subject. The short answer uses the same helping verb.
+
+## A helping verb is already there
+
+It changes places with the subject: {he is here} becomes {Is he here?}; {they have come} becomes {Have they come?}; {you can see} becomes {Can you see?}.
+
+## No helping verb
+
+Bring in {do}, {does} or {did}: {Do you believe?}, {Did he answer?}. The question word comes before everything: {Where do you live?}, {Why did he weep?} "for what reason".
+
+## When we ask about the subject
+
+If {who} or {what} is the subject, {do} does not come in: {Who came?} "which person arrived". Compare {Who did you see?}, where {who} is the object.
+
+## The short answer
+
+{Yes, I do.} {No, he didn't.} {Yes, they have.} A bare "yes" can sound abrupt. We repeat the helping verb, not the main verb.
+
+## do for emphasis
+
+{do} in a statement gives it force: {I do believe} "I really believe, do not doubt it".
+
+## In the KJV
+
+The main verb could go straight to the front: {Lovest thou me?} is {Do you love me?}. Both patterns live side by side in the text.
+>
+<es
+La pregunta inglesa pide un auxiliar antes del sujeto. La respuesta corta usa el mismo auxiliar.
+
+## Ya hay un auxiliar
+
+Cambia de lugar con el sujeto: {he is here} queda {Is he here?}; {they have come} queda {Have they come?}; {you can see} queda {Can you see?}.
+
+## No hay auxiliar
+
+Entra {do}, {does} o {did}: {Do you believe?} «¿Crees?», {Did he answer?} «¿Él respondió?». La palabra de pregunta va antes de todo: {Where do you live?}, {Why did he weep?} «¿Por qué lloró?».
+
+## Cuando se pregunta por el sujeto
+
+Si {who} o {what} es el sujeto, no entra {do}: {Who came?} «¿Quién vino?». Compara: {Who did you see?} «¿A quién viste?», donde {who} es el objeto.
+
+## La respuesta corta
+
+{Yes, I do.} {No, he didn't.} {Yes, they have.} Un simple «sí» puede sonar seco. En inglés se repite el auxiliar, no el verbo principal.
+
+## do para dar fuerza
+
+{do} en la afirmación refuerza: {I do believe} «yo sí creo».
+
+## En la KJV
+
+El verbo principal podía ir directamente al frente: {Lovest thou me?} es {Do you love me?}. Las dos construcciones conviven en el texto.
+>
+v who: quem | which person | quién
+v what: o quê | which thing | qué
+v where: onde | in what place | dónde
+v when: quando | at what time | cuándo
+v why: por quê | for what reason | por qué
+v how: como | in what way | cómo
+v live: morar, viver | to have one's home; to be alive | vivir
+v yes: sim | word that agrees | sí
+v no: não | word that refuses or denies | no
+v grieve: entristecer | to make or be very sad | entristecer
+r Pergunta: auxiliar + sujeito + verbo. | Question: helping verb + subject + verb. | Pregunta: auxiliar + sujeto + verbo.
+r {Who came?}: quando {who} é o sujeito, sem {do}. | {Who came?}: when {who} is the subject, no {do}. | {Who came?}: cuando {who} es el sujeto, sin {do}.
+r Resposta curta: {yes} ou {no} + sujeito + auxiliar. | Short answer: {yes} or {no} + subject + helping verb. | Respuesta corta: {yes} o {no} + sujeto + auxiliar.
+n As duas formas na KJV | Both patterns in the KJV | Las dos formas en la KJV :: Em João 9:35 já aparece o auxiliar: {Dost thou believe on the Son of God?}, com {dost}, forma de {do} para {thou}. Em João 11:26 ele falta: {Believest thou this?}. | In John 9:35 the helping verb already appears: {Dost thou believe on the Son of God?}, with {dost}, the form of {do} for {thou}. In John 11:26 it is absent: {Believest thou this?}. | En Juan 9:35 ya aparece el auxiliar: {Dost thou believe on the Son of God?}, con {dost}, forma de {do} para {thou}. En Juan 11:26 falta: {Believest thou this?}.
+x Simon, son of Jonas, lovest thou me? [JHN.21.17] :: Simão, filho de Jonas, tu me amas? | Simon, do you love me? | Simón, hijo de Jonás, ¿me amas?
+x Dost thou believe on the Son of God? [JHN.9.35] :: Crês tu no Filho de Deus? | Do you believe in the Son of God? | ¿Crees tú en el Hijo de Dios?
+x Believest thou this? [JHN.11.26] :: Crês nisto? | Do you believe this? | ¿Crees esto?
+x Did they hear him? Yes, they did. :: Eles o ouviram? Ouviram, sim. | They were able to hear his words, and the answer says so. | ¿Lo oyeron? Sí, lo oyeron.
+t Pergunta e resposta curta | Question and short answer | Pregunta y respuesta corta
+h Pergunta | Question | Pregunta || Resposta sim | Answer: yes | Respuesta: sí || Resposta não | Answer: no | Respuesta: no
+- Do you know him? || Yes, I do. || No, I don't.
+- Does she live here? || Yes, she does. || No, she doesn't.
+- Did he come? || Yes, he did. || No, he didn't.
+- Is he here? || Yes, he is. || No, he isn't.
+- Have they gone? || Yes, they have. || No, they haven't.
+? Qual pergunta está certa no inglês de hoje? | Which question is right in today's English? | ¿Qué pregunta es correcta en el inglés de hoy? :: Where does he live? ;; Where lives he now? ;; Where does he lives? :: No inglês de hoje entra {does}, e {live} fica na forma base. | In today's English {does} comes in, and {live} stays in the base form. | En el inglés de hoy entra {does}, y {live} queda en la forma base.
+_ Complete: «Why ___ he weep?» («Por que ele chorou?»). | Fill in: "Why ___ he weep?" (you ask about yesterday). | Completa: «Why ___ he weep?» («¿Por qué lloró?»). :: did :: Auxiliar do passado simples. | The helping verb of the past simple. | Auxiliar del pasado simple. :: {weep} está na forma base, e o passado aparece em {did}. | {weep} is in the base form, and the past shows in {did}. | {weep} está en la forma base, y el pasado aparece en {did}.
+? Em {Who called you?}, {who} é: | In {Who called you?}, {who} is: | En {Who called you?}, {who} es: :: quem chamou | the one who called | quien llamó ;; quem foi chamado | the one who was called | quien fue llamado ;; o lugar da chamada | the place of the call | el lugar de la llamada :: Sem {did}, {who} é o sujeito e {you} é o objeto. | Without {did}, {who} is the subject and {you} is the object. | Sin {did}, {who} es el sujeto y {you} es el objeto.
+& Ligue a pergunta à resposta curta. | Match the question with its short answer. | Une la pregunta con su respuesta corta. :: Is he ill? = Yes, he is. ;; Has he eaten? = Yes, he has. ;; Can he walk? = Yes, he can. ;; Does he work? = Yes, he does. :: A resposta repete o auxiliar que abre a pergunta. | The answer repeats the helping verb that opens the question. | La respuesta repite el auxiliar que abre la pregunta.
+
+# Verbos que se separam | Verbs that split | Verbos que se separan
+~ turn off the light, turn it off
+@ verbo
+% JHN.11.39, JHN.2.19, JHN.10.18
+<pt
+Alguns pares de verbo + partícula deixam o objeto entrar no meio. Outros não.
+
+## Os separáveis
+
+Se o objeto é um nome, há duas ordens: {turn off the light} ou {turn the light off} «apagar a luz».
+
+Se o objeto é um pronome, ele vai no meio: {turn it off} «apague-a». A ordem {turn off it} está errada.
+
+São assim {put on}, {take off}, {pick up}, {take away} «levar embora», {give back} «devolver», {throw away} «jogar fora», {write down} «anotar».
+
+## Os que não se separam
+
+Em {look for}, {look after} e {get into}, a segunda palavra é preposição e o objeto vem depois dela, mesmo sendo pronome: {look after them} «cuide deles», {look for it}.
+
+## Sem objeto
+
+{get up}, {go on} e {sit down} não têm objeto: {he sat down} «ele se sentou».
+
+## Três palavras
+
+{look forward to} «aguardar com alegria», {put up with} «suportar», {get along with} «dar-se bem com». O objeto vai no fim: {we put up with it}. Em {look forward to}, o verbo seguinte vai em {-ing}: {I look forward to seeing you}.
+>
+<en
+Some pairs of verb + particle let the object come in the middle. Others do not.
+
+## The ones that split
+
+If the object is a noun, there are two orders: {turn off the light} or {turn the light off}.
+
+If the object is a pronoun, it goes in the middle: {turn it off}. The order {turn off it} is wrong.
+
+So it is with {put on}, {take off}, {pick up}, {take away} "remove", {give back} "return", {throw away} "get rid of", {write down} "put on paper".
+
+## The ones that do not split
+
+In {look for}, {look after} and {get into}, the second word is a preposition, and the object comes after it, even a pronoun: {look after them} "take care of them", {look for it}.
+
+## No object
+
+{get up}, {go on} and {sit down} have no object: {he sat down} "he took a seat".
+
+## Three words
+
+{look forward to} "wait for with joy", {put up with} "bear", {get along with} "be on good terms with". The object goes at the end: {we put up with it}. After {look forward to}, the next verb takes {-ing}: {I look forward to seeing you}.
+>
+<es
+Algunos pares de verbo + partícula dejan que el objeto entre en medio. Otros no.
+
+## Los separables
+
+Si el objeto es un nombre, hay dos órdenes: {turn off the light} o {turn the light off} «apagar la luz».
+
+Si el objeto es un pronombre, va en medio: {turn it off} «apágala». El orden {turn off it} es incorrecto.
+
+Así son {put on}, {take off}, {pick up}, {take away} «llevarse», {give back} «devolver», {throw away} «tirar», {write down} «anotar».
+
+## Los que no se separan
+
+En {look for}, {look after} y {get into}, la segunda palabra es preposición y el objeto va después de ella, aunque sea pronombre: {look after them} «cuídalos», {look for it}.
+
+## Sin objeto
+
+{get up}, {go on} y {sit down} no tienen objeto: {he sat down} «él se sentó».
+
+## Tres palabras
+
+{look forward to} «esperar con ilusión», {put up with} «soportar», {get along with} «llevarse bien con». El objeto va al final: {we put up with it}. En {look forward to}, el verbo siguiente va en {-ing}: {I look forward to seeing you}.
+>
+v turn off: apagar, desligar | to stop a light or machine | apagar
+v turn on: acender, ligar | to start a light or machine | encender
+v take away: levar embora, tirar | to remove | llevarse, quitar
+v pick up: apanhar | to lift from a surface | recoger
+v give back: devolver | to return something | devolver
+v throw away: jogar fora | to get rid of | tirar
+v write down: anotar | to put on paper | anotar
+v raise up: levantar, erguer | to lift, to make stand again | levantar
+v look forward to: aguardar com alegria | to wait for with joy | esperar con ilusión
+v stone: pedra | hard piece of rock | piedra
+r Nome: antes ou depois da partícula. Pronome: no meio. | Noun: before or after the particle. Pronoun: in the middle. | Nombre: antes o después de la partícula. Pronombre: en medio.
+r {look for} e {look after} não se separam: {look after them}. | {look for} and {look after} do not split: {look after them}. | {look for} y {look after} no se separan: {look after them}.
+r Três palavras: o objeto vai no fim. | Three words: the object goes at the end. | Tres palabras: el objeto va al final.
+n Na KJV também | In the KJV too | También en la KJV :: Em João 2:19 lemos {I will raise it up}: o pronome {it} está no meio, como hoje. Em João 11:39, {Take ye away the stone}, o nome vem depois da partícula, e {ye} é o sujeito da ordem. | In John 2:19 we read {I will raise it up}: the pronoun {it} stands in the middle, as today. In John 11:39, {Take ye away the stone}, the noun comes after the particle, and {ye} is the subject of the command. | En Juan 2:19 leemos {I will raise it up}: el pronombre {it} está en medio, como hoy. En Juan 11:39, {Take ye away the stone}, el nombre va después de la partícula, y {ye} es el sujeto de la orden.
+x Take ye away the stone [JHN.11.39] :: Tirai a pedra. | Remove the stone. | Quitad la piedra.
+x Destroy this temple, and in three days I will raise it up [JHN.2.19] :: Destruí este templo, e em três dias eu o levantarei. | Pull this temple down, and I will make it stand again in three days. | Destruid este templo, y en tres días lo levantaré.
+x but I lay it down of myself [JHN.10.18] :: Mas eu a dou por mim mesmo. | I give it up freely, by my own choice. | Sino que yo la doy por mí mismo.
+x Your coat is on the floor; pick it up. :: Seu casaco está no chão; apanhe-o. | Lift your coat from the floor. | Tu abrigo está en el suelo; recógelo.
+t Onde fica o objeto | Where the object goes | Dónde va el objeto
+h Tipo | Type | Tipo || Com nome | With a noun | Con nombre || Com pronome | With a pronoun | Con pronombre
+- separável | splits | separable || turn off the light, turn the light off || turn it off
+- não separável | does not split | no separable || look after the children || look after them
+- três palavras | three words | tres palabras || put up with the noise || put up with it
+? «Apague-a» (a luz) é: | The light is on. You tell someone to stop it: | «Apágala» (la luz) es: :: Turn it off. ;; Turn off it. ;; Turn off the it. :: O pronome fica entre o verbo e a partícula. | The pronoun stands between the verb and the particle. | El pronombre queda entre el verbo y la partícula.
+_ Complete: «Take your coat ___» («Tire o casaco»; contrário de {put on}). | Fill in: "Take your coat ___; it is warm here" (the opposite of {put on}). | Completa: «Take your coat ___» («Quítate el abrigo»; contrario de {put on}). :: off :: A partícula que indica retirar. | The particle that shows removal. | La partícula que indica retirar. :: {take off} é separável, e o nome {coat} pode ir no meio. | {take off} splits, and the noun {coat} can go in the middle. | {take off} es separable, y el nombre {coat} puede ir en medio.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: She looks after them. ;; She looks them after. ;; She looks after to them. :: Em {look after} o objeto vem depois da preposição. | In {look after} the object comes after the preposition. | En {look after} el objeto va después de la preposición.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: give back = devolver | return | devolver ;; write down = anotar | put on paper | anotar ;; throw away = jogar fora | get rid of | tirar ;; put up with = suportar | bear | soportar :: O sentido vem do conjunto, não de cada palavra. | The meaning comes from the whole, not from each word. | El sentido viene del conjunto, no de cada palabra.
+
+# Dois verbos juntos: to ou -ing | Two verbs together: to or -ing | Dos verbos juntos: to o -ing
+~ want to go, stop teaching, in order to save
+@ verbo
+% LUK.19.10, ACT.5.42, PHP.1.21
+<pt
+Quando um verbo segue outro, o segundo vai com {to} ou em {-ing}. Quem decide é o primeiro.
+
+## Com to
+
+{want} «querer», {hope} «esperar», {decide} «decidir», {promise} «prometer», {learn} «aprender», {need} «precisar»: {I want to pray} «quero orar», {he promised to come}.
+
+## Com -ing
+
+{enjoy} «gostar de», {finish} «terminar», {avoid} «evitar», {keep} no sentido de «continuar»: {they finished eating} «terminaram de comer». Também depois de preposição: {without speaking} «sem falar».
+
+## Os dois
+
+{begin}, {start} e {like} aceitam os dois com pouca diferença. Com {stop} o sentido muda: {he stopped talking} «parou de falar»; {he stopped to talk} «parou para falar».
+
+## Para quê
+
+{to} + forma base também diz a finalidade: {he came to save} «veio para salvar». Não se usa {for to} hoje.
+
+## Querer que alguém faça
+
+{want} + pessoa + {to}: {I want you to stay} «quero que você fique». O inglês não usa {that} aqui.
+
+## O verbo como sujeito
+
+A forma em {-ing} vale como nome: {Praying is good} «orar é bom».
+>
+<en
+When one verb follows another, the second takes {to} or {-ing}. The first verb decides.
+
+## With to
+
+{want}, {hope}, {decide} "make up one's mind", {promise}, {learn}, {need}: {I want to pray}, {he promised to come}.
+
+## With -ing
+
+{enjoy} "take pleasure in", {finish}, {avoid} "keep away from", {keep} in the sense of "continue": {they finished eating}. The same happens after a preposition: {without speaking}.
+
+## Both
+
+{begin}, {start} and {like} accept both, with little difference. With {stop} the meaning changes: {he stopped talking} "he became silent"; {he stopped to talk} "he stood still in order to talk".
+
+## For what purpose
+
+{to} + base form also tells the purpose: {he came to save} "saving was his aim". We do not use {for to} today.
+
+## Wanting someone to act
+
+{want} + person + {to}: {I want you to stay} "my wish is that you stay". English does not use {that} here.
+
+## The verb as a subject
+
+The form in {-ing} can work as a noun: {Praying is good}.
+>
+<es
+Cuando un verbo sigue a otro, el segundo va con {to} o en {-ing}. Quien decide es el primero.
+
+## Con to
+
+{want} «querer», {hope} «esperar», {decide} «decidir», {promise} «prometer», {learn} «aprender», {need} «necesitar»: {I want to pray} «quiero orar», {he promised to come}.
+
+## Con -ing
+
+{enjoy} «disfrutar», {finish} «terminar», {avoid} «evitar», {keep} en el sentido de «seguir»: {they finished eating} «terminaron de comer». También después de preposición: {without speaking} «sin hablar».
+
+## Los dos
+
+{begin}, {start} y {like} aceptan los dos con poca diferencia. Con {stop} cambia el sentido: {he stopped talking} «dejó de hablar»; {he stopped to talk} «se detuvo para hablar».
+
+## Para qué
+
+{to} + forma base también dice la finalidad: {he came to save} «vino para salvar». Hoy no se usa {for to}.
+
+## Querer que alguien haga
+
+{want} + persona + {to}: {I want you to stay} «quiero que te quedes». El inglés no usa {that} aquí.
+
+## El verbo como sujeto
+
+La forma en {-ing} vale como nombre: {Praying is good} «orar es bueno».
+>
+v want: querer | to wish for | querer
+v hope: esperar | to wish and trust that | esperar
+v decide: decidir | to make up one's mind | decidir
+v promise: prometer | to give one's word | prometer
+v enjoy: gostar de, desfrutar | to take pleasure in | disfrutar
+v finish: terminar | to bring to an end | terminar
+v avoid: evitar | to keep away from | evitar
+v stop: parar | to come to an end; to stand still | parar, dejar de
+v save: salvar | to rescue | salvar
+v lost=lose: perdido | that cannot be found | perdido
+v cease: cessar | to stop (formal) | cesar
+r {want}, {hope}, {decide}, {promise} + {to}. | {want}, {hope}, {decide}, {promise} + {to}. | {want}, {hope}, {decide}, {promise} + {to}.
+r {enjoy}, {finish}, {avoid} e preposições + {-ing}. | {enjoy}, {finish}, {avoid} and prepositions + {-ing}. | {enjoy}, {finish}, {avoid} y preposiciones + {-ing}.
+r «Quero que você…»: {I want you to} + forma base. | A wish about someone else: {I want you to} + base form. | «Quiero que tú…»: {I want you to} + forma base.
+n cease na KJV | cease in the KJV | cease en la KJV :: Em Atos 5:42, {they ceased not to teach} é «não cessavam de ensinar». No inglês de hoje: {they did not stop teaching}. | In Acts 5:42, {they ceased not to teach} means that they went on teaching. In today's English: {they did not stop teaching}. | En Hechos 5:42, {they ceased not to teach} es «no cesaban de enseñar». En el inglés de hoy: {they did not stop teaching}.
+x For the Son of man is come to seek and to save that which was lost [LUK.19.10] :: Porque o Filho do homem veio buscar e salvar o que se havia perdido. | The Son of man came in order to look for the lost and rescue them. | Porque el Hijo del hombre vino a buscar y a salvar lo que se había perdido.
+x they ceased not to teach and preach Jesus Christ [ACT.5.42] :: Não cessavam de ensinar e de pregar Jesus Cristo. | They went on teaching and preaching Jesus Christ. | No cesaban de enseñar y predicar a Jesucristo.
+x For to me to live is Christ, and to die is gain [PHP.1.21] :: Porque para mim o viver é Cristo, e o morrer é lucro. | For me, life means Christ, and death is profit. | Porque para mí el vivir es Cristo, y el morir es ganancia.
+x I want them to hear this. :: Quero que eles ouçam isto. | My wish is that they hear this. | Quiero que ellos oigan esto.
+t O segundo verbo | The second verb | El segundo verbo
+h Primeiro verbo | First verb | Primer verbo || Segundo | Second | Segundo || Exemplo | Example | Ejemplo
+- want, hope, decide || to || I hope to see you.
+- enjoy, finish, avoid || -ing || I enjoy reading.
+- begin, start, like || to, -ing || It began to rain. It began raining.
+- can, must, will || base || I must go.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: I want you to stay. ;; I want that you stay. ;; I want you staying to. :: {want} pede a pessoa e depois {to} + forma base. | {want} takes the person and then {to} + base form. | {want} pide a la persona y después {to} + forma base.
+_ Complete com {read}: «She enjoys ___» («Ela gosta de ler»). | Fill in with the right form of {read}: "She enjoys ___". | Completa con {read}: «She enjoys ___» («A ella le gusta leer»). :: reading :: Uma palavra só, sem {to}. | One word, without {to}. | Una sola palabra, sin {to}. :: {enjoy} pede o verbo seguinte em {-ing}. | {enjoy} takes the next verb in {-ing}. | {enjoy} pide el verbo siguiente en {-ing}.
+? {He stopped to talk} quer dizer que ele: | {He stopped to talk} means that he: | {He stopped to talk} quiere decir que él: :: parou a fim de falar | stood still in order to speak | se detuvo a fin de hablar ;; deixou de falar | became silent | dejó de hablar ;; falou sem parar | talked without a pause | habló sin parar :: {to talk} diz para que ele parou. Deixar de falar seria {stopped talking}. | {to talk} tells why he stopped. To become silent would be {stopped talking}. | {to talk} dice para qué se detuvo. Dejar de hablar sería {stopped talking}.
+& Ligue o começo ao fim. | Match the beginning with the end. | Une el comienzo con el final. :: She decided = to leave ;; She finished = eating ;; She must = go now :: {decide} pede {to}, {finish} pede {-ing}, e o modal pede a forma base. | {decide} takes {to}, {finish} takes {-ing}, and a modal takes the base form. | {decide} pide {to}, {finish} pide {-ing}, y el modal pide la forma base.
+
+# As conjunções | Conjunctions | Las conjunciones
+~ because, so, although, while
+@ con
+% 1JN.4.19, PSA.23.4, JHN.9.4
+<pt
+A conjunção liga frases e mostra a relação entre elas.
+
+## Causa e consequência
+
+{because} «porque» traz a causa: {he wept because he was sad}. {so} «por isso» traz a consequência: {he was sad, so he wept}. Antes de um nome usa-se {because of}: {because of the rain} «por causa da chuva».
+
+«Porque» na resposta é {because}; «por que» na pergunta é {why}.
+
+## Contraste
+
+{but} «mas», {although} e {though} «embora»: {although he was tired, he went on}. Uma conjunção basta, sem {but} na segunda parte. Antes de um nome usa-se {in spite of} «apesar de».
+
+## Tempo
+
+{when} «quando», {while} «enquanto», {before} «antes que», {after} «depois que», {until} «até que». Para o futuro, elas pedem o presente: {when he comes, I will tell him} «quando ele vier, eu lhe direi».
+
+## yet
+
+{yet} tem dois usos. Como conjunção, é «contudo»: {he was poor, yet he gave}. Como advérbio, é «ainda» em negações e perguntas: {not yet}.
+
+## Na KJV
+
+{for} liga muitas frases com o sentido de «pois, porque»: {for thou art with me}. Hoje, na conversa, se diz {because}.
+>
+<en
+A conjunction joins sentences and shows how they are related.
+
+## Cause and result
+
+{because} brings in the cause: {he wept because he was sad}. {so} brings in the result: {he was sad, so he wept}. Before a noun use {because of}: {because of the rain}.
+
+{why} asks for the cause, and {because} answers it.
+
+## Contrast
+
+{but}, {although} and {though} set two ideas against each other: {although he was tired, he went on} "he was tired, but this did not stop him". One conjunction is enough, with no {but} in the second part. Before a noun use {in spite of}.
+
+## Time
+
+{when}, {while} "during the time that", {before}, {after}, {until} "up to the time that". When they speak of the future, they take the present: {when he comes, I will tell him}.
+
+## yet
+
+{yet} has two uses. As a conjunction it is "but, even so": {he was poor, yet he gave}. As an adverb it is "up to now" in negatives and questions: {not yet}.
+
+## In the KJV
+
+{for} joins many sentences with the meaning "since, because": {for thou art with me}. In today's conversation we say {because}.
+>
+<es
+La conjunción une frases y muestra la relación entre ellas.
+
+## Causa y consecuencia
+
+{because} «porque» trae la causa: {he wept because he was sad}. {so} «por eso» trae la consecuencia: {he was sad, so he wept}. Ante un nombre se usa {because of}: {because of the rain} «a causa de la lluvia».
+
+«Porque» en la respuesta es {because}; «por qué» en la pregunta es {why}.
+
+## Contraste
+
+{but} «pero», {although} y {though} «aunque»: {although he was tired, he went on}. Basta una conjunción, sin {but} en la segunda parte. Ante un nombre se usa {in spite of} «a pesar de».
+
+## Tiempo
+
+{when} «cuando», {while} «mientras», {before} «antes de que», {after} «después de que», {until} «hasta que». Para el futuro piden el presente: {when he comes, I will tell him} «cuando venga, se lo diré».
+
+## yet
+
+{yet} tiene dos usos. Como conjunción es «sin embargo»: {he was poor, yet he gave}. Como adverbio es «todavía» en negaciones y preguntas: {not yet}.
+
+## En la KJV
+
+{for} une muchas frases con el sentido de «pues, porque»: {for thou art with me}. Hoy, en la conversación, se dice {because}.
+>
+v because: porque | for the reason that | porque
+v so: por isso | for that reason | por eso
+v but: mas | however | pero
+v although: embora | in spite of the fact that | aunque
+v though: embora, ainda que | although | aunque
+v while: enquanto | during the time that | mientras
+v before: antes que, antes de | earlier than | antes de (que)
+v after: depois que, depois de | later than | después de (que)
+v tired: cansado | needing rest | cansado
+v rain: chuva | water falling from the clouds | lluvia
+r {because} + frase; {because of} + nome. | {because} + sentence; {because of} + noun. | {because} + frase; {because of} + nombre.
+r {although} ou {but}: um só por frase. | {although} or {but}: one per sentence. | {although} o {but}: uno solo por frase.
+r Depois de {when}, {until}, {before} e {after}, o futuro se diz com o presente. | After {when}, {until}, {before} and {after}, the future is said with the present. | Tras {when}, {until}, {before} y {after}, el futuro se dice con el presente.
+n though e thought | though and thought | though y thought :: Não confunda {though} «embora» com {thought} «pensou, pensamento» nem com {through} «através de». A escrita é parecida; o som, não. | Do not mix up {though} "although" with {thought} "past of think" or {through} "from one side to the other". The spelling is similar; the sound is not. | No confundas {though} «aunque» con {thought} «pensó, pensamiento» ni con {through} «a través de». La escritura se parece; el sonido, no.
+x We love him, because he first loved us [1JN.4.19] :: Nós o amamos porque ele nos amou primeiro. | He loved us first, and that is why we love him. | Nosotros lo amamos porque él nos amó primero.
+x Yea, though I walk through the valley of the shadow of death, I will fear no evil [PSA.23.4] :: Ainda que eu ande pelo vale da sombra da morte, não temerei mal algum. | Even if I walk through the darkest valley, I will not be afraid. | Aunque ande por el valle de la sombra de muerte, no temeré mal alguno.
+x I must work the works of him that sent me, while it is day [JHN.9.4] :: É necessário que eu faça as obras daquele que me enviou, enquanto é dia. | As long as there is daylight, I have to do the work of the one who sent me. | Me es necesario hacer las obras del que me envió, mientras es de día.
+x Wait here until she comes. :: Espere aqui até que ela venha. | Do not leave before she arrives. | Espera aquí hasta que ella venga.
+t Pares que se confundem | Pairs that are easily mixed up | Pares que se confunden
+h Antes de frase | Before a sentence | Ante frase || Antes de nome | Before a noun | Ante nombre || Sentido | Meaning | Sentido
+- because it rained || because of the rain || causa | cause | causa
+- although it rained || in spite of the rain || contraste | contrast | contraste
+- while it rained || during the rain || tempo | time | tiempo
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Although he was tired, he went on. ;; Although he was tired, but he went on. ;; Because of he was tired, he slept. :: Com {although} não se usa {but}, e {because of} pede um nome. | {although} is not followed by {but}, and {because of} takes a noun. | Con {although} no se usa {but}, y {because of} pide un nombre.
+_ Complete: «He was ill, ___ he stayed at home» («Ele estava doente, por isso ficou em casa»). | Fill in with a two-letter word: "He was ill, ___ he stayed at home" (the second part is the result). | Completa: «He was ill, ___ he stayed at home» («Estaba enfermo, por eso se quedó en casa»). :: so :: Traz a consequência; duas letras. | It brings in the result. | Trae la consecuencia; dos letras. :: {so} apresenta a consequência; {because} apresentaria a causa. | {so} introduces the result; {because} would introduce the cause. | {so} presenta la consecuencia; {because} presentaría la causa.
+? «Quando ela vier, eu lhe direi» é: | She has not come yet. Which sentence is right? | «Cuando ella venga, se lo diré» es: :: When she comes, I will tell her. ;; When she will come, I will tell her. ;; When she will come, I tell her. :: Depois de {when}, o futuro se diz com o presente; {will} fica na outra parte. | After {when}, the future is said with the present; {will} stays in the other part. | Tras {when}, el futuro se dice con el presente; {will} queda en la otra parte.
+& Ligue a conjunção à ideia. | Match the conjunction with the idea. | Une la conjunción con la idea. :: because = causa | cause | causa ;; so = consequência | result | consecuencia ;; although = contraste | contrast | contraste ;; while = tempo | time | tiempo :: Cada conjunção mostra uma relação diferente entre as duas partes. | Each conjunction shows a different relation between the two parts. | Cada conjunción muestra una relación distinta entre las dos partes.
+
+# Números e quantidades | Numbers and amounts | Números y cantidades
+~ two thousand, the third day, all of them
+@ con
+% MAT.18.22, JHN.6.9, GEN.1.5
+<pt
+Os números respondem «quantos» e «em que ordem». Outras palavras falam do grupo todo ou de uma parte dele.
+
+## Contar
+
+{one}, {two}, {three} … {twelve}. De 13 a 19, {-teen}: {thirteen}. As dezenas, {-ty}: {thirty}. A força ajuda a distinguir: thirTEEN, THIRty. De 21 a 99 vai hífen: {twenty-one}.
+
+{hundred} «cem» e {thousand} «mil» ficam no singular depois de número: {two thousand people} «duas mil pessoas». Sem número exato, ganham {-s} e {of}: {thousands of people} «milhares de pessoas».
+
+## A ordem
+
+{first}, {second}, {third}; depois, em geral, {-th}: {fourth}, {sixth}. Fica {fifth} para {five} e {twelfth} para {twelve}. O dia do mês usa o ordinal: {on May 3rd}.
+
+## Vezes
+
+{once} «uma vez», {twice} «duas vezes»; depois, {three times}.
+
+## Partes de um grupo
+
+{both} «ambos» é para dois e pede plural: {both are here}. {each} e {every} «cada» pedem singular: {every day is new}.
+
+Com {all of}, {some of} e {none of}, o verbo olha para o nome que vem depois: {all of the water is good}, {all of the men are here}. Com {none of} + plural aceitam-se o singular, mais formal, e o plural: {none of them is here}, {none of them are here}.
+>
+<en
+Numbers answer "how many" and "in what order". Other words speak of the whole group or of a part of it.
+
+## Counting
+
+{one}, {two}, {three} … {twelve}. From 13 to 19, {-teen}: {thirteen}. The tens, {-ty}: {thirty}. The stress helps to tell them apart: thirTEEN, THIRty. From 21 to 99 there is a hyphen: {twenty-one}.
+
+{hundred} and {thousand} stay singular after a number: {two thousand people}. With no exact number, they take {-s} and {of}: {thousands of people} "a very large number".
+
+## Order
+
+{first}, {second}, {third}; after that, as a rule, {-th}: {fourth}, {sixth}. Note {fifth} for {five} and {twelfth} for {twelve}. The day of the month uses this form: {on May 3rd}.
+
+## Times
+
+{once} "one time", {twice} "two times"; after that, {three times}.
+
+## Parts of a group
+
+{both} is for two and takes a plural: {both are here}. {each} and {every} take a singular: {every day is new}.
+
+With {all of}, {some of} and {none of}, the verb looks at the noun that follows: {all of the water is good}, {all of the men are here}. With {none of} + plural, both the singular, more formal, and the plural are accepted: {none of them is here}, {none of them are here}.
+>
+<es
+Los números responden «cuántos» y «en qué orden». Otras palabras hablan de todo el grupo o de una parte.
+
+## Contar
+
+{one}, {two}, {three} … {twelve}. Del 13 al 19, {-teen}: {thirteen}. Las decenas, {-ty}: {thirty}. La fuerza ayuda a distinguir: thirTEEN, THIRty. Del 21 al 99 lleva guion: {twenty-one}.
+
+{hundred} «cien» y {thousand} «mil» quedan en singular después de número: {two thousand people} «dos mil personas». Sin número exacto ganan {-s} y {of}: {thousands of people} «miles de personas».
+
+## El orden
+
+{first}, {second}, {third}; después, en general, {-th}: {fourth}, {sixth}. Queda {fifth} para {five} y {twelfth} para {twelve}. El día del mes usa el ordinal: {on May 3rd}.
+
+## Veces
+
+{once} «una vez», {twice} «dos veces»; después, {three times}.
+
+## Partes de un grupo
+
+{both} «ambos» es para dos y pide plural: {both are here}. {each} y {every} «cada» piden singular: {every day is new}.
+
+Con {all of}, {some of} y {none of}, el verbo mira al nombre que sigue: {all of the water is good}, {all of the men are here}. Con {none of} + plural se aceptan el singular, más formal, y el plural: {none of them is here}, {none of them are here}.
+>
+v hundred: cem, cento | 100 | cien, ciento
+v thousand: mil | 1,000 | mil
+v second: segundo | number two in order | segundo
+v third: terceiro | number three in order | tercero
+v once: uma vez | one time | una vez
+v twice: duas vezes | two times | dos veces
+v both: ambos | the two together | ambos
+v each: cada (um) | every one, taken singly | cada (uno)
+v every: cada, todo | all, taken one by one | cada, todo
+v none: nenhum | not one | ninguno
+v half: metade | one of two equal parts | mitad
+r {two hundred}, {two thousand}, sem {-s}; {hundreds of}, {thousands of}, com {-s}. | {two hundred}, {two thousand}, without {-s}; {hundreds of}, {thousands of}, with {-s}. | {two hundred}, {two thousand}, sin {-s}; {hundreds of}, {thousands of}, con {-s}.
+r {each} e {every} + singular; {both} + plural. | {each} and {every} + singular; {both} + plural. | {each} y {every} + singular; {both} + plural.
+r Com {all of} e {some of}, o verbo concorda com o nome que segue. | With {all of} and {some of}, the verb agrees with the noun that follows. | Con {all of} y {some of}, el verbo concuerda con el nombre que sigue.
+n Números na KJV | Numbers in the KJV | Los números en la KJV :: {twain} é «dois», {thrice} é «três vezes», {ninety and nine} é {ninety-nine}. Em {seventy times seven} «setenta vezes sete», {times} já está no plural. | {twain} is {two}, {thrice} is {three times}, {ninety and nine} is {ninety-nine}. In {seventy times seven}, {times} is already plural. | {twain} es «dos», {thrice} es «tres veces», {ninety and nine} es {ninety-nine}. En {seventy times seven} «setenta veces siete», {times} ya está en plural.
+x I say not unto thee, Until seven times: but, Until seventy times seven [MAT.18.22] :: Não te digo até sete vezes, mas até setenta vezes sete. | I tell you not just seven times, but seventy times seven. | No te digo hasta siete veces, sino hasta setenta veces siete.
+x There is a lad here, which hath five barley loaves, and two small fishes [JHN.6.9] :: Está aqui um rapaz que tem cinco pães de cevada e dois peixinhos. | A boy here has five loaves and two little fish. | Hay aquí un muchacho que tiene cinco panes de cebada y dos pececillos.
+x And the evening and the morning were the first day [GEN.1.5] :: E a tarde e a manhã foram o primeiro dia. | Evening and morning made up day one. | Y la tarde y la mañana fueron el primer día.
+x Every house has a door. :: Toda casa tem uma porta. | There is no house without a door. | Toda casa tiene una puerta.
+t Cardinais e ordinais | Counting and order | Cardinales y ordinales
+h Número | Number | Número || Contar | Counting | Contar || Ordem | Order | Orden
+- 1 || one || first
+- 2 || two || second
+- 3 || three || third
+- 5 || five || fifth
+- 12 || twelve || twelfth
+- 20 || twenty || twentieth
+? Como se diz 2.000 pessoas? | How do you say 2,000 people? | ¿Cómo se dice 2000 personas? :: two thousand people ;; two thousands people ;; two thousands of people :: Depois de número exato, {thousand} fica no singular e sem {of}. | After an exact number, {thousand} stays singular and has no {of}. | Tras número exacto, {thousand} queda en singular y sin {of}.
+_ Escreva o ordinal de {three}: «the ___ day» («o terceiro dia»). | Write the form of {three} that shows order: "the ___ day". | Escribe el ordinal de {three}: «the ___ day» («el tercer día»). :: third :: É irregular: não basta juntar -th. | It is irregular: just adding -th is not enough. | Es irregular: no basta añadir -th. :: Os três primeiros são próprios: {first}, {second}, {third}. | The first three have their own forms: {first}, {second}, {third}. | Los tres primeros son propios: {first}, {second}, {third}.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: All of the water is good. ;; All of the water are good. ;; All of the men is good. :: O verbo concorda com o nome: {water} pede singular, {men} pede plural. | The verb agrees with the noun: {water} takes a singular, {men} takes a plural. | El verbo concuerda con el nombre: {water} pide singular, {men} pide plural.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: once = uma vez | one time | una vez ;; twice = duas vezes | two times | dos veces ;; both = os dois | the two together | los dos ;; half = metade | 50 per cent | mitad :: {twice} conta vezes, e {both} fala de duas pessoas ou coisas juntas. | {twice} counts times, and {both} speaks of two people or things together. | {twice} cuenta veces, y {both} habla de dos personas o cosas juntas.
+
+# A ordem da frase | The order of the sentence | El orden de la oración
+~ God so loved the world; give us bread; there was light
+@ sint
+% JHN.3.16, GEN.1.3, JHN.14.27
+<pt
+O inglês marca quem faz o quê pela ordem, não por terminações.
+
+## Sujeito, verbo, objeto
+
+{The father saw the son} e {the son saw the father} têm as mesmas palavras e sentidos opostos. Por isso a ordem é firme.
+
+## O resto da frase
+
+Lugar e tempo vão no fim, em geral nessa ordem: {he taught the people there every day}. O adjetivo vem antes do nome e não tem plural: {the good shepherds} «os bons pastores».
+
+## Dois objetos
+
+Com {give}, {tell}, {show} e {send}, há duas ordens: {give him bread} ou {give bread to him} «dar pão a ele».
+
+## Sujeito obrigatório
+
+Sem outro sujeito, entra {it}: {it is late} «é tarde», {it rained} «choveu». «Há» é {there is} ou {there are}, conforme o nome que segue: {there is a lad here}, {there are two men}. No passado, {there was} e {there were}.
+
+## Inversão
+
+No inglês de hoje, o auxiliar passa à frente em perguntas e depois de um negativo que abre a frase: {Never have I seen this} «nunca vi isto». A KJV inverte mais: {then spake Jesus}, {In him was life}. Procure o verbo e pergunte quem age.
+>
+<en
+English shows who does what by word order, not by endings.
+
+## Subject, verb, object
+
+{The father saw the son} and {the son saw the father} have the same words and opposite meanings. That is why the order is firm.
+
+## The rest of the sentence
+
+Place and time go at the end, usually in that order: {he taught the people there every day}. An adjective comes before the noun and has no plural: {the good shepherds}.
+
+## Two objects
+
+With {give}, {tell}, {show} and {send}, there are two orders: {give him bread} or {give bread to him}.
+
+## A subject is needed
+
+If there is no other subject, {it} comes in: {it is late}, {it rained}. To say that something exists, use {there is} or {there are}, according to the noun that follows: {there is a lad here} "a boy is here", {there are two men}. In the past, {there was} and {there were}.
+
+## Inversion
+
+In today's English the helping verb moves to the front in questions and after a negative word that opens the sentence: {Never have I seen this}. The KJV inverts more often: {then spake Jesus}, {In him was life}. Look for the verb and ask who acts.
+>
+<es
+El inglés marca quién hace qué por el orden, no por terminaciones.
+
+## Sujeto, verbo, objeto
+
+{The father saw the son} y {the son saw the father} tienen las mismas palabras y sentidos opuestos. Por eso el orden es firme.
+
+## El resto de la frase
+
+Lugar y tiempo van al final, en general en ese orden: {he taught the people there every day}. El adjetivo va antes del nombre y no tiene plural: {the good shepherds} «los buenos pastores».
+
+## Dos objetos
+
+Con {give}, {tell}, {show} y {send} hay dos órdenes: {give him bread} o {give bread to him} «darle pan».
+
+## Sujeto obligatorio
+
+Sin otro sujeto, entra {it}: {it is late} «es tarde», {it rained} «llovió». «Hay» es {there is} o {there are}, según el nombre que sigue: {there is a lad here}, {there are two men}. En pasado, {there was} y {there were}.
+
+## Inversión
+
+En el inglés de hoy, el auxiliar pasa al frente en preguntas y después de un negativo que abre la frase: {Never have I seen this} «nunca he visto esto». La KJV invierte más: {then spake Jesus}, {In him was life}. Busca el verbo y pregunta quién actúa.
+>
+v world: mundo | the earth and its people | mundo
+v father: pai | male parent | padre
+v son: filho | male child | hijo
+v show: mostrar | to let someone see | mostrar
+v send: enviar | to cause to go | enviar
+v lad: rapaz | boy | muchacho
+v good: bom | of high quality; kind | bueno
+v peace: paz | calm, absence of war | paz
+v there: ali; em {there is}, «há» | in that place; with be, shows existence | allí; en {there is}, «hay»
+v leave: deixar | to let something remain | dejar
+r Sujeito + verbo + objeto + lugar + tempo. | Subject + verb + object + place + time. | Sujeto + verbo + objeto + lugar + tiempo.
+r Adjetivo antes do nome, sem plural: {good men}. | Adjective before the noun, with no plural: {good men}. | Adjetivo antes del nombre, sin plural: {good men}.
+r «Há»: {there is} + singular, {there are} + plural. | Existence: {there is} + singular, {there are} + plural. | «Hay»: {there is} + singular, {there are} + plural.
+n have não é «há» | have is not used for existence | have no es «hay» :: Em português do Brasil dizemos «tem um homem aqui». Em inglês não se usa {have} nesse caso: {there is a man here}. | {have} needs an owner: {the house has two doors}. To say that something exists somewhere, use {there}: {there are two doors}. | {have} pide un dueño: {the house has two doors} «la casa tiene dos puertas». Para decir que algo existe se usa {there}: {there are two doors} «hay dos puertas».
+x For God so loved the world, that he gave his only begotten Son [JHN.3.16] :: Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito. | God loved the world so much that he gave his one and only Son. | Porque de tal manera amó Dios al mundo, que dio a su Hijo unigénito.
+x And God said, Let there be light: and there was light [GEN.1.3] :: E disse Deus: haja luz. E houve luz. | God told light to exist, and it did. | Y dijo Dios: haya luz. Y hubo luz.
+x Peace I leave with you, my peace I give unto you [JHN.14.27] :: Deixo-vos a paz, a minha paz vos dou. | I leave you peace; I give you my own peace. | La paz os dejo, mi paz os doy.
+x She sent them a letter yesterday. :: Ela lhes enviou uma carta ontem. | A letter went from her to them the day before today. | Ella les envió una carta ayer.
+t A frase em ordem | The sentence in order | La frase en orden
+h Sujeito | Subject | Sujeto || Verbo | Verb | Verbo || Objeto | Object | Objeto || Lugar | Place | Lugar || Tempo | Time | Tiempo
+- he || taught || the people || there || every day
+- they || took || the bread || home || yesterday
+- we || will read || the Psalm || in church || on Sunday
+? Qual frase está na ordem certa? | Which sentence is in the right order? | ¿Qué frase está en el orden correcto? :: She read the letter at home yesterday. ;; She read at home yesterday the letter. ;; Read she the letter yesterday at home. :: O objeto fica junto do verbo; lugar e tempo vão no fim. | The object stays next to the verb; place and time go at the end. | El objeto queda junto al verbo; lugar y tiempo van al final.
+_ Complete: «There ___ two men at the door» («Há dois homens à porta», agora). | Fill in with a form of {be}: "There ___ two men at the door" (now). | Completa: «There ___ two men at the door» («Hay dos hombres a la puerta», ahora). :: are :: {be} no presente; veja o número do nome. | Present tense; look at the number of the noun. | {be} en presente; mira el número del nombre. :: O verbo concorda com {two men}, que é plural. | The verb agrees with {two men}, which is plural. | El verbo concuerda con {two men}, que es plural.
+? Em {Peace I leave with you}, o sujeito é: | In {Peace I leave with you}, the subject is: | En {Peace I leave with you}, el sujeto es: :: I ;; peace ;; you :: {Peace} é o objeto, posto na frente para dar destaque. Na ordem comum: {I leave peace with you}. | {Peace} is the object, placed first for emphasis. In the usual order: {I leave peace with you}. | {Peace} es el objeto, puesto al frente para destacarlo. En el orden común: {I leave peace with you}.
+& Ligue duas frases de mesmo sentido. | Match two sentences with the same meaning. | Une dos frases con el mismo sentido. :: Give him bread. = Give bread to him. ;; Tell us the truth. = Tell the truth to us. ;; Send me a letter. = Send a letter to me. :: A pessoa pode vir logo depois do verbo, sem {to}, ou no fim, com {to}. | The person can come right after the verb, without {to}, or at the end, with {to}. | La persona puede ir justo después del verbo, sin {to}, o al final, con {to}.
+
+# Leitura: a tempestade, Marcos 4:35-41 | Reading: the storm, Mark 4:35-41 | Lectura: la tempestad, Marcos 4:35-41
+~ Peace, be still; there was a great calm
+@ leit
+% MRK.4.35-41
+<pt
+Esta cena curta reúne quase tudo o que vimos. Leia primeiro na KJV e depois veja os pontos abaixo.
+
+## Versículos 35 e 36
+
+{when the even was come}: {even} é «tarde, anoitecer», e {was come} é perfeito com {be}, hoje {had come}. {he saith} é presente usado para narrar. {Let us pass over} é convite: «passemos». {had sent away} é perfeito passado: primeiro despediram a multidão, depois partiram.
+
+## Versículos 37 e 38
+
+{there arose a great storm}: {there} abre a frase, e o sujeito {a great storm} vem depois do verbo. {arose} é passado de {arise}. {asleep} é adjetivo, «adormecido». {carest thou not that we perish?} é hoje {don't you care that we are perishing?}.
+
+## Versículo 39
+
+{Peace, be still} fala ao mar com {be} na forma base: é uma ordem. {ceased} «cessou» é regular. {a great calm} leva {a} porque é algo novo na história.
+
+## Versículos 40 e 41
+
+{Why are ye so fearful?} já tem a ordem de hoje: {be} antes do sujeito. {What manner of man is this} é «que tipo de homem é este». Repare em {the wind and the sea obey him}: dois sujeitos, verbo no plural, e {obey} sem preposição.
+>
+<en
+This short scene brings together almost everything we have seen. Read it first in the KJV and then look at the points below.
+
+## Verses 35 and 36
+
+{when the even was come}: {even} is "evening", and {was come} is a perfect with {be}, today {had come}. {he saith} is a present used to tell a story. {Let us pass over} is an invitation: "let's cross". {had sent away} is past perfect: first they sent the crowd off, then they left.
+
+## Verses 37 and 38
+
+{there arose a great storm}: {there} opens the sentence, and the subject {a great storm} comes after the verb. {arose} is the past of {arise}. {asleep} is an adjective, "sleeping". {carest thou not that we perish?} is today {don't you care that we are perishing?}.
+
+## Verse 39
+
+{Peace, be still} speaks to the sea with {be} in the base form: it is a command. {ceased} "stopped" is regular. {a great calm} takes {a} because it is something new in the story.
+
+## Verses 40 and 41
+
+{Why are ye so fearful?} already has today's order: {be} before the subject. {What manner of man is this} is "what kind of man is this". Notice {the wind and the sea obey him}: two subjects, a plural verb, and {obey} with no preposition.
+>
+<es
+Esta escena corta reúne casi todo lo que hemos visto. Lee primero en la KJV y después mira los puntos siguientes.
+
+## Versículos 35 y 36
+
+{when the even was come}: {even} es «tarde, anochecer», y {was come} es perfecto con {be}, hoy {had come}. {he saith} es un presente usado para narrar. {Let us pass over} es una invitación: «pasemos». {had sent away} es perfecto pasado: primero despidieron a la multitud, después partieron.
+
+## Versículos 37 y 38
+
+{there arose a great storm}: {there} abre la frase, y el sujeto {a great storm} va después del verbo. {arose} es el pasado de {arise}. {asleep} es adjetivo, «dormido». {carest thou not that we perish?} es hoy {don't you care that we are perishing?}.
+
+## Versículo 39
+
+{Peace, be still} habla al mar con {be} en la forma base: es una orden. {ceased} «cesó» es regular. {a great calm} lleva {a} porque es algo nuevo en la historia.
+
+## Versículos 40 y 41
+
+{Why are ye so fearful?} ya tiene el orden de hoy: {be} antes del sujeto. {What manner of man is this} es «qué clase de hombre es este». Fíjate en {the wind and the sea obey him}: dos sujetos, verbo en plural, y {obey} sin preposición.
+>
+v storm: tempestade | violent wind and rain | tempestad
+v wind: vento | moving air | viento
+v wave: onda | moving ridge of water | ola
+v sea: mar | large body of salt water | mar
+v ship: barco, navio | large boat | barco, nave
+v asleep: adormecido | sleeping | dormido
+v perish: perecer | to die, to be destroyed | perecer
+v arose=arise: levantou-se, surgiu | got up; came into being | se levantó, surgió
+v rebuke: repreender | to speak sharply to | reprender
+v calm: calmaria | stillness | calma, bonanza
+v fearful: medroso | full of fear | temeroso
+v still: quieto | without movement or sound | quieto
+r {was come} na KJV é hoje {had come}. | {was come} in the KJV is today {had come}. | {was come} en la KJV es hoy {had come}.
+r {there} + verbo + sujeito apresenta algo novo na cena. | {there} + verb + subject brings something new into the scene. | {there} + verbo + sujeto presenta algo nuevo en la escena.
+r Dois sujeitos com {and} pedem verbo no plural: {the wind and the sea obey}. | Two subjects joined by {and} take a plural verb: {the wind and the sea obey}. | Dos sujetos unidos por {and} piden verbo en plural: {the wind and the sea obey}.
+n Dois sentidos de still | Two meanings of still | Dos sentidos de still :: Em {be still}, {still} é adjetivo: «quieto». Em {he is still here}, é advérbio: «ainda». O contexto decide. | In {be still}, {still} is an adjective: "quiet, not moving". In {he is still here}, it is an adverb: "even now". The context decides. | En {be still}, {still} es adjetivo: «quieto». En {he is still here}, es adverbio: «todavía». El contexto decide.
+x And there arose a great storm of wind, and the waves beat into the ship [MRK.4.37] :: E levantou-se uma grande tempestade de vento, e as ondas se lançavam para dentro do barco. | A violent wind came up, and water was coming into the boat. | Y se levantó una gran tempestad de viento, y las olas entraban en la barca.
+x Master, carest thou not that we perish? [MRK.4.38] :: Mestre, não te importa que pereçamos? | Teacher, does it not matter to you that we are dying? | Maestro, ¿no te importa que perezcamos?
+x And the wind ceased, and there was a great calm [MRK.4.39] :: E o vento cessou, e houve grande calmaria. | The wind stopped, and everything became very quiet. | Y cesó el viento, y hubo gran bonanza.
+x What manner of man is this, that even the wind and the sea obey him? [MRK.4.41] :: Que homem é este, que até o vento e o mar lhe obedecem? | Who can this man be, if even wind and sea do what he says? | ¿Qué clase de hombre es este, que aun el viento y el mar le obedecen?
+t Da KJV ao inglês de hoje | From the KJV to today's English | De la KJV al inglés de hoy
+h KJV || Hoje | Today | Hoy
+- when the even was come || when evening had come
+- he saith unto them || he says to them
+- carest thou not? || don't you care?
+- why are ye so fearful? || why are you so afraid?
+- ye have no faith || you have no faith
+? Em {there arose a great storm}, o sujeito é: | In {there arose a great storm}, the subject is: | En {there arose a great storm}, el sujeto es: :: a great storm ;; there ;; arose :: {there} só abre a frase; quem surgiu foi a tempestade. | {there} just opens the sentence; what came up was the storm. | {there} solo abre la frase; lo que surgió fue la tempestad.
+_ Escreva com o verbo de hoje: «he ___ to them» (KJV: {he saith unto them}). | Write it with today's verb: "he ___ to them" (KJV: {he saith unto them}). | Escríbelo con el verbo de hoy: «he ___ to them» (KJV: {he saith unto them}). :: says :: Mantenha o presente, com a terminação atual. | Keep the present, with today's ending. | Mantén el presente, con la terminación actual. :: {saith} é o presente antigo de {say} para {he}; hoje é {says}. | {saith} is the older present of {say} for {he}; today it is {says}. | {saith} es el presente antiguo de {say} para {he}; hoy es {says}.
+? Em {Peace, be still}, a palavra {still} é: | In {Peace, be still}, the word {still} is: | En {Peace, be still}, la palabra {still} es: :: «quieto» | "quiet, not moving" | «quieto» ;; «ainda» | "even now" | «todavía» ;; «mesmo assim» | "in spite of that" | «aun así» :: Depois de {be}, na ordem ao mar, {still} é adjetivo. | After {be}, in the command to the sea, {still} is an adjective. | Después de {be}, en la orden al mar, {still} es adjetivo.
+& Ligue a forma ao seu nome. | Match the form with its name. | Une la forma con su nombre. :: had sent away = perfeito passado | past perfect | perfecto pasado ;; ceased = passado simples | past simple | pasado simple ;; be still = ordem | command | orden ;; they obey = presente | present | presente :: {had} + particípio olha para antes; {-ed} conta o fato; a forma base sem sujeito manda; {obey}, com sujeito plural, é presente. | {had} + participle looks further back; {-ed} tells the event; the base form without a subject commands; {obey}, with a plural subject, is present. | {had} + participio mira hacia antes; {-ed} cuenta el hecho; la forma base sin sujeto manda; {obey}, con sujeto plural, es presente.

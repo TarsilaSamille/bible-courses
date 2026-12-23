@@ -2,111 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Tempos perfeito'),
-  subtitle: T('have seen, had seen — relação com o presente'),
+  title: T('O perfeito'),
+  subtitle: T('I have seen, he had seen'),
   section: T('O verbo'),
-  body: C(`## O presente perfeito
+  bibleRef: ['JHN.14.9', 'ROM.3.23', '2TI.4.7'],
+  body: C(`O perfeito liga um fato passado a outro momento. Forma-se com {have} + particípio.
 
-O presente perfeito combina um passado com relevância presente: {I have read the book} pode indicar conhecimento ou experiência atual. A ação está concluída, mas o momento que interessa é agora. Também acumula experiência: {She has visited Rome}.
+## O perfeito presente
 
-Normalmente, não pode acompanhar um tempo passado já fechado: não {I have seen him yesterday}. Use {I saw him yesterday}. No entanto, {has gone} pode descrever um resultado de destino: {He has gone to Paris} pode significar que ele está lá ou não voltará.
+{I have seen the Lord} «eu vi o Senhor»: o fato é passado, mas importa agora. Não se diz quando. Com {he}, {she} e {it}, usa-se {has}: {he has come} «ele veio».
 
-## Presente e passado perfeito
+Se há um momento terminado, como {yesterday} «ontem», usa-se o passado simples: {I saw him yesterday}.
 
-O passado perfeito coloca um acontecimento antes de outro: {When I arrived, he had left}. O inglês também usa {was/were} + particípio: {It was written}. Isso é especialmente importante no inglês bíblico, em que o tempo costuma seguir a lógica e o discurso mais do que uma linha do tempo rígida.
+O português diz «vi» nos dois casos. E cuidado: {I have seen} não é «tenho visto», que em português indica repetição.
 
-João 19:30, {It is finished}, e 2 Timóteo 4:7, {I have fought the good fight}, devem ser traduzidos sem forçar suas formas para um único tempo português. O contexto distingue estado resultante, experiência acumulada e aspecto narrativo.`),
+## Algo que continua
+
+Com {for} «há, durante» ou {since} «desde», o perfeito diz que algo ainda dura: {I have lived here for ten years} «moro aqui há dez anos». O português usa o presente; o inglês, não.
+
+## O perfeito passado
+
+{had} + particípio fala do que aconteceu antes de outro fato passado: {when he came, they had gone} «quando ele chegou, eles já tinham ido».
+
+## been e gone
+
+{he has gone to Rome}: foi e está lá. {he has been to Rome}: foi e voltou.`),
   vocab: [
-    V('has seen', 'see', 'tem visto'),
-    V('have believed', 'believe', 'temos crido'),
-    V('had gone', 'go', 'tinha ido'),
-    V('is finished', 'finish', 'está consumado'),
+    V('seen', 'see', 'visto'),
+    V('gone', 'go', 'ido'),
+    V('been', 'be', 'sido, estado'),
+    V('kept', 'keep', 'guardado'),
+    V('fought', 'fight', 'combatido'),
+    V('since', 'since', 'desde'),
+    V('for', 'for', 'há, durante'),
     V('yesterday', 'yesterday', 'ontem'),
-    V('experience', 'experience', 'experiência'),
-    V('result', 'result', 'resultado'),
-    V('already', 'already', 'já'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual frase é natural?'),
-    options: [
-      T('I have seen him yesterday'),
-      T('I saw him yesterday'),
-      T('I did saw him yesterday'),
-      T('I have saw him yesterday'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T("Complete: 'When she arrived, he ___ (leave).'"),
-      answer: 'had left',
-    },
-    {
-      kind: 'match',
-      prompt: T('Relacione forma e particípio.'),
-      pairs: [
-        { a: 'speak', b: 'spoken' },
-        { a: 'say', b: 'said' },
-        { a: 'write', b: 'written' },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('O que normalmente bloqueia o presente perfeito com yesterday?'),
-      options: [
-        T('A ausência de artigo'),
-        T('Um tempo passado já fechado'),
-        T('O uso de was'),
-        T('A negação'),
-      ],
-      answer: 1,
-    },
+    V('sin', 'sin', 'pecar'),
+    V('faith', 'faith', 'fé'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Use presente perfeito for a situation bearing on now: I have lost my keys. Use simple past for a completed time: I lost them yesterday.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'O passado perfeito não significa apenas passado: ele mede uma relação de anterioridade dentro de uma narrativa passada.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'O participio não é o mesmo que o passado: speak/spoken, say/said. Aprenda os dois quando forem diferentes.',
-      ),
-    },
+    { n: '1', text: T('Perfeito: {have} ou {has} + particípio.') },
+    { n: '2', text: T('Momento terminado ({yesterday}) pede passado simples.') },
+    { n: '3', text: T('{for} + duração, {since} + ponto de partida.') },
   ],
   notes: [
-    {
-      label: T('Cuidado:'),
-      text: T(
-        "Não presuma que 'perfect' significa 'perfeito' em português: a função é discursiva.",
-      ),
-    },
+    { label: T('is risen, is come'), text: T('Na KJV, verbos de movimento ou mudança podem usar {be} no perfeito: {The Lord is risen}. Hoje se diz {has risen}. O sentido é «ressuscitou».') },
   ],
   examples: [
-    { text: '{I have believed}', gloss: T('tenho crido — experiência/estado atual') },
-    { text: '{When I came, he had gone}', gloss: T('quando cheguei, ele já fora') },
-    { text: '{It is finished}', gloss: T('está consumado — estado resultante') },
+    { text: 'he that hath seen me hath seen the Father', gloss: T('Quem me viu, viu o Pai.') },
+    { text: 'For all have sinned', gloss: T('Porque todos pecaram.') },
+    { text: 'I have finished my course, I have kept the faith', gloss: T('Terminei a minha carreira, guardei a fé.') },
+    { text: 'She had prayed before they came.', gloss: T('Ela tinha orado antes de eles chegarem.') },
   ],
   tables: [
-    {
-      caption: T('Escolha do tempo'),
-      head: [T('Situação'), T('Forma'), T('Valor')],
-      rows: [
-        [T('ontem'), '{saw}', T('passado fechado')],
-        [T('experiência/resultado'), '{have seen}', T('presente relevante')],
-        [T('passado anterior'), '{had seen}', T('perspectiva passada')],
-      ],
-    },
+    { caption: T('Passado, perfeito e perfeito passado'), head: [T('Tempo'), T('Forma'), T('Quando')], rows: [[T('passado simples'), 'I saw', T('momento terminado')], [T('perfeito presente'), 'I have seen', T('passado que importa agora')], [T('perfeito passado'), 'I had seen', T('antes de outro passado')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('I have seen him yesterday.'), T('I have saw him yesterday.'), T('I saw him yesterday.')], answer: 2, explanation: T('{yesterday} é um momento terminado e pede o passado simples.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com {see}: «I have ___ the light» («Eu vi a luz»).'), answer: 'seen', hint: T('Depois de {have} vem o particípio.'), explanation: T('{saw} é o passado simples; o particípio que acompanha {have} é {seen}.') },
+    { kind: 'choose', prompt: T('{He has gone to Rome} significa que ele:'), options: [T('foi e já voltou'), T('irá um dia'), T('foi e está lá')], answer: 2, explanation: T('{gone} diz que a pessoa partiu; para quem voltou, usa-se {been}.') },
+    { kind: 'match', prompt: T('Ligue o começo ao fim.'), pairs: [{ a: 'He has lived here', b: 'since last year' }, { a: 'He moved here', b: 'in 2010' }, { a: 'He had lived there', b: 'before he moved here' }], answer: [0, 1, 2], explanation: T('{since} acompanha o que ainda dura, {in 2010} é momento terminado, e {had} fala do que veio antes.') },
   ],
 };

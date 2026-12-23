@@ -2,178 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 26,
-  title: T('O verbo: phrasal verbs e a partícula separável'),
-  subtitle: T('turn off the light, turn the light off — o que se separa'),
+  title: T('Verbos que se separam'),
+  subtitle: T('turn off the light, turn it off'),
   section: T('O verbo'),
-  body: C(`## A partícula pode andar
+  bibleRef: ['JHN.11.39', 'JHN.2.19', 'JHN.10.18'],
+  body: C(`Alguns pares de verbo + partícula deixam o objeto entrar no meio. Outros não.
 
-Um phrasal verb é verbo mais partícula, e a partícula pode ocupar três posições. Com objeto nomeado, a forma mais comum deixa a partícula colada no verbo: {turn off the light}. A segunda põe a partícula no fim: {turn the light off}. Com pronome, só há uma posição possível: {turn it off}, porque o pronome tem de vir logo depois do verbo.
+## Os separáveis
 
-Com gerúndio, a partícula volta para depois do verbo: {turning the light off} e não {turning off the light}. Quem escreve {turning off the light} produz uma frase ambígua, em que o gerúndio pode estar modando a luz.
+Se o objeto é um nome, há duas ordens: {turn off the light} ou {turn the light off} «apagar a luz».
 
-A regra prática cabe numa linha: **verbo, partícula, objeto**. Quando o objeto é um pronome, ele vai para o meio.
+Se o objeto é um pronome, ele vai no meio: {turn it off} «apague-a». A ordem {turn off it} está errada.
 
-## A lista curta dos que não se separam
+São assim {put on}, {take off}, {pick up}, {take away} «levar embora», {give back} «devolver», {throw away} «jogar fora», {write down} «anotar».
 
-Há phrasal verbs em que a partícula **nunca** sai do lugar, e {look after} é o exemplo mais conhecido. {I look after the dog} está certo e {I look the dog after} está errado.
+## Os que não se separam
 
-A razão é que essas partículas funcionam como preposição, e uma preposição não se separa do verbo. É por isso que a lista é curta: {look after}, {look into}, {get on with}, {put up with}, {cope with}, {run out of}, {stand by}, {take after}.
+Em {look for}, {look after} e {get into}, a segunda palavra é preposição e o objeto vem depois dela, mesmo sendo pronome: {look after them} «cuide deles», {look for it}.
 
-O teste para descobrir se uma unidade separa ou não é simples: forme a frase com um pronome depois do verbo. {turn it off} funciona e prova que {turn off} separa; {look it after} não funciona e prova que {look after} não separa.
+## Sem objeto
 
-## A partícula e o que ela acrescenta
+{get up}, {go on} e {sit down} não têm objeto: {he sat down} «ele se sentou».
 
-A partícula quase nunca significa apenas "para algum lugar". {On} é apoio e contato, {off} é retirada, {out} é para fora ou conclusão, {up} é para cima ou aumento, {down} é para baixo ou diminuição, {away} é afastamento, {back} é retorno.
+## Três palavras
 
-O valor muda com o verbo, e é por isso que a unidade se aprende inteira. {Give up} é desistir, {give in} é ceder, {give out} é distribuir ou esgotar, {give away} é dar de presente ou denunciar: quatro partículas e quatro verbos.
-
-## O que a KJV faz com partícula
-
-A KJV usa phrasal verbs com frequência e sem pedir licença: {he shall take up serpents}, {put on the armour of righteousness}, {put off anger}, {let not your hands be slack}.
-
-Marcos 16:18 traz {take up} no sentido de pegar para cima, que é o sentido original e quase o único de {take up}: levantar algo do chão. O sentido moderno de "compreender" ({I take up your offer}) é muito posterior e não aparece no texto bíblico.
-
-O mesmo vale para {put on}: em Romanos 13:14 é vestir, metaforicamente vestir a armadura, e não colocar algo sobre outra coisa.`),
+{look forward to} «aguardar com alegria», {put up with} «suportar», {get along with} «dar-se bem com». O objeto vai no fim: {we put up with it}. Em {look forward to}, o verbo seguinte vai em {-ing}: {I look forward to seeing you}.`),
   vocab: [
-    V('turn off', 'turn', 'apagar, desligar'),
-    V('turn the light off', 'turn', 'apagar a luz'),
-    V('turn it off', 'turn', 'apagá-lo'),
-    V('look after', 'look', 'cuidar de'),
-    V('look into', 'look', 'investigar'),
-    V('get on with', 'get', 'dar-se bem com'),
-    V('put up with', 'put', 'aguentar'),
-    V('cope with', 'cope', 'lidar com'),
-    V('run out of', 'run', 'ficar sem'),
-    V('stand by', 'stand', 'apoiar, ficar por perto'),
-    V('give up', 'give', 'desistir'),
-    V('give in', 'give', 'ceder'),
-    V('give away', 'give', 'dar de presente, denunciar'),
-    V('take up', 'take', 'levantar, pegar para cima'),
-    V('put on', 'put', 'vestir'),
-    V('put off', 'put', 'despojar-se de'),
+    V('turn off', 'turn off', 'apagar, desligar'),
+    V('turn on', 'turn on', 'acender, ligar'),
+    V('take away', 'take away', 'levar embora, tirar'),
+    V('pick up', 'pick up', 'apanhar'),
+    V('give back', 'give back', 'devolver'),
+    V('throw away', 'throw away', 'jogar fora'),
+    V('write down', 'write down', 'anotar'),
+    V('raise up', 'raise up', 'levantar, erguer'),
+    V('look forward to', 'look forward to', 'aguardar com alegria'),
+    V('stone', 'stone', 'pedra'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Com objeto nomeado, a partícula pode ficar colada no verbo ou ir para o fim; com pronome, ela tem de ir para o meio.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('Com gerúndio, a partícula volta para depois do verbo: turning the light off.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'Look after, look into, get on with, put up with, cope with, run out of e stand by não se separam, porque a partícula funciona como preposição.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'O teste da separabilidade é a frase com pronome: turn it off funciona, look it after não.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'A partícula acrescenta um sentido ao verbo, e o sentido muda de verbo para verbo: give up, give in, give away.',
-      ),
-    },
+    { n: '1', text: T('Nome: antes ou depois da partícula. Pronome: no meio.') },
+    { n: '2', text: T('{look for} e {look after} não se separam: {look after them}.') },
+    { n: '3', text: T('Três palavras: o objeto vai no fim.') },
   ],
   notes: [
-    {
-      label: T('Bíblico:'),
-      text: T(
-        'Marcos 16:18 traz take up no sentido físico de levantar do chão. O sentido moderno de compreender é muito posterior e não aparece na KJV.',
-      ),
-    },
-    {
-      label: T('Diagnóstico:'),
-      text: T(
-        'Se o aluno escreve I look the dog after, o problema não é a posição da partícula: é que look after não é separável, e a lista dos não separáveis é curta.',
-      ),
-    },
+    { label: T('Na KJV também'), text: T('Em João 2:19 lemos {I will raise it up}: o pronome {it} está no meio, como hoje. Em João 11:39, {Take ye away the stone}, o nome vem depois da partícula, e {ye} é o sujeito da ordem.') },
   ],
   examples: [
-    { text: '{turn off the light}', gloss: T('apague a luz') },
-    { text: '{turn the light off}', gloss: T('apague a luz — partícula no fim') },
-    { text: '{turn it off}', gloss: T('apagá-lo — pronome no meio') },
-    { text: '{turning the light off}', gloss: T('apagando a luz — gerúndio') },
-    { text: '{I look after the dog}', gloss: T('eu cuido do cachorro') },
-    { text: '{I look the dog after}', gloss: T('errado: look after não se separa') },
-    { text: '{I cannot put up with it}', gloss: T('não consigo aguentar isso') },
-    { text: '{we ran out of bread}', gloss: T('acabou o pão') },
-    { text: '{he shall take up serpents}', gloss: T('ele levantará serpentes — KJV') },
-    { text: '{put on the armour of righteousness}', gloss: T('vestir a armadura da justiça') },
+    { text: 'Take ye away the stone', gloss: T('Tirai a pedra.') },
+    { text: 'Destroy this temple, and in three days I will raise it up', gloss: T('Destruí este templo, e em três dias eu o levantarei.') },
+    { text: 'but I lay it down of myself', gloss: T('Mas eu a dou por mim mesmo.') },
+    { text: 'Your coat is on the floor; pick it up.', gloss: T('Seu casaco está no chão; apanhe-o.') },
   ],
   tables: [
-    {
-      caption: T('Onde a partícula pode ficar'),
-      head: [T('Tipo de objeto'), T('Partícula colada'), T('Partícula no fim')],
-      rows: [
-        [T('nome'), '{turn off the light}', '{turn the light off}'],
-        [T('pronome'), T('—'), '{turn it off}'],
-        [T('gerúndio'), T('—'), '{turning the light off}'],
-        [T('cláusula relativa'), T('—'), '{the light he turned off}'],
-      ],
-    },
-    {
-      caption: T('Os que não se separam'),
-      head: [T('Unidade'), T('Por que não separa'), T('Frase de teste')],
-      rows: [
-        ['{look after}', T('a partícula é preposição'), '{I look after him}'],
-        ['{get on with}', T('a partícula é preposição'), '{I get on with him}'],
-        ['{put up with}', T('a partícula é preposição'), '{I put up with it}'],
-        ['{run out of}', T('a partícula é preposição'), '{I ran out of it}'],
-        ['{stand by}', T('a partícula é preposição'), '{I stand by him}'],
-      ],
-    },
-    {
-      caption: T('O que a partícula acrescenta'),
-      head: [T('Partícula'), T('Sinal nuclear'), T('Com give')],
-      rows: [
-        ['{on}', T('apoio, contato'), T('—')],
-        ['{off}', T('separação, retirada'), T('—')],
-        ['{up}', T('aumento, conclusão'), '{give up}'],
-        ['{out}', T('extinção, distribuição'), '{give out}'],
-        ['{away}', T('afastamento'), '{give away}'],
-        ['{in}', T('rendição'), '{give in}'],
-      ],
-    },
+    { caption: T('Onde fica o objeto'), head: [T('Tipo'), T('Com nome'), T('Com pronome')], rows: [[T('separável'), 'turn off the light, turn the light off', 'turn it off'], [T('não separável'), 'look after the children', 'look after them'], [T('três palavras'), 'put up with the noise', 'put up with it']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual frase está correta?'),
-    options: [T('Turn off it'), T('Turn it off'), T('Turn off the it'), T('Turn the it off')],
-    answer: 1,
-    hint: T('Com pronome, a partícula vai para o fim: verbo, pronome, partícula.'),
-  },
+  exercise: { kind: 'choose', prompt: T('«Apague-a» (a luz) é:'), options: [T('Turn off it.'), T('Turn off the it.'), T('Turn it off.')], answer: 2, explanation: T('O pronome fica entre o verbo e a partícula.') },
   exercises: [
-    { kind: 'fill', prompt: T("Complete: 'Please switch ___ the light.'"), answer: 'off' },
-    { kind: 'fill', prompt: T("Não se separa: 'I look ___ my little sister.'"), answer: 'after' },
-    {
-      kind: 'match',
-      prompt: T('Ligue a unidade ao tipo.'),
-      pairs: [
-        { a: 'give up', b: T('desistir') },
-        { a: 'give away', b: T('denunciar') },
-        { a: 'put up with', b: T('aguentar') },
-        { a: 'run out of', b: T('ficar sem') },
-      ],
-      answer: ['0-0', '1-1', '2-2', '3-3'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase está correta?'),
-      options: [
-        T('I look the dog after'),
-        T('I look after the dog'),
-        T('I look the after dog'),
-        T('I look after dog the'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Complete: «Take your coat ___» («Tire o casaco»; contrário de {put on}).'), answer: 'off', hint: T('A partícula que indica retirar.'), explanation: T('{take off} é separável, e o nome {coat} pode ir no meio.') },
+    { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('She looks them after.'), T('She looks after to them.'), T('She looks after them.')], answer: 2, explanation: T('Em {look after} o objeto vem depois da preposição.') },
+    { kind: 'match', prompt: T('Ligue o verbo ao sentido.'), pairs: [{ a: 'give back', b: T('devolver') }, { a: 'write down', b: T('anotar') }, { a: 'throw away', b: T('jogar fora') }, { a: 'put up with', b: T('suportar') }], answer: [0, 1, 2, 3], explanation: T('O sentido vem do conjunto, não de cada palavra.') },
   ],
 };

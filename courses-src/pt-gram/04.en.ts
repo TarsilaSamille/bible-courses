@@ -2,201 +2,54 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  section: T('The words and their classes'),
   title: T('Pronoun, numeral and verb'),
-  subtitle: T('Substitution, counting and action'),
-  body: C(`**Overview.** A {pronoun} replaces the noun and takes its function: in {todos viram}, {todos} stands for {todos os discípulos}, and the subject is {todos}, not {viram}.
+  subtitle: T('ele, dois filhos, disse'),
+  section: T('Words and word classes'),
+  bibleRef: ['LUK.15.11', 'JHN.14.6', 'JHN.1.5'],
+  body: C(`A pronoun stands in place of a noun or goes with it, a numeral counts and a verb says what happens.
 
-**Rule 1.** A {cardinal numeral} says quantity ({três}) and an {ordinal} says order ({terceiro}): {três testemunhas} counts, {a terceira testemunha} locates.
+## The pronoun
 
-**Rule 2.** The {verb} is the nucleus of the clause and inflects in person, number, tense and mood: in {Jesus chorou}, the verb {chorou} is third person singular.
+The personal pronoun shows who speaks, who is spoken to and who is spoken about: {eu} "I", {tu} "you", {ele} "he". Those are the subject forms. The others complete the verb: {me} "me", {te} "you", {o} "him", {lhe} "to him". There are also the possessive, {meu} "my", {teu} "your"; the demonstrative, {este} "this", {aquele} "that"; the indefinite, {ninguém} "nobody", {tudo} "everything"; the interrogative, {quem?} "who?"; and the relative, {que} "who, which", which refers back to a noun: {o homem que crê} "the man who believes".
 
-**Rule 3.** A {transitive verb} requires a complement ({amou os seus amigos}) and an {intransitive} one does not ({Jesus chorou}); an {auxiliary} carries tense or voice, not meaning of its own.
+## The numeral
 
-**Rule 4.** Greek leaves out the subject pronoun because {the form of the verb} already names the actor: in {ἐλθόντες} the person sits in the ending, while Portuguese sometimes repeats {eles}.
+A cardinal counts: {dois filhos} "two sons". An ordinal gives the order: {o primeiro dia} "the first day". A multiplicative multiplies, {o dobro} "double", and a fractional divides, {a metade} "half".
 
-**Application.** In {Jesus wept, and all saw}, the verb {chorou} is {intransitive} in the original Greek (κλαίω takes no object), and {viram} is an implied {transitive} one: only the context says what they saw. Note the pair {todos}/{viram}: the pronoun {todos} is the subject of {viram}, and the verb form {viram} is what marks it plural. In Greek, {πάντες} εἶδαν and {εἶδον} say the same thing with different forms, and the choice depends on who the subject is.
+## The verb
 
-**Check.** Four questions settle the word class: does the word **agree** with something? If it does, does it name or characterize, making it a noun or an adjective. If it does not, does it **modify**, **replace**, **count**, **link** or **act**? And is the verb {transitive}, {intransitive}, {auxiliary} or a {copula}? The agreement question eliminates half of the ten classes at once.`),
+It shows an action, {correr} "to run", a state, {ser} "to be", or weather, {chover} "to rain". It is the class that varies most: {digo} "I say", {disseste} "you said" and {dirão} "they will say" are forms of {dizer}, with different persons and tenses.`),
   vocab: [
     V('pronome', 'pronome', 'pronoun'),
-    V('numeral cardinal', 'numeral cardinal', 'cardinal numeral'),
-    V('numeral ordinal', 'numeral ordinal', 'ordinal numeral'),
+    V('numeral', 'numeral', 'numeral'),
     V('verbo', 'verbo', 'verb'),
-    V('pessoal', 'pessoal', 'personal pronoun'),
-    V('possessivo', 'possessivo', 'possessive pronoun'),
-    V('demonstrativo', 'demonstrativo', 'demonstrative pronoun'),
-    V('relativo', 'relativo', 'relative pronoun'),
-    V('todos', 'todos', 'pronoun standing in for the noun'),
-    V('chorou', 'chorou', 'intransitive verb in Greek'),
+    V('ninguém', 'ninguém', 'nobody'),
+    V('filhos', 'filho', 'sons, children'),
+    V('resplandece', 'resplandecer', 'shines'),
+    V('trevas', 'trevas', 'darkness'),
+    V('dizer', 'dizer', 'to say'),
+    V('primeiro', 'primeiro', 'first'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'A {pronoun} replaces the noun and takes its function: in {todos viram}, {todos} stands for {todos os discípulos}, and the subject is {todos}, not {viram}.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'A {cardinal numeral} says quantity ({três}) and an {ordinal} says order ({terceiro}): {três testemunhas} counts, {a terceira testemunha} locates.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'The {verb} is the nucleus of the clause and inflects in person, number, tense and mood: in {Jesus chorou}, the verb {chorou} is third person singular.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'A {transitive verb} requires a complement ({amou os seus amigos}) and an {intransitive} one does not ({Jesus chorou}); an {auxiliary} carries tense or voice, not meaning of its own.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'Greek leaves out the subject pronoun because {the form of the verb} already names the actor: in {ἐλθόντες} the person sits in the ending, while Portuguese sometimes repeats {eles}.',
-      ),
-    },
+    { n: '1', text: T('A pronoun goes with the noun ({meu pai} "my father") or replaces it ({ele}).') },
+    { n: '2', text: T('A cardinal counts; an ordinal puts in order.') },
+    { n: '3', text: T('The verb varies in person, number, tense and mood.') },
   ],
   notes: [
-    {
-      label: T('The pronoun Greek does not write'),
-      text: T(
-        'Ancient Greek almost never writes a subject pronoun: {ἐλθόντες} means {they came} because the ending {-οντες} already carries the person. Portuguese usually needs the pronoun spelled out, which is why Greek based Bible translations carry pronouns the Greek lacks. Rendering what Greek marks in the ending would throw the information away.',
-      ),
-    },
-    {
-      label: T('Counting and locating'),
-      text: T(
-        '{um}, {dois}, {três} count and {primeiro}, {segundo}, {terceiro} locate. An ordinal almost always carries an article, because it needs a noun to lean on: {o terceiro dia}. A cardinal can stand alone, as in {três contra ele}, where the noun keeps the singular and the numeral does its work.',
-      ),
-    },
+    { label: T('{a}: article or pronoun?'), text: T('When it goes with a noun and agrees with it, it is an article: {a luz} "the light". Next to a verb, in place of a noun, it is a pronoun: {as trevas não a compreenderam} "the darkness did not understand it". The same is true of {o}.') },
   ],
   examples: [
-    {
-      text: 'Jesus chorou, e todos viram.',
-      gloss: T(
-        '{chorou} is intransitive and {viram} an implied transitive; {todos} is the elided subject of {viram}.',
-      ),
-    },
-    {
-      text: 'três testemunhas',
-      gloss: T('Cardinal numeral {três} with a plural noun: the numeral agrees with the name.'),
-    },
-    {
-      text: 'a terceira testemunha',
-      gloss: T(
-        'Ordinal numeral {terceiro} with article {a}: an ordinal needs the noun to lean on.',
-      ),
-    },
-    {
-      text: 'Deus amou o mundo',
-      gloss: T(
-        'Verb {amou} direct transitive, with object {o mundo}; the subject {Deus} comes after it.',
-      ),
-    },
-    {
-      text: 'ele mesmo',
-      gloss: T('Pronoun {ele} in an emphatic form, with {mesmo} serving as predicative.'),
-    },
-    {
-      text: 'os seus amigos',
-      gloss: T('Possessive pronoun {seus} agreeing with {amigos} in gender and number.'),
-    },
-    {
-      text: 'este é o meu Filho',
-      gloss: T(
-        'Two occurrences of {ser} and two pronouns: {este} demonstrative, {meu} possessive.',
-      ),
-    },
-    {
-      text: 'havia muitos',
-      gloss: T(
-        '{havia} is an auxiliary verb and {muitos} quantifies the elided subject, which is {gente}.',
-      ),
-    },
-    {
-      text: 'o Verbo se fez carne',
-      gloss: T('{Verbo} a proper noun in capitals; {se} the reflexive pronoun of {fez}.'),
-    },
+    { text: 'Um certo homem tinha dois filhos', gloss: T('A certain man had two sons. "Dois" is a cardinal numeral; "tinha" is the verb.') },
+    { text: 'Ninguém vem ao Pai senão por mim', gloss: T('No one comes to the Father except through me. "Ninguém" is an indefinite pronoun; "mim" is a personal pronoun.') },
+    { text: 'a luz resplandece nas trevas, e as trevas não a compreenderam', gloss: T('The light shines in the darkness, and the darkness did not understand it. The last "a" is a pronoun and refers back to "a luz".') },
   ],
   tables: [
-    {
-      caption: T('Personal pronouns'),
-      head: [T('Pessoa'), T('Reto'), T('Oblíquo'), T('Reflexivo')],
-      rows: [
-        [T('1.ª'), T('{eu}'), T('{me}'), T('{me}')],
-        [T('2.ª'), T('{tu}'), T('{te}'), T('{te}')],
-        [T('3.ª'), T('{ele}'), T('{o}, {lhe}'), T('{se}')],
-        [T('1.ª plural'), T('{nós}'), T('{nos}'), T('{nos}')],
-        [T('2.ª plural'), T('{vós}'), T('{vos}'), T('{vos}')],
-        [T('3.ª plural'), T('{eles}'), T('{os}, {lhes}'), T('{se}')],
-      ],
-    },
-    {
-      caption: T('Cardinal and ordinal numerals'),
-      head: [T('Número'), T('Cardinal'), T('Ordinal')],
-      rows: [
-        [T('1'), T('{um}'), T('{primeiro}')],
-        [T('2'), T('{dois}'), T('{segundo}')],
-        [T('3'), T('{três}'), T('{terceiro}')],
-        [T('4'), T('{quatro}'), T('{quarto}')],
-        [T('10'), T('{dez}'), T('{décimo}')],
-      ],
-    },
-    {
-      caption: T('The verb by its inflection'),
-      head: [T('Tempo'), T('Forma'), T('Pessoa e número')],
-      rows: [
-        [T('presente'), T('{ama}'), T('3.ª do singular')],
-        [T('pretérito'), T('{amou}'), T('3.ª do singular')],
-        [T('futuro'), T('{amará}'), T('3.ª do singular')],
-        [T('presente'), T('{amamos}'), T('1.ª do plural')],
-        [T('pretérito'), T('{amastes}'), T('2.ª do plural')],
-        [T('infinitivo'), T('{amar}'), T('não flexiona')],
-      ],
-    },
+    { caption: T('Personal pronouns'), head: [T('Person'), T('Subject'), T('Object')], rows: [[T('1st singular'), 'eu', 'me, mim'], [T('2nd singular'), 'tu', 'te, ti'], [T('3rd singular'), 'ele, ela', 'o, a, lhe'], [T('1st plural'), 'nós', 'nos'], [T('2nd plural'), 'vós', 'vos'], [T('3rd plural'), 'eles, elas', 'os, as, lhes']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {três testemunhas}, the numeral {três} is:'),
-    options: [
-      T('cardinal, because it says quantity'),
-      T('ordinal, because it comes before the noun'),
-      T('a pronoun, because it replaces the noun'),
-      T('an adjective, because it characterizes the noun'),
-    ],
-    answer: 0,
-    hint: T('If it says how many, it is cardinal; if it says which position, it is ordinal.'),
-  },
+  exercise: { kind: 'choose', prompt: T('In {as trevas não a compreenderam}, {a} is:'), options: [T('an article'), T('a pronoun'), T('a numeral')], answer: 1, explanation: T('It stands next to the verb and in place of {a luz}.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Which verb is {intransitive}?'),
-      options: [T('{chorou}'), T('{amou}'), T('{viu}'), T('{ouviu}')],
-      answer: 0,
-      hint: T('Ask what the verb completes: if nothing, it is intransitive.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each pronoun to the function it performs.'),
-      pairs: [
-        { a: T('{todos}'), b: T('elided subject') },
-        { a: T('{me}'), b: T('indirect object') },
-        { a: T('{se}'), b: T('reflexive pronoun') },
-        { a: T('{os}'), b: T('definite article') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('In {Jesus chorou}, the verb {chorou} is in the ______ person of the singular.'),
-      answer: 'terceira',
-      hint: T('The form {chorou} ends in {-ou}, the third person ending.'),
-    },
+    { kind: 'fill', prompt: T('Replace {o filho} with a pronoun: {o pai beijou o filho} "the father kissed the son", "o pai ___ beijou".'), answer: 'o', hint: T('Masculine singular; it completes the verb without a preposition.'), explanation: T('The pronoun {o} refers back to {o filho} and completes {beijou}.') },
+    { kind: 'choose', prompt: T('In {o primeiro dia}, {primeiro} is a numeral of this kind:'), options: [T('cardinal'), T('ordinal'), T('fractional')], answer: 1, explanation: T('It shows a place in an order. The cardinal would be {um}.') },
+    { kind: 'match', prompt: T('Match the pronoun with its type.'), pairs: [{ a: 'ele', b: T('personal') }, { a: 'teu', b: T('possessive') }, { a: 'este', b: T('demonstrative') }, { a: 'ninguém', b: T('indefinite') }], answer: [0, 1, 2, 3], explanation: T('The possessive shows possession, the demonstrative points and the indefinite leaves the person vague.') },
   ],
 };

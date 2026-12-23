@@ -2,182 +2,69 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 27,
-  title: T('El verbo: aspecto y la negación que se divide'),
-  subtitle: T("didn't go, have been × have gone — el par que cambia el sentido"),
+  title: T('Dos verbos juntos: to o -ing'),
+  subtitle: T('want to go, stop teaching, in order to save'),
   section: T('El verbo'),
-  body: C(`## La negación inserta un auxiliar
+  bibleRef: ['LUK.19.10', 'ACT.5.42', 'PHP.1.21'],
+  body: C(`Cuando un verbo sigue a otro, el segundo va con {to} o en {-ing}. Quien decide es el primero.
 
-El hablante de portugués escribe {I didn't went} y {She doesn't likes}. Las dos frases están mal por la misma razón: después de un auxiliar el verbo principal queda en la **base**, y no en la forma que tendría solo.
+## Con to
 
-Es {do} el que hace el trabajo. En presente, {do not} más base: {I do not go}, {she does not like}. En pasado, {did not} más base: {I did not go}, {they did not come}. El {did} es la forma de pasado de {do}, y es él el que carga con el tiempo.
+{want} «querer», {hope} «esperar», {decide} «decidir», {promise} «prometer», {learn} «aprender», {need} «necesitar»: {I want to pray} «quiero orar», {he promised to come}.
 
-La regla cabe en una línea: **la negación no es el tiempo, el auxiliar es el tiempo**. Por eso {did not} nunca aparece con un pasado como {went}, {saw} o {came}. Una frase como {I did not went} tiene el tiempo duplicado.
+## Con -ing
 
-## Have been y have gone
+{enjoy} «disfrutar», {finish} «terminar», {avoid} «evitar», {keep} en el sentido de «seguir»: {they finished eating} «terminaron de comer». También después de preposición: {without speaking} «sin hablar».
 
-El par que el hablante de portugués nunca vio es {have been} y {have gone}, y la diferencia no es de tiempo: es de **resultado**. {I have gone to Rome} dice que el viaje ocurrió y terminó; {I have been to Rome} dice que el viaje ocurrió también y lo que importa es que estuviste allí.
+## Los dos
 
-Lo mismo vale con {have left} y {have been away}: {He has left} dice que no está aquí; {He has been away} dice que estuvo fuera y volvió. Una frase describe el estado actual y la otra cuenta la experiencia.
+{begin}, {start} y {like} aceptan los dos con poca diferencia. Con {stop} cambia el sentido: {he stopped talking} «dejó de hablar»; {he stopped to talk} «se detuvo para hablar».
 
-La KJV usa construcciones que dejan visible la misma distinción. Juan 11:17 dice {when he had heard that he was dead, he met him}: el {had heard} viene antes de otro pasado, y el encuentro es lo que cierra la frase.
+## Para qué
 
-## Tres construcciones, tres aspectos
+{to} + forma base también dice la finalidad: {he came to save} «vino para salvar». Hoy no se usa {for to}.
 
-El inglés resuelve con tres construcciones lo que el portugués resuelve con el tiempo verbal. {Be} más {ing} da lo que está pasando: {He is working}. {Have} más participio da lo que tiene resultado: {He has finished}. {Have been} más {ing} da lo que viene haciendo desde hace tiempo: {He has been working since eight}.
+## Querer que alguien haga
 
-La tercera es la que más confunde, porque en portugués la única forma de decirla es la perífrasis "estar + a + infinitivo", y el aprendiz no sabe que eso tiene nombre propio en inglés.
+{want} + persona + {to}: {I want you to stay} «quiero que te quedes». El inglés no usa {that} aquí.
 
-1 Juan 4:18 junta las tres en una frase: {There is no fear in love: for perfect love casteth out fear}. El {there is} es construcción existencial, {casteth out} es verbo más partícula, y el presente {casteth} dice que el amor perfecto sigue sacando el miedo.
+## El verbo como sujeto
 
-## El par que el portugués resuelve solo
-
-El portugués tiene un tiempo para dos funciones y el inglés tiene dos para una. "Eu já fui à Europa" puede ser {I have already been to Europe} (experiencia) o {I have already gone to Europe} (resultado), y el portugués lo resuelve por contexto sin que el hablante decida nada.
-
-El aprendiz que traduce frase por frase acaba heredando la ambigüedad y escribe la forma más común. El camino corto es fijar los dos pares: {have been} y {have gone}, {have left} y {have been away}, y después escuchar la diferencia.`),
+La forma en {-ing} vale como nombre: {Praying is good} «orar es bueno».`),
   vocab: [
-    V('did not go', 'go', 'no fue'),
-    V('does not like', 'like', 'no le gusta'),
-    V('do not go', 'go', 'no voy'),
-    V('have gone', 'go', 'me he ido'),
-    V('have been', 'be', 'he estado'),
-    V('have been to', 'be', 'he estado en'),
-    V('have left', 'leave', 'me he ido, salí'),
-    V('have been away', 'be', 'he estado fuera'),
-    V('had heard', 'hear', 'había oído'),
-    V('is working', 'work', 'está trabajando'),
-    V('has finished', 'finish', 'ha terminado'),
-    V('has been working', 'work', 'lleva trabajando'),
-    V('there is no fear', 'fear', 'no hay miedo'),
-    V('casteth out', 'cast', 'echa fuera'),
-    V('already', 'already', 'ya'),
+    V('want', 'want', 'querer'),
+    V('hope', 'hope', 'esperar'),
+    V('decide', 'decide', 'decidir'),
+    V('promise', 'promise', 'prometer'),
+    V('enjoy', 'enjoy', 'disfrutar'),
+    V('finish', 'finish', 'terminar'),
+    V('avoid', 'avoid', 'evitar'),
+    V('stop', 'stop', 'parar, dejar de'),
+    V('save', 'save', 'salvar'),
+    V('lost', 'lose', 'perdido'),
+    V('cease', 'cease', 'cesar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Después de un auxiliar el verbo principal queda en la base: did not go, does not like, will not go.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'La negación es el auxiliar, no el tiempo: did not nunca aparece con una forma de pasado.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Have been y have gone se distinguen por resultado y no por tiempo: una describe el estado actual y la otra cuenta la experiencia.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Be más -ing da lo que está pasando, have más participio da lo que tiene resultado y have been más -ing da lo que viene haciendo.',
-      ),
-    },
-    { n: '5', text: T('There is es construcción existencial y no lleva ni plural ni tiempo.') },
+    { n: '1', text: T('{want}, {hope}, {decide}, {promise} + {to}.') },
+    { n: '2', text: T('{enjoy}, {finish}, {avoid} y preposiciones + {-ing}.') },
+    { n: '3', text: T('«Quiero que tú…»: {I want you to} + forma base.') },
   ],
   notes: [
-    {
-      label: T('Bíblico:'),
-      text: T(
-        'Juan 11:17 trae had heard antes de otro pasado, y 1 Juan 4:18 trae casteth out, que junta construcción existencial con verbo más partícula.',
-      ),
-    },
-    {
-      label: T('Diagnóstico:'),
-      text: T(
-        'Si alguien escribe did not went, el problema no es el pasado sino la regla del auxiliar: la negación carga el tiempo y el verbo queda en la base.',
-      ),
-    },
+    { label: T('cease en la KJV'), text: T('En Hechos 5:42, {they ceased not to teach} es «no cesaban de enseñar». En el inglés de hoy: {they did not stop teaching}.') },
   ],
   examples: [
-    { text: '{I did not go}', gloss: T('yo no fui') },
-    { text: "{I didn't went}", gloss: T('mal: tiempo duplicado') },
-    { text: '{She does not like it}', gloss: T('a ella no le gusta eso') },
-    { text: '{I have gone to Rome}', gloss: T('me he ido a Roma — el viaje terminó') },
-    { text: '{I have been to Rome}', gloss: T('he estado en Roma — experiencia') },
-    { text: '{He has left}', gloss: T('se ha ido — no está aquí') },
-    { text: '{He has been away}', gloss: T('ha estado fuera y ha vuelto') },
-    { text: '{He has been working since eight}', gloss: T('lleva trabajando desde las ocho') },
-    {
-      text: '{when he had heard that he was dead}',
-      gloss: T('cuando había oído que estaba muerto'),
-    },
-    { text: '{There is no fear in love}', gloss: T('no hay miedo en el amor') },
-    { text: '{perfect love casteth out fear}', gloss: T('el amor perfecto echa fuera el miedo') },
+    { text: 'For the Son of man is come to seek and to save that which was lost', gloss: T('Porque el Hijo del hombre vino a buscar y a salvar lo que se había perdido.') },
+    { text: 'they ceased not to teach and preach Jesus Christ', gloss: T('No cesaban de enseñar y predicar a Jesucristo.') },
+    { text: 'For to me to live is Christ, and to die is gain', gloss: T('Porque para mí el vivir es Cristo, y el morir es ganancia.') },
+    { text: 'I want them to hear this.', gloss: T('Quiero que ellos oigan esto.') },
   ],
   tables: [
-    {
-      caption: T('La negación en cada tiempo'),
-      head: [T('Tiempo'), T('Afirmativa'), T('Negativa')],
-      rows: [
-        [T('presente'), '{I go}', '{I do not go}'],
-        [T('pasado'), '{I went}', '{I did not go}'],
-        [T('presente perfecto'), '{I have gone}', '{I have not gone}'],
-        [T('futuro'), '{I will go}', '{I will not go}'],
-        [T('modal'), '{I can go}', '{I cannot go}'],
-      ],
-    },
-    {
-      caption: T('El par que cambia el sentido'),
-      head: [T('Frase'), T('Qué dice')],
-      rows: [
-        ['{I have gone to Rome}', T('el viaje está hecho y se acabó')],
-        ['{I have been to Rome}', T('el viaje cuenta, y estuviste allí')],
-        ['{He has left}', T('no está aquí')],
-        ['{He has been away}', T('estuvo fuera y volvió')],
-      ],
-    },
-    {
-      caption: T('Tres construcciones de aspecto'),
-      head: [T('Construcción'), T('Ejemplo'), T('Aspecto')],
-      rows: [
-        ['{be + -ing}', '{He is working}', T('en curso')],
-        [T('{have + participio}'), '{He has finished}', T('con resultado')],
-        ['{have been + -ing}', '{He has been working}', T('duración hasta ahora')],
-      ],
-    },
+    { caption: T('El segundo verbo'), head: [T('Primer verbo'), T('Segundo'), T('Ejemplo')], rows: [['want, hope, decide', 'to', 'I hope to see you.'], ['enjoy, finish, avoid', '-ing', 'I enjoy reading.'], ['begin, start, like', 'to, -ing', 'It began to rain. It began raining.'], ['can, must, will', 'base', 'I must go.']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál frase es correcta?'),
-    options: [T("I didn't went"), T('I did not go'), T('I not went'), T('I did not went to')],
-    answer: 1,
-    hint: T('Después de did not el verbo queda en la base.'),
-  },
+  exercise: { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('I want you to stay.'), T('I want that you stay.'), T('I want you staying to.')], answer: 0, explanation: T('{want} pide a la persona y después {to} + forma base.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T("Completa la negación en pasado: 'He ___ not come.'"),
-      answer: 'did',
-    },
-    {
-      kind: 'fill',
-      prompt: T("Completa: 'I have ___ to Paris twice.' (experiencia)"),
-      answer: 'been',
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la construcción con el aspecto.'),
-      pairs: [
-        { a: 'is working', b: T('en curso') },
-        { a: 'has finished', b: T('con resultado') },
-        { a: 'has been working', b: T('duración hasta ahora') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué frase dice que estuvo fuera y volvió?'),
-      options: [
-        T('He has gone away'),
-        T('He has been away'),
-        T('He has away been'),
-        T('He has been gone'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Completa con {read}: «She enjoys ___» («A ella le gusta leer»).'), answer: 'reading', hint: T('Una sola palabra, sin {to}.'), explanation: T('{enjoy} pide el verbo siguiente en {-ing}.') },
+    { kind: 'choose', prompt: T('{He stopped to talk} quiere decir que él:'), options: [T('se detuvo a fin de hablar'), T('dejó de hablar'), T('habló sin parar')], answer: 0, explanation: T('{to talk} dice para qué se detuvo. Dejar de hablar sería {stopped talking}.') },
+    { kind: 'match', prompt: T('Une el comienzo con el final.'), pairs: [{ a: 'She decided', b: 'to leave' }, { a: 'She finished', b: 'eating' }, { a: 'She must', b: 'go now' }], answer: [0, 1, 2], explanation: T('{decide} pide {to}, {finish} pide {-ing}, y el modal pide la forma base.') },
   ],
 };

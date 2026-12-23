@@ -2,202 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
+  title: T('Las partes de la palabra'),
+  subtitle: T('in-feliz-mente, am-á-va-mos'),
   section: T('Las palabras y sus clases'),
-  title: T('Morfología: estructura de las palabras'),
-  subtitle: T('Raíz, afijos y terminaciones'),
-  body: C(`**Visión general.** La palabra tiene tres capas: la {raíz}, que carga el sentido, y los {afijos}, que rodean ese núcleo.
+  bibleRef: ['PSA.23.6', 'MAT.11.28'],
+  body: C(`Una palabra suele estar hecha de partes menores, y cada parte aporta una información. Esas partes se llaman morfemas.
 
-**Regla 1.** La raíz es lo que queda tras quitar prefijo, sufijo y terminación: {palavr-} en {palavra}, {salv-} en {salvação}, {cans-} en {cansado}.
+## La raíz
 
-**Regla 2.** El prefijo entra antes de la raíz y el sufijo después: {des-} + {leal} da {desleal}, y {leal} + {-dade} da {lealdade}.
+La raíz guarda el sentido básico. {terra} «tierra», {terreno} «terreno», {terrestre} «terrestre» y {enterrar} «enterrar» tienen en común {terr-}. Las palabras con la misma raíz forman una familia.
 
-**Regla 3.** La terminación es la parte que flexiona: {casa} y {casas} cambian, {falou} y {falamos} también, pero {cansado} es siempre {cansado}.
+## Prefijo y sufijo
 
-**Regla 4.** La prueba es el cambio de frase: si la forma cambia al cambiar el sujeto, es terminación; si sigue igual, es sufijo.
+El prefijo va antes de la raíz: {in-} en {infeliz} «infeliz». El sufijo va después: {-mente} en {felizmente} «felizmente». Los dos crean una palabra nueva.
 
-**Aplicación.** En {la palabra de Dios permanece}, el análisis empieza por el final de la palabra: {palavra} pierde la terminación {-a} y deja {palavr-}. {Deus} es nombre propio y no lleva terminación visible, como {θεός} en el griego de Juan 1, 1. {permanece} se parte en {permanec-} + {-e}, y la misma raíz aparece en el infinitivo {permanecer}: lo que cambia es la terminación, no el sentido.
+## La desinencia
 
-**Verificación.** Haz tres preguntas antes de clasificar: ¿cuál es la **raíz**, hay **prefijo** delante, y qué **flexiona** cuando cambia la frase? Si flexiona, es terminación; si no, es sufijo. Equivocarse ahí lleva a tratar {cans-ado} como forma flexiva, y esa forma no existe: {cansado} es {cans-} + {-ado}, y el {-ado} es fijo.`),
+La desinencia no crea una palabra nueva: solo muestra la flexión. En {meninas} «niñas», {-a} marca el femenino y {-s} marca el plural.
+
+## Dentro del verbo
+
+{amávamos} «amábamos» tiene cuatro partes. {am-} es la raíz. {-á-} es la vocal temática, que muestra la conjugación: {-a-} en {amar} «amar», {-e-} en {crer} «creer», {-i-} en {ouvir} «oír». {-va-} marca el tiempo, el imperfecto. {-mos} marca la persona, «nosotros».`),
   vocab: [
+    V('palavra', 'palavra', 'palabra'),
     V('radical', 'radical', 'raíz'),
     V('prefixo', 'prefixo', 'prefijo'),
     V('sufixo', 'sufixo', 'sufijo'),
-    V('desinência', 'desinência', 'terminación'),
-    V('vogalia', 'vogalia', 'núcleo vocálico'),
-    V('derivação', 'derivação', 'derivación'),
-    V('deslealdade', 'deslealdade', 'deslealtad'),
-    V('inumerável', 'inumerável', 'innumerable'),
-    V('palavr-', 'palavr-', 'raíz de {palavra}'),
-    V('cans-', 'cans-', 'raíz de {cansado}'),
+    V('desinência', 'desinência', 'desinencia'),
+    V('terra', 'terra', 'tierra'),
+    V('feliz', 'feliz', 'feliz'),
+    V('certamente', 'certamente', 'ciertamente'),
+    V('aliviar', 'aliviar', 'aliviar'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'La palabra tiene tres capas: la {raíz}, que carga el sentido, y los {afijos}, que rodean ese núcleo.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'La raíz es lo que queda tras quitar prefijo, sufijo y terminación: {palavr-} en {palavra}, {salv-} en {salvação}, {cans-} en {cansado}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'El prefijo entra antes de la raíz y el sufijo después: {des-} + {leal} da {desleal}, y {leal} + {-dade} da {lealdade}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'La terminación es la parte que flexiona: {casa} y {casas} cambian, {falou} y {falamos} también, pero {cansado} es siempre {cansado}.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'La prueba es el cambio de frase: si la forma cambia al cambiar el sujeto, es terminación; si sigue igual, es sufijo.',
-      ),
-    },
+    { n: '1', text: T('La raíz guarda el sentido; los afijos crean palabras nuevas.') },
+    { n: '2', text: T('La desinencia muestra género y número en el nombre, tiempo y persona en el verbo.') },
+    { n: '3', text: T('La vocal temática muestra la conjugación: {-a-}, {-e-} o {-i-}.') },
   ],
   notes: [
-    {
-      label: T('El guion no es afijo'),
-      text: T(
-        '{guarda-chuva} es una sola palabra, formada por {guarda} y {chuva}: son dos radicales enteros, y ninguno es afijo de {guardar}. {antisocial} sí lleva {anti-}, que es prefijo, y el guion aparece solo porque la vocal final del prefijo chocaría con la inicial de la raíz.',
-      ),
-    },
-    {
-      label: T('La raíz no siempre aparece desnuda'),
-      text: T(
-        'En {permanece} la {e} final es terminación verbal y desaparece en {permanecer}; en {cansado} la {o} pertenece al sufijo {-ado} y nunca desaparece. La misma raíz, dos destinos: es la flexión la que dice cuál es.',
-      ),
-    },
+    { label: T('¿Sufijo o desinencia?'), text: T('Pregunta si ha surgido otra palabra. {salvação} «salvación» es otra palabra respecto de {salvar} «salvar»: {-ção} es un sufijo. {salvações} es la misma palabra en plural.') },
   ],
   examples: [
-    {
-      text: 'salvação',
-      gloss: T(
-        'Raíz {salv-} con el sufijo {-ção}: el sentido de {salvar} convertido en nombre de acción.',
-      ),
-    },
-    {
-      text: 'deslealdade',
-      gloss: T('{des-} niega y {-dade} nombra la cualidad; la raíz {leal} sigue visible en medio.'),
-    },
-    { text: 'permanecer', gloss: T('Raíz {permanec-} con la terminación {-er} del infinitivo.') },
-    {
-      text: 'permanece',
-      gloss: T('La misma raíz {permanec-}, ahora con la terminación verbal {-e}.'),
-    },
-    {
-      text: 'palavra',
-      gloss: T(
-        'Sin terminación visible en el singular: la {a} final es terminación, y el plural {palavras} lo confirma.',
-      ),
-    },
-    {
-      text: 'cansado',
-      gloss: T(
-        '{cans-} con el sufijo {-ado}; la forma no flexiona, y por eso la {o} no es terminación.',
-      ),
-    },
-    {
-      text: 'inumerável',
-      gloss: T(
-        '{in-} niega y {-ável} forma el adjetivo; el plural {inumeráveis} añade {-s} a la terminación.',
-      ),
-    },
-    {
-      text: 'antisocial',
-      gloss: T(
-        'Prefijo {anti-} con guion: sin él, la {i} del prefijo y la {s} de la raíz chocarían.',
-      ),
-    },
-    {
-      text: 'Deus',
-      gloss: T(
-        'Nombre propio sin terminación visible, como {θεός} en griego: aquí el sentido no necesita marca de número.',
-      ),
-    },
+    { text: 'Certamente que a bondade e a misericórdia me seguirão', gloss: T('Ciertamente la bondad y la misericordia me seguirán. «Certamente» es «certa» con el sufijo «-mente».') },
+    { text: 'eu vos aliviarei', gloss: T('Yo os aliviaré. En «aliviarei», el final muestra el futuro y la persona «yo».') },
+    { text: 'As meninas cantavam.', gloss: T('Las niñas cantaban. «-s» marca el plural; «-va-» marca el imperfecto.') },
   ],
   tables: [
-    {
-      caption: T('Las tres capas de la palabra'),
-      head: [T('Camada'), T('Pergunta que a identifica'), T('Exemplo')],
-      rows: [
-        [T('radical'), T('Qual é o sentido nuclear?'), T('{salv-} em {salvação}')],
-        [T('prefixo'), T('O que vem antes do radical?'), T('{des-} em {deslealdade}')],
-        [T('sufixo'), T('O que vem depois do radical?'), T('{-dade} em {lealdade}')],
-        [T('desinência'), T('O que flexiona na frase?'), T('{-ão} em {salvação}')],
-      ],
-    },
-    {
-      caption: T('Flexión nominal y flexión verbal'),
-      head: [T('Forma'), T('O que marca'), T('Decomposição')],
-      rows: [
-        [T('{casa}'), T('substantivo singular'), T('radical {cas-} + {-a}')],
-        [T('{casas}'), T('substantivo plural regular'), T('{casa} + {-s}')],
-        [T('{salvação}'), T('substantivo singular'), T('radical {salv-} + {-ção}')],
-        [T('{salvações}'), T('substantivo plural irregular'), T('{salvação} + {-ões}')],
-        [T('{falou}'), T('verbo, 3.ª pessoa do singular'), T('radical {fal-} + {-ou}')],
-        [T('{falamos}'), T('verbo, 1.ª pessoa do plural'), T('radical {fal-} + {-amos}')],
-      ],
-    },
-    {
-      caption: T('Cuando la palabra no flexiona'),
-      head: [T('Palavra'), T('Camada visível'), T('Teste')],
-      rows: [
-        [T('{Deus}'), T('radical {deus} sem terminação'), T('não recebe plural de uso corrente')],
-        [T('{Jesus}'), T('radical {jesus} sem terminação'), T('nome próprio de pessoa')],
-        [T('{hoje}'), T('radical {hoj-} de advérbio'), T('não varia com o resto da frase')],
-        [T('{ontem}'), T('radical {ontem} invariável'), T('não se flexiona')],
-      ],
-    },
+    { caption: T('Palabras divididas'), head: [T('Palabra'), T('División'), T('Partes')], rows: [['infelizmente', 'in-feliz-mente', T('prefijo, raíz, sufijo')], ['terrestre', 'terr-estre', T('raíz, sufijo')], ['meninas', 'menin-a-s', T('raíz, género, número')], ['amávamos', 'am-á-va-mos', T('raíz, vocal temática, tiempo, persona')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {cansado}, ¿qué es la {o} final?'),
-    options: [
-      T('un sufijo, junto con {-ado}'),
-      T('una terminación, porque la palabra flexiona'),
-      T('un prefijo, porque va antes de la raíz'),
-      T('el núcleo vocálico de la palabra'),
-    ],
-    answer: 0,
-    hint: T('Cambia {cansado} por {cansar} y mira si la {o} sobrevive.'),
-  },
+  exercise: { kind: 'choose', prompt: T('¿Qué raíz comparten {terreno}, {terrestre} y {enterrar}?'), options: [T('en-'), T('terr-'), T('-ar')], answer: 1, explanation: T('{terr-} aparece en las tres y aporta la idea de tierra.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál de estos pares comparte la misma raíz?'),
-      options: [
-        T('{permanece} y {permanecer}'),
-        T('{casa} y {causa}'),
-        T('{leal} y {lealdade}'),
-        T('{cansado} y {cansar}'),
-      ],
-      answer: 0,
-      hint: T('Compara lo que sobra tras quitar los afijos.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada palabra con la capa que ilustra.'),
-      pairs: [
-        { a: T('{salvação}'), b: T('raíz más sufijo') },
-        { a: T('{desleal}'), b: T('raíz más prefijo') },
-        { a: T('{casas}'), b: T('terminación de número') },
-        { a: T('{guarda-chuva}'), b: T('dos raíces, sin afijo') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('El prefijo entra ______ de la raíz, y el sufijo después.'),
-      answer: 'antes',
-      hint: T('{des-} va antes de {leal}, y {-dade} después.'),
-    },
+    { kind: 'fill', prompt: T('Con el prefijo que niega, lo contrario de {feliz} es ___.'), answer: 'infeliz', hint: T('El mismo prefijo de {injusto} «injusto».'), explanation: T('El prefijo {in-} niega lo que dice la raíz.') },
+    { kind: 'choose', prompt: T('En {amávamos}, ¿qué muestra {-mos}?'), options: [T('el tiempo pasado'), T('la persona «nosotros»'), T('la conjugación')], answer: 1, explanation: T('{-mos} es la desinencia de número y persona. El tiempo está en {-va-}.') },
+    { kind: 'match', prompt: T('Une la parte de la palabra con su nombre.'), pairs: [{ a: 'in- (infeliz)', b: T('prefijo') }, { a: '-mente (felizmente)', b: T('sufijo') }, { a: '-s (meninas)', b: T('desinencia de número') }, { a: '-mos (amávamos)', b: T('desinencia de número y persona') }], answer: [0, 1, 2, 3], explanation: T('Prefijo y sufijo crean palabras; las desinencias solo las flexionan.') },
   ],
 };

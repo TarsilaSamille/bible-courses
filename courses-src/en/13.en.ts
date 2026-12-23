@@ -2,104 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 13,
-  title: T('Capstone: reported speech, relatives and tag questions'),
-  subtitle: T('He said that… — final integration'),
-  section: T('Syntax'),
-  body: C(`## Reported speech
+  title: T('Reporting what someone said'),
+  subtitle: T('he said that he was alive; you know him, don\'t you?'),
+  section: T('The sentence'),
+  bibleRef: ['LUK.24.23', 'JHN.20.18', 'MAT.16.13-15'],
+  body: C(`When we report what someone said with {said}, the tense usually takes one step back.
 
-After a past reporting verb, English often backshifts tense: {He says he comes} → {He said he would come}; {He says he came} → {He said he had come}. This is grammatical concord, not a change in historical fact. Present perfect may become past perfect: {has seen} → {had seen}. When the fact remains true, present can stay: {He said that God is love}.
+## The step back
 
-{Say} does not normally take an indirect object: {He said that...}. {Tell} takes one: {He told them that...}. Ask and order often use an infinitive: {He asked where they lived}; {He told them to go}.
+Present becomes past: {I know} turns into {he said that he knew}. {will} becomes {would}: {I will come} turns into {he said he would come}. Past and perfect become {had} + participle: {I have seen} turns into {he said he had seen}. {can} becomes {could}.
 
-## A grammar chapel
+{that} can be left out. And if the fact is still true, the present is accepted too: {he said that God is good}.
 
-An integrating paragraph can combine articles, tense, passive, relative clause, conditional and phrasal verb: {The light that was made to shine before the nations was not put out by those who believed}. {That} restricts {the light}; {was made} is passive; {to shine} is a purpose infinitive; {those who believed} is a relative clause; {put out} is a phrasal verb.
+## say and tell
 
-## Tag questions
+{tell} wants the person right after it: {he told me}. {say} goes without the person, or with {to}: {he said to me}.
 
-A tag repeats the auxiliary or copula, not the whole verb. {You believe, don't you?}; {He is good, isn't he?}; {They have gone, haven't they?}; {We were not late, were we?}. Positive statement → negative tag; negative statement → positive tag. Pronoun and auxiliary must agree.
+## Questions and commands
 
-A tag also seeks real contact with the listener. {You are coming, aren't you?} invites confirmation. In literary English, tags can be echoed in formal prose, but contemporary standard prefers ordinary subject–verb questions.`),
+A reported question loses {do} and goes back to the usual order: {he asked where I lived}. A yes-or-no question uses {if}. A command uses {to}: {he told them to follow}.
+
+## The question at the end
+
+To ask for agreement, we repeat the helping verb with the sign reversed: {you know him, don't you?}, {he isn't here, is he?}. A positive sentence takes a negative ending; a negative sentence takes a positive ending.`),
   vocab: [
-    V('said that', 'say', 'said that'),
-    V('would come', 'come', 'would come'),
-    V('had come', 'come', 'had come'),
-    V('ask where', 'ask', 'ask where'),
-    V('tell to go', 'tell', 'tell to go'),
-    V("isn't he", 'be', "isn't he?"),
-    V("don't you", 'do', "don't you?"),
-    V("aren't you", 'be', "aren't you?"),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T("Complete: 'He is good, ___?'"),
-    answer: "isn't he",
-    hint: T('A positive statement takes a negative tag with the same auxiliary.'),
-  },
-  exercises: [
-    { kind: 'fill', prompt: T("Backshift: 'He said he would ___.'"), answer: 'come' },
-    {
-      kind: 'match',
-      prompt: T('Match structure and function.'),
-      pairs: [
-        { a: 'that was made', b: T('relative + passive') },
-        { a: 'to shine', b: T('purpose') },
-        { a: 'who believed', b: T('defining relative') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T("Which tag is correct for 'We were not late, ___?'"),
-      options: [T("weren't we?"), T("wasn't we?"), T("aren't we?"), T("don't we?")],
-      answer: 0,
-    },
+    V('tell', 'tell', 'to give information to someone'),
+    V('told', 'tell', 'gave information'),
+    V('asked', 'ask', 'put a question; requested'),
+    V('answer', 'answer', 'to reply'),
+    V('could', 'could', 'past of can'),
+    V('knew', 'know', 'was aware of'),
+    V('vision', 'vision', 'something seen by revelation'),
+    V('alive', 'alive', 'living, not dead'),
+    V('disciple', 'disciple', 'follower who learns'),
+    V('whether', 'whether', 'if (in a doubt)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Reported speech may backshift tense, but the original content remains: reported tense is a present view of the past, not a new event.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Tag = auxiliary + pronoun, with opposite polarity. Use the main auxiliary, including in short answers: Yes, I do.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Read an integrated sentence in layers and identify structure, tense, voice and lexis before translating.',
-      ),
-    },
+    { n: '1', text: T('With {said}: present → past, {will} → {would}, {have} → {had}.') },
+    { n: '2', text: T('{tell} + person; {say} without a person or with {to}.') },
+    { n: '3', text: T('Question at the end: same helping verb, opposite sign.') },
   ],
   notes: [
-    {
-      label: T('Final task:'),
-      text: T(
-        'Read the integrated example aloud, cover the glosses and identify each structure before checking.',
-      ),
-    },
+    { label: T('Direct speech in the KJV'), text: T('The KJV has no quotation marks. A capital letter shows where the speech begins: {he saith unto them, But whom say ye that I am?}. {saith} is the older form of {says}.') },
   ],
   examples: [
-    { text: '{He said that he would come}', gloss: T('He said that he would come') },
-    { text: '{The light that was made to shine}', gloss: T('The light that was made to shine') },
-    { text: "{You believe, don't you?}", gloss: T("You believe, don't you?") },
-    { text: "{I don't know, do you?}", gloss: T("I don't know, do you?") },
+    { text: 'a vision of angels, which said that he was alive', gloss: T('angels appeared to them and told them he was living') },
+    { text: 'told the disciples that she had seen the Lord', gloss: T('Her words to the disciples were: I have seen the Lord.') },
+    { text: 'he asked his disciples, saying, Whom do men say that I the Son of man am?', gloss: T('He put a question to his disciples: who do people say I am?') },
+    { text: 'She told me that she would pray.', gloss: T('Her words to me were: I will pray.') },
   ],
   tables: [
-    {
-      caption: T('Final integration map'),
-      head: [T('Structure'), T('In the example'), T('Function')],
-      rows: [
-        [T('defining relative'), '{that was made}', T('identifies the light')],
-        [T('infinitive'), '{to shine}', T('purpose')],
-        [T('relative'), '{who believed}', T('restricts those')],
-        [T('phrasal verb'), '{put out}', T('extinguish')],
-        [T('tag'), "{aren't you?}", T('seeks contact')],
-      ],
-    },
+    { caption: T('From direct to reported speech'), head: [T('Words'), T('Reported')], rows: [['I know.', 'He said he knew.'], ['I am here.', 'He said he was there.'], ['I will come.', 'He said he would come.'], ['I have finished.', 'He said he had finished.'], ['Follow me!', 'He told them to follow him.']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{I come from God}, reported after {he said}, becomes:'), options: [T('he said he would come from God'), T('he said he came from God'), T('he said he come from God')], answer: 1, explanation: T('The present steps back to the past simple. {would come} would come from {will come}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Report the words {I will come}: "He said he ___ come".'), answer: 'would', hint: T('The helping verb of the future takes one step back.'), explanation: T('After {said}, {will} becomes {would}.') },
+    { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('He said me the truth.'), T('He told me the truth.'), T('He told to me the truth.')], answer: 1, explanation: T('{tell} takes the person right after it, without {to}.') },
+    { kind: 'match', prompt: T('Match the sentence with its ending.'), pairs: [{ a: 'You are ready,', b: 'aren\'t you?' }, { a: 'You aren\'t ready,', b: 'are you?' }, { a: 'You came,', b: 'didn\'t you?' }, { a: 'You will come,', b: 'won\'t you?' }], answer: [0, 1, 2, 3], explanation: T('The ending repeats the helping verb with the opposite sign; {came} is past and calls for {did}.') },
   ],
 };

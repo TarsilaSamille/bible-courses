@@ -2,208 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 3,
-  section: T('As palavras e suas classes'),
   title: T('Substantivo, artigo e adjetivo'),
-  subtitle: T('Nomeação, determinação e caracterização'),
-  body: C(`**Visão geral.** O {substantivo} nomeia e o {adjetivo} caracteriza: em {Deus amou o mundo}, {Deus} e {mundo} são substantivos e {amou} é verbo, sem adjetivo nenhum.
+  subtitle: T('a luz verdadeira, o bom Pastor'),
+  section: T('As palavras e suas classes'),
+  bibleRef: ['JHN.1.9', 'JHN.10.11', 'MAT.5.3-5'],
+  body: C(`Estas três classes andam juntas: o substantivo dá o nome, o artigo o apresenta e o adjetivo o caracteriza.
 
-**Regra 1.** O {artigo definido} {o} individualiza e o {indefinido} {um} apresenta um entre muitos: {o mundo} é o mundo nomeado, {um mundo} é um dos muitos.
+## O substantivo
 
-**Regra 2.** O adjetivo {concorda} com o substantivo em gênero e número, e não com o artigo: em {as{profeitas} maiores}, {maiores} é feminino plural por causa de {profetas}.
+Dá nome a seres, coisas, qualidades e ações: {pastor}, {luz}, {bondade}, {choro}. O comum serve a toda a espécie: {homem}. O próprio nomeia um só ser e leva maiúscula: {João}.
 
-**Regra 3.** O adjetivo {atributivo} fica ligado ao nome e o {predicativo} fica ligado ao verbo por um {verbo de ligação}: {o velho filho} contra {o filho é estudioso}.
+## O artigo
 
-**Regra 4.** O nome {comum} aceita artigo e o {próprio} normalmente não: {o céu} e {os céus} levam artigo, mas {Deus} e {Moisés} dispensam-no.
+O definido aponta algo conhecido: {o}, {a}, {os}, {as}. O indefinido apresenta algo ainda não identificado: {um}, {uma}, {uns}, {umas}.
 
-**Aplicação.** Em {Deus criou os céus e a terra}, o grego (ὁ θεὸς ἐποίησεν τοὺς οὐρανοὺς καὶ τὴν γῆν) traz artigo antes de {céus} e de {terra}, e não antes de {Deus}. O nome próprio dispensou o artigo; os nomes comuns o recebem. E em {os maiores profetas}, o adjetivo {maiores} é feminino plural por concordar com {profetas}: se o nome fosse masculino, viria {os maiores} do mesmo jeito, e é por isso que a concordância nominal se faz sempre com o nome.
+## O adjetivo
 
-**Verificação.** Quatro perguntas montam o sintagma nominal: qual é o **núcleo**, o nome tem **artigo**, o adjetivo é **atributivo** ou **predicativo**, e o nome é **próprio** ou **comum**. Uma quinta decide a concordância: o adjetivo concorda com o **nome**, nunca com o artigo. Em {as{profeitas} maiores}, nome e artigo estão ambos no plural; se discordassem, quem estaria errado é o artigo, não o adjetivo.`),
+Diz como é o ser e concorda com o substantivo: {a luz verdadeira}, {as boas obras}. Em geral vem depois. Com alguns, a posição muda o sentido: {um grande homem} é notável; {um homem grande} é alto.
+
+## O artigo transforma
+
+Com artigo, outra classe pode virar substantivo. Em {os mansos herdarão a terra}, o adjetivo {mansos} nomeia pessoas.`),
   vocab: [
-    V('substantivo', 'substantivo', 'substantivo'),
-    V('artigo definido', 'artigo definido', 'artigo definido'),
-    V('artigo indefinido', 'artigo indefinido', 'artigo indefinido'),
-    V('adjetivo', 'adjetivo', 'adjetivo'),
-    V('gênero', 'gênero', 'gênero'),
-    V('número', 'número', 'número'),
-    V('concreto', 'concreto', 'concreto'),
-    V('abstrato', 'abstrato', 'abstrato'),
-    V('os céus', 'os céus', 'artigo com nome no plural'),
-    V('maiores', 'maiores', 'adjetivo que concorda com {profetas}'),
+    V('substantivo', 'substantivo', 'palavra que dá nome'),
+    V('artigo', 'artigo', 'palavra que apresenta o substantivo'),
+    V('adjetivo', 'adjetivo', 'palavra que caracteriza'),
+    V('luz', 'luz', 'claridade'),
+    V('verdadeira', 'verdadeiro', 'autêntica, real'),
+    V('mansos', 'manso', 'brandos, pacíficos'),
+    V('herdar', 'herdar', 'receber por herança'),
+    V('profeta', 'profeta', 'quem fala em nome de Deus'),
+    V('obras', 'obra', 'aquilo que se faz'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'O {substantivo} nomeia e o {adjetivo} caracteriza: em {Deus amou o mundo}, {Deus} e {mundo} são substantivos e {amou} é verbo, sem adjetivo nenhum.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'O {artigo definido} {o} individualiza e o {indefinido} {um} apresenta um entre muitos: {o mundo} é o mundo nomeado, {um mundo} é um dos muitos.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'O adjetivo {concorda} com o substantivo em gênero e número, e não com o artigo: em {as{profeitas} maiores}, {maiores} é feminino plural por causa de {profetas}.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'O adjetivo {atributivo} fica ligado ao nome e o {predicativo} fica ligado ao verbo por um {verbo de ligação}: {o velho filho} contra {o filho é estudioso}.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'O nome {comum} aceita artigo e o {próprio} normalmente não: {o céu} e {os céus} levam artigo, mas {Deus} e {Moisés} dispensam-no.',
-      ),
-    },
+    { n: '1', text: T('O artigo e o adjetivo tomam o gênero e o número do substantivo.') },
+    { n: '2', text: T('{o}, {a}, {os}, {as}: definido. {um}, {uma}, {uns}, {umas}: indefinido.') },
+    { n: '3', text: T('O artigo pode transformar outra palavra em substantivo.') },
   ],
   notes: [
-    {
-      label: T('O artigo que o grego traz e o português nem sempre'),
-      text: T(
-        'O grego antigo usa artigo com quase todo nome definido, inclusive com {θεός} em {ὁ θεός}. O português dispensou o artigo nos nomes próprios, e {Deus} aparece sozinho na maior parte do texto bíblico. Onde o grego escreve {τοῦ θεοῦ} e o português escreve {de Deus}, a preposição está fazendo o trabalho que o artigo fazia.',
-      ),
-    },
-    {
-      label: T('Adjetivo que muda de função sem mudar de forma'),
-      text: T(
-        '{santo} é adjetivo em {o santo de Deus} e substantivo em {as santos obras}. A forma é a mesma; o que muda é a função, e é a preposição ou o artigo que a revela. Por isso a análise se faz do sintagma para a palavra, e não da palavra isolada, que não diz nada.',
-      ),
-    },
+    { label: T('Masculinos em {-a}'), text: T('{profeta}, {problema} e {dia} terminam em {-a}, mas são masculinos: {os maiores profetas}, {um problema}. A mulher que profetiza é {a profetisa}.') },
   ],
   examples: [
-    {
-      text: 'Deus criou os céus e a terra.',
-      gloss: T(
-        'Nome próprio {Deus} sem artigo, substantivos comuns {céus} e {terra} com artigo definido.',
-      ),
-    },
-    {
-      text: 'o mundo perdido',
-      gloss: T(
-        'Artigo definido {o} com substantivo comum {mundo}; o adjetivo {perdido} é atributivo.',
-      ),
-    },
-    {
-      text: 'um homem novo',
-      gloss: T(
-        'Artigo indefinido {um} com substantivo {homem}; {novo} é atributivo e concorda com {homem}.',
-      ),
-    },
-    {
-      text: 'a palavra da vida',
-      gloss: T(
-        'Artigo {a}, substantivo {palavra}, e {da} como a preposição {de} junta ao artigo {a}.',
-      ),
-    },
-    {
-      text: 'o Filho do Homem',
-      gloss: T(
-        'Substantivo {Filho} com nome próprio; {do Homem} traz a preposição {de} exigida por {filho}.',
-      ),
-    },
-    {
-      text: 'Deus é bom',
-      gloss: T('{Deus} sujeito, {é} verbo de ligação, {bom} predicativo do sujeito.'),
-    },
-    {
-      text: 'o bom pastor',
-      gloss: T(
-        'Adjetivo {bom} atributivo, ligado ao substantivo sem verbo: {o} determina, {bom} caracteriza.',
-      ),
-    },
-    {
-      text: 'os maiores profetas',
-      gloss: T('O adjetivo {maiores} está no plural porque concorda com {profetas}, não com {os}.'),
-    },
-    {
-      text: 'o amor de Deus',
-      gloss: T('Substantivo abstrato {amor}, que recebe a preposição {de} exigida por ele mesmo.'),
-    },
+    { text: 'Ali estava a luz verdadeira', gloss: T('«Luz» é substantivo feminino; «a» e «verdadeira» concordam com ele.') },
+    { text: 'Eu sou o bom Pastor', gloss: T('O adjetivo «bom» vem antes do substantivo.') },
+    { text: 'Bem-aventurados os pobres de espírito', gloss: T('«Pobres», com o artigo «os», funciona como substantivo.') },
   ],
   tables: [
-    {
-      caption: T('Artigos: o que cada um faz'),
-      head: [T('Artigo'), T('Uso'), T('Exemplo')],
-      rows: [
-        [T('{o}, {a}'), T('individualiza o nome'), T('{o mundo}, {a palavra}')],
-        [T('{um}, {uma}'), T('apresenta um entre muitos'), T('{um mundo}, {um homem}')],
-        [T('{este}, {esta}'), T('aponta para o ouvinte'), T('{este mundo}')],
-        [T('{esse}, {aquele}'), T('aponta para o que se sabe'), T('{esse mundo}')],
-        [T('{todo}, {todos}'), T('generaliza'), T('{todos os homens}')],
-      ],
-    },
-    {
-      caption: T('Adjetivo atributivo e predicativo'),
-      head: [T('Tipo'), T('Onde está'), T('Como se reconhece'), T('Exemplo')],
-      rows: [
-        [
-          T('atributivo'),
-          T('ligado ao substantivo'),
-          T('sem verbo de ligação no meio'),
-          T('{o velho testamento}'),
-        ],
-        [
-          T('predicativo'),
-          T('ligado ao sujeito pelo verbo'),
-          T('após verbo de ligação'),
-          T('{o testamento é velho}'),
-        ],
-      ],
-    },
-    {
-      caption: T('Gênero e número dos nomes'),
-      head: [T('Tipo'), T('Singular'), T('Plural')],
-      rows: [
-        [T('masculino regular'), T('{leal}'), T('{leais}')],
-        [T('feminino regular'), T('{leal}'), T('{leais}')],
-        [T('masculino irregular'), T('{homem}'), T('{homens}')],
-        [T('feminino irregular'), T('{mulher}'), T('{mulheres}')],
-        [T('nome próprio'), T('{Deus}'), T('sem plural de uso corrente')],
-      ],
-    },
+    { caption: T('O artigo'), head: [T('Uso'), T('Definido'), T('Indefinido')], rows: [[T('masculino singular'), 'o homem', 'um homem'], [T('feminino singular'), 'a palavra', 'uma palavra'], [T('masculino plural'), 'os homens', 'uns homens'], [T('feminino plural'), 'as palavras', 'umas palavras']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {as{profeitas} maiores}, o adjetivo {maiores} é feminino plural porque:'),
-    options: [
-      T('concorda com o substantivo {profetas}'),
-      T('concorda com o artigo {as}'),
-      T('é um comparativo e por isso flexiona'),
-      T('herda o gênero do verbo da oração'),
-    ],
-    answer: 0,
-    hint: T('A concordância nominal é com o nome, nunca com o determinante.'),
-  },
+  exercise: { kind: 'choose', prompt: T('Em {a luz verdadeira}, qual palavra é o adjetivo?'), options: [T('verdadeira'), T('luz'), T('a')], answer: 0, explanation: T('{verdadeira} diz como é a luz. {luz} é o substantivo, e {a} é o artigo.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual palavra é um substantivo próprio?'),
-      options: [T('{Moisés}'), T('{pastor}'), T('{leal}'), T('{mansão}')],
-      answer: 0,
-      hint: T('Nome próprio designa uma pessoa determinada e costuma ir sem artigo.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o adjetivo ao tipo que ele é na frase.'),
-      pairs: [
-        { a: T('{o velho testamento}'), b: T('atributivo') },
-        { a: T('{o testamento é velho}'), b: T('predicativo do sujeito') },
-        { a: T('{Deus é fiel}'), b: T('predicativo, com verbo de ligação') },
-        { a: T('{as santos obras}'), b: T('substantivo, sem nome próprio') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Em {um mundo novo}, o artigo ______ apresenta um entre muitos.'),
-      answer: 'indefinido',
-      hint: T('{um} opõe-se a {o}, que individualiza.'),
-    },
+    { kind: 'fill', prompt: T('Ponha o artigo definido: «Ouvimos ___ profetas.»'), answer: 'os', hint: T('{profeta} termina em {-a}, mas é masculino.'), explanation: T('{profetas} é masculino plural, e o artigo concorda com ele.') },
+    { kind: 'choose', prompt: T('Em {os mansos herdarão a terra}, {mansos} funciona como:'), options: [T('substantivo'), T('artigo'), T('verbo')], answer: 0, explanation: T('O artigo {os} faz do adjetivo um nome de pessoas.') },
+    { kind: 'match', prompt: T('Ligue a palavra à sua classe.'), pairs: [{ a: 'João', b: T('substantivo próprio') }, { a: 'pastor', b: T('substantivo comum') }, { a: 'uma', b: T('artigo indefinido') }, { a: 'verdadeira', b: T('adjetivo') }], answer: [0, 1, 2, 3], explanation: T('O próprio nomeia um só ser; o comum serve a toda a espécie.') },
   ],
 };

@@ -2,200 +2,54 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  section: T('Word inflection and agreement'),
-  title: T('Government'),
-  subtitle: T('Verbal and nominal dependence'),
-  body: C(`**Overview.** Verbal government is the relation between the verb and the term it completes: in {crer em Deus}, the preposition {em} is required by {crer}, and without it the sentence is not finished.
+  title: T('Verbs and their prepositions'),
+  subtitle: T('obedecer ao pai, crer em Deus'),
+  section: T('Government, crasis and pronouns'),
+  bibleRef: ['MRK.4.41', 'JHN.1.14', 'GEN.1.28'],
+  body: C(`Government is the relation between a word and the part that completes it. The question is: with a preposition or without? And which one?
 
-**Rule 1.** Nominal government comes from the verb of origin: in {necessidade de amar}, the noun {necessidade} comes from {necessitar}, which requires {de}, and the preposition is its own.
+## The verb
 
-**Rule 2.** The required preposition belongs inside the term: in {falei a Moisés}, {a} stays attached to {falar}, and the whole {a Moisés} is what the indirect object is.
+An intransitive verb needs no complement: {Jesus chorou} "Jesus wept". A direct transitive verb takes an object without a preposition: {ouvir a voz} "to hear the voice". An indirect transitive verb requires one: {crer em Deus} "to believe in God", {obedecer ao pai} "to obey the father", {precisar de ajuda} "to need help". The match with English is not exact: "obey" and "need" take no preposition. Some verbs take both objects: {dar o pão aos pobres} "to give the bread to the poor".
 
-**Rule 3.** Government without a preposition exists: in {assistiu à missa} and {assistiu o jogo}, the verb {assistir} changes government according to the sense.
+## The pronoun changes too
 
-**Rule 4.** Government is the hardest key in translation, because Greek marks by case and Portuguese by preposition: {ὁ λόγος τοῦ θεοῦ} is {a palavra de Deus}.
+The third person direct object is {o}, {a}: {ouço-o} "I hear him". The indirect one with {a} is usually {lhe}: {obedeço-lhe} "I obey him". With other prepositions use {ele}: {creio nele} "I believe in him", {preciso dele} "I need him". The preposition merges with the pronoun; in writing {em ele} is not used.
 
-**Application.** In {a palavra de Deus}, the noun {palavra} is governed by the preposition {de}, and the Greek line (ὁ λόγος τοῦ θεοῦ) carries {τοῦ} in the **genitive**: Greek says which relation it is by case, and Portuguese says it by preposition. In {falei a Moisés}, on the other hand, the preposition {a} belongs to the verb {falar} and not to the noun. The same preposition sits in two different places, and that is why government is the hardest key in translation.
+## The noun
 
-**Check.** Ask three questions. Is the **governor** a verb, a noun or an adjective? Does it have **more than one** possible government? And would the preposition **change the meaning**? If the preposition is not obvious, look for the **verb of origin** of the noun: in {necessidade}, the verb is {necessitar}, and the preposition is that verb own. And note the **dative without a mark**, where Greek uses a case and Portuguese sometimes uses no preposition at all.`),
+Nouns and adjectives also have their prepositions: {obediência a} "obedience to", {confiança em} "trust in", {cheio de} "full of", {fiel a} "faithful to". Many follow the verb of the same family: {obedecer a}, {obediência a}.`),
   vocab: [
-    V('regência verbal', 'regência verbal', 'relation between verb and term'),
-    V('regência nominal', 'regência nominal', 'relation between noun and term'),
-    V('transitivo direto', 'transitivo direto', 'verb with a direct object'),
-    V('transitivo indireto', 'transitivo indireto', 'verb with an indirect object'),
-    V('intransitivo', 'intransitivo', 'verb with no object'),
-    V('necessidade', 'necessidade', 'noun coming from {necessitar}'),
-    V('obedecer', 'obedecer', 'requires {a}'),
-    V('crer', 'crer', 'requires {em}'),
-    V('gostar', 'gostar', 'requires {de}'),
-    V('assistir', 'assistir', 'requires {a} in one sense and nothing in the other'),
+    V('regência', 'regência', 'government'),
+    V('obedecer', 'obedecer', 'to obey'),
+    V('crer', 'crer', 'to believe'),
+    V('precisar', 'precisar', 'to need'),
+    V('confiança', 'confiança', 'trust'),
+    V('cheio', 'cheio', 'full'),
+    V('fiel', 'fiel', 'faithful'),
+    V('graça', 'graça', 'grace'),
+    V('abençoou', 'abençoar', 'blessed'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'Verbal government is the relation between the verb and the term it completes: in {crer em Deus}, the preposition {em} is required by {crer}, and without it the sentence is not finished.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'Nominal government comes from the verb of origin: in {necessidade de amar}, the noun {necessidade} comes from {necessitar}, which requires {de}, and the preposition is its own.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'The required preposition belongs inside the term: in {falei a Moisés}, {a} stays attached to {falar}, and the whole {a Moisés} is what the indirect object is.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'Government without a preposition exists: in {assistiu à missa} and {assistiu o jogo}, the verb {assistir} changes government according to the sense.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'Government is the hardest key in translation, because Greek marks by case and Portuguese by preposition: {ὁ λόγος τοῦ θεοῦ} is {a palavra de Deus}.',
-      ),
-    },
+    { n: '1', text: T('Direct transitive: no preposition, pronoun {o}, {a}.') },
+    { n: '2', text: T('Indirect transitive with {a}: usually the pronoun {lhe}.') },
+    { n: '3', text: T('{em} + {ele} gives {nele}; {de} + {ele} gives {dele}.') },
   ],
   notes: [
-    {
-      label: T('The Greek case that becomes a preposition'),
-      text: T(
-        'The Greek genitive has a range of values that Portuguese distributes among {de}, {do}, {para} and the absence of a preposition. Where Greek writes {τοῦ θεοῦ}, Portuguese may write {de Deus} or {do Senhor}. The information is the same; what changes is the means, and that is why word for word translation fails exactly here.',
-      ),
-    },
-    {
-      label: T('A verb that changes government within one meaning'),
-      text: T(
-        '{Assistir} means to watch and means to be present, and the two government patterns differ: {assistiu o jogo} and {assistiu à missa}. What settles it is the sense, not the form. That is why a dictionary that gives only the preposition without the sense teaches the wrong thing.',
-      ),
-    },
+    { label: T('{amar a Deus}'), text: T('{amar} is a direct transitive verb: {amar o próximo} "to love one\'s neighbour". With {Deus}, however, {a} often appears: {amar a Deus} "to love God". The verb has not changed; it is a direct object with a preposition, used for reverence or clarity.') },
   ],
   examples: [
-    {
-      text: 'crer em Deus',
-      gloss: T('{crer} requires the preposition {em}: {crer Deus} is wrong.'),
-    },
-    {
-      text: 'obedecer ao pai',
-      gloss: T(
-        '{obedecer} requires {a}; with a pronoun it becomes {obedecer-lhe} with no preposition.',
-      ),
-    },
-    {
-      text: 'gostar da música',
-      gloss: T('{gostar} requires {de}, and the article {a} closes the crasis.'),
-    },
-    {
-      text: 'a necessidade de amar',
-      gloss: T(
-        '{necessidade} comes from {necessitar} and requires {de}: it is nominal government.',
-      ),
-    },
-    {
-      text: 'a palavra de Deus',
-      gloss: T(
-        '{palavra} requires {de}; in Greek {τοῦ θεοῦ} marks the same relation with a genitive.',
-      ),
-    },
-    {
-      text: 'falei a Moisés',
-      gloss: T('{a} is required by the verb {falar}, and {Moisés} is the indirect object.'),
-    },
-    { text: 'assistiu à missa', gloss: T('Sense of being present: {assistir} requires {a}.') },
-    { text: 'assistiu o jogo', gloss: T('Sense of watching: the same verb takes no preposition.') },
-    {
-      text: 'confiou nele',
-      gloss: T('{confiar} requires {em}, and the pronoun {lhe} drops the preposition.'),
-    },
+    { text: 'até o vento e o mar lhe obedecem', gloss: T('Even the wind and the sea obey him. In Portuguese one obeys "to" someone, hence "lhe", indirect object.') },
+    { text: 'Deus os abençoou', gloss: T('God blessed them. "Abençoar" is a direct transitive verb, hence "os".') },
+    { text: 'cheio de graça e de verdade', gloss: T('Full of grace and truth. The adjective "cheio" requires "de".') },
   ],
   tables: [
-    {
-      caption: T('Prepositions required by verbs'),
-      head: [T('Verbo'), T('Exige'), T('Não admite'), T('Exemplo')],
-      rows: [
-        [T('{crer}'), T('{em}'), T('{crer Deus}'), T('{crer em Deus}')],
-        [T('{obedecer}'), T('{a}'), T('{obedecer o pai}'), T('{obedecer ao pai}')],
-        [T('{gostar}'), T('{de}'), T('{gostar música}'), T('{gostar da música}')],
-        [T('{aspirar}'), T('{a}'), T('{aspirar o céu}'), T('{aspirar ao céu}')],
-        [T('{depender}'), T('{de}'), T('{depender alguém}'), T('{depender de alguém}')],
-        [T('{confiar}'), T('{em}'), T('{confiar nele}'), T('{confiar em ele}')],
-        [T('{lembrar}'), T('{de}'), T('{lembrar aquilo}'), T('{lembrar-se daquilo}')],
-        [
-          T('{assistir}'),
-          T('{a} ou nada'),
-          T('o sentido decide'),
-          T('{assistir à missa}, {assistir o jogo}'),
-        ],
-      ],
-    },
-    {
-      caption: T('Nominal government: from the noun to the verb'),
-      head: [T('Nome'), T('Verbo de origem'), T('Exige'), T('Exemplo')],
-      rows: [
-        [T('{necessidade}'), T('{necessitar}'), T('{de}'), T('{a necessidade de amar}')],
-        [T('{amor}'), T('{amar}'), T('{a}'), T('{o amor a Deus}')],
-        [T('{amigo}'), T('{amar}'), T('{de}'), T('{amigo de Deus}')],
-        [T('{fiel}'), T('{crer}'), T('{a}'), T('{fiel a Deus}')],
-        [T('{necessidade}'), T('{necessitar}'), T('{de}'), T('{a necessidade de vir}')],
-        [T('{simpatia}'), T('{simpatizar}'), T('{por}'), T('{simpatia por ele}')],
-        [T('{obrigação}'), T('{obrigar}'), T('{de}'), T('{a obrigação de vir}')],
-        [T('{necessidade}'), T('{necessitar}'), T('{de}'), T('{necessidade de descanso}')],
-      ],
-    },
-    {
-      caption: T('Verbal and nominal government side by side'),
-      head: [T('Verbo'), T('Nome derivado'), T('Preposição em comum')],
-      rows: [
-        [T('{crer em}'), T('{confiança em}'), T('{em}')],
-        [T('{obedecer a}'), T('{obediência a}'), T('{a}')],
-        [T('{gostar de}'), T('{gosto por}'), T('{de} muda para {por}')],
-        [T('{amar a}'), T('{amor a}'), T('{a}')],
-        [T('{depender de}'), T('{dependência de}'), T('{de}')],
-      ],
-    },
+    { caption: T('Common patterns'), head: [T('Word'), T('Preposition'), T('Example')], rows: [['ouvir', T('none'), 'ouvir a voz'], ['obedecer', 'a', 'obedecer ao Senhor'], ['crer', 'em', 'crer nele'], ['precisar', 'de', 'precisar de paz'], ['cheio', 'de', 'cheio de alegria'], ['fiel', 'a', 'fiel à promessa']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which sentence has the correct government?'),
-    options: [T('crer em Deus'), T('crer Deus'), T('obedecer o pai'), T('gostar a música')],
-    answer: 0,
-    hint: T('{crer} requires {em}; the other three swapped the preposition.'),
-  },
+  exercise: { kind: 'choose', prompt: T('Complete: "Os filhos obedecem ___ pais" ("The children obey their parents").'), options: [T('aos'), T('dos'), T('nos')], answer: 0, explanation: T('{obedecer} requires {a}, and {a} + {os} gives {aos}.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('In {a necessidade de amar}, the preposition {de} was required by:'),
-      options: [
-        T('the noun {necessidade}'),
-        T('the verb {amar}'),
-        T('the noun {amor}'),
-        T('the article {a}'),
-      ],
-      answer: 0,
-      hint: T('{necessidade} comes from {necessitar}, and the preposition comes with it.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each verb to the preposition it requires.'),
-      pairs: [
-        { a: T('{crer}'), b: T('{em}') },
-        { a: T('{obedecer}'), b: T('{a}') },
-        { a: T('{gostar}'), b: T('{de}') },
-        { a: T('{aspirar}'), b: T('{a}') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('undefined'),
-      answer: 'nome',
-      hint: T('In {o amor de Deus}, the noun {amor} is the governor.'),
-    },
+    { kind: 'fill', prompt: T('Join {em} + {ele}: "Conheço Jesus e creio ___" ("I know Jesus and believe in him").'), answer: 'nele', hint: T('It is the masculine of {nela}.'), explanation: T('In writing, {em} merges with the pronoun {ele}.') },
+    { kind: 'choose', prompt: T('Complete: "cheio ___ graça" ("full of grace").'), options: [T('de'), T('em'), T('a')], answer: 0, explanation: T('The preposition {cheio} requires is {de}.') },
+    { kind: 'match', prompt: T('Match the verb with its usual pattern.'), pairs: [{ a: 'ouvir', b: T('no preposition') }, { a: 'obedecer', b: T('with "a"') }, { a: 'crer', b: T('with "em"') }, { a: 'precisar', b: T('with "de"') }], answer: [0, 1, 2, 3], explanation: T('Each verb takes its complement in its own way; it is best to learn both together.') },
   ],
 };

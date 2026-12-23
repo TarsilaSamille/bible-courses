@@ -2,208 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
+  title: T('Sujeito e predicado'),
+  subtitle: T('Jesus chorou. Disse Deus.'),
   section: T('A oração e seus termos'),
-  title: T('Termos essenciais da oração'),
-  subtitle: T('Sujeito e predicado'),
-  body: C(`**Visão geral.** O {sujeito} é aquilo de que se declara algo: em {No princípio criou Deus os céus e a terra}, {Deus} é o sujeito, e a resposta à pergunta {quem?} o confirma.
+  bibleRef: ['JHN.11.35', 'GEN.1.1', 'PSA.23.6'],
+  body: C(`Uma oração se organiza em torno de um verbo. Seus dois termos essenciais são o sujeito e o predicado.
 
-**Regra 1.** O sujeito tem quatro formas: {simples} ({Deus}), {composto} ({Deus e a sua palavra}), {oculto} ({os discípulos}) e {indeterminado} ({se diz que}).
+## O sujeito
 
-**Regra 2.** O {predicado} é o que se declara do sujeito, e o verbo é o seu núcleo: em {Deus criou os céus}, o predicado é {criou os céus}, e a forma {criou} diz o que aconteceu.
+É o termo com que o verbo concorda. Ache o verbo e pergunte quem ou o quê: em {a luz resplandece nas trevas}, o que resplandece? {a luz}. O resto, {resplandece nas trevas}, é o predicado: aquilo que se declara.
 
-**Regra 3.** O {verbo de ligação} junta o {predicativo} ao sujeito: em {Deus é bom}, {é} liga, e {bom} diz o que se declara de {Deus}, sem verbo haver.
+## O núcleo
 
-**Regra 4.** A posição do sujeito não define a função: em {E, logo, disse o SENHOR a Moisés}, o sujeito {o SENHOR} vem depois do verbo {disse}, e ainda assim é sujeito.
+É a palavra principal do sujeito. Em {a tua palavra permanece}, o núcleo é {palavra}. Com um núcleo, o sujeito é simples; com dois ou mais, composto: {a bondade e a misericórdia}.
 
-**Aplicação.** Em {No princípio criou Deus os céus e a terra}, a ordem grega (ὁ θεὸς ἐποίησεν τοὺς οὐρανοὺς) traz o sujeito {Deus} depois do verbo {criou}, e a análise não muda por isso. O predicado é {criou os céus e a terra}, com os objetos {os céus} e {a terra}. E {no princípio} é adjunto adverbial de tempo: pode ir para o fim da frase sem quebrar nada, o que já denuncia o que é acessório.
+## O sujeito depois do verbo
 
-**Verificação.** Faça três perguntas, sempre nesta ordem: qual é o **verbo** e que pessoa e número ele exige? Qual é o substantivo que **aceita** esse verbo, e não o primeiro que aparece? O que resta depois do sujeito e do verbo é **predicado**? E o sujeito é simples, composto, oculto, indeterminado ou inexistente? Quatro perguntas, e o núcleo da oração está montado.`),
+A ordem pode mudar. Em {criou Deus os céus}, quem criou foi {Deus}: ele é o sujeito, embora venha depois.
+
+## O sujeito oculto
+
+Às vezes a terminação do verbo já diz quem é. Em {pequei}, só pode ser {eu}. A escola chama esse sujeito de oculto ou desinencial.`),
   vocab: [
-    V('sujeito', 'sujeito', 'sujeito'),
-    V('predicado', 'predicado', 'predicado'),
-    V('sujeito simples', 'sujeito simples', 'um só núcleo'),
-    V('sujeito composto', 'sujeito composto', 'dois ou mais núcleos'),
-    V('sujeito oculto', 'sujeito oculto', 'presumido pela forma do verbo'),
-    V('sujeito indeterminado', 'sujeito indeterminado', 'não identificado na frase'),
-    V('verbo de ligação', 'verbo de ligação', 'liga sujeito e predicativo'),
-    V('predicativo', 'predicativo', 'atributo do sujeito via verbo de ligação'),
-    V('Deus', 'Deus', 'sujeito posposto em {criou Deus}'),
-    V('o SENHOR', 'o SENHOR', 'sujeito posposto em {disse o SENHOR}'),
+    V('oração', 'oração', 'enunciado organizado em torno de um verbo'),
+    V('sujeito', 'sujeito', 'termo com que o verbo concorda'),
+    V('predicado', 'predicado', 'aquilo que se declara do sujeito'),
+    V('núcleo', 'núcleo', 'palavra principal de um termo'),
+    V('chorar', 'chorar', 'derramar lágrimas'),
+    V('criou', 'criar', 'fez existir'),
+    V('bondade', 'bondade', 'qualidade de quem é bom'),
+    V('misericórdia', 'misericórdia', 'compaixão que perdoa'),
+    V('pequei', 'pecar', 'cometi pecado'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'O {sujeito} é aquilo de que se declara algo: em {No princípio criou Deus os céus e a terra}, {Deus} é o sujeito, e a resposta à pergunta {quem?} o confirma.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'O sujeito tem quatro formas: {simples} ({Deus}), {composto} ({Deus e a sua palavra}), {oculto} ({os discípulos}) e {indeterminado} ({se diz que}).',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'O {predicado} é o que se declara do sujeito, e o verbo é o seu núcleo: em {Deus criou os céus}, o predicado é {criou os céus}, e a forma {criou} diz o que aconteceu.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'O {verbo de ligação} junta o {predicativo} ao sujeito: em {Deus é bom}, {é} liga, e {bom} diz o que se declara de {Deus}, sem verbo haver.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'A posição do sujeito não define a função: em {E, logo, disse o SENHOR a Moisés}, o sujeito {o SENHOR} vem depois do verbo {disse}, e ainda assim é sujeito.',
-      ),
-    },
+    { n: '1', text: T('Sujeito é o termo com que o verbo concorda, esteja antes ou depois dele.') },
+    { n: '2', text: T('Um núcleo: sujeito simples. Dois ou mais: sujeito composto.') },
+    { n: '3', text: T('Sujeito oculto: não aparece, mas a terminação do verbo o mostra.') },
   ],
   notes: [
-    {
-      label: T('O sujeito que o grego escreve depois'),
-      text: T(
-        'O grego antigo quase sempre põe o sujeito depois do verbo, como em {ὁ θεὸς ἐποίησεν}, e o português antigo fazia o mesmo. O português atual antepõe o sujeito por hábito, e é por isso que many readers marcam {Deus} errado em {criou Deus os céus}: a posição mudou de século, e não de regra.',
-      ),
-    },
-    {
-      label: T('A pergunta que separa sujeito de objeto'),
-      text: T(
-        'Em {Jesus amou os seus amigos}, {Jesus} responde a {quem amou?} e {os seus amigos} responde a {o que amou?}. Em {Jesus foi amado}, não há o que, e o sujeito vai para a pergunta do agente. Os dois casos usam a mesma pessoa do verbo; o que muda é a pergunta que faz sentido.',
-      ),
-    },
+    { label: T('O que não vale como regra'), text: T('O sujeito nem sempre pratica a ação. Em {o mundo foi feito por ele}, o sujeito é {o mundo}, que recebe a ação. O que decide é a concordância com o verbo.') },
   ],
   examples: [
-    {
-      text: 'No princípio criou Deus os céus e a terra.',
-      gloss: T(
-        'Sujeito {Deus} posposto; predicado {criou os céus e a terra}; {no princípio} é adjunto de tempo.',
-      ),
-    },
-    {
-      text: 'Deus criou os céus e a terra.',
-      gloss: T('A mesma frase com o sujeito antecipado: a estrutura interna é idêntica.'),
-    },
-    {
-      text: 'Deus e a sua palavra recrearam o mundo.',
-      gloss: T('Sujeito composto {Deus e a sua palavra}, ligado por {e}, com o verbo no plural.'),
-    },
-    {
-      text: 'Os discípulos ouviram a palavra.',
-      gloss: T('Sujeito simples {os discípulos}, posposto ao verbo {ouviram}.'),
-    },
-    {
-      text: 'Vinde a mim, todos os que credem.',
-      gloss: T('O sujeito {todos os que suffer} vem expresso, e o verbo {Vinde} é o da principal.'),
-    },
-    {
-      text: 'Diz-se que a palavra foi escrita.',
-      gloss: T('Sujeito indeterminado: a forma {se} com verbo {diz-se} não diz quem diz.'),
-    },
-    {
-      text: 'Deus é bom.',
-      gloss: T(
-        'Verbo de ligação {é} e predicativo {bom}: o que se declara é a qualidade, não ação.',
-      ),
-    },
-    {
-      text: 'O Verbo ficou carne.',
-      gloss: T(
-        'Verbo de ligação {ficou} com predicativo {carne}, que é o que o Verbo passou a ser.',
-      ),
-    },
-    {
-      text: 'E, logo, disse o SENHOR a Moisés.',
-      gloss: T(
-        'Sujeito {o SENHOR} posposto, verbo {disse} na 3.ª do singular, {a Moisés} objeto indireto.',
-      ),
-    },
+    { text: 'Jesus chorou', gloss: T('Sujeito: «Jesus». Predicado: «chorou».') },
+    { text: 'No princípio, criou Deus os céus e a terra', gloss: T('Sujeito: «Deus», depois do verbo. O resto é o predicado.') },
+    { text: 'a bondade e a misericórdia me seguirão', gloss: T('Sujeito composto, com dois núcleos: «bondade» e «misericórdia».') },
   ],
   tables: [
-    {
-      caption: T('As quatro espécies de sujeito'),
-      head: [T('Espécie'), T('Como se reconhece'), T('Exemplo')],
-      rows: [
-        [T('{simples}'), T('um só núcleo'), T('{Deus}')],
-        [T('{composto}'), T('dois núcleos unidos por {e} ou {nem}'), T('{Deus e a sua palavra}')],
-        [T('{oculto}'), T('não está escrito; a forma do verbo o dá'), T('{os discípulos ouviram}')],
-        [
-          T('{indeterminado}'),
-          T('presente na frase, mas não identificado'),
-          T('{se diz que veio}'),
-        ],
-        [T('{inexistente}'), T('não existe; o verbo é impessoal'), T('{choveu}')],
-        [
-          T('{oracional}'),
-          T('uma oração inteira ocupa o lugar do sujeito'),
-          T('{É necessário que venhas}.'),
-        ],
-      ],
-    },
-    {
-      caption: T('As três espécies de predicado'),
-      head: [T('Espécie'), T('Núcleo'), T('Tem predicativo?'), T('Exemplo')],
-      rows: [
-        [T('{verbal}'), T('o verbo'), T('não'), T('{os discípulos viram}')],
-        [T('{nominal}'), T('o nome'), T('sim'), T('{A festa foi alegre}')],
-        [T('{verbo-nominal}'), T('verbo e nome'), T('sim'), T('{Ohipping foi alegre}')],
-      ],
-    },
-    {
-      caption: T('Verbos de ligação'),
-      head: [T('Verbo'), T('O que liga'), T('Frase')],
-      rows: [
-        [T('{ser}'), T('identidade, qualidade, estado'), T('{Deus é amor}')],
-        [T('{estar}'), T('estado passageiro'), T('{a portas estão fechadas}')],
-        [T('{ficar}'), T('resultado atingido'), T('{o barco ficou parado}')],
-        [T('{permanecer}'), T('estado que dura'), T('{permaneceu em silêncio}')],
-      ],
-    },
+    { caption: T('Ache o sujeito'), head: [T('Oração'), T('Sujeito'), T('Tipo')], rows: [['Jesus chorou.', 'Jesus', T('simples')], ['Disse Deus: Haja luz.', 'Deus', T('simples, depois do verbo')], ['O céu e a terra passarão.', 'o céu e a terra', T('composto')], ['Pequei contra o céu.', '(eu)', T('oculto')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {E, logo, disse o SENHOR a Moisés}, quem é o sujeito?'),
-    options: [
-      T('{o SENHOR}, porque responde a quem disse'),
-      T('{a Moisés}, porque vem depois do verbo'),
-      T('{logo}, porque é um advérbio'),
-      T('{disse}, porque é o verbo principal'),
-    ],
-    answer: 0,
-    hint: T('A posição depois do verbo não impede que seja sujeito.'),
-  },
+  exercise: { kind: 'choose', prompt: T('Em {perto está o Senhor}, qual é o sujeito?'), options: [T('o Senhor'), T('perto'), T('está')], answer: 0, explanation: T('Quem está perto? {o Senhor}. Ele vem depois do verbo, mas o verbo concorda com ele.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Em {Deus é bom}, o predicativo {bom} é:'),
-      options: [
-        T('predicativo do sujeito, ligado pelo verbo {é}'),
-        T('objeto direto de {é}'),
-        T('adjunto adnominal de {Deus}'),
-        T('agente da passiva'),
-      ],
-      answer: 0,
-      hint: T('Sem verbo de ligação, {bom} seria adjetivo atributivo.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a oração à espécie de sujeito que ela tem.'),
-      pairs: [
-        { a: T('{Deus e a sua palavra}'), b: T('sujeito composto') },
-        { a: T('{os discípulos ouviram}'), b: T('sujeito oculto') },
-        { a: T('{se diz que veio}'), b: T('sujeito indeterminado') },
-        { a: T('{É necessário que venhas}'), b: T('sujeito oracional') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('O {verbo} é o núcleo do {predicado}: o ______.'),
-      answer: 'verbo',
-      hint: T('Em {criou os céus}, o núcleo é {criou}.'),
-    },
+    { kind: 'fill', prompt: T('O sujeito oculto de {cremos em Deus} é o pronome ___.'), answer: 'nós', hint: T('Olhe a terminação {-mos}.'), explanation: T('A desinência {-mos} é da primeira pessoa do plural.') },
+    { kind: 'choose', prompt: T('O sujeito de {a fé e o amor permanecem} é:'), options: [T('composto'), T('simples'), T('oculto')], answer: 0, explanation: T('Há dois núcleos, {fé} e {amor}, e o verbo vai ao plural.') },
+    { kind: 'match', prompt: T('Ligue a oração ao seu sujeito.'), pairs: [{ a: 'Disse Deus.', b: 'Deus' }, { a: 'Chegaram os pastores.', b: 'os pastores' }, { a: 'Creio na promessa.', b: T('eu, oculto') }, { a: 'Vieste cedo.', b: T('tu, oculto') }], answer: [0, 1, 2, 3], explanation: T('Nas duas últimas, só a terminação do verbo mostra a pessoa.') },
   ],
 };

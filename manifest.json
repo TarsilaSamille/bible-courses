@@ -96,11 +96,11 @@
       "id": "pt-gram",
       "lang": "pt",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g85ad48db",
+      "contentVersion": "1.0.0+g7de8a3bc",
       "lessons": 31,
       "file": "courses/pt-gram.json",
-      "bytes": 1105995,
-      "sha256": "d342b1b33bd67416"
+      "bytes": 471196,
+      "sha256": "e34f16550ba3364e"
     },
     {
       "id": "ru",
@@ -126,11 +126,11 @@
       "id": "en",
       "lang": "en",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g026a68fd",
+      "contentVersion": "1.0.0+gb80eeaba",
       "lessons": 31,
       "file": "courses/en.json",
-      "bytes": 706613,
-      "sha256": "e9327e8e1ce2bd47"
+      "bytes": 448706,
+      "sha256": "463888b57180d302"
     },
     {
       "id": "zh",

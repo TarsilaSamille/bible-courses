@@ -2,234 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
+  title: T('Los otros términos de la oración'),
+  subtitle: T('Deus amou o mundo. Eu sou a luz.'),
   section: T('La oración y sus términos'),
-  title: T('Términos integrantes y accesorios'),
-  subtitle: T('Compleción, cualificación y circunstancia'),
-  body: C(`**Visión general.** El {objeto directo} completa el verbo sin preposición: en {Deus criou os céus}, {os céus} es objeto directo, y el verbo {criou} no exige nada más.
+  bibleRef: ['JHN.3.16', 'JHN.8.12', 'JHN.1.3'],
+  body: C(`Dentro del sujeto y del predicado hay términos menores. Unos completan un sentido que quedaría abierto; otros solo añaden información.
 
-**Regla 1.** El {objeto indirecto} viene con la preposición que el verbo exige: en {Deus falou a Moisés}, la preposición {a} la exige {falar}, y {Moisés} es objeto indirecto.
+## Lo que completa el verbo
 
-**Regla 2.** El {complemento nominal} completa un nombre, no un verbo: en {o amor de Deus}, la preposición {de} la exige {amor}, y {Deus} completa el nombre.
+El objeto directo se une al verbo sin preposición: {Deus amou o mundo} «Dios amó al mundo». El objeto indirecto se une con preposición: {creio em Deus} «creo en Dios». En portugués, el objeto directo de persona suele ir sin la preposición «a».
 
-**Regla 3.** El {agente de la pasiva} es el sujeto de la construcción pasiva: en {o mundo foi criado por Deus}, {por Deus} no es objeto, es quien realiza la acción.
+## Después del verbo copulativo
 
-**Regla 4.** Un {adjunto} añade algo y puede salir de la oración: en {E, ao anoitecer, disse aos seus discípulos}, {ao anoitecer} sale y la oración sigue entera.
+{ser}, {estar}, {parecer} «parecer» y {ficar} «quedar» pueden unir el sujeto a una característica. Esa característica se llama {predicativo do sujeito}, el atributo de la gramática española: {Deus é amor} «Dios es amor».
 
-**Aplicación.** En {Jesus, Senhor nosso, entrou em Jerusalém}, {Jesus} es sujeto, {entrou} es verbo, {em Jerusalém} es adjunto adverbial de lugar, y {Senhor nosso} es vocativo, un término que no entra en la relación sintáctica y cuya función es **llamar la atención**. Fíjate en que el vocativo va entre comas, y es esa puntuación lo que lo separa del resto.
+## Otros complementos
 
-**Verificación.** La prueba que lo decide es la retirada: quita el término y mira si la oración sigue teniendo sentido. Si no, es **integrante**. Si sí, es **accesorio**. Luego pregunta quién exige el término: el verbo da **objeto indirecto**, un nombre da **complemento nominal**, y nadie da nada, lo que hace del término un **adjunto**. Y por último: ¿el término concuerda con un nombre o está suelto?`),
+El complemento nominal completa un nombre: {o amor a Deus} «el amor a Dios». El agente de la pasiva dice quién hace la acción cuando el sujeto la recibe: {o mundo foi feito por ele} «el mundo fue hecho por él».
+
+## Los accesorios
+
+El {adjunto adnominal} acompaña a un sustantivo: {o bom Pastor} «el buen Pastor». El adjunto adverbial, o complemento circunstancial, da la circunstancia: {ele voltou cedo} «volvió temprano». La aposición explica un nombre: {Davi, o rei, cantou} «David, el rey, cantó».
+
+## El vocativo
+
+Llama a alguien y queda fuera del sujeto y del predicado: {Pai, pequei} «Padre, pequé».`),
   vocab: [
-    V('objeto direto', 'objeto direto', 'complemento del verbo sin preposición'),
-    V('objeto indireto', 'objeto indireto', 'complemento del verbo con preposición exigida'),
-    V('complemento nominal', 'complemento nominal', 'complemento de un nombre'),
-    V('agente da passiva', 'agente da passiva', 'sujeto de la construcción pasiva'),
-    V('adjunto adnominal', 'adjunto adnominal', 'caracteriza un nombre'),
-    V('adjunto adverbial', 'adjunto adverbial', 'indica circunstancia'),
-    V('aposto', 'aposto', 'explica un término anterior'),
-    V('vocativo', 'vocativo', 'se dirige al interlocutor'),
-    V('por Deus', 'por Deus', 'agente de la pasiva con {por}'),
-    V('Senhor nosso', 'Senhor nosso', 'vocativo entre comas'),
+    V('objeto', 'objeto', 'objeto'),
+    V('complemento', 'complemento', 'complemento'),
+    V('predicativo', 'predicativo', 'predicativo, atributo'),
+    V('adjunto', 'adjunto', 'adjunto'),
+    V('aposto', 'aposto', 'aposición'),
+    V('vocativo', 'vocativo', 'vocativo'),
+    V('amou', 'amar', 'amó'),
+    V('mundo', 'mundo', 'mundo'),
+    V('cedo', 'cedo', 'temprano'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'El {objeto directo} completa el verbo sin preposición: en {Deus criou os céus}, {os céus} es objeto directo, y el verbo {criou} no exige nada más.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'El {objeto indirecto} viene con la preposición que el verbo exige: en {Deus falou a Moisés}, la preposición {a} la exige {falar}, y {Moisés} es objeto indirecto.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'El {complemento nominal} completa un nombre, no un verbo: en {o amor de Deus}, la preposición {de} la exige {amor}, y {Deus} completa el nombre.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'El {agente de la pasiva} es el sujeto de la construcción pasiva: en {o mundo foi criado por Deus}, {por Deus} no es objeto, es quien realiza la acción.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'Un {adjunto} añade algo y puede salir de la oración: en {E, ao anoitecer, disse aos seus discípulos}, {ao anoitecer} sale y la oración sigue entera.',
-      ),
-    },
+    { n: '1', text: T('Sin preposición: objeto directo. Con preposición pedida por el verbo: objeto indirecto.') },
+    { n: '2', text: T('Después del verbo copulativo va el predicativo, no el objeto.') },
+    { n: '3', text: T('Los integrantes completan; los accesorios añaden. El vocativo queda aparte.') },
   ],
   notes: [
-    {
-      label: T('El término que el griego marca por caso'),
-      text: T(
-        'Donde el griego escribe {τῷ θεῷ}, el portugués escribe {a Deus}: el caso griego dice que el término es indirecto, y la preposición portuguesa dice lo mismo. Donde el griego escribe {ὀφθαλμοῖς} y el portugués {olhos}, el griego marca el objeto directo y el portugués no necesita marca. Por eso el régimen es la clave más difícil de la traducción.',
-      ),
-    },
-    {
-      label: T('El vocativo que desaparece cuando cambia el interlocutor'),
-      text: T(
-        'En {Senhor nosso, aqui estamo}, {Senhor} es vocativo, y la prueba es que el {nosotros} que viene justo después ya se refiere a {nosotros}. Si la oración gritara {mi Señor, apártate de mí}, el {mi} cambiaría de valor. Lo que lo decide es el referente del posesivo, no la coma.',
-      ),
-    },
+    { label: T('{estar} no siempre une'), text: T('En {o espírito está pronto} «el espíritu está pronto», {estar} es verbo copulativo y {pronto} es predicativo. En {o livro está na mesa} «el libro está en la mesa», {na mesa} indica lugar: es adjunto adverbial.') },
   ],
   examples: [
-    {
-      text: 'Deus criou os céus e a terra.',
-      gloss: T('{os céus} y {a terra} son objetos directos: completan {criou} sin preposición.'),
-    },
-    {
-      text: 'Deus falou a Moisés.',
-      gloss: T('{a Moisés} es objeto indirecto: la preposición {a} la exige {falar}.'),
-    },
-    {
-      text: 'o amor de Deus',
-      gloss: T(
-        '{de Deus} es complemento nominal de {amor}: quien exige la preposición es el nombre, no el verbo.',
-      ),
-    },
-    {
-      text: 'o mundo foi criado por Deus.',
-      gloss: T('{o mundo} es sujeto paciente y {por Deus} el agente de la pasiva, no un objeto.'),
-    },
-    {
-      text: 'a palavra dos deuses',
-      gloss: T('{dos deuses} es complemento nominal de {palavra}; el nombre {palavra} exige {de}.'),
-    },
-    {
-      text: 'Jesus, Senhor nosso, entrou em Jerusalém.',
-      gloss: T('{Senhor nosso} es vocativo; {em Jerusalém} es adjunto adverbial de lugar.'),
-    },
-    {
-      text: 'Jesus, o filho do carpinteiro, entrou em Jerusalém.',
-      gloss: T('{o filho del carpintero} es aposición de {Jesus}: explica y restringe el nombre.'),
-    },
-    {
-      text: 'No princípio, disse Deus.',
-      gloss: T('{No princípio} es adjunto adverbial de tiempo: quítalo y no se rompe nada.'),
-    },
-    {
-      text: 'O evangelho segundo Marcos começou assim.',
-      gloss: T(
-        '{segundo Marcos} es complemento nominal de {evangelho}, y {começou assim} lleva {assim} como adjunto de modo.',
-      ),
-    },
+    { text: 'Deus amou o mundo', gloss: T('Dios amó al mundo. «O mundo» completa «amou» sin preposición: objeto directo.') },
+    { text: 'Eu sou a luz do mundo', gloss: T('Yo soy la luz del mundo. «A luz do mundo» va después de un verbo copulativo: predicativo del sujeto.') },
+    { text: 'Todas as coisas foram feitas por ele', gloss: T('Todas las cosas fueron hechas por él. El sujeto «todas as coisas» recibe la acción; «por ele» es el agente de la pasiva.') },
   ],
   tables: [
-    {
-      caption: T('Integrantes y accesorios'),
-      head: [T('Termo'), T('Quem exige'), T('Teste da retirada'), T('Exemplo')],
-      rows: [
-        [
-          T('{objeto direto}'),
-          T('nada além do verbo'),
-          T('a frase perde sentido'),
-          T('{os céus} em {criou os céus}'),
-        ],
-        [
-          T('{objeto indireto}'),
-          T('o verbo, por preposição'),
-          T('a frase perde sentido'),
-          T('{a Moisés} em {falou a Moisés}'),
-        ],
-        [
-          T('{complemento nominal}'),
-          T('um nome'),
-          T('o nome fica incompleto'),
-          T('{de Deus} em {o amor de Deus}'),
-        ],
-        [
-          T('{agente da passiva}'),
-          T('a construção passiva'),
-          T('a ação perde autor'),
-          T('{por Deus} em {criado por Deus}'),
-        ],
-        [
-          T('{adjunto}'),
-          T('ninguém'),
-          T('a frase continua inteira'),
-          T('{ao anoitecer} em {ao anoitecer disse}'),
-        ],
-        [T('{aposto}'), T('ninguém'), T('a frase continua inteira'), T('{Senhor nosso}')],
-        [
-          T('{vocativo}'),
-          T('ninguém'),
-          T('a frase continua inteira'),
-          T('{Jesus} em {Jesus, Senhor nosso}'),
-        ],
-      ],
-    },
-    {
-      caption: T('Verbo que exige preposición'),
-      head: [T('Verbo'), T('Preposição exigida'), T('Frase')],
-      rows: [
-        [T('{falar}'), T('{a}'), T('{falou a Moisés}')],
-        [T('{obedecer}'), T('{a}'), T('{obedeceu ao pai}')],
-        [T('{crer}'), T('{em}'), T('{crer em Deus}')],
-        [T('{gostar}'), T('{de}'), T('{gostar da música}')],
-        [T('{aspirar}'), T('{a}'), T('{aspirar ao céu}')],
-        [T('{depender}'), T('{de}'), T('{depender da ajuda}')],
-        [T('{lembrar}'), T('{de}'), T('{lembrar-se da lei}')],
-        [T('{assistir}'), T('{a}'), T('{assistiu à missa}')],
-        [T('{visar}'), T('{a}'), T('{visou ao alto}')],
-        [T('{proceder}'), T('{de}'), T('{procedeu de Deus}')],
-      ],
-    },
-    {
-      caption: T('Objetos indirectos: pronombre o nombre'),
-      head: [T('Tipo'), T('Forma'), T('Exemplo')],
-      rows: [
-        [T('nome'), T('artigo ou demonstrativo + substantivo'), T('{falou a Moisés}')],
-        [T('pronome oblíquo'), T('{lhe}, {eles}, {nós}'), T('{falou-lhe}')],
-        [T('pronominal'), T('verbo + {me}, {te}, {se}'), T('{falou-me}')],
-        [T('com {a} fundida'), T('crase obrigatória'), T('{falou à árvore}')],
-      ],
-    },
+    { caption: T('Los términos en un ejemplo'), head: [T('Término'), T('Ejemplo'), T('Palabras')], rows: [[T('objeto directo'), 'Deus amou o mundo.', 'o mundo'], [T('objeto indirecto'), 'Creio em Deus.', 'em Deus'], [T('predicativo del sujeto'), 'Deus é amor.', 'amor'], [T('complemento nominal'), 'o amor a Deus', 'a Deus'], [T('agente de la pasiva'), 'O mundo foi feito por ele.', 'por ele'], [T('adjunto adnominal'), 'o bom Pastor', 'o, bom'], [T('adjunto adverbial'), 'Ele voltou cedo.', 'cedo'], [T('aposición'), 'Davi, o rei, cantou.', 'o rei']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {Deus falou a Moisés}, {a Moisés} es objeto indirecto porque:'),
-    options: [
-      T('viene con la preposición {a}, que exige el verbo {falar}'),
-      T('es un sustantivo, y un sustantivo es siempre objeto directo'),
-      T('va después del verbo, y lo que va después es indirecto'),
-      T('completa el nombre {Deus}, no el verbo'),
-    ],
-    answer: 0,
-    hint: T('Sustituye por {le}: {habló-le} sigue siendo correcto.'),
-  },
+  exercise: { kind: 'choose', prompt: T('En {creio em Deus}, {em Deus} es:'), options: [T('objeto directo'), T('objeto indirecto'), T('sujeto')], answer: 1, explanation: T('Completa el verbo con la preposición {em}. El sujeto es {eu}, oculto.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('En {o amor de Deus}, {de Deus} es:'),
-      options: [
-        T('complemento nominal, porque completa el nombre {amor}'),
-        T('objeto directo de {amor}'),
-        T('adjunto adverbial de lugar'),
-        T('agente de la pasiva'),
-      ],
-      answer: 0,
-      hint: T('Quien exige la preposición es {amor}, un nombre, y no un verbo.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada término con su papel en la oración.'),
-      pairs: [
-        { a: T('{os céus} en {criou os céus}'), b: T('objeto directo') },
-        { a: T('{a Moisés} en {falou a Moisés}'), b: T('objeto indirecto') },
-        { a: T('{Senhor nosso}'), b: T('vocativo') },
-        { a: T('{por Deus}'), b: T('agente de la pasiva') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('El término que puede salir de la oración sin romperla es ______.'),
-      answer: 'acessório',
-      hint: T('Quita un integrante y la oración pierde sentido.'),
-    },
+    { kind: 'fill', prompt: T('Cambia {a luz} por un pronombre: {Deus criou a luz} «Dios creó la luz», «Deus ___ criou».'), answer: 'a', hint: T('Objeto directo, femenino, singular.'), explanation: T('El objeto directo femenino singular se retoma con el pronombre {a}.') },
+    { kind: 'choose', prompt: T('En {Deus é amor}, {amor} es:'), options: [T('objeto directo'), T('predicativo del sujeto'), T('adjunto adverbial')], answer: 1, explanation: T('{é} es verbo copulativo: une {Deus} con lo que se dice de él.') },
+    { kind: 'match', prompt: T('¿Qué término está entre paréntesis?'), pairs: [{ a: '(Pai), pequei.', b: T('vocativo') }, { a: 'Davi, (o rei), cantou.', b: T('aposición') }, { a: 'A luz foi feita (por Deus).', b: T('agente de la pasiva') }, { a: 'Ele voltou (cedo).', b: T('adjunto adverbial') }], answer: [0, 1, 2, 3], explanation: T('El vocativo llama; la aposición explica; el agente hace la acción; el adjunto da la circunstancia.') },
   ],
 };

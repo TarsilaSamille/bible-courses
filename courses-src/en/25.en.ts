@@ -2,153 +2,68 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 25,
-  title: T('The verb: the twelve combinations with have and do'),
-  subtitle: T('have gone × went — the distinction of aspect'),
+  title: T('Asking and answering'),
+  subtitle: T('Do you believe? Yes, I do. Who came?'),
   section: T('The verb'),
-  body: C(`## One auxiliary, twelve combinations
+  bibleRef: ['JHN.21.17', 'JHN.9.35', 'JHN.11.26-27'],
+  body: C(`An English question needs a helping verb before the subject. The short answer uses the same helping verb.
 
-English tense is not in the main verb: it is in the **auxiliary**. The auxiliary inflects for person and the main verb stays in the shape that auxiliary requires, and twelve combinations cover almost everything.
+## A helping verb is already there
 
-With {be} there are two: {am working}, {is working}, {are working}, {was working}, {were working}. With {have} there are three: {have worked}, {has worked}, {had worked}. With {do} there are three: {do work}, {does work}, {did work}. With {will} and {shall} there are two: {will go}, {shall go}. With the modals there are two: {can go}, {must go}.
+It changes places with the subject: {he is here} becomes {Is he here?}; {they have come} becomes {Have they come?}; {you can see} becomes {Can you see?}.
 
-The main verb always follows the same logic: {be} takes {ing}, {have} takes the participle, and {do}, {will}, {shall} and the modals take the base. Once that column is understood, what remains is memorizing the auxiliary.
+## No helping verb
 
-## The mistake Portuguese produces
+Bring in {do}, {does} or {did}: {Do you believe?}, {Did he answer?}. The question word comes before everything: {Where do you live?}, {Why did he weep?} "for what reason".
 
-The costliest error for a Portuguese speaker here is {I have went}. The sentence is wrong because {went} is past and not participle: the participle of {go} is {gone}.
+## When we ask about the subject
 
-The cause of the mistake is that Portuguese has one tense for both jobs. "Eu fui" and "eu tenho ido" are different sentences in Portuguese, but the learner formed the idea that both fitted in one verb. They do not: {I went} says the fact is past and closed; {I have gone} says the fact has a result that holds now.
+If {who} or {what} is the subject, {do} does not come in: {Who came?} "which person arrived". Compare {Who did you see?}, where {who} is the object.
 
-John 9:25 in the KJV has exactly that pair: {whereas I was blind, now I see}. The {was} looks back and the {see} looks at now, and the same subject appears in both halves. Portuguese read loosely writes "era cego e vejo"; English draws the distinction inside the sentence.
+## The short answer
 
-## Three ways of saying that you did it
+{Yes, I do.} {No, he didn't.} {Yes, they have.} A bare "yes" can sound abrupt. We repeat the helping verb, not the main verb.
 
-For one event English offers three or four constructions, and the choice is about aspect rather than clock time. {I went} is the simple past: the event happened and is over. {I have gone} is the present perfect: the event matters now, through its result. {I had gone} is the past perfect: the event comes before another past. {I am going} is the continuous: the action is under way.
+## do for emphasis
 
-The question that decides is **what the listener needs to know**: if they need a point in time, use the past; if they need the result, use the perfect. Portuguese almost always prefers the point, which is why {I have gone} sounds strange to a learner and {I went} sounds natural even when the result is what matters.
+{do} in a statement gives it force: {I do believe} "I really believe, do not doubt it".
 
-## will, shall and the modals
+## In the KJV
 
-The future has more than one form because English distinguishes three intentions. {Will} is decision, prediction or offer: {I will call you}. {Shall} shows up in questions and offers: {Shall we go?} And {going to} is an intention formed before the moment of speaking: {I am going to call you}.
-
-The modals have neither participle nor past. {Can go} is present, {could go} is past, and {will be able to go} is future. It is the only family where the past is a separate shape without {ed}, and it settles most of what a learner would call irregularity.`),
+The main verb could go straight to the front: {Lovest thou me?} is {Do you love me?}. Both patterns live side by side in the text.`),
   vocab: [
-    V('have worked', 'work', 'have worked'),
-    V('has worked', 'work', 'has worked'),
-    V('had worked', 'work', 'had worked'),
-    V('am going', 'go', 'am going'),
-    V('have gone', 'go', 'have gone'),
-    V('had gone', 'go', 'had gone'),
-    V('will go', 'go', 'will go'),
-    V('shall go', 'go', 'shall go'),
-    V('can go', 'go', 'can go'),
-    V('must go', 'go', 'must go'),
-    V('do work', 'work', 'do work'),
-    V('did work', 'work', 'did work'),
-    V('I went', 'go', 'I went'),
-    V('were blind', 'be', 'were blind'),
-    V('now I see', 'see', 'now I see'),
+    V('who', 'who', 'which person'),
+    V('what', 'what', 'which thing'),
+    V('where', 'where', 'in what place'),
+    V('when', 'when', 'at what time'),
+    V('why', 'why', 'for what reason'),
+    V('how', 'how', 'in what way'),
+    V('live', 'live', 'to have one\'s home; to be alive'),
+    V('yes', 'yes', 'word that agrees'),
+    V('no', 'no', 'word that refuses or denies'),
+    V('grieve', 'grieve', 'to make or be very sad'),
   ],
   rules: [
-    { n: '1', text: T('Tense lives in the auxiliary, not in the main verb.') },
-    {
-      n: '2',
-      text: T(
-        'Be takes -ing, have takes the participle, and do, will, shall and the modals take the base of the verb.',
-      ),
-    },
-    { n: '3', text: T('I have went is wrong: the participle of go is gone.') },
-    {
-      n: '4',
-      text: T(
-        'I went marks the past as closed; I have gone marks the past through the result that holds now.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Will is decision or prediction, shall is offer or question, and going to is intention formed before speaking.',
-      ),
-    },
+    { n: '1', text: T('Question: helping verb + subject + verb.') },
+    { n: '2', text: T('{Who came?}: when {who} is the subject, no {do}.') },
+    { n: '3', text: T('Short answer: {yes} or {no} + subject + helping verb.') },
   ],
   notes: [
-    {
-      label: T('Biblical:'),
-      text: T(
-        'John 9:25 reads whereas I was blind, now I see: the past looks back and the present looks at now, in the same sentence and with the same subject.',
-      ),
-    },
-    {
-      label: T('Diagnosis:'),
-      text: T(
-        'If a learner writes I have went, the problem is the participle and not the tense. The shape went is past; the participle is gone, and it is the participle the auxiliary requires.',
-      ),
-    },
+    { label: T('Both patterns in the KJV'), text: T('In John 9:35 the helping verb already appears: {Dost thou believe on the Son of God?}, with {dost}, the form of {do} for {thou}. In John 11:26 it is absent: {Believest thou this?}.') },
   ],
   examples: [
-    { text: '{I went}', gloss: T('I went — closed past') },
-    { text: '{I have gone}', gloss: T('I have gone — the result holds now') },
-    { text: '{I had gone}', gloss: T('I had gone — before another past') },
-    { text: '{I am going}', gloss: T('I am going — under way') },
-    { text: '{whereas I was blind, now I see}', gloss: T('whereas I was blind, now I see') },
-    { text: '{He has worked here for ten years}', gloss: T('He has worked here for ten years') },
-    { text: '{They had already left}', gloss: T('They had already left') },
-    { text: '{Shall we go}', gloss: T('shall we go?') },
-    { text: '{I will call you}', gloss: T('I will call you') },
-    { text: '{I must go now}', gloss: T('I must go now') },
+    { text: 'Simon, son of Jonas, lovest thou me?', gloss: T('Simon, do you love me?') },
+    { text: 'Dost thou believe on the Son of God?', gloss: T('Do you believe in the Son of God?') },
+    { text: 'Believest thou this?', gloss: T('Do you believe this?') },
+    { text: 'Did they hear him? Yes, they did.', gloss: T('They were able to hear his words, and the answer says so.') },
   ],
   tables: [
-    {
-      caption: T('The twelve combinations'),
-      head: [T('Auxiliary'), T('Main verb'), T('Combinations')],
-      rows: [
-        ['{am / is / are}', '{+ing}', '{am working, is working, are working}'],
-        ['{was / were}', '{+ing}', '{was working, were working}'],
-        ['{have / has}', T('{+participle}'), '{have worked, has worked}'],
-        ['{had}', T('{+participle}'), '{had worked}'],
-        ['{do / does}', T('base'), '{do work, does work}'],
-        ['{did}', T('base'), '{did work}'],
-        ['{will / shall}', T('base'), '{will go, shall go}'],
-        ['{can / could}', T('base'), '{can go, could go}'],
-        ['{must}', T('base'), '{must go}'],
-      ],
-    },
-    {
-      caption: T('Four ways to speak of one event'),
-      head: [T('Form'), T('What it says'), T('Question it answers')],
-      rows: [
-        ['{I went}', T('simple past'), T('when did it happen?')],
-        ['{I have gone}', T('present perfect'), T('and now, what is the result?')],
-        ['{I had gone}', T('past perfect'), T('what had happened before?')],
-        ['{I am going}', T('continuous'), T('what is happening now?')],
-      ],
-    },
+    { caption: T('Question and short answer'), head: [T('Question'), T('Answer: yes'), T('Answer: no')], rows: [['Do you know him?', 'Yes, I do.', 'No, I don\'t.'], ['Does she live here?', 'Yes, she does.', 'No, she doesn\'t.'], ['Did he come?', 'Yes, he did.', 'No, he didn\'t.'], ['Is he here?', 'Yes, he is.', 'No, he isn\'t.'], ['Have they gone?', 'Yes, they have.', 'No, they haven\'t.']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which sentence is correct?'),
-    options: [T('I have went'), T('I have gone'), T('I have go'), T('I am went')],
-    answer: 1,
-    hint: T('After have comes the participle, which in go is gone.'),
-  },
+  exercise: { kind: 'choose', prompt: T('Which question is right in today\'s English?'), options: [T('Where lives he now?'), T('Where does he live?'), T('Where does he lives?')], answer: 1, explanation: T('In today\'s English {does} comes in, and {live} stays in the base form.') },
   exercises: [
-    { kind: 'fill', prompt: T("Complete: 'She ___ working.' (now)"), answer: 'is' },
-    { kind: 'fill', prompt: T("Complete: 'They ___ already left.'"), answer: 'have' },
-    {
-      kind: 'match',
-      prompt: T('Match the auxiliary to the shape it requires.'),
-      pairs: [
-        { a: '{have worked}', b: T('participle') },
-        { a: '{is working}', b: T('-ing') },
-        { a: '{will go}', b: T('base') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence says he has not arrived yet?'),
-      options: [T('He did not come'), T('He has not come'), T('He is not come'), T('He not came')],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Fill in: "Why ___ he weep?" (you ask about yesterday).'), answer: 'did', hint: T('The helping verb of the past simple.'), explanation: T('{weep} is in the base form, and the past shows in {did}.') },
+    { kind: 'choose', prompt: T('In {Who called you?}, {who} is:'), options: [T('the one who was called'), T('the one who called'), T('the place of the call')], answer: 1, explanation: T('Without {did}, {who} is the subject and {you} is the object.') },
+    { kind: 'match', prompt: T('Match the question with its short answer.'), pairs: [{ a: 'Is he ill?', b: 'Yes, he is.' }, { a: 'Has he eaten?', b: 'Yes, he has.' }, { a: 'Can he walk?', b: 'Yes, he can.' }, { a: 'Does he work?', b: 'Yes, he does.' }], answer: [0, 1, 2, 3], explanation: T('The answer repeats the helping verb that opens the question.') },
   ],
 };

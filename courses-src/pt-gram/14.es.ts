@@ -2,210 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
-  section: T('La flexión de la palabra y la concordancia'),
-  title: T('Flexión nominal'),
-  subtitle: T('Género, número y grado'),
-  body: C(`**Visión general.** El {género} de los nombres lo da la terminación, y por eso {amigo} es masculino y {amiga} es femenino: la {o} y la {a} son la marca.
+  title: T('Plural, género y grado'),
+  subtitle: T('corações, irmã, santíssimo'),
+  section: T('La flexión y la concordancia'),
+  bibleRef: ['PHP.4.7', 'JHN.1.4', 'PSA.23.3'],
+  body: C(`El sustantivo y el adjetivo se flexionan en número y en género. El grado indica tamaño o intensidad.
 
-**Regla 1.** El {plural regular} añade {-s} o {-es}: {libro} da {libros}, {lápis} da {lápis}, {pan} da {panes}, y {Dios} da {Dioses}.
+## El plural
 
-**Regla 2.** El {número} tiene plurales irregulares: {hombre} da {hombres}, {pan} da {panes}, y {mano} da {manos}, donde el plural no añade nada visible.
+Tras vocal se añade {-s}: {casas} «casas». Tras {-r} o {-z} se añade {-es}: {pastores} «pastores», {luzes} «luces». El final {-m} pasa a {-ns}: {homens} «hombres». Los finales {-al}, {-el}, {-ol} cambian {-l} por {-is}: {animais} «animales», {fiéis} «fieles», {sóis} «soles».
 
-**Regla 3.** El {comparativo} sintético usa {-or} u {-ior}: {alto} da {más alto} y {altísimo}; el {superlativo absoluto} no lleva expresión de comparación.
+## El final {-ão}
 
-**Regla 4.** {Aumentativo} y {diminutivo} cambian de escala, no de sentido: {libro} da {librón} y {librito}, y el sentido sigue siendo el mismo.
+Tiene tres plurales: {-ões}, el más común, {corações} «corazones»; {-ães}, {pães} «panes»; {-ãos}, {irmãos} «hermanos», {mãos} «manos». Aprende cada palabra con el suyo.
 
-**Aplicación.** En {Deus amou o mundo}, el artículo {o} es masculino singular y {mundo} es sustantivo masculino singular, y el plural {mundos} confirma la flexión. En {as maiores profetas}, {as} es artículo femenino plural, {maiores} es comparativo de {grande}, y {profetas} es sustantivo femenino plural. Fíjate en que el adjetivo {maiores} concuerda con el sustantivo {profetas} y **no** con el artículo {as}: los dos son femeninos, pero la concordancia es con el nombre, siempre.
+## El género
 
-**Verificación.** Cuatro preguntas resuelven la flexión nominal entera: ¿cuál es el **género**, cuál el **número**, el comparativo es **sintético** ({-or, -ior}) o **analítico** ({más}), y el superlativo necesita expresión de comparación? Y una quinta, la más importante de todas: el adjetivo concuerda con el **sustantivo**, y por eso {os maiores} y {as maiores} comparten el mismo {maiores}.`),
+Muchos cambian {-o} por {-a}: {filho} «hijo», {filha} «hija». Otros cambian más: {irmão} «hermano», {irmã} «hermana»; {leão} «león», {leoa} «leona»; {profeta} «profeta», {profetisa} «profetisa». Algunos usan otra palabra: {homem} «hombre», {mulher} «mujer».
+
+## El grado
+
+En el sustantivo hay aumentativo, {casarão} «caserón», y diminutivo, {casinha} «casita». En el adjetivo hay comparativo, {mais forte que} «más fuerte que», y superlativo, {santíssimo} o {muito santo} «santísimo, muy santo».`),
   vocab: [
-    V('gênero', 'gênero', 'marcação de sexo o categoría'),
-    V('número', 'número', 'marcação de cantidad'),
-    V('grau', 'grau', 'comparación y escala'),
-    V('comparativo', 'comparativo', 'compara dos términos'),
-    V('superlativo', 'superlativo', 'compara tres o más'),
-    V('diminutivo', 'diminutivo', 'reduce la escala'),
-    V('aumentativo', 'aumentativo', 'aumenta la escala'),
-    V('coletivo', 'coletivo', 'nombre que designa un grupo'),
-    V('maiores', 'maiores', 'comparativo irregular de {grande}'),
-    V('altíssimo', 'altíssimo', 'superlativo sintético de {alto}'),
+    V('plural', 'plural', 'plural'),
+    V('corações', 'coração', 'corazones'),
+    V('pães', 'pão', 'panes'),
+    V('irmã', 'irmã', 'hermana'),
+    V('leoa', 'leoa', 'leona'),
+    V('profetisa', 'profetisa', 'profetisa'),
+    V('animais', 'animal', 'animales'),
+    V('veredas', 'vereda', 'sendas'),
+    V('santíssimo', 'santo', 'santísimo'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'El {género} de los nombres lo da la terminación, y por eso {amigo} es masculino y {amiga} es femenino: la {o} y la {a} son la marca.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        'El {plural regular} añade {-s} o {-es}: {libro} da {libros}, {lápis} da {lápis}, {pan} da {panes}, y {Dios} da {Dioses}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'El {número} tiene plurales irregulares: {hombre} da {hombres}, {pan} da {panes}, y {mano} da {manos}, donde el plural no añade nada visible.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        'El {comparativo} sintético usa {-or} u {-ior}: {alto} da {más alto} y {altísimo}; el {superlativo absoluto} no lleva expresión de comparación.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        '{Aumentativo} y {diminutivo} cambian de escala, no de sentido: {libro} da {librón} y {librito}, y el sentido sigue siendo el mismo.',
-      ),
-    },
+    { n: '1', text: T('{-r}, {-z}: más {-es}. {-m}: {-ns}. {-al}, {-el}, {-ol} tónicos: {-ais}, {-éis}, {-óis}.') },
+    { n: '2', text: T('{-ão} da {-ões}, {-ães} o {-ãos}, según la palabra.') },
+    { n: '3', text: T('El género de la palabra no depende solo de la terminación: mira el artículo.') },
   ],
   notes: [
-    {
-      label: T('El superlativo que el griego acentuaba más'),
-      text: T(
-        'El griego antiguo tenía un superlativo propio, con terminación {-τος}: {μέγιστος} es {muy grande}, y {πιστότατος} es {muy fiel}. El portugués perdió la terminación y guardó el sentido en {muy} o en el acento: {fidelísimo}. Donde el griego decía la escala en la terminación, el portugués la dice en la forma de la palabra, y la traducción pierde el contraste entre {μέγιστος} y {μέγας}.',
-      ),
-    },
-    {
-      label: T('El aumentativo que cambia el tono, no el sentido'),
-      text: T(
-        'En {librón}, la {ón} agranda el objeto y a menudo añade desprecio; en {casa-grande}, el {grande} agranda sin cambiar nada. Lo que hace el aumentativo es cambiar la escala del nombre, y la lectura bíblica depende de ello: {caballo} y {caballo grande} no son lo mismo, y uno puede ser elogio y el otro insulto.',
-      ),
-    },
+    { label: T('Una forma para dos'), text: T('Algunos nombres tienen un solo género, para hombre y mujer: {a criança} «el niño, la niña», {a testemunha} «el testigo, la testigo». Otros cambian solo el artículo: {o mártir}, {a mártir} «el mártir, la mártir». Y {lápis} «lápiz» no cambia en plural: {os lápis}.') },
   ],
   examples: [
-    {
-      text: 'o mundo',
-      gloss: T('Sustantivo masculino singular: el artículo {o} y el nombre {mundo} concuerdan.'),
-    },
-    { text: 'os mundos', gloss: T('Plural regular de {mundo}: añade {-s} y mantiene el género.') },
-    {
-      text: 'as maiores profetas',
-      gloss: T('Comparativo {maiores} en femenino plural, porque concuerda con {profetas}.'),
-    },
-    {
-      text: 'o maior dos mandamentos',
-      gloss: T('Superlativo relativo: el término {dos mandamientos} delimita la comparación.'),
-    },
-    {
-      text: 'altíssimo',
-      gloss: T('Superlativo sintético de {alto}, con {-ísimo}: no lleva {el más}.'),
-    },
-    {
-      text: 'o mais alto',
-      gloss: T('Superlativo analítico: {más} más el adjetivo, y aquí no hay terminación especial.'),
-    },
-    { text: 'um livrinho', gloss: T('Diminutivo con {-inho}: reduce la escala y añade cariño.') },
-    {
-      text: 'oIsrael',
-      gloss: T('Nombre propio masculino singular: {Israel} no flexiona en el uso corriente.'),
-    },
-    {
-      text: 'o povo',
-      gloss: T(
-        'Sustantivo colectivo: en singular designa a muchos, y el verbo puede ir al plural.',
-      ),
-    },
+    { text: 'guardará os vossos corações e os vossos sentimentos', gloss: T('Guardará vuestros corazones y vuestros sentimientos. «Coração» da «corações»; «sentimento» solo añade «-s».') },
+    { text: 'a vida era a luz dos homens', gloss: T('La vida era la luz de los hombres. «Homem» termina en «-m» y da «homens».') },
+    { text: 'guia-me pelas veredas da justiça', gloss: T('Me guía por las sendas de la justicia. «Veredas» es femenino plural; «pelas» contiene el artículo «as».') },
   ],
   tables: [
-    {
-      caption: T('Género por terminación'),
-      head: [T('Gênero'), T('Terminações comuns'), T('Exceção'), T('Exemplo')],
-      rows: [
-        [T('masculino'), T('{-o}'), T('{mão}, {leão}'), T('{o dia}')],
-        [T('feminino'), T('{-a}'), T('{dia}, {pó}, {mão}'), T('{a mão}')],
-        [T('masculino'), T('{-ão}'), T('{irmã}, {viúva}'), T('{o irmão}')],
-        [T('feminino'), T('{-ade}, {-esa}'), T('{poeta}, {princesa}'), T('{a poetisa}')],
-        [T('feminino'), T('{-triz}'), T('{atriz}, {mistriz}'), T('{a matriz}')],
-        [T('comum aos dois'), T('{-e}'), T('{jovem}, {feliz}'), T('{o jovem}, {a feliz}')],
-      ],
-    },
-    {
-      caption: T('Plurales irregulares'),
-      head: [T('Singular'), T('Plural'), T('O que muda'), T('Origem')],
-      rows: [
-        [T('{homem}'), T('{homens}'), T('acréscimo de {-ens}'), T('radical {hom-}')],
-        [T('{pão}'), T('{pães}'), T('acréscimo de {-ões}'), T('radical {pã-}')],
-        [T('{mão}'), T('{mãos}'), T('apenas {s}'), T('radical {mã-}')],
-        [T('{lápis}'), T('{lápis}'), T('apenas {s}'), T('radical {láp-}')],
-        [T('{Deus}'), T('{deuses}'), T('acréscimo de {-es}'), T('radical {deus-}')],
-        [T('{rei}'), T('{reis}'), T('perda do {u}'), T('radical {re-}')],
-        [T('{obra}'), T('{obras}'), T('apenas {-s}'), T('radical {obr-}')],
-      ],
-    },
-    {
-      caption: T('Comparativo y superlativo'),
-      head: [T('Tipo'), T('Como se forma'), T('Exemplo'), T('Frase')],
-      rows: [
-        [
-          T('comparativo analítico'),
-          T('{mais} + adjetivo'),
-          T('{mais alto}'),
-          T('{Ele é mais alto.}'),
-        ],
-        [T('comparativo sintético'), T('{-or} ou {-ior}'), T('{maior}'), T('{Ele é maior.}')],
-        [
-          T('superlativo analítico'),
-          T('{o mais} + adjetivo'),
-          T('{o mais alto}'),
-          T('{Ele é o mais alto.}'),
-        ],
-        [T('superlativo sintético'), T('{-íssimo}'), T('{altíssimo}'), T('{Ele é altíssimo.}')],
-        [
-          T('superlativo relativo'),
-          T('superlativo + {de}'),
-          T('{o maior dos}'),
-          T('{o maior dos sete}'),
-        ],
-        [T('aumentativo'), T('{-ão}, {-aço}'), T('{livrão}'), T('{um livrão}')],
-        [T('diminutivo'), T('{-inho}, {-zinho}'), T('{livrinho}'), T('{um livrinho}')],
-      ],
-    },
+    { caption: T('El plural según el final'), head: [T('Final'), 'Singular', 'Plural'], rows: [[T('vocal'), 'casa', 'casas'], ['-r, -z', 'pastor, luz', 'pastores, luzes'], ['-m', 'homem', 'homens'], ['-al, -el', 'animal, fiel', 'animais, fiéis'], ['-ão, -ões', 'coração', 'corações'], ['-ão, -ães', 'pão', 'pães'], ['-ão, -ãos', 'mão', 'mãos']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {as maiores profetas}, ¿con qué concuerda {maiores}?'),
-    options: [
-      T('con el sustantivo {profetas}'),
-      T('con el artículo {las}'),
-      T('con el verbo de la oración principal'),
-      T('con el numeral que viene después'),
-    ],
-    answer: 0,
-    hint: T('La concordancia nominal es con el nombre, nunca con el determinante.'),
-  },
+  exercise: { kind: 'choose', prompt: T('¿Cuál es el plural de {pão}?'), options: [T('pãos'), T('pões'), T('pães')], answer: 2, explanation: T('{pão} es del grupo menor, con {-ães}, como {cão}, {cães} «perros».') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál es el plural de {homem}?'),
-      options: [
-        T('{hombres}, con la adición de {-ens}'),
-        T('{homes}, sin marca de número'),
-        T('{hombres}, con cambio de {o} por {e}'),
-        T('{homena}, por analogía con {pan}'),
-      ],
-      answer: 0,
-      hint: T('El plural de {hombre} añade {-ens} a la raíz {hom-}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada forma con lo que indica.'),
-      pairs: [
-        { a: T('{el más alto}'), b: T('superlativo analítico') },
-        { a: T('{altísimo}'), b: T('superlativo sintético') },
-        { a: T('{mayor}'), b: T('comparativo sintético') },
-        { a: T('{librón}'), b: T('aumentativo') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('undefined'),
-      answer: 'quantidade',
-      hint: T('{libro} es uno, {libros} son muchos.'),
-    },
+    { kind: 'fill', prompt: T('Pon en plural: a luz, as ___.'), answer: 'luzes', hint: T('El final {-z} recibe {-es}.'), explanation: T('La {z} se mantiene y se añade {-es}.') },
+    { kind: 'choose', prompt: T('El plural de {fiel} es:'), options: [T('fieles'), T('fiels'), T('fiéis')], answer: 2, explanation: T('El final {-el} tónico pasa a {-éis}.') },
+    { kind: 'match', prompt: T('Une el masculino con el femenino.'), pairs: [{ a: 'irmão', b: 'irmã' }, { a: 'leão', b: 'leoa' }, { a: 'homem', b: 'mulher' }, { a: 'profeta', b: 'profetisa' }], answer: [0, 1, 2, 3], explanation: T('No todo femenino se hace con el simple cambio de {-o} por {-a}.') },
   ],
 };

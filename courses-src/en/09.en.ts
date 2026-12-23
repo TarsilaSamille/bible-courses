@@ -2,107 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  title: T('Future and progressive forms'),
-  subtitle: T('will, shall, going to; be + -ing'),
+  title: T('The progressive and the future'),
+  subtitle: T('he is teaching, he will come, we are going to pray'),
   section: T('The verb'),
-  body: C(`## Three future systems
+  bibleRef: ['LUK.13.10', 'JHN.14.3', 'JHN.1.38'],
+  body: C(`The progressive shows an action in progress. It is formed with {be} + verb in {-ing}.
 
-{Will} is the ordinary future in modern English: {I will pray}. It also expresses willingness, prediction or spontaneous decision: {I will answer}; {He will arrive tomorrow}.
+## Now
 
-{Be going to} usually comes from a present plan or current evidence: {I am going to pray}; {The glass is going to fall}. Evidence-based prediction is often stronger than a bare will-future.
+{he is teaching} "at this moment". Compare the present simple: {he teaches} "that is what he does in general". So for this very moment we ask {What are you looking for?} rather than "What do you look for?".
 
-{Shall} is less common in everyday contemporary speech. It remains in formal promises, instructions, offers and Biblical language: {I shall not want}. Do not automatically treat shall as a separate grammatical future; read its force in context.
+## In the past
 
-## Progressive forms
+{was} or {were} + {-ing} sets the scene: {he was praying when they came} "they came in the middle of his prayer".
 
-{Be} + verb + {-ing} presents an event as in progress, temporary or developing: {I am reading}; {They were praying}. English also uses this form for arrangements: {I am meeting her at six}.
+## Verbs that stay simple
 
-State verbs are normally not progressive: {know}, {believe}, {want}, {belong}, {seem}. Some change meaning when progressive: {know} → {be knowing} is usually unnatural; {think} → {be thinking} suggests a current view. Biblical {is come} may be an archaic present form, not a modern progressive; identify the register before analyzing {-ing}.`),
+Verbs of state, such as {know}, {believe}, {love} and {need}, do not usually go into the progressive: {I know him}, not {I am knowing him}.
+
+## The future
+
+{will} + base form is for a promise, a prediction and a decision made on the spot: {I will come again} "I promise to return". Short form: {I'll}. Negative: {will not}, {won't}.
+
+{be going to} + base form speaks of a plan or of something that already gives signs: {we are going to pray} "that is our plan".
+
+The progressive also serves for what is already arranged: {they are coming tomorrow}.`),
   vocab: [
-    V('will pray', 'pray', 'will pray'),
-    V('going to read', 'read', 'going to read'),
-    V('is reading', 'read', 'is reading'),
-    V('was coming', 'come', 'was coming'),
-    V('believe', 'believe', 'believe'),
-    V('know', 'know', 'know'),
-    V('seem', 'seem', 'seem'),
-    V('tomorrow', 'tomorrow', 'tomorrow'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T("Why does 'I am believing' sound wrong?"),
-    options: [
-      T('Believe is a state verb'),
-      T('A subject is missing'),
-      T('It is future'),
-      T('It is correct'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    { kind: 'fill', prompt: T("Plan: 'I ___ going to pray.'"), answer: 'am' },
-    {
-      kind: 'match',
-      prompt: T('Match form and use.'),
-      pairs: [
-        { a: 'will', b: T('decision/prediction') },
-        { a: 'going to', b: T('plan/evidence') },
-        { a: 'am -ing', b: T('action in progress') },
-      ],
-      answer: ['0-0', '1-1', '2-2'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence describes present evidence?'),
-      options: [
-        T('The glass is going to fall'),
-        T('The glass falls tomorrow'),
-        T('I will be fall'),
-        T('The glass go to fall'),
-      ],
-      answer: 0,
-    },
+    V('look for', 'look for', 'to try to find'),
+    V('seek', 'seek', 'to look for'),
+    V('need', 'need', 'to require'),
+    V('again', 'again', 'one more time'),
+    V('tomorrow', 'tomorrow', 'the day after today'),
+    V('now', 'now', 'at this moment'),
+    V('prepare', 'prepare', 'to make ready'),
+    V('place', 'place', 'spot, position'),
+    V('promise', 'promise', 'word given that one will do something'),
+    V('rise', 'rise', 'to get up; to come back to life'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Do not use the progressive automatically with state verbs. Ordinary {believe} describes a stable position.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'The progressive can imply temporary or developing behavior: He is being patient differs from He is patient.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Will is not automatic in if/when clauses. Compare: If I call, I will tell you; If you call, you tell me.',
-      ),
-    },
+    { n: '1', text: T('In progress: {be} + {-ing}.') },
+    { n: '2', text: T('Promise or decision on the spot: {will}. Plan: {be going to}.') },
+    { n: '3', text: T('Verbs of state ({know}, {believe}) usually stay in the simple form.') },
   ],
   notes: [
-    {
-      label: T('Register:'),
-      text: T('Shall and is come are strong KJV/archaic signals in Biblical context.'),
-    },
+    { label: T('The present simple in the KJV'), text: T('In 1611 the progressive was less used. {What seek ye?} (John 1:38) would be today {What are you looking for?}. {ye} is "you" for several people.') },
   ],
   examples: [
-    { text: '{I shall not want}', gloss: T('I shall not want — Biblical promise') },
-    { text: '{They were praying}', gloss: T('They were praying — event in progress') },
-    { text: '{I believe}', gloss: T('I believe — state, not progressive') },
+    { text: 'I will come again, and receive you unto myself', gloss: T('I promise to return and take you to be with me.') },
+    { text: 'And he was teaching in one of the synagogues on the sabbath', gloss: T('On the day of rest he was giving a lesson in a synagogue.') },
+    { text: 'Thy brother shall rise again', gloss: T('Your brother will live again.') },
+    { text: 'We are going to read the Psalm tonight.', gloss: T('Our plan is to read the Psalm this evening.') },
   ],
   tables: [
-    {
-      caption: T('Future and progressive'),
-      head: [T('Form'), T('Use'), T('Example')],
-      rows: [
-        ['{will + base}', T('will/prediction'), '{I will pray}'],
-        ['{be going to + base}', T('plan/evidence'), '{She is going to leave}'],
-        ['{be + -ing}', T('in progress/arrangement'), '{I am reading}'],
-      ],
-    },
+    { caption: T('Simple and progressive'), head: [T('Tense'), T('Simple'), T('Progressive')], rows: [[T('present'), 'he prays', 'he is praying'], [T('past'), 'he prayed', 'he was praying'], [T('future'), 'he will pray', 'he will be praying']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What do you say of someone who prays at this moment?'), options: [T('He is praying.'), T('He prays every day.'), T('He praying now.')], answer: 0, explanation: T('An action in progress takes {be} + {-ing}, and {be} cannot be left out.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with the right form of {teach}: "He was ___ when we came" (action in progress).'), answer: 'teaching', hint: T('An action in progress in the past.'), explanation: T('{was} + {-ing} shows the action that was already going on.') },
+    { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('I know the truth.'), T('I am knowing the truth.'), T('I am know the truth.')], answer: 0, explanation: T('{know} is a verb of state and stays in the simple form.') },
+    { kind: 'match', prompt: T('Match the sentence with the idea.'), pairs: [{ a: 'I will help you, I promise.', b: T('promise') }, { a: 'He is going to buy a house next year.', b: T('plan') }, { a: 'He was sleeping.', b: T('past action in progress') }, { a: 'He sleeps here every night.', b: T('habit') }], answer: [0, 1, 2, 3], explanation: T('{will} promises, {going to} plans, {was} + {-ing} describes, and the present simple speaks of what is repeated.') },
   ],
 };

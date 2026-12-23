@@ -2,277 +2,53 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 22,
-  section: T('The structure of the period'),
   title: T('Punctuation'),
-  subtitle: T('Pause, relation and delimitation'),
-  body: C(`**Overview.** The {comma} separates terms of the same function or marks a smaller pause: in {E, logo, disse o SENHOR}, it separates the adjunct {logo} from the rest.
+  subtitle: T('Pai, pequei. Disse: Cala-te.'),
+  section: T('The sentence'),
+  bibleRef: ['LUK.15.21', 'JHN.14.6', 'MRK.4.39'],
+  body: C(`Punctuation shows how the sentence is put together. The comma does not simply mark a pause for breath: it separates parts.
 
-**Rule 1.** {Colons} announce what follows: in {Disse Jesus: «Vinde a mim»}, they introduce the speech, and the speech is the object of {disse}.
+## Where the comma does not go
 
-**Rule 2.** The {semicolon} separates lengthy sentences, not terms: in {A alma é paciente; o amor, não}, the semicolon separates two whole clauses.
+The subject is not separated from the verb, nor the verb from its object. {Os discípulos seguiram Jesus} "The disciples followed Jesus" has no comma.
 
-**Rule 3.** {Quotation marks} delimit direct speech, and {dashes} and {parentheses} add an explanation on the side: in {Jesus, o Filho de Deus, saiu}, the dashes mark the explanation.
+## Where it goes
 
-**Rule 4.** A comma cannot separate the verb from its subject nor two terms joined by {e}: in {Deus, que criou o mundo, ama}, the commas mark the adjective clause, not the subject.
+It sets off the vocative, {Pai, pequei} "Father, I have sinned"; it sets off the apposition, {Davi, o rei, cantou} "David, the king, sang"; it separates items in a list, {fé, esperança e amor} "faith, hope and love"; it marks a long adverbial placed first, {naquele dia de festa, ele voltou} "on that feast day he came back"; and it comes before {mas} "but".
 
-**Application.** In {Disse Jesus, olhando para eles: «Quem são estes?»}, the colons anticipate the speech and the comma separates the adjunct {olhando para eles} from the nucleus. In Greek the speech comes between Greek or italic quotation marks and is announced by **ἐγένετο δέ** with no colon at all: the two languages do the same work with different signs, and that is why the punctuation of an ancient text is always a **reading** by the translator.
+## The other marks
 
-**Check.** Before punctuating, ask: where does the sentence **stop**? Which terms are **linked** in a way that keeps them together? And does the comma I want to place separate **nucleus from nucleus**? If it does, it is wrong. Three questions settle the punctuation of a whole sentence, and the second is what prevents the wrong comma between subject and verb.`),
+The semicolon separates larger parts: {Eu sou a porta; quem entra vive} "I am the door; whoever enters lives". The colon announces speech, a list or an explanation. Quotation marks or a dash mark speech. In the Almeida Bible, speech simply follows a colon, with a capital: {Disse-lhe Jesus: Vem} "Jesus said to him: Come".`),
   vocab: [
-    V('ponto final', 'ponto final', 'marks the end of the period'),
-    V('vírgula', 'vírgula', 'smaller pause'),
-    V('ponto e vírgula', 'ponto e vírgula', 'pause between sentences'),
-    V('dois-pontos', 'dois-pontos', 'announces what follows'),
-    V('travessão', 'travessão', 'adds a side explanation'),
-    V('aspas', 'aspas', 'delimit the speech'),
-    V('parênteses', 'parênteses', 'add without interrupting'),
-    V('reticências', 'reticências', 'suspension of the sense'),
-    V('olhando para eles', 'olhando para eles', 'adjunct the comma separates'),
-    V('ἐγένετο δέ', 'ἐγένετο δέ', 'announces the speech in Greek, with no colon'),
+    V('pontuação', 'pontuação', 'punctuation'),
+    V('ponto', 'ponto', 'full stop'),
+    V('aspas', 'aspas', 'quotation marks'),
+    V('travessão', 'travessão', 'dash'),
+    V('pausa', 'pausa', 'pause'),
+    V('céu', 'céu', 'heaven, sky'),
+    V('cala-te', 'calar', 'be silent'),
+    V('aquieta-te', 'aquietar', 'be still'),
   ],
   rules: [
-    {
-      n: '§1',
-      text: T(
-        'The {comma} separates terms of the same function or marks a smaller pause: in {E, logo, disse o SENHOR}, it separates the adjunct {logo} from the rest.',
-      ),
-    },
-    {
-      n: '§2',
-      text: T(
-        '{Colons} announce what follows: in {Disse Jesus: «Vinde a mim»}, they introduce the speech, and the speech is the object of {disse}.',
-      ),
-    },
-    {
-      n: '§3',
-      text: T(
-        'The {semicolon} separates lengthy sentences, not terms: in {A alma é paciente; o amor, não}, the semicolon separates two whole clauses.',
-      ),
-    },
-    {
-      n: '§4',
-      text: T(
-        '{Quotation marks} delimit direct speech, and {dashes} and {parentheses} add an explanation on the side: in {Jesus, o Filho de Deus, saiu}, the dashes mark the explanation.',
-      ),
-    },
-    {
-      n: '§5',
-      text: T(
-        'A comma cannot separate the verb from its subject nor two terms joined by {e}: in {Deus, que criou o mundo, ama}, the commas mark the adjective clause, not the subject.',
-      ),
-    },
+    { n: '1', text: T('Do not put a comma between subject and verb or between verb and object.') },
+    { n: '2', text: T('The vocative and the explanatory apposition are set off by commas.') },
+    { n: '3', text: T('The colon announces what follows: speech, a list or an explanation.') },
   ],
   notes: [
-    {
-      label: T('The punctuation Greek did not have'),
-      text: T(
-        'Ancient Greek had a full stop and a comma, and no sign for speech: direct discourse comes between quotation marks, and it is the introducing verb that marks the shift. Portuguese had to invent the colon, and that is why a translated Greek punctuation is always a modern reading: whoever reads {Disse Jesus: «Vinde a mim»} in Greek is reading {εἶπεν ὁ Ἰησοῦς}, which has no colon in it.',
-      ),
-    },
-    {
-      label: T('The dash that got confused with the comma'),
-      text: T(
-        'The dash marks a relation the reader has to rebuild: a side explanation, a pair that only makes sense together. In {Jesus, o Filho de Deus, saiu}, the dash says that {o Filho de Deus} explains {Jesus}. When the same pair can be read without a pause, it is a comma, which is why the two signs are not interchangeable.',
-      ),
-    },
+    { label: T('The comma changes the meaning'), text: T('In {Pedro, chama João} "Peter, call John", I am speaking to Peter and giving an order: {Pedro} is a vocative. In {Pedro chama João} "Peter calls John", I am speaking about Peter: he is the subject.') },
   ],
   examples: [
-    {
-      text: 'Disse Jesus, olhando para eles: «Quem são estes?»',
-      gloss: T('The comma separates the adjunct {olhando}; the colons anticipate the speech.'),
-    },
-    {
-      text: 'No princípio, disse Deus.',
-      gloss: T('The comma separates the adverbial adjunct {No princípio} from the subject {Deus}.'),
-    },
-    {
-      text: 'Deus, que criou o mundo, ama o homem.',
-      gloss: T('The commas mark the adjective clause {que criou o mundo}, not the subject.'),
-    },
-    {
-      text: 'A alma é paciente; o amor, não.',
-      gloss: T(
-        'The semicolon separates two whole clauses, and the comma marks the omission of {é}.',
-      ),
-    },
-    {
-      text: 'Jesus, o Filho de Deus, saiu.',
-      gloss: T('The dashes mark a side explanation, not a simple pause.'),
-    },
-    {
-      text: 'O Verbo (aquele que estava com Deus) se fez carne.',
-      gloss: T('The parentheses add a side explanation without interrupting the reading.'),
-    },
-    {
-      text: 'E Jesus chorou...',
-      gloss: T('The ellipsis marks suspension, and the full stop closes the period.'),
-    },
-    {
-      text: '«Quem são estes?» perguntou Jesus.',
-      gloss: T(
-        'The speech comes between quotation marks and before the verb, and the inverted order is the Greek one.',
-      ),
-    },
-    {
-      text: 'O Verbo se fez carne e habitou entre nós.',
-      gloss: T('No comma between {carne} and {e}: the conjunction already links the verbs.'),
-    },
+    { text: 'Pai, pequei contra o céu e perante ti', gloss: T('Father, I have sinned against heaven and before you. The comma sets off the vocative "Pai".') },
+    { text: 'Eu sou o caminho, e a verdade, e a vida', gloss: T('I am the way, and the truth, and the life. The comma before each "e" goes with the repetition and gives weight to each noun.') },
+    { text: 'disse ao mar: Cala-te, aquieta-te', gloss: T('He said to the sea: Be silent, be still. The colon announces the speech; the comma separates two commands.') },
   ],
   tables: [
-    {
-      caption: T('The signs and what each one marks'),
-      head: [T('Sinal'), T('O que marca'), T('Onde aparece'), T('Exemplo')],
-      rows: [
-        [T('.'), T('fim do período'), T('no fim da frase'), T('{saiu.}')],
-        [T(','), T('pausa menor, enumeração'), T('dentro do período'), T('{E, logo, disse}')],
-        [
-          T(';'),
-          T('pausa entre orações extensas'),
-          T('entre coordenadas'),
-          T('{paciente; o amor, não}'),
-        ],
-        [
-          T(':'),
-          T('anúncio do que vem'),
-          T('antes da fala ou da explicação'),
-          T('{Disse: «Vinde»}'),
-        ],
-        [
-          T('-'),
-          T('explicação à parte'),
-          T('em pares explicativos'),
-          T('{Jesus, o Filho de Deus, saiu}'),
-        ],
-        [T('«»'), T('discurso direto'), T('em volta da fala'), T('{«Quem são estes?»}')],
-        [
-          T('()'),
-          T('acréscimo sem interromper'),
-          T('em volta do parêntese'),
-          T('{(aquele que estava com Deus)}'),
-        ],
-        [T('...'), T('suspensão'), T('antes do ponto final'), T('{chorou...}')],
-      ],
-    },
-    {
-      caption: T('Where the comma goes and where it does not'),
-      head: [T('Situação'), T('Vírgula?'), T('Exemplo'), T('Porquê')],
-      rows: [
-        [
-          T('entre sujeito e verbo'),
-          T('não'),
-          T('{Deus ama}'),
-          T('separaria o que é um só sintagma'),
-        ],
-        [
-          T('entre os termos de uma enumeração'),
-          T('sim'),
-          T('{a, b e c}'),
-          T('cada item é um sintagma'),
-        ],
-        [
-          T('antes de {e} em enumeração simples'),
-          T('não'),
-          T('{Jesus foi, viu e falou}'),
-          T('a conjunção já separa'),
-        ],
-        [
-          T('entre duas coordenadas'),
-          T('sim'),
-          T('{veio, mas não viu}'),
-          T('cada oração é um período'),
-        ],
-        [
-          T('ao redor de oração adjetiva explicativa'),
-          T('sim'),
-          T('{Deus, que criou, ama}'),
-          T('a oração é acessória'),
-        ],
-        [
-          T('depois de adjunct no início'),
-          T('sim'),
-          T('{No princípio, disse Deus}'),
-          T('a pausa marca o fim do adjunct'),
-        ],
-        [
-          T('entre dois sujeito coordenados'),
-          T('não'),
-          T('{Deus e sua palavra amaram}'),
-          T('o sujeito é um só sintagma'),
-        ],
-      ],
-    },
-    {
-      caption: T('Punctuation of speech and reported speech'),
-      head: [T('Tipo'), T('Sinal'), T('Exemplo'), T('Observação')],
-      rows: [
-        [
-          T('fala direta'),
-          T('«aspas» e dois-pontos antes'),
-          T('{Disse: «Vinde»}'),
-          T('o verbo fica fora'),
-        ],
-        [
-          T('fala direta depois do verbo'),
-          T('«aspas» sem dois-pontos'),
-          T('{Disse «Vinde»}'),
-          T('a pausa é menor'),
-        ],
-        [
-          T('fala indireta'),
-          T('sem aspas, com {que}'),
-          T('{Disse que viria}'),
-          T('não há discurso transcrito'),
-        ],
-        [
-          T('fala no fim'),
-          T('«aspas» e ponto final'),
-          T('{«Quem são?» perguntou}'),
-          T('a posição é grega'),
-        ],
-      ],
-    },
+    { caption: T('Uses of the comma'), head: [T('Use'), T('Example')], rows: [[T('vocative'), 'Maria, não temas.'], [T('apposition'), 'João, o profeta, veio.'], [T('list'), 'Viu a luz, o céu e a terra.'], [T('adverbial placed first'), 'No fim da longa noite, veio a luz.'], [T('contrast'), 'Chamou, mas ninguém ouviu.']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {Deus, que criou o mundo, ama o homem}, the comma marks:'),
-    options: [
-      T('the adjective clause {que criou o mundo}'),
-      T('the separation between the subject {Deus} and the verb {ama}'),
-      T('the separation between two direct objects'),
-      T('the enumeration of three distinct actions'),
-    ],
-    answer: 0,
-    hint: T('The comma separates an accessory from the nucleus, never the subject from the verb.'),
-  },
+  exercise: { kind: 'choose', prompt: T('Someone is speaking to Mary and asks her not to fear. Which punctuation is right?'), options: [T('Maria não temas.'), T('Maria, não temas.'), T('Maria não, temas.')], answer: 1, explanation: T('{Maria} is a vocative and is set off by a comma.') },
   exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Which sign announces the speech that follows?'),
-      options: [
-        T('the colon, in {Disse Jesus: «Vinde a mim»}'),
-        T('the dash, in {Disse Jesus — «Vinde a mim»}'),
-        T('the semicolon, in {Disse Jesus; «Vinde a mim»}'),
-        T('the full stop, in {Disse Jesus. «Vinde a mim»}'),
-      ],
-      answer: 0,
-      hint: T('Colons say {here is what follows}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match each sign to the correct use.'),
-      pairs: [
-        { a: T('{,}'), b: T('smaller pause inside the period') },
-        { a: T('{:}'), b: T('announcement of the speech') },
-        { a: T('{;}'), b: T('separation of lengthy clauses') },
-        { a: T('{-}'), b: T('side explanation') },
-      ],
-      answer: ['a', 'b', 'c', 'd'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('undefined'),
-      answer: 'ponto',
-      hint: T('In {saiu.}, the full stop closes the clause.'),
-    },
+    { kind: 'fill', prompt: T('The mark that sets off {Pai} in {Pai, pequei} is called, in Portuguese, ___.'), answer: 'vírgula', hint: T('A feminine word stressed on the third syllable from the end, with an accent.'), explanation: T('It is the mark that separates the vocative from the rest of the sentence.') },
+    { kind: 'choose', prompt: T('In which sentence is the comma wrong?'), options: [T('Pedro, o pescador, seguiu Jesus.'), T('Os discípulos, seguiram Jesus.'), T('Ele chamou, mas ninguém veio.')], answer: 1, explanation: T('It separates the subject from the verb. In the others it sets off an apposition and marks a contrast.') },
+    { kind: 'match', prompt: T('Why is there a comma?'), pairs: [{ a: 'Pedro, vem!', b: T('vocative') }, { a: 'Paulo, o apóstolo, escreveu.', b: T('apposition') }, { a: 'Trouxe pão, água e sal.', b: T('list') }, { a: 'No fim daquele longo dia, ele voltou.', b: T('adverbial placed first') }], answer: [0, 1, 2, 3], explanation: T('Ask whether the part calls, explains, adds or gives the circumstance.') },
   ],
 };

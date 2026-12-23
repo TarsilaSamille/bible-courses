@@ -2,169 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
-  title: T('The adverb: how it is formed'),
-  subtitle: T('quick → quickly, fast, hardly — three routes'),
-  section: T('Adverbs'),
-  body: C(`## Three routes to the same meaning
+  title: T('How adverbs are formed'),
+  subtitle: T('quick, quickly; good, well; hard, hardly'),
+  section: T('The adverb'),
+  bibleRef: ['JHN.13.27', 'MAT.26.75', 'MAT.19.23'],
+  body: C(`An adjective describes a noun: {a quick answer}. An adverb says how the action happens: {he answered quickly} "in little time".
 
-The English adverb of manner has three routes of formation, and a learner only knows the first. {quick} is an adjective and {quickly} is an adverb; {soft} and {softly} likewise; {careful} and {carefully} likewise. The rule is **adjective plus {ly}**, and it produces most of the adverbs a reader will meet.
+## The rule: -ly
 
-The second route is the form that **has nothing to do with an adjective**: {fast}, {well}, {soon}, {now}, {then}, {here}, {there}, {today}, {tomorrow}, {yesterday}, {very}, {too}. They are autonomous forms and have to be memorized as they stand.
+{quick}, {quickly}; {bitter}, {bitterly} "with great sorrow". Consonant + {y} becomes {-ily}: {happy}, {happily}. The ending consonant + {le} becomes {-ly}: {gentle}, {gently} "softly, with care".
 
-The third route is the adjective that **already works as an adverb** and therefore never gained {ly}. It is the shortest of the three and the one that misleads most.
+## Without -ly
 
-## The adjective that became an adverb
+{fast}, {hard}, {early} and {late} serve as adjectives and as adverbs: {a hard stone}, {he works hard} "with much effort".
 
-{Fast}, {hard}, {late}, {early}, {straight}, {high}, {low} and {long} do both jobs with the same shape. {He runs fast} and {a fast train} use the same word; {She works hard} and {a hard question} too.
+The adverb of {good} is {well}: {she sings well}.
 
-The KJV uses the device at the end of Matthew 5:48, with {Be ye therefore perfect, as your Father which is in heaven is perfect}. The {perfect} in the first clause is an adverb and the one in the second is an adjective, and they are the same word. A translator who misses it writes "be perfect" in Portuguese and loses the sense of "be perfect in love", which is what the Greek was reaching for.
+## Watch the meaning
 
-The practical test is short: **try to turn the adverb into {very} plus the adjective**. {She speaks slowly} can become {She is very slow} and the sentence still works; {She speaks quick} turns into nothing, because what exists is {She is very quick}.
+{hardly} is not the adverb of {hard}: it means "almost not". {he hardly slept} is "he had almost no sleep". {lately} is "in recent times".
 
-## Hardly is not "hard"
+{friendly} and {lovely} end in {-ly}, but they are adjectives: {a friendly man}.
 
-{Hardly} is the adverb of hardly, and it means "scarcely" or "almost never": {He hardly ever comes}. A learner who knows {hard} and {hardly} as a pair translates {hardly} as "with difficulty" and produces {He speaks hardly}, which in English means almost "he does not speak at all".
+## After be, feel, look
 
-Three more pairs behave the same way: {late} is "late" and {lately} is "recently"; {near} is "near" and {nearly} is "almost"; {hard} is "hard" and {hardly} is "scarcely". Four pairs change category and meaning at once, and none of them follows the {ly} rule.
-
-## Not every -ly is an adverb
-
-The reverse path has a trap too: {lovely}, {friendly}, {lively} and {lonely} end in {ly} and are adjectives, not adverbs. {A lovely day} is correct; {She sings lovely} does not exist.
-
-The test works from both sides: if the word accepts a {very} before it, it is an adjective; if it can appear after a verb that says how, it is an adverb.`),
+These verbs describe the subject, so they take an adjective: {he is happy}, {she looks sad} "her face shows sorrow", {it feels good}.`),
   vocab: [
-    V('quickly', 'quickly', 'quickly'),
-    V('softly', 'softly', 'softly'),
-    V('carefully', 'carefully', 'carefully'),
-    V('fast', 'fast', 'fast'),
-    V('hard', 'hard', 'hard'),
-    V('late', 'late', 'late'),
-    V('early', 'early', 'early'),
-    V('straight', 'straight', 'straight'),
-    V('hardly', 'hardly', 'hardly'),
-    V('lately', 'lately', 'lately'),
-    V('nearly', 'nearly', 'nearly'),
-    V('well', 'well', 'well'),
-    V('soon', 'soon', 'soon'),
-    V('yesterday', 'yesterday', 'yesterday'),
-    V('very', 'very', 'very'),
-    V('too', 'too', 'too'),
+    V('quickly', 'quickly', 'in little time'),
+    V('bitterly', 'bitterly', 'with great sorrow'),
+    V('gently', 'gently', 'softly, with care'),
+    V('well', 'well', 'in a good way'),
+    V('fast', 'fast', 'at high speed'),
+    V('hard', 'hard', 'not soft; with much effort'),
+    V('hardly', 'hardly', 'almost not'),
+    V('early', 'early', 'before the usual time'),
+    V('late', 'late', 'after the usual time'),
+    V('friendly', 'friendly', 'kind, like a friend'),
+    V('quick', 'quick', 'done in little time'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The adverb of manner is formed by three routes: adjective plus -ly, a form of its own unrelated to any adjective, or an adjective that already serves as an adverb.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Fast, hard, late, early, straight, high and low are adjective and adverb with the same shape.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Hardly, lately and nearly are not the adverbs of hard, late and near: the meaning is a different one.',
-      ),
-    },
-    { n: '4', text: T('Words such as lovely, friendly and lively end in -ly and are adjectives.') },
-    {
-      n: '5',
-      text: T(
-        'The category test works both ways: if very can come before the word it is an adjective; if it can follow a verb that says how it is an adverb.',
-      ),
-    },
+    { n: '1', text: T('Adjective + {-ly}; consonant + {y} becomes {-ily}.') },
+    { n: '2', text: T('{good} has the adverb {well}; {fast}, {hard}, {early}, {late} do not change.') },
+    { n: '3', text: T('After {be}, {look} and {feel}, an adjective.') },
   ],
   notes: [
-    {
-      label: T('Biblical:'),
-      text: T(
-        'Matthew 5:48 has perfect once as an adverb and once as an adjective. Context decides, and the very verb under discussion is doing the work.',
-      ),
-    },
-    {
-      label: T('Diagnosis:'),
-      text: T(
-        'If a learner says "hardly" when they meant "with difficulty", the problem is not the form: it is that they assumed the pair was regular and never checked the meaning.',
-      ),
-    },
+    { label: T('hardly in the KJV'), text: T('In Matthew 19:23, {hardly} has its older meaning, "with difficulty": {a rich man shall hardly enter}. In today\'s conversation, {hardly} is understood as "almost not".') },
   ],
   examples: [
-    { text: '{He speaks slowly}', gloss: T('he speaks slowly') },
-    { text: '{She runs fast}', gloss: T('she runs fast — adverb') },
-    { text: '{a fast train}', gloss: T('a fast train — adjective') },
-    { text: '{She works hard}', gloss: T('she works hard') },
-    { text: '{He hardly ever comes}', gloss: T('he hardly ever comes') },
-    { text: '{What have you been doing lately}', gloss: T('what have you been doing lately') },
-    { text: '{The work is nearly done}', gloss: T('the work is nearly done') },
-    { text: '{Be ye therefore perfect}', gloss: T('be ye therefore perfect — perfect as adverb') },
-    { text: '{a lovely day}', gloss: T('a lovely day — adjective, not adverb') },
-    { text: '{We shall see you soon}', gloss: T('we shall see you soon') },
+    { text: 'That thou doest, do quickly', gloss: T('Do at once what you are going to do.') },
+    { text: 'And he went out, and wept bitterly', gloss: T('He went outside and cried with great sorrow.') },
+    { text: 'a rich man shall hardly enter into the kingdom of heaven', gloss: T('it will be difficult for a rich man to enter the kingdom of heaven') },
+    { text: 'She sings well and speaks gently.', gloss: T('Her singing is good and her voice is soft.') },
   ],
   tables: [
-    {
-      caption: T('The three routes'),
-      head: [T('Route'), T('Formula'), T('Examples'), T('Note')],
-      rows: [
-        [
-          T('adjective + -ly'),
-          T('quick → quickly'),
-          '{quickly, softly, carefully}',
-          T('most cases'),
-        ],
-        [T('form of its own'), T('—'), '{fast, well, soon, now}', T('memorize as it stands')],
-        [T('adjective = adverb'), T('—'), '{fast, hard, late, straight}', T('nothing added')],
-      ],
-    },
-    {
-      caption: T('The pairs that change meaning'),
-      head: [T('Without -ly'), T('With -ly'), T('Difference in meaning')],
-      rows: [
-        ['{hard}', '{hardly}', T('hard × scarcely')],
-        ['{late}', '{lately}', T('late × recently')],
-        ['{near}', '{nearly}', T('near × almost')],
-        ['{well}', '{well}', T('the same: adverb in both')],
-      ],
-    },
+    { caption: T('From adjective to adverb'), head: [T('Adjective'), T('Adverb'), T('Change')], rows: [['quick', 'quickly', '+ ly'], ['happy', 'happily', 'y → ily'], ['gentle', 'gently', 'le → ly'], ['fast', 'fast', T('none')], ['good', 'well', T('another word')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which sentence is correct?'),
-    options: [
-      T('He speaks hardly'),
-      T('He speaks hard'),
-      T('He speaks nearly'),
-      T('He speaks late'),
-    ],
-    answer: 1,
-    hint: T('Hardly means "scarcely"; for "with difficulty" use hard.'),
-  },
+  exercise: { kind: 'choose', prompt: T('{He hardly slept} means that he:'), options: [T('slept deeply'), T('had almost no sleep'), T('slept on the hard floor')], answer: 1, explanation: T('{hardly} is "almost not" and does not have the meaning of {hard}.') },
   exercises: [
-    { kind: 'fill', prompt: T("Derive the adverb: 'careful' → '___'"), answer: 'carefully' },
-    { kind: 'fill', prompt: T("Complete: 'She is a ___ girl.' (lovely)"), answer: 'lovely' },
-    {
-      kind: 'match',
-      prompt: T('Match the word to its category.'),
-      pairs: [
-        { a: 'quickly', b: T('adverb') },
-        { a: 'fast', b: T('adverb and adjective') },
-        { a: 'hardly', b: T('negative adverb') },
-        { a: 'lovely', b: T('adjective') },
-      ],
-      answer: ['0-0', '1-1', '2-0', '3-1'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence uses hardly correctly?'),
-      options: [
-        T('He hardly speaks English'),
-        T('He speaks hardly English'),
-        T('He speaks hardly'),
-        T('He is hardly speak English'),
-      ],
-      answer: 0,
-    },
+    { kind: 'fill', prompt: T('Fill in with the adverb of {good}: "She teaches ___".'), answer: 'well', hint: T('It is irregular, with no -ly.'), explanation: T('{good} describes a noun; for the action use {well}.') },
+    { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('She looks happily.'), T('She looks happy.'), T('She looks happiness.')], answer: 1, explanation: T('{look}, meaning "seem", describes the subject and takes an adjective.') },
+    { kind: 'match', prompt: T('Match the word with its meaning.'), pairs: [{ a: 'hard', b: T('with much effort') }, { a: 'hardly', b: T('almost not') }, { a: 'late', b: T('after the usual time') }, { a: 'lately', b: T('in recent times') }], answer: [0, 1, 2, 3], explanation: T('With {hard} and {late}, {-ly} creates another meaning.') },
   ],
 };

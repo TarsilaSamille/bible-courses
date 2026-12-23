@@ -2,187 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 29,
-  title: T('Numeral e contabilidade'),
-  subtitle: T('two thousand people, both are, none of — o número como substantivo'),
-  section: T('Numeral'),
-  body: C(`## O número é substantivo, e por isso não pluraliza
+  title: T('Números e quantidades'),
+  subtitle: T('two thousand, the third day, all of them'),
+  section: T('Conjunções e números'),
+  bibleRef: ['MAT.18.22', 'JHN.6.9', 'GEN.1.5'],
+  body: C(`Os números respondem «quantos» e «em que ordem». Outras palavras falam do grupo todo ou de uma parte dele.
 
-Depois de um número cardinal o substantivo fica no **singular**: {two thousand people}, {three days}, {five hundred years}. A forma {two thousands people} está errada em qualquer registro, e a razão é que {thousand} já é plural por si só, como {million} e {billion}.
+## Contar
 
-Um milhão de pessoas é {a million people}, e o valor é {a million} em todas as escalas: {a thousand}, {a million}, {a billion}. Com {one} é preciso cuidado: {one thousand} e {one million} obrigam o substantivo a singular, e o plural de {one} é {ones}, que só aparece como pronome ({the only ones who came}).
+{one}, {two}, {three} … {twelve}. De 13 a 19, {-teen}: {thirteen}. As dezenas, {-ty}: {thirty}. A força ajuda a distinguir: thirTEEN, THIRty. De 21 a 99 vai hífen: {twenty-one}.
 
-Mateus 18:22 na KJV põe o número no texto e o substantivo junto: {Seventy times seven}. São {seventy} e {seven} numerais cardinais, sem artigo e sem preposição entre eles, e a frase inteira é um numeral.
+{hundred} «cem» e {thousand} «mil» ficam no singular depois de número: {two thousand people} «duas mil pessoas». Sem número exato, ganham {-s} e {of}: {thousands of people} «milhares de pessoas».
 
-## Both, either e neither
+## A ordem
 
-Três palavras derivam o verbo no plural e por proximidade. {Both} indica dois e exige plural: {Both children are here}. {Either} indica um de dois e também exige plural: {Either answer is correct}. {Neither} é {not either} e segue a mesma regra: {Neither answer is correct}.
+{first}, {second}, {third}; depois, em geral, {-th}: {fourth}, {sixth}. Fica {fifth} para {five} e {twelfth} para {twelve}. O dia do mês usa o ordinal: {on May 3rd}.
 
-O erro do aluno de português é tratar {either} e {neither} como se fossem {um} e {nenhum}, que pedem singular. O teste é simples: se a palavra significa "todos os dois" ou "qualquer um dos dois", o sujeito é plural, venha de onde vier.
+## Vezes
 
-Quem traduz e escreve {neither answer is correct} está certo; quem escreve {neither answer are correct} está errado por uma palavra que parece {one} no plural.
+{once} «uma vez», {twice} «duas vezes»; depois, {three times}.
 
-## {All of}, {none of}, {some of}
+## Partes de um grupo
 
-Essas quatro expressões ligam um quantificador a um grupo indicado por {of} mais substantivo, e o grupo é que concorda: {all of the students are here}, {some of the water is bad}, {none of my friends came}.
+{both} «ambos» é para dois e pede plural: {both are here}. {each} e {every} «cada» pedem singular: {every day is new}.
 
-Quando o grupo é {all}, {none} ou {both}, o verbo vai no plural. Quando é {some} ou {any}, o verbo concorda com o substantivo que vem depois de {of}: {some of the water is bad} e {some of the problems are difficult}.
-
-É o único caso em que o verbo concorda com uma coisa que vem depois dele, e é por isso que a frase {all of the water is bad} soa estranha ao aluno e {all of the problems are difficult} soa natural.
-
-## Medir e contar
-
-O numeral mede comprimento, peso, volume e tempo em duas formas. A primeira usa um **adjetivo de medida** depois do número: {two metres tall}, {ten kilos heavy}, {three years old}. A segunda usa {of} mais a coisa contada: {ten kilos of flour}, {a cup of water}, {two litres of milk}.
-
-A diferença é de classe: {tall} e {old} são adjetivos e medem; {flour} e {water} são substantivos e são contados. Com o adjetivo o substantivo some, e com o {of} ele aparece no singular depois da preposição.
-
-{Two hours ago} é uma quarta forma: o tempo que passou se mede em relação com {ago}, e a concordância é com o substantivo que vem depois.`),
+Com {all of}, {some of} e {none of}, o verbo olha para o nome que vem depois: {all of the water is good}, {all of the men are here}. Com {none of} + plural aceitam-se o singular, mais formal, e o plural: {none of them is here}, {none of them are here}.`),
   vocab: [
-    V('two thousand people', 'thousand', 'duas mil pessoas'),
-    V('a million people', 'million', 'um milhão de pessoas'),
-    V('one thousand', 'thousand', 'mil'),
-    V('the only ones', 'one', 'os únicos'),
+    V('hundred', 'hundred', 'cem, cento'),
+    V('thousand', 'thousand', 'mil'),
+    V('second', 'second', 'segundo'),
+    V('third', 'third', 'terceiro'),
+    V('once', 'once', 'uma vez'),
+    V('twice', 'twice', 'duas vezes'),
     V('both', 'both', 'ambos'),
-    V('either', 'either', 'qualquer um dos dois'),
-    V('neither', 'neither', 'nenhum dos dois'),
-    V('all of', 'all', 'todos os'),
-    V('none of', 'none', 'nenhum de'),
-    V('some of', 'some', 'alguns de'),
-    V('two metres tall', 'metre', 'dois metros de altura'),
-    V('ten kilos of flour', 'kilo', 'dez quilos de farinha'),
-    V('three years old', 'year', 'três anos de idade'),
-    V('two hours ago', 'hour', 'duas horas atrás'),
-    V('seventy times seven', 'times', 'setenta vezes sete'),
+    V('each', 'each', 'cada (um)'),
+    V('every', 'every', 'cada, todo'),
+    V('none', 'none', 'nenhum'),
+    V('half', 'half', 'metade'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Depois de um número cardinal o substantivo fica no singular: two thousand people, three days.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'One, thousand, million e billion não pluralizam; o plural de one é ones, que só aparece como pronome.',
-      ),
-    },
-    { n: '3', text: T('Both, either e neither exigem verbo no plural.') },
-    {
-      n: '4',
-      text: T(
-        'Com all of e none of o verbo é plural; com some of e any of ele concorda com o substantivo depois de of.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'O numeral mede com adjetivo (two metres tall) ou com of mais substantivo (ten kilos of flour).',
-      ),
-    },
+    { n: '1', text: T('{two hundred}, {two thousand}, sem {-s}; {hundreds of}, {thousands of}, com {-s}.') },
+    { n: '2', text: T('{each} e {every} + singular; {both} + plural.') },
+    { n: '3', text: T('Com {all of} e {some of}, o verbo concorda com o nome que segue.') },
   ],
   notes: [
-    {
-      label: T('Bíblico:'),
-      text: T(
-        'Mateus 18:22 traz seventy times seven: dois numerais cardinais sem artigo e sem preposição entre eles. O numeral é o substantivo, e substantivo no plural seria seven times.',
-      ),
-    },
-    {
-      label: T('Diagnóstico:'),
-      text: T(
-        'Se o aluno escreve neither answer are correct, o problema é que ele leu neither como "nenhum" e aplicou o singular do português.',
-      ),
-    },
+    { label: T('Números na KJV'), text: T('{twain} é «dois», {thrice} é «três vezes», {ninety and nine} é {ninety-nine}. Em {seventy times seven} «setenta vezes sete», {times} já está no plural.') },
   ],
   examples: [
-    { text: '{two thousand people}', gloss: T('duas mil pessoas') },
-    { text: '{three days}', gloss: T('três dias') },
-    { text: '{a million people}', gloss: T('um milhão de pessoas') },
-    { text: '{Both children are here}', gloss: T('as duas crianças estão aqui') },
-    { text: '{Either answer is correct}', gloss: T('qualquer uma das respostas está certa') },
-    { text: '{Neither answer is correct}', gloss: T('nenhuma das respostas está certa') },
-    { text: '{all of the students are here}', gloss: T('todos os alunos estão aqui') },
-    { text: '{some of the water is bad}', gloss: T('parte da água está ruim') },
-    { text: '{two metres tall}', gloss: T('dois metros de altura') },
-    { text: '{ten kilos of flour}', gloss: T('dez quilos de farinha') },
-    { text: '{Seventy times seven}', gloss: T('setenta vezes sete') },
-    { text: '{three years old}', gloss: T('três anos de idade') },
+    { text: 'I say not unto thee, Until seven times: but, Until seventy times seven', gloss: T('Não te digo até sete vezes, mas até setenta vezes sete.') },
+    { text: 'There is a lad here, which hath five barley loaves, and two small fishes', gloss: T('Está aqui um rapaz que tem cinco pães de cevada e dois peixinhos.') },
+    { text: 'And the evening and the morning were the first day', gloss: T('E a tarde e a manhã foram o primeiro dia.') },
+    { text: 'Every house has a door.', gloss: T('Toda casa tem uma porta.') },
   ],
   tables: [
-    {
-      caption: T('Os números grandes'),
-      head: [T('Número'), T('Forma'), T('Com substantivo')],
-      rows: [
-        ['{one}', T('não pluraliza'), '{one thousand people}'],
-        ['{hundred}', T('não pluraliza'), '{five hundred years}'],
-        ['{thousand}', T('não pluraliza'), '{two thousand people}'],
-        ['{million}', T('não pluraliza'), '{a million dollars}'],
-        ['{ones}', T('plural de one'), '{the only ones who came}'],
-      ],
-    },
-    {
-      caption: T('Determinantes e concordância do verbo'),
-      head: [T('Palavra'), T('Verbo'), T('Exemplo')],
-      rows: [
-        ['{both}', T('plural'), '{both children are here}'],
-        ['{either}', T('plural'), '{either answer is correct}'],
-        ['{neither}', T('plural'), '{neither answer is correct}'],
-        ['{all of}', T('plural'), '{all of the students are here}'],
-        ['{some of}', T('o que vem depois de of'), '{some of the water is bad}'],
-        ['{none of}', T('plural'), '{none of my friends came}'],
-      ],
-    },
-    {
-      caption: T('Medir e contar'),
-      head: [T('Formato'), T('Classe da palavra final'), T('Exemplo')],
-      rows: [
-        [T('número + adjetivo'), T('adjetivo'), '{two metres tall}'],
-        [T('número + of + substantivo'), T('substantivo'), '{ten kilos of flour}'],
-        [T('número + período + ago'), T('substantivo'), '{two hours ago}'],
-        [T('número + of + contável'), T('singular'), '{a cup of tea}'],
-      ],
-    },
+    { caption: T('Cardinais e ordinais'), head: [T('Número'), T('Contar'), T('Ordem')], rows: [['1', 'one', 'first'], ['2', 'two', 'second'], ['3', 'three', 'third'], ['5', 'five', 'fifth'], ['12', 'twelve', 'twelfth'], ['20', 'twenty', 'twentieth']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual frase está correta?'),
-    options: [
-      T('two thousands people'),
-      T('two thousand people'),
-      T('two thousands peoples'),
-      T('two thousand peoples'),
-    ],
-    answer: 1,
-    hint: T('Depois de um número o substantivo fica no singular.'),
-  },
+  exercise: { kind: 'choose', prompt: T('Como se diz 2.000 pessoas?'), options: [T('two thousands people'), T('two thousands of people'), T('two thousand people')], answer: 2, explanation: T('Depois de número exato, {thousand} fica no singular e sem {of}.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T("Complete: '___ answer is correct.' (nenhuma das duas)"),
-      answer: 'Neither',
-    },
-    { kind: 'fill', prompt: T("Complete a medida: 'ten kilos ___ flour'"), answer: 'of' },
-    {
-      kind: 'match',
-      prompt: T('Ligue o quantificador à concordância do verbo.'),
-      pairs: [
-        { a: 'both', b: T('plural') },
-        { a: 'either', b: T('plural') },
-        { a: 'some of the water', b: T('singular') },
-        { a: 'none of', b: T('plural') },
-      ],
-      answer: ['0-0', '1-0', '2-1', '3-0'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase está correta?'),
-      options: [
-        T('Neither answer are correct'),
-        T('Neither answer is correct'),
-        T('Neither answers are correct'),
-        T('Neither answers is correct'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Escreva o ordinal de {three}: «the ___ day» («o terceiro dia»).'), answer: 'third', hint: T('É irregular: não basta juntar -th.'), explanation: T('Os três primeiros são próprios: {first}, {second}, {third}.') },
+    { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('All of the water are good.'), T('All of the men is good.'), T('All of the water is good.')], answer: 2, explanation: T('O verbo concorda com o nome: {water} pede singular, {men} pede plural.') },
+    { kind: 'match', prompt: T('Ligue a palavra ao sentido.'), pairs: [{ a: 'once', b: T('uma vez') }, { a: 'twice', b: T('duas vezes') }, { a: 'both', b: T('os dois') }, { a: 'half', b: T('metade') }], answer: [0, 1, 2, 3], explanation: T('{twice} conta vezes, e {both} fala de duas pessoas ou coisas juntas.') },
   ],
 };

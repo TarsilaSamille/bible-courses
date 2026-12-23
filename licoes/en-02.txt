@@ -1,0 +1,1014 @@
+# As orações relativas | Relative clauses | Las oraciones relativas
+~ the man who came, the book that I read
+@ sint
+% JHN.11.25, JHN.4.29, JHN.1.38
+<pt
+A oração relativa descreve um nome sem começar outra frase: {the man who came} «o homem que veio».
+
+## who, which, that
+
+{who} fala de pessoas: {the woman who believed} «a mulher que creu». {which} fala de coisas: {the letter which came} «a carta que veio». {that} serve para os dois. O português tem «que» para tudo.
+
+## Quando se pode omitir
+
+Se {that} é o objeto do verbo, ele pode sair: {the book that I read} ou {the book I read} «o livro que li». Se é o sujeito, fica: {the man that came}.
+
+## whose, where, what
+
+{whose} é «cujo»: {a man whose name was John}. {where} é «onde»: {the house where he lived} «a casa onde ele morava». {what} já contém «aquilo que»: {I know what he said} «sei o que ele disse». Por isso não se usa {what} depois de um nome.
+
+## As vírgulas
+
+Sem vírgula, a oração diz de quem se fala: {the men who prayed were glad}, isto é, só os que oraram. Com vírgula, acrescenta um dado: {John, who was a prophet, spoke}. Com vírgula não se usa {that}.
+
+## A preposição
+
+No uso comum ela fica no fim: {the man that I spoke to} «o homem com quem falei». Na escrita muito formal ela pode vir antes, com {whom}.
+>
+<en
+A relative clause describes a noun without starting a new sentence: {the man who came}.
+
+## who, which, that
+
+{who} is for people: {the woman who believed}. {which} is for things: {the letter which came}. {that} serves for both.
+
+## When it can be left out
+
+If {that} is the object of the verb, it can go: {the book that I read} or {the book I read}. If it is the subject, it stays: {the man that came}.
+
+## whose, where, what
+
+{whose} shows possession: {a man whose name was John} "his name was John". {where} is for places: {the house where he lived}. {what} already contains "the thing that": {I know what he said}. For this reason {what} is not used after a noun.
+
+## The commas
+
+Without commas, the clause tells us which ones we mean: {the men who prayed were glad}, that is, just those who prayed. With commas, it adds a detail: {John, who was a prophet, spoke}. With commas we do not use {that}.
+
+## The preposition
+
+In ordinary use it stays at the end: {the man that I spoke to}. In very formal writing it can go first, with {whom}.
+>
+<es
+La oración relativa describe un nombre sin empezar otra frase: {the man who came} «el hombre que vino».
+
+## who, which, that
+
+{who} habla de personas: {the woman who believed} «la mujer que creyó». {which} habla de cosas: {the letter which came} «la carta que vino». {that} sirve para los dos. El español tiene «que» para todo.
+
+## Cuándo se puede omitir
+
+Si {that} es el objeto del verbo, puede salir: {the book that I read} o {the book I read} «el libro que leí». Si es el sujeto, se queda: {the man that came}.
+
+## whose, where, what
+
+{whose} es «cuyo»: {a man whose name was John}. {where} es «donde»: {the house where he lived} «la casa donde él vivía». {what} ya contiene «aquello que»: {I know what he said} «sé lo que dijo». Por eso no se usa {what} después de un nombre.
+
+## Las comas
+
+Sin comas, la oración dice de quién se habla: {the men who prayed were glad}, es decir, solo los que oraron. Con comas, añade un dato: {John, who was a prophet, spoke}. Con comas no se usa {that}.
+
+## La preposición
+
+En el uso común va al final: {the man that I spoke to} «el hombre con quien hablé». En la escritura muy formal puede ir antes, con {whom}.
+>
+v who: que, quem | which person | que, quien
+v which: que, o qual | what thing | que, el cual
+v that: que | joins a description to a noun | que
+v whose: cujo | belonging to whom | cuyo
+v where: onde | in what place | donde
+v what: o que | the thing that | lo que
+v woman: mulher | adult female person | mujer
+v letter: carta | written message | carta
+v prophet: profeta | one who speaks for God | profeta
+v dwell: morar, habitar | to live in a place | morar, habitar
+r Pessoa: {who} ou {that}. Coisa: {which} ou {that}. | Person: {who} or {that}. Thing: {which} or {that}. | Persona: {who} o {that}. Cosa: {which} o {that}.
+r O relativo pode sair quando é objeto, não quando é sujeito. | The relative word can go when it is the object, not when it is the subject. | El relativo puede salir cuando es objeto, no cuando es sujeto.
+r Entre vírgulas, {who} ou {which}, não {that}. | Between commas, {who} or {which}, not {that}. | Entre comas, {who} o {which}, no {that}.
+n which para pessoas | which for people | which para personas :: Na KJV, {which} também fala de pessoas: {a man, which told me all things} (João 4:29). Hoje se diz {a man who told me everything}. | In the KJV, {which} is also used for people: {a man, which told me all things} (John 4:29). Today we say {a man who told me everything}. | En la KJV, {which} también habla de personas: {a man, which told me all things} (Juan 4:29). Hoy se dice {a man who told me everything}.
+x he that believeth in me, though he were dead, yet shall he live [JHN.11.25] :: Quem crê em mim, ainda que esteja morto, viverá. | The person who believes in me will live, even after dying. | El que cree en mí, aunque esté muerto, vivirá.
+x Come, see a man, which told me all things that ever I did [JHN.4.29] :: Vinde ver um homem que me disse tudo o que eu já fiz. | Come and see a man who told me everything I have ever done. | Venid a ver a un hombre que me dijo todo lo que he hecho.
+x where dwellest thou? [JHN.1.38] :: Onde moras? | Where do you live? | ¿Dónde moras?
+x The bread she made was good. :: O pão que ela fez estava bom. | She made bread, and it was good. | El pan que ella hizo estaba bueno.
+t Os relativos | The relative words | Los relativos
+h Palavra | Word | Palabra || Para | For | Para || Exemplo | Example | Ejemplo
+- who || pessoas | people | personas || the man who came
+- which || coisas | things | cosas || the letter which came
+- that || pessoas e coisas | people and things | personas y cosas || the book that I read
+- whose || posse | possession | posesión || a man whose son was ill
+- where || lugares | places | lugares || the house where he lived
+? Em qual frase se pode tirar {that}? | In which sentence can {that} be left out? | ¿En qué frase se puede quitar {that}? :: This is the book that I read. ;; This is the man that came. ;; This is the light that shines. :: No primeiro caso {that} é objeto de {read}, e o sujeito é {I}. Nos outros, {that} é o sujeito. | There {that} is the object of {read}, and the subject is {I}. In the others, {that} is the subject. | Ahí {that} es objeto de {read}, y el sujeto es {I}. En las otras, {that} es el sujeto.
+_ Complete: «a man ___ name was John» («um homem cujo nome era João»). | Fill in: "a man ___ name was John" (his name was John). | Completa: «a man ___ name was John» («un hombre cuyo nombre era Juan»). :: whose :: Mostra posse. | It shows possession. | Muestra posesión. :: {whose} liga o dono, {a man}, ao que é dele, {name}. | {whose} links the owner, {a man}, with what is his, {name}. | {whose} une al dueño, {a man}, con lo suyo, {name}.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: John, who was a prophet, spoke. ;; John, that was a prophet, spoke. ;; John, what was a prophet, spoke. :: Entre vírgulas, para uma pessoa, usa-se {who}. | Between commas, for a person, use {who}. | Entre comas, para una persona, se usa {who}.
+& Ligue o começo ao fim. | Match the beginning with the end. | Une el comienzo con el final. :: the letter = which Paul wrote ;; the town = where he was born ;; the boy = whose father was ill :: {which} fala da coisa, {where} indica lugar, e {whose} indica de quem é o pai. | {which} speaks of a thing, {where} points to a place, and {whose} shows possession. | {which} habla de la cosa, {where} indica lugar, y {whose} indica de quién es el padre.
+
+# Verbo + partícula | Verb + particle | Verbo + partícula
+~ put on, cast out, get up, come unto
+@ sint
+% EPH.6.11, MRK.1.34, MAT.11.28
+<pt
+O inglês junta um verbo curto a uma partícula, como {on}, {out}, {up}, e cria um verbo novo. São os {phrasal verbs}.
+
+## O sentido do conjunto
+
+Às vezes ele é claro: {go out} «sair», {come in} «entrar», {sit down} «sentar-se». Outras vezes não se adivinha: {give up} «desistir», {find out} «descobrir». Aprenda o par como uma palavra só.
+
+## Pares para começar
+
+{put on} «vestir», {take off} «tirar a roupa», {get up} «levantar-se», {wake up} «acordar», {pick up} «apanhar», {go on} «continuar», {look after} «cuidar de».
+
+O tempo aparece no verbo; a partícula não muda: {she put on the coat}, {he got up} «ele se levantou».
+
+## Na Bíblia
+
+A KJV tem muitos: {cast out} «expulsar», {rise up} «levantar-se», {take up} «tomar, erguer», {lay down} «entregar, pôr de lado».
+
+## Preposições antigas
+
+{unto} é o {to} de hoje, «a, para»: {come unto me} é {come to me}. {upon} é {on} «sobre» e ainda se usa em estilo elevado. Na passiva, {of} pode valer por {by}: {am known of mine} é «sou conhecido pelas minhas».
+>
+<en
+English joins a short verb to a particle, such as {on}, {out}, {up}, and makes a new verb. These are {phrasal verbs}.
+
+## The meaning of the whole
+
+Sometimes it is clear: {go out} "leave", {come in} "enter", {sit down} "take a seat". Other times it cannot be guessed: {give up} "stop trying", {find out} "discover". Learn the pair as one word.
+
+## Pairs to start with
+
+{put on} "dress in", {take off} "remove clothes", {get up} "leave one's bed", {wake up} "stop sleeping", {pick up} "lift", {go on} "continue", {look after} "care for".
+
+The tense shows in the verb; the particle does not change: {she put on the coat}, {he got up}.
+
+## In the Bible
+
+The KJV has many: {cast out} "drive away", {rise up} "stand", {take up} "lift and carry", {lay down} "give up, set aside".
+
+## Older prepositions
+
+{unto} is today's {to}: {come unto me} is {come to me}. {upon} is {on}, and it is still used in a raised style. In the passive, {of} can stand for {by}: {am known of mine} is "my own know me".
+>
+<es
+El inglés une un verbo corto a una partícula, como {on}, {out}, {up}, y crea un verbo nuevo. Son los {phrasal verbs}.
+
+## El sentido del conjunto
+
+A veces es claro: {go out} «salir», {come in} «entrar», {sit down} «sentarse». Otras veces no se adivina: {give up} «rendirse», {find out} «descubrir». Aprende el par como una sola palabra.
+
+## Pares para empezar
+
+{put on} «ponerse ropa», {take off} «quitarse ropa», {get up} «levantarse», {wake up} «despertarse», {pick up} «recoger», {go on} «continuar», {look after} «cuidar de».
+
+El tiempo aparece en el verbo; la partícula no cambia: {she put on the coat}, {he got up} «él se levantó».
+
+## En la Biblia
+
+La KJV tiene muchos: {cast out} «expulsar», {rise up} «levantarse», {take up} «tomar, alzar», {lay down} «entregar, dejar».
+
+## Preposiciones antiguas
+
+{unto} es el {to} de hoy, «a, hacia»: {come unto me} es {come to me}. {upon} es {on} «sobre» y todavía se usa en estilo elevado. En la pasiva, {of} puede valer por {by}: {am known of mine} es «soy conocido por las mías».
+>
+v put on: vestir | to dress in | ponerse
+v take off: tirar (roupa) | to remove (clothes) | quitarse (ropa)
+v get up: levantar-se | to leave one's bed; to stand | levantarse
+v give up: desistir | to stop trying | rendirse
+v find out: descobrir | to discover | descubrir
+v cast out: expulsar | to drive away | expulsar
+v lay down: entregar, pôr de lado | to give up, to set aside | entregar, dejar
+v look after: cuidar de | to care for | cuidar de
+v unto: a, para (antigo) | to (older) | a, hacia (antiguo)
+v rest: descanso | relief from work | descanso
+v armour: armadura | metal clothing for battle | armadura
+r Verbo + partícula é uma unidade: aprenda o sentido do par. | Verb + particle is one unit: learn the meaning of the pair. | Verbo + partícula es una unidad: aprende el sentido del par.
+r O tempo muda o verbo, não a partícula: {get up}, {got up}. | The tense changes the verb, not the particle: {get up}, {got up}. | El tiempo cambia el verbo, no la partícula: {get up}, {got up}.
+r Na KJV, {unto} corresponde a {to}, e {upon} a {on}. | In the KJV, {unto} matches {to}, and {upon} matches {on}. | En la KJV, {unto} corresponde a {to}, y {upon} a {on}.
+n Verbo de uma palavra | The one-word verb | El verbo de una palabra :: Muitos pares têm um sinônimo mais formal, de origem latina: {go on} e {continue}, {find out} e {discover}. Na conversa, o par é mais comum. | Many pairs have a more formal synonym, of Latin origin: {go on} and {continue}, {find out} and {discover}. In conversation, the pair is more common. | Muchos pares tienen un sinónimo más formal, de origen latino: {go on} y {continue}, {find out} y {discover}. En la conversación, el par es más común.
+x Put on the whole armour of God [EPH.6.11] :: Revesti-vos de toda a armadura de Deus. | Dress in all the armour that God gives. | Vestíos de toda la armadura de Dios.
+x and cast out many devils [MRK.1.34] :: E expulsou muitos demônios. | and he drove many evil spirits away | Y expulsó a muchos demonios.
+x Come unto me, all ye that labour and are heavy laden, and I will give you rest [MAT.11.28] :: Vinde a mim, todos os que estais cansados e sobrecarregados, e eu vos darei descanso. | Come to me, all of you who are tired and weighed down, and I will let you rest. | Venid a mí, todos los que estáis cansados y cargados, y yo os daré descanso.
+x She got up early and went out. :: Ela se levantou cedo e saiu. | She left her bed early and then left the house. | Ella se levantó temprano y salió.
+t Pares comuns | Common pairs | Pares comunes
+h Par | Pair | Par || Sentido | Meaning | Sentido || Passado | Past | Pasado
+- put on || vestir | dress in | ponerse || put on
+- take off || tirar | remove | quitarse || took off
+- get up || levantar-se | leave the bed | levantarse || got up
+- give up || desistir | stop trying | rendirse || gave up
+- find out || descobrir | discover | descubrir || found out
+? {He gave up} quer dizer: | {He gave up} means: | {He gave up} quiere decir: :: ele desistiu | he stopped trying | él se rindió ;; ele deu algo | he handed something over | él dio algo ;; ele subiu | he went higher | él subió :: O par tem sentido próprio, que não é a soma de {give} e {up}. | The pair has its own meaning, which is not the sum of {give} and {up}. | El par tiene sentido propio, que no es la suma de {give} y {up}.
+_ Ponha no passado: «He ___ up at six» ({get up}, «Ele se levantou às seis»). | Put in the past: "He ___ up at six yesterday" ({get up}). | Pon en pasado: «He ___ up at six» ({get up}, «Él se levantó a las seis»). :: got :: Muda a vogal do verbo; a partícula fica igual. | The vowel of the verb changes; the particle stays the same. | Cambia la vocal del verbo; la partícula queda igual. :: {get} é irregular, com passado {got}, e {up} não muda. | {get} is irregular, with past {got}, and {up} does not change. | {get} es irregular, con pasado {got}, y {up} no cambia.
+? {Come unto me} é hoje: | {Come unto me} is today: | {Come unto me} es hoy: :: Come to me. ;; Come from me. ;; Come with me. :: {unto} é a forma antiga de {to} e indica a direção. | {unto} is the older form of {to} and shows direction. | {unto} es la forma antigua de {to} e indica la dirección.
+& Ligue o par ao seu contrário. | Match the pair with its opposite. | Une el par con su contrario. :: put on = take off ;; go out = come in ;; give up = go on ;; stand up = sit down :: A partícula costuma indicar o movimento, e cada par aqui tem um oposto. | The particle often shows the movement, and each pair here has an opposite. | La partícula suele indicar el movimiento, y cada par aquí tiene un opuesto.
+
+# Contar o que alguém disse | Reporting what someone said | Contar lo que alguien dijo
+~ he said that he was alive; you know him, don't you?
+@ sint
+% LUK.24.23, JHN.20.18, MAT.16.13-15
+<pt
+Quando contamos a fala de alguém com {said} «disse», o tempo costuma recuar um passo.
+
+## O recuo
+
+Presente vira passado: {I know} fica {he said that he knew} «disse que sabia». {will} vira {would}: {I will come} fica {he said he would come} «disse que viria». Passado e perfeito viram {had} + particípio: {I have seen} fica {he said he had seen}. {can} vira {could}.
+
+O {that} pode sair. E se o fato ainda é verdade, o presente também é aceito: {he said that God is good}.
+
+## say e tell
+
+{tell} pede a pessoa logo depois: {he told me} «ele me disse». {say} vai sem ela, ou com {to}: {he said to me}.
+
+## Perguntas e ordens
+
+Pergunta contada perde {do} e volta à ordem comum: {he asked where I lived} «perguntou onde eu morava». A pergunta de sim ou não usa {if}. Ordem usa {to}: {he told them to follow} «disse-lhes que seguissem».
+
+## A pergunta no fim
+
+Onde dizemos «não é?», o inglês repete o auxiliar com o sinal trocado: {you know him, don't you?}, {he isn't here, is he?}. Frase afirmativa pede final negativo; frase negativa pede final afirmativo.
+>
+<en
+When we report what someone said with {said}, the tense usually takes one step back.
+
+## The step back
+
+Present becomes past: {I know} turns into {he said that he knew}. {will} becomes {would}: {I will come} turns into {he said he would come}. Past and perfect become {had} + participle: {I have seen} turns into {he said he had seen}. {can} becomes {could}.
+
+{that} can be left out. And if the fact is still true, the present is accepted too: {he said that God is good}.
+
+## say and tell
+
+{tell} wants the person right after it: {he told me}. {say} goes without the person, or with {to}: {he said to me}.
+
+## Questions and commands
+
+A reported question loses {do} and goes back to the usual order: {he asked where I lived}. A yes-or-no question uses {if}. A command uses {to}: {he told them to follow}.
+
+## The question at the end
+
+To ask for agreement, we repeat the helping verb with the sign reversed: {you know him, don't you?}, {he isn't here, is he?}. A positive sentence takes a negative ending; a negative sentence takes a positive ending.
+>
+<es
+Cuando contamos lo que alguien dijo con {said} «dijo», el tiempo suele retroceder un paso.
+
+## El paso atrás
+
+El presente pasa a pasado: {I know} queda {he said that he knew} «dijo que sabía». {will} pasa a {would}: {I will come} queda {he said he would come} «dijo que vendría». Pasado y perfecto pasan a {had} + participio: {I have seen} queda {he said he had seen}. {can} pasa a {could}.
+
+{that} puede salir. Y si el hecho sigue siendo verdad, también se acepta el presente: {he said that God is good}.
+
+## say y tell
+
+{tell} pide a la persona justo después: {he told me} «él me dijo». {say} va sin ella, o con {to}: {he said to me}.
+
+## Preguntas y órdenes
+
+La pregunta contada pierde {do} y vuelve al orden común: {he asked where I lived} «preguntó dónde vivía yo». La pregunta de sí o no usa {if}. La orden usa {to}: {he told them to follow} «les dijo que siguieran».
+
+## La pregunta al final
+
+Donde decimos «¿verdad?», el inglés repite el auxiliar con el signo cambiado: {you know him, don't you?}, {he isn't here, is he?}. La frase afirmativa pide final negativo; la negativa pide final afirmativo.
+>
+v tell: dizer a alguém, contar | to give information to someone | decir a alguien, contar
+v told=tell: disse, contou | gave information | dijo, contó
+v asked=ask: perguntou, pediu | put a question; requested | preguntó, pidió
+v answer: responder | to reply | responder
+v could: podia, poderia | past of can | podía, podría
+v knew=know: sabia, conhecia | was aware of | sabía, conocía
+v vision: visão | something seen by revelation | visión
+v alive: vivo | living, not dead | vivo
+v disciple: discípulo | follower who learns | discípulo
+v whether: se (dúvida) | if (in a doubt) | si (duda)
+r Com {said}: presente → passado, {will} → {would}, {have} → {had}. | With {said}: present → past, {will} → {would}, {have} → {had}. | Con {said}: presente → pasado, {will} → {would}, {have} → {had}.
+r {tell} + pessoa; {say} sem pessoa ou com {to}. | {tell} + person; {say} without a person or with {to}. | {tell} + persona; {say} sin persona o con {to}.
+r Pergunta final: mesmo auxiliar, sinal contrário. | Question at the end: same helping verb, opposite sign. | Pregunta final: mismo auxiliar, signo contrario.
+n A fala direta na KJV | Direct speech in the KJV | El habla directa en la KJV :: A KJV não usa aspas. Uma maiúscula mostra onde a fala começa: {he saith unto them, But whom say ye that I am?}. {saith} é a forma antiga de {says}. | The KJV has no quotation marks. A capital letter shows where the speech begins: {he saith unto them, But whom say ye that I am?}. {saith} is the older form of {says}. | La KJV no usa comillas. Una mayúscula muestra dónde empieza el habla: {he saith unto them, But whom say ye that I am?}. {saith} es la forma antigua de {says}.
+x a vision of angels, which said that he was alive [LUK.24.23] :: Uma visão de anjos, que disseram que ele estava vivo. | angels appeared to them and told them he was living | Una visión de ángeles, que dijeron que él estaba vivo.
+x told the disciples that she had seen the Lord [JHN.20.18] :: Contou aos discípulos que tinha visto o Senhor. | Her words to the disciples were: I have seen the Lord. | Contó a los discípulos que había visto al Señor.
+x he asked his disciples, saying, Whom do men say that I the Son of man am? [MAT.16.13] :: Perguntou aos seus discípulos: quem dizem os homens que eu, o Filho do homem, sou? | He put a question to his disciples: who do people say I am? | Preguntó a sus discípulos: ¿quién dicen los hombres que soy yo, el Hijo del hombre?
+x She told me that she would pray. :: Ela me disse que oraria. | Her words to me were: I will pray. | Ella me dijo que oraría.
+t Da fala direta à contada | From direct to reported speech | De lo dicho a lo contado
+h Fala | Words | Palabras || Contado | Reported | Contado
+- I know. || He said he knew.
+- I am here. || He said he was there.
+- I will come. || He said he would come.
+- I have finished. || He said he had finished.
+- Follow me! || He told them to follow him.
+? {I come from God}, contado depois de {he said}, fica: | {I come from God}, reported after {he said}, becomes: | {I come from God}, contado después de {he said}, queda: :: he said he came from God ;; he said he would come from God ;; he said he come from God :: O presente recua para o passado simples. {would come} viria de {will come}. | The present steps back to the past simple. {would come} would come from {will come}. | El presente retrocede al pasado simple. {would come} vendría de {will come}.
+_ Conte a fala {I will come}: «He said he ___ come» («Ele disse que viria»). | Report the words {I will come}: "He said he ___ come". | Cuenta las palabras {I will come}: «He said he ___ come» («Dijo que vendría»). :: would :: O auxiliar do futuro recua um passo. | The helping verb of the future takes one step back. | El auxiliar del futuro retrocede un paso. :: Depois de {said}, {will} vira {would}. | After {said}, {will} becomes {would}. | Después de {said}, {will} pasa a {would}.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: He told me the truth. ;; He said me the truth. ;; He told to me the truth. :: {tell} leva a pessoa logo depois, sem {to}. | {tell} takes the person right after it, without {to}. | {tell} lleva a la persona justo después, sin {to}.
+& Ligue a frase à pergunta final. | Match the sentence with its ending. | Une la frase con su pregunta final. :: You are ready, = aren't you? ;; You aren't ready, = are you? ;; You came, = didn't you? ;; You will come, = won't you? :: O final repete o auxiliar com o sinal contrário; {came} é passado e pede {did}. | The ending repeats the helping verb with the opposite sign; {came} is past and calls for {did}. | El final repite el auxiliar con el signo contrario; {came} es pasado y pide {did}.
+
+# Nomes contáveis e não contáveis | Countable and uncountable nouns | Nombres contables e incontables
+~ a loaf, much bread, some advice
+@ nome
+% MRK.8.5, JHN.15.5, JAS.1.5
+<pt
+Alguns nomes se contam: {one loaf} «um pão», {two loaves} «dois pães». Outros são vistos como massa: {bread} «pão», {water} «água». Esses não têm plural nem levam {a}.
+
+## Os que surpreendem
+
+Em inglês não se contam {advice} «conselho», {information} «informação», {news} «notícia» e {furniture} «mobília». O verbo fica no singular: {the news is good} «as notícias são boas».
+
+Para contar, usa-se {a piece of}: {a piece of advice} «um conselho», {two pieces of advice}.
+
+## Muito e pouco
+
+{many} vai com o que se conta: {many people} «muitas pessoas». {much} vai com o que não se conta: {much water}. Na conversa, {much} aparece mais em perguntas e negações; na afirmação se prefere {a lot of}, que serve para os dois.
+
+«Pouco» é {few} com contáveis e {little} com não contáveis. Com {a}, o sentido é positivo: {a few friends} «alguns amigos», {a little time} «um pouco de tempo».
+
+## some e any
+
+{some} «algum, um pouco de» é comum na afirmação e ao oferecer: {I have some bread}. {any} é comum na pergunta e na negação: {Do you have any bread?}, {I do not have any books} «não tenho nenhum livro».
+>
+<en
+Some nouns can be counted: {one loaf}, {two loaves}. Others are seen as a mass: {bread}, {water}. These have no plural and take no {a}.
+
+## The surprising ones
+
+In English we do not count {advice} "what one should do", {information} "facts", {news} "report of recent events" and {furniture} "tables, chairs, beds". The verb is singular: {the news is good}.
+
+To count them, use {a piece of}: {a piece of advice}, {two pieces of advice}.
+
+## Large and small amounts
+
+{many} goes with what we count: {many people}. {much} goes with what we do not count: {much water}. In conversation {much} appears more in questions and negatives; in a statement we prefer {a lot of}, which serves for both.
+
+For a small amount, use {few} with countable nouns and {little} with uncountable ones. With {a}, the sense is positive: {a few friends} "some friends", {a little time} "some time".
+
+## some and any
+
+{some} is common in statements and offers: {I have some bread}. {any} is common in questions and negatives: {Do you have any bread?}, {I do not have any books}.
+>
+<es
+Algunos nombres se cuentan: {one loaf} «un pan», {two loaves} «dos panes». Otros se ven como masa: {bread} «pan», {water} «agua». Estos no tienen plural ni llevan {a}.
+
+## Los que sorprenden
+
+En inglés no se cuentan {advice} «consejo», {information} «información», {news} «noticia» y {furniture} «muebles». El verbo va en singular: {the news is good} «las noticias son buenas».
+
+Para contar se usa {a piece of}: {a piece of advice} «un consejo», {two pieces of advice}.
+
+## Mucho y poco
+
+{many} va con lo que se cuenta: {many people} «muchas personas». {much} va con lo que no se cuenta: {much water}. En la conversación, {much} aparece más en preguntas y negaciones; en la afirmación se prefiere {a lot of}, que sirve para los dos.
+
+«Poco» es {few} con contables y {little} con incontables. Con {a}, el sentido es positivo: {a few friends} «algunos amigos», {a little time} «un poco de tiempo».
+
+## some y any
+
+{some} «algún, un poco de» es común en la afirmación y al ofrecer: {I have some bread}. {any} es común en la pregunta y la negación: {Do you have any bread?}, {I do not have any books} «no tengo ningún libro».
+>
+v bread: pão | food baked from flour | pan
+v loaf: pão inteiro | one shaped piece of bread | pan entero, hogaza
+v water: água | clear liquid we drink | agua
+v advice: conselho | words on what to do | consejo
+v information: informação | facts about something | información
+v news: notícia | report of recent events | noticia
+v furniture: mobília | tables, chairs, beds | muebles
+v fruit: fruto, fruta | what a plant bears | fruto, fruta
+v wisdom: sabedoria | good judgement | sabiduría
+v people: pessoas, povo | persons | personas, pueblo
+r Não contável: sem {a}, sem plural, verbo no singular. | Uncountable: no {a}, no plural, singular verb. | Incontable: sin {a}, sin plural, verbo en singular.
+r {many} e {few} com contáveis; {much} e {little} com não contáveis. | {many} and {few} with countable nouns; {much} and {little} with uncountable ones. | {many} y {few} con contables; {much} y {little} con incontables.
+r Pergunta e negação: em geral {any}. Afirmação e oferta: em geral {some}. | Question and negative: usually {any}. Statement and offer: usually {some}. | Pregunta y negación: en general {any}. Afirmación y oferta: en general {some}.
+n people é plural | people is plural | people es plural :: {people} «pessoas» pede verbo no plural: {the people are here}. No singular se diz {one person} «uma pessoa». | {people} takes a plural verb: {the people are here}. For just one, say {one person}. | {people} «personas» pide verbo en plural: {the people are here}. Para una sola se dice {one person} «una persona».
+x How many loaves have ye? [MRK.8.5] :: Quantos pães tendes? | How many loaves do you have? | ¿Cuántos panes tenéis?
+x the same bringeth forth much fruit [JHN.15.5] :: Esse dá muito fruto. | that person bears a lot of fruit | Ese da mucho fruto.
+x If any of you lack wisdom, let him ask of God [JAS.1.5] :: Se algum de vós tem falta de sabedoria, peça a Deus. | Anyone who needs wisdom should ask God for it. | Si a alguno de vosotros le falta sabiduría, pídala a Dios.
+x She gave me some good advice. :: Ela me deu bons conselhos. | She told me wisely what to do. | Ella me dio buenos consejos.
+t Quantidades | Amounts | Cantidades
+h Sentido | Meaning | Sentido || Contável | Countable | Contable || Não contável | Uncountable | Incontable
+- muito | a large amount | mucho || many books || much water
+- muito (comum) | a large amount (common) | mucho (común) || a lot of books || a lot of water
+- alguns, um pouco | a small amount | algunos, un poco || a few books || a little water
+- quase nenhum | hardly any | casi ninguno || few books || little water
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: I need some information. ;; I need an information. ;; I need some informations. :: {information} não se conta: sem {an} e sem plural. | {information} is not counted: no {an} and no plural. | {information} no se cuenta: sin {an} y sin plural.
+_ Complete: «How ___ people came?» («Quantas pessoas vieram?»). | Fill in: "How ___ people came?" (you ask for a number). | Completa: «How ___ people came?» («¿Cuántas personas vinieron?»). :: many :: {people} se conta. | {people} can be counted. | {people} se cuenta. :: Com nome contável no plural, a pergunta é {how many}. | With a plural countable noun, the question is {how many}. | Con nombre contable en plural, la pregunta es {how many}.
+? {I have a few friends} diz que a pessoa: | {I have a few friends} says that the person: | {I have a few friends} dice que la persona: :: tem alguns amigos | has some friends | tiene algunos amigos ;; não tem amigos | has no friends | no tiene amigos ;; tem muitíssimos amigos | has a great many friends | tiene muchísimos amigos :: {a few} é positivo: «alguns». Sem {a}, {few} seria «quase nenhum». | {a few} is positive: "some". Without {a}, {few} would be "hardly any". | {a few} es positivo: «algunos». Sin {a}, {few} sería «casi ninguno».
+& Ligue o começo ao nome que combina. | Match the beginning with the noun that fits. | Une el comienzo con el nombre que encaja. :: a = letter ;; many = letters ;; much = water ;; an = angel :: {a} e {an} pedem singular contável, {many} pede plural, e {much} pede nome não contável. | {a} and {an} take a singular countable noun, {many} takes a plural, and {much} takes an uncountable noun. | {a} y {an} piden singular contable, {many} pide plural, y {much} pide nombre incontable.
+
+# Plurais irregulares e o ’s | Irregular plurals and 's | Plurales irregulares y el ’s
+~ man, men; child, children; the man's son
+@ nome
+% MRK.10.14, PSA.119.105, JHN.21.16
+<pt
+Alguns nomes muito antigos não formam o plural com {-s}.
+
+## Muda a vogal
+
+{man}, {men} «homens»; {woman}, {women} «mulheres»; {foot}, {feet} «pés»; {tooth}, {teeth} «dentes». O resto da palavra fica igual. Em {women}, a primeira vogal soa como «i» curto.
+
+## Final -en
+
+{child}, {children} «filhos, crianças»; {ox}, {oxen} «bois».
+
+## Não muda
+
+{sheep} «ovelha, ovelhas», {fish} «peixe, peixes», {series} «série, séries». O verbo mostra o número: {the sheep is here}, {the sheep are here}.
+
+## De f para ves
+
+{loaf}, {loaves}; {life}, {lives} «vidas»; {wife}, {wives} «esposas»; {leaf}, {leaves} «folhas». Nem todos mudam: {belief}, {beliefs} «crenças».
+
+## A posse com ’s
+
+Para dizer de quem é, põe-se {'s} depois do dono: {the man's son} «o filho do homem». O dono vem antes, e a coisa perde o {the}.
+
+Se o plural já termina em {s}, basta o apóstrofo: {the brothers' house} «a casa dos irmãos». Se não termina em {s}, volta o {'s}: {the children's bread} «o pão dos filhos».
+>
+<en
+Some very old nouns do not form the plural with {-s}.
+
+## The vowel changes
+
+{man}, {men}; {woman}, {women}; {foot}, {feet}; {tooth}, {teeth}. The rest of the word stays the same. In {women}, the first vowel sounds like the i in "win".
+
+## Ending in -en
+
+{child}, {children} "sons and daughters, young ones"; {ox}, {oxen} "large farm animals".
+
+## No change
+
+{sheep}, {fish}, {series} "set of things in order". The verb shows the number: {the sheep is here}, {the sheep are here}.
+
+## From f to ves
+
+{loaf}, {loaves}; {life}, {lives}; {wife}, {wives}; {leaf}, {leaves}. Not all of them change: {belief}, {beliefs}.
+
+## Possession with 's
+
+To say whose something is, put {'s} after the owner: {the man's son} "the son of that man". The owner comes first, and the thing owned loses its own {the}.
+
+If the plural already ends in {s}, the apostrophe is enough: {the brothers' house} "the house of the brothers". If it does not end in {s}, {'s} comes back: {the children's bread} "the bread of the children".
+>
+<es
+Algunos nombres muy antiguos no forman el plural con {-s}.
+
+## Cambia la vocal
+
+{man}, {men} «hombres»; {woman}, {women} «mujeres»; {foot}, {feet} «pies»; {tooth}, {teeth} «dientes». El resto de la palabra queda igual. En {women}, la primera vocal suena como «i» breve.
+
+## Final -en
+
+{child}, {children} «hijos, niños»; {ox}, {oxen} «bueyes».
+
+## No cambia
+
+{sheep} «oveja, ovejas», {fish} «pez, peces», {series} «serie, series». El verbo muestra el número: {the sheep is here}, {the sheep are here}.
+
+## De f a ves
+
+{loaf}, {loaves}; {life}, {lives} «vidas»; {wife}, {wives} «esposas»; {leaf}, {leaves} «hojas». No todos cambian: {belief}, {beliefs} «creencias».
+
+## La posesión con ’s
+
+Para decir de quién es algo, se pone {'s} después del dueño: {the man's son} «el hijo del hombre». El dueño va antes, y la cosa pierde el {the}.
+
+Si el plural ya termina en {s}, basta el apóstrofo: {the brothers' house} «la casa de los hermanos». Si no termina en {s}, vuelve {'s}: {the children's bread} «el pan de los hijos».
+>
+v men=man: homens | adult male persons | hombres
+v women=woman: mulheres | adult female persons | mujeres
+v children=child: crianças, filhos | young ones; sons and daughters | niños, hijos
+v feet=foot: pés | what we stand on | pies
+v teeth=tooth: dentes | what we chew with | dientes
+v sheep: ovelha, ovelhas | farm animal that gives wool | oveja, ovejas
+v fish: peixe, peixes | animal that lives in water | pez, peces
+v wife: esposa | married woman | esposa
+v leaf: folha | flat green part of a plant | hoja
+v lamp: lâmpada, candeia | object that gives light | lámpara
+v feed: alimentar, apascentar | to give food to | alimentar, apacentar
+r {man, men}; {foot, feet}; {tooth, teeth}: muda a vogal. | {man, men}; {foot, feet}; {tooth, teeth}: the vowel changes. | {man, men}; {foot, feet}; {tooth, teeth}: cambia la vocal.
+r {child, children}; {sheep, sheep}; {wife, wives}: aprenda o par. | {child, children}; {sheep, sheep}; {wife, wives}: learn the pair. | {child, children}; {sheep, sheep}; {wife, wives}: aprende el par.
+r Dono + {'s} + coisa; plural em {s}, apenas o apóstrofo. | Owner + {'s} + thing; plural in {s}, just the apostrophe. | Dueño + {'s} + cosa; plural en {s}, solo el apóstrofo.
+n fishes e brethren | fishes and brethren | fishes y brethren :: A KJV traz {two fishes}; hoje, contando peixes, o comum é {two fish}. {brethren} é um plural antigo de {brother}: hoje {brothers} «irmãos». | The KJV has {two fishes}; today, when counting, {two fish} is usual. {brethren} is an older plural of {brother}: today {brothers}. | La KJV trae {two fishes}; hoy, al contar peces, lo común es {two fish}. {brethren} es un plural antiguo de {brother}: hoy {brothers} «hermanos».
+x Suffer the little children to come unto me [MRK.10.14] :: Deixai vir a mim as criancinhas. | Let the little children come to me. | Dejad que los niños vengan a mí.
+x Thy word is a lamp unto my feet, and a light unto my path [PSA.119.105] :: A tua palavra é lâmpada para os meus pés e luz para o meu caminho. | Your word lights up the way where I walk. | Tu palabra es lámpara para mis pies y luz para mi camino.
+x Feed my sheep [JHN.21.16] :: Apascenta as minhas ovelhas. | Give food to my flock. | Apacienta mis ovejas.
+x The woman's sons are here. :: Os filhos da mulher estão aqui. | The sons of the woman are here. | Los hijos de la mujer están aquí.
+t Plurais irregulares | Irregular plurals | Plurales irregulares
+h Singular || Plural || Sentido | Meaning | Sentido
+- man || men || homem | adult male | hombre
+- woman || women || mulher | adult female | mujer
+- foot || feet || pé | end of the leg | pie
+- child || children || criança | young person | niño
+- wife || wives || esposa | married woman | esposa
+- sheep || sheep || ovelha | wool animal | oveja
+? Qual plural está certo? | Which plural is right? | ¿Qué plural es correcto? :: two children ;; two childs ;; two childrens :: {children} já é plural e não recebe outro {-s}. | {children} is already plural and takes no further {-s}. | {children} ya es plural y no recibe otra {-s}.
+_ Ponha {foot} no plural: «He washed their ___» («Ele lavou os pés deles»). | Put {foot} in the plural: "He washed their ___". | Pon {foot} en plural: «He washed their ___» («Él les lavó los pies»). :: feet :: Muda a vogal, sem -s. | The vowel changes, with no -s. | Cambia la vocal, sin -s. :: Em {foot} o plural muda {oo} para {ee}, como em {tooth}, {teeth}. | In {foot} the plural changes {oo} to {ee}, as in {tooth}, {teeth}. | En {foot} el plural cambia {oo} por {ee}, como en {tooth}, {teeth}.
+? «A casa dos irmãos» (vários) é: | A house that belongs to several brothers is: | «La casa de los hermanos» (varios) es: :: the brothers' house ;; the brother's house ;; the house's brothers :: O plural {brothers} já termina em {s} e recebe só o apóstrofo. Com {'s} seria um irmão só. | The plural {brothers} already ends in {s} and takes just the apostrophe. With {'s} it would be one brother. | El plural {brothers} ya termina en {s} y recibe solo el apóstrofo. Con {'s} sería un solo hermano.
+& Ligue o singular ao plural. | Match the singular with the plural. | Une el singular con el plural. :: woman = women ;; life = lives ;; tooth = teeth ;; ox = oxen :: Cada um segue um grupo: vogal que muda, {f} que vira {v}, e final {-en}. | Each follows a group: a changing vowel, {f} that becomes {v}, and the ending {-en}. | Cada uno sigue un grupo: vocal que cambia, {f} que pasa a {v}, y final {-en}.
+
+# Quando usar the | When to use the | Cuándo usar the
+~ the light, the first day, the poor
+@ nome
+% JHN.4.24, GEN.1.5, 1JN.4.8
+<pt
+{the} avisa que quem ouve sabe de que se fala. A pergunta útil é: «qual?». Se há resposta, use {the}.
+
+## Já se sabe qual
+
+Porque já foi dito: {I saw a man. The man was old.} «Vi um homem. O homem era idoso.» Porque a frase explica: {the light of the world}. Porque só há um naquele lugar: {the sun} «o sol», {the door} «a porta».
+
+Também se usa com {first}, {last} e com o superlativo: {the first day} «o primeiro dia», {the best} «o melhor».
+
+## the com plural
+
+O plural leva {the} quando é definido: {the books on the table} «os livros sobre a mesa».
+
+## Em geral, sem the
+
+Para falar de uma classe inteira ou de uma ideia, plural e não contável vão sem artigo: {books are useful} «os livros são úteis», {love is patient} «o amor é paciente». O português põe «o»; o inglês, não.
+
+## Um grupo de pessoas
+
+{the} + adjetivo fala do grupo: {the poor} «os pobres». O verbo vai no plural: {the poor are here}.
+
+## God
+
+{God} é nome próprio e vai sem artigo: {God is love}. {a god} ou {the gods} falam de um deus ou de deuses.
+>
+<en
+{the} signals that the listener knows which one we mean. The useful question is "which one?". If there is an answer, use {the}.
+
+## We know which one
+
+Because it was mentioned: {I saw a man. The man was old.} Because the phrase explains it: {the light of the world}. Because there is just one in that place: {the sun}, {the door}.
+
+It is also used with {first}, {last} and the superlative: {the first day}, {the best} "better than all others".
+
+## the with a plural
+
+A plural takes {the} when it is definite: {the books on the table} "those particular books".
+
+## In general, without the
+
+To speak of a whole class or of an idea, plural and uncountable nouns go without an article: {books are useful} "books in general", {love is patient} "love as such".
+
+## A group of people
+
+{the} + adjective speaks of the group: {the poor} "people who have little". The verb is plural: {the poor are here}.
+
+## God
+
+{God} is a proper name and has no article: {God is love}. {a god} or {the gods} speak of one god among others or of several.
+>
+<es
+{the} avisa que quien oye sabe de qué se habla. La pregunta útil es: «¿cuál?». Si hay respuesta, usa {the}.
+
+## Ya se sabe cuál
+
+Porque ya se dijo: {I saw a man. The man was old.} «Vi a un hombre. El hombre era viejo.» Porque la frase lo explica: {the light of the world}. Porque hay uno solo en ese lugar: {the sun} «el sol», {the door} «la puerta».
+
+También se usa con {first}, {last} y con el superlativo: {the first day} «el primer día», {the best} «el mejor».
+
+## the con plural
+
+El plural lleva {the} cuando es definido: {the books on the table} «los libros que están sobre la mesa».
+
+## En general, sin the
+
+Para hablar de una clase entera o de una idea, plural e incontable van sin artículo: {books are useful} «los libros son útiles», {love is patient} «el amor es paciente». El español pone «el»; el inglés, no.
+
+## Un grupo de personas
+
+{the} + adjetivo habla del grupo: {the poor} «los pobres». El verbo va en plural: {the poor are here}.
+
+## God
+
+{God} es nombre propio y va sin artículo: {God is love}. {a god} o {the gods} hablan de un dios o de dioses.
+>
+v sun: sol | star that lights our day | sol
+v door: porta | what closes an entrance | puerta
+v table: mesa | furniture with a flat top | mesa
+v first: primeiro | before all others | primero
+v last: último | after all others | último
+v poor: pobre | having little | pobre
+v spirit: espírito | being without a body | espíritu
+v worship: adorar | to honour as God | adorar
+v heaven: céu | the sky; where God is | cielo
+v night: noite | dark hours of the day | noche
+r Se a pergunta «qual?» tem resposta, use {the}. | If the question "which one?" has an answer, use {the}. | Si la pregunta «¿cuál?» tiene respuesta, usa {the}.
+r Classe em geral: plural ou não contável sem artigo. | A class in general: plural or uncountable without an article. | Clase en general: plural o incontable sin artículo.
+r Plural definido leva {the}: {the books on the table}. | A definite plural takes {the}: {the books on the table}. | El plural definido lleva {the}: {the books on the table}.
+n O som de the | The sound of the | El sonido de the :: Antes de consoante, a vogal é fraca: {the door}. Antes de som de vogal, soa como «i»: {the hour}. A escrita não muda. | Before a consonant the vowel is weak: {the door}. Before a vowel sound it sounds like "thee": {the hour}. The spelling does not change. | Ante consonante, la vocal es débil: {the door}. Ante sonido de vocal suena como «i»: {the hour}. La escritura no cambia.
+x God is a Spirit: and they that worship him must worship him in spirit and in truth [JHN.4.24] :: Deus é espírito, e os que o adoram devem adorá-lo em espírito e em verdade. | God is spirit, and those who worship him must do so in spirit and truth. | Dios es espíritu, y los que lo adoran deben adorarlo en espíritu y en verdad.
+x And God called the light Day, and the darkness he called Night [GEN.1.5] :: E Deus chamou à luz Dia, e às trevas chamou Noite. | God named the light Day and the darkness Night. | Y Dios llamó a la luz Día, y a las tinieblas llamó Noche.
+x The heavens declare the glory of God [PSA.19.1] :: Os céus declaram a glória de Deus. | The skies show how great God is. | Los cielos cuentan la gloria de Dios.
+x Children need love. :: As crianças precisam de amor. | Every child, in general, needs to be loved. | Los niños necesitan amor.
+t Definido ou geral | Definite or general | Definido o general
+h Com the | With the | Con the || Sem the | Without the | Sin the
+- the books on the table || books are useful
+- the bread she made || bread is good
+- the love of God || love is patient
+- the children in the house || children need love
+? «As crianças precisam de amor», em geral, é: | You speak of children in general. Which sentence fits? | «Los niños necesitan amor», en general, es: :: Children need love. ;; The children need the love. ;; The children needs love. :: Falando de toda a classe, plural e não contável vão sem {the}. | When speaking of the whole class, plural and uncountable nouns go without {the}. | Al hablar de toda la clase, plural e incontable van sin {the}.
+_ Complete: «Close ___ door, please» («Feche a porta, por favor»). | Fill in with an article: "Close ___ door, please" (this room has one door). | Completa: «Close ___ door, please» («Cierra la puerta, por favor»). :: the :: Quem ouve sabe qual é. | Whoever hears it knows which one. | Quien oye sabe cuál es. :: Há uma porta conhecida, e a pergunta «qual?» tem resposta. | There is one known door, and the question "which one?" has an answer. | Hay una puerta conocida, y la pregunta «¿cuál?» tiene respuesta.
+? {the poor} quer dizer: | {the poor} means: | {the poor} quiere decir: :: as pessoas pobres | poor people | las personas pobres ;; um homem pobre | one poor man | un hombre pobre ;; a pobreza | poverty | la pobreza :: {the} + adjetivo nomeia o grupo, com verbo no plural. | {the} + adjective names the group, with a plural verb. | {the} + adjetivo nombra al grupo, con verbo en plural.
+& Ligue o exemplo ao motivo. | Match the example with the reason. | Une el ejemplo con el motivo. :: the first day = número de ordem | order in a series | número de orden ;; the sun = é único | there is just one | es único ;; the light of the world = a frase explica qual | the phrase says which | la frase explica cuál ;; God = nome próprio, sem artigo | proper name, no article | nombre propio, sin artículo :: Em cada {the} a pergunta «qual?» tem resposta; {God} já é um nome. | In each {the} the question "which one?" has an answer; {God} is already a name. | En cada {the} la pregunta «¿cuál?» tiene respuesta; {God} ya es un nombre.
+
+# Quando não há artigo | When there is no article | Cuando no hay artículo
+~ go to church, by night, at home
+@ nome
+% JHN.13.30, MAT.4.4, 1CO.13.13
+<pt
+Algumas expressões do dia a dia vão sem artigo, mesmo quando se sabe qual é o lugar.
+
+## Lugares pela sua função
+
+{go to school} «ir à escola» para estudar, {go to church} «ir à igreja» para o culto, {in prison} «na prisão» como preso, {in bed} «na cama» para dormir. Conta a função, não o prédio. Se alguém só visita o prédio, volta o artigo: {he went to the prison to see his brother}.
+
+{home} «casa, lar» vai sem artigo e, com verbo de movimento, também sem {to}: {go home} «ir para casa».
+
+## Transporte, refeições e horas
+
+{by boat} «de barco», {by car} «de carro». {have dinner} «jantar». {at night} «à noite», {by day} «de dia». Mas {in the morning} «de manhã» leva {the}.
+
+## Nomes próprios e línguas
+
+{John}, {Rome}, {Egypt} e {Greek} «grego» vão sem artigo. Países com nome plural ou com palavra como {states} levam {the}: {the United States}.
+
+## A profissão leva a
+
+Aqui o português omite e o inglês exige: {he is a teacher} «ele é professor», {she was a prophet} «ela era profetisa».
+>
+<en
+Some everyday expressions have no article, even when we know which place is meant.
+
+## Places by their purpose
+
+{go to school} is going there to study, {go to church} is going there to worship, {in prison} is being there as a prisoner, {in bed} is being there to sleep or rest. What counts is the purpose, not the building. If someone just visits the building, the article comes back: {he went to the prison to see his brother}.
+
+{home} has no article and, with a verb of movement, no {to} either: {go home}.
+
+## Transport, meals and times
+
+{by boat}, {by car}: the means of travel. {have dinner}: the evening meal. {at night}, {by day}: the part of the day. But {in the morning} takes {the}.
+
+## Proper names and languages
+
+{John}, {Rome}, {Egypt} and {Greek} have no article. Countries with a plural name or with a word like {states} take {the}: {the United States}.
+
+## A job takes a
+
+To say what someone does in life, English needs the article: {he is a teacher}, {she was a prophet}. Without it, the sentence sounds incomplete.
+>
+<es
+Algunas expresiones de cada día van sin artículo, aunque se sepa cuál es el lugar.
+
+## Lugares por su función
+
+{go to school} «ir a la escuela» para estudiar, {go to church} «ir a la iglesia» para el culto, {in prison} «en la cárcel» como preso, {in bed} «en la cama» para dormir. Cuenta la función, no el edificio. Si alguien solo visita el edificio, vuelve el artículo: {he went to the prison to see his brother}.
+
+{home} «casa, hogar» va sin artículo y, con verbo de movimiento, también sin {to}: {go home} «ir a casa».
+
+## Transporte, comidas y horas
+
+{by boat} «en barco», {by car} «en coche». {have dinner} «cenar». {at night} «de noche», {by day} «de día». Pero {in the morning} «por la mañana» lleva {the}.
+
+## Nombres propios y lenguas
+
+{John}, {Rome}, {Egypt} y {Greek} «griego» van sin artículo. Los países con nombre plural o con una palabra como {states} llevan {the}: {the United States}.
+
+## La profesión lleva a
+
+Aquí el español omite y el inglés exige: {he is a teacher} «él es maestro», {she was a prophet} «ella era profetisa».
+>
+v school: escola | place of learning | escuela
+v prison: prisão | place where people are locked up | cárcel
+v bed: cama | furniture for sleeping | cama
+v home: casa, lar | place where one lives | casa, hogar
+v boat: barco | small ship | barco
+v dinner: jantar | evening meal | cena
+v morning: manhã | first part of the day | mañana
+v teacher: professor | person who teaches | maestro, profesor
+v alone: só | with nothing or no one else | solo
+v hope: esperança | trust that good will come | esperanza
+r Lugar pela função, sem artigo: {go to church}, {in prison}. | Place by its purpose, no article: {go to church}, {in prison}. | Lugar por su función, sin artículo: {go to church}, {in prison}.
+r {home} sem {the}; depois de {go}, também sem {to}. | {home} without {the}; after {go}, without {to} as well. | {home} sin {the}; tras {go}, también sin {to}.
+r Profissão com {a} ou {an}: {he is a teacher}. | A job with {a} or {an}: {he is a teacher}. | Profesión con {a} o {an}: {he is a teacher}.
+n Dias da semana e meses | Days of the week and months | Días de la semana y meses :: Vão sem artigo e com maiúscula: {on Sunday} «no domingo», {in May} «em maio». | They have no article and take a capital letter: {on Sunday}, {in May}. | Van sin artículo y con mayúscula: {on Sunday} «el domingo», {in May} «en mayo».
+x went immediately out: and it was night [JHN.13.30] :: Saiu logo; e era noite. | He left at once, and outside it was dark. | Salió en seguida; y era de noche.
+x Man shall not live by bread alone [MAT.4.4] :: O homem não viverá só de pão. | People need more than food to live. | No solo de pan vivirá el hombre.
+x And now abideth faith, hope, charity, these three [1CO.13.13] :: E agora permanecem a fé, a esperança e o amor, estes três. | Three things last: faith, hope and love. | Y ahora permanecen la fe, la esperanza y el amor, estos tres.
+x My brother is a teacher, and he goes home by boat. :: Meu irmão é professor e vai para casa de barco. | He teaches, and a boat takes him home. | Mi hermano es maestro y va a casa en barco.
+t Com ou sem artigo | With or without an article | Con o sin artículo
+h Sem artigo | No article | Sin artículo || Com artigo | With an article | Con artículo
+- at night || in the morning
+- in prison (preso) | in prison (as a prisoner) | in prison (preso) || in the prison (visita) | in the prison (as a visitor) | in the prison (visita)
+- in Egypt || in the United States
+- go home || go to the house
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: She is a teacher. ;; She is teacher. ;; She is the teacher of profession. :: A profissão pede {a} ou {an} em inglês. | A job takes {a} or {an} in English. | La profesión pide {a} o {an} en inglés.
+_ Complete com uma palavra: «He works at ___ and sleeps by day» («Ele trabalha à noite e dorme de dia»). | Fill in with one word: "He works at ___ and sleeps by day" (he works in the dark hours). | Completa con una palabra: «He works at ___ and sleeps by day» («Él trabaja de noche y duerme de día»). :: night :: O contrário de {day}, sem artigo. | The opposite of {day}, with no article. | Lo contrario de {day}, sin artículo. :: {at night} vai sem {the}, ao contrário de {in the morning}. | {at night} has no {the}, unlike {in the morning}. | {at night} va sin {the}, a diferencia de {in the morning}.
+? «Ir para casa» é: | To return to the place where you live is to: | «Ir a casa» es: :: go home ;; go to home ;; go the home :: {home} depois de {go} vai sem {to} e sem {the}. | {home} after {go} has no {to} and no {the}. | {home} tras {go} va sin {to} y sin {the}.
+& Ligue o começo ao fim. | Match the beginning with the end. | Une el comienzo con el final. :: at = night ;; in the = morning ;; in = May ;; on = Sunday :: São expressões fixas: {at night}, {in the morning}, {in May}, {on Sunday}. | These are fixed expressions: {at night}, {in the morning}, {in May}, {on Sunday}. | Son expresiones fijas: {at night}, {in the morning}, {in May}, {on Sunday}.
+
+# Os pronomes | Pronouns | Los pronombres
+~ I, me, my, mine, myself
+@ pron
+% JHN.13.34, MAT.22.39, JHN.10.27
+<pt
+O pronome muda de forma conforme o seu papel na frase.
+
+## Sujeito e objeto
+
+{I}, {he}, {she}, {we}, {they} fazem a ação. {me}, {him}, {her}, {us}, {them} recebem a ação ou vêm depois de preposição: {he loves them} «ele os ama», {with me} «comigo». {you} e {it} servem para os dois papéis.
+
+## O possessivo olha para o dono
+
+{his} é «dele», {her} é «dela», {its} é de coisa ou animal. A palavra que vem depois não conta: {her son} «o filho dela», {his mother} «a mãe dele». Os possessivos não têm plural: {my book}, {my books}.
+
+Sozinho, sem nome depois, usa-se {mine}, {yours}, {his}, {hers}, {ours}, {theirs}: {this is mine} «isto é meu».
+
+## Reflexivos
+
+{myself}, {yourself}, {himself}, {herself}, {itself} no singular; {ourselves}, {yourselves}, {themselves} no plural. Dizem que a ação volta ao sujeito: {he denied himself} «ele negou a si mesmo». Entre várias pessoas, usa-se {one another} ou {each other}: {love one another} «amai-vos uns aos outros».
+
+## Demonstrativos
+
+Perto: {this} «este», {these} «estes». Longe: {that} «aquele», {those} «aqueles».
+>
+<en
+A pronoun changes its form according to its role in the sentence.
+
+## Subject and object
+
+{I}, {he}, {she}, {we}, {they} do the action. {me}, {him}, {her}, {us}, {them} receive the action or come after a preposition: {he loves them}, {with me}. {you} and {it} serve for both roles.
+
+## The possessive looks at the owner
+
+{his} is for a man, {her} for a woman, {its} for a thing or an animal. The word that follows does not matter: {her son}, {his mother}. Possessives have no plural: {my book}, {my books}.
+
+On its own, with no noun after it, use {mine}, {yours}, {his}, {hers}, {ours}, {theirs}: {this is mine} "it belongs to me".
+
+## Reflexives
+
+{myself}, {yourself}, {himself}, {herself}, {itself} in the singular; {ourselves}, {yourselves}, {themselves} in the plural. They say that the action comes back to the subject: {he denied himself}. Between several people, use {one another} or {each other}: {love one another} "each of you love the others".
+
+## Pointing words
+
+Near: {this} for one, {these} for several. Far: {that} for one, {those} for several.
+>
+<es
+El pronombre cambia de forma según su papel en la frase.
+
+## Sujeto y objeto
+
+{I}, {he}, {she}, {we}, {they} hacen la acción. {me}, {him}, {her}, {us}, {them} reciben la acción o van después de preposición: {he loves them} «él los ama», {with me} «conmigo». {you} e {it} sirven para los dos papeles.
+
+## El posesivo mira al dueño
+
+{his} es «de él», {her} es «de ella», {its} es de cosa o animal. La palabra que sigue no cuenta: {her son} «el hijo de ella», {his mother} «la madre de él». Los posesivos no tienen plural: {my book}, {my books}.
+
+Solo, sin nombre después, se usa {mine}, {yours}, {his}, {hers}, {ours}, {theirs}: {this is mine} «esto es mío».
+
+## Reflexivos
+
+{myself}, {yourself}, {himself}, {herself}, {itself} en singular; {ourselves}, {yourselves}, {themselves} en plural. Dicen que la acción vuelve al sujeto: {he denied himself} «él se negó a sí mismo». Entre varias personas se usa {one another} o {each other}: {love one another} «amaos unos a otros».
+
+## Demostrativos
+
+Cerca: {this} «este», {these} «estos». Lejos: {that} «aquel», {those} «aquellos».
+>
+v me=I: me, mim | object form of I | me, mí
+v him=he: o, lhe, ele | object form of he | lo, le, él
+v them=they: os, lhes, eles | object form of they | los, les, ellos
+v his: dele, seu | belonging to him | de él, su
+v her: dela, sua; a, ela | belonging to her; object form of she | de ella, su; la, ella
+v mine: meu, minha (sozinho) | belonging to me | mío, mía
+v himself: a si mesmo | he, as the one acted upon | a sí mismo
+v these=this: estes, estas | the ones near here | estos, estas
+v those=that: aqueles, aquelas | the ones over there | aquellos, aquellas
+v neighbour: próximo, vizinho | person living near; fellow person | prójimo, vecino
+v deny: negar | to say no to | negar
+r Antes do verbo, {I, he, she, we, they}; depois dele, {me, him, her, us, them}. | Before the verb, {I, he, she, we, they}; after it, {me, him, her, us, them}. | Antes del verbo, {I, he, she, we, they}; después, {me, him, her, us, them}.
+r {his} e {her} concordam com o dono, não com a coisa. | {his} and {her} agree with the owner, not with the thing. | {his} y {her} concuerdan con el dueño, no con la cosa.
+r Reflexivos: {-self} no singular, {-selves} no plural. | Reflexives: {-self} in the singular, {-selves} in the plural. | Reflexivos: {-self} en singular, {-selves} en plural.
+n its e it's | its and it's | its e it's :: {its} é possessivo: {the tree and its fruit} «a árvore e o seu fruto». {it's} é {it is} ou {it has}: {it's good}. | {its} is possessive: {the tree and its fruit}. {it's} is {it is} or {it has}: {it's good}. | {its} es posesivo: {the tree and its fruit} «el árbol y su fruto». {it's} es {it is} o {it has}: {it's good}.
+x That ye love one another; as I have loved you [JHN.13.34] :: Que vos ameis uns aos outros, como eu vos amei. | Love each other in the way I have loved you. | Que os améis unos a otros, como yo os he amado.
+x Thou shalt love thy neighbour as thyself [MAT.22.39] :: Amarás o teu próximo como a ti mesmo. | Love the person near you as you love yourself. | Amarás a tu prójimo como a ti mismo.
+x and I know them, and they follow me [JHN.10.27] :: E eu as conheço, e elas me seguem. | they are known to me, and they come after me | Y yo las conozco, y me siguen.
+x This book is mine; those books are hers. :: Este livro é meu; aqueles livros são dela. | This one belongs to me; the others belong to her. | Este libro es mío; aquellos libros son de ella.
+t As cinco formas | The five forms | Las cinco formas
+h Sujeito | Subject | Sujeto || Objeto | Object | Objeto || Antes do nome | Before a noun | Ante nombre || Sozinho | On its own | Solo || Reflexivo | Reflexive | Reflexivo
+- I || me || my || mine || myself
+- you || you || your || yours || yourself, yourselves
+- he || him || his || his || himself
+- she || her || her || hers || herself
+- it || it || its || (raro) | (rare) | (raro) || itself
+- we || us || our || ours || ourselves
+- they || them || their || theirs || themselves
+? «Maria e o filho dela»: | Mary has a son. Which is right? | «María y el hijo de ella»: :: Mary and her son ;; Mary and his son ;; Mary and hers son :: A dona é {Mary}, por isso {her}. {hers} vai sozinho, sem nome depois. | The owner is {Mary}, so we use {her}. {hers} stands on its own, with no noun after it. | La dueña es {Mary}, por eso {her}. {hers} va solo, sin nombre después.
+_ Complete com a forma de {they}: «He taught ___» («Ele os ensinou»). | Fill in with the right form of {they}: "He taught ___". | Completa con la forma de {they}: «He taught ___» («Él les enseñó»). :: them :: Vem depois do verbo e recebe a ação. | It comes after the verb and receives the action. | Va después del verbo y recibe la acción. :: Como objeto do verbo, {they} muda de forma: {them}. | As the object of the verb, {they} changes its form: {them}. | Como objeto del verbo, {they} cambia de forma: {them}.
+? Qual frase diz que o livro pertence a mim? | Which sentence says that the book belongs to me? | ¿Qué frase dice que el libro me pertenece? :: The book is mine. ;; The book is my. ;; The book is me. :: Sem nome depois, o possessivo é {mine}; {my} pede um nome. | With no noun after it, the possessive is {mine}; {my} needs a noun. | Sin nombre después, el posesivo es {mine}; {my} pide un nombre.
+& Ligue o sujeito ao reflexivo. | Match the subject with the reflexive. | Une el sujeto con el reflexivo. :: he = himself ;; she = herself ;; we = ourselves ;; they = themselves :: No plural, {-self} vira {-selves}. | In the plural, {-self} becomes {-selves}. | En plural, {-self} pasa a {-selves}.
+
+# Como se forma o advérbio | How adverbs are formed | Cómo se forma el adverbio
+~ quick, quickly; good, well; hard, hardly
+@ adv
+% JHN.13.27, MAT.26.75, MAT.19.23
+<pt
+O adjetivo descreve um nome: {a quick answer} «uma resposta rápida». O advérbio diz como a ação acontece: {he answered quickly} «ele respondeu depressa».
+
+## A regra: -ly
+
+{quick}, {quickly}; {bitter}, {bitterly} «amargamente». É o nosso «-mente». Consoante + {y} vira {-ily}: {happy}, {happily}. Final consoante + {le} vira {-ly}: {gentle}, {gently} «com brandura».
+
+## Sem -ly
+
+{fast} «rápido», {hard} «com força», {early} «cedo» e {late} «tarde» servem de adjetivo e de advérbio: {a hard stone}, {he works hard} «ele trabalha muito».
+
+O advérbio de {good} é {well}: {she sings well} «ela canta bem».
+
+## Cuidado com o sentido
+
+{hardly} não é o advérbio de {hard}: quer dizer «quase não». {he hardly slept} é «ele quase não dormiu». {lately} é «ultimamente».
+
+{friendly} «amigável» e {lovely} «encantador» terminam em {-ly}, mas são adjetivos.
+
+## Depois de be, feel, look
+
+Esses verbos descrevem o sujeito, por isso pedem adjetivo: {he is happy}, {she looks sad} «ela parece triste», {it feels good}.
+>
+<en
+An adjective describes a noun: {a quick answer}. An adverb says how the action happens: {he answered quickly} "in little time".
+
+## The rule: -ly
+
+{quick}, {quickly}; {bitter}, {bitterly} "with great sorrow". Consonant + {y} becomes {-ily}: {happy}, {happily}. The ending consonant + {le} becomes {-ly}: {gentle}, {gently} "softly, with care".
+
+## Without -ly
+
+{fast}, {hard}, {early} and {late} serve as adjectives and as adverbs: {a hard stone}, {he works hard} "with much effort".
+
+The adverb of {good} is {well}: {she sings well}.
+
+## Watch the meaning
+
+{hardly} is not the adverb of {hard}: it means "almost not". {he hardly slept} is "he had almost no sleep". {lately} is "in recent times".
+
+{friendly} and {lovely} end in {-ly}, but they are adjectives: {a friendly man}.
+
+## After be, feel, look
+
+These verbs describe the subject, so they take an adjective: {he is happy}, {she looks sad} "her face shows sorrow", {it feels good}.
+>
+<es
+El adjetivo describe un nombre: {a quick answer} «una respuesta rápida». El adverbio dice cómo ocurre la acción: {he answered quickly} «él respondió deprisa».
+
+## La regla: -ly
+
+{quick}, {quickly}; {bitter}, {bitterly} «amargamente». Es nuestro «-mente». Consonante + {y} pasa a {-ily}: {happy}, {happily}. El final consonante + {le} pasa a {-ly}: {gentle}, {gently} «con suavidad».
+
+## Sin -ly
+
+{fast} «rápido», {hard} «con fuerza», {early} «temprano» y {late} «tarde» sirven de adjetivo y de adverbio: {a hard stone}, {he works hard} «él trabaja mucho».
+
+El adverbio de {good} es {well}: {she sings well} «ella canta bien».
+
+## Cuidado con el sentido
+
+{hardly} no es el adverbio de {hard}: quiere decir «casi no». {he hardly slept} es «él casi no durmió». {lately} es «últimamente».
+
+{friendly} «amistoso» y {lovely} «encantador» terminan en {-ly}, pero son adjetivos.
+
+## Después de be, feel, look
+
+Esos verbos describen al sujeto, por eso piden adjetivo: {he is happy}, {she looks sad} «ella parece triste», {it feels good}.
+>
+v quickly: depressa | in little time | deprisa
+v bitterly: amargamente | with great sorrow | amargamente
+v gently: com brandura | softly, with care | con suavidad
+v well: bem | in a good way | bien
+v fast: rápido, depressa | at high speed | rápido, deprisa
+v hard: duro; com força | not soft; with much effort | duro; con fuerza
+v hardly: quase não | almost not | casi no
+v early: cedo | before the usual time | temprano
+v late: tarde | after the usual time | tarde
+v friendly: amigável | kind, like a friend | amistoso
+v quick: rápido | done in little time | rápido
+r Adjetivo + {-ly}; consoante + {y} vira {-ily}. | Adjective + {-ly}; consonant + {y} becomes {-ily}. | Adjetivo + {-ly}; consonante + {y} pasa a {-ily}.
+r {good} tem o advérbio {well}; {fast}, {hard}, {early}, {late} não mudam. | {good} has the adverb {well}; {fast}, {hard}, {early}, {late} do not change. | {good} tiene el adverbio {well}; {fast}, {hard}, {early}, {late} no cambian.
+r Depois de {be}, {look} e {feel}, adjetivo. | After {be}, {look} and {feel}, an adjective. | Después de {be}, {look} y {feel}, adjetivo.
+n hardly na KJV | hardly in the KJV | hardly en la KJV :: Em Mateus 19:23, {hardly} tem o sentido antigo «com dificuldade»: {a rich man shall hardly enter}. Hoje, na conversa, {hardly} se entende como «quase não». | In Matthew 19:23, {hardly} has its older meaning, "with difficulty": {a rich man shall hardly enter}. In today's conversation, {hardly} is understood as "almost not". | En Mateo 19:23, {hardly} tiene el sentido antiguo «con dificultad»: {a rich man shall hardly enter}. Hoy, en la conversación, {hardly} se entiende como «casi no».
+x That thou doest, do quickly [JHN.13.27] :: O que fazes, faze-o depressa. | Do at once what you are going to do. | Lo que haces, hazlo pronto.
+x And he went out, and wept bitterly [MAT.26.75] :: E, saindo, chorou amargamente. | He went outside and cried with great sorrow. | Y, saliendo, lloró amargamente.
+x a rich man shall hardly enter into the kingdom of heaven [MAT.19.23] :: Um rico dificilmente entrará no reino dos céus. | it will be difficult for a rich man to enter the kingdom of heaven | Un rico entrará con dificultad en el reino de los cielos.
+x She sings well and speaks gently. :: Ela canta bem e fala com brandura. | Her singing is good and her voice is soft. | Ella canta bien y habla con suavidad.
+t Do adjetivo ao advérbio | From adjective to adverb | Del adjetivo al adverbio
+h Adjetivo | Adjective | Adjetivo || Advérbio | Adverb | Adverbio || Mudança | Change | Cambio
+- quick || quickly || + ly
+- happy || happily || y → ily
+- gentle || gently || le → ly
+- fast || fast || nenhuma | none | ninguno
+- good || well || outra palavra | another word | otra palabra
+? {He hardly slept} quer dizer que ele: | {He hardly slept} means that he: | {He hardly slept} quiere decir que él: :: quase não dormiu | had almost no sleep | casi no durmió ;; dormiu profundamente | slept deeply | durmió profundamente ;; dormiu no chão duro | slept on the hard floor | durmió en el suelo duro :: {hardly} é «quase não» e não tem o sentido de {hard}. | {hardly} is "almost not" and does not have the meaning of {hard}. | {hardly} es «casi no» y no tiene el sentido de {hard}.
+_ Complete com o advérbio de {good}: «She teaches ___» («Ela ensina bem»). | Fill in with the adverb of {good}: "She teaches ___". | Completa con el adverbio de {good}: «She teaches ___» («Ella enseña bien»). :: well :: É irregular, sem -ly. | It is irregular, with no -ly. | Es irregular, sin -ly. :: {good} descreve o nome; para a ação usa-se {well}. | {good} describes a noun; for the action use {well}. | {good} describe el nombre; para la acción se usa {well}.
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: She looks happy. ;; She looks happily. ;; She looks happiness. :: {look}, com o sentido de «parecer», descreve o sujeito e pede adjetivo. | {look}, meaning "seem", describes the subject and takes an adjective. | {look}, con el sentido de «parecer», describe al sujeto y pide adjetivo.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: hard = com força | with much effort | con fuerza ;; hardly = quase não | almost not | casi no ;; late = tarde | after the usual time | tarde ;; lately = ultimamente | in recent times | últimamente :: Com {hard} e {late}, o {-ly} cria outro sentido. | With {hard} and {late}, {-ly} creates another meaning. | Con {hard} y {late}, {-ly} crea otro sentido.
+
+# Onde vai o advérbio | Where the adverb goes | Dónde va el adverbio
+~ he always prays, he is always here
+@ adv
+% JHN.11.42, 1CO.13.8, PHP.4.4
+<pt
+O lugar do advérbio é bastante fixo. Pense primeiro no tipo.
+
+## Frequência: no meio
+
+{always} «sempre», {often} «muitas vezes», {sometimes} «às vezes» e {never} «nunca» dizem com que frequência. Eles vão antes do verbo principal: {he always prays} «ele sempre ora».
+
+Com {be}, vão depois: {he is always here}. Se há auxiliar, vão depois do primeiro: {I have always wanted it} «eu sempre quis isso», {he will never leave} «ele nunca irá embora».
+
+## never já nega
+
+{never} pede verbo afirmativo: {he never sleeps}. O português diz «não vem nunca», com duas negações; o inglês padrão usa uma.
+
+## Modo, lugar e tempo: no fim
+
+{he spoke gently} «falou com brandura». Quando há vários, a ordem comum é modo, lugar, tempo: {he taught well there yesterday}. O tempo também pode abrir a frase: {Yesterday he taught there}.
+
+## Não separe verbo e objeto
+
+{She speaks English well}, e não {She speaks well English}.
+
+## still, already, yet
+
+{still} «ainda» diz que continua: {he is still here}. {already} «já» diz que aconteceu: {he has already come}. {yet}, no fim, vai em negações e perguntas: {he has not come yet} «ele ainda não veio».
+>
+<en
+The place of the adverb is fairly fixed. Think first about its type.
+
+## Frequency: in the middle
+
+{always}, {often}, {sometimes} and {never} say how frequently something happens. They go before the main verb: {he always prays}.
+
+With {be}, they go after it: {he is always here}. If there is a helping verb, they go after the first one: {I have always wanted it}, {he will never leave}.
+
+## never is already negative
+
+{never} takes a positive verb: {he never sleeps}. Standard English uses one negative, not two, so we do not say {he doesn't never sleep}.
+
+## Manner, place and time: at the end
+
+{he spoke gently}. When there are several, the usual order is manner, place, time: {he taught well there yesterday}. Time can also open the sentence: {Yesterday he taught there}.
+
+## Do not separate verb and object
+
+{She speaks English well}, and not {She speaks well English}.
+
+## still, already, yet
+
+{still} says that something continues: {he is still here}. {already} says that it has happened, perhaps sooner than expected: {he has already come}. {yet}, at the end, goes in negatives and questions: {he has not come yet} "up to now he has not come".
+>
+<es
+El lugar del adverbio es bastante fijo. Piensa primero en el tipo.
+
+## Frecuencia: en medio
+
+{always} «siempre», {often} «a menudo», {sometimes} «a veces» y {never} «nunca» dicen con qué frecuencia. Van antes del verbo principal: {he always prays} «él siempre ora».
+
+Con {be} van después: {he is always here}. Si hay auxiliar, van después del primero: {I have always wanted it} «siempre lo he querido», {he will never leave} «él nunca se irá».
+
+## never ya niega
+
+{never} pide verbo afirmativo: {he never sleeps}. El español dice «no viene nunca», con dos negaciones; el inglés estándar usa una.
+
+## Modo, lugar y tiempo: al final
+
+{he spoke gently} «habló con suavidad». Cuando hay varios, el orden común es modo, lugar, tiempo: {he taught well there yesterday}. El tiempo también puede abrir la frase: {Yesterday he taught there}.
+
+## No separes verbo y objeto
+
+{She speaks English well}, y no {She speaks well English}.
+
+## still, already, yet
+
+{still} «todavía» dice que continúa: {he is still here}. {already} «ya» dice que ocurrió: {he has already come}. {yet}, al final, va en negaciones y preguntas: {he has not come yet} «él todavía no ha venido».
+>
+v always: sempre | at all times | siempre
+v often: muitas vezes | many times | a menudo
+v sometimes: às vezes | now and then | a veces
+v never: nunca | at no time | nunca
+v still: ainda (continua) | even now, without a stop | todavía (continúa)
+v already: já | before now | ya
+v yet: ainda (não) | up to now | todavía (no)
+v leave: ir embora, deixar | to go away from | irse, dejar
+v fail: falhar | to come to nothing | fallar
+v rejoice: alegrar-se | to be full of joy | alegrarse
+r Frequência: antes do verbo principal, depois de {be} e do primeiro auxiliar. | Frequency: before the main verb, after {be} and after the first helping verb. | Frecuencia: antes del verbo principal, después de {be} y del primer auxiliar.
+r {never} vai com verbo afirmativo. | {never} goes with a positive verb. | {never} va con verbo afirmativo.
+r Nada entre o verbo e o objeto: {She speaks English well}. | Nothing between verb and object: {She speaks English well}. | Nada entre el verbo y el objeto: {She speaks English well}.
+n alway | alway | alway :: Em Filipenses 4:4 a KJV escreve {alway}, forma antiga de {always}. A KJV também põe o advérbio em outros lugares: {thou hearest me always} é hoje {you always hear me}. | In Philippians 4:4 the KJV writes {alway}, an older form of {always}. The KJV also puts the adverb in other places: {thou hearest me always} is today {you always hear me}. | En Filipenses 4:4 la KJV escribe {alway}, forma antigua de {always}. La KJV también pone el adverbio en otros lugares: {thou hearest me always} es hoy {you always hear me}.
+x And I knew that thou hearest me always [JHN.11.42] :: E eu sabia que sempre me ouves. | I knew that you hear me every time. | Y yo sabía que siempre me oyes.
+x Charity never faileth [1CO.13.8] :: O amor nunca falha. | Love does not come to an end. | El amor nunca deja de ser.
+x Rejoice in the Lord alway [PHP.4.4] :: Alegrai-vos sempre no Senhor. | Be full of joy in the Lord at all times. | Alegraos en el Señor siempre.
+x He is still here, but he has not eaten yet. :: Ele ainda está aqui, mas ainda não comeu. | He has not left, and up to now he has had no food. | Él todavía está aquí, pero aún no ha comido.
+t O lugar de always | The place of always | El lugar de always
+h Verbo | Verb | Verbo || Exemplo | Example | Ejemplo
+- verbo principal | main verb | verbo principal || he always prays
+- be || he is always here
+- um auxiliar | one helping verb | un auxiliar || he will always pray
+- dois auxiliares | two helping verbs | dos auxiliares || he has always been loved
+? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: He is always here. ;; He always is been here. ;; He is here never. :: Com {be}, o advérbio de frequência vem logo depois do verbo. | With {be}, the adverb of frequency comes right after the verb. | Con {be}, el adverbio de frecuencia va justo después del verbo.
+_ Complete com uma palavra: «He has not come ___» («Ele ainda não veio»). | Fill in with one word: "He has not come ___" (up to now he has not come). | Completa con una palabra: «He has not come ___» («Él todavía no ha venido»). :: yet :: Vai no fim da negação. | It goes at the end of a negative. | Va al final de la negación. :: Na negação, «ainda não» se diz {not … yet}; {still} viria antes do auxiliar. | In a negative, "not up to now" is {not … yet}; {still} would come before the helping verb. | En la negación, «todavía no» se dice {not … yet}; {still} iría antes del auxiliar.
+? Onde vai {often} em {She reads the Psalms}? | Where does {often} go in {She reads the Psalms}? | ¿Dónde va {often} en {She reads the Psalms}? :: She often reads the Psalms. ;; She reads often the Psalms. ;; She reads the often Psalms. :: Vai antes do verbo principal e não separa {reads} de {the Psalms}. | It goes before the main verb and does not separate {reads} from {the Psalms}. | Va antes del verbo principal y no separa {reads} de {the Psalms}.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: always = sempre | at all times | siempre ;; often = muitas vezes | many times | a menudo ;; sometimes = às vezes | now and then | a veces ;; never = nunca | at no time | nunca :: Vão do mais frequente ao que não acontece. | They go from the most frequent to what does not happen. | Van de lo más frecuente a lo que no ocurre.
