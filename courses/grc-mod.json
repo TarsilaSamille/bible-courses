@@ -43,7 +43,7 @@
         {
           "form": "λόγος",
           "lemma": "λόγος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "palavra (lóghos)",
           "en": "word (lóghos)",
           "es": "palabra (lóghos)"
@@ -51,7 +51,7 @@
         {
           "form": "φως",
           "lemma": "φως",
-          "lang": "grc",
+          "lang": "el",
           "pt": "luz (fos)",
           "en": "light (fos)",
           "es": "luz (fos)"
@@ -59,7 +59,7 @@
         {
           "form": "Θεός",
           "lemma": "θεός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "Deus (theós)",
           "en": "God (theós)",
           "es": "Dios (theós)"
@@ -67,7 +67,7 @@
         {
           "form": "δρόμος",
           "lemma": "δρόμος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "caminho, rua (dhrómos)",
           "en": "road, street (dhrómos)",
           "es": "camino, calle (dhrómos)"
@@ -75,7 +75,7 @@
         {
           "form": "χέρι",
           "lemma": "χέρι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "mão (khéri)",
           "en": "hand (khéri)",
           "es": "mano (khéri)"
@@ -83,7 +83,7 @@
         {
           "form": "βιβλίο",
           "lemma": "βιβλίο",
-          "lang": "grc",
+          "lang": "el",
           "pt": "livro (vivlío)",
           "en": "book (vivlío)",
           "es": "libro (vivlío)"
@@ -91,7 +91,7 @@
         {
           "form": "γη",
           "lemma": "γη",
-          "lang": "grc",
+          "lang": "el",
           "pt": "terra (yi)",
           "en": "earth (yi)",
           "es": "tierra (yi)"
@@ -99,7 +99,7 @@
         {
           "form": "ουρανός",
           "lemma": "ουρανός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "céu (uranós)",
           "en": "sky, heaven (uranós)",
           "es": "cielo (uranós)"
@@ -107,7 +107,7 @@
         {
           "form": "και",
           "lemma": "και",
-          "lang": "grc",
+          "lang": "el",
           "pt": "e (ke)",
           "en": "and (ke)",
           "es": "y (ke)"
@@ -115,7 +115,7 @@
         {
           "form": "ευχαριστώ",
           "lemma": "ευχαριστώ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "obrigado; agradeço (efkharistó)",
           "en": "thank you; I thank (efkharistó)",
           "es": "gracias; agradezco (efkharistó)"
@@ -517,7 +517,7 @@
         {
           "form": "πατέρας",
           "lemma": "πατέρας",
-          "lang": "grc",
+          "lang": "el",
           "pt": "pai (patéras)",
           "en": "father (patéras)",
           "es": "padre (patéras)"
@@ -525,7 +525,7 @@
         {
           "form": "μητέρα",
           "lemma": "μητέρα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "mãe (mitéra)",
           "en": "mother (mitéra)",
           "es": "madre (mitéra)"
@@ -533,7 +533,7 @@
         {
           "form": "γυναίκα",
           "lemma": "γυναίκα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "mulher (yinéka)",
           "en": "woman (yinéka)",
           "es": "mujer (yinéka)"
@@ -541,7 +541,7 @@
         {
           "form": "άνθρωπος",
           "lemma": "άνθρωπος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ser humano, homem (ánthropos)",
           "en": "human being, man (ánthropos)",
           "es": "ser humano, hombre (ánthropos)"
@@ -549,7 +549,7 @@
         {
           "form": "μαθητής",
           "lemma": "μαθητής",
-          "lang": "grc",
+          "lang": "el",
           "pt": "discípulo, aluno (mathitís)",
           "en": "disciple, pupil (mathitís)",
           "es": "discípulo, alumno (mathitís)"
@@ -557,7 +557,7 @@
         {
           "form": "αγάπη",
           "lemma": "αγάπη",
-          "lang": "grc",
+          "lang": "el",
           "pt": "amor (aghápi)",
           "en": "love (aghápi)",
           "es": "amor (aghápi)"
@@ -565,7 +565,7 @@
         {
           "form": "παιδί",
           "lemma": "παιδί",
-          "lang": "grc",
+          "lang": "el",
           "pt": "criança (pedhí)",
           "en": "child (pedhí)",
           "es": "niño (pedhí)"
@@ -573,7 +573,7 @@
         {
           "form": "όνομα",
           "lemma": "όνομα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "nome (ónoma)",
           "en": "name (ónoma)",
           "es": "nombre (ónoma)"
@@ -581,7 +581,7 @@
         {
           "form": "ζωή",
           "lemma": "ζωή",
-          "lang": "grc",
+          "lang": "el",
           "pt": "vida (zoí)",
           "en": "life (zoí)",
           "es": "vida (zoí)"
@@ -589,7 +589,7 @@
         {
           "form": "είναι",
           "lemma": "είμαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "é (íne)",
           "en": "is (íne)",
           "es": "es (íne)"
@@ -876,7 +876,7 @@
         {
           "form": "αδελφός",
           "lemma": "αδελφός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "irmão (adhelfós)",
           "en": "brother (adhelfós)",
           "es": "hermano (adhelfós)"
@@ -884,7 +884,7 @@
         {
           "form": "αδελφή",
           "lemma": "αδελφή",
-          "lang": "grc",
+          "lang": "el",
           "pt": "irmã (adhelfí)",
           "en": "sister (adhelfí)",
           "es": "hermana (adhelfí)"
@@ -892,7 +892,7 @@
         {
           "form": "φίλος",
           "lemma": "φίλος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "amigo (fílos)",
           "en": "friend (fílos)",
           "es": "amigo (fílos)"
@@ -900,7 +900,7 @@
         {
           "form": "άγγελος",
           "lemma": "άγγελος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "anjo (ángelos)",
           "en": "angel (ángelos)",
           "es": "ángel (ángelos)"
@@ -908,7 +908,7 @@
         {
           "form": "ημέρα",
           "lemma": "ημέρα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dia (iméra)",
           "en": "day (iméra)",
           "es": "día (iméra)"
@@ -916,7 +916,7 @@
         {
           "form": "δώρο",
           "lemma": "δώρο",
-          "lang": "grc",
+          "lang": "el",
           "pt": "presente, dom (dhóro)",
           "en": "gift (dhóro)",
           "es": "regalo, don (dhóro)"
@@ -924,7 +924,7 @@
         {
           "form": "σπίτι",
           "lemma": "σπίτι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "casa (spíti)",
           "en": "house, home (spíti)",
           "es": "casa (spíti)"
@@ -932,7 +932,7 @@
         {
           "form": "ψωμί",
           "lemma": "ψωμί",
-          "lang": "grc",
+          "lang": "el",
           "pt": "pão (psomí)",
           "en": "bread (psomí)",
           "es": "pan (psomí)"
@@ -940,7 +940,7 @@
         {
           "form": "εδώ",
           "lemma": "εδώ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "aqui (edhó)",
           "en": "here (edhó)",
           "es": "aquí (edhó)"
@@ -948,7 +948,7 @@
         {
           "form": "εκεί",
           "lemma": "εκεί",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ali, lá (ekí)",
           "en": "there (ekí)",
           "es": "allí (ekí)"
@@ -1228,7 +1228,7 @@
         {
           "form": "είμαι",
           "lemma": "είμαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ser, estar (íme)",
           "en": "to be (íme)",
           "es": "ser, estar (íme)"
@@ -1236,7 +1236,7 @@
         {
           "form": "έχω",
           "lemma": "έχω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ter (ékho)",
           "en": "to have (ékho)",
           "es": "tener (ékho)"
@@ -1244,7 +1244,7 @@
         {
           "form": "εγώ",
           "lemma": "εγώ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "eu (eghó)",
           "en": "I (eghó)",
           "es": "yo (eghó)"
@@ -1252,7 +1252,7 @@
         {
           "form": "εσύ",
           "lemma": "εσύ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "tu, você (esí)",
           "en": "you, one person (esí)",
           "es": "tú (esí)"
@@ -1260,7 +1260,7 @@
         {
           "form": "εμείς",
           "lemma": "εμείς",
-          "lang": "grc",
+          "lang": "el",
           "pt": "nós (emís)",
           "en": "we (emís)",
           "es": "nosotros (emís)"
@@ -1268,7 +1268,7 @@
         {
           "form": "εσείς",
           "lemma": "εσείς",
-          "lang": "grc",
+          "lang": "el",
           "pt": "vós, vocês (esís)",
           "en": "you, several people (esís)",
           "es": "vosotros, ustedes (esís)"
@@ -1276,7 +1276,7 @@
         {
           "form": "δεν",
           "lemma": "δεν",
-          "lang": "grc",
+          "lang": "el",
           "pt": "não (dhen)",
           "en": "not (dhen)",
           "es": "no (dhen)"
@@ -1284,7 +1284,7 @@
         {
           "form": "δάσκαλος",
           "lemma": "δάσκαλος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "professor, mestre (dháskalos)",
           "en": "teacher (dháskalos)",
           "es": "maestro (dháskalos)"
@@ -1292,7 +1292,7 @@
         {
           "form": "αλήθεια",
           "lemma": "αλήθεια",
-          "lang": "grc",
+          "lang": "el",
           "pt": "verdade (alíthya)",
           "en": "truth (alíthya)",
           "es": "verdad (alíthya)"
@@ -1300,7 +1300,7 @@
         {
           "form": "ελπίδα",
           "lemma": "ελπίδα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "esperança (elpídha)",
           "en": "hope (elpídha)",
           "es": "esperanza (elpídha)"
@@ -1584,7 +1584,7 @@
         {
           "form": "γράφω",
           "lemma": "γράφω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "escrever (ghráfo)",
           "en": "to write (ghráfo)",
           "es": "escribir (ghráfo)"
@@ -1592,7 +1592,7 @@
         {
           "form": "διαβάζω",
           "lemma": "διαβάζω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ler (dhyavázo)",
           "en": "to read (dhyavázo)",
           "es": "leer (dhyavázo)"
@@ -1600,7 +1600,7 @@
         {
           "form": "πιστεύω",
           "lemma": "πιστεύω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "crer (pistévo)",
           "en": "to believe (pistévo)",
           "es": "creer (pistévo)"
@@ -1608,7 +1608,7 @@
         {
           "form": "βλέπω",
           "lemma": "βλέπω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ver (vlépo)",
           "en": "to see (vlépo)",
           "es": "ver (vlépo)"
@@ -1616,7 +1616,7 @@
         {
           "form": "θέλω",
           "lemma": "θέλω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "querer (thélo)",
           "en": "to want (thélo)",
           "es": "querer (thélo)"
@@ -1624,7 +1624,7 @@
         {
           "form": "ξέρω",
           "lemma": "ξέρω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "saber, conhecer (kséro)",
           "en": "to know (kséro)",
           "es": "saber, conocer (kséro)"
@@ -1632,7 +1632,7 @@
         {
           "form": "μένω",
           "lemma": "μένω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "morar, ficar (méno)",
           "en": "to live, to stay (méno)",
           "es": "vivir, quedarse (méno)"
@@ -1640,7 +1640,7 @@
         {
           "form": "κάνω",
           "lemma": "κάνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "fazer (káno)",
           "en": "to do, to make (káno)",
           "es": "hacer (káno)"
@@ -1648,7 +1648,7 @@
         {
           "form": "τώρα",
           "lemma": "τώρα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "agora (tóra)",
           "en": "now (tóra)",
           "es": "ahora (tóra)"
@@ -1656,7 +1656,7 @@
         {
           "form": "σήμερα",
           "lemma": "σήμερα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "hoje (símera)",
           "en": "today (símera)",
           "es": "hoy (símera)"
@@ -1965,7 +1965,7 @@
         {
           "form": "αγαπάω",
           "lemma": "αγαπάω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "amar (aghapáo)",
           "en": "to love (aghapáo)",
           "es": "amar (aghapáo)"
@@ -1973,7 +1973,7 @@
         {
           "form": "μιλάω",
           "lemma": "μιλάω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "falar (miláo)",
           "en": "to speak (miláo)",
           "es": "hablar (miláo)"
@@ -1981,7 +1981,7 @@
         {
           "form": "ρωτάω",
           "lemma": "ρωτάω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "perguntar (rotáo)",
           "en": "to ask (rotáo)",
           "es": "preguntar (rotáo)"
@@ -1989,7 +1989,7 @@
         {
           "form": "μπορώ",
           "lemma": "μπορώ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "poder (boró)",
           "en": "to be able, can (boró)",
           "es": "poder (boró)"
@@ -1997,7 +1997,7 @@
         {
           "form": "ζω",
           "lemma": "ζω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "viver (zo)",
           "en": "to live (zo)",
           "es": "vivir (zo)"
@@ -2005,7 +2005,7 @@
         {
           "form": "λέω",
           "lemma": "λέω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dizer (léo)",
           "en": "to say (léo)",
           "es": "decir (léo)"
@@ -2013,7 +2013,7 @@
         {
           "form": "πάω",
           "lemma": "πάω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ir (páo)",
           "en": "to go (páo)",
           "es": "ir (páo)"
@@ -2021,7 +2021,7 @@
         {
           "form": "τρώω",
           "lemma": "τρώω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "comer (tróo)",
           "en": "to eat (tróo)",
           "es": "comer (tróo)"
@@ -2029,7 +2029,7 @@
         {
           "form": "ακούω",
           "lemma": "ακούω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ouvir (akúo)",
           "en": "to hear (akúo)",
           "es": "oír (akúo)"
@@ -2037,7 +2037,7 @@
         {
           "form": "ναι",
           "lemma": "ναι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "sim (ne)",
           "en": "yes (ne)",
           "es": "sí (ne)"
@@ -2337,7 +2337,7 @@
         {
           "form": "κόσμος",
           "lemma": "κόσμος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "mundo (kózmos)",
           "en": "world (kózmos)",
           "es": "mundo (kózmos)"
@@ -2345,7 +2345,7 @@
         {
           "form": "γιος",
           "lemma": "γιος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "filho (yos)",
           "en": "son (yos)",
           "es": "hijo (yos)"
@@ -2353,7 +2353,7 @@
         {
           "form": "κόρη",
           "lemma": "κόρη",
-          "lang": "grc",
+          "lang": "el",
           "pt": "filha (kóri)",
           "en": "daughter (kóri)",
           "es": "hija (kóri)"
@@ -2361,7 +2361,7 @@
         {
           "form": "νερό",
           "lemma": "νερό",
-          "lang": "grc",
+          "lang": "el",
           "pt": "água (neró)",
           "en": "water (neró)",
           "es": "agua (neró)"
@@ -2369,7 +2369,7 @@
         {
           "form": "εκκλησία",
           "lemma": "εκκλησία",
-          "lang": "grc",
+          "lang": "el",
           "pt": "igreja (eklisía)",
           "en": "church (eklisía)",
           "es": "iglesia (eklisía)"
@@ -2377,7 +2377,7 @@
         {
           "form": "καρδιά",
           "lemma": "καρδιά",
-          "lang": "grc",
+          "lang": "el",
           "pt": "coração (kardhyá)",
           "en": "heart (kardhyá)",
           "es": "corazón (kardhyá)"
@@ -2385,7 +2385,7 @@
         {
           "form": "σε",
           "lemma": "σε",
-          "lang": "grc",
+          "lang": "el",
           "pt": "em, a (se)",
           "en": "in, at, to (se)",
           "es": "en, a (se)"
@@ -2393,7 +2393,7 @@
         {
           "form": "δίνω",
           "lemma": "δίνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dar (dhíno)",
           "en": "to give (dhíno)",
           "es": "dar (dhíno)"
@@ -2401,7 +2401,7 @@
         {
           "form": "βρίσκω",
           "lemma": "βρίσκω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "encontrar (vrísko)",
           "en": "to find (vrísko)",
           "es": "encontrar (vrísko)"
@@ -2409,7 +2409,7 @@
         {
           "form": "ψάχνω",
           "lemma": "ψάχνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "procurar (psákhno)",
           "en": "to look for (psákhno)",
           "es": "buscar (psákhno)"
@@ -2725,7 +2725,7 @@
         {
           "form": "μου",
           "lemma": "μου",
-          "lang": "grc",
+          "lang": "el",
           "pt": "meu, minha (mu)",
           "en": "my (mu)",
           "es": "mi (mu)"
@@ -2733,7 +2733,7 @@
         {
           "form": "σου",
           "lemma": "σου",
-          "lang": "grc",
+          "lang": "el",
           "pt": "teu, tua (su)",
           "en": "your, one owner (su)",
           "es": "tu (su)"
@@ -2741,7 +2741,7 @@
         {
           "form": "του",
           "lemma": "του",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dele (tu)",
           "en": "his, its (tu)",
           "es": "su, de él (tu)"
@@ -2749,7 +2749,7 @@
         {
           "form": "της",
           "lemma": "της",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dela (tis)",
           "en": "her (tis)",
           "es": "su, de ella (tis)"
@@ -2757,7 +2757,7 @@
         {
           "form": "μας",
           "lemma": "μας",
-          "lang": "grc",
+          "lang": "el",
           "pt": "nosso, nossa (mas)",
           "en": "our (mas)",
           "es": "nuestro (mas)"
@@ -2765,7 +2765,7 @@
         {
           "form": "σας",
           "lemma": "σας",
-          "lang": "grc",
+          "lang": "el",
           "pt": "vosso, de vocês (sas)",
           "en": "your, several owners (sas)",
           "es": "vuestro (sas)"
@@ -2773,7 +2773,7 @@
         {
           "form": "τους",
           "lemma": "τους",
-          "lang": "grc",
+          "lang": "el",
           "pt": "deles, delas (tus)",
           "en": "their (tus)",
           "es": "su, de ellos (tus)"
@@ -2781,7 +2781,7 @@
         {
           "form": "Κύριος",
           "lemma": "κύριος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "Senhor (kírios)",
           "en": "Lord (kírios)",
           "es": "Señor (kírios)"
@@ -2789,7 +2789,7 @@
         {
           "form": "δικός",
           "lemma": "δικός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "próprio, de alguém (dhikós)",
           "en": "one's own (dhikós)",
           "es": "propio, de alguien (dhikós)"
@@ -2797,7 +2797,7 @@
         {
           "form": "λαός",
           "lemma": "λαός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "povo (laós)",
           "en": "people (laós)",
           "es": "pueblo (laós)"
@@ -3129,7 +3129,7 @@
         {
           "form": "έγραψα",
           "lemma": "γράφω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "escrevi (éghrapsa)",
           "en": "I wrote (éghrapsa)",
           "es": "escribí (éghrapsa)"
@@ -3137,7 +3137,7 @@
         {
           "form": "διάβασα",
           "lemma": "διαβάζω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "li (dhyávasa)",
           "en": "I read, past (dhyávasa)",
           "es": "leí (dhyávasa)"
@@ -3145,7 +3145,7 @@
         {
           "form": "μίλησα",
           "lemma": "μιλάω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "falei (mílisa)",
           "en": "I spoke (mílisa)",
           "es": "hablé (mílisa)"
@@ -3153,7 +3153,7 @@
         {
           "form": "άκουσα",
           "lemma": "ακούω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ouvi (ákusa)",
           "en": "I heard (ákusa)",
           "es": "oí (ákusa)"
@@ -3161,7 +3161,7 @@
         {
           "form": "ανοίγω",
           "lemma": "ανοίγω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "abrir (anígho)",
           "en": "to open (anígho)",
           "es": "abrir (anígho)"
@@ -3169,7 +3169,7 @@
         {
           "form": "σώζω",
           "lemma": "σώζω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "salvar (sózo)",
           "en": "to save (sózo)",
           "es": "salvar (sózo)"
@@ -3177,7 +3177,7 @@
         {
           "form": "δακρύζω",
           "lemma": "δακρύζω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "derramar lágrimas (dhakrízo)",
           "en": "to shed tears (dhakrízo)",
           "es": "derramar lágrimas (dhakrízo)"
@@ -3185,7 +3185,7 @@
         {
           "form": "χθες",
           "lemma": "χθες",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ontem (khthes)",
           "en": "yesterday (khthes)",
           "es": "ayer (khthes)"
@@ -3193,7 +3193,7 @@
         {
           "form": "γράμμα",
           "lemma": "γράμμα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "carta, letra (ghráma)",
           "en": "letter (ghráma)",
           "es": "carta, letra (ghráma)"
@@ -3201,7 +3201,7 @@
         {
           "form": "πόρτα",
           "lemma": "πόρτα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "porta (pórta)",
           "en": "door (pórta)",
           "es": "puerta (pórta)"
@@ -3491,7 +3491,7 @@
         {
           "form": "έρχομαι",
           "lemma": "έρχομαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "vir (érkhome)",
           "en": "to come (érkhome)",
           "es": "venir (érkhome)"
@@ -3499,7 +3499,7 @@
         {
           "form": "παίρνω",
           "lemma": "παίρνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "pegar, tomar (pérno)",
           "en": "to take (pérno)",
           "es": "tomar (pérno)"
@@ -3507,7 +3507,7 @@
         {
           "form": "είπα",
           "lemma": "λέω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "disse (ípa)",
           "en": "I said (ípa)",
           "es": "dije (ípa)"
@@ -3515,7 +3515,7 @@
         {
           "form": "είδα",
           "lemma": "βλέπω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "vi (ídha)",
           "en": "I saw (ídha)",
           "es": "vi (ídha)"
@@ -3523,7 +3523,7 @@
         {
           "form": "ήρθα",
           "lemma": "έρχομαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "vim (írtha)",
           "en": "I came (írtha)",
           "es": "vine (írtha)"
@@ -3531,7 +3531,7 @@
         {
           "form": "πήγα",
           "lemma": "πάω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "fui (pígha)",
           "en": "I went (pígha)",
           "es": "fui (pígha)"
@@ -3539,7 +3539,7 @@
         {
           "form": "έφαγα",
           "lemma": "τρώω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "comi (éfagha)",
           "en": "I ate (éfagha)",
           "es": "comí (éfagha)"
@@ -3547,7 +3547,7 @@
         {
           "form": "βρήκα",
           "lemma": "βρίσκω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "encontrei (vríka)",
           "en": "I found (vríka)",
           "es": "encontré (vríka)"
@@ -3555,7 +3555,7 @@
         {
           "form": "έδωσα",
           "lemma": "δίνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dei (édhosa)",
           "en": "I gave (édhosa)",
           "es": "di (édhosa)"
@@ -3563,7 +3563,7 @@
         {
           "form": "ήταν",
           "lemma": "είμαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "era, estava, eram (ítan)",
           "en": "was, were (ítan)",
           "es": "era, estaba, eran (ítan)"
@@ -3900,7 +3900,7 @@
         {
           "form": "αρχή",
           "lemma": "αρχή",
-          "lang": "grc",
+          "lang": "el",
           "pt": "princípio, começo",
           "en": "beginning",
           "es": "principio"
@@ -3908,7 +3908,7 @@
         {
           "form": "σκοτάδι",
           "lemma": "σκοτάδι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "escuridão",
           "en": "darkness",
           "es": "oscuridad"
@@ -3916,7 +3916,7 @@
         {
           "form": "λάμπω",
           "lemma": "λάμπω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "brilhar",
           "en": "to shine",
           "es": "brillar"
@@ -3924,7 +3924,7 @@
         {
           "form": "φαίνομαι",
           "lemma": "φαίνομαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "parecer, aparecer",
           "en": "to seem, to appear",
           "es": "parecer, aparecer"
@@ -3932,7 +3932,7 @@
         {
           "form": "με",
           "lemma": "με",
-          "lang": "grc",
+          "lang": "el",
           "pt": "com",
           "en": "with",
           "es": "con"
@@ -3940,7 +3940,7 @@
         {
           "form": "γίνομαι",
           "lemma": "γίνομαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "tornar-se, acontecer",
           "en": "to become, to happen",
           "es": "hacerse, ocurrir"
@@ -3948,7 +3948,7 @@
         {
           "form": "χωρίς",
           "lemma": "χωρίς",
-          "lang": "grc",
+          "lang": "el",
           "pt": "sem",
           "en": "without",
           "es": "sin"
@@ -3956,7 +3956,7 @@
         {
           "form": "όλα",
           "lemma": "όλος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "tudo, todas as coisas",
           "en": "everything, all things",
           "es": "todo, todas las cosas"
@@ -3964,7 +3964,7 @@
         {
           "form": "αρχαίος",
           "lemma": "αρχαίος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "antigo",
           "en": "ancient",
           "es": "antiguo"
@@ -4271,7 +4271,7 @@
         {
           "form": "να",
           "lemma": "να",
-          "lang": "grc",
+          "lang": "el",
           "pt": "partícula que introduz o verbo dependente",
           "en": "particle that introduces a dependent verb",
           "es": "partícula que introduce el verbo dependiente"
@@ -4279,7 +4279,7 @@
         {
           "form": "πρέπει",
           "lemma": "πρέπει",
-          "lang": "grc",
+          "lang": "el",
           "pt": "é preciso, deve",
           "en": "must, it is necessary",
           "es": "hay que, debe"
@@ -4287,7 +4287,7 @@
         {
           "form": "ελπίζω",
           "lemma": "ελπίζω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "esperar, ter esperança",
           "en": "to hope",
           "es": "esperar, tener esperanza"
@@ -4295,7 +4295,7 @@
         {
           "form": "βοηθάω",
           "lemma": "βοηθάω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ajudar",
           "en": "to help",
           "es": "ayudar"
@@ -4303,7 +4303,7 @@
         {
           "form": "μαθαίνω",
           "lemma": "μαθαίνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "aprender",
           "en": "to learn",
           "es": "aprender"
@@ -4311,7 +4311,7 @@
         {
           "form": "αρχίζω",
           "lemma": "αρχίζω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "começar",
           "en": "to begin",
           "es": "empezar"
@@ -4319,7 +4319,7 @@
         {
           "form": "γνωρίζω",
           "lemma": "γνωρίζω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "conhecer",
           "en": "to know, to get to know",
           "es": "conocer"
@@ -4327,7 +4327,7 @@
         {
           "form": "προσεύχομαι",
           "lemma": "προσεύχομαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "orar",
           "en": "to pray",
           "es": "orar"
@@ -4335,7 +4335,7 @@
         {
           "form": "μην",
           "lemma": "μην",
-          "lang": "grc",
+          "lang": "el",
           "pt": "não, com να e ordens",
           "en": "not, with να and commands",
           "es": "no, con να y órdenes"
@@ -4343,7 +4343,7 @@
         {
           "form": "πω",
           "lemma": "λέω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "diga, depois de να",
           "en": "say, after να",
           "es": "diga, después de να"
@@ -4351,7 +4351,7 @@
         {
           "form": "δω",
           "lemma": "βλέπω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "veja, depois de να",
           "en": "see, after να",
           "es": "vea, después de να"
@@ -4645,7 +4645,7 @@
         {
           "form": "θα",
           "lemma": "θα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "partícula do futuro",
           "en": "future particle",
           "es": "partícula de futuro"
@@ -4653,7 +4653,7 @@
         {
           "form": "αύριο",
           "lemma": "αύριο",
-          "lang": "grc",
+          "lang": "el",
           "pt": "amanhã",
           "en": "tomorrow",
           "es": "mañana"
@@ -4661,7 +4661,7 @@
         {
           "form": "κάθε",
           "lemma": "κάθε",
-          "lang": "grc",
+          "lang": "el",
           "pt": "cada, todo",
           "en": "every, each",
           "es": "cada, todo"
@@ -4669,7 +4669,7 @@
         {
           "form": "μέρα",
           "lemma": "μέρα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dia",
           "en": "day",
           "es": "día"
@@ -4677,7 +4677,7 @@
         {
           "form": "πάντα",
           "lemma": "πάντα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "sempre",
           "en": "always",
           "es": "siempre"
@@ -4685,7 +4685,7 @@
         {
           "form": "νύχτα",
           "lemma": "νύχτα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "noite",
           "en": "night",
           "es": "noche"
@@ -4693,7 +4693,7 @@
         {
           "form": "μαζί",
           "lemma": "μαζί",
-          "lang": "grc",
+          "lang": "el",
           "pt": "junto",
           "en": "together",
           "es": "junto"
@@ -4701,7 +4701,7 @@
         {
           "form": "περιμένω",
           "lemma": "περιμένω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "esperar, aguardar",
           "en": "to wait",
           "es": "esperar, aguardar"
@@ -4709,7 +4709,7 @@
         {
           "form": "γυρίζω",
           "lemma": "γυρίζω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "voltar",
           "en": "to return",
           "es": "volver"
@@ -4717,7 +4717,7 @@
         {
           "form": "χαρά",
           "lemma": "χαρά",
-          "lang": "grc",
+          "lang": "el",
           "pt": "alegria",
           "en": "joy",
           "es": "alegría"
@@ -4995,7 +4995,7 @@
         {
           "form": "ήθελα",
           "lemma": "θέλω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "queria",
           "en": "I wanted",
           "es": "quería"
@@ -5003,7 +5003,7 @@
         {
           "form": "ήξερα",
           "lemma": "ξέρω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "sabia",
           "en": "I knew",
           "es": "sabía"
@@ -5011,7 +5011,7 @@
         {
           "form": "έλεγα",
           "lemma": "λέω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dizia",
           "en": "I was saying",
           "es": "decía"
@@ -5019,7 +5019,7 @@
         {
           "form": "πήγαινα",
           "lemma": "πηγαίνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ia",
           "en": "I was going",
           "es": "iba"
@@ -5027,7 +5027,7 @@
         {
           "form": "όταν",
           "lemma": "όταν",
-          "lang": "grc",
+          "lang": "el",
           "pt": "quando",
           "en": "when",
           "es": "cuando"
@@ -5035,7 +5035,7 @@
         {
           "form": "συχνά",
           "lemma": "συχνά",
-          "lang": "grc",
+          "lang": "el",
           "pt": "muitas vezes",
           "en": "often",
           "es": "a menudo"
@@ -5043,7 +5043,7 @@
         {
           "form": "χτυπάω",
           "lemma": "χτυπάω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "bater",
           "en": "to strike, to knock",
           "es": "golpear, llamar"
@@ -5051,7 +5051,7 @@
         {
           "form": "περπατάω",
           "lemma": "περπατάω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "andar",
           "en": "to walk",
           "es": "caminar"
@@ -5059,7 +5059,7 @@
         {
           "form": "λίμνη",
           "lemma": "λίμνη",
-          "lang": "grc",
+          "lang": "el",
           "pt": "lago",
           "en": "lake",
           "es": "lago"
@@ -5067,7 +5067,7 @@
         {
           "form": "στήθος",
           "lemma": "στήθος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "peito",
           "en": "chest",
           "es": "pecho"
@@ -5369,7 +5369,7 @@
         {
           "form": "Ελλάδα",
           "lemma": "Ελλάδα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "Grécia",
           "en": "Greece",
           "es": "Grecia"
@@ -5377,7 +5377,7 @@
         {
           "form": "ήδη",
           "lemma": "ήδη",
-          "lang": "grc",
+          "lang": "el",
           "pt": "já",
           "en": "already",
           "es": "ya"
@@ -5385,7 +5385,7 @@
         {
           "form": "ακόμα",
           "lemma": "ακόμα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ainda",
           "en": "still, yet",
           "es": "todavía"
@@ -5393,7 +5393,7 @@
         {
           "form": "ποτέ",
           "lemma": "ποτέ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "nunca; alguma vez",
           "en": "never; ever",
           "es": "nunca; alguna vez"
@@ -5401,7 +5401,7 @@
         {
           "form": "φορά",
           "lemma": "φορά",
-          "lang": "grc",
+          "lang": "el",
           "pt": "vez",
           "en": "time, occasion",
           "es": "vez"
@@ -5409,7 +5409,7 @@
         {
           "form": "τελειώνω",
           "lemma": "τελειώνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "terminar",
           "en": "to finish",
           "es": "terminar"
@@ -5417,7 +5417,7 @@
         {
           "form": "χάνω",
           "lemma": "χάνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "perder",
           "en": "to lose",
           "es": "perder"
@@ -5425,7 +5425,7 @@
         {
           "form": "αλλάζω",
           "lemma": "αλλάζω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "mudar",
           "en": "to change",
           "es": "cambiar"
@@ -5433,7 +5433,7 @@
         {
           "form": "φεύγω",
           "lemma": "φεύγω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "partir, ir embora",
           "en": "to leave",
           "es": "irse"
@@ -5441,7 +5441,7 @@
         {
           "form": "δει",
           "lemma": "βλέπω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "visto, com έχω",
           "en": "seen, with έχω",
           "es": "visto, con έχω"
@@ -5737,7 +5737,7 @@
         {
           "form": "φοβάμαι",
           "lemma": "φοβάμαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ter medo",
           "en": "to be afraid",
           "es": "tener miedo"
@@ -5745,7 +5745,7 @@
         {
           "form": "κοιμάμαι",
           "lemma": "κοιμάμαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dormir",
           "en": "to sleep",
           "es": "dormir"
@@ -5753,7 +5753,7 @@
         {
           "form": "θυμάμαι",
           "lemma": "θυμάμαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "lembrar",
           "en": "to remember",
           "es": "recordar"
@@ -5761,7 +5761,7 @@
         {
           "form": "κάθομαι",
           "lemma": "κάθομαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "sentar-se, estar sentado",
           "en": "to sit",
           "es": "sentarse, estar sentado"
@@ -5769,7 +5769,7 @@
         {
           "form": "σηκώνομαι",
           "lemma": "σηκώνομαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "levantar-se",
           "en": "to get up",
           "es": "levantarse"
@@ -5777,7 +5777,7 @@
         {
           "form": "γεννιέμαι",
           "lemma": "γεννιέμαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "nascer",
           "en": "to be born",
           "es": "nacer"
@@ -5785,7 +5785,7 @@
         {
           "form": "χάνομαι",
           "lemma": "χάνομαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "perder-se",
           "en": "to get lost",
           "es": "perderse"
@@ -5793,7 +5793,7 @@
         {
           "form": "βρίσκομαι",
           "lemma": "βρίσκομαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "encontrar-se, estar",
           "en": "to be found, to be located",
           "es": "encontrarse, estar"
@@ -5801,7 +5801,7 @@
         {
           "form": "από",
           "lemma": "από",
-          "lang": "grc",
+          "lang": "el",
           "pt": "de, por",
           "en": "from, by",
           "es": "de, por"
@@ -5809,7 +5809,7 @@
         {
           "form": "Βηθλεέμ",
           "lemma": "Βηθλεέμ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "Belém",
           "en": "Bethlehem",
           "es": "Belén"
@@ -6093,7 +6093,7 @@
         {
           "form": "έλα",
           "lemma": "έρχομαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "vem!",
           "en": "come!",
           "es": "¡ven!"
@@ -6101,7 +6101,7 @@
         {
           "form": "πες",
           "lemma": "λέω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dize!",
           "en": "say!",
           "es": "¡di!"
@@ -6109,7 +6109,7 @@
         {
           "form": "δες",
           "lemma": "βλέπω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "vê!",
           "en": "see!",
           "es": "¡mira!"
@@ -6117,7 +6117,7 @@
         {
           "form": "πάρε",
           "lemma": "παίρνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "toma!",
           "en": "take!",
           "es": "¡toma!"
@@ -6125,7 +6125,7 @@
         {
           "form": "δώσε",
           "lemma": "δίνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dá!",
           "en": "give!",
           "es": "¡da!"
@@ -6133,7 +6133,7 @@
         {
           "form": "σήκω",
           "lemma": "σηκώνομαι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "levanta-te!",
           "en": "get up!",
           "es": "¡levántate!"
@@ -6141,7 +6141,7 @@
         {
           "form": "ας",
           "lemma": "ας",
-          "lang": "grc",
+          "lang": "el",
           "pt": "partícula de convite: «que, vamos»",
           "en": "let, let us",
           "es": "partícula de invitación: «que, vamos»"
@@ -6149,7 +6149,7 @@
         {
           "form": "κρεβάτι",
           "lemma": "κρεβάτι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "cama",
           "en": "bed",
           "es": "cama"
@@ -6157,7 +6157,7 @@
         {
           "form": "κλαίω",
           "lemma": "κλαίω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "chorar",
           "en": "to weep",
           "es": "llorar"
@@ -6165,7 +6165,7 @@
         {
           "form": "ακολουθώ",
           "lemma": "ακολουθώ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "seguir",
           "en": "to follow",
           "es": "seguir"
@@ -6457,7 +6457,7 @@
         {
           "form": "πνεύμα",
           "lemma": "πνεύμα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "espírito",
           "en": "spirit",
           "es": "espíritu"
@@ -6465,7 +6465,7 @@
         {
           "form": "σώμα",
           "lemma": "σώμα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "corpo",
           "en": "body",
           "es": "cuerpo"
@@ -6473,7 +6473,7 @@
         {
           "form": "έθνος",
           "lemma": "έθνος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "nação",
           "en": "nation",
           "es": "nación"
@@ -6481,7 +6481,7 @@
         {
           "form": "λάθος",
           "lemma": "λάθος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "erro",
           "en": "mistake",
           "es": "error"
@@ -6489,7 +6489,7 @@
         {
           "form": "μέρος",
           "lemma": "μέρος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "lugar, parte",
           "en": "place, part",
           "es": "lugar, parte"
@@ -6497,7 +6497,7 @@
         {
           "form": "πόλη",
           "lemma": "πόλη",
-          "lang": "grc",
+          "lang": "el",
           "pt": "cidade",
           "en": "city",
           "es": "ciudad"
@@ -6505,7 +6505,7 @@
         {
           "form": "δύναμη",
           "lemma": "δύναμη",
-          "lang": "grc",
+          "lang": "el",
           "pt": "força, poder",
           "en": "power, strength",
           "es": "fuerza, poder"
@@ -6513,7 +6513,7 @@
         {
           "form": "πίστη",
           "lemma": "πίστη",
-          "lang": "grc",
+          "lang": "el",
           "pt": "fé",
           "en": "faith",
           "es": "fe"
@@ -6521,7 +6521,7 @@
         {
           "form": "ψαράς",
           "lemma": "ψαράς",
-          "lang": "grc",
+          "lang": "el",
           "pt": "pescador",
           "en": "fisherman",
           "es": "pescador"
@@ -6529,7 +6529,7 @@
         {
           "form": "παππούς",
           "lemma": "παππούς",
-          "lang": "grc",
+          "lang": "el",
           "pt": "avô",
           "en": "grandfather",
           "es": "abuelo"
@@ -6537,7 +6537,7 @@
         {
           "form": "θέλημα",
           "lemma": "θέλημα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "vontade",
           "en": "will",
           "es": "voluntad"
@@ -6819,7 +6819,7 @@
         {
           "form": "καλός",
           "lemma": "καλός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "bom",
           "en": "good",
           "es": "bueno"
@@ -6827,7 +6827,7 @@
         {
           "form": "κακός",
           "lemma": "κακός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "mau",
           "en": "bad",
           "es": "malo"
@@ -6835,7 +6835,7 @@
         {
           "form": "μεγάλος",
           "lemma": "μεγάλος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "grande; mais velho",
           "en": "big; old in age",
           "es": "grande; mayor"
@@ -6843,7 +6843,7 @@
         {
           "form": "μικρός",
           "lemma": "μικρός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "pequeno",
           "en": "small",
           "es": "pequeño"
@@ -6851,7 +6851,7 @@
         {
           "form": "νέος",
           "lemma": "νέος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "novo, jovem",
           "en": "new, young",
           "es": "nuevo, joven"
@@ -6859,7 +6859,7 @@
         {
           "form": "πιο",
           "lemma": "πιο",
-          "lang": "grc",
+          "lang": "el",
           "pt": "mais",
           "en": "more",
           "es": "más"
@@ -6867,7 +6867,7 @@
         {
           "form": "καλύτερος",
           "lemma": "καλύτερος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "melhor",
           "en": "better",
           "es": "mejor"
@@ -6875,7 +6875,7 @@
         {
           "form": "χειρότερος",
           "lemma": "χειρότερος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "pior",
           "en": "worse",
           "es": "peor"
@@ -6883,7 +6883,7 @@
         {
           "form": "πολύς",
           "lemma": "πολύς",
-          "lang": "grc",
+          "lang": "el",
           "pt": "muito",
           "en": "much, many",
           "es": "mucho"
@@ -6891,7 +6891,7 @@
         {
           "form": "ποιμένας",
           "lemma": "ποιμένας",
-          "lang": "grc",
+          "lang": "el",
           "pt": "pastor",
           "en": "shepherd",
           "es": "pastor"
@@ -6899,7 +6899,7 @@
         {
           "form": "άγιος",
           "lemma": "άγιος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "santo",
           "en": "holy",
           "es": "santo"
@@ -7197,7 +7197,7 @@
         {
           "form": "ένας",
           "lemma": "ένας",
-          "lang": "grc",
+          "lang": "el",
           "pt": "um",
           "en": "a, one",
           "es": "un, uno"
@@ -7205,7 +7205,7 @@
         {
           "form": "μία",
           "lemma": "ένας",
-          "lang": "grc",
+          "lang": "el",
           "pt": "uma",
           "en": "a, one, feminine",
           "es": "una"
@@ -7213,7 +7213,7 @@
         {
           "form": "μερικοί",
           "lemma": "μερικοί",
-          "lang": "grc",
+          "lang": "el",
           "pt": "alguns",
           "en": "some",
           "es": "algunos"
@@ -7221,7 +7221,7 @@
         {
           "form": "φτωχός",
           "lemma": "φτωχός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "pobre",
           "en": "poor",
           "es": "pobre"
@@ -7229,7 +7229,7 @@
         {
           "form": "πλούσιος",
           "lemma": "πλούσιος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "rico",
           "en": "rich",
           "es": "rico"
@@ -7237,7 +7237,7 @@
         {
           "form": "γιατρός",
           "lemma": "γιατρός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "médico",
           "en": "doctor",
           "es": "médico"
@@ -7245,7 +7245,7 @@
         {
           "form": "βασιλιάς",
           "lemma": "βασιλιάς",
-          "lang": "grc",
+          "lang": "el",
           "pt": "rei",
           "en": "king",
           "es": "rey"
@@ -7253,7 +7253,7 @@
         {
           "form": "προφήτης",
           "lemma": "προφήτης",
-          "lang": "grc",
+          "lang": "el",
           "pt": "profeta",
           "en": "prophet",
           "es": "profeta"
@@ -7261,7 +7261,7 @@
         {
           "form": "χωριό",
           "lemma": "χωριό",
-          "lang": "grc",
+          "lang": "el",
           "pt": "aldeia",
           "en": "village",
           "es": "aldea"
@@ -7269,7 +7269,7 @@
         {
           "form": "ιστορία",
           "lemma": "ιστορία",
-          "lang": "grc",
+          "lang": "el",
           "pt": "história",
           "en": "story, history",
           "es": "historia"
@@ -7542,7 +7542,7 @@
         {
           "form": "φωνή",
           "lemma": "φωνή",
-          "lang": "grc",
+          "lang": "el",
           "pt": "voz",
           "en": "voice",
           "es": "voz"
@@ -7550,7 +7550,7 @@
         {
           "form": "βασιλεία",
           "lemma": "βασιλεία",
-          "lang": "grc",
+          "lang": "el",
           "pt": "reino",
           "en": "kingdom",
           "es": "reino"
@@ -7558,7 +7558,7 @@
         {
           "form": "πόδι",
           "lemma": "πόδι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "pé",
           "en": "foot",
           "es": "pie"
@@ -7566,7 +7566,7 @@
         {
           "form": "λόγια",
           "lemma": "λόγος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "palavras",
           "en": "words",
           "es": "palabras"
@@ -7574,7 +7574,7 @@
         {
           "form": "αρνί",
           "lemma": "αρνί",
-          "lang": "grc",
+          "lang": "el",
           "pt": "cordeiro",
           "en": "lamb",
           "es": "cordero"
@@ -7582,7 +7582,7 @@
         {
           "form": "Χριστός",
           "lemma": "Χριστός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "Cristo",
           "en": "Christ",
           "es": "Cristo"
@@ -7590,7 +7590,7 @@
         {
           "form": "μέλλον",
           "lemma": "μέλλον",
-          "lang": "grc",
+          "lang": "el",
           "pt": "futuro",
           "en": "future",
           "es": "futuro"
@@ -7598,7 +7598,7 @@
         {
           "form": "δόξα",
           "lemma": "δόξα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "glória",
           "en": "glory",
           "es": "gloria"
@@ -7606,7 +7606,7 @@
         {
           "form": "εντάξει",
           "lemma": "εντάξει",
-          "lang": "grc",
+          "lang": "el",
           "pt": "está bem",
           "en": "all right",
           "es": "está bien"
@@ -7614,7 +7614,7 @@
         {
           "form": "Κύριε",
           "lemma": "κύριος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "Senhor!, ao chamar",
           "en": "Lord!, when calling",
           "es": "¡Señor!, al llamar"
@@ -7905,7 +7905,7 @@
         {
           "form": "προσευχή",
           "lemma": "προσευχή",
-          "lang": "grc",
+          "lang": "el",
           "pt": "oração",
           "en": "prayer",
           "es": "oración"
@@ -7913,7 +7913,7 @@
         {
           "form": "συγχωρώ",
           "lemma": "συγχωρώ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "perdoar",
           "en": "to forgive",
           "es": "perdonar"
@@ -7921,7 +7921,7 @@
         {
           "form": "χρέος",
           "lemma": "χρέος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dívida",
           "en": "debt",
           "es": "deuda"
@@ -7929,7 +7929,7 @@
         {
           "form": "πειρασμός",
           "lemma": "πειρασμός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "tentação",
           "en": "temptation",
           "es": "tentación"
@@ -7937,7 +7937,7 @@
         {
           "form": "πονηρός",
           "lemma": "πονηρός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "mau, maligno",
           "en": "evil",
           "es": "malo, maligno"
@@ -7945,7 +7945,7 @@
         {
           "form": "ἄρτος",
           "lemma": "ἄρτος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "pão, em grego antigo",
           "en": "bread, in ancient Greek",
           "es": "pan, en griego antiguo"
@@ -7953,7 +7953,7 @@
         {
           "form": "ορθόδοξος",
           "lemma": "ορθόδοξος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ortodoxo",
           "en": "Orthodox",
           "es": "ortodoxo"
@@ -7961,7 +7961,7 @@
         {
           "form": "Αμήν",
           "lemma": "αμήν",
-          "lang": "grc",
+          "lang": "el",
           "pt": "amém",
           "en": "amen",
           "es": "amén"
@@ -7969,7 +7969,7 @@
         {
           "form": "όπως",
           "lemma": "όπως",
-          "lang": "grc",
+          "lang": "el",
           "pt": "como, assim como",
           "en": "as, just as",
           "es": "como, así como"
@@ -8276,7 +8276,7 @@
         {
           "form": "με",
           "lemma": "εγώ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "me",
           "en": "me",
           "es": "me"
@@ -8284,7 +8284,7 @@
         {
           "form": "σε",
           "lemma": "εσύ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "te",
           "en": "you, object",
           "es": "te"
@@ -8292,7 +8292,7 @@
         {
           "form": "τον",
           "lemma": "αυτός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "o, ele",
           "en": "him",
           "es": "lo, él"
@@ -8300,7 +8300,7 @@
         {
           "form": "εμένα",
           "lemma": "εγώ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "a mim, mim",
           "en": "me, strong form",
           "es": "a mí, mí"
@@ -8308,7 +8308,7 @@
         {
           "form": "εσένα",
           "lemma": "εσύ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "a ti, ti",
           "en": "you, strong form",
           "es": "a ti, ti"
@@ -8316,7 +8316,7 @@
         {
           "form": "για",
           "lemma": "για",
-          "lang": "grc",
+          "lang": "el",
           "pt": "para, por, sobre",
           "en": "for, about",
           "es": "para, por, sobre"
@@ -8324,7 +8324,7 @@
         {
           "form": "αρέσω",
           "lemma": "αρέσω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "agradar",
           "en": "to please, to be liked",
           "es": "gustar"
@@ -8332,7 +8332,7 @@
         {
           "form": "στέλνω",
           "lemma": "στέλνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "enviar",
           "en": "to send",
           "es": "enviar"
@@ -8340,7 +8340,7 @@
         {
           "form": "ψαλμός",
           "lemma": "ψαλμός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "salmo",
           "en": "psalm",
           "es": "salmo"
@@ -8348,7 +8348,7 @@
         {
           "form": "δείχνω",
           "lemma": "δείχνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "mostrar",
           "en": "to show",
           "es": "mostrar"
@@ -8680,7 +8680,7 @@
         {
           "form": "αυτός",
           "lemma": "αυτός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "este, esse; ele",
           "en": "this; he",
           "es": "este, ese; él"
@@ -8688,7 +8688,7 @@
         {
           "form": "εκείνος",
           "lemma": "εκείνος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "aquele",
           "en": "that",
           "es": "aquel"
@@ -8696,7 +8696,7 @@
         {
           "form": "ποιος",
           "lemma": "ποιος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "quem, qual",
           "en": "who, which",
           "es": "quién, cuál"
@@ -8704,7 +8704,7 @@
         {
           "form": "τι",
           "lemma": "τι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "o quê",
           "en": "what",
           "es": "qué"
@@ -8712,7 +8712,7 @@
         {
           "form": "πού",
           "lemma": "πού",
-          "lang": "grc",
+          "lang": "el",
           "pt": "onde?",
           "en": "where?",
           "es": "¿dónde?"
@@ -8720,7 +8720,7 @@
         {
           "form": "που",
           "lemma": "που",
-          "lang": "grc",
+          "lang": "el",
           "pt": "que, quem",
           "en": "who, which, that",
           "es": "que, quien"
@@ -8728,7 +8728,7 @@
         {
           "form": "πότε",
           "lemma": "πότε",
-          "lang": "grc",
+          "lang": "el",
           "pt": "quando?",
           "en": "when?",
           "es": "¿cuándo?"
@@ -8736,7 +8736,7 @@
         {
           "form": "πώς",
           "lemma": "πώς",
-          "lang": "grc",
+          "lang": "el",
           "pt": "como?",
           "en": "how?",
           "es": "¿cómo?"
@@ -8744,7 +8744,7 @@
         {
           "form": "γιατί",
           "lemma": "γιατί",
-          "lang": "grc",
+          "lang": "el",
           "pt": "por quê?; porque",
           "en": "why?; because",
           "es": "¿por qué?; porque"
@@ -8752,7 +8752,7 @@
         {
           "form": "πόσος",
           "lemma": "πόσος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "quanto",
           "en": "how much",
           "es": "cuánto"
@@ -8760,7 +8760,7 @@
         {
           "form": "εναντίον",
           "lemma": "εναντίον",
-          "lang": "grc",
+          "lang": "el",
           "pt": "contra",
           "en": "against",
           "es": "contra"
@@ -9067,7 +9067,7 @@
         {
           "form": "καλά",
           "lemma": "καλά",
-          "lang": "grc",
+          "lang": "el",
           "pt": "bem",
           "en": "well",
           "es": "bien"
@@ -9075,7 +9075,7 @@
         {
           "form": "γρήγορα",
           "lemma": "γρήγορα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "depressa",
           "en": "quickly",
           "es": "deprisa"
@@ -9083,7 +9083,7 @@
         {
           "form": "αργά",
           "lemma": "αργά",
-          "lang": "grc",
+          "lang": "el",
           "pt": "tarde; devagar",
           "en": "late; slowly",
           "es": "tarde; despacio"
@@ -9091,7 +9091,7 @@
         {
           "form": "νωρίς",
           "lemma": "νωρίς",
-          "lang": "grc",
+          "lang": "el",
           "pt": "cedo",
           "en": "early",
           "es": "temprano"
@@ -9099,7 +9099,7 @@
         {
           "form": "αμέσως",
           "lemma": "αμέσως",
-          "lang": "grc",
+          "lang": "el",
           "pt": "imediatamente",
           "en": "immediately",
           "es": "inmediatamente"
@@ -9107,7 +9107,7 @@
         {
           "form": "ακριβώς",
           "lemma": "ακριβώς",
-          "lang": "grc",
+          "lang": "el",
           "pt": "exatamente",
           "en": "exactly",
           "es": "exactamente"
@@ -9115,7 +9115,7 @@
         {
           "form": "μέσα",
           "lemma": "μέσα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dentro",
           "en": "inside",
           "es": "dentro"
@@ -9123,7 +9123,7 @@
         {
           "form": "έξω",
           "lemma": "έξω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "fora",
           "en": "outside",
           "es": "fuera"
@@ -9131,7 +9131,7 @@
         {
           "form": "κοντά",
           "lemma": "κοντά",
-          "lang": "grc",
+          "lang": "el",
           "pt": "perto",
           "en": "near",
           "es": "cerca"
@@ -9139,7 +9139,7 @@
         {
           "form": "μακριά",
           "lemma": "μακριά",
-          "lang": "grc",
+          "lang": "el",
           "pt": "longe",
           "en": "far",
           "es": "lejos"
@@ -9147,7 +9147,7 @@
         {
           "form": "τρέχω",
           "lemma": "τρέχω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "correr",
           "en": "to run",
           "es": "correr"
@@ -9445,7 +9445,7 @@
         {
           "form": "όχι",
           "lemma": "όχι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "não, como resposta",
           "en": "no, as an answer",
           "es": "no, como respuesta"
@@ -9453,7 +9453,7 @@
         {
           "form": "κανένας",
           "lemma": "κανένας",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ninguém, nenhum",
           "en": "nobody, no",
           "es": "nadie, ninguno"
@@ -9461,7 +9461,7 @@
         {
           "form": "κανείς",
           "lemma": "κανένας",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ninguém",
           "en": "nobody",
           "es": "nadie"
@@ -9469,7 +9469,7 @@
         {
           "form": "τίποτα",
           "lemma": "τίποτα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "nada",
           "en": "nothing",
           "es": "nada"
@@ -9477,7 +9477,7 @@
         {
           "form": "πουθενά",
           "lemma": "πουθενά",
-          "lang": "grc",
+          "lang": "el",
           "pt": "em lugar nenhum",
           "en": "nowhere",
           "es": "en ninguna parte"
@@ -9485,7 +9485,7 @@
         {
           "form": "ούτε",
           "lemma": "ούτε",
-          "lang": "grc",
+          "lang": "el",
           "pt": "nem",
           "en": "neither, nor",
           "es": "ni"
@@ -9493,7 +9493,7 @@
         {
           "form": "καταλαβαίνω",
           "lemma": "καταλαβαίνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "entender",
           "en": "to understand",
           "es": "entender"
@@ -9501,7 +9501,7 @@
         {
           "form": "φόβος",
           "lemma": "φόβος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "medo",
           "en": "fear",
           "es": "miedo"
@@ -9509,7 +9509,7 @@
         {
           "form": "τέλος",
           "lemma": "τέλος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "fim",
           "en": "end",
           "es": "fin"
@@ -9517,7 +9517,7 @@
         {
           "form": "πια",
           "lemma": "πια",
-          "lang": "grc",
+          "lang": "el",
           "pt": "já não, com δεν",
           "en": "any more, with δεν",
           "es": "ya no, con δεν"
@@ -9840,7 +9840,7 @@
         {
           "form": "δύο",
           "lemma": "δύο",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dois",
           "en": "two",
           "es": "dos"
@@ -9848,7 +9848,7 @@
         {
           "form": "τρεις",
           "lemma": "τρεις",
-          "lang": "grc",
+          "lang": "el",
           "pt": "três",
           "en": "three",
           "es": "tres"
@@ -9856,7 +9856,7 @@
         {
           "form": "τέσσερις",
           "lemma": "τέσσερις",
-          "lang": "grc",
+          "lang": "el",
           "pt": "quatro",
           "en": "four",
           "es": "cuatro"
@@ -9864,7 +9864,7 @@
         {
           "form": "πέντε",
           "lemma": "πέντε",
-          "lang": "grc",
+          "lang": "el",
           "pt": "cinco",
           "en": "five",
           "es": "cinco"
@@ -9872,7 +9872,7 @@
         {
           "form": "επτά",
           "lemma": "επτά",
-          "lang": "grc",
+          "lang": "el",
           "pt": "sete",
           "en": "seven",
           "es": "siete"
@@ -9880,7 +9880,7 @@
         {
           "form": "δέκα",
           "lemma": "δέκα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "dez",
           "en": "ten",
           "es": "diez"
@@ -9888,7 +9888,7 @@
         {
           "form": "δώδεκα",
           "lemma": "δώδεκα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "doze",
           "en": "twelve",
           "es": "doce"
@@ -9896,7 +9896,7 @@
         {
           "form": "είκοσι",
           "lemma": "είκοσι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "vinte",
           "en": "twenty",
           "es": "veinte"
@@ -9904,7 +9904,7 @@
         {
           "form": "σαράντα",
           "lemma": "σαράντα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "quarenta",
           "en": "forty",
           "es": "cuarenta"
@@ -9912,7 +9912,7 @@
         {
           "form": "εκατό",
           "lemma": "εκατό",
-          "lang": "grc",
+          "lang": "el",
           "pt": "cem",
           "en": "hundred",
           "es": "cien"
@@ -9920,7 +9920,7 @@
         {
           "form": "ψάρι",
           "lemma": "ψάρι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "peixe",
           "en": "fish",
           "es": "pez"
@@ -10197,7 +10197,7 @@
         {
           "form": "πρώτος",
           "lemma": "πρώτος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "primeiro",
           "en": "first",
           "es": "primero"
@@ -10205,7 +10205,7 @@
         {
           "form": "δεύτερος",
           "lemma": "δεύτερος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "segundo",
           "en": "second",
           "es": "segundo"
@@ -10213,7 +10213,7 @@
         {
           "form": "τρίτος",
           "lemma": "τρίτος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "terceiro",
           "en": "third",
           "es": "tercero"
@@ -10221,7 +10221,7 @@
         {
           "form": "Κυριακή",
           "lemma": "Κυριακή",
-          "lang": "grc",
+          "lang": "el",
           "pt": "domingo",
           "en": "Sunday",
           "es": "domingo"
@@ -10229,7 +10229,7 @@
         {
           "form": "Σάββατο",
           "lemma": "Σάββατο",
-          "lang": "grc",
+          "lang": "el",
           "pt": "sábado",
           "en": "Saturday, Sabbath",
           "es": "sábado"
@@ -10237,7 +10237,7 @@
         {
           "form": "Παρασκευή",
           "lemma": "Παρασκευή",
-          "lang": "grc",
+          "lang": "el",
           "pt": "sexta-feira",
           "en": "Friday",
           "es": "viernes"
@@ -10245,7 +10245,7 @@
         {
           "form": "ώρα",
           "lemma": "ώρα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "hora",
           "en": "hour, time",
           "es": "hora"
@@ -10253,7 +10253,7 @@
         {
           "form": "μισός",
           "lemma": "μισός",
-          "lang": "grc",
+          "lang": "el",
           "pt": "meio",
           "en": "half",
           "es": "medio"
@@ -10261,7 +10261,7 @@
         {
           "form": "πρωί",
           "lemma": "πρωί",
-          "lang": "grc",
+          "lang": "el",
           "pt": "manhã",
           "en": "morning",
           "es": "mañana"
@@ -10269,7 +10269,7 @@
         {
           "form": "βράδυ",
           "lemma": "βράδυ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "noite, fim do dia",
           "en": "evening",
           "es": "noche, final del día"
@@ -10277,7 +10277,7 @@
         {
           "form": "χρόνος",
           "lemma": "χρόνος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ano, tempo",
           "en": "year, time",
           "es": "año, tiempo"
@@ -10630,7 +10630,7 @@
         {
           "form": "αλλά",
           "lemma": "αλλά",
-          "lang": "grc",
+          "lang": "el",
           "pt": "mas",
           "en": "but",
           "es": "pero"
@@ -10638,7 +10638,7 @@
         {
           "form": "όμως",
           "lemma": "όμως",
-          "lang": "grc",
+          "lang": "el",
           "pt": "porém",
           "en": "however",
           "es": "sin embargo"
@@ -10646,7 +10646,7 @@
         {
           "form": "ή",
           "lemma": "ή",
-          "lang": "grc",
+          "lang": "el",
           "pt": "ou",
           "en": "or",
           "es": "o"
@@ -10654,7 +10654,7 @@
         {
           "form": "επειδή",
           "lemma": "επειδή",
-          "lang": "grc",
+          "lang": "el",
           "pt": "porque",
           "en": "because",
           "es": "porque"
@@ -10662,7 +10662,7 @@
         {
           "form": "αν",
           "lemma": "αν",
-          "lang": "grc",
+          "lang": "el",
           "pt": "se",
           "en": "if",
           "es": "si"
@@ -10670,7 +10670,7 @@
         {
           "form": "ενώ",
           "lemma": "ενώ",
-          "lang": "grc",
+          "lang": "el",
           "pt": "enquanto, embora",
           "en": "while, although",
           "es": "mientras, aunque"
@@ -10678,7 +10678,7 @@
         {
           "form": "ότι",
           "lemma": "ότι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "que, depois de «saber»",
           "en": "that, after \"know\"",
           "es": "que, después de «saber»"
@@ -10686,7 +10686,7 @@
         {
           "form": "πως",
           "lemma": "πως",
-          "lang": "grc",
+          "lang": "el",
           "pt": "que, depois de «dizer»",
           "en": "that, after \"say\"",
           "es": "que, después de «decir»"
@@ -10694,7 +10694,7 @@
         {
           "form": "λοιπόν",
           "lemma": "λοιπόν",
-          "lang": "grc",
+          "lang": "el",
           "pt": "então, pois",
           "en": "so, well then",
           "es": "entonces, pues"
@@ -10702,7 +10702,7 @@
         {
           "form": "αλήθεια",
           "lemma": "αλήθεια",
-          "lang": "grc",
+          "lang": "el",
           "pt": "verdade",
           "en": "truth",
           "es": "verdad"
@@ -11003,7 +11003,7 @@
         {
           "form": "προς",
           "lemma": "προς",
-          "lang": "grc",
+          "lang": "el",
           "pt": "em direção a",
           "en": "towards",
           "es": "hacia"
@@ -11011,7 +11011,7 @@
         {
           "form": "μέχρι",
           "lemma": "μέχρι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "até",
           "en": "until, as far as",
           "es": "hasta"
@@ -11019,7 +11019,7 @@
         {
           "form": "μετά",
           "lemma": "μετά",
-          "lang": "grc",
+          "lang": "el",
           "pt": "depois",
           "en": "after",
           "es": "después"
@@ -11027,7 +11027,7 @@
         {
           "form": "πριν",
           "lemma": "πριν",
-          "lang": "grc",
+          "lang": "el",
           "pt": "antes",
           "en": "before",
           "es": "antes"
@@ -11035,7 +11035,7 @@
         {
           "form": "πάνω",
           "lemma": "πάνω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "em cima",
           "en": "on, above",
           "es": "encima"
@@ -11043,7 +11043,7 @@
         {
           "form": "κάτω",
           "lemma": "κάτω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "embaixo",
           "en": "under, below",
           "es": "debajo"
@@ -11051,7 +11051,7 @@
         {
           "form": "πίσω",
           "lemma": "πίσω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "atrás",
           "en": "behind",
           "es": "detrás"
@@ -11059,7 +11059,7 @@
         {
           "form": "μπροστά",
           "lemma": "μπροστά",
-          "lang": "grc",
+          "lang": "el",
           "pt": "na frente",
           "en": "in front",
           "es": "delante"
@@ -11067,7 +11067,7 @@
         {
           "form": "βουνό",
           "lemma": "βουνό",
-          "lang": "grc",
+          "lang": "el",
           "pt": "monte",
           "en": "mountain",
           "es": "monte"
@@ -11075,7 +11075,7 @@
         {
           "form": "θάλασσα",
           "lemma": "θάλασσα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "mar",
           "en": "sea",
           "es": "mar"
@@ -11385,7 +11385,7 @@
         {
           "form": "άνεμος",
           "lemma": "άνεμος",
-          "lang": "grc",
+          "lang": "el",
           "pt": "vento",
           "en": "wind",
           "es": "viento"
@@ -11393,7 +11393,7 @@
         {
           "form": "κύμα",
           "lemma": "κύμα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "onda",
           "en": "wave",
           "es": "ola"
@@ -11401,7 +11401,7 @@
         {
           "form": "καταιγίδα",
           "lemma": "καταιγίδα",
-          "lang": "grc",
+          "lang": "el",
           "pt": "tempestade",
           "en": "storm",
           "es": "tempestad"
@@ -11409,7 +11409,7 @@
         {
           "form": "πλοίο",
           "lemma": "πλοίο",
-          "lang": "grc",
+          "lang": "el",
           "pt": "barco, navio",
           "en": "boat, ship",
           "es": "barco"
@@ -11417,7 +11417,7 @@
         {
           "form": "απέναντι",
           "lemma": "απέναντι",
-          "lang": "grc",
+          "lang": "el",
           "pt": "do outro lado",
           "en": "across, opposite",
           "es": "enfrente, al otro lado"
@@ -11425,7 +11425,7 @@
         {
           "form": "περνάω",
           "lemma": "περνάω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "passar, atravessar",
           "en": "to pass, to cross",
           "es": "pasar, cruzar"
@@ -11433,7 +11433,7 @@
         {
           "form": "σταματάω",
           "lemma": "σταματάω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "parar",
           "en": "to stop",
           "es": "parar"
@@ -11441,7 +11441,7 @@
         {
           "form": "γαλήνη",
           "lemma": "γαλήνη",
-          "lang": "grc",
+          "lang": "el",
           "pt": "calmaria",
           "en": "calm",
           "es": "calma"
@@ -11449,7 +11449,7 @@
         {
           "form": "ησυχάζω",
           "lemma": "ησυχάζω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "aquietar-se",
           "en": "to calm down",
           "es": "calmarse"
@@ -11457,7 +11457,7 @@
         {
           "form": "υπακούω",
           "lemma": "υπακούω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "obedecer",
           "en": "to obey",
           "es": "obedecer"
@@ -11465,7 +11465,7 @@
         {
           "form": "ξυπνάω",
           "lemma": "ξυπνάω",
-          "lang": "grc",
+          "lang": "el",
           "pt": "acordar",
           "en": "to wake up",
           "es": "despertar"
@@ -11753,5 +11753,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g6e868e27"
+  "contentVersion": "1.0.0+ge90d15ee"
 }

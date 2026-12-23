@@ -71,6 +71,12 @@ if (!/^[a-z]{2,3}(-[a-z]+)?$/.test(LINGUA)) {
 }
 
 /**
+ * A língua gravada em cada palavra do vocabulário. Só muda no grego moderno: o
+ * curso continua `grc`, que é o motor de gramática, mas as palavras são `el`.
+ */
+const LINGUA_VOCAB = id === 'grc-mod' ? 'el' : LINGUA;
+
+/**
  * Junta uma lição nos três idiomas, verificando que as árvores batem.
  *
  * A verificação não é decorativa: é o que substitui a leitura de três textos
@@ -92,7 +98,7 @@ const juntar = (pt: unknown, en: unknown, es: unknown, caminho: string): unknown
       string,
       string
     >;
-    return { form: pt.form, lemma: pt.lemma, lang: LINGUA, ...gloss };
+    return { form: pt.form, lemma: pt.lemma, lang: LINGUA_VOCAB, ...gloss };
   }
   if (ehMarcado(pt) || ehMarcado(en) || ehMarcado(es)) {
     if (!(ehMarcado(pt) && ehMarcado(en) && ehMarcado(es))) {
