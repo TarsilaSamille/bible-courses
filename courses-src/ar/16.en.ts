@@ -2,167 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 16,
-  title: T('Phonemes and harakat'),
-  subtitle: T('فَتْحَة، ضَمَّة، كَسْرَة: the three short vowels'),
-  section: T('Alphabets and writing'),
-  body: C(`## Three marks for three vowels
+  title: T('Two, and many with an ending'),
+  subtitle: T('كِتَابَانِ، مُؤْمِنُونَ، كَلِمَاتٌ'),
+  section: T('Noun and sentence'),
+  bibleRef: ['MAT.4.18', 'MAT.6.24', 'MAT.5.9', 'GEN.1.16'],
+  body: C(`Arabic counts one, two and many. "Two" has its own form, the dual.
 
-Arabic does not write its vowels, it marks them. Three marks and three vowels: {فَتْحَة} is {a}, {ضَمَّة} is {u}, {كَسْرَة} is {i}. Each one is a stroke, not a letter, and the position matters: fatha and damma go above the consonant, kasra below, and the dama takes the shape of a miniature {و}. A fourth mark, {سُكُون}, says the consonant carries no vowel at all.
+## The dual
 
-**A consonant with no mark is read with fatha.** Anyone coming from Greek expects to see the vowel; anyone coming from Latin expects to see the long letter. In Arabic what is not written is {a}, and that rule settles half the doubts of a first-time reader of an ancient text.
+Add {-āni} when the noun is the subject, and {-ayni} in the accusative and genitive: {كِتَابَانِ} (kitābāni), {كِتَابَيْنِ} (kitābayni) "two books". The letter {ة} becomes {ت}: {كَلِمَتَانِ} (kalimatāni) "two words". The number "two" need not appear.
 
-## The three long vowels
+## The masculine plural with an ending
 
-The long vowels have a letter of their own: {ا} for {ā}, {و} for {ū}, {ي} for {ī}. They take no mark, because the letter already is the vowel. Comparing {بَا} with {بَ} is comparing the same quality in two durations, and the difference is of length, not of sound.
+Many nouns for people make their plural in {-ūna} in the nominative and {-īna} in the other two cases: {مُؤْمِن} (muʾmin), {مُؤْمِنُونَ} (muʾminūna), {مُؤْمِنِينَ} (muʾminīna) "believers".
 
-That creates a reading problem that does not exist in Portuguese. The ancient biblical text often writes {اسم} where the vocalised tradition writes {اسْم}, and {كتب} where you read {كَتَبَ}. The long vowels are seldom written and survive only in pronunciation: reading the manuscript is reading a text with its vowels cut out.
+## The feminine plural with an ending
 
-## Twenty-eight consonants
+{ة} gives way to {-āt}: {كَلِمَة} (kalima), {كَلِمَاتٌ} (kalimātun) "words". In the accusative and genitive it ends in i: {كَلِمَاتٍ} (kalimātin).
 
-There are twenty-eight, and the counting criterion is not the expected one: {أ} counts as a consonant, and {ء} counts as another. The grouping that matters is the place of articulation, lip, tongue, throat, because that is what explains why letters that look nearly identical to a Western reader produce different sounds: {ت} and {ط} sit at opposite ends of the tongue even though memory of a Latin alphabet files them together.
+## The n that drops
 
-## Reading criterion
+In the dual and the masculine plural, the final n disappears when another noun follows directly in the sense of "of": {يَدَا الْمَلِكِ} (yadā l-maliki) "the king's two hands", {صَانِعِي السَّلَامِ} (ṣāniʿī s-salāmi) "makers of peace".
 
-Read the mark before the letter, always. In {فِي بَدْءِ خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ} the {بَ} is short {a}, the {بِ} of {فِي} is short {i}, and the {بْ} of {بَدْءِ} carries no vowel. A translator who ignores the marks writes the same word for four different things, and the text loses what it was asserting.`),
+Many other nouns change inside to make the plural. They are the subject of the next lesson.`),
   vocab: [
-    V('فَتْحَة', 'فَتْحَة', 'short a vowel; stroke above the consonant'),
-    V('ضَمَّة', 'ضَمَّة', 'short u vowel; stroke shaped like a small waw'),
-    V('كَسْرَة', 'كَسْرَة', 'short i vowel; stroke below the consonant'),
-    V('سُكُون', 'سُكُون', 'mark for a consonant with no vowel'),
-    V('بَ', 'بَ', 'ba, with a short vowel'),
-    V('بِ', 'بِ', 'bi, with a short vowel'),
-    V('بَا', 'بَا', 'long ba'),
-    V('بِي', 'بِي', 'long bi'),
-    V('أ', 'أ', 'alif with hamza above; a in initial position'),
-    V('إ', 'إ', 'alif with hamza below'),
-    V('ء', 'ء', 'hamza; the shortest consonant of the alphabet'),
-    V('ه', 'ه', 'ha; sounds like h in modern European languages'),
-    V('ط', 'ط', 'emphatic t; the tongue rises to the root of the mouth'),
-    V('ض', 'ض', 'emphatic d; tongue and palate'),
-    V('شَدَّة', 'شدة', 'shadda; mark for a doubled consonant'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which vowel does the consonant {قْ} carry in {قَلْبٌ}?'),
-    options: [T('short a'), T('short u'), T('none'), T('short i')],
-    answer: 2,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('The mark that says "a consonant with no vowel" is called ___.'),
-      answer: 'سُكُون',
-      hint: T('It is the fourth mark, beside fatha, damma and kasra.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match mark and vowel.'),
-      pairs: [
-        { a: T('فَتْحَة'), b: T('short a') },
-        { a: T('ضَمَّة'), b: T('short u') },
-        { a: T('كَسْرَة'), b: T('short i') },
-        { a: T('سُكُون'), b: T('no vowel') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('How many consonants does the Arabic alphabet have?'),
-      options: [T('26'), T('27'), T('28'), T('29')],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match letter and place of articulation.'),
-      pairs: [
-        { a: T('ط'), b: T('tongue at the root of the mouth') },
-        { a: T('ب'), b: T('both lips') },
-        { a: T('ق'), b: T('back of the throat') },
-      ],
-      answer: [0, 1, 2],
-    },
+    V('سَيِّد', 'سيد', '(sayyid) master, lord'),
+    V('أَخ', 'أخ', '(akh) brother'),
+    V('سَمَكَة', 'سمكة', '(samaka) fish'),
+    V('خَدَمَ', 'خدم', '(khadama) he served'),
+    V('أَبْصَرَ', 'أبصر', '(abṣara) he saw'),
+    V('مُؤْمِن', 'مؤمن', '(muʾmin) believer'),
+    V('سَاعَة', 'ساعة', '(sāʿa) hour'),
+    V('خَاطِئ', 'خاطئ', '(khāṭiʾ) sinner'),
+    V('أَحَد', 'أحد', '(aḥad) anyone, someone'),
+    V('طُوبَى', 'طوبى', '(ṭūbā) blessed'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('The short vowels are three marks: {فَتْحَة} = {a}, {ضَمَّة} = {u}, {كَسْرَة} = {i}.'),
-    },
-    { n: '2', text: T('**A consonant with no haraka is read with fatha.**') },
-    {
-      n: '3',
-      text: T('A long vowel has a letter of its own, {ا}, {و} and {ي}, and so takes no mark.'),
-    },
-    {
-      n: '4',
-      text: T(
-        '{أ} and {إ} are consonants and count among the 28; the long vowel {ا} without hamza is a different letter.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'In the ancient biblical text the long vowels are seldom written; they remain only in pronunciation.',
-      ),
-    },
+    { n: '1', text: T('Dual: {-āni} in the nominative, {-ayni} in the other cases.') },
+    { n: '2', text: T('Masculine plural: {-ūna}, {-īna}. Feminine plural: {-ātun}, {-ātin}.') },
+    { n: '3', text: T('The n of the dual and masculine plural drops before "of".') },
   ],
   notes: [
-    {
-      label: T('Five words, one letter'),
-      text: T(
-        '{كَلِمَةٌ}, {كَلِمَتَانِ}, {كَلِمَتَيْنِ}, {كَلِمَةٍ} and {كَلِمَاتٍ} are five different things written from a single root. The mark does all the work.',
-      ),
-    },
-    {
-      label: T('Why read the marks'),
-      text: T(
-        'Translating without them is like translating Portuguese without accents: {pára} and {para} collapse into one word, and the sense of the verse shifts.',
-      ),
-    },
+    { label: T('Telling {-ayni} from {-īna}'), text: T('Without the signs, both endings are written {ين}. The vowel decides: in {كِتَابَيْنِ} the sound is ay and the n takes i; in {مُؤْمِنِينَ} the sound is ī and the n takes a.') },
   ],
   examples: [
-    { text: 'كَتَبَ', gloss: T('kataba, he wrote; short a in both vowels') },
-    { text: 'كُتُبٌ', gloss: T('kutub, books; short u') },
-    { text: 'بِسْمِ', gloss: T('bis-mi, in the name of; short i') },
-    { text: 'قَلْبٌ', gloss: T('qalb, heart; the consonant carries no vowel') },
-    { text: 'كِتَابٌ', gloss: T('kitāb, book; a long vowel after a short i') },
-    { text: 'نُورٌ', gloss: T('nūr, light; the long vowel written with waw') },
-    { text: 'سَمَاءٌ', gloss: T('samāʾ, heaven; hamza at the end') },
-    { text: 'أَحَدٌ', gloss: T('aḥad, one; hamza at the beginning') },
-    { text: 'هَذَا', gloss: T('hādhā, this; the initial ha') },
+    { text: 'أَبْصَرَ أَخَوَيْنِ', translit: 'abṣara akhawayni', gloss: T('He saw two brothers.') },
+    { text: 'لَا يَقْدِرُ أَحَدٌ أَنْ يَخْدِمَ سَيِّدَيْنِ', translit: 'lā yaqdiru aḥadun an yakhdima sayyidayni', gloss: T('No one can serve two masters.') },
+    { text: 'طُوبَى لِصَانِعِي السَّلَامِ', translit: 'ṭūbā li-ṣāniʿī s-salāmi', gloss: T('Blessed are the peacemakers.') },
+    { text: 'فَعَمِلَ اللهُ النُّورَيْنِ الْعَظِيمَيْنِ', translit: 'fa-ʿamila llāhu n-nūrayni l-ʿaẓīmayni', gloss: T('And God made the two great lights.') },
   ],
   tables: [
-    {
-      caption: T('The four marks'),
-      head: [T('Mark'), T('Name'), T('Position'), T('Example')],
-      rows: [
-        ['فَتْحَة', T('fatha'), T('above'), 'بَ = baT('],
-        [')ضَمَّة', 'dammaT(', T(')above'), 'قُ = quT('],
-        [')كَسْرَة', 'kasraT(', T(')below'), 'بِ = biT('],
-        [')سُكُون', 'sukunT(', T(')above, ovalT('), T(')قْ = q with no vowel')],
-      ],
-    },
-    {
-      caption: T('Short and long'),
-      head: [T('Vowel'), T('Short'), T('Long'), T('Phoneme')],
-      rows: [
-        [T('a'), 'بَ', 'بَا', T('a / aː')],
-        [T('i'), 'بِ', 'بِي', T('i / iː')],
-        [T('u'), 'قُرْ', 'نُور', T('u / uː')],
-      ],
-    },
-    {
-      caption: T('Where each consonant is formed'),
-      head: [T('Group'), T('Letters'), T('Where it is formed')],
-      rows: [
-        [T('lips'), 'ب م و فT(', T(')upper lip against lower lipT(')],
-        [T(')teeth'), 'ث ذT(', T(')the tip comes out between the teethT(')],
-        [T(')mid tongue'), 'ت د س ز رT(', T(')the tip touches the blade of the tongueT(')],
-        [T(')high tongue'), 'ط صT(', T(')the tongue rises to the root of the mouthT(')],
-        [T(')palate'), 'ش ضT(', T(')the tongue closes against the palateT(')],
-        [T(')roof of the mouth'), 'لT(', T(')the tip touches the roofT(')],
-        [T(')throat'), 'أ هT(', T(')the mouth opens and the sound comes freeT(')],
-        [T(')back of the throat'), 'ح خ ع غ ق كT(', T(')the sound comes from deep')],
-      ],
-    },
+    { caption: T('The number endings'), head: [T('Number'), T('Nominative'), T('Accusative and genitive')], rows: [[T('two books'), 'كِتَابَانِ (kitābāni)', 'كِتَابَيْنِ (kitābayni)'], [T('two words'), 'كَلِمَتَانِ (kalimatāni)', 'كَلِمَتَيْنِ (kalimatayni)'], [T('believers (men)'), 'مُؤْمِنُونَ (muʾminūna)', 'مُؤْمِنِينَ (muʾminīna)'], [T('believers (women)'), 'مُؤْمِنَاتٌ (muʾminātun)', 'مُؤْمِنَاتٍ (muʾminātin)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"Two books", as the subject of the sentence, is:'), options: [T('كِتَابَيْنِ'), T('كِتَابَانِ'), T('كُتُبٌ')], answer: 1, explanation: T('The subject calls for {-āni}. {كُتُبٌ} is "books", more than two.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write the plural of {مُؤْمِن} (men), as the subject: ___'), answer: 'مؤمنون', hint: T('The nominative plural ending has ū and n.'), explanation: T('In the nominative the masculine plural ends in {-ūna}: {مُؤْمِنُونَ}.') },
+    { kind: 'choose', prompt: T('Why does {صَانِعِي السَّلَامِ} not end in {-īna}?'), options: [T('Because it is singular'), T('Because another noun follows directly'), T('Because it is feminine')], answer: 1, explanation: T('{صَانِعِينَ} loses its n before {السَّلَامِ}: "makers of peace".') },
+    { kind: 'match', prompt: T('Match the singular with its dual or plural.'), pairs: [{ a: 'كَلِمَة', b: 'كَلِمَات' }, { a: 'مُؤْمِن', b: 'مُؤْمِنُونَ' }, { a: 'كِتَاب', b: 'كِتَابَانِ' }, { a: 'سَمَكَة', b: 'سَمَكَتَانِ' }], answer: [0, 1, 2, 3], explanation: T('{-āt} and {-ūna} are plurals; {-āni} is dual.') },
   ],
 };

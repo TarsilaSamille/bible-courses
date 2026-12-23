@@ -116,11 +116,11 @@
       "id": "ar",
       "lang": "ar",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g68866d8c",
+      "contentVersion": "1.0.0+g6621337a",
       "lessons": 31,
       "file": "courses/ar.json",
-      "bytes": 799804,
-      "sha256": "4e18383c3639a860"
+      "bytes": 530303,
+      "sha256": "a50dea9eaac31336"
     },
     {
       "id": "en",
@@ -156,11 +156,11 @@
       "id": "ko",
       "lang": "ko",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gb6bcd081",
+      "contentVersion": "1.0.0+gefa49f3a",
       "lessons": 31,
       "file": "courses/ko.json",
-      "bytes": 1541368,
-      "sha256": "67fe12710d7b3c76"
+      "bytes": 491383,
+      "sha256": "12e69e816726103d"
     },
     {
       "id": "id",

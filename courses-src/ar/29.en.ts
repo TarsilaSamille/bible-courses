@@ -2,181 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 29,
-  title: T('Augmentatives and diminutives'),
-  subtitle: T('أُفْعِلَ، فَعَّلَ، فُعَيْل، خَبَرَ، أَخْبَرَ'),
-  section: T('Verbs'),
-  body: C(`## The mould that increases
+  title: T('Numbers'),
+  subtitle: T('وَاحِد، اِثْنَان، ثَلَاثَة'),
+  section: T('Noun and sentence'),
+  bibleRef: ['JHN.6.9', 'MAT.14.17', 'MAT.4.2', 'JHN.2.1', 'GEN.1.5'],
+  body: C(`Counting in Arabic calls for attention to gender and to the form of the noun counted.
 
-Two verb forms add intensity, and they add different things. The second, {فَعَّلَ}, says the action is greater or more intense: {كَتَبَ} is to write, {كَتَّبَ} is to dictate, to write aloud for someone else.
+## One and two
 
-The fourth, {أُفْعِلَ}, says the action acquires a recipient. **{خَبَرَ} is to know, and {أَخْبَرَ} is to inform.** The difference between the two is what the verb does with what it knows, and it is a difference no ending of tense or person would express. The same holds in {نَصَرَ} and {أَنْصَرَ}, and in {أَكَلَ} and {أَخَذَ} for oneself.
+{وَاحِد} (wāḥid) is an adjective and comes after: {رَجُلٌ وَاحِدٌ} (rajulun wāḥidun), {كَلِمَةٌ وَاحِدَةٌ} (kalimatun wāḥidatun). For two the dual is enough: {رَجُلَانِ} (rajulāni).
 
-The fourth form is rare in number of roots, which is why the list fits in the head. {أَخْبَرَ}, {أَنْزَلَ}, {أَشْرَكَ}, {أَسْأَلَ}, {أَقْسَمَ}, {أَمَرَ}, {أَكَلَ}, {أَخَذَ}, {أَصْلَحَ}, {أَفْتَى}, {أَعْلَى}. These are verbs of a fixed group, and anyone who knows them recognises the form on the page.
+## From three to ten
 
-## What increases and what diminishes
+The number comes first, and the noun goes into the plural, in the genitive. Gender crosses over: number with {ة} for a masculine noun, without {ة} for a feminine one. {ثَلَاثَةُ رِجَالٍ} (thalāthatu rijālin) "three men", {ثَلَاثُ كَلِمَاتٍ} (thalāthu kalimātin) "three words". What counts is the gender of the singular.
 
-The augmentative has two moulds, the diminutive has one, and all three are predictable.
+## From eleven to ninety-nine
 
-The masculine diminutive is {فُعَيْل}: {رَجُل} gives {رُجَيْلٌ}, {كِتَاب} gives {كُتَيْبٌ}, {جَبَل} gives {جُبَيْلٌ}. The feminine is {فُعِيلَة}: {شَجَرَة} gives {شُجَيْرَةٌ}. **The rule is short and mechanical: the vowel of the mould takes the quality of the vowel of the base, and the consonants stay where they were.**
+The noun stays singular, in {-an}: {أَحَدَ عَشَرَ رَجُلًا} (aḥada ʿashara rajulan) "eleven men", {عِشْرُونَ رَجُلًا} (ʿishrūna rajulan) "twenty men". The unit comes before the ten: {خَمْسَةٌ وَعِشْرُونَ} (khamsatun wa-ʿishrūna) "twenty-five", word for word "five and twenty". The tens end in {-ūna}, or {-īna} outside the nominative.
 
-The augmentative, by contrast, is not predictable from a single mould, and it is the oldest shape in the language. Its eight subdivisions depend on whether the radical is strong, weak or doubled, which is why {فَعَّلَ} turns up in most intensifying verbs with no vowel following any rule.
+## A hundred and a thousand
 
-## The five letters that vanish at the front
+The noun stays singular, in the genitive: {مِائَةُ رَجُلٍ} (miʾatu rajulin), {أَلْفُ رَجُلٍ} (alfu rajulin).
 
-Here is the exception, and it is the prettiest thing the language does to spelling.
+## First, second, third
 
-Five letters can disappear from the front of a word, and what is read is shorter than what is heard. The initial {و} of a verb drops: {وَصَلَ} is written {اُصِلَ} and pronounced without the {و}. The initial {ي} of the derivatives of the tenth form drops: {يَسْتَعِينُ} is written the same way and pronounced {يُسْتَعِينُ}.
-
-The best-known case is {اسْم}. No name in Portuguese helps, because the Arabic word has already lost an old {و}, and what is left is {اسْم} with three consonants where there should be four. **The manuscript hides the letter; the mouth does not.**
-
-The consequence for reading is direct. An ancient text writes {اسْم} and the dictionary looks for a two-letter root; a modern reader writes {إِسْم} and the manuscript seems to have one letter too many. Neither is wrong, and the elision is the trace of a {و} nobody sees.
-
-## Reading criterion
-
-In {أَقْسَمَ اللَّهُ بِالْحَقِّ} there is a fourth form, a preposition and a particle, and the whole clause fits in three words. {أَقْسَمَ} is {قَسَمَ} with the {أ} of the fourth form, and the base verb means "to divide": an oath is a division, what gets divided is the truth, and {بِالْحَقِّ} says by what.
-
-Anyone who renders {أَقْسَمَ} as "divided" got the verb wrong and the etymology right by accident. Anyone who spots the initial {أ} of the fourth form knows the action has a recipient before reading the rest of the clause, and that is what a reader of biblical text is looking for.`),
+{أَوَّل} (awwal) "first", {ثَانٍ} (thānin) "second", {ثَالِث} (thālith) "third", {رَابِع} (rābiʿ) "fourth". They are adjectives and agree with the noun.`),
   vocab: [
-    V('أُفْعِلَ', 'فعل', 'the pattern of the fourth form'),
-    V('فَعَّلَ', 'فعل', 'the pattern of the second form'),
-    V('تَفَعَّلَ', 'فعل', 'the pattern of the fifth form'),
-    V('اِسْتَفْعَلَ', 'فعل', 'the pattern of the tenth form'),
-    V('أَخْبَرَ', 'خبر', 'he informed'),
-    V('خَبَرَ', 'خبر', 'he knew'),
-    V('كَتَّبَ', 'كتب', 'he dictated'),
-    V('أَقْسَمَ', 'قسم', 'he swore'),
-    V('قَسَمَ', 'قسم', 'he divided'),
-    V('رُجَيْلٌ', 'رجل', 'a little man'),
-    V('كُتَيْبٌ', 'كتاب', 'a little book'),
-    V('أَسْمٌ', 'اسم', 'name'),
-    V('وَصَلَ', 'وصل', 'he joined; he arrived'),
-    V('يَسْتَعِينُ', 'عون', 'he asks for help'),
-    V('اسْتَغْفَرَ', 'غفر', 'he asked forgiveness'),
-    V('تَدَرَّبَ', 'درب', 'he trained'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What does {أَخْبَرَ} add to {خَبَرَ}?'),
-    options: [T('Intensity'), T('A recipient'), T('Time'), T('Negation')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the diminutive of {رَجُل}: ___جَيْلٌ'),
-      answer: 'رُ',
-      hint: T('It is the {فُعَيْل} pattern, with the vowel of the base.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match form and sense.'),
-      pairs: [
-        { a: T('أَخْبَرَ'), b: T('he informed') },
-        { a: T('خَبَرَ'), b: T('he knew') },
-        { a: T('كَتَّبَ'), b: T('he dictated') },
-        { a: T('أَقْسَمَ'), b: T('he swore') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which is the regular diminutive of {كِتَاب}?'),
-      options: [T('كُتَيْبٌ'), T('مَكْتُوبٌ'), T('كِتَابَاتٌ'), T('كَتَبَ')],
-      answer: 0,
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {اسْم}, what happened to the root?'),
-      options: [
-        T('It lost a letter at the front'),
-        T('It gained a letter'),
-        T('It lost the vowel'),
-        T('Nothing changed'),
-      ],
-      answer: 0,
-    },
+    V('وَاحِد', 'واحد', '(wāḥid) one'),
+    V('اِثْنَانِ', 'اثنان', '(ithnāni) two'),
+    V('ثَلَاثَة', 'ثلاثة', '(thalātha) three'),
+    V('خَمْسَة', 'خمسة', '(khamsa) five'),
+    V('سَبْعَة', 'سبعة', '(sabʿa) seven'),
+    V('عَشَرَة', 'عشرة', '(ʿashara) ten'),
+    V('أَرْبَعُونَ', 'أربعون', '(arbaʿūna) forty'),
+    V('مِائَة', 'مائة', '(miʾa) a hundred'),
+    V('أَلْف', 'ألف', '(alf) a thousand'),
+    V('رَغِيف', 'رغيف', '(raghīf) loaf'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        '**The fourth form {أُفْعِلَ} adds the idea of doing something to someone else: {خَبَرَ} is to know, {أَخْبَرَ} is to inform.**',
-      ),
-    },
-    {
-      n: '2',
-      text: T('The second form {فَعَّلَ} adds intensity: {كَتَبَ} is to write, {كَتَّبَ} is to dictate.'),
-    },
-    {
-      n: '3',
-      text: T('The fourth form exists in few roots, and the list is short enough to memorise.'),
-    },
-    {
-      n: '4',
-      text: T('The regular diminutive is {فُعَيْل} in the masculine and {فُعِيلَة} in the feminine.'),
-    },
-    {
-      n: '5',
-      text: T(
-        'Five letters can be elided at the start of a word, so what is read is shorter than what is heard.',
-      ),
-    },
+    { n: '1', text: T('3 to 10: noun in the plural, genitive, with crossed gender.') },
+    { n: '2', text: T('11 to 99: noun in the singular, in {-an}.') },
+    { n: '3', text: T('100 and 1000: noun in the singular, genitive.') },
   ],
   notes: [
-    {
-      label: T('Why the {أ} of the fourth form disappears'),
-      text: T(
-        '{أُفْعِلَ} is written without the alif in most texts, and the alif shows only in the shapes where it is needed. The word still sounds with it, and it is the manuscript that saves, not the pronunciation.',
-      ),
-    },
-    {
-      label: T('The letter the text hides'),
-      text: T(
-        'In {اسْم} the manuscript hides a {و} that existed, and in {يَسْتَعِينُ} it hides a {و} nobody pronounces. These are shapes that went through old compositions, and the elision is the trace of a letter that was there.',
-      ),
-    },
+    { label: T('Loaves are masculine'), text: T('In Matthew 14:17 we read {خَمْسَةُ أَرْغِفَةٍ} (khamsatu arghifatin). The singular {رَغِيف} (raghīf) is masculine, so the number has {ة}. The plural {أَرْغِفَة} (arghifa) ends in {ة}, but it is not what decides.') },
   ],
   examples: [
-    { text: 'خَبَرَ', gloss: T('he knew') },
-    { text: 'أَخْبَرَ', gloss: T('he informed; the fourth form gives a recipient') },
-    { text: 'كَتَبَ', gloss: T('he wrote') },
-    { text: 'كَتَّبَ', gloss: T('he dictated; the second form increases') },
-    { text: 'قَسَمَ', gloss: T('he divided') },
-    { text: 'أَقْسَمَ', gloss: T('he swore; the fourth form with {بِـ}') },
-    { text: 'رُجَيْلٌ', gloss: T('a little man; diminutive') },
-    { text: 'كُتَيْبٌ', gloss: T('a little book; diminutive') },
-    { text: 'اسْمٌ', gloss: T('name; with the initial elided') },
+    { text: 'خَمْسَةُ أَرْغِفَةِ شَعِيرٍ وَسَمَكَتَانِ', translit: 'khamsatu arghifati shaʿīrin wa-samakatāni', gloss: T('Five barley loaves and two fish.') },
+    { text: 'صَامَ أَرْبَعِينَ نَهَارًا وَأَرْبَعِينَ لَيْلَةً', translit: 'ṣāma arbaʿīna nahāran wa-arbaʿīna laylatan', gloss: T('He fasted forty days and forty nights.') },
+    { text: 'وَفِي الْيَوْمِ الثَّالِثِ كَانَ عُرْسٌ', translit: 'wa-fī l-yawmi th-thālithi kāna ʿursun', gloss: T('And on the third day there was a wedding.') },
+    { text: 'وَكَانَ مَسَاءٌ وَكَانَ صَبَاحٌ يَوْمًا وَاحِدًا', translit: 'wa-kāna masāʾun wa-kāna ṣabāḥun yawman wāḥidan', gloss: T('And there was evening and there was morning, one day.') },
   ],
   tables: [
-    {
-      caption: T('The forms that increase'),
-      head: [T('Form'), T('Pattern'), T('What it adds'), T('Example')],
-      rows: [
-        [T('II'), 'فَعَّلَ', T('intensity; doing to someone'), 'كَتَّبَ'],
-        [T('IV'), 'أُفْعِلَ', T('doing; giving a recipient'), 'أَخْبَرَ'],
-        [T('V'), 'تَفَعَّلَ', T('doing by degrees'), 'تَدَرَّبَ'],
-        [T('X'), 'اِسْتَفْعَلَ', T('treating something as'), 'اسْتَغْفَرَ'],
-      ],
-    },
-    {
-      caption: T('Augmentative and diminutive'),
-      head: [T('Type'), T('Pattern'), T('Base'), T('Result')],
-      rows: [
-        [T('II augmentative'), 'فَعَّلَ', 'كَتَبَ', 'كَتَّبَ'],
-        [T('IV augmentative'), 'أُفْعِلَ', 'خَبَرَ', 'أَخْبَرَ'],
-        [T('masc. diminutive'), 'فُعَيْل', 'كِتَاب', 'كُتَيْبٌ'],
-        [T('fem. diminutive'), 'فُعِيلَة', 'شَجَرَة', 'شُجَيْرَةٌ'],
-      ],
-    },
-    {
-      caption: T('Elision and its effects'),
-      head: [T('Cause'), T('Written'), T('What is heard'), T('Gloss')],
-      rows: [
-        [T('initial {و} of a verb'), 'وَصَلَ', 'اُصِلَ', T('he arrived')],
-        [T('derived noun'), 'اسْمٌ', 'اِسْمٌ', T('name')],
-        [T('derivative of X'), 'يَسْتَعِينُ', 'يُسْتَعِينُ', T('he asks for help')],
-        [T('derivative of V'), 'تَتَابَعَ', 'تَتَابَعُ', T('one followed another')],
-      ],
-    },
+    { caption: T('One to ten'), head: [T('Number'), T('With a masculine'), T('With a feminine')], rows: [['1', 'رَجُلٌ وَاحِدٌ (rajulun wāḥidun)', 'كَلِمَةٌ وَاحِدَةٌ (kalimatun wāḥidatun)'], ['2', 'رَجُلَانِ (rajulāni)', 'كَلِمَتَانِ (kalimatāni)'], ['3', 'ثَلَاثَةُ رِجَالٍ (thalāthatu rijālin)', 'ثَلَاثُ كَلِمَاتٍ (thalāthu kalimātin)'], ['4', 'أَرْبَعَةُ رِجَالٍ (arbaʿatu rijālin)', 'أَرْبَعُ كَلِمَاتٍ (arbaʿu kalimātin)'], ['5', 'خَمْسَةُ رِجَالٍ (khamsatu rijālin)', 'خَمْسُ كَلِمَاتٍ (khamsu kalimātin)'], ['6', 'سِتَّةُ رِجَالٍ (sittatu rijālin)', 'سِتُّ كَلِمَاتٍ (sittu kalimātin)'], ['7', 'سَبْعَةُ رِجَالٍ (sabʿatu rijālin)', 'سَبْعُ كَلِمَاتٍ (sabʿu kalimātin)'], ['8', 'ثَمَانِيَةُ رِجَالٍ (thamāniyatu rijālin)', 'ثَمَانِي كَلِمَاتٍ (thamānī kalimātin)'], ['9', 'تِسْعَةُ رِجَالٍ (tisʿatu rijālin)', 'تِسْعُ كَلِمَاتٍ (tisʿu kalimātin)'], ['10', 'عَشَرَةُ رِجَالٍ (ʿasharatu rijālin)', 'عَشْرُ كَلِمَاتٍ (ʿashru kalimātin)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you say "seven words"?'), options: [T('سَبْعَةُ كَلِمَاتٍ'), T('سَبْعُ كَلِمَةٍ'), T('سَبْعُ كَلِمَاتٍ')], answer: 2, explanation: T('"Word" is feminine: the number has no {ة}, and the noun goes into the plural.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in "five": "___ رِجَالٍ" ("five men")'), answer: 'خمسة', hint: T('Gender crosses over.'), explanation: T('"Man" is masculine, and the number takes {ة}: {خَمْسَةُ رِجَالٍ}.') },
+    { kind: 'choose', prompt: T('In {أَرْبَعِينَ نَهَارًا} "forty days", what form is "day" in?'), options: [T('plural, in -in'), T('dual'), T('singular, in -an')], answer: 2, explanation: T('From 11 to 99 the noun counted stays in the singular, in the accusative.') },
+    { kind: 'match', prompt: T('Match the number with its meaning.'), pairs: [{ a: 'ثَالِث', b: T('third') }, { a: 'ثَلَاثَة', b: T('three') }, { a: 'مِائَة', b: T('a hundred') }, { a: 'أَلْف', b: T('a thousand') }], answer: [0, 1, 2, 3], explanation: T('{ثَالِث} and {ثَلَاثَة} share a root; the pattern with ā at the start gives the order.') },
   ],
 };

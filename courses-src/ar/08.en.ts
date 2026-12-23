@@ -2,98 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Imperfect, future, and moods'),
-  subtitle: T('Time value depends on context'),
+  title: T('Essential verbs of the story'),
+  subtitle: T('كَانَ، قَالَ، جَاءَ، ذَهَبَ'),
   section: T('The verb'),
-  body: C(`## The imperfect is not "now"
+  bibleRef: ['JHN.1.10', 'GEN.12.4', 'JHN.20.18'],
+  body: C(`Six verbs carry much of the Bible's stories: {كَانَ} (kāna) "he was", {قَالَ} (qāla) "he said", {جَاءَ} (jāʾa) "he came", {ذَهَبَ} (dhahaba) "he went", {رَأَى} (raʾā) "he saw", {صَارَ} (ṣāra) "he became".
 
-The Arabic imperfect has no obligatory present value. It can be habitual — {كَانَ يُضِيءُ النُّورُ} may describe what the light kept doing — or historical, when a past event takes imperfect form for narration. What decides is context, not vocalisation: the ending {ـُ} marks mood, not time.
+## Verbs with ā in the middle
 
-## The moods
+In {كَانَ}, {قَالَ}, {جَاءَ} and {صَارَ} the middle letter of the root is weak and has become ā. Before an ending that starts with a consonant, the long vowel shortens and changes: {كُنْتُ} (kuntu) "I was", {قُلْتُ} (qultu) "I said", {جِئْتُ} (jiʾtu) "I came". In the other forms ā stays: {كَانَتْ} (kānat) "she was", {قَالُوا} (qālū) "they said".
 
-The jussive drops the final vowel: {يَكْتُبْ} is "let him write". The subjunctive usually keeps fatha: {يَكْتُبَ} is "that he write" in a context of wish or command. In {لِيَكُنْ نُورٌ} the jussive follows {لِ} — the particle of command.
+{ذَهَبَ} is regular: {ذَهَبْتُ} (dhahabtu) "I went".
 
-## Negation and future
+## The past of "to be"
 
-{لَمْ} negates the past, {لَنْ} the future, {لا} the present. For the future there is {سَ}-, as in {سَيَكْتُبُ} "he will write", and {سَوْفَ}, which stresses futurity: it adds distance or emphasis. The choice between them changes the tone, not the fact.
+In the present the sentence has no verb: {هُوَ مَلِكٌ} (huwa malikun) "he is a king". In the past {كَانَ} comes in, and what is said of the subject ends in {-an}: {كَانَ مَلِكًا} (kāna malikan) "he was a king".
 
-## Contraction
+## Coming and going
 
-When {لَمْ} meets the jussive or the subjunctive, the two merge: {لَمْ يَكْتُبْ} is "he did not write" with a single focus on the negation. The same happens with {لَمَّا}. The verb then carries the ending of one tense only, which is what usually confuses literal translation.
+The destination takes {إِلَى} (ilā) "to": {جَاءَ إِلَى الْبَيْتِ} (jāʾa ilā l-bayti) "he came to the house". {جَاءَ} brings near; {ذَهَبَ} takes away.
 
-## Reading criterion
+## And then
 
-Identify the negation first ({لَمْ}, {لَنْ}, {لا}), then the tense of the verb that follows, and only then translate. In the original, the position of the negation is what fixes the tense.`),
+{فَ} (fa) attached to the verb links the story: "and then, so".`),
   vocab: [
-    V('يَكْتُبُ', 'كتب', 'he writes'),
-    V('تَكْتُبُ', 'كتب', 'you/she writes'),
-    V('أَكْتُبُ', 'كتب', 'I write'),
-    V('نَكْتُبُ', 'كتب', 'we write'),
-    V('يَكْتُبُونَ', 'كتب', 'they write'),
-    V('سَيَكْتُبُ', 'كتب', 'he will write'),
-    V('سَوْفَ', 'سوف', 'will; later'),
-    V('لَمْ', 'لم', 'not + past'),
-    V('لَنْ', 'لن', 'never; not + future'),
-    V('لِيَكُنْ', 'كان', 'let there be'),
-    V('يَعْمَلُ', 'عمل', 'he does'),
-    V('يَعْلَمُ', 'علم', 'he knows'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What value does {لَمْ يَكْتُبْ} express?'),
-    options: [T('Future'), T('Negative past'), T('Negative present'), T('Doubt')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Form the jussive: يَكْتُبُ → ___'),
-      answer: 'يَكْتُبْ',
-      hint: T('Remove the final short vowel.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which form marks near future?'),
-      options: [T('lanyakutha'), T('sayakutub'), T('lamyaktub'), T('he was writing')],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match marker and time.'),
-      pairs: [
-        { a: T('lam'), b: T('did not write') },
-        { a: T('lan'), b: T('will not write') },
-        { a: T('sa'), b: T('will write') },
-      ],
-      answer: [0, 1, 2],
-    },
+    V('كَانَ', 'كان', '(kāna) he was'),
+    V('قَالَ', 'قال', '(qāla) he said'),
+    V('جَاءَ', 'جاء', '(jāʾa) he came'),
+    V('ذَهَبَ', 'ذهب', '(dhahaba) he went'),
+    V('رَأَى', 'رأى', '(raʾā) he saw'),
+    V('صَارَ', 'صار', '(ṣāra) he became'),
+    V('أَخْبَرَ', 'أخبر', '(akhbara) he told'),
+    V('فَ', 'ف', '(fa) and then, so'),
+    V('كَمَا', 'كما', '(kamā) as'),
+    V('رَجُل', 'رجل', '(rajul) man'),
   ],
   rules: [
-    { n: '1', text: T('The jussive loses the final short vowel: {يَكْتُبُ} → {يَكْتُبْ}.') },
-    { n: '2', text: T('{لَمْ} + jussive gives a negative past: {لَمْ يَكْتُبْ}.') },
-    { n: '3', text: T('{لَنْ} + subjunctive gives emphatic negative future: {لَنْ يَكْتُبَ}.') },
+    { n: '1', text: T('Before {-tu}, {-ta}, {-ti}, {-nā}, ā shortens: {كُنْتُ}, {قُلْتُ}, {جِئْتُ}.') },
+    { n: '2', text: T('"To be" in the present: no verb. In the past: {كَانَ}.') },
+    { n: '3', text: T('"Come to" and "go to" take {إِلَى}.') },
   ],
   notes: [
-    {
-      label: T('Tense'),
-      text: T('Grammatical tense and reference time differ: {كَانَ يَقْرَأُ} can mean “used to read”.'),
-    },
+    { label: T('The colour of the short vowel'), text: T('In {كَانَ} and {قَالَ} the root has {و}, and the short vowel is u: {قُلْتُ}. In {جَاءَ} and {صَارَ} the root has {ي}, and the short vowel is i: {جِئْتُ}.') },
   ],
   examples: [
-    { text: 'كَانَ يُضِيءُ النُّورُ', gloss: T('the light was shining') },
-    { text: 'لِيَكُنْ نُورٌ', gloss: T('let there be light') },
-    { text: 'لَنْ تَمُوتُوا', gloss: T('you shall not die') },
+    { text: 'كَانَ فِي الْعَالَمِ', translit: 'kāna fī l-ʿālami', gloss: T('He was in the world.') },
+    { text: 'فَذَهَبَ أَبْرَامُ كَمَا قَالَ لَهُ الرَّبُّ', translit: 'fa-dhahaba abrāmu kamā qāla lahu r-rabbu', gloss: T('So Abram went, as the Lord had told him.') },
+    { text: 'فَجَاءَتْ مَرْيَمُ الْمَجْدَلِيَّةُ وَأَخْبَرَتِ التَّلَامِيذَ', translit: 'fa-jāʾat maryamu l-majdaliyyatu wa-akhbarati t-talāmīdha', gloss: T('And Mary Magdalene came and told the disciples.') },
   ],
   tables: [
-    {
-      caption: T('Forms of كتب'),
-      head: [T('Type'), T('Form'), T('Typical value')],
-      rows: [
-        ['imperfecto', 'يَكْتُبُ', 'presente; habitual; passado'],
-        ['jussivo', 'لِيَكْتُبْ', 'desejo; finalidade; exhortação'],
-        ['subjuntivo', 'لَنْ يَكْتُبَ', 'fato futuro; resultado'],
-        ['futuro', 'سَيَكْتُبُ', 'ação futura'],
-      ],
-    },
+    { caption: T('The past of the four verbs'), head: [T('Person'), 'كَانَ', 'قَالَ', 'جَاءَ', 'ذَهَبَ'], rows: [[T('he'), 'كَانَ (kāna)', 'قَالَ (qāla)', 'جَاءَ (jāʾa)', 'ذَهَبَ (dhahaba)'], [T('she'), 'كَانَتْ (kānat)', 'قَالَتْ (qālat)', 'جَاءَتْ (jāʾat)', 'ذَهَبَتْ (dhahabat)'], [T('you (man)'), 'كُنْتَ (kunta)', 'قُلْتَ (qulta)', 'جِئْتَ (jiʾta)', 'ذَهَبْتَ (dhahabta)'], [T('I'), 'كُنْتُ (kuntu)', 'قُلْتُ (qultu)', 'جِئْتُ (jiʾtu)', 'ذَهَبْتُ (dhahabtu)'], [T('they'), 'كَانُوا (kānū)', 'قَالُوا (qālū)', 'جَاءُوا (jāʾū)', 'ذَهَبُوا (dhahabū)'], [T('we'), 'كُنَّا (kunnā)', 'قُلْنَا (qulnā)', 'جِئْنَا (jiʾnā)', 'ذَهَبْنَا (dhahabnā)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you say "I said"?'), options: [T('قَالْتُ'), T('قَالَتْ'), T('قُلْتُ')], answer: 2, explanation: T('Before {-tu} ā shortens and becomes u. {قَالَتْ} is "she said".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write "she came" with the verb {جَاءَ}: ___'), answer: 'جاءت', hint: T('The "she" ending starts with a vowel: ā does not change.'), explanation: T('With the ending {-at} the long ā stays: {جَاءَتْ}.') },
+    { kind: 'choose', prompt: T('Which sentence says "he was in the world"?'), options: [T('هُوَ فِي الْعَالَمِ'), T('كُنْتُ فِي الْعَالَمِ'), T('كَانَ فِي الْعَالَمِ')], answer: 2, explanation: T('{هُوَ فِي الْعَالَمِ} is present, "he is"; {كُنْتُ} is "I was".') },
+    { kind: 'match', prompt: T('Match the verb with its meaning.'), pairs: [{ a: 'ذَهَبْتُ', b: T('I went') }, { a: 'جَاءُوا', b: T('they came') }, { a: 'كُنَّا', b: T('we were') }, { a: 'قَالَتْ', b: T('she said') }], answer: [0, 1, 2, 3], explanation: T('In {كُنَّا} the n of the root and the n of the ending meet in a shadda.') },
   ],
 };

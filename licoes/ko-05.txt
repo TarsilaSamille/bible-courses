@@ -1,0 +1,373 @@
+# Leitura: Salmo 23 | Reading: Psalm 23 | Lectura: Salmo 23
+~ 여호와는 나의 목자시니
+@ leit
+% PSA.23.1-6
+<pt
+O salmo está no tom solene da KRV. As peças, porém, são as que você já conhece.
+
+## Versículo 1
+
+{여호와는 나의 목자시니} (yeohowaneun naui mokjasini): {여호와는} é o tema e {목자시니} é {목자} (mokja) «pastor» + «ser» com respeito + {니} (ni), que liga à frase seguinte. {내가 부족함이 없으리로다} (naega bujokami eopseuriroda): {부족함} «falta» é um nome feito de {부족하다} (bujokada) «faltar», e {없으리로다} é {없다} (eopda) no futuro solene. Sentido: «não terei falta».
+
+## Versículo 2
+
+{그가 나를 푸른 초장에 누이시며} (geuga nareul pureun chojange nuisimyeo): {나를} é o objeto e {푸른} «verde» descreve {초장} (chojang) «pasto». {누이시며} é «faz deitar», com respeito, e {-며} (-myeo) quer dizer «e».
+
+## Versículo 3
+
+{의의 길로 인도하시는도다} (uiui gillo indohasineundoda) «guia pelo caminho da justiça». Em {의의}, a primeira sílaba é o nome {의} (ui) «justiça» e a segunda é a partícula «de». {길로} mostra por onde se vai.
+
+## Versículo 4
+
+{주께서 나와 함께 하심이라} (jukkeseo nawa hamkke hasimira) «porque o Senhor está comigo». Até aqui se falava de Deus como «ele»; agora o salmista se dirige a ele e o chama de {주} (ju) «Senhor».
+>
+<en
+The psalm is in the solemn tone of the KRV. The parts, however, are ones you already know.
+
+## Verse 1
+
+{여호와는 나의 목자시니} (yeohowaneun naui mokjasini): {여호와는} is the topic and {목자시니} is {목자} (mokja) "shepherd" + "to be" with respect + {니} (ni), which links to the next clause. {내가 부족함이 없으리로다} (naega bujokami eopseuriroda): {부족함} "lack" is a noun made from {부족하다} (bujokada) "be lacking", and {없으리로다} is {없다} (eopda) in the solemn future. Meaning: "I will have no lack".
+
+## Verse 2
+
+{그가 나를 푸른 초장에 누이시며} (geuga nareul pureun chojange nuisimyeo): {나를} is the object and {푸른} "green" describes {초장} (chojang) "pasture". {누이시며} is "makes lie down", with respect, and {-며} (-myeo) means "and".
+
+## Verse 3
+
+{의의 길로 인도하시는도다} (uiui gillo indohasineundoda) "he guides along the path of righteousness". In {의의}, the first syllable is the noun {의} (ui) "righteousness" and the second is the particle "of". {길로} shows the way along which one goes.
+
+## Verse 4
+
+{주께서 나와 함께 하심이라} (jukkeseo nawa hamkke hasimira) "for the Lord is with me". Until now God was spoken of as "he"; now the psalmist turns to him and calls him {주} (ju) "Lord".
+>
+<es
+El salmo está en el tono solemne de la KRV. Las piezas, sin embargo, son las que ya conoces.
+
+## Versículo 1
+
+{여호와는 나의 목자시니} (yeohowaneun naui mokjasini): {여호와는} es el tema y {목자시니} es {목자} (mokja) «pastor» + «ser» con respeto + {니} (ni), que une con la frase siguiente. {내가 부족함이 없으리로다} (naega bujokami eopseuriroda): {부족함} «falta» es un nombre hecho de {부족하다} (bujokada) «faltar», y {없으리로다} es {없다} (eopda) en el futuro solemne. Sentido: «no tendré falta».
+
+## Versículo 2
+
+{그가 나를 푸른 초장에 누이시며} (geuga nareul pureun chojange nuisimyeo): {나를} es el objeto y {푸른} «verde» describe {초장} (chojang) «pasto». {누이시며} es «hace acostar», con respeto, y {-며} (-myeo) quiere decir «y».
+
+## Versículo 3
+
+{의의 길로 인도하시는도다} (uiui gillo indohasineundoda) «guía por el camino de la justicia». En {의의}, la primera sílaba es el nombre {의} (ui) «justicia» y la segunda es la partícula «de». {길로} muestra por dónde se va.
+
+## Versículo 4
+
+{주께서 나와 함께 하심이라} (jukkeseo nawa hamkke hasimira) «porque el Señor está conmigo». Hasta aquí se hablaba de Dios como «él»; ahora el salmista se dirige a él y lo llama {주} (ju) «Señor».
+>
+v 목자: pastor de ovelhas | shepherd | pastor de ovejas
+v 부족하다: faltar, ser insuficiente | to be lacking | faltar, ser insuficiente
+v 푸르다: ser verde, azul | to be green, blue | ser verde, azul
+v 초장: pasto | pasture | pasto
+v 영혼: alma | soul | alma
+v 의: justiça | righteousness | justicia
+v 인도하다: guiar | to guide | guiar
+v 골짜기: vale | valley | valle
+v 잔: cálice, copo | cup | copa, vaso
+v 영원히: para sempre | forever | para siempre
+r {-시니}: «ser» com respeito + ligação. | {-시니}: "to be" with respect + link. | {-시니}: «ser» con respeto + enlace.
+r {-(으)ㅁ} faz um nome do verbo: {부족함}. | {-(으)ㅁ} makes a noun from the verb: {부족함}. | {-(으)ㅁ} hace un nombre del verbo: {부족함}.
+r {-로다} e {-도다} são finais solenes de afirmação. | {-로다} and {-도다} are solemn endings for statements. | {-로다} y {-도다} son finales solemnes de afirmación.
+n O mesmo versículo em língua de hoje | The same verse in today's language | El mismo versículo en lengua de hoy :: Numa conversa, o versículo 1 poderia ser: {여호와는 제 목자세요. 저는 부족함이 없어요.} (yeohowaneun je mokjaseyo. jeoneun bujokami eopseoyo.) Mudam os finais e o pronome {나} (na), que passa ao humilde {저} (jeo). | In conversation, verse 1 could be: {여호와는 제 목자세요. 저는 부족함이 없어요.} (yeohowaneun je mokjaseyo. jeoneun bujokami eopseoyo.) What changes are the endings and the pronoun {나} (na), which becomes the humble {저} (jeo). | En una conversación, el versículo 1 podría ser: {여호와는 제 목자세요. 저는 부족함이 없어요.} (yeohowaneun je mokjaseyo. jeoneun bujokami eopseoyo.) Cambian los finales y el pronombre {나} (na), que pasa al humilde {저} (jeo).
+x 여호와는 나의 목자시니 [PSA.23.1] :: yeohowaneun naui mokjasini :: Jeová é o meu pastor. | Jehovah is my shepherd. | Jehová es mi pastor.
+x 내 영혼을 소생시키시고 [PSA.23.3] :: nae yeonghoneul sosaengsikisigo :: Ele reanima a minha alma. | He revives my soul. | Él reanima mi alma.
+x 내 잔이 넘치나이다 [PSA.23.5] :: nae jani neomchinaida :: O meu cálice transborda. | My cup overflows. | Mi copa rebosa.
+x 내가 여호와의 집에 영원히 거하리로다 [PSA.23.6] :: naega yeohowaui jibe yeongwonhi geohariroda :: Habitarei para sempre na casa de Jeová. | I will dwell in the house of Jehovah forever. | Habitaré para siempre en la casa de Jehová.
+t Palavras do Salmo 23 em partes | Words of Psalm 23 in parts | Palabras del Salmo 23 por partes
+h Texto | Text | Texto || Partes | Parts | Partes || Sentido | Meaning | Sentido
+- 여호와는 (yeohowaneun) || nome + tema | noun + topic | nombre + tema || Jeová | Jehovah | Jehová
+- 나를 (nareul) || pronome + objeto | pronoun + object | pronombre + objeto || me | me | me
+- 푸른 초장에 (pureun chojange) || adjetivo + nome + {에} | adjective + noun + {에} | adjetivo + nombre + {에} || em pasto verde | in green pasture | en pasto verde
+- 의의 길로 (uiui gillo) || nome + {의} + nome + {로} | noun + {의} + noun + {로} | nombre + {의} + nombre + {로} || pelo caminho da justiça | along the path of righteousness | por el camino de la justicia
+- 주께서 (jukkeseo) || nome + sujeito com respeito | noun + respectful subject | nombre + sujeto con respeto || o Senhor | the Lord | el Señor
+- 잔이 (jani) || nome + sujeito | noun + subject | nombre + sujeto || o cálice | the cup | la copa
+? Em {목자시니} (mokjasini), o que {시} mostra? | In {목자시니} (mokjasini), what does {시} show? | En {목자시니} (mokjasini), ¿qué muestra {시}? :: respeito a Jeová | respect for Jehovah | respeto a Jehová ;; tempo passado | past tense | tiempo pasado ;; negação | negation | negación :: É a peça de respeito {-시-} (-si-), unida ao verbo «ser». | It is the respectful piece {-시-} (-si-), joined to the verb "to be". | Es la pieza de respeto {-시-} (-si-), unida al verbo «ser».
+_ Escreva «cálice» com a partícula de sujeito, como no versículo 5: 내 ___ 넘치나이다. | Write "cup" with the subject particle, as in verse 5: 내 ___ 넘치나이다. | Escribe «copa» con la partícula de sujeto, como en el versículo 5: 내 ___ 넘치나이다. :: 잔이 :: O nome é {잔} (jan), com consoante final. | The noun is {잔} (jan), with a final consonant. | El nombre es {잔} (jan), con consonante final. :: Depois de consoante, o sujeito leva {이} (i): {잔이} (jani). | After a consonant, the subject takes {이} (i): {잔이} (jani). | Tras consonante, el sujeto lleva {이} (i): {잔이} (jani).
+? Em {의의 길} (uiui gil), o que é a segunda sílaba {의}? | In {의의 길} (uiui gil), what is the second syllable {의}? | En {의의 길} (uiui gil), ¿qué es la segunda sílaba {의}? :: a partícula «de» | the particle "of" | la partícula «de» ;; o nome «justiça» | the noun "righteousness" | el nombre «justicia» ;; um final de verbo | a verb ending | un final de verbo :: A primeira é o nome «justiça»; a segunda o liga a {길} (gil) «caminho». | The first is the noun "righteousness"; the second links it to {길} (gil) "path". | La primera es el nombre «justicia»; la segunda lo une a {길} (gil) «camino».
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 목자 = pastor | shepherd | pastor ;; 초장 = pasto | pasture | pasto ;; 영혼 = alma | soul | alma ;; 골짜기 = vale | valley | valle :: As quatro aparecem nos versículos 1 a 4. | All four appear in verses 1 to 4. | Las cuatro aparecen en los versículos 1 a 4.
+
+# Tema ou sujeito: {은/는} e {이/가} | Topic or subject: {은/는} and {이/가} | Tema o sujeto: {은/는} e {이/가}
+~ 말씀이 계시니라 … 말씀은
+@ part
+% JHN.1.1, JHN.15.5, 1CO.13.4
+<pt
+As duas partículas podem cair no mesmo nome. A diferença está no que é novo na frase.
+
+## Apresentar: i, ga
+
+{이/가} (i/ga) apresenta algo novo ou responde a «quem?» e «o quê?»: {누가 왔어요?} (nuga wasseoyo?) «quem veio?», {친구가 왔어요} (chinguga wasseoyo) «foi o amigo que veio». A novidade está no sujeito.
+
+## Falar sobre: eun, neun
+
+{은/는} (eun/neun) toma algo já conhecido e diz alguma coisa sobre ele: {친구는 학생이에요} (chinguneun haksaengieyo) «o meu amigo é estudante». A novidade está no que vem depois.
+
+## João 1.1 mostra as duas
+
+Primeiro, {태초에 말씀이 계시니라} (taechoe malsseumi gyesinira): a Palavra entra em cena com {이}. No fim do versículo, {이 말씀은 곧 하나님이시니라} (i malsseumeun got hananimisinira): ela já é conhecida, e o texto diz quem ela é, com {은}.
+
+## Contraste
+
+{은/는} também opõe duas coisas: {빵은 있지만 물은 없어요} (ppangeun itjiman mureun eopseoyo) «pão há, mas água não».
+
+## Dentro de uma descrição
+
+Na frase que descreve um nome, o sujeito leva {이/가}: {제가 읽는 책} (jega ingneun chaek) «o livro que eu leio».
+>
+<en
+The two particles can fall on the same noun. The difference lies in what is new in the sentence.
+
+## Introducing: i, ga
+
+{이/가} (i/ga) introduces something new or answers "who?" and "what?": {누가 왔어요?} (nuga wasseoyo?) "who came?", {친구가 왔어요} (chinguga wasseoyo) "it was my friend who came". The news is in the subject.
+
+## Talking about: eun, neun
+
+{은/는} (eun/neun) takes something already known and says something about it: {친구는 학생이에요} (chinguneun haksaengieyo) "my friend is a student". The news is in what follows.
+
+## John 1:1 shows both
+
+First, {태초에 말씀이 계시니라} (taechoe malsseumi gyesinira): the Word comes on stage with {이}. At the end of the verse, {이 말씀은 곧 하나님이시니라} (i malsseumeun got hananimisinira): it is already known, and the text says who it is, with {은}.
+
+## Contrast
+
+{은/는} also sets two things against each other: {빵은 있지만 물은 없어요} (ppangeun itjiman mureun eopseoyo) "there is bread, but there is no water".
+
+## Inside a description
+
+In a clause that describes a noun, the subject takes {이/가}: {제가 읽는 책} (jega ingneun chaek) "the book that I am reading".
+>
+<es
+Las dos partículas pueden caer en el mismo nombre. La diferencia está en lo que es nuevo en la frase.
+
+## Presentar: i, ga
+
+{이/가} (i/ga) presenta algo nuevo o responde a «¿quién?» y «¿qué?»: {누가 왔어요?} (nuga wasseoyo?) «¿quién vino?», {친구가 왔어요} (chinguga wasseoyo) «fue el amigo quien vino». La novedad está en el sujeto.
+
+## Hablar sobre: eun, neun
+
+{은/는} (eun/neun) toma algo ya conocido y dice algo sobre ello: {친구는 학생이에요} (chinguneun haksaengieyo) «mi amigo es estudiante». La novedad está en lo que sigue.
+
+## Juan 1.1 muestra las dos
+
+Primero, {태초에 말씀이 계시니라} (taechoe malsseumi gyesinira): la Palabra entra en escena con {이}. Al final del versículo, {이 말씀은 곧 하나님이시니라} (i malsseumeun got hananimisinira): ya es conocida, y el texto dice quién es, con {은}.
+
+## Contraste
+
+{은/는} también opone dos cosas: {빵은 있지만 물은 없어요} (ppangeun itjiman mureun eopseoyo) «pan hay, pero agua no».
+
+## Dentro de una descripción
+
+En la frase que describe un nombre, el sujeto lleva {이/가}: {제가 읽는 책} (jega ingneun chaek) «el libro que leo».
+>
+v 학생: estudante | student | estudiante
+v 포도나무: videira | grapevine | vid
+v 가지: ramo | branch | rama
+v 곧: ou seja; logo | namely; soon | es decir; pronto
+v 오래: por muito tempo | for a long time | mucho tiempo
+v 온유하다: ser manso, bondoso | to be gentle, kind | ser manso, bondadoso
+v 계시다: estar (com respeito) | to be (respectful) | estar (con respeto)
+v 형제: irmão, irmãos | brother, brothers | hermano, hermanos
+v 이야기: história, conversa | story, talk | historia, conversación
+v 알다: saber, conhecer | to know | saber, conocer
+r {이/가}: o novo está no sujeito. | {이/가}: the news is in the subject. | {이/가}: lo nuevo está en el sujeto.
+r {은/는}: o novo está no que se diz depois. | {은/는}: the news is in what is said next. | {은/는}: lo nuevo está en lo que se dice después.
+r {은/는} também marca contraste entre duas coisas. | {은/는} also marks contrast between two things. | {은/는} también marca contraste entre dos cosas.
+n Apresentar-se | Introducing yourself | Presentarse :: Ao dizer quem você é, use o tema: {저는 학생이에요} (jeoneun haksaengieyo) «sou estudante». {제가 학생이에요} (jega haksaengieyo) responde a outra pergunta: «quem aqui é o estudante?». | When you say who you are, use the topic: {저는 학생이에요} (jeoneun haksaengieyo) "I am a student". {제가 학생이에요} (jega haksaengieyo) answers another question: "who here is the student?". | Al decir quién eres, usa el tema: {저는 학생이에요} (jeoneun haksaengieyo) «soy estudiante». {제가 학생이에요} (jega haksaengieyo) responde a otra pregunta: «¿quién de aquí es el estudiante?».
+x 태초에 말씀이 계시니라 [JHN.1.1] :: taechoe malsseumi gyesinira :: No princípio estava a Palavra. | In the beginning was the Word. | En el principio estaba la Palabra.
+x 이 말씀은 곧 하나님이시니라 [JHN.1.1] :: i malsseumeun got hananimisinira :: Esta Palavra era Deus. | This Word was God. | Esta Palabra era Dios.
+x 나는 포도나무요 너희는 가지니 [JHN.15.5] :: naneun podonamuyo neohuineun gajini :: Eu sou a videira, e vocês são os ramos. | I am the vine, and you are the branches. | Yo soy la vid, y vosotros sois las ramas.
+t Quando usar cada uma | When to use each one | Cuándo usar cada una
+h Situação | Situation | Situación || Partícula | Particle | Partícula || Exemplo | Example | Ejemplo
+- resposta a «quem?» | answer to "who?" | respuesta a «¿quién?» || 이/가 || 제가 했어요 (jega haesseoyo)
+- algo novo em cena | something new on stage | algo nuevo en escena || 이/가 || 비가 와요 (biga wayo)
+- falar do que já se conhece | talking about what is known | hablar de lo ya conocido || 은/는 || 저는 학생이에요 (jeoneun haksaengieyo)
+- contraste | contrast | contraste || 은/는 || 빵은 있지만 물은 없어요 (ppangeun itjiman mureun eopseoyo)
+- sujeito dentro de uma descrição | subject inside a description | sujeto dentro de una descripción || 이/가 || 제가 읽는 책 (jega ingneun chaek)
+? Alguém pergunta «quem fez isto?». Você responde: | Someone asks "who did this?". You answer: | Alguien pregunta «¿quién hizo esto?». Respondes: :: 제가 했어요 ;; 저는 했어요 ;; 저를 했어요 :: A resposta a «quem?» é a novidade, e por isso leva {가}. | The answer to "who?" is the news, so it takes {가}. | La respuesta a «¿quién?» es la novedad, por eso lleva {가}.
+_ Escreva «água» com a partícula de contraste: 빵은 있지만 ___ 없어요. («Pão há, mas água não.») | Write "water" with the particle of contrast: 빵은 있지만 ___ 없어요. ("There is bread, but no water.") | Escribe «agua» con la partícula de contraste: 빵은 있지만 ___ 없어요. («Pan hay, pero agua no.») :: 물은 :: Use a mesma partícula que está em {빵은} (ppangeun). | Use the same particle as in {빵은} (ppangeun). | Usa la misma partícula que está en {빵은} (ppangeun). :: {은} nos dois nomes põe pão e água em contraste. | {은} on both nouns sets bread and water in contrast. | {은} en los dos nombres pone pan y agua en contraste.
+? Em João 1.1, por que {말씀} aparece no fim com {은}? | In John 1:1, why does {말씀} appear at the end with {은}? | En Juan 1.1, ¿por qué {말씀} aparece al final con {은}? :: porque já foi apresentado | because it has already been introduced | porque ya fue presentado ;; porque termina em vogal | because it ends in a vowel | porque termina en vocal ;; porque é objeto | because it is an object | porque es objeto :: {말씀} (malsseum) entrou com {이}; depois, já conhecido, vira tema com {은}. | {말씀} (malsseum) came in with {이}; afterwards, already known, it becomes the topic with {은}. | {말씀} (malsseum) entró con {이}; después, ya conocido, pasa a tema con {은}.
+& Ligue a frase à situação. | Match the sentence with the situation. | Une la frase con la situación. :: 저는 학생이에요 = você se apresenta | you introduce yourself | te presentas ;; 제가 학생이에요 = você responde a «quem é o estudante?» | you answer "who is the student?" | respondes a «¿quién es el estudiante?» ;; 학생이 와요 = você avisa que alguém chega | you announce that someone is coming | avisas que alguien llega :: {는} fala de você; {가} e {이} apontam quem é ou quem vem. | {는} talks about you; {가} and {이} point out who it is or who is coming. | {는} habla de ti; {가} e {이} señalan quién es o quién viene.
+
+# Lugar, destino e pessoa: {에}, {에서}, {에게} | Place, destination and person: {에}, {에서}, {에게} | Lugar, destino y persona: {에}, {에서}, {에게}
+~ 집에, 집에서, 친구에게
+@ part
+% MAT.6.10, JHN.2.1, PSA.136.1
+<pt
+O português usa «em», «a» e «de». O coreano escolhe a partícula olhando para o verbo e para o nome: lugar ou pessoa?
+
+## Estar e ir: e
+
+{에} (e) marca onde algo está, para onde se vai e quando: {집에 있어요} (jibe isseoyo) «está em casa», {교회에 가요} (gyohoee gayo) «vai à igreja», {아침에} (achime) «de manhã».
+
+## Agir e partir: eseo
+
+{에서} (eseo) marca onde a ação acontece e de onde se vem: {집에서 읽어요} (jibeseo ilgeoyo) «lê em casa», {한국에서 왔어요} (hangugeseo wasseoyo) «veio da Coreia». Compare: com {있다} (itda) «estar», {에}; com {읽다} (ikda) «ler», {에서}.
+
+## Para alguém: ege, hante, kke
+
+Para pessoas e animais, «a, para» é {에게} (ege) na escrita e {한테} (hante) na fala: {친구에게 줘요} (chinguege jwoyo) «dou ao amigo». Para quem se respeita, {께} (kke): {하나님께 기도해요} (hananimkke gidohaeyo) «oro a Deus».
+
+## De alguém: egeseo
+
+«Receber de alguém» usa {에게서} (egeseo) ou {한테서} (hanteseo): {친구에게서 들었어요} (chinguegeseo deureosseoyo) «ouvi do amigo». Com respeito, também {께} (kke).
+>
+<en
+English uses "in", "to" and "from". Korean chooses the particle by looking at the verb and the noun: is it a place or a person?
+
+## Being and going: e
+
+{에} (e) marks where something is, where one is going and when: {집에 있어요} (jibe isseoyo) "is at home", {교회에 가요} (gyohoee gayo) "goes to church", {아침에} (achime) "in the morning".
+
+## Acting and leaving: eseo
+
+{에서} (eseo) marks where the action happens and where one comes from: {집에서 읽어요} (jibeseo ilgeoyo) "reads at home", {한국에서 왔어요} (hangugeseo wasseoyo) "came from Korea". Compare: with {있다} (itda) "be", {에}; with {읽다} (ikda) "read", {에서}.
+
+## To someone: ege, hante, kke
+
+For people and animals, "to" is {에게} (ege) in writing and {한테} (hante) in speech: {친구에게 줘요} (chinguege jwoyo) "I give it to my friend". For someone you respect, {께} (kke): {하나님께 기도해요} (hananimkke gidohaeyo) "I pray to God".
+
+## From someone: egeseo
+
+"Receive from someone" uses {에게서} (egeseo) or {한테서} (hanteseo): {친구에게서 들었어요} (chinguegeseo deureosseoyo) "I heard it from a friend". With respect, {께} (kke) is used here too.
+>
+<es
+El español usa «en», «a» y «de». El coreano elige la partícula mirando el verbo y el nombre: ¿lugar o persona?
+
+## Estar e ir: e
+
+{에} (e) marca dónde está algo, adónde se va y cuándo: {집에 있어요} (jibe isseoyo) «está en casa», {교회에 가요} (gyohoee gayo) «va a la iglesia», {아침에} (achime) «por la mañana».
+
+## Actuar y partir: eseo
+
+{에서} (eseo) marca dónde ocurre la acción y de dónde se viene: {집에서 읽어요} (jibeseo ilgeoyo) «lee en casa», {한국에서 왔어요} (hangugeseo wasseoyo) «vino de Corea». Compara: con {있다} (itda) «estar», {에}; con {읽다} (ikda) «leer», {에서}.
+
+## A alguien: ege, hante, kke
+
+Para personas y animales, «a» es {에게} (ege) en la escritura y {한테} (hante) en el habla: {친구에게 줘요} (chinguege jwoyo) «le doy al amigo». Para quien se respeta, {께} (kke): {하나님께 기도해요} (hananimkke gidohaeyo) «oro a Dios».
+
+## De alguien: egeseo
+
+«Recibir de alguien» usa {에게서} (egeseo) o {한테서} (hanteseo): {친구에게서 들었어요} (chinguegeseo deureosseoyo) «lo oí del amigo». Con respeto, también {께} (kke).
+>
+v 에: em, a (lugar, tempo) | at, to (place, time) | en, a (lugar, tiempo)
+v 에서: em (ação); de (origem) | at (action); from (origin) | en (acción); de (origen)
+v 에게: a, para (pessoa) | to (person) | a, para (persona)
+v 한테: a, para (pessoa, na fala) | to (person, in speech) | a, para (persona, en el habla)
+v 께: a, para (com respeito) | to (respectful) | a, para (con respeto)
+v 한국: Coreia | Korea | Corea
+v 받다: receber | to receive | recibir
+v 감사하다: agradecer | to thank, to give thanks | agradecer
+v 뜻: vontade; sentido | will; meaning | voluntad; sentido
+v 혼인: casamento | wedding, marriage | boda, matrimonio
+r {에}: estar, ir, tempo. {에서}: ação, origem. | {에}: being, going, time. {에서}: action, origin. | {에}: estar, ir, tiempo. {에서}: acción, origen.
+r Para pessoas: {에게} (escrita), {한테} (fala), {께} (respeito). | For people: {에게} (writing), {한테} (speech), {께} (respect). | Para personas: {에게} (escritura), {한테} (habla), {께} (respeto).
+r De uma pessoa: {에게서}, {한테서}. | From a person: {에게서}, {한테서}. | De una persona: {에게서}, {한테서}.
+n Tempo sem partícula | Time without a particle | Tiempo sin partícula :: {오늘} (oneul), {어제} (eoje), {내일} (naeil) e {지금} (jigeum) não levam {에} (e). Já dias, horas e partes do dia levam: {세 시에} (se sie) «às três». | {오늘} (oneul), {어제} (eoje), {내일} (naeil) and {지금} (jigeum) do not take {에} (e). Days, hours and parts of the day do: {세 시에} (se sie) "at three". | {오늘} (oneul), {어제} (eoje), {내일} (naeil) y {지금} (jigeum) no llevan {에} (e). Los días, las horas y las partes del día sí: {세 시에} (se sie) «a las tres».
+x 뜻이 하늘에서 이룬 것 같이 땅에서도 이루어지이다 [MAT.6.10] :: tteusi haneureseo irun geot gachi ttangeseodo irueojiida :: Seja feita a tua vontade, como no céu, também na terra. | May your will be done on earth also, as in heaven. | Hágase tu voluntad, como en el cielo, también en la tierra.
+x 갈릴리 가나에 혼인이 있어 [JHN.2.1] :: gallilli ganae honini isseo :: Houve um casamento em Caná da Galileia. | There was a wedding in Cana of Galilee. | Hubo una boda en Caná de Galilea.
+x 여호와께 감사하라 [PSA.136.1] :: yeohowakke gamsahara :: Dai graças a Jeová. | Give thanks to Jehovah. | Dad gracias a Jehová.
+t Qual partícula usar | Which particle to use | Qué partícula usar
+h Relação | Relation | Relación || Lugar | Place | Lugar || Pessoa | Person | Persona
+- estar em, estar com | be at, be with | estar en, estar con || 집에 있어요 (jibe isseoyo) || 친구에게 있어요 (chinguege isseoyo)
+- ir a, dar a | go to, give to | ir a, dar a || 집에 가요 (jibe gayo) || 친구에게 줘요 (chinguege jwoyo)
+- agir em | act at | actuar en || 집에서 읽어요 (jibeseo ilgeoyo) || não se usa | not used | no se usa
+- vir de, ouvir de | come from, hear from | venir de, oír de || 집에서 왔어요 (jibeseo wasseoyo) || 친구에게서 들었어요 (chinguegeseo deureosseoyo)
+? «Estudo na escola» é: | "I study at school" is: | «Estudio en la escuela» es: :: 학교에서 공부해요 ;; 학교에 공부해요 ;; 학교에게 공부해요 :: Estudar é uma ação, e o lugar da ação leva {에서} (eseo). | Studying is an action, and the place of an action takes {에서} (eseo). | Estudiar es una acción, y el lugar de la acción lleva {에서} (eseo).
+_ Escreva «Deus» com a partícula de respeito que quer dizer «a»: ___ 기도해요. («Oro a Deus.») | Write "God" with the respectful particle that means "to": ___ 기도해요. ("I pray to God.") | Escribe «Dios» con la partícula de respeto que quiere decir «a»: ___ 기도해요. («Oro a Dios.») :: 하나님께 ;; 하느님께 :: Não é {에게} (ege), e sim a forma para quem se respeita. | It is not {에게} (ege) but the form for someone you respect. | No es {에게} (ege), sino la forma para quien se respeta. :: {께} (kke) faz o papel de {에게} (ege) quando a pessoa merece respeito: {하나님께} (hananimkke). | {께} (kke) plays the role of {에게} (ege) when the person is owed respect: {하나님께} (hananimkke). | {께} (kke) hace el papel de {에게} (ege) cuando la persona merece respeto: {하나님께} (hananimkke).
+? Por que se diz {집에 있어요} (jibe isseoyo), com {에}? | Why do we say {집에 있어요} (jibe isseoyo), with {에}? | ¿Por qué se dice {집에 있어요} (jibe isseoyo), con {에}? :: {있다} diz onde se está | {있다} says where one is | {있다} dice dónde se está ;; {집} termina em consoante | {집} ends in a consonant | {집} termina en consonante ;; {집} é uma pessoa | {집} is a person | {집} es una persona :: Com {있다} (itda), o lugar leva {에}; {에서} fica para as ações. {에} não muda conforme o som final. | With {있다} (itda), the place takes {에}; {에서} is for actions. {에} does not change with the final sound. | Con {있다} (itda), el lugar lleva {에}; {에서} queda para las acciones. {에} no cambia según el sonido final.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: 교회에 가요 = vai à igreja | goes to church | va a la iglesia ;; 교회에서 와요 = vem da igreja | comes from church | viene de la iglesia ;; 친구에게 줘요 = dá ao amigo | gives to a friend | da al amigo ;; 친구에게서 들어요 = ouve do amigo | hears from a friend | oye del amigo :: A partícula e o verbo juntos dão a direção. | The particle and the verb together give the direction. | La partícula y el verbo juntos dan la dirección.
+
+# Caminho, meio e limites: {로}, {부터}, {까지} | Way, means and limits: {로}, {부터}, {까지} | Camino, medio y límites: {로}, {부터}, {까지}
+~ 길로, 떡으로, 지금부터 영원까지
+@ part
+% PSA.23.3, PSA.121.8, MAT.4.4
+<pt
+Estas partículas mostram por onde, com quê, desde onde e até onde.
+
+## A forma de ro
+
+Depois de vogal e de {ㄹ} (l) usa-se {로} (ro); depois das outras consoantes, {으로} (euro): {학교로} (hakgyoro), {길로} (gillo), {집으로} (jibeuro).
+
+## Direção e caminho
+
+{집으로 가요} (jibeuro gayo) «vou em direção à casa». É parecido com {집에 가요} (jibe gayo), mas destaca o rumo. No Salmo 23.3, {의의 길로} (uiui gillo) é «pelo caminho da justiça».
+
+## Meio e matéria
+
+{로} mostra também com que se faz algo: {한국어로 말해요} (hangugeoro malhaeyo) «falo em coreano», {버스로 가요} (beoseuro gayo) «vou de ônibus».
+
+## Desde e até
+
+{부터} (buteo) marca o começo e {까지} (kkaji) marca o fim: {아침부터 밤까지} (achimbuteo bamkkaji) «da manhã até a noite». As duas também andam sozinhas: {내일까지} (naeilkkaji) «até amanhã». Quando se trata de dois lugares, o ponto de partida costuma levar {에서} (eseo): {집에서 학교까지} (jibeseo hakgyokkaji) «de casa até a escola».
+>
+<en
+These particles show along which way, with what, from where and up to where.
+
+## The form of ro
+
+After a vowel and after {ㄹ} (l) use {로} (ro); after the other consonants, {으로} (euro): {학교로} (hakgyoro), {길로} (gillo), {집으로} (jibeuro).
+
+## Direction and way
+
+{집으로 가요} (jibeuro gayo) "I am heading home". It is close to {집에 가요} (jibe gayo), but stresses the direction. In Psalm 23:3, {의의 길로} (uiui gillo) is "along the path of righteousness".
+
+## Means and material
+
+{로} also shows what something is done with: {한국어로 말해요} (hangugeoro malhaeyo) "I speak in Korean", {버스로 가요} (beoseuro gayo) "I go by bus".
+
+## From and until
+
+{부터} (buteo) marks the start and {까지} (kkaji) marks the end: {아침부터 밤까지} (achimbuteo bamkkaji) "from morning until night". Each can also be used alone: {내일까지} (naeilkkaji) "until tomorrow". Between two places, the starting point usually takes {에서} (eseo): {집에서 학교까지} (jibeseo hakgyokkaji) "from home to school".
+>
+<es
+Estas partículas muestran por dónde, con qué, desde dónde y hasta dónde.
+
+## La forma de ro
+
+Tras vocal y tras {ㄹ} (l) se usa {로} (ro); tras las otras consonantes, {으로} (euro): {학교로} (hakgyoro), {길로} (gillo), {집으로} (jibeuro).
+
+## Dirección y camino
+
+{집으로 가요} (jibeuro gayo) «voy hacia casa». Se parece a {집에 가요} (jibe gayo), pero destaca el rumbo. En el Salmo 23.3, {의의 길로} (uiui gillo) es «por el camino de la justicia».
+
+## Medio y materia
+
+{로} muestra también con qué se hace algo: {한국어로 말해요} (hangugeoro malhaeyo) «hablo en coreano», {버스로 가요} (beoseuro gayo) «voy en autobús».
+
+## Desde y hasta
+
+{부터} (buteo) marca el comienzo y {까지} (kkaji) marca el final: {아침부터 밤까지} (achimbuteo bamkkaji) «de la mañana a la noche». Las dos también van solas: {내일까지} (naeilkkaji) «hasta mañana». Cuando se trata de dos lugares, el punto de partida suele llevar {에서} (eseo): {집에서 학교까지} (jibeseo hakgyokkaji) «de casa a la escuela».
+>
+v 로: por, com, para (rumo) | along, by, toward | por, con, hacia
+v 부터: desde, a partir de | from, starting at | desde, a partir de
+v 까지: até | until, up to | hasta
+v 밤: noite | night | noche
+v 버스: ônibus | bus | autobús
+v 처음: começo | beginning | comienzo
+v 끝: fim | end | fin
+v 영원: eternidade | eternity | eternidad
+v 지키다: guardar | to keep, to guard | guardar
+v 살다: viver, morar | to live | vivir
+r {로} depois de vogal e de {ㄹ} (l); {으로} depois das outras consoantes. | {로} after a vowel and after {ㄹ} (l); {으로} after the other consonants. | {로} tras vocal y tras {ㄹ} (l); {으로} tras las otras consonantes.
+r {로}: rumo, caminho, meio. | {로}: direction, way, means. | {로}: rumbo, camino, medio.
+r {부터}: começo. {까지}: fim. Cada uma pode vir sozinha. | {부터}: start. {까지}: end. Each can be used alone. | {부터}: comienzo. {까지}: final. Cada una puede ir sola.
+n Por meio de Jesus | Through Jesus | Por medio de Jesús :: Em João 14.6, {나로 말미암지 않고는} (naro malmiamji ankoneun) quer dizer «a não ser por mim». {로 말미암다} (ro malmiamda) é uma expressão da Bíblia antiga: «por meio de, por causa de». Hoje se diz {나를 통해} (nareul tonghae) «por meio de mim». | In John 14:6, {나로 말미암지 않고는} (naro malmiamji ankoneun) means "except through me". {로 말미암다} (ro malmiamda) is an expression of the older Bible: "by means of, because of". Today people say {나를 통해} (nareul tonghae) "through me". | En Juan 14.6, {나로 말미암지 않고는} (naro malmiamji ankoneun) quiere decir «si no es por mí». {로 말미암다} (ro malmiamda) es una expresión de la Biblia antigua: «por medio de, a causa de». Hoy se dice {나를 통해} (nareul tonghae) «por medio de mí».
+x 의의 길로 인도하시는도다 [PSA.23.3] :: uiui gillo indohasineundoda :: Guia-me pelo caminho da justiça. | He guides me along the path of righteousness. | Me guía por el camino de la justicia.
+x 지금부터 영원까지 지키시리로다 [PSA.121.8] :: jigeumbuteo yeongwonkkaji jikisiriroda :: Guardará desde agora e para sempre. | He will keep watch from now until forever. | Guardará desde ahora y para siempre.
+x 사람이 떡으로만 살것이 아니요 [MAT.4.4] :: sarami tteogeuroman salgeosi aniyo :: O homem não viverá só de pão. | Man shall not live by bread alone. | No solo de pan vivirá el hombre.
+x 우리는 한국어로 기도해요. :: urineun hangugeoro gidohaeyo. :: Nós oramos em coreano. | We pray in Korean. | Nosotros oramos en coreano.
+t Usos das três partículas | Uses of the three particles | Usos de las tres partículas
+h Ideia | Idea | Idea || Partícula | Particle | Partícula || Exemplo | Example | Ejemplo
+- rumo | direction | rumbo || (으)로 || 집으로 (jibeuro)
+- caminho | way | camino || (으)로 || 이 길로 (i gillo)
+- meio | means | medio || (으)로 || 버스로 (beoseuro)
+- começo | start | comienzo || 부터 || 처음부터 (cheoeumbuteo)
+- fim | end | final || 까지 || 끝까지 (kkeutkkaji)
+? Qual é a forma certa com {길} (gil) «caminho»? | Which form is right with {길} (gil) "way"? | ¿Cuál es la forma correcta con {길} (gil) «camino»? :: 길로 ;; 길으로 ;; 길까로 :: Depois de {ㄹ} (l) usa-se {로} (ro), como depois de vogal. | After {ㄹ} (l), {로} (ro) is used, as after a vowel. | Tras {ㄹ} (l) se usa {로} (ro), como tras vocal.
+_ Escreva «manhã» com a partícula que marca o começo: ___ 밤까지. («Da manhã até a noite.») | Write "morning" with the particle that marks the start: ___ 밤까지. ("From morning until night.") | Escribe «mañana» (parte del día) con la partícula que marca el comienzo: ___ 밤까지. («De la mañana a la noche.») :: 아침부터 :: O nome é {아침} (achim); é uma extensão de tempo. | The noun is {아침} (achim); this is a stretch of time. | El nombre es {아침} (achim); es una extensión de tiempo. :: {부터} (buteo) marca o começo e {까지} (kkaji) marca o fim. | {부터} (buteo) marks the start and {까지} (kkaji) marks the end. | {부터} (buteo) marca el comienzo y {까지} (kkaji) marca el final.
+? Em {버스로 가요} (beoseuro gayo), o que {로} mostra? | In {버스로 가요} (beoseuro gayo), what does {로} show? | En {버스로 가요} (beoseuro gayo), ¿qué muestra {로}? :: o meio de transporte | the means of transport | el medio de transporte ;; o ponto final | the end point | el punto final ;; o dono | the owner | el dueño :: {로} com um veículo diz como se vai. | {로} with a vehicle says how one goes. | {로} con un vehículo dice cómo se va.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: 내일부터 = a partir de amanhã | from tomorrow on | a partir de mañana ;; 내일까지 = até amanhã | until tomorrow | hasta mañana ;; 한국어로 = em coreano | in Korean | en coreano ;; 집으로 = em direção à casa | toward home | hacia casa :: {부터} (buteo) abre, {까지} (kkaji) fecha e {로} (ro) mostra meio ou rumo. | {부터} (buteo) opens, {까지} (kkaji) closes, and {로} (ro) shows means or direction. | {부터} (buteo) abre, {까지} (kkaji) cierra y {로} (ro) muestra medio o rumbo.

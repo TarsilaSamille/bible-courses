@@ -2,237 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
-  section: T('Sintaxis'),
-  title: T('Adjetivos, numerales y dónde queda cada pieza en la pila'),
-  subtitle: T(
-    'El modificador va después del sustantivo que modifica, la partícula {ui} queda en medio de la pila y entre dos posesivos se repite',
-  ),
-  body: C(`## El sintagma nominal es una pila
+  title: T('Lo que describe va antes del nombre'),
+  subtitle: T('큰 산, 읽는 사람, 친구의 책'),
+  section: T('La frase'),
+  bibleRef: ['JHN.11.25', 'REV.21.1', 'PSA.1.1'],
+  body: C(`Todo lo que describe un nombre va a su izquierda: el adjetivo, el dueño e incluso una frase entera.
 
-El orden básico de la frase es objeto, verbo, sujeto. Ese orden resuelve el problema de la frase. Pero el sintagma nominal coreano tiene un segundo problema encima del primero, y el segundo es un problema de lugar: un grupo de palabras alrededor de un sustantivo es una PILA, y cada capa de esa pila tiene su sitio fijo. La pila tiene esta forma: numeral, contador, sustantivo, {ui} (eui, "de"), sustantivo.
+## Adjetivo + nombre
 
-El detalle que hace tropezar al principiante está en medio de esa fórmula, no al final. El modificador va DESPUÉS del sustantivo que modifica, y la partícula {ui} no está ni al principio ni al final de la pila: está entre el sustantivo y el modificador. Por eso "mi libro rojo grande" no es una fila de tres palabras: es libro, {ui}, rojo, {ui}, grande, leído desde el sustantivo hacia fuera. Son dos {ui} en la misma frase, y ninguno en la posición donde el portugués los habría puesto.
+El adjetivo recibe {-ㄴ} (-n) tras vocal y {-은} (-eun) tras consonante: {크다} (keuda) da {큰 산} (keun san) «monte grande», {작다} (jakda) da {작은 집} (jageun jip) «casa pequeña».
 
-Fíjate además en que el sustantivo es el centro, no el final. Quien traduce del portugués palabra por palabra coloca el sustantivo al final, porque en portugués es la última palabra de un sintagma simple; en coreano es la pieza de la que cuelga todo lo demás, y lo demás se apila a su derecha. Un sintagma nominal coreano no es una fila: es un árbol tumbado de lado con el tronco en medio.
+## El dueño
 
-## El adjetivo va después del sustantivo
+{의} (ui) une al dueño con la cosa: {친구의 책} (chinguui chaek) «el libro del amigo». En ese uso muchos leen {의} como «e». En el habla puede desaparecer: {친구 책} (chingu chaek).
 
-El adjetivo coreano es la pieza que se pega detrás del sustantivo. Y su posición es lo que ata este curso con los otros dos, porque los tres idiomas de este proyecto colocan el adjetivo en tres sitios distintos y la comparación fija la posición de una vez. En portugués el adjetivo va antes, en "libro rojo". En japonés también va antes, y allí el adjetivo es en realidad un sustantivo que simplemente se coloca antes del otro sustantivo. En mandarín va antes una vez más, y la partícula {de} es la que cierra el grupo detrás de él.
+## Una frase antes del nombre
 
-En coreano el adjetivo va después. No es cuestión de gusto: es la posición. Y la prueba es rápida: "libro rojo pequeño" traducido con los adjetivos delante se convierte, en coreano, en una fila de sustantivos sueltos, sin la pieza que los une, que es justamente el {ui}, o la forma que hace su papel.
+El español dice «la persona que lee»; el coreano dice «lee-persona», sin palabra para «que». El final del verbo muestra el tiempo: {-는} (-neun) para lo que pasa ahora, {읽는 사람} (ingneun saram) «la persona que lee»; {-ㄴ} (-n) o {-은} (-eun) para lo que ya pasó, {읽은 책} (ilgeun chaek) «el libro que leí»; {-ㄹ} (-l) o {-을} (-eul) para lo que va a pasar, {읽을 책} (ilgeul chaek) «el libro que voy a leer».
 
-## El numeral y el contador abren la pila
+## Apilar
 
-El numeral y el contador son las únicas capas que se colocan antes que todo lo demás, y por eso abren la pila: cuando están ahí, son la primera capa y el sustantivo viene justo detrás. La frase entera, de una vez: "tres de mis libros rojos" en coreano es {se gwon-ui ppalkan chaek}, leído como numeral, contador, {ui}, adjetivo, sustantivo. El sustantivo es el CENTRO de la pila, con el numeral a un lado y el modificador al otro, y la tabla central es exactamente ese diagrama. Quien busca el numeral al final de la frase, como en portugués, nunca lo encuentra.
-
-Una advertencia honesta sobre esa frase: cuando dos sustantivos quedan juntos sin verbo entre ellos, el coreano los une con {ui}, y la lectura literal de {se gwon-ui ppalkan chaek} es "tres volúmenes de libro rojo". La pila es la misma pila, y lo que decide entre "tres de mis libros rojos" y "tres volúmenes de libro rojo" es el contexto, no el orden, y el orden ya está dado, y es siempre este.
-
-Y lo que NO cambia, dentro de la pila, es el orden entre los modificadores. Si hay dos descriptores, como en "libro rojo pequeño", el más PRÓXIMO al sustantivo es el que distingue más: {jageun ppalkan chaek} es un libro rojo pequeño, y no un libro pequeño rojo. Es lo único de la pila que el portugués hace exactamente igual.
-
-## El {ui} doble y el gancho bíblico
-
-Cuando dos posesivos van seguidos, el {ui} se repite: "mi de tu de libro" es {naui-ui neui-ui chaek}, y la repetición es obligatoria, no estilística. La alternativa es sustantivar el primer posesivo: {naui} solo puede funcionar como pronombre posesivo, sin {ui} ni sustantivo detrás. Pero el {ui} no tiene forma elíptica: o se repite, o la frase gana una palabra. Un {ui} repetido es una de las cosas más brutales del coreano escrito: la misma sílaba dos veces seguidas, y el lector tiene que saber que eso son dos enlaces y no una falta de tecleo.
-
-El gancho bíblico no puede ser Juan 6:9, porque ese versículo ya se gastó en el numeral y el contador, y repetir el ejemplo borraría la capa nueva. Aquí el versículo vuelve una capa más adentro, en 1 Cor 13:4-8. En "el amor es paciente", el sustantivo {sarang} ocupa el centro y la partícula de tema se le pega de inmediato, porque es el sustantivo el que rige la partícula y el modificador el que viene detrás del grupo: {sarang-eun orae injneun}, "el amor es paciente", con el adverbio {orae} entre el grupo del sustantivo y el verbo. Y en 1 Cor 13:8 la estructura se repite intacta, con el sustantivo abriendo la cláusula y el verbo al final. El mismo versículo, en dos capas, muestra la pila por fuera y por dentro.
-`),
+Las piezas se suman y el nombre queda al final: {제가 읽는 이 작은 책} (jega ingneun i jageun chaek) «este libro pequeño que leo».`),
   vocab: [
-    V('ui', '의', 'partícula genitiva, "de", que une un grupo con otro; suena eui (ui)'),
-    V('chaek', '책', 'libro; el sustantivo que queda en el centro de la pila (chaek)'),
-    V('ppalkan', '빨간', 'rojo, en la forma que modifica al sustantivo siguiente (ppalkan)'),
-    V('jageun', '작은', 'pequeño, en la forma que modifica al sustantivo siguiente (jageun)'),
-    V('keun', '큰', 'grande, en la forma que modifica al sustantivo siguiente (keun)'),
-    V('naui', '나의', 'mi; posesivo que también funciona solo (naui)'),
-    V('neui', '네', 'tu, tuyo; posesivo de segunda persona (neui)'),
-    V('se', '세', 'tres; numeral coreano, delante de todo en la pila (se)'),
-    V('gwon', '권', 'contador de libros y de pergaminos (gwon)'),
-    V('sarang', '사랑', 'amor; el sustantivo que abre 1 Cor 13 (sarang)'),
-    V('orae', '오래', 'durante mucho tiempo; adverbio de duración (orae)'),
+    V('큰', '크다', 'grande (ante nombre)'),
+    V('작은', '작다', 'pequeño (ante nombre)'),
+    V('좋은', '좋다', 'bueno (ante nombre)'),
+    V('새', '새', 'nuevo'),
+    V('복', '복', 'bendición, dicha'),
+    V('자', '자', 'el que, persona (literario)'),
+    V('목자', '목자', 'pastor de ovejas'),
+    V('양', '양', 'oveja'),
+    V('선하다', '선하다', 'ser bueno, bondadoso'),
+    V('죽다', '죽다', 'morir'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'La pila del sintagma nominal tiene este orden: numeral, contador, sustantivo, {ui}, sustantivo. El sustantivo queda en el centro.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'El modificador va siempre DESPUÉS del sustantivo que modifica, y la partícula {ui} queda en medio de la pila, entre el sustantivo y el modificador.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'El adjetivo nunca va antes del sustantivo, al contrario que en portugués, japonés y mandarín.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Numeral y contador son las únicas capas que van antes de todo; sin ellos, el sustantivo abre la pila.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Entre dos modificadores, el que está más cerca del sustantivo es el que distingue más — como en la lección 9 del curso ja.',
-      ),
-    },
+    { n: '1', text: T('Adjetivo ante nombre: {-ㄴ} tras vocal, {-은} tras consonante.') },
+    { n: '2', text: T('Verbo de acción ante nombre: {-는} ahora, {-(으)ㄴ} ya hecho, {-(으)ㄹ} por hacer.') },
+    { n: '3', text: T('El nombre descrito queda al final.') },
   ],
   notes: [
-    {
-      label: T('El {ui} doble y su castigo'),
-      text: T(
-        'Dos posesivos seguidos repiten el {ui}: {naui-ui neui-ui chaek}, "mi de tu de libro". La repetición es obligatoria, porque el {ui} es una partícula sin forma elíptica. Es una de las cosas más brutales del coreano escrito: dos sílabas iguales, una al lado de la otra, con significado distinto.',
-      ),
-    },
-    {
-      label: T('El sustantivo es lo que rige la partícula'),
-      text: T(
-        'En {sarang-eun orae injneun} (1 Cor 13:4) el {eun} se pega al sustantivo, y el adverbio {orae} viene después del grupo, no antes. Quien traduce palabra por palabra pone el adverbio delante y rompe la pila sin darse cuenta, porque el error no es de palabra, es de sitio.',
-      ),
-    },
+    { label: T('Dos casos aparte'), text: T('{새} (sae) «nuevo» ya es una forma lista y no cambia: {새 책} (sae chaek) «libro nuevo». {있다} (itda) y {없다} (eopda) llevan {-는} (-neun): {복 있는 사람} (bok inneun saram) «persona dichosa», al pie de la letra «persona en quien hay bendición».') },
   ],
   examples: [
-    {
-      text: '빨간 책',
-      gloss: T('ppalkan chaek — libro rojo: el adjetivo va después del sustantivo'),
-    },
-    {
-      text: '작은 빨간 책',
-      gloss: T(
-        'jageun ppalkan chaek — libro rojo pequeño: el más cercano al sustantivo distingue más',
-      ),
-    },
-    {
-      text: '세 권의 책',
-      gloss: T('se gwon-ui chaek — tres libros: numeral, contador, {ui}, sustantivo'),
-    },
-    {
-      text: '나의 빨간 책',
-      gloss: T('naui ppalkan chaek — mi libro rojo: el {ui} va antes del adjetivo'),
-    },
-    {
-      text: '사랑은 오래 참고',
-      gloss: T(
-        'sarang-eun orae injneun — el amor es paciente (1 Cor 13:4): sustantivo, partícula, adverbio, verbo',
-      ),
-    },
+    { text: '나를 믿는 자는 죽어도 살겠고', translit: 'nareul minneun janeun jugeodo salgetgo', gloss: T('El que cree en mí vivirá, aunque muera.') },
+    { text: '새 하늘과 새 땅을 보니', translit: 'sae haneulgwa sae ttangeul boni', gloss: T('Vi un cielo nuevo y una tierra nueva.') },
+    { text: '복 있는 사람은', translit: 'bok inneun sarameun', gloss: T('La persona dichosa.') },
+    { text: '이것은 제가 어제 읽은 책이에요.', translit: 'igeoseun jega eoje ilgeun chaegieyo.', gloss: T('Este es el libro que leí ayer.') },
   ],
   tables: [
-    {
-      caption: T('La pila del sintagma nominal, capa por capa'),
-      head: [T('Capa'), T('Pieza'), T('Dónde queda en la pila'), T('Ejemplo (romanización)')],
-      rows: [
-        [T('1'), T('numeral'), T('delante de todo: abre la pila'), T('se — tres')],
-        [T('2'), T('contador'), T('justo después del numeral'), T('gwon — contador de libros')],
-        [T('3'), T('sustantivo'), T('el centro: de ahí cuelga todo'), T('chaek — libro')],
-        [
-          T('4'),
-          T('{ui} (eui)'),
-          T('después del sustantivo, y no al final de la pila'),
-          T('gwon-ui — de libros'),
-        ],
-        [
-          T('5'),
-          T('modificador del segundo sustantivo'),
-          T('entre el {ui} y el sustantivo que modifica'),
-          T('ppalkan — rojo'),
-        ],
-      ],
-    },
-    {
-      caption: T('Dónde cae el adjetivo en cada uno de los tres idiomas'),
-      head: [
-        T('Idioma'),
-        T('Dónde va el adjetivo'),
-        T('Cómo queda escrito'),
-        T('Dónde está la lección'),
-      ],
-      rows: [
-        [
-          T('portugués'),
-          T('antes del sustantivo'),
-          T('livro vermelho'),
-          T('la lección 8 de este curso'),
-        ],
-        [
-          T('japonés'),
-          T('antes, y es un sustantivo'),
-          T('akai hon — libro rojo'),
-          T('la lección 10 del curso ja'),
-        ],
-        [
-          T('mandarín'),
-          T('antes, cerrado por la partícula {de}'),
-          T('la partícula {de} va después del adjetivo'),
-          T('la lección 13 del curso zh'),
-        ],
-        [
-          T('coreano'),
-          T('después del sustantivo'),
-          T('ppalkan chaek — libro rojo'),
-          T('esta lección'),
-        ],
-      ],
-    },
-    {
-      caption: T('Un posesivo o dos: qué pasa con el {ui}'),
-      head: [T('Situación'), T('Cómo queda'), T('Lectura')],
-      rows: [
-        [T('un posesivo'), T('{naui} + {ui} + sustantivo'), T('naui-ui chaek — mi libro')],
-        [
-          T('dos posesivos seguidos'),
-          T('el {ui} se repite, sin excepción'),
-          T('naui-ui neui-ui chaek — mi de tu de libro'),
-        ],
-        [
-          T('el primero sustantivizado'),
-          T('{naui} solo, sin {ui} ni sustantivo detrás'),
-          T('naui chaek — mi libro'),
-        ],
-      ],
-    },
+    { caption: T('Antes del nombre'), head: [T('Diccionario'), T('Final'), T('Ejemplo'), T('Sentido')], rows: [['크다 (keuda)', '-ㄴ', '큰 산 (keun san)', T('monte grande')], ['좋다 (jota)', '-은', '좋은 책 (joeun chaek)', T('libro bueno')], ['가다 (gada)', '-는', '가는 사람 (ganeun saram)', T('persona que va')], ['가다 (gada)', '-ㄴ', '간 사람 (gan saram)', T('persona que fue')], ['가다 (gada)', '-ㄹ', '갈 사람 (gal saram)', T('persona que irá')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En coreano, ¿dónde queda el adjetivo respecto al sustantivo que modifica?'),
-    options: [
-      T('antes del sustantivo, como en portugués'),
-      T('después del sustantivo'),
-      T('antes del numeral y del contador'),
-      T('dentro de la partícula {ui}'),
-    ],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('¿Cómo se dice «libro bueno»?'), options: [T('책 좋은'), T('좋은 책'), T('좋다 책')], answer: 1, explanation: T('El adjetivo va antes del nombre y recibe {-은} (-eun) tras consonante.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('El adjetivo va después del sustantivo: "rojo" + "libro" = 빨간____'),
-      answer: '책',
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona cada pieza de la pila con el sitio que ocupa'),
-      pairs: [
-        { a: T('{se}'), b: T('numeral: abre la pila, delante de todo') },
-        { a: T('{gwon}'), b: T('contador: justo después del numeral') },
-        { a: T('{ui}'), b: T('partícula genitiva: después del sustantivo') },
-        { a: T('{ppalkan}'), b: T('adjetivo: después del sustantivo, en medio de la pila') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cómo se escribe "mi de tu de libro" en coreano?'),
-      options: [
-        T('naui chaek neui chaek'),
-        T('naui-ui neui-ui chaek'),
-        T('neui-ui naui-ui chaek'),
-        T('chaek-ui naui neui'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Escribe {작다} (jakda) «ser pequeño» en la forma usada antes del nombre: ___ 집 («casa pequeña»).'), answer: '작은', hint: T('La raíz termina en consonante.'), explanation: T('Tras consonante, el adjetivo lleva {-은} (-eun): {작은} (jageun).') },
+    { kind: 'choose', prompt: T('¿Qué es {읽을 책} (ilgeul chaek)?'), options: [T('el libro que he leído'), T('el libro que voy a leer'), T('la persona que lee')], answer: 1, explanation: T('{-을} (-eul) ante el nombre señala algo que aún va a pasar.') },
+    { kind: 'match', prompt: T('Une la expresión con su sentido.'), pairs: [{ a: '오는 사람', b: T('persona que viene') }, { a: '온 사람', b: T('persona que vino') }, { a: '올 사람', b: T('persona que vendrá') }], answer: [0, 1, 2], explanation: T('El verbo es {오다} (oda) «venir»; {-는} (-neun), {-ㄴ} y {-ㄹ} muestran el tiempo.') },
   ],
 };

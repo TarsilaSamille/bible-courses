@@ -2,110 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 15,
-  title: T('Pasiva y síntesis del curso'),
-  subtitle: T('كُتِبَ: resultado y agente'),
-  section: T('Síntesis del curso'),
-  body: C(`## Qué hace la pasiva
+  title: T('Lectura: Juan 1:1-5'),
+  subtitle: T('فِي الْبَدْءِ كَانَ الْكَلِمَةُ'),
+  section: T('Lecturas'),
+  bibleRef: ['JHN.1.1-5'],
+  body: C(`Ya tienes lo necesario para leer estos cinco versículos. Ve despacio, una frase cada vez.
 
-La pasiva árabe destaca el resultado o el estado y normalmente **omite el agente**. No es una transformación vacía de estilo: cuando el agente es irrelevante o ya conocido, suprimirlo libera la estructura. En {كُتِبَ} «fue escrito» no se dice quién escribió — y en {خُلِقَ} «fue creado» el agente es Dios, a quien el texto no necesita nombrar.
+## Versículo 1
 
-## El cambio de vocalización
+{فِي الْبَدْءِ كَانَ الْكَلِمَةُ} (fī l-badʾi kāna l-kalimatu) «en el principio era el Verbo». El nombre {كَلِمَة} (kalima) es femenino, pero el verbo {كَانَ} (kāna) está en masculino, porque la «Palabra» aquí es una persona, Cristo. {عِنْدَ اللهِ} (ʿinda llāhi) es «junto a Dios». En {وَكَانَ الْكَلِمَةُ اللهَ} (wa-kāna l-kalimatu llāha), {اللهَ} termina en a: es lo que se dice del sujeto, después de {كَانَ}.
 
-En el perfecto, {كَتَبَ} se convierte en {كُتِبَ}: las vocales se invierten. En el imperfecto, {يَكْتُبُ} se convierte en {يُكْتَبُ}. Con raíces débiles la vocalización sigue a la raíz, no a la terminación: {قَالَ} → {قِيلَ} y {وَلَدَ} → {وُلِدَ}. Fíjate en que {قِيلَ} no se parece ni a {قَالَ} ni a {يَقُولُ} — es la única forma de reconocerla.
+## Versículo 3
 
-## Agente explícito
+{بِهِ كَانَ} (bihi kāna) es, palabra por palabra, «por él fue»: aquí {كَانَ} quiere decir «llegar a existir». {لَمْ يَكُنْ شَيْءٌ} (lam yakun shayʾun) niega el pasado con la forma cortada: «nada llegó a ser». {مِمَّا} (mimmā) une {مِنْ} (min) y {مَا} (mā): «de lo que».
 
-Cuando el autor necesita nombrar al agente, se usa {مِنْ قِبَلِ} o {بِـ} más la forma verbal. {مِنْ قِبَلِ} es literalmente «de parte de» y aparece en {كُتِبَ مِنْ قِبَلِ}. Quien traduzca solo la pasiva pierde el agente explícito, que es justamente la información nueva.
+## Versículo 4
 
-## Lo que cierra este capítulo
+Ahora el verbo va en femenino, con «vida»: {كَانَتِ الْحَيَاةُ} (kānati l-ḥayātu). La i final solo ayuda a unir la t con el artículo. {نُورَ} termina en a, otra vez después de {كَانَ}: {كَانَتْ نُورَ النَّاسِ} (kānat nūra n-nāsi) «era la luz de los hombres».
 
-El recorrido fue de la letra al sistema: alfabeto y vocales (1), artículo y género (2), raíz y perfecto (3), lectura aplicada (4), formas derivadas (5), iḍāfa (6), modos y tiempo (7), raíces débiles (8), participios (9), adjetivos (10), preposiciones (11), numerales (12), preguntas y condicionales (13). La pasiva (14) lo ata todo, porque usa raíz, vocalización, tiempo y agente en una sola forma.
+## Versículo 5
 
-## Criterio de lectura
-
-Al encontrar una forma con {مُ} inicial, {ـِ} bajo la primera consonante o {ـُ} final, trátala como pasiva antes de buscar agente. Después vuelve a la raíz y comprueba si el sentido lo permite: no todo verbo tiene pasiva natural en todos los tiempos.`),
+{يُضِيءُ} (yuḍīʾu) está en presente: la luz brilla todavía. {لَمْ تُدْرِكْهُ} (lam tudrikhu) viene de {أَدْرَكَ} (adraka) y está en femenino por causa de {الظُّلْمَةُ} (aẓ-ẓulmatu). El {-hu} es el objeto y señala a {النُّورُ} (an-nūru), masculino en árabe.`),
   vocab: [
-    V('كُتِبَ', 'كتب', 'fue escrito'),
-    V('خُلِقَ', 'خلق', 'fue creado'),
-    V('قِيلَ', 'قال', 'fue dicho'),
-    V('بُورِكَ', 'بارك', 'fue bendecido'),
-    V('يُكْتَبُ', 'كتب', 'se escribe'),
-    V('مِنْ', 'من', 'de; por'),
-    V('قِبَلَ', 'قبل', 'antes; por'),
-    V('وُلِدَ', 'ولد', 'nació'),
-    V('صُلِبَ', 'صلب', 'fue crucificado'),
-    V('قُبِرَ', 'قبر', 'fue sepultado'),
-    V('قَامَ', 'قام', 'resucitó'),
-    V('تَمَّتَ', 'تمم', 'se completó'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cómo se forma la pasiva de {كَتَبَ}?'),
-    options: [T('Con auxiliar'), T('Cambiando las vocales'), T('Con prefijo'), T('Con sufijo')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa la pasiva: {قَالَ} → ___'),
-      answer: 'قِيلَ',
-      hint: T('Es la pasiva de una raíz hueca.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué frase expresa estado resultante?'),
-      options: [T('escribiendo'), T('escrito'), T('fue escrito'), T('escribe')],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona verbo y estructura.'),
-      pairs: [
-        { a: T('nació'), b: T('pasiva') },
-        { a: T('resucitó'), b: T('activa') },
-        { a: T('se escribe'), b: T('imperfecto pasivo') },
-      ],
-      answer: [0, 1, 2],
-    },
+    V('بَدْء', 'بدء', '(badʾ) principio'),
+    V('كَلِمَة', 'كلمة', '(kalima) palabra, verbo'),
+    V('عِنْدَ', 'عند', '(ʿinda) junto a'),
+    V('شَيْء', 'شيء', '(shayʾ) cosa'),
+    V('غَيْر', 'غير', '(ghayr) otro que no, sin'),
+    V('حَيَاة', 'حياة', '(ḥayāh) vida'),
+    V('نَاس', 'ناس', '(nās) gente, hombres'),
+    V('أَضَاءَ', 'أضاء', '(aḍāʾa) brilló'),
+    V('ظُلْمَة', 'ظلمة', '(ẓulma) tinieblas'),
+    V('أَدْرَكَ', 'أدرك', '(adraka) alcanzó, comprendió'),
   ],
   rules: [
-    { n: '1', text: T('La pasiva árabe enfatiza el resultado y prescinde del agente.') },
-    {
-      n: '2',
-      text: T(
-        'La transformación vocálica es sistemática: fatha inicial → ḍamma; kasra de la segunda vocal → fatha.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'No confundas participio {مَكْتُوب} con perfecto pasivo {كُتِبَ}: uno describe, el otro relata un proceso.',
-      ),
-    },
+    { n: '1', text: T('Después de {كَانَ}, lo que se dice del sujeto va en acusativo: {نُورَ}, {اللهَ}.') },
+    { n: '2', text: T('{لَمْ} + forma cortada cuenta lo que no ocurrió.') },
+    { n: '3', text: T('Una t final sin vocal gana i ante el artículo: {كَانَتِ الْحَيَاةُ}.') },
   ],
   notes: [
-    {
-      label: T('Síntesis'),
-      text: T(
-        'De {ال} al credo, la lectura bíblica crece: dirección, raíces, sufijos y prefijos permiten continuar con otros pasajes.',
-      ),
-    },
+    { label: T('Dos sentidos en un verbo'), text: T('{أَدْرَكَ} es «alcanzar» y también «comprender». El versículo 5 puede decir que las tinieblas no vencieron la luz o que no la entendieron. La traducción árabe deja abiertos los dos.') },
   ],
   examples: [
-    { text: 'كُتِبَ الإِنْجِيلُ', gloss: T('se escribió el evangelio') },
-    { text: 'وُلِدَ يَسُوعُ', gloss: T('nació Jesús') },
-    { text: 'صُلِبَ وَقُبِرَ وَقَامَ', gloss: T('fue crucificado, sepultado y resucitó') },
+    { text: 'فِي الْبَدْءِ كَانَ الْكَلِمَةُ، وَالْكَلِمَةُ كَانَ عِنْدَ اللهِ', translit: 'fī l-badʾi kāna l-kalimatu, wa-l-kalimatu kāna ʿinda llāhi', gloss: T('En el principio era el Verbo, y el Verbo estaba junto a Dios.') },
+    { text: 'كُلُّ شَيْءٍ بِهِ كَانَ', translit: 'kullu shayʾin bihi kāna', gloss: T('Todo fue hecho por él.') },
+    { text: 'فِيهِ كَانَتِ الْحَيَاةُ، وَالْحَيَاةُ كَانَتْ نُورَ النَّاسِ', translit: 'fīhi kānati l-ḥayātu, wa-l-ḥayātu kānat nūra n-nāsi', gloss: T('En él estaba la vida, y la vida era la luz de los hombres.') },
+    { text: 'وَالظُّلْمَةُ لَمْ تُدْرِكْهُ', translit: 'wa-ẓ-ẓulmatu lam tudrikhu', gloss: T('Y las tinieblas no la alcanzaron.') },
   ],
   tables: [
-    {
-      caption: T('Activa y pasiva'),
-      head: [T('Tipo'), T('Activa'), T('Pasiva')],
-      rows: [
-        ['perfeito', 'كَتَبَ', 'كُتِبَ'],
-        ['imperfeito', 'يَكْتُبُ', 'يُكْتَبُ'],
-        ['raiz oca', 'قَالَ', 'قِيلَ'],
-        ['raiz inicial fraca', 'وَلَدَ', 'وُلِدَ'],
-      ],
-    },
+    { caption: T('Los verbos del pasaje'), head: [T('Verbo'), T('Sujeto'), T('Tiempo')], rows: [['كَانَ (kāna)', 'الْكَلِمَةُ (al-kalimatu)', T('pasado')], ['لَمْ يَكُنْ (lam yakun)', 'شَيْءٌ (shayʾun)', T('pasado negado')], ['كَانَتْ (kānat)', 'الْحَيَاةُ (al-ḥayātu)', T('pasado, femenino')], ['يُضِيءُ (yuḍīʾu)', 'النُّورُ (an-nūru)', T('presente')], ['لَمْ تُدْرِكْ (lam tudrik)', 'الظُّلْمَةُ (aẓ-ẓulmatu)', T('pasado negado, femenino')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Por qué el verbo está en masculino en {فِي الْبَدْءِ كَانَ الْكَلِمَةُ}?'), options: [T('Porque la Palabra es Cristo'), T('Porque {كَلِمَة} es un nombre masculino'), T('Porque {كَانَ} no tiene femenino')], answer: 0, explanation: T('El nombre es femenino, pero el verbo sigue a la persona de quien se habla. El femenino de {كَانَ} aparece en el versículo 4.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa el versículo 5: «وَالنُّورُ ___ فِي الظُّلْمَةِ» («brilla»)'), answer: 'يضيء', hint: T('Presente, «él», del verbo {أَضَاءَ}.'), explanation: T('{يُضِيءُ} es el presente de {أَضَاءَ}, con {ي} al comienzo porque «luz» es masculino.') },
+    { kind: 'choose', prompt: T('En {لَمْ تُدْرِكْهُ}, ¿a qué se refiere el {-hu} final?'), options: [T('a la luz'), T('a las tinieblas'), T('a la vida')], answer: 0, explanation: T('{-hu} es masculino, como {النُّورُ}. «Tinieblas» y «vida» son femeninos en árabe.') },
+    { kind: 'match', prompt: T('Une el árabe con su sentido.'), pairs: [{ a: 'فِي الْبَدْءِ', b: T('en el principio') }, { a: 'عِنْدَ اللهِ', b: T('junto a Dios') }, { a: 'نُورُ النَّاسِ', b: T('la luz de los hombres') }, { a: 'كُلُّ شَيْءٍ', b: T('toda cosa') }], answer: [0, 1, 2, 3], explanation: T('En todas, el último nombre está en genitivo, con final i.') },
   ],
 };

@@ -2,167 +2,66 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 25,
-  title: T('A partícula de posse e as suas vizinhas'),
-  subtitle: T('لِـ، وَ، بَيْنَ، ضِدّ، دُونَ، عِنْدَ، نَحْوَ'),
-  section: T('Partículas'),
-  body: C(`## A partícula que faz três coisas
+  title: T('A voz passiva'),
+  subtitle: T('كُتِبَ، يُكْتَبُ'),
+  section: T('O verbo'),
+  bibleRef: ['JHN.20.31', 'MAT.7.7', '1CO.15.4', 'MAT.5.7'],
+  body: C(`O árabe faz a passiva trocando vogais, sem verbo auxiliar. As consoantes ficam iguais.
 
-{لِـ} é a partícula mais flexível do sistema, e ela se separa em três usos antes de olhar para as outras. Com um substantivo ela é de posse: {لَهُ} quer dizer "dele" e também "ele tem". Com um substantivo que nomeia uma pessoa ela é de destino: {لَكَ} é "para você".
+## Passado: u, i
 
-O terceiro uso é o que interessa a quem lê. **{لِـ} mais um nome verbal indica finalidade.** {لِشُكْرِكَ} é "para agradecer-te", {لِقَوْلِهِ} é "para dizer". O português resolve isso com "para" mais um infinitivo, e o árabe resolve com uma partícula mais um substantivo, e é por isso que essas formas aparecem tanto no texto bíblico.
+{كَتَبَ} (kataba) «escreveu» vira {كُتِبَ} (kutiba) «foi escrito». Nos derivados vale o mesmo: {أَرْسَلَ} (arsala), {أُرْسِلَ} (ursila) «foi enviado»; {عَلَّمَ} (ʿallama), {عُلِّمَ} (ʿullima) «foi ensinado». As vogais vêm antes da última letra: u no começo, i no fim.
 
-O uso de posse tem uma forma abreviada que é a origem de todos os pronomes anexos. Onde o nome está escrito, a frase diz {كِتَابُ لَهُ}; onde o nome não está, ela diz só {كِتَابُهُ}, e o {لَهُ} virou sufixo. Quem vê {رَأْسُهُ} está vendo um nome sem nome.
+## Presente: u, a
 
-## بَيْنَ, ضِدّ, دُونَ, عِنْدَ, نَحْوَ
+{يَكْتُبُ} (yaktubu) «escreve» vira {يُكْتَبُ} (yuktabu) «é escrito». Também {يُفْتَحُ} (yuftaḥu) «é aberto».
 
-As cinco vizinhas fazem trabalho mais especial, e cada uma tem o complemento que a define.
+## Letra fraca
 
-{بَيْنَ} é "entre", e o complemento é um lugar ou um grupo. A sua construção mais famosa é {بَيْنَ يَدَيْهِ}, que literalmente significa "entre as duas mãos dele" e é traduzido por "diante dele": as mãos são o que está à frente. {بَيْنَكُمْ} significa "entre vocês", e {مِنْ بَيْنِكُمْ} significa "de entre vocês".
+{قَالَ} (qāla) «disse» vira {قِيلَ} (qīla) «foi dito», e no presente {يُقَالُ} (yuqālu) «é dito, diz-se».
 
-{ضِدّ} é "contra", e exige alguém ou alguma força: {ضَدَّ الظَّالِمِينَ}. {دُونَ} estabelece um limite e não uma separação: {دُونَ أَبَاءٍ} é literalmente "abaixo de pais" e vale "sem pais". A diferença entre {مِنْ} e {دُونَ} é a diferença entre cortar e medir.
+## O sujeito
 
-{عِنْدَ} é "junto a" e, quando o complemento é um preço, vira "por": {عِنْدَ دِينَارِ} é "por um dinar". {نَحْوَ} é "em direção a" quando o complemento é um lugar e "cerca de" quando é um número: {نَحْوَ سِتَّةِ}.
+O que era objeto passa a sujeito e termina em u: {كُتِبَ الْكِتَابُ} (kutiba l-kitābu) «o livro foi escrito». O verbo concorda com ele em gênero: {كُتِبَتْ} (kutibat) «ela foi escrita».
 
-## {وَ} não é uma partícula
+A passiva costuma calar quem agiu. Se ele importa, o árabe prefere a frase ativa.
 
-A {وَ} é conjunção, e a diferença não é de nome, é de função. Uma partícula governa o caso do nome que vem depois; a conjunção não governa nada. {وَ} liga palavras, liga orações e pode ainda suprir um elemento que foi omitido.
+## Fato ou estado
 
-Em {جَاءَ مُوسَى وَهَارُونُ} a {وَ} liga dois sujeitos. Em {كَانَ الرَّجُلُ فِي الْبَيْتِ وَالْمَرْأَةُ فِي الْبَيْتِ} ela repete o verbo omitido na segunda oração, e o verbo omitido é {كَانَتْ}. Em {وَالْمَلَكُ وَالْقَارِنُ} ela retoma o que ficou subentendido.
-
-E junto dela vivem três partículas que parecem com ela e não têm nada a ver: {بِـ}, {لِـ} e {كَـ}. Todas três ligam um verbo a um nome, todas três regem genitivo, e todas três têm uma forma que só aparece na fala. {وَ} não liga verbo a nome nenhum: ela liga nome a nome.
-
-## Critério de leitura
-
-Em {لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ} há uma partícula, duas preposições e uma conjunção, e as quatro fazem trabalhos diferentes. {لَهُ} é posse ou destino, e a terminação {ـُ} mostra que o nome que vem depois está no genitivo por causa da partícula. {فِي} e {مَا} se repetem, e a repetição é o que dá o parallelismo. {وَ} liga as duas metades e não se traduz por nada em português além do "e" que já está na palavra "e" da segunda metade.
-
-O que o leitor ganha aqui é o hábito de separar. {وَ} liga, {لِـ} possuí, {فِي} localiza, {بَـ} instrumenta. Cada uma tem uma terminação que a denuncia, e uma frase em que as quatro aparecem é uma frase em que quatro relações estão escritas.`),
+{كُتِبَ} conta o que aconteceu: «foi escrito». {مَكْتُوبٌ} (maktūbun) diz como a coisa está: «está escrito».`),
   vocab: [
-    V('لِـ', 'إلى', 'partícula de posse e de destino'),
-    V('لَهُ', 'له', 'dele; ele tem'),
-    V('لَكَ', 'لك', 'para você'),
-    V('لِشُكْرِكَ', 'شكر', 'para agradecer-te'),
-    V('وَ', 'و', 'e; além disso'),
-    V('بَيْنَ', 'بين', 'entre; no meio de'),
-    V('يَدَيْهِ', 'يد', 'suas duas mãos; "entre suas mãos"'),
-    V('ضِدّ', 'ضد', 'contra'),
-    V('دُونَ', 'دون', 'sem; abaixo de'),
-    V('عِنْدَ', 'عند', 'junto a; na presença de'),
-    V('نَحْوَ', 'نحو', 'em direção a; cerca de'),
-    V('بِـ', 'في', 'por; instrumento'),
-    V('مَعَنَا', 'نحن', 'conosco'),
-    V('السَّمَاوَات', 'سماوات', 'os céus'),
-    V('مِلَكُوت', 'ملكوت', 'reino'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {لِشُكْرِكَ}, o que {لِـ} indica?'),
-    options: [T('Posse'), T('Destino'), T('Finalidade'), T('Origem')],
-    answer: 2,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete {بَيْنَ ___}: “diante dele” é {بَيْنَ يَدَيْهِ}, e “entre” é {بَيْنَ ___}.'),
-      answer: 'يَدَيْهِ',
-      hint: T('São as duas mãos dele.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('{بَيْنَ يَدَيْهِ} significa...'),
-      options: [T('Entre as mãos dele'), T('Sobre ele'), T('Contra ele'), T('A partir dele')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Associe partícula e sentido.'),
-      pairs: [
-        { a: T('ضِدّ'), b: T('contra') },
-        { a: T('دُونَ'), b: T('sem; abaixo de') },
-        { a: T('عِنْدَ'), b: T('junto a; por um preço') },
-        { a: T('نَحْوَ'), b: T('em direção a; cerca de') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual é a diferença entre {وَ} e {لِـ}?'),
-      options: [
-        T('Nenhuma'),
-        T('{وَ} é conjunção e {لِـ} é partícula'),
-        T('{وَ} é partícula e {لِـ} é conjunção'),
-        T('{لِـ} nunca liga verbo a nome'),
-      ],
-      answer: 1,
-    },
+    V('وَلَدَ', 'ولد', '(walada) gerou, deu à luz'),
+    V('دَفَنَ', 'دفن', '(dafana) sepultou'),
+    V('فَتَحَ', 'فتح', '(fataḥa) abriu'),
+    V('رَحِمَ', 'رحم', '(raḥima) teve misericórdia'),
+    V('خَلَقَ', 'خلق', '(khalaqa) criou'),
+    V('دَفَعَ', 'دفع', '(dafaʿa) entregou'),
+    V('قَرَعَ', 'قرع', '(qaraʿa) bateu à porta'),
+    V('حَسَبَ', 'حسب', '(ḥasaba) conforme'),
+    V('قَبْر', 'قبر', '(qabr) sepulcro'),
+    V('ثَالِث', 'ثالث', '(thālith) terceiro'),
   ],
   rules: [
-    { n: '1', text: T('**{لِـ} faz três coisas: posse, destino e finalidade.**') },
-    { n: '2', text: T('Finalidade é {لِـ} mais um nome verbal: {لِقَوْلِهِ}, "para dizer".') },
-    { n: '3', text: T('{عِنْدَ} com um preço significa "por": {عِنْدَ دِينَارِ}, "por um dinar".') },
-    { n: '4', text: T('{بَيْنَ} com {يَدَ} significa "diante": {بَيْنَ يَدَيْهِ}.') },
-    {
-      n: '5',
-      text: T(
-        '{وَ} é conjunção e não governa caso; as partículas {بِـ}, {لِـ} e {كَـ} ligam verbo a nome.',
-      ),
-    },
+    { n: '1', text: T('Passiva no passado: u no começo, i antes da última letra.') },
+    { n: '2', text: T('Passiva no presente: u no começo, a antes da última letra.') },
+    { n: '3', text: T('O antigo objeto vira sujeito, no nominativo.') },
   ],
   notes: [
-    {
-      label: T('A partícula que virou sufixo'),
-      text: T(
-        'A {لِـ} do genitivo é marca de posse: {كِتَابُ لَهُ} é a forma por extenso, e {كِتَابُهُ} é a forma abreviada. Onde o nome aparece, a partícula aparece; onde o nome some, fica só o sufixo.',
-      ),
-    },
-    {
-      label: T('Por que {دُونَ} não é como {مِنْ}'),
-      text: T(
-        '{مِنْ} separa e {دُونَ} mede. {دُونَ أَبَاءٍ} é literalmente "abaixo de pais", e o limite é que dá o sentido de "sem". Trocar as duas produz uma frase que continua compreensível e não é a que o texto disse.',
-      ),
-    },
+    { label: T('Uma passiva escondida'), text: T('«Nasceu» em árabe é passiva: {وُلِدَ} (wulida), ao pé da letra «foi gerado, foi dado à luz». É a palavra do anjo em Lucas 2:11.') },
   ],
   examples: [
-    { text: 'لَهُ', gloss: T('dele; ele tem') },
-    { text: 'لَكَ', gloss: T('para você') },
-    { text: 'لِشُكْرِكَ', gloss: T('para agradecer-te') },
-    { text: 'بَيْنَ يَدَيْهِ', gloss: T('entre suas duas mãos; diante dele') },
-    { text: 'ضَدَّ الظَّالِمِينَ', gloss: T('contra os opressores') },
-    { text: 'دُونَ أَبَاءٍ', gloss: T('sem pais; abaixo de pais') },
-    { text: 'عِنْدَ اللهِ', gloss: T('com Deus; em sua presença') },
-    { text: 'نَحْوَ سِتَّةِ', gloss: T('cerca de seis') },
-    { text: 'مَعَنَا', gloss: T('conosco') },
+    { text: 'وَأَمَّا هذِهِ فَقَدْ كُتِبَتْ لِتُؤْمِنُوا', translit: 'wa-ammā hādhihi fa-qad kutibat li-tuʾminū', gloss: T('Mas estas coisas foram escritas para que creiais.') },
+    { text: 'اِقْرَعُوا يُفْتَحْ لَكُمْ', translit: 'iqraʿū yuftaḥ lakum', gloss: T('Batei, e vos será aberto.') },
+    { text: 'وَأَنَّهُ دُفِنَ', translit: 'wa-annahu dufina', gloss: T('E que ele foi sepultado.') },
+    { text: 'طُوبَى لِلرُّحَمَاءِ، لِأَنَّهُمْ يُرْحَمُونَ', translit: 'ṭūbā li-r-ruḥamāʾi, li-annahum yurḥamūna', gloss: T('Felizes os misericordiosos, porque serão tratados com misericórdia.') },
   ],
   tables: [
-    {
-      caption: T('{لِـ} e os seus três usos'),
-      head: [T('Uso'), T('Complemento'), T('Exemplo'), T('Glosa')],
-      rows: [
-        [T('posse'), T('substantivo'), 'لَهُ', T('dele; ele tem')],
-        [T('destino'), T('substantivo ou pessoa'), 'لَكَ', T('para você')],
-        [T('finalidade'), T('nome verbal'), 'لِشُكْرِكَ', T('para agradecer-te')],
-        [T('comparação'), T('substantivo'), 'مَثْلِي', T('como eu')],
-      ],
-    },
-    {
-      caption: T('As cinco vizinhas'),
-      head: [T('Partícula'), T('Glosa'), T('Complemento típico'), T('Exemplo')],
-      rows: [
-        ['بَيْنَ', T('entre; no meio de'), T('lugar ou grupo'), 'بَيْنَ يَدَيْهِ'],
-        ['ضِدّ', T('contra'), T('pessoa ou força'), 'ضَدَّ الظَّالِمِينَ'],
-        ['دُونَ', T('sem; abaixo de'), T('limite'), 'دُونَ أَبَاءٍ'],
-        ['عِنْدَ', T('junto a'), T('pessoa, lugar ou preço'), 'عِنْدَ دِينَارِ'],
-        ['نَحْوَ', T('em direção a; cerca de'), T('lugar ou número'), 'نَحْوَ سِتَّةِ'],
-      ],
-    },
-    {
-      caption: T('Ligação e regência'),
-      head: [T('Forma'), T('Função'), T('O que liga'), T('Exemplo')],
-      rows: [
-        ['وَ', T('conjunção; governa nada'), T('nome a nome, oração a oração'), 'مُوسَى وَهَارُونُ'],
-        ['بـ', T('partícula; rege o genitivo'), T('verbo a nome'), 'بِالْقُوَّةِ'],
-        ['لـ', T('partícula; rege o genitivo'), T('verbo a nome'), 'لِشُكْرِكَ'],
-        ['كـ', T('partícula; rege o genitivo'), T('verbo a nome'), 'كَمَثْلِهِ'],
-      ],
-    },
+    { caption: T('Ativa e passiva'), head: [T('Ativa, passado'), T('Passiva, passado'), T('Passiva, presente')], rows: [['كَتَبَ (kataba)', 'كُتِبَ (kutiba)', 'يُكْتَبُ (yuktabu)'], ['فَتَحَ (fataḥa)', 'فُتِحَ (futiḥa)', 'يُفْتَحُ (yuftaḥu)'], ['دَفَنَ (dafana)', 'دُفِنَ (dufina)', 'يُدْفَنُ (yudfanu)'], ['أَرْسَلَ (arsala)', 'أُرْسِلَ (ursila)', 'يُرْسَلُ (yursalu)'], ['عَلَّمَ (ʿallama)', 'عُلِّمَ (ʿullima)', 'يُعَلَّمُ (yuʿallamu)'], ['قَالَ (qāla)', 'قِيلَ (qīla)', 'يُقَالُ (yuqālu)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual forma quer dizer «foi aberto»?'), options: [T('فَتَحَ'), T('فُتِحَ'), T('يُفْتَحُ')], answer: 1, explanation: T('No passado passivo as vogais são u, i. {يُفْتَحُ} é presente, «é aberto».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escreva «foi dito», a passiva de {قَالَ}: ___'), answer: 'قيل', hint: T('A vogal longa muda para ī.'), explanation: T('No verbo com letra fraca no meio, u e i se fundem em ī: {قِيلَ}.') },
+    { kind: 'choose', prompt: T('Em {كُتِبَ الْكِتَابُ}, por que {الْكِتَابُ} termina em u?'), options: [T('Porque é o objeto'), T('Porque é o sujeito da passiva'), T('Porque é quem escreveu')], answer: 1, explanation: T('Na passiva, o que recebe a ação ocupa o lugar do sujeito.') },
+    { kind: 'match', prompt: T('Ligue a ativa à passiva.'), pairs: [{ a: 'خَلَقَ', b: 'خُلِقَ' }, { a: 'أَرْسَلَ', b: 'أُرْسِلَ' }, { a: 'عَلَّمَ', b: 'عُلِّمَ' }, { a: 'يَكْتُبُ', b: 'يُكْتَبُ' }], answer: [0, 1, 2, 3], explanation: T('Mudam só as vogais; as consoantes são as mesmas.') },
   ],
 };

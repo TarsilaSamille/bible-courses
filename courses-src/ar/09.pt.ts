@@ -2,108 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  title: T('Verbos fracos'),
-  subtitle: T('Raízes com و، ي o ا'),
-  section: T('O verbo'),
-  body: C(`## O que faz uma raiz ser fraca
+  title: T('Os três casos do nome'),
+  subtitle: T('النُّورُ، النُّورَ، النُّورِ'),
+  section: T('O nome e a frase'),
+  bibleRef: ['GEN.1.4-5', 'JHN.1.5'],
+  body: C(`A vogal final do nome mostra o papel dele na frase. Chama-se isso de caso, e são três.
 
-Uma raiz forte tem três consoantes. Uma raiz fraca tem {و} ou {ي} como consoante medial ou final, e isso muda o desenho do paradigma: uma das consoantes desaparece em certos tempos e reaparece em outros. Reconhecer a classe pelo paradigma é mais seguro que tentar adivinhar pela raiz.
+## Final u: quem age
 
-## Raiz oca
+O nominativo termina em u. É o caso do sujeito e, na frase sem verbo, também do que se diz dele: {النُّورُ} (an-nūru) «a luz», quando ela age.
 
-{ق-و-ل} é oca porque o {و} medial desaparece: no passado vira {قَالَ}, no futuro {سَيَقُولُ}. O {و} reaparece justamente onde a raiz precisa de apoio, e some onde a terminação já traz a vogal. Compare {يَقُولُ} e {قَالَ} e o padrão fica claro.
+## Final a: quem recebe a ação
 
-## Raiz defectiva
+O acusativo termina em a. É o caso do objeto: em {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) «Deus viu a luz», a luz é o que se vê. Também é o caso do que vem depois de {كَانَ}, e de muitas expressões de tempo.
 
-{د-ع-و} termina em {و} e, por isso, as formas aparecem como {دَعَا} ou {يَدْعُو} — a última letra desloca a carga. Em {نَسِيَ} e {يَنْسَى} o mesmo acontece com {ي}. A terminação {ا} do passado substitui a consoante fraca.
+## Final i: depois de preposição
 
-## Raiz assimilada
+O genitivo termina em i. Vem depois de preposição, como {فِي} (fī) «em» ou {بَيْنَ} (bayna) «entre»: {بَيْنَ النُّورِ} (bayna n-nūri) «entre a luz». Vem também depois de outro nome, no sentido de «de», tema da próxima lição.
 
-{و-ج-د} é assimilada: o {و} inicial aparece no passado, como em {وَجَدَ} "achou", mas não no imperfeito, {يَجِدُ}. A raiz perde uma letra nos dois extremos, o que a torna um caso intermediário entre forte e fraca.
+## Com e sem artigo
 
-## Critério de leitura
+Com artigo a vogal é simples. Sem artigo ela vem com n: {كِتَابٌ} (kitābun), {كِتَابًا} (kitāban), {كِتَابٍ} (kitābin). No acusativo com n escreve-se um alif de apoio, salvo depois de {ة} e de {اء}: {كَلِمَةً} (kalimatan), {مَسَاءً} (masāʾan).
 
-Ao ver um verbo com menos de três consoantes, não o considere defectuoso. Liste as formas que você conhece e procure qual consoante reaparece em cada tempo — o padrão revela a raiz subjacente e o significado.`),
+## Em pausa
+
+No fim da frase, na fala, a vogal breve e o n de un e in costumam cair. O texto impresso os mostra mesmo assim.`),
   vocab: [
-    V('قَالَ', 'قال', 'disse'),
-    V('يَقُولُ', 'قال', 'diz'),
-    V('قِيلَ', 'قال', 'foi dito'),
-    V('بَاعَ', 'باع', 'vendeu'),
-    V('يَبِيعُ', 'باع', 'vende'),
-    V('دَعَا', 'دعا', 'chamou'),
-    V('يَدْعُو', 'دعا', 'chama'),
-    V('وَجَدَ', 'وجد', 'achou'),
-    V('يَجِدُ', 'وجد', 'acha'),
-    V('نَسِيَ', 'نسي', 'esqueceu'),
-    V('يَنْسَى', 'نسي', 'esquece'),
-    V('خَافَ', 'خاف', 'temeu'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual raiz produz {قَالَ} e {يَقُولُ}?'),
-    options: [T('ق-و-ل'), T('د-ع-و'), T('و-ج-د'), T('ن-س-ي')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete o imperfeito de {بَاعَ}: ___ (ele vende).'),
-      answer: 'يَبِيعُ',
-      hint: T('É uma raiz oca.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Associe raiz e classe.'),
-      pairs: [
-        { a: T('ق-و-ل'), b: T('oca') },
-        { a: T('د-ع-و'), b: T('defectiva') },
-        { a: T('و-ج-د'), b: T('assimilada') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'choose',
-      prompt: T('O que falta em {يَجِدُ} é…'),
-      options: [T('a {و} inicial da raiz'), T('a {ا} medial'), T('o artigo'), T('o plural')],
-      answer: 0,
-    },
+    V('نَهَار', 'نهار', '(nahār) dia (a parte clara)'),
+    V('فَصَلَ', 'فصل', '(faṣala) separou'),
+    V('بَيْنَ', 'بين', '(bayna) entre'),
+    V('حَسَن', 'حسن', '(ḥasan) bom, belo'),
+    V('قَرَأَ', 'قرأ', '(qaraʾa) leu'),
+    V('دَعَا', 'دعا', '(daʿā) chamou'),
+    V('وَجْه', 'وجه', '(wajh) rosto, face'),
+    V('مَسَاء', 'مساء', '(masāʾ) tarde, anoitecer'),
+    V('صَبَاح', 'صباح', '(ṣabāḥ) manhã'),
+    V('مَدِينَة', 'مدينة', '(madīna) cidade'),
   ],
   rules: [
-    { n: '1', text: T('Nas ocas, o {ا} do passado corresponde a {و} ou {ي} do imperfecto.') },
-    {
-      n: '2',
-      text: T('Nas defectivas, a última raiz é {و} ou {ي}; compare o contexto de {دَعَا} e {يَدْعُو}.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'A forma só é segura quando se conhece o suficiente paradigma; não se force a raiz a partir de uma palavra.',
-      ),
-    },
+    { n: '1', text: T('u: sujeito. a: objeto. i: depois de preposição ou de outro nome.') },
+    { n: '2', text: T('Com artigo: u, a, i. Sem artigo: un, an, in.') },
+    { n: '3', text: T('O acusativo com n leva um alif escrito: {كِتَابًا}.') },
   ],
   notes: [
-    {
-      label: T('Raiz'),
-      text: T(
-        'A mesma raiz pode produzir substantivo verbal, particípio e passivo: {قَالَ} → {قَوْل} → {قَائِل} → {مَقُول}.',
-      ),
-    },
+    { label: T('Nomes que fogem do quadro'), text: T('Nomes de pessoa como {مَرْيَمُ} (maryamu) não recebem n, e têm só duas formas: {مَرْيَمُ} e {مَرْيَمَ} (maryama). E o plural feminino em {-āt} usa i também no acusativo: {السَّمَاوَاتِ} (as-samāwāti) «os céus», objeto em Gênesis 1:1.') },
   ],
   examples: [
-    { text: 'قَالَ الرَّبُّ', gloss: T('disse o Senhor') },
-    { text: 'وَتَدْعُو اسْمَهُ يَسُوعَ', gloss: T('e chamarás seu nome Jesus') },
-    { text: 'لَا تَخَفْ', gloss: T('não temas') },
+    { text: 'وَرَأَى اللهُ النُّورَ أَنَّهُ حَسَنٌ', translit: 'wa-raʾā llāhu n-nūra annahu ḥasanun', gloss: T('E viu Deus que a luz era boa.') },
+    { text: 'وَفَصَلَ اللهُ بَيْنَ النُّورِ وَالظُّلْمَةِ', translit: 'wa-faṣala llāhu bayna n-nūri wa-ẓ-ẓulmati', gloss: T('E Deus separou a luz das trevas.') },
+    { text: 'وَدَعَا اللهُ النُّورَ نَهَارًا', translit: 'wa-daʿā llāhu n-nūra nahāran', gloss: T('E Deus chamou à luz dia.') },
   ],
   tables: [
-    {
-      caption: T('Paradigmas selected'),
-      head: [T('Tipo'), T('Raiz'), T('Perfeito'), T('Imperfecto')],
-      rows: [
-        ['oca', 'ق-و-ل', 'قَالَ', 'يَقُولُ'],
-        ['oca', 'ب-ا-ع', 'بَاعَ', 'يَبِيعُ'],
-        ['defectiva', 'د-ع-و', 'دَعَا', 'يَدْعُو'],
-        ['assimilada', 'و-ج-د', 'وَجَدَ', 'يَجِدُ'],
-      ],
-    },
+    { caption: T('Os casos de {كِتَاب}'), head: [T('Caso'), T('Com artigo'), T('Sem artigo'), T('Papel')], rows: [[T('nominativo'), 'الْكِتَابُ (al-kitābu)', 'كِتَابٌ (kitābun)', T('sujeito')], [T('acusativo'), 'الْكِتَابَ (al-kitāba)', 'كِتَابًا (kitāban)', T('objeto')], [T('genitivo'), 'الْكِتَابِ (al-kitābi)', 'كِتَابٍ (kitābin)', T('depois de preposição ou nome')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Em {رَأَى اللهُ النُّورَ}, qual é o papel de {النُّورَ}?'), options: [T('objeto'), T('sujeito'), T('depois de preposição')], answer: 0, explanation: T('O final a marca o objeto. O sujeito é {اللهُ}, com final u.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: {قَرَأْتُ ___} («li um livro»)'), answer: 'كتابا', hint: T('Objeto sem artigo: não esqueça a letra de apoio no fim.'), explanation: T('O objeto indefinido termina em {-an}, escrito com alif: {كِتَابًا}.') },
+    { kind: 'choose', prompt: T('Qual está certo para «na casa»?'), options: [T('فِي الْبَيْتِ'), T('فِي الْبَيْتُ'), T('فِي الْبَيْتَ')], answer: 0, explanation: T('Depois de preposição o nome vai para o genitivo, com final i.') },
+    { kind: 'match', prompt: T('Ligue a forma ao papel.'), pairs: [{ a: 'الْمَلِكُ', b: T('o rei, sujeito') }, { a: 'الْمَلِكَ', b: T('o rei, objeto') }, { a: 'مَلِكًا', b: T('um rei, objeto') }, { a: 'مِنَ الْمَلِكِ', b: T('do rei, origem') }], answer: [0, 1, 2, 3], explanation: T('O artigo diz se é «o» ou «um»; a vogal final diz o papel.') },
   ],
 };

@@ -2,177 +2,66 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
-  title: T('El plural y sus patrones'),
-  subtitle: T('كُتُب، رِجَال، مُعَلِّمُون، مُعَلِّمَات'),
-  section: T('Alfabetos y escritura'),
-  body: C(`## El plural que es solo un sufijo
+  title: T('Órdenes, pedidos y prohibiciones'),
+  subtitle: T('اُكْتُبْ! لَا تَخَفْ!'),
+  section: T('El verbo'),
+  bibleRef: ['JHN.5.8', 'LUK.1.30', 'MAT.7.7', 'MAT.9.9'],
+  body: C(`La orden nace de la forma cortada del presente, la misma que va después de {لَمْ} (lam).
 
-El plural regular añade un sufijo y no toca nada más. El masculino toma {ـون} en el nominativo y {ـين} en los demás casos: {مُعَلِّمُونَ} y {مُعَلِّمِينَ}. El femenino toma {ـات} en todos: {مُعَلِّمَاتٌ} y {مُعَلِّمَاتٍ}.
+## Cómo se forma
 
-Lo que decide es el género, no el significado. {مُعَلِّم} es masculino, así que su plural regular es {مُعَلِّمُونَ}; {مُعَلِّمَة} es femenino, y el plural regular es {مُعَلِّمَاتٌ}. Un sustantivo que no tiene nada que ver con personas sigue la misma cuenta: {كِتَاب} es masculino y tiene {كُتُب}, mientras {شَجَرَة} es femenino y tiene {أَشْجَار}.
+Se parte de {تَكْتُبْ} (taktub) y se quita {تَ}. Lo que queda empieza con dos consonantes, y por eso gana un alif con vocal: {اُكْتُبْ} (uktub) «¡escribe!». La vocal del alif es u cuando el medio del verbo tiene u, e i en los otros casos: {اِسْمَعْ} (ismaʿ) «¡oye!», {اِذْهَبْ} (idhhab) «¡ve!».
 
-Después hay una restricción que suele ser la primera sorpresa: **el plural regular masculino está reservado para el masculino humano** y para pocas abstracciones. {رَجُل} no se vuelve ni {رَجُول} ni {رَجُلان} como plural normal, sino {رِجَال}. Por eso {أَقْوَال} es el plural de {قَوْل} y no de {قَائِل}.
+A una mujer se añade {-ī}: {اُكْتُبِي} (uktubī). A varios hombres, {-ū}: {اُكْتُبُوا} (uktubū).
 
-## Los patrones son la parte que sirve
+Después de otra palabra unida, el alif se escribe y no se dice: {اِمْشِ} (imshi) «¡anda!», pero {وَامْشِ} (wa-mshi) «¡y anda!».
 
-Cuando el plural no es regular, el árabe lo forma con un patrón. Un patrón es un molde de tres o cuatro vocales y consonantes con la raíz encajada dentro, y por eso se repite. {كِتَاب} entra en el molde {فُعُول} y sale {كُتُب}; {غُرْفَة} entra en {فُعَالَة} y sale {غُرَف}; {جَمِيل} entra en {مَفَاعِل} y sale {جَمَال}.
+## Órdenes cortas
 
-La cuenta es mecánica, y por eso funciona: cambia las vocales del molde, conserva las consonantes de la raíz en orden, y tienes el plural. No es poético ni decorativo. Es el mismo principio que convierte {كِتَاب} en {كِتَابَة} por {مَفْعَالَة}, y quien reconoce el molde lee un plural que nunca había visto.
+Si lo que queda ya empieza con consonante y vocal, no hace falta alif: {قُلْ} (qul) «¡di!», {قُمْ} (qum) «¡levántate!», {كُنْ} (kun) «¡sé!». Con {-ī} y {-ū} la vocal larga vuelve: {قُولِي} (qūlī), {قُولُوا} (qūlū).
 
-## Los plurales que nadie produce
+## Prohibir
 
-Los patrones no cubren todo, y la excepción se queda con el resto de la lección.
+{لَا} (lā) + forma cortada: {لَا تَخَفْ} (lā takhaf) «¡no temas!», a un hombre; {لَا تَخَافِي} (lā takhāfī), a una mujer; {لَا تَخَافُوا} (lā takhāfū), a varios.
 
-Los plurales humanos escapan: {رِجَال}, {نِسَاء}, {بَشَر}, {وَالِدَانِ}, {أَبَوَانِ}. Ningún molde los produce, y el plural de {رَجُل} no se parece a nada más en la lengua. Los plurales colectivos se portan igual, donde el nombre de un animal nombra el rebaño: {بَقَر} no significa dos vacas, significa ganado.
+## «Haya», «venga»
 
-Y están las palabras contadas, que siguen una tabla propia: {أَلْفَة} para tres a diez, {مِئَة} para cien, {أَلْف} para mil. Un nombre propio que ha absorbido el del país es otro caso: {كَيْفَا} y {إِسْرَائِيل} pueden ser plurales de {كَيْف} y de {إِسْرَائِيل} y de {مِصْر} y de {دُبَيْر}, y el contexto decide cuál.
+Para la tercera persona se usa {لِ} (li) + forma cortada: {لِيَكُنْ نُورٌ} (li-yakun nūrun) «haya luz».
 
-## Criterio de lectura
-
-El versículo del Padrenuestro trae dos plurales irregulares en la misma frase: {رَبَّنَا آتِنَا لَوْجَنَا الْيَوْمَ وَاغْفِرْ لَنَا ذُيُوبَنَا}. En {لَوْجَنَا} el singular {لَوْز} no aparece, y aun así la terminación {ـنَا} muestra el primer plural; en {ذُيُوبَنَا} lo mismo. Quien busca el singular para entender el plural no encuentra nada en {لَوْجَنَا} y concluye que leyó mal. El plural estaba entero dentro de la palabra, y la forma {أَفْعَال} es lo que autoriza la lectura: {لَوْز} más el molde daría {لَوَازَ}, que nadie dice. Lo que produce {لَوْجَنَا} es {لَوْج} más la terminación, con la {ج} de la raíz convertida en {ـنَ}.`),
+Para llamar a alguien, se pone {يَا} (yā) antes del nombre: {يَا رَبُّ} (yā rabbu) «oh Señor».`),
   vocab: [
-    V('كُتُب', 'كتب', 'libros; plural de {كِتَاب}'),
-    V('رِجَال', 'رجل', 'hombres; plural irregular'),
-    V('نِسَاء', 'نساء', 'mujeres; plural irregular'),
-    V('أَشْجَار', 'شجرة', 'árboles'),
-    V('أَقْوَال', 'قول', 'dichos; el plural regular masculino llega a lo abstracto'),
-    V('جَمَال', 'جمال', 'bellezas'),
-    V('مُعَلِّمُونَ', 'معلم', 'maestros'),
-    V('مُعَلِّمَاتٌ', 'معلم', 'maestras'),
-    V('مَلِكُوت', 'ملكوت', 'reino; algunos aceptan el plural regular'),
-    V('لَوْجَنَا', 'لوز', 'el plural de almendra en el Padrenuestro'),
-    V('ذُيُوبَنَا', 'ذنب', 'nuestros pecados'),
-    V('بَشَر', 'بشر', 'seres humanos; plural irregular'),
-    V('أَلْفَة', 'ألف', 'el sustantivo de los números del tres al diez'),
-    V('مِئَة', 'مئة', 'cien'),
-    V('وَالِدَانِ', 'والد', 'los dos padres'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es el plural regular de {مُعَلِّمَة}?'),
-    options: [T('مُعَلِّمُونَ'), T('مُعَلِّمَاتٌ'), T('مُعَلِّمِينَ'), T('مَلَامِح')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete el plural de {كِتَاب}: ___تُب'),
-      answer: 'كُ',
-      hint: T('Es el patrón {فُعُول}, con la raíz ك ت ب dentro.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Associe patrón y plural.'),
-      pairs: [
-        { a: T('فُعُول'), b: T('كُتُب') },
-        { a: T('فُعَالَة'), b: T('رِجَال') },
-        { a: T('مَفَاعِل'), b: T('جَمَال') },
-        { a: T('أَفْعَال'), b: T('أَقْوَال') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál de estos plurales no sigue ningún patrón?'),
-      options: [T('أَشْجَار'), T('رِجَال'), T('أَقْلَام'), T('جَمَال')],
-      answer: 1,
-    },
-    {
-      kind: 'choose',
-      prompt: T('En {لَوْجَنَا}, ¿cuántas pistas de plural trae la palabra?'),
-      options: [T('Ninguna'), T('La terminación {ـنَا}'), T('La shadda'), T('El artículo')],
-      answer: 1,
-    },
+    V('قَامَ', 'قام', '(qāma) se levantó'),
+    V('حَمَلَ', 'حمل', '(ḥamala) cargó'),
+    V('مَشَى', 'مشى', '(mashā) anduvo'),
+    V('طَلَبَ', 'طلب', '(ṭalaba) pidió, buscó'),
+    V('وَجَدَ', 'وجد', '(wajada) halló'),
+    V('خَافَ', 'خاف', '(khāfa) temió'),
+    V('سَرِير', 'سرير', '(sarīr) lecho'),
+    V('مَرْيَم', 'مريم', '(maryam) María'),
+    V('نِعْمَة', 'نعمة', '(niʿma) gracia'),
+    V('يَا', 'يا', '(yā) oh (para llamar)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El plural regular masculino es {ـون} en el nominativo y {ـين} en los demás casos; el femenino es {ـات}.',
-      ),
-    },
-    { n: '2', text: T('**Decide el género: {مُعَلِّم} da {مُعَلِّمُونَ} y {مُعَلِّمَة} da {مُعَلِّمَاتٌ}.**') },
-    {
-      n: '3',
-      text: T(
-        'El plural regular masculino está reservado al masculino humano y a pocas abstracciones; {رَجُل} da {رِجَال}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'En el plural roto manda el molde: cambia las vocales del patrón y conserva las consonantes de la raíz.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Los plurales humanos, los colectivos y los numerales contados no siguen ningún patrón.',
-      ),
-    },
+    { n: '1', text: T('Orden: forma cortada de «tú», sin {تَ}, con alif si empieza por dos consonantes.') },
+    { n: '2', text: T('Prohibición: {لَا} + forma cortada, con {تَ}.') },
+    { n: '3', text: T('Mujer: {-ī}. Varios: {-ū}.') },
   ],
   notes: [
-    {
-      label: T('Por qué funciona el molde'),
-      text: T(
-        '{كِتَاب} sigue {فُعُول} y da {كُتُب}, {غُرْفَة} sigue {فُعَالَة} y da {غُرَف}. El principio es el mismo en toda la lengua: la raíz ocupa las consonantes, el molde ocupa las vocales.',
-      ),
-    },
-    {
-      label: T('Dónde engaña el plural'),
-      text: T(
-        'En {بَقَر} y {إِبِل} el plural no cuenta animales, nombra el rebaño. Traducirlo como "las vacas" o "los camellos" invierte el número: el texto dice el grupo, y el lector tiene que mantener esa lectura.',
-      ),
-    },
+    { label: T('Dos {لَا} diferentes'), text: T('{لَا تَخَافُ} (lā takhāfu), con u al final, es información: «tú no temes». {لَا تَخَفْ}, con la forma cortada, es prohibición: «¡no temas!».') },
   ],
   examples: [
-    { text: 'كُتُبٌ', gloss: T('libros; patrón {فُعُول}') },
-    { text: 'رِجَالٌ', gloss: T('hombres; plural humano sin molde') },
-    { text: 'أَشْجَارٌ', gloss: T('árboles; plural regular femenino') },
-    { text: 'أَقْوَالٌ', gloss: T('dichos; el regular masculino llega a lo abstracto') },
-    { text: 'جَمَالٌ', gloss: T('bellezas; patrón {مَفَاعِل}') },
-    { text: 'مُعَلِّمُونَ', gloss: T('maestros; nominativo con {ـون}') },
-    { text: 'مُعَلِّمِينَ', gloss: T('maestros; acusativo o genitivo con {ـين}') },
-    { text: 'مُعَلِّمَاتٌ', gloss: T('maestras; {ـات} con damma final') },
-    { text: 'لَوْجَنَا', gloss: T('almendras; plural irregular, sin singular en la frase') },
+    { text: 'احْمِلْ سَرِيرَكَ وَامْشِ', translit: 'iḥmil sarīraka wa-mshi', gloss: T('Carga tu lecho y anda.') },
+    { text: 'لَا تَخَافِي يَا مَرْيَمُ', translit: 'lā takhāfī yā maryamu', gloss: T('No temas, María.') },
+    { text: 'اُطْلُبُوا تَجِدُوا', translit: 'uṭlubū tajidū', gloss: T('Buscad y hallaréis.') },
+    { text: 'فَقَالَ لَهُ: «اتْبَعْنِي»', translit: 'fa-qāla lahu: itbaʿnī', gloss: T('Y le dijo: «Sígueme».') },
   ],
   tables: [
-    {
-      caption: T('Los dos plurales regulares'),
-      head: [T('Tipo'), T('Sufijo'), T('Nominativo'), T('Otros casos'), T('Ejemplo')],
-      rows: [
-        [T('masculino regular'), 'ـون / ـين', 'ـُونَ', 'ـِينَ', 'مُعَلِّمُونَT('],
-        [T(')regular femenino'), 'ـات', 'ـَاتٌ', 'ـَاتٍ', 'مُعَلِّمَاتٌ'],
-      ],
-    },
-    {
-      caption: T('Los patrones del plural roto'),
-      head: [
-        T('Patrón'),
-        T('Singular'),
-        T('Plural'),
-        T('Glosa'),
-        T('Patrón'),
-        T('Singular'),
-        T('Plural'),
-        T('Glosa'),
-      ],
-      rows: [
-        ['فُعُول', 'كِتَاب', 'كُتُب', T('libros'), 'فُعَالَة', 'غُرْفَة', 'غُرَف', T('salas')],
-        ['أَفْعَال', 'حِمَار', 'أَحْمِر', T('burros'), 'مَفَاعِل', 'جَمِيل', 'جَمَال', T('bellezas')],
-        ['فَعِيل', 'شَدِيد', 'شُدَاد', T('los fuertes'), 'فُعَل', 'قَوْل', 'أَقْوَال', T('dichos')],
-      ],
-    },
-    {
-      caption: T('Plurales que no siguen patrón'),
-      head: [T('Tipo'), T('Ejemplo'), T('Qué ocurre')],
-      rows: [
-        [T('masculino humano'), 'رِجَال', T('ningún molde lo produce')],
-        [T('femenino humano'), 'نِسَاء', T('el singular es {نَسْوَة}')],
-        [T('colectivo'), 'بَقَر', T('nombra el rebaño, no los animales')],
-        [T('numerales contados'), 'أَلْفَة، مِئَة، أَلْف', T('tabla propia, del tres al mil')],
-        [T('nombre propio'), 'إِسْرَائِيل', T('el nombre absorbe el sustantivo del país')],
-      ],
-    },
+    { caption: T('La orden en cinco verbos'), head: [T('Verbo'), T('A un hombre'), T('A una mujer'), T('A varios')], rows: [['كَتَبَ (kataba)', 'اُكْتُبْ (uktub)', 'اُكْتُبِي (uktubī)', 'اُكْتُبُوا (uktubū)'], ['سَمِعَ (samiʿa)', 'اِسْمَعْ (ismaʿ)', 'اِسْمَعِي (ismaʿī)', 'اِسْمَعُوا (ismaʿū)'], ['ذَهَبَ (dhahaba)', 'اِذْهَبْ (idhhab)', 'اِذْهَبِي (idhhabī)', 'اِذْهَبُوا (idhhabū)'], ['قَالَ (qāla)', 'قُلْ (qul)', 'قُولِي (qūlī)', 'قُولُوا (qūlū)'], ['كَانَ (kāna)', 'كُنْ (kun)', 'كُونِي (kūnī)', 'كُونُوا (kūnū)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué forma es la orden «¡oye!», dicha a un hombre?'), options: [T('يَسْمَعُ'), T('اِسْمَعْ'), T('سَمِعَ')], answer: 1, explanation: T('La orden tiene el alif en lugar de {تَ}. Las otras son «él oye» y «él oyó».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe la orden «¡decid!», a varios hombres (verbo {قَالَ}): ___'), answer: 'قولوا', hint: T('La vocal larga es ū, y el final también.'), explanation: T('En plural la vocal larga vuelve: {قُولُوا}.') },
+    { kind: 'choose', prompt: T('¿Cómo se dice «¡no temas!» a una mujer?'), options: [T('لَا تَخَفْ'), T('لَا تَخَافِي'), T('لَا تَخَافُوا')], answer: 1, explanation: T('El final {-ī} marca a la mujer. Es lo que el ángel dice a María en Lucas 1:30.') },
+    { kind: 'match', prompt: T('Une la orden con su sentido.'), pairs: [{ a: 'اِذْهَبِي', b: T('¡ve! (mujer)') }, { a: 'اِذْهَبُوا', b: T('¡id!') }, { a: 'لَا تَذْهَبْ', b: T('¡no vayas!') }, { a: 'قُمْ', b: T('¡levántate!') }], answer: [0, 1, 2, 3], explanation: T('El final dice a quién se habla, y {لَا} convierte la orden en prohibición.') },
   ],
 };

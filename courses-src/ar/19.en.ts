@@ -2,179 +2,66 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 19,
-  title: T('The plural and its patterns'),
-  subtitle: T('كُتُب، رِجَال، مُعَلِّمُون، مُعَلِّمَات'),
-  section: T('Alphabets and writing'),
-  body: C(`## The plural that is only a suffix
+  title: T('Commands, requests and prohibitions'),
+  subtitle: T('اُكْتُبْ! لَا تَخَفْ!'),
+  section: T('The verb'),
+  bibleRef: ['JHN.5.8', 'LUK.1.30', 'MAT.7.7', 'MAT.9.9'],
+  body: C(`The command grows out of the cut form of the present, the same one that follows {لَمْ} (lam).
 
-A regular plural adds a suffix and touches nothing else. The masculine takes {ـون} in the nominative and {ـين} in the other cases: {مُعَلِّمُونَ} and {مُعَلِّمِينَ}. The feminine takes {ـات} in all of them: {مُعَلِّمَاتٌ} and {مُعَلِّمَاتٍ}.
+## How it is made
 
-What decides it is gender, not meaning. {مُعَلِّم} is masculine, so its regular plural is {مُعَلِّمُونَ}; {مُعَلِّمَة} is feminine, and the regular plural is {مُعَلِّمَاتٌ}. A noun with nothing to do with people follows the same count: {كِتَاب} is masculine and has {كُتُب}, while {شَجَرَة} is feminine and has {أَشْجَار}.
+Start from {تَكْتُبْ} (taktub) and take off {تَ}. What is left begins with two consonants, so it gains an alif with a vowel: {اُكْتُبْ} (uktub) "write!". The vowel of the alif is u when the middle of the verb has u, and i otherwise: {اِسْمَعْ} (ismaʿ) "hear!", {اِذْهَبْ} (idhhab) "go!".
 
-There is then a restriction that is usually the first surprise: **the regular masculine plural is reserved for human males** and for a few abstractions. {رَجُل} becomes neither {رَجُول} nor {رَجُلان} as a normal plural, but {رِجَال}. That is why {أَقْوَال} is the plural of {قَوْل} and not of {قَائِل}.
+To a woman add {-ī}: {اُكْتُبِي} (uktubī). To several men, {-ū}: {اُكْتُبُوا} (uktubū).
 
-## The patterns are the part that pays
+After another linked word, the alif is written and not said: {اِمْشِ} (imshi) "walk!", but {وَامْشِ} (wa-mshi) "and walk!".
 
-When the plural is not regular, Arabic builds it from a pattern. A pattern is a mould of three or four vowels and consonants with the root fitted inside, and that is why it recurs. {كِتَاب} enters the {فُعُول} mould and comes out {كُتُب}; {غُرْفَة} enters {فُعَالَة} and comes out {غُرَف}; {جَمِيل} enters {مَفَاعِل} and comes out {جَمَال}.
+## Short commands
 
-The count is mechanical, and that is why it works: replace the vowels of the mould, keep the consonants of the root in order, and you have the plural. It is neither poetic nor decorative. It is the same principle that turns {كِتَاب} into {كِتَابَة} through {مَفْعَالَة}, and a reader who spots the mould reads a plural he has never met.
+If what is left already begins with a consonant and a vowel, no alif is needed: {قُلْ} (qul) "say!", {قُمْ} (qum) "get up!", {كُنْ} (kun) "be!". With {-ī} and {-ū} the long vowel returns: {قُولِي} (qūlī), {قُولُوا} (qūlū).
 
-## Plurals nobody produces
+## Forbidding
 
-The patterns do not cover everything, and the exception gets the rest of the lesson.
+{لَا} (lā) + cut form: {لَا تَخَفْ} (lā takhaf) "do not fear!", to a man; {لَا تَخَافِي} (lā takhāfī), to a woman; {لَا تَخَافُوا} (lā takhāfū), to several people.
 
-Human plurals escape: {رِجَال}, {نِسَاء}, {بَشَر}, {وَالِدَانِ}, {أَبَوَانِ}. No mould produces them, and the plural of {رَجُل} looks like nothing else in the language. Collective plurals behave the same way, where the name of an animal names the herd: {بَقَر} does not mean two cows, it means cattle.
+## "Let there be"
 
-Then there are the counted words, which follow a table of their own: {أَلْفَة} for three to ten, {مِئَة} for a hundred, {أَلْف} for a thousand. A proper noun that has swallowed the name of the country is another case: {كَيْفَا} and {إِسْرَائِيل} can be plurals of {كَيْف} and {إِسْرَائِيل} and {مِصْر} and {دُبَيْر}, and context decides which.
+For the third person use {لِ} (li) + cut form: {لِيَكُنْ نُورٌ} (li-yakun nūrun) "let there be light".
 
-## Reading criterion
-
-The Lord's Prayer verse carries two irregular plurals in one clause: {رَبَّنَا آتِنَا لَوْجَنَا الْيَوْمَ وَاغْفِرْ لَنَا ذُيُوبَنَا}. In {لَوْجَنَا} the singular {لَوْز} never appears, and even so the ending {ـنَا} shows the first person plural; in {ذُيُوبَنَا} the same. A reader who looks for the singular in order to understand the plural finds nothing in {لَوْجَنَا} and concludes he has misread. The plural was inside the word all along, and the {أَفْعَال} shape is what licenses the reading: {لَوْز} plus the mould would give {لَوَازَ}, which nobody says. What produces {لَوْجَنَا} is {لَوْج} plus the ending, with the {ج} of the root turned into {ـنَ}.`),
+To call someone, put {يَا} (yā) before the name: {يَا رَبُّ} (yā rabbu) "O Lord".`),
   vocab: [
-    V('كُتُب', 'كتب', 'books; plural of {كِتَاب}'),
-    V('رِجَال', 'رجل', 'men; irregular plural'),
-    V('نِسَاء', 'نساء', 'women; irregular plural'),
-    V('أَشْجَار', 'شجرة', 'trees'),
-    V('أَقْوَال', 'قول', 'sayings; the regular masculine plural reaches abstractions'),
-    V('جَمَال', 'جمال', 'beauties'),
-    V('مُعَلِّمُونَ', 'معلم', 'teachers'),
-    V('مُعَلِّمَاتٌ', 'معلم', 'teachers, feminine'),
-    V('مَلِكُوت', 'ملكوت', 'kingdom; some accept the regular plural'),
-    V('لَوْجَنَا', 'لوز', "the plural of almond in the Lord's Prayer"),
-    V('ذُيُوبَنَا', 'ذنب', 'our sins'),
-    V('بَشَر', 'بشر', 'human beings; irregular plural'),
-    V('أَلْفَة', 'ألف', 'the noun for the numbers three to ten'),
-    V('مِئَة', 'مئة', 'hundred'),
-    V('وَالِدَانِ', 'والد', 'the two parents'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What is the regular plural of {مُعَلِّمَة}?'),
-    options: [T('مُعَلِّمُونَ'), T('مُعَلِّمَاتٌ'), T('مُعَلِّمِينَ'), T('مَلَامِح')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the plural of {كِتَاب}: ___تُب'),
-      answer: 'كُ',
-      hint: T('It is the {فُعُول} pattern, with the root ك ت ب inside.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match pattern and plural.'),
-      pairs: [
-        { a: T('فُعُول'), b: T('كُتُب') },
-        { a: T('فُعَالَة'), b: T('رِجَال') },
-        { a: T('مَفَاعِل'), b: T('جَمَال') },
-        { a: T('أَفْعَال'), b: T('أَقْوَال') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which of these plurals follows no pattern?'),
-      options: [T('أَشْجَار'), T('رِجَال'), T('أَقْلَام'), T('جَمَال')],
-      answer: 1,
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {لَوْجَنَا}, how many clues to the plural does the word carry?'),
-      options: [T('None'), T('The ending {ـنَا}'), T('The shadda'), T('The article')],
-      answer: 1,
-    },
+    V('قَامَ', 'قام', '(qāma) he rose'),
+    V('حَمَلَ', 'حمل', '(ḥamala) he carried'),
+    V('مَشَى', 'مشى', '(mashā) he walked'),
+    V('طَلَبَ', 'طلب', '(ṭalaba) he asked, sought'),
+    V('وَجَدَ', 'وجد', '(wajada) he found'),
+    V('خَافَ', 'خاف', '(khāfa) he feared'),
+    V('سَرِير', 'سرير', '(sarīr) bed'),
+    V('مَرْيَم', 'مريم', '(maryam) Mary'),
+    V('نِعْمَة', 'نعمة', '(niʿma) grace'),
+    V('يَا', 'يا', '(yā) O (calling)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The regular masculine plural is {ـون} in the nominative and {ـين} elsewhere; the feminine is {ـات}.',
-      ),
-    },
-    { n: '2', text: T('**Gender decides: {مُعَلِّم} gives {مُعَلِّمُونَ} and {مُعَلِّمَة} gives {مُعَلِّمَاتٌ}.**') },
-    {
-      n: '3',
-      text: T(
-        'The regular masculine plural is reserved for human males and few abstractions; {رَجُل} gives {رِجَال}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'In a broken plural the mould rules: replace the vowels of the pattern and keep the consonants of the root.',
-      ),
-    },
-    {
-      n: '5',
-      text: T('Human plurals, collective plurals and counted numerals follow no pattern.'),
-    },
+    { n: '1', text: T('Command: cut form of "you", without {تَ}, with alif if it starts with two consonants.') },
+    { n: '2', text: T('Prohibition: {لَا} + cut form, keeping {تَ}.') },
+    { n: '3', text: T('Woman: {-ī}. Several: {-ū}.') },
   ],
   notes: [
-    {
-      label: T('Why the mould works'),
-      text: T(
-        '{كِتَاب} follows {فُعُول} and gives {كُتُب}, {غُرْفَة} follows {فُعَالَة} and gives {غُرَف}. The principle is the same across the language: the root takes the consonants, the mould takes the vowels.',
-      ),
-    },
-    {
-      label: T('Where the plural misleads'),
-      text: T(
-        'In {بَقَر} and {إِبِل} the plural does not count animals, it names the herd. Rendering it as "the cows" or "the camels" inverts the number: the text says the group, and the reader has to keep that reading.',
-      ),
-    },
+    { label: T('Two different {لَا}'), text: T('{لَا تَخَافُ} (lā takhāfu), with final u, is a statement: "you do not fear". {لَا تَخَفْ}, with the cut form, is a prohibition: "do not fear!".') },
   ],
   examples: [
-    { text: 'كُتُبٌ', gloss: T('books; the {فُعُول} pattern') },
-    { text: 'رِجَالٌ', gloss: T('men; a human plural with no mould') },
-    { text: 'أَشْجَارٌ', gloss: T('trees; regular feminine plural') },
-    { text: 'أَقْوَالٌ', gloss: T('sayings; the regular masculine reaches the abstract') },
-    { text: 'جَمَالٌ', gloss: T('beauties; the {مَفَاعِل} pattern') },
-    { text: 'مُعَلِّمُونَ', gloss: T('teachers; nominative with {ـون}') },
-    { text: 'مُعَلِّمِينَ', gloss: T('teachers; accusative or genitive with {ـين}') },
-    { text: 'مُعَلِّمَاتٌ', gloss: T('teachers, feminine; {ـات} with a final damma') },
-    { text: 'لَوْجَنَا', gloss: T('almonds; an irregular plural, with no singular in the clause') },
+    { text: 'احْمِلْ سَرِيرَكَ وَامْشِ', translit: 'iḥmil sarīraka wa-mshi', gloss: T('Carry your bed and walk.') },
+    { text: 'لَا تَخَافِي يَا مَرْيَمُ', translit: 'lā takhāfī yā maryamu', gloss: T('Do not fear, Mary.') },
+    { text: 'اُطْلُبُوا تَجِدُوا', translit: 'uṭlubū tajidū', gloss: T('Seek and you will find.') },
+    { text: 'فَقَالَ لَهُ: «اتْبَعْنِي»', translit: 'fa-qāla lahu: itbaʿnī', gloss: T('And he said to him, "Follow me".') },
   ],
   tables: [
-    {
-      caption: T('The two regular plurals'),
-      head: [T('Type'), T('Suffix'), T('Nominative'), T('Other cases'), T('Example')],
-      rows: [
-        [T('regular masculine'), 'ـون / ـين', 'ـُونَ', 'ـِينَ', 'مُعَلِّمُونَT('],
-        [T(')regular feminine'), 'ـات', 'ـَاتٌ', 'ـَاتٍ', 'مُعَلِّمَاتٌ'],
-      ],
-    },
-    {
-      caption: T('The patterns of the broken plural'),
-      head: [
-        T('Pattern'),
-        T('Singular'),
-        T('Plural'),
-        T('Gloss'),
-        T('Pattern'),
-        T('Singular'),
-        T('Plural'),
-        T('Gloss'),
-      ],
-      rows: [
-        ['فُعُول', 'كِتَاب', 'كُتُب', T('books'), 'فُعَالَة', 'غُرْفَة', 'غُرَف', T('rooms')],
-        ['أَفْعَال', 'حِمَار', 'أَحْمِر', T('donkeys'), 'مَفَاعِل', 'جَمِيل', 'جَمَال', T('beauties')],
-        ['فَعِيل', 'شَدِيد', 'شُدَاد', T('the strong'), 'فُعَل', 'قَوْل', 'أَقْوَال', T('sayings')],
-      ],
-    },
-    {
-      caption: T('Plurals that follow no pattern'),
-      head: [T('Type'), T('Example'), T('What happens')],
-      rows: [
-        [T('human masculine'), 'رِجَال', T('no mould produces it')],
-        [T('human feminine'), 'نِسَاء', T('the singular is {نَسْوَة}')],
-        [T('collective'), 'بَقَر', T('it names the herd, not the animals')],
-        [
-          T('counted numerals'),
-          'أَلْفَة، مِئَة، أَلْف',
-          T('a table of its own, from three to a thousand'),
-        ],
-        [T('proper noun'), 'إِسْرَائِيل', T('the name swallows the noun of the country')],
-      ],
-    },
+    { caption: T('The command in five verbs'), head: [T('Verb'), T('To a man'), T('To a woman'), T('To several')], rows: [['كَتَبَ (kataba)', 'اُكْتُبْ (uktub)', 'اُكْتُبِي (uktubī)', 'اُكْتُبُوا (uktubū)'], ['سَمِعَ (samiʿa)', 'اِسْمَعْ (ismaʿ)', 'اِسْمَعِي (ismaʿī)', 'اِسْمَعُوا (ismaʿū)'], ['ذَهَبَ (dhahaba)', 'اِذْهَبْ (idhhab)', 'اِذْهَبِي (idhhabī)', 'اِذْهَبُوا (idhhabū)'], ['قَالَ (qāla)', 'قُلْ (qul)', 'قُولِي (qūlī)', 'قُولُوا (qūlū)'], ['كَانَ (kāna)', 'كُنْ (kun)', 'كُونِي (kūnī)', 'كُونُوا (kūnū)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which form is the command "hear!", said to a man?'), options: [T('يَسْمَعُ'), T('اِسْمَعْ'), T('سَمِعَ')], answer: 1, explanation: T('The command has alif in place of {تَ}. The others are "he hears" and "he heard".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write the command "say!", to several men (verb {قَالَ}): ___'), answer: 'قولوا', hint: T('The long vowel is ū, and so is the ending.'), explanation: T('In the plural the long vowel returns: {قُولُوا}.') },
+    { kind: 'choose', prompt: T('How do you say "do not fear!" to a woman?'), options: [T('لَا تَخَفْ'), T('لَا تَخَافِي'), T('لَا تَخَافُوا')], answer: 1, explanation: T('The ending {-ī} marks the woman. It is what the angel says to Mary in Luke 1:30.') },
+    { kind: 'match', prompt: T('Match the command with its meaning.'), pairs: [{ a: 'اِذْهَبِي', b: T('go! (to a woman)') }, { a: 'اِذْهَبُوا', b: T('go! (to several)') }, { a: 'لَا تَذْهَبْ', b: T('do not go!') }, { a: 'قُمْ', b: T('get up!') }], answer: [0, 1, 2, 3], explanation: T('The ending says who is addressed, and {لَا} turns the command into a prohibition.') },
   ],
 };

@@ -2,195 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 18,
-  title: T('El artículo definido y sus tres formas'),
-  subtitle: T('الشَّمْس، الْقَمَر، ٱلْعَالَمِينَ'),
-  section: T('Alfabetos y escritura'),
-  body: C(`## Qué hace el artículo
+  title: T('El adjetivo y la comparación'),
+  subtitle: T('كَبِير، أَكْبَر'),
+  section: T('El nombre y la frase'),
+  bibleRef: ['JHN.10.11', 'JHN.14.28', 'GEN.1.16', '1CO.13.13'],
+  body: C(`El adjetivo va después del nombre y lo copia en cuatro cosas: género, número, caso y artículo. {الْبَيْتُ الْكَبِيرُ} (al-baytu l-kabīru) «la casa grande», {بَيْتٌ كَبِيرٌ} (baytun kabīrun) «una casa grande», {الْمَدِينَةُ الْكَبِيرَةُ} (al-madīnatu l-kabīratu) «la ciudad grande».
 
-{ال} es un morfema de definitud: convierte un sustantivo cualquiera en un sustantivo determinado. {قَمَر} es una luna entre otras, y {الْقَمَر} es la luna que el interlocutor ya tiene en mente, o la que el texto ha vuelto única. El español no tiene equivalente, porque su artículo marca una clase y no una identidad.
+## El artículo decide
 
-Esa es la idea. Lo demás es sobre las tres formas que este morfema adopta en la página, y son tres porque el sonido del artículo se adapta a la letra que viene después.
+Con artículo en los dos, es una expresión: «la casa grande». Con artículo solo en el nombre, es una frase: {الْبَيْتُ كَبِيرٌ} (al-baytu kabīrun) «la casa es grande».
 
-## Ante una letra del sol, el lām está escrito y mudo
+## Mayor, menor
 
-Las veintiocho consonantes se dividen en dos clases de catorce. Las catorce letras del sol son {ت ث د ذ ر ز س ش ص ض ط ظ ن ه}; las catorce de la luna son {ا ب ج ح خ ع غ ف ق ك ل م و ي}. Ante la luna el artículo se pronuncia entero. Ante el sol el lām se absorbe: **el {ل} sigue escrito y mudo, y la letra del sol aparece geminada**.
+El comparativo tiene un solo molde: {أَ}, dos consonantes juntas, a, última consonante. De {كَبِير} (kabīr) «grande» viene {أَكْبَر} (akbar) «mayor»; de {عَظِيم} (ʿaẓīm) «grandioso», {أَعْظَم} (aʿẓam). «Que» es {مِنْ} (min): {أَعْظَمُ مِنْ} (aʿẓamu min) «mayor que».
 
-Quien está aprendiendo a leer tiene aquí la pista más fiable de la lengua. {الشَّمْس} es el único nombre del texto en que el artículo no suena como artículo, y la shadda señala exactamente dónde se tragó el sonido.
+Esta forma no cambia para el femenino ni para el plural, y no lleva n.
 
-## La tercera forma, y sus dos apariciones
+## El mayor
 
-El alif del artículo tiene dos grabados. En la forma ordinaria es un {ا} común y sin nada encima, como en {الْقَمَر}. En la que usa la tradición textual del Corán es el {ٱ}, un alif con un signo encima que lo distingue de una palabra que empieza por alif hamza. Aparece en dos sitios y solo en dos: cuando el artículo abre la frase y cuando la palabra está en iḍāafa con un nombre propio o con el nombre de Dios.
+Para «el mayor», la misma palabra lleva artículo, {النُّورَ الْأَكْبَرَ} (an-nūra l-akbara) «la luz mayor», o se une a lo que sigue: {أَكْبَرُ مَلِكٍ} (akbaru malikin) «el rey más grande», {أَعْظَمَهُنَّ} (aʿẓamahunna) «el mayor de ellos».
 
-{ٱلْعَالَمِينَ} es el ejemplo que muestra los dos a la vez. La palabra tiene iḍāafa, {ٱلْعَامِ: عَالَمِينَ}, el segundo elemento es un nombre propio, y aun así el plural recuperó el artículo. Quien traduce {وَمَنْ يُؤْمِنْ بِٱللَّهِ} por "y quien cree en Dios" ha entendido lo que pasa dentro de la palabra, aunque no conozca la regla.
-
-## Cuándo desaparece el artículo
-
-La excepción es mayor de lo que parece, y merece el espacio que tiene.
-
-En la iḍāafa el segundo elemento pierde el artículo: {كِتَابُ الْمُعَلِّمِ}, el libro del maestro, y no {كِتَابُ الْمُعَلِّمُ}. Un artículo en los dos lados no es una iḍāafa sino dos construcciones sin relación.
-
-Después están los casos en que el artículo se omite por regla y no por construcción. Los nombres propios no lo reciben normalmente: {مَكَّة} y {مَدْيَنَ} son lugares, {مُحَمَّد} y {عِيسَى} son personas. Un sustantivo indefinido bajo preposición tampoco: {فِي بَيْتِ} y {فِي الْبَيْتِ} son dos frases distintas, y la segunda añade lo que el texto sabe y la primera no.
-
-Por último, el nombre de Dios es una mezcla de reglas: {الله} se escribe con {ا} en vez de {ٱ}, porque es nombre propio, y {أَسْمَاءُهُ} deja el sustantivo sin artículo porque está en iḍāafa. Cada palabra tiene la suya, y por eso el sistema resiste a ser enseñado como una regla única.
-
-## Criterio de lectura
-
-En {أَنْتُمْ نُورُ الْعَالَمِ} pasan las dos cosas a la vez. {نُورُ} va sin artículo porque encabeza una iḍāafa, {الْعَالَمِ} va en genitivo porque la sigue, y la {ع} del artículo es letra de la luna, así que el artículo se pronuncia entero. Una frase de siete palabras trae dos construcciones y un caso, y quien solo lee el sustantivo pierde las tres cosas.`),
+Con artículo existe un femenino propio: {الْعُظْمَى} (al-ʿuẓmā) «la grandiosa, la mayor», como con {الْوَصِيَّةُ} (al-waṣiyyatu) «el mandamiento», femenino en árabe.`),
   vocab: [
-    V('ال', 'ال', 'el artículo definido'),
-    V('ٱل', 'ٱل', 'el artículo con alif de wasla'),
-    V('الشَّمْس', 'شمس', 'el sol; aquí el artículo es mudo'),
-    V('الْقَمَر', 'قمر', 'la luna; el artículo suena entero'),
-    V('ٱلْعَالَمِينَ', 'عالم', 'del mundo; artículo en el plural de una iḍāafa'),
-    V('السَّمَاوَات', 'سماوات', 'los cielos'),
-    V('نُور', 'نور', 'luz'),
-    V('الْعَالَم', 'عالم', 'el mundo; en iḍāafa'),
-    V('كِتَاب', 'كتاب', 'libro'),
-    V('الْمُعَلِّم', 'معلم', 'el maestro'),
-    V('كِتَابُهُ', 'كتاب', 'su libro'),
-    V('فِي بَيْتِ', 'بيت', 'en una casa'),
-    V('مَكَّة', 'مكة', 'La Meca'),
-    V('الْمَلَكُوت', 'ملكوت', 'el reino'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En {الشَّمْس}, ¿qué pasa con el lām del artículo?'),
-    options: [T('Se gemina'), T('Está escrito y mudo'), T('Se vuelve shadda'), T('Se omite')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete con la letra de la luna: {ال___رَ}, "la tierra".'),
-      answer: 'أَ',
-      hint: T('El alif forma parte del propio nombre de la tierra.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué palabra conserva el artículo dentro de una iḍāafa?'),
-      options: [T('كِتَابُ الْمُعَلِّمِ'), T('الْمَلَكُوتِ'), T('نُورُ الْعَالَمِ'), T('فِي بَيْتِ')],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Associe clase y comportamiento.'),
-      pairs: [
-        { a: T('الشَّمْس'), b: T('letra del sol') },
-        { a: T('الْقَمَر'), b: T('letra de la luna') },
-        { a: T('ٱلْعَالَمِينَ'), b: T('artículo con wasla') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuántas letras tiene cada clase?'),
-      options: [T('12'), T('13'), T('14'), T('15')],
-      answer: 2,
-    },
+    V('كَبِير', 'كبير', '(kabīr) grande'),
+    V('صَغِير', 'صغير', '(ṣaghīr) pequeño'),
+    V('عَظِيم', 'عظيم', '(ʿaẓīm) grandioso'),
+    V('صَالِح', 'صالح', '(ṣāliḥ) bueno'),
+    V('رَاعٍ', 'راع', '(rāʿin) pastor'),
+    V('أَعْظَم', 'أعظم', '(aʿẓam) mayor'),
+    V('حُكْم', 'حكم', '(ḥukm) gobierno'),
+    V('رَجَاء', 'رجاء', '(rajāʾ) esperanza'),
+    V('إِيمَان', 'إيمان', '(īmān) fe'),
+    V('قَدِيم', 'قديم', '(qadīm) antiguo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('{ال} marca definitud: sin él el sustantivo es indefinido, con él es determinado.'),
-    },
-    {
-      n: '2',
-      text: T(
-        '**Ante una letra del sol el {ل} está escrito y mudo, y la letra del sol queda geminada.**',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Hay catorce letras del sol y catorce de la luna, y juntas dan las veintiocho del alfabeto.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'En la iḍāafa el segundo elemento pierde el artículo, pero un plural o un nombre propio puede recuperarlo, como en {ٱلْعَالَمِينَ}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Los nombres propios y los sustantivos indefinidos bajo preposición no reciben artículo.',
-      ),
-    },
+    { n: '1', text: T('El adjetivo sigue al nombre en género, número, caso y artículo.') },
+    { n: '2', text: T('Comparativo: molde {أَكْبَر} + {مِنْ} «que».') },
+    { n: '3', text: T('El comparativo no lleva n final y no cambia con {مِنْ}.') },
   ],
   notes: [
-    {
-      label: T('Por qué la shadda'),
-      text: T(
-        'La shadda de la letra del sol es la huella del sonido que el {ل} perdió. No pertenece a la raíz, así que quien la lee como geminación de raíz anda buscando un radical doble que no existe.',
-      ),
-    },
-    {
-      label: T('El {ال} de {الله}'),
-      text: T(
-        'El nombre de Dios es la forma más citada del artículo y la más irregular: se escribe con {ا} sencillo, el segundo {ل} lleva un alif corto encima, y el nombre recibe una terminación de caso que ninguna otra palabra recibe, la {اللهِ} del genitivo.',
-      ),
-    },
+    { label: T('Bueno, mejor'), text: T('{خَيْر} (khayr) quiere decir «el bien», y con {مِنْ} quiere decir «mejor que». Es un comparativo que perdió el molde común por ser muy usado.') },
   ],
   examples: [
-    { text: 'الشَّمْس', gloss: T('el sol; la shadda ocupa el lugar del sonido del lām') },
-    { text: 'الْقَمَر', gloss: T('la luna; el artículo entero') },
-    { text: 'ٱلْعَالَمِينَ', gloss: T('del mundo; el artículo vuelve en el plural de una iḍāafa') },
-    { text: 'أَنْتُمْ نُورُ الْعَالَمِ', gloss: T('vosotros sois la luz del mundo') },
-    { text: 'كِتَابُ الْمُعَلِّمِ', gloss: T('el libro del maestro') },
-    { text: 'كِتَابُهُ', gloss: T('su libro') },
-    { text: 'فِي بَيْتِ', gloss: T('en una casa; sin artículo') },
-    { text: 'مَكَّةَ', gloss: T('La Meca; nombre propio sin artículo') },
-    { text: 'الْمَلَكُوت', gloss: T('el reino; artículo ante letra de la luna') },
+    { text: 'أَنَا هُوَ الرَّاعِي الصَّالِحُ', translit: 'anā huwa r-rāʿī ṣ-ṣāliḥu', gloss: T('Yo soy el buen pastor.') },
+    { text: 'لِأَنَّ أَبِي أَعْظَمُ مِنِّي', translit: 'li-anna abī aʿẓamu minnī', gloss: T('Porque mi Padre es mayor que yo.') },
+    { text: 'النُّورَ الْأَكْبَرَ لِحُكْمِ النَّهَارِ', translit: 'an-nūra l-akbara li-ḥukmi n-nahāri', gloss: T('La luz mayor para gobernar el día.') },
+    { text: 'وَلكِنَّ أَعْظَمَهُنَّ الْمَحَبَّةُ', translit: 'wa-lākinna aʿẓamahunna l-maḥabbatu', gloss: T('Pero el mayor de ellos es el amor.') },
   ],
   tables: [
-    {
-      caption: T('Las tres formas del artículo por escrito'),
-      head: [T('Contexto'), T('Escrito'), T('Lo que suena'), T('Ejemplo')],
-      rows: [
-        [T('letra de la luna'), 'الـ', T('el lām y el alif suenan'), 'الْقَمَر'],
-        [
-          T('letra del sol'),
-          T('الـ con el lām escrito y mudo'),
-          T('solo el sonido de la letra del sol, doble'),
-          'الشَّمْس',
-        ],
-        [T('forma uthmaní'), 'ٱلـ', T('el alif de wasla, sin sonido propio'), 'ٱلْعَالَمِينَ'],
-        [
-          T('segundo elemento de una iḍāafa'),
-          T('sin artículo'),
-          T('los dos elementos suenan enteros'),
-          'كِتَابُ الْمُعَلِّمِ',
-        ],
-      ],
-    },
-    {
-      caption: T('Las dos clases de letra'),
-      head: [T('Clase'), T('Letras'), T('Comportamiento'), T('Ejemplo')],
-      rows: [
-        [
-          T('del sol'),
-          'ت ث د ذ ر ز س ش ص ض ط ظ ن ه',
-          T('el lām se absorbe y la letra del sol gemina'),
-          'الشَّمْس',
-        ],
-        [
-          T('de la luna'),
-          'ا ب ج ح خ ع غ ف ق ك ل م و ي',
-          T('el artículo se pronuncia entero'),
-          'الْقَمَر',
-        ],
-      ],
-    },
-    {
-      caption: T('Dónde desaparece el artículo'),
-      head: [T('Situación'), T('Qué ocurre'), T('Ejemplo')],
-      rows: [
-        [T('iḍāafa'), T('el segundo elemento pierde el artículo'), 'كِتَابُ الْمُعَلِّمِ'],
-        [T('sustantivo regido'), T('sin artículo cuando es indefinido'), 'فِي بَيْتِ'],
-        [T('nombre propio'), T('no recibe el artículo'), 'مَكَّة'],
-        [T('iḍāafa con nombre propio'), T('el plural recupera el artículo'), 'ٱلْعَالَمِينَ'],
-      ],
-    },
+    { caption: T('Del adjetivo al comparativo'), head: [T('Adjetivo'), T('Comparativo'), T('Sentido')], rows: [['كَبِير (kabīr)', 'أَكْبَر (akbar)', T('grande, mayor')], ['صَغِير (ṣaghīr)', 'أَصْغَر (aṣghar)', T('pequeño, menor')], ['عَظِيم (ʿaẓīm)', 'أَعْظَم (aʿẓam)', T('grandioso, mayor')], ['كَثِير (kathīr)', 'أَكْثَر (akthar)', T('mucho, más')], ['قَرِيب (qarīb)', 'أَقْرَب (aqrab)', T('cercano, más cercano')], ['حَسَن (ḥasan)', 'أَحْسَن (aḥsan)', T('bueno, mejor')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cómo se dice «la ciudad grande»?'), options: [T('الْمَدِينَةُ الْكَبِيرَةُ'), T('الْمَدِينَةُ كَبِيرَةٌ'), T('الْمَدِينَةُ الْكَبِيرُ')], answer: 0, explanation: T('El adjetivo copia el artículo y el femenino. La segunda opción es la frase «la ciudad es grande».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe el comparativo de {كَبِير} («mayor»): ___'), answer: ['أكبر', 'اكبر'], hint: T('Una letra delante de las tres consonantes, sin vocal larga.'), explanation: T('La ī de {كَبِير} cae y entra {أَ} al comienzo: {أَكْبَر}.') },
+    { kind: 'choose', prompt: T('Después de un comparativo, ¿qué palabra quiere decir «que»?'), options: [T('مِنْ'), T('إِلَى'), T('مَعَ')], answer: 0, explanation: T('Se dice {أَعْظَمُ مِنِّي} «mayor que yo», con {مِنْ}, que también es «de».') },
+    { kind: 'match', prompt: T('Une el adjetivo con su comparativo.'), pairs: [{ a: 'صَغِير', b: 'أَصْغَر' }, { a: 'عَظِيم', b: 'أَعْظَم' }, { a: 'كَثِير', b: 'أَكْثَر' }, { a: 'قَرِيب', b: 'أَقْرَب' }], answer: [0, 1, 2, 3], explanation: T('Las tres consonantes son las mismas en los dos.') },
   ],
 };

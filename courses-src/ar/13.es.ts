@@ -2,106 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 13,
-  title: T('Numerales y concordancia'),
-  subtitle: T('Del uno al mil'),
-  section: T('El nombre'),
-  body: C(`## Del 3 al 10 el numeral es femenino
+  title: T('El presente y el futuro'),
+  subtitle: T('يَكْتُبُ، سَيَكْتُبُ'),
+  section: T('El verbo'),
+  bibleRef: ['JHN.10.27', 'PSA.23.6', 'JHN.14.26'],
+  body: C(`El pasado marca la persona al final. El presente la marca al comienzo, y a veces también al final: {كَتَبَ} (kataba) «escribió», {يَكْتُبُ} (yaktubu) «él escribe, está escribiendo».
 
-De {ثَلَاثَة} a {عَشَرَة}, el numeral aparece en forma femenina incluso ante un sustantivo masculino: {ثَلَاثَةُ أَيَّامٍ} es «tres días», y no «tres libro». No es un error, es la herencia de una regla antigua que trataba el sustantivo contado como femenino. {اِثْنَانِ} es el único numeral que concuerda con normalidad.
+## Las cuatro letras del comienzo
 
-## El sustantivo va a genitivo
+{أَ} «yo», {تَ} «tú, ella», {يَ} «él, ellos», {نَ} «nosotros»: {أَكْتُبُ} (aktubu), {تَكْتُبُ} (taktubu), {يَكْتُبُ}, {نَكْتُبُ} (naktubu). {تَكْتُبُ} sirve para «tú», hombre, y para «ella»; el contexto decide.
 
-El sustantivo contado pierde la nunación y toma el genitivo, visible en {أَيَّامٍ}. El numeral queda en el caso que pida el resto de la cláusula. Por eso la traducción debe conservar la idea de recuento: en português basta decir «tres días», y el genitivo desaparece por el camino.
+Algunas personas llevan también un final: {تَكْتُبِينَ} (taktubīna) «tú escribes» (mujer), {يَكْتُبُونَ} (yaktubūna) «ellos escriben».
 
-## Del 11 al 99 cambia todo
+## La vocal del medio
 
-La estructura se invierte: la unidad va primero, la decena después, y el sustantivo sigue en plural. {إِحْدَى عَشَرَةَ} es «once» (unidad femenina + decena) y {ثَلَاثَةَ عَشَرَ} es «trece» (unidad masculina + decena). Esa inversión entre 13 y 19, frente a 11 y 12, es una de las características clásicas del sistema.
+Cambia de verbo a verbo y se aprende junto con él: {كَتَبَ}, {يَكْتُبُ}, con u; {سَمِعَ} (samiʿa), {يَسْمَعُ} (yasmaʿu), con a; {عَرَفَ} (ʿarafa), {يَعْرِفُ} (yaʿrifu), con i.
 
-## Por encima de cien
+## El futuro
 
-{مِائَة} y {أَلْف} son indeclinables y no exigen cambio de género. Desde doscientos vuelve la concordancia: {مِائَتَانِ} es el dual, y {مِائَةٌ وَثَلَاثُونَ} mantiene unidad y decena separadas.
+Basta poner {سَ} (sa) pegado delante: {سَيَكْتُبُ} (sa-yaktubu) «él escribirá». La palabra {سَوْفَ} (sawfa) hace lo mismo: {سَوْفَ يَكْتُبُ} (sawfa yaktubu).
 
-## Criterio de lectura
+## Otros usos
 
-Cuenta del 3 al 20 hasta que el patrón sea automático. Después, en cualquier versículo con numeral, comprueba tres cosas: el género del numeral, el caso del sustantivo y la posición de la unidad respecto de la decena.`),
+Con {كَانَ} delante, el presente describe un hábito o una escena del pasado: {كَانَ يَكْتُبُ} (kāna yaktubu) «él escribía».
+
+El objeto puede ser un pronombre pegado; «me» es {-nī}: {يَعْرِفُنِي} (yaʿrifunī) «él me conoce».`),
   vocab: [
-    V('وَاحِد', 'واحد', 'uno'),
-    V('اِثْنَانِ', 'اثنان', 'dos'),
-    V('ثَلَاثَة', 'ثلاثة', 'tres'),
-    V('أَرْبَعَة', 'أربعة', 'cuatro'),
-    V('خَمْسَة', 'خمسة', 'cinco'),
-    V('سِتَّة', 'ستة', 'seis'),
-    V('سَبْعَة', 'سبعة', 'siete'),
-    V('ثَمَانِيَة', 'ثمانية', 'ocho'),
-    V('تِسْعَة', 'تسعة', 'nueve'),
-    V('عَشَرَة', 'عشرة', 'diez'),
-    V('مِائَة', 'مائة', 'cien'),
-    V('أَلْف', 'ألف', 'mil'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('¿Cómo se dice «siete»?'),
-    answer: 'سَبْعَة',
-    hint: T('Empieza por sīn y termina en tāʾ marbūṭa.'),
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('¿Qué numeral cuenta «libros» (masculinos)?'),
-      options: [T('tres'), T('tres masc.'), T('tres acus.'), T('tercio')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona número y forma.'),
-      pairs: [
-        { a: T('dos'), b: T('dos') },
-        { a: T('cinco'), b: T('cinco') },
-        { a: T('diez'), b: T('diez') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa «___ لَيْلَةٍ» (mil noches).'),
-      answer: 'أَلْفُ',
-      hint: T('La palabra significa «mil».'),
-    },
+    V('سَمِعَ', 'سمع', '(samiʿa) oyó'),
+    V('عَرَفَ', 'عرف', '(ʿarafa) conoció'),
+    V('تَبِعَ', 'تبع', '(tabiʿa) siguió'),
+    V('سَكَنَ', 'سكن', '(sakana) habitó'),
+    V('أَرْسَلَ', 'أرسل', '(arsala) envió'),
+    V('فَعَلَ', 'فعل', '(faʿala) hizo'),
+    V('عَمِلَ', 'عمل', '(ʿamila) hizo, trabajó'),
+    V('صَوْت', 'صوت', '(ṣawt) voz'),
+    V('سَوْفَ', 'سوف', '(sawfa) (marca el futuro)'),
+    V('كُلّ', 'كل', '(kull) todo, cada'),
   ],
   rules: [
-    { n: '1', text: T('Del 3 al 10 el numeral es femenino sea cual sea el sustantivo contado.') },
-    { n: '2', text: T('El sustantivo contado del 3 al 10 va en genitivo, normalmente plural.') },
-    { n: '3', text: T('Del 11 al 99 se forman por construcción: la unidad precede a la decena.') },
+    { n: '1', text: T('Comienzo del presente: {أَ} yo, {تَ} tú o ella, {يَ} él, {نَ} nosotros.') },
+    { n: '2', text: T('Futuro: {سَ} pegado, o {سَوْفَ} separado, antes del presente.') },
+    { n: '3', text: T('{كَانَ} + presente: acción que duraba o se repetía en el pasado.') },
   ],
   notes: [
-    {
-      label: T('Contar'),
-      text: T('La forma {ثَلَاثَة} no vuelve femenino «día»; refleja la polaridad del numeral.'),
-    },
+    { label: T('El verbo con ā vuelve a la raíz'), text: T('{قَالَ} (qāla) «dijo» hace {يَقُولُ} (yaqūlu) «dice»: la {و} de la raíz reaparece en el presente. Lo mismo pasa con {كَانَ} (kāna), que hace {يَكُونُ} (yakūnu).') },
   ],
   examples: [
-    { text: 'ثَلَاثَةُ أَيَّامٍ', gloss: T('tres días') },
-    { text: 'سَبْعُ سِنِينَ', gloss: T('siete años') },
-    { text: 'اِثْنَا عَشَرَ', gloss: T('doce') },
+    { text: 'خِرَافِي تَسْمَعُ صَوْتِي، وَأَنَا أَعْرِفُهَا', translit: 'khirāfī tasmaʿu ṣawtī, wa-anā aʿrifuhā', gloss: T('Mis ovejas oyen mi voz, y yo las conozco.') },
+    { text: 'وَأَسْكُنُ فِي بَيْتِ الرَّبِّ', translit: 'wa-askunu fī bayti r-rabbi', gloss: T('Y habito en la casa del Señor.') },
+    { text: 'سَيُرْسِلُهُ الْآبُ بِاسْمِي', translit: 'sa-yursiluhu l-ābu bi-smī', gloss: T('El Padre lo enviará en mi nombre.') },
   ],
   tables: [
-    {
-      caption: T('Números 1–12'),
-      head: [T('Número'), T('Árabe')],
-      rows: [
-        ['1', 'وَاحِد'],
-        ['2', 'اِثْنَانِ'],
-        ['3', 'ثَلَاثَة'],
-        ['4', 'أَرْبَعَة'],
-        ['5', 'خَمْسَة'],
-        ['6', 'سِتَّة'],
-        ['7', 'سَبْعَة'],
-        ['8', 'ثَمَانِيَة'],
-        ['9', 'تِسْعَة'],
-        ['10', 'عَشَرَة'],
-        ['11', 'إِحْدَى عَشَرَةَ'],
-        ['12', 'اِثْنَا عَشَرَ'],
-      ],
-    },
+    { caption: T('El presente de {كَتَبَ}'), head: [T('Persona'), 'Singular', 'Dual', 'Plural'], rows: [[T('él, ellos'), 'يَكْتُبُ (yaktubu)', 'يَكْتُبَانِ (yaktubāni)', 'يَكْتُبُونَ (yaktubūna)'], [T('ella, ellas'), 'تَكْتُبُ (taktubu)', 'تَكْتُبَانِ (taktubāni)', 'يَكْتُبْنَ (yaktubna)'], [T('tú, vosotros'), 'تَكْتُبُ (taktubu)', 'تَكْتُبَانِ (taktubāni)', 'تَكْتُبُونَ (taktubūna)'], [T('tú, vosotras'), 'تَكْتُبِينَ (taktubīna)', 'تَكْتُبَانِ (taktubāni)', 'تَكْتُبْنَ (taktubna)'], [T('yo, nosotros'), 'أَكْتُبُ (aktubu)', '–', 'نَكْتُبُ (naktubu)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cómo se dice «ellos escriben»?'), options: [T('كَتَبُوا'), T('يَكْتُبُونَ'), T('تَكْتُبِينَ')], answer: 1, explanation: T('El presente de «ellos» tiene {يَ} al comienzo y {-ūna} al final. {كَتَبُوا} es pasado.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe «nosotros oímos» en presente (verbo {سَمِعَ}): ___'), answer: 'نسمع', hint: T('La letra de «nosotros» va al comienzo.'), explanation: T('{نَ} marca «nosotros» y la vocal del medio es a: {نَسْمَعُ}.') },
+    { kind: 'choose', prompt: T('¿Qué forma es futuro?'), options: [T('يَكْتُبُ'), T('سَيَكْتُبُ'), T('كَانَ يَكْتُبُ')], answer: 1, explanation: T('{سَ} pegado al presente da el futuro. Con {كَانَ} tenemos «él escribía».') },
+    { kind: 'match', prompt: T('Une el verbo con la persona.'), pairs: [{ a: 'أَكْتُبُ', b: T('yo') }, { a: 'نَكْتُبُ', b: T('nosotros') }, { a: 'يَكْتُبُ', b: T('él') }, { a: 'تَكْتُبِينَ', b: T('tú (mujer)') }], answer: [0, 1, 2, 3], explanation: T('La primera letra dice la persona; el final {-īna} marca «tú» dicho a una mujer.') },
   ],
 };

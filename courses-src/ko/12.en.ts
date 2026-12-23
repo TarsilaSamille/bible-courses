@@ -2,203 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 12,
-  section: T('Syntax'),
-  title: T('Honorifics: the same sentence changes meaning because one syllable changes'),
-  subtitle: T(
-    'Korean picks the form of the verb from the position of the other person — and an honorific name even swaps the subject particle',
-  ),
-  body: C(`## The position of the other decides the word
+  title: T('Speaking of someone you respect'),
+  subtitle: T('-시-, 께서, 계시다, 말씀'),
+  section: T('The sentence'),
+  bibleRef: ['JHN.1.1', 'JHN.11.25', 'PSA.23.1'],
+  body: C(`The tone of the ending shows respect to the listener. Another marker, {-시-} (-si-), shows respect to the person you are talking about.
 
-Korean is a language of honorifics, and this is not social etiquette: it is grammar. Before anyone opens their mouth, the speaker has already answered a question: is the person in front of you above you, beside you, or below you? The answer picks the FORM of the verb. The same action has three words, and the choice among them carries the information that Portuguese leaves to intonation. In Portuguese the same verb serves father and son and the tone does the work; in Korean the tone works together with the word, and the word alone already says it all. That is why a beginner translating word for word gets the form wrong and passes for rude: the grammar heard the disrespect even when the speaker was being careful.
+## The syllable -si-
 
-There are three registers. For the person above you, the verb comes in the honorific voice: {deurida}, to give, to feed, to offer. Giving is always giving upward, and that is how a father gives to a son. For someone equal, the verb comes in the neutral form: {meokda}, to eat, and {malhada}, to say, with no mark at all. For the person below, the verb comes in the humble voice: {meogeo juda}, to feed someone, literally "eat for me", which is what a son says to a father while serving him food. And speaking to God piles honorific on top: the everyday form of address is {junim}, "Lord", carrying the same suffix {nim} that human titles carry, and the pronoun a Korean Christian uses for himself in God's presence is {nam}, "we", never the plain form.
+{-시-} comes after a vowel and {-으시-} (-eusi-) after a consonant, right after the stem. With {-어요} (-eoyo) it gives {-세요} (-seyo): {아버지가 가세요} (abeojiga gaseyo) "my father goes". In the formal tone: {가십니다} (gasimnida). It is not used to speak about yourself.
 
-The pocket rule fits in one line: whoever is ABOVE you takes the verb in the honorific voice, and you are the one serving him; whoever is BELOW takes the verb in the humble voice, and he is the one serving for you. And this is not style. It is grammar, and getting it wrong is disrespect.
+## The respectful particle
 
-## One verb, three forms
+{께서} (kkeseo) replaces {이/가} for highly respected people: {하나님께서 사랑하십니다} (hananimkkeseo saranghasimnida) "God loves".
 
-What changes is the WORD, not the structure. Nothing is reordered, no piece enters the sentence: the root of the verb is the same in all three lines and only the ending glued to it changes. "To eat" is {meokda} for an equal, {meokneunda} for the person above, {meogeora} for the person below. Three words mean the same thing, and no native speaker swaps them by accident. Setting the three side by side explains why the beginner errs and seems rude: the mistake is not in the sentence, it is in a syllable he did not know was a decision.
+## Verbs that change to another word
 
-The same holds for "to say": {malhada} is the neutral form, and the honorific verb is {malsseumdeurida}, "say-word-to-higher", the form used with the person above. The neutral verb stays in the speech, but whoever hears a son speak to his father knows, from the choice of the word, which of the two roles the son is occupying. The same holds for "to go": the same root gives gada, gamneunda and gara, three ways of going according to the listener. And it holds for {itda}, to be and to exist: the verb that carries the rest of the sentence is the same in all three lines, and it is the most honourable thing a human being can say, that they exist. And this is why the Korean Bible has two invisible columns: the column of what is written, which is the same for everyone, and the column of who is speaking, which changes from line to line.
+{있다} (itda) "be, stay" becomes {계시다} (gyesida). {먹다} (meokda) becomes {드시다} (deusida). {자다} (jada) becomes {주무시다} (jumusida). Here it is not enough to add a syllable.
 
-What the lesson on pronouns showed applied to the speaker, and what the lesson on verbs showed with the ending, close here: the ending that marks tense now marks position, and the scale the pronouns were sketching is now glued to the verb.
+## Respectful nouns
 
-## The honorific changes the particle too
-
-There is a fine detail that almost nobody teaches and that shows up in every sentence with a proper name: after a name that receives an honorific, the subject particle is neither i nor gwa. It is {yeonsa}. Any name at all, of any person at all, takes the particle i when it ends in a consonant and gwa when it ends in a vowel; a name ending in {nim} takes {yeonsa}, and the last-consonant rule stops applying. {seonsaengnim} does not take i: it takes {yeonsa}. It is the same phenomenon as the honorific verb seen from another angle. The honorific does not stay inside the word, it contaminates the attaching pieces around it, and the whole sentence says what the person is before it says what the person does.
-
-The effect is bigger than it looks, because the particle is what marks the function. A {yeonsa} where the other speaker would hear the particle i makes the listener realise at once that this is an honorific name and not an ordinary noun: the difference between "the teacher eats" said by a colleague and said by the teacher himself is not in the verb nor in the noun. It is in the particle.
-
-## Titles, and the address of God
-
-Titles are the written scale of the same rule, and position shows up here plainly: Korean records age and sex at the same time. There is no neutral term for "older brother", because the speaker has to say whether they are a man or a woman, because the choice is {hyeong} for a man and {oppa} for a woman. For the older sister, {nuna} for a man and {eonni} for a woman. The word an older brother would use for himself and the word an older sister would use for herself are different, and the pair straddles the line of gender.
-
-And the word used for the king, for the aristocrat and for the master of the house is also a word of the scale: {yangban}. A father is {abeoji} for a man and {eomeoni} for a woman, and the voice of the father is the starting point of the scale. The suffix {nim} is the mark that sticks onto everything at the top: it goes into {seonsaengnim}, teacher, and turns an ordinary word into a title. A man who is addressed with {nim} is no longer what the word said: he is what the relation between the two people says.
-
-The address of God is the point where this grammar became translation. The Korean translators of the Bible had to decide, word by word, what "Lord" means in Korean: a proper name with {nim}, a pronoun with an honorific, or a title. The result is visible in the verse, and a modern reader recognises it at once. In the 1917 translation Jesus appears in the Gospels as "Disciple", a choice no other translation made. The short name {Sin} carries weight: it comes from "truth" and is read as "the Truth", and it is the name Korean Christians use for Christ to this day. An address is a decision, and a decision leaves a mark in the text: it is enough to compare two Korean versions of the same verse and read which title was chosen.
-
-One test with the verse: the scale works for people and for God at the same time. If someone says of Jesus {nim}, and of the father {nim} too, and eats in the same form he eats in front of the father, the reader cannot tell which of the two is being honoured, and that is exactly the doubt the translator had to settle before publishing.
-`),
+{님} (nim) is added to titles: {목사님} (moksanim) "pastor", {선생님} (seonsaengnim) "teacher". Some nouns have a form of their own: {말} (mal) "word" becomes {말씀} (malsseum), and {이름} (ireum) "name" becomes {성함} (seongham).`),
   vocab: [
-    V('deurida', '드리다', 'to give, to feed: the honorific verb, for the person above'),
-    V('meokda', '먹다', 'to eat, neutral (register of equals)'),
-    V('meokneunda', '먹는다', 'eats (polite, for the person one respects or who is above)'),
-    V('meogeora', '먹어라', 'eats (humble, for the person below)'),
-    V('meogeo juda', '먹어 주다', 'to feed someone; literally "eat for me"'),
-    V('malhada', '말하다', 'to say (neutral)'),
-    V('malsseumdeurida', '말씀드리다', 'to say to the person above; the honorific of "to say"'),
-    V('itda', '있다', 'to be, to exist'),
-    V('nam', '남', 'we (honorific: speaking to someone above, or to God)'),
-    V('nim', '님', 'lord; the honorific suffix'),
-    V('junim', '주님', 'Lord: the honorific suffix applied to the name of God'),
-    V('seonsaengnim', '선생님', 'teacher, sir'),
-    V('yeonsa', '선수', 'subject particle after an honorific name, in place of i and gwa'),
-    V('hyeong', '형', 'older brother (said by a man)'),
-    V('oppa', '오빠', 'older brother (said by a woman)'),
-    V('nuna', '누나', 'older sister (said by a man)'),
-    V('eonni', '언니', 'older sister (said by a woman)'),
-    V('abeoji', '아버지', 'father (said by a man); the top of the scale'),
-    V('eomeoni', '어머니', 'mother (said by a woman)'),
-    V('yangban', '양반', 'aristocrat; the master of the house'),
-    V('Sin', '진', 'the Truth; the short everyday name of Jesus'),
+    V('계시다', '계시다', 'to be, to stay (respectful)'),
+    V('드시다', '드시다', 'to eat (respectful)'),
+    V('주무시다', '주무시다', 'to sleep (respectful)'),
+    V('말씀', '말씀', 'word (respectful)'),
+    V('목사님', '목사님', 'pastor'),
+    V('예수님', '예수님', 'Jesus (respectful)'),
+    V('주님', '주님', 'the Lord'),
+    V('할머니', '할머니', 'grandmother'),
+    V('할아버지', '할아버지', 'grandfather'),
+    V('성함', '성함', 'name (respectful)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The form of the verb is chosen by the position of the other person: {deurida} for the person above, {meokda} for an equal, {meogeo juda} for the person below.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Position also decides the speaker\'s own word: before someone above, and before God, "I" is {nam}, never the plain form.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'What changes is the word, not the structure: the root of the verb is the same in all three forms and only the ending changes.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('After an honorific name the subject particle is neither i nor gwa: it is {yeonsa}.'),
-    },
-    {
-      n: '5',
-      text: T(
-        'Titles record age and sex at once: {hyeong} and {oppa} for the older brother, {nuna} and {eonni} for the older sister. There is no neutral term.',
-      ),
-    },
+    { n: '1', text: T('{-시-} after a vowel, {-으시-} after a consonant; with {-어요} it becomes {-세요}.') },
+    { n: '2', text: T('{께서} is the respectful subject particle.') },
+    { n: '3', text: T('Do not use {-시-} or {님} for yourself.') },
   ],
   notes: [
-    {
-      label: T('How Korean Christianity translates "Lord"'),
-      text: T(
-        '"Lord" can be a name with {nim}, a pronoun with an honorific ({nam} {nim}), or the title {Sin}, "the Truth". The 1917 Korean translation, the first one in Korean, called Jesus "Disciple" in the Gospels — a choice no other translation made — and the short name {Sin} was read from "truth", which settled the reading. The address chosen is a decision, and every decision leaves a mark in the text.',
-      ),
-    },
-    {
-      label: T('There is no neutral "older brother"'),
-      text: T(
-        'The same person is {hyeong} for a man and {oppa} for a woman; the same woman is {nuna} for a man and {eonni} for a woman. The pair straddles the line of gender: the Korean scale measures age and sex at the same time, and the speaker has to declare where they stand.',
-      ),
-    },
+    { label: T('Christ and God in the KRV'), text: T('The older Bible uses {예수께서} (yesukkeseo), with {께서} (kkeseo) but without {님} (nim). In church today people say {예수님} (yesunim). In {계시니라} (gyesinira) "was there" and {하나님이시니라} (hananimisinira) "was God", from John 1:1, you can already recognize {계시다} (gyesida) and {-시-} (-si-).') },
   ],
   examples: [
-    { text: '먹는다', gloss: T('meok-neun-da — "eats" (polite, for the person above)') },
-    { text: '먹어라', gloss: T('meo-geo-ra — "eats" (humble, for the person below)') },
-    { text: '드립니다', gloss: T('deu-ri-da — "gives" (honorific, for the person above)') },
-    {
-      text: '선생님을',
-      gloss: T('seon-saeng-nim-eul — the teacher (direct object; the honorific suffix)'),
-    },
-    { text: '남이', gloss: T('na-mi — we (honorific, before someone above)') },
+    { text: '할머니께서 집에 계세요.', translit: 'halmeonikkeseo jibe gyeseyo.', gloss: T('Grandmother is at home.') },
+    { text: '목사님께서 말씀하십니다.', translit: 'moksanimkkeseo malsseumhasimnida.', gloss: T('The pastor is speaking.') },
+    { text: '태초에 말씀이 계시니라', translit: 'taechoe malsseumi gyesinira', gloss: T('In the beginning was the Word.') },
+    { text: '예수께서 가라사대 나는 부활이요 생명이니', translit: 'yesukkeseo garasadae naneun buhwariyo saengmyeongini', gloss: T('Jesus said: I am the resurrection and the life.') },
   ],
   tables: [
-    {
-      caption: T('One verb in three registers: the word changes, the sentence does not'),
-      head: [T('Verb'), T('For whom'), T('Form (romanisation)'), T('What the form says')],
-      rows: [
-        [T('to eat'), T('an equal'), T('{meokda}'), T('nothing: the neutral')],
-        [T('to eat'), T('the person above'), T('{meokneunda}'), T('the honorific voice rises')],
-        [T('to eat'), T('the person below'), T('{meogeora}'), T('the humble voice drops')],
-        [T('to say'), T('an equal'), T('{malhada}'), T('nothing: the neutral')],
-        [
-          T('to say'),
-          T('the person above'),
-          T('{malsseumdeurida}'),
-          T('the honorific voice rises'),
-        ],
-        [T('to say'), T('the person below'), T('{meogeo juda}'), T('the humble voice drops')],
-        [T('to go'), T('an equal'), T('gada'), T('nothing: the neutral')],
-        [T('to go'), T('the person above'), T('gamneunda'), T('the honorific voice rises')],
-        [T('to go'), T('the person below'), T('gara'), T('the humble voice drops')],
-      ],
-    },
-    {
-      caption: T('After an honorific name the subject particle is a different one'),
-      head: [T('The name'), T('Has an honorific'), T('Subject particle'), T('The sentence')],
-      rows: [
-        [T('teacher'), T('no'), T('i'), T('the teacher eats, said by an equal')],
-        [T('teacher'), T('yes'), T('{yeonsa}'), T('the teacher eats, addressed by a pupil')],
-        [T('older brother'), T('no'), T('i'), T('the brother eats, said by an equal')],
-        [T('older brother'), T('yes'), T('{yeonsa}'), T('the brother eats, said with respect')],
-        [
-          T('our word for God'),
-          T('yes'),
-          T('{yeonsa}'),
-          T('the most reverent sentence in the text'),
-        ],
-      ],
-    },
-    {
-      caption: T('Titles measure age and sex at the same time'),
-      head: [T('Degree'), T('Said by a man'), T('Said by a woman')],
-      rows: [
-        [T('father or mother — the top of the scale'), T('{abeoji}'), T('{eomeoni}')],
-        [T('older brother'), T('{hyeong}'), T('{oppa}')],
-        [T('older sister'), T('{nuna}'), T('{eonni}')],
-        [T('aristocrat, master of the house'), T('{yangban}'), T('{yangban}')],
-      ],
-    },
+    { caption: T('Plain and respectful forms'), head: [T('Meaning'), T('Plain'), T('Respectful')], rows: [[T('goes'), '가요 (gayo)', '가세요 (gaseyo)'], [T('reads'), '읽어요 (ilgeoyo)', '읽으세요 (ilgeuseyo)'], [T('is, stays'), '있어요 (isseoyo)', '계세요 (gyeseyo)'], [T('eats'), '먹어요 (meogeoyo)', '드세요 (deuseyo)'], [T('sleeps'), '자요 (jayo)', '주무세요 (jumuseyo)']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('The person you are speaking to stands above you: which form of "to eat" is right?'),
-    options: [T('{meokda}'), T('{meokneunda}'), T('{meogeora}'), T('{meogeo juda}')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('"My father reads", respectfully, is:'), options: [T('아버지께서 읽으세요'), T('아버지께서 읽어요'), T('아버지께서 읽세요')], answer: 0, explanation: T('Respect shows in the verb with {-으세요} (-euseyo) after a consonant.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T(
-        'Complete the subject particle that replaces i after an honorific name: 선생님____',
-      ),
-      answer: '선수',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the form of the verb to the position of the other person'),
-      pairs: [
-        { a: T('{meokda}'), b: T('for an equal') },
-        { a: T('{meokneunda}'), b: T('for the person above') },
-        { a: T('{meogeora}'), b: T('for the person below') },
-        { a: T('{meogeo juda}'), b: T('the verb says: eat for me') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which of these statements about Korean honorifics is true?'),
-      options: [
-        T("the choice of the verb depends on the writer's style"),
-        T('the choice of the verb depends on the position of the other person'),
-        T('the subject particle does not change with the honorific'),
-        T('Korean has a neutral term for older brother'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Write the respectful form of {자요} (jayo): 할아버지께서 ___. ("Grandfather is sleeping.")'), answer: '주무세요', hint: T('The dictionary verb is {주무시다} (jumusida).'), explanation: T('{자다} (jada) changes to another word: {주무시다} (jumusida) with {-어요} (-eoyo) gives {주무세요} (jumuseyo).') },
+    { kind: 'choose', prompt: T('Of whom should you not speak with {-시-} (-si-)?'), options: [T('of yourself'), T('of your grandfather'), T('of the pastor')], answer: 0, explanation: T('{-시-} (-si-) honors the other person; using it for yourself sounds wrong.') },
+    { kind: 'match', prompt: T('Match the plain word with the respectful one.'), pairs: [{ a: '있다', b: '계시다' }, { a: '먹다', b: '드시다' }, { a: '말', b: '말씀' }, { a: '이름', b: '성함' }], answer: [0, 1, 2, 3], explanation: T('Some words change completely in respectful speech.') },
   ],
 };

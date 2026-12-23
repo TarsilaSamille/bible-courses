@@ -2,106 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('Particípios e nomes verbais'),
-  subtitle: T('كَاتِب، مَكْتُوب، كِتَابَة'),
-  section: T('O verbo'),
-  body: C(`## Três derivados, três funções
+  title: T('«A casa do Senhor»: dois nomes juntos'),
+  subtitle: T('بَيْتُ الرَّبِّ، كِتَابِي'),
+  section: T('O nome e a frase'),
+  bibleRef: ['GEN.1.2', 'JHN.6.35', 'PSA.119.105', 'JHN.17.17'],
+  body: C(`Para dizer «de», o árabe põe dois nomes lado a lado: {بَيْتُ الرَّبِّ} (baytu r-rabbi) «a casa do Senhor». Os gramáticos chamam isso de iḍāfa, «junção».
 
-A raiz {ك-ت-ب} produz formas nominais que se distinguem pela vogaliação, não pelo sentido bruto. {كَاتِب} tem vogal longa e é o **particípio ativo**: "quem escreve". {مَكْتُوب} começa por {م} e é o **particípio passivo**: "o que foi escrito". {كِتَابَة} termina em {ة} e é o **nome verbal**: "a escrita", sem agente nem paciente definido.
+## Três regras
 
-## O particípio descreve ou nomeia
+O primeiro nome não leva artigo nem n final. O segundo vai para o genitivo, com final i. E é o segundo que decide se o conjunto é definido: {كِتَابُ مَلِكٍ} (kitābu malikin) «um livro de um rei», mas {مَلِكُ الْأَرْضِ} (maliku l-arḍi) «o rei da terra».
 
-{كَاتِب} seguido de artigo e concordância funciona como substantivo: {الكَاتِبُ} é "o escritor". Seguido de um substantivo, funciona como adjetivo: {كَاتِبٌ عَالِمٌ} é "escritor sábio". O mesmo vale para {مَكْتُوب} em {كَلِمَةٌ مَكْتُوبَةٌ} e {عِلْمٌ عَمِيقٌ}.
+O primeiro nome muda de caso conforme a frase: u, a ou i. Nada pode entrar entre os dois, nem adjetivo.
 
-## O tempo que o particípio não tem
+A corrente pode crescer: {بَابُ بَيْتِ الْمَلِكِ} (bābu bayti l-maliki) «a porta da casa do rei».
 
-O particípio não tem tempo próprio: quem diz {مَكْتُوب} não afirma nem que a escrita ocorreu nem que ocorrerá. O tempo vem do verbo que o acompanha, se houver. Por isso uma tradução que faz do particípio um passado ou um futuro acrescenta algo que o árabe não disse.
+## Meu, teu, dele
 
-## Critério de leitura
+O possuidor pode ser um pronome colado ao nome: {كِتَابِي} (kitābī) «meu livro», {كِتَابُكَ} (kitābuka) «teu livro», {كِتَابُهُ} (kitābuhu) «o livro dele». O final {-ī} «meu» engole a vogal do caso. Depois de i, {-hu} soa {-hi}: {فِي بَيْتِهِ} (fī baytihi) «na casa dele».
 
-Identifique a vogalização do derivado: {ـاتِب} ativo, {مَـتُوب} passivo, {ـتَابَة} nome verbal. Depois confira se há artigo: com artigo é nome, sem artigo é descrição. Essa checagem decide a tradução em 1 Coríntios e nos Salmos.`),
+A letra {ة} vira {ت} antes do pronome: {كَلِمَة} (kalima), {كَلِمَتُهُ} (kalimatuhu) «a palavra dele».
+
+## Pai e irmão
+
+{أَب} (ab) «pai» e {أَخ} (akh) «irmão» alongam a vogal do caso nessa junção: {أَبُو} (abū), {أَبَا} (abā), {أَبِي} (abī). Por isso o Pai-Nosso começa com {أَبَانَا} (abānā).`),
   vocab: [
-    V('كَاتِب', 'كتب', 'escritor'),
-    V('مَكْتُوب', 'كتب', 'escrito'),
-    V('كِتَابَة', 'كتب', 'escrita'),
-    V('عَالِم', 'علم', 'sábio; conhecedor'),
-    V('حَافِظ', 'حفظ', 'guardião'),
-    V('مَحْبُوب', 'حب', 'amado'),
-    V('مُبَارَك', 'بارك', 'bendito'),
-    V('إِيمَان', 'آمن', 'fé'),
-    V('عِلْم', 'علم', 'conhecimento'),
-    V('حَمْد', 'حمد', 'louvor'),
-    V('طُوبَى', 'طوبى', 'bem-aventurança'),
-    V('آمَنُوا', 'آمن', 'creram'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual é o particípio ativo de {كتب}?'),
-    options: [T('مَكْتُوب'), T('كَاتِب'), T('كِتَابَة'), T('كِتَاب')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'match',
-      prompt: T('Associe forma e função.'),
-      pairs: [
-        { a: T('كَاتِب'), b: T('participio activo') },
-        { a: T('مَكْتُوب'), b: T('participio passivo') },
-        { a: T('كِتَابَة'), b: T('nome verbal') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete {ال___}: {الْحَمْدُ} significa “o louvor”.'),
-      answer: 'حَمْدُ',
-      hint: T('É o nome verbal de louvar.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em {رَحْمَةُ اللهِ}, qual palavra é regida?'),
-      options: [T('رَحْمَةُ'), T('اللهِ'), T('رَحِمَ'), T('اللهَ')],
-      answer: 1,
-    },
+    V('رَبّ', 'رب', '(rabb) senhor'),
+    V('أَخ', 'أخ', '(akh) irmão'),
+    V('سِرَاج', 'سراج', '(sirāj) lâmpada'),
+    V('رِجْل', 'رجل', '(rijl) pé'),
+    V('كَلَام', 'كلام', '(kalām) palavras, fala'),
+    V('سَبِيل', 'سبيل', '(sabīl) caminho'),
+    V('اسْم', 'اسم', '(ism) nome'),
+    V('مَلَكُوت', 'ملكوت', '(malakūt) reino'),
+    V('مَجْد', 'مجد', '(majd) glória'),
+    V('حَقّ', 'حق', '(ḥaqq) verdade'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O particípio ativo indica atividade presente; o passivo indica resultado ou estado resultante.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'O nome verbal dá o evento abstrato e pode reger o objeto como o verbo de onde deriva.',
-      ),
-    },
-    { n: '3', text: T('A preposição {لِ} transforma “misericórdia” em “ter misericórdia”.') },
+    { n: '1', text: T('Primeiro nome: sem artigo e sem n. Segundo nome: genitivo.') },
+    { n: '2', text: T('O segundo nome decide se o conjunto é definido.') },
+    { n: '3', text: T('Com pronome, {ة} vira {ت}: {كَلِمَة}, {كَلِمَتُهُ}.') },
   ],
   notes: [
-    {
-      label: T('Nota'),
-      text: T(
-        'Nem todo nome verbal pertence rigorosamente a uma única forma; a nomenclatura didática simplifica Traditionally.',
-      ),
-    },
+    { label: T('Possessivo e artigo não combinam'), text: T('{كِتَابِي} já é definido, e por isso não recebe {ال}. Em português se diz «o meu livro»; em árabe, só {كِتَابِي}.') },
   ],
   examples: [
-    { text: 'كَاتِبٌ جَدِيدٌ', gloss: T('um escritor novo') },
-    { text: 'كِتَابَةٌ مُبْدَعَةٌ', gloss: T('uma escrita criativa') },
-    { text: 'الْحَمْدُ لِلَّهِ', gloss: T('o louvor é a Deus') },
+    { text: 'وَرُوحُ اللهِ يَرِفُّ عَلَى وَجْهِ الْمِيَاهِ', translit: 'wa-rūḥu llāhi yariffu ʿalā wajhi l-miyāhi', gloss: T('E o Espírito de Deus pairava sobre a face das águas.') },
+    { text: 'سِرَاجٌ لِرِجْلِي كَلَامُكَ وَنُورٌ لِسَبِيلِي', translit: 'sirājun li-rijlī kalāmuka wa-nūrun li-sabīlī', gloss: T('Lâmpada para o meu pé é a tua palavra, e luz para o meu caminho.') },
+    { text: 'أَنَا هُوَ خُبْزُ الْحَيَاةِ', translit: 'anā huwa khubzu l-ḥayāti', gloss: T('Eu sou o pão da vida.') },
   ],
   tables: [
-    {
-      caption: T('Derivados de كتب'),
-      head: [T('Categoria'), T('Padrão'), T('Resultado')],
-      rows: [
-        ['particípio ativo', 'فَاعِل', 'كَاتِب: quem escreve'],
-        ['particípio passivo', 'مَفْعُول', 'مَكْتُوب: que foi escrito'],
-        ['nome verbal', 'مَفْعَالَة / مَفْعِل', 'كِتَابَة: ato de escrever'],
-        ['nome verbal', 'فِعْلَة', 'صَلَاة: oração'],
-      ],
-    },
+    { caption: T('Os pronomes colados'), head: [T('Dono'), T('Final'), T('Exemplo')], rows: [[T('eu'), '{-ī}', 'كِتَابِي (kitābī)'], [T('tu (homem)'), '{-ka}', 'كِتَابُكَ (kitābuka)'], [T('tu (mulher)'), '{-ki}', 'كِتَابُكِ (kitābuki)'], [T('ele'), '{-hu}', 'كِتَابُهُ (kitābuhu)'], [T('ela'), '{-hā}', 'كِتَابُهَا (kitābuhā)'], [T('nós'), '{-nā}', 'كِتَابُنَا (kitābunā)'], [T('vós'), '{-kum}', 'كِتَابُكُمْ (kitābukum)'], [T('eles'), '{-hum}', 'كِتَابُهُمْ (kitābuhum)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Como se diz «o espírito de Deus»?'), options: [T('الرُّوحُ اللهِ'), T('رُوحُ اللهِ'), T('رُوحٌ اللهُ')], answer: 1, explanation: T('O primeiro nome não leva artigo nem n, e o segundo termina em i.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escreva «minha palavra», a partir de {كَلِمَة}: ___'), answer: 'كلمتي', hint: T('A letra final do feminino muda antes do pronome.'), explanation: T('{ة} vira {ت} e recebe {-ī}: {كَلِمَتِي}.') },
+    { kind: 'choose', prompt: T('Por que {بَيْتُ الرَّبِّ} quer dizer «a casa», e não «uma casa»?'), options: [T('O primeiro nome termina em u'), T('O segundo nome é definido'), T('O segundo nome termina em i')], answer: 1, explanation: T('Quem decide é o segundo nome: {الرَّبِّ} tem artigo, e o conjunto todo fica definido.') },
+    { kind: 'match', prompt: T('Ligue o possessivo ao dono.'), pairs: [{ a: 'كِتَابُنَا', b: T('nós') }, { a: 'كِتَابُهُ', b: T('ele') }, { a: 'كِتَابُهَا', b: T('ela') }, { a: 'كِتَابُكُمْ', b: T('vós') }], answer: [0, 1, 2, 3], explanation: T('O pronome colado diz de quem é o livro.') },
   ],
 };

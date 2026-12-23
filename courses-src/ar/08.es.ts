@@ -2,100 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 8,
-  title: T('Imperfecto, futuro y modos'),
-  subtitle: T('El valor temporal depende del contexto'),
+  title: T('Verbos esenciales del relato'),
+  subtitle: T('كَانَ، قَالَ، جَاءَ، ذَهَبَ'),
   section: T('El verbo'),
-  body: C(`## El imperfecto no es «ahora»
+  bibleRef: ['JHN.1.10', 'GEN.12.4', 'JHN.20.18'],
+  body: C(`Seis verbos llevan buena parte de las historias de la Biblia: {كَانَ} (kāna) «era, estaba», {قَالَ} (qāla) «dijo», {جَاءَ} (jāʾa) «vino», {ذَهَبَ} (dhahaba) «fue», {رَأَى} (raʾā) «vio», {صَارَ} (ṣāra) «llegó a ser».
 
-El imperfecto árabe no tiene valor de presente obligatorio. Puede ser habitual — {كَانَ يُضِيءُ النُّورُ} puede describir lo que la luz hacía continuamente — o histórico, cuando un suceso pasado toma forma de imperfecto para narrar. Lo que decide es el contexto, no la vocalización: la terminación {ـُ} marca modo, no tiempo.
+## Verbos con ā en medio
 
-## Los modos
+En {كَانَ}, {قَالَ}, {جَاءَ} y {صَارَ} la letra del medio de la raíz es débil y se volvió ā. Ante un final que empieza por consonante, la vocal larga se acorta y cambia: {كُنْتُ} (kuntu) «yo era», {قُلْتُ} (qultu) «dije», {جِئْتُ} (jiʾtu) «vine». En las otras formas la ā queda: {كَانَتْ} (kānat) «ella era», {قَالُوا} (qālū) «dijeron».
 
-El yusivo pierde la vocal final: {يَكْتُبْ} es «que escriba». El subjuntivo suele mantener la fatha: {يَكْتُبَ} es «que escriba» en contexto de deseo u orden. En {لِيَكُنْ نُورٌ} aparece el yusivo tras {لِ} — la partícula de orden.
+{ذَهَبَ} es regular: {ذَهَبْتُ} (dhahabtu) «fui».
 
-## Negación y futuro
+## El pasado de «ser»
 
-{لَمْ} niega el pasado, {لَنْ} el futuro y {لا} el presente. Para el futuro está {سَ}-, como en {سَيَكْتُبُ} «escribirá», y {سَوْفَ}, que acentúa el futurity: {سَوْفَ} añade distancia o énfasis. La elección entre ambos cambia el tono, no el hecho.
+En presente la frase no tiene verbo: {هُوَ مَلِكٌ} (huwa malikun) «él es rey». En pasado entra {كَانَ}, y lo que se dice del sujeto termina en {-an}: {كَانَ مَلِكًا} (kāna malikan) «era rey».
 
-## Contrae
+## Venir e ir
 
-Cuando {لَمْ} se encuentra con el yusivo o el subjuntivo, ambos se fusionan: {لَمْ يَكْتُبْ} es «no escribió» con un único foco en la negación. Lo mismo ocurre con {لَمَّا}. El verbo queda entonces con la terminación de un solo tiempo, que es lo que suele confundir a quien traduce literalmente.
+El destino lleva {إِلَى} (ilā) «a»: {جَاءَ إِلَى الْبَيْتِ} (jāʾa ilā l-bayti) «vino a la casa». {جَاءَ} acerca; {ذَهَبَ} aleja.
 
-## Criterio de lectura
+## Y entonces
 
-Identifica primero la negación ({لَمْ}, {لَنْ}, {لا}), luego el tiempo del verbo que la sigue y solo entonces traduce. En el original, la posición de la negación es lo que fija el tiempo.`),
+{فَ} (fa) pegado al verbo encadena el relato: «y entonces, pues».`),
   vocab: [
-    V('يَكْتُبُ', 'كتب', 'escribe'),
-    V('تَكْتُبُ', 'كتب', 'escribes'),
-    V('أَكْتُبُ', 'كتب', 'escribo'),
-    V('نَكْتُبُ', 'كتب', 'escribimos'),
-    V('يَكْتُبُونَ', 'كتب', 'escriben'),
-    V('سَيَكْتُبُ', 'كتب', 'escribirá'),
-    V('سَوْفَ', 'سوف', 'sin duda; luego'),
-    V('لَمْ', 'لم', 'no + pasado'),
-    V('لَنْ', 'لن', 'nunca; no + futuro'),
-    V('لِيَكُنْ', 'كان', 'sea'),
-    V('يَعْمَلُ', 'عمل', 'hace'),
-    V('يَعْلَمُ', 'علم', 'sabe'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué valor expresa {لَمْ يَكْتُبْ}?'),
-    options: [T('Futuro'), T('Pasado negativo'), T('Presente negativo'), T('Duda')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Forma el jussivo: يَكْتُبُ → ___'),
-      answer: 'يَكْتُبْ',
-      hint: T('Retira la última vocal breve.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué forma marca futuro próximo?'),
-      options: [T('lanyakuta'), T('sayakutub'), T('lamyaktub'), T('escribía')],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona marcador y tiempo.'),
-      pairs: [
-        { a: T('lam'), b: T('no escribió') },
-        { a: T('lan'), b: T('no escribirá') },
-        { a: T('sa'), b: T('escribirá') },
-      ],
-      answer: [0, 1, 2],
-    },
+    V('كَانَ', 'كان', '(kāna) era, estaba'),
+    V('قَالَ', 'قال', '(qāla) dijo'),
+    V('جَاءَ', 'جاء', '(jāʾa) vino'),
+    V('ذَهَبَ', 'ذهب', '(dhahaba) fue (ir)'),
+    V('رَأَى', 'رأى', '(raʾā) vio'),
+    V('صَارَ', 'صار', '(ṣāra) llegó a ser'),
+    V('أَخْبَرَ', 'أخبر', '(akhbara) informó, contó'),
+    V('فَ', 'ف', '(fa) y entonces'),
+    V('كَمَا', 'كما', '(kamā) como'),
+    V('رَجُل', 'رجل', '(rajul) hombre'),
   ],
   rules: [
-    { n: '1', text: T('El jussivo pierde la vocal breve final: {يَكْتُبُ} → {يَكْتُبْ}.') },
-    { n: '2', text: T('{لَمْ} + jussivo produce pasado negativo: {لَمْ يَكْتُبْ}.') },
-    { n: '3', text: T('{لَنْ} + subjuntivo produce futuro negativo enfático: {لَنْ يَكْتُبَ}.') },
+    { n: '1', text: T('Ante {-tu}, {-ta}, {-ti}, {-nā}, la ā se acorta: {كُنْتُ}, {قُلْتُ}, {جِئْتُ}.') },
+    { n: '2', text: T('«Ser» en presente: sin verbo. En pasado: {كَانَ}.') },
+    { n: '3', text: T('«Venir a» e «ir a» llevan {إِلَى}.') },
   ],
   notes: [
-    {
-      label: T('Tiempo'),
-      text: T(
-        'El tiempo gramatical y el de referencia son distintos: {كَانَ يَقْرَأُ} puede significar «solía leer».',
-      ),
-    },
+    { label: T('El color de la vocal corta'), text: T('En {كَانَ} y {قَالَ} la raíz tiene {و}, y la vocal corta es u: {قُلْتُ}. En {جَاءَ} y {صَارَ} la raíz tiene {ي}, y la vocal corta es i: {جِئْتُ}.') },
   ],
   examples: [
-    { text: 'كَانَ يُضِيءُ النُّورُ', gloss: T('la luz brillaba') },
-    { text: 'لِيَكُنْ نُورٌ', gloss: T('haya luz') },
-    { text: 'لَنْ تَمُوتُوا', gloss: T('no moriréis') },
+    { text: 'كَانَ فِي الْعَالَمِ', translit: 'kāna fī l-ʿālami', gloss: T('Estaba en el mundo.') },
+    { text: 'فَذَهَبَ أَبْرَامُ كَمَا قَالَ لَهُ الرَّبُّ', translit: 'fa-dhahaba abrāmu kamā qāla lahu r-rabbu', gloss: T('Y Abram fue, como el Señor le había dicho.') },
+    { text: 'فَجَاءَتْ مَرْيَمُ الْمَجْدَلِيَّةُ وَأَخْبَرَتِ التَّلَامِيذَ', translit: 'fa-jāʾat maryamu l-majdaliyyatu wa-akhbarati t-talāmīdha', gloss: T('Y María Magdalena vino y contó a los discípulos.') },
   ],
   tables: [
-    {
-      caption: T('Formas de كتب'),
-      head: [T('Tipo'), T('Forma'), T('Valor típico')],
-      rows: [
-        ['imperfecto', 'يَكْتُبُ', 'presente; habitual; passado'],
-        ['jussivo', 'لِيَكْتُبْ', 'desejo; finalidade; exhortação'],
-        ['subjuntivo', 'لَنْ يَكْتُبَ', 'fato futuro; resultado'],
-        ['futuro', 'سَيَكْتُبُ', 'ação futura'],
-      ],
-    },
+    { caption: T('El pasado de los cuatro verbos'), head: [T('Persona'), 'كَانَ', 'قَالَ', 'جَاءَ', 'ذَهَبَ'], rows: [[T('él'), 'كَانَ (kāna)', 'قَالَ (qāla)', 'جَاءَ (jāʾa)', 'ذَهَبَ (dhahaba)'], [T('ella'), 'كَانَتْ (kānat)', 'قَالَتْ (qālat)', 'جَاءَتْ (jāʾat)', 'ذَهَبَتْ (dhahabat)'], [T('tú (hombre)'), 'كُنْتَ (kunta)', 'قُلْتَ (qulta)', 'جِئْتَ (jiʾta)', 'ذَهَبْتَ (dhahabta)'], [T('yo'), 'كُنْتُ (kuntu)', 'قُلْتُ (qultu)', 'جِئْتُ (jiʾtu)', 'ذَهَبْتُ (dhahabtu)'], [T('ellos'), 'كَانُوا (kānū)', 'قَالُوا (qālū)', 'جَاءُوا (jāʾū)', 'ذَهَبُوا (dhahabū)'], [T('nosotros'), 'كُنَّا (kunnā)', 'قُلْنَا (qulnā)', 'جِئْنَا (jiʾnā)', 'ذَهَبْنَا (dhahabnā)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cómo se dice «yo dije»?'), options: [T('قَالْتُ'), T('قَالَتْ'), T('قُلْتُ')], answer: 2, explanation: T('Ante {-tu} la ā se acorta y pasa a u. {قَالَتْ} es «ella dijo».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe «ella vino» con el verbo {جَاءَ}: ___'), answer: 'جاءت', hint: T('El final de «ella» empieza por vocal: la ā no cambia.'), explanation: T('Con el final {-at} la ā larga queda: {جَاءَتْ}.') },
+    { kind: 'choose', prompt: T('¿Qué frase dice «él estaba en el mundo»?'), options: [T('هُوَ فِي الْعَالَمِ'), T('كُنْتُ فِي الْعَالَمِ'), T('كَانَ فِي الْعَالَمِ')], answer: 2, explanation: T('{هُوَ فِي الْعَالَمِ} es presente, «él está»; {كُنْتُ} es «yo estaba».') },
+    { kind: 'match', prompt: T('Une el verbo con su sentido.'), pairs: [{ a: 'ذَهَبْتُ', b: T('fui') }, { a: 'جَاءُوا', b: T('vinieron') }, { a: 'كُنَّا', b: T('éramos') }, { a: 'قَالَتْ', b: T('ella dijo') }], answer: [0, 1, 2, 3], explanation: T('En {كُنَّا} la n de la raíz y la n del final se juntan en una shadda.') },
   ],
 };

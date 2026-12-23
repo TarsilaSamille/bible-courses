@@ -1,0 +1,551 @@
+# Dois sistemas de números | Two number systems | Dos sistemas de números
+~ 하나, 일, 세 시 십 분
+@ num
+% PSA.90.10, ACT.2.15, JHN.6.10
+<pt
+O coreano tem duas séries de números. Uma é nativa: {하나} (hana), {둘} (dul), {셋} (set). A outra veio do chinês: {일} (il), {이} (i), {삼} (sam). O que se conta decide qual usar.
+
+## A série nativa
+
+Serve para contar coisas, pessoas, animais e livros com contador, e para a idade na fala: {세 명} (se myeong) «três pessoas». Ela vai até 99; de cem em diante, usa-se a outra.
+
+## A série chinesa
+
+Serve para datas, dinheiro, minutos, números de telefone e números grandes. As dezenas se montam como blocos: {십} (sip) é dez, {이십} (isip) é vinte (dois-dez), {이십오} (isibo) é vinte e cinco. Cem é {백} (baek), mil é {천} (cheon), dez mil é {만} (man).
+
+## A hora mistura as duas
+
+A hora usa a série nativa e o minuto usa a chinesa: {세 시 십 분} (se si sip bun) «três horas e dez minutos».
+
+## A data
+
+Ano, mês e dia vão do maior ao menor, na série chinesa: {십이월 이십오일} (sibiwol isiboil) «25 de dezembro».
+>
+<en
+Korean has two sets of numbers. One is native: {하나} (hana), {둘} (dul), {셋} (set). The other came from Chinese: {일} (il), {이} (i), {삼} (sam). What you are counting decides which one to use.
+
+## The native set
+
+It is used to count things, people, animals and books with a counter, and for age in speech: {세 명} (se myeong) "three people". It goes up to 99; from one hundred on, the other set is used.
+
+## The Chinese set
+
+It is used for dates, money, minutes, phone numbers and large numbers. The tens are built like blocks: {십} (sip) is ten, {이십} (isip) is twenty (two-ten), {이십오} (isibo) is twenty-five. One hundred is {백} (baek), one thousand is {천} (cheon), ten thousand is {만} (man).
+
+## Clock time mixes the two
+
+The hour uses the native set and the minute uses the Chinese one: {세 시 십 분} (se si sip bun) "ten past three".
+
+## The date
+
+Year, month and day go from largest to smallest, in the Chinese set: {십이월 이십오일} (sibiwol isiboil) "December 25".
+>
+<es
+El coreano tiene dos series de números. Una es nativa: {하나} (hana), {둘} (dul), {셋} (set). La otra vino del chino: {일} (il), {이} (i), {삼} (sam). Lo que se cuenta decide cuál usar.
+
+## La serie nativa
+
+Sirve para contar cosas, personas, animales y libros con contador, y para la edad en el habla: {세 명} (se myeong) «tres personas». Llega hasta 99; de cien en adelante se usa la otra.
+
+## La serie china
+
+Sirve para fechas, dinero, minutos, números de teléfono y números grandes. Las decenas se arman como bloques: {십} (sip) es diez, {이십} (isip) es veinte (dos-diez), {이십오} (isibo) es veinticinco. Cien es {백} (baek), mil es {천} (cheon), diez mil es {만} (man).
+
+## La hora mezcla las dos
+
+La hora usa la serie nativa y el minuto usa la china: {세 시 십 분} (se si sip bun) «las tres y diez».
+
+## La fecha
+
+Año, mes y día van del mayor al menor, en la serie china: {십이월 이십오일} (sibiwol isiboil) «25 de diciembre».
+>
+v 일: um | one | uno
+v 이: dois | two | dos
+v 삼: três | three | tres
+v 십: dez | ten | diez
+v 백: cem | hundred | cien
+v 천: mil | thousand | mil
+v 시: hora (do relógio) | o'clock | hora (del reloj)
+v 분: minuto | minute | minuto
+v 월: mês (em datas) | month (in dates) | mes (en fechas)
+v 년: ano (em datas) | year (in dates) | año (en fechas)
+v 살: anos de idade | years of age | años de edad
+r Contar com {개}, {명}, {권}, {마리}, {살}: série nativa. | Counting with {개}, {명}, {권}, {마리}, {살}: native set. | Contar con {개}, {명}, {권}, {마리}, {살}: serie nativa.
+r Datas, dinheiro e minutos: série chinesa. | Dates, money and minutes: Chinese set. | Fechas, dinero y minutos: serie china.
+r Hora nativa + {시}, minuto chinês + {분}. | Native hour + {시}, Chinese minute + {분}. | Hora nativa + {시}, minuto chino + {분}.
+n Dois meses fora do padrão | Two irregular months | Dos meses irregulares :: Junho é {유월} (yuwol), e não {육} (yuk) + {월} (wol); outubro é {시월} (siwol), e não {십} (sip) + {월} (wol). Os outros meses são regulares: {일월} (irwol) «janeiro», {삼월} (samwol) «março». | June is {유월} (yuwol), not {육} (yuk) + {월} (wol); October is {시월} (siwol), not {십} (sip) + {월} (wol). The other months are regular: {일월} (irwol) "January", {삼월} (samwol) "March". | Junio es {유월} (yuwol), no {육} (yuk) + {월} (wol); octubre es {시월} (siwol), no {십} (sip) + {월} (wol). Los otros meses son regulares: {일월} (irwol) «enero», {삼월} (samwol) «marzo».
+x 지금 두 시 오 분이에요. :: jigeum du si o bunieyo. :: Agora são duas e cinco. | It is five past two now. | Ahora son las dos y cinco.
+x 우리의 년수가 칠십이요 [PSA.90.10] :: uriui nyeonsuga chilsibiyo :: Os nossos anos são setenta. | Our years are seventy. | Nuestros años son setenta.
+x 수효가 오천쯤 되더라 [JHN.6.10] :: suhyoga ocheonjjeum doedeora :: O número deles era de cerca de cinco mil. | Their number was about five thousand. | Su número era de unos cinco mil.
+t As duas séries | The two sets | Las dos series
+h Número | Number | Número || Nativa | Native | Nativa || Chinesa | Chinese | China
+- 1 || 하나 (hana) || 일 (il)
+- 2 || 둘 (dul) || 이 (i)
+- 3 || 셋 (set) || 삼 (sam)
+- 4 || 넷 (net) || 사 (sa)
+- 5 || 다섯 (daseot) || 오 (o)
+- 6 || 여섯 (yeoseot) || 육 (yuk)
+- 7 || 일곱 (ilgop) || 칠 (chil)
+- 8 || 여덟 (yeodeol) || 팔 (pal)
+- 9 || 아홉 (ahop) || 구 (gu)
+- 10 || 열 (yeol) || 십 (sip)
+- 20 || 스물 (seumul) || 이십 (isip)
+- 30 || 서른 (seoreun) || 삼십 (samsip)
+? Que horas são em {네 시 이십 분} (ne si isip bun)? | What time is {네 시 이십 분} (ne si isip bun)? | ¿Qué hora es {네 시 이십 분} (ne si isip bun)? :: 4:20 ;; 3:20 ;; 4:12 :: {네} (ne) é quatro na série nativa, e {이십} (isip) é vinte na chinesa. | {네} (ne) is four in the native set, and {이십} (isip) is twenty in the Chinese set. | {네} (ne) es cuatro en la serie nativa, e {이십} (isip) es veinte en la china.
+_ Escreva em hangul, sem espaço, o número 35 na série chinesa: ___ | Write in Hangul, with no space, the number 35 in the Chinese set: ___ | Escribe en hangul, sin espacio, el número 35 en la serie china: ___ :: 삼십오 :: Monte como três-dez-cinco. | Build it as three-ten-five. | Ármalo como tres-diez-cinco. :: {삼} (sam) + {십} (sip) + {오} (o) dá {삼십오} (samsibo). | {삼} (sam) + {십} (sip) + {오} (o) gives {삼십오} (samsibo). | {삼} (sam) + {십} (sip) + {오} (o) da {삼십오} (samsibo).
+? Como se diz «três livros»? | How do you say "three books"? | ¿Cómo se dice «tres libros»? :: 책 세 권 ;; 책 삼 권 ;; 책 셋 권 :: Para contar livros, usa-se a série nativa, com a forma curta {세} (se). | Books are counted with the native set, with the short form {세} (se). | Para contar libros se usa la serie nativa, con la forma corta {세} (se).
+& Ligue os números das duas séries. | Match the numbers of the two sets. | Une los números de las dos series. :: 셋 = 삼 ;; 다섯 = 오 ;; 일곱 = 칠 ;; 열 = 십 :: O valor é o mesmo; o uso é que muda. | The value is the same; what changes is the use. | El valor es el mismo; lo que cambia es el uso.
+
+# Leitura: dois trechos dos Salmos | Reading: two passages from the Psalms | Lectura: dos pasajes de los Salmos
+~ 주의 말씀은 내 발에 등이요
+@ leit
+% PSA.119.105, PSA.121.1-2
+<pt
+Leia devagar, procurando primeiro as partículas e depois o verbo no fim.
+
+## Salmo 119.105
+
+{주의 말씀은 내 발에 등이요 내 길에 빛이니이다} (juui malsseumeun nae bare deungiyo nae gire bichiniida). O tema é {주의 말씀은} «a palavra do Senhor»: {의} (ui) liga o dono à coisa. Depois vêm duas metades iguais. {내 발에} é «para os meus pés» e {내 길에} é «no meu caminho». Cada metade fecha com «ser»: {등이요} «é lâmpada, e» e {빛이니이다} «é luz».
+
+## Salmo 121.1
+
+{내가 산을 향하여 눈을 들리라} (naega saneul hyanghayeo nuneul deullira) «levantarei os olhos para os montes». {내가} é o sujeito, {눈을} é o objeto e {들리라} é {들다} (deulda) «levantar» com o futuro solene {-리라} (-rira). Depois vem a pergunta: {나의 도움이 어디서 올꼬} (naui doumi eodiseo olkko) «de onde virá o meu socorro?». {나의} é a forma longa de {내} (nae) «meu».
+
+## Salmo 121.2
+
+{나의 도움이 천지를 지으신 여호와에게서로다} (naui doumi cheonjireul jieusin yeohowaegeseoroda). {천지를 지으신} «que fez o céu e a terra» vem antes de {여호와} (yeohowa) «Jeová» e o descreve. {에게서} (egeseo) quer dizer «de», falando de alguém.
+>
+<en
+Read slowly, looking first for the particles and then for the verb at the end.
+
+## Psalm 119:105
+
+{주의 말씀은 내 발에 등이요 내 길에 빛이니이다} (juui malsseumeun nae bare deungiyo nae gire bichiniida). The topic is {주의 말씀은} "the word of the Lord": {의} (ui) links the owner to the thing. Then come two equal halves. {내 발에} is "to my feet" and {내 길에} is "on my path". Each half closes with "to be": {등이요} "is a lamp, and" and {빛이니이다} "is a light".
+
+## Psalm 121:1
+
+{내가 산을 향하여 눈을 들리라} (naega saneul hyanghayeo nuneul deullira) "I will lift my eyes toward the mountains". {내가} is the subject, {눈을} is the object and {들리라} is {들다} (deulda) "lift" with the solemn future {-리라} (-rira). Then comes the question: {나의 도움이 어디서 올꼬} (naui doumi eodiseo olkko) "where will my help come from?". {나의} is the long form of {내} (nae) "my".
+
+## Psalm 121:2
+
+{나의 도움이 천지를 지으신 여호와에게서로다} (naui doumi cheonjireul jieusin yeohowaegeseoroda). {천지를 지으신} "who made heaven and earth" comes before {여호와} (yeohowa) "Jehovah" and describes him. {에게서} (egeseo) means "from", speaking of someone.
+>
+<es
+Lee despacio, buscando primero las partículas y después el verbo al final.
+
+## Salmo 119.105
+
+{주의 말씀은 내 발에 등이요 내 길에 빛이니이다} (juui malsseumeun nae bare deungiyo nae gire bichiniida). El tema es {주의 말씀은} «la palabra del Señor»: {의} (ui) une al dueño con la cosa. Después vienen dos mitades iguales. {내 발에} es «para mis pies» y {내 길에} es «en mi camino». Cada mitad cierra con «ser»: {등이요} «es lámpara, y» y {빛이니이다} «es luz».
+
+## Salmo 121.1
+
+{내가 산을 향하여 눈을 들리라} (naega saneul hyanghayeo nuneul deullira) «levantaré los ojos hacia los montes». {내가} es el sujeto, {눈을} es el objeto y {들리라} es {들다} (deulda) «levantar» con el futuro solemne {-리라} (-rira). Después viene la pregunta: {나의 도움이 어디서 올꼬} (naui doumi eodiseo olkko) «¿de dónde vendrá mi socorro?». {나의} es la forma larga de {내} (nae) «mi».
+
+## Salmo 121.2
+
+{나의 도움이 천지를 지으신 여호와에게서로다} (naui doumi cheonjireul jieusin yeohowaegeseoroda). {천지를 지으신} «que hizo el cielo y la tierra» va antes de {여호와} (yeohowa) «Jehová» y lo describe. {에게서} (egeseo) quiere decir «de», hablando de alguien.
+>
+v 주: Senhor | Lord | Señor
+v 여호와: Jeová | Jehovah | Jehová
+v 발: pé | foot | pie
+v 등: lâmpada | lamp | lámpara
+v 눈: olho | eye | ojo
+v 들다: levantar | to lift | levantar
+v 도움: ajuda, socorro | help | ayuda, socorro
+v 천지: céu e terra | heaven and earth | cielo y tierra
+v 어디: onde | where | dónde
+v 짓다: fazer, construir | to make, to build | hacer, construir
+r {의} liga o dono à coisa: {주의 말씀}. | {의} links the owner to the thing: {주의 말씀}. | {의} une al dueño con la cosa: {주의 말씀}.
+r {나의} é a forma longa de {내}. | {나의} is the long form of {내}. | {나의} es la forma larga de {내}.
+r Quem descreve vem antes de quem é descrito. | What describes comes before what is described. | Lo que describe va antes de lo descrito.
+n Finais solenes deste texto | Solemn endings in this text | Finales solemnes de este texto :: {-니이다} (-niida) é um final antigo e muito respeitoso, usado aqui ao falar com Deus. {-로다} (-roda) afirma com emoção. {-ㄹ꼬} (-lkko) faz uma pergunta para si mesmo. Hoje se diria {빛입니다} (bichimnida) «é luz». | {-니이다} (-niida) is an old and very respectful ending, used here when speaking to God. {-로다} (-roda) states something with feeling. {-ㄹ꼬} (-lkko) asks oneself a question. Today one would say {빛입니다} (bichimnida) "it is a light". | {-니이다} (-niida) es un final antiguo y muy respetuoso, usado aquí al hablar con Dios. {-로다} (-roda) afirma con emoción. {-ㄹ꼬} (-lkko) hace una pregunta a uno mismo. Hoy se diría {빛입니다} (bichimnida) «es luz».
+x 주의 말씀은 내 발에 등이요 [PSA.119.105] :: juui malsseumeun nae bare deungiyo :: A palavra do Senhor é lâmpada para os meus pés. | The word of the Lord is a lamp to my feet. | La palabra del Señor es lámpara para mis pies.
+x 내가 산을 향하여 눈을 들리라 [PSA.121.1] :: naega saneul hyanghayeo nuneul deullira :: Levantarei os olhos para os montes. | I will lift my eyes toward the mountains. | Levantaré los ojos hacia los montes.
+x 나의 도움이 어디서 올꼬 [PSA.121.1] :: naui doumi eodiseo olkko :: De onde virá o meu socorro? | Where will my help come from? | ¿De dónde vendrá mi socorro?
+t O Salmo 119.105 em partes | Psalm 119:105 in parts | El Salmo 119.105 por partes
+h Texto | Text | Texto || Análise | Analysis | Análisis || Sentido | Meaning | Sentido
+- 주의 (juui) || dono + {의} | owner + {의} | dueño + {의} || do Senhor | of the Lord | del Señor
+- 말씀은 (malsseumeun) || nome + tema | noun + topic | nombre + tema || a palavra | the word | la palabra
+- 내 발에 (nae bare) || «meu» + nome + {에} | "my" + noun + {에} | «mi» + nombre + {에} || para os meus pés | to my feet | para mis pies
+- 등이요 (deungiyo) || nome + «ser» + «e» | noun + "to be" + "and" | nombre + «ser» + «y» || é lâmpada, e | is a lamp, and | es lámpara, y
+- 내 길에 (nae gire) || «meu» + nome + {에} | "my" + noun + {에} | «mi» + nombre + {에} || no meu caminho | on my path | en mi camino
+- 빛이니이다 (bichiniida) || nome + «ser» solene | noun + solemn "to be" | nombre + «ser» solemne || é luz | is a light | es luz
+? No Salmo 119.105, qual é o tema da frase? | In Psalm 119:105, what is the topic of the sentence? | En el Salmo 119.105, ¿cuál es el tema de la frase? :: 주의 말씀 ;; 내 발 ;; 내 길 :: {은} marca {주의 말씀} (juui malsseum) como tema; os outros dois levam {에} (e). | {은} marks {주의 말씀} (juui malsseum) as the topic; the other two take {에} (e). | {은} marca {주의 말씀} (juui malsseum) como tema; los otros dos llevan {에} (e).
+_ Escreva «olho» com a partícula de objeto, como no Salmo 121.1: ___ 들리라. | Write "eye" with the object particle, as in Psalm 121:1: ___ 들리라. | Escribe «ojo» con la partícula de objeto, como en el Salmo 121.1: ___ 들리라. :: 눈을 :: O nome termina em {ㄴ} (n). | The noun ends in {ㄴ} (n). | El nombre termina en {ㄴ} (n). :: Depois de consoante, o objeto leva {을}: {눈을} (nuneul). | After a consonant, the object takes {을}: {눈을} (nuneul). | Tras consonante, el objeto lleva {을}: {눈을} (nuneul).
+? Em {천지를 지으신 여호와} (cheonjireul jieusin yeohowa), o que faz {천지를 지으신}? | In {천지를 지으신 여호와} (cheonjireul jieusin yeohowa), what does {천지를 지으신} do? | En {천지를 지으신 여호와} (cheonjireul jieusin yeohowa), ¿qué hace {천지를 지으신}? :: descreve Jeová | it describes Jehovah | describe a Jehová ;; é o sujeito da frase | it is the subject of the sentence | es el sujeto de la frase ;; faz uma pergunta | it asks a question | hace una pregunta :: É uma descrição, «que fez o céu e a terra», posta antes do nome. | It is a description, "who made heaven and earth", placed before the noun. | Es una descripción, «que hizo el cielo y la tierra», puesta antes del nombre.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 발 = pé | foot | pie ;; 눈 = olho | eye | ojo ;; 길 = caminho | way | camino ;; 도움 = ajuda | help | ayuda :: Todas estão nos dois salmos lidos. | All of them are in the two psalms you read. | Todas están en los dos salmos leídos.
+
+# Perguntar, pedir, convidar | Asking, requesting, inviting | Preguntar, pedir, invitar
+~ -아요?, -세요, -네요, -지요?
+@ frase
+% JHN.21.16, 1JN.4.7, JHN.13.34
+<pt
+O final do verbo também mostra a intenção: perguntar, pedir, convidar ou reagir.
+
+## Perguntar
+
+No dia a dia, basta subir a voz: {가요?} (gayo?). No tom formal, use {까} (kka): {갑니까?} (gamnikka?) «vai?».
+
+## Pedir com educação
+
+{-세요} (-seyo) depois de vogal e {-으세요} (-euseyo) depois de consoante: {앉으세요} (anjeuseyo) «sente-se, por favor». É a mesma forma de respeito que vem de {-시-} (-si-); o contexto mostra se é pedido ou descrição.
+
+## Convidar
+
+{-ㅂ시다} (-psida) depois de vogal e {-읍시다} (-eupsida) depois de consoante querem dizer «vamos…»: {기도합시다} (gidohapsida) «oremos». Muito usado por quem dirige um grupo. Entre conhecidos, {가요} (gayo) também pode ser «vamos».
+
+## Reagir
+
+{-네요} (-neyo) mostra surpresa ou descoberta: {비가 오네요} (biga oneyo) «olha, está chovendo». {-지요?} (-jiyo?), na fala {-죠?} (-jyo?), busca concordância: {좋지요?} (jochiyo?) «é bom, não é?».
+>
+<en
+The verb ending also shows the intention: asking, requesting, inviting or reacting.
+
+## Asking
+
+In everyday talk, just raise your voice: {가요?} (gayo?). In the formal tone, use {까} (kka): {갑니까?} (gamnikka?) "do you go?".
+
+## Asking politely for something
+
+{-세요} (-seyo) after a vowel and {-으세요} (-euseyo) after a consonant: {앉으세요} (anjeuseyo) "please sit down". It is the same respectful form that comes from {-시-} (-si-); the context shows whether it is a request or a description.
+
+## Inviting
+
+{-ㅂ시다} (-psida) after a vowel and {-읍시다} (-eupsida) after a consonant mean "let us…": {기도합시다} (gidohapsida) "let us pray". It is common for someone leading a group. Among people who know each other, {가요} (gayo) can also be "let's go".
+
+## Reacting
+
+{-네요} (-neyo) shows surprise or discovery: {비가 오네요} (biga oneyo) "oh, it is raining". {-지요?} (-jiyo?), in speech {-죠?} (-jyo?), looks for agreement: {좋지요?} (jochiyo?) "it is good, isn't it?".
+>
+<es
+El final del verbo también muestra la intención: preguntar, pedir, invitar o reaccionar.
+
+## Preguntar
+
+En el día a día basta subir la voz: {가요?} (gayo?). En el tono formal, usa {까} (kka): {갑니까?} (gamnikka?) «¿va?».
+
+## Pedir con cortesía
+
+{-세요} (-seyo) tras vocal y {-으세요} (-euseyo) tras consonante: {앉으세요} (anjeuseyo) «siéntese, por favor». Es la misma forma de respeto que viene de {-시-} (-si-); el contexto muestra si es petición o descripción.
+
+## Invitar
+
+{-ㅂ시다} (-psida) tras vocal y {-읍시다} (-eupsida) tras consonante quieren decir «vamos a…»: {기도합시다} (gidohapsida) «oremos». Lo usa mucho quien dirige un grupo. Entre conocidos, {가요} (gayo) también puede ser «vamos».
+
+## Reaccionar
+
+{-네요} (-neyo) muestra sorpresa o descubrimiento: {비가 오네요} (biga oneyo) «mira, está lloviendo». {-지요?} (-jiyo?), en el habla {-죠?} (-jyo?), busca acuerdo: {좋지요?} (jochiyo?) «es bueno, ¿verdad?».
+>
+v 앉으세요=앉다: sente-se, por favor | please sit down | siéntese, por favor
+v 오세요=오다: venha, por favor | please come | venga, por favor
+v 주다: dar | to give | dar
+v 서로: uns aos outros | one another | unos a otros
+v 같이: junto | together | juntos
+v 노래하다: cantar | to sing | cantar
+v 질문: pergunta | question | pregunta
+v 대답하다: responder | to answer | responder
+v 들어오다: entrar | to come in | entrar
+v 정말: mesmo, de verdade | really | de verdad
+r Pedido: {-세요} ou {-으세요}. | Request: {-세요} or {-으세요}. | Petición: {-세요} o {-으세요}.
+r Convite: {-ㅂ시다} ou {-읍시다}. | Invitation: {-ㅂ시다} or {-읍시다}. | Invitación: {-ㅂ시다} o {-읍시다}.
+r Pergunta formal: {다} vira {까}. | Formal question: {다} becomes {까}. | Pregunta formal: {다} pasa a {까}.
+n Um cuidado com {-ㅂ시다} | A caution about {-ㅂ시다} | Un cuidado con {-ㅂ시다} :: Dito a uma só pessoa mais velha, {-ㅂ시다} pode soar pouco respeitoso. É mais seguro perguntar: {같이 갈까요?} (gachi galkkayo?) «vamos juntos?». | Said to one older person, {-ㅂ시다} can sound lacking in respect. It is safer to ask: {같이 갈까요?} (gachi galkkayo?) "shall we go together?". | Dicho a una sola persona mayor, {-ㅂ시다} puede sonar poco respetuoso. Es más seguro preguntar: {같이 갈까요?} (gachi galkkayo?) «¿vamos juntos?».
+x 네가 나를 사랑하느냐 [JHN.21.16] :: nega nareul saranghaneunya :: Tu me amas? | Do you love me? | ¿Me amas?
+x 우리가 서로 사랑하자 [1JN.4.7] :: uriga seoro saranghaja :: Amemos uns aos outros. | Let us love one another. | Amémonos unos a otros.
+x 서로 사랑하라 [JHN.13.34] :: seoro saranghara :: Amai-vos uns aos outros. | Love one another. | Amaos unos a otros.
+x 여기 앉으세요. :: yeogi anjeuseyo. :: Sente-se aqui, por favor. | Please sit here. | Siéntese aquí, por favor.
+t A mesma intenção hoje e na KRV | The same intention today and in the KRV | La misma intención hoy y en la KRV
+h Intenção | Intention | Intención || Hoje | Today | Hoy || Na KRV | In the KRV | En la KRV
+- pergunta | question | pregunta || 사랑합니까? (saranghamnikka?) || 사랑하느냐 (saranghaneunya)
+- pedido, ordem | request, command | petición, orden || 사랑하세요 (saranghaseyo) || 사랑하라 (saranghara)
+- convite | invitation | invitación || 사랑합시다 (saranghapsida) || 사랑하자 (saranghaja)
+- afirmação | statement | afirmación || 사랑합니다 (saranghamnida) || 사랑하느니라 (saranghaneunira)
+? Como se convida um grupo a orar? | How do you invite a group to pray? | ¿Cómo se invita a un grupo a orar? :: 기도합시다 ;; 기도합니다 ;; 기도합니까? :: {-ㅂ시다} é «vamos». Os outros dois são afirmação e pergunta. | {-ㅂ시다} is "let us". The other two are a statement and a question. | {-ㅂ시다} es «vamos a». Los otros dos son afirmación y pregunta.
+_ Escreva {오다} (oda) «vir» como pedido educado, com {-세요} (-seyo): 교회에 ___. («Venha à igreja, por favor.») | Write {오다} (oda) "come" as a polite request, with {-세요} (-seyo): 교회에 ___. ("Please come to church.") | Escribe {오다} (oda) «venir» como petición cortés, con {-세요} (-seyo): 교회에 ___. («Venga a la iglesia, por favor.») :: 오세요 :: O radical termina em vogal. | The stem ends in a vowel. | La raíz termina en vocal. :: Depois de vogal, junta-se {-세요} (-seyo) direto ao radical {오} (o). | After a vowel, {-세요} (-seyo) attaches straight to the stem {오} (o). | Tras vocal, {-세요} (-seyo) se une directamente a la raíz {오} (o).
+? Você percebe agora que está chovendo e comenta. O que diz? | You notice just now that it is raining and comment on it. What do you say? | Notas ahora que está lloviendo y lo comentas. ¿Qué dices? :: 비가 오네요 ;; 비가 옵시다 ;; 비가 오지 마세요 :: {-네요} (-neyo) mostra que você acabou de perceber algo. | {-네요} (-neyo) shows that you have just noticed something. | {-네요} (-neyo) muestra que acabas de notar algo.
+& Ligue a forma à intenção. | Match the form with its intention. | Une la forma con su intención. :: 읽습니까? = pergunta | question | pregunta ;; 읽으세요 = pedido | request | petición ;; 읽읍시다 = convite | invitation | invitación ;; 읽네요 = surpresa | surprise | sorpresa :: O verbo é o mesmo, {읽다} (ikda) «ler»; o final dá a intenção. | The verb is the same, {읽다} (ikda) "read"; the ending gives the intention. | El verbo es el mismo, {읽다} (ikda) «leer»; el final da la intención.
+
+# Este, esse, aquele e as perguntas | This, that and question words | Este, ese, aquel y las preguntas
+~ 이것, 그것, 저것, 누구, 무엇
+@ pron
+% LUK.22.19, ROM.8.31, JHN.1.38
+<pt
+O coreano separa três distâncias, como o português faz com «este», «esse» e «aquele».
+
+## Três distâncias
+
+{이} (i) é perto de quem fala, {그} (geu) é perto de quem ouve ou já conhecido na conversa, {저} (jeo) é longe dos dois. Vêm antes do nome: {이 책} (i chaek) «este livro», {그 사람} (geu saram) «essa pessoa», {저 산} (jeo san) «aquele monte».
+
+## Coisa e lugar
+
+Com {것} (geot) «coisa», formam-se {이것} (igeot) «isto», {그것} (geugeot) «isso», {저것} (jeogeot) «aquilo». Para lugares há {여기} (yeogi) «aqui», {거기} (geogi) «aí», {저기} (jeogi) «ali».
+
+## Palavras de pergunta
+
+{누구} (nugu) «quem», {무엇} (mueot) «o que», {어디} (eodi) «onde», {언제} (eonje) «quando», {왜} (wae) «por que». Na fala, {무엇} costuma virar {뭐} (mwo). Com a partícula de sujeito, «quem» é {누가} (nuga).
+
+## Ficam no lugar da resposta
+
+A palavra de pergunta não vai para o começo da frase. Ela ocupa o lugar da resposta: {지금 뭐를 읽어요?} (jigeum mworeul ilgeoyo?) «o que você está lendo agora?».
+>
+<en
+Korean separates three distances, where English has only "this" and "that".
+
+## Three distances
+
+{이} (i) is near the speaker, {그} (geu) is near the listener or already known in the conversation, {저} (jeo) is far from both. They come before the noun: {이 책} (i chaek) "this book", {그 사람} (geu saram) "that person", {저 산} (jeo san) "that mountain over there".
+
+## Thing and place
+
+With {것} (geot) "thing" we get {이것} (igeot) "this", {그것} (geugeot) "that", {저것} (jeogeot) "that over there". For places there are {여기} (yeogi) "here", {거기} (geogi) "there, near you", {저기} (jeogi) "over there".
+
+## Question words
+
+{누구} (nugu) "who", {무엇} (mueot) "what", {어디} (eodi) "where", {언제} (eonje) "when", {왜} (wae) "why". In speech, {무엇} usually becomes {뭐} (mwo). With the subject particle, "who" is {누가} (nuga).
+
+## They stay in the place of the answer
+
+The question word does not move to the start of the sentence. It stands where the answer would be: {지금 뭐를 읽어요?} (jigeum mworeul ilgeoyo?) "what are you reading now?".
+>
+<es
+El coreano separa tres distancias, como el español hace con «este», «ese» y «aquel».
+
+## Tres distancias
+
+{이} (i) es cerca de quien habla, {그} (geu) es cerca de quien escucha o ya conocido en la conversación, {저} (jeo) es lejos de los dos. Van antes del nombre: {이 책} (i chaek) «este libro», {그 사람} (geu saram) «esa persona», {저 산} (jeo san) «aquel monte».
+
+## Cosa y lugar
+
+Con {것} (geot) «cosa» se forman {이것} (igeot) «esto», {그것} (geugeot) «eso», {저것} (jeogeot) «aquello». Para lugares hay {여기} (yeogi) «aquí», {거기} (geogi) «ahí», {저기} (jeogi) «allí».
+
+## Palabras de pregunta
+
+{누구} (nugu) «quién», {무엇} (mueot) «qué», {어디} (eodi) «dónde», {언제} (eonje) «cuándo», {왜} (wae) «por qué». En el habla, {무엇} suele pasar a {뭐} (mwo). Con la partícula de sujeto, «quién» es {누가} (nuga).
+
+## Se quedan en el lugar de la respuesta
+
+La palabra de pregunta no va al comienzo de la frase. Ocupa el lugar de la respuesta: {지금 뭐를 읽어요?} (jigeum mworeul ilgeoyo?) «¿qué lees ahora?».
+>
+v 이것: isto | this | esto
+v 그것: isso | that | eso
+v 저것: aquilo | that over there | aquello
+v 여기: aqui | here | aquí
+v 거기: aí | there | ahí
+v 누구: quem | who | quién
+v 무엇: o que | what | qué
+v 언제: quando | when | cuándo
+v 왜: por que | why | por qué
+v 몸: corpo | body | cuerpo
+r {이} perto de mim, {그} perto de você, {저} longe de nós. | {이} near me, {그} near you, {저} far from us. | {이} cerca de mí, {그} cerca de ti, {저} lejos de nosotros.
+r «Quem» como sujeito é {누가}. | "Who" as subject is {누가}. | «Quién» como sujeto es {누가}.
+r A palavra de pergunta fica no lugar da resposta. | The question word stays in the place of the answer. | La palabra de pregunta se queda en el lugar de la respuesta.
+n Tema e sujeito na mesma frase | Topic and subject in one sentence | Tema y sujeto en la misma frase :: Uma frase pode ter os dois: {저는 책이 있어요} (jeoneun chaegi isseoyo) «eu tenho um livro», ao pé da letra «quanto a mim, livro existe». O mesmo ocorre com {좋다} (jota) e com {필요하다} (piryohada) «ser necessário»: {저는 물이 필요해요} (jeoneun muri piryohaeyo) «preciso de água». | A sentence can have both: {저는 책이 있어요} (jeoneun chaegi isseoyo) "I have a book", literally "as for me, a book exists". The same happens with {좋다} (jota) and with {필요하다} (piryohada) "be needed": {저는 물이 필요해요} (jeoneun muri piryohaeyo) "I need water". | Una frase puede tener los dos: {저는 책이 있어요} (jeoneun chaegi isseoyo) «tengo un libro», al pie de la letra «en cuanto a mí, libro existe». Lo mismo pasa con {좋다} (jota) y con {필요하다} (piryohada) «ser necesario»: {저는 물이 필요해요} (jeoneun muri piryohaeyo) «necesito agua».
+x 이것은 너희를 위하여 주는 내 몸이라 [LUK.22.19] :: igeoseun neohuireul wihayeo juneun nae momira :: Isto é o meu corpo, que dou por vós. | This is my body, which I give for you. | Esto es mi cuerpo, que doy por vosotros.
+x 누가 우리를 대적하리요 [ROM.8.31] :: nuga urireul daejeokariyo :: Quem se oporá a nós? | Who will oppose us? | ¿Quién se opondrá a nosotros?
+x 무엇을 구하느냐 [JHN.1.38] :: mueoseul guhaneunya :: O que buscais? | What are you seeking? | ¿Qué buscáis?
+x 교회가 어디에 있어요? :: gyohoega eodie isseoyo? :: Onde fica a igreja? | Where is the church? | ¿Dónde está la iglesia?
+t As três distâncias | The three distances | Las tres distancias
+h Distância | Distance | Distancia || Antes do nome | Before a noun | Ante un nombre || Coisa | Thing | Cosa || Lugar | Place | Lugar
+- perto de mim | near me | cerca de mí || 이 (i) || 이것 (igeot) || 여기 (yeogi)
+- perto de você | near you | cerca de ti || 그 (geu) || 그것 (geugeot) || 거기 (geogi)
+- longe dos dois | far from both | lejos de los dos || 저 (jeo) || 저것 (jeogeot) || 저기 (jeogi)
+? O livro está na mão de quem ouve você. Você diz: | The book is in the hand of the person listening to you. You say: | El libro está en la mano de quien te escucha. Dices: :: 그 책 ;; 이 책 ;; 저 책 :: {그} (geu) aponta para o que está perto de quem ouve. | {그} (geu) points to what is near the listener. | {그} (geu) señala lo que está cerca de quien escucha.
+_ Escreva «quem» já com a partícula de sujeito: ___ 왔어요? («Quem veio?») | Write "who" together with the subject particle: ___ 왔어요? ("Who came?") | Escribe «quién» ya con la partícula de sujeto: ___ 왔어요? («¿Quién vino?») :: 누가 :: {누구} (nugu) perde uma sílaba antes de {가} (ga). | {누구} (nugu) loses a syllable before {가} (ga). | {누구} (nugu) pierde una sílaba ante {가} (ga). :: A forma de sujeito de {누구} (nugu) é {누가} (nuga). | The subject form of {누구} (nugu) is {누가} (nuga). | La forma de sujeto de {누구} (nugu) es {누가} (nuga).
+? Qual pergunta tem a ordem natural? | Which question has the natural order? | ¿Qué pregunta tiene el orden natural? :: 친구가 뭐를 먹어요? ;; 뭐를 먹어요 친구가? ;; 먹어요 친구가 뭐를? :: A palavra {뭐} (mwo) fica no lugar do objeto, antes do verbo, e o verbo fecha a frase. | The word {뭐} (mwo) stays in the object's place, before the verb, and the verb closes the sentence. | La palabra {뭐} (mwo) se queda en el lugar del objeto, antes del verbo, y el verbo cierra la frase.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 어디 = onde | where | dónde ;; 언제 = quando | when | cuándo ;; 왜 = por que | why | por qué ;; 무엇 = o que | what | qué :: São as perguntas mais usadas, e nenhuma muda de lugar na frase. | They are the most used question words, and none of them moves in the sentence. | Son las preguntas más usadas, y ninguna cambia de lugar en la frase.
+
+# Quando o som muda e a escrita não | When the sound changes and the spelling does not | Cuando el sonido cambia y la escritura no
+~ 합니다, 진리, 좋다, 같이
+@ esc
+% JHN.8.32, PHP.4.13
+<pt
+O coreano escreve cada palavra de forma estável, mas os sons vizinhos se ajustam na fala. A romanização entre parênteses mostra o som.
+
+## A consoante passa adiante
+
+Antes de partícula ou terminação com vogal, a consoante final muda de sílaba: {책이} (chaegi), {읽어요} (ilgeoyo).
+
+## Sons nasais
+
+Antes de {ㄴ} (n) ou {ㅁ} (m), o som final k vira ng, t vira n e p vira m: {먹는} (meongneun), {믿는} (minneun), {합니다} (hamnida). É por isso que {합니다} se lê com «m».
+
+## O encontro de n e l
+
+{ㄴ} (n) e {ㄹ} (l) juntos soam em geral «ll»: {진리} (jilli) «verdade». Depois de {ㅇ} (ng) ou {ㅁ} (m), {ㄹ} soa «n»: {능력} (neungnyeok) «poder».
+
+## A letra h
+
+{ㅎ} (h) junto de {ㄱ}, {ㄷ}, {ㅂ} ou {ㅈ} vira sopro: {좋다} (jota), {대답하다} (daedapada). Antes de vogal, no fim do radical, some: {좋아요} (joayo).
+
+## Antes de i
+
+{ㄷ} (d) e {ㅌ} (t) antes de {이} (i) soam «j» e «ch»: {같이} (gachi) «junto».
+>
+<en
+Korean spells each word in a stable way, but neighboring sounds adjust in speech. The romanization in parentheses shows the sound.
+
+## The consonant moves on
+
+Before a particle or ending with a vowel, the final consonant changes syllable: {책이} (chaegi), {읽어요} (ilgeoyo).
+
+## Nasal sounds
+
+Before {ㄴ} (n) or {ㅁ} (m), a final k becomes ng, t becomes n and p becomes m: {먹는} (meongneun), {믿는} (minneun), {합니다} (hamnida). That is why {합니다} is read with an "m".
+
+## When n and l meet
+
+{ㄴ} (n) and {ㄹ} (l) together usually sound "ll": {진리} (jilli) "truth". After {ㅇ} (ng) or {ㅁ} (m), {ㄹ} sounds "n": {능력} (neungnyeok) "power".
+
+## The letter h
+
+{ㅎ} (h) next to {ㄱ}, {ㄷ}, {ㅂ} or {ㅈ} becomes a puff of air: {좋다} (jota), {대답하다} (daedapada). Before a vowel, at the end of a stem, it disappears: {좋아요} (joayo).
+
+## Before i
+
+{ㄷ} (d) and {ㅌ} (t) before {이} (i) sound "j" and "ch": {같이} (gachi) "together".
+>
+<es
+El coreano escribe cada palabra de forma estable, pero los sonidos vecinos se ajustan en el habla. La romanización entre paréntesis muestra el sonido.
+
+## La consonante pasa adelante
+
+Ante partícula o terminación con vocal, la consonante final cambia de sílaba: {책이} (chaegi), {읽어요} (ilgeoyo).
+
+## Sonidos nasales
+
+Ante {ㄴ} (n) o {ㅁ} (m), el sonido final k pasa a ng, t pasa a n y p pasa a m: {먹는} (meongneun), {믿는} (minneun), {합니다} (hamnida). Por eso {합니다} se lee con «m».
+
+## El encuentro de n y l
+
+{ㄴ} (n) y {ㄹ} (l) juntas suenan en general como dos «l» seguidas: {진리} (jilli) «verdad». Tras {ㅇ} (ng) o {ㅁ} (m), {ㄹ} suena «n»: {능력} (neungnyeok) «poder».
+
+## La letra h
+
+{ㅎ} (h) junto a {ㄱ}, {ㄷ}, {ㅂ} o {ㅈ} se vuelve soplo: {좋다} (jota), {대답하다} (daedapada). Ante vocal, al final de la raíz, desaparece: {좋아요} (joayo).
+
+## Ante i
+
+{ㄷ} (d) y {ㅌ} (t) ante {이} (i) suenan «j» del inglés y «ch»: {같이} (gachi) «juntos».
+>
+v 능력: poder | power | poder
+v 같다: ser igual | to be the same | ser igual
+v 좋다: ser bom | to be good | ser bueno
+v 많다: ser muito, haver muito | to be many, much | ser mucho, abundar
+v 독립: independência | independence | independencia
+v 국민: povo de um país | people of a nation | pueblo de un país
+v 신뢰: confiança | trust | confianza
+v 읽는=읽다: que lê | who reads | que lee
+v 끝: fim | end | fin
+v 정류장: ponto de ônibus | bus stop | parada de autobús
+r k, t, p finais viram ng, n, m antes de {ㄴ} (n) e {ㅁ} (m). | Final k, t, p become ng, n, m before {ㄴ} (n) and {ㅁ} (m). | k, t, p finales pasan a ng, n, m ante {ㄴ} (n) y {ㅁ} (m).
+r {ㄴ} (n) + {ㄹ} (l) soa em geral «ll». | {ㄴ} (n) + {ㄹ} (l) usually sounds "ll". | {ㄴ} (n) + {ㄹ} (l) suena en general como dos «l» seguidas.
+r {ㅎ} (h) dá sopro à consoante vizinha e some antes de vogal no fim do radical. | {ㅎ} (h) gives a puff to the neighboring consonant and disappears before a vowel at the end of a stem. | {ㅎ} (h) da soplo a la consonante vecina y desaparece ante vocal al final de la raíz.
+n O que a romanização não mostra | What the romanization does not show | Lo que la romanización no muestra :: Depois de k, t ou p, a consoante simples seguinte sai tensa: {학교} (hakgyo) «escola» soa como se tivesse {ㄲ} (kk). A romanização oficial deixa isso de fora. Ela também separa as palavras, e {못 먹어요} (mot meogeoyo) soa na fala com «n» no fim da primeira. | After k, t or p, the next plain consonant comes out tense: {학교} (hakgyo) "school" sounds as if it had {ㄲ} (kk). The official romanization leaves this out. It also treats words separately, while {못 먹어요} (mot meogeoyo) sounds in speech with an "n" at the end of the first one. | Tras k, t o p, la consonante simple siguiente sale tensa: {학교} (hakgyo) «escuela» suena como si tuviera {ㄲ} (kk). La romanización oficial lo deja fuera. También separa las palabras, y {못 먹어요} (mot meogeoyo) suena en el habla con «n» al final de la primera.
+x 진리가 너희를 자유케 하리라 [JHN.8.32] :: jilliga neohuireul jayuke harira :: A verdade tornará vocês livres. | The truth will make you free. | La verdad os hará libres.
+x 내게 능력 주시는 자 안에서 [PHP.4.13] :: naege neungnyeok jusineun ja aneseo :: Naquele que me dá poder. | In the one who gives me power. | En aquel que me da poder.
+x 우리 같이 읽읍시다. :: uri gachi ilgeupsida. :: Vamos ler juntos. | Let us read together. | Leamos juntos.
+t O que se escreve e o que se ouve | What is written and what is heard | Lo que se escribe y lo que se oye
+h Escrita | Spelling | Escritura || Som | Sound | Sonido || O que acontece | What happens | Qué pasa
+- 책이 || chaegi || k passa adiante e soa g | k moves on and sounds g | k pasa adelante y suena g
+- 먹는 || meongneun || k vira ng | k becomes ng | k pasa a ng
+- 합니다 || hamnida || p vira m | p becomes m | p pasa a m
+- 진리 || jilli || n + l dão ll | n + l give ll | n + l dan ll
+- 좋다 || jota || h dá sopro ao t | h gives a puff to t | h da soplo a la t
+- 좋아요 || joayo || h some | h disappears | h desaparece
+- 같이 || gachi || t vira ch | t becomes ch | t pasa a ch
+? Como se lê {합니다}? | How is {합니다} read? | ¿Cómo se lee {합니다}? :: hamnida ;; hapnida ;; habnida :: O som p vira m antes de {ㄴ} (n). | The p sound becomes m before {ㄴ} (n). | El sonido p pasa a m ante {ㄴ} (n).
+_ Escreva em hangul, como se deve grafar, a palavra «verdade», que se ouve «jilli»: ___ | Write in Hangul, with the correct spelling, the word "truth", heard as "jilli": ___ | Escribe en hangul, con la grafía correcta, la palabra «verdad», que se oye «jilli»: ___ :: 진리 :: A primeira sílaba termina em {ㄴ} (n) na escrita. | The first syllable ends in {ㄴ} (n) in writing. | La primera sílaba termina en {ㄴ} (n) en la escritura. :: Escreve-se {ㄴ} + {ㄹ}, mas o encontro soa «ll»: {진리} (jilli). | It is written {ㄴ} + {ㄹ}, but together they sound "ll": {진리} (jilli). | Se escribe {ㄴ} + {ㄹ}, pero juntas suenan como dos «l»: {진리} (jilli).
+? Em qual palavra o {ㅎ} (h) não se ouve? | In which word is {ㅎ} (h) not heard? | ¿En qué palabra no se oye la {ㅎ} (h)? :: 좋아요 ;; 하나 ;; 하늘 :: No fim do radical e antes de vogal, {ㅎ} some: {좋아요} (joayo). No começo da palavra ele soa. | At the end of the stem and before a vowel, {ㅎ} disappears: {좋아요} (joayo). At the start of a word it is heard. | Al final de la raíz y ante vocal, {ㅎ} desaparece: {좋아요} (joayo). Al comienzo de la palabra suena.
+& Ligue a escrita ao som. | Match the spelling with the sound. | Une la escritura con el sonido. :: 먹는 = meongneun ;; 믿는 = minneun ;; 같이 = gachi ;; 좋다 = jota :: As letras ficam iguais, mas cada encontro ajusta o som. | The letters stay the same, but each meeting adjusts the sound. | Las letras quedan iguales, pero cada encuentro ajusta el sonido.
+
+# Descrever e comparar | Describing and comparing | Describir y comparar
+~ 커요, 아주 좋아요, 더, 가장
+@ adj
+% GEN.1.31, JHN.21.15, 1CO.13.13
+<pt
+Em coreano, o adjetivo se comporta como um verbo. {좋다} (jota) já quer dizer «ser bom»; não é preciso usar «ser».
+
+## O adjetivo no fim da frase
+
+Ele recebe as mesmas terminações: {책이 좋아요} (chaegi joayo) «o livro é bom», {책이 좋았어요} (chaegi joasseoyo) «o livro era bom». Duas mudanças comuns: {크다} (keuda) «ser grande» dá {커요} (keoyo), e {아름답다} (areumdapda) «ser belo» dá {아름다워요} (areumdawoyo).
+
+## Mais força
+
+{아주} (aju) e {정말} (jeongmal) vêm antes: {아주 좋아요} (aju joayo) «é muito bom».
+
+## De adjetivo a advérbio
+
+{-게} (-ge) transforma o adjetivo em modo de fazer: {크게} (keuge) «alto, em voz forte», {쉽게} (swipge) «facilmente». {크게 읽으세요} (keuge ilgeuseyo) é «leia em voz alta».
+
+## Comparar
+
+{더} (deo) é «mais». O termo da comparação leva {보다} (boda) e vem antes: {산이 집보다 더 커요} (sani jipboda deo keoyo) «o monte é maior que a casa». Com {보다}, o {더} pode faltar. «O mais» é {가장} (gajang) ou {제일} (jeil): {가장 좋아요} (gajang joayo) «é o melhor».
+>
+<en
+In Korean, the adjective behaves like a verb. {좋다} (jota) already means "to be good"; no separate "to be" is needed.
+
+## The adjective at the end of the sentence
+
+It takes the same endings: {책이 좋아요} (chaegi joayo) "the book is good", {책이 좋았어요} (chaegi joasseoyo) "the book was good". Two common changes: {크다} (keuda) "be big" gives {커요} (keoyo), and {아름답다} (areumdapda) "be beautiful" gives {아름다워요} (areumdawoyo).
+
+## More strength
+
+{아주} (aju) and {정말} (jeongmal) come before it: {아주 좋아요} (aju joayo) "it is very good".
+
+## From adjective to adverb
+
+{-게} (-ge) turns the adjective into a way of doing something: {크게} (keuge) "loudly, in a big way", {쉽게} (swipge) "easily". {크게 읽으세요} (keuge ilgeuseyo) is "please read aloud".
+
+## Comparing
+
+{더} (deo) is "more". The thing you compare with takes {보다} (boda) and comes first: {산이 집보다 더 커요} (sani jipboda deo keoyo) "the mountain is bigger than the house". With {보다}, {더} can be left out. "The most" is {가장} (gajang) or {제일} (jeil): {가장 좋아요} (gajang joayo) "it is the best".
+>
+<es
+En coreano, el adjetivo se comporta como un verbo. {좋다} (jota) ya quiere decir «ser bueno»; no hace falta «ser».
+
+## El adjetivo al final de la frase
+
+Recibe las mismas terminaciones: {책이 좋아요} (chaegi joayo) «el libro es bueno», {책이 좋았어요} (chaegi joasseoyo) «el libro era bueno». Dos cambios comunes: {크다} (keuda) «ser grande» da {커요} (keoyo), y {아름답다} (areumdapda) «ser bello» da {아름다워요} (areumdawoyo).
+
+## Más fuerza
+
+{아주} (aju) y {정말} (jeongmal) van antes: {아주 좋아요} (aju joayo) «es muy bueno».
+
+## De adjetivo a adverbio
+
+{-게} (-ge) convierte el adjetivo en modo de hacer: {크게} (keuge) «fuerte, en voz alta», {쉽게} (swipge) «fácilmente». {크게 읽으세요} (keuge ilgeuseyo) es «lea en voz alta».
+
+## Comparar
+
+{더} (deo) es «más». El término de la comparación lleva {보다} (boda) y va antes: {산이 집보다 더 커요} (sani jipboda deo keoyo) «el monte es más grande que la casa». Con {보다}, {더} puede faltar. «El más» es {가장} (gajang) o {제일} (jeil): {가장 좋아요} (gajang joayo) «es el mejor».
+>
+v 크다: ser grande | to be big | ser grande
+v 아름답다: ser belo | to be beautiful | ser bello
+v 쉽다: ser fácil | to be easy | ser fácil
+v 어렵다: ser difícil | to be difficult | ser difícil
+v 아주: muito | very | muy
+v 더: mais | more | más
+v 보다: do que (partícula) | than (particle) | que (partícula de comparación)
+v 가장: o mais | most | el más
+v 제일: o primeiro, o mais | first, most | el primero, el más
+v 심히: muito (literário) | very (literary) | muy (literario)
+r O adjetivo já contém «ser» e recebe as terminações de verbo. | The adjective already contains "to be" and takes verb endings. | El adjetivo ya contiene «ser» y recibe terminaciones de verbo.
+r Adjetivo + {-게} = advérbio de modo. | Adjective + {-게} = adverb of manner. | Adjetivo + {-게} = adverbio de modo.
+r A {보다} {더} + adjetivo: «mais… do que A». | A {보다} {더} + adjective: "more… than A". | A {보다} {더} + adjetivo: «más… que A».
+n Duas palavras {보다} (boda) | Two words {보다} (boda) | Dos palabras {보다} (boda) :: O verbo {보다} (boda) «ver» e a partícula {보다} (boda) «do que» se escrevem igual. A partícula vem colada a um nome; o verbo aparece separado e com terminação, como em {봐요} (bwayo). | The verb {보다} (boda) "see" and the particle {보다} (boda) "than" are spelled alike. The particle is attached to a noun; the verb stands apart and has an ending, as in {봐요} (bwayo). | El verbo {보다} (boda) «ver» y la partícula {보다} (boda) «que» se escriben igual. La partícula va pegada a un nombre; el verbo aparece separado y con terminación, como en {봐요} (bwayo).
+x 보시기에 심히 좋았더라 [GEN.1.31] :: bosigie simhi joatdeora :: Aos seus olhos, era muito bom. | In his sight it was very good. | A sus ojos, era muy bueno.
+x 네가 이 사람들보다 나를 더 사랑하느냐 [JHN.21.15] :: nega i saramdeulboda nareul deo saranghaneunya :: Tu me amas mais do que estes? | Do you love me more than these? | ¿Me amas más que estos?
+x 그 중에 제일은 사랑이라 [1CO.13.13] :: geu junge jeireun sarangira :: O maior deles é o amor. | The greatest of them is love. | El mayor de ellos es el amor.
+x 한국어가 아주 아름다워요. :: hangugeoga aju areumdawoyo. :: A língua coreana é muito bonita. | Korean is very beautiful. | El coreano es muy bello.
+t Um adjetivo em uso | An adjective in use | Un adjetivo en uso
+h Forma | Form | Forma || Com {크다} | With {크다} | Con {크다} || Com {쉽다} | With {쉽다} | Con {쉽다}
+- presente | present | presente || 커요 (keoyo) || 쉬워요 (swiwoyo)
+- passado | past | pasado || 컸어요 (keosseoyo) || 쉬웠어요 (swiwosseoyo)
+- formal | formal | formal || 큽니다 (keumnida) || 쉽습니다 (swipseumnida)
+- advérbio | adverb | adverbio || 크게 (keuge) || 쉽게 (swipge)
+- mais | more | más || 더 커요 (deo keoyo) || 더 쉬워요 (deo swiwoyo)
+- o mais | the most | el más || 가장 커요 (gajang keoyo) || 가장 쉬워요 (gajang swiwoyo)
+? O que é maior em {바다가 강보다 더 커요} (badaga gangboda deo keoyo)? | What is bigger in {바다가 강보다 더 커요} (badaga gangboda deo keoyo)? | ¿Qué es más grande en {바다가 강보다 더 커요} (badaga gangboda deo keoyo)? :: o mar | the sea | el mar ;; o rio | the river | el río ;; são iguais | they are equal | son iguales :: {보다} marca o termo da comparação, {강} (gang) «rio». O maior é {바다} (bada) «mar». | {보다} marks the thing compared with, {강} (gang) "river". The bigger one is {바다} (bada) "sea". | {보다} marca el término de la comparación, {강} (gang) «río». El mayor es {바다} (bada) «mar».
+_ Escreva {아름답다} (areumdapda) no presente do dia a dia: 하늘이 ___. («O céu é belo.») | Write {아름답다} (areumdapda) in the everyday present: 하늘이 ___. ("The sky is beautiful.") | Escribe {아름답다} (areumdapda) en el presente de cada día: 하늘이 ___. («El cielo es bello.») :: 아름다워요 :: O {ㅂ} (p) final do radical vira som de «u». | The final {ㅂ} (p) of the stem turns into a "w" sound. | La {ㅂ} (p) final de la raíz pasa a sonido de «u». :: Muitos adjetivos em {ㅂ} fazem {-워요} (-woyo): {아름다워요} (areumdawoyo), {쉬워요} (swiwoyo). | Many adjectives in {ㅂ} make {-워요} (-woyo): {아름다워요} (areumdawoyo), {쉬워요} (swiwoyo). | Muchos adjetivos en {ㅂ} hacen {-워요} (-woyo): {아름다워요} (areumdawoyo), {쉬워요} (swiwoyo).
+? Como se diz «o livro é bom»? | How do you say "the book is good"? | ¿Cómo se dice «el libro es bueno»? :: 책이 좋아요 ;; 책이 좋게예요 ;; 좋아요 책이에요 :: {좋다} (jota) já inclui o «ser»; basta pôr a terminação. | {좋다} (jota) already includes "to be"; just add the ending. | {좋다} (jota) ya incluye el «ser»; basta poner la terminación.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 아주 = muito | very | muy ;; 더 = mais | more | más ;; 가장 = o mais | the most | el más ;; 크게 = em voz alta | aloud | en voz alta :: As três primeiras vêm antes do adjetivo; {크게} (keuge) mostra o modo de falar ou ler. | The first three come before the adjective; {크게} (keuge) shows how one speaks or reads. | Las tres primeras van antes del adjetivo; {크게} (keuge) muestra el modo de hablar o leer.

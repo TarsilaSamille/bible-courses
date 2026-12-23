@@ -1,0 +1,975 @@
+@@ abc As letras e os sons | Letters and sounds | Las letras y los sonidos
+@@ nome O nome e a frase | Noun and sentence | El nombre y la frase
+@@ verbo O verbo | The verb | El verbo
+@@ part As palavras pequenas | The small words | Las palabras pequeñas
+@@ leit Leituras | Readings | Lecturas
+# As 28 letras e como se ligam | The 28 letters and how they join | Las 28 letras y cómo se unen
+~ ا ب ت ث ج ح خ
+@ abc
+% JHN.11.35, JHN.4.24, JHN.8.12
+<pt
+O árabe se escreve da direita para a esquerda. São 28 letras, e não há maiúsculas. O nome entre parênteses, em letras latinas, mostra como cada palavra soa: {نُور} (nūr) «luz», {بَاب} (bāb) «porta».
+
+## Cada letra tem formas
+
+Dentro da palavra as letras se dão as mãos, como na nossa letra cursiva. Por isso a mesma letra muda um pouco no começo, no meio e no fim. O {ب} (b) sozinho tem uma cauda comprida; no começo da palavra sobra só o dente com o ponto: {بـ}.
+
+## Os pontos
+
+Muitas letras têm o mesmo corpo e se distinguem pelos pontos. {ب} (b) tem um ponto embaixo, {ت} (t) tem dois em cima, {ث} (th) tem três em cima. O mesmo vale para {ج} (j), {ح} (ḥ) e {خ} (kh).
+
+## Seis que soltam a mão
+
+{ا}, {د}, {ذ}, {ر}, {ز} e {و} se ligam à letra anterior, mas não à seguinte. Depois delas a próxima letra recomeça. Em {نُور}, o {ن} toca o {و}, e o {ر} fica separado.
+
+## Três letras longas
+
+{ا}, {و} e {ي} também servem para escrever as vogais longas ā, ū e ī. As vogais breves são sinais fora da linha, tema da próxima lição.
+>
+<en
+Arabic is written from right to left. There are 28 letters and no capitals. The form in brackets, in Latin letters, shows how each word sounds: {نُور} (nūr) "light", {بَاب} (bāb) "door".
+
+## Each letter has shapes
+
+Inside a word the letters hold hands, as in our joined handwriting. So the same letter changes a little at the start, in the middle and at the end. {ب} (b) alone has a long tail; at the start of a word only the tooth with its dot is left: {بـ}.
+
+## The dots
+
+Many letters share one body and are told apart by dots. {ب} (b) has one dot below, {ت} (t) has two above, {ث} (th) has three above. The same goes for {ج} (j), {ح} (ḥ) and {خ} (kh).
+
+## Six that let go
+
+{ا}, {د}, {ذ}, {ر}, {ز} and {و} join the letter before them but not the one after. After them the next letter starts afresh. In {نُور}, {ن} touches {و}, and {ر} stands apart.
+
+## Three long letters
+
+{ا}, {و} and {ي} are also used to write the long vowels ā, ū and ī. Short vowels are signs off the line, the subject of the next lesson.
+>
+<es
+El árabe se escribe de derecha a izquierda. Son 28 letras y no hay mayúsculas. La forma entre paréntesis, en letras latinas, muestra cómo suena cada palabra: {نُور} (nūr) «luz», {بَاب} (bāb) «puerta».
+
+## Cada letra tiene formas
+
+Dentro de la palabra las letras se dan la mano, como en nuestra letra cursiva. Por eso la misma letra cambia un poco al comienzo, en medio y al final. La {ب} (b) sola tiene una cola larga; al comienzo de la palabra queda solo el diente con el punto: {بـ}.
+
+## Los puntos
+
+Muchas letras tienen el mismo cuerpo y se distinguen por los puntos. {ب} (b) tiene un punto debajo, {ت} (t) tiene dos encima, {ث} (th) tiene tres encima. Lo mismo vale para {ج} (j), {ح} (ḥ) y {خ} (kh).
+
+## Seis que sueltan la mano
+
+{ا}, {د}, {ذ}, {ر}, {ز} y {و} se unen a la letra anterior, pero no a la siguiente. Después de ellas la próxima letra vuelve a empezar. En {نُور}, la {ن} toca la {و}, y la {ر} queda separada.
+
+## Tres letras largas
+
+{ا}, {و} y {ي} sirven también para escribir las vocales largas ā, ū e ī. Las vocales breves son signos fuera de la línea, tema de la próxima lección.
+>
+v نُور=نور: (nūr) luz | (nūr) light | (nūr) luz
+v بَاب=باب: (bāb) porta | (bāb) door | (bāb) puerta
+v بَيْت=بيت: (bayt) casa | (bayt) house | (bayt) casa
+v كِتَاب=كتاب: (kitāb) livro | (kitāb) book | (kitāb) libro
+v رَبّ=رب: (rabb) senhor | (rabb) lord | (rabb) señor
+v سَلَام=سلام: (salām) paz | (salām) peace | (salām) paz
+v يَوْم=يوم: (yawm) dia | (yawm) day | (yawm) día
+v رُوح=روح: (rūḥ) espírito | (rūḥ) spirit | (rūḥ) espíritu
+v عَالَم=عالم: (ʿālam) mundo | (ʿālam) world | (ʿālam) mundo
+v يَسُوع=يسوع: (yasūʿ) Jesus | (yasūʿ) Jesus | (yasūʿ) Jesús
+r Lê-se da direita para a esquerda. | Read from right to left. | Se lee de derecha a izquierda.
+r {ا}, {د}, {ذ}, {ر}, {ز} e {و} não se ligam à letra seguinte. | {ا}, {د}, {ذ}, {ر}, {ز} and {و} do not join the next letter. | {ا}, {د}, {ذ}, {ر}, {ز} y {و} no se unen a la letra siguiente.
+r Os pontos fazem parte da letra: trocar o ponto troca a letra. | The dots are part of the letter: change the dot and you change the letter. | Los puntos son parte de la letra: cambiar el punto cambia la letra.
+n Duas letras numa só peça | Two letters in one piece | Dos letras en una pieza :: {ل} (l) seguido de {ا} (ā) se escreve numa peça especial: {لا} (lā), a palavra «não». Você a vê também dentro de {سَلَام} (salām) «paz». | {ل} (l) followed by {ا} (ā) is written as one special piece: {لا} (lā), the word "no, not". You also see it inside {سَلَام} (salām) "peace". | {ل} (l) seguida de {ا} (ā) se escribe en una pieza especial: {لا} (lā), la palabra «no». También se ve dentro de {سَلَام} (salām) «paz».
+x بَكَى يَسُوعُ. [JHN.11.35] :: bakā yasūʿu. :: Jesus chorou. | Jesus wept. | Jesús lloró.
+x اللهُ رُوحٌ [JHN.4.24] :: Allāhu rūḥun :: Deus é espírito. | God is spirit. | Dios es espíritu.
+x أَنَا هُوَ نُورُ الْعَالَمِ [JHN.8.12] :: anā huwa nūru l-ʿālami :: Eu sou a luz do mundo. | I am the light of the world. | Yo soy la luz del mundo.
+t As letras na ordem do alfabeto | The letters in alphabetical order | Las letras en orden alfabético
+h Letra | Letter | Letra || Som | Sound | Sonido || Nome | Name | Nombre || Começo | Start | Comienzo || Meio | Middle | Medio || Fim | End | Final
+- ا || ā || alif || ا || ـا || ـا
+- ب || b || bāʾ || بـ || ـبـ || ـب
+- ت || t || tāʾ || تـ || ـتـ || ـت
+- ث || th || thāʾ || ثـ || ـثـ || ـث
+- ج || j || jīm || جـ || ـجـ || ـج
+- ح || ḥ || ḥāʾ || حـ || ـحـ || ـح
+- خ || kh || khāʾ || خـ || ـخـ || ـخ
+- د || d || dāl || د || ـد || ـد
+- ذ || dh || dhāl || ذ || ـذ || ـذ
+- ر || r || rāʾ || ر || ـر || ـر
+- ز || z || zāy || ز || ـز || ـز
+- س || s || sīn || سـ || ـسـ || ـس
+- ش || sh || shīn || شـ || ـشـ || ـش
+- ص || ṣ || ṣād || صـ || ـصـ || ـص
+- ض || ḍ || ḍād || ضـ || ـضـ || ـض
+- ط || ṭ || ṭāʾ || طـ || ـطـ || ـط
+- ظ || ẓ || ẓāʾ || ظـ || ـظـ || ـظ
+- ع || ʿ || ʿayn || عـ || ـعـ || ـع
+- غ || gh || ghayn || غـ || ـغـ || ـغ
+- ف || f || fāʾ || فـ || ـفـ || ـف
+- ق || q || qāf || قـ || ـقـ || ـق
+- ك || k || kāf || كـ || ـكـ || ـك
+- ل || l || lām || لـ || ـلـ || ـل
+- م || m || mīm || مـ || ـمـ || ـم
+- ن || n || nūn || نـ || ـنـ || ـن
+- ه || h || hāʾ || هـ || ـهـ || ـه
+- و || w, ū || wāw || و || ـو || ـو
+- ي || y, ī || yāʾ || يـ || ـيـ || ـي
+? Qual destas letras não se liga à seguinte? | Which of these letters does not join the next one? | ¿Cuál de estas letras no se une a la siguiente? :: د ;; ب ;; س :: {د} é uma das seis letras que soltam a mão: {ا}, {د}, {ذ}, {ر}, {ز}, {و}. | {د} is one of the six letters that let go: {ا}, {د}, {ذ}, {ر}, {ز}, {و}. | {د} es una de las seis letras que sueltan la mano: {ا}, {د}, {ذ}, {ر}, {ز}, {و}.
+_ Escreva «porta» (bāb) em árabe: ___ | Write "door" (bāb) in Arabic: ___ | Escribe «puerta» (bāb) en árabe: ___ :: باب :: Três letras; a vogal longa também se escreve. | Three letters; the long vowel is written too. | Tres letras; la vocal larga también se escribe. :: O som ā se escreve com alif, e o alif não se liga à letra que vem depois. | The sound ā is written with alif, and alif does not join the letter after it. | El sonido ā se escribe con alif, y el alif no se une a la letra que sigue.
+? Qual letra tem três pontos em cima? | Which letter has three dots above? | ¿Qué letra tiene tres puntos encima? :: ث ;; ت ;; ب :: {ث} (th) tem três pontos em cima; {ت} (t) tem dois; {ب} (b) tem um embaixo. | {ث} (th) has three dots above; {ت} (t) has two; {ب} (b) has one below. | {ث} (th) tiene tres puntos encima; {ت} (t) tiene dos; {ب} (b) tiene uno debajo.
+& Ligue a letra ao som. | Match the letter with its sound. | Une la letra con su sonido. :: ن = n ;; ر = r ;; م = m ;; ك = k :: Cada uma destas quatro letras tem um som só, e a transcrição usa um só sinal para ele. | Each of these four letters has a single sound, and the transcription uses a single sign for it. | Cada una de estas cuatro letras tiene un solo sonido, y la transcripción usa un solo signo para él.
+# As vogais e os outros sinais | Vowels and the other signs | Las vocales y los demás signos
+~ بَ، بُ، بِ، بْ، بّ
+@ abc
+% GEN.1.3, PSA.23.1
+<pt
+As letras do árabe são sobretudo consoantes. As vogais breves são pequenos sinais em cima ou embaixo da letra. A Bíblia impressa costuma trazer todos; jornais e romances quase não os usam.
+
+## As três vogais
+
+Um traço em cima é a (fatḥa): {بَ} (ba). Um traço embaixo é i (kasra): {بِ} (bi). Um pequeno caracol em cima é u (ḍamma): {بُ} (bu). A vogal se lê depois da letra que a carrega.
+
+O sinal muda a palavra. Com as mesmas letras temos {كَتَبَ} (kataba) «escreveu», {كُتِبَ} (kutiba) «foi escrito» e {كُتُب} (kutub) «livros».
+
+## Vogais longas
+
+Sinal mais letra dá vogal longa: {بَا} (bā), {بِي} (bī), {بُو} (bū). A longa dura cerca do dobro. No fim da palavra, ā às vezes se escreve {ى}: {إِلَى} (ilā) «para, até».
+
+## Sem vogal e com letra dobrada
+
+Um pequeno círculo (sukūn) diz que a letra não tem vogal: {بْ}. Assim nascem os ditongos: {بَيْت} (bayt) «casa», {يَوْم} (yawm) «dia». O sinal {ّ} (shadda) dobra a letra: {رَبّ} (rabb) «senhor».
+
+## Final com n
+
+Dois sinais iguais no fim da palavra se leem com n: {ـٌ} (un), {ـً} (an), {ـٍ} (in). {كِتَابٌ} (kitābun) é «um livro».
+>
+<en
+Arabic letters are mostly consonants. Short vowels are small signs above or below the letter. Printed Bibles usually have them all; newspapers and novels hardly use them.
+
+## The three vowels
+
+A stroke above is a (fatḥa): {بَ} (ba). A stroke below is i (kasra): {بِ} (bi). A small curl above is u (ḍamma): {بُ} (bu). The vowel is read after the letter that carries it.
+
+The sign changes the word. With the same letters we have {كَتَبَ} (kataba) "he wrote", {كُتِبَ} (kutiba) "it was written" and {كُتُب} (kutub) "books".
+
+## Long vowels
+
+Sign plus letter gives a long vowel: {بَا} (bā), {بِي} (bī), {بُو} (bū). The long one lasts about twice as long. At the end of a word, ā is sometimes written {ى}: {إِلَى} (ilā) "to, towards".
+
+## No vowel, and a doubled letter
+
+A small circle (sukūn) says that the letter has no vowel: {بْ}. This is how diphthongs arise: {بَيْت} (bayt) "house", {يَوْم} (yawm) "day". The sign {ّ} (shadda) doubles the letter: {رَبّ} (rabb) "lord".
+
+## Ending with n
+
+Two equal signs at the end of a word are read with n: {ـٌ} (un), {ـً} (an), {ـٍ} (in). {كِتَابٌ} (kitābun) is "a book".
+>
+<es
+Las letras del árabe son sobre todo consonantes. Las vocales breves son pequeños signos encima o debajo de la letra. La Biblia impresa suele traerlos todos; los periódicos y las novelas casi no los usan.
+
+## Las tres vocales
+
+Un trazo encima es a (fatḥa): {بَ} (ba). Un trazo debajo es i (kasra): {بِ} (bi). Un pequeño caracol encima es u (ḍamma): {بُ} (bu). La vocal se lee después de la letra que la lleva.
+
+El signo cambia la palabra. Con las mismas letras tenemos {كَتَبَ} (kataba) «escribió», {كُتِبَ} (kutiba) «fue escrito» y {كُتُب} (kutub) «libros».
+
+## Vocales largas
+
+Signo más letra da vocal larga: {بَا} (bā), {بِي} (bī), {بُو} (bū). La larga dura cerca del doble. Al final de la palabra, ā a veces se escribe {ى}: {إِلَى} (ilā) «a, hacia».
+
+## Sin vocal y con letra doble
+
+Un pequeño círculo (sukūn) dice que la letra no tiene vocal: {بْ}. Así nacen los diptongos: {بَيْت} (bayt) «casa», {يَوْم} (yawm) «día». El signo {ّ} (shadda) dobla la letra: {رَبّ} (rabb) «señor».
+
+## Final con n
+
+Dos signos iguales al final de la palabra se leen con n: {ـٌ} (un), {ـً} (an), {ـٍ} (in). {كِتَابٌ} (kitābun) es «un libro».
+>
+v كَتَبَ=كتب: (kataba) escreveu | (kataba) he wrote | (kataba) escribió
+v كُتُب=كتاب: (kutub) livros | (kutub) books | (kutub) libros
+v إِلَى=إلى: (ilā) para, até | (ilā) to, towards | (ilā) a, hacia
+v فِي=في: (fī) em | (fī) in | (fī) en
+v مَنْ=من: (man) quem | (man) who | (man) quién
+v مِنْ=من: (min) de | (min) from | (min) de
+v قَالَ=قال: (qāla) disse | (qāla) he said | (qāla) dijo
+v كَانَ=كان: (kāna) era, estava | (kāna) he was | (kāna) era, estaba
+v شَيْء=شيء: (shayʾ) coisa | (shayʾ) thing | (shayʾ) cosa
+v لَيْل=ليل: (layl) noite | (layl) night | (layl) noche
+r Traço em cima: a. Traço embaixo: i. Caracol em cima: u. | Stroke above: a. Stroke below: i. Curl above: u. | Trazo encima: a. Trazo debajo: i. Caracol encima: u.
+r A vogal longa junta o sinal e uma letra: {ا}, {و} ou {ي}. | A long vowel joins the sign and a letter: {ا}, {و} or {ي}. | La vocal larga junta el signo y una letra: {ا}, {و} o {ي}.
+r Sinal duplo no fim da palavra acrescenta n: un, an, in. | A double sign at the end of a word adds n: un, an, in. | El signo doble al final de la palabra añade n: un, an, in.
+n Ler sem sinais | Reading without signs | Leer sin signos :: Sem os sinais, {من} pode ser {مَنْ} (man) «quem» ou {مِنْ} (min) «de». O leitor decide pelo contexto. É por isso que vale aprender cada palavra já com suas vogais. | Without the signs, {من} can be {مَنْ} (man) "who" or {مِنْ} (min) "from". The reader decides from the context. That is why it pays to learn each word with its vowels. | Sin los signos, {من} puede ser {مَنْ} (man) «quién» o {مِنْ} (min) «de». El lector decide por el contexto. Por eso conviene aprender cada palabra ya con sus vocales.
+x وَقَالَ اللهُ: «لِيَكُنْ نُورٌ» [GEN.1.3] :: wa-qāla llāhu: li-yakun nūrun :: E disse Deus: «Haja luz». | And God said, "Let there be light". | Y dijo Dios: «Haya luz».
+x الرَّبُّ رَاعِيَّ [PSA.23.1] :: ar-rabbu rāʿiyya :: O Senhor é meu pastor. | The Lord is my shepherd. | El Señor es mi pastor.
+x كَانَ فِي الْعَالَمِ [JHN.1.10] :: kāna fī l-ʿālami :: Ele estava no mundo. | He was in the world. | Estaba en el mundo.
+t Os sinais sobre o {ب} | The signs on {ب} | Los signos sobre la {ب}
+h Sinal | Sign | Signo || Nome | Name | Nombre || Leitura | Reading | Lectura
+- بَ || fatḥa || ba
+- بِ || kasra || bi
+- بُ || ḍamma || bu
+- بَا || fatḥa + alif || bā
+- بِي || kasra + yāʾ || bī
+- بُو || ḍamma + wāw || bū
+- بْ || sukūn || b
+- بَّ || shadda + fatḥa || bba
+- بٌ، بًا، بٍ || tanwīn || bun, ban, bin
+? Como se lê {كُتُب}? | How do you read {كُتُب}? | ¿Cómo se lee {كُتُب}? :: kutub ;; kataba ;; kitāb :: As duas primeiras letras trazem o caracol do u. | The first two letters carry the curl for u. | Las dos primeras letras llevan el caracol de la u.
+_ Escreva yawm («dia») em árabe: ___ | Write yawm ("day") in Arabic: ___ | Escribe yawm («día») en árabe: ___ :: يوم :: Os sinais não são exigidos; escreva só as letras. | The signs are not required; write just the letters. | Los signos no son obligatorios; escribe solo las letras. :: O ditongo aw se escreve com a letra wāw sem vogal: {يَوْم}. | The diphthong aw is written with the letter wāw without a vowel: {يَوْم}. | El diptongo aw se escribe con la letra wāw sin vocal: {يَوْم}.
+? Qual sinal mostra que a letra não tem vogal? | Which sign shows that the letter has no vowel? | ¿Qué signo muestra que la letra no tiene vocal? :: بْ ;; بُ ;; بِ :: O pequeno círculo se chama sukūn, «repouso». | The small circle is called sukūn, "rest". | El pequeño círculo se llama sukūn, «reposo».
+& Ligue o árabe à leitura. | Match the Arabic with its reading. | Une el árabe con su lectura. :: بَ = ba ;; بُو = bū ;; بِ = bi ;; بٌ = bun :: O sinal dá a vogal, a letra depois dele a alonga, e o sinal duplo acrescenta n. | The sign gives the vowel, the letter after it makes it long, and the double sign adds n. | El signo da la vocal, la letra que sigue la alarga, y el signo doble añade n.
+
+# Sons novos, a hamza e a letra dobrada | New sounds, hamza and the doubled letter | Sonidos nuevos, la hamza y la letra doble
+~ قَلْب، كَلْب؛ عَلِمَ، عَلَّمَ
+@ abc
+% JHN.4.24, JHN.8.32, MAT.28.20
+<pt
+Alguns sons do árabe não existem em português. Ouvir a diferença importa, porque ela separa palavras.
+
+## Quatro letras pesadas
+
+{ص} (ṣ), {ض} (ḍ), {ط} (ṭ) e {ظ} (ẓ) se dizem com o fundo da língua levantado, e a vogal ao lado soa mais escura. Compare {سَيْف} (sayf) «espada» e {صَيْف} (ṣayf) «verão», {تِين} (tīn) «figo» e {طِين} (ṭīn) «barro».
+
+## Sons da garganta
+
+{ح} (ḥ) é um h forte, soprado do meio da garganta: {حَقّ} (ḥaqq) «verdade». {ع} (ʿ) sai do mesmo lugar, com voz: {عَيْن} (ʿayn) «olho». {خ} (kh) raspa como o r de «carro» em muitas regiões do Brasil. {غ} (gh) é o mesmo som, com voz. {ق} (q) é um k dito bem atrás: {قَلْب} (qalb) «coração», mas {كَلْب} (kalb) «cão».
+
+## A hamza
+
+A hamza {ء} (ʾ) é um corte curto da voz. No começo da palavra ela se apoia no alif: {أَنَا} (anā) «eu», {إِلَى} (ilā) «para». Dentro da palavra o apoio varia: {سَأَلَ} (saʾala) «perguntou», {مُؤْمِن} (muʾmin) «crente», {بِئْر} (biʾr) «poço», {مَاء} (māʾ) «água».
+
+## A letra dobrada
+
+A shadda faz a consoante durar o dobro. {عَلِمَ} (ʿalima) é «soube»; {عَلَّمَ} (ʿallama) é «ensinou».
+>
+<en
+Some Arabic sounds do not exist in English. Hearing the difference matters, because it keeps words apart.
+
+## Four heavy letters
+
+{ص} (ṣ), {ض} (ḍ), {ط} (ṭ) and {ظ} (ẓ) are said with the back of the tongue raised, and the vowel beside them sounds darker. Compare {سَيْف} (sayf) "sword" and {صَيْف} (ṣayf) "summer", {تِين} (tīn) "fig" and {طِين} (ṭīn) "clay".
+
+## Throat sounds
+
+{ح} (ḥ) is a strong h, breathed from the middle of the throat: {حَقّ} (ḥaqq) "truth". {ع} (ʿ) comes from the same place, with voice: {عَيْن} (ʿayn) "eye". {خ} (kh) scrapes like the ch of Scottish "loch". {غ} (gh) is the same sound with voice. {ق} (q) is a k said far back: {قَلْب} (qalb) "heart", but {كَلْب} (kalb) "dog".
+
+## Hamza
+
+Hamza {ء} (ʾ) is a brief cut in the voice. At the start of a word it sits on alif: {أَنَا} (anā) "I", {إِلَى} (ilā) "to". Inside the word its seat varies: {سَأَلَ} (saʾala) "he asked", {مُؤْمِن} (muʾmin) "believer", {بِئْر} (biʾr) "well", {مَاء} (māʾ) "water".
+
+## The doubled letter
+
+Shadda makes the consonant last twice as long. {عَلِمَ} (ʿalima) is "he knew"; {عَلَّمَ} (ʿallama) is "he taught".
+>
+<es
+Algunos sonidos del árabe no existen en español. Oír la diferencia importa, porque separa palabras.
+
+## Cuatro letras pesadas
+
+{ص} (ṣ), {ض} (ḍ), {ط} (ṭ) y {ظ} (ẓ) se dicen con el fondo de la lengua levantado, y la vocal de al lado suena más oscura. Compara {سَيْف} (sayf) «espada» y {صَيْف} (ṣayf) «verano», {تِين} (tīn) «higo» y {طِين} (ṭīn) «barro».
+
+## Sonidos de la garganta
+
+{ح} (ḥ) es una h fuerte, soplada desde el medio de la garganta: {حَقّ} (ḥaqq) «verdad». {ع} (ʿ) sale del mismo lugar, con voz: {عَيْن} (ʿayn) «ojo». {خ} (kh) raspa como la j de «jota» en gran parte de España. {غ} (gh) es el mismo sonido con voz. {ق} (q) es una k dicha muy atrás: {قَلْب} (qalb) «corazón», pero {كَلْب} (kalb) «perro».
+
+## La hamza
+
+La hamza {ء} (ʾ) es un corte breve de la voz. Al comienzo de la palabra se apoya en el alif: {أَنَا} (anā) «yo», {إِلَى} (ilā) «a, hacia». Dentro de la palabra el apoyo varía: {سَأَلَ} (saʾala) «preguntó», {مُؤْمِن} (muʾmin) «creyente», {بِئْر} (biʾr) «pozo», {مَاء} (māʾ) «agua».
+
+## La letra doble
+
+La shadda hace durar el doble la consonante. {عَلِمَ} (ʿalima) es «supo»; {عَلَّمَ} (ʿallama) es «enseñó».
+>
+v قَلْب=قلب: (qalb) coração | (qalb) heart | (qalb) corazón
+v كَلْب=كلب: (kalb) cão | (kalb) dog | (kalb) perro
+v سَيْف=سيف: (sayf) espada | (sayf) sword | (sayf) espada
+v عَيْن=عين: (ʿayn) olho | (ʿayn) eye | (ʿayn) ojo
+v حَقّ=حق: (ḥaqq) verdade | (ḥaqq) truth | (ḥaqq) verdad
+v مَاء=ماء: (māʾ) água | (māʾ) water | (māʾ) agua
+v سَأَلَ=سأل: (saʾala) perguntou, pediu | (saʾala) he asked | (saʾala) preguntó, pidió
+v عَلِمَ=علم: (ʿalima) soube | (ʿalima) he knew | (ʿalima) supo
+v عَلَّمَ=علم: (ʿallama) ensinou | (ʿallama) he taught | (ʿallama) enseñó
+v مُؤْمِن=مؤمن: (muʾmin) crente | (muʾmin) believer | (muʾmin) creyente
+r {ص}, {ض}, {ط} e {ظ} são as pesadas de {س}, {د}, {ت} e {ذ}. | {ص}, {ض}, {ط} and {ظ} are the heavy partners of {س}, {د}, {ت} and {ذ}. | {ص}, {ض}, {ط} y {ظ} son las pesadas de {س}, {د}, {ت} y {ذ}.
+r No começo da palavra, a hamza fica em cima do alif com a ou u, e embaixo dele com i. | At the start of a word, hamza goes above alif with a or u, and below it with i. | Al comienzo de la palabra, la hamza va encima del alif con a o u, y debajo con i.
+r A shadda vale duas consoantes: a sílaba fecha na primeira e abre na segunda. | Shadda counts as two consonants: the syllable closes on the first and opens on the second. | La shadda vale dos consonantes: la sílaba se cierra en la primera y se abre en la segunda.
+n O alif com til | The alif with a wave | El alif con tilde :: Hamza seguida de ā se escreve {آ}. Assim começa {آدَم} (ādam) «Adão» e {آمَنَ} (āmana) «creu». | Hamza followed by ā is written {آ}. So begin {آدَم} (ādam) "Adam" and {آمَنَ} (āmana) "he believed". | La hamza seguida de ā se escribe {آ}. Así empiezan {آدَم} (ādam) «Adán» y {آمَنَ} (āmana) «creyó».
+x وَالْحَقُّ يُحَرِّرُكُمْ [JHN.8.32] :: wa-l-ḥaqqu yuḥarrirukum :: E a verdade vos libertará. | And the truth will set you free. | Y la verdad os hará libres.
+x وَعَلِّمُوهُمْ [MAT.28.20] :: wa-ʿallimūhum :: E ensinai-os. | And teach them. | Y enseñadles.
+x قَلْبٌ وَكَلْبٌ :: qalbun wa-kalbun :: Um coração e um cão. | A heart and a dog. | Un corazón y un perro.
+t Leves e pesadas | Light and heavy | Ligeras y pesadas
+h Leve | Light | Ligera || Pesada | Heavy | Pesada || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
+- س (s) || ص (ṣ) || صَيْف (ṣayf) || verão | summer | verano
+- ت (t) || ط (ṭ) || طِين (ṭīn) || barro | clay | barro
+- د (d) || ض (ḍ) || أَرْض (arḍ) || terra | earth | tierra
+- ذ (dh) || ظ (ẓ) || ظِلّ (ẓill) || sombra | shadow | sombra
+? O que quer dizer {قَلْب} (qalb)? | What does {قَلْب} (qalb) mean? | ¿Qué quiere decir {قَلْب} (qalb)? :: coração | heart | corazón ;; cão | dog | perro ;; espada | sword | espada :: Com {ق} é «coração»; com {ك}, {كَلْب}, é «cão». | With {ق} it is "heart"; with {ك}, {كَلْب}, it is "dog". | Con {ق} es «corazón»; con {ك}, {كَلْب}, es «perro».
+_ Escreva māʾ («água») em árabe: ___ | Write māʾ ("water") in Arabic: ___ | Escribe māʾ («agua») en árabe: ___ :: ماء :: Termina em hamza sem apoio, na linha. | It ends in hamza without a seat, on the line. | Termina en hamza sin apoyo, en la línea. :: Depois da vogal longa ā, a hamza final fica sozinha: {مَاء}. | After the long vowel ā, final hamza stands alone: {مَاء}. | Después de la vocal larga ā, la hamza final queda sola: {مَاء}.
+? O que a shadda muda em {عَلَّمَ}? | What does shadda change in {عَلَّمَ}? | ¿Qué cambia la shadda en {عَلَّمَ}? :: O l dura o dobro | The l lasts twice as long | La l dura el doble ;; O l perde a vogal | The l loses its vowel | La l pierde la vocal ;; O a fica longo | The a becomes long | La a se hace larga :: Lê-se ʿal-la-ma, com dois l. Sem a shadda e com i, {عَلِمَ}, a palavra é «soube». | It is read ʿal-la-ma, with two l's. Without shadda and with i, {عَلِمَ}, the word is "he knew". | Se lee ʿal-la-ma, con dos l. Sin la shadda y con i, {عَلِمَ}, la palabra es «supo».
+& Ligue a letra leve à pesada. | Match the light letter with the heavy one. | Une la letra ligera con la pesada. :: س = ص ;; ت = ط ;; د = ض ;; ذ = ظ :: Cada par se diz quase no mesmo lugar; nas pesadas o fundo da língua sobe. | Each pair is said in nearly the same place; in the heavy ones the back of the tongue rises. | Cada par se dice casi en el mismo lugar; en las pesadas sube el fondo de la lengua.
+
+# O artigo: letras do sol e da lua | The article: sun and moon letters | El artículo: letras solares y lunares
+~ الشَّمْس، الْقَمَر
+@ abc
+% JHN.1.5, GEN.1.1, PSA.23.1
+<pt
+O artigo do árabe é um só: {ال} (al). Ele serve para masculino e feminino, singular e plural, e se escreve colado à palavra: {بَيْت} (bayt) «casa», {الْبَيْت} (al-bayt) «a casa».
+
+## Letras da lua
+
+Diante de metade das letras o {ل} se ouve. São as letras da lua, por causa de {الْقَمَر} (al-qamar) «a lua».
+
+## Letras do sol
+
+Diante da outra metade o {ل} se escreve, mas não se diz: a letra seguinte dobra no lugar dele. São as letras do sol, por causa de {الشَّمْس} (ash-shams) «o sol». Também {النُّور} (an-nūr) «a luz» e {الرَّبّ} (ar-rabb) «o Senhor». Repare na shadda: ela avisa.
+
+São as letras ditas com a ponta da língua, perto do próprio l. A língua já está ali e passa direto.
+
+## O a que some
+
+Depois de uma vogal, o a do artigo não se pronuncia: {فِي الْبَيْتِ} (fī l-bayti) «na casa», {وَالنُّور} (wa-n-nūr) «e a luz». A escrita continua com alif.
+
+## «Um» não se diz
+
+Não há artigo indefinido. O n final faz esse papel: {كِتَابٌ} (kitābun) «um livro», {الْكِتَاب} (al-kitāb) «o livro». Artigo e n final não aparecem juntos.
+>
+<en
+Arabic has a single article: {ال} (al). It serves masculine and feminine, singular and plural, and is written attached to the word: {بَيْت} (bayt) "house", {الْبَيْت} (al-bayt) "the house".
+
+## Moon letters
+
+Before half of the letters the {ل} is heard. These are the moon letters, after {الْقَمَر} (al-qamar) "the moon".
+
+## Sun letters
+
+Before the other half the {ل} is written but not said: the next letter doubles in its place. These are the sun letters, after {الشَّمْس} (ash-shams) "the sun". So too {النُّور} (an-nūr) "the light" and {الرَّبّ} (ar-rabb) "the Lord". Notice the shadda: it warns you.
+
+They are the letters said with the tip of the tongue, close to l itself. The tongue is already there and moves straight on.
+
+## The a that drops
+
+After a vowel, the a of the article is not pronounced: {فِي الْبَيْتِ} (fī l-bayti) "in the house", {وَالنُّور} (wa-n-nūr) "and the light". The spelling keeps its alif.
+
+## "A" is not said
+
+There is no indefinite article. The final n plays that part: {كِتَابٌ} (kitābun) "a book", {الْكِتَاب} (al-kitāb) "the book". The article and the final n do not appear together.
+>
+<es
+El árabe tiene un solo artículo: {ال} (al). Sirve para masculino y femenino, singular y plural, y se escribe pegado a la palabra: {بَيْت} (bayt) «casa», {الْبَيْت} (al-bayt) «la casa».
+
+## Letras de la luna
+
+Ante la mitad de las letras la {ل} se oye. Son las letras lunares, por {الْقَمَر} (al-qamar) «la luna».
+
+## Letras del sol
+
+Ante la otra mitad la {ل} se escribe, pero no se dice: la letra siguiente se dobla en su lugar. Son las letras solares, por {الشَّمْس} (ash-shams) «el sol». También {النُّور} (an-nūr) «la luz» y {الرَّبّ} (ar-rabb) «el Señor». Fíjate en la shadda: ella avisa.
+
+Son las letras dichas con la punta de la lengua, cerca de la propia l. La lengua ya está allí y pasa directamente.
+
+## La a que desaparece
+
+Después de una vocal, la a del artículo no se pronuncia: {فِي الْبَيْتِ} (fī l-bayti) «en la casa», {وَالنُّور} (wa-n-nūr) «y la luz». La escritura conserva el alif.
+
+## «Un» no se dice
+
+No hay artículo indefinido. La n final hace ese papel: {كِتَابٌ} (kitābun) «un libro», {الْكِتَاب} (al-kitāb) «el libro». El artículo y la n final no aparecen juntos.
+>
+v شَمْس=شمس: (shams) sol | (shams) sun | (shams) sol
+v قَمَر=قمر: (qamar) lua | (qamar) moon | (qamar) luna
+v نُور=نور: (nūr) luz | (nūr) light | (nūr) luz
+v ظُلْمَة=ظلمة: (ẓulma) trevas | (ẓulma) darkness | (ẓulma) tinieblas
+v بَدْء=بدء: (badʾ) começo | (badʾ) beginning | (badʾ) comienzo
+v حَيَاة=حياة: (ḥayāh) vida | (ḥayāh) life | (ḥayāh) vida
+v سَمَاء=سماء: (samāʾ) céu | (samāʾ) heaven, sky | (samāʾ) cielo
+v أَرْض=أرض: (arḍ) terra | (arḍ) earth | (arḍ) tierra
+v وَ=و: (wa) e | (wa) and | (wa) y
+v الله=الله: (Allāh) Deus | (Allāh) God | (Allāh) Dios
+r Letra da lua: diz-se al-. Letra do sol: o l vira a letra seguinte. | Moon letter: say al-. Sun letter: the l turns into the next letter. | Letra lunar: se dice al-. Letra solar: la l se convierte en la letra siguiente.
+r O artigo se escreve sempre igual, {ال}, colado à palavra. | The article is written the same way each time, {ال}, attached to the word. | El artículo se escribe siempre igual, {ال}, pegado a la palabra.
+r Depois de vogal, o a inicial do artigo cai na fala. | After a vowel, the initial a of the article drops in speech. | Después de vocal, la a inicial del artículo cae en el habla.
+n O nome de Deus | The name of God | El nombre de Dios :: {الله} (Allāh) tem forma própria: o l é duplo e a vogal seguinte é longa, embora o alif não se escreva. É a palavra «Deus» na Bíblia em árabe, desde Gênesis 1:1. | {الله} (Allāh) has a form of its own: the l is double and the next vowel is long, though its alif is not written. It is the word "God" in the Arabic Bible, from Genesis 1:1 on. | {الله} (Allāh) tiene forma propia: la l es doble y la vocal siguiente es larga, aunque el alif no se escribe. Es la palabra «Dios» en la Biblia en árabe, desde Génesis 1:1.
+x وَالنُّورُ يُضِيءُ فِي الظُّلْمَةِ [JHN.1.5] :: wa-n-nūru yuḍīʾu fī ẓ-ẓulmati :: E a luz brilha nas trevas. | And the light shines in the darkness. | Y la luz brilla en las tinieblas.
+x فِي الْبَدْءِ [GEN.1.1] :: fī l-badʾi :: No princípio. | In the beginning. | En el principio.
+x الشَّمْسُ وَالْقَمَرُ :: ash-shamsu wa-l-qamaru :: O sol e a lua. | The sun and the moon. | El sol y la luna.
+t As duas metades do alfabeto | The two halves of the alphabet | Las dos mitades del alfabeto
+h Grupo | Group | Grupo || Letras | Letters | Letras || Exemplos | Examples | Ejemplos
+- sol | sun | sol || ت ث د ذ ر ز س ش ص ض ط ظ ل ن || الشَّمْس (ash-shams)
+- sol | sun | sol || د || الدَّم (ad-dam)
+- sol | sun | sol || س || السَّلَام (as-salām)
+- lua | moon | luna || ا ب ج ح خ ع غ ف ق ك م ه و ي || الْقَمَر (al-qamar)
+- lua | moon | luna || ح || الْحَيَاة (al-ḥayāh)
+- lua | moon | luna || ا || الْأَرْض (al-arḍ)
+? Como se lê {السَّمَاء}? | How do you read {السَّمَاء}? | ¿Cómo se lee {السَّمَاء}? :: as-samāʾ ;; al-samāʾ ;; samāʾ-al :: {س} é letra do sol: o l não se ouve e o s dobra. | {س} is a sun letter: the l is not heard and the s doubles. | {س} es letra solar: la l no se oye y la s se dobla.
+_ Ponha o artigo em {بَيْت} («a casa»): ___ | Add the article to {بَيْت} ("the house"): ___ | Pon el artículo a {بَيْت} («la casa»): ___ :: البيت :: O artigo se escreve colado, numa palavra só. | The article is attached, making one word. | El artículo se escribe pegado, en una sola palabra. :: {ب} é letra da lua, e o l se ouve: {الْبَيْت}, al-bayt. | {ب} is a moon letter, and the l is heard: {الْبَيْت}, al-bayt. | {ب} es letra lunar, y la l se oye: {الْبَيْت}, al-bayt.
+? Em qual palavra o l do artigo se ouve? | In which word is the l of the article heard? | ¿En qué palabra se oye la l del artículo? :: الْقَمَر ;; النُّور ;; الرَّبّ :: {ق} é letra da lua. {ن} e {ر} são letras do sol e trazem shadda. | {ق} is a moon letter. {ن} and {ر} are sun letters and carry shadda. | {ق} es letra lunar. {ن} y {ر} son letras solares y llevan shadda.
+& Ligue a palavra à leitura. | Match the word with its reading. | Une la palabra con su lectura. :: النُّور = an-nūr ;; السَّلَام = as-salām ;; الدَّم = ad-dam ;; الْحَيَاة = al-ḥayāh :: Só diante de {ح}, letra da lua, o l continua a soar. | Only before {ح}, a moon letter, does the l still sound. | Solo ante {ح}, letra lunar, la l sigue sonando.
+
+# Masculino e feminino | Masculine and feminine | Masculino y femenino
+~ مَلِك، مَلِكَة
+@ nome
+% MRK.5.34, PSA.118.24, MAT.22.38
+<pt
+Todo nome árabe é masculino ou feminino. Não há neutro. O gênero decide a forma do pronome, do adjetivo e do verbo que o acompanham.
+
+## A marca do feminino
+
+A maioria dos femininos termina em {ة} (tāʾ marbūṭa): {مَلِك} (malik) «rei», {مَلِكَة} (malika) «rainha», {كَلِمَة} (kalima) «palavra». Antes dela a vogal é a.
+
+No fim da fala ela soa só a. Quando a palavra se liga à seguinte, soa t: {كَلِمَةُ اللهِ} (kalimatu llāhi) «a palavra de Deus».
+
+## Femininos sem marca
+
+Alguns nomes são femininos sem {ة}. Mulheres: {أُمّ} (umm) «mãe», {بِنْت} (bint) «filha, moça». Muitas partes do corpo que vêm em par: {يَد} (yad) «mão», {عَيْن} (ʿayn) «olho». E alguns que se aprendem um a um: {شَمْس} (shams) «sol», {أَرْض} (arḍ) «terra», {نَفْس} (nafs) «alma».
+
+## Ele, ela, este, esta
+
+{هُوَ} (huwa) é «ele» e {هِيَ} (hiya) é «ela». {هذَا} (hādhā) é «este» e {هذِهِ} (hādhihi) é «esta». Diante de nome com artigo: {هذَا الْبَاب} (hādhā l-bāb) «esta porta», masculino em árabe, e {هذِهِ الْكَلِمَة} (hādhihi l-kalima) «esta palavra».
+
+O gênero não precisa coincidir com o do português: «sol» é feminino em árabe, e «porta» é masculino.
+>
+<en
+Every Arabic noun is masculine or feminine. There is no neuter. Gender decides the form of the pronoun, adjective and verb that go with it.
+
+## The feminine mark
+
+Most feminine nouns end in {ة} (tāʾ marbūṭa): {مَلِك} (malik) "king", {مَلِكَة} (malika) "queen", {كَلِمَة} (kalima) "word". The vowel before it is a.
+
+At the end of speech it sounds just a. When the word is linked to the next, it sounds t: {كَلِمَةُ اللهِ} (kalimatu llāhi) "the word of God".
+
+## Feminine without a mark
+
+Some nouns are feminine without {ة}. Women: {أُمّ} (umm) "mother", {بِنْت} (bint) "daughter, girl". Many parts of the body that come in pairs: {يَد} (yad) "hand", {عَيْن} (ʿayn) "eye". And some that are learned one by one: {شَمْس} (shams) "sun", {أَرْض} (arḍ) "earth", {نَفْس} (nafs) "soul".
+
+## He, she, this
+
+{هُوَ} (huwa) is "he" and {هِيَ} (hiya) is "she". {هذَا} (hādhā) is masculine "this" and {هذِهِ} (hādhihi) is feminine "this". Before a noun with the article: {هذَا الْبَاب} (hādhā l-bāb) "this door" and {هذِهِ الْكَلِمَة} (hādhihi l-kalima) "this word".
+
+Things have gender too, which English does not mark: a door is "he" in Arabic, and the sun is "she".
+>
+<es
+Todo nombre árabe es masculino o femenino. No hay neutro. El género decide la forma del pronombre, del adjetivo y del verbo que lo acompañan.
+
+## La marca del femenino
+
+La mayoría de los femeninos termina en {ة} (tāʾ marbūṭa): {مَلِك} (malik) «rey», {مَلِكَة} (malika) «reina», {كَلِمَة} (kalima) «palabra». Antes de ella la vocal es a.
+
+Al final del habla suena solo a. Cuando la palabra se une a la siguiente, suena t: {كَلِمَةُ اللهِ} (kalimatu llāhi) «la palabra de Dios».
+
+## Femeninos sin marca
+
+Algunos nombres son femeninos sin {ة}. Mujeres: {أُمّ} (umm) «madre», {بِنْت} (bint) «hija, muchacha». Muchas partes del cuerpo que vienen en par: {يَد} (yad) «mano», {عَيْن} (ʿayn) «ojo». Y algunos que se aprenden uno a uno: {شَمْس} (shams) «sol», {أَرْض} (arḍ) «tierra», {نَفْس} (nafs) «alma».
+
+## Él, ella, este, esta
+
+{هُوَ} (huwa) es «él» y {هِيَ} (hiya) es «ella». {هذَا} (hādhā) es «este» y {هذِهِ} (hādhihi) es «esta». Ante un nombre con artículo: {هذَا الْبَاب} (hādhā l-bāb) «esta puerta», masculino en árabe, y {هذِهِ الْكَلِمَة} (hādhihi l-kalima) «esta palabra».
+
+El género no tiene por qué coincidir con el del español: «sol» es femenino en árabe, y «puerta» es masculino.
+>
+v مَلِك=ملك: (malik) rei | (malik) king | (malik) rey
+v مَلِكَة=ملكة: (malika) rainha | (malika) queen | (malika) reina
+v كَلِمَة=كلمة: (kalima) palavra | (kalima) word | (kalima) palabra
+v أُمّ=أم: (umm) mãe | (umm) mother | (umm) madre
+v أَب=أب: (ab) pai | (ab) father | (ab) padre
+v ابْن=ابن: (ibn) filho | (ibn) son | (ibn) hijo
+v ابْنَة=ابنة: (ibna) filha | (ibna) daughter | (ibna) hija
+v نَفْس=نفس: (nafs) alma | (nafs) soul | (nafs) alma
+v يَد=يد: (yad) mão | (yad) hand | (yad) mano
+v هذَا=هذا: (hādhā) este | (hādhā) this (masculine) | (hādhā) este
+v هذِهِ=هذه: (hādhihi) esta | (hādhihi) this (feminine) | (hādhihi) esta
+r {ة} no fim da palavra é quase sempre feminino. | {ة} at the end of a word is nearly always feminine. | {ة} al final de la palabra es casi siempre femenino.
+r Sem pausa, {ة} se lê t; em pausa, só a vogal a. | Without a pause, {ة} is read t; in pause, just the vowel a. | Sin pausa, {ة} se lee t; en pausa, solo la vocal a.
+r Masculino: {هُوَ}, {هذَا}. Feminino: {هِيَ}, {هذِهِ}. | Masculine: {هُوَ}, {هذَا}. Feminine: {هِيَ}, {هذِهِ}. | Masculino: {هُوَ}, {هذَا}. Femenino: {هِيَ}, {هذِهِ}.
+n Um a que não se escreve | An a that is not written | Una a que no se escribe :: Em {هذَا} e {هذِهِ} o primeiro a é longo, mas não tem alif. É uma grafia antiga, guardada em poucas palavras muito usadas, como {ذلِكَ} (dhālika) «aquele». | In {هذَا} and {هذِهِ} the first a is long but has no alif. It is an old spelling kept in a few very common words, such as {ذلِكَ} (dhālika) "that". | En {هذَا} y {هذِهِ} la primera a es larga, pero no tiene alif. Es una grafía antigua, guardada en pocas palabras muy usadas, como {ذلِكَ} (dhālika) «aquel».
+x يَا ابْنَةُ، إِيمَانُكِ قَدْ شَفَاكِ [MRK.5.34] :: yā bnatu, īmānuki qad shafāki :: Filha, a tua fé te curou. | Daughter, your faith has healed you. | Hija, tu fe te ha sanado.
+x هذَا هُوَ الْيَوْمُ [PSA.118.24] :: hādhā huwa l-yawmu :: Este é o dia. | This is the day. | Este es el día.
+x هذِهِ هِيَ الْوَصِيَّةُ الْأُولَى [MAT.22.38] :: hādhihi hiya l-waṣiyyatu l-ūlā :: Este é o primeiro mandamento. | This is the first commandment. | Este es el primer mandamiento.
+t Pares de masculino e feminino | Masculine and feminine pairs | Pares de masculino y femenino
+h Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Sentido | Meaning | Sentido
+- مَلِك (malik) || مَلِكَة (malika) || rei, rainha | king, queen | rey, reina
+- ابْن (ibn) || ابْنَة (ibna) || filho, filha | son, daughter | hijo, hija
+- تِلْمِيذ (tilmīdh) || تِلْمِيذَة (tilmīdha) || discípulo, discípula | disciple | discípulo, discípula
+- مُؤْمِن (muʾmin) || مُؤْمِنَة (muʾmina) || crente | believer | creyente
+- هُوَ (huwa) || هِيَ (hiya) || ele, ela | he, she | él, ella
+? Qual destes nomes é feminino, mesmo sem {ة}? | Which of these nouns is feminine, even without {ة}? | ¿Cuál de estos nombres es femenino, aun sin {ة}? :: أَرْض ;; بَيْت ;; كِتَاب :: {أَرْض} «terra» é um dos femininos sem marca. | {أَرْض} "earth" is one of the feminine nouns without a mark. | {أَرْض} «tierra» es uno de los femeninos sin marca.
+_ Escreva o feminino de {مَلِك}: ___ («rainha») | Write the feminine of {مَلِك}: ___ ("queen") | Escribe el femenino de {مَلِك}: ___ («reina») :: ملكة :: Acrescente a letra do feminino. | Add the feminine letter. | Añade la letra del femenino. :: Com {ة} no fim, «rei» vira «rainha»: {مَلِكَة}. | With {ة} at the end, "king" becomes "queen": {مَلِكَة}. | Con {ة} al final, «rey» pasa a «reina»: {مَلِكَة}.
+? Como se diz «esta palavra»? | How do you say "this word"? | ¿Cómo se dice «esta palabra»? :: هذِهِ الْكَلِمَة ;; هذَا الْكَلِمَة ;; هُوَ الْكَلِمَة :: {كَلِمَة} é feminino e pede {هذِهِ}. | {كَلِمَة} is feminine and calls for {هذِهِ}. | {كَلِمَة} es femenino y pide {هذِهِ}.
+& Ligue o masculino ao feminino. | Match the masculine with the feminine. | Une el masculino con el femenino. :: ابْن = ابْنَة ;; هُوَ = هِيَ ;; هذَا = هذِهِ ;; مُؤْمِن = مُؤْمِنَة :: Nos nomes o feminino ganha {ة}; o pronome e o demonstrativo têm forma própria. | Nouns gain {ة} in the feminine; the pronoun and the demonstrative have their own form. | Los nombres ganan {ة} en femenino; el pronombre y el demostrativo tienen forma propia.
+
+# Os pronomes e a frase sem «ser» | Pronouns and the sentence without "to be" | Los pronombres y la frase sin «ser»
+~ اللهُ مَحَبَّةٌ
+@ nome
+% 1JN.4.8, JHN.15.5, MAT.5.14, JHN.10.30
+<pt
+No presente, o árabe não usa o verbo «ser» nem «estar». Põe o sujeito, põe o que se diz dele, e a frase está pronta: {اللهُ مَحَبَّةٌ} (Allāhu maḥabbatun) «Deus é amor», palavra por palavra «Deus amor».
+
+## Como reconhecer a frase
+
+O sujeito costuma ser definido (nome com artigo, nome próprio ou pronome), e a outra parte costuma ser indefinida, com n final: {الْمَلِكُ مُؤْمِنٌ} (al-maliku muʾminun) «o rei é crente». Se as duas partes têm artigo, já não é frase: {الْمَلِكُ الْمُؤْمِنُ} (al-maliku l-muʾminu) «o rei crente».
+
+## Os pronomes
+
+{أَنَا} (anā) é «eu» e {نَحْنُ} (naḥnu) é «nós». O «tu» separa homem e mulher: {أَنْتَ} (anta) e {أَنْتِ} (anti). {أَنْتُمْ} (antum) é «vós», e {هُمْ} (hum) é «eles».
+
+## Quando os dois lados são definidos
+
+Costuma entrar {هُوَ} (huwa) ou {هِيَ} (hiya) no meio, como ponte: {أَنَا هُوَ خُبْزُ الْحَيَاةِ} (anā huwa khubzu l-ḥayāti) «eu sou o pão da vida». Aqui {هُوَ} não quer dizer «ele»; só liga as duas partes.
+
+## Dizer que não é
+
+A negação é {لَيْسَ} (laysa) «não é». Com «eu», fica {لَسْتُ} (lastu) «não sou».
+>
+<en
+In the present, Arabic does not use the verb "to be". Put the subject, put what is said about it, and the sentence is ready: {اللهُ مَحَبَّةٌ} (Allāhu maḥabbatun) "God is love", word for word "God love".
+
+## How to spot the sentence
+
+The subject is usually definite (a noun with the article, a proper name or a pronoun), and the other part is usually indefinite, with final n: {الْمَلِكُ مُؤْمِنٌ} (al-maliku muʾminun) "the king is a believer". If both parts have the article, it is no longer a sentence: {الْمَلِكُ الْمُؤْمِنُ} (al-maliku l-muʾminu) "the believing king".
+
+## The pronouns
+
+{أَنَا} (anā) is "I" and {نَحْنُ} (naḥnu) is "we". "You" separates man and woman: {أَنْتَ} (anta) and {أَنْتِ} (anti). {أَنْتُمْ} (antum) is "you" for several people, and {هُمْ} (hum) is "they".
+
+## When both sides are definite
+
+{هُوَ} (huwa) or {هِيَ} (hiya) usually comes in between, as a bridge: {أَنَا هُوَ خُبْزُ الْحَيَاةِ} (anā huwa khubzu l-ḥayāti) "I am the bread of life". Here {هُوَ} does not mean "he"; it just links the two parts.
+
+## Saying that it is not
+
+The negative is {لَيْسَ} (laysa) "is not". With "I" it becomes {لَسْتُ} (lastu) "I am not".
+>
+<es
+En presente, el árabe no usa el verbo «ser» ni «estar». Se pone el sujeto, se pone lo que se dice de él, y la frase está lista: {اللهُ مَحَبَّةٌ} (Allāhu maḥabbatun) «Dios es amor», palabra por palabra «Dios amor».
+
+## Cómo reconocer la frase
+
+El sujeto suele ser definido (nombre con artículo, nombre propio o pronombre), y la otra parte suele ser indefinida, con n final: {الْمَلِكُ مُؤْمِنٌ} (al-maliku muʾminun) «el rey es creyente». Si las dos partes tienen artículo, ya no es frase: {الْمَلِكُ الْمُؤْمِنُ} (al-maliku l-muʾminu) «el rey creyente».
+
+## Los pronombres
+
+{أَنَا} (anā) es «yo» y {نَحْنُ} (naḥnu) es «nosotros». El «tú» separa hombre y mujer: {أَنْتَ} (anta) y {أَنْتِ} (anti). {أَنْتُمْ} (antum) es «vosotros», y {هُمْ} (hum) es «ellos».
+
+## Cuando los dos lados son definidos
+
+Suele entrar {هُوَ} (huwa) o {هِيَ} (hiya) en medio, como puente: {أَنَا هُوَ خُبْزُ الْحَيَاةِ} (anā huwa khubzu l-ḥayāti) «yo soy el pan de vida». Aquí {هُوَ} no quiere decir «él»; solo une las dos partes.
+
+## Decir que no es
+
+La negación es {لَيْسَ} (laysa) «no es». Con «yo», es {لَسْتُ} (lastu) «no soy».
+>
+v مَحَبَّة=محبة: (maḥabba) amor | (maḥabba) love | (maḥabba) amor
+v كَرْمَة=كرمة: (karma) videira | (karma) vine | (karma) vid
+v غُصْن=غصن: (ghuṣn) ramo | (ghuṣn) branch | (ghuṣn) rama
+v وَاحِد=واحد: (wāḥid) um | (wāḥid) one | (wāḥid) uno
+v خُبْز=خبز: (khubz) pão | (khubz) bread | (khubz) pan
+v أَنَا=أنا: (anā) eu | (anā) I | (anā) yo
+v أَنْتَ=أنت: (anta) tu (homem) | (anta) you (to a man) | (anta) tú (hombre)
+v نَحْنُ=نحن: (naḥnu) nós | (naḥnu) we | (naḥnu) nosotros
+v هُمْ=هم: (hum) eles | (hum) they | (hum) ellos
+v لَيْسَ=ليس: (laysa) não é | (laysa) is not | (laysa) no es
+r Sujeito definido + parte indefinida é frase: «X é Y». | Definite subject + indefinite part is a sentence: "X is Y". | Sujeto definido + parte indefinida es frase: «X es Y».
+r Com os dois lados definidos, {هُوَ} ou {هِيَ} costuma servir de ponte. | With both sides definite, {هُوَ} or {هِيَ} usually serves as a bridge. | Con los dos lados definidos, {هُوَ} o {هِيَ} suele servir de puente.
+r «Não é» se diz {لَيْسَ}; «não sou», {لَسْتُ}. | "Is not" is {لَيْسَ}; "I am not", {لَسْتُ}. | «No es» se dice {لَيْسَ}; «no soy», {لَسْتُ}.
+n Definido ou não | Definite or not | Definido o no :: A diferença entre {الْمَلِكُ مُؤْمِنٌ} e {الْمَلِكُ الْمُؤْمِنُ} está só no artigo da segunda palavra. Um {ال} a mais transforma a frase inteira em «o rei crente». | The difference between {الْمَلِكُ مُؤْمِنٌ} and {الْمَلِكُ الْمُؤْمِنُ} lies only in the article of the second word. One more {ال} turns the whole sentence into "the believing king". | La diferencia entre {الْمَلِكُ مُؤْمِنٌ} y {الْمَلِكُ الْمُؤْمِنُ} está solo en el artículo de la segunda palabra. Un {ال} de más convierte la frase entera en «el rey creyente».
+x أَنَا وَالْآبُ وَاحِدٌ [JHN.10.30] :: anā wa-l-ābu wāḥidun :: Eu e o Pai somos um. | I and the Father are one. | Yo y el Padre somos uno.
+x أَنْتُمْ نُورُ الْعَالَمِ [MAT.5.14] :: antum nūru l-ʿālami :: Vós sois a luz do mundo. | You are the light of the world. | Vosotros sois la luz del mundo.
+x أَنَا الْكَرْمَةُ وَأَنْتُمُ الْأَغْصَانُ [JHN.15.5] :: anā l-karmatu wa-antumu l-aghṣānu :: Eu sou a videira e vós, os ramos. | I am the vine and you are the branches. | Yo soy la vid y vosotros, las ramas.
+t Os pronomes | The pronouns | Los pronombres
+h Pessoa | Person | Persona || Singular || Plural
+- eu, nós | I, we | yo, nosotros || أَنَا (anā) || نَحْنُ (naḥnu)
+- tu, vós (homens) | you (men) | tú, vosotros || أَنْتَ (anta) || أَنْتُمْ (antum)
+- tu, vós (mulheres) | you (women) | tú, vosotras || أَنْتِ (anti) || أَنْتُنَّ (antunna)
+- ele, eles | he, they | él, ellos || هُوَ (huwa) || هُمْ (hum)
+- ela, elas | she, they (women) | ella, ellas || هِيَ (hiya) || هُنَّ (hunna)
+? Como se diz «Deus é amor»? | How do you say "God is love"? | ¿Cómo se dice «Dios es amor»? :: اللهُ مَحَبَّةٌ ;; مَحَبَّةُ اللهِ ;; اللهُ وَالْمَحَبَّةُ :: Sujeito e predicado bastam, sem verbo. {مَحَبَّةُ اللهِ} é «o amor de Deus», e a terceira opção é «Deus e o amor». | Subject and predicate are enough, with no verb. {مَحَبَّةُ اللهِ} is "the love of God", and the third option is "God and love". | Sujeto y predicado bastan, sin verbo. {مَحَبَّةُ اللهِ} es «el amor de Dios», y la tercera opción es «Dios y el amor».
+_ Complete com o pronome: «___ نُورُ الْعَالَمِ» («vós sois a luz do mundo», dito a homens) | Fill in the pronoun: "___ نُورُ الْعَالَمِ" ("you are the light of the world", said to several men) | Completa con el pronombre: «___ نُورُ الْعَالَمِ» («vosotros sois la luz del mundo») :: أنتم ;; انتم :: É o plural de {أَنْتَ}. | It is the plural of {أَنْتَ}. | Es el plural de {أَنْتَ}. :: {أَنْتُمْ} é «vós»; o verbo «ser» não aparece. | {أَنْتُمْ} is "you" for several people; the verb "to be" does not appear. | {أَنْتُمْ} es «vosotros»; el verbo «ser» no aparece.
+? Que papel tem {هُوَ} em {أَنَا هُوَ خُبْزُ الْحَيَاةِ}? | What does {هُوَ} do in {أَنَا هُوَ خُبْزُ الْحَيَاةِ}? | ¿Qué papel tiene {هُوَ} en {أَنَا هُوَ خُبْزُ الْحَيَاةِ}? :: Liga as duas partes | It links the two parts | Une las dos partes ;; É o sujeito «ele» | It is the subject "he" | Es el sujeto «él» ;; Nega a frase | It negates the sentence | Niega la frase :: O sujeito é {أَنَا}. Como «o pão da vida» é definido, {هُوَ} entra como ponte. | The subject is {أَنَا}. As "the bread of life" is definite, {هُوَ} comes in as a bridge. | El sujeto es {أَنَا}. Como «el pan de vida» es definido, {هُوَ} entra como puente.
+& Ligue o pronome ao sentido. | Match the pronoun with its meaning. | Une el pronombre con su sentido. :: نَحْنُ = nós | we | nosotros ;; هُمْ = eles | they | ellos ;; هِيَ = ela | she | ella ;; أَنْتِ = tu (mulher) | you (to a woman) | tú (mujer) :: {أَنْتِ}, com i, fala a uma mulher; {أَنْتَ}, com a, a um homem. | {أَنْتِ}, with i, speaks to a woman; {أَنْتَ}, with a, to a man. | {أَنْتِ}, con i, habla a una mujer; {أَنْتَ}, con a, a un hombre.
+
+# O passado: كَتَبَ | The past: كَتَبَ | El pasado: كَتَبَ
+~ كَتَبَ، كَتَبَتْ، كَتَبْتُ
+@ verbo
+% GEN.1.1, JHN.19.22, MAT.14.20
+<pt
+Quase toda palavra árabe nasce de uma raiz de três consoantes. De {ك ت ب} vêm {كَتَبَ} (kataba) «escreveu», {كِتَاب} (kitāb) «livro», {كَاتِب} (kātib) «escritor» e {مَكْتُوب} (maktūb) «escrito». O dicionário dá o verbo na forma «ele, no passado», porque é a mais curta.
+
+## A pessoa vai no fim
+
+No passado, o final diz quem agiu: {كَتَبْتُ} (katabtu) «escrevi», {كَتَبْتَ} (katabta) «escreveste» (homem), {كَتَبْتِ} (katabti) (mulher), {كَتَبَتْ} (katabat) «ela escreveu», {كَتَبْنَا} (katabnā) «escrevemos», {كَتَبُوا} (katabū) «eles escreveram». O pronome não é necessário.
+
+O alif no fim de {كَتَبُوا} se escreve e não se lê.
+
+## A vogal do meio
+
+Ela pode ser a, i ou, mais raramente, u: {كَتَبَ}, mas {سَمِعَ} (samiʿa) «ouviu». Aprende-se com o verbo.
+
+## Verbo antes do sujeito
+
+A ordem mais comum na Bíblia é verbo, sujeito, objeto. Com o verbo na frente, ele fica no singular mesmo que o sujeito seja plural: {سَمِعَ التَّلَامِيذُ} (samiʿa t-talāmīdhu) «os discípulos ouviram». Se o sujeito vem antes, o verbo concorda em número: {التَّلَامِيذُ سَمِعُوا} (at-talāmīdhu samiʿū).
+
+## قَدْ
+
+{قَدْ} (qad) antes do passado confirma que o fato já se cumpriu: «já», ou nada na tradução.
+>
+<en
+Nearly every Arabic word grows from a root of three consonants. From {ك ت ب} come {كَتَبَ} (kataba) "he wrote", {كِتَاب} (kitāb) "book", {كَاتِب} (kātib) "writer" and {مَكْتُوب} (maktūb) "written". The dictionary lists the verb as "he, in the past", because it is the shortest form.
+
+## The person goes at the end
+
+In the past, the ending says who acted: {كَتَبْتُ} (katabtu) "I wrote", {كَتَبْتَ} (katabta) "you wrote" (a man), {كَتَبْتِ} (katabti) (a woman), {كَتَبَتْ} (katabat) "she wrote", {كَتَبْنَا} (katabnā) "we wrote", {كَتَبُوا} (katabū) "they wrote". The pronoun is not needed.
+
+The alif at the end of {كَتَبُوا} is written but not read.
+
+## The middle vowel
+
+It can be a, i or, more rarely, u: {كَتَبَ}, but {سَمِعَ} (samiʿa) "he heard". Learn it with the verb.
+
+## Verb before subject
+
+The commonest order in the Bible is verb, subject, object. With the verb first, it stays singular even if the subject is plural: {سَمِعَ التَّلَامِيذُ} (samiʿa t-talāmīdhu) "the disciples heard". If the subject comes first, the verb agrees in number: {التَّلَامِيذُ سَمِعُوا} (at-talāmīdhu samiʿū).
+
+## قَدْ
+
+{قَدْ} (qad) before the past confirms that the thing is already done: "already", "has", or nothing in translation.
+>
+<es
+Casi toda palabra árabe nace de una raíz de tres consonantes. De {ك ت ب} vienen {كَتَبَ} (kataba) «escribió», {كِتَاب} (kitāb) «libro», {كَاتِب} (kātib) «escritor» y {مَكْتُوب} (maktūb) «escrito». El diccionario da el verbo en la forma «él, en pasado», porque es la más corta.
+
+## La persona va al final
+
+En pasado, el final dice quién actuó: {كَتَبْتُ} (katabtu) «escribí», {كَتَبْتَ} (katabta) «escribiste» (hombre), {كَتَبْتِ} (katabti) (mujer), {كَتَبَتْ} (katabat) «ella escribió», {كَتَبْنَا} (katabnā) «escribimos», {كَتَبُوا} (katabū) «escribieron». El pronombre no hace falta.
+
+El alif al final de {كَتَبُوا} se escribe y no se lee.
+
+## La vocal del medio
+
+Puede ser a, i o, más raramente, u: {كَتَبَ}, pero {سَمِعَ} (samiʿa) «oyó». Se aprende con el verbo.
+
+## Verbo antes del sujeto
+
+El orden más común en la Biblia es verbo, sujeto, objeto. Con el verbo delante, queda en singular aunque el sujeto sea plural: {سَمِعَ التَّلَامِيذُ} (samiʿa t-talāmīdhu) «los discípulos oyeron». Si el sujeto va antes, el verbo concuerda en número: {التَّلَامِيذُ سَمِعُوا} (at-talāmīdhu samiʿū).
+
+## قَدْ
+
+{قَدْ} (qad) antes del pasado confirma que el hecho ya se cumplió: «ya», o nada en la traducción.
+>
+v خَلَقَ=خلق: (khalaqa) criou | (khalaqa) he created | (khalaqa) creó
+v أَكَلَ=أكل: (akala) comeu | (akala) he ate | (akala) comió
+v شَبِعَ=شبع: (shabiʿa) fartou-se | (shabiʿa) he was satisfied | (shabiʿa) se sació
+v سَمِعَ=سمع: (samiʿa) ouviu | (samiʿa) he heard | (samiʿa) oyó
+v أَخَذَ=أخذ: (akhadha) tomou | (akhadha) he took | (akhadha) tomó
+v فَتَحَ=فتح: (fataḥa) abriu | (fataḥa) he opened | (fataḥa) abrió
+v عَرَفَ=عرف: (ʿarafa) conheceu | (ʿarafa) he knew | (ʿarafa) conoció
+v تِلْمِيذ=تلميذ: (tilmīdh) discípulo | (tilmīdh) disciple | (tilmīdh) discípulo
+v جَمِيع=جميع: (jamīʿ) todos | (jamīʿ) all | (jamīʿ) todos
+v قَدْ=قد: (qad) já (antes do verbo) | (qad) already (before a verb) | (qad) ya (antes del verbo)
+r «Eu» {-tu}, «tu» {-ta} ou {-ti}, «ela» {-at}, «nós» {-nā}, «eles» {-ū}. | "I" {-tu}, "you" {-ta} or {-ti}, "she" {-at}, "we" {-nā}, "they" {-ū}. | «Yo» {-tu}, «tú» {-ta} o {-ti}, «ella» {-at}, «nosotros» {-nā}, «ellos» {-ū}.
+r Verbo antes do sujeito: singular. Sujeito antes do verbo: concordam em número. | Verb before the subject: singular. Subject before the verb: they agree in number. | Verbo antes del sujeto: singular. Sujeto antes del verbo: concuerdan en número.
+r A forma do dicionário é «ele», no passado: {كَتَبَ}. | The dictionary form is "he", in the past: {كَتَبَ}. | La forma del diccionario es «él», en pasado: {كَتَبَ}.
+n Um só verso, duas concordâncias | One verse, two agreements | Un verso, dos concordancias :: Mateus 14:20 diz {فَأَكَلَ الْجَمِيعُ وَشَبِعُوا} (fa-akala l-jamīʿu wa-shabiʿū). O primeiro verbo vem antes do sujeito e fica no singular; o segundo vem depois e vai para o plural. | Matthew 14:20 says {فَأَكَلَ الْجَمِيعُ وَشَبِعُوا} (fa-akala l-jamīʿu wa-shabiʿū). The first verb comes before the subject and stays singular; the second comes after it and goes plural. | Mateo 14:20 dice {فَأَكَلَ الْجَمِيعُ وَشَبِعُوا} (fa-akala l-jamīʿu wa-shabiʿū). El primer verbo va antes del sujeto y queda en singular; el segundo va después y pasa al plural.
+x فِي الْبَدْءِ خَلَقَ اللهُ السَّمَاوَاتِ وَالْأَرْضَ [GEN.1.1] :: fī l-badʾi khalaqa llāhu s-samāwāti wa-l-arḍa :: No princípio criou Deus os céus e a terra. | In the beginning God created the heavens and the earth. | En el principio creó Dios los cielos y la tierra.
+x مَا كَتَبْتُ قَدْ كَتَبْتُ [JHN.19.22] :: mā katabtu qad katabtu :: O que escrevi, escrevi. | What I have written, I have written. | Lo que he escrito, he escrito.
+x فَأَكَلَ الْجَمِيعُ وَشَبِعُوا [MAT.14.20] :: fa-akala l-jamīʿu wa-shabiʿū :: Todos comeram e se fartaram. | They all ate and were satisfied. | Todos comieron y se saciaron.
+t كَتَبَ «escrever» no passado | كَتَبَ "to write" in the past | كَتَبَ «escribir» en pasado
+h Pessoa | Person | Persona || Singular || Dual | Dual | Dual || Plural
+- ele, eles | he, they | él, ellos || كَتَبَ (kataba) || كَتَبَا (katabā) || كَتَبُوا (katabū)
+- ela, elas | she, they (women) | ella, ellas || كَتَبَتْ (katabat) || كَتَبَتَا (katabatā) || كَتَبْنَ (katabna)
+- tu, vós (homens) | you (men) | tú, vosotros || كَتَبْتَ (katabta) || كَتَبْتُمَا (katabtumā) || كَتَبْتُمْ (katabtum)
+- tu, vós (mulheres) | you (women) | tú, vosotras || كَتَبْتِ (katabti) || كَتَبْتُمَا (katabtumā) || كَتَبْتُنَّ (katabtunna)
+- eu, nós | I, we | yo, nosotros || كَتَبْتُ (katabtu) || – || كَتَبْنَا (katabnā)
+? Qual forma quer dizer «ela escreveu»? | Which form means "she wrote"? | ¿Qué forma quiere decir «ella escribió»? :: كَتَبَتْ ;; كَتَبْتُ ;; كَتَبْتَ :: O final de «ela» é {-at}: a vogal vem antes do t. Em {-tu} e {-ta} ela vem depois. | The "she" ending is {-at}: the vowel comes before the t. In {-tu} and {-ta} it comes after. | El final de «ella» es {-at}: la vocal va antes de la t. En {-tu} y {-ta} va después.
+_ Escreva «nós escrevemos» no passado (verbo {كَتَبَ}): ___ | Write "we wrote" (verb {كَتَبَ}): ___ | Escribe «nosotros escribimos» en pasado (verbo {كَتَبَ}): ___ :: كتبنا :: O final de «nós» é -nā. | The "we" ending is -nā. | El final de «nosotros» es -nā. :: Tira-se o a final e põe-se o final de «nós»: {كَتَبْنَا}. | Drop the final a and add the "we" ending: {كَتَبْنَا}. | Se quita la a final y se pone el final de «nosotros»: {كَتَبْنَا}.
+? Verbo na frente: como se diz «os discípulos ouviram»? | Verb first: how do you say "the disciples heard"? | Verbo delante: ¿cómo se dice «los discípulos oyeron»? :: سَمِعَ التَّلَامِيذُ ;; سَمِعُوا التَّلَامِيذُ ;; سَمِعْنَا التَّلَامِيذُ :: Antes do sujeito o verbo fica no singular. O plural só aparece quando o sujeito vem primeiro. | Before the subject the verb stays singular. The plural appears only when the subject comes first. | Antes del sujeto el verbo queda en singular. El plural aparece solo cuando el sujeto va primero.
+& Ligue o verbo à pessoa. | Match the verb with the person. | Une el verbo con la persona. :: كَتَبُوا = eles | they | ellos ;; كَتَبْنَا = nós | we | nosotros ;; كَتَبْتِ = tu (mulher) | you (to a woman) | tú (mujer) ;; كَتَبَ = ele | he | él :: O final do verbo já diz quem agiu. | The verb ending already says who acted. | El final del verbo ya dice quién actuó.
+
+# Verbos essenciais do relato | Essential verbs of the story | Verbos esenciales del relato
+~ كَانَ، قَالَ، جَاءَ، ذَهَبَ
+@ verbo
+% JHN.1.10, GEN.12.4, JHN.20.18
+<pt
+Seis verbos carregam boa parte das histórias da Bíblia: {كَانَ} (kāna) «era, estava», {قَالَ} (qāla) «disse», {جَاءَ} (jāʾa) «veio», {ذَهَبَ} (dhahaba) «foi», {رَأَى} (raʾā) «viu», {صَارَ} (ṣāra) «tornou-se».
+
+## Verbos com ā no meio
+
+Em {كَانَ}, {قَالَ}, {جَاءَ} e {صَارَ} a letra do meio da raiz é fraca e virou ā. Diante de final que começa por consoante, a vogal longa encurta e muda: {كُنْتُ} (kuntu) «eu era», {قُلْتُ} (qultu) «eu disse», {جِئْتُ} (jiʾtu) «eu vim». Nas outras formas o ā fica: {كَانَتْ} (kānat) «ela era», {قَالُوا} (qālū) «eles disseram».
+
+{ذَهَبَ} é regular: {ذَهَبْتُ} (dhahabtu) «fui».
+
+## O passado de «ser»
+
+No presente a frase não tem verbo: {هُوَ مَلِكٌ} (huwa malikun) «ele é rei». No passado entra {كَانَ}, e o que se diz do sujeito termina em {-an}: {كَانَ مَلِكًا} (kāna malikan) «ele era rei».
+
+## Vir e ir
+
+O destino leva {إِلَى} (ilā) «para»: {جَاءَ إِلَى الْبَيْتِ} (jāʾa ilā l-bayti) «veio à casa». {جَاءَ} aproxima; {ذَهَبَ} afasta.
+
+## E então
+
+{فَ} (fa) colado ao verbo encadeia o relato: «e então, pois».
+>
+<en
+Six verbs carry much of the Bible's stories: {كَانَ} (kāna) "he was", {قَالَ} (qāla) "he said", {جَاءَ} (jāʾa) "he came", {ذَهَبَ} (dhahaba) "he went", {رَأَى} (raʾā) "he saw", {صَارَ} (ṣāra) "he became".
+
+## Verbs with ā in the middle
+
+In {كَانَ}, {قَالَ}, {جَاءَ} and {صَارَ} the middle letter of the root is weak and has become ā. Before an ending that starts with a consonant, the long vowel shortens and changes: {كُنْتُ} (kuntu) "I was", {قُلْتُ} (qultu) "I said", {جِئْتُ} (jiʾtu) "I came". In the other forms ā stays: {كَانَتْ} (kānat) "she was", {قَالُوا} (qālū) "they said".
+
+{ذَهَبَ} is regular: {ذَهَبْتُ} (dhahabtu) "I went".
+
+## The past of "to be"
+
+In the present the sentence has no verb: {هُوَ مَلِكٌ} (huwa malikun) "he is a king". In the past {كَانَ} comes in, and what is said of the subject ends in {-an}: {كَانَ مَلِكًا} (kāna malikan) "he was a king".
+
+## Coming and going
+
+The destination takes {إِلَى} (ilā) "to": {جَاءَ إِلَى الْبَيْتِ} (jāʾa ilā l-bayti) "he came to the house". {جَاءَ} brings near; {ذَهَبَ} takes away.
+
+## And then
+
+{فَ} (fa) attached to the verb links the story: "and then, so".
+>
+<es
+Seis verbos llevan buena parte de las historias de la Biblia: {كَانَ} (kāna) «era, estaba», {قَالَ} (qāla) «dijo», {جَاءَ} (jāʾa) «vino», {ذَهَبَ} (dhahaba) «fue», {رَأَى} (raʾā) «vio», {صَارَ} (ṣāra) «llegó a ser».
+
+## Verbos con ā en medio
+
+En {كَانَ}, {قَالَ}, {جَاءَ} y {صَارَ} la letra del medio de la raíz es débil y se volvió ā. Ante un final que empieza por consonante, la vocal larga se acorta y cambia: {كُنْتُ} (kuntu) «yo era», {قُلْتُ} (qultu) «dije», {جِئْتُ} (jiʾtu) «vine». En las otras formas la ā queda: {كَانَتْ} (kānat) «ella era», {قَالُوا} (qālū) «dijeron».
+
+{ذَهَبَ} es regular: {ذَهَبْتُ} (dhahabtu) «fui».
+
+## El pasado de «ser»
+
+En presente la frase no tiene verbo: {هُوَ مَلِكٌ} (huwa malikun) «él es rey». En pasado entra {كَانَ}, y lo que se dice del sujeto termina en {-an}: {كَانَ مَلِكًا} (kāna malikan) «era rey».
+
+## Venir e ir
+
+El destino lleva {إِلَى} (ilā) «a»: {جَاءَ إِلَى الْبَيْتِ} (jāʾa ilā l-bayti) «vino a la casa». {جَاءَ} acerca; {ذَهَبَ} aleja.
+
+## Y entonces
+
+{فَ} (fa) pegado al verbo encadena el relato: «y entonces, pues».
+>
+v كَانَ=كان: (kāna) era, estava | (kāna) he was | (kāna) era, estaba
+v قَالَ=قال: (qāla) disse | (qāla) he said | (qāla) dijo
+v جَاءَ=جاء: (jāʾa) veio | (jāʾa) he came | (jāʾa) vino
+v ذَهَبَ=ذهب: (dhahaba) foi (ir) | (dhahaba) he went | (dhahaba) fue (ir)
+v رَأَى=رأى: (raʾā) viu | (raʾā) he saw | (raʾā) vio
+v صَارَ=صار: (ṣāra) tornou-se | (ṣāra) he became | (ṣāra) llegó a ser
+v أَخْبَرَ=أخبر: (akhbara) informou, contou | (akhbara) he told | (akhbara) informó, contó
+v فَ=ف: (fa) e então | (fa) and then, so | (fa) y entonces
+v كَمَا=كما: (kamā) como | (kamā) as | (kamā) como
+v رَجُل=رجل: (rajul) homem | (rajul) man | (rajul) hombre
+r Antes de {-tu}, {-ta}, {-ti}, {-nā}, o ā encurta: {كُنْتُ}, {قُلْتُ}, {جِئْتُ}. | Before {-tu}, {-ta}, {-ti}, {-nā}, ā shortens: {كُنْتُ}, {قُلْتُ}, {جِئْتُ}. | Ante {-tu}, {-ta}, {-ti}, {-nā}, la ā se acorta: {كُنْتُ}, {قُلْتُ}, {جِئْتُ}.
+r «Ser» no presente: sem verbo. No passado: {كَانَ}. | "To be" in the present: no verb. In the past: {كَانَ}. | «Ser» en presente: sin verbo. En pasado: {كَانَ}.
+r «Vir para» e «ir para» levam {إِلَى}. | "Come to" and "go to" take {إِلَى}. | «Venir a» e «ir a» llevan {إِلَى}.
+n A cor da vogal curta | The colour of the short vowel | El color de la vocal corta :: Em {كَانَ} e {قَالَ} a raiz tem {و}, e a vogal curta é u: {قُلْتُ}. Em {جَاءَ} e {صَارَ} a raiz tem {ي}, e a vogal curta é i: {جِئْتُ}. | In {كَانَ} and {قَالَ} the root has {و}, and the short vowel is u: {قُلْتُ}. In {جَاءَ} and {صَارَ} the root has {ي}, and the short vowel is i: {جِئْتُ}. | En {كَانَ} y {قَالَ} la raíz tiene {و}, y la vocal corta es u: {قُلْتُ}. En {جَاءَ} y {صَارَ} la raíz tiene {ي}, y la vocal corta es i: {جِئْتُ}.
+x كَانَ فِي الْعَالَمِ [JHN.1.10] :: kāna fī l-ʿālami :: Ele estava no mundo. | He was in the world. | Estaba en el mundo.
+x فَذَهَبَ أَبْرَامُ كَمَا قَالَ لَهُ الرَّبُّ [GEN.12.4] :: fa-dhahaba abrāmu kamā qāla lahu r-rabbu :: E Abrão foi, como o Senhor lhe tinha dito. | So Abram went, as the Lord had told him. | Y Abram fue, como el Señor le había dicho.
+x فَجَاءَتْ مَرْيَمُ الْمَجْدَلِيَّةُ وَأَخْبَرَتِ التَّلَامِيذَ [JHN.20.18] :: fa-jāʾat maryamu l-majdaliyyatu wa-akhbarati t-talāmīdha :: E Maria Madalena veio e contou aos discípulos. | And Mary Magdalene came and told the disciples. | Y María Magdalena vino y contó a los discípulos.
+t O passado dos quatro verbos | The past of the four verbs | El pasado de los cuatro verbos
+h Pessoa | Person | Persona || كَانَ || قَالَ || جَاءَ || ذَهَبَ
+- ele | he | él || كَانَ (kāna) || قَالَ (qāla) || جَاءَ (jāʾa) || ذَهَبَ (dhahaba)
+- ela | she | ella || كَانَتْ (kānat) || قَالَتْ (qālat) || جَاءَتْ (jāʾat) || ذَهَبَتْ (dhahabat)
+- tu (homem) | you (man) | tú (hombre) || كُنْتَ (kunta) || قُلْتَ (qulta) || جِئْتَ (jiʾta) || ذَهَبْتَ (dhahabta)
+- eu | I | yo || كُنْتُ (kuntu) || قُلْتُ (qultu) || جِئْتُ (jiʾtu) || ذَهَبْتُ (dhahabtu)
+- eles | they | ellos || كَانُوا (kānū) || قَالُوا (qālū) || جَاءُوا (jāʾū) || ذَهَبُوا (dhahabū)
+- nós | we | nosotros || كُنَّا (kunnā) || قُلْنَا (qulnā) || جِئْنَا (jiʾnā) || ذَهَبْنَا (dhahabnā)
+? Como se diz «eu disse»? | How do you say "I said"? | ¿Cómo se dice «yo dije»? :: قُلْتُ ;; قَالْتُ ;; قَالَتْ :: Antes de {-tu} o ā encurta e vira u. {قَالَتْ} é «ela disse». | Before {-tu} ā shortens and becomes u. {قَالَتْ} is "she said". | Ante {-tu} la ā se acorta y pasa a u. {قَالَتْ} es «ella dijo».
+_ Escreva «ela veio» com o verbo {جَاءَ}: ___ | Write "she came" with the verb {جَاءَ}: ___ | Escribe «ella vino» con el verbo {جَاءَ}: ___ :: جاءت :: O final de «ela» começa por vogal: o ā não muda. | The "she" ending starts with a vowel: ā does not change. | El final de «ella» empieza por vocal: la ā no cambia. :: Com o final {-at} o ā longo fica: {جَاءَتْ}. | With the ending {-at} the long ā stays: {جَاءَتْ}. | Con el final {-at} la ā larga queda: {جَاءَتْ}.
+? Qual frase diz «ele estava no mundo»? | Which sentence says "he was in the world"? | ¿Qué frase dice «él estaba en el mundo»? :: كَانَ فِي الْعَالَمِ ;; هُوَ فِي الْعَالَمِ ;; كُنْتُ فِي الْعَالَمِ :: {هُوَ فِي الْعَالَمِ} é presente, «ele está»; {كُنْتُ} é «eu estava». | {هُوَ فِي الْعَالَمِ} is present, "he is"; {كُنْتُ} is "I was". | {هُوَ فِي الْعَالَمِ} es presente, «él está»; {كُنْتُ} es «yo estaba».
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: ذَهَبْتُ = fui | I went | fui ;; جَاءُوا = vieram | they came | vinieron ;; كُنَّا = éramos | we were | éramos ;; قَالَتْ = ela disse | she said | ella dijo :: Em {كُنَّا} o n da raiz e o n do final se juntam numa shadda. | In {كُنَّا} the n of the root and the n of the ending meet in a shadda. | En {كُنَّا} la n de la raíz y la n del final se juntan en una shadda.
+
+# Os três casos do nome | The three cases of the noun | Los tres casos del nombre
+~ النُّورُ، النُّورَ، النُّورِ
+@ nome
+% GEN.1.4-5, JHN.1.5
+<pt
+A vogal final do nome mostra o papel dele na frase. Chama-se isso de caso, e são três.
+
+## Final u: quem age
+
+O nominativo termina em u. É o caso do sujeito e, na frase sem verbo, também do que se diz dele: {النُّورُ} (an-nūru) «a luz», quando ela age.
+
+## Final a: quem recebe a ação
+
+O acusativo termina em a. É o caso do objeto: em {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) «Deus viu a luz», a luz é o que se vê. Também é o caso do que vem depois de {كَانَ}, e de muitas expressões de tempo.
+
+## Final i: depois de preposição
+
+O genitivo termina em i. Vem depois de preposição, como {فِي} (fī) «em» ou {بَيْنَ} (bayna) «entre»: {بَيْنَ النُّورِ} (bayna n-nūri) «entre a luz». Vem também depois de outro nome, no sentido de «de», tema da próxima lição.
+
+## Com e sem artigo
+
+Com artigo a vogal é simples. Sem artigo ela vem com n: {كِتَابٌ} (kitābun), {كِتَابًا} (kitāban), {كِتَابٍ} (kitābin). No acusativo com n escreve-se um alif de apoio, salvo depois de {ة} e de {اء}: {كَلِمَةً} (kalimatan), {مَسَاءً} (masāʾan).
+
+## Em pausa
+
+No fim da frase, na fala, a vogal breve e o n de un e in costumam cair. O texto impresso os mostra mesmo assim.
+>
+<en
+The last vowel of the noun shows its role in the sentence. This is called case, and there are three.
+
+## Ending u: the one who acts
+
+The nominative ends in u. It is the case of the subject and, in the verbless sentence, also of what is said about it: {النُّورُ} (an-nūru) "the light", when it acts.
+
+## Ending a: what receives the action
+
+The accusative ends in a. It is the case of the object: in {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) "God saw the light", the light is what is seen. It is also the case of what follows {كَانَ}, and of many expressions of time.
+
+## Ending i: after a preposition
+
+The genitive ends in i. It comes after a preposition, such as {فِي} (fī) "in" or {بَيْنَ} (bayna) "between": {بَيْنَ النُّورِ} (bayna n-nūri) "between the light". It also comes after another noun, in the sense of "of", the subject of the next lesson.
+
+## With and without the article
+
+With the article the vowel is single. Without it, the vowel comes with n: {كِتَابٌ} (kitābun), {كِتَابًا} (kitāban), {كِتَابٍ} (kitābin). In the accusative with n a supporting alif is written, except after {ة} and {اء}: {كَلِمَةً} (kalimatan), {مَسَاءً} (masāʾan).
+
+## In pause
+
+At the end of a sentence, in speech, the short vowel and the n of un and in usually drop. The printed text shows them all the same.
+>
+<es
+La última vocal del nombre muestra su papel en la frase. Esto se llama caso, y son tres.
+
+## Final u: quien actúa
+
+El nominativo termina en u. Es el caso del sujeto y, en la frase sin verbo, también de lo que se dice de él: {النُّورُ} (an-nūru) «la luz», cuando actúa.
+
+## Final a: lo que recibe la acción
+
+El acusativo termina en a. Es el caso del objeto: en {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) «Dios vio la luz», la luz es lo que se ve. También es el caso de lo que sigue a {كَانَ}, y de muchas expresiones de tiempo.
+
+## Final i: después de preposición
+
+El genitivo termina en i. Va después de preposición, como {فِي} (fī) «en» o {بَيْنَ} (bayna) «entre»: {بَيْنَ النُّورِ} (bayna n-nūri) «entre la luz». Va también después de otro nombre, con el sentido de «de», tema de la próxima lección.
+
+## Con artículo y sin él
+
+Con artículo la vocal es simple. Sin artículo lleva n: {كِتَابٌ} (kitābun), {كِتَابًا} (kitāban), {كِتَابٍ} (kitābin). En el acusativo con n se escribe un alif de apoyo, salvo después de {ة} y de {اء}: {كَلِمَةً} (kalimatan), {مَسَاءً} (masāʾan).
+
+## En pausa
+
+Al final de la frase, en el habla, la vocal breve y la n de un e in suelen caer. El texto impreso las muestra de todos modos.
+>
+v نَهَار=نهار: (nahār) dia (a parte clara) | (nahār) daytime | (nahār) día (la parte clara)
+v فَصَلَ=فصل: (faṣala) separou | (faṣala) he separated | (faṣala) separó
+v بَيْنَ=بين: (bayna) entre | (bayna) between | (bayna) entre
+v حَسَن=حسن: (ḥasan) bom, belo | (ḥasan) good, fine | (ḥasan) bueno, hermoso
+v قَرَأَ=قرأ: (qaraʾa) leu | (qaraʾa) he read | (qaraʾa) leyó
+v دَعَا=دعا: (daʿā) chamou | (daʿā) he called | (daʿā) llamó
+v وَجْه=وجه: (wajh) rosto, face | (wajh) face | (wajh) rostro, faz
+v مَسَاء=مساء: (masāʾ) tarde, anoitecer | (masāʾ) evening | (masāʾ) tarde, anochecer
+v صَبَاح=صباح: (ṣabāḥ) manhã | (ṣabāḥ) morning | (ṣabāḥ) mañana
+v مَدِينَة=مدينة: (madīna) cidade | (madīna) city | (madīna) ciudad
+r u: sujeito. a: objeto. i: depois de preposição ou de outro nome. | u: subject. a: object. i: after a preposition or another noun. | u: sujeto. a: objeto. i: después de preposición o de otro nombre.
+r Com artigo: u, a, i. Sem artigo: un, an, in. | With the article: u, a, i. Without it: un, an, in. | Con artículo: u, a, i. Sin artículo: un, an, in.
+r O acusativo com n leva um alif escrito: {كِتَابًا}. | The accusative with n takes a written alif: {كِتَابًا}. | El acusativo con n lleva un alif escrito: {كِتَابًا}.
+n Nomes que fogem do quadro | Nouns outside the chart | Nombres fuera del cuadro :: Nomes de pessoa como {مَرْيَمُ} (maryamu) não recebem n, e têm só duas formas: {مَرْيَمُ} e {مَرْيَمَ} (maryama). E o plural feminino em {-āt} usa i também no acusativo: {السَّمَاوَاتِ} (as-samāwāti) «os céus», objeto em Gênesis 1:1. | Personal names like {مَرْيَمُ} (maryamu) take no n and have just two forms: {مَرْيَمُ} and {مَرْيَمَ} (maryama). And the feminine plural in {-āt} uses i in the accusative as well: {السَّمَاوَاتِ} (as-samāwāti) "the heavens", object in Genesis 1:1. | Nombres de persona como {مَرْيَمُ} (maryamu) no llevan n y tienen solo dos formas: {مَرْيَمُ} y {مَرْيَمَ} (maryama). Y el plural femenino en {-āt} usa i también en el acusativo: {السَّمَاوَاتِ} (as-samāwāti) «los cielos», objeto en Génesis 1:1.
+x وَرَأَى اللهُ النُّورَ أَنَّهُ حَسَنٌ [GEN.1.4] :: wa-raʾā llāhu n-nūra annahu ḥasanun :: E viu Deus que a luz era boa. | And God saw that the light was good. | Y vio Dios que la luz era buena.
+x وَفَصَلَ اللهُ بَيْنَ النُّورِ وَالظُّلْمَةِ [GEN.1.4] :: wa-faṣala llāhu bayna n-nūri wa-ẓ-ẓulmati :: E Deus separou a luz das trevas. | And God separated the light from the darkness. | Y separó Dios la luz de las tinieblas.
+x وَدَعَا اللهُ النُّورَ نَهَارًا [GEN.1.5] :: wa-daʿā llāhu n-nūra nahāran :: E Deus chamou à luz dia. | And God called the light day. | Y llamó Dios a la luz día.
+t Os casos de {كِتَاب} | The cases of {كِتَاب} | Los casos de {كِتَاب}
+h Caso | Case | Caso || Com artigo | With the article | Con artículo || Sem artigo | Without it | Sin artículo || Papel | Role | Papel
+- nominativo | nominative | nominativo || الْكِتَابُ (al-kitābu) || كِتَابٌ (kitābun) || sujeito | subject | sujeto
+- acusativo | accusative | acusativo || الْكِتَابَ (al-kitāba) || كِتَابًا (kitāban) || objeto | object | objeto
+- genitivo | genitive | genitivo || الْكِتَابِ (al-kitābi) || كِتَابٍ (kitābin) || depois de preposição ou nome | after a preposition or noun | después de preposición o nombre
+? Em {رَأَى اللهُ النُّورَ}, qual é o papel de {النُّورَ}? | In {رَأَى اللهُ النُّورَ}, what is the role of {النُّورَ}? | En {رَأَى اللهُ النُّورَ}, ¿qué papel tiene {النُّورَ}? :: objeto | object | objeto ;; sujeito | subject | sujeto ;; depois de preposição | after a preposition | después de preposición :: O final a marca o objeto. O sujeito é {اللهُ}, com final u. | The ending a marks the object. The subject is {اللهُ}, ending in u. | El final a marca el objeto. El sujeto es {اللهُ}, con final u.
+_ Complete: {قَرَأْتُ ___} («li um livro») | Fill in: {قَرَأْتُ ___} ("I read a book") | Completa: {قَرَأْتُ ___} («leí un libro») :: كتابا :: Objeto sem artigo: não esqueça a letra de apoio no fim. | Object without the article: do not forget the supporting letter at the end. | Objeto sin artículo: no olvides la letra de apoyo al final. :: O objeto indefinido termina em {-an}, escrito com alif: {كِتَابًا}. | The indefinite object ends in {-an}, written with alif: {كِتَابًا}. | El objeto indefinido termina en {-an}, escrito con alif: {كِتَابًا}.
+? Qual está certo para «na casa»? | Which is right for "in the house"? | ¿Cuál es correcto para «en la casa»? :: فِي الْبَيْتِ ;; فِي الْبَيْتُ ;; فِي الْبَيْتَ :: Depois de preposição o nome vai para o genitivo, com final i. | After a preposition the noun goes into the genitive, ending in i. | Después de preposición el nombre va en genitivo, con final i.
+& Ligue a forma ao papel. | Match the form with the role. | Une la forma con el papel. :: الْمَلِكُ = o rei, sujeito | the king, subject | el rey, sujeto ;; الْمَلِكَ = o rei, objeto | the king, object | el rey, objeto ;; مَلِكًا = um rei, objeto | a king, object | un rey, objeto ;; مِنَ الْمَلِكِ = do rei, origem | from the king | del rey, origen :: O artigo diz se é «o» ou «um»; a vogal final diz o papel. | The article says whether it is "the" or "a"; the final vowel says the role. | El artículo dice si es «el» o «un»; la vocal final dice el papel.
+
+# «A casa do Senhor»: dois nomes juntos | "The house of the Lord": two nouns together | «La casa del Señor»: dos nombres juntos
+~ بَيْتُ الرَّبِّ، كِتَابِي
+@ nome
+% GEN.1.2, JHN.6.35, PSA.119.105, JHN.17.17
+<pt
+Para dizer «de», o árabe põe dois nomes lado a lado: {بَيْتُ الرَّبِّ} (baytu r-rabbi) «a casa do Senhor». Os gramáticos chamam isso de iḍāfa, «junção».
+
+## Três regras
+
+O primeiro nome não leva artigo nem n final. O segundo vai para o genitivo, com final i. E é o segundo que decide se o conjunto é definido: {كِتَابُ مَلِكٍ} (kitābu malikin) «um livro de um rei», mas {مَلِكُ الْأَرْضِ} (maliku l-arḍi) «o rei da terra».
+
+O primeiro nome muda de caso conforme a frase: u, a ou i. Nada pode entrar entre os dois, nem adjetivo.
+
+A corrente pode crescer: {بَابُ بَيْتِ الْمَلِكِ} (bābu bayti l-maliki) «a porta da casa do rei».
+
+## Meu, teu, dele
+
+O possuidor pode ser um pronome colado ao nome: {كِتَابِي} (kitābī) «meu livro», {كِتَابُكَ} (kitābuka) «teu livro», {كِتَابُهُ} (kitābuhu) «o livro dele». O final {-ī} «meu» engole a vogal do caso. Depois de i, {-hu} soa {-hi}: {فِي بَيْتِهِ} (fī baytihi) «na casa dele».
+
+A letra {ة} vira {ت} antes do pronome: {كَلِمَة} (kalima), {كَلِمَتُهُ} (kalimatuhu) «a palavra dele».
+
+## Pai e irmão
+
+{أَب} (ab) «pai» e {أَخ} (akh) «irmão» alongam a vogal do caso nessa junção: {أَبُو} (abū), {أَبَا} (abā), {أَبِي} (abī). Por isso o Pai-Nosso começa com {أَبَانَا} (abānā).
+>
+<en
+To say "of", Arabic puts two nouns side by side: {بَيْتُ الرَّبِّ} (baytu r-rabbi) "the house of the Lord". Grammarians call this iḍāfa, "joining".
+
+## Three rules
+
+The first noun takes neither the article nor final n. The second goes into the genitive, ending in i. And it is the second that decides whether the whole is definite: {كِتَابُ مَلِكٍ} (kitābu malikin) "a book of a king", but {مَلِكُ الْأَرْضِ} (maliku l-arḍi) "the king of the earth".
+
+The first noun changes case with the sentence: u, a or i. Nothing may come between the two, not even an adjective.
+
+The chain can grow: {بَابُ بَيْتِ الْمَلِكِ} (bābu bayti l-maliki) "the door of the king's house".
+
+## My, your, his
+
+The owner can be a pronoun attached to the noun: {كِتَابِي} (kitābī) "my book", {كِتَابُكَ} (kitābuka) "your book", {كِتَابُهُ} (kitābuhu) "his book". The ending {-ī} "my" swallows the case vowel. After i, {-hu} sounds {-hi}: {فِي بَيْتِهِ} (fī baytihi) "in his house".
+
+The letter {ة} becomes {ت} before the pronoun: {كَلِمَة} (kalima), {كَلِمَتُهُ} (kalimatuhu) "his word".
+
+## Father and brother
+
+{أَب} (ab) "father" and {أَخ} (akh) "brother" lengthen the case vowel in this joining: {أَبُو} (abū), {أَبَا} (abā), {أَبِي} (abī). That is why the Lord's Prayer opens with {أَبَانَا} (abānā).
+>
+<es
+Para decir «de», el árabe pone dos nombres uno al lado del otro: {بَيْتُ الرَّبِّ} (baytu r-rabbi) «la casa del Señor». Los gramáticos llaman a esto iḍāfa, «unión».
+
+## Tres reglas
+
+El primer nombre no lleva artículo ni n final. El segundo va en genitivo, con final i. Y es el segundo el que decide si el conjunto es definido: {كِتَابُ مَلِكٍ} (kitābu malikin) «un libro de un rey», pero {مَلِكُ الْأَرْضِ} (maliku l-arḍi) «el rey de la tierra».
+
+El primer nombre cambia de caso según la frase: u, a o i. Nada puede entrar entre los dos, ni siquiera un adjetivo.
+
+La cadena puede crecer: {بَابُ بَيْتِ الْمَلِكِ} (bābu bayti l-maliki) «la puerta de la casa del rey».
+
+## Mi, tu, su
+
+El poseedor puede ser un pronombre pegado al nombre: {كِتَابِي} (kitābī) «mi libro», {كِتَابُكَ} (kitābuka) «tu libro», {كِتَابُهُ} (kitābuhu) «el libro de él». El final {-ī} «mi» absorbe la vocal del caso. Después de i, {-hu} suena {-hi}: {فِي بَيْتِهِ} (fī baytihi) «en su casa».
+
+La letra {ة} pasa a {ت} ante el pronombre: {كَلِمَة} (kalima), {كَلِمَتُهُ} (kalimatuhu) «su palabra».
+
+## Padre y hermano
+
+{أَب} (ab) «padre» y {أَخ} (akh) «hermano» alargan la vocal del caso en esta unión: {أَبُو} (abū), {أَبَا} (abā), {أَبِي} (abī). Por eso el Padrenuestro empieza con {أَبَانَا} (abānā).
+>
+v رَبّ=رب: (rabb) senhor | (rabb) lord | (rabb) señor
+v أَخ=أخ: (akh) irmão | (akh) brother | (akh) hermano
+v سِرَاج=سراج: (sirāj) lâmpada | (sirāj) lamp | (sirāj) lámpara
+v رِجْل=رجل: (rijl) pé | (rijl) foot | (rijl) pie
+v كَلَام=كلام: (kalām) palavras, fala | (kalām) words, speech | (kalām) palabras, habla
+v سَبِيل=سبيل: (sabīl) caminho | (sabīl) path | (sabīl) camino
+v اسْم=اسم: (ism) nome | (ism) name | (ism) nombre
+v مَلَكُوت=ملكوت: (malakūt) reino | (malakūt) kingdom | (malakūt) reino
+v مَجْد=مجد: (majd) glória | (majd) glory | (majd) gloria
+v حَقّ=حق: (ḥaqq) verdade | (ḥaqq) truth | (ḥaqq) verdad
+r Primeiro nome: sem artigo e sem n. Segundo nome: genitivo. | First noun: no article, no n. Second noun: genitive. | Primer nombre: sin artículo y sin n. Segundo nombre: genitivo.
+r O segundo nome decide se o conjunto é definido. | The second noun decides whether the whole is definite. | El segundo nombre decide si el conjunto es definido.
+r Com pronome, {ة} vira {ت}: {كَلِمَة}, {كَلِمَتُهُ}. | With a pronoun, {ة} becomes {ت}: {كَلِمَة}, {كَلِمَتُهُ}. | Con pronombre, {ة} pasa a {ت}: {كَلِمَة}, {كَلِمَتُهُ}.
+n Possessivo e artigo não combinam | Possessive and article do not mix | Posesivo y artículo no combinan :: {كِتَابِي} já é definido, e por isso não recebe {ال}. Em português se diz «o meu livro»; em árabe, só {كِتَابِي}. | {كِتَابِي} is already definite, so it takes no {ال}. It works as in English: "my book", not "the my book". | {كِتَابِي} ya es definido, y por eso no recibe {ال}. Funciona como en español: «mi libro», no «el mi libro».
+x وَرُوحُ اللهِ يَرِفُّ عَلَى وَجْهِ الْمِيَاهِ [GEN.1.2] :: wa-rūḥu llāhi yariffu ʿalā wajhi l-miyāhi :: E o Espírito de Deus pairava sobre a face das águas. | And the Spirit of God was hovering over the face of the waters. | Y el Espíritu de Dios se movía sobre la faz de las aguas.
+x سِرَاجٌ لِرِجْلِي كَلَامُكَ وَنُورٌ لِسَبِيلِي [PSA.119.105] :: sirājun li-rijlī kalāmuka wa-nūrun li-sabīlī :: Lâmpada para o meu pé é a tua palavra, e luz para o meu caminho. | Your word is a lamp to my foot and a light to my path. | Lámpara es a mi pie tu palabra, y luz para mi camino.
+x أَنَا هُوَ خُبْزُ الْحَيَاةِ [JHN.6.35] :: anā huwa khubzu l-ḥayāti :: Eu sou o pão da vida. | I am the bread of life. | Yo soy el pan de vida.
+t Os pronomes colados | The attached pronouns | Los pronombres pegados
+h Dono | Owner | Dueño || Final | Ending | Final || Exemplo | Example | Ejemplo
+- eu | I | yo || {-ī} || كِتَابِي (kitābī)
+- tu (homem) | you (man) | tú (hombre) || {-ka} || كِتَابُكَ (kitābuka)
+- tu (mulher) | you (woman) | tú (mujer) || {-ki} || كِتَابُكِ (kitābuki)
+- ele | he | él || {-hu} || كِتَابُهُ (kitābuhu)
+- ela | she | ella || {-hā} || كِتَابُهَا (kitābuhā)
+- nós | we | nosotros || {-nā} || كِتَابُنَا (kitābunā)
+- vós | you (several) | vosotros || {-kum} || كِتَابُكُمْ (kitābukum)
+- eles | they | ellos || {-hum} || كِتَابُهُمْ (kitābuhum)
+? Como se diz «o espírito de Deus»? | How do you say "the spirit of God"? | ¿Cómo se dice «el espíritu de Dios»? :: رُوحُ اللهِ ;; الرُّوحُ اللهِ ;; رُوحٌ اللهُ :: O primeiro nome não leva artigo nem n, e o segundo termina em i. | The first noun takes neither article nor n, and the second ends in i. | El primer nombre no lleva artículo ni n, y el segundo termina en i.
+_ Escreva «minha palavra», a partir de {كَلِمَة}: ___ | Write "my word", starting from {كَلِمَة}: ___ | Escribe «mi palabra», a partir de {كَلِمَة}: ___ :: كلمتي :: A letra final do feminino muda antes do pronome. | The final feminine letter changes before the pronoun. | La letra final del femenino cambia ante el pronombre. :: {ة} vira {ت} e recebe {-ī}: {كَلِمَتِي}. | {ة} becomes {ت} and takes {-ī}: {كَلِمَتِي}. | {ة} pasa a {ت} y recibe {-ī}: {كَلِمَتِي}.
+? Por que {بَيْتُ الرَّبِّ} quer dizer «a casa», e não «uma casa»? | Why does {بَيْتُ الرَّبِّ} mean "the house" and not "a house"? | ¿Por qué {بَيْتُ الرَّبِّ} quiere decir «la casa» y no «una casa»? :: O segundo nome é definido | The second noun is definite | El segundo nombre es definido ;; O primeiro nome termina em u | The first noun ends in u | El primer nombre termina en u ;; O segundo nome termina em i | The second noun ends in i | El segundo nombre termina en i :: Quem decide é o segundo nome: {الرَّبِّ} tem artigo, e o conjunto todo fica definido. | The second noun decides: {الرَّبِّ} has the article, so the whole becomes definite. | Decide el segundo nombre: {الرَّبِّ} tiene artículo, y todo el conjunto queda definido.
+& Ligue o possessivo ao dono. | Match the possessive with the owner. | Une el posesivo con el dueño. :: كِتَابُنَا = nós | we | nosotros ;; كِتَابُهُ = ele | he | él ;; كِتَابُهَا = ela | she | ella ;; كِتَابُكُمْ = vós | you (several) | vosotros :: O pronome colado diz de quem é o livro. | The attached pronoun says whose book it is. | El pronombre pegado dice de quién es el libro.

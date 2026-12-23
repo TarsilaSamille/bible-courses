@@ -2,102 +2,70 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
-  title: T('Questions and conditionals'),
-  subtitle: T('Interrogation, relation, and consequence'),
+  title: T('Saying "not": لَا، لَمْ، لَنْ'),
+  subtitle: T('لَا يَكْتُبُ، لَمْ يَكْتُبْ، لَنْ يَكْتُبَ'),
   section: T('The verb'),
-  body: C(`## Questions
+  bibleRef: ['JHN.1.7', 'JHN.1.10', 'JHN.10.28', 'PSA.23.4'],
+  body: C(`The present has three possible endings, and the word before it chooses which one is used.
 
-{هَلْ} opens yes/no questions and does not allow an inverted answer. Interrogatives use {مَنْ} for "who?", {مَا} for "what?", {أَيْنَ} for "where?", {مَتَى} for "when?" and {لِمَاذَا} for "why?". In {مَنْ ذَا الَّذِي} the structure is inverted: the pronoun precedes the relative.
+## The three forms
 
-## The relative
+With u, the ordinary form: {يَكْتُبُ} (yaktubu) "he writes". With a, the form for what is wanted or expected, the subjunctive: {يَكْتُبَ} (yaktuba). Without a vowel, the cut form, the jussive: {يَكْتُبْ} (yaktub).
 
-{الَّذِي} agrees with its antecedent in gender and number: masculine {الَّذِي}, feminine {الَّتِي}, plural {الَّذِينَ}. It follows the noun and takes the case required by the rest of the clause, like any noun.
+## Three ways to negate
 
-## The conditional
+{لَا} (lā) + ordinary form negates the present: {لَا يَكْتُبُ} (lā yaktubu) "he does not write".
 
-{إِنْ} introduces the condition and may be followed by the imperfect or the perfect. In {إِنْ تُؤْمِنُ} the condition is presented as present and habitual; in {إِنْ آمَنْتَ} it appears as an already accomplished event. The verb of the consequence comes in the imperfect, as in {لَنْ يَهْلِكَ} — the consequence is negative and future.
+{لَمْ} (lam) + cut form negates the past, though the verb looks present: {لَمْ يَكْتُبْ} (lam yaktub) "he did not write".
 
-## Reading criterion
+{لَنْ} (lan) + form in a negates the future: {لَنْ يَكْتُبَ} (lan yaktuba) "he will not write".
 
-On meeting {إِنْ} in a verse, first ask whether the condition is described as habit or as fact, then who is the subject of the consequence — almost always the same as the condition's, in a derived form.`),
+The past is also negated with {مَا} (mā): {مَا كَتَبَ} (mā kataba) "he did not write".
+
+## What else calls for the form in a
+
+{أَنْ} (an) "that", {لِ} (li) "to, in order to" and {لِكَيْ} (li-kay) "so that": after them the verb ends in a.
+
+## Endings with n
+
+{-ūna} and {-īna} lose the n both in the form in a and in the cut form: {يَكْتُبُونَ} (yaktubūna), {يَكْتُبُوا} (yaktubū), with a silent alif.
+
+## Long vowel
+
+In the cut form, the ū of {يَكُونُ} (yakūnu) shortens: {لَمْ يَكُنْ} (lam yakun) "was not".`),
   vocab: [
-    V('هَلْ', 'هل', 'whether; question'),
-    V('مَنْ', 'من', 'who'),
-    V('مَا', 'ما', 'what'),
-    V('مَاذَا', 'ماذا', 'what; why'),
-    V('أَيْنَ', 'أين', 'where'),
-    V('مَتَى', 'متى', 'when'),
-    V('كَيْفَ', 'كيف', 'how'),
-    V('لِمَاذَا', 'لماذا', 'why'),
-    V('الَّذِي', 'الذي', 'who; which'),
-    V('الَّتِي', 'التي', 'which (f.)'),
-    V('إِنْ', 'إن', 'if'),
-    V('فَ', 'ف', 'then; so'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What can {إِنْ آمَنْتَ} mean?'),
-    options: [T('If you believed'), T('If you believe'), T('I do not believe'), T('Believe!')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete “___ تُؤْمِنُ؟” (Do you believe?).'),
-      answer: 'هَلْ',
-      hint: T('It is the yes/no question particle.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match question and expected answer.'),
-      pairs: [
-        { a: T('Who?'), b: T('a person') },
-        { a: T('Where?'), b: T('a place') },
-        { a: T('When?'), b: T('a time') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which particle introduces the consequence?'),
-      options: [T('if'), T('then'), T('whether'), T('between')],
-      answer: 1,
-    },
+    V('لَا', 'لا', '(lā) not, no'),
+    V('لَمْ', 'لم', '(lam) did not'),
+    V('لَنْ', 'لن', '(lan) will not'),
+    V('مَا', 'ما', '(mā) not; what'),
+    V('أَنْ', 'أن', '(an) that, to'),
+    V('خَافَ', 'خاف', '(khāfa) he feared'),
+    V('شَرّ', 'شر', '(sharr) evil'),
+    V('هَلَكَ', 'هلك', '(halaka) he perished'),
+    V('أَبَد', 'أبد', '(abad) eternity'),
+    V('شَهِدَ', 'شهد', '(shahida) he bore witness'),
   ],
   rules: [
-    { n: '1', text: T('{هَلْ} + verb expects a yes/no answer.') },
-    {
-      n: '2',
-      text: T('{إِنْ} introduces the condition; {فَ} introduces the consequence or a new fact.'),
-    },
-    {
-      n: '3',
-      text: T('The relative agrees with its antecedent, although its syntactic role may vary.'),
-    },
+    { n: '1', text: T('{لَا} + ending u: present. {لَمْ} + no vowel: past. {لَنْ} + ending a: future.') },
+    { n: '2', text: T('After {أَنْ} and {لِكَيْ} the verb ends in a.') },
+    { n: '3', text: T('{-ūna} becomes {-ū} after {لَمْ}, {لَنْ} and {أَنْ}.') },
   ],
   notes: [
-    {
-      label: T('Translation'),
-      text: T('The literal shape of {لَنْ تَمُوتُوا} is negative future: “you shall not die”.'),
-    },
+    { label: T('Present in form, past in meaning'), text: T('John 1:10 says {لَمْ يَعْرِفْهُ} (lam yaʿrifhu) "did not know him". Translating the verb alone gives "knows"; it is {لَمْ} that moves the action into the past.') },
   ],
   examples: [
-    { text: 'هَلْ تُؤْمِنُ؟', gloss: T('Do you believe?') },
-    { text: 'مَنْ يَعْمَلْ؟', gloss: T('Who will do it?') },
-    { text: 'إِنْ تُؤْمِنُ فَسَتَخْلُصُ', gloss: T('if you believe, you will be saved') },
+    { text: 'وَلَمْ يَعْرِفْهُ الْعَالَمُ', translit: 'wa-lam yaʿrifhu l-ʿālamu', gloss: T('And the world did not know him.') },
+    { text: 'وَلَنْ تَهْلِكَ إِلَى الْأَبَدِ', translit: 'wa-lan tahlika ilā l-abadi', gloss: T('And they will never perish.') },
+    { text: 'لَا أَخَافُ شَرًّا', translit: 'lā akhāfu sharran', gloss: T('I fear no evil.') },
+    { text: 'لِيَشْهَدَ لِلنُّورِ', translit: 'li-yashhada li-n-nūri', gloss: T('To bear witness to the light.') },
   ],
   tables: [
-    {
-      caption: T('Question words'),
-      head: [T('Word'), T('Question')],
-      rows: [
-        ['مَنْ', 'quem?'],
-        ['مَا / مَاذَا', 'o quê?'],
-        ['أَيْنَ', 'onde?'],
-        ['مَتَى', 'quando?'],
-        ['كَيْفَ', 'como?'],
-        ['لِمَاذَا', 'por quê?'],
-      ],
-    },
+    { caption: T('The three forms of the present'), head: [T('Person'), T('Ordinary (u)'), T('Subjunctive (a)'), T('Jussive (cut)')], rows: [[T('he'), 'يَكْتُبُ (yaktubu)', 'يَكْتُبَ (yaktuba)', 'يَكْتُبْ (yaktub)'], [T('I'), 'أَكْتُبُ (aktubu)', 'أَكْتُبَ (aktuba)', 'أَكْتُبْ (aktub)'], [T('they'), 'يَكْتُبُونَ (yaktubūna)', 'يَكْتُبُوا (yaktubū)', 'يَكْتُبُوا (yaktubū)'], [T('you (woman)'), 'تَكْتُبِينَ (taktubīna)', 'تَكْتُبِي (taktubī)', 'تَكْتُبِي (taktubī)'], [T('he was'), 'يَكُونُ (yakūnu)', 'يَكُونَ (yakūna)', 'يَكُنْ (yakun)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you say "he did not write"?'), options: [T('لَنْ يَكْتُبَ'), T('لَا يَكْتُبُ'), T('لَمْ يَكْتُبْ')], answer: 2, explanation: T('{لَمْ} negates the past. {لَنْ} negates the future, and {لَا} the present.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: {___ يَكْتُبَ} ("he will not write")'), answer: 'لن', hint: T('It is the negative of the future; the verb ends in a.'), explanation: T('The ending a and the future meaning call for {لَنْ}.') },
+    { kind: 'choose', prompt: T('In {لَمْ يَعْرِفْهُ}, when does the action take place?'), options: [T('in the present'), T('in the future'), T('in the past')], answer: 2, explanation: T('The verb has a present form, but {لَمْ} gives it a past meaning.') },
+    { kind: 'match', prompt: T('Match the word with what it negates.'), pairs: [{ a: 'لَمْ يَكْتُبْ', b: T('past') }, { a: 'لَنْ يَكْتُبَ', b: T('future') }, { a: 'لَا يَكْتُبُ', b: T('present') }, { a: 'لَيْسَ مَلِكًا', b: T('verbless sentence') }], answer: [0, 1, 2, 3], explanation: T('{لَيْسَ} negates the sentence "he is a king"; the other three negate a verb.') },
   ],
 };

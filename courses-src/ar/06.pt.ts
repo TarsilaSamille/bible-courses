@@ -2,110 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
-  title: T('Formas derivadas II–X'),
-  subtitle: T('Raízes que formam ação, intensidade e reflexão'),
-  section: T('O verbo'),
-  body: C(`## Uma raiz, muitos verbos
+  title: T('Os pronomes e a frase sem «ser»'),
+  subtitle: T('اللهُ مَحَبَّةٌ'),
+  section: T('O nome e a frase'),
+  bibleRef: ['1JN.4.8', 'JHN.15.5', 'MAT.5.14', 'JHN.10.30'],
+  body: C(`No presente, o árabe não usa o verbo «ser» nem «estar». Põe o sujeito, põe o que se diz dele, e a frase está pronta: {اللهُ مَحَبَّةٌ} (Allāhu maḥabbatun) «Deus é amor», palavra por palavra «Deus amor».
 
-A mesma raiz triconsonantal pode gerar verbos de sentidos diferentes, e o padrão de vogais é o que organiza essa família. Com a raiz {علم}, a forma I é neutra; a II {عَلَّمَ} intensify: {عَلَّمَ} é "ensinou" em vez de "soube". A II costuma ter prefixo {ف} para o factitivo, como {فَعَّلَ}.
+## Como reconhecer a frase
 
-## As formas e o que significam
+O sujeito costuma ser definido (nome com artigo, nome próprio ou pronome), e a outra parte costuma ser indefinida, com n final: {الْمَلِكُ مُؤْمِنٌ} (al-maliku muʾminun) «o rei é crente». Se as duas partes têm artigo, já não é frase: {الْمَلِكُ الْمُؤْمِنُ} (al-maliku l-muʾminu) «o rei crente».
 
-A III {فَاعَلَ} sugere oposição ou participação: {شَارَكَ} é "participou". A IV {أَفْعَلَ} e a X {اِسْتَفْعَلَ} indicam resultado ou ação dirigida — {أَرْسَلَ} "enviou", {أَنْزَلَ} "fez descer" — e a X sugere pedido ou tentativa: {اِسْتَغْفَرَ} "pediu perdão". A V {تَفَعَّلَ} sugere intensidade ou resultado: {تَعَلَّمَ} "aprendeu", {اِجْتَمَعَ} "reuniu-se".
+## Os pronomes
 
-## O que não é tradução literal
+{أَنَا} (anā) é «eu» e {نَحْنُ} (naḥnu) é «nós». O «tu» separa homem e mulher: {أَنْتَ} (anta) e {أَنْتِ} (anti). {أَنْتُمْ} (antum) é «vós», e {هُمْ} (hum) é «eles».
 
-Nenhuma dessas formas se traduz por cálculo. Uma raiz pode gerar verbos cujo sentido exato é preciso memorizar, e a vogalização {ـَ} {ـِ} {ـُ} {ـْ} faz parte do padrão, não é ornamento. Por isso o contexto e a lista de formas são mais seguros que a tentativa de adivinhar pelo sentido da raiz.
+## Quando os dois lados são definidos
 
-## Critério de leitura
+Costuma entrar {هُوَ} (huwa) ou {هِيَ} (hiya) no meio, como ponte: {أَنَا هُوَ خُبْزُ الْحَيَاةِ} (anā huwa khubzu l-ḥayāti) «eu sou o pão da vida». Aqui {هُوَ} não quer dizer «ele»; só liga as duas partes.
 
-Ao reconhecer uma raiz conhecida, pergunte primeiro qual forma derivada aparece — a II, a V ou a X — e só depois procure o sentido. A forma carrega informação que o dicionário em português não transmite.`),
+## Dizer que não é
+
+A negação é {لَيْسَ} (laysa) «não é». Com «eu», fica {لَسْتُ} (lastu) «não sou».`),
   vocab: [
-    V('عَلَّمَ', 'علم', 'ensinou'),
-    V('قَدَّسَ', 'قدس', 'santificou'),
-    V('قَاتَلَ', 'قاتل', 'lutou'),
-    V('شَارَكَ', 'شارك', 'participou'),
-    V('أَرْسَلَ', 'أرسل', 'enviou'),
-    V('أَنْزَلَ', 'أنزل', 'fez descer'),
-    V('تَعَلَّمَ', 'تعلم', 'aprendeu'),
-    V('اِجْتَمَعَ', 'اجتمع', 'reuniu-se'),
-    V('اِسْتَغْفَرَ', 'استغفر', 'pediu perdão'),
-    V('بَارَكَ', 'بارك', 'abençoou'),
-    V('بَرَكَ', 'بارك', 'bendisse'),
-    V('كَتَبَ', 'كتب', 'escreveu'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('A que forma pertence {عَلَّمَ}?'),
-    options: [T('I'), T('II'), T('IV'), T('X')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Qual exemplo é forma IV?'),
-      options: [T('كَتَبَ'), T('بَارَكَ'), T('أَرْسَلَ'), T('اِسْتَغْفَرَ')],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Associe raiz e derivado.'),
-      pairs: [
-        { a: T('ر-س-ل'), b: T('أَرْسَلَ') },
-        { a: T('ج-م-ع'), b: T('اِجْتَمَعَ') },
-        { a: T('غ-ف-ر'), b: T('اِسْتَغْفَرَ') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete o nome verbal de escrever: ___ابة.'),
-      answer: 'كِتَابَة',
-      hint: T('Começa pela raiz ك-ت-ب.'),
-    },
+    V('مَحَبَّة', 'محبة', '(maḥabba) amor'),
+    V('كَرْمَة', 'كرمة', '(karma) videira'),
+    V('غُصْن', 'غصن', '(ghuṣn) ramo'),
+    V('وَاحِد', 'واحد', '(wāḥid) um'),
+    V('خُبْز', 'خبز', '(khubz) pão'),
+    V('أَنَا', 'أنا', '(anā) eu'),
+    V('أَنْتَ', 'أنت', '(anta) tu (homem)'),
+    V('نَحْنُ', 'نحن', '(naḥnu) nós'),
+    V('هُمْ', 'هم', '(hum) eles'),
+    V('لَيْسَ', 'ليس', '(laysa) não é'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Identifique a raiz antes de memorizar o verbo; raízes fracas podem mudar o molde.'),
-    },
-    {
-      n: '2',
-      text: T('O valor do molde se ajusta ao contexto; não traduza apenas os afixos em português.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'Formas derivadas permanecem verbos: conservam pessoa, tempo eAbility para reger objetos.',
-      ),
-    },
+    { n: '1', text: T('Sujeito definido + parte indefinida é frase: «X é Y».') },
+    { n: '2', text: T('Com os dois lados definidos, {هُوَ} ou {هِيَ} costuma servir de ponte.') },
+    { n: '3', text: T('«Não é» se diz {لَيْسَ}; «não sou», {لَسْتُ}.') },
   ],
   notes: [
-    {
-      label: T('Raízes de três letras'),
-      text: T(
-        'A análise histórica ajuda, mas a função da raiz deve ser aprendida pelo uso em vários derivados.',
-      ),
-    },
+    { label: T('Definido ou não'), text: T('A diferença entre {الْمَلِكُ مُؤْمِنٌ} e {الْمَلِكُ الْمُؤْمِنُ} está só no artigo da segunda palavra. Um {ال} a mais transforma a frase inteira em «o rei crente».') },
   ],
   examples: [
-    { text: 'عَلَّمَ', gloss: T('II de علم: conhecimento; “ensinou”') },
-    { text: 'تَعَلَّمَ', gloss: T('V de علم: forma reflexiva; “aprendeu”') },
-    { text: 'بَارَكَ اللهُ إِبْرَاهِيمَ', gloss: T('Deus abençoou Abraão') },
+    { text: 'أَنَا وَالْآبُ وَاحِدٌ', translit: 'anā wa-l-ābu wāḥidun', gloss: T('Eu e o Pai somos um.') },
+    { text: 'أَنْتُمْ نُورُ الْعَالَمِ', translit: 'antum nūru l-ʿālami', gloss: T('Vós sois a luz do mundo.') },
+    { text: 'أَنَا الْكَرْمَةُ وَأَنْتُمُ الْأَغْصَانُ', translit: 'anā l-karmatu wa-antumu l-aghṣānu', gloss: T('Eu sou a videira e vós, os ramos.') },
   ],
   tables: [
-    {
-      caption: T('Formas verbais essenciais'),
-      head: [T('Forma'), T('Molde'), T('Exemplos')],
-      rows: [
-        ['I', 'فَعَلَ', 'كَتَبَ: escrever'],
-        ['II', 'فَعَّلَ', 'عَلَّمَ: ensinar; قَدَّسَ: santificar'],
-        ['III', 'فَاعَلَ', 'بَارَكَ: abençoar; شَارَكَ: participar'],
-        ['IV', 'أَفْعَلَ', 'أَرْسَلَ: enviar; أَنْزَلَ: fazer descer'],
-        ['V', 'تَفَعَّلَ', 'تَعَلَّمَ: aprender'],
-        ['VIII', 'اِفْتَعَلَ', 'اِجْتَمَعَ: reunir-se'],
-        ['X', 'اِسْتَفْعَلَ', 'اِسْتَغْفَرَ: pedir perdão'],
-      ],
-    },
+    { caption: T('Os pronomes'), head: [T('Pessoa'), 'Singular', 'Plural'], rows: [[T('eu, nós'), 'أَنَا (anā)', 'نَحْنُ (naḥnu)'], [T('tu, vós (homens)'), 'أَنْتَ (anta)', 'أَنْتُمْ (antum)'], [T('tu, vós (mulheres)'), 'أَنْتِ (anti)', 'أَنْتُنَّ (antunna)'], [T('ele, eles'), 'هُوَ (huwa)', 'هُمْ (hum)'], [T('ela, elas'), 'هِيَ (hiya)', 'هُنَّ (hunna)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Como se diz «Deus é amor»?'), options: [T('اللهُ مَحَبَّةٌ'), T('مَحَبَّةُ اللهِ'), T('اللهُ وَالْمَحَبَّةُ')], answer: 0, explanation: T('Sujeito e predicado bastam, sem verbo. {مَحَبَّةُ اللهِ} é «o amor de Deus», e a terceira opção é «Deus e o amor».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com o pronome: «___ نُورُ الْعَالَمِ» («vós sois a luz do mundo», dito a homens)'), answer: ['أنتم', 'انتم'], hint: T('É o plural de {أَنْتَ}.'), explanation: T('{أَنْتُمْ} é «vós»; o verbo «ser» não aparece.') },
+    { kind: 'choose', prompt: T('Que papel tem {هُوَ} em {أَنَا هُوَ خُبْزُ الْحَيَاةِ}?'), options: [T('Liga as duas partes'), T('É o sujeito «ele»'), T('Nega a frase')], answer: 0, explanation: T('O sujeito é {أَنَا}. Como «o pão da vida» é definido, {هُوَ} entra como ponte.') },
+    { kind: 'match', prompt: T('Ligue o pronome ao sentido.'), pairs: [{ a: 'نَحْنُ', b: T('nós') }, { a: 'هُمْ', b: T('eles') }, { a: 'هِيَ', b: T('ela') }, { a: 'أَنْتِ', b: T('tu (mulher)') }], answer: [0, 1, 2, 3], explanation: T('{أَنْتِ}, com i, fala a uma mulher; {أَنْتَ}, com a, a um homem.') },
   ],
 };

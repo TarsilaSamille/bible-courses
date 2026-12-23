@@ -1,0 +1,584 @@
+@@ esc A escrita | Writing | La escritura
+@@ part As partículas | Particles | Las partículas
+@@ nome O nome | The noun | El nombre
+@@ pron Os pronomes | Pronouns | Los pronombres
+@@ verbo O verbo | The verb | El verbo
+@@ frase A frase | The sentence | La frase
+@@ num Os números | Numbers | Los números
+@@ adj Adjetivos e advérbios | Adjectives and adverbs | Adjetivos y adverbios
+@@ leit Leituras | Readings | Lecturas
+
+# O hangul: letras que formam blocos | Hangul: letters that form blocks | El hangul: letras que forman bloques
+~ 나무, 바다, 하늘
+@ esc
+% JHN.1.6, JHN.10.11
+<pt
+O hangul é o alfabeto coreano. As letras não ficam em fila: elas se juntam em blocos, e cada bloco é uma sílaba. {나무} (namu) «árvore» tem dois blocos: {나} (na) e {무} (mu).
+
+## O que há em cada bloco
+
+Todo bloco tem uma consoante no começo e uma vogal. Muitos têm também uma consoante embaixo: {산} (san) «monte» é {ㅅ} (s) + {ㅏ} (a) + {ㄴ} (n).
+
+## Onde fica a vogal
+
+Vogal em pé, como {ㅏ} (a), {ㅓ} (eo) e {ㅣ} (i), fica à direita da consoante. Vogal deitada, como {ㅗ} (o), {ㅜ} (u) e {ㅡ} (eu), fica embaixo dela: {소} (so) «boi, vaca».
+
+## Duas vogais novas
+
+{ㅓ} (eo) é uma vogal só, parecida com o «ó» aberto de «avó». {ㅡ} (eu) também é uma só: diga «u» com os lábios esticados, sem arredondar.
+
+## O círculo
+
+No começo do bloco, {ㅇ} não tem som; ele só ocupa o lugar da consoante: {아이} (ai) «criança». Embaixo, soa como o «ng» do inglês «song»: {강} (gang) «rio».
+>
+<en
+Hangul is the Korean alphabet. The letters do not stand in a row: they join into blocks, and each block is one syllable. {나무} (namu) "tree" has two blocks: {나} (na) and {무} (mu).
+
+## What is in each block
+
+Every block has a consonant at the start and a vowel. Many also have a consonant at the bottom: {산} (san) "mountain" is {ㅅ} (s) + {ㅏ} (a) + {ㄴ} (n).
+
+## Where the vowel goes
+
+An upright vowel, such as {ㅏ} (a), {ㅓ} (eo) and {ㅣ} (i), goes to the right of the consonant. A flat vowel, such as {ㅗ} (o), {ㅜ} (u) and {ㅡ} (eu), goes under it: {소} (so) "ox, cow".
+
+## Two new vowels
+
+{ㅓ} (eo) is a single vowel, between the "o" of "song" and the "u" of "sun". {ㅡ} (eu) is also a single vowel: say "oo" with the lips spread, not rounded.
+
+## The circle
+
+At the start of the block, {ㅇ} has no sound; it only fills the place of the consonant: {아이} (ai) "child". At the bottom it sounds like the "ng" of "song": {강} (gang) "river".
+>
+<es
+El hangul es el alfabeto coreano. Las letras no van en fila: se juntan en bloques, y cada bloque es una sílaba. {나무} (namu) «árbol» tiene dos bloques: {나} (na) y {무} (mu).
+
+## Qué hay en cada bloque
+
+Todo bloque tiene una consonante al comienzo y una vocal. Muchos tienen también una consonante abajo: {산} (san) «monte» es {ㅅ} (s) + {ㅏ} (a) + {ㄴ} (n).
+
+## Dónde va la vocal
+
+La vocal vertical, como {ㅏ} (a), {ㅓ} (eo) y {ㅣ} (i), va a la derecha de la consonante. La vocal horizontal, como {ㅗ} (o), {ㅜ} (u) y {ㅡ} (eu), va debajo: {소} (so) «buey, vaca».
+
+## Dos vocales nuevas
+
+{ㅓ} (eo) es una sola vocal, más abierta que la «o» del español. {ㅡ} (eu) también es una sola: di «u» con los labios estirados, sin redondearlos.
+
+## El círculo
+
+Al comienzo del bloque, {ㅇ} no tiene sonido; solo ocupa el lugar de la consonante: {아이} (ai) «niño». Abajo suena como la «ng» del inglés «song»: {강} (gang) «río».
+>
+v 나무: árvore | tree | árbol
+v 바다: mar | sea | mar
+v 산: monte | mountain | monte
+v 강: rio | river | río
+v 하늘: céu | sky, heaven | cielo
+v 아이: criança | child | niño
+v 나라: país, reino | country, kingdom | país, reino
+v 아버지: pai | father | padre
+v 어머니: mãe | mother | madre
+v 이름: nome | name | nombre
+r Um bloco é uma sílaba: consoante + vogal, com ou sem consoante embaixo. | One block is one syllable: consonant + vowel, with or without a consonant at the bottom. | Un bloque es una sílaba: consonante + vocal, con o sin consonante abajo.
+r Vogal em pé vai à direita; vogal deitada vai embaixo. | An upright vowel goes to the right; a flat vowel goes underneath. | La vocal vertical va a la derecha; la horizontal va debajo.
+r {ㅇ} é mudo no começo do bloco e soa «ng» embaixo. | {ㅇ} is silent at the start of the block and sounds "ng" at the bottom. | {ㅇ} es mudo al comienzo del bloque y suena «ng» abajo.
+n Um traço a mais | One more stroke | Un trazo más :: Um segundo tracinho na vogal acrescenta um «i» rápido antes dela: {ㅏ} (a) vira {ㅑ} (ya), {ㅓ} (eo) vira {ㅕ} (yeo), {ㅗ} (o) vira {ㅛ} (yo), {ㅜ} (u) vira {ㅠ} (yu). | A second short stroke on the vowel adds a "y" before it: {ㅏ} (a) becomes {ㅑ} (ya), {ㅓ} (eo) becomes {ㅕ} (yeo), {ㅗ} (o) becomes {ㅛ} (yo), {ㅜ} (u) becomes {ㅠ} (yu). | Un segundo trazo corto en la vocal añade una «i» rápida delante: {ㅏ} (a) pasa a {ㅑ} (ya), {ㅓ} (eo) pasa a {ㅕ} (yeo), {ㅗ} (o) pasa a {ㅛ} (yo), {ㅜ} (u) pasa a {ㅠ} (yu).
+x 나는 선한 목자라 [JHN.10.11] :: naneun seonhan mokjara :: Eu sou o bom pastor. | I am the good shepherd. | Yo soy el buen pastor.
+x 이름은 요한이라 [JHN.1.6] :: ireumeun yohanira :: O nome é João. | The name is John. | El nombre es Juan.
+x 우리 아버지 :: uri abeoji :: Nosso pai. | Our father. | Nuestro padre.
+t As consoantes simples | The plain consonants | Las consonantes simples
+h Letra | Letter | Letra || Som | Sound | Sonido || Palavra | Word | Palabra
+- ㄱ || g, k || 강 (gang)
+- ㄴ || n || 나무 (namu)
+- ㄷ || d, t || 다리 (dari)
+- ㄹ || r, l || 나라 (nara)
+- ㅁ || m || 물 (mul)
+- ㅂ || b, p || 바다 (bada)
+- ㅅ || s || 산 (san)
+- ㅇ || mudo, ng | silent, ng | muda, ng || 아이 (ai)
+- ㅈ || j || 자리 (jari)
+- ㅎ || h || 하늘 (haneul)
+t As dez vogais básicas | The ten basic vowels | Las diez vocales básicas
+h Simples | Plain | Simple || Com um traço a mais | With one more stroke | Con un trazo más
+- ㅏ (a) || ㅑ (ya)
+- ㅓ (eo) || ㅕ (yeo)
+- ㅗ (o) || ㅛ (yo)
+- ㅜ (u) || ㅠ (yu)
+- ㅡ (eu) || não há | none | no hay
+- ㅣ (i) || não há | none | no hay
+? Quantas sílabas tem {아버지} «pai»? | How many syllables does {아버지} "father" have? | ¿Cuántas sílabas tiene {아버지} «padre»? :: três | three | tres ;; duas | two | dos ;; seis | six | seis :: Cada bloco é uma sílaba, e {아버지} (abeoji) tem três blocos. | Each block is one syllable, and {아버지} (abeoji) has three blocks. | Cada bloque es una sílaba, y {아버지} (abeoji) tiene tres bloques.
+_ Escreva em hangul a palavra que se lê «nara» e significa «país»: ___ | Write in Hangul the word read "nara", meaning "country": ___ | Escribe en hangul la palabra que se lee «nara» y significa «país»: ___ :: 나라 :: São dois blocos, os dois com {ㅏ} (a) à direita. | There are two blocks, both with {ㅏ} (a) on the right. | Son dos bloques, los dos con {ㅏ} (a) a la derecha. :: {ㄴ} (n) + {ㅏ} (a) dá o primeiro bloco e {ㄹ} (r) + {ㅏ} (a) dá o segundo. | {ㄴ} (n) + {ㅏ} (a) makes the first block and {ㄹ} (r) + {ㅏ} (a) makes the second. | {ㄴ} (n) + {ㅏ} (a) da el primer bloque y {ㄹ} (r) + {ㅏ} (a) da el segundo.
+? Em {강} «rio», que som tem o {ㅇ}? | In {강} "river", what sound does {ㅇ} have? | En {강} «río», ¿qué sonido tiene {ㅇ}? :: ng ;; nenhum | none | ninguno ;; o :: O círculo está embaixo, no fim da sílaba, e ali soa «ng»: {강} (gang). | The circle is at the bottom, at the end of the syllable, and there it sounds "ng": {강} (gang). | El círculo está abajo, al final de la sílaba, y allí suena «ng»: {강} (gang).
+& Ligue o bloco à leitura. | Match the block with its reading. | Une el bloque con su lectura. :: 너 = neo ;; 노 = no ;; 누 = nu ;; 느 = neu :: A consoante é a mesma; só a vogal muda. | The consonant is the same; only the vowel changes. | La consonante es la misma; solo cambia la vocal.
+
+# As outras letras e a consoante final | The other letters and the final consonant | Las otras letras y la consonante final
+~ 빛, 땅, 책
+@ esc
+% GEN.1.3, JHN.8.12, MAT.28.18
+<pt
+Faltam três grupos de letras. Quase todas se formam a partir das que você já conhece.
+
+## Com sopro
+
+{ㅋ} (k), {ㅌ} (t), {ㅍ} (p) e {ㅊ} (ch) saem com um sopro forte de ar: {포도} (podo) «uva», {친구} (chingu) «amigo».
+
+## Letras duplas
+
+{ㄲ} (kk), {ㄸ} (tt), {ㅃ} (pp), {ㅆ} (ss) e {ㅉ} (jj) saem tensas, sem sopro: {땅} (ttang) «terra». O sopro e a tensão mudam a palavra: {달} (dal) é «lua», {딸} (ttal) é «filha».
+
+## Vogais combinadas
+
+{ㅐ} (ae) e {ㅔ} (e) soam quase iguais na fala de hoje: {책} (chaek) «livro», {세상} (sesang) «mundo». Outras começam com «u» rápido, como {ㅘ} (wa) em {왕} (wang) «rei».
+
+## A consoante final
+
+A consoante de baixo se chama {받침} (batchim). Nessa posição só existem sete sons. Por isso {빛} (bit) «luz» se escreve com {ㅊ} (ch), mas sozinha termina em som de «t». O ar não chega a ser solto.
+
+Se vem uma partícula ou terminação que começa por vogal, a letra recupera seu som e passa para a sílaba seguinte: {빛이} (bichi). A escrita não muda.
+>
+<en
+Three groups of letters are still missing. Almost all of them are built from the ones you already know.
+
+## With a puff of air
+
+{ㅋ} (k), {ㅌ} (t), {ㅍ} (p) and {ㅊ} (ch) come out with a strong puff of air: {포도} (podo) "grape", {친구} (chingu) "friend".
+
+## Double letters
+
+{ㄲ} (kk), {ㄸ} (tt), {ㅃ} (pp), {ㅆ} (ss) and {ㅉ} (jj) come out tense, with no puff: {땅} (ttang) "land, earth". Puff and tension change the word: {달} (dal) is "moon", {딸} (ttal) is "daughter".
+
+## Combined vowels
+
+{ㅐ} (ae) and {ㅔ} (e) sound almost the same in today's speech: {책} (chaek) "book", {세상} (sesang) "world". Others start with a "w", like {ㅘ} (wa) in {왕} (wang) "king".
+
+## The final consonant
+
+The consonant at the bottom is called {받침} (batchim). In that position there are only seven sounds. That is why {빛} (bit) "light" is written with {ㅊ} (ch), but on its own ends in a "t" sound. The air is not released.
+
+If a particle or ending that starts with a vowel follows, the letter gets its sound back and moves to the next syllable: {빛이} (bichi). The spelling does not change.
+>
+<es
+Faltan tres grupos de letras. Casi todas se forman a partir de las que ya conoces.
+
+## Con soplo
+
+{ㅋ} (k), {ㅌ} (t), {ㅍ} (p) y {ㅊ} (ch) salen con un soplo fuerte de aire: {포도} (podo) «uva», {친구} (chingu) «amigo».
+
+## Letras dobles
+
+{ㄲ} (kk), {ㄸ} (tt), {ㅃ} (pp), {ㅆ} (ss) y {ㅉ} (jj) salen tensas, sin soplo: {땅} (ttang) «tierra». El soplo y la tensión cambian la palabra: {달} (dal) es «luna», {딸} (ttal) es «hija».
+
+## Vocales combinadas
+
+{ㅐ} (ae) y {ㅔ} (e) suenan casi iguales en el habla de hoy: {책} (chaek) «libro», {세상} (sesang) «mundo». Otras empiezan con una «u» rápida, como {ㅘ} (wa) en {왕} (wang) «rey».
+
+## La consonante final
+
+La consonante de abajo se llama {받침} (batchim). En esa posición solo existen siete sonidos. Por eso {빛} (bit) «luz» se escribe con {ㅊ} (ch), pero sola termina en sonido de «t». El aire no llega a soltarse.
+
+Si sigue una partícula o terminación que empieza por vocal, la letra recupera su sonido y pasa a la sílaba siguiente: {빛이} (bichi). La escritura no cambia.
+>
+v 책: livro | book | libro
+v 빛: luz | light | luz
+v 땅: terra | land, earth | tierra
+v 친구: amigo | friend | amigo
+v 세상: mundo | world | mundo
+v 왕: rei | king | rey
+v 딸: filha | daughter | hija
+v 달: lua | moon | luna
+v 포도: uva | grape | uva
+v 떡: bolo de arroz | rice cake | pastel de arroz
+r {ㅋ}, {ㅌ}, {ㅍ} e {ㅊ} têm sopro; as letras duplas são tensas e sem sopro. | {ㅋ}, {ㅌ}, {ㅍ} and {ㅊ} have a puff of air; the double letters are tense and have none. | {ㅋ}, {ㅌ}, {ㅍ} y {ㅊ} llevan soplo; las letras dobles son tensas y sin soplo.
+r No fim da sílaba há sete sons: k, n, t, l, m, p, ng. | At the end of a syllable there are seven sounds: k, n, t, l, m, p, ng. | Al final de la sílaba hay siete sonidos: k, n, t, l, m, p, ng.
+r Antes de partícula ou terminação com vogal, a consoante final passa para a sílaba seguinte; só {ㅇ} (ng) fica onde está. | Before a particle or ending with a vowel, the final consonant moves to the next syllable; {ㅇ} (ng) stays where it is. | Ante partícula o terminación con vocal, la consonante final pasa a la sílaba siguiente; {ㅇ} (ng) se queda donde está.
+n O pão e o {떡} (tteok) | Bread and {떡} (tteok) | El pan y el {떡} (tteok) :: Na Bíblia coreana antiga, o pão aparece como {떡} (tteok), o bolo de arroz da mesa coreana. O pão de trigo de hoje se chama {빵} (ppang), palavra que veio do português através do japonês. | In the older Korean Bible, bread appears as {떡} (tteok), the rice cake of the Korean table. Today's wheat bread is called {빵} (ppang), a word that came from Portuguese through Japanese. | En la Biblia coreana antigua, el pan aparece como {떡} (tteok), el pastel de arroz de la mesa coreana. El pan de trigo de hoy se llama {빵} (ppang), palabra que vino del portugués a través del japonés.
+x 빛이 있으라 [GEN.1.3] :: bichi isseura :: Haja luz. | Let there be light. | Haya luz.
+x 하늘과 땅 [MAT.28.18] :: haneulgwa ttang :: O céu e a terra. | Heaven and earth. | El cielo y la tierra.
+x 세상의 빛 [JHN.8.12] :: sesangui bit :: A luz do mundo. | The light of the world. | La luz del mundo.
+t Simples, com sopro e dupla | Plain, with a puff, and double | Simple, con soplo y doble
+h Simples | Plain | Simple || Com sopro | With a puff | Con soplo || Dupla | Double | Doble
+- ㄱ (g, k) || ㅋ (k) || ㄲ (kk)
+- ㄷ (d, t) || ㅌ (t) || ㄸ (tt)
+- ㅂ (b, p) || ㅍ (p) || ㅃ (pp)
+- ㅈ (j) || ㅊ (ch) || ㅉ (jj)
+- ㅅ (s) || não há | none | no hay || ㅆ (ss)
+t Os sete sons finais | The seven final sounds | Los siete sonidos finales
+h Som | Sound | Sonido || Letras | Letters | Letras || Exemplo | Example | Ejemplo
+- k || ㄱ, ㅋ, ㄲ || 책 (chaek)
+- n || ㄴ || 산 (san)
+- t || ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ || 빛 (bit)
+- l || ㄹ || 달 (dal)
+- m || ㅁ || 이름 (ireum)
+- p || ㅂ, ㅍ || 앞 (ap)
+- ng || ㅇ || 땅 (ttang)
+? {빛} «luz», dita sozinha, termina em que som? | {빛} "light", said on its own, ends in which sound? | {빛} «luz», dicha sola, ¿en qué sonido termina? :: t ;; ch ;; ng :: No fim da sílaba, {ㅊ} (ch) se reduz ao som de «t»: {빛} (bit). | At the end of a syllable, {ㅊ} (ch) is reduced to a "t" sound: {빛} (bit). | Al final de la sílaba, {ㅊ} (ch) se reduce al sonido de «t»: {빛} (bit).
+_ Escreva em hangul, num bloco só, a palavra «livro» (chaek): ___ | Write in Hangul, in a single block, the word "book" (chaek): ___ | Escribe en hangul, en un solo bloque, la palabra «libro» (chaek): ___ :: 책 :: A primeira letra tem sopro, e a vogal é {ㅐ} (ae). | The first letter has a puff of air, and the vowel is {ㅐ} (ae). | La primera letra lleva soplo, y la vocal es {ㅐ} (ae). :: {ㅊ} (ch) + {ㅐ} (ae), com {ㄱ} (k) embaixo. | {ㅊ} (ch) + {ㅐ} (ae), with {ㄱ} (k) at the bottom. | {ㅊ} (ch) + {ㅐ} (ae), con {ㄱ} (k) abajo.
+? Qual palavra começa com consoante tensa? | Which word starts with a tense consonant? | ¿Qué palabra empieza con consonante tensa? :: 딸 ;; 달 ;; 포도 :: {딸} (ttal) «filha» começa com a letra dupla {ㄸ} (tt); {달} (dal) «lua» começa com a simples. | {딸} (ttal) "daughter" starts with the double letter {ㄸ} (tt); {달} (dal) "moon" starts with the plain one. | {딸} (ttal) «hija» empieza con la letra doble {ㄸ} (tt); {달} (dal) «luna» empieza con la simple.
+& Ligue a palavra ao som final. | Match the word with its final sound. | Une la palabra con su sonido final. :: 앞 = p ;; 책 = k ;; 달 = l ;; 왕 = ng :: {앞} (ap) «frente» se escreve com {ㅍ} (p), mas no fim da sílaba o sopro desaparece. | {앞} (ap) "front" is written with {ㅍ} (p), but at the end of the syllable the puff disappears. | {앞} (ap) «frente» se escribe con {ㅍ} (p), pero al final de la sílaba el soplo desaparece.
+
+# As primeiras partículas | The first particles | Las primeras partículas
+~ 은/는, 이/가, 을/를
+@ part
+% JHN.3.16, JHN.8.12
+<pt
+Em coreano, uma sílaba colada no fim do nome mostra o papel dele na frase. Essa sílaba se chama partícula.
+
+## Três papéis
+
+{은/는} (eun/neun) marca o tema, aquilo de que se fala. {이/가} (i/ga) marca o sujeito, quem faz ou quem existe. {을/를} (eul/reul) marca o objeto, aquilo que recebe a ação.
+
+## Por que duas formas
+
+A escolha depende só do som final do nome. Depois de consoante: {은}, {이}, {을}. Depois de vogal: {는}, {가}, {를}. Assim, {물이 있어요} (muri isseoyo) «há água», mas {나무가 있어요} (namuga isseoyo) «há uma árvore». O sentido da partícula é o mesmo.
+
+## Tudo junto
+
+A partícula se escreve colada ao nome. {저는 책을 읽어요} (jeoneun chaegeul ilgeoyo) «eu leio um livro» tem duas: {저는} é o tema e {책을} é o objeto.
+
+## Sem artigo e sem gênero
+
+O coreano não tem «o» nem «um», e os nomes não são masculinos nem femininos. {책} (chaek) pode ser «um livro», «o livro» ou até «livros». O contexto decide.
+>
+<en
+In Korean, a syllable attached to the end of the noun shows its role in the sentence. That syllable is called a particle.
+
+## Three roles
+
+{은/는} (eun/neun) marks the topic, what we are talking about. {이/가} (i/ga) marks the subject, who acts or what exists. {을/를} (eul/reul) marks the object, what receives the action.
+
+## Why two forms
+
+The choice depends only on the last sound of the noun. After a consonant: {은}, {이}, {을}. After a vowel: {는}, {가}, {를}. So {물이 있어요} (muri isseoyo) "there is water", but {나무가 있어요} (namuga isseoyo) "there is a tree". The meaning of the particle is the same.
+
+## All together
+
+The particle is written attached to the noun. {저는 책을 읽어요} (jeoneun chaegeul ilgeoyo) "I read a book" has two: {저는} is the topic and {책을} is the object.
+
+## No article and no gender
+
+Korean has no "the" and no "a", and nouns are neither masculine nor feminine. {책} (chaek) can be "a book", "the book" or even "books". The context decides.
+>
+<es
+En coreano, una sílaba pegada al final del nombre muestra su papel en la frase. Esa sílaba se llama partícula.
+
+## Tres papeles
+
+{은/는} (eun/neun) marca el tema, aquello de lo que se habla. {이/가} (i/ga) marca el sujeto, quien actúa o lo que existe. {을/를} (eul/reul) marca el objeto, lo que recibe la acción.
+
+## Por qué dos formas
+
+La elección depende solo del sonido final del nombre. Tras consonante: {은}, {이}, {을}. Tras vocal: {는}, {가}, {를}. Así, {물이 있어요} (muri isseoyo) «hay agua», pero {나무가 있어요} (namuga isseoyo) «hay un árbol». El sentido de la partícula es el mismo.
+
+## Todo junto
+
+La partícula se escribe pegada al nombre. {저는 책을 읽어요} (jeoneun chaegeul ilgeoyo) «yo leo un libro» tiene dos: {저는} es el tema y {책을} es el objeto.
+
+## Sin artículo y sin género
+
+El coreano no tiene «el» ni «un», y los nombres no son masculinos ni femeninos. {책} (chaek) puede ser «un libro», «el libro» o incluso «libros». El contexto decide.
+>
+v 물: água | water | agua
+v 사람: pessoa | person | persona
+v 하나님: Deus | God | Dios
+v 저: eu (humilde) | I (humble) | yo (humilde)
+v 있어요=있다: há, existe | there is, exists | hay, existe
+v 읽어요=읽다: lê | reads | lee
+v 좋아요=좋다: é bom | is good | es bueno
+v 집: casa | house | casa
+v 말씀: palavra (respeitoso) | word (respectful) | palabra (respetuoso)
+v 사랑: amor | love | amor
+r Depois de consoante: {은}, {이}, {을}. | After a consonant: {은}, {이}, {을}. | Tras consonante: {은}, {이}, {을}.
+r Depois de vogal: {는}, {가}, {를}. | After a vowel: {는}, {가}, {를}. | Tras vocal: {는}, {가}, {를}.
+r A partícula vem depois do nome, sem espaço. | The particle comes after the noun, with no space. | La partícula va después del nombre, sin espacio.
+n Tema ou sujeito? | Topic or subject? | ¿Tema o sujeto? :: Nas traduções, {은/는} e {이/가} podem dar a mesma frase. Por enquanto, leia {은/는} como «quanto a…» e {이/가} como quem faz ou o que há. | In translation, {은/는} and {이/가} can give the same sentence. For now, read {은/는} as "as for…" and {이/가} as who acts or what there is. | En la traducción, {은/는} e {이/가} pueden dar la misma frase. Por ahora, lee {은/는} como «en cuanto a…» e {이/가} como quien actúa o lo que hay.
+x 물이 좋아요. :: muri joayo. :: A água é boa. | The water is good. | El agua es buena.
+x 하나님이 세상을 이처럼 사랑하사 [JHN.3.16] :: hananimi sesangeul icheoreom saranghasa :: Deus amou tanto o mundo. | God so loved the world. | Dios amó tanto al mundo.
+x 나는 세상의 빛이니 [JHN.8.12] :: naneun sesangui bichini :: Eu sou a luz do mundo. | I am the light of the world. | Yo soy la luz del mundo.
+t As três partículas | The three particles | Las tres partículas
+h Papel | Role | Papel || Depois de consoante | After a consonant | Tras consonante || Depois de vogal | After a vowel | Tras vocal
+- tema | topic | tema || 책은 (chaegeun) || 나무는 (namuneun)
+- sujeito | subject | sujeto || 책이 (chaegi) || 나무가 (namuga)
+- objeto | object | objeto || 책을 (chaegeul) || 나무를 (namureul)
+? Qual é a forma de sujeito de {친구} (chingu) «amigo»? | What is the subject form of {친구} (chingu) "friend"? | ¿Cuál es la forma de sujeto de {친구} (chingu) «amigo»? :: 친구가 ;; 친구이 ;; 친구를 :: {친구} (chingu) termina em vogal, por isso recebe {가}. {를} marcaria o objeto. | {친구} (chingu) ends in a vowel, so it takes {가}. {를} would mark the object. | {친구} (chingu) termina en vocal, por eso recibe {가}. {를} marcaría el objeto.
+_ Escreva «pessoa» com a partícula de sujeito: ___ 있어요 («há uma pessoa»). | Write "person" with the subject particle: ___ 있어요 ("there is a person"). | Escribe «persona» con la partícula de sujeto: ___ 있어요 («hay una persona»). :: 사람이 :: O nome {사람} (saram) termina em consoante. | The noun {사람} (saram) ends in a consonant. | El nombre {사람} (saram) termina en consonante. :: Depois de consoante, a partícula de sujeito é {이}: {사람이} (sarami). | After a consonant, the subject particle is {이}: {사람이} (sarami). | Tras consonante, la partícula de sujeto es {이}: {사람이} (sarami).
+? Em {저는 책을 읽어요} (jeoneun chaegeul ilgeoyo), qual é o papel de {책을}? | In {저는 책을 읽어요} (jeoneun chaegeul ilgeoyo), what is the role of {책을}? | En {저는 책을 읽어요} (jeoneun chaegeul ilgeoyo), ¿qué papel tiene {책을}? :: objeto | object | objeto ;; tema | topic | tema ;; sujeito | subject | sujeto :: {을} marca o que recebe a ação: o livro é lido. | {을} marks what receives the action: the book is read. | {을} marca lo que recibe la acción: el libro es leído.
+& Ligue o nome à sua forma de objeto. | Match the noun with its object form. | Une el nombre con su forma de objeto. :: 물 = 물을 ;; 바다 = 바다를 ;; 집 = 집을 ;; 나라 = 나라를 :: {물} (mul) e {집} (jip) terminam em consoante e levam {을}; {바다} (bada) e {나라} (nara) terminam em vogal e levam {를}. | {물} (mul) and {집} (jip) end in a consonant and take {을}; {바다} (bada) and {나라} (nara) end in a vowel and take {를}. | {물} (mul) y {집} (jip) terminan en consonante y llevan {을}; {바다} (bada) y {나라} (nara) terminan en vocal y llevan {를}.
+
+# Contar coisas e pessoas | Counting things and people | Contar cosas y personas
+~ 책 세 권, 떡 다섯 개
+@ nome
+% MRK.6.38, LUK.15.11
+<pt
+Para dizer «três livros», o coreano costuma dizer «livro três volumes». A palavra que vem depois do número se chama contador.
+
+## A ordem
+
+Primeiro o nome, depois o número, depois o contador: {책 세 권} (chaek se gwon) «três livros», {떡 다섯 개} (tteok daseot gae) «cinco bolos de arroz», {친구 두 명} (chingu du myeong) «dois amigos».
+
+## Os contadores mais comuns
+
+{개} (gae) serve para muitas coisas. {명} (myeong) conta pessoas, {권} (gwon) conta livros e {마리} (mari) conta animais.
+
+## Números que encurtam
+
+Os quatro primeiros números mudam antes do contador: {하나} (hana) vira {한} (han), {둘} (dul) vira {두} (du), {셋} (set) vira {세} (se), {넷} (net) vira {네} (ne). Do cinco ao dez, nada muda: {다섯} (daseot).
+
+## O plural
+
+O nome sozinho já pode ser plural. A sílaba {-들} (-deul) mostra que são vários e é mais usada com pessoas: {사람들} (saramdeul) «as pessoas». Com número e contador ela costuma faltar, porque a quantidade já está dita.
+>
+<en
+To say "three books", Korean usually says "book three volumes". The word that follows the number is called a counter.
+
+## The order
+
+First the noun, then the number, then the counter: {책 세 권} (chaek se gwon) "three books", {떡 다섯 개} (tteok daseot gae) "five rice cakes", {친구 두 명} (chingu du myeong) "two friends".
+
+## The most common counters
+
+{개} (gae) works for many things. {명} (myeong) counts people, {권} (gwon) counts books and {마리} (mari) counts animals.
+
+## Numbers that get shorter
+
+The first four numbers change before a counter: {하나} (hana) becomes {한} (han), {둘} (dul) becomes {두} (du), {셋} (set) becomes {세} (se), {넷} (net) becomes {네} (ne). From five to ten nothing changes: {다섯} (daseot).
+
+## The plural
+
+The noun alone can already be plural. The syllable {-들} (-deul) shows that there are several and is used mostly with people: {사람들} (saramdeul) "the people". With a number and a counter it is usually left out, because the amount has already been said.
+>
+<es
+Para decir «tres libros», el coreano suele decir «libro tres volúmenes». La palabra que sigue al número se llama contador.
+
+## El orden
+
+Primero el nombre, después el número, después el contador: {책 세 권} (chaek se gwon) «tres libros», {떡 다섯 개} (tteok daseot gae) «cinco pasteles de arroz», {친구 두 명} (chingu du myeong) «dos amigos».
+
+## Los contadores más comunes
+
+{개} (gae) sirve para muchas cosas. {명} (myeong) cuenta personas, {권} (gwon) cuenta libros y {마리} (mari) cuenta animales.
+
+## Números que se acortan
+
+Los cuatro primeros números cambian ante el contador: {하나} (hana) pasa a {한} (han), {둘} (dul) pasa a {두} (du), {셋} (set) pasa a {세} (se), {넷} (net) pasa a {네} (ne). Del cinco al diez no cambia nada: {다섯} (daseot).
+
+## El plural
+
+El nombre solo ya puede ser plural. La sílaba {-들} (-deul) muestra que son varios y se usa más con personas: {사람들} (saramdeul) «las personas». Con número y contador suele faltar, porque la cantidad ya está dicha.
+>
+v 하나: um | one | uno
+v 둘: dois | two | dos
+v 셋: três | three | tres
+v 넷: quatro | four | cuatro
+v 다섯: cinco | five | cinco
+v 개: contador de coisas | counter for things | contador de cosas
+v 명: contador de pessoas | counter for people | contador de personas
+v 권: contador de livros | counter for books | contador de libros
+v 마리: contador de animais | counter for animals | contador de animales
+v 물고기: peixe | fish | pez
+v 아들: filho | son | hijo
+r Nome + número + contador. | Noun + number + counter. | Nombre + número + contador.
+r Antes do contador: {한}, {두}, {세}, {네}. | Before the counter: {한}, {두}, {세}, {네}. | Ante el contador: {한}, {두}, {세}, {네}.
+r {-들} (-deul) mostra o plural, mas muitas vezes não é preciso. | {-들} (-deul) shows the plural, but it is often not needed. | {-들} (-deul) muestra el plural, pero muchas veces no hace falta.
+n Contar com respeito | Counting with respect | Contar con respeto :: Para pessoas a quem se deve respeito, o contador é {분} (bun) em vez de {명} (myeong): {선생님 두 분} (seonsaengnim du bun) «dois professores». | For people who are owed respect, the counter is {분} (bun) instead of {명} (myeong): {선생님 두 분} (seonsaengnim du bun) "two teachers". | Para personas a quienes se debe respeto, el contador es {분} (bun) en lugar de {명} (myeong): {선생님 두 분} (seonsaengnim du bun) «dos profesores».
+x 책 한 권이 있어요. :: chaek han gwoni isseoyo. :: Há um livro. | There is one book. | Hay un libro.
+x 떡 다섯 개와 물고기 두 마리 [MRK.6.38] :: tteok daseot gaewa mulgogi du mari :: Cinco pães e dois peixes. | Five loaves and two fish. | Cinco panes y dos peces.
+x 어떤 사람이 두 아들이 있는데 [LUK.15.11] :: eotteon sarami du adeuri inneunde :: Certo homem tinha dois filhos. | A certain man had two sons. | Cierto hombre tenía dos hijos.
+t De um a dez | From one to ten | Del uno al diez
+h Número | Number | Número || Sozinho | On its own | Solo || Antes do contador | Before a counter | Ante el contador
+- 1 || 하나 (hana) || 한 (han)
+- 2 || 둘 (dul) || 두 (du)
+- 3 || 셋 (set) || 세 (se)
+- 4 || 넷 (net) || 네 (ne)
+- 5 || 다섯 (daseot) || 다섯 (daseot)
+- 6 || 여섯 (yeoseot) || 여섯 (yeoseot)
+- 7 || 일곱 (ilgop) || 일곱 (ilgop)
+- 8 || 여덟 (yeodeol) || 여덟 (yeodeol)
+- 9 || 아홉 (ahop) || 아홉 (ahop)
+- 10 || 열 (yeol) || 열 (yeol)
+? Como se diz «três livros»? | How do you say "three books"? | ¿Cómo se dice «tres libros»? :: 책 세 권 ;; 책 셋 권 ;; 세 권 책 :: A ordem é nome, número, contador, e {셋} (set) vira {세} (se) antes do contador. | The order is noun, number, counter, and {셋} (set) becomes {세} (se) before the counter. | El orden es nombre, número, contador, y {셋} (set) pasa a {세} (se) ante el contador.
+_ Escreva em hangul o número que falta: 물고기 ___ 마리 («dois peixes»). | Write the missing number in Hangul: 물고기 ___ 마리 ("two fish"). | Escribe en hangul el número que falta: 물고기 ___ 마리 («dos peces»). :: 두 :: É a forma curta de {둘} (dul). | It is the short form of {둘} (dul). | Es la forma corta de {둘} (dul). :: Antes de um contador, {둘} (dul) perde a consoante final: {두} (du). | Before a counter, {둘} (dul) loses its final consonant: {두} (du). | Ante un contador, {둘} (dul) pierde la consonante final: {두} (du).
+? Que contador se usa para {친구} (chingu) «amigo»? | Which counter is used for {친구} (chingu) "friend"? | ¿Qué contador se usa para {친구} (chingu) «amigo»? :: 명 ;; 권 ;; 마리 :: {명} (myeong) conta pessoas; {권} (gwon) é para livros e {마리} (mari) é para animais. | {명} (myeong) counts people; {권} (gwon) is for books and {마리} (mari) is for animals. | {명} (myeong) cuenta personas; {권} (gwon) es para libros y {마리} (mari) es para animales.
+& Ligue o número à forma usada antes do contador. | Match the number with the form used before a counter. | Une el número con la forma usada ante el contador. :: 하나 = 한 ;; 둘 = 두 ;; 셋 = 세 ;; 넷 = 네 :: Só os quatro primeiros encurtam; de cinco a dez a forma é a mesma. | Only the first four get shorter; from five to ten the form is the same. | Solo los cuatro primeros se acortan; del cinco al diez la forma es la misma.
+
+# Eu, você, nós | I, you, we | Yo, tú, nosotros
+~ 나, 저, 너, 우리
+@ pron
+% MAT.5.8, MAT.5.14, PSA.100.3
+<pt
+O pronome coreano mostra a relação entre quem fala e quem ouve. Por isso há mais de um «eu».
+
+## Dois «eu»
+
+{나} (na) é o «eu» comum, com amigos, com crianças e na escrita. {저} (jeo) é o «eu» humilde, usado com desconhecidos, com pessoas mais velhas e no trabalho. Quem está começando deve preferir {저}.
+
+## Formas com partícula
+
+Com a partícula de sujeito, as duas mudam: {나} dá {내가} (naega) e {저} dá {제가} (jega). «Meu» é {내} (nae) ou, com humildade, {제} (je): {제 이름} (je ireum) «meu nome».
+
+## Falar com o outro
+
+{너} (neo) é «você» só para amigos e para gente mais nova. Com os demais, o coreano costuma usar o nome ou o título: {선생님} (seonsaengnim) «professor», mesmo falando com ele. {당신} (dangsin) existe, mas entre estranhos pode soar rude.
+
+## Nós e ele
+
+{우리} (uri) é «nós» e também «nosso»: {우리 집} (uri jip) «nossa casa». Muitos dizem {우리} onde em português se diria «meu». {그} (geu) «ele» e {그녀} (geunyeo) «ela» são mais da escrita que da fala.
+>
+<en
+The Korean pronoun shows the relation between speaker and listener. That is why there is more than one "I".
+
+## Two words for "I"
+
+{나} (na) is the ordinary "I", with friends, with children and in writing. {저} (jeo) is the humble "I", used with strangers, with older people and at work. A beginner should prefer {저}.
+
+## Forms with a particle
+
+With the subject particle both change: {나} gives {내가} (naega) and {저} gives {제가} (jega). "My" is {내} (nae) or, humbly, {제} (je): {제 이름} (je ireum) "my name".
+
+## Speaking to the other person
+
+{너} (neo) is "you" only for friends and younger people. With others, Korean usually uses the name or the title: {선생님} (seonsaengnim) "teacher", even when speaking to the teacher. {당신} (dangsin) exists, but between strangers it can sound rude.
+
+## We and he
+
+{우리} (uri) is "we" and also "our": {우리 집} (uri jip) "our house". Many people say {우리} where English would say "my". {그} (geu) "he" and {그녀} (geunyeo) "she" belong more to writing than to speech.
+>
+<es
+El pronombre coreano muestra la relación entre quien habla y quien escucha. Por eso hay más de un «yo».
+
+## Dos «yo»
+
+{나} (na) es el «yo» común, con amigos, con niños y en la escritura. {저} (jeo) es el «yo» humilde, usado con desconocidos, con personas mayores y en el trabajo. Quien empieza debe preferir {저}.
+
+## Formas con partícula
+
+Con la partícula de sujeto, las dos cambian: {나} da {내가} (naega) y {저} da {제가} (jega). «Mi» es {내} (nae) o, con humildad, {제} (je): {제 이름} (je ireum) «mi nombre».
+
+## Hablar con el otro
+
+{너} (neo) es «tú» solo para amigos y para gente más joven. Con los demás, el coreano suele usar el nombre o el título: {선생님} (seonsaengnim) «profesor», incluso hablando con él. {당신} (dangsin) existe, pero entre extraños puede sonar grosero.
+
+## Nosotros y él
+
+{우리} (uri) es «nosotros» y también «nuestro»: {우리 집} (uri jip) «nuestra casa». Muchos dicen {우리} donde en español se diría «mi». {그} (geu) «él» y {그녀} (geunyeo) «ella» son más de la escritura que del habla.
+>
+v 나: eu (comum) | I (plain) | yo (común)
+v 저: eu (humilde) | I (humble) | yo (humilde)
+v 너: você (íntimo) | you (familiar) | tú (íntimo)
+v 너희: vocês (íntimo) | you (familiar, several people) | vosotros, ustedes (íntimo)
+v 우리: nós, nosso | we, our | nosotros, nuestro
+v 내: meu (comum) | my (plain) | mi (común)
+v 제: meu (humilde) | my (humble) | mi (humilde)
+v 그: ele; aquele | he; that | él; ese
+v 당신: você (uso restrito) | you (limited use) | usted, tú (uso limitado)
+v 선생님: professor | teacher | profesor
+r {나} é o «eu» comum; {저} é o «eu» humilde. | {나} is the plain "I"; {저} is the humble "I". | {나} es el «yo» común; {저} es el «yo» humilde.
+r Com a partícula de sujeito: {내가} e {제가}. | With the subject particle: {내가} and {제가}. | Con la partícula de sujeto: {내가} y {제가}.
+r Para falar com alguém com respeito, use o título ou o nome. | To address someone with respect, use the title or the name. | Para dirigirte a alguien con respeto, usa el título o el nombre.
+n {저} na Bíblia antiga | {저} in the older Bible | {저} en la Biblia antigua :: Na versão KRV, {저} (jeo) e {저희} (jeohui) muitas vezes querem dizer «ele» e «eles», um uso antigo: {저희가 하나님을 볼 것임이요} (jeohuiga hananimeul bol geosimiyo) é «eles verão a Deus» (Mateus 5.8). Hoje {저희} é o «nós» humilde. | In the KRV version, {저} (jeo) and {저희} (jeohui) often mean "he" and "they", an old use: {저희가 하나님을 볼 것임이요} (jeohuiga hananimeul bol geosimiyo) is "they will see God" (Matthew 5:8). Today {저희} is the humble "we". | En la versión KRV, {저} (jeo) y {저희} (jeohui) muchas veces quieren decir «él» y «ellos», un uso antiguo: {저희가 하나님을 볼 것임이요} (jeohuiga hananimeul bol geosimiyo) es «ellos verán a Dios» (Mateo 5.8). Hoy {저희} es el «nosotros» humilde.
+x 저는 물이 좋아요. :: jeoneun muri joayo. :: Eu gosto de água. | I like water. | Me gusta el agua.
+x 너희는 세상의 빛이라 [MAT.5.14] :: neohuineun sesangui bichira :: Vocês são a luz do mundo. | You are the light of the world. | Vosotros sois la luz del mundo.
+x 우리는 그의 것이니 [PSA.100.3] :: urineun geuui geosini :: Nós somos dele. | We are his. | Nosotros somos suyos.
+t Os pronomes e suas formas | The pronouns and their forms | Los pronombres y sus formas
+h Pronome | Pronoun | Pronombre || Tema | Topic | Tema || Sujeito | Subject | Sujeto || Posse | Possessive | Posesivo
+- 나 (na) || 나는 (naneun) || 내가 (naega) || 내 (nae)
+- 저 (jeo) || 저는 (jeoneun) || 제가 (jega) || 제 (je)
+- 너 (neo) || 너는 (neoneun) || 네가 (nega) || 네 (ne)
+- 우리 (uri) || 우리는 (urineun) || 우리가 (uriga) || 우리 (uri)
+? Com um desconhecido mais velho, qual «eu» você usa? | With an older stranger, which "I" do you use? | Con un desconocido mayor, ¿qué «yo» usas? :: 저 ;; 나 ;; 너 :: {저} (jeo) é o «eu» humilde. {나} (na) é para quem é próximo, e {너} (neo) quer dizer «você». | {저} (jeo) is the humble "I". {나} (na) is for people close to you, and {너} (neo) means "you". | {저} (jeo) es el «yo» humilde. {나} (na) es para gente cercana, y {너} (neo) quiere decir «tú».
+_ Escreva o «eu» humilde já com a partícula de sujeito: ___ 읽어요 («eu leio»). | Write the humble "I" together with the subject particle: ___ 읽어요 ("I read"). | Escribe el «yo» humilde ya con la partícula de sujeto: ___ 읽어요 («yo leo»). :: 제가 :: O pronome muda de vogal antes de {가} (ga). | The pronoun changes its vowel before {가} (ga). | El pronombre cambia de vocal ante {가} (ga). :: {저} (jeo) não fica igual antes de {가} (ga): a forma é {제가} (jega). | {저} (jeo) does not stay the same before {가} (ga): the form is {제가} (jega). | {저} (jeo) no queda igual ante {가} (ga): la forma es {제가} (jega).
+? O que significa {우리 집} (uri jip)? | What does {우리 집} (uri jip) mean? | ¿Qué significa {우리 집} (uri jip)? :: nossa casa | our house | nuestra casa ;; a casa dele | his house | la casa de él ;; a casa deles | their house | la casa de ellos :: {우리} (uri) é «nós» e, antes de um nome, «nosso». | {우리} (uri) is "we" and, before a noun, "our". | {우리} (uri) es «nosotros» y, ante un nombre, «nuestro».
+& Ligue o pronome ao sentido de hoje. | Match the pronoun with its meaning today. | Une el pronombre con su sentido de hoy. :: 저 = eu, com humildade | I, humble | yo, con humildad ;; 너 = você, íntimo | you, familiar | tú, íntimo ;; 우리 = nós | we | nosotros ;; 그 = ele | he | él :: Na Bíblia antiga, {저} (jeo) pode ser «ele»; hoje é o «eu» humilde. | In the older Bible {저} (jeo) can be "he"; today it is the humble "I". | En la Biblia antigua {저} (jeo) puede ser «él»; hoy es el «yo» humilde.
+
+# Os verbos essenciais no presente | The essential verbs in the present | Los verbos esenciales en presente
+~ 가요, 와요, 먹어요, 해요
+@ verbo
+% JHN.1.39
+<pt
+No dicionário, o verbo termina em {-다} (-da): {가다} (gada) «ir», {먹다} (meokda) «comer». Tirando o {-다}, sobra o radical, a parte que recebe as terminações.
+
+## O presente educado
+
+Na conversa, a terminação mais útil é {-아요} (-ayo) ou {-어요} (-eoyo). Se a última vogal do radical é {ㅏ} (a) ou {ㅗ} (o), use {-아요}: {앉다} (anda) «sentar-se» dá {앉아요} (anjayo). Com as outras vogais, use {-어요}: {먹다} dá {먹어요} (meogeoyo).
+
+## Vogais que se juntam
+
+Nestes verbos, sem consoante final, o radical se funde com a terminação: {가다} dá {가요} (gayo), {오다} (oda) «vir» dá {와요} (wayo), {보다} (boda) «ver» dá {봐요} (bwayo).
+
+## O verbo fazer
+
+{하다} (hada) «fazer» dá {해요} (haeyo). Muitos verbos são um nome + {하다}: {사랑하다} (saranghada) «amar», {기도하다} (gidohada) «orar».
+
+## Uma forma para todos
+
+O verbo não muda conforme a pessoa. {가요} pode ser «eu vou», «você vai» ou «eles vão». A mesma forma, com a voz subindo no fim, faz a pergunta: {가요?}.
+>
+<en
+In the dictionary, the verb ends in {-다} (-da): {가다} (gada) "go", {먹다} (meokda) "eat". Take away {-다} and you have the stem, the part that receives the endings.
+
+## The polite present
+
+In conversation, the most useful ending is {-아요} (-ayo) or {-어요} (-eoyo). If the last vowel of the stem is {ㅏ} (a) or {ㅗ} (o), use {-아요}: {앉다} (anda) "sit down" gives {앉아요} (anjayo). With the other vowels, use {-어요}: {먹다} gives {먹어요} (meogeoyo).
+
+## Vowels that merge
+
+In these verbs, with no final consonant, the stem merges with the ending: {가다} gives {가요} (gayo), {오다} (oda) "come" gives {와요} (wayo), {보다} (boda) "see" gives {봐요} (bwayo).
+
+## The verb "do"
+
+{하다} (hada) "do" gives {해요} (haeyo). Many verbs are a noun + {하다}: {사랑하다} (saranghada) "love", {기도하다} (gidohada) "pray".
+
+## One form for everyone
+
+The verb does not change with the person. {가요} can be "I go", "you go" or "they go". The same form, with the voice rising at the end, makes the question: {가요?}.
+>
+<es
+En el diccionario, el verbo termina en {-다} (-da): {가다} (gada) «ir», {먹다} (meokda) «comer». Si quitas {-다}, queda la raíz, la parte que recibe las terminaciones.
+
+## El presente cortés
+
+En la conversación, la terminación más útil es {-아요} (-ayo) o {-어요} (-eoyo). Si la última vocal de la raíz es {ㅏ} (a) o {ㅗ} (o), usa {-아요}: {앉다} (anda) «sentarse» da {앉아요} (anjayo). Con las otras vocales, usa {-어요}: {먹다} da {먹어요} (meogeoyo).
+
+## Vocales que se unen
+
+En estos verbos, sin consonante final, la raíz se funde con la terminación: {가다} da {가요} (gayo), {오다} (oda) «venir» da {와요} (wayo), {보다} (boda) «ver» da {봐요} (bwayo).
+
+## El verbo hacer
+
+{하다} (hada) «hacer» da {해요} (haeyo). Muchos verbos son un nombre + {하다}: {사랑하다} (saranghada) «amar», {기도하다} (gidohada) «orar».
+
+## Una forma para todos
+
+El verbo no cambia según la persona. {가요} puede ser «voy», «vas» o «van». La misma forma, con la voz subiendo al final, hace la pregunta: {가요?}.
+>
+v 가다: ir | to go | ir
+v 오다: vir | to come | venir
+v 보다: ver | to see | ver
+v 먹다: comer | to eat | comer
+v 하다: fazer | to do | hacer
+v 있다: existir, estar, ter | to exist, be, have | existir, estar, tener
+v 읽다: ler | to read | leer
+v 앉다: sentar-se | to sit down | sentarse
+v 사랑하다: amar | to love | amar
+v 기도하다: orar | to pray | orar
+v 믿다: crer | to believe | creer
+r Radical com {ㅏ} (a) ou {ㅗ} (o): {-아요}. Com outra vogal: {-어요}. | Stem with {ㅏ} (a) or {ㅗ} (o): {-아요}. With another vowel: {-어요}. | Raíz con {ㅏ} (a) u {ㅗ} (o): {-아요}. Con otra vocal: {-어요}.
+r {하다} dá {해요}, também nos verbos compostos. | {하다} gives {해요}, in compound verbs too. | {하다} da {해요}, también en los verbos compuestos.
+r O verbo é o mesmo para todas as pessoas. | The verb is the same for every person. | El verbo es el mismo para todas las personas.
+n {있다} tem vários sentidos | {있다} has several meanings | {있다} tiene varios sentidos :: {책이 있어요} (chaegi isseoyo) pode ser «há um livro» ou «tenho um livro». O coreano diz a posse como existência: para mim, um livro existe. | {책이 있어요} (chaegi isseoyo) can be "there is a book" or "I have a book". Korean expresses having as existing: for me, a book exists. | {책이 있어요} (chaegi isseoyo) puede ser «hay un libro» o «tengo un libro». El coreano expresa la posesión como existencia: para mí, un libro existe.
+x 저는 바다를 봐요. :: jeoneun badareul bwayo. :: Eu vejo o mar. | I see the sea. | Yo veo el mar.
+x 친구가 빵을 먹어요. :: chinguga ppangeul meogeoyo. :: O amigo come pão. | The friend eats bread. | El amigo come pan.
+x 와 보라 [JHN.1.39] :: wa bora :: Venham e vejam. | Come and see. | Venid y ved.
+x 우리는 하나님을 사랑해요. :: urineun hananimeul saranghaeyo. :: Nós amamos a Deus. | We love God. | Nosotros amamos a Dios.
+t Do dicionário à conversa | From the dictionary to conversation | Del diccionario a la conversación
+h Dicionário | Dictionary | Diccionario || Presente educado | Polite present | Presente cortés || Sentido | Meaning | Sentido
+- 가다 (gada) || 가요 (gayo) || ir | go | ir
+- 오다 (oda) || 와요 (wayo) || vir | come | venir
+- 보다 (boda) || 봐요 (bwayo) || ver | see | ver
+- 앉다 (anda) || 앉아요 (anjayo) || sentar-se | sit down | sentarse
+- 먹다 (meokda) || 먹어요 (meogeoyo) || comer | eat | comer
+- 읽다 (ikda) || 읽어요 (ilgeoyo) || ler | read | leer
+- 하다 (hada) || 해요 (haeyo) || fazer | do | hacer
+? Qual é o presente educado de {오다} (oda) «vir»? | What is the polite present of {오다} (oda) "come"? | ¿Cuál es el presente cortés de {오다} (oda) «venir»? :: 와요 ;; 오요 ;; 오어요 :: O {ㅗ} (o) pede {-아요} (-ayo), e as duas vogais se juntam: {와요} (wayo). | {ㅗ} (o) calls for {-아요} (-ayo), and the two vowels merge: {와요} (wayo). | La {ㅗ} (o) pide {-아요} (-ayo), y las dos vocales se unen: {와요} (wayo).
+_ Ponha {믿다} (mitda) «crer» no presente educado, com {-아요} (-ayo) ou {-어요} (-eoyo): 저는 하나님을 ___. | Put {믿다} (mitda) "believe" in the polite present, with {-아요} (-ayo) or {-어요} (-eoyo): 저는 하나님을 ___. | Pon {믿다} (mitda) «creer» en el presente cortés, con {-아요} (-ayo) o {-어요} (-eoyo): 저는 하나님을 ___. :: 믿어요 :: A vogal do radical é {ㅣ} (i). | The vowel of the stem is {ㅣ} (i). | La vocal de la raíz es {ㅣ} (i). :: {ㅣ} (i) não é {ㅏ} (a) nem {ㅗ} (o), por isso a terminação é {-어요} (-eoyo): {믿어요} (mideoyo). | {ㅣ} (i) is neither {ㅏ} (a) nor {ㅗ} (o), so the ending is {-어요} (-eoyo): {믿어요} (mideoyo). | {ㅣ} (i) no es {ㅏ} (a) ni {ㅗ} (o), por eso la terminación es {-어요} (-eoyo): {믿어요} (mideoyo).
+? O que muda em {가요} (gayo) quando o sujeito passa de «eu» para «eles»? | What changes in {가요} (gayo) when the subject goes from "I" to "they"? | ¿Qué cambia en {가요} (gayo) cuando el sujeto pasa de «yo» a «ellos»? :: nada | nothing | nada ;; a terminação | the ending | la terminación ;; o radical | the stem | la raíz :: O verbo coreano não concorda com a pessoa. | The Korean verb does not agree with the person. | El verbo coreano no concuerda con la persona.
+& Ligue o verbo do dicionário ao presente educado. | Match the dictionary verb with its polite present. | Une el verbo del diccionario con su presente cortés. :: 보다 = 봐요 ;; 하다 = 해요 ;; 읽다 = 읽어요 ;; 가다 = 가요 :: {보다} (boda) e {가다} (gada) se fundem com {-아요} (-ayo), {읽다} (ikda) recebe {-어요} (-eoyo) e {하다} (hada) tem forma própria. | {보다} (boda) and {가다} (gada) merge with {-아요} (-ayo), {읽다} (ikda) takes {-어요} (-eoyo) and {하다} (hada) has its own form. | {보다} (boda) y {가다} (gada) se funden con {-아요} (-ayo), {읽다} (ikda) recibe {-어요} (-eoyo) y {하다} (hada) tiene forma propia.

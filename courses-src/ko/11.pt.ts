@@ -2,230 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 11,
-  section: T('Verbo'),
-  title: T('Negação: {an}, {mot} e {ji an-da} — três negativas que não são sinônimos'),
-  subtitle: T(
-    'O português tem um "não" para tudo; o coreano tem três, e escolher a errada muda o que a frase afirma',
-  ),
-  body: C(`## Três negativas, e o português tem uma só
+  title: T('Dizer não'),
+  subtitle: T('안 가요, 못 가요, 가지 마세요'),
+  section: T('O verbo'),
+  bibleRef: ['ISA.41.10', '1CO.13.4', 'JHN.14.6'],
+  body: C(`O coreano separa «não quero, não faço» de «não consigo», e tem uma forma própria para proibir.
 
-O português resolve a negação com uma palavra e deixa o contexto decidir qual sentido você quis dizer. "Não comi", "não consigo comer", "não é assim": três frases de sequência, o mesmo "não" nas três, e nada no texto que diga qual delas você escreveu. O coreano não trabalha assim. Tem três negadores, e nenhum é substituto de outro: {an} nega o fato, {mot} nega a capacidade, {ji an-da} nega a validade do que se está afirmando. A escolha entre eles é semântica, não de registro. Escolher o errado não produz uma frase estranha; produz outra afirmação, e num texto bíblico isso é outra teologia.
+## O não simples
 
-- **{an}** nega a ação. {sarang-i an meokneunda}, "a pessoa não come". É a negação simples, a mais comum, e a única das três que não diz nada sobre o motivo.
-- **{mot}** nega a capacidade. {sarang-i mot meokneunda}, "a pessoa não consegue comer". Não é "não quero" e não é "não vou": é "não consigo". E o coreano não diz por quê, porque o motivo pode ser o corpo, o dinheiro, a circunstância ou a vontade, e {mot} é o mesmo nas quatro.
-- **{ji an-da}** nega o fato. {geuneun jeokda jeokji an-da}, "isso não é assim". É a mais polida e a mais difícil, porque não nega a ação: recusa o conteúdo do que foi dito.
+{안} (an) vem logo antes do verbo: {안 가요} (an gayo) «não vou». Nos verbos de nome + {하다} (hada), ele entra no meio: {공부 안 해요} (gongbu an haeyo) «não estudo».
 
-O mesmo verbo com as três mostra por que a escolha importa teologicamente. Em "não acredito", o português deixa em aberto se você não acredita, se não consegue acreditar ou se não é para crer. O coreano obriga a decidir: {naneun an mitneunda} é "eu não credo"; {naneun mot mitneunda} é "eu não posso crer"; {naneun mitji an-da} é "não é que eu creia". São três afirmações diferentes escritas com o mesmo "não" em português.
+## Não conseguir
 
-## A posição: antes na forma plana, dentro na polida
+{못} (mot) também vem antes do verbo e diz que não é possível: {못 가요} (mot gayo) «não posso ir».
 
-O coreano nega **antes** do verbo, como o mandarim. Na forma plana é uma palavra colada ao começo do verbo: {sarang-i an meokda}, {naneun mot mitda}. Na forma polida a negação entra dentro do verbo, colada à raiz e antes das terminações: {sarang-i meokneunda}, {naneun motneunda}. É o mesmo mecanismo das partículas: a forma muda com a polidez. Quem traduz literalmente do português acaba colando {an} ao verbo na frase polida e escreve uma forma que ninguém usa.
+## A forma longa
 
-{mot} faz exatamente o mesmo que {an}, posição por posição. E {ji an-da} é a exceção que confirma a regra: como termina em -da, é uma palavra inteira e fica **depois** do verbo nas duas formas, {mitji an-da} e {mitji an-neunda}. A regra prática: se a negação é {-da}, ela vai depois; se não é, ela vai antes na forma plana e para dentro na polida.
+{-지 않다} (-ji anta) tem o mesmo sentido de {안}, num tom mais de escrita: {가지 않아요} (gaji anayo) «não vou». Com {못}, a forma longa é {-지 못하다} (-ji motada): {가지 못해요} (gaji motaeyo) «não posso ir».
 
-A amarração com as outras duas línguas do projeto aparece aqui. Em mandarim, a negação é uma partícula colada antes do verbo e não muda de lugar: {wǒ bù chī}, com {méi} para o passado e para a existência. No japonês, a negação vem **depois** do verbo e o verbo assume a forma negativa. No coreano a negação vem antes, como no mandarim, mas ganha uma segunda vida: dentro do verbo na forma polida. São três posições diferentes para o mesmo conceito.
+## Não existir, não ser
 
-## A ligação: {do}, também não, e a negativa dupla
+O contrário de {있다} (itda) é {없다} (eopda): {물이 없어요} (muri eopseoyo) «não há água». O contrário de {이다} (ida) é {아니다} (anida): {책이 아니에요} (chaegi anieyo) «não é um livro».
 
-{d o} é partícula como as outras: cola-se à palavra que modifica. E numa frase negativa, {do} vem **antes** de {an}, não depois: {naneun-do an meokneunda}, "eu também não como". Quem escreve do jeito português, deixando o "também" para o fim, produz uma frase que o ouvinte coreano entende ao contrário: em coreano a ordem é fixa e {do} antes da negativa é construção, não opção.
+## Proibir
 
-O segundo par é {an} seguido de {mot}, e é a prova de que a ligação é obrigatória: "não só ... mas também não". Em coreano são duas negativas encostadas, {an} ... {mot}, e o ouvinte entende as duas como um bloco só. Nenhuma das duas tem sentido sozinha nessa frase, e nenhuma pode ser traduzida separadamente. Traduzir {an} por "não" e {mot} por "não" outra vez produz em português um "não" duplo que não existe.
-
-## Negar um substantivo exige verbo
-
-Em português se nega um substantivo com um adjetivo: "não é livro", "não são verdade". Em coreano isso não existe, porque a negação é sempre verbal: não há um "não" que caia sobre a coisa. Nega-se o verbo que está por baixo do substantivo, e há duas portas. A primeira é o verbo de identidade, {ida}: {chaeg-eun anida}, "não é livro". Repare que a frase tem sujeito: o "não" é um verbo e, como verbo, recebe partícula de sujeito como {i} ou {gwa}. A segunda é {eun mu}, a forma de "não haver": {chaegi eun mu itda}, "não há livro", literalmente "livro não tem lugar".
-
-{eun mu} é o análogo do {méi} do mandarim. Em mandarim {méi} nega a existência; em coreano {eun mu} nega a existência, e a construção se faz pelo substantivo seguido do verbo de haver. Mesmo campo semântico, mesmo tipo de verso, palavras diferentes porque cada língua monta a frase por dentro.
-
-E o versículo que fecha a lição é o teste. Em João 1:5, "a luz brilha nas trevas, e as trevas não a venceram", a negação vem no fim do versículo e recai sobre "vencer": {bichida}, brilhar, contra {ikida}, vencer. A palavra das trevas é {eodum}. Se o tradutor escreve {an} onde o texto era recusa de fato, ou {mot} onde era só ausência de vitória, ele fortalece um versículo de luz fraca em um versículo de luz vitoriosa. A escolha da negativa não é detalhe de estilo: é a escolha do que o versículo afirma.
-`),
+{-지 마세요} (-ji maseyo) pede que não se faça: {가지 마세요} (gaji maseyo) «não vá, por favor».`),
   vocab: [
-    V('an', '안', 'não; negação simples da ação, antes do verbo'),
-    V('mot', '못', 'não conseguir; negação de capacidade, antes do verbo'),
-    V('ji an-da', '지 않다', 'não fazer; não ser; recusa de um fato, depois do verbo'),
-    V('an mot', '안 ... 못', 'não só ... mas também não (negativa dupla)'),
-    V('do', '도', 'também; partícula que vem antes da negativa'),
-    V('eun mu', '없음', 'não haver; não existir'),
-    V('mol da', '못하다', 'não poder; não ser possível'),
-    V('ji mot ha da', '지 못하다', 'não poder ser; não ser possível'),
-    V('ida', '이다', 'ser; estar (verbo de identidade)'),
-    V('naneun', '나는', 'eu (sujeito, forma polida)'),
-    V('mitda', '믿다', 'crer; acreditar'),
-    V('bichida', '비치다', 'brilhar; resplandecer'),
-    V('ikida', '이기다', 'vencer; sobrepor-se a'),
-    V('eodum', '어둠', 'trevas; escuridão'),
+    V('안', '안', 'não'),
+    V('못', '못', 'não poder'),
+    V('않다', '않다', 'não (forma longa)'),
+    V('못하다', '못하다', 'não conseguir'),
+    V('없다', '없다', 'não haver, não ter'),
+    V('아니다', '아니다', 'não ser'),
+    V('두려워하다', '두려워하다', 'temer'),
+    V('자랑하다', '자랑하다', 'gabar-se'),
+    V('울다', '울다', 'chorar'),
+    V('말다', '말다', 'não fazer (em proibição)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'As três negativas não são sinônimos: {an} nega o fato, {mot} nega a capacidade, {ji an-da} nega a validade do que se afirma. Trocar uma por outra muda a afirmação.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{an} e {mot} vêm antes do verbo na forma plana e entram dentro do verbo na forma polida: {an meokda} vira {meokneunda}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{ji an-da} termina em -da e por isso fica depois do verbo nas duas formas: {mitji an-da}, {mitji an-neunda}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Numa frase negativa, {do} vem antes de {an}: {naneun-do an meokneunda}, "eu também não como". A ordem é fixa.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Negar um substantivo exige verbo: {anida} para identidade, {eun mu itda} para existência. Não existe um "não" que caia sobre a coisa.',
-      ),
-    },
+    { n: '1', text: T('{안} nega; {못} diz que não é possível.') },
+    { n: '2', text: T('{있다} nega-se com {없다}, e {이다} com {아니다}.') },
+    { n: '3', text: T('Para proibir, use {-지 마세요}, não {안}.') },
   ],
   notes: [
-    {
-      label: T('O motivo não é escolhido por você'),
-      text: T(
-        '{mot} diz que a ação não acontece, e nada mais. Ele não distingue "não quero" de "não posso" de "não vou" — o coreano deixa essa distinção para o contexto e para a frase seguinte. Por isso {mot} é a palavra errada quando o que se quer negar é a escolha.',
-      ),
-    },
-    {
-      label: T('O "não" coreano é sempre verbo'),
-      text: T(
-        'Em coreano a negação é um verbo e, como tal, recebe partícula de sujeito: {chaeg-eun anida} tem sujeito, porque {anida} é uma forma verbal. Em português "não é livro" é um adjetivo e não tem sujeito gramatical. É a diferença entre negar e qualificar.',
-      ),
-    },
+    { label: T('A proibição na KRV'), text: T('A Bíblia antiga usa {말라} (malla), do mesmo verbo {말다} (malda) que está em {마세요} (maseyo): {두려워 말라} (duryeowo malla) «não temas» (Isaías 41.10). Falando com alguém hoje, seria {두려워하지 마세요} (duryeowohaji maseyo).') },
   ],
   examples: [
-    {
-      text: '안 먹습니다',
-      gloss: T('an meokneunda — não como; a negação simples, dentro do verbo'),
-    },
-    {
-      text: '못 먹습니다',
-      gloss: T('mot meokneunda — não consigo comer; incapacidade, não recusa'),
-    },
-    {
-      text: '먹지 않습니다',
-      gloss: T('meokji an-neunda — não é que eu coma; a recusa do fato, depois do verbo'),
-    },
-    {
-      text: '나도 안 먹습니다',
-      gloss: T('naneun-do an meokneunda — eu também não como; {do} antes da negativa'),
-    },
-    {
-      text: '책이 아닙니다',
-      gloss: T('chaegi an-i-neunda — não é um livro; a negação como verbo'),
-    },
+    { text: '저는 오늘 학교에 안 가요.', translit: 'jeoneun oneul hakgyoe an gayo.', gloss: T('Hoje não vou à escola.') },
+    { text: '두려워 말라 내가 너와 함께 함이니라', translit: 'duryeowo malla naega neowa hamkke haminira', gloss: T('Não temas, pois eu estou contigo.') },
+    { text: '사랑은 자랑하지 아니하며', translit: 'sarangeun jaranghaji anihamyeo', gloss: T('O amor não se gaba.') },
+    { text: '울지 마세요.', translit: 'ulji maseyo.', gloss: T('Não chore.') },
   ],
   tables: [
-    {
-      caption: T('As três negativas lado a lado'),
-      head: [T('Negador'), T('O que nega'), T('Frase'), T('O que não é')],
-      rows: [
-        [
-          T('{an}'),
-          T('o fato da ação'),
-          T('{naneun an mitneunda}'),
-          T('não é recusa nem incapacidade'),
-        ],
-        [
-          T('{mot}'),
-          T('a capacidade'),
-          T('{naneun mot mitneunda}'),
-          T('não é "não quero" nem "não vou"'),
-        ],
-        [
-          T('{ji an-da}'),
-          T('a validade do que se diz'),
-          T('{naneun mitji an-da}'),
-          T('não nega a ação, nega o fato'),
-        ],
-      ],
-    },
-    {
-      caption: T('A posição da negação em cada forma'),
-      head: [T('Negador'), T('Forma plana'), T('Forma polida'), T('Onde está')],
-      rows: [
-        [
-          T('{an}'),
-          T('{an meokda}'),
-          T('{meokneunda}'),
-          T('antes do verbo plano, dentro no polido'),
-        ],
-        [
-          T('{mot}'),
-          T('{mot mitda}'),
-          T('{motneunda}'),
-          T('antes do verbo plano, dentro no polido'),
-        ],
-        [
-          T('{ji an-da}'),
-          T('{mitji an-da}'),
-          T('{mitji an-neunda}'),
-          T('depois do verbo nas duas formas'),
-        ],
-      ],
-    },
-    {
-      caption: T('Onde a negação se coloca em cada língua do projeto'),
-      head: [T('Língua'), T('Onde a negativa entra'), T('Troca de lugar'), T('Lição')],
-      rows: [
-        [
-          T('mandarim'),
-          T('antes do verbo, como partícula'),
-          T('não'),
-          T('lição 9, com {méi} no passado'),
-        ],
-        [T('japonês'), T('depois do verbo, na forma negativa'), T('não'), T('lição 7')],
-        [
-          T('coreano'),
-          T('antes do verbo plano, dentro no polido'),
-          T('sim, com a polidez'),
-          T('esta lição'),
-        ],
-      ],
-    },
+    { caption: T('Cinco maneiras de negar'), head: [T('Ideia'), T('Forma curta'), T('Forma longa')], rows: [[T('não vou'), '안 가요 (an gayo)', '가지 않아요 (gaji anayo)'], [T('não posso ir'), '못 가요 (mot gayo)', '가지 못해요 (gaji motaeyo)'], [T('não há'), '없어요 (eopseoyo)', T('não há')], [T('não é um livro'), '책이 아니에요 (chaegi anieyo)', T('não há')], [T('não vá!'), T('não há'), '가지 마세요 (gaji maseyo)']] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em coreano, "não consigo comer" — qual negador você usa?'),
-    options: [T('{an}'), T('{mot}'), T('{ji an-da}'), T('{eun mu}')],
-    answer: 1,
-  },
+  exercise: { kind: 'choose', prompt: T('«Não posso ir» (é impossível para mim) é:'), options: [T('안 가요'), T('가지 마세요'), T('못 가요')], answer: 2, explanation: T('{못} (mot) diz que não é possível. {안 가요} (an gayo) só nega, e {가지 마세요} (gaji maseyo) proíbe.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete a recusa de fato "não é assim": geun-neun jeok-da jeok-ji ____'),
-      answer: '않다',
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o negador ao que ele nega'),
-      pairs: [
-        { a: T('{an}'), b: T('o fato da ação') },
-        { a: T('{mot}'), b: T('a capacidade') },
-        { a: T('{ji an-da}'), b: T('a validade do que se diz') },
-        { a: T('{eun mu}'), b: T('a existência') },
-        { a: T('{do}'), b: T('também; vem antes da negativa') },
-      ],
-      answer: [0, 1, 2, 3, 4],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Numa frase negativa em coreano, onde fica a partícula {do}?'),
-      options: [
-        T('depois de {an}'),
-        T('antes de {an}'),
-        T('colada ao substantivo, longe da negativa'),
-        T('sempre no fim da frase'),
-      ],
-      answer: 1,
-    },
+    { kind: 'fill', prompt: T('Escreva o contrário de {있어요} (isseoyo), numa palavra: 물이 ___. («Não há água.»)'), answer: '없어요', hint: T('O verbo do dicionário é {없다} (eopda).'), explanation: T('{있다} (itda) tem um contrário próprio, {없다} (eopda), com {-어요} (-eoyo) no presente.') },
+    { kind: 'choose', prompt: T('Onde entra {안} (an) em {기도해요} (gidohaeyo) «oro»?'), options: [T('기도해요 안'), T('기도해 안 요'), T('기도 안 해요')], answer: 2, explanation: T('Nos verbos de nome + {하다} (hada), {안} (an) fica entre o nome e {하다} (hada).') },
+    { kind: 'match', prompt: T('Ligue a frase ao sentido.'), pairs: [{ a: '안 먹어요', b: T('não como') }, { a: '못 먹어요', b: T('não consigo comer') }, { a: '먹지 마세요', b: T('não coma') }, { a: '빵이 아니에요', b: T('não é pão') }], answer: [0, 1, 2, 3], explanation: T('Cada negação tem seu uso: negar, dizer que é impossível, proibir e dizer que não é.') },
   ],
 };

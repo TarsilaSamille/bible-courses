@@ -2,107 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  title: T('Past-tense verbs'),
-  subtitle: T('كَتَبَ: roots and personal suffixes'),
-  section: T('The verb'),
-  body: C(`## The triconsonantal root
+  title: T('The article: sun and moon letters'),
+  subtitle: T('الشَّمْس، الْقَمَر'),
+  section: T('Letters and sounds'),
+  bibleRef: ['JHN.1.5', 'GEN.1.1', 'PSA.23.1'],
+  body: C(`Arabic has a single article: {ال} (al). It serves masculine and feminine, singular and plural, and is written attached to the word: {بَيْت} (bayt) "house", {الْبَيْت} (al-bayt) "the house".
 
-Every Arabic verb grows from a root of three consonants, and the root carries the meaning. {ك-ت-ب} means write; {ق-و-ل} say; {خ-ل-ق} create. The root is not a word: it is a pattern of three consonants into which vowels and suffixes are fitted. That is why two verbs from the same root are recognisable even when they share no shape at all.
+## Moon letters
 
-## The past
+Before half of the letters the {ل} is heard. These are the moon letters, after {الْقَمَر} (al-qamar) "the moon".
 
-The past is formed by adding vowels and a person suffix. Compare {كَتَبَ} (he), {كَتَبَتْ} (she), {كَتَبْتَ} (you), {كَتَبْتُ} (I), {كَتَبْنَا} (we) and {كَتَبُوا} (they). The ending {وا} marks the masculine plural, {نا} the common plural. An ending in {ت} is either the second person or the third feminine — context tells them apart.
+## Sun letters
 
-## Epenthetic vowels
+Before the other half the {ل} is written but not said: the next letter doubles in its place. These are the sun letters, after {الشَّمْس} (ash-shams) "the sun". So too {النُّور} (an-nūr) "the light" and {الرَّبّ} (ar-rabb) "the Lord". Notice the shadda: it warns you.
 
-The past vowels are not arbitrary: {كَتَبَ} carries {ا} after the first consonant, and the second consonant takes {ـَ}. In roots whose last consonant is weak, {ـِ} appears beneath it: {قَالَ}. This rule is what lets you tell a triconsonantal root from a weak one, the subject of lesson 8.
+They are the letters said with the tip of the tongue, close to l itself. The tongue is already there and moves straight on.
 
-## Tense in the sentence
+## The a that drops
 
-In Genesis 1:3, {وَقَالَ اللهُ: لِيَكُنْ نُورٌ}, the structure is a past verb followed by a jussive order. The perfect of {ق-و-ل} narrated; {لِيَكُنْ} commands. The verb {خَلَقَ} comes next, and it is the form a plain translation renders as "there was light" — generic Portuguese hides the distinction Arabic keeps.
+After a vowel, the a of the article is not pronounced: {فِي الْبَيْتِ} (fī l-bayti) "in the house", {وَالنُّور} (wa-n-nūr) "and the light". The spelling keeps its alif.
 
-## Reading criterion
+## "A" is not said
 
-When you meet a verb in the text, first strip out the three-consonant root, then identify the person suffix, and only then read the tense. The root is what makes dictionary lookup possible.`),
+There is no indefinite article. The final n plays that part: {كِتَابٌ} (kitābun) "a book", {الْكِتَاب} (al-kitāb) "the book". The article and the final n do not appear together.`),
   vocab: [
-    V('كَتَبَ', 'كتب', 'he wrote'),
-    V('كَتَبَتْ', 'كتب', 'she wrote'),
-    V('كَتَبْتَ', 'كتب', 'you wrote'),
-    V('كَتَبْتُ', 'كتب', 'I wrote'),
-    V('كَتَبْنَا', 'كتب', 'we wrote'),
-    V('كَتَبُوا', 'كتب', 'they wrote'),
-    V('قَالَ', 'قال', 'he said'),
-    V('خَلَقَ', 'خلق', 'he created'),
-    V('آمَنَ', 'آمن', 'he believed'),
-    V('أَنَا', 'أنا', 'I'),
-    V('أَنْتَ', 'أنت', 'you'),
-    V('نَحْنُ', 'نحن', 'we'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete: ___ كَتَبَ (he wrote).'),
-    answer: 'هُوَ',
-    hint: T('Third-person masculine pronoun.'),
-  },
-  exercises: [
-    {
-      kind: 'match',
-      prompt: T('Match person and form.'),
-      pairs: [
-        { a: T('I'), b: T('كتبتُ') },
-        { a: T('we'), b: T('كتبنا') },
-        { a: T('she'), b: T('كتبت') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which root means write?'),
-      options: [T('q-w-l'), T('k-t-b'), T('kh-l-q'), T('ʾ-m-n')],
-      answer: 1,
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {وَقَالَ اللهُ}, what is the function of اللهُ?'),
-      options: [T('object'), T('subject'), T('adverb'), T('numeral')],
-      answer: 1,
-    },
+    V('شَمْس', 'شمس', '(shams) sun'),
+    V('قَمَر', 'قمر', '(qamar) moon'),
+    V('نُور', 'نور', '(nūr) light'),
+    V('ظُلْمَة', 'ظلمة', '(ẓulma) darkness'),
+    V('بَدْء', 'بدء', '(badʾ) beginning'),
+    V('حَيَاة', 'حياة', '(ḥayāh) life'),
+    V('سَمَاء', 'سماء', '(samāʾ) heaven, sky'),
+    V('أَرْض', 'أرض', '(arḍ) earth'),
+    V('وَ', 'و', '(wa) and'),
+    V('الله', 'الله', '(Allāh) God'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('The root carries lexical meaning; it does not stand alone as a functioning word.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'The perfect normally takes a personal suffix; the 3rd m. ending -a is context-sensitive.',
-      ),
-    },
-    { n: '3', text: T('Past negation can be {لَمْ} + jussive, as in {لَمْ يَكْتُبْ}.') },
+    { n: '1', text: T('Moon letter: say al-. Sun letter: the l turns into the next letter.') },
+    { n: '2', text: T('The article is written the same way each time, {ال}, attached to the word.') },
+    { n: '3', text: T('After a vowel, the initial a of the article drops in speech.') },
   ],
   notes: [
-    {
-      label: T('Word order'),
-      text: T('Verb-subject-object order is typical, but the subject may move.'),
-    },
+    { label: T('The name of God'), text: T('{الله} (Allāh) has a form of its own: the l is double and the next vowel is long, though its alif is not written. It is the word "God" in the Arabic Bible, from Genesis 1:1 on.') },
   ],
   examples: [
-    { text: 'قَالَ اللهُ', gloss: T('allāhu qāla — God said') },
-    { text: 'آمَنْتُ بِالله', gloss: T('āmantu billāh — I believed in God') },
-    { text: 'لِيَكُنْ نُورٌ', gloss: T('li-yakun nūr — let there be light') },
+    { text: 'وَالنُّورُ يُضِيءُ فِي الظُّلْمَةِ', translit: 'wa-n-nūru yuḍīʾu fī ẓ-ẓulmati', gloss: T('And the light shines in the darkness.') },
+    { text: 'فِي الْبَدْءِ', translit: 'fī l-badʾi', gloss: T('In the beginning.') },
+    { text: 'الشَّمْسُ وَالْقَمَرُ', translit: 'ash-shamsu wa-l-qamaru', gloss: T('The sun and the moon.') },
   ],
   tables: [
-    {
-      caption: T('Paradigm of كتب'),
-      head: [T('Person'), T('Singular'), T('Plural')],
-      rows: [
-        ['1.ª', 'كَتَبْتُ', 'كَتَبْنَا'],
-        ['2.ª m.', 'كَتَبْتَ', 'كَتَبْتُمْ'],
-        ['2.ª f.', 'كَتَبْتِ', 'كَتَبْتُنَّ'],
-        ['3.ª m.', 'كَتَبَ', 'كَتَبُوا'],
-        ['3.ª f.', 'كَتَبَتْ', 'كَتَبْنَ'],
-      ],
-    },
+    { caption: T('The two halves of the alphabet'), head: [T('Group'), T('Letters'), T('Examples')], rows: [[T('sun'), 'ت ث د ذ ر ز س ش ص ض ط ظ ل ن', 'الشَّمْس (ash-shams)'], [T('sun'), 'د', 'الدَّم (ad-dam)'], [T('sun'), 'س', 'السَّلَام (as-salām)'], [T('moon'), 'ا ب ج ح خ ع غ ف ق ك م ه و ي', 'الْقَمَر (al-qamar)'], [T('moon'), 'ح', 'الْحَيَاة (al-ḥayāh)'], [T('moon'), 'ا', 'الْأَرْض (al-arḍ)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you read {السَّمَاء}?'), options: [T('al-samāʾ'), T('as-samāʾ'), T('samāʾ-al')], answer: 1, explanation: T('{س} is a sun letter: the l is not heard and the s doubles.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Add the article to {بَيْت} ("the house"): ___'), answer: 'البيت', hint: T('The article is attached, making one word.'), explanation: T('{ب} is a moon letter, and the l is heard: {الْبَيْت}, al-bayt.') },
+    { kind: 'choose', prompt: T('In which word is the l of the article heard?'), options: [T('النُّور'), T('الْقَمَر'), T('الرَّبّ')], answer: 1, explanation: T('{ق} is a moon letter. {ن} and {ر} are sun letters and carry shadda.') },
+    { kind: 'match', prompt: T('Match the word with its reading.'), pairs: [{ a: 'النُّور', b: 'an-nūr' }, { a: 'السَّلَام', b: 'as-salām' }, { a: 'الدَّم', b: 'ad-dam' }, { a: 'الْحَيَاة', b: 'al-ḥayāh' }], answer: [0, 1, 2, 3], explanation: T('Only before {ح}, a moon letter, does the l still sound.') },
   ],
 };

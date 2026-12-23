@@ -2,196 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
+  title: T('Hangul: letters that form blocks'),
+  subtitle: T('나무, 바다, 하늘'),
   section: T('Writing'),
-  title: T('Syllable blocks: hangul, hanja, and the particles that make the text readable'),
-  subtitle: T(
-    'Every square is one syllable with a fixed anatomy, the vowel is never missing, and the particles shift with the last consonant',
-  ),
-  body: C(`## One square, one syllable
+  bibleRef: ['JHN.1.6', 'JHN.10.11'],
+  body: C(`Hangul is the Korean alphabet. The letters do not stand in a row: they join into blocks, and each block is one syllable. {나무} (namu) "tree" has two blocks: {나} (na) and {무} (mu).
 
-Korean is agglutinative: a word is a stack of pieces, and each piece is a particle glued to the one before it. And it is written in syllable blocks. Each block is a square that stands for exactly one syllable, not less and not more. A reader of Portuguese opens a page of Korean and sees a wall of squares; what they do not yet know is that every square has the same anatomy, always the same, and that the anatomy is read before the word.
+## What is in each block
 
-The block has three positions, and the reading order is always this one. At the top left, optionally, an initial consonant (g, k, n, s). In the centre and to the right, the vowel (a, eo, u, i), obligatory and without exception. At the bottom, optionally, a final consonant (k, l, m, p). The initial consonant sounds before the vowel and the final consonant sounds after it, which is why you read the block top to bottom and left to right. A block with initial, vowel and final is guk, "country": three positions filled, three sounds. A block with nothing but a vowel is "a": one position, one sound. And there is no third possibility.
+Every block has a consonant at the start and a vowel. Many also have a consonant at the bottom: {산} (san) "mountain" is {ㅅ} (s) + {ㅏ} (a) + {ㄴ} (n).
 
-## An alphabet, not an ideogram
+## Where the vowel goes
 
-Hangul was invented in 1443, under King Sejong and with scholars of the court, and that fact settles everything that follows. It is not an ideogram: it is an alphabetic writing system. Every letter stands for a sound, exactly as in Latin, and not for a meaning. An ideogram stands for things; a letter stands for sounds. A reader of Portuguese arrives at Korean with the habit that the written sign *is* the word, and hangul breaks that habit on the first day of reading.
+An upright vowel, such as {ㅏ} (a), {ㅓ} (eo) and {ㅣ} (i), goes to the right of the consonant. A flat vowel, such as {ㅗ} (o), {ㅜ} (u) and {ㅡ} (eu), goes under it: {소} (so) "ox, cow".
 
-The comparison that ties the three languages of this project together: Japanese needs two systems, kana and kanji, and neither one alone writes the whole of Japanese. Korean also needs two, hangul and hanja, but hangul alone already writes everything that is spoken. Hanja is Korean written in Chinese characters, still used in proper names and in learned words; hangul is colloquial Korean. Just as katakana is register in Japanese, hanja is register in Korean. The 1917 Korean translation, the first one in Korean, is almost entirely hanja; the current one is hangul, with hanja only where it needs them.
+## Two new vowels
 
-## The vowel is not optional
+{ㅓ} (eo) is a single vowel, between the "o" of "song" and the "u" of "sun". {ㅡ} (eu) is also a single vowel: say "oo" with the lips spread, not rounded.
 
-This is the detail that ties Korean, Mandarin and Japanese together, and the point where almost every beginner stumbles. Mandarin has syllables that end in a consonant alone: ba, bei, a sound that stops abruptly, with no vowel at all. Korean has no such thing. No Korean syllable ends in a consonant without a vowel. The final consonant lives at the bottom of the block, but always after a vowel. It is a coda, not a final sound.
+## The circle
 
-The practical consequence: someone coming from Mandarin looks for the "final sound" and cannot find it, because what they have is a sound that in Japanese would have been swallowed inside a kanji. And someone writing Korean never has to choose between two forms for the same syllable, because a vowelless syllable never exists to collide with another.
-
-## The particles and the word order
-
-The central hook of Korean is the particles, and without them a Korean text is a sequence of squares with no relation among themselves. {eun} and {neun} mark the topic, the matter the sentence is about, which is not necessarily the subject. {i} and {gwa} mark the subject: {sarang} with {i} or {gwa} is the person functioning as subject. {eul} and {reul} mark the direct object. {e} is destination, place or time; {eseo} is origin, "starting from".
-
-The choice between the two members of each pair is mechanical and admits no taste: what counts is the last consonant of the word. A word with a final consonant takes the hard form, {eun}, {i}, {eul}. A word ending in a vowel takes the soft form, {neun}, {gwa}, {reul}. guk ends in k and therefore takes {eun}; nara ends in a and therefore takes {neun}. Getting this wrong is the beginner's commonest mistake and the most visible one, because the listener expects the other pronunciation and cannot make out what you meant.
-
-And the order is object, verb, subject: {naneun yeohaeneul sseumnida}, "I read a book", with the object before the verb and the subject before the object. Anyone translating word for word from Portuguese builds subject, verb, object and produces a sentence that sounds translated. The particles are what save you: they declare the function of each piece even when the position lies.
-
-The 1917 Korean translation is all hanja, and the current one is hangul. In John 1:1, "in the beginning was the Word", the Word appears as a noun, and in modern Korean every noun that is the subject takes {i} or {gwa}. Portuguese has no such particle: in "the Word" and in "I read" the noun is treated the same way. A Korean translation of John 1 carries a mark that the Portuguese one does not, and that mark is telling you what the sentence did to the word.
-`),
+At the start of the block, {ㅇ} has no sound; it only fills the place of the consonant: {아이} (ai) "child". At the bottom it sounds like the "ng" of "song": {강} (gang) "river".`),
   vocab: [
-    V('eun', '은', 'topic after a word with a final consonant (eun)'),
-    V('neun', '는', 'topic after a word ending in a vowel (neun)'),
-    V('i', '이', 'subject after a word with a final consonant (i)'),
-    V('gwa', '가', 'subject after a word ending in a vowel (gwa)'),
-    V('eul', '을', 'direct object after a word with a final consonant (eul)'),
-    V('reul', '를', 'direct object after a word ending in a vowel (reul)'),
-    V('e', '에', 'destination, place or time (e)'),
-    V('eseo', '에서', 'origin; starting from (eseo)'),
-    V('sarang', '사람', 'person; human being (sarang)'),
+    V('나무', '나무', 'tree'),
+    V('바다', '바다', 'sea'),
+    V('산', '산', 'mountain'),
+    V('강', '강', 'river'),
+    V('하늘', '하늘', 'sky, heaven'),
+    V('아이', '아이', 'child'),
+    V('나라', '나라', 'country, kingdom'),
+    V('아버지', '아버지', 'father'),
+    V('어머니', '어머니', 'mother'),
+    V('이름', '이름', 'name'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Every block is one syllable: optional initial consonant, obligatory vowel, optional final consonant.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'No Korean syllable lacks a vowel. Mandarin has them — and that is why a learner coming from there looks for a sound that is not there.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        "{eun} {neun} is topic, {i} {gwa} is subject and {eul} {reul} is direct object: the hard or soft form depends only on the word's last consonant.",
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        "{e} is destination, place or time; {eseo} is origin. Swapping the two is the beginner's commonest mistake.",
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'The order is object – verb – subject, the reverse of Portuguese. The particles declare the function, so the position can lie.',
-      ),
-    },
+    { n: '1', text: T('One block is one syllable: consonant + vowel, with or without a consonant at the bottom.') },
+    { n: '2', text: T('An upright vowel goes to the right; a flat vowel goes underneath.') },
+    { n: '3', text: T('{ㅇ} is silent at the start of the block and sounds "ng" at the bottom.') },
   ],
   notes: [
-    {
-      label: T('An alphabet on one side, an ideogram on the other'),
-      text: T(
-        'Hangul was invented in 1443 and each of its letters stands for a sound; a kanji stands for a thing. Korean needs both, hangul and hanja, the way Japanese needs kana and kanji — but hangul alone already writes everything that is spoken.',
-      ),
-    },
-    {
-      label: T('A Korean noun carries a particle'),
-      text: T(
-        'In modern Korean a noun takes {i} or {gwa} when it is the subject. In John 1:1 the Word appears as a noun and therefore takes a particle; Portuguese has no mark at all. A translator who does not know the system loses the information in the transposition.',
-      ),
-    },
+    { label: T('One more stroke'), text: T('A second short stroke on the vowel adds a "y" before it: {ㅏ} (a) becomes {ㅑ} (ya), {ㅓ} (eo) becomes {ㅕ} (yeo), {ㅗ} (o) becomes {ㅛ} (yo), {ㅜ} (u) becomes {ㅠ} (yu).') },
   ],
   examples: [
-    { text: '한국어', gloss: T('han-gu-geo — Korean; three blocks, three syllables') },
-    { text: '사람이', gloss: T('sarang-i — the person (subject after a consonant: 이)') },
-    { text: '학교에', gloss: T('hak-gyo-e — to school (destination: 에)') },
-    { text: '집에서', gloss: T('jib-e-seo — from home (origin: 에서)') },
+    { text: '나는 선한 목자라', translit: 'naneun seonhan mokjara', gloss: T('I am the good shepherd.') },
+    { text: '이름은 요한이라', translit: 'ireumeun yohanira', gloss: T('The name is John.') },
+    { text: '우리 아버지', translit: 'uri abeoji', gloss: T('Our father.') },
   ],
   tables: [
-    {
-      caption: T('The anatomy of the block, read top to bottom'),
-      head: [
-        T('Position in the square'),
-        T('Element'),
-        T('Mandatory'),
-        T('Typical sounds'),
-        T('Symbols'),
-      ],
-      rows: [
-        [
-          T('top left'),
-          T('initial consonant'),
-          T('no'),
-          T('g, k, n, s, j'),
-          T('{ㄱ} {ㄴ} {ㄷ} {ㄹ} {ㅁ} {ㅂ} {ㅅ} {ㅇ} {ㅈ}'),
-        ],
-        [
-          T('centre and right'),
-          T('vowel'),
-          T('yes, always'),
-          T('a, eo, u, i, o'),
-          T('{ㅏ} {ㅓ} {ㅜ} {ㅣ} {ㅗ}'),
-        ],
-        [
-          T('bottom'),
-          T('final consonant'),
-          T('no'),
-          T('k, l, m, p, t'),
-          T('{ㄱ} {ㄴ} {ㄷ} {ㄹ} {ㅁ} {ㅂ}'),
-        ],
-        [
-          T('the whole square'),
-          T('one syllable'),
-          T('it is the unit of reading'),
-          T('never two syllables'),
-          T('{가} {국} {한}'),
-        ],
-      ],
-    },
-    {
-      caption: T('The particle shifts with the last consonant of the word'),
-      head: [
-        T('Word (romanisation)'),
-        T('Last letter'),
-        T('Has a final consonant'),
-        T('Topic'),
-        T('Subject'),
-        T('Object'),
-      ],
-      rows: [
-        [T('guk'), T('k'), T('yes'), T('{eun}'), T('{i}'), T('{eul}')],
-        [T('bang'), T('ng'), T('yes'), T('{eun}'), T('{i}'), T('{eul}')],
-        [T('mul'), T('l'), T('yes'), T('{eun}'), T('{i}'), T('{eul}')],
-        [T('sarang'), T('ng'), T('yes'), T('{eun}'), T('{i}'), T('{eul}')],
-        [T('nara'), T('a'), T('no'), T('{neun}'), T('{gwa}'), T('{reul}')],
-        [T('cha'), T('a'), T('no'), T('{neun}'), T('{gwa}'), T('{reul}')],
-      ],
-    },
+    { caption: T('The plain consonants'), head: [T('Letter'), T('Sound'), T('Word')], rows: [['ㄱ', 'g, k', '강 (gang)'], ['ㄴ', 'n', '나무 (namu)'], ['ㄷ', 'd, t', '다리 (dari)'], ['ㄹ', 'r, l', '나라 (nara)'], ['ㅁ', 'm', '물 (mul)'], ['ㅂ', 'b, p', '바다 (bada)'], ['ㅅ', 's', '산 (san)'], ['ㅇ', T('silent, ng'), '아이 (ai)'], ['ㅈ', 'j', '자리 (jari)'], ['ㅎ', 'h', '하늘 (haneul)']] },
+    { caption: T('The ten basic vowels'), head: [T('Plain'), T('With one more stroke')], rows: [['ㅏ (a)', 'ㅑ (ya)'], ['ㅓ (eo)', 'ㅕ (yeo)'], ['ㅗ (o)', 'ㅛ (yo)'], ['ㅜ (u)', 'ㅠ (yu)'], ['ㅡ (eu)', T('none')], ['ㅣ (i)', T('none')]] },
   ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('The word guk ends in a consonant. Which subject particle does it take?'),
-    options: [T('{i}'), T('{gwa}'), T('{eun}'), T('{reul}')],
-    answer: 0,
-  },
+  exercise: { kind: 'choose', prompt: T('How many syllables does {아버지} "father" have?'), options: [T('two'), T('three'), T('six')], answer: 1, explanation: T('Each block is one syllable, and {아버지} (abeoji) has three blocks.') },
   exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete "the person" as subject, after a consonant: 사람____'),
-      answer: '이',
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the particle to its function'),
-      pairs: [
-        { a: T('{eun}'), b: T('topic after a final consonant') },
-        { a: T('{neun}'), b: T('topic after a vowel') },
-        { a: T('{e}'), b: T('destination, place or time') },
-        { a: T('{eseo}'), b: T('origin; starting from') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which of these statements about the Korean block is true?'),
-      options: [
-        T('every Korean syllable has a vowel'),
-        T('there are syllables ending in a consonant alone'),
-        T('hangul is an ideogram'),
-        T('hanja is colloquial Korean'),
-      ],
-      answer: 0,
-    },
+    { kind: 'fill', prompt: T('Write in Hangul the word read "nara", meaning "country": ___'), answer: '나라', hint: T('There are two blocks, both with {ㅏ} (a) on the right.'), explanation: T('{ㄴ} (n) + {ㅏ} (a) makes the first block and {ㄹ} (r) + {ㅏ} (a) makes the second.') },
+    { kind: 'choose', prompt: T('In {강} "river", what sound does {ㅇ} have?'), options: [T('none'), T('ng'), T('o')], answer: 1, explanation: T('The circle is at the bottom, at the end of the syllable, and there it sounds "ng": {강} (gang).') },
+    { kind: 'match', prompt: T('Match the block with its reading.'), pairs: [{ a: '너', b: 'neo' }, { a: '노', b: 'no' }, { a: '누', b: 'nu' }, { a: '느', b: 'neu' }], answer: [0, 1, 2, 3], explanation: T('The consonant is the same; only the vowel changes.') },
   ],
 };

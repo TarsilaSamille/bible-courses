@@ -2,118 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  title: T('Verbos débiles'),
-  subtitle: T('Raíces con و، ي o ا'),
-  section: T('El verbo'),
-  body: C(`## Qué hace que una raíz sea débil
+  title: T('Los tres casos del nombre'),
+  subtitle: T('النُّورُ، النُّورَ، النُّورِ'),
+  section: T('El nombre y la frase'),
+  bibleRef: ['GEN.1.4-5', 'JHN.1.5'],
+  body: C(`La última vocal del nombre muestra su papel en la frase. Esto se llama caso, y son tres.
 
-Una raíz fuerte tiene tres consonantes. Una raíz débil tiene {و} o {ي} como consonante media o final, y eso cambia la forma del paradigma: una de las consonantes desaparece en algunos tiempos y reaparece en otros. Reconocer la clase por el paradigma es más seguro que intentar adivinar por la raíz.
+## Final u: quien actúa
 
-## La raíz hueca
+El nominativo termina en u. Es el caso del sujeto y, en la frase sin verbo, también de lo que se dice de él: {النُّورُ} (an-nūru) «la luz», cuando actúa.
 
-{ق-و-ل} es hueca porque la {و} media desaparece: en el perfecto se convierte en {قَالَ}, en el futuro {سَيَقُولُ}. La {و} reaparece justo donde la raíz necesita apoyo y se va donde la terminación ya trae la vocal. Compara {يَقُولُ} con {قَالَ} y el patrón queda claro.
+## Final a: lo que recibe la acción
 
-## La raíz defectiva
+El acusativo termina en a. Es el caso del objeto: en {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) «Dios vio la luz», la luz es lo que se ve. También es el caso de lo que sigue a {كَانَ}, y de muchas expresiones de tiempo.
 
-{د-ع-و} termina en {و} y por eso las formas aparecen como {دَعَا} o {يَدْعُو} — la última letra carga el peso. En {نَسِيَ} y {يَنْسَى} ocurre lo mismo con {ي}. La {ا} del perfecto sustituye a la consonante débil.
+## Final i: después de preposición
 
-## La raíz asimilada
+El genitivo termina en i. Va después de preposición, como {فِي} (fī) «en» o {بَيْنَ} (bayna) «entre»: {بَيْنَ النُّورِ} (bayna n-nūri) «entre la luz». Va también después de otro nombre, con el sentido de «de», tema de la próxima lección.
 
-{و-ج-د} es asimilada: la {و} inicial aparece en el perfecto, como en {وَجَدَ} «encontró», pero no en el imperfecto, {يَجِدُ}. La raíz pierde una letra en los dos extremos, lo que la deja en un caso intermedio entre fuerte y débil.
+## Con artículo y sin él
 
-## Criterio de lectura
+Con artículo la vocal es simple. Sin artículo lleva n: {كِتَابٌ} (kitābun), {كِتَابًا} (kitāban), {كِتَابٍ} (kitābin). En el acusativo con n se escribe un alif de apoyo, salvo después de {ة} y de {اء}: {كَلِمَةً} (kalimatan), {مَسَاءً} (masāʾan).
 
-Al ver un verbo con menos de tres consonantes, no lo descartes como defectuoso. Enumera las formas que conoces y busca qué consonante reaparece en cada tiempo — el patrón revela la raíz subyacente y su significado.`),
+## En pausa
+
+Al final de la frase, en el habla, la vocal breve y la n de un e in suelen caer. El texto impreso las muestra de todos modos.`),
   vocab: [
-    V('قَالَ', 'قال', 'dijo'),
-    V('يَقُولُ', 'قال', 'dice'),
-    V('قِيلَ', 'قال', 'fue dicho'),
-    V('بَاعَ', 'باع', 'vendió'),
-    V('يَبِيعُ', 'باع', 'vende'),
-    V('دَعَا', 'دعا', 'llamó'),
-    V('يَدْعُو', 'دعا', 'llama'),
-    V('وَجَدَ', 'وجد', 'encontró'),
-    V('يَجِدُ', 'وجد', 'encuentra'),
-    V('نَسِيَ', 'نسي', 'olvidó'),
-    V('يَنْسَى', 'نسي', 'olvida'),
-    V('خَافَ', 'خاف', 'temió'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué raíz produce {قَالَ} y {يَقُولُ}?'),
-    options: [T('q-w-l'), T('d-ʿ-w'), T('w-j-d'), T('n-s-y')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el imperfecto de {بَاعَ}: ___ (vende).'),
-      answer: 'يَبِيعُ',
-      hint: T('Es una raíz hueca.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona raíz y clase.'),
-      pairs: [
-        { a: T('q-w-l'), b: T('hueca') },
-        { a: T('d-ʿ-w'), b: T('defectiva') },
-        { a: T('w-j-d'), b: T('asimilada') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué falta en {يَجِدُ}?'),
-      options: [
-        T('la {و} inicial de la raíz'),
-        T('la {ا} medial'),
-        T('el artículo'),
-        T('el plural'),
-      ],
-      answer: 0,
-    },
+    V('نَهَار', 'نهار', '(nahār) día (la parte clara)'),
+    V('فَصَلَ', 'فصل', '(faṣala) separó'),
+    V('بَيْنَ', 'بين', '(bayna) entre'),
+    V('حَسَن', 'حسن', '(ḥasan) bueno, hermoso'),
+    V('قَرَأَ', 'قرأ', '(qaraʾa) leyó'),
+    V('دَعَا', 'دعا', '(daʿā) llamó'),
+    V('وَجْه', 'وجه', '(wajh) rostro, faz'),
+    V('مَسَاء', 'مساء', '(masāʾ) tarde, anochecer'),
+    V('صَبَاح', 'صباح', '(ṣabāḥ) mañana'),
+    V('مَدِينَة', 'مدينة', '(madīna) ciudad'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('En las huecas, la {ا} del perfecto corresponde a {و} o {ي} del imperfecto.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'En las defectivas, la última letra de la raíz es {و} o {ي}; compara {دَعَا} y {يَدْعُو}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Una forma solo es segura cuando se conoce suficiente paradigma; no fuerces la raíz a partir de una palabra.',
-      ),
-    },
+    { n: '1', text: T('u: sujeto. a: objeto. i: después de preposición o de otro nombre.') },
+    { n: '2', text: T('Con artículo: u, a, i. Sin artículo: un, an, in.') },
+    { n: '3', text: T('El acusativo con n lleva un alif escrito: {كِتَابًا}.') },
   ],
   notes: [
-    {
-      label: T('Raíz'),
-      text: T(
-        'Una misma raíz puede producir sustantivo verbal, participio y pasiva: {قَالَ} → {قَوْل} → {قَائِل} → {مَقُول}.',
-      ),
-    },
+    { label: T('Nombres fuera del cuadro'), text: T('Nombres de persona como {مَرْيَمُ} (maryamu) no llevan n y tienen solo dos formas: {مَرْيَمُ} y {مَرْيَمَ} (maryama). Y el plural femenino en {-āt} usa i también en el acusativo: {السَّمَاوَاتِ} (as-samāwāti) «los cielos», objeto en Génesis 1:1.') },
   ],
   examples: [
-    { text: 'قَالَ الرَّبُّ', gloss: T('dijo el Señor') },
-    { text: 'وَتَدْعُو اسْمَهُ يَسُوعَ', gloss: T('y llamarás su nombre Jesús') },
-    { text: 'لَا تَخَفْ', gloss: T('no temas') },
+    { text: 'وَرَأَى اللهُ النُّورَ أَنَّهُ حَسَنٌ', translit: 'wa-raʾā llāhu n-nūra annahu ḥasanun', gloss: T('Y vio Dios que la luz era buena.') },
+    { text: 'وَفَصَلَ اللهُ بَيْنَ النُّورِ وَالظُّلْمَةِ', translit: 'wa-faṣala llāhu bayna n-nūri wa-ẓ-ẓulmati', gloss: T('Y separó Dios la luz de las tinieblas.') },
+    { text: 'وَدَعَا اللهُ النُّورَ نَهَارًا', translit: 'wa-daʿā llāhu n-nūra nahāran', gloss: T('Y llamó Dios a la luz día.') },
   ],
   tables: [
-    {
-      caption: T('Paradigmas seleccionados'),
-      head: [T('Tipo'), T('Raíz'), T('Perfecto'), T('Imperfecto')],
-      rows: [
-        ['oca', 'ق-و-ل', 'قَالَ', 'يَقُولُ'],
-        ['oca', 'ب-ا-ع', 'بَاعَ', 'يَبِيعُ'],
-        ['defectiva', 'د-ع-و', 'دَعَا', 'يَدْعُو'],
-        ['assimilada', 'و-ج-د', 'وَجَدَ', 'يَجِدُ'],
-      ],
-    },
+    { caption: T('Los casos de {كِتَاب}'), head: [T('Caso'), T('Con artículo'), T('Sin artículo'), T('Papel')], rows: [[T('nominativo'), 'الْكِتَابُ (al-kitābu)', 'كِتَابٌ (kitābun)', T('sujeto')], [T('acusativo'), 'الْكِتَابَ (al-kitāba)', 'كِتَابًا (kitāban)', T('objeto')], [T('genitivo'), 'الْكِتَابِ (al-kitābi)', 'كِتَابٍ (kitābin)', T('después de preposición o nombre')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('En {رَأَى اللهُ النُّورَ}, ¿qué papel tiene {النُّورَ}?'), options: [T('objeto'), T('sujeto'), T('después de preposición')], answer: 0, explanation: T('El final a marca el objeto. El sujeto es {اللهُ}, con final u.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: {قَرَأْتُ ___} («leí un libro»)'), answer: 'كتابا', hint: T('Objeto sin artículo: no olvides la letra de apoyo al final.'), explanation: T('El objeto indefinido termina en {-an}, escrito con alif: {كِتَابًا}.') },
+    { kind: 'choose', prompt: T('¿Cuál es correcto para «en la casa»?'), options: [T('فِي الْبَيْتِ'), T('فِي الْبَيْتُ'), T('فِي الْبَيْتَ')], answer: 0, explanation: T('Después de preposición el nombre va en genitivo, con final i.') },
+    { kind: 'match', prompt: T('Une la forma con el papel.'), pairs: [{ a: 'الْمَلِكُ', b: T('el rey, sujeto') }, { a: 'الْمَلِكَ', b: T('el rey, objeto') }, { a: 'مَلِكًا', b: T('un rey, objeto') }, { a: 'مِنَ الْمَلِكِ', b: T('del rey, origen') }], answer: [0, 1, 2, 3], explanation: T('El artículo dice si es «el» o «un»; la vocal final dice el papel.') },
   ],
 };

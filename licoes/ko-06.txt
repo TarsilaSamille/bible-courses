@@ -1,0 +1,292 @@
+# Também, e, só, cada: {도}, {과/와}, {만}, {마다} | Also, and, only, every: {도}, {과/와}, {만}, {마다} | También, y, solo, cada: {도}, {과/와}, {만}, {마다}
+~ 너희도, 하늘과 땅, 자마다
+@ part
+% JHN.13.34, REV.22.13, JHN.3.16
+<pt
+Algumas partículas não dizem se o nome é sujeito ou objeto. Elas somam, juntam ou limitam.
+
+## Também
+
+{도} (do) quer dizer «também» e toma o lugar de {은/는}, {이/가} e {을/를}: {저도 가요} (jeodo gayo) «eu também vou». Com as outras partículas, ela se soma: {집에서도} (jibeseodo) «em casa também».
+
+## E, entre dois nomes
+
+{과} (gwa) vem depois de consoante e {와} (wa) depois de vogal: {하늘과 땅} (haneulgwa ttang) «céu e terra», {친구와 저} (chinguwa jeo) «o amigo e eu». Repare que aqui a forma com consoante segue uma consoante. Na fala usa-se muito {하고} (hago), igual para todos: {빵하고 물} (ppanghago mul) «pão e água». A mesma partícula quer dizer «com»: {친구와 가요} (chinguwa gayo) «vou com o amigo».
+
+## Só
+
+{만} (man) limita: {물만 마셔요} (mulman masyeoyo) «bebo só água».
+
+## Cada
+
+{마다} (mada) quer dizer «cada, todo»: {날마다} (nalmada) «todo dia», {사람마다} (sarammada) «cada pessoa».
+
+## Só com nomes
+
+{과/와} une nomes. Para unir verbos, continue usando {-고} (-go): {먹고 마셔요} (meokgo masyeoyo) «come e bebe».
+>
+<en
+Some particles do not say whether the noun is subject or object. They add, join or limit.
+
+## Also
+
+{도} (do) means "also" and takes the place of {은/는}, {이/가} and {을/를}: {저도 가요} (jeodo gayo) "I am going too". With the other particles it is added: {집에서도} (jibeseodo) "at home too".
+
+## And, between two nouns
+
+{과} (gwa) comes after a consonant and {와} (wa) after a vowel: {하늘과 땅} (haneulgwa ttang) "heaven and earth", {친구와 저} (chinguwa jeo) "my friend and I". Notice that here the form with a consonant follows a consonant. In speech {하고} (hago) is very common and is the same for all: {빵하고 물} (ppanghago mul) "bread and water". The same particle means "with": {친구와 가요} (chinguwa gayo) "I go with my friend".
+
+## Only
+
+{만} (man) limits: {물만 마셔요} (mulman masyeoyo) "I drink only water".
+
+## Every
+
+{마다} (mada) means "each, every": {날마다} (nalmada) "every day", {사람마다} (sarammada) "each person".
+
+## Only with nouns
+
+{과/와} joins nouns. To join verbs, keep using {-고} (-go): {먹고 마셔요} (meokgo masyeoyo) "eats and drinks".
+>
+<es
+Algunas partículas no dicen si el nombre es sujeto u objeto. Suman, juntan o limitan.
+
+## También
+
+{도} (do) quiere decir «también» y ocupa el lugar de {은/는}, {이/가} y {을/를}: {저도 가요} (jeodo gayo) «yo también voy». Con las otras partículas se suma: {집에서도} (jibeseodo) «en casa también».
+
+## Y, entre dos nombres
+
+{과} (gwa) va tras consonante y {와} (wa) tras vocal: {하늘과 땅} (haneulgwa ttang) «cielo y tierra», {친구와 저} (chinguwa jeo) «el amigo y yo». Fíjate en que aquí la forma con consonante sigue a una consonante. En el habla se usa mucho {하고} (hago), igual para todos: {빵하고 물} (ppanghago mul) «pan y agua». La misma partícula quiere decir «con»: {친구와 가요} (chinguwa gayo) «voy con el amigo».
+
+## Solo
+
+{만} (man) limita: {물만 마셔요} (mulman masyeoyo) «bebo solo agua».
+
+## Cada
+
+{마다} (mada) quiere decir «cada, todo»: {날마다} (nalmada) «todos los días», {사람마다} (sarammada) «cada persona».
+
+## Solo con nombres
+
+{과/와} une nombres. Para unir verbos, sigue usando {-고} (-go): {먹고 마셔요} (meokgo masyeoyo) «come y bebe».
+>
+v 도: também | also, too | también
+v 과: e, com (depois de consoante) | and, with (after a consonant) | y, con (tras consonante)
+v 와: e, com (depois de vogal) | and, with (after a vowel) | y, con (tras vocal)
+v 하고: e, com (na fala) | and, with (in speech) | y, con (en el habla)
+v 만: só | only | solo
+v 마다: cada | each, every | cada
+v 날: dia | day | día
+v 시작: começo | beginning, start | comienzo
+v 나중: depois, o último | later, the last | después, lo último
+v 은혜: graça | grace | gracia
+r {도} substitui {은/는}, {이/가}, {을/를} e se soma às outras. | {도} replaces {은/는}, {이/가}, {을/를} and is added to the others. | {도} sustituye a {은/는}, {이/가}, {을/를} y se suma a las otras.
+r {과} depois de consoante, {와} depois de vogal, entre nomes. | {과} after a consonant, {와} after a vowel, between nouns. | {과} tras consonante, {와} tras vocal, entre nombres.
+r {만} limita; {마다} distribui. | {만} limits; {마다} distributes. | {만} limita; {마다} distribuye.
+n Ordem quando há duas partículas | The order when there are two particles | El orden cuando hay dos partículas :: As partículas de lugar e meio vêm antes de {도} (do) e {만} (man): {땅에서도} (ttangeseodo) «também na terra» (Mateus 6.10), {떡으로만} (tteogeuroman) «só de pão» (Mateus 4.4). | The particles of place and means come before {도} (do) and {만} (man): {땅에서도} (ttangeseodo) "on earth also" (Matthew 6:10), {떡으로만} (tteogeuroman) "by bread alone" (Matthew 4:4). | Las partículas de lugar y medio van antes de {도} (do) y {만} (man): {땅에서도} (ttangeseodo) «también en la tierra» (Mateo 6.10), {떡으로만} (tteogeuroman) «solo de pan» (Mateo 4.4).
+x 너희도 서로 사랑하라 [JHN.13.34] :: neohuido seoro saranghara :: Amai-vos também vós uns aos outros. | You also, love one another. | Amaos también vosotros unos a otros.
+x 처음과 나중이요 시작과 끝이라 [REV.22.13] :: cheoeumgwa najungiyo sijakgwa kkeuchira :: Sou o primeiro e o último, o começo e o fim. | I am the first and the last, the beginning and the end. | Soy el primero y el último, el comienzo y el fin.
+x 저를 믿는 자마다 [JHN.3.16] :: jeoreul minneun jamada :: Todo aquele que nele crê. | Everyone who believes in him. | Todo aquel que cree en él.
+x 저도 날마다 성경을 읽어요. :: jeodo nalmada seonggyeongeul ilgeoyo. :: Eu também leio a Bíblia todos os dias. | I too read the Bible every day. | Yo también leo la Biblia todos los días.
+t As partículas que somam e limitam | The particles that add and limit | Las partículas que suman y limitan
+h Partícula | Particle | Partícula || Sentido | Meaning | Sentido || Depois de consoante | After a consonant | Tras consonante || Depois de vogal | After a vowel | Tras vocal
+- 도 (do) || também | also | también || 물도 (muldo) || 저도 (jeodo)
+- 과/와 || e, com | and, with | y, con || 물과 (mulgwa) || 친구와 (chinguwa)
+- 하고 (hago) || e, com | and, with | y, con || 물하고 (mulhago) || 친구하고 (chinguhago)
+- 만 (man) || só | only | solo || 물만 (mulman) || 저만 (jeoman)
+- 마다 (mada) || cada | every | cada || 날마다 (nalmada) || 나라마다 (naramada)
+? «O amigo e eu» na escrita é: | "My friend and I", in writing, is: | «El amigo y yo», en la escritura, es: :: 친구와 저 ;; 친구과 저 ;; 친구고 저 :: {친구} (chingu) termina em vogal e pede {와} (wa). {-고} (-go) une verbos. | {친구} (chingu) ends in a vowel and takes {와} (wa). {-고} (-go) joins verbs. | {친구} (chingu) termina en vocal y pide {와} (wa). {-고} (-go) une verbos.
+_ Escreva o «eu» humilde com a partícula que quer dizer «também»: ___ 가요. («Eu também vou.») | Write the humble "I" with the particle that means "also": ___ 가요. ("I am going too.") | Escribe el «yo» humilde con la partícula que quiere decir «también»: ___ 가요. («Yo también voy.») :: 저도 :: A partícula toma o lugar de {는} (neun). | The particle takes the place of {는} (neun). | La partícula ocupa el lugar de {는} (neun). :: {도} (do) substitui a partícula de tema: {저는} (jeoneun) passa a {저도} (jeodo). | {도} (do) replaces the topic particle: {저는} (jeoneun) becomes {저도} (jeodo). | {도} (do) sustituye a la partícula de tema: {저는} (jeoneun) pasa a {저도} (jeodo).
+? O que quer dizer {물만 마셔요} (mulman masyeoyo)? | What does {물만 마셔요} (mulman masyeoyo) mean? | ¿Qué quiere decir {물만 마셔요} (mulman masyeoyo)? :: bebe só água | drinks only water | bebe solo agua ;; bebe água também | drinks water too | bebe agua también ;; bebe água todo dia | drinks water every day | bebe agua cada día :: {만} (man) exclui as outras bebidas. | {만} (man) excludes other drinks. | {만} (man) excluye las otras bebidas.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: 친구도 = o amigo também | the friend too | el amigo también ;; 친구만 = só o amigo | only the friend | solo el amigo ;; 친구와 = com o amigo | with the friend | con el amigo ;; 친구마다 = cada amigo | each friend | cada amigo :: O nome não muda; a partícula soma, limita, junta ou distribui. | The noun does not change; the particle adds, limits, joins or distributes. | El nombre no cambia; la partícula suma, limita, junta o distribuye.
+
+# Leitura: 1 Tessalonicenses 5.16-18 | Reading: 1 Thessalonians 5:16-18 | Lectura: 1 Tesalonicenses 5.16-18
+~ 항상 기뻐하라 쉬지 말고 기도하라
+@ leit
+% 1TH.5.16-18
+<pt
+São três ordens curtas e uma explicação. O sujeito não aparece: a ordem já supõe «vocês».
+
+## Versículo 16
+
+{항상 기뻐하라} (hangsang gippeohara) «alegrem-se sempre». {항상} «sempre» vem antes do verbo. {기뻐하라} é {기뻐하다} (gippeohada) «alegrar-se» com o final de ordem {-라} (-ra).
+
+## Versículo 17
+
+{쉬지 말고 기도하라} (swiji malgo gidohara) «orem sem parar». {쉬다} (swida) é «descansar, parar». {-지 말고} (-ji malgo) junta a proibição de {말다} (malda) com {-고} (-go) «e»: «não parem, e orem». O segundo verbo é {기도하다} (gidohada) «orar».
+
+## Versículo 18, a ordem
+
+{범사에 감사하라} (beomsae gamsahara) «deem graças em tudo». {범사} (beomsa) quer dizer «todas as coisas»; {에} (e) mostra em que situação.
+
+## Versículo 18, a razão
+
+{이는} «isto» é o tema e retoma o que foi dito. A frase fecha com {하나님의 뜻이니라} (hananimui tteusinira) «é a vontade de Deus»: {의} (ui) liga Deus a {뜻} (tteut) «vontade», e {이니라} é «ser» no tom solene. No meio está {너희를 향하신} (neohuireul hyanghasin) «dirigida a vocês», que descreve {뜻} (tteut) e leva a marca de respeito {-시-} (-si-), porque a vontade é de Deus.
+>
+<en
+There are three short commands and one explanation. The subject does not appear: the command already implies "you", several people.
+
+## Verse 16
+
+{항상 기뻐하라} (hangsang gippeohara) "rejoice always". {항상} "always" comes before the verb. {기뻐하라} is {기뻐하다} (gippeohada) "rejoice" with the command ending {-라} (-ra).
+
+## Verse 17
+
+{쉬지 말고 기도하라} (swiji malgo gidohara) "pray without stopping". {쉬다} (swida) is "rest, pause". {-지 말고} (-ji malgo) joins the prohibition of {말다} (malda) with {-고} (-go) "and": "do not stop, and pray". The second verb is {기도하다} (gidohada) "pray".
+
+## Verse 18, the command
+
+{범사에 감사하라} (beomsae gamsahara) "give thanks in everything". {범사} (beomsa) means "all things"; {에} (e) shows in what situation.
+
+## Verse 18, the reason
+
+{이는} "this" is the topic and takes up what was said. The sentence closes with {하나님의 뜻이니라} (hananimui tteusinira) "is the will of God": {의} (ui) links God to {뜻} (tteut) "will", and {이니라} is "to be" in the solemn tone. In the middle stands {너희를 향하신} (neohuireul hyanghasin) "directed toward you", which describes {뜻} (tteut) and takes the mark of respect {-시-} (-si-), because the will is God's.
+>
+<es
+Son tres órdenes cortas y una explicación. El sujeto no aparece: la orden ya supone «vosotros».
+
+## Versículo 16
+
+{항상 기뻐하라} (hangsang gippeohara) «alegraos siempre». {항상} «siempre» va antes del verbo. {기뻐하라} es {기뻐하다} (gippeohada) «alegrarse» con el final de orden {-라} (-ra).
+
+## Versículo 17
+
+{쉬지 말고 기도하라} (swiji malgo gidohara) «orad sin parar». {쉬다} (swida) es «descansar, parar». {-지 말고} (-ji malgo) junta la prohibición de {말다} (malda) con {-고} (-go) «y»: «no paréis, y orad». El segundo verbo es {기도하다} (gidohada) «orar».
+
+## Versículo 18, la orden
+
+{범사에 감사하라} (beomsae gamsahara) «dad gracias en todo». {범사} (beomsa) quiere decir «todas las cosas»; {에} (e) muestra en qué situación.
+
+## Versículo 18, la razón
+
+{이는} «esto» es el tema y retoma lo dicho. La frase cierra con {하나님의 뜻이니라} (hananimui tteusinira) «es la voluntad de Dios»: {의} (ui) une a Dios con {뜻} (tteut) «voluntad», e {이니라} es «ser» en el tono solemne. En medio está {너희를 향하신} (neohuireul hyanghasin) «dirigida a vosotros», que describe {뜻} (tteut) y lleva la marca de respeto {-시-} (-si-), porque la voluntad es de Dios.
+>
+v 항상: sempre | always | siempre
+v 기뻐하다: alegrar-se | to rejoice | alegrarse
+v 쉬다: descansar, parar | to rest, to pause | descansar, parar
+v 기도하다: orar | to pray | orar
+v 범사: todas as coisas (literário) | all things (literary) | todas las cosas (literario)
+v 감사하다: agradecer | to give thanks | dar gracias
+v 그리스도: Cristo | Christ | Cristo
+v 안: parte de dentro | inside | parte de dentro
+v 향하다: dirigir-se a | to face, to be directed toward | dirigirse a
+v 뜻: vontade | will | voluntad
+r {-(으)라}: ordem no tom da Bíblia e dos textos escritos. | {-(으)라}: a command in the tone of the Bible and of written texts. | {-(으)라}: orden en el tono de la Biblia y de los textos escritos.
+r {-지 말고} + ordem: «não faça isso, e faça aquilo». | {-지 말고} + command: "do not do this, and do that". | {-지 말고} + orden: «no hagas esto, y haz aquello».
+r {안에서}: «dentro de, em». | {안에서}: "within, in". | {안에서}: «dentro de, en».
+n Como se diria hoje | How it would be said today | Cómo se diría hoy :: A mesma mensagem dita a um grupo: {항상 기뻐하세요. 쉬지 말고 기도하세요. 모든 일에 감사하세요.} (hangsang gippeohaseyo. swiji malgo gidohaseyo. modeun ire gamsahaseyo.) O final {-세요} (-seyo) transforma a ordem em pedido educado. | The same message said to a group: {항상 기뻐하세요. 쉬지 말고 기도하세요. 모든 일에 감사하세요.} (hangsang gippeohaseyo. swiji malgo gidohaseyo. modeun ire gamsahaseyo.) The ending {-세요} (-seyo) turns the command into a polite request. | El mismo mensaje dicho a un grupo: {항상 기뻐하세요. 쉬지 말고 기도하세요. 모든 일에 감사하세요.} (hangsang gippeohaseyo. swiji malgo gidohaseyo. modeun ire gamsahaseyo.) El final {-세요} (-seyo) convierte la orden en petición cortés.
+x 항상 기뻐하라 [1TH.5.16] :: hangsang gippeohara :: Alegrai-vos sempre. | Rejoice always. | Alegraos siempre.
+x 쉬지 말고 기도하라 [1TH.5.17] :: swiji malgo gidohara :: Orai sem parar. | Pray without stopping. | Orad sin parar.
+x 범사에 감사하라 [1TH.5.18] :: beomsae gamsahara :: Dai graças em tudo. | Give thanks in everything. | Dad gracias en todo.
+x 너희를 향하신 하나님의 뜻이니라 [1TH.5.18] :: neohuireul hyanghasin hananimui tteusinira :: É a vontade de Deus para vós. | It is the will of God for you. | Es la voluntad de Dios para vosotros.
+t O versículo 18 em partes | Verse 18 in parts | El versículo 18 por partes
+h Texto | Text | Texto || Partes | Parts | Partes || Sentido | Meaning | Sentido
+- 범사에 (beomsae) || nome + {에} | noun + {에} | nombre + {에} || em tudo | in everything | en todo
+- 감사하라 (gamsahara) || verbo + ordem | verb + command | verbo + orden || dai graças | give thanks | dad gracias
+- 이는 (ineun) || «isto» + tema | "this" + topic | «esto» + tema || isto | this | esto
+- 그리스도 예수 안에서 (geuriseudo yesu aneseo) || nome + «dentro» + {에서} | noun + "inside" + {에서} | nombre + «dentro» + {에서} || em Cristo Jesus | in Christ Jesus | en Cristo Jesús
+- 너희를 향하신 (neohuireul hyanghasin) || objeto + verbo que descreve | object + describing verb | objeto + verbo que describe || dirigida a vós | directed toward you | dirigida a vosotros
+- 하나님의 뜻이니라 (hananimui tteusinira) || dono + nome + «ser» | owner + noun + "to be" | dueño + nombre + «ser» || é a vontade de Deus | is the will of God | es la voluntad de Dios
+? Em {쉬지 말고 기도하라} (swiji malgo gidohara), qual ação é proibida? | In {쉬지 말고 기도하라} (swiji malgo gidohara), which action is forbidden? | En {쉬지 말고 기도하라} (swiji malgo gidohara), ¿qué acción se prohíbe? :: parar | stopping | parar ;; orar | praying | orar ;; agradecer | giving thanks | agradecer :: {-지 말고} (-ji malgo) se junta a {쉬다} (swida) «parar»; {기도하라} (gidohara) é a ordem positiva. | {-지 말고} (-ji malgo) is attached to {쉬다} (swida) "pause"; {기도하라} (gidohara) is the positive command. | {-지 말고} (-ji malgo) se une a {쉬다} (swida) «parar»; {기도하라} (gidohara) es la orden positiva.
+_ Escreva {감사하다} (gamsahada) «agradecer» como ordem no tom da KRV: 범사에 ___. | Write {감사하다} (gamsahada) "give thanks" as a command in the tone of the KRV: 범사에 ___. | Escribe {감사하다} (gamsahada) «agradecer» como orden en el tono de la KRV: 범사에 ___. :: 감사하라 :: Troque {-다} (-da) pelo final de ordem de {기뻐하라} (gippeohara). | Change {-다} (-da) to the command ending of {기뻐하라} (gippeohara). | Cambia {-다} (-da) por el final de orden de {기뻐하라} (gippeohara). :: O final de ordem é {-라} (-ra), junto ao radical {감사하} (gamsaha). | The command ending is {-라} (-ra), attached to the stem {감사하} (gamsaha). | El final de orden es {-라} (-ra), unido a la raíz {감사하} (gamsaha).
+? Por que {향하신} (hyanghasin) tem {시}? | Why does {향하신} (hyanghasin) contain {시}? | ¿Por qué {향하신} (hyanghasin) lleva {시}? :: por respeito a Deus | out of respect for God | por respeto a Dios ;; por respeito a «vocês» | out of respect for "you" | por respeto a «vosotros» ;; para mostrar futuro | to show the future | para mostrar futuro :: A palavra descreve a vontade de Deus, e a honra vai para ele. | The word describes God's will, and the honor goes to him. | La palabra describe la voluntad de Dios, y la honra va para él.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 항상 = sempre | always | siempre ;; 범사 = todas as coisas | all things | todas las cosas ;; 뜻 = vontade | will | voluntad ;; 안 = dentro | inside | dentro :: Neste texto, {안} (an) é o nome «parte de dentro», e não a negação. | In this text {안} (an) is the noun "inside", not the negation. | En este texto {안} (an) es el nombre «parte de dentro», no la negación.
+
+# Todas as partículas e Mateus 5.14-16 | All the particles and Matthew 5:14-16 | Todas las partículas y Mateo 5.14-16
+~ 너희는 세상의 빛이라
+@ leit
+% MAT.5.14, MAT.5.16
+<pt
+Dois versículos de Mateus reúnem quase tudo o que você aprendeu sobre partículas.
+
+## Versículo 14, primeira parte
+
+{너희는 세상의 빛이라} (neohuineun sesangui bichira) «vocês são a luz do mundo». {너희는} é o tema, {세상의} é «do mundo» e {빛이라} é «é luz», com {-라} (-ra) solene.
+
+## Versículo 14, segunda parte
+
+{산위에 있는 동네가 숨기우지 못할 것이요} (sanwie inneun dongnega sumgiuji motal geosiyo) «a cidade que está sobre um monte não pode ficar escondida». {산위에 있는} descreve {동네} (dongne) «cidade, povoado», que é o sujeito, com {가} (ga). {-지 못할} (-ji motal) é a negação de possibilidade.
+
+## Versículo 16
+
+{너희 빛을 사람 앞에 비취게 하여} (neohui bicheul saram ape bichwige hayeo) «fazendo brilhar a luz de vocês diante das pessoas». {빛을} é o objeto; {앞에} é «diante de». {-게 하다} (-ge hada) quer dizer «fazer que». Depois, {너희 착한 행실을 보고} (neohui chakan haengsireul bogo) «vendo as boas obras de vocês». {하늘에 계신 너희 아버지께} (haneure gyesin neohui abeojikke) é «ao Pai de vocês, que está no céu»: {에} para o lugar, {께} para quem recebe a honra. {영광을 돌리게 하라} (yeonggwangeul dollige hara) é «façam que deem glória».
+
+## Um método de leitura
+
+Ache o verbo no fim, depois as partículas e, por último, o que descreve cada nome.
+>
+<en
+Two verses of Matthew bring together almost everything you have learned about particles.
+
+## Verse 14, first part
+
+{너희는 세상의 빛이라} (neohuineun sesangui bichira) "you are the light of the world". {너희는} is the topic, {세상의} is "of the world" and {빛이라} is "is light", with the solemn {-라} (-ra).
+
+## Verse 14, second part
+
+{산위에 있는 동네가 숨기우지 못할 것이요} (sanwie inneun dongnega sumgiuji motal geosiyo) "the town that is on a mountain cannot be hidden". {산위에 있는} describes {동네} (dongne) "town, village", which is the subject, with {가} (ga). {-지 못할} (-ji motal) is the negation of possibility.
+
+## Verse 16
+
+{너희 빛을 사람 앞에 비취게 하여} (neohui bicheul saram ape bichwige hayeo) "making your light shine before people". {빛을} is the object; {앞에} is "before, in front of". {-게 하다} (-ge hada) means "make, cause to". Then {너희 착한 행실을 보고} (neohui chakan haengsireul bogo) "seeing your good deeds". {하늘에 계신 너희 아버지께} (haneure gyesin neohui abeojikke) is "to your Father who is in heaven": {에} for the place, {께} for the one who receives the honor. {영광을 돌리게 하라} (yeonggwangeul dollige hara) is "make them give glory".
+
+## A way of reading
+
+Find the verb at the end, then the particles and, last, what describes each noun.
+>
+<es
+Dos versículos de Mateo reúnen casi todo lo que has aprendido sobre las partículas.
+
+## Versículo 14, primera parte
+
+{너희는 세상의 빛이라} (neohuineun sesangui bichira) «vosotros sois la luz del mundo». {너희는} es el tema, {세상의} es «del mundo» y {빛이라} es «es luz», con {-라} (-ra) solemne.
+
+## Versículo 14, segunda parte
+
+{산위에 있는 동네가 숨기우지 못할 것이요} (sanwie inneun dongnega sumgiuji motal geosiyo) «la ciudad que está sobre un monte no puede quedar escondida». {산위에 있는} describe {동네} (dongne) «ciudad, aldea», que es el sujeto, con {가} (ga). {-지 못할} (-ji motal) es la negación de posibilidad.
+
+## Versículo 16
+
+{너희 빛을 사람 앞에 비취게 하여} (neohui bicheul saram ape bichwige hayeo) «haciendo brillar vuestra luz delante de la gente». {빛을} es el objeto; {앞에} es «delante de». {-게 하다} (-ge hada) quiere decir «hacer que». Después, {너희 착한 행실을 보고} (neohui chakan haengsireul bogo) «viendo vuestras buenas obras». {하늘에 계신 너희 아버지께} (haneure gyesin neohui abeojikke) es «a vuestro Padre que está en el cielo»: {에} para el lugar, {께} para quien recibe la honra. {영광을 돌리게 하라} (yeonggwangeul dollige hara) es «haced que den gloria».
+
+## Un método de lectura
+
+Busca el verbo al final, después las partículas y, por último, lo que describe cada nombre.
+>
+v 앞: frente | front | frente, parte delantera
+v 비취다: brilhar, iluminar (grafia antiga) | to shine (old spelling) | brillar, alumbrar (grafía antigua)
+v 착하다: ser bom, bondoso | to be good, kind | ser bueno, bondadoso
+v 행실: conduta, obras | conduct, deeds | conducta, obras
+v 영광: glória | glory | gloria
+v 돌리다: dar, devolver | to give, to return | dar, devolver
+v 숨기다: esconder | to hide | esconder
+v 위: em cima, parte de cima | top, above | encima, parte de arriba
+v 동네: povoado | village, town | aldea
+v 등불: lâmpada, luz de lamparina | lamp, lamplight | lámpara, luz de candil
+r Verbo primeiro: ele está no fim da frase. | Verb first: it is at the end of the sentence. | El verbo primero: está al final de la frase.
+r Depois as partículas: elas dão o papel de cada nome. | Then the particles: they give the role of each noun. | Después las partículas: dan el papel de cada nombre.
+r {-게 하다}: fazer que algo aconteça. | {-게 하다}: make something happen. | {-게 하다}: hacer que algo pase.
+n «Ser» e «estar» de Deus | God's "being" somewhere | El «estar» de Dios :: Em {하늘에 계신 아버지} (haneure gyesin abeoji) «Pai que está no céu», usa-se {계시다} (gyesida), a forma de respeito de {있다} (itda). É assim que começa o Pai-Nosso em Mateus 6.9: {하늘에 계신 우리 아버지여} (haneure gyesin uri abeojiyeo). | In {하늘에 계신 아버지} (haneure gyesin abeoji) "Father who is in heaven", {계시다} (gyesida) is used, the respectful form of {있다} (itda). This is how the Lord's Prayer begins in Matthew 6:9: {하늘에 계신 우리 아버지여} (haneure gyesin uri abeojiyeo). | En {하늘에 계신 아버지} (haneure gyesin abeoji) «Padre que está en el cielo» se usa {계시다} (gyesida), la forma de respeto de {있다} (itda). Así empieza el Padrenuestro en Mateo 6.9: {하늘에 계신 우리 아버지여} (haneure gyesin uri abeojiyeo).
+x 너희는 세상의 빛이라 [MAT.5.14] :: neohuineun sesangui bichira :: Vós sois a luz do mundo. | You are the light of the world. | Vosotros sois la luz del mundo.
+x 너희 빛을 사람 앞에 비취게 하여 [MAT.5.16] :: neohui bicheul saram ape bichwige hayeo :: Fazendo brilhar a vossa luz diante das pessoas. | Making your light shine before people. | Haciendo brillar vuestra luz delante de la gente.
+x 하늘에 계신 너희 아버지께 영광을 돌리게 하라 [MAT.5.16] :: haneure gyesin neohui abeojikke yeonggwangeul dollige hara :: Fazei que deem glória ao vosso Pai que está no céu. | Make them give glory to your Father who is in heaven. | Haced que den gloria a vuestro Padre que está en el cielo.
+t As partículas reunidas | The particles together | Las partículas reunidas
+h Partícula | Particle | Partícula || Função | Function | Función || Exemplo | Example | Ejemplo
+- 은/는 || tema, contraste | topic, contrast | tema, contraste || 너희는 (neohuineun)
+- 이/가 || sujeito | subject | sujeto || 동네가 (dongnega)
+- 을/를 || objeto | object | objeto || 빛을 (bicheul)
+- 의 (ui) || dono | owner | dueño || 세상의 (sesangui)
+- 에 (e) || lugar, destino, tempo | place, destination, time | lugar, destino, tiempo || 하늘에 (haneure)
+- 에서 (eseo) || lugar da ação, origem | place of action, origin | lugar de la acción, origen || 집에서 (jibeseo)
+- 에게, 한테 (ege, hante) || a alguém | to someone | a alguien || 친구에게 (chinguege)
+- 께 (kke) || a alguém, com respeito | to someone, respectful | a alguien, con respeto || 아버지께 (abeojikke)
+- 께서 (kkeseo) || sujeito, com respeito | subject, respectful | sujeto, con respeto || 예수께서 (yesukkeseo)
+- (으)로 || rumo, meio | direction, means | rumbo, medio || 길로 (gillo)
+- 부터, 까지 (buteo, kkaji) || desde, até | from, until | desde, hasta || 지금부터 (jigeumbuteo)
+- 과/와, 하고 (gwa/wa, hago) || e, com | and, with | y, con || 하늘과 땅 (haneulgwa ttang)
+- 도, 만, 마다 (do, man, mada) || também, só, cada | also, only, every | también, solo, cada || 너희도 (neohuido)
+? Em {아버지께 영광을 돌리다} (abeojikke yeonggwangeul dollida), quem recebe a glória? | In {아버지께 영광을 돌리다} (abeojikke yeonggwangeul dollida), who receives the glory? | En {아버지께 영광을 돌리다} (abeojikke yeonggwangeul dollida), ¿quién recibe la gloria? :: o Pai | the Father | el Padre ;; as pessoas | the people | las personas ;; não se diz | it is not said | no se dice :: {께} (kke) marca, com respeito, a pessoa a quem algo é dado. | {께} (kke) marks, with respect, the person to whom something is given. | {께} (kke) marca, con respeto, a la persona a quien se da algo.
+_ Escreva «luz» com a partícula de objeto, como no versículo 16: 너희 ___ 사람 앞에 비취게 하여. | Write "light" with the object particle, as in verse 16: 너희 ___ 사람 앞에 비취게 하여. | Escribe «luz» con la partícula de objeto, como en el versículo 16: 너희 ___ 사람 앞에 비취게 하여. :: 빛을 :: O nome é {빛} (bit), com consoante final. | The noun is {빛} (bit), with a final consonant. | El nombre es {빛} (bit), con consonante final. :: Depois de consoante, o objeto leva {을} (eul): {빛을} (bicheul). | After a consonant, the object takes {을} (eul): {빛을} (bicheul). | Tras consonante, el objeto lleva {을} (eul): {빛을} (bicheul).
+? Em {산위에 있는 동네가} (sanwie inneun dongnega), qual é o sujeito? | In {산위에 있는 동네가} (sanwie inneun dongnega), what is the subject? | En {산위에 있는 동네가} (sanwie inneun dongnega), ¿cuál es el sujeto? :: 동네 ;; 산 ;; 위 :: {가} está em {동네} (dongne); {산위에 있는} só descreve onde a cidade fica. | {가} is on {동네} (dongne); {산위에 있는} only describes where the town is. | {가} está en {동네} (dongne); {산위에 있는} solo describe dónde está la ciudad.
+& Ligue a palavra à função da sua partícula. | Match the word with the function of its particle. | Une la palabra con la función de su partícula. :: 너희는 = tema | topic | tema ;; 빛을 = objeto | object | objeto ;; 세상의 = dono | owner | dueño ;; 하늘에 = lugar | place | lugar :: Com as partículas na mão, a frase se abre peça por peça. | With the particles in hand, the sentence opens up piece by piece. | Con las partículas en la mano, la frase se abre pieza por pieza.

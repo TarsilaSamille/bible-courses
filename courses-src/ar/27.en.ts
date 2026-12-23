@@ -2,177 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 27,
-  title: T('The three voices of the verb'),
-  subtitle: T('فَعَلَ، يَفْعَلُ، سَيَفْعَلُ'),
-  section: T('Verbs'),
-  body: C(`## Three voices, not three tenses
+  title: T('Who, which and questions'),
+  subtitle: T('الَّذِي، مَنْ، هَلْ، أَيْنَ'),
+  section: T('The small words'),
+  bibleRef: ['GEN.3.9', 'JHN.18.38', 'JHN.21.16', 'JHN.20.2', 'PHP.4.13'],
+  body: C(`To attach a description to a noun, Arabic uses a word that agrees with it.
 
-The Arabic verb has three principal shapes, and what they mark is not time but aspect. **The perfect presents the event as a whole; the imperfect presents it as going on; the future presents it as coming.**
+## {الَّذِي} and company
 
-{كَتَبَ} is perfect and means "he wrote", but it can also mean "he wrote and that was the end of it": the perfect doubles the effect. {يَكْتُبُ} is imperfect and means "he writes", in the sense that the process is under way, and it is the shape Portuguese would render as present or as future, depending on context. {سَيَكْتُبُ} is future and is recognised by the {سَـ} prefix welded to the imperfect.
+{الَّذِي} (alladhī) is "who, which" for a masculine, {الَّتِي} (allatī) for a feminine, {الَّذِينَ} (alladhīna) for several men. {الرَّجُلُ الَّذِي جَاءَ} (ar-rajulu lladhī jāʾa) "the man who came".
 
-The consequence for reading is serious. Anyone who renders {كَتَبَ} as "was writing" is wrong; anyone who renders {يَكْتُبُ} as "wrote" is wrong; and anyone who renders {يَكْتُبُ} as "writes" is right without knowing why, because the rightness came from aspect and not from tense.
+When it goes with a noun, that noun is definite. On its own it means "the one who", as in John 15:5. With an indefinite noun, the sentence follows directly: {رَجُلٌ جَاءَ} (rajulun jāʾa) "a man who came".
 
-## The past has three vowels, and that is the secret
+## The pronoun that returns
 
-The perfect does not vocalise in only one way. {كَتَبَ} is {فَعَلَ}, with {a} in the first and last position. {عِلِمَ} is {فَعِلَ}, with {i} in the first and {a} in the last. {نَصَرَ} is {فَعُلَ}, with {u} in the first and {a} in the last.
+If the noun is the object of the sentence that follows, a pronoun usually recalls it: {الْكِتَابُ الَّذِي كَتَبْتُهُ} (al-kitābu lladhī katabtuhu) "the book that I wrote", word for word "the book which I wrote it".
 
-Those vowels are not accident. They **class the root**, and the class decides which prepositions the verb takes and how its verbal noun is built. A verb of the {فَعِلَ} class tends to govern {بِـ} or {لِـ}; one of the {فَعُلَ} class tends to govern {لِـ}; and those of the {فَعَلَ} class, which are the majority, use almost no particle at all. {كَتَبَ} takes none, {عِلِمَ} takes {بِـ}, {نَصَرَ} takes {لِـ}.
+## {مَنْ} and {مَا}
 
-The verbal noun follows the same logic: {مَفْعَل} for {فَعَلَ}, {مَفْعِلَة} for {فَعِلَ} and {مَفْعُولَة} for {فَعُلَ}. {عِلْم} comes from {عِلِمَ} and {نَظَرٌ} comes from {نَصَرَ}. Anyone who knows the vocal class of a root knows the verbal noun before opening the dictionary.
+{مَنْ} (man) is "who, the one who"; {مَا} (mā) is "what, that which". They serve to link and to ask.
 
-## The short form
+## Asking
 
-And there is a fourth shape, commoner than the other three, and it is not a conjugated shape at all. It is the imperfect or the jussive without the person suffixes.
+A yes-or-no question begins with {هَلْ} (hal) or with attached {أَ} (a): {هَلْ تُحِبُّنِي؟} (hal tuḥibbunī?), {أَتُحِبُّنِي؟} (a-tuḥibbunī?) "do you love me?". The word order does not change.
 
-{اُكْتُبْ} is the command. {أَنْ يُكْتَبَ} is "let it be written". {لَنْ يُهْلِكَ} is "it shall not be destroyed". In all three the person disappears, and the disappearance is the information: a shape that does not inflect is not judging anyone, it is asserting something in general.
-
-That is why proverbs and sayings use this shape. A proverb that says "man writes" does not inflect, because the proverb does not count people, and the short form settles that without needing a pronoun.
-
-The historical origin of the short form is the final {ا} of the perfect, which fell away over time: {فَعَلَ} became {فَعَلْ} and then {فَعَل}. A reader of an ancient text meets both in the same manuscript, and the presence of a person suffix is what says which one is in use.
-
-## Reading criterion
-
-In {وَقَالَ اللهُ: لِيَكُنْ نُورٌ، فَكَانَ نُورٌ} there are three voices in one clause. {وَقَالَ} is perfect and narrates a finished action. {لِيَكُنْ} is jussive preceded by {لِـ}, and the {لِـ} here is neither possession nor destination: it is purpose, "let there be". {فَكَانَ} is perfect again, and it restates the event as a result.
-
-A five-word clause with two voices and a purpose, and the rendering "and God said, let there be light, and there was light" gets all three right because it read the shapes rather than an earlier translation.`),
+Other questions: {مَاذَا} (mādhā) "what?", {لِمَاذَا} (li-mādhā) "why?", {أَيْنَ} (ayna) "where?", {مَتَى} (matā) "when?", {كَيْفَ} (kayfa) "how?". The question mark is turned round: {؟}.`),
   vocab: [
-    V('كَتَبَ', 'كتب', 'he wrote'),
-    V('يَكْتُبُ', 'كتب', 'he writes'),
-    V('سَيَكْتُبُ', 'كتب', 'he will write'),
-    V('اُكْتُبْ', 'كتب', 'write!'),
-    V('عِلِمَ', 'علم', 'he knew; he learned'),
-    V('نَصَرَ', 'نصر', 'he looked'),
-    V('وَقَالَ', 'قال', 'he said'),
-    V('لِيَكُنْ', 'كان', 'let there be'),
-    V('نُورٌ', 'نور', 'light'),
-    V('فَعَلَ', 'فعل', 'the perfect pattern'),
-    V('مَفْعَل', 'فعل', 'a verbal-noun pattern'),
-    V('مَفْعِلَة', 'فعل', 'a verbal-noun pattern'),
-    V('مَفْعُولَة', 'فعل', 'a verbal-noun pattern'),
-    V('كَانَ', 'كان', 'he was'),
-    V('يَفْعَلُ', 'فعل', 'the imperfect pattern'),
-    V('سَـ', 'س', 'the prefix of the future'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which shape is the future?'),
-    options: [T('كَتَبَ'), T('يَكْتُبُ'), T('سَيَكْتُبُ'), T('اُكْتُبْ')],
-    answer: 2,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the perfect pattern of the i class: {عِلِمَ} follows ___ـِعِلَ.'),
-      answer: 'فَ',
-      hint: T('It is the {فَعِلَ} pattern.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match pattern and example.'),
-      pairs: [
-        { a: T('فَعَلَ'), b: T('كَتَبَ') },
-        { a: T('فَعِلَ'), b: T('عِلِمَ') },
-        { a: T('فَعُلَ'), b: T('نَصَرَ') },
-        { a: T('فَعَلْ'), b: T('اُكْتُبْ') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('What does the short form drop?'),
-      options: [T('The person'), T('The root'), T('The past'), T('The vowel')],
-      answer: 0,
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {لِيَكُنْ نُورٌ}, what use is {لِـ} in?'),
-      options: [T('Possession'), T('Destination'), T('Purpose'), T('Origin')],
-      answer: 2,
-    },
+    V('الَّذِي', 'الذي', '(alladhī) who, which'),
+    V('الَّتِي', 'التي', '(allatī) who, which (feminine)'),
+    V('مَنْ', 'من', '(man) who'),
+    V('مَاذَا', 'ماذا', '(mādhā) what?'),
+    V('هَلْ', 'هل', '(hal) (opens a yes-or-no question)'),
+    V('أَيْنَ', 'أين', '(ayna) where?'),
+    V('مَتَى', 'متى', '(matā) when?'),
+    V('كَيْفَ', 'كيف', '(kayfa) how?'),
+    V('أَحَبَّ', 'أحب', '(aḥabba) he loved'),
+    V('قَوَّى', 'قوى', '(qawwā) he strengthened'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('**Arabic has three voices, not three tenses: perfect, imperfect and future.**'),
-    },
-    {
-      n: '2',
-      text: T('The perfect presents the event as whole; the imperfect presents it as going on.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'The third vowel of the perfect ({ـَ}, {ـِ}, {ـُ}) classes the root and predicts which prepositions the verb takes.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'The future is {سَـ} plus the imperfect, and the command is the imperfect with no prefix.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'The short form is the imperfect or jussive without a person suffix, and it appears after {أَنْ}, {لَنْ} and the {لِـ} of purpose.',
-      ),
-    },
+    { n: '1', text: T('{الَّذِي} goes with a definite noun, not an indefinite one, and agrees with it.') },
+    { n: '2', text: T('The object is usually recalled by a pronoun: {الْكِتَابُ الَّذِي كَتَبْتُهُ}.') },
+    { n: '3', text: T('Yes or no: {هَلْ} or {أَ} at the start, with no change of order.') },
   ],
   notes: [
-    {
-      label: T('One root, three voices'),
-      text: T(
-        '{كَتَبَ}, {يَكْتُبُ} and {سَيَكْتُبُ} have the same three consonants, and the vowels change place. What changes in the root is nothing, and what carries the sense is the ending. It is the same logic as the broken plural, which is why the two systems understand each other.',
-      ),
-    },
-    {
-      label: T('Why the short form shows up in sayings'),
-      text: T(
-        'A proverb does not inflect because it does not count people. The short form settles that without a pronoun, and that is why an ancient text sometimes has {فَعَلَ} with a suffix and sometimes has the bare shape, with no change of sense at all.',
-      ),
-    },
+    { label: T('Two uses of {مَا}'), text: T('Before a past verb, {مَا} can be "not" or "what". In John 19:22, {مَا كَتَبْتُ} (mā katabtu) is "what I have written", because the sentence goes on with another verb.') },
   ],
   examples: [
-    { text: 'وَقَالَ', gloss: T('he said; perfect') },
-    { text: 'لِيَكُنْ نُورٌ', gloss: T('let there be light; jussive after {لِـ}') },
-    { text: 'فَكَانَ نُورٌ', gloss: T('and there was light; perfect') },
-    { text: 'كَتَبَ', gloss: T('he wrote; perfect') },
-    { text: 'يَكْتُبُ', gloss: T('he writes; imperfect') },
-    { text: 'سَيَكْتُبُ', gloss: T('he will write; future') },
-    { text: 'اُكْتُبْ', gloss: T('write!; command') },
-    { text: 'عِلِمَ', gloss: T('he knew; the i class') },
-    { text: 'نَصَرَ', gloss: T('he looked; the u class') },
+    { text: 'أَيْنَ أَنْتَ؟', translit: 'ayna anta?', gloss: T('Where are you?') },
+    { text: 'مَا هُوَ الْحَقُّ؟', translit: 'mā huwa l-ḥaqqu?', gloss: T('What is truth?') },
+    { text: 'أَتُحِبُّنِي؟', translit: 'a-tuḥibbunī?', gloss: T('Do you love me?') },
+    { text: 'فِي الْمَسِيحِ الَّذِي يُقَوِّينِي', translit: 'fī l-masīḥi lladhī yuqawwīnī', gloss: T('In Christ, who strengthens me.') },
   ],
   tables: [
-    {
-      caption: T('The three voices and the short form'),
-      head: [T('Shape'), T('Pattern'), T('What it asserts'), T('Example')],
-      rows: [
-        [T('perfect'), 'فَعَلَ', T('the event whole'), 'كَتَبَ'],
-        [T('imperfect'), 'يَفْعَلُ', T('the event going on'), 'يَكْتُبُ'],
-        [T('future'), 'سَيَفْعَلُ', T('the event to come'), 'سَيَكْتُبُ'],
-        [T('command'), 'اُفْعُلْ', T('an order'), 'اُكْتُبْ'],
-      ],
-    },
-    {
-      caption: T('The three vocal classes'),
-      head: [T('Class'), T('Perfect'), T('Verb'), T('Usual particle'), T('Verbal noun')],
-      rows: [
-        [T('weak a'), 'فَعَلَ', 'كَتَبَ', T('none'), 'مَفْعَل'],
-        [T('weak i'), 'فَعِلَ', 'عِلِمَ', 'بـ', 'مَفْعِلَة'],
-        [T('weak u'), 'فَعُلَ', 'نَصَرَ', 'لـ', 'مَفْعُولَة'],
-      ],
-    },
-    {
-      caption: T('The short form and where it appears'),
-      head: [T('Context'), T('Long form'), T('Short form'), T('Gloss')],
-      rows: [
-        [T('command'), 'اُكْتُبْ', 'اُكْتُبْ', T('write!')],
-        [T('after {أَنْ}'), 'أَنْ يَكْتُبَ', 'أَنْ يُكْتَبَ', T('let it be written')],
-        [T('after {لَنْ}'), 'لَنْ يَكْتُبَ', 'لَنْ يُكْتَبَ', T('it shall not be written')],
-        [T('in sayings'), 'كَتَبَ الرَّجُلُ', 'كَتَبَ', T('man writes')],
-      ],
-    },
+    { caption: T('The question words'), head: [T('Word'), T('Meaning'), T('Example')], rows: [['مَنْ (man)', T('who?'), 'مَنْ أَنْتَ (man anta)'], ['مَا (mā)', T('what is?'), 'مَا هذَا (mā hādhā)'], ['مَاذَا (mādhā)', T('what?'), 'مَاذَا فَعَلْتَ (mādhā faʿalta)'], ['أَيْنَ (ayna)', T('where?'), 'أَيْنَ الْبَيْتُ (ayna l-baytu)'], ['مَتَى (matā)', T('when?'), 'مَتَى جِئْتَ (matā jiʾta)'], ['كَيْفَ (kayfa)', T('how?'), 'كَيْفَ عَرَفْتَ (kayfa ʿarafta)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you say "a man who came"?'), options: [T('رَجُلٌ جَاءَ'), T('رَجُلٌ الَّذِي جَاءَ'), T('الرَّجُلُ الَّذِي جَاءَ')], answer: 0, explanation: T('After an indefinite noun {الَّذِي} is not used. The third option is "the man who came".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "___ أَنْتَ؟" ("where are you?")'), answer: ['أين', 'اين'], hint: T('It is God\'s question to Adam.'), explanation: T('{أَيْنَ} asks about place; the verb "to be" does not appear.') },
+    { kind: 'choose', prompt: T('In {الْكِتَابُ الَّذِي كَتَبْتُهُ}, what does the {-hu} on the verb refer to?'), options: [T('the book'), T('the writer'), T('the reader')], answer: 0, explanation: T('The pronoun recalls the object, "book", which came first.') },
+    { kind: 'match', prompt: T('Match the question word with its meaning.'), pairs: [{ a: 'مَنْ', b: T('who?') }, { a: 'مَتَى', b: T('when?') }, { a: 'كَيْفَ', b: T('how?') }, { a: 'لِمَاذَا', b: T('why?') }], answer: [0, 1, 2, 3], explanation: T('{لِمَاذَا} is {لِ} "for" plus {مَاذَا} "what".') },
   ],
 };

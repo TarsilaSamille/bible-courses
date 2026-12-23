@@ -2,108 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
-  title: T('Derived forms II–X'),
-  subtitle: T('Roots forming action, intensity, and reflexion'),
-  section: T('The verb'),
-  body: C(`## One root, many verbs
+  title: T('Pronouns and the sentence without "to be"'),
+  subtitle: T('اللهُ مَحَبَّةٌ'),
+  section: T('Noun and sentence'),
+  bibleRef: ['1JN.4.8', 'JHN.15.5', 'MAT.5.14', 'JHN.10.30'],
+  body: C(`In the present, Arabic does not use the verb "to be". Put the subject, put what is said about it, and the sentence is ready: {اللهُ مَحَبَّةٌ} (Allāhu maḥabbatun) "God is love", word for word "God love".
 
-The same triconsonantal root can generate verbs of different senses, and the vowel pattern is what organises that family. With the root {علم}, form I is neutral; form II {عَلَّمَ} is intensive: {عَلَّمَ} is "he taught" rather than "he knew". Form II often takes the {ف} prefix for factitive meaning, as in {فَعَّلَ}.
+## How to spot the sentence
 
-## The forms and what they mean
+The subject is usually definite (a noun with the article, a proper name or a pronoun), and the other part is usually indefinite, with final n: {الْمَلِكُ مُؤْمِنٌ} (al-maliku muʾminun) "the king is a believer". If both parts have the article, it is no longer a sentence: {الْمَلِكُ الْمُؤْمِنُ} (al-maliku l-muʾminu) "the believing king".
 
-Form III {فَاعَلَ} suggests opposition or participation: {شَارَكَ} is "he shared". Forms IV {أَفْعَلَ} and X {اِسْتَفْعَلَ} point at result or directed action — {أَرْسَلَ} "he sent", {أَنْزَلَ} "he brought down" — and X suggests request or attempt: {اِسْتَغْفَرَ} "he asked forgiveness". Form V {تَفَعَّلَ} suggests intensity or result: {تَعَلَّمَ} "he learned", {اِجْتَمَعَ} "they gathered".
+## The pronouns
 
-## What is not literal translation
+{أَنَا} (anā) is "I" and {نَحْنُ} (naḥnu) is "we". "You" separates man and woman: {أَنْتَ} (anta) and {أَنْتِ} (anti). {أَنْتُمْ} (antum) is "you" for several people, and {هُمْ} (hum) is "they".
 
-None of these forms is rendered by calculation. One root can generate verbs whose exact sense has to be memorised, and the vocalisation {ـَ} {ـِ} {ـُ} {ـْ} belongs to the pattern rather than being ornament. That is why context and the full list of forms are safer than guessing from the root's meaning.
+## When both sides are definite
 
-## Reading criterion
+{هُوَ} (huwa) or {هِيَ} (hiya) usually comes in between, as a bridge: {أَنَا هُوَ خُبْزُ الْحَيَاةِ} (anā huwa khubzu l-ḥayāti) "I am the bread of life". Here {هُوَ} does not mean "he"; it just links the two parts.
 
-When you recognise a known root, first ask which derived form appears — II, V or X — and only then look for the sense. The form carries information a Portuguese dictionary does not convey.`),
+## Saying that it is not
+
+The negative is {لَيْسَ} (laysa) "is not". With "I" it becomes {لَسْتُ} (lastu) "I am not".`),
   vocab: [
-    V('عَلَّمَ', 'علم', 'taught'),
-    V('قَدَّسَ', 'قدس', 'sanctified'),
-    V('قَاتَلَ', 'قاتل', 'fought'),
-    V('شَارَكَ', 'شارك', 'shared'),
-    V('أَرْسَلَ', 'أرسل', 'sent'),
-    V('أَنْزَلَ', 'أنزل', 'brought down'),
-    V('تَعَلَّمَ', 'تعلم', 'learned'),
-    V('اِجْتَمَعَ', 'اجتمع', 'gathered'),
-    V('اِسْتَغْفَرَ', 'استغفر', 'sought forgiveness'),
-    V('بَارَكَ', 'بارك', 'blessed'),
-    V('بَرَكَ', 'بارك', 'blessed'),
-    V('كَتَبَ', 'كتب', 'wrote'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which form is {عَلَّمَ}?'),
-    options: [T('I'), T('II'), T('IV'), T('X')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'choose',
-      prompt: T('Which example is form IV?'),
-      options: [T('كَتَبَ'), T('بارك'), T('أرسل'), T('استغفر')],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match root and derivative.'),
-      pairs: [
-        { a: T('r-s-l'), b: T('sent') },
-        { a: T('j-m-ʿ'), b: T('gathered') },
-        { a: T('gh-f-r'), b: T('forgave') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete the verbal noun of writing: ___āba.'),
-      answer: 'كِتَابَة',
-      hint: T('Begin with the root ك-ت-ب.'),
-    },
+    V('مَحَبَّة', 'محبة', '(maḥabba) love'),
+    V('كَرْمَة', 'كرمة', '(karma) vine'),
+    V('غُصْن', 'غصن', '(ghuṣn) branch'),
+    V('وَاحِد', 'واحد', '(wāḥid) one'),
+    V('خُبْز', 'خبز', '(khubz) bread'),
+    V('أَنَا', 'أنا', '(anā) I'),
+    V('أَنْتَ', 'أنت', '(anta) you (to a man)'),
+    V('نَحْنُ', 'نحن', '(naḥnu) we'),
+    V('هُمْ', 'هم', '(hum) they'),
+    V('لَيْسَ', 'ليس', '(laysa) is not'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Identify the root before memorizing the verb; weak roots can alter the pattern.'),
-    },
-    {
-      n: '2',
-      text: T('The pattern’s value follows context; do not translate affixes mechanically.'),
-    },
-    {
-      n: '3',
-      text: T('Derived forms remain verbs: they preserve person, tense, and transitivity.'),
-    },
+    { n: '1', text: T('Definite subject + indefinite part is a sentence: "X is Y".') },
+    { n: '2', text: T('With both sides definite, {هُوَ} or {هِيَ} usually serves as a bridge.') },
+    { n: '3', text: T('"Is not" is {لَيْسَ}; "I am not", {لَسْتُ}.') },
   ],
   notes: [
-    {
-      label: T('Three-letter roots'),
-      text: T(
-        'Historical analysis helps, but root function should be learned from several derivatives.',
-      ),
-    },
+    { label: T('Definite or not'), text: T('The difference between {الْمَلِكُ مُؤْمِنٌ} and {الْمَلِكُ الْمُؤْمِنُ} lies only in the article of the second word. One more {ال} turns the whole sentence into "the believing king".') },
   ],
   examples: [
-    { text: 'عَلَّمَ', gloss: T('II of علم: “made known”; “taught”') },
-    { text: 'تَعَلَّمَ', gloss: T('V of علم: reflexive pattern; “learned”') },
-    { text: 'بَارَكَ اللهُ إِبْرَاهِيمَ', gloss: T('God blessed Abraham') },
+    { text: 'أَنَا وَالْآبُ وَاحِدٌ', translit: 'anā wa-l-ābu wāḥidun', gloss: T('I and the Father are one.') },
+    { text: 'أَنْتُمْ نُورُ الْعَالَمِ', translit: 'antum nūru l-ʿālami', gloss: T('You are the light of the world.') },
+    { text: 'أَنَا الْكَرْمَةُ وَأَنْتُمُ الْأَغْصَانُ', translit: 'anā l-karmatu wa-antumu l-aghṣānu', gloss: T('I am the vine and you are the branches.') },
   ],
   tables: [
-    {
-      caption: T('Essential verbal forms'),
-      head: [T('Form'), T('Pattern'), T('Examples')],
-      rows: [
-        ['I', 'فَعَلَ', 'كَتَبَ: escrever'],
-        ['II', 'فَعَّلَ', 'عَلَّمَ: ensinar; قَدَّسَ: santificar'],
-        ['III', 'فَاعَلَ', 'بَارَكَ: abençoar; شَارَكَ: participar'],
-        ['IV', 'أَفْعَلَ', 'أَرْسَلَ: enviar; أَنْزَلَ: fazer descer'],
-        ['V', 'تَفَعَّلَ', 'تَعَلَّمَ: aprender'],
-        ['VIII', 'اِفْتَعَلَ', 'اِجْتَمَعَ: reunir-se'],
-        ['X', 'اِسْتَفْعَلَ', 'اِسْتَغْفَرَ: pedir perdão'],
-      ],
-    },
+    { caption: T('The pronouns'), head: [T('Person'), 'Singular', 'Plural'], rows: [[T('I, we'), 'أَنَا (anā)', 'نَحْنُ (naḥnu)'], [T('you (men)'), 'أَنْتَ (anta)', 'أَنْتُمْ (antum)'], [T('you (women)'), 'أَنْتِ (anti)', 'أَنْتُنَّ (antunna)'], [T('he, they'), 'هُوَ (huwa)', 'هُمْ (hum)'], [T('she, they (women)'), 'هِيَ (hiya)', 'هُنَّ (hunna)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you say "God is love"?'), options: [T('اللهُ مَحَبَّةٌ'), T('مَحَبَّةُ اللهِ'), T('اللهُ وَالْمَحَبَّةُ')], answer: 0, explanation: T('Subject and predicate are enough, with no verb. {مَحَبَّةُ اللهِ} is "the love of God", and the third option is "God and love".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in the pronoun: "___ نُورُ الْعَالَمِ" ("you are the light of the world", said to several men)'), answer: ['أنتم', 'انتم'], hint: T('It is the plural of {أَنْتَ}.'), explanation: T('{أَنْتُمْ} is "you" for several people; the verb "to be" does not appear.') },
+    { kind: 'choose', prompt: T('What does {هُوَ} do in {أَنَا هُوَ خُبْزُ الْحَيَاةِ}?'), options: [T('It links the two parts'), T('It is the subject "he"'), T('It negates the sentence')], answer: 0, explanation: T('The subject is {أَنَا}. As "the bread of life" is definite, {هُوَ} comes in as a bridge.') },
+    { kind: 'match', prompt: T('Match the pronoun with its meaning.'), pairs: [{ a: 'نَحْنُ', b: T('we') }, { a: 'هُمْ', b: T('they') }, { a: 'هِيَ', b: T('she') }, { a: 'أَنْتِ', b: T('you (to a woman)') }], answer: [0, 1, 2, 3], explanation: T('{أَنْتِ}, with i, speaks to a woman; {أَنْتَ}, with a, to a man.') },
   ],
 };

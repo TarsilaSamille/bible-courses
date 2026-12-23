@@ -1,0 +1,557 @@
+# O que descreve vem antes do nome | What describes comes before the noun | Lo que describe va antes del nombre
+~ 큰 산, 읽는 사람, 친구의 책
+@ frase
+% JHN.11.25, REV.21.1, PSA.1.1
+<pt
+Tudo o que descreve um nome fica à esquerda dele: adjetivo, dono e até uma frase inteira.
+
+## Adjetivo + nome
+
+O adjetivo recebe {-ㄴ} (-n) depois de vogal e {-은} (-eun) depois de consoante: {크다} (keuda) dá {큰 산} (keun san) «monte grande», {작다} (jakda) dá {작은 집} (jageun jip) «casa pequena».
+
+## O dono
+
+{의} (ui) liga o dono à coisa: {친구의 책} (chinguui chaek) «o livro do amigo». Nesse uso, muitos leem {의} como «e». Na fala ele pode sumir: {친구 책} (chingu chaek).
+
+## Uma frase antes do nome
+
+O português diz «a pessoa que lê»; o coreano diz «lê-pessoa», sem palavra para «que». O final do verbo mostra o tempo: {-는} (-neun) para o que acontece agora, {읽는 사람} (ingneun saram) «a pessoa que lê»; {-ㄴ} (-n) ou {-은} (-eun) para o que já aconteceu, {읽은 책} (ilgeun chaek) «o livro que li»; {-ㄹ} (-l) ou {-을} (-eul) para o que vai acontecer, {읽을 책} (ilgeul chaek) «o livro que vou ler».
+
+## Empilhar
+
+As peças se somam, e o nome fica por último: {제가 읽는 이 작은 책} (jega ingneun i jageun chaek) «este livro pequeno que eu leio».
+>
+<en
+Everything that describes a noun stands to its left: an adjective, an owner and even a whole clause.
+
+## Adjective + noun
+
+The adjective takes {-ㄴ} (-n) after a vowel and {-은} (-eun) after a consonant: {크다} (keuda) gives {큰 산} (keun san) "big mountain", {작다} (jakda) gives {작은 집} (jageun jip) "small house".
+
+## The owner
+
+{의} (ui) links the owner to the thing: {친구의 책} (chinguui chaek) "the friend's book". In this use many people read {의} as "e". In speech it can disappear: {친구 책} (chingu chaek).
+
+## A clause before the noun
+
+English says "the person who reads"; Korean says "reads-person", with no word for "who". The verb ending shows the time: {-는} (-neun) for what happens now, {읽는 사람} (ingneun saram) "the person who reads"; {-ㄴ} (-n) or {-은} (-eun) for what has already happened, {읽은 책} (ilgeun chaek) "the book I read"; {-ㄹ} (-l) or {-을} (-eul) for what will happen, {읽을 책} (ilgeul chaek) "the book I will read".
+
+## Stacking
+
+The pieces add up, and the noun comes last: {제가 읽는 이 작은 책} (jega ingneun i jageun chaek) "this small book that I am reading".
+>
+<es
+Todo lo que describe un nombre va a su izquierda: el adjetivo, el dueño e incluso una frase entera.
+
+## Adjetivo + nombre
+
+El adjetivo recibe {-ㄴ} (-n) tras vocal y {-은} (-eun) tras consonante: {크다} (keuda) da {큰 산} (keun san) «monte grande», {작다} (jakda) da {작은 집} (jageun jip) «casa pequeña».
+
+## El dueño
+
+{의} (ui) une al dueño con la cosa: {친구의 책} (chinguui chaek) «el libro del amigo». En ese uso muchos leen {의} como «e». En el habla puede desaparecer: {친구 책} (chingu chaek).
+
+## Una frase antes del nombre
+
+El español dice «la persona que lee»; el coreano dice «lee-persona», sin palabra para «que». El final del verbo muestra el tiempo: {-는} (-neun) para lo que pasa ahora, {읽는 사람} (ingneun saram) «la persona que lee»; {-ㄴ} (-n) o {-은} (-eun) para lo que ya pasó, {읽은 책} (ilgeun chaek) «el libro que leí»; {-ㄹ} (-l) o {-을} (-eul) para lo que va a pasar, {읽을 책} (ilgeul chaek) «el libro que voy a leer».
+
+## Apilar
+
+Las piezas se suman y el nombre queda al final: {제가 읽는 이 작은 책} (jega ingneun i jageun chaek) «este libro pequeño que leo».
+>
+v 큰=크다: grande (antes do nome) | big (before a noun) | grande (ante nombre)
+v 작은=작다: pequeno (antes do nome) | small (before a noun) | pequeño (ante nombre)
+v 좋은=좋다: bom (antes do nome) | good (before a noun) | bueno (ante nombre)
+v 새: novo | new | nuevo
+v 복: bênção, felicidade | blessing, happiness | bendición, dicha
+v 자: aquele que, pessoa (literário) | one who, person (literary) | el que, persona (literario)
+v 목자: pastor de ovelhas | shepherd | pastor de ovejas
+v 양: ovelha | sheep | oveja
+v 선하다: ser bom, bondoso | to be good, kind | ser bueno, bondadoso
+v 죽다: morrer | to die | morir
+r Adjetivo antes do nome: {-ㄴ} depois de vogal, {-은} depois de consoante. | Adjective before a noun: {-ㄴ} after a vowel, {-은} after a consonant. | Adjetivo ante nombre: {-ㄴ} tras vocal, {-은} tras consonante.
+r Verbo de ação antes do nome: {-는} agora, {-(으)ㄴ} já feito, {-(으)ㄹ} por fazer. | Action verb before a noun: {-는} now, {-(으)ㄴ} already done, {-(으)ㄹ} still to come. | Verbo de acción ante nombre: {-는} ahora, {-(으)ㄴ} ya hecho, {-(으)ㄹ} por hacer.
+r O nome descrito fica por último. | The noun that is described comes last. | El nombre descrito queda al final.
+n Dois casos à parte | Two special cases | Dos casos aparte :: {새} (sae) «novo» já é uma forma pronta e não muda: {새 책} (sae chaek) «livro novo». {있다} (itda) e {없다} (eopda) levam {-는} (-neun): {복 있는 사람} (bok inneun saram) «pessoa abençoada», ao pé da letra «pessoa em quem há bênção». | {새} (sae) "new" is ready-made and does not change: {새 책} (sae chaek) "new book". {있다} (itda) and {없다} (eopda) take {-는} (-neun): {복 있는 사람} (bok inneun saram) "blessed person", literally "person in whom there is blessing". | {새} (sae) «nuevo» ya es una forma lista y no cambia: {새 책} (sae chaek) «libro nuevo». {있다} (itda) y {없다} (eopda) llevan {-는} (-neun): {복 있는 사람} (bok inneun saram) «persona dichosa», al pie de la letra «persona en quien hay bendición».
+x 나를 믿는 자는 죽어도 살겠고 [JHN.11.25] :: nareul minneun janeun jugeodo salgetgo :: Quem crê em mim viverá, ainda que morra. | The one who believes in me will live, even if he dies. | El que cree en mí vivirá, aunque muera.
+x 새 하늘과 새 땅을 보니 [REV.21.1] :: sae haneulgwa sae ttangeul boni :: Vi um novo céu e uma nova terra. | I saw a new heaven and a new earth. | Vi un cielo nuevo y una tierra nueva.
+x 복 있는 사람은 [PSA.1.1] :: bok inneun sarameun :: A pessoa abençoada. | The blessed person. | La persona dichosa.
+x 이것은 제가 어제 읽은 책이에요. :: igeoseun jega eoje ilgeun chaegieyo. :: Este é o livro que li ontem. | This is the book I read yesterday. | Este es el libro que leí ayer.
+t Antes do nome | Before the noun | Antes del nombre
+h Dicionário | Dictionary | Diccionario || Final | Ending | Final || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
+- 크다 (keuda) || -ㄴ || 큰 산 (keun san) || monte grande | big mountain | monte grande
+- 좋다 (jota) || -은 || 좋은 책 (joeun chaek) || livro bom | good book | libro bueno
+- 가다 (gada) || -는 || 가는 사람 (ganeun saram) || pessoa que vai | person who is going | persona que va
+- 가다 (gada) || -ㄴ || 간 사람 (gan saram) || pessoa que foi | person who went | persona que fue
+- 가다 (gada) || -ㄹ || 갈 사람 (gal saram) || pessoa que vai ir | person who will go | persona que irá
+? Como se diz «livro bom»? | How do you say "good book"? | ¿Cómo se dice «libro bueno»? :: 좋은 책 ;; 책 좋은 ;; 좋다 책 :: O adjetivo vem antes do nome e recebe {-은} (-eun) depois de consoante. | The adjective comes before the noun and takes {-은} (-eun) after a consonant. | El adjetivo va antes del nombre y recibe {-은} (-eun) tras consonante.
+_ Escreva {작다} (jakda) «ser pequeno» na forma usada antes do nome: ___ 집 («casa pequena»). | Write {작다} (jakda) "be small" in the form used before a noun: ___ 집 ("small house"). | Escribe {작다} (jakda) «ser pequeño» en la forma usada antes del nombre: ___ 집 («casa pequeña»). :: 작은 :: O radical termina em consoante. | The stem ends in a consonant. | La raíz termina en consonante. :: Depois de consoante, o adjetivo leva {-은} (-eun): {작은} (jageun). | After a consonant, the adjective takes {-은} (-eun): {작은} (jageun). | Tras consonante, el adjetivo lleva {-은} (-eun): {작은} (jageun).
+? O que é {읽을 책} (ilgeul chaek)? | What is {읽을 책} (ilgeul chaek)? | ¿Qué es {읽을 책} (ilgeul chaek)? :: o livro que vou ler | the book I will read | el libro que voy a leer ;; o livro que li | the book I have read | el libro que he leído ;; a pessoa que lê | the person who reads | la persona que lee :: {-을} (-eul) antes do nome aponta para algo que ainda vai acontecer. | {-을} (-eul) before a noun points to something still to happen. | {-을} (-eul) ante el nombre señala algo que aún va a pasar.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: 오는 사람 = pessoa que vem | person who is coming | persona que viene ;; 온 사람 = pessoa que veio | person who came | persona que vino ;; 올 사람 = pessoa que virá | person who will come | persona que vendrá :: O verbo é {오다} (oda) «vir»; {-는} (-neun), {-ㄴ} e {-ㄹ} mostram o tempo. | The verb is {오다} (oda) "come"; {-는} (-neun), {-ㄴ} and {-ㄹ} show the time. | El verbo es {오다} (oda) «venir»; {-는} (-neun), {-ㄴ} y {-ㄹ} muestran el tiempo.
+
+# As peças do verbo em ordem | The parts of the verb in order | Las piezas del verbo en orden
+~ 가 + 시 + 었 + 습니다
+@ verbo
+% JHN.3.16, JHN.1.2
+<pt
+Um verbo coreano longo é uma fila de peças pequenas, e a ordem delas é fixa.
+
+## A fila
+
+Primeiro o radical, depois o respeito {-시-} (-si-), depois o tempo {-었-} (-eot-), por fim o final de tom. {가} (ga) + {시} (si) + {었} (eot) + {습니다} (seumnida) se funde em {가셨습니다} (gasyeotseumnida) «foi», dito com respeito.
+
+## A fusão de si e eo
+
+{시} (si) + {어} (eo) vira {셔} (syeo). Por isso aparecem {가셨어요} (gasyeosseoyo), {하셨어요} (hasyeosseoyo), {읽으셨어요} (ilgeusyeosseoyo). Ao encontrar {셨} (syeot) num verbo, pense: respeito + passado.
+
+## A peça -get-
+
+{-겠-} (-get-) vem depois do respeito e do passado, antes do final. Mostra intenção ou suposição: {제가 하겠습니다} (jega hagetseumnida) «eu faço, pode deixar».
+
+## Radicais que mudam
+
+Alguns verbos trocam a última letra antes de vogal. {듣다} (deutda) «ouvir» dá {들어요} (deureoyo), {돕다} (dopda) «ajudar» dá {도와요} (dowayo), {부르다} (bureuda) «chamar» dá {불러요} (bulleoyo), {짓다} (jitda) «construir» dá {지어요} (jieoyo). Antes de consoante, voltam ao normal: {듣고} (deutgo), {돕고} (dopgo). Já o radical em {ㄹ} (l) perde essa letra antes de {ㄴ} (n), {ㅂ} (b) e {ㅅ} (s): {열다} (yeolda) «abrir» dá {엽니다} (yeomnida), e {알다} (alda) «saber» dá {아세요} (aseyo).
+>
+<en
+A long Korean verb is a row of small parts, and their order is fixed.
+
+## The row
+
+First the stem, then respect {-시-} (-si-), then tense {-었-} (-eot-), and finally the ending that sets the tone. {가} (ga) + {시} (si) + {었} (eot) + {습니다} (seumnida) merges into {가셨습니다} (gasyeotseumnida) "went", said with respect.
+
+## When si and eo merge
+
+{시} (si) + {어} (eo) becomes {셔} (syeo). That is why you see {가셨어요} (gasyeosseoyo), {하셨어요} (hasyeosseoyo), {읽으셨어요} (ilgeusyeosseoyo). When you find {셨} (syeot) in a verb, think: respect + past.
+
+## The part -get-
+
+{-겠-} (-get-) comes after respect and past, before the ending. It shows intention or a guess: {제가 하겠습니다} (jega hagetseumnida) "I will do it, leave it to me".
+
+## Stems that change
+
+Some verbs change their last letter before a vowel. {듣다} (deutda) "hear" gives {들어요} (deureoyo), {돕다} (dopda) "help" gives {도와요} (dowayo), {부르다} (bureuda) "call" gives {불러요} (bulleoyo), {짓다} (jitda) "build" gives {지어요} (jieoyo). Before a consonant they go back to normal: {듣고} (deutgo), {돕고} (dopgo). A stem in {ㄹ} (l), on the other hand, loses that letter before {ㄴ} (n), {ㅂ} (b) and {ㅅ} (s): {열다} (yeolda) "open" gives {엽니다} (yeomnida), and {알다} (alda) "know" gives {아세요} (aseyo).
+>
+<es
+Un verbo coreano largo es una fila de piezas pequeñas, y su orden es fijo.
+
+## La fila
+
+Primero la raíz, después el respeto {-시-} (-si-), después el tiempo {-었-} (-eot-) y por último el final de tono. {가} (ga) + {시} (si) + {었} (eot) + {습니다} (seumnida) se funde en {가셨습니다} (gasyeotseumnida) «fue», dicho con respeto.
+
+## La fusión de si y eo
+
+{시} (si) + {어} (eo) pasa a {셔} (syeo). Por eso aparecen {가셨어요} (gasyeosseoyo), {하셨어요} (hasyeosseoyo), {읽으셨어요} (ilgeusyeosseoyo). Al encontrar {셨} (syeot) en un verbo, piensa: respeto + pasado.
+
+## La pieza -get-
+
+{-겠-} (-get-) va después del respeto y del pasado, antes del final. Muestra intención o suposición: {제가 하겠습니다} (jega hagetseumnida) «yo lo hago, déjemelo a mí».
+
+## Raíces que cambian
+
+Algunos verbos cambian la última letra ante vocal. {듣다} (deutda) «oír» da {들어요} (deureoyo), {돕다} (dopda) «ayudar» da {도와요} (dowayo), {부르다} (bureuda) «llamar» da {불러요} (bulleoyo), {짓다} (jitda) «construir» da {지어요} (jieoyo). Ante consonante vuelven a lo normal: {듣고} (deutgo), {돕고} (dopgo). En cambio, la raíz en {ㄹ} (l) pierde esa letra ante {ㄴ} (n), {ㅂ} (b) y {ㅅ} (s): {열다} (yeolda) «abrir» da {엽니다} (yeomnida), y {알다} (alda) «saber» da {아세요} (aseyo).
+>
+v 가셨습니다=가다: foi (com respeito, formal) | went (respectful, formal) | fue (con respeto, formal)
+v 주셨습니다=주다: deu (com respeito, formal) | gave (respectful, formal) | dio (con respeto, formal)
+v 보내다: enviar | to send | enviar
+v 창조하다: criar | to create | crear
+v 돕다: ajudar | to help | ayudar
+v 부르다: chamar; cantar | to call; to sing | llamar; cantar
+v 듣다: ouvir | to hear | oír
+v 짓다: construir | to build | construir
+v 독생자: filho unigênito | only begotten son | hijo unigénito
+v 구원하다: salvar | to save | salvar
+r Ordem: radical + respeito + tempo + {-겠-} + final. | Order: stem + respect + tense + {-겠-} + ending. | Orden: raíz + respeto + tiempo + {-겠-} + final.
+r {-시-} + {-었-} = {-셨-}. | {-시-} + {-었-} = {-셨-}. | {-시-} + {-었-} = {-셨-}.
+r Verbos como {듣다} mudam a última letra só antes de vogal. | Verbs like {듣다} change the last letter only before a vowel. | Los verbos como {듣다} cambian la última letra solo ante vocal.
+n Fazer um favor | Doing a favor | Hacer un favor :: Verbo em {-아/-어} (-a/-eo) + {주다} (juda) quer dizer «fazer por alguém»: {읽어 주세요} (ilgeo juseyo) «leia para mim, por favor». É a maneira mais comum de pedir um favor. | A verb in {-아/-어} (-a/-eo) + {주다} (juda) means "do for someone": {읽어 주세요} (ilgeo juseyo) "please read it for me". It is the most common way to ask a favor. | Un verbo en {-아/-어} (-a/-eo) + {주다} (juda) quiere decir «hacer por alguien»: {읽어 주세요} (ilgeo juseyo) «léamelo, por favor». Es la manera más común de pedir un favor.
+x 하나님께서 세상을 창조하셨습니다. :: hananimkkeseo sesangeul changjohasyeotseumnida. :: Deus criou o mundo. | God created the world. | Dios creó el mundo.
+x 독생자를 주셨으니 [JHN.3.16] :: doksaengjareul jusyeosseuni :: Deu o seu Filho unigênito. | He gave his only begotten Son. | Dio a su Hijo unigénito.
+x 그가 태초에 하나님과 함께 계셨고 [JHN.1.2] :: geuga taechoe hananimgwa hamkke gyesyeotgo :: Ele estava com Deus no princípio. | He was with God in the beginning. | Él estaba con Dios en el principio.
+t A fila de peças | The row of parts | La fila de piezas
+h Radical | Stem | Raíz || Respeito | Respect | Respeto || Passado | Past | Pasado || Final | Ending | Final || Resultado | Result | Resultado
+- 가 (ga) || 시 (si) || 었 || 습니다 (seumnida) || 가셨습니다 (gasyeotseumnida)
+- 읽 (ik) || 으시 (eusi) || 었 || 어요 (eoyo) || 읽으셨어요 (ilgeusyeosseoyo)
+- 하 (ha) || 시 (si) || 었 || 다 (da) || 하셨다 (hasyeotda)
+- 가 (ga) || não há | none | no hay || 았 || 어요 (eoyo) || 갔어요 (gasseoyo)
+t Radicais que mudam antes de vogal | Stems that change before a vowel | Raíces que cambian ante vocal
+h Dicionário | Dictionary | Diccionario || Antes de vogal | Before a vowel | Ante vocal || Antes de consoante | Before a consonant | Ante consonante
+- 듣다 (deutda) || 들어요 (deureoyo) || 듣고 (deutgo)
+- 돕다 (dopda) || 도와요 (dowayo) || 돕고 (dopgo)
+- 부르다 (bureuda) || 불러요 (bulleoyo) || 부르고 (bureugo)
+- 짓다 (jitda) || 지어요 (jieoyo) || 짓고 (jitgo)
+? O que {셨} (syeot) mostra em {오셨어요} (osyeosseoyo)? | What does {셨} (syeot) show in {오셨어요} (osyeosseoyo)? | ¿Qué muestra {셨} (syeot) en {오셨어요} (osyeosseoyo)? :: respeito e passado | respect and past | respeto y pasado ;; só futuro | only future | solo futuro ;; negação e passado | negation and past | negación y pasado :: É a fusão de {시} (si), de respeito, com {었} (eot), de passado. | It is {시} (si), for respect, merged with {었} (eot), for the past. | Es la fusión de {시} (si), de respeto, con {었} (eot), de pasado.
+_ Escreva {하다} (hada) «fazer» com respeito e no passado, no tom do dia a dia: 목사님께서 말씀을 ___. («O pastor falou.») | Write {하다} (hada) "do" with respect and in the past, in the everyday tone: 목사님께서 말씀을 ___. ("The pastor spoke.") | Escribe {하다} (hada) «hacer» con respeto y en pasado, en el tono de cada día: 목사님께서 말씀을 ___. («El pastor habló.») :: 하셨어요 :: Radical + {시} (si) + passado + {어요} (eoyo). | Stem + {시} (si) + past + {어요} (eoyo). | Raíz + {시} (si) + pasado + {어요} (eoyo). :: {하} (ha) + {시} (si) + {었어요} (eosseoyo) se funde em {하셨어요} (hasyeosseoyo). | {하} (ha) + {시} (si) + {었어요} (eosseoyo) merges into {하셨어요} (hasyeosseoyo). | {하} (ha) + {시} (si) + {었어요} (eosseoyo) se funde en {하셨어요} (hasyeosseoyo).
+? Qual é o presente do dia a dia de {듣다} (deutda) «ouvir»? | What is the everyday present of {듣다} (deutda) "hear"? | ¿Cuál es el presente de cada día de {듣다} (deutda) «oír»? :: 들어요 ;; 듣어요 ;; 듣아요 :: Antes de vogal, o {ㄷ} (d) deste verbo vira {ㄹ} (l). | Before a vowel, the {ㄷ} (d) of this verb becomes {ㄹ} (l). | Ante vocal, la {ㄷ} (d) de este verbo pasa a {ㄹ} (l).
+& Ligue o verbo à forma do dia a dia. | Match the verb with its everyday form. | Une el verbo con su forma de cada día. :: 돕다 = 도와요 ;; 부르다 = 불러요 ;; 짓다 = 지어요 ;; 주다 = 줘요 :: Os três primeiros mudam o radical; em {줘요} (jwoyo), as vogais só se juntam. | The first three change the stem; in {줘요} (jwoyo) the vowels simply merge. | Los tres primeros cambian la raíz; en {줘요} (jwoyo) las vocales solo se unen.
+
+# Palavras que vieram do chinês | Words that came from Chinese | Palabras que vinieron del chino
+~ 천국, 성경, 생명
+@ esc
+% LUK.1.35, MAT.5.3, GEN.1.1
+<pt
+Grande parte do vocabulário coreano veio do chinês. Os ideogramas chineses usados em coreano se chamam {한자} (hanja). Hoje quase tudo se escreve em hangul, mas os pedaços dessas palavras continuam lá.
+
+## Cada sílaba tem um sentido
+
+{천국} (cheonguk) «reino dos céus» junta {天} (cheon) «céu» e {國} (guk) «país». Quem aprende uma sílaba reconhece outras palavras: {천사} (cheonsa) «anjo» é «enviado do céu».
+
+## Uma leitura para cada ideograma
+
+Em geral, cada ideograma tem uma só leitura em coreano. A mesma sílaba, porém, pode vir de ideogramas diferentes: {천} (cheon) é «céu» em {천국} (cheonguk) e «mil» em {오천} (ocheon) «cinco mil».
+
+## A palavra nativa ao lado
+
+Muitas ideias têm as duas formas. Sozinho, «céu» é a palavra nativa {하늘} (haneul); dentro de compostos, é {천}. «Pessoa» é {사람} (saram), mas em {한국인} (hangugin) «coreano» aparece {인} (in).
+
+## Uma família útil
+
+{聖} (seong) «santo» forma {성경} (seonggyeong) «Bíblia», {성령} (seongnyeong) «Espírito Santo» e {성도} (seongdo) «santo, membro da igreja».
+>
+<en
+A large part of Korean vocabulary came from Chinese. The Chinese characters used in Korean are called {한자} (hanja). Today almost everything is written in Hangul, but the building blocks of those words are still there.
+
+## Each syllable has a meaning
+
+{천국} (cheonguk) "kingdom of heaven" joins {天} (cheon) "heaven" and {國} (guk) "country". Learn one syllable and you recognize other words: {천사} (cheonsa) "angel" is "one sent from heaven".
+
+## One reading for each character
+
+As a rule, each character has a single reading in Korean. The same syllable, however, can come from different characters: {천} (cheon) is "heaven" in {천국} (cheonguk) and "thousand" in {오천} (ocheon) "five thousand".
+
+## The native word beside it
+
+Many ideas have both forms. On its own, "sky" is the native word {하늘} (haneul); inside compounds it is {천}. "Person" is {사람} (saram), but in {한국인} (hangugin) "Korean person" you see {인} (in).
+
+## A useful family
+
+{聖} (seong) "holy" forms {성경} (seonggyeong) "Bible", {성령} (seongnyeong) "Holy Spirit" and {성도} (seongdo) "saint, church member".
+>
+<es
+Gran parte del vocabulario coreano vino del chino. Los ideogramas chinos usados en coreano se llaman {한자} (hanja). Hoy casi todo se escribe en hangul, pero los componentes de esas palabras siguen ahí.
+
+## Cada sílaba tiene un sentido
+
+{천국} (cheonguk) «reino de los cielos» une {天} (cheon) «cielo» y {國} (guk) «país». Quien aprende una sílaba reconoce otras palabras: {천사} (cheonsa) «ángel» es «enviado del cielo».
+
+## Una lectura para cada ideograma
+
+En general, cada ideograma tiene una sola lectura en coreano. La misma sílaba, sin embargo, puede venir de ideogramas distintos: {천} (cheon) es «cielo» en {천국} (cheonguk) y «mil» en {오천} (ocheon) «cinco mil».
+
+## La palabra nativa al lado
+
+Muchas ideas tienen las dos formas. Solo, «cielo» es la palabra nativa {하늘} (haneul); dentro de compuestos es {천}. «Persona» es {사람} (saram), pero en {한국인} (hangugin) «coreano» aparece {인} (in).
+
+## Una familia útil
+
+{聖} (seong) «santo» forma {성경} (seonggyeong) «Biblia», {성령} (seongnyeong) «Espíritu Santo» y {성도} (seongdo) «santo, miembro de la iglesia».
+>
+v 한자: ideogramas chineses | Chinese characters | ideogramas chinos
+v 천국: reino dos céus | kingdom of heaven | reino de los cielos
+v 천사: anjo | angel | ángel
+v 성령: Espírito Santo | Holy Spirit | Espíritu Santo
+v 성도: santo, fiel | saint, believer | santo, fiel
+v 영생: vida eterna | eternal life | vida eterna
+v 태초: princípio de tudo | the very beginning | el principio de todo
+v 한국인: coreano (pessoa) | Korean person | coreano (persona)
+v 자녀: filhos | children | hijos
+v 여자: mulher | woman | mujer
+r Nas palavras vindas do chinês, cada sílaba costuma ter um sentido próprio. | In words from Chinese, each syllable usually has a meaning of its own. | En las palabras venidas del chino, cada sílaba suele tener un sentido propio.
+r Sozinha, a ideia costuma usar a palavra nativa; em compostos, a sílaba chinesa. | On its own, an idea often uses the native word; in compounds, the Chinese syllable. | Sola, la idea suele usar la palabra nativa; en compuestos, la sílaba china.
+r A mesma sílaba pode vir de ideogramas diferentes. | The same syllable can come from different characters. | La misma sílaba puede venir de ideogramas distintos.
+n Quando a leitura muda no começo | When the reading changes at the start | Cuando la lectura cambia al comienzo :: Na Coreia do Sul, alguns ideogramas perdem o som inicial no começo da palavra. {女} «mulher» é {녀} (nyeo) em {자녀} (janyeo) «filhos», mas {여} (yeo) em {여자} (yeoja) «mulher». | In South Korea some characters lose their first sound at the start of a word. {女} "woman" is {녀} (nyeo) in {자녀} (janyeo) "children", but {여} (yeo) in {여자} (yeoja) "woman". | En Corea del Sur algunos ideogramas pierden el sonido inicial al comienzo de la palabra. {女} «mujer» es {녀} (nyeo) en {자녀} (janyeo) «hijos», pero {여} (yeo) en {여자} (yeoja) «mujer».
+x 성령이 네게 임하시고 [LUK.1.35] :: seongnyeongi nege imhasigo :: O Espírito Santo virá sobre ti. | The Holy Spirit will come upon you. | El Espíritu Santo vendrá sobre ti.
+x 천국이 저희 것임이요 [MAT.5.3] :: cheongugi jeohui geosimiyo :: O reino dos céus é deles. | The kingdom of heaven is theirs. | El reino de los cielos es de ellos.
+x 태초에 하나님이 천지를 창조하시니라 [GEN.1.1] :: taechoe hananimi cheonjireul changjohasinira :: No princípio Deus criou o céu e a terra. | In the beginning God created heaven and earth. | En el principio Dios creó el cielo y la tierra.
+t Ideogramas e suas palavras | Characters and their words | Ideogramas y sus palabras
+h Ideograma | Character | Ideograma || Leitura | Reading | Lectura || Sentido | Meaning | Sentido || Palavra nativa | Native word | Palabra nativa || Em composto | In a compound | En compuesto
+- 天 || 천 (cheon) || céu | heaven | cielo || 하늘 (haneul) || 천사 (cheonsa)
+- 國 || 국 (guk) || país | country | país || 나라 (nara) || 한국 (hanguk)
+- 人 || 인 (in) || pessoa | person | persona || 사람 (saram) || 한국인 (hangugin)
+- 水 || 수 (su) || água | water | agua || 물 (mul) || 생수 (saengsu)
+- 火 || 화 (hwa) || fogo | fire | fuego || 불 (bul) || 화산 (hwasan)
+? Que sentido têm {천국} (cheonguk) «reino dos céus» e {천사} (cheonsa) «anjo» em comum? | What meaning do {천국} (cheonguk) "kingdom of heaven" and {천사} (cheonsa) "angel" share? | ¿Qué sentido comparten {천국} (cheonguk) «reino de los cielos» y {천사} (cheonsa) «ángel»? :: céu | heaven | cielo ;; mil | thousand | mil ;; santo | holy | santo :: As duas começam com {天}, lido {천} (cheon). «Mil» também se lê assim, mas é outro ideograma. | Both start with {天}, read {천} (cheon). "Thousand" is read the same way, but is another character. | Las dos empiezan con {天}, leído {천} (cheon). «Mil» también se lee así, pero es otro ideograma.
+_ Escreva em hangul a palavra nativa que corresponde a {天} «céu»: ___ | Write in Hangul the native word that corresponds to {天} "heaven": ___ | Escribe en hangul la palabra nativa que corresponde a {天} «cielo»: ___ :: 하늘 :: Tem duas sílabas e começa com {ㅎ} (h). | It has two syllables and starts with {ㅎ} (h). | Tiene dos sílabas y empieza con {ㅎ} (h). :: Sozinho, «céu» é {하늘} (haneul); {천} (cheon) aparece dentro de compostos. | On its own, "heaven" is {하늘} (haneul); {천} (cheon) appears inside compounds. | Solo, «cielo» es {하늘} (haneul); {천} (cheon) aparece dentro de compuestos.
+? Hoje, como um texto coreano comum escreve {천국} (cheonguk)? | How does an ordinary Korean text write {천국} (cheonguk) today? | Hoy, ¿cómo escribe {천국} (cheonguk) un texto coreano común? :: em hangul | in Hangul | en hangul ;; só em ideogramas | only in characters | solo en ideogramas ;; em letras latinas | in Latin letters | en letras latinas :: A palavra veio do chinês, mas a escrita comum de hoje é o hangul. | The word came from Chinese, but the ordinary script today is Hangul. | La palabra vino del chino, pero la escritura común de hoy es el hangul.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 성경 = Bíblia | Bible | Biblia ;; 성령 = Espírito Santo | Holy Spirit | Espíritu Santo ;; 천사 = anjo | angel | ángel ;; 천국 = reino dos céus | kingdom of heaven | reino de los cielos :: {성} (seong) «santo» une as duas primeiras; {천} (cheon) «céu» une as outras duas. | {성} (seong) "holy" links the first two; {천} (cheon) "heaven" links the other two. | {성} (seong) «santo» une las dos primeras; {천} (cheon) «cielo» une las otras dos.
+
+# Onde vai o espaço | Where the space goes | Dónde va el espacio
+~ 아버지가 방에 들어가세요
+@ esc
+% MAT.5.14, JHN.13.34
+<pt
+O coreano separa as palavras com espaço, mas a partícula fica presa ao nome. Saber isso ajuda a achar onde cada palavra começa.
+
+## O que fica junto
+
+Partícula e nome: {집에서} (jibeseo). Terminação e radical: {읽었어요} (ilgeosseoyo). O verbo «ser» e o nome: {책입니다} (chaegimnida). Podem se juntar duas partículas: {집에서도} (jibeseodo) «também em casa».
+
+## O que fica separado
+
+Uma palavra da outra: {좋은 책} (joeun chaek). O número do contador: {세 권} (se gwon). A negação do verbo: {안 가요} (an gayo). Palavras curtas que dependem da anterior, como {것} (geot) «coisa»: {읽는 것} (ingneun geot) «ler, o ato de ler».
+
+## Um espaço muda o sentido
+
+{아버지가 방에 들어가세요} (abeojiga bange deureogaseyo) é «meu pai entra no quarto». Mudando o espaço, {아버지 가방에 들어가세요} (abeoji gabange deureogaseyo) vira «entra na bolsa do meu pai». {방} (bang) é «quarto» e {가방} (gabang) é «bolsa».
+
+## Números
+
+Números escritos por extenso se separam de dez mil em dez mil. Abaixo disso, ficam juntos: {이십오} (isibo) «vinte e cinco».
+>
+<en
+Korean separates words with spaces, but the particle stays attached to the noun. Knowing this helps you find where each word begins.
+
+## What stays together
+
+Particle and noun: {집에서} (jibeseo). Ending and stem: {읽었어요} (ilgeosseoyo). The verb "to be" and the noun: {책입니다} (chaegimnida). Two particles can join: {집에서도} (jibeseodo) "at home too".
+
+## What stays apart
+
+One word from another: {좋은 책} (joeun chaek). The number from the counter: {세 권} (se gwon). The negation from the verb: {안 가요} (an gayo). Short words that depend on the one before, such as {것} (geot) "thing": {읽는 것} (ingneun geot) "reading, the act of reading".
+
+## A space changes the meaning
+
+{아버지가 방에 들어가세요} (abeojiga bange deureogaseyo) is "my father goes into the room". Move the space, and {아버지 가방에 들어가세요} (abeoji gabange deureogaseyo) becomes "goes into my father's bag". {방} (bang) is "room" and {가방} (gabang) is "bag".
+
+## Numbers
+
+Numbers written out in words are separated at every ten thousand. Below that they stay together: {이십오} (isibo) "twenty-five".
+>
+<es
+El coreano separa las palabras con espacio, pero la partícula queda pegada al nombre. Saberlo ayuda a encontrar dónde empieza cada palabra.
+
+## Lo que va junto
+
+Partícula y nombre: {집에서} (jibeseo). Terminación y raíz: {읽었어요} (ilgeosseoyo). El verbo «ser» y el nombre: {책입니다} (chaegimnida). Pueden unirse dos partículas: {집에서도} (jibeseodo) «también en casa».
+
+## Lo que va separado
+
+Una palabra de otra: {좋은 책} (joeun chaek). El número del contador: {세 권} (se gwon). La negación del verbo: {안 가요} (an gayo). Palabras cortas que dependen de la anterior, como {것} (geot) «cosa»: {읽는 것} (ingneun geot) «leer, el acto de leer».
+
+## Un espacio cambia el sentido
+
+{아버지가 방에 들어가세요} (abeojiga bange deureogaseyo) es «mi padre entra en la habitación». Si mueves el espacio, {아버지 가방에 들어가세요} (abeoji gabange deureogaseyo) pasa a ser «entra en el bolso de mi padre». {방} (bang) es «habitación» y {가방} (gabang) es «bolso».
+
+## Números
+
+Los números escritos con letras se separan cada diez mil. Por debajo de eso van juntos: {이십오} (isibo) «veinticinco».
+>
+v 방: quarto | room | habitación
+v 가방: bolsa | bag | bolso
+v 들어가다: entrar | to go in | entrar
+v 것: coisa | thing | cosa
+v 위: parte de cima | top, above | parte de arriba
+v 동네: povoado, bairro | village, neighborhood | aldea, barrio
+v 계명: mandamento | commandment | mandamiento
+v 띄어쓰기: espaço entre palavras | word spacing | separación de palabras
+v 단어: palavra (vocábulo) | word (vocabulary item) | palabra (vocablo)
+v 문장: frase | sentence | frase
+r Partículas, terminações e {이다} ficam coladas. | Particles, endings and {이다} are attached. | Las partículas, las terminaciones e {이다} van pegadas.
+r Contadores, {안}, {못} e {것} ficam separados. | Counters, {안}, {못} and {것} stand apart. | Los contadores, {안}, {못} y {것} van separados.
+r Procure a partícula: ela marca o fim da palavra. | Look for the particle: it marks the end of the word. | Busca la partícula: marca el final de la palabra.
+n O espaço na KRV | Spacing in the KRV | El espacio en la KRV :: O texto de 1961 nem sempre segue a norma atual. Em Mateus 5.14 está {산위에} (sanwie), que hoje se escreve {산 위에} (san wie) «sobre um monte». Em João 13.34 está {사랑한것 같이} (saranghangeot gachi), que hoje é {사랑한 것 같이} (saranghan geot gachi) ou {사랑한 것같이} (saranghan geotgachi). | The 1961 text does not always follow today's rules. Matthew 5:14 has {산위에} (sanwie), today written {산 위에} (san wie) "on a mountain". John 13:34 has {사랑한것 같이} (saranghangeot gachi), today {사랑한 것 같이} (saranghan geot gachi) or {사랑한 것같이} (saranghan geotgachi). | El texto de 1961 no siempre sigue la norma actual. En Mateo 5.14 está {산위에} (sanwie), que hoy se escribe {산 위에} (san wie) «sobre un monte». En Juan 13.34 está {사랑한것 같이} (saranghangeot gachi), que hoy es {사랑한 것 같이} (saranghan geot gachi) o {사랑한 것같이} (saranghan geotgachi).
+x 산위에 있는 동네가 [MAT.5.14] :: sanwie inneun dongnega :: A cidade que está sobre um monte. | The town that is on a mountain. | La ciudad que está sobre un monte.
+x 새 계명을 너희에게 주노니 [JHN.13.34] :: sae gyemyeongeul neohuiege junoni :: Dou-vos um novo mandamento. | I give you a new commandment. | Os doy un mandamiento nuevo.
+x 가방이 방에 있어요. :: gabangi bange isseoyo. :: A bolsa está no quarto. | The bag is in the room. | El bolso está en la habitación.
+t Junto ou separado | Together or apart | Junto o separado
+h Peças | Parts | Piezas || Escrita | Spelling | Escritura || Regra | Rule | Regla
+- 책 + 을 || 책을 (chaegeul) || partícula: junto | particle: together | partícula: junto
+- 책 + 입니다 || 책입니다 (chaegimnida) || «ser»: junto | "to be": together | «ser»: junto
+- 책 + 두 + 권 || 책 두 권 (chaek du gwon) || contador: separado | counter: apart | contador: separado
+- 안 + 가요 || 안 가요 (an gayo) || negação: separado | negation: apart | negación: separado
+- 읽는 + 것 || 읽는 것 (ingneun geot) || {것}: separado | {것}: apart | {것}: separado
+? Qual escrita está certa para «dois livros»? | Which spelling is right for "two books"? | ¿Qué escritura es correcta para «dos libros»? :: 책 두 권 ;; 책두 권 ;; 책두권 :: Nome, número e contador são três palavras separadas. | Noun, number and counter are three separate words. | Nombre, número y contador son tres palabras separadas.
+_ Junte numa só palavra «Deus» e a partícula de tema: ___ 사랑이에요. («Deus é amor.») | Join "God" and the topic particle in one word: ___ 사랑이에요. ("God is love.") | Une en una sola palabra «Dios» y la partícula de tema: ___ 사랑이에요. («Dios es amor.») :: 하나님은 ;; 하느님은 :: O nome termina em {ㅁ} (m), e não há espaço. | The noun ends in {ㅁ} (m), and there is no space. | El nombre termina en {ㅁ} (m), y no hay espacio. :: Depois de consoante, a partícula de tema é {은} (eun), colada ao nome: {하나님은} (hananimeun). | After a consonant, the topic particle is {은} (eun), attached to the noun: {하나님은} (hananimeun). | Tras consonante, la partícula de tema es {은} (eun), pegada al nombre: {하나님은} (hananimeun).
+? Em {아버지가 방에 들어가세요} (abeojiga bange deureogaseyo), quem entra? | In {아버지가 방에 들어가세요} (abeojiga bange deureogaseyo), who goes in? | En {아버지가 방에 들어가세요} (abeojiga bange deureogaseyo), ¿quién entra? :: o pai | the father | el padre ;; a bolsa | the bag | el bolso ;; o quarto | the room | la habitación :: {가} está colado a {아버지} (abeoji) e o marca como sujeito. | {가} is attached to {아버지} (abeoji) and marks it as subject. | {가} está pegado a {아버지} (abeoji) y lo marca como sujeto.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: 방에 = no quarto | in the room | en la habitación ;; 가방에 = na bolsa | in the bag | en el bolso ;; 산 위에 = sobre o monte | on the mountain | sobre el monte ;; 집에 = em casa | at home | en casa :: {에} (e) fica colado ao nome e mostra o lugar. | {에} (e) is attached to the noun and shows the place. | {에} (e) va pegado al nombre y muestra el lugar.
+
+# Coisa, tempo e possibilidade: nomes que dependem de outros | Thing, time and possibility: nouns that depend on others | Cosa, tiempo y posibilidad: nombres que dependen de otros
+~ 것, 수, 때, 번
+@ nome
+% PHP.4.13, ROM.5.8, 1CO.13.7
+<pt
+Alguns nomes curtos não andam sozinhos. Precisam de um verbo ou de um número antes e, juntos, formam expressões muito úteis.
+
+## geot: coisa, ato
+
+Depois de um verbo com {-는} (-neun), {것} (geot) faz um nome da ação: {읽는 것} (ingneun geot) «ler», {노래하는 것} (noraehaneun geot) «cantar». Na fala, vira muitas vezes {거} (geo).
+
+## su: possibilidade
+
+{-ㄹ 수 있다} (-l su itda), ou {-을 수 있다} (-eul su itda) depois de consoante, quer dizer «poder»: {할 수 있어요} (hal su isseoyo) «posso fazer». Para «não poder», troque por {없다} (eopda): {할 수 없어요} (hal su eopseoyo).
+
+## ttae: momento
+
+{-ㄹ 때} (-l ttae) ou {-을 때} (-eul ttae) quer dizer «quando»: {기도할 때} (gidohal ttae) «quando oro». Também se junta a {그} (geu): {그때} (geuttae) «naquela hora».
+
+## ttaemun: causa
+
+{때문에} (ttaemune) depois de um nome quer dizer «por causa de»: {비 때문에} (bi ttaemune) «por causa da chuva».
+
+## Mais contadores
+
+{번} (beon) conta vezes: {세 번} (se beon) «três vezes». {잔} (jan) conta copos: {물 한 잔} (mul han jan) «um copo de água».
+>
+<en
+Some short nouns do not stand alone. They need a verb or a number before them, and together they form very useful expressions.
+
+## geot: thing, act
+
+After a verb with {-는} (-neun), {것} (geot) turns the action into a noun: {읽는 것} (ingneun geot) "reading", {노래하는 것} (noraehaneun geot) "singing". In speech it often becomes {거} (geo).
+
+## su: possibility
+
+{-ㄹ 수 있다} (-l su itda), or {-을 수 있다} (-eul su itda) after a consonant, means "can": {할 수 있어요} (hal su isseoyo) "I can do it". For "cannot", change it to {없다} (eopda): {할 수 없어요} (hal su eopseoyo).
+
+## ttae: moment
+
+{-ㄹ 때} (-l ttae) or {-을 때} (-eul ttae) means "when": {기도할 때} (gidohal ttae) "when I pray". It also joins {그} (geu): {그때} (geuttae) "at that time".
+
+## ttaemun: cause
+
+{때문에} (ttaemune) after a noun means "because of": {비 때문에} (bi ttaemune) "because of the rain".
+
+## More counters
+
+{번} (beon) counts times: {세 번} (se beon) "three times". {잔} (jan) counts cups and glasses: {물 한 잔} (mul han jan) "a glass of water".
+>
+<es
+Algunos nombres cortos no van solos. Necesitan un verbo o un número delante y juntos forman expresiones muy útiles.
+
+## geot: cosa, acto
+
+Tras un verbo con {-는} (-neun), {것} (geot) hace un nombre de la acción: {읽는 것} (ingneun geot) «leer», {노래하는 것} (noraehaneun geot) «cantar». En el habla pasa muchas veces a {거} (geo).
+
+## su: posibilidad
+
+{-ㄹ 수 있다} (-l su itda), o {-을 수 있다} (-eul su itda) tras consonante, quiere decir «poder»: {할 수 있어요} (hal su isseoyo) «puedo hacerlo». Para «no poder», cambia a {없다} (eopda): {할 수 없어요} (hal su eopseoyo).
+
+## ttae: momento
+
+{-ㄹ 때} (-l ttae) o {-을 때} (-eul ttae) quiere decir «cuando»: {기도할 때} (gidohal ttae) «cuando oro». También se une a {그} (geu): {그때} (geuttae) «en aquel momento».
+
+## ttaemun: causa
+
+{때문에} (ttaemune) tras un nombre quiere decir «a causa de»: {비 때문에} (bi ttaemune) «a causa de la lluvia».
+
+## Más contadores
+
+{번} (beon) cuenta veces: {세 번} (se beon) «tres veces». {잔} (jan) cuenta vasos y tazas: {물 한 잔} (mul han jan) «un vaso de agua».
+>
+v 것: coisa, ato de | thing, act of | cosa, acto de
+v 수: possibilidade | possibility | posibilidad
+v 때: momento, hora | time, moment | momento
+v 때문: causa | cause | causa
+v 번: vez | time (occasion) | vez
+v 잔: copo, xícara | cup, glass | vaso, taza
+v 모든: todo, todos | all, every | todo, todos
+v 죄인: pecador | sinner | pecador
+v 아직: ainda | still, yet | todavía
+v 바라다: esperar, desejar | to hope, to wish | esperar, desear
+r {-는} + {것}: a ação vira nome. | {-는} + {것}: the action becomes a noun. | {-는} + {것}: la acción se hace nombre.
+r {-(으)ㄹ} + {수} + {있다/없다}: poder, não poder. | {-(으)ㄹ} + {수} + {있다/없다}: can, cannot. | {-(으)ㄹ} + {수} + {있다/없다}: poder, no poder.
+r {-(으)ㄹ} + {때}: quando. Nome + {때문에}: por causa de. | {-(으)ㄹ} + {때}: when. Noun + {때문에}: because of. | {-(으)ㄹ} + {때}: cuando. Nombre + {때문에}: a causa de.
+n Duas maneiras de «não poder» | Two ways to say "cannot" | Dos maneras de «no poder» :: {못 가요} (mot gayo) e {갈 수 없어요} (gal su eopseoyo) querem dizer quase o mesmo. A primeira é mais curta e comum na fala; a segunda destaca que não há possibilidade. | {못 가요} (mot gayo) and {갈 수 없어요} (gal su eopseoyo) mean almost the same. The first is shorter and common in speech; the second stresses that there is no possibility. | {못 가요} (mot gayo) y {갈 수 없어요} (gal su eopseoyo) quieren decir casi lo mismo. La primera es más corta y común en el habla; la segunda destaca que no hay posibilidad.
+x 내가 모든 것을 할 수 있느니라 [PHP.4.13] :: naega modeun geoseul hal su inneunira :: Tudo posso. | I can do all things. | Todo lo puedo.
+x 우리가 아직 죄인 되었을 때에 [ROM.5.8] :: uriga ajik joein doeeosseul ttaee :: Quando ainda éramos pecadores. | When we were still sinners. | Cuando todavía éramos pecadores.
+x 모든 것을 참으며 모든 것을 믿으며 [1CO.13.7] :: modeun geoseul chameumyeo modeun geoseul mideumyeo :: Tudo suporta, tudo crê. | It endures all things, believes all things. | Todo lo soporta, todo lo cree.
+x 성경을 세 번 읽었어요. :: seonggyeongeul se beon ilgeosseoyo. :: Li a Bíblia três vezes. | I have read the Bible three times. | He leído la Biblia tres veces.
+t Expressões com nomes dependentes | Expressions with dependent nouns | Expresiones con nombres dependientes
+h Sentido | Meaning | Sentido || Com {가다} | With {가다} | Con {가다} || Com {먹다} | With {먹다} | Con {먹다}
+- o ato de | the act of | el acto de || 가는 것 (ganeun geot) || 먹는 것 (meongneun geot)
+- poder | can | poder || 갈 수 있다 (gal su itda) || 먹을 수 있다 (meogeul su itda)
+- não poder | cannot | no poder || 갈 수 없다 (gal su eopda) || 먹을 수 없다 (meogeul su eopda)
+- quando | when | cuando || 갈 때 (gal ttae) || 먹을 때 (meogeul ttae)
+? Como se diz «quando leio»? | How do you say "when I read"? | ¿Cómo se dice «cuando leo»? :: 읽을 때 ;; 읽는 것 ;; 읽을 수 :: {때} (ttae) é o momento; {읽을} (ilgeul) é {읽다} (ikda) com {-을} (-eul). | {때} (ttae) is the moment; {읽을} (ilgeul) is {읽다} (ikda) with {-을} (-eul). | {때} (ttae) es el momento; {읽을} (ilgeul) es {읽다} (ikda) con {-을} (-eul).
+_ Complete com uma sílaba, em hangul: 저는 할 ___ 있어요. («Eu posso fazer.») | Fill in one syllable, in Hangul: 저는 할 ___ 있어요. ("I can do it.") | Completa con una sílaba, en hangul: 저는 할 ___ 있어요. («Puedo hacerlo.») :: 수 :: É o nome que quer dizer «possibilidade». | It is the noun that means "possibility". | Es el nombre que quiere decir «posibilidad». :: {-ㄹ 수 있다} (-l su itda) é «poder», ao pé da letra «há possibilidade de». | {-ㄹ 수 있다} (-l su itda) is "can", literally "there is a possibility of". | {-ㄹ 수 있다} (-l su itda) es «poder», al pie de la letra «hay posibilidad de».
+? O que quer dizer {친구 때문에} (chingu ttaemune)? | What does {친구 때문에} (chingu ttaemune) mean? | ¿Qué quiere decir {친구 때문에} (chingu ttaemune)? :: por causa do amigo | because of the friend | a causa del amigo ;; quando o amigo vem | when the friend comes | cuando viene el amigo ;; para o amigo | for the friend | para el amigo :: {때문에} (ttaemune) depois de um nome dá a causa. | {때문에} (ttaemune) after a noun gives the cause. | {때문에} (ttaemune) tras un nombre da la causa.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: 두 번 = duas vezes | twice | dos veces ;; 두 잔 = dois copos | two glasses | dos vasos ;; 두 권 = dois livros | two books | dos libros ;; 두 명 = duas pessoas | two people | dos personas :: O número é o mesmo; o contador diz o que se conta. | The number is the same; the counter tells what is counted. | El número es el mismo; el contador dice qué se cuenta.
+
+# As Bíblias em coreano | Bibles in Korean | Las Biblias en coreano
+~ 개역한글, 개역개정, 새번역
+@ leit
+% JHN.11.25, JHN.1.5
+<pt
+O leitor coreano encontra várias traduções, e cada uma fala num tom.
+
+## Do começo até 1961
+
+O primeiro Novo Testamento completo em coreano saiu em 1887, feito por John Ross com colaboradores coreanos. A Bíblia inteira saiu em 1911. Depois de revisões, chegou-se ao {개역한글} (gaeyeokhangeul) de 1961, a KRV.
+
+## As mais recentes
+
+O {개역개정} (gaeyeokgaejeong), de 1998, atualiza palavras da KRV e mantém o tom solene; é muito usado nas igrejas protestantes. O {새번역} (saebeonyeok) usa uma língua mais próxima da atual. O {공동번역} (gongdongbeonyeok), de 1977, foi preparado por católicos e protestantes juntos.
+
+## O nome de Deus
+
+Os protestantes dizem {하나님} (hananim); os católicos dizem {하느님} (haneunim). As duas formas costumam ser ligadas a {하늘} (haneul) «céu», com o respeito de {님} (nim). Muitos protestantes ouvem também {하나} (hana) «um» na primeira.
+
+## Palavras antigas da KRV
+
+{가라사대} (garasadae) introduz a fala de Jesus ou de Deus, e hoje se diria {말씀하셨다} (malsseumhasyeotda) «disse». {가로되} (garodoe) faz o mesmo, em geral para as outras pessoas.
+>
+<en
+A Korean reader finds several translations, and each one speaks in its own tone.
+
+## From the beginning to 1961
+
+The first complete New Testament in Korean came out in 1887, made by John Ross with Korean co-workers. The whole Bible came out in 1911. After revisions came the {개역한글} (gaeyeokhangeul) of 1961, the KRV.
+
+## The more recent ones
+
+The {개역개정} (gaeyeokgaejeong), from 1998, updates words of the KRV and keeps the solemn tone; it is widely used in Protestant churches. The {새번역} (saebeonyeok) uses language closer to today's. The {공동번역} (gongdongbeonyeok), from 1977, was prepared by Catholics and Protestants together.
+
+## The name of God
+
+Protestants say {하나님} (hananim); Catholics say {하느님} (haneunim). Both forms are usually linked to {하늘} (haneul) "heaven", with the respectful {님} (nim). Many Protestants also hear {하나} (hana) "one" in the first.
+
+## Old words of the KRV
+
+{가라사대} (garasadae) introduces the speech of Jesus or God; today one would say {말씀하셨다} (malsseumhasyeotda) "said". {가로되} (garodoe) does the same, usually for other people.
+>
+<es
+El lector coreano encuentra varias traducciones, y cada una habla en un tono.
+
+## Del comienzo a 1961
+
+El primer Nuevo Testamento completo en coreano salió en 1887, hecho por John Ross con colaboradores coreanos. La Biblia entera salió en 1911. Tras varias revisiones se llegó al {개역한글} (gaeyeokhangeul) de 1961, la KRV.
+
+## Las más recientes
+
+El {개역개정} (gaeyeokgaejeong), de 1998, actualiza palabras de la KRV y mantiene el tono solemne; se usa mucho en las iglesias protestantes. El {새번역} (saebeonyeok) usa una lengua más cercana a la actual. El {공동번역} (gongdongbeonyeok), de 1977, fue preparado por católicos y protestantes juntos.
+
+## El nombre de Dios
+
+Los protestantes dicen {하나님} (hananim); los católicos dicen {하느님} (haneunim). Las dos formas suelen relacionarse con {하늘} (haneul) «cielo», con el respeto de {님} (nim). Muchos protestantes oyen también {하나} (hana) «uno» en la primera.
+
+## Palabras antiguas de la KRV
+
+{가라사대} (garasadae) introduce el habla de Jesús o de Dios, y hoy se diría {말씀하셨다} (malsseumhasyeotda) «dijo». {가로되} (garodoe) hace lo mismo, en general para las demás personas.
+>
+v 번역: tradução | translation | traducción
+v 구약: Antigo Testamento | Old Testament | Antiguo Testamento
+v 신약: Novo Testamento | New Testament | Nuevo Testamento
+v 장: capítulo | chapter | capítulo
+v 절: versículo | verse | versículo
+v 하느님: Deus (uso católico) | God (Catholic use) | Dios (uso católico)
+v 말씀하시다: dizer (com respeito) | to say (respectful) | decir (con respeto)
+v 어둠: trevas | darkness | tinieblas
+v 부활: ressurreição | resurrection | resurrección
+v 복음: evangelho | gospel | evangelio
+r {개역한글} é de 1961; {개역개정} é de 1998 e guarda o tom solene. | {개역한글} is from 1961; {개역개정} is from 1998 and keeps the solemn tone. | {개역한글} es de 1961; {개역개정} es de 1998 y guarda el tono solemne.
+r {하나님} é o uso protestante; {하느님}, o católico. | {하나님} is the Protestant use; {하느님}, the Catholic one. | {하나님} es el uso protestante; {하느님}, el católico.
+r {가라사대} e {가로되} anunciam uma fala. | {가라사대} and {가로되} announce that someone speaks. | {가라사대} y {가로되} anuncian que alguien habla.
+n Como se cita um versículo | How a verse is cited | Cómo se cita un versículo :: Capítulo é {장} (jang) e versículo é {절} (jeol), com os números da série chinesa: João 3.16 se lê {요한복음 삼 장 십육 절} (yohanbogeum sam jang simnyuk jeol). Nos Salmos usa-se {편} (pyeon) em vez de {장} (jang): {시편 이십삼 편} (sipyeon isipsam pyeon). | Chapter is {장} (jang) and verse is {절} (jeol), with numbers from the Chinese set: John 3:16 is read {요한복음 삼 장 십육 절} (yohanbogeum sam jang simnyuk jeol). For Psalms, {편} (pyeon) is used instead of {장} (jang): {시편 이십삼 편} (sipyeon isipsam pyeon). | Capítulo es {장} (jang) y versículo es {절} (jeol), con los números de la serie china: Juan 3.16 se lee {요한복음 삼 장 십육 절} (yohanbogeum sam jang simnyuk jeol). En los Salmos se usa {편} (pyeon) en lugar de {장} (jang): {시편 이십삼 편} (sipyeon isipsam pyeon).
+x 예수께서 가라사대 나는 부활이요 생명이니 [JHN.11.25] :: yesukkeseo garasadae naneun buhwariyo saengmyeongini :: Jesus disse: Eu sou a ressurreição e a vida. | Jesus said: I am the resurrection and the life. | Jesús dijo: Yo soy la resurrección y la vida.
+x 빛이 어두움에 비취되 [JHN.1.5] :: bichi eoduume bichwidoe :: A luz brilha nas trevas. | The light shines in the darkness. | La luz brilla en las tinieblas.
+x 예수님께서 말씀하셨어요. :: yesunimkkeseo malsseumhasyeosseoyo. :: Jesus disse. | Jesus said. | Jesús dijo.
+t Palavras da KRV e de hoje | Words of the KRV and of today | Palabras de la KRV y de hoy
+h KRV || Hoje | Today | Hoy || Sentido | Meaning | Sentido
+- 가라사대 (garasadae) || 말씀하셨다 (malsseumhasyeotda) || disse | said | dijo
+- 저희 (jeohui) || 그들 (geudeul) || eles | they | ellos
+- 어두움 (eoduum) || 어둠 (eodum) || trevas | darkness | tinieblas
+- 독생자 (doksaengja) || 외아들 (oeadeul) || filho único | only son | hijo único
+- 사랑하라 (saranghara) || 사랑하세요 (saranghaseyo) || ame | love | ame
+? Que tradução foi preparada por católicos e protestantes juntos? | Which translation was prepared by Catholics and Protestants together? | ¿Qué traducción fue preparada por católicos y protestantes juntos? :: 공동번역 ;; 개역한글 ;; 개역개정 :: {공동} (gongdong) quer dizer «conjunto»: é a tradução conjunta de 1977. | {공동} (gongdong) means "joint": it is the joint translation of 1977. | {공동} (gongdong) quiere decir «conjunto»: es la traducción conjunta de 1977.
+_ Escreva em hangul a palavra que os católicos coreanos usam para «Deus»: ___ | Write in Hangul the word that Korean Catholics use for "God": ___ | Escribe en hangul la palabra que los católicos coreanos usan para «Dios»: ___ :: 하느님 :: Compare com {하늘} (haneul) «céu». | Compare {하늘} (haneul) "heaven". | Compara con {하늘} (haneul) «cielo». :: Os católicos dizem {하느님} (haneunim), e os protestantes, {하나님} (hananim). | Catholics say {하느님} (haneunim), and Protestants say {하나님} (hananim). | Los católicos dicen {하느님} (haneunim), y los protestantes, {하나님} (hananim).
+? Na KRV, para que serve {가라사대} (garasadae)? | In the KRV, what is {가라사대} (garasadae) for? | En la KRV, ¿para qué sirve {가라사대} (garasadae)? :: introduzir uma fala | to introduce speech | introducir un habla ;; fazer uma pergunta | to ask a question | hacer una pregunta ;; negar uma ação | to negate an action | negar una acción :: Vem logo antes das palavras de Jesus ou de Deus. | It comes right before the words of Jesus or God. | Va justo antes de las palabras de Jesús o de Dios.
+& Ligue a palavra da KRV à de hoje. | Match the KRV word with today's word. | Une la palabra de la KRV con la de hoy. :: 저희 = 그들 ;; 어두움 = 어둠 ;; 독생자 = 외아들 ;; 가라사대 = 말씀하셨다 :: O sentido é o mesmo; a forma da direita é a que se usa hoje. | The meaning is the same; the form on the right is the one used today. | El sentido es el mismo; la forma de la derecha es la que se usa hoy.

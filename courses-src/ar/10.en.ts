@@ -2,106 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('Participles and verbal nouns'),
-  subtitle: T('كَاتِب، مَكْتُوب، كِتَابَة'),
-  section: T('The verb'),
-  body: C(`## Three derivatives, three functions
+  title: T('"The house of the Lord": two nouns together'),
+  subtitle: T('بَيْتُ الرَّبِّ، كِتَابِي'),
+  section: T('Noun and sentence'),
+  bibleRef: ['GEN.1.2', 'JHN.6.35', 'PSA.119.105', 'JHN.17.17'],
+  body: C(`To say "of", Arabic puts two nouns side by side: {بَيْتُ الرَّبِّ} (baytu r-rabbi) "the house of the Lord". Grammarians call this iḍāfa, "joining".
 
-The root {ك-ت-ب} produces nominal forms distinguished by vocalisation rather than by raw sense. {كَاتِب} has a long vowel and is the **active participle**: "whoever writes". {مَكْتُوب} begins with {م} and is the **passive participle**: "what was written". {كِتَابَة} ends in {ة} and is the **verbal noun**: "the writing", with no defined agent or patient.
+## Three rules
 
-## Whether a participle describes or names
+The first noun takes neither the article nor final n. The second goes into the genitive, ending in i. And it is the second that decides whether the whole is definite: {كِتَابُ مَلِكٍ} (kitābu malikin) "a book of a king", but {مَلِكُ الْأَرْضِ} (maliku l-arḍi) "the king of the earth".
 
-{كَاتِب} followed by an article and agreement works as a noun: {الكَاتِبُ} is "the scribe". Followed by a noun, it works as an adjective: {كَاتِبٌ عَالِمٌ} is "a learned scribe". The same holds for {مَكْتُوب} in {كَلِمَةٌ مَكْتُوبَةٌ} and for {عِلْمٌ عَمِيقٌ}.
+The first noun changes case with the sentence: u, a or i. Nothing may come between the two, not even an adjective.
 
-## The tense a participle does not have
+The chain can grow: {بَابُ بَيْتِ الْمَلِكِ} (bābu bayti l-maliki) "the door of the king's house".
 
-A participle has no tense of its own: saying {مَكْتُوب} asserts neither that the writing happened nor that it will. Tense comes from the verb accompanying it, if any. A translation that turns a participle into a past or a future adds something Arabic never said.
+## My, your, his
 
-## Reading criterion
+The owner can be a pronoun attached to the noun: {كِتَابِي} (kitābī) "my book", {كِتَابُكَ} (kitābuka) "your book", {كِتَابُهُ} (kitābuhu) "his book". The ending {-ī} "my" swallows the case vowel. After i, {-hu} sounds {-hi}: {فِي بَيْتِهِ} (fī baytihi) "in his house".
 
-Identify the vocalisation of the derivative: {ـاتِب} active, {مَـتُوب} passive, {ـتَابَة} verbal noun. Then check for the article: with an article it names, without one it describes. That check settles the translation in 1 Corinthians and the Psalms.`),
+The letter {ة} becomes {ت} before the pronoun: {كَلِمَة} (kalima), {كَلِمَتُهُ} (kalimatuhu) "his word".
+
+## Father and brother
+
+{أَب} (ab) "father" and {أَخ} (akh) "brother" lengthen the case vowel in this joining: {أَبُو} (abū), {أَبَا} (abā), {أَبِي} (abī). That is why the Lord's Prayer opens with {أَبَانَا} (abānā).`),
   vocab: [
-    V('كَاتِب', 'كتب', 'writer'),
-    V('مَكْتُوب', 'كتب', 'written'),
-    V('كِتَابَة', 'كتب', 'writing'),
-    V('عَالِم', 'علم', 'scholar; one who knows'),
-    V('حَافِظ', 'حفظ', 'guardian'),
-    V('مَحْبُوب', 'حب', 'beloved'),
-    V('مُبَارَك', 'بارك', 'blessed'),
-    V('إِيمَان', 'آمن', 'faith'),
-    V('عِلْم', 'علم', 'knowledge'),
-    V('حَمْد', 'حمد', 'praise'),
-    V('طُوبَى', 'طوبى', 'blessedness'),
-    V('آمَنُوا', 'آمن', 'they believed'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which is the active participle of {كتب}?'),
-    options: [T('written'), T('writer'), T('writing'), T('book')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'match',
-      prompt: T('Match form and function.'),
-      pairs: [
-        { a: T('writer'), b: T('active participle') },
-        { a: T('written'), b: T('passive participle') },
-        { a: T('writing'), b: T('verbal noun') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete {ال___}: {الْحَمْدُ} means “praise”.'),
-      answer: 'حَمْدُ',
-      hint: T('It is the verbal noun of praising.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {رَحْمَةُ اللهِ}, which word is governed?'),
-      options: [T('mercy'), T('God'), T('he had mercy'), T('God accusative')],
-      answer: 1,
-    },
+    V('رَبّ', 'رب', '(rabb) lord'),
+    V('أَخ', 'أخ', '(akh) brother'),
+    V('سِرَاج', 'سراج', '(sirāj) lamp'),
+    V('رِجْل', 'رجل', '(rijl) foot'),
+    V('كَلَام', 'كلام', '(kalām) words, speech'),
+    V('سَبِيل', 'سبيل', '(sabīl) path'),
+    V('اسْم', 'اسم', '(ism) name'),
+    V('مَلَكُوت', 'ملكوت', '(malakūt) kingdom'),
+    V('مَجْد', 'مجد', '(majd) glory'),
+    V('حَقّ', 'حق', '(ḥaqq) truth'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The active participle indicates present activity; the passive indicates result or resulting state.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'The verbal noun names the abstract event and can govern an object like its source verb.',
-      ),
-    },
-    { n: '3', text: T('The prefix {لِ} turns “mercy” into “to have mercy”.') },
+    { n: '1', text: T('First noun: no article, no n. Second noun: genitive.') },
+    { n: '2', text: T('The second noun decides whether the whole is definite.') },
+    { n: '3', text: T('With a pronoun, {ة} becomes {ت}: {كَلِمَة}, {كَلِمَتُهُ}.') },
   ],
   notes: [
-    {
-      label: T('Note'),
-      text: T(
-        'Not every verbal noun belongs rigidly to one form; teaching labels simplify the system.',
-      ),
-    },
+    { label: T('Possessive and article do not mix'), text: T('{كِتَابِي} is already definite, so it takes no {ال}. It works as in English: "my book", not "the my book".') },
   ],
   examples: [
-    { text: 'كَاتِبٌ جَدِيدٌ', gloss: T('a new writer') },
-    { text: 'كِتَابَةٌ مُبْدَعَةٌ', gloss: T('creative writing') },
-    { text: 'الْحَمْدُ لِلَّهِ', gloss: T('praise belongs to God') },
+    { text: 'وَرُوحُ اللهِ يَرِفُّ عَلَى وَجْهِ الْمِيَاهِ', translit: 'wa-rūḥu llāhi yariffu ʿalā wajhi l-miyāhi', gloss: T('And the Spirit of God was hovering over the face of the waters.') },
+    { text: 'سِرَاجٌ لِرِجْلِي كَلَامُكَ وَنُورٌ لِسَبِيلِي', translit: 'sirājun li-rijlī kalāmuka wa-nūrun li-sabīlī', gloss: T('Your word is a lamp to my foot and a light to my path.') },
+    { text: 'أَنَا هُوَ خُبْزُ الْحَيَاةِ', translit: 'anā huwa khubzu l-ḥayāti', gloss: T('I am the bread of life.') },
   ],
   tables: [
-    {
-      caption: T('Derivatives of كتب'),
-      head: [T('Category'), T('Pattern'), T('Result')],
-      rows: [
-        ['particípio ativo', 'فَاعِل', 'كَاتِب: quem escreve'],
-        ['particípio passivo', 'مَفْعُول', 'مَكْتُوب: que foi escrito'],
-        ['nome verbal', 'مَفْعَالَة / مَفْعِل', 'كِتَابَة: ato de escrever'],
-        ['nome verbal', 'فِعْلَة', 'صَلَاة: oração'],
-      ],
-    },
+    { caption: T('The attached pronouns'), head: [T('Owner'), T('Ending'), T('Example')], rows: [[T('I'), '{-ī}', 'كِتَابِي (kitābī)'], [T('you (man)'), '{-ka}', 'كِتَابُكَ (kitābuka)'], [T('you (woman)'), '{-ki}', 'كِتَابُكِ (kitābuki)'], [T('he'), '{-hu}', 'كِتَابُهُ (kitābuhu)'], [T('she'), '{-hā}', 'كِتَابُهَا (kitābuhā)'], [T('we'), '{-nā}', 'كِتَابُنَا (kitābunā)'], [T('you (several)'), '{-kum}', 'كِتَابُكُمْ (kitābukum)'], [T('they'), '{-hum}', 'كِتَابُهُمْ (kitābuhum)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you say "the spirit of God"?'), options: [T('الرُّوحُ اللهِ'), T('رُوحُ اللهِ'), T('رُوحٌ اللهُ')], answer: 1, explanation: T('The first noun takes neither article nor n, and the second ends in i.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write "my word", starting from {كَلِمَة}: ___'), answer: 'كلمتي', hint: T('The final feminine letter changes before the pronoun.'), explanation: T('{ة} becomes {ت} and takes {-ī}: {كَلِمَتِي}.') },
+    { kind: 'choose', prompt: T('Why does {بَيْتُ الرَّبِّ} mean "the house" and not "a house"?'), options: [T('The first noun ends in u'), T('The second noun is definite'), T('The second noun ends in i')], answer: 1, explanation: T('The second noun decides: {الرَّبِّ} has the article, so the whole becomes definite.') },
+    { kind: 'match', prompt: T('Match the possessive with the owner.'), pairs: [{ a: 'كِتَابُنَا', b: T('we') }, { a: 'كِتَابُهُ', b: T('he') }, { a: 'كِتَابُهَا', b: T('she') }, { a: 'كِتَابُكُمْ', b: T('you (several)') }], answer: [0, 1, 2, 3], explanation: T('The attached pronoun says whose book it is.') },
   ],
 };

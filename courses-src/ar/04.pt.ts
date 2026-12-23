@@ -2,107 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  title: T('Verbos no passado'),
-  subtitle: T('كَتَبَ: raízes e sufixos pessoais'),
-  section: T('O verbo'),
-  body: C(`## A raiz triconsonantal
+  title: T('O artigo: letras do sol e da lua'),
+  subtitle: T('الشَّمْس، الْقَمَر'),
+  section: T('As letras e os sons'),
+  bibleRef: ['JHN.1.5', 'GEN.1.1', 'PSA.23.1'],
+  body: C(`O artigo do árabe é um só: {ال} (al). Ele serve para masculino e feminino, singular e plural, e se escreve colado à palavra: {بَيْت} (bayt) «casa», {الْبَيْت} (al-bayt) «a casa».
 
-Cada verbo árabe nasce de uma raiz de três consoantes, e é ela que carrega o significado. {ك-ت-ب} significa escrever; {ق-و-ل} dizer; {خ-ل-ق} criar. A raiz não é uma palavra: é um padrão de três consoantes ao qual se encaixam vogais e sufixos. Por isso dois verbos da mesma raiz se reconhecem mesmo sem nenhuma semelhança de forma.
+## Letras da lua
 
-## O passado
+Diante de metade das letras o {ل} se ouve. São as letras da lua, por causa de {الْقَمَر} (al-qamar) «a lua».
 
-O passado se forma acrescentando vogais e um sufixo de pessoa. Compare {كَتَبَ} (ele), {كَتَبَتْ} (ela), {كَتَبْتَ} (tu), {كَتَبْتُ} (eu), {كَتَبْنَا} (nós) e {كَتَبُوا} (eles). O final {وا} é a marca do plural masculino; {نا}, a do plural comum. Quem termina em {ت} é a segunda pessoa ou a terceira feminina — é o contexto que separa as duas.
+## Letras do sol
 
-## Vogais epentéticos
+Diante da outra metade o {ل} se escreve, mas não se diz: a letra seguinte dobra no lugar dele. São as letras do sol, por causa de {الشَّمْس} (ash-shams) «o sol». Também {النُّور} (an-nūr) «a luz» e {الرَّبّ} (ar-rabb) «o Senhor». Repare na shadda: ela avisa.
 
-As vogais do passado não são arbitrárias: {كَتَبَ} traz {ا} após a primeira consoante, e a segunda consoante recebe {ـَ}. Em raízes que terminam em consoante média, aparece {ـِ} sob a última: {قَالَ}. É essa regra que permite distinguir uma raiz triconsonantal de uma fraca, tema da lição 8.
+São as letras ditas com a ponta da língua, perto do próprio l. A língua já está ali e passa direto.
 
-## O tempo na frase
+## O a que some
 
-Em Gênesis 1:3, {وَقَالَ اللهُ: لِيَكُنْ نُورٌ} a estrutura é verbo no passado seguido de ordem no jussivo. O passado de {ق-و-ل} narrou; o {لِيَكُنْ} ordena. O verbo {خَلَقَ} aparece em seguida, e é a forma que a tradução corrente diz "houve luz" — o português genérico esconde a distinção que o árabe mantém.
+Depois de uma vogal, o a do artigo não se pronuncia: {فِي الْبَيْتِ} (fī l-bayti) «na casa», {وَالنُّور} (wa-n-nūr) «e a luz». A escrita continua com alif.
 
-## Critério de leitura
+## «Um» não se diz
 
-Ao encontrar um verbo no texto, retire primeiro a raiz de três consoantes, depois identifique o sufixo de pessoa e só então interprete o tempo. A raiz é o que permite a pesquisa no dicionário.`),
+Não há artigo indefinido. O n final faz esse papel: {كِتَابٌ} (kitābun) «um livro», {الْكِتَاب} (al-kitāb) «o livro». Artigo e n final não aparecem juntos.`),
   vocab: [
-    V('كَتَبَ', 'كتب', 'ele escreveu'),
-    V('كَتَبَتْ', 'كتب', 'ela escreveu'),
-    V('كَتَبْتَ', 'كتب', 'tu escreveste'),
-    V('كَتَبْتُ', 'كتب', 'eu escrevi'),
-    V('كَتَبْنَا', 'كتب', 'nós escrevemos'),
-    V('كَتَبُوا', 'كتب', 'eles escreveram'),
-    V('قَالَ', 'قال', 'ele disse'),
-    V('خَلَقَ', 'خلق', 'ele criou'),
-    V('آمَنَ', 'آمن', 'ele creu'),
-    V('أَنَا', 'أنا', 'eu'),
-    V('أَنْتَ', 'أنت', 'tu'),
-    V('نَحْنُ', 'نحن', 'nós'),
-  ],
-  exercise: {
-    kind: 'fill',
-    prompt: T('Complete: ___ كَتَبَ (ele escreveu).'),
-    answer: 'هُوَ',
-    hint: T('Pronome de terceira pessoa masculina.'),
-  },
-  exercises: [
-    {
-      kind: 'match',
-      prompt: T('Associe pessoa e forma.'),
-      pairs: [
-        { a: T('eu'), b: T('كَتَبْتُ') },
-        { a: T('nós'), b: T('كَتَبْنَا') },
-        { a: T('ela'), b: T('كَتَبَتْ') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual raiz significa escrever?'),
-      options: [T('ق-و-ل'), T('ك-ت-ب'), T('خ-ل-ق'), T('آ-م-ن')],
-      answer: 1,
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em {وَقَالَ اللهُ}, qual função tem اللهُ?'),
-      options: [T('objeto'), T('sujeito'), T('advérbio'), T('numeral')],
-      answer: 1,
-    },
+    V('شَمْس', 'شمس', '(shams) sol'),
+    V('قَمَر', 'قمر', '(qamar) lua'),
+    V('نُور', 'نور', '(nūr) luz'),
+    V('ظُلْمَة', 'ظلمة', '(ẓulma) trevas'),
+    V('بَدْء', 'بدء', '(badʾ) começo'),
+    V('حَيَاة', 'حياة', '(ḥayāh) vida'),
+    V('سَمَاء', 'سماء', '(samāʾ) céu'),
+    V('أَرْض', 'أرض', '(arḍ) terra'),
+    V('وَ', 'و', '(wa) e'),
+    V('الله', 'الله', '(Allāh) Deus'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('A raiz descreve o significado; não aparece sozinha como palavra funcional.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'O passadoBuiltin ends com sufixo pessoal, exceto 3.ª m., cuja terminação -a é ambígua em contexto.',
-      ),
-    },
-    { n: '3', text: T('A negação do passado pode ser {لَمْ} + jussivo, como em {لَمْ يَكْتُبْ}.') },
+    { n: '1', text: T('Letra da lua: diz-se al-. Letra do sol: o l vira a letra seguinte.') },
+    { n: '2', text: T('O artigo se escreve sempre igual, {ال}, colado à palavra.') },
+    { n: '3', text: T('Depois de vogal, o a inicial do artigo cai na fala.') },
   ],
   notes: [
-    {
-      label: T('Ordem'),
-      text: T('A ordem verbo-sujeito-objeto é típica, mas a posição do sujeito pode variar.'),
-    },
+    { label: T('O nome de Deus'), text: T('{الله} (Allāh) tem forma própria: o l é duplo e a vogal seguinte é longa, embora o alif não se escreva. É a palavra «Deus» na Bíblia em árabe, desde Gênesis 1:1.') },
   ],
   examples: [
-    { text: 'قَالَ اللهُ', gloss: T('allāhu qāla — Deus disse') },
-    { text: 'آمَنْتُ بِالله', gloss: T('āmantu billāh — eu creu em Deus') },
-    { text: 'لِيَكُنْ نُورٌ', gloss: T('li-yakun nūr — haja luz') },
+    { text: 'وَالنُّورُ يُضِيءُ فِي الظُّلْمَةِ', translit: 'wa-n-nūru yuḍīʾu fī ẓ-ẓulmati', gloss: T('E a luz brilha nas trevas.') },
+    { text: 'فِي الْبَدْءِ', translit: 'fī l-badʾi', gloss: T('No princípio.') },
+    { text: 'الشَّمْسُ وَالْقَمَرُ', translit: 'ash-shamsu wa-l-qamaru', gloss: T('O sol e a lua.') },
   ],
   tables: [
-    {
-      caption: T('Paradigma de كتب'),
-      head: [T('Pessoa'), T('Singular'), T('Plural')],
-      rows: [
-        ['1.ª', 'كَتَبْتُ', 'كَتَبْنَا'],
-        ['2.ª m.', 'كَتَبْتَ', 'كَتَبْتُمْ'],
-        ['2.ª f.', 'كَتَبْتِ', 'كَتَبْتُنَّ'],
-        ['3.ª m.', 'كَتَبَ', 'كَتَبُوا'],
-        ['3.ª f.', 'كَتَبَتْ', 'كَتَبْنَ'],
-      ],
-    },
+    { caption: T('As duas metades do alfabeto'), head: [T('Grupo'), T('Letras'), T('Exemplos')], rows: [[T('sol'), 'ت ث د ذ ر ز س ش ص ض ط ظ ل ن', 'الشَّمْس (ash-shams)'], [T('sol'), 'د', 'الدَّم (ad-dam)'], [T('sol'), 'س', 'السَّلَام (as-salām)'], [T('lua'), 'ا ب ج ح خ ع غ ف ق ك م ه و ي', 'الْقَمَر (al-qamar)'], [T('lua'), 'ح', 'الْحَيَاة (al-ḥayāh)'], [T('lua'), 'ا', 'الْأَرْض (al-arḍ)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Como se lê {السَّمَاء}?'), options: [T('al-samāʾ'), T('as-samāʾ'), T('samāʾ-al')], answer: 1, explanation: T('{س} é letra do sol: o l não se ouve e o s dobra.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Ponha o artigo em {بَيْت} («a casa»): ___'), answer: 'البيت', hint: T('O artigo se escreve colado, numa palavra só.'), explanation: T('{ب} é letra da lua, e o l se ouve: {الْبَيْت}, al-bayt.') },
+    { kind: 'choose', prompt: T('Em qual palavra o l do artigo se ouve?'), options: [T('النُّور'), T('الْقَمَر'), T('الرَّبّ')], answer: 1, explanation: T('{ق} é letra da lua. {ن} e {ر} são letras do sol e trazem shadda.') },
+    { kind: 'match', prompt: T('Ligue a palavra à leitura.'), pairs: [{ a: 'النُّور', b: 'an-nūr' }, { a: 'السَّلَام', b: 'as-salām' }, { a: 'الدَّم', b: 'ad-dam' }, { a: 'الْحَيَاة', b: 'al-ḥayāh' }], answer: [0, 1, 2, 3], explanation: T('Só diante de {ح}, letra da lua, o l continua a soar.') },
   ],
 };

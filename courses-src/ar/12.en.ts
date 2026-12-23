@@ -2,99 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 12,
-  title: T('Prepositions and adverbs'),
-  subtitle: T('Relation, time, and place'),
-  section: T('The noun'),
-  body: C(`## The preposition governs the case
+  title: T('Having, being near and other relations'),
+  subtitle: T('لِ، بِ، عِنْدَ، بَيْنَ'),
+  section: T('The small words'),
+  bibleRef: ['PSA.24.1', 'MAT.14.17', 'JHN.1.14', 'MAT.6.13'],
+  body: C(`Some relation words have a single letter and attach to the next noun. Others are old nouns of place, ending in a.
 
-A prepositional particle is not merely "to": it determines the case of the noun that follows. {فِي الْبَدْءِ} puts the noun in the genitive, and the ending {ـِ} is the proof. So does {إِلَى النُّورِ}. So does {عَلَى السَّمَاءِ}. The ending of the governed noun is the most reliable marker there is: read the word, not the preposition.
+## {لِ}: for, belonging to
 
-## The mark of government
+{لِ} (li) marks the owner or the receiver. With the article, the alif drops: {لِلرَّبِّ} (li-r-rabbi) "the Lord's, to the Lord". With a pronoun the vowel becomes a: {لَهُ} (lahu) "his, to him", {لَكَ} (laka) "yours, to you"; but {لِي} (lī) "mine, to me".
 
-The noun loses the indefinite form and takes the genitive, visible both in a common noun ({الْبَدْءِ}) and in pronouns: {مِنْهُ}, {إِلَيْهِ}, {عَلَيْهِ}. When the ending is ambiguous, the following preposition breaks the tie — which is why biblical text repeats prepositions and names.
+## Saying "have"
 
-## {مَعَ} and pronouns
+Arabic does not use a verb like our "have". It says "to him there is": {لَهُ ابْنٌ} (lahu bnun) "he has a son", {لِي كِتَابٌ} (lī kitābun) "I have a book". The thing owned is the subject, ending in u. In the past {كَانَ} comes in: {كَانَ لَهُ ابْنٌ} (kāna lahu bnun) "he had a son".
 
-{مَعَ} means "with", but with pronouns it takes two forms: {مَعَنَا}, {مَعَهُ} (accusative) and {مَعِى}, {مَعَهُ} (genitive) depending on position. Treat {مَعَ} as two distinct prepositions and the analysis becomes safe. The same holds for {حَاشَا} and {خِلَافَ}, which require the genitive.
+## {بِ}: with, by means of
 
-## Reading criterion
+{بِ} (bi) shows the means or the contact: {بِاسْمِي} (bi-smī) "in my name", {بِالْحَقِّ} (bi-l-ḥaqqi) "with the truth".
 
-Start from the noun, identify the case from the ending, and only then attach the preposition. If the ending shows a genitive, translate the relation instead of repeating the preposition as a generic "of" — in {مِنَ اللهِ} the preposition is already inside the word.`),
+## Place and time
+
+{عِنْدَ} (ʿinda) is "beside, with" and also "to have on hand": {عِنْدَنَا} (ʿindanā) "we have here". {بَيْنَ} (bayna) is "between, among", {قَبْلَ} (qabla) "before", {بَعْدَ} (baʿda) "after", {تَحْتَ} (taḥta) "under", {فَوْقَ} (fawqa) "above", {أَمَامَ} (amāma) "in front of". The noun after them goes into the genitive.`),
   vocab: [
-    V('فِي', 'في', 'in; within'),
-    V('مِنْ', 'من', 'from; of; starting from'),
-    V('إِلَى', 'إلى', 'to; until'),
-    V('عَلَى', 'على', 'on; upon'),
-    V('بِاسْمِ', 'اسم', 'in the name of'),
-    V('مَعَ', 'مع', 'with'),
-    V('عِنْدَ', 'عند', 'at; with'),
-    V('بَيْنَ', 'بين', 'between'),
-    V('كَانَ', 'كان', 'to be'),
-    V('أَيْضًا', 'أيضا', 'also'),
-    V('الآنَ', 'الآن', 'now'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What case do {فِي}, {مِنْ}, {إِلَى}, and {عَلَى} govern?'),
-    options: [T('genitive'), T('nominative'), T('accusative'), T('vocal')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('In {مِنَ ___} (from God), complete the noun.'),
-      answer: 'اللهِ',
-      hint: T('The noun is genitive.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which phrase uses “also”?'),
-      options: [T('also'), T('here'), T('to'), T('with')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match preposition and meaning.'),
-      pairs: [
-        { a: T('in'), b: T('in') },
-        { a: T('from'), b: T('from') },
-        { a: T('on'), b: T('on') },
-      ],
-      answer: [0, 1, 2],
-    },
+    V('لِ', 'ل', '(li) for, to'),
+    V('بِ', 'ب', '(bi) with, by, in'),
+    V('عِنْدَ', 'عند', '(ʿinda) beside, with'),
+    V('بَيْنَ', 'بين', '(bayna) between, among'),
+    V('قَبْلَ', 'قبل', '(qabla) before'),
+    V('بَعْدَ', 'بعد', '(baʿda) after'),
+    V('تَحْتَ', 'تحت', '(taḥta) under'),
+    V('فَوْقَ', 'فوق', '(fawqa) above'),
+    V('أَمَامَ', 'أمام', '(amāma) in front of'),
+    V('جَسَد', 'جسد', '(jasad) body, flesh'),
   ],
   rules: [
-    { n: '1', text: T('Prepositions normally govern the genitive of the following noun.') },
-    { n: '2', text: T('The -i ending is a case clue: {بَيْتِ} after {فِي}.') },
-    {
-      n: '3',
-      text: T(
-        'Adverbs are not governed nouns: {هُنَا} means “here” and can occupy a freer position.',
-      ),
-    },
+    { n: '1', text: T('{لِ} + {ال} is written {لِلْ}, without alif.') },
+    { n: '2', text: T('"Have" is {لِ} or {عِنْدَ} + owner, and the thing owned stays in the nominative.') },
+    { n: '3', text: T('Before a pronoun, {لِ} becomes {لَ}, except in {لِي}.') },
   ],
   notes: [
-    {
-      label: T('Case'),
-      text: T('The same particle may change with its complement: {مَعَ اللهِ} versus {مَعَنَا}.'),
-    },
+    { label: T('"Between" with a pronoun'), text: T('{بَيْنَ} attaches to the pronoun: {بَيْنَنَا} (baynanā) "among us", as in John 1:14. With two pronouns the word is repeated: {بَيْنِي وَبَيْنَكَ} (baynī wa-baynaka) "between me and you".') },
   ],
   examples: [
-    { text: 'فِي السَّمَاوَاتِ', gloss: T('in the heavens') },
-    { text: 'عِنْدَ اللهِ', gloss: T('with God') },
-    { text: 'اللهُ مَعَنَا', gloss: T('God with us') },
+    { text: 'لِلرَّبِّ الْأَرْضُ وَمِلْؤُهَا', translit: 'li-r-rabbi l-arḍu wa-milʾuhā', gloss: T('The earth is the Lord\'s, and its fullness.') },
+    { text: 'لَيْسَ عِنْدَنَا ههُنَا إِلَّا خَمْسَةُ أَرْغِفَةٍ وَسَمَكَتَانِ', translit: 'laysa ʿindanā hāhunā illā khamsatu arghifatin wa-samakatāni', gloss: T('We have here only five loaves and two fish.') },
+    { text: 'وَالْكَلِمَةُ صَارَ جَسَدًا وَحَلَّ بَيْنَنَا', translit: 'wa-l-kalimatu ṣāra jasadan wa-ḥalla baynanā', gloss: T('And the Word became flesh and dwelt among us.') },
+    { text: 'لِأَنَّ لَكَ الْمُلْكَ', translit: 'li-anna laka l-mulka', gloss: T('For yours is the kingdom.') },
   ],
   tables: [
-    {
-      caption: T('Main prepositions'),
-      head: [T('Preposition'), T('Portuguese'), T('Case')],
-      rows: [
-        ['فِي', 'em; dentro', 'genitivo'],
-        ['مِنْ', 'de; desde', 'genitivo'],
-        ['إِلَى', 'a; até', 'genitivo'],
-        ['عَلَى', 'sobre', 'genitivo'],
-        ['مَعَ', 'com', 'genitivo; acusativo pronominal'],
-      ],
-    },
+    { caption: T('"Have" with {لِ}'), head: [T('Owner'), T('Has a book')], rows: [[T('I'), 'لِي كِتَابٌ (lī kitābun)'], [T('you (man)'), 'لَكَ كِتَابٌ (laka kitābun)'], [T('he'), 'لَهُ كِتَابٌ (lahu kitābun)'], [T('she'), 'لَهَا كِتَابٌ (lahā kitābun)'], [T('we'), 'لَنَا كِتَابٌ (lanā kitābun)'], [T('they'), 'لَهُمْ كِتَابٌ (lahum kitābun)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you write "to the Lord"?'), options: [T('لِلرَّبِّ'), T('لِالرَّبِّ'), T('لِلرَّبُّ')], answer: 0, explanation: T('The alif of the article disappears after {لِ}, and the noun ends in i.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with {لِ} + "he": "___ ابْنٌ" ("he has a son")'), answer: 'له', hint: T('A single word: the preposition with the pronoun attached.'), explanation: T('Before a pronoun {لِ} has a: {لَهُ}. "A son" is the subject.') },
+    { kind: 'choose', prompt: T('In {لِي كِتَابٌ}, why does the last word end in un?'), options: [T('Because "book" is the subject'), T('Because it follows a preposition'), T('Because "book" is the object')], answer: 0, explanation: T('The sentence says "to me there is a book": the book is the subject, in the nominative.') },
+    { kind: 'match', prompt: T('Match the word with its meaning.'), pairs: [{ a: 'قَبْلَ', b: T('before') }, { a: 'بَعْدَ', b: T('after') }, { a: 'تَحْتَ', b: T('under') }, { a: 'فَوْقَ', b: T('above') }], answer: [0, 1, 2, 3], explanation: T('They are two pairs of opposites: one of time, the other of place.') },
   ],
 };

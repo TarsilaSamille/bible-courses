@@ -1,0 +1,554 @@
+# O tom do verbo: três finais | The tone of the verb: three endings | El tono del verbo: tres finales
+~ 가요, 갑니다, 간다
+@ verbo
+% JHN.1.1, JHN.1.4, JHN.14.6
+<pt
+Em coreano, o final do verbo mostra o tom da conversa. A mesma ação, «ir», pode ter três finais, conforme a quem se fala.
+
+## O tom educado do dia a dia
+
+É a terminação que você já conhece: {가요} (gayo), {먹어요} (meogeoyo). Serve na loja, na rua, com colegas.
+
+## O tom formal
+
+Em discursos, notícias, cultos e apresentações usa-se {-습니다} (-seumnida) depois de consoante e {-ㅂ니다} (-mnida) depois de vogal: {먹습니다} (meokseumnida), {갑니다} (gamnida). A pergunta troca {다} (da) por {까} (kka): {갑니까?} (gamnikka?).
+
+## O tom de livro
+
+Jornais, livros e diários usam {-다} (-da). Nos verbos de ação há {-ㄴ다} (-nda) depois de vogal e {-는다} (-neunda) depois de consoante: {간다} (ganda), {먹는다} (meongneunda).
+
+## O verbo «ser»
+
+«Ser» é {이다} (ida) e se cola ao nome. No tom educado: {책이에요} (chaegieyo) «é um livro», depois de consoante, e {친구예요} (chinguyeyo) «é um amigo», depois de vogal. No formal: {책입니다} (chaegimnida). No de livro: {책이다} (chaegida).
+>
+<en
+In Korean, the end of the verb shows the tone of the conversation. The same action, "go", can have three endings, depending on who is listening.
+
+## The polite everyday tone
+
+This is the ending you already know: {가요} (gayo), {먹어요} (meogeoyo). It works in a shop, in the street, with colleagues.
+
+## The formal tone
+
+Speeches, news, church services and presentations use {-습니다} (-seumnida) after a consonant and {-ㅂ니다} (-mnida) after a vowel: {먹습니다} (meokseumnida), {갑니다} (gamnida). The question changes {다} (da) into {까} (kka): {갑니까?} (gamnikka?).
+
+## The tone of books
+
+Newspapers, books and diaries use {-다} (-da). Action verbs have {-ㄴ다} (-nda) after a vowel and {-는다} (-neunda) after a consonant: {간다} (ganda), {먹는다} (meongneunda).
+
+## The verb "to be"
+
+"To be" is {이다} (ida) and it attaches to the noun. In the polite tone: {책이에요} (chaegieyo) "it is a book", after a consonant, and {친구예요} (chinguyeyo) "it is a friend", after a vowel. In the formal tone: {책입니다} (chaegimnida). In the tone of books: {책이다} (chaegida).
+>
+<es
+En coreano, el final del verbo muestra el tono de la conversación. La misma acción, «ir», puede tener tres finales, según a quién se habla.
+
+## El tono cortés de cada día
+
+Es la terminación que ya conoces: {가요} (gayo), {먹어요} (meogeoyo). Sirve en la tienda, en la calle, con colegas.
+
+## El tono formal
+
+En discursos, noticias, cultos y presentaciones se usa {-습니다} (-seumnida) tras consonante y {-ㅂ니다} (-mnida) tras vocal: {먹습니다} (meokseumnida), {갑니다} (gamnida). La pregunta cambia {다} (da) por {까} (kka): {갑니까?} (gamnikka?).
+
+## El tono de los libros
+
+Periódicos, libros y diarios usan {-다} (-da). En los verbos de acción hay {-ㄴ다} (-nda) tras vocal y {-는다} (-neunda) tras consonante: {간다} (ganda), {먹는다} (meongneunda).
+
+## El verbo «ser»
+
+«Ser» es {이다} (ida) y se une al nombre. En el tono cortés: {책이에요} (chaegieyo) «es un libro», tras consonante, y {친구예요} (chinguyeyo) «es un amigo», tras vocal. En el formal: {책입니다} (chaegimnida). En el de los libros: {책이다} (chaegida).
+>
+v 이다: ser | to be | ser
+v 갑니다=가다: vai (formal) | goes (formal) | va (formal)
+v 먹습니다=먹다: come (formal) | eats (formal) | come (formal)
+v 말하다: falar, dizer | to speak, to say | hablar, decir
+v 배우다: aprender | to learn | aprender
+v 길: caminho | way, road | camino
+v 진리: verdade | truth | verdad
+v 생명: vida | life | vida
+v 한국어: língua coreana | Korean language | lengua coreana
+v 성경: Bíblia | Bible | Biblia
+r Dia a dia: {-아요/-어요}. Formal: {-ㅂ니다/-습니다}. Livro: {-다}. | Everyday: {-아요/-어요}. Formal: {-ㅂ니다/-습니다}. Books: {-다}. | Cada día: {-아요/-어요}. Formal: {-ㅂ니다/-습니다}. Libros: {-다}.
+r {-습니다} depois de consoante, {-ㅂ니다} depois de vogal. | {-습니다} after a consonant, {-ㅂ니다} after a vowel. | {-습니다} tras consonante, {-ㅂ니다} tras vocal.
+r «Ser» educado: {-이에요} depois de consoante, {-예요} depois de vogal. | Polite "to be": {-이에요} after a consonant, {-예요} after a vowel. | «Ser» cortés: {-이에요} tras consonante, {-예요} tras vocal.
+n O tom da Bíblia antiga | The tone of the older Bible | El tono de la Biblia antigua :: A versão KRV, de 1961, usa finais solenes que não são da conversa de hoje: {-라} (-ra) e {-니라} (-nira). {빛이라} (bichira) equivale a {빛이다} (bichida), «é a luz». Aprenda a reconhecê-los, não a falar assim. | The KRV version, from 1961, uses solemn endings that do not belong to today's conversation: {-라} (-ra) and {-니라} (-nira). {빛이라} (bichira) is the same as {빛이다} (bichida), "it is the light". Learn to recognize them, not to speak like that. | La versión KRV, de 1961, usa finales solemnes que no son de la conversación de hoy: {-라} (-ra) y {-니라} (-nira). {빛이라} (bichira) equivale a {빛이다} (bichida), «es la luz». Aprende a reconocerlos, no a hablar así.
+x 저는 한국어를 배웁니다. :: jeoneun hangugeoreul baeumnida. :: Eu aprendo coreano. | I am learning Korean. | Yo aprendo coreano.
+x 이 생명은 사람들의 빛이라 [JHN.1.4] :: i saengmyeongeun saramdeurui bichira :: Esta vida é a luz das pessoas. | This life is the light of people. | Esta vida es la luz de las personas.
+x 내가 곧 길이요 진리요 생명이니 [JHN.14.6] :: naega got giriyo jilliyo saengmyeongini :: Eu sou o caminho, a verdade e a vida. | I am the way, the truth and the life. | Yo soy el camino, la verdad y la vida.
+t Os três tons no presente | The three tones in the present | Los tres tonos en presente
+h Verbo | Verb | Verbo || Dia a dia | Everyday | Cada día || Formal || Livro | Books | Libros
+- 가다 (gada) || 가요 (gayo) || 갑니다 (gamnida) || 간다 (ganda)
+- 먹다 (meokda) || 먹어요 (meogeoyo) || 먹습니다 (meokseumnida) || 먹는다 (meongneunda)
+- 하다 (hada) || 해요 (haeyo) || 합니다 (hamnida) || 한다 (handa)
+- 책이다 (chaegida) || 책이에요 (chaegieyo) || 책입니다 (chaegimnida) || 책이다 (chaegida)
+? Num discurso formal, «(eu) leio» é: | In a formal speech, "(I) read" is: | En un discurso formal, «(yo) leo» es: :: 읽습니다 ;; 읽는다 ;; 읽어요 :: {-습니다} (-seumnida) é o final formal depois de consoante. {읽는다} (ingneunda) é de livro e {읽어요} (ilgeoyo) é do dia a dia. | {-습니다} (-seumnida) is the formal ending after a consonant. {읽는다} (ingneunda) belongs to books and {읽어요} (ilgeoyo) to everyday talk. | {-습니다} (-seumnida) es el final formal tras consonante. {읽는다} (ingneunda) es de los libros y {읽어요} (ilgeoyo) es de cada día.
+_ Escreva {오다} (oda) «vir» no tom formal: 친구가 ___. («O amigo vem.») | Write {오다} (oda) "come" in the formal tone: 친구가 ___. ("The friend comes.") | Escribe {오다} (oda) «venir» en el tono formal: 친구가 ___. («El amigo viene.») :: 옵니다 :: O radical termina em vogal. | The stem ends in a vowel. | La raíz termina en vocal. :: Depois de vogal, {ㅂ} (p) entra embaixo do radical e vem {니다} (nida): {옵니다} (omnida). | After a vowel, {ㅂ} (p) goes under the stem and {니다} (nida) follows: {옵니다} (omnida). | Tras vocal, {ㅂ} (p) entra debajo de la raíz y sigue {니다} (nida): {옵니다} (omnida).
+? Como se diz «é um amigo», no tom do dia a dia? | How do you say "it is a friend" in the everyday tone? | ¿Cómo se dice «es un amigo» en el tono de cada día? :: 친구예요 ;; 친구이에요 ;; 친구입니다 :: {친구} (chingu) termina em vogal e pede {예요} (yeyo). {친구입니다} (chinguimnida) está certo, mas é formal. | {친구} (chingu) ends in a vowel and takes {예요} (yeyo). {친구입니다} (chinguimnida) is correct, but formal. | {친구} (chingu) termina en vocal y pide {예요} (yeyo). {친구입니다} (chinguimnida) es correcto, pero formal.
+& Ligue a forma ao tom. | Match the form with its tone. | Une la forma con su tono. :: 가요 = conversa do dia a dia | everyday talk | conversación de cada día ;; 갑니다 = discurso formal | formal speech | discurso formal ;; 간다 = livro ou diário | book or diary | libro o diario :: A ação é a mesma; muda só a relação com quem ouve ou lê. | The action is the same; only the relation with the listener or reader changes. | La acción es la misma; cambia solo la relación con quien escucha o lee.
+
+# Passado, futuro e ação em curso | Past, future and ongoing action | Pasado, futuro y acción en curso
+~ 갔어요, 갈 거예요, 가고 있어요
+@ verbo
+% JHN.19.30, JHN.8.32, GEN.1.3
+<pt
+O tempo entra entre o radical e o final. O final de tom continua o mesmo.
+
+## O passado
+
+Junte {-았-} (-at-) ou {-었-} (-eot-) ao radical, com a mesma escolha de vogal do presente: {앉다} (anda) dá {앉았어요} (anjasseoyo) «sentou-se», {먹다} (meokda) dá {먹었어요} (meogeosseoyo) «comeu». Quando há vogais que se juntam: {가다} (gada) dá {갔어요} (gasseoyo), {오다} (oda) dá {왔어요} (wasseoyo). {하다} (hada) dá {했어요} (haesseoyo). Depois da marca de passado vem sempre {-어요}, nunca {-아요}.
+
+## O futuro
+
+O futuro comum junta {-ㄹ 거예요} (-l geoyeyo) depois de vogal e {-을 거예요} (-eul geoyeyo) depois de consoante: {갈 거예요} (gal geoyeyo) «vou ir», {먹을 거예요} (meogeul geoyeyo) «vou comer».
+
+## A ação em curso
+
+{-고 있어요} (-go isseoyo) mostra o que está acontecendo: {읽고 있어요} (ilgo isseoyo) «estou lendo». O presente simples também pode ter esse sentido.
+
+## Tom formal
+
+Basta trocar o final: {갔습니다} (gatseumnida), {갈 겁니다} (gal geomnida), {읽고 있습니다} (ilgo itseumnida).
+>
+<en
+Tense goes between the stem and the ending. The ending that shows the tone stays the same.
+
+## The past
+
+Add {-았-} (-at-) or {-었-} (-eot-) to the stem, with the same choice of vowel as in the present: {앉다} (anda) gives {앉았어요} (anjasseoyo) "sat down", {먹다} (meokda) gives {먹었어요} (meogeosseoyo) "ate". When vowels merge: {가다} (gada) gives {갔어요} (gasseoyo), {오다} (oda) gives {왔어요} (wasseoyo). {하다} (hada) gives {했어요} (haesseoyo). After the past marker comes always {-어요}, never {-아요}.
+
+## The future
+
+The common future adds {-ㄹ 거예요} (-l geoyeyo) after a vowel and {-을 거예요} (-eul geoyeyo) after a consonant: {갈 거예요} (gal geoyeyo) "will go", {먹을 거예요} (meogeul geoyeyo) "will eat".
+
+## Ongoing action
+
+{-고 있어요} (-go isseoyo) shows what is happening now: {읽고 있어요} (ilgo isseoyo) "I am reading". The simple present can also have this meaning.
+
+## Formal tone
+
+Just change the ending: {갔습니다} (gatseumnida), {갈 겁니다} (gal geomnida), {읽고 있습니다} (ilgo itseumnida).
+>
+<es
+El tiempo entra entre la raíz y el final. El final de tono sigue igual.
+
+## El pasado
+
+Añade {-았-} (-at-) o {-었-} (-eot-) a la raíz, con la misma elección de vocal del presente: {앉다} (anda) da {앉았어요} (anjasseoyo) «se sentó», {먹다} (meokda) da {먹었어요} (meogeosseoyo) «comió». Cuando hay vocales que se unen: {가다} (gada) da {갔어요} (gasseoyo), {오다} (oda) da {왔어요} (wasseoyo). {하다} (hada) da {했어요} (haesseoyo). Tras la marca de pasado viene siempre {-어요}, nunca {-아요}.
+
+## El futuro
+
+El futuro común añade {-ㄹ 거예요} (-l geoyeyo) tras vocal y {-을 거예요} (-eul geoyeyo) tras consonante: {갈 거예요} (gal geoyeyo) «voy a ir», {먹을 거예요} (meogeul geoyeyo) «voy a comer».
+
+## La acción en curso
+
+{-고 있어요} (-go isseoyo) muestra lo que está pasando: {읽고 있어요} (ilgo isseoyo) «estoy leyendo». El presente simple también puede tener ese sentido.
+
+## Tono formal
+
+Basta cambiar el final: {갔습니다} (gatseumnida), {갈 겁니다} (gal geomnida), {읽고 있습니다} (ilgo itseumnida).
+>
+v 어제: ontem | yesterday | ayer
+v 오늘: hoje | today | hoy
+v 내일: amanhã | tomorrow | mañana
+v 지금: agora | now | ahora
+v 갔어요=가다: foi | went | fue
+v 했어요=하다: fez | did | hizo
+v 이루다: cumprir, realizar | to accomplish | cumplir, realizar
+v 만나다: encontrar-se com | to meet | encontrarse con
+v 자다: dormir | to sleep | dormir
+v 얻다: obter | to obtain | obtener
+r Passado: {-았어요} ou {-었어요}; com {하다}, {했어요}. | Past: {-았어요} or {-었어요}; with {하다}, {했어요}. | Pasado: {-았어요} o {-었어요}; con {하다}, {했어요}.
+r Futuro: {-ㄹ 거예요} depois de vogal, {-을 거예요} depois de consoante. | Future: {-ㄹ 거예요} after a vowel, {-을 거예요} after a consonant. | Futuro: {-ㄹ 거예요} tras vocal, {-을 거예요} tras consonante.
+r Ação em curso: radical + {-고 있어요}. | Ongoing action: stem + {-고 있어요}. | Acción en curso: raíz + {-고 있어요}.
+n O futuro solene da KRV | The solemn future of the KRV | El futuro solemne de la KRV :: Na Bíblia antiga, {-리라} (-rira) costuma indicar o que vai acontecer: {하리라} (harira) «fará», {얻으리라} (eodeurira) «obterá». O passado é quase o de hoje: {이루었다} (irueotda) «está cumprido». | In the older Bible, {-리라} (-rira) usually shows what will happen: {하리라} (harira) "will do", {얻으리라} (eodeurira) "will obtain". The past is almost the same as today's: {이루었다} (irueotda) "it is accomplished". | En la Biblia antigua, {-리라} (-rira) suele indicar lo que va a pasar: {하리라} (harira) «hará», {얻으리라} (eodeurira) «obtendrá». El pasado es casi el de hoy: {이루었다} (irueotda) «está cumplido».
+x 어제 친구를 만났어요. :: eoje chingureul mannasseoyo. :: Ontem encontrei um amigo. | Yesterday I met a friend. | Ayer me encontré con un amigo.
+x 지금 성경을 읽고 있어요. :: jigeum seonggyeongeul ilgo isseoyo. :: Agora estou lendo a Bíblia. | I am reading the Bible now. | Ahora estoy leyendo la Biblia.
+x 다 이루었다 [JHN.19.30] :: da irueotda :: Tudo está cumprido. | All is accomplished. | Todo está cumplido.
+x 진리가 너희를 자유케 하리라 [JHN.8.32] :: jilliga neohuireul jayuke harira :: A verdade tornará vocês livres. | The truth will make you free. | La verdad os hará libres.
+t Os tempos no tom do dia a dia | The tenses in the everyday tone | Los tiempos en el tono de cada día
+h Verbo | Verb | Verbo || Passado | Past | Pasado || Presente | Present | Presente || Futuro | Future | Futuro
+- 가다 (gada) || 갔어요 (gasseoyo) || 가요 (gayo) || 갈 거예요 (gal geoyeyo)
+- 먹다 (meokda) || 먹었어요 (meogeosseoyo) || 먹어요 (meogeoyo) || 먹을 거예요 (meogeul geoyeyo)
+- 하다 (hada) || 했어요 (haesseoyo) || 해요 (haeyo) || 할 거예요 (hal geoyeyo)
+- 보다 (boda) || 봤어요 (bwasseoyo) || 봐요 (bwayo) || 볼 거예요 (bol geoyeyo)
+? Qual é o passado de {읽다} (ikda) «ler»? | What is the past of {읽다} (ikda) "read"? | ¿Cuál es el pasado de {읽다} (ikda) «leer»? :: 읽었어요 ;; 읽았어요 ;; 읽을 거예요 :: A vogal {ㅣ} (i) pede {-었어요} (-eosseoyo). {읽을 거예요} (ilgeul geoyeyo) é futuro. | The vowel {ㅣ} (i) takes {-었어요} (-eosseoyo). {읽을 거예요} (ilgeul geoyeyo) is future. | La vocal {ㅣ} (i) pide {-었어요} (-eosseoyo). {읽을 거예요} (ilgeul geoyeyo) es futuro.
+_ Escreva {오다} (oda) «vir» no passado, no tom do dia a dia: 어제 친구가 ___. («Ontem o amigo veio.») | Write {오다} (oda) "come" in the past, in the everyday tone: 어제 친구가 ___. ("Yesterday the friend came.") | Escribe {오다} (oda) «venir» en pasado, en el tono de cada día: 어제 친구가 ___. («Ayer vino el amigo.») :: 왔어요 :: As duas vogais se juntam, como no presente {와요} (wayo). | The two vowels merge, as in the present {와요} (wayo). | Las dos vocales se unen, como en el presente {와요} (wayo). :: {오} (o) + {-았어요} (-asseoyo) se funde em {왔어요} (wasseoyo). | {오} (o) + {-았어요} (-asseoyo) merges into {왔어요} (wasseoyo). | {오} (o) + {-았어요} (-asseoyo) se funde en {왔어요} (wasseoyo).
+? Que frase combina com {내일} (naeil) «amanhã»? | Which sentence fits with {내일} (naeil) "tomorrow"? | ¿Qué frase va con {내일} (naeil) «mañana»? :: 만날 거예요 ;; 만났어요 ;; 만나고 있어요 :: {-ㄹ 거예요} marca o futuro: {만날 거예요} (mannal geoyeyo) «vou encontrar». | {-ㄹ 거예요} marks the future: {만날 거예요} (mannal geoyeyo) "I will meet". | {-ㄹ 거예요} marca el futuro: {만날 거예요} (mannal geoyeyo) «voy a encontrarme».
+& Ligue a forma ao sentido. | Match the form with its meaning. | Une la forma con su sentido. :: 잤어요 = dormiu | slept | durmió ;; 자고 있어요 = está dormindo | is sleeping | está durmiendo ;; 잘 거예요 = vai dormir | will sleep | va a dormir :: O verbo é {자다} (jada): passado com {-았-}, ação em curso com {-고 있어요} (-go isseoyo), futuro com {-ㄹ 거예요}. | The verb is {자다} (jada): past with {-았-}, ongoing action with {-고 있어요} (-go isseoyo), future with {-ㄹ 거예요}. | El verbo es {자다} (jada): pasado con {-았-}, acción en curso con {-고 있어요} (-go isseoyo), futuro con {-ㄹ 거예요}.
+
+# A ordem da frase: o verbo no fim | Word order: the verb at the end | El orden de la frase: el verbo al final
+~ 저는 집에서 책을 읽어요
+@ frase
+% JHN.1.2, JHN.11.35
+<pt
+A ordem comum do coreano é sujeito, objeto, verbo. O verbo fecha a frase: {친구가 빵을 먹어요} (chinguga ppangeul meogeoyo), ao pé da letra «amigo pão come».
+
+## Onde vão as outras peças
+
+O tempo costuma vir cedo; o lugar vem antes do objeto: {저는 오늘 집에서 책을 읽어요} (jeoneun oneul jibeseo chaegeul ilgeoyo) «hoje eu leio um livro em casa». A partícula {에서} (eseo) marca o lugar onde a ação acontece.
+
+## O advérbio
+
+Palavras como {많이} (mani) «muito» e {잘} (jal) «bem» ficam em geral logo antes do verbo: {물을 많이 마셔요} (mureul mani masyeoyo) «bebo muita água».
+
+## Por que a ordem é flexível
+
+A partícula já diz o papel de cada nome. Por isso é possível trocar os nomes de lugar para dar destaque: {빵을 친구가 먹어요} (ppangeul chinguga meogeoyo) continua sendo «o amigo come o pão». O que quase não sai do lugar é o verbo.
+
+## Perguntas
+
+A pergunta mantém a mesma ordem. Só a voz sobe no fim: {친구가 빵을 먹어요?} (chinguga ppangeul meogeoyo?).
+>
+<en
+The usual order in Korean is subject, object, verb. The verb closes the sentence: {친구가 빵을 먹어요} (chinguga ppangeul meogeoyo), literally "friend bread eats".
+
+## Where the other pieces go
+
+Time usually comes early; place comes before the object: {저는 오늘 집에서 책을 읽어요} (jeoneun oneul jibeseo chaegeul ilgeoyo) "today I read a book at home". The particle {에서} (eseo) marks the place where the action happens.
+
+## The adverb
+
+Words such as {많이} (mani) "much" and {잘} (jal) "well" usually stand right before the verb: {물을 많이 마셔요} (mureul mani masyeoyo) "I drink a lot of water".
+
+## Why the order is flexible
+
+The particle already tells the role of each noun. So the nouns can change places for emphasis: {빵을 친구가 먹어요} (ppangeul chinguga meogeoyo) is still "the friend eats the bread". What hardly ever moves is the verb.
+
+## Questions
+
+A question keeps the same order. Only the voice rises at the end: {친구가 빵을 먹어요?} (chinguga ppangeul meogeoyo?).
+>
+<es
+El orden común del coreano es sujeto, objeto, verbo. El verbo cierra la frase: {친구가 빵을 먹어요} (chinguga ppangeul meogeoyo), al pie de la letra «amigo pan come».
+
+## Dónde van las otras piezas
+
+El tiempo suele venir pronto; el lugar va antes del objeto: {저는 오늘 집에서 책을 읽어요} (jeoneun oneul jibeseo chaegeul ilgeoyo) «hoy leo un libro en casa». La partícula {에서} (eseo) marca el lugar donde ocurre la acción.
+
+## El adverbio
+
+Palabras como {많이} (mani) «mucho» y {잘} (jal) «bien» van en general justo antes del verbo: {물을 많이 마셔요} (mureul mani masyeoyo) «bebo mucha agua».
+
+## Por qué el orden es flexible
+
+La partícula ya dice el papel de cada nombre. Por eso se pueden cambiar los nombres de lugar para destacar algo: {빵을 친구가 먹어요} (ppangeul chinguga meogeoyo) sigue siendo «el amigo come el pan». Lo que casi no se mueve es el verbo.
+
+## Preguntas
+
+La pregunta mantiene el mismo orden. Solo la voz sube al final: {친구가 빵을 먹어요?} (chinguga ppangeul meogeoyo?).
+>
+v 많이: muito | much, a lot | mucho
+v 잘: bem | well | bien
+v 마시다: beber | to drink | beber
+v 교회: igreja | church | iglesia
+v 학교: escola | school | escuela
+v 아침: manhã | morning | mañana
+v 눈물: lágrimas | tears | lágrimas
+v 함께: junto | together | junto
+v 매일: todos os dias | every day | todos los días
+v 공부하다: estudar | to study | estudiar
+r Ordem comum: sujeito, objeto, verbo. | Usual order: subject, object, verb. | Orden común: sujeto, objeto, verbo.
+r Tempo cedo, lugar antes do objeto, advérbio junto do verbo. | Time early, place before the object, adverb next to the verb. | Tiempo pronto, lugar antes del objeto, adverbio junto al verbo.
+r A pergunta não muda a ordem das palavras. | A question does not change the word order. | La pregunta no cambia el orden de las palabras.
+n O que já se sabe pode faltar | What is known can be left out | Lo que ya se sabe puede faltar :: Se o contexto deixa claro, o coreano omite o sujeito e até o objeto: {읽었어요} (ilgeosseoyo) sozinho pode ser «eu li». Uma frase completa pode ter só o verbo. | If the context is clear, Korean drops the subject and even the object: {읽었어요} (ilgeosseoyo) alone can be "I read it". A complete sentence can be just the verb. | Si el contexto lo deja claro, el coreano omite el sujeto e incluso el objeto: {읽었어요} (ilgeosseoyo) solo puede ser «lo leí». Una frase completa puede tener solo el verbo.
+x 저는 매일 성경을 읽어요. :: jeoneun maeil seonggyeongeul ilgeoyo. :: Eu leio a Bíblia todos os dias. | I read the Bible every day. | Leo la Biblia todos los días.
+x 친구가 학교에서 한국어를 공부해요. :: chinguga hakgyoeseo hangugeoreul gongbuhaeyo. :: O amigo estuda coreano na escola. | The friend studies Korean at school. | El amigo estudia coreano en la escuela.
+x 예수께서 눈물을 흘리시더라 [JHN.11.35] :: yesukkeseo nunmureul heullisideora :: Jesus derramou lágrimas. | Jesus shed tears. | Jesús derramó lágrimas.
+x 그가 태초에 하나님과 함께 계셨고 [JHN.1.2] :: geuga taechoe hananimgwa hamkke gyesyeotgo :: Ele estava com Deus no princípio. | He was with God in the beginning. | Él estaba con Dios en el principio.
+t Uma frase peça por peça | One sentence, piece by piece | Una frase pieza por pieza
+h Peça | Piece | Pieza || Coreano | Korean | Coreano || Sentido | Meaning | Sentido
+- tema | topic | tema || 저는 (jeoneun) || eu | I | yo
+- tempo | time | tiempo || 아침에 (achime) || de manhã | in the morning | por la mañana
+- lugar | place | lugar || 집에서 (jibeseo) || em casa | at home | en casa
+- objeto | object | objeto || 물을 (mureul) || água | water | agua
+- advérbio | adverb | adverbio || 많이 (mani) || muito | a lot | mucho
+- verbo | verb | verbo || 마셔요 (masyeoyo) || bebo | drink | bebo
+? Qual frase segue a ordem comum do coreano? | Which sentence follows the usual Korean order? | ¿Qué frase sigue el orden común del coreano? :: 저는 물을 마셔요 ;; 저는 마셔요 물을 ;; 마셔요 물을 저는 :: O verbo fecha a frase, depois do sujeito e do objeto. | The verb closes the sentence, after the subject and the object. | El verbo cierra la frase, después del sujeto y del objeto.
+_ Escreva «casa» com a partícula do lugar da ação: 저는 ___ 공부해요. («Eu estudo em casa.») | Write "house" with the particle for the place of the action: 저는 ___ 공부해요. ("I study at home.") | Escribe «casa» con la partícula del lugar de la acción: 저는 ___ 공부해요. («Estudio en casa.») :: 집에서 :: «Casa» é {집} (jip). | "House" is {집} (jip). | «Casa» es {집} (jip). :: O lugar onde se faz algo leva {에서} (eseo), colado ao nome. | The place where something is done takes {에서} (eseo), attached to the noun. | El lugar donde se hace algo lleva {에서} (eseo), pegado al nombre.
+? Em {빵을 친구가 먹어요} (ppangeul chinguga meogeoyo), quem come? | In {빵을 친구가 먹어요} (ppangeul chinguga meogeoyo), who eats? | En {빵을 친구가 먹어요} (ppangeul chinguga meogeoyo), ¿quién come? :: o amigo | the friend | el amigo ;; o pão | the bread | el pan ;; não se sabe | it is unclear | no se sabe :: {가} marca o sujeito, mesmo que ele não venha primeiro. | {가} marks the subject, even when it does not come first. | {가} marca el sujeto, aunque no venga primero.
+& Ligue a palavra ao seu lugar na frase {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo). | Match the word with its role in the sentence {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo). | Une la palabra con su papel en la frase {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo). :: 저는 = tema | topic | tema ;; 집에서 = lugar | place | lugar ;; 책을 = objeto | object | objeto ;; 읽어요 = verbo | verb | verbo :: As partículas {는}, {에서} e {을} dão o papel de cada nome. | The particles {는}, {에서} and {을} give the role of each noun. | Las partículas {는}, {에서} y {을} dan el papel de cada nombre.
+
+# Ligar frases: e, mas, porque, se | Joining sentences: and, but, because, if | Unir frases: y, pero, porque, si
+~ -고, -지만, -아서, -(으)면
+@ frase
+% JHN.8.31, REV.3.20, 1CO.13.4
+<pt
+Em português, «e», «mas» e «se» são palavras soltas. Em coreano, essas ideias costumam ser terminações do primeiro verbo.
+
+## E, mas
+
+{-고} (-go) soma duas ações: {책을 읽고 기도해요} (chaegeul ilgo gidohaeyo) «leio um livro e oro». {-지만} (-jiman) opõe: {작지만 좋아요} (jakjiman joayo) «é pequeno, mas é bom».
+
+## Porque
+
+{-아서} (-aseo) ou {-어서} (-eoseo) dá a causa, com a mesma escolha de vogal do presente; {하다} (hada) dá {해서} (haeseo): {물이 없어서 못 마셔요} (muri eopseoseo mot masyeoyo) «como não há água, não posso beber». O verbo antes dela não recebe marca de passado: {비가 와서 안 갔어요} (biga waseo an gasseoyo) «não fui porque choveu».
+
+## Se
+
+{-면} (-myeon) vem depois de vogal e de {ㄹ} (l); {-으면} (-eumyeon), depois das outras consoantes: {가면} (gamyeon) «se vou», {먹으면} (meogeumyeon) «se como».
+
+## Quem mostra o tempo e o tom
+
+O primeiro verbo fica incompleto, e o último fecha tudo. É no último que se veem o tom e, muitas vezes, o tempo da frase inteira: {먹고 갔어요} (meokgo gasseoyo) «comeu e foi».
+>
+<en
+In English, "and", "but" and "if" are separate words. In Korean, these ideas are usually endings of the first verb.
+
+## And, but
+
+{-고} (-go) adds two actions: {책을 읽고 기도해요} (chaegeul ilgo gidohaeyo) "I read a book and pray". {-지만} (-jiman) contrasts: {작지만 좋아요} (jakjiman joayo) "it is small, but it is good".
+
+## Because
+
+{-아서} (-aseo) or {-어서} (-eoseo) gives the cause, with the same choice of vowel as the present; {하다} (hada) gives {해서} (haeseo): {물이 없어서 못 마셔요} (muri eopseoseo mot masyeoyo) "since there is no water, I cannot drink". The verb before it takes no past marker: {비가 와서 안 갔어요} (biga waseo an gasseoyo) "I did not go because it rained".
+
+## If
+
+{-면} (-myeon) comes after a vowel and after {ㄹ} (l); {-으면} (-eumyeon) after the other consonants: {가면} (gamyeon) "if I go", {먹으면} (meogeumyeon) "if I eat".
+
+## Who shows tense and tone
+
+The first verb is left open, and the last one closes everything. The last verb shows the tone and, often, the tense of the whole sentence: {먹고 갔어요} (meokgo gasseoyo) "ate and went".
+>
+<es
+En español, «y», «pero» y «si» son palabras sueltas. En coreano, esas ideas suelen ser terminaciones del primer verbo.
+
+## Y, pero
+
+{-고} (-go) suma dos acciones: {책을 읽고 기도해요} (chaegeul ilgo gidohaeyo) «leo un libro y oro». {-지만} (-jiman) opone: {작지만 좋아요} (jakjiman joayo) «es pequeño, pero es bueno».
+
+## Porque
+
+{-아서} (-aseo) o {-어서} (-eoseo) da la causa, con la misma elección de vocal del presente; {하다} (hada) da {해서} (haeseo): {물이 없어서 못 마셔요} (muri eopseoseo mot masyeoyo) «como no hay agua, no puedo beber». El verbo que va delante no recibe marca de pasado: {비가 와서 안 갔어요} (biga waseo an gasseoyo) «no fui porque llovió».
+
+## Si
+
+{-면} (-myeon) va tras vocal y tras {ㄹ} (l); {-으면} (-eumyeon), tras las otras consonantes: {가면} (gamyeon) «si voy», {먹으면} (meogeumyeon) «si como».
+
+## Quién muestra el tiempo y el tono
+
+El primer verbo queda abierto y el último lo cierra todo. En el último se ven el tono y, muchas veces, el tiempo de toda la frase: {먹고 갔어요} (meokgo gasseoyo) «comió y se fue».
+>
+v 그리고: e | and | y
+v 하지만: mas, porém | but, however | pero, sin embargo
+v 그래서: por isso | so, therefore | por eso
+v 비: chuva | rain | lluvia
+v 작다: ser pequeno | to be small | ser pequeño
+v 없다: não haver | to not exist | no haber
+v 열다: abrir | to open | abrir
+v 문: porta | door | puerta
+v 듣다: ouvir | to hear, to listen | oír, escuchar
+v 참다: suportar, ter paciência | to endure, to be patient | soportar, tener paciencia
+r {-고} soma, {-지만} opõe, {-아서/-어서} dá a causa, {-(으)면} dá a condição. | {-고} adds, {-지만} contrasts, {-아서/-어서} gives the cause, {-(으)면} gives the condition. | {-고} suma, {-지만} opone, {-아서/-어서} da la causa, {-(으)면} da la condición.
+r Antes de {-아서/-어서} não se põe a marca de passado. | No past marker goes before {-아서/-어서}. | Ante {-아서/-어서} no se pone la marca de pasado.
+r O último verbo fecha a frase e dá o tom. | The last verb closes the sentence and sets the tone. | El último verbo cierra la frase y da el tono.
+n Ligar duas frases separadas | Linking two separate sentences | Unir dos frases separadas :: Também há palavras soltas, no começo da segunda frase: {그리고} (geurigo) «e», {하지만} (hajiman) «mas», {그래서} (geuraeseo) «por isso». {비가 와요. 그래서 안 가요.} (biga wayo. geuraeseo an gayo.) «Está chovendo. Por isso não vou.» | There are also separate words, at the start of the second sentence: {그리고} (geurigo) "and", {하지만} (hajiman) "but", {그래서} (geuraeseo) "so". {비가 와요. 그래서 안 가요.} (biga wayo. geuraeseo an gayo.) "It is raining. So I am not going." | También hay palabras sueltas, al comienzo de la segunda frase: {그리고} (geurigo) «y», {하지만} (hajiman) «pero», {그래서} (geuraeseo) «por eso». {비가 와요. 그래서 안 가요.} (biga wayo. geuraeseo an gayo.) «Está lloviendo. Por eso no voy.»
+x 빵을 먹고 물을 마셨어요. :: ppangeul meokgo mureul masyeosseoyo. :: Comi pão e bebi água. | I ate bread and drank water. | Comí pan y bebí agua.
+x 너희가 내 말에 거하면 [JHN.8.31] :: neohuiga nae mare geohamyeon :: Se vocês permanecerem na minha palavra. | If you remain in my word. | Si permanecéis en mi palabra.
+x 내 음성을 듣고 문을 열면 [REV.3.20] :: nae eumseongeul deutgo muneul yeolmyeon :: Se ouve a minha voz e abre a porta. | If someone hears my voice and opens the door. | Si oye mi voz y abre la puerta.
+x 사랑은 오래 참고 [1CO.13.4] :: sarangeun orae chamgo :: O amor suporta por muito tempo. | Love endures long. | El amor soporta mucho tiempo.
+t As terminações de ligação | The linking endings | Las terminaciones de enlace
+h Ideia | Idea | Idea || Terminação | Ending | Terminación || Com {먹다} | With {먹다} | Con {먹다} || Com {가다} | With {가다} | Con {가다}
+- e | and | y || -고 (-go) || 먹고 (meokgo) || 가고 (gago)
+- mas | but | pero || -지만 (-jiman) || 먹지만 (meokjiman) || 가지만 (gajiman)
+- porque | because | porque || -아서/-어서 (-aseo/-eoseo) || 먹어서 (meogeoseo) || 가서 (gaseo)
+- se | if | si || -면/-으면 (-myeon/-eumyeon) || 먹으면 (meogeumyeon) || 가면 (gamyeon)
+? Que terminação quer dizer «se»? | Which ending means "if"? | ¿Qué terminación quiere decir «si»? :: -(으)면 ;; -지만 ;; -고 :: {-면} (-myeon) e {-으면} (-eumyeon) dão a condição; {-지만} (-jiman) é «mas» e {-고} (-go) é «e». | {-면} (-myeon) and {-으면} (-eumyeon) give the condition; {-지만} (-jiman) is "but" and {-고} (-go) is "and". | {-면} (-myeon) y {-으면} (-eumyeon) dan la condición; {-지만} (-jiman) es «pero» y {-고} (-go) es «y».
+_ Junte {읽다} (ikda) «ler» à terminação que quer dizer «e»: 성경을 ___ 기도해요. («Leio a Bíblia e oro.») | Join {읽다} (ikda) "read" to the ending that means "and": 성경을 ___ 기도해요. ("I read the Bible and pray.") | Une {읽다} (ikda) «leer» a la terminación que quiere decir «y»: 성경을 ___ 기도해요. («Leo la Biblia y oro.») :: 읽고 :: Tire {-다} (-da) e junte a terminação ao radical, sem mais nada. | Remove {-다} (-da) and add the ending to the stem, with nothing else. | Quita {-다} (-da) y añade la terminación a la raíz, sin nada más. :: {-고} (-go) se junta direto ao radical: {읽고} (ilgo). | {-고} (-go) attaches straight to the stem: {읽고} (ilgo). | {-고} (-go) se une directamente a la raíz: {읽고} (ilgo).
+? Como se diz «não fui porque choveu»? | How do you say "I did not go because it rained"? | ¿Cómo se dice «no fui porque llovió»? :: 비가 와서 안 갔어요 ;; 비가 왔어서 안 갔어요 ;; 비가 오지만 안 갔어요 :: Antes de {-아서} (-aseo) não vai marca de passado; só o último verbo mostra o tempo. | No past marker goes before {-아서} (-aseo); only the last verb shows the tense. | Ante {-아서} (-aseo) no va marca de pasado; solo el último verbo muestra el tiempo.
+& Ligue a forma ao sentido. | Match the form with its meaning. | Une la forma con su sentido. :: 가고 = vai e… | goes and… | va y… ;; 가지만 = vai, mas… | goes, but… | va, pero… ;; 가서 = porque vai… | because (he) goes… | porque va… ;; 가면 = se vai… | if (he) goes… | si va… :: O radical {가} (ga) não muda; a terminação diz como a frase continua. | The stem {가} (ga) does not change; the ending tells how the sentence goes on. | La raíz {가} (ga) no cambia; la terminación dice cómo sigue la frase.
+
+# Dizer não | Saying no | Decir que no
+~ 안 가요, 못 가요, 가지 마세요
+@ verbo
+% ISA.41.10, 1CO.13.4, JHN.14.6
+<pt
+O coreano separa «não quero, não faço» de «não consigo», e tem uma forma própria para proibir.
+
+## O não simples
+
+{안} (an) vem logo antes do verbo: {안 가요} (an gayo) «não vou». Nos verbos de nome + {하다} (hada), ele entra no meio: {공부 안 해요} (gongbu an haeyo) «não estudo».
+
+## Não conseguir
+
+{못} (mot) também vem antes do verbo e diz que não é possível: {못 가요} (mot gayo) «não posso ir».
+
+## A forma longa
+
+{-지 않다} (-ji anta) tem o mesmo sentido de {안}, num tom mais de escrita: {가지 않아요} (gaji anayo) «não vou». Com {못}, a forma longa é {-지 못하다} (-ji motada): {가지 못해요} (gaji motaeyo) «não posso ir».
+
+## Não existir, não ser
+
+O contrário de {있다} (itda) é {없다} (eopda): {물이 없어요} (muri eopseoyo) «não há água». O contrário de {이다} (ida) é {아니다} (anida): {책이 아니에요} (chaegi anieyo) «não é um livro».
+
+## Proibir
+
+{-지 마세요} (-ji maseyo) pede que não se faça: {가지 마세요} (gaji maseyo) «não vá, por favor».
+>
+<en
+Korean separates "I don't" from "I can't", and it has a form of its own for forbidding.
+
+## The simple no
+
+{안} (an) comes right before the verb: {안 가요} (an gayo) "I am not going". In verbs made of noun + {하다} (hada) it goes in the middle: {공부 안 해요} (gongbu an haeyo) "I do not study".
+
+## Not being able
+
+{못} (mot) also comes before the verb and says that something is not possible: {못 가요} (mot gayo) "I cannot go".
+
+## The long form
+
+{-지 않다} (-ji anta) has the same meaning as {안}, in a more written tone: {가지 않아요} (gaji anayo) "I am not going". With {못}, the long form is {-지 못하다} (-ji motada): {가지 못해요} (gaji motaeyo) "I cannot go".
+
+## Not existing, not being
+
+The opposite of {있다} (itda) is {없다} (eopda): {물이 없어요} (muri eopseoyo) "there is no water". The opposite of {이다} (ida) is {아니다} (anida): {책이 아니에요} (chaegi anieyo) "it is not a book".
+
+## Forbidding
+
+{-지 마세요} (-ji maseyo) asks someone not to do something: {가지 마세요} (gaji maseyo) "please do not go".
+>
+<es
+El coreano separa «no lo hago» de «no puedo», y tiene una forma propia para prohibir.
+
+## El no simple
+
+{안} (an) va justo antes del verbo: {안 가요} (an gayo) «no voy». En los verbos de nombre + {하다} (hada) entra en medio: {공부 안 해요} (gongbu an haeyo) «no estudio».
+
+## No poder
+
+{못} (mot) también va antes del verbo y dice que algo no es posible: {못 가요} (mot gayo) «no puedo ir».
+
+## La forma larga
+
+{-지 않다} (-ji anta) tiene el mismo sentido que {안}, en un tono más de escritura: {가지 않아요} (gaji anayo) «no voy». Con {못}, la forma larga es {-지 못하다} (-ji motada): {가지 못해요} (gaji motaeyo) «no puedo ir».
+
+## No existir, no ser
+
+Lo contrario de {있다} (itda) es {없다} (eopda): {물이 없어요} (muri eopseoyo) «no hay agua». Lo contrario de {이다} (ida) es {아니다} (anida): {책이 아니에요} (chaegi anieyo) «no es un libro».
+
+## Prohibir
+
+{-지 마세요} (-ji maseyo) pide que no se haga algo: {가지 마세요} (gaji maseyo) «no vaya, por favor».
+>
+v 안: não | not | no
+v 못: não poder | cannot | no poder
+v 않다: não (forma longa) | not (long form) | no (forma larga)
+v 못하다: não conseguir | to be unable | no poder
+v 없다: não haver, não ter | to not exist, to not have | no haber, no tener
+v 아니다: não ser | to not be | no ser
+v 두려워하다: temer | to fear | temer
+v 자랑하다: gabar-se | to boast | jactarse
+v 울다: chorar | to cry | llorar
+v 말다: não fazer (em proibição) | to not do (in a prohibition) | no hacer (en prohibición)
+r {안} nega; {못} diz que não é possível. | {안} denies; {못} says it is not possible. | {안} niega; {못} dice que no es posible.
+r {있다} nega-se com {없다}, e {이다} com {아니다}. | {있다} is negated with {없다}, and {이다} with {아니다}. | {있다} se niega con {없다}, e {이다} con {아니다}.
+r Para proibir, use {-지 마세요}, não {안}. | To forbid, use {-지 마세요}, not {안}. | Para prohibir, usa {-지 마세요}, no {안}.
+n A proibição na KRV | Prohibition in the KRV | La prohibición en la KRV :: A Bíblia antiga usa {말라} (malla), do mesmo verbo {말다} (malda) que está em {마세요} (maseyo): {두려워 말라} (duryeowo malla) «não temas» (Isaías 41.10). Falando com alguém hoje, seria {두려워하지 마세요} (duryeowohaji maseyo). | The older Bible uses {말라} (malla), from the same verb {말다} (malda) that is in {마세요} (maseyo): {두려워 말라} (duryeowo malla) "do not fear" (Isaiah 41:10). Speaking to someone today, it would be {두려워하지 마세요} (duryeowohaji maseyo). | La Biblia antigua usa {말라} (malla), del mismo verbo {말다} (malda) que está en {마세요} (maseyo): {두려워 말라} (duryeowo malla) «no temas» (Isaías 41.10). Hablando con alguien hoy, sería {두려워하지 마세요} (duryeowohaji maseyo).
+x 저는 오늘 학교에 안 가요. :: jeoneun oneul hakgyoe an gayo. :: Hoje não vou à escola. | I am not going to school today. | Hoy no voy a la escuela.
+x 두려워 말라 내가 너와 함께 함이니라 [ISA.41.10] :: duryeowo malla naega neowa hamkke haminira :: Não temas, pois eu estou contigo. | Do not fear, for I am with you. | No temas, porque yo estoy contigo.
+x 사랑은 자랑하지 아니하며 [1CO.13.4] :: sarangeun jaranghaji anihamyeo :: O amor não se gaba. | Love does not boast. | El amor no se jacta.
+x 울지 마세요. :: ulji maseyo. :: Não chore. | Please do not cry. | No llore.
+t Cinco maneiras de negar | Five ways to negate | Cinco maneras de negar
+h Ideia | Idea | Idea || Forma curta | Short form | Forma corta || Forma longa | Long form | Forma larga
+- não vou | I am not going | no voy || 안 가요 (an gayo) || 가지 않아요 (gaji anayo)
+- não posso ir | I cannot go | no puedo ir || 못 가요 (mot gayo) || 가지 못해요 (gaji motaeyo)
+- não há | there is none | no hay || 없어요 (eopseoyo) || não há | none | no hay
+- não é um livro | it is not a book | no es un libro || 책이 아니에요 (chaegi anieyo) || não há | none | no hay
+- não vá! | do not go! | ¡no vaya! || não há | none | no hay || 가지 마세요 (gaji maseyo)
+? «Não posso ir» (é impossível para mim) é: | "I cannot go" (it is impossible for me) is: | «No puedo ir» (me es imposible) es: :: 못 가요 ;; 안 가요 ;; 가지 마세요 :: {못} (mot) diz que não é possível. {안 가요} (an gayo) só nega, e {가지 마세요} (gaji maseyo) proíbe. | {못} (mot) says it is not possible. {안 가요} (an gayo) only denies, and {가지 마세요} (gaji maseyo) forbids. | {못} (mot) dice que no es posible. {안 가요} (an gayo) solo niega, y {가지 마세요} (gaji maseyo) prohíbe.
+_ Escreva o contrário de {있어요} (isseoyo), numa palavra: 물이 ___. («Não há água.») | Write the opposite of {있어요} (isseoyo), in one word: 물이 ___. ("There is no water.") | Escribe lo contrario de {있어요} (isseoyo), en una palabra: 물이 ___. («No hay agua.») :: 없어요 :: O verbo do dicionário é {없다} (eopda). | The dictionary verb is {없다} (eopda). | El verbo del diccionario es {없다} (eopda). :: {있다} (itda) tem um contrário próprio, {없다} (eopda), com {-어요} (-eoyo) no presente. | {있다} (itda) has an opposite of its own, {없다} (eopda), with {-어요} (-eoyo) in the present. | {있다} (itda) tiene un contrario propio, {없다} (eopda), con {-어요} (-eoyo) en el presente.
+? Onde entra {안} (an) em {기도해요} (gidohaeyo) «oro»? | Where does {안} (an) go in {기도해요} (gidohaeyo) "I pray"? | ¿Dónde va {안} (an) en {기도해요} (gidohaeyo) «oro»? :: 기도 안 해요 ;; 기도해요 안 ;; 기도해 안 요 :: Nos verbos de nome + {하다} (hada), {안} (an) fica entre o nome e {하다} (hada). | In verbs made of noun + {하다} (hada), {안} (an) stands between the noun and {하다} (hada). | En los verbos de nombre + {하다} (hada), {안} (an) va entre el nombre y {하다} (hada).
+& Ligue a frase ao sentido. | Match the sentence with its meaning. | Une la frase con su sentido. :: 안 먹어요 = não como | I do not eat | no como ;; 못 먹어요 = não consigo comer | I cannot eat | no puedo comer ;; 먹지 마세요 = não coma | do not eat | no coma ;; 빵이 아니에요 = não é pão | it is not bread | no es pan :: Cada negação tem seu uso: negar, dizer que é impossível, proibir e dizer que não é. | Each negation has its use: deny, say it is impossible, forbid, and say that something is not. | Cada negación tiene su uso: negar, decir que es imposible, prohibir y decir que algo no es.
+
+# Falar de quem se respeita | Speaking of someone you respect | Hablar de quien se respeta
+~ -시-, 께서, 계시다, 말씀
+@ frase
+% JHN.1.1, JHN.11.25, PSA.23.1
+<pt
+O tom do final mostra respeito a quem ouve. Outra marca, {-시-} (-si-), mostra respeito à pessoa de quem se fala.
+
+## A sílaba -si-
+
+{-시-} vem depois de vogal e {-으시-} (-eusi-) depois de consoante, logo após o radical. Com {-어요} (-eoyo) dá {-세요} (-seyo): {아버지가 가세요} (abeojiga gaseyo) «meu pai vai». No tom formal: {가십니다} (gasimnida). Ela não se usa para falar de si mesmo.
+
+## Partícula de respeito
+
+{께서} (kkeseo) substitui {이/가} para pessoas muito respeitadas: {하나님께서 사랑하십니다} (hananimkkeseo saranghasimnida) «Deus ama».
+
+## Verbos que trocam de palavra
+
+{있다} (itda) «estar» vira {계시다} (gyesida). {먹다} (meokda) vira {드시다} (deusida). {자다} (jada) vira {주무시다} (jumusida). Aqui não basta acrescentar uma sílaba.
+
+## Nomes de respeito
+
+{님} (nim) se junta a títulos: {목사님} (moksanim) «pastor», {선생님} (seonsaengnim) «professor». Alguns nomes têm forma própria: {말} (mal) «palavra» vira {말씀} (malsseum), e {이름} (ireum) «nome» vira {성함} (seongham).
+>
+<en
+The tone of the ending shows respect to the listener. Another marker, {-시-} (-si-), shows respect to the person you are talking about.
+
+## The syllable -si-
+
+{-시-} comes after a vowel and {-으시-} (-eusi-) after a consonant, right after the stem. With {-어요} (-eoyo) it gives {-세요} (-seyo): {아버지가 가세요} (abeojiga gaseyo) "my father goes". In the formal tone: {가십니다} (gasimnida). It is not used to speak about yourself.
+
+## The respectful particle
+
+{께서} (kkeseo) replaces {이/가} for highly respected people: {하나님께서 사랑하십니다} (hananimkkeseo saranghasimnida) "God loves".
+
+## Verbs that change to another word
+
+{있다} (itda) "be, stay" becomes {계시다} (gyesida). {먹다} (meokda) becomes {드시다} (deusida). {자다} (jada) becomes {주무시다} (jumusida). Here it is not enough to add a syllable.
+
+## Respectful nouns
+
+{님} (nim) is added to titles: {목사님} (moksanim) "pastor", {선생님} (seonsaengnim) "teacher". Some nouns have a form of their own: {말} (mal) "word" becomes {말씀} (malsseum), and {이름} (ireum) "name" becomes {성함} (seongham).
+>
+<es
+El tono del final muestra respeto a quien escucha. Otra marca, {-시-} (-si-), muestra respeto a la persona de quien se habla.
+
+## La sílaba -si-
+
+{-시-} va tras vocal y {-으시-} (-eusi-) tras consonante, justo después de la raíz. Con {-어요} (-eoyo) da {-세요} (-seyo): {아버지가 가세요} (abeojiga gaseyo) «mi padre va». En el tono formal: {가십니다} (gasimnida). No se usa para hablar de uno mismo.
+
+## La partícula de respeto
+
+{께서} (kkeseo) sustituye a {이/가} para personas muy respetadas: {하나님께서 사랑하십니다} (hananimkkeseo saranghasimnida) «Dios ama».
+
+## Verbos que cambian de palabra
+
+{있다} (itda) «estar» pasa a {계시다} (gyesida). {먹다} (meokda) pasa a {드시다} (deusida). {자다} (jada) pasa a {주무시다} (jumusida). Aquí no basta añadir una sílaba.
+
+## Nombres de respeto
+
+{님} (nim) se une a los títulos: {목사님} (moksanim) «pastor», {선생님} (seonsaengnim) «profesor». Algunos nombres tienen forma propia: {말} (mal) «palabra» pasa a {말씀} (malsseum), y {이름} (ireum) «nombre» pasa a {성함} (seongham).
+>
+v 계시다: estar (com respeito) | to be, to stay (respectful) | estar (con respeto)
+v 드시다: comer (com respeito) | to eat (respectful) | comer (con respeto)
+v 주무시다: dormir (com respeito) | to sleep (respectful) | dormir (con respeto)
+v 말씀: palavra (com respeito) | word (respectful) | palabra (con respeto)
+v 목사님: pastor | pastor | pastor
+v 예수님: Jesus (com respeito) | Jesus (respectful) | Jesús (con respeto)
+v 주님: o Senhor | the Lord | el Señor
+v 할머니: avó | grandmother | abuela
+v 할아버지: avô | grandfather | abuelo
+v 성함: nome (com respeito) | name (respectful) | nombre (con respeto)
+r {-시-} depois de vogal, {-으시-} depois de consoante; com {-어요}, vira {-세요}. | {-시-} after a vowel, {-으시-} after a consonant; with {-어요} it becomes {-세요}. | {-시-} tras vocal, {-으시-} tras consonante; con {-어요} pasa a {-세요}.
+r {께서} é a partícula de sujeito com respeito. | {께서} is the respectful subject particle. | {께서} es la partícula de sujeto con respeto.
+r Não use {-시-} nem {님} para si mesmo. | Do not use {-시-} or {님} for yourself. | No uses {-시-} ni {님} para ti mismo.
+n Cristo e Deus na KRV | Christ and God in the KRV | Cristo y Dios en la KRV :: A Bíblia antiga usa {예수께서} (yesukkeseo), com {께서} (kkeseo), mas sem {님} (nim). Hoje, na igreja, diz-se {예수님} (yesunim). Em {계시니라} (gyesinira) «estava» e {하나님이시니라} (hananimisinira) «era Deus», de João 1.1, você já reconhece {계시다} (gyesida) e {-시-} (-si-). | The older Bible uses {예수께서} (yesukkeseo), with {께서} (kkeseo) but without {님} (nim). In church today people say {예수님} (yesunim). In {계시니라} (gyesinira) "was there" and {하나님이시니라} (hananimisinira) "was God", from John 1:1, you can already recognize {계시다} (gyesida) and {-시-} (-si-). | La Biblia antigua usa {예수께서} (yesukkeseo), con {께서} (kkeseo), pero sin {님} (nim). Hoy, en la iglesia, se dice {예수님} (yesunim). En {계시니라} (gyesinira) «estaba» y {하나님이시니라} (hananimisinira) «era Dios», de Juan 1.1, ya reconoces {계시다} (gyesida) y {-시-} (-si-).
+x 할머니께서 집에 계세요. :: halmeonikkeseo jibe gyeseyo. :: A avó está em casa. | Grandmother is at home. | La abuela está en casa.
+x 목사님께서 말씀하십니다. :: moksanimkkeseo malsseumhasimnida. :: O pastor fala. | The pastor is speaking. | El pastor habla.
+x 태초에 말씀이 계시니라 [JHN.1.1] :: taechoe malsseumi gyesinira :: No princípio estava a Palavra. | In the beginning was the Word. | En el principio estaba la Palabra.
+x 예수께서 가라사대 나는 부활이요 생명이니 [JHN.11.25] :: yesukkeseo garasadae naneun buhwariyo saengmyeongini :: Jesus disse: Eu sou a ressurreição e a vida. | Jesus said: I am the resurrection and the life. | Jesús dijo: Yo soy la resurrección y la vida.
+t Formas comuns e de respeito | Plain and respectful forms | Formas comunes y de respeto
+h Sentido | Meaning | Sentido || Comum | Plain | Común || Com respeito | Respectful | Con respeto
+- vai | goes | va || 가요 (gayo) || 가세요 (gaseyo)
+- lê | reads | lee || 읽어요 (ilgeoyo) || 읽으세요 (ilgeuseyo)
+- está | is, stays | está || 있어요 (isseoyo) || 계세요 (gyeseyo)
+- come | eats | come || 먹어요 (meogeoyo) || 드세요 (deuseyo)
+- dorme | sleeps | duerme || 자요 (jayo) || 주무세요 (jumuseyo)
+? «Meu pai lê» com respeito é: | "My father reads", respectfully, is: | «Mi padre lee», con respeto, es: :: 아버지께서 읽으세요 ;; 아버지께서 읽어요 ;; 아버지께서 읽세요 :: O respeito aparece no verbo com {-으세요} (-euseyo) depois de consoante. | Respect shows in the verb with {-으세요} (-euseyo) after a consonant. | El respeto aparece en el verbo con {-으세요} (-euseyo) tras consonante.
+_ Escreva a forma de respeito de {자요} (jayo): 할아버지께서 ___. («O avô dorme.») | Write the respectful form of {자요} (jayo): 할아버지께서 ___. ("Grandfather is sleeping.") | Escribe la forma de respeto de {자요} (jayo): 할아버지께서 ___. («El abuelo duerme.») :: 주무세요 :: O verbo do dicionário é {주무시다} (jumusida). | The dictionary verb is {주무시다} (jumusida). | El verbo del diccionario es {주무시다} (jumusida). :: {자다} (jada) troca de palavra: {주무시다} (jumusida) com {-어요} (-eoyo) dá {주무세요} (jumuseyo). | {자다} (jada) changes to another word: {주무시다} (jumusida) with {-어요} (-eoyo) gives {주무세요} (jumuseyo). | {자다} (jada) cambia de palabra: {주무시다} (jumusida) con {-어요} (-eoyo) da {주무세요} (jumuseyo).
+? De quem você não deve falar com {-시-} (-si-)? | Of whom should you not speak with {-시-} (-si-)? | ¿De quién no debes hablar con {-시-} (-si-)? :: de você mesmo | of yourself | de ti mismo ;; do seu avô | of your grandfather | de tu abuelo ;; do pastor | of the pastor | del pastor :: {-시-} (-si-) honra a outra pessoa; usá-lo para si mesmo soa errado. | {-시-} (-si-) honors the other person; using it for yourself sounds wrong. | {-시-} (-si-) honra a la otra persona; usarlo para uno mismo suena mal.
+& Ligue a palavra comum à de respeito. | Match the plain word with the respectful one. | Une la palabra común con la de respeto. :: 있다 = 계시다 ;; 먹다 = 드시다 ;; 말 = 말씀 ;; 이름 = 성함 :: Algumas palavras mudam inteiras quando se fala com respeito. | Some words change completely in respectful speech. | Algunas palabras cambian por completo cuando se habla con respeto.

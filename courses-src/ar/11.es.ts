@@ -2,106 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 11,
-  title: T('Adjetivos y comparación'),
-  subtitle: T('Concordancia y patrones'),
-  section: T('El nombre'),
-  body: C(`## El adjetivo va después
+  title: T('Las preposiciones principales'),
+  subtitle: T('مِنْ، إِلَى، فِي، عَلَى، عَنْ، مَعَ'),
+  section: T('Las palabras pequeñas'),
+  bibleRef: ['MAT.28.20', 'PSA.23.3', 'JHN.10.11', 'JHN.8.23'],
+  body: C(`La preposición va antes del nombre y lo pone en genitivo, con final i: {عَلَى الْأَرْضِ} (ʿalā l-arḍi) «sobre la tierra».
 
-En árabe el adjetivo sigue al sustantivo y concuerda con él en género y número, pero nunca en caso. {الكِتَابُ الكَبِيرُ} es «el libro grande»; {الكِتَابُ الكَبِيرَ} es lo mismo cuando el sustantivo cae en un caso regido. El caso es del sustantivo, y solo del sustantivo.
+## El sentido de cada una
 
-## Concordancia, o su ausencia
+{مِنْ} (min) es «de, desde», punto de partida. {إِلَى} (ilā) es «a, hacia», dirección. {فِي} (fī) es «en, dentro de». {عَلَى} (ʿalā) es «sobre, encima de», y a veces «contra». {عَنْ} (ʿan) es «de» en el sentido de alejarse, y también «acerca de». {مَعَ} (maʿa) es «con», en compañía. {حَتَّى} (ḥattā) es «hasta», límite.
 
-El adjetivo concuerda en género y número, no en definitud. Con nombre y adjetivo definidos, los dos llevan {ال}: {الكِتَابُ الكَبِيرُ}. Con nombre definido y adjetivo indefinido, solo el nombre lleva artículo: {الكِتَابُ كَبِيرٌ}, que deja abierta la cualidad.
+## Encuentro con el artículo
 
-## El patrón del superlativo
+{مِنْ} termina en consonante. Ante el artículo gana una a de apoyo: {مِنَ الْبَيْتِ} (mina l-bayti) «de la casa».
 
-El comparativo y el superlativo usan el patrón {أَفْعَلَ}: {أَكْبَرُ} es «mayor» y, con {مِنْ}, «mayor que» — {أَكْبَرُ مِنْ}. Como superlativo lleva artículo: {الْأَكْبَرُ}. El mismo patrón aparece en los colores: {أَبْيَضُ}, {أَسْوَدُ}, {أَحْمَرُ}. Fíjate en que el {ال} del superlativo es el de la forma, no el del sustantivo.
+## Con pronombre
 
-## Criterio de lectura
+Los pronombres se pegan a la preposición: {فِيهِ} (fīhi) «en él», {مَعِي} (maʿī) «conmigo». En {إِلَى} y {عَلَى} el final pasa a {-ay}: {إِلَيْهِ} (ilayhi) «a él», {عَلَيْكَ} (ʿalayka) «sobre ti». Con «mí», {مِنْ} y {عَنْ} doblan la n: {مِنِّي} (minnī) «de mí», {عَنِّي} (ʿannī) «acerca de mí».
 
-Marca primero el sustantivo e identifica su caso; el adjetivo no interfiere. Si el adjetivo va justo después y la cláusula tiene sentido, casi con seguridad es un adjetivo — la palabra que viene tras él es la que indica si la construcción es nominal.`),
+Como en los nombres, {-hu} suena {-hi} después de i o de {-ay}.`),
   vocab: [
-    V('كَبِير', 'كبير', 'grande'),
-    V('كَبِيرَة', 'كبير', 'grande (f.)'),
-    V('جَدِيد', 'جديد', 'nuevo'),
-    V('مُقَدَّس', 'قدس', 'santo'),
-    V('أَبْيَض', 'بيض', 'blanco'),
-    V('أَسْوَد', 'سود', 'negro'),
-    V('أَحْمَر', 'حمر', 'rojo'),
-    V('أَكْبَر', 'كبير', 'mayor'),
-    V('أَقْوَى', 'قوي', 'más fuerte'),
-    V('الْحُبّ', 'حب', 'el amor'),
-    V('الْمَوْت', 'موت', 'la muerte'),
-    V('الْعَهْد', 'عهد', 'pacto; testamento'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cómo se dice «el libro grande»?'),
-    options: [
-      T('libro grande'),
-      T('el libro el-grande'),
-      T('libro el-grande'),
-      T('el-libro grande'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Femenino de {أَبْيَض}: ___'),
-      answer: 'بَيْضَاءُ',
-      hint: T('El femenino usa {-اء}.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué secuencia concuerda bien?'),
-      options: [
-        T('libro.m grande.m'),
-        T('libro.m grande.f'),
-        T('libros.m grande.m'),
-        T('libro.m grandes.p'),
-      ],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona adjetivo y color.'),
-      pairs: [
-        { a: T('blanco'), b: T('blanco') },
-        { a: T('negro'), b: T('negro') },
-        { a: T('rojo'), b: T('rojo') },
-      ],
-      answer: [0, 1, 2],
-    },
+    V('مِنْ', 'من', '(min) de, desde'),
+    V('إِلَى', 'إلى', '(ilā) a, hacia'),
+    V('فِي', 'في', '(fī) en'),
+    V('عَلَى', 'على', '(ʿalā) sobre; contra'),
+    V('عَنْ', 'عن', '(ʿan) de; acerca de'),
+    V('مَعَ', 'مع', '(maʿa) con'),
+    V('حَتَّى', 'حتى', '(ḥattā) hasta'),
+    V('خَرُوف', 'خروف', '(kharūf) oveja, cordero'),
+    V('بَذَلَ', 'بذل', '(badhala) dio, entregó'),
+    V('بِرّ', 'بر', '(birr) justicia'),
   ],
   rules: [
-    { n: '1', text: T('Adjetivo y sustantivo concuerdan en género y número.') },
-    { n: '2', text: T('El artículo definido puede repetirse ante cada elemento concordante.') },
-    { n: '3', text: T('{أَفْعَلَ} es frecuente en colores y en el comparativo {أَفْعَلُ مِنْ}.') },
+    { n: '1', text: T('Después de preposición el nombre termina en i (o in, sin artículo).') },
+    { n: '2', text: T('{مِنْ} + artículo: {مِنَ}. {عَنْ} + artículo: {عَنِ}.') },
+    { n: '3', text: T('Con pronombre, {إِلَى} y {عَلَى} pasan a tener {-ay}.') },
   ],
   notes: [
-    {
-      label: T('Comparación'),
-      text: T(
-        'El superlativo puede usar {أَفْعَلُ} o {أَكْثَرُ}; {أَكْبَرُ} es común en la fórmula {اللهُ أَكْبَرُ}.',
-      ),
-    },
+    { label: T('«A mí» con dos y'), text: T('El {-ay} de {إِلَى} más el {-ī} de «mí» da {-ayya}, con shadda: {إِلَيَّ} (ilayya) «a mí», {عَلَيَّ} (ʿalayya) «sobre mí».') },
   ],
   examples: [
-    { text: 'الْكِتَابُ الْجَدِيدُ', gloss: T('el nuevo libro') },
-    { text: 'أَرْضٌ مُقَدَّسَةٌ', gloss: T('tierra santa') },
-    { text: 'الْحُبُّ أَقْوَى مِنَ الْمَوْتِ', gloss: T('el amor es más fuerte que la muerte') },
+    { text: 'أَنَا مَعَكُمْ كُلَّ الْأَيَّامِ', translit: 'anā maʿakum kulla l-ayyāmi', gloss: T('Yo estoy con vosotros todos los días.') },
+    { text: 'يَهْدِينِي إِلَى سُبُلِ الْبِرِّ', translit: 'yahdīnī ilā subuli l-birri', gloss: T('Me guía a sendas de justicia.') },
+    { text: 'وَالرَّاعِي الصَّالِحُ يَبْذِلُ نَفْسَهُ عَنِ الْخِرَافِ', translit: 'wa-r-rāʿī ṣ-ṣāliḥu yabdhilu nafsahu ʿani l-khirāfi', gloss: T('Y el buen pastor da su vida por las ovejas.') },
+    { text: 'أَنْتُمْ مِنْ هذَا الْعَالَمِ', translit: 'antum min hādhā l-ʿālami', gloss: T('Vosotros sois de este mundo.') },
   ],
   tables: [
-    {
-      caption: T('Concordancia'),
-      head: [T('Sustantivo'), T('Adjetivo')],
-      rows: [
-        ['كِتَابٌ كَبِيرٌ', 'livro grande'],
-        ['كِتَابٌ كَبِيرَةٌ', 'livro grande'],
-        ['كُتُبٌ كِبَارٌ', 'livros grandes'],
-        ['الكِتَابُ الكَبِيرُ', 'o grande livro'],
-      ],
-    },
+    { caption: T('Preposición con pronombre'), head: [T('Preposición'), T('mí'), T('ti'), T('él'), T('ella')], rows: [['مِنْ (min)', 'مِنِّي (minnī)', 'مِنْكَ (minka)', 'مِنْهُ (minhu)', 'مِنْهَا (minhā)'], ['إِلَى (ilā)', 'إِلَيَّ (ilayya)', 'إِلَيْكَ (ilayka)', 'إِلَيْهِ (ilayhi)', 'إِلَيْهَا (ilayhā)'], ['عَلَى (ʿalā)', 'عَلَيَّ (ʿalayya)', 'عَلَيْكَ (ʿalayka)', 'عَلَيْهِ (ʿalayhi)', 'عَلَيْهَا (ʿalayhā)'], ['فِي (fī)', 'فِيَّ (fiyya)', 'فِيكَ (fīka)', 'فِيهِ (fīhi)', 'فِيهَا (fīhā)'], ['مَعَ (maʿa)', 'مَعِي (maʿī)', 'مَعَكَ (maʿaka)', 'مَعَهُ (maʿahu)', 'مَعَهَا (maʿahā)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cómo se dice «sobre la tierra»?'), options: [T('إِلَى الْأَرْضِ'), T('مِنَ الْأَرْضِ'), T('عَلَى الْأَرْضِ')], answer: 2, explanation: T('{عَلَى} es «sobre». {إِلَى} es «hacia», y {مِنْ} es «de».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe «conmigo», a partir de {مَعَ}: ___'), answer: 'معي', hint: T('Pega el pronombre de «yo» al final.'), explanation: T('La a final cede el lugar a {-ī}: {مَعِي}.') },
+    { kind: 'choose', prompt: T('¿Cómo se dice «a él, hacia él»?'), options: [T('إِلَى هُوَ'), T('إِلَيْهَا'), T('إِلَيْهِ')], answer: 2, explanation: T('El pronombre va pegado, y {إِلَى} pasa a {-ay}. {إِلَيْهَا} es «a ella».') },
+    { kind: 'match', prompt: T('Une la preposición con su sentido.'), pairs: [{ a: 'مِنْ', b: T('de, origen') }, { a: 'مَعَ', b: T('con') }, { a: 'فِي', b: T('en, dentro') }, { a: 'حَتَّى', b: T('hasta') }], answer: [0, 1, 2, 3], explanation: T('Todas estas piden el genitivo en el nombre que sigue.') },
   ],
 };

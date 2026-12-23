@@ -1,0 +1,967 @@
+# As preposições principais | The main prepositions | Las preposiciones principales
+~ مِنْ، إِلَى، فِي، عَلَى، عَنْ، مَعَ
+@ part
+% MAT.28.20, PSA.23.3, JHN.10.11, JHN.8.23
+<pt
+A preposição vem antes do nome e o leva para o genitivo, com final i: {عَلَى الْأَرْضِ} (ʿalā l-arḍi) «sobre a terra».
+
+## O sentido de cada uma
+
+{مِنْ} (min) é «de», ponto de partida. {إِلَى} (ilā) é «para, até», direção. {فِي} (fī) é «em, dentro de». {عَلَى} (ʿalā) é «sobre, em cima de», e às vezes «contra». {عَنْ} (ʿan) é «de» no sentido de afastar-se, e também «a respeito de». {مَعَ} (maʿa) é «com», em companhia. {حَتَّى} (ḥattā) é «até», limite.
+
+## Encontro com o artigo
+
+{مِنْ} termina em consoante. Antes do artigo ganha um a de apoio: {مِنَ الْبَيْتِ} (mina l-bayti) «da casa».
+
+## Com pronome
+
+Os pronomes se colam à preposição: {فِيهِ} (fīhi) «nele», {مَعِي} (maʿī) «comigo». Em {إِلَى} e {عَلَى} o final vira {-ay}: {إِلَيْهِ} (ilayhi) «a ele», {عَلَيْكَ} (ʿalayka) «sobre ti». Com «mim», {مِنْ} e {عَنْ} dobram o n: {مِنِّي} (minnī) «de mim», {عَنِّي} (ʿannī) «a meu respeito».
+
+Como nos nomes, {-hu} soa {-hi} depois de i ou de {-ay}.
+>
+<en
+The preposition comes before the noun and puts it into the genitive, ending in i: {عَلَى الْأَرْضِ} (ʿalā l-arḍi) "on the earth".
+
+## What each one means
+
+{مِنْ} (min) is "from", the starting point. {إِلَى} (ilā) is "to, towards", direction. {فِي} (fī) is "in, inside". {عَلَى} (ʿalā) is "on, upon", and sometimes "against". {عَنْ} (ʿan) is "from" in the sense of moving away, and also "about". {مَعَ} (maʿa) is "with", in company. {حَتَّى} (ḥattā) is "until, as far as", a limit.
+
+## Meeting the article
+
+{مِنْ} ends in a consonant. Before the article it gains a helping a: {مِنَ الْبَيْتِ} (mina l-bayti) "from the house".
+
+## With a pronoun
+
+Pronouns attach to the preposition: {فِيهِ} (fīhi) "in him", {مَعِي} (maʿī) "with me". In {إِلَى} and {عَلَى} the ending becomes {-ay}: {إِلَيْهِ} (ilayhi) "to him", {عَلَيْكَ} (ʿalayka) "on you". With "me", {مِنْ} and {عَنْ} double the n: {مِنِّي} (minnī) "from me", {عَنِّي} (ʿannī) "about me".
+
+As with nouns, {-hu} sounds {-hi} after i or {-ay}.
+>
+<es
+La preposición va antes del nombre y lo pone en genitivo, con final i: {عَلَى الْأَرْضِ} (ʿalā l-arḍi) «sobre la tierra».
+
+## El sentido de cada una
+
+{مِنْ} (min) es «de, desde», punto de partida. {إِلَى} (ilā) es «a, hacia», dirección. {فِي} (fī) es «en, dentro de». {عَلَى} (ʿalā) es «sobre, encima de», y a veces «contra». {عَنْ} (ʿan) es «de» en el sentido de alejarse, y también «acerca de». {مَعَ} (maʿa) es «con», en compañía. {حَتَّى} (ḥattā) es «hasta», límite.
+
+## Encuentro con el artículo
+
+{مِنْ} termina en consonante. Ante el artículo gana una a de apoyo: {مِنَ الْبَيْتِ} (mina l-bayti) «de la casa».
+
+## Con pronombre
+
+Los pronombres se pegan a la preposición: {فِيهِ} (fīhi) «en él», {مَعِي} (maʿī) «conmigo». En {إِلَى} y {عَلَى} el final pasa a {-ay}: {إِلَيْهِ} (ilayhi) «a él», {عَلَيْكَ} (ʿalayka) «sobre ti». Con «mí», {مِنْ} y {عَنْ} doblan la n: {مِنِّي} (minnī) «de mí», {عَنِّي} (ʿannī) «acerca de mí».
+
+Como en los nombres, {-hu} suena {-hi} después de i o de {-ay}.
+>
+v مِنْ=من: (min) de (origem) | (min) from | (min) de, desde
+v إِلَى=إلى: (ilā) para, até | (ilā) to, towards | (ilā) a, hacia
+v فِي=في: (fī) em | (fī) in | (fī) en
+v عَلَى=على: (ʿalā) sobre; contra | (ʿalā) on; against | (ʿalā) sobre; contra
+v عَنْ=عن: (ʿan) de; a respeito de | (ʿan) away from; about | (ʿan) de; acerca de
+v مَعَ=مع: (maʿa) com | (maʿa) with | (maʿa) con
+v حَتَّى=حتى: (ḥattā) até | (ḥattā) until | (ḥattā) hasta
+v خَرُوف=خروف: (kharūf) ovelha, cordeiro | (kharūf) sheep, lamb | (kharūf) oveja, cordero
+v بَذَلَ=بذل: (badhala) deu, entregou | (badhala) he gave up | (badhala) dio, entregó
+v بِرّ=بر: (birr) justiça | (birr) righteousness | (birr) justicia
+r Depois de preposição o nome termina em i (ou in, sem artigo). | After a preposition the noun ends in i (or in, without the article). | Después de preposición el nombre termina en i (o in, sin artículo).
+r {مِنْ} + artigo: {مِنَ}. {عَنْ} + artigo: {عَنِ}. | {مِنْ} + article: {مِنَ}. {عَنْ} + article: {عَنِ}. | {مِنْ} + artículo: {مِنَ}. {عَنْ} + artículo: {عَنِ}.
+r Com pronome, {إِلَى} e {عَلَى} passam a ter {-ay}. | With a pronoun, {إِلَى} and {عَلَى} take {-ay}. | Con pronombre, {إِلَى} y {عَلَى} pasan a tener {-ay}.
+n «A mim» com dois y | "To me" with two y's | «A mí» con dos y :: O {-ay} de {إِلَى} mais o {-ī} de «mim» dá {-ayya}, com shadda: {إِلَيَّ} (ilayya) «a mim», {عَلَيَّ} (ʿalayya) «sobre mim». | The {-ay} of {إِلَى} plus the {-ī} of "me" gives {-ayya}, with shadda: {إِلَيَّ} (ilayya) "to me", {عَلَيَّ} (ʿalayya) "on me". | El {-ay} de {إِلَى} más el {-ī} de «mí» da {-ayya}, con shadda: {إِلَيَّ} (ilayya) «a mí», {عَلَيَّ} (ʿalayya) «sobre mí».
+x أَنَا مَعَكُمْ كُلَّ الْأَيَّامِ [MAT.28.20] :: anā maʿakum kulla l-ayyāmi :: Eu estou convosco todos os dias. | I am with you all the days. | Yo estoy con vosotros todos los días.
+x يَهْدِينِي إِلَى سُبُلِ الْبِرِّ [PSA.23.3] :: yahdīnī ilā subuli l-birri :: Ele me guia para caminhos de justiça. | He guides me to paths of righteousness. | Me guía a sendas de justicia.
+x وَالرَّاعِي الصَّالِحُ يَبْذِلُ نَفْسَهُ عَنِ الْخِرَافِ [JHN.10.11] :: wa-r-rāʿī ṣ-ṣāliḥu yabdhilu nafsahu ʿani l-khirāfi :: E o bom pastor dá a vida pelas ovelhas. | And the good shepherd gives his life for the sheep. | Y el buen pastor da su vida por las ovejas.
+x أَنْتُمْ مِنْ هذَا الْعَالَمِ [JHN.8.23] :: antum min hādhā l-ʿālami :: Vós sois deste mundo. | You are of this world. | Vosotros sois de este mundo.
+t Preposição com pronome | Preposition with pronoun | Preposición con pronombre
+h Preposição | Preposition | Preposición || mim | me | mí || ti | you | ti || ele | him | él || ela | her | ella
+- مِنْ (min) || مِنِّي (minnī) || مِنْكَ (minka) || مِنْهُ (minhu) || مِنْهَا (minhā)
+- إِلَى (ilā) || إِلَيَّ (ilayya) || إِلَيْكَ (ilayka) || إِلَيْهِ (ilayhi) || إِلَيْهَا (ilayhā)
+- عَلَى (ʿalā) || عَلَيَّ (ʿalayya) || عَلَيْكَ (ʿalayka) || عَلَيْهِ (ʿalayhi) || عَلَيْهَا (ʿalayhā)
+- فِي (fī) || فِيَّ (fiyya) || فِيكَ (fīka) || فِيهِ (fīhi) || فِيهَا (fīhā)
+- مَعَ (maʿa) || مَعِي (maʿī) || مَعَكَ (maʿaka) || مَعَهُ (maʿahu) || مَعَهَا (maʿahā)
+? Como se diz «sobre a terra»? | How do you say "on the earth"? | ¿Cómo se dice «sobre la tierra»? :: عَلَى الْأَرْضِ ;; إِلَى الْأَرْضِ ;; مِنَ الْأَرْضِ :: {عَلَى} é «sobre». {إِلَى} é «para», e {مِنْ} é «de». | {عَلَى} is "on". {إِلَى} is "to", and {مِنْ} is "from". | {عَلَى} es «sobre». {إِلَى} es «hacia», y {مِنْ} es «de».
+_ Escreva «comigo», a partir de {مَعَ}: ___ | Write "with me", starting from {مَعَ}: ___ | Escribe «conmigo», a partir de {مَعَ}: ___ :: معي :: Cole o pronome de «eu» no fim. | Attach the pronoun for "I" at the end. | Pega el pronombre de «yo» al final. :: O a final cede lugar ao {-ī}: {مَعِي}. | The final a gives way to {-ī}: {مَعِي}. | La a final cede el lugar a {-ī}: {مَعِي}.
+? Como se diz «a ele, até ele»? | How do you say "to him"? | ¿Cómo se dice «a él, hacia él»? :: إِلَيْهِ ;; إِلَى هُوَ ;; إِلَيْهَا :: O pronome vai colado, e {إِلَى} passa a {-ay}. {إِلَيْهَا} é «a ela». | The pronoun is attached, and {إِلَى} takes {-ay}. {إِلَيْهَا} is "to her". | El pronombre va pegado, y {إِلَى} pasa a {-ay}. {إِلَيْهَا} es «a ella».
+& Ligue a preposição ao sentido. | Match the preposition with its meaning. | Une la preposición con su sentido. :: مِنْ = de, origem | from | de, origen ;; مَعَ = com | with | con ;; فِي = em, dentro | in, inside | en, dentro ;; حَتَّى = até | until | hasta :: Todas pedem o genitivo no nome que vem depois. | All of these call for the genitive in the noun that follows. | Todas estas piden el genitivo en el nombre que sigue.
+
+# Ter, estar junto e outras relações | Having, being near and other relations | Tener, estar cerca y otras relaciones
+~ لِ، بِ، عِنْدَ، بَيْنَ
+@ part
+% PSA.24.1, MAT.14.17, JHN.1.14, MAT.6.13
+<pt
+Algumas palavras de relação têm uma letra só e se colam ao nome seguinte. Outras são nomes antigos de lugar, com final a.
+
+## {لِ}: para, de quem é
+
+{لِ} (li) marca o dono ou o destinatário. Com o artigo, o alif cai: {لِلرَّبِّ} (li-r-rabbi) «do Senhor, ao Senhor». Com pronome a vogal vira a: {لَهُ} (lahu) «dele», {لَكَ} (laka) «teu»; mas {لِي} (lī) «meu».
+
+## Dizer «ter»
+
+O árabe não usa um verbo «ter» como o nosso. Diz «a ele há»: {لَهُ ابْنٌ} (lahu bnun) «ele tem um filho», {لِي كِتَابٌ} (lī kitābun) «tenho um livro». A coisa possuída é o sujeito, com final u. No passado entra {كَانَ}: {كَانَ لَهُ ابْنٌ} (kāna lahu bnun) «ele tinha um filho».
+
+## {بِ}: com, por meio de
+
+{بِ} (bi) indica o meio ou o contato: {بِاسْمِي} (bi-smī) «em meu nome», {بِالْحَقِّ} (bi-l-ḥaqqi) «com a verdade».
+
+## Lugar e tempo
+
+{عِنْدَ} (ʿinda) é «junto de» e também «ter consigo»: {عِنْدَنَا} (ʿindanā) «temos aqui». {بَيْنَ} (bayna) é «entre», {قَبْلَ} (qabla) «antes de», {بَعْدَ} (baʿda) «depois de», {تَحْتَ} (taḥta) «debaixo de», {فَوْقَ} (fawqa) «acima de», {أَمَامَ} (amāma) «diante de». O nome que vem depois delas vai para o genitivo.
+>
+<en
+Some relation words have a single letter and attach to the next noun. Others are old nouns of place, ending in a.
+
+## {لِ}: for, belonging to
+
+{لِ} (li) marks the owner or the receiver. With the article, the alif drops: {لِلرَّبِّ} (li-r-rabbi) "the Lord's, to the Lord". With a pronoun the vowel becomes a: {لَهُ} (lahu) "his, to him", {لَكَ} (laka) "yours, to you"; but {لِي} (lī) "mine, to me".
+
+## Saying "have"
+
+Arabic does not use a verb like our "have". It says "to him there is": {لَهُ ابْنٌ} (lahu bnun) "he has a son", {لِي كِتَابٌ} (lī kitābun) "I have a book". The thing owned is the subject, ending in u. In the past {كَانَ} comes in: {كَانَ لَهُ ابْنٌ} (kāna lahu bnun) "he had a son".
+
+## {بِ}: with, by means of
+
+{بِ} (bi) shows the means or the contact: {بِاسْمِي} (bi-smī) "in my name", {بِالْحَقِّ} (bi-l-ḥaqqi) "with the truth".
+
+## Place and time
+
+{عِنْدَ} (ʿinda) is "beside, with" and also "to have on hand": {عِنْدَنَا} (ʿindanā) "we have here". {بَيْنَ} (bayna) is "between, among", {قَبْلَ} (qabla) "before", {بَعْدَ} (baʿda) "after", {تَحْتَ} (taḥta) "under", {فَوْقَ} (fawqa) "above", {أَمَامَ} (amāma) "in front of". The noun after them goes into the genitive.
+>
+<es
+Algunas palabras de relación tienen una sola letra y se pegan al nombre siguiente. Otras son antiguos nombres de lugar, con final a.
+
+## {لِ}: para, de quién es
+
+{لِ} (li) marca el dueño o el destinatario. Con el artículo, el alif cae: {لِلرَّبِّ} (li-r-rabbi) «del Señor, al Señor». Con pronombre la vocal pasa a a: {لَهُ} (lahu) «suyo, a él», {لَكَ} (laka) «tuyo, a ti»; pero {لِي} (lī) «mío, a mí».
+
+## Decir «tener»
+
+El árabe no usa un verbo «tener» como el nuestro. Dice «a él hay»: {لَهُ ابْنٌ} (lahu bnun) «él tiene un hijo», {لِي كِتَابٌ} (lī kitābun) «tengo un libro». La cosa poseída es el sujeto, con final u. En pasado entra {كَانَ}: {كَانَ لَهُ ابْنٌ} (kāna lahu bnun) «él tenía un hijo».
+
+## {بِ}: con, por medio de
+
+{بِ} (bi) indica el medio o el contacto: {بِاسْمِي} (bi-smī) «en mi nombre», {بِالْحَقِّ} (bi-l-ḥaqqi) «con la verdad».
+
+## Lugar y tiempo
+
+{عِنْدَ} (ʿinda) es «junto a» y también «tener consigo»: {عِنْدَنَا} (ʿindanā) «tenemos aquí». {بَيْنَ} (bayna) es «entre», {قَبْلَ} (qabla) «antes de», {بَعْدَ} (baʿda) «después de», {تَحْتَ} (taḥta) «debajo de», {فَوْقَ} (fawqa) «encima de», {أَمَامَ} (amāma) «delante de». El nombre que va después de ellas va en genitivo.
+>
+v لِ=ل: (li) para, de | (li) for, to | (li) para, de
+v بِ=ب: (bi) com, por, em | (bi) with, by, in | (bi) con, por, en
+v عِنْدَ=عند: (ʿinda) junto de | (ʿinda) beside, with | (ʿinda) junto a
+v بَيْنَ=بين: (bayna) entre | (bayna) between, among | (bayna) entre
+v قَبْلَ=قبل: (qabla) antes de | (qabla) before | (qabla) antes de
+v بَعْدَ=بعد: (baʿda) depois de | (baʿda) after | (baʿda) después de
+v تَحْتَ=تحت: (taḥta) debaixo de | (taḥta) under | (taḥta) debajo de
+v فَوْقَ=فوق: (fawqa) acima de | (fawqa) above | (fawqa) encima de
+v أَمَامَ=أمام: (amāma) diante de | (amāma) in front of | (amāma) delante de
+v جَسَد=جسد: (jasad) corpo, carne | (jasad) body, flesh | (jasad) cuerpo, carne
+r {لِ} + {ال} se escreve {لِلْ}, sem alif. | {لِ} + {ال} is written {لِلْ}, without alif. | {لِ} + {ال} se escribe {لِلْ}, sin alif.
+r «Ter» é {لِ} ou {عِنْدَ} + dono, e a coisa possuída fica no nominativo. | "Have" is {لِ} or {عِنْدَ} + owner, and the thing owned stays in the nominative. | «Tener» es {لِ} o {عِنْدَ} + dueño, y la cosa poseída queda en nominativo.
+r Antes de pronome, {لِ} vira {لَ}, menos em {لِي}. | Before a pronoun, {لِ} becomes {لَ}, except in {لِي}. | Ante pronombre, {لِ} pasa a {لَ}, menos en {لِي}.
+n «Entre» com pronome | "Between" with a pronoun | «Entre» con pronombre :: {بَيْنَ} se cola ao pronome: {بَيْنَنَا} (baynanā) «entre nós», como em João 1:14. Com dois pronomes a palavra se repete: {بَيْنِي وَبَيْنَكَ} (baynī wa-baynaka) «entre mim e ti». | {بَيْنَ} attaches to the pronoun: {بَيْنَنَا} (baynanā) "among us", as in John 1:14. With two pronouns the word is repeated: {بَيْنِي وَبَيْنَكَ} (baynī wa-baynaka) "between me and you". | {بَيْنَ} se pega al pronombre: {بَيْنَنَا} (baynanā) «entre nosotros», como en Juan 1:14. Con dos pronombres la palabra se repite: {بَيْنِي وَبَيْنَكَ} (baynī wa-baynaka) «entre tú y yo».
+x لِلرَّبِّ الْأَرْضُ وَمِلْؤُهَا [PSA.24.1] :: li-r-rabbi l-arḍu wa-milʾuhā :: Do Senhor é a terra e o que a enche. | The earth is the Lord's, and its fullness. | Del Señor es la tierra y su plenitud.
+x لَيْسَ عِنْدَنَا ههُنَا إِلَّا خَمْسَةُ أَرْغِفَةٍ وَسَمَكَتَانِ [MAT.14.17] :: laysa ʿindanā hāhunā illā khamsatu arghifatin wa-samakatāni :: Não temos aqui senão cinco pães e dois peixes. | We have here only five loaves and two fish. | No tenemos aquí más que cinco panes y dos peces.
+x وَالْكَلِمَةُ صَارَ جَسَدًا وَحَلَّ بَيْنَنَا [JHN.1.14] :: wa-l-kalimatu ṣāra jasadan wa-ḥalla baynanā :: E o Verbo se fez carne e habitou entre nós. | And the Word became flesh and dwelt among us. | Y el Verbo se hizo carne y habitó entre nosotros.
+x لِأَنَّ لَكَ الْمُلْكَ [MAT.6.13] :: li-anna laka l-mulka :: Porque teu é o reino. | For yours is the kingdom. | Porque tuyo es el reino.
+t «Ter» com {لِ} | "Have" with {لِ} | «Tener» con {لِ}
+h Dono | Owner | Dueño || Tem um livro | Has a book | Tiene un libro
+- eu | I | yo || لِي كِتَابٌ (lī kitābun)
+- tu (homem) | you (man) | tú (hombre) || لَكَ كِتَابٌ (laka kitābun)
+- ele | he | él || لَهُ كِتَابٌ (lahu kitābun)
+- ela | she | ella || لَهَا كِتَابٌ (lahā kitābun)
+- nós | we | nosotros || لَنَا كِتَابٌ (lanā kitābun)
+- eles | they | ellos || لَهُمْ كِتَابٌ (lahum kitābun)
+? Como se escreve «ao Senhor»? | How do you write "to the Lord"? | ¿Cómo se escribe «al Señor»? :: لِلرَّبِّ ;; لِالرَّبِّ ;; لِلرَّبُّ :: O alif do artigo some depois de {لِ}, e o nome termina em i. | The alif of the article disappears after {لِ}, and the noun ends in i. | El alif del artículo desaparece después de {لِ}, y el nombre termina en i.
+_ Complete com {لِ} + «ele»: «___ ابْنٌ» («ele tem um filho») | Fill in with {لِ} + "he": "___ ابْنٌ" ("he has a son") | Completa con {لِ} + «él»: «___ ابْنٌ» («él tiene un hijo») :: له :: Uma palavra só: a preposição com o pronome colado. | A single word: the preposition with the pronoun attached. | Una sola palabra: la preposición con el pronombre pegado. :: Diante de pronome {لِ} tem a: {لَهُ}. «Um filho» é o sujeito. | Before a pronoun {لِ} has a: {لَهُ}. "A son" is the subject. | Ante pronombre {لِ} lleva a: {لَهُ}. «Un hijo» es el sujeto.
+? Em {لِي كِتَابٌ}, por que a última palavra termina em un? | In {لِي كِتَابٌ}, why does the last word end in un? | En {لِي كِتَابٌ}, ¿por qué la última palabra termina en un? :: Porque «livro» é o sujeito | Because "book" is the subject | Porque «libro» es el sujeto ;; Porque vem depois de preposição | Because it follows a preposition | Porque va después de preposición ;; Porque «livro» é o objeto | Because "book" is the object | Porque «libro» es el objeto :: A frase diz «a mim há um livro»: o livro é o sujeito, no nominativo. | The sentence says "to me there is a book": the book is the subject, in the nominative. | La frase dice «a mí hay un libro»: el libro es el sujeto, en nominativo.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: قَبْلَ = antes de | before | antes de ;; بَعْدَ = depois de | after | después de ;; تَحْتَ = debaixo de | under | debajo de ;; فَوْقَ = acima de | above | encima de :: São dois pares de opostos: um de tempo, outro de lugar. | They are two pairs of opposites: one of time, the other of place. | Son dos pares de opuestos: uno de tiempo, otro de lugar.
+
+# O presente e o futuro | The present and the future | El presente y el futuro
+~ يَكْتُبُ، سَيَكْتُبُ
+@ verbo
+% JHN.10.27, PSA.23.6, JHN.14.26
+<pt
+O passado marca a pessoa no fim. O presente a marca no começo, e às vezes também no fim: {كَتَبَ} (kataba) «escreveu», {يَكْتُبُ} (yaktubu) «ele escreve, está escrevendo».
+
+## As quatro letras do começo
+
+{أَ} «eu», {تَ} «tu, ela», {يَ} «ele, eles», {نَ} «nós»: {أَكْتُبُ} (aktubu), {تَكْتُبُ} (taktubu), {يَكْتُبُ}, {نَكْتُبُ} (naktubu). {تَكْتُبُ} serve para «tu», homem, e para «ela»; o contexto decide.
+
+Algumas pessoas levam também um final: {تَكْتُبِينَ} (taktubīna) «tu escreves» (mulher), {يَكْتُبُونَ} (yaktubūna) «eles escrevem».
+
+## A vogal do meio
+
+Ela muda de verbo para verbo e se aprende junto com ele: {كَتَبَ}, {يَكْتُبُ}, com u; {سَمِعَ} (samiʿa), {يَسْمَعُ} (yasmaʿu), com a; {عَرَفَ} (ʿarafa), {يَعْرِفُ} (yaʿrifu), com i.
+
+## O futuro
+
+Basta pôr {سَ} (sa) colado na frente: {سَيَكْتُبُ} (sa-yaktubu) «ele escreverá». A palavra {سَوْفَ} (sawfa) faz o mesmo: {سَوْفَ يَكْتُبُ} (sawfa yaktubu).
+
+## Outros usos
+
+Com {كَانَ} na frente, o presente descreve um hábito ou uma cena do passado: {كَانَ يَكْتُبُ} (kāna yaktubu) «ele escrevia».
+
+O objeto pode ser um pronome colado; «me» é {-nī}: {يَعْرِفُنِي} (yaʿrifunī) «ele me conhece».
+>
+<en
+The past marks the person at the end. The present marks it at the start, and sometimes at the end too: {كَتَبَ} (kataba) "he wrote", {يَكْتُبُ} (yaktubu) "he writes, he is writing".
+
+## The four letters at the start
+
+{أَ} "I", {تَ} "you, she", {يَ} "he, they", {نَ} "we": {أَكْتُبُ} (aktubu), {تَكْتُبُ} (taktubu), {يَكْتُبُ}, {نَكْتُبُ} (naktubu). {تَكْتُبُ} serves for "you", to a man, and for "she"; the context decides.
+
+Some persons also take an ending: {تَكْتُبِينَ} (taktubīna) "you write" (a woman), {يَكْتُبُونَ} (yaktubūna) "they write".
+
+## The middle vowel
+
+It changes from verb to verb and is learned with it: {كَتَبَ}, {يَكْتُبُ}, with u; {سَمِعَ} (samiʿa), {يَسْمَعُ} (yasmaʿu), with a; {عَرَفَ} (ʿarafa), {يَعْرِفُ} (yaʿrifu), with i.
+
+## The future
+
+Just attach {سَ} (sa) in front: {سَيَكْتُبُ} (sa-yaktubu) "he will write". The word {سَوْفَ} (sawfa) does the same: {سَوْفَ يَكْتُبُ} (sawfa yaktubu).
+
+## Other uses
+
+With {كَانَ} before it, the present describes a habit or a scene in the past: {كَانَ يَكْتُبُ} (kāna yaktubu) "he was writing, he used to write".
+
+The object can be an attached pronoun; "me" is {-nī}: {يَعْرِفُنِي} (yaʿrifunī) "he knows me".
+>
+<es
+El pasado marca la persona al final. El presente la marca al comienzo, y a veces también al final: {كَتَبَ} (kataba) «escribió», {يَكْتُبُ} (yaktubu) «él escribe, está escribiendo».
+
+## Las cuatro letras del comienzo
+
+{أَ} «yo», {تَ} «tú, ella», {يَ} «él, ellos», {نَ} «nosotros»: {أَكْتُبُ} (aktubu), {تَكْتُبُ} (taktubu), {يَكْتُبُ}, {نَكْتُبُ} (naktubu). {تَكْتُبُ} sirve para «tú», hombre, y para «ella»; el contexto decide.
+
+Algunas personas llevan también un final: {تَكْتُبِينَ} (taktubīna) «tú escribes» (mujer), {يَكْتُبُونَ} (yaktubūna) «ellos escriben».
+
+## La vocal del medio
+
+Cambia de verbo a verbo y se aprende junto con él: {كَتَبَ}, {يَكْتُبُ}, con u; {سَمِعَ} (samiʿa), {يَسْمَعُ} (yasmaʿu), con a; {عَرَفَ} (ʿarafa), {يَعْرِفُ} (yaʿrifu), con i.
+
+## El futuro
+
+Basta poner {سَ} (sa) pegado delante: {سَيَكْتُبُ} (sa-yaktubu) «él escribirá». La palabra {سَوْفَ} (sawfa) hace lo mismo: {سَوْفَ يَكْتُبُ} (sawfa yaktubu).
+
+## Otros usos
+
+Con {كَانَ} delante, el presente describe un hábito o una escena del pasado: {كَانَ يَكْتُبُ} (kāna yaktubu) «él escribía».
+
+El objeto puede ser un pronombre pegado; «me» es {-nī}: {يَعْرِفُنِي} (yaʿrifunī) «él me conoce».
+>
+v سَمِعَ=سمع: (samiʿa) ouviu | (samiʿa) he heard | (samiʿa) oyó
+v عَرَفَ=عرف: (ʿarafa) conheceu | (ʿarafa) he knew | (ʿarafa) conoció
+v تَبِعَ=تبع: (tabiʿa) seguiu | (tabiʿa) he followed | (tabiʿa) siguió
+v سَكَنَ=سكن: (sakana) habitou | (sakana) he dwelt | (sakana) habitó
+v أَرْسَلَ=أرسل: (arsala) enviou | (arsala) he sent | (arsala) envió
+v فَعَلَ=فعل: (faʿala) fez | (faʿala) he did | (faʿala) hizo
+v عَمِلَ=عمل: (ʿamila) fez, trabalhou | (ʿamila) he made, worked | (ʿamila) hizo, trabajó
+v صَوْت=صوت: (ṣawt) voz | (ṣawt) voice | (ṣawt) voz
+v سَوْفَ=سوف: (sawfa) (marca o futuro) | (sawfa) (marks the future) | (sawfa) (marca el futuro)
+v كُلّ=كل: (kull) todo, cada | (kull) all, every | (kull) todo, cada
+r Começo do presente: {أَ} eu, {تَ} tu ou ela, {يَ} ele, {نَ} nós. | Start of the present: {أَ} I, {تَ} you or she, {يَ} he, {نَ} we. | Comienzo del presente: {أَ} yo, {تَ} tú o ella, {يَ} él, {نَ} nosotros.
+r Futuro: {سَ} colado, ou {سَوْفَ} separado, antes do presente. | Future: {سَ} attached, or {سَوْفَ} apart, before the present. | Futuro: {سَ} pegado, o {سَوْفَ} separado, antes del presente.
+r {كَانَ} + presente: ação que durava ou se repetia no passado. | {كَانَ} + present: an action that lasted or was repeated in the past. | {كَانَ} + presente: acción que duraba o se repetía en el pasado.
+n O verbo com ā volta à raiz | The verb with ā goes back to its root | El verbo con ā vuelve a la raíz :: {قَالَ} (qāla) «disse» faz {يَقُولُ} (yaqūlu) «diz»: o {و} da raiz reaparece no presente. O mesmo acontece com {كَانَ} (kāna), que faz {يَكُونُ} (yakūnu). | {قَالَ} (qāla) "he said" makes {يَقُولُ} (yaqūlu) "he says": the {و} of the root comes back in the present. The same happens with {كَانَ} (kāna), which makes {يَكُونُ} (yakūnu). | {قَالَ} (qāla) «dijo» hace {يَقُولُ} (yaqūlu) «dice»: la {و} de la raíz reaparece en el presente. Lo mismo pasa con {كَانَ} (kāna), que hace {يَكُونُ} (yakūnu).
+x خِرَافِي تَسْمَعُ صَوْتِي، وَأَنَا أَعْرِفُهَا [JHN.10.27] :: khirāfī tasmaʿu ṣawtī, wa-anā aʿrifuhā :: As minhas ovelhas ouvem a minha voz, e eu as conheço. | My sheep hear my voice, and I know them. | Mis ovejas oyen mi voz, y yo las conozco.
+x وَأَسْكُنُ فِي بَيْتِ الرَّبِّ [PSA.23.6] :: wa-askunu fī bayti r-rabbi :: E habito na casa do Senhor. | And I dwell in the house of the Lord. | Y habito en la casa del Señor.
+x سَيُرْسِلُهُ الْآبُ بِاسْمِي [JHN.14.26] :: sa-yursiluhu l-ābu bi-smī :: O Pai o enviará em meu nome. | The Father will send him in my name. | El Padre lo enviará en mi nombre.
+t O presente de {كَتَبَ} | The present of {كَتَبَ} | El presente de {كَتَبَ}
+h Pessoa | Person | Persona || Singular || Dual || Plural
+- ele, eles | he, they | él, ellos || يَكْتُبُ (yaktubu) || يَكْتُبَانِ (yaktubāni) || يَكْتُبُونَ (yaktubūna)
+- ela, elas | she, they (women) | ella, ellas || تَكْتُبُ (taktubu) || تَكْتُبَانِ (taktubāni) || يَكْتُبْنَ (yaktubna)
+- tu, vós (homens) | you (men) | tú, vosotros || تَكْتُبُ (taktubu) || تَكْتُبَانِ (taktubāni) || تَكْتُبُونَ (taktubūna)
+- tu, vós (mulheres) | you (women) | tú, vosotras || تَكْتُبِينَ (taktubīna) || تَكْتُبَانِ (taktubāni) || تَكْتُبْنَ (taktubna)
+- eu, nós | I, we | yo, nosotros || أَكْتُبُ (aktubu) || – || نَكْتُبُ (naktubu)
+? Como se diz «eles escrevem»? | How do you say "they write"? | ¿Cómo se dice «ellos escriben»? :: يَكْتُبُونَ ;; كَتَبُوا ;; تَكْتُبِينَ :: O presente de «eles» tem {يَ} no começo e {-ūna} no fim. {كَتَبُوا} é passado. | The present for "they" has {يَ} at the start and {-ūna} at the end. {كَتَبُوا} is past. | El presente de «ellos» tiene {يَ} al comienzo y {-ūna} al final. {كَتَبُوا} es pasado.
+_ Escreva «nós ouvimos» no presente (verbo {سَمِعَ}): ___ | Write "we hear" (verb {سَمِعَ}): ___ | Escribe «nosotros oímos» en presente (verbo {سَمِعَ}): ___ :: نسمع :: A letra de «nós» vai no começo. | The letter for "we" goes at the start. | La letra de «nosotros» va al comienzo. :: {نَ} marca «nós» e a vogal do meio é a: {نَسْمَعُ}. | {نَ} marks "we" and the middle vowel is a: {نَسْمَعُ}. | {نَ} marca «nosotros» y la vocal del medio es a: {نَسْمَعُ}.
+? Qual forma é futuro? | Which form is future? | ¿Qué forma es futuro? :: سَيَكْتُبُ ;; يَكْتُبُ ;; كَانَ يَكْتُبُ :: {سَ} colado ao presente dá o futuro. Com {كَانَ} temos «ele escrevia». | {سَ} attached to the present gives the future. With {كَانَ} we have "he was writing". | {سَ} pegado al presente da el futuro. Con {كَانَ} tenemos «él escribía».
+& Ligue o verbo à pessoa. | Match the verb with the person. | Une el verbo con la persona. :: أَكْتُبُ = eu | I | yo ;; نَكْتُبُ = nós | we | nosotros ;; يَكْتُبُ = ele | he | él ;; تَكْتُبِينَ = tu (mulher) | you (to a woman) | tú (mujer) :: A primeira letra diz a pessoa; o final {-īna} marca «tu» dito a uma mulher. | The first letter gives the person; the ending {-īna} marks "you" said to a woman. | La primera letra dice la persona; el final {-īna} marca «tú» dicho a una mujer.
+
+# Dizer «não»: لَا، لَمْ، لَنْ | Saying "not": لَا، لَمْ، لَنْ | Decir «no»: لَا، لَمْ، لَنْ
+~ لَا يَكْتُبُ، لَمْ يَكْتُبْ، لَنْ يَكْتُبَ
+@ verbo
+% JHN.1.7, JHN.1.10, JHN.10.28, PSA.23.4
+<pt
+O presente tem três finais possíveis, e a palavra que vem antes escolhe qual deles se usa.
+
+## As três formas
+
+Com u, a forma comum: {يَكْتُبُ} (yaktubu) «escreve». Com a, a forma do que se quer ou se espera, o subjuntivo: {يَكْتُبَ} (yaktuba). Sem vogal, a forma cortada, o jussivo: {يَكْتُبْ} (yaktub).
+
+## Três maneiras de negar
+
+{لَا} (lā) + forma comum nega o presente: {لَا يَكْتُبُ} (lā yaktubu) «não escreve».
+
+{لَمْ} (lam) + forma cortada nega o passado, embora o verbo pareça presente: {لَمْ يَكْتُبْ} (lam yaktub) «não escreveu».
+
+{لَنْ} (lan) + forma em a nega o futuro: {لَنْ يَكْتُبَ} (lan yaktuba) «não escreverá».
+
+O passado também se nega com {مَا} (mā): {مَا كَتَبَ} (mā kataba) «não escreveu».
+
+## O que mais pede a forma em a
+
+{أَنْ} (an) «que», {لِ} (li) «para» e {لِكَيْ} (li-kay) «para que»: depois delas o verbo termina em a.
+
+## Os finais com n
+
+{-ūna} e {-īna} perdem o n tanto na forma em a como na cortada: {يَكْتُبُونَ} (yaktubūna), {يَكْتُبُوا} (yaktubū), com um alif mudo.
+
+## Vogal longa
+
+Na forma cortada, o ū de {يَكُونُ} (yakūnu) encurta: {لَمْ يَكُنْ} (lam yakun) «não era».
+>
+<en
+The present has three possible endings, and the word before it chooses which one is used.
+
+## The three forms
+
+With u, the ordinary form: {يَكْتُبُ} (yaktubu) "he writes". With a, the form for what is wanted or expected, the subjunctive: {يَكْتُبَ} (yaktuba). Without a vowel, the cut form, the jussive: {يَكْتُبْ} (yaktub).
+
+## Three ways to negate
+
+{لَا} (lā) + ordinary form negates the present: {لَا يَكْتُبُ} (lā yaktubu) "he does not write".
+
+{لَمْ} (lam) + cut form negates the past, though the verb looks present: {لَمْ يَكْتُبْ} (lam yaktub) "he did not write".
+
+{لَنْ} (lan) + form in a negates the future: {لَنْ يَكْتُبَ} (lan yaktuba) "he will not write".
+
+The past is also negated with {مَا} (mā): {مَا كَتَبَ} (mā kataba) "he did not write".
+
+## What else calls for the form in a
+
+{أَنْ} (an) "that", {لِ} (li) "to, in order to" and {لِكَيْ} (li-kay) "so that": after them the verb ends in a.
+
+## Endings with n
+
+{-ūna} and {-īna} lose the n both in the form in a and in the cut form: {يَكْتُبُونَ} (yaktubūna), {يَكْتُبُوا} (yaktubū), with a silent alif.
+
+## Long vowel
+
+In the cut form, the ū of {يَكُونُ} (yakūnu) shortens: {لَمْ يَكُنْ} (lam yakun) "was not".
+>
+<es
+El presente tiene tres finales posibles, y la palabra que va antes elige cuál se usa.
+
+## Las tres formas
+
+Con u, la forma común: {يَكْتُبُ} (yaktubu) «escribe». Con a, la forma de lo que se quiere o se espera, el subjuntivo: {يَكْتُبَ} (yaktuba). Sin vocal, la forma cortada, el yusivo: {يَكْتُبْ} (yaktub).
+
+## Tres maneras de negar
+
+{لَا} (lā) + forma común niega el presente: {لَا يَكْتُبُ} (lā yaktubu) «no escribe».
+
+{لَمْ} (lam) + forma cortada niega el pasado, aunque el verbo parezca presente: {لَمْ يَكْتُبْ} (lam yaktub) «no escribió».
+
+{لَنْ} (lan) + forma en a niega el futuro: {لَنْ يَكْتُبَ} (lan yaktuba) «no escribirá».
+
+El pasado también se niega con {مَا} (mā): {مَا كَتَبَ} (mā kataba) «no escribió».
+
+## Qué más pide la forma en a
+
+{أَنْ} (an) «que», {لِ} (li) «para» y {لِكَيْ} (li-kay) «para que»: después de ellas el verbo termina en a.
+
+## Los finales con n
+
+{-ūna} e {-īna} pierden la n tanto en la forma en a como en la cortada: {يَكْتُبُونَ} (yaktubūna), {يَكْتُبُوا} (yaktubū), con un alif mudo.
+
+## Vocal larga
+
+En la forma cortada, la ū de {يَكُونُ} (yakūnu) se acorta: {لَمْ يَكُنْ} (lam yakun) «no era».
+>
+v لَا=لا: (lā) não | (lā) not, no | (lā) no
+v لَمْ=لم: (lam) não (no passado) | (lam) did not | (lam) no (en pasado)
+v لَنْ=لن: (lan) não (no futuro) | (lan) will not | (lan) no (en futuro)
+v مَا=ما: (mā) não; o que | (mā) not; what | (mā) no; lo que
+v أَنْ=أن: (an) que | (an) that, to | (an) que
+v خَافَ=خاف: (khāfa) temeu | (khāfa) he feared | (khāfa) temió
+v شَرّ=شر: (sharr) mal | (sharr) evil | (sharr) mal
+v هَلَكَ=هلك: (halaka) pereceu | (halaka) he perished | (halaka) pereció
+v أَبَد=أبد: (abad) eternidade | (abad) eternity | (abad) eternidad
+v شَهِدَ=شهد: (shahida) deu testemunho | (shahida) he bore witness | (shahida) dio testimonio
+r {لَا} + final u: presente. {لَمْ} + sem vogal: passado. {لَنْ} + final a: futuro. | {لَا} + ending u: present. {لَمْ} + no vowel: past. {لَنْ} + ending a: future. | {لَا} + final u: presente. {لَمْ} + sin vocal: pasado. {لَنْ} + final a: futuro.
+r Depois de {أَنْ} e {لِكَيْ} o verbo termina em a. | After {أَنْ} and {لِكَيْ} the verb ends in a. | Después de {أَنْ} y {لِكَيْ} el verbo termina en a.
+r {-ūna} vira {-ū} depois de {لَمْ}, {لَنْ} e {أَنْ}. | {-ūna} becomes {-ū} after {لَمْ}, {لَنْ} and {أَنْ}. | {-ūna} pasa a {-ū} después de {لَمْ}, {لَنْ} y {أَنْ}.
+n Presente na forma, passado no sentido | Present in form, past in meaning | Presente en la forma, pasado en el sentido :: João 1:10 diz {لَمْ يَعْرِفْهُ} (lam yaʿrifhu) «não o conheceu». Quem traduz só o verbo lê «conhece»; é o {لَمْ} que leva a ação para o passado. | John 1:10 says {لَمْ يَعْرِفْهُ} (lam yaʿrifhu) "did not know him". Translating the verb alone gives "knows"; it is {لَمْ} that moves the action into the past. | Juan 1:10 dice {لَمْ يَعْرِفْهُ} (lam yaʿrifhu) «no lo conoció». Quien traduce solo el verbo lee «conoce»; es {لَمْ} lo que lleva la acción al pasado.
+x وَلَمْ يَعْرِفْهُ الْعَالَمُ [JHN.1.10] :: wa-lam yaʿrifhu l-ʿālamu :: E o mundo não o conheceu. | And the world did not know him. | Y el mundo no lo conoció.
+x وَلَنْ تَهْلِكَ إِلَى الْأَبَدِ [JHN.10.28] :: wa-lan tahlika ilā l-abadi :: E elas não perecerão para sempre. | And they will never perish. | Y no perecerán para siempre.
+x لَا أَخَافُ شَرًّا [PSA.23.4] :: lā akhāfu sharran :: Não temo mal algum. | I fear no evil. | No temo ningún mal.
+x لِيَشْهَدَ لِلنُّورِ [JHN.1.7] :: li-yashhada li-n-nūri :: Para dar testemunho da luz. | To bear witness to the light. | Para dar testimonio de la luz.
+t As três formas do presente | The three forms of the present | Las tres formas del presente
+h Pessoa | Person | Persona || Comum (u) | Ordinary (u) | Común (u) || Subjuntivo (a) | Subjunctive (a) | Subjuntivo (a) || Jussivo (cortada) | Jussive (cut) | Yusivo (cortada)
+- ele | he | él || يَكْتُبُ (yaktubu) || يَكْتُبَ (yaktuba) || يَكْتُبْ (yaktub)
+- eu | I | yo || أَكْتُبُ (aktubu) || أَكْتُبَ (aktuba) || أَكْتُبْ (aktub)
+- eles | they | ellos || يَكْتُبُونَ (yaktubūna) || يَكْتُبُوا (yaktubū) || يَكْتُبُوا (yaktubū)
+- tu (mulher) | you (woman) | tú (mujer) || تَكْتُبِينَ (taktubīna) || تَكْتُبِي (taktubī) || تَكْتُبِي (taktubī)
+- ele era | he was | él era || يَكُونُ (yakūnu) || يَكُونَ (yakūna) || يَكُنْ (yakun)
+? Como se diz «ele não escreveu»? | How do you say "he did not write"? | ¿Cómo se dice «él no escribió»? :: لَمْ يَكْتُبْ ;; لَنْ يَكْتُبَ ;; لَا يَكْتُبُ :: {لَمْ} nega o passado. {لَنْ} nega o futuro, e {لَا} o presente. | {لَمْ} negates the past. {لَنْ} negates the future, and {لَا} the present. | {لَمْ} niega el pasado. {لَنْ} niega el futuro, y {لَا} el presente.
+_ Complete: {___ يَكْتُبَ} («ele não escreverá») | Fill in: {___ يَكْتُبَ} ("he will not write") | Completa: {___ يَكْتُبَ} («él no escribirá») :: لن :: É a negação do futuro; o verbo termina em a. | It is the negative of the future; the verb ends in a. | Es la negación del futuro; el verbo termina en a. :: O final a e o sentido futuro pedem {لَنْ}. | The ending a and the future meaning call for {لَنْ}. | El final a y el sentido futuro piden {لَنْ}.
+? Em {لَمْ يَعْرِفْهُ}, a ação acontece em que tempo? | In {لَمْ يَعْرِفْهُ}, when does the action take place? | En {لَمْ يَعْرِفْهُ}, ¿en qué tiempo ocurre la acción? :: no passado | in the past | en el pasado ;; no presente | in the present | en el presente ;; no futuro | in the future | en el futuro :: O verbo tem forma de presente, mas {لَمْ} lhe dá sentido de passado. | The verb has a present form, but {لَمْ} gives it a past meaning. | El verbo tiene forma de presente, pero {لَمْ} le da sentido de pasado.
+& Ligue a palavra ao que ela nega. | Match the word with what it negates. | Une la palabra con lo que niega. :: لَمْ يَكْتُبْ = passado | past | pasado ;; لَنْ يَكْتُبَ = futuro | future | futuro ;; لَا يَكْتُبُ = presente | present | presente ;; لَيْسَ مَلِكًا = frase sem verbo | verbless sentence | frase sin verbo :: {لَيْسَ} nega a frase «ele é rei»; as outras três negam um verbo. | {لَيْسَ} negates the sentence "he is a king"; the other three negate a verb. | {لَيْسَ} niega la frase «él es rey»; las otras tres niegan un verbo.
+
+# Leitura: João 1:1-5 | Reading: John 1:1-5 | Lectura: Juan 1:1-5
+~ فِي الْبَدْءِ كَانَ الْكَلِمَةُ
+@ leit
+% JHN.1.1-5
+<pt
+Você já tem o que precisa para ler estes cinco versos. Vá devagar, uma frase por vez.
+
+## Verso 1
+
+{فِي الْبَدْءِ كَانَ الْكَلِمَةُ} (fī l-badʾi kāna l-kalimatu) «no princípio era o Verbo». O nome {كَلِمَة} (kalima) é feminino, mas o verbo {كَانَ} (kāna) está no masculino, porque a «Palavra» aqui é uma pessoa, Cristo. {عِنْدَ اللهِ} (ʿinda llāhi) é «junto de Deus». Em {وَكَانَ الْكَلِمَةُ اللهَ} (wa-kāna l-kalimatu llāha), {اللهَ} termina em a: é o que se diz do sujeito, depois de {كَانَ}.
+
+## Verso 3
+
+{بِهِ كَانَ} (bihi kāna) é, ao pé da letra, «por ele foi»: aqui {كَانَ} quer dizer «vir a existir». {لَمْ يَكُنْ شَيْءٌ} (lam yakun shayʾun) nega o passado com a forma cortada: «nada veio a ser». {مِمَّا} (mimmā) junta {مِنْ} (min) e {مَا} (mā): «daquilo que».
+
+## Verso 4
+
+Agora o verbo vai para o feminino, com «vida»: {كَانَتِ الْحَيَاةُ} (kānati l-ḥayātu). O i final só ajuda a ligar o t ao artigo. {نُورَ} termina em a, de novo depois de {كَانَ}: {كَانَتْ نُورَ النَّاسِ} (kānat nūra n-nāsi) «era a luz dos homens».
+
+## Verso 5
+
+{يُضِيءُ} (yuḍīʾu) está no presente: a luz brilha ainda. {لَمْ تُدْرِكْهُ} (lam tudrikhu) vem de {أَدْرَكَ} (adraka) e está no feminino por causa de {الظُّلْمَةُ} (aẓ-ẓulmatu). O {-hu} é o objeto e aponta para {النُّورُ} (an-nūru), masculino em árabe.
+>
+<en
+You already have what you need to read these five verses. Go slowly, one sentence at a time.
+
+## Verse 1
+
+{فِي الْبَدْءِ كَانَ الْكَلِمَةُ} (fī l-badʾi kāna l-kalimatu) "in the beginning was the Word". The noun {كَلِمَة} (kalima) is feminine, but the verb {كَانَ} (kāna) is masculine, because the "Word" here is a person, Christ. {عِنْدَ اللهِ} (ʿinda llāhi) is "with God". In {وَكَانَ الْكَلِمَةُ اللهَ} (wa-kāna l-kalimatu llāha), {اللهَ} ends in a: it is what is said of the subject, after {كَانَ}.
+
+## Verse 3
+
+{بِهِ كَانَ} (bihi kāna) is, word for word, "through him was": here {كَانَ} means "come into being". {لَمْ يَكُنْ شَيْءٌ} (lam yakun shayʾun) negates the past with the cut form: "nothing came to be". {مِمَّا} (mimmā) joins {مِنْ} (min) and {مَا} (mā): "of that which".
+
+## Verse 4
+
+Now the verb goes feminine, with "life": {كَانَتِ الْحَيَاةُ} (kānati l-ḥayātu). The final i just helps to link the t to the article. {نُورَ} ends in a, again after {كَانَ}: {كَانَتْ نُورَ النَّاسِ} (kānat nūra n-nāsi) "was the light of people".
+
+## Verse 5
+
+{يُضِيءُ} (yuḍīʾu) is present: the light still shines. {لَمْ تُدْرِكْهُ} (lam tudrikhu) comes from {أَدْرَكَ} (adraka) and is feminine because of {الظُّلْمَةُ} (aẓ-ẓulmatu). The {-hu} is the object and points to {النُّورُ} (an-nūru), masculine in Arabic.
+>
+<es
+Ya tienes lo necesario para leer estos cinco versículos. Ve despacio, una frase cada vez.
+
+## Versículo 1
+
+{فِي الْبَدْءِ كَانَ الْكَلِمَةُ} (fī l-badʾi kāna l-kalimatu) «en el principio era el Verbo». El nombre {كَلِمَة} (kalima) es femenino, pero el verbo {كَانَ} (kāna) está en masculino, porque la «Palabra» aquí es una persona, Cristo. {عِنْدَ اللهِ} (ʿinda llāhi) es «junto a Dios». En {وَكَانَ الْكَلِمَةُ اللهَ} (wa-kāna l-kalimatu llāha), {اللهَ} termina en a: es lo que se dice del sujeto, después de {كَانَ}.
+
+## Versículo 3
+
+{بِهِ كَانَ} (bihi kāna) es, palabra por palabra, «por él fue»: aquí {كَانَ} quiere decir «llegar a existir». {لَمْ يَكُنْ شَيْءٌ} (lam yakun shayʾun) niega el pasado con la forma cortada: «nada llegó a ser». {مِمَّا} (mimmā) une {مِنْ} (min) y {مَا} (mā): «de lo que».
+
+## Versículo 4
+
+Ahora el verbo va en femenino, con «vida»: {كَانَتِ الْحَيَاةُ} (kānati l-ḥayātu). La i final solo ayuda a unir la t con el artículo. {نُورَ} termina en a, otra vez después de {كَانَ}: {كَانَتْ نُورَ النَّاسِ} (kānat nūra n-nāsi) «era la luz de los hombres».
+
+## Versículo 5
+
+{يُضِيءُ} (yuḍīʾu) está en presente: la luz brilla todavía. {لَمْ تُدْرِكْهُ} (lam tudrikhu) viene de {أَدْرَكَ} (adraka) y está en femenino por causa de {الظُّلْمَةُ} (aẓ-ẓulmatu). El {-hu} es el objeto y señala a {النُّورُ} (an-nūru), masculino en árabe.
+>
+v بَدْء=بدء: (badʾ) princípio | (badʾ) beginning | (badʾ) principio
+v كَلِمَة=كلمة: (kalima) palavra, verbo | (kalima) word | (kalima) palabra, verbo
+v عِنْدَ=عند: (ʿinda) junto de | (ʿinda) with, beside | (ʿinda) junto a
+v شَيْء=شيء: (shayʾ) coisa | (shayʾ) thing | (shayʾ) cosa
+v غَيْر=غير: (ghayr) outro que não, sem | (ghayr) other than, without | (ghayr) otro que no, sin
+v حَيَاة=حياة: (ḥayāh) vida | (ḥayāh) life | (ḥayāh) vida
+v نَاس=ناس: (nās) gente, homens | (nās) people | (nās) gente, hombres
+v أَضَاءَ=أضاء: (aḍāʾa) brilhou | (aḍāʾa) it shone | (aḍāʾa) brilló
+v ظُلْمَة=ظلمة: (ẓulma) trevas | (ẓulma) darkness | (ẓulma) tinieblas
+v أَدْرَكَ=أدرك: (adraka) alcançou, compreendeu | (adraka) he reached, grasped | (adraka) alcanzó, comprendió
+r Depois de {كَانَ}, o que se diz do sujeito fica no acusativo: {نُورَ}, {اللهَ}. | After {كَانَ}, what is said of the subject goes into the accusative: {نُورَ}, {اللهَ}. | Después de {كَانَ}, lo que se dice del sujeto va en acusativo: {نُورَ}, {اللهَ}.
+r {لَمْ} + forma cortada conta o que não aconteceu. | {لَمْ} + cut form tells what did not happen. | {لَمْ} + forma cortada cuenta lo que no ocurrió.
+r Um t final sem vogal ganha i antes do artigo: {كَانَتِ الْحَيَاةُ}. | A final t without a vowel gains i before the article: {كَانَتِ الْحَيَاةُ}. | Una t final sin vocal gana i ante el artículo: {كَانَتِ الْحَيَاةُ}.
+n Dois sentidos num verbo | Two senses in one verb | Dos sentidos en un verbo :: {أَدْرَكَ} é «alcançar» e também «compreender». O verso 5 pode dizer que as trevas não venceram a luz ou que não a entenderam. A tradução árabe deixa os dois abertos. | {أَدْرَكَ} is "to reach, overtake" and also "to grasp". Verse 5 may say that the darkness did not overcome the light or did not understand it. The Arabic translation leaves both open. | {أَدْرَكَ} es «alcanzar» y también «comprender». El versículo 5 puede decir que las tinieblas no vencieron la luz o que no la entendieron. La traducción árabe deja abiertos los dos.
+x فِي الْبَدْءِ كَانَ الْكَلِمَةُ، وَالْكَلِمَةُ كَانَ عِنْدَ اللهِ [JHN.1.1] :: fī l-badʾi kāna l-kalimatu, wa-l-kalimatu kāna ʿinda llāhi :: No princípio era o Verbo, e o Verbo estava junto de Deus. | In the beginning was the Word, and the Word was with God. | En el principio era el Verbo, y el Verbo estaba junto a Dios.
+x كُلُّ شَيْءٍ بِهِ كَانَ [JHN.1.3] :: kullu shayʾin bihi kāna :: Tudo foi feito por ele. | All things came into being through him. | Todo fue hecho por él.
+x فِيهِ كَانَتِ الْحَيَاةُ، وَالْحَيَاةُ كَانَتْ نُورَ النَّاسِ [JHN.1.4] :: fīhi kānati l-ḥayātu, wa-l-ḥayātu kānat nūra n-nāsi :: Nele estava a vida, e a vida era a luz dos homens. | In him was life, and the life was the light of people. | En él estaba la vida, y la vida era la luz de los hombres.
+x وَالظُّلْمَةُ لَمْ تُدْرِكْهُ [JHN.1.5] :: wa-ẓ-ẓulmatu lam tudrikhu :: E as trevas não a alcançaram. | And the darkness did not overcome it. | Y las tinieblas no la alcanzaron.
+t Os verbos do trecho | The verbs of the passage | Los verbos del pasaje
+h Verbo | Verb | Verbo || Sujeito | Subject | Sujeto || Tempo | Tense | Tiempo
+- كَانَ (kāna) || الْكَلِمَةُ (al-kalimatu) || passado | past | pasado
+- لَمْ يَكُنْ (lam yakun) || شَيْءٌ (shayʾun) || passado negado | negated past | pasado negado
+- كَانَتْ (kānat) || الْحَيَاةُ (al-ḥayātu) || passado, feminino | past, feminine | pasado, femenino
+- يُضِيءُ (yuḍīʾu) || النُّورُ (an-nūru) || presente | present | presente
+- لَمْ تُدْرِكْ (lam tudrik) || الظُّلْمَةُ (aẓ-ẓulmatu) || passado negado, feminino | negated past, feminine | pasado negado, femenino
+? Por que o verbo está no masculino em {فِي الْبَدْءِ كَانَ الْكَلِمَةُ}? | Why is the verb masculine in {فِي الْبَدْءِ كَانَ الْكَلِمَةُ}? | ¿Por qué el verbo está en masculino en {فِي الْبَدْءِ كَانَ الْكَلِمَةُ}? :: Porque a Palavra é Cristo | Because the Word is Christ | Porque la Palabra es Cristo ;; Porque {كَلِمَة} é um nome masculino | Because {كَلِمَة} is a masculine noun | Porque {كَلِمَة} es un nombre masculino ;; Porque {كَانَ} não tem feminino | Because {كَانَ} has no feminine | Porque {كَانَ} no tiene femenino :: O nome é feminino, mas o verbo segue a pessoa de quem se fala. O feminino de {كَانَ} aparece no verso 4. | The noun is feminine, but the verb follows the person spoken of. The feminine of {كَانَ} appears in verse 4. | El nombre es femenino, pero el verbo sigue a la persona de quien se habla. El femenino de {كَانَ} aparece en el versículo 4.
+_ Complete o verso 5: «وَالنُّورُ ___ فِي الظُّلْمَةِ» («brilha») | Complete verse 5: "وَالنُّورُ ___ فِي الظُّلْمَةِ" ("shines") | Completa el versículo 5: «وَالنُّورُ ___ فِي الظُّلْمَةِ» («brilla») :: يضيء :: Presente, «ele», do verbo {أَضَاءَ}. | Present, "he", of the verb {أَضَاءَ}. | Presente, «él», del verbo {أَضَاءَ}. :: {يُضِيءُ} é o presente de {أَضَاءَ}, com {ي} no começo porque «luz» é masculino. | {يُضِيءُ} is the present of {أَضَاءَ}, with {ي} at the start because "light" is masculine. | {يُضِيءُ} es el presente de {أَضَاءَ}, con {ي} al comienzo porque «luz» es masculino.
+? Em {لَمْ تُدْرِكْهُ}, a que se refere o {-hu} final? | In {لَمْ تُدْرِكْهُ}, what does the final {-hu} refer to? | En {لَمْ تُدْرِكْهُ}, ¿a qué se refiere el {-hu} final? :: à luz | the light | a la luz ;; às trevas | the darkness | a las tinieblas ;; à vida | life | a la vida :: {-hu} é masculino, como {النُّورُ}. «Trevas» e «vida» são femininos em árabe. | {-hu} is masculine, like {النُّورُ}. "Darkness" and "life" are feminine in Arabic. | {-hu} es masculino, como {النُّورُ}. «Tinieblas» y «vida» son femeninos en árabe.
+& Ligue o árabe ao sentido. | Match the Arabic with its meaning. | Une el árabe con su sentido. :: فِي الْبَدْءِ = no princípio | in the beginning | en el principio ;; عِنْدَ اللهِ = junto de Deus | with God | junto a Dios ;; نُورُ النَّاسِ = a luz dos homens | the light of people | la luz de los hombres ;; كُلُّ شَيْءٍ = toda coisa | everything | toda cosa :: Em todas, o último nome está no genitivo, com final i. | In all four, the last noun is in the genitive, ending in i. | En todas, el último nombre está en genitivo, con final i.
+
+# Dois, e muitos com final próprio | Two, and many with an ending | Dos, y muchos con final propio
+~ كِتَابَانِ، مُؤْمِنُونَ، كَلِمَاتٌ
+@ nome
+% MAT.4.18, MAT.6.24, MAT.5.9, GEN.1.16
+<pt
+O árabe conta um, dois e muitos. «Dois» tem forma própria, o dual.
+
+## O dual
+
+Acrescenta-se {-āni} quando o nome é sujeito, e {-ayni} no acusativo e no genitivo: {كِتَابَانِ} (kitābāni), {كِتَابَيْنِ} (kitābayni) «dois livros». A letra {ة} vira {ت}: {كَلِمَتَانِ} (kalimatāni) «duas palavras». O número «dois» não precisa aparecer.
+
+## O plural masculino com final
+
+Muitos nomes de pessoas fazem o plural em {-ūna} no nominativo e {-īna} nos outros dois casos: {مُؤْمِن} (muʾmin), {مُؤْمِنُونَ} (muʾminūna), {مُؤْمِنِينَ} (muʾminīna) «crentes».
+
+## O plural feminino com final
+
+{ة} dá lugar a {-āt}: {كَلِمَة} (kalima), {كَلِمَاتٌ} (kalimātun) «palavras». No acusativo e no genitivo termina em i: {كَلِمَاتٍ} (kalimātin).
+
+## O n que cai
+
+No dual e no plural masculino, o n do fim desaparece quando outro nome vem logo depois, no sentido de «de»: {يَدَا الْمَلِكِ} (yadā l-maliki) «as duas mãos do rei», {صَانِعِي السَّلَامِ} (ṣāniʿī s-salāmi) «os fazedores de paz».
+
+Muitos outros nomes mudam por dentro para fazer o plural. São o tema da próxima lição.
+>
+<en
+Arabic counts one, two and many. "Two" has its own form, the dual.
+
+## The dual
+
+Add {-āni} when the noun is the subject, and {-ayni} in the accusative and genitive: {كِتَابَانِ} (kitābāni), {كِتَابَيْنِ} (kitābayni) "two books". The letter {ة} becomes {ت}: {كَلِمَتَانِ} (kalimatāni) "two words". The number "two" need not appear.
+
+## The masculine plural with an ending
+
+Many nouns for people make their plural in {-ūna} in the nominative and {-īna} in the other two cases: {مُؤْمِن} (muʾmin), {مُؤْمِنُونَ} (muʾminūna), {مُؤْمِنِينَ} (muʾminīna) "believers".
+
+## The feminine plural with an ending
+
+{ة} gives way to {-āt}: {كَلِمَة} (kalima), {كَلِمَاتٌ} (kalimātun) "words". In the accusative and genitive it ends in i: {كَلِمَاتٍ} (kalimātin).
+
+## The n that drops
+
+In the dual and the masculine plural, the final n disappears when another noun follows directly in the sense of "of": {يَدَا الْمَلِكِ} (yadā l-maliki) "the king's two hands", {صَانِعِي السَّلَامِ} (ṣāniʿī s-salāmi) "makers of peace".
+
+Many other nouns change inside to make the plural. They are the subject of the next lesson.
+>
+<es
+El árabe cuenta uno, dos y muchos. «Dos» tiene forma propia, el dual.
+
+## El dual
+
+Se añade {-āni} cuando el nombre es sujeto, y {-ayni} en acusativo y genitivo: {كِتَابَانِ} (kitābāni), {كِتَابَيْنِ} (kitābayni) «dos libros». La letra {ة} pasa a {ت}: {كَلِمَتَانِ} (kalimatāni) «dos palabras». El número «dos» no tiene que aparecer.
+
+## El plural masculino con final
+
+Muchos nombres de personas hacen el plural en {-ūna} en nominativo e {-īna} en los otros dos casos: {مُؤْمِن} (muʾmin), {مُؤْمِنُونَ} (muʾminūna), {مُؤْمِنِينَ} (muʾminīna) «creyentes».
+
+## El plural femenino con final
+
+{ة} deja su lugar a {-āt}: {كَلِمَة} (kalima), {كَلِمَاتٌ} (kalimātun) «palabras». En acusativo y genitivo termina en i: {كَلِمَاتٍ} (kalimātin).
+
+## La n que cae
+
+En el dual y en el plural masculino, la n final desaparece cuando otro nombre sigue de inmediato con el sentido de «de»: {يَدَا الْمَلِكِ} (yadā l-maliki) «las dos manos del rey», {صَانِعِي السَّلَامِ} (ṣāniʿī s-salāmi) «los que hacen la paz».
+
+Muchos otros nombres cambian por dentro para hacer el plural. Son el tema de la próxima lección.
+>
+v سَيِّد=سيد: (sayyid) senhor, dono | (sayyid) master, lord | (sayyid) señor, amo
+v أَخ=أخ: (akh) irmão | (akh) brother | (akh) hermano
+v سَمَكَة=سمكة: (samaka) peixe | (samaka) fish | (samaka) pez
+v خَدَمَ=خدم: (khadama) serviu | (khadama) he served | (khadama) sirvió
+v أَبْصَرَ=أبصر: (abṣara) viu | (abṣara) he saw | (abṣara) vio
+v مُؤْمِن=مؤمن: (muʾmin) crente | (muʾmin) believer | (muʾmin) creyente
+v سَاعَة=ساعة: (sāʿa) hora | (sāʿa) hour | (sāʿa) hora
+v خَاطِئ=خاطئ: (khāṭiʾ) pecador | (khāṭiʾ) sinner | (khāṭiʾ) pecador
+v أَحَد=أحد: (aḥad) alguém | (aḥad) anyone, someone | (aḥad) alguien
+v طُوبَى=طوبى: (ṭūbā) feliz, bem-aventurado | (ṭūbā) blessed | (ṭūbā) feliz, bienaventurado
+r Dual: {-āni} no nominativo, {-ayni} nos outros casos. | Dual: {-āni} in the nominative, {-ayni} in the other cases. | Dual: {-āni} en nominativo, {-ayni} en los otros casos.
+r Plural masculino: {-ūna}, {-īna}. Plural feminino: {-ātun}, {-ātin}. | Masculine plural: {-ūna}, {-īna}. Feminine plural: {-ātun}, {-ātin}. | Plural masculino: {-ūna}, {-īna}. Plural femenino: {-ātun}, {-ātin}.
+r O n do dual e do plural masculino cai antes de «de». | The n of the dual and masculine plural drops before "of". | La n del dual y del plural masculino cae ante «de».
+n Como distinguir {-ayni} de {-īna} | Telling {-ayni} from {-īna} | Cómo distinguir {-ayni} de {-īna} :: Sem os sinais, os dois finais se escrevem {ين}. A vogal decide: em {كِتَابَيْنِ} o som é ay e o n leva i; em {مُؤْمِنِينَ} o som é ī e o n leva a. | Without the signs, both endings are written {ين}. The vowel decides: in {كِتَابَيْنِ} the sound is ay and the n takes i; in {مُؤْمِنِينَ} the sound is ī and the n takes a. | Sin los signos, los dos finales se escriben {ين}. La vocal decide: en {كِتَابَيْنِ} el sonido es ay y la n lleva i; en {مُؤْمِنِينَ} el sonido es ī y la n lleva a.
+x أَبْصَرَ أَخَوَيْنِ [MAT.4.18] :: abṣara akhawayni :: Ele viu dois irmãos. | He saw two brothers. | Vio a dos hermanos.
+x لَا يَقْدِرُ أَحَدٌ أَنْ يَخْدِمَ سَيِّدَيْنِ [MAT.6.24] :: lā yaqdiru aḥadun an yakhdima sayyidayni :: Ninguém pode servir a dois senhores. | No one can serve two masters. | Nadie puede servir a dos señores.
+x طُوبَى لِصَانِعِي السَّلَامِ [MAT.5.9] :: ṭūbā li-ṣāniʿī s-salāmi :: Felizes os que fazem a paz. | Blessed are the peacemakers. | Felices los que hacen la paz.
+x فَعَمِلَ اللهُ النُّورَيْنِ الْعَظِيمَيْنِ [GEN.1.16] :: fa-ʿamila llāhu n-nūrayni l-ʿaẓīmayni :: E Deus fez as duas grandes luzes. | And God made the two great lights. | E hizo Dios las dos grandes luces.
+t Os finais de número | The number endings | Los finales de número
+h Número | Number | Número || Nominativo | Nominative | Nominativo || Acusativo e genitivo | Accusative and genitive | Acusativo y genitivo
+- dois livros | two books | dos libros || كِتَابَانِ (kitābāni) || كِتَابَيْنِ (kitābayni)
+- duas palavras | two words | dos palabras || كَلِمَتَانِ (kalimatāni) || كَلِمَتَيْنِ (kalimatayni)
+- crentes (homens) | believers (men) | creyentes (hombres) || مُؤْمِنُونَ (muʾminūna) || مُؤْمِنِينَ (muʾminīna)
+- crentes (mulheres) | believers (women) | creyentes (mujeres) || مُؤْمِنَاتٌ (muʾminātun) || مُؤْمِنَاتٍ (muʾminātin)
+? «Dois livros», como sujeito da frase, é: | "Two books", as the subject of the sentence, is: | «Dos libros», como sujeto de la frase, es: :: كِتَابَانِ ;; كِتَابَيْنِ ;; كُتُبٌ :: O sujeito pede {-āni}. {كُتُبٌ} é «livros», mais de dois. | The subject calls for {-āni}. {كُتُبٌ} is "books", more than two. | El sujeto pide {-āni}. {كُتُبٌ} es «libros», más de dos.
+_ Escreva o plural de {مُؤْمِن} (homens), como sujeito: ___ | Write the plural of {مُؤْمِن} (men), as the subject: ___ | Escribe el plural de {مُؤْمِن} (hombres), como sujeto: ___ :: مؤمنون :: O final do nominativo plural tem ū e n. | The nominative plural ending has ū and n. | El final del nominativo plural tiene ū y n. :: No nominativo o plural masculino termina em {-ūna}: {مُؤْمِنُونَ}. | In the nominative the masculine plural ends in {-ūna}: {مُؤْمِنُونَ}. | En nominativo el plural masculino termina en {-ūna}: {مُؤْمِنُونَ}.
+? Por que {صَانِعِي السَّلَامِ} não termina em {-īna}? | Why does {صَانِعِي السَّلَامِ} not end in {-īna}? | ¿Por qué {صَانِعِي السَّلَامِ} no termina en {-īna}? :: Porque outro nome vem logo depois | Because another noun follows directly | Porque otro nombre sigue de inmediato ;; Porque é singular | Because it is singular | Porque es singular ;; Porque é feminino | Because it is feminine | Porque es femenino :: {صَانِعِينَ} perde o n antes de {السَّلَامِ}: «fazedores da paz». | {صَانِعِينَ} loses its n before {السَّلَامِ}: "makers of peace". | {صَانِعِينَ} pierde la n ante {السَّلَامِ}: «hacedores de la paz».
+& Ligue o singular ao dual ou plural. | Match the singular with its dual or plural. | Une el singular con su dual o plural. :: كَلِمَة = كَلِمَات ;; مُؤْمِن = مُؤْمِنُونَ ;; كِتَاب = كِتَابَانِ ;; سَمَكَة = سَمَكَتَانِ :: {-āt} e {-ūna} são plurais; {-āni} é dual. | {-āt} and {-ūna} are plurals; {-āni} is dual. | {-āt} y {-ūna} son plurales; {-āni} es dual.
+
+# O plural que muda por dentro | The plural that changes inside | El plural que cambia por dentro
+~ كِتَاب، كُتُب؛ رَجُل، رِجَال
+@ nome
+% JHN.14.2, PSA.23.6, MAT.10.1, JHN.10.27
+<pt
+Em inglês, «foot» faz «feet»: a palavra muda por dentro. Em árabe, muitos nomes fazem isso: {كِتَاب} (kitāb), {كُتُب} (kutub) «livros»; {رَجُل} (rajul), {رِجَال} (rijāl) «homens». As consoantes da raiz ficam; as vogais trocam. É o plural quebrado.
+
+## Os moldes
+
+Não há regra que diga de antemão qual plural cada nome tem. Mas os moldes se repetem, e com o tempo o ouvido os reconhece: {قَلْب} (qalb), {قُلُوب} (qulūb) «corações»; {وَلَد} (walad), {أَوْلَاد} (awlād) «filhos»; {مَنْزِل} (manzil), {مَنَازِل} (manāzil) «moradas»; {تِلْمِيذ} (tilmīdh), {تَلَامِيذ} (talāmīdh) «discípulos». Aprenda cada nome com o seu plural.
+
+## Coisas no plural contam como «ela»
+
+Plural de coisas e de animais costuma pedir concordância no feminino singular: {كُتُبٌ جَدِيدَةٌ} (kutubun jadīdatun) «livros novos», {هذِهِ الْكُتُبُ} (hādhihi l-kutubu) «estes livros». Em João 10:27 as ovelhas também: {خِرَافِي تَسْمَعُ} (khirāfī tasmaʿu) «minhas ovelhas ouvem», com o verbo de «ela».
+
+Plural de pessoas pede plural: {رِجَالٌ صَالِحُونَ} (rijālun ṣāliḥūna) «homens bons».
+
+## Os casos
+
+Muitos desses plurais têm as três vogais comuns. Os de molde longo, como {مَنَازِلُ} (manāzilu), não recebem n.
+>
+<en
+In English, "foot" becomes "feet": the word changes inside. In Arabic many nouns do this: {كِتَاب} (kitāb), {كُتُب} (kutub) "books"; {رَجُل} (rajul), {رِجَال} (rijāl) "men". The root consonants stay; the vowels change. This is the broken plural.
+
+## The patterns
+
+No rule tells you beforehand which plural each noun has. But the patterns repeat, and in time the ear knows them: {قَلْب} (qalb), {قُلُوب} (qulūb) "hearts"; {وَلَد} (walad), {أَوْلَاد} (awlād) "children"; {مَنْزِل} (manzil), {مَنَازِل} (manāzil) "dwellings"; {تِلْمِيذ} (tilmīdh), {تَلَامِيذ} (talāmīdh) "disciples". Learn each noun with its plural.
+
+## Things in the plural count as "she"
+
+The plural of things and animals usually calls for feminine singular agreement: {كُتُبٌ جَدِيدَةٌ} (kutubun jadīdatun) "new books", {هذِهِ الْكُتُبُ} (hādhihi l-kutubu) "these books". In John 10:27 so do the sheep: {خِرَافِي تَسْمَعُ} (khirāfī tasmaʿu) "my sheep hear", with the verb for "she".
+
+The plural of people calls for the plural: {رِجَالٌ صَالِحُونَ} (rijālun ṣāliḥūna) "good men".
+
+## The cases
+
+Many of these plurals take the three ordinary vowels. Those of a long pattern, like {مَنَازِلُ} (manāzilu), take no n.
+>
+<es
+En inglés, «foot» hace «feet»: la palabra cambia por dentro. En árabe, muchos nombres hacen eso: {كِتَاب} (kitāb), {كُتُب} (kutub) «libros»; {رَجُل} (rajul), {رِجَال} (rijāl) «hombres». Las consonantes de la raíz quedan; las vocales cambian. Es el plural roto.
+
+## Los moldes
+
+No hay regla que diga de antemano qué plural tiene cada nombre. Pero los moldes se repiten, y con el tiempo el oído los reconoce: {قَلْب} (qalb), {قُلُوب} (qulūb) «corazones»; {وَلَد} (walad), {أَوْلَاد} (awlād) «hijos»; {مَنْزِل} (manzil), {مَنَازِل} (manāzil) «moradas»; {تِلْمِيذ} (tilmīdh), {تَلَامِيذ} (talāmīdh) «discípulos». Aprende cada nombre con su plural.
+
+## Las cosas en plural cuentan como «ella»
+
+El plural de cosas y de animales suele pedir concordancia en femenino singular: {كُتُبٌ جَدِيدَةٌ} (kutubun jadīdatun) «libros nuevos», {هذِهِ الْكُتُبُ} (hādhihi l-kutubu) «estos libros». En Juan 10:27 también las ovejas: {خِرَافِي تَسْمَعُ} (khirāfī tasmaʿu) «mis ovejas oyen», con el verbo de «ella».
+
+El plural de personas pide plural: {رِجَالٌ صَالِحُونَ} (rijālun ṣāliḥūna) «hombres buenos».
+
+## Los casos
+
+Muchos de estos plurales llevan las tres vocales comunes. Los de molde largo, como {مَنَازِلُ} (manāzilu), no llevan n.
+>
+v رِجَال=رجل: (rijāl) homens | (rijāl) men | (rijāl) hombres
+v قُلُوب=قلب: (qulūb) corações | (qulūb) hearts | (qulūb) corazones
+v أَوْلَاد=ولد: (awlād) filhos | (awlād) children | (awlād) hijos
+v تَلَامِيذ=تلميذ: (talāmīdh) discípulos | (talāmīdh) disciples | (talāmīdh) discípulos
+v مَنَازِل=منزل: (manāzil) moradas | (manāzil) dwellings | (manāzil) moradas
+v أَيَّام=يوم: (ayyām) dias | (ayyām) days | (ayyām) días
+v مِيَاه=ماء: (miyāh) águas | (miyāh) waters | (miyāh) aguas
+v خِرَاف=خروف: (khirāf) ovelhas | (khirāf) sheep | (khirāf) ovejas
+v كَثِير=كثير: (kathīr) muito, numeroso | (kathīr) many, much | (kathīr) mucho, numeroso
+v جَدِيد=جديد: (jadīd) novo | (jadīd) new | (jadīd) nuevo
+r No plural quebrado as consoantes ficam e as vogais mudam. | In the broken plural the consonants stay and the vowels change. | En el plural roto las consonantes quedan y las vocales cambian.
+r Plural de coisas ou animais: concordância comum no feminino singular. | Plural of things or animals: usual agreement in the feminine singular. | Plural de cosas o animales: concordancia común en femenino singular.
+r Plural de pessoas: adjetivo no plural. | Plural of people: adjective in the plural. | Plural de personas: adjetivo en plural.
+n O alif que se intromete | The alif that slips in | El alif que se mete :: Muitos plurais têm um ā antes da última parte da palavra: {رِجَال}, {مَنَازِل}, {أَوْلَاد}. Quando vir uma palavra desconhecida assim, tire o ā e procure a raiz: ela costuma levar ao singular. | Many plurals have an ā before the last part of the word: {رِجَال}, {مَنَازِل}, {أَوْلَاد}. When you see an unknown word like this, take the ā away and look for the root: it usually leads to the singular. | Muchos plurales tienen una ā antes de la última parte de la palabra: {رِجَال}, {مَنَازِل}, {أَوْلَاد}. Cuando veas una palabra desconocida así, quita la ā y busca la raíz: suele llevar al singular.
+x فِي بَيْتِ أَبِي مَنَازِلُ كَثِيرَةٌ [JHN.14.2] :: fī bayti abī manāzilu kathīratun :: Na casa de meu Pai há muitas moradas. | In my Father's house there are many dwellings. | En la casa de mi Padre hay muchas moradas.
+x كُلَّ أَيَّامِ حَيَاتِي [PSA.23.6] :: kulla ayyāmi ḥayātī :: Todos os dias da minha vida. | All the days of my life. | Todos los días de mi vida.
+x ثُمَّ دَعَا تَلَامِيذَهُ [MAT.10.1] :: thumma daʿā talāmīdhahu :: Depois ele chamou os seus discípulos. | Then he called his disciples. | Después llamó a sus discípulos.
+t Alguns moldes | Some patterns | Algunos moldes
+h Singular || Plural || Sentido | Meaning | Sentido
+- كِتَاب (kitāb) || كُتُب (kutub) || livros | books | libros
+- سَبِيل (sabīl) || سُبُل (subul) || caminhos | paths | caminos
+- بَيْت (bayt) || بُيُوت (buyūt) || casas | houses | casas
+- قَلْب (qalb) || قُلُوب (qulūb) || corações | hearts | corazones
+- رَجُل (rajul) || رِجَال (rijāl) || homens | men | hombres
+- وَلَد (walad) || أَوْلَاد (awlād) || filhos | children | hijos
+- غُصْن (ghuṣn) || أَغْصَان (aghṣān) || ramos | branches | ramas
+- مَنْزِل (manzil) || مَنَازِل (manāzil) || moradas | dwellings | moradas
+- رَغِيف (raghīf) || أَرْغِفَة (arghifa) || pães | loaves | panes
+? Qual é o plural de {كِتَاب}? | What is the plural of {كِتَاب}? | ¿Cuál es el plural de {كِتَاب}? :: كُتُب ;; كِتَابَانِ ;; كِتَابُونَ :: As vogais mudam para u, u. {كِتَابَانِ} é «dois livros». | The vowels change to u, u. {كِتَابَانِ} is "two books". | Las vocales cambian a u, u. {كِتَابَانِ} es «dos libros».
+_ Escreva o plural de {رَجُل} («homens»): ___ | Write the plural of {رَجُل} ("men"): ___ | Escribe el plural de {رَجُل} («hombres»): ___ :: رجال :: As três consoantes ficam, e entra um ā antes da última. | The three consonants stay, and an ā comes in before the last one. | Las tres consonantes quedan, y entra una ā antes de la última. :: Singular {رَجُل}, plural {رِجَال}. | Singular {رَجُل}, plural {رِجَال}. | Singular {رَجُل}, plural {رِجَال}.
+? Como se diz «livros novos»? | How do you say "new books"? | ¿Cómo se dice «libros nuevos»? :: كُتُبٌ جَدِيدَةٌ ;; كُتُبٌ جَدِيدٌ ;; كُتُبٌ جَدِيدُونَ :: Livros são coisas: o adjetivo vai para o feminino singular. | Books are things: the adjective goes into the feminine singular. | Los libros son cosas: el adjetivo va en femenino singular.
+& Ligue o singular ao plural. | Match the singular with the plural. | Une el singular con el plural. :: قَلْب = قُلُوب ;; وَلَد = أَوْلَاد ;; مَنْزِل = مَنَازِل ;; يَوْم = أَيَّام :: As consoantes da raiz ajudam a reconhecer o par. | The root consonants help you recognize the pair. | Las consonantes de la raíz ayudan a reconocer el par.
+
+# O adjetivo e a comparação | The adjective and comparison | El adjetivo y la comparación
+~ كَبِير، أَكْبَر
+@ nome
+% JHN.10.11, JHN.14.28, GEN.1.16, 1CO.13.13
+<pt
+O adjetivo vem depois do nome e o copia em quatro coisas: gênero, número, caso e artigo. {الْبَيْتُ الْكَبِيرُ} (al-baytu l-kabīru) «a casa grande», {بَيْتٌ كَبِيرٌ} (baytun kabīrun) «uma casa grande», {الْمَدِينَةُ الْكَبِيرَةُ} (al-madīnatu l-kabīratu) «a cidade grande».
+
+## O artigo decide
+
+Com artigo nos dois, é uma expressão: «a casa grande». Com artigo só no nome, é uma frase: {الْبَيْتُ كَبِيرٌ} (al-baytu kabīrun) «a casa é grande».
+
+## Maior, menor
+
+O comparativo tem um molde único: {أَ}, duas consoantes juntas, a, última consoante. De {كَبِير} (kabīr) «grande» vem {أَكْبَر} (akbar) «maior»; de {عَظِيم} (ʿaẓīm) «grandioso», {أَعْظَم} (aʿẓam). «Do que» é {مِنْ} (min): {أَعْظَمُ مِنْ} (aʿẓamu min) «maior do que».
+
+Essa forma não muda para o feminino nem para o plural, e não recebe n.
+
+## O maior
+
+Para «o maior», a mesma palavra ganha artigo, {النُّورَ الْأَكْبَرَ} (an-nūra l-akbara) «a luz maior», ou se liga ao que vem depois: {أَكْبَرُ مَلِكٍ} (akbaru malikin) «o maior rei», {أَعْظَمَهُنَّ} (aʿẓamahunna) «o maior deles».
+
+Com artigo existe um feminino próprio: {الْعُظْمَى} (al-ʿuẓmā) «a grandiosa, a maior», como em {الْوَصِيَّةُ} (al-waṣiyyatu) «o mandamento», feminino em árabe.
+>
+<en
+The adjective comes after the noun and copies it in four things: gender, number, case and article. {الْبَيْتُ الْكَبِيرُ} (al-baytu l-kabīru) "the big house", {بَيْتٌ كَبِيرٌ} (baytun kabīrun) "a big house", {الْمَدِينَةُ الْكَبِيرَةُ} (al-madīnatu l-kabīratu) "the big city".
+
+## The article decides
+
+With the article on both, it is a phrase: "the big house". With the article on the noun alone, it is a sentence: {الْبَيْتُ كَبِيرٌ} (al-baytu kabīrun) "the house is big".
+
+## Bigger, smaller
+
+The comparative has a single pattern: {أَ}, two consonants together, a, last consonant. From {كَبِير} (kabīr) "big" comes {أَكْبَر} (akbar) "bigger"; from {عَظِيم} (ʿaẓīm) "great", {أَعْظَم} (aʿẓam). "Than" is {مِنْ} (min): {أَعْظَمُ مِنْ} (aʿẓamu min) "greater than".
+
+This form does not change for feminine or plural, and takes no n.
+
+## The biggest
+
+For "the biggest", the same word takes the article, {النُّورَ الْأَكْبَرَ} (an-nūra l-akbara) "the greater light", or joins what follows: {أَكْبَرُ مَلِكٍ} (akbaru malikin) "the greatest king", {أَعْظَمَهُنَّ} (aʿẓamahunna) "the greatest of them".
+
+With the article there is a feminine of its own: {الْعُظْمَى} (al-ʿuẓmā) "the great, the greatest", as with {الْوَصِيَّةُ} (al-waṣiyyatu) "the commandment", feminine in Arabic.
+>
+<es
+El adjetivo va después del nombre y lo copia en cuatro cosas: género, número, caso y artículo. {الْبَيْتُ الْكَبِيرُ} (al-baytu l-kabīru) «la casa grande», {بَيْتٌ كَبِيرٌ} (baytun kabīrun) «una casa grande», {الْمَدِينَةُ الْكَبِيرَةُ} (al-madīnatu l-kabīratu) «la ciudad grande».
+
+## El artículo decide
+
+Con artículo en los dos, es una expresión: «la casa grande». Con artículo solo en el nombre, es una frase: {الْبَيْتُ كَبِيرٌ} (al-baytu kabīrun) «la casa es grande».
+
+## Mayor, menor
+
+El comparativo tiene un solo molde: {أَ}, dos consonantes juntas, a, última consonante. De {كَبِير} (kabīr) «grande» viene {أَكْبَر} (akbar) «mayor»; de {عَظِيم} (ʿaẓīm) «grandioso», {أَعْظَم} (aʿẓam). «Que» es {مِنْ} (min): {أَعْظَمُ مِنْ} (aʿẓamu min) «mayor que».
+
+Esta forma no cambia para el femenino ni para el plural, y no lleva n.
+
+## El mayor
+
+Para «el mayor», la misma palabra lleva artículo, {النُّورَ الْأَكْبَرَ} (an-nūra l-akbara) «la luz mayor», o se une a lo que sigue: {أَكْبَرُ مَلِكٍ} (akbaru malikin) «el rey más grande», {أَعْظَمَهُنَّ} (aʿẓamahunna) «el mayor de ellos».
+
+Con artículo existe un femenino propio: {الْعُظْمَى} (al-ʿuẓmā) «la grandiosa, la mayor», como con {الْوَصِيَّةُ} (al-waṣiyyatu) «el mandamiento», femenino en árabe.
+>
+v كَبِير=كبير: (kabīr) grande | (kabīr) big | (kabīr) grande
+v صَغِير=صغير: (ṣaghīr) pequeno | (ṣaghīr) small | (ṣaghīr) pequeño
+v عَظِيم=عظيم: (ʿaẓīm) grandioso | (ʿaẓīm) great | (ʿaẓīm) grandioso
+v صَالِح=صالح: (ṣāliḥ) bom | (ṣāliḥ) good | (ṣāliḥ) bueno
+v رَاعٍ=راع: (rāʿin) pastor | (rāʿin) shepherd | (rāʿin) pastor
+v أَعْظَم=أعظم: (aʿẓam) maior | (aʿẓam) greater | (aʿẓam) mayor
+v حُكْم=حكم: (ḥukm) governo | (ḥukm) rule | (ḥukm) gobierno
+v رَجَاء=رجاء: (rajāʾ) esperança | (rajāʾ) hope | (rajāʾ) esperanza
+v إِيمَان=إيمان: (īmān) fé | (īmān) faith | (īmān) fe
+v قَدِيم=قديم: (qadīm) antigo | (qadīm) old, ancient | (qadīm) antiguo
+r O adjetivo segue o nome em gênero, número, caso e artigo. | The adjective follows the noun in gender, number, case and article. | El adjetivo sigue al nombre en género, número, caso y artículo.
+r Comparativo: molde {أَكْبَر} + {مِنْ} «do que». | Comparative: pattern {أَكْبَر} + {مِنْ} "than". | Comparativo: molde {أَكْبَر} + {مِنْ} «que».
+r O comparativo não recebe n final e não muda com {مِنْ}. | The comparative takes no final n and does not change with {مِنْ}. | El comparativo no lleva n final y no cambia con {مِنْ}.
+n Bom, melhor | Good, better | Bueno, mejor :: {خَيْر} (khayr) quer dizer «o bem», e com {مِنْ} quer dizer «melhor do que». É um comparativo que perdeu o molde comum por ser muito usado. | {خَيْر} (khayr) means "good, goodness", and with {مِنْ} it means "better than". It is a comparative without the usual pattern, because it is so common. | {خَيْر} (khayr) quiere decir «el bien», y con {مِنْ} quiere decir «mejor que». Es un comparativo que perdió el molde común por ser muy usado.
+x أَنَا هُوَ الرَّاعِي الصَّالِحُ [JHN.10.11] :: anā huwa r-rāʿī ṣ-ṣāliḥu :: Eu sou o bom pastor. | I am the good shepherd. | Yo soy el buen pastor.
+x لِأَنَّ أَبِي أَعْظَمُ مِنِّي [JHN.14.28] :: li-anna abī aʿẓamu minnī :: Porque meu Pai é maior do que eu. | Because my Father is greater than I. | Porque mi Padre es mayor que yo.
+x النُّورَ الْأَكْبَرَ لِحُكْمِ النَّهَارِ [GEN.1.16] :: an-nūra l-akbara li-ḥukmi n-nahāri :: A luz maior para governar o dia. | The greater light to rule the day. | La luz mayor para gobernar el día.
+x وَلكِنَّ أَعْظَمَهُنَّ الْمَحَبَّةُ [1CO.13.13] :: wa-lākinna aʿẓamahunna l-maḥabbatu :: Mas o maior deles é o amor. | But the greatest of these is love. | Pero el mayor de ellos es el amor.
+t Do adjetivo ao comparativo | From adjective to comparative | Del adjetivo al comparativo
+h Adjetivo | Adjective | Adjetivo || Comparativo | Comparative | Comparativo || Sentido | Meaning | Sentido
+- كَبِير (kabīr) || أَكْبَر (akbar) || grande, maior | big, bigger | grande, mayor
+- صَغِير (ṣaghīr) || أَصْغَر (aṣghar) || pequeno, menor | small, smaller | pequeño, menor
+- عَظِيم (ʿaẓīm) || أَعْظَم (aʿẓam) || grandioso, maior | great, greater | grandioso, mayor
+- كَثِير (kathīr) || أَكْثَر (akthar) || muito, mais | many, more | mucho, más
+- قَرِيب (qarīb) || أَقْرَب (aqrab) || perto, mais perto | near, nearer | cercano, más cercano
+- حَسَن (ḥasan) || أَحْسَن (aḥsan) || bom, melhor | good, better | bueno, mejor
+? Como se diz «a cidade grande»? | How do you say "the big city"? | ¿Cómo se dice «la ciudad grande»? :: الْمَدِينَةُ الْكَبِيرَةُ ;; الْمَدِينَةُ كَبِيرَةٌ ;; الْمَدِينَةُ الْكَبِيرُ :: O adjetivo copia o artigo e o feminino. A segunda opção é a frase «a cidade é grande». | The adjective copies the article and the feminine. The second option is the sentence "the city is big". | El adjetivo copia el artículo y el femenino. La segunda opción es la frase «la ciudad es grande».
+_ Escreva o comparativo de {كَبِير} («maior»): ___ | Write the comparative of {كَبِير} ("bigger"): ___ | Escribe el comparativo de {كَبِير} («mayor»): ___ :: أكبر ;; اكبر :: Uma letra na frente das três consoantes, sem vogal longa. | One letter before the three consonants, with no long vowel. | Una letra delante de las tres consonantes, sin vocal larga. :: O ī de {كَبِير} cai e entra {أَ} no começo: {أَكْبَر}. | The ī of {كَبِير} drops and {أَ} comes in at the start: {أَكْبَر}. | La ī de {كَبِير} cae y entra {أَ} al comienzo: {أَكْبَر}.
+? Depois de um comparativo, que palavra quer dizer «do que»? | After a comparative, which word means "than"? | Después de un comparativo, ¿qué palabra quiere decir «que»? :: مِنْ ;; إِلَى ;; مَعَ :: Diz-se {أَعْظَمُ مِنِّي} «maior do que eu», com {مِنْ}, que também é «de». | One says {أَعْظَمُ مِنِّي} "greater than I", with {مِنْ}, which is also "from". | Se dice {أَعْظَمُ مِنِّي} «mayor que yo», con {مِنْ}, que también es «de».
+& Ligue o adjetivo ao comparativo. | Match the adjective with its comparative. | Une el adjetivo con su comparativo. :: صَغِير = أَصْغَر ;; عَظِيم = أَعْظَم ;; كَثِير = أَكْثَر ;; قَرِيب = أَقْرَب :: As três consoantes são as mesmas nos dois. | The three consonants are the same in both. | Las tres consonantes son las mismas en los dos.
+
+# Ordens, pedidos e proibições | Commands, requests and prohibitions | Órdenes, pedidos y prohibiciones
+~ اُكْتُبْ! لَا تَخَفْ!
+@ verbo
+% JHN.5.8, LUK.1.30, MAT.7.7, MAT.9.9
+<pt
+A ordem nasce da forma cortada do presente, a mesma que vem depois de {لَمْ} (lam).
+
+## Como se forma
+
+Parte-se de {تَكْتُبْ} (taktub) e tira-se o {تَ}. O que sobra começa com duas consoantes, e por isso ganha um alif com vogal: {اُكْتُبْ} (uktub) «escreve!». A vogal do alif é u quando o meio do verbo tem u, e i nos outros casos: {اِسْمَعْ} (ismaʿ) «ouve!», {اِذْهَبْ} (idhhab) «vai!».
+
+A uma mulher acrescenta-se {-ī}: {اُكْتُبِي} (uktubī). A vários homens, {-ū}: {اُكْتُبُوا} (uktubū).
+
+Depois de outra palavra ligada, o alif se escreve e não se diz: {اِمْشِ} (imshi) «anda!», mas {وَامْشِ} (wa-mshi) «e anda!».
+
+## Ordens curtas
+
+Se o que sobra já começa com consoante e vogal, não é preciso alif: {قُلْ} (qul) «dize!», {قُمْ} (qum) «levanta-te!», {كُنْ} (kun) «sê!». Com {-ī} e {-ū} a vogal longa volta: {قُولِي} (qūlī), {قُولُوا} (qūlū).
+
+## Proibir
+
+{لَا} (lā) + forma cortada: {لَا تَخَفْ} (lā takhaf) «não temas!», a um homem; {لَا تَخَافِي} (lā takhāfī), a uma mulher; {لَا تَخَافُوا} (lā takhāfū), a vários.
+
+## «Haja», «venha»
+
+Para a terceira pessoa usa-se {لِ} (li) + forma cortada: {لِيَكُنْ نُورٌ} (li-yakun nūrun) «haja luz».
+
+Para chamar alguém, põe-se {يَا} (yā) antes do nome: {يَا رَبُّ} (yā rabbu) «ó Senhor».
+>
+<en
+The command grows out of the cut form of the present, the same one that follows {لَمْ} (lam).
+
+## How it is made
+
+Start from {تَكْتُبْ} (taktub) and take off {تَ}. What is left begins with two consonants, so it gains an alif with a vowel: {اُكْتُبْ} (uktub) "write!". The vowel of the alif is u when the middle of the verb has u, and i otherwise: {اِسْمَعْ} (ismaʿ) "hear!", {اِذْهَبْ} (idhhab) "go!".
+
+To a woman add {-ī}: {اُكْتُبِي} (uktubī). To several men, {-ū}: {اُكْتُبُوا} (uktubū).
+
+After another linked word, the alif is written and not said: {اِمْشِ} (imshi) "walk!", but {وَامْشِ} (wa-mshi) "and walk!".
+
+## Short commands
+
+If what is left already begins with a consonant and a vowel, no alif is needed: {قُلْ} (qul) "say!", {قُمْ} (qum) "get up!", {كُنْ} (kun) "be!". With {-ī} and {-ū} the long vowel returns: {قُولِي} (qūlī), {قُولُوا} (qūlū).
+
+## Forbidding
+
+{لَا} (lā) + cut form: {لَا تَخَفْ} (lā takhaf) "do not fear!", to a man; {لَا تَخَافِي} (lā takhāfī), to a woman; {لَا تَخَافُوا} (lā takhāfū), to several people.
+
+## "Let there be"
+
+For the third person use {لِ} (li) + cut form: {لِيَكُنْ نُورٌ} (li-yakun nūrun) "let there be light".
+
+To call someone, put {يَا} (yā) before the name: {يَا رَبُّ} (yā rabbu) "O Lord".
+>
+<es
+La orden nace de la forma cortada del presente, la misma que va después de {لَمْ} (lam).
+
+## Cómo se forma
+
+Se parte de {تَكْتُبْ} (taktub) y se quita {تَ}. Lo que queda empieza con dos consonantes, y por eso gana un alif con vocal: {اُكْتُبْ} (uktub) «¡escribe!». La vocal del alif es u cuando el medio del verbo tiene u, e i en los otros casos: {اِسْمَعْ} (ismaʿ) «¡oye!», {اِذْهَبْ} (idhhab) «¡ve!».
+
+A una mujer se añade {-ī}: {اُكْتُبِي} (uktubī). A varios hombres, {-ū}: {اُكْتُبُوا} (uktubū).
+
+Después de otra palabra unida, el alif se escribe y no se dice: {اِمْشِ} (imshi) «¡anda!», pero {وَامْشِ} (wa-mshi) «¡y anda!».
+
+## Órdenes cortas
+
+Si lo que queda ya empieza con consonante y vocal, no hace falta alif: {قُلْ} (qul) «¡di!», {قُمْ} (qum) «¡levántate!», {كُنْ} (kun) «¡sé!». Con {-ī} y {-ū} la vocal larga vuelve: {قُولِي} (qūlī), {قُولُوا} (qūlū).
+
+## Prohibir
+
+{لَا} (lā) + forma cortada: {لَا تَخَفْ} (lā takhaf) «¡no temas!», a un hombre; {لَا تَخَافِي} (lā takhāfī), a una mujer; {لَا تَخَافُوا} (lā takhāfū), a varios.
+
+## «Haya», «venga»
+
+Para la tercera persona se usa {لِ} (li) + forma cortada: {لِيَكُنْ نُورٌ} (li-yakun nūrun) «haya luz».
+
+Para llamar a alguien, se pone {يَا} (yā) antes del nombre: {يَا رَبُّ} (yā rabbu) «oh Señor».
+>
+v قَامَ=قام: (qāma) levantou-se | (qāma) he rose | (qāma) se levantó
+v حَمَلَ=حمل: (ḥamala) carregou | (ḥamala) he carried | (ḥamala) cargó
+v مَشَى=مشى: (mashā) andou | (mashā) he walked | (mashā) anduvo
+v طَلَبَ=طلب: (ṭalaba) pediu, buscou | (ṭalaba) he asked, sought | (ṭalaba) pidió, buscó
+v وَجَدَ=وجد: (wajada) achou | (wajada) he found | (wajada) halló
+v خَافَ=خاف: (khāfa) temeu | (khāfa) he feared | (khāfa) temió
+v سَرِير=سرير: (sarīr) leito | (sarīr) bed | (sarīr) lecho
+v مَرْيَم=مريم: (maryam) Maria | (maryam) Mary | (maryam) María
+v نِعْمَة=نعمة: (niʿma) graça | (niʿma) grace | (niʿma) gracia
+v يَا=يا: (yā) ó (para chamar) | (yā) O (calling) | (yā) oh (para llamar)
+r Ordem: forma cortada de «tu», sem {تَ}, com alif se começar por duas consoantes. | Command: cut form of "you", without {تَ}, with alif if it starts with two consonants. | Orden: forma cortada de «tú», sin {تَ}, con alif si empieza por dos consonantes.
+r Proibição: {لَا} + forma cortada, com o {تَ}. | Prohibition: {لَا} + cut form, keeping {تَ}. | Prohibición: {لَا} + forma cortada, con {تَ}.
+r Mulher: {-ī}. Vários: {-ū}. | Woman: {-ī}. Several: {-ū}. | Mujer: {-ī}. Varios: {-ū}.
+n Dois {لَا} diferentes | Two different {لَا} | Dos {لَا} diferentes :: {لَا تَخَافُ} (lā takhāfu), com u no fim, é informação: «tu não temes». {لَا تَخَفْ}, com a forma cortada, é proibição: «não temas!». | {لَا تَخَافُ} (lā takhāfu), with final u, is a statement: "you do not fear". {لَا تَخَفْ}, with the cut form, is a prohibition: "do not fear!". | {لَا تَخَافُ} (lā takhāfu), con u al final, es información: «tú no temes». {لَا تَخَفْ}, con la forma cortada, es prohibición: «¡no temas!».
+x احْمِلْ سَرِيرَكَ وَامْشِ [JHN.5.8] :: iḥmil sarīraka wa-mshi :: Carrega o teu leito e anda. | Carry your bed and walk. | Carga tu lecho y anda.
+x لَا تَخَافِي يَا مَرْيَمُ [LUK.1.30] :: lā takhāfī yā maryamu :: Não temas, Maria. | Do not fear, Mary. | No temas, María.
+x اُطْلُبُوا تَجِدُوا [MAT.7.7] :: uṭlubū tajidū :: Buscai e achareis. | Seek and you will find. | Buscad y hallaréis.
+x فَقَالَ لَهُ: «اتْبَعْنِي» [MAT.9.9] :: fa-qāla lahu: itbaʿnī :: E disse-lhe: «Segue-me». | And he said to him, "Follow me". | Y le dijo: «Sígueme».
+t A ordem em cinco verbos | The command in five verbs | La orden en cinco verbos
+h Verbo | Verb | Verbo || A um homem | To a man | A un hombre || A uma mulher | To a woman | A una mujer || A vários | To several | A varios
+- كَتَبَ (kataba) || اُكْتُبْ (uktub) || اُكْتُبِي (uktubī) || اُكْتُبُوا (uktubū)
+- سَمِعَ (samiʿa) || اِسْمَعْ (ismaʿ) || اِسْمَعِي (ismaʿī) || اِسْمَعُوا (ismaʿū)
+- ذَهَبَ (dhahaba) || اِذْهَبْ (idhhab) || اِذْهَبِي (idhhabī) || اِذْهَبُوا (idhhabū)
+- قَالَ (qāla) || قُلْ (qul) || قُولِي (qūlī) || قُولُوا (qūlū)
+- كَانَ (kāna) || كُنْ (kun) || كُونِي (kūnī) || كُونُوا (kūnū)
+? Qual forma é a ordem «ouve!», dita a um homem? | Which form is the command "hear!", said to a man? | ¿Qué forma es la orden «¡oye!», dicha a un hombre? :: اِسْمَعْ ;; يَسْمَعُ ;; سَمِعَ :: A ordem tem o alif no lugar do {تَ}. As outras são «ele ouve» e «ele ouviu». | The command has alif in place of {تَ}. The others are "he hears" and "he heard". | La orden tiene el alif en lugar de {تَ}. Las otras son «él oye» y «él oyó».
+_ Escreva a ordem «dizei!», a vários homens (verbo {قَالَ}): ___ | Write the command "say!", to several men (verb {قَالَ}): ___ | Escribe la orden «¡decid!», a varios hombres (verbo {قَالَ}): ___ :: قولوا :: A vogal longa é ū, e o final também. | The long vowel is ū, and so is the ending. | La vocal larga es ū, y el final también. :: No plural a vogal longa volta: {قُولُوا}. | In the plural the long vowel returns: {قُولُوا}. | En plural la vocal larga vuelve: {قُولُوا}.
+? Como se diz «não temas!» a uma mulher? | How do you say "do not fear!" to a woman? | ¿Cómo se dice «¡no temas!» a una mujer? :: لَا تَخَافِي ;; لَا تَخَفْ ;; لَا تَخَافُوا :: O final {-ī} marca a mulher. É o que o anjo diz a Maria em Lucas 1:30. | The ending {-ī} marks the woman. It is what the angel says to Mary in Luke 1:30. | El final {-ī} marca a la mujer. Es lo que el ángel dice a María en Lucas 1:30.
+& Ligue a ordem ao sentido. | Match the command with its meaning. | Une la orden con su sentido. :: اِذْهَبِي = vai! (mulher) | go! (to a woman) | ¡ve! (mujer) ;; اِذْهَبُوا = ide! | go! (to several) | ¡id! ;; لَا تَذْهَبْ = não vás! | do not go! | ¡no vayas! ;; قُمْ = levanta-te! | get up! | ¡levántate! :: O final diz a quem se fala, e {لَا} transforma a ordem em proibição. | The ending says who is addressed, and {لَا} turns the command into a prohibition. | El final dice a quién se habla, y {لَا} convierte la orden en prohibición.
+
+# Leitura: o Pai-Nosso | Reading: the Lord's Prayer | Lectura: el Padrenuestro
+~ أَبَانَا الَّذِي فِي السَّمَاوَاتِ
+@ leit
+% MAT.6.9-13
+<pt
+Leia o texto em Mateus 6:9-13. Quase toda a gramática dele você já viu.
+
+## O chamado
+
+{أَبَانَا} (abānā) «Pai nosso»: ao chamar alguém com possuidor colado, o nome vai para o acusativo, e {أَب} alonga a vogal: {أَبَا}. {الَّذِي فِي السَّمَاوَاتِ} (alladhī fī s-samāwāti) é «que estás nos céus», sem verbo «estar».
+
+## Três desejos
+
+Os três começam com {لِ} (li) e a forma cortada. {لِيَتَقَدَّسِ اسْمُكَ} (li-yataqaddasi smuka) «santificado seja o teu nome»: o i final só liga ao alif seguinte. {لِيَأْتِ مَلَكُوتُكَ} (li-yaʾti malakūtuka) «venha o teu reino»: o verbo é {أَتَى} (atā) «vir», e a letra fraca do fim caiu. {لِتَكُنْ مَشِيئَتُكَ} (li-takun mashīʾatuka) «seja feita a tua vontade»: o {تَ} é de «ela», porque «vontade» é feminino.
+
+## O pão
+
+{خُبْزَنَا} (khubzanā) «o nosso pão» vem na frente para dar destaque, mas é objeto: por isso o a. {كَفَافَنَا} (kafāfanā), «o que nos basta», explica o pão. O verbo é {أَعْطِنَا} (aʿṭinā) «dá-nos».
+
+## Os pedidos finais
+
+{اغْفِرْ لَنَا} (ighfir lanā) «perdoa-nos» é ordem; {نَغْفِرُ} (naghfiru) «perdoamos» é presente, com {نَ}. {لَا تُدْخِلْنَا} (lā tudkhilnā) «não nos faças entrar» é proibição. {نَجِّنَا} (najjinā) «livra-nos» é ordem, e {الشِّرِّيرِ} (ash-shirrīri) é «o maligno».
+>
+<en
+Read the text in Matthew 6:9-13. You have already met nearly all its grammar.
+
+## The call
+
+{أَبَانَا} (abānā) "our Father": when you call someone with an owner attached, the noun goes into the accusative, and {أَب} lengthens its vowel: {أَبَا}. {الَّذِي فِي السَّمَاوَاتِ} (alladhī fī s-samāwāti) is "who are in the heavens", with no verb "to be".
+
+## Three wishes
+
+All three begin with {لِ} (li) and the cut form. {لِيَتَقَدَّسِ اسْمُكَ} (li-yataqaddasi smuka) "hallowed be your name": the final i just links to the next alif. {لِيَأْتِ مَلَكُوتُكَ} (li-yaʾti malakūtuka) "your kingdom come": the verb is {أَتَى} (atā) "to come", and its weak last letter has dropped. {لِتَكُنْ مَشِيئَتُكَ} (li-takun mashīʾatuka) "your will be done": the {تَ} is that of "she", because "will" is feminine.
+
+## The bread
+
+{خُبْزَنَا} (khubzanā) "our bread" comes first for emphasis, but it is the object: hence the a. {كَفَافَنَا} (kafāfanā), "what is enough for us", explains the bread. The verb is {أَعْطِنَا} (aʿṭinā) "give us".
+
+## The last requests
+
+{اغْفِرْ لَنَا} (ighfir lanā) "forgive us" is a command; {نَغْفِرُ} (naghfiru) "we forgive" is present, with {نَ}. {لَا تُدْخِلْنَا} (lā tudkhilnā) "do not make us enter" is a prohibition. {نَجِّنَا} (najjinā) "deliver us" is a command, and {الشِّرِّيرِ} (ash-shirrīri) is "the evil one".
+>
+<es
+Lee el texto en Mateo 6:9-13. Ya has visto casi toda su gramática.
+
+## La llamada
+
+{أَبَانَا} (abānā) «Padre nuestro»: al llamar a alguien con poseedor pegado, el nombre va en acusativo, y {أَب} alarga la vocal: {أَبَا}. {الَّذِي فِي السَّمَاوَاتِ} (alladhī fī s-samāwāti) es «que estás en los cielos», sin verbo «estar».
+
+## Tres deseos
+
+Los tres empiezan con {لِ} (li) y la forma cortada. {لِيَتَقَدَّسِ اسْمُكَ} (li-yataqaddasi smuka) «santificado sea tu nombre»: la i final solo une con el alif siguiente. {لِيَأْتِ مَلَكُوتُكَ} (li-yaʾti malakūtuka) «venga tu reino»: el verbo es {أَتَى} (atā) «venir», y la letra débil del final cayó. {لِتَكُنْ مَشِيئَتُكَ} (li-takun mashīʾatuka) «hágase tu voluntad»: la {تَ} es la de «ella», porque «voluntad» es femenino.
+
+## El pan
+
+{خُبْزَنَا} (khubzanā) «nuestro pan» va delante para destacar, pero es objeto: por eso la a. {كَفَافَنَا} (kafāfanā), «lo que nos basta», explica el pan. El verbo es {أَعْطِنَا} (aʿṭinā) «danos».
+
+## Los últimos pedidos
+
+{اغْفِرْ لَنَا} (ighfir lanā) «perdónanos» es orden; {نَغْفِرُ} (naghfiru) «perdonamos» es presente, con {نَ}. {لَا تُدْخِلْنَا} (lā tudkhilnā) «no nos hagas entrar» es prohibición. {نَجِّنَا} (najjinā) «líbranos» es orden, y {الشِّرِّيرِ} (ash-shirrīri) es «el maligno».
+>
+v أَتَى=أتى: (atā) veio | (atā) he came | (atā) vino
+v مَلَكُوت=ملكوت: (malakūt) reino | (malakūt) kingdom | (malakūt) reino
+v مَشِيئَة=مشيئة: (mashīʾa) vontade | (mashīʾa) will | (mashīʾa) voluntad
+v أَعْطَى=أعطى: (aʿṭā) deu | (aʿṭā) he gave | (aʿṭā) dio
+v غَفَرَ=غفر: (ghafara) perdoou | (ghafara) he forgave | (ghafara) perdonó
+v ذَنْب=ذنب: (dhanb) culpa, pecado | (dhanb) guilt, sin | (dhanb) culpa, pecado
+v تَجْرِبَة=تجربة: (tajriba) tentação, prova | (tajriba) temptation, trial | (tajriba) tentación, prueba
+v شِرِّير=شرير: (shirrīr) maligno, mau | (shirrīr) evil one, wicked | (shirrīr) maligno, malo
+v قُوَّة=قوة: (quwwa) poder, força | (quwwa) power | (quwwa) poder, fuerza
+v مَجْد=مجد: (majd) glória | (majd) glory | (majd) gloria
+r Desejo na terceira pessoa: {لِ} + forma cortada. | A wish in the third person: {لِ} + cut form. | Deseo en tercera persona: {لِ} + forma cortada.
+r O objeto pode vir antes do verbo; o final a o denuncia. | The object can come before the verb; the ending a gives it away. | El objeto puede ir antes del verbo; el final a lo delata.
+r Final {-nā}: «nosso» no nome, «nos» no verbo. | Ending {-nā}: "our" on a noun, "us" on a verb. | Final {-nā}: «nuestro» en el nombre, «nos» en el verbo.
+n A frase de encerramento | The closing line | La frase de cierre :: Em «porque teu é o reino» lemos {لَكَ الْمُلْكَ} (laka l-mulka): {لَكَ} vem primeiro, e {الْمُلْكَ} termina em a por causa de {أَنَّ} (anna) «que, porque», que põe no acusativo o nome da sua frase. | In "for yours is the kingdom" we read {لَكَ الْمُلْكَ} (laka l-mulka): {لَكَ} comes first, and {الْمُلْكَ} ends in a because of {أَنَّ} (anna) "that, because", which puts the noun of its sentence into the accusative. | En «porque tuyo es el reino» leemos {لَكَ الْمُلْكَ} (laka l-mulka): {لَكَ} va primero, y {الْمُلْكَ} termina en a por causa de {أَنَّ} (anna) «que, porque», que pone en acusativo el nombre de su frase.
+x أَبَانَا الَّذِي فِي السَّمَاوَاتِ، لِيَتَقَدَّسِ اسْمُكَ [MAT.6.9] :: abānā lladhī fī s-samāwāti, li-yataqaddasi smuka :: Pai nosso que estás nos céus, santificado seja o teu nome. | Our Father who are in the heavens, hallowed be your name. | Padre nuestro que estás en los cielos, santificado sea tu nombre.
+x لِيَأْتِ مَلَكُوتُكَ. لِتَكُنْ مَشِيئَتُكَ [MAT.6.10] :: li-yaʾti malakūtuka. li-takun mashīʾatuka :: Venha o teu reino. Seja feita a tua vontade. | Your kingdom come. Your will be done. | Venga tu reino. Hágase tu voluntad.
+x خُبْزَنَا كَفَافَنَا أَعْطِنَا الْيَوْمَ [MAT.6.11] :: khubzanā kafāfanā aʿṭinā l-yawma :: O nosso pão, o que nos basta, dá-nos hoje. | Our bread, what suffices us, give us today. | Nuestro pan, el que nos basta, dánoslo hoy.
+x وَاغْفِرْ لَنَا ذُنُوبَنَا كَمَا نَغْفِرُ نَحْنُ أَيْضًا لِلْمُذْنِبِينَ إِلَيْنَا [MAT.6.12] :: wa-ghfir lanā dhunūbanā kamā naghfiru naḥnu ayḍan li-l-mudhnibīna ilaynā :: E perdoa-nos as nossas culpas, como também nós perdoamos aos que nos ofendem. | And forgive us our sins, as we too forgive those who sin against us. | Y perdónanos nuestras culpas, como también nosotros perdonamos a los que nos ofenden.
+t Os verbos da oração | The verbs of the prayer | Los verbos de la oración
+h No texto | In the text | En el texto || Dicionário | Dictionary | Diccionario || Forma | Form | Forma
+- لِيَتَقَدَّسْ (li-yataqaddas) || تَقَدَّسَ (taqaddasa) || desejo | wish | deseo
+- لِيَأْتِ (li-yaʾti) || أَتَى (atā) || desejo | wish | deseo
+- أَعْطِنَا (aʿṭinā) || أَعْطَى (aʿṭā) || ordem | command | orden
+- اغْفِرْ (ighfir) || غَفَرَ (ghafara) || ordem | command | orden
+- لَا تُدْخِلْنَا (lā tudkhilnā) || أَدْخَلَ (adkhala) || proibição | prohibition | prohibición
+- نَجِّنَا (najjinā) || نَجَّى (najjā) || ordem | command | orden
+? Por que {خُبْزَنَا} tem a antes de {-nā}? | Why does {خُبْزَنَا} have a before {-nā}? | ¿Por qué {خُبْزَنَا} tiene a antes de {-nā}? :: É o objeto de «dá-nos» | It is the object of "give us" | Es el objeto de «danos» ;; É o sujeito da frase | It is the subject of the sentence | Es el sujeto de la frase ;; Vem depois de preposição | It follows a preposition | Va después de preposición :: O pão é o que se pede. Mesmo na frente do verbo, o objeto fica no acusativo. | Bread is what is asked for. Even before the verb, the object stays in the accusative. | El pan es lo que se pide. Aun delante del verbo, el objeto queda en acusativo.
+_ Complete: «لِيَأْتِ ___» («venha o teu reino») | Fill in: "لِيَأْتِ ___" ("your kingdom come") | Completa: «لِيَأْتِ ___» («venga tu reino») :: ملكوتك :: «Reino» é {مَلَكُوت}; cole «teu» no fim. | "Kingdom" is {مَلَكُوت}; attach "your" at the end. | «Reino» es {مَلَكُوت}; pega «tu» al final. :: {-ka} é «teu», dito a um homem ou a Deus: {مَلَكُوتُكَ}. | {-ka} is "your", said to a man or to God: {مَلَكُوتُكَ}. | {-ka} es «tu», dicho a un hombre o a Dios: {مَلَكُوتُكَ}.
+? Qual destas formas é uma proibição? | Which of these forms is a prohibition? | ¿Cuál de estas formas es una prohibición? :: لَا تُدْخِلْنَا ;; اغْفِرْ لَنَا ;; نَجِّنَا :: {لَا} + forma cortada proíbe. As outras duas são ordens. | {لَا} + cut form forbids. The other two are commands. | {لَا} + forma cortada prohíbe. Las otras dos son órdenes.
+& Ligue o árabe ao sentido. | Match the Arabic with its meaning. | Une el árabe con su sentido. :: لِتَكُنْ مَشِيئَتُكَ = seja feita a tua vontade | your will be done | hágase tu voluntad ;; اغْفِرْ لَنَا = perdoa-nos | forgive us | perdónanos ;; نَجِّنَا = livra-nos | deliver us | líbranos ;; أَبَانَا = Pai nosso | our Father | Padre nuestro :: O final {-nā} aparece em três delas: «nos» ou «nosso». | The ending {-nā} appears in three of them: "us" or "our". | El final {-nā} aparece en tres de ellas: «nos» o «nuestro».

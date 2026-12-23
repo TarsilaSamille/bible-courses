@@ -2,178 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 23,
-  title: T('Case and the three endings'),
-  subtitle: T('ـُ، ـَ، ـِ'),
-  section: T('Nouns'),
-  body: C(`## Three endings and one question
+  title: T('Verbs with a weak letter'),
+  subtitle: T('وَجَدَ، سَارَ، دَعَا'),
+  section: T('The verb'),
+  bibleRef: ['MAT.7.8', 'PSA.23.3-4', 'JHN.20.18'],
+  body: C(`{و} and {ي} are weak letters: inside the root they turn into a vowel or vanish. There are few types, and each has its own way.
 
-Latin had three cases and lost two of them on the way to Portuguese. Portuguese kept a trace, and the trace sits inside the prepositions: "of me", "to God", "to him". Arabic kept all three, and the mark sits on the noun, not on the preposition.
+## Weak at the start
 
-They are {ـُ} in the nominative, {ـَ} in the accusative and {ـِ} in the genitive: {كِتَابٌ}, {كِتَابًا}, {كِتَابٍ}. One question decides among them, and the question is about the noun: **what is this noun doing in this clause?** If it is the subject, nominative. If it is the direct object of a transitive verb, accusative. If it follows a preposition, genitive.
+{وَجَدَ} (wajada) "he found" loses its {و} in the present: {يَجِدُ} (yajidu).
 
-That is why the ending is the cheapest information the sentence offers. A reader who translates from the preposition goes wrong half the time, because {بِـ} and {لِـ} take the genitive while {كَتَبَ} takes the accusative, and both are on the same line.
+## Weak in the middle
 
-## What decides the case
+In the past there is ā; in the present ū, ī or ā returns: {قَالَ} (qāla), {يَقُولُ} (yaqūlu); {سَارَ} (sāra) "he walked", {يَسِيرُ} (yasīru); {خَافَ} (khāfa) "he feared", {يَخَافُ} (yakhāfu). Before an ending with a consonant the vowel shortens: {سِرْتُ} (sirtu) "I walked". So too in the cut form: {لَمْ يَقُلْ} (lam yaqul).
 
-Case comes from the role, and the roles are few. The subject of any verb goes nominative: {جَاءَ الرَّجُلُ}. The direct object of a transitive verb goes accusative: {كَتَبَ رِسَالَةً}. The complement of a preposition goes genitive: {فِي الْبَيْتِ}.
+## Weak at the end
 
-There is one case that comes from none of these and that shows up all the time: **the second element of an iḍāafa is always genitive**. {بَيْتُ اللهِ} shows no preposition at all, and {اللهِ} is genitive anyway, because it closes a unit. It is the only context where the genitive appears without a preposition, and that is why it misleads beginners.
+{دَعَا} (daʿā) "he called", {يَدْعُو} (yadʿū); {مَشَى} (mashā) "he walked", {يَمْشِي} (yamshī); {بَقِيَ} (baqiya) "he remained", {يَبْقَى} (yabqā). In the first person the letter comes back: {دَعَوْتُ} (daʿawtu). In the cut form the final vowel becomes short: {لَمْ يَدْعُ} (lam yadʿu).
 
-The verb {كَانَ} has a behaviour of its own that is worth isolating now. Its subject is nominative, as always: {كَانَ الْمَلِكُ}. What follows is a predicate, and the predicate goes accusative: {كَانَ الْمَلِكُ عَالِمًا}. Rendering that as nominative produces a sentence nobody says.
+Before {-at} "she", the final ā drops: from {رَأَى} (raʾā) "he saw" comes {رَأَتْ} (raʾat) "she saw". This verb also loses its hamza in the present: {يَرَى} (yarā).
 
-## Where the case does not show
+## Two equal letters
 
-Here is the exception, and it takes more room than the rule because that is where readers go wrong.
-
-The regular feminine plural hides the case. {مُعَلِّمَاتٌ} is nominative and {مُعَلِّمَاتٍ} is accusative or genitive, but the final vowel disappears and the two shapes end up identical once the {ة} is not written. A dictionary will tell you they are one word, and biblical text is full of places where the case is known only from the preposition that came before.
-
-The same happens with the {أَفْعَال} plural: {رِجَالٌ}, {رِجَالٍ}, {رِجَالٍ}. And with the regular masculine plural, which at least tells the nominative {ـُونَ} from the rest.
-
-The shortest list belongs to the diptotes. There are few words, nearly all proper nouns or names of places: {أَحْمَدٌ}, {مَسْجِدٌ}, {هِنْدٌ}, {دِينَارٌ}. They swap the final vowel for {ـٍ} in the genitive and drop it in the accusative: {رَأَيْتُ أَحْمَدٍ}, {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}. Anyone who does not know the list exists will read {فِي مَسَاجِدَ} as a copying error.
-
-## Reading criterion
-
-Start at the verb and work outwards from it. In {كَذَا بَحُبُّ اللَّهُ الْعَالَمَ حَتَّى بَذَلَ ابْنَهُ} there are two accusative constructions: {الْعَالَمَ} is the object of {بَحُبّ}, {ابْنَهُ} is the object of {بَذَلَ}, and the final fatha of each says so with no help at all. A reader who renders the final ending as nominative arrives at the end with the whole clause wrong, and the mistake stays invisible if he never looked at the noun.`),
+This is not weakness, but it changes too: {رَدَّ} (radda) "he gave back", {يَرُدُّ} (yaruddu). Before an ending with a consonant the two come apart: {رَدَدْتُ} (radadtu).`),
   vocab: [
-    V('كِتَابٌ', 'كتاب', 'book; nominative'),
-    V('كِتَابًا', 'كتاب', 'book; accusative'),
-    V('كِتَابٍ', 'كتاب', 'book; genitive'),
-    V('رِسَالَةً', 'رسالة', 'message; accusative'),
-    V('رَجُلٌ', 'رجل', 'man; nominative'),
-    V('جَاءَ', 'جاء', 'he came'),
-    V('الْبَيْتِ', 'بيت', 'the house; genitive'),
-    V('الْمَلِكُ', 'ملك', 'the king; nominative'),
-    V('عَالِمًا', 'علم', 'wise; accusative as a predicate'),
-    V('كُتُبٌ', 'كتب', 'books; broken plural in the nominative'),
-    V('كُتُبًا', 'كتب', 'books; broken plural in the accusative'),
-    V('أَحْمَدٌ', 'أحمد', 'a proper name; a diptote'),
-    V('مَسَاجِدَ', 'مسجد', 'mosques; a diptote in the accusative'),
-    V('الْعَالَمَ', 'عالم', 'the world; accusative'),
-    V('بَحُبُّ', 'حبب', 'he loves'),
-    V('ابْنَهُ', 'ابن', 'his son; accusative'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {كَتَبَ رِسَالَةً}, what case is {رِسَالَةً}?'),
-    options: [T('Nominative'), T('Accusative'), T('Genitive'), T('Vowel')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the genitive: "in a house" is {فِي ___}.'),
-      answer: 'بَيْتٍ',
-      hint: T('After a preposition the noun takes the ending with kasra.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match role and case.'),
-      pairs: [
-        { a: T('subject'), b: T('nominative') },
-        { a: T('direct object'), b: T('accusative') },
-        { a: T('after a preposition'), b: T('genitive') },
-        { a: T('second element of an iḍāafa'), b: T('genitive') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {كَانَ الْمَلِكُ عَالِمًا}, what case is {عَالِمًا}?'),
-      options: [T('Nominative'), T('Accusative'), T('Genitive'), 'Dual'],
-      answer: 1,
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which of these words is a diptote?'),
-      options: [T('كِتَابٌ'), T('أَحْمَدٌ'), T('مُعَلِّمٌ'), 'كِتَابَتَانِ'],
-      answer: 1,
-    },
+    V('وَجَدَ', 'وجد', '(wajada) he found'),
+    V('سَارَ', 'سار', '(sāra) he walked, travelled'),
+    V('خَافَ', 'خاف', '(khāfa) he feared'),
+    V('بَاعَ', 'باع', '(bāʿa) he sold'),
+    V('دَعَا', 'دعا', '(daʿā) he called'),
+    V('مَشَى', 'مشى', '(mashā) he walked'),
+    V('بَقِيَ', 'بقي', '(baqiya) he remained'),
+    V('رَأَى', 'رأى', '(raʾā) he saw'),
+    V('رَدَّ', 'رد', '(radda) he gave back'),
+    V('وَادٍ', 'واد', '(wādin) valley'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('**Case is an ending of the noun: {ـُ} nominative, {ـَ} accusative, {ـِ} genitive.**'),
-    },
-    {
-      n: '2',
-      text: T(
-        'Case is decided by the role of the noun in the clause: subject, direct object or complement of a preposition.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The second element of an iḍāafa is always genitive, and it is the only context where the genitive shows up without a preposition.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'The regular feminine plural hides the case: {مُعَلِّمَاتٌ} and {مُعَلِّمَاتٍ} are the two shapes.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Diptotes swap the genitive vowel for {ـٍ} and drop it in the accusative: {فِي مَسَاجِدَ}, {فِي مَسَاجِدٍ}.',
-      ),
-    },
+    { n: '1', text: T('Weak at the start: it vanishes in the present.') },
+    { n: '2', text: T('Weak in the middle: the long vowel shortens before a consonant ending or in the cut form.') },
+    { n: '3', text: T('Weak at the end: the final vowel becomes short in the cut form.') },
   ],
   notes: [
-    {
-      label: T('Why Latin lost it'),
-      text: T(
-        'Latin kept the three cases to the end, and Portuguese inherited case only inside prepositions: "of me", "to God". Arabic kept all three, and that is what makes the ending information rather than decoration.',
-      ),
-    },
-    {
-      label: T('The case that is not written'),
-      text: T(
-        'In an ancient text the case is not always there. The missing ending can sometimes be recovered from the ending of the verb or from the preposition that follows, and that is why the same noun appears with {ـُ} in one manuscript and {ـَ} in another without either being wrong.',
-      ),
-    },
+    { label: T('Finding the root behind an ā'), text: T('The past does not say whether the ā of {قَالَ} comes from {و} or {ي}. The present shows it: {يَقُولُ} points to {و}, and {يَسِيرُ} to {ي}.') },
   ],
   examples: [
-    { text: 'جَاءَ الرَّجُلُ', gloss: T('the man came; subject in the nominative') },
-    { text: 'كَتَبَ رِسَالَةً', gloss: T('he wrote a message; accusative') },
-    { text: 'فِي الْبَيْتِ', gloss: T('in the house; genitive by preposition') },
-    { text: 'بَيْتُ اللهِ', gloss: T('the house of God; genitive by iḍāafa') },
-    { text: 'كَانَ الْمَلِكُ عَالِمًا', gloss: T('the king was wise; predicate in the accusative') },
-    { text: 'مُعَلِّمَاتٍ', gloss: T('teachers; accusative and genitive identical') },
-    { text: 'كُتُبٌ', gloss: T('books; broken plural in the nominative') },
-    { text: 'أَحْمَدٍ', gloss: T('Ahmad; a diptote in the genitive') },
-    { text: 'فِي مَسَاجِدَ', gloss: T('in mosques; a diptote in the accusative, with no final vowel') },
+    { text: 'وَمَنْ يَطْلُبُ يَجِدُ', translit: 'wa-man yaṭlubu yajidu', gloss: T('And whoever seeks finds.') },
+    { text: 'يَرُدُّ نَفْسِي', translit: 'yaruddu nafsī', gloss: T('He restores my soul.') },
+    { text: 'إِذَا سِرْتُ فِي وَادِي ظِلِّ الْمَوْتِ', translit: 'idhā sirtu fī wādī ẓilli l-mawti', gloss: T('When I walk in the valley of the shadow of death.') },
+    { text: 'أَنَّهَا رَأَتِ الرَّبَّ', translit: 'annahā raʾati r-rabba', gloss: T('That she had seen the Lord.') },
   ],
   tables: [
-    {
-      caption: T('The three endings'),
-      head: [T('Case'), T('Ending'), T('Role'), T('Example')],
-      rows: [
-        [T('nominative'), 'ـُ', T('subject'), 'كِتَابٌ'],
-        [T('accusative'), 'ـَ', T('direct object, predicate'), 'كِتَابًا'],
-        [T('genitive'), 'ـِ', T('after a preposition or an iḍāafa'), 'كِتَابٍ'],
-      ],
-    },
-    {
-      caption: T('What decides the case'),
-      head: [T('Role of the noun'), T('Case'), T('Example')],
-      rows: [
-        [T('subject of the verb'), T('nominative'), 'جَاءَ الرَّجُلُ'],
-        [T('object of a transitive verb'), T('accusative'), 'كَتَبَ رِسَالَةً'],
-        [T('after a preposition'), T('genitive'), 'فِي الْبَيْتِ'],
-        [T('second element of an iḍāafa'), T('genitive'), 'بَيْتُ اللهِ'],
-        [T('predicate after {كَانَ}'), T('accusative'), 'عَالِمًا'],
-      ],
-    },
-    {
-      caption: T('Where the case hides'),
-      head: [T('Type'), T('Nominative'), T('Accusative'), T('Genitive')],
-      rows: [
-        [T('regular feminine'), 'مُعَلِّمَاتٌ', 'مُعَلِّمَاتٍ', 'مُعَلِّمَاتِ'],
-        [T('regular masculine'), 'مُعَلِّمُونَ', 'مُعَلِّمِينَ', 'مُعَلِّمِينَ'],
-        [T('broken plural'), 'كُتُبٌ', 'كُتُبًا', 'كُتُبٍ'],
-        [T('diptote'), 'أَحْمَدٌ', 'أَحْمَدًا', 'أَحْمَدٍ'],
-      ],
-    },
+    { caption: T('The weak verbs'), head: [T('He, past'), T('I, past'), T('He, present'), T('After {لَمْ}')], rows: [['وَجَدَ (wajada)', 'وَجَدْتُ (wajadtu)', 'يَجِدُ (yajidu)', 'يَجِدْ (yajid)'], ['قَالَ (qāla)', 'قُلْتُ (qultu)', 'يَقُولُ (yaqūlu)', 'يَقُلْ (yaqul)'], ['سَارَ (sāra)', 'سِرْتُ (sirtu)', 'يَسِيرُ (yasīru)', 'يَسِرْ (yasir)'], ['خَافَ (khāfa)', 'خِفْتُ (khiftu)', 'يَخَافُ (yakhāfu)', 'يَخَفْ (yakhaf)'], ['دَعَا (daʿā)', 'دَعَوْتُ (daʿawtu)', 'يَدْعُو (yadʿū)', 'يَدْعُ (yadʿu)'], ['مَشَى (mashā)', 'مَشَيْتُ (mashaytu)', 'يَمْشِي (yamshī)', 'يَمْشِ (yamshi)'], ['بَقِيَ (baqiya)', 'بَقِيتُ (baqītu)', 'يَبْقَى (yabqā)', 'يَبْقَ (yabqa)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What is the present of {وَجَدَ}?'), options: [T('يَوْجِدُ'), T('يَجُودُ'), T('يَجِدُ')], answer: 2, explanation: T('The {و} at the start vanishes in the present.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write "I walked" (verb {سَارَ}): ___'), answer: 'سرت', hint: T('The long vowel shortens before the "I" ending.'), explanation: T('The ā becomes short i: {سِرْتُ}, as in Psalm 23:4.') },
+    { kind: 'choose', prompt: T('What does {يَقُولُ} become after {لَمْ}?'), options: [T('لَمْ يَقُولُ'), T('لَمْ قَالَ'), T('لَمْ يَقُلْ')], answer: 2, explanation: T('The cut form loses its final vowel, and the ū shortens.') },
+    { kind: 'match', prompt: T('Match the past with the present.'), pairs: [{ a: 'دَعَا', b: 'يَدْعُو' }, { a: 'مَشَى', b: 'يَمْشِي' }, { a: 'رَأَى', b: 'يَرَى' }, { a: 'خَافَ', b: 'يَخَافُ' }], answer: [0, 1, 2, 3], explanation: T('The present reveals the weak letter that the past hid, or keeps the ā.') },
   ],
 };

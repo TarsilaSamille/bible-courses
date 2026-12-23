@@ -2,177 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 20,
-  title: T('Substantivo: a estrutura da definitude'),
-  subtitle: T('كِتَابٌ، الْكِتَابُ، كِتَابُ الْمُعَلِّمِ'),
-  section: T('O nome'),
-  body: C(`## A pergunta que o nome faz
+  title: T('Leitura: o Pai-Nosso'),
+  subtitle: T('أَبَانَا الَّذِي فِي السَّمَاوَاتِ'),
+  section: T('Leituras'),
+  bibleRef: ['MAT.6.9-13'],
+  body: C(`Leia o texto em Mateus 6:9-13. Quase toda a gramática dele você já viu.
 
-Quem olha {كِتَاب} em português quer saber duas coisas: se é masculino ou feminino, e se é singular ou plural. Quem olha {كِتَاب} em árabe quer saber uma: **se o interlocutor já sabe de que livro estamos falando**.
+## O chamado
 
-A definitude é a oposición central do nome árabe, e o gênero é um acidente dentro dela. Um manual de português invertido a ordem dos capítulos, e o resultado não é uma língua parecida com a nossa: é uma língua que organiza o nome por outra pergunta. Quem traduz diretamente recebe uma frase com nome definido e nota que faltou informação: em {كِتَابٌ} não se diz de qual livro se trata, e em {كِتَابُ الْمُعَلِّمِ} já se diz.
+{أَبَانَا} (abānā) «Pai nosso»: ao chamar alguém com possuidor colado, o nome vai para o acusativo, e {أَب} alonga a vogal: {أَبَا}. {الَّذِي فِي السَّمَاوَاتِ} (alladhī fī s-samāwāti) é «que estás nos céus», sem verbo «estar».
 
-## As três maneiras de tornar um nome definido
+## Três desejos
 
-O artigo é a mais conhecida e a mais fácil de reconhecer. {الْكِتَابُ} é definido porque leva {ال}, e essa é a marca visível.
+Os três começam com {لِ} (li) e a forma cortada. {لِيَتَقَدَّسِ اسْمُكَ} (li-yataqaddasi smuka) «santificado seja o teu nome»: o i final só liga ao alif seguinte. {لِيَأْتِ مَلَكُوتُكَ} (li-yaʾti malakūtuka) «venha o teu reino»: o verbo é {أَتَى} (atā) «vir», e a letra fraca do fim caiu. {لِتَكُنْ مَشِيئَتُكَ} (li-takun mashīʾatuka) «seja feita a tua vontade»: o {تَ} é de «ela», porque «vontade» é feminino.
 
-A iḍāafa é a segunda, e é a que o português não tem. Quando dois substantivos se ligam, o segundo fica definido sem receber artigo: {كِتَابُ الْمُعَلِّمِ}, {بَيْتُ اللهِ}, {رَأْسُ الْجِسَدِ}. O segundo elemento é definido por posição, não por marca.
+## O pão
 
-O relativo é a terceira. {الطَّرِيقُ الَّذِي ضَيَّقٌ} é definido porque {الَّذِي} traz uma oração que identifica qual caminho é este, e o relativo se genders como o nome que ele substitui.
+{خُبْزَنَا} (khubzanā) «o nosso pão» vem na frente para dar destaque, mas é objeto: por isso o a. {كَفَافَنَا} (kafāfanā), «o que nos basta», explica o pão. O verbo é {أَعْطِنَا} (aʿṭinā) «dá-nos».
 
-E há os nomes definidos por natureza, que não precisam de nada disso: {مَكَّة} é uma cidade e {هُوَ} é um pronome, ambos definidos só por serem eles mesmos.
+## Os pedidos finais
 
-## A iḍāafa define sem dizer
-
-Uma iḍāafa é um conjunto, e o conjunto se comporta como um nome definido único. Isso produz uma regra prática de verificação: **um conjunto definido não recebe artigo duas vezes**. {كِتَابُ الْمُعَلِّمِ} é correto e {كِتَابُ الْمُعَلِّمُ} não é, porque o segundo {ال} diria que o mestre é um mestre qualquer, e é a própria forma do conjunto que o torna determinado.
-
-Os dois elementos têm casos diferentes, e a construção é rígida justamente aí. O primeiro recebe o caso que a frase pede: em {كِتَابُ الْمُعَلِّمِ} está no nominativo porque é sujeito. O segundo é sempre genitivo, sem exceção que valha para o resto da frase. Uma terminação de nominativo na segunda peça significa que não é iḍāafa, e o texto está dizendo outra coisa.
-
-A forma mais comum é a iḍāafa com pronome, em que o segundo elemento não aparece escrito: {رَاعِيَّ}, {كِتَابِي}, {نَفْسِي}. O pronome ligado está no genitivo e ocupa o lugar do nome ausente.
-
-## Critério de leitura
-
-O primeiro versículo do Salmo 23 é uma iḍāafa com pronome e nada mais: {الرَّبُّ رَاعِيَّ فَلاَ يُعْوِزُنِي شَيْءٌ}. {رَاعِيَّ} está no genitivo e {رَاعِيَّ} com {يَّ} final é o pastor de alguém, sem o "de" e sem o "meu" escritos: quem lê {رَاعِيَّ} como "o meu pastor" está lendo certo por não ver que {رَاعِيَّ} é um genitivo, e não um nominativo. {شَيْءٌ}, ao lado, é a única coisa indefinida na frase, e é por isso que a tradução diz "não me faltará coisa alguma": o indefinido é o que a frase nega.`),
+{اغْفِرْ لَنَا} (ighfir lanā) «perdoa-nos» é ordem; {نَغْفِرُ} (naghfiru) «perdoamos» é presente, com {نَ}. {لَا تُدْخِلْنَا} (lā tudkhilnā) «não nos faças entrar» é proibição. {نَجِّنَا} (najjinā) «livra-nos» é ordem, e {الشِّرِّيرِ} (ash-shirrīri) é «o maligno».`),
   vocab: [
-    V('كِتَابٌ', 'كتاب', 'um livro; indefinido'),
-    V('الْكِتَابُ', 'كتاب', 'o livro'),
-    V('كِتَابُ الْمُعَلِّمِ', 'كتاب', 'o livro do mestre; iḍāafa'),
-    V('بَيْتُ اللهِ', 'بيت', 'a casa de Deus'),
-    V('الْمُعَلِّم', 'معلم', 'o mestre'),
-    V('رَاعِيَّ', 'راع', 'o meu pastor; iḍāafa com pronome'),
-    V('شَيْءٌ', 'شيء', 'coisa'),
-    V('الَّذِي', 'الذي', 'que; o qual'),
-    V('مَكَّةَ', 'مكة', 'Mecca; definido por natureza'),
-    V('هُوَ', 'هو', 'ele; definido por natureza'),
-    V('رَأْسُ', 'رأس', 'cabeça; primeiro elemento da iḍāafa'),
-    V('الْجِسَد', 'جسد', 'o corpo'),
-    V('الطَّرِيقُ', 'طريق', 'o caminho'),
-    V('إِيمَانٌ', 'إيمان', 'uma fé; abstrato e indefinido'),
-    V('الْإِيمَانُ', 'إيمان', 'a fé'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em {كِتَابُ الْمُعَلِّمِ}, como é definido o segundo elemento?'),
-    options: [
-      T('Pelo artigo'),
-      T('Pela posição na iḍāafa'),
-      T('Pelo relativo'),
-      T('Não é definido'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete a iḍāafa: “o livro do mestre” é ___ الْمُعَلِّمِ.'),
-      answer: 'كِتَابُ',
-      hint: T('O primeiro elemento fica no caso pedido pela frase.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase está correta?'),
-      options: [T('كِتَابُ الْمُعَلِّمُ'), T('كِتَابُ الْمُعَلِّمِ'), T('كِتَابِ الْمُعَلِّمِ'), T('الْكِتَابُ الْمُعَلِّمُ')],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Associe nome e estado.'),
-      pairs: [
-        { a: T('كِتَابٌ'), b: T('indefinido') },
-        { a: T('الْكِتَابُ'), b: T('definido pelo artigo') },
-        { a: T('بَيْتُ اللهِ'), b: T('definido pela iḍāafa') },
-        { a: T('هُوَ'), b: T('definido por natureza') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual é o caso de {الْمُعَلِّمِ} em {كِتَابُ الْمُعَلِّمِ}?'),
-      options: [T('Nominativo'), T('Genitivo'), T('Acusativo'), T('Vocal')],
-      answer: 1,
-    },
+    V('أَتَى', 'أتى', '(atā) veio'),
+    V('مَلَكُوت', 'ملكوت', '(malakūt) reino'),
+    V('مَشِيئَة', 'مشيئة', '(mashīʾa) vontade'),
+    V('أَعْطَى', 'أعطى', '(aʿṭā) deu'),
+    V('غَفَرَ', 'غفر', '(ghafara) perdoou'),
+    V('ذَنْب', 'ذنب', '(dhanb) culpa, pecado'),
+    V('تَجْرِبَة', 'تجربة', '(tajriba) tentação, prova'),
+    V('شِرِّير', 'شرير', '(shirrīr) maligno, mau'),
+    V('قُوَّة', 'قوة', '(quwwa) poder, força'),
+    V('مَجْد', 'مجد', '(majd) glória'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'A pergunta central sobre um nome é se ele é conhecido, não se é masculino ou feminino.',
-      ),
-    },
-    {
-      n: '2',
-      text: T('**São três as maneiras de definir um nome: o artigo, a iḍāafa e o relativo.**'),
-    },
-    {
-      n: '3',
-      text: T('Na iḍāafa o segundo elemento é definido sem artigo e recebe sempre o genitivo.'),
-    },
-    { n: '4', text: T('Nomes próprios e pronomes são definidos por natureza, sem marca visível.') },
-    {
-      n: '5',
-      text: T(
-        'Um conjunto definido não recebe artigo duas vezes: {كِتَابُ الْمُعَلِّمِ}, nunca {كِتَابُ الْمُعَلِّمُ}.',
-      ),
-    },
+    { n: '1', text: T('Desejo na terceira pessoa: {لِ} + forma cortada.') },
+    { n: '2', text: T('O objeto pode vir antes do verbo; o final a o denuncia.') },
+    { n: '3', text: T('Final {-nā}: «nosso» no nome, «nos» no verbo.') },
   ],
   notes: [
-    {
-      label: T('Onde o português diz "de"'),
-      text: T(
-        'O português resolve toda relação de posse com uma palavra só. O árabe resolve com a iḍāafa, que é uma construção: primeiro elemento com o caso da frase, segundo no genitivo. Um "de" em português pode ter sido duas preposições, uma iḍāafa ou nada.',
-      ),
-    },
-    {
-      label: T('A iḍāafa com pronome'),
-      text: T(
-        'A forma mais comum de iḍāafa no texto bíblico é a que traz pronome: {رَاعِيَّ}, {كِتَابِي}, {نَفْسِي}. O segundo elemento não aparece escrito, e mesmo assim está lá, e é por isso que a terminação do pronome é o sinal mais confiável de que há iḍāafa.',
-      ),
-    },
+    { label: T('A frase de encerramento'), text: T('Em «porque teu é o reino» lemos {لَكَ الْمُلْكَ} (laka l-mulka): {لَكَ} vem primeiro, e {الْمُلْكَ} termina em a por causa de {أَنَّ} (anna) «que, porque», que põe no acusativo o nome da sua frase.') },
   ],
   examples: [
-    { text: 'كِتَابٌ', gloss: T('um livro; indefinido') },
-    { text: 'الْكِتَابُ', gloss: T('o livro; definido pelo artigo') },
-    { text: 'كِتَابُ الْمُعَلِّمِ', gloss: T('o livro do mestre; a iḍāafa define o segundo elemento') },
-    { text: 'بَيْتُ اللهِ', gloss: T('a casa de Deus; iḍāafa com nome próprio') },
-    { text: 'رَأْسُ الْجِسَدِ', gloss: T('a cabeça do corpo') },
-    { text: 'الطَّرِيقُ الَّذِي ضَيَّقٌ', gloss: T('o caminho que é estreito') },
-    { text: 'مَكَّةَ', gloss: T('Mecca; definido sem marca alguma') },
-    { text: 'هُوَ', gloss: T('ele; pronome definido por natureza') },
-    { text: 'إِيمَانٌ', gloss: T('uma fé; o abstrato também pode ser indefinido') },
+    { text: 'أَبَانَا الَّذِي فِي السَّمَاوَاتِ، لِيَتَقَدَّسِ اسْمُكَ', translit: 'abānā lladhī fī s-samāwāti, li-yataqaddasi smuka', gloss: T('Pai nosso que estás nos céus, santificado seja o teu nome.') },
+    { text: 'لِيَأْتِ مَلَكُوتُكَ. لِتَكُنْ مَشِيئَتُكَ', translit: 'li-yaʾti malakūtuka. li-takun mashīʾatuka', gloss: T('Venha o teu reino. Seja feita a tua vontade.') },
+    { text: 'خُبْزَنَا كَفَافَنَا أَعْطِنَا الْيَوْمَ', translit: 'khubzanā kafāfanā aʿṭinā l-yawma', gloss: T('O nosso pão, o que nos basta, dá-nos hoje.') },
+    { text: 'وَاغْفِرْ لَنَا ذُنُوبَنَا كَمَا نَغْفِرُ نَحْنُ أَيْضًا لِلْمُذْنِبِينَ إِلَيْنَا', translit: 'wa-ghfir lanā dhunūbanā kamā naghfiru naḥnu ayḍan li-l-mudhnibīna ilaynā', gloss: T('E perdoa-nos as nossas culpas, como também nós perdoamos aos que nos ofendem.') },
   ],
   tables: [
-    {
-      caption: T('Os quatro estados do nome'),
-      head: [T('Estado'), T('Como se marca'), T('Exemplo'), T('Definido?')],
-      rows: [
-        [T('indefinido'), T('sem artigo e sem iḍāafa'), 'كِتَابٌ', T('não')],
-        [T('definido pelo artigo'), T('الـ'), 'الْكِتَابُ', T('sim')],
-        [T('definido pela iḍāafa'), T('é o segundo elemento'), 'بَيْتُ اللهِ', T('sim, como conjunto')],
-        [
-          T('definido por natureza'),
-          T('nome próprio, pronome, relativo'),
-          'مَكَّةَ، هُوَ، الَّذِي',
-          T('sim'),
-        ],
-      ],
-    },
-    {
-      caption: T('Os casos dentro da iḍāafa'),
-      head: [T('Posição'), T('Caso'), T('Terminação'), T('Exemplo')],
-      rows: [
-        [T('primeiro elemento'), T('o que a frase pedir'), T('variável'), 'كِتَابُ'],
-        [T('segundo elemento'), T('genitivo'), T('ـِ'), 'الْمُعَلِّمِ'],
-        [T('pronome ligado'), T('genitivo'), T('ـي، ـك، ـه'), 'رَاعِيَّ'],
-      ],
-    },
-    {
-      caption: T('Onde a definitude aparece'),
-      head: [T('Sinal'), T('O que mostra'), T('Exemplo')],
-      rows: [
-        ['ال', T('definitude direta'), 'الْكِتَابُ'],
-        [T('genitivo depois de substantivo'), T('a segunda peça já é definida'), 'بَيْتُ اللهِ'],
-        ['الَّذِي', T('definitude por relativo'), 'الطَّرِيقُ الَّذِي'],
-        [T('nome próprio'), T('definitude sem marca'), 'مَكَّةَ'],
-      ],
-    },
+    { caption: T('Os verbos da oração'), head: [T('No texto'), T('Dicionário'), T('Forma')], rows: [['لِيَتَقَدَّسْ (li-yataqaddas)', 'تَقَدَّسَ (taqaddasa)', T('desejo')], ['لِيَأْتِ (li-yaʾti)', 'أَتَى (atā)', T('desejo')], ['أَعْطِنَا (aʿṭinā)', 'أَعْطَى (aʿṭā)', T('ordem')], ['اغْفِرْ (ighfir)', 'غَفَرَ (ghafara)', T('ordem')], ['لَا تُدْخِلْنَا (lā tudkhilnā)', 'أَدْخَلَ (adkhala)', T('proibição')], ['نَجِّنَا (najjinā)', 'نَجَّى (najjā)', T('ordem')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Por que {خُبْزَنَا} tem a antes de {-nā}?'), options: [T('É o sujeito da frase'), T('Vem depois de preposição'), T('É o objeto de «dá-nos»')], answer: 2, explanation: T('O pão é o que se pede. Mesmo na frente do verbo, o objeto fica no acusativo.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «لِيَأْتِ ___» («venha o teu reino»)'), answer: 'ملكوتك', hint: T('«Reino» é {مَلَكُوت}; cole «teu» no fim.'), explanation: T('{-ka} é «teu», dito a um homem ou a Deus: {مَلَكُوتُكَ}.') },
+    { kind: 'choose', prompt: T('Qual destas formas é uma proibição?'), options: [T('اغْفِرْ لَنَا'), T('نَجِّنَا'), T('لَا تُدْخِلْنَا')], answer: 2, explanation: T('{لَا} + forma cortada proíbe. As outras duas são ordens.') },
+    { kind: 'match', prompt: T('Ligue o árabe ao sentido.'), pairs: [{ a: 'لِتَكُنْ مَشِيئَتُكَ', b: T('seja feita a tua vontade') }, { a: 'اغْفِرْ لَنَا', b: T('perdoa-nos') }, { a: 'نَجِّنَا', b: T('livra-nos') }, { a: 'أَبَانَا', b: T('Pai nosso') }], answer: [0, 1, 2, 3], explanation: T('O final {-nā} aparece em três delas: «nos» ou «nosso».') },
   ],
 };

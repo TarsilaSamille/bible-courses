@@ -2,112 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
-  title: T('Iḍāfa e oração do Pai-Nosso'),
-  subtitle: T('Construção nominal: de casa a reino'),
-  section: T('Leituras'),
-  body: C(`## O que é iḍāfa
+  title: T('O passado: كَتَبَ'),
+  subtitle: T('كَتَبَ، كَتَبَتْ، كَتَبْتُ'),
+  section: T('O verbo'),
+  bibleRef: ['GEN.1.1', 'JHN.19.22', 'MAT.14.20'],
+  body: C(`Quase toda palavra árabe nasce de uma raiz de três consoantes. De {ك ت ب} vêm {كَتَبَ} (kataba) «escreveu», {كِتَاب} (kitāb) «livro», {كَاتِب} (kātib) «escritor» e {مَكْتُوب} (maktūb) «escrito». O dicionário dá o verbo na forma «ele, no passado», porque é a mais curta.
 
-A iḍāfa liga dois substantivos como uma frase sem verbo. O primeiro é o **construtor**: perde o artigo e a nunação, e recebe a terminação do caso pedido pela oração. O segundo é o **governado**: recebe o artigo e o caso. Em {بَيْتُ اللهِ}, {بَيْتُ} é construtor e {اللهِ} é governado; a terminação {ـِ} mostra que a iḍāfa inteira é regida por algo fora dela.
+## A pessoa vai no fim
 
-## A leitura correta
+No passado, o final diz quem agiu: {كَتَبْتُ} (katabtu) «escrevi», {كَتَبْتَ} (katabta) «escreveste» (homem), {كَتَبْتِ} (katabti) (mulher), {كَتَبَتْ} (katabat) «ela escreveu», {كَتَبْنَا} (katabnā) «escrevemos», {كَتَبُوا} (katabū) «eles escreveram». O pronome não é necessário.
 
-A iḍāfa é ambígua quando a última palavra também pode ler-se isolada. {كَلِمَةُ اللهِ} pode ser "a palavra de Deus" ou "a palavra que é Deus" — o contexto decide. Compare {مَلَكُوتُ السَّمَاوَاتِ} e {مَلَكُوتُ}: no primeiro, {السَّمَاوَاتِ} é governado e está em genitivo; no segundo, {مَلَكُوتُ} está sozinho e em nominativo.
+O alif no fim de {كَتَبُوا} se escreve e não se lê.
 
-## No Pai-Nosso
+## A vogal do meio
 
-A oração do Pai-Nosso está cheia de iḍāfas: {أَبَانَا} (que é construtor de {الَّذِي}), {مَلَكُوت} e {مَشِيئَة}. Quando o segundo elemento é um pronome relativo, o pronome é que recebe o artigo e o caso: em {أَبَانَا الَّذِي} é {الَّذِي} que carrega a definitude.
+Ela pode ser a, i ou, mais raramente, u: {كَتَبَ}, mas {سَمِعَ} (samiʿa) «ouviu». Aprende-se com o verbo.
 
-## Critério de leitura
+## Verbo antes do sujeito
 
-Ao ver dois substantivos seguidos em versículo, assuma iḍāfa até prova em contrário: retire o artigo do primeiro e confira se o segundo está em genitivo. Se estiver, é iḍāfa — e a tradução precisa manter o genitivo.`),
+A ordem mais comum na Bíblia é verbo, sujeito, objeto. Com o verbo na frente, ele fica no singular mesmo que o sujeito seja plural: {سَمِعَ التَّلَامِيذُ} (samiʿa t-talāmīdhu) «os discípulos ouviram». Se o sujeito vem antes, o verbo concorda em número: {التَّلَامِيذُ سَمِعُوا} (at-talāmīdhu samiʿū).
+
+## قَدْ
+
+{قَدْ} (qad) antes do passado confirma que o fato já se cumpriu: «já», ou nada na tradução.`),
   vocab: [
-    V('أَبَانَا', 'أب', 'nosso pai'),
-    V('الَّذِي', 'الذي', 'que; o qual'),
-    V('السَّمَاوَات', 'سماء', 'os céus'),
-    V('اسْم', 'اسم', 'nome'),
-    V('مَلَكُوت', 'ملكوت', 'reino'),
-    V('مَشِيئَة', 'مشية', 'vontade'),
-    V('خُبْز', 'خبز', 'pão'),
-    V('كَفَّافًا', 'كف', 'sustento'),
-    V('بَيْت', 'بيت', 'casa'),
-    V('الله', 'الله', 'Deus'),
-    V('إِلَهِي', 'إله', 'meu Deus'),
-    V('تَرَكْتَنِي', 'ترك', 'me deixaste'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('O que caracteriza o primeiro membro de uma iḍāfa?'),
-    options: [
-      T('Perde {ال} e a nunação'),
-      T('Sempre leva {ال}'),
-      T('Exige preposição escrita'),
-      T('É sempre feminino'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: ___ اللهِ (casa de Deus).'),
-      answer: 'بَيْتُ',
-      hint: T('Sem artigo e com caso regido pela preposição.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Associe forma e função.'),
-      pairs: [
-        { a: T('أَبَانَا'), b: T('أب + نا') },
-        { a: T('إِلَهِي'), b: T('إله + ي') },
-        { a: T('تَرَكْتَنِي'), b: T('فعل + ني') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em {مَلَكُوتُ السَّمَاوَاتِ}, qual palavra é construída?'),
-      options: [T('السَّمَاوَاتِ'), T('مَلَكُوتُ'), T('الَّذِي'), T('اسْمُ')],
-      answer: 1,
-    },
+    V('خَلَقَ', 'خلق', '(khalaqa) criou'),
+    V('أَكَلَ', 'أكل', '(akala) comeu'),
+    V('شَبِعَ', 'شبع', '(shabiʿa) fartou-se'),
+    V('سَمِعَ', 'سمع', '(samiʿa) ouviu'),
+    V('أَخَذَ', 'أخذ', '(akhadha) tomou'),
+    V('فَتَحَ', 'فتح', '(fataḥa) abriu'),
+    V('عَرَفَ', 'عرف', '(ʿarafa) conheceu'),
+    V('تِلْمِيذ', 'تلميذ', '(tilmīdh) discípulo'),
+    V('جَمِيع', 'جميع', '(jamīʿ) todos'),
+    V('قَدْ', 'قد', '(qad) já (antes do verbo)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('O primeiro membro não pode manter {ال} nem nunação: {بَيْتُ اللهِ}, não {البيتُ}.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'O segundo membro pode ser definido: {بَيْتُ اللهِ}; a ausência de {ال} pode indicar-testing indefinição.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'A tradução de “de” explica a relação, mas não implica uma preposição escrita entre as palavras.',
-      ),
-    },
+    { n: '1', text: T('«Eu» {-tu}, «tu» {-ta} ou {-ti}, «ela» {-at}, «nós» {-nā}, «eles» {-ū}.') },
+    { n: '2', text: T('Verbo antes do sujeito: singular. Sujeito antes do verbo: concordam em número.') },
+    { n: '3', text: T('A forma do dicionário é «ele», no passado: {كَتَبَ}.') },
   ],
   notes: [
-    {
-      label: T('Iḍāfa profunda'),
-      text: T('Uma cadeia pode vincular mais de dois nomes: {كَلِمَةُ رَبِّ الْعَالَمِينَ}.'),
-    },
+    { label: T('Um só verso, duas concordâncias'), text: T('Mateus 14:20 diz {فَأَكَلَ الْجَمِيعُ وَشَبِعُوا} (fa-akala l-jamīʿu wa-shabiʿū). O primeiro verbo vem antes do sujeito e fica no singular; o segundo vem depois e vai para o plural.') },
   ],
   examples: [
-    { text: 'أَبَانَا الَّذِي فِي السَّمَاوَاتِ', gloss: T('Pai nosso, que estás nos céus') },
-    { text: 'كَلِمَةُ اللهِ', gloss: T('a Palavra de Deus') },
-    { text: 'إِلَهِي، إِلَهِي، لِمَاذَا تَرَكْتَنِي؟', gloss: T('Meu Deus, meu Deus, por que me deixaste?') },
+    { text: 'فِي الْبَدْءِ خَلَقَ اللهُ السَّمَاوَاتِ وَالْأَرْضَ', translit: 'fī l-badʾi khalaqa llāhu s-samāwāti wa-l-arḍa', gloss: T('No princípio criou Deus os céus e a terra.') },
+    { text: 'مَا كَتَبْتُ قَدْ كَتَبْتُ', translit: 'mā katabtu qad katabtu', gloss: T('O que escrevi, escrevi.') },
+    { text: 'فَأَكَلَ الْجَمِيعُ وَشَبِعُوا', translit: 'fa-akala l-jamīʿu wa-shabiʿū', gloss: T('Todos comeram e se fartaram.') },
   ],
   tables: [
-    {
-      caption: T('Iḍāfa'),
-      head: [T('Palavra'), T('Papel'), T('Português')],
-      rows: [
-        ['بَيْتُ', 'modificador construído', 'casa de'],
-        ['اللهِ', 'regido', 'Deus'],
-        ['كَلِمَةُ', 'modificador construído', 'Palavra de'],
-        ['مَلَكُوتُ السَّمَاوَاتِ', 'construto + regido', 'reino dos céus'],
-      ],
-    },
+    { caption: T('كَتَبَ «escrever» no passado'), head: [T('Pessoa'), 'Singular', T('Dual'), 'Plural'], rows: [[T('ele, eles'), 'كَتَبَ (kataba)', 'كَتَبَا (katabā)', 'كَتَبُوا (katabū)'], [T('ela, elas'), 'كَتَبَتْ (katabat)', 'كَتَبَتَا (katabatā)', 'كَتَبْنَ (katabna)'], [T('tu, vós (homens)'), 'كَتَبْتَ (katabta)', 'كَتَبْتُمَا (katabtumā)', 'كَتَبْتُمْ (katabtum)'], [T('tu, vós (mulheres)'), 'كَتَبْتِ (katabti)', 'كَتَبْتُمَا (katabtumā)', 'كَتَبْتُنَّ (katabtunna)'], [T('eu, nós'), 'كَتَبْتُ (katabtu)', '–', 'كَتَبْنَا (katabnā)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual forma quer dizer «ela escreveu»?'), options: [T('كَتَبْتُ'), T('كَتَبَتْ'), T('كَتَبْتَ')], answer: 1, explanation: T('O final de «ela» é {-at}: a vogal vem antes do t. Em {-tu} e {-ta} ela vem depois.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escreva «nós escrevemos» no passado (verbo {كَتَبَ}): ___'), answer: 'كتبنا', hint: T('O final de «nós» é -nā.'), explanation: T('Tira-se o a final e põe-se o final de «nós»: {كَتَبْنَا}.') },
+    { kind: 'choose', prompt: T('Verbo na frente: como se diz «os discípulos ouviram»?'), options: [T('سَمِعُوا التَّلَامِيذُ'), T('سَمِعَ التَّلَامِيذُ'), T('سَمِعْنَا التَّلَامِيذُ')], answer: 1, explanation: T('Antes do sujeito o verbo fica no singular. O plural só aparece quando o sujeito vem primeiro.') },
+    { kind: 'match', prompt: T('Ligue o verbo à pessoa.'), pairs: [{ a: 'كَتَبُوا', b: T('eles') }, { a: 'كَتَبْنَا', b: T('nós') }, { a: 'كَتَبْتِ', b: T('tu (mulher)') }, { a: 'كَتَبَ', b: T('ele') }], answer: [0, 1, 2, 3], explanation: T('O final do verbo já diz quem agiu.') },
   ],
 };

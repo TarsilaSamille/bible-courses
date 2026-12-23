@@ -2,121 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
-  title: T('El alfabeto árabe'),
-  subtitle: T('28 letras, de derecha a izquierda'),
-  section: T('Alfabeto y escritura'),
-  body: C(`## La dirección de la escritura
+  title: T('Las 28 letras y cómo se unen'),
+  subtitle: T('ا ب ت ث ج ح خ'),
+  section: T('Las letras y los sonidos'),
+  bibleRef: ['JHN.11.35', 'JHN.4.24', 'JHN.8.12'],
+  body: C(`El árabe se escribe de derecha a izquierda. Son 28 letras y no hay mayúsculas. La forma entre paréntesis, en letras latinas, muestra cómo suena cada palabra: {نُور} (nūr) «luz», {بَاب} (bāb) «puerta».
 
-El árabe se lee y se escribe de DERECHA a IZQUIERDA, y las letras cambian de forma según la posición: inicial, media, final o aislada. En {الْكَلِمَةُ} la letra {ك} tiene una forma distinta de cuando está sola, y lo mismo vale para las demás. La puntuación es opcional en la escritura tradicional: la lectura se orienta por el contexto.
+## Cada letra tiene formas
 
-## Las 28 letras
+Dentro de la palabra las letras se dan la mano, como en nuestra letra cursiva. Por eso la misma letra cambia un poco al comienzo, en medio y al final. La {ب} (b) sola tiene una cola larga; al comienzo de la palabra queda solo el diente con el punto: {بـ}.
 
-Son 28 letras, más {ة} y {ء} — que la recuento tradicional trata como formas aparte. Compara los sonidos con el latín: {ب} [b] y {ت} [t] coinciden; {ج} tiene [ʒ] y {غ} tiene [ɣ], ambos ausentes en el portugués; {ح} y {ه} son fuertes, y también {خ} y {ه}. La letra {ع} no tiene equivalente en portugués: es una faringal.
+## Los puntos
 
-## Formas de unión
+Muchas letras tienen el mismo cuerpo y se distinguen por los puntos. {ب} (b) tiene un punto debajo, {ت} (t) tiene dos encima, {ث} (th) tiene tres encima. Lo mismo vale para {ج} (j), {ح} (ḥ) y {خ} (kh).
 
-Una letra cambia de forma cuando se une a la siguiente. Esto vale para {بـ-ب-ب} y para las demás; solo seis letras — {ا د ذ ر ز و} — no se unen a lo que sigue, porque solo aparecen al principio o al final de la palabra. Por eso {الله} se lee alif-lam-lam-hā, con las dos lams unidas.
+## Seis que sueltan la mano
 
-## Notación vocálica
+{ا}, {د}, {ذ}, {ر}, {ز} y {و} se unen a la letra anterior, pero no a la siguiente. Después de ellas la próxima letra vuelve a empezar. En {نُور}, la {ن} toca la {و}, y la {ر} queda separada.
 
-El texto bíblico trae vocales breves encima y debajo de las consonantes: {كَتَبَ} es ka-ta-ba. No son acentos, sino información de pronunciación, y siempre están presentes. {سْ} marca la ausencia de vocal. Por eso el mismo esqueleto consonántico puede leerse de forma distinta según las vocales.
+## Tres letras largas
 
-## Criterio de lectura
-
-Lee primero el esqueleto consonántico de la palabra y después las vocales. Al encontrar {قُلْ}, identifica {ق} como raíz verbal y las vocales como marca de tiempo y persona — el primer paso hacia la lección 3.`),
+{ا}, {و} y {ي} sirven también para escribir las vocales largas ā, ū e ī. Las vocales breves son signos fuera de la línea, tema de la próxima lección.`),
   vocab: [
-    V('ا', 'ا', 'alif'),
-    V('ب', 'ب', 'bāʾ'),
-    V('ت', 'ت', 'tāʾ'),
-    V('ث', 'ث', 'ṯāʾ'),
-    V('ج', 'ج', 'jīm'),
-    V('ح', 'ح', 'ḥāʾ'),
-    V('خ', 'خ', 'khāʾ'),
-    V('د', 'د', 'dāl'),
-    V('ذ', 'ذ', 'ḏāl'),
-    V('ر', 'ر', 'rāʾ'),
-    V('س', 'س', 'sīn'),
-    V('ص', 'ص', 'ṣād'),
-    V('ط', 'ط', 'ṭāʾ enfática'),
-    V('ع', 'ع', 'ʿayn'),
-    V('ف', 'ف', 'fāʾ'),
-    V('ق', 'ق', 'qāf'),
-    V('ك', 'ك', 'kāf'),
-    V('ل', 'ل', 'lām'),
-    V('م', 'م', 'mīm'),
-    V('ن', 'ن', 'nūn'),
-    V('ه', 'ه', 'hāʾ'),
-    V('و', 'و', 'wāw'),
-    V('ي', 'ي', 'yāʾ'),
-    V('الله', 'الله', 'Dios'),
-    V('نُور', 'نور', 'luz'),
-    V('كَلِمَة', 'كلمة', 'palabra'),
-    V('حَيَاة', 'حياة', 'vida'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿En qué dirección se lee el árabe?'),
-    options: [
-      T('De izquierda a derecha'),
-      T('De derecha a izquierda'),
-      T('De arriba abajo'),
-      T('En columnas'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Escribe las 28 letras básicas en el orden estándar.'),
-      answer: 'ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي',
-      hint: T('Empieza por ا y termina en ي.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona sonidos y grafemas.'),
-      pairs: [
-        { a: T('ba'), b: T('ب') },
-        { a: T('jā'), b: T('خ') },
-        { a: T('ayn'), b: T('ع') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué signo indica la vocal i?'),
-      options: [T('fatha'), T('kasra'), T('ḍamma'), T('sukun')],
-      answer: 1,
-    },
+    V('نُور', 'نور', '(nūr) luz'),
+    V('بَاب', 'باب', '(bāb) puerta'),
+    V('بَيْت', 'بيت', '(bayt) casa'),
+    V('كِتَاب', 'كتاب', '(kitāb) libro'),
+    V('رَبّ', 'رب', '(rabb) señor'),
+    V('سَلَام', 'سلام', '(salām) paz'),
+    V('يَوْم', 'يوم', '(yawm) día'),
+    V('رُوح', 'روح', '(rūḥ) espíritu'),
+    V('عَالَم', 'عالم', '(ʿālam) mundo'),
+    V('يَسُوع', 'يسوع', '(yasūʿ) Jesús'),
   ],
   rules: [
-    { n: '1', text: T('La lectura va de derecha a izquierda.') },
-    { n: '2', text: T('Seis letras — ا د ذ ر ز و — solo se enlazan con la letra anterior.') },
-    { n: '3', text: T('Las vocales breves se escriben con fatha ـَ, kasra ـِ y ḍamma ـُ.') },
+    { n: '1', text: T('Se lee de derecha a izquierda.') },
+    { n: '2', text: T('{ا}, {د}, {ذ}, {ر}, {ز} y {و} no se unen a la letra siguiente.') },
+    { n: '3', text: T('Los puntos son parte de la letra: cambiar el punto cambia la letra.') },
   ],
   notes: [
-    {
-      label: T('Pronunciación'),
-      text: T('Las vocales son claras; la articulación de las consonantes es implícita.'),
-    },
+    { label: T('Dos letras en una pieza'), text: T('{ل} (l) seguida de {ا} (ā) se escribe en una pieza especial: {لا} (lā), la palabra «no». También se ve dentro de {سَلَام} (salām) «paz».') },
   ],
   examples: [
-    { text: 'نُور', gloss: T('nūr — luz') },
-    { text: 'كَلِمَة', gloss: T('kalima — palabra') },
-    { text: 'بَيْت', gloss: T('bayt — casa; la unión facilita la lectura') },
+    { text: 'بَكَى يَسُوعُ.', translit: 'bakā yasūʿu.', gloss: T('Jesús lloró.') },
+    { text: 'اللهُ رُوحٌ', translit: 'Allāhu rūḥun', gloss: T('Dios es espíritu.') },
+    { text: 'أَنَا هُوَ نُورُ الْعَالَمِ', translit: 'anā huwa nūru l-ʿālami', gloss: T('Yo soy la luz del mundo.') },
   ],
   tables: [
-    {
-      caption: T('Letras y sonidos'),
-      head: [T('Grupo'), T('Letras'), T('Notas')],
-      rows: [
-        ['alif, wāw, yāʾ', 'ا و ي', T('No forman por sí solas sílaba abierta')],
-        [
-          T('consonantes'),
-          'ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه',
-          T('Permiten sílabas cerradas'),
-        ],
-        ['hamza', 'ء أ إ ؤ ئ', T('Indica oclusiva glotal o inicio vocálico')],
-      ],
-    },
+    { caption: T('Las letras en orden alfabético'), head: [T('Letra'), T('Sonido'), T('Nombre'), T('Comienzo'), T('Medio'), T('Final')], rows: [['ا', 'ā', 'alif', 'ا', 'ـا', 'ـا'], ['ب', 'b', 'bāʾ', 'بـ', 'ـبـ', 'ـب'], ['ت', 't', 'tāʾ', 'تـ', 'ـتـ', 'ـت'], ['ث', 'th', 'thāʾ', 'ثـ', 'ـثـ', 'ـث'], ['ج', 'j', 'jīm', 'جـ', 'ـجـ', 'ـج'], ['ح', 'ḥ', 'ḥāʾ', 'حـ', 'ـحـ', 'ـح'], ['خ', 'kh', 'khāʾ', 'خـ', 'ـخـ', 'ـخ'], ['د', 'd', 'dāl', 'د', 'ـد', 'ـد'], ['ذ', 'dh', 'dhāl', 'ذ', 'ـذ', 'ـذ'], ['ر', 'r', 'rāʾ', 'ر', 'ـر', 'ـر'], ['ز', 'z', 'zāy', 'ز', 'ـز', 'ـز'], ['س', 's', 'sīn', 'سـ', 'ـسـ', 'ـس'], ['ش', 'sh', 'shīn', 'شـ', 'ـشـ', 'ـش'], ['ص', 'ṣ', 'ṣād', 'صـ', 'ـصـ', 'ـص'], ['ض', 'ḍ', 'ḍād', 'ضـ', 'ـضـ', 'ـض'], ['ط', 'ṭ', 'ṭāʾ', 'طـ', 'ـطـ', 'ـط'], ['ظ', 'ẓ', 'ẓāʾ', 'ظـ', 'ـظـ', 'ـظ'], ['ع', 'ʿ', 'ʿayn', 'عـ', 'ـعـ', 'ـع'], ['غ', 'gh', 'ghayn', 'غـ', 'ـغـ', 'ـغ'], ['ف', 'f', 'fāʾ', 'فـ', 'ـفـ', 'ـف'], ['ق', 'q', 'qāf', 'قـ', 'ـقـ', 'ـق'], ['ك', 'k', 'kāf', 'كـ', 'ـكـ', 'ـك'], ['ل', 'l', 'lām', 'لـ', 'ـلـ', 'ـل'], ['م', 'm', 'mīm', 'مـ', 'ـمـ', 'ـم'], ['ن', 'n', 'nūn', 'نـ', 'ـنـ', 'ـن'], ['ه', 'h', 'hāʾ', 'هـ', 'ـهـ', 'ـه'], ['و', 'w, ū', 'wāw', 'و', 'ـو', 'ـو'], ['ي', 'y, ī', 'yāʾ', 'يـ', 'ـيـ', 'ـي']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cuál de estas letras no se une a la siguiente?'), options: [T('ب'), T('د'), T('س')], answer: 1, explanation: T('{د} es una de las seis letras que sueltan la mano: {ا}, {د}, {ذ}, {ر}, {ز}, {و}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe «puerta» (bāb) en árabe: ___'), answer: 'باب', hint: T('Tres letras; la vocal larga también se escribe.'), explanation: T('El sonido ā se escribe con alif, y el alif no se une a la letra que sigue.') },
+    { kind: 'choose', prompt: T('¿Qué letra tiene tres puntos encima?'), options: [T('ت'), T('ث'), T('ب')], answer: 1, explanation: T('{ث} (th) tiene tres puntos encima; {ت} (t) tiene dos; {ب} (b) tiene uno debajo.') },
+    { kind: 'match', prompt: T('Une la letra con su sonido.'), pairs: [{ a: 'ن', b: 'n' }, { a: 'ر', b: 'r' }, { a: 'م', b: 'm' }, { a: 'ك', b: 'k' }], answer: [0, 1, 2, 3], explanation: T('Cada una de estas cuatro letras tiene un solo sonido, y la transcripción usa un solo signo para él.') },
   ],
 };

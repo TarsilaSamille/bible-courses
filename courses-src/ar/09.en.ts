@@ -2,108 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  title: T('Weak verbs'),
-  subtitle: T('Roots with و, ي, or ا'),
-  section: T('The verb'),
-  body: C(`## What makes a root weak
+  title: T('The three cases of the noun'),
+  subtitle: T('النُّورُ، النُّورَ، النُّورِ'),
+  section: T('Noun and sentence'),
+  bibleRef: ['GEN.1.4-5', 'JHN.1.5'],
+  body: C(`The last vowel of the noun shows its role in the sentence. This is called case, and there are three.
 
-A strong root has three consonants. A weak root has {و} or {ي} as medial or final consonant, and that changes the shape of the paradigm: one of the consonants disappears in some tenses and reappears in others. Recognising the class from the paradigm is safer than guessing from the root.
+## Ending u: the one who acts
 
-## The hollow root
+The nominative ends in u. It is the case of the subject and, in the verbless sentence, also of what is said about it: {النُّورُ} (an-nūru) "the light", when it acts.
 
-{ق-و-ل} is hollow because the medial {و} disappears: in the perfect it becomes {قَالَ}, in the future {سَيَقُولُ}. The {و} reappears exactly where the root needs support and vanishes where the ending already carries the vowel. Compare {يَقُولُ} with {قَالَ} and the pattern is plain.
+## Ending a: what receives the action
 
-## The defective root
+The accusative ends in a. It is the case of the object: in {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) "God saw the light", the light is what is seen. It is also the case of what follows {كَانَ}, and of many expressions of time.
 
-{د-ع-و} ends in {و} and the forms accordingly appear as {دَعَا} or {يَدْعُو} — the last letter carries the weight. In {نَسِيَ} and {يَنْسَى} the same happens with {ي}. The {ا} of the perfect replaces the weak consonant.
+## Ending i: after a preposition
 
-## The assimilated root
+The genitive ends in i. It comes after a preposition, such as {فِي} (fī) "in" or {بَيْنَ} (bayna) "between": {بَيْنَ النُّورِ} (bayna n-nūri) "between the light". It also comes after another noun, in the sense of "of", the subject of the next lesson.
 
-{و-ج-د} is assimilated: the initial {و} appears in the perfect, as in {وَجَدَ} "he found", but not in the imperfect, {يَجِدُ}. The root loses a letter at both ends, which makes it an intermediate case between strong and weak.
+## With and without the article
 
-## Reading criterion
+With the article the vowel is single. Without it, the vowel comes with n: {كِتَابٌ} (kitābun), {كِتَابًا} (kitāban), {كِتَابٍ} (kitābin). In the accusative with n a supporting alif is written, except after {ة} and {اء}: {كَلِمَةً} (kalimatan), {مَسَاءً} (masāʾan).
 
-When you see a verb with fewer than three consonants, do not write it off as defective. List the forms you know and look for which consonant comes back in each tense — the pattern reveals the underlying root and its meaning.`),
+## In pause
+
+At the end of a sentence, in speech, the short vowel and the n of un and in usually drop. The printed text shows them all the same.`),
   vocab: [
-    V('قَالَ', 'قال', 'said'),
-    V('يَقُولُ', 'قال', 'says'),
-    V('قِيلَ', 'قال', 'was said'),
-    V('بَاعَ', 'باع', 'sold'),
-    V('يَبِيعُ', 'باع', 'sells'),
-    V('دَعَا', 'دعا', 'called'),
-    V('يَدْعُو', 'دعا', 'calls'),
-    V('وَجَدَ', 'وجد', 'found'),
-    V('يَجِدُ', 'وجد', 'finds'),
-    V('نَسِيَ', 'نسي', 'forgot'),
-    V('يَنْسَى', 'نسي', 'forgets'),
-    V('خَافَ', 'خاف', 'feared'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which root produces {قَالَ} and {يَقُولُ}?'),
-    options: [T('q-w-l'), T('d-ʿ-w'), T('w-j-d'), T('n-s-y')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the imperfect of {بَاعَ}: ___ (he sells).'),
-      answer: 'يَبِيعُ',
-      hint: T('It is a hollow root.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match root and class.'),
-      pairs: [
-        { a: T('q-w-l'), b: T('hollow') },
-        { a: T('d-ʿ-w'), b: T('defective') },
-        { a: T('w-j-d'), b: T('assimilated') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'choose',
-      prompt: T('What is absent in {يَجِدُ}?'),
-      options: [T('the initial root {و}'), T('the medial {ا}'), T('the article'), T('the plural')],
-      answer: 0,
-    },
+    V('نَهَار', 'نهار', '(nahār) daytime'),
+    V('فَصَلَ', 'فصل', '(faṣala) he separated'),
+    V('بَيْنَ', 'بين', '(bayna) between'),
+    V('حَسَن', 'حسن', '(ḥasan) good, fine'),
+    V('قَرَأَ', 'قرأ', '(qaraʾa) he read'),
+    V('دَعَا', 'دعا', '(daʿā) he called'),
+    V('وَجْه', 'وجه', '(wajh) face'),
+    V('مَسَاء', 'مساء', '(masāʾ) evening'),
+    V('صَبَاح', 'صباح', '(ṣabāḥ) morning'),
+    V('مَدِينَة', 'مدينة', '(madīna) city'),
   ],
   rules: [
-    { n: '1', text: T('In hollow verbs, perfect {ا} corresponds to imperfect {و} or {ي}.') },
-    {
-      n: '2',
-      text: T('In defective verbs, the final root letter is {و} or {ي}; compare {دَعَا} and {يَدْعُو}.'),
-    },
-    {
-      n: '3',
-      text: T(
-        'A form is secure only when enough of the paradigm is known; do not force a root from one word.',
-      ),
-    },
+    { n: '1', text: T('u: subject. a: object. i: after a preposition or another noun.') },
+    { n: '2', text: T('With the article: u, a, i. Without it: un, an, in.') },
+    { n: '3', text: T('The accusative with n takes a written alif: {كِتَابًا}.') },
   ],
   notes: [
-    {
-      label: T('Root'),
-      text: T(
-        'One root can yield a verbal noun, participle, and passive: {قَالَ} → {قَوْل} → {قَائِل} → {مَقُول}.',
-      ),
-    },
+    { label: T('Nouns outside the chart'), text: T('Personal names like {مَرْيَمُ} (maryamu) take no n and have just two forms: {مَرْيَمُ} and {مَرْيَمَ} (maryama). And the feminine plural in {-āt} uses i in the accusative as well: {السَّمَاوَاتِ} (as-samāwāti) "the heavens", object in Genesis 1:1.') },
   ],
   examples: [
-    { text: 'قَالَ الرَّبُّ', gloss: T('the Lord said') },
-    { text: 'وَتَدْعُو اسْمَهُ يَسُوعَ', gloss: T('you shall call his name Jesus') },
-    { text: 'لَا تَخَفْ', gloss: T('do not fear') },
+    { text: 'وَرَأَى اللهُ النُّورَ أَنَّهُ حَسَنٌ', translit: 'wa-raʾā llāhu n-nūra annahu ḥasanun', gloss: T('And God saw that the light was good.') },
+    { text: 'وَفَصَلَ اللهُ بَيْنَ النُّورِ وَالظُّلْمَةِ', translit: 'wa-faṣala llāhu bayna n-nūri wa-ẓ-ẓulmati', gloss: T('And God separated the light from the darkness.') },
+    { text: 'وَدَعَا اللهُ النُّورَ نَهَارًا', translit: 'wa-daʿā llāhu n-nūra nahāran', gloss: T('And God called the light day.') },
   ],
   tables: [
-    {
-      caption: T('Selected paradigms'),
-      head: [T('Type'), T('Root'), T('Perfect'), T('Imperfect')],
-      rows: [
-        ['oca', 'ق-و-ل', 'قَالَ', 'يَقُولُ'],
-        ['oca', 'ب-ا-ع', 'بَاعَ', 'يَبِيعُ'],
-        ['defectiva', 'د-ع-و', 'دَعَا', 'يَدْعُو'],
-        ['assimilada', 'و-ج-د', 'وَجَدَ', 'يَجِدُ'],
-      ],
-    },
+    { caption: T('The cases of {كِتَاب}'), head: [T('Case'), T('With the article'), T('Without it'), T('Role')], rows: [[T('nominative'), 'الْكِتَابُ (al-kitābu)', 'كِتَابٌ (kitābun)', T('subject')], [T('accusative'), 'الْكِتَابَ (al-kitāba)', 'كِتَابًا (kitāban)', T('object')], [T('genitive'), 'الْكِتَابِ (al-kitābi)', 'كِتَابٍ (kitābin)', T('after a preposition or noun')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('In {رَأَى اللهُ النُّورَ}, what is the role of {النُّورَ}?'), options: [T('object'), T('subject'), T('after a preposition')], answer: 0, explanation: T('The ending a marks the object. The subject is {اللهُ}, ending in u.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: {قَرَأْتُ ___} ("I read a book")'), answer: 'كتابا', hint: T('Object without the article: do not forget the supporting letter at the end.'), explanation: T('The indefinite object ends in {-an}, written with alif: {كِتَابًا}.') },
+    { kind: 'choose', prompt: T('Which is right for "in the house"?'), options: [T('فِي الْبَيْتِ'), T('فِي الْبَيْتُ'), T('فِي الْبَيْتَ')], answer: 0, explanation: T('After a preposition the noun goes into the genitive, ending in i.') },
+    { kind: 'match', prompt: T('Match the form with the role.'), pairs: [{ a: 'الْمَلِكُ', b: T('the king, subject') }, { a: 'الْمَلِكَ', b: T('the king, object') }, { a: 'مَلِكًا', b: T('a king, object') }, { a: 'مِنَ الْمَلِكِ', b: T('from the king') }], answer: [0, 1, 2, 3], explanation: T('The article says whether it is "the" or "a"; the final vowel says the role.') },
   ],
 };

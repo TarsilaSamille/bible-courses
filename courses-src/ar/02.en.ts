@@ -2,107 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 2,
-  title: T('The article and gender'),
-  subtitle: T('ال: the sun and the moon'),
-  section: T('The noun'),
-  body: C(`## The definite article
+  title: T('Vowels and the other signs'),
+  subtitle: T('بَ، بُ، بِ، بْ، بّ'),
+  section: T('Letters and sounds'),
+  bibleRef: ['GEN.1.3', 'PSA.23.1'],
+  body: C(`Arabic letters are mostly consonants. Short vowels are small signs above or below the letter. Printed Bibles usually have them all; newspapers and novels hardly use them.
 
-The article {ال} — the equivalent of the Portuguese "o" — marks definiteness: {الكِتَاب} is "the book", the book already known. It joins the noun and may assimilate its initial consonant: after {ال} a {د} becomes {ذ}, a {ت} becomes {ط}, and a {ر} or {ز} take {ش}. Compare {الْمَلِك} and {الْمَلِكَة}: the change of theme plus {ة} is the other mechanism, gender.
+## The three vowels
 
-## Gender
+A stroke above is a (fatḥa): {بَ} (ba). A stroke below is i (kasra): {بِ} (bi). A small curl above is u (ḍamma): {بُ} (bu). The vowel is read after the letter that carries it.
 
-Gender is not free: {الْمَلِك} is masculine and {الْمَلِكَة} feminine, {ابْن} and {ابْنَة} likewise. The feminine is usually formed with {ة}, the masculine plural with {ونَ} ({مُؤْمِنُونَ}) against the feminine {ات} ({كَلِمَات}). Gender governs the agreement of every adjective and participle, so getting gender wrong breaks the whole clause, not just one word.
+The sign changes the word. With the same letters we have {كَتَبَ} (kataba) "he wrote", {كُتِبَ} (kutiba) "it was written" and {كُتُب} (kutub) "books".
 
-## Singular, plural and counting
+## Long vowels
 
-The noun always appears in definite form. The plural {كَلِمَات} is commoner than the dual, which Arabic treats as its own category: {كَلِمَتَانِ} means "two words" and is the plural furthest from the singular.
+Sign plus letter gives a long vowel: {بَا} (bā), {بِي} (bī), {بُو} (bū). The long one lasts about twice as long. At the end of a word, ā is sometimes written {ى}: {إِلَى} (ilā) "to, towards".
 
-## Reading criterion
+## No vowel, and a doubled letter
 
-Whenever you meet {ال} in a verse, ask whether it is the article or part of the root. In {الله} and {الْحَيَاة} it is stuck to the word; separating article from root changes the sense.`),
+A small circle (sukūn) says that the letter has no vowel: {بْ}. This is how diphthongs arise: {بَيْت} (bayt) "house", {يَوْم} (yawm) "day". The sign {ّ} (shadda) doubles the letter: {رَبّ} (rabb) "lord".
+
+## Ending with n
+
+Two equal signs at the end of a word are read with n: {ـٌ} (un), {ـً} (an), {ـٍ} (in). {كِتَابٌ} (kitābun) is "a book".`),
   vocab: [
-    V('الكِتَاب', 'كتاب', 'the book'),
-    V('النُّور', 'نور', 'the light'),
-    V('الشَّمْس', 'شمس', 'the sun'),
-    V('القَمَر', 'قمر', 'the moon'),
-    V('الْمَلِك', 'ملك', 'the king'),
-    V('الْمَلِكَة', 'ملكة', 'the queen'),
-    V('ابْن', 'ابن', 'son'),
-    V('ابْنَة', 'ابنة', 'daughter'),
-    V('كَلِمَة', 'كلمة', 'word'),
-    V('كَلِمَات', 'كلمة', 'words'),
-    V('مُؤْمِن', 'مؤمن', 'believer'),
-    V('مُؤْمِنُونَ', 'مؤمن', 'believers'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('How is {الشَّمْس} pronounced?'),
-    options: [T('al-shams'), T('ash-shams'), T('shams-al'), T('a-shams without the article')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'match',
-      prompt: T('Match noun and gender.'),
-      pairs: [
-        { a: T('king'), b: T('masc.') },
-        { a: T('queen'), b: T('fem.') },
-        { a: T('daughter'), b: T('fem.') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Plural of {كَلِمَة}.'),
-      answer: 'كَلِمَات',
-      hint: T('Use the -{ات} plural.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which word begins with a sun letter?'),
-      options: [T('the moon'), T('the sun'), T('the book'), T('life')],
-      answer: 1,
-    },
+    V('كَتَبَ', 'كتب', '(kataba) he wrote'),
+    V('كُتُب', 'كتاب', '(kutub) books'),
+    V('إِلَى', 'إلى', '(ilā) to, towards'),
+    V('فِي', 'في', '(fī) in'),
+    V('مَنْ', 'من', '(man) who'),
+    V('مِنْ', 'من', '(min) from'),
+    V('قَالَ', 'قال', '(qāla) he said'),
+    V('كَانَ', 'كان', '(kāna) he was'),
+    V('شَيْء', 'شيء', '(shayʾ) thing'),
+    V('لَيْل', 'ليل', '(layl) night'),
   ],
   rules: [
-    { n: '1', text: T('The definite article is {ال}: {كِتَاب} → {الكِتَاب}.') },
-    { n: '2', text: T('After a sun letter, pronounce {ال} as a- and omit {ل}.') },
-    {
-      n: '3',
-      text: T('Lexical feminine commonly ends in {ـة}; the regular {ـات} plural is a strong clue.'),
-    },
+    { n: '1', text: T('Stroke above: a. Stroke below: i. Curl above: u.') },
+    { n: '2', text: T('A long vowel joins the sign and a letter: {ا}, {و} or {ي}.') },
+    { n: '3', text: T('A double sign at the end of a word adds n: un, an, in.') },
   ],
   notes: [
-    {
-      label: T('Careful'),
-      text: T(
-        'Assimilation is phonetic, not orthographic: the initial lām remains written but is not heard.',
-      ),
-    },
+    { label: T('Reading without signs'), text: T('Without the signs, {من} can be {مَنْ} (man) "who" or {مِنْ} (min) "from". The reader decides from the context. That is why it pays to learn each word with its vowels.') },
   ],
   examples: [
-    { text: 'الشَّمْس', gloss: T('aš-šams — the sun') },
-    { text: 'القَمَر', gloss: T('al-qamar — the moon') },
-    { text: 'كَلِمَات', gloss: T('kalimāt — words') },
+    { text: 'وَقَالَ اللهُ: «لِيَكُنْ نُورٌ»', translit: 'wa-qāla llāhu: li-yakun nūrun', gloss: T('And God said, "Let there be light".') },
+    { text: 'الرَّبُّ رَاعِيَّ', translit: 'ar-rabbu rāʿiyya', gloss: T('The Lord is my shepherd.') },
+    { text: 'كَانَ فِي الْعَالَمِ', translit: 'kāna fī l-ʿālami', gloss: T('He was in the world.') },
   ],
   tables: [
-    {
-      caption: T('Sun and moon letters'),
-      head: [T('Type'), T('Letters'), T('Initial pronunciation')],
-      rows: [
-        ['solares', 'ت ث د ذ ر ز س ش ص ض ط ظ ل ن', 'aš-šams: no se oye l'],
-        ['lunares', 'remaining connected letters', 'al-qamar: se oye l'],
-      ],
-    },
-    {
-      caption: T('Gender and plural'),
-      head: [T('Category'), T('Singular'), T('Plural')],
-      rows: [
-        ['masculino', 'مَلِك m.', 'مُلُوك'],
-        ['feminino -ة', 'مَلِكَة', 'مَلِكَات'],
-        ['masculino humano regular', 'مُؤْمِن', 'مُؤْمِنُونَ'],
-        ['feminino -ة', 'سَمَاء', 'سَمَاوَات'],
-      ],
-    },
+    { caption: T('The signs on {ب}'), head: [T('Sign'), T('Name'), T('Reading')], rows: [['بَ', 'fatḥa', 'ba'], ['بِ', 'kasra', 'bi'], ['بُ', 'ḍamma', 'bu'], ['بَا', 'fatḥa + alif', 'bā'], ['بِي', 'kasra + yāʾ', 'bī'], ['بُو', 'ḍamma + wāw', 'bū'], ['بْ', 'sukūn', 'b'], ['بَّ', 'shadda + fatḥa', 'bba'], ['بٌ، بًا، بٍ', 'tanwīn', 'bun, ban, bin']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you read {كُتُب}?'), options: [T('kataba'), T('kitāb'), T('kutub')], answer: 2, explanation: T('The first two letters carry the curl for u.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write yawm ("day") in Arabic: ___'), answer: 'يوم', hint: T('The signs are not required; write just the letters.'), explanation: T('The diphthong aw is written with the letter wāw without a vowel: {يَوْم}.') },
+    { kind: 'choose', prompt: T('Which sign shows that the letter has no vowel?'), options: [T('بُ'), T('بِ'), T('بْ')], answer: 2, explanation: T('The small circle is called sukūn, "rest".') },
+    { kind: 'match', prompt: T('Match the Arabic with its reading.'), pairs: [{ a: 'بَ', b: 'ba' }, { a: 'بُو', b: 'bū' }, { a: 'بِ', b: 'bi' }, { a: 'بٌ', b: 'bun' }], answer: [0, 1, 2, 3], explanation: T('The sign gives the vowel, the letter after it makes it long, and the double sign adds n.') },
   ],
 };

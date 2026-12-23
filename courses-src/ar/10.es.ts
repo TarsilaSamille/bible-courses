@@ -2,106 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 10,
-  title: T('Participios y sustantivos verbales'),
-  subtitle: T('كَاتِب، مَكْتُوب، كِتَابَة'),
-  section: T('El verbo'),
-  body: C(`## Tres derivados, tres funciones
+  title: T('«La casa del Señor»: dos nombres juntos'),
+  subtitle: T('بَيْتُ الرَّبِّ، كِتَابِي'),
+  section: T('El nombre y la frase'),
+  bibleRef: ['GEN.1.2', 'JHN.6.35', 'PSA.119.105', 'JHN.17.17'],
+  body: C(`Para decir «de», el árabe pone dos nombres uno al lado del otro: {بَيْتُ الرَّبِّ} (baytu r-rabbi) «la casa del Señor». Los gramáticos llaman a esto iḍāfa, «unión».
 
-La raíz {ك-ت-ب} produce formas nominales que se distinguen por la vocalización y no por el sentido bruto. {كَاتِب} lleva vocal larga y es el **participio activo**: «quien escribe». {مَكْتُوب} empieza por {م} y es el **participio pasivo**: «lo que fue escrito». {كِتَابَة} termina en {ة} y es el **nombre verbal**: «la escritura», sin agente ni paciente definido.
+## Tres reglas
 
-## Si el participio describe o nombra
+El primer nombre no lleva artículo ni n final. El segundo va en genitivo, con final i. Y es el segundo el que decide si el conjunto es definido: {كِتَابُ مَلِكٍ} (kitābu malikin) «un libro de un rey», pero {مَلِكُ الْأَرْضِ} (maliku l-arḍi) «el rey de la tierra».
 
-{كَاتِب} seguido de artículo y concordancia funciona como sustantivo: {الكَاتِبُ} es «el escriba». Seguido de un sustantivo, funciona como adjetivo: {كَاتِبٌ عَالِمٌ} es «escriba sabio». Lo mismo vale para {مَكْتُوب} en {كَلِمَةٌ مَكْتُوبَةٌ} y para {عِلْمٌ عَمِيقٌ}.
+El primer nombre cambia de caso según la frase: u, a o i. Nada puede entrar entre los dos, ni siquiera un adjetivo.
 
-## El tiempo que el participio no tiene
+La cadena puede crecer: {بَابُ بَيْتِ الْمَلِكِ} (bābu bayti l-maliki) «la puerta de la casa del rey».
 
-El participio no tiene tiempo propio: decir {مَكْتُوب} no afirma ni que la escritura ocurrió ni que ocurrirá. El tiempo viene del verbo que lo acompaña, si lo hay. Una traducción que convierte un participio en pasado o en futuro añade algo que el árabe no dijo.
+## Mi, tu, su
 
-## Criterio de lectura
+El poseedor puede ser un pronombre pegado al nombre: {كِتَابِي} (kitābī) «mi libro», {كِتَابُكَ} (kitābuka) «tu libro», {كِتَابُهُ} (kitābuhu) «el libro de él». El final {-ī} «mi» absorbe la vocal del caso. Después de i, {-hu} suena {-hi}: {فِي بَيْتِهِ} (fī baytihi) «en su casa».
 
-Identifica la vocalización del derivado: {ـاتِب} activo, {مَـتُوب} pasivo, {ـتَابَة} nombre verbal. Después comprueba si hay artículo: con artículo nombra, sin él describe. Esa comprobación decide la traducción en 1 Corintios y en los Salmos.`),
+La letra {ة} pasa a {ت} ante el pronombre: {كَلِمَة} (kalima), {كَلِمَتُهُ} (kalimatuhu) «su palabra».
+
+## Padre y hermano
+
+{أَب} (ab) «padre» y {أَخ} (akh) «hermano» alargan la vocal del caso en esta unión: {أَبُو} (abū), {أَبَا} (abā), {أَبِي} (abī). Por eso el Padrenuestro empieza con {أَبَانَا} (abānā).`),
   vocab: [
-    V('كَاتِب', 'كتب', 'escritor'),
-    V('مَكْتُوب', 'كتب', 'escrito'),
-    V('كِتَابَة', 'كتب', 'escritura'),
-    V('عَالِم', 'علم', 'sabio; conocedor'),
-    V('حَافِظ', 'حفظ', 'guardián'),
-    V('مَحْبُوب', 'حب', 'amado'),
-    V('مُبَارَك', 'بارك', 'bendito'),
-    V('إِيمَان', 'آمن', 'fe'),
-    V('عِلْم', 'علم', 'conocimiento'),
-    V('حَمْد', 'حمد', 'alabanza'),
-    V('طُوبَى', 'طوبى', 'bienaventuranza'),
-    V('آمَنُوا', 'آمن', 'creyeron'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es el participio activo de {كتب}?'),
-    options: [T('escrito'), T('escritor'), T('escritura'), T('libro')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'match',
-      prompt: T('Relaciona forma y función.'),
-      pairs: [
-        { a: T('escritor'), b: T('participio activo') },
-        { a: T('escrito'), b: T('participio pasivo') },
-        { a: T('escritura'), b: T('sustantivo verbal') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa {ال___}: {الْحَمْدُ} significa «la alabanza».'),
-      answer: 'حَمْدُ',
-      hint: T('Es el sustantivo verbal de alabar.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En {رَحْمَةُ اللهِ}, ¿qué palabra es regida?'),
-      options: [T('misericordia'), T('Dios'), T('tuvo misericordia'), T('Dios acusativo')],
-      answer: 1,
-    },
+    V('رَبّ', 'رب', '(rabb) señor'),
+    V('أَخ', 'أخ', '(akh) hermano'),
+    V('سِرَاج', 'سراج', '(sirāj) lámpara'),
+    V('رِجْل', 'رجل', '(rijl) pie'),
+    V('كَلَام', 'كلام', '(kalām) palabras, habla'),
+    V('سَبِيل', 'سبيل', '(sabīl) camino'),
+    V('اسْم', 'اسم', '(ism) nombre'),
+    V('مَلَكُوت', 'ملكوت', '(malakūt) reino'),
+    V('مَجْد', 'مجد', '(majd) gloria'),
+    V('حَقّ', 'حق', '(ḥaqq) verdad'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El participio activo indica actividad presente; el pasivo indica resultado o estado resultante.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'El sustantivo verbal nombra el evento abstracto y puede regir objeto como el verbo de origen.',
-      ),
-    },
-    { n: '3', text: T('El prefijo {لِ} transforma «misericordia» en «tener misericordia».') },
+    { n: '1', text: T('Primer nombre: sin artículo y sin n. Segundo nombre: genitivo.') },
+    { n: '2', text: T('El segundo nombre decide si el conjunto es definido.') },
+    { n: '3', text: T('Con pronombre, {ة} pasa a {ت}: {كَلِمَة}, {كَلِمَتُهُ}.') },
   ],
   notes: [
-    {
-      label: T('Nota'),
-      text: T(
-        'No todo sustantivo verbal pertenece rigurosamente a una sola forma; las etiquetas didácticas simplifican el sistema.',
-      ),
-    },
+    { label: T('Posesivo y artículo no combinan'), text: T('{كِتَابِي} ya es definido, y por eso no recibe {ال}. Funciona como en español: «mi libro», no «el mi libro».') },
   ],
   examples: [
-    { text: 'كَاتِبٌ جَدِيدٌ', gloss: T('un escritor nuevo') },
-    { text: 'كِتَابَةٌ مُبْدَعَةٌ', gloss: T('una escritura creativa') },
-    { text: 'الْحَمْدُ لِلَّهِ', gloss: T('la alabanza es a Dios') },
+    { text: 'وَرُوحُ اللهِ يَرِفُّ عَلَى وَجْهِ الْمِيَاهِ', translit: 'wa-rūḥu llāhi yariffu ʿalā wajhi l-miyāhi', gloss: T('Y el Espíritu de Dios se movía sobre la faz de las aguas.') },
+    { text: 'سِرَاجٌ لِرِجْلِي كَلَامُكَ وَنُورٌ لِسَبِيلِي', translit: 'sirājun li-rijlī kalāmuka wa-nūrun li-sabīlī', gloss: T('Lámpara es a mi pie tu palabra, y luz para mi camino.') },
+    { text: 'أَنَا هُوَ خُبْزُ الْحَيَاةِ', translit: 'anā huwa khubzu l-ḥayāti', gloss: T('Yo soy el pan de vida.') },
   ],
   tables: [
-    {
-      caption: T('Derivados de كتب'),
-      head: [T('Categoría'), T('Patrón'), T('Resultado')],
-      rows: [
-        ['particípio ativo', 'فَاعِل', 'كَاتِب: quem escreve'],
-        ['particípio passivo', 'مَفْعُول', 'مَكْتُوب: que foi escrito'],
-        ['nome verbal', 'مَفْعَالَة / مَفْعِل', 'كِتَابَة: ato de escrever'],
-        ['nome verbal', 'فِعْلَة', 'صَلَاة: oração'],
-      ],
-    },
+    { caption: T('Los pronombres pegados'), head: [T('Dueño'), T('Final'), T('Ejemplo')], rows: [[T('yo'), '{-ī}', 'كِتَابِي (kitābī)'], [T('tú (hombre)'), '{-ka}', 'كِتَابُكَ (kitābuka)'], [T('tú (mujer)'), '{-ki}', 'كِتَابُكِ (kitābuki)'], [T('él'), '{-hu}', 'كِتَابُهُ (kitābuhu)'], [T('ella'), '{-hā}', 'كِتَابُهَا (kitābuhā)'], [T('nosotros'), '{-nā}', 'كِتَابُنَا (kitābunā)'], [T('vosotros'), '{-kum}', 'كِتَابُكُمْ (kitābukum)'], [T('ellos'), '{-hum}', 'كِتَابُهُمْ (kitābuhum)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cómo se dice «el espíritu de Dios»?'), options: [T('الرُّوحُ اللهِ'), T('رُوحُ اللهِ'), T('رُوحٌ اللهُ')], answer: 1, explanation: T('El primer nombre no lleva artículo ni n, y el segundo termina en i.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe «mi palabra», a partir de {كَلِمَة}: ___'), answer: 'كلمتي', hint: T('La letra final del femenino cambia ante el pronombre.'), explanation: T('{ة} pasa a {ت} y recibe {-ī}: {كَلِمَتِي}.') },
+    { kind: 'choose', prompt: T('¿Por qué {بَيْتُ الرَّبِّ} quiere decir «la casa» y no «una casa»?'), options: [T('El primer nombre termina en u'), T('El segundo nombre es definido'), T('El segundo nombre termina en i')], answer: 1, explanation: T('Decide el segundo nombre: {الرَّبِّ} tiene artículo, y todo el conjunto queda definido.') },
+    { kind: 'match', prompt: T('Une el posesivo con el dueño.'), pairs: [{ a: 'كِتَابُنَا', b: T('nosotros') }, { a: 'كِتَابُهُ', b: T('él') }, { a: 'كِتَابُهَا', b: T('ella') }, { a: 'كِتَابُكُمْ', b: T('vosotros') }], answer: [0, 1, 2, 3], explanation: T('El pronombre pegado dice de quién es el libro.') },
   ],
 };

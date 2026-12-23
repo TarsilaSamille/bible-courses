@@ -2,172 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 27,
-  title: T('As três vozes do verbo'),
-  subtitle: T('فَعَلَ، يَفْعَلُ، سَيَفْعَلُ'),
-  section: T('O verbo'),
-  body: C(`## Três vozes, não três tempos
+  title: T('«Que», «quem» e as perguntas'),
+  subtitle: T('الَّذِي، مَنْ، هَلْ، أَيْنَ'),
+  section: T('As palavras pequenas'),
+  bibleRef: ['GEN.3.9', 'JHN.18.38', 'JHN.21.16', 'JHN.20.2', 'PHP.4.13'],
+  body: C(`Para juntar uma descrição a um nome, o árabe usa uma palavra que concorda com ele.
 
-O verbo árabe tem três formas principais, e o que elas marcam não é tempo: é aspecto. **O perfeito apresenta o evento como inteiro; o imperfeito, como em curso; o futuro, como por vir.**
+## {الَّذِي} e companhia
 
-{كَتَبَ} é perfeito e significa "escreveu", mas também pode significar "escreveu e acabou": operfecto dobra o efeito. {يَكْتُبُ} é imperfeito e significa "escreve", no sentido de o processo estar em curso, e é a forma que o português traduziria por presente ou por futuro, conforme o contexto. {سَيَكْتُبُ} é futuro e se reconhece pelo prefixo {سَـ} colado ao imperfeito.
+{الَّذِي} (alladhī) é «que, o qual» para um masculino, {الَّتِي} (allatī) para um feminino, {الَّذِينَ} (alladhīna) para vários homens. {الرَّجُلُ الَّذِي جَاءَ} (ar-rajulu lladhī jāʾa) «o homem que veio».
 
-A consequência para a leitura é séria. Quem traduz {كَتَبَ} por "escrevia" errou; quem traduz {يَكْتُبُ} por "escreveu" errou; e quem traduz {يَكْتُبُ} por "escreve" acertou sem saber por quê, porque acertou a aspecto e não a tempo.
+Quando acompanha um nome, esse nome é definido. Sozinha, quer dizer «aquele que», como em João 15:5. Com nome indefinido, a frase vem direto: {رَجُلٌ جَاءَ} (rajulun jāʾa) «um homem que veio».
 
-## O passado tem três vogais, e isso é o segredo
+## O pronome que volta
 
-O perfeito não tem uma só forma de vogalizar. {كَتَبَ} é {فَعَلَ}, com {a} no primeiro e na última posição. {عِلِمَ} é {فَعِلَ}, com {i} na primeira e {a} na última. {نَصَرَ} é {فَعُلَ}, com {u} na primeira e {a} na última.
+Se o nome é o objeto da frase que vem depois, um pronome costuma lembrá-lo: {الْكِتَابُ الَّذِي كَتَبْتُهُ} (al-kitābu lladhī katabtuhu) «o livro que escrevi», palavra por palavra «o livro que o escrevi».
 
-Essas três vogais não são acaso. Elas **classificam a raiz**, e a classificação decide quais preposições o verbo aceita e como o nome verbal dele é formado. Um verbo da classe {فَعِلَ} tende a reger {بِـ} ou {لِـ}; um da classe {فَعُلَ} tende a reger {لِـ}; e os da classe {فَعَلَ}, que são a maioria, quase não usam partícula nenhuma. {كَتَبَ} não usa partícula, {عِلِمَ} usa {بِـ}, {نَصَرَ} usa {لِـ}.
+## {مَنْ} e {مَا}
 
-O nome verbal segue a mesma lógica: {مَفْعَل} para {فَعَلَ}, {مَفْعِلَة} para {فَعِلَ} e {فَعُلْ}. {عِلْم} vem de {عِلِمَ} e {نَظَرٌ} vem de {نَصَرَ}. Quem conhece a classe vocal da raiz sabe o nome verbal antes de abrir o dicionário.
+{مَنْ} (man) é «quem, aquele que»; {مَا} (mā) é «o que, aquilo que». Servem para ligar e para perguntar.
 
-## A forma curta
+## Perguntar
 
-E há uma quarta forma que aparece mais do que as outras três, e que ninguém teachingxlhes é uma forma conjugada. É o imperfeito ou o jussivo sem os sufixos de pessoa.
+Pergunta de sim ou não começa com {هَلْ} (hal) ou com {أَ} (a) colado: {هَلْ تُحِبُّنِي؟} (hal tuḥibbunī?), {أَتُحِبُّنِي؟} (a-tuḥibbunī?) «amas-me?». A ordem das palavras não muda.
 
-{اُكْتُبْ} é o comando. {أَنْ يُكْتَبَ} é "que se escreva". {لَنْ يُهْلِكَ} é "não será destruído". Em todos os três a pessoa desaparece, e a ausência é a informação: quem não flexiona não está julgando a pessoa, está afirmando algo em geral.
-
-É por isso que ditos e sentenças usam essa forma. Um provérbio que diz "o homem escreve" não flexiona porque o proverbio não conta pessoas, e é a forma curta que resolve isso sem precisar de pronome.
-
-A origem histórica da forma curta é o final {ا} do perfeito, que caiu ao longo do tempo: {فَعَلَ} virou {فَعَلْ} virou {فَعَل}. Quem lê um texto antigo encontra as duas coisas no mesmo manuscrito, e a flexão do sufixo é o que diz qual das duas está em uso.
-
-## Critério de leitura
-
-Em {وَقَالَ اللهُ: لِيَكُنْ نُورٌ، فَكَانَ نُورٌ} há três vozes em uma frase. {وَقَالَ} é perfeito e narra uma ação concluída. {لِيَكُنْ} é jussivo precedido de {لِـ}, e o {لِـ} aqui não é posse nem destino: é finalidade, "para que haja". {فَكَانَ} é perfeito de novo, e repete o evento como resultado.
-
-Uma frase de cinco palavras que contém duas vozes e uma finalidade, e a tradução que escreve "disse Deus: haja luz, e houve luz" acerta as três porque leu as formas e não as traduções anteriores.`),
+Outras perguntas: {مَاذَا} (mādhā) «o quê?», {لِمَاذَا} (li-mādhā) «por quê?», {أَيْنَ} (ayna) «onde?», {مَتَى} (matā) «quando?», {كَيْفَ} (kayfa) «como?». O ponto de interrogação é virado: {؟}.`),
   vocab: [
-    V('كَتَبَ', 'كتب', 'escreveu'),
-    V('يَكْتُبُ', 'كتب', 'escreve'),
-    V('سَيَكْتُبُ', 'كتب', 'escreverá'),
-    V('اُكْتُبْ', 'كتب', 'escreve!'),
-    V('عِلِمَ', 'علم', 'soube; aprendeu'),
-    V('نَصَرَ', 'نصر', 'olhou'),
-    V('وَقَالَ', 'قال', 'disse'),
-    V('لِيَكُنْ', 'كان', 'que haja; que seja'),
-    V('نُورٌ', 'نور', 'luz'),
-    V('فَعَلَ', 'فعل', 'o molde do perfeito'),
-    V('مَفْعَل', 'فعل', 'o molde do nome verbal'),
-    V('مَفْعِلَة', 'فعل', 'o molde do nome verbal'),
-    V('مَفْعُولَة', 'فعل', 'o molde do nome verbal'),
-    V('كَانَ', 'كان', 'era; esteve'),
-    V('يَفْعَلُ', 'فعل', 'o molde do imperfeito'),
-    V('سَـ', 'س', 'prefixo do futuro'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual é a forma do futuro?'),
-    options: [T('كَتَبَ'), T('يَكْتُبُ'), T('سَيَكْتُبُ'), T('اُكْتُبْ')],
-    answer: 2,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete o molde do perfeito da classe i: {عِلِمَ} segue ___ـِعِلَ.'),
-      answer: 'فَ',
-      hint: T('É o molde {فَعِلَ}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Associe molde e exemplo.'),
-      pairs: [
-        { a: T('فَعَلَ'), b: T('كَتَبَ') },
-        { a: T('فَعِلَ'), b: T('عِلِمَ') },
-        { a: T('فَعُلَ'), b: T('نَصَرَ') },
-        { a: T('فَعَلْ'), b: T('اُكْتُبْ') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('O que a forma curta descarta?'),
-      options: [T('A pessoa'), T('A raiz'), T('O passado'), T('A vogal')],
-      answer: 0,
-    },
-    {
-      kind: 'choose',
-      prompt: T('Em {لِيَكُنْ نُورٌ}, que uso tem {لِـ}?'),
-      options: [T('Posse'), T('Destino'), T('Finalidade'), T('Origem')],
-      answer: 2,
-    },
+    V('الَّذِي', 'الذي', '(alladhī) que, o qual'),
+    V('الَّتِي', 'التي', '(allatī) que, a qual'),
+    V('مَنْ', 'من', '(man) quem'),
+    V('مَاذَا', 'ماذا', '(mādhā) o quê?'),
+    V('هَلْ', 'هل', '(hal) (abre pergunta de sim ou não)'),
+    V('أَيْنَ', 'أين', '(ayna) onde?'),
+    V('مَتَى', 'متى', '(matā) quando?'),
+    V('كَيْفَ', 'كيف', '(kayfa) como?'),
+    V('أَحَبَّ', 'أحب', '(aḥabba) amou'),
+    V('قَوَّى', 'قوى', '(qawwā) fortaleceu'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('**O árabe tem três vozes, não três tempos: perfeito, imperfeito e futuro.**'),
-    },
-    { n: '2', text: T('O perfeito apresenta o evento como inteiro; o imperfeito, como em curso.') },
-    {
-      n: '3',
-      text: T(
-        'A terceira vogal do perfeito ({ـَ}, {ـِ}, {ـُ}) classifica a raiz e prevê quais preposições o verbo aceita.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('O futuro é {سَـ} mais o imperfeito, e o comando é o imperfeito sem prefixo.'),
-    },
-    {
-      n: '5',
-      text: T(
-        'A forma curta é o imperfeito ou o jussivo sem sufixo de pessoa, e aparece depois de {أَنْ}, {لَنْ} e do {لِـ} de finalidade.',
-      ),
-    },
+    { n: '1', text: T('{الَّذِي} acompanha um nome definido, não um indefinido, e concorda com ele.') },
+    { n: '2', text: T('O objeto costuma ser lembrado por um pronome: {الْكِتَابُ الَّذِي كَتَبْتُهُ}.') },
+    { n: '3', text: T('Sim ou não: {هَلْ} ou {أَ} no começo, sem mudar a ordem.') },
   ],
   notes: [
-    {
-      label: T('A mesma raiz, três vozes'),
-      text: T(
-        '{كَتَبَ}, {يَكْتُبُ} e {سَيَكْتُبُ} têm as mesmas três consoantes, e as vogais mudam de lugar. O que muda na raiz é zero, e o que carrega o sentido é a terminação. É a mesma lógica do plural quebrado, e por isso os dois sistemas se entendem.',
-      ),
-    },
-    {
-      label: T('Por que a forma curta aparece nos ditos'),
-      text: T(
-        'Um provérbio não flexiona porque não conta pessoas. A forma curta resolve isso sem pronome, e é por isso que o mesmo texto antigo às vezes traz {فَعَلَ} com sufixo e às vezes traz a forma sem sufixo, sem que nada tenha mudado de sentido.',
-      ),
-    },
+    { label: T('Dois usos de {مَا}'), text: T('Antes de verbo no passado, {مَا} pode ser «não» ou «o que». Em João 19:22, {مَا كَتَبْتُ} (mā katabtu) é «o que escrevi», porque a frase continua com outro verbo.') },
   ],
   examples: [
-    { text: 'وَقَالَ', gloss: T('ele disse; perfeito') },
-    { text: 'لِيَكُنْ نُورٌ', gloss: T('haja luz; jussivo após {لِـ}') },
-    { text: 'فَكَانَ نُورٌ', gloss: T('e houve luz; perfeito') },
-    { text: 'كَتَبَ', gloss: T('ele escreveu; perfeito') },
-    { text: 'يَكْتُبُ', gloss: T('ele escreve; imperfeito') },
-    { text: 'سَيَكْتُبُ', gloss: T('ele escreverá; futuro') },
-    { text: 'اُكْتُبْ', gloss: T('escreve!; imperativo') },
-    { text: 'عِلِمَ', gloss: T('ele soube; classe i') },
-    { text: 'نَصَرَ', gloss: T('ele ajudou; classe u') },
+    { text: 'أَيْنَ أَنْتَ؟', translit: 'ayna anta?', gloss: T('Onde estás?') },
+    { text: 'مَا هُوَ الْحَقُّ؟', translit: 'mā huwa l-ḥaqqu?', gloss: T('O que é a verdade?') },
+    { text: 'أَتُحِبُّنِي؟', translit: 'a-tuḥibbunī?', gloss: T('Amas-me?') },
+    { text: 'فِي الْمَسِيحِ الَّذِي يُقَوِّينِي', translit: 'fī l-masīḥi lladhī yuqawwīnī', gloss: T('Em Cristo, que me fortalece.') },
   ],
   tables: [
-    {
-      caption: T('As três vozes e a forma curta'),
-      head: [T('Forma'), T('Padrão'), T('O que afirma'), T('Exemplo')],
-      rows: [
-        [T('perfeito'), 'فَعَلَ', T('o evento inteiro'), 'كَتَبَ'],
-        [T('imperfeito'), 'يَفْعَلُ', T('o evento em curso'), 'يَكْتُبُ'],
-        [T('futuro'), 'سَيَفْعَلُ', T('o evento por vir'), 'سَيَكْتُبُ'],
-        [T('comando'), 'اُفْعُلْ', T('uma ordem'), 'اُكْتُبْ'],
-      ],
-    },
-    {
-      caption: T('As três classes vocálicas'),
-      head: [T('Classe'), T('Perfeito'), T('Verbo'), T('Partícula típica'), T('Nome verbal')],
-      rows: [
-        [T('a fraca'), 'فَعَلَ', 'كَتَبَ', T('nenhuma'), 'مَفْعَل'],
-        [T('i fraca'), 'فَعِلَ', 'عِلِمَ', 'بـ', 'مَفْعِلَة'],
-        [T('u fraca'), 'فَعُلَ', 'نَصَرَ', 'لـ', 'مَفْعُولَة'],
-      ],
-    },
-    {
-      caption: T('A forma curta e onde aparece'),
-      head: [T('Contexto'), T('Forma longa'), T('Forma curta'), T('Glosa')],
-      rows: [
-        [T('comando'), 'اُكْتُبْ', 'اُكْتُبْ', T('escreve!')],
-        [T('depois de {أَنْ}'), 'أَنْ يَكْتُبَ', 'أَنْ يُكْتَبَ', T('que se escreva')],
-        [T('depois de {لَنْ}'), 'لَنْ يَكْتُبَ', 'لَنْ يُكْتَبَ', T('não se escreverá')],
-        [T('em ditos'), 'كَتَبَ الرَّجُلُ', 'كَتَبَ', T('o homem escreve')],
-      ],
-    },
+    { caption: T('As palavras de pergunta'), head: [T('Palavra'), T('Sentido'), T('Exemplo')], rows: [['مَنْ (man)', T('quem?'), 'مَنْ أَنْتَ (man anta)'], ['مَا (mā)', T('o que é?'), 'مَا هذَا (mā hādhā)'], ['مَاذَا (mādhā)', T('o quê?'), 'مَاذَا فَعَلْتَ (mādhā faʿalta)'], ['أَيْنَ (ayna)', T('onde?'), 'أَيْنَ الْبَيْتُ (ayna l-baytu)'], ['مَتَى (matā)', T('quando?'), 'مَتَى جِئْتَ (matā jiʾta)'], ['كَيْفَ (kayfa)', T('como?'), 'كَيْفَ عَرَفْتَ (kayfa ʿarafta)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Como se diz «um homem que veio»?'), options: [T('رَجُلٌ جَاءَ'), T('رَجُلٌ الَّذِي جَاءَ'), T('الرَّجُلُ الَّذِي جَاءَ')], answer: 0, explanation: T('Depois de nome indefinido não se usa {الَّذِي}. A terceira opção é «o homem que veio».') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete: «___ أَنْتَ؟» («onde estás?»)'), answer: ['أين', 'اين'], hint: T('É a pergunta de Deus a Adão.'), explanation: T('{أَيْنَ} pergunta o lugar; o verbo «estar» não aparece.') },
+    { kind: 'choose', prompt: T('Em {الْكِتَابُ الَّذِي كَتَبْتُهُ}, a que se refere o {-hu} do verbo?'), options: [T('ao livro'), T('a quem escreveu'), T('a quem lê')], answer: 0, explanation: T('O pronome lembra o objeto, «livro», que ficou na frente.') },
+    { kind: 'match', prompt: T('Ligue a pergunta ao sentido.'), pairs: [{ a: 'مَنْ', b: T('quem?') }, { a: 'مَتَى', b: T('quando?') }, { a: 'كَيْفَ', b: T('como?') }, { a: 'لِمَاذَا', b: T('por quê?') }], answer: [0, 1, 2, 3], explanation: T('{لِمَاذَا} é {لِ} «para» mais {مَاذَا} «o quê».') },
   ],
 };

@@ -2,189 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 22,
-  title: T('Singular, dual, plural'),
-  subtitle: T('كِتَابَانِ، كِتَابَيْنِ، هُمَا'),
-  section: T('Nouns'),
-  body: C(`## Three numbers, and the third one gets in the way
+  title: T('Derived verbs: forms V to X'),
+  subtitle: T('تَعَلَّمَ، اِجْتَمَعَ، اِسْتَغْفَرَ'),
+  section: T('The verb'),
+  bibleRef: ['MAT.11.29', '1CO.13.4', 'MAT.3.16', 'MAT.18.20', 'PHP.4.13'],
+  body: C(`The next forms add {ت} (t), {ن} (n) or {ست} (st). In general the action comes back to the one who acts.
 
-Portuguese has two. Arabic has three, and the third is the dual: a form that exists to say "exactly two". {كِتَابٌ} is one book, {كِتَابَانِ} is two books, {كُتُبٌ} is books.
+## V and VI: {تَ} before II and III
 
-What the dual carries is small and very specific: it is not quantity, it is exactness. Someone who says {كِتَابَانِ} is not saying "some books", is saying two. A rendering that writes "books" for {كِتَابَانِ} erases the most informative word in the clause, and a reading of the Greek goes through that loss without noticing.
+Form V is II with {تَ}: {عَلَّمَ} (ʿallama) "he taught", {تَعَلَّمَ} (taʿallama) "he learned", that is, taught himself. VI is III with {تَ}, often an action between people or an attitude: {تَفَاخَرَ} (tafākhara) "he boasted".
 
-The dual is neither decoration nor a poet's inheritance. It is compulsory whenever the count is two, and the noun, the verb and the pronoun each have their own shape for it.
+## VII and VIII: an alif and a letter
 
-## The dual in the noun
+VII puts {انـ} in front and works like English "open" with nobody doing it: {فَتَحَ} (fataḥa) "he opened (something)", {اِنْفَتَحَ} (infataḥa) "it opened".
 
-The dual of the noun adds two letters: {ـانِ} in the nominative and {ـين} in the accusative and the genitive. {كِتَابَانِ} and {كِتَابَيْنِ}. The feminine inserts a {ت} first: {كِتَابَتَانِ} and {كِتَابَتَيْنِ}.
+VIII puts {ت} after the first root letter: {جَمَعَ} (jamaʿa) "he gathered (things)", {اِجْتَمَعَ} (ijtamaʿa) "he met, came together"; {اِعْتَرَفَ} (iʿtarafa) "he confessed".
 
-The rule holds for broken plurals too, and that is where it misleads. {قَلَمٌ} gives {قَلَمَانِ}, not {قَلَمَان} and not {قَلَمَين}: the {ن} of the plural is still there, with the dual ending welded to it.
+## X: {است}
 
-And there is an asymmetry: **the dual has no kinship with the plural**. No form exists for "two or more"; {ـانِ} belongs to the dual alone, and the plural is always {كُتُبٌ} or {مُعَلِّمُونَ}. A reader looking for a middle term between {كِتَابَانِ} and {كُتُبٌ} does not find one, and that absence is what makes singular and plural so easy to tell apart in an ancient text.
+It is often "to ask for" or "to seek": {غَفَرَ} (ghafara) "he forgave", {اِسْتَغْفَرَ} (istaghfara) "he asked forgiveness". But also {اِسْتَطَاعَ} (istaṭāʿa) "he was able" and {اِسْتَيْقَظَ} (istayqaẓa) "he woke up".
 
-## The dual in the verb and the pronoun
+## The present
 
-The verb has a first-person dual, {كَتَبْنَا}, "we wrote", and the ending {ـنا} is the same as the plural. What separates the two is the rest of the person, not the end.
+V and VI have a in all the middle vowels: {يَتَعَلَّمُ} (yataʿallamu). VII, VIII and X have i before the last letter: {يَجْتَمِعُ} (yajtamiʿu), {يَسْتَغْفِرُ} (yastaghfiru). The alif at the start just helps pronunciation and disappears after a vowel.
 
-The other persons have a shape of their own. The second-person imperfect is {تَكْتُبَانِ}, and that {بَانِ} is what the eye catches. The dual pronoun is {أَنْتُمَا} for the second person and {هُمَا} for the third, and {هُمَا} serves masculine and feminine alike: someone who says {هُمَا} about two women is right, and context is what says which.
-
-The third-person dual is the one place in the system where the verb and the pronoun share an ending: {هُمَا} and {كَتَبَا}. That is not a coincidence, and a reader who knows it recognises the construction by sound alone.
-
-## Where the dual reappears
-
-And here is what matters for reading, because the dual survives in shapes Portuguese no longer has.
-
-A preposition followed by the dual uses the same suffixes as the pronouns, and the result is a single word: {بَيْنَهُمَا} between the two, {عَنْهُمَا} about the two, {لَهُمَا} for the two, {كِتَابُهُمَا} the book of the two. Each of them carries a dual inside, and the context does not always make clear whether the two are people or things.
-
-Then there is a use that is no longer counting. {كُلَّاهُمَا} and {أَيُّهُمَا} mean "both", and it is one of the few cases where the exact number is not at stake. Rendering {كُلَّاهُمَا} as "the two" is not wrong about number and is wrong about sense: {كُلّ} confirms instead of counting.
-
-Old custom is what carries the rest. The psalms use {هُمَا} often, and a rendering that writes "they" where the original says "the two" loses the emphasis without noticing. The older shape of {كُلَّاهُمَا} shows up in the psalms and in Genesis, and the modern use of "both" comes from it.
-
-## Reading criterion
-
-Look for {ـانِ} and {ـين} before translating any noun. In {أَخَاهُمَا} the doubled ending says at once that the clause is about two people and not about a group: the plural {ـُن} and {ـِن} never appears. When the rendering is done and the number is ambiguous, go back to the ending: {ـا} in the pronoun and in the verb means two, and that information was in the word from the start.`),
+Form IX is rare and serves almost only for colours.`),
   vocab: [
-    V('كِتَابٌ', 'كتاب', 'one book'),
-    V('كِتَابَانِ', 'كتاب', 'two books; dual nominative'),
-    V('كِتَابَيْنِ', 'كتاب', 'two books; dual accusative and genitive'),
-    V('كِتَابَتَانِ', 'كتاب', 'two books; feminine dual'),
-    V('قَلَمٌ', 'قلم', 'one pen'),
-    V('قَلَمَانِ', 'قلم', 'two pens'),
-    V('أَنْتُمَا', 'أنتما', 'you two'),
-    V('هُمَا', 'هما', 'the two; the same for both sexes'),
-    V('نَحْنُ', 'نحن', 'we'),
-    V('كِتَابُهُمَا', 'كتاب', 'the book of the two'),
-    V('بَيْنَهُمَا', 'بين', 'between the two'),
-    V('كُلَّاهُمَا', 'كل', 'both; only with the dual'),
-    V('كَتَبَا', 'كتب', 'the two wrote'),
-    V('كَتَبَتَا', 'كتب', 'the two women wrote'),
-    V('تَكْتُبَانِ', 'كتب', 'you two write'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('How many numbers does the Arabic noun have?'),
-    options: [T('Two'), T('Three'), T('Four'), T('Five')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the dual in the nominative: "two books" is {كِتَاب___}'),
-      answer: 'ـَانِ',
-      hint: T('The dual adds two letters to the noun.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match person and dual form.'),
-      pairs: [
-        { a: T('أَنْتُمَا'), b: T('second person') },
-        { a: T('هُمَا'), b: T('third person') },
-        { a: T('كَتَبَا'), b: T('verb, third person') },
-        { a: T('كَتَبَتَا'), b: T('verb, third person feminine') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('What does {كُلَّاهُمَا} mean?'),
-      options: [T('The two'), T('Both'), T('Neither of the two'), T('The two, negated')],
-      answer: 1,
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {قَلَمَانِ}, where does the final {ن} come from?'),
-      options: [
-        T('From the broken plural'),
-        T('From the dual ending'),
-        T('From the article'),
-        T('From the feminine'),
-      ],
-      answer: 0,
-    },
+    V('تَعَلَّمَ', 'تعلم', '(taʿallama) he learned'),
+    V('تَفَاخَرَ', 'تفاخر', '(tafākhara) he boasted'),
+    V('اِنْفَتَحَ', 'انفتح', '(infataḥa) it opened'),
+    V('جَمَعَ', 'جمع', '(jamaʿa) he gathered'),
+    V('اِجْتَمَعَ', 'اجتمع', '(ijtamaʿa) he came together'),
+    V('اِعْتَرَفَ', 'اعترف', '(iʿtarafa) he confessed'),
+    V('غَفَرَ', 'غفر', '(ghafara) he forgave'),
+    V('اِسْتَغْفَرَ', 'استغفر', '(istaghfara) he asked forgiveness'),
+    V('اِسْتَطَاعَ', 'استطاع', '(istaṭāʿa) he was able'),
+    V('اِسْتَيْقَظَ', 'استيقظ', '(istayqaẓa) he woke up'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The Arabic noun has three numbers: singular, dual and plural, and the dual is compulsory when the count is exactly two.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '**The dual of the noun is {ـانِ} in the nominative and {ـين} elsewhere**, with {ت} added in the feminine.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The dual of the verb ends in {ا}: {كَتَبَا} and {كَتَبَتَا}; the imperfect shows it as {بَانِ}, as in {تَكْتُبَانِ}.',
-      ),
-    },
-    { n: '4', text: T('The dual pronoun is {أَنْتُمَا} and {هُمَا}, and {هُمَا} serves both sexes.') },
-    {
-      n: '5',
-      text: T(
-        'The dual survives in {بَيْنَهُمَا} and {كُلَّاهُمَا}, and there it no longer counts but confirms.',
-      ),
-    },
+    { n: '1', text: T('V: {تَ} + doubled middle. VI: {تَ} + ā.') },
+    { n: '2', text: T('VII: {انـ} before the root. VIII: {ت} after the first letter. X: {است} before the root.') },
+    { n: '3', text: T('The initial alif of VII, VIII and X drops in speech after a vowel.') },
   ],
   notes: [
-    {
-      label: T('The dual Portuguese lost'),
-      text: T(
-        'No modern European language has a dual, which is why {ـانِ} alarms at first sight. It is no exoticism: it is the same information Portuguese handles with "the two", and Arabic handles with an ending. Anyone who reads {كِتَابَيْنِ} knows something a Portuguese reader cannot see, that there are two and not three.',
-      ),
-    },
-    {
-      label: T('When the dual becomes "both"'),
-      text: T(
-        '{كُلَّاهُمَا} and {أَيُّهُمَا} mean both. It is not a new number: it is the dual with {كُلّ} in front, and rendering it as "the two" is wrong because {كُلّ} confirms instead of counting.',
-      ),
-    },
+    { label: T('Where the root is'), text: T('In {اِجْتَمَعَ} the {ت} is not part of the root, which is {ج م ع}. If a verb begins with {ا} and has {ت} in third place, suspect form VIII; but if it begins with {است}, it is usually form X.') },
   ],
   examples: [
-    { text: 'كِتَابٌ', gloss: T('one book; singular') },
-    { text: 'كِتَابَانِ', gloss: T('two books; dual nominative') },
-    { text: 'كِتَابَيْنِ', gloss: T('two books; dual accusative and genitive') },
-    { text: 'كِتَابَتَانِ', gloss: T('two books; feminine dual') },
-    { text: 'قَلَمَانِ', gloss: T('two pens; the {ن} of the plural is still there') },
-    { text: 'أَنْتُمَا', gloss: T('you two') },
-    { text: 'هُمَا', gloss: T('the two; no distinction of sex') },
-    { text: 'بَيْنَهُمَا', gloss: T('between the two; the dual inside the suffix') },
-    { text: 'كَتَبَا', gloss: T('the two wrote') },
+    { text: 'وَتَعَلَّمُوا مِنِّي', translit: 'wa-taʿallamū minnī', gloss: T('And learn from me.') },
+    { text: 'الْمَحَبَّةُ لَا تَتَفَاخَرُ', translit: 'al-maḥabbatu lā tatafākharu', gloss: T('Love does not boast.') },
+    { text: 'السَّمَاوَاتُ قَدِ انْفَتَحَتْ لَهُ', translit: 'as-samāwātu qadi nfataḥat lahu', gloss: T('The heavens were opened to him.') },
+    { text: 'أَسْتَطِيعُ كُلَّ شَيْءٍ فِي الْمَسِيحِ', translit: 'astaṭīʿu kulla shayʾin fī l-masīḥi', gloss: T('I can do all things in Christ.') },
   ],
   tables: [
-    {
-      caption: T('The dual in the noun'),
-      head: [T('Gender'), T('Singular'), T('Dual nominative'), T('Dual accusative/genitive')],
-      rows: [
-        [T('masculine'), 'كِتَابٌ', 'كِتَابَانِ', 'كِتَابَيْنِ'],
-        [T('feminine'), 'كِتَابَةٌ', 'كِتَابَتَانِ', 'كِتَابَتَيْنِ'],
-        [T('broken plural'), 'قَلَمٌ', 'قَلَمَانِ', 'قَلَمَيْنِ'],
-      ],
-    },
-    {
-      caption: T('The dual in the verb and the pronoun'),
-      head: [T('Person'), T('Pronoun'), T('Verb'), T('Note')],
-      rows: [
-        [T('1st plural'), 'نَحْنُ', 'كَتَبْنَا', T('same ending as the plural')],
-        [T('2nd singular'), 'أَنْتَ', 'كَتَبْتَ', T('no dual')],
-        [T('2nd dual'), 'أَنْتُمَا', 'كَتَبْتُمَا', T('dual visible')],
-        [T('3rd masc. dual'), 'هُمَا', 'كَتَبَا', T('dual visible')],
-        [T('3rd fem. dual'), 'هُمَا', 'كَتَبَتَا', T('same pronoun, verb with {ـَتْ}')],
-      ],
-    },
-    {
-      caption: T('Where the dual reappears'),
-      head: [T('Construction'), T('Form'), T('Gloss')],
-      rows: [
-        [T('dual pronoun'), 'هُمَا', T('the two')],
-        [T('dual possessive'), 'كِتَابُهُمَا', T('the book of the two')],
-        [T('preposition plus dual'), 'بَيْنَهُمَا', T('between the two')],
-        [T('preposition plus dual'), 'عَنْهُمَا', T('about the two')],
-        [T('both'), 'كُلَّاهُمَا', T('both of them')],
-        [T('dual imperfect'), 'تَكْتُبَانِ', T('you two write')],
-      ],
-    },
+    { caption: T('Forms V to X'), head: [T('Form'), T('Past'), T('Present'), T('Meaning')], rows: [['V', 'تَعَلَّمَ (taʿallama)', 'يَتَعَلَّمُ (yataʿallamu)', T('to learn')], ['VI', 'تَفَاخَرَ (tafākhara)', 'يَتَفَاخَرُ (yatafākharu)', T('to boast')], ['VII', 'اِنْفَتَحَ (infataḥa)', 'يَنْفَتِحُ (yanfatiḥu)', T('to open (by itself)')], ['VIII', 'اِجْتَمَعَ (ijtamaʿa)', 'يَجْتَمِعُ (yajtamiʿu)', T('to come together')], ['X', 'اِسْتَغْفَرَ (istaghfara)', 'يَسْتَغْفِرُ (yastaghfiru)', T('to ask forgiveness')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('{عَلَّمَ} is "he taught". What does {تَعَلَّمَ} mean?'), options: [T('he had someone taught'), T('he learned'), T('he forgave')], answer: 1, explanation: T('The {تَ} of form V turns the action back on the one who acts.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write form X of {غَفَرَ} ("he asked forgiveness"): ___'), answer: 'استغفر', hint: T('Three letters go before the root.'), explanation: T('With {است} in front, "forgive" becomes "ask forgiveness": {اِسْتَغْفَرَ}.') },
+    { kind: 'choose', prompt: T('What is the root of {اِجْتَمَعَ}?'), options: [T('ج ت م'), T('ج م ع'), T('ا ج ت')], answer: 1, explanation: T('In form VIII the alif and the {ت} are additions.') },
+    { kind: 'match', prompt: T('Match the simple verb with the derived one.'), pairs: [{ a: 'فَتَحَ', b: 'اِنْفَتَحَ' }, { a: 'جَمَعَ', b: 'اِجْتَمَعَ' }, { a: 'غَفَرَ', b: 'اِسْتَغْفَرَ' }, { a: 'عَلِمَ', b: 'تَعَلَّمَ' }], answer: [0, 1, 2, 3], explanation: T('The three root consonants are the same in each pair.') },
   ],
 };

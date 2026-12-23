@@ -2,109 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 2,
-  title: T('O artigo e o gênero'),
-  subtitle: T('ال: o sol e a lua'),
-  section: T('O nome'),
-  body: C(`## O artigo definido
+  title: T('As vogais e os outros sinais'),
+  subtitle: T('بَ، بُ، بِ، بْ، بّ'),
+  section: T('As letras e os sons'),
+  bibleRef: ['GEN.1.3', 'PSA.23.1'],
+  body: C(`As letras do árabe são sobretudo consoantes. As vogais breves são pequenos sinais em cima ou embaixo da letra. A Bíblia impressa costuma trazer todos; jornais e romances quase não os usam.
 
-O artigo {ال} — o equivalente ao "o" do português — marca definitude: {الكِتَاب} é "o livro", o livro já conhecido. Ele se junta ao substantivo e pode assimilar a consoante inicial: após {ال} um {د} vira {ذ}, um {ت} vira {ط}, um {ر} ou {ز} recebem {ش}. Compare {الْمَلِك} e {الْمَلِكَة}: a troca do tema de {مَلِك} para {مَلِكة} é o outro mecanismo, o gênero.
+## As três vogais
 
-## O gênero
+Um traço em cima é a (fatḥa): {بَ} (ba). Um traço embaixo é i (kasra): {بِ} (bi). Um pequeno caracol em cima é u (ḍamma): {بُ} (bu). A vogal se lê depois da letra que a carrega.
 
-O gênero não é livre: {الْمَلِك} é masculino e {الْمَلِكَة} feminino, {ابْن} e {ابْنَة} idem. O feminino costuma se formar com {ة}, e o plural masculino com {ونَ} ({مُؤْمِنُونَ}) contra o feminino {ات} ({كَلِمَات}). O gênero governa a concordância de todos os adjetivos e particípios, então errar o gênero quebra a frase inteira, não só uma palavra.
+O sinal muda a palavra. Com as mesmas letras temos {كَتَبَ} (kataba) «escreveu», {كُتِبَ} (kutiba) «foi escrito» e {كُتُب} (kutub) «livros».
 
-## Adual, plural e contagem
+## Vogais longas
 
-O substantivo aparece sempre de forma definida e no plural. O plural {كَلِمَات} é mais comum que o dual, que o árabe trata como categoria própria: {كَلِمَتَانِ} significa "duas palavras" e é o plural mais distante do singular.
+Sinal mais letra dá vogal longa: {بَا} (bā), {بِي} (bī), {بُو} (bū). A longa dura cerca do dobro. No fim da palavra, ā às vezes se escreve {ى}: {إِلَى} (ilā) «para, até».
 
-## Critério de leitura
+## Sem vogal e com letra dobrada
 
-Sempre que ver {ال} em um versículo, pergunte se ele é artigo ou parte da raiz. Em {الله} e em {الْحَيَاة} ele está grudado à palavra; separar o artigo da raiz muda o sentido.`),
+Um pequeno círculo (sukūn) diz que a letra não tem vogal: {بْ}. Assim nascem os ditongos: {بَيْت} (bayt) «casa», {يَوْم} (yawm) «dia». O sinal {ّ} (shadda) dobra a letra: {رَبّ} (rabb) «senhor».
+
+## Final com n
+
+Dois sinais iguais no fim da palavra se leem com n: {ـٌ} (un), {ـً} (an), {ـٍ} (in). {كِتَابٌ} (kitābun) é «um livro».`),
   vocab: [
-    V('الكِتَاب', 'كتاب', 'o livro'),
-    V('النُّور', 'نور', 'a luz'),
-    V('الشَّمْس', 'شمس', 'o sol'),
-    V('القَمَر', 'قمر', 'a lua'),
-    V('الْمَلِك', 'ملك', 'o rei'),
-    V('الْمَلِكَة', 'ملكة', 'a rainha'),
-    V('ابْن', 'ابن', 'filho'),
-    V('ابْنَة', 'ابنة', 'filha'),
-    V('كَلِمَة', 'كلمة', 'palavra'),
-    V('كَلِمَات', 'كلمة', 'palavras'),
-    V('مُؤْمِن', 'مؤمن', 'crente'),
-    V('مُؤْمِنُونَ', 'مؤمن', 'crentes'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Como se lê {الشَّمْس}?'),
-    options: [T('al-šams'), T('aš-šams'), T('šams-al'), T('a-šams sem artigo')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'match',
-      prompt: T('Associe substantivo e gênero.'),
-      pairs: [
-        { a: T('مَلِك'), b: T('masc.') },
-        { a: T('مَلِكَة'), b: T('fem.') },
-        { a: T('ابْنَة'), b: T('fem.') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Plural de {كَلِمَة}.'),
-      answer: 'كَلِمَات',
-      hint: T('Use o plural -{ات}.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual palavra é solar?'),
-      options: [T('القمر'), T('الشمس'), T('الكتاب'), T('الحياة')],
-      answer: 1,
-    },
+    V('كَتَبَ', 'كتب', '(kataba) escreveu'),
+    V('كُتُب', 'كتاب', '(kutub) livros'),
+    V('إِلَى', 'إلى', '(ilā) para, até'),
+    V('فِي', 'في', '(fī) em'),
+    V('مَنْ', 'من', '(man) quem'),
+    V('مِنْ', 'من', '(min) de'),
+    V('قَالَ', 'قال', '(qāla) disse'),
+    V('كَانَ', 'كان', '(kāna) era, estava'),
+    V('شَيْء', 'شيء', '(shayʾ) coisa'),
+    V('لَيْل', 'ليل', '(layl) noite'),
   ],
   rules: [
-    { n: '1', text: T('O artículo definido é {ال}: {كِتَاب} → {الكِتَاب}.') },
-    { n: '2', text: T('Depois de letra solar, articule {ال} como a- e omita {ل} na pronúncia.') },
-    {
-      n: '3',
-      text: T(
-        'O feminino lexical costuma terminar em {ـة}; o plural regular {-ات} é marcador forte.',
-      ),
-    },
+    { n: '1', text: T('Traço em cima: a. Traço embaixo: i. Caracol em cima: u.') },
+    { n: '2', text: T('A vogal longa junta o sinal e uma letra: {ا}, {و} ou {ي}.') },
+    { n: '3', text: T('Sinal duplo no fim da palavra acrescenta n: un, an, in.') },
   ],
   notes: [
-    {
-      label: T('Cuidado'),
-      text: T(
-        'A assimilação é fonética, não ortográfica: a lâmina inicial continua escrita, mas não soa.',
-      ),
-    },
+    { label: T('Ler sem sinais'), text: T('Sem os sinais, {من} pode ser {مَنْ} (man) «quem» ou {مِنْ} (min) «de». O leitor decide pelo contexto. É por isso que vale aprender cada palavra já com suas vogais.') },
   ],
   examples: [
-    { text: 'الشَّمْس', gloss: T('aš-šams — o sol') },
-    { text: 'القَمَر', gloss: T('al-qamar — a lua') },
-    { text: 'كَلِمَات', gloss: T('kalimāt — palavras') },
+    { text: 'وَقَالَ اللهُ: «لِيَكُنْ نُورٌ»', translit: 'wa-qāla llāhu: li-yakun nūrun', gloss: T('E disse Deus: «Haja luz».') },
+    { text: 'الرَّبُّ رَاعِيَّ', translit: 'ar-rabbu rāʿiyya', gloss: T('O Senhor é meu pastor.') },
+    { text: 'كَانَ فِي الْعَالَمِ', translit: 'kāna fī l-ʿālami', gloss: T('Ele estava no mundo.') },
   ],
   tables: [
-    {
-      caption: T('Letras solares e lunares'),
-      head: [T('Tipo'), T('Letras'), T('Pronúncia inicial')],
-      rows: [
-        ['solares', 'ت ث د ذ ر ز س ش ص ض ط ظ ل ن', 'aš-šams: no se oye l'],
-        ['lunares', 'remaining connected letters', 'al-qamar: se oye l'],
-      ],
-    },
-    {
-      caption: T('Gênero e plural'),
-      head: [T('Categoria'), T('Singular'), T('Plural')],
-      rows: [
-        ['masculino', 'مَلِك m.', 'مُلُوك'],
-        ['feminino -ة', 'مَلِكَة', 'مَلِكَات'],
-        ['masculino humano regular', 'مُؤْمِن', 'مُؤْمِنُونَ'],
-        ['feminino -ة', 'سَمَاء', 'سَمَاوَات'],
-      ],
-    },
+    { caption: T('Os sinais sobre o {ب}'), head: [T('Sinal'), T('Nome'), T('Leitura')], rows: [['بَ', 'fatḥa', 'ba'], ['بِ', 'kasra', 'bi'], ['بُ', 'ḍamma', 'bu'], ['بَا', 'fatḥa + alif', 'bā'], ['بِي', 'kasra + yāʾ', 'bī'], ['بُو', 'ḍamma + wāw', 'bū'], ['بْ', 'sukūn', 'b'], ['بَّ', 'shadda + fatḥa', 'bba'], ['بٌ، بًا، بٍ', 'tanwīn', 'bun, ban, bin']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Como se lê {كُتُب}?'), options: [T('kataba'), T('kitāb'), T('kutub')], answer: 2, explanation: T('As duas primeiras letras trazem o caracol do u.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escreva yawm («dia») em árabe: ___'), answer: 'يوم', hint: T('Os sinais não são exigidos; escreva só as letras.'), explanation: T('O ditongo aw se escreve com a letra wāw sem vogal: {يَوْم}.') },
+    { kind: 'choose', prompt: T('Qual sinal mostra que a letra não tem vogal?'), options: [T('بُ'), T('بِ'), T('بْ')], answer: 2, explanation: T('O pequeno círculo se chama sukūn, «repouso».') },
+    { kind: 'match', prompt: T('Ligue o árabe à leitura.'), pairs: [{ a: 'بَ', b: 'ba' }, { a: 'بُو', b: 'bū' }, { a: 'بِ', b: 'bi' }, { a: 'بٌ', b: 'bun' }], answer: [0, 1, 2, 3], explanation: T('O sinal dá a vogal, a letra depois dele a alonga, e o sinal duplo acrescenta n.') },
   ],
 };

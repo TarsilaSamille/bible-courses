@@ -2,96 +2,58 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 11,
-  title: T('Adjectives and comparison'),
-  subtitle: T('Agreement and patterns'),
-  section: T('The noun'),
-  body: C(`## The adjective follows
+  title: T('The main prepositions'),
+  subtitle: T('مِنْ، إِلَى، فِي، عَلَى، عَنْ، مَعَ'),
+  section: T('The small words'),
+  bibleRef: ['MAT.28.20', 'PSA.23.3', 'JHN.10.11', 'JHN.8.23'],
+  body: C(`The preposition comes before the noun and puts it into the genitive, ending in i: {عَلَى الْأَرْضِ} (ʿalā l-arḍi) "on the earth".
 
-In Arabic the adjective follows the noun and agrees with it in gender and number, but never in case. {الكِتَابُ الكَبِيرُ} is "the big book"; {الكِتَابُ الكَبِيرَ} is the same thing once the noun falls into a governed case. The case belongs to the noun, and to the noun alone.
+## What each one means
 
-## Agreement, or its absence
+{مِنْ} (min) is "from", the starting point. {إِلَى} (ilā) is "to, towards", direction. {فِي} (fī) is "in, inside". {عَلَى} (ʿalā) is "on, upon", and sometimes "against". {عَنْ} (ʿan) is "from" in the sense of moving away, and also "about". {مَعَ} (maʿa) is "with", in company. {حَتَّى} (ḥattā) is "until, as far as", a limit.
 
-The adjective agrees in gender and number, not in definiteness. With a definite noun and a definite adjective, both take {ال}: {الكِتَابُ الكَبِيرُ}. With a definite noun and an indefinite adjective, only the noun takes the article: {الكِتَابُ كَبِيرٌ}, which leaves the quality open.
+## Meeting the article
 
-## The superlative pattern
+{مِنْ} ends in a consonant. Before the article it gains a helping a: {مِنَ الْبَيْتِ} (mina l-bayti) "from the house".
 
-Comparative and superlative use the {أَفْعَلَ} pattern: {أَكْبَرُ} is "greater" and, with {مِنْ}, "greater than" — {أَكْبَرُ مِنْ}. As a superlative it takes {ال}: {الْأَكْبَرُ}. The same pattern shows up in colours: {أَبْيَضُ}, {أَسْوَدُ}, {أَحْمَرُ}. Note that the article in the superlative belongs to the form, not to the noun.
+## With a pronoun
 
-## Reading criterion
+Pronouns attach to the preposition: {فِيهِ} (fīhi) "in him", {مَعِي} (maʿī) "with me". In {إِلَى} and {عَلَى} the ending becomes {-ay}: {إِلَيْهِ} (ilayhi) "to him", {عَلَيْكَ} (ʿalayka) "on you". With "me", {مِنْ} and {عَنْ} double the n: {مِنِّي} (minnī) "from me", {عَنِّي} (ʿannī) "about me".
 
-Mark the noun first and identify its case; the adjective does not interfere. If the adjective comes right after and the clause makes sense, it is almost certainly an adjective — the word after it is what shows whether the construction is nominal instead.`),
+As with nouns, {-hu} sounds {-hi} after i or {-ay}.`),
   vocab: [
-    V('كَبِير', 'كبير', 'big'),
-    V('كَبِيرَة', 'كبير', 'big (f.)'),
-    V('جَدِيد', 'جديد', 'new'),
-    V('مُقَدَّس', 'قدس', 'holy'),
-    V('أَبْيَض', 'بيض', 'white'),
-    V('أَسْوَد', 'سود', 'black'),
-    V('أَحْمَر', 'حمر', 'red'),
-    V('أَكْبَر', 'كبير', 'greater'),
-    V('أَقْوَى', 'قوي', 'stronger'),
-    V('الْحُبّ', 'حب', 'love'),
-    V('الْمَوْت', 'موت', 'death'),
-    V('الْعَهْد', 'عهد', 'covenant; testament'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('How do you say “the big book”?'),
-    options: [T('book big'), T('the book the-big'), T('book the-big'), T('the-book big')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Feminine of {أَبْيَض}: ___'),
-      answer: 'بَيْضَاءُ',
-      hint: T('The feminine uses {-اء}.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sequence agrees correctly?'),
-      options: [T('book.m big.m'), T('book.m big.f'), T('books.m big.m'), T('book.m big.p')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match adjective and color.'),
-      pairs: [
-        { a: T('white'), b: T('white') },
-        { a: T('black'), b: T('black') },
-        { a: T('red'), b: T('red') },
-      ],
-      answer: [0, 1, 2],
-    },
+    V('مِنْ', 'من', '(min) from'),
+    V('إِلَى', 'إلى', '(ilā) to, towards'),
+    V('فِي', 'في', '(fī) in'),
+    V('عَلَى', 'على', '(ʿalā) on; against'),
+    V('عَنْ', 'عن', '(ʿan) away from; about'),
+    V('مَعَ', 'مع', '(maʿa) with'),
+    V('حَتَّى', 'حتى', '(ḥattā) until'),
+    V('خَرُوف', 'خروف', '(kharūf) sheep, lamb'),
+    V('بَذَلَ', 'بذل', '(badhala) he gave up'),
+    V('بِرّ', 'بر', '(birr) righteousness'),
   ],
   rules: [
-    { n: '1', text: T('Adjective and noun agree in gender and number.') },
-    { n: '2', text: T('The definite article may be repeated before each agreeing element.') },
-    { n: '3', text: T('{أَفْعَلَ} is frequent in colors and the comparative {أَفْعَلُ مِنْ}.') },
+    { n: '1', text: T('After a preposition the noun ends in i (or in, without the article).') },
+    { n: '2', text: T('{مِنْ} + article: {مِنَ}. {عَنْ} + article: {عَنِ}.') },
+    { n: '3', text: T('With a pronoun, {إِلَى} and {عَلَى} take {-ay}.') },
   ],
   notes: [
-    {
-      label: T('Comparison'),
-      text: T(
-        'The superlative may use {أَفْعَلُ} or {أَكْثَرُ}; {أَكْبَرُ} is common in the formula {اللهُ أَكْبَرُ}.',
-      ),
-    },
+    { label: T('"To me" with two y\'s'), text: T('The {-ay} of {إِلَى} plus the {-ī} of "me" gives {-ayya}, with shadda: {إِلَيَّ} (ilayya) "to me", {عَلَيَّ} (ʿalayya) "on me".') },
   ],
   examples: [
-    { text: 'الْكِتَابُ الْجَدِيدُ', gloss: T('the new book') },
-    { text: 'أَرْضٌ مُقَدَّسَةٌ', gloss: T('holy land') },
-    { text: 'الْحُبُّ أَقْوَى مِنَ الْمَوْتِ', gloss: T('love is stronger than death') },
+    { text: 'أَنَا مَعَكُمْ كُلَّ الْأَيَّامِ', translit: 'anā maʿakum kulla l-ayyāmi', gloss: T('I am with you all the days.') },
+    { text: 'يَهْدِينِي إِلَى سُبُلِ الْبِرِّ', translit: 'yahdīnī ilā subuli l-birri', gloss: T('He guides me to paths of righteousness.') },
+    { text: 'وَالرَّاعِي الصَّالِحُ يَبْذِلُ نَفْسَهُ عَنِ الْخِرَافِ', translit: 'wa-r-rāʿī ṣ-ṣāliḥu yabdhilu nafsahu ʿani l-khirāfi', gloss: T('And the good shepherd gives his life for the sheep.') },
+    { text: 'أَنْتُمْ مِنْ هذَا الْعَالَمِ', translit: 'antum min hādhā l-ʿālami', gloss: T('You are of this world.') },
   ],
   tables: [
-    {
-      caption: T('Agreement'),
-      head: [T('Noun'), T('Adjective')],
-      rows: [
-        ['كِتَابٌ كَبِيرٌ', 'livro grande'],
-        ['كِتَابٌ كَبِيرَةٌ', 'livro grande'],
-        ['كُتُبٌ كِبَارٌ', 'livros grandes'],
-        ['الكِتَابُ الكَبِيرُ', 'o grande livro'],
-      ],
-    },
+    { caption: T('Preposition with pronoun'), head: [T('Preposition'), T('me'), T('you'), T('him'), T('her')], rows: [['مِنْ (min)', 'مِنِّي (minnī)', 'مِنْكَ (minka)', 'مِنْهُ (minhu)', 'مِنْهَا (minhā)'], ['إِلَى (ilā)', 'إِلَيَّ (ilayya)', 'إِلَيْكَ (ilayka)', 'إِلَيْهِ (ilayhi)', 'إِلَيْهَا (ilayhā)'], ['عَلَى (ʿalā)', 'عَلَيَّ (ʿalayya)', 'عَلَيْكَ (ʿalayka)', 'عَلَيْهِ (ʿalayhi)', 'عَلَيْهَا (ʿalayhā)'], ['فِي (fī)', 'فِيَّ (fiyya)', 'فِيكَ (fīka)', 'فِيهِ (fīhi)', 'فِيهَا (fīhā)'], ['مَعَ (maʿa)', 'مَعِي (maʿī)', 'مَعَكَ (maʿaka)', 'مَعَهُ (maʿahu)', 'مَعَهَا (maʿahā)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('How do you say "on the earth"?'), options: [T('إِلَى الْأَرْضِ'), T('مِنَ الْأَرْضِ'), T('عَلَى الْأَرْضِ')], answer: 2, explanation: T('{عَلَى} is "on". {إِلَى} is "to", and {مِنْ} is "from".') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write "with me", starting from {مَعَ}: ___'), answer: 'معي', hint: T('Attach the pronoun for "I" at the end.'), explanation: T('The final a gives way to {-ī}: {مَعِي}.') },
+    { kind: 'choose', prompt: T('How do you say "to him"?'), options: [T('إِلَى هُوَ'), T('إِلَيْهَا'), T('إِلَيْهِ')], answer: 2, explanation: T('The pronoun is attached, and {إِلَى} takes {-ay}. {إِلَيْهَا} is "to her".') },
+    { kind: 'match', prompt: T('Match the preposition with its meaning.'), pairs: [{ a: 'مِنْ', b: T('from') }, { a: 'مَعَ', b: T('with') }, { a: 'فِي', b: T('in, inside') }, { a: 'حَتَّى', b: T('until') }], answer: [0, 1, 2, 3], explanation: T('All of these call for the genitive in the noun that follows.') },
   ],
 };

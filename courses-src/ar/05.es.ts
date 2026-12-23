@@ -2,102 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  title: T('Lectura: Juan 1:1–5'),
-  subtitle: T('فِي الْبَدْءِ كَانَ الْكَلِمَةُ'),
-  section: T('Lecturas'),
-  body: C(`## El pasaje por bloques
+  title: T('Masculino y femenino'),
+  subtitle: T('مَلِك، مَلِكَة'),
+  section: T('El nombre y la frase'),
+  bibleRef: ['MRK.5.34', 'PSA.118.24', 'MAT.22.38'],
+  body: C(`Todo nombre árabe es masculino o femenino. No hay neutro. El género decide la forma del pronombre, del adjetivo y del verbo que lo acompañan.
 
-Juan 1:1-5 tiene cuatro cláusulas cortas. En {فِي الْبَدْءِ} la preposición {فِي} rige el genitivo, visible en la terminación {الْبَدْءِ}; el sustantivo está, pues, en el caso regido y no en el nominativo. En {كَانَ الْكَلِمَةُ} el verbo {كَانَ} expresa estado, y {الْكَلِمَةُ} es el sujeto en nominativo.
+## La marca del femenino
 
-## Predicativo y aposición
+La mayoría de los femeninos termina en {ة} (tāʾ marbūṭa): {مَلِك} (malik) «rey», {مَلِكَة} (malika) «reina», {كَلِمَة} (kalima) «palabra». Antes de ella la vocal es a.
 
-En {وَالْكَلِمَةُ كَانَتْ عِنْدَ اللهِ} el sujeto es {الْكَلِمَةُ}. En el versículo 1, donde el texto dice que la Palabra *era* Dios, {اللهَ} no es sujeto: está en acusativo, como predicativo. Esa es la marca de un versículo que no cabe en una lectura gramatical simple. En {نُورَ النَّاسِ} ocurre lo mismo: {نُورَ} es predicativo y {النَّاسِ} está en genitivo por aposición.
+Al final del habla suena solo a. Cuando la palabra se une a la siguiente, suena t: {كَلِمَةُ اللهِ} (kalimatu llāhi) «la palabra de Dios».
 
-## Tiempo y aspecto
+## Femeninos sin marca
 
-{كَانَ يُضِيءُ النُّورُ} lleva el imperfecto {يُضِيءُ} para describir algo continuo. El versículo 5, {النُّورُ يُضِيءُ فِي الظُّلْمَةِ}, mantiene la luz como agente de una acción que continúa, y {الظُّلْمَة} no la recibe. Nota la diferencia: lo que recibiese la luz sería objeto directo, y eso exigiría la marcación de caso correcta.
+Algunos nombres son femeninos sin {ة}. Mujeres: {أُمّ} (umm) «madre», {بِنْت} (bint) «hija, muchacha». Muchas partes del cuerpo que vienen en par: {يَد} (yad) «mano», {عَيْن} (ʿayn) «ojo». Y algunos que se aprenden uno a uno: {شَمْس} (shams) «sol», {أَرْض} (arḍ) «tierra», {نَفْس} (nafs) «alma».
 
-## Criterio de lectura
+## Él, ella, este, esta
 
-Marca cada cláusula e identifica primero el verbo, luego el sujeto y solo después los demás términos. Casi todos los errores de lectura de Juan 1 nacen de confundir sujeto con predicativo.`),
+{هُوَ} (huwa) es «él» y {هِيَ} (hiya) es «ella». {هذَا} (hādhā) es «este» y {هذِهِ} (hādhihi) es «esta». Ante un nombre con artículo: {هذَا الْبَاب} (hādhā l-bāb) «esta puerta», masculino en árabe, y {هذِهِ الْكَلِمَة} (hādhihi l-kalima) «esta palabra».
+
+El género no tiene por qué coincidir con el del español: «sol» es femenino en árabe, y «puerta» es masculino.`),
   vocab: [
-    V('الْبَدْء', 'بدء', 'principio'),
-    V('كَانَ', 'كان', 'era; estuvo'),
-    V('الْكَلِمَة', 'كلمة', 'la Palabra'),
-    V('عِنْدَ', 'عند', 'junto a'),
-    V('الله', 'الله', 'Dios'),
-    V('فِيهِ', 'في', 'en él; en ello'),
-    V('الْحَيَاة', 'حياة', 'la vida'),
-    V('النَّاس', 'ناس', 'la humanidad'),
-    V('النُّور', 'نور', 'la luz'),
-    V('يُضِيءُ', 'أضاء', 'ilumina'),
-    V('الظُّلْمَة', 'ظلام', 'las tinieblas'),
-    V('وَ', 'و', 'y; también'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Por qué {اللهَ} lleva fatha final?'),
-    options: [T('Es sujeto'), T('Es predicativo de كَانَ'), T('Es plural'), T('Por convención')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('El sustantivo tras {فِي} está en genitivo: completa «فِي ___».'),
-      answer: 'الْبَدْءِ',
-      hint: T('La terminación cambia a -i.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona palabra y significado.'),
-      pairs: [
-        { a: T('luz'), b: T('luz') },
-        { a: T('vida'), b: T('vida') },
-        { a: T('tinieblas'), b: T('tinieblas') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'choose',
-      prompt: T('En {الْكَلِمَةُ كَانَ اللهَ}, ¿qué palabra es sujeto?'),
-      options: [T('اللهَ'), T('الْكَلِمَةُ'), T('كان'), T('y')],
-      answer: 1,
-    },
+    V('مَلِك', 'ملك', '(malik) rey'),
+    V('مَلِكَة', 'ملكة', '(malika) reina'),
+    V('كَلِمَة', 'كلمة', '(kalima) palabra'),
+    V('أُمّ', 'أم', '(umm) madre'),
+    V('أَب', 'أب', '(ab) padre'),
+    V('ابْن', 'ابن', '(ibn) hijo'),
+    V('ابْنَة', 'ابنة', '(ibna) hija'),
+    V('نَفْس', 'نفس', '(nafs) alma'),
+    V('يَد', 'يد', '(yad) mano'),
+    V('هذَا', 'هذا', '(hādhā) este'),
+    V('هذِهِ', 'هذه', '(hādhihi) esta'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('El nombre de {كَانَ} va en nominativo; el predicado puede llevar acusativo.'),
-    },
-    {
-      n: '2',
-      text: T('La fatha final de {اللهَ} marca aquí el acusativo; no es otra forma del nombre.'),
-    },
-    { n: '3', text: T('La {و} inicial enlaza oraciones y puede repetir un elemento ya conocido.') },
+    { n: '1', text: T('{ة} al final de la palabra es casi siempre femenino.') },
+    { n: '2', text: T('Sin pausa, {ة} se lee t; en pausa, solo la vocal a.') },
+    { n: '3', text: T('Masculino: {هُوَ}, {هذَا}. Femenino: {هِيَ}, {هذِهِ}.') },
   ],
   notes: [
-    {
-      label: T('Transcripción'),
-      text: T(
-        'Las vocales largas pueden omitirse en el texto no vocalizado; suelen conservarse en la lectura bíblica vocalizada.',
-      ),
-    },
+    { label: T('Una a que no se escribe'), text: T('En {هذَا} y {هذِهِ} la primera a es larga, pero no tiene alif. Es una grafía antigua, guardada en pocas palabras muy usadas, como {ذلِكَ} (dhālika) «aquel».') },
   ],
   examples: [
-    { text: 'وَالْكَلِمَةُ كَانَ عِنْدَ اللهِ', gloss: T('y la Palabra estaba con Dios') },
-    { text: 'وَالْحَيَاةُ كَانَتْ نُورَ النَّاسِ', gloss: T('y la vida era la luz de la humanidad') },
-    { text: 'وَالنُّورُ يُضِيءُ فِي الظُّلْمَةِ', gloss: T('y la luz brilla en las tinieblas') },
+    { text: 'يَا ابْنَةُ، إِيمَانُكِ قَدْ شَفَاكِ', translit: 'yā bnatu, īmānuki qad shafāki', gloss: T('Hija, tu fe te ha sanado.') },
+    { text: 'هذَا هُوَ الْيَوْمُ', translit: 'hādhā huwa l-yawmu', gloss: T('Este es el día.') },
+    { text: 'هذِهِ هِيَ الْوَصِيَّةُ الْأُولَى', translit: 'hādhihi hiya l-waṣiyyatu l-ūlā', gloss: T('Este es el primer mandamiento.') },
   ],
   tables: [
-    {
-      caption: T('Análisis sintáctico'),
-      head: [T('Segmento'), T('Función'), T('Español')],
-      rows: [
-        ['فِي الْبَدْءِ', 'prep. + gen.', 'no princípio'],
-        ['كَانَ الْكَلِمَةُ', 'verbo + sujeito', 'a Palavra era'],
-        ['عِنْدَ اللهِ', 'prep. + gen.', 'junto a Deus'],
-        ['اللهَ', 'predicativo acusativo', 'era Deus'],
-      ],
-    },
+    { caption: T('Pares de masculino y femenino'), head: [T('Masculino'), T('Femenino'), T('Sentido')], rows: [['مَلِك (malik)', 'مَلِكَة (malika)', T('rey, reina')], ['ابْن (ibn)', 'ابْنَة (ibna)', T('hijo, hija')], ['تِلْمِيذ (tilmīdh)', 'تِلْمِيذَة (tilmīdha)', T('discípulo, discípula')], ['مُؤْمِن (muʾmin)', 'مُؤْمِنَة (muʾmina)', T('creyente')], ['هُوَ (huwa)', 'هِيَ (hiya)', T('él, ella')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Cuál de estos nombres es femenino, aun sin {ة}?'), options: [T('بَيْت'), T('كِتَاب'), T('أَرْض')], answer: 2, explanation: T('{أَرْض} «tierra» es uno de los femeninos sin marca.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Escribe el femenino de {مَلِك}: ___ («reina»)'), answer: 'ملكة', hint: T('Añade la letra del femenino.'), explanation: T('Con {ة} al final, «rey» pasa a «reina»: {مَلِكَة}.') },
+    { kind: 'choose', prompt: T('¿Cómo se dice «esta palabra»?'), options: [T('هذَا الْكَلِمَة'), T('هُوَ الْكَلِمَة'), T('هذِهِ الْكَلِمَة')], answer: 2, explanation: T('{كَلِمَة} es femenino y pide {هذِهِ}.') },
+    { kind: 'match', prompt: T('Une el masculino con el femenino.'), pairs: [{ a: 'ابْن', b: 'ابْنَة' }, { a: 'هُوَ', b: 'هِيَ' }, { a: 'هذَا', b: 'هذِهِ' }, { a: 'مُؤْمِن', b: 'مُؤْمِنَة' }], answer: [0, 1, 2, 3], explanation: T('Los nombres ganan {ة} en femenino; el pronombre y el demostrativo tienen forma propia.') },
   ],
 };

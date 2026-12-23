@@ -2,112 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
-  title: T('Iḍāfa and the Lord’s Prayer'),
-  subtitle: T('Noun construction: from house to kingdom'),
-  section: T('Readings'),
-  body: C(`## What iḍāfa is
+  title: T('The past: كَتَبَ'),
+  subtitle: T('كَتَبَ، كَتَبَتْ، كَتَبْتُ'),
+  section: T('The verb'),
+  bibleRef: ['GEN.1.1', 'JHN.19.22', 'MAT.14.20'],
+  body: C(`Nearly every Arabic word grows from a root of three consonants. From {ك ت ب} come {كَتَبَ} (kataba) "he wrote", {كِتَاب} (kitāb) "book", {كَاتِب} (kātib) "writer" and {مَكْتُوب} (maktūb) "written". The dictionary lists the verb as "he, in the past", because it is the shortest form.
 
-Iḍāfa links two nouns like a phrase without a verb. The first is the **construct**: it loses the article and nunation and takes the ending of the case the clause requires. The second is the **governed**: it keeps the article and the case. In {بَيْتُ اللهِ}, {بَيْتُ} is construct and {اللهِ} governed; the ending {ـِ} shows that the whole iḍāfa is governed by something outside it.
+## The person goes at the end
 
-## Reading it correctly
+In the past, the ending says who acted: {كَتَبْتُ} (katabtu) "I wrote", {كَتَبْتَ} (katabta) "you wrote" (a man), {كَتَبْتِ} (katabti) (a woman), {كَتَبَتْ} (katabat) "she wrote", {كَتَبْنَا} (katabnā) "we wrote", {كَتَبُوا} (katabū) "they wrote". The pronoun is not needed.
 
-Iḍāfa is ambiguous when the last word can also be read on its own. {كَلِمَةُ اللهِ} can be "the word of God" or "the word that is God" — context decides. Compare {مَلَكُوتُ السَّمَاوَاتِ} with {مَلَكُوتُ}: in the first, {السَّمَاوَاتِ} is governed and genitive; in the second, {مَلَكُوتُ} stands alone and nominative.
+The alif at the end of {كَتَبُوا} is written but not read.
 
-## In the Lord's Prayer
+## The middle vowel
 
-The Lord's Prayer is full of iḍāfas: {أَبَانَا} (which is construct before {الَّذِي}), {مَلَكُوت} and {مَشِيئَة}. When the second element is a relative pronoun, it is the pronoun that receives the article and the case: in {أَبَانَا الَّذِي} it is {الَّذِي} that carries definiteness.
+It can be a, i or, more rarely, u: {كَتَبَ}, but {سَمِعَ} (samiʿa) "he heard". Learn it with the verb.
 
-## Reading criterion
+## Verb before subject
 
-When you see two nouns side by side in a verse, assume iḍāfa until proven otherwise: strip the article from the first and check whether the second is genitive. If it is, you have an iḍāfa — and the translation must keep the genitive.`),
+The commonest order in the Bible is verb, subject, object. With the verb first, it stays singular even if the subject is plural: {سَمِعَ التَّلَامِيذُ} (samiʿa t-talāmīdhu) "the disciples heard". If the subject comes first, the verb agrees in number: {التَّلَامِيذُ سَمِعُوا} (at-talāmīdhu samiʿū).
+
+## قَدْ
+
+{قَدْ} (qad) before the past confirms that the thing is already done: "already", "has", or nothing in translation.`),
   vocab: [
-    V('أَبَانَا', 'أب', 'our Father'),
-    V('الَّذِي', 'الذي', 'who; which'),
-    V('السَّمَاوَات', 'سماء', 'the heavens'),
-    V('اسْم', 'اسم', 'name'),
-    V('مَلَكُوت', 'ملكوت', 'kingdom'),
-    V('مَشِيئَة', 'مشية', 'will'),
-    V('خُبْز', 'خبز', 'bread'),
-    V('كَفَّافًا', 'كف', 'sustenance'),
-    V('بَيْت', 'بيت', 'house'),
-    V('الله', 'الله', 'God'),
-    V('إِلَهِي', 'إله', 'my God'),
-    V('تَرَكْتَنِي', 'ترك', 'you forsake me'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What characterizes the first member of an iḍāfa?'),
-    options: [
-      T('It loses {ال} and nunation'),
-      T('It always takes {ال}'),
-      T('It requires a written preposition'),
-      T('It is always feminine'),
-    ],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: ___ اللهِ (house of God).'),
-      answer: 'بَيْتُ',
-      hint: T('No article, and with the case governed by the preposition.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match form and function.'),
-      pairs: [
-        { a: T('our Father'), b: T('father + our') },
-        { a: T('my God'), b: T('God + my') },
-        { a: T('you left me'), b: T('verb + me') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {مَلَكُوتُ السَّمَاوَاتِ}, which word is construct?'),
-      options: [T('السماء'), T('مَلَكُوتُ'), T('الذي'), T('اسم')],
-      answer: 1,
-    },
+    V('خَلَقَ', 'خلق', '(khalaqa) he created'),
+    V('أَكَلَ', 'أكل', '(akala) he ate'),
+    V('شَبِعَ', 'شبع', '(shabiʿa) he was satisfied'),
+    V('سَمِعَ', 'سمع', '(samiʿa) he heard'),
+    V('أَخَذَ', 'أخذ', '(akhadha) he took'),
+    V('فَتَحَ', 'فتح', '(fataḥa) he opened'),
+    V('عَرَفَ', 'عرف', '(ʿarafa) he knew'),
+    V('تِلْمِيذ', 'تلميذ', '(tilmīdh) disciple'),
+    V('جَمِيع', 'جميع', '(jamīʿ) all'),
+    V('قَدْ', 'قد', '(qad) already (before a verb)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('The first member cannot retain {ال} or nunation: {بَيْتُ اللهِ}, not {البيتُ}.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'The second member may be definite: {بَيْتُ اللهِ}; absence of {ال} can indicate indefiniteness.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The translation “of” explains the relation but does not imply a written preposition between the words.',
-      ),
-    },
+    { n: '1', text: T('"I" {-tu}, "you" {-ta} or {-ti}, "she" {-at}, "we" {-nā}, "they" {-ū}.') },
+    { n: '2', text: T('Verb before the subject: singular. Subject before the verb: they agree in number.') },
+    { n: '3', text: T('The dictionary form is "he", in the past: {كَتَبَ}.') },
   ],
   notes: [
-    {
-      label: T('Deep iḍāfa'),
-      text: T('A chain can link more than two nouns: {كَلِمَةُ رَبِّ الْعَالَمِينَ}.'),
-    },
+    { label: T('One verse, two agreements'), text: T('Matthew 14:20 says {فَأَكَلَ الْجَمِيعُ وَشَبِعُوا} (fa-akala l-jamīʿu wa-shabiʿū). The first verb comes before the subject and stays singular; the second comes after it and goes plural.') },
   ],
   examples: [
-    { text: 'أَبَانَا الَّذِي فِي السَّمَاوَاتِ', gloss: T('Our Father who art in heaven') },
-    { text: 'كَلِمَةُ اللهِ', gloss: T('the Word of God') },
-    { text: 'إِلَهِي، إِلَهِي، لِمَاذَا تَرَكْتَنِي؟', gloss: T('My God, my God, why have you forsaken me?') },
+    { text: 'فِي الْبَدْءِ خَلَقَ اللهُ السَّمَاوَاتِ وَالْأَرْضَ', translit: 'fī l-badʾi khalaqa llāhu s-samāwāti wa-l-arḍa', gloss: T('In the beginning God created the heavens and the earth.') },
+    { text: 'مَا كَتَبْتُ قَدْ كَتَبْتُ', translit: 'mā katabtu qad katabtu', gloss: T('What I have written, I have written.') },
+    { text: 'فَأَكَلَ الْجَمِيعُ وَشَبِعُوا', translit: 'fa-akala l-jamīʿu wa-shabiʿū', gloss: T('They all ate and were satisfied.') },
   ],
   tables: [
-    {
-      caption: T('Iḍāfa'),
-      head: [T('Word'), T('Role'), T('Portuguese')],
-      rows: [
-        ['بَيْتُ', 'modificador construído', 'casa de'],
-        ['اللهِ', 'regido', 'Deus'],
-        ['كَلِمَةُ', 'modificador construído', 'Palavra de'],
-        ['مَلَكُوتُ السَّمَاوَاتِ', 'construto + regido', 'reino dos céus'],
-      ],
-    },
+    { caption: T('كَتَبَ "to write" in the past'), head: [T('Person'), 'Singular', T('Dual'), 'Plural'], rows: [[T('he, they'), 'كَتَبَ (kataba)', 'كَتَبَا (katabā)', 'كَتَبُوا (katabū)'], [T('she, they (women)'), 'كَتَبَتْ (katabat)', 'كَتَبَتَا (katabatā)', 'كَتَبْنَ (katabna)'], [T('you (men)'), 'كَتَبْتَ (katabta)', 'كَتَبْتُمَا (katabtumā)', 'كَتَبْتُمْ (katabtum)'], [T('you (women)'), 'كَتَبْتِ (katabti)', 'كَتَبْتُمَا (katabtumā)', 'كَتَبْتُنَّ (katabtunna)'], [T('I, we'), 'كَتَبْتُ (katabtu)', '–', 'كَتَبْنَا (katabnā)']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which form means "she wrote"?'), options: [T('كَتَبْتُ'), T('كَتَبَتْ'), T('كَتَبْتَ')], answer: 1, explanation: T('The "she" ending is {-at}: the vowel comes before the t. In {-tu} and {-ta} it comes after.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write "we wrote" (verb {كَتَبَ}): ___'), answer: 'كتبنا', hint: T('The "we" ending is -nā.'), explanation: T('Drop the final a and add the "we" ending: {كَتَبْنَا}.') },
+    { kind: 'choose', prompt: T('Verb first: how do you say "the disciples heard"?'), options: [T('سَمِعُوا التَّلَامِيذُ'), T('سَمِعَ التَّلَامِيذُ'), T('سَمِعْنَا التَّلَامِيذُ')], answer: 1, explanation: T('Before the subject the verb stays singular. The plural appears only when the subject comes first.') },
+    { kind: 'match', prompt: T('Match the verb with the person.'), pairs: [{ a: 'كَتَبُوا', b: T('they') }, { a: 'كَتَبْنَا', b: T('we') }, { a: 'كَتَبْتِ', b: T('you (to a woman)') }, { a: 'كَتَبَ', b: T('he') }], answer: [0, 1, 2, 3], explanation: T('The verb ending already says who acted.') },
   ],
 };

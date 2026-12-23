@@ -2,109 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 5,
-  title: T('Reading: John 1:1–5'),
-  subtitle: T('فِي الْبَدْءِ كَانَ الْكَلِمَةُ'),
-  section: T('Readings'),
-  body: C(`## The passage in blocks
+  title: T('Masculine and feminine'),
+  subtitle: T('مَلِك، مَلِكَة'),
+  section: T('Noun and sentence'),
+  bibleRef: ['MRK.5.34', 'PSA.118.24', 'MAT.22.38'],
+  body: C(`Every Arabic noun is masculine or feminine. There is no neuter. Gender decides the form of the pronoun, adjective and verb that go with it.
 
-John 1:1-5 has four short clauses. In {فِي الْبَدْءِ} the preposition {فِي} governs the genitive, visible in the ending {الْبَدْءِ}; the noun is thus in the governed case, not the nominative. In {كَانَ الْكَلِمَةُ} the verb {كَانَ} expresses state, and {الْكَلِمَةُ} is the nominative subject.
+## The feminine mark
 
-## Predicative and apposition
+Most feminine nouns end in {ة} (tāʾ marbūṭa): {مَلِك} (malik) "king", {مَلِكَة} (malika) "queen", {كَلِمَة} (kalima) "word". The vowel before it is a.
 
-In {وَالْكَلِمَةُ كَانَتْ عِنْدَ اللهِ} the subject is {الْكَلِمَةُ}. In verse 1, where the text says the Word *was* God, {اللهَ} is not a subject: it stands in the accusative, as a predicate. That is the mark of a verse that does not fit a plain grammatical reading. In {نُورَ النَّاسِ} the same happens: {نُورَ} is predicative and {النَّاسِ} is genitive by apposition.
+At the end of speech it sounds just a. When the word is linked to the next, it sounds t: {كَلِمَةُ اللهِ} (kalimatu llāhi) "the word of God".
 
-## Tense and aspect
+## Feminine without a mark
 
-{كَانَ يُضِيءُ النُّورُ} has the imperfect {يُضِيءُ} describing something continuous. Verse 5, {النُّورُ يُضِيءُ فِي الظُّلْمَةِ}, keeps the light as agent of an action that continues, and {الظُّلْمَة} does not receive it. Note the difference: what received the light would be a direct object, which would need the right case marking.
+Some nouns are feminine without {ة}. Women: {أُمّ} (umm) "mother", {بِنْت} (bint) "daughter, girl". Many parts of the body that come in pairs: {يَد} (yad) "hand", {عَيْن} (ʿayn) "eye". And some that are learned one by one: {شَمْس} (shams) "sun", {أَرْض} (arḍ) "earth", {نَفْس} (nafs) "soul".
 
-## Reading criterion
+## He, she, this
 
-Mark each clause, identify the verb first, then the subject, and only then the remaining terms. Nearly every misreading of John 1 comes from exchanging subject and predicate.`),
+{هُوَ} (huwa) is "he" and {هِيَ} (hiya) is "she". {هذَا} (hādhā) is masculine "this" and {هذِهِ} (hādhihi) is feminine "this". Before a noun with the article: {هذَا الْبَاب} (hādhā l-bāb) "this door" and {هذِهِ الْكَلِمَة} (hādhihi l-kalima) "this word".
+
+Things have gender too, which English does not mark: a door is "he" in Arabic, and the sun is "she".`),
   vocab: [
-    V('الْبَدْء', 'بدء', 'beginning'),
-    V('كَانَ', 'كان', 'was'),
-    V('الْكَلِمَة', 'كلمة', 'the Word'),
-    V('عِنْدَ', 'عند', 'with; at'),
-    V('الله', 'الله', 'God'),
-    V('فِيهِ', 'في', 'in him; in it'),
-    V('الْحَيَاة', 'حياة', 'the life'),
-    V('النَّاس', 'ناس', 'humanity'),
-    V('النُّور', 'نور', 'the light'),
-    V('يُضِيءُ', 'أضاء', 'shines'),
-    V('الظُّلْمَة', 'ظلام', 'the darkness'),
-    V('وَ', 'و', 'and'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Why does {اللهَ} have a final fatha?'),
-    options: [
-      T('It is the subject'),
-      T('It is predicative after كَانَ'),
-      T('It is plural'),
-      T('By convention'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('The noun after {فِي} is genitive: complete “فِي ___”.'),
-      answer: 'الْبَدْءِ',
-      hint: T('The ending changes to -i.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match word and meaning.'),
-      pairs: [
-        { a: T('light'), b: T('light') },
-        { a: T('life'), b: T('life') },
-        { a: T('darkness'), b: T('darkness') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'choose',
-      prompt: T('In {الْكَلِمَةُ كَانَ اللهَ}, which word is the subject?'),
-      options: [T('اللهَ'), T('الْكَلِمَةُ'), T('كان'), T('and')],
-      answer: 1,
-    },
+    V('مَلِك', 'ملك', '(malik) king'),
+    V('مَلِكَة', 'ملكة', '(malika) queen'),
+    V('كَلِمَة', 'كلمة', '(kalima) word'),
+    V('أُمّ', 'أم', '(umm) mother'),
+    V('أَب', 'أب', '(ab) father'),
+    V('ابْن', 'ابن', '(ibn) son'),
+    V('ابْنَة', 'ابنة', '(ibna) daughter'),
+    V('نَفْس', 'نفس', '(nafs) soul'),
+    V('يَد', 'يد', '(yad) hand'),
+    V('هذَا', 'هذا', '(hādhā) this (masculine)'),
+    V('هذِهِ', 'هذه', '(hādhihi) this (feminine)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('The noun after {كَانَ} is nominative; its predicate may take the accusative.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'The final fatha in {اللهَ} marks the accusative here; it is not a separate name form.',
-      ),
-    },
-    { n: '3', text: T('Initial {و} links clauses and may repeat a known element.') },
+    { n: '1', text: T('{ة} at the end of a word is nearly always feminine.') },
+    { n: '2', text: T('Without a pause, {ة} is read t; in pause, just the vowel a.') },
+    { n: '3', text: T('Masculine: {هُوَ}, {هذَا}. Feminine: {هِيَ}, {هذِهِ}.') },
   ],
   notes: [
-    {
-      label: T('Transcription'),
-      text: T(
-        'Long vowels may be unexpressed in unvocalized text; they normally persist in fully vocalized biblical reading.',
-      ),
-    },
+    { label: T('An a that is not written'), text: T('In {هذَا} and {هذِهِ} the first a is long but has no alif. It is an old spelling kept in a few very common words, such as {ذلِكَ} (dhālika) "that".') },
   ],
   examples: [
-    { text: 'وَالْكَلِمَةُ كَانَ عِنْدَ اللهِ', gloss: T('and the Word was with God') },
-    { text: 'وَالْحَيَاةُ كَانَتْ نُورَ النَّاسِ', gloss: T('and the life was the light of humanity') },
-    { text: 'وَالنُّورُ يُضِيءُ فِي الظُّلْمَةِ', gloss: T('and the light shines in the darkness') },
+    { text: 'يَا ابْنَةُ، إِيمَانُكِ قَدْ شَفَاكِ', translit: 'yā bnatu, īmānuki qad shafāki', gloss: T('Daughter, your faith has healed you.') },
+    { text: 'هذَا هُوَ الْيَوْمُ', translit: 'hādhā huwa l-yawmu', gloss: T('This is the day.') },
+    { text: 'هذِهِ هِيَ الْوَصِيَّةُ الْأُولَى', translit: 'hādhihi hiya l-waṣiyyatu l-ūlā', gloss: T('This is the first commandment.') },
   ],
   tables: [
-    {
-      caption: T('Syntactic analysis'),
-      head: [T('Segment'), T('Function'), T('Portuguese')],
-      rows: [
-        ['فِي الْبَدْءِ', 'prep. + gen.', 'no princípio'],
-        ['كَانَ الْكَلِمَةُ', 'verbo + sujeito', 'a Palavra era'],
-        ['عِنْدَ اللهِ', 'prep. + gen.', 'junto a Deus'],
-        ['اللهَ', 'predicativo acusativo', 'era Deus'],
-      ],
-    },
+    { caption: T('Masculine and feminine pairs'), head: [T('Masculine'), T('Feminine'), T('Meaning')], rows: [['مَلِك (malik)', 'مَلِكَة (malika)', T('king, queen')], ['ابْن (ibn)', 'ابْنَة (ibna)', T('son, daughter')], ['تِلْمِيذ (tilmīdh)', 'تِلْمِيذَة (tilmīdha)', T('disciple')], ['مُؤْمِن (muʾmin)', 'مُؤْمِنَة (muʾmina)', T('believer')], ['هُوَ (huwa)', 'هِيَ (hiya)', T('he, she')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which of these nouns is feminine, even without {ة}?'), options: [T('بَيْت'), T('كِتَاب'), T('أَرْض')], answer: 2, explanation: T('{أَرْض} "earth" is one of the feminine nouns without a mark.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write the feminine of {مَلِك}: ___ ("queen")'), answer: 'ملكة', hint: T('Add the feminine letter.'), explanation: T('With {ة} at the end, "king" becomes "queen": {مَلِكَة}.') },
+    { kind: 'choose', prompt: T('How do you say "this word"?'), options: [T('هذَا الْكَلِمَة'), T('هُوَ الْكَلِمَة'), T('هذِهِ الْكَلِمَة')], answer: 2, explanation: T('{كَلِمَة} is feminine and calls for {هذِهِ}.') },
+    { kind: 'match', prompt: T('Match the masculine with the feminine.'), pairs: [{ a: 'ابْن', b: 'ابْنَة' }, { a: 'هُوَ', b: 'هِيَ' }, { a: 'هذَا', b: 'هذِهِ' }, { a: 'مُؤْمِن', b: 'مُؤْمِنَة' }], answer: [0, 1, 2, 3], explanation: T('Nouns gain {ة} in the feminine; the pronoun and the demonstrative have their own form.') },
   ],
 };

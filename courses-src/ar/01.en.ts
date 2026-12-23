@@ -2,118 +2,59 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
-  title: T('The Arabic alphabet'),
-  subtitle: T('28 letters, right to left'),
-  section: T('Alphabet and writing'),
-  body: C(`## The direction of writing
+  title: T('The 28 letters and how they join'),
+  subtitle: T('ا ب ت ث ج ح خ'),
+  section: T('Letters and sounds'),
+  bibleRef: ['JHN.11.35', 'JHN.4.24', 'JHN.8.12'],
+  body: C(`Arabic is written from right to left. There are 28 letters and no capitals. The form in brackets, in Latin letters, shows how each word sounds: {نُور} (nūr) "light", {بَاب} (bāb) "door".
 
-Arabic is read and written from RIGHT to LEFT, and letters change shape according to position: initial, medial, final or isolated. In {الْكَلِمَةُ} the letter {ك} looks different from when it stands alone, and so do the others. Punctuation is optional in traditional writing: reading is guided by context.
+## Each letter has shapes
 
-## The 28 letters
+Inside a word the letters hold hands, as in our joined handwriting. So the same letter changes a little at the start, in the middle and at the end. {ب} (b) alone has a long tail; at the start of a word only the tooth with its dot is left: {بـ}.
 
-There are 28 letters, plus {ة} and {ء} — which traditional counts treat as separate forms. Compare the sounds with Latin: {ب} [b] and {ت} [t] coincide; {ج} has [ʒ] and {غ} has [ɣ], both absent from Portuguese; {ح} and {ه} are strong h-like fricatives, and so are {خ} and {ه}. The letter {ع} has no Portuguese equivalent: it is a pharyngeal.
+## The dots
 
-## Joining forms
+Many letters share one body and are told apart by dots. {ب} (b) has one dot below, {ت} (t) has two above, {ث} (th) has three above. The same goes for {ج} (j), {ح} (ḥ) and {خ} (kh).
 
-A letter changes shape when it joins the one that follows. This applies to {بـ-ب-ب} and to the rest; only six letters — {ا د ذ ر ز و} — never join what follows, because they occur only at the start or the end of a word. That is why {الله} is read alif-lam-lam-hā, with the two lams joined.
+## Six that let go
 
-## Vowel notation
+{ا}, {د}, {ذ}, {ر}, {ز} and {و} join the letter before them but not the one after. After them the next letter starts afresh. In {نُور}, {ن} touches {و}, and {ر} stands apart.
 
-Biblical text carries short vowels above and below the consonants: {كَتَبَ} is ka-ta-ba. They are not accents but pronunciation information, and they are always present. {سْ} marks the absence of a vowel. The same consonantal skeleton can therefore be read differently depending on the vowels.
+## Three long letters
 
-## Reading criterion
-
-Read the consonantal skeleton of the word first, then the vowels. On meeting {قُلْ}, identify {ق} as the verbal root and the vowels as marking tense and person — the first step into lesson 3.`),
+{ا}, {و} and {ي} are also used to write the long vowels ā, ū and ī. Short vowels are signs off the line, the subject of the next lesson.`),
   vocab: [
-    V('ا', 'ا', 'alif'),
-    V('ب', 'ب', 'ba'),
-    V('ت', 'ت', 'ta'),
-    V('ث', 'ث', 'tha'),
-    V('ج', 'ج', 'jim'),
-    V('ح', 'ح', 'ha'),
-    V('خ', 'خ', 'kha'),
-    V('د', 'د', 'dal'),
-    V('ذ', 'ذ', 'dhal'),
-    V('ر', 'ر', 'ra'),
-    V('س', 'س', 'sin'),
-    V('ص', 'ص', 'sad'),
-    V('ط', 'ط', 'emphatic ta'),
-    V('ع', 'ع', 'ayn'),
-    V('ف', 'ف', 'fa'),
-    V('ق', 'ق', 'qaf'),
-    V('ك', 'ك', 'kaf'),
-    V('ل', 'ل', 'lam'),
-    V('م', 'م', 'mim'),
-    V('ن', 'ن', 'nun'),
-    V('ه', 'ه', 'ha'),
-    V('و', 'و', 'waw'),
-    V('ي', 'ي', 'ya'),
-    V('الله', 'الله', 'God'),
-    V('نُور', 'نور', 'light'),
-    V('كَلِمَة', 'كلمة', 'word'),
-    V('حَيَاة', 'حياة', 'life'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which way is Arabic read?'),
-    options: [
-      T('From left to right'),
-      T('From right to left'),
-      T('Top to bottom'),
-      T('In columns'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Write the 28 core letters in standard order.'),
-      answer: 'ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي',
-      hint: T('Start with ا and end with ي.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match sounds to letters.'),
-      pairs: [
-        { a: T('ba'), b: T('ب') },
-        { a: T('kha'), b: T('خ') },
-        { a: T('ayn'), b: T('ع') },
-      ],
-      answer: [0, 1, 2],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which mark indicates i?'),
-      options: [T('fatha'), T('kasra'), T('ḍamma'), T('sukun')],
-      answer: 1,
-    },
+    V('نُور', 'نور', '(nūr) light'),
+    V('بَاب', 'باب', '(bāb) door'),
+    V('بَيْت', 'بيت', '(bayt) house'),
+    V('كِتَاب', 'كتاب', '(kitāb) book'),
+    V('رَبّ', 'رب', '(rabb) lord'),
+    V('سَلَام', 'سلام', '(salām) peace'),
+    V('يَوْم', 'يوم', '(yawm) day'),
+    V('رُوح', 'روح', '(rūḥ) spirit'),
+    V('عَالَم', 'عالم', '(ʿālam) world'),
+    V('يَسُوع', 'يسوع', '(yasūʿ) Jesus'),
   ],
   rules: [
-    { n: '1', text: T('Reading runs from right to left.') },
-    { n: '2', text: T('Six letters — ا د ذ ر ز و — join only to the preceding letter.') },
-    { n: '3', text: T('Short vowels are written with fatha ـَ, kasra ـِ, and ḍamma ـُ.') },
+    { n: '1', text: T('Read from right to left.') },
+    { n: '2', text: T('{ا}, {د}, {ذ}, {ر}, {ز} and {و} do not join the next letter.') },
+    { n: '3', text: T('The dots are part of the letter: change the dot and you change the letter.') },
   ],
   notes: [
-    { label: T('Pronunciation'), text: T('Vowels are clear; consonant articulation is implied.') },
+    { label: T('Two letters in one piece'), text: T('{ل} (l) followed by {ا} (ā) is written as one special piece: {لا} (lā), the word "no, not". You also see it inside {سَلَام} (salām) "peace".') },
   ],
   examples: [
-    { text: 'نُور', gloss: T('nūr — light') },
-    { text: 'كَلِمَة', gloss: T('kalima — word') },
-    { text: 'بَيْت', gloss: T('bayt — house; joining makes it readable') },
+    { text: 'بَكَى يَسُوعُ.', translit: 'bakā yasūʿu.', gloss: T('Jesus wept.') },
+    { text: 'اللهُ رُوحٌ', translit: 'Allāhu rūḥun', gloss: T('God is spirit.') },
+    { text: 'أَنَا هُوَ نُورُ الْعَالَمِ', translit: 'anā huwa nūru l-ʿālami', gloss: T('I am the light of the world.') },
   ],
   tables: [
-    {
-      caption: T('Letters and sounds'),
-      head: [T('Group'), T('Letters'), T('Notes')],
-      rows: [
-        ['alif, wāw, yāʾ', 'ا و ي', T('Do not form an open syllable on their own')],
-        [
-          T('consonants'),
-          'ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه',
-          T('Allow closed syllables'),
-        ],
-        ['hamza', 'ء أ إ ؤ ئ', T('Indicates a glottal stop or vowel onset')],
-      ],
-    },
+    { caption: T('The letters in alphabetical order'), head: [T('Letter'), T('Sound'), T('Name'), T('Start'), T('Middle'), T('End')], rows: [['ا', 'ā', 'alif', 'ا', 'ـا', 'ـا'], ['ب', 'b', 'bāʾ', 'بـ', 'ـبـ', 'ـب'], ['ت', 't', 'tāʾ', 'تـ', 'ـتـ', 'ـت'], ['ث', 'th', 'thāʾ', 'ثـ', 'ـثـ', 'ـث'], ['ج', 'j', 'jīm', 'جـ', 'ـجـ', 'ـج'], ['ح', 'ḥ', 'ḥāʾ', 'حـ', 'ـحـ', 'ـح'], ['خ', 'kh', 'khāʾ', 'خـ', 'ـخـ', 'ـخ'], ['د', 'd', 'dāl', 'د', 'ـد', 'ـد'], ['ذ', 'dh', 'dhāl', 'ذ', 'ـذ', 'ـذ'], ['ر', 'r', 'rāʾ', 'ر', 'ـر', 'ـر'], ['ز', 'z', 'zāy', 'ز', 'ـز', 'ـز'], ['س', 's', 'sīn', 'سـ', 'ـسـ', 'ـس'], ['ش', 'sh', 'shīn', 'شـ', 'ـشـ', 'ـش'], ['ص', 'ṣ', 'ṣād', 'صـ', 'ـصـ', 'ـص'], ['ض', 'ḍ', 'ḍād', 'ضـ', 'ـضـ', 'ـض'], ['ط', 'ṭ', 'ṭāʾ', 'طـ', 'ـطـ', 'ـط'], ['ظ', 'ẓ', 'ẓāʾ', 'ظـ', 'ـظـ', 'ـظ'], ['ع', 'ʿ', 'ʿayn', 'عـ', 'ـعـ', 'ـع'], ['غ', 'gh', 'ghayn', 'غـ', 'ـغـ', 'ـغ'], ['ف', 'f', 'fāʾ', 'فـ', 'ـفـ', 'ـف'], ['ق', 'q', 'qāf', 'قـ', 'ـقـ', 'ـق'], ['ك', 'k', 'kāf', 'كـ', 'ـكـ', 'ـك'], ['ل', 'l', 'lām', 'لـ', 'ـلـ', 'ـل'], ['م', 'm', 'mīm', 'مـ', 'ـمـ', 'ـم'], ['ن', 'n', 'nūn', 'نـ', 'ـنـ', 'ـن'], ['ه', 'h', 'hāʾ', 'هـ', 'ـهـ', 'ـه'], ['و', 'w, ū', 'wāw', 'و', 'ـو', 'ـو'], ['ي', 'y, ī', 'yāʾ', 'يـ', 'ـيـ', 'ـي']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which of these letters does not join the next one?'), options: [T('ب'), T('د'), T('س')], answer: 1, explanation: T('{د} is one of the six letters that let go: {ا}, {د}, {ذ}, {ر}, {ز}, {و}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Write "door" (bāb) in Arabic: ___'), answer: 'باب', hint: T('Three letters; the long vowel is written too.'), explanation: T('The sound ā is written with alif, and alif does not join the letter after it.') },
+    { kind: 'choose', prompt: T('Which letter has three dots above?'), options: [T('ت'), T('ث'), T('ب')], answer: 1, explanation: T('{ث} (th) has three dots above; {ت} (t) has two; {ب} (b) has one below.') },
+    { kind: 'match', prompt: T('Match the letter with its sound.'), pairs: [{ a: 'ن', b: 'n' }, { a: 'ر', b: 'r' }, { a: 'م', b: 'm' }, { a: 'ك', b: 'k' }], answer: [0, 1, 2, 3], explanation: T('Each of these four letters has a single sound, and the transcription uses a single sign for it.') },
   ],
 };

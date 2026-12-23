@@ -2,170 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 28,
-  title: T('Pessoas do verbo e as duas negações'),
-  subtitle: T('كَتَبْتُ، أَكْتُبُ، لَمْ يَكُنْ'),
-  section: T('O verbo'),
-  body: C(`## Duas séries, dois jeitos de marcar a pessoa
+  title: T('«Se»: três tipos de condição'),
+  subtitle: T('إِنْ، إِذَا، لَوْ'),
+  section: T('As palavras pequenas'),
+  bibleRef: ['JHN.14.15', 'JHN.11.21', 'ROM.8.31', 'JHN.14.28'],
+  body: C(`O árabe escolhe a palavra «se» conforme a chance de a coisa acontecer.
 
-O verbo árabe flexiona a pessoa de duas maneiras, e a escolha entre elas depende da voz. **O perfeito flexiona por sufixos, colados no fim da palavra; o imperfeito flexiona por prefixos, colados no começo.**
+## {إِنْ}: pode ser ou não
 
-No perfeito, a primeira pessoa é {كَتَبْتُ}, a segunda {كَتَبْتَ} ou {كَتَبْتِ}, a terceira {كَتَبَ} e {كَتَبَتْ}, e o plural {كَتَبْنَا}, {كَتَبْتُمْ}, {كَتَبُوا}. No imperfeito, os mesmos lugares são ocupados por prefixos: {أَكْتُبُ}, {تَكْتُبُ}, {تَكْتُبُ}, {نَكْتُبُ}, {تَكْتُبُونَ}, {يَكْتُبُونَ}.
+{إِنْ} (in) deixa a questão aberta. O verbo vem na forma cortada, nas duas partes, {إِنْ تَكْتُبْ أَقْرَأْ} (in taktub aqraʾ) «se escreveres, eu leio», ou no passado, {إِنْ كَتَبْتَ قَرَأْتُ} (in katabta qaraʾtu), com o mesmo sentido. Depois de {إِنْ} o passado não fala de ontem; só põe a condição.
 
-A terceira pessoa do perfeito é o ponto que interessa. Não há sufixo nenhum, e é por isso que {كَتَبَ} e {كَتَبَتْ} quase se escrevem igual: a diferença está na {تْ} final e no gênero do substantivo. Uma regra basta para ler quase todas as formas do perfeito sem decorar nada.
+## {إِذَا}: quando, se
 
-## O passado negativo tem uma forma que não flexiona
+{إِذَا} (idhā) espera que a coisa aconteça: {إِذَا جَاءَ الْمَلِكُ} (idhā jāʾa l-maliku) «quando o rei vier». O verbo costuma estar no passado, com sentido de futuro.
 
-E aqui está a exceção, que é a mais bonita e a mais ingrata do verbo árabe.
+## {لَوْ}: não foi assim
 
-O passado negativo é {لَمْ} mais o verbo no **jussivo**, não no indicativo. {لَمْ يَكُنْ} é "não estava", e não {لَمْ يَكُونُ} nem {لَمْ يَكُونَ}. O que acontece com o jussivo é que a vogal final cai, e é por isso que a negação do passado tem um som diferente da positiva em quase toda forma.
+{لَوْ} (law) imagina o que não é ou não foi: {لَوْ كُنْتَ} (law kunta) «se tu fosses, se tivesses sido». A resposta muitas vezes começa com {لَ} (la): {لَوْ جَاءَ لَرَأَيْتُهُ} (law jāʾa la-raʾaytuhu) «se ele tivesse vindo, eu o teria visto».
 
-Dois verbos quebram a série, e é o que torna o grupo instrutivo. **{لَمْ يَكُنْ} e {لَمْ يَأْتِ} perdem letras depois de {لَمْ}.** O {كَانَ} perde o {و}, o {جَاءَ} perde o {أ} e troca o {ت} final por {تْ}. Quem flexiona por regra escreve {لَمْ يَكُونْ}, e essa forma não aparece em nenhum texto.
+## O {فَ} da resposta
 
-A flexão da negação também é menor que a do positivo, e isso é uma regra só: a pessoa do passado negativo aparece no **pronome**, não no verbo. {لَمْ أَكُنْ} é a primeira pessoa, {لَمْ نَكُنْ} é a primeira do plural, {لَمْ يَكُنْ} é a terceira. São três formas para seis lugares, e a redução é real.
+Se a resposta é uma ordem, uma pergunta ou uma frase sem verbo, ela costuma começar com {فَ} (fa): em João 14:15, {فَاحْفَظُوا} (fa-ḥfaẓū) «então guardai».
 
-## As duas negações
+## {مَنْ}: quem quer que
 
-Reunindo o que já vem de {لا} com o que vem de {لَمْ}, o quadro fecha e fica pequeno o bastante para ser memorizado inteiro.
-
-O passado é {لَمْ} mais jussivo. O presente é {لا} mais indicativo. O futuro é {لَنْ} mais subjuntivo. E {مَا} mais indicativo é a negação sem referência de tempo, que é a mais antiga das quatro e a que aparece nos textos mais velhos.
-
-Cada negação traz seu próprio modo verbal, e essa é a parte que se memoriza: **jussivo com {لَمْ}, indicativo com {لا} e {مَا}, subjuntivo com {لَنْ}.** O resto da flexão é o mesmo do positivo. Um leitor que conhece a negação e a voz lê qualquer forma negativa do verbo.
-
-## Critério de leitura
-
-Em {لَا تَأْتِ فِيَنَا تَجْرِيَةً} a negação traz uma das duas formas que ninguém flexiona por regra. {لَا} manda o verbo para o jussivo, e o jussivo de {أَتى} é {يَأْتِ}, com o {أ} caído e o {ت} trocado. Uma pessoa que está aprendendo escreve {لَا يَأْتِي}, que é uma forma que existe e significa outra coisa: "não éEle que vem".
-
-É por isso que o jussivo das raízes fracas merece atenção: as duas formas ficam perto o bastante para se confundirem, e a confusão troca uma prohibition por uma afirmação negada.`),
+{مَنْ} (man) também abre condição: «quem fizer isto».`),
   vocab: [
-    V('كَتَبْتُ', 'كتب', 'eu escrevi'),
-    V('كَتَبْتَ', 'كتب', 'tu escreveste'),
-    V('كَتَبْتِ', 'كتب', 'tu escreveste'),
-    V('كَتَبَتْ', 'كتب', 'ela escreveu'),
-    V('كَتَبْنَا', 'كتب', 'nós escrevemos'),
-    V('كَتَبْتُمْ', 'كتب', 'vós escrevestes'),
-    V('كَتَبُوا', 'كتب', 'eles escreveram'),
-    V('أَكْتُبُ', 'كتب', 'eu escrevo'),
-    V('تَكْتُبُ', 'كتب', 'tu escreves'),
-    V('يَكْتُبُ', 'كتب', 'ele escreve'),
-    V('تَكْتُبِينَ', 'كتب', 'tu escreves'),
-    V('نَكْتُبُ', 'كتب', 'nós escrevemos'),
-    V('يَكْتُبُونَ', 'كتب', 'eles escrevem'),
-    V('لَمْ أَكُنْ', 'كان', 'eu não estava'),
-    V('لَمْ يَكُنْ', 'كان', 'não estava'),
-    V('لَمْ يَأْتِ', 'أتى', 'não veio'),
-    V('كَانَ', 'كان', 'era; estava'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Como o perfeito flexiona a pessoa?'),
-    options: [T('Por prefixos'), T('Por sufixos'), T('Por partículas'), T('Não flexiona')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete o passado negativo: “não estava” é {لَمْ ___}.'),
-      answer: 'يَكُنْ',
-      hint: T('O {و} do verbo {يَكُون} cai depois de {لَمْ}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Associe pessoa e forma do perfeito.'),
-      pairs: [
-        { a: T('كَتَبْتُ'), b: T('primeira pessoa') },
-        { a: T('كَتَبْتَ'), b: T('segunda pessoa') },
-        { a: T('كَتَبَتْ'), b: T('terceira pessoa feminina') },
-        { a: T('كَتَبُوا'), b: T('plural') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual é o jussivo de {يَكُون} depois de {لَمْ}?'),
-      options: [T('يَكُونُ'), T('يَكُونَ'), T('يَكُنْ'), T('يَكُونُوا')],
-      answer: 2,
-    },
-    {
-      kind: 'choose',
-      prompt: T('Como o imperfeito flexiona a pessoa?'),
-      options: [T('Por prefixos'), T('Por sufixos'), T('Por partículas'), T('Não flexiona')],
-      answer: 0,
-    },
+    V('إِنْ', 'إن', '(in) se (aberto)'),
+    V('إِذَا', 'إذا', '(idhā) quando, se'),
+    V('لَوْ', 'لو', '(law) se (irreal)'),
+    V('حَفِظَ', 'حفظ', '(ḥafiẓa) guardou'),
+    V('وَصِيَّة', 'وصية', '(waṣiyya) mandamento'),
+    V('مَاتَ', 'مات', '(māta) morreu'),
+    V('عَطِشَ', 'عطش', '(ʿaṭisha) teve sede'),
+    V('فَرِحَ', 'فرح', '(fariḥa) alegrou-se'),
+    V('قَرَأَ', 'قرأ', '(qaraʾa) leu'),
+    V('سَيِّد', 'سيد', '(sayyid) senhor'),
   ],
   rules: [
-    { n: '1', text: T('**O perfeito flexiona por sufixos e o imperfeito por prefixos.**') },
-    {
-      n: '2',
-      text: T(
-        'A terceira pessoa do perfeito não tem sufixo: {كَتَبَ} e {كَتَبَتْ} só diferem na {تْ} final e no gênero do nome.',
-      ),
-    },
-    { n: '3', text: T('O dual e o jussivo cortam o padrão: {كَتَبْتُمَا} e {لَمْ يَكْتُبْ}.') },
-    { n: '4', text: T('O passado negativo é {لَمْ} mais o jussivo, não mais o indicativo.') },
-    { n: '5', text: T('{يَكُون} e {يَأْتِي} perdem letras depois de {لَمْ}: {لَمْ يَكُنْ}, {لَمْ يَأْتِ}.') },
+    { n: '1', text: T('{إِنْ}: possível. {إِذَا}: esperado. {لَوْ}: irreal.') },
+    { n: '2', text: T('Depois de {إِنْ} e {إِذَا}, o passado costuma ter sentido de presente ou futuro.') },
+    { n: '3', text: T('Ordem, pergunta ou frase sem verbo na resposta: {فَ}.') },
   ],
   notes: [
-    {
-      label: T('Os dois verbos que quebram a série'),
-      text: T(
-        '{كَانَ} e {جَاءَ} são os únicos que perdem letras na forma negativa. A perda é visível e irregular: {لَمْ يَكُنْ} perde o {و}, e {لَمْ يَأْتِ} perde o {أ} e troca o {ت}. Quem flexiona por regra escreve {لَمْ يَكُونْ}, e ninguém pronuncia isso.',
-      ),
-    },
-    {
-      label: T('Por que o negativo flexiona menos'),
-      text: T(
-        'A pessoa do passado negativo aparece no pronome, não no verbo: {لَمْ أَكُنْ} é a primeira pessoa e {لَمْ نَكُنْ} a primeira do plural. São três formas para seis lugares, e a redução é real.',
-      ),
-    },
+    { label: T('A frase de Marta'), text: T('Em João 11:21 a resposta é {لَمْ يَمُتْ أَخِي} (lam yamut akhī) «meu irmão não teria morrido». O {لَوْ} do começo avisa que isso não aconteceu: Lázaro morreu.') },
   ],
   examples: [
-    { text: 'كَتَبْتُ', gloss: T('eu escrevi; sufixo {ـتُ}') },
-    { text: 'كَتَبْتَ', gloss: T('tu escreveste; sufixo {ـتَ}') },
-    { text: 'كَتَبَتْ', gloss: T('ela escreveu; sufixo {ـتْ}') },
-    { text: 'كَتَبُوا', gloss: T('eles escreveram; sufixo {ـوا}') },
-    { text: 'أَكْتُبُ', gloss: T('eu escrevo; prefixo {أَ}') },
-    { text: 'يَكْتُبُونَ', gloss: T('eles escrevem; prefixo {يَ}') },
-    { text: 'لَمْ أَكُنْ', gloss: T('eu não estava') },
-    { text: 'لَمْ يَكُنْ', gloss: T('não estava; o {و} caiu') },
-    { text: 'لَمْ يَأْتِ', gloss: T('não veio; o {أ} caiu') },
+    { text: 'إِنْ كُنْتُمْ تُحِبُّونَنِي فَاحْفَظُوا وَصَايَايَ', translit: 'in kuntum tuḥibbūnanī fa-ḥfaẓū waṣāyāya', gloss: T('Se me amais, guardai os meus mandamentos.') },
+    { text: 'لَوْ كُنْتَ ههُنَا لَمْ يَمُتْ أَخِي', translit: 'law kunta hāhunā lam yamut akhī', gloss: T('Se tivesses estado aqui, meu irmão não teria morrido.') },
+    { text: 'إِنْ كَانَ اللهُ مَعَنَا، فَمَنْ عَلَيْنَا؟', translit: 'in kāna llāhu maʿanā, fa-man ʿalaynā?', gloss: T('Se Deus está conosco, quem está contra nós?') },
+    { text: 'لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ', translit: 'law kuntum tuḥibbūnanī la-kuntum tafraḥūna', gloss: T('Se me amásseis, vos alegraríeis.') },
   ],
   tables: [
-    {
-      caption: T('O perfeito por sufixos'),
-      head: [T('Pessoa'), T('Sufixo'), T('Forma'), T('Glosa')],
-      rows: [
-        [T('1ª'), 'ـتُ', 'كَتَبْتُ', T('eu escrevi')],
-        [T('2ª masc.'), 'ـتَ', 'كَتَبْتَ', T('tu escreveste')],
-        [T('2ª fem.'), 'ـتِ', 'كَتَبْتِ', T('tu escreveste')],
-        [T('3ª masc.'), T('nenhum'), 'كَتَبَ', T('ele escreveu')],
-        [T('3ª fem.'), 'ـتْ', 'كَتَبَتْ', T('ela escreveu')],
-        [T('1ª plural'), 'ـنَا', 'كَتَبْنَا', T('nós escrevemos')],
-        [T('2ª plural'), 'ـتُمْ', 'كَتَبْتُمْ', T('vós escrevestes')],
-        [T('3ª plural'), 'ـوا', 'كَتَبُوا', T('eles escreveram')],
-      ],
-    },
-    {
-      caption: T('O imperfeito por prefixos'),
-      head: [T('Pessoa'), T('Prefixo'), T('Forma'), T('Glosa')],
-      rows: [
-        [T('1ª'), 'أَ', 'أَكْتُبُ', T('eu escrevo')],
-        [T('2ª masc.'), 'تَ', 'تَكْتُبُ', T('tu escreves')],
-        [T('2ª fem.'), 'تَ', 'تَكْتُبِينَ', T('tu escreves')],
-        [T('3ª masc.'), 'يَ', 'يَكْتُبُ', T('ele escreve')],
-        [T('3ª fem.'), 'تَ', 'تَكْتُبُ', T('ela escreve')],
-        [T('1ª plural'), 'نَ', 'نَكْتُبُ', T('nós escrevemos')],
-        [T('3ª plural'), 'يَ', 'يَكْتُبُونَ', T('eles escrevem')],
-      ],
-    },
-    {
-      caption: T('As quatro negações'),
-      head: [T('Tempo'), T('Partícula'), T('Modo do verbo'), T('Exemplo')],
-      rows: [
-        [T('passado'), 'لَمْ', T('jussivo'), 'لَمْ يَكُنْ'],
-        [T('presente'), 'لا', T('indicativo'), 'لا يَكْتُبُ'],
-        [T('futuro'), 'لَنْ', T('subjuntivo'), 'لَنْ يَكْتُبَ'],
-        [T('sem tempo'), 'مَا', T('indicativo'), 'مَا كَانَ'],
-      ],
-    },
+    { caption: T('As três palavras'), head: [T('Palavra'), T('Ideia'), T('Verbo depois dela')], rows: [['إِنْ (in)', T('possível'), T('forma cortada ou passado')], ['إِذَا (idhā)', T('esperado'), T('em geral passado')], ['لَوْ (law)', T('irreal'), T('em geral passado')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Em «se tivesses estado aqui», qual palavra abre a frase árabe de João 11:21?'), options: [T('إِنْ'), T('لَوْ'), T('إِذَا')], answer: 1, explanation: T('A condição não se cumpriu: Jesus não estava lá. É o caso de {لَوْ}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com o «se» que deixa a questão aberta: «___ كَانَ اللهُ مَعَنَا» («se Deus está conosco»)'), answer: ['إن', 'ان'], hint: T('Duas letras; não é a condição irreal.'), explanation: T('É o começo da pergunta de Romanos 8:31, com {إِنْ}.') },
+    { kind: 'choose', prompt: T('Por que João 14:15 põe {فَ} antes de «guardai»?'), options: [T('Porque a frase é irreal'), T('Porque a resposta é uma ordem'), T('Porque o verbo está no passado')], answer: 1, explanation: T('Ordem, pergunta e frase sem verbo pedem {فَ} na resposta.') },
+    { kind: 'match', prompt: T('Ligue a palavra à ideia.'), pairs: [{ a: 'إِنْ', b: T('pode ser ou não') }, { a: 'إِذَا', b: T('espera-se que aconteça') }, { a: 'لَوْ', b: T('não foi assim') }, { a: 'مَنْ', b: T('quem quer que') }], answer: [0, 1, 2, 3], explanation: T('As quatro abrem uma condição, cada uma com um grau de certeza ou com uma pessoa.') },
   ],
 };
