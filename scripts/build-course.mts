@@ -167,7 +167,7 @@ const validar = (licao: any, n: number) => {
       for (const r of respostas)
         em(onde, typeof r === 'number' && r >= 0 && r < n, `resposta ${r} fora de 0-${n - 1}`);
     }
-    if (ex.kind === 'fill') em(onde, typeof ex.answer === 'string', 'answer não é texto');
+    if (ex.kind === 'fill') em(onde, typeof ex.answer === 'string' || (Array.isArray(ex.answer) && ex.answer.length > 0 && ex.answer.every((a) => typeof a === 'string')), 'answer não é texto nem lista de textos');
     if (ex.kind === 'match') {
       const p = ex.pairs ?? [];
       // Dois pares já é um exercício de ligar. O curso de russo publicado tem
