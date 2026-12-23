@@ -3,232 +3,63 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 16,
   title: T('Los adverbios'),
-  subtitle: T('gern, heute, manchmal — la palabra que no se flexiona'),
+  subtitle: T('sehr gut, hier, dort, gern'),
   section: T('Adjetivos y adverbios'),
-  body: C(`## El adverbio es el más fácil de todos
+  bibleRef: ['GEN.1.31', 'LUK.10.28', 'LUK.2.9'],
+  body: C(`El adverbio dice cómo, dónde o cuánto. No tiene terminación.
 
-Un adverbio modifica a un verbo, a un adjetivo o a otro adverbio, y es **invariable**: {gut} da {sehr gut}, {schön} da {sehr schön}, {oft} da {sehr oft}. Nada se flexiona, nada tiene género, y la forma es la misma en singular y en plural. Eso vale incluso para el superlativo: {am besten} y {am schönsten} son formas de calidad que se usan exactamente como adverbios.
+## Del adjetivo al adverbio
 
-La formación es casi mecánica. La mayoría de los adverbios de calidad nacen de un adjetivo: basta borrar la terminación. {schön} da {schön}, {groß} da {groß}, {leicht} da {leicht}, {früh} da {früh}. El atajo del principiante es ese mismo: si la palabra no se flexiona, es adverbio; si se flexiona, todavía no lo es.
+El alemán usa el propio adjetivo, sin añadir nada: {Er ist gut} «él es bueno», {Er singt gut} «él canta bien». No hay un final como nuestro «-mente».
 
-Dos familias escapan de la regla:
+## Grado y foco
 
-**1. Adverbios de calidad sin regla.** {gern} «a gusto» sigue siendo {gern}; {oft} da {öfter}; {viel} da {mehr}; {teuer} da {teurer}. Son pocos, pero hay que aprendérselos.
+{sehr} «muy», {nur} «solo» y {auch} «también» van antes de la palabra que destacan: {sehr gut} «muy bueno», {nur ein Brot} «solo un pan», {auch du} «también tú». Cuando refuerza un verbo, {sehr} va después del verbo conjugado: {sie fürchteten sich sehr} «tuvieron mucho miedo». {genug} «bastante» va después del adjetivo: {gut genug} «lo bastante bueno».
 
-**2. Adverbios sin adjetivo alguno.** {heute}, {morgen}, {gestern}, {hier}, {dort}, {ja}, {nein}, {sehr}, {nicht}, {immer}, {nie}, {manchmal}. Ninguna regla los produce.
+## Lugar
 
-## La posición: el adverbio vive entre verbo y objeto
+{hier} «aquí», {dort} «allí», {da} «ahí, allí». {hin} indica alejarse de quien habla; {her}, acercarse: {Komm her!} «¡ven acá!».
 
-La regla de oro es corta: un adverbio de modo, tiempo o lugar que **no** sea negación se coloca entre el verbo conjugado y el objeto.
+## gern
 
-- {Ich fahre morgen nach Berlin.} «Voy a Berlín mañana.»
-- {Ich sehe den Film heute Abend.} «Veo la película esta tarde.»
-- {Er spricht gut Deutsch.} «Habla bien alemán.»
+Dice que algo se hace con gusto: {Ich lese gern} «me gusta leer».
 
-Con el verbo al final, el orden invertido sigue siendo correcto: {Morgen fahre ich nach Berlin.} Es literario y raro en el habla cotidiana.
+## El verbo queda en segundo lugar
 
-Lo que **no** entra en ese hueco son los adverbios de negación y de grado: {nicht}, {kein}, {nie}, {nur}, {auch}, {schon}, {erst}, {immer}, {sehr}, {genug}, {ziemlich}. Esos van **después** del elemento que niegan o amplían: {Er ist sehr müde}, {Ich habe nur wenig Zeit}, {Das ist nicht mein Buch}.
-
-## {nicht} y {kein}
-
-El reparto del trabajo es estricto. {nicht} niega verbo, adjetivo y adverbio, y es invariable. {kein} niega **solo** el sustantivo, y se flexiona como un artículo: {kein Mann}, {keine Frau}, {kein Kind}, {mit keinem Freunde}, {keine Bücher}.
-
-De ahí sale el error más común de quien habla español: en {Ich habe keine Zeit} «no tengo tiempo» la negación es {kein} porque el objetivo es {Zeit}. Nunca {Ich habe nicht Zeit}.
-
-Y fíjate en lo que {nicht} marca: se pega al elemento negado. {Ich sehe den Film nicht} niega el verbo {sehen}; {Ich sehe nicht den Film} niega el objeto {den Film}. La diferencia es real y el oído nativo la percibe.
-
-Para decir «no solo», el alemán apila las dos: {Das ist nicht nur ein Satz} «eso no es solamente una frase» — {nicht} niega el adverbio {nur} y {kein} refuerza el sustantivo.
-
-## Doble negación
-
-Lo que el español hace con un solo «no», el alemán a veces lo hace con dos: {Ich habe nichts gesehen} y {Ich habe nicht etwas gesehen} significan prácticamente lo mismo. En ambos casos el sustantivo lleva {n} más un elemento negativo ({nichts}, {niemand}, {kein}). El par {nicht nichts} «nada de nada» es raro, pero {kein einziger} «ni uno solo» es común: {Er hat kein einziges Wort gesagt} «No dijo ni una sola palabra».
-
-## Lo esencial
-
-El adverbio es la forma que no se flexiona; se forma borrando la terminación del adjetivo; {nicht} niega verbo y adjetivo, {kein} niega sustantivo y se flexiona; y la posición de {nicht}, {sehr}, {nur} y {immer} es siempre posterior al elemento que modifican.`),
+Si la frase empieza con el adverbio, el verbo viene justo después, y el sujeto pasa detrás de él: {Hier wohnt der König} «aquí vive el rey».`),
   vocab: [
-    V('sehr', 'sehr', 'muy (antes de adjetivo, adverbio o tras -er)'),
-    V('gern', 'gern', 'a gusto, con gusto (comp.: lieber)'),
-    V('oft', 'oft', 'a menudo, muchas veces (comp.: öfter)'),
-    V('manchmal', 'manchmal', 'a veces, de vez en cuando'),
-    V('leise', 'leise', 'despacio, bajito [ˈlaɪ̯zə]'),
-    V('hoch', 'hoch', 'en voz alta; temprano (adv.)'),
-    V('früh', 'früh', 'temprano (adv.); madrugador (adj.)'),
-    V('teuer', 'teuer', 'caro (adv., en expresiones)'),
-    V('nicht', 'nicht', 'no; nunca (niega verbo, adjetivo o adverbio)'),
-    V('kein', 'kein', 'ningún, ningún (niega sustantivo; flexiona)'),
-    V('nichts', 'nichts', 'nada'),
-    V('immer', 'immer', 'siempre'),
-    V('nie', 'nie', 'nunca'),
-    V('nur', 'nur', 'solo, únicamente'),
-    V('ziemlich', 'ziemlich', 'bastante, razonablemente'),
-    V('bald', 'bald', 'pronto, en seguida'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es la negación correcta de {Ich habe Zeit}?'),
-    options: [
-      T('{Ich habe keine Zeit} — {kein} niega el sustantivo {Zeit}'),
-      T('{Ich habe nicht Zeit} — {nicht} aplicado a un sustantivo'),
-      T('{Ich habe kein Zeit} — {kein} sin flexión de género'),
-      T('{Ich bin keine Zeit} — el verbo está cambiado'),
-    ],
-    answer: 0,
-    hint: T('Regla §4: {nicht} niega verbo y adjetivo; {kein} niega sustantivo y flexiona.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Convierte el adjetivo en adverbio: {Die Tür ist ___ (offen)}'),
-      answer: 'offen',
-      hint: T('El adverbio pierde la terminación: {offen} se queda {offen}, sin la {e} final.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la función con su adverbio.'),
-      pairs: [
-        { a: T('negar un sustantivo'), b: T('kein') },
-        { a: T('negar un verbo'), b: T('nicht') },
-        { a: T('intensificar un adjetivo'), b: T('sehr') },
-        { a: T('restringir a uno solo'), b: T('nur') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿En qué oración está bien colocado el {nicht}?'),
-      options: [
-        T('{Ich sehe den Film nicht} — el {nicht} niega el verbo {sehen}'),
-        T('{Ich sehe nicht den Film} — el {nicht} niega el verbo {sehen}'),
-        T('{Ich nicht sehe den Film} — el {nicht} detrás del pronombre {ich}'),
-        T('{Den Film nicht sehe ich} — el {nicht} al principio de la oración'),
-      ],
-      answer: 0,
-      hint: T('Regla §5: el {nicht} va al final del grupo que niega.'),
-    },
+    V('sehr', 'sehr', 'muy'),
+    V('nur', 'nur', 'solo'),
+    V('auch', 'auch', 'también'),
+    V('genug', 'genug', 'bastante'),
+    V('hier', 'hier', 'aquí'),
+    V('dort', 'dort', 'allí'),
+    V('gern', 'gern', 'con gusto'),
+    V('singen', 'singen', 'cantar'),
+    V('wohnen', 'wohnen', 'vivir, habitar'),
+    V('lesen', 'lesen', 'leer'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El adverbio es invariable: no se flexiona en género, número ni caso. {Er spricht gut} y {Sie sprechen gut} usan exactamente la misma palabra.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'La regla de formación: el adverbio de calidad es el adjetivo sin terminación. {schön} da {schön}, {groß} da {groß}, {leicht} da {leicht}. Si se flexiona, todavía no es adverbio.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Los adverbios de modo, tiempo y lugar que no sean negación se colocan entre el verbo conjugado y el objeto: {Er spricht gut Deutsch}, {Ich fahre morgen nach Berlin}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{nicht} niega verbo, adjetivo y adverbio y es invariable. {kein} niega solo el sustantivo y declina como artículo: {kein}, {keine}, {keinem}, {keine}.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'Los adverbios de negación y de grado — {nicht}, {kein}, {nie}, {nur}, {auch}, {schon}, {erst}, {immer}, {sehr}, {genug} — van **después** del elemento que modifican: {Er ist sehr müde}, {Ich habe nur wenig Zeit}.',
-      ),
-    },
+    { n: '1', text: T('El adjetivo sirve de adverbio sin terminación.') },
+    { n: '2', text: T('{sehr}, {nur}, {auch} antes de la palabra que destacan; {genug} después del adjetivo.') },
+    { n: '3', text: T('Adverbio al comienzo: verbo en segundo lugar, sujeto después.') },
   ],
   notes: [
-    {
-      label: T('Borra la terminación, y nada más'),
-      text: T(
-        'El truco del estudiante es siempre el mismo: escribe el adjetivo y borra la terminación. {schön} da {schön}; {hoch} da {hoch}; {teuer} da {teuer}. La diferencia está en esa terminación, y por eso funciona la regla. Pocas palabras se escapan: {gern} da {lieber}, no {gerner}; {oft} da {öfter}, no {ofter}; {viel} da {mehr}, no {vieler}. Son cinco o seis cosas, y resuelven de golpe los capítulos siguientes.',
-      ),
-    },
-    {
-      label: T('Lectura bíblica'),
-      text: T(
-        'Después de los artículos, {nicht} es la palabra más frecuente de la Biblia en Lutero. En Juan 3:16, {so hat Gott die Welt geliebt, dass er seinen eingeborenen Sohn gab} — observa que {dass} introduce la consecuencia y que el verbo conjugado {hat} ya está en medio. En Romanos 3:23, {Es sind aber alle gesündigt und ermangeln des Ruhmens, der vor Gott sein sollte} «todos pecaron y están privados de la gloria que deberían tener ante Dios»: ahí un {nicht} sobraría, porque es {ermangeln} — «carecer» — quien lleva la negación. El patrón se repite: en el alemán bíblico, la negación rara vez es una palabra aislada.',
-      ),
-    },
+    { label: T('Dónde va nicht'), text: T('{nicht} va antes de la palabra negada: {nicht hier} «no aquí». Cuando niega la frase entera, va cerca del final, después del objeto definido: {Ich kenne den Mann nicht} «no conozco al hombre».') },
   ],
   examples: [
-    {
-      text: 'Ich fahre morgen nach Berlin.',
-      gloss: T('Voy a Berlín mañana (adverbio de tiempo entre verbo y objeto).'),
-    },
-    {
-      text: 'Er spricht sehr gut Deutsch.',
-      gloss: T('Habla alemán muy bien ({sehr} intensifica el adverbio {gut}).'),
-    },
-    {
-      text: 'Sie kommt nicht mit.',
-      gloss: T('Ella no viene ({nicht} después del verbo, negando {mit}).'),
-    },
-    {
-      text: 'Das ist nicht mein Buch.',
-      gloss: T('Ese no es mi libro ({nicht} justo antes de lo que niega).'),
-    },
-    {
-      text: 'Ich habe keine Zeit.',
-      gloss: T('No tengo tiempo ({kein} niega el sustantivo y flexiona).'),
-    },
-    {
-      text: 'Er trinkt nur Kaffee.',
-      gloss: T('Solo bebe café ({nur} va después del verbo, fuera de la posición de modo).'),
-    },
-    {
-      text: 'Wir kommen immer pünktlich.',
-      gloss: T('Siempre llegamos a tiempo ({immer} después del verbo conjugado).'),
-    },
-    {
-      text: 'Er ist nicht oft hier.',
-      gloss: T('No está aquí a menudo ({nicht} niega el adverbio {oft}).'),
-    },
-    {
-      text: 'Morgen fahre ich nach Berlin.',
-      gloss: T('Mañana voy a Berlín (orden invertido, el verbo va al final).'),
-    },
-    {
-      text: 'Er hat kein einziges Wort gesagt.',
-      gloss: T('No dijo ni una sola palabra ({kein} más {n} en el sustantivo).'),
-    },
+    { text: 'es war sehr gut', gloss: T('Era muy bueno.') },
+    { text: 'Du hast recht geantwortet', gloss: T('Has respondido bien.') },
+    { text: 'und sie fürchteten sich sehr', gloss: T('Y tuvieron mucho miedo.') },
+    { text: 'Dort singen die Kinder gern.', gloss: T('Allí a los niños les gusta cantar.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Del adjetivo al adverbio'),
-      head: [T('Adjetivo'), T('Adverbio'), T('Observación')],
-      rows: [
-        ['gut', 'gut', 'forma igual'],
-        ['schön', 'schön', 'forma igual'],
-        ['schnell', 'schnell', 'forma igual'],
-        ['leise', 'leise', 'forma igual'],
-        ['groß', 'groß', 'forma igual'],
-        ['früh', 'früh', 'forma igual'],
-        ['hoch', 'hoch', 'forma igual'],
-        ['teuer', 'teuer', 'forma igual'],
-        ['gern', 'gern', 'forma especial: comp. lieber'],
-        ['oft', 'öfter', 'forma especial: comp. öfter'],
-        ['viel', 'mehr', 'forma especial: comp. mehr'],
-        ['teuer', 'teurer', 'forma especial: comp. teurer'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Dónde queda el adverbio'),
-      head: [T('Tipo'), T('Posición'), T('Ejemplo')],
-      rows: [
-        ['modo, tempo, lugar', 'entre o verbo e o objeto', 'Ich fahre morgen nach Berlin.'],
-        [
-          'modo, tempo, lugar (verbo no fim)',
-          'antes do verbo, raro',
-          'Morgen fahre ich nach Berlin.',
-        ],
-        ['negação (nicht)', 'no fim do grupo negado', 'Ich sehe den Film nicht.'],
-        ['intensificador (sehr)', 'depois do elemento ampliado', 'Er ist sehr müde.'],
-        ['restritor (nur)', 'depois do elemento limitado', 'Ich trinke nur Wasser.'],
-        ['frequência (immer, oft)', 'depois do verbo conjugado', 'Wir kommen immer pünktlich.'],
-      ],
-    },
+    { caption: T('Adverbios comunes'), head: [T('Tipo'), T('Alemán'), T('Sentido')], rows: [[T('lugar'), 'hier, da, dort', T('aquí, ahí, allí')], [T('grado'), 'sehr, genug', T('muy, bastante')], [T('foco'), 'nur, auch', T('solo, también')], [T('modo'), 'gut, gern', T('bien, con gusto')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Él canta bien» es:'), options: [T('Er singt guter.'), T('Er singt gut.'), T('Er singt gutes.')], answer: 1, explanation: T('Como adverbio, {gut} no recibe terminación.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Es war ___ gut» («Era muy bueno»).'), answer: 'sehr', hint: T('Adverbio de grado, antes del adjetivo.'), explanation: T('{sehr} refuerza adjetivos; {viel} indica cantidad.') },
+    { kind: 'choose', prompt: T('¿Qué frase tiene el orden correcto?'), options: [T('Hier der König wohnt.'), T('Hier wohnt der König.'), T('Der König hier wohnt.')], answer: 1, explanation: T('Con {hier} al comienzo, el verbo ocupa el segundo lugar.') },
+    { kind: 'match', prompt: T('Une el adverbio con su sentido.'), pairs: [{ a: 'hier', b: T('aquí') }, { a: 'dort', b: T('allí') }, { a: 'nur', b: T('solo') }, { a: 'auch', b: T('también') }], answer: [0, 1, 2, 3], explanation: T('{nur} limita y {auch} añade: {nur du}, {auch du}.') },
   ],
 };

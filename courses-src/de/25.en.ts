@@ -2,188 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 25,
-  title: T('The Präteritum'),
-  subtitle: T('the narrative past, the strong verbs with Ablaut and the würde'),
-  section: T('The verbs'),
-  body: C(`## The form
+  title: T('The Präteritum, the past of narrative'),
+  subtitle: T('er kam, er sagte, es ward Licht'),
+  section: T('Verbs'),
+  bibleRef: ['LUK.15.20', 'JHN.1.14', 'GEN.1.3'],
+  body: C(`In written stories the usual past is the {Präteritum}, a single word. It is the tense of most Bible narrative.
 
-The Präteritum is built without an auxiliary: a single finite verb, the main verb itself, standing in second position and followed by its direct object. *Ich kaufte ein Brot*, *Wir gingen nach Hause*, *Die Alten kamen zuerst*. Everything else keeps the normal order, and the clause has no final element to close it.
+## The endings
 
-Weak verbs add **-te** to the present stem: *sagen – sagte*, *kaufen – kaufte*, *fragen – fragte*, *warten – wartete*. The ending follows the person, but the stem vowel stays the same: *ich kaufte, du kauftest, er kaufte, wir kauften*. That regularity is what let *-te* become the commonest ending — and later the rarest — in speech.
+Weak verbs add {-te}: {ich sagte}, {du sagtest}, {er sagte}, {wir sagten}, {ihr sagtet}, {sie sagten}. Strong verbs use the second base form: {ich kam}, {du kamst}, {er kam}, {wir kamen}, {ihr kamt}, {sie kamen}. In both groups {ich} and {er} are the same.
 
-The strong verbs, on the other hand, repeat the vowel change you already know: *sprechen – sprach*, *nehmen – nahm*, *essen – aß*, *trinken – trank*, *gehen – ging*, *sehen – sah*, *lesen – las*. The participle stays apart, with the ending *-en*: *gesprochen*, *genommen*, *gegangen*. No *-te*, no auxiliary.
+## In speech too
 
-## When to use the Präteritum
+Some verbs prefer this past even in conversation: {ich war} "I was", {ich hatte} "I had", {ich konnte} "I could", {ich musste} "I had to".
 
-The Perfekt is the tense of speech about something that has just happened; the Präteritum is the tense of **narrative**. In a cooking recipe, in an account of a journey, in the summary of a book, everything stands in the Präteritum. That is why *ich ging* and *ich bin gegangen* are not synonyms: the first tells, the second informs.
+## One past for two English ones
 
-Beside the Präteritum sits a form that looks like it and is not: the **Konjunktiv II** with *würde*. *Ich würde kommen* is a supposition about the future, not a narration. The difference is in the attitude: the Präteritum asserts, *würde* supposes. *Wenn ich Zeit hätte, würde ich kommen* — if I had time, I would come.
+{Er kam} can be "he came" or "he was coming". The context decides.
 
-## Reading
+## ward
 
-Luther's Bible is, for the most part, a book of Präteritum. The narratives of Mark run almost entirely in *war, ging, kam, sprach, sah*, and that uniformity is exactly what makes reading it aloud so rhythmic. *Es begab sich aber zu der Zeit, daß Jesus ging und seinen Jüngern Befahl gab* (Mark 3:13). Notice that *Befahl gab* is positional, not *hat Befehl gegeben*: the narrator stands inside the scene, not commenting on it.
+The 1912 Bible uses {ward} in the singular where people now say {wurde}, the past of {werden}: {es ward Licht} "there was light, it became light".
 
-## What to take away
+## als and wenn
 
-The Präteritum puts one word where two would go. Whoever writes in the Präteritum steps back from the scene and looks at it from outside; whoever writes in the Perfekt steps out of the scene and talks to someone.`),
+For a single moment or period in the past, "when" is {als}: {Als er kam, schlief ich} "when he came, I was asleep". For something repeated, {wenn}.`),
   vocab: [
-    V('sagte', 'sagen', 'said (weak Präteritum in -te)'),
-    V('kaufte', 'kaufen', 'bought (weak Präteritum)'),
-    V('sprach', 'sprechen', 'spoke (strong Präteritum)'),
-    V('ging', 'gehen', 'went (strong Präteritum)'),
-    V('sah', 'sehen', 'sah (strong Präteritum)'),
-    V('war', 'sein', 'was (Präteritum of sein)'),
-    V('wußte', 'wissen', 'knew (strong without -te)'),
-    V('hätte', 'haben', 'would have (Konjunktiv II)'),
-    V('würde kommen', 'werden', 'would come (Konjunktiv II)'),
-    V('Befahl gab', 'geben', 'gave orders (positional verb)'),
-    V('Ich kaufte ein Brot.', 'kaufen', 'I bought a loaf of bread.'),
-    V('Die Alten kamen zuerst.', 'kommen', 'The old people came first.'),
-    V('Wir sind nach Hause gegangen.', 'gehen', 'We went home (Perfekt, not Präteritum).'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which is the correct Präteritum of {sagen} in the first person?'),
-    options: [T('sagte'), T('sagteest'), T('gesagt'), T('sagt')],
-    answer: 0,
-    hint: T('Rule §2: weak = present stem + -te.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Präteritum of {gehen} in the third person: er ___'),
-      answer: 'ging',
-      hint: T('Strong: e → i, and the final -en drops.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence is in the narrative past?'),
-      options: [
-        T("The train left at nine o'clock."),
-        T("The train has left at nine o'clock."),
-        T("The train will leave at nine o'clock."),
-        T("The train is leaving at nine o'clock."),
-      ],
-      answer: 0,
-      hint: T('Table 2: written narrative asks for the Präteritum.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete the supposition: Wenn ich Zeit ___, würde ich kommen.'),
-      answer: 'hätte',
-      hint: T('It is the Konjunktiv II of haben: hätte.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the verb to its Präteritum'),
-      pairs: [
-        { a: T('nehmen'), b: T('nahm') },
-        { a: T('fragen'), b: T('fragte') },
-        { a: T('trinken'), b: T('trank') },
-        { a: T('warten'), b: T('wartete') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('war', 'sein', 'was'),
+    V('hatte', 'haben', 'had'),
+    V('wurde', 'werden', 'became'),
+    V('ward', 'werden', 'became (old form)'),
+    V('konnte', 'können', 'could'),
+    V('als', 'als', 'when (once, in the past)'),
+    V('wenn', 'wenn', 'when; if'),
+    V('das Fleisch', 'Fleisch', 'flesh, meat'),
+    V('küssen', 'küssen', 'to kiss'),
+    V('sich aufmachen', 'aufmachen', 'to set out'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The Präteritum has no auxiliary: the main verb goes finite in second position and nothing closes the clause. Ich kaufte ein Brot.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Weak verbs add -te to the stem: kaufte, fragte, wartete. The ending changes, the stem vowel does not.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Strong verbs swap the vowel and change nothing else: sprach, nahm, aß, trank, ging, sah, las. Look for -te in a strong verb: it is wrong.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'The Präteritum asserts; würde and the Konjunktiv II suppose. Ich kam is fact, ich würde kommen is hypothesis.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'The first person singular barely appears in the Präteritum, except in verbs of wanting and with an optative value: ich dachte, ich wünschte, ich wüsste gern.',
-      ),
-    },
+    { n: '1', text: T('Weak: stem + {-te}: {er sagte}. Strong: new vowel, no ending: {er kam}.') },
+    { n: '2', text: T('{ich} and {er} have the same form in the past.') },
+    { n: '3', text: T('{als} for one time in the past; {wenn} for what is repeated.') },
   ],
   notes: [
-    {
-      label: T('Why speech has almost lost the Präteritum'),
-      text: T(
-        'In the older Germanic languages the Präteritum was the normal tense, and what we now call the Perfekt was a rare one, used above all with verbs of movement. The Romance languages went the other way: in Portuguese and Spanish the perfect preterite takes over the narrative role and the preterite survives as a literary relic. German followed its own path: it kept the Präteritum in writing and the Perfekt in speech. And the difference between *ich sagte* and *ich habe gesagt* is still, today, the difference between telling and informing.',
-      ),
-    },
-    {
-      label: T('The Gospel of Mark in Luther'),
-      text: T(
-        "Luther's translation rewrote the Greek text of Mark with an economy of short clauses and strong verbs: hardly any *hatte gekonnt*, hardly any *würde*, only *war, trat, rief, legte, sprach*. The resulting rhythm is why the narratives of Mark are the ones most often read aloud in Lutheran churches. The same shows in Matthew's Beatitudes, where the evangelist writes in the same register: *Selig sind die Armen im Geist*, and Luther keeps the brevity of the original.",
-      ),
-    },
+    { label: T('da instead of als'), text: T('In the 1912 Bible "when" often appears as {da}: {da Jesus kam} "when Jesus came" (John 20:24). At the start of a main clause {da} is "then".') },
   ],
   examples: [
-    { text: 'Ich kaufte ein Brot.', gloss: T('I bought a loaf of bread (weak in -te).') },
-    {
-      text: 'Die Alten kamen zuerst.',
-      gloss: T('The old people came first (strong without -te).'),
-    },
-    { text: 'Ich sah ihn am Fluss.', gloss: T('I sah him at the river (strong: sah).') },
-    {
-      text: 'Es war ein Mensch, der von Gott gesandt ist.',
-      gloss: T('There was a man sent from God (John 1:6).'),
-    },
-    {
-      text: 'Jesus ging und seinen Jüngern Befahl gab.',
-      gloss: T('Jesus went and gave orders to his disciples (Mark 3:13).'),
-    },
-    {
-      text: 'Wenn ich Zeit hätte, würde ich kommen.',
-      gloss: T('If I had time, I would come (Konjunktiv II).'),
-    },
-    { text: 'Er ist nach Hause gegangen.', gloss: T('He went home (Perfekt, not Präteritum).') },
-    {
-      text: 'Ich wüsste gern, wie es weitergeht.',
-      gloss: T('I would like to know how it goes on (first person with an optative value).'),
-    },
-    {
-      text: 'Die Bahn hat sich um zwei Stunden verspätet.',
-      gloss: T('The train was two hours late (recent event: Perfekt).'),
-    },
+    { text: 'Und er machte sich auf und kam zu seinem Vater.', gloss: T('And he set out and came to his father.') },
+    { text: 'Und das Wort ward Fleisch und wohnte unter uns', gloss: T('And the Word became flesh and dwelt among us.') },
+    { text: 'Und Gott sprach: Es werde Licht! und es ward Licht.', gloss: T('And God said: Let there be light! And there was light.') },
+    { text: 'Als ich jung war, wohnte ich hier.', gloss: T('When I was young, I lived here.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — Präteritum of a weak and of a strong verb'),
-      head: [T('Person'), T('sagen (weak)'), T('sprechen (strong)')],
-      rows: [
-        ['ich', 'sagte', 'sprach'],
-        ['du', 'sagtest', 'sprachst'],
-        ['er / sie / es', 'sagte', 'sprach'],
-        ['wir', 'sagten', 'sprachen'],
-        ['ihr', 'sagtet', 'sprecht'],
-        ['sie / Sie', 'sagten', 'sprachen'],
-      ],
-    },
-    {
-      caption: T('Table 2 — Präteritum or Perfekt?'),
-      head: [T('Context'), T('Tense'), T('Example')],
-      rows: [
-        ['narrativa escrita', 'Präteritum', 'Er ging nach Hause und schlief.'],
-        ['relato oral', 'Perfekt', 'Er ist nach Hause gegangen und hat geschlafen.'],
-        ['notícia de algo recente', 'Perfekt', 'Die Bahn hat sich verspätet.'],
-        ['receita, instrução', 'Präteritum', 'Man nahm zwei Eier und rührte den Teig.'],
-        ['condição irreal', 'Konjunktiv II', 'Wenn ich Zeit hätte, würde ich kommen.'],
-        ['estado permanente', 'Präsens', 'Ich wohne seit zehn Jahren in Berlin.'],
-      ],
-    },
+    { caption: T('The Präteritum'), head: [T('Person'), 'sagen', 'kommen', 'sein', 'haben', 'werden'], rows: [['ich', 'sagte', 'kam', 'war', 'hatte', 'wurde'], ['du', 'sagtest', 'kamst', 'warst', 'hattest', 'wurdest'], ['er, sie, es', 'sagte', 'kam', 'war', 'hatte', 'wurde'], ['wir', 'sagten', 'kamen', 'waren', 'hatten', 'wurden'], ['ihr', 'sagtet', 'kamt', 'wart', 'hattet', 'wurdet'], ['sie, Sie', 'sagten', 'kamen', 'waren', 'hatten', 'wurden']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which is the right past of {kommen}?'), options: [T('er kamt'), T('er kam'), T('er kommte')], answer: 1, explanation: T('A strong verb: with {er} there is no ending in the past.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with {sagen} in the Präteritum: "Er ___ nichts" ("He said nothing").'), answer: 'sagte', hint: T('Weak verb.'), explanation: T('Weak verbs add {-te} and keep the vowel.') },
+    { kind: 'choose', prompt: T('Which present-day form corresponds to {ward} in {es ward Licht}?'), options: [T('war'), T('wurde'), T('wird')], answer: 1, explanation: T('{ward} is the past of {werden}. {war} looks similar but comes from {sein}.') },
+    { kind: 'match', prompt: T('Match the present with the past.'), pairs: [{ a: 'er ist', b: 'er war' }, { a: 'er hat', b: 'er hatte' }, { a: 'er wird', b: 'er wurde' }, { a: 'er kann', b: 'er konnte' }], answer: [0, 1, 2, 3], explanation: T('These are four very frequent verbs, used in this past in conversation as well.') },
   ],
 };

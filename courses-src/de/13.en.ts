@@ -3,169 +3,61 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 13,
   title: T('The genitive'),
-  subtitle: T('possession, origin and measure'),
-  section: T('Cases'),
-  body: C(`The genitive is the case that survived least in everyday speech and matters most in writing. It links two nouns: the second one, which comes later, is the possessed, and the first, in parentheses, is the possessor. Die Eltern des Mannes shows the order: possessor first, possessed second.
+  subtitle: T('das Haus des Vaters, Gottes Kinder'),
+  section: T('The cases'),
+  bibleRef: ['JHN.1.4', 'MAT.5.9', 'LUK.2.9'],
+  body: C(`The genitive answers {wessen?} "whose?": {das Haus des Vaters} "the father's house".
 
-The article ending is des or der; that of the noun is -s or -es, with the exception of the masculine, which can take -n: des Mannes, der Frau, des Kindes, des Vaters. In proper names governed by an article the most common shape is des + name without any further ending: des Herrn, des Johannes, des Petrus.
+## The forms
 
-Besides possession, the genitive indicates material origin (ein Gefühl der Dankbarkeit), measure (ein Glas Wasser) and content (der Inhalt des Buches). In time expressions the genitive appears without an article: heute Morgen, letzten Monat, Anfang des Jahres, während des Krieges.
+Masculine and neuter: {des}, and the noun gains {-s} or {-es}: {des Vaters}, {des Kindes}. Short nouns prefer {-es}; those ending in {-s}, {-ß} or {-z} need it: {des Hauses}. Feminine and plural: {der}, and the noun does not change: {die Stimme der Mutter} "the mother's voice", {das Licht der Menschen} "the light of men".
 
-Genitive prepositions are few and almost all abstract: wegen (because of), trotz (in spite of), während (during), statt and anstatt (instead of), außerhalb, innerhalb, hinsichtlich, betreffs, mittels, namens. In biblical language they are frequent: um des Römers, wegen der Sünde.
+The masculines with {-n} keep that ending: {des Menschen}, {des Herrn}. A few add an {-s} as well: {des Namens}, {des Friedens}.
 
-Verbs that govern the genitive are few: entbehren (to be deprived of), bedürfen (to be in need of), gedenken (to remember), spotten (to mock), hohnen (to jeer at), ermangeln (to lack). In all of them the preposition can be replaced by von + dative, and that is how the modern speaker avoids the case: wegen der Sünde / von der Sünde.`),
+## Proper names
+
+They gain {-s}, without an apostrophe, and come first, as in English: {Gottes Wort} "God's word", {Davids Sohn} "David's son". The noun that follows loses its article.
+
+## Prepositions
+
+{wegen} "because of", {während} "during" and {trotz} "in spite of" take the genitive in careful writing: {während der Nacht} "during the night".
+
+## In conversation
+
+Many people use {von} with the dative: {das Haus von meinem Vater} "my father's house". In writing the genitive is still normal.`),
   vocab: [
-    V('der Genitiv', 'Genitiv', 'the genitive case'),
-    V('wegen', 'wegen', 'because of (gen. prep.)'),
-    V('trotz', 'trotz', 'in spite of (gen. prep.)'),
-    V('während', 'während', 'during (gen. prep.)'),
-    V('statt', 'statt', 'instead of (gen. prep.)'),
-    V('entbehren', 'entbehren', 'to be deprived of (gen.)'),
-    V('bedürfen', 'bedürfen', 'to be in need of (gen.)'),
-    V('gedenken', 'gedenken', 'to remember (gen.)'),
-    V('der Herr', 'Herr', 'the lord (des Herrn in the gen.)'),
-    V('das Jahr', 'Jahr', 'the year (des Jahres in the gen.)'),
-    V('die Eltern', 'Eltern', 'the parents'),
-    V('der Krieg', 'Krieg', 'the war (des Krieges in the gen.)'),
-    V('ein Glas Wasser', 'Glas', 'a glass of water (measure in the gen.)'),
-    V('heute Morgen', 'Morgen', 'this morning (time in the gen.)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In "Die Liebe des Kindes", which case is des?'),
-    options: [T('nominative'), T('accusative'), T('dative'), T('genitive')],
-    answer: 3,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Form the genitive: das Jahr → ___'),
-      answer: 'des Jahres',
-      hint: T('Neuter in -es in the genitive.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete the preposition: ___ des Regens (because of the rain)'),
-      answer: 'Wegen',
-      hint: T('Genitive preposition of cause.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('What is the correct genitive of "der Vater"?'),
-      options: [T('des Vaters'), T('der Vater'), T('den Vater'), T('dem Vater')],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the preposition to its meaning.'),
-      pairs: [
-        { a: T('trotz'), b: T('in spite of') },
-        { a: T('während'), b: T('during') },
-        { a: T('statt'), b: T('instead of') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('der Gott', 'Gott', 'God, god'),
+    V('das Reich', 'Reich', 'kingdom'),
+    V('der Friede', 'Friede', 'peace'),
+    V('wegen', 'wegen', 'because of'),
+    V('während', 'während', 'during'),
+    V('trotz', 'trotz', 'in spite of'),
+    V('treten', 'treten', 'to step'),
+    V('das Herz', 'Herz', 'heart'),
+    V('die Gnade', 'Gnade', 'grace'),
+    V('der Kaiser', 'Kaiser', 'emperor'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The genitive precedes the noun it qualifies: die Eltern des Mannes (the parents of the man), never des Mannes die Eltern in ordinary speech.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'The strong masculine forms the genitive with -es, the weak masculine with -n and the neuter and feminine with -es or -s: des Hauses, des Vaters, des Kindes, der Frau.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Proper names with an article form the genitive with no ending: des Herrn, des Petrus, des Johannes; without an article they take -s: Petri, Johanns.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'In almost every case von + dative can replace the genitive, and that is the standard solution for the contemporary speaker: wegen des Mangels / von dem Mangel.',
-      ),
-    },
+    { n: '1', text: T('Masculine and neuter: {des} + noun with {-s} or {-es}.') },
+    { n: '2', text: T('Feminine and plural: {der} + unchanged noun.') },
+    { n: '3', text: T('Proper name + {-s} before the other noun: {Gottes Wort}.') },
   ],
   notes: [
-    {
-      label: T('The genitive in des'),
-      text: T(
-        'When there is no human possessor, German prefers the dative with von: Die Farbe des Himmels can be Die Farbe vom Himmel, and the second sounds more natural. That shows the genitive has not disappeared: it has changed partners.',
-      ),
-    },
-    {
-      label: T('Bible link'),
-      text: T(
-        'In John 1:14, die Herrlichkeit Gottes eingeweht. The genitive of origin is one of the marks of biblical style: the glory of God, the Word of God, the Son of Man. In Portuguese the genitive is rare; in biblical German it is constant, because it translates the Greek genitive without loss.',
-      ),
-    },
+    { label: T('Genitive in front'), text: T('The Luther Bible puts in front genitives that would now follow: {des HERRN Engel} is today\'s {der Engel des Herrn} "the angel of the Lord". Notice that {Engel} has no article. Likewise {in meines Vaters Hause}, with an old dative {-e}; today, {im Haus meines Vaters}.') },
   ],
   examples: [
-    {
-      text: 'Die Eltern des Mannes kommen.',
-      gloss: T('The parents of the man are coming (possessor first).'),
-    },
-    { text: 'Des Kindes Stimme ist laut.', gloss: T("The child's voice is loud (neuter in -es).") },
-    {
-      text: 'Der Name der Lehrerin fehlt.',
-      gloss: T("The teacher's name is missing (feminine without an ending)."),
-    },
-    {
-      text: 'Wegen des Regens bleiben wir zu Hause.',
-      gloss: T('Because of the rain we stay at home (wegen + gen.).'),
-    },
-    {
-      text: 'Trotz des Mangels ist er zufrieden.',
-      gloss: T('In spite of the lack he is satisfied (trotz + gen.).'),
-    },
-    {
-      text: 'Während des Krieges lebte er in Wien.',
-      gloss: T('During the war he lived in Vienna.'),
-    },
-    {
-      text: 'Ein Glas Wasser bitte.',
-      gloss: T('A glass of water, please (measure in the genitive).'),
-    },
-    {
-      text: 'Heute Morgen trank ich Kaffee.',
-      gloss: T('This morning I drank coffee (time in the genitive).'),
-    },
+    { text: 'und das Leben war das Licht der Menschen', gloss: T('And the life was the light of men.') },
+    { text: 'denn sie werden Gottes Kinder heißen', gloss: T('For they will be called God\'s children.') },
+    { text: 'des HERRN Engel trat zu ihnen', gloss: T('The angel of the Lord came to them.') },
+    { text: 'Die Stimme des Kindes ist schön.', gloss: T('The child\'s voice is beautiful.') },
   ],
   tables: [
-    {
-      caption: T('The genitive in all its cases'),
-      head: ['Gênero', 'Artigo', 'Substantivo', T('Example'), T('Another example')],
-      rows: [
-        [
-          'masc.',
-          'des',
-          '+ s / es / n',
-          'des Mannes, des Hauses, des Vaters',
-          'die Liebe des Kindes',
-        ],
-        ['fem.', 'der', '+ (s / es)', 'der Frau, der Königin', 'der Name der Lehrerin'],
-        ['neut.', 'des', '+ (s / es)', 'des Kindes, des Buches', 'der Inhalt des Buches'],
-        ['plural', 'der', '+ (s / es)', 'der Eltern, der Menschen', 'der Anfang des Jahres'],
-      ],
-    },
-    {
-      caption: T('Uses of the genitive'),
-      head: ['Uso', 'Exemplo', 'Tradução'],
-      rows: [
-        ['posse', 'das Hauses meiner Eltern', 'da casa dos meus pais'],
-        ['origem material', 'ein Bild des Malers', 'um quadro do pintor'],
-        ['medida', 'ein Glas Wasser, zwei Meter Höhe', 'um copo de água, dois metros de altura'],
-        ['conteúdo', 'der Inhalt des Buches', 'o conteúdo do livro'],
-        ['tempo', 'heute Morgen, letzten Monat', 'hoje de manhã, mês passado'],
-        ['duração', 'während des Krieges', 'durante a guerra'],
-        ['com preposição', 'wegen der Sünde', 'por causa do pecado'],
-      ],
-    },
+    { caption: T('The genitive'), head: [T('Gender'), T('Article'), T('Noun'), T('Example')], rows: [[T('masculine'), 'des', '+ -s, -es', 'des Vaters'], [T('neuter'), 'des', '+ -s, -es', 'des Hauses'], [T('feminine'), 'der', T('no change'), 'der Mutter'], ['plural', 'der', T('no change'), 'der Kinder']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"The father\'s house" is:'), options: [T('das Haus dem Vater'), T('das Haus des Vaters'), T('das Haus der Vaters')], answer: 1, explanation: T('{Vater} is masculine: {des}, and the noun gains {-s}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in the article: "die Stimme ___ Mutter" ("the mother\'s voice").'), answer: 'der', hint: T('Feminine genitive.'), explanation: T('In the feminine the genitive article is {der} and the noun does not change.') },
+    { kind: 'choose', prompt: T('"God\'s word" is:'), options: [T('Gott Wort'), T('Gottes Wort'), T('Gottes das Wort')], answer: 1, explanation: T('{Gott} gains {-es}, comes first, and {Wort} loses its article.') },
+    { kind: 'match', prompt: T('Match the noun with its genitive.'), pairs: [{ a: 'das Haus', b: 'des Hauses' }, { a: 'der Mensch', b: 'des Menschen' }, { a: 'die Gnade', b: 'der Gnade' }, { a: 'der Vater', b: 'des Vaters' }], answer: [0, 1, 2, 3], explanation: T('{Mensch} is one of the masculines with {-en}; {Haus} ends in {-s} and needs {-es}.') },
   ],
 };

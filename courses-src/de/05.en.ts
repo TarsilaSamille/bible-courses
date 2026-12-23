@@ -3,170 +3,63 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 5,
   title: T('When no article is used'),
-  subtitle: T('Materials, seasons, languages, professions'),
-  section: T('Articles'),
-  body: C(`German uses the definite article far more than Spanish or Portuguese does, but it also drops it in a predictable number of cases. The practical rule is this: if the noun names a substance, a period, a language or a function rather than a countable individual thing, the article disappears.
+  subtitle: T('Gott ist Liebe; ich trinke Wasser'),
+  section: T('The articles'),
+  bibleRef: ['1JN.4.8', 'MRK.1.16', '1CO.13.13'],
+  body: C(`A German noun often stands alone, without {der} or {ein}.
 
-Materials and substances belong to this group: Wasser, Gold, Holz, Brot, Wein. One says Ich trinke Wasser, not Ich trinke das Wasser, when the substance is meant in general. Seasons and months do the same: im Sommer, im Januar, letzten Monat. The days of the week likewise: am Montag, heute, gestern, letzten Sonntag.
+## Profession, origin, faith
 
-Languages and school subjects take no article: Sie spricht Deutsch, Er ist gut in Mathematik, Ich lerne Englisch. Countries do too, when a particular country is not meant: Er reist nach Deutschland, but Er reist in die Schweiz (article here, because a single political unit is named).
+After {sein} "to be", a profession has no article, unlike English: {Er ist Lehrer} "he is a teacher". The same goes for origin and faith: {Sie ist Deutsche} "she is German", {Ich bin Christ} "I am a Christian". With an adjective the article returns: {Er ist ein guter Lehrer} "he is a good teacher".
 
-Professions and functions, when they describe what someone is, take the zero article: Er ist Lehrer. Sie ist Ärztin. Ich gehe in die Schule, in die Kirche, zur Arbeit: the noun is an institution taken by its function.
+## An unmeasured amount
 
-Finally, note the extremely frequent construction Ich habe Hunger, Ich habe Durst, Ich habe Angst, Ich habe Zeit: the abstract noun enters without an article, and one would only say "ich habe eine Angst" when the fear is a concrete, bounded occurrence.`),
+{Ich trinke Wasser} "I drink water", {Wir essen Brot} "we eat bread".
+
+## Ideas in general
+
+{Gott ist Liebe} "God is love". Also in lists: {Glaube, Hoffnung, Liebe} "faith, hope, love".
+
+## Languages, cities and countries
+
+{Ich lerne Deutsch} "I am learning German". {Berlin}, {Deutschland} "Germany" and {Brasilien} "Brazil" have no article. A few countries do: {die Schweiz} "Switzerland", {die Türkei} "Turkey".
+
+## Days and seasons have an article
+
+It hides in the preposition: {am Sonntag} "on Sunday", {im Sommer} "in summer".`),
   vocab: [
-    V('das Wasser', 'Wasser', 'water (substance, no article)'),
-    V('das Gold', 'Gold', 'gold'),
-    V('der Sommer', 'Sommer', 'summer (season)'),
-    V('der Januar', 'Januar', 'January (month)'),
-    V('am Montag', 'Montag', 'on Monday'),
-    V('Deutsch', 'Deutsch', 'German (the language)'),
-    V('Mathematik', 'Mathematik', 'mathematics (subject)'),
-    V('der Lehrer', 'Lehrer', 'the teacher'),
-    V('die Ärztin', 'Ärztin', 'the doctor (feminine of Arzt)'),
-    V('in die Schule', 'Schule', 'to school (institution)'),
-    V('Hunger haben', 'Hunger', 'to be hungry'),
-    V('Durst haben', 'Durst', 'to be thirsty'),
-    V('Angst haben', 'Angst', 'to be afraid'),
-    V('ein Stück Brot', 'Brot', 'a piece of bread'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which sentence is correct?'),
-    options: [
-      T('Ich trinke das Wasser.'),
-      T('Ich trinke Wasser.'),
-      T('Ich trinke ein Wasser.'),
-      T('Ich trinke die Wassers.'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete without an article: Er ist ___ (teacher).'),
-      answer: 'Lehrer',
-      hint: T('Profession as a predicate.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete the institution: Die Kinder gehen in ___ Schule.'),
-      answer: 'die',
-      hint: T('The institution as a determinate unit takes an article.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which noun requires the definite article?'),
-      options: [T('Wasser'), T('Deutsch'), T('Wein'), T('das Brot')],
-      answer: 3,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the construction to its meaning.'),
-      pairs: [
-        { a: T('Angst haben'), b: T('to be afraid (state)') },
-        { a: T('ein Stück Brot'), b: T('a piece of bread (measure)') },
-        { a: T('in die Kirche'), b: T('to church (institution)') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('der Lehrer', 'Lehrer', 'teacher'),
+    V('der Fischer', 'Fischer', 'fisherman'),
+    V('der Christ', 'Christ', 'Christian'),
+    V('das Wasser', 'Wasser', 'water'),
+    V('die Hoffnung', 'Hoffnung', 'hope'),
+    V('der Sonntag', 'Sonntag', 'Sunday'),
+    V('der Sommer', 'Sommer', 'summer'),
+    V('trinken', 'trinken', 'to drink'),
+    V('essen', 'essen', 'to eat'),
+    V('lernen', 'lernen', 'to learn'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Substance nouns in the general sense take no article; the measure is what introduces one: ein Glas Wasser, zwei Tassen Kaffee.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Dates and seasons appear without an article when they indicate the period in general, and with the article when they indicate a definite period: im Januar / im Januar 2024.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Languages, subjects and countries never take the definite article: ich spreche Englisch, er studiert Medizin, wir fahren nach Österreich.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'A profession as a predicate drops the article (Er ist Arzt), but as a definite apposition it requires it (Als Arzt half er; Der Arzt half).',
-      ),
-    },
+    { n: '1', text: T('Profession after {sein}: no article. With an adjective: {ein guter Lehrer}.') },
+    { n: '2', text: T('A substance in an unmeasured amount: no article.') },
+    { n: '3', text: T('Most countries have no article; {die Schweiz} and {die Türkei} do.') },
   ],
   notes: [
-    {
-      label: T('Zero article ≠ missing information'),
-      text: T(
-        'Reading the absence of an article as "missing information" leads to mistakes. In Er ist Lehrer the noun is no less definite: it means precisely that the person holds that office. The zero article is a morpheme with its own value, not an omission.',
-      ),
-    },
-    {
-      label: T('Bible link'),
-      text: T(
-        'In John 6:35, Ich bin das Brot des Lebens. The contrast between das Brot (the determined substance) and the abstract Leben shows that the article marks the determinate noun, not the concept.',
-      ),
-    },
+    { label: T('With or without an article'), text: T('In the same chapter the Luther Bible has {Gott ist Liebe} (1 John 4:8) and {Gott ist die Liebe} (4:16). With names of ideas both forms are often possible.') },
   ],
   examples: [
-    {
-      text: 'Ich trinke gern Wasser.',
-      gloss: T('I like drinking water (substance without article).'),
-    },
-    {
-      text: 'Er trinkt ein Glas Wasser.',
-      gloss: T('He drinks a glass of water (the measure introduces the article).'),
-    },
-    { text: 'Im Sommer ist es hier heiß.', gloss: T('In summer it is hot here.') },
-    {
-      text: 'Gestern war ich im Garten.',
-      gloss: T('Yesterday I was in the garden (gestern without article).'),
-    },
-    {
-      text: 'Sie spricht gut Deutsch.',
-      gloss: T('She speaks German well (language without article).'),
-    },
-    {
-      text: 'Die Kinder gehen in die Schule.',
-      gloss: T('The children go to school (institution with article).'),
-    },
-    { text: 'Ich habe Hunger.', gloss: T('I am hungry (abstraction without article).') },
-    {
-      text: 'Er fährt morgen nach Berlin.',
-      gloss: T('He is going to Berlin tomorrow (destination without article).'),
-    },
+    { text: 'denn Gott ist Liebe', gloss: T('For God is love.') },
+    { text: 'denn sie waren Fischer', gloss: T('For they were fishermen.') },
+    { text: 'Nun aber bleibt Glaube, Hoffnung, Liebe', gloss: T('But now remain faith, hope, love.') },
+    { text: 'Ich trinke Wasser und lerne Deutsch.', gloss: T('I drink water and learn German.') },
   ],
   tables: [
-    {
-      caption: T('With the article and without it'),
-      head: ['Categoria', 'Com artigo', 'Sem artigo'],
-      rows: [
-        ['matérias', 'das Wasser trinken (a água do copo)', 'Wasser trinken (beber água)'],
-        ['estações', 'im Sommer 2000', 'der Sommer war heiß (o verão de 2000)'],
-        ['meses e dias', 'im Januar, am Montag', 'heute, gestern, morgen'],
-        ['idiomas', 'das Deutsch lernen', 'Deutsch sprechen'],
-        ['disciplinas', 'in der Mathematik gut sein', 'gut in Mathematik sein'],
-        ['países', 'in die Schweiz reisen', 'nach Deutschland reisen'],
-        ['profissões', 'der Lehrer Meier', 'Er ist Lehrer (função)'],
-        ['instituições', 'in die Schule gehen', 'zur Schule gehen (ir lá)'],
-        ['estados', 'die Angst im Gesicht sehen', 'Angst haben (disposição)'],
-        ['quantidade', 'ein Stück Brot, zwei Gläser', 'viel Brot, wenig Zeit'],
-      ],
-    },
-    {
-      caption: T('Nouns very frequently without an article'),
-      head: ['Construção', 'Exemplo', 'Tradução'],
-      rows: [
-        ['haber + abstração', 'Ich habe Hunger.', 'estou com fome'],
-        ['haber + abstração', 'Wir haben Zeit.', 'temos tempo'],
-        ['verbo + abstração', 'Er macht sich Sorgen.', 'preocupa-se'],
-        ['in + função', 'in die Schule / in die Kirche', 'à escola / à igreja'],
-        ['nach + direção', 'nach Hause, nach Deutschland', 'para casa, para a Alemanha'],
-        ['Zu + Institution', 'zur Arbeit, zum Arzt', 'ao trabalho, ao médico'],
-      ],
-    },
+    { caption: T('Without or with an article'), head: [T('Without'), T('With')], rows: [['Er ist Lehrer.', 'Er ist ein guter Lehrer.'], ['Ich trinke Wasser.', 'Das Wasser ist gut.'], ['Deutschland', 'die Schweiz'], ['Ich lerne Deutsch.', 'am Sonntag, im Sommer']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"He is a fisherman" is:'), options: [T('Er ist einen Fischer.'), T('Er ist den Fischer.'), T('Er ist Fischer.')], answer: 2, explanation: T('A profession after {sein} needs no article, and {sein} has no direct object.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Er ist ___ guter Lehrer" ("He is a good teacher").'), answer: 'ein', hint: T('There is an adjective before the profession.'), explanation: T('With an adjective the article returns; in the masculine after {sein} it is {ein}.') },
+    { kind: 'choose', prompt: T('Which of these countries takes an article in an ordinary sentence?'), options: [T('Deutschland'), T('Brasilien'), T('Schweiz')], answer: 2, explanation: T('People say {die Schweiz}. The other two have no article.') },
+    { kind: 'match', prompt: T('Why is there no article? Match the sentence with the reason.'), pairs: [{ a: 'Er ist Fischer.', b: T('profession') }, { a: 'Ich trinke Wasser.', b: T('unmeasured amount') }, { a: 'Ich lerne Deutsch.', b: T('language') }, { a: 'Gott ist Liebe.', b: T('general idea') }], answer: [0, 1, 2, 3], explanation: T('These are four very common uses of the noun without an article.') },
   ],
 };

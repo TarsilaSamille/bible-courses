@@ -3,159 +3,60 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 12,
   title: T('El dativo'),
-  subtitle: T('a quién y para quién'),
+  subtitle: T('mir, dem Kind, mit, von, zu'),
   section: T('Los casos'),
-  body: C(`El dativo es el caso del destinatario. Responde a dos preguntas que en portugués se confunden: ¿a quién se entrega algo? y ¿para quién se hace algo? Ich gebe dem Mann das Buch responde a la primera; Ich backe für dich responde a la segunda.
+  bibleRef: ['PSA.23.4', 'JHN.10.27-28', 'MAT.6.24'],
+  body: C(`El dativo marca a la persona a quien algo se dirige: {Ich gebe dem Kind das Brot} «doy el pan al niño». Los artículos son {dem} para masculino y neutro, {der} para femenino, {den} para el plural, y el nombre en plural gana {-n}: {den Kindern}.
 
-El dativo tiene tres usos principales. El primero es el objeto indirecto de verbos de transferencia, habla y sentimiento: Ich helfe dem Kranken, Sie dankt dem Herrn, Er antwortet mir, das Kind freut sich über die Geschenke. El segundo es el poseedor registrado como dativo cuando el poseedor es una persona y lo poseído conserva el caso que ya tenía: Ich wasche mir die Hände, Er putzt sich das Gesicht, Sie bäckt sich einen Kuchen.
+## Los pronombres
 
-El tercer uso es el más característico del alemán: las expresiones impersonales con dativo. No hay sujeto verdadero, y el complemento en dativo es quien experimenta la situación: Mir ist kalt, Mir graut davor, Mir tut der Kopf weh, Es ist mir wichtig. En portugués estas construcciones exigen un sujeto relleno, lo que hace la traducción desajeitada; lo que importa aquí es retener la idea de que el dativo es el experimentador de la frase.
+{mir} «a mí», {dir} «a ti», {ihm} «a él», {ihr} «a ella», {uns} «a nosotros», {euch} «a vosotros», {ihnen} «a ellos, a ellas».
 
-Los verbos que rigen dativo forman una lista cerrada que vale la pena aprender. Memoriza los principales: helfen, danken, folgen, gehören, gefallen, passen, schmecken, antworten, dienen, gratulieren, drucken, wehtun, fehlen, schaden, verzeihen, erlauben, verbieten, befehlen, empfehlen.
+## Preposiciones de dativo
 
-El orden de los elementos también tiene regla. Cuando hay dativo y acusativo, el dativo va primero: Ich gebe dem Mann das Buch. Y el pronombre reflexivo en dativo se adelanta al dativo léxico: Ich schenke mir ein Buch.`),
+{aus} «de dentro de», {bei} «junto a», {mit} «con», {nach} «después de», {seit} «desde», {von} «de», {zu} «a, hacia». Ejemplos: {mit dem Vater} «con el padre», {bei mir} «conmigo».
+
+## Verbos que piden dativo
+
+{helfen} «ayudar», {danken} «agradecer», {folgen} «seguir», {dienen} «servir», {gehören} «pertenecer». Aquí el alemán sorprende: se dice {Ich helfe ihm} «yo lo ayudo» y {Sie folgen mir} «ellas me siguen», con dativo.
+
+## El orden
+
+Con dos nombres, la persona suele ir antes que la cosa: {dem Kind das Brot}. Si la cosa es un pronombre, pasa delante: {Ich gebe es dem Kind}.`),
   vocab: [
-    V('der Dativ', 'Dativ', 'el caso dativo'),
-    V('helfen', 'helfen', 'ayudar (dativo)'),
-    V('danken', 'danken', 'agradecer (dativo)'),
-    V('folgen', 'folgen', 'seguir (dativo)'),
-    V('gehören', 'gehören', 'pertenecer (dativo)'),
-    V('passen', 'passen', 'caber, quedar bien (dativo)'),
-    V('schmecken', 'schmecken', 'saber a (dativo)'),
-    V('antworten', 'antworten', 'responder (dativo)'),
-    V('gratulieren', 'gratulieren', 'felicitar (dativo)'),
-    V('schmecken lassen', 'schmecken', 'dejar al gusto de'),
-    V('mit', 'mit', 'con (prep. de dativo)'),
-    V('von', 'von', 'de, a partir de (prep. de dativo)'),
-    V('zu', 'zu', 'a, para (prep. de dativo)'),
-    V('bei', 'bei', 'cerca de, junto a (prep. de dativo)'),
-    V('mir', 'ich', 'a mí (dativo)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué verbo exige dativo?'),
-    options: [T('sehen'), T('danken'), T('kaufen'), T('lesen')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el dativo: Das Buch gehört ___ (a mí).'),
-      answer: 'mir',
-      hint: T('Pronombre personal de 1ª persona en dativo.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa la preposición: Ich fahre ___ Berlin (a Berlín).'),
-      answer: 'nach',
-      hint: T('Indica destino, sin artículo.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En «Ich schenke dir ein Buch», ¿cuál es el orden de los términos?'),
-      options: [
-        T('acusativo antes del dativo'),
-        T('dativo antes del acusativo'),
-        T('genitivo antes del dativo'),
-        T('el orden es libre'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la construcción con su uso.'),
-      pairs: [
-        { a: T('Mir ist kalt'), b: T('impersonal') },
-        { a: T('Ich wasche mir die Haare'), b: T('poseedor en dativo') },
-        { a: T('Er wird von Gott geliebt'), b: T('agente de la pasiva') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('helfen', 'helfen', 'ayudar'),
+    V('danken', 'danken', 'agradecer'),
+    V('folgen', 'folgen', 'seguir'),
+    V('dienen', 'dienen', 'servir'),
+    V('gehören', 'gehören', 'pertenecer'),
+    V('aus', 'aus', 'de dentro de'),
+    V('nach', 'nach', 'después de; a (ciudad, país)'),
+    V('seit', 'seit', 'desde'),
+    V('von', 'von', 'de'),
+    V('zu', 'zu', 'a, hacia'),
+    V('ewig', 'ewig', 'eterno'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Dativo y acusativo juntos forman el orden estándar con el objeto indirecto primero: Ich gebe dem Nachbarn das Paket.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'El pronombre reflexivo en dativo precede al dativo léxico: Ich wasche mir die Haare, no mir die Haare ich.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Las preposiciones mit, von, zu, bei, aus, seit y gegenüber exigen dativo, y allí el sustantivo puede aparecer sin artículo: bei Maria, von dem Herrn, zu Hause.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Con personas en dativo el artículo puede omitirse tras zu, von, für y bei: der Freund von Maria, die Mutter von Heinrich, ein Freund von mir.',
-      ),
-    },
+    { n: '1', text: T('{aus}, {bei}, {mit}, {nach}, {seit}, {von}, {zu} piden dativo.') },
+    { n: '2', text: T('{helfen}, {danken}, {folgen}, {dienen}, {gehören}: la persona va en dativo.') },
+    { n: '3', text: T('En plural: {den} + nombre con {-n}.') },
   ],
   notes: [
-    {
-      label: T('El dativo experimentador'),
-      text: T(
-        'En Mir ist kalt no hay sujeto en el sentido portugués. Lo que la frase afirma es que hay alguien para quien hace frío, y ese alguien es el dativo. Traducir literalmente abre una caja de Pandora del tipo Ich habe kalt, que reintroduce un sujeto que no está. Una traducción correcta conserva la ausencia: Ich habe kalt, Mir ist nicht gut.',
-      ),
-    },
-    {
-      label: T('Vínculo bíblico'),
-      text: T(
-        'En Juan 3:16, hat Gott die Welt geliebt (dativo como objeto indirecto). La construcción reaparece en 1 Juan 4:9, Gott hat seinen Sohn geliebt für die Welt. La preposición für + acusativo hace explícito ese mismo dativo en forma nominal.',
-      ),
-    },
+    { label: T('uns y euch'), text: T('{uns} y {euch} sirven al acusativo y al dativo. En las otras personas hay dos formas: {mich} y {mir}, {dich} y {dir}, {ihn} y {ihm}.') },
   ],
   examples: [
-    {
-      text: 'Ich gebe dem Mann das Buch.',
-      gloss: T('Le doy el libro al hombre (dativo antes del acusativo).'),
-    },
-    { text: 'Kannst du mir helfen?', gloss: T('¿Puedes ayudarme? (helfen + dativo).') },
-    { text: 'Das Buch gehört mir.', gloss: T('El libro me pertenece (gehören + dativo).') },
-    { text: 'Das Buch gefällt mir.', gloss: T('Me gusta el libro (gefallen + dativo).') },
-    { text: 'Ich wasche mir die Hände.', gloss: T('Me lavo las manos (poseedor en dativo).') },
-    { text: 'Mir ist kalt.', gloss: T('Tengo frío (impersonal con dativo).') },
-    { text: 'Es ist mir wichtig.', gloss: T('Es importante para mí (interés en dativo).') },
-    {
-      text: 'Die Hunde folgen dem Herrn.',
-      gloss: T('Los perros siguen al señor (dativo de dirección).'),
-    },
-    { text: 'Sie wohnt bei ihrer Schwester.', gloss: T('Vive con su hermana (bei + dativo).') },
+    { text: 'denn du bist bei mir', gloss: T('Porque tú estás conmigo.') },
+    { text: 'und ich gebe ihnen das ewige Leben', gloss: T('Y yo les doy la vida eterna.') },
+    { text: 'Niemand kann zwei Herren dienen', gloss: T('Nadie puede servir a dos señores.') },
+    { text: 'Ich danke dir und helfe den Kindern.', gloss: T('Te doy las gracias y ayudo a los niños.') },
   ],
   tables: [
-    {
-      caption: T('Los tres usos del dativo'),
-      head: ['Uso', 'Estrutura', 'Exemplo', 'Pergunta'],
-      rows: [
-        ['objeto indireto', 'verbo + dat. + acc.', 'Ich gebe dem Mann das Buch.', 'a quem?'],
-        ['possessor pessoal', 'reflexivo + dat. + N', 'Ich wasche mir die Hände.', 'de quem são?'],
-        ['impessoal', 'impers. + dat.', 'Mir ist kalt.', 'como se sente quem?'],
-        ['interesse', 'es ist + dat. + adj.', 'Es ist mir wichtig.', 'o que importa a quem?'],
-        ['dativo de agente', 'passiva + von + dat.', 'Er wird von Gott geliebt.', 'por quem?'],
-      ],
-    },
-    {
-      caption: T('Verbos que rigen dativo'),
-      head: ['Verbo', 'Português', 'Frase'],
-      rows: [
-        ['helfen', 'ajudar', 'Kannst du mir helfen?'],
-        ['danken', 'agradecer', 'Ich danke dir.'],
-        ['folgen', 'seguir', 'Die Hunde folgen dem Herrn.'],
-        ['gehören', 'pertencer', 'Das Buch gehört mir.'],
-        ['gefallen', 'agradar (a alguém)', 'Das Buch gefällt mir.'],
-        ['passen', 'servir, ficar bem', 'Der Mantel passt dir.'],
-        ['schmecken', 'saborar', 'Der Wein schmeckt mir gut.'],
-        ['antworten', 'responder', 'Er antwortet der Frage.'],
-        ['wehtun', 'doer', 'Der Kopf tut mir weh.'],
-        ['schaden', 'prejudicar', 'Das Rauchen schadet der Gesundheit.'],
-      ],
-    },
+    { caption: T('Acusativo y dativo de los pronombres'), head: [T('Sujeto'), T('Acusativo'), T('Dativo')], rows: [['ich', 'mich', 'mir'], ['du', 'dich', 'dir'], ['er', 'ihn', 'ihm'], [T('sie (ella)'), 'sie', 'ihr'], ['es', 'es', 'ihm'], ['wir', 'uns', 'uns'], ['ihr', 'euch', 'euch'], [T('sie (ellos)'), 'sie', 'ihnen']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Yo lo ayudo» es:'), options: [T('Ich helfe ihm.'), T('Ich helfe ihn.'), T('Ich helfe er.')], answer: 0, explanation: T('{helfen} pide dativo: {ihm}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con el artículo: «Sie kommt mit ___ Vater» («Ella viene con el padre»).'), answer: 'dem', hint: T('{mit} pide dativo; {Vater} es masculino.'), explanation: T('El dativo masculino del artículo es {dem}.') },
+    { kind: 'choose', prompt: T('¿Qué preposición pide dativo?'), options: [T('von'), T('für'), T('ohne')], answer: 0, explanation: T('{für} y {ohne} piden acusativo.') },
+    { kind: 'match', prompt: T('Une el sujeto con su pronombre en dativo.'), pairs: [{ a: 'ich', b: 'mir' }, { a: 'du', b: 'dir' }, { a: 'er', b: 'ihm' }, { a: 'wir', b: 'uns' }], answer: [0, 1, 2, 3], explanation: T('{ihm} tiene la {m} del artículo {dem}.') },
   ],
 };

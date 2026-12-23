@@ -3,205 +3,62 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 27,
   title: T('La voz pasiva'),
-  subtitle: T('werden más el participio, el agente con von y el Passivsatz'),
+  subtitle: T('wird geliebt, wurde gebaut'),
   section: T('Los verbos'),
-  body: C(`## La forma
+  bibleRef: ['MAT.7.7', 'JHN.1.3', 'LUK.15.24'],
+  body: C(`En la pasiva, el sujeto recibe la acción. El alemán usa {werden} y el participio al final: {Das Haus wird gebaut} «la casa está siendo construida».
 
-La pasiva alemana se hace con **werden** en presente más el **participio** del verbo principal. *werden* va conjugado en segunda posición y el participio cierra la proposición: *Der Brief wird geschrieben*, *Die Fenster wurden gestrichen*, *Die Rechnung ist bezahlt worden*. No hay auxiliar: el propio *werden* lleva la acción, y el participio lleva aquello sobre lo que se actúa.
+## Los tiempos
 
-El agente entra con **von** más dativo: *Der Brief wird von meinem Bruder geschrieben*. En muchos casos, sin embargo, el agente importa tanto como la acción, y entonces el agente se convierte en un sustantivo con el sufijo **-ung** o **-er**: *die Übersetzung, die Lösung, der Verfasser, der Leser*. Eso es lo que se llama el **Passivsatz**: la persona que actúa se trata como una cosa.
+Basta cambiar {werden}: {wird gebaut} «es construida», {wurde gebaut} «fue construida», {wird gebaut werden} «será construida». En el {Perfekt}, el participio pierde {ge-} y pasa a {worden}: {ist gebaut worden}.
 
-El agente es facultativo. Sin *von*, sin sustantivo, la proposición simplemente no declara agente: *Das Haus wird gebaut*, *Es wurde viel gearbeitet*. Eso no es falta de información: es la información de que el agente no importa para lo que se quiere decir. Lutero usa el recurso constantemente, porque el texto bíblico interesa por el hecho, no por quién lo ejecuta.
+## Quién lo hizo
 
-Y la gran ventaja es la reordenación: el objeto puede ocupar la plaza que tenía el sujeto, el participio va al final, y la acción queda en primer plano. Una oración activa como *Ich habe das Buch gelesen* se vuelve *Das Buch ist von mir gelesen worden*.
+El agente va con {von} y dativo: {Er wird von Gott geliebt} «él es amado por Dios». El medio va con {durch} y acusativo: {durch das Wort} «por medio de la palabra».
 
-## La doble pasiva
+## Acción o estado
 
-Hay una tercera posibilidad, más rara y muy alemana: **modal** + *werden* + participio. *Die Rechnung muss bezahlt werden*, *Die Fenster müssen gestrichen werden*, *Er soll entlassen werden*. Aquí la construcción no tiene agente ni objeto, y el sentido es de necesidad o de regla. Es la pasiva que las gramáticas escolares enseñan primero.
+{Die Tür wird geschlossen} «la puerta es cerrada»: alguien la cierra. {Die Tür ist geschlossen} «la puerta está cerrada»: es el resultado. Es la diferencia entre «ser» y «estar».
 
-## Lo esencial
+## man
 
-La pasiva alemana cambia el sujeto por el participio. Lo que era el sujeto en la activa pasa a ser aquello a que se refiere la pasiva, y el agente, si importa, se convierte en preposición con *von* o en sustantivo en *-er* o *-ung*.`),
+Muchas veces se prefiere {man} «uno, se»: {Man baut ein Haus} «se construye una casa». El verbo va en singular.
+
+## En la Biblia de 1912
+
+A veces falta {worden}: {Alle Dinge sind durch dasselbe gemacht}. Hoy se diría {sind … gemacht worden}.`),
   vocab: [
-    V('werden', 'werden', 'auxiliar de la pasiva, sin sentido de volverse'),
-    V('wird geschrieben', 'schreiben', 'es escrito (pasiva presente)'),
-    V('wurde geöffnet', 'öffnen', 'fue abierto (pasiva en el Präteritum)'),
-    V('ist bezahlt worden', 'bezahlen', 'ha sido pagado (Perfekt pasiva con worden)'),
-    V('von meinem Bruder', 'Bruder', 'por mi hermano (agente con von)'),
-    V('die Übersetzung', 'Übersetzung', 'la traducción (agente nominalizado en -ung)'),
-    V('der Verfasser', 'Verfasser', 'el autor (agente en -er)'),
-    V('muss bezahlt werden', 'bezahlen', 'tiene que ser pagado (modal más pasiva)'),
-    V(
-      'Der Brief wird von meinem Bruder geschrieben.',
-      'schreiben',
-      'La carta la escribe mi hermano.',
-    ),
-    V('Die Tür wurde geöffnet.', 'öffnen', 'La puerta fue abierta.'),
-    V(
-      'Die Rechnung ist bezahlt worden.',
-      'bezahlen',
-      'La factura ha sido pagada (estado resultante).',
-    ),
-    V('Es wurde viel geredet.', 'reden', 'Se habló mucho (agente anónimo).'),
-    V('Er soll entlassen werden.', 'entlassen', 'Debe ser despedido (regla).'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cómo se forma el Perfekt pasivo de {schreiben}?'),
-    options: [
-      T('ist geschrieben worden'),
-      T('hat geschrieben worden'),
-      T('wird geschrieben werden'),
-      T('ist geschrieben sein'),
-    ],
-    answer: 0,
-    hint: T('Regla §2: ist + participio + worden.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa la pasiva del Präteritum: Die Tür wurde ___.'),
-      answer: 'geöffnet',
-      hint: T('Präteritum de la pasiva: wurde + participio.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué oración conserva la información de que alguien actúa?'),
-      options: [
-        T('La carta la escribe mi hermano.'),
-        T('La carta se escribe.'),
-        T('Se escribe.'),
-        T('La carta tiene que escribirse.'),
-      ],
-      answer: 0,
-      hint: T('Regla §3: solo von más dativo declara el agente.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Agente nominalizado de {übersetzen}: die ___'),
-      answer: 'Übersetzung',
-      hint: T('Regla §4: los sustantivos en -ung nominalizan el agente.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el tiempo con la construcción pasiva'),
-      pairs: [
-        { a: T('Presente'), b: T('wird geschrieben') },
-        { a: T('Präteritum'), b: T('wurde geschrieben') },
-        { a: T('Perfekt'), b: T('ist geschrieben worden') },
-        { a: T('Futur I'), b: T('wird geschrieben werden') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('bauen', 'bauen', 'construir'),
+    V('schließen', 'schließen', 'cerrar'),
+    V('man', 'man', 'uno, se'),
+    V('bitten', 'bitten', 'pedir'),
+    V('auftun', 'auftun', 'abrir (antiguo)'),
+    V('verloren', 'verlieren', 'perdido'),
+    V('gefunden', 'finden', 'hallado'),
+    V('trösten', 'trösten', 'consolar'),
+    V('dasselbe', 'dasselbe', 'lo mismo; él (el Verbo)'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'La pasiva es werden en presente más el participio, y el participio cierra la proposición: Die Tür wird geöffnet.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'En el Perfekt el participio va seguido obligatoriamente por worden: ist geöffnet worden. Y el auxiliar es siempre ist, nunca hat.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'El agente entra con von más dativo, o desaparece: Der Brief wird von meinem Bruder geschrieben.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Si el sujeto activo es una persona, no se convierte en von sino en un sustantivo en -er o -ung: der Verfasser, die Übersetzung.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'En el imperativo y en los participios adjetivales la pasiva pierde el werden por completo: Öffne die Tür! / Sei gelobt, mein Gott!',
-      ),
-    },
+    { n: '1', text: T('Pasiva: {werden} + participio al final.') },
+    { n: '2', text: T('Agente: {von} + dativo. Medio: {durch} + acusativo.') },
+    { n: '3', text: T('{wird geschlossen} es acción; {ist geschlossen} es estado.') },
   ],
   notes: [
-    {
-      label: T('Por qué el Nuevo Testamento es un libro pasivo'),
-      text: T(
-        'La traducción del griego cambió lo que el texto dice. El griego traía la acción delante, con el verbo al principio y el sujeto marcado: *ἐλάβεν ὁ θεὸς τὸν Ἰσραήλ*. Lutero lo traduce con el orden alemán — verbo conjugado en segundo lugar, objeto en tercero — y el resultado es una proposición gramaticalmente activa: *Israel ist von Gott genommen worden*. El griego pone el verbo en evidencia y el sustantivo al final; el alemán pone el sustantivo delante y el verbo al final. La misma inversión del énfasis recorre todo el ritmo de Lucas, del *und es begab sich* al *und es geschah*.',
-      ),
-    },
-    {
-      label: T('El agente de la pasiva es humano; el paciente no'),
-      text: T(
-        'Cuando el agente es una persona, la pasiva recurre al **Agent Passiv** en *-er* o *-ung*: *der Verfasser, die Übersetzerin, die Schöpfung*. Cuando el agente es una cosa, una fuerza, un proceso, desaparece. De ahí la oración *Es wurde viel gearbeitet*, en la que nadie trabaja, y la traducción bíblica *alles, was ich euch geboten habe*, donde quien actúa es el mismo Jesús, y sin embargo el griego original usa un aoristo de sentido pasivo, *ἐνετειλάμην*, «fui enviado en misión». La pasiva es un modo de hablar en el que el sujeto queda sistemáticamente excluido.',
-      ),
-    },
+    { label: T('worden y geworden'), text: T('En la pasiva se dice {worden}: {Er ist gefunden worden} «él ha sido hallado». Cuando {werden} es «volverse», el participio es {geworden}: {Er ist alt geworden} «se ha hecho viejo».') },
   ],
   examples: [
-    {
-      text: 'Der Brief wird geschrieben.',
-      gloss: T('La carta se está escribiendo (pasiva presente).'),
-    },
-    {
-      text: 'Der Brief wird von meinem Bruder geschrieben.',
-      gloss: T('La carta la escribe mi hermano (agente con von).'),
-    },
-    { text: 'Die Tür wurde geöffnet.', gloss: T('La puerta fue abierta (pasiva del Präteritum).') },
-    {
-      text: 'Die Rechnung ist bezahlt worden.',
-      gloss: T('La factura ha sido pagada (Perfekt con worden).'),
-    },
-    {
-      text: 'Die Fenster müssen gestrichen werden.',
-      gloss: T('Las ventanas tienen que pintarse (modal más pasiva).'),
-    },
-    { text: 'Er soll entlassen werden.', gloss: T('Debe ser despedido (regla, no hecho).') },
-    { text: 'Es wurde viel geredet.', gloss: T('Se habló mucho (agente omitido).') },
-    {
-      text: 'Das Buch wurde vom Autor geschrieben.',
-      gloss: T('El libro fue escrito por el autor (agente nominalizado).'),
-    },
-    { text: 'Sei gelobt, mein Gott.', gloss: T('Bendito seas, mi Dios (imperativo sin werden).') },
+    { text: 'Bittet, so wird euch gegeben', gloss: T('Pedid, y se os dará.') },
+    { text: 'Alle Dinge sind durch dasselbe gemacht', gloss: T('Todas las cosas fueron hechas por medio de él (el Verbo).') },
+    { text: 'er war verloren und ist gefunden worden', gloss: T('Estaba perdido y ha sido hallado.') },
+    { text: 'Die Kinder werden von der Mutter gerufen.', gloss: T('Los niños son llamados por la madre.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Los tiempos de la pasiva'),
-      head: [T('Tiempo'), T('Construcción'), T('Ejemplo')],
-      rows: [
-        ['Presente', 'wird + Partizip II', 'Die Tür wird geöffnet.'],
-        ['Präteritum', 'wurde + Partizip II', 'Die Tür wurde geöffnet.'],
-        ['Perfekt', 'ist + Partizip II + worden', 'Die Tür ist geöffnet worden.'],
-        ['Plusquamperfekt', 'war + Partizip II + gewesen', 'Die Tür war geöffnet gewesen.'],
-        ['Futur I', 'wird + Partizip II + werden', 'Die Tür wird geöffnet werden.'],
-        ['Imperativo', 'nur Partizip II', 'Öffne die Tür!'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Activa y pasiva una al lado de la otra'),
-      head: [T('Activa'), T('Pasiva'), T('Lo que cambia')],
-      rows: [
-        ['Ich schreibe den Brief.', 'Der Brief wird geschrieben.', 'o objeto vira sujeito'],
-        ['Sie öffnet die Tür.', 'Die Tür wird geöffnet.', 'o objeto vira sujeito'],
-        [
-          'Mein Bruder hat es gemacht.',
-          'Es ist von meinem Bruder gemacht worden.',
-          'o sujeito vira agente explícito',
-        ],
-        [
-          'Der Autor schrieb das Buch.',
-          'Das Buch wurde vom Autor geschrieben.',
-          'o sujeito vira agente explícito',
-        ],
-        ['Jemand hat gelogen.', 'Es wurde gelogen.', 'o agente desaparece'],
-        [
-          'Man kann das nicht beweisen.',
-          'Das kann nicht bewiesen werden.',
-          'modal + werden + particípio',
-        ],
-      ],
-    },
+    { caption: T('La pasiva en los tiempos'), head: [T('Tiempo'), T('Alemán'), T('Sentido')], rows: [[T('presente'), 'Es wird gebaut.', T('es construido')], ['Präteritum', 'Es wurde gebaut.', T('fue construido')], ['Perfekt', 'Es ist gebaut worden.', T('ha sido construido')], [T('futuro'), 'Es wird gebaut werden.', T('será construido')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«La casa fue construida» es:'), options: [T('Das Haus wurde gebaut.'), T('Das Haus wurde bauen.'), T('Das Haus hat gebaut.')], answer: 0, explanation: T('Pasado de {werden} más el participio {gebaut}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Er wird ___ Gott geliebt» («Él es amado por Dios»).'), answer: 'von', hint: T('Preposición del agente, con dativo.'), explanation: T('Quien actúa en la pasiva va con {von}; {durch} indica el medio.') },
+    { kind: 'choose', prompt: T('«Die Tür ist geschlossen» expresa:'), options: [T('un estado'), T('una acción en curso'), T('una acción futura')], answer: 0, explanation: T('{sein} con participio muestra el resultado; la acción en curso usa {werden}.') },
+    { kind: 'match', prompt: T('Une el alemán con su sentido.'), pairs: [{ a: 'wird gerufen', b: T('es llamado') }, { a: 'wurde gerufen', b: T('fue llamado') }, { a: 'wird gerufen werden', b: T('será llamado') }, { a: 'hat gerufen', b: T('ha llamado') }], answer: [0, 1, 2, 3], explanation: T('Solo {hat gerufen} es voz activa: ahí el sujeto es quien llama.') },
   ],
 };

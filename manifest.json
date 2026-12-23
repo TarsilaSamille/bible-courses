@@ -56,21 +56,21 @@
       "id": "fr",
       "lang": "fr",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gadc2f59c",
+      "contentVersion": "1.0.0+g4dcd340d",
       "lessons": 37,
       "file": "courses/fr.json",
-      "bytes": 1518327,
-      "sha256": "109faeda314feeb0"
+      "bytes": 516391,
+      "sha256": "2180bd9e25c27855"
     },
     {
       "id": "de",
       "lang": "de",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g3f9428ea",
+      "contentVersion": "1.0.0+g3914cc3d",
       "lessons": 38,
       "file": "courses/de.json",
-      "bytes": 1088466,
-      "sha256": "eab0af80aaafad3e"
+      "bytes": 551045,
+      "sha256": "17921c2185ec0272"
     },
     {
       "id": "it",

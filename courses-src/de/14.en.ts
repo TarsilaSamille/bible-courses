@@ -2,169 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
-  title: T('Adjectives'),
-  subtitle: T('strong, weak and mixed'),
+  title: T('Adjective endings'),
+  subtitle: T('der gute Hirte, ein neues Herz'),
   section: T('Adjectives and adverbs'),
-  body: C(`The German adjective declines in three ways, and the choice depends on what precedes it. If there is nothing, or if what comes is a weak quantifier, the adjective takes the strong form; if a definite article or a possessive comes, it is weak.
+  bibleRef: ['REV.21.1', 'LUK.1.35', 'JHN.15.1'],
+  body: C(`After {sein} the adjective does not change: {Der Mann ist gut}, {die Frau ist gut}, {die Kinder sind gut}. Before the noun it takes an ending.
 
-The weak declension is the easiest: -e, -en, -e, -en. Der schöne Mann, die schöne Frau, das schöne Kind, die schönen Männer, mit einem schönen Kind. The reason is historical: the article already carried the case information, and the adjective only agreed in gender and number.
+## The idea
 
-The strong declension uses the endings -er, -e, -es, -en and appears when there is no article: schöne Männer. Genuine strong forms appear with quantifiers such as alle, beide, viele, einige, keine, mehrere: Alle neuen Bücher sind teuer. They also appear with no determiner at all: Neue Bücher kosten viel.
+Somebody has to show gender and case. If the article already does, the adjective rests with {-e} or {-en}. If the article does not, the adjective does the job.
 
-The mixed declension affects only those adjectives whose stem has no -e when a definite article precedes: hoch, teuer, dunkel, hell, kalt, warm, stark, schwach, jung. In those cases the strong ending does not appear: der hohe Berg, die hohe Schule, mit hohem Tempo, ein junger Mann. With a quantifier, however, the strong form returns: hohe Berge.
+## After der, die, das
 
-One last detail: adjectives ending in -d or -t drop the -e of the weak forms. schön gives schöne, but groß gives große, gut gives gute, warm gives warme. That is why the weak form of schön looks like the rule and that of groß like the exception.`),
+In the singular subject, {-e}: {der gute Hirte} "the good shepherd", {die neue Erde} "the new earth", {das neue Herz} "the new heart". Feminine and neuter stay the same in the direct object. Everywhere else, {-en}: {den guten Hirten}, {die guten Hirten}.
+
+## After ein, mein, kein
+
+{ein} does not show whether the noun is masculine or neuter. So the adjective shows it: {ein guter Hirte}, {ein neues Herz}. The rest is the same: {eine neue Erde}, {einen neuen Himmel}.
+
+## Without an article
+
+The adjective takes the ending of the missing article: {das} gives {-es} in {lebendiges Wasser} "living water", {der} gives {-er} in {guter Wein} "good wine".`),
   vocab: [
-    V('schön', 'schön', 'beautiful (strong: schöner)'),
-    V('groß', 'groß', 'big (strong: größer)'),
-    V('hoch', 'hoch', 'high (mixed: der hohe)'),
-    V('jung', 'jung', 'young (mixed: ein junger)'),
-    V('kalt', 'kalt', 'cold (mixed: die kalte)'),
-    V('teuer', 'teuer', 'expensive (mixed: das teure)'),
-    V('neu', 'neu', 'new (strong in the plural: neue)'),
-    V('gut', 'gut', 'good (weak: der gute)'),
-    V('warm', 'warm', 'warm (weak: die warme)'),
-    V('der schöne Mann', 'schön', 'the handsome man (weak)'),
-    V('ein schönes Kind', 'schön', 'a beautiful child (weak neuter -es)'),
-    V('mit einem schönen Kind', 'schön', 'with a beautiful child (weak dative -en)'),
-    V('alle neuen Bücher', 'neu', 'all the new books (strong)'),
-    V('neue Bücher', 'neu', 'new books (strong, no article)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which is the correct form in "ein ___ Kind"?'),
-    options: [T('schönes'), T('schön'), T('schöner'), T('schönen')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the weak adjective: der ___ Mann (new)'),
-      answer: 'neue',
-      hint: T('Neuter in -t drops the -e: neue.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete the strong adjective: ___ Bücher sind neu (all the books).'),
-      answer: 'Alle neuen',
-      hint: T('alle requires the strong form.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sequence is correct?'),
-      options: [
-        T('with a high tempo'),
-        T('with a high tempo (wrong inflection)'),
-        T('with a high tempo (missing ending)'),
-        T('with a high tempo (dative ending -em)'),
-      ],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the determiner to the declension.'),
-      pairs: [
-        { a: T('der'), b: T('weak') },
-        { a: T('mein'), b: T('weak') },
-        { a: T('viele'), b: T('strong') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('heilig', 'heilig', 'holy'),
+    V('lebendig', 'lebendig', 'living'),
+    V('recht', 'recht', 'right, true'),
+    V('alt', 'alt', 'old'),
+    V('jung', 'jung', 'young'),
+    V('klein', 'klein', 'small'),
+    V('der Geist', 'Geist', 'spirit'),
+    V('wahr', 'wahr', 'true'),
+    V('erste', 'erste', 'first'),
+    V('rein', 'rein', 'pure, clean'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('An adjective as a predicate never declines: Die Kinder sind klein, not kleine.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'After ein and the possessives the form is always weak: ein junger Mann, mein altes Haus.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'After alle, viele, einige, keine, beide and many quantifiers the form is strong: alle jungen Leute.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Adjectives in -d and -t drop the -e of the weak form: groß → große, gut → gute, warm → warme, stark → starke.',
-      ),
-    },
+    { n: '1', text: T('After {sein} the adjective has no ending.') },
+    { n: '2', text: T('After the definite article: {-e} in the singular subject and in the feminine and neuter direct object; {-en} everywhere else.') },
+    { n: '3', text: T('After {ein}, in the subject: {-er} masculine, {-es} neuter, {-e} feminine.') },
   ],
   notes: [
-    {
-      label: T('Weak and strong adjectives'),
-      text: T(
-        'The name weak does not mean a weaker form. The weak form is the one that appears after a determiner, and it is the most common in speech. The strong form appears when the adjective has to carry the case information alone, which happens above all with quantifiers. Compare: der neue Wagen (the new car) and ein neuer Wagen (a new car) against neue Wagen kosten viel (new cars cost a lot).',
-      ),
-    },
-    {
-      label: T('Bible link'),
-      text: T(
-        "In John 1:1, war das Wort. In Luther's translation the adjectives followed by an article almost always take the weak form, while the more literary texts preserve the strong alternation. Recognising the weak form is, in practice, recognising the architecture of the sentence.",
-      ),
-    },
+    { label: T('Plural'), text: T('With the definite article or a possessive the plural takes {-en}: {die guten Werke}, {meine guten Werke}. Without an article it takes {-e}: {gute Werke} "good works".') },
   ],
   examples: [
-    {
-      text: 'Der schöne Mann ist mein Lehrer.',
-      gloss: T('The handsome man is my teacher (weak adjective).'),
-    },
-    {
-      text: 'Ein schönes Kind spielt im Garten.',
-      gloss: T('A beautiful child plays in the garden (weak neuter -es).'),
-    },
-    {
-      text: 'Ich spreche mit einem alten Mann.',
-      gloss: T('I am speaking with an old man (weak dative -en).'),
-    },
-    {
-      text: 'Alle neuen Bücher sind teuer.',
-      gloss: T('All the new books are expensive (strong).'),
-    },
-    {
-      text: 'Neue Wagen kosten viel.',
-      gloss: T('New cars cost a lot (strong without an article).'),
-    },
-    {
-      text: 'Der hohe Berg ist schön.',
-      gloss: T('The high mountain is beautiful (mixed: hohe, schön).'),
-    },
-    { text: 'Er fährt mit hohem Tempo.', gloss: T('He drives at high speed (mixed dative -em).') },
-    { text: 'Das ist ein guter Rat.', gloss: T('That is good advice (gut in -t drops the -e).') },
+    { text: 'Und ich sah einen neuen Himmel und eine neue Erde', gloss: T('And I saw a new heaven and a new earth.') },
+    { text: 'Der heilige Geist wird über dich kommen', gloss: T('The Holy Spirit will come upon you.') },
+    { text: 'Ich bin der rechte Weinstock', gloss: T('I am the true vine.') },
+    { text: 'Ein kleines Kind schläft.', gloss: T('A small child is sleeping.') },
   ],
   tables: [
-    {
-      caption: T('The three adjective declensions'),
-      head: [T('Case'), 'masc.', 'fem.', 'neut.', 'plural'],
-      rows: [
-        ['forte (nom.)', 'schöner', 'schöne', 'schönes', 'schöne'],
-        ['forte (acc.)', 'schönen', 'schöne', 'schönes', 'schöne'],
-        ['fraco (nom.)', 'schöne', 'schöne', 'schöne', 'schönen'],
-        ['fraco (acc.)', 'schönen', 'schöne', 'schöne', 'schönen'],
-        ['fraco (dat.)', 'schönem', 'schöner', 'schönem', 'schönen'],
-        ['fraco (gen.)', 'schönen', 'schöner', 'schönen', 'schöner'],
-        ['misto (nom.)', 'der hohe', 'die hohe', 'das hohe', 'die hohen'],
-        ['misto (dat.)', 'mit hohem', 'mit hoher', 'mit hohem', 'mit hohen'],
-      ],
-    },
-    {
-      caption: T('Which declension to use'),
-      head: ['O que vem antes', 'Declinação', 'Exemplo'],
-      rows: [
-        ['der, die, das', 'fraca', 'der schöne Tag'],
-        ['mein, dein, sein', 'fraca', 'mein schönes Zimmer'],
-        ['ein, eine', 'fraca', 'eine schöne Idee'],
-        ['dieser, jeder, welcher', 'fraca', 'jeder neue Tag'],
-        ['alle, beide, viele, einige, keine', 'forte', 'alle neuen Häuser'],
-        ['nada (plural genérico)', 'forte', 'neue Häuser'],
-        ['nada (singular genérico)', 'forte', 'neuer Wein'],
-        ['adjetivo em predicado', 'sem flexão', 'Der Wein ist neu.'],
-      ],
-    },
+    { caption: T('After der and after ein'), head: [T('Role'), 'Masc.', 'Fem.', T('Neuter'), 'Plural'], rows: [[T('subject, with der'), 'der neue', 'die neue', 'das neue', 'die neuen'], [T('subject, with ein'), 'ein neuer', 'eine neue', 'ein neues', 'keine neuen'], [T('direct object, with der'), 'den neuen', 'die neue', 'das neue', 'die neuen'], [T('direct object, with ein'), 'einen neuen', 'eine neue', 'ein neues', 'keine neuen'], [T('dative, with der'), 'dem neuen', 'der neuen', 'dem neuen', 'den neuen'], [T('dative, with ein'), 'einem neuen', 'einer neuen', 'einem neuen', 'keinen neuen']] },
+    { caption: T('Without an article'), head: [T('Role'), 'Masc.', 'Fem.', T('Neuter'), 'Plural'], rows: [[T('subject'), 'guter Wein', 'reine Liebe', 'reines Wasser', 'gute Werke'], [T('direct object'), 'guten Wein', 'reine Liebe', 'reines Wasser', 'gute Werke'], [T('dative'), 'gutem Wein', 'reiner Liebe', 'reinem Wasser', 'guten Werken']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"The good shepherd", as subject, is:'), options: [T('der guter Hirte'), T('der guten Hirte'), T('der gute Hirte')], answer: 2, explanation: T('{der} already shows the masculine, so the adjective stays with {-e}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in with {neu}: "Ich sehe einen ___ Himmel" ("I see a new heaven").'), answer: 'neuen', hint: T('Masculine direct object.'), explanation: T('In the masculine direct object the adjective ends in {-en}.') },
+    { kind: 'choose', prompt: T('"A small child" is:'), options: [T('ein kleine Kind'), T('ein kleiner Kind'), T('ein kleines Kind')], answer: 2, explanation: T('{ein} does not show that {Kind} is neuter; the {-es} of the adjective does.') },
+    { kind: 'match', prompt: T('Match the beginning with the noun that fits.'), pairs: [{ a: 'ein neuer', b: 'Tag' }, { a: 'eine neue', b: 'Erde' }, { a: 'ein neues', b: 'Herz' }, { a: 'die neuen', b: 'Kinder' }], answer: [0, 1, 2, 3], explanation: T('{-er} is masculine, {-e} feminine, {-es} neuter, and {die} with {-en} is plural.') },
   ],
 };

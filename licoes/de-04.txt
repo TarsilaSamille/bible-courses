@@ -1,0 +1,771 @@
+# As preposições e seus casos | Prepositions and their cases | Las preposiciones y sus casos
+~ in der Krippe, in die Krippe
+@ prep
+% LUK.2.7, LUK.2.12, JHN.1.14
+<pt
+Cada preposição pede um caso. Você já viu as que pedem acusativo ({durch}, {für}, {gegen}, {ohne}, {um}) e as que pedem dativo ({aus}, {bei}, {mit}, {nach}, {seit}, {von}, {zu}).
+
+## As nove de dois casos
+
+{an} «junto a, em», {auf} «sobre», {hinter} «atrás de», {in} «em», {neben} «ao lado de», {über} «acima de», {unter} «debaixo de, entre», {vor} «diante de», {zwischen} «entre dois».
+
+## Onde ou para onde
+
+{wo?} «onde?» pede dativo: {Das Kind liegt in der Krippe} «a criança está na manjedoura». {wohin?} «para onde?» pede acusativo: {Sie legt das Kind in die Krippe} «ela põe a criança na manjedoura». O que decide é o destino, e não o simples movimento: {Er geht im Garten spazieren} «ele passeia no jardim» tem dativo, porque não sai dali.
+
+## Verbos em par
+
+{liegen} «estar deitado» e {legen} «deitar»; {stehen} «estar de pé» e {stellen} «pôr de pé»; {sitzen} «estar sentado» e {setzen} «sentar». O primeiro de cada par responde a {wo?}, o segundo a {wohin?}.
+
+## Ir a
+
+Cidades e países sem artigo: {nach Berlin}. Pessoas: {zu meinem Vater}. Para dentro de um lugar: {in die Stadt} «à cidade».
+>
+<en
+Each preposition asks for a case. You have seen those that take the accusative ({durch}, {für}, {gegen}, {ohne}, {um}) and those that take the dative ({aus}, {bei}, {mit}, {nach}, {seit}, {von}, {zu}).
+
+## The nine with two cases
+
+{an} "at, on the edge of", {auf} "on", {hinter} "behind", {in} "in", {neben} "beside", {über} "above", {unter} "under, among", {vor} "in front of", {zwischen} "between".
+
+## Where or where to
+
+{wo?} "where?" takes the dative: {Das Kind liegt in der Krippe} "the child is lying in the manger". {wohin?} "where to?" takes the accusative: {Sie legt das Kind in die Krippe} "she lays the child in the manger". What decides is the destination, not mere movement: {Er geht im Garten spazieren} "he is walking in the garden" has the dative, because he does not leave it.
+
+## Verbs in pairs
+
+{liegen} "to lie" and {legen} "to lay"; {stehen} "to stand" and {stellen} "to put upright"; {sitzen} "to sit" and {setzen} "to set, to seat". The first of each pair answers {wo?}, the second {wohin?}.
+
+## Going to
+
+Cities and countries without an article: {nach Berlin}. People: {zu meinem Vater}. Into a place: {in die Stadt} "to the city".
+>
+<es
+Cada preposición pide un caso. Ya viste las que piden acusativo ({durch}, {für}, {gegen}, {ohne}, {um}) y las que piden dativo ({aus}, {bei}, {mit}, {nach}, {seit}, {von}, {zu}).
+
+## Las nueve de dos casos
+
+{an} «junto a, en», {auf} «sobre», {hinter} «detrás de», {in} «en», {neben} «al lado de», {über} «encima de», {unter} «debajo de, entre varios», {vor} «delante de», {zwischen} «entre dos».
+
+## Dónde o adónde
+
+{wo?} «¿dónde?» pide dativo: {Das Kind liegt in der Krippe} «el niño está en el pesebre». {wohin?} «¿adónde?» pide acusativo: {Sie legt das Kind in die Krippe} «ella pone al niño en el pesebre». Lo que decide es el destino, y no el simple movimiento: {Er geht im Garten spazieren} «él pasea por el jardín» tiene dativo, porque no sale de allí.
+
+## Verbos en pareja
+
+{liegen} «estar tendido» y {legen} «tender, acostar»; {stehen} «estar de pie» y {stellen} «poner de pie»; {sitzen} «estar sentado» y {setzen} «sentar». El primero de cada pareja responde a {wo?}, el segundo a {wohin?}.
+
+## Ir a
+
+Ciudades y países sin artículo: {nach Berlin}. Personas: {zu meinem Vater}. Hacia dentro de un lugar: {in die Stadt} «a la ciudad».
+>
+v an: junto a, em | at, on | junto a, en
+v auf: sobre | on | sobre
+v hinter: atrás de | behind | detrás de
+v neben: ao lado de | beside | al lado de
+v über: acima de, sobre | above, over | encima de, sobre
+v unter: debaixo de; entre | under; among | debajo de; entre
+v vor: diante de; antes de | in front of; before | delante de; antes de
+v zwischen: entre (dois) | between | entre (dos)
+v liegen: estar deitado, ficar | to lie | estar tendido, quedar
+v legen: deitar, pôr | to lay, put | acostar, poner
+v die Krippe=Krippe: manjedoura | manger | pesebre
+v die Stadt=Stadt: cidade | city, town | ciudad
+r {wo?} dativo; {wohin?} acusativo, com as nove preposições de dois casos. | {wo?} dative; {wohin?} accusative, with the nine two-case prepositions. | {wo?} dativo; {wohin?} acusativo, con las nueve preposiciones de dos casos.
+r {liegen}, {stehen}, {sitzen}: onde. {legen}, {stellen}, {setzen}: para onde. | {liegen}, {stehen}, {sitzen}: where. {legen}, {stellen}, {setzen}: where to. | {liegen}, {stehen}, {sitzen}: dónde. {legen}, {stellen}, {setzen}: adónde.
+r {nach} para cidades, {zu} para pessoas, {in} para dentro de um lugar. | {nach} for cities, {zu} for people, {in} for into a place. | {nach} para ciudades, {zu} para personas, {in} para dentro de un lugar.
+n A mesma manjedoura, dois casos | The same manger, two cases | El mismo pesebre, dos casos :: Em Lucas 2:7, Maria põe o filho {in eine Krippe}, acusativo: é o destino. Em 2:12, os pastores o acharão {in einer Krippe}, dativo: é o lugar onde ele está. | In Luke 2:7 Mary lays her son {in eine Krippe}, accusative: it is the destination. In 2:12 the shepherds will find him {in einer Krippe}, dative: it is the place where he is. | En Lucas 2:7, María pone a su hijo {in eine Krippe}, acusativo: es el destino. En 2:12, los pastores lo hallarán {in einer Krippe}, dativo: es el lugar donde está.
+x und legte ihn in eine Krippe [LUK.2.7] :: E o deitou numa manjedoura. | And laid him in a manger. | Y lo acostó en un pesebre.
+x und in einer Krippe liegen [LUK.2.12] :: E deitado numa manjedoura. | And lying in a manger. | Y acostado en un pesebre.
+x und wohnte unter uns [JHN.1.14] :: E habitou entre nós. | And dwelt among us. | Y habitó entre nosotros.
+x Das Buch liegt auf dem Tisch. :: O livro está sobre a mesa. | The book is lying on the table. | El libro está sobre la mesa.
+t Onde e para onde | Where and where to | Dónde y adónde
+h Preposição | Preposition | Preposición || wo? || wohin?
+- in || in der Stadt || in die Stadt
+- auf || auf dem Tisch || auf den Tisch
+- an || an der Tür || an die Tür
+- vor || vor dem Haus || vor das Haus
+- unter || unter dem Baum || unter den Baum
+? «A criança está na manjedoura» é: | "The child is lying in the manger" is: | «El niño está en el pesebre» es: :: Das Kind liegt in der Krippe. ;; Das Kind liegt in die Krippe. ;; Das Kind liegt in den Krippe. :: {liegen} diz onde, e o dativo feminino é {der}. | {liegen} says where, and the feminine dative is {der}. | {liegen} dice dónde, y el dativo femenino es {der}.
+_ Complete com o artigo definido: «Sie legt das Buch auf ___ Tisch» («Ela põe o livro na mesa»). | Fill in the definite article: "Sie legt das Buch auf ___ Tisch" ("She puts the book on the table"). | Completa con el artículo definido: «Sie legt das Buch auf ___ Tisch» («Ella pone el libro en la mesa»). :: den :: Pergunte {wohin?}; {Tisch} é masculino. | Ask {wohin?}; {Tisch} is masculine. | Pregunta {wohin?}; {Tisch} es masculino. :: {legen} indica destino, e o acusativo masculino é {den}. | {legen} shows a destination, and the masculine accusative is {den}. | {legen} indica destino, y el acusativo masculino es {den}.
+? Qual preposição pede dativo em qualquer situação? | Which preposition takes the dative in any situation? | ¿Qué preposición pide dativo en cualquier situación? :: mit ;; auf ;; in :: {auf} e {in} variam conforme {wo?} e {wohin?}; {mit} não varia. | {auf} and {in} vary with {wo?} and {wohin?}; {mit} does not. | {auf} e {in} varían según {wo?} y {wohin?}; {mit} no varía.
+& Ligue a preposição ao sentido. | Match the preposition with its meaning. | Une la preposición con su sentido. :: auf = sobre | on | sobre ;; hinter = atrás de | behind | detrás de ;; neben = ao lado de | beside | al lado de ;; vor = diante de | in front of | delante de :: As quatro mudam de caso conforme lugar ou destino. | All four change case according to place or destination. | Las cuatro cambian de caso según lugar o destino.
+
+# Os pronomes pessoais | Personal pronouns | Los pronombres personales
+~ du, ihr, Sie; er, sie, es; sich
+@ pron
+% JHN.15.9, 1JN.4.19, JHN.21.16
+<pt
+Aqui se juntam as formas que você já viu e entram três detalhes: o tratamento, o gênero das coisas e {sich}.
+
+## Três modos de dizer «você»
+
+{du} para um amigo, um parente, uma criança e Deus. {ihr} para vários deles. {Sie}, com maiúscula, para quem se trata com formalidade, um ou vários: {Kommen Sie?}
+
+## er, sie, es para coisas
+
+O pronome segue o gênero da palavra: {der Tisch} «a mesa» é {er}, {die Tür} é {sie}, {das Buch} é {es}. {Wo ist der Tisch? Er ist hier.}
+
+## Quem é sie?
+
+O verbo resolve: {sie kommt} «ela vem», {sie kommen} «eles vêm».
+
+## sich
+
+Quando a ação volta ao sujeito, usam-se {mich}, {dich}, {uns}, {euch}; e {sich} para «ele, ela, eles» e {Sie}: {Ich freue mich} «eu me alegro», {Er freut sich} «ele se alegra».
+
+## Coisas depois de preposição
+
+Em geral não se diz {mit es}. Junta-se {da-}: {damit} «com isso», {davon} «disso», {darauf} «sobre isso». Entra um {r} antes de vogal.
+>
+<en
+Here the forms you have already seen come together, along with three details: forms of address, the gender of things, and {sich}.
+
+## Three ways of saying "you"
+
+{du} for a friend, a relative, a child and God. {ihr} for several of them. {Sie}, with a capital, for people addressed formally, one or many: {Kommen Sie?}
+
+## er, sie, es for things
+
+The pronoun follows the gender of the word, where English says "it": {der Tisch} "the table" is {er}, {die Tür} is {sie}, {das Buch} is {es}. {Wo ist der Tisch? Er ist hier.}
+
+## Who is sie?
+
+The verb settles it: {sie kommt} "she is coming", {sie kommen} "they are coming".
+
+## sich
+
+When the action returns to the subject, use {mich}, {dich}, {uns}, {euch}; and {sich} for "he, she, they" and {Sie}: {Ich freue mich} "I am glad", {Er freut sich} "he is glad". Many German verbs carry this pronoun where English has none.
+
+## Things after a preposition
+
+As a rule people do not say {mit es}. They join {da-}: {damit} "with it", {davon} "of it", {darauf} "on it", like English "thereof, thereon". An {r} comes in before a vowel.
+>
+<es
+Aquí se juntan las formas que ya viste y entran tres detalles: el tratamiento, el género de las cosas y {sich}.
+
+## Tres modos de tratar al otro
+
+{du} «tú» para un amigo, un pariente, un niño y Dios. {ihr} «vosotros» para varios de ellos. {Sie}, con mayúscula, «usted» y «ustedes»: {Kommen Sie?}
+
+## er, sie, es para cosas
+
+El pronombre sigue el género de la palabra: {der Tisch} «la mesa» es {er}, {die Tür} es {sie}, {das Buch} es {es}. {Wo ist der Tisch? Er ist hier.}
+
+## ¿Quién es sie?
+
+Lo resuelve el verbo: {sie kommt} «ella viene», {sie kommen} «ellos vienen».
+
+## sich
+
+Cuando la acción vuelve al sujeto, se usan {mich}, {dich}, {uns}, {euch}; y {sich} para «él, ella, ellos» y {Sie}: {Ich freue mich} «me alegro», {Er freut sich} «él se alegra».
+
+## Cosas tras preposición
+
+En general no se dice {mit es}. Se une {da-}: {damit} «con eso», {davon} «de eso», {darauf} «sobre eso». Entra una {r} ante vocal.
+>
+v du: tu, você | you (one, familiar) | tú
+v ihr: vós, vocês | you (several, familiar) | vosotros
+v Sie: o senhor, a senhora | you (polite) | usted, ustedes
+v sich: se, a si | himself, herself, themselves | se, a sí
+v der Tisch=Tisch: mesa | table | mesa
+v waschen: lavar | to wash | lavar
+v setzen: sentar, pôr | to set, seat | sentar, poner
+v zuerst: primeiro | first | primero
+v darauf: sobre isso | on it | sobre eso
+r Um amigo: {du}. Vários: {ihr}. Formal: {Sie}. | One friend: {du}. Several: {ihr}. Polite: {Sie}. | Un amigo: {du}. Varios: {ihr}. Formal: {Sie}.
+r O pronome segue o gênero da palavra: {der Tisch} é {er}. | The pronoun follows the gender of the word: {der Tisch} is {er}. | El pronombre sigue el género de la palabra: {der Tisch} es {er}.
+r {sich} serve a {er}, {sie}, {es}, {sie} plural e {Sie}. | {sich} serves {er}, {sie}, {es}, plural {sie} and {Sie}. | {sich} sirve a {er}, {sie}, {es}, {sie} plural y {Sie}.
+n Deus se trata por du | God is addressed as du | A Dios se le dice du :: Nas orações alemãs se diz {du} a Deus: {denn du bist bei mir}. É a forma da proximidade, e não falta de respeito. | German prayers say {du} to God: {denn du bist bei mir}. It is the form of closeness, like old English "thou", and not a lack of respect. | En las oraciones alemanas se dice {du} a Dios: {denn du bist bei mir}. Es la forma de la cercanía, y no una falta de respeto.
+x Gleichwie mich mein Vater liebt, also liebe ich euch auch. [JHN.15.9] :: Assim como meu Pai me ama, assim também eu vos amo. | As my Father loves me, so I also love you. | Como mi Padre me ama, así también yo os amo.
+x denn er hat uns zuerst geliebt [1JN.4.19] :: Porque ele nos amou primeiro. | For he loved us first. | Porque él nos amó primero.
+x du weißt, daß ich dich liebhabe [JHN.21.16] :: Tu sabes que eu te amo. | You know that I love you. | Tú sabes que te amo.
+x Der Tisch ist alt, aber er ist schön. :: A mesa é velha, mas é bonita. | The table is old, but it is beautiful. | La mesa es vieja, pero es bonita.
+t Todas as formas | All the forms | Todas las formas
+h Sujeito | Subject | Sujeto || Acusativo | Accusative | Acusativo || Dativo | Dative | Dativo || Reflexivo (acus.) | Reflexive (acc.) | Reflexivo (acus.)
+- ich || mich || mir || mich
+- du || dich || dir || dich
+- er || ihn || ihm || sich
+- sie (ela) | sie (she) | sie (ella) || sie || ihr || sich
+- es || es || ihm || sich
+- wir || uns || uns || uns
+- ihr || euch || euch || euch
+- sie (eles) | sie (they) | sie (ellos) || sie || ihnen || sich
+- Sie || Sie || Ihnen || sich
+? «Wo ist der Tisch?» Qual resposta cabe? | "Wo ist der Tisch?" Which answer fits? | «Wo ist der Tisch?» ¿Qué respuesta encaja? :: Er ist hier. ;; Es ist hier. ;; Sie ist hier. :: {der Tisch} é masculino, e o pronome é {er}, mesmo para uma coisa. | {der Tisch} is masculine, and the pronoun is {er}, even for a thing. | {der Tisch} es masculino, y el pronombre es {er}, aun para una cosa.
+_ Complete: «Das Kind freut ___» («A criança se alegra»). | Fill in: "Das Kind freut ___" ("The child is glad"). | Completa: «Das Kind freut ___» («El niño se alegra»). :: sich :: A ação volta ao sujeito, terceira pessoa. | The action returns to the subject, third person. | La acción vuelve al sujeto, tercera persona. :: Na terceira pessoa, o reflexivo é {sich}, no singular e no plural. | In the third person the reflexive is {sich}, singular and plural. | En la tercera persona, el reflexivo es {sich}, en singular y plural.
+? Como pedir ajuda a um desconhecido adulto? | How do you ask an adult stranger for help? | ¿Cómo pedir ayuda a un adulto desconocido? :: Können Sie mir helfen? ;; Kannst du mir helfen? ;; Könnt ihr mir helfen? :: Com quem não se conhece usa-se {Sie}; {du} e {ihr} são familiares. | With people you do not know use {Sie}; {du} and {ihr} are familiar. | Con quien no se conoce se usa {Sie}; {du} e {ihr} son familiares.
+& Ligue a frase ao sentido. | Match the sentence with its meaning. | Une la frase con su sentido. :: sie kommt = ela vem | she is coming | ella viene ;; sie kommen = eles vêm | they are coming | ellos vienen ;; ihr kommt = vós vindes | you are coming (several friends) | vosotros venís ;; er kommt = ele vem | he is coming | él viene :: A terminação do verbo separa {sie} «ela» de {sie} «eles». | The verb ending separates {sie} "she" from {sie} "they". | La terminación del verbo separa {sie} «ella» de {sie} «ellos».
+
+# Os possessivos | Possessives | Los posesivos
+~ mein Vater, deine Mutter, ihr Haus
+@ pron
+% JHN.14.1, MAT.6.10, JHN.10.27
+<pt
+O possessivo responde a duas perguntas: de quem é e o que é.
+
+## A palavra vem do dono
+
+{mein} «meu», {dein} «teu», {sein} «dele», {ihr} «dela», {unser} «nosso», {euer} «vosso», {ihr} «deles», {Ihr} «do senhor, da senhora».
+
+## A terminação vem da coisa
+
+As terminações são as de {ein}: {mein Vater}, {meine Mutter}, {mein Kind}; no plural, {meine Kinder}. No objeto direto masculino, {meinen Vater}; no dativo, {meinem Vater}, {meiner Mutter}.
+
+## sein ou ihr
+
+O português «seu» não diz quem é o dono; o alemão diz. Se o dono é homem, {sein}: {sein Haus} «a casa dele». Se é mulher, {ihr}: {ihr Haus} «a casa dela». O gênero de {Haus} não interfere.
+
+## euer perde um e
+
+Com terminação, {euer} vira {eur-}: {euer Herz}, mas {eure Kinder}.
+
+## Sem artigo
+
+O possessivo ocupa o lugar do artigo: {mein Vater}, e não {der mein Vater}.
+>
+<en
+The possessive answers two questions: whose it is and what it is.
+
+## The word comes from the owner
+
+{mein} "my", {dein} "your", {sein} "his, its", {ihr} "her", {unser} "our", {euer} "your" for several people, {ihr} "their", {Ihr} polite "your".
+
+## The ending comes from the thing
+
+The endings are those of {ein}: {mein Vater}, {meine Mutter}, {mein Kind}; in the plural, {meine Kinder}. In the masculine direct object, {meinen Vater}; in the dative, {meinem Vater}, {meiner Mutter}. English "my" does not change.
+
+## sein or ihr
+
+As in English, the owner decides. A man: {sein Haus} "his house". A woman: {ihr Haus} "her house". The gender of {Haus} does not matter. For a neuter owner it is {sein}: {das Kind und seine Mutter} "the child and its mother".
+
+## euer loses an e
+
+With an ending, {euer} becomes {eur-}: {euer Herz}, but {eure Kinder}.
+
+## No article
+
+The possessive takes the place of the article: {mein Vater}, not {der mein Vater}.
+>
+<es
+El posesivo responde a dos preguntas: de quién es y qué es.
+
+## La palabra viene del dueño
+
+{mein} «mi», {dein} «tu», {sein} «su, de él», {ihr} «su, de ella», {unser} «nuestro», {euer} «vuestro», {ihr} «su, de ellos», {Ihr} «su, de usted».
+
+## La terminación viene de la cosa
+
+Las terminaciones son las de {ein}: {mein Vater}, {meine Mutter}, {mein Kind}; en plural, {meine Kinder}. En el objeto directo masculino, {meinen Vater}; en el dativo, {meinem Vater}, {meiner Mutter}.
+
+## sein o ihr
+
+El español «su» no dice quién es el dueño; el alemán lo dice. Si el dueño es hombre, {sein}: {sein Haus} «la casa de él». Si es mujer, {ihr}: {ihr Haus} «la casa de ella». El género de {Haus} no interviene.
+
+## euer pierde una e
+
+Con terminación, {euer} pasa a {eur-}: {euer Herz}, pero {eure Kinder}.
+
+## Sin artículo
+
+El posesivo ocupa el lugar del artículo: {mein Vater}, y no {der mein Vater}.
+>
+v mein: meu | my | mi
+v dein: teu | your (one, familiar) | tu
+v sein: dele | his, its | su (de él)
+v ihr: dela; deles | her; their | su (de ella, de ellos)
+v unser: nosso | our | nuestro
+v euer: vosso | your (several, familiar) | vuestro
+v erschrecken: assustar-se | to be frightened | asustarse
+v die Schwester=Schwester: irmã | sister | hermana
+v der Wille=Wille: vontade | will | voluntad
+r O dono escolhe a palavra; a coisa escolhe a terminação. | The owner chooses the word; the thing chooses the ending. | El dueño elige la palabra; la cosa elige la terminación.
+r Terminações iguais às de {ein}; no plural, {-e}: {meine Kinder}. | Same endings as {ein}; in the plural, {-e}: {meine Kinder}. | Terminaciones iguales a las de {ein}; en plural, {-e}: {meine Kinder}.
+r Dono homem ou neutro: {sein}. Dona mulher ou vários donos: {ihr}. | Male or neuter owner: {sein}. Female owner or several owners: {ihr}. | Dueño hombre o neutro: {sein}. Dueña mujer o varios dueños: {ihr}.
+n unser e euer | unser and euer | unser y euer :: O {-er} de {unser} e {euer} faz parte da palavra, não é terminação: {unser Vater}, {unser Kind}. A terminação vem depois: {unsere Mutter}. | The {-er} of {unser} and {euer} is part of the word, not an ending: {unser Vater}, {unser Kind}. The ending comes after it: {unsere Mutter}. | El {-er} de {unser} y {euer} es parte de la palabra, no una terminación: {unser Vater}, {unser Kind}. La terminación viene después: {unsere Mutter}.
+x Euer Herz erschrecke nicht! [JHN.14.1] :: Não se assuste o vosso coração! | Let not your heart be frightened! | ¡No se asuste vuestro corazón!
+x Dein Reich komme. [MAT.6.10] :: Venha o teu reino. | Your kingdom come. | Venga tu reino.
+x Denn meine Schafe hören meine Stimme [JHN.10.27] :: Porque as minhas ovelhas ouvem a minha voz. | For my sheep hear my voice. | Porque mis ovejas oyen mi voz.
+x Maria liebt ihren Bruder und seine Kinder. :: Maria ama o irmão dela e os filhos dele. | Mary loves her brother and his children. | María ama a su hermano y a los hijos de él.
+t Do pronome ao possessivo | From pronoun to possessive | Del pronombre al posesivo
+h Dono | Owner | Dueño || Masc., neutro | Masc., neuter | Masc., neutro || Fem., plural
+- ich || mein || meine
+- du || dein || deine
+- er, es || sein || seine
+- sie (ela) | sie (she) | sie (ella) || ihr || ihre
+- wir || unser || unsere
+- ihr || euer || eure
+- sie (eles) | sie (they) | sie (ellos) || ihr || ihre
+- Sie || Ihr || Ihre
+? «A casa dela» é: | "Her house" is: | «La casa de ella» es: :: ihr Haus ;; sein Haus ;; ihre Haus :: A dona é mulher: {ihr}. {Haus} é neutro, e o neutro não leva terminação. | The owner is a woman: {ihr}. {Haus} is neuter, and the neuter has no ending. | La dueña es mujer: {ihr}. {Haus} es neutro, y el neutro no lleva terminación.
+_ Complete com {mein}: «Ich liebe ___ Vater» («Amo meu pai»). | Fill in with {mein}: "Ich liebe ___ Vater" ("I love my father"). | Completa con {mein}: «Ich liebe ___ Vater» («Amo a mi padre»). :: meinen :: Objeto direto masculino. | Masculine direct object. | Objeto directo masculino. :: Como em {einen}, o acusativo masculino leva {-en}. | As in {einen}, the masculine accusative takes {-en}. | Como en {einen}, el acusativo masculino lleva {-en}.
+? «Vossos filhos», falando a vários amigos, é: | "Your children", speaking to several friends, is: | «Vuestros hijos», hablando a varios amigos, es: :: eure Kinder ;; euer Kinder ;; ihre Kinder :: O dono é {ihr} «vós»: {euer} perde um {e} e ganha {-e} no plural. | The owner is {ihr} "you": {euer} loses an {e} and gains {-e} in the plural. | El dueño es {ihr} «vosotros»: {euer} pierde una {e} y gana {-e} en plural.
+& Ligue o dono ao possessivo. | Match the owner with the possessive. | Une el dueño con el posesivo. :: ich = mein ;; er = sein ;; wir = unser ;; ihr (vós) | ihr (you) | ihr (vosotros) = euer :: Cuidado com {ihr}: como sujeito é «vós», como possessivo é «dela» ou «deles». | Watch {ihr}: as a subject it is "you", as a possessive it is "her" or "their". | Cuidado con {ihr}: como sujeto es «vosotros», como posesivo es «su», de ella o de ellos.
+
+# A ordem da frase | Word order | El orden de la frase
+~ Heute hat er ein Buch gelesen
+@ sint
+% PSA.121.2, 1JN.4.16, MAT.5.14
+<pt
+A frase alemã parece difícil até se notar onde fica o verbo conjugado. São três posições.
+
+## Em segundo: a frase comum
+
+Antes dele cabe um só bloco: o sujeito, o tempo, o lugar ou o objeto. {Er liest heute}, {Heute liest er}. A pergunta com {wer}, {was}, {wo} é igual: {Wo wohnst du?}
+
+## Em primeiro: pergunta e ordem
+
+{Glaubst du das?} «crês nisto?», {Komm!}
+
+## No fim: a oração dependente
+
+{Ich weiß, dass er heute kommt}.
+
+## A moldura
+
+Quando há duas partes de verbo, a conjugada fica em segundo e a outra fecha a frase: {Er hat gestern ein Buch gelesen}, {Er will heute kommen}, {Er steht früh auf}. O resto cabe dentro.
+
+## A oração relativa
+
+«Que, quem» se traduz por {der}, {die}, {das}, com o gênero do nome anterior, depois de vírgula e com o verbo no fim: {der Mann, der hier wohnt} «o homem que mora aqui». O caso depende do papel na nova oração: {der Mann, den ich kenne} «o homem que conheço».
+>
+<en
+A German sentence seems hard until you notice where the conjugated verb stands. There are three positions.
+
+## Second: the ordinary sentence
+
+Before it there is room for one block only: the subject, the time, the place or the object. {Er liest heute}, {Heute liest er}. A question with {wer}, {was}, {wo} is the same: {Wo wohnst du?}
+
+## First: question and command
+
+{Glaubst du das?} "do you believe this?", {Komm!}
+
+## Last: the dependent clause
+
+{Ich weiß, dass er heute kommt}.
+
+## The frame
+
+When the verb has two parts, the conjugated one is second and the other closes the sentence: {Er hat gestern ein Buch gelesen}, {Er will heute kommen}, {Er steht früh auf}. The rest fits inside.
+
+## The relative clause
+
+"Who, which, that" is {der}, {die}, {das}, with the gender of the noun before it, after a comma and with the verb at the end: {der Mann, der hier wohnt} "the man who lives here". The case depends on its role in the new clause: {der Mann, den ich kenne} "the man I know". English can drop the word; German cannot.
+>
+<es
+La frase alemana parece difícil hasta que se nota dónde está el verbo conjugado. Son tres posiciones.
+
+## En segundo: la frase común
+
+Antes de él cabe un solo bloque: el sujeto, el tiempo, el lugar o el objeto. {Er liest heute}, {Heute liest er}. La pregunta con {wer}, {was}, {wo} es igual: {Wo wohnst du?}
+
+## En primero: pregunta y orden
+
+{Glaubst du das?} «¿crees esto?», {Komm!}
+
+## Al final: la oración dependiente
+
+{Ich weiß, dass er heute kommt}.
+
+## El marco
+
+Cuando hay dos partes de verbo, la conjugada queda en segundo y la otra cierra la frase: {Er hat gestern ein Buch gelesen}, {Er will heute kommen}, {Er steht früh auf}. Lo demás cabe dentro.
+
+## La oración relativa
+
+«Que, quien» se traduce por {der}, {die}, {das}, con el género del nombre anterior, tras una coma y con el verbo al final: {der Mann, der hier wohnt} «el hombre que vive aquí». El caso depende del papel en la nueva oración: {der Mann, den ich kenne} «el hombre que conozco».
+>
+v früh: cedo | early | temprano
+v kaufen: comprar | to buy | comprar
+v fast: quase | almost | casi
+v aber: mas | but | pero
+v oder: ou | or | o
+v welcher: qual, que | which | cuál, que
+v die Hilfe=Hilfe: ajuda, socorro | help | ayuda, socorro
+v die Bibel=Bibel: Bíblia | Bible | Biblia
+r Verbo conjugado: segundo na frase comum, primeiro na pergunta de sim ou não, último na dependente. | Conjugated verb: second in the ordinary sentence, first in a yes or no question, last in the dependent clause. | Verbo conjugado: segundo en la frase común, primero en la pregunta de sí o no, último en la dependiente.
+r Particípio, infinitivo e partícula fecham a frase principal. | Participle, infinitive and particle close the main clause. | Participio, infinitivo y partícula cierran la oración principal.
+r Relativo: gênero do nome anterior, caso do papel na sua oração. | Relative: gender of the noun before, case from its role in its own clause. | Relativo: género del nombre anterior, caso según el papel en su oración.
+n A ordem antiga | The older order | El orden antiguo :: A Bíblia de 1912 às vezes deixa algo depois do verbo final: {Wir haben seinen Stern gesehen im Morgenland}. Hoje se diria {Wir haben seinen Stern im Morgenland gesehen}. Também usa {welcher} e {welches} como relativos. | The 1912 Bible sometimes leaves something after the final verb: {Wir haben seinen Stern gesehen im Morgenland}. Today one would say {Wir haben seinen Stern im Morgenland gesehen}. It also uses {welcher} and {welches} as relatives. | La Biblia de 1912 a veces deja algo después del verbo final: {Wir haben seinen Stern gesehen im Morgenland}. Hoy se diría {Wir haben seinen Stern im Morgenland gesehen}. También usa {welcher} y {welches} como relativos.
+x Meine Hilfe kommt von dem HERRN, der Himmel und Erde gemacht hat. [PSA.121.2] :: O meu socorro vem do Senhor, que fez o céu e a terra. | My help comes from the Lord, who made heaven and earth. | Mi socorro viene del Señor, que hizo el cielo y la tierra.
+x und wer in der Liebe bleibt, der bleibt in Gott [1JN.4.16] :: E quem permanece no amor permanece em Deus. | And whoever remains in love remains in God. | Y quien permanece en el amor permanece en Dios.
+x die Stadt, die auf einem Berge liegt [MAT.5.14] :: A cidade que está sobre um monte. | The city that lies on a hill. | La ciudad que está sobre un monte.
+x Gestern hat meine Schwester ein Buch gekauft. :: Ontem minha irmã comprou um livro. | Yesterday my sister bought a book. | Ayer mi hermana compró un libro.
+t O pronome relativo | The relative pronoun | El pronombre relativo
+h Papel | Role | Papel || Masc. || Fem. || Neutro | Neuter | Neutro || Plural
+- sujeito | subject | sujeto || der || die || das || die
+- objeto direto | direct object | objeto directo || den || die || das || die
+- dativo | dative | dativo || dem || der || dem || denen
+- genitivo | genitive | genitivo || dessen || deren || dessen || deren
+? Qual frase tem a ordem certa hoje? | Which sentence has the right order today? | ¿Qué frase tiene hoy el orden correcto? :: Gestern hat er ein Buch gelesen. ;; Gestern er hat ein Buch gelesen. ;; Gestern hat er gelesen ein Buch. :: {hat} fica em segundo lugar, e o particípio fecha a frase. | {hat} is in second place, and the participle closes the sentence. | {hat} queda en segundo lugar, y el participio cierra la frase.
+_ Complete com o relativo: «der Mann, ___ ich kenne» («o homem que conheço»). | Fill in the relative: "der Mann, ___ ich kenne" ("the man whom I know"). | Completa con el relativo: «der Mann, ___ ich kenne» («el hombre que conozco»). :: den :: Tem a forma do artigo; o homem é objeto de {kenne}. | It has the form of the article; the man is the object of {kenne}. | Tiene la forma del artículo; el hombre es objeto de {kenne}. :: Masculino por causa de {Mann}, acusativo porque {ich} é o sujeito. | Masculine because of {Mann}, accusative because {ich} is the subject. | Masculino por {Mann}, acusativo porque {ich} es el sujeto.
+? «O homem que mora aqui» é: | "The man who lives here" is: | «El hombre que vive aquí» es: :: der Mann, der hier wohnt ;; der Mann, der wohnt hier ;; der Mann, den hier wohnt :: O relativo é sujeito, por isso {der}, e o verbo vai para o fim. | The relative is the subject, hence {der}, and the verb goes to the end. | El relativo es sujeto, por eso {der}, y el verbo va al final.
+& Ligue o tipo de frase à posição do verbo conjugado. | Match the type of sentence with the position of the conjugated verb. | Une el tipo de frase con la posición del verbo conjugado. :: Heute kommt er. = segundo lugar | second place | segundo lugar ;; Kommt er heute? = primeiro lugar | first place | primer lugar ;; …, dass er heute kommt = último lugar | last place | último lugar :: O mesmo verbo {kommt} ocupa três lugares, conforme o tipo de oração. | The same verb {kommt} takes three places, according to the type of clause. | El mismo verbo {kommt} ocupa tres lugares, según el tipo de oración.
+
+# Leitura: o Salmo 23 | Reading: Psalm 23 | Lectura: el Salmo 23
+~ Der HERR ist mein Hirte
+@ leit
+% PSA.23.1-6
+<pt
+Leia o salmo inteiro em voz alta e depois volte a cada parte.
+
+## Versículos 1 a 3
+
+{mir wird nichts mangeln}: futuro com {wird}; o sujeito é {nichts}, e {mir} é dativo. Em {er weidet mich} «ele me apascenta», {mich} é acusativo. {auf grüner Aue} «em pasto verde» está no dativo: não há artigo, e o adjetivo toma a terminação de {der}. {um seines Namens willen} «por causa do seu nome» é genitivo: {um … willen} abraça o nome.
+
+## Versículo 4
+
+{ob ich schon wanderte} «ainda que eu andasse»: hoje se diria {auch wenn}. {im finstern Tal} «no vale escuro» responde a {wo?}, dativo. Em {fürchte ich}, o verbo vem antes do sujeito, porque a dependente abriu a frase.
+
+## Versículo 5
+
+{vor mir} é «diante de mim», e {einen Tisch} é o que se prepara. {schenkest … voll ein} vem de {einschenken} «servir bebida»: enches a taça.
+
+## Versículo 6
+
+{Gutes} é um adjetivo feito nome: «o que é bom». {werden mir folgen} é futuro, com dativo. {im Hause} traz um {-e} antigo do dativo; hoje, {im Haus}.
+>
+<en
+Read the whole psalm aloud and then return to each part.
+
+## Verses 1 to 3
+
+{mir wird nichts mangeln}: future with {wird}; the subject is {nichts}, and {mir} is dative. In {er weidet mich} "he pastures me", {mich} is accusative. {auf grüner Aue} "in a green meadow" is dative: there is no article, and the adjective takes the ending of {der}. {um seines Namens willen} "for his name's sake" is genitive: {um … willen} embraces the noun, just as English "for … sake" does.
+
+## Verse 4
+
+{ob ich schon wanderte} "even though I walked": today one would say {auch wenn}. {im finstern Tal} "in the dark valley" answers {wo?}, dative. In {fürchte ich} the verb comes before the subject, because the dependent clause opened the sentence.
+
+## Verse 5
+
+{vor mir} is "before me", and {einen Tisch} is what is prepared. {schenkest … voll ein} comes from {einschenken} "to pour a drink": you fill my cup.
+
+## Verse 6
+
+{Gutes} is an adjective turned into a noun: "what is good". {werden mir folgen} is future, with the dative. {im Hause} has an old dative {-e}; today, {im Haus}.
+>
+<es
+Lee el salmo entero en voz alta y después vuelve a cada parte.
+
+## Versículos 1 a 3
+
+{mir wird nichts mangeln}: futuro con {wird}; el sujeto es {nichts}, y {mir} es dativo. En {er weidet mich} «él me apacienta», {mich} es acusativo. {auf grüner Aue} «en prado verde» está en dativo: no hay artículo, y el adjetivo toma la terminación de {der}. {um seines Namens willen} «por causa de su nombre» es genitivo: {um … willen} abraza el nombre.
+
+## Versículo 4
+
+{ob ich schon wanderte} «aunque yo anduviera»: hoy se diría {auch wenn}. {im finstern Tal} «en el valle oscuro» responde a {wo?}, dativo. En {fürchte ich}, el verbo va antes del sujeto, porque la dependiente abrió la frase.
+
+## Versículo 5
+
+{vor mir} es «delante de mí», y {einen Tisch} es lo que se prepara. {schenkest … voll ein} viene de {einschenken} «servir bebida»: llenas la copa.
+
+## Versículo 6
+
+{Gutes} es un adjetivo hecho nombre: «lo que es bueno». {werden mir folgen} es futuro, con dativo. {im Hause} trae una {-e} antigua del dativo; hoy, {im Haus}.
+>
+v mangeln: faltar | to be lacking | faltar
+v weiden: apascentar | to pasture | apacentar
+v die Aue=Aue: pasto, campina | meadow | prado
+v führen: guiar | to lead | guiar
+v finster: escuro, tenebroso | dark | oscuro
+v das Tal=Tal: vale | valley | valle
+v das Unglück=Unglück: mal, desgraça | harm, misfortune | mal, desgracia
+v der Stab=Stab: cajado, vara | staff | cayado, vara
+v der Feind=Feind: inimigo | enemy | enemigo
+v das Haupt=Haupt: cabeça (elevado) | head (elevated) | cabeza (elevado)
+r {mangeln}: o que falta é o sujeito, e a pessoa fica no dativo. | {mangeln}: what is lacking is the subject, and the person is in the dative. | {mangeln}: lo que falta es el sujeto, y la persona va en dativo.
+r Dependente no começo: o verbo principal vem logo depois. | Dependent clause first: the main verb follows at once. | Dependiente al comienzo: el verbo principal viene enseguida.
+r {um … willen} «por causa de» pede genitivo. | {um … willen} "for the sake of" takes the genitive. | {um … willen} «por causa de» pide genitivo.
+n Formas antigas do salmo | Old forms in the psalm | Formas antiguas del salmo :: {führet}, {erquicket}, {salbest}, {schenkest} são hoje {führt}, {erquickt}, {salbst}, {schenkst}. {Stecken} é uma palavra antiga para «vara, bastão». | {führet}, {erquicket}, {salbest}, {schenkest} are now {führt}, {erquickt}, {salbst}, {schenkst}. {Stecken} is an old word for "stick, rod". | {führet}, {erquicket}, {salbest}, {schenkest} son hoy {führt}, {erquickt}, {salbst}, {schenkst}. {Stecken} es una palabra antigua para «vara, bastón».
+x Der HERR ist mein Hirte; mir wird nichts mangeln. [PSA.23.1] :: O Senhor é o meu pastor; nada me faltará. | The Lord is my shepherd; I shall lack nothing. | El Señor es mi pastor; nada me faltará.
+x Er weidet mich auf grüner Aue und führet mich zum frischen Wasser. [PSA.23.2] :: Ele me apascenta em pasto verde e me guia à água fresca. | He pastures me in a green meadow and leads me to fresh water. | Él me apacienta en prado verde y me guía al agua fresca.
+x fürchte ich kein Unglück; denn du bist bei mir [PSA.23.4] :: Não temo mal nenhum, pois tu estás comigo. | I fear no harm, for you are with me. | No temo ningún mal, pues tú estás conmigo.
+x Gutes und Barmherzigkeit werden mir folgen mein Leben lang [PSA.23.6] :: O bem e a misericórdia me seguirão por toda a minha vida. | Goodness and mercy will follow me all my life long. | El bien y la misericordia me seguirán toda mi vida.
+t mich ou mir no salmo | mich or mir in the psalm | mich o mir en el salmo
+h Verso | Verse | Verso || Alemão | German | Alemán || Caso | Case | Caso || Motivo | Reason | Motivo
+- 1 || mir wird nichts mangeln || dativo | dative | dativo || mangeln
+- 2 || er weidet mich || acusativo | accusative | acusativo || objeto direto | direct object | objeto directo
+- 4 || du bist bei mir || dativo | dative | dativo || bei
+- 4 || trösten mich || acusativo | accusative | acusativo || objeto direto | direct object | objeto directo
+- 6 || werden mir folgen || dativo | dative | dativo || folgen
+? Qual é o sujeito de {mir wird nichts mangeln}? | What is the subject of {mir wird nichts mangeln}? | ¿Cuál es el sujeto de {mir wird nichts mangeln}? :: nichts ;; mir ;; der HERR :: {mir} é dativo e não pode ser sujeito; o que «faltará» é {nichts}. | {mir} is dative and cannot be the subject; what "will be lacking" is {nichts}. | {mir} es dativo y no puede ser sujeto; lo que «faltará» es {nichts}.
+_ Complete: «denn du bist bei ___» («pois tu estás comigo»). | Fill in: "denn du bist bei ___" ("for you are with me"). | Completa: «denn du bist bei ___» («pues tú estás conmigo»). :: mir :: {bei} pede dativo. | {bei} takes the dative. | {bei} pide dativo. :: O dativo de {ich} é {mir}; {mich} é acusativo. | The dative of {ich} is {mir}; {mich} is accusative. | El dativo de {ich} es {mir}; {mich} es acusativo.
+? Que verbo está em {du schenkest mir voll ein}? | Which verb is in {du schenkest mir voll ein}? | ¿Qué verbo está en {du schenkest mir voll ein}? :: einschenken «servir bebida» | einschenken "to pour a drink" | einschenken «servir bebida» ;; schenken «dar de presente» | schenken "to give as a gift" | schenken «regalar» ;; einschlafen «adormecer» | einschlafen "to fall asleep" | einschlafen «dormirse» :: A partícula {ein} no fim pertence ao verbo e muda o sentido. | The particle {ein} at the end belongs to the verb and changes its meaning. | La partícula {ein} al final pertenece al verbo y cambia el sentido.
+& Ligue o nome ao sentido. | Match the noun with its meaning. | Une el nombre con su sentido. :: Hirte = pastor | shepherd | pastor ;; Tal = vale | valley | valle ;; Feind = inimigo | enemy | enemigo ;; Stab = cajado | staff | cayado :: {der Hirte} é um dos masculinos que ganham {-n}: {den Hirten}. | {der Hirte} is one of the masculines that gain {-n}: {den Hirten}. | {der Hirte} es uno de los masculinos que ganan {-n}: {den Hirten}.
+
+# Leitura: João 1:1-5 | Reading: John 1:1-5 | Lectura: Juan 1:1-5
+~ Im Anfang war das Wort
+@ leit
+% JHN.1.1-5
+<pt
+Cinco versículos de palavras simples, com muita gramática dentro.
+
+## Versículo 1
+
+{Im Anfang war das Wort}: o tempo abre a frase, o verbo vem em segundo e o sujeito depois. {bei Gott} é dativo. Em {Gott war das Wort}, os dois nomes estão no nominativo, e o sujeito é {das Wort}.
+
+## Versículos 2 e 3
+
+{Dasselbe} «o mesmo» retoma {das Wort}, neutro. {durch dasselbe} e {ohne dasselbe} são acusativo. {sind … gemacht} é passiva sem {worden}: «foram feitas». Em {was gemacht ist}, a relativa leva o verbo conjugado para o fim.
+
+## Versículo 4
+
+{In ihm}: {ihm} é o dativo de {es} e retoma o Verbo. {der Menschen} é genitivo plural: «dos homens».
+
+## Versículo 5
+
+Depois de tantos {war}, aparece um presente: {scheint} «brilha». A luz continua brilhando. {hat's} é {hat es} encurtado, e {es} é a luz. {begriffen} é o particípio de {begreifen}, sem {ge-} por causa de {be-}. O verbo significa «compreender», e vem de {greifen} «agarrar». A Bíblia de Elberfeld usa {erfaßt}, que também une os dois sentidos.
+>
+<en
+Five verses of simple words, with much grammar inside.
+
+## Verse 1
+
+{Im Anfang war das Wort}: the time opens the sentence, the verb comes second and the subject after it. {bei Gott} is dative. In {Gott war das Wort} both nouns are nominative, and the subject is {das Wort}.
+
+## Verses 2 and 3
+
+{Dasselbe} "the same" takes up {das Wort}, neuter. {durch dasselbe} and {ohne dasselbe} are accusative. {sind … gemacht} is a passive without {worden}: "were made". In {was gemacht ist} the relative clause sends the conjugated verb to the end.
+
+## Verse 4
+
+{In ihm}: {ihm} is the dative of {es} and refers to the Word. {der Menschen} is genitive plural: "of men".
+
+## Verse 5
+
+After so many cases of {war}, a present appears: {scheint} "shines". The light goes on shining. {hat's} is {hat es} shortened, and {es} is the light. {begriffen} is the participle of {begreifen}, without {ge-} because of {be-}. The verb means "to understand" and comes from {greifen} "to grasp", like English "grasp" an idea. The Elberfeld Bible uses {erfaßt}, which also joins the two meanings.
+>
+<es
+Cinco versículos de palabras sencillas, con mucha gramática dentro.
+
+## Versículo 1
+
+{Im Anfang war das Wort}: el tiempo abre la frase, el verbo va en segundo y el sujeto después. {bei Gott} es dativo. En {Gott war das Wort}, los dos nombres están en nominativo, y el sujeto es {das Wort}.
+
+## Versículos 2 y 3
+
+{Dasselbe} «lo mismo» retoma {das Wort}, neutro. {durch dasselbe} y {ohne dasselbe} son acusativo. {sind … gemacht} es pasiva sin {worden}: «fueron hechas». En {was gemacht ist}, la relativa lleva el verbo conjugado al final.
+
+## Versículo 4
+
+{In ihm}: {ihm} es el dativo de {es} y retoma el Verbo. {der Menschen} es genitivo plural: «de los hombres».
+
+## Versículo 5
+
+Después de tantos {war}, aparece un presente: {scheint} «brilla». La luz sigue brillando. {hat's} es {hat es} acortado, y {es} es la luz. {begriffen} es el participio de {begreifen}, sin {ge-} por causa de {be-}. El verbo significa «comprender» y viene de {greifen} «agarrar». La Biblia de Elberfeld usa {erfaßt}, que también une los dos sentidos.
+>
+v der Anfang=Anfang: princípio | beginning | principio
+v das Wort=Wort: palavra | word | palabra
+v dasselbe: o mesmo | the same | lo mismo
+v das Ding=Ding: coisa | thing | cosa
+v machen: fazer | to make | hacer
+v das Leben=Leben: vida | life | vida
+v die Finsternis=Finsternis: trevas | darkness | tinieblas
+v begreifen: compreender | to grasp, understand | comprender
+v greifen: agarrar | to grab, seize | agarrar
+v scheinen: brilhar | to shine | brillar
+r O que abre a frase não precisa ser o sujeito: {Im Anfang war das Wort}. | What opens the sentence need not be the subject: {Im Anfang war das Wort}. | Lo que abre la frase no tiene que ser el sujeto: {Im Anfang war das Wort}.
+r {ihm} serve a {er} e a {es}. | {ihm} serves both {er} and {es}. | {ihm} sirve a {er} y a {es}.
+r Particípio com {be-} não leva {ge-}: {begriffen}. | A participle with {be-} takes no {ge-}: {begriffen}. | El participio con {be-} no lleva {ge-}: {begriffen}.
+n Outras traduções | Other translations | Otras traducciones :: No versículo 3, a Schlachter diz {Alles ist durch dasselbe entstanden}: {entstehen} «vir a existir», com {sein}, em vez da passiva. No versículo 5 ela usa {leuchtet} «ilumina, brilha» onde Lutero tem {scheint}. | In verse 3 the Schlachter Bible says {Alles ist durch dasselbe entstanden}: {entstehen} "to come into being", with {sein}, instead of the passive. In verse 5 it uses {leuchtet} "gives light" where Luther has {scheint}. | En el versículo 3, la Schlachter dice {Alles ist durch dasselbe entstanden}: {entstehen} «llegar a existir», con {sein}, en vez de la pasiva. En el versículo 5 usa {leuchtet} «alumbra» donde Lutero tiene {scheint}.
+x Im Anfang war das Wort, und das Wort war bei Gott, und Gott war das Wort. [JHN.1.1] :: No princípio era a Palavra, e a Palavra estava com Deus, e a Palavra era Deus. | In the beginning was the Word, and the Word was with God, and the Word was God. | En el principio era la Palabra, y la Palabra estaba con Dios, y la Palabra era Dios.
+x und ohne dasselbe ist nichts gemacht, was gemacht ist [JHN.1.3] :: E sem ela nada foi feito do que foi feito. | And without it nothing was made that has been made. | Y sin ella nada fue hecho de lo que ha sido hecho.
+x In ihm war das Leben, und das Leben war das Licht der Menschen. [JHN.1.4] :: Nela estava a vida, e a vida era a luz dos homens. | In it was life, and the life was the light of men. | En ella estaba la vida, y la vida era la luz de los hombres.
+x und die Finsternis hat's nicht begriffen [JHN.1.5] :: E as trevas não a compreenderam (a luz). | And the darkness has not grasped it (the light). | Y las tinieblas no la comprendieron (la luz).
+t As palavras que retomam outras | The words that refer back | Las palabras que retoman otras
+h Verso | Verse | Verso || Palavra | Word | Palabra || Retoma | Refers to | Retoma || Caso | Case | Caso
+- 2 || dasselbe || das Wort || nominativo | nominative | nominativo
+- 3 || durch dasselbe || das Wort || acusativo | accusative | acusativo
+- 4 || in ihm || das Wort || dativo | dative | dativo
+- 5 || hat's (es) || das Licht || acusativo | accusative | acusativo
+? A que se refere {dasselbe} no versículo 2? | What does {dasselbe} in verse 2 refer to? | ¿A qué se refiere {dasselbe} en el versículo 2? :: das Wort ;; Gott ;; der Anfang :: {dasselbe} é neutro, e {das Wort} é o único neutro dos três. | {dasselbe} is neuter, and {das Wort} is the only neuter among the three. | {dasselbe} es neutro, y {das Wort} es el único neutro de los tres.
+_ Complete com {Mensch} no plural: «das Licht der ___» («a luz dos homens»). | Fill in with {Mensch} in the plural: "das Licht der ___" ("the light of men"). | Completa con {Mensch} en plural: «das Licht der ___» («la luz de los hombres»). :: Menschen :: Masculino de {-en}. | A masculine with {-en}. | Masculino de {-en}. :: No genitivo plural, o artigo é {der} e o nome fica como no plural comum. | In the genitive plural the article is {der} and the noun keeps its plural form. | En el genitivo plural, el artículo es {der} y el nombre queda como en el plural común.
+? Que verbo dos versículos 4 e 5 está no presente simples? | Which verb in verses 4 and 5 is in the simple present? | ¿Qué verbo de los versículos 4 y 5 está en presente simple? :: scheint ;; war ;; hat begriffen :: {war} é Präteritum e {hat begriffen} é Perfekt; {scheint} fala de agora. | {war} is Präteritum and {hat begriffen} is Perfekt; {scheint} speaks of now. | {war} es Präteritum y {hat begriffen} es Perfekt; {scheint} habla de ahora.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: im Anfang = no princípio | in the beginning | en el principio ;; bei Gott = com Deus | with God | con Dios ;; in ihm = nele | in him, in it | en él ;; in der Finsternis = nas trevas | in the darkness | en las tinieblas :: As quatro expressões estão no dativo: {in} aqui diz onde ou quando, e {bei} pede dativo. | All four phrases are dative: {in} here says where or when, and {bei} takes the dative. | Las cuatro expresiones están en dativo: {in} aquí dice dónde o cuándo, y {bei} pide dativo.
+
+# Leitura: o Pai-Nosso | Reading: the Lord's Prayer | Lectura: el Padrenuestro
+~ Unser Vater in dem Himmel!
+@ leit
+% MAT.6.9-13
+<pt
+A oração tem dois grupos de pedidos, e o verbo muda de um para o outro.
+
+## Três desejos
+
+{Dein Name werde geheiligt}, {Dein Reich komme}, {Dein Wille geschehe}. As formas {werde}, {komme} e {geschehe} são o {Konjunktiv I}, o modo do desejo solene: «seja», «venha», «aconteça». O fato seria {dein Reich kommt}. {werde geheiligt} é também passiva: {werden} mais o particípio de {heiligen} «santificar».
+
+## Quatro pedidos diretos
+
+{gib}, {vergib}, {führe}, {erlöse} são imperativos com {du}. {gib} e {vergib} trocam o {e} por {i}.
+
+## uns, ora dativo, ora acusativo
+
+Em {gib uns} e {vergib uns}, {uns} é «a nós», dativo; o objeto direto é {Brot} e {Schuld}. Em {führe uns} e {erlöse uns}, {uns} é o objeto direto.
+
+## Detalhes
+
+{unser täglich Brot} vem sem terminação no adjetivo; hoje, {unser tägliches Brot}. {unseren Schuldigern} é dativo plural, porque {vergeben} põe a pessoa no dativo. {in Versuchung} responde a {wohin?}, acusativo.
+>
+<en
+The prayer has two groups of petitions, and the verb changes from one to the other.
+
+## Three wishes
+
+{Dein Name werde geheiligt}, {Dein Reich komme}, {Dein Wille geschehe}. The forms {werde}, {komme} and {geschehe} are the {Konjunktiv I}, the mood of the solemn wish, as in English "thy kingdom come", which does not say "comes". The fact would be {dein Reich kommt}. {werde geheiligt} is also passive: {werden} plus the participle of {heiligen} "to hallow".
+
+## Four direct requests
+
+{gib}, {vergib}, {führe}, {erlöse} are imperatives with {du}. {gib} and {vergib} change the {e} to {i}.
+
+## uns, now dative, now accusative
+
+In {gib uns} and {vergib uns}, {uns} is "to us", dative; the direct object is {Brot} and {Schuld}. In {führe uns} and {erlöse uns}, {uns} is the direct object.
+
+## Details
+
+{unser täglich Brot} has no ending on the adjective; today, {unser tägliches Brot}. {unseren Schuldigern} is dative plural, because {vergeben} puts the person in the dative. {in Versuchung} answers {wohin?}, accusative.
+>
+<es
+La oración tiene dos grupos de peticiones, y el verbo cambia de uno a otro.
+
+## Tres deseos
+
+{Dein Name werde geheiligt}, {Dein Reich komme}, {Dein Wille geschehe}. Las formas {werde}, {komme} y {geschehe} son el {Konjunktiv I}, el modo del deseo solemne: «sea», «venga», «suceda». El hecho sería {dein Reich kommt}. {werde geheiligt} es también pasiva: {werden} más el participio de {heiligen} «santificar».
+
+## Cuatro peticiones directas
+
+{gib}, {vergib}, {führe}, {erlöse} son imperativos con {du}. {gib} y {vergib} cambian la {e} por {i}.
+
+## uns, a veces dativo, a veces acusativo
+
+En {gib uns} y {vergib uns}, {uns} es «a nosotros», dativo; el objeto directo es {Brot} y {Schuld}. En {führe uns} y {erlöse uns}, {uns} es el objeto directo.
+
+## Detalles
+
+{unser täglich Brot} va sin terminación en el adjetivo; hoy, {unser tägliches Brot}. {unseren Schuldigern} es dativo plural, porque {vergeben} pone a la persona en dativo. {in Versuchung} responde a {wohin?}, acusativo.
+>
+v heiligen: santificar | to hallow | santificar
+v geschehen: acontecer | to happen, be done | suceder
+v täglich: diário | daily | diario
+v die Schuld=Schuld: culpa, dívida | guilt, debt | culpa, deuda
+v der Schuldiger=Schuldiger: devedor (antigo) | debtor (old) | deudor (antiguo)
+v die Versuchung=Versuchung: tentação | temptation | tentación
+v das Übel=Übel: mal | evil | mal
+v die Kraft=Kraft: força, poder | power, strength | fuerza, poder
+v die Ewigkeit=Ewigkeit: eternidade | eternity | eternidad
+r {Konjunktiv I} exprime desejo solene: {komme}, {werde}, {geschehe}. | {Konjunktiv I} expresses a solemn wish: {komme}, {werde}, {geschehe}. | {Konjunktiv I} expresa deseo solemne: {komme}, {werde}, {geschehe}.
+r {geben} e {vergeben}: pessoa no dativo, coisa no acusativo. | {geben} and {vergeben}: person in the dative, thing in the accusative. | {geben} y {vergeben}: persona en dativo, cosa en acusativo.
+r {führen} e {erlösen}: pessoa no acusativo. | {führen} and {erlösen}: person in the accusative. | {führen} y {erlösen}: persona en acusativo.
+n Vater unser | Vater unser | Vater unser :: Em alemão a oração se chama {das Vaterunser}. O nome guarda a ordem antiga {Vater unser}, com o possessivo depois; o texto de 1912 em Mateus começa por {Unser Vater}. | In German the prayer is called {das Vaterunser}. The name keeps the old order {Vater unser}, with the possessive after the noun; the 1912 text in Matthew begins with {Unser Vater}. | En alemán la oración se llama {das Vaterunser}. El nombre guarda el orden antiguo {Vater unser}, con el posesivo detrás; el texto de 1912 en Mateo empieza por {Unser Vater}.
+x Unser Vater in dem Himmel! Dein Name werde geheiligt. [MAT.6.9] :: Pai nosso no céu! Santificado seja o teu nome. | Our Father in heaven! Hallowed be your name. | ¡Padre nuestro en el cielo! Santificado sea tu nombre.
+x Dein Wille geschehe auf Erden wie im Himmel. [MAT.6.10] :: Seja feita a tua vontade na terra como no céu. | Your will be done on earth as in heaven. | Hágase tu voluntad en la tierra como en el cielo.
+x Und vergib uns unsere Schuld, wie wir unseren Schuldigern vergeben. [MAT.6.12] :: E perdoa-nos a nossa dívida, como nós perdoamos aos nossos devedores. | And forgive us our debt, as we forgive our debtors. | Y perdónanos nuestra deuda, como nosotros perdonamos a nuestros deudores.
+x Und führe uns nicht in Versuchung, sondern erlöse uns von dem Übel. [MAT.6.13] :: E não nos conduzas à tentação, mas livra-nos do mal. | And lead us not into temptation, but deliver us from evil. | Y no nos lleves a la tentación, sino líbranos del mal.
+t Os verbos da oração | The verbs of the prayer | Los verbos de la oración
+h Forma | Form | Forma || Infinitivo | Infinitive | Infinitivo || Modo | Mood | Modo
+- werde (geheiligt) || werden || Konjunktiv I
+- komme || kommen || Konjunktiv I
+- geschehe || geschehen || Konjunktiv I
+- gib || geben || imperativo | imperative | imperativo
+- vergib || vergeben || imperativo | imperative | imperativo
+- führe || führen || imperativo | imperative | imperativo
+- erlöse || erlösen || imperativo | imperative | imperativo
+? {Dein Reich komme} exprime: | {Dein Reich komme} expresses: | {Dein Reich komme} expresa: :: um desejo | a wish | un deseo ;; um fato presente | a present fact | un hecho presente ;; um passado | a past event | un pasado :: {komme} é {Konjunktiv I}; o fato seria {kommt}. | {komme} is {Konjunktiv I}; the fact would be {kommt}. | {komme} es {Konjunktiv I}; el hecho sería {kommt}.
+_ Complete com {vergeben}: «Und ___ uns unsere Schuld» («E perdoa-nos a nossa dívida»). | Fill in with {vergeben}: "Und ___ uns unsere Schuld" ("And forgive us our debt"). | Completa con {vergeben}: «Und ___ uns unsere Schuld» («Y perdónanos nuestra deuda»). :: vergib :: Imperativo com {du}; a vogal muda. | Imperative with {du}; the vowel changes. | Imperativo con {du}; la vocal cambia. :: Segue {geben}, {gib}: o {e} vira {i}. | It follows {geben}, {gib}: the {e} becomes {i}. | Sigue a {geben}, {gib}: la {e} pasa a {i}.
+? Em {erlöse uns}, {uns} está em que caso? | In {erlöse uns}, which case is {uns}? | En {erlöse uns}, ¿en qué caso está {uns}? :: acusativo | accusative | acusativo ;; dativo | dative | dativo ;; genitivo | genitive | genitivo :: {uns} é o objeto direto de {erlösen}. A forma é igual à do dativo; o verbo decide. | {uns} is the direct object of {erlösen}. The form is the same as the dative; the verb decides. | {uns} es el objeto directo de {erlösen}. La forma es igual a la del dativo; decide el verbo.
+& Ligue o pedido à palavra que o completa na oração. | Match the request with the word that completes it in the prayer. | Une la petición con la palabra que la completa en la oración. :: gib uns heute = Brot ;; vergib uns = Schuld ;; führe uns nicht in = Versuchung ;; erlöse uns von dem = Übel :: {Brot} e {Schuld} são objetos diretos; os outros dois nomes vêm depois de preposição. | {Brot} and {Schuld} are direct objects; the other two nouns come after a preposition. | {Brot} y {Schuld} son objetos directos; los otros dos nombres van tras preposición.
+
+# Leitura final: Marcos 4:35-41 | Final reading: Mark 4:35-41 | Lectura final: Marcos 4:35-41
+~ Und der Wind legte sich
+@ leit
+% MRK.4.35-41
+<pt
+Uma história curta em {Präteritum}. Leia de uma vez; as palavras novas estão no vocabulário.
+
+## A partida
+
+{des Abends} «ao anoitecer» é um genitivo de tempo. {Laßt uns hinüberfahren} é a ordem que inclui quem fala: «passemos para o outro lado». {wie er im Schiff war} leva o verbo para o fim.
+
+## A tempestade
+
+{es erhob sich ein großer Windwirbel} «levantou-se um grande redemoinho»: {es} abre a frase, mas o sujeito é {Windwirbel}. {warf Wellen in das Schiff} é acusativo, destino. {schlief auf einem Kissen} é dativo, lugar. {voll ward} é {voll wurde}: «ficou cheio».
+
+## A palavra de Jesus
+
+{Und er stand auf}: {aufstehen}, com a partícula no fim. {Schweig und verstumme!} são dois imperativos com {du}: ele fala ao mar como a uma pessoa. {der Wind legte sich}: ao pé da letra «deitou-se», isto é, acalmou.
+
+## As perguntas
+
+{daß ihr keinen Glauben habt}: {keinen}, porque {der Glaube} é masculino e objeto direto. {sind ihm gehorsam} «lhe obedecem»: o adjetivo {gehorsam} pede dativo.
+>
+<en
+A short story in the {Präteritum}. Read it in one go; the new words are in the vocabulary.
+
+## Setting out
+
+{des Abends} "in the evening" is a genitive of time. {Laßt uns hinüberfahren} is the command that includes the speaker: "let us cross over". {wie er im Schiff war} sends the verb to the end.
+
+## The storm
+
+{es erhob sich ein großer Windwirbel} "a great whirlwind arose": {es} opens the sentence, but the subject is {Windwirbel}, as in English "there arose". {warf Wellen in das Schiff} is accusative, destination. {schlief auf einem Kissen} is dative, place. {voll ward} is {voll wurde}: "became full".
+
+## The word of Jesus
+
+{Und er stand auf}: {aufstehen}, with the particle at the end. {Schweig und verstumme!} are two imperatives with {du}: he speaks to the sea as to a person. {der Wind legte sich}: literally "lay down", that is, it died down.
+
+## The questions
+
+{daß ihr keinen Glauben habt}: {keinen}, because {der Glaube} is masculine and the direct object. {sind ihm gehorsam} "are obedient to him": the adjective {gehorsam} takes the dative.
+>
+<es
+Una historia corta en {Präteritum}. Léela de una vez; las palabras nuevas están en el vocabulario.
+
+## La partida
+
+{des Abends} «al anochecer» es un genitivo de tiempo. {Laßt uns hinüberfahren} es la orden que incluye a quien habla: «pasemos al otro lado». {wie er im Schiff war} lleva el verbo al final.
+
+## La tempestad
+
+{es erhob sich ein großer Windwirbel} «se levantó un gran torbellino»: {es} abre la frase, pero el sujeto es {Windwirbel}. {warf Wellen in das Schiff} es acusativo, destino. {schlief auf einem Kissen} es dativo, lugar. {voll ward} es {voll wurde}: «se llenó».
+
+## La palabra de Jesús
+
+{Und er stand auf}: {aufstehen}, con la partícula al final. {Schweig und verstumme!} son dos imperativos con {du}: él habla al mar como a una persona. {der Wind legte sich}: al pie de la letra «se acostó», es decir, se calmó.
+
+## Las preguntas
+
+{daß ihr keinen Glauben habt}: {keinen}, porque {der Glaube} es masculino y objeto directo. {sind ihm gehorsam} «le obedecen»: el adjetivo {gehorsam} pide dativo.
+>
+v hinüberfahren: passar para o outro lado | to cross over | pasar al otro lado
+v das Schiff=Schiff: barco | ship, boat | barco
+v der Wind=Wind: vento | wind | viento
+v die Welle=Welle: onda | wave | ola
+v das Kissen=Kissen: almofada | cushion | almohada
+v aufwecken: acordar | to wake up | despertar
+v bedrohen: ameaçar | to threaten | amenazar
+v schweigen: calar-se | to be silent | callar
+v verstummen: emudecer | to fall silent | enmudecer
+v die Stille=Stille: silêncio, calma | stillness | silencio, calma
+v furchtsam: medroso | fearful | miedoso
+v gehorsam: obediente | obedient | obediente
+r {in das Schiff} é destino, acusativo; {im Schiff} é lugar, dativo. | {in das Schiff} is destination, accusative; {im Schiff} is place, dative. | {in das Schiff} es destino, acusativo; {im Schiff} es lugar, dativo.
+r O {es} do começo pode só guardar o lugar; o sujeito vem depois. | An opening {es} may just hold the place; the subject comes later. | El {es} del comienzo puede solo guardar el lugar; el sujeto viene después.
+r Passados fortes do texto: {sprach}, {nahmen}, {warf}, {schlief}, {stand}. | Strong pasts in the text: {sprach}, {nahmen}, {warf}, {schlief}, {stand}. | Pasados fuertes del texto: {sprach}, {nahmen}, {warf}, {schlief}, {stand}.
+n Antigo e atual | Old and present-day | Antiguo y actual :: {also daß} é hoje {sodass} «de modo que». {fragst du nichts darnach} é «não te importas?»; hoje se diria {kümmert es dich nicht}. {verderben} aqui é «perecer»; hoje se diz {umkommen}. | {also daß} is now {sodass} "so that". {fragst du nichts darnach} is "do you not care?"; today one would say {kümmert es dich nicht}. {verderben} here is "to perish"; today people say {umkommen}. | {also daß} es hoy {sodass} «de modo que». {fragst du nichts darnach} es «¿no te importa?»; hoy se diría {kümmert es dich nicht}. {verderben} aquí es «perecer»; hoy se dice {umkommen}.
+x Und er war hinten auf dem Schiff und schlief auf einem Kissen. [MRK.4.38] :: E ele estava na parte de trás do barco e dormia sobre uma almofada. | And he was at the back of the boat, asleep on a cushion. | Y él estaba en la parte de atrás del barco y dormía sobre una almohada.
+x Und er stand auf und bedrohte den Wind [MRK.4.39] :: E ele se levantou e ameaçou o vento. | And he got up and threatened the wind. | Y él se levantó y amenazó al viento.
+x Und der Wind legte sich, und es ward eine große Stille. [MRK.4.39] :: E o vento se acalmou, e fez-se um grande silêncio. | And the wind died down, and there was a great stillness. | Y el viento se calmó, y se hizo un gran silencio.
+x Wer ist der? denn Wind und Meer sind ihm gehorsam. [MRK.4.41] :: Quem é este? Pois vento e mar lhe obedecem. | Who is this? For wind and sea obey him. | ¿Quién es este? Pues viento y mar le obedecen.
+t Do passado ao infinitivo | From the past to the infinitive | Del pasado al infinitivo
+h No texto | In the text | En el texto || Infinitivo | Infinitive | Infinitivo || Tipo | Type | Tipo
+- sprach || sprechen || forte | strong | fuerte
+- ließen || lassen || forte | strong | fuerte
+- erhob sich || sich erheben || forte | strong | fuerte
+- warf || werfen || forte | strong | fuerte
+- weckten auf || aufwecken || fraco, separável | weak, separable | débil, separable
+- bedrohte || bedrohen || fraco | weak | débil
+- legte sich || sich legen || fraco | weak | débil
+? Por que {auf einem Kissen} está no dativo? | Why is {auf einem Kissen} dative? | ¿Por qué {auf einem Kissen} está en dativo? :: Diz onde ele dormia | It says where he was sleeping | Dice dónde dormía ;; Diz para onde ele ia | It says where he was going | Dice adónde iba ;; {auf} pede dativo em qualquer frase | {auf} takes the dative in any sentence | {auf} pide dativo en cualquier frase :: Com {auf}, o lugar pede dativo e o destino pede acusativo. | With {auf}, place takes the dative and destination the accusative. | Con {auf}, el lugar pide dativo y el destino pide acusativo.
+_ Complete com {kein}: «Wie, daß ihr ___ Glauben habt?» («Como é que não tendes fé?»). | Fill in with {kein}: "Wie, daß ihr ___ Glauben habt?" ("How is it that you have no faith?"). | Completa con {kein}: «Wie, daß ihr ___ Glauben habt?» («¿Cómo es que no tenéis fe?»). :: keinen :: {der Glaube} é masculino e aqui é objeto direto. | {der Glaube} is masculine and here the direct object. | {der Glaube} es masculino y aquí es objeto directo. :: O acusativo masculino leva {-en}, e {Glaube} também ganha {-n}. | The masculine accusative takes {-en}, and {Glaube} also gains {-n}. | El acusativo masculino lleva {-en}, y {Glaube} también gana {-n}.
+? A quem Jesus diz {Schweig und verstumme!}? | To whom does Jesus say {Schweig und verstumme!}? | ¿A quién dice Jesús {Schweig und verstumme!}? :: ao mar | to the sea | al mar ;; aos discípulos | to the disciples | a los discípulos ;; ao povo | to the crowd | al pueblo :: O texto diz {sprach zu dem Meer}, e o imperativo está no singular. | The text says {sprach zu dem Meer}, and the imperative is singular. | El texto dice {sprach zu dem Meer}, y el imperativo está en singular.
+& Ligue o passado ao infinitivo. | Match the past with the infinitive. | Une el pasado con el infinitivo. :: er schlief = schlafen ;; er warf = werfen ;; er sprach = sprechen ;; er stand auf = aufstehen :: Saber as três formas de base permite achar qualquer um deles no dicionário. | Knowing the three base forms lets you find each of them in the dictionary. | Saber las tres formas de base permite hallar cada uno de ellos en el diccionario.

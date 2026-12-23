@@ -3,162 +3,60 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 12,
   title: T('The dative'),
-  subtitle: T('to whom and for whom'),
-  section: T('Cases'),
-  body: C(`The dative is the case of the recipient. It answers two questions that Portuguese tends to merge: to whom is something handed over? and for whom is something done? Ich gebe dem Mann das Buch answers the first; Ich backe für dich answers the second.
+  subtitle: T('mir, dem Kind, mit, von, zu'),
+  section: T('The cases'),
+  bibleRef: ['PSA.23.4', 'JHN.10.27-28', 'MAT.6.24'],
+  body: C(`The dative marks the person to whom something is directed: {Ich gebe dem Kind das Brot} "I give the child the bread". The articles are {dem} for masculine and neuter, {der} for feminine, {den} for plural, and the plural noun gains {-n}: {den Kindern}.
 
-The dative has three main uses. The first is the indirect object of verbs of transfer, speech and feeling: Ich helfe dem Kranken, Sie dankt dem Herrn, Er antwortet mir, das Kind freut sich über die Geschenke. The second is the possessor registered as a dative when the possessor is a person and the possessed keeps the case it already had: Ich wasche mir die Hände, Er putzt sich das Gesicht, Sie bäckt sich einen Kuchen.
+## The pronouns
 
-The third use is the most characteristic of German: dative impersonal expressions. There is no true subject, and the dative complement is who experiences the situation: Mir ist kalt, Mir graut davor, Mir tut der Kopf weh, Es ist mir wichtig. In Portuguese these constructions require a filled subject, which makes the translation awkward; what matters here is the idea that the dative is the experiencer of the sentence.
+{mir} "to me", {dir} "to you", {ihm} "to him", {ihr} "to her", {uns} "to us", {euch} "to you" for several people, {ihnen} "to them".
 
-Verbs that govern the dative form a closed list that is worth learning. Memorise the main ones: helfen, danken, folgen, gehören, gefallen, passen, schmecken, antworten, dienen, gratulieren, drucken, wehtun, fehlen, schaden, verzeihen, erlauben, verbieten, befehlen, empfehlen.
+## Dative prepositions
 
-The order of the elements also has a rule. When there is a dative and an accusative, the dative comes first: Ich gebe dem Mann das Buch. And the dative reflexive pronoun precedes the lexical dative: Ich schenke mir ein Buch.`),
+{aus} "out of", {bei} "with, near", {mit} "with", {nach} "after", {seit} "since", {von} "from, of", {zu} "to". Examples: {mit dem Vater} "with the father", {bei mir} "with me".
+
+## Verbs that take the dative
+
+{helfen} "to help", {danken} "to thank", {folgen} "to follow", {dienen} "to serve", {gehören} "to belong". With most of these English has a plain object; German uses the dative: {Ich helfe ihm} "I help him", {Sie folgen mir} "they follow me".
+
+## The order
+
+With two nouns, the person usually comes before the thing: {dem Kind das Brot}. If the thing is a pronoun, it moves ahead: {Ich gebe es dem Kind} "I give it to the child".`),
   vocab: [
-    V('der Dativ', 'Dativ', 'the dative case'),
-    V('helfen', 'helfen', 'to help (dative)'),
-    V('danken', 'danken', 'to thank (dative)'),
-    V('folgen', 'folgen', 'to follow (dative)'),
-    V('gehören', 'gehören', 'to belong (dative)'),
-    V('passen', 'passen', 'to fit, to suit (dative)'),
-    V('schmecken', 'schmecken', 'to taste (dative)'),
-    V('antworten', 'antworten', 'to answer (dative)'),
-    V('gratulieren', 'gratulieren', 'to congratulate (dative)'),
-    V('schmecken lassen', 'schmecken', 'to leave to the taste of'),
-    V('mit', 'mit', 'with (dative prep.)'),
-    V('von', 'von', 'of, from (dative prep.)'),
-    V('zu', 'zu', 'to, at (dative prep.)'),
-    V('bei', 'bei', 'near, at (dative prep.)'),
-    V('mir', 'ich', 'to me (dative)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which verb requires the dative?'),
-    options: [T('sehen'), T('danken'), T('kaufen'), T('lesen')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the dative: Das Buch gehört ___ (to me).'),
-      answer: 'mir',
-      hint: T('First person pronoun in the dative.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete the preposition: Ich fahre ___ Berlin (to Berlin).'),
-      answer: 'nach',
-      hint: T('It indicates destination, without an article.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In "Ich schenke dir ein Buch", what is the order of the terms?'),
-      options: [
-        T('accusative before dative'),
-        T('dative before accusative'),
-        T('genitive before dative'),
-        T('the order is free'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the construction to its use.'),
-      pairs: [
-        { a: T('Mir ist kalt'), b: T('impersonal') },
-        { a: T('Ich wasche mir die Haare'), b: T('possessor in the dative') },
-        { a: T('Er wird von Gott geliebt'), b: T('agent of the passive') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('helfen', 'helfen', 'to help'),
+    V('danken', 'danken', 'to thank'),
+    V('folgen', 'folgen', 'to follow'),
+    V('dienen', 'dienen', 'to serve'),
+    V('gehören', 'gehören', 'to belong'),
+    V('aus', 'aus', 'out of, from'),
+    V('nach', 'nach', 'after; to (city, country)'),
+    V('seit', 'seit', 'since, for'),
+    V('von', 'von', 'from, of'),
+    V('zu', 'zu', 'to'),
+    V('ewig', 'ewig', 'eternal'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Dative and accusative together form the standard order with the indirect object first: Ich gebe dem Nachbarn das Paket.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'The dative reflexive pronoun precedes the lexical dative: Ich wasche mir die Haare, not mir die Haare ich.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The prepositions mit, von, zu, bei, aus, seit and gegenüber require the dative, and there the noun may appear without an article: bei Maria, von dem Herrn, zu Hause.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'With people in the dative the article may be omitted after zu, von, für and bei: der Freund von Maria, die Mutter von Heinrich, ein Freund von mir.',
-      ),
-    },
+    { n: '1', text: T('{aus}, {bei}, {mit}, {nach}, {seit}, {von}, {zu} take the dative.') },
+    { n: '2', text: T('{helfen}, {danken}, {folgen}, {dienen}, {gehören}: the person is in the dative.') },
+    { n: '3', text: T('In the plural: {den} + noun with {-n}.') },
   ],
   notes: [
-    {
-      label: T('The experiencing dative'),
-      text: T(
-        "In Mir ist kalt there is no subject in the Portuguese sense. What the sentence asserts is that there is someone for whom it is cold, and that someone is the dative. A literal translation opens a Pandora's box of the kind Ich habe kalt, which reintroduces a subject that is not there. A correct translation preserves the absence: Ich habe kalt, Mir ist nicht gut.",
-      ),
-    },
-    {
-      label: T('Bible link'),
-      text: T(
-        'In John 3:16, hat Gott die Welt geliebt (dative as indirect object). The construction recurs in 1 John 4:9, Gott hat seinen Sohn geliebt für die Welt. The preposition für + accusative makes the same dative explicit in nominal form.',
-      ),
-    },
+    { label: T('uns and euch'), text: T('{uns} and {euch} serve both accusative and dative. The other persons have two forms: {mich} and {mir}, {dich} and {dir}, {ihn} and {ihm}.') },
   ],
   examples: [
-    {
-      text: 'Ich gebe dem Mann das Buch.',
-      gloss: T('I give the book to the man (dative before accusative).'),
-    },
-    { text: 'Kannst du mir helfen?', gloss: T('Can you help me? (helfen + dative).') },
-    { text: 'Das Buch gehört mir.', gloss: T('The book belongs to me (gehören + dative).') },
-    { text: 'Das Buch gefällt mir.', gloss: T('I like the book (gefallen + dative).') },
-    { text: 'Ich wasche mir die Hände.', gloss: T('I wash my hands (possessor in the dative).') },
-    { text: 'Mir ist kalt.', gloss: T('I am cold (impersonal with dative).') },
-    { text: 'Es ist mir wichtig.', gloss: T('It is important to me (interest in the dative).') },
-    {
-      text: 'Die Hunde folgen dem Herrn.',
-      gloss: T('The dogs follow the master (dative of goal).'),
-    },
-    {
-      text: 'Sie wohnt bei ihrer Schwester.',
-      gloss: T('She lives with her sister (bei + dative).'),
-    },
+    { text: 'denn du bist bei mir', gloss: T('For you are with me.') },
+    { text: 'und ich gebe ihnen das ewige Leben', gloss: T('And I give them eternal life.') },
+    { text: 'Niemand kann zwei Herren dienen', gloss: T('No one can serve two masters.') },
+    { text: 'Ich danke dir und helfe den Kindern.', gloss: T('I thank you and help the children.') },
   ],
   tables: [
-    {
-      caption: T('The three uses of the dative'),
-      head: ['Uso', 'Estrutura', 'Exemplo', 'Pergunta'],
-      rows: [
-        ['objeto indireto', 'verbo + dat. + acc.', 'Ich gebe dem Mann das Buch.', 'a quem?'],
-        ['possessor pessoal', 'reflexivo + dat. + N', 'Ich wasche mir die Hände.', 'de quem são?'],
-        ['impessoal', 'impers. + dat.', 'Mir ist kalt.', 'como se sente quem?'],
-        ['interesse', 'es ist + dat. + adj.', 'Es ist mir wichtig.', 'o que importa a quem?'],
-        ['dativo de agente', 'passiva + von + dat.', 'Er wird von Gott geliebt.', 'por quem?'],
-      ],
-    },
-    {
-      caption: T('Verbs governing the dative'),
-      head: ['Verbo', 'Português', 'Frase'],
-      rows: [
-        ['helfen', 'ajudar', 'Kannst du mir helfen?'],
-        ['danken', 'agradecer', 'Ich danke dir.'],
-        ['folgen', 'seguir', 'Die Hunde folgen dem Herrn.'],
-        ['gehören', 'pertencer', 'Das Buch gehört mir.'],
-        ['gefallen', 'agradar (a alguém)', 'Das Buch gefällt mir.'],
-        ['passen', 'servir, ficar bem', 'Der Mantel passt dir.'],
-        ['schmecken', 'saborar', 'Der Wein schmeckt mir gut.'],
-        ['antworten', 'responder', 'Er antwortet der Frage.'],
-        ['wehtun', 'doer', 'Der Kopf tut mir weh.'],
-        ['schaden', 'prejudicar', 'Das Rauchen schadet der Gesundheit.'],
-      ],
-    },
+    { caption: T('Accusative and dative of the pronouns'), head: [T('Subject'), T('Accusative'), T('Dative')], rows: [['ich', 'mich', 'mir'], ['du', 'dich', 'dir'], ['er', 'ihn', 'ihm'], [T('sie (she)'), 'sie', 'ihr'], ['es', 'es', 'ihm'], ['wir', 'uns', 'uns'], ['ihr', 'euch', 'euch'], [T('sie (they)'), 'sie', 'ihnen']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"I help him" is:'), options: [T('Ich helfe ihm.'), T('Ich helfe ihn.'), T('Ich helfe er.')], answer: 0, explanation: T('{helfen} takes the dative: {ihm}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in the article: "Sie kommt mit ___ Vater" ("She comes with the father").'), answer: 'dem', hint: T('{mit} takes the dative; {Vater} is masculine.'), explanation: T('The masculine dative article is {dem}.') },
+    { kind: 'choose', prompt: T('Which preposition takes the dative?'), options: [T('von'), T('für'), T('ohne')], answer: 0, explanation: T('{für} and {ohne} take the accusative.') },
+    { kind: 'match', prompt: T('Match the subject with its dative pronoun.'), pairs: [{ a: 'ich', b: 'mir' }, { a: 'du', b: 'dir' }, { a: 'er', b: 'ihm' }, { a: 'wir', b: 'uns' }], answer: [0, 1, 2, 3], explanation: T('{ihm} has the {m} of the article {dem}.') },
   ],
 };

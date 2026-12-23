@@ -3,172 +3,58 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 10,
   title: T('El nominativo'),
-  subtitle: T('sujeto y predicativo'),
+  subtitle: T('Ich bin das Licht der Welt'),
   section: T('Los casos'),
-  body: C(`El nominativo tiene dos funciones. La primera es la de sujeto: el término que concuerda con el verbo en número y persona. ¿Wer kommt? responde quién realiza la acción. En Der Schlüssel steckt im Schloss el nominativo es der Schlüssel, y el dativo im Schloss indica solo dónde.
+  bibleRef: ['JHN.8.12', 'MAT.5.13-14', 'JHN.1.1'],
+  body: C(`El nominativo es la forma del diccionario: {der}, {die}, {das}. Tiene dos usos.
 
-La segunda función es la de complemento nominal, o predicativo, ligado a verbos que expresan identidad o estado: sein, werden, bleiben, heißen, scheinen. Esos verbos admiten dos nominativos: Er ist Arzt, Er heißt Peter, Sie wird Lehrerin. Cuando la cualidad es un adjetivo, el complemento ya no es nominativo, sino un predicativo sin caso: Er ist ein guter Arzt.
+## El sujeto
 
-Observa la diferencia entre los dos modelos. Con sustantivo, el caso se flexiona junto a él: Er ist der Arzt (identidad, con artículo definido). Con adjetivo más sustantivo, es la construcción de calidad: Er ist ein guter Arzt. El primero identifica, el segundo caracteriza. La distinción existe también en portugués, pero el alemán conserva la marca morfológica: der Arzt es nominativo, y ein guter Arzt también.
+Es quien actúa o de quien se habla: {Der Hirte sucht das Schaf} «el pastor busca la oveja». El verbo concuerda con él.
 
-El nominativo puede aparecer además detrás de un verbo de movimiento o de un impersonal: Es regnet (llueve), Es sind zehn Leute gekommen (impersonal con sentido existencial), Mir ist kalt. En esos casos es no es un sujeto verdadero: es un sujeto vacío que ocupa la posición y deja la información al dativo o al resto de la oración.
+## El nombre tras sein
 
-Por último, existe un segundo nominativo en construcciones como Er ist Arzt und Lehrer, con el singular valiendo por el plural: Die Kinder sind Schüler. Esa concordancia existe porque toda la oración es el sujeto, y lo que se flexiona es el verbo.`),
+Con {sein} «ser», los dos lados son la misma persona o cosa, y los dos quedan en nominativo: {Er ist der Vater} «él es el padre», nunca {den}. Lo mismo pasa con {werden} «llegar a ser» y {heißen} «llamarse»: {Er wird ein König} «él llega a ser rey».
+
+## El presente de sein
+
+{ich bin} «yo soy», {du bist} «tú eres», {er ist} «él es», {wir sind} «nosotros somos», {ihr seid} «vosotros sois», {sie sind} «ellos son». El pronombre es obligatorio, porque el alemán no omite el sujeto como el español. {sein} cubre «ser» y también «estar»: {Du bist bei mir} «tú estás conmigo».
+
+## Hallar el sujeto
+
+No siempre va primero. En {Den Sohn liebt der Vater}, {der Vater} es el sujeto: «el padre ama al hijo».`),
   vocab: [
-    V('der Nominativ', 'Nominativ', 'el nominativo'),
-    V('das Subjekt', 'Subjekt', 'el sujeto'),
-    V('das Prädikat', 'Prädikat', 'el predicado'),
-    V('sein', 'sein', 'ser'),
-    V('werden', 'werden', 'become, quedarse'),
+    V('sein', 'sein', 'ser, estar'),
+    V('werden', 'werden', 'llegar a ser'),
     V('heißen', 'heißen', 'llamarse'),
-    V('bleiben', 'bleiben', 'quedarse, permanecer'),
-    V('scheinen', 'scheinen', 'parecer'),
-    V('das Wetter', 'Wetter', 'el tiempo (atmosfera)'),
-    V('es regnen', 'regnen', 'llover'),
-    V('mir sein', 'sein', 'ser impersonal (dativo)'),
-    V('der Arzt', 'Arzt', 'el médico'),
-    V('die Lehrerin', 'Lehrerin', 'la profesora'),
-    V('ein guter Arzt', 'gut', 'un buen médico (calidad)'),
-    V('es sein', 'sein', 'haber (impersonal existencial)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('En «Er ist der Arzt», ¿cuál es la función de der Arzt?'),
-    options: [T('solo sujeto'), T('complemento del nominativo'), T('objeto directo'), T('dativo')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el sujeto: ___ Kinder spielen.'),
-      answer: 'Die',
-      hint: T('En plural el artículo es siempre die.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Da el verbo para «die Kinder»: die Kinder ___ (jugar).'),
-      answer: 'spielen',
-      hint: T('El plural termina siempre en -n.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué frase flexiona el adjetivo?'),
-      options: [
-        T('Er ist ein guter Arzt.'),
-        T('Der gute Arzt kommt.'),
-        T('Er ist gut.'),
-        T('Er bleibt gut.'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el verbo con su función.'),
-      pairs: [
-        { a: T('heißen'), b: T('llamarse') },
-        { a: T('werden'), b: T('become') },
-        { a: T('scheinen'), b: T('parecer') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('der König', 'König', 'rey'),
+    V('das Salz', 'Salz', 'sal'),
+    V('die Erde', 'Erde', 'tierra'),
+    V('der Jünger', 'Jünger', 'discípulo'),
+    V('bei', 'bei', 'junto a, con'),
+    V('gut', 'gut', 'bueno'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'El sujeto concuerda con el verbo en número: Das Kind spielt, die Kinder spielen. Si el sujeto está en plural, el verbo necesariamente pasa a -n.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Con sein, werden, bleiben, heißen y scheinen el sustantivo que completa la oración es nominativo, no acusativo.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Cuando el complemento de identidad es un adjetivo, ese adjetivo no se flexiona: Er ist ein guter Arzt, pero Der gute Arzt kommt.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'El es impersonal solo es realmente vacío cuando está presente: Heute wird es kalt — en Die Temperatur ist niedrig el sustantivo ocupa su lugar.',
-      ),
-    },
+    { n: '1', text: T('El sujeto va en nominativo, en cualquier posición de la frase.') },
+    { n: '2', text: T('Tras {sein}, {werden}, {heißen}: nominativo otra vez.') },
+    { n: '3', text: T('{sein}: {bin}, {bist}, {ist}, {sind}, {seid}, {sind}.') },
   ],
   notes: [
-    {
-      label: T('El sujeto vacío'),
-      text: T(
-        'En Es regnet el es no designa nada. Existe porque el alemán exige un elemento en primera posición y porque el verbo necesita un sujeto explícito. Todo verbo impersonal del clima y de las sensaciones (es regnet, es friert, mir ist warm) sigue ese molde, y por eso se puede invertir: ¿Regnet es? = ¿está lloviendo?',
-      ),
-    },
-    {
-      label: T('Vínculo bíblico'),
-      text: T(
-        'En Juan 1:1, das Wort war bei Gott. Observa la construcción war bei: en lugar de neben (que exigiría dativo), el verbo ser recibe un dativo, y por eso el sustantivo bei Gott no es genitivo. El caso lo marca la preposición, nunca el sustantivo.',
-      ),
-    },
+    { label: T('Juan 1:1'), text: T('En {Gott war das Wort}, los dos nombres están en nominativo por {war} «era». El sujeto es {das Wort}, de quien el versículo viene hablando. La Biblia Schlachter lo dice en orden directo: {das Wort war Gott}.') },
   ],
   examples: [
-    {
-      text: 'Der Schlüssel steckt im Schloss.',
-      gloss: T('La llave está en la cerradura (nominativo + dativo).'),
-    },
-    { text: 'Kommt der Mann?', gloss: T('¿Viene el hombre? (sujeto pospuesto).') },
-    { text: 'Er ist der Arzt.', gloss: T('Él es el médico (identidad, dos nominativos).') },
-    {
-      text: 'Er ist ein guter Arzt.',
-      gloss: T('Él es un buen médico (calidad, predicado sin caso).'),
-    },
-    {
-      text: 'Sie heißt Anna und ist Studentin.',
-      gloss: T('Se llama Anna y es estudiante (dos nominativos).'),
-    },
-    { text: 'Es regnet seit gestern.', gloss: T('Llueve desde ayer (es = sujeto vacío).') },
-    {
-      text: 'Es sind zwölf Leute gekommen.',
-      gloss: T('Han venido doce personas (es impersonal existencial).'),
-    },
-    { text: 'Mir ist kalt.', gloss: T('Tengo frío (impersonal con dativo).') },
-    {
-      text: 'Die Kinder sind Schüler.',
-      gloss: T('Los niños son estudiantes (singular en plural).'),
-    },
+    { text: 'Ihr seid das Salz der Erde.', gloss: T('Vosotros sois la sal de la tierra.') },
+    { text: 'Ihr seid das Licht der Welt.', gloss: T('Vosotros sois la luz del mundo.') },
+    { text: 'und das Wort war Gott', gloss: T('Y la Palabra era Dios.') },
+    { text: 'Den König sucht der Mann.', gloss: T('El hombre busca al rey.') },
   ],
   tables: [
-    {
-      caption: T('Nominativo como sujeto y como predicado'),
-      head: ['Função', 'Estrutura', 'Exemplo', 'O que marca'],
-      rows: [
-        ['sujeito', 'N + verbo', 'Der Mann kommt.', 'concordância com o verbo'],
-        ['sujeito posposto', 'verbo + N', 'Kommt der Mann?', 'verbo na primeira posição'],
-        ['complemento de identidade', 'sein + N', 'Er ist der Arzt.', 'dois nominativos'],
-        [
-          'complemento de qualidade',
-          'sein + adj + N',
-          'Er ist ein guter Arzt.',
-          'predicado sem caso',
-        ],
-        ['atribuição nominal', 'heißen + N', 'Sie heißt Anna.', 'dois nominativos'],
-        ['tornar-se', 'werden + N', 'Sie wird Ärztin.', 'dois nominativos'],
-        ['impessoal', 'es + verbo', 'Es regnet.', 'sujeito vazio'],
-        ['impessoal existencial', 'es + sein + N', 'Es sind zehn Leute da.', 'sujeito vazio'],
-      ],
-    },
-    {
-      caption: T('Verbos que admiten dos nominativos'),
-      head: ['Verbo', 'Significado', 'Frase'],
-      rows: [
-        ['sein', 'ser, estar', 'Das Buch ist ein Geschenk.'],
-        ['werden', 'tornar-se', 'Er wird Lehrer.'],
-        ['bleiben', 'ficar, permanecer', 'Er bleibt mein Freund.'],
-        ['heißen', 'chamar-se', 'Der Berg heißt Brocken.'],
-        ['scheinen', 'parecer', 'Sie scheint krank zu sein.'],
-        ['werden', 'virar (algo)', 'Es wurde Abend.'],
-      ],
-    },
+    { caption: T('El presente de sein'), head: [T('Persona'), T('Forma'), T('Sentido')], rows: [['ich', 'bin', T('soy, estoy')], ['du', 'bist', T('eres, estás')], ['er, sie, es', 'ist', T('es, está')], ['wir', 'sind', T('somos')], ['ihr', 'seid', T('sois')], ['sie', 'sind', T('son')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Completa: «Er ist ___ guter König» («Él es un buen rey»).'), options: [T('einen'), T('ein'), T('einem')], answer: 1, explanation: T('Tras {sein} va el nominativo, y {einen} sería objeto directo.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con {sein}: «Ihr ___ das Salz der Erde» («Vosotros sois la sal de la tierra»).'), answer: 'seid', hint: T('La forma de {ihr} es distinta de la de {wir}.'), explanation: T('{ihr seid} es «vosotros sois»; {sind} sirve a {wir} y {sie}.') },
+    { kind: 'choose', prompt: T('¿Cuál es el sujeto de «Den Vater liebt der Sohn»?'), options: [T('den Vater'), T('der Sohn'), T('los dos')], answer: 1, explanation: T('{der} es nominativo y marca a quien ama; {den} marca a quien es amado.') },
+    { kind: 'match', prompt: T('Une el pronombre con la forma de {sein}.'), pairs: [{ a: 'ich', b: 'bin' }, { a: 'du', b: 'bist' }, { a: 'er', b: 'ist' }, { a: 'wir', b: 'sind' }], answer: [0, 1, 2, 3], explanation: T('No hay regla que una estas formas; se memorizan.') },
   ],
 };

@@ -3,154 +3,66 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 29,
   title: T('O imperativo'),
-  subtitle: T('du, ihr, Sie e a forma de você'),
+  subtitle: T('Komm! Kommt! Kommen Sie!'),
   section: T('Os verbos'),
-  body: C(`O imperativo alemão tem duas famílias, e elas se distinguem pela tratamento, não pelo número. Contra du, ihr e Sie você tem apenas o singular: komm!, kommt!, kommen Sie!. A forma de polidez para você é quase igual ao presente Indicativo, apenas com a terminação -en acrescentada no lugar do -t: Sie kommen = vocês vêm, kommen Sie! = venham!. Contra du e ihr você tem as duas formas, mais uma forma com Sie que é sempre igual à de vocês.
+  bibleRef: ['LUK.1.30', 'PHP.4.4', 'MAT.11.28', 'JHN.4.7'],
+  body: C(`A ordem muda conforme a pessoa com quem se fala.
 
-O singular de du sai do presente do Indicativo sem terminação: du kommst → komm!, du fährst → fahr!, du heißt → heiß! Não há forma para a segunda pessoa do plural que derive da primeira pessoa: ihr kommt vem de *kommet, hoje arcaico. Para os verbos fortes do tipo lesen, sehen, geben, essen, tressen a vogal alterna na forma de du (du gibst) e por isso o imperativo também a alterna (gib!, sieh!, iss!, lies!). Essa é a únicasituação em que o imperativo não coincide com o Indicativo sem terminação.
+## A um só, com du
 
-A terminação -e do plural em -t merece atenção: ihr sagt → sagt!, ihr macht → macht!, mas ihr fahrt → fahrt! e ihr geht → geht! A regra é que o -e é obrigatório quando a forma termina em -t ou -d e opcional nos demais casos. É a mesma razão que produz o -e opcional do Konjunktiv I, com o exemplo clássico do segundo auxiliar.
+Usa-se a raiz, sem {-st} e sem pronome: {Komm!} «vem!», {Geh!} «vai!». Os verbos que trocam {e} por {i} ou {ie} mantêm a troca: {Gib!} «dá!», {Sprich!} «fala!», {Lies!} «lê!». Os que trocam {a} por {ä} não a mantêm: {Schlaf!} «dorme!». Raiz em {-t} ou {-d} leva {-e}: {Arbeite!}. Muitos outros verbos também o admitem, sobretudo na Bíblia: {Führe!} «guia!».
 
-Com Sie, o verbo é sempre o presente com -e: Setzen Sie sich!, Haben Sie Geduld!, Sagen Sie mir die Wahrheit!. E há um ponto de polidez que os manuais alemães quase sempre silenciam: o imperativo negativo é se Verb nicht, e com Sie a negação vai depois do pronome: Setzen Sie sich nicht!.
+## A vários, com ihr
 
-Um último traço: o Alemão tem poucas formas de subjuntivo, e o imperativo é a única que sobreviveu intacta da língua antiga. É também a única forma que o Alemão não precisa positifsar: komm! é ao mesmo tempo neutro e enfático.`),
+É a forma do presente sem o pronome: {Kommt!} «vinde!», {Gebt!} «dai!».
+
+## Ao senhor, à senhora
+
+Infinitivo mais {Sie}: {Kommen Sie!} «venha!».
+
+## A nós mesmos
+
+{Gehen wir!} «vamos!» ou {Lasst uns gehen!}.
+
+## sein
+
+{Sei still!} «fica quieto!», {Seid still!}, {Seien Sie still!}.
+
+## Proibir
+
+Basta {nicht}: {Fürchte dich nicht!} «não temas!». Os verbos que se separam soltam a partícula: {Steh auf!} «levanta-te!».`),
   vocab: [
-    V('komm!', 'kommen', 'vem! (du, singular)'),
-    V('kommt!', 'kommen', 'venham! (ihr, plural)'),
-    V('kommen Sie!', 'kommen', 'venham! (polidez)'),
-    V('du', 'du', 'tu (tratamento familiar)'),
-    V('ihr', 'ihr', 'vocês (tratamento familiar)'),
-    V('Sie', 'Sie', 'você, senhora, senhor (polidez)'),
-    V('gib!', 'geben', 'dá! (vogal alternada)'),
-    V('iss!', 'essen', 'come! (verbo forte)'),
-    V('lies!', 'lesen', 'lê! (verbo forte)'),
-    V('fahr!', 'fahren', 'vai! (sem -e no singular)'),
-    V('setzt euch!', 'setzen', 'sentem-se! (reflexivo no plural)'),
-    V('nicht', 'nicht', 'não (negação do imperativo)'),
-    V('haben Sie Geduld', 'haben', 'tenha paciência (polidez)'),
-    V('warten Sie', 'warten', 'espere (polidez)'),
-    V('Vergiss nicht', 'vergessen', 'não esqueça (imperativo negativo)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual é o imperativo correto de "du fährst"?'),
-    options: [T('fährst!'), T('fahr!'), T('fahre!'), T('gefahr!')],
-    answer: 1,
-    hint: T('Regra §1: o singular de du é o presente sem terminação.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete o imperativo de polidez: ___ Sie sich! (sentar-se)'),
-      answer: 'Setzen',
-      hint: T('Com Sie o verbo recebe -en no lugar de -t.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual imperativo está correto segundo a regra do -e?'),
-      options: [T('Fahrt!'), T('Fahre!'), T('Fahrt zu!'), T('Fahret!')],
-      answer: 0,
-      hint: T('A forma termina em -t: o -e é obrigatório.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Forme o imperativo negativo: Komm nicht zu spät! → Warte __ nicht!'),
-      answer: 'mir',
-      hint: T('O pronome ocupa a posição media da frase.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relacione a pessoa à forma do imperativo.'),
-      pairs: [
-        { a: T('du'), b: T('komm!') },
-        { a: T('ihr'), b: T('kommt!') },
-        { a: T('Sie'), b: T('kommen Sie!') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('sich fürchten', 'fürchten', 'temer'),
+    V('sich freuen', 'freuen', 'alegrar-se'),
+    V('still', 'still', 'quieto, calado'),
+    V('lassen', 'lassen', 'deixar'),
+    V('her', 'her', 'para cá'),
+    V('mühselig', 'mühselig', 'cansado, fatigado'),
+    V('beladen', 'beladen', 'carregado'),
+    V('allewege', 'allewege', 'sempre (antigo)'),
+    V('fröhlich', 'fröhlich', 'alegre'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O singular de du tira a terminação do presente: du fährst → fahr!, du heißt → heiß!',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Verbos fortes com alternância vocálica mudam a vogal no imperativo: du gibst → gib!, du isst → iss!, du liest → lies!',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'No plural, o -e é obrigatório depois de -t e -d e opcional nos demais: geht! e fahrt!, mas wartet! e macht!',
-      ),
-    },
-    {
-      n: '4',
-      text: T('Com Sie o imperativo é o presente com -e e o pronome vai antes: Setzen Sie sich!'),
-    },
-    {
-      n: '5',
-      text: T(
-        'O imperativo negativo se forma com nicht depois do verbo: Komm nicht zu spät!; com Sie a negação segue o pronome: Kommen Sie nicht!',
-      ),
-    },
+    { n: '1', text: T('{du}: raiz sem {-st}, com {e} para {i}: {Gib!}') },
+    { n: '2', text: T('{ihr}: forma do presente sem o pronome: {Gebt!}') },
+    { n: '3', text: T('{Sie}: infinitivo + {Sie}: {Geben Sie!}') },
   ],
   notes: [
-    {
-      label: T('Por que não há segunda pessoa do plural'),
-      text: T(
-        'O indicativo de primeira pessoa do plural Ich komme não é a fonte do plural do imperativo. A forma vem de *kommet, com terminação -et, que sobreviveu em poucos contextos fixos e é hoje completamente arcaica fora do imperativo. A lição 31 mostra que o pronome ihr nasceu da forma do verbo, e não o contrário: era o verbo que carregava a marca de segunda pessoa, e o pronome foi preenchendo devagar o espaço deixado por ela.',
-      ),
-    },
-    {
-      label: T('Ligação bíblica'),
-      text: T(
-        'Os mandamentos são o maior repositório de imperativos do alemão. Du sollst deinen Vater und deine Mutter ehren (Êxodo 20:12) traz a segunda pessoa do singular, e Du sollst nicht töten traz a mesma estrutura com a negação nach. Em Gálatas 5:1, Die Freiheit des Gesetzes steht uns Christen zu, a Tradução de Lutero usa o Konjunktiv; a forma em -st do imperativo é a chave para ler o texto como um conjunto de ordens e não de descrições.',
-      ),
-    },
+    { label: T('Kommet, freuet'), text: T('A Bíblia de 1912 guarda um {e} no plural: {Kommet}, {Freuet euch}. Hoje se diz {Kommt}, {Freut euch}. O pronome {euch} fica porque o verbo é {sich freuen}.') },
   ],
   examples: [
-    { text: 'Komm sofort!', gloss: T('Venha já! (du, sem terminação).') },
-    { text: 'Gib mir das Buch!', gloss: T('Dê-me o livro! (alternância vocálica).') },
-    { text: 'Vergiss das nicht!', gloss: T('Não esqueça isso! (negação depois do verbo).') },
-    { text: 'Setzt euch!', gloss: T('Sentem-se! (reflexivo no plural).') },
-    { text: 'Wartet auf mich!', gloss: T('Esperem por mim! (-e obrigatório após -t).') },
-    { text: 'Macht das Fenster auf!', gloss: T('Abra a janela! (-e opcional).') },
-    { text: 'Kommen Sie herein!', gloss: T('Entre, por favor (Sie + verbo com -en).') },
-    { text: 'Seien Sie ruhig!', gloss: T('Fique tranquilo (sempre a forma de Sie).') },
-    {
-      text: 'Halte die Tür offen!',
-      gloss: T('Mantenha a porta aberta (subjuntivo do imperativo, raro).'),
-    },
+    { text: 'Fürchte dich nicht, Maria!', gloss: T('Não temas, Maria!') },
+    { text: 'Freuet euch in dem HERRN allewege!', gloss: T('Alegrai-vos sempre no Senhor!') },
+    { text: 'Kommet her zu mir alle, die ihr mühselig und beladen seid', gloss: T('Vinde a mim todos os que estais cansados e carregados.') },
+    { text: 'Gib mir zu trinken!', gloss: T('Dá-me de beber!') },
   ],
   tables: [
-    {
-      caption: T('Formas do imperativo por pessoa'),
-      head: ['Pessoa', 'Indicativo', 'Imperativo'],
-      rows: [
-        ['du (singular)', 'du kommst', 'komm!'],
-        ['ihr (plural)', 'ihr kommt', 'kommt!'],
-        ['Sie (polidez)', 'Sie kommen', 'kommen Sie!'],
-        ['du + sein', 'du bist', 'sei!'],
-        ['ihr + sein', 'ihr seid', 'seid!'],
-        ['Sie + sein', 'Sie sind', 'seien Sie!'],
-      ],
-    },
-    {
-      caption: T('A terminação -e do plural'),
-      head: ['Verbo', 'Sem -e', 'Com -e'],
-      rows: [
-        ['sagen', 'sagt!', '—'],
-        ['machen', 'macht!', '—'],
-        ['gehen', 'geht!', '—'],
-        ['fahren', 'fahrt!', '—'],
-        ['warten', 'wart!', 'wartet!'],
-        ['arbeiten', 'arbeit!', 'arbeitet!'],
-      ],
-    },
+    { caption: T('O imperativo'), head: [T('Verbo'), 'du', 'ihr', 'Sie'], rows: [['kommen', 'Komm!', 'Kommt!', 'Kommen Sie!'], ['geben', 'Gib!', 'Gebt!', 'Geben Sie!'], ['schlafen', 'Schlaf!', 'Schlaft!', 'Schlafen Sie!'], ['arbeiten', 'Arbeite!', 'Arbeitet!', 'Arbeiten Sie!'], ['sein', 'Sei!', 'Seid!', 'Seien Sie!'], ['aufstehen', 'Steh auf!', 'Steht auf!', 'Stehen Sie auf!']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual frase se diz a um só amigo?'), options: [T('Gebt mir Brot!'), T('Geben Sie mir Brot!'), T('Gib mir Brot!')], answer: 2, explanation: T('{Gib} é a forma de {du}; {Gebt} fala a vários; {Geben Sie} é formal.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Diga a várias crianças, com {sein}: «___ fröhlich!» («Alegrai-vos», ao pé da letra «sede alegres»).'), answer: 'Seid', hint: T('É igual à forma do presente com {ihr}.'), explanation: T('Com {ihr}, o imperativo é o presente sem pronome.') },
+    { kind: 'choose', prompt: T('«Fürchte dich nicht!» se dirige a:'), options: [T('várias pessoas, com {ihr}'), T('alguém tratado por {Sie}'), T('uma pessoa, com {du}')], answer: 2, explanation: T('O pronome {dich} é o de {du}. A vários seria {Fürchtet euch nicht!}') },
+    { kind: 'match', prompt: T('Ligue a ordem a quem a ouve.'), pairs: [{ a: 'Geh!', b: T('um amigo') }, { a: 'Geht!', b: T('vários amigos') }, { a: 'Gehen Sie!', b: T('tratamento formal') }, { a: 'Gehen wir!', b: T('nós') }], answer: [0, 1, 2, 3], explanation: T('Só as formas com {Sie} e {wir} levam pronome.') },
   ],
 };

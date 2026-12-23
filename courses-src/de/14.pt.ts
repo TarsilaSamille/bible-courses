@@ -2,166 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
-  title: T('Os adjetivos'),
-  subtitle: T('forte, fraco e misto'),
+  title: T('As terminações do adjetivo'),
+  subtitle: T('der gute Hirte, ein neues Herz'),
   section: T('Adjetivos e advérbios'),
-  body: C(`O adjetivo alemão flexiona-se de três maneiras, e a escolha depende do que vem antes dele. Se não houver nada, ou se o que vier for um quantificador fraco, o adjetivo assume a forma forte; se vier um artigo definido ou um possessivo, ele é fraco.
+  bibleRef: ['REV.21.1', 'LUK.1.35', 'JHN.15.1'],
+  body: C(`Depois de {sein}, o adjetivo não muda: {Der Mann ist gut}, {die Frau ist gut}, {die Kinder sind gut}. Antes do nome, ele ganha terminação.
 
-A declinação fraca é a mais fácil: -e, -en, -e, -en. Der schöne Mann, die schöne Frau, das schöne Kind, die schönen Männer, mit einem schönen Kind. A razão é histórica: o artigo já carregava a informação de caso, e o adjetivo apenas concordava em gênero e número.
+## A ideia
 
-A declinação forte usa as terminações -er, -e, -es, -en e aparece quando não há artigo definido nem possessivo: schöne Männer, neue Wagen. Observe o contraste: em Der schöne Mann é o der que força a forma fraca. O forte genuíno aparece com quantificadores como alle, beide, viele, einige, keine, mehrere: Alle neuen Bücher sind teuer. E também sem determinante nenhum: Neue Bücher kosten viel.
+Alguém precisa mostrar o gênero e o caso. Se o artigo já mostra, o adjetivo descansa em {-e} ou {-en}. Se o artigo não mostra, o adjetivo faz o serviço.
 
-A declinação mista afeta apenas os adjetivos sem -e no radical quando precedidos de artigo definido: hoch, teuer, dunkel, hell, kalt, warm, stark, schwach, jung. Nesses casos o forte não aparece: der hohe Berg, die hohe Schule, mit hohem Tempo, ein junger Mann. Com quantificador, porém, o forte volta: hohe Berge.
+## Depois de der, die, das
 
-Um último detalhe: adjetivos terminados em -d ou -t perdem o -e das formas fracas. schön dá schöne, mas groß dá große, gut dá gute, warm dá warme. É por isso que a forma fraca de schön parece a regra e a de groß, a exceção.`),
+No sujeito singular, {-e}: {der gute Hirte} «o bom pastor», {die neue Erde} «a nova terra», {das neue Herz} «o novo coração». O feminino e o neutro ficam iguais no objeto direto. Em todo o resto, {-en}: {den guten Hirten}, {die guten Hirten}.
+
+## Depois de ein, mein, kein
+
+{ein} não mostra se é masculino ou neutro. Por isso o adjetivo mostra: {ein guter Hirte}, {ein neues Herz}. O resto é igual: {eine neue Erde}, {einen neuen Himmel}.
+
+## Sem artigo
+
+O adjetivo toma a terminação do artigo que falta: {das} dá {-es} em {lebendiges Wasser} «água viva», {der} dá {-er} em {guter Wein} «bom vinho».`),
   vocab: [
-    V('schön', 'schön', 'bonito, belo (forte: schöner)'),
-    V('groß', 'groß', 'grande (forte: größer)'),
-    V('hoch', 'hoch', 'alto (misto: der hohe)'),
-    V('jung', 'jung', 'jovem (misto: ein junger)'),
-    V('kalt', 'kalt', 'frio (misto: die kalte)'),
-    V('teuer', 'teuer', 'caro (misto: das teure)'),
-    V('neu', 'neu', 'novo (forte no plural: neue)'),
-    V('gut', 'gut', 'bom (fraco: der gute)'),
-    V('warm', 'warm', 'quente (fraco: die warme)'),
-    V('der schöne Mann', 'schön', 'o bonito homem (fraco)'),
-    V('ein schönes Kind', 'schön', 'uma criança bonita (neutro fraco -es)'),
-    V('mit einem schönen Kind', 'schön', 'com uma criança bonita (dativo fraco -en)'),
-    V('alle neuen Bücher', 'neu', 'todos os livros novos (forte)'),
-    V('neue Bücher', 'neu', 'livros novos (forte sem artigo)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual é a forma correta em "ein ___ Kind"?'),
-    options: [T('schönes'), T('schön'), T('schöner'), T('schönen')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete o adjetivo fraco: der ___ Mann (novo)'),
-      answer: 'neue',
-      hint: T('Neutro em -t perde o -e: neue.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete o adjetivo forte: ___ Bücher sind neu (todos os livros).'),
-      answer: 'Alle neuen',
-      hint: T('alle pede forma forte.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual sequência está correta?'),
-      options: [
-        T('mit hohem Tempo'),
-        T('mit hohen Tempo'),
-        T('mit hohe Tempo'),
-        T('mit hochem Tempo'),
-      ],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relacione o determinante à declinação.'),
-      pairs: [
-        { a: T('der'), b: T('fraco') },
-        { a: T('mein'), b: T('fraco') },
-        { a: T('viele'), b: T('forte') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('heilig', 'heilig', 'santo'),
+    V('lebendig', 'lebendig', 'vivo'),
+    V('recht', 'recht', 'certo, verdadeiro'),
+    V('alt', 'alt', 'velho'),
+    V('jung', 'jung', 'jovem'),
+    V('klein', 'klein', 'pequeno'),
+    V('der Geist', 'Geist', 'espírito'),
+    V('wahr', 'wahr', 'verdadeiro'),
+    V('erste', 'erste', 'primeiro'),
+    V('rein', 'rein', 'puro, limpo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Adjetivo como predicado nunca flexiona: Die Kinder sind klein, não kleine.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'Depois de ein e dos possessivos a forma é sempre fraca: ein junger Mann, mein altes Haus.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Depois de alle, viele, einige, keine, beide e muitos quantificadores a forma é forte: alle jungen Leute.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Adjetivos em -d e -t perdem o -e da forma fraca: groß → große, gut → gute, warm → warme, stark → starke.',
-      ),
-    },
+    { n: '1', text: T('Depois de {sein}, o adjetivo fica sem terminação.') },
+    { n: '2', text: T('Depois do artigo definido: {-e} no sujeito singular e no objeto direto feminino e neutro; {-en} em todo o resto.') },
+    { n: '3', text: T('Depois de {ein}, no sujeito: {-er} masculino, {-es} neutro, {-e} feminino.') },
   ],
   notes: [
-    {
-      label: T('Adjetivo fraco e forte'),
-      text: T(
-        'O nome fraco não significa forma mais fraca. A forma fraca é a que aparece depois de um determinante, e é a mais comum na fala. A forte aparece quando o adjetivo tem de carregar sozinho a informação de caso, o que ocorre sobretudo com quantificadores. Compare: der neue Wagen (o carro novo) e ein neuer Wagen (um carro novo) contra neue Wagen kosten viel (carros novos custam muito).',
-      ),
-    },
-    {
-      label: T('Ligação bíblica'),
-      text: T(
-        'Em João 1:1, war das Wort. Na Tradução de Lutero, os adjetivos acompanhados de artigo aparecem quase sempre na forma fraca, enquanto os textos mais literários preservam a alternância forte. Reconhecer a forma fraca é, na prática, reconhecer a arquitetura da frase.',
-      ),
-    },
+    { label: T('Plural'), text: T('Com artigo definido ou possessivo, o plural usa {-en}: {die guten Werke}, {meine guten Werke}. Sem artigo usa {-e}: {gute Werke} «boas obras».') },
   ],
   examples: [
-    {
-      text: 'Der schöne Mann ist mein Lehrer.',
-      gloss: T('O homem bonito é meu professor (adjetivo fraco).'),
-    },
-    {
-      text: 'Ein schönes Kind spielt im Garten.',
-      gloss: T('Uma criança bonita brinca no jardim (neutro fraco -es).'),
-    },
-    {
-      text: 'Ich spreche mit einem alten Mann.',
-      gloss: T('Falo com um velho (dativo fraco -en).'),
-    },
-    { text: 'Alle neuen Bücher sind teuer.', gloss: T('Todos os livros novos são caros (forte).') },
-    { text: 'Neue Wagen kosten viel.', gloss: T('Carros novos custam muito (forte sem artigo).') },
-    {
-      text: 'Der hohe Berg ist schön.',
-      gloss: T('A montanha alta é bonita (misto: hohe, schön).'),
-    },
-    {
-      text: 'Er fährt mit hohem Tempo.',
-      gloss: T('Ele dirige com alta velocidade (dativo misto -em).'),
-    },
-    { text: 'Das ist ein guter Rat.', gloss: T('Este é um bom conselho (gut em -t perde o -e).') },
+    { text: 'Und ich sah einen neuen Himmel und eine neue Erde', gloss: T('E vi um novo céu e uma nova terra.') },
+    { text: 'Der heilige Geist wird über dich kommen', gloss: T('O Espírito Santo virá sobre ti.') },
+    { text: 'Ich bin der rechte Weinstock', gloss: T('Eu sou a videira verdadeira.') },
+    { text: 'Ein kleines Kind schläft.', gloss: T('Uma criança pequena dorme.') },
   ],
   tables: [
-    {
-      caption: T('As três declinações do adjetivo'),
-      head: [T('Caso'), 'masc.', 'fem.', 'neut.', 'plural'],
-      rows: [
-        ['forte (nom.)', 'schöner', 'schöne', 'schönes', 'schöne'],
-        ['forte (acc.)', 'schönen', 'schöne', 'schönes', 'schöne'],
-        ['fraco (nom.)', 'schöne', 'schöne', 'schöne', 'schönen'],
-        ['fraco (acc.)', 'schönen', 'schöne', 'schöne', 'schönen'],
-        ['fraco (dat.)', 'schönem', 'schöner', 'schönem', 'schönen'],
-        ['fraco (gen.)', 'schönen', 'schöner', 'schönen', 'schöner'],
-        ['misto (nom.)', 'der hohe', 'die hohe', 'das hohe', 'die hohen'],
-        ['misto (dat.)', 'mit hohem', 'mit hoher', 'mit hohem', 'mit hohen'],
-      ],
-    },
-    {
-      caption: T('Qual declinação usar'),
-      head: ['O que vem antes', 'Declinação', 'Exemplo'],
-      rows: [
-        ['der, die, das', 'fraca', 'der schöne Tag'],
-        ['mein, dein, sein', 'fraca', 'mein schönes Zimmer'],
-        ['ein, eine', 'fraca', 'eine schöne Idee'],
-        ['dieser, jeder, welcher', 'fraca', 'jeder neue Tag'],
-        ['alle, beide, viele, einige, keine', 'forte', 'alle neuen Häuser'],
-        ['nada (plural genérico)', 'forte', 'neue Häuser'],
-        ['nada (singular genérico)', 'forte', 'neuer Wein'],
-        ['adjetivo em predicado', 'sem flexão', 'Der Wein ist neu.'],
-      ],
-    },
+    { caption: T('Depois de der e depois de ein'), head: [T('Papel'), 'Masc.', 'Fem.', T('Neutro'), 'Plural'], rows: [[T('sujeito, com der'), 'der neue', 'die neue', 'das neue', 'die neuen'], [T('sujeito, com ein'), 'ein neuer', 'eine neue', 'ein neues', 'keine neuen'], [T('objeto direto, com der'), 'den neuen', 'die neue', 'das neue', 'die neuen'], [T('objeto direto, com ein'), 'einen neuen', 'eine neue', 'ein neues', 'keine neuen'], [T('dativo, com der'), 'dem neuen', 'der neuen', 'dem neuen', 'den neuen'], [T('dativo, com ein'), 'einem neuen', 'einer neuen', 'einem neuen', 'keinen neuen']] },
+    { caption: T('Sem artigo'), head: [T('Papel'), 'Masc.', 'Fem.', T('Neutro'), 'Plural'], rows: [[T('sujeito'), 'guter Wein', 'reine Liebe', 'reines Wasser', 'gute Werke'], [T('objeto direto'), 'guten Wein', 'reine Liebe', 'reines Wasser', 'gute Werke'], [T('dativo'), 'gutem Wein', 'reiner Liebe', 'reinem Wasser', 'guten Werken']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«O bom pastor», como sujeito, é:'), options: [T('der guter Hirte'), T('der guten Hirte'), T('der gute Hirte')], answer: 2, explanation: T('{der} já mostra o masculino, então o adjetivo fica em {-e}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com {neu}: «Ich sehe einen ___ Himmel» («Vejo um novo céu»).'), answer: 'neuen', hint: T('Objeto direto masculino.'), explanation: T('No objeto direto masculino, o adjetivo termina em {-en}.') },
+    { kind: 'choose', prompt: T('«Uma criança pequena» é:'), options: [T('ein kleine Kind'), T('ein kleiner Kind'), T('ein kleines Kind')], answer: 2, explanation: T('{ein} não mostra que {Kind} é neutro; o {-es} do adjetivo mostra.') },
+    { kind: 'match', prompt: T('Ligue o começo ao nome que cabe.'), pairs: [{ a: 'ein neuer', b: 'Tag' }, { a: 'eine neue', b: 'Erde' }, { a: 'ein neues', b: 'Herz' }, { a: 'die neuen', b: 'Kinder' }], answer: [0, 1, 2, 3], explanation: T('{-er} é masculino, {-e} feminino, {-es} neutro, e {die} com {-en} é plural.') },
   ],
 };

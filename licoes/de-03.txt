@@ -1,0 +1,938 @@
+# Prefixos que não se soltam | Prefixes that never come off | Prefijos que no se sueltan
+~ verstehen: ich verstehe
+@ verb
+% MAT.6.13, 1CO.13.7, MAT.5.7
+<pt
+Oito prefixos ficam sempre presos ao verbo: {be-}, {emp-}, {ent-}, {er-}, {ge-}, {miss-}, {ver-} e {zer-}. {verstehen} «entender» dá {ich verstehe dich} «eu te entendo», sem nada no fim da frase.
+
+## A força cai na raiz
+
+Diz-se verSTEhen, beSUchen «visitar», erKLÄren «explicar». Nos verbos que se separam é o contrário: AUFstehen.
+
+## O que os prefixos sugerem
+
+O sentido nem sempre se adivinha, mas há tendências. {zer-} indica quebrar em pedaços: {zerbrechen} «despedaçar». {ent-} indica afastar: {entkommen} «escapar». {er-} costuma indicar resultado: {erkennen} «reconhecer», de {kennen}. {ver-} às vezes indica perda ou erro: {verlieren} «perder», {verführen} «desencaminhar».
+
+## be- e o objeto direto
+
+{be-} muitas vezes dá ao verbo um objeto direto: {auf die Frage antworten} «responder à pergunta» é o mesmo que {die Frage beantworten}, com acusativo.
+>
+<en
+Eight prefixes always stay attached to the verb: {be-}, {emp-}, {ent-}, {er-}, {ge-}, {miss-}, {ver-} and {zer-}. {verstehen} "to understand" gives {ich verstehe dich} "I understand you", with nothing at the end of the sentence.
+
+## The stress falls on the root
+
+Say verSTEhen, beSUchen "to visit", erKLÄren "to explain". With separable verbs it is the other way round: AUFstehen.
+
+## What the prefixes suggest
+
+The meaning cannot always be guessed, but there are tendencies. {zer-} suggests breaking into pieces: {zerbrechen} "to shatter". {ent-} suggests getting away: {entkommen} "to escape". {er-} often shows a result: {erkennen} "to recognize", from {kennen}. {ver-} sometimes shows loss or error: {verlieren} "to lose", {verführen} "to lead astray".
+
+## be- and the direct object
+
+{be-} often gives the verb a direct object: {auf die Frage antworten} "to reply to the question" is the same as {die Frage beantworten} "to answer the question", with the accusative.
+>
+<es
+Ocho prefijos quedan siempre unidos al verbo: {be-}, {emp-}, {ent-}, {er-}, {ge-}, {miss-}, {ver-} y {zer-}. {verstehen} «entender» da {ich verstehe dich} «yo te entiendo», sin nada al final de la frase.
+
+## La fuerza cae en la raíz
+
+Se dice verSTEhen, beSUchen «visitar», erKLÄren «explicar». En los verbos que se separan es al revés: AUFstehen.
+
+## Lo que sugieren los prefijos
+
+El sentido no siempre se adivina, pero hay tendencias. {zer-} indica romper en pedazos: {zerbrechen} «hacer pedazos». {ent-} indica alejarse: {entkommen} «escapar». {er-} suele indicar resultado: {erkennen} «reconocer», de {kennen}. {ver-} a veces indica pérdida o error: {verlieren} «perder», {verführen} «descarriar».
+
+## be- y el objeto directo
+
+{be-} muchas veces da al verbo un objeto directo: {auf die Frage antworten} «responder a la pregunta» es lo mismo que {die Frage beantworten}, con acusativo.
+>
+v verstehen: entender | to understand | entender
+v besuchen: visitar | to visit | visitar
+v erklären: explicar | to explain | explicar
+v bekommen: receber | to get, receive | recibir
+v erkennen: reconhecer | to recognize | reconocer
+v verlieren: perder | to lose | perder
+v erlösen: redimir, livrar | to redeem, deliver | redimir, librar
+v vergeben: perdoar | to forgive | perdonar
+v antworten: responder | to answer | responder
+v die Frage=Frage: pergunta | question | pregunta
+r {be-}, {emp-}, {ent-}, {er-}, {ge-}, {miss-}, {ver-}, {zer-} não se separam. | {be-}, {emp-}, {ent-}, {er-}, {ge-}, {miss-}, {ver-}, {zer-} do not separate. | {be-}, {emp-}, {ent-}, {er-}, {ge-}, {miss-}, {ver-}, {zer-} no se separan.
+r Em geral, a força cai na raiz: verSTEhen. | As a rule the stress falls on the root: verSTEhen. | En general, la fuerza cae en la raíz: verSTEhen.
+r O prefixo muda o sentido; aprenda o verbo inteiro. | The prefix changes the meaning; learn the whole verb. | El prefijo cambia el sentido; aprende el verbo entero.
+n Um falso amigo | A false friend | Un parecido engañoso :: {bekommen} é «receber»: {Ich bekomme einen Brief} «recebo uma carta». Quem sabe inglês pode confundir com «become», que em alemão é {werden}. | {bekommen} is "to get, receive": {Ich bekomme einen Brief} "I get a letter". It does not mean "become", which in German is {werden}. | {bekommen} es «recibir»: {Ich bekomme einen Brief} «recibo una carta». Quien sabe inglés puede confundirlo con «become», que en alemán es {werden}.
+x sondern erlöse uns von dem Übel [MAT.6.13] :: Mas livra-nos do mal. | But deliver us from evil. | Mas líbranos del mal.
+x sie verträgt alles [1CO.13.7] :: Ele suporta tudo (o amor). | It bears everything (love). | Todo lo soporta (el amor).
+x denn sie werden Barmherzigkeit erlangen [MAT.5.7] :: Porque alcançarão misericórdia. | For they will obtain mercy. | Porque alcanzarán misericordia.
+x Ich verstehe die Frage nicht. :: Não entendo a pergunta. | I do not understand the question. | No entiendo la pregunta.
+t A mesma raiz, outros prefixos | Same root, other prefixes | La misma raíz, otros prefijos
+h Verbo | Verb | Verbo || Separa? | Separates? | ¿Se separa? || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
+- ankommen || sim | yes | sí || er kommt an || ele chega | he arrives | él llega
+- bekommen || não | no | no || er bekommt || ele recebe | he receives | él recibe
+- aufstehen || sim | yes | sí || er steht auf || ele se levanta | he gets up | él se levanta
+- verstehen || não | no | no || er versteht || ele entende | he understands | él entiende
+? «Eu te entendo» é: | "I understand you" is: | «Yo te entiendo» es: :: Ich verstehe dich. ;; Ich stehe dich ver. ;; Ich stehe ver dich. :: {ver-} fica preso ao verbo. | {ver-} stays attached to the verb. | {ver-} queda unido al verbo.
+_ Complete com {besuchen}: «Er ___ seine Mutter» («Ele visita a mãe»). | Fill in with {besuchen}: "Er ___ seine Mutter" ("He visits his mother"). | Completa con {besuchen}: «Er ___ seine Mutter» («Él visita a su madre»). :: besucht :: Presente, terceira pessoa; o prefixo não sai do lugar. | Present, third person; the prefix does not move. | Presente, tercera persona; el prefijo no se mueve. :: {be-} não se separa: só a terminação muda. | {be-} does not separate: only the ending changes. | {be-} no se separa: solo cambia la terminación.
+? Qual destes verbos não se separa? | Which of these verbs does not separate? | ¿Cuál de estos verbos no se separa? :: bekommen ;; ankommen ;; mitkommen :: {be-} é prefixo preso; {an} e {mit} se soltam no presente. | {be-} is a fixed prefix; {an} and {mit} come loose in the present. | {be-} es prefijo fijo; {an} y {mit} se sueltan en presente.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: bekommen = receber | to get | recibir ;; erklären = explicar | to explain | explicar ;; verlieren = perder | to lose | perder ;; vergeben = perdoar | to forgive | perdonar :: Em {vergeben} está {geben} «dar»: perdoar é deixar ir. | {vergeben} contains {geben} "to give", just as "forgive" contains "give". | En {vergeben} está {geben} «dar», igual que «donar» está en «perdonar».
+
+# Os verbos modais | The modal verbs | Los verbos modales
+~ können, müssen, sollen, wollen, dürfen, mögen
+@ verb
+% JHN.15.5, MAT.22.39, LUK.10.25
+<pt
+Seis verbos dizem se algo é possível, obrigatório ou desejado. O verbo principal vai para o fim, no infinitivo, sem {zu}: {Ich kann das Buch lesen} «posso ler o livro».
+
+## O sentido de cada um
+
+{können} «poder, saber fazer»; {müssen} «ter de»; {sollen} «dever», por ordem ou pedido de alguém; {wollen} «querer»; {dürfen} «ter permissão»; {mögen} «gostar de».
+
+## As formas
+
+No singular a vogal costuma mudar, e {ich} e {er} são iguais, sem terminação: {ich kann}, {er kann}; {ich muss}, {er muss}; {ich darf}, {er darf}; {ich will}, {er will}; {ich mag}, {er mag}. {sollen} não muda a vogal: {ich soll}. No plural tudo é regular: {wir können}.
+
+## möchte
+
+{ich möchte} «eu gostaria» é a forma gentil de pedir: {Ich möchte Wasser}.
+
+## Dois nãos diferentes
+
+{Du darfst nicht gehen} «não tens permissão de ir». {Du musst nicht gehen} «não precisas ir». O segundo apenas tira a obrigação.
+>
+<en
+Six verbs say whether something is possible, required or wanted. The main verb goes to the end, in the infinitive, without {zu}: {Ich kann das Buch lesen} "I can read the book".
+
+## What each one means
+
+{können} "can, to be able"; {müssen} "must, to have to"; {sollen} "shall, to be supposed to", by someone's order or request; {wollen} "to want"; {dürfen} "may, to be allowed"; {mögen} "to like".
+
+## The forms
+
+In the singular the vowel usually changes, and {ich} and {er} are the same, with no ending: {ich kann}, {er kann}; {ich muss}, {er muss}; {ich darf}, {er darf}; {ich will}, {er will}; {ich mag}, {er mag}. {sollen} keeps its vowel: {ich soll}. In the plural all is regular: {wir können}.
+
+## möchte
+
+{ich möchte} "I would like" is the polite way to ask: {Ich möchte Wasser}.
+
+## Two different negatives
+
+{Du darfst nicht gehen} "you must not go", you are not allowed. {Du musst nicht gehen} "you do not have to go". Take care: {muss nicht} is not English "must not".
+>
+<es
+Seis verbos dicen si algo es posible, obligatorio o deseado. El verbo principal va al final, en infinitivo, sin {zu}: {Ich kann das Buch lesen} «puedo leer el libro».
+
+## El sentido de cada uno
+
+{können} «poder, saber hacer»; {müssen} «tener que»; {sollen} «deber», por orden o petición de alguien; {wollen} «querer»; {dürfen} «tener permiso»; {mögen} «gustar».
+
+## Las formas
+
+En singular la vocal suele cambiar, y {ich} y {er} son iguales, sin terminación: {ich kann}, {er kann}; {ich muss}, {er muss}; {ich darf}, {er darf}; {ich will}, {er will}; {ich mag}, {er mag}. {sollen} no cambia la vocal: {ich soll}. En plural todo es regular: {wir können}.
+
+## möchte
+
+{ich möchte} «me gustaría, quisiera» es la forma amable de pedir: {Ich möchte Wasser}.
+
+## Dos negaciones distintas
+
+{Du darfst nicht gehen} «no tienes permiso para ir». {Du musst nicht gehen} «no tienes que ir». La segunda solo quita la obligación.
+>
+v können: poder, saber fazer | can, to be able | poder, saber hacer
+v müssen: ter de | must, to have to | tener que
+v sollen: dever | shall, to be supposed to | deber
+v wollen: querer | to want | querer
+v dürfen: ter permissão | may, to be allowed | tener permiso
+v mögen: gostar de | to like | gustar
+v das Buch=Buch: livro | book | libro
+v der Nächste=Nächste: próximo | neighbor | prójimo
+v nichts: nada | nothing | nada
+v selbst: mesmo, próprio | self | mismo
+r Modal em segundo lugar, infinitivo no fim, sem {zu}. | Modal in second place, infinitive at the end, without {zu}. | Modal en segundo lugar, infinitivo al final, sin {zu}.
+r {ich} e {er} têm a mesma forma: {ich kann}, {er kann}. | {ich} and {er} have the same form: {ich kann}, {er kann}. | {ich} y {er} tienen la misma forma: {ich kann}, {er kann}.
+r {nicht dürfen} proíbe; {nicht müssen} dispensa. | {nicht dürfen} forbids; {nicht müssen} removes the duty. | {nicht dürfen} prohíbe; {nicht müssen} exime.
+n Du sollst | Du sollst | Du sollst :: Os mandamentos usam {sollen}, porque a ordem vem de outro: {Du sollst} «tu deves», no sentido de «Deus te manda». {müssen} fala de uma necessidade. | The commandments use {sollen}, because the order comes from someone else: {Du sollst} is the "thou shalt" of English Bibles. {müssen} speaks of a necessity. | Los mandamientos usan {sollen}, porque la orden viene de otro: {Du sollst} «debes», en el sentido de «Dios te lo manda». {müssen} habla de una necesidad.
+x denn ohne mich könnt ihr nichts tun [JHN.15.5] :: Porque sem mim nada podeis fazer. | For without me you can do nothing. | Porque sin mí no podéis hacer nada.
+x Du sollst deinen Nächsten lieben wie dich selbst. [MAT.22.39] :: Amarás o teu próximo como a ti mesmo. | You shall love your neighbor as yourself. | Amarás a tu prójimo como a ti mismo.
+x Meister, was muß ich tun [LUK.10.25] :: Mestre, que devo fazer? | Teacher, what must I do? | Maestro, ¿qué debo hacer?
+x Ich will dich verstehen. :: Quero te entender. | I want to understand you. | Quiero entenderte.
+t Os modais no presente | The modals in the present | Los modales en presente
+h Pessoa | Person | Persona || können || müssen || sollen || wollen || dürfen || mögen
+- ich || kann || muss || soll || will || darf || mag
+- du || kannst || musst || sollst || willst || darfst || magst
+- er, sie, es || kann || muss || soll || will || darf || mag
+- wir || können || müssen || sollen || wollen || dürfen || mögen
+- ihr || könnt || müsst || sollt || wollt || dürft || mögt
+- sie, Sie || können || müssen || sollen || wollen || dürfen || mögen
+? «Ele pode ler» é: | "He can read" is: | «Él puede leer» es: :: Er kann lesen. ;; Er kannt lesen. ;; Er kann zu lesen. :: {er kann} não leva {-t}, e o infinitivo vem sem {zu}. | {er kann} takes no {-t}, and the infinitive comes without {zu}. | {er kann} no lleva {-t}, y el infinitivo va sin {zu}.
+_ Complete com {wollen}: «Ich ___ dich verstehen» («Quero te entender»). | Fill in with {wollen}: "Ich ___ dich verstehen" ("I want to understand you"). | Completa con {wollen}: «Ich ___ dich verstehen» («Quiero entenderte»). :: will :: Presente; a vogal muda no singular. | Present; the vowel changes in the singular. | Presente; la vocal cambia en singular. :: {wollen} tem {will} com {ich} e {er}, sem terminação. | {wollen} has {will} with {ich} and {er}, with no ending. | {wollen} tiene {will} con {ich} y {er}, sin terminación.
+? «Du musst nicht gehen» quer dizer: | "Du musst nicht gehen" means: | «Du musst nicht gehen» quiere decir: :: Não precisas ir | You do not have to go | No tienes que ir ;; Não tens permissão de ir | You are not allowed to go | No tienes permiso para ir ;; Não queres ir | You do not want to go | No quieres ir :: {nicht müssen} tira a obrigação; proibir é {nicht dürfen}. | {nicht müssen} removes the duty; to forbid is {nicht dürfen}. | {nicht müssen} quita la obligación; prohibir es {nicht dürfen}.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: müssen = ter de | to have to | tener que ;; wollen = querer | to want | querer ;; dürfen = ter permissão | to be allowed | tener permiso ;; mögen = gostar de | to like | gustar :: {dürfen} é o poder de quem recebeu licença; {können}, o de quem é capaz. | {dürfen} is for one who has permission; {können} for one who is able. | {dürfen} es el poder de quien recibió permiso; {können}, el de quien es capaz.
+
+# Os verbos fortes | The strong verbs | Los verbos fuertes
+~ geben, gab, gegeben
+@ verb
+% GEN.1.1, JHN.1.14, JHN.3.16
+<pt
+Todo verbo alemão tem três formas de base: o infinitivo, o passado e o particípio. Com elas se monta o resto.
+
+## Verbos fracos: regulares
+
+Põe-se {-te} no passado e {ge- … -t} no particípio: {sagen}, {sagte}, {gesagt} «dizer, disse, dito».
+
+## Verbos fortes: a vogal muda
+
+O passado não tem terminação com {ich} e {er}, e o particípio termina em {-en}: {geben}, {gab}, {gegeben} «dar, deu, dado». É como «fazer, fez, feito»: a mudança está dentro da palavra.
+
+## Famílias
+
+Muitos verbos fortes mudam em grupo. {i}, {a}, {u}: {finden}, {fand}, {gefunden}; {trinken}, {trank}, {getrunken}. {ei}, {ie}, {ie}: {bleiben} «ficar», {blieb}, {geblieben}; {schreiben} «escrever», {schrieb}, {geschrieben}. {e}, {a}, {o}: {sprechen}, {sprach}, {gesprochen}.
+
+## Mistos
+
+Alguns mudam a vogal e levam {-te}: {bringen} «trazer», {brachte}, {gebracht}; {kennen}, {kannte}, {gekannt}; {wissen}, {wusste}, {gewusst}.
+
+Aprenda as três formas em voz alta, como uma só frase.
+>
+<en
+Every German verb has three base forms: the infinitive, the past and the participle. The rest is built from them.
+
+## Weak verbs: regular
+
+Add {-te} in the past and {ge- … -t} in the participle: {sagen}, {sagte}, {gesagt} "say, said, said".
+
+## Strong verbs: the vowel changes
+
+The past has no ending with {ich} and {er}, and the participle ends in {-en}: {geben}, {gab}, {gegeben} "give, gave, given". English does the same with many of the same verbs.
+
+## Families
+
+Many strong verbs change as a group. {i}, {a}, {u}: {finden}, {fand}, {gefunden}; {trinken}, {trank}, {getrunken}, like "drink, drank, drunk". {ei}, {ie}, {ie}: {bleiben} "to stay", {blieb}, {geblieben}; {schreiben} "to write", {schrieb}, {geschrieben}. {e}, {a}, {o}: {sprechen}, {sprach}, {gesprochen}.
+
+## Mixed
+
+Some change the vowel and also take {-te}: {bringen} "to bring", {brachte}, {gebracht}; {kennen}, {kannte}, {gekannt}; {wissen}, {wusste}, {gewusst}.
+
+Learn the three forms aloud, as a single phrase.
+>
+<es
+Todo verbo alemán tiene tres formas de base: el infinitivo, el pasado y el participio. Con ellas se arma el resto.
+
+## Verbos débiles: regulares
+
+Se pone {-te} en el pasado y {ge- … -t} en el participio: {sagen}, {sagte}, {gesagt} «decir, dijo, dicho».
+
+## Verbos fuertes: la vocal cambia
+
+El pasado no tiene terminación con {ich} y {er}, y el participio termina en {-en}: {geben}, {gab}, {gegeben} «dar, dio, dado». Es como «hacer, hizo, hecho»: el cambio está dentro de la palabra.
+
+## Familias
+
+Muchos verbos fuertes cambian en grupo. {i}, {a}, {u}: {finden}, {fand}, {gefunden}; {trinken}, {trank}, {getrunken}. {ei}, {ie}, {ie}: {bleiben} «quedarse», {blieb}, {geblieben}; {schreiben} «escribir», {schrieb}, {geschrieben}. {e}, {a}, {o}: {sprechen}, {sprach}, {gesprochen}.
+
+## Mixtos
+
+Algunos cambian la vocal y llevan {-te}: {bringen} «traer», {brachte}, {gebracht}; {kennen}, {kannte}, {gekannt}; {wissen}, {wusste}, {gewusst}.
+
+Aprende las tres formas en voz alta, como una sola frase.
+>
+v bleiben: ficar, permanecer | to stay, remain | quedarse, permanecer
+v schreiben: escrever | to write | escribir
+v bringen: trazer | to bring | traer
+v denken: pensar | to think | pensar
+v nehmen: tomar, pegar | to take | tomar
+v rufen: chamar | to call | llamar
+v werfen: lançar | to throw | lanzar
+v die Herrlichkeit=Herrlichkeit: glória | glory | gloria
+v eingeboren: unigênito | only begotten | unigénito
+r Fraco: {-te} e {ge- … -t}: {sagte}, {gesagt}. | Weak: {-te} and {ge- … -t}: {sagte}, {gesagt}. | Débil: {-te} y {ge- … -t}: {sagte}, {gesagt}.
+r Forte: a vogal muda no passado, e o particípio termina em {-en}: {gab}, {gegeben}. | Strong: the vowel changes in the past, and the participle ends in {-en}: {gab}, {gegeben}. | Fuerte: la vocal cambia en el pasado, y el participio termina en {-en}: {gab}, {gegeben}.
+r Misto: vogal nova e {-te}: {brachte}, {gebracht}. | Mixed: new vowel and {-te}: {brachte}, {gebracht}. | Mixto: vocal nueva y {-te}: {brachte}, {gebracht}.
+n Dois verbos schaffen | Two verbs schaffen | Dos verbos schaffen :: {schaffen}, {schuf}, {geschaffen} é «criar». O mesmo infinitivo com formas fracas, {schaffte}, {geschafft}, é «conseguir». As formas do passado separam os dois. | {schaffen}, {schuf}, {geschaffen} is "to create". The same infinitive with weak forms, {schaffte}, {geschafft}, is "to manage". The past forms tell them apart. | {schaffen}, {schuf}, {geschaffen} es «crear». El mismo infinitivo con formas débiles, {schaffte}, {geschafft}, es «lograr». Las formas del pasado separan los dos.
+x Am Anfang schuf Gott Himmel und Erde. [GEN.1.1] :: No princípio Deus criou céu e terra. | In the beginning God created heaven and earth. | En el principio Dios creó cielo y tierra.
+x und wir sahen seine Herrlichkeit [JHN.1.14] :: E vimos a sua glória. | And we saw his glory. | Y vimos su gloria.
+x daß er seinen eingeborenen Sohn gab [JHN.3.16] :: Que ele deu o seu Filho unigênito. | That he gave his only begotten Son. | Que él dio a su Hijo unigénito.
+x Er schrieb ein Buch. :: Ele escreveu um livro. | He wrote a book. | Él escribió un libro.
+t As três formas | The three forms | Las tres formas
+h Infinitivo | Infinitive | Infinitivo || Passado | Past | Pasado || Particípio | Participle | Participio || Sentido | Meaning | Sentido
+- geben || gab || gegeben || dar | give | dar
+- sehen || sah || gesehen || ver | see | ver
+- nehmen || nahm || genommen || tomar | take | tomar
+- sprechen || sprach || gesprochen || falar | speak | hablar
+- finden || fand || gefunden || achar | find | encontrar
+- bleiben || blieb || geblieben || ficar | stay | quedarse
+- kommen || kam || gekommen || vir | come | venir
+- gehen || ging || gegangen || ir | go | ir
+- stehen || stand || gestanden || estar de pé | stand | estar de pie
+- tun || tat || getan || fazer | do | hacer
+- bringen || brachte || gebracht || trazer | bring | traer
+- denken || dachte || gedacht || pensar | think | pensar
+? Qual é o passado de {geben} com {er}? | What is the past of {geben} with {er}? | ¿Cuál es el pasado de {geben} con {er}? :: er gab ;; er gebte ;; er gabt :: {geben} é forte: muda a vogal e fica sem terminação com {er}. | {geben} is strong: it changes the vowel and has no ending with {er}. | {geben} es fuerte: cambia la vocal y queda sin terminación con {er}.
+_ Escreva o particípio de {finden}: {finden}, {fand}, ___. | Write the participle of {finden}: {finden}, {fand}, ___. | Escribe el participio de {finden}: {finden}, {fand}, ___. :: gefunden :: Segue a família de {trinken}, {trank}, {getrunken}. | It follows the family of {trinken}, {trank}, {getrunken}. | Sigue la familia de {trinken}, {trank}, {getrunken}. :: Na família {i}, {a}, {u}, o particípio tem {u} e termina em {-en}. | In the family {i}, {a}, {u} the participle has {u} and ends in {-en}. | En la familia {i}, {a}, {u}, el participio tiene {u} y termina en {-en}.
+? Qual destes verbos é fraco? | Which of these verbs is weak? | ¿Cuál de estos verbos es débil? :: sagen ;; sprechen ;; bleiben :: {sagte}, {gesagt} não mudam a vogal. Os outros dão {sprach} e {blieb}. | {sagte}, {gesagt} do not change the vowel. The others give {sprach} and {blieb}. | {sagte}, {gesagt} no cambian la vocal. Los otros dan {sprach} y {blieb}.
+& Ligue o infinitivo ao passado. | Match the infinitive with the past. | Une el infinitivo con el pasado. :: trinken = trank ;; kommen = kam ;; gehen = ging ;; bringen = brachte :: {brachte} tem vogal nova e também {-te}: é um verbo misto. | {brachte} has a new vowel and also {-te}: it is a mixed verb. | {brachte} tiene vocal nueva y también {-te}: es un verbo mixto.
+
+# O Perfekt, o passado da conversa | The Perfekt, the past of conversation | El Perfekt, el pasado de la conversación
+~ ich habe gesehen, ich bin gekommen
+@ verb
+% JHN.20.25, MAT.2.2, LUK.15.18
+<pt
+Para contar o que aconteceu, a fala usa o {Perfekt}: {haben} ou {sein} no presente, em segundo lugar, e o particípio no fim. {Ich habe den Stern gesehen} «vi a estrela».
+
+## haben ou sein
+
+A maioria dos verbos usa {haben}. Usam {sein} os verbos sem objeto direto que indicam ir de um lugar a outro ou mudar de estado: {Er ist gekommen} «ele veio», {Er ist gestorben} «ele morreu», {Das Kind ist eingeschlafen} «a criança adormeceu». Também {sein} e {bleiben}: {Ich bin dort gewesen}, {ich bin geblieben}.
+
+## O particípio com prefixo
+
+Se o verbo se separa, {-ge-} entra no meio: {aufstehen}, {aufgestanden}; {ankommen}, {angekommen}. Se o prefixo é preso, não há {ge-}: {verstehen}, {verstanden}; {besuchen}, {besucht}. Os verbos em {-ieren} também não têm: {studieren}, {studiert}.
+
+## O sentido
+
+Parece «tenho visto», mas equivale a «vi»: um fato passado e completo.
+>
+<en
+To tell what happened, spoken German uses the {Perfekt}: {haben} or {sein} in the present, in second place, and the participle at the end. {Ich habe den Stern gesehen} "I saw the star, I have seen the star".
+
+## haben or sein
+
+Most verbs use {haben}. Verbs with no direct object that express going from one place to another or a change of state use {sein}: {Er ist gekommen} "he came", {Er ist gestorben} "he died", {Das Kind ist eingeschlafen} "the child fell asleep". So do {sein} and {bleiben}: {Ich bin dort gewesen}, {ich bin geblieben}.
+
+## The participle with a prefix
+
+If the verb separates, {-ge-} goes in the middle: {aufstehen}, {aufgestanden}; {ankommen}, {angekommen}. If the prefix is fixed there is no {ge-}: {verstehen}, {verstanden}; {besuchen}, {besucht}. Verbs in {-ieren} have none either: {studieren}, {studiert}.
+
+## The meaning
+
+It looks like "I have seen", but it also covers "I saw", even with a past date: {Ich habe ihn gestern gesehen} "I saw him yesterday".
+>
+<es
+Para contar lo que ocurrió, el habla usa el {Perfekt}: {haben} o {sein} en presente, en segundo lugar, y el participio al final. {Ich habe den Stern gesehen} «vi la estrella, he visto la estrella».
+
+## haben o sein
+
+La mayoría de los verbos usa {haben}. Usan {sein} los verbos sin objeto directo que indican ir de un lugar a otro o cambiar de estado: {Er ist gekommen} «él vino», {Er ist gestorben} «él murió», {Das Kind ist eingeschlafen} «el niño se durmió». También {sein} y {bleiben}: {Ich bin dort gewesen}, {ich bin geblieben}.
+
+## El participio con prefijo
+
+Si el verbo se separa, {-ge-} entra en medio: {aufstehen}, {aufgestanden}; {ankommen}, {angekommen}. Si el prefijo es fijo, no hay {ge-}: {verstehen}, {verstanden}; {besuchen}, {besucht}. Los verbos en {-ieren} tampoco lo tienen: {studieren}, {studiert}.
+
+## El sentido
+
+Se parece a «he visto», pero cubre también «vi», incluso con una fecha pasada: {Ich habe ihn gestern gesehen} «lo vi ayer».
+>
+v sterben: morrer | to die | morir
+v fallen: cair | to fall | caer
+v fahren: ir (de veículo) | to go, drive | ir (en vehículo)
+v laufen: correr, andar | to run, walk | correr, andar
+v sündigen: pecar | to sin | pecar
+v studieren: estudar | to study | estudiar
+v das Morgenland=Morgenland: Oriente | East, Orient | Oriente
+v gestorben=sterben: morrido, morto | died | muerto
+v gewesen=sein: sido, estado | been | sido, estado
+r {haben} ou {sein} em segundo lugar, particípio no fim. | {haben} or {sein} in second place, participle at the end. | {haben} o {sein} en segundo lugar, participio al final.
+r {sein} com deslocamento e mudança de estado, e com {sein} e {bleiben}. | {sein} with change of place or state, and with {sein} and {bleiben}. | {sein} con desplazamiento y cambio de estado, y con {sein} y {bleiben}.
+r {-ge-} no meio dos que se separam; sem {ge-} nos prefixos presos e em {-ieren}. | {-ge-} inside separable verbs; no {ge-} with fixed prefixes and {-ieren}. | {-ge-} en medio de los que se separan; sin {ge-} en los prefijos fijos y en {-ieren}.
+n O auxiliar se conjuga | The helper is conjugated | El auxiliar se conjuga :: O dicionário indica {haben} ou {sein}, e na frase eles tomam a pessoa: {ich bin gekommen}, {du bist gekommen}, {wir sind gekommen}. O particípio não muda. | The dictionary gives {haben} or {sein}, and in the sentence they take the person: {ich bin gekommen}, {du bist gekommen}, {wir sind gekommen}. The participle does not change. | El diccionario indica {haben} o {sein}, y en la frase toman la persona: {ich bin gekommen}, {du bist gekommen}, {wir sind gekommen}. El participio no cambia.
+x Wir haben den HERRN gesehen. [JHN.20.25] :: Vimos o Senhor. | We have seen the Lord. | Hemos visto al Señor.
+x Wir haben seinen Stern gesehen im Morgenland und sind gekommen [MAT.2.2] :: Vimos a sua estrela no Oriente e viemos. | We saw his star in the East and have come. | Vimos su estrella en el Oriente y hemos venido.
+x Vater, ich habe gesündigt gegen den Himmel und vor dir [LUK.15.18] :: Pai, pequei contra o céu e diante de ti. | Father, I have sinned against heaven and before you. | Padre, he pecado contra el cielo y ante ti.
+x Er ist heute sehr früh aufgestanden. :: Hoje ele se levantou muito cedo. | He got up very early today. | Hoy se levantó muy temprano.
+t O particípio | The participle | El participio
+h Tipo | Type | Tipo || Infinitivo | Infinitive | Infinitivo || Perfekt
+- fraco | weak | débil || sagen || er hat gesagt
+- forte | strong | fuerte || sehen || er hat gesehen
+- forte, com sein | strong, with sein | fuerte, con sein || kommen || er ist gekommen
+- separável | separable | separable || aufstehen || er ist aufgestanden
+- prefixo preso | fixed prefix | prefijo fijo || verstehen || er hat verstanden
+- em -ieren | in -ieren | en -ieren || studieren || er hat studiert
+? «Ele veio» é: | "He came" is: | «Él vino» es: :: Er ist gekommen. ;; Er hat gekommen. ;; Er ist gekommt. :: {kommen} indica deslocamento e usa {sein}; é forte, com particípio em {-en}. | {kommen} expresses movement and uses {sein}; it is strong, with a participle in {-en}. | {kommen} indica desplazamiento y usa {sein}; es fuerte, con participio en {-en}.
+_ Complete com {sehen}: «Wir haben den Stern ___» («Vimos a estrela»). | Fill in with {sehen}: "Wir haben den Stern ___" ("We have seen the star"). | Completa con {sehen}: «Wir haben den Stern ___» («Hemos visto la estrella»). :: gesehen :: Particípio de um verbo forte. | Participle of a strong verb. | Participio de un verbo fuerte. :: {sehen}, {sah}, {gesehen}: o particípio fecha a frase. | {sehen}, {sah}, {gesehen}: the participle closes the sentence. | {sehen}, {sah}, {gesehen}: el participio cierra la frase.
+? Qual é o particípio de {verstehen}? | What is the participle of {verstehen}? | ¿Cuál es el participio de {verstehen}? :: verstanden ;; geverstanden ;; vergestanden :: {ver-} é prefixo preso, e com ele não entra {ge-}. | {ver-} is a fixed prefix, and no {ge-} is added with it. | {ver-} es prefijo fijo, y con él no entra {ge-}.
+& Ligue o infinitivo ao particípio. | Match the infinitive with the participle. | Une el infinitivo con el participio. :: ankommen = angekommen ;; bekommen = bekommen ;; besuchen = besucht ;; aufstehen = aufgestanden :: Com {an} e {auf}, {-ge-} fica no meio; com {be-}, não aparece. | With {an} and {auf}, {-ge-} stands in the middle; with {be-} it does not appear. | Con {an} y {auf}, {-ge-} queda en medio; con {be-} no aparece.
+
+# O Präteritum, o passado da narração | The Präteritum, the past of narrative | El Präteritum, el pasado de la narración
+~ er kam, er sagte, es ward Licht
+@ verb
+% LUK.15.20, JHN.1.14, GEN.1.3
+<pt
+Nas histórias escritas, o passado comum é o {Präteritum}, de uma só palavra. É o tempo de quase toda narrativa bíblica.
+
+## As terminações
+
+Os fracos juntam {-te}: {ich sagte}, {du sagtest}, {er sagte}, {wir sagten}, {ihr sagtet}, {sie sagten}. Os fortes usam a segunda forma: {ich kam}, {du kamst}, {er kam}, {wir kamen}, {ihr kamt}, {sie kamen}. Nos dois grupos, {ich} e {er} são iguais.
+
+## Na fala também
+
+Alguns verbos preferem este passado até na conversa: {ich war} «eu era, eu estava», {ich hatte} «eu tinha», {ich konnte} «eu podia», {ich musste} «eu tinha de».
+
+## Um passado para dois nossos
+
+{Er kam} pode ser «ele veio» ou «ele vinha». O contexto decide.
+
+## ward
+
+A Bíblia de 1912 usa {ward} no singular, onde hoje se diz {wurde}, passado de {werden}: {es ward Licht} «houve luz, fez-se luz».
+
+## als e wenn
+
+Para um momento ou período único no passado, «quando» é {als}: {Als er kam, schlief ich} «quando ele veio, eu dormia». Para o que se repetia, {wenn}.
+>
+<en
+In written stories the usual past is the {Präteritum}, a single word. It is the tense of most Bible narrative.
+
+## The endings
+
+Weak verbs add {-te}: {ich sagte}, {du sagtest}, {er sagte}, {wir sagten}, {ihr sagtet}, {sie sagten}. Strong verbs use the second base form: {ich kam}, {du kamst}, {er kam}, {wir kamen}, {ihr kamt}, {sie kamen}. In both groups {ich} and {er} are the same.
+
+## In speech too
+
+Some verbs prefer this past even in conversation: {ich war} "I was", {ich hatte} "I had", {ich konnte} "I could", {ich musste} "I had to".
+
+## One past for two English ones
+
+{Er kam} can be "he came" or "he was coming". The context decides.
+
+## ward
+
+The 1912 Bible uses {ward} in the singular where people now say {wurde}, the past of {werden}: {es ward Licht} "there was light, it became light".
+
+## als and wenn
+
+For a single moment or period in the past, "when" is {als}: {Als er kam, schlief ich} "when he came, I was asleep". For something repeated, {wenn}.
+>
+<es
+En las historias escritas, el pasado común es el {Präteritum}, de una sola palabra. Es el tiempo de casi toda narración bíblica.
+
+## Las terminaciones
+
+Los débiles añaden {-te}: {ich sagte}, {du sagtest}, {er sagte}, {wir sagten}, {ihr sagtet}, {sie sagten}. Los fuertes usan la segunda forma: {ich kam}, {du kamst}, {er kam}, {wir kamen}, {ihr kamt}, {sie kamen}. En los dos grupos, {ich} y {er} son iguales.
+
+## También en el habla
+
+Algunos verbos prefieren este pasado incluso en la conversación: {ich war} «yo era, yo estaba», {ich hatte} «yo tenía», {ich konnte} «yo podía», {ich musste} «yo tenía que».
+
+## Un pasado para dos nuestros
+
+{Er kam} puede ser «él vino» o «él venía». El contexto decide.
+
+## ward
+
+La Biblia de 1912 usa {ward} en singular donde hoy se dice {wurde}, pasado de {werden}: {es ward Licht} «hubo luz, se hizo la luz».
+
+## als y wenn
+
+Para un momento o período único en el pasado, «cuando» es {als}: {Als er kam, schlief ich} «cuando él vino, yo dormía». Para lo que se repetía, {wenn}.
+>
+v war=sein: era, estava | was | era, estaba
+v hatte=haben: tinha | had | tenía
+v wurde=werden: tornou-se | became | llegó a ser
+v ward=werden: tornou-se (forma antiga) | became (old form) | llegó a ser (forma antigua)
+v konnte=können: podia, pôde | could | podía, pudo
+v als: quando (uma vez, no passado) | when (once, in the past) | cuando (una vez, en el pasado)
+v wenn: quando; se | when; if | cuando; si
+v das Fleisch=Fleisch: carne | flesh, meat | carne
+v küssen: beijar | to kiss | besar
+v sich aufmachen=aufmachen: pôr-se a caminho | to set out | ponerse en camino
+r Fraco: raiz + {-te}: {er sagte}. Forte: vogal nova, sem terminação: {er kam}. | Weak: stem + {-te}: {er sagte}. Strong: new vowel, no ending: {er kam}. | Débil: raíz + {-te}: {er sagte}. Fuerte: vocal nueva, sin terminación: {er kam}.
+r {ich} e {er} têm a mesma forma no passado. | {ich} and {er} have the same form in the past. | {ich} y {er} tienen la misma forma en el pasado.
+r {als} para uma vez no passado; {wenn} para o que se repete. | {als} for one time in the past; {wenn} for what is repeated. | {als} para una vez en el pasado; {wenn} para lo que se repite.
+n da em vez de als | da instead of als | da en lugar de als :: Na Bíblia de 1912, «quando» aparece muitas vezes como {da}: {da Jesus kam} «quando Jesus veio» (João 20:24). No começo de uma oração principal, {da} é «então». | In the 1912 Bible "when" often appears as {da}: {da Jesus kam} "when Jesus came" (John 20:24). At the start of a main clause {da} is "then". | En la Biblia de 1912, «cuando» aparece muchas veces como {da}: {da Jesus kam} «cuando vino Jesús» (Juan 20:24). Al comienzo de una oración principal, {da} es «entonces».
+x Und er machte sich auf und kam zu seinem Vater. [LUK.15.20] :: E ele se pôs a caminho e veio a seu pai. | And he set out and came to his father. | Y se puso en camino y vino a su padre.
+x Und das Wort ward Fleisch und wohnte unter uns [JHN.1.14] :: E a Palavra se fez carne e habitou entre nós. | And the Word became flesh and dwelt among us. | Y la Palabra se hizo carne y habitó entre nosotros.
+x Und Gott sprach: Es werde Licht! und es ward Licht. [GEN.1.3] :: E Deus disse: Haja luz! E houve luz. | And God said: Let there be light! And there was light. | Y Dios dijo: ¡Haya luz! Y hubo luz.
+x Als ich jung war, wohnte ich hier. :: Quando eu era jovem, morava aqui. | When I was young, I lived here. | Cuando era joven, vivía aquí.
+t O Präteritum | The Präteritum | El Präteritum
+h Pessoa | Person | Persona || sagen || kommen || sein || haben || werden
+- ich || sagte || kam || war || hatte || wurde
+- du || sagtest || kamst || warst || hattest || wurdest
+- er, sie, es || sagte || kam || war || hatte || wurde
+- wir || sagten || kamen || waren || hatten || wurden
+- ihr || sagtet || kamt || wart || hattet || wurdet
+- sie, Sie || sagten || kamen || waren || hatten || wurden
+? Qual é o passado certo de {kommen}? | Which is the right past of {kommen}? | ¿Cuál es el pasado correcto de {kommen}? :: er kam ;; er kamt ;; er kommte :: Verbo forte: com {er} não há terminação no passado. | A strong verb: with {er} there is no ending in the past. | Verbo fuerte: con {er} no hay terminación en el pasado.
+_ Complete com {sagen} no Präteritum: «Er ___ nichts» («Ele não disse nada»). | Fill in with {sagen} in the Präteritum: "Er ___ nichts" ("He said nothing"). | Completa con {sagen} en Präteritum: «Er ___ nichts» («Él no dijo nada»). :: sagte :: Verbo fraco. | Weak verb. | Verbo débil. :: Aos fracos junta-se {-te}, e a vogal fica. | Weak verbs add {-te} and keep the vowel. | A los débiles se añade {-te}, y la vocal queda.
+? Que forma de hoje corresponde a {ward} em {es ward Licht}? | Which present-day form corresponds to {ward} in {es ward Licht}? | ¿Qué forma de hoy corresponde a {ward} en {es ward Licht}? :: wurde ;; war ;; wird :: {ward} é passado de {werden}. {war} parece com ele, mas vem de {sein}. | {ward} is the past of {werden}. {war} looks similar but comes from {sein}. | {ward} es pasado de {werden}. {war} se le parece, pero viene de {sein}.
+& Ligue o presente ao passado. | Match the present with the past. | Une el presente con el pasado. :: er ist = er war ;; er hat = er hatte ;; er wird = er wurde ;; er kann = er konnte :: São quatro verbos muito frequentes, usados neste passado também na conversa. | These are four very frequent verbs, used in this past in conversation as well. | Son cuatro verbos muy frecuentes, usados en este pasado también en la conversación.
+
+# O futuro | The future | El futuro
+~ ich werde bleiben; morgen komme ich
+@ verb
+% PSA.23.6, LUK.23.43, REV.21.3
+<pt
+O futuro se forma com {werden} no presente e o infinitivo no fim: {Er wird bei ihnen wohnen} «ele habitará com eles».
+
+## O presente basta
+
+Se uma palavra já indica o tempo, o alemão fica com o presente: {Morgen komme ich} «amanhã eu venho». {werden} aparece mais em promessas, previsões e textos solenes, e por isso é frequente na Bíblia.
+
+## Uma suposição
+
+{werden} com {wohl} «provavelmente» pode falar do presente: {Er wird wohl schlafen} «ele deve estar dormindo».
+
+## Três usos de werden
+
+Sozinho, é «tornar-se»: {Es wird Nacht}. Com infinitivo, é futuro: {Es wird regnen} «vai chover». Com particípio, é passiva, tema da próxima lição. Olhe o fim da frase para saber qual é.
+
+## wollen não é futuro
+
+{Ich will gehen} é «quero ir»: fala da vontade, não do tempo. Na Bíblia de 1912, porém, {ich will} aparece em promessas, onde a vontade de quem fala já garante o que virá: {ich will euch erquicken} «eu vos darei alívio».
+>
+<en
+The future is formed with {werden} in the present and the infinitive at the end: {Er wird bei ihnen wohnen} "he will dwell with them".
+
+## The present is enough
+
+If a word already shows the time, German keeps the present: {Morgen komme ich} "I am coming tomorrow". {werden} appears more in promises, predictions and solemn texts, and so it is frequent in the Bible.
+
+## A guess
+
+{werden} with {wohl} "probably" can speak of the present: {Er wird wohl schlafen} "he is probably asleep".
+
+## Three uses of werden
+
+On its own it is "to become": {Es wird Nacht}. With an infinitive it is the future: {Es wird regnen} "it will rain". With a participle it is the passive, the subject of the next lesson. Look at the end of the sentence to know which one it is.
+
+## wollen is not the future
+
+{Ich will gehen} is "I want to go", not "I will go": it speaks of wishing, not of time. In the 1912 Bible, though, {ich will} appears in promises, where the speaker's will already guarantees what is to come: {ich will euch erquicken} "I will refresh you".
+>
+<es
+El futuro se forma con {werden} en presente y el infinitivo al final: {Er wird bei ihnen wohnen} «él habitará con ellos».
+
+## El presente basta
+
+Si una palabra ya indica el tiempo, el alemán se queda con el presente: {Morgen komme ich} «mañana vengo». {werden} aparece más en promesas, predicciones y textos solemnes, y por eso es frecuente en la Biblia.
+
+## Una suposición
+
+{werden} con {wohl} «probablemente» puede hablar del presente: {Er wird wohl schlafen} «estará durmiendo».
+
+## Tres usos de werden
+
+Solo, es «volverse, llegar a ser»: {Es wird Nacht}. Con infinitivo, es futuro: {Es wird regnen} «va a llover». Con participio, es pasiva, tema de la próxima lección. Mira el final de la frase para saber cuál es.
+
+## wollen no es futuro
+
+{Ich will gehen} es «quiero ir»: habla de la voluntad, no del tiempo. En la Biblia de 1912, sin embargo, {ich will} aparece en promesas, donde la voluntad de quien habla ya garantiza lo que vendrá: {ich will euch erquicken} «yo os daré alivio».
+>
+v regnen: chover | to rain | llover
+v wohl: provavelmente; bem | probably; well | probablemente; bien
+v erquicken: reanimar, dar alívio | to refresh | reanimar, dar alivio
+v das Paradies=Paradies: paraíso | paradise | paraíso
+v immerdar: para sempre (antigo) | forevermore (old) | para siempre (antiguo)
+v das Volk=Volk: povo | people | pueblo
+v die Träne=Träne: lágrima | tear | lágrima
+v der Tod=Tod: morte | death | muerte
+v versprechen: prometer | to promise | prometer
+r Futuro: {werden} em segundo lugar + infinitivo no fim. | Future: {werden} in second place + infinitive at the end. | Futuro: {werden} en segundo lugar + infinitivo al final.
+r Com {morgen}, {bald} e palavras assim, o presente costuma bastar. | With {morgen}, {bald} and such words, the present is usually enough. | Con {morgen}, {bald} y palabras así, el presente suele bastar.
+r {ich will} é «quero»; {ich werde} forma o futuro. | {ich will} is "I want"; {ich werde} forms the future. | {ich will} es «quiero»; {ich werde} forma el futuro.
+n mir wird nichts mangeln | mir wird nichts mangeln | mir wird nichts mangeln :: No Salmo 23:1, o sujeito é {nichts} «nada», e {mir} é dativo: «a mim nada faltará». {wird} concorda com {nichts}. | In Psalm 23:1 the subject is {nichts} "nothing", and {mir} is dative: "nothing will be lacking to me". {wird} agrees with {nichts}. | En el Salmo 23:1, el sujeto es {nichts} «nada», y {mir} es dativo: «a mí nada me faltará». {wird} concuerda con {nichts}.
+x und ich werde bleiben im Hause des HERRN immerdar [PSA.23.6] :: E permanecerei na casa do Senhor para sempre. | And I will remain in the house of the Lord forever. | Y permaneceré en la casa del Señor para siempre.
+x Heute wirst du mit mir im Paradiese sein. [LUK.23.43] :: Hoje estarás comigo no paraíso. | Today you will be with me in paradise. | Hoy estarás conmigo en el paraíso.
+x und er wird bei ihnen wohnen, und sie werden sein Volk sein [REV.21.3] :: E ele habitará com eles, e eles serão o seu povo. | And he will dwell with them, and they will be his people. | Y él habitará con ellos, y ellos serán su pueblo.
+x Morgen regnet es. :: Amanhã chove. | It is going to rain tomorrow. | Mañana llueve.
+t Três usos de werden | Three uses of werden | Tres usos de werden
+h Com | With | Con || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
+- nome ou adjetivo | noun or adjective | nombre o adjetivo || Es wird Nacht. || anoitece | night is falling | anochece
+- infinitivo | infinitive | infinitivo || Er wird kommen. || ele virá | he will come | él vendrá
+- particípio | participle | participio || Er wird geliebt. || ele é amado | he is loved | él es amado
+? «Ele virá amanhã» é: | "He will come tomorrow" is: | «Él vendrá mañana» es: :: Er wird morgen kommen. ;; Er wird morgen kommt. ;; Er werdet morgen kommen. :: {er wird} mais o infinitivo {kommen} no fim. | {er wird} plus the infinitive {kommen} at the end. | {er wird} más el infinitivo {kommen} al final.
+_ Complete com {werden}: «Du ___ mit mir im Paradies sein» («Tu estarás comigo no paraíso»). | Fill in with {werden}: "Du ___ mit mir im Paradies sein" ("You will be with me in paradise"). | Completa con {werden}: «Du ___ mit mir im Paradies sein» («Tú estarás conmigo en el paraíso»). :: wirst :: Presente com {du}; a vogal muda. | Present with {du}; the vowel changes. | Presente con {du}; la vocal cambia. :: {du wirst} mais {sein} no fim forma o futuro. | {du wirst} plus {sein} at the end forms the future. | {du wirst} más {sein} al final forma el futuro.
+? «Ich will gehen» hoje quer dizer: | In present-day German "Ich will gehen" means: | «Ich will gehen» hoy quiere decir: :: Quero ir | I want to go | Quiero ir ;; Irei amanhã | I will go tomorrow | Iré mañana ;; Tenho de ir | I have to go | Tengo que ir :: {will} vem de {wollen} «querer». O futuro seria {ich werde gehen}. | {will} comes from {wollen} "to want". The future would be {ich werde gehen}. | {will} viene de {wollen} «querer». El futuro sería {ich werde gehen}.
+& Ligue a frase ao que o verbo exprime. | Match the sentence with what the verb expresses. | Une la frase con lo que expresa el verbo. :: Es wird Nacht. = mudança | change | cambio ;; Es wird regnen. = futuro | future | futuro ;; Er wird wohl schlafen. = suposição | guess | suposición ;; Er will schlafen. = vontade | wish | voluntad :: {wohl} transforma a previsão em suposição sobre agora. | {wohl} turns the prediction into a guess about now. | {wohl} convierte la predicción en una suposición sobre ahora.
+
+# A voz passiva | The passive voice | La voz pasiva
+~ wird geliebt, wurde gebaut
+@ verb
+% MAT.7.7, JHN.1.3, LUK.15.24
+<pt
+Na passiva, o sujeito recebe a ação. O alemão usa {werden} e o particípio no fim: {Das Haus wird gebaut} «a casa está sendo construída».
+
+## Os tempos
+
+Basta mudar {werden}: {wird gebaut} «é construída», {wurde gebaut} «foi construída», {wird gebaut werden} «será construída». No {Perfekt}, o particípio perde o {ge-} e vira {worden}: {ist gebaut worden}.
+
+## Quem fez
+
+O agente vem com {von} e dativo: {Er wird von Gott geliebt} «ele é amado por Deus». O meio vem com {durch} e acusativo: {durch das Wort} «por meio da palavra».
+
+## Ação ou estado
+
+{Die Tür wird geschlossen} «a porta é fechada»: alguém está fechando. {Die Tür ist geschlossen} «a porta está fechada»: é o resultado. É a diferença entre «ser» e «estar».
+
+## man
+
+Muitas vezes se prefere {man} «a gente, se»: {Man baut ein Haus} «constrói-se uma casa». O verbo fica no singular.
+
+## Na Bíblia de 1912
+
+Às vezes {worden} falta: {Alle Dinge sind durch dasselbe gemacht}. Hoje se diria {sind … gemacht worden}.
+>
+<en
+In the passive the subject receives the action. German uses {werden} and the participle at the end: {Das Haus wird gebaut} "the house is being built".
+
+## The tenses
+
+Just change {werden}: {wird gebaut} "is being built", {wurde gebaut} "was built", {wird gebaut werden} "will be built". In the {Perfekt} the participle loses its {ge-} and becomes {worden}: {ist gebaut worden}.
+
+## Who did it
+
+The agent takes {von} and the dative: {Er wird von Gott geliebt} "he is loved by God". The means takes {durch} and the accusative: {durch das Wort} "through the word".
+
+## Action or state
+
+{Die Tür wird geschlossen} "the door is being closed": someone is doing it. {Die Tür ist geschlossen} "the door is closed": that is the result. English "is closed" can cover both; German separates them.
+
+## man
+
+German often prefers {man} "one, people": {Man baut ein Haus} "they are building a house". The verb is singular.
+
+## In the 1912 Bible
+
+Sometimes {worden} is missing: {Alle Dinge sind durch dasselbe gemacht}. Today one would say {sind … gemacht worden}.
+>
+<es
+En la pasiva, el sujeto recibe la acción. El alemán usa {werden} y el participio al final: {Das Haus wird gebaut} «la casa está siendo construida».
+
+## Los tiempos
+
+Basta cambiar {werden}: {wird gebaut} «es construida», {wurde gebaut} «fue construida», {wird gebaut werden} «será construida». En el {Perfekt}, el participio pierde {ge-} y pasa a {worden}: {ist gebaut worden}.
+
+## Quién lo hizo
+
+El agente va con {von} y dativo: {Er wird von Gott geliebt} «él es amado por Dios». El medio va con {durch} y acusativo: {durch das Wort} «por medio de la palabra».
+
+## Acción o estado
+
+{Die Tür wird geschlossen} «la puerta es cerrada»: alguien la cierra. {Die Tür ist geschlossen} «la puerta está cerrada»: es el resultado. Es la diferencia entre «ser» y «estar».
+
+## man
+
+Muchas veces se prefiere {man} «uno, se»: {Man baut ein Haus} «se construye una casa». El verbo va en singular.
+
+## En la Biblia de 1912
+
+A veces falta {worden}: {Alle Dinge sind durch dasselbe gemacht}. Hoy se diría {sind … gemacht worden}.
+>
+v bauen: construir | to build | construir
+v schließen: fechar | to close | cerrar
+v man: a gente, se | one, people | uno, se
+v bitten: pedir | to ask, request | pedir
+v auftun: abrir (antigo) | to open (old) | abrir (antiguo)
+v verloren=verlieren: perdido | lost | perdido
+v gefunden=finden: achado | found | hallado
+v trösten: consolar | to comfort | consolar
+v dasselbe: o mesmo; ele (o Verbo) | the same; it (the Word) | lo mismo; él (el Verbo)
+r Passiva: {werden} + particípio no fim. | Passive: {werden} + participle at the end. | Pasiva: {werden} + participio al final.
+r Agente: {von} + dativo. Meio: {durch} + acusativo. | Agent: {von} + dative. Means: {durch} + accusative. | Agente: {von} + dativo. Medio: {durch} + acusativo.
+r {wird geschlossen} é ação; {ist geschlossen} é estado. | {wird geschlossen} is an action; {ist geschlossen} is a state. | {wird geschlossen} es acción; {ist geschlossen} es estado.
+n worden e geworden | worden and geworden | worden y geworden :: Na passiva se diz {worden}: {Er ist gefunden worden} «ele foi achado». Quando {werden} é «tornar-se», o particípio é {geworden}: {Er ist alt geworden} «ele ficou velho». | In the passive it is {worden}: {Er ist gefunden worden} "he has been found". When {werden} means "to become", the participle is {geworden}: {Er ist alt geworden} "he has grown old". | En la pasiva se dice {worden}: {Er ist gefunden worden} «él ha sido hallado». Cuando {werden} es «volverse», el participio es {geworden}: {Er ist alt geworden} «se ha hecho viejo».
+x Bittet, so wird euch gegeben [MAT.7.7] :: Pedi, e vos será dado. | Ask, and it will be given to you. | Pedid, y se os dará.
+x Alle Dinge sind durch dasselbe gemacht [JHN.1.3] :: Todas as coisas foram feitas por meio dele (o Verbo). | All things were made through it (the Word). | Todas las cosas fueron hechas por medio de él (el Verbo).
+x er war verloren und ist gefunden worden [LUK.15.24] :: Estava perdido e foi achado. | He was lost and has been found. | Estaba perdido y ha sido hallado.
+x Die Kinder werden von der Mutter gerufen. :: As crianças são chamadas pela mãe. | The children are called by the mother. | Los niños son llamados por la madre.
+t A passiva nos tempos | The passive in the tenses | La pasiva en los tiempos
+h Tempo | Tense | Tiempo || Alemão | German | Alemán || Sentido | Meaning | Sentido
+- presente | present | presente || Es wird gebaut. || é construído | it is being built | es construido
+- Präteritum || Es wurde gebaut. || foi construído | it was built | fue construido
+- Perfekt || Es ist gebaut worden. || foi construído | it has been built | ha sido construido
+- futuro | future | futuro || Es wird gebaut werden. || será construído | it will be built | será construido
+? «A casa foi construída» é: | "The house was built" is: | «La casa fue construida» es: :: Das Haus wurde gebaut. ;; Das Haus wurde bauen. ;; Das Haus hat gebaut. :: Passado de {werden} mais o particípio {gebaut}. | The past of {werden} plus the participle {gebaut}. | Pasado de {werden} más el participio {gebaut}.
+_ Complete: «Er wird ___ Gott geliebt» («Ele é amado por Deus»). | Fill in: "Er wird ___ Gott geliebt" ("He is loved by God"). | Completa: «Er wird ___ Gott geliebt» («Él es amado por Dios»). :: von :: Preposição do agente, com dativo. | Preposition of the agent, with the dative. | Preposición del agente, con dativo. :: Quem age na passiva vem com {von}; {durch} indica o meio. | The one who acts in a passive takes {von}; {durch} shows the means. | Quien actúa en la pasiva va con {von}; {durch} indica el medio.
+? «Die Tür ist geschlossen» exprime: | "Die Tür ist geschlossen" expresses: | «Die Tür ist geschlossen» expresa: :: um estado | a state | un estado ;; uma ação em curso | an action in progress | una acción en curso ;; uma ação futura | a future action | una acción futura :: {sein} com particípio mostra o resultado; a ação em curso usa {werden}. | {sein} with a participle shows the result; the action in progress uses {werden}. | {sein} con participio muestra el resultado; la acción en curso usa {werden}.
+& Ligue o alemão ao sentido. | Match the German with its meaning. | Une el alemán con su sentido. :: wird gerufen = é chamado | is being called | es llamado ;; wurde gerufen = foi chamado | was called | fue llamado ;; wird gerufen werden = será chamado | will be called | será llamado ;; hat gerufen = chamou | has called | ha llamado :: Só {hat gerufen} é voz ativa: ali o sujeito é quem chama. | Only {hat gerufen} is active: there the subject does the calling. | Solo {hat gerufen} es voz activa: ahí el sujeto es quien llama.
+
+# dass, weil, wenn e zu | dass, weil, wenn and zu | dass, weil, wenn y zu
+~ Ich weiß, dass er kommt; um zu beten
+@ verb
+% GEN.1.10, MAT.2.2, JHN.14.3
+<pt
+Uma oração pode depender de outra. Em alemão, ela começa por uma palavra de ligação, vem depois de vírgula e leva o verbo conjugado para o fim.
+
+## As ligações mais comuns
+
+{dass} «que»: {Ich weiß, dass er heute kommt}. {weil} «porque»: {Ich bleibe, weil es regnet}. {wenn} «se, quando»: {Wenn es regnet, bleibe ich}. {ob} «se», na dúvida: {Ich weiß nicht, ob er kommt}. {damit} «para que». Compare com {denn} «pois», que não muda a ordem: {Ich bleibe, denn es regnet}.
+
+## A dependente na frente
+
+Ela conta como o primeiro lugar, e o verbo principal vem logo depois da vírgula: {Wenn es regnet, bleibe ich}.
+
+## zu com infinitivo
+
+Se o sujeito é o mesmo, usa-se {zu} com o infinitivo no fim: {Ich hoffe, dich zu sehen} «espero te ver». Finalidade é {um … zu}: {Er kommt, um zu beten} «ele vem para orar». «Sem» é {ohne … zu}: {ohne zu fragen} «sem perguntar». Depois dos modais não há {zu}.
+>
+<en
+One clause can depend on another. In German it begins with a linking word, follows a comma and sends the conjugated verb to the end.
+
+## The most common links
+
+{dass} "that": {Ich weiß, dass er heute kommt}. {weil} "because": {Ich bleibe, weil es regnet}. {wenn} "if, when": {Wenn es regnet, bleibe ich}. {ob} "whether": {Ich weiß nicht, ob er kommt}. {damit} "so that". Compare {denn} "for", which does not change the order: {Ich bleibe, denn es regnet}.
+
+## The dependent clause first
+
+It counts as first place, and the main verb comes right after the comma: {Wenn es regnet, bleibe ich} "if it rains, I stay".
+
+## zu with the infinitive
+
+If the subject is the same, use {zu} with the infinitive at the end: {Ich hoffe, dich zu sehen} "I hope to see you". Purpose is {um … zu}: {Er kommt, um zu beten} "he comes in order to pray". "Without" is {ohne … zu}: {ohne zu fragen} "without asking". After the modals there is no {zu}.
+>
+<es
+Una oración puede depender de otra. En alemán empieza con una palabra de enlace, va tras una coma y lleva el verbo conjugado al final.
+
+## Los enlaces más comunes
+
+{dass} «que»: {Ich weiß, dass er heute kommt}. {weil} «porque»: {Ich bleibe, weil es regnet}. {wenn} «si, cuando»: {Wenn es regnet, bleibe ich}. {ob} «si», en la duda: {Ich weiß nicht, ob er kommt}. {damit} «para que». Compara con {denn} «pues», que no cambia el orden: {Ich bleibe, denn es regnet}.
+
+## La dependiente delante
+
+Cuenta como primer lugar, y el verbo principal va justo después de la coma: {Wenn es regnet, bleibe ich}.
+
+## zu con infinitivo
+
+Si el sujeto es el mismo, se usa {zu} con el infinitivo al final: {Ich hoffe, dich zu sehen} «espero verte». Finalidad es {um … zu}: {Er kommt, um zu beten} «él viene para orar». «Sin» es {ohne … zu}: {ohne zu fragen} «sin preguntar». Tras los modales no hay {zu}.
+>
+v dass: que | that | que
+v weil: porque | because | porque
+v wenn: se; quando | if; when | si; cuando
+v ob: se (dúvida) | whether | si (duda)
+v damit: para que | so that | para que
+v denn: pois | for, because | pues
+v fragen: perguntar | to ask | preguntar
+v anbeten: adorar | to worship | adorar
+v versuchen: tentar | to try; to tempt | intentar; tentar
+v sondern: mas sim | but rather | sino
+r Depois de {dass}, {weil}, {wenn}, {ob}, {damit}: verbo conjugado no fim. | After {dass}, {weil}, {wenn}, {ob}, {damit}: conjugated verb at the end. | Tras {dass}, {weil}, {wenn}, {ob}, {damit}: verbo conjugado al final.
+r Mesmo sujeito: {zu} + infinitivo. Finalidade: {um … zu}. | Same subject: {zu} + infinitive. Purpose: {um … zu}. | Mismo sujeto: {zu} + infinitivo. Finalidad: {um … zu}.
+r {denn} mantém a ordem comum; {weil} leva o verbo ao fim. | {denn} keeps the ordinary order; {weil} sends the verb to the end. | {denn} mantiene el orden común; {weil} lleva el verbo al final.
+n auf daß | auf daß | auf daß :: A Bíblia de 1912 usa {auf daß} para «a fim de que». Hoje se diz {damit}. Às vezes {daß} sozinho também indica finalidade. | The 1912 Bible uses {auf daß} for "in order that". Today people say {damit}. Sometimes {daß} alone also shows purpose. | La Biblia de 1912 usa {auf daß} para «a fin de que». Hoy se dice {damit}. A veces {daß} solo también indica finalidad.
+x Und Gott sah, daß es gut war. [GEN.1.10] :: E Deus viu que era bom. | And God saw that it was good. | Y Dios vio que era bueno.
+x auf daß ihr seid, wo ich bin [JHN.14.3] :: Para que estejais onde eu estou. | So that you may be where I am. | Para que estéis donde yo estoy.
+x und sind gekommen, ihn anzubeten [MAT.2.2] :: E viemos para adorá-lo. | And have come to worship him. | Y hemos venido a adorarlo.
+x Ich lerne Deutsch, um die Bibel zu lesen. :: Aprendo alemão para ler a Bíblia. | I am learning German in order to read the Bible. | Aprendo alemán para leer la Biblia.
+t Onde fica o verbo | Where the verb goes | Dónde va el verbo
+h Ligação | Link | Enlace || Exemplo | Example | Ejemplo || Verbo | Verb | Verbo
+- dass || Ich weiß, dass er kommt. || no fim | at the end | al final
+- weil || Ich bleibe, weil es regnet. || no fim | at the end | al final
+- denn || Ich bleibe, denn es regnet. || em segundo | second | en segundo
+- und || Ich bleibe, und er geht. || em segundo | second | en segundo
+? «Sei que ele vem hoje» é: | "I know that he is coming today" is: | «Sé que él viene hoy» es: :: Ich weiß, dass er heute kommt. ;; Ich weiß, dass kommt er heute. ;; Ich weiß, dass heute kommt er. :: {dass} leva o verbo conjugado para o fim da oração. | {dass} sends the conjugated verb to the end of the clause. | {dass} lleva el verbo conjugado al final de la oración.
+_ Complete com «porque»: «Ich bleibe, ___ es heute regnet» («Fico porque hoje chove»). | Fill in "because": "Ich bleibe, ___ es heute regnet" ("I am staying because it is raining today"). | Completa con «porque»: «Ich bleibe, ___ es heute regnet» («Me quedo porque hoy llueve»). :: weil :: Quatro letras; o verbo está no fim, então não é {denn}. | Four letters; the verb is at the end, so it is not {denn}. | Cuatro letras; el verbo está al final, así que no es {denn}. :: Com {denn} seria {denn es regnet heute}; o verbo no fim pede {weil}. | With {denn} it would be {denn es regnet heute}; the verb at the end calls for {weil}. | Con {denn} sería {denn es regnet heute}; el verbo al final pide {weil}.
+? «Espero te ver» é: | "I hope to see you" is: | «Espero verte» es: :: Ich hoffe, dich zu sehen. ;; Ich hoffe, dich sehen. ;; Ich hoffe, zu dich sehen. :: {zu} fica colado ao infinitivo, no fim. | {zu} stands right before the infinitive, at the end. | {zu} queda justo antes del infinitivo, al final.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: weil = porque | because | porque ;; damit = para que | so that | para que ;; dass = que | that | que ;; ob = se, na dúvida | whether | si, en la duda :: {ob} cabe depois de «não sei» e «pergunto»; {wenn} é o «se» da condição. | {ob} fits after "I do not know" and "I ask"; {wenn} is the "if" of a condition. | {ob} encaja tras «no sé» y «pregunto»; {wenn} es el «si» de la condición.
+
+# O imperativo | The imperative | El imperativo
+~ Komm! Kommt! Kommen Sie!
+@ verb
+% LUK.1.30, PHP.4.4, MAT.11.28, JHN.4.7
+<pt
+A ordem muda conforme a pessoa com quem se fala.
+
+## A um só, com du
+
+Usa-se a raiz, sem {-st} e sem pronome: {Komm!} «vem!», {Geh!} «vai!». Os verbos que trocam {e} por {i} ou {ie} mantêm a troca: {Gib!} «dá!», {Sprich!} «fala!», {Lies!} «lê!». Os que trocam {a} por {ä} não a mantêm: {Schlaf!} «dorme!». Raiz em {-t} ou {-d} leva {-e}: {Arbeite!}. Muitos outros verbos também o admitem, sobretudo na Bíblia: {Führe!} «guia!».
+
+## A vários, com ihr
+
+É a forma do presente sem o pronome: {Kommt!} «vinde!», {Gebt!} «dai!».
+
+## Ao senhor, à senhora
+
+Infinitivo mais {Sie}: {Kommen Sie!} «venha!».
+
+## A nós mesmos
+
+{Gehen wir!} «vamos!» ou {Lasst uns gehen!}.
+
+## sein
+
+{Sei still!} «fica quieto!», {Seid still!}, {Seien Sie still!}.
+
+## Proibir
+
+Basta {nicht}: {Fürchte dich nicht!} «não temas!». Os verbos que se separam soltam a partícula: {Steh auf!} «levanta-te!».
+>
+<en
+A command changes according to the person addressed.
+
+## To one person, with du
+
+Use the root, without {-st} and without a pronoun: {Komm!} "come!", {Geh!} "go!". Verbs that change {e} to {i} or {ie} keep the change: {Gib!} "give!", {Sprich!} "speak!", {Lies!} "read!". Those that change {a} to {ä} do not keep it: {Schlaf!} "sleep!". A root in {-t} or {-d} takes {-e}: {Arbeite!}. Many other verbs allow it too, above all in the Bible: {Führe!} "lead!".
+
+## To several, with ihr
+
+It is the present form without the pronoun: {Kommt!} "come!", {Gebt!} "give!".
+
+## To someone addressed politely
+
+Infinitive plus {Sie}: {Kommen Sie!} "come!".
+
+## To ourselves
+
+{Gehen wir!} "let's go!" or {Lasst uns gehen!}.
+
+## sein
+
+{Sei still!} "be quiet!", {Seid still!}, {Seien Sie still!}.
+
+## Forbidding
+
+Just add {nicht}: {Fürchte dich nicht!} "do not be afraid!". No helper like English "do" is needed. Separable verbs release the particle: {Steh auf!} "get up!".
+>
+<es
+La orden cambia según la persona con quien se habla.
+
+## A uno solo, con du
+
+Se usa la raíz, sin {-st} y sin pronombre: {Komm!} «¡ven!», {Geh!} «¡ve!». Los verbos que cambian {e} por {i} o {ie} mantienen el cambio: {Gib!} «¡da!», {Sprich!} «¡habla!», {Lies!} «¡lee!». Los que cambian {a} por {ä} no lo mantienen: {Schlaf!} «¡duerme!». La raíz en {-t} o {-d} lleva {-e}: {Arbeite!}. Muchos otros verbos también la admiten, sobre todo en la Biblia: {Führe!} «¡guía!».
+
+## A varios, con ihr
+
+Es la forma del presente sin el pronombre: {Kommt!} «¡venid!», {Gebt!} «¡dad!».
+
+## A usted, a ustedes
+
+Infinitivo más {Sie}: {Kommen Sie!} «¡venga!, ¡vengan!».
+
+## A nosotros mismos
+
+{Gehen wir!} «¡vamos!» o {Lasst uns gehen!}.
+
+## sein
+
+{Sei still!} «¡quédate quieto!», {Seid still!}, {Seien Sie still!}.
+
+## Prohibir
+
+Basta {nicht}: {Fürchte dich nicht!} «¡no temas!». Los verbos que se separan sueltan la partícula: {Steh auf!} «¡levántate!».
+>
+v sich fürchten=fürchten: temer | to be afraid | temer
+v sich freuen=freuen: alegrar-se | to rejoice | alegrarse
+v still: quieto, calado | still, quiet | quieto, callado
+v lassen: deixar | to let | dejar
+v her: para cá | here, this way | hacia acá
+v mühselig: cansado, fatigado | weary | fatigado
+v beladen: carregado | burdened | cargado
+v allewege: sempre (antigo) | always (old) | siempre (antiguo)
+v fröhlich: alegre | cheerful | alegre
+r {du}: raiz sem {-st}, com {e} para {i}: {Gib!} | {du}: root without {-st}, with {e} to {i}: {Gib!} | {du}: raíz sin {-st}, con {e} a {i}: {Gib!}
+r {ihr}: forma do presente sem o pronome: {Gebt!} | {ihr}: present form without the pronoun: {Gebt!} | {ihr}: forma del presente sin el pronombre: {Gebt!}
+r {Sie}: infinitivo + {Sie}: {Geben Sie!} | {Sie}: infinitive + {Sie}: {Geben Sie!} | {Sie}: infinitivo + {Sie}: {Geben Sie!}
+n Kommet, freuet | Kommet, freuet | Kommet, freuet :: A Bíblia de 1912 guarda um {e} no plural: {Kommet}, {Freuet euch}. Hoje se diz {Kommt}, {Freut euch}. O pronome {euch} fica porque o verbo é {sich freuen}. | The 1912 Bible keeps an {e} in the plural: {Kommet}, {Freuet euch}. Today people say {Kommt}, {Freut euch}. The pronoun {euch} stays because the verb is {sich freuen}. | La Biblia de 1912 guarda una {e} en el plural: {Kommet}, {Freuet euch}. Hoy se dice {Kommt}, {Freut euch}. El pronombre {euch} queda porque el verbo es {sich freuen}.
+x Fürchte dich nicht, Maria! [LUK.1.30] :: Não temas, Maria! | Do not be afraid, Mary! | ¡No temas, María!
+x Freuet euch in dem HERRN allewege! [PHP.4.4] :: Alegrai-vos sempre no Senhor! | Rejoice in the Lord always! | ¡Alegraos siempre en el Señor!
+x Kommet her zu mir alle, die ihr mühselig und beladen seid [MAT.11.28] :: Vinde a mim todos os que estais cansados e carregados. | Come to me, all you who are weary and burdened. | Venid a mí todos los que estáis fatigados y cargados.
+x Gib mir zu trinken! [JHN.4.7] :: Dá-me de beber! | Give me something to drink! | ¡Dame de beber!
+t O imperativo | The imperative | El imperativo
+h Verbo | Verb | Verbo || du || ihr || Sie
+- kommen || Komm! || Kommt! || Kommen Sie!
+- geben || Gib! || Gebt! || Geben Sie!
+- schlafen || Schlaf! || Schlaft! || Schlafen Sie!
+- arbeiten || Arbeite! || Arbeitet! || Arbeiten Sie!
+- sein || Sei! || Seid! || Seien Sie!
+- aufstehen || Steh auf! || Steht auf! || Stehen Sie auf!
+? Qual frase se diz a um só amigo? | Which sentence is said to a single friend? | ¿Qué frase se dice a un solo amigo? :: Gib mir Brot! ;; Gebt mir Brot! ;; Geben Sie mir Brot! :: {Gib} é a forma de {du}; {Gebt} fala a vários; {Geben Sie} é formal. | {Gib} is the {du} form; {Gebt} speaks to several; {Geben Sie} is polite. | {Gib} es la forma de {du}; {Gebt} habla a varios; {Geben Sie} es formal.
+_ Diga a várias crianças, com {sein}: «___ fröhlich!» («Alegrai-vos», ao pé da letra «sede alegres»). | Say to several children, with {sein}: "___ fröhlich!" ("Be cheerful!"). | Di a varios niños, con {sein}: «___ fröhlich!» («¡Estad alegres!»). :: Seid :: É igual à forma do presente com {ihr}. | It is the same as the present form with {ihr}. | Es igual a la forma del presente con {ihr}. :: Com {ihr}, o imperativo é o presente sem pronome. | With {ihr} the imperative is the present without the pronoun. | Con {ihr}, el imperativo es el presente sin pronombre.
+? «Fürchte dich nicht!» se dirige a: | "Fürchte dich nicht!" is addressed to: | «Fürchte dich nicht!» se dirige a: :: uma pessoa, com {du} | one person, with {du} | una persona, con {du} ;; várias pessoas, com {ihr} | several people, with {ihr} | varias personas, con {ihr} ;; alguém tratado por {Sie} | someone addressed as {Sie} | alguien tratado de {Sie} :: O pronome {dich} é o de {du}. A vários seria {Fürchtet euch nicht!} | The pronoun {dich} belongs to {du}. To several it would be {Fürchtet euch nicht!} | El pronombre {dich} es el de {du}. A varios sería {Fürchtet euch nicht!}
+& Ligue a ordem a quem a ouve. | Match the command with who hears it. | Une la orden con quien la oye. :: Geh! = um amigo | one friend | un amigo ;; Geht! = vários amigos | several friends | varios amigos ;; Gehen Sie! = tratamento formal | polite address | trato formal ;; Gehen wir! = nós | all of us, me included | nosotros :: Só as formas com {Sie} e {wir} levam pronome. | Only the forms with {Sie} and {wir} carry a pronoun. | Solo las formas con {Sie} y {wir} llevan pronombre.
+
+# O que seria: o Konjunktiv II | What would be: the Konjunktiv II | Lo que sería: el Konjunktiv II
+~ ich wäre, ich hätte, ich würde kommen
+@ verb
+% JHN.11.21, JHN.4.10, 1CO.13.2
+<pt
+O {Konjunktiv II} fala do que não é real: hipóteses, desejos e pedidos gentis.
+
+## As formas mais usadas
+
+Parte-se do passado e põe-se trema: {ich war} dá {ich wäre} «eu seria, eu fosse»; {ich hatte} dá {ich hätte} «eu teria, eu tivesse»; {ich konnte} dá {ich könnte} «eu poderia, eu pudesse». Para os outros verbos usa-se em geral {würde} com infinitivo: {ich würde kommen} «eu viria».
+
+## A condição
+
+{Wenn ich Zeit hätte, würde ich kommen} «se eu tivesse tempo, viria». As duas partes ficam nesta forma. Sem {wenn}, o verbo vai para a frente: {Hätte ich Zeit, würde ich kommen}.
+
+## O que não aconteceu
+
+{hätte} ou {wäre} mais particípio: {Wenn du hier gewesen wärst, wäre er nicht gestorben} «se tivesses estado aqui, ele não teria morrido».
+
+## Gentileza
+
+{Ich hätte gern Wasser} «eu queria água». {Könnten Sie mir helfen?} «o senhor poderia me ajudar?»
+
+## Formas literárias
+
+Textos cuidados usam também {er gäbe} «ele daria», {er käme} «ele viria», sem {würde}.
+>
+<en
+The {Konjunktiv II} speaks of what is not real: hypotheses, wishes and polite requests.
+
+## The most used forms
+
+Start from the past and add the dots: {ich war} gives {ich wäre} "I would be, I were"; {ich hatte} gives {ich hätte} "I would have, I had"; {ich konnte} gives {ich könnte} "I could". For other verbs people generally use {würde} with the infinitive: {ich würde kommen} "I would come".
+
+## The condition
+
+{Wenn ich Zeit hätte, würde ich kommen} "if I had time, I would come". Both parts take this form. Without {wenn}, the verb moves to the front: {Hätte ich Zeit, würde ich kommen}.
+
+## What did not happen
+
+{hätte} or {wäre} plus participle: {Wenn du hier gewesen wärst, wäre er nicht gestorben} "if you had been here, he would not have died".
+
+## Politeness
+
+{Ich hätte gern Wasser} "I would like some water". {Könnten Sie mir helfen?} "could you help me?"
+
+## Literary forms
+
+Careful texts also use {er gäbe} "he would give", {er käme} "he would come", without {würde}.
+>
+<es
+El {Konjunktiv II} habla de lo que no es real: hipótesis, deseos y peticiones amables.
+
+## Las formas más usadas
+
+Se parte del pasado y se pone diéresis: {ich war} da {ich wäre} «yo sería, yo fuera»; {ich hatte} da {ich hätte} «yo tendría, yo tuviera»; {ich konnte} da {ich könnte} «yo podría, yo pudiera». Para los otros verbos se usa en general {würde} con infinitivo: {ich würde kommen} «yo vendría».
+
+## La condición
+
+{Wenn ich Zeit hätte, würde ich kommen} «si yo tuviera tiempo, vendría». Las dos partes van en esta forma. Sin {wenn}, el verbo pasa delante: {Hätte ich Zeit, würde ich kommen}.
+
+## Lo que no ocurrió
+
+{hätte} o {wäre} más participio: {Wenn du hier gewesen wärst, wäre er nicht gestorben} «si hubieras estado aquí, él no habría muerto».
+
+## Amabilidad
+
+{Ich hätte gern Wasser} «quisiera agua». {Könnten Sie mir helfen?} «¿podría usted ayudarme?»
+
+## Formas literarias
+
+Los textos cuidados usan también {er gäbe} «él daría», {er käme} «él vendría», sin {würde}.
+>
+v wäre=sein: seria, fosse | would be, were | sería, fuera
+v hätte=haben: teria, tivesse | would have, had | tendría, tuviera
+v würde=werden: auxiliar do condicional | would | auxiliar del condicional
+v könnte=können: poderia | could | podría
+v gäbe=geben: daria | would give | daría
+v der Diener=Diener: servo | servant | siervo
+v kämpfen: lutar | to fight | luchar
+v krank: doente | sick | enfermo
+v die Gabe=Gabe: dom, presente | gift | don, regalo
+r {war} dá {wäre}, {hatte} dá {hätte}, {konnte} dá {könnte}. | {war} gives {wäre}, {hatte} gives {hätte}, {konnte} gives {könnte}. | {war} da {wäre}, {hatte} da {hätte}, {konnte} da {könnte}.
+r Outros verbos: {würde} + infinitivo no fim. | Other verbs: {würde} + infinitive at the end. | Otros verbos: {würde} + infinitivo al final.
+r Condição irreal: as duas partes no {Konjunktiv II}. | Unreal condition: both parts in the {Konjunktiv II}. | Condición irreal: las dos partes en {Konjunktiv II}.
+n Konjunktiv I | Konjunktiv I | Konjunktiv I :: Há outra forma, tirada do infinitivo: {er komme}, {er sei}, {er habe}. Ela conta o que outro disse e exprime desejo solene: {Friede sei mit euch!} «paz seja convosco!» (João 20:26). Em 1 Coríntios 13:2, {der Liebe} é um genitivo antigo; hoje se diria {hätte die Liebe nicht}. | There is another form, taken from the infinitive: {er komme}, {er sei}, {er habe}. It reports what someone said and expresses a solemn wish: {Friede sei mit euch!} "peace be with you!" (John 20:26). In 1 Corinthians 13:2 {der Liebe} is an old genitive; today one would say {hätte die Liebe nicht}. | Hay otra forma, sacada del infinitivo: {er komme}, {er sei}, {er habe}. Cuenta lo que otro dijo y expresa un deseo solemne: {Friede sei mit euch!} «¡paz sea con vosotros!» (Juan 20:26). En 1 Corintios 13:2, {der Liebe} es un genitivo antiguo; hoy se diría {hätte die Liebe nicht}.
+x HERR, wärest du hier gewesen, mein Bruder wäre nicht gestorben! [JHN.11.21] :: Senhor, se tivesses estado aqui, meu irmão não teria morrido! | Lord, if you had been here, my brother would not have died! | ¡Señor, si hubieras estado aquí, mi hermano no habría muerto!
+x und er gäbe dir lebendiges Wasser [JHN.4.10] :: E ele te daria água viva. | And he would give you living water. | Y él te daría agua viva.
+x und hätte der Liebe nicht, so wäre ich nichts [1CO.13.2] :: E não tivesse amor, eu nada seria. | And had not love, I would be nothing. | Y no tuviera amor, nada sería.
+x Wenn ich krank wäre, würde ich schlafen. :: Se eu estivesse doente, dormiria. | If I were sick, I would sleep. | Si estuviera enfermo, dormiría.
+t Do passado ao Konjunktiv II | From the past to the Konjunktiv II | Del pasado al Konjunktiv II
+h Verbo | Verb | Verbo || Passado | Past | Pasado || ich, er || du || wir, sie
+- sein || war || wäre || wärst || wären
+- haben || hatte || hätte || hättest || hätten
+- werden || wurde || würde || würdest || würden
+- können || konnte || könnte || könntest || könnten
+? «Se eu tivesse tempo, viria» é: | "If I had time, I would come" is: | «Si yo tuviera tiempo, vendría» es: :: Wenn ich Zeit hätte, würde ich kommen. ;; Wenn ich Zeit hatte, würde ich kommen. ;; Wenn ich hätte Zeit, würde ich kommen. :: O trema separa o irreal {hätte} do passado {hatte}, e {wenn} leva o verbo ao fim. | The dots separate unreal {hätte} from past {hatte}, and {wenn} sends the verb to the end. | La diéresis separa el irreal {hätte} del pasado {hatte}, y {wenn} lleva el verbo al final.
+_ Complete com {sein}: «Wenn ich ein König ___, würde ich dir helfen» («Se eu fosse rei, te ajudaria»). | Fill in with {sein}: "Wenn ich ein König ___, würde ich dir helfen" ("If I were a king, I would help you"). | Completa con {sein}: «Wenn ich ein König ___, würde ich dir helfen» («Si yo fuera rey, te ayudaría»). :: wäre :: Passado de {sein} com trema e {-e}. | The past of {sein} with dots and {-e}. | Pasado de {sein} con diéresis y {-e}. :: É uma hipótese: {war} vira {wäre}. | It is a hypothesis: {war} becomes {wäre}. | Es una hipótesis: {war} pasa a {wäre}.
+? Qual é um pedido gentil? | Which one is a polite request? | ¿Cuál es una petición amable? :: Ich hätte gern Wasser. ;; Ich hatte Wasser. ;; Ich habe Wasser. :: {hätte gern} é o modo comum de pedir com gentileza; os outros apenas contam um fato. | {hätte gern} is a common way of asking politely; the others just state a fact. | {hätte gern} es el modo común de pedir con amabilidad; los otros solo cuentan un hecho.
+& Ligue o real ao irreal. | Match the real with the unreal. | Une lo real con lo irreal. :: ich bin = ich wäre ;; ich habe = ich hätte ;; ich kann = ich könnte ;; ich komme = ich würde kommen :: Os três primeiros têm forma própria de uso diário; {kommen} se serve de {würde}. | The first three have their own everyday form; {kommen} makes use of {würde}. | Los tres primeros tienen forma propia de uso diario; {kommen} se sirve de {würde}.

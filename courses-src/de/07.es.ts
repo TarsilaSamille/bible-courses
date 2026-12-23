@@ -2,168 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
-  title: T('El género de los sustantivos'),
-  subtitle: T('reglas, pares y excepciones'),
+  title: T('Descubrir el género'),
+  subtitle: T('die Freiheit, der Frühling, das Zeugnis'),
   section: T('Los sustantivos'),
-  body: C(`El género del sustantivo alemán es gramatical, no natural. No hay correspondencia entre el género y el sexo del referente: die Sonne es femenino y el sol es masculino en portugués; die Mutter es femenino, y la boca de un río (der Mund) también es masculino. No hay, por tanto, camino seguro para deducir el género por la lógica del significado.
+  bibleRef: ['JHN.11.25', 'GEN.1.5'],
+  body: C(`El género se aprende con cada nombre, pero el final de la palabra y el sentido ayudan bastante.
 
-Existen, sin embargo, regularidades fuertes. El masculino abarca a las personas y los animales de sexo masculino (der Mann, der Hund, der Hahn), los días, meses y estaciones (der Montag, der Mai, der Herbst), las bebidas alcohólicas (der Wein, der Sekt, der Schnaps) y los sustantivos terminados en -er que designan hombres (der Lehrer, der Maler).
+## Femeninos
 
-El femenino es la mayor clase y agrupa un conjunto amplio de terminaciones: -ung, -heit, -keit, -schaft, -ei, -ie, -tät, -ik, -ur y -in (la mujer que lo ejerce: die Königin, die Ärztin). Reciben también el femenino los nombres de mujer (die Frau, die Schwester) y los sustantivos terminados en -e que designan cosas sin vida: die Straße, die Farbe, die Größe, die Butter.
+Son femeninos los nombres en {-ung}, {-heit}, {-keit} y {-schaft}: {die Auferstehung} «la resurrección», {die Freiheit} «la libertad», {die Barmherzigkeit} «la misericordia», {die Freundschaft} «la amistad». Muchos nombres en {-e} también: {die Liebe}, {die Stimme} «la voz».
 
-El neutro reúne los infinitivos y adjetivos nominalizados (das Essen, das Gute), los sustantivos colectivos de personas (das Volk), los nombres de idiomas y continentes (das Deutsch, das Europa) y los sustantivos con prefijo ge-, be-, ver-, er-, ent-, emp-, zer- o de origen griego/latino (das Getränk, das Problem, das Studium).
+## Masculinos
 
-Atención a dos excepciones frecuentes. Los diminutivos en -chen y -lein son siempre neutros: das Mädchen, das Bärchen; pero forman el plural en -chen, sin nasal: die Mädchen. Y los pares: siempre que exista un par masculino y femenino, apréndelos juntos — der Vater y die Mutter, der Sohn y die Tochter —, porque uno arrastra al otro en la memoria.`),
+Son masculinos los días, los meses y las estaciones: {der Sonntag}, {der Mai}, {der Frühling} «la primavera». También quien hace algo, en {-er}: {der Hörer} «el oyente».
+
+## Neutros
+
+Son neutros los nombres en {-chen} y {-lein} y los verbos usados como nombre: {leben} «vivir» da {das Leben} «la vida». Muchos nombres con {Ge-} al comienzo también: {das Gebet} «la oración».
+
+## Excepciones comunes
+
+{der Name} «el nombre» y {der Glaube} «la fe» son masculinos; {das Auge} «el ojo» y {das Ende} «el fin» son neutros, a pesar de la {-e}. Los nombres en {-nis} se dividen: {die Finsternis} «las tinieblas», {das Zeugnis} «el testimonio».`),
   vocab: [
-    V('der Mann', 'Mann', 'el hombre (masculino)'),
-    V('die Frau', 'Frau', 'la mujer, la esposa (femenino)'),
-    V('der Vater', 'Vater', 'el padre (masculino)'),
-    V('die Mutter', 'Mutter', 'la madre (femenino)'),
-    V('der Sohn', 'Sohn', 'el hijo (masculino)'),
-    V('die Tochter', 'Tochter', 'la hija (femenino)'),
-    V('die Sonne', 'Sonne', 'el sol (femenino, contra lo esperado)'),
-    V('die Größe', 'Größe', 'el tamaño (femenino en -e)'),
-    V('die Übung', 'Übung', 'el ejercicio (femenino en -ung)'),
-    V('die Freiheit', 'Freiheit', 'la libertad (femenino en -heit)'),
-    V('die Universität', 'Universität', 'la universidad (femenino en -ität)'),
-    V('die Königin', 'Königin', 'la reina (femenino en -in)'),
-    V('das Mädchen', 'Mädchen', 'la niña (neutro en -chen)'),
-    V('das Getränk', 'Getränk', 'la bebida (neutro en ge-)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál de estos sustantivos es femenino?'),
-    options: [T('das Problem'), T('die Forschung'), T('der Frühling'), T('das Bauernhaus')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Da el género de «Lehrer»: ___ Lehrer'),
-      answer: 'der',
-      hint: T('Terminación -er que designa a un hombre.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Da el género de «Sonntag»: ___ Sonntag'),
-      answer: 'der',
-      hint: T('Todos los días de la semana masculinos.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál es el género de «das Verstehen»?'),
-      options: [T('femenino'), T('masculino'), T('neutro'), T('varía con el referente')],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el sustantivo con su género.'),
-      pairs: [
-        { a: T('die Forschung'), b: T('femenino (-ung)') },
-        { a: T('das Studium'), b: T('neutro (-um)') },
-        { a: T('der Bauer'), b: T('masculino (-er)') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('die Auferstehung', 'Auferstehung', 'resurrección'),
+    V('die Freiheit', 'Freiheit', 'libertad'),
+    V('die Barmherzigkeit', 'Barmherzigkeit', 'misericordia'),
+    V('die Stimme', 'Stimme', 'voz'),
+    V('der Frühling', 'Frühling', 'primavera'),
+    V('das Gebet', 'Gebet', 'oración'),
+    V('das Zeugnis', 'Zeugnis', 'testimonio'),
+    V('das Auge', 'Auge', 'ojo'),
+    V('das Ende', 'Ende', 'fin'),
+    V('der See', 'See', 'lago'),
+    V('die See', 'See', 'mar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Los sustantivos de profesión masculino y femenino forman un par regular: der Arzt / die Ärztin, der Student / die Studentin.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Los diminutivos en -chen y -lein son neutros y forman el plural sin cambio: das Mädchen, die Mädchen; das Bärchen, die Bärchen.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Los idiomas y los continentes son neutros: das Deutsch, das Englisch, das Europa, das Afrika.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Los nombres de ciudades y países son neutros cuando aparecen con artículo: das Berlin, das Deutschland, das Bayern; sin artículo no cambia nada: in Berlin, in Deutschland.',
-      ),
-    },
+    { n: '1', text: T('{-ung}, {-heit}, {-keit}, {-schaft}: femenino.') },
+    { n: '2', text: T('Días, meses y estaciones: masculino.') },
+    { n: '3', text: T('Verbo usado como nombre: neutro, con mayúscula: {das Leben}.') },
   ],
   notes: [
-    {
-      label: T('Regla mnemotécnica del género'),
-      text: T(
-        'Ninguna lista de reglas sustituye al vocabulario. La práctica eficiente es siempre la misma: anota el artículo junto al sustantivo, memoriza el plural y marca el género con un color. Quien escribe el género al lado, aunque sea mal, lo corrige en tres repeticiones; quien no lo escribe lo memoriza mal durante años.',
-      ),
-    },
-    {
-      label: T('El origen del género'),
-      text: T(
-        'Los tres géneros heredaron el sistema del griego antiguo, que clasifica lo que tiene movimiento (masculino) y lo que es inerte (neutro), con el femenino como categoría de lo vivo y de la pareja. Por eso die Sonne es femenino: la palabra latina sōl se clasificó con las demás cosas luminosas, y no con el sol macho griego hēlios.',
-      ),
-    },
+    { label: T('El artículo cambia el sentido'), text: T('Hay pares en que solo el género separa dos sentidos: {der See} «el lago», {die See} «el mar»; {der Leiter} «el líder», {die Leiter} «la escalera de mano».') },
   ],
   examples: [
-    { text: 'Die Sonne scheint.', gloss: T('El sol brilla (die = femenino, contra lo esperado).') },
-    {
-      text: 'Der Vater und die Mutter kommen.',
-      gloss: T('El padre y la madre vienen (par aprendible).'),
-    },
-    { text: 'Sie ist Ärztin.', gloss: T('Ella es médica (femenino de Arzt en -in).') },
-    {
-      text: 'Das Mädchen spielt mit dem Hund.',
-      gloss: T('La niña juega con el perro (diminutivo neutro).'),
-    },
-    {
-      text: 'Die Mädchen spielen im Garten.',
-      gloss: T('Las niñas juegan en el jardín (plural sin nasal).'),
-    },
-    {
-      text: 'Er studiert in Berlin.',
-      gloss: T('Estudia en Berlín (ciudad neutra, sin artículo).'),
-    },
-    {
-      text: 'Die Größe des Hauses ist beträchtlich.',
-      gloss: T('El tamaño de la casa es considerable (femenino en -e).'),
-    },
-    { text: 'Das Getränk ist kalt.', gloss: T('La bebida está fría (neutro con ge-).') },
+    { text: 'Ich bin die Auferstehung und das Leben.', gloss: T('Yo soy la resurrección y la vida.') },
+    { text: 'und nannte das Licht Tag und die Finsternis Nacht', gloss: T('Y llamó a la luz «día» y a las tinieblas «noche».') },
+    { text: 'Der Frühling ist schön.', gloss: T('La primavera es bonita.') },
   ],
   tables: [
-    {
-      caption: T('Pistas de género por terminación'),
-      head: ['Terminação', 'Gênero', 'Exemplos'],
-      rows: [
-        [
-          '-ung, -heit, -keit, -schaft, -ei, -ie, -tät, -ik, -ur',
-          'feminino',
-          'die Übung, die Freiheit, die Nation',
-        ],
-        ['-in (profissão feminina)', 'feminino', 'die Ärztin, die Lehrerin'],
-        ['-e (objeto sem vida)', 'feminino', 'die Straße, die Farbe'],
-        ['-chen, -lein (diminutivo)', 'neutro', 'das Mädchen, das Bärchen'],
-        ['-er (homem)', 'masculino', 'der Lehrer, der Bauer'],
-        ['-ling, -ig, -ich', 'masculino', 'der Frühling, der König'],
-        ['-ismus, -um, -ment, -tion, -ität', 'neutro', 'das Christentum, das Studium'],
-        ['ge-, be-, ver-, er-, ent-, emp-, zer-', 'em geral neutro', 'das Getränk, das Gebäude'],
-        ['-chen / -lein: plural', 'sem nasal', 'die Mädchen, die Tassen'],
-      ],
-    },
-    {
-      caption: T('Pares aprendibles'),
-      head: ['Masculino', 'Feminino', 'Gloss'],
-      rows: [
-        ['der Vater', 'die Mutter', 'pai / mãe'],
-        ['der Sohn', 'die Tochter', 'filho / filha'],
-        ['der Bruder', 'die Schwester', 'irmão / irmã'],
-        ['der Hahn', 'die Henne', 'galo / galinha'],
-        ['der Stier', 'die Kuh', 'touro / vaca'],
-        ['der Hengst', 'die Stute', 'cavalo / égua'],
-        ['der Junggeselle', 'die Junggesellin', 'solteiro / solteira'],
-        ['der Poet', 'die Dichterin', 'poeta / poetisa'],
-      ],
-    },
+    { caption: T('Pistas de género'), head: [T('Pista'), T('Género'), T('Ejemplo')], rows: [['-ung', T('femenino'), 'die Auferstehung'], ['-heit, -keit', T('femenino'), 'die Freiheit'], ['-schaft', T('femenino'), 'die Freundschaft'], [T('días, meses, estaciones'), T('masculino'), 'der Frühling'], ['-chen, -lein', T('neutro'), 'das Mädchen'], [T('verbo como nombre'), T('neutro'), 'das Leben']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué artículo lleva {Hoffnung}?'), options: [T('der'), T('die'), T('das')], answer: 1, explanation: T('Termina en {-ung}, y esos nombres son femeninos.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Pon el artículo definido: «Gott gibt uns ___ Freiheit» («Dios nos da la libertad»).'), answer: 'die', hint: T('Mira el final {-heit}.'), explanation: T('{-heit} es femenino, y el objeto directo femenino usa la misma forma que el sujeto.') },
+    { kind: 'choose', prompt: T('¿Cuál de estos nombres en {-e} es masculino?'), options: [T('Stimme'), T('Glaube'), T('Liebe')], answer: 1, explanation: T('{der Glaube} es una excepción; {die Stimme} y {die Liebe} siguen la tendencia.') },
+    { kind: 'match', prompt: T('Une el nombre con su sentido.'), pairs: [{ a: 'der See', b: T('lago') }, { a: 'die See', b: T('mar') }, { a: 'der Leiter', b: T('líder') }, { a: 'die Leiter', b: T('escalera de mano') }], answer: [0, 1, 2, 3], explanation: T('La escritura es igual; solo el artículo separa los sentidos.') },
   ],
 };

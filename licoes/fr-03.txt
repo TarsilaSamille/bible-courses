@@ -1,0 +1,896 @@
+# O imperativo | The imperative | El imperativo
+~ Viens! Soyez patients! Ne crains point!
+@ verbo
+% JHN.5.8, ROM.12.12, JHN.20.17, LUK.15.23
+<pt
+O imperativo dá ordem, conselho ou faz um pedido. Tem três pessoas: {tu}, {nous} e {vous}, e o pronome não se diz.
+
+## A forma
+
+É a do presente: {finis!} «termina!», {finissons!} «terminemos!», {finissez!} «terminai!, terminem!».
+
+Nos verbos em {-er}, a forma de {tu} perde o {-s}: {tu parles}, mas {parle!}. O mesmo com {aller}: {va!} «vai!».
+
+## Quatro irregulares
+
+{être}: {sois}, {soyons}, {soyez}. {avoir}: {aie}, {ayons}, {ayez}. {savoir}: {sache}, {sachons}, {sachez}. {vouloir}: {veuillez} «queira, por favor».
+
+## Com pronome
+
+Na ordem afirmativa, o pronome vem depois, com hífen: {suis-le!} «segue-o!», {donne-nous} «dá-nos». {me} e {te} viram {moi} e {toi}: {suis-moi!} «segue-me!», {lève-toi!} «levanta-te!».
+
+## A proibição
+
+{ne} … {pas} cerca o verbo, e o pronome volta para a frente: {ne parle pas!} «não fales!», {ne me touche pas!} «não me toques!».
+>
+<en
+The imperative gives an order or advice, or makes a request. It has three persons, {tu}, {nous} and {vous}, and the pronoun is not said.
+
+## The form
+
+It is that of the present: {finis!} "finish!", {finissons!} "let us finish!", {finissez!} "finish!" to several people.
+
+In {-er} verbs, the {tu} form loses its {-s}: {tu parles}, but {parle!}. The same with {aller}: {va!} "go!".
+
+## Four irregular ones
+
+{être}: {sois}, {soyons}, {soyez}. {avoir}: {aie}, {ayons}, {ayez}. {savoir}: {sache}, {sachons}, {sachez}. {vouloir}: {veuillez} "please, be so kind as to".
+
+## With a pronoun
+
+In a positive command the pronoun comes after, with a hyphen: {suis-le!} "follow him!", {donne-nous} "give us". {me} and {te} become {moi} and {toi}: {suis-moi!} "follow me!", {lève-toi!} "get up!".
+
+## Forbidding
+
+{ne} … {pas} surrounds the verb, and the pronoun goes back in front: {ne parle pas!} "do not speak!", {ne me touche pas!} "do not touch me!".
+>
+<es
+El imperativo da una orden, un consejo o hace una petición. Tiene tres personas: {tu}, {nous} y {vous}, y el pronombre no se dice.
+
+## La forma
+
+Es la del presente: {finis!} «¡termina!», {finissons!} «¡terminemos!», {finissez!} «¡terminad!, ¡terminen!».
+
+En los verbos en {-er}, la forma de {tu} pierde la {-s}: {tu parles}, pero {parle!}. Lo mismo con {aller}: {va!} «¡ve!».
+
+## Cuatro irregulares
+
+{être}: {sois}, {soyons}, {soyez}. {avoir}: {aie}, {ayons}, {ayez}. {savoir}: {sache}, {sachons}, {sachez}. {vouloir}: {veuillez} «tenga la bondad de».
+
+## Con pronombre
+
+En la orden afirmativa, el pronombre va después, con guion: {suis-le!} «¡síguelo!», {donne-nous} «danos». {me} y {te} pasan a {moi} y {toi}: {suis-moi!} «¡sígueme!», {lève-toi!} «¡levántate!».
+
+## La prohibición
+
+{ne} … {pas} rodea el verbo, y el pronombre vuelve delante: {ne parle pas!} «¡no hables!», {ne me touche pas!} «¡no me toques!».
+>
+v toucher: tocar | to touch | tocar
+v craindre: temer | to fear | temer
+v marcher: andar | to walk | andar
+v manger: comer | to eat | comer
+v se réjouir=réjouir: alegrar-se | to rejoice | alegrarse
+v lit: cama, leito | bed | cama, lecho
+v patient: paciente | patient | paciente
+v écouter: escutar | to listen to | escuchar
+v ouvrir: abrir | to open | abrir
+v prière: oração | prayer | oración
+r Presente sem pronome; {-er} e {aller} perdem o {-s} de {tu}. | Present without the pronoun; {-er} and {aller} lose the {-s} of {tu}. | Presente sin pronombre; {-er} y {aller} pierden la {-s} de {tu}.
+r Ordem afirmativa: verbo + hífen + pronome. | Positive command: verb + hyphen + pronoun. | Orden afirmativa: verbo + guion + pronombre.
+r Proibição: {ne} + pronome + verbo + {pas}. | Forbidding: {ne} + pronoun + verb + {pas}. | Prohibición: {ne} + pronombre + verbo + {pas}.
+n O s que volta | The s that comes back | La s que vuelve :: Antes de {y} «ali» e {en} «disso», a forma de {tu} recupera o {-s}, para facilitar a ligação: {va!}, mas {vas-y!} «vai lá!». | Before {y} "there" and {en} "of it", the {tu} form gets its {-s} back, to make the linking easy: {va!}, but {vas-y!} "go there!". | Ante {y} «allí» y {en} «de eso», la forma de {tu} recupera la {-s}, para facilitar el enlace: {va!}, pero {vas-y!} «¡ve allí!».
+x prends ton lit, et marche [JHN.5.8] :: Toma o teu leito e anda. | Take your bed and walk. | Toma tu lecho y anda.
+x Soyez patients dans l’affliction [ROM.12.12] :: Sede pacientes na aflição. | Be patient in affliction. | Sed pacientes en la aflicción.
+x Ne me touche pas [JHN.20.17] :: Não me toques. | Do not touch me. | No me toques.
+x Mangeons et réjouissons-nous [LUK.15.23] :: Comamos e alegremo-nos. | Let us eat and rejoice. | Comamos y alegrémonos.
+t Imperativo | Imperative | Imperativo
+h Verbo | Verb | Verbo || tu || nous || vous
+- parler || parle || parlons || parlez
+- finir || finis || finissons || finissez
+- venir || viens || venons || venez
+- aller || va || allons || allez
+- faire || fais || faisons || faites
+- être || sois || soyons || soyez
+- avoir || aie || ayons || ayez
+? «Fala!», para uma pessoa a quem se diz {tu}, é: | "Speak!", to someone you call {tu}, is: | «¡Habla!», a alguien a quien se dice {tu}, es: :: Parle! ;; Parles! ;; Parlez! :: Nos verbos em {-er}, a forma de {tu} perde o {-s} no imperativo. | In {-er} verbs, the {tu} form loses its {-s} in the imperative. | En los verbos en {-er}, la forma de {tu} pierde la {-s} en imperativo.
+_ Complete: «___ patients!» (être, para várias pessoas). | Fill in: "___ patients!" (être, to several people). | Completa: «___ patients!» (être, a varias personas). :: soyez :: É irregular; «nós» é {soyons}. | It is irregular; "we" is {soyons}. | Es irregular; «nosotros» es {soyons}. :: {être} não usa {êtes} no imperativo, mas {soyez}. | {être} does not use {êtes} in the imperative, but {soyez}. | {être} no usa {êtes} en imperativo, sino {soyez}.
+? «Não me sigas!» é: | "Do not follow me!" is: | «¡No me sigas!» es: :: Ne me suis pas! ;; Ne suis-moi pas! ;; Ne suis pas me! :: Na proibição, o pronome vem antes do verbo e fica {me}. | When forbidding, the pronoun comes before the verb and stays {me}. | En la prohibición, el pronombre va antes del verbo y queda {me}.
+& Ligue a ordem ao sentido. | Match the command with its meaning. | Une la orden con su sentido. :: viens = vem | come | ven ;; va = vai | go | ve ;; dis = dize | say | di ;; fais = faze | do | haz :: São formas de {tu}, iguais às do presente, salvo {va}, que perde o {-s}. | These are {tu} forms, the same as in the present, except {va}, which loses its {-s}. | Son formas de {tu}, iguales a las del presente, salvo {va}, que pierde la {-s}.
+
+# O subjuntivo | The subjunctive | El subjuntivo
+~ que ton règne vienne; il faut que je fasse
+@ verbo
+% MAT.6.10, JHN.10.10, JHN.9.4, JHN.15.11
+<pt
+O subjuntivo apresenta a ação como desejada, necessária ou incerta. Vem quase sempre depois de {que}.
+
+## A forma
+
+Pega-se a forma de {ils} no presente, tira-se {-ent} e põe-se {-e}, {-es}, {-e}, {-ions}, {-iez}, {-ent}: {ils finissent}, {que je finisse}. Em {parler}, o singular fica igual ao presente: {que je parle}.
+
+{venir} tem duas raízes: {que je vienne}, {que nous venions}.
+
+## Irregulares
+
+{être}: {qu’il soit}. {avoir}: {qu’il ait}. {aller}: {qu’il aille}. {faire}: {qu’il fasse}. {pouvoir}: {qu’il puisse}. {savoir}: {qu’il sache}.
+
+## Quando se usa
+
+Necessidade: {il faut que} «é preciso que». Vontade: {je veux que}. Finalidade: {afin que}, {pour que} «para que». Também {avant que} «antes que» e {bien que} «embora».
+
+Sozinho com {que}, exprime um desejo: {que ton règne vienne} «venha o teu reino».
+
+## Quando não se usa
+
+{je crois que} e {j’espère que} afirmativos levam indicativo: {j’espère qu’il viendra} «espero que ele venha». Em português, «espero que» pede subjuntivo.
+>
+<en
+The subjunctive presents the action as wished for, necessary or uncertain. It nearly always comes after {que}. English has only traces of it, as in "thy kingdom come".
+
+## The form
+
+Take the {ils} form of the present, remove {-ent} and add {-e}, {-es}, {-e}, {-ions}, {-iez}, {-ent}: {ils finissent}, {que je finisse}. In {parler}, the singular is the same as the present: {que je parle}.
+
+{venir} has two roots: {que je vienne}, {que nous venions}.
+
+## Irregular ones
+
+{être}: {qu’il soit}. {avoir}: {qu’il ait}. {aller}: {qu’il aille}. {faire}: {qu’il fasse}. {pouvoir}: {qu’il puisse}. {savoir}: {qu’il sache}.
+
+## When to use it
+
+Necessity: {il faut que} "it is necessary that". Will: {je veux que}. Purpose: {afin que}, {pour que} "so that". Also {avant que} "before" and {bien que} "although".
+
+Alone with {que}, it expresses a wish: {que ton règne vienne} "may your kingdom come".
+
+## When not to use it
+
+Positive {je crois que} and {j’espère que} take the indicative, the ordinary form of the verb: {j’espère qu’il viendra} "I hope he will come".
+>
+<es
+El subjuntivo presenta la acción como deseada, necesaria o incierta. Va casi siempre después de {que}.
+
+## La forma
+
+Se toma la forma de {ils} en presente, se quita {-ent} y se pone {-e}, {-es}, {-e}, {-ions}, {-iez}, {-ent}: {ils finissent}, {que je finisse}. En {parler}, el singular queda igual que el presente: {que je parle}.
+
+{venir} tiene dos raíces: {que je vienne}, {que nous venions}.
+
+## Irregulares
+
+{être}: {qu’il soit}. {avoir}: {qu’il ait}. {aller}: {qu’il aille}. {faire}: {qu’il fasse}. {pouvoir}: {qu’il puisse}. {savoir}: {qu’il sache}.
+
+## Cuándo se usa
+
+Necesidad: {il faut que} «es necesario que». Voluntad: {je veux que}. Finalidad: {afin que}, {pour que} «para que». También {avant que} «antes de que» y {bien que} «aunque».
+
+Solo con {que}, expresa un deseo: {que ton règne vienne} «venga tu reino».
+
+## Cuándo no se usa
+
+{je crois que} y {j’espère que} afirmativos llevan indicativo: {j’espère qu’il viendra} «espero que venga». En español, «espero que» pide subjuntivo.
+>
+v il faut=falloir: é preciso | it is necessary | hay que, es necesario
+v afin que: para que, a fim de que | so that | para que, a fin de que
+v pour que: para que | so that | para que
+v avant que: antes que | before | antes de que
+v bien que: embora | although | aunque
+v volonté: vontade | will | voluntad
+v joie: alegria | joy | alegría
+v abondance: abundância | abundance | abundancia
+v sauver: salvar | to save | salvar
+v parfait: perfeito | perfect | perfecto
+r Forma de {ils} sem {-ent} + {-e}, {-es}, {-e}, {-ions}, {-iez}, {-ent}. | {ils} form without {-ent} + {-e}, {-es}, {-e}, {-ions}, {-iez}, {-ent}. | Forma de {ils} sin {-ent} + {-e}, {-es}, {-e}, {-ions}, {-iez}, {-ent}.
+r {il faut que}, {vouloir que}, {afin que}, {avant que}, {bien que} + subjuntivo. | {il faut que}, {vouloir que}, {afin que}, {avant que}, {bien que} + subjunctive. | {il faut que}, {vouloir que}, {afin que}, {avant que}, {bien que} + subjuntivo.
+r {je crois que} e {j’espère que} + indicativo. | {je crois que} and {j’espère que} + indicative. | {je crois que} y {j’espère que} + indicativo.
+n Formas que só se leem | Forms you will only read | Formas que solo se leen :: João 1.7 diz {afin que tous crussent par lui} «para que todos cressem por meio dele». {crussent} é um subjuntivo passado, de {croire}, que a fala de hoje trocou por {croient}. | John 1.7 says {afin que tous crussent par lui} "so that all might believe through him". {crussent} is a past subjunctive of {croire}, which today's speech has replaced with {croient}. | Juan 1.7 dice {afin que tous crussent par lui} «para que todos creyeran por medio de él». {crussent} es un subjuntivo pasado, de {croire}, que el habla de hoy ha cambiado por {croient}.
+x que ton règne vienne [MAT.6.10] :: Venha o teu reino. | May your kingdom come. | Venga tu reino.
+x afin que les brebis aient la vie [JHN.10.10] :: Para que as ovelhas tenham a vida. | So that the sheep may have life. | Para que las ovejas tengan la vida.
+x Il faut que je fasse … les œuvres de celui qui m’a envoyé [JHN.9.4] :: É preciso que eu faça … as obras daquele que me enviou. | I must do … the works of the one who sent me. | Es necesario que yo haga … las obras del que me envió.
+x afin que ma joie soit en vous [JHN.15.11] :: Para que a minha alegria esteja em vós. | So that my joy may be in you. | Para que mi alegría esté en vosotros.
+t Subjuntivo presente | Present subjunctive | Subjuntivo presente
+h Pessoa | Person | Persona || finir || être || avoir || faire
+- que je, que j’ || finisse || sois || aie || fasse
+- que tu || finisses || sois || aies || fasses
+- qu’il, qu’elle || finisse || soit || ait || fasse
+- que nous || finissions || soyons || ayons || fassions
+- que vous || finissiez || soyez || ayez || fassiez
+- qu’ils, qu’elles || finissent || soient || aient || fassent
+? Complete: «Il faut qu’il ___» («é preciso que ele venha»). | Fill in: "Il faut qu’il ___" ("he must come"). | Completa: «Il faut qu’il ___» («es necesario que él venga»). :: vienne ;; vient ;; viendra :: {il faut que} exprime necessidade e pede subjuntivo. | {il faut que} expresses necessity and requires the subjunctive. | {il faut que} expresa necesidad y pide subjuntivo.
+_ Complete: «Que ta volonté ___ faite» (être, subjuntivo). | Fill in: "Que ta volonté ___ faite" (être, subjunctive). | Completa: «Que ta volonté ___ faite» (être, subjuntivo). :: soit :: Terceira pessoa do singular. | Third person singular. | Tercera persona del singular. :: {que} + subjuntivo exprime um desejo ou um pedido. | {que} + subjunctive expresses a wish or a request. | {que} + subjuntivo expresa un deseo o una petición.
+? Qual destas expressões leva indicativo? | Which of these expressions takes the indicative? | ¿Cuál de estas expresiones lleva indicativo? :: je crois que ;; il faut que ;; afin que :: Quem diz {je crois que} apresenta o fato como verdadeiro para si. As outras falam de necessidade e finalidade. | Whoever says {je crois que} presents the fact as true for them. The others speak of necessity and purpose. | Quien dice {je crois que} presenta el hecho como verdadero para sí. Las otras hablan de necesidad y finalidad.
+& Ligue o subjuntivo ao infinitivo. | Match the subjunctive with the infinitive. | Une el subjuntivo con el infinitivo. :: soit = être ;; ait = avoir ;; fasse = faire ;; puisse = pouvoir :: São raízes próprias do subjuntivo, que não saem da forma de {ils}. | These are roots of the subjunctive itself and do not come from the {ils} form. | Son raíces propias del subjuntivo, que no salen de la forma de {ils}.
+
+# A voz passiva | The passive voice | La voz pasiva
+~ il est aimé, elles ont été faites
+@ verbo
+% JHN.1.3, MAT.28.18, JHN.3.17, MAT.5.14-15
+<pt
+Na passiva, o sujeito não age: recebe a ação. {Dieu crée le monde} é ativa; {le monde est créé par Dieu} «o mundo é criado por Deus» é passiva.
+
+## A forma
+
+{être} + particípio, que concorda com o sujeito: {la porte est ouverte} «a porta é aberta», {ils sont appelés} «são chamados».
+
+O tempo está em {être}: {il était aimé} «era amado», {il a été aimé} «foi amado», {il sera aimé} «será amado». {été} não muda.
+
+## Por quem
+
+Quem age vem com {par}. Com verbos de sentimento, também com {de}: {il est aimé de tous} «é amado por todos».
+
+## Não confunda
+
+{elle est venue} não é passiva: é o passado de {venir}, com o auxiliar {être}. Para haver passiva, o verbo precisa aceitar um objeto direto na ativa.
+
+## Outra saída: on
+
+Se não se diz quem age, o francês prefere muitas vezes {on} com verbo ativo: {on a ouvert la porte} «abriram a porta, a porta foi aberta». {on} leva o verbo na terceira pessoa do singular.
+>
+<en
+In the passive, the subject does not act: it receives the action. {Dieu crée le monde} is active; {le monde est créé par Dieu} "the world is created by God" is passive.
+
+## The form
+
+{être} + participle, which agrees with the subject: {la porte est ouverte} "the door is opened", {ils sont appelés} "they are called".
+
+The tense is in {être}: {il était aimé} "he was loved", {il a été aimé} "he has been loved, was loved", {il sera aimé} "he will be loved". {été} does not change.
+
+## By whom
+
+The one who acts comes with {par}. With verbs of feeling, {de} is also used: {il est aimé de tous} "he is loved by all".
+
+## Do not confuse
+
+{elle est venue} is not passive: it is the past of {venir}, with the auxiliary {être}. For a passive, the verb must be able to take a direct object in the active.
+
+## Another way: on
+
+If nobody says who acts, French often prefers {on} with an active verb: {on a ouvert la porte} "someone opened the door, the door was opened". {on} takes the verb in the third person singular.
+>
+<es
+En la pasiva, el sujeto no actúa: recibe la acción. {Dieu crée le monde} es activa; {le monde est créé par Dieu} «el mundo es creado por Dios» es pasiva.
+
+## La forma
+
+{être} + participio, que concuerda con el sujeto: {la porte est ouverte} «la puerta es abierta», {ils sont appelés} «son llamados».
+
+El tiempo está en {être}: {il était aimé} «era amado», {il a été aimé} «fue amado, ha sido amado», {il sera aimé} «será amado». {été} no cambia.
+
+## Por quién
+
+Quien actúa va con {par}. Con verbos de sentimiento, también con {de}: {il est aimé de tous} «es amado por todos».
+
+## No confundir
+
+{elle est venue} no es pasiva: es el pasado de {venir}, con el auxiliar {être}. Para que haya pasiva, el verbo debe aceptar un objeto directo en la activa.
+
+## Otra salida: on
+
+Si no se dice quién actúa, el francés prefiere muchas veces {on} con verbo activo: {on a ouvert la porte} «abrieron la puerta, la puerta fue abierta». {on} lleva el verbo en tercera persona del singular.
+>
+v par: por | by, through | por
+v on: a gente, se, alguém | one, people, we | se, uno, la gente
+v appeler: chamar | to call | llamar
+v porte: porta | door | puerta
+v pouvoir: poder, autoridade | power, authority | poder, autoridad
+v bâtir: construir | to build | construir
+v lampe: lâmpada | lamp | lámpara
+v allumer: acender | to light | encender
+v juger: julgar | to judge | juzgar
+v sans: sem | without | sin
+r {être} no tempo desejado + particípio concordado. | {être} in the tense you need + participle with agreement. | {être} en el tiempo deseado + participio concordado.
+r Quem age: {par}; com sentimentos, também {de}. | The one who acts: {par}; with feelings, also {de}. | Quien actúa: {par}; con sentimientos, también {de}.
+r {on} + verbo no singular evita a passiva. | {on} + singular verb avoids the passive. | {on} + verbo en singular evita la pasiva.
+n l’on | l’on | l’on :: A escrita cuidada às vezes põe {l’} antes de {on}, sem mudar o sentido. Mateus 7.7 diz {l’on vous donnera} «vos será dado». | Careful writing sometimes puts {l’} before {on} without changing the meaning. Matthew 7.7 says {l’on vous donnera} "it will be given to you". | La escritura cuidada a veces pone {l’} ante {on}, sin cambiar el sentido. Mateo 7.7 dice {l’on vous donnera} «se os dará».
+x Toutes choses ont été faites par elle [JHN.1.3] :: Todas as coisas foram feitas por ela. | All things were made through it. | Todas las cosas fueron hechas por ella.
+x Tout pouvoir m’a été donné dans le ciel et sur la terre [MAT.28.18] :: Todo o poder me foi dado no céu e na terra. | All authority has been given to me in heaven and on earth. | Todo poder me ha sido dado en el cielo y en la tierra.
+x pour que le monde soit sauvé par lui [JHN.3.17] :: Para que o mundo seja salvo por ele. | So that the world may be saved through him. | Para que el mundo sea salvado por él.
+x on n’allume pas une lampe pour la mettre sous le boisseau [MAT.5.15] :: Não se acende uma lâmpada para pô-la debaixo da vasilha. | People do not light a lamp to put it under a basket. | No se enciende una lámpara para ponerla debajo de una vasija.
+t O tempo da passiva | The tense of the passive | El tiempo de la pasiva
+h Tempo | Tense | Tiempo || Ativa | Active | Activa || Passiva | Passive | Pasiva
+- presente | present | presente || Dieu aime le monde || le monde est aimé
+- imperfeito | imperfect | imperfecto || Dieu aimait le monde || le monde était aimé
+- passé composé || Dieu a aimé le monde || le monde a été aimé
+- futuro | future | futuro || Dieu aimera le monde || le monde sera aimé
+? «A porta foi aberta por Maria» é: | "The door was opened by Mary" is: | «La puerta fue abierta por María» es: :: La porte a été ouverte par Marie ;; La porte a ouvert par Marie ;; La porte est été ouverte par Marie :: No {passé composé}, {être} usa {avoir}: {a été}, e o particípio concorda com {porte}. | In the {passé composé}, {être} uses {avoir}: {a été}, and the participle agrees with {porte}. | En el {passé composé}, {être} usa {avoir}: {a été}, y el participio concuerda con {porte}.
+_ Complete: «Elles sont ___ par Dieu» (aimer, particípio). | Fill in: "Elles sont ___ par Dieu" (aimer, participle). | Completa: «Elles sont ___ par Dieu» (aimer, participio). :: aimées :: Olhe o gênero e o número do sujeito. | Look at the gender and number of the subject. | Mira el género y el número del sujeto. :: Na passiva o particípio concorda com o sujeito, aqui feminino plural. | In the passive the participle agrees with the subject, here feminine plural. | En la pasiva el participio concuerda con el sujeto, aquí femenino plural.
+? Qual destas frases não é passiva? | Which of these sentences is not passive? | ¿Cuál de estas frases no es pasiva? :: Elle est venue ;; Elle est aimée ;; Elle est appelée :: {venir} não aceita objeto direto: {elle est venue} é «ela veio». | {venir} cannot take a direct object: {elle est venue} is "she came". | {venir} no acepta objeto directo: {elle est venue} es «ella vino».
+& Ligue a passiva ao sentido. | Match the passive with its meaning. | Une la pasiva con su sentido. :: il est aimé = é amado | he is loved | es amado ;; il était aimé = era amado | he used to be loved | era amado ;; il a été aimé = foi amado | he has been loved | ha sido amado ;; il sera aimé = será amado | he will be loved | será amado :: Só {être} muda de tempo; o particípio fica igual. | Only {être} changes tense; the participle stays the same. | Solo {être} cambia de tiempo; el participio queda igual.
+
+# As preposições | Prepositions | Las preposiciones
+~ à, de, en, dans, sur, chez, pour
+@ prep
+% JHN.1.14, ROM.8.31, PSA.23.5, LUK.2.11
+<pt
+As preposições ligam palavras e mostram lugar, tempo, fim ou companhia. {à} e {de} você já conhece; aqui estão as outras mais usadas.
+
+## Lugar
+
+{dans} «dentro de, em»: {dans la vallée} «no vale». {sur} «sobre», {sous} «debaixo de», {devant} «diante de», {derrière} «atrás de», {entre} «entre dois», {parmi} «entre vários», {vers} «em direção a».
+
+{chez} + pessoa é «na casa de»: {chez Pierre}, {chez moi} «na minha casa».
+
+## Cidades e países
+
+Cidade: {à Jérusalem}. País feminino: {en France}. País masculino: {au Brésil}. A mesma palavra vale para «estar em» e «ir a».
+
+## Tempo
+
+{dans deux jours} é «daqui a dois dias». {en deux jours} é o tempo gasto: «em dois dias». {avant} «antes de», {après} «depois de», {pendant} «durante».
+
+## Fim, companhia, falta
+
+{pour} «para, por», {avec} «com», {sans} «sem», {contre} «contra». {pour} e {sans} aceitam infinitivo: {pour vivre} «para viver», {sans parler} «sem falar».
+>
+<en
+Prepositions link words and show place, time, purpose or company. You already know {à} and {de}; here are the other most common ones.
+
+## Place
+
+{dans} "in, inside": {dans la vallée} "in the valley". {sur} "on", {sous} "under", {devant} "in front of", {derrière} "behind", {entre} "between", {parmi} "among", {vers} "toward".
+
+{chez} + person is "at the home of": {chez Pierre}, {chez moi} "at my home".
+
+## Cities and countries
+
+City: {à Jérusalem}. Feminine country: {en France}. Masculine country: {au Brésil}. The same word serves for "being in" and "going to".
+
+## Time
+
+{dans deux jours} is "two days from now". {en deux jours} is the time taken: "within two days". {avant} "before", {après} "after", {pendant} "during, for".
+
+## Purpose, company, lack
+
+{pour} "for, in order to", {avec} "with", {sans} "without", {contre} "against". {pour} and {sans} can take an infinitive: {pour vivre} "in order to live", {sans parler} "without speaking".
+>
+<es
+Las preposiciones unen palabras y muestran lugar, tiempo, fin o compañía. {à} y {de} ya las conoces; aquí están las otras más usadas.
+
+## Lugar
+
+{dans} «dentro de, en»: {dans la vallée} «en el valle». {sur} «sobre», {sous} «debajo de», {devant} «delante de», {derrière} «detrás de», {entre} «entre dos», {parmi} «entre varios», {vers} «hacia».
+
+{chez} + persona es «en casa de»: {chez Pierre}, {chez moi} «en mi casa».
+
+## Ciudades y países
+
+Ciudad: {à Jérusalem}. País femenino: {en France}. País masculino: {au Brésil}. La misma palabra vale para «estar en» e «ir a».
+
+## Tiempo
+
+{dans deux jours} es «dentro de dos días». {en deux jours} es el tiempo empleado: «en dos días». {avant} «antes de», {après} «después de», {pendant} «durante».
+
+## Fin, compañía, falta
+
+{pour} «para, por», {avec} «con», {sans} «sin», {contre} «contra». {pour} y {sans} aceptan infinitivo: {pour vivre} «para vivir», {sans parler} «sin hablar».
+>
+v dans: em, dentro de | in, inside | en, dentro de
+v sur: sobre, em cima de | on | sobre, encima de
+v sous: debaixo de | under | debajo de
+v devant: diante de | in front of | delante de
+v derrière: atrás de | behind | detrás de
+v parmi: entre (vários) | among | entre (varios)
+v chez: na casa de | at the home of | en casa de
+v vers: em direção a | toward | hacia
+v pour: para, por | for, in order to | para, por
+v contre: contra | against | contra
+v ville: cidade | town, city | ciudad
+v vallée: vale | valley | valle
+r Cidade: {à}. País feminino: {en}. País masculino: {au}. | City: {à}. Feminine country: {en}. Masculine country: {au}. | Ciudad: {à}. País femenino: {en}. País masculino: {au}.
+r {chez} vai com pessoas, não com lugares. | {chez} goes with people, not with places. | {chez} va con personas, no con lugares.
+r {dans} + tempo: daqui a. {en} + tempo: duração. | {dans} + time: from now. {en} + time: time taken. | {dans} + tiempo: dentro de. {en} + tiempo: duración.
+n Países com vogal | Countries with a vowel | Países con vocal :: País masculino que começa com vogal também usa {en}: {en Israël}. País no plural usa {aux}: {aux États-Unis} «nos Estados Unidos». | A masculine country beginning with a vowel also takes {en}: {en Israël}. A plural country takes {aux}: {aux États-Unis} "in the United States". | Un país masculino que empieza con vocal también usa {en}: {en Israël}. Un país en plural usa {aux}: {aux États-Unis} «en Estados Unidos».
+x elle a habité parmi nous [JHN.1.14] :: Ela habitou entre nós. | It lived among us. | Ella habitó entre nosotros.
+x Si Dieu est pour nous, qui sera contre nous? [ROM.8.31] :: Se Deus é por nós, quem será contra nós? | If God is for us, who will be against us? | Si Dios está por nosotros, ¿quién estará contra nosotros?
+x Tu dresses devant moi une table [PSA.23.5] :: Preparas diante de mim uma mesa. | You set a table before me. | Preparas delante de mí una mesa.
+x dans la ville de David, il vous est né un Sauveur [LUK.2.11] :: Na cidade de Davi vos nasceu um Salvador. | In the city of David a Savior has been born to you. | En la ciudad de David os ha nacido un Salvador.
+t Lugar | Place | Lugar
+h Preposição | Preposition | Preposición || Sentido | Meaning | Sentido || Exemplo | Example | Ejemplo
+- dans || dentro de | inside | dentro de || dans la maison
+- sur || sobre | on | sobre || sur la table
+- sous || debaixo de | under | debajo de || sous l’arbre
+- devant || diante de | in front of | delante de || devant la porte
+- derrière || atrás de | behind | detrás de || derrière la maison
+- chez || na casa de | at the home of | en casa de || chez mon père
+? «Na casa de Pedro» é: | "At Peter's home" is: | «En casa de Pedro» es: :: chez Pierre ;; dans Pierre ;; en Pierre :: {chez} já contém a ideia de casa e vai com o nome da pessoa. | {chez} already contains the idea of home and goes with the person's name. | {chez} ya contiene la idea de casa y va con el nombre de la persona.
+_ Complete: «Il va ___ France» («ele vai à França»; {France} é feminino). | Fill in: "Il va ___ France" ("he is going to France"; {France} is feminine). | Completa: «Il va ___ France» («él va a Francia»; {France} es femenino). :: en :: Com {Brésil}, masculino, seria {au}. | With {Brésil}, masculine, it would be {au}. | Con {Brésil}, masculino, sería {au}. :: País feminino leva {en}, sem artigo, tanto para ir como para estar. | A feminine country takes {en}, with no article, both for going and for being there. | Un país femenino lleva {en}, sin artículo, tanto para ir como para estar.
+? «Ele virá daqui a dois dias» é: | "He will come two days from now" is: | «Él vendrá dentro de dos días» es: :: Il viendra dans deux jours ;; Il viendra en deux jours ;; Il viendra pendant deux jours :: {dans} + tempo aponta para o futuro a partir de agora. | {dans} + time points to the future, counting from now. | {dans} + tiempo apunta al futuro a partir de ahora.
+& Ligue os contrários. | Match the opposites. | Une los contrarios. :: sur = sous ;; devant = derrière ;; avec = sans ;; pour = contre :: {sur} e {sous} opõem cima e baixo; {devant} e {derrière}, frente e trás. | {sur} and {sous} oppose above and below; {devant} and {derrière}, front and back. | {sur} y {sous} oponen arriba y abajo; {devant} y {derrière}, delante y detrás.
+
+# Verbos e suas preposições | Verbs and their prepositions | Los verbos y sus preposiciones
+~ croire en, penser à, parler de
+@ prep
+% JHN.14.1, MRK.4.41, LUK.10.39, LUK.15.14
+<pt
+Cada verbo escolhe a sua preposição, e nem sempre é a do português. Aprenda o verbo junto com ela.
+
+## Com à
+
+{penser à} «pensar em», {répondre à} «responder a», {obéir à} «obedecer a», {parler à} «falar com».
+
+## Com de
+
+{parler de} «falar de», {avoir besoin de} «precisar de», {se souvenir de} «lembrar-se de».
+
+## Com en
+
+{croire en Dieu} «crer em Deus». Já {croire quelqu’un}, sem preposição, é acreditar no que a pessoa diz.
+
+## Sem preposição
+
+{écouter la parole} «escutar a palavra», {chercher}, {attendre} «esperar», {regarder} «olhar». Ao contrário, {entrer} pede {dans}: {entrer dans la maison}.
+
+## Antes de infinitivo
+
+Alguns ligam com {à}: {commencer à lire} «começar a ler», {apprendre à}, {aider à}. Outros, com {de}: {essayer de lire} «tentar ler», {demander de}, {finir de}.
+
+{demander} tem os dois objetos: {il demande à Pierre de venir} «ele pede a Pedro que venha».
+>
+<en
+Each verb chooses its preposition, and it is often not the English one. Learn the verb together with it.
+
+## With à
+
+{penser à} "think about", {répondre à} "answer", {obéir à} "obey", {parler à} "speak to".
+
+## With de
+
+{parler de} "speak about", {avoir besoin de} "need", {se souvenir de} "remember".
+
+## With en
+
+{croire en Dieu} "believe in God". But {croire quelqu’un}, with no preposition, is to believe what the person says.
+
+## With no preposition
+
+{écouter la parole} "listen to the word", {chercher} "look for", {attendre} "wait for", {regarder} "look at". Here English needs a preposition and French does not. The reverse happens with {entrer}, which takes {dans}: {entrer dans la maison} "enter the house".
+
+## Before an infinitive
+
+Some link with {à}: {commencer à lire} "begin to read", {apprendre à}, {aider à}. Others, with {de}: {essayer de lire} "try to read", {demander de}, {finir de}.
+
+{demander} has both objects: {il demande à Pierre de venir} "he asks Peter to come".
+>
+<es
+Cada verbo elige su preposición, y no siempre es la del español. Aprende el verbo junto con ella.
+
+## Con à
+
+{penser à} «pensar en», {répondre à} «responder a», {obéir à} «obedecer a», {parler à} «hablar con».
+
+## Con de
+
+{parler de} «hablar de», {avoir besoin de} «necesitar», {se souvenir de} «acordarse de».
+
+## Con en
+
+{croire en Dieu} «creer en Dios». En cambio, {croire quelqu’un}, sin preposición, es creer lo que la persona dice.
+
+## Sin preposición
+
+{écouter la parole} «escuchar la palabra», {chercher}, {attendre} «esperar», {regarder} «mirar». Con personas tampoco se pone «a»: {je cherche Pierre} «busco a Pedro». En cambio, {entrer} pide {dans}: {entrer dans la maison}.
+
+## Ante infinitivo
+
+Unos enlazan con {à}: {commencer à lire} «empezar a leer», {apprendre à}, {aider à}. Otros, con {de}: {essayer de lire} «intentar leer», {demander de}, {finir de}.
+
+{demander} tiene los dos objetos: {il demande à Pierre de venir} «él pide a Pedro que venga».
+>
+v obéir: obedecer | to obey | obedecer
+v attendre: esperar | to wait for | esperar
+v regarder: olhar | to look at | mirar
+v commencer: começar | to begin | empezar
+v apprendre: aprender | to learn | aprender
+v essayer: tentar | to try | intentar
+v besoin: necessidade | need | necesidad
+v se souvenir=souvenir: lembrar-se | to remember | acordarse
+v vent: vento | wind | viento
+v aider: ajudar | to help | ayudar
+r {penser à}, {répondre à}, {obéir à}; {parler de}, {avoir besoin de}. | {penser à}, {répondre à}, {obéir à}; {parler de}, {avoir besoin de}. | {penser à}, {répondre à}, {obéir à}; {parler de}, {avoir besoin de}.
+r {écouter}, {attendre}, {chercher}, {regarder}: objeto direto, sem preposição. | {écouter}, {attendre}, {chercher}, {regarder}: direct object, no preposition. | {écouter}, {attendre}, {chercher}, {regarder}: objeto directo, sin preposición.
+r {commencer à}, {aider à}, {essayer de}, {demander de} + infinitivo. | {commencer à}, {aider à}, {essayer de}, {demander de} + infinitive. | {commencer à}, {aider à}, {essayer de}, {demander de} + infinitivo.
+n Tu me manques | Tu me manques | Tu me manques :: «Sinto tua falta» se diz ao contrário: {tu me manques}, ao pé da letra «tu me faltas». Quem falta é o sujeito. | "I miss you" is said the other way round: {tu me manques}, literally "you are lacking to me". The person who is absent is the subject. | «Te echo de menos» se dice al revés: {tu me manques}, literalmente «tú me faltas». Quien falta es el sujeto.
+x Croyez en Dieu, et croyez en moi [JHN.14.1] :: Crede em Deus, e crede em mim. | Believe in God, and believe in me. | Creed en Dios, y creed en mí.
+x à qui obéissent même le vent et la mer [MRK.4.41] :: A quem obedecem até o vento e o mar. | Whom even the wind and the sea obey. | A quien obedecen hasta el viento y el mar.
+x écoutait sa parole [LUK.10.39] :: Escutava a sua palavra. | She was listening to his word. | Escuchaba su palabra.
+x il commença à se trouver dans le besoin [LUK.15.14] :: Ele começou a passar necessidade. | He began to be in need. | Él empezó a pasar necesidad.
+t O verbo e o que o segue | The verb and what follows it | El verbo y lo que le sigue
+h Verbo | Verb | Verbo || Segue | Followed by | Le sigue || Exemplo | Example | Ejemplo
+- penser || à || je pense à Marie
+- parler || à, de || je parle à Marie de Pierre
+- croire || en || je crois en Dieu
+- écouter || nada | nothing | nada || j’écoute la parole
+- commencer || à + infinitif || je commence à lire
+- essayer || de + infinitif || j’essaie de lire
+? «Espero Paulo» é: | "I am waiting for Paul" is: | «Espero a Pablo» es: :: J’attends Paul ;; J’attends à Paul ;; J’attends pour Paul :: {attendre} leva objeto direto: não há preposição. | {attendre} takes a direct object: there is no preposition. | {attendre} lleva objeto directo: no hay preposición.
+_ Complete: «J’essaie ___ lire» («tento ler»). | Fill in: "J’essaie ___ lire" ("I am trying to read"). | Completa: «J’essaie ___ lire» («intento leer»). :: de :: É a mesma preposição de {demander} antes de infinitivo. | It is the same preposition as {demander} takes before an infinitive. | Es la misma preposición de {demander} ante infinitivo. :: {essayer} se liga ao infinitivo com {de}; {commencer}, com {à}. | {essayer} links to the infinitive with {de}; {commencer}, with {à}. | {essayer} se une al infinitivo con {de}; {commencer}, con {à}.
+? {Tu me manques} quer dizer: | {Tu me manques} means: | {Tu me manques} quiere decir: :: sinto tua falta | I miss you | te echo de menos ;; tu sentes minha falta | you miss me | me echas de menos ;; tu me esqueces | you forget me | me olvidas :: O sujeito, {tu}, é a pessoa ausente; {me} é quem sente. | The subject, {tu}, is the absent person; {me} is the one who feels it. | El sujeto, {tu}, es la persona ausente; {me} es quien lo siente.
+& Ligue o começo ao fim da frase. | Match the beginning with the end of the sentence. | Une el comienzo con el final de la frase. :: je réponds = à Pierre ;; j’entre = dans la maison ;; j’essaie = de comprendre ;; je cherche = la vérité :: Cada verbo tem sua ligação: {à}, {dans}, {de} ou nenhuma. | Each verb has its own link: {à}, {dans}, {de} or none. | Cada verbo tiene su enlace: {à}, {dans}, {de} o ninguno.
+
+# Os pronomes pessoais | Personal pronouns | Los pronombres personales
+~ je le vois, je lui parle, avec moi
+@ pron
+% JHN.10.27-28, JHN.15.4, JHN.10.14
+<pt
+O pronome muda conforme o papel na frase: quem age, quem recebe, a quem se dirige.
+
+## Objeto direto
+
+{me}, {te}, {le}, {la}, {nous}, {vous}, {les}. Vem antes do verbo: {je le vois} «eu o vejo», {je la connais} «eu a conheço», {je les aime} «eu os amo». Antes de vogal: {m’}, {t’}, {l’}.
+
+## Objeto indireto
+
+Com verbos que pedem {à} + pessoa, usa-se {lui} «a ele, a ela» e {leur} «a eles, a elas»: {je parle à Marie}, {je lui parle}. {me}, {te}, {nous} e {vous} não mudam.
+
+## Formas fortes
+
+Depois de preposição, e para dar destaque: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}. {avec moi} «comigo», {pour eux} «para eles», {moi, je crois} «eu, eu creio».
+
+## O lugar
+
+O pronome fica antes do auxiliar: {je l’ai vu} «eu o vi». Com infinitivo, fica antes do infinitivo: {je veux le voir} «quero vê-lo». A negação cerca tudo: {je ne le vois pas}.
+>
+<en
+The pronoun changes with its role in the sentence: who acts, who receives, to whom.
+
+## Direct object
+
+{me}, {te}, {le}, {la}, {nous}, {vous}, {les}. It comes before the verb, unlike English: {je le vois} "I see him", {je la connais} "I know her", {je les aime} "I love them". Before a vowel: {m’}, {t’}, {l’}.
+
+## Indirect object
+
+With verbs that take {à} + person, use {lui} "to him, to her" and {leur} "to them": {je parle à Marie}, {je lui parle}. {me}, {te}, {nous} and {vous} do not change.
+
+## Strong forms
+
+After a preposition, and for emphasis: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}. {avec moi} "with me", {pour eux} "for them", {moi, je crois} "as for me, I believe".
+
+## The place
+
+The pronoun stands before the auxiliary: {je l’ai vu} "I saw him". With an infinitive, it stands before the infinitive: {je veux le voir} "I want to see him". The negative surrounds it all: {je ne le vois pas}.
+>
+<es
+El pronombre cambia según su papel en la frase: quién actúa, quién recibe, a quién se dirige.
+
+## Objeto directo
+
+{me}, {te}, {le}, {la}, {nous}, {vous}, {les}. Va antes del verbo: {je le vois} «lo veo», {je la connais} «la conozco», {je les aime} «los amo». Ante vocal: {m’}, {t’}, {l’}.
+
+## Objeto indirecto
+
+Con verbos que piden {à} + persona se usa {lui} «le, a él, a ella» y {leur} «les, a ellos, a ellas»: {je parle à Marie}, {je lui parle}. {me}, {te}, {nous} y {vous} no cambian.
+
+## Formas fuertes
+
+Tras preposición, y para destacar: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}. {avec moi} «conmigo», {pour eux} «para ellos», {moi, je crois} «yo sí creo».
+
+## El lugar
+
+El pronombre va antes del auxiliar: {je l’ai vu} «lo vi». Con infinitivo, va antes del infinitivo: {je veux le voir} «quiero verlo». La negación lo rodea todo: {je ne le vois pas}.
+>
+v le: o, ele (objeto) | him, it | lo, el
+v lui: a ele, a ela; ele | to him, to her; him | le; él
+v leur: a eles, a elas; deles | to them; their | les; su
+v moi: mim, eu | me | mí, yo
+v toi: ti, tu | you | ti, tú
+v eux: eles | them | ellos
+v suivre: seguir | to follow | seguir
+v demeurer: permanecer | to remain | permanecer
+v connaître: conhecer | to know | conocer
+v même: mesmo, até | same, even | mismo, hasta
+r Direto: {le}, {la}, {les}. Indireto: {lui}, {leur}. | Direct: {le}, {la}, {les}. Indirect: {lui}, {leur}. | Directo: {le}, {la}, {les}. Indirecto: {lui}, {leur}.
+r Antes do verbo; com infinitivo, antes do infinitivo. | Before the verb; with an infinitive, before the infinitive. | Antes del verbo; con infinitivo, antes del infinitivo.
+r Depois de preposição: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}. | After a preposition: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}. | Tras preposición: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}.
+n lui, dois usos | lui, two uses | lui, dos usos :: Antes do verbo, {lui} é «a ele» ou «a ela». Depois de preposição, {lui} é só «ele»; «ela» é {elle}: {je lui parle}, mas {avec elle}. | Before the verb, {lui} is "to him" or "to her". After a preposition, {lui} is only "him"; "her" is {elle}: {je lui parle}, but {avec elle}. | Antes del verbo, {lui} es «a él» o «a ella». Tras preposición, {lui} es solo «él»; «ella» es {elle}: {je lui parle}, pero {avec elle}.
+x je les connais, et elles me suivent [JHN.10.27] :: Eu as conheço, e elas me seguem. | I know them, and they follow me. | Yo las conozco, y ellas me siguen.
+x Je leur donne la vie éternelle [JHN.10.28] :: Eu lhes dou a vida eterna. | I give them eternal life. | Yo les doy la vida eterna.
+x Demeurez en moi, et je demeurerai en vous [JHN.15.4] :: Permanecei em mim, e eu permanecerei em vós. | Remain in me, and I will remain in you. | Permaneced en mí, y yo permaneceré en vosotros.
+t Os pronomes | The pronouns | Los pronombres
+h Sujeito | Subject | Sujeto || Direto | Direct | Directo || Indireto | Indirect | Indirecto || Forte | Strong | Fuerte
+- je || me || me || moi
+- tu || te || te || toi
+- il || le || lui || lui
+- elle || la || lui || elle
+- nous || nous || nous || nous
+- vous || vous || vous || vous
+- ils || les || leur || eux
+- elles || les || leur || elles
+? «Falo com ele» é: | "I speak to him" is: | «Hablo con él» es: :: Je lui parle ;; Je le parle ;; Je parle il :: Diz-se {parler à quelqu’un}, então o pronome é o indireto. | You say {parler à quelqu’un}, so the pronoun is the indirect one. | Se dice {parler à quelqu’un}, así que el pronombre es el indirecto.
+_ Complete: «Voici mes brebis. Je ___ connais.» («Eis minhas ovelhas. Eu as conheço.») | Fill in: "Voici mes brebis. Je ___ connais." ("Here are my sheep. I know them.") | Completa: «Voici mes brebis. Je ___ connais.» («Aquí están mis ovejas. Yo las conozco.») :: les :: Objeto direto, plural. | Direct object, plural. | Objeto directo, plural. :: {connaître} leva objeto direto, e o plural é igual para os dois gêneros. | {connaître} takes a direct object, and the plural is the same for both genders. | {connaître} lleva objeto directo, y el plural es igual para los dos géneros.
+? «Com eles» é: | "With them" is: | «Con ellos» es: :: avec eux ;; avec ils ;; avec leur :: Depois de preposição se usa a forma forte. | After a preposition use the strong form. | Tras preposición se usa la forma fuerte.
+& Ligue o sujeito à forma forte. | Match the subject with the strong form. | Une el sujeto con la forma fuerte. :: je = moi ;; tu = toi ;; il = lui ;; ils = eux :: Em {elle}, {nous}, {vous} e {elles}, a forma forte é igual ao sujeito. | In {elle}, {nous}, {vous} and {elles}, the strong form is the same as the subject. | En {elle}, {nous}, {vous} y {elles}, la forma fuerte es igual al sujeto.
+
+# tu e vous | tu and vous | tu y vous
+~ tu es, vous êtes
+@ pron
+% JHN.14.9, LUK.1.28, MAT.5.13, MAT.6.9
+<pt
+O francês tem duas maneiras de falar com alguém, e a escolha mostra a relação entre as pessoas.
+
+## tu
+
+É para uma pessoa só: família, amigos, crianças, colegas próximos. O verbo é o de {tu}: {tu viens?} «vens? você vem?».
+
+## vous
+
+Tem dois usos. No plural, serve para qualquer grupo. No singular, é o tratamento de respeito, como «o senhor, a senhora»: {vous venez, madame?}. O verbo é sempre o de {vous}, mesmo para uma pessoa.
+
+O adjetivo, porém, segue a realidade: {vous êtes prêt} para um homem, {vous êtes prête} para uma mulher, {vous êtes prêts} para vários.
+
+## Com um desconhecido
+
+Comece com {vous}. Passa-se a {tu} quando os dois concordam. Os verbos são {tutoyer} «tratar por tu» e {vouvoyer} «tratar por vous».
+
+## Na Bíblia
+
+Na Segond, {vous} é plural: Jesus diz {tu} a uma pessoa e {vous} ao grupo. A Deus também se diz {tu}: {que ton nom soit sanctifié}. Assim o texto francês mostra com quantos se fala.
+>
+<en
+French has two ways of saying "you", and the choice shows the relation between the people.
+
+## tu
+
+It is for one person: family, friends, children, close colleagues. The verb is the {tu} form: {tu viens?} "are you coming?".
+
+## vous
+
+It has two uses. In the plural, it serves for any group. In the singular, it is respectful address: {vous venez, madame?} "are you coming, madam?". The verb is always the {vous} form, even for one person.
+
+The adjective, however, follows reality: {vous êtes prêt} for a man, {vous êtes prête} for a woman, {vous êtes prêts} for several people.
+
+## With a stranger
+
+Start with {vous}. People move to {tu} when both agree. The verbs are {tutoyer} "to say tu" and {vouvoyer} "to say vous".
+
+## In the Bible
+
+In the Segond, {vous} is plural: Jesus says {tu} to one person and {vous} to the group. God too is addressed as {tu}: {que ton nom soit sanctifié}. So the French text shows what modern English "you" hides: how many people are being spoken to.
+>
+<es
+El francés tiene dos maneras de hablar con alguien, y la elección muestra la relación entre las personas.
+
+## tu
+
+Es para una sola persona: familia, amigos, niños, colegas cercanos. El verbo es el de {tu}: {tu viens?} «¿vienes?».
+
+## vous
+
+Tiene dos usos. En plural sirve para cualquier grupo. En singular es el trato de respeto, como «usted»: {vous venez, madame?} «¿viene usted, señora?». El verbo es siempre el de {vous}, incluso para una persona.
+
+El adjetivo, en cambio, sigue la realidad: {vous êtes prêt} para un hombre, {vous êtes prête} para una mujer, {vous êtes prêts} para varios.
+
+## Con un desconocido
+
+Empieza con {vous}. Se pasa a {tu} cuando los dos están de acuerdo. Los verbos son {tutoyer} «tutear» y {vouvoyer} «tratar de usted».
+
+## En la Biblia
+
+En la Segond, {vous} es plural: Jesús dice {tu} a una persona y {vous} al grupo. A Dios también se le dice {tu}: {que ton nom soit sanctifié}. Así el texto francés muestra con cuántos se habla.
+>
+v tu: tu, você | you (one person) | tú
+v vous: vós, vocês, o senhor | you (several, or polite) | vosotros, ustedes, usted
+v madame: senhora | madam, Mrs | señora
+v monsieur: senhor | sir, Mr | señor
+v prêt: pronto | ready | listo
+v tutoyer: tratar por tu | to address as tu | tutear
+v vouvoyer: tratar por vous | to address as vous | tratar de usted
+v grâce: graça | grace | gracia
+v sel: sal | salt | sal
+v nom: nome | name | nombre
+r {tu}: uma pessoa próxima, e Deus na oração. | {tu}: one person you are close to, and God in prayer. | {tu}: una persona cercana, y Dios en la oración.
+r {vous}: várias pessoas, ou uma só com respeito. | {vous}: several people, or one person with respect. | {vous}: varias personas, o una sola con respeto.
+r Com {vous}, o verbo fica no plural e o adjetivo segue a realidade. | With {vous}, the verb is plural and the adjective follows reality. | Con {vous}, el verbo va en plural y el adjetivo sigue la realidad.
+n Orações antigas | Older prayers | Oraciones antiguas :: Orações mais antigas tratam Deus por {vous}. O Pai-Nosso já foi rezado assim: {Notre Père qui êtes aux cieux}. A Segond diz {Notre Père qui es aux cieux}. | Older prayers address God as {vous}. The Lord's Prayer used to be said that way: {Notre Père qui êtes aux cieux}. The Segond says {Notre Père qui es aux cieux}. | Las oraciones más antiguas tratan a Dios de {vous}. El Padrenuestro se rezó así: {Notre Père qui êtes aux cieux}. La Segond dice {Notre Père qui es aux cieux}.
+x Il y a si longtemps que je suis avec vous, et tu ne m’as pas connu, Philippe! [JHN.14.9] :: Há tanto tempo estou convosco, e tu não me conheceste, Filipe! | I have been with you all so long, and you have not known me, Philip! | ¡Hace tanto tiempo que estoy con vosotros, y tú no me has conocido, Felipe!
+x le Seigneur est avec toi [LUK.1.28] :: O Senhor está contigo. | The Lord is with you. | El Señor está contigo.
+x Vous êtes le sel de la terre [MAT.5.13] :: Vós sois o sal da terra. | You are the salt of the earth. | Vosotros sois la sal de la tierra.
+t Escolher o tratamento | Choosing the form of address | Elegir el trato
+h Com quem | To whom | Con quién || Palavra | Word | Palabra || Exemplo | Example | Ejemplo
+- um amigo | a friend | un amigo || tu || tu es prêt
+- uma senhora desconhecida | a lady you do not know | una señora desconocida || vous || vous êtes prête
+- dois amigos | two friends | dos amigos || vous || vous êtes prêts
+- Deus, na Segond | God, in the Segond | Dios, en la Segond || tu || tu es avec moi
+? A um senhor desconhecido, com respeito, diz-se: | To a man you do not know, politely, you say: | A un señor desconocido, con respeto, se dice: :: Vous êtes prêt? ;; Tu es prêt? ;; Vous êtes prêts? :: O respeito pede {vous}, e o adjetivo fica no singular, porque é uma pessoa só. | Respect calls for {vous}, and the adjective stays singular, because it is one person. | El respeto pide {vous}, y el adjetivo queda en singular, porque es una sola persona.
+_ Passe «tu parles» para a forma de respeito: «vous ___». | Change "tu parles" to the polite form: "vous ___". | Pasa «tu parles» a la forma de respeto: «vous ___». :: parlez :: O verbo vai para a segunda pessoa do plural. | The verb goes into the second person plural. | El verbo va a la segunda persona del plural. :: {vous} leva o final {-ez}, mesmo quando se fala com uma pessoa só. | {vous} takes the ending {-ez}, even when you speak to only one person. | {vous} lleva el final {-ez}, incluso cuando se habla con una sola persona.
+? Em João 14.9, a quem se refere {vous} em {je suis avec vous}? | In John 14.9, who is {vous} in {je suis avec vous}? | En Juan 14.9, ¿a quién se refiere {vous} en {je suis avec vous}? :: ao grupo dos discípulos | the group of disciples | al grupo de los discípulos ;; só a Filipe, com respeito | Philip alone, politely | solo a Felipe, con respeto ;; ao Pai | the Father | al Padre :: A Filipe, Jesus diz {tu} na mesma frase. {vous} é o grupo todo. | To Philip Jesus says {tu} in the same sentence. {vous} is the whole group. | A Felipe, Jesús le dice {tu} en la misma frase. {vous} es todo el grupo.
+& Ligue a forma de {tu} à de {vous}. | Match the {tu} form with the {vous} form. | Une la forma de {tu} con la de {vous}. :: tu as = vous avez ;; tu es = vous êtes ;; tu fais = vous faites ;; tu dis = vous dites :: {êtes}, {faites} e {dites} são as formas de {vous} que não terminam em {-ez}. | {êtes}, {faites} and {dites} are the {vous} forms that do not end in {-ez}. | {êtes}, {faites} y {dites} son las formas de {vous} que no terminan en {-ez}.
+
+# Os possessivos | Possessives | Los posesivos
+~ mon âme, ta parole, leurs yeux, le mien
+@ pron
+% PSA.23.3, MAT.22.37, JHN.17.17, LUK.15.31
+<pt
+O possessivo concorda com a coisa possuída, não com o dono.
+
+## Antes do nome
+
+{mon père}, {ma mère}, {mes frères}. Do mesmo modo, {ton}, {ta}, {tes} e {son}, {sa}, {ses}. {notre} e {votre} servem aos dois gêneros, com plural {nos} e {vos}. {leur} «deles, delas» tem plural {leurs}. Não se põe artigo antes.
+
+## Antes de vogal
+
+{ma}, {ta} e {sa} viram {mon}, {ton} e {son} antes de vogal ou {h} mudo, mesmo com nome feminino: {mon âme} «minha alma», {ton amie}.
+
+## Dele ou dela
+
+{son livre} pode ser «o livro dele» ou «dela»: só o gênero do livro conta. Para mais de um dono, {leur livre}.
+
+## Sem o nome
+
+{le mien} «o meu», {la mienne}, {les miens}, {les miennes}; {le tien}, {le sien}; {le nôtre}, {le vôtre}, {le leur}. Aqui o artigo é obrigatório.
+
+## Ser de alguém
+
+{être à} indica o dono: {ce livre est à moi} «este livro é meu».
+>
+<en
+The possessive agrees with the thing possessed, not with the owner.
+
+## Before the noun
+
+{mon père}, {ma mère}, {mes frères} "my". In the same way {ton}, {ta}, {tes} "your" and {son}, {sa}, {ses} "his, her, its". {notre} "our" and {votre} "your" serve both genders, with the plurals {nos} and {vos}. {leur} "their" has the plural {leurs}.
+
+## Before a vowel
+
+{ma}, {ta} and {sa} become {mon}, {ton} and {son} before a vowel or silent {h}, even with a feminine noun: {mon âme} "my soul", {ton amie}.
+
+## His or her
+
+{son livre} can be "his book" or "her book": only the gender of the book counts. For more than one owner, {leur livre}.
+
+## Without the noun
+
+{le mien} "mine", {la mienne}, {les miens}, {les miennes}; {le tien}, {le sien}; {le nôtre}, {le vôtre}, {le leur}. Here the article is required.
+
+## Belonging to someone
+
+{être à} shows the owner: {ce livre est à moi} "this book is mine".
+>
+<es
+El posesivo concuerda con la cosa poseída, no con el dueño.
+
+## Antes del nombre
+
+{mon père}, {ma mère}, {mes frères}. Del mismo modo, {ton}, {ta}, {tes} y {son}, {sa}, {ses}. {notre} y {votre} sirven para los dos géneros, con plural {nos} y {vos}. {leur} «de ellos, de ellas» tiene plural {leurs}.
+
+## Ante vocal
+
+{ma}, {ta} y {sa} pasan a {mon}, {ton} y {son} ante vocal o {h} muda, incluso con nombre femenino: {mon âme} «mi alma», {ton amie}.
+
+## De él o de ella
+
+{son livre} puede ser «el libro de él» o «de ella»: solo cuenta el género del libro. Para más de un dueño, {leur livre}. El español usa «su» en los dos casos.
+
+## Sin el nombre
+
+{le mien} «el mío», {la mienne}, {les miens}, {les miennes}; {le tien}, {le sien}; {le nôtre}, {le vôtre}, {le leur}. Aquí el artículo es obligatorio.
+
+## Ser de alguien
+
+{être à} indica el dueño: {ce livre est à moi} «este libro es mío».
+>
+v mon: meu | my | mi
+v ton: teu | your | tu
+v son: seu, dele, dela | his, her, its | su, de él, de ella
+v notre: nosso | our | nuestro
+v votre: vosso, seu | your | vuestro, su
+v leur: deles, delas | their | su, de ellos, de ellas
+v mien: meu (sem o nome) | mine | mío
+v pensée: pensamento | thought | pensamiento
+v bâton: bastão, vara | staff, stick | bastón, vara
+v restaurer: restaurar | to restore | restaurar
+r Concorda com a coisa: {mon}, {ma}, {mes}. | It agrees with the thing: {mon}, {ma}, {mes}. | Concuerda con la cosa: {mon}, {ma}, {mes}.
+r Feminino antes de vogal: {mon}, {ton}, {son}. | Feminine before a vowel: {mon}, {ton}, {son}. | Femenino ante vocal: {mon}, {ton}, {son}.
+r Um dono: {son}, {sa}, {ses}. Vários donos: {leur}, {leurs}. | One owner: {son}, {sa}, {ses}. Several owners: {leur}, {leurs}. | Un dueño: {son}, {sa}, {ses}. Varios dueños: {leur}, {leurs}.
+n O acento de nôtre | The accent of nôtre | El acento de nôtre :: {notre} antes do nome não tem acento: {notre pain}. {le nôtre} «o nosso», sem o nome, leva circunflexo. O mesmo com {votre} e {le vôtre}. | {notre} before a noun has no accent: {notre pain}. {le nôtre} "ours", without the noun, takes a circumflex. The same with {votre} and {le vôtre}. | {notre} ante el nombre no lleva acento: {notre pain}. {le nôtre} «el nuestro», sin el nombre, lleva circunflejo. Lo mismo con {votre} y {le vôtre}.
+x Il restaure mon âme [PSA.23.3] :: Ele restaura a minha alma. | He restores my soul. | Él restaura mi alma.
+x de tout ton cœur, de toute ton âme, et de toute ta pensée [MAT.22.37] :: De todo o teu coração, de toda a tua alma e de todo o teu pensamento. | With all your heart, with all your soul and with all your thought. | Con todo tu corazón, con toda tu alma y con todo tu pensamiento.
+x ta parole est la vérité [JHN.17.17] :: A tua palavra é a verdade. | Your word is the truth. | Tu palabra es la verdad.
+x tout ce que j’ai est à toi [LUK.15.31] :: Tudo o que tenho é teu. | All that I have is yours. | Todo lo que tengo es tuyo.
+t Possessivos | Possessives | Posesivos
+h Dono | Owner | Dueño || Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Plural || Sem o nome | Without the noun | Sin el nombre
+- je || mon || ma || mes || le mien
+- tu || ton || ta || tes || le tien
+- il, elle || son || sa || ses || le sien
+- nous || notre || notre || nos || le nôtre
+- vous || votre || votre || vos || le vôtre
+- ils, elles || leur || leur || leurs || le leur
+? «Minha alma» é: | "My soul" is: | «Mi alma» es: :: mon âme ;; ma âme ;; mes âme :: {âme} é feminino, mas começa com vogal: usa-se {mon}. | {âme} is feminine, but it begins with a vowel: use {mon}. | {âme} es femenino, pero empieza con vocal: se usa {mon}.
+_ Complete: «Paul aime ___ sœur» («Paulo ama a irmã dele»). | Fill in: "Paul aime ___ sœur" ("Paul loves his sister"). | Completa: «Paul aime ___ sœur» («Pablo ama a su propia hermana»). :: sa :: {sœur} é feminino e começa com consoante. | {sœur} is feminine and begins with a consonant. | {sœur} es femenino y empieza con consonante. :: O dono é homem, mas o possessivo segue {sœur}. | The owner is a man, but the possessive follows {sœur}. | El dueño es hombre, pero el posesivo sigue a {sœur}.
+? «A casa deles» é: | "Their house" is: | «La casa de ellos» es: :: leur maison ;; leurs maison ;; sa maison :: Vários donos, uma casa: {leur} fica no singular. {sa} é de um dono só. | Several owners, one house: {leur} stays singular. {sa} is for one owner. | Varios dueños, una casa: {leur} queda en singular. {sa} es de un solo dueño.
+& Ligue o nome com possessivo à forma sem o nome. | Match the noun phrase with the form without the noun. | Une el nombre con posesivo con la forma sin el nombre. :: mon livre = le mien ;; ma maison = la mienne ;; mes frères = les miens ;; mes sœurs = les miennes :: O gênero e o número da coisa continuam visíveis em {le mien} e suas formas. | The gender and number of the thing are still visible in {le mien} and its forms. | El género y el número de la cosa siguen visibles en {le mien} y sus formas.
+
+# Os demonstrativos | Demonstratives | Los demostrativos
+~ ce, cet, cette, ces; celui qui; c’est
+@ pron
+% JHN.11.25, MAT.5.6, JHN.4.15, JHN.9.9
+<pt
+Estas palavras apontam para algo: «este», «esse», «aquele».
+
+## Antes do nome
+
+{ce livre} «este livro», {cette maison} «esta casa», {ces livres}. Antes de vogal ou {h} mudo, o masculino é {cet}: {cet homme}, {cet arbre}.
+
+A mesma palavra serve para «este» e «aquele». Para distinguir, põe-se {-ci} «aqui» ou {-là} «lá» depois do nome: {ce livre-ci}, {ce livre-là}.
+
+## Sem o nome
+
+{celui} «o, aquele», {celle}, {ceux}, {celles}. Não ficam sozinhos: vêm com {qui} ou outro relativo, com {de}, {-ci} ou {-là}. {celui qui croit} «aquele que crê», {celui de Pierre} «o de Pedro».
+
+## Isto e aquilo
+
+{ceci} «isto», {cela} «isso, aquilo», e {ça} na conversa.
+
+## c’est ou il est
+
+Com artigo e nome, usa-se {c’est}: {c’est un berger} «é um pastor». Com adjetivo que fala de uma pessoa ou coisa já conhecida, ou profissão sem artigo, usa-se {il est}: {il est bon}, {il est berger}. De um fato ou situação se diz {c’est}: {c’est vrai}. No plural, a forma cuidada é {ce sont}: {ce sont mes frères}.
+>
+<en
+These words point at something: "this", "that", "these".
+
+## Before the noun
+
+{ce livre} "this book", {cette maison} "this house", {ces livres}. Before a vowel or silent {h}, the masculine is {cet}: {cet homme}, {cet arbre}.
+
+The same word serves for "this" and "that". To tell them apart, add {-ci} "here" or {-là} "there" after the noun: {ce livre-ci}, {ce livre-là}.
+
+## Without the noun
+
+{celui} "the one", {celle}, {ceux}, {celles}. They do not stand alone: they come with {qui} or another relative, with {de}, {-ci} or {-là}. {celui qui croit} "the one who believes", {celui de Pierre} "Peter's".
+
+## This and that as things
+
+{ceci} "this", {cela} "that", and {ça} in conversation.
+
+## c’est or il est
+
+With an article and a noun, use {c’est}: {c’est un berger} "he is a shepherd". With an adjective about a known person or thing, or a profession without an article, use {il est}: {il est bon}, {il est berger}. Of a fact or situation you say {c’est}: {c’est vrai}. In the plural, the careful form is {ce sont}: {ce sont mes frères}.
+>
+<es
+Estas palabras señalan algo: «este», «ese», «aquel».
+
+## Antes del nombre
+
+{ce livre} «este libro», {cette maison} «esta casa», {ces livres}. Ante vocal o {h} muda, el masculino es {cet}: {cet homme}, {cet arbre}.
+
+La misma palabra sirve para «este» y «aquel». Para distinguir, se pone {-ci} «aquí» o {-là} «allí» después del nombre: {ce livre-ci}, {ce livre-là}.
+
+## Sin el nombre
+
+{celui} «el, aquel», {celle}, {ceux}, {celles}. No van solos: vienen con {qui} u otro relativo, con {de}, {-ci} o {-là}. {celui qui croit} «el que cree», {celui de Pierre} «el de Pedro».
+
+## Esto y aquello
+
+{ceci} «esto», {cela} «eso, aquello», y {ça} en la conversación.
+
+## c’est o il est
+
+Con artículo y nombre se usa {c’est}: {c’est un berger} «es un pastor». Con adjetivo que habla de una persona o cosa ya conocida, o profesión sin artículo, se usa {il est}: {il est bon}, {il est berger}. De un hecho o situación se dice {c’est}: {c’est vrai}. En plural, la forma cuidada es {ce sont}: {ce sont mes frères}.
+>
+v ce: este, esse, aquele | this, that | este, ese, aquel
+v cet=ce: este (antes de vogal) | this (before a vowel) | este (ante vocal)
+v cette=ce: esta | this (feminine) | esta
+v ces=ce: estes, estas | these, those | estos, estas
+v celui: o, aquele | the one | el, aquel
+v ceux=celui: os, aqueles | the ones, those | los, aquellos
+v cela: isso, aquilo | that | eso, aquello
+v résurrection: ressurreição | resurrection | resurrección
+v soif: sede | thirst | sed
+v ange: anjo | angel | ángel
+r {ce} + consoante, {cet} + vogal, {cette} feminino, {ces} plural. | {ce} + consonant, {cet} + vowel, {cette} feminine, {ces} plural. | {ce} + consonante, {cet} + vocal, {cette} femenino, {ces} plural.
+r {celui}, {celle}, {ceux}, {celles} + {qui}, {que}, {dont}, {de}, {-ci} ou {-là}. | {celui}, {celle}, {ceux}, {celles} + {qui}, {que}, {dont}, {de}, {-ci} or {-là}. | {celui}, {celle}, {ceux}, {celles} + {qui}, {que}, {dont}, {de}, {-ci} o {-là}.
+r {c’est} + artigo + nome; {il est} + adjetivo, para pessoa ou coisa conhecida. | {c’est} + article + noun; {il est} + adjective, for a known person or thing. | {c’est} + artículo + nombre; {il est} + adjetivo, para persona o cosa conocida.
+n ces e ses | ces and ses | ces y ses :: {ces} «estes» e {ses} «seus» soam igual. A letra distingue: {c} aponta, {s} é de {son}. | {ces} "these" and {ses} "his, her" sound the same. The letter tells them apart: {c} points, {s} belongs with {son}. | {ces} «estos» y {ses} «sus» suenan igual. La letra las distingue: {c} señala, {s} es de {son}.
+x Celui qui croit en moi vivra [JHN.11.25] :: Aquele que crê em mim viverá. | The one who believes in me will live. | El que cree en mí vivirá.
+x Heureux ceux qui ont faim et soif de la justice [MAT.5.6] :: Felizes os que têm fome e sede da justiça. | Blessed are those who hunger and thirst for righteousness. | Felices los que tienen hambre y sed de justicia.
+x donne-moi cette eau [JHN.4.15] :: Dá-me esta água. | Give me this water. | Dame esta agua.
+x Les uns disaient: C’est lui. [JHN.9.9] :: Uns diziam: É ele. | Some said: It is he. | Unos decían: Es él.
+t Demonstrativos | Demonstratives | Demostrativos
+h Gênero e número | Gender and number | Género y número || Antes do nome | Before the noun | Antes del nombre || Sem o nome | Without the noun | Sin el nombre
+- masculino | masculine | masculino || ce, cet || celui
+- feminino | feminine | femenino || cette || celle
+- masculino plural | masculine plural | masculino plural || ces || ceux
+- feminino plural | feminine plural | femenino plural || ces || celles
+? «Este homem» é: | "This man" is: | «Este hombre» es: :: cet homme ;; ce homme ;; cette homme :: {homme} é masculino e começa com {h} mudo, por isso {cet}. | {homme} is masculine and begins with a silent {h}, hence {cet}. | {homme} es masculino y empieza con {h} muda, por eso {cet}.
+_ Complete: «Dieu aime ___ qui le cherchent» («Deus ama os que o buscam»). | Fill in: "Dieu aime ___ qui le cherchent" ("God loves those who seek him"). | Completa: «Dieu aime ___ qui le cherchent» («Dios ama a los que lo buscan»). :: ceux :: Masculino plural de {celui}. | Masculine plural of {celui}. | Masculino plural de {celui}. :: O verbo {cherchent} está no plural, e «os que» é {ceux qui}. | The verb {cherchent} is plural, and "those who" is {ceux qui}. | El verbo {cherchent} está en plural, y «los que» es {ceux qui}.
+? Complete: «___ un berger» («é um pastor»). | Fill in: "___ un berger" ("he is a shepherd"). | Completa: «___ un berger» («es un pastor»). :: C’est ;; Cet ;; Celui :: Antes de artigo + nome se usa {c’est}. {cet} e {celui} não são verbos. | Before an article + noun use {c’est}. {cet} and {celui} are not verbs. | Ante artículo + nombre se usa {c’est}. {cet} y {celui} no son verbos.
+& Ligue o demonstrativo ao nome. | Match the demonstrative with the noun. | Une el demostrativo con el nombre. :: ce = berger ;; cet = ange ;; cette = eau ;; ces = hommes :: {berger} é masculino com consoante, {ange} masculino com vogal, {eau} feminino e {hommes} plural. | {berger} is masculine with a consonant, {ange} masculine with a vowel, {eau} feminine and {hommes} plural. | {berger} es masculino con consonante, {ange} masculino con vocal, {eau} femenino y {hommes} plural.

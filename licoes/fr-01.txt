@@ -1,0 +1,1015 @@
+@@ fund Sons e escrita | Sounds and spelling | Sonidos y escritura
+@@ art Os artigos | Articles | Los artículos
+@@ nome O nome | The noun | El nombre
+@@ adj Adjetivos e advérbios | Adjectives and adverbs | Adjetivos y adverbios
+@@ verbo Os verbos | Verbs | Los verbos
+@@ prep As preposições | Prepositions | Las preposiciones
+@@ pron Os pronomes | Pronouns | Los pronombres
+@@ perg Indefinidos e perguntas | Indefinites and questions | Indefinidos y preguntas
+@@ leit Leituras | Readings | Lecturas
+
+# Letras e sons | Letters and sounds | Letras y sonidos
+~ jour, roi, eau, paix
+@ fund
+% GEN.1.5, PSA.23.1
+<pt
+O francês usa as mesmas 26 letras que o português. O que muda é o som, e várias letras do fim da palavra não se leem.
+
+## O fim da palavra
+
+Em geral, a consoante final é muda: {nuit} «noite» termina em som de {i}. Mas {c}, {f}, {l} e {r} muitas vezes se ouvem: {avec} «com», {ciel} «céu», {mer} «mar».
+
+O {-e} final sem acento também é mudo, mas faz ouvir a consoante antes dele: em {grand} «grande» o {d} não soa; no feminino {grande}, soa.
+
+## Grupos de vogais
+
+{ou} soa como o «u» de «tu»: {jour} «dia». {oi} soa «uá»: {roi} «rei». {eau} e {au} soam «ô»: {eau} «água». {ai} soa em geral «é»: {paix} «paz».
+
+O {u} sozinho é novo: diga «i» com os lábios em posição de «u», como em {lune} «lua».
+
+## Vogais nasais
+
+Vogal + {n} ou {m} no fim da sílaba sai também pelo nariz, e o {n} não se pronuncia à parte: {bon} «bom», {enfant} «criança». Antes de vogal ou de {nn}, a vogal é comum: {bonne} «boa».
+
+## O r e a força
+
+O {r} se faz no fundo da garganta, perto do «r» de «rua» em boa parte do Brasil. A força cai no fim da palavra ou do grupo de palavras.
+>
+<en
+French uses the same 26 letters as English. What changes is the sound, and several letters at the end of a word are not read.
+
+## The end of the word
+
+As a rule the last consonant is silent: {nuit} "night" ends in the sound of {i}. But {c}, {f}, {l} and {r} are often heard: {avec} "with", {ciel} "heaven", {mer} "sea".
+
+A final {-e} without an accent is silent too, but it makes the consonant before it heard: in {grand} "big" the {d} is silent; in the feminine {grande} it is heard.
+
+## Groups of vowels
+
+{ou} sounds like "oo" in "food": {jour} "day". {oi} sounds like "wa": {roi} "king". {eau} and {au} sound like "oh": {eau} "water". {ai} usually sounds like the "e" of "bet": {paix} "peace".
+
+{u} on its own is new: say "ee" with your lips rounded as for "oo", as in {lune} "moon".
+
+## Nasal vowels
+
+A vowel + {n} or {m} at the end of a syllable also comes out through the nose, and the {n} is not said separately: {bon} "good", {enfant} "child". Before a vowel or {nn}, the vowel is an ordinary one: {bonne} "good" in the feminine.
+
+## The r and the stress
+
+The {r} is made at the back of the throat, not with the tip of the tongue. The stress falls at the end of the word or of the group of words.
+>
+<es
+El francés usa las letras del español, menos la ñ. Lo que cambia es el sonido, y varias letras del final de la palabra no se leen.
+
+## El final de la palabra
+
+En general, la consonante final es muda: {nuit} «noche» termina en sonido de {i}. Pero {c}, {f}, {l} y {r} se oyen muchas veces: {avec} «con», {ciel} «cielo», {mer} «mar».
+
+La {-e} final sin acento también es muda, pero hace oír la consonante anterior: en {grand} «grande» la {d} no suena; en el femenino {grande}, sí.
+
+## Grupos de vocales
+
+{ou} suena como la «u» de «tú»: {jour} «día». {oi} suena «ua»: {roi} «rey». {eau} y {au} suenan «o»: {eau} «agua». {ai} suena en general como una «e» abierta: {paix} «paz».
+
+La {u} sola es nueva: di «i» con los labios en posición de «u», como en {lune} «luna».
+
+## Vocales nasales
+
+Vocal + {n} o {m} al final de sílaba sale también por la nariz, y la {n} no se pronuncia aparte: {bon} «bueno», {enfant} «niño». Ante vocal o ante {nn}, la vocal es normal: {bonne} «buena».
+
+## La r y la fuerza
+
+La {r} se hace en el fondo de la garganta, no con la punta de la lengua. La fuerza cae al final de la palabra o del grupo de palabras.
+>
+v jour: dia | day | día
+v nuit: noite | night | noche
+v roi: rei | king | rey
+v eau: água | water | agua
+v paix: paz | peace | paz
+v ciel: céu | heaven, sky | cielo
+v mer: mar | sea | mar
+v lune: lua | moon | luna
+v enfant: criança, filho | child | niño, hijo
+v bon: bom | good | bueno
+v avec: com | with | con
+r Consoante final: em geral muda. {c}, {f}, {l} e {r} soam com frequência. | Final consonant: usually silent. {c}, {f}, {l} and {r} are often heard. | Consonante final: en general muda. {c}, {f}, {l} y {r} suenan con frecuencia.
+r {ou}, {oi}, {eau} e {ai} formam um som só ou um grupo fixo: leia o grupo inteiro. | {ou}, {oi}, {eau} and {ai} are fixed groups: read the whole group. | {ou}, {oi}, {eau} y {ai} son grupos fijos: lee el grupo entero.
+r Vogal + {n} ou {m} no fim da sílaba: vogal nasal. | Vowel + {n} or {m} at the end of a syllable: nasal vowel. | Vocal + {n} o {m} al final de sílaba: vocal nasal.
+n Uma palavra especial | A special word | Una palabra especial :: Em {fils} «filho» acontece o contrário do esperado: o {l} é mudo e o {s} final soa. | In {fils} "son" the opposite of what you expect happens: the {l} is silent and the final {s} is heard. | En {fils} «hijo» pasa lo contrario de lo esperado: la {l} es muda y la {s} final suena.
+x Dieu appela la lumière jour [GEN.1.5] :: Deus chamou a luz de dia. | God called the light day. | Dios llamó a la luz día.
+x L’Éternel est mon berger [PSA.23.1] :: O Eterno é o meu pastor. | The Eternal is my shepherd. | El Eterno es mi pastor.
+x Le roi est bon. :: O rei é bom. | The king is good. | El rey es bueno.
+t Grupos de vogais | Groups of vowels | Grupos de vocales
+h Escrita | Spelling | Escritura || Som | Sound | Sonido || Exemplo | Example | Ejemplo
+- ou || «u» de «tu» | "oo" in "food" | «u» de «tú» || jour
+- oi || «uá» | "wa" | «ua» || roi
+- eau, au || «ô» | "oh" | «o» || eau
+- ai || «é» | "e" in "bet" | «e» abierta || paix
+- u || «i» com lábios de «u» | "ee" with rounded lips | «i» con labios de «u» || lune
+? Que letra de {nuit} não se pronuncia? | Which letter of {nuit} is silent? | ¿Qué letra de {nuit} no se pronuncia? :: o t | the t | la t ;; o n | the n | la n ;; o i | the i | la i :: A consoante final é muda em geral, e o {t} é uma das que mais desaparecem na fala. | The last consonant is usually silent, and {t} is one of those that most often disappear in speech. | La consonante final es muda en general, y la {t} es una de las que más desaparecen al hablar.
+_ Complete: «Le ___ est bon» («o rei é bom»). | Fill in: "Le ___ est bon" ("the king is good"). | Completa: «Le ___ est bon» («el rey es bueno»). :: roi :: A vogal soa «uá». | The vowel sounds like "wa". | La vocal suena «ua». :: O som «uá» se escreve {oi}. | The sound "wa" is written {oi}. | El sonido «ua» se escribe {oi}.
+? Qual destas palavras tem vogal nasal? | Which of these words has a nasal vowel? | ¿Cuál de estas palabras tiene vocal nasal? :: bon ;; bonne ;; lune :: Em {bon}, o {n} fecha a sílaba. Em {bonne} e {lune}, o {n} se pronuncia e a vogal é comum. | In {bon}, the {n} closes the syllable. In {bonne} and {lune}, the {n} is pronounced and the vowel is ordinary. | En {bon}, la {n} cierra la sílaba. En {bonne} y {lune}, la {n} se pronuncia y la vocal es normal.
+& Ligue a escrita ao som. | Match the spelling with the sound. | Une la escritura con el sonido. :: ou = «u» de «tu» | "oo" in "food" | «u» de «tú» ;; oi = «uá» | "wa" | «ua» ;; eau = «ô» | "oh" | «o» ;; ai = «é» | "e" in "bet" | «e» abierta :: Cada grupo de letras se lê de uma vez, como em {jour}, {roi}, {eau} e {paix}. | Each group of letters is read as one, as in {jour}, {roi}, {eau} and {paix}. | Cada grupo de letras se lee de una vez, como en {jour}, {roi}, {eau} y {paix}.
+
+# Acentos e ligações | Accents and linking | Acentos y enlaces
+~ é, è, ê, ç, œ, l’
+@ fund
+% JHN.14.6, PSA.23.3
+<pt
+O acento francês não marca a sílaba forte. Ele mostra o som da vogal ou separa duas palavras parecidas.
+
+## Sobre o e
+
+{é} é fechado, como «ê»: {vérité} «verdade». {è} e {ê} são abertos, como «é»: {père} «pai», {tête} «cabeça».
+
+## Para separar palavras
+
+{à} é a preposição «a»; {a} é «tem». {où} é «onde»; {ou} é «ou». O som é igual, só a escrita distingue.
+
+## Outros sinais
+
+{ç} soa «s» antes de {a}, {o}, {u}: {leçon} «lição». O trema separa as vogais: {Noël} «Natal». {œ} é {o} e {e} unidos: {cœur} «coração», {œuvre} «obra».
+
+## O apóstrofo
+
+{le}, {la}, {je}, {ne}, {de}, {que} e outras palavrinhas perdem a vogal antes de outra vogal ou de {h} mudo: {l’homme} «o homem», {j’ai} «tenho». Essa queda é obrigatória.
+
+## A ligação
+
+Uma consoante muda pode voltar a soar antes de vogal: em {les enfants} «as crianças», o {s} de {les} soa «z». Isso se chama {liaison}.
+>
+<en
+A French accent does not mark the stressed syllable. It shows the sound of the vowel or separates two similar words.
+
+## On the e
+
+{é} is close to the "ay" of "day", but short: {vérité} "truth". {è} and {ê} are open, like the "e" of "bet": {père} "father", {tête} "head".
+
+## To tell words apart
+
+{à} is the preposition "to, at"; {a} is "has". {où} is "where"; {ou} is "or". They sound the same, and only the spelling tells them apart.
+
+## Other signs
+
+{ç} sounds like "s" before {a}, {o}, {u}: {leçon} "lesson". The two dots keep vowels apart: {Noël} "Christmas". {œ} is {o} and {e} joined: {cœur} "heart", {œuvre} "work".
+
+## The apostrophe
+
+{le}, {la}, {je}, {ne}, {de}, {que} and other small words lose their vowel before another vowel or a silent {h}: {l’homme} "the man", {j’ai} "I have". This is obligatory.
+
+## Linking
+
+A silent consonant may be heard again before a vowel: in {les enfants} "the children", the {s} of {les} sounds like "z". This is called {liaison}.
+>
+<es
+El acento francés no marca la sílaba fuerte. Muestra el sonido de la vocal o separa dos palabras parecidas.
+
+## Sobre la e
+
+{é} es cerrada, parecida a la «e» española: {vérité} «verdad». {è} y {ê} son más abiertas: {père} «padre», {tête} «cabeza».
+
+## Para separar palabras
+
+{à} es la preposición «a»; {a} es «tiene». {où} es «dónde»; {ou} es «o». Suenan igual, solo la escritura las distingue.
+
+## Otros signos
+
+{ç} suena «s» ante {a}, {o}, {u}: {leçon} «lección». La diéresis separa las vocales: {Noël} «Navidad». {œ} es {o} y {e} unidas: {cœur} «corazón», {œuvre} «obra».
+
+## El apóstrofo
+
+{le}, {la}, {je}, {ne}, {de}, {que} y otras palabras cortas pierden la vocal ante otra vocal o ante {h} muda: {l’homme} «el hombre», {j’ai} «tengo». Es obligatorio.
+
+## El enlace
+
+Una consonante muda puede volver a sonar ante vocal: en {les enfants} «los niños», la {s} de {les} suena como una «s» con vibración, la «z» del francés. Esto se llama {liaison}.
+>
+v vérité: verdade | truth | verdad
+v père: pai | father | padre
+v tête: cabeça | head | cabeza
+v leçon: lição | lesson | lección
+v Noël: Natal | Christmas | Navidad
+v cœur: coração | heart | corazón
+v œuvre: obra | work | obra
+v homme: homem | man | hombre
+v où: onde | where | dónde
+v ou: ou | or | o
+v âme: alma | soul | alma
+r {é} fechado; {è} e {ê} abertos. Nenhum deles indica a sílaba forte. | {é} closed; {è} and {ê} open. None of them shows the stressed syllable. | {é} cerrada; {è} y {ê} abiertas. Ninguna indica la sílaba fuerte.
+r {ç} aparece antes de {a}, {o}, {u} e soa «s». | {ç} appears before {a}, {o}, {u} and sounds like "s". | {ç} aparece ante {a}, {o}, {u} y suena «s».
+r {le}, {la}, {je}, {ne}, {de}, {que} viram {l’}, {j’}, {n’}, {d’}, {qu’} antes de vogal. | {le}, {la}, {je}, {ne}, {de}, {que} become {l’}, {j’}, {n’}, {d’}, {qu’} before a vowel. | {le}, {la}, {je}, {ne}, {de}, {que} pasan a {l’}, {j’}, {n’}, {d’}, {qu’} ante vocal.
+n Maiúsculas sem acento | Capitals without accents | Mayúsculas sin acento :: O texto da Segond escreve {A cause de}, sem acento na maiúscula. Hoje se recomenda {À cause de}. As duas grafias se leem do mesmo jeito. | The Segond text writes {A cause de}, with no accent on the capital. Today {À cause de} is recommended. Both are read the same way. | El texto de la Segond escribe {A cause de}, sin acento en la mayúscula. Hoy se recomienda {À cause de}. Las dos se leen igual.
+x Je suis le chemin, la vérité, et la vie [JHN.14.6] :: Eu sou o caminho, a verdade e a vida. | I am the way, the truth and the life. | Yo soy el camino, la verdad y la vida.
+x A cause de son nom [PSA.23.3] :: Por causa do seu nome. | Because of his name. | A causa de su nombre.
+x Où est l’homme? :: Onde está o homem? | Where is the man? | ¿Dónde está el hombre?
+t Os sinais | The signs | Los signos
+h Sinal | Sign | Signo || Efeito | Effect | Efecto || Exemplo | Example | Ejemplo
+- é || e fechado | closed e | e cerrada || vérité
+- è, ê || e aberto | open e | e abierta || père, tête
+- à, ù || separa palavras | separates words | separa palabras || à, où
+- ç || som de «s» | sound of "s" | sonido de «s» || leçon
+- ë, ï || vogais separadas | vowels kept apart | vocales separadas || Noël
+? «Onde» se escreve: | "Where" is written: | «Dónde» se escribe: :: où ;; ou ;; à :: O acento grave separa {où} «onde» de {ou} «ou». | The grave accent separates {où} "where" from {ou} "or". | El acento grave separa {où} «dónde» de {ou} «o».
+_ Complete: «Je suis le chemin, la ___, et la vie» («a verdade»). | Fill in: "Je suis le chemin, la ___, et la vie" ("the truth"). | Completa: «Je suis le chemin, la ___, et la vie» («la verdad»). :: vérité :: Os dois e são fechados. | Both e's are closed. | Las dos e son cerradas. :: O {e} fechado leva acento agudo: {é}. | The closed {e} takes an acute accent: {é}. | La {e} cerrada lleva acento agudo: {é}.
+? O que a cedilha faz em {leçon}? | What does the cedilla do in {leçon}? | ¿Qué hace la cedilla en {leçon}? :: dá ao c o som de «s» | gives the c the sound of "s" | da a la c el sonido de «s» ;; dá ao c o som de «k» | gives the c the sound of "k" | da a la c el sonido de «k» ;; marca a sílaba forte | marks the stressed syllable | marca la sílaba fuerte :: Sem a cedilha, {c} antes de {o} soaria «k». | Without the cedilla, {c} before {o} would sound like "k". | Sin la cedilla, {c} ante {o} sonaría «k».
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: à = a, para | to, at | a, en ;; a = tem | has | tiene ;; où = onde | where | dónde ;; ou = ou | or | o :: O acento não muda o som de {à} nem de {où}: ele só distingue as palavras na escrita. | The accent does not change the sound of {à} or {où}: it only separates the words in writing. | El acento no cambia el sonido de {à} ni de {où}: solo distingue las palabras en la escritura.
+
+# O artigo definido | The definite article | El artículo definido
+~ le, la, l’, les; au, du
+@ art
+% JHN.1.1, JHN.1.4, PSA.23.3
+<pt
+Todo nome francês é masculino ou feminino, e o artigo ajuda a saber qual.
+
+## As formas
+
+{le} é «o»: {le monde} «o mundo». {la} é «a»: {la terre} «a terra». Antes de vogal ou {h} mudo, os dois viram {l’}: {l’homme} «o homem», {l’eau} «a água». No plural há uma forma só, {les}: {les hommes}, {les terres}.
+
+## As junções
+
+{à} «a, em» e {de} «de» se juntam com {le} e {les}:
+
+{à} + {le} dá {au}; {à} + {les} dá {aux}; {de} + {le} dá {du}; {de} + {les} dá {des}.
+
+Com {la} e {l’} nada muda: {à la terre}, {de la vie}, {de l’homme}.
+
+## O h
+
+O {h} não se pronuncia. Mas algumas palavras têm {h} chamado «aspirado», que impede o apóstrofo: {le héros} «o herói». O dicionário avisa quais são.
+
+## Quando se usa
+
+Usa-se o artigo também com ideias gerais: {la foi} «a fé», {la justice} «a justiça». Os nomes de pessoa não levam artigo: {Marie}, {Pierre}.
+>
+<en
+Every French noun is masculine or feminine, and the article helps you know which.
+
+## The forms
+
+{le} is "the" for masculine nouns: {le monde} "the world". {la} is "the" for feminine ones: {la terre} "the earth". Before a vowel or silent {h}, both become {l’}: {l’homme} "the man", {l’eau} "the water". The plural has one form, {les}: {les hommes}, {les terres}.
+
+## Joined forms
+
+{à} "to, at" and {de} "of, from" join with {le} and {les}:
+
+{à} + {le} gives {au}; {à} + {les} gives {aux}; {de} + {le} gives {du}; {de} + {les} gives {des}.
+
+With {la} and {l’} nothing changes: {à la terre}, {de la vie}, {de l’homme}.
+
+## The h
+
+The {h} is not pronounced. But some words have an {h} called "aspirated", which blocks the apostrophe: {le héros} "the hero". The dictionary tells you which they are.
+
+## When to use it
+
+Unlike English, French also uses the article with general ideas: {la foi} "faith", {la justice} "justice". People's names take no article: {Marie}, {Pierre}.
+>
+<es
+Todo nombre francés es masculino o femenino, y el artículo ayuda a saber cuál.
+
+## Las formas
+
+{le} es «el»: {le monde} «el mundo». {la} es «la»: {la terre} «la tierra». Ante vocal o {h} muda, los dos pasan a {l’}: {l’homme} «el hombre», {l’eau} «el agua». En plural hay una sola forma, {les}: {les hommes}, {les terres}.
+
+## Las uniones
+
+{à} «a, en» y {de} «de» se unen con {le} y {les}:
+
+{à} + {le} da {au}; {à} + {les} da {aux}; {de} + {le} da {du}; {de} + {les} da {des}.
+
+Con {la} y {l’} nada cambia: {à la terre}, {de la vie}, {de l’homme}.
+
+## La h
+
+La {h} no se pronuncia. Pero algunas palabras tienen una {h} llamada «aspirada», que impide el apóstrofo: {le héros} «el héroe». El diccionario avisa cuáles son.
+
+## Cuándo se usa
+
+El artículo se usa también con ideas generales: {la foi} «la fe», {la justice} «la justicia». Los nombres de persona no llevan artículo: {Marie}, {Pierre}.
+>
+v commencement: começo, princípio | beginning | comienzo, principio
+v parole: palavra | word | palabra
+v lumière: luz | light | luz
+v monde: mundo | world | mundo
+v terre: terra | earth, land | tierra
+v vie: vida | life | vida
+v foi: fé | faith | fe
+v justice: justiça | justice, righteousness | justicia
+v sentier: vereda, trilha | path | sendero
+v héros: herói | hero | héroe
+r {le} masculino, {la} feminino, {l’} antes de vogal ou {h} mudo, {les} plural. | {le} masculine, {la} feminine, {l’} before a vowel or silent {h}, {les} plural. | {le} masculino, {la} femenino, {l’} ante vocal o {h} muda, {les} plural.
+r {au}, {aux}, {du}, {des} são obrigatórios: não se diz {à le} nem {de les}. | {au}, {aux}, {du}, {des} are obligatory: you do not say {à le} or {de les}. | {au}, {aux}, {du}, {des} son obligatorios: no se dice {à le} ni {de les}.
+r {à la}, {à l’}, {de la}, {de l’} ficam separados. | {à la}, {à l’}, {de la}, {de l’} stay separate. | {à la}, {à l’}, {de la}, {de l’} quedan separados.
+n O plural se ouve no artigo | The plural is heard in the article | El plural se oye en el artículo :: {la terre} e {les terres} só diferem, na fala, pelo artigo. O {-s} do nome é mudo. | In speech {la terre} and {les terres} differ only in the article. The {-s} of the noun is silent. | Al hablar, {la terre} y {les terres} solo se distinguen por el artículo. La {-s} del nombre es muda.
+x Au commencement était la Parole [JHN.1.1] :: No princípio era a Palavra. | In the beginning was the Word. | En el principio era la Palabra.
+x la vie était la lumière des hommes [JHN.1.4] :: A vida era a luz dos homens. | The life was the light of men. | La vida era la luz de los hombres.
+x Il me conduit dans les sentiers de la justice [PSA.23.3] :: Ele me conduz nas veredas da justiça. | He leads me in the paths of righteousness. | Él me conduce por los senderos de la justicia.
+t Artigo e preposição | Article and preposition | Artículo y preposición
+h Artigo | Article | Artículo || com à | with à | con à || com de | with de | con de
+- le || au || du
+- la || à la || de la
+- l’ || à l’ || de l’
+- les || aux || des
+? {de} + {le monde} dá: | {de} + {le monde} gives: | {de} + {le monde} da: :: du monde ;; de le monde ;; des monde :: {de} e {le} se juntam em {du}. {des} é para o plural. | {de} and {le} join into {du}. {des} is for the plural. | {de} y {le} se unen en {du}. {des} es para el plural.
+_ Complete: «la lumière ___ hommes» («a luz dos homens»). | Fill in: "la lumière ___ hommes" ("the light of the men"). | Completa: «la lumière ___ hommes» («la luz de los hombres»). :: des :: {de} + {les} | {de} + {les} | {de} + {les} :: {hommes} está no plural, e {de} + {les} vira uma palavra só. | {hommes} is plural, and {de} + {les} becomes a single word. | {hommes} está en plural, y {de} + {les} pasa a ser una sola palabra.
+? «O homem» é: | "The man" is: | «El hombre» es: :: l’homme ;; le homme ;; la homme :: O {h} de {homme} é mudo, então o artigo perde a vogal. | The {h} of {homme} is silent, so the article loses its vowel. | La {h} de {homme} es muda, así que el artículo pierde la vocal.
+& Ligue a forma à soma. | Match the form with the sum. | Une la forma con la suma. :: au = à + le ;; aux = à + les ;; du = de + le ;; des = de + les :: As formas com {x} e {s} no fim são de plural. | The forms ending in {x} and {s} are plural. | Las formas que terminan en {x} y {s} son de plural.
+
+# Um, uns e a porção | A, some and the portion | Un, unos y la porción
+~ un, une, des; du pain, de l’eau
+@ art
+% MAT.7.9, JHN.4.7, LUK.15.11, PSA.23.2
+<pt
+Além de «o», o francês tem um artigo para «um» e outro para uma quantidade que não se conta.
+
+## O indefinido
+
+{un} é «um», {une} é «uma»: {un homme}, {une femme} «uma mulher». O plural dos dois é {des}: {des enfants} «crianças, umas crianças». Em português se pode dizer «tenho amigos», sem artigo; em francês é {j’ai des amis}.
+
+## A porção
+
+Para uma parte de algo que não se conta, usa-se o partitivo: {du} no masculino, {de la} no feminino, {de l’} antes de vogal. {du pain} «pão», {de la patience} «paciência», {de l’eau} «água».
+
+## Depois de não
+
+Na frase negativa, {un}, {une}, {des}, {du}, {de la} e {de l’} viram {de}, ou {d’} antes de vogal: {j’ai du pain}, mas {je n’ai pas de pain} «não tenho pão».
+
+Com o verbo «ser» não há mudança: {ce n’est pas du pain} «isto não é pão».
+
+## Depois de quantidade
+
+Também se usa só {de}: {beaucoup de fruit} «muito fruto», {un verre d’eau} «um copo de água».
+>
+<en
+Besides "the", French has one article for "a" and another for an amount that is not counted.
+
+## The indefinite
+
+{un} is "a" for masculine nouns, {une} for feminine ones: {un homme}, {une femme} "a woman". The plural of both is {des}: {des enfants} "children, some children". English can say "I have friends" with no article; French says {j’ai des amis}.
+
+## The portion
+
+For a part of something you do not count, use the partitive: {du} for masculine, {de la} for feminine, {de l’} before a vowel. {du pain} "some bread", {de la patience} "patience", {de l’eau} "some water".
+
+## After not
+
+In a negative sentence, {un}, {une}, {des}, {du}, {de la} and {de l’} become {de}, or {d’} before a vowel: {j’ai du pain}, but {je n’ai pas de pain} "I have no bread".
+
+With the verb "to be" nothing changes: {ce n’est pas du pain} "this is not bread".
+
+## After an amount
+
+Here too only {de} is used: {beaucoup de fruit} "much fruit", {un verre d’eau} "a glass of water".
+>
+<es
+Además de «el», el francés tiene un artículo para «un» y otro para una cantidad que no se cuenta.
+
+## El indefinido
+
+{un} es «un», {une} es «una»: {un homme}, {une femme} «una mujer». El plural de los dos es {des}: {des enfants} «niños, unos niños». En español se puede decir «tengo amigos», sin artículo; en francés es {j’ai des amis}.
+
+## La porción
+
+Para una parte de algo que no se cuenta se usa el partitivo: {du} en masculino, {de la} en femenino, {de l’} ante vocal. {du pain} «pan», {de la patience} «paciencia», {de l’eau} «agua».
+
+## Después de no
+
+En la frase negativa, {un}, {une}, {des}, {du}, {de la} y {de l’} pasan a {de}, o {d’} ante vocal: {j’ai du pain}, pero {je n’ai pas de pain} «no tengo pan».
+
+Con el verbo «ser» no hay cambio: {ce n’est pas du pain} «esto no es pan».
+
+## Después de cantidad
+
+También se usa solo {de}: {beaucoup de fruit} «mucho fruto», {un verre d’eau} «un vaso de agua».
+>
+v femme: mulher, esposa | woman, wife | mujer, esposa
+v pain: pão | bread | pan
+v ami: amigo | friend | amigo
+v patience: paciência | patience | paciencia
+v fruit: fruto, fruta | fruit | fruto, fruta
+v verre: copo, vidro | glass | vaso, vidrio
+v beaucoup: muito | much, many, a lot | mucho
+v sœur: irmã | sister | hermana
+v frère: irmão | brother | hermano
+v puiser: tirar água | to draw water | sacar agua
+r {un}, {une} no singular; {des} no plural. O plural não se omite em geral. | {un}, {une} in the singular; {des} in the plural. The plural is not usually dropped. | {un}, {une} en singular; {des} en plural. El plural no se omite en general.
+r Porção: {du}, {de la}, {de l’}. | Portion: {du}, {de la}, {de l’}. | Porción: {du}, {de la}, {de l’}.
+r Depois de negação e de quantidade: {de} ou {d’}. | After a negation and after an amount: {de} or {d’}. | Tras negación y tras cantidad: {de} o {d’}.
+n Adjetivo antes do nome plural | Adjective before a plural noun | Adjetivo ante el nombre plural :: Na escrita cuidada, {des} vira {de} quando um adjetivo plural vem antes do nome. Por isso o Salmo 23 diz {dans de verts pâturages} «em verdes pastos». | In careful writing, {des} becomes {de} when a plural adjective comes before the noun. That is why Psalm 23 says {dans de verts pâturages} "in green pastures". | En la escritura cuidada, {des} pasa a {de} cuando un adjetivo plural va antes del nombre. Por eso el Salmo 23 dice {dans de verts pâturages} «en verdes pastos».
+x s’il lui demande du pain [MAT.7.9] :: Se ele lhe pede pão. | If he asks him for bread. | Si él le pide pan.
+x Une femme de Samarie vint puiser de l’eau [JHN.4.7] :: Uma mulher de Samaria veio tirar água. | A woman of Samaria came to draw water. | Una mujer de Samaria vino a sacar agua.
+x Un homme avait deux fils [LUK.15.11] :: Um homem tinha dois filhos. | A man had two sons. | Un hombre tenía dos hijos.
+t Indefinido e partitivo | Indefinite and partitive | Indefinido y partitivo
+h Tipo | Type | Tipo || Afirmação | Statement | Afirmación || Negação | Negative | Negación
+- masculino | masculine | masculino || un ami || pas d’ami
+- feminino | feminine | femenino || une sœur || pas de sœur
+- plural | plural | plural || des amis || pas d’amis
+- porção, masculino | portion, masculine | porción, masculino || du pain || pas de pain
+- porção, feminino | portion, feminine | porción, femenino || de la patience || pas de patience
+- porção, vogal | portion, vowel | porción, vocal || de l’eau || pas d’eau
+? «Tenho pão» é: | "I have some bread" is: | «Tengo pan» es: :: J’ai du pain ;; J’ai pain ;; J’ai de pain :: {pain} é masculino e aqui é uma porção: {du}. Aqui o francês não deixa o nome sem artigo. | {pain} is masculine and here it is a portion: {du}. French does not leave the noun without an article here. | {pain} es masculino y aquí es una porción: {du}. Aquí el francés no deja el nombre sin artículo.
+_ Passe para a negativa «J’ai une sœur»: «Je n’ai pas ___ sœur». | Make "J’ai une sœur" negative: "Je n’ai pas ___ sœur". | Pasa a la negativa «J’ai une sœur»: «Je n’ai pas ___ sœur». :: de :: O artigo {une} não fica depois da negação. | The article {une} does not stay after the negation. | El artículo {une} no se queda tras la negación. :: Depois de {pas}, o indefinido vira {de}. | After {pas}, the indefinite article becomes {de}. | Tras {pas}, el indefinido pasa a {de}.
+? O plural de {un enfant} é: | The plural of {un enfant} is: | El plural de {un enfant} es: :: des enfants ;; les enfants ;; uns enfants :: {des} é o plural de {un} e {une}. {les} é o plural de {l’enfant}. | {des} is the plural of {un} and {une}. {les} is the plural of {l’enfant}. | {des} es el plural de {un} y {une}. {les} es el plural de {l’enfant}.
+& Ligue o francês ao sentido. | Match the French with its meaning. | Une el francés con su sentido. :: du pain = pão, uma porção | some bread | pan, una porción ;; le pain = o pão | the bread | el pan ;; beaucoup de pain = muito pão | a lot of bread | mucho pan ;; pas de pain = nada de pão | no bread | nada de pan :: O artigo ou a palavra antes de {pain} diz de que quantidade se fala. | The article or word before {pain} says what amount is meant. | El artículo o la palabra antes de {pain} dice de qué cantidad se habla.
+
+# Nomes de pessoas e o «de» | Nouns for people and "of" | Nombres de personas y el «de»
+~ le roi, la reine; le Fils de Dieu
+@ nome
+% LUK.1.38, JHN.4.18, JHN.20.17
+<pt
+Quando o nome fala de gente, o gênero segue quase sempre o sexo da pessoa.
+
+## Pares diferentes
+
+{le père} e {la mère} «mãe», {le frère} e {la sœur}, {le fils} e {la fille} «filha», {le roi} e {la reine} «rainha». {femme} é «mulher» e também «esposa»; {mari} é «marido».
+
+## Pares com a mesma raiz
+
+Muitas vezes basta acrescentar {-e}: {ami}, {amie}. Outros mudam o final:
+
+{-er} dá {-ère}: {berger}, {bergère} «pastora de ovelhas». {-eur} dá muitas vezes {-euse}: {danseur}, {danseuse}. {-teur} dá muitas vezes {-trice}: {créateur}, {créatrice}. {serviteur} «servo» tem um par próprio, {servante}.
+
+## Uma forma só
+
+Em {disciple} «discípulo» e {enfant}, o artigo decide: {le disciple}, {la disciple}.
+
+## De quem é
+
+Para dizer a quem algo pertence, usa-se {de}: {le Fils de Dieu} «o Filho de Deus», {la maison du roi} «a casa do rei». Lembre: {de} + {le} dá {du}.
+>
+<en
+When a noun is about people, its gender nearly always follows the sex of the person.
+
+## Different pairs
+
+{le père} and {la mère} "mother", {le frère} and {la sœur}, {le fils} and {la fille} "daughter", {le roi} and {la reine} "queen". {femme} is "woman" and also "wife"; {mari} is "husband".
+
+## Pairs with the same root
+
+Often you only add {-e}: {ami}, {amie}. Others change the ending:
+
+{-er} gives {-ère}: {berger}, {bergère} "shepherdess". {-eur} often gives {-euse}: {danseur}, {danseuse}. {-teur} often gives {-trice}: {créateur}, {créatrice}. {serviteur} "servant" has a partner of its own, {servante}.
+
+## One form only
+
+In {disciple} "disciple" and {enfant}, the article decides: {le disciple}, {la disciple}.
+
+## Whose it is
+
+To say who something belongs to, use {de}: {le Fils de Dieu} "the Son of God", {la maison du roi} "the king's house". There is nothing like the English 's. Remember: {de} + {le} gives {du}.
+>
+<es
+Cuando el nombre habla de gente, el género sigue casi siempre el sexo de la persona.
+
+## Pares diferentes
+
+{le père} y {la mère} «madre», {le frère} y {la sœur}, {le fils} y {la fille} «hija», {le roi} y {la reine} «reina». {femme} es «mujer» y también «esposa»; {mari} es «marido».
+
+## Pares con la misma raíz
+
+Muchas veces basta añadir {-e}: {ami}, {amie}. Otros cambian el final:
+
+{-er} da {-ère}: {berger}, {bergère} «pastora de ovejas». {-eur} da muchas veces {-euse}: {danseur}, {danseuse}. {-teur} da muchas veces {-trice}: {créateur}, {créatrice}. {serviteur} «siervo» tiene su propio par, {servante}.
+
+## Una sola forma
+
+En {disciple} «discípulo» y {enfant}, el artículo decide: {le disciple}, {la disciple}.
+
+## De quién es
+
+Para decir a quién pertenece algo se usa {de}: {le Fils de Dieu} «el Hijo de Dios», {la maison du roi} «la casa del rey». Recuerda: {de} + {le} da {du}.
+>
+v mère: mãe | mother | madre
+v fille: filha, menina | daughter, girl | hija, niña
+v reine: rainha | queen | reina
+v mari: marido | husband | marido
+v berger: pastor de ovelhas | shepherd | pastor de ovejas
+v serviteur: servo | servant | siervo
+v servante: serva | servant (woman) | sierva
+v disciple: discípulo | disciple | discípulo
+v maison: casa | house | casa
+v Dieu: Deus | God | Dios
+v Seigneur=seigneur: Senhor | Lord | Señor
+r Feminino mais comum: masculino + {-e}. | Most common feminine: masculine + {-e}. | Femenino más común: masculino + {-e}.
+r {-er} dá {-ère}; {-eur} dá muitas vezes {-euse}; {-teur} dá muitas vezes {-trice}. | {-er} gives {-ère}; {-eur} often gives {-euse}; {-teur} often gives {-trice}. | {-er} da {-ère}; {-eur} da muchas veces {-euse}; {-teur} da muchas veces {-trice}.
+r Posse: coisa + {de} + dono. | Possession: thing + {de} + owner. | Posesión: cosa + {de} + dueño.
+n O som de femme | The sound of femme | El sonido de femme :: {femme} se lê «fam»: o primeiro {e} soa «a». {fille} se lê «fiy», sem som de {l}. | {femme} is read "fam": the first {e} sounds like "a". {fille} is read "feey", with no {l} sound. | {femme} se lee «fam»: la primera {e} suena «a». {fille} se lee «fiy», sin sonido de {l}.
+x Je suis la servante du Seigneur [LUK.1.38] :: Eu sou a serva do Senhor. | I am the servant of the Lord. | Yo soy la sierva del Señor.
+x je monte vers mon Père et votre Père [JHN.20.17] :: Subo para meu Pai e vosso Pai. | I am going up to my Father and your Father. | Subo a mi Padre y a vuestro Padre.
+x La reine est la mère du roi. :: A rainha é a mãe do rei. | The queen is the king's mother. | La reina es la madre del rey.
+t Pares de pessoas | Pairs of people | Pares de personas
+h Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Sentido | Meaning | Sentido
+- ami || amie || amigo, amiga | friend | amigo, amiga
+- berger || bergère || pastor, pastora | shepherd, shepherdess | pastor, pastora
+- danseur || danseuse || dançarino, dançarina | dancer | bailarín, bailarina
+- créateur || créatrice || criador, criadora | creator | creador, creadora
+- serviteur || servante || servo, serva | servant | siervo, sierva
+? O feminino de {berger} é: | The feminine of {berger} is: | El femenino de {berger} es: :: bergère ;; bergeuse ;; bergertrice :: Os nomes em {-er} fazem o feminino em {-ère}. | Nouns in {-er} make the feminine in {-ère}. | Los nombres en {-er} hacen el femenino en {-ère}.
+_ Complete: «le roi et la ___» («o rei e a rainha»). | Fill in: "le roi et la ___" ("the king and the queen"). | Completa: «le roi et la ___» («el rey y la reina»). :: reine :: O par tem uma forma própria. | The pair has a form of its own. | El par tiene una forma propia. :: {roi} e {reine} não se formam um do outro pela regra do {-e}. | {roi} and {reine} are not formed from each other by the {-e} rule. | {roi} y {reine} no se forman uno del otro por la regla de la {-e}.
+? «A casa do rei» é: | "The king's house" is: | «La casa del rey» es: :: la maison du roi ;; la maison de le roi ;; la maison de la roi :: {roi} é masculino, e {de} + {le} dá {du}. | {roi} is masculine, and {de} + {le} gives {du}. | {roi} es masculino, y {de} + {le} da {du}.
+& Ligue o masculino ao feminino. | Match the masculine with the feminine. | Une el masculino con el femenino. :: père = mère ;; frère = sœur ;; fils = fille ;; serviteur = servante :: São pares da família e da casa, e cada um se aprende junto. | They are pairs from the family and the household, and each is learned together. | Son pares de la familia y de la casa, y cada uno se aprende junto.
+
+# O gênero pela terminação | Gender by the ending | El género por la terminación
+~ la vérité, le commandement
+@ nome
+% JHN.13.34, 1CO.13.13, JHN.10.16
+<pt
+Quando o nome fala de coisas, o gênero não tem lógica visível. Mas o final da palavra dá boas pistas.
+
+## Finais femininos
+
+{-tion} e {-sion}: {la nation} «a nação». {-té}: {la vérité}. {-ance} e {-ence}: {l’espérance} «a esperança». {-esse}: {la sagesse} «a sabedoria». {-ure}: {la nourriture} «o alimento».
+
+## Finais masculinos
+
+{-ment}: {le commandement} «o mandamento». {-age}: {le village} «a aldeia». {-eau}: {le troupeau} «o rebanho». {-ier}: {le sentier}.
+
+## As exceções
+
+São pistas, não leis. {le silence} é masculino. {l’eau}, {l’image} e {la page} são femininos.
+
+## O final em -e não decide
+
+Há muitos masculinos em {-e}: {le livre} «o livro», {le temple} «o templo». E femininos: {la table} «a mesa».
+
+## Não confie no português
+
+{la mer} «o mar» e {la dent} «o dente» são femininos em francês. {l’arbre} «a árvore» é masculino. Aprenda cada nome com {un} ou {une}, que mostram o gênero até antes de vogal: {un arbre}, {une image}.
+>
+<en
+When a noun is about things, its gender has no visible logic. But the end of the word gives good clues.
+
+## Feminine endings
+
+{-tion} and {-sion}: {la nation} "the nation". {-té}: {la vérité}. {-ance} and {-ence}: {l’espérance} "hope". {-esse}: {la sagesse} "wisdom". {-ure}: {la nourriture} "food".
+
+## Masculine endings
+
+{-ment}: {le commandement} "the commandment". {-age}: {le village} "the village". {-eau}: {le troupeau} "the flock". {-ier}: {le sentier}.
+
+## The exceptions
+
+These are clues, not laws. {le silence} is masculine. {l’eau}, {l’image} and {la page} are feminine.
+
+## A final -e does not decide
+
+There are many masculine nouns in {-e}: {le livre} "the book", {le temple} "the temple". And feminine ones: {la table} "the table".
+
+## Do not look for a reason
+
+English gives no help here, because its nouns for things have no gender. {la mer} "the sea" and {la dent} "the tooth" are feminine; {l’arbre} "the tree" is masculine. Learn each noun with {un} or {une}, which show the gender even before a vowel: {un arbre}, {une image}.
+>
+<es
+Cuando el nombre habla de cosas, el género no tiene lógica visible. Pero el final de la palabra da buenas pistas.
+
+## Finales femeninos
+
+{-tion} y {-sion}: {la nation} «la nación». {-té}: {la vérité}. {-ance} y {-ence}: {l’espérance} «la esperanza». {-esse}: {la sagesse} «la sabiduría». {-ure}: {la nourriture} «el alimento».
+
+## Finales masculinos
+
+{-ment}: {le commandement} «el mandamiento». {-age}: {le village} «la aldea». {-eau}: {le troupeau} «el rebaño». {-ier}: {le sentier}.
+
+## Las excepciones
+
+Son pistas, no leyes. {le silence} es masculino. {l’eau}, {l’image} y {la page} son femeninos.
+
+## El final en -e no decide
+
+Hay muchos masculinos en {-e}: {le livre} «el libro», {le temple} «el templo». Y femeninos: {la table} «la mesa».
+
+## No confíes en el español
+
+{la mer} «el mar» y {la dent} «el diente» son femeninos en francés. {l’arbre} «el árbol» es masculino, como en español. Aprende cada nombre con {un} o {une}, que muestran el género incluso ante vocal: {un arbre}, {une image}.
+>
+v nation: nação | nation | nación
+v espérance: esperança | hope | esperanza
+v sagesse: sabedoria | wisdom | sabiduría
+v commandement: mandamento | commandment | mandamiento
+v village: aldeia | village | aldea
+v troupeau: rebanho | flock | rebaño
+v livre: livro | book | libro
+v table: mesa | table | mesa
+v arbre: árvore | tree | árbol
+v dent: dente | tooth | diente
+v charité: caridade, amor | charity, love | caridad, amor
+r Femininos em geral: {-tion}, {-sion}, {-té}, {-ance}, {-ence}, {-esse}, {-ure}. | Usually feminine: {-tion}, {-sion}, {-té}, {-ance}, {-ence}, {-esse}, {-ure}. | Femeninos en general: {-tion}, {-sion}, {-té}, {-ance}, {-ence}, {-esse}, {-ure}.
+r Masculinos em geral: {-ment}, {-age}, {-eau}, {-ier}. | Usually masculine: {-ment}, {-age}, {-eau}, {-ier}. | Masculinos en general: {-ment}, {-age}, {-eau}, {-ier}.
+r Antes de vogal, {l’} esconde o gênero: aprenda com {un} ou {une}. | Before a vowel, {l’} hides the gender: learn with {un} or {une}. | Ante vocal, {l’} esconde el género: aprende con {un} o {une}.
+n Nomes em -eur | Nouns in -eur | Nombres en -eur :: Os que falam de sentimentos ou qualidades costumam ser femininos: {la douleur} «a dor», {la peur} «o medo». Mas {le bonheur} «a felicidade» e {l’honneur} «a honra» são masculinos. | Those about feelings or qualities are mostly feminine: {la douleur} "pain", {la peur} "fear". But {le bonheur} "happiness" and {l’honneur} "honor" are masculine. | Los que hablan de sentimientos o cualidades suelen ser femeninos: {la douleur} «el dolor», {la peur} «el miedo». Pero {le bonheur} «la felicidad» y {l’honneur} «el honor» son masculinos.
+x la foi, l’espérance, la charité [1CO.13.13] :: A fé, a esperança, o amor. | Faith, hope, love. | La fe, la esperanza, el amor.
+x Je vous donne un commandement nouveau [JHN.13.34] :: Dou-vos um mandamento novo. | I give you a new commandment. | Os doy un mandamiento nuevo.
+x il y aura un seul troupeau, un seul berger [JHN.10.16] :: Haverá um só rebanho, um só pastor. | There will be one flock, one shepherd. | Habrá un solo rebaño, un solo pastor.
+t Pistas de gênero | Clues to gender | Pistas de género
+h Final | Ending | Final || Gênero | Gender | Género || Exemplo | Example | Ejemplo
+- -tion || feminino | feminine | femenino || la nation
+- -té || feminino | feminine | femenino || la vérité
+- -ance, -ence || feminino | feminine | femenino || l’espérance
+- -ment || masculino | masculine | masculino || le commandement
+- -age || masculino | masculine | masculino || le village
+- -eau || masculino | masculine | masculino || le troupeau
+? Qual destes nomes é feminino? | Which of these nouns is feminine? | ¿Cuál de estos nombres es femenino? :: nation ;; village ;; commandement :: {-tion} é final feminino; {-age} e {-ment} são em geral masculinos. | {-tion} is a feminine ending; {-age} and {-ment} are usually masculine. | {-tion} es final femenino; {-age} y {-ment} son en general masculinos.
+_ Complete com «um» ou «uma» em francês: «___ troupeau». | Fill in with the word for "a": "___ troupeau". | Completa con «un» o «una» en francés: «___ troupeau». :: un :: Olhe o final {-eau}. | Look at the ending {-eau}. | Mira el final {-eau}. :: {troupeau} é masculino, como a maioria dos nomes em {-eau}. | {troupeau} is masculine, like most nouns in {-eau}. | {troupeau} es masculino, como la mayoría de los nombres en {-eau}.
+? Qual destes nomes foge à pista e é masculino? | Which of these nouns goes against the clue and is masculine? | ¿Cuál de estos nombres se aparta de la pista y es masculino? :: silence ;; espérance ;; patience :: {-ance} e {-ence} são finais femininos em geral, mas se diz {le silence}. | {-ance} and {-ence} are usually feminine endings, but it is {le silence}. | {-ance} y {-ence} son finales femeninos en general, pero se dice {le silence}.
+& Ligue o nome ao sentido. | Match the noun with its meaning. | Une el nombre con su sentido. :: l’espérance = a esperança | hope | la esperanza ;; la dent = o dente | the tooth | el diente ;; le troupeau = o rebanho | the flock | el rebaño ;; la sagesse = a sabedoria | wisdom | la sabiduría :: O gênero vem com a palavra francesa, não com a tradução: {la dent} é feminino. | The gender belongs to the French word, not to its translation: {la dent} is feminine. | El género viene con la palabra francesa, no con la traducción: {la dent} es femenino.
+
+# O plural dos nomes | The plural of nouns | El plural de los nombres
+~ les eaux, les cieux, les yeux
+@ nome
+% GEN.1.1, PSA.23.2, PSA.121.1, JHN.10.27
+<pt
+O plural se marca na escrita com {-s}, mas esse {-s} não se ouve. Quem avisa o ouvido é o artigo.
+
+## A regra geral
+
+{la montagne}, {les montagnes} «as montanhas». {la main}, {les mains} «as mãos».
+
+## Sem mudança
+
+Nomes que já terminam em {-s}, {-x} ou {-z} ficam iguais: {le fils}, {les fils}; {la voix} «a voz», {les voix}; {la brebis} «a ovelha», {les brebis}; {le nez} «o nariz», {les nez}.
+
+## Plural em -x
+
+{-eau} e quase todos os nomes em {-eu} ganham {-x}: {les eaux}, {les troupeaux}, {le feu} «o fogo», {les feux}. Alguns em {-ou} também: {le genou} «o joelho», {les genoux}. Os outros em {-ou} levam {-s}: {les trous} «os buracos».
+
+## -al vira -aux
+
+{le cheval} «o cavalo», {les chevaux}; {le mal} «o mal», {les maux}. Há poucas exceções, como {les festivals}.
+
+## Irregulares
+
+{l’œil} «o olho» faz {les yeux}. {le ciel} faz {les cieux} na Bíblia e na linguagem elevada.
+>
+<en
+The plural is marked in writing with {-s}, but that {-s} is not heard. What tells the ear is the article.
+
+## The general rule
+
+{la montagne}, {les montagnes} "the mountains". {la main}, {les mains} "the hands".
+
+## No change
+
+Nouns that already end in {-s}, {-x} or {-z} stay the same: {le fils}, {les fils}; {la voix} "the voice", {les voix}; {la brebis} "the sheep", {les brebis}; {le nez} "the nose", {les nez}.
+
+## Plural in -x
+
+{-eau} and nearly all nouns in {-eu} add {-x}: {les eaux}, {les troupeaux}, {le feu} "the fire", {les feux}. Some in {-ou} do too: {le genou} "the knee", {les genoux}. The others in {-ou} take {-s}: {les trous} "the holes".
+
+## -al becomes -aux
+
+{le cheval} "the horse", {les chevaux}; {le mal} "evil", {les maux}. There are a few exceptions, such as {les festivals}.
+
+## Irregular ones
+
+{l’œil} "the eye" makes {les yeux}. {le ciel} makes {les cieux} in the Bible and in elevated language.
+>
+<es
+El plural se marca en la escritura con {-s}, pero esa {-s} no se oye. Quien avisa al oído es el artículo.
+
+## La regla general
+
+{la montagne}, {les montagnes} «las montañas». {la main}, {les mains} «las manos».
+
+## Sin cambio
+
+Los nombres que ya terminan en {-s}, {-x} o {-z} quedan igual: {le fils}, {les fils}; {la voix} «la voz», {les voix}; {la brebis} «la oveja», {les brebis}; {le nez} «la nariz», {les nez}.
+
+## Plural en -x
+
+{-eau} y casi todos los nombres en {-eu} añaden {-x}: {les eaux}, {les troupeaux}, {le feu} «el fuego», {les feux}. Algunos en {-ou} también: {le genou} «la rodilla», {les genoux}. Los demás en {-ou} llevan {-s}: {les trous} «los agujeros».
+
+## -al pasa a -aux
+
+{le cheval} «el caballo», {les chevaux}; {le mal} «el mal», {les maux}. Hay pocas excepciones, como {les festivals}.
+
+## Irregulares
+
+{l’œil} «el ojo» hace {les yeux}. {le ciel} hace {les cieux} en la Biblia y en el lenguaje elevado.
+>
+v montagne: montanha | mountain | montaña
+v main: mão | hand | mano
+v voix: voz | voice | voz
+v brebis: ovelha | sheep, ewe | oveja
+v feu: fogo | fire | fuego
+v genou: joelho | knee | rodilla
+v cheval: cavalo | horse | caballo
+v mal: mal | evil | mal
+v yeux=œil: olhos | eyes | ojos
+v cieux=ciel: céus | heavens | cielos
+v entendre: ouvir | to hear | oír
+r Plural geral: {-s} escrito e mudo. | General plural: {-s} written and silent. | Plural general: {-s} escrita y muda.
+r {-s}, {-x}, {-z} não mudam; {-eau} ganha {-x}; {-al} vira em geral {-aux}. | {-s}, {-x}, {-z} do not change; {-eau} adds {-x}; {-al} usually becomes {-aux}. | {-s}, {-x}, {-z} no cambian; {-eau} añade {-x}; {-al} pasa en general a {-aux}.
+r {œil} faz {yeux}; {ciel} faz {cieux}. | {œil} makes {yeux}; {ciel} makes {cieux}. | {œil} hace {yeux}; {ciel} hace {cieux}.
+n Ligação no plural | Linking in the plural | Enlace en el plural :: Antes de vogal, o {s} de {les} soa «z»: {les yeux} se lê «lé-ziê», {les hommes} se lê «lé-zóm». | Before a vowel the {s} of {les} sounds like "z": {les yeux} is read "lay-zyuh", {les hommes} "lay-zom". | Ante vocal, la {s} de {les} suena como la «z» francesa, con vibración, y se une a la palabra siguiente: {les yeux}, {les hommes}.
+x Dieu créa les cieux et la terre [GEN.1.1] :: Deus criou os céus e a terra. | God created the heavens and the earth. | Dios creó los cielos y la tierra.
+x Je lève mes yeux vers les montagnes [PSA.121.1] :: Levanto os meus olhos para as montanhas. | I lift my eyes toward the mountains. | Levanto mis ojos hacia las montañas.
+x Il me dirige près des eaux paisibles [PSA.23.2] :: Ele me guia para perto das águas tranquilas. | He leads me beside the quiet waters. | Él me guía junto a las aguas tranquilas.
+x Mes brebis entendent ma voix [JHN.10.27] :: As minhas ovelhas ouvem a minha voz. | My sheep hear my voice. | Mis ovejas oyen mi voz.
+t Singular e plural | Singular and plural | Singular y plural
+h Final | Ending | Final || Singular || Plural
+- regra geral | general rule | regla general || la main || les mains
+- -s, -x, -z || la voix || les voix
+- -eau || l’eau || les eaux
+- -eu || le feu || les feux
+- -al || le cheval || les chevaux
+- irregular | irregular | irregular || l’œil || les yeux
+? O plural de {le mal} é: | The plural of {le mal} is: | El plural de {le mal} es: :: les maux ;; les mals ;; les males :: {mal} segue a regra de {-al}: o plural é em {-aux}. | {mal} follows the {-al} rule: the plural is in {-aux}. | {mal} sigue la regla de {-al}: el plural es en {-aux}.
+_ Complete: «le cheval, les ___» («os cavalos»). | Fill in: "le cheval, les ___" ("the horses"). | Completa: «le cheval, les ___» («los caballos»). :: chevaux :: Mesma regra de {mal}. | Same rule as {mal}. | La misma regla que {mal}. :: O final {-al} vira {-aux}. | The ending {-al} becomes {-aux}. | El final {-al} pasa a {-aux}.
+? Qual destes nomes não muda no plural? | Which of these nouns does not change in the plural? | ¿Cuál de estos nombres no cambia en plural? :: la voix ;; le feu ;; la main :: {voix} já termina em {-x}. {feu} faz {feux} e {main} faz {mains}. | {voix} already ends in {-x}. {feu} makes {feux} and {main} makes {mains}. | {voix} ya termina en {-x}. {feu} hace {feux} y {main} hace {mains}.
+& Ligue o singular ao plural. | Match the singular with the plural. | Une el singular con el plural. :: œil = yeux ;; ciel = cieux ;; eau = eaux ;; genou = genoux :: {œil} e {ciel} mudam a palavra; {eau} e {genou} só ganham {-x}. | {œil} and {ciel} change the word; {eau} and {genou} only add {-x}. | {œil} y {ciel} cambian la palabra; {eau} y {genou} solo añaden {-x}.
+
+# O adjetivo | The adjective | El adjetivo
+~ bon, bonne; un nouveau ciel, une nouvelle terre
+@ adj
+% JHN.10.11, REV.21.1, LUK.2.10, MAT.11.30
+<pt
+O adjetivo concorda com o nome em gênero e número. O feminino em geral ganha {-e}, e o plural, {-s}: {grand}, {grande}, {grands}, {grandes}.
+
+## Femininos que mudam mais
+
+Se já termina em {-e}, o masculino não muda: {juste} «justo, justa».
+
+{-eux} dá {-euse}: {heureux}, {heureuse} «feliz». {-f} dá {-ve}: {vif}, {vive} «vivo, viva». {-el} e {bon} dobram a consoante: {éternel}, {éternelle}; {bon}, {bonne}.
+
+Outros se aprendem um a um: {blanc}, {blanche} «branco»; {doux}, {douce} «manso, suave»; {beau}, {belle} «belo»; {nouveau}, {nouvelle} «novo»; {vieux}, {vieille} «velho».
+
+## O lugar
+
+A maioria vem depois do nome: {la vie éternelle}. Alguns, curtos e muito usados, vêm antes: {bon}, {grand}, {petit} «pequeno», {beau}, {jeune} «jovem», {vieux}, {nouveau}, {mauvais} «mau».
+
+## Antes de vogal
+
+{beau}, {nouveau} e {vieux} têm outra forma masculina antes de vogal ou {h} mudo: {un bel arbre}, {un nouvel homme}, {un vieil ami}.
+>
+<en
+In French the adjective agrees with the noun in gender and number. The feminine usually adds {-e}, and the plural {-s}: {grand}, {grande}, {grands}, {grandes}.
+
+## Feminines that change more
+
+If the masculine already ends in {-e}, nothing changes: {juste} "just, righteous".
+
+{-eux} gives {-euse}: {heureux}, {heureuse} "happy". {-f} gives {-ve}: {vif}, {vive} "alive, lively". {-el} and {bon} double the consonant: {éternel}, {éternelle}; {bon}, {bonne}.
+
+Others are learned one by one: {blanc}, {blanche} "white"; {doux}, {douce} "gentle, soft"; {beau}, {belle} "beautiful"; {nouveau}, {nouvelle} "new"; {vieux}, {vieille} "old".
+
+## The place
+
+Most come after the noun, unlike English: {la vie éternelle}. Some short and very common ones come before: {bon}, {grand}, {petit} "small", {beau}, {jeune} "young", {vieux}, {nouveau}, {mauvais} "bad".
+
+## Before a vowel
+
+{beau}, {nouveau} and {vieux} have another masculine form before a vowel or silent {h}: {un bel arbre}, {un nouvel homme}, {un vieil ami}.
+>
+<es
+El adjetivo concuerda con el nombre en género y número. El femenino en general añade {-e}, y el plural, {-s}: {grand}, {grande}, {grands}, {grandes}.
+
+## Femeninos que cambian más
+
+Si el masculino ya termina en {-e}, no cambia: {juste} «justo, justa».
+
+{-eux} da {-euse}: {heureux}, {heureuse} «feliz». {-f} da {-ve}: {vif}, {vive} «vivo, viva». {-el} y {bon} doblan la consonante: {éternel}, {éternelle}; {bon}, {bonne}.
+
+Otros se aprenden uno a uno: {blanc}, {blanche} «blanco»; {doux}, {douce} «manso, suave»; {beau}, {belle} «bello»; {nouveau}, {nouvelle} «nuevo»; {vieux}, {vieille} «viejo».
+
+## El lugar
+
+La mayoría va después del nombre: {la vie éternelle}. Algunos, cortos y muy usados, van antes: {bon}, {grand}, {petit} «pequeño», {beau}, {jeune} «joven», {vieux}, {nouveau}, {mauvais} «malo».
+
+## Ante vocal
+
+{beau}, {nouveau} y {vieux} tienen otra forma masculina ante vocal o {h} muda: {un bel arbre}, {un nouvel homme}, {un vieil ami}.
+>
+v grand: grande | big, great | grande
+v petit: pequeno | small | pequeño
+v juste: justo | just, righteous | justo
+v heureux: feliz | happy, blessed | feliz
+v vif: vivo | alive, lively | vivo
+v éternel: eterno | eternal | eterno
+v blanc: branco | white | blanco
+v doux: manso, suave | gentle, soft | manso, suave
+v nouveau: novo | new | nuevo
+v vieux: velho | old | viejo
+v joug: jugo | yoke | yugo
+r Feminino: + {-e}. Plural: + {-s}, salvo se já houver {-s} ou {-x}; {-eau} ganha {-x}: {beaux}. | Feminine: + {-e}. Plural: + {-s}, unless there is already {-s} or {-x}; {-eau} adds {-x}: {beaux}. | Femenino: + {-e}. Plural: + {-s}, salvo si ya hay {-s} o {-x}; {-eau} añade {-x}: {beaux}.
+r {-eux} dá {-euse}; {-f} dá {-ve}; {-el} dá {-elle}. | {-eux} gives {-euse}; {-f} gives {-ve}; {-el} gives {-elle}. | {-eux} da {-euse}; {-f} da {-ve}; {-el} da {-elle}.
+r Depois do nome, em geral; antes, os curtos e comuns como {bon} e {grand}. | After the noun, as a rule; before it, short common ones like {bon} and {grand}. | Después del nombre, en general; antes, los cortos y comunes como {bon} y {grand}.
+n nouvelle, o nome | nouvelle, the noun | nouvelle, el nombre :: {une nouvelle} é também um nome: «uma notícia». O anjo de Lucas 2 anuncia {une bonne nouvelle} «uma boa notícia». | {une nouvelle} is also a noun: "a piece of news". The angel in Luke 2 announces {une bonne nouvelle} "good news". | {une nouvelle} es también un nombre: «una noticia». El ángel de Lucas 2 anuncia {une bonne nouvelle} «una buena noticia».
+x Je suis le bon berger [JHN.10.11] :: Eu sou o bom pastor. | I am the good shepherd. | Yo soy el buen pastor.
+x je vis un nouveau ciel et une nouvelle terre [REV.21.1] :: Vi um novo céu e uma nova terra. | I saw a new heaven and a new earth. | Vi un nuevo cielo y una nueva tierra.
+x mon joug est doux [MAT.11.30] :: O meu jugo é suave. | My yoke is gentle. | Mi yugo es suave.
+t Formas do adjetivo | Forms of the adjective | Formas del adjetivo
+h Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Plural masc. | Masc. plural | Plural masc. || Plural fem. | Fem. plural | Plural fem.
+- grand || grande || grands || grandes
+- juste || juste || justes || justes
+- heureux || heureuse || heureux || heureuses
+- vif || vive || vifs || vives
+- éternel || éternelle || éternels || éternelles
+- beau, bel || belle || beaux || belles
+- nouveau, nouvel || nouvelle || nouveaux || nouvelles
+- vieux, vieil || vieille || vieux || vieilles
+? O feminino de {blanc} é: | The feminine of {blanc} is: | El femenino de {blanc} es: :: blanche ;; blance ;; blancque :: {blanc} é irregular: {blanche}. | {blanc} is irregular: {blanche}. | {blanc} es irregular: {blanche}.
+_ Complete: «une ___ nouvelle» («uma boa notícia»). | Fill in: "une ___ nouvelle" ("a piece of good news"). | Completa: «une ___ nouvelle» («una buena noticia»). :: bonne :: Feminino de {bon}. | Feminine of {bon}. | Femenino de {bon}. :: {nouvelle} é feminino, e {bon} dobra o {n} no feminino. | {nouvelle} is feminine, and {bon} doubles the {n} in the feminine. | {nouvelle} es femenino, y {bon} dobla la {n} en femenino.
+? Qual está certo? | Which is right? | ¿Cuál es correcto? :: un nouvel homme ;; un nouveau homme ;; une nouvelle homme :: {homme} é masculino e começa com {h} mudo, então {nouveau} vira {nouvel}. | {homme} is masculine and starts with a silent {h}, so {nouveau} becomes {nouvel}. | {homme} es masculino y empieza con {h} muda, así que {nouveau} pasa a {nouvel}.
+& Ligue o masculino ao feminino. | Match the masculine with the feminine. | Une el masculino con el femenino. :: heureux = heureuse ;; vif = vive ;; doux = douce ;; vieux = vieille :: Só os dois primeiros seguem uma regra de terminação; {doux} e {vieux} são irregulares. | Only the first two follow an ending rule; {doux} and {vieux} are irregular. | Solo los dos primeros siguen una regla de terminación; {doux} y {vieux} son irregulares.
+
+# Comparar | Comparing | Comparar
+~ plus grand que, le plus grand, meilleur
+@ adj
+% JHN.10.29, MAT.22.38, 1CO.13.13, LUK.15.12
+<pt
+Para comparar, o francês põe uma palavra antes do adjetivo e {que} depois dele.
+
+## Mais, menos, igual
+
+{plus} … {que} é «mais … do que»: {plus grand que moi} «maior do que eu». {moins} … {que} é «menos … do que». {aussi} … {que} é «tão … quanto»: {aussi sage que toi} «tão sábio quanto tu».
+
+## O maior de todos
+
+Põe-se o artigo: {le plus grand}, {la plus grande}, {les plus grands}. O grupo de que se fala vem com {de}: {la plus grande de ces choses} «a maior destas coisas».
+
+Se o adjetivo vem depois do nome, o artigo se repete: {l’homme le plus sage} «o homem mais sábio».
+
+## Formas próprias
+
+{bon} faz {meilleur}, feminino {meilleure}: não se diz {plus bon}. {bien} «bem» faz {mieux}: {elle chante mieux} «ela canta melhor». {mauvais} faz {plus mauvais} ou {pire} «pior».
+
+Em português, «melhor» serve para os dois casos. Em francês, {meilleur} acompanha um nome e {mieux} acompanha um verbo.
+>
+<en
+To compare, French puts a word before the adjective and {que} after it.
+
+## More, less, equal
+
+{plus} … {que} is "more … than": {plus grand que moi} "bigger than I am". {moins} … {que} is "less … than". {aussi} … {que} is "as … as": {aussi sage que toi} "as wise as you".
+
+## The greatest of all
+
+Add the article: {le plus grand}, {la plus grande}, {les plus grands}. The group you speak of comes with {de}: {la plus grande de ces choses} "the greatest of these things".
+
+If the adjective comes after the noun, the article is repeated: {l’homme le plus sage} "the wisest man".
+
+## Forms of their own
+
+{bon} makes {meilleur}, feminine {meilleure}: you do not say {plus bon}. {bien} "well" makes {mieux}: {elle chante mieux} "she sings better". {mauvais} makes {plus mauvais} or {pire} "worse".
+
+English "better" serves both cases. In French, {meilleur} goes with a noun and {mieux} goes with a verb.
+>
+<es
+Para comparar, el francés pone una palabra antes del adjetivo y {que} después.
+
+## Más, menos, igual
+
+{plus} … {que} es «más … que»: {plus grand que moi} «más grande que yo». {moins} … {que} es «menos … que». {aussi} … {que} es «tan … como»: {aussi sage que toi} «tan sabio como tú».
+
+## El más grande de todos
+
+Se pone el artículo: {le plus grand}, {la plus grande}, {les plus grands}. El grupo del que se habla va con {de}: {la plus grande de ces choses} «la mayor de estas cosas».
+
+Si el adjetivo va después del nombre, el artículo se repite: {l’homme le plus sage} «el hombre más sabio».
+
+## Formas propias
+
+{bon} hace {meilleur}, femenino {meilleure}: no se dice {plus bon}. {bien} «bien» hace {mieux}: {elle chante mieux} «ella canta mejor». {mauvais} hace {plus mauvais} o {pire} «peor».
+
+En español, «mejor» sirve para los dos casos. En francés, {meilleur} acompaña a un nombre y {mieux} acompaña a un verbo.
+>
+v plus: mais | more | más
+v moins: menos | less | menos
+v aussi: tão; também | as; also | tan; también
+v que: que, do que | that; than | que
+v sage: sábio | wise | sabio
+v meilleur: melhor (com nome) | better, best (with a noun) | mejor (con nombre)
+v mieux: melhor (com verbo) | better (with a verb) | mejor (con verbo)
+v pire: pior | worse | peor
+v mauvais: mau | bad | malo
+v jeune: jovem | young | joven
+v chose: coisa | thing | cosa
+r {plus}, {moins}, {aussi} + adjetivo + {que}. | {plus}, {moins}, {aussi} + adjective + {que}. | {plus}, {moins}, {aussi} + adjetivo + {que}.
+r Superlativo: {le}, {la}, {les} + {plus} + adjetivo + {de}. | Superlative: {le}, {la}, {les} + {plus} + adjective + {de}. | Superlativo: {le}, {la}, {les} + {plus} + adjetivo + {de}.
+r {bon} dá {meilleur}; {bien} dá {mieux}. | {bon} gives {meilleur}; {bien} gives {mieux}. | {bon} da {meilleur}; {bien} da {mieux}.
+n O mais moço de dois | The younger of two | El menor de dos :: Lucas 15.12 chama o filho mais moço de {le plus jeune}, embora só haja dois. O francês usa {le plus} tanto para dois como para muitos. | Luke 15.12 calls the younger son {le plus jeune}, though there are only two. French uses {le plus} both for two and for many. | Lucas 15.12 llama al hijo menor {le plus jeune}, aunque solo hay dos. El francés usa {le plus} tanto para dos como para muchos.
+x Mon Père … est plus grand que tous [JHN.10.29] :: Meu Pai … é maior do que todos. | My Father … is greater than all. | Mi Padre … es mayor que todos.
+x C’est le premier et le plus grand commandement [MAT.22.38] :: É o primeiro e o maior mandamento. | It is the first and greatest commandment. | Es el primer y mayor mandamiento.
+x la plus grande de ces choses, c’est la charité [1CO.13.13] :: A maior destas coisas é o amor. | The greatest of these things is love. | La mayor de estas cosas es el amor.
+x Ce pain est meilleur que l’autre. :: Este pão é melhor do que o outro. | This bread is better than the other. | Este pan es mejor que el otro.
+t Graus | Degrees | Grados
+h Base | Base | Base || Mais | More | Más || O mais | The most | El más
+- grand || plus grand || le plus grand
+- sage || plus sage || le plus sage
+- bon || meilleur || le meilleur
+- bien || mieux || le mieux
+- mauvais || pire, plus mauvais || le pire, le plus mauvais
+? Complete: «Ce livre est ___» («este livro é melhor»). | Fill in: "Ce livre est ___" ("this book is better"). | Completa: «Ce livre est ___» («este libro es mejor»). :: meilleur ;; plus bon ;; meilleure :: {livre} é um nome masculino: o comparativo de {bon} é {meilleur}. | {livre} is a masculine noun: the comparative of {bon} is {meilleur}. | {livre} es un nombre masculino: el comparativo de {bon} es {meilleur}.
+_ Complete: «Il est ___ sage que moi» («ele é menos sábio do que eu»). | Fill in: "Il est ___ sage que moi" ("he is less wise than I am"). | Completa: «Il est ___ sage que moi» («él es menos sabio que yo»). :: moins :: O contrário de {plus}. | The opposite of {plus}. | Lo contrario de {plus}. :: {moins} … {que} põe a primeira pessoa abaixo da segunda. | {moins} … {que} puts the first person below the second. | {moins} … {que} pone a la primera persona por debajo de la segunda.
+? «Ela canta melhor» é: | "She sings better" is: | «Ella canta mejor» es: :: Elle chante mieux ;; Elle chante meilleure ;; Elle chante plus bien :: Com verbo, «melhor» é {mieux}, que não muda. | With a verb, "better" is {mieux}, which does not change. | Con verbo, «mejor» es {mieux}, que no cambia.
+& Ligue o francês ao sentido. | Match the French with its meaning. | Une el francés con su sentido. :: plus grand que toi = maior do que tu | bigger than you | más grande que tú ;; moins grand que toi = menos grande do que tu | less big than you | menos grande que tú ;; aussi grand que toi = tão grande quanto tu | as big as you | tan grande como tú ;; le plus grand de tous = o maior de todos | the biggest of all | el más grande de todos :: Só o superlativo leva artigo e {de}. | Only the superlative takes the article and {de}. | Solo el superlativo lleva artículo y {de}.
+
+# O advérbio | The adverb | El adverbio
+~ vraiment, vite, très, beaucoup
+@ adj
+% JHN.8.31, LUK.15.22, JHN.8.36, LUK.2.14
+<pt
+O advérbio diz como, quanto ou onde. Ele não muda de gênero nem de número.
+
+## Formar com -ment
+
+Parte-se em geral do feminino: {doux}, {douce}, {doucement} «mansamente»; {heureux}, {heureuse}, {heureusement} «felizmente». É como o nosso «-mente».
+
+Se o masculino termina em vogal, parte-se dele: {vrai} «verdadeiro», {vraiment} «verdadeiramente».
+
+Adjetivos em {-ant} e {-ent} dão em geral {-amment} e {-emment}: {constant}, {constamment}; {patient}, {patiemment}. Os dois finais têm o mesmo som.
+
+## Formas próprias
+
+{bien} «bem», {mal} «mal», {vite} «depressa», {ensemble} «juntos».
+
+## Quanto
+
+{très} «muito» vem antes de adjetivo ou advérbio: {très grand}, {très bien}. {beaucoup} «muito» acompanha verbo: {il travaille beaucoup} «ele trabalha muito». Em português é a mesma palavra; em francês são duas.
+
+{trop} «demais», {assez} «bastante, o suficiente», {peu} «pouco». Com nome, põe-se {de}: {trop de vent} «vento demais».
+
+## O lugar
+
+Em geral, logo depois do verbo conjugado: {elle parle bien} «ela fala bem».
+>
+<en
+The adverb says how, how much or where. It does not change for gender or number.
+
+## Making them with -ment
+
+Usually start from the feminine: {doux}, {douce}, {doucement} "gently"; {heureux}, {heureuse}, {heureusement} "happily, fortunately". It is like English "-ly".
+
+If the masculine ends in a vowel, start from it: {vrai} "true", {vraiment} "truly".
+
+Adjectives in {-ant} and {-ent} usually give {-amment} and {-emment}: {constant}, {constamment}; {patient}, {patiemment}. The two endings sound the same.
+
+## Forms of their own
+
+{bien} "well", {mal} "badly", {vite} "quickly", {ensemble} "together".
+
+## How much
+
+{très} "very" comes before an adjective or adverb: {très grand}, {très bien}. {beaucoup} "a lot" goes with a verb: {il travaille beaucoup} "he works a lot". The two are never used together.
+
+{trop} "too much", {assez} "enough", {peu} "little". With a noun, add {de}: {trop de vent} "too much wind".
+
+## The place
+
+Usually right after the conjugated verb: {elle parle bien} "she speaks well".
+>
+<es
+El adverbio dice cómo, cuánto o dónde. No cambia de género ni de número.
+
+## Formarlos con -ment
+
+Se parte en general del femenino: {doux}, {douce}, {doucement} «suavemente»; {heureux}, {heureuse}, {heureusement} «felizmente, por suerte». Es como nuestro «-mente».
+
+Si el masculino termina en vocal, se parte de él: {vrai} «verdadero», {vraiment} «verdaderamente».
+
+Los adjetivos en {-ant} y {-ent} dan en general {-amment} y {-emment}: {constant}, {constamment}; {patient}, {patiemment}. Los dos finales suenan igual.
+
+## Formas propias
+
+{bien} «bien», {mal} «mal», {vite} «deprisa», {ensemble} «juntos».
+
+## Cuánto
+
+{très} «muy» va antes de adjetivo o adverbio: {très grand}, {très bien}. {beaucoup} «mucho» acompaña al verbo: {il travaille beaucoup} «él trabaja mucho». Es la misma diferencia que entre «muy» y «mucho».
+
+{trop} «demasiado», {assez} «bastante», {peu} «poco». Con nombre se pone {de}: {trop de vent} «demasiado viento».
+
+## El lugar
+
+En general, justo después del verbo conjugado: {elle parle bien} «ella habla bien».
+>
+v vrai: verdadeiro | true | verdadero
+v vraiment: verdadeiramente | truly | verdaderamente
+v doucement: mansamente, devagar | gently, slowly | suavemente, despacio
+v bien: bem | well | bien
+v vite: depressa | quickly | deprisa
+v ensemble: juntos | together | juntos
+v très: muito (com adjetivo) | very | muy
+v trop: demais | too, too much | demasiado
+v assez: bastante, o suficiente | enough, rather | bastante
+v peu: pouco | little | poco
+v libre: livre | free | libre
+r Feminino + {-ment}; se o masculino termina em vogal, masculino + {-ment}. | Feminine + {-ment}; if the masculine ends in a vowel, masculine + {-ment}. | Femenino + {-ment}; si el masculino termina en vocal, masculino + {-ment}.
+r {très} + adjetivo ou advérbio; verbo + {beaucoup}. | {très} + adjective or adverb; verb + {beaucoup}. | {très} + adjetivo o adverbio; verbo + {beaucoup}.
+r {beaucoup}, {trop}, {assez}, {peu} + {de} + nome. | {beaucoup}, {trop}, {assez}, {peu} + {de} + noun. | {beaucoup}, {trop}, {assez}, {peu} + {de} + nombre.
+n vite não é adjetivo | vite is not an adjective | vite no es adjetivo :: {vite} acompanha o verbo: {il court vite} «ele corre depressa». Para o nome, usa-se {rapide}: {un cheval rapide} «um cavalo rápido». | {vite} goes with the verb: {il court vite} "he runs fast". For a noun, use {rapide}: {un cheval rapide} "a fast horse". | {vite} acompaña al verbo: {il court vite} «él corre deprisa». Para el nombre se usa {rapide}: {un cheval rapide} «un caballo rápido».
+x vous êtes vraiment mes disciples [JHN.8.31] :: Sois verdadeiramente meus discípulos. | You are truly my disciples. | Sois verdaderamente mis discípulos.
+x Apportez vite la plus belle robe [LUK.15.22] :: Trazei depressa a roupa mais bela. | Quickly bring the finest robe. | Traed deprisa el vestido más hermoso.
+x vous serez réellement libres [JHN.8.36] :: Sereis realmente livres. | You will be really free. | Seréis realmente libres.
+x Gloire à Dieu dans les lieux très hauts [LUK.2.14] :: Glória a Deus nos lugares altíssimos. | Glory to God in the very highest places. | Gloria a Dios en los lugares altísimos.
+t Do adjetivo ao advérbio | From adjective to adverb | Del adjetivo al adverbio
+h Masculino | Masculine | Masculino || Feminino | Feminine | Femenino || Advérbio | Adverb | Adverbio
+- doux || douce || doucement
+- heureux || heureuse || heureusement
+- vrai || vraie || vraiment
+- constant || constante || constamment
+- patient || patiente || patiemment
+? O advérbio de {doux} é: | The adverb of {doux} is: | El adverbio de {doux} es: :: doucement ;; douxment ;; douement :: Parte-se do feminino {douce} e se acrescenta {-ment}. | Start from the feminine {douce} and add {-ment}. | Se parte del femenino {douce} y se añade {-ment}.
+_ Complete: «Elle parle ___ bien» («ela fala muito bem»). | Fill in: "Elle parle ___ bien" ("she speaks very well"). | Completa: «Elle parle ___ bien» («ella habla muy bien»). :: très :: {bien} é advérbio. | {bien} is an adverb. | {bien} es adverbio. :: Antes de advérbio se usa {très}; {beaucoup} acompanha verbos. | Before an adverb use {très}; {beaucoup} goes with verbs. | Ante adverbio se usa {très}; {beaucoup} acompaña a los verbos.
+? «Ele trabalha muito» é: | "He works a lot" is: | «Él trabaja mucho» es: :: Il travaille beaucoup ;; Il travaille très ;; Il travaille beaucoup de :: Com verbo, «muito» é {beaucoup}. {très} pede adjetivo ou advérbio. | With a verb, "a lot" is {beaucoup}. {très} needs an adjective or adverb. | Con verbo, «mucho» es {beaucoup}. {très} pide adjetivo o adverbio.
+& Ligue o advérbio ao sentido. | Match the adverb with its meaning. | Une el adverbio con su sentido. :: vite = depressa | quickly | deprisa ;; trop = demais | too much | demasiado ;; peu = pouco | little | poco ;; ensemble = juntos | together | juntos :: São formas próprias, sem {-ment}, e não mudam. | These are forms of their own, without {-ment}, and they do not change. | Son formas propias, sin {-ment}, y no cambian.

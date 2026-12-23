@@ -2,196 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 33,
-  title: T('Los pronombres y palabras interrogativos'),
-  subtitle: T('qui, quoi, quel, où, quand, comment, combien — y la inversión que exigen'),
-  section: T('Consolidación'),
-  body: C(`## La pregunta francesa hace tres cosas a la vez
+  title: T('Preguntar'),
+  subtitle: T('Qui cherches-tu? Où est cet homme?'),
+  section: T('Indefinidos y preguntas'),
+  bibleRef: ['JHN.20.15', 'JHN.9.12', 'MAT.16.15', 'JHN.21.16'],
+  body: C(`El francés tiene tres maneras de preguntar, de la más simple a la más cuidada.
 
-Una pregunta en francés no es una frase terminada en «?». Hace (1) que se elija una **palabra interrogativa**, (2) que pueda exigir la **inversión** del sujeto con el verbo, y (3) que se opte entre {est-ce que}, la palabra interrogativa y la inversión directa. Así que una misma pregunta oral tiene tres formas: {Tu viens ?}, {Est-ce que tu viens ?}, {Viens-tu ?}
+## Tres modos
 
-De las tres, la más hablada hoy es **{est-ce que}**, porque no toca el orden de palabras: {Est-ce que tu as compris ?} funciona en cualquier contexto. La inversión directa ({comprends-tu ?}) suena antigua o literaria, y es habitual en la Biblia.
+Solo con la voz, en la conversación: {tu viens?} «¿vienes?». Con {est-ce que} delante, sin cambiar nada más: {est-ce que tu viens?}. Con inversión, en la escritura y en el habla cuidada: {viens-tu?}. La Segond usa mucho la inversión.
 
-## El cuadro de las palabras
+## La inversión
 
-{qui} pregunta por una **persona**, {quoi} por una **cosa**, {quel} por un **atributo o cualidad**, y {lequel} por una **elección entre alternativas**: {Lequel veux-tu ?} — «¿Cuál quieres?». Ojo: {lequel} no se fusiona con {le}: es {le + quel}, y en femenino {laquelle}, en plural {lesquels}, {lesquelles}.
+El pronombre va después del verbo, con guion. Entre dos vocales entra una {-t-}: {parle-t-il?}, {a-t-elle?}. Si el sujeto es un nombre, se queda delante y un pronombre lo repite: {Pierre vient-il?}. Tras palabras como {où}, el propio nombre puede ir después del verbo, sin guion: {où est cet homme?}.
 
-{où} es lugar ({Où habites-tu ?}), {quand} es tiempo, {comment} es modo, {pourquoi} es causa — y {combien} es cantidad, con una particularidad: exige *{de}*: {Combien de livres ?}, {Combien de gens sont venus ?}
+## Las palabras
 
-## Invierte con cuidado
+{qui} «quién», {que} «qué», {où} «dónde», {quand} «cuándo», {comment} «cómo», {pourquoi} «por qué», {combien} «cuánto, cuántos». Después viene {est-ce que} o la inversión: {où est-ce que tu vas?}, {où vas-tu?}. Si {qui} es el sujeto, el verbo viene enseguida: {qui parle?} «¿quién habla?».
 
-La inversión solo es obligatoria cuando **no hay palabra interrogativa**: {Viens-tu ?}, {Parlez-vous français ?}, {A-t-elle raison ?} (con {a} elíptico). Cuando la pregunta ya lleva {qui}, {où}, {quand}, basta el orden natural: *{Où habites-tu ?}* suena mal, y {Où tu habites ?} también. La forma neutra es *{Où est-ce que tu habites ?}*
+Tras preposición, {que} pasa a {quoi}: {de quoi parles-tu?} «¿de qué hablas?».
 
-Y atención al verbo {être}: con {qui}, {où} y compañía **no** invierte — {Qui est là ?}, no *{Qui est-il là ?}* — porque {est} ya es la forma fuerte. La grafía con hiato ({a-t-elle}, {est-il}) existe solo para mantener la pronunciación.
+## Cuál
 
-## Qué cambia en los textos
-
-El {Symbole des Apôtres} no tiene ninguna pregunta, pero su estilo es el mismo: subordinadas relativas con {qui} y {que}, y un {d'où} en el v. 10. El Salmo 23 sí trae una cantidad escondida: «jusque dans les jours de mes vieux ans» se lee en francés corriente como {Combien de jours !}. El Credo, en cambio, no tiene ningún *{combien}* y sí muchos *{tout}*: {tous les saints}, que es la manera fija de decir «todos» en un texto solemne.
-
-En resumen: la pregunta francesa pertenece a una de tres familias — **con {est-ce que}**, **con palabra interrogativa y orden natural**, o **inversión directa**. Reconocer cuál de las tres estás leyendo es la mitad de la fluencia pasiva.`),
+{quel} concuerda: {quel livre}, {quelle voix}, {quels}, {quelles}. También va con {être}: {quel est ton nom?} «¿cuál es tu nombre?».`),
   vocab: [
-    V('qui', 'qui', 'a quién, quién (persona)'),
-    V('quoi', 'quoi', 'qué (cosa)'),
-    V('quel', 'quel', 'cuál (atributo, m. sing.)'),
-    V('lequel', 'lequel', 'cuál (elección entre alternativas)'),
-    V('où', 'où', 'dónde'),
-    V('quand', 'quand', 'cuándo'),
-    V('comment', 'comment', 'cómo (modo)'),
-    V('pourquoi', 'pourquoi', 'por qué, por cuál'),
-    V('combien', 'combien', 'cuánto (exige de)'),
-    V('est-ce que', 'est-ce que', 'la partícula neutra de interrogación'),
-    V('qui est-ce que', 'qui est-ce que', 'quién es (sujeto, sin inversión)'),
-    V('si', 'si', 'si, si acaso (pregunta retórica)'),
-    V('quelque chose', 'quelque chose', 'algo (respuesta a quoi)'),
-    V('personne', 'personne', 'nadie (respuesta a qui)'),
-    V('quelconque', 'quelconque', 'cualquier, cualquiera (indefinido)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es la pregunta más natural en francés hablado hoy?'),
-    options: [
-      T('{Est-ce que tu as compris ?}'),
-      T('{As-tu compris ?}'),
-      T('{Tu as compris ?}'),
-      T('{Que tu as compris ?}'),
-    ],
-    answer: 0,
-    hint: T('Regla §1: la inversión directa es minoritaria fuera de la literatura.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa: {Combien ___ livres as-tu lus ?} — después de {combien} va {de}.'),
-      answer: 'de',
-      hint: T('Lo mismo ocurre con {assez de}, {beaucoup de}, {peu de}.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('En {Lequel veux-tu ?}, ¿qué hace {lequel} que {quel} no hace?'),
-      options: [
-        T('Sustituye a un sustantivo: {le quel} = «el cual»'),
-        T('Sustituye a un verbo'),
-        T('Exige el futuro'),
-        T('Marca negación'),
-      ],
-      answer: 0,
-      hint: T('Compara {Quel film ?} con {Lequel film ?}.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la pregunta con la respuesta que espera'),
-      pairs: [
-        { a: T('¿A quién esperas?'), b: T('alguien, porque es una persona') },
-        { a: T('¿Qué esperas?'), b: T('algo, porque es una cosa') },
-        { a: T('¿Cuántas páginas?'), b: T('un número, seguido de {de}') },
-        { a: T('¿Dónde está ella?'), b: T('una expresión de lugar, nunca {qui}') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'fill',
-      prompt: T(
-        '¿Cuántas palabras interrogativas distintas aparecen en el trío {qui, quoi, quel, combien}? Responde con un número: ___',
-      ),
-      answer: '4',
-      hint: T('Cuenta los elementos de la lista, no las letras.'),
-    },
+    V('comment', 'comment', 'cómo'),
+    V('pourquoi', 'pourquoi', 'por qué'),
+    V('combien', 'combien', 'cuánto, cuántos'),
+    V('quoi', 'quoi', 'qué'),
+    V('quel', 'quel', 'cuál, qué'),
+    V('parce que', 'parce que', 'porque'),
+    V('question', 'question', 'pregunta'),
+    V('réponse', 'réponse', 'respuesta'),
+    V('oui', 'oui', 'sí'),
+    V('non', 'non', 'no'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'La inversión directa suena formal o antigua; en el día a día usa {est-ce que}, que conserva el orden natural.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'La inversión solo es obligatoria sin palabra interrogativa: {Viens-tu ?}, {A-t-elle raison ?} (con {a} elíptico).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{qui} pide persona, {quoi} pide cosa; {quel} cualifica y {lequel} elige: {Lequel ?} se responde con un sintagma nominal.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('{combien} exige {de} ante el sustantivo: {Combien de gens ?}, {Combien de fois ?}.'),
-    },
-    {
-      n: '5',
-      text: T(
-        'Con {être} la inversión es automática: {Es-tu ici ?}, {Est-il ?}, {Sont-ils ?}. Después de {qui}, {où}, {quand}, {combien} el verbo {être} mantiene el orden natural.',
-      ),
-    },
+    { n: '1', text: T('Voz, {est-ce que} o inversión: uno solo cada vez.') },
+    { n: '2', text: T('Verbo terminado en vocal + {il}, {elle}, {on}: se pone {-t-}.') },
+    { n: '3', text: T('{quel} concuerda con el nombre; {quoi} va tras preposición.') },
   ],
   notes: [
-    {
-      label: T('La diferencia que nadie traduce'),
-      text: T(
-        'En inglês, *Who did you see?* y *Whom did you see?* son variantes. En francés la distinción no es de caso sino de **función**: {qui} solo puede ser **sujeto** ({Qui parle ?}), nunca objeto directo. Para un objeto directo que designa a una persona, el francés usa {qui**que}** ({Qui que tu sois}, «seas quien seas») o una construcción preposicional ({De qui parles-tu ?}, «¿de quié hablas?»). {Quoi}, en cambio, designa una cosa y puede ocupar cualquier posición.',
-      ),
-    },
-    {
-      label: T('Preguntas en los textos sagrados'),
-      text: T(
-        'El {Père Notre-Dame} y el {Symbole des Apôtres} no tienen ninguna pregunta: son declaraciones. El Salmo 23 sí trae una exclamación — {Jusqu’à quand !} — que el hebreo original ({hasta cuándo}) vuelve casi literal, y que las versiones modernas tratan como un grito retórico de dolor. Pero la fuerza real de {Jusqu’à quand ?} aquí no es interrogativa: es una **exclamación temporal**, como en {Ah, cuándo !}',
-      ),
-    },
+    { label: T('Sí después de un no'), text: T('Para responder «sí» a una pregunta negativa se usa {si}, no {oui}: {tu ne viens pas?}, {si, je viens}.') },
   ],
   examples: [
-    { text: 'Qui est-ce que tu attends ?', gloss: T('¿A quién esperas?') },
-    { text: 'Qu’est-ce qu’il cherche ?', gloss: T('¿Qué busca?') },
-    { text: 'Oð est-ce qu’elle est ?', gloss: T('¿Dónde está?') },
-    {
-      text: 'Combien de jours !',
-      gloss: T('¿Cuántos días! (lectura natural de «jusque dans les jours de mes vieux ans»)'),
-    },
-    { text: 'Est-ce que tu as compris ?', gloss: T('¿Entendiste?') },
-    { text: 'As-tu compris ?', gloss: T('¿Entendiste? (inversión directa, registro formal)') },
-    { text: 'Lequel des deux veux-tu ?', gloss: T('¿Cuál de los dos quieres?') },
-    { text: 'De qui parles-tu ?', gloss: T('¿De quién hablas?') },
-    {
-      text: 'Qui que tu sois, reste aimé',
-      gloss: T('seas quien seas, sigue amado ({qui que} = «seas quien sea»)'),
-    },
-    { text: 'Jusqu’à quand, Seigneur ?', gloss: T('¿Hasta cuándo, Señor? (exclamación temporal)') },
+    { text: 'Femme, pourquoi pleures-tu? Qui cherches-tu?', gloss: T('Mujer, ¿por qué lloras? ¿A quién buscas?') },
+    { text: 'Où est cet homme?', gloss: T('¿Dónde está ese hombre?') },
+    { text: 'qui dites-vous que je suis?', gloss: T('¿Quién decís que soy yo?') },
+    { text: 'Simon, fils de Jonas, m’aimes-tu?', gloss: T('Simón, hijo de Jonás, ¿me amas?') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — Las tres familias de la pregunta'),
-      head: [T('Familia'), T('Modelo'), T('Ejemplo'), T('Portugués')],
-      rows: [
-        [
-          T('con {est-ce que}'),
-          T('verbo + {est-ce que} + sujeto'),
-          T('¿Vienes?'),
-          T('¿estás viniendo?'),
-        ],
-        [
-          T('con palabra interrogativa'),
-          T('{palabra} + sujeto + verbo'),
-          T('¿Dónde vives?'),
-          T('¿dónde vives?'),
-        ],
-        [
-          T('inversión directa'),
-          T('sujeto + verbo + sujeto'),
-          T('¿Dónde vives?'),
-          T('¿dónde vives?'),
-        ],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Flexión de quel / lequel'),
-      head: [T('Número'), T('Masculino'), T('Femenino')],
-      rows: [
-        [T('singular'), T('quel'), T('quelle')],
-        [T('plural'), T('quels'), T('quelles')],
-        [T('con {le}'), T('lequel, lesquels'), T('laquelle, lesquelles')],
-        [T('con {les}'), T('lequel, lesquels'), T('lesquelles')],
-      ],
-    },
+    { caption: T('La misma pregunta'), head: [T('Modo'), T('Sí o no'), T('Con palabra')], rows: [[T('voz'), 'Tu viens?', 'Tu vas où?'], ['est-ce que', 'Est-ce que tu viens?', 'Où est-ce que tu vas?'], [T('inversión'), 'Viens-tu?', 'Où vas-tu?']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué pregunta está bien formada?'), options: [T('Où est-ce que tu vas?'), T('Où est-ce que vas-tu?'), T('Où tu vas-tu?')], answer: 0, explanation: T('Con {est-ce que}, el orden queda normal. No se junta con la inversión.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «Marie, ___ pleures-tu?» («María, ¿por qué lloras?»).'), answer: 'pourquoi', hint: T('Pregunta por la causa.'), explanation: T('{pourquoi} pregunta la causa, y la respuesta empieza muchas veces con {parce que}.') },
+    { kind: 'choose', prompt: T('«¿Él habla?», con inversión, es:'), options: [T('Parle-t-il?'), T('Parle-il?'), T('Parles-il?')], answer: 0, explanation: T('El verbo termina en vocal y el pronombre empieza con vocal: entra la {-t-}.') },
+    { kind: 'match', prompt: T('Une la pregunta con la respuesta.'), pairs: [{ a: 'Où est-il?', b: 'À Jérusalem' }, { a: 'Quand vient-il?', b: 'Demain' }, { a: 'Qui parle?', b: 'Pierre' }, { a: 'Combien de fils a-t-il?', b: 'Deux' }], answer: [0, 1, 2, 3], explanation: T('{où} pide lugar, {quand} tiempo, {qui} persona y {combien} cantidad.') },
   ],
 };

@@ -1,0 +1,933 @@
+@@ fund Primeiros passos | First steps | Primeros pasos
+@@ art Os artigos | The articles | Los artículos
+@@ subst Os substantivos | Nouns | Los sustantivos
+@@ casos Os casos | The cases | Los casos
+@@ adj Adjetivos e advérbios | Adjectives and adverbs | Adjetivos y adverbios
+@@ verb Os verbos | Verbs | Los verbos
+@@ prep As preposições | Prepositions | Las preposiciones
+@@ pron Os pronomes | Pronouns | Los pronombres
+@@ sint A ordem da frase | Word order | El orden de la frase
+@@ leit Leituras | Readings | Lecturas
+
+# Letras e sons | Letters and sounds | Letras y sonidos
+~ das Licht, die Liebe, schön
+@ fund
+% JHN.8.12, JHN.1.1
+<pt
+O alemão usa o nosso alfabeto e mais quatro letras: {ä}, {ö}, {ü} e {ß}. A escrita é bem regular: aprendidos os sons, dá para ler quase tudo.
+
+## Consoantes que enganam
+
+O {w} soa «v»: {Wort} «palavra». O {v} costuma soar «f»: {Vater} «pai». O {z} soa «ts»: {Zeit} «tempo». O {j} soa como o «i» de «iate»: {ja} «sim». Antes de vogal, o {s} soa «z»: {Sohn} «filho».
+
+## Vogais em dupla
+
+{ei} soa «ai»: {mein} «meu». {ie} é um «i» longo: {Liebe} «amor». {eu} e {äu} soam «ói»: {neu} «novo».
+
+## Vogais com trema
+
+{ä} é um «é» aberto. Para o {ö} de {schön} «bonito», diga «ê» com os lábios arredondados. Para o {ü} de {Tür} «porta», diga «i» com os lábios arredondados.
+
+## ch, sch, st, sp
+
+Depois de {a}, {o}, {u}, o {ch} raspa no fundo da garganta: {Nacht} «noite». Depois de {e} e {i}, é suave, na frente da boca: {ich} «eu», {Licht} «luz». O {sch} soa como o nosso «ch». No começo da palavra, {st} e {sp} soam «cht» e «chp»: {Stern} «estrela».
+>
+<en
+German uses our alphabet plus four letters: {ä}, {ö}, {ü} and {ß}. Spelling is quite regular: once you know the sounds, you can read almost anything aloud.
+
+## Misleading consonants
+
+{w} sounds like "v": {Wort} "word". {v} usually sounds like "f": {Vater} "father". {z} sounds like "ts": {Zeit} "time". {j} sounds like the "y" of "yes": {ja} "yes". Before a vowel, {s} sounds like "z": {Sohn} "son".
+
+## Vowel pairs
+
+{ei} sounds like "eye": {mein} "my". {ie} is a long "ee": {Liebe} "love". {eu} and {äu} sound like "oy": {neu} "new".
+
+## Vowels with two dots
+
+{ä} is like the "e" of "bed". For the {ö} of {schön} "beautiful", say "ay" with rounded lips. For the {ü} of {Tür} "door", say "ee" with rounded lips.
+
+## ch, sch, st, sp
+
+After {a}, {o}, {u}, the {ch} scrapes at the back of the throat: {Nacht} "night". After {e} and {i} it is soft, at the front of the mouth: {ich} "I", {Licht} "light". {sch} sounds like "sh". At the start of a word {st} and {sp} sound like "sht" and "shp": {Stern} "star".
+>
+<es
+El alemán usa nuestro alfabeto y cuatro letras más: {ä}, {ö}, {ü} y {ß}. La escritura es bastante regular: aprendidos los sonidos, se puede leer casi todo.
+
+## Consonantes que engañan
+
+La {w} suena como la «v» del inglés o del francés, con los dientes sobre el labio: {Wort} «palabra». La {v} suele sonar «f»: {Vater} «padre». La {z} suena «ts»: {Zeit} «tiempo». La {j} suena como la «i» de «hielo»: {ja} «sí». Ante vocal, la {s} suena como un zumbido, la «z» del inglés: {Sohn} «hijo».
+
+## Vocales en pareja
+
+{ei} suena «ai»: {mein} «mi». {ie} es una «i» larga: {Liebe} «amor». {eu} y {äu} suenan «oi»: {neu} «nuevo».
+
+## Vocales con diéresis
+
+{ä} es una «e» abierta. Para la {ö} de {schön} «bonito», di «e» con los labios redondeados. Para la {ü} de {Tür} «puerta», di «i» con los labios redondeados.
+
+## ch, sch, st, sp
+
+Tras {a}, {o}, {u}, la {ch} raspa en el fondo de la garganta, como nuestra «j»: {Nacht} «noche». Tras {e} e {i} es suave, en la parte delantera de la boca: {ich} «yo», {Licht} «luz». {sch} suena como la «sh» del inglés. Al comienzo de palabra, {st} y {sp} suenan «sht» y «shp»: {Stern} «estrella».
+>
+v das Wort=Wort: palavra | word | palabra
+v der Vater=Vater: pai | father | padre
+v die Zeit=Zeit: tempo | time | tiempo
+v der Sohn=Sohn: filho | son | hijo
+v die Liebe=Liebe: amor | love | amor
+v das Licht=Licht: luz | light | luz
+v die Nacht=Nacht: noite | night | noche
+v die Tür=Tür: porta | door | puerta
+v der Stern=Stern: estrela | star | estrella
+v schön: bonito | beautiful | bonito
+v neu: novo | new | nuevo
+r {w} soa «v», {v} costuma soar «f», {z} soa «ts». | {w} sounds like "v", {v} usually like "f", {z} like "ts". | {w} suena como la «v» inglesa, {v} suele sonar «f», {z} suena «ts».
+r {ei} soa «ai» e {ie} soa «i» longo. | {ei} sounds like "eye" and {ie} like a long "ee". | {ei} suena «ai» y {ie} suena «i» larga.
+r No fim da palavra, {b}, {d}, {g} soam «p», «t», «k»: {und} «e», {Tag} «dia». Exceções: em {-ng} não se ouve «k», e {-ig} costuma soar como em {ich}. | At the end of a word {b}, {d}, {g} sound like "p", "t", "k": {und} "and", {Tag} "day". Exceptions: in {-ng} no "k" is heard, and {-ig} usually sounds as in {ich}. | Al final de palabra, {b}, {d}, {g} suenan «p», «t», «k»: {und} «y», {Tag} «día». Excepciones: en {-ng} no se oye «k», e {-ig} suele sonar como en {ich}.
+n Onde cai a força | Where the stress falls | Dónde cae la fuerza :: Em palavras alemãs simples, a força costuma cair na primeira sílaba: VAter, HIMmel «céu». Palavras vindas de outras línguas podem fugir disso: MuSIK «música». | In simple German words the stress usually falls on the first syllable: VAter, HIMmel "heaven". Words taken from other languages may differ: MuSIK "music". | En las palabras alemanas simples, la fuerza suele caer en la primera sílaba: VAter, HIMmel «cielo». Las palabras tomadas de otras lenguas pueden variar: MuSIK «música».
+x Ich bin das Licht der Welt [JHN.8.12] :: Eu sou a luz do mundo. | I am the light of the world. | Yo soy la luz del mundo.
+x Im Anfang war das Wort [JHN.1.1] :: No princípio era a Palavra. | In the beginning was the Word. | En el principio era la Palabra.
+x Die Nacht ist schön. :: A noite é bonita. | The night is beautiful. | La noche es bonita.
+t Letras e sons | Letters and sounds | Letras y sonidos
+h Escrita | Spelling | Escritura || Som aproximado | Approximate sound | Sonido aproximado || Exemplo | Example | Ejemplo
+- w || v | v | v inglesa || Wort
+- v || f || Vater
+- z || ts || Zeit
+- ei || ai | as in "my" | ai || mein
+- ie || i longo | long "ee" | i larga || Liebe
+- eu, äu || ói | oy | oi || neu
+- sch || ch de «chave» | sh | sh inglesa || schön
+- ß || s de «sol» | s of "sun" | s de «sol» || groß
+? Que som tem o {w} de {Wort}? | What sound does the {w} of {Wort} have? | ¿Qué sonido tiene la {w} de {Wort}? :: v de «vida» | v of "very" | v del inglés «very» ;; u de «quase» | w of "water" | u de «hueso» ;; f de «fé» | f of "faith" | f de «fe» :: O {w} alemão soa «v». Quem costuma soar «f» é o {v}, como em {Vater}. | German {w} sounds like "v". The letter that usually sounds like "f" is {v}, as in {Vater}. | La {w} alemana suena como la «v» inglesa. La que suele sonar «f» es la {v}, como en {Vater}.
+_ Complete: «Ich bin das ___ der Welt» («Eu sou a luz do mundo»). | Fill in: "Ich bin das ___ der Welt" ("I am the light of the world"). | Completa: «Ich bin das ___ der Welt» («Yo soy la luz del mundo»). :: Licht :: Tem o {ch} suave, como em {ich}. | It has the soft {ch}, as in {ich}. | Tiene la {ch} suave, como en {ich}. :: {Licht} é «luz». O {ch} vem depois de {i}, por isso é suave. | {Licht} is "light". The {ch} comes after {i}, so it is soft. | {Licht} es «luz». La {ch} va tras {i}, por eso es suave.
+? Em qual palavra o {ch} raspa no fundo da garganta? | In which word does {ch} scrape at the back of the throat? | ¿En qué palabra la {ch} raspa en el fondo de la garganta? :: Nacht ;; Licht ;; ich :: Depois de {a}, {o}, {u}, o {ch} é de garganta; depois de {i}, é suave. | After {a}, {o}, {u} the {ch} comes from the throat; after {i} it is soft. | Tras {a}, {o}, {u} la {ch} es de garganta; tras {i} es suave.
+& Ligue a escrita ao som. | Match the spelling with the sound. | Une la escritura con el sonido. :: ei = «ai» de «pai» | "y" of "my" | «ay» de «hay» ;; ie = «i» longo | long "ee" | «i» larga ;; eu = «ói» de «dói» | "oy" of "boy" | «oy» de «hoy» ;; z = «ts» | "ts" | «ts» :: Em {ei} e {ie} ajuda olhar a segunda letra: {ei} termina em som de «i», {ie} é só um «i» comprido. | For {ei} and {ie}, use the English name of the second letter: {ei} sounds like "I", {ie} sounds like "E". | En {ei} y {ie} ayuda mirar el final: {ei} acaba en sonido «i», {ie} es solo una «i» larga.
+
+# A ortografia | Spelling | La ortografía
+~ das Himmelreich, groß, dass
+@ fund
+% JHN.20.28, MAT.5.3, JHN.3.16
+<pt
+Três hábitos da escrita alemã saltam aos olhos: maiúsculas, palavras longas e a letra {ß}.
+
+## Todo substantivo com maiúscula
+
+O nome de pessoa, coisa ou ideia leva maiúscula em qualquer lugar da frase: {das Haus} «a casa», {der Glaube} «a fé». Isso ajuda a leitura: a maiúscula mostra onde estão os nomes. {ich} «eu» fica minúsculo no meio da frase.
+
+## Palavras que se juntam
+
+O alemão une palavras sem espaço: {Himmel} «céu» + {Reich} «reino» dá {Himmelreich} «reino dos céus». Leia de trás para a frente: a última parte diz o que a coisa é.
+
+## ß ou ss
+
+Depois de vogal longa ou dupla usa-se {ß}: {groß} «grande», {heiß} «quente». Depois de vogal curta usa-se {ss}: {der Fluss} «o rio», {dass} «que».
+
+## A grafia da Bíblia de Lutero
+
+Os versículos deste curso vêm da edição de 1912, com grafia antiga. Ali se lê {daß}, {muß}, {laßt}; hoje se escreve {dass}, {muss}, {lasst}. O som é o mesmo.
+
+## A vírgula
+
+A vírgula separa a oração que depende de outra: {Ich weiß, dass er kommt} «sei que ele vem».
+>
+<en
+Three habits of German spelling stand out: capital letters, long words and the letter {ß}.
+
+## Every noun has a capital
+
+The name of a person, thing or idea takes a capital anywhere in the sentence: {das Haus} "the house", {der Glaube} "faith". This helps reading: capitals show where the nouns are. {ich} "I" stays small in mid-sentence, unlike English.
+
+## Words that join
+
+German joins words without a space: {Himmel} "heaven" + {Reich} "kingdom" gives {Himmelreich} "kingdom of heaven". Read from the end: the last part tells you what the thing is.
+
+## ß or ss
+
+After a long vowel or a vowel pair use {ß}: {groß} "big", {heiß} "hot". After a short vowel use {ss}: {der Fluss} "the river", {dass} "that".
+
+## The spelling of the Luther Bible
+
+The verses in this course come from the 1912 edition, in the old spelling. There you read {daß}, {muß}, {laßt}; today people write {dass}, {muss}, {lasst}. The sound is the same.
+
+## The comma
+
+A comma separates a clause that depends on another: {Ich weiß, dass er kommt} "I know that he is coming". English has no comma there.
+>
+<es
+Tres hábitos de la escritura alemana saltan a la vista: las mayúsculas, las palabras largas y la letra {ß}.
+
+## Todo sustantivo con mayúscula
+
+El nombre de persona, cosa o idea lleva mayúscula en cualquier lugar de la frase: {das Haus} «la casa», {der Glaube} «la fe». Eso ayuda a leer: la mayúscula muestra dónde están los nombres. {ich} «yo» va en minúscula en medio de la frase.
+
+## Palabras que se juntan
+
+El alemán une palabras sin espacio: {Himmel} «cielo» + {Reich} «reino» da {Himmelreich} «reino de los cielos». Lee desde el final: la última parte dice qué es la cosa.
+
+## ß o ss
+
+Tras vocal larga o doble se usa {ß}: {groß} «grande», {heiß} «caliente». Tras vocal corta se usa {ss}: {der Fluss} «el río», {dass} «que».
+
+## La grafía de la Biblia de Lutero
+
+Los versículos de este curso vienen de la edición de 1912, con grafía antigua. Allí se lee {daß}, {muß}, {laßt}; hoy se escribe {dass}, {muss}, {lasst}. El sonido es el mismo.
+
+## La coma
+
+La coma separa la oración que depende de otra: {Ich weiß, dass er kommt} «sé que él viene». En español ahí no hay coma.
+>
+v das Haus=Haus: casa | house | casa
+v der Glaube=Glaube: fé | faith | fe
+v der Himmel=Himmel: céu | heaven, sky | cielo
+v das Himmelreich=Himmelreich: reino dos céus | kingdom of heaven | reino de los cielos
+v der Weinstock=Weinstock: videira | vine | vid
+v das Abendmahl=Abendmahl: ceia, Santa Ceia | supper, Lord's Supper | cena, Santa Cena
+v der Handschuh=Handschuh: luva | glove | guante
+v der Fluss=Fluss: rio | river | río
+v groß: grande | big, great | grande
+v dass: que | that | que
+r Substantivo leva maiúscula em qualquer lugar da frase. | A noun has a capital anywhere in the sentence. | El sustantivo lleva mayúscula en cualquier lugar de la frase.
+r {ß} depois de vogal longa ou dupla; {ss} depois de vogal curta. | {ß} after a long vowel or vowel pair; {ss} after a short vowel. | {ß} tras vocal larga o doble; {ss} tras vocal corta.
+r Onde a Bíblia de 1912 traz {daß}, hoje se escreve {dass}. | Where the 1912 Bible has {daß}, people now write {dass}. | Donde la Biblia de 1912 trae {daß}, hoy se escribe {dass}.
+n HERR em maiúsculas | HERR in capitals | HERR en mayúsculas :: {Herr} é «senhor». Na Bíblia de Lutero, {HERR} todo em maiúsculas marca «o Senhor», e no Antigo Testamento corresponde ao nome de Deus. Sem teclado alemão, escreve-se {ae}, {oe}, {ue} e {ss} no lugar de {ä}, {ö}, {ü} e {ß}. | {Herr} is "lord" or "sir". In the Luther Bible {HERR} in full capitals marks "the Lord", and in the Old Testament it stands for the name of God. Without a German keyboard people write {ae}, {oe}, {ue} and {ss} for {ä}, {ö}, {ü} and {ß}. | {Herr} es «señor». En la Biblia de Lutero, {HERR} todo en mayúsculas marca «el Señor», y en el Antiguo Testamento corresponde al nombre de Dios. Sin teclado alemán se escribe {ae}, {oe}, {ue} y {ss} en lugar de {ä}, {ö}, {ü} y {ß}.
+x Mein HERR und mein Gott! [JHN.20.28] :: Meu Senhor e meu Deus! | My Lord and my God! | ¡Mi Señor y mi Dios!
+x daß er seinen eingeborenen Sohn gab [JHN.3.16] :: Que ele deu o seu Filho unigênito. | That he gave his only begotten Son. | Que él dio a su Hijo unigénito.
+x Ich weiß, dass das Haus groß ist. :: Sei que a casa é grande. | I know that the house is big. | Sé que la casa es grande.
+t Grafia de 1912 e grafia atual | Spelling of 1912 and today | Grafía de 1912 y grafía actual
+h Bíblia de 1912 | 1912 Bible | Biblia de 1912 || Hoje | Today | Hoy || Sentido | Meaning | Sentido
+- daß || dass || que | that | que
+- muß || muss || deve | must | debe
+- laßt || lasst || deixai | let | dejad
+- groß || groß || grande | big, great | grande
+? Qual frase está escrita corretamente? | Which sentence is written correctly? | ¿Qué frase está bien escrita? :: Das Licht ist im Haus. ;; Das licht ist im haus. ;; Das Licht Ist im Haus. :: {Licht} e {Haus} são substantivos e levam maiúscula; {ist} é verbo e não leva. | {Licht} and {Haus} are nouns and take a capital; {ist} is a verb and does not. | {Licht} y {Haus} son sustantivos y llevan mayúscula; {ist} es verbo y no la lleva.
+_ Complete na grafia de hoje: «Ich weiß, ___ er kommt» («sei que ele vem»). | Fill in, in today's spelling: "Ich weiß, ___ er kommt" ("I know that he is coming"). | Completa con la grafía de hoy: «Ich weiß, ___ er kommt» («sé que él viene»). :: dass :: Na Bíblia de 1912 é {daß}. | In the 1912 Bible it is {daß}. | En la Biblia de 1912 es {daß}. :: A vogal é curta, então hoje se escreve {ss}. | The vowel is short, so today it is written with {ss}. | La vocal es corta, así que hoy se escribe con {ss}.
+? Qual destas grafias continua correta hoje? | Which of these spellings is still correct today? | ¿Cuál de estas grafías sigue siendo correcta hoy? :: groß ;; muß ;; Fluß :: Em {groß} a vogal é longa e o {ß} fica. As outras têm vogal curta: {muss}, {Fluss}. | In {groß} the vowel is long and {ß} stays. The others have a short vowel: {muss}, {Fluss}. | En {groß} la vocal es larga y la {ß} se queda. Las otras tienen vocal corta: {muss}, {Fluss}.
+& Ligue a palavra composta ao sentido. | Match the compound with its meaning. | Une la palabra compuesta con su sentido. :: Himmelreich = reino dos céus | kingdom of heaven | reino de los cielos ;; Weinstock = videira | vine | vid ;; Abendmahl = ceia | supper | cena ;; Handschuh = luva | glove | guante :: {Handschuh} é «sapato da mão»: {Hand} «mão» + {Schuh} «sapato». A última parte é a base. | {Handschuh} is a "shoe for the hand": {Hand} "hand" + {Schuh} "shoe". The last part is the base. | {Handschuh} es «zapato de la mano»: {Hand} «mano» + {Schuh} «zapato». La última parte es la base.
+
+# O artigo definido | The definite article | El artículo definido
+~ der Vater, die Mutter, das Kind
+@ art
+% JHN.14.6, JHN.10.9, GEN.1.4
+<pt
+O alemão tem três gêneros: masculino, feminino e neutro. O artigo mostra qual: {der Vater} «o pai», {die Mutter} «a mãe», {das Kind} «a criança».
+
+## O gênero é da palavra
+
+Nem sempre ele combina com o português: {die Sonne} «o sol» é feminino e {der Mond} «a lua» é masculino. Aprenda cada nome junto com o artigo.
+
+## No plural, die
+
+No plural os três gêneros usam o mesmo artigo: {die Väter}, {die Mütter}, {die Kinder}.
+
+## O artigo muda com o papel na frase
+
+Quem age é o sujeito: {Der Vater kommt} «o pai vem». Quem recebe a ação é o objeto direto: {Ich sehe den Vater} «vejo o pai». Só o masculino mudou, de {der} para {den}. O feminino, o neutro e o plural ficam iguais: {Ich sehe die Mutter}, {Ich sehe das Kind}.
+
+Esses papéis se chamam casos. São quatro, e cada um terá sua lição. A tabela abaixo é um mapa para consultar; por agora bastam as duas primeiras linhas.
+>
+<en
+German has three genders: masculine, feminine and neuter. The article shows which: {der Vater} "the father", {die Mutter} "the mother", {das Kind} "the child".
+
+## Gender belongs to the word
+
+Things have gender too, not only people: {die Sonne} "the sun" is feminine and {der Mond} "the moon" is masculine. Learn each noun together with its article.
+
+## In the plural, die
+
+In the plural all three genders use the same article: {die Väter}, {die Mütter}, {die Kinder}.
+
+## The article changes with the role in the sentence
+
+The one who acts is the subject: {Der Vater kommt} "the father is coming". The one who receives the action is the direct object: {Ich sehe den Vater} "I see the father". Only the masculine changed, from {der} to {den}. Feminine, neuter and plural stay the same: {Ich sehe die Mutter}, {Ich sehe das Kind}.
+
+These roles are called cases. There are four, and each will have its own lesson. The table below is a map to consult; for now the first two rows are enough.
+>
+<es
+El alemán tiene tres géneros: masculino, femenino y neutro. El artículo muestra cuál: {der Vater} «el padre», {die Mutter} «la madre», {das Kind} «el niño».
+
+## El género es de la palabra
+
+No siempre coincide con el español: {die Sonne} «el sol» es femenino y {der Mond} «la luna» es masculino. Aprende cada nombre junto con su artículo.
+
+## En plural, die
+
+En plural los tres géneros usan el mismo artículo: {die Väter}, {die Mütter}, {die Kinder}.
+
+## El artículo cambia con el papel en la frase
+
+Quien actúa es el sujeto: {Der Vater kommt} «el padre viene». Quien recibe la acción es el objeto directo: {Ich sehe den Vater} «veo al padre». Solo cambió el masculino, de {der} a {den}. El femenino, el neutro y el plural quedan igual: {Ich sehe die Mutter}, {Ich sehe das Kind}.
+
+Esos papeles se llaman casos. Son cuatro, y cada uno tendrá su lección. La tabla de abajo es un mapa para consultar; por ahora bastan las dos primeras filas.
+>
+v die Mutter=Mutter: mãe | mother | madre
+v das Kind=Kind: criança, filho | child | niño, hijo
+v die Sonne=Sonne: sol | sun | sol
+v der Mond=Mond: lua | moon | luna
+v der Weg=Weg: caminho | way | camino
+v die Wahrheit=Wahrheit: verdade | truth | verdad
+v das Leben=Leben: vida | life | vida
+v die Finsternis=Finsternis: trevas | darkness | tinieblas
+v der Anfang=Anfang: princípio | beginning | principio
+v sehen: ver | to see | ver
+v kommen: vir | to come | venir
+r Masculino {der}, feminino {die}, neutro {das}; plural {die} para todos. | Masculine {der}, feminine {die}, neuter {das}; plural {die} for all. | Masculino {der}, femenino {die}, neutro {das}; plural {die} para todos.
+r No objeto direto, só o masculino muda: {der} vira {den}. | In the direct object only the masculine changes: {der} becomes {den}. | En el objeto directo solo cambia el masculino: {der} pasa a {den}.
+r Aprenda o nome sempre com o artigo: {die Sonne}, e não só {Sonne}. | Learn the noun with its article: {die Sonne}, not just {Sonne}. | Aprende el nombre con su artículo: {die Sonne}, y no solo {Sonne}.
+n Artigo colado na preposição | Article joined to the preposition | Artículo unido a la preposición :: {im} é {in dem} «no», {am} é {an dem}, {zum} é {zu dem}, {zur} é {zu der}, {vom} é {von dem}. É como «no» e «do» em português. | {im} is {in dem} "in the", {am} is {an dem} "at the", {zum} is {zu dem} "to the", {zur} is {zu der} "to the", {vom} is {von dem} "from the". | {im} es {in dem} «en el», {am} es {an dem}, {zum} es {zu dem}, {zur} es {zu der}, {vom} es {von dem}. Es como «al» y «del» en español.
+x Ich bin der Weg und die Wahrheit und das Leben [JHN.14.6] :: Eu sou o caminho e a verdade e a vida. | I am the way and the truth and the life. | Yo soy el camino y la verdad y la vida.
+x Ich bin die Tür [JHN.10.9] :: Eu sou a porta. | I am the door. | Yo soy la puerta.
+x Da schied Gott das Licht von der Finsternis [GEN.1.4] :: Então Deus separou a luz das trevas. | Then God separated the light from the darkness. | Entonces Dios separó la luz de las tinieblas.
+x Die Mutter sieht den Mond. :: A mãe vê a lua. | The mother sees the moon. | La madre ve la luna.
+t O artigo definido nos quatro casos | The definite article in the four cases | El artículo definido en los cuatro casos
+h Papel | Role | Papel || Masc. || Fem. || Neutro | Neuter | Neutro || Plural
+- sujeito (nominativo) | subject (nominative) | sujeto (nominativo) || der || die || das || die
+- objeto direto (acusativo) | direct object (accusative) | objeto directo (acusativo) || den || die || das || die
+- a quem (dativo) | to whom (dative) | a quién (dativo) || dem || der || dem || den
+- de quem (genitivo) | whose (genitive) | de quién (genitivo) || des || der || des || der
+? Que artigo leva {Kind}? | Which article goes with {Kind}? | ¿Qué artículo lleva {Kind}? :: das ;; der ;; die :: {Kind} é neutro, qualquer que seja o sexo da criança. | {Kind} is neuter, whatever the sex of the child. | {Kind} es neutro, sea cual sea el sexo del niño.
+_ Ponha o artigo definido: «Hier ist ___ Mutter» («Aqui está a mãe»). | Add the definite article: "Hier ist ___ Mutter" ("Here is the mother"). | Pon el artículo definido: «Hier ist ___ Mutter» («Aquí está la madre»). :: die :: Feminino, sujeito. | Feminine, subject. | Femenino, sujeto. :: O artigo feminino do sujeito é {die}. | The feminine article of the subject is {die}. | El artículo femenino del sujeto es {die}.
+? Complete: «Ich sehe ___ Vater» («Vejo o pai»). | Fill in: "Ich sehe ___ Vater" ("I see the father"). | Completa: «Ich sehe ___ Vater» («Veo al padre»). :: den ;; der ;; die :: O pai recebe a ação de ver: é objeto direto, e o masculino passa de {der} a {den}. | The father receives the action of seeing: he is the direct object, and the masculine goes from {der} to {den}. | El padre recibe la acción de ver: es objeto directo, y el masculino pasa de {der} a {den}.
+& Ligue a forma curta às duas palavras. | Match the short form with the two words. | Une la forma corta con las dos palabras. :: im = in dem ;; zum = zu dem ;; zur = zu der ;; vom = von dem :: A última letra mostra o artigo: {m} de {dem}, {r} de {der}. | The last letter shows the article: {m} from {dem}, {r} from {der}. | La última letra muestra el artículo: {m} de {dem}, {r} de {der}.
+
+# ein, eine e kein | ein, eine and kein | ein, eine y kein
+~ ein Mensch, eine Tür, kein Brot
+@ art
+% LUK.15.11, LUK.1.37, MRK.4.40
+<pt
+«Um» e «uma» são {ein} e {eine}. O masculino e o neutro usam {ein}: {ein Mann} «um homem», {ein Kind} «uma criança». O feminino usa {eine}: {eine Frau} «uma mulher».
+
+## No objeto direto
+
+Outra vez só o masculino muda: {Ich sehe einen Mann} «vejo um homem». Mas {Ich sehe eine Frau}, {Ich sehe ein Kind}.
+
+## Não existe «uns»
+
+{ein} não tem plural. «Tenho filhos» é {Ich habe Kinder}, sem artigo.
+
+## kein, a negação do nome
+
+Para negar um nome com {ein} ou sem artigo, usa-se {kein} «nenhum»: {Das ist kein Brot} «isto não é pão», {Ich habe keinen Bruder} «não tenho irmão». {kein} tem as mesmas terminações de {ein} e também plural: {keine Kinder}.
+
+## nicht, para o resto
+
+{nicht} «não» nega o verbo, o adjetivo ou o nome com artigo definido: {Er kommt nicht} «ele não vem», {Das ist nicht der Vater} «este não é o pai».
+>
+<en
+"A" and "an" are {ein} and {eine}. Masculine and neuter use {ein}: {ein Mann} "a man", {ein Kind} "a child". Feminine uses {eine}: {eine Frau} "a woman".
+
+## In the direct object
+
+Again only the masculine changes: {Ich sehe einen Mann} "I see a man". But {Ich sehe eine Frau}, {Ich sehe ein Kind}.
+
+## No plural
+
+{ein} has no plural. "I have children" is {Ich habe Kinder}, with no article, as in English.
+
+## kein, negating the noun
+
+To negate a noun that has {ein} or no article, use {kein} "no, not any": {Das ist kein Brot} "that is not bread", {Ich habe keinen Bruder} "I have no brother". {kein} takes the same endings as {ein} and also has a plural: {keine Kinder}.
+
+## nicht, for the rest
+
+{nicht} "not" negates the verb, the adjective or a noun with the definite article: {Er kommt nicht} "he is not coming", {Das ist nicht der Vater} "that is not the father".
+>
+<es
+«Un» y «una» son {ein} y {eine}. El masculino y el neutro usan {ein}: {ein Mann} «un hombre», {ein Kind} «un niño». El femenino usa {eine}: {eine Frau} «una mujer».
+
+## En el objeto directo
+
+Otra vez solo cambia el masculino: {Ich sehe einen Mann} «veo a un hombre». Pero {Ich sehe eine Frau}, {Ich sehe ein Kind}.
+
+## No existe «unos»
+
+{ein} no tiene plural. «Tengo hijos» es {Ich habe Kinder}, sin artículo.
+
+## kein, la negación del nombre
+
+Para negar un nombre con {ein} o sin artículo se usa {kein} «ningún»: {Das ist kein Brot} «esto no es pan», {Ich habe keinen Bruder} «no tengo hermano». {kein} lleva las mismas terminaciones que {ein} y también tiene plural: {keine Kinder}.
+
+## nicht, para el resto
+
+{nicht} «no» niega el verbo, el adjetivo o el nombre con artículo definido: {Er kommt nicht} «él no viene», {Das ist nicht der Vater} «este no es el padre».
+>
+v ein: um | a, one | un
+v kein: nenhum | no, not any | ningún
+v nicht: não | not | no
+v der Mann=Mann: homem | man | hombre
+v die Frau=Frau: mulher | woman | mujer
+v der Mensch=Mensch: ser humano | human being | ser humano
+v der Bruder=Bruder: irmão | brother | hermano
+v das Brot=Brot: pão | bread | pan
+v das Ding=Ding: coisa | thing | cosa
+v haben: ter | to have | tener
+r {ein} no masculino e no neutro, {eine} no feminino. | {ein} for masculine and neuter, {eine} for feminine. | {ein} en masculino y neutro, {eine} en femenino.
+r Objeto direto masculino: {einen}, {keinen}. | Masculine direct object: {einen}, {keinen}. | Objeto directo masculino: {einen}, {keinen}.
+r {kein} nega o nome com {ein} ou sem artigo; {nicht} nega o resto. | {kein} negates a noun with {ein} or without article; {nicht} negates the rest. | {kein} niega el nombre con {ein} o sin artículo; {nicht} niega el resto.
+n Um só ou nenhum | One or none | Uno o ninguno :: {kein} é {ein} com um {k} na frente. Se você sabe a terminação de um, sabe a do outro: {einen Weg}, {keinen Weg}. | {kein} is {ein} with a {k} in front. If you know the ending of one, you know the other: {einen Weg}, {keinen Weg}. | {kein} es {ein} con una {k} delante. Si sabes la terminación de uno, sabes la del otro: {einen Weg}, {keinen Weg}.
+x Ein Mensch hatte zwei Söhne. [LUK.15.11] :: Um homem tinha dois filhos. | A man had two sons. | Un hombre tenía dos hijos.
+x Denn bei Gott ist kein Ding unmöglich. [LUK.1.37] :: Porque para Deus nada é impossível. | For with God nothing is impossible. | Porque para Dios nada es imposible.
+x Ich habe eine Mutter und einen Bruder. :: Tenho mãe e um irmão. | I have a mother and a brother. | Tengo madre y un hermano.
+x Er hat kein Brot. :: Ele não tem pão. | He has no bread. | Él no tiene pan.
+t ein e kein | ein and kein | ein y kein
+h Papel | Role | Papel || Masc. || Fem. || Neutro | Neuter | Neutro || Plural
+- sujeito | subject | sujeto || ein, kein || eine, keine || ein, kein || keine
+- objeto direto | direct object | objeto directo || einen, keinen || eine, keine || ein, kein || keine
+- a quem (dativo) | to whom (dative) | a quién (dativo) || einem, keinem || einer, keiner || einem, keinem || keinen
+- de quem (genitivo) | whose (genitive) | de quién (genitivo) || eines, keines || einer, keiner || eines, keines || keiner
+? «Isto não é pão» é: | "That is not bread" is: | «Esto no es pan» es: :: Das ist kein Brot. ;; Das ist keine Brot. ;; Das ist keinen Brot. :: {Brot} é neutro, e o neutro usa {kein} sem terminação. | {Brot} is neuter, and the neuter uses {kein} with no ending. | {Brot} es neutro, y el neutro usa {kein} sin terminación.
+_ Complete com «um»: «Ich habe ___ Bruder» («Tenho um irmão»). | Fill in "a": "Ich habe ___ Bruder" ("I have a brother"). | Completa con «un»: «Ich habe ___ Bruder» («Tengo un hermano»). :: einen :: {Bruder} é masculino e objeto direto. | {Bruder} is masculine and the direct object. | {Bruder} es masculino y objeto directo. :: No objeto direto masculino, {ein} ganha {-en}. | In the masculine direct object {ein} gains {-en}. | En el objeto directo masculino, {ein} gana {-en}.
+? Como se diz «ele não vem»? | How do you say "he is not coming"? | ¿Cómo se dice «él no viene»? :: Er kommt nicht. ;; Er kommt kein. ;; Er kein kommt. :: Aqui se nega o verbo, e para isso serve {nicht}. | Here the verb is negated, and that is the job of {nicht}. | Aquí se niega el verbo, y para eso sirve {nicht}.
+& Ligue o alemão ao sentido. | Match the German with its meaning. | Une el alemán con su sentido. :: ein Kind = uma criança | a child | un niño ;; kein Kind = nenhuma criança | no child | ningún niño ;; das Kind = a criança | the child | el niño ;; Kinder = crianças | children | niños :: O artigo definido aponta alguém conhecido, {ein} apresenta alguém novo, {kein} nega. | The definite article points to someone known, {ein} introduces someone new, {kein} negates. | El artículo definido señala a alguien conocido, {ein} presenta a alguien nuevo, {kein} niega.
+
+# Quando não se usa artigo | When no article is used | Cuándo no se usa artículo
+~ Gott ist Liebe; ich trinke Wasser
+@ art
+% 1JN.4.8, MRK.1.16, 1CO.13.13
+<pt
+Muitas vezes o nome alemão aparece sozinho, sem {der} nem {ein}.
+
+## Profissão, origem, fé
+
+Depois de {sein} «ser», a profissão vem sem artigo: {Er ist Lehrer} «ele é professor». O mesmo vale para a origem e a fé: {Sie ist Deutsche} «ela é alemã», {Ich bin Christ} «sou cristão». Com um adjetivo, o artigo volta: {Er ist ein guter Lehrer} «ele é um bom professor».
+
+## Quantidade não medida
+
+{Ich trinke Wasser} «bebo água», {Wir essen Brot} «comemos pão».
+
+## Ideias em geral
+
+{Gott ist Liebe} «Deus é amor». Também em séries: {Glaube, Hoffnung, Liebe} «fé, esperança, amor».
+
+## Idiomas, cidades e países
+
+{Ich lerne Deutsch} «aprendo alemão». {Berlin}, {Deutschland} e {Brasilien} vão sem artigo; em português dizemos «a Alemanha», «o Brasil». Alguns poucos países têm artigo: {die Schweiz} «a Suíça», {die Türkei} «a Turquia».
+
+## Com dias e estações há artigo
+
+Ele se esconde na preposição: {am Sonntag} «no domingo», {im Sommer} «no verão».
+>
+<en
+A German noun often stands alone, without {der} or {ein}.
+
+## Profession, origin, faith
+
+After {sein} "to be", a profession has no article, unlike English: {Er ist Lehrer} "he is a teacher". The same goes for origin and faith: {Sie ist Deutsche} "she is German", {Ich bin Christ} "I am a Christian". With an adjective the article returns: {Er ist ein guter Lehrer} "he is a good teacher".
+
+## An unmeasured amount
+
+{Ich trinke Wasser} "I drink water", {Wir essen Brot} "we eat bread".
+
+## Ideas in general
+
+{Gott ist Liebe} "God is love". Also in lists: {Glaube, Hoffnung, Liebe} "faith, hope, love".
+
+## Languages, cities and countries
+
+{Ich lerne Deutsch} "I am learning German". {Berlin}, {Deutschland} "Germany" and {Brasilien} "Brazil" have no article. A few countries do: {die Schweiz} "Switzerland", {die Türkei} "Turkey".
+
+## Days and seasons have an article
+
+It hides in the preposition: {am Sonntag} "on Sunday", {im Sommer} "in summer".
+>
+<es
+Muchas veces el nombre alemán aparece solo, sin {der} ni {ein}.
+
+## Profesión, origen, fe
+
+Tras {sein} «ser», la profesión va sin artículo: {Er ist Lehrer} «él es profesor». Lo mismo vale para el origen y la fe: {Sie ist Deutsche} «ella es alemana», {Ich bin Christ} «soy cristiano». Con un adjetivo, el artículo vuelve: {Er ist ein guter Lehrer} «él es un buen profesor».
+
+## Cantidad no medida
+
+{Ich trinke Wasser} «bebo agua», {Wir essen Brot} «comemos pan».
+
+## Ideas en general
+
+{Gott ist Liebe} «Dios es amor». También en series: {Glaube, Hoffnung, Liebe} «fe, esperanza, amor».
+
+## Idiomas, ciudades y países
+
+{Ich lerne Deutsch} «aprendo alemán». {Berlin}, {Deutschland} «Alemania» y {Brasilien} «Brasil» van sin artículo. Unos pocos países lo llevan: {die Schweiz} «Suiza», {die Türkei} «Turquía».
+
+## Con días y estaciones hay artículo
+
+Se esconde en la preposición: {am Sonntag} «el domingo», {im Sommer} «en verano».
+>
+v der Lehrer=Lehrer: professor | teacher | profesor
+v der Fischer=Fischer: pescador | fisherman | pescador
+v der Christ=Christ: cristão | Christian | cristiano
+v das Wasser=Wasser: água | water | agua
+v die Hoffnung=Hoffnung: esperança | hope | esperanza
+v der Sonntag=Sonntag: domingo | Sunday | domingo
+v der Sommer=Sommer: verão | summer | verano
+v trinken: beber | to drink | beber
+v essen: comer | to eat | comer
+v lernen: aprender | to learn | aprender
+r Profissão depois de {sein}: sem artigo. Com adjetivo: {ein guter Lehrer}. | Profession after {sein}: no article. With an adjective: {ein guter Lehrer}. | Profesión tras {sein}: sin artículo. Con adjetivo: {ein guter Lehrer}.
+r Substância em quantidade não medida: sem artigo. | A substance in an unmeasured amount: no article. | Sustancia en cantidad no medida: sin artículo.
+r A maioria dos países vai sem artigo; {die Schweiz} e {die Türkei} o levam. | Most countries have no article; {die Schweiz} and {die Türkei} do. | La mayoría de los países va sin artículo; {die Schweiz} y {die Türkei} lo llevan.
+n Com ou sem artigo | With or without an article | Con o sin artículo :: No mesmo capítulo, a Bíblia de Lutero traz {Gott ist Liebe} (1 João 4:8) e {Gott ist die Liebe} (4:16). Com nomes de ideias, muitas vezes as duas formas são possíveis. | In the same chapter the Luther Bible has {Gott ist Liebe} (1 John 4:8) and {Gott ist die Liebe} (4:16). With names of ideas both forms are often possible. | En el mismo capítulo, la Biblia de Lutero trae {Gott ist Liebe} (1 Juan 4:8) y {Gott ist die Liebe} (4:16). Con nombres de ideas, muchas veces las dos formas son posibles.
+x denn Gott ist Liebe [1JN.4.8] :: Porque Deus é amor. | For God is love. | Porque Dios es amor.
+x denn sie waren Fischer [MRK.1.16] :: Porque eram pescadores. | For they were fishermen. | Porque eran pescadores.
+x Nun aber bleibt Glaube, Hoffnung, Liebe [1CO.13.13] :: Agora, porém, permanecem fé, esperança, amor. | But now remain faith, hope, love. | Pero ahora permanecen fe, esperanza, amor.
+x Ich trinke Wasser und lerne Deutsch. :: Bebo água e aprendo alemão. | I drink water and learn German. | Bebo agua y aprendo alemán.
+t Sem artigo ou com artigo | Without or with an article | Sin artículo o con artículo
+h Sem artigo | Without | Sin artículo || Com artigo | With | Con artículo
+- Er ist Lehrer. || Er ist ein guter Lehrer.
+- Ich trinke Wasser. || Das Wasser ist gut.
+- Deutschland || die Schweiz
+- Ich lerne Deutsch. || am Sonntag, im Sommer
+? «Ele é pescador» é: | "He is a fisherman" is: | «Él es pescador» es: :: Er ist Fischer. ;; Er ist einen Fischer. ;; Er ist den Fischer. :: A profissão depois de {sein} dispensa o artigo, e depois de {sein} não há objeto direto. | A profession after {sein} needs no article, and {sein} has no direct object. | La profesión tras {sein} no necesita artículo, y tras {sein} no hay objeto directo.
+_ Complete: «Er ist ___ guter Lehrer» («Ele é um bom professor»). | Fill in: "Er ist ___ guter Lehrer" ("He is a good teacher"). | Completa: «Er ist ___ guter Lehrer» («Él es un buen profesor»). :: ein :: Há um adjetivo antes da profissão. | There is an adjective before the profession. | Hay un adjetivo antes de la profesión. :: Com adjetivo, o artigo volta; no masculino depois de {sein}, ele é {ein}. | With an adjective the article returns; in the masculine after {sein} it is {ein}. | Con adjetivo, el artículo vuelve; en masculino tras {sein}, es {ein}.
+? Qual destes países leva artigo na frase comum? | Which of these countries takes an article in an ordinary sentence? | ¿Cuál de estos países lleva artículo en la frase común? :: Schweiz ;; Deutschland ;; Brasilien :: Diz-se {die Schweiz}. Os outros dois vão sem artigo. | People say {die Schweiz}. The other two have no article. | Se dice {die Schweiz}. Los otros dos van sin artículo.
+& Por que não há artigo? Ligue a frase ao motivo. | Why is there no article? Match the sentence with the reason. | ¿Por qué no hay artículo? Une la frase con el motivo. :: Er ist Fischer. = profissão | profession | profesión ;; Ich trinke Wasser. = quantidade não medida | unmeasured amount | cantidad no medida ;; Ich lerne Deutsch. = idioma | language | idioma ;; Gott ist Liebe. = ideia geral | general idea | idea general :: São os quatro usos mais comuns do nome sem artigo. | These are four very common uses of the noun without an article. | Son cuatro usos muy comunes del nombre sin artículo.
+
+# O substantivo por dentro | Inside the noun | El sustantivo por dentro
+~ der Mensch, den Menschen; der Weinstock
+@ subst
+% PSA.23.1, MAT.4.4, GEN.1.27
+<pt
+Todo substantivo alemão tem um gênero, um número (singular ou plural) e um caso. Quem mais mostra isso é o artigo; o nome em si muda pouco.
+
+## Compostos
+
+Num composto, a última parte manda. {der Wein} «o vinho» + {der Stock} «a cepa» dá {der Weinstock} «a videira». {der Tag} «o dia» + {die Zeit} «o tempo» dá {die Tageszeit} «a hora do dia», feminino por causa de {Zeit}. Às vezes entra uma letra de ligação: {Geburt} «nascimento» + {s} + {Tag} dá {der Geburtstag} «o aniversário».
+
+## Diminutivos
+
+{-chen} e {-lein} fazem «pequeno» e tornam o nome neutro: {das Brötchen} «o pãozinho». Por isso {das Mädchen} «a menina» é neutro.
+
+## Os masculinos com -n
+
+Alguns masculinos ganham {-n} ou {-en} em todas as formas, menos no sujeito singular: {der Mensch} «o ser humano», mas {Gott liebt den Menschen} «Deus ama o ser humano». Assim também {der Hirte} «o pastor», {den Hirten}; {der Name} «o nome», {den Namen}; {der Herr} «o senhor», {den Herrn}. Quase todos designam pessoas ou animais.
+>
+<en
+Every German noun has a gender, a number (singular or plural) and a case. The article shows most of this; the noun itself changes little.
+
+## Compounds
+
+In a compound the last part is in charge. {der Wein} "wine" + {der Stock} "stock, stem" gives {der Weinstock} "the vine". {der Tag} "the day" + {die Zeit} "time" gives {die Tageszeit} "the time of day", feminine because of {Zeit}. Sometimes a linking letter comes in: {Geburt} "birth" + {s} + {Tag} gives {der Geburtstag} "the birthday".
+
+## Little things
+
+{-chen} and {-lein} mean "little" and make the noun neuter: {das Brötchen} "the bread roll". That is why {das Mädchen} "the girl" is neuter.
+
+## Masculines with -n
+
+Some masculine nouns gain {-n} or {-en} in every form except the singular subject: {der Mensch} "the human being", but {Gott liebt den Menschen} "God loves the human being". Likewise {der Hirte} "the shepherd", {den Hirten}; {der Name} "the name", {den Namen}; {der Herr} "the lord", {den Herrn}. Most of them name people or animals.
+>
+<es
+Todo sustantivo alemán tiene un género, un número (singular o plural) y un caso. Lo que más lo muestra es el artículo; el nombre en sí cambia poco.
+
+## Compuestos
+
+En un compuesto manda la última parte. {der Wein} «el vino» + {der Stock} «la cepa» da {der Weinstock} «la vid». {der Tag} «el día» + {die Zeit} «el tiempo» da {die Tageszeit} «la hora del día», femenino por {Zeit}. A veces entra una letra de enlace: {Geburt} «nacimiento» + {s} + {Tag} da {der Geburtstag} «el cumpleaños».
+
+## Diminutivos
+
+{-chen} y {-lein} significan «pequeño» y hacen neutro el nombre: {das Brötchen} «el panecillo». Por eso {das Mädchen} «la niña» es neutro.
+
+## Los masculinos con -n
+
+Algunos masculinos ganan {-n} o {-en} en todas las formas, menos en el sujeto singular: {der Mensch} «el ser humano», pero {Gott liebt den Menschen} «Dios ama al ser humano». Así también {der Hirte} «el pastor», {den Hirten}; {der Name} «el nombre», {den Namen}; {der Herr} «el señor», {den Herrn}. Casi todos designan personas o animales.
+>
+v der Wein=Wein: vinho | wine | vino
+v der Tag=Tag: dia | day | día
+v die Tageszeit=Tageszeit: hora do dia | time of day | hora del día
+v der Geburtstag=Geburtstag: aniversário | birthday | cumpleaños
+v das Mädchen=Mädchen: menina | girl | niña
+v der Hirte=Hirte: pastor | shepherd | pastor
+v der Name=Name: nome | name | nombre
+v der Herr=Herr: senhor | lord, sir | señor
+v lieben: amar | to love | amar
+v schaffen: criar | to create | crear
+r O composto leva o gênero da última parte. | A compound takes the gender of its last part. | El compuesto lleva el género de la última parte.
+r Nome em {-chen} ou {-lein} é neutro. | A noun in {-chen} or {-lein} is neuter. | El nombre en {-chen} o {-lein} es neutro.
+r {der Mensch}, {der Hirte}, {der Herr}, {der Name}: com {-n} ou {-en} fora do sujeito singular. | {der Mensch}, {der Hirte}, {der Herr}, {der Name}: with {-n} or {-en} outside the singular subject. | {der Mensch}, {der Hirte}, {der Herr}, {der Name}: con {-n} o {-en} fuera del sujeto singular.
+n Herr no singular e no plural | Herr in singular and plural | Herr en singular y plural :: No singular, {Herr} ganha só {-n}: {den Herrn}. O plural é {die Herren} «os senhores». Um {e} faz a diferença. | In the singular {Herr} gains only {-n}: {den Herrn}. The plural is {die Herren} "the lords, the gentlemen". One {e} makes the difference. | En singular, {Herr} gana solo {-n}: {den Herrn}. El plural es {die Herren} «los señores». Una {e} marca la diferencia.
+x Der HERR ist mein Hirte [PSA.23.1] :: O Senhor é o meu pastor. | The Lord is my shepherd. | El Señor es mi pastor.
+x Der Mensch lebt nicht vom Brot allein [MAT.4.4] :: O ser humano não vive só de pão. | Man does not live by bread alone. | El ser humano no vive solo de pan.
+x Und Gott schuf den Menschen [GEN.1.27] :: E Deus criou o ser humano. | And God created the human being. | Y Dios creó al ser humano.
+t Masculinos com -n | Masculines with -n | Masculinos con -n
+h Papel | Role | Papel || ser humano | human being | ser humano || pastor | shepherd | pastor || senhor | lord | señor
+- sujeito | subject | sujeto || der Mensch || der Hirte || der Herr
+- objeto direto | direct object | objeto directo || den Menschen || den Hirten || den Herrn
+- a quem (dativo) | to whom (dative) | a quién (dativo) || dem Menschen || dem Hirten || dem Herrn
+- de quem (genitivo) | whose (genitive) | de quién (genitivo) || des Menschen || des Hirten || des Herrn
+- plural || die Menschen || die Hirten || die Herren
+? Que artigo leva {Tageszeit}, de {der Tag} + {die Zeit}? | Which article goes with {Tageszeit}, from {der Tag} + {die Zeit}? | ¿Qué artículo lleva {Tageszeit}, de {der Tag} + {die Zeit}? :: die ;; der ;; das :: A última parte é {Zeit}, feminina, e ela decide. | The last part is {Zeit}, feminine, and it decides. | La última parte es {Zeit}, femenina, y ella decide.
+_ Complete com {Mensch}: «Gott liebt den ___» («Deus ama o ser humano»). | Fill in with {Mensch}: "Gott liebt den ___" ("God loves the human being"). | Completa con {Mensch}: «Gott liebt den ___» («Dios ama al ser humano»). :: Menschen :: É objeto direto, e este masculino ganha uma terminação. | It is the direct object, and this masculine gains an ending. | Es objeto directo, y este masculino gana una terminación. :: {der Mensch} ganha {-en} em todas as formas, menos no sujeito singular. | {der Mensch} gains {-en} in every form except the singular subject. | {der Mensch} gana {-en} en todas las formas, menos en el sujeto singular.
+? Por que {Mädchen} é neutro? | Why is {Mädchen} neuter? | ¿Por qué {Mädchen} es neutro? :: Porque termina em {-chen} | Because it ends in {-chen} | Porque termina en {-chen} ;; Porque é um composto | Because it is a compound | Porque es un compuesto ;; Porque está no plural | Because it is plural | Porque está en plural :: O gênero segue a terminação, e não o sexo da pessoa. | The gender follows the ending, not the sex of the person. | El género sigue la terminación, y no el sexo de la persona.
+& Ligue a palavra às suas partes. | Match the word with its parts. | Une la palabra con sus partes. :: der Weinstock = der Wein + der Stock ;; die Tageszeit = der Tag + die Zeit ;; das Himmelreich = der Himmel + das Reich ;; der Geburtstag = die Geburt + der Tag :: O artigo do composto é o da segunda parte. | The article of the compound is that of the second part. | El artículo del compuesto es el de la segunda parte.
+
+# Descobrir o gênero | Working out the gender | Descubrir el género
+~ die Freiheit, der Frühling, das Zeugnis
+@ subst
+% JHN.11.25, GEN.1.5
+<pt
+O gênero se aprende com cada nome, mas o final da palavra e o sentido ajudam bastante.
+
+## Femininos
+
+São femininos os nomes em {-ung}, {-heit}, {-keit} e {-schaft}: {die Auferstehung} «a ressurreição», {die Freiheit} «a liberdade», {die Barmherzigkeit} «a misericórdia», {die Freundschaft} «a amizade». Muitos nomes em {-e} também: {die Liebe}, {die Stimme} «a voz».
+
+## Masculinos
+
+São masculinos os dias, os meses e as estações: {der Sonntag}, {der Mai}, {der Frühling} «a primavera». Também quem faz algo, em {-er}: {der Hörer} «o ouvinte».
+
+## Neutros
+
+São neutros os nomes em {-chen} e {-lein} e os verbos usados como nome: {leben} «viver» dá {das Leben} «a vida». Muitos nomes com {Ge-} no começo também: {das Gebet} «a oração».
+
+## Exceções comuns
+
+{der Name} «o nome» e {der Glaube} «a fé» são masculinos; {das Auge} «o olho» e {das Ende} «o fim» são neutros, apesar do {-e}. Os nomes em {-nis} se dividem: {die Finsternis} «as trevas», {das Zeugnis} «o testemunho».
+>
+<en
+Gender is learned with each noun, but the ending of the word and its meaning help a lot.
+
+## Feminine
+
+Nouns in {-ung}, {-heit}, {-keit} and {-schaft} are feminine: {die Auferstehung} "the resurrection", {die Freiheit} "freedom", {die Barmherzigkeit} "mercy", {die Freundschaft} "friendship". Many nouns in {-e} are too: {die Liebe}, {die Stimme} "the voice".
+
+## Masculine
+
+Days, months and seasons are masculine: {der Sonntag}, {der Mai}, {der Frühling} "spring". So are those who do something, in {-er}: {der Hörer} "the hearer".
+
+## Neuter
+
+Nouns in {-chen} and {-lein} and verbs used as nouns are neuter: {leben} "to live" gives {das Leben} "life". Many nouns beginning with {Ge-} are too: {das Gebet} "the prayer".
+
+## Common exceptions
+
+{der Name} "the name" and {der Glaube} "faith" are masculine; {das Auge} "the eye" and {das Ende} "the end" are neuter, in spite of the {-e}. Nouns in {-nis} are divided: {die Finsternis} "darkness", {das Zeugnis} "the testimony".
+>
+<es
+El género se aprende con cada nombre, pero el final de la palabra y el sentido ayudan bastante.
+
+## Femeninos
+
+Son femeninos los nombres en {-ung}, {-heit}, {-keit} y {-schaft}: {die Auferstehung} «la resurrección», {die Freiheit} «la libertad», {die Barmherzigkeit} «la misericordia», {die Freundschaft} «la amistad». Muchos nombres en {-e} también: {die Liebe}, {die Stimme} «la voz».
+
+## Masculinos
+
+Son masculinos los días, los meses y las estaciones: {der Sonntag}, {der Mai}, {der Frühling} «la primavera». También quien hace algo, en {-er}: {der Hörer} «el oyente».
+
+## Neutros
+
+Son neutros los nombres en {-chen} y {-lein} y los verbos usados como nombre: {leben} «vivir» da {das Leben} «la vida». Muchos nombres con {Ge-} al comienzo también: {das Gebet} «la oración».
+
+## Excepciones comunes
+
+{der Name} «el nombre» y {der Glaube} «la fe» son masculinos; {das Auge} «el ojo» y {das Ende} «el fin» son neutros, a pesar de la {-e}. Los nombres en {-nis} se dividen: {die Finsternis} «las tinieblas», {das Zeugnis} «el testimonio».
+>
+v die Auferstehung=Auferstehung: ressurreição | resurrection | resurrección
+v die Freiheit=Freiheit: liberdade | freedom | libertad
+v die Barmherzigkeit=Barmherzigkeit: misericórdia | mercy | misericordia
+v die Stimme=Stimme: voz | voice | voz
+v der Frühling=Frühling: primavera | spring | primavera
+v das Gebet=Gebet: oração | prayer | oración
+v das Zeugnis=Zeugnis: testemunho | testimony | testimonio
+v das Auge=Auge: olho | eye | ojo
+v das Ende=Ende: fim | end | fin
+v der See=See: lago | lake | lago
+v die See=See: mar | sea | mar
+r {-ung}, {-heit}, {-keit}, {-schaft}: feminino. | {-ung}, {-heit}, {-keit}, {-schaft}: feminine. | {-ung}, {-heit}, {-keit}, {-schaft}: femenino.
+r Dias, meses e estações: masculino. | Days, months and seasons: masculine. | Días, meses y estaciones: masculino.
+r Verbo usado como nome: neutro, com maiúscula: {das Leben}. | A verb used as a noun: neuter, with a capital: {das Leben}. | Verbo usado como nombre: neutro, con mayúscula: {das Leben}.
+n O artigo muda o sentido | The article changes the meaning | El artículo cambia el sentido :: Há pares em que só o gênero separa dois sentidos: {der See} «o lago», {die See} «o mar»; {der Leiter} «o líder», {die Leiter} «a escada de mão». | In some pairs only the gender separates two meanings: {der See} "the lake", {die See} "the sea"; {der Leiter} "the leader", {die Leiter} "the ladder". | Hay pares en que solo el género separa dos sentidos: {der See} «el lago», {die See} «el mar»; {der Leiter} «el líder», {die Leiter} «la escalera de mano».
+x Ich bin die Auferstehung und das Leben. [JHN.11.25] :: Eu sou a ressurreição e a vida. | I am the resurrection and the life. | Yo soy la resurrección y la vida.
+x und nannte das Licht Tag und die Finsternis Nacht [GEN.1.5] :: E chamou a luz «dia» e as trevas «noite». | And called the light "day" and the darkness "night". | Y llamó a la luz «día» y a las tinieblas «noche».
+x Der Frühling ist schön. :: A primavera é bonita. | Spring is beautiful. | La primavera es bonita.
+t Pistas de gênero | Clues to gender | Pistas de género
+h Pista | Clue | Pista || Gênero | Gender | Género || Exemplo | Example | Ejemplo
+- -ung || feminino | feminine | femenino || die Auferstehung
+- -heit, -keit || feminino | feminine | femenino || die Freiheit
+- -schaft || feminino | feminine | femenino || die Freundschaft
+- dias, meses, estações | days, months, seasons | días, meses, estaciones || masculino | masculine | masculino || der Frühling
+- -chen, -lein || neutro | neuter | neutro || das Mädchen
+- verbo como nome | verb as noun | verbo como nombre || neutro | neuter | neutro || das Leben
+? Que artigo leva {Hoffnung}? | Which article goes with {Hoffnung}? | ¿Qué artículo lleva {Hoffnung}? :: die ;; der ;; das :: Termina em {-ung}, e esses nomes são femininos. | It ends in {-ung}, and such nouns are feminine. | Termina en {-ung}, y esos nombres son femeninos.
+_ Ponha o artigo definido: «Gott gibt uns ___ Freiheit» («Deus nos dá a liberdade»). | Add the definite article: "Gott gibt uns ___ Freiheit" ("God gives us freedom", literally "the freedom"). | Pon el artículo definido: «Gott gibt uns ___ Freiheit» («Dios nos da la libertad»). :: die :: Olhe o final {-heit}. | Look at the ending {-heit}. | Mira el final {-heit}. :: {-heit} é feminino, e o objeto direto feminino usa a mesma forma do sujeito. | {-heit} is feminine, and the feminine direct object has the same form as the subject. | {-heit} es femenino, y el objeto directo femenino usa la misma forma que el sujeto.
+? Qual destes nomes em {-e} é masculino? | Which of these nouns in {-e} is masculine? | ¿Cuál de estos nombres en {-e} es masculino? :: Glaube ;; Stimme ;; Liebe :: {der Glaube} é uma exceção; {die Stimme} e {die Liebe} seguem a tendência. | {der Glaube} is an exception; {die Stimme} and {die Liebe} follow the tendency. | {der Glaube} es una excepción; {die Stimme} y {die Liebe} siguen la tendencia.
+& Ligue o nome ao sentido. | Match the noun with its meaning. | Une el nombre con su sentido. :: der See = lago | lake | lago ;; die See = mar | sea | mar ;; der Leiter = líder | leader | líder ;; die Leiter = escada de mão | ladder | escalera de mano :: A escrita é igual; só o artigo separa os sentidos. | The spelling is the same; only the article separates the meanings. | La escritura es igual; solo el artículo separa los sentidos.
+
+# O plural | The plural | El plural
+~ Tage, Kinder, Frauen, Engel, Autos
+@ subst
+% JHN.10.27, JHN.15.5, LUK.15.11
+<pt
+O plural alemão tem cinco modelos. O artigo é {die} em todos, e vale aprender o plural junto com o nome.
+
+## Com -e
+
+{der Tag} vira {die Tage}. Muitos masculinos ganham trema: {der Sohn}, {die Söhne}.
+
+## Com -er
+
+Comum em neutros curtos: {das Kind}, {die Kinder}. Se a vogal for {a}, {o}, {u} ou {au}, entra o trema: {das Haus}, {die Häuser}; {der Mann}, {die Männer}.
+
+## Com -n ou -en
+
+É o modelo da maior parte dos femininos: {die Seele} «a alma», {die Seelen}; {die Frau}, {die Frauen}.
+
+## Sem terminação
+
+Masculinos e neutros em {-er}, {-el}, {-en} costumam ficar iguais: {der Engel} «o anjo», {die Engel}. Alguns só ganham trema: {der Vater}, {die Väter}.
+
+## Com -s
+
+Sobretudo palavras vindas de fora: {das Auto}, {die Autos}.
+
+## Mais um n
+
+Depois de {mit} «com» e nas outras formas do dativo, o plural ganha {-n}: {mit den Kindern} «com as crianças». Os que já terminam em {-n} ou {-s} não mudam.
+>
+<en
+The German plural has five patterns. The article is {die} in all of them, and it pays to learn the plural together with the noun.
+
+## With -e
+
+{der Tag} becomes {die Tage}. Many masculines gain two dots: {der Sohn}, {die Söhne}.
+
+## With -er
+
+Common in short neuters: {das Kind}, {die Kinder}. If the vowel is {a}, {o}, {u} or {au}, it takes the dots: {das Haus}, {die Häuser}; {der Mann}, {die Männer}.
+
+## With -n or -en
+
+This is the pattern of most feminines: {die Seele} "the soul", {die Seelen}; {die Frau}, {die Frauen}.
+
+## No ending
+
+Masculines and neuters in {-er}, {-el}, {-en} usually stay the same: {der Engel} "the angel", {die Engel}. Some gain only the dots: {der Vater}, {die Väter}.
+
+## With -s
+
+Mostly words from abroad: {das Auto} "the car", {die Autos}.
+
+## One more n
+
+After {mit} "with" and in the other dative forms the plural gains {-n}: {mit den Kindern} "with the children". Those already ending in {-n} or {-s} do not change.
+>
+<es
+El plural alemán tiene cinco modelos. El artículo es {die} en todos, y conviene aprender el plural junto con el nombre.
+
+## Con -e
+
+{der Tag} pasa a {die Tage}. Muchos masculinos ganan diéresis: {der Sohn}, {die Söhne}.
+
+## Con -er
+
+Común en neutros cortos: {das Kind}, {die Kinder}. Si la vocal es {a}, {o}, {u} o {au}, entra la diéresis: {das Haus}, {die Häuser}; {der Mann}, {die Männer}.
+
+## Con -n o -en
+
+Es el modelo de la mayor parte de los femeninos: {die Seele} «el alma», {die Seelen}; {die Frau}, {die Frauen}.
+
+## Sin terminación
+
+Los masculinos y neutros en {-er}, {-el}, {-en} suelen quedar igual: {der Engel} «el ángel», {die Engel}. Algunos solo ganan diéresis: {der Vater}, {die Väter}.
+
+## Con -s
+
+Sobre todo palabras venidas de fuera: {das Auto}, {die Autos}.
+
+## Una n más
+
+Tras {mit} «con» y en las otras formas del dativo, el plural gana {-n}: {mit den Kindern} «con los niños». Los que ya terminan en {-n} o {-s} no cambian.
+>
+v die Seele=Seele: alma | soul | alma
+v der Engel=Engel: anjo | angel | ángel
+v das Auto=Auto: carro | car | coche
+v das Schaf=Schaf: ovelha | sheep | oveja
+v die Rebe=Rebe: ramo (da videira) | branch (of the vine) | sarmiento
+v die Wohnung=Wohnung: morada, apartamento | dwelling, flat | morada, piso
+v zwei: dois | two | dos
+v hören: ouvir | to hear | oír
+v mit: com | with | con
+r O artigo do plural é {die} para os três gêneros. | The plural article is {die} for all three genders. | El artículo del plural es {die} para los tres géneros.
+r A maior parte dos femininos faz o plural em {-n} ou {-en}. | Most feminines form the plural in {-n} or {-en}. | La mayor parte de los femeninos hace el plural en {-n} o {-en}.
+r No dativo plural entra {-n}: {mit den Kindern}. | The dative plural adds {-n}: {mit den Kindern}. | En el dativo plural entra {-n}: {mit den Kindern}.
+n Dois plurais de Wort | Two plurals of Wort | Dos plurales de Wort :: {die Worte} são palavras ditas, um discurso: {meine Worte} «as minhas palavras». {die Wörter} são palavras soltas, como as de um dicionário. | {die Worte} are words spoken, a message: {meine Worte} "my words". {die Wörter} are separate words, as in a dictionary. | {die Worte} son palabras dichas, un discurso: {meine Worte} «mis palabras». {die Wörter} son palabras sueltas, como las de un diccionario.
+x Denn meine Schafe hören meine Stimme [JHN.10.27] :: Porque as minhas ovelhas ouvem a minha voz. | For my sheep hear my voice. | Porque mis ovejas oyen mi voz.
+x Ich bin der Weinstock, ihr seid die Reben. [JHN.15.5] :: Eu sou a videira, vós sois os ramos. | I am the vine, you are the branches. | Yo soy la vid, vosotros sois los sarmientos.
+x In meines Vaters Hause sind viele Wohnungen. [JHN.14.2] :: Na casa de meu Pai há muitas moradas. | In my Father's house are many dwellings. | En la casa de mi Padre hay muchas moradas.
+x Die Kinder hören die Mutter. :: As crianças ouvem a mãe. | The children hear the mother. | Los niños oyen a la madre.
+t Os cinco modelos | The five patterns | Los cinco modelos
+h Modelo | Pattern | Modelo || Singular || Plural
+- -e || der Tag, der Sohn || die Tage, die Söhne
+- -er || das Kind, das Haus || die Kinder, die Häuser
+- -n, -en || die Seele, die Frau || die Seelen, die Frauen
+- sem terminação | no ending | sin terminación || der Engel, der Vater || die Engel, die Väter
+- -s || das Auto || die Autos
+? Qual é o plural de {das Haus}? | What is the plural of {das Haus}? | ¿Cuál es el plural de {das Haus}? :: die Häuser ;; die Hausen ;; die Hauses :: Neutro curto: {-er} e trema na vogal. | A short neuter: {-er} and dots on the vowel. | Neutro corto: {-er} y diéresis en la vocal.
+_ Ponha {Sohn} no plural: «Ein Mensch hatte zwei ___» («Um homem tinha dois filhos»). | Put {Sohn} in the plural: "Ein Mensch hatte zwei ___" ("A man had two sons"). | Pon {Sohn} en plural: «Ein Mensch hatte zwei ___» («Un hombre tenía dos hijos»). :: Söhne :: Modelo de {der Tag}, mais o trema. | The pattern of {der Tag}, plus the dots. | Modelo de {der Tag}, más la diéresis. :: {der Sohn} ganha {-e} e o {o} vira {ö}. | {der Sohn} gains {-e} and the {o} becomes {ö}. | {der Sohn} gana {-e} y la {o} pasa a {ö}.
+? Qual é o plural de {der Engel}? | What is the plural of {der Engel}? | ¿Cuál es el plural de {der Engel}? :: die Engel ;; die Engels ;; die Engele :: Masculinos em {-el} costumam ficar iguais; o artigo mostra o plural. | Masculines in {-el} usually stay the same; the article shows the plural. | Los masculinos en {-el} suelen quedar igual; el artículo muestra el plural.
+& Ligue o nome à terminação do plural. | Match the noun with its plural ending. | Une el nombre con la terminación del plural. :: der Tag = -e ;; das Kind = -er ;; die Frau = -en ;; das Auto = -s :: {Tage}, {Kinder}, {Frauen}, {Autos}: um exemplo de cada modelo com terminação. | {Tage}, {Kinder}, {Frauen}, {Autos}: one example of each pattern that has an ending. | {Tage}, {Kinder}, {Frauen}, {Autos}: un ejemplo de cada modelo con terminación.
+
+# Para que servem os casos | What the cases are for | Para qué sirven los casos
+~ wer? wen? wem? wessen?
+@ casos
+% LUK.1.32, JHN.3.16
+<pt
+Caso é a forma que o artigo toma para mostrar o papel do nome na frase. O alemão tem quatro.
+
+## Uma frase com os quatro
+
+{Der Vater gibt dem Sohn das Brot des Bruders}: «o pai dá ao filho o pão do irmão». Quem dá? {der Vater}, nominativo. O que ele dá? {das Brot}, acusativo. A quem? {dem Sohn}, dativo. De quem é o pão? {des Bruders}, genitivo.
+
+## As perguntas
+
+Cada caso responde a uma pergunta: {wer?} «quem?» pede o nominativo; {wen?} «quem?», como objeto, pede o acusativo; {wem?} «a quem?» pede o dativo; {wessen?} «de quem?» pede o genitivo. Para coisas, {was?} «o quê?» serve ao nominativo e ao acusativo.
+
+## A ordem fica mais livre
+
+Como o artigo mostra o papel, a frase pode começar por outro elemento: {Dem Sohn gibt der Vater das Brot}. Quem dá continua sendo o pai. Em português, trocar a ordem pode trocar o sentido; em alemão, olhe primeiro o artigo.
+>
+<en
+A case is the form the article takes to show the role of the noun in the sentence. German has four.
+
+## One sentence with all four
+
+{Der Vater gibt dem Sohn das Brot des Bruders}: "the father gives the son the brother's bread". Who gives? {der Vater}, nominative. What does he give? {das Brot}, accusative. To whom? {dem Sohn}, dative. Whose bread is it? {des Bruders}, genitive.
+
+## The questions
+
+Each case answers a question, much like English "who, whom, whose": {wer?} "who?" asks for the nominative; {wen?} "whom?" for the accusative; {wem?} "to whom?" for the dative; {wessen?} "whose?" for the genitive. For things, {was?} "what?" serves both nominative and accusative.
+
+## The order is freer
+
+Since the article shows the role, the sentence can begin with another element: {Dem Sohn gibt der Vater das Brot}. The one who gives is still the father. In English a change of order can change the meaning; in German, look at the article first.
+>
+<es
+Caso es la forma que toma el artículo para mostrar el papel del nombre en la frase. El alemán tiene cuatro.
+
+## Una frase con los cuatro
+
+{Der Vater gibt dem Sohn das Brot des Bruders}: «el padre da al hijo el pan del hermano». ¿Quién da? {der Vater}, nominativo. ¿Qué da? {das Brot}, acusativo. ¿A quién? {dem Sohn}, dativo. ¿De quién es el pan? {des Bruders}, genitivo.
+
+## Las preguntas
+
+Cada caso responde a una pregunta: {wer?} «¿quién?» pide el nominativo; {wen?} «¿a quién?», como objeto directo, pide el acusativo; {wem?} «¿a quién?», el que recibe, pide el dativo; {wessen?} «¿de quién?» pide el genitivo. Para cosas, {was?} «¿qué?» sirve al nominativo y al acusativo.
+
+## El orden queda más libre
+
+Como el artículo muestra el papel, la frase puede empezar por otro elemento: {Dem Sohn gibt der Vater das Brot}. Quien da sigue siendo el padre. El español marca a la persona con «a»; el alemán la marca en el artículo.
+>
+v wer: quem (sujeito) | who | quién (sujeto)
+v wen=wer: quem (objeto direto) | whom | a quién (objeto directo)
+v wem=wer: a quem | to whom | a quién (quien recibe)
+v wessen=wer: de quem | whose | de quién
+v was: o quê | what | qué
+v geben: dar | to give | dar
+v der Stuhl=Stuhl: cadeira; trono (Bíblia de 1912) | chair; throne (1912 Bible) | silla; trono (Biblia de 1912)
+v die Welt=Welt: mundo | world | mundo
+v suchen: procurar | to look for | buscar
+r Nominativo: {wer?} Acusativo: {wen?} Dativo: {wem?} Genitivo: {wessen?} | Nominative: {wer?} Accusative: {wen?} Dative: {wem?} Genitive: {wessen?} | Nominativo: {wer?} Acusativo: {wen?} Dativo: {wem?} Genitivo: {wessen?}
+r O caso aparece sobretudo no artigo. | The case shows mainly in the article. | El caso se ve sobre todo en el artículo.
+r A ordem pode mudar; o artigo diz quem faz o quê. | The order may change; the article says who does what. | El orden puede cambiar; el artículo dice quién hace qué.
+n Uma pista nas letras | A clue in the letters | Una pista en las letras :: {wer}, {wen}, {wem} terminam como o artigo masculino: {der}, {den}, {dem}. A pergunta já traz a letra da resposta: {Wem?} {Dem Sohn}. | {wer}, {wen}, {wem} end like the masculine article: {der}, {den}, {dem}. The question already carries the letter of the answer: {Wem?} {Dem Sohn}. | {wer}, {wen}, {wem} terminan como el artículo masculino: {der}, {den}, {dem}. La pregunta ya trae la letra de la respuesta: {Wem?} {Dem Sohn}.
+x und Gott der HERR wird ihm den Stuhl seines Vaters David geben [LUK.1.32] :: E Deus, o Senhor, lhe dará o trono de seu pai Davi. | And God the Lord will give him the throne of his father David. | Y Dios el Señor le dará el trono de su padre David.
+x Also hat Gott die Welt geliebt [JHN.3.16] :: Assim Deus amou o mundo. | Thus God loved the world. | Así amó Dios al mundo.
+x Der Mutter gibt das Kind ein Brot. :: À mãe a criança dá um pão. | To the mother the child gives a loaf. | A la madre el niño le da un pan.
+t Os quatro casos | The four cases | Los cuatro casos
+h Caso | Case | Caso || Pergunta | Question | Pregunta || Masc. || Papel | Role | Papel
+- nominativo | nominative | nominativo || wer? || der Vater || quem age | who acts | quien actúa
+- acusativo | accusative | acusativo || wen? || den Vater || quem recebe a ação | who receives the action | quien recibe la acción
+- dativo | dative | dativo || wem? || dem Vater || a quem | to whom | a quién
+- genitivo | genitive | genitivo || wessen? || des Vaters || de quem | whose | de quién
+? Em «Dem Sohn gibt der Vater das Brot», quem dá? | In "Dem Sohn gibt der Vater das Brot", who gives? | En «Dem Sohn gibt der Vater das Brot», ¿quién da? :: o pai | the father | el padre ;; o filho | the son | el hijo ;; o pão | the bread | el pan :: {der Vater} está no nominativo. {dem Sohn} é dativo: o filho recebe. | {der Vater} is nominative. {dem Sohn} is dative: the son receives. | {der Vater} está en nominativo. {dem Sohn} es dativo: el hijo recibe.
+_ Faça a pergunta para {den Vater}: «___ suchst du?» («Quem procuras?»). | Ask the question for {den Vater}: "___ suchst du?" ("Whom are you looking for?"). | Haz la pregunta para {den Vater}: «___ suchst du?» («¿A quién buscas?»). :: Wen :: Tem a mesma letra final do artigo {den}. | It has the same last letter as the article {den}. | Tiene la misma letra final que el artículo {den}. :: Quem é procurado é objeto direto, acusativo. | The one being looked for is the direct object, accusative. | Quien es buscado es objeto directo, acusativo.
+? Em {das Haus des Vaters} «a casa do pai», {des Vaters} está em que caso? | In {das Haus des Vaters} "the father's house", which case is {des Vaters}? | En {das Haus des Vaters} «la casa del padre», ¿en qué caso está {des Vaters}? :: genitivo | genitive | genitivo ;; dativo | dative | dativo ;; acusativo | accusative | acusativo :: Diz de quem é a casa e responde a {wessen?}. | It says whose house it is and answers {wessen?}. | Dice de quién es la casa y responde a {wessen?}.
+& Ligue a pergunta ao caso. | Match the question with the case. | Une la pregunta con el caso. :: wer? = nominativo | nominative | nominativo ;; wen? = acusativo | accusative | acusativo ;; wem? = dativo | dative | dativo ;; wessen? = genitivo | genitive | genitivo :: Fazer a pergunta certa é o melhor caminho para achar o caso. | Asking the right question is a good way to find the case. | Hacer la pregunta correcta es un buen camino para hallar el caso.
+
+# O nominativo | The nominative | El nominativo
+~ Ich bin das Licht der Welt
+@ casos
+% JHN.8.12, MAT.5.13-14, JHN.1.1
+<pt
+O nominativo é a forma do dicionário: {der}, {die}, {das}. Ele tem dois usos.
+
+## O sujeito
+
+É quem age ou de quem se fala: {Der Hirte sucht das Schaf} «o pastor procura a ovelha». O verbo concorda com ele.
+
+## O nome depois de sein
+
+Com {sein} «ser», os dois lados são a mesma pessoa ou coisa, e os dois ficam no nominativo: {Er ist der Vater} «ele é o pai», nunca {den}. O mesmo acontece com {werden} «tornar-se» e {heißen} «chamar-se»: {Er wird ein König} «ele se torna rei».
+
+## O presente de sein
+
+{ich bin} «eu sou», {du bist} «tu és», {er ist} «ele é», {wir sind} «nós somos», {ihr seid} «vós sois», {sie sind} «eles são». O pronome é obrigatório, porque o alemão não deixa o sujeito de fora como o português. {sein} cobre «ser» e também «estar»: {Du bist bei mir} «tu estás comigo».
+
+## Achar o sujeito
+
+Ele nem sempre vem primeiro. Em {Den Sohn liebt der Vater}, {der Vater} é o sujeito: «o pai ama o filho».
+>
+<en
+The nominative is the dictionary form: {der}, {die}, {das}. It has two uses.
+
+## The subject
+
+It is the one who acts or is being talked about: {Der Hirte sucht das Schaf} "the shepherd is looking for the sheep". The verb agrees with it.
+
+## The noun after sein
+
+With {sein} "to be" both sides are the same person or thing, and both stay in the nominative: {Er ist der Vater} "he is the father", never {den}. The same happens with {werden} "to become" and {heißen} "to be called": {Er wird ein König} "he becomes a king".
+
+## The present of sein
+
+{ich bin} "I am", {du bist} "you are" to one person, {er ist} "he is", {wir sind} "we are", {ihr seid} "you are" to several, {sie sind} "they are". German separates "you" for one person and "you" for several: {Du bist bei mir} "you are with me", {Ihr seid das Licht der Welt} "you are the light of the world".
+
+## Finding the subject
+
+It does not always come first. In {Den Sohn liebt der Vater}, {der Vater} is the subject: "the father loves the son".
+>
+<es
+El nominativo es la forma del diccionario: {der}, {die}, {das}. Tiene dos usos.
+
+## El sujeto
+
+Es quien actúa o de quien se habla: {Der Hirte sucht das Schaf} «el pastor busca la oveja». El verbo concuerda con él.
+
+## El nombre tras sein
+
+Con {sein} «ser», los dos lados son la misma persona o cosa, y los dos quedan en nominativo: {Er ist der Vater} «él es el padre», nunca {den}. Lo mismo pasa con {werden} «llegar a ser» y {heißen} «llamarse»: {Er wird ein König} «él llega a ser rey».
+
+## El presente de sein
+
+{ich bin} «yo soy», {du bist} «tú eres», {er ist} «él es», {wir sind} «nosotros somos», {ihr seid} «vosotros sois», {sie sind} «ellos son». El pronombre es obligatorio, porque el alemán no omite el sujeto como el español. {sein} cubre «ser» y también «estar»: {Du bist bei mir} «tú estás conmigo».
+
+## Hallar el sujeto
+
+No siempre va primero. En {Den Sohn liebt der Vater}, {der Vater} es el sujeto: «el padre ama al hijo».
+>
+v sein: ser, estar | to be | ser, estar
+v werden: tornar-se | to become | llegar a ser
+v heißen: chamar-se | to be called | llamarse
+v der König=König: rei | king | rey
+v das Salz=Salz: sal | salt | sal
+v die Erde=Erde: terra | earth | tierra
+v der Jünger=Jünger: discípulo | disciple | discípulo
+v bei: junto de, com | with, near | junto a, con
+v gut: bom | good | bueno
+r O sujeito fica no nominativo, em qualquer posição da frase. | The subject is in the nominative, wherever it stands. | El sujeto va en nominativo, en cualquier posición de la frase.
+r Depois de {sein}, {werden}, {heißen}: nominativo outra vez. | After {sein}, {werden}, {heißen}: nominative again. | Tras {sein}, {werden}, {heißen}: nominativo otra vez.
+r {sein}: {bin}, {bist}, {ist}, {sind}, {seid}, {sind}.
+n João 1:1 | John 1:1 | Juan 1:1 :: Em {Gott war das Wort}, os dois nomes estão no nominativo por causa de {war} «era». O sujeito é {das Wort}, de quem o versículo vem falando. A Bíblia Schlachter diz na ordem direta: {das Wort war Gott}. | In {Gott war das Wort} both nouns are nominative because of {war} "was". The subject is {das Wort}, which the verse has been speaking about. The Schlachter Bible has the direct order: {das Wort war Gott}. | En {Gott war das Wort}, los dos nombres están en nominativo por {war} «era». El sujeto es {das Wort}, de quien el versículo viene hablando. La Biblia Schlachter lo dice en orden directo: {das Wort war Gott}.
+x Ihr seid das Salz der Erde. [MAT.5.13] :: Vós sois o sal da terra. | You are the salt of the earth. | Vosotros sois la sal de la tierra.
+x Ihr seid das Licht der Welt. [MAT.5.14] :: Vós sois a luz do mundo. | You are the light of the world. | Vosotros sois la luz del mundo.
+x und das Wort war Gott [JHN.1.1 SCH] :: E a Palavra era Deus. | And the Word was God. | Y la Palabra era Dios.
+x Den König sucht der Mann. :: O homem procura o rei. | The man is looking for the king. | El hombre busca al rey.
+t O presente de sein | The present of sein | El presente de sein
+h Pessoa | Person | Persona || Forma | Form | Forma || Sentido | Meaning | Sentido
+- ich || bin || sou, estou | am | soy, estoy
+- du || bist || és, estás | are (one person) | eres, estás
+- er, sie, es || ist || é, está | is | es, está
+- wir || sind || somos | are | somos
+- ihr || seid || sois | are (several) | sois
+- sie || sind || são | are | son
+? Complete: «Er ist ___ guter König» («Ele é um bom rei»). | Fill in: "Er ist ___ guter König" ("He is a good king"). | Completa: «Er ist ___ guter König» («Él es un buen rey»). :: ein ;; einen ;; einem :: Depois de {sein} vem o nominativo, e {einen} seria objeto direto. | After {sein} comes the nominative; {einen} would be a direct object. | Tras {sein} va el nominativo, y {einen} sería objeto directo.
+_ Complete com {sein}: «Ihr ___ das Salz der Erde» («Vós sois o sal da terra»). | Fill in with {sein}: "Ihr ___ das Salz der Erde" ("You are the salt of the earth"). | Completa con {sein}: «Ihr ___ das Salz der Erde» («Vosotros sois la sal de la tierra»). :: seid :: A forma de {ihr} é diferente da de {wir}. | The {ihr} form differs from the {wir} form. | La forma de {ihr} es distinta de la de {wir}. :: {ihr seid} é «vós sois»; {sind} serve a {wir} e {sie}. | {ihr seid} is "you are" to several people; {sind} goes with {wir} and {sie}. | {ihr seid} es «vosotros sois»; {sind} sirve a {wir} y {sie}.
+? Qual é o sujeito de «Den Vater liebt der Sohn»? | What is the subject of "Den Vater liebt der Sohn"? | ¿Cuál es el sujeto de «Den Vater liebt der Sohn»? :: der Sohn ;; den Vater ;; os dois | both | los dos :: {der} é nominativo e marca quem ama; {den} marca quem é amado. | {der} is nominative and marks the one who loves; {den} marks the one who is loved. | {der} es nominativo y marca a quien ama; {den} marca a quien es amado.
+& Ligue o pronome à forma de {sein}. | Match the pronoun with the form of {sein}. | Une el pronombre con la forma de {sein}. :: ich = bin ;; du = bist ;; er = ist ;; wir = sind :: Não há regra que ligue estas formas; elas se decoram. | No rule connects these forms; they are learned by heart. | No hay regla que una estas formas; se memorizan.

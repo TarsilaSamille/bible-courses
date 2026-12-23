@@ -2,179 +2,62 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 31,
-  title: T('Prepositions'),
-  subtitle: T('fixed cases and Wechselpräpositionen'),
+  title: T('Prepositions and their cases'),
+  subtitle: T('in der Krippe, in die Krippe'),
   section: T('Prepositions'),
-  body: C(`Every German preposition governs a case, and its case is fixed. There are no exceptions: mit requires the dative, and *mit dem Weg in the sense of along the way does not exist, which in German is along dem Weg. The Wechselpräpositionen, or case-alternating prepositions, are only nine in practice, and all of them take dative or accusative according to sense: an, auf, aus, bei, für, hinter, in, neben, über, unter, seit, von, vor, zu, zwischen. The list deserves to be learned whole, because it is what governs the accusative with the prepositions of motion.
+  bibleRef: ['LUK.2.7', 'LUK.2.12', 'JHN.1.14'],
+  body: C(`Each preposition asks for a case. You have seen those that take the accusative ({durch}, {für}, {gegen}, {ohne}, {um}) and those that take the dative ({aus}, {bei}, {mit}, {nach}, {seit}, {von}, {zu}).
 
-The rule of alternation is one of sense, not of form. The preposition with the dative marks position: Ich sitze an dem Tisch, Er wohnt bei meiner Schwester, das Buch liegt auf dem Tisch. The preposition with the accusative marks destination or duration: Ich setze mich an den Tisch, Er geht zu dem Arzt, das Buch liegt auf dem Tisch — note that auf with the same noun can take both cases, and what changes is the verb: liegen stays, legen puts.
+## The nine with two cases
 
-There are two pairs that produce almost identical sentences with opposite meanings: auf and an, and über and unter. Ich hänge das Bild an die Wand and Ich hänge das Bild über den Tisch. Er geht unter die Brücke and Er kommt unter der Brücke durch. The preposition means nothing on its own: it works like a nail, and it is the verb that decides where to hammer.
+{an} "at, on the edge of", {auf} "on", {hinter} "behind", {in} "in", {neben} "beside", {über} "above", {unter} "under, among", {vor} "in front of", {zwischen} "between".
 
-A second, much smaller group is the prepositions with the genitive. Only a handful are common: während, wegen, trotz, statt, anstatt, außerhalb. They are typical of written language and sound academic to anyone coming from Portuguese, where the genitive has disappeared. Während des Lebens is more formal than it is difficult.
+## Where or where to
 
-Finally, three two-word prepositions deserve separate memorisation: anstatt ... zu, um ... zu and auf ... zu, which express substitution, purpose and movement towards something already in motion. And there is one special case that catches people out: in questions about time with the sense of awaiting, an can take the dative: Wann kommst du an?`),
+{wo?} "where?" takes the dative: {Das Kind liegt in der Krippe} "the child is lying in the manger". {wohin?} "where to?" takes the accusative: {Sie legt das Kind in die Krippe} "she lays the child in the manger". What decides is the destination, not mere movement: {Er geht im Garten spazieren} "he is walking in the garden" has the dative, because he does not leave it.
+
+## Verbs in pairs
+
+{liegen} "to lie" and {legen} "to lay"; {stehen} "to stand" and {stellen} "to put upright"; {sitzen} "to sit" and {setzen} "to set, to seat". The first of each pair answers {wo?}, the second {wohin?}.
+
+## Going to
+
+Cities and countries without an article: {nach Berlin}. People: {zu meinem Vater}. Into a place: {in die Stadt} "to the city".`),
   vocab: [
-    V('an', 'an', 'at, on (Wechselpräposition)'),
-    V('auf', 'auf', 'on, upon'),
-    V('bei', 'bei', 'near, at, with'),
-    V('für', 'für', 'for'),
+    V('an', 'an', 'at, on'),
+    V('auf', 'auf', 'on'),
     V('hinter', 'hinter', 'behind'),
-    V('in', 'in', 'in, into'),
     V('neben', 'neben', 'beside'),
-    V('über', 'über', 'over, above'),
-    V('unter', 'unter', 'under'),
-    V('vor', 'vor', 'in front of, before'),
+    V('über', 'über', 'above, over'),
+    V('unter', 'unter', 'under; among'),
+    V('vor', 'vor', 'in front of; before'),
     V('zwischen', 'zwischen', 'between'),
-    V('von', 'von', 'of, from (always dative)'),
-    V('zu', 'zu', 'to, at (always dative)'),
-    V('mit', 'mit', 'with (always dative)'),
-    V('während', 'während', 'during (genitive)'),
-    V('wegen', 'wegen', 'because of (genitive)'),
-    V('trotz', 'trotz', 'in spite of (genitive)'),
-    V('außerhalb', 'außerhalb', 'outside of (genitive)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which sentence is correct?'),
-    options: [
-      T('Er hängt das Bild an die Wand.'),
-      T('Er hängt das Bild an der Wand.'),
-      T('Er hängt das Bild an dem Wand.'),
-      T('Er hängt das Bild in die Wand.'),
-    ],
-    answer: 0,
-    hint: T('Rule §1: motion takes the accusative, hence die.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete with the right case: Das Buch liegt auf ___ Tisch (on the table).'),
-      answer: 'dem',
-      hint: T('Static position takes the dative: auf dem Tisch.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which preposition requires the dative even when it indicates motion?'),
-      options: [T('zu'), T('in'), T('an'), T('auf')],
-      answer: 0,
-      hint: T('Er geht zu dem Arzt: destination, but dative.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete with the genitive: Wegen ___ Wetters bleiben wir hier.'),
-      answer: 'des',
-      hint: T('The neuter noun Wetter needs -es in the genitive.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the preposition to the case it requires.'),
-      pairs: [
-        { a: T('mit'), b: T('always dative') },
-        { a: T('für'), b: T('always accusative') },
-        { a: T('trotz'), b: T('always genitive') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('liegen', 'liegen', 'to lie'),
+    V('legen', 'legen', 'to lay, put'),
+    V('die Krippe', 'Krippe', 'manger'),
+    V('die Stadt', 'Stadt', 'city, town'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Dative for position, accusative for direction: Ich hänge das Bild an die Wand, but das Bild hängt an der Wand.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'von, zu, mit, aus, bei, seit and nach always require the dative, even when they indicate motion: Er geht zu dem Arzt.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'With person nouns, the preposition and the of in the dative may be dropped: der Freund von Maria → ein Freund von mir, zu Maria.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'The verb decides the case of the preposition, not the noun: Er legt das Buch auf den Tisch (puts) and das Buch liegt auf dem Tisch (lies).',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'In questions about arrival, an stays in the dative: Wann kommst du an? The answering sense of arrival takes the accusative: Wann kommst du an den Bahnhof?',
-      ),
-    },
+    { n: '1', text: T('{wo?} dative; {wohin?} accusative, with the nine two-case prepositions.') },
+    { n: '2', text: T('{liegen}, {stehen}, {sitzen}: where. {legen}, {stellen}, {setzen}: where to.') },
+    { n: '3', text: T('{nach} for cities, {zu} for people, {in} for into a place.') },
   ],
   notes: [
-    {
-      label: T('A preposition means nothing alone'),
-      text: T(
-        'Über and unter show why case-by-case study is useless. Ich hänge das Bild über den Tisch and Ich hänge das Bild an die Wand use the same construction, and the only difference is the preposition: over the table, on the wall. And über der Brücke and unter der Brücke describe the same spatial relation from opposite sides. Anyone who learns prepositions as vocabulary without the verbs that accompany them keeps a list; anyone who learns verb and preposition together keeps a sentence.',
-      ),
-    },
-    {
-      label: T('Bible link'),
-      text: T(
-        "Luther's translation has a persistent habit of zu: ohne mich könnt ihr nichts tun (John 15:5) uses the second person plural without an article, and zu is the preposition that never gives up the dative. Wer nicht liebt den Menschen, liebt auch den Bruder nicht (1 John 4:20) adds ohne with the accusative. The second preposition, gegen, is rare in the Bible and common in speech, which shows that a translation also ages.",
-      ),
-    },
+    { label: T('The same manger, two cases'), text: T('In Luke 2:7 Mary lays her son {in eine Krippe}, accusative: it is the destination. In 2:12 the shepherds will find him {in einer Krippe}, dative: it is the place where he is.') },
   ],
   examples: [
-    { text: 'Ich sitze an dem Tisch.', gloss: T('I am sitting at the table (position, dative).') },
-    {
-      text: 'Ich setze mich an den Tisch.',
-      gloss: T('I sit down at the table (destination, accusative).'),
-    },
-    {
-      text: 'Er wohnt bei meiner Schwester.',
-      gloss: T('He lives with his sister (bei + dative).'),
-    },
-    { text: 'Das Buch liegt auf dem Tisch.', gloss: T('The book is on the table (auf + dative).') },
-    {
-      text: 'Er legt das Buch auf den Tisch.',
-      gloss: T('He puts the book on the table (auf + accusative).'),
-    },
-    {
-      text: 'Wegen des Regens bleiben wir zu Hause.',
-      gloss: T('Because of the rain we stay at home (wegen + genitive).'),
-    },
-    {
-      text: 'Trotz des Sturms gingen wir hinaus.',
-      gloss: T('In spite of the storm we went out (trotz + genitive).'),
-    },
-    { text: 'Ich gehe, um zu helfen.', gloss: T('I am going in order to help (um ... zu).') },
-    {
-      text: 'Er kam an dem Bahnhof an.',
-      gloss: T('He arrived at the station (verb an takes dative here).'),
-    },
+    { text: 'und legte ihn in eine Krippe', gloss: T('And laid him in a manger.') },
+    { text: 'und in einer Krippe liegen', gloss: T('And lying in a manger.') },
+    { text: 'und wohnte unter uns', gloss: T('And dwelt among us.') },
+    { text: 'Das Buch liegt auf dem Tisch.', gloss: T('The book is lying on the table.') },
   ],
   tables: [
-    {
-      caption: T('Wechselpräpositionen: dative or accusative'),
-      head: ['Preposição', 'Dativo (posição)', 'Acusativo (destino)'],
-      rows: [
-        ['an', 'an dem Tisch', 'an den Tisch'],
-        ['auf', 'auf dem Tisch', 'auf den Tisch'],
-        ['bei', 'bei meiner Schwester', 'zu meiner Schwester'],
-        ['in', 'in dem Haus', 'in das Haus'],
-        ['über', 'über dem Tisch', 'über den Tisch'],
-        ['unter', 'unter dem Baum', 'unter den Baum'],
-        ['vor', 'vor der Tür', 'vor die Tür'],
-      ],
-    },
-    {
-      caption: T('Prepositions with a fixed case'),
-      head: ['Caso', 'Preposições', 'Exemplo'],
-      rows: [
-        ['dativo', 'aus, bei, mit, nach, seit, von, zu', 'Er kommt aus Berlin.'],
-        ['acusativo', 'durch, für, gegen, ohne, um', 'Das ist für dich.'],
-        ['genitivo', 'während, wegen, trotz, statt, außerhalb', 'wegen des Wetters'],
-        ['duas palavras', 'anstatt ... zu, um ... zu, auf ... zu', 'Ich gehe, um zu helfen.'],
-      ],
-    },
+    { caption: T('Where and where to'), head: [T('Preposition'), 'wo?', 'wohin?'], rows: [['in', 'in der Stadt', 'in die Stadt'], ['auf', 'auf dem Tisch', 'auf den Tisch'], ['an', 'an der Tür', 'an die Tür'], ['vor', 'vor dem Haus', 'vor das Haus'], ['unter', 'unter dem Baum', 'unter den Baum']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"The child is lying in the manger" is:'), options: [T('Das Kind liegt in die Krippe.'), T('Das Kind liegt in der Krippe.'), T('Das Kind liegt in den Krippe.')], answer: 1, explanation: T('{liegen} says where, and the feminine dative is {der}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in the definite article: "Sie legt das Buch auf ___ Tisch" ("She puts the book on the table").'), answer: 'den', hint: T('Ask {wohin?}; {Tisch} is masculine.'), explanation: T('{legen} shows a destination, and the masculine accusative is {den}.') },
+    { kind: 'choose', prompt: T('Which preposition takes the dative in any situation?'), options: [T('auf'), T('mit'), T('in')], answer: 1, explanation: T('{auf} and {in} vary with {wo?} and {wohin?}; {mit} does not.') },
+    { kind: 'match', prompt: T('Match the preposition with its meaning.'), pairs: [{ a: 'auf', b: T('on') }, { a: 'hinter', b: T('behind') }, { a: 'neben', b: T('beside') }, { a: 'vor', b: T('in front of') }], answer: [0, 1, 2, 3], explanation: T('All four change case according to place or destination.') },
   ],
 };

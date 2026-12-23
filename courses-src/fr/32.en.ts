@@ -2,178 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 32,
-  title: T('Indefinite pronouns'),
-  subtitle: T('quelqu’un, personne, rien, tout — and the French hiding behind them'),
-  section: T('Consolidation'),
-  body: C(`## Who? Something? Nothing? Everything?
+  title: T('Someone, no one, everything, nothing'),
+  subtitle: T('quelqu’un, personne, rien, tout'),
+  section: T('Indefinites and questions'),
+  bibleRef: ['JHN.1.18', 'LUK.1.37', 'JHN.10.9', 'PSA.23.6'],
+  body: C(`Indefinites speak of people and things without saying exactly which.
 
-Indefinite pronouns stand in for a noun too vague to be named. The positive-negative pair is the backbone of this chapter: **{quelqu’un}** is «someone», **{quelque chose}** «something», and their opposites are **{personne}** «nobody» and **{rien}** «nothing». Notice the asymmetry: Portuguese and Spanish can say "nobody" in a single negative, but French insists on {Je ne vois personne} — the {ne} is part of the written form, and the verb is conjugated negatively as well.
+## Someone and no one
 
-In everyday speech the {ne} disappears: {je vois pas}, {y a rien}. Even so, in writing, use the full form.
+{quelqu’un} "someone", {quelque chose} "something", {personne} "no one", {rien} "nothing".
 
-## Tout: the indefinite that changes shape
+{personne} and {rien} need {ne}, whether before or after the verb, and do not accept {pas}: {personne ne vient} "no one comes", {je ne vois personne} "I see no one", {il ne dit rien} "he says nothing".
 
-{tout} means «everything» and works as an adverb in many expressions ({Tout est possible}, "everything is possible"). With an article it becomes an adjective and agrees: {tous}, {toutes}. In {tous priaient}, "all prayed", the noun is simply left out: the pronoun alone fills the subject slot. As an attribute, though, {tout} is **invariable**: {le monde tout entier} = "the whole world", with no *toute*.
+The Bible also uses {nul} "no one": {nul ne vient}.
 
-There is also a common, non-indefinite {tout}: in {chacun son don} — {chacun} is "each" and {son} is a possessive, with a distributive sense: "each with their own gift". French has a single word for this, {chacun}, with no plural.
+## All
 
-## On, l'autre, aucun
+{tout} agrees: {tout le peuple} "all the people", {toute la terre}, {tous les jours} "every day", {toutes les nations}. On its own, {tout} is "everything" and {tous} is "all, everyone".
 
-{on} means impersonal "one" / "people": {On parle français} — "French is spoken". In {On a construit ce pont}, the subject is a generic human being, almost always a passive "one". It is the spoken alternative to {il est construit}.
+## Each, several, none
 
-{l'autre} is "the other" and needs its noun: {l'autre homme}, {l'autre jour}. The noun is obligatory, except when {l'autre} means "the others" in general.
+{chaque} "each" is singular: {chaque jour}. {chacun} "each one" goes without a noun. {plusieurs} "several" is plural. {aucun} "no, not any" also needs {ne}: {je ne crains aucun mal}.
 
-{aucun} is "no, not a single" and negates more strongly than {pas de}: {Je n'ai aucun courage} — "I have no courage at all". And in the fixed combination: {ne... aucun} never carries the affirmative sense of "any", unlike {ne... pas}, which admits it in sentences like {Je ne demande pas de prix}.
+## Whoever
 
-## What to carry into the reading chapters
-
-Almost every clause you meet in the reading chapters contains an indefinite. {Père nostre qui êtes aux cieux} is a relative; {Donnez-nous aujourd'hui notre pain} carries the possessive {notre}; {Pardonne-nous nos offenses} carries the indirect object {nous}. None of them is indefinite — and that is precisely the point. The indefinite names the *content*: the one who receives, the thing, the quantity. When the speaker does not know who or what, French never invents: it writes {quelqu'un} or {personne}.`),
+{quiconque} is "everyone who": {quiconque demande reçoit}.`),
   vocab: [
-    V('quelqu’un', 'quelqu’un', 'someone (indefinite pronoun)'),
-    V('quelque chose', 'quelque chose', 'something'),
-    V('personne', 'personne', 'nobody (also «person»)'),
+    V('quelqu’un', 'quelqu’un', 'someone'),
+    V('quelque chose', 'quelque', 'something'),
+    V('personne', 'personne', 'no one; person'),
     V('rien', 'rien', 'nothing'),
-    V('tout', 'tout', 'all, everything (invariable as attribute)'),
-    V('tous', 'tout', 'all (masculine plural)'),
-    V('toutes', 'tout', 'all (feminine plural)'),
-    V('chacun', 'chacun', 'each (no plural; distributive)'),
-    V('aucun', 'aucun', 'no, not a single (stronger than pas de)'),
-    V('plusieurs', 'plusieurs', 'several, many (always plural)'),
-    V('quelques', 'quelque', 'some (plural of quelques)'),
-    V('chose', 'chose', 'thing (feminine, almost always with quelque)'),
-    V('on', 'on', 'one, people (impersonal; generic)'),
-    V('l’autre', 'autre', 'the other, the others'),
-    V('ni', 'ni', 'nor (in ni…ni)'),
-    V('autre', 'autre', 'other (attributive); else (de autre(s))'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In {Je ne vois personne}, why does the written form require {ne}?'),
-    options: [
-      T('Because {personne} is already negative: {ne} merely marks negation formally'),
-      T('Because {ne} turns the sense affirmative, as in {ne… pas}'),
-      T('Because the verb needs {ne} in the plural'),
-      T('Because {personne} requires the subjunctive'),
-    ],
-    answer: 0,
-    hint: T('The {ne} is the family «not» in {ne… personne}, {ne… rien}, {ne… aucun}.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete: {Le monde ___ entier} — attributive {tout} is invariable.'),
-      answer: 'tout',
-      hint: T('Only when {tout} takes an article does it agree: {tous}, {toutes}.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which sentence uses {chacun} in the distributive sense of «each with their own»?'),
-      options: [
-        T('{Chacun son don}, each with their own gift'),
-        T('{Chacun des enfants}, each of the children'),
-        T('{Chacun a mangé une pomme}, each ate an apple'),
-        T('{Chacun, enfin}, each one, finally'),
-      ],
-      answer: 0,
-      hint: T('The distributive requires a singular possessive ({son}, {sa}, {ses}) right after.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the indefinite form to what it stands for'),
-      pairs: [
-        { a: T('on'), b: T('impersonal «one», generic agent') },
-        { a: T('personne'), b: T('zero persons, with ne obligatory in writing') },
-        { a: T('tout'), b: T('the whole, adverb or invariable attribute') },
-        { a: T('chacun'), b: T('each one, distributive, without plural') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'fill',
-      prompt: T(
-        'How many person-names are there in {Je ne vois personne et rien du tout}? Answer with a number: ___',
-      ),
-      answer: '1',
-      hint: T('Count who is named, not how many clauses there are.'),
-    },
+    V('tout', 'tout', 'all, everything'),
+    V('chacun', 'chacun', 'each one'),
+    V('aucun', 'aucun', 'no, not any'),
+    V('nul', 'nul', 'no one; no'),
+    V('quiconque', 'quiconque', 'whoever'),
+    V('peuple', 'peuple', 'people'),
+    V('recevoir', 'recevoir', 'to receive'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The negative indefinites {personne}, {rien} and {aucun} **are already negative**: a second negative never appears. {Je ne vois personne}, never *{ne… pas personne}.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        '{ne} is obligatory in writing with {personne}, {rien}, {aucun} and {jamais}, but {pas} is left out: {Je ne mange rien}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        '{tout} agrees ({tous}, {toutes}) when it replaces a noun, but is invariable when it qualifies one: {le monde tout entier}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        '{chacun} has no plural and distributes with a singular possessive: {chacun son choix}, «each with their own choice».',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        '{aucun} always negates, even in negative sentences: {Il n’a aucun travail}, «he has no work at all». With {personne} and {rien} the negation is already inside the word.',
-      ),
-    },
+    { n: '1', text: T('{personne}, {rien}, {aucun}, {nul} + {ne}, without {pas}.') },
+    { n: '2', text: T('{tout}, {toute}, {tous}, {toutes} agree with the noun.') },
+    { n: '3', text: T('{chaque} + singular noun; {chacun} without a noun.') },
   ],
   notes: [
-    {
-      label: T('French has no generic indefinite pronoun'),
-      text: T(
-        'English *someone* can be generic (*Someone should call the police*). French cannot: {quelqu’un} demands an actual person, and the generic is made with {on} or with a plural noun ({Des visiteurs attendent}, "visitors are waiting"). That is why {Quelqu’un a frappé} sounds like news: somebody did knock.',
-      ),
-    },
-    {
-      label: T('Before the reading: which pronouns you will meet'),
-      text: T(
-        'In the {Père Notre-Dame} and the {Symbole des Apôtres}, indefinites are rare and modest: {quelque chose}, {personne}, {tout le monde}. What dominates are the **relatives** ({qui}, {que}, {dont}) and the **possessives** ({notre}, {nos}). Keep that distinction in mind: a solemn French text repeats the same pronouns, and what varies is the verbs. So when you read, begin by mentally expanding the pronouns into the full phrase — and remember the verb, which is never a stray word, always stands right after its subject.',
-      ),
-    },
+    { label: T('The s of tous'), text: T('In {tous les jours}, the {s} of {tous} is silent. When {tous} stands alone, as in {tous sont venus} "all came", the {s} is pronounced.') },
   ],
   examples: [
-    { text: 'Je ne vois personne', gloss: T('I see nobody') },
-    { text: 'Il ne dit rien', gloss: T('he says nothing') },
-    { text: 'Tout est possible', gloss: T('everything is possible') },
-    { text: 'Tous priaient', gloss: T('all prayed (the noun is left out)') },
-    { text: 'le monde tout entier', gloss: T('the whole world (tout invariable)') },
-    { text: 'chacun son don', gloss: T('each with their own gift') },
-    { text: 'on parle français', gloss: T('French is spoken (on = impersonal one)') },
-    { text: 'je n’ai aucun courage', gloss: T('I have no courage at all') },
-    { text: 'ne… pas de prix', gloss: T('I ask for no reward (affirmative sense)') },
+    { text: 'Personne n’a jamais vu Dieu', gloss: T('No one has ever seen God.') },
+    { text: 'Car rien n’est impossible à Dieu', gloss: T('For nothing is impossible for God.') },
+    { text: 'Si quelqu’un entre par moi, il sera sauvé', gloss: T('If anyone enters through me, he will be saved.') },
+    { text: 'Tous les jours de ma vie', gloss: T('All the days of my life.') },
   ],
   tables: [
-    {
-      caption: T('Table 1 — The negative indefinite pair'),
-      head: [T('Form'), T('Person'), T('Things'), T('Example')],
-      rows: [
-        [T('positive'), T('quelqu’un'), T('quelque chose'), T('I saw someone')],
-        [T('negative'), T('personne'), T('rien'), T('I saw nothing')],
-        [T('with ne'), T('personne'), T('rien'), T('He speaks to nobody')],
-        [T('generic'), T('chacun'), T('tout'), T('Each their own way')],
-      ],
-    },
-    {
-      caption: T('Table 2 — {tout} in four functions'),
-      head: [T('Function'), T('Form'), T('Sentence'), T('Portuguese')],
-      rows: [
-        [T('adverb'), T('tout'), T('Everything is possible'), 'tudo é possível'],
-        [T('pluralised subject'), T('tous / toutes'), T('All prayed'), 'todos rezavam'],
-        [T('attribute'), T('tout (invariable)'), T('the whole world'), 'o mundo todo'],
-        [T('fixed time'), T('tout'), T('at once'), 'logo, imediatamente'],
-      ],
-    },
+    { caption: T('tout and its agreement'), head: [T('Gender'), 'Singular', 'Plural'], rows: [[T('masculine'), 'tout le peuple', 'tous les jours'], [T('feminine'), 'toute la terre', 'toutes les nations']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('"I see no one" is:'), options: [T('Je ne vois pas personne'), T('Je ne personne vois'), T('Je ne vois personne')], answer: 2, explanation: T('{personne} already closes the negative opened by {ne}; {pas} is one too many.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Il prie ___ les jours" ("he prays every day").'), answer: 'tous', hint: T('Masculine plural of {tout}.'), explanation: T('{jours} is masculine plural, and {tout} agrees with it.') },
+    { kind: 'choose', prompt: T('"Each day" is:'), options: [T('chacun jour'), T('chaque jours'), T('chaque jour')], answer: 2, explanation: T('{chaque} goes with a singular noun; {chacun} goes without a noun.') },
+    { kind: 'match', prompt: T('Match the opposites.'), pairs: [{ a: 'quelqu’un', b: 'personne' }, { a: 'quelque chose', b: 'rien' }, { a: 'toujours', b: 'jamais' }], answer: [0, 1, 2], explanation: T('The words on the right are negative and need {ne} next to the verb.') },
   ],
 };

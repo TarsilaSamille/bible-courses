@@ -2,230 +2,65 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
-  title: T('El plural de los sustantivos'),
-  subtitle: T('{-s}, {-x} y los plurales en {-aux}'),
-  section: T('Sustantivos'),
-  body: C(`## La regla que no se oye
+  title: T('El plural de los nombres'),
+  subtitle: T('les eaux, les cieux, les yeux'),
+  section: T('El nombre'),
+  bibleRef: ['GEN.1.1', 'PSA.23.2', 'PSA.121.1', 'JHN.10.27'],
+  body: C(`El plural se marca en la escritura con {-s}, pero esa {-s} no se oye. Quien avisa al oído es el artículo.
 
-El plural francés es, en la immense mayoría de los casos, una *-s* muda. {livre} «libro» da {livres}; {ami} «amigo» da {amis}; {maison} «casa» da {maisons}. La letra aparece, el sonido no. Un francés pronuncia igual {livre} y {livres}: una sola forma sonora para las dos. Por eso el plural solo se recupera por el contexto, por los determinantes o por el verbo.
+## La regla general
 
-Quien usa la palabra equivocada se delata al instante, incluso sin hablar: es el mismo efecto que escribir «los libro».
+{la montagne}, {les montagnes} «las montañas». {la main}, {les mains} «las manos».
 
-## Cuando la -s ya está
+## Sin cambio
 
-Si el sustantivo ya termina en *-s*, *-x* o *-z*, el plural no añade nada, ni letra ni sonido:
+Los nombres que ya terminan en {-s}, {-x} o {-z} quedan igual: {le fils}, {les fils}; {la voix} «la voz», {les voix}; {la brebis} «la oveja», {les brebis}; {le nez} «la nariz», {les nez}.
 
-- {le fils} → {les fils} «el hijo → los hijos»
-- {le prix} → {les prix} «el precio → los precios»
-- {la voix} → {les voix} «la voz → las voces»
-- {le nez} → {les nez} «la nariz → las narices»
+## Plural en -x
 
-Son los **plurales invariables**, y en francés son más frecuentes de lo que uno supone: {le temps}, {le mois}, {l'angle}, {le corps}, {le sourcil}, {le pelvis}. La lista merece memorizarse, porque aquí el error sale caro.
+{-eau} y casi todos los nombres en {-eu} añaden {-x}: {les eaux}, {les troupeaux}, {le feu} «el fuego», {les feux}. Algunos en {-ou} también: {le genou} «la rodilla», {les genoux}. Los demás en {-ou} llevan {-s}: {les trous} «los agujeros».
 
-## Los dos grandes grupos: -eau y -al
+## -al pasa a -aux
 
-El patrón más productivo del plural francés es el intercambio de una terminación por otra, siempre con la misma *x* final: *-eau → -eaux* y *-al → -aux*.
+{le cheval} «el caballo», {les chevaux}; {le mal} «el mal», {les maux}. Hay pocas excepciones, como {les festivals}.
 
-| Singular | Plural | Glosario |
-|---|---|---|
-| {château} | {châteaux} | castillo / castillos |
-| {oiseau} | {oiseaux} | pájaro / pájaros |
-| {bateau} | {bateaux} | barco / barcos |
-| {cheval} | {chevaux} | caballo / caballos |
-| {animal} | {animaux} | animal / animales |
-| {journal} | {journaux} | periódico / periódicos |
-| {hôpital} | {hôpitaux} | hospital / hospitales |
+## Irregulares
 
-Quien estudia francés aprende pronto que **el plural es regular en la terminación**; la irregularidad está siempre en el caso, nunca en el número. No existe «dual» ni «plural doble»: hay una sola forma para muchos.
-
-## Dónde falla el patrón
-
-La regla *-al → -aux* es fuerte, pero no universal. Un puñado de palabras se resiste:
-
-- {festival} → {festivals}, {carnaval} → {carnavals}, {bal} → {bals}
-- {oral} → {oraux}, {hospital} → {hôpitaux}, {global} → {globaux}
-
-Lo mismo vale para *-eau*: {le nouveau} → {les nouveaux}, {le peau} → {les peaux}, pero {le château} → {les châteaux} y {le bateau} → {les bateaux}. Lo que decide es el número de sílabas, no la letra.
-
-## El grupo de los -ou
-
-La terminación *-ou* solo hace *-oux* en una lista corta y cerrada: {genou} → {genoux} «rodilla/rodillas», {caillou} → {cailloux} «guijarro/guijarros», {chou} → {choux} «col/coles», {hibou} → {hiboux} «búho/búhos», {joujou} → {joujoux} «juguete/juguetes». Todo lo demás solo añade -s: {clou → clous}, {trou → trous}, {cou → cous}, {bijou → bijoux}.
-
-## Lectura — Louis Segond
-
-{Au commencement, Dieu créa les cieux et la terre} (Gn 1:1) — {les cieux} con la *-x* invariable. {Il fit ensuite le soleil, la lune et les étoiles} (Gn 1:16) — tres sustantivos, el segundo con *-x*. {Vous serez donc parfaits comme votre Père qui est aux cieux est parfait} (Mt 5:48) — el plural de {les enfants de Dieu} es lo que sostiene la promesa. {Les animaux de la terre}, {les oiseaux du ciel} y {les poissons des eaux} de Génesis 1 emplean exactamente la misma maquinaria.
-
-## Lo esencial
-
-Una letra cambia y no cambia nada en el sonido: esa es la idea central del plural francés. Solo cuando la terminación se intercambia (*-al → -aux*, *-ou → -oux*, *-iel → -ieux*) recibe el oído una señal.`),
+{l’œil} «el ojo» hace {les yeux}. {le ciel} hace {les cieux} en la Biblia y en el lenguaje elevado.`),
   vocab: [
-    V('livre', 'livre', 'libro (→ livres)'),
-    V('les fils', 'fils', 'los hijos; plural invariable'),
-    V('les prix', 'prix', 'los precios; invariable (x)'),
-    V('la voix', 'voix', 'la voz; invariable en plural'),
-    V('le nez', 'nez', 'la nariz; invariable (z)'),
-    V('le château', 'château', 'el castillo; -eau → -eaux'),
-    V('le cheval', 'cheval', 'el caballo; -al → -aux'),
-    V('le journal', 'journal', 'el periódico; periódicos en -aux'),
-    V("l'animal", 'animal', 'el animal; animaux'),
-    V("l'hôpital", 'hôpital', 'el hospital; hôpitaux'),
-    V('le genou', 'genou', 'la rodilla; -ou → -oux'),
-    V('le chou', 'chou', 'la col; -ou → -oux'),
-    V('le clou', 'clou', 'el clavo; solo añade -s'),
-    V('le ciel', 'ciel', 'el cielo; cieux'),
-    V("l'œil", 'œil', 'el ojo; yeux (único plural)'),
-    V('le travail', 'travail', 'el trabajo; travaux'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cómo se forma normalmente el plural de {journal}?'),
-    options: [
-      T('{journaux} — cambio de terminación, como en {cheval}'),
-      T('{journals} — solo -s muda'),
-      T('{journaux} — porque termina en -al'),
-      T('{journaus} — inserción de -u'),
-    ],
-    answer: 0,
-    hint: T(
-      'La opción 2 nombra la regla; la opción 4 da su razón. Ambas son ciertas: elige la que describe el mecanismo.',
-    ),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Plural de {cheval}: cheva_'),
-      answer: 'ux',
-      hint: T('Regla §3: {-al} → {-aux}.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Cuál de estos plurales es irregular, es decir, no sigue el patrón de su grupo?'),
-      options: [T('{les voix}'), T('{los châteaux}'), T('{los carnavals}'), T('{las rodillas}')],
-      answer: 2,
-      hint: T('Tres siguen su grupo; {carnaval} rechaza el -aux.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el singular con su plural'),
-      pairs: [
-        { a: T('el periódico'), b: T('los periódicos') },
-        { a: T('el precio'), b: T('los precios') },
-        { a: T('el botón'), b: T('los botones') },
-        { a: T('la col'), b: T('las coles') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
-    {
-      kind: 'choose',
-      prompt: T(
-        'En «{les yeux, les oreilles et les bouches}», ¿cuántos plurales invariables aparecen?',
-      ),
-      options: [T('Ninguno'), T('Uno'), T('Dos'), T('Tres')],
-      answer: 1,
-      hint: T('Ojos y bocas no son invariables: {yeux} es irregular y {bouches} es regular.'),
-    },
+    V('montagne', 'montagne', 'montaña'),
+    V('main', 'main', 'mano'),
+    V('voix', 'voix', 'voz'),
+    V('brebis', 'brebis', 'oveja'),
+    V('feu', 'feu', 'fuego'),
+    V('genou', 'genou', 'rodilla'),
+    V('cheval', 'cheval', 'caballo'),
+    V('mal', 'mal', 'mal'),
+    V('yeux', 'œil', 'ojos'),
+    V('cieux', 'ciel', 'cielos'),
+    V('entendre', 'entendre', 'oír'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'La regla general añade una -s muda al singular: {livre → livres}, {ami → amis}, {maison → maisons}, {enfant → enfants}. El sonido no cambia, y el plural solo se reconoce por el contexto.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Los sustantivos terminados en -s, -x o -z son invariables en plural: {le fils → les fils}, {le prix → les prix}, {la voix → les voix}, {le nez → les nez}.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Los cambios productivos son *-eau → -eaux* y *-al → -aux*: {château → châteaux}, {oiseau → oiseaux}, {cheval → chevaux}, {animal → animaux}, {journal → journaux}, {hôpital → hôpitaux}.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'El -al → -aux* es una regla, no una ley: {festival → festivals}, {carnaval → carnavals}, {bal → bals} quedan fuera. El número de sílabas explica la resistencia, no la letra final.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'El -ou → -oux* solo vale para una lista cerrada — {genou → genoux}, {caillou → cailloux}, {chou → choux}, {hibou → hiboux} —; en los demás basta la -s: {clou → clous}, {trou → trous}.',
-      ),
-    },
+    { n: '1', text: T('Plural general: {-s} escrita y muda.') },
+    { n: '2', text: T('{-s}, {-x}, {-z} no cambian; {-eau} añade {-x}; {-al} pasa en general a {-aux}.') },
+    { n: '3', text: T('{œil} hace {yeux}; {ciel} hace {cieux}.') },
   ],
   notes: [
-    {
-      label: T('Plurales conceptuales'),
-      text: T(
-        'Algunos plurales no son mecánica: son formas auténticas, con raíces propias. {œil → yeux}, {ciel → cieux}, {vitrail → vitraux}, {dieu → dieux}, {eau → eaux}. Ninguno se deduce por regla: apréndelos como palabras.',
-      ),
-    },
-    {
-      label: T('Números, siglas y nombres'),
-      text: T(
-        'Años, siglas y apellidos no toman plural: {les années 1990}, {les États-Unis}, {les Dupont}, {les Martin}. El plural entra solo cuando la persona se vuelve colectiva: {les Duponts} «los varios Dupont».',
-      ),
-    },
+    { label: T('Enlace en el plural'), text: T('Ante vocal, la {s} de {les} suena como la «z» francesa, con vibración, y se une a la palabra siguiente: {les yeux}, {les hommes}.') },
   ],
   examples: [
-    { text: 'livre → livres', gloss: T('libro → libros: -s muda') },
-    { text: 'le fils → les fils', gloss: T('el hijo → los hijos: invariable') },
-    { text: 'le prix → les prix', gloss: T('el precio → los precios: invariable (x)') },
-    { text: 'la voix → les voix', gloss: T('la voz → las voces: invariable') },
-    { text: 'le château → les châteaux', gloss: T('castillo → castillos: -eau → -eaux') },
-    { text: 'le cheval → les chevaux', gloss: T('caballo → caballos: -al → -aux') },
-    { text: "l'animal → les animaux", gloss: T('animal → animales: -al → -aux') },
-    { text: 'le genou → les genoux', gloss: T('rodilla → rodillas: -ou → -oux') },
-    { text: 'le clou → les clous', gloss: T('clavo → clavos: solo -s') },
-    { text: "l'œil → les yeux", gloss: T('ojo → ojos: único plural e irregular') },
+    { text: 'Dieu créa les cieux et la terre', gloss: T('Dios creó los cielos y la tierra.') },
+    { text: 'Je lève mes yeux vers les montagnes', gloss: T('Levanto mis ojos hacia las montañas.') },
+    { text: 'Il me dirige près des eaux paisibles', gloss: T('Él me guía junto a las aguas tranquilas.') },
+    { text: 'Mes brebis entendent ma voix', gloss: T('Mis ovejas oyen mi voz.') },
   ],
   tables: [
-    {
-      caption: T('Tabla 1 — La regla general y los plurales invariables'),
-      head: [T('Caso'), T('Terminación del singular'), T('Plural'), T('Sonido'), T('Ejemplos')],
-      rows: [
-        [
-          'regra geral',
-          '{-e}, {-a}, consoante',
-          '{-s}',
-          'inalterado',
-          '{livre → livres}, {ami → amis}',
-        ],
-        ['já em -s', '{-s}', '{-s}', 'inalterado', '{le fils → les fils}'],
-        ['já em -x', '{-x}', '{-x}', 'inalterado', '{le prix → les prix}, {le voix → les voix}'],
-        ['já em -z', '{-z}', '{-z}', 'inalterado', '{le nez → les nez}'],
-        ['estados, meses', '{le temps}, {le mois}', 'iguais', 'inalterado', '{le mois → les mois}'],
-      ],
-    },
-    {
-      caption: T('Tabla 2 — Terminaciones que cambian de forma'),
-      head: [T('Grupo'), T('Cambio'), T('Ejemplos'), T('Límite o excepción')],
-      rows: [
-        [
-          '-eau',
-          '-eaux',
-          '{château → châteaux}, {bateau → bateaux}',
-          '{le nouveau → les nouveaux}, {le peau → les peaux}',
-        ],
-        [
-          '-al',
-          '-aux',
-          '{cheval → chevaux}, {animal → animaux}',
-          '{festival → festivals}, {bal → bals}, {hospital → hôpitaux}',
-        ],
-        ['-ou (lista)', '-oux', '{genou → genoux}, {chou → choux}', '{clou → clous}, {cou → cous}'],
-        ['-iel', '-ieux', '{ciel → cieux}', '{le miel → les miels}'],
-        [
-          '-eau / -eil',
-          '-eaux / -eux',
-          '{œil → yeux}, {vitrail → vitraux}',
-          'plurais irreprodutíveis por regra',
-        ],
-      ],
-    },
+    { caption: T('Singular y plural'), head: [T('Final'), 'Singular', 'Plural'], rows: [[T('regla general'), 'la main', 'les mains'], ['-s, -x, -z', 'la voix', 'les voix'], ['-eau', 'l’eau', 'les eaux'], ['-eu', 'le feu', 'les feux'], ['-al', 'le cheval', 'les chevaux'], [T('irregular'), 'l’œil', 'les yeux']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('El plural de {le mal} es:'), options: [T('les mals'), T('les maux'), T('les males')], answer: 1, explanation: T('{mal} sigue la regla de {-al}: el plural es en {-aux}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa: «le cheval, les ___» («los caballos»).'), answer: 'chevaux', hint: T('La misma regla que {mal}.'), explanation: T('El final {-al} pasa a {-aux}.') },
+    { kind: 'choose', prompt: T('¿Cuál de estos nombres no cambia en plural?'), options: [T('le feu'), T('la voix'), T('la main')], answer: 1, explanation: T('{voix} ya termina en {-x}. {feu} hace {feux} y {main} hace {mains}.') },
+    { kind: 'match', prompt: T('Une el singular con el plural.'), pairs: [{ a: 'œil', b: 'yeux' }, { a: 'ciel', b: 'cieux' }, { a: 'eau', b: 'eaux' }, { a: 'genou', b: 'genoux' }], answer: [0, 1, 2, 3], explanation: T('{œil} y {ciel} cambian la palabra; {eau} y {genou} solo añaden {-x}.') },
   ],
 };

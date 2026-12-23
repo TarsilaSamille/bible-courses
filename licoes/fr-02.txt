@@ -1,0 +1,879 @@
+# Palavras de tempo | Words of time | Palabras de tiempo
+~ aujourd’hui, toujours, jamais, depuis
+@ adj
+% JHN.8.35, MAT.6.11, LUK.15.20, 1CO.13.8
+<pt
+Estas palavras situam a ação: em que dia, com que frequência, há quanto tempo.
+
+## O dia
+
+{hier} «ontem», {aujourd’hui} «hoje», {demain} «amanhã», {maintenant} «agora», {bientôt} «em breve». {aujourd’hui} leva apóstrofo no meio e é uma palavra só.
+
+## A frequência
+
+{toujours} «sempre», {souvent} «muitas vezes», {parfois} «às vezes». Ficam em geral depois do verbo: {il prie souvent} «ele ora muitas vezes». {toujours} também pode ser «ainda, continua».
+
+## Nunca e já não
+
+{ne} … {jamais} é «nunca»; {ne} … {plus} é «já não, não mais». As duas partes cercam o verbo: {il ne dort jamais} «ele nunca dorme», {il n’est plus ici} «ele já não está aqui».
+
+{déjà} é «já»; {encore} é «ainda» ou «de novo».
+
+## Há quanto tempo
+
+{depuis} + presente diz que a ação continua: {j’habite ici depuis deux ans} «moro aqui há dois anos». {il y a} marca um momento terminado: {il y a deux ans} «dois anos atrás». O português usa «há» nos dois casos.
+>
+<en
+These words place the action: on what day, how often, for how long.
+
+## The day
+
+{hier} "yesterday", {aujourd’hui} "today", {demain} "tomorrow", {maintenant} "now", {bientôt} "soon". {aujourd’hui} has an apostrophe in the middle and is a single word.
+
+## How often
+
+{toujours} "always", {souvent} "often", {parfois} "sometimes". They usually come after the verb: {il prie souvent} "he often prays". {toujours} can also mean "still".
+
+## Never and no longer
+
+{ne} … {jamais} is "never"; {ne} … {plus} is "no longer". The two parts surround the verb: {il ne dort jamais} "he never sleeps", {il n’est plus ici} "he is no longer here".
+
+{déjà} is "already"; {encore} is "still" or "again".
+
+## For how long
+
+{depuis} + present says the action is still going on: {j’habite ici depuis deux ans} "I have lived here for two years". English uses "have lived"; French uses the present. {il y a} marks a finished moment: {il y a deux ans} "two years ago".
+>
+<es
+Estas palabras sitúan la acción: qué día, con qué frecuencia, desde cuándo.
+
+## El día
+
+{hier} «ayer», {aujourd’hui} «hoy», {demain} «mañana», {maintenant} «ahora», {bientôt} «pronto». {aujourd’hui} lleva apóstrofo en medio y es una sola palabra.
+
+## La frecuencia
+
+{toujours} «siempre», {souvent} «a menudo», {parfois} «a veces». Van en general después del verbo: {il prie souvent} «él ora a menudo». {toujours} también puede ser «todavía».
+
+## Nunca y ya no
+
+{ne} … {jamais} es «nunca»; {ne} … {plus} es «ya no». Las dos partes rodean el verbo: {il ne dort jamais} «él nunca duerme», {il n’est plus ici} «él ya no está aquí».
+
+{déjà} es «ya»; {encore} es «todavía» o «de nuevo».
+
+## Desde cuándo
+
+{depuis} + presente dice que la acción continúa: {j’habite ici depuis deux ans} «vivo aquí desde hace dos años». {il y a} marca un momento terminado: {il y a deux ans} «hace dos años».
+>
+v aujourd’hui: hoje | today | hoy
+v hier: ontem | yesterday | ayer
+v demain: amanhã | tomorrow | mañana
+v maintenant: agora | now | ahora
+v toujours: sempre; ainda | always; still | siempre; todavía
+v souvent: muitas vezes | often | a menudo
+v jamais: nunca, jamais | never | nunca, jamás
+v déjà: já | already | ya
+v encore: ainda; de novo | still; again | todavía; de nuevo
+v depuis: desde, há | since, for | desde, desde hace
+v an: ano | year | año
+r {ne} … {jamais} e {ne} … {plus} cercam o verbo conjugado. | {ne} … {jamais} and {ne} … {plus} surround the conjugated verb. | {ne} … {jamais} y {ne} … {plus} rodean el verbo conjugado.
+r Ação que continua: presente + {depuis}. | Action still going on: present + {depuis}. | Acción que continúa: presente + {depuis}.
+r Momento terminado: {il y a} + tempo. | Finished moment: {il y a} + time. | Momento terminado: {il y a} + tiempo.
+n Os dois plus | The two uses of plus | Los dos plus :: {plus} é «mais» numa comparação e «não mais» com {ne}: {il est plus sage} «ele é mais sábio», {il n’est plus sage} «ele já não é sábio». Procure o {ne}. | {plus} is "more" in a comparison and "no longer" with {ne}: {il est plus sage} "he is wiser", {il n’est plus sage} "he is no longer wise". Look for the {ne}. | {plus} es «más» en una comparación y «ya no» con {ne}: {il est plus sage} «él es más sabio», {il n’est plus sage} «él ya no es sabio». Busca el {ne}.
+x le fils y demeure toujours [JHN.8.35] :: O filho permanece ali para sempre. | The son remains there always. | El hijo permanece allí siempre.
+x Donne-nous aujourd’hui notre pain quotidien [MAT.6.11] :: Dá-nos hoje o nosso pão de cada dia. | Give us today our daily bread. | Danos hoy nuestro pan de cada día.
+x Comme il était encore loin [LUK.15.20] :: Quando ele ainda estava longe. | While he was still far away. | Cuando él todavía estaba lejos.
+x La charité ne périt jamais [1CO.13.8] :: O amor nunca perece. | Love never perishes. | El amor nunca perece.
+t Frequência | Frequency | Frecuencia
+h Palavra | Word | Palabra || Sentido | Meaning | Sentido || Exemplo | Example | Ejemplo
+- toujours || sempre | always | siempre || il prie toujours
+- souvent || muitas vezes | often | a menudo || il prie souvent
+- parfois || às vezes | sometimes | a veces || il prie parfois
+- ne … plus || já não | no longer | ya no || il ne prie plus
+- ne … jamais || nunca | never | nunca || il ne prie jamais
+? «Moro aqui há dois anos» é: | "I have lived here for two years" is: | «Vivo aquí desde hace dos años» es: :: J’habite ici depuis deux ans ;; J’habite ici il y a deux ans ;; J’habite ici encore deux ans :: A pessoa ainda mora ali: presente + {depuis}. {il y a} fala de algo terminado. | The person still lives there: present + {depuis}. {il y a} speaks of something finished. | La persona todavía vive allí: presente + {depuis}. {il y a} habla de algo terminado.
+_ Complete: «Il ne dort ___» («ele nunca dorme»). | Fill in: "Il ne dort ___" ("he never sleeps"). | Completa: «Il ne dort ___» («él nunca duerme»). :: jamais :: O contrário de {toujours}. | The opposite of {toujours}. | Lo contrario de {toujours}. :: {ne} vem antes do verbo e {jamais} depois. | {ne} comes before the verb and {jamais} after it. | {ne} va antes del verbo y {jamais} después.
+? {Il n’est plus ici} quer dizer: | {Il n’est plus ici} means: | {Il n’est plus ici} quiere decir: :: ele já não está aqui | he is no longer here | él ya no está aquí ;; ele ainda está aqui | he is still here | él todavía está aquí ;; ele nunca esteve aqui | he was never here | él nunca estuvo aquí :: Com {ne}, {plus} é «já não»: antes estava, agora não. | With {ne}, {plus} is "no longer": he was, and now he is not. | Con {ne}, {plus} es «ya no»: antes estaba, ahora no.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: hier = ontem | yesterday | ayer ;; demain = amanhã | tomorrow | mañana ;; maintenant = agora | now | ahora ;; souvent = muitas vezes | often | a menudo :: As três primeiras dizem quando; {souvent} diz com que frequência. | The first three say when; {souvent} says how often. | Las tres primeras dicen cuándo; {souvent} dice con qué frecuencia.
+
+# Ser e ter: être e avoir | To be and to have: être and avoir | Ser y tener: être y avoir
+~ je suis, tu es; j’ai, tu as
+@ verbo
+% MAT.5.14, PSA.23.4, JHN.14.2, ROM.12.20
+<pt
+São os dois verbos mais usados, e os dois são irregulares. Eles também servem para formar o passado e a passiva.
+
+## O pronome é obrigatório
+
+{je} «eu», {tu} «tu», {il} «ele», {elle} «ela», {nous} «nós», {vous} «vós, vocês», {ils} «eles», {elles} «elas». Em português se diz «sou»; em francês, {je suis}.
+
+## être
+
+{je suis}, {tu es}, {il est}, {nous sommes}, {vous êtes}, {ils sont}. Vale para «ser» e «estar»: {Dieu est amour} «Deus é amor», {tu es avec moi} «tu estás comigo».
+
+## avoir
+
+{j’ai}, {tu as}, {il a}, {nous avons}, {vous avez}, {ils ont}.
+
+Usa-se {avoir}, como o nosso «ter», para fome, sede, medo e idade: {j’ai faim}, {j’ai soif}, {j’ai peur}, {j’ai vingt ans} «tenho vinte anos».
+
+## Há e é
+
+{il y a} é «há», no singular e no plural: {il y a un puits} «há um poço», {il y a plusieurs demeures} «há várias moradas». {c’est} é «é, isto é»: {c’est vrai} «é verdade».
+>
+<en
+These are the two most used verbs, and both are irregular. They also help to form the past and the passive.
+
+## The pronoun is required
+
+{je} "I", {tu} "you" to one person, {il} "he, it", {elle} "she, it", {nous} "we", {vous} "you" to several people, {ils} "they", {elles} "they" when all are feminine. As in English, the pronoun is not left out.
+
+## être
+
+{je suis}, {tu es}, {il est}, {nous sommes}, {vous êtes}, {ils sont}. It is "to be": {Dieu est amour} "God is love", {tu es avec moi} "you are with me".
+
+## avoir
+
+{j’ai}, {tu as}, {il a}, {nous avons}, {vous avez}, {ils ont}.
+
+Where English says "I am", French uses {avoir} for hunger, thirst, fear and age: {j’ai faim}, {j’ai soif}, {j’ai peur}, {j’ai vingt ans} "I am twenty".
+
+## There is and it is
+
+{il y a} is both "there is" and "there are": {il y a un puits} "there is a well", {il y a plusieurs demeures} "there are several dwellings". {c’est} is "it is, this is": {c’est vrai} "it is true".
+>
+<es
+Son los dos verbos más usados, y los dos son irregulares. También sirven para formar el pasado y la pasiva.
+
+## El pronombre es obligatorio
+
+{je} «yo», {tu} «tú», {il} «él», {elle} «ella», {nous} «nosotros», {vous} «vosotros, ustedes», {ils} «ellos», {elles} «ellas». En español se dice «soy»; en francés, {je suis}.
+
+## être
+
+{je suis}, {tu es}, {il est}, {nous sommes}, {vous êtes}, {ils sont}. Vale para «ser» y «estar»: {Dieu est amour} «Dios es amor», {tu es avec moi} «tú estás conmigo».
+
+## avoir
+
+{j’ai}, {tu as}, {il a}, {nous avons}, {vous avez}, {ils ont}.
+
+Se usa {avoir}, como nuestro «tener», para hambre, sed, miedo y edad: {j’ai faim}, {j’ai soif}, {j’ai peur}, {j’ai vingt ans} «tengo veinte años».
+
+## Hay y es
+
+{il y a} es «hay», en singular y en plural: {il y a un puits} «hay un pozo», {il y a plusieurs demeures} «hay varias moradas». {c’est} es «es, esto es»: {c’est vrai} «es verdad».
+>
+v être: ser, estar | to be | ser, estar
+v avoir: ter | to have | tener
+v faim: fome | hunger | hambre
+v soif: sede | thirst | sed
+v peur: medo | fear | miedo
+v amour: amor | love | amor
+v demeure: morada | dwelling | morada
+v plusieurs: vários | several | varios
+v puits: poço | well | pozo
+v ici: aqui | here | aquí
+r {être}: suis, es, est, sommes, êtes, sont. | {être}: suis, es, est, sommes, êtes, sont. | {être}: suis, es, est, sommes, êtes, sont.
+r {avoir}: ai, as, a, avons, avez, ont. | {avoir}: ai, as, a, avons, avez, ont. | {avoir}: ai, as, a, avons, avez, ont.
+r {il y a} não muda no plural. | {il y a} does not change in the plural. | {il y a} no cambia en plural.
+n Um som decide | One sound decides | Un sonido decide :: {ils sont} «eles são» se diz com som de «s». {ils ont} «eles têm» se diz com som de «z», por causa da ligação. | {ils sont} "they are" has an "s" sound. {ils ont} "they have" has a "z" sound, because of the linking. | {ils sont} «ellos son» se dice con «s». {ils ont} «ellos tienen» se dice con la «z» francesa, una «s» con vibración, por el enlace.
+x Vous êtes la lumière du monde [MAT.5.14] :: Vós sois a luz do mundo. | You are the light of the world. | Vosotros sois la luz del mundo.
+x car tu es avec moi [PSA.23.4] :: Porque tu estás comigo. | For you are with me. | Porque tú estás conmigo.
+x Il y a plusieurs demeures dans la maison de mon Père [JHN.14.2] :: Há várias moradas na casa de meu Pai. | There are several dwellings in my Father's house. | Hay varias moradas en la casa de mi Padre.
+x s’il a soif, donne-lui à boire [ROM.12.20] :: Se ele tem sede, dá-lhe de beber. | If he is thirsty, give him something to drink. | Si tiene sed, dale de beber.
+t être e avoir no presente | être and avoir in the present | être y avoir en presente
+h Pessoa | Person | Persona || être || avoir
+- je, j’ || suis || ai
+- tu || es || as
+- il, elle || est || a
+- nous || sommes || avons
+- vous || êtes || avez
+- ils, elles || sont || ont
+? «Eles têm» é: | "They have" is: | «Ellos tienen» es: :: ils ont ;; ils sont ;; ils a :: {ont} é de {avoir}; {sont} é de {être}. | {ont} is from {avoir}; {sont} is from {être}. | {ont} es de {avoir}; {sont} es de {être}.
+_ Complete: «Nous ___ enfants de Dieu» (être, presente). | Fill in: "Nous ___ enfants de Dieu" (être, present). | Completa: «Nous ___ enfants de Dieu» (être, presente). :: sommes :: «Nós somos». | "We are". | «Nosotros somos». :: {sommes} é a forma de «nós» de {être}. | {sommes} is the "we" form of {être}. | {sommes} es la forma de «nosotros» de {être}.
+? Como se diz «tenho fome»? | How do you say "I am hungry"? | ¿Cómo se dice «tengo hambre»? :: J’ai faim ;; Je suis faim ;; Il y a faim :: Fome, sede, medo e idade usam {avoir}. | Hunger, thirst, fear and age use {avoir}. | Hambre, sed, miedo y edad usan {avoir}.
+& Ligue a pessoa ao verbo. | Match the person with the verb. | Une la persona con el verbo. :: je = suis ;; tu = as ;; nous = avons ;; vous = êtes :: {suis} e {êtes} são de {être}; {as} e {avons} são de {avoir}. | {suis} and {êtes} are from {être}; {as} and {avons} are from {avoir}. | {suis} y {êtes} son de {être}; {as} y {avons} son de {avoir}.
+
+# O presente e o «não» | The present and "not" | El presente y el «no»
+~ je parle, je finis, je rends; ne … pas
+@ verbo
+% MAT.7.8, 1CO.13.7, 1JN.4.8, PSA.23.2
+<pt
+O infinitivo mostra a família do verbo: {parler} «falar», {finir} «terminar», {rendre} «devolver».
+
+## Verbos em -er
+
+São a grande maioria: {je parle}, {tu parles}, {il parle}, {nous parlons}, {vous parlez}, {ils parlent}. {parle}, {parles} e {parlent} soam igual, pois {-es} e {-ent} são mudos.
+
+## Verbos em -ir
+
+Muitos ganham {-iss-} no plural: {je finis}, {tu finis}, {il finit}, {nous finissons}, {vous finissez}, {ils finissent}. Outros não: {dormir} «dormir» faz {je dors}, {nous dormons}.
+
+## Verbos em -re
+
+{je rends}, {tu rends}, {il rend}, {nous rendons}, {vous rendez}, {ils rendent}.
+
+## Um presente só
+
+{je parle} é «falo» e também «estou falando».
+
+## A negação
+
+São duas palavras em volta do verbo: {je ne parle pas} «não falo», {il n’aime pas} «ele não ama». A Bíblia Segond usa também {point} no lugar de {pas}, com o mesmo sentido.
+>
+<en
+The infinitive shows the family of the verb: {parler} "to speak", {finir} "to finish", {rendre} "to give back".
+
+## Verbs in -er
+
+They are the great majority: {je parle}, {tu parles}, {il parle}, {nous parlons}, {vous parlez}, {ils parlent}. {parle}, {parles} and {parlent} sound the same, since {-es} and {-ent} are silent.
+
+## Verbs in -ir
+
+Many insert {-iss-} in the plural: {je finis}, {tu finis}, {il finit}, {nous finissons}, {vous finissez}, {ils finissent}. Others do not: {dormir} "to sleep" makes {je dors}, {nous dormons}.
+
+## Verbs in -re
+
+{je rends}, {tu rends}, {il rend}, {nous rendons}, {vous rendez}, {ils rendent}.
+
+## One present only
+
+{je parle} is both "I speak" and "I am speaking".
+
+## The negative
+
+It takes two words around the verb: {je ne parle pas} "I do not speak", {il n’aime pas} "he does not love". The Segond Bible also uses {point} in place of {pas}, with the same meaning.
+>
+<es
+El infinitivo muestra la familia del verbo: {parler} «hablar», {finir} «terminar», {rendre} «devolver».
+
+## Verbos en -er
+
+Son la gran mayoría: {je parle}, {tu parles}, {il parle}, {nous parlons}, {vous parlez}, {ils parlent}. {parle}, {parles} y {parlent} suenan igual, pues {-es} y {-ent} son mudos.
+
+## Verbos en -ir
+
+Muchos añaden {-iss-} en plural: {je finis}, {tu finis}, {il finit}, {nous finissons}, {vous finissez}, {ils finissent}. Otros no: {dormir} «dormir» hace {je dors}, {nous dormons}.
+
+## Verbos en -re
+
+{je rends}, {tu rends}, {il rend}, {nous rendons}, {vous rendez}, {ils rendent}.
+
+## Un solo presente
+
+{je parle} es «hablo» y también «estoy hablando».
+
+## La negación
+
+Son dos palabras alrededor del verbo: {je ne parle pas} «no hablo», {il n’aime pas} «él no ama». La Biblia Segond usa también {point} en lugar de {pas}, con el mismo sentido.
+>
+v parler: falar | to speak | hablar
+v finir: terminar | to finish | terminar
+v rendre: devolver, render | to give back | devolver, rendir
+v aimer: amar, gostar de | to love, to like | amar, gustar
+v chercher: buscar, procurar | to look for, to seek | buscar
+v trouver: achar | to find | encontrar
+v demander: pedir, perguntar | to ask | pedir, preguntar
+v croire: crer | to believe | creer
+v espérer: esperar, ter esperança | to hope | esperar, tener esperanza
+v supporter: suportar | to bear | soportar
+v dormir: dormir | to sleep | dormir
+r {-er}: -e, -es, -e, -ons, -ez, -ent. | {-er}: -e, -es, -e, -ons, -ez, -ent. | {-er}: -e, -es, -e, -ons, -ez, -ent.
+r {nous} termina em {-ons} e {vous} em {-ez} em quase todos os verbos. | {nous} ends in {-ons} and {vous} in {-ez} in nearly all verbs. | {nous} termina en {-ons} y {vous} en {-ez} en casi todos los verbos.
+r {ne} + verbo + {pas}; {n’} antes de vogal. | {ne} + verb + {pas}; {n’} before a vowel. | {ne} + verbo + {pas}; {n’} ante vocal.
+n Pequenos ajustes na escrita | Small spelling changes | Pequeños ajustes en la escritura :: Para manter o som, escreve-se {nous mangeons} «comemos» e {nous commençons} «começamos». Em {espérer}, o acento muda: {j’espère}, {nous espérons}. | To keep the sound, you write {nous mangeons} "we eat" and {nous commençons} "we begin". In {espérer} the accent changes: {j’espère}, {nous espérons}. | Para mantener el sonido se escribe {nous mangeons} «comemos» y {nous commençons} «empezamos». En {espérer} el acento cambia: {j’espère}, {nous espérons}.
+x celui qui cherche trouve [MAT.7.8] :: Aquele que busca acha. | The one who seeks finds. | El que busca encuentra.
+x elle croit tout, elle espère tout, elle supporte tout [1CO.13.7] :: Ele tudo crê, tudo espera, tudo suporta. | It believes all things, hopes all things, bears all things. | Todo lo cree, todo lo espera, todo lo soporta.
+x Celui qui n’aime pas n’a pas connu Dieu [1JN.4.8] :: Aquele que não ama não conheceu a Deus. | Whoever does not love has not known God. | El que no ama no ha conocido a Dios.
+t Presente das três famílias | Present of the three families | Presente de las tres familias
+h Pessoa | Person | Persona || parler || finir || rendre
+- je || parle || finis || rends
+- tu || parles || finis || rends
+- il, elle || parle || finit || rend
+- nous || parlons || finissons || rendons
+- vous || parlez || finissez || rendez
+- ils, elles || parlent || finissent || rendent
+? «Nós terminamos» é: | "We finish" is: | «Nosotros terminamos» es: :: nous finissons ;; nous finons ;; nous finissez :: {finir} ganha {-iss-} no plural, e «nós» termina em {-ons}. | {finir} inserts {-iss-} in the plural, and "we" ends in {-ons}. | {finir} añade {-iss-} en plural, y «nosotros» termina en {-ons}.
+_ Complete: «Ils ___ le Seigneur» (aimer, presente). | Fill in: "Ils ___ le Seigneur" (aimer, present). | Completa: «Ils ___ le Seigneur» (aimer, presente). :: aiment :: O final não se ouve, mas se escreve. | The ending is not heard, but it is written. | El final no se oye, pero se escribe. :: Nos verbos em {-er}, a forma de {ils} termina em {-ent}. | In {-er} verbs, the {ils} form ends in {-ent}. | En los verbos en {-er}, la forma de {ils} termina en {-ent}.
+? «Eu não falo» é: | "I do not speak" is: | «Yo no hablo» es: :: Je ne parle pas ;; Je parle ne pas ;; Je ne pas parle :: {ne} vem antes do verbo conjugado e {pas} depois. | {ne} comes before the conjugated verb and {pas} after it. | {ne} va antes del verbo conjugado y {pas} después.
+& Ligue a forma à pessoa. | Match the form with the person. | Une la forma con la persona. :: finis = je ;; parlons = nous ;; finissez = vous ;; rendent = ils :: {-ons}, {-ez} e {-ent} são os finais do plural; {finis} serve para {je} e {tu}. | {-ons}, {-ez} and {-ent} are the plural endings; {finis} serves {je} and {tu}. | {-ons}, {-ez} y {-ent} son los finales del plural; {finis} sirve para {je} y {tu}.
+
+# Oito verbos irregulares | Eight irregular verbs | Ocho verbos irregulares
+~ aller, venir, faire, dire, pouvoir, vouloir, devoir, savoir
+@ verbo
+% JHN.14.2, JHN.14.5-6, JHN.15.5
+<pt
+Estes verbos aparecem em toda página. Vale decorar o presente.
+
+## Ir e vir
+
+{je vais} «vou», {je viens} «venho». Com outro verbo, os dois mudam o tempo da frase:
+
+{aller} + infinitivo fala do futuro próximo: {je vais parler} «vou falar». {venir de} + infinitivo fala do que acabou de acontecer: {je viens de parler} «acabo de falar».
+
+## Fazer e dizer
+
+{je fais} «faço», {je dis} «digo». Atenção a «vós»: {vous faites}, {vous dites}, sem {-ez}.
+
+## Poder, querer, dever
+
+{je peux} «posso», {je veux} «quero», {je dois} «devo». O infinitivo vem direto: {je veux lire} «quero ler». Com {nous} e {vous} a vogal muda: {nous pouvons}, {nous voulons}, {nous devons}. Com {ils} não: {ils peuvent}, {ils veulent}, {ils doivent}.
+
+## Saber e conhecer
+
+{je sais} «sei» vem de {savoir}: saber um fato ou saber fazer. {je connais} «conheço» vem de {connaître}: conhecer alguém ou um lugar. {je sais lire} «sei ler»; {je connais Marie} «conheço Maria».
+>
+<en
+These verbs appear on every page. It pays to memorize the present.
+
+## Go and come
+
+{je vais} "I go", {je viens} "I come". With another verb, both change the time of the sentence:
+
+{aller} + infinitive speaks of the near future: {je vais parler} "I am going to speak". {venir de} + infinitive speaks of what has just happened: {je viens de parler} "I have just spoken".
+
+## Do and say
+
+{je fais} "I do, I make", {je dis} "I say". Watch the {vous} forms: {vous faites}, {vous dites}, with no {-ez}.
+
+## Can, want, must
+
+{je peux} "I can", {je veux} "I want", {je dois} "I must". The infinitive follows directly: {je veux lire} "I want to read". With {nous} and {vous} the vowel changes: {nous pouvons}, {nous voulons}, {nous devons}. With {ils} it does not: {ils peuvent}, {ils veulent}, {ils doivent}.
+
+## Two verbs for to know
+
+{je sais} comes from {savoir}: knowing a fact or knowing how. {je connais} comes from {connaître}: knowing a person or a place. {je sais lire} "I can read, I know how"; {je connais Marie} "I know Mary".
+>
+<es
+Estos verbos aparecen en cada página. Conviene memorizar el presente.
+
+## Ir y venir
+
+{je vais} «voy», {je viens} «vengo». Con otro verbo, los dos cambian el tiempo de la frase:
+
+{aller} + infinitivo habla del futuro próximo: {je vais parler} «voy a hablar». {venir de} + infinitivo habla de lo que acaba de pasar: {je viens de parler} «acabo de hablar».
+
+## Hacer y decir
+
+{je fais} «hago», {je dis} «digo». Atención a {vous}: {vous faites}, {vous dites}, sin {-ez}.
+
+## Poder, querer, deber
+
+{je peux} «puedo», {je veux} «quiero», {je dois} «debo». El infinitivo va directo: {je veux lire} «quiero leer». Con {nous} y {vous} la vocal cambia: {nous pouvons}, {nous voulons}, {nous devons}. Con {ils} no: {ils peuvent}, {ils veulent}, {ils doivent}.
+
+## Saber y conocer
+
+{je sais} «sé» viene de {savoir}: saber un hecho o saber hacer. {je connais} «conozco» viene de {connaître}: conocer a alguien o un lugar. {je sais lire} «sé leer»; {je connais Marie} «conozco a María».
+>
+v aller: ir | to go | ir
+v venir: vir | to come | venir
+v faire: fazer | to do, to make | hacer
+v dire: dizer | to say | decir
+v pouvoir: poder | can, to be able | poder
+v vouloir: querer | to want | querer
+v devoir: dever | must, to have to | deber
+v savoir: saber | to know (a fact) | saber
+v connaître: conhecer | to know (a person) | conocer
+v lire: ler | to read | leer
+v place: lugar | place | lugar
+r {aller} + infinitivo: futuro próximo. {venir de} + infinitivo: passado recente. | {aller} + infinitive: near future. {venir de} + infinitive: recent past. | {aller} + infinitivo: futuro próximo. {venir de} + infinitivo: pasado reciente.
+r {pouvoir}, {vouloir}, {devoir}, {savoir} + infinitivo, sem preposição. | {pouvoir}, {vouloir}, {devoir}, {savoir} + infinitive, with no preposition. | {pouvoir}, {vouloir}, {devoir}, {savoir} + infinitivo, sin preposición.
+r {savoir} para fatos; {connaître} para pessoas e lugares. | {savoir} for facts; {connaître} for people and places. | {savoir} para hechos; {connaître} para personas y lugares.
+n ne sozinho | ne on its own | ne solo :: Na linguagem literária, {savoir} e {pouvoir} podem negar só com {ne}. Tomé diz {nous ne savons où tu vas} «não sabemos para onde vais», sem {pas}. | In literary style, {savoir} and {pouvoir} can be negated with {ne} alone. Thomas says {nous ne savons où tu vas} "we do not know where you are going", without {pas}. | En el estilo literario, {savoir} y {pouvoir} pueden negarse solo con {ne}. Tomás dice {nous ne savons où tu vas} «no sabemos adónde vas», sin {pas}.
+x Je vais vous préparer une place [JHN.14.2] :: Vou preparar-vos um lugar. | I am going to prepare a place for you. | Voy a prepararos un lugar.
+x Nul ne vient au Père que par moi [JHN.14.6] :: Ninguém vem ao Pai a não ser por mim. | No one comes to the Father except through me. | Nadie viene al Padre sino por mí.
+x sans moi vous ne pouvez rien faire [JHN.15.5] :: Sem mim nada podeis fazer. | Without me you can do nothing. | Sin mí no podéis hacer nada.
+t Presente dos irregulares | Present of the irregular verbs | Presente de los irregulares
+h Verbo | Verb | Verbo || je || tu || il, elle || nous || vous || ils, elles
+- aller || vais || vas || va || allons || allez || vont
+- venir || viens || viens || vient || venons || venez || viennent
+- faire || fais || fais || fait || faisons || faites || font
+- dire || dis || dis || dit || disons || dites || disent
+- pouvoir || peux || peux || peut || pouvons || pouvez || peuvent
+- vouloir || veux || veux || veut || voulons || voulez || veulent
+- devoir || dois || dois || doit || devons || devez || doivent
+- savoir || sais || sais || sait || savons || savez || savent
+? {Il vient de parler} quer dizer: | {Il vient de parler} means: | {Il vient de parler} quiere decir: :: ele acaba de falar | he has just spoken | él acaba de hablar ;; ele vai falar | he is going to speak | él va a hablar ;; ele quer falar | he wants to speak | él quiere hablar :: {venir de} + infinitivo é um passado muito recente. | {venir de} + infinitive is a very recent past. | {venir de} + infinitivo es un pasado muy reciente.
+_ Complete: «Vous ___ la vérité» (dire, presente). | Fill in: "Vous ___ la vérité" (dire, present). | Completa: «Vous ___ la vérité» (dire, presente). :: dites :: A forma é irregular, como em {faire}. | The form is irregular, as in {faire}. | La forma es irregular, como en {faire}. :: {vous dites}, {vous faites} e {vous êtes} não terminam em {-ez}. | {vous dites}, {vous faites} and {vous êtes} do not end in {-ez}. | {vous dites}, {vous faites} y {vous êtes} no terminan en {-ez}.
+? «Eu conheço Pedro» é: | "I know Peter" is: | «Conozco a Pedro» es: :: Je connais Pierre ;; Je sais Pierre ;; Je peux Pierre :: Para pessoas usa-se {connaître}. {savoir} é para fatos. | For people use {connaître}. {savoir} is for facts. | Para personas se usa {connaître}. {savoir} es para hechos.
+& Ligue a forma ao infinitivo. | Match the form with the infinitive. | Une la forma con el infinitivo. :: vais = aller ;; font = faire ;; peux = pouvoir ;; veulent = vouloir :: {aller}, {faire}, {pouvoir} e {vouloir} mudam a vogal ou a raiz conforme a pessoa. | {aller}, {faire}, {pouvoir} and {vouloir} change the vowel or the root with the person. | {aller}, {faire}, {pouvoir} y {vouloir} cambian la vocal o la raíz según la persona.
+
+# O passado: passé composé | The past: passé composé | El pasado: passé composé
+~ j’ai parlé, elle est venue
+@ verbo
+% JHN.20.29, JHN.1.11, LUK.15.18, JHN.3.16
+<pt
+Este é o passado da conversa. Tem duas partes: {avoir} ou {être} no presente, mais o particípio. {j’ai parlé} é «falei».
+
+## O particípio
+
+{-er} dá {-é}: {parlé}. {-ir} dá muitas vezes {-i}: {fini}. {-re} dá muitas vezes {-u}: {rendu}. Vários são irregulares: {fait} «feito», {dit} «dito», {vu} «visto», {eu} «tido», {été} «sido», {pris} «tomado», {mis} «posto», {écrit} «escrito».
+
+## avoir ou être
+
+A maioria usa {avoir}. Usam {être} alguns verbos de movimento e mudança, como {aller}, {venir}, {arriver}, {partir}, {entrer}, {sortir}, {monter}, {descendre}, {tomber}, {rester}, {naître}, {mourir} e {devenir}. Também os reflexivos.
+
+## A concordância
+
+Com {être}, o particípio concorda com o sujeito: {elle est venue}, {ils sont venus}. Com {avoir}, só concorda com um objeto direto que venha antes: {la lettre que j’ai écrite} «a carta que escrevi».
+
+## A negação
+
+Ela cerca o auxiliar: {je n’ai pas vu} «não vi».
+>
+<en
+This is the past of conversation. It has two parts: {avoir} or {être} in the present, plus the participle. {j’ai parlé} is "I spoke" or "I have spoken".
+
+## The participle
+
+{-er} gives {-é}: {parlé}. {-ir} often gives {-i}: {fini}. {-re} often gives {-u}: {rendu}. Several are irregular: {fait} "done", {dit} "said", {vu} "seen", {eu} "had", {été} "been", {pris} "taken", {mis} "put", {écrit} "written".
+
+## avoir or être
+
+Most use {avoir}. Some verbs of movement and change use {être}, such as {aller}, {venir}, {arriver}, {partir}, {entrer}, {sortir}, {monter}, {descendre}, {tomber}, {rester}, {naître}, {mourir} and {devenir}. So do the reflexive verbs.
+
+## Agreement
+
+With {être}, the participle agrees with the subject: {elle est venue}, {ils sont venus}. With {avoir}, it agrees only with a direct object that comes before: {la lettre que j’ai écrite} "the letter I wrote".
+
+## The negative
+
+It surrounds the auxiliary: {je n’ai pas vu} "I have not seen".
+>
+<es
+Este es el pasado de la conversación. Tiene dos partes: {avoir} o {être} en presente, más el participio. {j’ai parlé} es «hablé» o «he hablado».
+
+## El participio
+
+{-er} da {-é}: {parlé}. {-ir} da muchas veces {-i}: {fini}. {-re} da muchas veces {-u}: {rendu}. Varios son irregulares: {fait} «hecho», {dit} «dicho», {vu} «visto», {eu} «tenido», {été} «sido», {pris} «tomado», {mis} «puesto», {écrit} «escrito».
+
+## avoir o être
+
+La mayoría usa {avoir}. Usan {être} algunos verbos de movimiento y cambio, como {aller}, {venir}, {arriver}, {partir}, {entrer}, {sortir}, {monter}, {descendre}, {tomber}, {rester}, {naître}, {mourir} y {devenir}. También los reflexivos.
+
+## La concordancia
+
+Con {être}, el participio concuerda con el sujeto: {elle est venue}, {ils sont venus}. Con {avoir}, solo concuerda con un objeto directo que vaya antes: {la lettre que j’ai écrite} «la carta que escribí».
+
+## La negación
+
+Rodea al auxiliar: {je n’ai pas vu} «no vi, no he visto».
+>
+v arriver: chegar; acontecer | to arrive; to happen | llegar; ocurrir
+v partir: partir, ir embora | to leave | partir, irse
+v entrer: entrar | to go in | entrar
+v sortir: sair | to go out | salir
+v naître: nascer | to be born | nacer
+v mourir: morrer | to die | morir
+v rester: ficar | to stay | quedarse
+v devenir: tornar-se | to become | llegar a ser
+v voir: ver | to see | ver
+v écrire: escrever | to write | escribir
+v pécher: pecar | to sin | pecar
+v lettre: carta; letra | letter | carta; letra
+r {avoir} ou {être} no presente + particípio. | {avoir} or {être} in the present + participle. | {avoir} o {être} en presente + participio.
+r Com {être}: concorda com o sujeito. | With {être}: agrees with the subject. | Con {être}: concuerda con el sujeto.
+r Com {avoir}: concorda só com o objeto direto posto antes. | With {avoir}: agrees only with a direct object placed before. | Con {avoir}: concuerda solo con el objeto directo puesto antes.
+n Dois auxiliares para o mesmo verbo | Two auxiliaries for one verb | Dos auxiliares para el mismo verbo :: {monter}, {descendre}, {sortir} e alguns outros usam {avoir} quando têm objeto direto: {elle est montée} «ela subiu», mas {elle a monté la table} «ela levou a mesa para cima». | {monter}, {descendre}, {sortir} and a few others use {avoir} when they have a direct object: {elle est montée} "she went up", but {elle a monté la table} "she took the table up". | {monter}, {descendre}, {sortir} y algunos otros usan {avoir} cuando tienen objeto directo: {elle est montée} «ella subió», pero {elle a monté la table} «ella subió la mesa».
+x Parce que tu m’as vu, tu as cru [JHN.20.29] :: Porque me viste, creste. | Because you have seen me, you have believed. | Porque me has visto, has creído.
+x Elle est venue chez les siens [JHN.1.11] :: Ela veio para os seus. | It came to its own. | Ella vino a los suyos.
+x j’ai péché contre le ciel et contre toi [LUK.15.18] :: Pequei contra o céu e contra ti. | I have sinned against heaven and against you. | He pecado contra el cielo y contra ti.
+x il a donné son Fils unique [JHN.3.16] :: Ele deu o seu Filho único. | He gave his only Son. | Él dio a su Hijo único.
+t Particípios | Participles | Participios
+h Infinitivo | Infinitive | Infinitivo || Particípio | Participle | Participio || Com «eu» | With "I" | Con «yo»
+- parler || parlé || j’ai parlé
+- finir || fini || j’ai fini
+- voir || vu || j’ai vu
+- faire || fait || j’ai fait
+- venir || venu || je suis venu
+- naître || né || je suis né
+- mourir || mort || (il est mort)
+? Complete: «Marie ___ arrivée» («Maria chegou»). | Fill in: "Marie ___ arrivée" ("Mary arrived"). | Completa: «Marie ___ arrivée» («María llegó»). :: est ;; a ;; sont :: {arriver} usa {être}, e o {-e} de {arrivée} concorda com {Marie}. | {arriver} uses {être}, and the {-e} of {arrivée} agrees with {Marie}. | {arriver} usa {être}, y la {-e} de {arrivée} concuerda con {Marie}.
+_ Complete: «Elles sont ___» (venir, particípio). | Fill in: "Elles sont ___" (venir, participle). | Completa: «Elles sont ___» (venir, participio). :: venues :: Feminino e plural. | Feminine and plural. | Femenino y plural. :: Com {être}, o particípio concorda com {elles}: {-e} e {-s}. | With {être}, the participle agrees with {elles}: {-e} and {-s}. | Con {être}, el participio concuerda con {elles}: {-e} y {-s}.
+? «Não vi» é: | "I have not seen" is: | «No he visto» es: :: Je n’ai pas vu ;; Je n’ai vu pas ;; Je ne suis pas vu :: A negação cerca o auxiliar, e {voir} usa {avoir}. | The negative surrounds the auxiliary, and {voir} uses {avoir}. | La negación rodea al auxiliar, y {voir} usa {avoir}.
+& Ligue o verbo ao particípio. | Match the verb with the participle. | Une el verbo con el participio. :: faire = fait ;; voir = vu ;; écrire = écrit ;; mettre = mis :: São particípios irregulares e muito usados. | These are irregular and very common participles. | Son participios irregulares y muy usados.
+
+# O imperfeito | The imperfect | El imperfecto
+~ il était, je parlais, nous avions
+@ verbo
+% LUK.15.25, 1CO.13.11, MRK.4.38
+<pt
+O imperfeito descreve o passado por dentro: como era, o que se fazia, o que estava acontecendo.
+
+## Como se forma
+
+Pega-se a forma de {nous} no presente, tira-se {-ons} e põe-se o final: {nous parlons}, {je parlais} «eu falava»; {nous finissons}, {je finissais}; {nous avons}, {j’avais} «eu tinha».
+
+Os finais são {-ais}, {-ais}, {-ait}, {-ions}, {-iez}, {-aient}. Só {être} foge: {j’étais} «eu era, estava».
+
+{parlais}, {parlait} e {parlaient} soam igual.
+
+## Quando se usa
+
+Descrição: {la mer était calme} «o mar estava calmo». Hábito: {il priait chaque jour} «ele orava todos os dias». Ação em curso: {il dormait} «ele dormia, estava dormindo».
+
+## Ao lado do passé composé
+
+O imperfeito dá o cenário e o {passé composé} dá o fato que acontece nele: {je dormais quand il est arrivé} «eu dormia quando ele chegou». A escolha é quase sempre a mesma que em português.
+>
+<en
+The imperfect describes the past from inside: what things were like, what people used to do, what was going on.
+
+## How to form it
+
+Take the {nous} form of the present, remove {-ons} and add the ending: {nous parlons}, {je parlais} "I was speaking"; {nous finissons}, {je finissais}; {nous avons}, {j’avais} "I had".
+
+The endings are {-ais}, {-ais}, {-ait}, {-ions}, {-iez}, {-aient}. Only {être} is different: {j’étais} "I was".
+
+{parlais}, {parlait} and {parlaient} sound the same.
+
+## When to use it
+
+Description: {la mer était calme} "the sea was calm". Habit: {il priait chaque jour} "he used to pray every day". Action in progress: {il dormait} "he was sleeping".
+
+## Next to the passé composé
+
+The imperfect gives the setting and the {passé composé} gives the event that happens in it: {je dormais quand il est arrivé} "I was sleeping when he arrived". English often shows this with "was …ing" or "used to".
+>
+<es
+El imperfecto describe el pasado por dentro: cómo era, qué se hacía, qué estaba pasando.
+
+## Cómo se forma
+
+Se toma la forma de {nous} en presente, se quita {-ons} y se pone el final: {nous parlons}, {je parlais} «yo hablaba»; {nous finissons}, {je finissais}; {nous avons}, {j’avais} «yo tenía».
+
+Los finales son {-ais}, {-ais}, {-ait}, {-ions}, {-iez}, {-aient}. Solo {être} se aparta: {j’étais} «yo era, estaba».
+
+{parlais}, {parlait} y {parlaient} suenan igual.
+
+## Cuándo se usa
+
+Descripción: {la mer était calme} «el mar estaba en calma». Hábito: {il priait chaque jour} «él oraba cada día». Acción en curso: {il dormait} «él dormía, estaba durmiendo».
+
+## Junto al passé composé
+
+El imperfecto da el escenario y el {passé composé} da el hecho que ocurre en él: {je dormais quand il est arrivé} «yo dormía cuando él llegó». La elección es casi siempre la misma que en español.
+>
+v champ: campo | field | campo
+v aîné: mais velho | elder, eldest | mayor
+v lorsque: quando | when | cuando
+v quand: quando | when | cuando
+v comme: como | like, as | como
+v penser: pensar | to think | pensar
+v barque: barco | boat | barca
+v calme: calmo | calm | calmo
+v prier: orar | to pray | orar
+v chaque: cada | each, every | cada
+r Forma de {nous} sem {-ons} + {-ais}, {-ais}, {-ait}, {-ions}, {-iez}, {-aient}. | {nous} form without {-ons} + {-ais}, {-ais}, {-ait}, {-ions}, {-iez}, {-aient}. | Forma de {nous} sin {-ons} + {-ais}, {-ais}, {-ait}, {-ions}, {-iez}, {-aient}.
+r {être} tem raiz própria: {ét-}. | {être} has a root of its own: {ét-}. | {être} tiene raíz propia: {ét-}.
+r Cenário no imperfeito, fato no {passé composé}. | Setting in the imperfect, event in the {passé composé}. | Escenario en imperfecto, hecho en {passé composé}.
+n O -e- de mangeait | The -e- of mangeait | La -e- de mangeait :: Escreve-se {il mangeait} «ele comia» e {il commençait} «ele começava» para manter o som. Diante de {-ions} e {-iez} não é preciso: {nous mangions}, {nous commencions}. | You write {il mangeait} "he was eating" and {il commençait} "he was beginning" to keep the sound. Before {-ions} and {-iez} it is not needed: {nous mangions}, {nous commencions}. | Se escribe {il mangeait} «él comía» y {il commençait} «él empezaba» para mantener el sonido. Ante {-ions} y {-iez} no hace falta: {nous mangions}, {nous commencions}.
+x le fils aîné était dans les champs [LUK.15.25] :: O filho mais velho estava nos campos. | The elder son was in the fields. | El hijo mayor estaba en los campos.
+x Lorsque j’étais enfant, je parlais comme un enfant [1CO.13.11] :: Quando eu era criança, falava como criança. | When I was a child, I spoke like a child. | Cuando yo era niño, hablaba como niño.
+x il dormait à la poupe sur le coussin [MRK.4.38] :: Ele dormia na popa, sobre a almofada. | He was sleeping in the stern, on the cushion. | Él dormía en la popa, sobre el cojín.
+t Imperfeito | Imperfect | Imperfecto
+h Pessoa | Person | Persona || parler || être || avoir
+- je, j’ || parlais || étais || avais
+- tu || parlais || étais || avais
+- il, elle || parlait || était || avait
+- nous || parlions || étions || avions
+- vous || parliez || étiez || aviez
+- ils, elles || parlaient || étaient || avaient
+? «Nós falávamos» é: | "We were speaking" is: | «Nosotros hablábamos» es: :: nous parlions ;; nous parlons ;; nous parlaient :: O final de «nós» no imperfeito é {-ions}. {parlons} é presente. | The "we" ending in the imperfect is {-ions}. {parlons} is present. | El final de «nosotros» en imperfecto es {-ions}. {parlons} es presente.
+_ Complete: «Jésus ___ dans la barque» (dormir, imperfeito). | Fill in: "Jésus ___ dans la barque" (dormir, imperfect). | Completa: «Jésus ___ dans la barque» (dormir, imperfecto). :: dormait :: Parta de {nous dormons}. | Start from {nous dormons}. | Parte de {nous dormons}. :: Tira-se {-ons} de {dormons} e põe-se {-ait}. | Remove {-ons} from {dormons} and add {-ait}. | Se quita {-ons} de {dormons} y se pone {-ait}.
+? Em {je lisais quand il est arrivé}, que ação já estava em curso? | In {je lisais quand il est arrivé}, which action was already going on? | En {je lisais quand il est arrivé}, ¿qué acción ya estaba en curso? :: ler | reading | leer ;; chegar | arriving | llegar ;; nenhuma | neither | ninguna :: {je lisais} está no imperfeito e dá o cenário; {il est arrivé} é o fato novo. | {je lisais} is in the imperfect and gives the setting; {il est arrivé} is the new event. | {je lisais} está en imperfecto y da el escenario; {il est arrivé} es el hecho nuevo.
+& Ligue a forma ao infinitivo. | Match the form with the infinitive. | Une la forma con el infinitivo. :: étais = être ;; avais = avoir ;; faisais = faire ;; allais = aller :: Todas são formas de «eu» ou «tu» no imperfeito, e as três últimas vêm da forma de {nous}: {avons}, {faisons}, {allons}. | All are "I" or "you" forms of the imperfect, and the last three come from the {nous} form: {avons}, {faisons}, {allons}. | Todas son formas de «yo» o «tú» en imperfecto, y las tres últimas vienen de la forma de {nous}: {avons}, {faisons}, {allons}.
+
+# O passado da Bíblia: passé simple | The Bible's past: passé simple | El pasado de la Biblia: passé simple
+~ il dit, il fut, il vint, ils virent
+@ verbo
+% GEN.1.3, JHN.11.35, JHN.1.6, LUK.15.20
+<pt
+Na Bíblia Segond, a narração usa um passado de uma palavra só. Hoje ele vive quase só na escrita. Basta saber reconhecê-lo.
+
+## Verbos em -er
+
+{il parla} «ele falou», {ils parlèrent} «eles falaram». Com «eu», {je parlai}. Os finais mais frequentes são {-a} e {-èrent}.
+
+## Os outros
+
+Muitos têm {-it} e {-irent}: {il finit}, {ils finirent}; {il fit} «fez», {il vit} «viu», {il prit} «tomou». Outros têm {-ut} e {-urent}: {il fut} «foi», {il eut} «teve», {il put} «pôde». {venir} faz {il vint}, {ils vinrent}.
+
+## O mesmo sentido da conversa
+
+{Jésus pleura} seria na fala {Jésus a pleuré}: «Jesus chorou». Os dois contam um fato terminado.
+
+## Formas de aparência dupla
+
+{il dit} é igual no presente e no {passé simple}: o contexto decide. {il finit} também. {il vit} pode ser «viu», de {voir}, ou «vive», de {vivre}.
+>
+<en
+In the Segond Bible, narrative uses a one-word past. Today it lives almost only in writing. It is enough to recognize it.
+
+## Verbs in -er
+
+{il parla} "he spoke", {ils parlèrent} "they spoke". With "I", {je parlai}. The most frequent endings are {-a} and {-èrent}.
+
+## The others
+
+Many have {-it} and {-irent}: {il finit}, {ils finirent}; {il fit} "he did", {il vit} "he saw", {il prit} "he took". Others have {-ut} and {-urent}: {il fut} "he was", {il eut} "he had", {il put} "he could". {venir} makes {il vint}, {ils vinrent}.
+
+## The same meaning as in conversation
+
+{Jésus pleura} would be {Jésus a pleuré} in speech: "Jesus wept". Both tell a finished event.
+
+## Forms with two readings
+
+{il dit} is the same in the present and in the {passé simple}: the context decides. So is {il finit}. {il vit} can be "he saw", from {voir}, or "he lives", from {vivre}.
+>
+<es
+En la Biblia Segond, la narración usa un pasado de una sola palabra. Hoy vive casi solo en la escritura. Basta con saber reconocerlo.
+
+## Verbos en -er
+
+{il parla} «él habló», {ils parlèrent} «ellos hablaron». Con «yo», {je parlai}. Los finales más frecuentes son {-a} y {-èrent}.
+
+## Los otros
+
+Muchos tienen {-it} y {-irent}: {il finit}, {ils finirent}; {il fit} «hizo», {il vit} «vio», {il prit} «tomó». Otros tienen {-ut} y {-urent}: {il fut} «fue», {il eut} «tuvo», {il put} «pudo». {venir} hace {il vint}, {ils vinrent}.
+
+## El mismo sentido que en la conversación
+
+{Jésus pleura} sería al hablar {Jésus a pleuré}: «Jesús lloró». Los dos cuentan un hecho terminado.
+
+## Formas de doble lectura
+
+{il dit} es igual en presente y en {passé simple}: el contexto decide. {il finit} también. {il vit} puede ser «vio», de {voir}, o «vive», de {vivre}.
+>
+v pleurer: chorar | to weep | llorar
+v créer: criar | to create | crear
+v vivre: viver | to live | vivir
+v prendre: tomar, pegar | to take | tomar
+v courir: correr | to run | correr
+v répondre: responder | to answer | responder
+v se lever=lever: levantar-se | to get up | levantarse
+v compassion: compaixão | compassion | compasión
+v ému: comovido | moved | conmovido
+v envoyer: enviar | to send | enviar
+r {-er}: {-a} para «ele», {-èrent} para «eles». | {-er}: {-a} for "he", {-èrent} for "they". | {-er}: {-a} para «él», {-èrent} para «ellos».
+r Outros verbos: {-it}, {-irent} ou {-ut}, {-urent}. | Other verbs: {-it}, {-irent} or {-ut}, {-urent}. | Otros verbos: {-it}, {-irent} o {-ut}, {-urent}.
+r Na fala, {passé composé}; na narração escrita, {passé simple}. | In speech, {passé composé}; in written narrative, {passé simple}. | Al hablar, {passé composé}; en la narración escrita, {passé simple}.
+n Duas maneiras na mesma página | Two ways on the same page | Dos maneras en la misma página :: Na Segond, o narrador diz {il se leva} «levantou-se», mas os personagens, quando falam, dizem {j’ai péché} «pequei». | In the Segond, the narrator says {il se leva} "he got up", but the characters, when they speak, say {j’ai péché} "I have sinned". | En la Segond, el narrador dice {il se leva} «se levantó», pero los personajes, cuando hablan, dicen {j’ai péché} «he pecado».
+x Dieu dit: Que la lumière soit! Et la lumière fut. [GEN.1.3] :: Deus disse: Que haja luz! E houve luz. | God said: Let there be light! And there was light. | Dios dijo: ¡Que haya luz! Y hubo luz.
+x Jésus pleura. [JHN.11.35] :: Jesus chorou. | Jesus wept. | Jesús lloró.
+x Il y eut un homme envoyé de Dieu [JHN.1.6] :: Houve um homem enviado por Deus. | There was a man sent from God. | Hubo un hombre enviado por Dios.
+x son père le vit et fut ému de compassion [LUK.15.20] :: Seu pai o viu e se encheu de compaixão. | His father saw him and was moved with compassion. | Su padre lo vio y se conmovió de compasión.
+t Passé simple | Passé simple | Passé simple
+h Verbo | Verb | Verbo || il, elle || ils, elles || Sentido, «ele» | Meaning, "he" | Sentido, «él»
+- parler || parla || parlèrent || falou | spoke | habló
+- être || fut || furent || foi | was | fue
+- avoir || eut || eurent || teve | had | tuvo
+- faire || fit || firent || fez | did | hizo
+- voir || vit || virent || viu | saw | vio
+- dire || dit || dirent || disse | said | dijo
+- venir || vint || vinrent || veio | came | vino
+? {fut} vem de qual verbo? | Which verb does {fut} come from? | ¿De qué verbo viene {fut}? :: être ;; faire ;; avoir :: {il fut} é «foi». De {faire} é {fit}, de {avoir} é {eut}. | {il fut} is "he was". From {faire} it is {fit}, from {avoir} it is {eut}. | {il fut} es «fue». De {faire} es {fit}, de {avoir} es {eut}.
+_ Complete com o {passé simple}: «Dieu ___ les cieux et la terre» (créer). | Fill in with the {passé simple}: "Dieu ___ les cieux et la terre" (créer). | Completa con el {passé simple}: «Dieu ___ les cieux et la terre» (créer). :: créa :: «Ele», verbo em -er. | "He", verb in -er. | «Él», verbo en -er. :: Nos verbos em {-er}, «ele» termina em {-a}. | In {-er} verbs, "he" ends in {-a}. | En los verbos en {-er}, «él» termina en {-a}.
+? Na conversa, {Jésus pleura} seria: | In conversation, {Jésus pleura} would be: | En la conversación, {Jésus pleura} sería: :: Jésus a pleuré ;; Jésus pleurait ;; Jésus va pleurer :: Um fato terminado se conta na fala com o {passé composé}. | In speech, a finished event is told with the {passé composé}. | Al hablar, un hecho terminado se cuenta con el {passé composé}.
+& Ligue a forma ao infinitivo. | Match the form with the infinitive. | Une la forma con el infinitivo. :: vint = venir ;; virent = voir ;; fit = faire ;; eut = avoir :: São as formas de narração que mais aparecem nos Evangelhos, junto com {dit} e {fut}. | They are among the narrative forms you meet most in the Gospels, along with {dit} and {fut}. | Son de las formas de narración más frecuentes en los Evangelios, junto con {dit} y {fut}.
+
+# O futuro | The future | El futuro
+~ je parlerai, il viendra, nous serons
+@ verbo
+% PSA.23.6, MAT.22.39, MAT.5.8, LUK.15.18
+<pt
+O futuro francês se forma como o nosso: infinitivo mais um final que vem do verbo «haver», em francês {avoir}.
+
+## A forma
+
+{parler} dá {je parlerai}, {tu parleras}, {il parlera}, {nous parlerons}, {vous parlerez}, {ils parleront}. Verbos em {-re} perdem o {-e}: {rendre}, {je rendrai}.
+
+## Raízes irregulares
+
+Os finais são os mesmos, mas a raiz muda: {être}, {je serai}; {avoir}, {j’aurai}; {aller}, {j’irai}; {faire}, {je ferai}; {venir}, {je viendrai}; {voir}, {je verrai}; {pouvoir}, {je pourrai}; {vouloir}, {je voudrai}; {savoir}, {je saurai}; {devoir}, {je devrai}.
+
+## Dois futuros
+
+{je vais parler} é mais comum na conversa para algo próximo. {je parlerai} serve para promessas e previsões, e domina na Bíblia.
+
+O futuro também dá ordens solenes: {Tu aimeras ton prochain} «Amarás o teu próximo».
+
+## Depois de quand
+
+Se a frase fala do futuro, {quand} leva futuro: {quand il viendra} «quando ele vier». Em português usamos o subjuntivo.
+>
+<en
+The French future is one word: the infinitive plus an ending that comes from the verb "to have", {avoir}.
+
+## The form
+
+{parler} gives {je parlerai}, {tu parleras}, {il parlera}, {nous parlerons}, {vous parlerez}, {ils parleront}. Verbs in {-re} lose the {-e}: {rendre}, {je rendrai}.
+
+## Irregular roots
+
+The endings are the same, but the root changes: {être}, {je serai}; {avoir}, {j’aurai}; {aller}, {j’irai}; {faire}, {je ferai}; {venir}, {je viendrai}; {voir}, {je verrai}; {pouvoir}, {je pourrai}; {vouloir}, {je voudrai}; {savoir}, {je saurai}; {devoir}, {je devrai}.
+
+## Two futures
+
+{je vais parler} is more common in conversation for something near. {je parlerai} serves for promises and predictions, and dominates in the Bible.
+
+The future also gives solemn commands: {Tu aimeras ton prochain} "You shall love your neighbor".
+
+## After quand
+
+If the sentence is about the future, {quand} takes the future: {quand il viendra} "when he comes". English uses the present here.
+>
+<es
+El futuro francés se forma como el nuestro: infinitivo más un final que viene del verbo «haber», en francés {avoir}.
+
+## La forma
+
+{parler} da {je parlerai}, {tu parleras}, {il parlera}, {nous parlerons}, {vous parlerez}, {ils parleront}. Los verbos en {-re} pierden la {-e}: {rendre}, {je rendrai}.
+
+## Raíces irregulares
+
+Los finales son los mismos, pero la raíz cambia: {être}, {je serai}; {avoir}, {j’aurai}; {aller}, {j’irai}; {faire}, {je ferai}; {venir}, {je viendrai}; {voir}, {je verrai}; {pouvoir}, {je pourrai}; {vouloir}, {je voudrai}; {savoir}, {je saurai}; {devoir}, {je devrai}.
+
+## Dos futuros
+
+{je vais parler} es más común en la conversación para algo próximo. {je parlerai} sirve para promesas y predicciones, y domina en la Biblia.
+
+El futuro también da órdenes solemnes: {Tu aimeras ton prochain} «Amarás a tu prójimo».
+
+## Después de quand
+
+Si la frase habla del futuro, {quand} lleva futuro: {quand il viendra} «cuando venga». En español usamos el subjuntivo.
+>
+v habiter: morar | to live (in a place) | vivir, habitar
+v prochain: próximo | neighbor; next | prójimo; próximo
+v promesse: promessa | promise | promesa
+v manquer: faltar | to be missing, to lack | faltar
+v suivre: seguir | to follow | seguir
+v boire: beber | to drink | beber
+v donner: dar | to give | dar
+v régner: reinar | to reign | reinar
+v règne: reino, reinado | reign, kingdom | reino, reinado
+v fin: fim | end | fin
+r Infinitivo + {-ai}, {-as}, {-a}, {-ons}, {-ez}, {-ont}. | Infinitive + {-ai}, {-as}, {-a}, {-ons}, {-ez}, {-ont}. | Infinitivo + {-ai}, {-as}, {-a}, {-ons}, {-ez}, {-ont}.
+r Irregulares: só muda a raiz, que termina em {r}. | Irregular verbs: only the root changes, and it ends in {r}. | Irregulares: solo cambia la raíz, que termina en {r}.
+r {quand} + futuro, quando se fala do que virá. | {quand} + future, when speaking of what is to come. | {quand} + futuro, cuando se habla de lo que vendrá.
+n si não leva futuro | si takes no future | si no lleva futuro :: Com {si} «se», a condição fica no presente: {si tu crois, tu verras} «se creres, verás». O futuro vai só na outra parte. | With {si} "if", the condition stays in the present: {si tu crois, tu verras} "if you believe, you will see". The future goes only in the other part. | Con {si} «si», la condición queda en presente: {si tu crois, tu verras} «si crees, verás». El futuro va solo en la otra parte.
+x j’habiterai dans la maison de l’Éternel [PSA.23.6] :: Morarei na casa do Eterno. | I will live in the house of the Eternal. | Habitaré en la casa del Eterno.
+x Tu aimeras ton prochain comme toi-même [MAT.22.39] :: Amarás o teu próximo como a ti mesmo. | You shall love your neighbor as yourself. | Amarás a tu prójimo como a ti mismo.
+x Je me lèverai, j’irai vers mon père [LUK.15.18] :: Eu me levantarei, irei para meu pai. | I will get up, I will go to my father. | Me levantaré, iré hacia mi padre.
+x ils verront Dieu [MAT.5.8] :: Eles verão a Deus. | They will see God. | Ellos verán a Dios.
+t Futuro | Future | Futuro
+h Pessoa | Person | Persona || parler || être || avoir || aller
+- je, j’ || parlerai || serai || aurai || irai
+- tu || parleras || seras || auras || iras
+- il, elle || parlera || sera || aura || ira
+- nous || parlerons || serons || aurons || irons
+- vous || parlerez || serez || aurez || irez
+- ils, elles || parleront || seront || auront || iront
+? «Ele virá» é: | "He will come" is: | «Él vendrá» es: :: il viendra ;; il venira ;; il vient :: A raiz do futuro de {venir} é {viendr-}. {il vient} é presente. | The future root of {venir} is {viendr-}. {il vient} is present. | La raíz del futuro de {venir} es {viendr-}. {il vient} es presente.
+_ Complete: «Ils ___ libres» (être, futuro). | Fill in: "Ils ___ libres" (être, future). | Completa: «Ils ___ libres» (être, futuro). :: seront :: A raiz é a mesma de {je serai}. | The root is the same as in {je serai}. | La raíz es la misma de {je serai}. :: Raiz {ser-} mais o final de «eles», {-ont}. | Root {ser-} plus the "they" ending, {-ont}. | Raíz {ser-} más el final de «ellos», {-ont}.
+? «Quando ele vier, falarei» é: | "When he comes, I will speak" is: | «Cuando él venga, hablaré» es: :: Quand il viendra, je parlerai ;; Quand il venait, je parlerai ;; Quand il viendra, je parlais :: Os dois fatos estão no futuro, e {quand} aceita o futuro. | Both events are in the future, and {quand} accepts the future. | Los dos hechos están en el futuro, y {quand} acepta el futuro.
+& Ligue a forma ao infinitivo. | Match the form with the infinitive. | Une la forma con el infinitivo. :: aurai = avoir ;; irai = aller ;; ferai = faire ;; verrai = voir :: O final {-ai} é regular; o que se aprende é a raiz. | The ending {-ai} is regular; what you learn is the root. | El final {-ai} es regular; lo que se aprende es la raíz.
+
+# O condicional | The conditional | El condicional
+~ je voudrais, il viendrait, je l’aurais dit
+@ verbo
+% JHN.14.2, JHN.14.7, JHN.4.10, JHN.11.32
+<pt
+O condicional corresponde ao nosso «falaria»: um desejo, um pedido gentil ou algo que depende de uma condição.
+
+## A forma
+
+Raiz do futuro + finais do imperfeito: {je parlerais}, {tu parlerais}, {il parlerait}, {nous parlerions}, {vous parleriez}, {ils parleraient}. Os irregulares usam a mesma raiz do futuro: {je serais}, {j’aurais}, {j’irais}.
+
+## O pedido gentil
+
+{je voudrais de l’eau} «eu queria água, gostaria de água». {je veux} soa brusco.
+
+## Com si
+
+{si} + imperfeito, e na outra parte o condicional: {si j’avais le temps, je lirais} «se eu tivesse tempo, leria». Depois desse {si} não se põe condicional.
+
+## O condicional passado
+
+{avoir} ou {être} no condicional + particípio: {je l’aurais dit} «eu o teria dito», {il serait venu} «ele teria vindo». Fala do que não aconteceu.
+
+## O futuro visto do passado
+
+{il a dit qu’il viendrait} «ele disse que viria».
+>
+<en
+The conditional corresponds to English "would": a wish, a polite request or something that depends on a condition.
+
+## The form
+
+Future root + imperfect endings: {je parlerais}, {tu parlerais}, {il parlerait}, {nous parlerions}, {vous parleriez}, {ils parleraient}. Irregular verbs use the same root as in the future: {je serais}, {j’aurais}, {j’irais}.
+
+## The polite request
+
+{je voudrais de l’eau} "I would like some water". {je veux} sounds blunt.
+
+## With si
+
+{si} + imperfect, and in the other part the conditional: {si j’avais le temps, je lirais} "if I had time, I would read". No conditional is used after this {si}.
+
+## The past conditional
+
+{avoir} or {être} in the conditional + participle: {je l’aurais dit} "I would have said it", {il serait venu} "he would have come". It speaks of what did not happen.
+
+## The future seen from the past
+
+{il a dit qu’il viendrait} "he said he would come".
+>
+<es
+El condicional corresponde a nuestro «hablaría»: un deseo, una petición amable o algo que depende de una condición.
+
+## La forma
+
+Raíz del futuro + finales del imperfecto: {je parlerais}, {tu parlerais}, {il parlerait}, {nous parlerions}, {vous parleriez}, {ils parleraient}. Los irregulares usan la misma raíz del futuro: {je serais}, {j’aurais}, {j’irais}.
+
+## La petición amable
+
+{je voudrais de l’eau} «quisiera agua». {je veux} suena brusco.
+
+## Con si
+
+{si} + imperfecto, y en la otra parte el condicional: {si j’avais le temps, je lirais} «si tuviera tiempo, leería». Después de este {si} no se pone condicional. Tampoco se pone subjuntivo, a diferencia del español.
+
+## El condicional pasado
+
+{avoir} o {être} en condicional + participio: {je l’aurais dit} «lo habría dicho», {il serait venu} «él habría venido». Habla de lo que no ocurrió.
+
+## El futuro visto desde el pasado
+
+{il a dit qu’il viendrait} «él dijo que vendría».
+>
+v si: se | if | si
+v temps: tempo | time | tiempo
+v don: dom, dádiva | gift | don
+v peut-être: talvez | perhaps | quizás
+v aider: ajudar | to help | ayudar
+v chemin: caminho | way, path | camino
+v mort: morto; morte | dead; death | muerto; muerte
+v souhaiter: desejar | to wish | desear
+v cela: isso | that | eso
+v aussi: também | also | también
+r Raiz do futuro + finais do imperfeito. | Future root + imperfect endings. | Raíz del futuro + finales del imperfecto.
+r {si} + imperfeito, … condicional. | {si} + imperfect, … conditional. | {si} + imperfecto, … condicional.
+r Condicional passado: {aurais} ou {serais} + particípio. | Past conditional: {aurais} or {serais} + participle. | Condicional pasado: {aurais} o {serais} + participio.
+n Uma forma antiga em João 11 | An old form in John 11 | Una forma antigua en Juan 11 :: Maria diz {si tu eusses été ici} «se tivesses estado aqui». É literário; hoje se diz {si tu avais été ici}. A outra parte está no condicional passado: {mon frère ne serait pas mort}. | Mary says {si tu eusses été ici} "if you had been here". It is literary; today one says {si tu avais été ici}. The other part is in the past conditional: {mon frère ne serait pas mort}. | María dice {si tu eusses été ici} «si hubieras estado aquí». Es literario; hoy se dice {si tu avais été ici}. La otra parte está en condicional pasado: {mon frère ne serait pas mort}.
+x Si vous me connaissiez, vous connaîtriez aussi mon Père [JHN.14.7] :: Se me conhecêsseis, conheceríeis também meu Pai. | If you knew me, you would also know my Father. | Si me conocierais, conoceríais también a mi Padre.
+x Si cela n’était pas, je vous l’aurais dit [JHN.14.2] :: Se não fosse assim, eu vo-lo teria dito. | If it were not so, I would have told you. | Si no fuera así, os lo habría dicho.
+x mon frère ne serait pas mort [JHN.11.32] :: Meu irmão não teria morrido. | My brother would not have died. | Mi hermano no habría muerto.
+t Três finais, três tempos | Three endings, three tenses | Tres finales, tres tiempos
+h Pessoa | Person | Persona || Imperfeito | Imperfect | Imperfecto || Futuro | Future | Futuro || Condicional | Conditional | Condicional
+- je || parlais || parlerai || parlerais
+- tu || parlais || parleras || parlerais
+- il, elle || parlait || parlera || parlerait
+- nous || parlions || parlerons || parlerions
+- vous || parliez || parlerez || parleriez
+- ils, elles || parlaient || parleront || parleraient
+? «Se eu tivesse tempo, leria» é: | "If I had time, I would read" is: | «Si tuviera tiempo, leería» es: :: Si j’avais le temps, je lirais ;; Si j’aurais le temps, je lirais ;; Si j’ai le temps, je lirais :: {si} leva o imperfeito, e o condicional fica na outra parte. | {si} takes the imperfect, and the conditional goes in the other part. | {si} lleva imperfecto, y el condicional queda en la otra parte.
+_ Complete: «Je ___ de l’eau» (vouloir, condicional). | Fill in: "Je ___ de l’eau" (vouloir, conditional). | Completa: «Je ___ de l’eau» (vouloir, condicional). :: voudrais :: Pedido gentil. A raiz é a do futuro. | Polite request. The root is that of the future. | Petición amable. La raíz es la del futuro. :: Raiz {voudr-} mais o final {-ais}. | Root {voudr-} plus the ending {-ais}. | Raíz {voudr-} más el final {-ais}.
+? {il serait venu} quer dizer: | {il serait venu} means: | {il serait venu} quiere decir: :: ele teria vindo | he would have come | él habría venido ;; ele virá | he will come | él vendrá ;; ele tinha vindo | he had come | él había venido :: {serait} é condicional de {être}, e com o particípio forma o condicional passado. | {serait} is the conditional of {être}, and with the participle it makes the past conditional. | {serait} es condicional de {être}, y con el participio forma el condicional pasado.
+& Ligue a forma ao sentido. | Match the form with its meaning. | Une la forma con su sentido. :: tu parles = falas | you speak | hablas ;; tu parlais = falavas | you were speaking | hablabas ;; tu parleras = falarás | you will speak | hablarás ;; tu parlerais = falarias | you would speak | hablarías :: O {r} antes do final marca futuro e condicional; {-ais} marca imperfeito e condicional. | The {r} before the ending marks future and conditional; {-ais} marks imperfect and conditional. | La {r} antes del final marca futuro y condicional; {-ais} marca imperfecto y condicional.

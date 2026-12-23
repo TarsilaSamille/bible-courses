@@ -2,190 +2,64 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 25,
-  title: T('O Präteritum'),
-  subtitle: T('o passado narrativo, os fortes com {Ablaut} e o {würde}'),
+  title: T('O Präteritum, o passado da narração'),
+  subtitle: T('er kam, er sagte, es ward Licht'),
   section: T('Os verbos'),
-  body: C(`## A forma
+  bibleRef: ['LUK.15.20', 'JHN.1.14', 'GEN.1.3'],
+  body: C(`Nas histórias escritas, o passado comum é o {Präteritum}, de uma só palavra. É o tempo de quase toda narrativa bíblica.
 
-O Präteritum forma-se sem auxiliar: um único verbo conjugado, o próprio verbo principal, ocupado na segunda posição e seguido do complemento direto. *Ich kaufte ein Brot*, *Wir gingen nach Hause*, *Die Alten kamen zuerst*. Tudo o mais fica na ordem normal, e a oração não tem nada no fim que a feche.
+## As terminações
 
-Os verbos fracos acrescentam **-te** ao radical do presente: *sagen – sagte*, *kaufen – kaufte*, *fragen – fragte*, *warten – wartete*. A terminação acompanha a pessoa, mas a vogal do radical é a mesma: *ich kaufte, du kauftest, er kaufte, wir kauften*. É essa regularidade que fez do *-te* a terminação mais comum da língua, e mais tarde a mais rara.
+Os fracos juntam {-te}: {ich sagte}, {du sagtest}, {er sagte}, {wir sagten}, {ihr sagtet}, {sie sagten}. Os fortes usam a segunda forma: {ich kam}, {du kamst}, {er kam}, {wir kamen}, {ihr kamt}, {sie kamen}. Nos dois grupos, {ich} e {er} são iguais.
 
-Os verbos fortes, por outro lado, repetem no passado a alternância vocálica que já conhecemos: *sprechen – sprach*, *nehmen – nahm*, *essen – aß*, *trinken – trank*, *gehen – ging*, *sehen – sah*, *lesen – las*. O particípio fica à parte, com terminação *-en*: *gesprochen*, *genommen*, *gegangen*. Nenhum *-te*, nenhum auxiliar.
+## Na fala também
 
+Alguns verbos preferem este passado até na conversa: {ich war} «eu era, eu estava», {ich hatte} «eu tinha», {ich konnte} «eu podia», {ich musste} «eu tinha de».
 
+## Um passado para dois nossos
 
-## Quando usar o Präteritum
+{Er kam} pode ser «ele veio» ou «ele vinha». O contexto decide.
 
-O Perfekt é o tempo da fala sobre algo que acaba de acontecer; o Präteritum é o tempo da **narrativa**. Numa receita de cozinha, no relato de uma viagem, num resumo de um livro, tudo em Präteritum. E é por isso que *ich ging* e *ich bin gegangen* não são sinónimos: o primeiro conta, o segundo informa.
+## ward
 
-Ao lado do Präteritum vem uma forma que parece sua e não é: o **Konjunktiv II** com *würde*. *Ich würde kommen* é uma hipótese sobre o futuro, não uma narração. A diferença está na atitude: o Präteritum afirma, *würde* supõe. *Wenn ich Zeit hätte, würde ich kommen* — se eu tivesse tempo, viria.
+A Bíblia de 1912 usa {ward} no singular, onde hoje se diz {wurde}, passado de {werden}: {es ward Licht} «houve luz, fez-se luz».
 
-## Leitura
+## als e wenn
 
-A Bíblia de Lutero é, em boa parte, um livro de Präteritum. As narrativas do Evangelho de Marcos correm quase todas em *war, ging, kam, sprach, sah*, e essa uniformidade é justamente o que torna a leitura em voz alta tão cadenciada. *Es begab sich aber zu der Zeit, daß Jesus ging und seinen Jüngern Befahl gab* (Marcos 3:13). Repare que *Befahl gab* é verbo posicional, não *hat Befehl gegeben*: o narrador está dentro da cena, não a comentando.
-
-## O essencial
-
-O Präteritum é uma só palavra no lugar de duas. Quem escreve em Präteritum recua da cena e olha para ela de fora; quem escreve em Perfekt sai da cena e fala com alguém.`),
+Para um momento ou período único no passado, «quando» é {als}: {Als er kam, schlief ich} «quando ele veio, eu dormia». Para o que se repetia, {wenn}.`),
   vocab: [
-    V('sagte', 'sagen', 'disse (Präteritum fraco em -te)'),
-    V('kaufte', 'kaufen', 'comprou (Präteritum fraco)'),
-    V('sprach', 'sprechen', 'falou (Präteritum forte)'),
-    V('ging', 'gehen', 'foi, andou (Präteritum forte)'),
-    V('sah', 'sehen', 'viu (Präteritum forte)'),
-    V('war', 'sein', 'era (Präteritum de sein)'),
-    V('wußte', 'wissen', 'sabia (forte sem -te)'),
-    V('hätte', 'haben', 'teria (Konjunktiv II)'),
-    V('würde kommen', 'werden', 'viria (Konjunktiv II)'),
-    V('Befahl gab', 'geben', 'deu a ordem (verbo posicional)'),
-    V('Ich kaufte ein Brot.', 'kaufen', 'Comprei um pão.'),
-    V('Die Alten kamen zuerst.', 'kommen', 'Os velhos chegaram primeiro.'),
-    V('Wir sind nach Hause gegangen.', 'gehen', 'Fomos para casa (Perfekt, não Präteritum).'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual é o Präteritum correto de {sagen} na 1.ª pessoa?'),
-    options: [T('sagte'), T('sagteest'), T('gesagt'), T('sagt')],
-    answer: 0,
-    hint: T('Regra §2: fraco = radical do presente + -te.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Präteritum de {gehen} na 3.ª pessoa: er ___'),
-      answer: 'ging',
-      hint: T('Forte: e → i, o -en final cai.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase está no passado narrativo?'),
-      options: [
-        T('Der Zug fuhr um neun Uhr ab.'),
-        T('Der Zug ist um neun Uhr abgefahren.'),
-        T('Der Zug wird um neun Uhr abfahren.'),
-        T('Der Zug fährt um neun Uhr ab.'),
-      ],
-      answer: 0,
-      hint: T('Tabela 2: narrativa escrita pede Präteritum.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete a hipótese: Wenn ich Zeit ___, würde ich kommen.'),
-      answer: 'hätte',
-      hint: T('É o Konjunktiv II de haben: hätte.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue o verbo ao seu Präteritum'),
-      pairs: [
-        { a: T('nehmen'), b: T('nahm') },
-        { a: T('fragen'), b: T('fragte') },
-        { a: T('trinken'), b: T('trank') },
-        { a: T('warten'), b: T('wartete') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('war', 'sein', 'era, estava'),
+    V('hatte', 'haben', 'tinha'),
+    V('wurde', 'werden', 'tornou-se'),
+    V('ward', 'werden', 'tornou-se (forma antiga)'),
+    V('konnte', 'können', 'podia, pôde'),
+    V('als', 'als', 'quando (uma vez, no passado)'),
+    V('wenn', 'wenn', 'quando; se'),
+    V('das Fleisch', 'Fleisch', 'carne'),
+    V('küssen', 'küssen', 'beijar'),
+    V('sich aufmachen', 'aufmachen', 'pôr-se a caminho'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O Präteritum não tem auxiliar: o verbo principal vai conjugado na segunda posição e nada fecha a oração. Ich kaufte ein Brot.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Os fracos acrescentam -te ao radical: kaufte, fragte, wartete. A terminação muda, a vogal do radical não.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Os fortes trocam a vogal e nada mais: sprach, nahm, aß, trank, ging, sah, las. Procure -te em um forte: está errado.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Präteritum afirma; würde e Konjunktiv II supõem. Ich kam é facto, ich würde kommen é hipótese.',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'A primeira pessoa do singular quase não aparece em Präteritum, salvo em.want e com valor de optativo: ich dachte, ich wünschte, ich wüsste gern.',
-      ),
-    },
+    { n: '1', text: T('Fraco: raiz + {-te}: {er sagte}. Forte: vogal nova, sem terminação: {er kam}.') },
+    { n: '2', text: T('{ich} e {er} têm a mesma forma no passado.') },
+    { n: '3', text: T('{als} para uma vez no passado; {wenn} para o que se repete.') },
   ],
   notes: [
-    {
-      label: T('Por que a fala quase perdeu o Präteritum'),
-      text: T(
-        'Nas línguas germânicas antigas o Präteritum era o tempo normal, e o que hoje chamamos Perfekt era um tempo raro, usado sobretudo com verbos de movimento. As línguas românicas fizeram o contrário: no português e no espanhol, o pretérito perfeito assume o papel narrativo e o Präteritum fica como resto literary. O alemão seguiu caminho próprio: manteve o Präteritum na escrita e o Perfekt na fala. O sistema é claro: na escrita há um tempo para narrar, na fala um só tempo para relatar. E a diferença entre *ich sagte* e *ich habe gesagt* é hoje a diferença entre quem relata e quem informa.',
-      ),
-    },
-    {
-      label: T('O Evangelho de Marcos em Lutero'),
-      text: T(
-        'A Tradução de Lutero reescreveu o texto grego de Marcos com uma economia de orações curtas e verbos fortes: quase não há *hatte gekonnt* nem *würde*, apenas *war, trat, rief, legte, sprach*. A cadência resultante é a razão de as narrativas de Marcos serem as mais difíceis de se ler em voz alta nos templos luteranos. O mesmo se nota nas bem-aventuranças de Mateus, onde o evangelista escreve no mesmo estilo: *Selig sind die Armen im Geist*, e a tradução de Lutero mantém a brevidade do original.',
-      ),
-    },
+    { label: T('da em vez de als'), text: T('Na Bíblia de 1912, «quando» aparece muitas vezes como {da}: {da Jesus kam} «quando Jesus veio» (João 20:24). No começo de uma oração principal, {da} é «então».') },
   ],
   examples: [
-    { text: 'Ich kaufte ein Brot.', gloss: T('Comprei um pão (fraco em -te).') },
-    { text: 'Die Alten kamen zuerst.', gloss: T('Os velhos chegaram primeiro (forte sem -te).') },
-    { text: 'Ich sah ihn am Fluss.', gloss: T('Vi-o à beira do rio (forte: sah).') },
-    {
-      text: 'Es war ein Mensch, der von Gott gesandt ist.',
-      gloss: T('Havia um homem, que foi enviado por Deus (João 1:6).'),
-    },
-    {
-      text: 'Jesus ging und seinen Jüngern Befahl gab.',
-      gloss: T('Jesus foi e deu ordem aos seus discípulos (Marcos 3:13).'),
-    },
-    {
-      text: 'Wenn ich Zeit hätte, würde ich kommen.',
-      gloss: T('Se eu tivesse tempo, viria (Konjunktiv II).'),
-    },
-    {
-      text: 'Er ist nach Hause gegangen.',
-      gloss: T('Ele foi para casa (Perfekt, não Präteritum).'),
-    },
-    {
-      text: 'Ich wüsste gern, wie es weitergeht.',
-      gloss: T('Eu gostaria de saber como vai ser (1.ª pessoa com valor de optativo).'),
-    },
-    {
-      text: 'Die Bahn hat sich um zwei Stunden verspätet.',
-      gloss: T('O comboio atrasou-se duas horas (evento recente: Perfekt).'),
-    },
+    { text: 'Und er machte sich auf und kam zu seinem Vater.', gloss: T('E ele se pôs a caminho e veio a seu pai.') },
+    { text: 'Und das Wort ward Fleisch und wohnte unter uns', gloss: T('E a Palavra se fez carne e habitou entre nós.') },
+    { text: 'Und Gott sprach: Es werde Licht! und es ward Licht.', gloss: T('E Deus disse: Haja luz! E houve luz.') },
+    { text: 'Als ich jung war, wohnte ich hier.', gloss: T('Quando eu era jovem, morava aqui.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Präteritum de um fraco e de um forte'),
-      head: [T('Pessoa'), T('sagen (fraco)'), T('sprechen (forte)')],
-      rows: [
-        ['ich', 'sagte', 'sprach'],
-        ['du', 'sagtest', 'sprachst'],
-        ['er / sie / es', 'sagte', 'sprach'],
-        ['wir', 'sagten', 'sprachen'],
-        ['ihr', 'sagtet', 'sprecht'],
-        ['sie / Sie', 'sagten', 'sprachen'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — {Präteritum} ou {Perfekt}?'),
-      head: [T('Contexto'), T('Tempo'), T('Exemplo')],
-      rows: [
-        ['narrativa escrita', 'Präteritum', 'Er ging nach Hause und schlief.'],
-        ['relato oral', 'Perfekt', 'Er ist nach Hause gegangen und hat geschlafen.'],
-        ['notícia de algo recente', 'Perfekt', 'Die Bahn hat sich verspätet.'],
-        ['receita, instrução', 'Präteritum', 'Man nahm zwei Eier und rührte den Teig.'],
-        ['condição irreal', 'Konjunktiv II', 'Wenn ich Zeit hätte, würde ich kommen.'],
-        ['estado permanente', 'Präsens', 'Ich wohne seit zehn Jahren in Berlin.'],
-      ],
-    },
+    { caption: T('O Präteritum'), head: [T('Pessoa'), 'sagen', 'kommen', 'sein', 'haben', 'werden'], rows: [['ich', 'sagte', 'kam', 'war', 'hatte', 'wurde'], ['du', 'sagtest', 'kamst', 'warst', 'hattest', 'wurdest'], ['er, sie, es', 'sagte', 'kam', 'war', 'hatte', 'wurde'], ['wir', 'sagten', 'kamen', 'waren', 'hatten', 'wurden'], ['ihr', 'sagtet', 'kamt', 'wart', 'hattet', 'wurdet'], ['sie, Sie', 'sagten', 'kamen', 'waren', 'hatten', 'wurden']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual é o passado certo de {kommen}?'), options: [T('er kamt'), T('er kam'), T('er kommte')], answer: 1, explanation: T('Verbo forte: com {er} não há terminação no passado.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com {sagen} no Präteritum: «Er ___ nichts» («Ele não disse nada»).'), answer: 'sagte', hint: T('Verbo fraco.'), explanation: T('Aos fracos junta-se {-te}, e a vogal fica.') },
+    { kind: 'choose', prompt: T('Que forma de hoje corresponde a {ward} em {es ward Licht}?'), options: [T('war'), T('wurde'), T('wird')], answer: 1, explanation: T('{ward} é passado de {werden}. {war} parece com ele, mas vem de {sein}.') },
+    { kind: 'match', prompt: T('Ligue o presente ao passado.'), pairs: [{ a: 'er ist', b: 'er war' }, { a: 'er hat', b: 'er hatte' }, { a: 'er wird', b: 'er wurde' }, { a: 'er kann', b: 'er konnte' }], answer: [0, 1, 2, 3], explanation: T('São quatro verbos muito frequentes, usados neste passado também na conversa.') },
   ],
 };

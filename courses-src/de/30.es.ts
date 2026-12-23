@@ -2,177 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 30,
-  title: T('El Konjunktiv II'),
-  subtitle: T('würde, hätte, wäre y las formas literarias'),
+  title: T('Lo que sería: el Konjunktiv II'),
+  subtitle: T('ich wäre, ich hätte, ich würde kommen'),
   section: T('Los verbos'),
-  body: C(`El Konjunktiv II es el tiempo de lo que no es un hecho: hipótesis, deseo, cortesía, un rumor que se repite sin certeza. Se construye de dos maneras. La primera es analítica: todas las formas reciben würde más un infinitivo en presente. Ich würde kommen, ich würde gehen, ihr würdet sagen. Es la forma que el alemán prefiere en el habla y en la escritura corriente, y es tan regular que casi no necesita regla.
+  bibleRef: ['JHN.11.21', 'JHN.4.10', '1CO.13.2'],
+  body: C(`El {Konjunktiv II} habla de lo que no es real: hipótesis, deseos y peticiones amables.
 
-La segunda es sintética, y es la forma antigua: la terminación del indicativo más una -t- o una terminación doble en la vocal. Ich hätte, du hättest, er hätte; ich wäre, du wärst, er wäre; ich käme, ich ginge, ich schließe. Fíjate en que sein, haben y los modales, todos con vocal raíz variable, forman un bloque cerrado, y es ese bloque el que se usa a diario: hätte, wäre, würde, könnte, müsste, sollte, dürfte, möchte.
+## Las formas más usadas
 
-El modo del deseo tiene una regla de tiempo que es el corazón de la lección. Ich hätte gern Kaffee describe un deseo en presente, y si se realizara ahora mismo tendríamos café; ich hätte Kaffee gehabt habla de un deseo del pasado, que ya no puede satisfacerse. La misma regla vale para el Konjunktiv I: dass ich sei es deseo ahora, dass ich gewesen wäre es un deseo que no se cumplió. En portugués esta diferencia casi no aparece, y por eso muchos aprendices traducen las dos frases con el mismo Me gustaría.
+Se parte del pasado y se pone diéresis: {ich war} da {ich wäre} «yo sería, yo fuera»; {ich hatte} da {ich hätte} «yo tendría, yo tuviera»; {ich konnte} da {ich könnte} «yo podría, yo pudiera». Para los otros verbos se usa en general {würde} con infinitivo: {ich würde kommen} «yo vendría».
 
-La cortesía es el segundo uso, y es más barato de lo que parece. Ich hätte gern einen Kaffee es literalmente yo tendría un café de buena gana, es decir, si tuviera. Könnten Sie mir helfen? es el could you cortés. Si el Konjunktiv es una posibilidad real, quien habla añade gern, gerne o vielleicht, y es esa partícula la que devuelve el calor al enunciado.
+## La condición
 
-El Konjunktiv II es también el tiempo del Provisionssatz, la oración condicional: Wenn ich Zeit hätte, würde ich mehr lesen. Los dos tiempos aparecen juntos, y la lectura bíblica depende de ello.`),
+{Wenn ich Zeit hätte, würde ich kommen} «si yo tuviera tiempo, vendría». Las dos partes van en esta forma. Sin {wenn}, el verbo pasa delante: {Hätte ich Zeit, würde ich kommen}.
+
+## Lo que no ocurrió
+
+{hätte} o {wäre} más participio: {Wenn du hier gewesen wärst, wäre er nicht gestorben} «si hubieras estado aquí, él no habría muerto».
+
+## Amabilidad
+
+{Ich hätte gern Wasser} «quisiera agua». {Könnten Sie mir helfen?} «¿podría usted ayudarme?»
+
+## Formas literarias
+
+Los textos cuidados usan también {er gäbe} «él daría», {er käme} «él vendría», sin {würde}.`),
   vocab: [
-    V('würde', 'werden', 'haría (Konjunktiv II analítico)'),
-    V('würde + Infinitiv', 'werden', 'hacer (forma analítica)'),
-    V('hätte', 'haben', 'tendría (de tener)'),
-    V('hätten', 'haben', 'tendríamos (plural)'),
-    V('wäre', 'sein', 'sería, estaría'),
-    V('käme', 'kommen', 'vendría (alternancia vocálica)'),
-    V('ginge', 'gehen', 'iría (verbo fuerte)'),
-    V('schließe', 'schließen', 'cerraría (verbo fuerte)'),
-    V('könnte', 'können', 'podría (modal)'),
-    V('müsste', 'müssen', 'debería (obligación)'),
-    V('sollte', 'sollen', 'debería, convendría'),
-    V('möchte', 'mögen', 'me gustaría (deseo cortés)'),
-    V('dürfte', 'dürfen', 'tendría permiso para'),
-    V('gern', 'gern', 'de buena gana (suaviza el Konjunktiv)'),
-    V('wenn ich Zeit hätte', 'haben', 'si tuviera tiempo (condicional)'),
-    V('Provisionssatz', 'Provisionssatz', 'oración condicional'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué oración usa correctamente el Konjunktiv II sintético?'),
-    options: [
-      T('Ich hätte mehr Zeit.'),
-      T('Ich habe mehr Zeit.'),
-      T('Ich gehabt mehr Zeit.'),
-      T('Ich hatte mehr Zeit.'),
-    ],
-    answer: 0,
-    hint: T('La forma sintética de haben es hätte, con terminación doble.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa la forma analítica: Ich ___ gern mehr lesen.'),
-      answer: 'würde',
-      hint: T('Es el auxiliar que sirve para cualquier verbo.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué oración es un deseo sobre el pasado y no sobre el presente?'),
-      options: [
-        T('Ich hätte gern fahren wollen.'),
-        T('Ich hätte gern fahren.'),
-        T('Ich würde fahren.'),
-        T('Ich fahre gern.'),
-      ],
-      answer: 0,
-      hint: T('El deseo del pasado lleva un infinitivo con zu.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa la condicional: Wenn ich mehr Zeit ___, würde ich reisen.'),
-      answer: 'hätte',
-      hint: T('La subordinada también está en Konjunktiv II.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la forma con su valor.'),
-      pairs: [
-        { a: T('würde kommen'), b: T('hipótesis o cortesía') },
-        { a: T('hätte gern'), b: T('deseo realizable') },
-        { a: T('hätte ... getrunken'), b: T('deseo irrealizable') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('wäre', 'sein', 'sería, fuera'),
+    V('hätte', 'haben', 'tendría, tuviera'),
+    V('würde', 'werden', 'auxiliar del condicional'),
+    V('könnte', 'können', 'podría'),
+    V('gäbe', 'geben', 'daría'),
+    V('der Diener', 'Diener', 'siervo'),
+    V('kämpfen', 'kämpfen', 'luchar'),
+    V('krank', 'krank', 'enfermo'),
+    V('die Gabe', 'Gabe', 'don, regalo'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'La forma analítica está siempre disponible: würde + infinitivo en presente, sin excepción de persona ni de verbo.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'En sein, haben y los verbos modales la forma sintética usa la terminación del indicativo con -t-: ich hätte, du wärst, er müsste.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'El deseo en presente pide infinitivo, el deseo del pasado pide participio: Ich hätte gern gehen wollen / Ich hätte gehen sollen.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'La condicional une un Konjunktiv II en la subordinada (wenn ich Zeit hätte) y un Konjunktiv II en la principal (würde ich lesen).',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'La partícula gern devuelve el calor real al Konjunktiv: Ich hätte gern einen Kaffee es más cálido que Ich hätte einen Kaffee.',
-      ),
-    },
+    { n: '1', text: T('{war} da {wäre}, {hatte} da {hätte}, {konnte} da {könnte}.') },
+    { n: '2', text: T('Otros verbos: {würde} + infinitivo al final.') },
+    { n: '3', text: T('Condición irreal: las dos partes en {Konjunktiv II}.') },
   ],
   notes: [
-    {
-      label: T('Deseo imposible y deseo posible'),
-      text: T(
-        'Ich hätte gern einen Kaffee tiene dos lecturas posibles, y el contexto decide. Leído en presente, es un deseo que se cumpliría ahora si las condiciones lo permitieran; leído con un participio, Ich hätte einen Kaffee getrunken, es un deseo sobre el pasado, irrealizable para siempre. El portugués obliga a elegir entre Quería y Me gustaría de haber tomado; el alemán mantiene las dos opciones vivas en la misma forma verbal, y el orden de las palabras lo resuelve.',
-      ),
-    },
-    {
-      label: T('Vínculo bíblico'),
-      text: T(
-        'En 2 Corintios 12, wäre besser, wenn er schwächer wäre: la traducción de Lutero usa el Konjunktiv II para una hipótesis sobre el pasado que nadie puede comprobar. En Romanos 3, hätten wir... hace el mismo trabajo en un texto que argumenta desde lo que no ocurrió. Reconocer la -t- o el würde es lo que separa leer el texto como hecho y leerlo como algo renegociado.',
-      ),
-    },
+    { label: T('Konjunktiv I'), text: T('Hay otra forma, sacada del infinitivo: {er komme}, {er sei}, {er habe}. Cuenta lo que otro dijo y expresa un deseo solemne: {Friede sei mit euch!} «¡paz sea con vosotros!» (Juan 20:26). En 1 Corintios 13:2, {der Liebe} es un genitivo antiguo; hoy se diría {hätte die Liebe nicht}.') },
   ],
   examples: [
-    { text: 'Ich würde gern kommen.', gloss: T('Me gustaría venir (forma analítica).') },
-    { text: 'Ich hätte gern einen Kaffee.', gloss: T('Me gustaría un café (deseo en presente).') },
-    {
-      text: 'Ich hätte einen Kaffee getrunken.',
-      gloss: T('Habría tomado un café (deseo sobre el pasado).'),
-    },
-    {
-      text: 'Wenn ich Zeit hätte, würde ich mehr lesen.',
-      gloss: T('Si tuviera tiempo, leería más (condicional completa).'),
-    },
-    { text: 'Könnten Sie mir bitte helfen?', gloss: T('¿Podría ayudarme, por favor? (cortesía).') },
-    { text: 'Das wäre sehr freundlich.', gloss: T('Eso sería muy amable (deseo cortés).') },
-    { text: 'Es müsste stimmen.', gloss: T('Eso debería ser cierto (modal en Konjunktiv II).') },
-    {
-      text: 'An deiner Stelle würde ich gehen.',
-      gloss: T('En tu lugar yo iría (Konjunktiv II en subordinada indirecta).'),
-    },
-    {
-      text: 'Er sagte, er käme später.',
-      gloss: T('Dijo que vendría más tarde (Konjunktiv I en el habla, II en el relato).'),
-    },
+    { text: 'HERR, wärest du hier gewesen, mein Bruder wäre nicht gestorben!', gloss: T('¡Señor, si hubieras estado aquí, mi hermano no habría muerto!') },
+    { text: 'und er gäbe dir lebendiges Wasser', gloss: T('Y él te daría agua viva.') },
+    { text: 'und hätte der Liebe nicht, so wäre ich nichts', gloss: T('Y no tuviera amor, nada sería.') },
+    { text: 'Wenn ich krank wäre, würde ich schlafen.', gloss: T('Si estuviera enfermo, dormiría.') },
   ],
   tables: [
-    {
-      caption: T('Formas sintéticas del Konjunktiv II'),
-      head: ['Pronome', 'sein', 'haben', 'Modais'],
-      rows: [
-        ['ich', 'wäre', 'hätte', 'könnte, müsste, sollte'],
-        ['du', 'wärst', 'hättest', 'könntest, müsstest'],
-        ['er/sie/es', 'wäre', 'hätte', 'könnte, dürfte, möchte'],
-        ['wir', 'wären', 'hätten', 'könnten, müssten'],
-        ['ihr', 'wärt', 'hättet', 'könntet, müsstet'],
-        ['Sie/sie', 'wären', 'hätten', 'könnten, möchten'],
-      ],
-    },
-    {
-      caption: T('Analítico o sintético'),
-      head: ['Contexto', 'Forma', 'Exemplo'],
-      rows: [
-        ['verbo comum', 'würde + Infinitiv', 'Ich würde gern kommen.'],
-        ['desejo no presente', 'hätte + Infinitiv', 'Ich hätte gern einen Kaffee.'],
-        ['desejo no passado', 'hätte + Partizip II', 'Ich hätte den Brief schreiben sollen.'],
-        ['verbo sein', 'wäre / würde sein', 'Das wäre schön.'],
-        ['verbo haben', 'hätte / würde haben', 'Ich hätte mehr Zeit.'],
-        ['modal', 'forma sintética', 'Das müsste stimmen.'],
-      ],
-    },
+    { caption: T('Del pasado al Konjunktiv II'), head: [T('Verbo'), T('Pasado'), 'ich, er', 'du', 'wir, sie'], rows: [['sein', 'war', 'wäre', 'wärst', 'wären'], ['haben', 'hatte', 'hätte', 'hättest', 'hätten'], ['werden', 'wurde', 'würde', 'würdest', 'würden'], ['können', 'konnte', 'könnte', 'könntest', 'könnten']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Si yo tuviera tiempo, vendría» es:'), options: [T('Wenn ich Zeit hätte, würde ich kommen.'), T('Wenn ich Zeit hatte, würde ich kommen.'), T('Wenn ich hätte Zeit, würde ich kommen.')], answer: 0, explanation: T('La diéresis separa el irreal {hätte} del pasado {hatte}, y {wenn} lleva el verbo al final.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con {sein}: «Wenn ich ein König ___, würde ich dir helfen» («Si yo fuera rey, te ayudaría»).'), answer: 'wäre', hint: T('Pasado de {sein} con diéresis y {-e}.'), explanation: T('Es una hipótesis: {war} pasa a {wäre}.') },
+    { kind: 'choose', prompt: T('¿Cuál es una petición amable?'), options: [T('Ich hätte gern Wasser.'), T('Ich hatte Wasser.'), T('Ich habe Wasser.')], answer: 0, explanation: T('{hätte gern} es el modo común de pedir con amabilidad; los otros solo cuentan un hecho.') },
+    { kind: 'match', prompt: T('Une lo real con lo irreal.'), pairs: [{ a: 'ich bin', b: 'ich wäre' }, { a: 'ich habe', b: 'ich hätte' }, { a: 'ich kann', b: 'ich könnte' }, { a: 'ich komme', b: 'ich würde kommen' }], answer: [0, 1, 2, 3], explanation: T('Los tres primeros tienen forma propia de uso diario; {kommen} se sirve de {würde}.') },
   ],
 };

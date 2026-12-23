@@ -2,140 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 1,
-  title: T('Alphabet and pronunciation'),
-  subtitle: T('A–Z, ä, ö, ü and ß'),
-  section: T('Foundations'),
-  body: C(`German has 26 basic letters, to which the three umlaut sounds (ä, ö, ü) and the eszett (ß) are added, and these count as letters in their own right. The system is transparent, but spelling does not always reveal vowel length.
+  title: T('Letters and sounds'),
+  subtitle: T('das Licht, die Liebe, schön'),
+  section: T('First steps'),
+  bibleRef: ['JHN.8.12', 'JHN.1.1'],
+  body: C(`German uses our alphabet plus four letters: {ä}, {ö}, {ü} and {ß}. Spelling is quite regular: once you know the sounds, you can read almost anything aloud.
 
-The most delicate sounds are the consonant clusters. sch is always /ʃ/ (Schule). ch is /ç/ after ä, ö, ü and sometimes after ie, and it is /x/ in all other cases (Buch, Milch). There is no context in which sch equals /ʃ/ + x.
+## Misleading consonants
 
-The letter r has three pronunciations: at the start of a word or before a vowel, /ʁ/ (rotina); at the end of a syllable or before a consonant, /ɐ/ (Vater); doubled, /ʁ/ (Herr). w is /v/ (Wasser) and v is /f/ in native words (Vater) but /v/ in foreign words (Vase). A syllable-initial s is /z/ (Sonne, Psalm) and z is always /ts/.
+{w} sounds like "v": {Wort} "word". {v} usually sounds like "f": {Vater} "father". {z} sounds like "ts": {Zeit} "time". {j} sounds like the "y" of "yes": {ja} "yes". Before a vowel, {s} sounds like "z": {Sohn} "son".
 
-Finally, word-final devoicing: a final consonant loses its voice, although it keeps its spelling. Tag is pronounced [taːk], Hund [hʊnt], Kind [kɪnt].`),
+## Vowel pairs
+
+{ei} sounds like "eye": {mein} "my". {ie} is a long "ee": {Liebe} "love". {eu} and {äu} sound like "oy": {neu} "new".
+
+## Vowels with two dots
+
+{ä} is like the "e" of "bed". For the {ö} of {schön} "beautiful", say "ay" with rounded lips. For the {ü} of {Tür} "door", say "ee" with rounded lips.
+
+## ch, sch, st, sp
+
+After {a}, {o}, {u}, the {ch} scrapes at the back of the throat: {Nacht} "night". After {e} and {i} it is soft, at the front of the mouth: {ich} "I", {Licht} "light". {sch} sounds like "sh". At the start of a word {st} and {sp} sound like "sht" and "shp": {Stern} "star".`),
   vocab: [
-    V('A', 'A', 'ah (open vowel, /a/)'),
-    V('E', 'E', 'eh (close vowel, /eː/)'),
-    V('I', 'I', 'ee (vowel, /ɪ/)'),
-    V('O', 'O', 'oh (vowel, /ɔ/)'),
-    V('U', 'U', 'oo (vowel, /ʊ/)'),
-    V('Ä', 'A', 'umlaut, /ɛː/ (Mädchen)'),
-    V('Ö', 'O', 'umlaut, /øː/ (schön)'),
-    V('Ü', 'U', 'umlaut, /yː/ (Bücher)'),
-    V('ß', 'ß', 'eszett, /s/ (Straße)'),
-    V('ch', 'ch', 'soft ch after ä, ö, ü and ie'),
-    V('sch', 'sch', 'sh, /ʃ/ (Schule)'),
-    V('r', 'r', 'three sounds: uvular, vocalic, doubled'),
-    V('w', 'w', '/v/ (Wasser)'),
-    V('z', 'z', '/ts/ (Zeit) and word-initially (Zahl)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('What sound does ch have in Bücher?'),
-    options: [T('/x/'), T('/ç/'), T('/k/'), T('/ʃ/')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Write with eszett: groß, she → ___'),
-      answer: 'große',
-      hint: T('The vowel o is long, so it takes ß.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the letter with the sound.'),
-      pairs: [
-        { a: T('w'), b: T('/v/ (Wasser)') },
-        { a: T('sch'), b: T('/ʃ/ (Schule)') },
-        { a: T('syllable-initial s'), b: T('/z/ (Sonne)') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which word has a long u vowel?'),
-      options: [T('Hund'), T('Tut'), T('Mutter'), T('Buch')],
-      answer: 1,
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete the word: Mädch___ (girl)'),
-      answer: 'en',
-      hint: T('Six letters, the last one is n.'),
-    },
+    V('das Wort', 'Wort', 'word'),
+    V('der Vater', 'Vater', 'father'),
+    V('die Zeit', 'Zeit', 'time'),
+    V('der Sohn', 'Sohn', 'son'),
+    V('die Liebe', 'Liebe', 'love'),
+    V('das Licht', 'Licht', 'light'),
+    V('die Nacht', 'Nacht', 'night'),
+    V('die Tür', 'Tür', 'door'),
+    V('der Stern', 'Stern', 'star'),
+    V('schön', 'schön', 'beautiful'),
+    V('neu', 'neu', 'new'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Long and short vowels are not distinguished by spelling: only the ear and the context reveal the value.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Length is marked by h after the vowel (Tee) or by doubling the vowel (See); ß indicates that the preceding vowel is long.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The initial vowel of a word forms an open syllable and is long: Arbeit, Bruder, Erde.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Before r, l, m, n, w the glide u or ü is obligatory: führen, Löwe, du, neu. After r only w needs a vowel: Bräutigam.',
-      ),
-    },
+    { n: '1', text: T('{w} sounds like "v", {v} usually like "f", {z} like "ts".') },
+    { n: '2', text: T('{ei} sounds like "eye" and {ie} like a long "ee".') },
+    { n: '3', text: T('At the end of a word {b}, {d}, {g} sound like "p", "t", "k": {und} "and", {Tag} "day". Exceptions: in {-ng} no "k" is heard, and {-ig} usually sounds as in {ich}.') },
   ],
   notes: [
-    {
-      label: T('Eszett vs. ss'),
-      text: T(
-        'The ß appears after a long vowel or diphthong: Straße, Fuß, heißt, groß. ss appears after a short vowel: Wasser, Klasse, lassen. With three consonants, ß becomes ss: Weiß → weiße, fließen → fließt.',
-      ),
-    },
-    {
-      label: T('Bible link'),
-      text: T(
-        'In 1 John 1:1, Im Anfang war das Wort. The alliteration on W shows that the text begins with an open long vowel, exactly what the alphabet already lets you recognise.',
-      ),
-    },
+    { label: T('Where the stress falls'), text: T('In simple German words the stress usually falls on the first syllable: VAter, HIMmel "heaven". Words taken from other languages may differ: MuSIK "music".') },
   ],
   examples: [
-    { text: 'Wasser /ˈvasɐ/', gloss: T('water (short a; ss after a short vowel)') },
-    { text: 'Vater /ˈfaːtɐ/', gloss: T('father (long a; final r sounds /ɐ/)') },
-    { text: 'Arbeit /ˈarbaɪt/', gloss: T('work (open long initial a; ei = /aɪ/)') },
-    { text: 'Bücher /ˈbyːçɐ/', gloss: T('books (long ü; ch is /ç/)') },
-    { text: 'Groß /ɡʁoːs/', gloss: T('great (long o; ß marks the long vowel)') },
-    { text: 'Kirche /ˈkɪʁçə/', gloss: T('church (ch after i is /ç/; initial r is /ʁ/)') },
+    { text: 'Ich bin das Licht der Welt', gloss: T('I am the light of the world.') },
+    { text: 'Im Anfang war das Wort', gloss: T('In the beginning was the Word.') },
+    { text: 'Die Nacht ist schön.', gloss: T('The night is beautiful.') },
   ],
   tables: [
-    {
-      caption: T('Long and short vowels'),
-      head: ['Vogal', 'Longa', 'Curta'],
-      rows: [
-        ['a', 'Tee /teː/', 'Wasser /ˈvasɐ/'],
-        ['e', 'See /zeː/', 'Bett /bɛt/'],
-        ['i', 'vier /fiːɐ̯/', 'Bild /bɪlt/'],
-        ['o', 'Boot /boːt/', 'Sonne /zɔnə/'],
-        ['u', 'Tut /tuːt/', 'Hund /hʊnt/'],
-        ['ä', 'Mädchen /mɛːtçən/', 'Bär /bɛːɐ̯/'],
-        ['ö', 'schön /ʃøːn/', 'Höhle /høːlə/'],
-        ['ü', 'Bücher /ˈbyːçɐ/', 'Müller /ˈmʏlɐ/'],
-        ['y', 'Cyklop /tsyːklɔp/', 'System /zʏsteːm/'],
-      ],
-    },
-    {
-      caption: T('The sounds of ch'),
-      head: ['Contexto', 'Som', 'Exemplos'],
-      rows: [
-        ['após ä, ö, ü, ie', '/ç/ palatal', 'ich, Bücher, Mädchen, Kirsche'],
-        ['após a, e, i, o, u', '/x/ velar', 'Buch, Milch, Nacht, Schnitt'],
-        ['início de palavra', '/k/ ou /ç/', 'Charme, Chaos, Chiemsee'],
-      ],
-    },
+    { caption: T('Letters and sounds'), head: [T('Spelling'), T('Approximate sound'), T('Example')], rows: [['w', T('v'), 'Wort'], ['v', 'f', 'Vater'], ['z', 'ts', 'Zeit'], ['ei', T('as in "my"'), 'mein'], ['ie', T('long "ee"'), 'Liebe'], ['eu, äu', T('oy'), 'neu'], ['sch', T('sh'), 'schön'], ['ß', T('s of "sun"'), 'groß']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('What sound does the {w} of {Wort} have?'), options: [T('w of "water"'), T('v of "very"'), T('f of "faith"')], answer: 1, explanation: T('German {w} sounds like "v". The letter that usually sounds like "f" is {v}, as in {Vater}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in: "Ich bin das ___ der Welt" ("I am the light of the world").'), answer: 'Licht', hint: T('It has the soft {ch}, as in {ich}.'), explanation: T('{Licht} is "light". The {ch} comes after {i}, so it is soft.') },
+    { kind: 'choose', prompt: T('In which word does {ch} scrape at the back of the throat?'), options: [T('Licht'), T('Nacht'), T('ich')], answer: 1, explanation: T('After {a}, {o}, {u} the {ch} comes from the throat; after {i} it is soft.') },
+    { kind: 'match', prompt: T('Match the spelling with the sound.'), pairs: [{ a: 'ei', b: T('"y" of "my"') }, { a: 'ie', b: T('long "ee"') }, { a: 'eu', b: T('"oy" of "boy"') }, { a: 'z', b: T('"ts"') }], answer: [0, 1, 2, 3], explanation: T('For {ei} and {ie}, use the English name of the second letter: {ei} sounds like "I", {ie} sounds like "E".') },
   ],
 };

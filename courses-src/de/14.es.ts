@@ -2,172 +2,61 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 14,
-  title: T('Los adjetivos'),
-  subtitle: T('fuerte, débil y mixto'),
+  title: T('Las terminaciones del adjetivo'),
+  subtitle: T('der gute Hirte, ein neues Herz'),
   section: T('Adjetivos y adverbios'),
-  body: C(`El adjetivo alemán se flexiona de tres maneras, y la elección depende de lo que viene antes. Si no hay nada, o si lo que viene es un cuantificador débil, el adjetivo toma la forma fuerte; si viene un artículo definido o un posesivo, es débil.
+  bibleRef: ['REV.21.1', 'LUK.1.35', 'JHN.15.1'],
+  body: C(`Tras {sein}, el adjetivo no cambia: {Der Mann ist gut}, {die Frau ist gut}, {die Kinder sind gut}. Antes del nombre gana una terminación.
 
-La declinación débil es la más fácil: -e, -en, -e, -en. Der schöne Mann, die schöne Frau, das schöne Kind, die schönen Männer, mit einem schönen Kind. La razón es histórica: el artículo ya llevaba la información de caso, y el adjetivo solo concordaba en género y número.
+## La idea
 
-La declinación fuerte usa las terminaciones -er, -e, -es, -en y aparece cuando no hay artículo: schöne Männer. Las formas realmente fuertes aparecen con cuantificadores como alle, beide, viele, einige, keine, mehrere: Alle neuen Bücher sind teuer. También aparecen sin determinante alguno: Neue Bücher kosten viel.
+Alguien tiene que mostrar el género y el caso. Si el artículo ya lo muestra, el adjetivo descansa en {-e} o {-en}. Si el artículo no lo muestra, el adjetivo hace el trabajo.
 
-La declinación mixta afecta solo a los adjetivos sin -e en el radical cuando los precede un artículo definido: hoch, teuer, dunkel, hell, kalt, warm, stark, schwach, jung. En esos casos la terminación fuerte no aparece: der hohe Berg, die hohe Schule, mit hohem Tempo, ein junger Mann. Con un cuantificador, sin embargo, vuelve la forma fuerte: hohe Berge.
+## Tras der, die, das
 
-Un último detalle: los adjetivos terminados en -d o -t pierden la -e de las formas débiles. schön da schöne, pero groß da große, gut da gute, warm da warme. Por eso la forma débil de schön parece la regla y la de groß, la excepción.`),
+En el sujeto singular, {-e}: {der gute Hirte} «el buen pastor», {die neue Erde} «la nueva tierra», {das neue Herz} «el nuevo corazón». El femenino y el neutro quedan igual en el objeto directo. En todo lo demás, {-en}: {den guten Hirten}, {die guten Hirten}.
+
+## Tras ein, mein, kein
+
+{ein} no muestra si es masculino o neutro. Por eso lo muestra el adjetivo: {ein guter Hirte}, {ein neues Herz}. Lo demás es igual: {eine neue Erde}, {einen neuen Himmel}.
+
+## Sin artículo
+
+El adjetivo toma la terminación del artículo que falta: {das} da {-es} en {lebendiges Wasser} «agua viva», {der} da {-er} en {guter Wein} «buen vino».`),
   vocab: [
-    V('schön', 'schön', 'bonito, hermoso (fuerte: schöner)'),
-    V('groß', 'groß', 'grande (fuerte:größer)'),
-    V('hoch', 'hoch', 'alto (mixto: der hohe)'),
-    V('jung', 'jung', 'joven (mixto: ein junger)'),
-    V('kalt', 'kalt', 'frío (mixto: la fría)'),
-    V('teuer', 'teuer', 'caro (mixto: lo caro)'),
-    V('neu', 'neu', 'nuevo (fuerte en plural: neue)'),
-    V('gut', 'gut', 'bueno (débil: el bueno)'),
-    V('warm', 'warm', 'cálido (débil: la cálida)'),
-    V('der schöne Mann', 'schön', 'el guapo hombre (débil)'),
-    V('ein schönes Kind', 'schön', 'una niña bonita (neutro débil -es)'),
-    V('mit einem schönen Kind', 'schön', 'con una niña bonita (dativo débil -en)'),
-    V('alle neuen Bücher', 'neu', 'todos los libros nuevos (fuerte)'),
-    V('neue Bücher', 'neu', 'libros nuevos (fuerte sin artículo)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es la forma correcta en «ein ___ Kind»?'),
-    options: [T('schönes'), T('schön'), T('schöner'), T('schönen')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa el adjetivo débil: der ___ Mann (nuevo)'),
-      answer: 'neue',
-      hint: T('Neutro en -t pierde la -e: neue.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa el adjetivo fuerte: ___ Bücher sind neu (todos los libros).'),
-      answer: 'Alle neuen',
-      hint: T('alle exige forma fuerte.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué secuencia es correcta?'),
-      options: [
-        T('con un tempo alto'),
-        T('con un tempo alto (inflexión errónea)'),
-        T('con un tempo alto (sin terminación)'),
-        T('con un tempo alto (terminación de dativo -em)'),
-      ],
-      answer: 0,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el determinante con la declinación.'),
-      pairs: [
-        { a: T('der'), b: T('débil') },
-        { a: T('mein'), b: T('débil') },
-        { a: T('viele'), b: T('fuerte') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('heilig', 'heilig', 'santo'),
+    V('lebendig', 'lebendig', 'vivo'),
+    V('recht', 'recht', 'correcto, verdadero'),
+    V('alt', 'alt', 'viejo'),
+    V('jung', 'jung', 'joven'),
+    V('klein', 'klein', 'pequeño'),
+    V('der Geist', 'Geist', 'espíritu'),
+    V('wahr', 'wahr', 'verdadero'),
+    V('erste', 'erste', 'primero'),
+    V('rein', 'rein', 'puro, limpio'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('Un adjetivo como predicado nunca se flexiona: Die Kinder sind klein, no kleine.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'Tras ein y los posesivos la forma es siempre débil: ein junger Mann, mein altes Haus.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Tras alle, viele, einige, keine, beide y muchos cuantificadores la forma es fuerte: alle jungen Leute.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Los adjetivos en -d y -t pierden la -e de la forma débil: groß → große, gut → gute, warm → warme, stark → starke.',
-      ),
-    },
+    { n: '1', text: T('Tras {sein}, el adjetivo queda sin terminación.') },
+    { n: '2', text: T('Tras el artículo definido: {-e} en el sujeto singular y en el objeto directo femenino y neutro; {-en} en todo lo demás.') },
+    { n: '3', text: T('Tras {ein}, en el sujeto: {-er} masculino, {-es} neutro, {-e} femenino.') },
   ],
   notes: [
-    {
-      label: T('Adjetivo débil y fuerte'),
-      text: T(
-        'El nombre débil no significa una forma más débil. La forma débil es la que aparece tras un determinante, y es la más común en el habla. La fuerte aparece cuando el adjetivo tiene que llevar sozinho la información de caso, lo que ocurre sobre todo con cuantificadores. Compara: der neue Wagen (el coche nuevo) y ein neuer Wagen (un coche nuevo) frente a neue Wagen kosten viel (los coches nuevos cuestan mucho).',
-      ),
-    },
-    {
-      label: T('Vínculo bíblico'),
-      text: T(
-        'En Juan 1:1, war das Wort. En la traducción de Lutero los adjetivos seguidos de artículo casi siempre adoptan la forma débil, mientras que los textos más literarios conservan la alternancia fuerte. Reconocer la forma débil es, en la práctica, reconocer la arquitectura de la oración.',
-      ),
-    },
+    { label: T('Plural'), text: T('Con artículo definido o posesivo, el plural usa {-en}: {die guten Werke}, {meine guten Werke}. Sin artículo usa {-e}: {gute Werke} «buenas obras».') },
   ],
   examples: [
-    {
-      text: 'Der schöne Mann ist mein Lehrer.',
-      gloss: T('El guapo hombre es mi profesor (adjetivo débil).'),
-    },
-    {
-      text: 'Ein schönes Kind spielt im Garten.',
-      gloss: T('Una niña bonita juega en el jardín (neutro débil -es).'),
-    },
-    {
-      text: 'Ich spreche mit einem alten Mann.',
-      gloss: T('Hablo con un anciano (dativo débil -en).'),
-    },
-    {
-      text: 'Alle neuen Bücher sind teuer.',
-      gloss: T('Todos los libros nuevos son caros (fuerte).'),
-    },
-    {
-      text: 'Neue Wagen kosten viel.',
-      gloss: T('Los coches nuevos cuestan mucho (fuerte sin artículo).'),
-    },
-    {
-      text: 'Der hohe Berg ist schön.',
-      gloss: T('La montaña alta es bonita (mixto: hohe, schön).'),
-    },
-    { text: 'Er fährt mit hohem Tempo.', gloss: T('Conduce a gran velocidad (dativo mixto -em).') },
-    {
-      text: 'Das ist ein guter Rat.',
-      gloss: T('Eso es un buen consejo (gut en -t pierde la -e).'),
-    },
+    { text: 'Und ich sah einen neuen Himmel und eine neue Erde', gloss: T('Y vi un cielo nuevo y una tierra nueva.') },
+    { text: 'Der heilige Geist wird über dich kommen', gloss: T('El Espíritu Santo vendrá sobre ti.') },
+    { text: 'Ich bin der rechte Weinstock', gloss: T('Yo soy la vid verdadera.') },
+    { text: 'Ein kleines Kind schläft.', gloss: T('Un niño pequeño duerme.') },
   ],
   tables: [
-    {
-      caption: T('Las tres declinaciones del adjetivo'),
-      head: [T('Caso'), 'masc.', 'fem.', 'neut.', 'plural'],
-      rows: [
-        ['forte (nom.)', 'schöner', 'schöne', 'schönes', 'schöne'],
-        ['forte (acc.)', 'schönen', 'schöne', 'schönes', 'schöne'],
-        ['fraco (nom.)', 'schöne', 'schöne', 'schöne', 'schönen'],
-        ['fraco (acc.)', 'schönen', 'schöne', 'schöne', 'schönen'],
-        ['fraco (dat.)', 'schönem', 'schöner', 'schönem', 'schönen'],
-        ['fraco (gen.)', 'schönen', 'schöner', 'schönen', 'schöner'],
-        ['misto (nom.)', 'der hohe', 'die hohe', 'das hohe', 'die hohen'],
-        ['misto (dat.)', 'mit hohem', 'mit hoher', 'mit hohem', 'mit hohen'],
-      ],
-    },
-    {
-      caption: T('Qué declinación usar'),
-      head: ['O que vem antes', 'Declinação', 'Exemplo'],
-      rows: [
-        ['der, die, das', 'fraca', 'der schöne Tag'],
-        ['mein, dein, sein', 'fraca', 'mein schönes Zimmer'],
-        ['ein, eine', 'fraca', 'eine schöne Idee'],
-        ['dieser, jeder, welcher', 'fraca', 'jeder neue Tag'],
-        ['alle, beide, viele, einige, keine', 'forte', 'alle neuen Häuser'],
-        ['nada (plural genérico)', 'forte', 'neue Häuser'],
-        ['nada (singular genérico)', 'forte', 'neuer Wein'],
-        ['adjetivo em predicado', 'sem flexão', 'Der Wein ist neu.'],
-      ],
-    },
+    { caption: T('Tras der y tras ein'), head: [T('Papel'), 'Masc.', 'Fem.', T('Neutro'), 'Plural'], rows: [[T('sujeto, con der'), 'der neue', 'die neue', 'das neue', 'die neuen'], [T('sujeto, con ein'), 'ein neuer', 'eine neue', 'ein neues', 'keine neuen'], [T('objeto directo, con der'), 'den neuen', 'die neue', 'das neue', 'die neuen'], [T('objeto directo, con ein'), 'einen neuen', 'eine neue', 'ein neues', 'keine neuen'], [T('dativo, con der'), 'dem neuen', 'der neuen', 'dem neuen', 'den neuen'], [T('dativo, con ein'), 'einem neuen', 'einer neuen', 'einem neuen', 'keinen neuen']] },
+    { caption: T('Sin artículo'), head: [T('Papel'), 'Masc.', 'Fem.', T('Neutro'), 'Plural'], rows: [[T('sujeto'), 'guter Wein', 'reine Liebe', 'reines Wasser', 'gute Werke'], [T('objeto directo'), 'guten Wein', 'reine Liebe', 'reines Wasser', 'gute Werke'], [T('dativo'), 'gutem Wein', 'reiner Liebe', 'reinem Wasser', 'guten Werken']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«El buen pastor», como sujeto, es:'), options: [T('der guter Hirte'), T('der guten Hirte'), T('der gute Hirte')], answer: 2, explanation: T('{der} ya muestra el masculino, así que el adjetivo queda en {-e}.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con {neu}: «Ich sehe einen ___ Himmel» («Veo un cielo nuevo»).'), answer: 'neuen', hint: T('Objeto directo masculino.'), explanation: T('En el objeto directo masculino, el adjetivo termina en {-en}.') },
+    { kind: 'choose', prompt: T('«Un niño pequeño» es:'), options: [T('ein kleine Kind'), T('ein kleiner Kind'), T('ein kleines Kind')], answer: 2, explanation: T('{ein} no muestra que {Kind} es neutro; lo muestra la {-es} del adjetivo.') },
+    { kind: 'match', prompt: T('Une el comienzo con el nombre que encaja.'), pairs: [{ a: 'ein neuer', b: 'Tag' }, { a: 'eine neue', b: 'Erde' }, { a: 'ein neues', b: 'Herz' }, { a: 'die neuen', b: 'Kinder' }], answer: [0, 1, 2, 3], explanation: T('{-er} es masculino, {-e} femenino, {-es} neutro, y {die} con {-en} es plural.') },
   ],
 };

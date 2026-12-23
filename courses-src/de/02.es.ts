@@ -2,164 +2,63 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 2,
-  title: T('Ortografía'),
-  subtitle: T('Mayúsculas, guion y coma'),
-  section: T('Fundamentos'),
-  body: C(`En la escritura alemana la mayúscula tiene función gramatical y no decorativa. Llevan mayúscula: todos los sustantivos (der Mann, die Stadt), los pronombres personales y posesivos (ich, du, mein, dein), los demostrativos que funcionan como artículo (dieser, jede, welcher), el pronombre de tratamiento Sie y el artículo definido cuando sustituye al sustantivo (der Mann → Der ist mein Freund). También llevan mayúscula los nombres propios, las nacionalidades (der Deutsche, ein Österreicher) y los sustantivos derivados de adjetivos (das Gute, das Schönste).
+  title: T('La ortografía'),
+  subtitle: T('das Himmelreich, groß, dass'),
+  section: T('Primeros pasos'),
+  bibleRef: ['JHN.20.28', 'MAT.5.3', 'JHN.3.16'],
+  body: C(`Tres hábitos de la escritura alemana saltan a la vista: las mayúsculas, las palabras largas y la letra {ß}.
 
-El guion une los componentes de un compuesto cuando se quiere conservar la lectura de los elementos: heute-morgen, blau-weiß, Sowohl-als-auch. Fuera de ese uso, el compuesto se escribe unido: Krankenhaus, Arbeitgeber.
+## Todo sustantivo con mayúscula
 
-La coma tiene una función precisa: separa el verbo conjugado del sujeto cuando ambos abren la oración, separa elementos coordinados, aísla aposiciones y marca el inicio de una oración subordinada. Aquí la oración principal es Die Liebe ist lang, y la subordinada va al final: Die Liebe ist lang, weil sie ewig bleibt. El orden de los dos verbos ya muestra por sí solo dónde empieza la subordinada.
+El nombre de persona, cosa o idea lleva mayúscula en cualquier lugar de la frase: {das Haus} «la casa», {der Glaube} «la fe». Eso ayuda a leer: la mayúscula muestra dónde están los nombres. {ich} «yo» va en minúscula en medio de la frase.
 
-Por último, hay un signo que los alemanes casi nunca omiten: los dos puntos antes de una cita o enumeración. El signo de interrogación y el de exclamación son obligatorios, sin punto final en ninguno de los dos casos.`),
+## Palabras que se juntan
+
+El alemán une palabras sin espacio: {Himmel} «cielo» + {Reich} «reino» da {Himmelreich} «reino de los cielos». Lee desde el final: la última parte dice qué es la cosa.
+
+## ß o ss
+
+Tras vocal larga o doble se usa {ß}: {groß} «grande», {heiß} «caliente». Tras vocal corta se usa {ss}: {der Fluss} «el río», {dass} «que».
+
+## La grafía de la Biblia de Lutero
+
+Los versículos de este curso vienen de la edición de 1912, con grafía antigua. Allí se lee {daß}, {muß}, {laßt}; hoy se escribe {dass}, {muss}, {lasst}. El sonido es el mismo.
+
+## La coma
+
+La coma separa la oración que depende de otra: {Ich weiß, dass er kommt} «sé que él viene». En español ahí no hay coma.`),
   vocab: [
-    V('der Mann', 'Mann', 'el hombre'),
-    V('die Stadt', 'Stadt', 'la ciudad'),
-    V('das Kind', 'Kind', 'el niño'),
-    V('mein', 'mein', 'mi, mío'),
-    V('Sie', 'Sie', 'usted (formal); ella (pronombre)'),
-    V('das Gute', 'gut', 'el bien, lo bueno'),
-    V('ein Österreicher', 'Österreicher', 'un austriaco'),
-    V('der Punkt', 'Punkt', 'el punto'),
-    V('das Komma', 'Komma', 'la coma'),
-    V('der Doppelpunkt', 'Doppelpunkt', 'los dos puntos'),
-    V('das Ausrufezeichen', 'Ausrufezeichen', 'el signo de exclamación'),
-    V('das Fragezeichen', 'Fragezeichen', 'el signo de interrogación'),
-    V('der Bindestrich', 'Bindestrich', 'el guion'),
-    V('heute-morgen', 'heute', 'esta mañana'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Qué palabra está escrita correctamente?'),
-    options: [T('das gute'), T('das Gute'), T('der gute'), T('die gute')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('¿Qué pronombre lleva mayúscula en todo el texto: sie o ___?'),
-      answer: 'Sie',
-      hint: T('Es la forma de trato cortés.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Dónde es obligatoria la coma?'),
-      options: [
-        T('Wir kommen heute.'),
-        T('Heute, wir kommen nicht.'),
-        T('Weil wir kommen, freuen wir uns.'),
-        T('Dass er kommt, ist gut.'),
-      ],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona el sustantivo con su forma escrita.'),
-      pairs: [
-        { a: T('persona que ama'), b: T('die Liebe') },
-        { a: T('signo de puntuación'), b: T('das Ausrufezeichen') },
-        { a: T('una confelación suiza'), b: T('die Schweiz') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Pon los dos puntos antes de la cita: Er sagte ___ Ich komme.'),
-      answer: ':',
-      hint: T('Signo de dos puntos en alemán.'),
-    },
+    V('das Haus', 'Haus', 'casa'),
+    V('der Glaube', 'Glaube', 'fe'),
+    V('der Himmel', 'Himmel', 'cielo'),
+    V('das Himmelreich', 'Himmelreich', 'reino de los cielos'),
+    V('der Weinstock', 'Weinstock', 'vid'),
+    V('das Abendmahl', 'Abendmahl', 'cena, Santa Cena'),
+    V('der Handschuh', 'Handschuh', 'guante'),
+    V('der Fluss', 'Fluss', 'río'),
+    V('groß', 'groß', 'grande'),
+    V('dass', 'dass', 'que'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Todo sustantivo lleva mayúscula, incluidos los nombres de los días, meses, idiomas y países: der Montag, der Januar, der Deutsch.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'El pronombre Sie es la única forma que se escribe con mayúscula en todo el texto; sie en minúscula es el pronombre femenino «ella».',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'La coma separa el sujeto del verbo cuando el sujeto va antepuesto: Die Liebe ist blind, no Liebe ist blind. No se escribe coma cuando el sujeto va pospuesto.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('El punto y coma es raro en alemán; prefiere la coma, el punto o una nueva oración.'),
-    },
+    { n: '1', text: T('El sustantivo lleva mayúscula en cualquier lugar de la frase.') },
+    { n: '2', text: T('{ß} tras vocal larga o doble; {ss} tras vocal corta.') },
+    { n: '3', text: T('Donde la Biblia de 1912 trae {daß}, hoy se escribe {dass}.') },
   ],
   notes: [
-    {
-      label: T('La mayúscula del sustantivo'),
-      text: T(
-        'En las lenguas germánicas antiguas la regla era la contraria: el acento caía en la última palabra, no en el sustantivo. Fueron los impresores del siglo XV quienes fijaron la mayúscula en el sustantivo, y el uso posterior solo mantuvo la costumbre.',
-      ),
-    },
-    {
-      label: T('Coma ante el sustantivo'),
-      text: T(
-        'La sintaxis alemana evita la aposición sin marca. Donde el portugués escribiría João, el hermano de María, el alemán prefiere una oración de relativo: Johann, der Bruder Mariens. La pausa ante el sustantivo es la marca de esa subordinada.',
-      ),
-    },
+    { label: T('HERR en mayúsculas'), text: T('{Herr} es «señor». En la Biblia de Lutero, {HERR} todo en mayúsculas marca «el Señor», y en el Antiguo Testamento corresponde al nombre de Dios. Sin teclado alemán se escribe {ae}, {oe}, {ue} y {ss} en lugar de {ä}, {ö}, {ü} y {ß}.') },
   ],
   examples: [
-    {
-      text: 'Der Mann liest die Zeitung.',
-      gloss: T('El hombre lee el periódico (tres sustantivos con mayúscula).'),
-    },
-    { text: 'Sie kommt heute nicht.', gloss: T('Ella no viene hoy (Sie = ella).') },
-    {
-      text: 'Sie kommen bitte herein.',
-      gloss: T('Por favor, entren (Sie = usted, trato formal).'),
-    },
-    {
-      text: 'Das Gute ist noch nicht geschehen.',
-      gloss: T('El bien todavía no ha ocurrido (adjetivo sustantivado).'),
-    },
-    {
-      text: 'Ich bleibe, weil es regnet.',
-      gloss: T('Me quedo, porque está lloviendo (coma antes de weil).'),
-    },
-    {
-      text: 'Johann, der Bruder Mariens, kam.',
-      gloss: T('Juan, el hermano de María, vino (aposición aislada por dos comas).'),
-    },
+    { text: 'Mein HERR und mein Gott!', gloss: T('¡Mi Señor y mi Dios!') },
+    { text: 'daß er seinen eingeborenen Sohn gab', gloss: T('Que él dio a su Hijo unigénito.') },
+    { text: 'Ich weiß, dass das Haus groß ist.', gloss: T('Sé que la casa es grande.') },
   ],
   tables: [
-    {
-      caption: T('Lo que lleva mayúscula'),
-      head: ['Categoria', 'Exemplos', 'Motivo'],
-      rows: [
-        ['Substantivos', 'der Baum, die Liebe, das Glück', 'regra geral: todo substantivo'],
-        ['Pronomes', 'Ich, du, er, Sie', 'pronomes pessoais'],
-        ['Pronomes possessivos', 'mein, dein, sein, ihr', 'sempre maiúsculos'],
-        ['Pronome de tratamento', 'Sie kommen bitte herein', 'forma polida de você'],
-        ['Artigo no lugar do substantivo', 'Der ist mein Lehrer.', 'substitui der Mann'],
-        ['Substantivo de adjetivo', 'das Gute, das Bessere, das Schönste', 'substantivado'],
-        [
-          'Nomes próprios e nacionalidades',
-          'Österreich, der Deutsche, die Schweiz',
-          'nomes geográficos e de povos',
-        ],
-        ['Início de frase', 'Heute ist schönes Wetter.', 'posição inicial'],
-      ],
-    },
-    {
-      caption: T('La coma en sus dos papeles'),
-      head: ['Função', 'Exemplo', 'Porquê'],
-      rows: [
-        ['separa sujeito e verbo', 'Heute, 12. März, fährt der Zug ab.', 'sujeito abre a oração'],
-        ['marca a subordinada', 'Ich bleibe, weil es regnet.', 'weil + verbo no fim'],
-        ['separa coordenadas', 'Er kam, er sah, er Sieg.', 'três verbos paralelos'],
-        ['isola o aposto', 'Herr Müller, der Chef, kommt.', 'substantivo explicativo'],
-        ['não se usa', 'Er sieht, dass wir kommen.', 'dentro da subordinada'],
-        ['não se usa', 'Ich habe, glaube ich, recht.', 'nunca antes do verbo que fecha a oração'],
-      ],
-    },
+    { caption: T('Grafía de 1912 y grafía actual'), head: [T('Biblia de 1912'), T('Hoy'), T('Sentido')], rows: [['daß', 'dass', T('que')], ['muß', 'muss', T('debe')], ['laßt', 'lasst', T('dejad')], ['groß', 'groß', T('grande')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('¿Qué frase está bien escrita?'), options: [T('Das licht ist im haus.'), T('Das Licht Ist im Haus.'), T('Das Licht ist im Haus.')], answer: 2, explanation: T('{Licht} y {Haus} son sustantivos y llevan mayúscula; {ist} es verbo y no la lleva.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con la grafía de hoy: «Ich weiß, ___ er kommt» («sé que él viene»).'), answer: 'dass', hint: T('En la Biblia de 1912 es {daß}.'), explanation: T('La vocal es corta, así que hoy se escribe con {ss}.') },
+    { kind: 'choose', prompt: T('¿Cuál de estas grafías sigue siendo correcta hoy?'), options: [T('muß'), T('Fluß'), T('groß')], answer: 2, explanation: T('En {groß} la vocal es larga y la {ß} se queda. Las otras tienen vocal corta: {muss}, {Fluss}.') },
+    { kind: 'match', prompt: T('Une la palabra compuesta con su sentido.'), pairs: [{ a: 'Himmelreich', b: T('reino de los cielos') }, { a: 'Weinstock', b: T('vid') }, { a: 'Abendmahl', b: T('cena') }, { a: 'Handschuh', b: T('guante') }], answer: [0, 1, 2, 3], explanation: T('{Handschuh} es «zapato de la mano»: {Hand} «mano» + {Schuh} «zapato». La última parte es la base.') },
   ],
 };

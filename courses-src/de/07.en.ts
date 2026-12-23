@@ -2,171 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 7,
-  title: T('The gender of nouns'),
-  subtitle: T('rules, pairs and exceptions'),
+  title: T('Working out the gender'),
+  subtitle: T('die Freiheit, der Frühling, das Zeugnis'),
   section: T('Nouns'),
-  body: C(`German noun gender is grammatical, not natural. There is no correspondence between gender and the sex of the referent: die Sonne is feminine and the sun is masculine in Portuguese; die Mutter is feminine, and the mouth of a river (der Mund) is masculine. There is therefore no safe way to deduce gender from the logic of meaning.
+  bibleRef: ['JHN.11.25', 'GEN.1.5'],
+  body: C(`Gender is learned with each noun, but the ending of the word and its meaning help a lot.
 
-There are, however, strong regularities. The masculine covers male persons and animals (der Mann, der Hund, der Hahn), the days, months and seasons (der Montag, der Mai, der Herbst), alcoholic drinks (der Wein, der Sekt, der Schnaps) and the nouns in -er that denote men (der Lehrer, der Maler).
+## Feminine
 
-The feminine is the largest class and gathers a broad set of endings together: -ung, -heit, -keit, -schaft, -ei, -ie, -tät, -ik, -ur and -in (the woman who does it: die Königin, die Ärztin). Also feminine are the names of women (die Frau, die Schwester) and the nouns in -e that denote lifeless things: die Straße, die Farbe, die Größe, die Butter.
+Nouns in {-ung}, {-heit}, {-keit} and {-schaft} are feminine: {die Auferstehung} "the resurrection", {die Freiheit} "freedom", {die Barmherzigkeit} "mercy", {die Freundschaft} "friendship". Many nouns in {-e} are too: {die Liebe}, {die Stimme} "the voice".
 
-The neuter gathers the nominalised infinitives and adjectives (das Essen, das Gute), collective nouns of people (das Volk), the names of languages and continents (das Deutsch, das Europa) and the nouns with the prefix ge-, be-, ver-, er-, ent-, emp-, zer- or of Greek and Latin origin (das Getränk, das Problem, das Studium).
+## Masculine
 
-Watch out for two frequent exceptions. Diminutives in -chen and -lein are always neuter: das Mädchen, das Bärchen; but they form the plural in -chen, without a nasal: die Mädchen. And paired words: whenever a masculine and feminine pair exists, learn both at once — der Vater and die Mutter, der Sohn and die Tochter — because one pulls the other along in memory.`),
+Days, months and seasons are masculine: {der Sonntag}, {der Mai}, {der Frühling} "spring". So are those who do something, in {-er}: {der Hörer} "the hearer".
+
+## Neuter
+
+Nouns in {-chen} and {-lein} and verbs used as nouns are neuter: {leben} "to live" gives {das Leben} "life". Many nouns beginning with {Ge-} are too: {das Gebet} "the prayer".
+
+## Common exceptions
+
+{der Name} "the name" and {der Glaube} "faith" are masculine; {das Auge} "the eye" and {das Ende} "the end" are neuter, in spite of the {-e}. Nouns in {-nis} are divided: {die Finsternis} "darkness", {das Zeugnis} "the testimony".`),
   vocab: [
-    V('der Mann', 'Mann', 'the man (masculine)'),
-    V('die Frau', 'Frau', 'the woman, the wife (feminine)'),
-    V('der Vater', 'Vater', 'the father (masculine)'),
-    V('die Mutter', 'Mutter', 'the mother (feminine)'),
-    V('der Sohn', 'Sohn', 'the son (masculine)'),
-    V('die Tochter', 'Tochter', 'the daughter (feminine)'),
-    V('die Sonne', 'Sonne', 'the sun (feminine, against expectation)'),
-    V('die Größe', 'Größe', 'the size (feminine in -e)'),
-    V('die Übung', 'Übung', 'the exercise (feminine in -ung)'),
-    V('die Freiheit', 'Freiheit', 'the freedom (feminine in -heit)'),
-    V('die Universität', 'Universität', 'the university (feminine in -ität)'),
-    V('die Königin', 'Königin', 'the queen (feminine in -in)'),
-    V('das Mädchen', 'Mädchen', 'the girl (neuter in -chen)'),
-    V('das Getränk', 'Getränk', 'the drink (neuter in ge-)'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Which of these nouns is feminine?'),
-    options: [T('das Problem'), T('die Forschung'), T('der Frühling'), T('das Bauernhaus')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Give the gender of "Lehrer": ___ Lehrer'),
-      answer: 'der',
-      hint: T('Ending -er denoting a man.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Give the gender of "Sonntag": ___ Sonntag'),
-      answer: 'der',
-      hint: T('All the days of the week are masculine.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('What is the gender of "das Verstehen"?'),
-      options: [T('feminine'), T('masculine'), T('neuter'), T('varies with the referent')],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the noun to its gender.'),
-      pairs: [
-        { a: T('die Forschung'), b: T('feminine (-ung)') },
-        { a: T('das Studium'), b: T('neuter (-um)') },
-        { a: T('der Bauer'), b: T('masculine (-er)') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('die Auferstehung', 'Auferstehung', 'resurrection'),
+    V('die Freiheit', 'Freiheit', 'freedom'),
+    V('die Barmherzigkeit', 'Barmherzigkeit', 'mercy'),
+    V('die Stimme', 'Stimme', 'voice'),
+    V('der Frühling', 'Frühling', 'spring'),
+    V('das Gebet', 'Gebet', 'prayer'),
+    V('das Zeugnis', 'Zeugnis', 'testimony'),
+    V('das Auge', 'Auge', 'eye'),
+    V('das Ende', 'Ende', 'end'),
+    V('der See', 'See', 'lake'),
+    V('die See', 'See', 'sea'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Masculine and feminine profession nouns form a regular pair: der Arzt / die Ärztin, der Student / die Studentin.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Diminutives in -chen and -lein are neuter and form the plural unchanged: das Mädchen, die Mädchen; das Bärchen, die Bärchen.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Languages and continents are neuter: das Deutsch, das Englisch, das Europa, das Afrika.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Names of cities and countries are neuter when they appear with an article: das Berlin, das Deutschland, das Bayern; without an article nothing changes: in Berlin, in Deutschland.',
-      ),
-    },
+    { n: '1', text: T('{-ung}, {-heit}, {-keit}, {-schaft}: feminine.') },
+    { n: '2', text: T('Days, months and seasons: masculine.') },
+    { n: '3', text: T('A verb used as a noun: neuter, with a capital: {das Leben}.') },
   ],
   notes: [
-    {
-      label: T('Gender mnemonics'),
-      text: T(
-        'No list of rules will ever replace the vocabulary. The efficient practice is always the same: write the article next to the noun, memorise the plural, and mark the gender with a colour. Whoever writes the gender down, even wrongly, corrects it within three repetitions; whoever does not write it memorises it wrongly for years.',
-      ),
-    },
-    {
-      label: T('The origin of gender'),
-      text: T(
-        'The three genders inherited the system of ancient Greek, which classifies what has motion (masculine) and what is inert (neuter), with the feminine as the category of the living and of the pair. That is why die Sonne is feminine: the Latin word sōl was classified with the other luminous things, and not with the masculine Greek sun hēlios.',
-      ),
-    },
+    { label: T('The article changes the meaning'), text: T('In some pairs only the gender separates two meanings: {der See} "the lake", {die See} "the sea"; {der Leiter} "the leader", {die Leiter} "the ladder".') },
   ],
   examples: [
-    {
-      text: 'Die Sonne scheint.',
-      gloss: T('The sun is shining (die = feminine, against expectation).'),
-    },
-    {
-      text: 'Der Vater und die Mutter kommen.',
-      gloss: T('The father and the mother are coming (a learnable pair).'),
-    },
-    { text: 'Sie ist Ärztin.', gloss: T('She is a doctor (feminine of Arzt in -in).') },
-    {
-      text: 'Das Mädchen spielt mit dem Hund.',
-      gloss: T('The girl plays with the dog (neuter diminutive).'),
-    },
-    {
-      text: 'Die Mädchen spielen im Garten.',
-      gloss: T('The girls play in the garden (plural without a nasal).'),
-    },
-    {
-      text: 'Er studiert in Berlin.',
-      gloss: T('He studies in Berlin (neuter city name, without article).'),
-    },
-    {
-      text: 'Die Größe des Hauses ist beträchtlich.',
-      gloss: T('The size of the house is considerable (feminine in -e).'),
-    },
-    { text: 'Das Getränk ist kalt.', gloss: T('The drink is cold (neuter with ge-).') },
+    { text: 'Ich bin die Auferstehung und das Leben.', gloss: T('I am the resurrection and the life.') },
+    { text: 'und nannte das Licht Tag und die Finsternis Nacht', gloss: T('And called the light "day" and the darkness "night".') },
+    { text: 'Der Frühling ist schön.', gloss: T('Spring is beautiful.') },
   ],
   tables: [
-    {
-      caption: T('Gender clues by ending'),
-      head: ['Terminação', 'Gênero', 'Exemplos'],
-      rows: [
-        [
-          '-ung, -heit, -keit, -schaft, -ei, -ie, -tät, -ik, -ur',
-          'feminino',
-          'die Übung, die Freiheit, die Nation',
-        ],
-        ['-in (profissão feminina)', 'feminino', 'die Ärztin, die Lehrerin'],
-        ['-e (objeto sem vida)', 'feminino', 'die Straße, die Farbe'],
-        ['-chen, -lein (diminutivo)', 'neutro', 'das Mädchen, das Bärchen'],
-        ['-er (homem)', 'masculino', 'der Lehrer, der Bauer'],
-        ['-ling, -ig, -ich', 'masculino', 'der Frühling, der König'],
-        ['-ismus, -um, -ment, -tion, -ität', 'neutro', 'das Christentum, das Studium'],
-        ['ge-, be-, ver-, er-, ent-, emp-, zer-', 'em geral neutro', 'das Getränk, das Gebäude'],
-        ['-chen / -lein: plural', 'sem nasal', 'die Mädchen, die Tassen'],
-      ],
-    },
-    {
-      caption: T('Learnable pairs'),
-      head: ['Masculino', 'Feminino', 'Gloss'],
-      rows: [
-        ['der Vater', 'die Mutter', 'pai / mãe'],
-        ['der Sohn', 'die Tochter', 'filho / filha'],
-        ['der Bruder', 'die Schwester', 'irmão / irmã'],
-        ['der Hahn', 'die Henne', 'galo / galinha'],
-        ['der Stier', 'die Kuh', 'touro / vaca'],
-        ['der Hengst', 'die Stute', 'cavalo / égua'],
-        ['der Junggeselle', 'die Junggesellin', 'solteiro / solteira'],
-        ['der Poet', 'die Dichterin', 'poeta / poetisa'],
-      ],
-    },
+    { caption: T('Clues to gender'), head: [T('Clue'), T('Gender'), T('Example')], rows: [['-ung', T('feminine'), 'die Auferstehung'], ['-heit, -keit', T('feminine'), 'die Freiheit'], ['-schaft', T('feminine'), 'die Freundschaft'], [T('days, months, seasons'), T('masculine'), 'der Frühling'], ['-chen, -lein', T('neuter'), 'das Mädchen'], [T('verb as noun'), T('neuter'), 'das Leben']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Which article goes with {Hoffnung}?'), options: [T('der'), T('die'), T('das')], answer: 1, explanation: T('It ends in {-ung}, and such nouns are feminine.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Add the definite article: "Gott gibt uns ___ Freiheit" ("God gives us freedom", literally "the freedom").'), answer: 'die', hint: T('Look at the ending {-heit}.'), explanation: T('{-heit} is feminine, and the feminine direct object has the same form as the subject.') },
+    { kind: 'choose', prompt: T('Which of these nouns in {-e} is masculine?'), options: [T('Stimme'), T('Glaube'), T('Liebe')], answer: 1, explanation: T('{der Glaube} is an exception; {die Stimme} and {die Liebe} follow the tendency.') },
+    { kind: 'match', prompt: T('Match the noun with its meaning.'), pairs: [{ a: 'der See', b: T('lake') }, { a: 'die See', b: T('sea') }, { a: 'der Leiter', b: T('leader') }, { a: 'die Leiter', b: T('ladder') }], answer: [0, 1, 2, 3], explanation: T('The spelling is the same; only the article separates the meanings.') },
   ],
 };

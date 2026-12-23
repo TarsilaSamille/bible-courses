@@ -3,195 +3,58 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 26,
   title: T('O futuro'),
-  subtitle: T('werden mais o infinitivo, e o presente com sentido futuro'),
+  subtitle: T('ich werde bleiben; morgen komme ich'),
   section: T('Os verbos'),
-  body: C(`## A forma
+  bibleRef: ['PSA.23.6', 'LUK.23.43', 'REV.21.3'],
+  body: C(`O futuro se forma com {werden} no presente e o infinitivo no fim: {Er wird bei ihnen wohnen} «ele habitará com eles».
 
-O futuro alemão forma-se com **werden** no presente mais o infinitivo inteiro do verbo, sem terminação: *ich werde kommen*, *du wirst gehen*, *er wird sprechen*, *wir werden sehen*, *ihr werdet hören*, *sie werden kommen*. Repare que *werden* é um verbo comum com a sua própria terminação; o que não tem terminação alguma é o segundo verbo.
+## O presente basta
 
-A segunda forma verbal fica no fim da oração: *Morgen werde ich dich anrufen*. Note ainda que o futuro é o único tempo que não exige uma palavra de tempo: *Ich werde dich anrufen* já significa «ligar-te-ei».
+Se uma palavra já indica o tempo, o alemão fica com o presente: {Morgen komme ich} «amanhã eu venho». {werden} aparece mais em promessas, previsões e textos solenes, e por isso é frequente na Bíblia.
 
-## O presente como futuro
+## Uma suposição
 
-Na prática, o futuro simples é raro. O alemão diz quase sempre o futuro com o **presente** e uma indicação de tempo: *Ich komme morgen*, *Wir fahren am Sonntag*, *Sie kommt um halb acht*. Isso é natural com verbos de movimento, mas a construção serve para qualquer verbo: *Ich rufe dich an* (ligo-te amanhã). A única exigência é que o sentido futuro fique inconfundível pelo contexto.
+{werden} com {wohl} «provavelmente» pode falar do presente: {Er wird wohl schlafen} «ele deve estar dormindo».
 
-Para o futuro **hipotético** — aquilo que talvez aconteça — a língua tem duas formas, e elas se confundem o tempo todo. O **Futur I** (*ich werde kommen*) é a forma antiga, quase literary: sobrevive em *Es wird nicht leicht sein*, «não vai ser fácil». O **Futur II** de valor conjetural, *ich werde gekommen sein*, é hoje mais comum: «terei chegado», usado sobretudo em perguntas e hipóteses. E o **Konjunktiv I** do *werden* aparece em notícia, para «dizem que»: *Er wird in Berlin sein* (segundo disseram).
+## Três usos de werden
 
+Sozinho, é «tornar-se»: {Es wird Nacht}. Com infinitivo, é futuro: {Es wird regnen} «vai chover». Com particípio, é passiva, tema da próxima lição. Olhe o fim da frase para saber qual é.
 
+## wollen não é futuro
 
-## Obrigação e futuro
-
-A obrigação tem vida própria em *haben* + *zu* + Infinitivo: *Ich habe etwas zu tun*, *Er hat nichts zu sagen*, *Wir haben viel zu lernen*. Aqui o valor já não é o de futuro: significa «haver». E é a parte com *zu* que dá a direção — *zu tun* «para fazer», *zu sagen* «para dizer». Compare *Ich werde kommen* (vou vir) com *Ich habe etwas zu tun* (tenho algo a fazer).
-
-## O essencial
-
-O futuro tem duas portas: o presente, quando a fala é comum, e *werden* + Infinitivo, quando se quer marcar a projeção, a previsão ou a ameaça. Em todo o caso, é a segunda forma da oração que guarda o sentido.`),
+{Ich will gehen} é «quero ir»: fala da vontade, não do tempo. Na Bíblia de 1912, porém, {ich will} aparece em promessas, onde a vontade de quem fala já garante o que virá: {ich will euch erquicken} «eu vos darei alívio».`),
   vocab: [
-    V('werden', 'werden', 'auxiliar do futuro e de tornar-se'),
-    V('ich werde kommen', 'werden', 'virei (Futur I)'),
-    V('wirst', 'werden', 'vais (2.ª pessoa do futuro)'),
-    V('wird', 'werden', 'vai, fica, acontece'),
-    V('rufe', 'rufen', 'telefono (presente com sentido de futuro)'),
-    V('komme morgen', 'kommen', 'venho amanhã (futuro no presente)'),
-    V('habe zu tun', 'tun', 'tenho algo a fazer (zu + Infinitivo)'),
-    V('nichts zu sagen', 'sagen', 'nada a dizer'),
-    V('Es wird nicht leicht sein.', 'sein', 'Não vai ser fácil.'),
-    V('ich werde gekommen sein', 'werden', 'terei chegado (Futur II conjetural)'),
-    V('Er wird in Berlin sein.', 'sein', 'Estará em Berlim (Konjunktiv I de notícia).'),
-    V('Morgen werde ich dich anrufen', 'anrufen', 'Amanhã telefono-te (Infinitivo no fim).'),
-    V('Wir haben viel zu lernen', 'lernen', 'Temos muito a aprender.'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Como se forma o futuro de {kommen} na 1.ª pessoa?'),
-    options: [
-      T('ich werde kommen'),
-      T('ich werde gekommen'),
-      T('ich werden kommen'),
-      T('ich komme'),
-    ],
-    answer: 0,
-    hint: T('Regra §1: werden no presente + Infinitivo sem terminação.'),
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete a expressão de obrigação: Ich habe etwas ___ tun.'),
-      answer: 'zu',
-      hint: T('Regra §4: zu marca finalidade e dispensa o futuro.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual frase soa mais natural na fala quotidiana?'),
-      options: [
-        T('Ich rufe dich morgen an.'),
-        T('Ich werde dich morgen anrufen.'),
-        T('Ich werde dich morgen angerufen.'),
-        T('Ich worden dich morgen anrufen.'),
-      ],
-      answer: 0,
-      hint: T('Regra §3: no presente futuro não há werden.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Traduza {Es wird nicht leicht sein}.'),
-      answer: 'it will not be easy',
-      hint: T('Futur I, a forma antiga que aparece em Marcos 4:24.'),
-    },
-    {
-      kind: 'match',
-      prompt: T('Ligue a construção ao seu valor'),
-      pairs: [
-        { a: T('ich werde kommen'), b: T('projeção, plano') },
-        { a: T('ich habe etwas zu tun'), b: T('obrigação presente') },
-        { a: T('ich werde gekommen sein'), b: T('conjetura') },
-        { a: T('Sie sagen, er sei krank'), b: T('relato indireto') },
-      ],
-      answer: [0, 1, 2, 3],
-    },
+    V('regnen', 'regnen', 'chover'),
+    V('wohl', 'wohl', 'provavelmente; bem'),
+    V('erquicken', 'erquicken', 'reanimar, dar alívio'),
+    V('das Paradies', 'Paradies', 'paraíso'),
+    V('immerdar', 'immerdar', 'para sempre (antigo)'),
+    V('das Volk', 'Volk', 'povo'),
+    V('die Träne', 'Träne', 'lágrima'),
+    V('der Tod', 'Tod', 'morte'),
+    V('versprechen', 'versprechen', 'prometer'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O futuro é werden no presente + Infinitivo sem terminação: ich werde kommen. O Infinitivo vai para o fim da oração.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'werden termina normalmente (wirst, wird, werdet); é o Infinitivo que perde a terminação. Ich werde, ihr werdet.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'No presente com sentido futuro não há werden: Ich komme morgen. A palavra de tempo é obrigatória para evitar ambiguidade.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Zu + Infinitivo expressa finalidade ou obrigação e dispensa o futuro: Ich habe nichts zu sagen (não *werde nichts zu sagen haben*).',
-      ),
-    },
-    {
-      n: '5',
-      text: T(
-        'O Konjunktiv I de werden serve para o relato indireto: não afirma, mas transmite: Sie sagen, er sei krank. Na fala, quase ninguém o conjuga; repete-se werden + Infinitivo.',
-      ),
-    },
+    { n: '1', text: T('Futuro: {werden} em segundo lugar + infinitivo no fim.') },
+    { n: '2', text: T('Com {morgen}, {bald} e palavras assim, o presente costuma bastar.') },
+    { n: '3', text: T('{ich will} é «quero»; {ich werde} forma o futuro.') },
   ],
   notes: [
-    {
-      label: T('Um futuro sem forma própria'),
-      text: T(
-        'O alemão herdou o futuro do protoindoeuropeu, mas com pouca entusiase. Dessa época em diante, a forma *ich werde kommen* é a única construção realmente sintética do sistema, e ela sempre foi deixada de lado. Quem fala-projecta no passado faz Perfekt: *ich werde kommen* (vou vir) e *ich habe arbeiten müssen* (tive de trabalhar) pertencem ao mesmo registo muito diferente, e o Perfekt é o único que se expandiu. Alemão, por isso, é uma língua com um só passado e um só futuro de uso corrente — e o futuro é o presente mais uma palavra de tempo.',
-      ),
-    },
-    {
-      label: T('Leitura em Lutero'),
-      text: T(
-        'As profecias do Antigo Testamento trazem o futuro com frequência, e é notável como a tradução de Lutero o resolve. *Ich will, spricht der Herr, euch nicht lassen* (Jeremias 1:12) usa o Konjunktiv I de *wollen* e mantém a ameaça no presente: «não vos deixarei». Já *Es wird nicht leicht sein, ins Himmelreich einzugehen* (Marcos 4:24) usa o Futur I, a forma antiga que soa a sentença. Perceber qual das duas está em jogo é perceber se a frase anuncia ou consta.',
-      ),
-    },
+    { label: T('mir wird nichts mangeln'), text: T('No Salmo 23:1, o sujeito é {nichts} «nada», e {mir} é dativo: «a mim nada faltará». {wird} concorda com {nichts}.') },
   ],
   examples: [
-    { text: 'Morgen werde ich dich anrufen.', gloss: T('Amanhã telefono-te (Infinitivo no fim).') },
-    { text: 'Ich komme morgen.', gloss: T('Vou vir amanhã (presente com sentido futuro).') },
-    { text: 'Wir fahren am Sonntag.', gloss: T('Vamos de carro no domingo (tempo marcado).') },
-    {
-      text: 'Es wird nicht leicht sein.',
-      gloss: T('Não vai ser fácil (Futur I, tom de sentença).'),
-    },
-    { text: 'Ich werde gekommen sein.', gloss: T('Terei chegado (Futur II conjetural).') },
-    {
-      text: 'Sie sagen, er sei krank.',
-      gloss: T('Dizem que ele está doente (Konjunktiv I de relato).'),
-    },
-    { text: 'Ich habe nichts zu sagen.', gloss: T('Não tenho nada a dizer (zu + Infinitivo).') },
-    { text: 'Wir haben viel zu lernen.', gloss: T('Temos muito a aprender.') },
-    {
-      text: 'Ich will, spricht der Herr, euch nicht lassen.',
-      gloss: T('Eu não vos deixarei, diz o Senhor (Jeremias 1:12).'),
-    },
+    { text: 'und ich werde bleiben im Hause des HERRN immerdar', gloss: T('E permanecerei na casa do Senhor para sempre.') },
+    { text: 'Heute wirst du mit mir im Paradiese sein.', gloss: T('Hoje estarás comigo no paraíso.') },
+    { text: 'und er wird bei ihnen wohnen, und sie werden sein Volk sein', gloss: T('E ele habitará com eles, e eles serão o seu povo.') },
+    { text: 'Morgen regnet es.', gloss: T('Amanhã chove.') },
   ],
   tables: [
-    {
-      caption: T('Tabela 1 — Futuro ou presente, lado a lado'),
-      head: [T('Pessoa'), T('Futur I (werden + Inf.)'), T('Presente com valor futuro')],
-      rows: [
-        ['ich', 'werde kommen', 'komme'],
-        ['du', 'wirst kommen', 'kommst'],
-        ['er / sie / es', 'wird kommen', 'kommt'],
-        ['wir', 'werden kommen', 'kommen'],
-        ['ihr', 'werdet kommen', 'kommt'],
-        ['sie / Sie', 'werden kommen', 'kommen'],
-      ],
-    },
-    {
-      caption: T('Tabela 2 — {werden} com Infinitivo e {zu}'),
-      head: [T('Construção'), T('Exemplo'), T('Valor')],
-      rows: [
-        ['werden + Infinitivo', 'Ich werde kommen.', 'projeção: vou vir'],
-        [
-          'werden + Infinitivo + zu',
-          'Ich werde etwas zu tun haben.',
-          'necessidade: vou ter algo a fazer',
-        ],
-        [
-          'haben + zu + Infinitivo',
-          'Ich habe etwas zu tun.',
-          'obrigação atual: tenho algo a fazer',
-        ],
-        ['werden + sein', 'Es wird gut.', 'mudança: vai ficar bom'],
-        [
-          'werden + Infinitivo + modal',
-          'Das wird dich interessieren.',
-          'hipótese: isso deve ser interessante',
-        ],
-        ['werden + Präsens (Konjunktiv I)', 'Er wird krank sein.', 'relato: dizem que está doente'],
-      ],
-    },
+    { caption: T('Três usos de werden'), head: [T('Com'), T('Exemplo'), T('Sentido')], rows: [[T('nome ou adjetivo'), 'Es wird Nacht.', T('anoitece')], [T('infinitivo'), 'Er wird kommen.', T('ele virá')], [T('particípio'), 'Er wird geliebt.', T('ele é amado')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Ele virá amanhã» é:'), options: [T('Er wird morgen kommt.'), T('Er werdet morgen kommen.'), T('Er wird morgen kommen.')], answer: 2, explanation: T('{er wird} mais o infinitivo {kommen} no fim.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com {werden}: «Du ___ mit mir im Paradies sein» («Tu estarás comigo no paraíso»).'), answer: 'wirst', hint: T('Presente com {du}; a vogal muda.'), explanation: T('{du wirst} mais {sein} no fim forma o futuro.') },
+    { kind: 'choose', prompt: T('«Ich will gehen» hoje quer dizer:'), options: [T('Irei amanhã'), T('Tenho de ir'), T('Quero ir')], answer: 2, explanation: T('{will} vem de {wollen} «querer». O futuro seria {ich werde gehen}.') },
+    { kind: 'match', prompt: T('Ligue a frase ao que o verbo exprime.'), pairs: [{ a: 'Es wird Nacht.', b: T('mudança') }, { a: 'Es wird regnen.', b: T('futuro') }, { a: 'Er wird wohl schlafen.', b: T('suposição') }, { a: 'Er will schlafen.', b: T('vontade') }], answer: [0, 1, 2, 3], explanation: T('{wohl} transforma a previsão em suposição sobre agora.') },
   ],
 };

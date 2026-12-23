@@ -2,170 +2,55 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 6,
-  title: T('Os substantivos'),
-  subtitle: T('classe, flexão e compostos'),
+  title: T('O substantivo por dentro'),
+  subtitle: T('der Mensch, den Menschen; der Weinstock'),
   section: T('Os substantivos'),
-  body: C(`O substantivo alemão é a única classe gramatical que obrigatoriamente começa com maiúscula, e é ele que carrega gênero, número e caso. Tudo o mais pode virar substantivo por nominalização: um infinitivo (das Essen, o comer), um adjetivo (der Arme, o pobre), um numeral (die Zweite, a segunda) e até um pronome (das Ich, o eu). Quando isso acontece, o substantivo recebe um gênero próprio, que nem sempre coincide com o da base.
+  bibleRef: ['PSA.23.1', 'MAT.4.4', 'GEN.1.27'],
+  body: C(`Todo substantivo alemão tem um gênero, um número (singular ou plural) e um caso. Quem mais mostra isso é o artigo; o nome em si muda pouco.
 
-Os compostos são a característica mais visível do substantivo alemão. A regra de formação é simples — os elementos vêm do maior para o menor, e o último é o núcleo: Krankenhaus = Krank + en + Haus (doente + casa). A ligação costuma receber um -s, chamado Fugen-s, embora ele nem sempre apareça (Krankenhaus, Arbeitnehmer, aber Haustür, Schiffahrt, Rucksack).
+## Compostos
 
-A Flexão do substantivo é sempre a mesma: a terminação do artigo acompanha o gênero, e a do substantivo varia apenas no genitivo singular e no plural. Um substantivo masculino tem no genitivo ou -s, ou -es (des Mannes, des Hauses), ou um -n (des Vaters, des Jungen). O feminino e o neutro formam o genitivo com -s ou -es (der Frau, des Kindes).
+Num composto, a última parte manda. {der Wein} «o vinho» + {der Stock} «a cepa» dá {der Weinstock} «a videira». {der Tag} «o dia» + {die Zeit} «o tempo» dá {die Tageszeit} «a hora do dia», feminino por causa de {Zeit}. Às vezes entra uma letra de ligação: {Geburt} «nascimento» + {s} + {Tag} dá {der Geburtstag} «o aniversário».
 
-Um cuidado prático: o gênero do composto é o do núcleo, não o do primeiro elemento. Der Arbeitgeber tem masculino porque o núcleo é der Arbeitgeber (pessoa), embora Arbeit feminine. Um recurso que funciona melhor do que a pura força do hábito é decorar cada substantivo sempre acompanhado do artigo e no plural, porque é a forma que aparece na fala.`),
+## Diminutivos
+
+{-chen} e {-lein} fazem «pequeno» e tornam o nome neutro: {das Brötchen} «o pãozinho». Por isso {das Mädchen} «a menina» é neutro.
+
+## Os masculinos com -n
+
+Alguns masculinos ganham {-n} ou {-en} em todas as formas, menos no sujeito singular: {der Mensch} «o ser humano», mas {Gott liebt den Menschen} «Deus ama o ser humano». Assim também {der Hirte} «o pastor», {den Hirten}; {der Name} «o nome», {den Namen}; {der Herr} «o senhor», {den Herrn}. Quase todos designam pessoas ou animais.`),
   vocab: [
-    V('das Essen', 'Essen', 'a comida; o comer (nominalizado)'),
-    V('frühstücken', 'frühstücken', 'tomar café da manhã'),
-    V('das Frühstück', 'Frühstück', 'o café da manhã'),
-    V('der Arme', 'Arme', 'o pobre (adjetivo nominalizado)'),
-    V('das Lesen', 'Lesen', 'a leitura (nominalizada)'),
-    V('die Zweite', 'zweite', 'a segunda (numeral nominalizado)'),
-    V('das Krankenhaus', 'Krankenhaus', 'o hospital (composto)'),
-    V('der Arbeitgeber', 'Arbeitgeber', 'o empregador (composto)'),
-    V('die Haustür', 'Haustür', 'a porta da casa (composto sem Fugen-s)'),
-    V('die Forschung', 'Forschung', 'a pesquisa (composto com -ung)'),
-    V('die Rede', 'Rede', 'o discurso; a rede'),
-    V('reden', 'reden', 'falar'),
-    V('der Handschlag', 'Handschlag', 'o aperto de mãos'),
-    V('das Verstehen', 'Verstehen', 'a compreensão'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual é o núcleo e o gênero de "der Arbeitgeber"?'),
-    options: [
-      T('Arbeit, feminino'),
-      T('Arbeitgeber, masculino'),
-      T('Geber, neutro'),
-      T('der Arbeitgeber, neutro'),
-    ],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Desmonte o composto: Krankenhaus = Haus für ___'),
-      answer: 'Kranke',
-      hint: T('O primeiro elemento indica a pessoa afetada.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Forme o substantivo de "verstehen" (compreender): das ___'),
-      answer: 'Verstehen',
-      hint: T('Um infinitivo nominalizado é neutro.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual composto NÃO tem Fugen-s?'),
-      options: [T('das Krankenhaus'), T('die Haustür'), T('das Arbeithaus'), T('der Kirchturm')],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relacione a base à nominalização.'),
-      pairs: [
-        { a: T('essen'), b: T('das Essen') },
-        { a: T('arm'), b: T('der Arme') },
-        { a: T('frühstücken'), b: T('das Frühstück') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('der Wein', 'Wein', 'vinho'),
+    V('der Tag', 'Tag', 'dia'),
+    V('die Tageszeit', 'Tageszeit', 'hora do dia'),
+    V('der Geburtstag', 'Geburtstag', 'aniversário'),
+    V('das Mädchen', 'Mädchen', 'menina'),
+    V('der Hirte', 'Hirte', 'pastor'),
+    V('der Name', 'Name', 'nome'),
+    V('der Herr', 'Herr', 'senhor'),
+    V('lieben', 'lieben', 'amar'),
+    V('schaffen', 'schaffen', 'criar'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Todo nominalizado é masculino, feminino ou neutro conforme a regra da cabeça nominal, e essa regra não é a da palavra de base.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'O núcleo de um composto é o último elemento, e é ele que determina o gênero: die Blume + der Topf → die Blumenvase.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'No genitivo singular, o masculino usa -s, -es ou -n conforme o peso da palavra; o feminino e o neutro usam -s ou -es.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'O Fugen-s é morfema vazio: nunca recebe acento, nunca conta para o plural e pode desaparecer ao reduzir o composto (Krankenhaus → krank).',
-      ),
-    },
+    { n: '1', text: T('O composto leva o gênero da última parte.') },
+    { n: '2', text: T('Nome em {-chen} ou {-lein} é neutro.') },
+    { n: '3', text: T('{der Mensch}, {der Hirte}, {der Herr}, {der Name}: com {-n} ou {-en} fora do sujeito singular.') },
   ],
   notes: [
-    {
-      label: T('Dá um passo atrás'),
-      text: T(
-        'A construção composta é, na origem, uma receita de instrução. Onde o alemão diz Wenn Sie die Tür schließen, há uma maneira de falar contornando o artigo ausente. Quem aprende a desmontar o composto recupera a gramática sem decorar nada: Krankenhaus = Haus für Kranke.',
-      ),
-    },
-    {
-      label: T('Pouco a pouco'),
-      text: T(
-        'Uma estratégia de alto rendimento é o pareamento: Karte ↔ die Karte, die Karte ↔ maps, e o plural die Karten. Com três dados — artigo, singular e plural — o substantivo fica recuperável mesmo quando a memória falha.',
-      ),
-    },
+    { label: T('Herr no singular e no plural'), text: T('No singular, {Herr} ganha só {-n}: {den Herrn}. O plural é {die Herren} «os senhores». Um {e} faz a diferença.') },
   ],
   examples: [
-    {
-      text: 'Das Essen ist fertig.',
-      gloss: T('A comida está pronta (das = neutro, Essen = comer).'),
-    },
-    {
-      text: 'Die Armen essen später.',
-      gloss: T('Os pobres comem mais tarde (Arme = adjetivo nominalizado).'),
-    },
-    {
-      text: 'Er arbeitet in einem Krankenhaus.',
-      gloss: T('Ele trabalha num hospital (composto com Fugen-s).'),
-    },
-    {
-      text: 'Die Haustür war offen.',
-      gloss: T('A porta da casa estava aberta (composto sem Fugen-s).'),
-    },
-    {
-      text: 'Sie hält die Zweite im Kreuz.',
-      gloss: T('Ela segura a segunda nas mãos (numeral nominalizado).'),
-    },
-    {
-      text: 'Das Verstehen kam langsam.',
-      gloss: T('A compreensão veio devagar (verbo nominalizado).'),
-    },
-    {
-      text: 'Zum Frühstück gab es Brot.',
-      gloss: T('Houve pão no café da manhã (z um = zu dem, genitivo).'),
-    },
+    { text: 'Der HERR ist mein Hirte', gloss: T('O Senhor é o meu pastor.') },
+    { text: 'Der Mensch lebt nicht vom Brot allein', gloss: T('O ser humano não vive só de pão.') },
+    { text: 'Und Gott schuf den Menschen', gloss: T('E Deus criou o ser humano.') },
   ],
   tables: [
-    {
-      caption: T('Formas nominalizadas'),
-      head: ['Base', 'Nominalização', 'Gênero', 'Leitura'],
-      rows: [
-        ['infinitivo (essen)', 'das Essen', 'neutro', 'a comida, o ato de comer'],
-        ['infinitivo (frühstücken)', 'das Frühstück', 'neutro', 'o café da manhã'],
-        ['adjetivo (arm)', 'der Arme', 'masculino', 'o pobre'],
-        ['adjetivo (schön)', 'das Schönste', 'neutro', 'o mais belo, o melhor'],
-        ['numeral (die zweite)', 'die Zweite', 'feminino', 'a segunda, a outra pessoa'],
-        ['pronome (ich)', 'das Ich', 'neutro', 'o eu, o ego'],
-        ['verbo (verstehen)', 'das Verstehen', 'neutro', 'a compreensão'],
-      ],
-    },
-    {
-      caption: T('Fugen-s no composto'),
-      head: ['Composto', 'Análise', 'Fugen-s'],
-      rows: [
-        ['das Krankenhaus', 'Krank + en + Haus', 'presente'],
-        ['der Arbeitgeber', 'Arbeit + Geber', 'ausente'],
-        ['die Haustür', 'Haus + Tür', 'ausente'],
-        ['die Rucksackreise', 'Rucksack + Reise', 'ausente'],
-        ['die Schiffahrt', 'Schiff + Fahrt', 'fricativo /f/'],
-        ['der Arbeitnehmer', 'Arbeit + Nehmer', 'ausente'],
-        ['die Blumentopferdecke', 'Blume + Topf + Decke', 'presente, truncado'],
-        ['der Dreikäsehoch', 'drei + Käse + Hoch', 'presente, truncado'],
-      ],
-    },
+    { caption: T('Masculinos com -n'), head: [T('Papel'), T('ser humano'), T('pastor'), T('senhor')], rows: [[T('sujeito'), 'der Mensch', 'der Hirte', 'der Herr'], [T('objeto direto'), 'den Menschen', 'den Hirten', 'den Herrn'], [T('a quem (dativo)'), 'dem Menschen', 'dem Hirten', 'dem Herrn'], [T('de quem (genitivo)'), 'des Menschen', 'des Hirten', 'des Herrn'], ['plural', 'die Menschen', 'die Hirten', 'die Herren']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Que artigo leva {Tageszeit}, de {der Tag} + {die Zeit}?'), options: [T('die'), T('der'), T('das')], answer: 0, explanation: T('A última parte é {Zeit}, feminina, e ela decide.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com {Mensch}: «Gott liebt den ___» («Deus ama o ser humano»).'), answer: 'Menschen', hint: T('É objeto direto, e este masculino ganha uma terminação.'), explanation: T('{der Mensch} ganha {-en} em todas as formas, menos no sujeito singular.') },
+    { kind: 'choose', prompt: T('Por que {Mädchen} é neutro?'), options: [T('Porque termina em {-chen}'), T('Porque é um composto'), T('Porque está no plural')], answer: 0, explanation: T('O gênero segue a terminação, e não o sexo da pessoa.') },
+    { kind: 'match', prompt: T('Ligue a palavra às suas partes.'), pairs: [{ a: 'der Weinstock', b: 'der Wein + der Stock' }, { a: 'die Tageszeit', b: 'der Tag + die Zeit' }, { a: 'das Himmelreich', b: 'der Himmel + das Reich' }, { a: 'der Geburtstag', b: 'die Geburt + der Tag' }], answer: [0, 1, 2, 3], explanation: T('O artigo do composto é o da segunda parte.') },
   ],
 };

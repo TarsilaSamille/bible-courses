@@ -2,155 +2,60 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 4,
-  title: T('Los artículos indefinidos y kein'),
-  subtitle: T('ein, eine y kein'),
+  title: T('ein, eine y kein'),
+  subtitle: T('ein Mensch, eine Tür, kein Brot'),
   section: T('Los artículos'),
-  body: C(`El artículo indefinido alemán tiene una sola forma, ein, que se declina exactamente como el artículo definido. En nominativo concuerda en género: ein Mann, eine Frau, ein Kind. A partir de ahí, ein toma exactamente las mismas formas que der: einen (acusativo masculino), einem (dativo), einer (femenino en los casos oblicuos) y einem (neutro).
+  bibleRef: ['LUK.15.11', 'LUK.1.37', 'MRK.4.40'],
+  body: C(`«Un» y «una» son {ein} y {eine}. El masculino y el neutro usan {ein}: {ein Mann} «un hombre», {ein Kind} «un niño». El femenino usa {eine}: {eine Frau} «una mujer».
 
-Lo que no existe es una forma de plural: ein exige un sustantivo contable y singular, porque el sustantivo es quien lleva el plural. En una frase como Heute ist ein Gewitter, el lector deduce que se trata de una sola tormenta.
+## En el objeto directo
 
-El sistema de negación es una joya del alemán. Se niega con kein: Ich habe kein Buch. La forma kein no cambia de posición respecto al indefinido, pero cuando la negación recae sobre otra palabra (el sujeto, por ejemplo), el artículo indefinido desaparece por completo: Nicht ein Mensch hilft ihm = ningún ser humano le ayuda. Con nicht, por tanto, el indefinido solo sobrevive como cuantificador, nunca como simple artículo.
+Otra vez solo cambia el masculino: {Ich sehe einen Mann} «veo a un hombre». Pero {Ich sehe eine Frau}, {Ich sehe ein Kind}.
 
-Un cuidado: kein significa «ninguno» y ya contiene la negación, así que no se combina con nicht. Ich habe nicht kein Buch es incorrecto, salvo que la negación sea correctiva (Nicht ein einziger kam = ni uno siquiera vino).`),
+## No existe «unos»
+
+{ein} no tiene plural. «Tengo hijos» es {Ich habe Kinder}, sin artículo.
+
+## kein, la negación del nombre
+
+Para negar un nombre con {ein} o sin artículo se usa {kein} «ningún»: {Das ist kein Brot} «esto no es pan», {Ich habe keinen Bruder} «no tengo hermano». {kein} lleva las mismas terminaciones que {ein} y también tiene plural: {keine Kinder}.
+
+## nicht, para el resto
+
+{nicht} «no» niega el verbo, el adjetivo o el nombre con artículo definido: {Er kommt nicht} «él no viene», {Das ist nicht der Vater} «este no es el padre».`),
   vocab: [
-    V('ein', 'ein', 'un (masc./neut. nom.)'),
-    V('eine', 'ein', 'una (nom. fem.)'),
-    V('einen', 'ein', 'un (masc. acc.)'),
-    V('einem', 'ein', 'a un (dat. masc./neut.)'),
-    V('einer', 'ein', 'a una (dat./gen. fem.)'),
-    V('kein', 'kein', 'ningún (masc./neut. nom.)'),
-    V('keine', 'kein', 'ninguna (fem. y plural)'),
-    V('einen Baum', 'Baum', 'un árbol'),
-    V('eine Blume', 'Blume', 'una flor'),
-    V('ein Buch', 'Buch', 'un libro'),
-    V('kein Brot', 'Brot', 'ningún pan'),
-    V('keine Zeit', 'Zeit', 'ningún tiempo'),
-    V('ein wenig', 'wenig', 'un poco'),
-    V('ein Mensch', 'Mensch', 'un ser humano'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('¿Cuál es la forma correcta de «de una ciudad» en dativo?'),
-    options: [T('einer Stadt'), T('ein Stadt'), T('einem Stadt'), T('eines Stadt')],
-    answer: 0,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Completa la negación: Wir haben ___ Zeit.'),
-      answer: 'keine',
-      hint: T('Zeit es femenino y el sustantivo está en plural.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Completa el acusativo: Er hat ___ Hund (un perro).'),
-      answer: 'einen',
-      hint: T('Masculino acusativo: -en.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('¿Qué frase es correcta?'),
-      options: [
-        T('Ich habe nicht kein Brot.'),
-        T('Ich habe kein Brot.'),
-        T('Nicht ich habe kein Brot.'),
-        T('Ich habe nicht ein Brot.'),
-      ],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relaciona la forma con el caso.'),
-      pairs: [
-        { a: T('eines'), b: T('genitivo masculino') },
-        { a: T('einer'), b: T('genitivo femenino') },
-        { a: T('keine'), b: T('negativo plural') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('ein', 'ein', 'un'),
+    V('kein', 'kein', 'ningún'),
+    V('nicht', 'nicht', 'no'),
+    V('der Mann', 'Mann', 'hombre'),
+    V('die Frau', 'Frau', 'mujer'),
+    V('der Mensch', 'Mensch', 'ser humano'),
+    V('der Bruder', 'Bruder', 'hermano'),
+    V('das Brot', 'Brot', 'pan'),
+    V('das Ding', 'Ding', 'cosa'),
+    V('haben', 'haben', 'tener'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T('ein se declina como der, no como un sustantivo neutro: einen, einem, eines.'),
-    },
-    {
-      n: '2',
-      text: T(
-        'kein es la única forma de negación que se declina; en todo se comporta como ein, salvo que admite plural (keine Bücher).',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'kein niega solo una cantidad contable o una unidad; para una cualidad (no frío sino caliente) se usa nicht + adjetivo.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'nicht con el indefinido solo es legítimo en lectura correctiva o de contraste, normalmente reforzada por ni siquiera: Nicht einmal ein Wort sagte er.',
-      ),
-    },
+    { n: '1', text: T('{ein} en masculino y neutro, {eine} en femenino.') },
+    { n: '2', text: T('Objeto directo masculino: {einen}, {keinen}.') },
+    { n: '3', text: T('{kein} niega el nombre con {ein} o sin artículo; {nicht} niega el resto.') },
   ],
   notes: [
-    {
-      label: T('El artículo que desaparece'),
-      text: T(
-        'Cuando nicht niega un elemento ya determinado, el indefinido se retira sin dejar rastro gramatical: kein Freund hilft (ningún amigo ayuda) es posible, pero nicht ein Freund hilft solo significa «ni un amigo ayudó». La diferencia entre las dos frases es de alcance, no de corrección.',
-      ),
-    },
-    {
-      label: T('Vínculo bíblico'),
-      text: T(
-        'En Juan 1:3, Alle haben ihn nicht empfangen. El plural sin artículo ni pronombre funciona como sujeto, y el verbo plural revela que la negación abarca a personas, no una cosa. La construcción Alle ... nicht es el opuesto exacto de kein.',
-      ),
-    },
+    { label: T('Uno o ninguno'), text: T('{kein} es {ein} con una {k} delante. Si sabes la terminación de uno, sabes la del otro: {einen Weg}, {keinen Weg}.') },
   ],
   examples: [
-    { text: 'Ein Mann kommt.', gloss: T('Viene un hombre (nominativo masculino).') },
-    {
-      text: 'Ich sehe eine Blume.',
-      gloss: T('Veo una flor (ein → eine en el nominativo femenino).'),
-    },
-    { text: 'Er hat einen Freund.', gloss: T('Tiene un amigo (acusativo masculino: einen).') },
-    {
-      text: 'Sie spricht mit einem Arzt.',
-      gloss: T('Habla con un médico (mit exige dativo: einem).'),
-    },
-    { text: 'Ich habe kein Brot.', gloss: T('No tengo pan (kein en lugar de ein).') },
-    { text: 'Wir haben keine Zeit.', gloss: T('No tenemos tiempo (plural negativo: keine).') },
-    {
-      text: 'Nicht ein Mensch blieb.',
-      gloss: T('No quedó ni un solo ser humano (nicht + sin artículo).'),
-    },
+    { text: 'Ein Mensch hatte zwei Söhne.', gloss: T('Un hombre tenía dos hijos.') },
+    { text: 'Denn bei Gott ist kein Ding unmöglich.', gloss: T('Porque para Dios nada es imposible.') },
+    { text: 'Ich habe eine Mutter und einen Bruder.', gloss: T('Tengo madre y un hermano.') },
+    { text: 'Er hat kein Brot.', gloss: T('Él no tiene pan.') },
   ],
   tables: [
-    {
-      caption: T('ein, eine y kein en todos los casos'),
-      head: ['Caso', 'masc. sg.', 'fem. sg.', 'neut. sg.', 'plural'],
-      rows: [
-        ['Nominativo', 'ein Mann', 'eine Frau', 'ein Kind', 'keine Kinder'],
-        ['Acusativo', 'einen Mann', 'eine Frau', 'ein Kind', 'keine Kinder'],
-        ['Dativo', 'einem Mann', 'einer Frau', 'einem Kind', 'keinen Kindern'],
-        ['Genitivo', 'eines Mannes', 'einer Frau', 'eines Kindes', 'keiner Kinder'],
-      ],
-    },
-    {
-      caption: T('Negación con kein y con nicht'),
-      head: ['Alvo da negação', 'Forma usada', 'Exemplo', 'Leitura'],
-      rows: [
-        ['o substantivo', 'kein', 'Ich habe kein Brot.', 'não tenho pão'],
-        ['o adjetivo', 'kein', 'Das Wasser ist nicht kalt.', 'a água não é fria'],
-        [
-          'o sujeito inteiro',
-          'nicht + sem artículo',
-          'Nicht ein Mensch half ihm.',
-          'nenhum ser humano o ajudou',
-        ],
-        ['o verbo', 'nicht', 'Ich gehe nicht.', 'eu não vou'],
-        ['num substantivo plural', 'keine', 'Wir haben keine Zeit.', 'não temos tempo'],
-      ],
-    },
+    { caption: T('ein y kein'), head: [T('Papel'), 'Masc.', 'Fem.', T('Neutro'), 'Plural'], rows: [[T('sujeto'), 'ein, kein', 'eine, keine', 'ein, kein', 'keine'], [T('objeto directo'), 'einen, keinen', 'eine, keine', 'ein, kein', 'keine'], [T('a quién (dativo)'), 'einem, keinem', 'einer, keiner', 'einem, keinem', 'keinen'], [T('de quién (genitivo)'), 'eines, keines', 'einer, keiner', 'eines, keines', 'keiner']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('«Esto no es pan» es:'), options: [T('Das ist keine Brot.'), T('Das ist kein Brot.'), T('Das ist keinen Brot.')], answer: 1, explanation: T('{Brot} es neutro, y el neutro usa {kein} sin terminación.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Completa con «un»: «Ich habe ___ Bruder» («Tengo un hermano»).'), answer: 'einen', hint: T('{Bruder} es masculino y objeto directo.'), explanation: T('En el objeto directo masculino, {ein} gana {-en}.') },
+    { kind: 'choose', prompt: T('¿Cómo se dice «él no viene»?'), options: [T('Er kommt kein.'), T('Er kommt nicht.'), T('Er kein kommt.')], answer: 1, explanation: T('Aquí se niega el verbo, y para eso sirve {nicht}.') },
+    { kind: 'match', prompt: T('Une el alemán con su sentido.'), pairs: [{ a: 'ein Kind', b: T('un niño') }, { a: 'kein Kind', b: T('ningún niño') }, { a: 'das Kind', b: T('el niño') }, { a: 'Kinder', b: T('niños') }], answer: [0, 1, 2, 3], explanation: T('El artículo definido señala a alguien conocido, {ein} presenta a alguien nuevo, {kein} niega.') },
   ],
 };

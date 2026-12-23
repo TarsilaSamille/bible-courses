@@ -3,163 +3,62 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 2,
   title: T('A ortografia'),
-  subtitle: T('Maiúsculas, hífen e vírgula'),
-  section: T('Fundamentos'),
-  body: C(`Na escrita alemã, a maiúscula tem função gramatical e não decorativa. Levam maiúscula: todos os substantivos (der Mann, die Stadt), os pronomes pessoais e possessivos (ich, du, mein, dein), os demonstrativos que funcionam como artigo (dieser, jede, welcher), o pronome de tratamento Sie e o artigo definido quando substitui o substantivo (der Mann → Der ist mein Freund). Também levam maiúscula os nomes próprios, as nacionalidades (der Deutsche, ein Österreicher) e os substantivos derivados de adjetivos (das Gute, das Schönste).
+  subtitle: T('das Himmelreich, groß, dass'),
+  section: T('Primeiros passos'),
+  bibleRef: ['JHN.20.28', 'MAT.5.3', 'JHN.3.16'],
+  body: C(`Três hábitos da escrita alemã saltam aos olhos: maiúsculas, palavras longas e a letra {ß}.
 
-O hífen une os componentes de um composto quando se quer preservar a leitura dos elementos: heute-morgen, blau-weiß, Sowohl-als-auch. Fora desse uso, o composto escreve-se unido: Krankenhaus, Arbeitgeber.
+## Todo substantivo com maiúscula
 
-A vírgula tem uma função precisa: separa o verbo conjugado do sujeito quando ambos abrem a oração, separa elementos coordenados, isola apostos e marca o início de uma oração subordinada. Aqui, a oração principal é Die Liebe ist lang, e a subordinada aparece depois: Die Liebe ist lang, weil sie ewig bleibt. A ordem dos dois verbos já basta para mostrar onde começa a subordinada.
+O nome de pessoa, coisa ou ideia leva maiúscula em qualquer lugar da frase: {das Haus} «a casa», {der Glaube} «a fé». Isso ajuda a leitura: a maiúscula mostra onde estão os nomes. {ich} «eu» fica minúsculo no meio da frase.
 
-Por fim, há um sinal que os alemães raramente omitem: os dois pontos antes de uma citação ou enumeração. E os pontos de interrogação e exclamação são obrigatórios, sem ponto final em nenhum dos dois casos.`),
+## Palavras que se juntam
+
+O alemão une palavras sem espaço: {Himmel} «céu» + {Reich} «reino» dá {Himmelreich} «reino dos céus». Leia de trás para a frente: a última parte diz o que a coisa é.
+
+## ß ou ss
+
+Depois de vogal longa ou dupla usa-se {ß}: {groß} «grande», {heiß} «quente». Depois de vogal curta usa-se {ss}: {der Fluss} «o rio», {dass} «que».
+
+## A grafia da Bíblia de Lutero
+
+Os versículos deste curso vêm da edição de 1912, com grafia antiga. Ali se lê {daß}, {muß}, {laßt}; hoje se escreve {dass}, {muss}, {lasst}. O som é o mesmo.
+
+## A vírgula
+
+A vírgula separa a oração que depende de outra: {Ich weiß, dass er kommt} «sei que ele vem».`),
   vocab: [
-    V('der Mann', 'Mann', 'o homem'),
-    V('die Stadt', 'Stadt', 'a cidade'),
-    V('das Kind', 'Kind', 'a criança'),
-    V('mein', 'mein', 'meu, meu'),
-    V('Sie', 'Sie', 'você (formal); ela (pronome)'),
-    V('das Gute', 'gut', 'o bem, o que é bom'),
-    V('ein Österreicher', 'Österreicher', 'um austríaco'),
-    V('der Punkt', 'Punkt', 'o ponto final'),
-    V('das Komma', 'Komma', 'a vírgula'),
-    V('der Doppelpunkt', 'Doppelpunkt', 'os dois pontos'),
-    V('das Ausrufezeichen', 'Ausrufezeichen', 'o ponto de exclamação'),
-    V('das Fragezeichen', 'Fragezeichen', 'o ponto de interrogação'),
-    V('der Bindestrich', 'Bindestrich', 'o hífen'),
-    V('heute-morgen', 'heute', 'hoje de manhã'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Qual palavra está escrita corretamente?'),
-    options: [T('das gute'), T('das Gute'), T('der gute'), T('die gute')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Qual pronome recebe maiúscula em todo o texto: sie ou ___?'),
-      answer: 'Sie',
-      hint: T('É a forma de tratamento polido.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Onde a vírgula é obrigatória?'),
-      options: [
-        T('Wir kommen heute.'),
-        T('Heute, wir kommen nicht.'),
-        T('Weil wir kommen, freuen wir uns.'),
-        T('Dass er kommt, ist gut.'),
-      ],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relacione o substantivo à forma escrita.'),
-      pairs: [
-        { a: T('pessoa que ama'), b: T('die Liebe') },
-        { a: T('sinal de pontuação'), b: T('das Ausrufezeichen') },
-        { a: T('uma confederação suíça'), b: T('die Schweiz') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
-    {
-      kind: 'fill',
-      prompt: T('Ponha os dois pontos antes da citação: Er sagte ___ Ich komme.'),
-      answer: ':',
-      hint: T('Sinal de dois pontos em alemão.'),
-    },
+    V('das Haus', 'Haus', 'casa'),
+    V('der Glaube', 'Glaube', 'fé'),
+    V('der Himmel', 'Himmel', 'céu'),
+    V('das Himmelreich', 'Himmelreich', 'reino dos céus'),
+    V('der Weinstock', 'Weinstock', 'videira'),
+    V('das Abendmahl', 'Abendmahl', 'ceia, Santa Ceia'),
+    V('der Handschuh', 'Handschuh', 'luva'),
+    V('der Fluss', 'Fluss', 'rio'),
+    V('groß', 'groß', 'grande'),
+    V('dass', 'dass', 'que'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Todo substantivo leva maiúscula, inclusive os nomes dos dias, meses, idiomas e países: der Montag, der Januar, der Deutsch.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'O pronome Sie é a única forma que se escreve com maiúscula em todo o texto; sie minúsculo é o pronome feminino "ela".',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'A vírgula separa o sujeito do verbo quando o sujeito é retomado como elemento inicial: Liebe ist blind; Die Liebe ist blind. Não se escreve vírgula quando o sujeito vem depois do verbo.',
-      ),
-    },
-    {
-      n: '4',
-      text: T('O ponto e vírgula é raro em alemão; prefira vírgula, ponto final ou período.'),
-    },
+    { n: '1', text: T('Substantivo leva maiúscula em qualquer lugar da frase.') },
+    { n: '2', text: T('{ß} depois de vogal longa ou dupla; {ss} depois de vogal curta.') },
+    { n: '3', text: T('Onde a Bíblia de 1912 traz {daß}, hoje se escreve {dass}.') },
   ],
   notes: [
-    {
-      label: T('Maiúscula do substantivo'),
-      text: T(
-        'Nas línguas germânicas antigas a regra era contrária: o acento estava na última palavra, não no substantivo. Foram os impressores do século XV que fixaram a maiúscula no substantivo, e o uso posterior apenas manteve o costume.',
-      ),
-    },
-    {
-      label: T('Vírgula antes do substantivo'),
-      text: T(
-        'A sintaxe alemã evita a aposição sem marca. Onde o português escribiria João, o irmão de Maria, o alemão prefere uma oração de relativo: Johann, der Bruder Mariens. A pausa antes do substantivo é a marca dessa oração.',
-      ),
-    },
+    { label: T('HERR em maiúsculas'), text: T('{Herr} é «senhor». Na Bíblia de Lutero, {HERR} todo em maiúsculas marca «o Senhor», e no Antigo Testamento corresponde ao nome de Deus. Sem teclado alemão, escreve-se {ae}, {oe}, {ue} e {ss} no lugar de {ä}, {ö}, {ü} e {ß}.') },
   ],
   examples: [
-    {
-      text: 'Der Mann liest die Zeitung.',
-      gloss: T('O homem lê o jornal (três substantivos com maiúscula).'),
-    },
-    { text: 'Sie kommt heute nicht.', gloss: T('Ela não vem hoje (Sie = ela).') },
-    {
-      text: 'Sie kommen bitte herein.',
-      gloss: T('Por favor, entrem (Sie = você, tratamento formal).'),
-    },
-    {
-      text: 'Das Gute ist noch nicht geschehen.',
-      gloss: T('O bem ainda não aconteceu (adjetivo substantivado).'),
-    },
-    {
-      text: 'Ich bleibe, weil es regnet.',
-      gloss: T('Eu fico, porque está chovendo (vírgula antes de weil).'),
-    },
-    {
-      text: 'Johann, der Bruder Mariens, kam.',
-      gloss: T('João, o irmão de Maria, veio (aposto isolado por duas vírgulas).'),
-    },
+    { text: 'Mein HERR und mein Gott!', gloss: T('Meu Senhor e meu Deus!') },
+    { text: 'daß er seinen eingeborenen Sohn gab', gloss: T('Que ele deu o seu Filho unigênito.') },
+    { text: 'Ich weiß, dass das Haus groß ist.', gloss: T('Sei que a casa é grande.') },
   ],
   tables: [
-    {
-      caption: T('O que leva maiúscula'),
-      head: ['Categoria', 'Exemplos', 'Motivo'],
-      rows: [
-        ['Substantivos', 'der Baum, die Liebe, das Glück', 'regra geral: todo substantivo'],
-        ['Pronomes', 'Ich, du, er, Sie', 'pronomes pessoais'],
-        ['Pronomes possessivos', 'mein, dein, sein, ihr', 'sempre maiúsculos'],
-        ['Pronome de tratamento', 'Sie kommen bitte herein', 'forma polida de você'],
-        ['Artigo no lugar do substantivo', 'Der ist mein Lehrer.', 'substitui der Mann'],
-        ['Substantivo de adjetivo', 'das Gute, das Bessere, das Schönste', 'substantivado'],
-        [
-          'Nomes próprios e nacionalidades',
-          'Österreich, der Deutsche, die Schweiz',
-          'nomes geográficos e de povos',
-        ],
-        ['Início de frase', 'Heute ist schönes Wetter.', 'posição inicial'],
-      ],
-    },
-    {
-      caption: T('A vírgula nos dois papéis'),
-      head: ['Função', 'Exemplo', 'Porquê'],
-      rows: [
-        ['separa sujeito e verbo', 'Heute, 12. März, fährt der Zug ab.', 'sujeito abre a oração'],
-        ['marca a subordinada', 'Ich bleibe, weil es regnet.', 'weil + verbo no fim'],
-        ['separa coordenadas', 'Er kam, er sah, er Sieg.', 'três verbos paralelos'],
-        ['isola o aposto', 'Herr Müller, der Chef, kommt.', 'substantivo explicativo'],
-        ['não se usa', 'Er sieht, dass wir kommen.', 'dentro da subordinada'],
-        ['não se usa', 'Ich habe, glaube ich, recht.', 'nunca antes do verbo que fecha a oração'],
-      ],
-    },
+    { caption: T('Grafia de 1912 e grafia atual'), head: [T('Bíblia de 1912'), T('Hoje'), T('Sentido')], rows: [['daß', 'dass', T('que')], ['muß', 'muss', T('deve')], ['laßt', 'lasst', T('deixai')], ['groß', 'groß', T('grande')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Qual frase está escrita corretamente?'), options: [T('Das licht ist im haus.'), T('Das Licht Ist im Haus.'), T('Das Licht ist im Haus.')], answer: 2, explanation: T('{Licht} e {Haus} são substantivos e levam maiúscula; {ist} é verbo e não leva.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete na grafia de hoje: «Ich weiß, ___ er kommt» («sei que ele vem»).'), answer: 'dass', hint: T('Na Bíblia de 1912 é {daß}.'), explanation: T('A vogal é curta, então hoje se escreve {ss}.') },
+    { kind: 'choose', prompt: T('Qual destas grafias continua correta hoje?'), options: [T('muß'), T('Fluß'), T('groß')], answer: 2, explanation: T('Em {groß} a vogal é longa e o {ß} fica. As outras têm vogal curta: {muss}, {Fluss}.') },
+    { kind: 'match', prompt: T('Ligue a palavra composta ao sentido.'), pairs: [{ a: 'Himmelreich', b: T('reino dos céus') }, { a: 'Weinstock', b: T('videira') }, { a: 'Abendmahl', b: T('ceia') }, { a: 'Handschuh', b: T('luva') }], answer: [0, 1, 2, 3], explanation: T('{Handschuh} é «sapato da mão»: {Hand} «mão» + {Schuh} «sapato». A última parte é a base.') },
   ],
 };

@@ -2,155 +2,54 @@ import { C, T, V } from '../shared.mts';
 
 export default {
   id: 9,
-  title: T('The cases'),
-  subtitle: T('wer, wen, wem, wessen'),
-  section: T('Cases'),
-  body: C(`Case is the inflection German inherited from Latin and kept in functional form. Each case answers a question, and the questions are the same for every noun, which makes the system transparent despite its complexity.
+  title: T('What the cases are for'),
+  subtitle: T('wer? wen? wem? wessen?'),
+  section: T('The cases'),
+  bibleRef: ['LUK.1.32', 'JHN.3.16'],
+  body: C(`A case is the form the article takes to show the role of the noun in the sentence. German has four.
 
-The nominative answers: who or what performs the action? The accusative answers: who or what receives the action? The dative answers: to whom or for whom? The genitive answers: of whom or of what?
+## One sentence with all four
 
-The interrogative pronouns show the system clearly: wer has only a nominative form (Wer kommt?), while the others appear in three cases — wen (masculine and neuter, accusative), wem (dative) and wessen (genitive). For the neuter the system offers was in all cases, because the gender distinction disappears: Was kommt? Was suchst du? Wem gibst du das Buch? Wessen Buch ist das?
+{Der Vater gibt dem Sohn das Brot des Bruders}: "the father gives the son the brother's bread". Who gives? {der Vater}, nominative. What does he give? {das Brot}, accusative. To whom? {dem Sohn}, dative. Whose bread is it? {des Bruders}, genitive.
 
-The relative demonstrative repeats exactly the same pattern: der, die, das, with wessen → dessen, dative → dem, accusative → den. Once these four cases are understood, the whole declension of chapter 3 and of the syntax section is automatically solved.
+## The questions
 
-The practical consequence matters: case information is never carried by word order but by the ending. That is why the sentences Die Kinder kommen and Ich sehe die Kinder have the same word die but opposite functions; what disambiguates them is the conjugated verb, the element that occupies the second position.`),
+Each case answers a question, much like English "who, whom, whose": {wer?} "who?" asks for the nominative; {wen?} "whom?" for the accusative; {wem?} "to whom?" for the dative; {wessen?} "whose?" for the genitive. For things, {was?} "what?" serves both nominative and accusative.
+
+## The order is freer
+
+Since the article shows the role, the sentence can begin with another element: {Dem Sohn gibt der Vater das Brot}. The one who gives is still the father. In English a change of order can change the meaning; in German, look at the article first.`),
   vocab: [
-    V('wer', 'wer', 'who (nom.)'),
-    V('wen', 'wer', 'who (acc. masc./neut.)'),
-    V('wem', 'wer', 'to whom (dat.)'),
-    V('wessen', 'wer', 'of whom (gen.)'),
-    V('was', 'was', 'what (all cases)'),
-    V('der Nominativ', 'Nominativ', 'the nominative case'),
-    V('der Akkusativ', 'Akkusativ', 'the accusative case'),
-    V('der Dativ', 'Dativ', 'the dative case'),
-    V('der Genitiv', 'Genitiv', 'the genitive case'),
-    V('das Pronomen', 'Pronomen', 'the pronoun'),
-    V('das Subjekt', 'Subjekt', 'the subject'),
-    V('das Objekt', 'Objekt', 'the object'),
-    V('die Form', 'Form', 'the form (grammatical)'),
-    V('der Satz', 'Satz', 'the sentence'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In "Ich sehe die Frau", which case is die?'),
-    options: [T('Nominative'), T('Accusative'), T('Dative'), T('Genitive')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the question: ___ suchst du? (who, acc.)'),
-      answer: 'Wen',
-      hint: T('Accusative of wer.'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete the question: ___ Buch ist das? (whose)'),
-      answer: 'Wessen',
-      hint: T('Genitive of wer.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('In "Der Schlüssel steckt im Schloss", which case is Schlüssel?'),
-      options: [T('nominative'), T('dative'), T('genitive'), T('it is a named case')],
-      answer: 1,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the pronoun to the case.'),
-      pairs: [
-        { a: T('wem'), b: T('dative') },
-        { a: T('wessen'), b: T('genitive') },
-        { a: T('wer'), b: T('nominative') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('wer', 'wer', 'who'),
+    V('wen', 'wer', 'whom'),
+    V('wem', 'wer', 'to whom'),
+    V('wessen', 'wer', 'whose'),
+    V('was', 'was', 'what'),
+    V('geben', 'geben', 'to give'),
+    V('der Stuhl', 'Stuhl', 'chair; throne (1912 Bible)'),
+    V('die Welt', 'Welt', 'world'),
+    V('suchen', 'suchen', 'to look for'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'Nominative and accusative have identical forms in the feminine and in the plural, so only word order reveals the difference: Der Mann sieht die Frau / Die Frau sieht den Mann.',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'Dative and genitive are easily identified by the ending: -m in the dative and -s in the genitive of article and noun.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'The case of a noun depends on its function, not on its meaning: Der Schlüssel ist im Schloss (nominative subject), but Der Schlüssel steckt im Schloss (dative of place).',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'In questions the conjugated verb stands first and the interrogative pronoun may follow at once: Wer kommt heute? Wem gibst du es?',
-      ),
-    },
+    { n: '1', text: T('Nominative: {wer?} Accusative: {wen?} Dative: {wem?} Genitive: {wessen?}') },
+    { n: '2', text: T('The case shows mainly in the article.') },
+    { n: '3', text: T('The order may change; the article says who does what.') },
   ],
   notes: [
-    {
-      label: T('One case, one question'),
-      text: T(
-        'The method that teaches the whole declension without memorising a single noun is the fixed question. Faced with any noun, always ask: who does it? (nom.) to whom? (dat.) of whom? (gen.) The question returns the case, and the case returns the form. Replace the noun with wen, wem, wessen and the exercise becomes purely mechanical.',
-      ),
-    },
-    {
-      label: T('Bible link'),
-      text: T(
-        'In John 1:1, Im Anfang war das Wort. The question "who was?" returns das (neuter nominative); the question "what was it?" returns the same. The verse is an identification sentence, and the nominative is the case of identification.',
-      ),
-    },
+    { label: T('A clue in the letters'), text: T('{wer}, {wen}, {wem} end like the masculine article: {der}, {den}, {dem}. The question already carries the letter of the answer: {Wem?} {Dem Sohn}.') },
   ],
   examples: [
-    { text: 'Wer kommt?', gloss: T('Who is coming? (wer = nominative).') },
-    {
-      text: 'Wem gibst du das Buch?',
-      gloss: T('To whom are you giving the book? (wem = dative).'),
-    },
-    { text: 'Wessen Name ist das?', gloss: T('Whose name is that? (wessen = genitive).') },
-    { text: 'Wen suchst du?', gloss: T('Who are you looking for? (wen = accusative).') },
-    {
-      text: 'Der Mann sieht die Frau.',
-      gloss: T('The man sees the woman (der = nom., die = acc.).'),
-    },
-    {
-      text: 'Die Frau sieht den Mann.',
-      gloss: T('The woman sees the man (the same form die, another function).'),
-    },
-    {
-      text: 'Das Buch liegt auf dem Tisch.',
-      gloss: T('The book lies on the table (dem = dative of place).'),
-    },
-    {
-      text: 'Die Mutter des Kindes wartet.',
-      gloss: T('The mother of the child is waiting (two genitives).'),
-    },
+    { text: 'und Gott der HERR wird ihm den Stuhl seines Vaters David geben', gloss: T('And God the Lord will give him the throne of his father David.') },
+    { text: 'Also hat Gott die Welt geliebt', gloss: T('Thus God loved the world.') },
+    { text: 'Der Mutter gibt das Kind ein Brot.', gloss: T('To the mother the child gives a loaf.') },
   ],
   tables: [
-    {
-      caption: T('The four cases and their questions'),
-      head: ['Caso', 'Pergunta', 'Função', 'Sinal no artigo (masc. sg.)'],
-      rows: [
-        ['Nominativo', 'quem faz?', 'sujeito', 'der'],
-        ['Acusativo', 'em quem age?', 'objeto direto, direção', 'den'],
-        ['Dativo', 'a quem?', 'destinatário, beneficiário', 'dem'],
-        ['Genitivo', 'de quem?', 'posse, origem, medida', 'des'],
-      ],
-    },
-    {
-      caption: T('Interrogative pronouns by case'),
-      head: ['Caso', 'masc.', 'fem.', 'neut.', 'plural'],
-      rows: [
-        ['Nominativo', 'wer', 'wer', 'was', 'was'],
-        ['Acusativo', 'wen', 'wen', 'was', 'was'],
-        ['Dativo', 'wem', 'wem', 'wem', 'wem'],
-        ['Genitivo', 'wessen', 'wessen', 'wessen', 'wessen'],
-      ],
-    },
+    { caption: T('The four cases'), head: [T('Case'), T('Question'), 'Masc.', T('Role')], rows: [[T('nominative'), 'wer?', 'der Vater', T('who acts')], [T('accusative'), 'wen?', 'den Vater', T('who receives the action')], [T('dative'), 'wem?', 'dem Vater', T('to whom')], [T('genitive'), 'wessen?', 'des Vaters', T('whose')]] },
+  ],
+  exercise: { kind: 'choose', prompt: T('In "Dem Sohn gibt der Vater das Brot", who gives?'), options: [T('the father'), T('the son'), T('the bread')], answer: 0, explanation: T('{der Vater} is nominative. {dem Sohn} is dative: the son receives.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Ask the question for {den Vater}: "___ suchst du?" ("Whom are you looking for?").'), answer: 'Wen', hint: T('It has the same last letter as the article {den}.'), explanation: T('The one being looked for is the direct object, accusative.') },
+    { kind: 'choose', prompt: T('In {das Haus des Vaters} "the father\'s house", which case is {des Vaters}?'), options: [T('genitive'), T('dative'), T('accusative')], answer: 0, explanation: T('It says whose house it is and answers {wessen?}.') },
+    { kind: 'match', prompt: T('Match the question with the case.'), pairs: [{ a: 'wer?', b: T('nominative') }, { a: 'wen?', b: T('accusative') }, { a: 'wem?', b: T('dative') }, { a: 'wessen?', b: T('genitive') }], answer: [0, 1, 2, 3], explanation: T('Asking the right question is a good way to find the case.') },
   ],
 };

@@ -3,161 +3,64 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 11,
   title: T('The accusative'),
-  subtitle: T('direct object and direction'),
-  section: T('Cases'),
-  body: C(`The accusative marks what the action of the verb reaches directly: the object, the affected person, the destination. Ich sehe den Mann, Ich schreibe ein Buch, Sie kaufen ein Haus. In all these cases the accusative answers the question on whom or on what the action falls.
+  subtitle: T('den Weg, mich, durch, für, ohne'),
+  section: T('The cases'),
+  bibleRef: ['JHN.14.6', 'JHN.10.27', 'ROM.8.31'],
+  body: C(`The accusative marks who or what receives the action. In the article only the masculine changes: {Ich kenne den Weg} "I know the way".
 
-The same case covers direction. Verbs of motion require the accusative not for the starting point but for the destination: Ich gehe in die Stadt, Wir fahren nach Berlin, Er läuft über die Brücke. Note the difference from Portuguese: Ich gehe in die Stadt is the destination; in der Stadt is the place, and therefore the dative.
+## The pronouns
 
-There is also an affected-person use that is peculiar to German: when harm falls on someone, the accusative marks the victim. Er friert sich die Hände, Ich wasche mir die Haare, Er hat sich das Bein gebrochen. These are constructions with a dative reflexive pronoun and an accusative object, and the sense is "to do something to oneself".
+{mich} "me", {dich} "you", {ihn} "him", {sie} "her", {es} for the neuter, {uns} "us", {euch} "you" to several people, {sie} "them". {Ich kenne sie} "I know them".
 
-Verbs with two accusatives are rarer, but frequent in written register: Ich schenke dir ein Buch, Er zeigt mir die Tür, Gott gab ihm ein Gesetz. The standard German order puts the recipient (dative) before the thing; when both are accusative, the order is marked by the case of the pronoun.
+## Five prepositions
 
-The accusative prepositions are fixed and only these: durch (through), für (for), gegen (against), ohne (without), um (around), bis (until), entlang (along). With them the case is guaranteed and not negotiable: durch den Wald, für dich, gegen meinen Willen, ohne Zweifel, um die Ecke, bis morgen, den Fluss entlang.`),
+{durch} "through", {für} "for", {gegen} "against", {ohne} "without" and {um} "around" take the accusative: {durch den Fluss} "through the river", {für mich} "for me", {ohne ihn} "without him".
+
+## Time and measure
+
+Duration and frequency are also in the accusative: {den ganzen Tag} "the whole day", {jeden Morgen} "every morning".
+
+## es gibt
+
+"There is" and "there are" are both {es gibt}, always singular, with the accusative: {Es gibt einen Weg} "there is a way".
+
+## Where to
+
+With {in} and {auf} the accusative shows destination: {Er geht in den Garten} "he goes into the garden". This contrast returns in the lesson on prepositions.`),
   vocab: [
-    V('der Akkusativ', 'Akkusativ', 'the accusative case'),
-    V('sehen', 'sehen', 'to see (accusative)'),
-    V('schreiben', 'schreiben', 'to write'),
-    V('kaufen', 'kaufen', 'to buy'),
-    V('brauchen', 'brauchen', 'to need'),
-    V('schenken', 'schenken', 'to give as a gift'),
-    V('zeigen', 'zeigen', 'to show'),
-    V('durch', 'durch', 'through (accusative prep.)'),
-    V('für', 'für', 'for (accusative prep.)'),
-    V('gegen', 'gegen', 'against (accusative prep.)'),
-    V('ohne', 'ohne', 'without (accusative prep.)'),
-    V('um', 'um', 'around (accusative prep.)'),
-    V('entlang', 'entlang', 'along (accusative prep.)'),
-    V('sich waschen', 'waschen', 'to wash oneself'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('In "Ich gehe in die Stadt", which case is die?'),
-    options: [T('nominative'), T('accusative'), T('dative'), T('genitive')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete the preposition: Ich gehe ___ Garten spazieren.'),
-      answer: 'im',
-      hint: T('in + dem = in the garden (destination).'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete the accusative: Ich brauche ___ (the book).'),
-      answer: 'das Buch',
-      hint: T('The neuter does not change in the accusative.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Which preposition requires the accusative?'),
-      options: [T('mit'), T('von'), T('durch'), T('bei')],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Match the preposition to the case.'),
-      pairs: [
-        { a: T('ohne'), b: T('accusative') },
-        { a: T('für'), b: T('accusative') },
-        { a: T('mit'), b: T('dative') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('kennen', 'kennen', 'to know, be acquainted with'),
+    V('durch', 'durch', 'through, by'),
+    V('für', 'für', 'for'),
+    V('gegen', 'gegen', 'against'),
+    V('ohne', 'ohne', 'without'),
+    V('um', 'um', 'around'),
+    V('niemand', 'niemand', 'no one'),
+    V('jeder', 'jeder', 'every, each'),
+    V('der Morgen', 'Morgen', 'morning'),
+    V('der Garten', 'Garten', 'garden'),
+    V('es gibt', 'geben', 'there is, there are'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'The destination of a verb of motion is marked by an accusative preposition (in, an, auf, über) or by a bare noun (nach Berlin, zu Hause).',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'The affected-person construction always has a dative reflexive: sich, mir, dir, ihm, ihr, uns, euch, ihnen — never mich in the dative.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'With two accusatives the first is usually the pronoun and keeps the pronominal order: Ich gebe ihm das Buch, Ich gebe es ihm.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Bare proper nouns tend to the accusative, especially in time constructions: letzten Montag, nächsten Sommer, letzten Sonntag.',
-      ),
-    },
+    { n: '1', text: T('{durch}, {für}, {gegen}, {ohne}, {um} take the accusative.') },
+    { n: '2', text: T('Pronouns: {mich}, {dich}, {ihn}, {sie}, {es}, {uns}, {euch}, {sie}.') },
+    { n: '3', text: T('{es gibt} + accusative works for one thing or many.') },
   ],
   notes: [
-    {
-      label: T('Wo or wohin'),
-      text: T(
-        'The question wo? (where?) asks for the dative; the question wohin? (where to?) asks for the accusative. Ich bin in der Schule (dative, place) and Ich gehe in die Schule (accusative, destination) use the same noun with different articles. It is the question, not the preposition, that decides the case — and that is why wo and wohin are the best key to the whole preposition section.',
-      ),
-    },
-    {
-      label: T('Bible link'),
-      text: T(
-        'In John 3:16, denn Gott hat seinen Sohn gegeben (dative), dass die Welt gerettet werde (purpose). The verb to give shows the pattern we have just seen: the recipient stays in the dative and the thing given in the accusative.',
-      ),
-    },
+    { label: T('denn durch mich'), text: T('In John 14:6 {denn} means "except". Today one would say {außer durch mich}. The more common {denn} means "for, because". In Romans 8:31 {wider} is today\'s {gegen}, and {mag} means "can".') },
   ],
   examples: [
-    { text: 'Ich sehe den Mann.', gloss: T('I see the man (direct object).') },
-    {
-      text: 'Wir fahren nach Berlin.',
-      gloss: T('We are going to Berlin (destination without article).'),
-    },
-    {
-      text: 'Er läuft über die Brücke.',
-      gloss: T('He runs across the bridge (über = accusative, motion).'),
-    },
-    { text: 'Ich bin in der Schule.', gloss: T('I am at school (in + dative = place).') },
-    {
-      text: 'Ich gehe in die Schule.',
-      gloss: T('I am going to school (in + accusative = destination).'),
-    },
-    { text: 'Er friert sich die Hände.', gloss: T('He freezes his own hands (affected).') },
-    { text: 'Ich schenke ihr ein Buch.', gloss: T('I give her a book as a gift.') },
-    {
-      text: 'Ohne Zweifel ist das richtig.',
-      gloss: T('Without doubt this is right (ohne + accusative).'),
-    },
+    { text: 'niemand kommt zum Vater denn durch mich', gloss: T('No one comes to the Father except through me.') },
+    { text: 'und ich kenne sie', gloss: T('And I know them.') },
+    { text: 'Ist Gott für uns, wer mag wider uns sein?', gloss: T('If God is for us, who can be against us?') },
+    { text: 'Es gibt einen Garten hinter dem Haus.', gloss: T('There is a garden behind the house.') },
   ],
   tables: [
-    {
-      caption: T('Uses of the accusative'),
-      head: ['Uso', 'Estrutura', 'Exemplo', 'Pergunta'],
-      rows: [
-        ['objeto direto', 'verbo + N', 'Ich sehe den Mann.', 'em quem?'],
-        ['destino', 'verbo de movimento + N', 'Wir fahren nach Berlin.', 'para onde?'],
-        ['pessoa afetada', 'reflexivo dativo + N', 'Er friert sich die Hände.', 'a quem acontece?'],
-        ['com complemento de direção', 'um + N', 'Er bog um die Ecke.', 'em torno de quê?'],
-        ['com duração', 'por + N', 'Zwei Wochen lang.', 'por quanto tempo?'],
-        [
-          'com dois acusativos',
-          'verbo + pronome + N',
-          'Ich schenke dir ein Buch.',
-          'a quem o quê?',
-        ],
-      ],
-    },
-    {
-      caption: T('Accusative prepositions'),
-      head: ['Preposição', 'Significado', 'Exemplo'],
-      rows: [
-        ['durch', 'através de', 'durch den Wald gehen'],
-        ['für', 'para, por', 'für dich, für zwei Wochen'],
-        ['gegen', 'contra', 'gegen meinen Willen'],
-        ['ohne', 'sem', 'ohne Zweifel, ohne Geld'],
-        ['um', 'em torno de, para (mudar)', 'um die Ecke, um neun Uhr'],
-        ['bis', 'até', 'bis morgen, bis Leipzig'],
-        ['entlang', 'ao longo de', 'den Fluss entlang'],
-      ],
-    },
+    { caption: T('Accusative pronouns'), head: [T('Subject'), T('Accusative'), T('With für')], rows: [['ich', 'mich', 'für mich'], ['du', 'dich', 'für dich'], ['er', 'ihn', 'für ihn'], [T('sie (she)'), 'sie', 'für sie'], ['es', 'es', 'für es'], ['wir', 'uns', 'für uns'], ['ihr', 'euch', 'für euch'], [T('sie (they)'), 'sie', 'für sie']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Fill in: "Er geht durch ___ Garten" ("He walks through the garden").'), options: [T('der'), T('dem'), T('den')], answer: 2, explanation: T('{durch} takes the accusative, and {Garten} is masculine.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Fill in the pronoun: "Gott ist für ___" ("God is for us").'), answer: 'uns', hint: T('Accusative of {wir}.'), explanation: T('{für} takes the accusative, and the accusative of {wir} is {uns}.') },
+    { kind: 'choose', prompt: T('"There is a way" is:'), options: [T('Es gibt ein Weg.'), T('Es gibt einem Weg.'), T('Es gibt einen Weg.')], answer: 2, explanation: T('After {es gibt} comes the accusative; {Weg} is masculine.') },
+    { kind: 'match', prompt: T('Match the subject with its accusative pronoun.'), pairs: [{ a: 'ich', b: 'mich' }, { a: 'du', b: 'dich' }, { a: 'er', b: 'ihn' }, { a: 'wir', b: 'uns' }], answer: [0, 1, 2, 3], explanation: T('{ihn} has the {n} of the article {den}.') },
   ],
 };

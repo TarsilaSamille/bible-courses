@@ -1,0 +1,997 @@
+# O acusativo | The accusative | El acusativo
+~ den Weg, mich, durch, für, ohne
+@ casos
+% JHN.14.6, JHN.10.27, ROM.8.31
+<pt
+O acusativo marca quem ou o que recebe a ação. No artigo, só o masculino muda: {Ich kenne den Weg} «conheço o caminho».
+
+## Os pronomes
+
+{mich} «me», {dich} «te», {ihn} «o», {sie} «a», {es} para o neutro, {uns} «nos», {euch} «vos», {sie} «os, as». Na frase simples, costumam vir depois do verbo: {Ich kenne sie} «eu as conheço».
+
+## Cinco preposições
+
+{durch} «através de, por», {für} «para, por», {gegen} «contra», {ohne} «sem» e {um} «ao redor de» pedem acusativo: {durch den Fluss} «através do rio», {für mich} «para mim», {ohne ihn} «sem ele».
+
+## Tempo e medida
+
+Duração e frequência também ficam no acusativo: {den ganzen Tag} «o dia inteiro», {jeden Morgen} «toda manhã».
+
+## es gibt
+
+«Há» se diz {es gibt}, sempre no singular, com acusativo: {Es gibt einen Weg} «há um caminho».
+
+## Para onde
+
+Com {in} e {auf}, o acusativo mostra destino: {Er geht in den Garten} «ele entra no jardim». Esse contraste volta na lição das preposições.
+>
+<en
+The accusative marks who or what receives the action. In the article only the masculine changes: {Ich kenne den Weg} "I know the way".
+
+## The pronouns
+
+{mich} "me", {dich} "you", {ihn} "him", {sie} "her", {es} for the neuter, {uns} "us", {euch} "you" to several people, {sie} "them". {Ich kenne sie} "I know them".
+
+## Five prepositions
+
+{durch} "through", {für} "for", {gegen} "against", {ohne} "without" and {um} "around" take the accusative: {durch den Fluss} "through the river", {für mich} "for me", {ohne ihn} "without him".
+
+## Time and measure
+
+Duration and frequency are also in the accusative: {den ganzen Tag} "the whole day", {jeden Morgen} "every morning".
+
+## es gibt
+
+"There is" and "there are" are both {es gibt}, always singular, with the accusative: {Es gibt einen Weg} "there is a way".
+
+## Where to
+
+With {in} and {auf} the accusative shows destination: {Er geht in den Garten} "he goes into the garden". This contrast returns in the lesson on prepositions.
+>
+<es
+El acusativo marca quién o qué recibe la acción. En el artículo solo cambia el masculino: {Ich kenne den Weg} «conozco el camino».
+
+## Los pronombres
+
+{mich} «me», {dich} «te», {ihn} «lo», {sie} «la», {es} para el neutro, {uns} «nos», {euch} «os», {sie} «los, las». En la frase simple suelen ir después del verbo: {Ich kenne sie} «yo las conozco».
+
+## Cinco preposiciones
+
+{durch} «a través de, por», {für} «para, por», {gegen} «contra», {ohne} «sin» y {um} «alrededor de» piden acusativo: {durch den Fluss} «a través del río», {für mich} «para mí», {ohne ihn} «sin él».
+
+## Tiempo y medida
+
+La duración y la frecuencia también van en acusativo: {den ganzen Tag} «el día entero», {jeden Morgen} «cada mañana».
+
+## es gibt
+
+«Hay» se dice {es gibt}, siempre en singular, con acusativo: {Es gibt einen Weg} «hay un camino».
+
+## Hacia dónde
+
+Con {in} y {auf}, el acusativo muestra destino: {Er geht in den Garten} «él entra en el jardín». Ese contraste vuelve en la lección de las preposiciones.
+>
+v kennen: conhecer | to know, be acquainted with | conocer
+v durch: através de, por | through, by | a través de, por
+v für: para, por | for | para, por
+v gegen: contra | against | contra
+v ohne: sem | without | sin
+v um: ao redor de | around | alrededor de
+v niemand: ninguém | no one | nadie
+v jeder: cada, todo | every, each | cada
+v der Morgen=Morgen: manhã | morning | mañana
+v der Garten=Garten: jardim | garden | jardín
+v es gibt=geben: há | there is, there are | hay
+r {durch}, {für}, {gegen}, {ohne}, {um} pedem acusativo. | {durch}, {für}, {gegen}, {ohne}, {um} take the accusative. | {durch}, {für}, {gegen}, {ohne}, {um} piden acusativo.
+r Pronomes: {mich}, {dich}, {ihn}, {sie}, {es}, {uns}, {euch}, {sie}. | Pronouns: {mich}, {dich}, {ihn}, {sie}, {es}, {uns}, {euch}, {sie}. | Pronombres: {mich}, {dich}, {ihn}, {sie}, {es}, {uns}, {euch}, {sie}.
+r {es gibt} + acusativo serve para uma ou várias coisas. | {es gibt} + accusative works for one thing or many. | {es gibt} + acusativo sirve para una o varias cosas.
+n denn durch mich | denn durch mich | denn durch mich :: Em João 14:6, {denn} quer dizer «senão, a não ser». Hoje se diria {außer durch mich}. O {denn} mais comum significa «pois». Em Romanos 8:31, {wider} é o atual {gegen}, e {mag} quer dizer «pode». | In John 14:6 {denn} means "except". Today one would say {außer durch mich}. The more common {denn} means "for, because". In Romans 8:31 {wider} is today's {gegen}, and {mag} means "can". | En Juan 14:6, {denn} quiere decir «sino, excepto». Hoy se diría {außer durch mich}. El {denn} más común significa «pues». En Romanos 8:31, {wider} es el actual {gegen}, y {mag} quiere decir «puede».
+x niemand kommt zum Vater denn durch mich [JHN.14.6] :: Ninguém vem ao Pai senão por mim. | No one comes to the Father except through me. | Nadie viene al Padre sino por mí.
+x und ich kenne sie [JHN.10.27] :: E eu as conheço. | And I know them. | Y yo las conozco.
+x Ist Gott für uns, wer mag wider uns sein? [ROM.8.31] :: Se Deus é por nós, quem pode ser contra nós? | If God is for us, who can be against us? | Si Dios es por nosotros, ¿quién puede estar contra nosotros?
+x Es gibt einen Garten hinter dem Haus. :: Há um jardim atrás da casa. | There is a garden behind the house. | Hay un jardín detrás de la casa.
+t Pronomes no acusativo | Accusative pronouns | Pronombres en acusativo
+h Sujeito | Subject | Sujeto || Acusativo | Accusative | Acusativo || Com für | With für | Con für
+- ich || mich || für mich
+- du || dich || für dich
+- er || ihn || für ihn
+- sie (ela) | sie (she) | sie (ella) || sie || für sie
+- es || es || für es
+- wir || uns || für uns
+- ihr || euch || für euch
+- sie (eles) | sie (they) | sie (ellos) || sie || für sie
+? Complete: «Er geht durch ___ Garten» («Ele passa pelo jardim»). | Fill in: "Er geht durch ___ Garten" ("He walks through the garden"). | Completa: «Er geht durch ___ Garten» («Él pasa por el jardín»). :: den ;; der ;; dem :: {durch} pede acusativo, e {Garten} é masculino. | {durch} takes the accusative, and {Garten} is masculine. | {durch} pide acusativo, y {Garten} es masculino.
+_ Complete com o pronome: «Gott ist für ___» («Deus é por nós»). | Fill in the pronoun: "Gott ist für ___" ("God is for us"). | Completa con el pronombre: «Gott ist für ___» («Dios es por nosotros»). :: uns :: Acusativo de {wir}. | Accusative of {wir}. | Acusativo de {wir}. :: {für} pede acusativo, e o acusativo de {wir} é {uns}. | {für} takes the accusative, and the accusative of {wir} is {uns}. | {für} pide acusativo, y el acusativo de {wir} es {uns}.
+? «Há um caminho» é: | "There is a way" is: | «Hay un camino» es: :: Es gibt einen Weg. ;; Es gibt ein Weg. ;; Es gibt einem Weg. :: Depois de {es gibt} vem acusativo; {Weg} é masculino. | After {es gibt} comes the accusative; {Weg} is masculine. | Tras {es gibt} va acusativo; {Weg} es masculino.
+& Ligue o sujeito ao pronome no acusativo. | Match the subject with its accusative pronoun. | Une el sujeto con su pronombre en acusativo. :: ich = mich ;; du = dich ;; er = ihn ;; wir = uns :: {ihn} tem o {n} do artigo {den}. | {ihn} has the {n} of the article {den}. | {ihn} tiene la {n} del artículo {den}.
+
+# O dativo | The dative | El dativo
+~ mir, dem Kind, mit, von, zu
+@ casos
+% PSA.23.4, JHN.10.27-28, MAT.6.24
+<pt
+O dativo marca a pessoa a quem algo se dirige: {Ich gebe dem Kind das Brot} «dou o pão à criança». Os artigos são {dem} para masculino e neutro, {der} para feminino, {den} para o plural, e o nome no plural ganha {-n}: {den Kindern}.
+
+## Os pronomes
+
+{mir} «a mim», {dir} «a ti», {ihm} «a ele», {ihr} «a ela», {uns} «a nós», {euch} «a vós», {ihnen} «a eles, a elas».
+
+## Preposições de dativo
+
+{aus} «de dentro de», {bei} «junto de», {mit} «com», {nach} «depois de», {seit} «desde», {von} «de», {zu} «para, a». Exemplos: {mit dem Vater} «com o pai», {bei mir} «comigo».
+
+## Verbos que pedem dativo
+
+{helfen} «ajudar», {danken} «agradecer», {folgen} «seguir», {dienen} «servir», {gehören} «pertencer». Aqui o alemão surpreende: diz-se {Ich helfe ihm} «eu o ajudo» e {Sie folgen mir} «elas me seguem», com dativo.
+
+## A ordem
+
+Com dois nomes, a pessoa costuma vir antes da coisa: {dem Kind das Brot}. Se a coisa for pronome, ela passa à frente: {Ich gebe es dem Kind}.
+>
+<en
+The dative marks the person to whom something is directed: {Ich gebe dem Kind das Brot} "I give the child the bread". The articles are {dem} for masculine and neuter, {der} for feminine, {den} for plural, and the plural noun gains {-n}: {den Kindern}.
+
+## The pronouns
+
+{mir} "to me", {dir} "to you", {ihm} "to him", {ihr} "to her", {uns} "to us", {euch} "to you" for several people, {ihnen} "to them".
+
+## Dative prepositions
+
+{aus} "out of", {bei} "with, near", {mit} "with", {nach} "after", {seit} "since", {von} "from, of", {zu} "to". Examples: {mit dem Vater} "with the father", {bei mir} "with me".
+
+## Verbs that take the dative
+
+{helfen} "to help", {danken} "to thank", {folgen} "to follow", {dienen} "to serve", {gehören} "to belong". With most of these English has a plain object; German uses the dative: {Ich helfe ihm} "I help him", {Sie folgen mir} "they follow me".
+
+## The order
+
+With two nouns, the person usually comes before the thing: {dem Kind das Brot}. If the thing is a pronoun, it moves ahead: {Ich gebe es dem Kind} "I give it to the child".
+>
+<es
+El dativo marca a la persona a quien algo se dirige: {Ich gebe dem Kind das Brot} «doy el pan al niño». Los artículos son {dem} para masculino y neutro, {der} para femenino, {den} para el plural, y el nombre en plural gana {-n}: {den Kindern}.
+
+## Los pronombres
+
+{mir} «a mí», {dir} «a ti», {ihm} «a él», {ihr} «a ella», {uns} «a nosotros», {euch} «a vosotros», {ihnen} «a ellos, a ellas».
+
+## Preposiciones de dativo
+
+{aus} «de dentro de», {bei} «junto a», {mit} «con», {nach} «después de», {seit} «desde», {von} «de», {zu} «a, hacia». Ejemplos: {mit dem Vater} «con el padre», {bei mir} «conmigo».
+
+## Verbos que piden dativo
+
+{helfen} «ayudar», {danken} «agradecer», {folgen} «seguir», {dienen} «servir», {gehören} «pertenecer». Aquí el alemán sorprende: se dice {Ich helfe ihm} «yo lo ayudo» y {Sie folgen mir} «ellas me siguen», con dativo.
+
+## El orden
+
+Con dos nombres, la persona suele ir antes que la cosa: {dem Kind das Brot}. Si la cosa es un pronombre, pasa delante: {Ich gebe es dem Kind}.
+>
+v helfen: ajudar | to help | ayudar
+v danken: agradecer | to thank | agradecer
+v folgen: seguir | to follow | seguir
+v dienen: servir | to serve | servir
+v gehören: pertencer | to belong | pertenecer
+v aus: de dentro de | out of, from | de dentro de
+v nach: depois de; para (cidade, país) | after; to (city, country) | después de; a (ciudad, país)
+v seit: desde | since, for | desde
+v von: de | from, of | de
+v zu: para, a | to | a, hacia
+v ewig: eterno | eternal | eterno
+r {aus}, {bei}, {mit}, {nach}, {seit}, {von}, {zu} pedem dativo. | {aus}, {bei}, {mit}, {nach}, {seit}, {von}, {zu} take the dative. | {aus}, {bei}, {mit}, {nach}, {seit}, {von}, {zu} piden dativo.
+r {helfen}, {danken}, {folgen}, {dienen}, {gehören}: a pessoa fica no dativo. | {helfen}, {danken}, {folgen}, {dienen}, {gehören}: the person is in the dative. | {helfen}, {danken}, {folgen}, {dienen}, {gehören}: la persona va en dativo.
+r No plural: {den} + nome com {-n}. | In the plural: {den} + noun with {-n}. | En plural: {den} + nombre con {-n}.
+n uns e euch | uns and euch | uns y euch :: {uns} e {euch} servem ao acusativo e ao dativo. Nas outras pessoas há duas formas: {mich} e {mir}, {dich} e {dir}, {ihn} e {ihm}. | {uns} and {euch} serve both accusative and dative. The other persons have two forms: {mich} and {mir}, {dich} and {dir}, {ihn} and {ihm}. | {uns} y {euch} sirven al acusativo y al dativo. En las otras personas hay dos formas: {mich} y {mir}, {dich} y {dir}, {ihn} y {ihm}.
+x denn du bist bei mir [PSA.23.4] :: Porque tu estás comigo. | For you are with me. | Porque tú estás conmigo.
+x und ich gebe ihnen das ewige Leben [JHN.10.28] :: E eu lhes dou a vida eterna. | And I give them eternal life. | Y yo les doy la vida eterna.
+x Niemand kann zwei Herren dienen [MAT.6.24] :: Ninguém pode servir a dois senhores. | No one can serve two masters. | Nadie puede servir a dos señores.
+x Ich danke dir und helfe den Kindern. :: Eu te agradeço e ajudo as crianças. | I thank you and help the children. | Te doy las gracias y ayudo a los niños.
+t Acusativo e dativo dos pronomes | Accusative and dative of the pronouns | Acusativo y dativo de los pronombres
+h Sujeito | Subject | Sujeto || Acusativo | Accusative | Acusativo || Dativo | Dative | Dativo
+- ich || mich || mir
+- du || dich || dir
+- er || ihn || ihm
+- sie (ela) | sie (she) | sie (ella) || sie || ihr
+- es || es || ihm
+- wir || uns || uns
+- ihr || euch || euch
+- sie (eles) | sie (they) | sie (ellos) || sie || ihnen
+? «Eu o ajudo» é: | "I help him" is: | «Yo lo ayudo» es: :: Ich helfe ihm. ;; Ich helfe ihn. ;; Ich helfe er. :: {helfen} pede dativo: {ihm}. | {helfen} takes the dative: {ihm}. | {helfen} pide dativo: {ihm}.
+_ Complete com o artigo: «Sie kommt mit ___ Vater» («Ela vem com o pai»). | Fill in the article: "Sie kommt mit ___ Vater" ("She comes with the father"). | Completa con el artículo: «Sie kommt mit ___ Vater» («Ella viene con el padre»). :: dem :: {mit} pede dativo; {Vater} é masculino. | {mit} takes the dative; {Vater} is masculine. | {mit} pide dativo; {Vater} es masculino. :: O dativo masculino do artigo é {dem}. | The masculine dative article is {dem}. | El dativo masculino del artículo es {dem}.
+? Qual preposição pede dativo? | Which preposition takes the dative? | ¿Qué preposición pide dativo? :: von ;; für ;; ohne :: {für} e {ohne} pedem acusativo. | {für} and {ohne} take the accusative. | {für} y {ohne} piden acusativo.
+& Ligue o sujeito ao pronome no dativo. | Match the subject with its dative pronoun. | Une el sujeto con su pronombre en dativo. :: ich = mir ;; du = dir ;; er = ihm ;; wir = uns :: {ihm} tem o {m} do artigo {dem}. | {ihm} has the {m} of the article {dem}. | {ihm} tiene la {m} del artículo {dem}.
+
+# O genitivo | The genitive | El genitivo
+~ das Haus des Vaters, Gottes Kinder
+@ casos
+% JHN.1.4, MAT.5.9, LUK.2.9
+<pt
+O genitivo responde a {wessen?} «de quem?»: {das Haus des Vaters} «a casa do pai».
+
+## As formas
+
+Masculino e neutro: {des}, e o nome ganha {-s} ou {-es}: {des Vaters}, {des Kindes}. Nomes curtos preferem {-es}; os que terminam em {-s}, {-ß} ou {-z} precisam dele: {des Hauses}. Feminino e plural: {der}, e o nome não muda: {die Stimme der Mutter} «a voz da mãe», {das Licht der Menschen} «a luz dos homens».
+
+Os masculinos de {-n} mantêm essa terminação: {des Menschen}, {des Herrn}. Alguns juntam ainda um {-s}: {des Namens}, {des Friedens}.
+
+## Nomes próprios
+
+Ganham {-s} e vêm na frente: {Gottes Wort} «a palavra de Deus», {Davids Sohn} «o filho de Davi». O nome que vem depois perde o artigo.
+
+## Preposições
+
+{wegen} «por causa de», {während} «durante» e {trotz} «apesar de» pedem genitivo na escrita cuidada: {während der Nacht} «durante a noite».
+
+## Na conversa
+
+Muita gente usa {von} com dativo: {das Haus von meinem Vater}. Na escrita, o genitivo continua normal.
+>
+<en
+The genitive answers {wessen?} "whose?": {das Haus des Vaters} "the father's house".
+
+## The forms
+
+Masculine and neuter: {des}, and the noun gains {-s} or {-es}: {des Vaters}, {des Kindes}. Short nouns prefer {-es}; those ending in {-s}, {-ß} or {-z} need it: {des Hauses}. Feminine and plural: {der}, and the noun does not change: {die Stimme der Mutter} "the mother's voice", {das Licht der Menschen} "the light of men".
+
+The masculines with {-n} keep that ending: {des Menschen}, {des Herrn}. A few add an {-s} as well: {des Namens}, {des Friedens}.
+
+## Proper names
+
+They gain {-s}, without an apostrophe, and come first, as in English: {Gottes Wort} "God's word", {Davids Sohn} "David's son". The noun that follows loses its article.
+
+## Prepositions
+
+{wegen} "because of", {während} "during" and {trotz} "in spite of" take the genitive in careful writing: {während der Nacht} "during the night".
+
+## In conversation
+
+Many people use {von} with the dative: {das Haus von meinem Vater} "my father's house". In writing the genitive is still normal.
+>
+<es
+El genitivo responde a {wessen?} «¿de quién?»: {das Haus des Vaters} «la casa del padre».
+
+## Las formas
+
+Masculino y neutro: {des}, y el nombre gana {-s} o {-es}: {des Vaters}, {des Kindes}. Los nombres cortos prefieren {-es}; los que terminan en {-s}, {-ß} o {-z} lo necesitan: {des Hauses}. Femenino y plural: {der}, y el nombre no cambia: {die Stimme der Mutter} «la voz de la madre», {das Licht der Menschen} «la luz de los hombres».
+
+Los masculinos de {-n} mantienen esa terminación: {des Menschen}, {des Herrn}. Algunos añaden además una {-s}: {des Namens}, {des Friedens}.
+
+## Nombres propios
+
+Ganan {-s} y van delante: {Gottes Wort} «la palabra de Dios», {Davids Sohn} «el hijo de David». El nombre que sigue pierde el artículo.
+
+## Preposiciones
+
+{wegen} «a causa de», {während} «durante» y {trotz} «a pesar de» piden genitivo en la escritura cuidada: {während der Nacht} «durante la noche».
+
+## En la conversación
+
+Mucha gente usa {von} con dativo: {das Haus von meinem Vater}. En la escritura, el genitivo sigue siendo normal.
+>
+v der Gott=Gott: Deus, deus | God, god | Dios, dios
+v das Reich=Reich: reino | kingdom | reino
+v der Friede=Friede: paz | peace | paz
+v wegen: por causa de | because of | a causa de
+v während: durante | during | durante
+v trotz: apesar de | in spite of | a pesar de
+v treten: pisar, aproximar-se | to step | pisar, acercarse
+v das Herz=Herz: coração | heart | corazón
+v die Gnade=Gnade: graça | grace | gracia
+v der Kaiser=Kaiser: imperador, César | emperor | emperador, César
+r Masculino e neutro: {des} + nome com {-s} ou {-es}. | Masculine and neuter: {des} + noun with {-s} or {-es}. | Masculino y neutro: {des} + nombre con {-s} o {-es}.
+r Feminino e plural: {der} + nome sem mudança. | Feminine and plural: {der} + unchanged noun. | Femenino y plural: {der} + nombre sin cambio.
+r Nome próprio + {-s} antes do outro nome: {Gottes Wort}. | Proper name + {-s} before the other noun: {Gottes Wort}. | Nombre propio + {-s} antes del otro nombre: {Gottes Wort}.
+n Genitivo na frente | Genitive in front | Genitivo delante :: A Bíblia de Lutero põe na frente genitivos que hoje iriam atrás: {des HERRN Engel} é o atual {der Engel des Herrn} «o anjo do Senhor». Repare que {Engel} vem sem artigo. Assim também {in meines Vaters Hause}, com um {-e} antigo de dativo; hoje, {im Haus meines Vaters}. | The Luther Bible puts in front genitives that would now follow: {des HERRN Engel} is today's {der Engel des Herrn} "the angel of the Lord". Notice that {Engel} has no article. Likewise {in meines Vaters Hause}, with an old dative {-e}; today, {im Haus meines Vaters}. | La Biblia de Lutero pone delante genitivos que hoy irían detrás: {des HERRN Engel} es el actual {der Engel des Herrn} «el ángel del Señor». Fíjate en que {Engel} va sin artículo. Así también {in meines Vaters Hause}, con una {-e} antigua de dativo; hoy, {im Haus meines Vaters}.
+x und das Leben war das Licht der Menschen [JHN.1.4] :: E a vida era a luz dos homens. | And the life was the light of men. | Y la vida era la luz de los hombres.
+x denn sie werden Gottes Kinder heißen [MAT.5.9] :: Porque serão chamados filhos de Deus. | For they will be called God's children. | Porque serán llamados hijos de Dios.
+x des HERRN Engel trat zu ihnen [LUK.2.9] :: O anjo do Senhor se aproximou deles. | The angel of the Lord came to them. | El ángel del Señor se acercó a ellos.
+x Die Stimme des Kindes ist schön. :: A voz da criança é bonita. | The child's voice is beautiful. | La voz del niño es bonita.
+t O genitivo | The genitive | El genitivo
+h Gênero | Gender | Género || Artigo | Article | Artículo || Nome | Noun | Nombre || Exemplo | Example | Ejemplo
+- masculino | masculine | masculino || des || + -s, -es || des Vaters
+- neutro | neuter | neutro || des || + -s, -es || des Hauses
+- feminino | feminine | femenino || der || não muda | no change | no cambia || der Mutter
+- plural || der || não muda | no change | no cambia || der Kinder
+? «A casa do pai» é: | "The father's house" is: | «La casa del padre» es: :: das Haus des Vaters ;; das Haus dem Vater ;; das Haus der Vaters :: {Vater} é masculino: {des}, e o nome ganha {-s}. | {Vater} is masculine: {des}, and the noun gains {-s}. | {Vater} es masculino: {des}, y el nombre gana {-s}.
+_ Complete com o artigo: «die Stimme ___ Mutter» («a voz da mãe»). | Fill in the article: "die Stimme ___ Mutter" ("the mother's voice"). | Completa con el artículo: «die Stimme ___ Mutter» («la voz de la madre»). :: der :: Genitivo feminino. | Feminine genitive. | Genitivo femenino. :: No feminino, o genitivo do artigo é {der} e o nome não muda. | In the feminine the genitive article is {der} and the noun does not change. | En femenino, el genitivo del artículo es {der} y el nombre no cambia.
+? «A palavra de Deus» se diz: | "God's word" is: | «La palabra de Dios» se dice: :: Gottes Wort ;; Gott Wort ;; Gottes das Wort :: {Gott} ganha {-es}, vem na frente, e {Wort} perde o artigo. | {Gott} gains {-es}, comes first, and {Wort} loses its article. | {Gott} gana {-es}, va delante, y {Wort} pierde el artículo.
+& Ligue o nome ao seu genitivo. | Match the noun with its genitive. | Une el nombre con su genitivo. :: das Haus = des Hauses ;; der Mensch = des Menschen ;; die Gnade = der Gnade ;; der Vater = des Vaters :: {Mensch} é um dos masculinos com {-en}; {Haus} termina em {-s} e precisa de {-es}. | {Mensch} is one of the masculines with {-en}; {Haus} ends in {-s} and needs {-es}. | {Mensch} es uno de los masculinos con {-en}; {Haus} termina en {-s} y necesita {-es}.
+
+# As terminações do adjetivo | Adjective endings | Las terminaciones del adjetivo
+~ der gute Hirte, ein neues Herz
+@ adj
+% REV.21.1, LUK.1.35, JHN.15.1
+<pt
+Depois de {sein}, o adjetivo não muda: {Der Mann ist gut}, {die Frau ist gut}, {die Kinder sind gut}. Antes do nome, ele ganha terminação.
+
+## A ideia
+
+Alguém precisa mostrar o gênero e o caso. Se o artigo já mostra, o adjetivo descansa em {-e} ou {-en}. Se o artigo não mostra, o adjetivo faz o serviço.
+
+## Depois de der, die, das
+
+No sujeito singular, {-e}: {der gute Hirte} «o bom pastor», {die neue Erde} «a nova terra», {das neue Herz} «o novo coração». O feminino e o neutro ficam iguais no objeto direto. Em todo o resto, {-en}: {den guten Hirten}, {die guten Hirten}.
+
+## Depois de ein, mein, kein
+
+{ein} não mostra se é masculino ou neutro. Por isso o adjetivo mostra: {ein guter Hirte}, {ein neues Herz}. O resto é igual: {eine neue Erde}, {einen neuen Himmel}.
+
+## Sem artigo
+
+O adjetivo toma a terminação do artigo que falta: {das} dá {-es} em {lebendiges Wasser} «água viva», {der} dá {-er} em {guter Wein} «bom vinho».
+>
+<en
+After {sein} the adjective does not change: {Der Mann ist gut}, {die Frau ist gut}, {die Kinder sind gut}. Before the noun it takes an ending.
+
+## The idea
+
+Somebody has to show gender and case. If the article already does, the adjective rests with {-e} or {-en}. If the article does not, the adjective does the job.
+
+## After der, die, das
+
+In the singular subject, {-e}: {der gute Hirte} "the good shepherd", {die neue Erde} "the new earth", {das neue Herz} "the new heart". Feminine and neuter stay the same in the direct object. Everywhere else, {-en}: {den guten Hirten}, {die guten Hirten}.
+
+## After ein, mein, kein
+
+{ein} does not show whether the noun is masculine or neuter. So the adjective shows it: {ein guter Hirte}, {ein neues Herz}. The rest is the same: {eine neue Erde}, {einen neuen Himmel}.
+
+## Without an article
+
+The adjective takes the ending of the missing article: {das} gives {-es} in {lebendiges Wasser} "living water", {der} gives {-er} in {guter Wein} "good wine".
+>
+<es
+Tras {sein}, el adjetivo no cambia: {Der Mann ist gut}, {die Frau ist gut}, {die Kinder sind gut}. Antes del nombre gana una terminación.
+
+## La idea
+
+Alguien tiene que mostrar el género y el caso. Si el artículo ya lo muestra, el adjetivo descansa en {-e} o {-en}. Si el artículo no lo muestra, el adjetivo hace el trabajo.
+
+## Tras der, die, das
+
+En el sujeto singular, {-e}: {der gute Hirte} «el buen pastor», {die neue Erde} «la nueva tierra», {das neue Herz} «el nuevo corazón». El femenino y el neutro quedan igual en el objeto directo. En todo lo demás, {-en}: {den guten Hirten}, {die guten Hirten}.
+
+## Tras ein, mein, kein
+
+{ein} no muestra si es masculino o neutro. Por eso lo muestra el adjetivo: {ein guter Hirte}, {ein neues Herz}. Lo demás es igual: {eine neue Erde}, {einen neuen Himmel}.
+
+## Sin artículo
+
+El adjetivo toma la terminación del artículo que falta: {das} da {-es} en {lebendiges Wasser} «agua viva», {der} da {-er} en {guter Wein} «buen vino».
+>
+v heilig: santo | holy | santo
+v lebendig: vivo | living | vivo
+v recht: certo, verdadeiro | right, true | correcto, verdadero
+v alt: velho | old | viejo
+v jung: jovem | young | joven
+v klein: pequeno | small | pequeño
+v der Geist=Geist: espírito | spirit | espíritu
+v wahr: verdadeiro | true | verdadero
+v erste: primeiro | first | primero
+v rein: puro, limpo | pure, clean | puro, limpio
+r Depois de {sein}, o adjetivo fica sem terminação. | After {sein} the adjective has no ending. | Tras {sein}, el adjetivo queda sin terminación.
+r Depois do artigo definido: {-e} no sujeito singular e no objeto direto feminino e neutro; {-en} em todo o resto. | After the definite article: {-e} in the singular subject and in the feminine and neuter direct object; {-en} everywhere else. | Tras el artículo definido: {-e} en el sujeto singular y en el objeto directo femenino y neutro; {-en} en todo lo demás.
+r Depois de {ein}, no sujeito: {-er} masculino, {-es} neutro, {-e} feminino. | After {ein}, in the subject: {-er} masculine, {-es} neuter, {-e} feminine. | Tras {ein}, en el sujeto: {-er} masculino, {-es} neutro, {-e} femenino.
+n Plural | Plural | Plural :: Com artigo definido ou possessivo, o plural usa {-en}: {die guten Werke}, {meine guten Werke}. Sem artigo usa {-e}: {gute Werke} «boas obras». | With the definite article or a possessive the plural takes {-en}: {die guten Werke}, {meine guten Werke}. Without an article it takes {-e}: {gute Werke} "good works". | Con artículo definido o posesivo, el plural usa {-en}: {die guten Werke}, {meine guten Werke}. Sin artículo usa {-e}: {gute Werke} «buenas obras».
+x Und ich sah einen neuen Himmel und eine neue Erde [REV.21.1] :: E vi um novo céu e uma nova terra. | And I saw a new heaven and a new earth. | Y vi un cielo nuevo y una tierra nueva.
+x Der heilige Geist wird über dich kommen [LUK.1.35] :: O Espírito Santo virá sobre ti. | The Holy Spirit will come upon you. | El Espíritu Santo vendrá sobre ti.
+x Ich bin der rechte Weinstock [JHN.15.1] :: Eu sou a videira verdadeira. | I am the true vine. | Yo soy la vid verdadera.
+x Ein kleines Kind schläft. :: Uma criança pequena dorme. | A small child is sleeping. | Un niño pequeño duerme.
+t Depois de der e depois de ein | After der and after ein | Tras der y tras ein
+h Papel | Role | Papel || Masc. || Fem. || Neutro | Neuter | Neutro || Plural
+- sujeito, com der | subject, with der | sujeto, con der || der neue || die neue || das neue || die neuen
+- sujeito, com ein | subject, with ein | sujeto, con ein || ein neuer || eine neue || ein neues || keine neuen
+- objeto direto, com der | direct object, with der | objeto directo, con der || den neuen || die neue || das neue || die neuen
+- objeto direto, com ein | direct object, with ein | objeto directo, con ein || einen neuen || eine neue || ein neues || keine neuen
+- dativo, com der | dative, with der | dativo, con der || dem neuen || der neuen || dem neuen || den neuen
+- dativo, com ein | dative, with ein | dativo, con ein || einem neuen || einer neuen || einem neuen || keinen neuen
+t Sem artigo | Without an article | Sin artículo
+h Papel | Role | Papel || Masc. || Fem. || Neutro | Neuter | Neutro || Plural
+- sujeito | subject | sujeto || guter Wein || reine Liebe || reines Wasser || gute Werke
+- objeto direto | direct object | objeto directo || guten Wein || reine Liebe || reines Wasser || gute Werke
+- dativo | dative | dativo || gutem Wein || reiner Liebe || reinem Wasser || guten Werken
+? «O bom pastor», como sujeito, é: | "The good shepherd", as subject, is: | «El buen pastor», como sujeto, es: :: der gute Hirte ;; der guter Hirte ;; der guten Hirte :: {der} já mostra o masculino, então o adjetivo fica em {-e}. | {der} already shows the masculine, so the adjective stays with {-e}. | {der} ya muestra el masculino, así que el adjetivo queda en {-e}.
+_ Complete com {neu}: «Ich sehe einen ___ Himmel» («Vejo um novo céu»). | Fill in with {neu}: "Ich sehe einen ___ Himmel" ("I see a new heaven"). | Completa con {neu}: «Ich sehe einen ___ Himmel» («Veo un cielo nuevo»). :: neuen :: Objeto direto masculino. | Masculine direct object. | Objeto directo masculino. :: No objeto direto masculino, o adjetivo termina em {-en}. | In the masculine direct object the adjective ends in {-en}. | En el objeto directo masculino, el adjetivo termina en {-en}.
+? «Uma criança pequena» é: | "A small child" is: | «Un niño pequeño» es: :: ein kleines Kind ;; ein kleine Kind ;; ein kleiner Kind :: {ein} não mostra que {Kind} é neutro; o {-es} do adjetivo mostra. | {ein} does not show that {Kind} is neuter; the {-es} of the adjective does. | {ein} no muestra que {Kind} es neutro; lo muestra la {-es} del adjetivo.
+& Ligue o começo ao nome que cabe. | Match the beginning with the noun that fits. | Une el comienzo con el nombre que encaja. :: ein neuer = Tag ;; eine neue = Erde ;; ein neues = Herz ;; die neuen = Kinder :: {-er} é masculino, {-e} feminino, {-es} neutro, e {die} com {-en} é plural. | {-er} is masculine, {-e} feminine, {-es} neuter, and {die} with {-en} is plural. | {-er} es masculino, {-e} femenino, {-es} neutro, y {die} con {-en} es plural.
+
+# Comparar | Comparing | Comparar
+~ größer als, am größten, so groß wie
+@ adj
+% 1CO.13.13, MAT.6.25, JHN.15.13
+<pt
+O alemão compara com terminações, e não com uma palavra como «mais».
+
+## Mais
+
+Junta-se {-er} ao adjetivo: {klein} dá {kleiner} «menor», {schön} dá {schöner} «mais bonito». «Do que» é {als}: {Er ist kleiner als du} «ele é menor do que tu».
+
+## O mais
+
+Junta-se {-st}. Depois do verbo usa-se {am … -sten}: {Dieses Haus ist am schönsten} «esta casa é a mais bonita». Antes do nome vai o artigo: {das schönste Haus} «a casa mais bonita». O artigo serve também quando o nome fica subentendido: {die größte} «a maior».
+
+## O trema
+
+Vários adjetivos curtos ganham trema: {alt}, {älter}, {am ältesten}; {groß}, {größer}, {am größten}; {jung}, {jünger}, {am jüngsten}.
+
+## Irregulares
+
+{gut}, {besser}, {am besten} «bom, melhor, o melhor»; {viel}, {mehr}, {am meisten} «muito, mais, o que mais»; {hoch}, {höher}, {am höchsten} «alto, mais alto, o mais alto».
+
+## Igual
+
+{so … wie} é «tão … quanto»: {Er ist so groß wie sein Vater} «ele é tão alto quanto o pai».
+
+Antes do nome, o comparativo recebe também as terminações comuns: {ein größeres Haus} «uma casa maior».
+>
+<en
+German compares with endings, like English "small, smaller, smallest". It does so with long adjectives too, where English would use "more".
+
+## More
+
+Add {-er} to the adjective: {klein} gives {kleiner} "smaller", {schön} gives {schöner} "more beautiful". "Than" is {als}: {Er ist kleiner als du} "he is smaller than you".
+
+## Most
+
+Add {-st}. After the verb use {am … -sten}: {Dieses Haus ist am schönsten} "this house is the most beautiful". Before the noun use the article: {das schönste Haus} "the most beautiful house". The article also serves when the noun is left out: {die größte} "the greatest".
+
+## The two dots
+
+Several short adjectives gain the dots: {alt}, {älter}, {am ältesten}; {groß}, {größer}, {am größten}; {jung}, {jünger}, {am jüngsten}.
+
+## Irregular ones
+
+{gut}, {besser}, {am besten} "good, better, best"; {viel}, {mehr}, {am meisten} "much, more, most"; {hoch}, {höher}, {am höchsten} "high, higher, highest".
+
+## Equal
+
+{so … wie} is "as … as": {Er ist so groß wie sein Vater} "he is as tall as his father".
+
+Before a noun the comparative also takes the usual endings: {ein größeres Haus} "a bigger house".
+>
+<es
+El alemán compara con terminaciones, y no con una palabra como «más».
+
+## Más
+
+Se añade {-er} al adjetivo: {klein} da {kleiner} «más pequeño», {schön} da {schöner} «más bonito». «Que» es {als}: {Er ist kleiner als du} «él es más pequeño que tú».
+
+## El más
+
+Se añade {-st}. Tras el verbo se usa {am … -sten}: {Dieses Haus ist am schönsten} «esta casa es la más bonita». Antes del nombre va el artículo: {das schönste Haus} «la casa más bonita». El artículo sirve también cuando el nombre queda sobrentendido: {die größte} «la mayor».
+
+## La diéresis
+
+Varios adjetivos cortos ganan diéresis: {alt}, {älter}, {am ältesten}; {groß}, {größer}, {am größten}; {jung}, {jünger}, {am jüngsten}.
+
+## Irregulares
+
+{gut}, {besser}, {am besten} «bueno, mejor, el mejor»; {viel}, {mehr}, {am meisten} «mucho, más, lo que más»; {hoch}, {höher}, {am höchsten} «alto, más alto, el más alto».
+
+## Igual
+
+{so … wie} es «tan … como»: {Er ist so groß wie sein Vater} «él es tan alto como su padre».
+
+Antes del nombre, el comparativo recibe también las terminaciones comunes: {ein größeres Haus} «una casa más grande».
+>
+v als: do que | than | que (comparación)
+v wie: como, quanto | as, like | como
+v besser=gut: melhor | better | mejor
+v viel: muito | much | mucho
+v mehr=viel: mais | more | más
+v hoch: alto | high | alto
+v dieser: este | this | este
+v die Speise=Speise: comida, alimento | food | comida, alimento
+v der Freund=Freund: amigo | friend | amigo
+v der Berg=Berg: monte, montanha | mountain | monte, montaña
+r «Mais»: adjetivo + {-er}, e «do que» é {als}. | "More": adjective + {-er}, and "than" is {als}. | «Más»: adjetivo + {-er}, y «que» es {als}.
+r «O mais»: {am … -sten} depois do verbo; {der}, {die}, {das} + {-ste} antes do nome. | "Most": {am … -sten} after the verb; {der}, {die}, {das} + {-ste} before the noun. | «El más»: {am … -sten} tras el verbo; {der}, {die}, {das} + {-ste} antes del nombre.
+r {gut}, {besser}, {am besten}; {viel}, {mehr}, {am meisten}.
+n denn no lugar de als | denn in place of als | denn en lugar de als :: A Bíblia de 1912 usa {denn} para «do que»: {größere Liebe denn die} «amor maior do que este». Hoje seria {als}. | The 1912 Bible uses {denn} for "than": {größere Liebe denn die} "greater love than this". Today it would be {als}. | La Biblia de 1912 usa {denn} para «que» en comparaciones: {größere Liebe denn die} «amor mayor que este». Hoy sería {als}.
+x aber die Liebe ist die größte unter ihnen [1CO.13.13] :: Mas o amor é o maior entre eles. | But love is the greatest among them. | Pero el amor es el mayor entre ellos.
+x Ist nicht das Leben mehr denn Speise? [MAT.6.25] :: Não é a vida mais do que comida? | Is not life more than food? | ¿No es la vida más que comida?
+x Niemand hat größere Liebe denn die [JHN.15.13] :: Ninguém tem amor maior do que este. | No one has greater love than this. | Nadie tiene amor mayor que este.
+x Der Berg ist höher als das Haus. :: O monte é mais alto do que a casa. | The mountain is higher than the house. | El monte es más alto que la casa.
+t Três graus | Three degrees | Tres grados
+h Base | Base | Base || Mais | More | Más || O mais | Most | El más
+- klein || kleiner || am kleinsten
+- alt || älter || am ältesten
+- groß || größer || am größten
+- gut || besser || am besten
+- viel || mehr || am meisten
+- hoch || höher || am höchsten
+? «Ele é mais velho do que eu» é: | "He is older than I am" is: | «Él es más viejo que yo» es: :: Er ist älter als ich. ;; Er ist mehr alt als ich. ;; Er ist am ältesten als ich. :: O comparativo se faz com {-er}, e {alt} ganha trema. | The comparative is made with {-er}, and {alt} gains the dots. | El comparativo se hace con {-er}, y {alt} gana diéresis.
+_ Complete com {gut}: «Dein Weg ist ___ als mein Weg» («O teu caminho é melhor do que o meu»). | Fill in with {gut}: "Dein Weg ist ___ als mein Weg" ("Your way is better than my way"). | Completa con {gut}: «Dein Weg ist ___ als mein Weg» («Tu camino es mejor que el mío»). :: besser :: Comparativo irregular. | Irregular comparative. | Comparativo irregular. :: {gut} muda de raiz: {besser}, {am besten}. | {gut} changes its root: {besser}, {am besten}. | {gut} cambia de raíz: {besser}, {am besten}.
+? «Tão grande quanto» é: | "As big as" is: | «Tan grande como» es: :: so groß wie ;; so größer wie ;; so groß als :: Na igualdade o adjetivo fica na base, e a segunda parte é {wie}. | With equality the adjective stays in its base form, and the second part is {wie}. | En la igualdad el adjetivo queda en su base, y la segunda parte es {wie}.
+& Ligue a base ao comparativo. | Match the base form with the comparative. | Une la base con el comparativo. :: viel = mehr ;; gut = besser ;; hoch = höher ;; jung = jünger :: {hoch} perde o {c} no comparativo: {höher}. | {hoch} loses its {c} in the comparative: {höher}. | {hoch} pierde la {c} en el comparativo: {höher}.
+
+# Os advérbios | Adverbs | Los adverbios
+~ sehr gut, hier, dort, gern
+@ adj
+% GEN.1.31, LUK.10.28, LUK.2.9
+<pt
+O advérbio diz como, onde ou quanto. Ele não tem terminação.
+
+## Do adjetivo ao advérbio
+
+O alemão usa o próprio adjetivo, sem acrescentar nada: {Er ist gut} «ele é bom», {Er singt gut} «ele canta bem». Não há um final como o nosso «-mente».
+
+## Grau e foco
+
+{sehr} «muito», {nur} «só» e {auch} «também» vêm antes da palavra que destacam: {sehr gut} «muito bom», {nur ein Brot} «só um pão», {auch du} «também tu». Quando reforça um verbo, {sehr} vem depois do verbo conjugado: {sie fürchteten sich sehr} «tiveram muito medo». {genug} «bastante» vem depois do adjetivo: {gut genug} «bom o bastante».
+
+## Lugar
+
+{hier} «aqui», {dort} «ali», {da} «aí, ali». {hin} indica ir para longe de quem fala; {her}, vir para perto: {Komm her!} «vem cá!».
+
+## gern
+
+Diz que se faz algo com gosto: {Ich lese gern} «gosto de ler».
+
+## O verbo fica em segundo
+
+Se a frase começa com o advérbio, o verbo vem logo depois, e o sujeito passa para trás dele: {Hier wohnt der König} «aqui mora o rei».
+>
+<en
+The adverb says how, where or how much. It has no endings.
+
+## From adjective to adverb
+
+German uses the adjective itself, adding nothing: {Er ist gut} "he is good", {Er singt gut} "he sings well". There is no ending like English "-ly".
+
+## Degree and focus
+
+{sehr} "very", {nur} "only" and {auch} "also" come before the word they highlight: {sehr gut} "very good", {nur ein Brot} "only one loaf", {auch du} "you too". When it strengthens a verb, {sehr} comes after the conjugated verb: {sie fürchteten sich sehr} "they were greatly afraid". {genug} "enough" comes after the adjective, as in English: {gut genug} "good enough".
+
+## Place
+
+{hier} "here", {dort} "over there", {da} "there". {hin} points away from the speaker; {her} points towards the speaker: {Komm her!} "come here!".
+
+## gern
+
+It says that something is done gladly: {Ich lese gern} "I like reading".
+
+## The verb stays second
+
+If the sentence begins with the adverb, the verb follows at once and the subject moves behind it: {Hier wohnt der König} "the king lives here", word for word "here lives the king".
+>
+<es
+El adverbio dice cómo, dónde o cuánto. No tiene terminación.
+
+## Del adjetivo al adverbio
+
+El alemán usa el propio adjetivo, sin añadir nada: {Er ist gut} «él es bueno», {Er singt gut} «él canta bien». No hay un final como nuestro «-mente».
+
+## Grado y foco
+
+{sehr} «muy», {nur} «solo» y {auch} «también» van antes de la palabra que destacan: {sehr gut} «muy bueno», {nur ein Brot} «solo un pan», {auch du} «también tú». Cuando refuerza un verbo, {sehr} va después del verbo conjugado: {sie fürchteten sich sehr} «tuvieron mucho miedo». {genug} «bastante» va después del adjetivo: {gut genug} «lo bastante bueno».
+
+## Lugar
+
+{hier} «aquí», {dort} «allí», {da} «ahí, allí». {hin} indica alejarse de quien habla; {her}, acercarse: {Komm her!} «¡ven acá!».
+
+## gern
+
+Dice que algo se hace con gusto: {Ich lese gern} «me gusta leer».
+
+## El verbo queda en segundo lugar
+
+Si la frase empieza con el adverbio, el verbo viene justo después, y el sujeto pasa detrás de él: {Hier wohnt der König} «aquí vive el rey».
+>
+v sehr: muito | very | muy
+v nur: só | only | solo
+v auch: também | also, too | también
+v genug: bastante | enough | bastante
+v hier: aqui | here | aquí
+v dort: ali | there, over there | allí
+v gern: com gosto | gladly | con gusto
+v singen: cantar | to sing | cantar
+v wohnen: morar | to live, dwell | vivir, habitar
+v lesen: ler | to read | leer
+r O adjetivo serve de advérbio sem terminação. | The adjective serves as adverb with no ending. | El adjetivo sirve de adverbio sin terminación.
+r {sehr}, {nur}, {auch} antes da palavra que destacam; {genug} depois do adjetivo. | {sehr}, {nur}, {auch} before the word they highlight; {genug} after the adjective. | {sehr}, {nur}, {auch} antes de la palabra que destacan; {genug} después del adjetivo.
+r Advérbio no começo: verbo em segundo lugar, sujeito depois. | Adverb first: verb second, then the subject. | Adverbio al comienzo: verbo en segundo lugar, sujeto después.
+n Onde fica nicht | Where nicht goes | Dónde va nicht :: {nicht} vem antes da palavra negada: {nicht hier} «não aqui». Quando nega a frase inteira, vai perto do fim, depois do objeto definido: {Ich kenne den Mann nicht} «não conheço o homem». | {nicht} comes before the word it negates: {nicht hier} "not here". When it negates the whole sentence it goes near the end, after a definite object: {Ich kenne den Mann nicht} "I do not know the man". | {nicht} va antes de la palabra negada: {nicht hier} «no aquí». Cuando niega la frase entera, va cerca del final, después del objeto definido: {Ich kenne den Mann nicht} «no conozco al hombre».
+x es war sehr gut [GEN.1.31] :: Era muito bom. | It was very good. | Era muy bueno.
+x Du hast recht geantwortet [LUK.10.28] :: Respondeste bem. | You have answered rightly. | Has respondido bien.
+x und sie fürchteten sich sehr [LUK.2.9] :: E tiveram muito medo. | And they were greatly afraid. | Y tuvieron mucho miedo.
+x Dort singen die Kinder gern. :: Ali as crianças gostam de cantar. | The children like singing there. | Allí a los niños les gusta cantar.
+t Advérbios comuns | Common adverbs | Adverbios comunes
+h Tipo | Type | Tipo || Alemão | German | Alemán || Sentido | Meaning | Sentido
+- lugar | place | lugar || hier, da, dort || aqui, aí, ali | here, there, over there | aquí, ahí, allí
+- grau | degree | grado || sehr, genug || muito, bastante | very, enough | muy, bastante
+- foco | focus | foco || nur, auch || só, também | only, also | solo, también
+- modo | manner | modo || gut, gern || bem, com gosto | well, gladly | bien, con gusto
+? «Ele canta bem» é: | "He sings well" is: | «Él canta bien» es: :: Er singt gut. ;; Er singt guter. ;; Er singt gutes. :: Como advérbio, {gut} não recebe terminação. | As an adverb {gut} takes no ending. | Como adverbio, {gut} no recibe terminación.
+_ Complete: «Es war ___ gut» («Era muito bom»). | Fill in: "Es war ___ gut" ("It was very good"). | Completa: «Es war ___ gut» («Era muy bueno»). :: sehr :: Advérbio de grau, antes do adjetivo. | Adverb of degree, before the adjective. | Adverbio de grado, antes del adjetivo. :: {sehr} reforça adjetivos; {viel} indica quantidade. | {sehr} strengthens adjectives; {viel} expresses quantity. | {sehr} refuerza adjetivos; {viel} indica cantidad.
+? Qual frase tem a ordem certa? | Which sentence has the right order? | ¿Qué frase tiene el orden correcto? :: Hier wohnt der König. ;; Hier der König wohnt. ;; Der König hier wohnt. :: Com {hier} no começo, o verbo ocupa o segundo lugar. | With {hier} first, the verb takes second place. | Con {hier} al comienzo, el verbo ocupa el segundo lugar.
+& Ligue o advérbio ao sentido. | Match the adverb with its meaning. | Une el adverbio con su sentido. :: hier = aqui | here | aquí ;; dort = ali | over there | allí ;; nur = só | only | solo ;; auch = também | also | también :: {nur} limita e {auch} acrescenta: {nur du}, {auch du}. | {nur} limits and {auch} adds: {nur du}, {auch du}. | {nur} limita y {auch} añade: {nur du}, {auch du}.
+
+# Quando: os advérbios de tempo | When: adverbs of time | Cuándo: los adverbios de tiempo
+~ gestern, heute, morgen, immer, nie
+@ adj
+% LUK.2.11, MAT.6.11, 1CO.13.12
+<pt
+Estas palavras situam a ação no tempo. Como os outros advérbios, não mudam.
+
+## Os três dias
+
+{gestern} «ontem», {heute} «hoje», {morgen} «amanhã». Para a parte do dia, junta-se o nome: {heute Abend} «hoje à noite», {gestern Morgen} «ontem de manhã».
+
+## morgen, der Morgen, morgens
+
+{morgen} minúsculo é «amanhã». {der Morgen} é «a manhã». {morgens}, com {-s}, é «de manhã, toda manhã». Assim também {abends} «à noite» e {sonntags} «aos domingos».
+
+## Com que frequência
+
+{immer} «sempre», {oft} «muitas vezes», {manchmal} «às vezes», {nie} «nunca». {nie} já nega sozinho e dispensa {nicht}.
+
+## Agora, logo, ainda, já
+
+{jetzt} «agora», {dann} «então, depois», {bald} «em breve», {noch} «ainda», {schon} «já».
+
+## Tempo antes de lugar
+
+O tempo costuma vir antes do lugar: {Er kommt heute nach Berlin} «ele vem hoje a Berlim». No começo da frase, o verbo segue logo: {Heute kommt er} «hoje ele vem».
+
+## seit com presente
+
+{Ich wohne seit einem Jahr hier}: «moro aqui há um ano». O verbo fica no presente, porque a ação continua.
+>
+<en
+These words place the action in time. Like other adverbs, they do not change.
+
+## The three days
+
+{gestern} "yesterday", {heute} "today", {morgen} "tomorrow". For the part of the day add the noun: {heute Abend} "this evening", {gestern Morgen} "yesterday morning".
+
+## morgen, der Morgen, morgens
+
+{morgen} with a small letter is "tomorrow". {der Morgen} is "the morning". {morgens}, with {-s}, is "in the mornings". Likewise {abends} "in the evenings" and {sonntags} "on Sundays".
+
+## How often
+
+{immer} "always", {oft} "often", {manchmal} "sometimes", {nie} "never". {nie} negates by itself and needs no {nicht}.
+
+## Now, soon, still, already
+
+{jetzt} "now", {dann} "then", {bald} "soon", {noch} "still", {schon} "already".
+
+## Time before place
+
+Time usually comes before place, the reverse of the English habit: {Er kommt heute nach Berlin} "he is coming to Berlin today". At the start of the sentence the verb follows at once: {Heute kommt er} "today he is coming".
+
+## seit with the present
+
+{Ich wohne seit einem Jahr hier}: "I have lived here for a year". German uses the present, because the action continues.
+>
+<es
+Estas palabras sitúan la acción en el tiempo. Como los otros adverbios, no cambian.
+
+## Los tres días
+
+{gestern} «ayer», {heute} «hoy», {morgen} «mañana». Para la parte del día se añade el nombre: {heute Abend} «esta noche», {gestern Morgen} «ayer por la mañana».
+
+## morgen, der Morgen, morgens
+
+{morgen} en minúscula es «mañana», el día siguiente. {der Morgen} es «la mañana». {morgens}, con {-s}, es «por la mañana, cada mañana». Así también {abends} «por la noche» y {sonntags} «los domingos».
+
+## Con qué frecuencia
+
+{immer} «siempre», {oft} «a menudo», {manchmal} «a veces», {nie} «nunca». {nie} ya niega solo y no necesita {nicht}.
+
+## Ahora, pronto, todavía, ya
+
+{jetzt} «ahora», {dann} «entonces, después», {bald} «pronto», {noch} «todavía», {schon} «ya».
+
+## Tiempo antes de lugar
+
+El tiempo suele ir antes del lugar: {Er kommt heute nach Berlin} «él viene hoy a Berlín». Al comienzo de la frase, el verbo sigue enseguida: {Heute kommt er} «hoy viene».
+
+## seit con presente
+
+{Ich wohne seit einem Jahr hier}: «vivo aquí desde hace un año». El verbo va en presente, porque la acción continúa.
+>
+v gestern: ontem | yesterday | ayer
+v heute: hoje | today | hoy
+v morgen: amanhã | tomorrow | mañana (el día siguiente)
+v jetzt: agora | now | ahora
+v dann: então, depois | then | entonces, después
+v bald: em breve | soon | pronto
+v immer: sempre | always | siempre
+v oft: muitas vezes | often | a menudo
+v manchmal: às vezes | sometimes | a veces
+v nie: nunca | never | nunca
+v schon: já | already | ya
+v noch: ainda | still | todavía
+r {morgen} é «amanhã»; {der Morgen}, «a manhã»; {morgens}, «toda manhã». | {morgen} is "tomorrow"; {der Morgen}, "the morning"; {morgens}, "in the mornings". | {morgen} es «mañana» (el día siguiente); {der Morgen}, «la mañana»; {morgens}, «cada mañana».
+r O tempo costuma vir antes do lugar. | Time usually comes before place. | El tiempo suele ir antes del lugar.
+r {seit} + dativo com verbo no presente: ação que continua. | {seit} + dative with a present verb: an action still going on. | {seit} + dativo con verbo en presente: acción que continúa.
+n Para dizer há quanto tempo | How long ago | Para decir hace cuánto :: Para algo que já acabou usa-se {vor} com dativo: {vor einem Jahr} «há um ano», isto é, um ano atrás. {seit einem Jahr} é «há um ano e continua». | For something finished use {vor} with the dative: {vor einem Jahr} "a year ago". {seit einem Jahr} is "for a year now", still going on. | Para algo que ya terminó se usa {vor} con dativo: {vor einem Jahr} «hace un año». {seit einem Jahr} es «desde hace un año», y continúa.
+x denn euch ist heute der Heiland geboren [LUK.2.11] :: Porque hoje vos nasceu o Salvador. | For today the Savior is born to you. | Porque hoy os ha nacido el Salvador.
+x Unser täglich Brot gib uns heute. [MAT.6.11] :: Dá-nos hoje o nosso pão de cada dia. | Give us today our daily bread. | Danos hoy nuestro pan de cada día.
+x Wir sehen jetzt durch einen Spiegel [1CO.13.12] :: Agora vemos por um espelho. | Now we see through a mirror. | Ahora vemos por un espejo.
+x Morgens lese ich oft die Bibel. :: De manhã leio muitas vezes a Bíblia. | In the mornings I often read the Bible. | Por la mañana leo a menudo la Biblia.
+t Do nunca ao sempre | From never to always | Del nunca al siempre
+h Alemão | German | Alemán || Sentido | Meaning | Sentido || Exemplo | Example | Ejemplo
+- nie || nunca | never | nunca || Er singt nie.
+- manchmal || às vezes | sometimes | a veces || Er singt manchmal.
+- oft || muitas vezes | often | a menudo || Er singt oft.
+- immer || sempre | always | siempre || Er singt immer.
+? «Amanhã ele vem» é: | "Tomorrow he is coming" is: | «Mañana viene él» es: :: Morgen kommt er. ;; Morgen er kommt. ;; Er morgen kommt. :: O verbo ocupa o segundo lugar, e o sujeito vai depois dele. | The verb takes second place, and the subject follows it. | El verbo ocupa el segundo lugar, y el sujeto va después.
+_ Complete: «Unser täglich Brot gib uns ___» («Dá-nos hoje o nosso pão de cada dia»). | Fill in: "Unser täglich Brot gib uns ___" ("Give us today our daily bread"). | Completa: «Unser täglich Brot gib uns ___» («Danos hoy nuestro pan de cada día»). :: heute :: O dia entre {gestern} e {morgen}. | The day between {gestern} and {morgen}. | El día entre {gestern} y {morgen}. :: {heute} é «hoje» e não muda de forma. O {täglich} sem terminação é antigo; hoje se diz {unser tägliches Brot}. | {heute} is "today" and does not change its form. {täglich} without an ending is old; today people say {unser tägliches Brot}. | {heute} es «hoy» y no cambia de forma. El {täglich} sin terminación es antiguo; hoy se dice {unser tägliches Brot}.
+? O que significa {morgens}? | What does {morgens} mean? | ¿Qué significa {morgens}? :: de manhã, habitualmente | in the mornings | por la mañana, habitualmente ;; amanhã | tomorrow | el día siguiente ;; a manhã de um certo dia | the morning of one particular day | la mañana de cierto día :: O {-s} final indica hábito, como em {abends} e {sonntags}. | The final {-s} shows habit, as in {abends} and {sonntags}. | La {-s} final indica hábito, como en {abends} y {sonntags}.
+& Ligue o advérbio ao sentido. | Match the adverb with its meaning. | Une el adverbio con su sentido. :: gestern = ontem | yesterday | ayer ;; jetzt = agora | now | ahora ;; bald = em breve | soon | pronto ;; noch = ainda | still | todavía :: {noch} diz que algo continua; {schon} diz que já aconteceu ou começou. | {noch} says that something continues; {schon} that it has happened or begun. | {noch} dice que algo continúa; {schon}, que ya ocurrió o empezó.
+
+# O presente | The present tense | El presente
+~ ich glaube, du glaubst, er glaubt
+@ verb
+% JHN.1.5, 1CO.13.7, PSA.121.3
+<pt
+O infinitivo, a forma do dicionário, termina quase sempre em {-en}: {glauben} «crer». Tira-se {-en} e põe-se a terminação da pessoa.
+
+## As terminações
+
+{ich glaube}, {du glaubst}, {er glaubt}, {wir glauben}, {ihr glaubt}, {sie glauben}. O tratamento formal {Sie} «o senhor, a senhora» usa a forma de «eles»: {Sie glauben}.
+
+## Verbos que mudam a vogal
+
+Só com {du} e {er}, muitos verbos trocam a vogal. De {e} para {i}: {geben}, {du gibst}, {er gibt}; {sprechen} «falar», {er spricht}. De {e} para {ie}: {sehen}, {er sieht}; {lesen}, {er liest}. De {a} para {ä}: {schlafen} «dormir», {er schläft}.
+
+## Um e de apoio
+
+Raiz em {-t} ou {-d} pede um {e} para se pronunciar: {arbeiten} «trabalhar», {er arbeitet}; {finden} «achar», {er findet}.
+
+## Um presente para tudo
+
+{Er liest} vale «ele lê» e «ele está lendo». O alemão não tem uma forma própria para a ação em curso, e o presente pode falar também do futuro próximo.
+>
+<en
+The infinitive, the dictionary form, almost always ends in {-en}: {glauben} "to believe". Take off {-en} and add the ending of the person.
+
+## The endings
+
+{ich glaube}, {du glaubst}, {er glaubt}, {wir glauben}, {ihr glaubt}, {sie glauben}. The polite form {Sie} "you" uses the "they" form: {Sie glauben}.
+
+## Verbs that change their vowel
+
+Only with {du} and {er}, many verbs change the vowel. From {e} to {i}: {geben}, {du gibst}, {er gibt}; {sprechen} "to speak", {er spricht}. From {e} to {ie}: {sehen}, {er sieht}; {lesen}, {er liest}. From {a} to {ä}: {schlafen} "to sleep", {er schläft}.
+
+## A supporting e
+
+A stem in {-t} or {-d} needs an {e} to be pronounceable: {arbeiten} "to work", {er arbeitet}; {finden} "to find", {er findet}.
+
+## One present for everything
+
+{Er liest} means both "he reads" and "he is reading". German has no special form for the action in progress, and the present can also speak of the near future.
+>
+<es
+El infinitivo, la forma del diccionario, termina casi siempre en {-en}: {glauben} «creer». Se quita {-en} y se pone la terminación de la persona.
+
+## Las terminaciones
+
+{ich glaube}, {du glaubst}, {er glaubt}, {wir glauben}, {ihr glaubt}, {sie glauben}. El tratamiento formal {Sie} «usted, ustedes» usa la forma de «ellos»: {Sie glauben}.
+
+## Verbos que cambian la vocal
+
+Solo con {du} y {er}, muchos verbos cambian la vocal. De {e} a {i}: {geben}, {du gibst}, {er gibt}; {sprechen} «hablar», {er spricht}. De {e} a {ie}: {sehen}, {er sieht}; {lesen}, {er liest}. De {a} a {ä}: {schlafen} «dormir», {er schläft}.
+
+## Una e de apoyo
+
+La raíz en {-t} o {-d} pide una {e} para poder pronunciarse: {arbeiten} «trabajar», {er arbeitet}; {finden} «encontrar», {er findet}.
+
+## Un presente para todo
+
+{Er liest} vale «él lee» y «él está leyendo». El alemán no tiene una forma propia para la acción en curso, y el presente puede hablar también del futuro próximo.
+>
+v glauben: crer | to believe | creer
+v sprechen: falar | to speak | hablar
+v schlafen: dormir | to sleep | dormir
+v arbeiten: trabalhar | to work | trabajar
+v finden: achar, encontrar | to find | encontrar
+v scheinen: brilhar; parecer | to shine; to seem | brillar; parecer
+v hoffen: esperar (ter esperança) | to hope | esperar (tener esperanza)
+v leben: viver | to live | vivir
+v beten: orar | to pray | orar
+v alles: tudo | everything | todo
+r Terminações: {-e}, {-st}, {-t}, {-en}, {-t}, {-en}. | Endings: {-e}, {-st}, {-t}, {-en}, {-t}, {-en}. | Terminaciones: {-e}, {-st}, {-t}, {-en}, {-t}, {-en}.
+r A troca de vogal acontece só com {du} e {er}, {sie}, {es}. | The vowel change happens only with {du} and {er}, {sie}, {es}. | El cambio de vocal ocurre solo con {du} y {er}, {sie}, {es}.
+r Raiz em {-t} ou {-d}: {er arbeitet}, {er findet}. | Stem in {-t} or {-d}: {er arbeitet}, {er findet}. | Raíz en {-t} o {-d}: {er arbeitet}, {er findet}.
+n O -et antigo | The old -et | El -et antiguo :: A Bíblia de 1912 às vezes guarda um {e} que hoje caiu: {sie glaubet} é o atual {sie glaubt}, {er führet} é {er führt} «ele guia». O sentido é o mesmo. | The 1912 Bible sometimes keeps an {e} that has since dropped out: {sie glaubet} is today's {sie glaubt}, {er führet} is {er führt} "he leads". The meaning is the same. | La Biblia de 1912 a veces guarda una {e} que hoy cayó: {sie glaubet} es el actual {sie glaubt}, {er führet} es {er führt} «él guía». El sentido es el mismo.
+x Und das Licht scheint in der Finsternis [JHN.1.5] :: E a luz brilha nas trevas. | And the light shines in the darkness. | Y la luz brilla en las tinieblas.
+x sie glaubet alles, sie hoffet alles [1CO.13.7] :: Ele tudo crê, tudo espera (o amor). | It believes everything, it hopes everything (love). | Todo lo cree, todo lo espera (el amor).
+x der dich behütet schläft nicht [PSA.121.3] :: Aquele que te guarda não dorme. | He who keeps you does not sleep. | El que te guarda no duerme.
+x Er liest und betet jeden Tag. :: Ele lê e ora todos os dias. | He reads and prays every day. | Él lee y ora todos los días.
+t O presente | The present | El presente
+h Pessoa | Person | Persona || glauben || geben || schlafen || arbeiten
+- ich || glaube || gebe || schlafe || arbeite
+- du || glaubst || gibst || schläfst || arbeitest
+- er, sie, es || glaubt || gibt || schläft || arbeitet
+- wir || glauben || geben || schlafen || arbeiten
+- ihr || glaubt || gebt || schlaft || arbeitet
+- sie, Sie || glauben || geben || schlafen || arbeiten
+? Qual é o presente de {geben} com {er}? | What is the present of {geben} with {er}? | ¿Cuál es el presente de {geben} con {er}? :: er gibt ;; er gebt ;; er gibst :: O {e} vira {i}, e a terminação de {er} é {-t}. | The {e} becomes {i}, and the ending for {er} is {-t}. | La {e} pasa a {i}, y la terminación de {er} es {-t}.
+_ Complete com {scheinen}: «Das Licht ___ in der Finsternis» («A luz brilha nas trevas»). | Fill in with {scheinen}: "Das Licht ___ in der Finsternis" ("The light shines in the darkness"). | Completa con {scheinen}: «Das Licht ___ in der Finsternis» («La luz brilla en las tinieblas»). :: scheint :: Presente, terceira pessoa do singular. | Present, third person singular. | Presente, tercera persona del singular. :: {das Licht} vale como {es}: raiz {schein-} mais {-t}. | {das Licht} counts as {es}: stem {schein-} plus {-t}. | {das Licht} vale como {es}: raíz {schein-} más {-t}.
+? Como se diz «ele está lendo»? | How do you say "he is reading"? | ¿Cómo se dice «él está leyendo»? :: Er liest. ;; Er ist liest. ;; Er lest. :: O presente simples cobre a ação em curso, e {lesen} troca {e} por {ie}. | The simple present covers the action in progress, and {lesen} changes {e} to {ie}. | El presente simple cubre la acción en curso, y {lesen} cambia {e} por {ie}.
+& Ligue o pronome à forma de {sprechen}. | Match the pronoun with the form of {sprechen}. | Une el pronombre con la forma de {sprechen}. :: ich = spreche ;; du = sprichst ;; er = spricht ;; ihr = sprecht :: A vogal muda com {du} e {er}, mas não com {ihr}. | The vowel changes with {du} and {er}, but not with {ihr}. | La vocal cambia con {du} y {er}, pero no con {ihr}.
+
+# Verbos que aparecem em toda página | Verbs found on every page | Verbos que aparecen en cada página
+~ haben, werden, wissen, gehen, tun
+@ verb
+% REV.21.5, JHN.14.5, JHN.13.35
+<pt
+Você já conhece {sein}. Estes verbos o acompanham em quase todo texto.
+
+## haben
+
+{ich habe}, {du hast}, {er hat}, {wir haben}, {ihr habt}, {sie haben}. Como em português, usa-se «ter» com {Hunger} «fome», {Durst} «sede» e {Angst} «medo»: {Ich habe Hunger} «tenho fome».
+
+## werden
+
+{ich werde}, {du wirst}, {er wird}, {wir werden}, {ihr werdet}, {sie werden}. Sozinho, é «tornar-se»: {Es wird Nacht} «anoitece». Mais adiante ele formará o futuro e a passiva.
+
+## wissen e kennen
+
+{wissen} é saber um fato: {ich weiß}, {du weißt}, {er weiß}, {wir wissen}. {kennen} é conhecer uma pessoa ou um lugar: {Ich kenne Maria}. É a mesma divisão de «saber» e «conhecer».
+
+## tun e machen
+
+Os dois são «fazer». {machen} é mais comum, sobretudo para produzir algo: {Brot machen}. {tun} fala do agir em geral: {Gutes tun} «fazer o bem». Presente: {ich tue}, {du tust}, {er tut}, {wir tun}.
+
+## gehen, kommen, sagen
+
+São regulares no presente: {er geht}, {er kommt}, {er sagt}.
+>
+<en
+You already know {sein}. These verbs keep it company in almost every text.
+
+## haben
+
+{ich habe}, {du hast}, {er hat}, {wir haben}, {ihr habt}, {sie haben}. Where English says "I am hungry", German uses "have" with {Hunger} "hunger", {Durst} "thirst" and {Angst} "fear": {Ich habe Hunger} "I am hungry".
+
+## werden
+
+{ich werde}, {du wirst}, {er wird}, {wir werden}, {ihr werdet}, {sie werden}. On its own it means "to become": {Es wird Nacht} "night is falling". Later it will form the future and the passive.
+
+## wissen and kennen
+
+English has one verb "to know"; German has two. {wissen} is knowing a fact: {ich weiß}, {du weißt}, {er weiß}, {wir wissen}. {kennen} is being acquainted with a person or place: {Ich kenne Maria}.
+
+## tun and machen
+
+{machen} is "to make" and often "to do": {Brot machen}. {tun} is "to do", acting in general: {Gutes tun} "to do good". Present: {ich tue}, {du tust}, {er tut}, {wir tun}.
+
+## gehen, kommen, sagen
+
+They are regular in the present: {er geht} "he goes", {er kommt} "he comes", {er sagt} "he says".
+>
+<es
+Ya conoces {sein}. Estos verbos lo acompañan en casi todo texto.
+
+## haben
+
+{ich habe}, {du hast}, {er hat}, {wir haben}, {ihr habt}, {sie haben}. Como en español, se usa «tener» con {Hunger} «hambre», {Durst} «sed» y {Angst} «miedo»: {Ich habe Hunger} «tengo hambre».
+
+## werden
+
+{ich werde}, {du wirst}, {er wird}, {wir werden}, {ihr werdet}, {sie werden}. Solo, es «llegar a ser, volverse»: {Es wird Nacht} «anochece». Más adelante formará el futuro y la pasiva.
+
+## wissen y kennen
+
+{wissen} es saber un hecho: {ich weiß}, {du weißt}, {er weiß}, {wir wissen}. {kennen} es conocer a una persona o un lugar: {Ich kenne Maria}. Es la misma división de «saber» y «conocer».
+
+## tun y machen
+
+Los dos son «hacer». {machen} es más común, sobre todo para producir algo: {Brot machen}. {tun} habla del actuar en general: {Gutes tun} «hacer el bien». Presente: {ich tue}, {du tust}, {er tut}, {wir tun}.
+
+## gehen, kommen, sagen
+
+Son regulares en presente: {er geht}, {er kommt}, {er sagt}.
+>
+v wissen: saber | to know (a fact) | saber
+v gehen: ir | to go | ir
+v sagen: dizer | to say | decir
+v tun: fazer, agir | to do | hacer, actuar
+v machen: fazer | to make, do | hacer
+v der Hunger=Hunger: fome | hunger | hambre
+v der Durst=Durst: sede | thirst | sed
+v die Angst=Angst: medo | fear | miedo
+v siehe=sehen: eis, vê | behold | he aquí, mira
+v wo: onde | where | dónde
+r {haben}: {habe}, {hast}, {hat}, {haben}, {habt}, {haben}.
+r {werden}: {werde}, {wirst}, {wird}, {werden}, {werdet}, {werden}.
+r Fato: {wissen}. Pessoa ou lugar: {kennen}. | A fact: {wissen}. A person or place: {kennen}. | Un hecho: {wissen}. Una persona o un lugar: {kennen}.
+n Um verbo sem -t | A verb without -t | Un verbo sin -t :: {ich weiß} e {er weiß} são iguais, sem terminação. O mesmo acontecerá com os verbos modais, como {ich kann}, {er kann} «posso, pode». Em João 13:35, {so} é uma forma antiga de dizer «se»; hoje, {wenn}. | {ich weiß} and {er weiß} are the same, with no ending. The same will happen with the modal verbs, such as {ich kann}, {er kann} "I can, he can". In John 13:35 {so} is an old way of saying "if"; today, {wenn}. | {ich weiß} y {er weiß} son iguales, sin terminación. Lo mismo pasará con los verbos modales, como {ich kann}, {er kann} «puedo, puede». En Juan 13:35, {so} es una forma antigua de decir «si»; hoy, {wenn}.
+x Siehe, ich mache alles neu! [REV.21.5] :: Eis que faço tudo novo! | Behold, I make everything new! | ¡Mira, yo hago todo nuevo!
+x HERR, wir wissen nicht, wo du hin gehst [JHN.14.5] :: Senhor, não sabemos para onde vais. | Lord, we do not know where you are going. | Señor, no sabemos adónde vas.
+x so ihr Liebe untereinander habt [JHN.13.35] :: Se tiverdes amor uns aos outros. | If you have love for one another. | Si tenéis amor los unos por los otros.
+x Er hat Hunger und macht Brot. :: Ele tem fome e faz pão. | He is hungry and makes bread. | Él tiene hambre y hace pan.
+t Quatro verbos no presente | Four verbs in the present | Cuatro verbos en presente
+h Pessoa | Person | Persona || haben || werden || wissen || tun
+- ich || habe || werde || weiß || tue
+- du || hast || wirst || weißt || tust
+- er, sie, es || hat || wird || weiß || tut
+- wir || haben || werden || wissen || tun
+- ihr || habt || werdet || wisst || tut
+- sie, Sie || haben || werden || wissen || tun
+? «Eu sei» é: | "I know" (a fact) is: | «Yo sé» es: :: ich weiß ;; ich wissen ;; ich weißt :: Com {ich}, {wissen} vira {weiß}, sem terminação. | With {ich}, {wissen} becomes {weiß}, with no ending. | Con {ich}, {wissen} pasa a {weiß}, sin terminación.
+_ Complete com {haben}: «Er ___ Hunger» («Ele tem fome»). | Fill in with {haben}: "Er ___ Hunger" ("He is hungry"). | Completa con {haben}: «Er ___ Hunger» («Él tiene hambre»). :: hat :: O {b} do infinitivo desaparece. | The {b} of the infinitive disappears. | La {b} del infinitivo desaparece. :: {du hast} e {er hat} perdem o {b}. | {du hast} and {er hat} lose the {b}. | {du hast} y {er hat} pierden la {b}.
+? «Conheço Maria» é: | "I know Maria" is: | «Conozco a María» es: :: Ich kenne Maria. ;; Ich weiß Maria. ;; Ich habe Maria. :: Para pessoas usa-se {kennen}; {wissen} é para fatos. | For people use {kennen}; {wissen} is for facts. | Para personas se usa {kennen}; {wissen} es para hechos.
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: gehen = ir | to go | ir ;; kommen = vir | to come | venir ;; sagen = dizer | to say | decir ;; werden = tornar-se | to become | llegar a ser :: Cuidado com {werden}: parece uma forma de futuro, mas sozinho é «tornar-se». | {werden} looks like a future form, but on its own it is "to become". | {werden} parece una forma de futuro, pero solo significa «llegar a ser».
+
+# Verbos que se separam | Verbs that split | Verbos que se separan
+~ aufstehen: ich stehe auf
+@ verb
+% REV.3.20, PSA.121.1, JHN.1.11
+<pt
+Muitos verbos têm na frente uma pequena palavra, como {auf}, {an}, {aus}, {ein}, {mit}, {vor}, {zu}, {zurück}. Ela muda o sentido: {stehen} é «estar de pé»; {aufstehen}, «levantar-se».
+
+## No presente, ela vai para o fim
+
+{Ich stehe um sechs Uhr auf} «levanto-me às seis». O verbo conjugado fica em segundo lugar e a partícula fecha a frase. Por isso, leia até o ponto antes de traduzir: {Er macht die Tür auf} é «ele abre a porta»; {Er macht die Tür zu}, «ele fecha a porta».
+
+## Quando ela fica junta
+
+No infinitivo, a palavra fica inteira: {Ich will aufstehen} «quero levantar-me». Se há {zu}, ele entra no meio: {aufzustehen}. Numa oração com o verbo no fim, também fica inteira: {dass er aufsteht} «que ele se levanta».
+
+## Como reconhecer
+
+A força da voz cai na partícula: AUFstehen, ANkommen «chegar». É assim que ela se distingue dos prefixos que não se separam, tema da próxima lição.
+>
+<en
+Many verbs carry a small word in front, such as {auf}, {an}, {aus}, {ein}, {mit}, {vor}, {zu}, {zurück}. It changes the meaning, much like "get" and "get up": {stehen} is "to stand"; {aufstehen}, "to get up".
+
+## In the present it goes to the end
+
+{Ich stehe um sechs Uhr auf} "I get up at six o'clock". The conjugated verb stays second and the particle closes the sentence. So read to the full stop before translating: {Er macht die Tür auf} is "he opens the door"; {Er macht die Tür zu}, "he closes the door".
+
+## When it stays joined
+
+In the infinitive the word is whole: {Ich will aufstehen} "I want to get up". If there is {zu}, it goes in the middle: {aufzustehen}. In a clause with the verb at the end it is whole as well: {dass er aufsteht} "that he gets up".
+
+## How to recognize it
+
+The stress falls on the particle: AUFstehen, ANkommen "to arrive". That is how it differs from the prefixes that do not separate, the subject of the next lesson.
+>
+<es
+Muchos verbos llevan delante una pequeña palabra, como {auf}, {an}, {aus}, {ein}, {mit}, {vor}, {zu}, {zurück}. Ella cambia el sentido: {stehen} es «estar de pie»; {aufstehen}, «levantarse».
+
+## En presente va al final
+
+{Ich stehe um sechs Uhr auf} «me levanto a las seis». El verbo conjugado queda en segundo lugar y la partícula cierra la frase. Por eso, lee hasta el punto antes de traducir: {Er macht die Tür auf} es «él abre la puerta»; {Er macht die Tür zu}, «él cierra la puerta».
+
+## Cuándo queda unida
+
+En el infinitivo, la palabra va entera: {Ich will aufstehen} «quiero levantarme». Si hay {zu}, entra en medio: {aufzustehen}. En una oración con el verbo al final también va entera: {dass er aufsteht} «que él se levanta».
+
+## Cómo reconocerla
+
+La fuerza de la voz cae en la partícula: AUFstehen, ANkommen «llegar». Así se distingue de los prefijos que no se separan, tema de la próxima lección.
+>
+v aufstehen: levantar-se | to get up | levantarse
+v ankommen: chegar | to arrive | llegar
+v anklopfen: bater à porta | to knock | llamar a la puerta
+v aufnehmen: acolher, receber | to receive, take in | acoger, recibir
+v aufheben: levantar, erguer | to lift up | levantar, alzar
+v einschlafen: adormecer | to fall asleep | dormirse
+v zurückkommen: voltar | to come back | volver
+v aufmachen: abrir | to open | abrir
+v zumachen: fechar | to close | cerrar
+v stehen: estar de pé | to stand | estar de pie
+r No presente, a partícula vai para o fim da oração. | In the present the particle goes to the end of the clause. | En presente, la partícula va al final de la oración.
+r No infinitivo e com o verbo no fim, tudo fica junto. | In the infinitive and with the verb at the end, everything is joined. | En el infinitivo y con el verbo al final, todo va junto.
+r A força cai na partícula: AUFstehen. | The stress falls on the particle: AUFstehen. | La fuerza cae en la partícula: AUFstehen.
+n Procure no dicionário certo | Look up the right word | Busca la palabra correcta :: Antes de procurar o verbo, veja se há uma partícula solta no fim. Em {Er kommt morgen an}, o verbo a procurar é {ankommen}, e não {kommen}. | Before looking up the verb, check for a loose particle at the end. In {Er kommt morgen an} the verb to look up is {ankommen}, not {kommen}. | Antes de buscar el verbo, mira si hay una partícula suelta al final. En {Er kommt morgen an}, el verbo que hay que buscar es {ankommen}, y no {kommen}.
+x ich stehe vor der Tür und klopfe an [REV.3.20] :: Estou à porta e bato. | I stand at the door and knock. | Estoy a la puerta y llamo.
+x Ich hebe meine Augen auf zu den Bergen [PSA.121.1] :: Ergo os meus olhos para os montes. | I lift up my eyes to the mountains. | Alzo mis ojos a los montes.
+x und die Seinen nahmen ihn nicht auf [JHN.1.11] :: E os seus não o receberam. | And his own did not receive him. | Y los suyos no lo recibieron.
+x Das Kind schläft bald ein. :: A criança logo adormece. | The child soon falls asleep. | El niño se duerme pronto.
+t A mesma base, outra partícula | Same base, another particle | La misma base, otra partícula
+h Infinitivo | Infinitive | Infinitivo || Presente | Present | Presente || Sentido | Meaning | Sentido
+- aufmachen || er macht auf || ele abre | he opens | él abre
+- zumachen || er macht zu || ele fecha | he closes | él cierra
+- ankommen || er kommt an || ele chega | he arrives | él llega
+- zurückkommen || er kommt zurück || ele volta | he comes back | él vuelve
+- mitkommen || er kommt mit || ele vem junto | he comes along | él viene también
+? «Levanto-me às seis» é: | "I get up at six" is: | «Me levanto a las seis» es: :: Ich stehe um sechs auf. ;; Ich aufstehe um sechs. ;; Ich auf stehe um sechs. :: O verbo fica em segundo lugar e {auf} vai para o fim. | The verb stays second and {auf} goes to the end. | El verbo queda en segundo lugar y {auf} va al final.
+_ Complete com {aufmachen}: «Er macht die Tür ___» («Ele abre a porta»). | Fill in with {aufmachen}: "Er macht die Tür ___" ("He opens the door"). | Completa con {aufmachen}: «Er macht die Tür ___» («Él abre la puerta»). :: auf :: Falta a partícula do verbo. | The particle of the verb is missing. | Falta la partícula del verbo. :: A partícula se solta e fecha a frase. | The particle comes loose and closes the sentence. | La partícula se suelta y cierra la frase.
+? Que verbo se procura no dicionário para «Er kommt heute zurück»? | Which verb do you look up for "Er kommt heute zurück"? | ¿Qué verbo se busca en el diccionario para «Er kommt heute zurück»? :: zurückkommen ;; kommen ;; ankommen :: {zurück} no fim pertence ao verbo: «ele volta hoje». | {zurück} at the end belongs to the verb: "he is coming back today". | {zurück} al final pertenece al verbo: «él vuelve hoy».
+& Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: aufstehen = levantar-se | to get up | levantarse ;; ankommen = chegar | to arrive | llegar ;; einschlafen = adormecer | to fall asleep | dormirse ;; zumachen = fechar | to close | cerrar :: {ein} em {einschlafen} marca a entrada no sono; {zu} em {zumachen} marca o fechar. | {ein} in {einschlafen} marks the entry into sleep; {zu} in {zumachen} marks closing. | {ein} en {einschlafen} marca la entrada en el sueño; {zu} en {zumachen} marca el cierre.

@@ -3,155 +3,64 @@ import { C, T, V } from '../shared.mts';
 export default {
   id: 11,
   title: T('O acusativo'),
-  subtitle: T('objeto direto e direção'),
+  subtitle: T('den Weg, mich, durch, für, ohne'),
   section: T('Os casos'),
-  body: C(`O acusativo marca aquilo que a ação do verbo atinge diretamente: o objeto, o affected person, o destino. Ich sehe den Mann, Ich schreibe ein Buch, Sie kaufen ein Haus. Em todos esses casos, o acusativo responde à pergunta em quem ou em quê incide a ação.
+  bibleRef: ['JHN.14.6', 'JHN.10.27', 'ROM.8.31'],
+  body: C(`O acusativo marca quem ou o que recebe a ação. No artigo, só o masculino muda: {Ich kenne den Weg} «conheço o caminho».
 
-O mesmo caso cobre a direção. Verbos de movimento pedem acusativo não para o ponto de partida, mas para o destino: Ich gehe in die Stadt, Wir fahren nach Berlin, Er läuft über die Brücke. Note a diferença com o português: Ich gehe in die Stadt é o destino; in der Stadt ist o lugar, e portanto dativo.
+## Os pronomes
 
-Há ainda um uso affected person, uso próprio do alemão: quando o dano recai sobre alguém, o acusativo marca a vítima. Er friert sich die Hände, Ich wasche mir die Haare, Er hat sich das Bein gebrochen. São construções com pronome reflexivo em dativo e objeto em acusativo, e o sentido é "fazer algo a si mesmo".
+{mich} «me», {dich} «te», {ihn} «o», {sie} «a», {es} para o neutro, {uns} «nos», {euch} «vos», {sie} «os, as». Na frase simples, costumam vir depois do verbo: {Ich kenne sie} «eu as conheço».
 
-Verbos com dois acusativos são mais raros, mas frequentes no REGISTER escritural: Ich schenke dir ein Buch, Er zeigt mir die Tür, Gott gab ihm ein Gesetz. A ordem padrão do alemão põe o destinatário (dativo) antes da coisa; quando os dois são acusativos, a ordem é marcada pelo caso do pronome.
+## Cinco preposições
 
-As preposições de acusativo são fixas, e são apenas estas: durch (através), für (para), gegen (contra), ohne (sem), um (em volta de, em torno de), bis (até), entlang (ao longo de). Com elas, o caso está garantido e não se negocia: durch den Wald, für dich, gegen meinen Willen, ohne Zweifel, um die Ecke, bis morgen, den Fluss entlang.`),
+{durch} «através de, por», {für} «para, por», {gegen} «contra», {ohne} «sem» e {um} «ao redor de» pedem acusativo: {durch den Fluss} «através do rio», {für mich} «para mim», {ohne ihn} «sem ele».
+
+## Tempo e medida
+
+Duração e frequência também ficam no acusativo: {den ganzen Tag} «o dia inteiro», {jeden Morgen} «toda manhã».
+
+## es gibt
+
+«Há» se diz {es gibt}, sempre no singular, com acusativo: {Es gibt einen Weg} «há um caminho».
+
+## Para onde
+
+Com {in} e {auf}, o acusativo mostra destino: {Er geht in den Garten} «ele entra no jardim». Esse contraste volta na lição das preposições.`),
   vocab: [
-    V('der Akkusativ', 'Akkusativ', 'o caso acusativo'),
-    V('sehen', 'sehen', 'ver (acusativo)'),
-    V('schreiben', 'schreiben', 'escrever'),
-    V('kaufen', 'kaufen', 'comprar'),
-    V('brauchen', 'brauchen', 'precisar'),
-    V('schenken', 'schenken', 'dar de presente'),
-    V('zeigen', 'zeigen', 'mostrar'),
-    V('durch', 'durch', 'através de (prep. de acusativo)'),
-    V('für', 'für', 'para (prep. de acusativo)'),
-    V('gegen', 'gegen', 'contra (prep. de acusativo)'),
-    V('ohne', 'ohne', 'sem (prep. de acusativo)'),
-    V('um', 'um', 'em torno de (prep. de acusativo)'),
-    V('entlang', 'entlang', 'ao longo de (prep. de acusativo)'),
-    V('sich waschen', 'waschen', 'lavar-se'),
-  ],
-  exercise: {
-    kind: 'choose',
-    prompt: T('Em "Ich gehe in die Stadt", que caso tem die?'),
-    options: [T('nominativo'), T('acusativo'), T('dativo'), T('genitivo')],
-    answer: 1,
-  },
-  exercises: [
-    {
-      kind: 'fill',
-      prompt: T('Complete a preposição: Ich gehe ___ Garten spazieren.'),
-      answer: 'im',
-      hint: T('in + dem = no jardim (destino).'),
-    },
-    {
-      kind: 'fill',
-      prompt: T('Complete o acusativo: Ich brauche ___ (o livro).'),
-      answer: 'das Buch',
-      hint: T('Neutro não muda no acusativo.'),
-    },
-    {
-      kind: 'choose',
-      prompt: T('Qual preposição exige acusativo?'),
-      options: [T('mit'), T('von'), T('durch'), T('bei')],
-      answer: 2,
-    },
-    {
-      kind: 'match',
-      prompt: T('Relacione a preposição ao caso.'),
-      pairs: [
-        { a: T('ohne'), b: T('acusativo') },
-        { a: T('für'), b: T('acusativo') },
-        { a: T('mit'), b: T('dativo') },
-      ],
-      answer: ['a', 'a', 'a'],
-    },
+    V('kennen', 'kennen', 'conhecer'),
+    V('durch', 'durch', 'através de, por'),
+    V('für', 'für', 'para, por'),
+    V('gegen', 'gegen', 'contra'),
+    V('ohne', 'ohne', 'sem'),
+    V('um', 'um', 'ao redor de'),
+    V('niemand', 'niemand', 'ninguém'),
+    V('jeder', 'jeder', 'cada, todo'),
+    V('der Morgen', 'Morgen', 'manhã'),
+    V('der Garten', 'Garten', 'jardim'),
+    V('es gibt', 'geben', 'há'),
   ],
   rules: [
-    {
-      n: '1',
-      text: T(
-        'O destino de um verbo de movimento é marcado por preposição de acusativo (in, an, auf, über) ou por substantivo sem preposição (nach Berlin, zu Hause).',
-      ),
-    },
-    {
-      n: '2',
-      text: T(
-        'A construção affected person tem sempre reflexivo em dativo: sich, mir, dir, ihm, ihr, uns, euch, ihnen — nunca mich em dativo.',
-      ),
-    },
-    {
-      n: '3',
-      text: T(
-        'Com dois acusativos, o primeiro costuma ser o pronome e mantém a ordem pronominal: Ich gebe ihm das Buch, Ich gebe es ihm.',
-      ),
-    },
-    {
-      n: '4',
-      text: T(
-        'Nomes próprios sem artigo tendem ao acusativo, sobretudo em construções de tempo: letzten Montag, nächsten Sommer, letzten Sonntag.',
-      ),
-    },
+    { n: '1', text: T('{durch}, {für}, {gegen}, {ohne}, {um} pedem acusativo.') },
+    { n: '2', text: T('Pronomes: {mich}, {dich}, {ihn}, {sie}, {es}, {uns}, {euch}, {sie}.') },
+    { n: '3', text: T('{es gibt} + acusativo serve para uma ou várias coisas.') },
   ],
   notes: [
-    {
-      label: T('Wo ou wohin'),
-      text: T(
-        'A pergunta wo? (onde?) pede dativo; a pergunta wohin? (para onde?) pede acusativo. Ich bin in der Schule (dativo, lugar) e Ich gehe in die Schule (acusativo, destino) usam o mesmo substantivo com artigos diferentes. É a pergunta, não a preposição, que decide o caso — e por isso wo e wohin são a melhor chave de toda a seção de preposições.',
-      ),
-    },
-    {
-      label: T('Ligação bíblica'),
-      text: T(
-        'Em João 3:16, Denn Gott hat seinen Sohn gegeben (dativo), dass die Welt gerettet werde (finalidade). O verbo dar mostra o padrão que acabamos de ver: o destinatário fica em dativo e a coisa dada em acusativo.',
-      ),
-    },
+    { label: T('denn durch mich'), text: T('Em João 14:6, {denn} quer dizer «senão, a não ser». Hoje se diria {außer durch mich}. O {denn} mais comum significa «pois». Em Romanos 8:31, {wider} é o atual {gegen}, e {mag} quer dizer «pode».') },
   ],
   examples: [
-    { text: 'Ich sehe den Mann.', gloss: T('Eu vejo o homem (objeto direto).') },
-    { text: 'Wir fahren nach Berlin.', gloss: T('Vamos para Berlim (destino sem artigo).') },
-    {
-      text: 'Er läuft über die Brücke.',
-      gloss: T('Ele corre sobre a ponte (über = acusativo, movimento).'),
-    },
-    { text: 'Ich bin in der Schule.', gloss: T('Estou na escola (in + dativo = lugar).') },
-    { text: 'Ich gehe in die Schule.', gloss: T('Vou para a escola (in + acusativo = destino).') },
-    { text: 'Er friert sich die Hände.', gloss: T('Ele congela as próprias mãos (afetado).') },
-    { text: 'Ich schenke ihr ein Buch.', gloss: T('Eu dou a ela um livro de presente.') },
-    {
-      text: 'Ohne Zweifel ist das richtig.',
-      gloss: T('Sem dúvida isso está certo (ohne + acusativo).'),
-    },
+    { text: 'niemand kommt zum Vater denn durch mich', gloss: T('Ninguém vem ao Pai senão por mim.') },
+    { text: 'und ich kenne sie', gloss: T('E eu as conheço.') },
+    { text: 'Ist Gott für uns, wer mag wider uns sein?', gloss: T('Se Deus é por nós, quem pode ser contra nós?') },
+    { text: 'Es gibt einen Garten hinter dem Haus.', gloss: T('Há um jardim atrás da casa.') },
   ],
   tables: [
-    {
-      caption: T('Usos do acusativo'),
-      head: ['Uso', 'Estrutura', 'Exemplo', 'Pergunta'],
-      rows: [
-        ['objeto direto', 'verbo + N', 'Ich sehe den Mann.', 'em quem?'],
-        ['destino', 'verbo de movimento + N', 'Wir fahren nach Berlin.', 'para onde?'],
-        ['pessoa afetada', 'reflexivo dativo + N', 'Er friert sich die Hände.', 'a quem acontece?'],
-        ['com complemento de direção', 'um + N', 'Er bog um die Ecke.', 'em torno de quê?'],
-        ['com duração', 'por + N', 'Zwei Wochen lang.', 'por quanto tempo?'],
-        [
-          'com dois acusativos',
-          'verbo + pronome + N',
-          'Ich schenke dir ein Buch.',
-          'a quem o quê?',
-        ],
-      ],
-    },
-    {
-      caption: T('Preposições de acusativo'),
-      head: ['Preposição', 'Significado', 'Exemplo'],
-      rows: [
-        ['durch', 'através de', 'durch den Wald gehen'],
-        ['für', 'para, por', 'für dich, für zwei Wochen'],
-        ['gegen', 'contra', 'gegen meinen Willen'],
-        ['ohne', 'sem', 'ohne Zweifel, ohne Geld'],
-        ['um', 'em torno de, para (mudar)', 'um die Ecke, um neun Uhr'],
-        ['bis', 'até', 'bis morgen, bis Leipzig'],
-        ['entlang', 'ao longo de', 'den Fluss entlang'],
-      ],
-    },
+    { caption: T('Pronomes no acusativo'), head: [T('Sujeito'), T('Acusativo'), T('Com für')], rows: [['ich', 'mich', 'für mich'], ['du', 'dich', 'für dich'], ['er', 'ihn', 'für ihn'], [T('sie (ela)'), 'sie', 'für sie'], ['es', 'es', 'für es'], ['wir', 'uns', 'für uns'], ['ihr', 'euch', 'für euch'], [T('sie (eles)'), 'sie', 'für sie']] },
+  ],
+  exercise: { kind: 'choose', prompt: T('Complete: «Er geht durch ___ Garten» («Ele passa pelo jardim»).'), options: [T('der'), T('dem'), T('den')], answer: 2, explanation: T('{durch} pede acusativo, e {Garten} é masculino.') },
+  exercises: [
+    { kind: 'fill', prompt: T('Complete com o pronome: «Gott ist für ___» («Deus é por nós»).'), answer: 'uns', hint: T('Acusativo de {wir}.'), explanation: T('{für} pede acusativo, e o acusativo de {wir} é {uns}.') },
+    { kind: 'choose', prompt: T('«Há um caminho» é:'), options: [T('Es gibt ein Weg.'), T('Es gibt einem Weg.'), T('Es gibt einen Weg.')], answer: 2, explanation: T('Depois de {es gibt} vem acusativo; {Weg} é masculino.') },
+    { kind: 'match', prompt: T('Ligue o sujeito ao pronome no acusativo.'), pairs: [{ a: 'ich', b: 'mich' }, { a: 'du', b: 'dich' }, { a: 'er', b: 'ihn' }, { a: 'wir', b: 'uns' }], answer: [0, 1, 2, 3], explanation: T('{ihn} tem o {n} do artigo {den}.') },
   ],
 };
