@@ -5,7 +5,7 @@ export default {
   title: T('O presente dos verbos'),
   subtitle: T('parlare, leggere, finire'),
   section: T('O nome e o verbo'),
-  bibleRef: ['JHN.3.16', 'JHN.10.27'],
+  bibleRef: ['JHN.11.25', 'MAT.7.8'],
   body: C(`O italiano tem três famílias de verbos: em {-are}, {-ere} e {-ire}. Tira-se esse final e põe-se a terminação da pessoa.
 
 ## Cada pessoa tem seu final

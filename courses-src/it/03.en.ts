@@ -5,7 +5,7 @@ export default {
   title: T('To be and to have: essere and avere'),
   subtitle: T('sono, sei, è; ho, hai, ha'),
   section: T('Noun and verb'),
-  bibleRef: ['JHN.8.12', 'JHN.14.6', 'PSA.23.4'],
+  bibleRef: ['JHN.8.12', 'JHN.14.2', 'PSA.23.4'],
   body: C(`These are the two most used verbs, and both are irregular.
 
 ## essere

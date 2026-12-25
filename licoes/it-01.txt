@@ -89,7 +89,7 @@ _ Ponha o artigo: «___ spirito» («o espírito»). | Add the article: "___ spi
 # O presente dos verbos | The present tense | El presente de los verbos
 ~ parlare, leggere, finire
 @ base
-% JHN.3.16, JHN.10.27
+% JHN.11.25, MAT.7.8
 <pt
 O italiano tem três famílias de verbos: em {-are}, {-ere} e {-ire}. Tira-se esse final e põe-se a terminação da pessoa.
 
@@ -180,7 +180,7 @@ _ Complete: «Dio ___ il mondo» (amare, presente). | Fill in: "Dio ___ il mondo
 # Ser e ter: essere e avere | To be and to have: essere and avere | Ser y tener: essere y avere
 ~ sono, sei, è; ho, hai, ha
 @ base
-% JHN.8.12, JHN.14.6, PSA.23.4
+% JHN.8.12, JHN.14.2, PSA.23.4
 <pt
 São os dois verbos mais usados, e os dois são irregulares.
 
@@ -194,7 +194,7 @@ São os dois verbos mais usados, e os dois são irregulares.
 
 ## Fome, sede, medo
 
-Como em português, usa-se «ter»: {ho fame} «tenho fome», {ho sete} «tenho sede», {ho paura} «tenho medo». A idade também: {ho vent’anni}.
+Como em português, usa-se «ter»: {ho fame} «tenho fome», {ho sete} «tenho sede», {ho paura} «tenho medo». A idade também: {ho vent’anni} «tenho vinte anos».
 
 ## C’è e ci sono
 
@@ -232,7 +232,7 @@ Son los dos verbos más usados, y los dos son irregulares.
 
 ## Hambre, sed, miedo
 
-Como en español, se usa «tener»: {ho fame} «tengo hambre», {ho sete} «tengo sed», {ho paura} «tengo miedo». La edad también: {ho vent’anni}.
+Como en español, se usa «tener»: {ho fame} «tengo hambre», {ho sete} «tengo sed», {ho paura} «tengo miedo». La edad también: {ho vent’anni} «tengo veinte años».
 
 ## C’è y ci sono
 

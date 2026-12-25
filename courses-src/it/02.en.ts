@@ -5,7 +5,7 @@ export default {
   title: T('The present tense'),
   subtitle: T('parlare, leggere, finire'),
   section: T('Noun and verb'),
-  bibleRef: ['JHN.3.16', 'JHN.10.27'],
+  bibleRef: ['JHN.11.25', 'MAT.7.8'],
   body: C(`Italian has three families of verbs: {-are}, {-ere} and {-ire}. Take that ending off and add the ending of the person.
 
 ## Each person has its ending

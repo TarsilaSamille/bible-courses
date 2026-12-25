@@ -5,7 +5,7 @@ export default {
   title: T('Ser y tener: essere y avere'),
   subtitle: T('sono, sei, è; ho, hai, ha'),
   section: T('El nombre y el verbo'),
-  bibleRef: ['JHN.8.12', 'JHN.14.6', 'PSA.23.4'],
+  bibleRef: ['JHN.8.12', 'JHN.14.2', 'PSA.23.4'],
   body: C(`Son los dos verbos más usados, y los dos son irregulares.
 
 ## essere
@@ -18,7 +18,7 @@ export default {
 
 ## Hambre, sed, miedo
 
-Como en español, se usa «tener»: {ho fame} «tengo hambre», {ho sete} «tengo sed», {ho paura} «tengo miedo». La edad también: {ho vent’anni}.
+Como en español, se usa «tener»: {ho fame} «tengo hambre», {ho sete} «tengo sed», {ho paura} «tengo miedo». La edad también: {ho vent’anni} «tengo veinte años».
 
 ## C’è y ci sono
 

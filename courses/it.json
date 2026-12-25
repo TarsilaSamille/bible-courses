@@ -391,8 +391,8 @@
         "es": "El nombre y el verbo"
       },
       "bibleRef": [
-        "JHN.3.16",
-        "JHN.10.27"
+        "JHN.11.25",
+        "MAT.7.8"
       ],
       "body": {
         "pt": "O italiano tem três famílias de verbos: em {-are}, {-ere} e {-ire}. Tira-se esse final e põe-se a terminação da pessoa.\n\n## Cada pessoa tem seu final\n\n«Eu» termina em {-o}: {parlo} «falo», {leggo} «leio», {dormo} «durmo». «Tu» termina em {-i}: {parli}, {leggi}, {dormi}. «Nós» é sempre {-iamo}: {parliamo}, {leggiamo}, {dormiamo}.\n\n## O pronome é opcional\n\nComo o final já diz quem é, {io} e {tu} só aparecem para dar destaque: {credo} «creio», {io credo} «eu é que creio».\n\n## Verbos com -isc-\n\nMuitos verbos em {-ire} ganham {-isc-} em todas as pessoas, menos «nós» e «vós»: {finisco}, {finisci}, {finisce}, {finiamo}, {finite}, {finiscono}. O mesmo acontece com {capire} «entender».\n\n## O tom\n\nNo infinitivo em {-are} e {-ire} a força cai no {a} e no {i}: parlÀre, finÌre. Em «eles», ela fica atrás: PÀRlano.",
@@ -751,13 +751,13 @@
       },
       "bibleRef": [
         "JHN.8.12",
-        "JHN.14.6",
+        "JHN.14.2",
         "PSA.23.4"
       ],
       "body": {
-        "pt": "São os dois verbos mais usados, e os dois são irregulares.\n\n## essere\n\n{sono}, {sei}, {è}, {siamo}, {siete}, {sono}. Ele cobre o nosso «ser» e quase todo o «estar»: {Dio è amore} «Deus é amor», {tu sei con me} «tu estás comigo». {sono} vale para «eu» e «eles»; o contexto resolve.\n\n## avere\n\n{ho}, {hai}, {ha}, {abbiamo}, {avete}, {hanno}. O {h} não se pronuncia. Ele só separa na escrita {ha} «tem» de {a} «a», e {hanno} de {anno} «ano».\n\n## Fome, sede, medo\n\nComo em português, usa-se «ter»: {ho fame} «tenho fome», {ho sete} «tenho sede», {ho paura} «tenho medo». A idade também: {ho vent’anni}.\n\n## C’è e ci sono\n\n«Há» se diz {c’è} no singular e {ci sono} no plural: {c’è luce} «há luz», {ci sono molte dimore} «há muitas moradas».",
+        "pt": "São os dois verbos mais usados, e os dois são irregulares.\n\n## essere\n\n{sono}, {sei}, {è}, {siamo}, {siete}, {sono}. Ele cobre o nosso «ser» e quase todo o «estar»: {Dio è amore} «Deus é amor», {tu sei con me} «tu estás comigo». {sono} vale para «eu» e «eles»; o contexto resolve.\n\n## avere\n\n{ho}, {hai}, {ha}, {abbiamo}, {avete}, {hanno}. O {h} não se pronuncia. Ele só separa na escrita {ha} «tem» de {a} «a», e {hanno} de {anno} «ano».\n\n## Fome, sede, medo\n\nComo em português, usa-se «ter»: {ho fame} «tenho fome», {ho sete} «tenho sede», {ho paura} «tenho medo». A idade também: {ho vent’anni} «tenho vinte anos».\n\n## C’è e ci sono\n\n«Há» se diz {c’è} no singular e {ci sono} no plural: {c’è luce} «há luz», {ci sono molte dimore} «há muitas moradas».",
         "en": "These are the two most used verbs, and both are irregular.\n\n## essere\n\n{sono}, {sei}, {è}, {siamo}, {siete}, {sono}. It is \"to be\": {Dio è amore} \"God is love\", {tu sei con me} \"you are with me\". {sono} works for \"I\" and \"they\"; the context decides.\n\n## avere\n\n{ho}, {hai}, {ha}, {abbiamo}, {avete}, {hanno}. The {h} is silent. It only separates in writing {ha} \"has\" from {a} \"to\", and {hanno} from {anno} \"year\".\n\n## Hunger, thirst, fear\n\nWhere English says \"I am\", Italian says \"I have\": {ho fame} \"I am hungry\", {ho sete} \"I am thirsty\", {ho paura} \"I am afraid\". Age too: {ho vent’anni} \"I am twenty\".\n\n## C’è and ci sono\n\n\"There is\" is {c’è} and \"there are\" is {ci sono}: {c’è luce} \"there is light\", {ci sono molte dimore} \"there are many dwellings\".",
-        "es": "Son los dos verbos más usados, y los dos son irregulares.\n\n## essere\n\n{sono}, {sei}, {è}, {siamo}, {siete}, {sono}. Cubre nuestro «ser» y casi todo el «estar»: {Dio è amore} «Dios es amor», {tu sei con me} «tú estás conmigo». {sono} vale para «yo» y «ellos»; el contexto resuelve.\n\n## avere\n\n{ho}, {hai}, {ha}, {abbiamo}, {avete}, {hanno}. La {h} no se pronuncia. Solo separa en la escritura {ha} «tiene» de {a} «a», y {hanno} de {anno} «año».\n\n## Hambre, sed, miedo\n\nComo en español, se usa «tener»: {ho fame} «tengo hambre», {ho sete} «tengo sed», {ho paura} «tengo miedo». La edad también: {ho vent’anni}.\n\n## C’è y ci sono\n\n«Hay» se dice {c’è} en singular y {ci sono} en plural: {c’è luce} «hay luz», {ci sono molte dimore} «hay muchas moradas»."
+        "es": "Son los dos verbos más usados, y los dos son irregulares.\n\n## essere\n\n{sono}, {sei}, {è}, {siamo}, {siete}, {sono}. Cubre nuestro «ser» y casi todo el «estar»: {Dio è amore} «Dios es amor», {tu sei con me} «tú estás conmigo». {sono} vale para «yo» y «ellos»; el contexto resuelve.\n\n## avere\n\n{ho}, {hai}, {ha}, {abbiamo}, {avete}, {hanno}. La {h} no se pronuncia. Solo separa en la escritura {ha} «tiene» de {a} «a», y {hanno} de {anno} «año».\n\n## Hambre, sed, miedo\n\nComo en español, se usa «tener»: {ho fame} «tengo hambre», {ho sete} «tengo sed», {ho paura} «tengo miedo». La edad también: {ho vent’anni} «tengo veinte años».\n\n## C’è y ci sono\n\n«Hay» se dice {c’è} en singular y {ci sono} en plural: {c’è luce} «hay luz», {ci sono molte dimore} «hay muchas moradas»."
       },
       "vocab": [
         {
@@ -11091,5 +11091,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g2c960b29"
+  "contentVersion": "1.0.0+g85218c9e"
 }
