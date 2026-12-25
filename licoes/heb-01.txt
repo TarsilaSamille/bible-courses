@@ -232,7 +232,7 @@ _ Ponha o artigo em {אֶרֶץ} e escreva a palavra inteira: ___ «a terra». |
 # Nomes: gênero e número | Nouns: gender and number | Nombres: género y número
 ~ סוּס, סוּסִים; תּוֹרָה, תּוֹרוֹת
 @ nome
-% GEN.1.27, GEN.5.4
+% GEN.1.27, GEN.5.4, GEN.27.22
 <pt
 Todo nome hebraico é masculino ou feminino. Há singular, plural e, para algumas palavras, o dual, que indica um par.
 
@@ -336,7 +336,7 @@ _ Escreva o plural de {סוּס}: ___ «cavalos». | Write the plural of {סוּ
 # Adjetivos | Adjectives | Adjetivos
 ~ אִישׁ טוֹב, אִשָּׁה טוֹבָה
 @ nome
-% GEN.1.16, GEN.1.31, PSA.100.5
+% GEN.1.16, GEN.1.31, PSA.100.5, DEU.8.7
 <pt
 O adjetivo hebraico vem depois do nome e concorda com ele em gênero e número. Tem quatro formas: {טוֹב} (tov) «bom», {טוֹבָה} (tova) «boa», {טוֹבִים} (tovim) «bons», {טוֹבוֹת} (tovot) «boas».
 

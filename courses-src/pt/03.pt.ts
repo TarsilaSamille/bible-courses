@@ -5,7 +5,7 @@ export default {
   title: T('O presente dos verbos'),
   subtitle: T('amo, recebo, parto; creio, ouço, sei'),
   section: T('O verbo: forma e tempo'),
-  bibleRef: ['JHN.21.15', 'MAT.7.8', 'PSA.22.2', 'JHN.8.12'],
+  bibleRef: ['JHN.21.15', 'MAT.7.8', 'PSA.22.2'],
   body: C(`Os verbos do português se dividem em três famílias, conforme o final do infinitivo, a forma sem pessoa: {-ar}, {-er}, {-ir}.
 
 ## As três famílias
@@ -59,7 +59,7 @@ O presente diz o que vale em geral: {aquele que pede recebe}. Para algo em andam
   exercise: { kind: 'choose', prompt: T('Quem age em {credes}?'), options: [T('vós'), T('tu'), T('eles')], answer: 0, explanation: T('{-des} marca {vós} em alguns verbos curtos: {credes}, {vedes}, {tendes}.') },
   exercises: [
     { kind: 'fill', prompt: T('Complete: «Eu ___ a tua voz» (ouvir, presente).'), answer: ['ouço', 'oiço'], hint: T('Leva cedilha.'), explanation: T('{ouvir} muda em «eu»: {ouço}. As outras pessoas têm v: {ouves}, {ouve}.') },
-    { kind: 'choose', prompt: T('«Eles creem» se escreve:'), options: [T('eles creem'), T('eles crêm'), T('eles crem')], answer: 0, explanation: T('A forma tem dois «e» e, na grafia atual, nenhum acento.') },
+    { kind: 'choose', prompt: T('Qual é a forma de {crer} para «eles», no presente?'), options: [T('eles creem'), T('eles crêm'), T('eles crem')], answer: 0, explanation: T('A forma tem dois «e» e, na grafia atual, nenhum acento.') },
     { kind: 'match', prompt: T('Ligue cada forma ao seu infinitivo.'), pairs: [{ a: 'sigo', b: 'seguir' }, { a: 'peço', b: 'pedir' }, { a: 'sei', b: 'saber' }, { a: 'vejo', b: 'ver' }], answer: [0, 1, 2, 3], explanation: T('São verbos que mudam em «eu», e por isso convém decorar essa forma.') },
   ],
 };

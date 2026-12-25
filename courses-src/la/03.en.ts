@@ -48,6 +48,7 @@ Each preposition calls for a case. {ad} "to, toward", {per} "through" and {ante}
   examples: [
     { text: 'In principio erat Verbum, et Verbum erat apud Deum', gloss: T('In the beginning was the Word, and the Word was with God.') },
     { text: 'Sic enim Deus dilexit mundum', gloss: T('For God so loved the world.') },
+    { text: 'In principio creavit Deus cælum et terram.', gloss: T('In the beginning God created heaven and earth.') },
     { text: 'Servus verbum domini portat.', gloss: T('The servant carries the master\'s word.') },
   ],
   tables: [

@@ -5,7 +5,7 @@ export default {
   title: T('The present tense'),
   subtitle: T('amo, recebo, parto; creio, ouço, sei'),
   section: T('The verb: form and tense'),
-  bibleRef: ['JHN.21.15', 'MAT.7.8', 'PSA.22.2', 'JHN.8.12'],
+  bibleRef: ['JHN.21.15', 'MAT.7.8', 'PSA.22.2'],
   body: C(`Portuguese verbs fall into three families, by the ending of the infinitive, the form with no person: {-ar}, {-er}, {-ir}.
 
 ## The three families
@@ -59,7 +59,7 @@ The present says what holds in general: {aquele que pede recebe} "the one who as
   exercise: { kind: 'choose', prompt: T('Who acts in {credes}?'), options: [T('vós'), T('tu'), T('eles')], answer: 0, explanation: T('{-des} marks {vós} in some short verbs: {credes}, {vedes}, {tendes}.') },
   exercises: [
     { kind: 'fill', prompt: T('Fill in: "Eu ___ a tua voz" (ouvir, present: "I hear your voice").'), answer: ['ouço', 'oiço'], hint: T('It has a cedilla.'), explanation: T('{ouvir} changes in "I": {ouço}. The other persons keep the v: {ouves}, {ouve}.') },
-    { kind: 'choose', prompt: T('"They believe" is written:'), options: [T('eles creem'), T('eles crêm'), T('eles crem')], answer: 0, explanation: T('The form has a double "e" and, in today\'s spelling, no accent.') },
+    { kind: 'choose', prompt: T('Which is the form of {crer} for "eles", in the present?'), options: [T('eles creem'), T('eles crêm'), T('eles crem')], answer: 0, explanation: T('The form has a double "e" and, in today\'s spelling, no accent.') },
     { kind: 'match', prompt: T('Match each form with its infinitive.'), pairs: [{ a: 'sigo', b: 'seguir' }, { a: 'peço', b: 'pedir' }, { a: 'sei', b: 'saber' }, { a: 'vejo', b: 'ver' }], answer: [0, 1, 2, 3], explanation: T('These verbs change in "I", so that form is worth memorizing.') },
   ],
 };

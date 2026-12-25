@@ -1039,6 +1039,14 @@
           }
         },
         {
+          "text": "In principio creavit Deus cælum et terram.",
+          "gloss": {
+            "pt": "No princípio Deus criou o céu e a terra.",
+            "en": "In the beginning God created heaven and earth.",
+            "es": "En el principio creó Dios el cielo y la tierra."
+          }
+        },
+        {
           "text": "Servus verbum domini portat.",
           "gloss": {
             "pt": "O servo leva a palavra do senhor.",
@@ -13280,5 +13288,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gdc5f1242"
+  "contentVersion": "1.0.0+g98ab6304"
 }

@@ -5,7 +5,7 @@ export default {
   title: T('Nomes de pessoas e o «de»'),
   subtitle: T('le roi, la reine; le Fils de Dieu'),
   section: T('O nome'),
-  bibleRef: ['LUK.1.38', 'JHN.4.18', 'JHN.20.17'],
+  bibleRef: ['LUK.1.38', 'JHN.20.17'],
   body: C(`Quando o nome fala de gente, o gênero segue quase sempre o sexo da pessoa.
 
 ## Pares diferentes

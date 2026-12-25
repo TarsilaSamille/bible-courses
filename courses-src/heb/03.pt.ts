@@ -5,7 +5,7 @@ export default {
   title: T('Nomes: gênero e número'),
   subtitle: T('סוּס, סוּסִים; תּוֹרָה, תּוֹרוֹת'),
   section: T('Nomes, adjetivos e pronomes'),
-  bibleRef: ['GEN.1.27', 'GEN.5.4'],
+  bibleRef: ['GEN.1.27', 'GEN.5.4', 'GEN.27.22'],
   body: C(`Todo nome hebraico é masculino ou feminino. Há singular, plural e, para algumas palavras, o dual, que indica um par.
 
 ## O feminino

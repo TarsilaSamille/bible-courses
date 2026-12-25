@@ -415,7 +415,7 @@ _ Passe para a negativa «J’ai une sœur»: «Je n’ai pas ___ sœur». | Mak
 # Nomes de pessoas e o «de» | Nouns for people and "of" | Nombres de personas y el «de»
 ~ le roi, la reine; le Fils de Dieu
 @ nome
-% LUK.1.38, JHN.4.18, JHN.20.17
+% LUK.1.38, JHN.20.17
 <pt
 Quando o nome fala de gente, o gênero segue quase sempre o sexo da pessoa.
 

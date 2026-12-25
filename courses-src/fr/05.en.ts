@@ -5,7 +5,7 @@ export default {
   title: T('Nouns for people and "of"'),
   subtitle: T('le roi, la reine; le Fils de Dieu'),
   section: T('The noun'),
-  bibleRef: ['LUK.1.38', 'JHN.4.18', 'JHN.20.17'],
+  bibleRef: ['LUK.1.38', 'JHN.20.17'],
   body: C(`When a noun is about people, its gender nearly always follows the sex of the person.
 
 ## Different pairs

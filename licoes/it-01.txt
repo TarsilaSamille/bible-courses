@@ -271,7 +271,7 @@ _ Complete: «Noi ___ figli di Dio» (essere, presente). | Fill in: "Noi ___ fig
 # Oito verbos essenciais | Eight essential verbs | Ocho verbos esenciales
 ~ andare, venire, fare, dire, dovere, potere, volere, sapere
 @ base
-% JHN.14.4-5, JHN.14.6
+% JHN.14.4-5, JHN.14.6, JHN.21.15
 <pt
 Estes verbos são irregulares e aparecem em toda página. Vale decorar o presente.
 
@@ -364,7 +364,7 @@ _ Complete: «Voi ___ venire» (potere, presente). | Fill in: "Voi ___ venire" (
 # O passado: passato prossimo | The past: passato prossimo | El pasado: passato prossimo
 ~ ho parlato, sono venuto
 @ pass
-% JHN.1.10-12, JHN.20.29
+% JHN.1.10-12, JHN.20.29, JHN.1.14
 <pt
 O passado mais usado tem duas partes: {avere} ou {essere} no presente, mais o particípio. {ho parlato} é «falei».
 

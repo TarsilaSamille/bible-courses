@@ -5,7 +5,7 @@ export default {
   title: T('Ocho verbos esenciales'),
   subtitle: T('andare, venire, fare, dire, dovere, potere, volere, sapere'),
   section: T('El nombre y el verbo'),
-  bibleRef: ['JHN.14.4-5', 'JHN.14.6'],
+  bibleRef: ['JHN.14.4-5', 'JHN.14.6', 'JHN.21.15'],
   body: C(`Estos verbos son irregulares y aparecen en cada página. Conviene memorizar el presente.
 
 ## Ir, venir, hacer, decir

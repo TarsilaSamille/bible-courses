@@ -5,7 +5,7 @@ export default {
   title: T('Adjetivos'),
   subtitle: T('אִישׁ טוֹב, אִשָּׁה טוֹבָה'),
   section: T('Nombres, adjetivos y pronombres'),
-  bibleRef: ['GEN.1.16', 'GEN.1.31', 'PSA.100.5'],
+  bibleRef: ['GEN.1.16', 'GEN.1.31', 'PSA.100.5', 'DEU.8.7'],
   body: C(`El adjetivo hebreo va después del nombre y concuerda con él en género y número. Tiene cuatro formas: {טוֹב} (tov) «bueno», {טוֹבָה} (tova) «buena», {טוֹבִים} (tovim) «buenos», {טוֹבוֹת} (tovot) «buenas».
 
 ## Junto al nombre

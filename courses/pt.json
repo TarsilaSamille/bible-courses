@@ -770,8 +770,7 @@
       "bibleRef": [
         "JHN.21.15",
         "MAT.7.8",
-        "PSA.22.2",
-        "JHN.8.12"
+        "PSA.22.2"
       ],
       "body": {
         "pt": "Os verbos do português se dividem em três famílias, conforme o final do infinitivo, a forma sem pessoa: {-ar}, {-er}, {-ir}.\n\n## As três famílias\n\nTira-se o final e põe-se a terminação da pessoa. {amar}: {amo}, {amas}, {ama}. {receber}: {recebo}, {recebes}, {recebe}. {partir} «ir embora; quebrar em partes»: {parto}, {partes}, {parte}.\n\n## vós\n\nO {vós} da Almeida termina em {-ais}, {-eis}, {-is}: {amais}, {recebeis}, {partis}. Quem lê a Bíblia precisa reconhecer essas formas, mesmo sem usá-las na fala.\n\n## Os que mudam em «eu»\n\n{ouvir} faz {ouço}, {pedir} faz {peço}, {seguir} faz {sigo}, {conhecer} faz {conheço}, {saber} faz {sei}, {poder} faz {posso}. Nas outras pessoas, {ouves}, {pedes}, {segues} e {conheces} são regulares na escrita.\n\n## crer e ver\n\n{creio}, {crês}, {crê}, {cremos}, {credes}, {creem}. {vejo}, {vês}, {vê}, {vemos}, {vedes}, {veem}.\n\n## Para que serve\n\nO presente diz o que vale em geral: {aquele que pede recebe}. Para algo em andamento agora, o Brasil prefere {estar} + {-ndo}: {estou lendo} «leio neste momento».",
@@ -1048,9 +1047,9 @@
         {
           "kind": "choose",
           "prompt": {
-            "pt": "«Eles creem» se escreve:",
-            "en": "\"They believe\" is written:",
-            "es": "«Ellos creen» se escribe:"
+            "pt": "Qual é a forma de {crer} para «eles», no presente?",
+            "en": "Which is the form of {crer} for \"eles\", in the present?",
+            "es": "¿Cuál es la forma de {crer} para «eles», en presente?"
           },
           "options": [
             {
@@ -11742,5 +11741,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gbb14a5be"
+  "contentVersion": "1.0.0+g28a3f993"
 }

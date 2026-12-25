@@ -910,7 +910,8 @@
       },
       "bibleRef": [
         "GEN.1.27",
-        "GEN.5.4"
+        "GEN.5.4",
+        "GEN.27.22"
       ],
       "body": {
         "pt": "Todo nome hebraico é masculino ou feminino. Há singular, plural e, para algumas palavras, o dual, que indica um par.\n\n## O feminino\n\nO masculino singular não tem marca. O feminino termina muitas vezes em {־ָה} ou em {־ת}: {תּוֹרָה} (tora) «ensino», {בַּת} (bat) «filha», {בְּרִית} (berit) «aliança».\n\n## O plural\n\nO final comum do masculino é {־ִים}: {סוּס} (sus) «cavalo», {סוּסִים} (susim) «cavalos». O do feminino é {־וֹת}: {תּוֹרוֹת} (torot) «ensinos, leis».\n\n## O dual\n\nO final {־ַיִם} aparece no que vem aos pares: {יָד} (yad) «mão», {יָדַיִם} (yadayim) «duas mãos, mãos». Também está em {יוֹמַיִם} (yomayim) «dois dias».\n\n## O final engana\n\nO final do plural nem sempre mostra o gênero. {אָב} (av) «pai» é masculino e faz {אָבוֹת} (avot). {עִיר} (ʿir) «cidade» é feminino e faz {עָרִים} (ʿarim). {אִשָּׁה} (ishsha) «mulher» faz {נָשִׁים} (nashim).\n\n## Femininos sem marca\n\n{אֶרֶץ} (erets) «terra» e {רוּחַ} (ruaḥ) «espírito», em geral, são femininos. As partes do corpo que vêm aos pares também costumam ser femininas, como {יָד} e {עַיִן} (ʿayin) «olho».",
@@ -1332,7 +1333,8 @@
       "bibleRef": [
         "GEN.1.16",
         "GEN.1.31",
-        "PSA.100.5"
+        "PSA.100.5",
+        "DEU.8.7"
       ],
       "body": {
         "pt": "O adjetivo hebraico vem depois do nome e concorda com ele em gênero e número. Tem quatro formas: {טוֹב} (tov) «bom», {טוֹבָה} (tova) «boa», {טוֹבִים} (tovim) «bons», {טוֹבוֹת} (tovot) «boas».\n\n## Junto do nome\n\n{אִישׁ טוֹב} (ish tov) «um homem bom», {אִשָּׁה טוֹבָה} (ishsha tova) «uma mulher boa». Se o nome é definido, o adjetivo também leva artigo: {הָאִישׁ הַטּוֹב} (haish hattov) «o homem bom», ao pé da letra «o homem o bom».\n\n## Como afirmação\n\nSem artigo no adjetivo, a frase afirma algo: {הָאִישׁ טוֹב} (haish tov) «o homem é bom». O hebraico não precisa do verbo «ser» aqui. O adjetivo pode vir antes: {טוֹב הָאִישׁ} (tov haish), com o mesmo sentido básico.\n\n## Concordar com o gênero\n\nVale o gênero real do nome, não o final dele. {עָרִים} (ʿarim) «cidades» é feminino, por isso {עָרִים גְּדֹלוֹת} (ʿarim gedolot) «cidades grandes». {אָבוֹת} (avot) «pais» é masculino, por isso {אָבוֹת טוֹבִים} (avot tovim) «pais bons».\n\n## Vogal que se encurta\n\nEm {גָּדוֹל} (gadol) «grande» a primeira vogal vira sheva quando a palavra cresce: {גְּדוֹלָה} (gedola), {גְּדוֹלִים} (gedolim).",
@@ -12204,5 +12206,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gd465910c"
+  "contentVersion": "1.0.0+g090b9a2e"
 }

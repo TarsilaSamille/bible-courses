@@ -26,21 +26,21 @@
       "id": "heb",
       "lang": "heb",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gd465910c",
+      "contentVersion": "1.0.0+g090b9a2e",
       "lessons": 31,
       "file": "courses/heb.json",
-      "bytes": 496458,
-      "sha256": "02760868599ae831"
+      "bytes": 496498,
+      "sha256": "aff01dc2fbc1ddb0"
     },
     {
       "id": "la",
       "lang": "la",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gdc5f1242",
+      "contentVersion": "1.0.0+g98ab6304",
       "lessons": 31,
       "file": "courses/la.json",
-      "bytes": 487544,
-      "sha256": "afc3ea67c34adc95"
+      "bytes": 487864,
+      "sha256": "ca74de5b16d0a469"
     },
     {
       "id": "es",
@@ -56,41 +56,41 @@
       "id": "fr",
       "lang": "fr",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g4dcd340d",
+      "contentVersion": "1.0.0+g1c5be338",
       "lessons": 37,
       "file": "courses/fr.json",
-      "bytes": 516391,
-      "sha256": "2180bd9e25c27855"
+      "bytes": 516371,
+      "sha256": "35efd1f3aad7c326"
     },
     {
       "id": "de",
       "lang": "de",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g3914cc3d",
+      "contentVersion": "1.0.0+g9c38d37d",
       "lessons": 38,
       "file": "courses/de.json",
-      "bytes": 551045,
-      "sha256": "17921c2185ec0272"
+      "bytes": 551025,
+      "sha256": "de44de1f67b096b9"
     },
     {
       "id": "it",
       "lang": "it",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g85218c9e",
+      "contentVersion": "1.0.0+g355a25aa",
       "lessons": 31,
       "file": "courses/it.json",
-      "bytes": 391349,
-      "sha256": "b4a4e3db026478d8"
+      "bytes": 391390,
+      "sha256": "968585ccd6c7757d"
     },
     {
       "id": "pt",
       "lang": "pt",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gbb14a5be",
+      "contentVersion": "1.0.0+g28a3f993",
       "lessons": 31,
       "file": "courses/pt.json",
-      "bytes": 455632,
-      "sha256": "db518f0a7c0b85d5"
+      "bytes": 455698,
+      "sha256": "7d60ee4d2d911ae4"
     },
     {
       "id": "pt-gram",

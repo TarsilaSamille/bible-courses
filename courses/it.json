@@ -1113,7 +1113,8 @@
       },
       "bibleRef": [
         "JHN.14.4-5",
-        "JHN.14.6"
+        "JHN.14.6",
+        "JHN.21.15"
       ],
       "body": {
         "pt": "Estes verbos são irregulares e aparecem em toda página. Vale decorar o presente.\n\n## Ir, vir, fazer, dizer\n\n{vado} «vou», {vengo} «venho», {faccio} «faço», {dico} «digo». A terceira pessoa é {va}, {viene}, {fa}, {dice}.\n\n## Dever, poder, querer\n\n{devo} «devo», {posso} «posso», {voglio} «quero». Depois deles vem direto o infinitivo: {voglio leggere} «quero ler», {devi venire} «deves vir».\n\n## sapere e conoscere\n\n{so} «sei» vem de {sapere}: saber um fato ou saber fazer. {conosco} vem de {conoscere}: conhecer alguém ou um lugar. {so la via} é saber qual é o caminho; {conosco Maria} é conhecer Maria.\n\n## andare a, venire a\n\nCom outro verbo, põe-se {a}: {vado a pregare} «vou orar», {vengo a vedere} «venho ver». Aqui o movimento é real; não é um futuro, como em português.",
@@ -1504,7 +1505,8 @@
       },
       "bibleRef": [
         "JHN.1.10-12",
-        "JHN.20.29"
+        "JHN.20.29",
+        "JHN.1.14"
       ],
       "body": {
         "pt": "O passado mais usado tem duas partes: {avere} ou {essere} no presente, mais o particípio. {ho parlato} é «falei».\n\n## O particípio\n\n{-are} dá {-ato}: {parlato}. {-ere} dá {-uto}: {creduto}. {-ire} dá {-ito}: {dormito}. Vários são irregulares: {fatto} «feito», {detto} «dito», {scritto} «escrito», {visto} «visto», {venuto} «vindo».\n\n## avere ou essere\n\nA maioria usa {avere}. Usam {essere} os verbos de ir, vir, nascer, morrer, ficar e tornar-se, e todos os reflexivos: {sono andato}, {è nato}, {è diventato}.\n\n## A concordância\n\nCom {essere}, o particípio concorda com o sujeito: {Maria è venuta}, {i discepoli sono venuti}. Com {avere} ele fica em {-o}, a não ser que venha antes {lo}, {la}, {li} ou {le}: {l’ho vista} «eu a vi».\n\n## O outro passado\n\nA Bíblia também usa o {passato remoto}, de uma palavra só: {disse} «disse», {venne} «veio». Ele narra fatos distantes. {disse} e {ha detto} não são o mesmo tempo.",
@@ -11091,5 +11093,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g85218c9e"
+  "contentVersion": "1.0.0+g355a25aa"
 }

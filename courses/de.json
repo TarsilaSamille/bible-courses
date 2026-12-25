@@ -1201,8 +1201,7 @@
       },
       "bibleRef": [
         "LUK.15.11",
-        "LUK.1.37",
-        "MRK.4.40"
+        "LUK.1.37"
       ],
       "body": {
         "pt": "«Um» e «uma» são {ein} e {eine}. O masculino e o neutro usam {ein}: {ein Mann} «um homem», {ein Kind} «uma criança». O feminino usa {eine}: {eine Frau} «uma mulher».\n\n## No objeto direto\n\nOutra vez só o masculino muda: {Ich sehe einen Mann} «vejo um homem». Mas {Ich sehe eine Frau}, {Ich sehe ein Kind}.\n\n## Não existe «uns»\n\n{ein} não tem plural. «Tenho filhos» é {Ich habe Kinder}, sem artigo.\n\n## kein, a negação do nome\n\nPara negar um nome com {ein} ou sem artigo, usa-se {kein} «nenhum»: {Das ist kein Brot} «isto não é pão», {Ich habe keinen Bruder} «não tenho irmão». {kein} tem as mesmas terminações de {ein} e também plural: {keine Kinder}.\n\n## nicht, para o resto\n\n{nicht} «não» nega o verbo, o adjetivo ou o nome com artigo definido: {Er kommt nicht} «ele não vem», {Das ist nicht der Vater} «este não é o pai».",
@@ -14723,5 +14722,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g3914cc3d"
+  "contentVersion": "1.0.0+g9c38d37d"
 }

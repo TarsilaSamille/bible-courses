@@ -5,7 +5,7 @@ export default {
   title: T('ein, eine and kein'),
   subtitle: T('ein Mensch, eine Tür, kein Brot'),
   section: T('The articles'),
-  bibleRef: ['LUK.15.11', 'LUK.1.37', 'MRK.4.40'],
+  bibleRef: ['LUK.15.11', 'LUK.1.37'],
   body: C(`"A" and "an" are {ein} and {eine}. Masculine and neuter use {ein}: {ein Mann} "a man", {ein Kind} "a child". Feminine uses {eine}: {eine Frau} "a woman".
 
 ## In the direct object

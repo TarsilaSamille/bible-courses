@@ -5,7 +5,7 @@ export default {
   title: T('O passado: passato prossimo'),
   subtitle: T('ho parlato, sono venuto'),
   section: T('O passado e a leitura'),
-  bibleRef: ['JHN.1.10-12', 'JHN.20.29'],
+  bibleRef: ['JHN.1.10-12', 'JHN.20.29', 'JHN.1.14'],
   body: C(`O passado mais usado tem duas partes: {avere} ou {essere} no presente, mais o particípio. {ho parlato} é «falei».
 
 ## O particípio

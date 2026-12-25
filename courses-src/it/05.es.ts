@@ -5,7 +5,7 @@ export default {
   title: T('El pasado: passato prossimo'),
   subtitle: T('ho parlato, sono venuto'),
   section: T('El pasado y la lectura'),
-  bibleRef: ['JHN.1.10-12', 'JHN.20.29'],
+  bibleRef: ['JHN.1.10-12', 'JHN.20.29', 'JHN.1.14'],
   body: C(`El pasado más usado tiene dos partes: {avere} o {essere} en presente, más el participio. {ho parlato} es «hablé» o «he hablado».
 
 ## El participio

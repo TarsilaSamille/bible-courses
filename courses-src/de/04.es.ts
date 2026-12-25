@@ -5,7 +5,7 @@ export default {
   title: T('ein, eine y kein'),
   subtitle: T('ein Mensch, eine Tür, kein Brot'),
   section: T('Los artículos'),
-  bibleRef: ['LUK.15.11', 'LUK.1.37', 'MRK.4.40'],
+  bibleRef: ['LUK.15.11', 'LUK.1.37'],
   body: C(`«Un» y «una» son {ein} y {eine}. El masculino y el neutro usan {ein}: {ein Mann} «un hombre», {ein Kind} «un niño». El femenino usa {eine}: {eine Frau} «una mujer».
 
 ## En el objeto directo

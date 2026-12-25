@@ -5,7 +5,7 @@ export default {
   title: T('Nouns: gender and number'),
   subtitle: T('סוּס, סוּסִים; תּוֹרָה, תּוֹרוֹת'),
   section: T('Nouns, adjectives and pronouns'),
-  bibleRef: ['GEN.1.27', 'GEN.5.4'],
+  bibleRef: ['GEN.1.27', 'GEN.5.4', 'GEN.27.22'],
   body: C(`Every Hebrew noun is masculine or feminine. There is a singular, a plural and, for some words, a dual, which shows a pair.
 
 ## The feminine

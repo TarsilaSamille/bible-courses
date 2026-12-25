@@ -205,7 +205,7 @@ _ Complete: «Nós ___ filhos de Deus» (ser, presente). | Fill in: "Nós ___ fi
 # O presente dos verbos | The present tense | El presente de los verbos
 ~ amo, recebo, parto; creio, ouço, sei
 @ verbo
-% JHN.21.15, MAT.7.8, PSA.22.2, JHN.8.12
+% JHN.21.15, MAT.7.8, PSA.22.2
 <pt
 Os verbos do português se dividem em três famílias, conforme o final do infinitivo, a forma sem pessoa: {-ar}, {-er}, {-ir}.
 
@@ -303,7 +303,7 @@ h Pessoa | Person | Persona || amar || receber || partir
 - eles, vocês || amam || recebem || partem
 ? Quem age em {credes}? | Who acts in {credes}? | ¿Quién actúa en {credes}? :: vós ;; tu ;; eles :: {-des} marca {vós} em alguns verbos curtos: {credes}, {vedes}, {tendes}. | {-des} marks {vós} in some short verbs: {credes}, {vedes}, {tendes}. | {-des} marca {vós} en algunos verbos cortos: {credes}, {vedes}, {tendes}.
 _ Complete: «Eu ___ a tua voz» (ouvir, presente). | Fill in: "Eu ___ a tua voz" (ouvir, present: "I hear your voice"). | Completa: «Eu ___ a tua voz» (ouvir, presente: «oigo tu voz»). :: ouço ;; oiço :: Leva cedilha. | It has a cedilla. | Lleva cedilla. :: {ouvir} muda em «eu»: {ouço}. As outras pessoas têm v: {ouves}, {ouve}. | {ouvir} changes in "I": {ouço}. The other persons keep the v: {ouves}, {ouve}. | {ouvir} cambia en «yo»: {ouço}. Las otras personas tienen v: {ouves}, {ouve}.
-? «Eles creem» se escreve: | "They believe" is written: | «Ellos creen» se escribe: :: eles creem ;; eles crêm ;; eles crem :: A forma tem dois «e» e, na grafia atual, nenhum acento. | The form has a double "e" and, in today's spelling, no accent. | La forma lleva dos «e» y, en la grafía actual, ningún acento.
+? Qual é a forma de {crer} para «eles», no presente? | Which is the form of {crer} for "eles", in the present? | ¿Cuál es la forma de {crer} para «eles», en presente? :: eles creem ;; eles crêm ;; eles crem :: A forma tem dois «e» e, na grafia atual, nenhum acento. | The form has a double "e" and, in today's spelling, no accent. | La forma lleva dos «e» y, en la grafía actual, ningún acento.
 & Ligue cada forma ao seu infinitivo. | Match each form with its infinitive. | Une cada forma con su infinitivo. :: sigo = seguir ;; peço = pedir ;; sei = saber ;; vejo = ver :: São verbos que mudam em «eu», e por isso convém decorar essa forma. | These verbs change in "I", so that form is worth memorizing. | Son verbos que cambian en «yo», y por eso conviene memorizar esa forma.
 
 # O passado: amou e amava | The past: amou and amava | El pasado: amou y amava

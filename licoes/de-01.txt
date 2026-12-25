@@ -292,7 +292,7 @@ _ Ponha o artigo definido: «Hier ist ___ Mutter» («Aqui está a mãe»). | Ad
 # ein, eine e kein | ein, eine and kein | ein, eine y kein
 ~ ein Mensch, eine Tür, kein Brot
 @ art
-% LUK.15.11, LUK.1.37, MRK.4.40
+% LUK.15.11, LUK.1.37
 <pt
 «Um» e «uma» são {ein} e {eine}. O masculino e o neutro usam {ein}: {ein Mann} «um homem», {ein Kind} «uma criança». O feminino usa {eine}: {eine Frau} «uma mulher».
 

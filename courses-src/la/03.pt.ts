@@ -48,6 +48,7 @@ Cada preposição pede um caso. {ad} «para, até», {per} «por» e {ante} «an
   examples: [
     { text: 'In principio erat Verbum, et Verbum erat apud Deum', gloss: T('No princípio era a Palavra, e a Palavra estava junto de Deus.') },
     { text: 'Sic enim Deus dilexit mundum', gloss: T('Pois Deus amou assim o mundo.') },
+    { text: 'In principio creavit Deus cælum et terram.', gloss: T('No princípio Deus criou o céu e a terra.') },
     { text: 'Servus verbum domini portat.', gloss: T('O servo leva a palavra do senhor.') },
   ],
   tables: [

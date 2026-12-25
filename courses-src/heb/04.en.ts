@@ -5,7 +5,7 @@ export default {
   title: T('Adjectives'),
   subtitle: T('אִישׁ טוֹב, אִשָּׁה טוֹבָה'),
   section: T('Nouns, adjectives and pronouns'),
-  bibleRef: ['GEN.1.16', 'GEN.1.31', 'PSA.100.5'],
+  bibleRef: ['GEN.1.16', 'GEN.1.31', 'PSA.100.5', 'DEU.8.7'],
   body: C(`The Hebrew adjective comes after the noun and agrees with it in gender and number. It has four forms, all "good": {טוֹב} (tov) masculine, {טוֹבָה} (tova) feminine, {טוֹבִים} (tovim) masculine plural, {טוֹבוֹת} (tovot) feminine plural.
 
 ## Next to the noun

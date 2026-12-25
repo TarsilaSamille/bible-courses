@@ -269,6 +269,7 @@ r Aprenda a preposição junto com o caso: {per} + acusativo, {cum} + ablativo. 
 n Vocativos especiais | Special vocatives | Vocativos especiales :: {filius} faz {fili!} «filho!», e {Deus} fica {Deus}. {meus} «meu» faz {mi}, embora a Vulgata também diga {Deus meus} ao chamar. | {filius} gives {fili!} "son!", and {Deus} stays {Deus}. {meus} "my" gives {mi}, although the Vulgate also says {Deus meus} in addressing God. | {filius} hace {fili!} «¡hijo!», y {Deus} queda {Deus}. {meus} «mío» hace {mi}, aunque la Vulgata también dice {Deus meus} al llamar.
 x In principio erat Verbum, et Verbum erat apud Deum [JHN.1.1] :: No princípio era a Palavra, e a Palavra estava junto de Deus. | In the beginning was the Word, and the Word was with God. | En el principio era la Palabra, y la Palabra estaba junto a Dios.
 x Sic enim Deus dilexit mundum [JHN.3.16] :: Pois Deus amou assim o mundo. | For God so loved the world. | Pues Dios amó así al mundo.
+x In principio creavit Deus cælum et terram. [GEN.1.1] :: No princípio Deus criou o céu e a terra. | In the beginning God created heaven and earth. | En el principio creó Dios el cielo y la tierra.
 x Servus verbum domini portat. :: O servo leva a palavra do senhor. | The servant carries the master's word. | El siervo lleva la palabra del señor.
 t A segunda declinação | The second declension | La segunda declinación
 h Caso | Case | Caso || Sing. m. || Plur. m. || Sing. n. || Plur. n.

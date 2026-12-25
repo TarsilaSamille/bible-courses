@@ -5,7 +5,7 @@ export default {
   title: T('Eight essential verbs'),
   subtitle: T('andare, venire, fare, dire, dovere, potere, volere, sapere'),
   section: T('Noun and verb'),
-  bibleRef: ['JHN.14.4-5', 'JHN.14.6'],
+  bibleRef: ['JHN.14.4-5', 'JHN.14.6', 'JHN.21.15'],
   body: C(`These verbs are irregular and appear on every page. It pays to memorize the present.
 
 ## Go, come, do, say
