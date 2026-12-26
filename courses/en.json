@@ -2109,9 +2109,9 @@
             "es": "Usa el participio del mismo verbo."
           },
           "explanation": {
-            "pt": "A passiva é {be} + particípio, e o particípio de {give} é {given}, não {gave}.",
-            "en": "The passive is {be} + participle, and the participle of {give} is {given}, not {gave}.",
-            "es": "La pasiva es {be} + participio, y el participio de {give} es {given}, no {gave}."
+            "pt": "A passiva é {be} + particípio, e o particípio de {give} é {given} (e não {gave}).",
+            "en": "The passive is {be} + participle, and the participle of {give} is {given} (not {gave}).",
+            "es": "La pasiva es {be} + participio, y el participio de {give} es {given} (y no {gave})."
           }
         },
         {
@@ -11462,5 +11462,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gbfe2f70f"
+  "contentVersion": "1.0.0+g6fa05d94"
 }

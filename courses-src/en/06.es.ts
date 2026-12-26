@@ -58,7 +58,7 @@ Modal + {be} + participio: {it must be done} «hay que hacerlo».`),
   ],
   exercise: { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('She can hear.'), T('She cans hear.'), T('She can to hear.')], answer: 0, explanation: T('El modal no gana {-s}, y el verbo siguiente va sin {to}.') },
   exercises: [
-    { kind: 'fill', prompt: T('Pasa a la pasiva: «God gave the law»: «The law was ___ by God».'), answer: 'given', hint: T('Usa el participio del mismo verbo.'), explanation: T('La pasiva es {be} + participio, y el participio de {give} es {given}, no {gave}.') },
+    { kind: 'fill', prompt: T('Pasa a la pasiva: «God gave the law»: «The law was ___ by God».'), answer: 'given', hint: T('Usa el participio del mismo verbo.'), explanation: T('La pasiva es {be} + participio, y el participio de {give} es {given} (y no {gave}).') },
     { kind: 'choose', prompt: T('{You do not have to go} quiere decir:'), options: [T('no hace falta que vayas'), T('tienes prohibido ir'), T('no fuiste')], answer: 0, explanation: T('{do not have to} quita la obligación; quien prohíbe es {must not}.') },
     { kind: 'match', prompt: T('Une el modal con la idea.'), pairs: [{ a: 'can', b: T('capacidad') }, { a: 'must', b: T('obligación') }, { a: 'should', b: T('consejo') }, { a: 'will', b: T('futuro') }], answer: [0, 1, 2, 3], explanation: T('Cada modal añade una idea al verbo que sigue.') },
   ],

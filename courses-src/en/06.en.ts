@@ -58,7 +58,7 @@ Modal + {be} + participle: {it must be done} "someone has to do it".`),
   ],
   exercise: { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('She can hear.'), T('She cans hear.'), T('She can to hear.')], answer: 0, explanation: T('A modal takes no {-s}, and the next verb comes without {to}.') },
   exercises: [
-    { kind: 'fill', prompt: T('Turn into the passive: "God gave the law": "The law was ___ by God".'), answer: 'given', hint: T('Use the participle of the same verb.'), explanation: T('The passive is {be} + participle, and the participle of {give} is {given}, not {gave}.') },
+    { kind: 'fill', prompt: T('Turn into the passive: "God gave the law": "The law was ___ by God".'), answer: 'given', hint: T('Use the participle of the same verb.'), explanation: T('The passive is {be} + participle, and the participle of {give} is {given} (not {gave}).') },
     { kind: 'choose', prompt: T('{You do not have to go} means:'), options: [T('there is no need for you to go'), T('you are forbidden to go'), T('you did not go')], answer: 0, explanation: T('{do not have to} removes the duty; it is {must not} that forbids.') },
     { kind: 'match', prompt: T('Match the modal with the idea.'), pairs: [{ a: 'can', b: T('ability') }, { a: 'must', b: T('duty') }, { a: 'should', b: T('advice') }, { a: 'will', b: T('future') }], answer: [0, 1, 2, 3], explanation: T('Each modal adds an idea to the verb that follows.') },
   ],

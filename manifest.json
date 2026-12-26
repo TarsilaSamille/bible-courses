@@ -126,11 +126,11 @@
       "id": "en",
       "lang": "en",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gbfe2f70f",
+      "contentVersion": "1.0.0+g6fa05d94",
       "lessons": 31,
       "file": "courses/en.json",
-      "bytes": 448708,
-      "sha256": "76292093c9cd2f08"
+      "bytes": 448715,
+      "sha256": "f56df9afe1edf9e1"
     },
     {
       "id": "zh",
