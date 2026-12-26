@@ -5,7 +5,7 @@ export default {
   title: T('Os sufixos: «meu», «teu», «nosso»'),
   subtitle: T('סוּסִי, סוּסֵנוּ, אָבִינוּ'),
   section: T('Primeiros textos'),
-  bibleRef: ['PSA.27.1', 'PSA.119.105', 'RUT.1.16'],
+  bibleRef: ['PSA.27.1', 'PSA.119.105', 'RUT.1.16', 'ISA.9.6'],
   body: C(`«Meu», «teu» e «nosso» não são palavras à parte: são finais presos ao nome. Eles se chamam sufixos pronominais.
 
 ## No nome singular

@@ -5,7 +5,7 @@ export default {
   title: T('Suffixes: "my", "your", "our"'),
   subtitle: T('סוּסִי, סוּסֵנוּ, אָבִינוּ'),
   section: T('First texts'),
-  bibleRef: ['PSA.27.1', 'PSA.119.105', 'RUT.1.16'],
+  bibleRef: ['PSA.27.1', 'PSA.119.105', 'RUT.1.16', 'ISA.9.6'],
   body: C(`"My", "your" and "our" are not separate words: they are endings attached to the noun. They are called pronominal suffixes.
 
 ## On a singular noun

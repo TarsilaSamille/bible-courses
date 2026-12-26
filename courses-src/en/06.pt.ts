@@ -5,7 +5,7 @@ export default {
   title: T('Modais e voz passiva'),
   subtitle: T('must, may, can; it was made'),
   section: T('O verbo'),
-  bibleRef: ['JHN.3.30', 'JHN.3.7', 'JHN.1.3'],
+  bibleRef: ['JHN.3.30', 'JHN.3.7', 'EXO.20.13'],
   body: C(`Modais são verbos auxiliares curtos que dizem se algo é possível, permitido ou necessário.
 
 ## Os mais usados

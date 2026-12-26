@@ -2925,7 +2925,8 @@
       "bibleRef": [
         "PSA.27.1",
         "PSA.119.105",
-        "RUT.1.16"
+        "RUT.1.16",
+        "ISA.9.6"
       ],
       "body": {
         "pt": "«Meu», «teu» e «nosso» não são palavras à parte: são finais presos ao nome. Eles se chamam sufixos pronominais.\n\n## No nome singular\n\n{סוּס} (sus) «cavalo»: {סוּסִי} (susi) «meu cavalo», {סוּסְךָ} (susekha) «teu cavalo», dito a um homem, {סוּסֵךְ} (susekh), dito a uma mulher, {סוּסוֹ} (suso) «o cavalo dele», {סוּסָהּ} (susah) «o cavalo dela», {סוּסֵנוּ} (susenu) «nosso cavalo».\n\n## No nome plural\n\nUm {י} aparece antes do sufixo: {סוּסַי} (susay) «meus cavalos», {סוּסֶיךָ} (susekha) «teus cavalos», {סוּסָיו} (susav) «os cavalos dele», {סוּסֵינוּ} (susenu) «nossos cavalos».\n\n## Já é definido\n\nO nome com sufixo é definido e não leva artigo. O adjetivo que o acompanha leva: {סוּסִי הַטּוֹב} (susi hattov) «meu cavalo bom».\n\n## Com preposições\n\nOs mesmos finais se juntam às preposições: {לִי} (li) «a mim», {לְךָ} (lekha) «a ti», {לוֹ} (lo) «a ele», {לָנוּ} (lanu) «a nós». Com {לְ} se diz também posse, pois o hebraico não tem um verbo «ter»: {לִי סוּס} (li sus) «tenho um cavalo», ao pé da letra «a mim um cavalo».",
@@ -12206,5 +12207,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g090b9a2e"
+  "contentVersion": "1.0.0+gadc37880"
 }

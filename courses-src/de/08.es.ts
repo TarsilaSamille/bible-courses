@@ -5,7 +5,7 @@ export default {
   title: T('El plural'),
   subtitle: T('Tage, Kinder, Frauen, Engel, Autos'),
   section: T('Los sustantivos'),
-  bibleRef: ['JHN.10.27', 'JHN.15.5', 'LUK.15.11'],
+  bibleRef: ['JHN.10.27', 'JHN.15.5', 'JHN.14.2', 'LUK.15.11'],
   body: C(`El plural alemán tiene cinco modelos. El artículo es {die} en todos, y conviene aprender el plural junto con el nombre.
 
 ## Con -e

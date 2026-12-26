@@ -5,7 +5,7 @@ export default {
   title: T('Modales y voz pasiva'),
   subtitle: T('must, may, can; it was made'),
   section: T('El verbo'),
-  bibleRef: ['JHN.3.30', 'JHN.3.7', 'JHN.1.3'],
+  bibleRef: ['JHN.3.30', 'JHN.3.7', 'EXO.20.13'],
   body: C(`Los modales son verbos auxiliares cortos que dicen si algo es posible, permitido o necesario.
 
 ## Los más usados

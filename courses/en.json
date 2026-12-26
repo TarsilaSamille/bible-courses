@@ -1845,7 +1845,7 @@
       "bibleRef": [
         "JHN.3.30",
         "JHN.3.7",
-        "JHN.1.3"
+        "EXO.20.13"
       ],
       "body": {
         "pt": "Modais são verbos auxiliares curtos que dizem se algo é possível, permitido ou necessário.\n\n## Os mais usados\n\n{can} «poder, saber fazer», {may} «poder» de permissão ou possibilidade, {must} «ter de», {should} «deveria», {will} para o futuro.\n\n## Como funcionam\n\nEles não ganham {-s}, e o verbo seguinte fica na forma base, sem {to}: {he must increase} «é necessário que ele cresça». Negam com {not}, sem {do}: {we cannot see} «não podemos ver». Na pergunta, vêm antes do sujeito: {Can you hear?} «Você consegue ouvir?».\n\n{must not} proíbe: {you must not go} «você não pode ir». Já {do not have to} diz que não é preciso: {you do not have to go} «você não precisa ir».\n\n## A voz passiva\n\nNa passiva, o sujeito recebe a ação. Forma-se com {be} + particípio, a forma do verbo que equivale a «feito, escrito». Nos regulares ele é igual ao passado: {called}. Nos irregulares, aprende-se: {make}, {made}; {write}, {written}; {give}, {given}.\n\n{God made the world} «Deus fez o mundo» vira {the world was made by God} «o mundo foi feito por Deus».\n\n## Juntos\n\nModal + {be} + particípio: {it must be done} «isso tem de ser feito».",
@@ -11462,5 +11462,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gb80eeaba"
+  "contentVersion": "1.0.0+gbfe2f70f"
 }

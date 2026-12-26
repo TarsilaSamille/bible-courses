@@ -5,7 +5,7 @@ export default {
   title: T('Los sufijos: «mi», «tu», «nuestro»'),
   subtitle: T('סוּסִי, סוּסֵנוּ, אָבִינוּ'),
   section: T('Primeros textos'),
-  bibleRef: ['PSA.27.1', 'PSA.119.105', 'RUT.1.16'],
+  bibleRef: ['PSA.27.1', 'PSA.119.105', 'RUT.1.16', 'ISA.9.6'],
   body: C(`«Mi», «tu» y «nuestro» no son palabras aparte: son finales unidos al nombre. Se llaman sufijos pronominales.
 
 ## En el nombre singular

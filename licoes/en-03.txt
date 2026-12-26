@@ -183,7 +183,7 @@ v wise: sábio | having good judgement | sabio
 r Tempo: {in} + período, {on} + dia, {at} + hora. | Time: {in} + period, {on} + day, {at} + hour. | Tiempo: {in} + período, {on} + día, {at} + hora.
 r Lugar: {in} dentro, {on} sobre, {at} num ponto. | Place: {in} inside, {on} on a surface, {at} at a point. | Lugar: {in} dentro, {on} sobre, {at} en un punto.
 r Destino: {to}; entrada: {into}; {arrive} com {in} ou {at}. | Destination: {to}; entering: {into}; {arrive} with {in} or {at}. | Destino: {to}; entrada: {into}; {arrive} con {in} o {at}.
-n in the beginning | in the beginning | in the beginning :: Em João 1:1, {in the beginning} é «no princípio», como período de tempo, e leva {the}. {at the beginning of the letter} é o ponto onde a carta começa. | In John 1:1, {in the beginning} sees the start as a period of time, and it has {the}. {at the beginning of the letter} is the point where the letter starts. | En Juan 1:1, {in the beginning} es «en el principio», como período de tiempo, y lleva {the}. {at the beginning of the letter} es el punto donde empieza la carta.
+n in the beginning :: Em João 1:1, {in the beginning} é «no princípio», como período de tempo, e leva {the}. {at the beginning of the letter} é o ponto onde a carta começa. | In John 1:1, {in the beginning} sees the start as a period of time, and it has {the}. {at the beginning of the letter} is the point where the letter starts. | En Juan 1:1, {in the beginning} es «en el principio», como período de tiempo, y lleva {the}. {at the beginning of the letter} es el punto donde empieza la carta.
 x Now upon the first day of the week, very early in the morning [LUK.24.1] :: No primeiro dia da semana, bem cedo, de manhã. | At a very early hour on the first day of the week. | El primer día de la semana, muy de mañana.
 x Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king [MAT.2.1] :: Quando Jesus nasceu em Belém da Judeia, nos dias do rei Herodes. | When Jesus was born in Bethlehem, while Herod was king. | Cuando Jesús nació en Belén de Judea, en los días del rey Herodes.
 x And all the city was gathered together at the door [MRK.1.33] :: E toda a cidade estava reunida à porta. | The whole town had come to the entrance. | Y toda la ciudad estaba reunida a la puerta.
@@ -717,7 +717,7 @@ v stop: parar | to come to an end; to stand still | parar, dejar de
 v save: salvar | to rescue | salvar
 v lost=lose: perdido | that cannot be found | perdido
 v cease: cessar | to stop (formal) | cesar
-r {want}, {hope}, {decide}, {promise} + {to}. | {want}, {hope}, {decide}, {promise} + {to}. | {want}, {hope}, {decide}, {promise} + {to}.
+r {want}, {hope}, {decide}, {promise} + {to}.
 r {enjoy}, {finish}, {avoid} e preposições + {-ing}. | {enjoy}, {finish}, {avoid} and prepositions + {-ing}. | {enjoy}, {finish}, {avoid} y preposiciones + {-ing}.
 r «Quero que você…»: {I want you to} + forma base. | A wish about someone else: {I want you to} + base form. | «Quiero que tú…»: {I want you to} + forma base.
 n cease na KJV | cease in the KJV | cease en la KJV :: Em Atos 5:42, {they ceased not to teach} é «não cessavam de ensinar». No inglês de hoje: {they did not stop teaching}. | In Acts 5:42, {they ceased not to teach} means that they went on teaching. In today's English: {they did not stop teaching}. | En Hechos 5:42, {they ceased not to teach} es «no cesaban de enseñar». En el inglés de hoy: {they did not stop teaching}.

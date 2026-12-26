@@ -5,7 +5,7 @@ export default {
   title: T('Modals and the passive'),
   subtitle: T('must, may, can; it was made'),
   section: T('The verb'),
-  bibleRef: ['JHN.3.30', 'JHN.3.7', 'JHN.1.3'],
+  bibleRef: ['JHN.3.30', 'JHN.3.7', 'EXO.20.13'],
   body: C(`Modals are short helping verbs that say whether something is possible, allowed or necessary.
 
 ## The most common

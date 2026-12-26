@@ -680,7 +680,7 @@ _ Ponha {תּוֹרָה} no construto: ___ {יְהוָה} «a lei do Senhor». |
 # Os sufixos: «meu», «teu», «nosso» | Suffixes: "my", "your", "our" | Los sufijos: «mi», «tu», «nuestro»
 ~ סוּסִי, סוּסֵנוּ, אָבִינוּ
 @ texto
-% PSA.27.1, PSA.119.105, RUT.1.16
+% PSA.27.1, PSA.119.105, RUT.1.16, ISA.9.6
 <pt
 «Meu», «teu» e «nosso» não são palavras à parte: são finais presos ao nome. Eles se chamam sufixos pronominais.
 

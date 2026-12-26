@@ -5,7 +5,7 @@ export default {
   title: T('The plural'),
   subtitle: T('Tage, Kinder, Frauen, Engel, Autos'),
   section: T('Nouns'),
-  bibleRef: ['JHN.10.27', 'JHN.15.5', 'LUK.15.11'],
+  bibleRef: ['JHN.10.27', 'JHN.15.5', 'JHN.14.2', 'LUK.15.11'],
   body: C(`The German plural has five patterns. The article is {die} in all of them, and it pays to learn the plural together with the noun.
 
 ## With -e

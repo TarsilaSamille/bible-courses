@@ -382,7 +382,7 @@ v wept=weep: chorou | shed tears | lloró
 v receive: receber | to accept, to be given | recibir
 r Regular: verbo + {-ed}, igual para todas as pessoas. | Regular: verb + {-ed}, the same for every person. | Regular: verbo + {-ed}, igual para todas las personas.
 r Negação e pergunta: {did} + forma base, também com os irregulares. | Negative and question: {did} + base form, with irregular verbs too. | Negación y pregunta: {did} + forma base, también con los irregulares.
-r {was}: {I, he, she, it}. {were}: {you, we, they}. | {was}: {I, he, she, it}. {were}: {you, we, they}. | {was}: {I, he, she, it}. {were}: {you, we, they}.
+r {was}: {I, he, she, it}. {were}: {you, we, they}.
 n O passado na KJV | The past in the KJV | El pasado en la KJV :: Algumas formas mudaram: {spake} é hoje {spoke} «falou», e {brake} é {broke} «quebrou». A negação aparece sem {did}: {his own received him not} é {his own did not receive him}. | Some forms have changed: {spake} is today {spoke} "talked", and {brake} is {broke} "split into pieces". Negatives appear without {did}: {his own received him not} is {his own did not receive him}. | Algunas formas cambiaron: {spake} es hoy {spoke} «habló», y {brake} es {broke} «rompió». La negación aparece sin {did}: {his own received him not} es {his own did not receive him}.
 x In the beginning God created the heaven and the earth [GEN.1.1] :: No princípio Deus criou o céu e a terra. | At the very start, God made the sky and the world. | En el principio Dios creó el cielo y la tierra.
 x Jesus wept [JHN.11.35] :: Jesus chorou. | Jesus shed tears. | Jesús lloró.
@@ -489,7 +489,7 @@ _ Escreva a forma de hoje: «the light ___ in darkness» (KJV: {shineth}). | Wri
 # Modais e voz passiva | Modals and the passive | Modales y voz pasiva
 ~ must, may, can; it was made
 @ verbo
-% JHN.3.30, JHN.3.7, JHN.1.3
+% JHN.3.30, JHN.3.7, EXO.20.13
 <pt
 Modais são verbos auxiliares curtos que dizem se algo é possível, permitido ou necessário.
 
@@ -783,7 +783,7 @@ v faith: fé | trust in God | fe
 r Perfeito: {have} ou {has} + particípio. | Perfect: {have} or {has} + participle. | Perfecto: {have} o {has} + participio.
 r Momento terminado ({yesterday}) pede passado simples. | A finished time ({yesterday}) calls for the past simple. | Un momento terminado ({yesterday}) pide pasado simple.
 r {for} + duração, {since} + ponto de partida. | {for} + length of time, {since} + starting point. | {for} + duración, {since} + punto de partida.
-n is risen, is come | is risen, is come | is risen, is come :: Na KJV, verbos de movimento ou mudança podem usar {be} no perfeito: {The Lord is risen}. Hoje se diz {has risen}. O sentido é «ressuscitou». | In the KJV, verbs of movement or change can use {be} in the perfect: {The Lord is risen}. Today we say {has risen}, that is, "came back to life and is alive". | En la KJV, los verbos de movimiento o cambio pueden usar {be} en el perfecto: {The Lord is risen}. Hoy se dice {has risen}. El sentido es «ha resucitado».
+n is risen, is come :: Na KJV, verbos de movimento ou mudança podem usar {be} no perfeito: {The Lord is risen}. Hoje se diz {has risen}. O sentido é «ressuscitou». | In the KJV, verbs of movement or change can use {be} in the perfect: {The Lord is risen}. Today we say {has risen}, that is, "came back to life and is alive". | En la KJV, los verbos de movimiento o cambio pueden usar {be} en el perfecto: {The Lord is risen}. Hoy se dice {has risen}. El sentido es «ha resucitado».
 x he that hath seen me hath seen the Father [JHN.14.9] :: Quem me viu, viu o Pai. | Whoever has seen me has seen the Father. | El que me ha visto a mí, ha visto al Padre.
 x For all have sinned [ROM.3.23] :: Porque todos pecaram. | because everyone has done wrong before God | Porque todos han pecado.
 x I have finished my course, I have kept the faith [2TI.4.7] :: Terminei a minha carreira, guardei a fé. | I have run my race to the end and stayed faithful. | He terminado mi carrera, he guardado la fe.
