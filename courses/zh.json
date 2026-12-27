@@ -2102,6 +2102,14 @@
           "es": "ellos (tāmen)"
         },
         {
+          "form": "她们",
+          "lemma": "她们",
+          "lang": "zh",
+          "pt": "elas (tāmen)",
+          "en": "they, them (fem.) (tāmen)",
+          "es": "ellas (tāmen)"
+        },
+        {
           "form": "自己",
           "lemma": "自己",
           "lang": "zh",
@@ -12276,5 +12284,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g2bd771e7"
+  "contentVersion": "1.0.0+gfa339e14"
 }

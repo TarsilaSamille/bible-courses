@@ -33,6 +33,7 @@ In the Bible the classifier may be missing: {这道} (zhè dào) "this Word", {�
     V('我们', '我们', 'we, us (wǒmen)'),
     V('你们', '你们', 'you (several) (nǐmen)'),
     V('他们', '他们', 'they, them (tāmen)'),
+    V('她们', '她们', 'they, them (fem.) (tāmen)'),
     V('自己', '自己', 'oneself (zìjǐ)'),
     V('这', '这', 'this (zhè)'),
     V('那', '那', 'that (nà)'),

@@ -33,6 +33,7 @@ En la Biblia el clasificador puede faltar: {这道} (zhè dào) «esta Palabra»
     V('我们', '我们', 'nosotros (wǒmen)'),
     V('你们', '你们', 'vosotros, ustedes (nǐmen)'),
     V('他们', '他们', 'ellos (tāmen)'),
+    V('她们', '她们', 'ellas (tāmen)'),
     V('自己', '自己', 'sí mismo (zìjǐ)'),
     V('这', '这', 'este, esta (zhè)'),
     V('那', '那', 'aquel, aquella (nà)'),

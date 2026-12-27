@@ -136,11 +136,11 @@
       "id": "zh",
       "lang": "zh",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g2bd771e7",
+      "contentVersion": "1.0.0+gfa339e14",
       "lessons": 31,
       "file": "courses/zh.json",
-      "bytes": 503682,
-      "sha256": "67187abccb394588"
+      "bytes": 503896,
+      "sha256": "8ecd74cf32fc9c53"
     },
     {
       "id": "ja",
