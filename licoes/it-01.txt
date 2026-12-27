@@ -435,7 +435,7 @@ v abitare: habitar | to dwell | habitar
 r Passado = {avere} ou {essere} no presente + particípio. | Past = {avere} or {essere} in the present + participle. | Pasado = {avere} o {essere} en presente + participio.
 r Com {essere}, o particípio concorda com o sujeito. | With {essere}, the participle agrees with the subject. | Con {essere}, el participio concuerda con el sujeto.
 r Ir, vir, nascer, morrer, ficar, tornar-se e reflexivos: {essere}. | Go, come, be born, die, stay, become and reflexives: {essere}. | Ir, venir, nacer, morir, quedarse, llegar a ser y reflexivos: {essere}.
-n Partire | Partire | Partire :: «Parti» é {sono partito}, com {essere}, porque é um verbo de ir, como {andare}. | "I left" is {sono partito}, with {essere}, because it is a verb of going, like {andare}. | «Partí» es {sono partito}, con {essere}, porque es un verbo de ir, como {andare}.
+n Partire | Partire | Partire :: «Partir» faz {sono partito} («eu parti»), com {essere}, porque é um verbo de ir, como {andare}. | "I left" is {sono partito}, with {essere}, because it is a verb of going, like {andare}. | «Partí» es {sono partito}, con {essere}, porque es un verbo de ir, como {andare}.
 x È venuto in casa sua e i suoi non l’hanno ricevuto [JHN.1.11] :: Veio para o que era seu, e os seus não o receberam. | He came to his own, and his own did not receive him. | Vino a lo suyo, y los suyos no lo recibieron.
 x Perché mi hai visto, tu hai creduto [JHN.20.29] :: Porque me viste, creste. | Because you have seen me, you have believed. | Porque me has visto, has creído.
 x E la Parola è diventata carne [JHN.1.14] :: E a Palavra se fez carne. | And the Word became flesh. | Y la Palabra se hizo carne.

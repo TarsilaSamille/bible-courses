@@ -41,7 +41,7 @@ A Bíblia também usa o {passato remoto}, de uma palavra só: {disse} «disse»,
     { n: '3', text: T('Ir, vir, nascer, morrer, ficar, tornar-se e reflexivos: {essere}.') },
   ],
   notes: [
-    { label: T('Partire'), text: T('«Parti» é {sono partito}, com {essere}, porque é um verbo de ir, como {andare}.') },
+    { label: T('Partire'), text: T('«Partir» faz {sono partito} («eu parti»), com {essere}, porque é um verbo de ir, como {andare}.') },
   ],
   examples: [
     { text: 'È venuto in casa sua e i suoi non l’hanno ricevuto', gloss: T('Veio para o que era seu, e os seus não o receberam.') },

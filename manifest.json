@@ -76,11 +76,11 @@
       "id": "it",
       "lang": "it",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g355a25aa",
+      "contentVersion": "1.0.0+g635d99a8",
       "lessons": 31,
       "file": "courses/it.json",
-      "bytes": 391390,
-      "sha256": "968585ccd6c7757d"
+      "bytes": 391407,
+      "sha256": "dada369913c29830"
     },
     {
       "id": "pt",
