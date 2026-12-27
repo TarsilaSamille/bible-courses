@@ -309,7 +309,7 @@ _ Ponha {φωνή} no acusativo: «τὴν ___». | Put {φωνή} in the accusa
 # Nomes em -ος e -ον: a segunda declinação | Nouns in -ος and -ον: the second declension | Nombres en -ος y -ον: la segunda declinación
 ~ λόγος, ἔργον
 @ nome
-% MRK.2.28, MRK.4.4, GEN.1.1, JHN.9.38
+% MRK.2.28, MRK.4.4, GEN.1.1, JHN.6.35
 <pt
 A segunda declinação tem dois modelos: nomes em {-ος}, quase todos masculinos, e nomes em {-ον}, neutros.
 
@@ -319,7 +319,7 @@ A segunda declinação tem dois modelos: nomes em {-ος}, quase todos masculino
 
 ## O neutro
 
-{ἔργον} (ergon) «obra» só difere do masculino em dois casos. O nominativo e o acusativo são iguais: {ἔργον} no singular, {ἔργα} (erga) no plural.
+{ἔργον} (ergon) «obra» só difere do masculino nos casos retos (nominativo, vocativo e acusativo). O nominativo e o acusativo são iguais: {ἔργον} no singular, {ἔργα} (erga) no plural.
 
 ## Neutro plural com verbo no singular
 

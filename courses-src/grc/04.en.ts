@@ -5,7 +5,7 @@ export default {
   title: T('Nouns in -ος and -ον: the second declension'),
   subtitle: T('λόγος, ἔργον'),
   section: T('Nouns and the article'),
-  bibleRef: ['MRK.2.28', 'MRK.4.4', 'GEN.1.1', 'JHN.9.38'],
+  bibleRef: ['MRK.2.28', 'MRK.4.4', 'GEN.1.1', 'JHN.6.35'],
   body: C(`The second declension has two patterns: nouns in {-ος}, nearly all masculine, and nouns in {-ον}, neuter.
 
 ## The masculine

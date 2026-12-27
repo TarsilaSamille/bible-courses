@@ -5,7 +5,7 @@ export default {
   title: T('Nomes em -ος e -ον: a segunda declinação'),
   subtitle: T('λόγος, ἔργον'),
   section: T('O nome e o artigo'),
-  bibleRef: ['MRK.2.28', 'MRK.4.4', 'GEN.1.1', 'JHN.9.38'],
+  bibleRef: ['MRK.2.28', 'MRK.4.4', 'GEN.1.1', 'JHN.6.35'],
   body: C(`A segunda declinação tem dois modelos: nomes em {-ος}, quase todos masculinos, e nomes em {-ον}, neutros.
 
 ## O masculino
@@ -14,7 +14,7 @@ export default {
 
 ## O neutro
 
-{ἔργον} (ergon) «obra» só difere do masculino em dois casos. O nominativo e o acusativo são iguais: {ἔργον} no singular, {ἔργα} (erga) no plural.
+{ἔργον} (ergon) «obra» só difere do masculino nos casos retos (nominativo, vocativo e acusativo). O nominativo e o acusativo são iguais: {ἔργον} no singular, {ἔργα} (erga) no plural.
 
 ## Neutro plural com verbo no singular
 

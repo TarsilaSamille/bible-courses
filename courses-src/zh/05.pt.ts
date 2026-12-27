@@ -5,7 +5,7 @@ export default {
   title: T('Contar com classificadores'),
   subtitle: T('一个人 · 一本书 · 五个饼'),
   section: T('Números e tempo'),
-  bibleRef: ['MAT.14.17', 'PSA.1.3', 'LUK.15.4'],
+  bibleRef: ['MAT.14.17', 'PSA.1.3', 'LUK.15.11'],
   body: C(`Entre o número e o nome, o chinês põe uma palavra pequena, o classificador. Parece o nosso «folha» em «duas folhas de papel», mas em chinês quase todo nome contado pede um.
 
 ## Os números de 1 a 10

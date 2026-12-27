@@ -5,7 +5,7 @@ export default {
   title: T('Counting with classifiers'),
   subtitle: T('一个人 · 一本书 · 五个饼'),
   section: T('Numbers and time'),
-  bibleRef: ['MAT.14.17', 'PSA.1.3', 'LUK.15.4'],
+  bibleRef: ['MAT.14.17', 'PSA.1.3', 'LUK.15.11'],
   body: C(`Between the number and the noun Chinese puts a small word, the classifier. It is like "sheets" in "two sheets of paper", but in Chinese almost every counted noun needs one.
 
 ## Numbers 1 to 10

@@ -372,7 +372,7 @@ _ Complete Gênesis 1.1 com «criar»: «起初，神___天地。» | Complete G
 # Contar com classificadores | Counting with classifiers | Contar con clasificadores
 ~ 一个人 · 一本书 · 五个饼
 @ num
-% MAT.14.17, PSA.1.3, LUK.15.4
+% MAT.14.17, PSA.1.3, LUK.15.11
 <pt
 Entre o número e o nome, o chinês põe uma palavra pequena, o classificador. Parece o nosso «folha» em «duas folhas de papel», mas em chinês quase todo nome contado pede um.
 
