@@ -5,7 +5,7 @@ export default {
   title: T('The imperative'),
   subtitle: T('prega! preghi! non temere!'),
   section: T('Verb tenses'),
-  bibleRef: ['LUK.1.30', 'MAT.6.9-11', 'MRK.4.39'],
+  bibleRef: ['LUK.1.30', 'MAT.7.7', 'MAT.6.13'],
   body: C(`For commands Italian has special forms only for "tu". The rest comes from the present or the {congiuntivo}.
 
 ## tu

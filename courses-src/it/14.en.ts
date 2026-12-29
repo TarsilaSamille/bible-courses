@@ -5,7 +5,7 @@ export default {
   title: T('The passive voice'),
   subtitle: T('è scritto, fu fatto, si vende'),
   section: T('Pronouns and the passive'),
-  bibleRef: ['JHN.1.3', 'JHN.1.10', 'MAT.5.4'],
+  bibleRef: ['JHN.1.10', 'MAT.5.4'],
   body: C(`In the passive, the subject receives the action. It is made with {essere} + participle: {il libro è scritto da Luca} "the book is written by Luke".
 
 ## The tense is in essere

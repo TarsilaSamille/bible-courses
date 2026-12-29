@@ -5,7 +5,7 @@ export default {
   title: T('La voz pasiva'),
   subtitle: T('è scritto, fu fatto, si vende'),
   section: T('Los pronombres y la pasiva'),
-  bibleRef: ['JHN.1.3', 'JHN.1.10', 'MAT.5.4'],
+  bibleRef: ['JHN.1.10', 'MAT.5.4'],
   body: C(`En la pasiva, el sujeto recibe la acción. Se hace con {essere} + participio: {il libro è scritto da Luca} «el libro es escrito por Lucas».
 
 ## El tiempo está en essere

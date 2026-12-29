@@ -3251,7 +3251,8 @@
       },
       "bibleRef": [
         "JHN.8.32",
-        "REV.21.4"
+        "REV.21.4",
+        "LUK.15.18"
       ],
       "body": {
         "pt": "Os dois saem do mesmo radical, quase o infinitivo. Só o final muda.\n\n## O futuro\n\n{-ò}, {-ai}, {-à}, {-emo}, {-ete}, {-anno}. Os verbos em {-are} trocam o {a} por {e}: {parlerò} «falarei», {leggerò}, {dormirò}. O acento em {-ò} e {-à} é obrigatório.\n\n## O condizionale\n\n{-ei}, {-esti}, {-ebbe}, {-emmo}, {-este}, {-ebbero}: {parlerei} «falaria». Serve para o que dependeria de algo e para pedir com educação: {vorrei} «gostaria, queria».\n\n## Radicais curtos\n\n{sarò} «serei», {avrò} «terei», {andrò} «irei», {farò} «farei», {verrò} «virei», {vedrò} «verei», {potrò}, {dovrò}, {vorrò}. No condizionale o radical é o mesmo: {sarei}, {avrei}, {andrei}.\n\n## Uma letra faz diferença\n\n{parleremo} «falaremos» tem um {m}; {parleremmo} «falaríamos» tem dois. {farò} é «farei»; {farei} é «eu faria».",
@@ -3592,8 +3593,8 @@
       },
       "bibleRef": [
         "LUK.1.30",
-        "MAT.6.9-11",
-        "MRK.4.39"
+        "MAT.7.7",
+        "MAT.6.13"
       ],
       "body": {
         "pt": "Para dar ordem, o italiano tem formas próprias só para «tu». O resto vem do presente ou do {congiuntivo}.\n\n## tu\n\nVerbos em {-are} terminam em {-a}: {ascolta!} «escuta!», {parla!}. Os outros terminam em {-i}: {credi!}, {dormi!}, {finisci!}.\n\n## noi e voi\n\nSão iguais ao presente: {preghiamo!} «oremos!», {ascoltate!} «escutai!». Exceções com «vós»: {siate!} «sede!», {abbiate!} «tende!».\n\n## Lei, o tratamento formal\n\nUsa-se o {congiuntivo}: {ascolti!} «escute!», {venga!} «venha!», {dorma!} «durma!».\n\n## A proibição\n\nCom «tu», é {non} + infinitivo: {non temere!} «não temas!». Com «vós», {non} + presente: {non temete!}. Com {Lei}, {non} + {congiuntivo}: {non tema!}.\n\n## Os curtos\n\n{di’} «dize», {fa’} «faze», {da’} «dá», {va’} «vai», {sta’} «fica». Outros irregulares: {abbi} «tem», {sii} «sê», {sappi} «fica sabendo».",
@@ -4671,7 +4672,6 @@
         "es": "Los pronombres y la pasiva"
       },
       "bibleRef": [
-        "JHN.1.3",
         "JHN.1.10",
         "MAT.5.4"
       ],

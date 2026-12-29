@@ -5,7 +5,7 @@ export default {
   title: T('O imperativo'),
   subtitle: T('prega! preghi! non temere!'),
   section: T('Os tempos do verbo'),
-  bibleRef: ['LUK.1.30', 'MAT.6.9-11', 'MRK.4.39'],
+  bibleRef: ['LUK.1.30', 'MAT.7.7', 'MAT.6.13'],
   body: C(`Para dar ordem, o italiano tem formas próprias só para «tu». O resto vem do presente ou do {congiuntivo}.
 
 ## tu
