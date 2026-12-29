@@ -694,7 +694,7 @@ _ Complete com {grande}: «una ___ voz» («uma grande voz»). | Fill in with {g
 # Comparar | Comparing | Comparar
 ~ más grande que, tan fuerte como, el mayor
 @ adj
-% 1CO.13.13, JHN.15.13, JHN.10.29
+% 1CO.13.13, JHN.15.13
 <pt
 Para comparar, o espanhol usa {más}, {menos} e {tan}.
 
@@ -777,7 +777,7 @@ v oveja: ovelha | sheep | animal que da lana
 r {más} ou {menos} … {que}; {tan} … {como}. | {más} or {menos} … {que}; {tan} … {como}. | {más} o {menos} … {que}; {tan} … {como}.
 r {mejor}, {peor}, {mayor}, {menor} não levam {más}. | {mejor}, {peor}, {mayor}, {menor} do not take {más}. | {mejor}, {peor}, {mayor}, {menor} no llevan {más}.
 r Quantidade: {más de} + número. | Amount: {más de} + number. | Cantidad: {más de} + número.
-n Altísimo | Altísimo | Altísimo :: Na Bíblia, {el Altísimo} é um nome de Deus. Vem de {alto} «alto» + {-ísimo}: «o que está acima de tudo». | In the Bible, {el Altísimo} is a name of God, "the Most High". It comes from {alto} "high" + {-ísimo}. | En la Biblia, {el Altísimo} es un nombre de Dios. Viene de {alto} + {-ísimo}: el que está por encima de todo.
+n Altísimo :: Na Bíblia, {el Altísimo} é um nome de Deus. Vem de {alto} «alto» + {-ísimo}: «o que está acima de tudo». | In the Bible, {el Altísimo} is a name of God, "the Most High". It comes from {alto} "high" + {-ísimo}. | En la Biblia, {el Altísimo} es un nombre de Dios. Viene de {alto} + {-ísimo}: el que está por encima de todo.
 x pero el mayor de ellos es el amor [1CO.13.13] :: Mas o maior deles é o amor. | But the greatest of them is love. | Aunque el amor supera a los demás.
 x Nadie tiene mayor amor que este [JHN.15.13] :: Ninguém tem amor maior do que este. | No one has greater love than this. | No existe un cariño más grande.
 x Este hombre es tan fuerte como su padre. :: Este homem é tão forte quanto o pai. | This man is as strong as his father. | Él y su padre tienen la misma fuerza.

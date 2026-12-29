@@ -5,7 +5,7 @@ export default {
   title: T('Comparing'),
   subtitle: T('más grande que, tan fuerte como, el mayor'),
   section: T('Adjectives and adverbs'),
-  bibleRef: ['1CO.13.13', 'JHN.15.13', 'JHN.10.29'],
+  bibleRef: ['1CO.13.13', 'JHN.15.13'],
   body: C(`To compare, Spanish uses {más} "more", {menos} "less" and {tan} "as". There is no ending like the English "-er".
 
 ## More and less

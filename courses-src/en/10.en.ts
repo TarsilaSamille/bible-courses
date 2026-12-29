@@ -5,7 +5,7 @@ export default {
   title: T('Sentences with if'),
   subtitle: T('if you love me; if he were here'),
   section: T('The verb'),
-  bibleRef: ['JHN.14.15', 'JHN.8.42', 'JHN.11.21'],
+  bibleRef: ['JHN.14.15', 'JHN.8.42', 'JHN.11.21', 'ROM.8.31'],
   body: C(`{if} brings in a condition. The sentence has two parts: the condition and the result. The tense shows whether the condition is real or imagined.
 
 ## Always true

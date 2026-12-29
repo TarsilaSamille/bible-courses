@@ -2965,7 +2965,8 @@
       "bibleRef": [
         "LUK.13.10",
         "JHN.14.3",
-        "JHN.1.38"
+        "JHN.1.38",
+        "JHN.11.23"
       ],
       "body": {
         "pt": "O progressivo mostra a ação em andamento. Forma-se com {be} + verbo em {-ing}.\n\n## Agora\n\n{he is teaching} «ele está ensinando». Compare com o presente simples: {he teaches} «ele ensina», em geral. O português deixa dizer «o que você procura?» para agora mesmo; o inglês prefere {What are you looking for?}.\n\n## No passado\n\n{was} ou {were} + {-ing} dá o cenário: {he was praying when they came} «ele estava orando quando eles chegaram».\n\n## Verbos que ficam no simples\n\nVerbos de estado, como {know}, {believe}, {love} e {need} «precisar», em geral não vão para o progressivo: {I know him}, não {I am knowing him}.\n\n## O futuro\n\n{will} + forma base serve para promessa, previsão e decisão tomada na hora: {I will come again} «virei outra vez». Forma curta: {I'll}. Negação: {will not}, {won't}.\n\n{be going to} + forma base fala de um plano ou de algo que já dá sinais: {we are going to pray} «vamos orar».\n\nO progressivo também serve para o que já está combinado: {they are coming tomorrow} «eles vêm amanhã».",
@@ -3340,7 +3341,8 @@
       "bibleRef": [
         "JHN.14.15",
         "JHN.8.42",
-        "JHN.11.21"
+        "JHN.11.21",
+        "ROM.8.31"
       ],
       "body": {
         "pt": "{if} é «se». A frase tem duas partes: a condição e o resultado. O tempo do verbo mostra se a condição é real ou imaginada.\n\n## Sempre verdadeiro\n\n{if} + presente, presente: {if you ask, you learn} «se você pergunta, aprende».\n\n## Possível no futuro\n\n{if} + presente, {will}: {if he comes, I will be glad} «se ele vier, ficarei contente». Depois de {if}, o inglês usa o presente onde o português diz «vier».\n\n## Imaginado agora\n\n{if} + passado, {would} + forma base: {if I had time, I would go} «se eu tivesse tempo, iria». O passado aqui marca distância do real, não tempo. Com {be}, a forma cuidada é {were} para todas as pessoas: {if he were here} «se ele estivesse aqui».\n\n## Imaginado no passado\n\n{if} + {had} + particípio, {would have} + particípio: {if he had come, I would have seen him} «se ele tivesse vindo, eu o teria visto». Aqui {be} fica {had been}.\n\n## unless e wish\n\n{unless} é «a não ser que»: {unless you help me, I cannot go}. {I wish} + passado exprime pena: {I wish he were here} «quem dera ele estivesse aqui».",
@@ -11462,5 +11464,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g6fa05d94"
+  "contentVersion": "1.0.0+g9be3e66e"
 }

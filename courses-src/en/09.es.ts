@@ -5,7 +5,7 @@ export default {
   title: T('El progresivo y el futuro'),
   subtitle: T('he is teaching, he will come, we are going to pray'),
   section: T('El verbo'),
-  bibleRef: ['LUK.13.10', 'JHN.14.3', 'JHN.1.38'],
+  bibleRef: ['LUK.13.10', 'JHN.14.3', 'JHN.1.38', 'JHN.11.23'],
   body: C(`El progresivo muestra la acción en curso. Se forma con {be} + verbo en {-ing}.
 
 ## Ahora

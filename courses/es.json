@@ -2540,8 +2540,7 @@
       },
       "bibleRef": [
         "1CO.13.13",
-        "JHN.15.13",
-        "JHN.10.29"
+        "JHN.15.13"
       ],
       "body": {
         "pt": "Para comparar, o espanhol usa {más}, {menos} e {tan}.\n\n## Mais e menos\n\n{más} ou {menos} + adjetivo + {que}: {más fuerte que él} «mais forte do que ele». Antes de um nome ou pronome basta {que}, onde nós dizemos «do que».\n\n## Igualdade\n\n{tan} + adjetivo + {como}: {tan fuerte como él} «tão forte quanto ele». Com um nome, {tanto} concorda: {tanta fe como él} «tanta fé quanto ele».\n\n## Quatro irregulares\n\n{bueno} faz {mejor} «melhor»; {malo}, {peor} «pior»; {grande}, {mayor} «maior»; {pequeño}, {menor} «menor». Com pessoas, {mayor} e {menor} falam de idade: {el hijo menor} «o filho mais novo». Para o tamanho físico também se diz {más grande} e {más pequeño}.\n\n## Antes de número\n\nQuantidade se diz com {de}: {más de veinte ovejas} «mais de vinte ovelhas».\n\n## O mais de todos\n\nPõe-se o artigo, e o grupo vem com {de}: {la ciudad más grande del país} «a maior cidade do país». Sem comparar com ninguém, usa-se {-ísimo}: {santo}, {santísimo}; {grande}, {grandísimo}.",
@@ -12667,5 +12666,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g0c690621"
+  "contentVersion": "1.0.0+g5012f724"
 }

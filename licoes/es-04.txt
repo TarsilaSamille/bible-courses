@@ -192,7 +192,7 @@ v rescate: resgate | ransom | precio que se paga por liberar a alguien
 v o: ou | or | palabra que da a elegir
 r O verbo concorda com o sujeito, venha ele antes ou depois. | The verb agrees with the subject, before or after it. | El verbo concuerda con el sujeto, vaya delante o detrás.
 r {no} … {sino}: corrige. {pero}: contrasta. | {no} … {sino}: corrects. {pero}: contrasts. | {no} … {sino}: corrige. {pero}: contrasta.
-r {me gusta} + singular; {me gustan} + plural. | {me gusta} + singular; {me gustan} + plural. | {me gusta} + singular; {me gustan} + plural.
+r {me gusta} + singular; {me gustan} + plural.
 n y e o mudam | y and o change | y y o cambian :: Antes do som «i», {y} vira {e}: {padre e hijo}. Antes do som «o», {o} vira {u}: {siete u ocho}. | Before the sound "ee", {y} becomes {e}: {padre e hijo} "father and son". Before the sound "o", {o} becomes {u}: {siete u ocho} "seven or eight". | Ante el sonido «i», {y} pasa a {e}: {padre e hijo}. Ante el sonido «o», {o} pasa a {u}: {siete u ocho}.
 x Respondió Jesús y le dijo [JHN.3.3] :: Jesus respondeu e lhe disse. | Jesus answered and said to him. | Jesús le contestó así.
 x no vino para ser servido, sino para servir [MRK.10.45] :: Não veio para ser servido, mas para servir. | He did not come to be served, but to serve. | Su propósito fue ayudar, no recibir ayuda.

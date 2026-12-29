@@ -5,7 +5,7 @@ export default {
   title: T('Comparar'),
   subtitle: T('más grande que, tan fuerte como, el mayor'),
   section: T('Adjetivos y adverbios'),
-  bibleRef: ['1CO.13.13', 'JHN.15.13', 'JHN.10.29'],
+  bibleRef: ['1CO.13.13', 'JHN.15.13'],
   body: C(`Para comparar, el español usa {más}, {menos} y {tan}.
 
 ## Superioridad e inferioridad

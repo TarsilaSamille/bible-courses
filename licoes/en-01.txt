@@ -801,7 +801,7 @@ _ Complete com {see}: «I have ___ the light» («Eu vi a luz»). | Fill in with
 # O progressivo e o futuro | The progressive and the future | El progresivo y el futuro
 ~ he is teaching, he will come, we are going to pray
 @ verbo
-% LUK.13.10, JHN.14.3, JHN.1.38
+% LUK.13.10, JHN.14.3, JHN.1.38, JHN.11.23
 <pt
 O progressivo mostra a ação em andamento. Forma-se com {be} + verbo em {-ing}.
 
@@ -902,7 +902,7 @@ _ Complete com {teach}: «He was ___ when we came» («Ele estava ensinando quan
 # As frases com if | Sentences with if | Las frases con if
 ~ if you love me; if he were here
 @ verbo
-% JHN.14.15, JHN.8.42, JHN.11.21
+% JHN.14.15, JHN.8.42, JHN.11.21, ROM.8.31
 <pt
 {if} é «se». A frase tem duas partes: a condição e o resultado. O tempo do verbo mostra se a condição é real ou imaginada.
 

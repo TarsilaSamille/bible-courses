@@ -5,7 +5,7 @@ export default {
   title: T('Las frases con if'),
   subtitle: T('if you love me; if he were here'),
   section: T('El verbo'),
-  bibleRef: ['JHN.14.15', 'JHN.8.42', 'JHN.11.21'],
+  bibleRef: ['JHN.14.15', 'JHN.8.42', 'JHN.11.21', 'ROM.8.31'],
   body: C(`{if} es «si». La frase tiene dos partes: la condición y el resultado. El tiempo del verbo muestra si la condición es real o imaginada.
 
 ## Siempre verdadero

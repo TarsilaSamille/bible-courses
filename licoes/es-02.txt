@@ -299,7 +299,7 @@ v pedir: pedir | to ask for | solicitar
 v seguir: seguir | to follow | ir detrás de alguien
 v servir: servir | to serve | estar al servicio de alguien
 v buscar: procurar, buscar | to look for | intentar encontrar
-r {e} → {ie}: {quiero}. {o} → {ue}: {puedo}. | {e} → {ie}: {quiero}. {o} → {ue}: {puedo}. | {e} → {ie}: {quiero}. {o} → {ue}: {puedo}.
+r {e} → {ie}: {quiero}. {o} → {ue}: {puedo}.
 r {e} → {i} só em verbos em {-ir}: {pido}. | {e} → {i} only in verbs in {-ir}: {pido}. | {e} → {i} solo en verbos en {-ir}: {pido}.
 r No presente, «nós» e «vós» mantêm a vogal: {podemos}, {podéis}. | In the present, "we" and plural "you" keep the vowel: {podemos}, {podéis}. | En el presente, «nosotros» y «vosotros» mantienen la vocal: {podemos}, {podéis}.
 n Como saber | How to know | Cómo saberlo :: O infinitivo não avisa: {pedir} muda para {i}, {sentir} muda para {ie} e {vivir} não muda. Aprenda o verbo junto com a forma de «eu». | The infinitive gives no warning: {pedir} changes to {i}, {sentir} changes to {ie} and {vivir} does not change. Learn the verb together with its "I" form. | El infinitivo no avisa: {pedir} cambia a {i}, {sentir} cambia a {ie} y {vivir} no cambia. Conviene aprender el verbo junto con la forma de «yo».
@@ -390,8 +390,8 @@ v poner: pôr | to put | colocar
 v llegar: chegar | to arrive | alcanzar el lugar de destino
 v oír: ouvir | to hear | percibir sonidos
 v entonces: então | then | en ese momento
-r {-ar}: {-é}, {-aste}, {-ó}, {-amos}, {-asteis}, {-aron}. | {-ar}: {-é}, {-aste}, {-ó}, {-amos}, {-asteis}, {-aron}. | {-ar}: {-é}, {-aste}, {-ó}, {-amos}, {-asteis}, {-aron}.
-r {-er}, {-ir}: {-í}, {-iste}, {-ió}, {-imos}, {-isteis}, {-ieron}. | {-er}, {-ir}: {-í}, {-iste}, {-ió}, {-imos}, {-isteis}, {-ieron}. | {-er}, {-ir}: {-í}, {-iste}, {-ió}, {-imos}, {-isteis}, {-ieron}.
+r {-ar}: {-é}, {-aste}, {-ó}, {-amos}, {-asteis}, {-aron}.
+r {-er}, {-ir}: {-í}, {-iste}, {-ió}, {-imos}, {-isteis}, {-ieron}.
 r Os fortes não levam acento: {dije}, {dijo}; {hice}, {hizo}. | The strong ones have no accent: {dije}, {dijo}; {hice}, {hizo}. | Los fuertes no llevan tilde: {dije}, {dijo}; {hice}, {hizo}.
 n A letra se ajusta ao som | Spelling follows the sound | La letra se ajusta al sonido :: Para manter o som, «eu» muda a escrita: {llegar}, {llegué}; {buscar}, {busqué}. Entre vogais, o {i} vira {y}: {creer}, {creyó}; {oír}, {oyó}. | To keep the sound, the "I" form changes its spelling: {llegar}, {llegué}; {buscar}, {busqué}. Between vowels, {i} becomes {y}: {creer}, {creyó}; {oír}, {oyó}. | Para mantener el sonido, «yo» cambia la escritura: {llegar}, {llegué}; {buscar}, {busqué}. Entre vocales, la {i} pasa a {y}: {creer}, {creyó}; {oír}, {oyó}.
 x En el principio creó Dios los cielos y la tierra. [GEN.1.1] :: No princípio, criou Deus os céus e a terra. | In the beginning God created the heavens and the earth. | Todo lo que existe comenzó porque Dios lo hizo.
@@ -484,7 +484,7 @@ v haber: haver | to have (auxiliary); there to be | existir; verbo auxiliar
 r {-ar}: {-aba}. {-er} e {-ir}: {-ía}. | {-ar}: {-aba}. {-er} and {-ir}: {-ía}. | {-ar}: {-aba}. {-er} e {-ir}: {-ía}.
 r Irregulares: {era}, {iba}, {veía}. | Irregular: {era}, {iba}, {veía}. | Irregulares: {era}, {iba}, {veía}.
 r Fundo e costume: imperfeito. Fato terminado: pretérito. | Background and habit: imperfect. Finished event: preterite. | Fondo y costumbre: imperfecto. Hecho terminado: pretérito.
-n había | había | había :: {había} é o passado de {hay} e não muda no plural: {había un pozo}, {había muchos pastores}. | {había} is the past of {hay} and does not change in the plural: {había un pozo} "there was a well", {había muchos pastores} "there were many shepherds". | {había} es el pasado de {hay} y no cambia en plural: {había un pozo}, {había muchos pastores}.
+n había :: {había} é o passado de {hay} e não muda no plural: {había un pozo}, {había muchos pastores}. | {había} is the past of {hay} and does not change in the plural: {había un pozo} "there was a well", {había muchos pastores} "there were many shepherds". | {había} es el pasado de {hay} y no cambia en plural: {había un pozo}, {había muchos pastores}.
 x Cuando yo era niño, hablaba como niño [1CO.13.11] :: Quando eu era menino, falava como menino. | When I was a child, I spoke like a child. | De pequeño me expresaba como los pequeños.
 x Había pastores en la misma región [LUK.2.8] :: Havia pastores naquela mesma região. | There were shepherds in the same region. | Por aquella zona andaban unos hombres con sus rebaños.
 x Y cuando aún estaba lejos, lo vio su padre [LUK.15.20] :: E, quando ainda estava longe, seu pai o viu. | And while he was still far off, his father saw him. | Le faltaba camino, y el padre ya lo distinguió.

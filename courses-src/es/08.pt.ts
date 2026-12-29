@@ -5,7 +5,7 @@ export default {
   title: T('Comparar'),
   subtitle: T('más grande que, tan fuerte como, el mayor'),
   section: T('Adjetivos e advérbios'),
-  bibleRef: ['1CO.13.13', 'JHN.15.13', 'JHN.10.29'],
+  bibleRef: ['1CO.13.13', 'JHN.15.13'],
   body: C(`Para comparar, o espanhol usa {más}, {menos} e {tan}.
 
 ## Mais e menos
