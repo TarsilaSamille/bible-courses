@@ -3588,7 +3588,8 @@
       "bibleRef": [
         "JHN.1.5",
         "JHN.2.3",
-        "PSA.23.1"
+        "JHN.2.4",
+        "LUK.1.30"
       ],
       "body": {
         "pt": "O chinês tem duas negações principais, e as duas vêm antes do verbo.\n\n## {不} (bù)\n\n{不} (bù) nega o que é geral, o presente, o futuro ou a vontade: {我不怕} (wǒ bù pà) «não temo», {他不来} (tā bù lái) «ele não vem» ou «não quer vir». Nega também {是} (shì) e os adjetivos: {他不是我的朋友} (tā bù shì wǒ de péngyou) «ele não é meu amigo», {不好} (bù hǎo) «não é bom».\n\n## {没} (méi) e {没有} (méiyǒu)\n\n{没} (méi) é a negação de {有} (yǒu) «ter, haver»: {我没有书} (wǒ méiyǒu shū) «não tenho livro». Não se diz {不} (bù) com {有} (yǒu).\n\nAntes de outro verbo, {没} (méi) ou {没有} (méiyǒu) diz que algo não aconteceu: {他没有来} (tā méiyǒu lái) «ele não veio».\n\n## A mesma frase, dois sentidos\n\n{他不吃} (tā bù chī) é «ele não come» ou «não quer comer». {他没吃} (tā méi chī) é «ele não comeu».\n\n## Proibir\n\n{不要} (bùyào) é «não faças»: {不要怕} (bùyào pà) «não temas». {不可} (bùkě) é mais solene, comum nos mandamentos: {不可杀人} (bùkě shā rén) «não matarás».\n\n## Ainda não\n\n{还没有} (hái méiyǒu) é «ainda não»: {时候还没有到} (shíhou hái méiyǒu dào) «a hora ainda não chegou».",
@@ -3608,9 +3609,9 @@
           "form": "没",
           "lemma": "没",
           "lang": "zh",
-          "pt": "não (passado; com {有} (yǒu)) (méi)",
-          "en": "not (past; with {有} (yǒu)) (méi)",
-          "es": "no (pasado; con {有} (yǒu)) (méi)"
+          "pt": "não (passado; com 有 yǒu) (méi)",
+          "en": "not (past; with 有 yǒu) (méi)",
+          "es": "no (pasado; con 有 yǒu) (méi)"
         },
         {
           "form": "没有",
@@ -4154,12 +4155,12 @@
           }
         },
         {
-          "text": "他们也跟着我",
-          "translit": "Tāmen yě gēnzhe wǒ",
+          "text": "他们也跟着我。",
+          "translit": "Tāmen yě gēnzhe wǒ.",
           "gloss": {
-            "pt": "Elas também me seguem.",
+            "pt": "Eles também me seguem.",
             "en": "They also follow me.",
-            "es": "Ellas también me siguen."
+            "es": "Ellos también me siguen."
           }
         }
       ],

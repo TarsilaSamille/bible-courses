@@ -5,7 +5,7 @@ export default {
   title: T('Saying no: {不} (bù) and {没} (méi)'),
   subtitle: T('我不怕。他没有来。'),
   section: T('The verb'),
-  bibleRef: ['JHN.1.5', 'JHN.2.3', 'PSA.23.1'],
+  bibleRef: ['JHN.1.5', 'JHN.2.3', 'JHN.2.4', 'LUK.1.30'],
   body: C(`Chinese has two main negatives, and both come before the verb.
 
 ## {不} (bù)
@@ -31,7 +31,7 @@ Before another verb, {没} (méi) or {没有} (méiyǒu) denies that something h
 {还没有} (hái méiyǒu) is "not yet": {时候还没有到} (shíhou hái méiyǒu dào) "the hour has not yet come".`),
   vocab: [
     V('不', '不', 'not (bù)'),
-    V('没', '没', 'not (past; with {有} (yǒu)) (méi)'),
+    V('没', '没', 'not (past; with 有 yǒu) (méi)'),
     V('没有', '没有', 'not to have, there is not (méiyǒu)'),
     V('不要', '不要', 'do not (bùyào)'),
     V('不可', '不可', 'must not (bùkě)'),

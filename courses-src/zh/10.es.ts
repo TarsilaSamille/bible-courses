@@ -5,7 +5,7 @@ export default {
   title: T('Negar: {不} (bù) y {没} (méi)'),
   subtitle: T('我不怕。他没有来。'),
   section: T('El verbo'),
-  bibleRef: ['JHN.1.5', 'JHN.2.3', 'PSA.23.1'],
+  bibleRef: ['JHN.1.5', 'JHN.2.3', 'JHN.2.4', 'LUK.1.30'],
   body: C(`El chino tiene dos negaciones principales, y las dos van antes del verbo.
 
 ## {不} (bù)
@@ -31,7 +31,7 @@ Ante otro verbo, {没} (méi) o {没有} (méiyǒu) dice que algo no ocurrió: {
 {还没有} (hái méiyǒu) es «todavía no»: {时候还没有到} (shíhou hái méiyǒu dào) «la hora todavía no ha llegado».`),
   vocab: [
     V('不', '不', 'no (bù)'),
-    V('没', '没', 'no (pasado; con {有} (yǒu)) (méi)'),
+    V('没', '没', 'no (pasado; con 有 yǒu) (méi)'),
     V('没有', '没有', 'no tener, no haber (méiyǒu)'),
     V('不要', '不要', 'no (orden) (bùyào)'),
     V('不可', '不可', 'no se debe (bùkě)'),

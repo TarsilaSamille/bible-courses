@@ -52,7 +52,7 @@ export default {
     { text: '耶稣哭了。', translit: 'Yēsū kū le.', gloss: T('Jesús lloró.') },
     { text: '天国近了，你们应当悔改！', translit: 'Tiānguó jìn le, nǐmen yīngdāng huǐgǎi!', gloss: T('El reino de los cielos se ha acercado; ¡arrepentíos!') },
     { text: '你们没有念过吗？', translit: 'Nǐmen méiyǒu niàn guo ma?', gloss: T('¿Nunca lo habéis leído?') },
-    { text: '他们也跟着我', translit: 'Tāmen yě gēnzhe wǒ', gloss: T('Ellas también me siguen.') },
+    { text: '他们也跟着我。', translit: 'Tāmen yě gēnzhe wǒ.', gloss: T('Ellos también me siguen.') },
   ],
   tables: [
     { caption: T('Las tres palabritas'), head: [T('Palabra'), T('Muestra'), T('Ejemplo'), T('Sentido')], rows: [['了 (le)', T('acción completa'), '他吃了饼 (tā chī le bǐng)', T('él comió el pan')], ['过 (guo)', T('experiencia'), '他念过这本书 (tā niàn guo zhè běn shū)', T('él ha leído este libro')], ['着 (zhe)', T('continuidad'), '他跟着我 (tā gēnzhe wǒ)', T('él me sigue')]] },
