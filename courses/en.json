@@ -3963,7 +3963,7 @@
         ],
         "answer": 2,
         "explanation": {
-          "pt": "No primeiro caso {that} é objeto de {read}, e o sujeito é {I}. Nos outros, {that} é o sujeito.",
+          "pt": "Em «This is the book that I read», {that} é objeto de {read}, e o sujeito é {I}. Nos outros, {that} é o sujeito.",
           "en": "There {that} is the object of {read}, and the subject is {I}. In the others, {that} is the subject.",
           "es": "Ahí {that} es objeto de {read}, y el sujeto es {I}. En las otras, {that} es el sujeto."
         }

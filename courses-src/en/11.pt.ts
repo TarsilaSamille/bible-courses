@@ -56,7 +56,7 @@ No uso comum ela fica no fim: {the man that I spoke to} «o homem com quem falei
   tables: [
     { caption: T('Os relativos'), head: [T('Palavra'), T('Para'), T('Exemplo')], rows: [['who', T('pessoas'), 'the man who came'], ['which', T('coisas'), 'the letter which came'], ['that', T('pessoas e coisas'), 'the book that I read'], ['whose', T('posse'), 'a man whose son was ill'], ['where', T('lugares'), 'the house where he lived']] },
   ],
-  exercise: { kind: 'choose', prompt: T('Em qual frase se pode tirar {that}?'), options: [T('This is the man that came.'), T('This is the light that shines.'), T('This is the book that I read.')], answer: 2, explanation: T('No primeiro caso {that} é objeto de {read}, e o sujeito é {I}. Nos outros, {that} é o sujeito.') },
+  exercise: { kind: 'choose', prompt: T('Em qual frase se pode tirar {that}?'), options: [T('This is the man that came.'), T('This is the light that shines.'), T('This is the book that I read.')], answer: 2, explanation: T('Em «This is the book that I read», {that} é objeto de {read}, e o sujeito é {I}. Nos outros, {that} é o sujeito.') },
   exercises: [
     { kind: 'fill', prompt: T('Complete: «a man ___ name was John» («um homem cujo nome era João»).'), answer: 'whose', hint: T('Mostra posse.'), explanation: T('{whose} liga o dono, {a man}, ao que é dele, {name}.') },
     { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('John, that was a prophet, spoke.'), T('John, what was a prophet, spoke.'), T('John, who was a prophet, spoke.')], answer: 2, explanation: T('Entre vírgulas, para uma pessoa, usa-se {who}.') },
