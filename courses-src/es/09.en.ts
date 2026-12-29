@@ -5,7 +5,7 @@ export default {
   title: T('Adverbs'),
   subtitle: T('ciertamente, muy bien, todavía no, ya'),
   section: T('Adjectives and adverbs'),
-  bibleRef: ['PSA.23.6', '1CO.13.12', 'LUK.23.43', 'JHN.20.17'],
+  bibleRef: ['1CO.13.12', 'LUK.23.43', 'JHN.20.17'],
   body: C(`An adverb tells how, how much or when. It does not change for gender or number.
 
 ## With -mente

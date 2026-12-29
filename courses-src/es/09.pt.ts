@@ -5,7 +5,7 @@ export default {
   title: T('Os advérbios'),
   subtitle: T('ciertamente, muy bien, todavía no, ya'),
   section: T('Adjetivos e advérbios'),
-  bibleRef: ['PSA.23.6', '1CO.13.12', 'LUK.23.43', 'JHN.20.17'],
+  bibleRef: ['1CO.13.12', 'LUK.23.43', 'JHN.20.17'],
   body: C(`O advérbio diz como, quanto ou quando. Ele não muda de gênero nem de número.
 
 ## Com -mente

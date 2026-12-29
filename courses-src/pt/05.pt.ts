@@ -51,7 +51,7 @@ export default {
   tables: [
     { caption: T('Os verbos do trecho'), head: [T('Versículo'), T('Forma'), T('Infinitivo'), T('Tempo')], rows: [['1', 'era', 'ser', T('imperfeito')], ['1', 'estava', 'estar', T('imperfeito')], ['3', 'foram', 'ser', T('perfeito')], ['3', 'se fez', 'fazer', T('perfeito')], ['5', 'resplandece', 'resplandecer', T('presente')], ['5', 'compreenderam', 'compreender', T('perfeito')]] },
   ],
-  exercise: { kind: 'choose', prompt: T('Em {as trevas não a compreenderam}, {a} retoma:'), options: [T('as trevas'), T('o princípio'), T('a luz')], answer: 2, explanation: T('É pronome feminino singular, e o versículo acabou de falar de {a luz}.') },
+  exercise: { kind: 'choose', prompt: T('Em {as trevas não a compreenderam}, {a} retoma:'), options: [T('as trevas'), T('o princípio'), T('a luz')], answer: 2, explanation: T('É pronome feminino singular, e o versículo acabou de falar da {luz}.') },
   exercises: [
     { kind: 'fill', prompt: T('Complete: «Os céus foram ___ por Deus» (fazer, particípio).'), answer: 'feitos', hint: T('Combine com {os céus}.'), explanation: T('{céus} é masculino plural, e o particípio acompanha.') },
     { kind: 'choose', prompt: T('Quem é o sujeito de {Nele, estava a vida}?'), options: [T('nele'), T('Deus'), T('a vida')], answer: 2, explanation: T('{a vida} é o que estava. {nele} diz onde.') },

@@ -49,8 +49,8 @@
       "contentVersion": "1.0.0+g5012f724",
       "lessons": 35,
       "file": "courses/es.json",
-      "bytes": 475718,
-      "sha256": "b202838ca7eb820c"
+      "bytes": 475698,
+      "sha256": "6cae02c71fcb8842"
     },
     {
       "id": "fr",
@@ -89,8 +89,8 @@
       "contentVersion": "1.0.0+g28a3f993",
       "lessons": 31,
       "file": "courses/pt.json",
-      "bytes": 455698,
-      "sha256": "7d60ee4d2d911ae4"
+      "bytes": 455696,
+      "sha256": "3c8f0d49b1e15fbc"
     },
     {
       "id": "pt-gram",
