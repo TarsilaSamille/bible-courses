@@ -89,7 +89,7 @@ n {了} (le) não é obrigatório | {了} (le) is not obligatory | {了} (le) no
 x 耶稣哭了。 [JHN.11.35] :: Yēsū kū le. :: Jesus chorou. | Jesus wept. | Jesús lloró.
 x 天国近了，你们应当悔改！ [MAT.4.17] :: Tiānguó jìn le, nǐmen yīngdāng huǐgǎi! :: O reino dos céus está perto; arrependei-vos! | The kingdom of heaven has come near; repent! | El reino de los cielos se ha acercado; ¡arrepentíos!
 x 你们没有念过吗？ [MAT.12.3] :: Nǐmen méiyǒu niàn guo ma? :: Vós nunca lestes? | Have you never read it? | ¿Nunca lo habéis leído?
-x 他们也跟着我 [JHN.10.27] :: Tāmen yě gēnzhe wǒ :: Elas também me seguem. | They also follow me. | Ellas también me siguen.
+x 他们也跟着我。 [JHN.10.27] :: Tāmen yě gēnzhe wǒ. :: Eles também me seguem. | They also follow me. | Ellos también me siguen.
 t As três palavrinhas | The three little words | Las tres palabritas
 h Palavra | Word | Palabra || Mostra | It shows | Muestra || Exemplo | Example | Ejemplo || Sentido | Meaning | Sentido
 - 了 (le) || ação completa | complete action | acción completa || 他吃了饼 (tā chī le bǐng) || ele comeu o pão | he ate the bread | él comió el pan

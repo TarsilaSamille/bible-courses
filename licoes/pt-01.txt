@@ -504,7 +504,7 @@ h Versículo | Verse | Versículo || Forma | Form | Forma || Infinitivo | Infini
 - 3 || se fez || fazer || perfeito | perfect | perfecto
 - 5 || resplandece || resplandecer || presente | present | presente
 - 5 || compreenderam || compreender || perfeito | perfect | perfecto
-? Em {as trevas não a compreenderam}, {a} retoma: | In {as trevas não a compreenderam}, {a} picks up: | En {as trevas não a compreenderam}, {a} retoma: :: a luz ;; as trevas ;; o princípio :: É pronome feminino singular, e o versículo acabou de falar de {a luz}. | It is a feminine singular pronoun, and the verse has just spoken of {a luz}. | Es un pronombre femenino singular, y el versículo acaba de hablar de {a luz}.
+? Em {as trevas não a compreenderam}, {a} retoma: | In {as trevas não a compreenderam}, {a} picks up: | En {as trevas não a compreenderam}, {a} retoma: :: a luz ;; as trevas ;; o princípio :: É pronome feminino singular, e o versículo acabou de falar da {luz}. | It is a feminine singular pronoun, and the verse has just spoken of {a luz}. | Es un pronombre femenino singular, y el versículo acaba de hablar de {a luz}.
 _ Complete: «Os céus foram ___ por Deus» (fazer, particípio). | Fill in: "Os céus foram ___ por Deus" (fazer, participle). | Completa: «Os céus foram ___ por Deus» (fazer, participio). :: feitos :: Combine com {os céus}. | Make it agree with {os céus}. | Haz que concuerde con {os céus}. :: {céus} é masculino plural, e o particípio acompanha. | {céus} is masculine plural, and the participle follows it. | {céus} es masculino plural, y el participio lo acompaña.
 ? Quem é o sujeito de {Nele, estava a vida}? | What is the subject of {Nele, estava a vida}? | ¿Cuál es el sujeto de {Nele, estava a vida}? :: a vida ;; nele ;; Deus :: {a vida} é o que estava. {nele} diz onde. | {a vida} is what was there. {nele} says where. | {a vida} es lo que estaba. {nele} dice dónde.
 & Ligue a forma ao que ela faz no texto. | Match the form with what it does in the text. | Une la forma con lo que hace en el texto. :: era Deus = diz o que o Verbo é | says what the Word is | dice lo que el Verbo es ;; estava com Deus = diz a companhia | tells the company | dice la compañía ;; por ele = diz quem fez | tells who made | dice quién hizo ;; resplandece = fala do presente | speaks of the present | habla del presente :: Cada peça curta do texto tem uma função que já vimos. | Each short piece of the text has a role already seen. | Cada pieza corta del texto tiene una función ya vista.
@@ -798,7 +798,7 @@ _ Diga a vários, com {vós}: «___ os vossos inimigos» (amar). | Say it to sev
 # O futuro, o condicional e a mesóclise | The future, the conditional and mesoclisis | El futuro, el condicional y la mesóclisis
 ~ falarei, falaria, dir-lhe-ei
 @ pron
-% PSA.23.1, PSA.23.4, LUK.15.18, MAT.7.7
+% PSA.23.1, PSA.23.4, LUK.15.18, MAT.7.7, MAT.16.25
 <pt
 Estes dois tempos nascem do infinitivo inteiro mais um final.
 
@@ -812,7 +812,7 @@ Estes dois tempos nascem do infinitivo inteiro mais um final.
 
 ## A mesóclise
 
-Nesses dois tempos, a língua formal não prende o pronome no fim do verbo. Ele vai para antes, {lhe direi}, ou entra no meio, entre o infinitivo e o final: {dir-lhe-ei} «direi a ele». Isso se chama mesóclise. Para ler, tire o pronome do meio: {dar-vos-ei} é {darei} + {vos}, «darei a vocês».
+Nesses dois tempos, a língua formal não prende o pronome no fim do verbo. Ele vai para antes com sujeito ou palavra atrativa, {eu lhe direi}, ou entra no meio, entre o infinitivo e o final: {dir-lhe-ei} «direi a ele». Isso se chama mesóclise. Para ler, tire o pronome do meio: {dar-vos-ei} é {darei} + {vos}, «darei a vocês».
 
 ## Onde aparece
 
@@ -831,7 +831,7 @@ These two tenses are built from the whole infinitive plus an ending.
 
 ## Mesoclisis
 
-In these two tenses, formal Portuguese does not attach the pronoun to the end of the verb. It goes before, {lhe direi}, or steps into the middle, between the infinitive and the ending: {dir-lhe-ei} "I will tell him". This is called mesoclisis. To read it, take the pronoun out of the middle: {dar-vos-ei} is {darei} + {vos}, "I will give you".
+In these two tenses, formal Portuguese does not attach the pronoun to the end of the verb. It goes before with a subject or attracting word, {eu lhe direi}, or steps into the middle, between the infinitive and the ending: {dir-lhe-ei} "I will tell him". This is called mesoclisis. To read it, take the pronoun out of the middle: {dar-vos-ei} is {darei} + {vos}, "I will give you".
 
 ## Where it appears
 
@@ -850,7 +850,7 @@ Estos dos tiempos nacen del infinitivo entero más un final.
 
 ## La mesóclisis
 
-En estos dos tiempos, la lengua formal no une el pronombre al final del verbo. Va antes, {lhe direi}, o entra en medio, entre el infinitivo y el final: {dir-lhe-ei} «le diré». Eso se llama mesóclisis. Para leer, saca el pronombre del medio: {dar-vos-ei} es {darei} + {vos}, «os daré».
+En estos dos tiempos, la lengua formal no une el pronombre al final del verbo. Va antes con sujeto o palabra atractiva, {eu lhe direi}, o entra en medio, entre el infinitivo y el final: {dir-lhe-ei} «le diré». Eso se llama mesóclisis. Para leer, saca el pronombre del medio: {dar-vos-ei} es {darei} + {vos}, «os daré».
 
 ## Dónde aparece
 
@@ -888,7 +888,7 @@ _ Complete com o futuro: «Eu ___ a verdade» (dizer, uma palavra). | Fill in wi
 # O pronome antes e depois do verbo | The pronoun before and after the verb | El pronombre antes y después del verbo
 ~ me viu, viu-me, para vê-lo
 @ pron
-% JHN.1.11, JHN.14.6, JHN.14.2, LUK.15.20
+% JHN.1.11, JHN.14.6, JHN.14.2, LUK.15.20, LUK.15.22
 <pt
 Os pronomes pequenos acompanham o verbo: {me}, {te}, {se}, {o}, {a}, {lhe}, {nos}, {vos}, {os}, {as}, {lhes}.
 

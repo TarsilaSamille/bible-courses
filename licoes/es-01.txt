@@ -796,7 +796,7 @@ _ Complete: «Este pan es bueno, pero ese es ___» (comparativo de {bueno}). | F
 # Os advérbios | Adverbs | Los adverbios
 ~ ciertamente, muy bien, todavía no, ya
 @ adj
-% PSA.23.6, 1CO.13.12, LUK.23.43, JHN.20.17
+% 1CO.13.12, LUK.23.43, JHN.20.17
 <pt
 O advérbio diz como, quanto ou quando. Ele não muda de gênero nem de número.
 
