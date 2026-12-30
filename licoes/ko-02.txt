@@ -115,7 +115,7 @@ Tense goes between the stem and the ending. The ending that shows the tone stays
 
 ## The past
 
-Add {-았-} (-at-) or {-었-} (-eot-) to the stem, with the same choice of vowel as in the present: {앉다} (anda) gives {앉았어요} (anjasseoyo) "sat down", {먹다} (meokda) gives {먹었어요} (meogeosseoyo) "ate". When vowels merge: {가다} (gada) gives {갔어요} (gasseoyo), {오다} (oda) gives {왔어요} (wasseoyo). {하다} (hada) gives {했어요} (haesseoyo). After the past marker comes always {-어요}, never {-아요}.
+Add {-았-} (-at-) or {-었-} (-eot-) to the stem, with the same choice of vowel as in the present: {앉다} (anda) gives {앉았어요} (anjasseoyo) "sat down", {먹다} (meokda) gives {먹었어요} (meogeosseoyo) "ate". When vowels merge: {가다} (gada) gives {갔어요} (gasseoyo), {오다} (oda) gives {왔어요} (wasseoyo). {하다} (hada) gives {했어요} (haesseoyo). The past marker is always followed by {-어요}, never {-아요}.
 
 ## The future
 
@@ -267,7 +267,7 @@ h Peça | Piece | Pieza || Coreano | Korean | Coreano || Sentido | Meaning | Sen
 ? Qual frase segue a ordem comum do coreano? | Which sentence follows the usual Korean order? | ¿Qué frase sigue el orden común del coreano? :: 저는 물을 마셔요 ;; 저는 마셔요 물을 ;; 마셔요 물을 저는 :: O verbo fecha a frase, depois do sujeito e do objeto. | The verb closes the sentence, after the subject and the object. | El verbo cierra la frase, después del sujeto y del objeto.
 _ Escreva «casa» com a partícula do lugar da ação: 저는 ___ 공부해요. («Eu estudo em casa.») | Write "house" with the particle for the place of the action: 저는 ___ 공부해요. ("I study at home.") | Escribe «casa» con la partícula del lugar de la acción: 저는 ___ 공부해요. («Estudio en casa.») :: 집에서 :: «Casa» é {집} (jip). | "House" is {집} (jip). | «Casa» es {집} (jip). :: O lugar onde se faz algo leva {에서} (eseo), colado ao nome. | The place where something is done takes {에서} (eseo), attached to the noun. | El lugar donde se hace algo lleva {에서} (eseo), pegado al nombre.
 ? Em {빵을 친구가 먹어요} (ppangeul chinguga meogeoyo), quem come? | In {빵을 친구가 먹어요} (ppangeul chinguga meogeoyo), who eats? | En {빵을 친구가 먹어요} (ppangeul chinguga meogeoyo), ¿quién come? :: o amigo | the friend | el amigo ;; o pão | the bread | el pan ;; não se sabe | it is unclear | no se sabe :: {가} marca o sujeito, mesmo que ele não venha primeiro. | {가} marks the subject, even when it does not come first. | {가} marca el sujeto, aunque no venga primero.
-& Ligue a palavra ao seu lugar na frase {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo). | Match the word with its role in the sentence {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo). | Une la palabra con su papel en la frase {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo). :: 저는 = tema | topic | tema ;; 집에서 = lugar | place | lugar ;; 책을 = objeto | object | objeto ;; 읽어요 = verbo | verb | verbo :: As partículas {는}, {에서} e {을} dão o papel de cada nome. | The particles {는}, {에서} and {을} give the role of each noun. | Las partículas {는}, {에서} y {을} dan el papel de cada nombre.
+& Ligue a palavra ao seu papel na frase {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo). | Match the word with its role in the sentence {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo). | Une la palabra con su papel en la frase {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo). :: 저는 = tema | topic | tema ;; 집에서 = lugar | place | lugar ;; 책을 = objeto | object | objeto ;; 읽어요 = verbo | verb | verbo :: As partículas {는}, {에서} e {을} dão o papel de cada nome. | The particles {는}, {에서} and {을} give the role of each noun. | Las partículas {는}, {에서} y {을} dan el papel de cada nombre.
 
 # Ligar frases: e, mas, porque, se | Joining sentences: and, but, because, if | Unir frases: y, pero, porque, si
 ~ -고, -지만, -아서, -(으)면
@@ -364,7 +364,7 @@ _ Junte {읽다} (ikda) «ler» à terminação que quer dizer «e»: 성경을 
 @ verbo
 % ISA.41.10, 1CO.13.4, JHN.14.6
 <pt
-O coreano separa «não quero, não faço» de «não consigo», e tem uma forma própria para proibir.
+O coreano separa «não faço» de «não consigo», e tem uma forma própria para proibir.
 
 ## O não simples
 
@@ -442,7 +442,7 @@ v 두려워하다: temer | to fear | temer
 v 자랑하다: gabar-se | to boast | jactarse
 v 울다: chorar | to cry | llorar
 v 말다: não fazer (em proibição) | to not do (in a prohibition) | no hacer (en prohibición)
-r {안} nega; {못} diz que não é possível. | {안} denies; {못} says it is not possible. | {안} niega; {못} dice que no es posible.
+r {안} nega; {못} diz que não é possível. | {안} negates; {못} says it is not possible. | {안} niega; {못} dice que no es posible.
 r {있다} nega-se com {없다}, e {이다} com {아니다}. | {있다} is negated with {없다}, and {이다} with {아니다}. | {있다} se niega con {없다}, e {이다} con {아니다}.
 r Para proibir, use {-지 마세요}, não {안}. | To forbid, use {-지 마세요}, not {안}. | Para prohibir, usa {-지 마세요}, no {안}.
 n A proibição na KRV | Prohibition in the KRV | La prohibición en la KRV :: A Bíblia antiga usa {말라} (malla), do mesmo verbo {말다} (malda) que está em {마세요} (maseyo): {두려워 말라} (duryeowo malla) «não temas» (Isaías 41.10). Falando com alguém hoje, seria {두려워하지 마세요} (duryeowohaji maseyo). | The older Bible uses {말라} (malla), from the same verb {말다} (malda) that is in {마세요} (maseyo): {두려워 말라} (duryeowo malla) "do not fear" (Isaiah 41:10). Speaking to someone today, it would be {두려워하지 마세요} (duryeowohaji maseyo). | La Biblia antigua usa {말라} (malla), del mismo verbo {말다} (malda) que está en {마세요} (maseyo): {두려워 말라} (duryeowo malla) «no temas» (Isaías 41.10). Hablando con alguien hoy, sería {두려워하지 마세요} (duryeowohaji maseyo).
@@ -457,10 +457,10 @@ h Ideia | Idea | Idea || Forma curta | Short form | Forma corta || Forma longa |
 - não há | there is none | no hay || 없어요 (eopseoyo) || não há | none | no hay
 - não é um livro | it is not a book | no es un libro || 책이 아니에요 (chaegi anieyo) || não há | none | no hay
 - não vá! | do not go! | ¡no vaya! || não há | none | no hay || 가지 마세요 (gaji maseyo)
-? «Não posso ir» (é impossível para mim) é: | "I cannot go" (it is impossible for me) is: | «No puedo ir» (me es imposible) es: :: 못 가요 ;; 안 가요 ;; 가지 마세요 :: {못} (mot) diz que não é possível. {안 가요} (an gayo) só nega, e {가지 마세요} (gaji maseyo) proíbe. | {못} (mot) says it is not possible. {안 가요} (an gayo) only denies, and {가지 마세요} (gaji maseyo) forbids. | {못} (mot) dice que no es posible. {안 가요} (an gayo) solo niega, y {가지 마세요} (gaji maseyo) prohíbe.
+? «Não posso ir» (é impossível para mim) é: | "I cannot go" (it is impossible for me) is: | «No puedo ir» (me es imposible) es: :: 못 가요 ;; 안 가요 ;; 가지 마세요 :: {못} (mot) diz que não é possível. {안 가요} (an gayo) só nega, e {가지 마세요} (gaji maseyo) proíbe. | {못} (mot) says it is not possible. {안 가요} (an gayo) only negates, and {가지 마세요} (gaji maseyo) forbids. | {못} (mot) dice que no es posible. {안 가요} (an gayo) solo niega, y {가지 마세요} (gaji maseyo) prohíbe.
 _ Escreva o contrário de {있어요} (isseoyo), numa palavra: 물이 ___. («Não há água.») | Write the opposite of {있어요} (isseoyo), in one word: 물이 ___. ("There is no water.") | Escribe lo contrario de {있어요} (isseoyo), en una palabra: 물이 ___. («No hay agua.») :: 없어요 :: O verbo do dicionário é {없다} (eopda). | The dictionary verb is {없다} (eopda). | El verbo del diccionario es {없다} (eopda). :: {있다} (itda) tem um contrário próprio, {없다} (eopda), com {-어요} (-eoyo) no presente. | {있다} (itda) has an opposite of its own, {없다} (eopda), with {-어요} (-eoyo) in the present. | {있다} (itda) tiene un contrario propio, {없다} (eopda), con {-어요} (-eoyo) en el presente.
 ? Onde entra {안} (an) em {기도해요} (gidohaeyo) «oro»? | Where does {안} (an) go in {기도해요} (gidohaeyo) "I pray"? | ¿Dónde va {안} (an) en {기도해요} (gidohaeyo) «oro»? :: 기도 안 해요 ;; 기도해요 안 ;; 기도해 안 요 :: Nos verbos de nome + {하다} (hada), {안} (an) fica entre o nome e {하다} (hada). | In verbs made of noun + {하다} (hada), {안} (an) stands between the noun and {하다} (hada). | En los verbos de nombre + {하다} (hada), {안} (an) va entre el nombre y {하다} (hada).
-& Ligue a frase ao sentido. | Match the sentence with its meaning. | Une la frase con su sentido. :: 안 먹어요 = não como | I do not eat | no como ;; 못 먹어요 = não consigo comer | I cannot eat | no puedo comer ;; 먹지 마세요 = não coma | do not eat | no coma ;; 빵이 아니에요 = não é pão | it is not bread | no es pan :: Cada negação tem seu uso: negar, dizer que é impossível, proibir e dizer que não é. | Each negation has its use: deny, say it is impossible, forbid, and say that something is not. | Cada negación tiene su uso: negar, decir que es imposible, prohibir y decir que algo no es.
+& Ligue a frase ao sentido. | Match the sentence with its meaning. | Une la frase con su sentido. :: 안 먹어요 = não como | I do not eat | no como ;; 못 먹어요 = não consigo comer | I cannot eat | no puedo comer ;; 먹지 마세요 = não coma | do not eat | no coma ;; 빵이 아니에요 = não é pão | it is not bread | no es pan :: Cada negação tem seu uso: negar, dizer que é impossível, proibir e dizer que não é. | Each negation has its use: negate, say it is impossible, forbid, and say that something is not. | Cada negación tiene su uso: negar, decir que es imposible, prohibir y decir que algo no es.
 
 # Falar de quem se respeita | Speaking of someone you respect | Hablar de quien se respeta
 ~ -시-, 께서, 계시다, 말씀

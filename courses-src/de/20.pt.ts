@@ -37,7 +37,7 @@ A força da voz cai na partícula: AUFstehen, ANkommen «chegar». É assim que 
     { n: '3', text: T('A força cai na partícula: AUFstehen.') },
   ],
   notes: [
-    { label: T('Procure no dicionário certo'), text: T('Antes de procurar o verbo, veja se há uma partícula solta no fim. Em {Er kommt morgen an}, o verbo a procurar é {ankommen}, e não {kommen}.') },
+    { label: T('Procure a palavra certa'), text: T('Antes de procurar o verbo, veja se há uma partícula solta no fim. Em {Er kommt morgen an}, o verbo a procurar é {ankommen}, e não {kommen}.') },
   ],
   examples: [
     { text: 'ich stehe vor der Tür und klopfe an', gloss: T('Estou à porta e bato.') },

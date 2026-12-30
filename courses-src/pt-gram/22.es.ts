@@ -18,7 +18,7 @@ Aísla el vocativo, {Pai, pequei} «Padre, pequé»; aísla la aposición, {Davi
 
 ## Los otros signos
 
-El punto y coma separa partes mayores: {Eu sou a porta; quem entra vive} «Yo soy la puerta; quien entra vive». Los dos puntos anuncian un discurso, una lista o una explicación. Las comillas o la raya marcan el discurso. En la Almeida, el discurso va solo tras dos puntos, con mayúscula: {Disse-lhe Jesus: Vem} «Le dijo Jesús: Ven». El portugués no usa los signos de apertura «¿» y «¡».`),
+El punto y coma separa partes mayores: {Eu sou a porta; quem entra vive} «Yo soy la puerta; quien entra vive». Los dos puntos anuncian el discurso directo, una lista o una explicación. Las comillas o la raya marcan el discurso directo. En la Almeida, este va solo tras dos puntos, con mayúscula: {Disse-lhe Jesus: Vem} «Le dijo Jesús: Ven». El portugués no usa los signos de apertura «¿» y «¡».`),
   vocab: [
     V('pontuação', 'pontuação', 'puntuación'),
     V('ponto', 'ponto', 'punto'),
@@ -32,7 +32,7 @@ El punto y coma separa partes mayores: {Eu sou a porta; quem entra vive} «Yo so
   rules: [
     { n: '1', text: T('No pongas coma entre sujeto y verbo ni entre verbo y objeto.') },
     { n: '2', text: T('El vocativo y la aposición explicativa van aislados por comas.') },
-    { n: '3', text: T('Los dos puntos anuncian lo que viene: discurso, lista o explicación.') },
+    { n: '3', text: T('Los dos puntos anuncian lo que viene: discurso directo, lista o explicación.') },
   ],
   notes: [
     { label: T('La coma cambia el sentido'), text: T('En {Pedro, chama João} «Pedro, llama a Juan», hablo con Pedro y doy una orden: {Pedro} es vocativo. En {Pedro chama João} «Pedro llama a Juan», hablo de Pedro: es el sujeto.') },
@@ -40,7 +40,7 @@ El punto y coma separa partes mayores: {Eu sou a porta; quem entra vive} «Yo so
   examples: [
     { text: 'Pai, pequei contra o céu e perante ti', gloss: T('Padre, pequé contra el cielo y ante ti. La coma aísla el vocativo «Pai».') },
     { text: 'Eu sou o caminho, e a verdade, e a vida', gloss: T('Yo soy el camino, y la verdad, y la vida. La coma antes de cada «e» acompaña la repetición y da peso a cada nombre.') },
-    { text: 'disse ao mar: Cala-te, aquieta-te', gloss: T('Dijo al mar: Calla, aquiétate. Los dos puntos anuncian el discurso; la coma separa dos órdenes.') },
+    { text: 'disse ao mar: Cala-te, aquieta-te', gloss: T('Dijo al mar: Calla, aquiétate. Los dos puntos anuncian el discurso directo; la coma separa dos órdenes.') },
   ],
   tables: [
     { caption: T('Usos de la coma'), head: [T('Uso'), T('Ejemplo')], rows: [[T('vocativo'), 'Maria, não temas.'], [T('aposición'), 'João, o profeta, veio.'], [T('lista'), 'Viu a luz, o céu e a terra.'], [T('adjunto antepuesto'), 'No fim da longa noite, veio a luz.'], [T('oposición'), 'Chamou, mas ninguém ouviu.']] },

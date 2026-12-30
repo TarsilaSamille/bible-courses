@@ -18,7 +18,7 @@ export default {
 
 ## A mesóclise
 
-Nesses dois tempos, a língua formal não prende o pronome no fim do verbo. Ele vai para antes com sujeito ou palavra atrativa, {eu lhe direi}, ou entra no meio, entre o infinitivo e o final: {dir-lhe-ei} «direi a ele». Isso se chama mesóclise. Para ler, tire o pronome do meio: {dar-vos-ei} é {darei} + {vos}, «darei a vocês».
+Nesses dois tempos, a língua formal não prende o pronome no fim do verbo. Ele vai para antes com palavra que o atrai e, no Brasil, também com o sujeito, {eu lhe direi}; ou entra no meio, entre o infinitivo e o final: {dir-lhe-ei} «direi a ele». Isso se chama mesóclise. Para ler, tire o pronome do meio: {dar-vos-ei} é {darei} + {vos}, «darei a vocês».
 
 ## Onde aparece
 

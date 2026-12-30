@@ -12,9 +12,9 @@ export default {
 
 {二} (èr) is for counting aloud, for larger numbers and for order: {十二} (shí'èr), {二十} (èrshí), {第二} (dì-èr). {两} (liǎng) comes before a classifier: {两个人} (liǎng gè rén), {两条鱼} (liǎng tiáo yú). With a hundred both are heard: {二百} (èrbǎi) and {两百} (liǎngbǎi).
 
-## {几} (jǐ) and {多少} (duōshǎo)
+## {几} (jǐ) and {多少} (duōshao)
 
-{几} (jǐ) asks for a small number and takes a classifier: {几个人} (jǐ gè rén) "how many people?". {多少} (duōshǎo) serves for any amount, and the classifier may be missing: {多少人} (duōshǎo rén), {多少钱} (duōshǎo qián) "how much money?".
+{几} (jǐ) asks for a small number and takes a classifier: {几个人} (jǐ gè rén) "how many people?". {多少} (duōshao) serves for any amount, and the classifier may be missing: {多少人} (duōshao rén), {多少钱} (duōshao qián) "how much money?".
 
 Outside a question, {几} (jǐ) is "a few": {几个人} (jǐ gè rén) "a few people". Context and punctuation show which it is.
 
@@ -29,7 +29,7 @@ Two numbers in a row give a rough idea: {两三个人} (liǎng sān gè rén) "t
     V('二', '二', 'two (number, order) (èr)'),
     V('两', '两', 'two (with classifier) (liǎng)'),
     V('几', '几', 'how many; a few (jǐ)'),
-    V('多少', '多少', 'how much, how many (duōshǎo)'),
+    V('多少', '多少', 'how much, how many (duōshao)'),
     V('第', '第', 'makes ordinals (dì)'),
     V('第一', '第一', 'first (dì-yī)'),
     V('头', '头', 'head; first (tóu)'),
@@ -39,14 +39,14 @@ Two numbers in a row give a rough idea: {两三个人} (liǎng sān gè rén) "t
   ],
   rules: [
     { n: '1', text: T('{两} (liǎng) + classifier; {二} (èr) in compound numbers and for order.') },
-    { n: '2', text: T('{几} (jǐ) takes a classifier; {多少} (duōshǎo) can do without it.') },
+    { n: '2', text: T('{几} (jǐ) takes a classifier; {多少} (duōshao) can do without it.') },
     { n: '3', text: T('{第} (dì) + number + classifier + noun.') },
   ],
   notes: [
     { label: T('The next day'), text: T('{第二天} (dì-èr tiān) is literally "the second day". In stories it often means "the next day".') },
   ],
   examples: [
-    { text: '耶稣说：“你们有多少饼？”他们说：“有七个，还有几条小鱼。”', translit: 'Yēsū shuō: "Nǐmen yǒu duōshǎo bǐng?" Tāmen shuō: "Yǒu qī gè, hái yǒu jǐ tiáo xiǎo yú."', gloss: T('Jesus said, "How many loaves do you have?" They said, "Seven, and a few small fish."') },
+    { text: '耶稣说：“你们有多少饼？”他们说：“有七个，还有几条小鱼。”', translit: 'Yēsū shuō: "Nǐmen yǒu duōshao bǐng?" Tāmen shuō: "Yǒu qī gè, hái yǒu jǐ tiáo xiǎo yú."', gloss: T('Jesus said, "How many loaves do you have?" They said, "Seven, and a few small fish."') },
     { text: '有两三个人奉我的名聚会', translit: 'yǒu liǎng sān gè rén fèng wǒ de míng jùhuì', gloss: T('two or three people gather in my name') },
     { text: '第三日，在加利利的迦拿有娶亲的筵席', translit: 'Dì-sān rì, zài Jiālìlì de Jiāná yǒu qǔqīn de yánxí', gloss: T('On the third day there was a wedding feast at Cana in Galilee.') },
   ],
@@ -56,7 +56,7 @@ Two numbers in a row give a rough idea: {两三个人} (liǎng sān gè rén) "t
   exercise: { kind: 'choose', prompt: T('"Two fish" is:'), options: [T('两条鱼 (liǎng tiáo yú)'), T('二条鱼 (èr tiáo yú)'), T('第二条鱼 (dì-èr tiáo yú)')], answer: 0, explanation: T('Before the classifier {条} (tiáo), "two" is {两} (liǎng). {第二条鱼} (dì-èr tiáo yú) would be "the second fish".') },
   exercises: [
     { kind: 'fill', prompt: T('Complete John 2:1: "___三日" ("the third day").'), answer: '第', hint: T('It comes before the number and shows order.'), explanation: T('Without {第} (dì), {三日} (sān rì) would be a date or "three days".') },
-    { kind: 'choose', prompt: T('Which question is wrong?'), options: [T('几人个？ (jǐ rén gè)'), T('几个人？ (jǐ gè rén)'), T('多少人？ (duōshǎo rén)')], answer: 0, explanation: T('The classifier stands between {几} (jǐ) and the noun.') },
-    { kind: 'match', prompt: T('Match the phrase with its meaning.'), pairs: [{ a: '第一 (dì-yī)', b: T('first') }, { a: '多少钱 (duōshǎo qián)', b: T('how much money') }, { a: '两三个人 (liǎng sān gè rén)', b: T('two or three people') }, { a: '第二 (dì-èr)', b: T('second') }], answer: [0, 1, 2, 3], explanation: T('{第} (dì) marks order; two numbers together give a rough amount.') },
+    { kind: 'choose', prompt: T('Which question is wrong?'), options: [T('几人个？ (jǐ rén gè)'), T('几个人？ (jǐ gè rén)'), T('多少人？ (duōshao rén)')], answer: 0, explanation: T('The classifier stands between {几} (jǐ) and the noun.') },
+    { kind: 'match', prompt: T('Match the phrase with its meaning.'), pairs: [{ a: '第一 (dì-yī)', b: T('first') }, { a: '多少钱 (duōshao qián)', b: T('how much money') }, { a: '两三个人 (liǎng sān gè rén)', b: T('two or three people') }, { a: '第二 (dì-èr)', b: T('second') }], answer: [0, 1, 2, 3], explanation: T('{第} (dì) marks order; two numbers together give a rough amount.') },
   ],
 };

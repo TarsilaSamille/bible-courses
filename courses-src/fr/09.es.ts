@@ -55,7 +55,7 @@ En español, «mejor» sirve para los dos casos. En francés, {meilleur} acompa�
   ],
   exercise: { kind: 'choose', prompt: T('Completa: «Ce livre est ___» («este libro es mejor»).'), options: [T('meilleur'), T('plus bon'), T('meilleure')], answer: 0, explanation: T('{livre} es un nombre masculino: el comparativo de {bon} es {meilleur}.') },
   exercises: [
-    { kind: 'fill', prompt: T('Completa: «Il est ___ sage que moi» («él es menos sabio que yo»).'), answer: 'moins', hint: T('Lo contrario de {plus}.'), explanation: T('{moins} … {que} pone a la primera persona por debajo de la segunda.') },
+    { kind: 'fill', prompt: T('Completa: «Il est ___ sage que moi» («él es menos sabio que yo»).'), answer: 'moins', hint: T('Lo contrario de {plus}.'), explanation: T('{moins} … {que} pone a quien va antes por debajo de quien va después.') },
     { kind: 'choose', prompt: T('«Ella canta mejor» es:'), options: [T('Elle chante mieux'), T('Elle chante meilleure'), T('Elle chante plus bien')], answer: 0, explanation: T('Con verbo, «mejor» es {mieux}, que no cambia.') },
     { kind: 'match', prompt: T('Une el francés con su sentido.'), pairs: [{ a: 'plus grand que toi', b: T('más grande que tú') }, { a: 'moins grand que toi', b: T('menos grande que tú') }, { a: 'aussi grand que toi', b: T('tan grande como tú') }, { a: 'le plus grand de tous', b: T('el más grande de todos') }], answer: [0, 1, 2, 3], explanation: T('Solo el superlativo lleva artículo y {de}.') },
   ],

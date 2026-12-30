@@ -28,7 +28,7 @@ export default {
 
 Unos enlazan con {à}: {commencer à lire} «empezar a leer», {apprendre à}, {aider à}. Otros, con {de}: {essayer de lire} «intentar leer», {demander de}, {finir de}.
 
-{demander} tiene los dos objetos: {il demande à Pierre de venir} «él pide a Pedro que venga».`),
+{demander} tiene los dos objetos: {il demande à Pierre de venir} «él le pide a Pedro que venga».`),
   vocab: [
     V('obéir', 'obéir', 'obedecer'),
     V('attendre', 'attendre', 'esperar'),
@@ -56,7 +56,7 @@ Unos enlazan con {à}: {commencer à lire} «empezar a leer», {apprendre à}, {
     { text: 'il commença à se trouver dans le besoin', gloss: T('Él empezó a pasar necesidad.') },
   ],
   tables: [
-    { caption: T('El verbo y lo que le sigue'), head: [T('Verbo'), T('Le sigue'), T('Ejemplo')], rows: [['penser', 'à', 'je pense à Marie'], ['parler', 'à, de', 'je parle à Marie de Pierre'], ['croire', 'en', 'je crois en Dieu'], ['écouter', T('nada'), 'j’écoute la parole'], ['commencer', 'à + infinitif', 'je commence à lire'], ['essayer', 'de + infinitif', 'j’essaie de lire']] },
+    { caption: T('El verbo y lo que le sigue'), head: [T('Verbo'), T('Le sigue'), T('Ejemplo')], rows: [['penser', 'à', 'je pense à Marie'], ['parler', 'à, de', 'je parle à Marie de Pierre'], ['croire', 'en', 'je crois en Dieu'], ['écouter', T('nada'), 'j’écoute la parole'], ['commencer', T('à + infinitivo'), 'je commence à lire'], ['essayer', T('de + infinitivo'), 'j’essaie de lire']] },
   ],
   exercise: { kind: 'choose', prompt: T('«Espero a Pablo» es:'), options: [T('J’attends Paul'), T('J’attends à Paul'), T('J’attends pour Paul')], answer: 0, explanation: T('{attendre} lleva objeto directo: no hay preposición.') },
   exercises: [

@@ -190,7 +190,7 @@ v 포도: uva | grape | uva
 v 떡: bolo de arroz | rice cake | pastel de arroz
 r {ㅋ}, {ㅌ}, {ㅍ} e {ㅊ} têm sopro; as letras duplas são tensas e sem sopro. | {ㅋ}, {ㅌ}, {ㅍ} and {ㅊ} have a puff of air; the double letters are tense and have none. | {ㅋ}, {ㅌ}, {ㅍ} y {ㅊ} llevan soplo; las letras dobles son tensas y sin soplo.
 r No fim da sílaba há sete sons: k, n, t, l, m, p, ng. | At the end of a syllable there are seven sounds: k, n, t, l, m, p, ng. | Al final de la sílaba hay siete sonidos: k, n, t, l, m, p, ng.
-r Antes de partícula ou terminação com vogal, a consoante final passa para a sílaba seguinte; só {ㅇ} (ng) fica onde está. | Before a particle or ending with a vowel, the final consonant moves to the next syllable; {ㅇ} (ng) stays where it is. | Ante partícula o terminación con vocal, la consonante final pasa a la sílaba siguiente; {ㅇ} (ng) se queda donde está.
+r Antes de partícula ou terminação com vogal, a consoante final passa para a sílaba seguinte; {ㅇ} (ng) fica onde está. | Before a particle or ending with a vowel, the final consonant moves to the next syllable; {ㅇ} (ng) stays where it is. | Ante partícula o terminación con vocal, la consonante final pasa a la sílaba siguiente; {ㅇ} (ng) se queda donde está.
 n O pão e o {떡} (tteok) | Bread and {떡} (tteok) | El pan y el {떡} (tteok) :: Na Bíblia coreana antiga, o pão aparece como {떡} (tteok), o bolo de arroz da mesa coreana. O pão de trigo de hoje se chama {빵} (ppang), palavra que veio do português através do japonês. | In the older Korean Bible, bread appears as {떡} (tteok), the rice cake of the Korean table. Today's wheat bread is called {빵} (ppang), a word that came from Portuguese through Japanese. | En la Biblia coreana antigua, el pan aparece como {떡} (tteok), el pastel de arroz de la mesa coreana. El pan de trigo de hoy se llama {빵} (ppang), palabra que vino del portugués a través del japonés.
 x 빛이 있으라 [GEN.1.3] :: bichi isseura :: Haja luz. | Let there be light. | Haya luz.
 x 하늘과 땅 [MAT.28.18] :: haneulgwa ttang :: O céu e a terra. | Heaven and earth. | El cielo y la tierra.
@@ -225,7 +225,7 @@ Em coreano, uma sílaba colada no fim do nome mostra o papel dele na frase. Essa
 
 ## Três papéis
 
-{은/는} (eun/neun) marca o tema, aquilo de que se fala. {이/가} (i/ga) marca o sujeito, quem faz ou quem existe. {을/를} (eul/reul) marca o objeto, aquilo que recebe a ação.
+{은/는} (eun/neun) marca o tema, aquilo de que se fala. {이/가} (i/ga) marca o sujeito, quem faz ou o que existe. {을/를} (eul/reul) marca o objeto, aquilo que recebe a ação.
 
 ## Por que duas formas
 

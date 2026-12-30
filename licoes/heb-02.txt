@@ -63,8 +63,8 @@ v וַיֹּאמֶר=אָמַר: e disse | and he said | y dijo
 v וַיַּרְא=רָאָה: e viu | and he saw | y vio
 v וַיַּעַשׂ=עָשָׂה: e fez | and he made | e hizo
 v וַיֵּלֶךְ=הָלַךְ: e foi | and he went | y fue
-v וַיָּבֹא=בָּא: e veio, e entrou | and he came | y vino, y entró
-v קָם: levantar-se | to rise | levantarse
+v וַיָּבֹא=בּוֹא: e veio, e entrou | and he came | y vino, y entró
+v קָם=קוּם: levantar-se | to rise | levantarse
 v לָקַח: tomar, pegar | to take | tomar
 v יָשַׁב: sentar-se, morar | to sit, dwell | sentarse, habitar
 v יָצָא: sair | to go out | salir
@@ -87,9 +87,9 @@ h Verbo | Verb | Verbo || Yiqtol || Wayyiqtol || Sentido | Meaning | Sentido
 - עָשָׂה || יַעֲשֶׂה || וַיַּעַשׂ || e fez | and he made | e hizo
 - נָתַן || יִתֵּן || וַיִּתֵּן || e deu | and he gave | y dio
 ? Como se traduz {וַיַּרְא} numa narração? | How is {וַיַּרְא} translated in a narrative? | ¿Cómo se traduce {וַיַּרְא} en una narración? :: e viu | and he saw | y vio ;; e verá | and he will see | y verá ;; que ele veja | may he see | que él vea :: O wayyiqtol conta um fato passado, embora se forme a partir do yiqtol. | The wayyiqtol tells a past event, although it is formed from the yiqtol. | El wayyiqtol cuenta un hecho pasado, aunque se forme a partir del yiqtol.
-_ Complete Gênesis 12:4 com o wayyiqtol de {הָלַךְ}: ___ {אַבְרָם} «e Abrão foi». | Complete Genesis 12:4 with the wayyiqtol of {הָלַךְ}: ___ {אַבְרָם} "and Abram went". | Completa Génesis 12:4 con el wayyiqtol de {הָלַךְ}: ___ {אַבְרָם} «y Abram fue». :: וַיֵּלֶךְ :: O primeiro {ה} da raiz não aparece. | The first {ה} of the root does not appear. | La primera {ה} de la raíz no aparece. :: Ao yiqtol {יֵלֵךְ} se junta {וַ} com dagesh, e a última vogal muda. | {וַ} with dagesh is added to the yiqtol {יֵלֵךְ}, and the last vowel changes. | Al yiqtol {יֵלֵךְ} se une {וַ} con dagesh, y la última vocal cambia.
+_ Complete Gênesis 12:4 com o wayyiqtol de {הָלַךְ}: ___ {אַבְרָם} «e Abrão foi». | Complete Genesis 12:4 with the wayyiqtol of {הָלַךְ}: ___ {אַבְרָם} "and Abram went". | Completa Génesis 12:4 con el wayyiqtol de {הָלַךְ}: ___ {אַבְרָם} «y Abram fue». :: וַיֵּלֶךְ :: A primeira letra da raiz, {ה}, não aparece. | The first letter of the root, {ה}, does not appear. | La primera letra de la raíz, {ה}, no aparece. :: Ao yiqtol {יֵלֵךְ} se junta {וַ} com dagesh, e a última vogal muda. | {וַ} with dagesh is added to the yiqtol {יֵלֵךְ}, and the last vowel changes. | Al yiqtol {יֵלֵךְ} se une {וַ} con dagesh, y la última vocal cambia.
 ? O que acontece com o {נ} de {נָתַן} em {וַיִּתֵּן}? | What happens to the {נ} of {נָתַן} in {וַיִּתֵּן}? | ¿Qué ocurre con la {נ} de {נָתַן} en {וַיִּתֵּן}? :: funde-se na letra seguinte | it merges into the next letter | se funde en la letra siguiente ;; vira {ה} | it becomes {ה} | pasa a {ה} ;; vai para o começo | it moves to the front | pasa al comienzo :: Por isso o {תּ} traz dagesh: ele vale por dois. | This is why the {תּ} has a dagesh: it counts as two. | Por eso la {תּ} lleva dagesh: vale por dos.
-& Ligue o wayyiqtol ao verbo do dicionário. | Match the wayyiqtol with its dictionary verb. | Une el wayyiqtol con su verbo del diccionario. :: וַיַּעַשׂ = עָשָׂה ;; וַיָּקָם = קָם ;; וַיָּבֹא = בָּא ;; וַיֹּאמֶר = אָמַר :: Tire {וַ} e o prefixo {י}, e procure as letras que restam. | Take off {וַ} and the prefix {י}, and look for the remaining letters. | Quita {וַ} y el prefijo {י}, y busca las letras que quedan.
+& Ligue o wayyiqtol à forma de «ele» no qatal. | Match the wayyiqtol with the "he" form of the qatal. | Une el wayyiqtol con la forma de «él» en el qatal. :: וַיַּעַשׂ = עָשָׂה ;; וַיָּקָם = קָם ;; וַיָּבֹא = בָּא ;; וַיֹּאמֶר = אָמַר :: Tire {וַ} e o prefixo {י}, e procure as letras que restam. | Take off {וַ} and the prefix {י}, and look for the remaining letters. | Quita {וַ} y el prefijo {י}, y busca las letras que quedan.
 
 # Os números | Numbers | Los números
 ~ שְׁלֹשָׁה בָנִים, שֶׁבַע שָׁנִים
@@ -150,7 +150,7 @@ De treinta a noventa, el número parece el plural de la unidad: {שְׁלֹשִ�
 
 ## Singular después del número
 
-De tres a diez, el nombre va en plural. Después de las decenas, palabras comunes de cuenta quedan en singular: {אַרְבָּעִים יוֹם} (arbaʿim yom) «cuarenta días».
+De tres a diez, el nombre va en plural. Después de las decenas, palabras comunes de conteo quedan en singular: {אַרְבָּעִים יוֹם} (arbaʿim yom) «cuarenta días».
 >
 v אֶחָד: um | one | uno
 v שְׁנַיִם: dois | two | dos
@@ -226,7 +226,7 @@ El salmo habla con pocas palabras. Fíjate en el final {־נִי} (ni) «me», q
 
 ## Versículo 1
 
-{יְהוָה רֹעִי} (Adonai roʿi) «el Señor es mi pastor»: {רֹעֶה} (roʿe) «pastor» con el sufijo {־ִי} «mi», y ningún verbo «ser». {לֹא אֶחְסָר} (lo eḥsar) es el yiqtol de «yo»: «no tendré falta».
+{יְהוָה רֹעִי} (Adonai roʿi) «el Señor es mi pastor»: {רֹעֶה} (roʿe) «pastor» con el sufijo {־ִי} «mi», y ningún verbo «ser». {לֹא אֶחְסָר} (lo eḥsar) es el yiqtol de «yo»: «no careceré de nada».
 
 ## Versículo 2
 
@@ -249,7 +249,7 @@ r {־נִי} no fim do verbo é «me»: {יַנְחֵנִי} «ele me guia». | 
 r O nome no construto junta duas ideias: {מֵי מְנֻחוֹת} «águas de descanso», isto é, tranquilas. | A noun in the construct joins two ideas: {מֵי מְנֻחוֹת} "waters of rest", that is, quiet waters. | El nombre en constructo une dos ideas: {מֵי מְנֻחוֹת} «aguas de descanso», es decir, tranquilas.
 r O yiqtol na poesia pode exprimir o que se repete, não só o futuro. | In poetry the yiqtol can express what is repeated, not only the future. | El yiqtol en la poesía puede expresar lo que se repite, no solo el futuro.
 n Alma ou vida | Soul or life | Alma o vida :: {נֶפֶשׁ} (nefesh) é a pessoa viva inteira, seu fôlego e sua vida. «Restaura a minha alma» quer dizer que ele devolve a vida e as forças. | {נֶפֶשׁ} (nefesh) is the whole living person, breath and life. "He restores my soul" means that he gives back life and strength. | {נֶפֶשׁ} (nefesh) es la persona viva entera, su aliento y su vida. «Restaura mi alma» quiere decir que él devuelve la vida y las fuerzas.
-x יְהוָה רֹעִי לֹא אֶחְסָר [PSA.23.1] :: Adonai roʿi lo eḥsar :: O Senhor é o meu pastor; não terei falta. | The Lord is my shepherd; I shall not lack. | El Señor es mi pastor; no tendré falta.
+x יְהוָה רֹעִי לֹא אֶחְסָר [PSA.23.1] :: Adonai roʿi lo eḥsar :: O Senhor é o meu pastor; não terei falta. | The Lord is my shepherd; I shall not lack. | El Señor es mi pastor; no careceré de nada.
 x בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי עַל־מֵי מְנֻחוֹת יְנַהֲלֵנִי [PSA.23.2] :: binot deshe yarbitseni ʿal me menuḥot yenahaleni :: Em pastos de erva verde me faz deitar; junto a águas de descanso me conduz. | In pastures of green grass he makes me lie down; beside waters of rest he leads me. | En pastos de hierba verde me hace recostar; junto a aguas de descanso me conduce.
 x נַפְשִׁי יְשׁוֹבֵב יַנְחֵנִי בְמַעְגְּלֵי־צֶדֶק לְמַעַן שְׁמוֹ [PSA.23.3] :: nafshi yeshovev yanḥeni vemaʿgele tsedeq lemaʿan shemo :: Restaura a minha vida; guia-me por caminhos de justiça, por causa do seu nome. | He restores my life; he guides me in paths of righteousness for the sake of his name. | Restaura mi vida; me guía por sendas de justicia, por causa de su nombre.
 t Os verbos do pastor | The shepherd's verbs | Los verbos del pastor
@@ -335,7 +335,7 @@ v אֱמֶת: verdade, firmeza | truth, firmness | verdad, firmeza
 r {א}, {ה}, {ח}, {ע} e {ר} em geral não levam dagesh. | {א}, {ה}, {ח}, {ע} and {ר} do not generally take a dagesh. | {א}, {ה}, {ח}, {ע} y {ר} en general no llevan dagesh.
 r Com gutural, espere «a» onde o verbo comum tem outra vogal: {יִשְׁמַע}. | With a guttural, expect "a" where the ordinary verb has another vowel: {יִשְׁמַע}. | Con gutural, espera «a» donde el verbo común tiene otra vocal: {יִשְׁמַע}.
 r Os três hatef são {ֲ} «a», {ֱ} «e» e {ֳ} «o», todos muito breves. | The three hatefs are {ֲ} "a", {ֱ} "e" and {ֳ} "o", all very short. | Los tres hatef son {ֲ} «a», {ֱ} «e» y {ֳ} «o», todos muy breves.
-n O caso do ר | The case of ר | El caso de ר :: {ר} se comporta como as guturais só em parte: em geral não se dobra e às vezes atrai o «a», mas aceita o sheva comum, como em {בָּרְכוּ} (barekhu) «bendizei». | {ר} behaves like the gutturals only in part: it is generally not doubled and sometimes attracts "a", but it accepts the ordinary sheva, as in {בָּרְכוּ} (barekhu) "bless!", said to several people. | {ר} se comporta como las guturales solo en parte: en general no se duplica y a veces atrae la «a», pero acepta el sheva común, como en {בָּרְכוּ} (barekhu) «bendecid».
+n O caso do ר | The case of ר | El caso de ר :: {ר} se comporta como as guturais só em parte: em geral não se dobra e às vezes atrai o «a», mas aceita o sheva comum, como em {יָרְדוּ} (yaredu) «desceram». | {ר} behaves like the gutturals only in part: it is generally not doubled and sometimes attracts "a", but it accepts the ordinary sheva, as in {יָרְדוּ} (yaredu) "they went down". | {ר} se comporta como las guturales solo en parte: en general no se duplica y a veces atrae la «a», pero acepta el sheva común, como en {יָרְדוּ} (yaredu) «bajaron».
 x וַיְבָרֶךְ אֹתָם אֱלֹהִים [GEN.1.28] :: vayevarekh otam elohim :: E Deus os abençoou. | And God blessed them. | Y Dios los bendijo.
 x יְהוָה יִשְׁמַע בְּקָרְאִי אֵלָיו [PSA.4.4] :: Adonai yishmaʿ beqori elav :: O Senhor ouvirá quando eu o chamar. | The Lord will hear when I call to him. | El Señor oirá cuando yo lo llame.
 x וְאָנֹכִי וּבֵיתִי נַעֲבֹד אֶת־יְהוָה [JOS.24.15] :: veanokhi uveti naʿavod et Adonai :: Mas eu e a minha casa serviremos ao Senhor. | But I and my house will serve the Lord. | Pero yo y mi casa serviremos al Señor.
@@ -448,7 +448,7 @@ h Forma | Form | Forma || Ativo | Active | Activo || Passivo | Passive | Pasivo
 ? O que quer dizer {הַבָּא}? | What does {הַבָּא} mean? | ¿Qué quiere decir {הַבָּא}? :: aquele que vem | the one who comes | el que viene ;; ele virá | he will come | él vendrá ;; vem! | come! | ¡ven! :: Artigo mais particípio se traduz por «aquele que». | Article plus participle is translated "the one who". | Artículo más participio se traduce por «el que».
 _ Escreva o particípio passivo de {כָּתַב}: ___ «escrito». | Write the passive participle of {כָּתַב}: ___ "written". | Escribe el participio pasivo de {כָּתַב}: ___ «escrito». :: כָּתוּב ;; כָּתֻב :: Entre as duas últimas letras entra a vogal «u». | The vowel "u" comes between the last two letters. | Entre las dos últimas letras entra la vocal «u». :: O passivo do Qal tem «a» e depois «u»: katuv. | The passive of the Qal has "a" and then "u": katuv. | El pasivo del Qal tiene «a» y después «u»: katuv.
 ? {אֹיֵב} (oyev) «inimigo» tem a forma de: | {אֹיֵב} (oyev) "enemy" has the form of: | {אֹיֵב} (oyev) «enemigo» tiene la forma de: :: um particípio ativo do Qal | an active participle of the Qal | un participio activo del Qal ;; um particípio passivo do Qal | a passive participle of the Qal | un participio pasivo del Qal ;; um qatal | a qatal | un qatal :: As vogais são «o» e «e», como em {כֹּתֵב}: «aquele que odeia». | The vowels are "o" and "e", as in {כֹּתֵב}: "the one who hates". | Las vocales son «o» y «e», como en {כֹּתֵב}: «el que odia».
-& Ligue o particípio ao sentido. | Match the participle with its meaning. | Une el participio con su sentido. :: שֹׁמֵר = que guarda | keeping | que guarda ;; כֹּתֵב = que escreve | writing | que escribe ;; מְדַבֵּר = que fala | speaking | que habla ;; בָּרוּךְ = bendito | blessed | bendito :: {מְ} na frente marca o Piel; «a» e «u» marcam o passivo. | {מְ} in front marks the Piel; "a" and "u" mark the passive. | {מְ} delante marca el Piel; «a» y «u» marcan el pasivo.
+& Ligue o particípio ao sentido. | Match the participle with its meaning. | Une el participio con su sentido. :: שֹׁמֵר = que guarda | keeping | que guarda ;; כֹּתֵב = que escreve | writing | que escribe ;; מְדַבֵּר = que fala | speaking | que habla ;; בָּרוּךְ = bendito | blessed | bendito :: {מְ} na frente, aqui, é do Piel; «a» e «u» marcam o passivo. | {מְ} in front, here, belongs to the Piel; "a" and "u" mark the passive. | {מְ} delante, aquí, es del Piel; «a» y «u» marcan el pasivo.
 
 # Os infinitivos | Infinitives | Los infinitivos
 ~ לִשְׁמֹר, לַעֲשׂוֹת, זָכוֹר
@@ -500,7 +500,7 @@ Después de {בְּ}, y con sufijo para decir quién actúa, el infinitivo indic
 El otro infinitivo, como {זָכוֹר} (zakhor) «recordar», no lleva el prefijo {לְ} ni sufijo. Puesto al lado del mismo verbo, refuerza la idea: {מוֹת תָּמוּת} (mot tamut), literalmente «morir morirás», quiere decir «ciertamente morirás». Solo, puede valer como orden: {זָכוֹר} «acuérdate».
 >
 v זָכַר: lembrar | to remember | recordar
-v מֵת: morrer | to die | morir
+v מֵת=מוּת: morrer | to die | morir
 v שָׁפַט: julgar, governar | to judge, govern | juzgar, gobernar
 v בָּכָה: chorar | to weep | llorar
 v עֵת: tempo, momento | time, moment | tiempo, momento
@@ -594,7 +594,7 @@ v אַל: não (em pedidos) | not (in requests) | no (en pedidos)
 v יָרֵא: temer | to fear | temer
 v לֵךְ=הָלַךְ: vai! | go! | ¡ve!
 v שְׁמֹר=שָׁמַר: guarda! | keep! | ¡guarda!
-v שָׂמַח=שָׂמֵחַ: alegrar-se | to rejoice | alegrarse
+v שָׂמַח: alegrar-se | to rejoice | alegrarse
 v חָזַק: ser forte | to be strong | ser fuerte
 v נָא: por favor, pois | please, now | por favor, pues
 v צֶלֶם: imagem | image | imagen

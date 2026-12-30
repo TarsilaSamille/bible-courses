@@ -281,7 +281,7 @@ r {manus} e {domus} são femininos, apesar do final {-us}. | {manus} and {domus}
 n Um -us, três declinações | One -us, three declensions | Un -us, tres declinaciones :: {servus} é da segunda, {fructus} da quarta e {corpus} da terceira. O genitivo separa: {servi}, {fructus}, {corporis}. | {servus} is second, {fructus} fourth and {corpus} third. The genitive separates them: {servi}, {fructus}, {corporis}. | {servus} es de la segunda, {fructus} de la cuarta y {corpus} de la tercera. El genitivo los separa: {servi}, {fructus}, {corporis}.
 x Pater, in manus tuas commendo spiritum meum. [LUK.23.46] :: Pai, nas tuas mãos entrego o meu espírito. | Father, into your hands I commit my spirit. | Padre, en tus manos encomiendo mi espíritu.
 x Hæc est dies quam fecit Dominus [PSA.117.24] :: Este é o dia que o Senhor fez. | This is the day that the Lord has made. | Este es el día que hizo el Señor.
-x Nunc autem manent fides, spes, caritas [1CO.13.13] :: Agora, porém, permanecem a fé, a esperança e o amor. | But now faith, hope and love remain. | Ahora, pues, permanecen la fe, la esperanza y el amor.
+x Nunc autem manent fides, spes, caritas [1CO.13.13] :: Agora, porém, permanecem a fé, a esperança e o amor. | But now faith, hope and love remain. | Pero ahora permanecen la fe, la esperanza y el amor.
 t Quarta e quinta declinação | Fourth and fifth declensions | Cuarta y quinta declinación
 h Caso | Case | Caso || Sing. || Plur. || Sing. n. || Plur. n. || Sing. || Plur.
 - Nominativo | Nominative | Nominativo || fructus || fructus || cornu || cornua || dies || dies
@@ -609,7 +609,7 @@ _ Complete: «Servus a domino ___» («o servo é chamado pelo senhor»; use {vo
 @ pron
 % MAT.16.13, JHN.4.19, JHN.3.7
 <pt
-O latim tem mais infinitivos do que nós: um para cada voz e um para cada tempo.
+O latim tem mais infinitivos do que nós: há formas para as duas vozes e para três tempos.
 
 ## As formas
 
@@ -632,7 +632,7 @@ Ela usa essa construção, mas prefere muitas vezes {quia}, {quod} ou {quoniam} 
 {oportet} «é preciso» também leva acusativo e infinitivo: {oportet me ire} «é preciso que eu vá».
 >
 <en
-Latin has more infinitives than we use: one for each voice and one for each tense.
+Latin has more infinitives than we use: there are forms for both voices and for three tenses.
 
 ## The forms
 
@@ -655,7 +655,7 @@ It uses this construction, but often prefers {quia}, {quod} or {quoniam} "that" 
 {oportet} "it is necessary" also takes accusative and infinitive: {oportet me ire} "I must go".
 >
 <es
-El latín tiene más infinitivos que nosotros: uno para cada voz y uno para cada tiempo.
+El latín tiene más infinitivos que nosotros: hay formas para las dos voces y para tres tiempos.
 
 ## Las formas
 
@@ -810,7 +810,7 @@ _ Complete: «Petro ___» («enquanto Pedro falava»; use {loquor}). | Fill in: 
 @ part
 % JAS.1.19, GEN.2.10, LUK.15.13
 <pt
-O infinitivo serve de sujeito: {audire bonum est} «ouvir é bom». Nos outros casos, o latim usa o gerúndio, que é o nome do verbo.
+O infinitivo serve de sujeito, {audire bonum est} «ouvir é bom», e de objeto direto, {audire volo} «quero ouvir». Nos outros casos, e depois de {ad}, o latim usa o gerúndio, que é o nome do verbo.
 
 ## O gerúndio
 
@@ -829,7 +829,7 @@ Com objeto, o latim costuma preferir o gerundivo, que concorda com o nome: {ad v
 O gerúndio latino não é o nosso em tudo. «Estou ouvindo» é só {audio}. Para «ouvindo, ele veio» usa-se em geral o particípio: {audiens venit}.
 >
 <en
-The infinitive serves as subject: {audire bonum est} "to hear is good". For the other cases Latin uses the gerund, which is the noun of the verb.
+The infinitive serves as subject, {audire bonum est} "to hear is good", and as direct object, {audire volo} "I want to hear". For the other cases, and after {ad}, Latin uses the gerund, which is the noun of the verb.
 
 ## The gerund
 
@@ -848,7 +848,7 @@ With an object, Latin usually prefers the gerundive, which agrees with the noun:
 The English "-ing" covers more than the Latin gerund. "I am hearing" is just {audio}. For "hearing, he came" Latin generally uses the participle: {audiens venit}.
 >
 <es
-El infinitivo sirve de sujeto: {audire bonum est} «oír es bueno». En los demás casos, el latín usa el gerundio, que es el nombre del verbo.
+El infinitivo sirve de sujeto, {audire bonum est} «oír es bueno», y de objeto directo, {audire volo} «quiero oír». En los demás casos, y después de {ad}, el latín usa el gerundio, que es el nombre del verbo.
 
 ## El gerundio
 

@@ -22,7 +22,7 @@ O verbo muda com quem age: {eu}, {tu}, {ele}, {nós}, {vós}, {eles}. A Almeida 
 
 ## O acento que mostra o plural
 
-{ele tem}, {eles têm}; {ele vem}, {eles vêm}. O som é quase o mesmo no Brasil, e a escrita marca o plural com acento circunflexo.
+{ele tem}, {eles têm}; {ele vem}, {eles vêm}. No Brasil o som é, em geral, o mesmo, e só a escrita marca o plural com acento circunflexo.
 
 ## O pronome pode faltar
 
@@ -40,7 +40,7 @@ O final do verbo já mostra a pessoa: {sou}, {tens}, {fazemos}. Por isso {eu} e 
     V('fé', 'fé', 'confiança em Deus'),
   ],
   rules: [
-    { n: '1', text: T('{ser} para o que se é; {estar} para lugar e estado.') },
+    { n: '1', text: T('{ser} para o que se é; {estar} para estado e para o lugar em que alguém se acha no momento.') },
     { n: '2', text: T('{você} pede a forma de {ele}; {vocês}, a de {eles}.') },
     { n: '3', text: T('{tem}, {vem} no singular; {têm}, {vêm} no plural.') },
   ],

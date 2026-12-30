@@ -26,7 +26,7 @@ Servem aos dois gêneros: {il pianista}, {la pianista}. No plural se separam: {i
 
 ## Finais que ajudam
 
-{-zione} e {-tà} são sempre femininos: {la benedizione} «a bênção», {la verità}. {-ore} costuma ser masculino: {il Signore} «o Senhor», {l’amore}.`),
+{-zione} e {-tà} são femininos: {la benedizione} «a bênção», {la verità}. {-ore} costuma ser masculino: {il Signore} «o Senhor», {l’amore}.`),
   vocab: [
     V('profeta', 'profeta', 'profeta'),
     V('mano', 'mano', 'mão'),
@@ -45,7 +45,7 @@ Servem aos dois gêneros: {il pianista}, {la pianista}. No plural se separam: {i
     { n: '3', text: T('{la mano}, {le mani}: feminino em {-o}.') },
   ],
   notes: [
-    { label: T('Gênero que não bate'), text: T('Alguns mudam em relação ao português: {il latte} «o leite» é igual, mas {il fiore} «a flor», {il colore} e {il dolore} são masculinos; {la domenica} «o domingo» é feminino.') },
+    { label: T('Gênero que não bate'), text: T('Muitos coincidem com o português, como {il latte} «o leite», mas {il fiore} «a flor», {il colore} e {il dolore} são masculinos; {la domenica} «o domingo» é feminino.') },
   ],
   examples: [
     { text: 'e non ci esporre alla tentazione', gloss: T('E não nos exponhas à tentação.') },

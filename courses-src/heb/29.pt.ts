@@ -57,7 +57,7 @@ export default {
   ],
   exercise: { kind: 'choose', prompt: T('Em {וַיַּרְא אֱלֹהִים כִּי־טוֹב}, como se traduz {כִּי}?'), options: [T('se'), T('ou'), T('que')], answer: 2, explanation: T('Depois de «viu», {כִּי} introduz o que foi visto: «que era bom».') },
   exercises: [
-    { kind: 'fill', prompt: T('Escreva a partícula que quer dizer «se», de condição: ___'), answer: 'אִם', hint: T('Duas letras: alef e mem final.'), explanation: T('{אִם} com «i» é «se»; com «e» longo, {אֵם} é «mãe».') },
+    { kind: 'fill', prompt: T('Escreva a partícula que quer dizer «se», de condição: ___'), answer: 'אִם', hint: T('É a palavra que abre o exemplo de Isaías 1:18.'), explanation: T('{אִם} com «i» é «se»; com «e» longo, {אֵם} é «mãe».') },
     { kind: 'choose', prompt: T('O que diz Isaías com {הִנְנִי}?'), options: [T('envia-me'), T('quem irá?'), T('eis-me aqui')], answer: 2, explanation: T('É {הִנֵּה} com o sufixo «eu»; {שְׁלָחֵנִי} (shelaḥeni) é que é «envia-me».') },
     { kind: 'match', prompt: T('Ligue a partícula ao sentido.'), pairs: [{ a: 'גַּם', b: T('também') }, { a: 'אוֹ', b: T('ou') }, { a: 'רַק', b: T('somente') }, { a: 'הִנֵּה', b: T('eis') }], answer: [0, 1, 2, 3], explanation: T('Dessas quatro, {הִנֵּה} é a que recebe sufixos.') },
   ],

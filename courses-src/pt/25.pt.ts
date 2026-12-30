@@ -53,7 +53,7 @@ Quem recebe vem com {a} ou {lhe}: {deu pão aos pobres}, {deu-lhes pão}. Há ex
   ],
   examples: [
     { text: 'o bom Pastor dá a sua vida pelas ovelhas', gloss: T('O bom pastor entrega a vida por seu rebanho.') },
-    { text: 'sem mim nada podereis fazer', gloss: T('Longe de mim não conseguireis fazer coisa alguma.') },
+    { text: 'sem mim nada podereis fazer', gloss: T('Longe de mim, vocês não conseguirão fazer coisa alguma.') },
     { text: 'Dai-lhes vós de comer.', gloss: T('Vocês mesmos, deem comida a eles.') },
     { text: 'Posso todas as coisas naquele que me fortalece.', gloss: T('Sou capaz de tudo por meio de quem me dá força.') },
   ],

@@ -20,7 +20,7 @@ Si el nombre es el objeto de la frase que sigue, un pronombre suele recordarlo: 
 
 ## {مَنْ} y {مَا}
 
-{مَنْ} (man) es «quien, el que»; {مَا} (mā) es «lo que, aquello que». Sirven para unir y para preguntar.
+{مَنْ} (man) es «quién, el que»; {مَا} (mā) es «qué, lo que». Sirven para unir y para preguntar.
 
 ## Preguntar
 

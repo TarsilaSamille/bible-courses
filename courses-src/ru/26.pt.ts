@@ -24,7 +24,7 @@ Com instrumental, {за} é «atrás de»: {за домом} «atrás da casa».
 
 ## Outras úteis
 
-Genitivo: {для} «para o bem de», {после} «depois de», {против} «contra». Dativo: {по} «segundo, por». Acusativo: {про} «sobre, acerca de», mais da fala do dia a dia. Prepositivo: {при} «junto de, no tempo de».`),
+Genitivo: {для} «para, em favor de», {после} «depois de», {против} «contra». Dativo: {по} «segundo, por». Acusativo: {про} «sobre, acerca de», mais da fala do dia a dia. Prepositivo: {при} «junto de, no tempo de».`),
   vocab: [
     V('из', 'из', 'de dentro de'),
     V('до', 'до', 'até'),

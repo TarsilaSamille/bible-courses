@@ -479,7 +479,7 @@ h Sem artigo | Without | Sin artículo || Com artigo | With | Con artículo
 ? «Ele é pescador» é: | "He is a fisherman" is: | «Él es pescador» es: :: Er ist Fischer. ;; Er ist einen Fischer. ;; Er ist den Fischer. :: A profissão depois de {sein} dispensa o artigo, e depois de {sein} não há objeto direto. | A profession after {sein} needs no article, and {sein} has no direct object. | La profesión tras {sein} no necesita artículo, y tras {sein} no hay objeto directo.
 _ Complete: «Er ist ___ guter Lehrer» («Ele é um bom professor»). | Fill in: "Er ist ___ guter Lehrer" ("He is a good teacher"). | Completa: «Er ist ___ guter Lehrer» («Él es un buen profesor»). :: ein :: Há um adjetivo antes da profissão. | There is an adjective before the profession. | Hay un adjetivo antes de la profesión. :: Com adjetivo, o artigo volta; no masculino depois de {sein}, ele é {ein}. | With an adjective the article returns; in the masculine after {sein} it is {ein}. | Con adjetivo, el artículo vuelve; en masculino tras {sein}, es {ein}.
 ? Qual destes países leva artigo na frase comum? | Which of these countries takes an article in an ordinary sentence? | ¿Cuál de estos países lleva artículo en la frase común? :: Schweiz ;; Deutschland ;; Brasilien :: Diz-se {die Schweiz}. Os outros dois vão sem artigo. | People say {die Schweiz}. The other two have no article. | Se dice {die Schweiz}. Los otros dos van sin artículo.
-& Por que não há artigo? Ligue a frase ao motivo. | Why is there no article? Match the sentence with the reason. | ¿Por qué no hay artículo? Une la frase con el motivo. :: Er ist Fischer. = profissão | profession | profesión ;; Ich trinke Wasser. = quantidade não medida | unmeasured amount | cantidad no medida ;; Ich lerne Deutsch. = idioma | language | idioma ;; Gott ist Liebe. = ideia geral | general idea | idea general :: São os quatro usos mais comuns do nome sem artigo. | These are four very common uses of the noun without an article. | Son cuatro usos muy comunes del nombre sin artículo.
+& Por que não há artigo? Ligue a frase ao motivo. | Why is there no article? Match the sentence with the reason. | ¿Por qué no hay artículo? Une la frase con el motivo. :: Er ist Fischer. = profissão | profession | profesión ;; Ich trinke Wasser. = quantidade não medida | unmeasured amount | cantidad no medida ;; Ich lerne Deutsch. = idioma | language | idioma ;; Gott ist Liebe. = ideia geral | general idea | idea general :: São quatro usos muito comuns do nome sem artigo. | These are four very common uses of the noun without an article. | Son cuatro usos muy comunes del nombre sin artículo.
 
 # O substantivo por dentro | Inside the noun | El sustantivo por dentro
 ~ der Mensch, den Menschen; der Weinstock
@@ -854,7 +854,7 @@ O nominativo é a forma do dicionário: {der}, {die}, {das}. Ele tem dois usos.
 
 ## O nome depois de sein
 
-Com {sein} «ser», os dois lados são a mesma pessoa ou coisa, e os dois ficam no nominativo: {Er ist der Vater} «ele é o pai», nunca {den}. O mesmo acontece com {werden} «tornar-se» e {heißen} «chamar-se»: {Er wird ein König} «ele se torna rei».
+Com {sein} «ser», os dois lados são a mesma pessoa ou coisa, e os dois ficam no nominativo: {Er ist der Vater} «ele é o pai», nunca {den}. O mesmo acontece com {werden} «tornar-se» e {heißen} «chamar-se»: {Er wird ein guter König} «ele se torna um bom rei».
 
 ## O presente de sein
 
@@ -873,7 +873,7 @@ It is the one who acts or is being talked about: {Der Hirte sucht das Schaf} "th
 
 ## The noun after sein
 
-With {sein} "to be" both sides are the same person or thing, and both stay in the nominative: {Er ist der Vater} "he is the father", never {den}. The same happens with {werden} "to become" and {heißen} "to be called": {Er wird ein König} "he becomes a king".
+With {sein} "to be" both sides are the same person or thing, and both stay in the nominative: {Er ist der Vater} "he is the father", never {den}. The same happens with {werden} "to become" and {heißen} "to be called": {Er wird ein guter König} "he becomes a good king".
 
 ## The present of sein
 
@@ -892,7 +892,7 @@ Es quien actúa o de quien se habla: {Der Hirte sucht das Schaf} «el pastor bus
 
 ## El nombre tras sein
 
-Con {sein} «ser», los dos lados son la misma persona o cosa, y los dos quedan en nominativo: {Er ist der Vater} «él es el padre», nunca {den}. Lo mismo pasa con {werden} «llegar a ser» y {heißen} «llamarse»: {Er wird ein König} «él llega a ser rey».
+Con {sein} «ser», los dos lados son la misma persona o cosa, y los dos quedan en nominativo: {Er ist der Vater} «él es el padre», nunca {den}. Lo mismo pasa con {werden} «llegar a ser» y {heißen} «llamarse»: {Er wird ein guter König} «él llega a ser un buen rey».
 
 ## El presente de sein
 

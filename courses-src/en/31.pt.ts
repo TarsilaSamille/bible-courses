@@ -49,7 +49,7 @@ export default {
     { text: 'And there arose a great storm of wind, and the waves beat into the ship', gloss: T('E levantou-se uma grande tempestade de vento, e as ondas se lançavam para dentro do barco.') },
     { text: 'Master, carest thou not that we perish?', gloss: T('Mestre, não te importa que pereçamos?') },
     { text: 'And the wind ceased, and there was a great calm', gloss: T('E o vento cessou, e houve grande calmaria.') },
-    { text: 'What manner of man is this, that even the wind and the sea obey him?', gloss: T('Que homem é este, que até o vento e o mar lhe obedecem?') },
+    { text: 'What manner of man is this, that even the wind and the sea obey him?', gloss: T('Que tipo de homem é este, que até o vento e o mar lhe obedecem?') },
   ],
   tables: [
     { caption: T('Da KJV ao inglês de hoje'), head: ['KJV', T('Hoje')], rows: [['when the even was come', 'when evening had come'], ['he saith unto them', 'he says to them'], ['carest thou not?', 'don\'t you care?'], ['why are ye so fearful?', 'why are you so afraid?'], ['ye have no faith', 'you have no faith']] },

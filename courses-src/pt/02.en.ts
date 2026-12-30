@@ -22,7 +22,7 @@ Both are "to be". {ser} says what someone is: {Deus é amor} "God is love". {est
 
 ## The accent that shows the plural
 
-{ele tem}, {eles têm}; {ele vem}, {eles vêm}. In Brazil they sound almost the same, and writing marks the plural with a circumflex.
+{ele tem}, {eles têm}; {ele vem}, {eles vêm}. In Brazil they usually sound the same, and only writing marks the plural with a circumflex.
 
 ## The pronoun may be left out
 
@@ -40,7 +40,7 @@ The ending already shows the person: {sou} "I am", {tens} "you have", {fazemos} 
     V('fé', 'fé', 'faith'),
   ],
   rules: [
-    { n: '1', text: T('{ser} for what one is; {estar} for place and state.') },
+    { n: '1', text: T('{ser} for what one is; {estar} for a state and for where someone is at the moment.') },
     { n: '2', text: T('{você} takes the form of {ele}; {vocês}, that of {eles}.') },
     { n: '3', text: T('{tem}, {vem} in the singular; {têm}, {vêm} in the plural.') },
   ],

@@ -37,7 +37,7 @@ Year, month and day go from largest to smallest, in the Chinese set: {십이월 
     V('살', '살', 'years of age'),
   ],
   rules: [
-    { n: '1', text: T('Counting with {개}, {명}, {권}, {마리}, {살}: native set.') },
+    { n: '1', text: T('Counting with {개}, {명}, {권}, {마리}, {살}: native set. Before them {스물} "twenty" becomes {스무}: {스무 살} "twenty years old".') },
     { n: '2', text: T('Dates, money and minutes: Chinese set.') },
     { n: '3', text: T('Native hour + {시}, Chinese minute + {분}.') },
   ],

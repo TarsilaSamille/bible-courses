@@ -5,7 +5,7 @@ export default {
   title: T('Still and already'),
   subtitle: T('まだ (mada), もう (mō)'),
   section: T('Adverbs'),
-  bibleRef: ['JHN.2.4', 'ROM.5.8', 'MAT.28.6'],
+  bibleRef: ['JHN.2.4', 'ROM.5.8', 'MAT.28.6', 'REV.21.6'],
   body: C(`{まだ} (mada) and {もう} (mō) change their translation according to whether the verb is affirmative or negative.
 
 ## {まだ} (mada): nothing has changed

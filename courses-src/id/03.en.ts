@@ -54,7 +54,7 @@ The plain verb already works as a command. The suffix {-lah} softens it and make
   exercise: { kind: 'choose', prompt: T('"Dia makan kemarin" means:'), options: [T('he ate yesterday'), T('he is eating now'), T('he will eat tomorrow')], answer: 0, explanation: T('The past comes from {kemarin}; the verb {makan} does not change.') },
   exercises: [
     { kind: 'fill', prompt: T('Fill in "must": "Kamu ___ pergi" ("you must go").'), answer: 'harus', hint: T('It goes before the main verb.'), explanation: T('{harus} goes right before {pergi}, with no other word.') },
-    { kind: 'choose', prompt: T('What does {-lah} do in {Tenanglah!}?'), options: [T('strengthens the command'), T('marks the past'), T('negates the verb')], answer: 0, explanation: T('{-lah} adds weight and solemnity to the command. It never indicates past.') },
+    { kind: 'choose', prompt: T('What does {-lah} do in {Tenanglah!}?'), options: [T('makes the command more solemn'), T('marks the past'), T('negates the verb')], answer: 0, explanation: T('{-lah} softens the command and makes it more solemn. It does not indicate the past.') },
     { kind: 'match', prompt: T('Match the verb with its meaning.'), pairs: [{ a: 'datang', b: T('to come') }, { a: 'pergi', b: T('to go') }, { a: 'duduk', b: T('to sit') }, { a: 'tahu', b: T('to know') }], answer: [0, 1, 2, 3], explanation: T('{datang} and {pergi} are opposites: one arrives, the other leaves.') },
   ],
 };

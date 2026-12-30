@@ -45,7 +45,7 @@ Before a noun, {muito} agrees: {muitas casas} "many houses". Before an adjective
     { n: '3', text: T('{muito} before an adjective does not change.') },
   ],
   notes: [
-    { label: T('Mal and mau'), text: T('{mal} is the opposite of {bem}: {falou mal} "he spoke badly". {mau} is the opposite of {bom}: {um homem mau} "a bad man". In Brazil they sound almost the same; swap in {bem} or {bom} to decide.') },
+    { label: T('Mal and mau'), text: T('{mal} is the opposite of {bem}: {falou mal} "he spoke badly". {mau} is the opposite of {bom}: {um homem mau} "a bad man". In Brazil they usually sound the same; swap in {bem} or {bom} to decide.') },
   ],
   examples: [
     { text: 'guia-me mansamente a águas tranquilas', gloss: T('He gently leads me to still waters.') },

@@ -55,6 +55,6 @@ export default {
   exercises: [
     { kind: 'fill', prompt: T('Make it solemn: "___ gelisah" ("do not be troubled").'), answer: 'Janganlah', hint: T('The word that forbids, with the solemn particle.'), explanation: T('{-lah} attaches to the word that forbids, not to the verb.') },
     { kind: 'choose', prompt: T('You are offering a chair. You say:'), options: [T('Tolong duduk'), T('Jangan duduk'), T('Silakan duduk')], answer: 2, explanation: T('{silakan} invites. {tolong} would sound like asking a favor.') },
-    { kind: 'match', prompt: T('Match the command with its meaning.'), pairs: [{ a: 'Mintalah!', b: T('Ask!') }, { a: 'Carilah!', b: T('Seek!') }, { a: 'Pergilah!', b: T('Go!') }, { a: 'Datanglah!', b: T('Come!') }], answer: [0, 1, 2, 3], explanation: T('The first two open Matthew 7:7.') },
+    { kind: 'match', prompt: T('Match the command with its meaning.'), pairs: [{ a: 'Mintalah!', b: T('Ask!') }, { a: 'Carilah!', b: T('Seek!') }, { a: 'Pergilah!', b: T('Go!') }, { a: 'Datanglah!', b: T('Come!') }], answer: [0, 1, 2, 3], explanation: T('The first two are in Matthew 7:7.') },
   ],
 };

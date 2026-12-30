@@ -18,7 +18,7 @@ The present asks for the action as a process or habit; the aorist asks for it as
 
 ## The third person
 
-Greek can also command "him": {ἀκουέτω} (akouetō) "let him hear", {λυσάτω} (lysatō) "let him loose".
+Greek also gives commands in the third person: {ἀκουέτω} (akouetō) "let him hear", {λυσάτω} (lysatō) "let him loose".
 
 ## Forbidding
 

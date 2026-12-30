@@ -12,7 +12,7 @@ export default {
 
 Most feminine nouns end in {ة} (tāʾ marbūṭa): {مَلِك} (malik) "king", {مَلِكَة} (malika) "queen", {كَلِمَة} (kalima) "word". The vowel before it is a.
 
-At the end of speech it sounds just a. When the word is linked to the next, it sounds t: {كَلِمَةُ اللهِ} (kalimatu llāhi) "the word of God".
+In a pause, at the end of a sentence, it sounds just a. When the word is linked to the next, it sounds t: {كَلِمَةُ اللهِ} (kalimatu llāhi) "the word of God".
 
 ## Feminine without a mark
 

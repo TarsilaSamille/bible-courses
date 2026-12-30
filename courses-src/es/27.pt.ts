@@ -57,7 +57,7 @@ Alguns só existem assim: {arrepentirse} «arrepender-se». {acordarse de} é «
   ],
   exercise: { kind: 'choose', prompt: T('{El niño se durmió} quer dizer que ele:'), options: [T('adormeceu'), T('acordou'), T('pôs alguém para dormir')], answer: 0, explanation: T('{dormirse} marca o momento em que o sono começa.') },
   exercises: [
-    { kind: 'fill', prompt: T('Complete: «Yo ___ llamo Juan».'), answer: 'me', hint: T('O pronome é da mesma pessoa que o verbo.'), explanation: T('Com {yo}, o reflexivo é {me}: {me llamo Juan} é dizer o próprio nome.') },
+    { kind: 'fill', prompt: T('Complete: «Yo ___ llamo Juan» («Meu nome é João»).'), answer: 'me', hint: T('O pronome é da mesma pessoa que o verbo.'), explanation: T('Com {yo}, o reflexivo é {me}: {me llamo Juan} é dizer o próprio nome.') },
     { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('Quiero levantarme'), T('Quiero levantarse'), T('Quiero me levanto')], answer: 0, explanation: T('Quem quer e quem se levanta é «eu», e o pronome vai preso ao infinitivo.') },
     { kind: 'match', prompt: T('Ligue o verbo ao sentido.'), pairs: [{ a: 'ir', b: T('dirigir-se a um lugar') }, { a: 'irse', b: T('deixar o lugar') }, { a: 'dormir', b: T('estar no sono') }, { a: 'dormirse', b: T('entrar no sono') }], answer: [0, 1, 2, 3], explanation: T('O {se} muda o ponto de vista: mostra a partida ou o começo.') },
   ],

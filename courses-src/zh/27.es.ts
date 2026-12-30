@@ -10,7 +10,7 @@ export default {
 
 ## {之} (zhī): el «de» literario
 
-Hace el trabajo de {的} (de) entre descripción y nombre: {天国之子} (tiānguó zhī zǐ) «los hijos del reino». Aparece también en expresiones fijas, como {之前} (zhīqián) «antes de».
+Hace el trabajo de {的} (de) entre descripción y nombre: {天国之子} (tiānguó zhī zǐ) «los hijos del reino de los cielos». Aparece también en expresiones fijas, como {之前} (zhīqián) «antes de».
 
 ## {者} (zhě): el que
 
@@ -45,7 +45,7 @@ Señala algo ya nombrado: {其中} (qízhōng) «entre ellos, en medio de eso»,
     { label: T('{所} (suǒ) en otras palabras'), text: T('En {所以} (suǒyǐ) «por eso», {所} (suǒ) ya es parte de la palabra y no se analiza. Busca el molde {所} (suǒ) + verbo.') },
   ],
   examples: [
-    { text: '好种就是天国之子', translit: 'Hǎo zhǒng jiù shì tiānguó zhī zǐ', gloss: T('La buena semilla son los hijos del reino.') },
+    { text: '好种就是天国之子', translit: 'Hǎo zhǒng jiù shì tiānguó zhī zǐ', gloss: T('La buena semilla son los hijos del reino de los cielos.') },
     { text: '信就是所望之事的实底', translit: 'Xìn jiù shì suǒ wàng zhī shì de shídǐ', gloss: T('La fe es el fundamento de las cosas que se esperan.') },
     { text: '这是耶和华所定的日子', translit: 'Zhè shì Yēhéhuá suǒ dìng de rìzi', gloss: T('Este es el día que el Señor ha fijado.') },
     { text: '其中最大的是爱。', translit: 'Qízhōng zuì dà de shì ài.', gloss: T('El mayor de ellos es el amor.') },
@@ -57,6 +57,6 @@ Señala algo ya nombrado: {其中} (qízhōng) «entre ellos, en medio de eso»,
   exercises: [
     { kind: 'fill', prompt: T('Completa el Salmo 118:24: «这是耶和华___定的日子» («este es el día que el Señor ha fijado»).'), answer: '所', hint: T('Va antes del verbo y señala su objeto, el día.'), explanation: T('El día es lo que el Señor ha fijado: el objeto de {定} (dìng).') },
     { kind: 'choose', prompt: T('¿Qué palabra del habla común equivale a {之} (zhī) en {天国之子} (tiānguó zhī zǐ)?'), options: [T('的 (de)'), T('是 (shì)'), T('在 (zài)')], answer: 0, explanation: T('Los dos unen la descripción al nombre; {之} (zhī) es más elevado.') },
-    { kind: 'match', prompt: T('Une la palabra con su sentido.'), pairs: [{ a: '牧者 (mùzhě)', b: T('quien pastorea') }, { a: '其中 (qízhōng)', b: T('entre ellos') }, { a: '所造的 (suǒ zào de)', b: T('lo que fue hecho') }, { a: '天国之子 (tiānguó zhī zǐ)', b: T('hijos del reino') }], answer: [0, 1, 2, 3], explanation: T('{者} (zhě) muestra a quien actúa, y {所} (suǒ) muestra lo que recibe la acción.') },
+    { kind: 'match', prompt: T('Une la palabra con su sentido.'), pairs: [{ a: '牧者 (mùzhě)', b: T('quien pastorea') }, { a: '其中 (qízhōng)', b: T('entre ellos') }, { a: '所造的 (suǒ zào de)', b: T('lo que fue hecho') }, { a: '天国之子 (tiānguó zhī zǐ)', b: T('hijos del reino de los cielos') }], answer: [0, 1, 2, 3], explanation: T('{者} (zhě) muestra a quien actúa, y {所} (suǒ) muestra lo que recibe la acción.') },
   ],
 };

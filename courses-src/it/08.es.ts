@@ -37,7 +37,7 @@ export default {
     { n: '3', text: T('Tras preposición: {me}, {te}, {lui}, {lei}.') },
   ],
   notes: [
-    { label: T('Padre nostro'), text: T('El posesivo suele ir antes: {il nostro padre}. Aquí va después, sin artículo, porque se llama a alguien.') },
+    { label: T('Padre nostro'), text: T('El posesivo suele ir antes: {il nostro pane}. Aquí va después, sin artículo, porque se llama a alguien.') },
   ],
   examples: [
     { text: 'venga il tuo regno', gloss: T('Venga tu reino.') },

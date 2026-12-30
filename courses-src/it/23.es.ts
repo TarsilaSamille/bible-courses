@@ -5,7 +5,7 @@ export default {
   title: T('Dónde va el adverbio'),
   subtitle: T('parla lentamente; ho già mangiato'),
   section: T('El adverbio'),
-  bibleRef: ['JHN.11.26', 'PHP.4.4'],
+  bibleRef: ['JHN.14.1', 'PHP.4.4'],
   body: C(`El lugar del adverbio depende del tipo.
 
 ## Modo: después del verbo

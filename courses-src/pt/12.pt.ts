@@ -54,7 +54,7 @@ Sem artigo feminino não há crase: antes de masculino, {a pé}; antes de verbo,
     { text: 'guia-me pelas veredas da justiça por amor do seu nome', gloss: T('Conduz-me por caminhos retos, por causa do seu nome.') },
   ],
   tables: [
-    { caption: T('Com crase e sem crase'), head: [T('Frase'), T('Por quê')], rows: [['voltou à terra', T('a + artigo a')], ['às três horas', T('a + artigo as')], ['voltou ao mar', T('masculino: ao')], ['começou a orar', T('verbo não leva artigo aqui')], ['foi a uma casa', T('uma já ocupa o lugar do artigo')]] },
+    { caption: T('Com crase e sem crase'), head: [T('Frase'), T('Por quê')], rows: [['voltou à praia', T('a + artigo a')], ['às três horas', T('a + artigo as')], ['voltou ao mar', T('masculino: ao')], ['começou a orar', T('verbo não leva artigo aqui')], ['foi a uma casa', T('uma já ocupa o lugar do artigo')]] },
   ],
   exercise: { kind: 'choose', prompt: T('Qual frase está escrita certo?'), options: [T('Ele voltou à cidade.'), T('Ele veio à pé.'), T('Ele começou à falar.')], answer: 0, explanation: T('Com masculino seria {ao campo}, logo {à cidade}. {pé} é masculino e {falar} é verbo.') },
   exercises: [

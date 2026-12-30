@@ -14,7 +14,7 @@ export default {
 
 ## -kan: para alguien
 
-{membeli} «comprar» da {membelikan} «comprar para»: {ibu membelikan anak buku} «la madre compra un libro para el hijo».
+{membeli} «comprar» da {membelikan} «comprar para»: {ibu membelikan anaknya buku} «la madre compra un libro para su hijo».
 
 ## -i: la meta es una persona o un lugar
 
@@ -51,10 +51,10 @@ Con «dar»: {memberikan buku kepada dia} pone primero el libro; {memberi dia bu
   tables: [
     { caption: T('-kan e -i con la misma raíz'), head: [T('Raíz'), '-kan', '-i'], rows: [['kirim', T('mengirimkan surat (enviar la carta)'), T('mengirimi dia (enviarle a él)')], ['datang', T('mendatangkan (traer)'), T('mendatangi (ir hasta)')], ['naik', T('menaikkan (levantar)'), T('menaiki (subirse a)')]] },
   ],
-  exercise: { kind: 'choose', prompt: T('{bersih} es «limpio». «Limpiar» es:'), options: [T('membersihkan'), T('berbersih'), T('terbersih')], answer: 0, explanation: T('{-kan} lleva la cosa al estado que dice el adjetivo.') },
+  exercise: { kind: 'choose', prompt: T('{bersih} es «limpio». «Limpiar» es:'), options: [T('membersihkan'), T('kebersihan'), T('terbersih')], answer: 0, explanation: T('{-kan} lleva la cosa al estado que dice el adjetivo.') },
   exercises: [
     { kind: 'fill', prompt: T('Forma «amar» con {meN-} + {kasih} + {-i}: ___'), answer: 'mengasihi', hint: T('La k cae.'), explanation: T('{meN-} borra la k, y {-i} pone a la persona amada como objeto.') },
-    { kind: 'choose', prompt: T('«Ibu membelikan anak buku»: ¿para quién es el libro?'), options: [T('para el hijo'), T('para la madre'), T('para el vendedor')], answer: 0, explanation: T('Aquí {-kan} quiere decir «para alguien», y quien va tras el verbo es el beneficiado.') },
+    { kind: 'choose', prompt: T('«Ibu membelikan anaknya buku»: ¿para quién es el libro?'), options: [T('para el hijo'), T('para la madre'), T('para el vendedor')], answer: 0, explanation: T('Aquí {-kan} quiere decir «para alguien», y quien va tras el verbo es el beneficiado.') },
     { kind: 'match', prompt: T('Une el verbo con su sentido.'), pairs: [{ a: 'menyelamatkan', b: T('salvar') }, { a: 'menghidupkan', b: T('dar vida') }, { a: 'menaiki', b: T('subirse a') }, { a: 'mengasihi', b: T('amar') }], answer: [0, 1, 2, 3], explanation: T('Los dos primeros causan un estado; los dos últimos tienen una meta.') },
   ],
 };

@@ -58,6 +58,6 @@ Piel, Pual, Hifil, Hofal and Hitpael put {מ} in front: {מְדַבֵּר} (meda
   exercises: [
     { kind: 'fill', prompt: T('Write the passive participle of {כָּתַב}: ___ "written".'), answer: ['כָּתוּב', 'כָּתֻב'], hint: T('The vowel "u" comes between the last two letters.'), explanation: T('The passive of the Qal has "a" and then "u": katuv.') },
     { kind: 'choose', prompt: T('{אֹיֵב} (oyev) "enemy" has the form of:'), options: [T('an active participle of the Qal'), T('a passive participle of the Qal'), T('a qatal')], answer: 0, explanation: T('The vowels are "o" and "e", as in {כֹּתֵב}: "the one who hates".') },
-    { kind: 'match', prompt: T('Match the participle with its meaning.'), pairs: [{ a: 'שֹׁמֵר', b: T('keeping') }, { a: 'כֹּתֵב', b: T('writing') }, { a: 'מְדַבֵּר', b: T('speaking') }, { a: 'בָּרוּךְ', b: T('blessed') }], answer: [0, 1, 2, 3], explanation: T('{מְ} in front marks the Piel; "a" and "u" mark the passive.') },
+    { kind: 'match', prompt: T('Match the participle with its meaning.'), pairs: [{ a: 'שֹׁמֵר', b: T('keeping') }, { a: 'כֹּתֵב', b: T('writing') }, { a: 'מְדַבֵּר', b: T('speaking') }, { a: 'בָּרוּךְ', b: T('blessed') }], answer: [0, 1, 2, 3], explanation: T('{מְ} in front, here, belongs to the Piel; "a" and "u" mark the passive.') },
   ],
 };

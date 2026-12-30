@@ -42,7 +42,7 @@ The verb ending already says who it is. {εγώ} (eghó) "I", {εσύ} (esí) "y
   rules: [
     { n: '1', text: T('{είμαι}: είμαι, είσαι, είναι, είμαστε, είστε, είναι.') },
     { n: '2', text: T('{έχω}: έχω, έχεις, έχει, έχουμε, έχετε, έχουν.') },
-    { n: '3', text: T('{δεν} stands right before the verb.') },
+    { n: '3', text: T('{δεν} comes before the verb.') },
   ],
   notes: [
     { label: T('Two living forms'), text: T('For plural "you are" you will hear {είστε} and also {είσαστε} (ísaste). For "they have", {έχουν} and, in conversation, {έχουνε} (ékhune). The meaning is the same.') },

@@ -55,6 +55,6 @@ Para personas y animales, «a» es {에게} (ege) en la escritura y {한테} (ha
   exercises: [
     { kind: 'fill', prompt: T('Escribe «Dios» con la partícula de respeto que quiere decir «a»: ___ 기도해요. («Oro a Dios.»)'), answer: ['하나님께', '하느님께'], hint: T('No es {에게} (ege), sino la forma para quien se respeta.'), explanation: T('{께} (kke) hace el papel de {에게} (ege) cuando la persona merece respeto: {하나님께} (hananimkke).') },
     { kind: 'choose', prompt: T('¿Por qué se dice {집에 있어요} (jibe isseoyo), con {에}?'), options: [T('{있다} dice dónde se está'), T('{집} termina en consonante'), T('{집} es una persona')], answer: 0, explanation: T('Con {있다} (itda), el lugar lleva {에}; {에서} queda para las acciones. {에} no cambia según el sonido final.') },
-    { kind: 'match', prompt: T('Une la expresión con su sentido.'), pairs: [{ a: '교회에 가요', b: T('va a la iglesia') }, { a: '교회에서 와요', b: T('viene de la iglesia') }, { a: '친구에게 줘요', b: T('da al amigo') }, { a: '친구에게서 들어요', b: T('oye del amigo') }], answer: [0, 1, 2, 3], explanation: T('La partícula y el verbo juntos dan la dirección.') },
+    { kind: 'match', prompt: T('Une la expresión con su sentido.'), pairs: [{ a: '교회에 가요', b: T('va a la iglesia') }, { a: '교회에서 와요', b: T('viene de la iglesia') }, { a: '친구에게 줘요', b: T('da al amigo') }, { a: '친구에게서 들어요', b: T('lo oye del amigo') }], answer: [0, 1, 2, 3], explanation: T('La partícula y el verbo juntos dan la dirección.') },
   ],
 };

@@ -14,7 +14,7 @@ export default {
 
 ## -kan: para alguém
 
-{membeli} «comprar» dá {membelikan} «comprar para»: {ibu membelikan anak buku} «a mãe compra um livro para o filho».
+{membeli} «comprar» dá {membelikan} «comprar para»: {ibu membelikan anaknya buku} «a mãe compra um livro para o filho dela».
 
 ## -i: o alvo é uma pessoa ou lugar
 
@@ -51,10 +51,10 @@ Com «dar»: {memberikan buku kepada dia} põe o livro primeiro; {memberi dia bu
   tables: [
     { caption: T('-kan e -i com a mesma raiz'), head: [T('Raiz'), '-kan', '-i'], rows: [['kirim', T('mengirimkan surat (enviar a carta)'), T('mengirimi dia (enviar a ele)')], ['datang', T('mendatangkan (trazer)'), T('mendatangi (ir até)')], ['naik', T('menaikkan (levantar)'), T('menaiki (subir em)')]] },
   ],
-  exercise: { kind: 'choose', prompt: T('{bersih} é «limpo». «Limpar» é:'), options: [T('membersihkan'), T('berbersih'), T('terbersih')], answer: 0, explanation: T('{-kan} faz a coisa ficar no estado que o adjetivo diz.') },
+  exercise: { kind: 'choose', prompt: T('{bersih} é «limpo». «Limpar» é:'), options: [T('membersihkan'), T('kebersihan'), T('terbersih')], answer: 0, explanation: T('{-kan} faz a coisa ficar no estado que o adjetivo diz.') },
   exercises: [
     { kind: 'fill', prompt: T('Forme «amar» com {meN-} + {kasih} + {-i}: ___'), answer: 'mengasihi', hint: T('O k cai.'), explanation: T('{meN-} apaga o k, e {-i} põe a pessoa amada como objeto.') },
-    { kind: 'choose', prompt: T('«Ibu membelikan anak buku»: para quem é o livro?'), options: [T('para o filho'), T('para a mãe'), T('para o vendedor')], answer: 0, explanation: T('{-kan} aqui quer dizer «para alguém», e quem vem logo depois do verbo é o beneficiado.') },
+    { kind: 'choose', prompt: T('«Ibu membelikan anaknya buku»: para quem é o livro?'), options: [T('para o filho'), T('para a mãe'), T('para o vendedor')], answer: 0, explanation: T('{-kan} aqui quer dizer «para alguém», e quem vem logo depois do verbo é o beneficiado.') },
     { kind: 'match', prompt: T('Ligue o verbo ao sentido.'), pairs: [{ a: 'menyelamatkan', b: T('salvar') }, { a: 'menghidupkan', b: T('dar vida') }, { a: 'menaiki', b: T('subir em') }, { a: 'mengasihi', b: T('amar') }], answer: [0, 1, 2, 3], explanation: T('Os dois primeiros causam um estado; os dois últimos têm um alvo.') },
   ],
 };

@@ -6,7 +6,7 @@ export default {
   subtitle: T('なり (nari), わが (waga), 愛せよ (aiseyo)'),
   section: T('Lecturas'),
   bibleRef: ['PSA.1.1', 'MAT.22.39', 'JHN.20.28'],
-  body: C(`Hasta la primera mitad del siglo 20, muchos textos formales japoneses usaban una lengua escrita propia, el {文語} (bungo). Las Biblias modernas guardan restos de ella.
+  body: C(`Hasta la primera mitad del siglo XX, muchos textos formales japoneses usaban una lengua escrita propia, el {文語} (bungo). Las Biblias modernas guardan restos de ella.
 
 ## Leer chino en japonés
 

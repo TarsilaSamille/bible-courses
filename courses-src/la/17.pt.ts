@@ -6,7 +6,7 @@ export default {
   subtitle: T('Dico Petrum venire; scio quia venit'),
   section: T('Pronomes e frases ligadas'),
   bibleRef: ['MAT.16.13', 'JHN.4.19', 'JHN.3.7'],
-  body: C(`O latim tem mais infinitivos do que nós: um para cada voz e um para cada tempo.
+  body: C(`O latim tem mais infinitivos do que nós: há formas para as duas vozes e para três tempos.
 
 ## As formas
 

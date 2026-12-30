@@ -26,7 +26,7 @@ If the noun is understood, it drops and {的} (de) stays: {信他的} (xìn tā 
 
 ## When {的} (de) is missing
 
-With relatives it is commonly left out: {我父} (wǒ fù) "my Father", {他母亲} (tā mǔqīn) "his mother".`),
+With relatives it is commonly left out: {我父} (wǒ fù) "my Father" (in the Bible; today, {我父亲} (wǒ fùqīn)), {他母亲} (tā mǔqīn) "his mother".`),
   vocab: [
     V('的', '的', 'links description to noun (de)'),
     V('儿子', '儿子', 'son (érzi)'),

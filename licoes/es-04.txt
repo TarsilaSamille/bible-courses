@@ -120,7 +120,7 @@ A mais comum é sujeito, verbo, complemento: {Dios ama al mundo}. Mas o sujeito 
 
 ## Sem sujeito à vista
 
-O final do verbo basta: {creo} «creio». {hay} e os verbos de tempo não têm sujeito: {hay luz}, {llueve} «chove».
+O final do verbo basta: {creo} «creio». {hay} e os verbos que falam do clima não têm sujeito: {hay luz}, {llueve} «chove».
 
 ## Perguntar
 
@@ -402,7 +402,7 @@ _ Complete com o particípio de {hacer}: «Todas las cosas fueron ___». | Fill 
 @ leit
 % PSA.23.1-6
 <pt
-O salmo é quase todo feito de futuros e de possessivos curtos. Acompanhe também a quem o poeta fala.
+No salmo predominam os futuros e os possessivos curtos. Acompanhe também a quem o poeta fala.
 
 ## Versículos 1 a 3: ele
 
@@ -421,7 +421,7 @@ O salmo é quase todo feito de futuros e de possessivos curtos. Acompanhe també
 {el bien y la misericordia me seguirán}: outra vez dois sujeitos e plural. {moraré} «morarei» é «eu».
 >
 <en
-The psalm is made almost entirely of futures and short possessives. Notice also to whom the poet speaks.
+Futures and short possessives are the most frequent forms in this psalm. Notice also to whom the poet speaks.
 
 ## Verses 1 to 3: he
 
@@ -429,7 +429,7 @@ The psalm is made almost entirely of futures and short possessives. Notice also 
 
 ## Verse 4: you
 
-{Aunque ande} "even if I walk": {ande} is the subjunctive of {andar}, a possibility. {No temeré mal alguno}: {alguno} after the noun denies strongly. Then the poet turns to God: {tú estarás conmigo}. {Tu vara y tu cayado} "your rod and your staff" are two subjects, so {infundirán} is plural.
+{Aunque ande} "even if I walk": {ande} is the subjunctive of {andar}, a possibility. {No temeré mal alguno}: {alguno} after the noun negates strongly. Then the poet turns to God: {tú estarás conmigo}. {Tu vara y tu cayado} "your rod and your staff" are two subjects, so {infundirán} is plural.
 
 ## Verse 5: still you
 
@@ -440,7 +440,7 @@ The psalm is made almost entirely of futures and short possessives. Notice also 
 {el bien y la misericordia me seguirán}: two subjects again, and plural. {moraré} "I will dwell" is "I".
 >
 <es
-El salmo está hecho casi por entero de futuros y de posesivos cortos. Fíjate también en a quién habla el poeta.
+En el salmo predominan los futuros y los posesivos cortos. Fíjate también en a quién habla el poeta.
 
 ## Versículos 1 a 3: él
 

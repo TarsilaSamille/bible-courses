@@ -10,7 +10,7 @@ export default {
 
 ## {被} (bèi): the one who undergoes the action
 
-{被} (bèi) makes the passive. The one who undergoes the action comes first; then {被} (bèi), the doer, and the verb: {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě) "Jesus was led by the Spirit into the desert". The doer may be missing: {他被请} (tā bèi qǐng) "he was invited".
+{被} (bèi) makes the passive. The one who undergoes the action comes first; then {被} (bèi), the doer, and the verb: {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě) "Jesus was led by the Spirit into the desert". The doer may be missing: {他被请去赴席} (tā bèi qǐng qù fùxí) "he was invited to the feast".
 
 Often the event is bad for the one who undergoes it: {他被批评了} (tā bèi pīpíng le) "he was criticised". In the Bible it is also used for good events.
 
@@ -56,6 +56,6 @@ In the Bible {将} (jiāng) often does the work of {把} (bǎ). In John 3:16 God
   exercises: [
     { kind: 'fill', prompt: T('Fill in: "他___饼吃了" ("he ate up the bread"); use the word that puts the object before the verb in ordinary speech.'), answer: '把', hint: T('The other word with this role belongs to biblical language.'), explanation: T('{把} (bǎ) brings the bread before the verb, and {了} (le) closes the action.') },
     { kind: 'choose', prompt: T('{他被批评了} (tā bèi pīpíng le) means:'), options: [T('he was criticised'), T('he criticised someone'), T('he was not criticised')], answer: 0, explanation: T('With {被} (bèi) the subject undergoes the action.') },
-    { kind: 'match', prompt: T('Match the sentence with its meaning.'), pairs: [{ a: '他请我 (tā qǐng wǒ)', b: T('he invites me') }, { a: '他被请 (tā bèi qǐng)', b: T('he is invited') }, { a: '他把书给我 (tā bǎ shū gěi wǒ)', b: T('he gives me the book') }, { a: '书被他买了 (shū bèi tā mǎi le)', b: T('the book was bought by him') }], answer: [0, 1, 2, 3], explanation: T('See who stands before the verb and which word goes with it.') },
+    { kind: 'match', prompt: T('Match the sentence with its meaning.'), pairs: [{ a: '他请我 (tā qǐng wǒ)', b: T('he invites me') }, { a: '他被请去赴席 (tā bèi qǐng qù fùxí)', b: T('he was invited to the feast') }, { a: '他把书给我 (tā bǎ shū gěi wǒ)', b: T('he gives me the book') }, { a: '书被他买了 (shū bèi tā mǎi le)', b: T('the book was bought by him') }], answer: [0, 1, 2, 3], explanation: T('See who stands before the verb and which word goes with it.') },
   ],
 };

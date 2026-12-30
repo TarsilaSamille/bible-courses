@@ -183,7 +183,7 @@ v parfait: perfeito | perfect | perfecto
 r Forma de {ils} sem {-ent} + {-e}, {-es}, {-e}, {-ions}, {-iez}, {-ent}. | {ils} form without {-ent} + {-e}, {-es}, {-e}, {-ions}, {-iez}, {-ent}. | Forma de {ils} sin {-ent} + {-e}, {-es}, {-e}, {-ions}, {-iez}, {-ent}.
 r {il faut que}, {vouloir que}, {afin que}, {avant que}, {bien que} + subjuntivo. | {il faut que}, {vouloir que}, {afin que}, {avant que}, {bien que} + subjunctive. | {il faut que}, {vouloir que}, {afin que}, {avant que}, {bien que} + subjuntivo.
 r {je crois que} e {j’espère que} + indicativo. | {je crois que} and {j’espère que} + indicative. | {je crois que} y {j’espère que} + indicativo.
-n Formas que só se leem | Forms you will only read | Formas que solo se leen :: João 1.7 diz {afin que tous crussent par lui} «para que todos cressem por meio dele». {crussent} é um subjuntivo passado, de {croire}, que a fala de hoje trocou por {croient}. | John 1.7 says {afin que tous crussent par lui} "so that all might believe through him". {crussent} is a past subjunctive of {croire}, which today's speech has replaced with {croient}. | Juan 1.7 dice {afin que tous crussent par lui} «para que todos creyeran por medio de él». {crussent} es un subjuntivo pasado, de {croire}, que el habla de hoy ha cambiado por {croient}.
+n Formas que só se leem | Forms you will only read | Formas que solo se leen :: João 1.7 diz {afin que tous crussent par lui} «para que todos cressem por meio dele». {crussent} é o imperfeito do subjuntivo de {croire}, que a fala de hoje trocou por {croient}. | John 1.7 says {afin que tous crussent par lui} "so that all might believe through him". {crussent} is the imperfect subjunctive of {croire}, which today's speech has replaced with {croient}. | Juan 1.7 dice {afin que tous crussent par lui} «para que todos creyeran por medio de él». {crussent} es el imperfecto de subjuntivo de {croire}, que el habla de hoy ha cambiado por {croient}.
 x que ton règne vienne [MAT.6.10] :: Venha o teu reino. | May your kingdom come. | Venga tu reino.
 x afin que les brebis aient la vie [JHN.10.10] :: Para que as ovelhas tenham a vida. | So that the sheep may have life. | Para que las ovejas tengan la vida.
 x Il faut que je fasse … les œuvres de celui qui m’a envoyé [JHN.9.4] :: É preciso que eu faça … as obras daquele que me enviou. | I must do … the works of the one who sent me. | Es necesario que yo haga … las obras del que me envió.
@@ -474,7 +474,7 @@ Cada verbo elige su preposición, y no siempre es la del español. Aprende el ve
 
 Unos enlazan con {à}: {commencer à lire} «empezar a leer», {apprendre à}, {aider à}. Otros, con {de}: {essayer de lire} «intentar leer», {demander de}, {finir de}.
 
-{demander} tiene los dos objetos: {il demande à Pierre de venir} «él pide a Pedro que venga».
+{demander} tiene los dos objetos: {il demande à Pierre de venir} «él le pide a Pedro que venga».
 >
 v obéir: obedecer | to obey | obedecer
 v attendre: esperar | to wait for | esperar
@@ -500,8 +500,8 @@ h Verbo | Verb | Verbo || Segue | Followed by | Le sigue || Exemplo | Example | 
 - parler || à, de || je parle à Marie de Pierre
 - croire || en || je crois en Dieu
 - écouter || nada | nothing | nada || j’écoute la parole
-- commencer || à + infinitif || je commence à lire
-- essayer || de + infinitif || j’essaie de lire
+- commencer || à + infinitivo | à + infinitive | à + infinitivo || je commence à lire
+- essayer || de + infinitivo | de + infinitive | de + infinitivo || j’essaie de lire
 ? «Espero Paulo» é: | "I am waiting for Paul" is: | «Espero a Pablo» es: :: J’attends Paul ;; J’attends à Paul ;; J’attends pour Paul :: {attendre} leva objeto direto: não há preposição. | {attendre} takes a direct object: there is no preposition. | {attendre} lleva objeto directo: no hay preposición.
 _ Complete: «J’essaie ___ lire» («tento ler»). | Fill in: "J’essaie ___ lire" ("I am trying to read"). | Completa: «J’essaie ___ lire» («intento leer»). :: de :: É a mesma preposição de {demander} antes de infinitivo. | It is the same preposition as {demander} takes before an infinitive. | Es la misma preposición de {demander} ante infinitivo. :: {essayer} se liga ao infinitivo com {de}; {commencer}, com {à}. | {essayer} links to the infinitive with {de}; {commencer}, with {à}. | {essayer} se une al infinitivo con {de}; {commencer}, con {à}.
 ? {Tu me manques} quer dizer: | {Tu me manques} means: | {Tu me manques} quiere decir: :: sinto tua falta | I miss you | te echo de menos ;; tu sentes minha falta | you miss me | me echas de menos ;; tu me esqueces | you forget me | me olvidas :: O sujeito, {tu}, é a pessoa ausente; {me} é quem sente. | The subject, {tu}, is the absent person; {me} is the one who feels it. | El sujeto, {tu}, es la persona ausente; {me} es quien lo siente.
@@ -562,7 +562,7 @@ Con verbos que piden {à} + persona se usa {lui} «le, a él, a ella» y {leur} 
 
 ## Formas fuertes
 
-Tras preposición, y para destacar: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}. {avec moi} «conmigo», {pour eux} «para ellos», {moi, je crois} «yo sí creo».
+Tras preposición, y para destacar: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}. {avec moi} «conmigo», {pour eux} «para ellos», {moi, je crois} «yo, por mi parte, creo».
 
 ## El lugar
 
@@ -892,5 +892,5 @@ h Gênero e número | Gender and number | Género y número || Antes do nome | B
 - feminino plural | feminine plural | femenino plural || ces || celles
 ? «Este homem» é: | "This man" is: | «Este hombre» es: :: cet homme ;; ce homme ;; cette homme :: {homme} é masculino e começa com {h} mudo, por isso {cet}. | {homme} is masculine and begins with a silent {h}, hence {cet}. | {homme} es masculino y empieza con {h} muda, por eso {cet}.
 _ Complete: «Dieu aime ___ qui le cherchent» («Deus ama os que o buscam»). | Fill in: "Dieu aime ___ qui le cherchent" ("God loves those who seek him"). | Completa: «Dieu aime ___ qui le cherchent» («Dios ama a los que lo buscan»). :: ceux :: Masculino plural de {celui}. | Masculine plural of {celui}. | Masculino plural de {celui}. :: O verbo {cherchent} está no plural, e «os que» é {ceux qui}. | The verb {cherchent} is plural, and "those who" is {ceux qui}. | El verbo {cherchent} está en plural, y «los que» es {ceux qui}.
-? Complete: «___ un berger» («é um pastor»). | Fill in: "___ un berger" ("he is a shepherd"). | Completa: «___ un berger» («es un pastor»). :: C’est ;; Cet ;; Celui :: Antes de artigo + nome se usa {c’est}. {cet} e {celui} não são verbos. | Before an article + noun use {c’est}. {cet} and {celui} are not verbs. | Ante artículo + nombre se usa {c’est}. {cet} y {celui} no son verbos.
+? Complete: «___ un berger» («é um pastor»). | Fill in: "___ un berger" ("he is a shepherd"). | Completa: «___ un berger» («es un pastor»). :: C’est ;; Cet ;; Celui :: Antes de artigo + nome se usa {c’est}. {cet} e {celui} não contêm verbo. | Before an article + noun use {c’est}. {cet} and {celui} contain no verb. | Ante artículo + nombre se usa {c’est}. {cet} y {celui} no contienen verbo.
 & Ligue o demonstrativo ao nome. | Match the demonstrative with the noun. | Une el demostrativo con el nombre. :: ce = berger ;; cet = ange ;; cette = eau ;; ces = hommes :: {berger} é masculino com consoante, {ange} masculino com vogal, {eau} feminino e {hommes} plural. | {berger} is masculine with a consonant, {ange} masculine with a vowel, {eau} feminine and {hommes} plural. | {berger} es masculino con consonante, {ange} masculino con vocal, {eau} femenino y {hommes} plural.

@@ -5,7 +5,7 @@ export default {
   title: T('Ainda e já'),
   subtitle: T('まだ (mada), もう (mō)'),
   section: T('Advérbios'),
-  bibleRef: ['JHN.2.4', 'ROM.5.8', 'MAT.28.6'],
+  bibleRef: ['JHN.2.4', 'ROM.5.8', 'MAT.28.6', 'REV.21.6'],
   body: C(`{まだ} (mada) e {もう} (mō) mudam de tradução conforme o verbo é afirmativo ou negativo.
 
 ## {まだ} (mada): nada mudou

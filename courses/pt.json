@@ -8,9 +8,9 @@
     "es": "Portugués bíblico"
   },
   "description": {
-    "pt": "Português da Almeida em 30 capítulos: nome, pronome, advérbio, numeral, adjetivo, verbo, conjunções e leitura de Marcos 4.",
-    "en": "Almeida Portuguese in 30 chapters: nouns, pronouns, adverbs, numerals, adjectives, verbs, conjunctions and a reading of Mark 4.",
-    "es": "Portugués de Almeida en 30 capítulos: sustantivos, pronombres, adverbios, numerales, adjetivos, verbos, conjunciones y una lectura de Marcos 4."
+    "pt": "Português da Almeida em 31 capítulos: nome, pronome, advérbio, numeral, adjetivo, verbo, conjunções e leitura de Marcos 4.",
+    "en": "Almeida Portuguese in 31 chapters: nouns, pronouns, adverbs, numerals, adjectives, verbs, conjunctions and a reading of Mark 4.",
+    "es": "Portugués de Almeida en 31 capítulos: sustantivos, pronombres, adverbios, numerales, adjetivos, verbos, conjunciones y una lectura de Marcos 4."
   },
   "lessons": [
     {
@@ -382,9 +382,9 @@
         "MRK.4.40"
       ],
       "body": {
-        "pt": "{ser}, {estar}, {ter}, {ir}, {vir}, {fazer} e {dizer} são irregulares e aparecem em quase toda página.\n\n## As pessoas\n\nO verbo muda com quem age: {eu}, {tu}, {ele}, {nós}, {vós}, {eles}. A Almeida usa {tu} para falar com um só e {vós} para falar com vários. No Brasil de hoje, o mais comum é {você} e {vocês}, com o verbo na forma de {ele} e {eles}: {vós sois} diz o mesmo que {vocês são}.\n\n## ser e estar\n\n{ser} diz o que alguém é: {Deus é amor}. {estar} diz onde ou em que estado se está: {tu estás comigo}, {ele está triste}.\n\n## ter, ir, vir\n\n{tenho fé} «possuo fé». {vou} é o movimento para lá, {venho} é o movimento para cá: {ninguém vem ao Pai}.\n\n## O acento que mostra o plural\n\n{ele tem}, {eles têm}; {ele vem}, {eles vêm}. O som é quase o mesmo no Brasil, e a escrita marca o plural com acento circunflexo.\n\n## O pronome pode faltar\n\nO final do verbo já mostra a pessoa: {sou}, {tens}, {fazemos}. Por isso {eu} e {tu} podem faltar.",
-        "en": "{ser} \"be\", {estar} \"be\", {ter} \"have\", {ir} \"go\", {vir} \"come\", {fazer} \"do\" and {dizer} \"say\" are irregular and appear on almost every page.\n\n## The persons\n\nThe verb changes with the one who acts: {eu} \"I\", {tu} \"you\", {ele} \"he\", {nós} \"we\", {vós} \"you\" plural, {eles} \"they\". The Almeida Bible uses {tu} to one person and {vós} to several, like \"thou\" and \"ye\" in old English. In Brazil today, {você} and {vocês} are more common, with the verb form of {ele} and {eles}: {vós sois} says the same as {vocês são} \"you are\".\n\n## ser and estar\n\nBoth are \"to be\". {ser} says what someone is: {Deus é amor} \"God is love\". {estar} says where or in what state: {tu estás comigo} \"you are with me\", {ele está triste} \"he is sad\".\n\n## ter, ir, vir\n\n{tenho fé} \"I have faith\". {vou} is movement away, {venho} is movement towards here: {ninguém vem ao Pai} \"no one comes to the Father\".\n\n## The accent that shows the plural\n\n{ele tem}, {eles têm}; {ele vem}, {eles vêm}. In Brazil they sound almost the same, and writing marks the plural with a circumflex.\n\n## The pronoun may be left out\n\nThe ending already shows the person: {sou} \"I am\", {tens} \"you have\", {fazemos} \"we do\". So {eu} and {tu} may be left out.",
-        "es": "{ser}, {estar}, {ter} «tener», {ir}, {vir} «venir», {fazer} «hacer» y {dizer} «decir» son irregulares y aparecen en casi todas las páginas.\n\n## Las personas\n\nEl verbo cambia según quién actúa: {eu} «yo», {tu} «tú», {ele} «él», {nós} «nosotros», {vós} «vosotros», {eles} «ellos». La Biblia Almeida usa {tu} para uno y {vós} para varios. En el Brasil de hoy lo más común es {você} y {vocês}, con el verbo en la forma de {ele} y {eles}, como «usted» y «ustedes»: {vós sois} dice lo mismo que {vocês são}.\n\n## ser y estar\n\nSe reparten el trabajo casi como en español. {ser} dice lo que alguien es: {Deus é amor} «Dios es amor». {estar} dice dónde o en qué estado: {tu estás comigo} «tú estás conmigo», {ele está triste} «él está triste».\n\n## ter, ir, vir\n\n{tenho fé} «tengo fe». {vou} es ir hacia allá, {venho} es venir hacia acá: {ninguém vem ao Pai} «nadie viene al Padre».\n\n## El acento que muestra el plural\n\n{ele tem}, {eles têm}; {ele vem}, {eles vêm}. En Brasil suenan casi igual, y la escritura marca el plural con acento circunflejo.\n\n## El pronombre puede faltar\n\nEl final ya muestra la persona: {sou} «soy», {tens} «tienes», {fazemos} «hacemos». Por eso {eu} y {tu} pueden faltar."
+        "pt": "{ser}, {estar}, {ter}, {ir}, {vir}, {fazer} e {dizer} são irregulares e aparecem em quase toda página.\n\n## As pessoas\n\nO verbo muda com quem age: {eu}, {tu}, {ele}, {nós}, {vós}, {eles}. A Almeida usa {tu} para falar com um só e {vós} para falar com vários. No Brasil de hoje, o mais comum é {você} e {vocês}, com o verbo na forma de {ele} e {eles}: {vós sois} diz o mesmo que {vocês são}.\n\n## ser e estar\n\n{ser} diz o que alguém é: {Deus é amor}. {estar} diz onde ou em que estado se está: {tu estás comigo}, {ele está triste}.\n\n## ter, ir, vir\n\n{tenho fé} «possuo fé». {vou} é o movimento para lá, {venho} é o movimento para cá: {ninguém vem ao Pai}.\n\n## O acento que mostra o plural\n\n{ele tem}, {eles têm}; {ele vem}, {eles vêm}. No Brasil o som é, em geral, o mesmo, e só a escrita marca o plural com acento circunflexo.\n\n## O pronome pode faltar\n\nO final do verbo já mostra a pessoa: {sou}, {tens}, {fazemos}. Por isso {eu} e {tu} podem faltar.",
+        "en": "{ser} \"be\", {estar} \"be\", {ter} \"have\", {ir} \"go\", {vir} \"come\", {fazer} \"do\" and {dizer} \"say\" are irregular and appear on almost every page.\n\n## The persons\n\nThe verb changes with the one who acts: {eu} \"I\", {tu} \"you\", {ele} \"he\", {nós} \"we\", {vós} \"you\" plural, {eles} \"they\". The Almeida Bible uses {tu} to one person and {vós} to several, like \"thou\" and \"ye\" in old English. In Brazil today, {você} and {vocês} are more common, with the verb form of {ele} and {eles}: {vós sois} says the same as {vocês são} \"you are\".\n\n## ser and estar\n\nBoth are \"to be\". {ser} says what someone is: {Deus é amor} \"God is love\". {estar} says where or in what state: {tu estás comigo} \"you are with me\", {ele está triste} \"he is sad\".\n\n## ter, ir, vir\n\n{tenho fé} \"I have faith\". {vou} is movement away, {venho} is movement towards here: {ninguém vem ao Pai} \"no one comes to the Father\".\n\n## The accent that shows the plural\n\n{ele tem}, {eles têm}; {ele vem}, {eles vêm}. In Brazil they usually sound the same, and only writing marks the plural with a circumflex.\n\n## The pronoun may be left out\n\nThe ending already shows the person: {sou} \"I am\", {tens} \"you have\", {fazemos} \"we do\". So {eu} and {tu} may be left out.",
+        "es": "{ser}, {estar}, {ter} «tener», {ir}, {vir} «venir», {fazer} «hacer» y {dizer} «decir» son irregulares y aparecen en casi todas las páginas.\n\n## Las personas\n\nEl verbo cambia según quién actúa: {eu} «yo», {tu} «tú», {ele} «él», {nós} «nosotros», {vós} «vosotros», {eles} «ellos». La Biblia Almeida usa {tu} para uno y {vós} para varios. En el Brasil de hoy lo más común es {você} y {vocês}, con el verbo en la forma de {ele} y {eles}, como «usted» y «ustedes»: {vós sois} dice lo mismo que {vocês são}.\n\n## ser y estar\n\nSe reparten el trabajo casi como en español. {ser} dice lo que alguien es: {Deus é amor} «Dios es amor». {estar} dice dónde o en qué estado: {tu estás comigo} «tú estás conmigo», {ele está triste} «él está triste».\n\n## ter, ir, vir\n\n{tenho fé} «tengo fe». {vou} es ir hacia allá, {venho} es venir hacia acá: {ninguém vem ao Pai} «nadie viene al Padre».\n\n## El acento que muestra el plural\n\n{ele tem}, {eles têm}; {ele vem}, {eles vêm}. En Brasil suenan, en general, igual, y solo la escritura marca el plural con acento circunflejo.\n\n## El pronombre puede faltar\n\nEl final ya muestra la persona: {sou} «soy», {tens} «tienes», {fazemos} «hacemos». Por eso {eu} y {tu} pueden faltar."
       },
       "vocab": [
         {
@@ -472,9 +472,9 @@
         {
           "n": "1",
           "text": {
-            "pt": "{ser} para o que se é; {estar} para lugar e estado.",
-            "en": "{ser} for what one is; {estar} for place and state.",
-            "es": "{ser} para lo que se es; {estar} para lugar y estado."
+            "pt": "{ser} para o que se é; {estar} para estado e para o lugar em que alguém se acha no momento.",
+            "en": "{ser} for what one is; {estar} for a state and for where someone is at the moment.",
+            "es": "{ser} para lo que se es; {estar} para el estado y para el lugar en que alguien se halla en ese momento."
           }
         },
         {
@@ -3091,9 +3091,9 @@
         "MAT.16.25"
       ],
       "body": {
-        "pt": "Estes dois tempos nascem do infinitivo inteiro mais um final.\n\n## O futuro\n\n{falar} + {-ei}, {-ás}, {-á}, {-emos}, {-eis}, {-ão}: {falarei}, {falarás}, {falará}. Serve às três famílias. Só três verbos comuns encurtam: {farei} de {fazer}, {direi} de {dizer}, {trarei} de {trazer}. Na conversa do Brasil, diz-se mais {vou falar}.\n\n## O condicional\n\n{falar} + {-ia}, {-ias}, {-ia}, {-íamos}, {-íeis}, {-iam}: {falaria}. A gramática o chama de futuro do pretérito. Diz o que aconteceria: {não temeria mal algum} «eu não teria medo».\n\n## A mesóclise\n\nNesses dois tempos, a língua formal não prende o pronome no fim do verbo. Ele vai para antes com sujeito ou palavra atrativa, {eu lhe direi}, ou entra no meio, entre o infinitivo e o final: {dir-lhe-ei} «direi a ele». Isso se chama mesóclise. Para ler, tire o pronome do meio: {dar-vos-ei} é {darei} + {vos}, «darei a vocês».\n\n## Onde aparece\n\nÉ comum na Almeida, sobretudo no começo da frase. Se uma palavra como {não} vem antes, o pronome fica antes do verbo: {não lhe direi}. Hoje a mesóclise vive em textos muito formais.",
-        "en": "These two tenses are built from the whole infinitive plus an ending.\n\n## The future\n\n{falar} + {-ei}, {-ás}, {-á}, {-emos}, {-eis}, {-ão}: {falarei} \"I will speak\", {falarás}, {falará}. It serves all three families. Only three common verbs shorten: {farei} from {fazer}, {direi} from {dizer}, {trarei} from {trazer} \"bring\". In Brazilian conversation {vou falar} \"I am going to speak\" is more usual.\n\n## The conditional\n\n{falar} + {-ia}, {-ias}, {-ia}, {-íamos}, {-íeis}, {-iam}: {falaria} \"I would speak\". Brazilian grammars call it the future of the past. It says what would happen: {não temeria mal algum} \"I would fear no evil\".\n\n## Mesoclisis\n\nIn these two tenses, formal Portuguese does not attach the pronoun to the end of the verb. It goes before with a subject or attracting word, {eu lhe direi}, or steps into the middle, between the infinitive and the ending: {dir-lhe-ei} \"I will tell him\". This is called mesoclisis. To read it, take the pronoun out of the middle: {dar-vos-ei} is {darei} + {vos}, \"I will give you\".\n\n## Where it appears\n\nIt is common in the Almeida Bible, above all at the start of a clause. If a word like {não} comes first, the pronoun stands before the verb: {não lhe direi} \"I will not tell him\". Today mesoclisis lives in very formal writing.",
-        "es": "Estos dos tiempos nacen del infinitivo entero más un final.\n\n## El futuro\n\n{falar} + {-ei}, {-ás}, {-á}, {-emos}, {-eis}, {-ão}: {falarei} «hablaré», {falarás}, {falará}. Sirve a las tres familias. Solo tres verbos comunes se acortan: {farei} de {fazer}, {direi} de {dizer}, {trarei} de {trazer} «traer». En la conversación de Brasil se dice más {vou falar} «voy a hablar», sin la «a».\n\n## El condicional\n\n{falar} + {-ia}, {-ias}, {-ia}, {-íamos}, {-íeis}, {-iam}: {falaria} «hablaría». La gramática brasileña lo llama futuro del pretérito. Dice lo que ocurriría: {não temeria mal algum} «no temería mal alguno».\n\n## La mesóclisis\n\nEn estos dos tiempos, la lengua formal no une el pronombre al final del verbo. Va antes con sujeto o palabra atractiva, {eu lhe direi}, o entra en medio, entre el infinitivo y el final: {dir-lhe-ei} «le diré». Eso se llama mesóclisis. Para leer, saca el pronombre del medio: {dar-vos-ei} es {darei} + {vos}, «os daré».\n\n## Dónde aparece\n\nEs común en la Biblia Almeida, sobre todo al comienzo de la frase. Si antes hay una palabra como {não}, el pronombre va antes del verbo: {não lhe direi} «no le diré». Hoy la mesóclisis vive en textos muy formales."
+        "pt": "Estes dois tempos nascem do infinitivo inteiro mais um final.\n\n## O futuro\n\n{falar} + {-ei}, {-ás}, {-á}, {-emos}, {-eis}, {-ão}: {falarei}, {falarás}, {falará}. Serve às três famílias. Só três verbos comuns encurtam: {farei} de {fazer}, {direi} de {dizer}, {trarei} de {trazer}. Na conversa do Brasil, diz-se mais {vou falar}.\n\n## O condicional\n\n{falar} + {-ia}, {-ias}, {-ia}, {-íamos}, {-íeis}, {-iam}: {falaria}. A gramática o chama de futuro do pretérito. Diz o que aconteceria: {não temeria mal algum} «eu não teria medo».\n\n## A mesóclise\n\nNesses dois tempos, a língua formal não prende o pronome no fim do verbo. Ele vai para antes com palavra que o atrai e, no Brasil, também com o sujeito, {eu lhe direi}; ou entra no meio, entre o infinitivo e o final: {dir-lhe-ei} «direi a ele». Isso se chama mesóclise. Para ler, tire o pronome do meio: {dar-vos-ei} é {darei} + {vos}, «darei a vocês».\n\n## Onde aparece\n\nÉ comum na Almeida, sobretudo no começo da frase. Se uma palavra como {não} vem antes, o pronome fica antes do verbo: {não lhe direi}. Hoje a mesóclise vive em textos muito formais.",
+        "en": "These two tenses are built from the whole infinitive plus an ending.\n\n## The future\n\n{falar} + {-ei}, {-ás}, {-á}, {-emos}, {-eis}, {-ão}: {falarei} \"I will speak\", {falarás}, {falará}. It serves all three families. Only three common verbs shorten: {farei} from {fazer}, {direi} from {dizer}, {trarei} from {trazer} \"bring\". In Brazilian conversation {vou falar} \"I am going to speak\" is more usual.\n\n## The conditional\n\n{falar} + {-ia}, {-ias}, {-ia}, {-íamos}, {-íeis}, {-iam}: {falaria} \"I would speak\". Brazilian grammars call it the future of the past. It says what would happen: {não temeria mal algum} \"I would fear no evil\".\n\n## Mesoclisis\n\nIn these two tenses, formal Portuguese does not attach the pronoun to the end of the verb. It goes before with a word that attracts it and, in Brazil, also after a subject, {eu lhe direi}; or it steps into the middle, between the infinitive and the ending: {dir-lhe-ei} \"I will tell him\". This is called mesoclisis. To read it, take the pronoun out of the middle: {dar-vos-ei} is {darei} + {vos}, \"I will give you\".\n\n## Where it appears\n\nIt is common in the Almeida Bible, above all at the start of a clause. If a word like {não} comes first, the pronoun stands before the verb: {não lhe direi} \"I will not tell him\". Today mesoclisis lives in very formal writing.",
+        "es": "Estos dos tiempos nacen del infinitivo entero más un final.\n\n## El futuro\n\n{falar} + {-ei}, {-ás}, {-á}, {-emos}, {-eis}, {-ão}: {falarei} «hablaré», {falarás}, {falará}. Sirve a las tres familias. Solo tres verbos comunes se acortan: {farei} de {fazer}, {direi} de {dizer}, {trarei} de {trazer} «traer». En la conversación de Brasil se dice más {vou falar} «voy a hablar», sin la «a».\n\n## El condicional\n\n{falar} + {-ia}, {-ias}, {-ia}, {-íamos}, {-íeis}, {-iam}: {falaria} «hablaría». La gramática brasileña lo llama futuro del pretérito. Dice lo que ocurriría: {não temeria mal algum} «no temería mal alguno».\n\n## La mesóclisis\n\nEn estos dos tiempos, la lengua formal no une el pronombre al final del verbo. Va antes con una palabra que lo atrae y, en Brasil, también con el sujeto, {eu lhe direi}; o entra en medio, entre el infinitivo y el final: {dir-lhe-ei} «le diré». Eso se llama mesóclisis. Para leer, saca el pronombre del medio: {dar-vos-ei} es {darei} + {vos}, «os daré».\n\n## Dónde aparece\n\nEs común en la Biblia Almeida, sobre todo al comienzo de la frase. Si antes hay una palabra como {não}, el pronombre va antes del verbo: {não lhe direi} «no le diré». Hoy la mesóclisis vive en textos muy formales."
       },
       "vocab": [
         {
@@ -4385,7 +4385,7 @@
           ],
           "rows": [
             [
-              "voltou à terra",
+              "voltou à praia",
               {
                 "pt": "a + artigo a",
                 "en": "a + article a",
@@ -6078,7 +6078,8 @@
         "JHN.1.6",
         "JHN.14.1",
         "LUK.15.24",
-        "JHN.1.12"
+        "JHN.1.12",
+        "1CO.13.7"
       ],
       "body": {
         "pt": "Há pronomes que dizem de quem é, qual é e quem é, sem repetir o nome.\n\n## Os possessivos\n\n{meu}, {teu}, {seu}, {nosso}, {vosso}, {seu}. Combinam com a coisa possuída: {meu pai}, {minha casa}, {vossos filhos}. No Brasil, o artigo antes deles é livre: {minha casa} ou {a minha casa}. Portugal costuma pôr o artigo.\n\n## seu ou dele\n\n{seu} pode ser «dele», «dela», «deles» ou «de você». Para deixar claro, usa-se {dele}, {dela}, {deles}, {delas} depois do nome: {a casa dela}.\n\n## este, esse, aquele\n\nNa norma, {este} aponta o que está perto de quem fala, {esse} o que está perto de quem ouve, {aquele} o que está longe dos dois. {isto}, {isso}, {aquilo} não têm nome ao lado. Juntam-se a {de} e {em}: {deste}, {nesse}. Com {a}, só se juntam {aquele}, {aquela} e {aquilo}: {àquele}.\n\n## Os indefinidos\n\n{alguém} e {ninguém} são para pessoas; {algo} e {nada}, para coisas. {cada} não muda. {tudo} fica sozinho: {tudo sofre}; {todo} acompanha nome.\n\n## Os relativos\n\n{que} é o mais usado. {quem}, com preposição, é para pessoas: {de quem eu dizia}. {cujo} é «do qual», e combina com o que vem depois: {cujo nome}, {cuja filha}.",
@@ -6333,7 +6334,7 @@
         "answer": 2,
         "explanation": {
           "pt": "{dela} só pode ser de uma mulher. {seu} poderia ser do próprio João ou de {você}.",
-          "en": "{dela} can only refer to a woman. {seu} could be John's own or {você}'s.",
+          "en": "{dela} can only refer to a woman. {seu} could be João's own or {você}'s.",
           "es": "{dela} solo puede ser de una mujer. {seu} podría ser del propio João o de {você}."
         }
       },
@@ -6571,9 +6572,9 @@
             "es": "Mal y mau"
           },
           "text": {
-            "pt": "{mal} é o contrário de {bem}: {falou mal}. {mau} é o contrário de {bom}: {um homem mau}. No Brasil soam quase iguais; troque por {bem} ou {bom} para decidir.",
-            "en": "{mal} is the opposite of {bem}: {falou mal} \"he spoke badly\". {mau} is the opposite of {bom}: {um homem mau} \"a bad man\". In Brazil they sound almost the same; swap in {bem} or {bom} to decide.",
-            "es": "{mal} es lo contrario de {bem}: {falou mal} «habló mal». {mau} es lo contrario de {bom}: {um homem mau} «un hombre malo». En Brasil suenan casi igual; cambia por {bem} o {bom} para decidir."
+            "pt": "{mal} é o contrário de {bem}: {falou mal}. {mau} é o contrário de {bom}: {um homem mau}. No Brasil costumam soar iguais; troque por {bem} ou {bom} para decidir.",
+            "en": "{mal} is the opposite of {bem}: {falou mal} \"he spoke badly\". {mau} is the opposite of {bom}: {um homem mau} \"a bad man\". In Brazil they usually sound the same; swap in {bem} or {bom} to decide.",
+            "es": "{mal} es lo contrario de {bem}: {falou mal} «habló mal». {mau} es lo contrario de {bom}: {um homem mau} «un hombre malo». En Brasil suelen sonar igual; cambia por {bem} o {bom} para decidir."
           }
         }
       ],
@@ -7361,7 +7362,7 @@
         {
           "text": "também vosso Pai vos não perdoará as vossas ofensas",
           "gloss": {
-            "pt": "Vosso Pai também não perdoará as faltas de vocês.",
+            "pt": "O Pai de vocês também não perdoará as suas faltas.",
             "en": "Your Father will not forgive your offences either.",
             "es": "Tampoco vuestro Padre os perdonará vuestras ofensas."
           }
@@ -9171,7 +9172,7 @@
         {
           "text": "sem mim nada podereis fazer",
           "gloss": {
-            "pt": "Longe de mim não conseguireis fazer coisa alguma.",
+            "pt": "Longe de mim, vocês não conseguirão fazer coisa alguma.",
             "en": "Without me you will be able to do nothing.",
             "es": "Sin mí nada podréis hacer."
           }
@@ -11597,18 +11598,18 @@
               "39",
               "Cala-te",
               {
-                "pt": "ordem a tu",
-                "en": "command to tu",
-                "es": "orden a tu"
+                "pt": "ordem a {tu}",
+                "en": "command to {tu}",
+                "es": "orden a {tu}"
               }
             ],
             [
               "40",
               "sois",
               {
-                "pt": "presente, vós",
-                "en": "present, vós",
-                "es": "presente, vós"
+                "pt": "presente, {vós}",
+                "en": "present, {vós}",
+                "es": "presente, {vós}"
               }
             ]
           ]
@@ -11743,5 +11744,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+ge8b036a0"
+  "contentVersion": "1.0.0+g50613d5a"
 }

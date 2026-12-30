@@ -56,7 +56,7 @@ Matthew says {дай нам на сей день}, perfective, for today. Luke s
   ],
   exercise: { kind: 'choose', prompt: T('In {да святится имя Твое}, the subject is:'), options: [T('{имя Твое}'), T('{да}'), T('an unexpressed "we"')], answer: 0, explanation: T('{имя} is in the nominative, and the verb agrees with it in the third person.') },
   exercises: [
-    { kind: 'fill', prompt: T('Fill in with {мы} in the dative: "прости ___ долги наши".'), answer: 'нам', hint: T('Whose debt is forgiven? To whom?'), explanation: T('{простить} takes the person in the dative.') },
+    { kind: 'fill', prompt: T('Fill in with {мы} in the dative: "прости ___ долги наши".'), answer: 'нам', hint: T('To whom is the debt forgiven?'), explanation: T('{простить} takes the person in the dative.') },
     { kind: 'choose', prompt: T('Why does Luke use {подавай} and not {дай}?'), options: [T('the request holds for each day'), T('the request speaks of the past'), T('the bread is in the genitive')], answer: 0, explanation: T('{на каждый день} shows repetition, and repetition calls for the imperfective.') },
     { kind: 'match', prompt: T('Match the phrase with the case of its noun.'), pairs: [{ a: 'на небесах', b: T('prepositional') }, { a: 'должникам', b: T('dative') }, { a: 'в искушение', b: T('accusative, destination') }, { a: 'от лукавого', b: T('genitive') }], answer: [0, 1, 2, 3], explanation: T('The endings {-ах}, {-ам}, {-ого} and the {в} of movement give the answer.') },
   ],

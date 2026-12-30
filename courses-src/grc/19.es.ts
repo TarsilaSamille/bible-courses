@@ -22,7 +22,7 @@ export default {
 
 ## Fuera del indicativo
 
-El aumento cae: {λαβεῖν} «recibir», {ἐλθεῖν} «venir», {ἰδεῖν} «ver», {εἰπεῖν} «decir». El infinitivo lleva circunflejo al final.
+El aumento cae: {λαβεῖν} «recibir», {ἐλθεῖν} «venir», {ἰδεῖν} «ver», {εἰπεῖν} «decir», donde la {ε} es de la raíz {εἰπ-}. El infinitivo lleva circunflejo al final.
 
 ## {ἔγνων}
 

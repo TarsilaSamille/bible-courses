@@ -10,7 +10,7 @@ export default {
 
 ## How it is made
 
-Start from {تَكْتُبْ} (taktub) and take off {تَ}. What is left begins with two consonants, so it gains an alif with a vowel: {اُكْتُبْ} (uktub) "write!". The vowel of the alif is u when the middle of the verb has u, and i otherwise: {اِسْمَعْ} (ismaʿ) "hear!", {اِذْهَبْ} (idhhab) "go!".
+In the simple verb, start from {تَكْتُبْ} (taktub) and take off {تَ}. What is left begins with two consonants, so it gains an alif with a vowel: {اُكْتُبْ} (uktub) "write!". The vowel of the alif is u when the middle of the verb has u, and i otherwise: {اِسْمَعْ} (ismaʿ) "hear!", {اِذْهَبْ} (idhhab) "go!".
 
 To a woman add {-ī}: {اُكْتُبِي} (uktubī). To several men, {-ū}: {اُكْتُبُوا} (uktubū).
 

@@ -290,7 +290,7 @@ n O som do -s | The sound of -s | El sonido de -s :: Depois de {p}, {t}, {k} e {
 x My sheep hear my voice, and I know them, and they follow me [JHN.10.27] :: As minhas ovelhas ouvem a minha voz, e eu as conheço, e elas me seguem. | My sheep listen to me; I know them and they come after me. | Mis ovejas oyen mi voz, y yo las conozco, y me siguen.
 x they toil not, neither do they spin [MAT.6.28] :: Eles não trabalham nem fiam. | They do not work hard, and they do not make thread. | No trabajan ni hilan.
 x Charity suffereth long, and is kind [1CO.13.4] :: O amor é paciente e é bondoso. | Love is patient and kind. | El amor es paciente y es bondadoso.
-x He does not know the way. :: Ele não conhece o caminho. | He has no idea of the way. | Él no conoce el camino.
+x He does not know the way. :: Ele não conhece o caminho. | He has no idea which way to go. | Él no conoce el camino.
 t O verbo know | The verb know | El verbo know
 h Sujeito | Subject | Sujeto || Afirmação | Statement | Afirmación || Negação | Negative | Negación || Pergunta | Question | Pregunta
 - I || I know || I do not know || do I know?

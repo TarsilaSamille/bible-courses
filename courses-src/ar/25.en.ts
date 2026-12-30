@@ -10,7 +10,7 @@ export default {
 
 ## Past: u, i
 
-{كَتَبَ} (kataba) "he wrote" becomes {كُتِبَ} (kutiba) "it was written". Derived verbs do the same: {أَرْسَلَ} (arsala), {أُرْسِلَ} (ursila) "he was sent"; {عَلَّمَ} (ʿallama), {عُلِّمَ} (ʿullima) "he was taught". The vowels come before the last letter: u at the start, i at the end.
+{كَتَبَ} (kataba) "he wrote" becomes {كُتِبَ} (kutiba) "it was written". Derived verbs do the same: {أَرْسَلَ} (arsala), {أُرْسِلَ} (ursila) "he was sent"; {عَلَّمَ} (ʿallama), {عُلِّمَ} (ʿullima) "he was taught". The vowels are u at the start and i before the last letter.
 
 ## Present: u, a
 

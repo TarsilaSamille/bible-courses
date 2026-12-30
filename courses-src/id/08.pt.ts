@@ -48,7 +48,7 @@ export default {
   ],
   exercise: { kind: 'choose', prompt: T('O que significa {hatimu}?'), options: [T('meu coração'), T('o coração dele'), T('teu coração')], answer: 2, explanation: T('{-mu} é da segunda pessoa. «Meu coração» é {hatiku}.') },
   exercises: [
-    { kind: 'fill', prompt: T('Complete: «Tuhan adalah gembala___» («o Senhor é o meu pastor»).'), answer: 'ku', hint: T('É a forma colada de aku.'), explanation: T('{-ku} se cola ao nome: {gembalaku}.') },
+    { kind: 'fill', prompt: T('Complete com «meu pastor», a partir de {gembala}: «Tuhan adalah ___» («o Senhor é o meu pastor»).'), answer: 'gembalaku', hint: T('Junte ao nome a forma colada de aku.'), explanation: T('{-ku} se cola ao nome: {gembalaku}.') },
     { kind: 'choose', prompt: T('Como se diz «o livro de Maria»?'), options: [T('Maria buku'), T('buku dari Maria'), T('buku Maria')], answer: 2, explanation: T('Basta pôr a dona depois da coisa. {buku dari Maria} seria «um livro vindo de Maria».') },
     { kind: 'match', prompt: T('Ligue a forma ao sentido.'), pairs: [{ a: 'namaku', b: T('meu nome') }, { a: 'namamu', b: T('teu nome') }, { a: 'namanya', b: T('o nome dele') }, { a: 'nama mereka', b: T('o nome deles') }], answer: [0, 1, 2, 3], explanation: T('Só {-ku}, {-mu} e {-nya} se colam; os outros ficam soltos.') },
   ],

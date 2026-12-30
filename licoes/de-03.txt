@@ -551,7 +551,7 @@ Na passiva, o sujeito recebe a ação. O alemão usa {werden} e o particípio no
 
 ## Os tempos
 
-Basta mudar {werden}: {wird gebaut} «é construída», {wurde gebaut} «foi construída», {wird gebaut werden} «será construída». No {Perfekt}, o particípio perde o {ge-} e vira {worden}: {ist gebaut worden}.
+Basta mudar {werden}: {wird gebaut} «é construída», {wurde gebaut} «foi construída», {wird gebaut werden} «será construída». No {Perfekt}, o particípio de {werden} perde o {ge-} e vira {worden}: {ist gebaut worden}.
 
 ## Quem fez
 
@@ -574,7 +574,7 @@ In the passive the subject receives the action. German uses {werden} and the par
 
 ## The tenses
 
-Just change {werden}: {wird gebaut} "is being built", {wurde gebaut} "was built", {wird gebaut werden} "will be built". In the {Perfekt} the participle loses its {ge-} and becomes {worden}: {ist gebaut worden}.
+Just change {werden}: {wird gebaut} "is being built", {wurde gebaut} "was built", {wird gebaut werden} "will be built". In the {Perfekt} the participle of {werden} loses its {ge-} and becomes {worden}: {ist gebaut worden}.
 
 ## Who did it
 
@@ -597,7 +597,7 @@ En la pasiva, el sujeto recibe la acción. El alemán usa {werden} y el particip
 
 ## Los tiempos
 
-Basta cambiar {werden}: {wird gebaut} «es construida», {wurde gebaut} «fue construida», {wird gebaut werden} «será construida». En el {Perfekt}, el participio pierde {ge-} y pasa a {worden}: {ist gebaut worden}.
+Basta cambiar {werden}: {wird gebaut} «es construida», {wurde gebaut} «fue construida», {wird gebaut werden} «será construida». En el {Perfekt}, el participio de {werden} pierde {ge-} y pasa a {worden}: {ist gebaut worden}.
 
 ## Quién lo hizo
 
@@ -718,7 +718,7 @@ h Ligação | Link | Enlace || Exemplo | Example | Ejemplo || Verbo | Verb | Ver
 - und || Ich bleibe, und er geht. || em segundo | second | en segundo
 ? «Sei que ele vem hoje» é: | "I know that he is coming today" is: | «Sé que él viene hoy» es: :: Ich weiß, dass er heute kommt. ;; Ich weiß, dass kommt er heute. ;; Ich weiß, dass heute kommt er. :: {dass} leva o verbo conjugado para o fim da oração. | {dass} sends the conjugated verb to the end of the clause. | {dass} lleva el verbo conjugado al final de la oración.
 _ Complete com «porque»: «Ich bleibe, ___ es heute regnet» («Fico porque hoje chove»). | Fill in "because": "Ich bleibe, ___ es heute regnet" ("I am staying because it is raining today"). | Completa con «porque»: «Ich bleibe, ___ es heute regnet» («Me quedo porque hoy llueve»). :: weil :: Quatro letras; o verbo está no fim, então não é {denn}. | Four letters; the verb is at the end, so it is not {denn}. | Cuatro letras; el verbo está al final, así que no es {denn}. :: Com {denn} seria {denn es regnet heute}; o verbo no fim pede {weil}. | With {denn} it would be {denn es regnet heute}; the verb at the end calls for {weil}. | Con {denn} sería {denn es regnet heute}; el verbo al final pide {weil}.
-? «Espero te ver» é: | "I hope to see you" is: | «Espero verte» es: :: Ich hoffe, dich zu sehen. ;; Ich hoffe, dich sehen. ;; Ich hoffe, zu dich sehen. :: {zu} fica colado ao infinitivo, no fim. | {zu} stands right before the infinitive, at the end. | {zu} queda justo antes del infinitivo, al final.
+? «Espero te ver» é: | "I hope to see you" is: | «Espero verte» es: :: Ich hoffe, dich zu sehen. ;; Ich hoffe, dich sehen. ;; Ich hoffe, zu dich sehen. :: {zu} fica logo antes do infinitivo, no fim. | {zu} stands right before the infinitive, at the end. | {zu} queda justo antes del infinitivo, al final.
 & Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: weil = porque | because | porque ;; damit = para que | so that | para que ;; dass = que | that | que ;; ob = se, na dúvida | whether | si, en la duda :: {ob} cabe depois de «não sei» e «pergunto»; {wenn} é o «se» da condição. | {ob} fits after "I do not know" and "I ask"; {wenn} is the "if" of a condition. | {ob} encaja tras «no sé» y «pregunto»; {wenn} es el «si» de la condición.
 
 # O imperativo | The imperative | El imperativo
@@ -933,6 +933,6 @@ h Verbo | Verb | Verbo || Passado | Past | Pasado || ich, er || du || wir, sie
 - werden || wurde || würde || würdest || würden
 - können || konnte || könnte || könntest || könnten
 ? «Se eu tivesse tempo, viria» é: | "If I had time, I would come" is: | «Si yo tuviera tiempo, vendría» es: :: Wenn ich Zeit hätte, würde ich kommen. ;; Wenn ich Zeit hatte, würde ich kommen. ;; Wenn ich hätte Zeit, würde ich kommen. :: O trema separa o irreal {hätte} do passado {hatte}, e {wenn} leva o verbo ao fim. | The dots separate unreal {hätte} from past {hatte}, and {wenn} sends the verb to the end. | La diéresis separa el irreal {hätte} del pasado {hatte}, y {wenn} lleva el verbo al final.
-_ Complete com {sein}: «Wenn ich ein König ___, würde ich dir helfen» («Se eu fosse rei, te ajudaria»). | Fill in with {sein}: "Wenn ich ein König ___, würde ich dir helfen" ("If I were a king, I would help you"). | Completa con {sein}: «Wenn ich ein König ___, würde ich dir helfen» («Si yo fuera rey, te ayudaría»). :: wäre :: Passado de {sein} com trema e {-e}. | The past of {sein} with dots and {-e}. | Pasado de {sein} con diéresis y {-e}. :: É uma hipótese: {war} vira {wäre}. | It is a hypothesis: {war} becomes {wäre}. | Es una hipótesis: {war} pasa a {wäre}.
+_ Complete com {sein}: «Wenn ich ein König ___, würde ich dir helfen» («Se eu fosse rei, te ajudaria»). | Fill in with {sein}: "Wenn ich ein König ___, würde ich dir helfen" ("If I were a king, I would help you"). | Completa con {sein}: «Wenn ich ein König ___, würde ich dir helfen» («Si yo fuera rey, te ayudaría»). :: wäre :: {Konjunktiv II}, com {ich}. | {Konjunktiv II}, with {ich}. | {Konjunktiv II}, con {ich}. :: É uma hipótese: {war} vira {wäre}. | It is a hypothesis: {war} becomes {wäre}. | Es una hipótesis: {war} pasa a {wäre}.
 ? Qual é um pedido gentil? | Which one is a polite request? | ¿Cuál es una petición amable? :: Ich hätte gern Wasser. ;; Ich hatte Wasser. ;; Ich habe Wasser. :: {hätte gern} é o modo comum de pedir com gentileza; os outros apenas contam um fato. | {hätte gern} is a common way of asking politely; the others just state a fact. | {hätte gern} es el modo común de pedir con amabilidad; los otros solo cuentan un hecho.
 & Ligue o real ao irreal. | Match the real with the unreal. | Une lo real con lo irreal. :: ich bin = ich wäre ;; ich habe = ich hätte ;; ich kann = ich könnte ;; ich komme = ich würde kommen :: Os três primeiros têm forma própria de uso diário; {kommen} se serve de {würde}. | The first three have their own everyday form; {kommen} makes use of {würde}. | Los tres primeros tienen forma propia de uso diario; {kommen} se sirve de {würde}.

@@ -426,7 +426,7 @@ h Tempo | Tense | Tiempo || Indicativo | Indicative | Indicativo || Subjuntivo |
 - futuro do pretérito | conditional | condicional || amaria || –
 - futuro do subjuntivo | future subjunctive | futuro de subjuntivo || – || se eu amar
 ? Em {se me amardes}, {amardes} é: | In {se me amardes}, {amardes} is: | En {se me amardes}, {amardes} es: :: futuro do subjuntivo | future subjunctive | futuro de subjuntivo ;; futuro do presente | future indicative | futuro de indicativo ;; imperfeito do subjuntivo | imperfect subjunctive | imperfecto de subjuntivo :: Vem depois de {se} e fala de uma condição futura. O imperfeito seria {amásseis}. | It follows {se} and speaks of a future condition. The imperfect would be {amásseis}. | Va después de {se} y habla de una condición futura. El imperfecto sería {amásseis}.
-_ Complete com o presente do subjuntivo de {amar}: «Deus quer que eu ___ o próximo.» | Complete with the present subjunctive of {amar}: "Deus quer que eu ___ o próximo" ("God wants me to love my neighbour"). | Completa con el presente de subjuntivo de {amar}: «Deus quer que eu ___ o próximo» («Dios quiere que yo ame al prójimo»). :: ame :: Verbos em {-ar} trocam a vogal temática por {-e} neste tempo. | Verbs in {-ar} change the theme vowel to {-e} in this tense. | Los verbos en {-ar} cambian la vocal temática por {-e} en este tiempo. :: {querer que} pede subjuntivo, porque exprime vontade. | {querer que} requires the subjunctive because it expresses a wish. | {querer que} pide subjuntivo, porque expresa voluntad.
+_ Complete com o presente do subjuntivo de {amar}: «Deus quer que eu ___ o próximo.» | Complete with the present subjunctive of {amar}: "Deus quer que eu ___ o próximo" ("God wants me to love my neighbour"). | Completa con el presente de subjuntivo de {amar}: «Deus quer que eu ___ o próximo». :: ame :: Verbos em {-ar} trocam a vogal temática por {-e} neste tempo. | Verbs in {-ar} change the theme vowel to {-e} in this tense. | Los verbos en {-ar} cambian la vocal temática por {-e} en este tiempo. :: {querer que} pede subjuntivo, porque exprime vontade. | {querer que} requires the subjunctive because it expresses a wish. | {querer que} pide subjuntivo, porque expresa voluntad.
 ? {Ele estava com Deus}: em que tempo está {estava}? | {Ele estava com Deus} "He was with God": what tense is {estava}? | {Ele estava com Deus} «Él estaba con Dios»: ¿en qué tiempo está {estava}? :: pretérito imperfeito | imperfect | imperfecto ;; pretérito perfeito ;; mais-que-perfeito | pluperfect | pluscuamperfecto :: O final {-ava} é do imperfeito: um estado que dura no passado. | The ending {-ava} belongs to the imperfect: a state that lasts in the past. | El final {-ava} es del imperfecto: un estado que dura en el pasado.
 & Ligue a forma ao tempo. | Match the form with its tense. | Une la forma con su tiempo. :: amei = pretérito perfeito ;; amava = pretérito imperfeito | imperfect | imperfecto ;; amarei = futuro do presente | future | futuro ;; amaria = futuro do pretérito | conditional | condicional :: O {-va-} é do imperfeito, e o {-ria} é do futuro do pretérito. | {-va-} belongs to the imperfect, and {-ria} to the conditional. | {-va-} es del imperfecto, y {-ria} es del condicional.
 
@@ -554,7 +554,7 @@ Analyse in the same order each time: find the verb, then the subject, then the c
 
 ## Verse 2
 
-{guia-me mansamente a águas tranquilas} "he gently leads me to quiet waters": the subject is understood, he, the LORD. The clause before it, {Deitar-me faz} "he makes me lie down", is a special construction with an infinitive and is left out of this analysis. {me} is the direct object. {mansamente} is an adverbial of manner, and {a águas tranquilas} of place.
+{Deitar-me faz} "he makes me lie down" is a special construction with an infinitive and is left out of this analysis. In {guia-me mansamente a águas tranquilas} "he gently leads me to quiet waters", the subject is understood: he, the LORD. {me} is the direct object. {mansamente} is an adverbial of manner, and {a águas tranquilas} of place.
 
 ## Verse 3
 
@@ -573,7 +573,7 @@ Analiza siempre en el mismo orden: busca el verbo, luego el sujeto, luego los co
 
 ## Versículo 2
 
-{guia-me mansamente a águas tranquilas} «me guía mansamente a aguas tranquilas»: el sujeto es oculto, él, el SEÑOR. La oración anterior, {Deitar-me faz} «me hace acostar», es una construcción especial con infinitivo y queda fuera de este análisis. {me} es objeto directo. {mansamente} es adjunto adverbial de modo, y {a águas tranquilas}, de lugar.
+{Deitar-me faz} «me hace acostar» es una construcción especial con infinitivo y queda fuera de este análisis. En {guia-me mansamente a águas tranquilas} «me guía mansamente a aguas tranquilas», el sujeto es oculto: él, el SEÑOR. {me} es objeto directo. {mansamente} es adjunto adverbial de modo, y {a águas tranquilas}, de lugar.
 
 ## Versículo 3
 

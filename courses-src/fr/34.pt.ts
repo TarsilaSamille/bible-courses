@@ -24,7 +24,7 @@ export default {
 
 ## O final (v. 13)
 
-{c’est à toi qu’appartiennent} põe {à toi} em destaque. O verbo está no plural porque o sujeito vem depois: {le règne, la puissance et la gloire}.`),
+{c’est à toi qu’appartiennent} põe {à toi} em destaque. O verbo está no plural porque concorda com o sujeito, que vem depois: {le règne, la puissance et la gloire}.`),
   vocab: [
     V('sanctifier', 'sanctifier', 'santificar'),
     V('quotidien', 'quotidien', 'de cada dia'),

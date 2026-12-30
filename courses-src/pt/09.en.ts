@@ -18,7 +18,7 @@ export default {
 
 ## Mesoclisis
 
-In these two tenses, formal Portuguese does not attach the pronoun to the end of the verb. It goes before with a subject or attracting word, {eu lhe direi}, or steps into the middle, between the infinitive and the ending: {dir-lhe-ei} "I will tell him". This is called mesoclisis. To read it, take the pronoun out of the middle: {dar-vos-ei} is {darei} + {vos}, "I will give you".
+In these two tenses, formal Portuguese does not attach the pronoun to the end of the verb. It goes before with a word that attracts it and, in Brazil, also after a subject, {eu lhe direi}; or it steps into the middle, between the infinitive and the ending: {dir-lhe-ei} "I will tell him". This is called mesoclisis. To read it, take the pronoun out of the middle: {dar-vos-ei} is {darei} + {vos}, "I will give you".
 
 ## Where it appears
 

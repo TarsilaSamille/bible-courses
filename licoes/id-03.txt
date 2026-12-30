@@ -63,7 +63,7 @@ r «Há dois dias» é {dua hari yang lalu}. | "Two days ago" is {dua hari yang 
 r Data: dia, mês, ano. | Date: day, month, year. | Fecha: día, mes, año.
 n O dia começa à tarde | The day begins in the evening | El día empieza por la tarde :: Em Gênesis 1, {petang} vem antes de {pagi}: o dia bíblico começa ao anoitecer. | In Genesis 1, {petang} comes before {pagi}: the biblical day begins at nightfall. | En Génesis 1, {petang} va antes de {pagi}: el día bíblico empieza al anochecer.
 x Jadilah petang dan jadilah pagi, itulah hari pertama. [GEN.1.5] :: Houve tarde e manhã, o primeiro dia. | There was evening and morning, the first day. | Fue la tarde y la mañana, el primer día.
-x Hari ini telah lahir bagimu Juruselamat [LUK.2.11] :: Hoje vos nasceu o Salvador. | Today a Savior has been born to you. | Hoy os ha nacido un Salvador.
+x Hari ini telah lahir bagimu Juruselamat [LUK.2.11] :: Hoje vos nasceu um Salvador. | Today a Savior has been born to you. | Hoy os ha nacido un Salvador.
 x Kami berdoa pukul tujuh pagi. :: Oramos às sete da manhã. | We pray at seven in the morning. | Oramos a las siete de la mañana.
 t Partes do dia | Parts of the day | Partes del día
 h Palavra | Word | Palabra || Horário | Time | Horario || Saudação | Greeting | Saludo
@@ -176,7 +176,7 @@ As de uso diário são {dan} «e», {atau} «ou», {tetapi} «mas», {karena} e 
 
 ## Embora
 
-{walaupun}, {meskipun} e {sekalipun} querem dizer «embora, ainda que». A segunda parte costuma trazer {tetapi} ou nada.
+{walaupun}, {meskipun} e {sekalipun} querem dizer «embora, ainda que». Na norma atual, a segunda parte vem sem {tetapi}, que ainda se ouve na fala e aparece na Bíblia.
 
 ## Tempo
 
@@ -195,7 +195,7 @@ The everyday ones are {dan} "and", {atau} "or", {tetapi} "but", {karena} and {se
 
 ## Although
 
-{walaupun}, {meskipun} and {sekalipun} mean "although, even though". The second part often has {tetapi} or nothing.
+{walaupun}, {meskipun} and {sekalipun} mean "although, even though". In current standard usage the second part has no {tetapi}, though you will still hear it in speech and find it in the Bible.
 
 ## Time
 
@@ -214,7 +214,7 @@ Las de uso diario son {dan} «y», {atau} «o», {tetapi} «pero», {karena} y {
 
 ## Aunque
 
-{walaupun}, {meskipun} y {sekalipun} quieren decir «aunque». La segunda parte suele llevar {tetapi} o nada.
+{walaupun}, {meskipun} y {sekalipun} quieren decir «aunque». En la norma actual la segunda parte va sin {tetapi}, que todavía se oye en el habla y aparece en la Biblia.
 
 ## Tiempo
 
@@ -246,7 +246,7 @@ h Função | Function | Función || Palavras | Words | Palabras || Sentido | Mea
 - condição | condition | condición || jika, kalau || se | if | si
 - concessão | concession | concesión || walaupun, meskipun || embora | although | aunque
 ? «Não o corpo, e sim o espírito»: «Bukan tubuh, ___ roh». | "Not the body but the spirit": "Bukan tubuh, ___ roh". | «No el cuerpo, sino el espíritu»: «Bukan tubuh, ___ roh». :: melainkan ;; karena ;; supaya :: A segunda parte corrige a negação da primeira, e isso é {melainkan}. | The second part corrects the denial in the first, and that is {melainkan}. | La segunda parte corrige la negación de la primera, y eso es {melainkan}.
-_ Complete: «Dia menangis ___ sahabatnya mati» («chorou porque o amigo morreu»). | Fill in: "Dia menangis ___ sahabatnya mati" ("he wept because his friend died"). | Completa: «Dia menangis ___ sahabatnya mati» («lloró porque su amigo murió»). :: karena :: Causa; começa com k (não é sebab). | Cause; it begins with k (not sebab). | Causa; empieza con k (no es sebab). :: {karena} dá o motivo. | {karena} gives the reason. | {karena} da el motivo.
+_ Complete: «Dia menangis ___ sahabatnya meninggal» («chorou porque o amigo morreu»). | Fill in: "Dia menangis ___ sahabatnya meninggal" ("he wept because his friend died"). | Completa: «Dia menangis ___ sahabatnya meninggal» («lloró porque su amigo murió»). :: karena :: Causa; começa com k (não é sebab). | Cause; it begins with k (not sebab). | Causa; empieza con k (no es sebab). :: {karena} dá o motivo. | {karena} gives the reason. | {karena} da el motivo.
 ? {sebelum makan} significa: | {sebelum makan} means: | {sebelum makan} significa: :: antes de comer | before eating | antes de comer ;; depois de comer | after eating | después de comer ;; até comer | until eating | hasta comer :: {sebelum} tem {belum} «ainda não» dentro: quando ainda não aconteceu. | {sebelum} contains {belum} "not yet": when it has not happened yet. | {sebelum} lleva dentro {belum} «todavía no»: cuando aún no ocurrió.
 & Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: walaupun = embora | although | aunque ;; jika = se | if | si ;; ketika = quando | when | cuando ;; atau = ou | or | o :: {jika} fala de condição; {ketika}, de tempo. | {jika} is about condition; {ketika}, about time. | {jika} habla de condición; {ketika}, de tiempo.
 
@@ -313,7 +313,7 @@ r {bahwa} depois de dizer, saber, ver, crer. | {bahwa} after say, know, see, bel
 r Pergunta indireta de sim ou não: {apakah}. | Indirect yes-or-no question: {apakah}. | Pregunta indirecta de sí o no: {apakah}.
 r O verbo citado não muda de tempo. | The reported verb does not change tense. | El verbo citado no cambia de tiempo.
 n Kata Yesus | Kata Yesus | Kata Yesus :: Nos Evangelhos a fala direta vem com {kata Yesus} «disse Jesus» ou {jawab Yesus} «respondeu Jesus», só com a raiz. | In the Gospels direct speech comes with {kata Yesus} "Jesus said" or {jawab Yesus} "Jesus answered", using just the root. | En los Evangelios el habla directa viene con {kata Yesus} «dijo Jesús» o {jawab Yesus} «respondió Jesús», solo con la raíz.
-x Kita tahu sekarang, bahwa Allah turut bekerja dalam segala sesuatu [ROM.8.28] :: Sabemos que Deus age em todas as coisas. | We know that God works in all things. | Sabemos que Dios obra en todas las cosas.
+x Kita tahu sekarang, bahwa Allah turut bekerja dalam segala sesuatu [ROM.8.28] :: Sabemos agora que Deus age em todas as coisas. | We know now that God works in all things. | Sabemos ahora que Dios obra en todas las cosas.
 x Allah melihat bahwa terang itu baik [GEN.1.4] :: Deus viu que a luz era boa. | God saw that the light was good. | Vio Dios que la luz era buena.
 x Dia bertanya siapa Yesus. :: Ele perguntou quem é Jesus. | He asked who Jesus is. | Preguntó quién es Jesús.
 t Do direto ao indireto | From direct to indirect | De directo a indirecto
@@ -434,7 +434,7 @@ O começo da Bíblia usa quase tudo o que o curso já mostrou.
 
 ## Versículos 4 e 5
 
-{dipisahkan-Nyalah} «separou ele»: passiva com {di-}, {-Nya} como autor e {-lah} de destaque. {menamai} «dar nome a» vem de {nama}, com {-i}. No fim, {hari pertama} «o primeiro dia».
+{dipisahkan-Nyalah} «ele separou»: passiva com {di-}, {-Nya} como autor e {-lah} de destaque. {menamai} «dar nome a» vem de {nama}, com {-i}. No fim, {hari pertama} «o primeiro dia».
 >
 <en
 The opening of the Bible uses almost everything the course has shown.
@@ -487,7 +487,7 @@ r {-Nya} depois de {di-} é o autor: «por ele». | {-Nya} after {di-} is the do
 r A narrativa bíblica muitas vezes põe o verbo na frente com {-lah}. | Bible narrative often puts the verb first with {-lah}. | La narración bíblica pone muchas veces el verbo delante con {-lah}.
 r {lalu} e {maka} encadeiam os fatos: «então». | {lalu} and {maka} chain events: "then". | {lalu} y {maka} encadenan los hechos: «entonces».
 n Jadilah | Jadilah | Jadilah :: A mesma palavra {jadilah} é «haja», em Gênesis, e «faça-se», no Pai-Nosso. | The same word {jadilah} is "let there be" in Genesis and "be done" in the Lord's Prayer. | La misma palabra {jadilah} es «sea, haya» en Génesis y «hágase» en el Padrenuestro.
-x Bumi belum berbentuk dan kosong [GEN.1.2] :: A terra era sem forma e vazia. | The earth was formless and empty. | La tierra estaba desordenada y vacía.
+x Bumi belum berbentuk dan kosong [GEN.1.2] :: A terra ainda estava sem forma e vazia. | The earth was still formless and empty. | La tierra todavía estaba sin forma y vacía.
 x Lalu terang itu jadi. [GEN.1.3] :: E houve luz. | And there was light. | Y hubo luz.
 x Dan Allah menamai terang itu siang [GEN.1.5] :: Deus chamou à luz dia. | God called the light day. | Llamó Dios a la luz día.
 t Verbos de Gênesis 1 | Verbs in Genesis 1 | Verbos de Génesis 1
@@ -574,7 +574,7 @@ h Forma | Form | Forma || Raiz | Root | Raíz || Sentido | Meaning | Sentido
 - menyegarkan || segar || renovar | refresh | renovar
 - menuntun || tuntun || conduzir | lead | conducir
 ? Qual é a raiz de {menuntun}? | What is the root of {menuntun}? | ¿Cuál es la raíz de {menuntun}? :: tuntun ;; nuntun ;; untun :: O t cai depois de {meN-}, então a raiz começa com t. | The t drops after {meN-}, so the root begins with t. | La t cae tras {meN-}, así que la raíz empieza con t.
-_ Complete: «Ia menyegarkan jiwa___» («ele renova a minha alma»). | Fill in: "Ia menyegarkan jiwa___" ("he refreshes my soul"). | Completa: «Ia menyegarkan jiwa___» («él renueva mi alma»). :: ku :: «Meu, minha». | "My". | «Mi». :: {-ku} se junta à palavra: {jiwaku}. | {-ku} joins the word: {jiwaku}. | {-ku} se une a la palabra: {jiwaku}.
+_ Complete com «minha alma», a partir de {jiwa}: «Ia menyegarkan ___» («ele renova a minha alma»). | Fill in "my soul", from {jiwa}: "Ia menyegarkan ___" ("he refreshes my soul"). | Completa con «mi alma», a partir de {jiwa}: «Ia menyegarkan ___» («él renueva mi alma»). :: jiwaku :: O dono se cola no fim da palavra. | The owner attaches to the end of the word. | El dueño se une al final de la palabra. :: {-ku} se junta à palavra: {jiwaku}. | {-ku} joins the word: {jiwaku}. | {-ku} se une a la palabra: {jiwaku}.
 ? O que muda no versículo 4? | What changes in verse 4? | ¿Qué cambia en el versículo 4? :: o salmista passa a falar com Deus | the psalmist starts speaking to God | el salmista pasa a hablar con Dios ;; Deus passa a falar | God starts speaking | Dios empieza a hablar ;; o salmista fala com o inimigo | the psalmist speaks to the enemy | el salmista habla con el enemigo :: {Ia} «ele» dá lugar a {Engkau} «tu». | {Ia} "he" gives way to {Engkau} "you". | {Ia} «él» deja paso a {Engkau} «tú».
 & Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: jiwaku = minha alma | my soul | mi alma ;; kepalaku = minha cabeça | my head | mi cabeza ;; tongkat-Mu = teu cajado | your staff | tu cayado ;; nama-Nya = o nome dele | his name | su nombre :: O fim da palavra diz de quem é. | The end of the word tells whose it is. | El final de la palabra dice de quién es.
 
@@ -718,7 +718,7 @@ El versículo 13 los cuenta: {iman, pengharapan dan kasih}. {iman} es «fe». {p
 >
 v kasih: amor (que se dá) | love (self-giving) | amor (que se da)
 v sabar: paciente | patient | paciente
-v cemburu: ter ciúme | jealous | celoso
+v cemburu: ciumento, com ciúme | jealous | celoso
 v sombong: orgulhoso | proud | orgulloso
 v diri: si mesmo | oneself | uno mismo
 v iman: fé | faith | fe

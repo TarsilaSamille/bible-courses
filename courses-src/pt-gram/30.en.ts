@@ -10,7 +10,7 @@ export default {
 
 ## The connector shows the value
 
-{porque} "because" shows cause; {se} "if", condition; {quando} "when", time; {para que} "so that", purpose; {ainda que} "even though", concession, that is, an obstacle that does not prevent. {tal… que} "such… that" and {tanto… que} "so much… that" show result.
+{porque} "because" shows cause; {se} "if", condition; {quando} "when", time; {para que} "so that", purpose; {ainda que} "even if, even though", concession, that is, an obstacle that does not prevent. {tal… que} "such… that" and {tanto… que} "so much… that" show result.
 
 ## John 3:16
 

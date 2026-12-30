@@ -474,7 +474,7 @@ Os pronomes são poucos e não mudam de forma. {我} (wǒ) serve para «eu» e p
 
 ## O plural
 
-Junta-se {们} (men): {我们} (wǒmen) «nós», {你们} (nǐmen) «vós, vocês», {他们} (tāmen) «eles». {们} (men) vai com pessoas, não com coisas, e não se usa junto de número: {两个人} (liǎng gè rén), sem {们} (men).
+Junta-se {们} (men): {我们} (wǒmen) «nós», {你们} (nǐmen) «vós, vocês», {他们} (tāmen) «eles». Depois de um nome, {们} (men) vai com pessoas, não com coisas, e não se usa junto de número: {两个人} (liǎng gè rén), sem {们} (men).
 
 ## Este e aquele
 
@@ -495,7 +495,7 @@ The pronouns are few and do not change form. {我} (wǒ) serves for "I" and for 
 
 ## The plural
 
-Add {们} (men): {我们} (wǒmen) "we", {你们} (nǐmen) "you" (several), {他们} (tāmen) "they". {们} (men) goes with people, not with things, and is not used together with a number: {两个人} (liǎng gè rén), without {们} (men).
+Add {们} (men): {我们} (wǒmen) "we", {你们} (nǐmen) "you" (several), {他们} (tāmen) "they". After a noun {们} (men) goes with people, not with things, and it is not used together with a number: {两个人} (liǎng gè rén), without {们} (men).
 
 ## This and that
 
@@ -516,7 +516,7 @@ Los pronombres son pocos y no cambian de forma. {我} (wǒ) sirve para «yo» y 
 
 ## El plural
 
-Se añade {们} (men): {我们} (wǒmen) «nosotros», {你们} (nǐmen) «vosotros, ustedes», {他们} (tāmen) «ellos». {们} (men) va con personas, no con cosas, y no se usa junto a un número: {两个人} (liǎng gè rén), sin {们} (men).
+Se añade {们} (men): {我们} (wǒmen) «nosotros», {你们} (nǐmen) «vosotros, ustedes», {他们} (tāmen) «ellos». Después de un nombre, {们} (men) va con personas, no con cosas, y no se usa junto a un número: {两个人} (liǎng gè rén), sin {们} (men).
 
 ## Este y aquel
 
@@ -662,7 +662,7 @@ A ordem básica é a mesma do português: {神爱世人} (Shén ài shìrén) «
 
 ## Tempo e lugar antes do verbo
 
-Quando e onde a ação acontece vêm antes do verbo: {我今天在家看书} (wǒ jīntiān zài jiā kàn shū) «hoje eu leio em casa». A palavra de tempo pode ficar antes ou depois do sujeito: {今天我…} (jīntiān wǒ …) ou {我今天…} (wǒ jīntiān …). Em português essas palavras costumam ir para o fim; em chinês, não.
+Quando e onde a ação acontece vêm antes do verbo: {我今天在家看书} (wǒ jīntiān zài jiā kàn shū) «hoje eu leio em casa». A palavra de tempo pode ficar antes ou depois do sujeito: {今天我…} (jīntiān wǒ …) ou {我今天…} (wǒ jīntiān …). Em português essas palavras vão muitas vezes para o fim; em chinês, não.
 
 Em João 3.2, Nicodemos {夜里来见耶稣} (yèlǐ lái jiàn Yēsū): «de noite», «vem ver», «Jesus».
 

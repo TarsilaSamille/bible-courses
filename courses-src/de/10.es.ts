@@ -14,7 +14,7 @@ Es quien actúa o de quien se habla: {Der Hirte sucht das Schaf} «el pastor bus
 
 ## El nombre tras sein
 
-Con {sein} «ser», los dos lados son la misma persona o cosa, y los dos quedan en nominativo: {Er ist der Vater} «él es el padre», nunca {den}. Lo mismo pasa con {werden} «llegar a ser» y {heißen} «llamarse»: {Er wird ein König} «él llega a ser rey».
+Con {sein} «ser», los dos lados son la misma persona o cosa, y los dos quedan en nominativo: {Er ist der Vater} «él es el padre», nunca {den}. Lo mismo pasa con {werden} «llegar a ser» y {heißen} «llamarse»: {Er wird ein guter König} «él llega a ser un buen rey».
 
 ## El presente de sein
 

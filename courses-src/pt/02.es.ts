@@ -22,7 +22,7 @@ Se reparten el trabajo casi como en español. {ser} dice lo que alguien es: {Deu
 
 ## El acento que muestra el plural
 
-{ele tem}, {eles têm}; {ele vem}, {eles vêm}. En Brasil suenan casi igual, y la escritura marca el plural con acento circunflejo.
+{ele tem}, {eles têm}; {ele vem}, {eles vêm}. En Brasil suenan, en general, igual, y solo la escritura marca el plural con acento circunflejo.
 
 ## El pronombre puede faltar
 
@@ -40,7 +40,7 @@ El final ya muestra la persona: {sou} «soy», {tens} «tienes», {fazemos} «ha
     V('fé', 'fé', 'fe'),
   ],
   rules: [
-    { n: '1', text: T('{ser} para lo que se es; {estar} para lugar y estado.') },
+    { n: '1', text: T('{ser} para lo que se es; {estar} para el estado y para el lugar en que alguien se halla en ese momento.') },
     { n: '2', text: T('{você} pide la forma de {ele}; {vocês}, la de {eles}.') },
     { n: '3', text: T('{tem}, {vem} en singular; {têm}, {vêm} en plural.') },
   ],

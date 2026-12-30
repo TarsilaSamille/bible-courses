@@ -10,7 +10,7 @@ export default {
 
 ## Versículo 1
 
-{יְהוָה רֹעִי} (Adonai roʿi) «el Señor es mi pastor»: {רֹעֶה} (roʿe) «pastor» con el sufijo {־ִי} «mi», y ningún verbo «ser». {לֹא אֶחְסָר} (lo eḥsar) es el yiqtol de «yo»: «no tendré falta».
+{יְהוָה רֹעִי} (Adonai roʿi) «el Señor es mi pastor»: {רֹעֶה} (roʿe) «pastor» con el sufijo {־ִי} «mi», y ningún verbo «ser». {לֹא אֶחְסָר} (lo eḥsar) es el yiqtol de «yo»: «no careceré de nada».
 
 ## Versículo 2
 
@@ -39,7 +39,7 @@ export default {
     { label: T('Alma o vida'), text: T('{נֶפֶשׁ} (nefesh) es la persona viva entera, su aliento y su vida. «Restaura mi alma» quiere decir que él devuelve la vida y las fuerzas.') },
   ],
   examples: [
-    { text: 'יְהוָה רֹעִי לֹא אֶחְסָר', translit: 'Adonai roʿi lo eḥsar', gloss: T('El Señor es mi pastor; no tendré falta.') },
+    { text: 'יְהוָה רֹעִי לֹא אֶחְסָר', translit: 'Adonai roʿi lo eḥsar', gloss: T('El Señor es mi pastor; no careceré de nada.') },
     { text: 'בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי עַל־מֵי מְנֻחוֹת יְנַהֲלֵנִי', translit: 'binot deshe yarbitseni ʿal me menuḥot yenahaleni', gloss: T('En pastos de hierba verde me hace recostar; junto a aguas de descanso me conduce.') },
     { text: 'נַפְשִׁי יְשׁוֹבֵב יַנְחֵנִי בְמַעְגְּלֵי־צֶדֶק לְמַעַן שְׁמוֹ', translit: 'nafshi yeshovev yanḥeni vemaʿgele tsedeq lemaʿan shemo', gloss: T('Restaura mi vida; me guía por sendas de justicia, por causa de su nombre.') },
   ],

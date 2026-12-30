@@ -6,7 +6,7 @@ export default {
   subtitle: T('qui, que, dont, où'),
   section: T('Los pronombres'),
   bibleRef: ['JHN.4.14', 'JHN.1.15', 'LUK.15.13', 'JHN.15.3'],
-  body: C(`El relativo une dos frases y evita repetir el nombre. La elección depende de su papel en la segunda frase, no de que sea persona o cosa.
+  body: C(`El relativo une dos frases y evita repetir el nombre. La elección entre {qui} y {que} depende de su papel en la segunda frase, no de que sea persona o cosa.
 
 ## qui y que
 
@@ -59,7 +59,7 @@ Persona: preposición + {qui}: {l’ami avec qui je parle}. Cosa: {lequel}, {laq
   ],
   exercise: { kind: 'choose', prompt: T('Completa: «l’homme ___ parle» («el hombre que habla»).'), options: [T('qui'), T('que'), T('dont')], answer: 0, explanation: T('El verbo viene enseguida, sin otro sujeto: el relativo es el sujeto.') },
   exercises: [
-    { kind: 'fill', prompt: T('Completa: «le jour ___ il viendra» («el día en que él vendrá»).'), answer: 'où', hint: T('Es la misma palabra que se usa para lugar.'), explanation: T('Para tiempo también se usa {où}, con acento. {ou} sin acento es «o».') },
+    { kind: 'fill', prompt: T('Completa: «le jour ___ il viendra» («el día en que él venga»).'), answer: 'où', hint: T('Es la misma palabra que se usa para lugar.'), explanation: T('Para tiempo también se usa {où}, con acento. {ou} sin acento es «o».') },
     { kind: 'choose', prompt: T('«El hombre de quien hablo» es:'), options: [T('l’homme dont je parle'), T('l’homme que je parle'), T('l’homme où je parle')], answer: 0, explanation: T('Se dice {parler de quelqu’un}, y {dont} contiene ese {de}.') },
     { kind: 'match', prompt: T('Une el relativo con su papel.'), pairs: [{ a: 'qui', b: T('sujeto') }, { a: 'que', b: T('objeto directo') }, { a: 'dont', b: T('complemento con {de}') }, { a: 'où', b: T('lugar o tiempo') }], answer: [0, 1, 2, 3], explanation: T('Pregunta qué hace el relativo en la segunda frase, y la forma aparece.') },
   ],

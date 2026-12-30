@@ -56,7 +56,7 @@ Some link with {à}: {commencer à lire} "begin to read", {apprendre à}, {aider
     { text: 'il commença à se trouver dans le besoin', gloss: T('He began to be in need.') },
   ],
   tables: [
-    { caption: T('The verb and what follows it'), head: [T('Verb'), T('Followed by'), T('Example')], rows: [['penser', 'à', 'je pense à Marie'], ['parler', 'à, de', 'je parle à Marie de Pierre'], ['croire', 'en', 'je crois en Dieu'], ['écouter', T('nothing'), 'j’écoute la parole'], ['commencer', 'à + infinitif', 'je commence à lire'], ['essayer', 'de + infinitif', 'j’essaie de lire']] },
+    { caption: T('The verb and what follows it'), head: [T('Verb'), T('Followed by'), T('Example')], rows: [['penser', 'à', 'je pense à Marie'], ['parler', 'à, de', 'je parle à Marie de Pierre'], ['croire', 'en', 'je crois en Dieu'], ['écouter', T('nothing'), 'j’écoute la parole'], ['commencer', T('à + infinitive'), 'je commence à lire'], ['essayer', T('de + infinitive'), 'j’essaie de lire']] },
   ],
   exercise: { kind: 'choose', prompt: T('"I am waiting for Paul" is:'), options: [T('J’attends Paul'), T('J’attends à Paul'), T('J’attends pour Paul')], answer: 0, explanation: T('{attendre} takes a direct object: there is no preposition.') },
   exercises: [

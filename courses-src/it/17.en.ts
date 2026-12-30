@@ -26,7 +26,7 @@ They serve both genders: {il pianista}, {la pianista}. In the plural they part: 
 
 ## Endings that help
 
-{-zione} and {-tà} are always feminine: {la benedizione} "the blessing", {la verità}. {-ore} is usually masculine: {il Signore} "the Lord", {l’amore}.`),
+{-zione} and {-tà} are feminine: {la benedizione} "the blessing", {la verità}. {-ore} is usually masculine: {il Signore} "the Lord", {l’amore}.`),
   vocab: [
     V('profeta', 'profeta', 'prophet'),
     V('mano', 'mano', 'hand'),

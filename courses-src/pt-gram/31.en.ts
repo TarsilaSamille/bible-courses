@@ -36,7 +36,7 @@ There are three clauses. {levantou-se grande temporal de vento} "a great windsto
   ],
   rules: [
     { n: '1', text: T('First count the verbs; a verb phrase counts as one.') },
-    { n: '2', text: T('Reduced clause: no connector, with an infinitive, gerund or participle.') },
+    { n: '2', text: T('Reduced clause: no conjunction or relative pronoun, with an infinitive, gerund or participle.') },
     { n: '3', text: T('Classify each clause by its relation to the others.') },
   ],
   notes: [

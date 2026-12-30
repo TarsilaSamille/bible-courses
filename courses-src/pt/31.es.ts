@@ -55,7 +55,7 @@ export default {
     { text: 'quem é este que até o vento e o mar lhe obedecem?', gloss: T('¿Quién es este, que hasta el viento y el mar le obedecen?') },
   ],
   tables: [
-    { caption: T('Las formas del pasaje'), head: [T('Versículo'), T('Forma'), T('Qué es')], rows: [['35', 'Passemos', T('invitación a «nosotros»')], ['37', 'subiam', T('imperfecto, escenario')], ['38', 'dormindo', T('gerundio, en curso')], ['38', 'pereçamos', T('subjuntivo, «nosotros»')], ['39', 'Cala-te', T('orden a tu')], ['40', 'sois', T('presente, vós')]] },
+    { caption: T('Las formas del pasaje'), head: [T('Versículo'), T('Forma'), T('Qué es')], rows: [['35', 'Passemos', T('invitación a «nosotros»')], ['37', 'subiam', T('imperfecto, escenario')], ['38', 'dormindo', T('gerundio, en curso')], ['38', 'pereçamos', T('subjuntivo, «nosotros»')], ['39', 'Cala-te', T('orden a {tu}')], ['40', 'sois', T('presente, {vós}')]] },
   ],
   exercise: { kind: 'choose', prompt: T('¿A quién dice Jesús {Cala-te}?'), options: [T('a los discípulos'), T('al mar'), T('a la multitud')], answer: 1, explanation: T('El versículo dice {disse ao mar}, y {te} es singular.') },
   exercises: [

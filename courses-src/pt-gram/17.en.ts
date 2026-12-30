@@ -14,7 +14,7 @@ export default {
 
 ## Verse 2
 
-{guia-me mansamente a águas tranquilas} "he gently leads me to quiet waters": the subject is understood, he, the LORD. The clause before it, {Deitar-me faz} "he makes me lie down", is a special construction with an infinitive and is left out of this analysis. {me} is the direct object. {mansamente} is an adverbial of manner, and {a águas tranquilas} of place.
+{Deitar-me faz} "he makes me lie down" is a special construction with an infinitive and is left out of this analysis. In {guia-me mansamente a águas tranquilas} "he gently leads me to quiet waters", the subject is understood: he, the LORD. {me} is the direct object. {mansamente} is an adverbial of manner, and {a águas tranquilas} of place.
 
 ## Verse 3
 

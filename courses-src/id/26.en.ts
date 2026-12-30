@@ -43,7 +43,7 @@ export default {
     { label: T('Jadilah'), text: T('The same word {jadilah} is "let there be" in Genesis and "be done" in the Lord\'s Prayer.') },
   ],
   examples: [
-    { text: 'Bumi belum berbentuk dan kosong', gloss: T('The earth was formless and empty.') },
+    { text: 'Bumi belum berbentuk dan kosong', gloss: T('The earth was still formless and empty.') },
     { text: 'Lalu terang itu jadi.', gloss: T('And there was light.') },
     { text: 'Dan Allah menamai terang itu siang', gloss: T('God called the light day.') },
   ],

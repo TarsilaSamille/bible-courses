@@ -55,7 +55,7 @@ export default {
     { text: 'quem é este que até o vento e o mar lhe obedecem?', gloss: T('Que homem é esse, se o próprio mar cumpre sua ordem?') },
   ],
   tables: [
-    { caption: T('As formas do trecho'), head: [T('Versículo'), T('Forma'), T('O que é')], rows: [['35', 'Passemos', T('convite a «nós»')], ['37', 'subiam', T('imperfeito, cenário')], ['38', 'dormindo', T('gerúndio, em curso')], ['38', 'pereçamos', T('subjuntivo, «nós»')], ['39', 'Cala-te', T('ordem a tu')], ['40', 'sois', T('presente, vós')]] },
+    { caption: T('As formas do trecho'), head: [T('Versículo'), T('Forma'), T('O que é')], rows: [['35', 'Passemos', T('convite a «nós»')], ['37', 'subiam', T('imperfeito, cenário')], ['38', 'dormindo', T('gerúndio, em curso')], ['38', 'pereçamos', T('subjuntivo, «nós»')], ['39', 'Cala-te', T('ordem a {tu}')], ['40', 'sois', T('presente, {vós}')]] },
   ],
   exercise: { kind: 'choose', prompt: T('A quem Jesus diz {Cala-te}?'), options: [T('aos discípulos'), T('ao mar'), T('à multidão')], answer: 1, explanation: T('O versículo diz {disse ao mar}, e {te} é singular.') },
   exercises: [

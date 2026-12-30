@@ -43,7 +43,7 @@ Se dice primero el todo y después la parte: {十分之一} (shí fēn zhī yī)
     { n: '3', text: T('Fracción: todo + {分之} (fēn zhī) + parte.') },
   ],
   notes: [
-    { label: T('Muchos sin cuenta'), text: T('{万} (wàn) también quiere decir «todo tipo de»: en Juan 1:3, {万物} (wànwù) es «todas las cosas», y {万民} (wànmín) es «todos los pueblos».') },
+    { label: T('Incontables'), text: T('{万} (wàn) también quiere decir «todo tipo de»: en Juan 1:3, {万物} (wànwù) es «todas las cosas», y {万民} (wànmín) es «todos los pueblos».') },
   ],
   examples: [
     { text: '亚当共活了九百三十岁就死了。', translit: 'Yàdāng gòng huó le jiǔbǎi sānshí suì jiù sǐ le.', gloss: T('Adán vivió en total novecientos treinta años y murió.') },

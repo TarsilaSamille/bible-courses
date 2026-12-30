@@ -5,7 +5,7 @@ export default {
   title: T('Where the adverb goes'),
   subtitle: T('parla lentamente; ho già mangiato'),
   section: T('The adverb'),
-  bibleRef: ['JHN.11.26', 'PHP.4.4'],
+  bibleRef: ['JHN.14.1', 'PHP.4.4'],
   body: C(`The place of the adverb depends on its type.
 
 ## Manner: after the verb

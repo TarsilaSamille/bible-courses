@@ -14,7 +14,7 @@ export default {
 
 ## Versículo 2
 
-{guia-me mansamente a águas tranquilas} «me guía mansamente a aguas tranquilas»: el sujeto es oculto, él, el SEÑOR. La oración anterior, {Deitar-me faz} «me hace acostar», es una construcción especial con infinitivo y queda fuera de este análisis. {me} es objeto directo. {mansamente} es adjunto adverbial de modo, y {a águas tranquilas}, de lugar.
+{Deitar-me faz} «me hace acostar» es una construcción especial con infinitivo y queda fuera de este análisis. En {guia-me mansamente a águas tranquilas} «me guía mansamente a aguas tranquilas», el sujeto es oculto: él, el SEÑOR. {me} es objeto directo. {mansamente} es adjunto adverbial de modo, y {a águas tranquilas}, de lugar.
 
 ## Versículo 3
 

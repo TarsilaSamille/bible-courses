@@ -18,7 +18,7 @@ Es la forma en {です} (desu) y {ます} (masu): {言います} (iimasu). Muest
 
 ## Respetuoso
 
-Honra a la persona de quien se habla. Algunos verbos tienen una palabra propia: {おっしゃる} (ossharu) «decir», {いらっしゃる} (irassharu) «ir, venir, estar», {くださる} (kudasaru) «dar».
+Honra a la persona de quien se habla. Algunos verbos tienen una palabra propia: {おっしゃる} (ossharu) «decir», {いらっしゃる} (irassharu) «ir, venir, estar», {くださる} (kudasaru) «darme, darnos».
 
 Otro camino es una terminación: {言われる} (iwareru), {来られる} (korareru).
 
@@ -32,7 +32,7 @@ Muchas traducciones honran a Dios y a Jesús con el verbo. En Juan 14, Jesús {�
   vocab: [
     V('おっしゃる', 'おっしゃる', 'ossharu, decir (respetuoso)'),
     V('いらっしゃる', 'いらっしゃる', 'irassharu, ir, venir, estar (respetuoso)'),
-    V('くださる', 'くださる', 'kudasaru, dar (respetuoso)'),
+    V('くださる', 'くださる', 'kudasaru, darme, darnos (respetuoso)'),
     V('言われた', '言う', 'iwareta, dijo (con honra)'),
     V('名前', '名前', 'namae, nombre'),
     V('名', '名', 'na, nombre (literario)'),

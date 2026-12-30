@@ -309,7 +309,7 @@ _ Ponha {φωνή} no acusativo: «τὴν ___». | Put {φωνή} in the accusa
 # Nomes em -ος e -ον: a segunda declinação | Nouns in -ος and -ον: the second declension | Nombres en -ος y -ον: la segunda declinación
 ~ λόγος, ἔργον
 @ nome
-% MRK.2.28, MRK.4.4, GEN.1.1, JHN.6.35
+% MRK.2.28, MRK.4.4, GEN.1.1, JHN.6.48
 <pt
 A segunda declinação tem dois modelos: nomes em {-ος}, quase todos masculinos, e nomes em {-ον}, neutros.
 
@@ -319,7 +319,7 @@ A segunda declinação tem dois modelos: nomes em {-ος}, quase todos masculino
 
 ## O neutro
 
-{ἔργον} (ergon) «obra» só difere do masculino nos casos retos (nominativo, vocativo e acusativo). O nominativo e o acusativo são iguais: {ἔργον} no singular, {ἔργα} (erga) no plural.
+{ἔργον} (ergon) «obra» só difere do masculino no nominativo, no acusativo e no vocativo, que você verá abaixo. No neutro, o nominativo e o acusativo são iguais: {ἔργον} no singular, {ἔργα} (erga) no plural.
 
 ## Neutro plural com verbo no singular
 
@@ -342,7 +342,7 @@ The second declension has two patterns: nouns in {-ος}, nearly all masculine, 
 
 ## The neuter
 
-{ἔργον} (ergon) "work" differs from the masculine in only two cases. Nominative and accusative are the same: {ἔργον} in the singular, {ἔργα} (erga) in the plural.
+{ἔργον} (ergon) "work" differs from the masculine only in the nominative, the accusative and the vocative, which you will see below. In the neuter, nominative and accusative are the same: {ἔργον} in the singular, {ἔργα} (erga) in the plural.
 
 ## Neuter plural with a singular verb
 
@@ -365,7 +365,7 @@ La segunda declinación tiene dos modelos: nombres en {-ος}, casi todos mascul
 
 ## El neutro
 
-{ἔργον} (ergon) «obra» solo difiere del masculino en dos casos. El nominativo y el acusativo son iguales: {ἔργον} en singular, {ἔργα} (erga) en plural.
+{ἔργον} (ergon) «obra» solo difiere del masculino en el nominativo, el acusativo y el vocativo, que verás más abajo. En el neutro, el nominativo y el acusativo son iguales: {ἔργον} en singular, {ἔργα} (erga) en plural.
 
 ## Neutro plural con verbo en singular
 
@@ -499,7 +499,7 @@ h Caso | Case | Caso || Masculino | Masculine | Masculino || Feminino | Feminine
 - genitivo plural | genitive plural | genitivo plural || ἀγαθῶν || ἀγαθῶν || ἀγαθῶν
 - dativo plural | dative plural | dativo plural || ἀγαθοῖς || ἀγαθαῖς || ἀγαθοῖς
 - acusativo plural | accusative plural | acusativo plural || ἀγαθούς || ἀγαθάς || ἀγαθά
-? O que quer dizer {ὁ νόμος ἅγιος}? | What does {ὁ νόμος ἅγιος} mean? | ¿Qué quiere decir {ὁ νόμος ἅγιος}? :: A lei é santa. | The law is holy. | La ley es santa. ;; a lei do santo | the law of the holy one | la ley del santo ;; a santa lei | the holy law | la santa ley :: O adjetivo está fora do artigo, então a frase afirma algo, com «é» subentendido. | The adjective is outside the article, so the phrase states something, with "is" understood. | El adjetivo está fuera del artículo, así que la frase afirma algo, con «es» sobrentendido.
+? O que quer dizer {ὁ νόμος ἅγιος}? | What does {ὁ νόμος ἅγιος} mean? | ¿Qué quiere decir {ὁ νόμος ἅγιος}? :: a lei é santa | the law is holy | la ley es santa ;; a lei do santo | the law of the holy one | la ley del santo ;; a santa lei | the holy law | la santa ley :: O adjetivo está fora do artigo, então a frase afirma algo, com «é» subentendido. | The adjective is outside the article, so the phrase states something, with "is" understood. | El adjetivo está fuera del artículo, así que la frase afirma algo, con «es» sobrentendido.
 _ Use {ἅγιος} na forma certa: «ἡ ἐντολὴ ἡ ___» («o mandamento santo»). | Use {ἅγιος} in the right form: "ἡ ἐντολὴ ἡ ___" ("the holy commandment"). | Usa {ἅγιος} en la forma correcta: «ἡ ἐντολὴ ἡ ___» («el mandamiento santo»). :: ἁγία :: {ἐντολή} é feminino, e o adjetivo tem {ι} antes do final. | {ἐντολή} is feminine, and the adjective has {ι} before the ending. | {ἐντολή} es femenino, y el adjetivo tiene {ι} antes del final. :: Nominativo feminino singular; depois de {ι} o final é {-α}, não {-η}. | Feminine nominative singular; after {ι} the ending is {-α}, not {-η}. | Nominativo femenino singular; tras {ι} el final es {-α}, no {-η}.
 ? Como se diz «o bom pastor»? | How do you say "the good shepherd"? | ¿Cómo se dice «el buen pastor»? :: ὁ ποιμὴν ὁ καλός ;; ὁ ποιμὴν καλός ;; ὁ ποιμὴν ἡ καλή :: O artigo repetido liga o adjetivo ao nome. Sem ele a frase diz «o pastor é bom». | The repeated article ties the adjective to the noun. Without it the phrase says "the shepherd is good". | El artículo repetido une el adjetivo al nombre. Sin él la frase dice «el pastor es bueno».
 & Ligue o nome ao adjetivo que concorda. | Match the noun with the adjective that agrees. | Une el nombre con el adjetivo que concuerda. :: ὁ λόγος = ἀγαθός ;; τὴν ζωήν = ἀγαθήν ;; τὰ ἔργα = ἀγαθά ;; τοῖς λόγοις = ἀγαθοῖς :: Gênero, número e caso são os mesmos nos dois membros de cada par. | Gender, number and case are the same on both sides of each pair. | Género, número y caso son los mismos en los dos lados de cada par.
@@ -936,7 +936,7 @@ O presente pede a ação como processo ou hábito; o aoristo a pede como um todo
 
 ## A terceira pessoa
 
-O grego também manda em «ele»: {ἀκουέτω} (akouetō) «que ele ouça», {λυσάτω} (lysatō) «que ele solte».
+O grego também dá ordens na terceira pessoa: {ἀκουέτω} (akouetō) «que ele ouça», {λυσάτω} (lysatō) «que ele solte».
 
 ## Proibir
 
@@ -959,7 +959,7 @@ The present asks for the action as a process or habit; the aorist asks for it as
 
 ## The third person
 
-Greek can also command "him": {ἀκουέτω} (akouetō) "let him hear", {λυσάτω} (lysatō) "let him loose".
+Greek also gives commands in the third person: {ἀκουέτω} (akouetō) "let him hear", {λυσάτω} (lysatō) "let him loose".
 
 ## Forbidding
 
@@ -982,7 +982,7 @@ El presente pide la acción como proceso o hábito; el aoristo la pide como un t
 
 ## La tercera persona
 
-El griego también manda a «él»: {ἀκουέτω} (akouetō) «que oiga», {λυσάτω} (lysatō) «que suelte».
+El griego también da órdenes en tercera persona: {ἀκουέτω} (akouetō) «que oiga», {λυσάτω} (lysatō) «que suelte».
 
 ## Prohibir
 

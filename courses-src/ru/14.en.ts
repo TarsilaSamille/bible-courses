@@ -53,7 +53,7 @@ To say on which day something happens, Russian uses {в} with the accusative: {�
   ],
   exercise: { kind: 'choose', prompt: T('"To serve two kings" is:'), options: [T('служить двух царей'), T('служить два царя'), T('служить двум царям')], answer: 2, explanation: T('{служить} takes the dative, and number and noun go together: {двум царям}.') },
   exercises: [
-    { kind: 'fill', prompt: T('Put {пять} in the genitive: "без ___ дней" ("without five days").'), answer: 'пяти', hint: T('It declines like {жизнь}.'), explanation: T('{пять} changes {-ь} to {-и}, like {жизни}.') },
+    { kind: 'fill', prompt: T('Put {пять} in the genitive: "до ___ дней" ("up to five days").'), answer: 'пяти', hint: T('It declines like {жизнь}.'), explanation: T('{пять} changes {-ь} to {-и}, like {жизни}.') },
     { kind: 'choose', prompt: T('What does {в третий день} mean?'), options: [T('for three days'), T('three times a day'), T('on the third day')], answer: 2, explanation: T('{третий} is an ordinal, and {в} with the accusative marks the day.') },
     { kind: 'match', prompt: T('Match the number with its ordinal.'), pairs: [{ a: 'один', b: 'первый' }, { a: 'два', b: 'второй' }, { a: 'три', b: 'третий' }, { a: 'пять', b: 'пятый' }], answer: [0, 1, 2, 3], explanation: T('The first two have a different root; the others resemble the number.') },
   ],

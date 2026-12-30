@@ -10,7 +10,7 @@ export default {
 
 ## Adjetivos cortos: -er, -est
 
-{old}, {older}, {the oldest} «viejo, más viejo, el más viejo». «Que» es {than}: {he is older than I am}. Una vocal + una consonante al final se doblan: {big}, {bigger}. Consonante + {y} pasa a {i}: {happy}, {happier}, {the happiest}.
+{old}, {older}, {the oldest} «viejo, más viejo, el más viejo». «Que» es {than}: {he is older than I am}. Si termina en una vocal + una consonante, la consonante se dobla: {big}, {bigger}. Consonante + {y} pasa a {i}: {happy}, {happier}, {the happiest}.
 
 ## Adjetivos largos: more, most
 

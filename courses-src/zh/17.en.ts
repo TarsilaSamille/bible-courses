@@ -26,7 +26,7 @@ A {比} (bǐ) B + adjective: {约翰比彼得快} (Yuēhàn bǐ Bǐdé kuài) "J
 
 ## Degrees
 
-From weak to strong: {高} (gāo) in a comparison, {很高} (hěn gāo) "high", {更高} (gèng gāo) "higher", {最高} (zuì gāo) "the highest".`),
+From weak to strong: {很高} (hěn gāo) "high", {更高} (gèng gāo) "even higher", {最高} (zuì gāo) "the highest".`),
   vocab: [
     V('比', '比', 'than (comparison) (bǐ)'),
     V('更', '更', 'even more (gèng)'),

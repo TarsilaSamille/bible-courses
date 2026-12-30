@@ -18,10 +18,10 @@ El yiqtol habla de lo que aún no está completo: el futuro, lo que se suele hac
 
 ## Los verbos más usados
 
-Varios de los verbos más comunes pierden o cambian una letra en el yiqtol. {הָלַךְ} (halakh) «ir» hace {יֵלֵךְ} (yelekh). {נָתַן} (natan) «dar» hace {יִתֵּן} (yitten). {אָמַר} (amar) «decir» hace {יֹאמַר} (yomar). {הָיָה} (haya) «ser» hace {יִהְיֶה} (yihye). Como son muy frecuentes, vale la pena memorizarlos.`),
+Varios de los verbos más comunes pierden una letra o cambian de vocal en el yiqtol. {הָלַךְ} (halakh) «ir» hace {יֵלֵךְ} (yelekh). {נָתַן} (natan) «dar» hace {יִתֵּן} (yitten). {אָמַר} (amar) «decir» hace {יֹאמַר} (yomar). {הָיָה} (haya) «ser» hace {יִהְיֶה} (yihye). Como son muy frecuentes, vale la pena memorizarlos.`),
   vocab: [
     V('הָלַךְ', 'הָלַךְ', 'ir, andar'),
-    V('בָּא', 'בָּא', 'venir, entrar'),
+    V('בָּא', 'בּוֹא', 'venir, entrar'),
     V('נָתַן', 'נָתַן', 'dar'),
     V('אָכַל', 'אָכַל', 'comer'),
     V('רָאָה', 'רָאָה', 'ver'),

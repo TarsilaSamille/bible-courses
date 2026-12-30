@@ -155,7 +155,7 @@ h Indonésio | Indonesian | Indonesio || Sentido | Meaning | Sentido
 - rumah besar itu || aquela casa grande | that big house | aquella casa grande
 ? Como se diz «este livro»? | How do you say "this book"? | ¿Cómo se dice «este libro»? :: buku ini ;; ini buku ;; buku adalah ini :: O demonstrativo vem depois do nome. {ini buku} é uma frase: «isto é um livro». | The demonstrative follows the noun. {ini buku} is a sentence: "this is a book". | El demostrativo va después del nombre. {ini buku} es una frase: «esto es un libro».
 _ Complete: «Allah ___ langit dan bumi» («Deus criou os céus e a terra»). | Fill in: "Allah ___ langit dan bumi" ("God created the heavens and the earth"). | Completa: «Allah ___ langit dan bumi» («Dios creó los cielos y la tierra»). :: menciptakan :: É o verbo de Gênesis 1:1. | It is the verb of Genesis 1:1. | Es el verbo de Génesis 1:1. :: O verbo fica entre o sujeito e o objeto, e não tem marca de passado. | The verb stands between subject and object and has no past marking. | El verbo va entre el sujeto y el objeto y no lleva marca de pasado.
-? Qual frase dispensa {adalah}? | Which sentence does not take {adalah}? | ¿Qué frase no lleva {adalah}? :: «A casa é grande» | "The house is big" | «La casa es grande» ;; «Jesus é o Senhor» | "Jesus is the Lord" | «Jesús es el Señor» ;; «Davi é rei» | "David is a king" | «David es rey» :: «Grande» é adjetivo: {rumah itu besar}. {adalah} só liga nome com nome. | "Big" is an adjective: {rumah itu besar}. {adalah} only links noun to noun. | «Grande» es adjetivo: {rumah itu besar}. {adalah} solo une nombre con nombre.
+? Qual frase não leva {adalah}? | Which sentence does not take {adalah}? | ¿Qué frase no lleva {adalah}? :: «A casa é grande» | "The house is big" | «La casa es grande» ;; «Jesus é o Senhor» | "Jesus is the Lord" | «Jesús es el Señor» ;; «Davi é rei» | "David is a king" | «David es rey» :: «Grande» é adjetivo: {rumah itu besar}. {adalah} só liga nome com nome. | "Big" is an adjective: {rumah itu besar}. {adalah} only links noun to noun. | «Grande» es adjetivo: {rumah itu besar}. {adalah} solo une nombre con nombre.
 & Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: langit = céu | sky | cielo ;; bumi = terra | earth | tierra ;; terang = luz | light | luz ;; rumah = casa | house | casa :: As três primeiras aparecem em Gênesis 1. | The first three appear in Genesis 1. | Las tres primeras aparecen en Génesis 1.
 
 # Verbos do dia a dia | Everyday verbs | Verbos de cada día
@@ -235,7 +235,7 @@ h Palavra | Word | Palabra || Exemplo | Example | Ejemplo || Sentido | Meaning |
 - harus || saya harus pergi || tenho de ir | I must go | tengo que ir
 ? «Dia makan kemarin» significa: | "Dia makan kemarin" means: | «Dia makan kemarin» significa: :: ele comeu ontem | he ate yesterday | él comió ayer ;; ele come agora | he is eating now | él come ahora ;; ele vai comer amanhã | he will eat tomorrow | él comerá mañana :: O passado vem de {kemarin}; o verbo {makan} não muda. | The past comes from {kemarin}; the verb {makan} does not change. | El pasado viene de {kemarin}; el verbo {makan} no cambia.
 _ Complete com «dever»: «Kamu ___ pergi» («você tem de ir»). | Fill in "must": "Kamu ___ pergi" ("you must go"). | Completa con «deber»: «Kamu ___ pergi» («tienes que ir»). :: harus :: Vem antes do verbo principal. | It goes before the main verb. | Va antes del verbo principal. :: {harus} vem direto antes de {pergi}, sem outra palavra. | {harus} goes right before {pergi}, with no other word. | {harus} va directamente antes de {pergi}, sin otra palabra.
-? O que {-lah} faz em {Tenanglah!}? | What does {-lah} do in {Tenanglah!}? | ¿Qué hace {-lah} en {Tenanglah!}? :: reforça a ordem | strengthens the command | refuerza la orden ;; marca o passado | marks the past | marca el pasado ;; nega o verbo | negates the verb | niega el verbo :: {-lah} dá peso e solenidade à ordem. Ele nunca indica passado. | {-lah} adds weight and solemnity to the command. It never indicates past. | {-lah} da peso y solemnidad a la orden. Nunca indica pasado.
+? O que {-lah} faz em {Tenanglah!}? | What does {-lah} do in {Tenanglah!}? | ¿Qué hace {-lah} en {Tenanglah!}? :: torna a ordem mais solene | makes the command more solemn | hace la orden más solemne ;; marca o passado | marks the past | marca el pasado ;; nega o verbo | negates the verb | niega el verbo :: {-lah} suaviza a ordem e a deixa mais solene. Não indica passado. | {-lah} softens the command and makes it more solemn. It does not indicate the past. | {-lah} suaviza la orden y la hace más solemne. No indica pasado.
 & Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: datang = vir | to come | venir ;; pergi = ir | to go | ir ;; duduk = sentar-se | to sit | sentarse ;; tahu = saber | to know | saber :: {datang} e {pergi} são opostos: um chega, o outro sai. | {datang} and {pergi} are opposites: one arrives, the other leaves. | {datang} y {pergi} son opuestos: uno llega, el otro se va.
 
 # Tempo e negação | Time and negation | Tiempo y negación
@@ -302,7 +302,7 @@ x Dia belum percaya. :: Ele ainda não crê. | He does not believe yet. | Él to
 t Antes do verbo | Before the verb | Antes del verbo
 h Palavra | Word | Palabra || Sentido | Meaning | Sentido || Exemplo | Example | Ejemplo
 - sudah || já | already | ya || dia sudah datang
-- sedang || em curso | in progress | en curso || dia sedang datang
+- sedang || em curso | in progress | en curso || dia sedang berdoa
 - akan || futuro | future | futuro || dia akan datang
 - belum || ainda não | not yet | todavía no || dia belum datang
 ? Como se diz «ele não é profeta»? | How do you say "he is not a prophet"? | ¿Cómo se dice «él no es profeta»? :: Dia bukan nabi ;; Dia tidak nabi ;; Dia belum tidak nabi :: {nabi} é nome, e nome se nega com {bukan}. | {nabi} is a noun, and nouns are negated with {bukan}. | {nabi} es un nombre, y los nombres se niegan con {bukan}.
@@ -327,7 +327,7 @@ Na terceira, {adalah} liga dois nomes: {Firman itu adalah Allah}, «a Palavra er
 
 ## Por que Firman
 
-{firman} é a fala de Deus. A fala das pessoas é {kata} ou {perkataan}. A mesma raiz dá o verbo {berfirman}, usado só quando Deus fala. Com maiúscula, {Firman} é Cristo, e João 1:14 o confirma: a Palavra «se tornou homem», {menjadi manusia}.
+{firman} é a fala de Deus. A fala das pessoas é {kata} ou {perkataan}. A mesma raiz dá o verbo {berfirman}, usado quando quem fala é Deus. Com maiúscula, {Firman} é Cristo, e João 1:14 o confirma: a Palavra «se tornou homem», {menjadi manusia}.
 >
 <en
 The verse has three short clauses, and all three turn on {Firman}, the "Word".
@@ -342,7 +342,7 @@ In the third, {adalah} links two nouns: {Firman itu adalah Allah}, "the Word was
 
 ## Why Firman
 
-{firman} is God's speech. Human speech is {kata} or {perkataan}. The same root gives the verb {berfirman}, used only when God speaks. Capitalized, {Firman} is Christ, and John 1:14 confirms it: the Word "became man", {menjadi manusia}.
+{firman} is God's speech. Human speech is {kata} or {perkataan}. The same root gives the verb {berfirman}, used when the speaker is God. Capitalized, {Firman} is Christ, and John 1:14 confirms it: the Word "became man", {menjadi manusia}.
 >
 <es
 El versículo tiene tres frases cortas, y las tres giran en torno a {Firman}, la «Palabra».
@@ -357,7 +357,7 @@ En la tercera, {adalah} une dos nombres: {Firman itu adalah Allah}, «la Palabra
 
 ## Por qué Firman
 
-{firman} es el habla de Dios. El habla de las personas es {kata} o {perkataan}. La misma raíz da el verbo {berfirman}, que se usa solo cuando habla Dios. Con mayúscula, {Firman} es Cristo, y Juan 1:14 lo confirma: la Palabra «se hizo hombre», {menjadi manusia}.
+{firman} es el habla de Dios. El habla de las personas es {kata} o {perkataan}. La misma raíz da el verbo {berfirman}, que se usa cuando quien habla es Dios. Con mayúscula, {Firman} es Cristo, y Juan 1:14 lo confirma: la Palabra «se hizo hombre», {menjadi manusia}.
 >
 v pada: em (tempo) | in, at (time) | en (tiempo)
 v mula: começo | beginning | comienzo
@@ -621,7 +621,7 @@ h Forma | Form | Forma || Com nama (nome) | With nama (name) | Con nama (nombre)
 - -nya || namanya || o nome dele, dela | his, her name | su nombre
 - kami || nama kami || nosso nome | our name | nuestro nombre
 ? O que significa {hatimu}? | What does {hatimu} mean? | ¿Qué significa {hatimu}? :: teu coração | your heart | tu corazón ;; meu coração | my heart | mi corazón ;; o coração dele | his heart | el corazón de él :: {-mu} é da segunda pessoa. «Meu coração» é {hatiku}. | {-mu} is second person. "My heart" is {hatiku}. | {-mu} es de segunda persona. «Mi corazón» es {hatiku}.
-_ Complete: «Tuhan adalah gembala___» («o Senhor é o meu pastor»). | Fill in: "Tuhan adalah gembala___" ("the Lord is my shepherd"). | Completa: «Tuhan adalah gembala___» («el Señor es mi pastor»). :: ku :: É a forma colada de aku. | It is the attached form of aku. | Es la forma unida de aku. :: {-ku} se cola ao nome: {gembalaku}. | {-ku} attaches to the noun: {gembalaku}. | {-ku} se une al nombre: {gembalaku}.
+_ Complete com «meu pastor», a partir de {gembala}: «Tuhan adalah ___» («o Senhor é o meu pastor»). | Fill in "my shepherd", from {gembala}: "Tuhan adalah ___" ("the Lord is my shepherd"). | Completa con «mi pastor», a partir de {gembala}: «Tuhan adalah ___» («el Señor es mi pastor»). :: gembalaku :: Junte ao nome a forma colada de aku. | Add the attached form of aku to the noun. | Une al nombre la forma unida de aku. :: {-ku} se cola ao nome: {gembalaku}. | {-ku} attaches to the noun: {gembalaku}. | {-ku} se une al nombre: {gembalaku}.
 ? Como se diz «o livro de Maria»? | How do you say "Maria's book"? | ¿Cómo se dice «el libro de María»? :: buku Maria ;; Maria buku ;; buku dari Maria :: Basta pôr a dona depois da coisa. {buku dari Maria} seria «um livro vindo de Maria». | Just put the owner after the thing. {buku dari Maria} would be "a book that comes from Maria". | Basta poner a la dueña después de la cosa. {buku dari Maria} sería «un libro que viene de María».
 & Ligue a forma ao sentido. | Match the form with its meaning. | Une la forma con su sentido. :: namaku = meu nome | my name | mi nombre ;; namamu = teu nome | your name | tu nombre ;; namanya = o nome dele | his name | su nombre ;; nama mereka = o nome deles | their name | el nombre de ellos :: Só {-ku}, {-mu} e {-nya} se colam; os outros ficam soltos. | Only {-ku}, {-mu} and {-nya} attach; the others stay separate. | Solo {-ku}, {-mu} y {-nya} se unen; los demás van sueltos.
 
@@ -634,7 +634,7 @@ Escolher o «você» certo é parte da gramática, porque mostra respeito.
 
 ## Na rua
 
-Com adultos, o mais seguro é não usar pronome, e sim {Bapak} «senhor, pai» ou {Ibu} «senhora, mãe»: {Ibu mau minum?} «a senhora quer beber?». {Anda} é formal e um pouco frio: aparece em anúncios e formulários. {kamu} é para amigos e crianças.
+Com adultos, o mais seguro é não usar pronome, e sim {Bapak} «senhor, pai» ou {Ibu} «senhora, mãe»: {Ibu mau minum?} «a senhora quer beber?». Para chamar a pessoa, usa-se a forma curta: {Pak}, {Bu}. {Anda} é formal e um pouco frio: aparece em anúncios e formulários. {kamu} é para amigos e crianças.
 
 ## Na Bíblia
 
@@ -653,7 +653,7 @@ Choosing the right "you" is part of the grammar, because it shows respect.
 
 ## In the street
 
-With adults the safest choice is not a pronoun but {Bapak} "sir, father" or {Ibu} "madam, mother": {Ibu mau minum?} "would you like a drink, ma'am?". {Anda} is formal and a little cold: it appears in adverts and forms. {kamu} is for friends and children.
+With adults the safest choice is not a pronoun but {Bapak} "sir, father" or {Ibu} "madam, mother": {Ibu mau minum?} "would you like a drink, ma'am?". To call or greet the person, use the short form: {Pak}, {Bu}. {Anda} is formal and a little cold: it appears in adverts and forms. {kamu} is for friends and children.
 
 ## In the Bible
 
@@ -672,7 +672,7 @@ Elegir el «tú» correcto es parte de la gramática, porque muestra respeto.
 
 ## En la calle
 
-Con adultos lo más seguro es no usar pronombre, sino {Bapak} «señor, padre» o {Ibu} «señora, madre»: {Ibu mau minum?} «¿quiere beber, señora?». {Anda} es formal y algo frío: aparece en anuncios y formularios. {kamu} es para amigos y niños.
+Con adultos lo más seguro es no usar pronombre, sino {Bapak} «señor, padre» o {Ibu} «señora, madre»: {Ibu mau minum?} «¿quiere beber, señora?». Para llamar a la persona se usa la forma corta: {Pak}, {Bu}. {Anda} es formal y algo frío: aparece en anuncios y formularios. {kamu} es para amigos y niños.
 
 ## En la Biblia
 
@@ -700,7 +700,7 @@ r {beliau} é para pessoas respeitadas; para Deus, {Ia} ou {Dia}. | {beliau} is 
 n Perguntar com apakah | Asking with apakah | Preguntar con apakah :: {apakah} no começo faz uma pergunta de sim ou não; a ordem da frase não muda. | {apakah} at the start makes a yes-or-no question; the word order does not change. | {apakah} al comienzo hace una pregunta de sí o no; el orden de la frase no cambia.
 x apakah engkau mengasihi Aku [JHN.21.16] :: Tu me amas? | Do you love me? | ¿Me amas?
 x Engkau tahu, bahwa aku mengasihi Engkau [JHN.21.15] :: Tu sabes que eu te amo. | You know that I love you. | Tú sabes que te amo.
-x Selamat pagi, Bapak. :: Bom dia, senhor. | Good morning, sir. | Buenos días, señor.
+x Selamat pagi, Pak. :: Bom dia, senhor. | Good morning, sir. | Buenos días, señor.
 t Qual «você» usar | Which "you" to use | Qué «tú» usar
 h Forma | Form | Forma || Com quem | With whom | Con quién
 - kamu || amigos, crianças; «vós» na Bíblia | friends, children; plural in the Bible | amigos, niños; «vosotros» en la Biblia

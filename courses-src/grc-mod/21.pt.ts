@@ -16,11 +16,11 @@ No plural o final é {-ων}: {των μαθητών} «dos discípulos», {τω
 
 ## O acento anda
 
-Em nomes antigos de três sílabas ele avança: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.
+Em muitos nomes com acento na antepenúltima sílaba ele avança: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.
 
 ## O vocativo: chamar
 
-{-ος} vira {-ε}: {Κύριε!} «Senhor!», {Πέτρε!}, {φίλε!}. Os outros masculinos só perdem o {-ς}: {Πατέρα!}. Femininos e neutros não mudam: {Μαρία!}
+{-ος} em geral vira {-ε}: {Κύριε!} «Senhor!», {Πέτρε!}, {φίλε!}. Os outros masculinos só perdem o {-ς}: {Πατέρα!}. Femininos e neutros não mudam: {Μαρία!}
 
 ## A quem se dá
 
@@ -38,9 +38,9 @@ Em nomes antigos de três sílabas ele avança: {ο άνθρωπος}, {του �
     V('Κύριε', 'κύριος', 'Senhor!, ao chamar'),
   ],
   rules: [
-    { n: '1', text: T('Genitivo singular: {-ου} para {-ος} e {-ο}; {-ς} a mais no feminino; sem {-ς} para {-ας} e {-ης}.') },
+    { n: '1', text: T('Genitivo singular: {-ου} para o masculino em {-ος} e o neutro em {-ο}; {-ς} a mais no feminino; sem {-ς} para {-ας} e {-ης}.') },
     { n: '2', text: T('Genitivo plural: {των} + {-ων}.') },
-    { n: '3', text: T('Para chamar: {-ος} vira {-ε}, {Κύριε!}.') },
+    { n: '3', text: T('Para chamar: {-ος} em geral vira {-ε}, {Κύριε!}.') },
   ],
   notes: [
     { label: T('O que restou do dativo'), text: T('O dativo antigo vive em expressões prontas: {εντάξει} «está bem», ao pé da letra «em ordem», e {δόξα τω Θεώ} «glória a Deus, graças a Deus».') },

@@ -36,7 +36,7 @@ Hay tres oraciones. {levantou-se grande temporal de vento} «se levantó un gran
   ],
   rules: [
     { n: '1', text: T('Primero cuenta los verbos; la perífrasis verbal cuenta como uno.') },
-    { n: '2', text: T('Oración reducida: sin conector, con infinitivo, gerundio o participio.') },
+    { n: '2', text: T('Oración reducida: sin conjunción ni pronombre relativo, con infinitivo, gerundio o participio.') },
     { n: '3', text: T('Clasifica cada oración por la relación que tiene con las otras.') },
   ],
   notes: [

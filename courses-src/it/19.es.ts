@@ -45,7 +45,7 @@ Con {Dio}, con nombres de ciudad y en muchas expresiones: {a casa}, {in terra}.`
   examples: [
     { text: 'Un uomo aveva due figli', gloss: T('Un hombre tenía dos hijos.') },
     { text: 'se il figlio gli chiede un pane, gli dia una pietra', gloss: T('si el hijo le pide un pan, le dé una piedra') },
-    { text: 'Compro del pane e dei pesci.', gloss: T('Compro pan y unos pescados.') },
+    { text: 'Compro del pane e dei libri.', gloss: T('Compro pan y unos libros.') },
   ],
   tables: [
     { caption: T('El artículo indefinido'), head: [T('Forma'), T('Cuándo'), T('Ejemplo')], rows: [['un', T('masculino'), 'un libro, un uomo'], ['uno', T('masculino, s + consonante o z'), 'uno specchio'], ['una', T('femenino'), 'una casa'], ['un’', T('femenino, vocal'), 'un’amica']] },

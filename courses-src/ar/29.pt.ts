@@ -14,7 +14,7 @@ export default {
 
 ## De três a dez
 
-O número vem antes, e o nome vai para o plural, no genitivo. O gênero se cruza: número com {ة} para nome masculino, sem {ة} para nome feminino. {ثَلَاثَةُ رِجَالٍ} (thalāthatu rijālin) «três homens», {ثَلَاثُ كَلِمَاتٍ} (thalāthu kalimātin) «três palavras». Conta o gênero do singular.
+O número vem antes, e o nome vai para o plural, no genitivo. O gênero se cruza: número com {ة} para nome masculino, sem {ة} para nome feminino. {ثَلَاثَةُ رِجَالٍ} (thalāthatu rijālin) «três homens», {ثَلَاثُ كَلِمَاتٍ} (thalāthu kalimātin) «três palavras». O que conta é o gênero do singular.
 
 ## De onze a noventa e nove
 
@@ -60,6 +60,6 @@ O nome fica no singular, no genitivo: {مِائَةُ رَجُلٍ} (miʾatu raj
   exercises: [
     { kind: 'fill', prompt: T('Complete com «cinco»: «___ رِجَالٍ» («cinco homens»)'), answer: 'خمسة', hint: T('O gênero se cruza.'), explanation: T('«Homem» é masculino, e o número recebe {ة}: {خَمْسَةُ رِجَالٍ}.') },
     { kind: 'choose', prompt: T('Em {أَرْبَعِينَ نَهَارًا} «quarenta dias», em que forma está «dia»?'), options: [T('plural, em -in'), T('dual'), T('singular, em -an')], answer: 2, explanation: T('De 11 a 99 o nome contado fica no singular, no acusativo.') },
-    { kind: 'match', prompt: T('Ligue o número ao sentido.'), pairs: [{ a: 'ثَالِث', b: T('terceiro') }, { a: 'ثَلَاثَة', b: T('três') }, { a: 'مِائَة', b: T('cem') }, { a: 'أَلْف', b: T('mil') }], answer: [0, 1, 2, 3], explanation: T('{ثَالِث} e {ثَلَاثَة} têm a mesma raiz; o molde com ā no começo dá a ordem.') },
+    { kind: 'match', prompt: T('Ligue o número ao sentido.'), pairs: [{ a: 'ثَالِث', b: T('terceiro') }, { a: 'ثَلَاثَة', b: T('três') }, { a: 'مِائَة', b: T('cem') }, { a: 'أَلْف', b: T('mil') }], answer: [0, 1, 2, 3], explanation: T('{ثَالِث} e {ثَلَاثَة} têm a mesma raiz; o molde com ā depois da primeira letra dá a ordem.') },
   ],
 };

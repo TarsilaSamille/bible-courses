@@ -14,7 +14,7 @@ The nominative ends in u. It is the case of the subject and, in the verbless sen
 
 ## Ending a: what receives the action
 
-The accusative ends in a. It is the case of the object: in {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) "God saw the light", the light is what is seen. It is also the case of what follows {كَانَ}, and of many expressions of time.
+The accusative ends in a. It is the case of the object: in {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) "God saw the light", the light is what is seen. It is also the case of what is said of the subject after {كَانَ}, and of many expressions of time.
 
 ## Ending i: after a preposition
 

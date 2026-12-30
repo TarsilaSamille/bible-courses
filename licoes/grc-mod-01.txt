@@ -417,7 +417,7 @@ v αλήθεια: verdade (alíthya) | truth (alíthya) | verdad (alíthya)
 v ελπίδα: esperança (elpídha) | hope (elpídha) | esperanza (elpídha)
 r {είμαι}: είμαι, είσαι, είναι, είμαστε, είστε, είναι. | {είμαι}: είμαι, είσαι, είναι, είμαστε, είστε, είναι. | {είμαι}: είμαι, είσαι, είναι, είμαστε, είστε, είναι.
 r {έχω}: έχω, έχεις, έχει, έχουμε, έχετε, έχουν. | {έχω}: έχω, έχεις, έχει, έχουμε, έχετε, έχουν. | {έχω}: έχω, έχεις, έχει, έχουμε, έχετε, έχουν.
-r {δεν} fica logo antes do verbo. | {δεν} stands right before the verb. | {δεν} va justo delante del verbo.
+r {δεν} vem antes do verbo. | {δεν} comes before the verb. | {δεν} va delante del verbo.
 n Duas formas vivas | Two living forms | Dos formas vivas :: Para «vós sois» você ouvirá {είστε} e também {είσαστε} (ísaste). Para «eles têm», {έχουν} e, na conversa, {έχουνε} (ékhune). O sentido é o mesmo. | For plural "you are" you will hear {είστε} and also {είσαστε} (ísaste). For "they have", {έχουν} and, in conversation, {έχουνε} (ékhune). The meaning is the same. | Para «sois» oirás {είστε} y también {είσαστε} (ísaste). Para «tienen», {έχουν} y, en la conversación, {έχουνε} (ékhune). El sentido es el mismo.
 x ἐγώ εἰμι ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή [JHN.14.6] :: eghó imi i odhós ke i alíthia ke i zoí :: Grego antigo: Eu sou o caminho, a verdade e a vida. Hoje εἰμι se diz είμαι. | Ancient Greek: I am the way, the truth and the life. Today εἰμι is είμαι. | Griego antiguo: Yo soy el camino, la verdad y la vida. Hoy εἰμι se dice είμαι.
 x Εμείς έχουμε ελπίδα. :: emís ékhume elpídha :: Nós temos esperança. | We have hope. | Nosotros tenemos esperanza.

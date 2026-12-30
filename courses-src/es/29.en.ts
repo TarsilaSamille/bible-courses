@@ -59,6 +59,6 @@ In a negative sentence, {alguno} after the noun means "none", with more force: {
   exercises: [
     { kind: 'fill', prompt: T('Fill in with the short form of {ninguno}: "___ hombre".'), answer: 'ningún', hint: T('The last vowel drops.'), explanation: T('Before a masculine singular noun, {ninguno} becomes {ningún}, with an accent.') },
     { kind: 'choose', prompt: T('{No temeré mal alguno} means:'), options: [T('I will fear some evil'), T('I will not fear one evil, but I will others'), T('I will fear no evil')], answer: 2, explanation: T('After the noun, in a negative sentence, {alguno} means {ninguno}.') },
-    { kind: 'match', prompt: T('Match the opposites.'), pairs: [{ a: 'alguien', b: 'nadie' }, { a: 'todo', b: 'nada' }, { a: 'alguno', b: 'ninguno' }, { a: 'también', b: 'tampoco' }], answer: [0, 1, 2, 3], explanation: T('{nadie} denies people, {nada} denies things, {ninguno} denies within a group.') },
+    { kind: 'match', prompt: T('Match the opposites.'), pairs: [{ a: 'alguien', b: 'nadie' }, { a: 'todo', b: 'nada' }, { a: 'alguno', b: 'ninguno' }, { a: 'también', b: 'tampoco' }], answer: [0, 1, 2, 3], explanation: T('{nadie} negates people, {nada} negates things, {ninguno} negates within a group.') },
   ],
 };

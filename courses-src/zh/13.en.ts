@@ -44,7 +44,7 @@ The cause may come second, as in 1 John 4:19.
     { n: '3', text: T('{和} (hé) links nouns, not sentences.') },
   ],
   notes: [
-    { label: T('The Beatitudes'), text: T('In Matthew 5:3-10 each verse has the same mould: "… {有福了} {因为} (yīnwèi)…". First comes who is blessed, then the reason.') },
+    { label: T('The Beatitudes'), text: T('In Matthew 5:3-10 each verse has the same mould: "… {有福了} (yǒu fú le) {因为} (yīnwèi)…". First comes who is blessed, then the reason.') },
   ],
   examples: [
     { text: '虚心的人有福了！因为天国是他们的。', translit: 'Xūxīn de rén yǒu fú le! Yīnwèi tiānguó shì tāmen de.', gloss: T('Blessed are the humble, because the kingdom of heaven is theirs.') },

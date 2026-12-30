@@ -57,7 +57,7 @@ Los textos cuidados usan también {er gäbe} «él daría», {er käme} «él ve
   ],
   exercise: { kind: 'choose', prompt: T('«Si yo tuviera tiempo, vendría» es:'), options: [T('Wenn ich Zeit hätte, würde ich kommen.'), T('Wenn ich Zeit hatte, würde ich kommen.'), T('Wenn ich hätte Zeit, würde ich kommen.')], answer: 0, explanation: T('La diéresis separa el irreal {hätte} del pasado {hatte}, y {wenn} lleva el verbo al final.') },
   exercises: [
-    { kind: 'fill', prompt: T('Completa con {sein}: «Wenn ich ein König ___, würde ich dir helfen» («Si yo fuera rey, te ayudaría»).'), answer: 'wäre', hint: T('Pasado de {sein} con diéresis y {-e}.'), explanation: T('Es una hipótesis: {war} pasa a {wäre}.') },
+    { kind: 'fill', prompt: T('Completa con {sein}: «Wenn ich ein König ___, würde ich dir helfen» («Si yo fuera rey, te ayudaría»).'), answer: 'wäre', hint: T('{Konjunktiv II}, con {ich}.'), explanation: T('Es una hipótesis: {war} pasa a {wäre}.') },
     { kind: 'choose', prompt: T('¿Cuál es una petición amable?'), options: [T('Ich hätte gern Wasser.'), T('Ich hatte Wasser.'), T('Ich habe Wasser.')], answer: 0, explanation: T('{hätte gern} es el modo común de pedir con amabilidad; los otros solo cuentan un hecho.') },
     { kind: 'match', prompt: T('Une lo real con lo irreal.'), pairs: [{ a: 'ich bin', b: 'ich wäre' }, { a: 'ich habe', b: 'ich hätte' }, { a: 'ich kann', b: 'ich könnte' }, { a: 'ich komme', b: 'ich würde kommen' }], answer: [0, 1, 2, 3], explanation: T('Los tres primeros tienen forma propia de uso diario; {kommen} se sirve de {würde}.') },
   ],

@@ -6,7 +6,7 @@ export default {
   subtitle: T('Jehová es mi pastor; nada me faltará'),
   section: T('Lecturas'),
   bibleRef: ['PSA.23.1-6'],
-  body: C(`El salmo está hecho casi por entero de futuros y de posesivos cortos. Fíjate también en a quién habla el poeta.
+  body: C(`En el salmo predominan los futuros y los posesivos cortos. Fíjate también en a quién habla el poeta.
 
 ## Versículos 1 a 3: él
 

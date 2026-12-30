@@ -18,7 +18,7 @@ This is the form in {です} (desu) and {ます} (masu): {言います} (iimasu)
 
 ## Respectful
 
-It honors the person you are talking about. Some verbs have a word of their own: {おっしゃる} (ossharu) "to say", {いらっしゃる} (irassharu) "to go, to come, to be", {くださる} (kudasaru) "to give".
+It honors the person you are talking about. Some verbs have a word of their own: {おっしゃる} (ossharu) "to say", {いらっしゃる} (irassharu) "to go, to come, to be", {くださる} (kudasaru) "to give to me, to us".
 
 Another path is an ending: {言われる} (iwareru), {来られる} (korareru).
 
@@ -32,7 +32,7 @@ Many translations honor God and Jesus through the verb. In John 14, Jesus {言�
   vocab: [
     V('おっしゃる', 'おっしゃる', 'ossharu, to say (respectful)'),
     V('いらっしゃる', 'いらっしゃる', 'irassharu, to go, to come, to be (respectful)'),
-    V('くださる', 'くださる', 'kudasaru, to give (respectful)'),
+    V('くださる', 'くださる', 'kudasaru, to give to me, to us (respectful)'),
     V('言われた', '言う', 'iwareta, said (with honor)'),
     V('名前', '名前', 'namae, name'),
     V('名', '名', 'na, name (literary)'),

@@ -42,7 +42,7 @@ Dia, mês, ano: {tanggal 25 Desember 2026}. Para o tempo passado, {yang lalu}: {
   ],
   examples: [
     { text: 'Jadilah petang dan jadilah pagi, itulah hari pertama.', gloss: T('Houve tarde e manhã, o primeiro dia.') },
-    { text: 'Hari ini telah lahir bagimu Juruselamat', gloss: T('Hoje vos nasceu o Salvador.') },
+    { text: 'Hari ini telah lahir bagimu Juruselamat', gloss: T('Hoje vos nasceu um Salvador.') },
     { text: 'Kami berdoa pukul tujuh pagi.', gloss: T('Oramos às sete da manhã.') },
   ],
   tables: [

@@ -45,7 +45,7 @@ Positive {je crois que} and {j’espère que} take the indicative, the ordinary 
     { n: '3', text: T('{je crois que} and {j’espère que} + indicative.') },
   ],
   notes: [
-    { label: T('Forms you will only read'), text: T('John 1.7 says {afin que tous crussent par lui} "so that all might believe through him". {crussent} is a past subjunctive of {croire}, which today\'s speech has replaced with {croient}.') },
+    { label: T('Forms you will only read'), text: T('John 1.7 says {afin que tous crussent par lui} "so that all might believe through him". {crussent} is the imperfect subjunctive of {croire}, which today\'s speech has replaced with {croient}.') },
   ],
   examples: [
     { text: 'que ton règne vienne', gloss: T('May your kingdom come.') },

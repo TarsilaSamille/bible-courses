@@ -26,7 +26,7 @@ Particípio em {-en} ou {-n}: {give}, {gave}, {given}; {know}, {knew}, {known}.
 
 ## Escrever -ing
 
-O {e} mudo cai: {make}, {making}. {see} e {be} guardam o {e}: {seeing}, {being}. Uma vogal + uma consoante, com força no fim, dobra: {run}, {running}. {ie} vira {y}: {lie}, {lying}.`),
+O {e} mudo cai: {make}, {making}. {see} e {be} guardam o {e}: {seeing}, {being}. Se o verbo termina em uma vogal + uma consoante, com a força no fim, a consoante dobra: {run}, {running}. {ie} vira {y}: {lie}, {lying}.`),
   vocab: [
     V('speak', 'speak', 'falar'),
     V('sing', 'sing', 'cantar'),

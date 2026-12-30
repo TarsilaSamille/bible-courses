@@ -18,7 +18,7 @@ Parecen hermanas, pero hacen trabajos distintos. {ada} dice que algo existe o es
 
 ## Más, menos, igual
 
-{lebih besar daripada} «más grande que», {kurang besar} «menos grande», {paling besar} «el más grande». Para la igualdad, {se-} se une al adjetivo: {sebesar rumah} «del tamaño de una casa». Para «muy», usa {sangat} antes o {sekali} después: {sangat baik}, {baik sekali}.`),
+{lebih besar daripada} «más grande que», {kurang besar} «menos grande, no lo bastante grande», {paling besar} «el más grande». Para la igualdad, {se-} se une al adjetivo: {sebesar rumah} «del tamaño de una casa». Para «muy», usa {sangat} antes o {sekali} después: {sangat baik}, {baik sekali}.`),
   vocab: [
     V('ada', 'ada', 'haber, existir, estar'),
     V('sedikit', 'sedikit', 'poco'),
@@ -33,7 +33,7 @@ Parecen hermanas, pero hacen trabajos distintos. {ada} dice que algo existe o es
   ],
   rules: [
     { n: '1', text: T('{ada} = existe o está; {adalah} = es, entre nombres.') },
-    { n: '2', text: T('«No hay» es siempre {tidak ada}.') },
+    { n: '2', text: T('«No hay» se dice {tidak ada}.') },
     { n: '3', text: T('Comparar: {lebih} + adjetivo + {daripada}.') },
   ],
   notes: [

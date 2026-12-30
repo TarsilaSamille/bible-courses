@@ -10,7 +10,7 @@ export default {
 
 ## In the street
 
-With adults the safest choice is not a pronoun but {Bapak} "sir, father" or {Ibu} "madam, mother": {Ibu mau minum?} "would you like a drink, ma'am?". {Anda} is formal and a little cold: it appears in adverts and forms. {kamu} is for friends and children.
+With adults the safest choice is not a pronoun but {Bapak} "sir, father" or {Ibu} "madam, mother": {Ibu mau minum?} "would you like a drink, ma'am?". To call or greet the person, use the short form: {Pak}, {Bu}. {Anda} is formal and a little cold: it appears in adverts and forms. {kamu} is for friends and children.
 
 ## In the Bible
 
@@ -44,7 +44,7 @@ The Terjemahan Baru uses {engkau} for singular "you", even when speaking to God,
   examples: [
     { text: 'apakah engkau mengasihi Aku', gloss: T('Do you love me?') },
     { text: 'Engkau tahu, bahwa aku mengasihi Engkau', gloss: T('You know that I love you.') },
-    { text: 'Selamat pagi, Bapak.', gloss: T('Good morning, sir.') },
+    { text: 'Selamat pagi, Pak.', gloss: T('Good morning, sir.') },
   ],
   tables: [
     { caption: T('Which "you" to use'), head: [T('Form'), T('With whom')], rows: [['kamu', T('friends, children; plural in the Bible')], ['Anda', T('formal text, adverts')], ['Bapak, Ibu', T('adults, authorities')], ['engkau', T('God, poetry, Bible')]] },

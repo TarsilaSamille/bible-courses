@@ -41,7 +41,7 @@ export default {
     { n: '3', text: T('{le} é objeto direto, {lui} é «a ele»: {tuez-le}, {mettez-lui}.') },
   ],
   notes: [
-    { label: T('que voici'), text: T('{voici} mostra algo próximo: «eis aqui». {mon fils que voici} é «este meu filho, que está aqui». O mais comum hoje seria {mon fils} com um gesto, ou {voici mon fils}.') },
+    { label: T('que voici'), text: T('{voici} mostra algo próximo: «eis aqui». {mon fils que voici} é «este meu filho, que está aqui». É mais comum ouvir {voici mon fils} «aqui está o meu filho».') },
   ],
   examples: [
     { text: 'une grande famine survint dans ce pays', gloss: T('Uma grande fome sobreveio naquela terra.') },

@@ -26,7 +26,7 @@ Se o nome se entende, ele some e {的} (de) fica: {信他的} (xìn tā de) «os
 
 ## Quando falta {的} (de)
 
-Com parentes, é comum omitir: {我父} (wǒ fù) «meu Pai», {他母亲} (tā mǔqīn) «a mãe dele».`),
+Com parentes, é comum omitir: {我父} (wǒ fù) «meu Pai» (na Bíblia; hoje, {我父亲} (wǒ fùqīn)), {他母亲} (tā mǔqīn) «a mãe dele».`),
   vocab: [
     V('的', '的', 'liga a descrição ao nome (de)'),
     V('儿子', '儿子', 'filho (érzi)'),

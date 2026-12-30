@@ -14,7 +14,7 @@ export default {
 
 ## The plural
 
-Add {们} (men): {我们} (wǒmen) "we", {你们} (nǐmen) "you" (several), {他们} (tāmen) "they". {们} (men) goes with people, not with things, and is not used together with a number: {两个人} (liǎng gè rén), without {们} (men).
+Add {们} (men): {我们} (wǒmen) "we", {你们} (nǐmen) "you" (several), {他们} (tāmen) "they". After a noun {们} (men) goes with people, not with things, and it is not used together with a number: {两个人} (liǎng gè rén), without {们} (men).
 
 ## This and that
 

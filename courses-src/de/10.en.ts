@@ -14,7 +14,7 @@ It is the one who acts or is being talked about: {Der Hirte sucht das Schaf} "th
 
 ## The noun after sein
 
-With {sein} "to be" both sides are the same person or thing, and both stay in the nominative: {Er ist der Vater} "he is the father", never {den}. The same happens with {werden} "to become" and {heißen} "to be called": {Er wird ein König} "he becomes a king".
+With {sein} "to be" both sides are the same person or thing, and both stay in the nominative: {Er ist der Vater} "he is the father", never {den}. The same happens with {werden} "to become" and {heißen} "to be called": {Er wird ein guter König} "he becomes a good king".
 
 ## The present of sein
 

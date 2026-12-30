@@ -21,7 +21,7 @@ Después de {בְּ}, y con sufijo para decir quién actúa, el infinitivo indic
 El otro infinitivo, como {זָכוֹר} (zakhor) «recordar», no lleva el prefijo {לְ} ni sufijo. Puesto al lado del mismo verbo, refuerza la idea: {מוֹת תָּמוּת} (mot tamut), literalmente «morir morirás», quiere decir «ciertamente morirás». Solo, puede valer como orden: {זָכוֹר} «acuérdate».`),
   vocab: [
     V('זָכַר', 'זָכַר', 'recordar'),
-    V('מֵת', 'מֵת', 'morir'),
+    V('מֵת', 'מוּת', 'morir'),
     V('שָׁפַט', 'שָׁפַט', 'juzgar, gobernar'),
     V('בָּכָה', 'בָּכָה', 'llorar'),
     V('עֵת', 'עֵת', 'tiempo, momento'),

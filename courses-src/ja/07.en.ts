@@ -51,7 +51,7 @@ There are two verbs. {ある} (aru) is for things; {いる} (iru) is for people 
   tables: [
     { caption: T('Verbs with their particle'), head: [T('Phrase'), T('Reading'), T('Meaning')], rows: [['水がある', 'mizu ga aru', T('there is water')], ['人がいる', 'hito ga iru', T('there is a person')], ['町に来る', 'machi ni kuru', T('to come to the town')], ['光を見る', 'hikari o miru', T('to see the light')], ['神を知る', 'Kami o shiru', T('to know God')]] },
   ],
-  exercise: { kind: 'choose', prompt: T('How do you say "there is a child"?'), options: [T('子供がある (kodomo ga aru)'), T('子供がいる (kodomo ga iru)'), T('子供をいる (kodomo o iru)')], answer: 1, explanation: T('With people you use {いる} (iru), and the one who exists takes {が} (ga).') },
+  exercise: { kind: 'choose', prompt: T('In present-day Japanese, how do you say "there is a child"?'), options: [T('子供がある (kodomo ga aru)'), T('子供がいる (kodomo ga iru)'), T('子供をいる (kodomo o iru)')], answer: 1, explanation: T('With people you use {いる} (iru), and the one who exists takes {が} (ga).') },
   exercises: [
     { kind: 'fill', prompt: T('"There is water": {水} (mizu) {が} (ga) ___. The verb in two hiragana letters.'), answer: 'ある', hint: T('Water is a thing, not a person.'), explanation: T('For things the verb is {ある} (aru); {いる} (iru) is for people and animals.') },
     { kind: 'choose', prompt: T('Which phrase means "to eat bread"?'), options: [T('パンに食べる (pan ni taberu)'), T('パンを食べる (pan o taberu)'), T('食べるパンを (taberu pan o)')], answer: 1, explanation: T('The bread receives the action, takes {を} (o), and the verb closes the phrase.') },

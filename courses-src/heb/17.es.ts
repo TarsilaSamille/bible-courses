@@ -28,7 +28,7 @@ El imperativo no se niega. Se usa {אַל} (al) con esa forma corta, para un ped
     V('יָרֵא', 'יָרֵא', 'temer'),
     V('לֵךְ', 'הָלַךְ', '¡ve!'),
     V('שְׁמֹר', 'שָׁמַר', '¡guarda!'),
-    V('שָׂמַח', 'שָׂמֵחַ', 'alegrarse'),
+    V('שָׂמַח', 'שָׂמַח', 'alegrarse'),
     V('חָזַק', 'חָזַק', 'ser fuerte'),
     V('נָא', 'נָא', 'por favor, pues'),
     V('צֶלֶם', 'צֶלֶם', 'imagen'),

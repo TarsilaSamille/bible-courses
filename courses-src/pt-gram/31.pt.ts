@@ -36,7 +36,7 @@ Há três orações. {levantou-se grande temporal de vento}: o sujeito vem depoi
   ],
   rules: [
     { n: '1', text: T('Primeiro conte os verbos; a locução verbal conta como um.') },
-    { n: '2', text: T('Oração reduzida: sem conectivo, com infinitivo, gerúndio ou particípio.') },
+    { n: '2', text: T('Oração reduzida: sem conjunção nem pronome relativo, com infinitivo, gerúndio ou particípio.') },
     { n: '3', text: T('Classifique cada oração pela relação que tem com as outras.') },
   ],
   notes: [

@@ -48,7 +48,7 @@ export default {
   ],
   exercise: { kind: 'choose', prompt: T('¿Qué significa {hatimu}?'), options: [T('mi corazón'), T('el corazón de él'), T('tu corazón')], answer: 2, explanation: T('{-mu} es de segunda persona. «Mi corazón» es {hatiku}.') },
   exercises: [
-    { kind: 'fill', prompt: T('Completa: «Tuhan adalah gembala___» («el Señor es mi pastor»).'), answer: 'ku', hint: T('Es la forma unida de aku.'), explanation: T('{-ku} se une al nombre: {gembalaku}.') },
+    { kind: 'fill', prompt: T('Completa con «mi pastor», a partir de {gembala}: «Tuhan adalah ___» («el Señor es mi pastor»).'), answer: 'gembalaku', hint: T('Une al nombre la forma unida de aku.'), explanation: T('{-ku} se une al nombre: {gembalaku}.') },
     { kind: 'choose', prompt: T('¿Cómo se dice «el libro de María»?'), options: [T('Maria buku'), T('buku dari Maria'), T('buku Maria')], answer: 2, explanation: T('Basta poner a la dueña después de la cosa. {buku dari Maria} sería «un libro que viene de María».') },
     { kind: 'match', prompt: T('Une la forma con su sentido.'), pairs: [{ a: 'namaku', b: T('mi nombre') }, { a: 'namamu', b: T('tu nombre') }, { a: 'namanya', b: T('su nombre') }, { a: 'nama mereka', b: T('el nombre de ellos') }], answer: [0, 1, 2, 3], explanation: T('Solo {-ku}, {-mu} y {-nya} se unen; los demás van sueltos.') },
   ],

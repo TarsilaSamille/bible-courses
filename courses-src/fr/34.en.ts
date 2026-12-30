@@ -24,7 +24,7 @@ export default {
 
 ## The ending (v. 13)
 
-{c’est à toi qu’appartiennent} puts {à toi} in the spotlight. The verb is plural because the subject comes after it: {le règne, la puissance et la gloire}.`),
+{c’est à toi qu’appartiennent} puts {à toi} in the spotlight. The verb is plural because it agrees with the subject, which comes after it: {le règne, la puissance et la gloire}.`),
   vocab: [
     V('sanctifier', 'sanctifier', 'to hallow'),
     V('quotidien', 'quotidien', 'daily'),

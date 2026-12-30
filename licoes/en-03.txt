@@ -7,7 +7,7 @@ Para comparar dois, usa-se o comparativo. Para destacar um entre muitos, o super
 
 ## Adjetivos curtos: -er, -est
 
-{old}, {older}, {the oldest} «velho, mais velho, o mais velho». «Do que» é {than}: {he is older than I am}. Uma vogal + uma consoante no fim dobram: {big}, {bigger}. Consoante + {y} vira {i}: {happy}, {happier}, {the happiest}.
+{old}, {older}, {the oldest} «velho, mais velho, o mais velho». «Do que» é {than}: {he is older than I am}. Se termina em uma vogal + uma consoante, a consoante dobra: {big}, {bigger}. Consoante + {y} vira {i}: {happy}, {happier}, {the happiest}.
 
 ## Adjetivos longos: more, most
 
@@ -30,7 +30,7 @@ To compare two, use the comparative. To pick out one among many, use the superla
 
 ## Short adjectives: -er, -est
 
-{old}, {older}, {the oldest}. The second item comes after {than}: {he is older than I am}. One vowel + one consonant at the end double: {big}, {bigger}. Consonant + {y} becomes {i}: {happy}, {happier}, {the happiest}.
+{old}, {older}, {the oldest}. The second item comes after {than}: {he is older than I am}. If it ends in one vowel + one consonant, the consonant doubles: {big}, {bigger}. Consonant + {y} becomes {i}: {happy}, {happier}, {the happiest}.
 
 ## Long adjectives: more, most
 
@@ -53,7 +53,7 @@ Para comparar dos se usa el comparativo. Para destacar uno entre muchos, el supe
 
 ## Adjetivos cortos: -er, -est
 
-{old}, {older}, {the oldest} «viejo, más viejo, el más viejo». «Que» es {than}: {he is older than I am}. Una vocal + una consonante al final se doblan: {big}, {bigger}. Consonante + {y} pasa a {i}: {happy}, {happier}, {the happiest}.
+{old}, {older}, {the oldest} «viejo, más viejo, el más viejo». «Que» es {than}: {he is older than I am}. Si termina en una vocal + una consonante, la consonante se dobla: {big}, {bigger}. Consonante + {y} pasa a {i}: {happy}, {happier}, {the happiest}.
 
 ## Adjetivos largos: more, most
 
@@ -327,7 +327,7 @@ Particípio em {-en} ou {-n}: {give}, {gave}, {given}; {know}, {knew}, {known}.
 
 ## Escrever -ing
 
-O {e} mudo cai: {make}, {making}. {see} e {be} guardam o {e}: {seeing}, {being}. Uma vogal + uma consoante, com força no fim, dobra: {run}, {running}. {ie} vira {y}: {lie}, {lying}.
+O {e} mudo cai: {make}, {making}. {see} e {be} guardam o {e}: {seeing}, {being}. Se o verbo termina em uma vogal + uma consoante, com a força no fim, a consoante dobra: {run}, {running}. {ie} vira {y}: {lie}, {lying}.
 >
 <en
 Most English verbs have up to five forms. With them and the helping verbs we build all the tenses.
@@ -350,7 +350,7 @@ Participle in {-en} or {-n}: {give}, {gave}, {given}; {know}, {knew}, {known}.
 
 ## Writing -ing
 
-A silent {e} drops: {make}, {making}. {see} and {be} keep their {e}: {seeing}, {being}. One vowel + one consonant, with the stress at the end, doubles: {run}, {running}. {ie} becomes {y}: {lie}, {lying}.
+A silent {e} drops: {make}, {making}. {see} and {be} keep their {e}: {seeing}, {being}. If the verb ends in one vowel + one consonant, with the stress at the end, the consonant doubles: {run}, {running}. {ie} becomes {y}: {lie}, {lying}.
 >
 <es
 Casi todo verbo inglés tiene hasta cinco formas. Con ellas y los auxiliares se arman todos los tiempos.
@@ -373,7 +373,7 @@ Participio en {-en} o {-n}: {give}, {gave}, {given}; {know}, {knew}, {known}.
 
 ## Escribir -ing
 
-La {e} muda cae: {make}, {making}. {see} y {be} guardan la {e}: {seeing}, {being}. Una vocal + una consonante, con la fuerza al final, se dobla: {run}, {running}. {ie} pasa a {y}: {lie}, {lying}.
+La {e} muda cae: {make}, {making}. {see} y {be} guardan la {e}: {seeing}, {being}. Si el verbo termina en una vocal + una consonante, con la fuerza al final, la consonante se dobla: {run}, {running}. {ie} pasa a {y}: {lie}, {lying}.
 >
 v speak: falar | to say words, to talk | hablar
 v sing: cantar | to make music with the voice | cantar
@@ -1129,7 +1129,7 @@ n Dois sentidos de still | Two meanings of still | Dos sentidos de still :: Em {
 x And there arose a great storm of wind, and the waves beat into the ship [MRK.4.37] :: E levantou-se uma grande tempestade de vento, e as ondas se lançavam para dentro do barco. | A violent wind came up, and water was coming into the boat. | Y se levantó una gran tempestad de viento, y las olas entraban en la barca.
 x Master, carest thou not that we perish? [MRK.4.38] :: Mestre, não te importa que pereçamos? | Teacher, does it not matter to you that we are dying? | Maestro, ¿no te importa que perezcamos?
 x And the wind ceased, and there was a great calm [MRK.4.39] :: E o vento cessou, e houve grande calmaria. | The wind stopped, and everything became very quiet. | Y cesó el viento, y hubo gran bonanza.
-x What manner of man is this, that even the wind and the sea obey him? [MRK.4.41] :: Que homem é este, que até o vento e o mar lhe obedecem? | Who can this man be, if even wind and sea do what he says? | ¿Qué clase de hombre es este, que aun el viento y el mar le obedecen?
+x What manner of man is this, that even the wind and the sea obey him? [MRK.4.41] :: Que tipo de homem é este, que até o vento e o mar lhe obedecem? | Who can this man be, if even wind and sea do what he says? | ¿Qué clase de hombre es este, que aun el viento y el mar le obedecen?
 t Da KJV ao inglês de hoje | From the KJV to today's English | De la KJV al inglés de hoy
 h KJV || Hoje | Today | Hoy
 - when the even was come || when evening had come

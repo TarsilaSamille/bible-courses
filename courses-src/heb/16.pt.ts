@@ -21,7 +21,7 @@ Depois de {בְּ}, e com sufixo para dizer quem age, o infinitivo indica o mome
 O outro infinitivo, como {זָכוֹר} (zakhor) «lembrar», não leva prefixo {לְ} nem sufixo. Posto ao lado do mesmo verbo, ele reforça a ideia: {מוֹת תָּמוּת} (mot tamut), ao pé da letra «morrer morrerás», quer dizer «certamente morrerás». Sozinho, pode valer como ordem: {זָכוֹר} «lembra-te».`),
   vocab: [
     V('זָכַר', 'זָכַר', 'lembrar'),
-    V('מֵת', 'מֵת', 'morrer'),
+    V('מֵת', 'מוּת', 'morrer'),
     V('שָׁפַט', 'שָׁפַט', 'julgar, governar'),
     V('בָּכָה', 'בָּכָה', 'chorar'),
     V('עֵת', 'עֵת', 'tempo, momento'),

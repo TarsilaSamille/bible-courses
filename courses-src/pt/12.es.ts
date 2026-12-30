@@ -54,7 +54,7 @@ Sin artículo femenino no hay crasis: ante masculino, {a pé} «a pie»; ante ve
     { text: 'guia-me pelas veredas da justiça por amor do seu nome', gloss: T('Me guía por sendas de justicia por amor de su nombre.') },
   ],
   tables: [
-    { caption: T('Con crasis y sin crasis'), head: [T('Frase'), T('Por qué')], rows: [['voltou à terra', T('a + artículo a')], ['às três horas', T('a + artículo as')], ['voltou ao mar', T('masculino: ao')], ['começou a orar', T('sin artículo ante este verbo')], ['foi a uma casa', T('uma ya ocupa el lugar del artículo')]] },
+    { caption: T('Con crasis y sin crasis'), head: [T('Frase'), T('Por qué')], rows: [['voltou à praia', T('a + artículo a')], ['às três horas', T('a + artículo as')], ['voltou ao mar', T('masculino: ao')], ['começou a orar', T('sin artículo ante este verbo')], ['foi a uma casa', T('uma ya ocupa el lugar del artículo')]] },
   ],
   exercise: { kind: 'choose', prompt: T('¿Qué frase está bien escrita?'), options: [T('Ele voltou à cidade.'), T('Ele veio à pé.'), T('Ele começou à falar.')], answer: 0, explanation: T('Con masculino sería {ao campo}, luego {à cidade}. {pé} es masculino y {falar} es verbo.') },
   exercises: [

@@ -16,11 +16,11 @@ In the plural the ending is {-ων}: {των μαθητών} "of the disciples",
 
 ## The stress moves
 
-In old three-syllable nouns it moves forward: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.
+In many nouns stressed on the third syllable from the end it moves forward: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.
 
 ## The vocative: calling
 
-{-ος} becomes {-ε}: {Κύριε!} "Lord!", {Πέτρε!}, {φίλε!}. The other masculines just lose {-ς}: {Πατέρα!}. Feminines and neuters do not change: {Μαρία!}
+{-ος} usually becomes {-ε}: {Κύριε!} "Lord!", {Πέτρε!}, {φίλε!}. The other masculines just lose {-ς}: {Πατέρα!}. Feminines and neuters do not change: {Μαρία!}
 
 ## Giving to someone
 
@@ -38,9 +38,9 @@ In old three-syllable nouns it moves forward: {ο άνθρωπος}, {του α�
     V('Κύριε', 'κύριος', 'Lord!, when calling'),
   ],
   rules: [
-    { n: '1', text: T('Genitive singular: {-ου} for {-ος} and {-ο}; an extra {-ς} in the feminine; no {-ς} for {-ας} and {-ης}.') },
+    { n: '1', text: T('Genitive singular: {-ου} for masculines in {-ος} and neuters in {-ο}; an extra {-ς} in the feminine; no {-ς} for {-ας} and {-ης}.') },
     { n: '2', text: T('Genitive plural: {των} + {-ων}.') },
-    { n: '3', text: T('For calling: {-ος} becomes {-ε}, {Κύριε!}.') },
+    { n: '3', text: T('For calling: {-ος} usually becomes {-ε}, {Κύριε!}.') },
   ],
   notes: [
     { label: T('What is left of the dative'), text: T('The ancient dative lives on in set phrases: {εντάξει} "all right", literally "in order", and {δόξα τω Θεώ} "glory to God, thank God".') },

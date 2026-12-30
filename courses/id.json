@@ -728,7 +728,7 @@
         {
           "kind": "choose",
           "prompt": {
-            "pt": "Qual frase dispensa {adalah}?",
+            "pt": "Qual frase não leva {adalah}?",
             "en": "Which sentence does not take {adalah}?",
             "es": "¿Qué frase no lleva {adalah}?"
           },
@@ -1132,9 +1132,9 @@
           },
           "options": [
             {
-              "pt": "reforça a ordem",
-              "en": "strengthens the command",
-              "es": "refuerza la orden"
+              "pt": "torna a ordem mais solene",
+              "en": "makes the command more solemn",
+              "es": "hace la orden más solemne"
             },
             {
               "pt": "marca o passado",
@@ -1149,9 +1149,9 @@
           ],
           "answer": 0,
           "explanation": {
-            "pt": "{-lah} dá peso e solenidade à ordem. Ele nunca indica passado.",
-            "en": "{-lah} adds weight and solemnity to the command. It never indicates past.",
-            "es": "{-lah} da peso y solemnidad a la orden. Nunca indica pasado."
+            "pt": "{-lah} suaviza a ordem e a deixa mais solene. Não indica passado.",
+            "en": "{-lah} softens the command and makes it more solemn. It does not indicate the past.",
+            "es": "{-lah} suaviza la orden y la hace más solemne. No indica pasado."
           }
         },
         {
@@ -1433,7 +1433,7 @@
                 "en": "in progress",
                 "es": "en curso"
               },
-              "dia sedang datang"
+              "dia sedang berdoa"
             ],
             [
               "akan",
@@ -1616,9 +1616,9 @@
         "JHN.1.14"
       ],
       "body": {
-        "pt": "O versículo tem três frases curtas, e as três giram em torno de {Firman}, a «Palavra».\n\n## Palavra por palavra\n\n{Pada mulanya}: {pada} é «em», {mula} é «começo» e {-nya} o torna definido: «no começo». {adalah} faz o papel de «era», porque o verbo não mostra tempo. A primeira frase diz «no princípio era a Palavra».\n\nNa segunda, {itu} retoma o que já foi dito: {Firman itu}, «essa Palavra», que em português vira «a Palavra». {bersama-sama dengan} é «junto com».\n\nNa terceira, {adalah} liga dois nomes: {Firman itu adalah Allah}, «a Palavra era Deus».\n\n## Por que Firman\n\n{firman} é a fala de Deus. A fala das pessoas é {kata} ou {perkataan}. A mesma raiz dá o verbo {berfirman}, usado só quando Deus fala. Com maiúscula, {Firman} é Cristo, e João 1:14 o confirma: a Palavra «se tornou homem», {menjadi manusia}.",
-        "en": "The verse has three short clauses, and all three turn on {Firman}, the \"Word\".\n\n## Word by word\n\n{Pada mulanya}: {pada} is \"in\", {mula} is \"beginning\" and {-nya} makes it definite: \"in the beginning\". {adalah} stands for \"was\", since the verb shows no tense. The first clause says \"in the beginning was the Word\".\n\nIn the second, {itu} picks up what was just mentioned: {Firman itu}, \"that Word\", which English turns into \"the Word\". {bersama-sama dengan} is \"together with\".\n\nIn the third, {adalah} links two nouns: {Firman itu adalah Allah}, \"the Word was God\".\n\n## Why Firman\n\n{firman} is God's speech. Human speech is {kata} or {perkataan}. The same root gives the verb {berfirman}, used only when God speaks. Capitalized, {Firman} is Christ, and John 1:14 confirms it: the Word \"became man\", {menjadi manusia}.",
-        "es": "El versículo tiene tres frases cortas, y las tres giran en torno a {Firman}, la «Palabra».\n\n## Palabra por palabra\n\n{Pada mulanya}: {pada} es «en», {mula} es «comienzo» y {-nya} lo hace definido: «en el comienzo». {adalah} hace el papel de «era», porque el verbo no muestra tiempo. La primera frase dice «en el principio era la Palabra».\n\nEn la segunda, {itu} retoma lo ya dicho: {Firman itu}, «esa Palabra», que en español pasa a «la Palabra». {bersama-sama dengan} es «junto con».\n\nEn la tercera, {adalah} une dos nombres: {Firman itu adalah Allah}, «la Palabra era Dios».\n\n## Por qué Firman\n\n{firman} es el habla de Dios. El habla de las personas es {kata} o {perkataan}. La misma raíz da el verbo {berfirman}, que se usa solo cuando habla Dios. Con mayúscula, {Firman} es Cristo, y Juan 1:14 lo confirma: la Palabra «se hizo hombre», {menjadi manusia}."
+        "pt": "O versículo tem três frases curtas, e as três giram em torno de {Firman}, a «Palavra».\n\n## Palavra por palavra\n\n{Pada mulanya}: {pada} é «em», {mula} é «começo» e {-nya} o torna definido: «no começo». {adalah} faz o papel de «era», porque o verbo não mostra tempo. A primeira frase diz «no princípio era a Palavra».\n\nNa segunda, {itu} retoma o que já foi dito: {Firman itu}, «essa Palavra», que em português vira «a Palavra». {bersama-sama dengan} é «junto com».\n\nNa terceira, {adalah} liga dois nomes: {Firman itu adalah Allah}, «a Palavra era Deus».\n\n## Por que Firman\n\n{firman} é a fala de Deus. A fala das pessoas é {kata} ou {perkataan}. A mesma raiz dá o verbo {berfirman}, usado quando quem fala é Deus. Com maiúscula, {Firman} é Cristo, e João 1:14 o confirma: a Palavra «se tornou homem», {menjadi manusia}.",
+        "en": "The verse has three short clauses, and all three turn on {Firman}, the \"Word\".\n\n## Word by word\n\n{Pada mulanya}: {pada} is \"in\", {mula} is \"beginning\" and {-nya} makes it definite: \"in the beginning\". {adalah} stands for \"was\", since the verb shows no tense. The first clause says \"in the beginning was the Word\".\n\nIn the second, {itu} picks up what was just mentioned: {Firman itu}, \"that Word\", which English turns into \"the Word\". {bersama-sama dengan} is \"together with\".\n\nIn the third, {adalah} links two nouns: {Firman itu adalah Allah}, \"the Word was God\".\n\n## Why Firman\n\n{firman} is God's speech. Human speech is {kata} or {perkataan}. The same root gives the verb {berfirman}, used when the speaker is God. Capitalized, {Firman} is Christ, and John 1:14 confirms it: the Word \"became man\", {menjadi manusia}.",
+        "es": "El versículo tiene tres frases cortas, y las tres giran en torno a {Firman}, la «Palabra».\n\n## Palabra por palabra\n\n{Pada mulanya}: {pada} es «en», {mula} es «comienzo» y {-nya} lo hace definido: «en el comienzo». {adalah} hace el papel de «era», porque el verbo no muestra tiempo. La primera frase dice «en el principio era la Palabra».\n\nEn la segunda, {itu} retoma lo ya dicho: {Firman itu}, «esa Palabra», que en español pasa a «la Palabra». {bersama-sama dengan} es «junto con».\n\nEn la tercera, {adalah} une dos nombres: {Firman itu adalah Allah}, «la Palabra era Dios».\n\n## Por qué Firman\n\n{firman} es el habla de Dios. El habla de las personas es {kata} o {perkataan}. La misma raíz da el verbo {berfirman}, que se usa cuando quien habla es Dios. Con mayúscula, {Firman} es Cristo, y Juan 1:14 lo confirma: la Palabra «se hizo hombre», {menjadi manusia}."
       },
       "vocab": [
         {
@@ -2927,15 +2927,15 @@
         {
           "kind": "fill",
           "prompt": {
-            "pt": "Complete: «Tuhan adalah gembala___» («o Senhor é o meu pastor»).",
-            "en": "Fill in: \"Tuhan adalah gembala___\" (\"the Lord is my shepherd\").",
-            "es": "Completa: «Tuhan adalah gembala___» («el Señor es mi pastor»)."
+            "pt": "Complete com «meu pastor», a partir de {gembala}: «Tuhan adalah ___» («o Senhor é o meu pastor»).",
+            "en": "Fill in \"my shepherd\", from {gembala}: \"Tuhan adalah ___\" (\"the Lord is my shepherd\").",
+            "es": "Completa con «mi pastor», a partir de {gembala}: «Tuhan adalah ___» («el Señor es mi pastor»)."
           },
-          "answer": "ku",
+          "answer": "gembalaku",
           "hint": {
-            "pt": "É a forma colada de aku.",
-            "en": "It is the attached form of aku.",
-            "es": "Es la forma unida de aku."
+            "pt": "Junte ao nome a forma colada de aku.",
+            "en": "Add the attached form of aku to the noun.",
+            "es": "Une al nombre la forma unida de aku."
           },
           "explanation": {
             "pt": "{-ku} se cola ao nome: {gembalaku}.",
@@ -3051,9 +3051,9 @@
         "MAT.6.13"
       ],
       "body": {
-        "pt": "Escolher o «você» certo é parte da gramática, porque mostra respeito.\n\n## Na rua\n\nCom adultos, o mais seguro é não usar pronome, e sim {Bapak} «senhor, pai» ou {Ibu} «senhora, mãe»: {Ibu mau minum?} «a senhora quer beber?». {Anda} é formal e um pouco frio: aparece em anúncios e formulários. {kamu} é para amigos e crianças.\n\n## Na Bíblia\n\nA Terjemahan Baru usa {engkau} para «tu», inclusive ao falar com Deus, e {kamu} para «vós». {Engkau} e {Aku} com maiúscula indicam Deus ou Jesus.\n\n## Falar de alguém com respeito\n\n{beliau} é o «ele, ela» de respeito, para um pastor, um professor ou uma autoridade. Para Deus a Bíblia usa {Ia} e {Dia}, não {beliau}.\n\n## Irmãos\n\n{saudara} é «irmão, irmã» e serve de tratamento na igreja: {saudara-saudara} «irmãos».",
-        "en": "Choosing the right \"you\" is part of the grammar, because it shows respect.\n\n## In the street\n\nWith adults the safest choice is not a pronoun but {Bapak} \"sir, father\" or {Ibu} \"madam, mother\": {Ibu mau minum?} \"would you like a drink, ma'am?\". {Anda} is formal and a little cold: it appears in adverts and forms. {kamu} is for friends and children.\n\n## In the Bible\n\nThe Terjemahan Baru uses {engkau} for singular \"you\", even when speaking to God, and {kamu} for plural \"you\". Capitalized {Engkau} and {Aku} refer to God or Jesus.\n\n## Speaking about someone with respect\n\n{beliau} is the respectful \"he, she\", for a pastor, a teacher or an authority. For God the Bible uses {Ia} and {Dia}, not {beliau}.\n\n## Brothers and sisters\n\n{saudara} is \"brother, sister\" and is a form of address in church: {saudara-saudara} \"brothers and sisters\".",
-        "es": "Elegir el «tú» correcto es parte de la gramática, porque muestra respeto.\n\n## En la calle\n\nCon adultos lo más seguro es no usar pronombre, sino {Bapak} «señor, padre» o {Ibu} «señora, madre»: {Ibu mau minum?} «¿quiere beber, señora?». {Anda} es formal y algo frío: aparece en anuncios y formularios. {kamu} es para amigos y niños.\n\n## En la Biblia\n\nLa Terjemahan Baru usa {engkau} para «tú», también al hablar con Dios, y {kamu} para «vosotros». {Engkau} y {Aku} con mayúscula indican a Dios o a Jesús.\n\n## Hablar de alguien con respeto\n\n{beliau} es el «él, ella» de respeto, para un pastor, un profesor o una autoridad. Para Dios la Biblia usa {Ia} y {Dia}, no {beliau}.\n\n## Hermanos\n\n{saudara} es «hermano, hermana» y sirve de tratamiento en la iglesia: {saudara-saudara} «hermanos»."
+        "pt": "Escolher o «você» certo é parte da gramática, porque mostra respeito.\n\n## Na rua\n\nCom adultos, o mais seguro é não usar pronome, e sim {Bapak} «senhor, pai» ou {Ibu} «senhora, mãe»: {Ibu mau minum?} «a senhora quer beber?». Para chamar a pessoa, usa-se a forma curta: {Pak}, {Bu}. {Anda} é formal e um pouco frio: aparece em anúncios e formulários. {kamu} é para amigos e crianças.\n\n## Na Bíblia\n\nA Terjemahan Baru usa {engkau} para «tu», inclusive ao falar com Deus, e {kamu} para «vós». {Engkau} e {Aku} com maiúscula indicam Deus ou Jesus.\n\n## Falar de alguém com respeito\n\n{beliau} é o «ele, ela» de respeito, para um pastor, um professor ou uma autoridade. Para Deus a Bíblia usa {Ia} e {Dia}, não {beliau}.\n\n## Irmãos\n\n{saudara} é «irmão, irmã» e serve de tratamento na igreja: {saudara-saudara} «irmãos».",
+        "en": "Choosing the right \"you\" is part of the grammar, because it shows respect.\n\n## In the street\n\nWith adults the safest choice is not a pronoun but {Bapak} \"sir, father\" or {Ibu} \"madam, mother\": {Ibu mau minum?} \"would you like a drink, ma'am?\". To call or greet the person, use the short form: {Pak}, {Bu}. {Anda} is formal and a little cold: it appears in adverts and forms. {kamu} is for friends and children.\n\n## In the Bible\n\nThe Terjemahan Baru uses {engkau} for singular \"you\", even when speaking to God, and {kamu} for plural \"you\". Capitalized {Engkau} and {Aku} refer to God or Jesus.\n\n## Speaking about someone with respect\n\n{beliau} is the respectful \"he, she\", for a pastor, a teacher or an authority. For God the Bible uses {Ia} and {Dia}, not {beliau}.\n\n## Brothers and sisters\n\n{saudara} is \"brother, sister\" and is a form of address in church: {saudara-saudara} \"brothers and sisters\".",
+        "es": "Elegir el «tú» correcto es parte de la gramática, porque muestra respeto.\n\n## En la calle\n\nCon adultos lo más seguro es no usar pronombre, sino {Bapak} «señor, padre» o {Ibu} «señora, madre»: {Ibu mau minum?} «¿quiere beber, señora?». Para llamar a la persona se usa la forma corta: {Pak}, {Bu}. {Anda} es formal y algo frío: aparece en anuncios y formularios. {kamu} es para amigos y niños.\n\n## En la Biblia\n\nLa Terjemahan Baru usa {engkau} para «tú», también al hablar con Dios, y {kamu} para «vosotros». {Engkau} y {Aku} con mayúscula indican a Dios o a Jesús.\n\n## Hablar de alguien con respeto\n\n{beliau} es el «él, ella» de respeto, para un pastor, un profesor o una autoridad. Para Dios la Biblia usa {Ia} y {Dia}, no {beliau}.\n\n## Hermanos\n\n{saudara} es «hermano, hermana» y sirve de tratamiento en la iglesia: {saudara-saudara} «hermanos»."
       },
       "vocab": [
         {
@@ -3179,7 +3179,7 @@
           }
         },
         {
-          "text": "Selamat pagi, Bapak.",
+          "text": "Selamat pagi, Pak.",
           "gloss": {
             "pt": "Bom dia, senhor.",
             "en": "Good morning, sir.",
@@ -3874,14 +3874,14 @@
       "notes": [
         {
           "label": {
-            "pt": "Raízes de uma sílaba",
-            "en": "One-syllable roots",
-            "es": "Raíces de una sílaba"
+            "pt": "Raízes de uma sílaba e exceções",
+            "en": "One-syllable roots and exceptions",
+            "es": "Raíces de una sílaba y excepciones"
           },
           "text": {
-            "pt": "Raízes muito curtas recebem {menge-}: {cek} «conferir» dá {mengecek}.",
-            "en": "Very short roots take {menge-}: {cek} \"check\" gives {mengecek}.",
-            "es": "Las raíces muy cortas toman {menge-}: {cek} «revisar» da {mengecek}."
+            "pt": "Raízes muito curtas recebem {menge-}: {cek} «conferir» dá {mengecek}. E há exceções à queda da letra: {mempunyai}, de {punya}, guarda o p.",
+            "en": "Very short roots take {menge-}: {cek} \"check\" gives {mengecek}. And there are exceptions to the dropped letter: {mempunyai}, from {punya}, keeps its p.",
+            "es": "Las raíces muy cortas toman {menge-}: {cek} «revisar» da {mengecek}. Y hay excepciones a la caída de la letra: {mempunyai}, de {punya}, conserva la p."
           }
         }
       ],
@@ -4282,7 +4282,7 @@
           "gloss": {
             "pt": "Portanto, orai assim.",
             "en": "Pray, then, like this.",
-            "es": "Oren, pues, así."
+            "es": "Orad, pues, así."
           }
         },
         {
@@ -5210,9 +5210,9 @@
         "MAT.5.6"
       ],
       "body": {
-        "pt": "Os dois sufixos trabalham junto com {meN-} ou {di-} e mudam quem ou o que recebe a ação.\n\n## -kan: fazer ficar, fazer acontecer\n\n{bersih} «limpo» dá {membersihkan} «limpar». {hidup} «viver» dá {menghidupkan} «dar vida». {selamat} «salvo» dá {menyelamatkan} «salvar».\n\n## -kan: para alguém\n\n{membeli} «comprar» dá {membelikan} «comprar para»: {ibu membelikan anak buku} «a mãe compra um livro para o filho».\n\n## -i: o alvo é uma pessoa ou lugar\n\n{kasih} «amor» dá {mengasihi} «amar alguém». {datang} dá {mendatangi} «ir até alguém». {naik} «subir» dá {menaiki} «subir em».\n\n## O par\n\nCom «dar»: {memberikan buku kepada dia} põe o livro primeiro; {memberi dia buku} põe a pessoa (aqui o i é da raiz {beri}, não o sufixo). Com «enviar»: {mengirimkan surat} tem a carta como objeto; {mengirimi dia surat} tem a pessoa.",
-        "en": "Both suffixes work together with {meN-} or {di-} and change who or what receives the action.\n\n## -kan: make it so\n\n{bersih} \"clean\" gives {membersihkan} \"to clean\". {hidup} \"live\" gives {menghidupkan} \"give life to\". {selamat} \"safe\" gives {menyelamatkan} \"save\".\n\n## -kan: for someone\n\n{membeli} \"buy\" gives {membelikan} \"buy for\": {ibu membelikan anak buku} \"mother buys the child a book\".\n\n## -i: the target is a person or place\n\n{kasih} \"love\" gives {mengasihi} \"love someone\". {datang} gives {mendatangi} \"go up to someone\". {naik} \"go up\" gives {menaiki} \"climb onto\".\n\n## The pair\n\nWith \"give\": {memberikan buku kepada dia} puts the book first; {memberi dia buku} puts the person first (here the i belongs to the root {beri}; it is not the suffix). With \"send\": {mengirimkan surat} takes the letter as its object; {mengirimi dia surat} takes the person.",
-        "es": "Los dos sufijos trabajan junto con {meN-} o {di-} y cambian quién o qué recibe la acción.\n\n## -kan: hacer que sea así\n\n{bersih} «limpio» da {membersihkan} «limpiar». {hidup} «vivir» da {menghidupkan} «dar vida». {selamat} «a salvo» da {menyelamatkan} «salvar».\n\n## -kan: para alguien\n\n{membeli} «comprar» da {membelikan} «comprar para»: {ibu membelikan anak buku} «la madre compra un libro para el hijo».\n\n## -i: la meta es una persona o un lugar\n\n{kasih} «amor» da {mengasihi} «amar a alguien». {datang} da {mendatangi} «ir hasta alguien». {naik} «subir» da {menaiki} «subirse a».\n\n## La pareja\n\nCon «dar»: {memberikan buku kepada dia} pone primero el libro; {memberi dia buku} pone a la persona (aquí la i es de la raíz {beri}, no el sufijo). Con «enviar»: {mengirimkan surat} tiene la carta como objeto; {mengirimi dia surat} tiene a la persona."
+        "pt": "Os dois sufixos trabalham junto com {meN-} ou {di-} e mudam quem ou o que recebe a ação.\n\n## -kan: fazer ficar, fazer acontecer\n\n{bersih} «limpo» dá {membersihkan} «limpar». {hidup} «viver» dá {menghidupkan} «dar vida». {selamat} «salvo» dá {menyelamatkan} «salvar».\n\n## -kan: para alguém\n\n{membeli} «comprar» dá {membelikan} «comprar para»: {ibu membelikan anaknya buku} «a mãe compra um livro para o filho dela».\n\n## -i: o alvo é uma pessoa ou lugar\n\n{kasih} «amor» dá {mengasihi} «amar alguém». {datang} dá {mendatangi} «ir até alguém». {naik} «subir» dá {menaiki} «subir em».\n\n## O par\n\nCom «dar»: {memberikan buku kepada dia} põe o livro primeiro; {memberi dia buku} põe a pessoa (aqui o i é da raiz {beri}, não o sufixo). Com «enviar»: {mengirimkan surat} tem a carta como objeto; {mengirimi dia surat} tem a pessoa.",
+        "en": "Both suffixes work together with {meN-} or {di-} and change who or what receives the action.\n\n## -kan: make it so\n\n{bersih} \"clean\" gives {membersihkan} \"to clean\". {hidup} \"live\" gives {menghidupkan} \"give life to\". {selamat} \"safe\" gives {menyelamatkan} \"save\".\n\n## -kan: for someone\n\n{membeli} \"buy\" gives {membelikan} \"buy for\": {ibu membelikan anaknya buku} \"mother buys her child a book\".\n\n## -i: the target is a person or place\n\n{kasih} \"love\" gives {mengasihi} \"love someone\". {datang} gives {mendatangi} \"go up to someone\". {naik} \"go up\" gives {menaiki} \"climb onto\".\n\n## The pair\n\nWith \"give\": {memberikan buku kepada dia} puts the book first; {memberi dia buku} puts the person first (here the i belongs to the root {beri}; it is not the suffix). With \"send\": {mengirimkan surat} takes the letter as its object; {mengirimi dia surat} takes the person.",
+        "es": "Los dos sufijos trabajan junto con {meN-} o {di-} y cambian quién o qué recibe la acción.\n\n## -kan: hacer que sea así\n\n{bersih} «limpio» da {membersihkan} «limpiar». {hidup} «vivir» da {menghidupkan} «dar vida». {selamat} «a salvo» da {menyelamatkan} «salvar».\n\n## -kan: para alguien\n\n{membeli} «comprar» da {membelikan} «comprar para»: {ibu membelikan anaknya buku} «la madre compra un libro para su hijo».\n\n## -i: la meta es una persona o un lugar\n\n{kasih} «amor» da {mengasihi} «amar a alguien». {datang} da {mendatangi} «ir hasta alguien». {naik} «subir» da {menaiki} «subirse a».\n\n## La pareja\n\nCon «dar»: {memberikan buku kepada dia} pone primero el libro; {memberi dia buku} pone a la persona (aquí la i es de la raíz {beri}, no el sufijo). Con «enviar»: {mengirimkan surat} tiene la carta como objeto; {mengirimi dia surat} tiene a la persona."
       },
       "vocab": [
         {
@@ -5435,9 +5435,9 @@
             "es": "membersihkan"
           },
           {
-            "pt": "berbersih",
-            "en": "berbersih",
-            "es": "berbersih"
+            "pt": "kebersihan",
+            "en": "kebersihan",
+            "es": "kebersihan"
           },
           {
             "pt": "terbersih",
@@ -5475,9 +5475,9 @@
         {
           "kind": "choose",
           "prompt": {
-            "pt": "«Ibu membelikan anak buku»: para quem é o livro?",
-            "en": "\"Ibu membelikan anak buku\": who is the book for?",
-            "es": "«Ibu membelikan anak buku»: ¿para quién es el libro?"
+            "pt": "«Ibu membelikan anaknya buku»: para quem é o livro?",
+            "en": "\"Ibu membelikan anaknya buku\": who is the book for?",
+            "es": "«Ibu membelikan anaknya buku»: ¿para quién es el libro?"
           },
           "options": [
             {
@@ -5580,9 +5580,9 @@
         "JHN.11.25"
       ],
       "body": {
-        "pt": "Quatro moldes fazem nomes a partir de verbos e adjetivos. Quem os reconhece adivinha metade do vocabulário da Bíblia.\n\n## ke-…-an: a ideia\n\n{benar} «verdadeiro» dá {kebenaran} «verdade». {bangkit} «levantar-se» dá {kebangkitan} «ressurreição». {raja} «rei» dá {kerajaan} «reino». {baik} dá {kebaikan} «bondade».\n\n## pe-: quem faz\n\n{kerja} dá {pekerja} «trabalhador». Quando o verbo usa {meN-}, a nasal aparece também aqui: {menulis}, {penulis} «escritor»; {membaca}, {pembaca} «leitor».\n\n## peN-…-an e per-…-an: a ação\n\n{mengampuni} «perdoar» dá {pengampunan} «perdão». {berjanji} «prometer» dá {perjanjian} «promessa, aliança», como em {Perjanjian Baru} «Novo Testamento».\n\n## -an: a coisa\n\n{makan} dá {makanan} «comida», {minum} dá {minuman} «bebida», {tulis} dá {tulisan} «texto escrito».",
-        "en": "Four patterns turn verbs and adjectives into nouns. If you recognize them you can guess half the vocabulary of the Bible.\n\n## ke-…-an: the idea\n\n{benar} \"true\" gives {kebenaran} \"truth\". {bangkit} \"rise\" gives {kebangkitan} \"resurrection\". {raja} \"king\" gives {kerajaan} \"kingdom\". {baik} gives {kebaikan} \"goodness\".\n\n## pe-: the doer\n\n{kerja} gives {pekerja} \"worker\". When the verb uses {meN-}, the nasal shows up here too: {menulis}, {penulis} \"writer\"; {membaca}, {pembaca} \"reader\".\n\n## peN-…-an and per-…-an: the action\n\n{mengampuni} \"forgive\" gives {pengampunan} \"forgiveness\". {berjanji} \"promise\" gives {perjanjian} \"promise, covenant\", as in {Perjanjian Baru} \"New Testament\".\n\n## -an: the thing\n\n{makan} gives {makanan} \"food\", {minum} gives {minuman} \"drink\", {tulis} gives {tulisan} \"written text\".",
-        "es": "Cuatro moldes hacen nombres a partir de verbos y adjetivos. Quien los reconoce adivina la mitad del vocabulario de la Biblia.\n\n## ke-…-an: la idea\n\n{benar} «verdadero» da {kebenaran} «verdad». {bangkit} «levantarse» da {kebangkitan} «resurrección». {raja} «rey» da {kerajaan} «reino». {baik} da {kebaikan} «bondad».\n\n## pe-: quien hace\n\n{kerja} da {pekerja} «trabajador». Cuando el verbo usa {meN-}, la nasal aparece también aquí: {menulis}, {penulis} «escritor»; {membaca}, {pembaca} «lector».\n\n## peN-…-an y per-…-an: la acción\n\n{mengampuni} «perdonar» da {pengampunan} «perdón». {berjanji} «prometer» da {perjanjian} «promesa, pacto», como en {Perjanjian Baru} «Nuevo Testamento».\n\n## -an: la cosa\n\n{makan} da {makanan} «comida», {minum} da {minuman} «bebida», {tulis} da {tulisan} «texto escrito»."
+        "pt": "Quatro moldes fazem nomes a partir de outras palavras. Quem os reconhece adivinha boa parte do vocabulário da Bíblia.\n\n## ke-…-an: a ideia\n\n{benar} «verdadeiro» dá {kebenaran} «verdade». {bangkit} «levantar-se» dá {kebangkitan} «ressurreição». {raja} «rei» dá {kerajaan} «reino». {baik} dá {kebaikan} «bondade».\n\n## pe-: quem faz\n\n{kerja} dá {pekerja} «trabalhador». Quando o verbo usa {meN-}, a nasal aparece também aqui: {menulis}, {penulis} «escritor»; {membaca}, {pembaca} «leitor».\n\n## peN-…-an e per-…-an: a ação\n\n{mengampuni} «perdoar» dá {pengampunan} «perdão». {berjanji} «prometer» dá {perjanjian} «promessa, aliança», como em {Perjanjian Baru} «Novo Testamento».\n\n## -an: a coisa\n\n{makan} dá {makanan} «comida», {minum} dá {minuman} «bebida», {tulis} dá {tulisan} «texto escrito».",
+        "en": "Four patterns make nouns from other words. If you recognize them you can guess a good part of the vocabulary of the Bible.\n\n## ke-…-an: the idea\n\n{benar} \"true\" gives {kebenaran} \"truth\". {bangkit} \"rise\" gives {kebangkitan} \"resurrection\". {raja} \"king\" gives {kerajaan} \"kingdom\". {baik} gives {kebaikan} \"goodness\".\n\n## pe-: the doer\n\n{kerja} gives {pekerja} \"worker\". When the verb uses {meN-}, the nasal shows up here too: {menulis}, {penulis} \"writer\"; {membaca}, {pembaca} \"reader\".\n\n## peN-…-an and per-…-an: the action\n\n{mengampuni} \"forgive\" gives {pengampunan} \"forgiveness\". {berjanji} \"promise\" gives {perjanjian} \"promise, covenant\", as in {Perjanjian Baru} \"New Testament\".\n\n## -an: the thing\n\n{makan} gives {makanan} \"food\", {minum} gives {minuman} \"drink\", {tulis} gives {tulisan} \"written text\".",
+        "es": "Cuatro moldes hacen nombres a partir de otras palabras. Quien los reconoce adivina buena parte del vocabulario de la Biblia.\n\n## ke-…-an: la idea\n\n{benar} «verdadero» da {kebenaran} «verdad». {bangkit} «levantarse» da {kebangkitan} «resurrección». {raja} «rey» da {kerajaan} «reino». {baik} da {kebaikan} «bondad».\n\n## pe-: quien hace\n\n{kerja} da {pekerja} «trabajador». Cuando el verbo usa {meN-}, la nasal aparece también aquí: {menulis}, {penulis} «escritor»; {membaca}, {pembaca} «lector».\n\n## peN-…-an y per-…-an: la acción\n\n{mengampuni} «perdonar» da {pengampunan} «perdón». {berjanji} «prometer» da {perjanjian} «promesa, pacto», como en {Perjanjian Baru} «Nuevo Testamento».\n\n## -an: la cosa\n\n{makan} da {makanan} «comida», {minum} da {minuman} «bebida», {tulis} da {tulisan} «texto escrito»."
       },
       "vocab": [
         {
@@ -6281,9 +6281,9 @@
         "REV.21.4"
       ],
       "body": {
-        "pt": "{ada} é «haver, existir, estar»: {ada masalah} «há um problema», {dia ada di rumah} «ele está em casa». O contrário é {tidak ada} «não há».\n\n## ada e adalah\n\nParecem irmãs, mas fazem trabalhos diferentes. {ada} diz que algo existe ou está num lugar. {adalah} liga dois nomes: «A é B». {adalah} se nega com {bukan}.\n\n## Quantidade\n\n{banyak} «muito, muitos», {sedikit} «pouco», {beberapa} «alguns», {semua} e {segala} «todo, todos». Todos vêm antes do nome: {banyak orang}, {beberapa hari}.\n\n## Mais, menos, igual\n\n{lebih besar daripada} «maior que», {kurang besar} «menos grande», {paling besar} «o maior». Para igualdade, {se-} cola no adjetivo: {sebesar rumah} «do tamanho de uma casa». Com «muito» de intensidade, use {sangat} antes ou {sekali} depois: {sangat baik}, {baik sekali}.",
-        "en": "{ada} is \"there is, exist, be somewhere\": {ada masalah} \"there is a problem\", {dia ada di rumah} \"he is at home\". The opposite is {tidak ada} \"there is not\".\n\n## ada and adalah\n\nThey look like sisters but do different jobs. {ada} says that something exists or is in a place. {adalah} links two nouns: \"A is B\". {adalah} is negated with {bukan}.\n\n## Quantity\n\n{banyak} \"many, much\", {sedikit} \"few, little\", {beberapa} \"some\", {semua} and {segala} \"all\". They all come before the noun: {banyak orang}, {beberapa hari}.\n\n## More, less, equal\n\n{lebih besar daripada} \"bigger than\", {kurang besar} \"less big\", {paling besar} \"the biggest\". For equality, {se-} attaches to the adjective: {sebesar rumah} \"as big as a house\". For \"very\", use {sangat} before or {sekali} after: {sangat baik}, {baik sekali}.",
-        "es": "{ada} es «haber, existir, estar»: {ada masalah} «hay un problema», {dia ada di rumah} «él está en casa». Lo contrario es {tidak ada} «no hay».\n\n## ada y adalah\n\nParecen hermanas, pero hacen trabajos distintos. {ada} dice que algo existe o está en un lugar. {adalah} une dos nombres: «A es B». {adalah} se niega con {bukan}.\n\n## Cantidad\n\n{banyak} «mucho, muchos», {sedikit} «poco», {beberapa} «algunos», {semua} y {segala} «todo, todos». Todos van antes del nombre: {banyak orang}, {beberapa hari}.\n\n## Más, menos, igual\n\n{lebih besar daripada} «más grande que», {kurang besar} «menos grande», {paling besar} «el más grande». Para la igualdad, {se-} se une al adjetivo: {sebesar rumah} «del tamaño de una casa». Para «muy», usa {sangat} antes o {sekali} después: {sangat baik}, {baik sekali}."
+        "pt": "{ada} é «haver, existir, estar»: {ada masalah} «há um problema», {dia ada di rumah} «ele está em casa». O contrário é {tidak ada} «não há».\n\n## ada e adalah\n\nParecem irmãs, mas fazem trabalhos diferentes. {ada} diz que algo existe ou está num lugar. {adalah} liga dois nomes: «A é B». {adalah} se nega com {bukan}.\n\n## Quantidade\n\n{banyak} «muito, muitos», {sedikit} «pouco», {beberapa} «alguns», {semua} e {segala} «todo, todos». Todos vêm antes do nome: {banyak orang}, {beberapa hari}.\n\n## Mais, menos, igual\n\n{lebih besar daripada} «maior que», {kurang besar} «menos grande, não grande o bastante», {paling besar} «o maior». Para igualdade, {se-} cola no adjetivo: {sebesar rumah} «do tamanho de uma casa». Com «muito» de intensidade, use {sangat} antes ou {sekali} depois: {sangat baik}, {baik sekali}.",
+        "en": "{ada} is \"there is, exist, be somewhere\": {ada masalah} \"there is a problem\", {dia ada di rumah} \"he is at home\". The opposite is {tidak ada} \"there is not\".\n\n## ada and adalah\n\nThey look like sisters but do different jobs. {ada} says that something exists or is in a place. {adalah} links two nouns: \"A is B\". {adalah} is negated with {bukan}.\n\n## Quantity\n\n{banyak} \"many, much\", {sedikit} \"few, little\", {beberapa} \"some\", {semua} and {segala} \"all\". They all come before the noun: {banyak orang}, {beberapa hari}.\n\n## More, less, equal\n\n{lebih besar daripada} \"bigger than\", {kurang besar} \"less big, not big enough\", {paling besar} \"the biggest\". For equality, {se-} attaches to the adjective: {sebesar rumah} \"as big as a house\". For \"very\", use {sangat} before or {sekali} after: {sangat baik}, {baik sekali}.",
+        "es": "{ada} es «haber, existir, estar»: {ada masalah} «hay un problema», {dia ada di rumah} «él está en casa». Lo contrario es {tidak ada} «no hay».\n\n## ada y adalah\n\nParecen hermanas, pero hacen trabajos distintos. {ada} dice que algo existe o está en un lugar. {adalah} une dos nombres: «A es B». {adalah} se niega con {bukan}.\n\n## Cantidad\n\n{banyak} «mucho, muchos», {sedikit} «poco», {beberapa} «algunos», {semua} y {segala} «todo, todos». Todos van antes del nombre: {banyak orang}, {beberapa hari}.\n\n## Más, menos, igual\n\n{lebih besar daripada} «más grande que», {kurang besar} «menos grande, no lo bastante grande», {paling besar} «el más grande». Para la igualdad, {se-} se une al adjetivo: {sebesar rumah} «del tamaño de una casa». Para «muy», usa {sangat} antes o {sekali} después: {sangat baik}, {baik sekali}."
       },
       "vocab": [
         {
@@ -6379,9 +6379,9 @@
         {
           "n": "2",
           "text": {
-            "pt": "«Não há» é sempre {tidak ada}.",
-            "en": "\"There is not\" is always {tidak ada}.",
-            "es": "«No hay» es siempre {tidak ada}."
+            "pt": "«Não há» se diz {tidak ada}.",
+            "en": "\"There is not\" is {tidak ada}.",
+            "es": "«No hay» se dice {tidak ada}."
           }
         },
         {
@@ -7394,9 +7394,9 @@
             3
           ],
           "explanation": {
-            "pt": "As duas primeiras abrem Mateus 7:7.",
-            "en": "The first two open Matthew 7:7.",
-            "es": "Las dos primeras abren Mateo 7:7."
+            "pt": "As duas primeiras estão em Mateus 7:7.",
+            "en": "The first two are in Matthew 7:7.",
+            "es": "Las dos primeras están en Mateo 7:7."
           }
         }
       ]
@@ -7569,7 +7569,7 @@
         {
           "text": "Hari ini telah lahir bagimu Juruselamat",
           "gloss": {
-            "pt": "Hoje vos nasceu o Salvador.",
+            "pt": "Hoje vos nasceu um Salvador.",
             "en": "Today a Savior has been born to you.",
             "es": "Hoy os ha nacido un Salvador."
           }
@@ -8190,9 +8190,9 @@
         "MAT.5.3"
       ],
       "body": {
-        "pt": "As de uso diário são {dan} «e», {atau} «ou», {tetapi} «mas», {karena} e {sebab} «porque».\n\n## Mas, de duas formas\n\n{tetapi} é o «mas» comum: {tidak kaya, tetapi baik} «não é rico, mas é bom». {melainkan} vem depois de {bukan} ou {tidak} quando a segunda parte corrige a primeira: {tidak binasa, melainkan beroleh hidup} «não pereça, mas tenha vida». É o nosso «e sim».\n\n## Condição e finalidade\n\n{kalau} e {jika} são «se»; {jika} é mais formal. {supaya} e {agar} são «para que»: {supaya setiap orang percaya}.\n\n## Embora\n\n{walaupun}, {meskipun} e {sekalipun} querem dizer «embora, ainda que». A segunda parte costuma trazer {tetapi} ou nada.\n\n## Tempo\n\n{ketika} «quando», {sebelum} «antes de», {sesudah} e {setelah} «depois de», {sampai} «até».",
-        "en": "The everyday ones are {dan} \"and\", {atau} \"or\", {tetapi} \"but\", {karena} and {sebab} \"because\".\n\n## Two kinds of \"but\"\n\n{tetapi} is the plain \"but\": {tidak kaya, tetapi baik} \"not rich, but good\". {melainkan} follows {bukan} or {tidak} when the second part corrects the first: {tidak binasa, melainkan beroleh hidup} \"not perish but have life\". It is \"but rather\".\n\n## Condition and purpose\n\n{kalau} and {jika} are \"if\"; {jika} is more formal. {supaya} and {agar} are \"so that\": {supaya setiap orang percaya}.\n\n## Although\n\n{walaupun}, {meskipun} and {sekalipun} mean \"although, even though\". The second part often has {tetapi} or nothing.\n\n## Time\n\n{ketika} \"when\", {sebelum} \"before\", {sesudah} and {setelah} \"after\", {sampai} \"until\".",
-        "es": "Las de uso diario son {dan} «y», {atau} «o», {tetapi} «pero», {karena} y {sebab} «porque».\n\n## Dos clases de «pero»\n\n{tetapi} es el «pero» común: {tidak kaya, tetapi baik} «no es rico, pero es bueno». {melainkan} va tras {bukan} o {tidak} cuando la segunda parte corrige a la primera: {tidak binasa, melainkan beroleh hidup} «no se pierda, sino que tenga vida». Es nuestro «sino».\n\n## Condición y finalidad\n\n{kalau} y {jika} son «si»; {jika} es más formal. {supaya} y {agar} son «para que»: {supaya setiap orang percaya}.\n\n## Aunque\n\n{walaupun}, {meskipun} y {sekalipun} quieren decir «aunque». La segunda parte suele llevar {tetapi} o nada.\n\n## Tiempo\n\n{ketika} «cuando», {sebelum} «antes de», {sesudah} y {setelah} «después de», {sampai} «hasta»."
+        "pt": "As de uso diário são {dan} «e», {atau} «ou», {tetapi} «mas», {karena} e {sebab} «porque».\n\n## Mas, de duas formas\n\n{tetapi} é o «mas» comum: {tidak kaya, tetapi baik} «não é rico, mas é bom». {melainkan} vem depois de {bukan} ou {tidak} quando a segunda parte corrige a primeira: {tidak binasa, melainkan beroleh hidup} «não pereça, mas tenha vida». É o nosso «e sim».\n\n## Condição e finalidade\n\n{kalau} e {jika} são «se»; {jika} é mais formal. {supaya} e {agar} são «para que»: {supaya setiap orang percaya}.\n\n## Embora\n\n{walaupun}, {meskipun} e {sekalipun} querem dizer «embora, ainda que». Na norma atual, a segunda parte vem sem {tetapi}, que ainda se ouve na fala e aparece na Bíblia.\n\n## Tempo\n\n{ketika} «quando», {sebelum} «antes de», {sesudah} e {setelah} «depois de», {sampai} «até».",
+        "en": "The everyday ones are {dan} \"and\", {atau} \"or\", {tetapi} \"but\", {karena} and {sebab} \"because\".\n\n## Two kinds of \"but\"\n\n{tetapi} is the plain \"but\": {tidak kaya, tetapi baik} \"not rich, but good\". {melainkan} follows {bukan} or {tidak} when the second part corrects the first: {tidak binasa, melainkan beroleh hidup} \"not perish but have life\". It is \"but rather\".\n\n## Condition and purpose\n\n{kalau} and {jika} are \"if\"; {jika} is more formal. {supaya} and {agar} are \"so that\": {supaya setiap orang percaya}.\n\n## Although\n\n{walaupun}, {meskipun} and {sekalipun} mean \"although, even though\". In current standard usage the second part has no {tetapi}, though you will still hear it in speech and find it in the Bible.\n\n## Time\n\n{ketika} \"when\", {sebelum} \"before\", {sesudah} and {setelah} \"after\", {sampai} \"until\".",
+        "es": "Las de uso diario son {dan} «y», {atau} «o», {tetapi} «pero», {karena} y {sebab} «porque».\n\n## Dos clases de «pero»\n\n{tetapi} es el «pero» común: {tidak kaya, tetapi baik} «no es rico, pero es bueno». {melainkan} va tras {bukan} o {tidak} cuando la segunda parte corrige a la primera: {tidak binasa, melainkan beroleh hidup} «no se pierda, sino que tenga vida». Es nuestro «sino».\n\n## Condición y finalidad\n\n{kalau} y {jika} son «si»; {jika} es más formal. {supaya} y {agar} son «para que»: {supaya setiap orang percaya}.\n\n## Aunque\n\n{walaupun}, {meskipun} y {sekalipun} quieren decir «aunque». En la norma actual la segunda parte va sin {tetapi}, que todavía se oye en el habla y aparece en la Biblia.\n\n## Tiempo\n\n{ketika} «cuando», {sebelum} «antes de», {sesudah} y {setelah} «después de», {sampai} «hasta»."
       },
       "vocab": [
         {
@@ -8473,9 +8473,9 @@
         {
           "kind": "fill",
           "prompt": {
-            "pt": "Complete: «Dia menangis ___ sahabatnya mati» («chorou porque o amigo morreu»).",
-            "en": "Fill in: \"Dia menangis ___ sahabatnya mati\" (\"he wept because his friend died\").",
-            "es": "Completa: «Dia menangis ___ sahabatnya mati» («lloró porque su amigo murió»)."
+            "pt": "Complete: «Dia menangis ___ sahabatnya meninggal» («chorou porque o amigo morreu»).",
+            "en": "Fill in: \"Dia menangis ___ sahabatnya meninggal\" (\"he wept because his friend died\").",
+            "es": "Completa: «Dia menangis ___ sahabatnya meninggal» («lloró porque su amigo murió»)."
           },
           "answer": "karena",
           "hint": {
@@ -8728,9 +8728,9 @@
         {
           "text": "Kita tahu sekarang, bahwa Allah turut bekerja dalam segala sesuatu",
           "gloss": {
-            "pt": "Sabemos que Deus age em todas as coisas.",
-            "en": "We know that God works in all things.",
-            "es": "Sabemos que Dios obra en todas las cosas."
+            "pt": "Sabemos agora que Deus age em todas as coisas.",
+            "en": "We know now that God works in all things.",
+            "es": "Sabemos ahora que Dios obra en todas las cosas."
           }
         },
         {
@@ -9282,7 +9282,7 @@
         "GEN.1.1-5"
       ],
       "body": {
-        "pt": "O começo da Bíblia usa quase tudo o que o curso já mostrou.\n\n## Versículo 1\n\n{menciptakan} «criar» vem de {cipta}, com {meN-} e {-kan}. {langit dan bumi} é «céu e terra».\n\n## Versículo 2\n\n{belum berbentuk} é «ainda sem forma»: {belum}, porque a forma viria. {kosong} é «vazia». {Roh Allah} é «o Espírito de Deus», com o dono depois.\n\n## Versículo 3\n\n{Berfirmanlah Allah}: verbo na frente com {-lah}, estilo de narrativa. {Jadilah terang} é «haja luz». E o resultado: {lalu terang itu jadi} «então a luz surgiu», com {itu} porque a luz já foi citada.\n\n## Versículos 4 e 5\n\n{dipisahkan-Nyalah} «separou ele»: passiva com {di-}, {-Nya} como autor e {-lah} de destaque. {menamai} «dar nome a» vem de {nama}, com {-i}. No fim, {hari pertama} «o primeiro dia».",
+        "pt": "O começo da Bíblia usa quase tudo o que o curso já mostrou.\n\n## Versículo 1\n\n{menciptakan} «criar» vem de {cipta}, com {meN-} e {-kan}. {langit dan bumi} é «céu e terra».\n\n## Versículo 2\n\n{belum berbentuk} é «ainda sem forma»: {belum}, porque a forma viria. {kosong} é «vazia». {Roh Allah} é «o Espírito de Deus», com o dono depois.\n\n## Versículo 3\n\n{Berfirmanlah Allah}: verbo na frente com {-lah}, estilo de narrativa. {Jadilah terang} é «haja luz». E o resultado: {lalu terang itu jadi} «então a luz surgiu», com {itu} porque a luz já foi citada.\n\n## Versículos 4 e 5\n\n{dipisahkan-Nyalah} «ele separou»: passiva com {di-}, {-Nya} como autor e {-lah} de destaque. {menamai} «dar nome a» vem de {nama}, com {-i}. No fim, {hari pertama} «o primeiro dia».",
         "en": "The opening of the Bible uses almost everything the course has shown.\n\n## Verse 1\n\n{menciptakan} \"create\" comes from {cipta}, with {meN-} and {-kan}. {langit dan bumi} is \"sky and earth\".\n\n## Verse 2\n\n{belum berbentuk} is \"not yet formed\": {belum}, because the form was still to come. {kosong} is \"empty\". {Roh Allah} is \"the Spirit of God\", with the owner second.\n\n## Verse 3\n\n{Berfirmanlah Allah}: verb first with {-lah}, narrative style. {Jadilah terang} is \"let there be light\". And the result: {lalu terang itu jadi} \"then the light came to be\", with {itu} because light was already mentioned.\n\n## Verses 4 and 5\n\n{dipisahkan-Nyalah} \"he separated\": passive with {di-}, {-Nya} as the doer and {-lah} for emphasis. {menamai} \"to name\" comes from {nama}, with {-i}. At the end, {hari pertama} \"the first day\".",
         "es": "El comienzo de la Biblia usa casi todo lo que el curso ya mostró.\n\n## Versículo 1\n\n{menciptakan} «crear» viene de {cipta}, con {meN-} y {-kan}. {langit dan bumi} es «cielo y tierra».\n\n## Versículo 2\n\n{belum berbentuk} es «todavía sin forma»: {belum}, porque la forma iba a llegar. {kosong} es «vacía». {Roh Allah} es «el Espíritu de Dios», con el dueño después.\n\n## Versículo 3\n\n{Berfirmanlah Allah}: verbo delante con {-lah}, estilo de narración. {Jadilah terang} es «sea la luz». Y el resultado: {lalu terang itu jadi} «entonces surgió la luz», con {itu} porque la luz ya se había mencionado.\n\n## Versículos 4 y 5\n\n{dipisahkan-Nyalah} «él separó»: pasiva con {di-}, {-Nya} como autor y {-lah} de énfasis. {menamai} «dar nombre a» viene de {nama}, con {-i}. Al final, {hari pertama} «el primer día»."
       },
@@ -9404,9 +9404,9 @@
         {
           "text": "Bumi belum berbentuk dan kosong",
           "gloss": {
-            "pt": "A terra era sem forma e vazia.",
-            "en": "The earth was formless and empty.",
-            "es": "La tierra estaba desordenada y vacía."
+            "pt": "A terra ainda estava sem forma e vazia.",
+            "en": "The earth was still formless and empty.",
+            "es": "La tierra todavía estaba sin forma y vacía."
           }
         },
         {
@@ -9867,15 +9867,15 @@
         {
           "kind": "fill",
           "prompt": {
-            "pt": "Complete: «Ia menyegarkan jiwa___» («ele renova a minha alma»).",
-            "en": "Fill in: \"Ia menyegarkan jiwa___\" (\"he refreshes my soul\").",
-            "es": "Completa: «Ia menyegarkan jiwa___» («él renueva mi alma»)."
+            "pt": "Complete com «minha alma», a partir de {jiwa}: «Ia menyegarkan ___» («ele renova a minha alma»).",
+            "en": "Fill in \"my soul\", from {jiwa}: \"Ia menyegarkan ___\" (\"he refreshes my soul\").",
+            "es": "Completa con «mi alma», a partir de {jiwa}: «Ia menyegarkan ___» («él renueva mi alma»)."
           },
-          "answer": "ku",
+          "answer": "jiwaku",
           "hint": {
-            "pt": "«Meu, minha».",
-            "en": "\"My\".",
-            "es": "«Mi»."
+            "pt": "O dono se cola no fim da palavra.",
+            "en": "The owner attaches to the end of the word.",
+            "es": "El dueño se une al final de la palabra."
           },
           "explanation": {
             "pt": "{-ku} se junta à palavra: {jiwaku}.",
@@ -10390,7 +10390,7 @@
           "form": "cemburu",
           "lemma": "cemburu",
           "lang": "id",
-          "pt": "ter ciúme",
+          "pt": "ciumento, com ciúme",
           "en": "jealous",
           "es": "celoso"
         },
@@ -11391,5 +11391,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g2f756b17"
+  "contentVersion": "1.0.0+g30ca46fb"
 }

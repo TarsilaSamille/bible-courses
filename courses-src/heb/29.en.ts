@@ -57,7 +57,7 @@ export default {
   ],
   exercise: { kind: 'choose', prompt: T('In {וַיַּרְא אֱלֹהִים כִּי־טוֹב}, how is {כִּי} translated?'), options: [T('if'), T('or'), T('that')], answer: 2, explanation: T('After "saw", {כִּי} introduces what was seen: "that it was good".') },
   exercises: [
-    { kind: 'fill', prompt: T('Write the particle that means "if", for a condition: ___'), answer: 'אִם', hint: T('Two letters: alef and final mem.'), explanation: T('{אִם} with "i" is "if"; with a long "e", {אֵם} is "mother".') },
+    { kind: 'fill', prompt: T('Write the particle that means "if", for a condition: ___'), answer: 'אִם', hint: T('It is the word that opens the example from Isaiah 1:18.'), explanation: T('{אִם} with "i" is "if"; with a long "e", {אֵם} is "mother".') },
     { kind: 'choose', prompt: T('What does Isaiah say with {הִנְנִי}?'), options: [T('send me'), T('who will go?'), T('here I am')], answer: 2, explanation: T('It is {הִנֵּה} with the "I" suffix; it is {שְׁלָחֵנִי} (shelaḥeni) that means "send me".') },
     { kind: 'match', prompt: T('Match the particle with its meaning.'), pairs: [{ a: 'גַּם', b: T('also') }, { a: 'אוֹ', b: T('or') }, { a: 'רַק', b: T('only') }, { a: 'הִנֵּה', b: T('behold') }], answer: [0, 1, 2, 3], explanation: T('Of these four, {הִנֵּה} is the one that takes suffixes.') },
   ],

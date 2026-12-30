@@ -6,7 +6,7 @@ export default {
   subtitle: T('qui, que, dont, où'),
   section: T('Pronouns'),
   bibleRef: ['JHN.4.14', 'JHN.1.15', 'LUK.15.13', 'JHN.15.3'],
-  body: C(`The relative joins two sentences and avoids repeating the noun. The choice depends on its role in the second sentence, not on whether it is a person or a thing.
+  body: C(`The relative joins two sentences and avoids repeating the noun. The choice between {qui} and {que} depends on its role in the second sentence, not on whether it is a person or a thing.
 
 ## qui and que
 

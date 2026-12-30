@@ -40,7 +40,7 @@ A pergunta de sim ou não entra com {apakah}: {dia bertanya apakah saya percaya}
     { label: T('Kata Yesus'), text: T('Nos Evangelhos a fala direta vem com {kata Yesus} «disse Jesus» ou {jawab Yesus} «respondeu Jesus», só com a raiz.') },
   ],
   examples: [
-    { text: 'Kita tahu sekarang, bahwa Allah turut bekerja dalam segala sesuatu', gloss: T('Sabemos que Deus age em todas as coisas.') },
+    { text: 'Kita tahu sekarang, bahwa Allah turut bekerja dalam segala sesuatu', gloss: T('Sabemos agora que Deus age em todas as coisas.') },
     { text: 'Allah melihat bahwa terang itu baik', gloss: T('Deus viu que a luz era boa.') },
     { text: 'Dia bertanya siapa Yesus.', gloss: T('Ele perguntou quem é Jesus.') },
   ],

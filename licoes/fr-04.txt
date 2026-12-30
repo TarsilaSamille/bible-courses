@@ -102,7 +102,7 @@ _ Complete: «Tu ___ lèves tôt» («tu te levantas cedo»). | Fill in: "Tu ___
 @ pron
 % JHN.4.14, JHN.1.15, LUK.15.13, JHN.15.3
 <pt
-O relativo junta duas frases e evita repetir o nome. A escolha depende do papel dele na segunda frase, não de ser pessoa ou coisa.
+O relativo junta duas frases e evita repetir o nome. A escolha entre {qui} e {que} depende do papel dele na segunda frase, não de ser pessoa ou coisa.
 
 ## qui e que
 
@@ -127,7 +127,7 @@ Pessoa: preposição + {qui}: {l’ami avec qui je parle}. Coisa: {lequel}, {laq
 {ce qui} é sujeito, {ce que} é objeto: {je crois ce que tu dis} «creio no que dizes».
 >
 <en
-The relative joins two sentences and avoids repeating the noun. The choice depends on its role in the second sentence, not on whether it is a person or a thing.
+The relative joins two sentences and avoids repeating the noun. The choice between {qui} and {que} depends on its role in the second sentence, not on whether it is a person or a thing.
 
 ## qui and que
 
@@ -152,7 +152,7 @@ Person: preposition + {qui}: {l’ami avec qui je parle}. Thing: {lequel}, {laqu
 {ce qui} is a subject, {ce que} an object: {je crois ce que tu dis} "I believe what you say".
 >
 <es
-El relativo une dos frases y evita repetir el nombre. La elección depende de su papel en la segunda frase, no de que sea persona o cosa.
+El relativo une dos frases y evita repetir el nombre. La elección entre {qui} y {que} depende de su papel en la segunda frase, no de que sea persona o cosa.
 
 ## qui y que
 
@@ -201,7 +201,7 @@ h Papel | Role | Papel || Forma | Form | Forma || Exemplo | Example | Ejemplo
 - lugar, tempo | place, time | lugar, tiempo || où || le pays où il va
 - preposição + pessoa | preposition + person | preposición + persona || à qui, avec qui || le berger à qui je parle
 ? Complete: «l’homme ___ parle» («o homem que fala»). | Fill in: "l’homme ___ parle" ("the man who speaks"). | Completa: «l’homme ___ parle» («el hombre que habla»). :: qui ;; que ;; dont :: O verbo vem logo depois, sem outro sujeito: o relativo é o sujeito. | The verb follows at once, with no other subject: the relative is the subject. | El verbo viene enseguida, sin otro sujeto: el relativo es el sujeto.
-_ Complete: «le jour ___ il viendra» («o dia em que ele virá»). | Fill in: "le jour ___ il viendra" ("the day he will come"). | Completa: «le jour ___ il viendra» («el día en que él vendrá»). :: où :: É a mesma palavra que se usa para lugar. | It is the same word that is used for a place. | Es la misma palabra que se usa para lugar. :: Para tempo também se usa {où}, com acento. {ou} sem acento é «ou». | For time too you use {où}, with an accent. {ou} without one is "or". | Para tiempo también se usa {où}, con acento. {ou} sin acento es «o».
+_ Complete: «le jour ___ il viendra» («o dia em que ele virá»). | Fill in: "le jour ___ il viendra" ("the day he will come"). | Completa: «le jour ___ il viendra» («el día en que él venga»). :: où :: É a mesma palavra que se usa para lugar. | It is the same word that is used for a place. | Es la misma palabra que se usa para lugar. :: Para tempo também se usa {où}, com acento. {ou} sem acento é «ou». | For time too you use {où}, with an accent. {ou} without one is "or". | Para tiempo también se usa {où}, con acento. {ou} sin acento es «o».
 ? «O homem de quem falo» é: | "The man I am speaking of" is: | «El hombre de quien hablo» es: :: l’homme dont je parle ;; l’homme que je parle ;; l’homme où je parle :: Diz-se {parler de quelqu’un}, e {dont} contém esse {de}. | You say {parler de quelqu’un}, and {dont} contains that {de}. | Se dice {parler de quelqu’un}, y {dont} contiene ese {de}.
 & Ligue o relativo ao seu papel. | Match the relative with its role. | Une el relativo con su papel. :: qui = sujeito | subject | sujeto ;; que = objeto direto | direct object | objeto directo ;; dont = complemento com {de} | complement with {de} | complemento con {de} ;; où = lugar ou tempo | place or time | lugar o tiempo :: Pergunte o que o relativo faz na segunda frase, e a forma aparece. | Ask what the relative does in the second sentence, and the form appears. | Pregunta qué hace el relativo en la segunda frase, y la forma aparece.
 
@@ -524,7 +524,7 @@ O Pai-Nosso reúne o imperativo, o subjuntivo de desejo e os pronomes. Leia o te
 
 ## O final (v. 13)
 
-{c’est à toi qu’appartiennent} põe {à toi} em destaque. O verbo está no plural porque o sujeito vem depois: {le règne, la puissance et la gloire}.
+{c’est à toi qu’appartiennent} põe {à toi} em destaque. O verbo está no plural porque concorda com o sujeito, que vem depois: {le règne, la puissance et la gloire}.
 >
 <en
 The Lord's Prayer brings together the imperative, the subjunctive of wish and the pronouns. Read the text aloud before going on.
@@ -545,7 +545,7 @@ The Lord's Prayer brings together the imperative, the subjunctive of wish and th
 
 ## The ending (v. 13)
 
-{c’est à toi qu’appartiennent} puts {à toi} in the spotlight. The verb is plural because the subject comes after it: {le règne, la puissance et la gloire}.
+{c’est à toi qu’appartiennent} puts {à toi} in the spotlight. The verb is plural because it agrees with the subject, which comes after it: {le règne, la puissance et la gloire}.
 >
 <es
 El Padrenuestro reúne el imperativo, el subjuntivo de deseo y los pronombres. Lee el texto en voz alta antes de seguir.
@@ -566,7 +566,7 @@ El Padrenuestro reúne el imperativo, el subjuntivo de deseo y los pronombres. L
 
 ## El final (v. 13)
 
-{c’est à toi qu’appartiennent} destaca {à toi}. El verbo está en plural porque el sujeto viene detrás: {le règne, la puissance et la gloire}.
+{c’est à toi qu’appartiennent} destaca {à toi}. El verbo está en plural porque concuerda con el sujeto, que viene detrás: {le règne, la puissance et la gloire}.
 >
 v sanctifier: santificar | to hallow | santificar
 v quotidien: de cada dia | daily | de cada día
@@ -858,7 +858,7 @@ v retrouver: reencontrar | to find again | reencontrar
 r Narrador: {passé simple} para os fatos, imperfeito para o cenário. | Narrator: {passé simple} for events, imperfect for the setting. | Narrador: {passé simple} para los hechos, imperfecto para el escenario.
 r Personagens que falam: {passé composé}, presente, futuro, imperativo. | Characters who speak: {passé composé}, present, future, imperative. | Personajes que hablan: {passé composé}, presente, futuro, imperativo.
 r {le} é objeto direto, {lui} é «a ele»: {tuez-le}, {mettez-lui}. | {le} is a direct object, {lui} is "to him": {tuez-le}, {mettez-lui}. | {le} es objeto directo, {lui} es «a él»: {tuez-le}, {mettez-lui}.
-n que voici | que voici | que voici :: {voici} mostra algo próximo: «eis aqui». {mon fils que voici} é «este meu filho, que está aqui». O mais comum hoje seria {mon fils} com um gesto, ou {voici mon fils}. | {voici} shows something near: "here is". {mon fils que voici} is "this son of mine, who is here". You will hear {voici mon fils} "here is my son" more often. | {voici} muestra algo cercano: «he aquí, aquí está». {mon fils que voici} es «este hijo mío, que está aquí». Es más frecuente oír {voici mon fils} «aquí está mi hijo».
+n que voici | que voici | que voici :: {voici} mostra algo próximo: «eis aqui». {mon fils que voici} é «este meu filho, que está aqui». É mais comum ouvir {voici mon fils} «aqui está o meu filho». | {voici} shows something near: "here is". {mon fils que voici} is "this son of mine, who is here". You will hear {voici mon fils} "here is my son" more often. | {voici} muestra algo cercano: «he aquí, aquí está». {mon fils que voici} es «este hijo mío, que está aquí». Es más frecuente oír {voici mon fils} «aquí está mi hijo».
 x une grande famine survint dans ce pays [LUK.15.14] :: Uma grande fome sobreveio naquela terra. | A great famine came upon that country. | Una gran hambruna sobrevino en aquel país.
 x je ne suis plus digne d’être appelé ton fils [LUK.15.19] :: Já não sou digno de ser chamado teu filho. | I am no longer worthy to be called your son. | Ya no soy digno de ser llamado hijo tuyo.
 x mettez-lui un anneau au doigt, et des souliers aux pieds [LUK.15.22] :: Ponde-lhe um anel no dedo e calçado nos pés. | Put a ring on his finger and shoes on his feet. | Ponedle un anillo en el dedo y calzado en los pies.

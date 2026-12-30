@@ -1291,7 +1291,7 @@
           "text": {
             "pt": "{パン} (pan) «pão» e {キリスト} (Kirisuto) «Cristo» chegaram ao Japão pelo português, no século 16.",
             "en": "{パン} (pan) \"bread\" and {キリスト} (Kirisuto) \"Christ\" reached Japan through Portuguese, in the 16th century.",
-            "es": "{パン} (pan) «pan» y {キリスト} (Kirisuto) «Cristo» llegaron a Japón por el portugués, en el siglo 16."
+            "es": "{パン} (pan) «pan» y {キリスト} (Kirisuto) «Cristo» llegaron a Japón por el portugués, en el siglo XVI."
           }
         }
       ],
@@ -2104,9 +2104,9 @@
       "tables": [
         {
           "caption": {
-            "pt": "Quatro distâncias",
-            "en": "Four distances",
-            "es": "Cuatro distancias"
+            "pt": "Três distâncias e a pergunta",
+            "en": "Three distances and the question",
+            "es": "Tres distancias y la pregunta"
           },
           "head": [
             {
@@ -2563,9 +2563,9 @@
       "exercise": {
         "kind": "choose",
         "prompt": {
-          "pt": "Como se diz «há uma criança»?",
-          "en": "How do you say \"there is a child\"?",
-          "es": "¿Cómo se dice «hay un niño»?"
+          "pt": "No japonês de hoje, como se diz «há uma criança»?",
+          "en": "In present-day Japanese, how do you say \"there is a child\"?",
+          "es": "En el japonés de hoy, ¿cómo se dice «hay un niño»?"
         },
         "options": [
           {
@@ -3520,9 +3520,9 @@
           "form": "捨てる",
           "lemma": "捨てる",
           "lang": "ja",
-          "pt": "suteru, deixar, entregar",
-          "en": "suteru, to give up, to lay down",
-          "es": "suteru, dejar, entregar"
+          "pt": "suteru, jogar fora, abandonar; dar (a vida)",
+          "en": "suteru, to throw away, to abandon; to lay down (one's life)",
+          "es": "suteru, tirar, abandonar; dar (la vida)"
         }
       ],
       "rules": [
@@ -5386,9 +5386,9 @@
         "MAT.8.25"
       ],
       "body": {
-        "pt": "O japonês mostra no verbo a relação entre as pessoas. Há três caminhos principais.\n\n## Simples\n\nÉ a forma de dicionário, com {だ} (da) ou o escrito {である} (de aru): {言う} (iu) «dizer». Serve entre amigos, na narrativa e em textos.\n\n## Educado\n\nÉ a forma em {です} (desu) e {ます} (masu): {言います} (iimasu). Mostra cortesia com quem ouve.\n\n## Respeitoso\n\nHonra a pessoa de quem se fala. Alguns verbos têm uma palavra própria: {おっしゃる} (ossharu) «dizer», {いらっしゃる} (irassharu) «ir, vir, estar», {くださる} (kudasaru) «dar».\n\nOutro caminho é uma terminação: {言われる} (iwareru), {来られる} (korareru).\n\n## Na Bíblia\n\nMuitas traduções honram Deus e Jesus pelo verbo. Em João 14, Jesus {言われた} (iwareta) e Tomé {言った} (itta): os dois «disseram», mas só o primeiro recebe honra.\n\n## Prefixos de respeito\n\n{お} (o) e {ご} (go) se juntam a palavras: {お名前} (onamae) «seu nome». Para o que é de Deus as Bíblias usam {み} (mi): {み名} (mina) «o Nome».",
-        "en": "Japanese shows in the verb how people stand in relation to each other. There are three main paths.\n\n## Plain\n\nThis is the dictionary form, with {だ} (da) or the written {である} (de aru): {言う} (iu) \"to say\". It is used among friends, in narrative and in written texts.\n\n## Polite\n\nThis is the form in {です} (desu) and {ます} (masu): {言います} (iimasu). It shows courtesy to the listener.\n\n## Respectful\n\nIt honors the person you are talking about. Some verbs have a word of their own: {おっしゃる} (ossharu) \"to say\", {いらっしゃる} (irassharu) \"to go, to come, to be\", {くださる} (kudasaru) \"to give\".\n\nAnother path is an ending: {言われる} (iwareru), {来られる} (korareru).\n\n## In the Bible\n\nMany translations honor God and Jesus through the verb. In John 14, Jesus {言われた} (iwareta) and Thomas {言った} (itta): both \"said\", but only the first is given honor.\n\n## Prefixes of respect\n\n{お} (o) and {ご} (go) are added to words: {お名前} (onamae) \"your name\". For what belongs to God, Bibles use {み} (mi): {み名} (mina) \"the Name\".",
-        "es": "El japonés muestra en el verbo la relación entre las personas. Hay tres caminos principales.\n\n## Simple\n\nEs la forma de diccionario, con {だ} (da) o el escrito {である} (de aru): {言う} (iu) «decir». Sirve entre amigos, en la narración y en textos.\n\n## Cortés\n\nEs la forma en {です} (desu) y {ます} (masu): {言います} (iimasu). Muestra cortesía con quien escucha.\n\n## Respetuoso\n\nHonra a la persona de quien se habla. Algunos verbos tienen una palabra propia: {おっしゃる} (ossharu) «decir», {いらっしゃる} (irassharu) «ir, venir, estar», {くださる} (kudasaru) «dar».\n\nOtro camino es una terminación: {言われる} (iwareru), {来られる} (korareru).\n\n## En la Biblia\n\nMuchas traducciones honran a Dios y a Jesús con el verbo. En Juan 14, Jesús {言われた} (iwareta) y Tomás {言った} (itta): los dos «dijeron», pero solo el primero recibe honra.\n\n## Prefijos de respeto\n\n{お} (o) y {ご} (go) se unen a palabras: {お名前} (onamae) «su nombre». Para lo que es de Dios las Biblias usan {み} (mi): {み名} (mina) «el Nombre»."
+        "pt": "O japonês mostra no verbo a relação entre as pessoas. Há três caminhos principais.\n\n## Simples\n\nÉ a forma de dicionário, com {だ} (da) ou o escrito {である} (de aru): {言う} (iu) «dizer». Serve entre amigos, na narrativa e em textos.\n\n## Educado\n\nÉ a forma em {です} (desu) e {ます} (masu): {言います} (iimasu). Mostra cortesia com quem ouve.\n\n## Respeitoso\n\nHonra a pessoa de quem se fala. Alguns verbos têm uma palavra própria: {おっしゃる} (ossharu) «dizer», {いらっしゃる} (irassharu) «ir, vir, estar», {くださる} (kudasaru) «dar a mim, a nós».\n\nOutro caminho é uma terminação: {言われる} (iwareru), {来られる} (korareru).\n\n## Na Bíblia\n\nMuitas traduções honram Deus e Jesus pelo verbo. Em João 14, Jesus {言われた} (iwareta) e Tomé {言った} (itta): os dois «disseram», mas só o primeiro recebe honra.\n\n## Prefixos de respeito\n\n{お} (o) e {ご} (go) se juntam a palavras: {お名前} (onamae) «seu nome». Para o que é de Deus as Bíblias usam {み} (mi): {み名} (mina) «o Nome».",
+        "en": "Japanese shows in the verb how people stand in relation to each other. There are three main paths.\n\n## Plain\n\nThis is the dictionary form, with {だ} (da) or the written {である} (de aru): {言う} (iu) \"to say\". It is used among friends, in narrative and in written texts.\n\n## Polite\n\nThis is the form in {です} (desu) and {ます} (masu): {言います} (iimasu). It shows courtesy to the listener.\n\n## Respectful\n\nIt honors the person you are talking about. Some verbs have a word of their own: {おっしゃる} (ossharu) \"to say\", {いらっしゃる} (irassharu) \"to go, to come, to be\", {くださる} (kudasaru) \"to give to me, to us\".\n\nAnother path is an ending: {言われる} (iwareru), {来られる} (korareru).\n\n## In the Bible\n\nMany translations honor God and Jesus through the verb. In John 14, Jesus {言われた} (iwareta) and Thomas {言った} (itta): both \"said\", but only the first is given honor.\n\n## Prefixes of respect\n\n{お} (o) and {ご} (go) are added to words: {お名前} (onamae) \"your name\". For what belongs to God, Bibles use {み} (mi): {み名} (mina) \"the Name\".",
+        "es": "El japonés muestra en el verbo la relación entre las personas. Hay tres caminos principales.\n\n## Simple\n\nEs la forma de diccionario, con {だ} (da) o el escrito {である} (de aru): {言う} (iu) «decir». Sirve entre amigos, en la narración y en textos.\n\n## Cortés\n\nEs la forma en {です} (desu) y {ます} (masu): {言います} (iimasu). Muestra cortesía con quien escucha.\n\n## Respetuoso\n\nHonra a la persona de quien se habla. Algunos verbos tienen una palabra propia: {おっしゃる} (ossharu) «decir», {いらっしゃる} (irassharu) «ir, venir, estar», {くださる} (kudasaru) «darme, darnos».\n\nOtro camino es una terminación: {言われる} (iwareru), {来られる} (korareru).\n\n## En la Biblia\n\nMuchas traducciones honran a Dios y a Jesús con el verbo. En Juan 14, Jesús {言われた} (iwareta) y Tomás {言った} (itta): los dos «dijeron», pero solo el primero recibe honra.\n\n## Prefijos de respeto\n\n{お} (o) y {ご} (go) se unen a palabras: {お名前} (onamae) «su nombre». Para lo que es de Dios las Biblias usan {み} (mi): {み名} (mina) «el Nombre»."
       },
       "vocab": [
         {
@@ -5411,9 +5411,9 @@
           "form": "くださる",
           "lemma": "くださる",
           "lang": "ja",
-          "pt": "kudasaru, dar (respeitoso)",
-          "en": "kudasaru, to give (respectful)",
-          "es": "kudasaru, dar (respetuoso)"
+          "pt": "kudasaru, dar a mim, a nós (respeitoso)",
+          "en": "kudasaru, to give to me, to us (respectful)",
+          "es": "kudasaru, darme, darnos (respetuoso)"
         },
         {
           "form": "言われた",
@@ -7393,9 +7393,9 @@
         "JHN.4.7"
       ],
       "body": {
-        "pt": "Duas terminações mudam quem faz a ação. A passiva diz que alguém recebe a ação. A causativa diz que alguém faz ou deixa outro agir.\n\n## A passiva\n\nGrupo 1: a vogal vira a e entra {れる} (reru). {呼ぶ} (yobu) «chamar» dá {呼ばれる} (yobareru) «ser chamado»; {救う} (sukuu) «salvar» dá {救われる} (sukuwareru) «ser salvo». Grupo 2: {られる} (rareru), como {与えられる} (ataerareru) «ser dado». {する} (suru) dá {される} (sareru) e {来る} (kuru) dá {来られる} (korareru).\n\nQuem age leva {に} (ni) ou, em texto formal, {によって} (ni yotte).\n\n## A causativa\n\nGrupo 1: vogal a e {せる} (seru). {飲む} (nomu) «beber» dá {飲ませる} (nomaseru) «dar de beber». Grupo 2: {させる} (saseru), como {食べさせる} (tabesaseru) «dar de comer». {する} (suru) dá {させる} (saseru) e {来る} (kuru) dá {来させる} (kosaseru).\n\n## Passiva ou respeito?\n\nA terminação da passiva é também a do respeito. {神は言われた} (Kami wa iwareta) é «Deus disse». Veja quem é o centro da frase: se é alguém honrado que age, é respeito.",
-        "en": "Two endings change who does the action. The passive says that someone receives the action. The causative says that someone makes or lets another act.\n\n## The passive\n\nGroup 1: the vowel becomes a and {れる} (reru) is added. {呼ぶ} (yobu) \"to call\" gives {呼ばれる} (yobareru) \"to be called\"; {救う} (sukuu) \"to save\" gives {救われる} (sukuwareru) \"to be saved\". Group 2: {られる} (rareru), as in {与えられる} (ataerareru) \"to be given\". {する} (suru) gives {される} (sareru) and {来る} (kuru) gives {来られる} (korareru).\n\nThe one who acts takes {に} (ni) or, in formal texts, {によって} (ni yotte).\n\n## The causative\n\nGroup 1: vowel a and {せる} (seru). {飲む} (nomu) \"to drink\" gives {飲ませる} (nomaseru) \"to give someone a drink\". Group 2: {させる} (saseru), as in {食べさせる} (tabesaseru) \"to feed\". {する} (suru) gives {させる} (saseru) and {来る} (kuru) gives {来させる} (kosaseru).\n\n## Passive or respect?\n\nThe passive ending is also the ending of respect. {神は言われた} (Kami wa iwareta) is \"God said\". Look at who is at the center of the sentence: if it is an honored person who acts, it is respect.",
-        "es": "Dos terminaciones cambian quién hace la acción. La pasiva dice que alguien recibe la acción. La causativa dice que alguien hace o deja que otro actúe.\n\n## La pasiva\n\nGrupo 1: la vocal pasa a a y entra {れる} (reru). {呼ぶ} (yobu) «llamar» da {呼ばれる} (yobareru) «ser llamado»; {救う} (sukuu) «salvar» da {救われる} (sukuwareru) «ser salvo». Grupo 2: {られる} (rareru), como {与えられる} (ataerareru) «ser dado». {する} (suru) da {される} (sareru) y {来る} (kuru) da {来られる} (korareru).\n\nQuien actúa lleva {に} (ni) o, en texto formal, {によって} (ni yotte).\n\n## La causativa\n\nGrupo 1: vocal a y {せる} (seru). {飲む} (nomu) «beber» da {飲ませる} (nomaseru) «dar de beber». Grupo 2: {させる} (saseru), como {食べさせる} (tabesaseru) «dar de comer». {する} (suru) da {させる} (saseru) y {来る} (kuru) da {来させる} (kosaseru).\n\n## ¿Pasiva o respeto?\n\nLa terminación de la pasiva es también la del respeto. {神は言われた} (Kami wa iwareta) es «Dios dijo». Mira quién es el centro de la frase: si es alguien honrado que actúa, es respeto."
+        "pt": "Duas terminações mudam o papel de cada pessoa na ação. A passiva diz que alguém recebe a ação. A causativa diz que alguém faz ou deixa outro agir.\n\n## A passiva\n\nGrupo 1: a vogal vira a e entra {れる} (reru). {呼ぶ} (yobu) «chamar» dá {呼ばれる} (yobareru) «ser chamado»; {救う} (sukuu) «salvar» dá {救われる} (sukuwareru) «ser salvo». Grupo 2: {られる} (rareru), como {与えられる} (ataerareru) «ser dado». {する} (suru) dá {される} (sareru) e {来る} (kuru) dá {来られる} (korareru).\n\nQuem age leva {に} (ni) ou, em texto formal, {によって} (ni yotte).\n\n## A causativa\n\nGrupo 1: vogal a e {せる} (seru). {飲む} (nomu) «beber» dá {飲ませる} (nomaseru) «dar de beber». Grupo 2: {させる} (saseru), como {食べさせる} (tabesaseru) «dar de comer». {する} (suru) dá {させる} (saseru) e {来る} (kuru) dá {来させる} (kosaseru).\n\n## Passiva ou respeito?\n\nA terminação da passiva é também a do respeito. {神は言われた} (Kami wa iwareta) é «Deus disse». Veja quem é o centro da frase: se é alguém honrado que age, é respeito.",
+        "en": "Two endings change the role each person has in the action. The passive says that someone receives the action. The causative says that someone makes or lets another act.\n\n## The passive\n\nGroup 1: the vowel becomes a and {れる} (reru) is added. {呼ぶ} (yobu) \"to call\" gives {呼ばれる} (yobareru) \"to be called\"; {救う} (sukuu) \"to save\" gives {救われる} (sukuwareru) \"to be saved\". Group 2: {られる} (rareru), as in {与えられる} (ataerareru) \"to be given\". {する} (suru) gives {される} (sareru) and {来る} (kuru) gives {来られる} (korareru).\n\nThe one who acts takes {に} (ni) or, in formal texts, {によって} (ni yotte).\n\n## The causative\n\nGroup 1: vowel a and {せる} (seru). {飲む} (nomu) \"to drink\" gives {飲ませる} (nomaseru) \"to give someone a drink\". Group 2: {させる} (saseru), as in {食べさせる} (tabesaseru) \"to feed\". {する} (suru) gives {させる} (saseru) and {来る} (kuru) gives {来させる} (kosaseru).\n\n## Passive or respect?\n\nThe passive ending is also the ending of respect. {神は言われた} (Kami wa iwareta) is \"God said\". Look at who is at the center of the sentence: if it is an honored person who acts, it is respect.",
+        "es": "Dos terminaciones cambian el papel de cada persona en la acción. La pasiva dice que alguien recibe la acción. La causativa dice que alguien hace o deja que otro actúe.\n\n## La pasiva\n\nGrupo 1: la vocal pasa a a y entra {れる} (reru). {呼ぶ} (yobu) «llamar» da {呼ばれる} (yobareru) «ser llamado»; {救う} (sukuu) «salvar» da {救われる} (sukuwareru) «ser salvo». Grupo 2: {られる} (rareru), como {与えられる} (ataerareru) «ser dado». {する} (suru) da {される} (sareru) y {来る} (kuru) da {来られる} (korareru).\n\nQuien actúa lleva {に} (ni) o, en texto formal, {によって} (ni yotte).\n\n## La causativa\n\nGrupo 1: vocal a y {せる} (seru). {飲む} (nomu) «beber» da {飲ませる} (nomaseru) «dar de beber». Grupo 2: {させる} (saseru), como {食べさせる} (tabesaseru) «dar de comer». {する} (suru) da {させる} (saseru) y {来る} (kuru) da {来させる} (kosaseru).\n\n## ¿Pasiva o respeto?\n\nLa terminación de la pasiva es también la del respeto. {神は言われた} (Kami wa iwareta) es «Dios dijo». Mira quién es el centro de la frase: si es alguien honrado que actúa, es respeto."
       },
       "vocab": [
         {
@@ -8479,7 +8479,7 @@
       "body": {
         "pt": "Até a primeira metade do século 20, muitos textos formais japoneses usavam uma língua escrita própria, o {文語} (bungo). As Bíblias modernas guardam restos dela.\n\n## Ler chinês em japonês\n\nPor séculos, textos cultos vieram em chinês. O leitor japonês os lia na ordem da sua própria língua, com marcas ao lado dos kanji. Esse método se liga ao {漢文} (kanbun), «texto chinês». Em chinês o verbo vem antes do objeto: {読書} (dokusho) tem «ler» e depois «livro». Em japonês fica {書を読む} (sho o yomu), com o verbo no fim.\n\n## Terminações antigas\n\n{なり} (nari) é o antigo {である} (de aru) «é». {ず} (zu) nega, como {ない} (nai): {歩まず} (ayumazu) «não anda». {せよ} (seyo) é a ordem de {する} (suru): {愛せよ} (aiseyo) «ama!».\n\n## Palavras antigas\n\n{わが} (waga) é «meu», como {わたしの} (watashi no): {わが神} (waga Kami) «meu Deus». {悪しき} (ashiki) é o antigo {悪い} (warui) «mau».\n\n## Por que ficaram\n\nO som antigo soa solene, e muitos leitores já conheciam essas frases de cor.",
         "en": "Until the first half of the 20th century, many formal Japanese texts used a written language of their own, {文語} (bungo). Modern Bibles keep traces of it.\n\n## Reading Chinese in Japanese\n\nFor centuries, learned texts came in Chinese. The Japanese reader read them in the order of their own language, with marks beside the kanji. This method belongs to {漢文} (kanbun), \"Chinese text\". In Chinese the verb comes before the object: {読書} (dokusho) has \"read\" and then \"book\". In Japanese it becomes {書を読む} (sho o yomu), with the verb at the end.\n\n## Old endings\n\n{なり} (nari) is the old {である} (de aru) \"is\". {ず} (zu) negates, like {ない} (nai): {歩まず} (ayumazu) \"does not walk\". {せよ} (seyo) is the command of {する} (suru): {愛せよ} (aiseyo) \"love!\".\n\n## Old words\n\n{わが} (waga) is \"my\", like {わたしの} (watashi no): {わが神} (waga Kami) \"my God\". {悪しき} (ashiki) is the old {悪い} (warui) \"bad, evil\".\n\n## Why they stayed\n\nThe old sound is solemn, and many readers already knew these sentences by heart.",
-        "es": "Hasta la primera mitad del siglo 20, muchos textos formales japoneses usaban una lengua escrita propia, el {文語} (bungo). Las Biblias modernas guardan restos de ella.\n\n## Leer chino en japonés\n\nDurante siglos, los textos cultos llegaron en chino. El lector japonés los leía en el orden de su propia lengua, con marcas al lado de los kanji. Ese método se liga al {漢文} (kanbun), «texto chino». En chino el verbo va antes del objeto: {読書} (dokusho) tiene «leer» y después «libro». En japonés queda {書を読む} (sho o yomu), con el verbo al final.\n\n## Terminaciones antiguas\n\n{なり} (nari) es el antiguo {である} (de aru) «es». {ず} (zu) niega, como {ない} (nai): {歩まず} (ayumazu) «no anda». {せよ} (seyo) es la orden de {する} (suru): {愛せよ} (aiseyo) «¡ama!».\n\n## Palabras antiguas\n\n{わが} (waga) es «mi», como {わたしの} (watashi no): {わが神} (waga Kami) «mi Dios». {悪しき} (ashiki) es el antiguo {悪い} (warui) «malo».\n\n## Por qué quedaron\n\nEl sonido antiguo es solemne, y muchos lectores ya sabían esas frases de memoria."
+        "es": "Hasta la primera mitad del siglo XX, muchos textos formales japoneses usaban una lengua escrita propia, el {文語} (bungo). Las Biblias modernas guardan restos de ella.\n\n## Leer chino en japonés\n\nDurante siglos, los textos cultos llegaron en chino. El lector japonés los leía en el orden de su propia lengua, con marcas al lado de los kanji. Ese método se liga al {漢文} (kanbun), «texto chino». En chino el verbo va antes del objeto: {読書} (dokusho) tiene «leer» y después «libro». En japonés queda {書を読む} (sho o yomu), con el verbo al final.\n\n## Terminaciones antiguas\n\n{なり} (nari) es el antiguo {である} (de aru) «es». {ず} (zu) niega, como {ない} (nai): {歩まず} (ayumazu) «no anda». {せよ} (seyo) es la orden de {する} (suru): {愛せよ} (aiseyo) «¡ama!».\n\n## Palabras antiguas\n\n{わが} (waga) es «mi», como {わたしの} (watashi no): {わが神} (waga Kami) «mi Dios». {悪しき} (ashiki) es el antiguo {悪い} (warui) «malo».\n\n## Por qué quedaron\n\nEl sonido antiguo es solemne, y muchos lectores ya sabían esas frases de memoria."
       },
       "vocab": [
         {
@@ -10765,7 +10765,8 @@
       "bibleRef": [
         "JHN.2.4",
         "ROM.5.8",
-        "MAT.28.6"
+        "MAT.28.6",
+        "REV.21.6"
       ],
       "body": {
         "pt": "{まだ} (mada) e {もう} (mō) mudam de tradução conforme o verbo é afirmativo ou negativo.\n\n## {まだ} (mada): nada mudou\n\nCom afirmativa é «ainda»: {まだいます} (mada imasu) «ainda está aqui». Com negativa é «ainda não»: {まだ来ていません} (mada kite imasen) «ainda não chegou».\n\n## {もう} (mō): algo mudou\n\nCom afirmativa é «já»: {もう来ました} (mō kimashita) «já chegou». Com negativa é «já não, não mais»: {もういません} (mō imasen) «já não está».\n\n## A forma do verbo\n\nPara «ainda não aconteceu» usa-se {ていない} (te inai) ou {ていません} (te imasen), e não o passado: {まだ食べていません} (mada tabete imasen) «ainda não comi». Em português o passado parece natural, mas o japonês descreve o estado de agora.\n\n## Parentes formais\n\n{すでに} (sude ni) é «já», e {もはや} (mohaya) é, com negativa, «não mais». Aparecem muito na Bíblia.\n\n## Um truque\n\nPergunte se a situação mudou. Se continua igual, {まだ}. Se mudou, {もう}.",
@@ -11831,5 +11832,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g28f1fddc"
+  "contentVersion": "1.0.0+g20de50ed"
 }

@@ -60,6 +60,6 @@ The noun stays singular, in the genitive: {مِائَةُ رَجُلٍ} (miʾatu
   exercises: [
     { kind: 'fill', prompt: T('Fill in "five": "___ رِجَالٍ" ("five men")'), answer: 'خمسة', hint: T('Gender crosses over.'), explanation: T('"Man" is masculine, and the number takes {ة}: {خَمْسَةُ رِجَالٍ}.') },
     { kind: 'choose', prompt: T('In {أَرْبَعِينَ نَهَارًا} "forty days", what form is "day" in?'), options: [T('plural, in -in'), T('dual'), T('singular, in -an')], answer: 2, explanation: T('From 11 to 99 the noun counted stays in the singular, in the accusative.') },
-    { kind: 'match', prompt: T('Match the number with its meaning.'), pairs: [{ a: 'ثَالِث', b: T('third') }, { a: 'ثَلَاثَة', b: T('three') }, { a: 'مِائَة', b: T('a hundred') }, { a: 'أَلْف', b: T('a thousand') }], answer: [0, 1, 2, 3], explanation: T('{ثَالِث} and {ثَلَاثَة} share a root; the pattern with ā at the start gives the order.') },
+    { kind: 'match', prompt: T('Match the number with its meaning.'), pairs: [{ a: 'ثَالِث', b: T('third') }, { a: 'ثَلَاثَة', b: T('three') }, { a: 'مِائَة', b: T('a hundred') }, { a: 'أَلْف', b: T('a thousand') }], answer: [0, 1, 2, 3], explanation: T('{ثَالِث} and {ثَلَاثَة} share a root; the pattern with ā after the first letter gives the order.') },
   ],
 };

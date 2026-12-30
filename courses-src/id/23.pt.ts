@@ -18,7 +18,7 @@ export default {
 
 ## Embora
 
-{walaupun}, {meskipun} e {sekalipun} querem dizer «embora, ainda que». A segunda parte costuma trazer {tetapi} ou nada.
+{walaupun}, {meskipun} e {sekalipun} querem dizer «embora, ainda que». Na norma atual, a segunda parte vem sem {tetapi}, que ainda se ouve na fala e aparece na Bíblia.
 
 ## Tempo
 
@@ -55,7 +55,7 @@ export default {
   ],
   exercise: { kind: 'choose', prompt: T('«Não o corpo, e sim o espírito»: «Bukan tubuh, ___ roh».'), options: [T('karena'), T('supaya'), T('melainkan')], answer: 2, explanation: T('A segunda parte corrige a negação da primeira, e isso é {melainkan}.') },
   exercises: [
-    { kind: 'fill', prompt: T('Complete: «Dia menangis ___ sahabatnya mati» («chorou porque o amigo morreu»).'), answer: 'karena', hint: T('Causa; começa com k (não é sebab).'), explanation: T('{karena} dá o motivo.') },
+    { kind: 'fill', prompt: T('Complete: «Dia menangis ___ sahabatnya meninggal» («chorou porque o amigo morreu»).'), answer: 'karena', hint: T('Causa; começa com k (não é sebab).'), explanation: T('{karena} dá o motivo.') },
     { kind: 'choose', prompt: T('{sebelum makan} significa:'), options: [T('depois de comer'), T('até comer'), T('antes de comer')], answer: 2, explanation: T('{sebelum} tem {belum} «ainda não» dentro: quando ainda não aconteceu.') },
     { kind: 'match', prompt: T('Ligue a palavra ao sentido.'), pairs: [{ a: 'walaupun', b: T('embora') }, { a: 'jika', b: T('se') }, { a: 'ketika', b: T('quando') }, { a: 'atau', b: T('ou') }], answer: [0, 1, 2, 3], explanation: T('{jika} fala de condição; {ketika}, de tempo.') },
   ],

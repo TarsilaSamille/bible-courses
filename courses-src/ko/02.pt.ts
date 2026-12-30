@@ -40,7 +40,7 @@ Se vem uma partícula ou terminação que começa por vogal, a letra recupera se
   rules: [
     { n: '1', text: T('{ㅋ}, {ㅌ}, {ㅍ} e {ㅊ} têm sopro; as letras duplas são tensas e sem sopro.') },
     { n: '2', text: T('No fim da sílaba há sete sons: k, n, t, l, m, p, ng.') },
-    { n: '3', text: T('Antes de partícula ou terminação com vogal, a consoante final passa para a sílaba seguinte; só {ㅇ} (ng) fica onde está.') },
+    { n: '3', text: T('Antes de partícula ou terminação com vogal, a consoante final passa para a sílaba seguinte; {ㅇ} (ng) fica onde está.') },
   ],
   notes: [
     { label: T('O pão e o {떡} (tteok)'), text: T('Na Bíblia coreana antiga, o pão aparece como {떡} (tteok), o bolo de arroz da mesa coreana. O pão de trigo de hoje se chama {빵} (ppang), palavra que veio do português através do japonês.') },

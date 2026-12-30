@@ -22,7 +22,7 @@ export default {
 
 ## Verse 35
 
-{Quis nos separabit}: future in {-bit}. {a caritate} is an ablative of separation.
+{Quis ergo nos separabit}: future in {-bit}. {a caritate} is an ablative of separation.
 
 ## Verses 37 to 39
 

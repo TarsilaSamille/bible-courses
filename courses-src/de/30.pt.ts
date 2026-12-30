@@ -57,7 +57,7 @@ Textos cuidados usam também {er gäbe} «ele daria», {er käme} «ele viria»,
   ],
   exercise: { kind: 'choose', prompt: T('«Se eu tivesse tempo, viria» é:'), options: [T('Wenn ich Zeit hätte, würde ich kommen.'), T('Wenn ich Zeit hatte, würde ich kommen.'), T('Wenn ich hätte Zeit, würde ich kommen.')], answer: 0, explanation: T('O trema separa o irreal {hätte} do passado {hatte}, e {wenn} leva o verbo ao fim.') },
   exercises: [
-    { kind: 'fill', prompt: T('Complete com {sein}: «Wenn ich ein König ___, würde ich dir helfen» («Se eu fosse rei, te ajudaria»).'), answer: 'wäre', hint: T('Passado de {sein} com trema e {-e}.'), explanation: T('É uma hipótese: {war} vira {wäre}.') },
+    { kind: 'fill', prompt: T('Complete com {sein}: «Wenn ich ein König ___, würde ich dir helfen» («Se eu fosse rei, te ajudaria»).'), answer: 'wäre', hint: T('{Konjunktiv II}, com {ich}.'), explanation: T('É uma hipótese: {war} vira {wäre}.') },
     { kind: 'choose', prompt: T('Qual é um pedido gentil?'), options: [T('Ich hätte gern Wasser.'), T('Ich hatte Wasser.'), T('Ich habe Wasser.')], answer: 0, explanation: T('{hätte gern} é o modo comum de pedir com gentileza; os outros apenas contam um fato.') },
     { kind: 'match', prompt: T('Ligue o real ao irreal.'), pairs: [{ a: 'ich bin', b: 'ich wäre' }, { a: 'ich habe', b: 'ich hätte' }, { a: 'ich kann', b: 'ich könnte' }, { a: 'ich komme', b: 'ich würde kommen' }], answer: [0, 1, 2, 3], explanation: T('Os três primeiros têm forma própria de uso diário; {kommen} se serve de {würde}.') },
   ],

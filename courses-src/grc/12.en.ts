@@ -40,7 +40,7 @@ It means "come, go". Its endings are different: {ἔρχομαι}, {ἔρχῃ},
     { n: '3', text: T('Middle endings of the present: {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}.') },
   ],
   notes: [
-    { label: T('Words that lean'), text: T('In the present, {εἰμί} leans on the word before it and often loses its accent: {κύριός ἐστιν}. Such a word is called enclitic. The form {εἶ} "you are" does not do this. After {οὐκ}, or when it means "exists", it is written {ἔστιν}.') },
+    { label: T('Words that lean'), text: T('In the present, {εἰμί} leans on the word before it and often loses its accent: {κύριός ἐστιν}. Such a word is called enclitic. The form {εἶ} "you are" does not do this. After {οὐκ}, or when it means "exists", the "he" form is written {ἔστιν}.') },
   ],
   examples: [
     { text: 'ἐν τῷ κόσμῳ ἦν', translit: 'en tō kosmō ēn', gloss: T('He was in the world.') },

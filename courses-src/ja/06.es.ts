@@ -53,7 +53,7 @@ La misma familia da {ここ} (koko) «aquí», {そこ} (soko) «ahí», {あそ
     { text: 'この本はわたしの本です。', translit: 'Kono hon wa watashi no hon desu.', gloss: T('Este libro es mi libro.') },
   ],
   tables: [
-    { caption: T('Cuatro distancias'), head: [T('Uso'), T('cerca de mí'), T('cerca de ti'), T('lejos de los dos'), T('pregunta')], rows: [[T('cosa'), 'これ (kore)', 'それ (sore)', 'あれ (are)', 'どれ (dore)'], [T('con nombre'), 'この (kono)', 'その (sono)', 'あの (ano)', 'どの (dono)'], [T('lugar'), 'ここ (koko)', 'そこ (soko)', 'あそこ (asoko)', 'どこ (doko)']] },
+    { caption: T('Tres distancias y la pregunta'), head: [T('Uso'), T('cerca de mí'), T('cerca de ti'), T('lejos de los dos'), T('pregunta')], rows: [[T('cosa'), 'これ (kore)', 'それ (sore)', 'あれ (are)', 'どれ (dore)'], [T('con nombre'), 'この (kono)', 'その (sono)', 'あの (ano)', 'どの (dono)'], [T('lugar'), 'ここ (koko)', 'そこ (soko)', 'あそこ (asoko)', 'どこ (doko)']] },
   ],
   exercise: { kind: 'choose', prompt: T('¿Cómo se dice «este libro»?'), options: [T('この本 (kono hon)'), T('これ本 (kore hon)'), T('ここ本 (koko hon)')], answer: 0, explanation: T('Delante de un nombre se usa {この} (kono); {これ} (kore) va solo.') },
   exercises: [

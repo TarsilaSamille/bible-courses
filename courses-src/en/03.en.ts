@@ -49,7 +49,7 @@ The ending {-eth} is today's {-s}: {he believeth} is {he believes}. With {thou},
     { text: 'My sheep hear my voice, and I know them, and they follow me', gloss: T('My sheep listen to me; I know them and they come after me.') },
     { text: 'they toil not, neither do they spin', gloss: T('They do not work hard, and they do not make thread.') },
     { text: 'Charity suffereth long, and is kind', gloss: T('Love is patient and kind.') },
-    { text: 'He does not know the way.', gloss: T('He has no idea of the way.') },
+    { text: 'He does not know the way.', gloss: T('He has no idea which way to go.') },
   ],
   tables: [
     { caption: T('The verb know'), head: [T('Subject'), T('Statement'), T('Negative'), T('Question')], rows: [['I', 'I know', 'I do not know', 'do I know?'], ['you', 'you know', 'you do not know', 'do you know?'], ['he, she, it', 'he knows', 'he does not know', 'does he know?'], ['we', 'we know', 'we do not know', 'do we know?'], ['they', 'they know', 'they do not know', 'do they know?']] },

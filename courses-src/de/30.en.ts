@@ -57,7 +57,7 @@ Careful texts also use {er gäbe} "he would give", {er käme} "he would come", w
   ],
   exercise: { kind: 'choose', prompt: T('"If I had time, I would come" is:'), options: [T('Wenn ich Zeit hätte, würde ich kommen.'), T('Wenn ich Zeit hatte, würde ich kommen.'), T('Wenn ich hätte Zeit, würde ich kommen.')], answer: 0, explanation: T('The dots separate unreal {hätte} from past {hatte}, and {wenn} sends the verb to the end.') },
   exercises: [
-    { kind: 'fill', prompt: T('Fill in with {sein}: "Wenn ich ein König ___, würde ich dir helfen" ("If I were a king, I would help you").'), answer: 'wäre', hint: T('The past of {sein} with dots and {-e}.'), explanation: T('It is a hypothesis: {war} becomes {wäre}.') },
+    { kind: 'fill', prompt: T('Fill in with {sein}: "Wenn ich ein König ___, würde ich dir helfen" ("If I were a king, I would help you").'), answer: 'wäre', hint: T('{Konjunktiv II}, with {ich}.'), explanation: T('It is a hypothesis: {war} becomes {wäre}.') },
     { kind: 'choose', prompt: T('Which one is a polite request?'), options: [T('Ich hätte gern Wasser.'), T('Ich hatte Wasser.'), T('Ich habe Wasser.')], answer: 0, explanation: T('{hätte gern} is a common way of asking politely; the others just state a fact.') },
     { kind: 'match', prompt: T('Match the real with the unreal.'), pairs: [{ a: 'ich bin', b: 'ich wäre' }, { a: 'ich habe', b: 'ich hätte' }, { a: 'ich kann', b: 'ich könnte' }, { a: 'ich komme', b: 'ich würde kommen' }], answer: [0, 1, 2, 3], explanation: T('The first three have their own everyday form; {kommen} makes use of {würde}.') },
   ],

@@ -14,7 +14,7 @@ export default {
 
 ## El plural
 
-Se añade {们} (men): {我们} (wǒmen) «nosotros», {你们} (nǐmen) «vosotros, ustedes», {他们} (tāmen) «ellos». {们} (men) va con personas, no con cosas, y no se usa junto a un número: {两个人} (liǎng gè rén), sin {们} (men).
+Se añade {们} (men): {我们} (wǒmen) «nosotros», {你们} (nǐmen) «vosotros, ustedes», {他们} (tāmen) «ellos». Después de un nombre, {们} (men) va con personas, no con cosas, y no se usa junto a un número: {两个人} (liǎng gè rén), sin {们} (men).
 
 ## Este y aquel
 

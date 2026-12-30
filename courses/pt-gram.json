@@ -8,9 +8,9 @@
     "es": "Gramática portuguesa"
   },
   "description": {
-    "pt": "Gramática normativa em 28 capítulos: morfologia, sintaxe, concordância e regência.",
-    "en": "Normative grammar in 28 chapters: morphology, syntax, agreement and government.",
-    "es": "Gramática normativa en 28 capítulos: morfología, sintaxis, concordancia y régimen."
+    "pt": "Gramática normativa em 31 capítulos: morfologia, sintaxe, concordância e regência.",
+    "en": "Normative grammar in 31 chapters: morphology, syntax, agreement and government.",
+    "es": "Gramática normativa en 31 capítulos: morfología, sintaxis, concordancia y régimen."
   },
   "lessons": [
     {
@@ -2908,7 +2908,7 @@
           "prompt": {
             "pt": "Ponha {santo} na forma certa: «as ___ obras».",
             "en": "Put {santo} in the right form: \"as ___ obras\" (\"the holy works\").",
-            "es": "Pon {santo} en la forma correcta: «as ___ obras» («las santas obras»)."
+            "es": "Pon {santo} en la forma correcta: «as ___ obras»."
           },
           "answer": "santas",
           "hint": {
@@ -5453,7 +5453,7 @@
           "prompt": {
             "pt": "Complete com o presente do subjuntivo de {amar}: «Deus quer que eu ___ o próximo.»",
             "en": "Complete with the present subjunctive of {amar}: \"Deus quer que eu ___ o próximo\" (\"God wants me to love my neighbour\").",
-            "es": "Completa con el presente de subjuntivo de {amar}: «Deus quer que eu ___ o próximo» («Dios quiere que yo ame al prójimo»)."
+            "es": "Completa con el presente de subjuntivo de {amar}: «Deus quer que eu ___ o próximo»."
           },
           "answer": "ame",
           "hint": {
@@ -5940,8 +5940,8 @@
       ],
       "body": {
         "pt": "Analise sempre na mesma ordem: ache o verbo, depois o sujeito, depois os complementos e, por fim, os adjuntos.\n\n## Versículo 1\n\n{O SENHOR é o meu pastor}. O verbo {é} é de ligação. O sujeito é {o SENHOR}, e {o meu pastor} é predicativo. Em {nada me faltará}, o verbo é {faltará}. O que não faltará? {nada}: esse é o sujeito. {me}, «a mim», é objeto indireto.\n\n## Versículo 2\n\n{Deitar-me faz} é uma construção especial, com infinitivo, e fica fora desta análise. Em {guia-me mansamente a águas tranquilas}, o sujeito é oculto: ele, o SENHOR. {me} é objeto direto. {mansamente} é adjunto adverbial de modo, e {a águas tranquilas}, de lugar.\n\n## Versículo 3\n\n{Refrigera a minha alma}. {a minha alma} é objeto direto de {refrigera}.\n\n## Versículo 4\n\n{não temeria mal algum}. O sujeito oculto é {eu}, e {mal algum} é objeto direto. Em {a tua vara e o teu cajado me consolam}, o sujeito é composto, e o verbo vai ao plural. {me} é objeto direto: quem consola, consola alguém.",
-        "en": "Analyse in the same order each time: find the verb, then the subject, then the complements and finally the adverbials.\n\n## Verse 1\n\n{O SENHOR é o meu pastor} \"The LORD is my shepherd\". {é} is a linking verb. The subject is {o SENHOR}, and {o meu pastor} is the subject complement. In {nada me faltará} \"nothing will be lacking to me\", the verb is {faltará}. What will not be lacking? {nada}: that is the subject. {me}, \"to me\", is the indirect object.\n\n## Verse 2\n\n{guia-me mansamente a águas tranquilas} \"he gently leads me to quiet waters\": the subject is understood, he, the LORD. The clause before it, {Deitar-me faz} \"he makes me lie down\", is a special construction with an infinitive and is left out of this analysis. {me} is the direct object. {mansamente} is an adverbial of manner, and {a águas tranquilas} of place.\n\n## Verse 3\n\n{Refrigera a minha alma} \"He refreshes my soul\". {a minha alma} is the direct object of {refrigera}.\n\n## Verse 4\n\n{não temeria mal algum} \"I would fear no evil\". The understood subject is {eu}, and {mal algum} is the direct object. In {a tua vara e o teu cajado me consolam} \"your rod and your staff comfort me\", the subject is compound and the verb is plural. {me} is the direct object: one comforts someone.",
-        "es": "Analiza siempre en el mismo orden: busca el verbo, luego el sujeto, luego los complementos y, por último, los adjuntos.\n\n## Versículo 1\n\n{O SENHOR é o meu pastor} «El SEÑOR es mi pastor». El verbo {é} es copulativo. El sujeto es {o SENHOR}, y {o meu pastor} es predicativo. En {nada me faltará} «nada me faltará», el verbo es {faltará}. ¿Qué no faltará? {nada}: ese es el sujeto. {me}, «a mí», es objeto indirecto.\n\n## Versículo 2\n\n{guia-me mansamente a águas tranquilas} «me guía mansamente a aguas tranquilas»: el sujeto es oculto, él, el SEÑOR. La oración anterior, {Deitar-me faz} «me hace acostar», es una construcción especial con infinitivo y queda fuera de este análisis. {me} es objeto directo. {mansamente} es adjunto adverbial de modo, y {a águas tranquilas}, de lugar.\n\n## Versículo 3\n\n{Refrigera a minha alma} «Refresca mi alma». {a minha alma} es objeto directo de {refrigera}.\n\n## Versículo 4\n\n{não temeria mal algum} «no temería mal alguno». El sujeto oculto es {eu}, y {mal algum} es objeto directo. En {a tua vara e o teu cajado me consolam} «tu vara y tu cayado me consuelan», el sujeto es compuesto, y el verbo va en plural. {me} es objeto directo: quien consuela, consuela a alguien."
+        "en": "Analyse in the same order each time: find the verb, then the subject, then the complements and finally the adverbials.\n\n## Verse 1\n\n{O SENHOR é o meu pastor} \"The LORD is my shepherd\". {é} is a linking verb. The subject is {o SENHOR}, and {o meu pastor} is the subject complement. In {nada me faltará} \"nothing will be lacking to me\", the verb is {faltará}. What will not be lacking? {nada}: that is the subject. {me}, \"to me\", is the indirect object.\n\n## Verse 2\n\n{Deitar-me faz} \"he makes me lie down\" is a special construction with an infinitive and is left out of this analysis. In {guia-me mansamente a águas tranquilas} \"he gently leads me to quiet waters\", the subject is understood: he, the LORD. {me} is the direct object. {mansamente} is an adverbial of manner, and {a águas tranquilas} of place.\n\n## Verse 3\n\n{Refrigera a minha alma} \"He refreshes my soul\". {a minha alma} is the direct object of {refrigera}.\n\n## Verse 4\n\n{não temeria mal algum} \"I would fear no evil\". The understood subject is {eu}, and {mal algum} is the direct object. In {a tua vara e o teu cajado me consolam} \"your rod and your staff comfort me\", the subject is compound and the verb is plural. {me} is the direct object: one comforts someone.",
+        "es": "Analiza siempre en el mismo orden: busca el verbo, luego el sujeto, luego los complementos y, por último, los adjuntos.\n\n## Versículo 1\n\n{O SENHOR é o meu pastor} «El SEÑOR es mi pastor». El verbo {é} es copulativo. El sujeto es {o SENHOR}, y {o meu pastor} es predicativo. En {nada me faltará} «nada me faltará», el verbo es {faltará}. ¿Qué no faltará? {nada}: ese es el sujeto. {me}, «a mí», es objeto indirecto.\n\n## Versículo 2\n\n{Deitar-me faz} «me hace acostar» es una construcción especial con infinitivo y queda fuera de este análisis. En {guia-me mansamente a águas tranquilas} «me guía mansamente a aguas tranquilas», el sujeto es oculto: él, el SEÑOR. {me} es objeto directo. {mansamente} es adjunto adverbial de modo, y {a águas tranquilas}, de lugar.\n\n## Versículo 3\n\n{Refrigera a minha alma} «Refresca mi alma». {a minha alma} es objeto directo de {refrigera}.\n\n## Versículo 4\n\n{não temeria mal algum} «no temería mal alguno». El sujeto oculto es {eu}, y {mal algum} es objeto directo. En {a tua vara e o teu cajado me consolam} «tu vara y tu cayado me consuelan», el sujeto es compuesto, y el verbo va en plural. {me} es objeto directo: quien consuela, consuela a alguien."
       },
       "vocab": [
         {
@@ -7810,7 +7810,7 @@
       "body": {
         "pt": "A pontuação mostra como a frase está montada. A vírgula não marca simplesmente a pausa da respiração: ela separa termos.\n\n## Onde não entra a vírgula\n\nNão se separa o sujeito do verbo, nem o verbo do seu objeto. {Os discípulos seguiram Jesus} vai sem vírgula.\n\n## Onde entra\n\nEla isola o vocativo, {Pai, pequei}; isola o aposto, {Davi, o rei, cantou}; separa itens de uma lista, {fé, esperança e amor}; marca o adjunto adverbial longo posto no começo, {naquele dia de festa, ele voltou}; e vem antes de {mas}.\n\n## Os outros sinais\n\nO ponto e vírgula separa partes maiores: {Eu sou a porta; quem entra vive}. Os dois-pontos anunciam uma fala, uma lista ou uma explicação. As aspas ou o travessão marcam a fala. Na Almeida, a fala vem só depois de dois-pontos, com maiúscula: {Disse-lhe Jesus: Vem}.",
         "en": "Punctuation shows how the sentence is put together. The comma does not simply mark a pause for breath: it separates parts.\n\n## Where the comma does not go\n\nThe subject is not separated from the verb, nor the verb from its object. {Os discípulos seguiram Jesus} \"The disciples followed Jesus\" has no comma.\n\n## Where it goes\n\nIt sets off the vocative, {Pai, pequei} \"Father, I have sinned\"; it sets off the apposition, {Davi, o rei, cantou} \"David, the king, sang\"; it separates items in a list, {fé, esperança e amor} \"faith, hope and love\"; it marks a long adverbial placed first, {naquele dia de festa, ele voltou} \"on that feast day he came back\"; and it comes before {mas} \"but\".\n\n## The other marks\n\nThe semicolon separates larger parts: {Eu sou a porta; quem entra vive} \"I am the door; whoever enters lives\". The colon announces speech, a list or an explanation. Quotation marks or a dash mark speech. In the Almeida Bible, speech simply follows a colon, with a capital: {Disse-lhe Jesus: Vem} \"Jesus said to him: Come\".",
-        "es": "La puntuación muestra cómo está armada la frase. La coma no marca simplemente la pausa de la respiración: separa términos.\n\n## Dónde no entra la coma\n\nNo se separa el sujeto del verbo, ni el verbo de su objeto. {Os discípulos seguiram Jesus} «Los discípulos siguieron a Jesús» va sin coma.\n\n## Dónde entra\n\nAísla el vocativo, {Pai, pequei} «Padre, pequé»; aísla la aposición, {Davi, o rei, cantou} «David, el rey, cantó»; separa elementos de una lista, {fé, esperança e amor} «fe, esperanza y amor»; marca el adjunto adverbial largo puesto al comienzo, {naquele dia de festa, ele voltou} «aquel día de fiesta, volvió»; y va antes de {mas} «pero».\n\n## Los otros signos\n\nEl punto y coma separa partes mayores: {Eu sou a porta; quem entra vive} «Yo soy la puerta; quien entra vive». Los dos puntos anuncian un discurso, una lista o una explicación. Las comillas o la raya marcan el discurso. En la Almeida, el discurso va solo tras dos puntos, con mayúscula: {Disse-lhe Jesus: Vem} «Le dijo Jesús: Ven». El portugués no usa los signos de apertura «¿» y «¡»."
+        "es": "La puntuación muestra cómo está armada la frase. La coma no marca simplemente la pausa de la respiración: separa términos.\n\n## Dónde no entra la coma\n\nNo se separa el sujeto del verbo, ni el verbo de su objeto. {Os discípulos seguiram Jesus} «Los discípulos siguieron a Jesús» va sin coma.\n\n## Dónde entra\n\nAísla el vocativo, {Pai, pequei} «Padre, pequé»; aísla la aposición, {Davi, o rei, cantou} «David, el rey, cantó»; separa elementos de una lista, {fé, esperança e amor} «fe, esperanza y amor»; marca el adjunto adverbial largo puesto al comienzo, {naquele dia de festa, ele voltou} «aquel día de fiesta, volvió»; y va antes de {mas} «pero».\n\n## Los otros signos\n\nEl punto y coma separa partes mayores: {Eu sou a porta; quem entra vive} «Yo soy la puerta; quien entra vive». Los dos puntos anuncian el discurso directo, una lista o una explicación. Las comillas o la raya marcan el discurso directo. En la Almeida, este va solo tras dos puntos, con mayúscula: {Disse-lhe Jesus: Vem} «Le dijo Jesús: Ven». El portugués no usa los signos de apertura «¿» y «¡»."
       },
       "vocab": [
         {
@@ -7900,7 +7900,7 @@
           "text": {
             "pt": "Os dois-pontos anunciam o que vem: fala, lista ou explicação.",
             "en": "The colon announces what follows: speech, a list or an explanation.",
-            "es": "Los dos puntos anuncian lo que viene: discurso, lista o explicación."
+            "es": "Los dos puntos anuncian lo que viene: discurso directo, lista o explicación."
           }
         }
       ],
@@ -7940,7 +7940,7 @@
           "gloss": {
             "pt": "Os dois-pontos anunciam a fala; a vírgula separa duas ordens.",
             "en": "He said to the sea: Be silent, be still. The colon announces the speech; the comma separates two commands.",
-            "es": "Dijo al mar: Calla, aquiétate. Los dos puntos anuncian el discurso; la coma separa dos órdenes."
+            "es": "Dijo al mar: Calla, aquiétate. Los dos puntos anuncian el discurso directo; la coma separa dos órdenes."
           }
         }
       ],
@@ -9550,7 +9550,7 @@
           "prompt": {
             "pt": "Indetermine o sujeito com o presente de {viver}: «___-se bem nesta terra.»",
             "en": "Make the subject indefinite with the present of {viver}: \"___-se bem nesta terra\" (\"People live well in this land\").",
-            "es": "Indetermina el sujeto con el presente de {viver}: «___-se bem nesta terra» («Se vive bien en esta tierra»)."
+            "es": "Indetermina el sujeto con el presente de {viver}: «___-se bem nesta terra»."
           },
           "answer": "Vive",
           "hint": {
@@ -10793,7 +10793,7 @@
       ],
       "body": {
         "pt": "A oração adverbial faz o papel de um adjunto adverbial: dá a circunstância em que ocorre o que diz a principal.\n\n## O conectivo mostra o valor\n\n{porque} indica causa; {se}, condição; {quando}, tempo; {para que}, finalidade; {ainda que}, concessão, isto é, um obstáculo que não impede. {tal… que} e {tanto… que} indicam consequência.\n\n## João 3.16\n\nA oração principal é {Deus amou o mundo de tal maneira}. O {porque} do começo a liga ao que veio antes.\n\n{que deu o seu Filho unigênito} é consecutiva: {de tal maneira} anuncia o resultado.\n\n{para que todo aquele … não pereça} é final: diz com que propósito.\n\n{que nele crê} fica dentro da anterior. É adjetiva restritiva e se refere a {todo aquele}.\n\n{mas tenha a vida eterna} se coordena com {não pereça} e tem o mesmo valor final. Por isso os dois verbos estão no subjuntivo.",
-        "en": "The adverbial clause plays the role of an adverbial: it gives the circumstance in which the main clause takes place.\n\n## The connector shows the value\n\n{porque} \"because\" shows cause; {se} \"if\", condition; {quando} \"when\", time; {para que} \"so that\", purpose; {ainda que} \"even though\", concession, that is, an obstacle that does not prevent. {tal… que} \"such… that\" and {tanto… que} \"so much… that\" show result.\n\n## John 3:16\n\nThe main clause is {Deus amou o mundo de tal maneira} \"God loved the world in such a way\". The {porque} at the start links it to what came before.\n\n{que deu o seu Filho unigênito} \"that he gave his only Son\" is a result clause: {de tal maneira} announces the result.\n\n{para que todo aquele … não pereça} \"so that everyone … may not perish\" is a purpose clause: it says to what end.\n\n{que nele crê} \"who believes in him\" sits inside the previous one. It is a restrictive relative clause and refers to {todo aquele}.\n\n{mas tenha a vida eterna} \"but may have eternal life\" is coordinated with {não pereça} and has the same value of purpose. That is why both verbs are in the subjunctive.",
+        "en": "The adverbial clause plays the role of an adverbial: it gives the circumstance in which the main clause takes place.\n\n## The connector shows the value\n\n{porque} \"because\" shows cause; {se} \"if\", condition; {quando} \"when\", time; {para que} \"so that\", purpose; {ainda que} \"even if, even though\", concession, that is, an obstacle that does not prevent. {tal… que} \"such… that\" and {tanto… que} \"so much… that\" show result.\n\n## John 3:16\n\nThe main clause is {Deus amou o mundo de tal maneira} \"God loved the world in such a way\". The {porque} at the start links it to what came before.\n\n{que deu o seu Filho unigênito} \"that he gave his only Son\" is a result clause: {de tal maneira} announces the result.\n\n{para que todo aquele … não pereça} \"so that everyone … may not perish\" is a purpose clause: it says to what end.\n\n{que nele crê} \"who believes in him\" sits inside the previous one. It is a restrictive relative clause and refers to {todo aquele}.\n\n{mas tenha a vida eterna} \"but may have eternal life\" is coordinated with {não pereça} and has the same value of purpose. That is why both verbs are in the subjunctive.",
         "es": "La oración adverbial hace el papel de un adjunto adverbial: da la circunstancia en que ocurre lo que dice la principal.\n\n## El conector muestra el valor\n\n{porque} «porque» indica causa; {se} «si», condición; {quando} «cuando», tiempo; {para que} «para que», finalidad; {ainda que} «aunque», concesión, es decir, un obstáculo que no impide. {tal… que} «tal… que» y {tanto… que} «tanto… que» indican consecuencia.\n\n## Juan 3.16\n\nLa oración principal es {Deus amou o mundo de tal maneira} «Dios amó al mundo de tal manera». El {porque} del comienzo la une con lo anterior.\n\n{que deu o seu Filho unigênito} «que dio a su Hijo unigénito» es consecutiva: {de tal maneira} anuncia el resultado.\n\n{para que todo aquele … não pereça} «para que todo aquel … no perezca» es final: dice con qué propósito.\n\n{que nele crê} «que en él cree» queda dentro de la anterior. Es adjetiva restrictiva y se refiere a {todo aquele}.\n\n{mas tenha a vida eterna} «sino que tenga la vida eterna» se coordina con {não pereça} y tiene el mismo valor final. Por eso los dos verbos están en subjuntivo."
       },
       "vocab": [
@@ -11293,9 +11293,9 @@
         {
           "n": "2",
           "text": {
-            "pt": "Oração reduzida: sem conectivo, com infinitivo, gerúndio ou particípio.",
-            "en": "Reduced clause: no connector, with an infinitive, gerund or participle.",
-            "es": "Oración reducida: sin conector, con infinitivo, gerundio o participio."
+            "pt": "Oração reduzida: sem conjunção nem pronome relativo, com infinitivo, gerúndio ou particípio.",
+            "en": "Reduced clause: no conjunction or relative pronoun, with an infinitive, gerund or participle.",
+            "es": "Oración reducida: sin conjunción ni pronombre relativo, con infinitivo, gerundio o participio."
           }
         },
         {
@@ -11548,5 +11548,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g7de8a3bc"
+  "contentVersion": "1.0.0+g0f0134af"
 }

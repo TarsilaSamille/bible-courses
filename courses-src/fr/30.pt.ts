@@ -6,7 +6,7 @@ export default {
   subtitle: T('qui, que, dont, où'),
   section: T('Os pronomes'),
   bibleRef: ['JHN.4.14', 'JHN.1.15', 'LUK.15.13', 'JHN.15.3'],
-  body: C(`O relativo junta duas frases e evita repetir o nome. A escolha depende do papel dele na segunda frase, não de ser pessoa ou coisa.
+  body: C(`O relativo junta duas frases e evita repetir o nome. A escolha entre {qui} e {que} depende do papel dele na segunda frase, não de ser pessoa ou coisa.
 
 ## qui e que
 

@@ -10,7 +10,7 @@ export default {
 
 ## Como se forma
 
-Parte-se de {تَكْتُبْ} (taktub) e tira-se o {تَ}. O que sobra começa com duas consoantes, e por isso ganha um alif com vogal: {اُكْتُبْ} (uktub) «escreve!». A vogal do alif é u quando o meio do verbo tem u, e i nos outros casos: {اِسْمَعْ} (ismaʿ) «ouve!», {اِذْهَبْ} (idhhab) «vai!».
+No verbo simples, parte-se de {تَكْتُبْ} (taktub) e tira-se o {تَ}. O que sobra começa com duas consoantes, e por isso ganha um alif com vogal: {اُكْتُبْ} (uktub) «escreve!». A vogal do alif é u quando o meio do verbo tem u, e i nos outros casos: {اِسْمَعْ} (ismaʿ) «ouve!», {اِذْهَبْ} (idhhab) «vai!».
 
 A uma mulher acrescenta-se {-ī}: {اُكْتُبِي} (uktubī). A vários homens, {-ū}: {اُكْتُبُوا} (uktubū).
 

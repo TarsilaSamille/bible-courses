@@ -18,7 +18,7 @@ Na terceira, {adalah} liga dois nomes: {Firman itu adalah Allah}, «a Palavra er
 
 ## Por que Firman
 
-{firman} é a fala de Deus. A fala das pessoas é {kata} ou {perkataan}. A mesma raiz dá o verbo {berfirman}, usado só quando Deus fala. Com maiúscula, {Firman} é Cristo, e João 1:14 o confirma: a Palavra «se tornou homem», {menjadi manusia}.`),
+{firman} é a fala de Deus. A fala das pessoas é {kata} ou {perkataan}. A mesma raiz dá o verbo {berfirman}, usado quando quem fala é Deus. Com maiúscula, {Firman} é Cristo, e João 1:14 o confirma: a Palavra «se tornou homem», {menjadi manusia}.`),
   vocab: [
     V('pada', 'pada', 'em (tempo)'),
     V('mula', 'mula', 'começo'),

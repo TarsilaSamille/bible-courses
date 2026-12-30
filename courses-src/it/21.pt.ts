@@ -53,7 +53,7 @@ Depois do verbo, {nessuno} e {niente} pedem {non}: {non vedo nessuno}. Antes do 
   ],
   exercise: { kind: 'choose', prompt: T('{la sua casa}, falando de Paulo, é:'), options: [T('a casa dele'), T('a casa deles'), T('a casa dela, sem dúvida')], answer: 0, explanation: T('{sua} é feminino por causa de {casa}. O dono pode ser homem ou mulher.') },
   exercises: [
-    { kind: 'fill', prompt: T('Complete com «aquele»: «___ uomini» (como o artigo {gli}).'), answer: 'quegli', hint: T('que- + artigo'), explanation: T('Antes do nome, {quello} imita o artigo: {gli uomini}, {quegli uomini}.') },
+    { kind: 'fill', prompt: T('Complete com «aqueles»: «___ uomini» (como o artigo {gli}).'), answer: 'quegli', hint: T('que- + artigo'), explanation: T('Antes do nome, {quello} imita o artigo: {gli uomini}, {quegli uomini}.') },
     { kind: 'choose', prompt: T('Qual frase está certa?'), options: [T('Non vedo niente'), T('Vedo niente'), T('Niente non vedo')], answer: 0, explanation: T('Depois do verbo, {niente} pede {non}. Antes do verbo, não se põe.') },
     { kind: 'match', prompt: T('Ligue os contrários.'), pairs: [{ a: 'qualcuno', b: 'nessuno' }, { a: 'qualcosa', b: 'niente' }, { a: 'questo', b: 'quello' }], answer: [0, 1, 2], explanation: T('Os dois primeiros pares opõem algum e nenhum; o último, perto e longe.') },
   ],

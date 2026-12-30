@@ -10,7 +10,7 @@ export default {
 
 ## Como verbo
 
-{他在世界} (tā zài shìjiè) «él estaba en el mundo». Es nuestro «estar en», en una sola palabra; no se añade {是} (shì).
+{他在世界} (tā zài shìjiè) «él estaba en el mundo» (Juan 1:10; hoy se dice {在世界上} (zài shìjiè shàng)). Es nuestro «estar en», en una sola palabra; no se añade {是} (shì).
 
 ## Antes de otro verbo
 

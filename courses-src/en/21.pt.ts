@@ -10,7 +10,7 @@ export default {
 
 ## Adjetivos curtos: -er, -est
 
-{old}, {older}, {the oldest} «velho, mais velho, o mais velho». «Do que» é {than}: {he is older than I am}. Uma vogal + uma consoante no fim dobram: {big}, {bigger}. Consoante + {y} vira {i}: {happy}, {happier}, {the happiest}.
+{old}, {older}, {the oldest} «velho, mais velho, o mais velho». «Do que» é {than}: {he is older than I am}. Se termina em uma vogal + uma consoante, a consoante dobra: {big}, {bigger}. Consoante + {y} vira {i}: {happy}, {happier}, {the happiest}.
 
 ## Adjetivos longos: more, most
 

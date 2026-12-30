@@ -39,7 +39,7 @@ Find the verb at the end, then go back and look at the particle of each noun.`),
     V('羊', '羊', 'hitsuji, sheep'),
     V('家', '家', 'ie, house'),
     V('父', '父', 'chichi, father'),
-    V('捨てる', '捨てる', 'suteru, to give up, to lay down'),
+    V('捨てる', '捨てる', 'suteru, to throw away, to abandon; to lay down (one\'s life)'),
   ],
   rules: [
     { n: '1', text: T('The verb closes the sentence.') },

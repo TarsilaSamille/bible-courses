@@ -6,7 +6,7 @@ export default {
   subtitle: T('Dico Petrum venire; scio quia venit'),
   section: T('Pronombres y frases unidas'),
   bibleRef: ['MAT.16.13', 'JHN.4.19', 'JHN.3.7'],
-  body: C(`El latín tiene más infinitivos que nosotros: uno para cada voz y uno para cada tiempo.
+  body: C(`El latín tiene más infinitivos que nosotros: hay formas para las dos voces y para tres tiempos.
 
 ## Las formas
 

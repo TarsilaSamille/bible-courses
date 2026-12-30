@@ -26,7 +26,7 @@ No hay forma especial. Se usa el número común, y el contexto muestra que es or
 
 ## Una vez más
 
-El femenino {שֵׁנִית} (shenit) solo quiere decir «por segunda vez».`),
+El femenino {שֵׁנִית} (shenit), por sí solo, quiere decir «por segunda vez».`),
   vocab: [
     V('רִאשׁוֹן', 'רִאשׁוֹן', 'primero'),
     V('שֵׁנִי', 'שֵׁנִי', 'segundo'),

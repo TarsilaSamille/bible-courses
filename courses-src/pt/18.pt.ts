@@ -45,7 +45,7 @@ Antes de nome, {muito} combina: {muitas casas}. Antes de adjetivo ou junto de ve
     { n: '3', text: T('{muito} antes de adjetivo não muda.') },
   ],
   notes: [
-    { label: T('Mal e mau'), text: T('{mal} é o contrário de {bem}: {falou mal}. {mau} é o contrário de {bom}: {um homem mau}. No Brasil soam quase iguais; troque por {bem} ou {bom} para decidir.') },
+    { label: T('Mal e mau'), text: T('{mal} é o contrário de {bem}: {falou mal}. {mau} é o contrário de {bom}: {um homem mau}. No Brasil costumam soar iguais; troque por {bem} ou {bom} para decidir.') },
   ],
   examples: [
     { text: 'guia-me mansamente a águas tranquilas', gloss: T('Conduz-me com calma até águas paradas.') },

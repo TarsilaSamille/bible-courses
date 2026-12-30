@@ -10,7 +10,7 @@ export default {
 
 ## Short adjectives: -er, -est
 
-{old}, {older}, {the oldest}. The second item comes after {than}: {he is older than I am}. One vowel + one consonant at the end double: {big}, {bigger}. Consonant + {y} becomes {i}: {happy}, {happier}, {the happiest}.
+{old}, {older}, {the oldest}. The second item comes after {than}: {he is older than I am}. If it ends in one vowel + one consonant, the consonant doubles: {big}, {bigger}. Consonant + {y} becomes {i}: {happy}, {happier}, {the happiest}.
 
 ## Long adjectives: more, most
 

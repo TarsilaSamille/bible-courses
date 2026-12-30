@@ -28,8 +28,8 @@ Nada puede quedar entre el {וַ} y el verbo. Si hay que negar, vuelve el qatal:
     V('וַיַּרְא', 'רָאָה', 'y vio'),
     V('וַיַּעַשׂ', 'עָשָׂה', 'e hizo'),
     V('וַיֵּלֶךְ', 'הָלַךְ', 'y fue'),
-    V('וַיָּבֹא', 'בָּא', 'y vino, y entró'),
-    V('קָם', 'קָם', 'levantarse'),
+    V('וַיָּבֹא', 'בּוֹא', 'y vino, y entró'),
+    V('קָם', 'קוּם', 'levantarse'),
     V('לָקַח', 'לָקַח', 'tomar'),
     V('יָשַׁב', 'יָשַׁב', 'sentarse, habitar'),
     V('יָצָא', 'יָצָא', 'salir'),
@@ -54,8 +54,8 @@ Nada puede quedar entre el {וַ} y el verbo. Si hay que negar, vuelve el qatal:
   ],
   exercise: { kind: 'choose', prompt: T('¿Cómo se traduce {וַיַּרְא} en una narración?'), options: [T('y verá'), T('que él vea'), T('y vio')], answer: 2, explanation: T('El wayyiqtol cuenta un hecho pasado, aunque se forme a partir del yiqtol.') },
   exercises: [
-    { kind: 'fill', prompt: T('Completa Génesis 12:4 con el wayyiqtol de {הָלַךְ}: ___ {אַבְרָם} «y Abram fue».'), answer: 'וַיֵּלֶךְ', hint: T('La primera {ה} de la raíz no aparece.'), explanation: T('Al yiqtol {יֵלֵךְ} se une {וַ} con dagesh, y la última vocal cambia.') },
+    { kind: 'fill', prompt: T('Completa Génesis 12:4 con el wayyiqtol de {הָלַךְ}: ___ {אַבְרָם} «y Abram fue».'), answer: 'וַיֵּלֶךְ', hint: T('La primera letra de la raíz, {ה}, no aparece.'), explanation: T('Al yiqtol {יֵלֵךְ} se une {וַ} con dagesh, y la última vocal cambia.') },
     { kind: 'choose', prompt: T('¿Qué ocurre con la {נ} de {נָתַן} en {וַיִּתֵּן}?'), options: [T('pasa a {ה}'), T('pasa al comienzo'), T('se funde en la letra siguiente')], answer: 2, explanation: T('Por eso la {תּ} lleva dagesh: vale por dos.') },
-    { kind: 'match', prompt: T('Une el wayyiqtol con su verbo del diccionario.'), pairs: [{ a: 'וַיַּעַשׂ', b: 'עָשָׂה' }, { a: 'וַיָּקָם', b: 'קָם' }, { a: 'וַיָּבֹא', b: 'בָּא' }, { a: 'וַיֹּאמֶר', b: 'אָמַר' }], answer: [0, 1, 2, 3], explanation: T('Quita {וַ} y el prefijo {י}, y busca las letras que quedan.') },
+    { kind: 'match', prompt: T('Une el wayyiqtol con la forma de «él» en el qatal.'), pairs: [{ a: 'וַיַּעַשׂ', b: 'עָשָׂה' }, { a: 'וַיָּקָם', b: 'קָם' }, { a: 'וַיָּבֹא', b: 'בָּא' }, { a: 'וַיֹּאמֶר', b: 'אָמַר' }], answer: [0, 1, 2, 3], explanation: T('Quita {וַ} y el prefijo {י}, y busca las letras que quedan.') },
   ],
 };

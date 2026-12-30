@@ -16,7 +16,7 @@ The masculines with {-n} keep that ending: {des Menschen}, {des Herrn}. A few ad
 
 ## Proper names
 
-They gain {-s}, without an apostrophe, and come first, as in English: {Gottes Wort} "God's word", {Davids Sohn} "David's son". The noun that follows loses its article.
+They gain {-s}, without an apostrophe, and usually come first, as in English: {Gottes Wort} "God's word", {Davids Sohn} "David's son". The noun that follows loses its article.
 
 ## Prepositions
 

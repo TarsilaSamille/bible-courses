@@ -53,7 +53,7 @@ Com artigo, ele vira nome: {οἱ ἅγιοι} (hoi hagioi) «os santos», {τ�
   tables: [
     { caption: T('ἀγαθός «bom»'), head: [T('Caso'), T('Masculino'), T('Feminino'), T('Neutro')], rows: [[T('nominativo singular'), 'ἀγαθός', 'ἀγαθή', 'ἀγαθόν'], [T('genitivo singular'), 'ἀγαθοῦ', 'ἀγαθῆς', 'ἀγαθοῦ'], [T('dativo singular'), 'ἀγαθῷ', 'ἀγαθῇ', 'ἀγαθῷ'], [T('acusativo singular'), 'ἀγαθόν', 'ἀγαθήν', 'ἀγαθόν'], [T('nominativo plural'), 'ἀγαθοί', 'ἀγαθαί', 'ἀγαθά'], [T('genitivo plural'), 'ἀγαθῶν', 'ἀγαθῶν', 'ἀγαθῶν'], [T('dativo plural'), 'ἀγαθοῖς', 'ἀγαθαῖς', 'ἀγαθοῖς'], [T('acusativo plural'), 'ἀγαθούς', 'ἀγαθάς', 'ἀγαθά']] },
   ],
-  exercise: { kind: 'choose', prompt: T('O que quer dizer {ὁ νόμος ἅγιος}?'), options: [T('a lei do santo'), T('a santa lei'), T('A lei é santa.')], answer: 2, explanation: T('O adjetivo está fora do artigo, então a frase afirma algo, com «é» subentendido.') },
+  exercise: { kind: 'choose', prompt: T('O que quer dizer {ὁ νόμος ἅγιος}?'), options: [T('a lei do santo'), T('a santa lei'), T('a lei é santa')], answer: 2, explanation: T('O adjetivo está fora do artigo, então a frase afirma algo, com «é» subentendido.') },
   exercises: [
     { kind: 'fill', prompt: T('Use {ἅγιος} na forma certa: «ἡ ἐντολὴ ἡ ___» («o mandamento santo»).'), answer: 'ἁγία', hint: T('{ἐντολή} é feminino, e o adjetivo tem {ι} antes do final.'), explanation: T('Nominativo feminino singular; depois de {ι} o final é {-α}, não {-η}.') },
     { kind: 'choose', prompt: T('Como se diz «o bom pastor»?'), options: [T('ὁ ποιμὴν καλός'), T('ὁ ποιμὴν ἡ καλή'), T('ὁ ποιμὴν ὁ καλός')], answer: 2, explanation: T('O artigo repetido liga o adjetivo ao nome. Sem ele a frase diz «o pastor é bom».') },

@@ -51,7 +51,7 @@ Se a resposta é uma ordem, uma pergunta ou uma frase sem verbo, ela costuma com
     { text: 'إِنْ كُنْتُمْ تُحِبُّونَنِي فَاحْفَظُوا وَصَايَايَ', translit: 'in kuntum tuḥibbūnanī fa-ḥfaẓū waṣāyāya', gloss: T('Se me amais, guardai os meus mandamentos.') },
     { text: 'لَوْ كُنْتَ ههُنَا لَمْ يَمُتْ أَخِي', translit: 'law kunta hāhunā lam yamut akhī', gloss: T('Se tivesses estado aqui, meu irmão não teria morrido.') },
     { text: 'إِنْ كَانَ اللهُ مَعَنَا، فَمَنْ عَلَيْنَا؟', translit: 'in kāna llāhu maʿanā, fa-man ʿalaynā?', gloss: T('Se Deus está conosco, quem está contra nós?') },
-    { text: 'لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ', translit: 'law kuntum tuḥibbūnanī la-kuntum tafraḥūna', gloss: T('Se me amásseis, vos alegraríeis.') },
+    { text: 'لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ', translit: 'law kuntum tuḥibbūnanī la-kuntum tafraḥūna', gloss: T('Se me amásseis, vós vos alegraríeis.') },
   ],
   tables: [
     { caption: T('As três palavras'), head: [T('Palavra'), T('Ideia'), T('Verbo depois dela')], rows: [['إِنْ (in)', T('possível'), T('forma cortada ou passado')], ['إِذَا (idhā)', T('esperado'), T('em geral passado')], ['لَوْ (law)', T('irreal'), T('em geral passado')]] },

@@ -10,7 +10,7 @@ export default {
 
 ## {之} (zhī): the literary "of"
 
-It does the work of {的} (de) between description and noun: {天国之子} (tiānguó zhī zǐ) "the sons of the kingdom". It also appears in set phrases, such as {之前} (zhīqián) "before".
+It does the work of {的} (de) between description and noun: {天国之子} (tiānguó zhī zǐ) "the sons of the kingdom of heaven". It also appears in set phrases, such as {之前} (zhīqián) "before".
 
 ## {者} (zhě): the one who
 
@@ -45,7 +45,7 @@ It points to something already mentioned: {其中} (qízhōng) "among them, in i
     { label: T('{所} (suǒ) in other words'), text: T('In {所以} (suǒyǐ) "therefore", {所} (suǒ) is part of the word and is not analysed. Look for the pattern {所} (suǒ) + verb.') },
   ],
   examples: [
-    { text: '好种就是天国之子', translit: 'Hǎo zhǒng jiù shì tiānguó zhī zǐ', gloss: T('The good seed is the sons of the kingdom.') },
+    { text: '好种就是天国之子', translit: 'Hǎo zhǒng jiù shì tiānguó zhī zǐ', gloss: T('The good seed is the sons of the kingdom of heaven.') },
     { text: '信就是所望之事的实底', translit: 'Xìn jiù shì suǒ wàng zhī shì de shídǐ', gloss: T('Faith is the foundation of the things hoped for.') },
     { text: '这是耶和华所定的日子', translit: 'Zhè shì Yēhéhuá suǒ dìng de rìzi', gloss: T('This is the day that the Lord has set.') },
     { text: '其中最大的是爱。', translit: 'Qízhōng zuì dà de shì ài.', gloss: T('The greatest of them is love.') },
@@ -57,6 +57,6 @@ It points to something already mentioned: {其中} (qízhōng) "among them, in i
   exercises: [
     { kind: 'fill', prompt: T('Complete Psalm 118:24: "这是耶和华___定的日子" ("this is the day that the Lord has set").'), answer: '所', hint: T('It comes before the verb and points to its object, the day.'), explanation: T('The day is what the Lord has set: the object of {定} (dìng).') },
     { kind: 'choose', prompt: T('Which everyday word equals {之} (zhī) in {天国之子} (tiānguó zhī zǐ)?'), options: [T('的 (de)'), T('是 (shì)'), T('在 (zài)')], answer: 0, explanation: T('Both link the description to the noun; {之} (zhī) is more elevated.') },
-    { kind: 'match', prompt: T('Match the word with its meaning.'), pairs: [{ a: '牧者 (mùzhě)', b: T('one who shepherds') }, { a: '其中 (qízhōng)', b: T('among them') }, { a: '所造的 (suǒ zào de)', b: T('what was made') }, { a: '天国之子 (tiānguó zhī zǐ)', b: T('sons of the kingdom') }], answer: [0, 1, 2, 3], explanation: T('{者} (zhě) shows the doer, and {所} (suǒ) shows what receives the action.') },
+    { kind: 'match', prompt: T('Match the word with its meaning.'), pairs: [{ a: '牧者 (mùzhě)', b: T('one who shepherds') }, { a: '其中 (qízhōng)', b: T('among them') }, { a: '所造的 (suǒ zào de)', b: T('what was made') }, { a: '天国之子 (tiānguó zhī zǐ)', b: T('sons of the kingdom of heaven') }], answer: [0, 1, 2, 3], explanation: T('{者} (zhě) shows the doer, and {所} (suǒ) shows what receives the action.') },
   ],
 };

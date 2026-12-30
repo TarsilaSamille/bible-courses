@@ -57,7 +57,7 @@ Com artigo e nome, usa-se {c’est}: {c’est un berger} «é um pastor». Com a
   exercise: { kind: 'choose', prompt: T('«Este homem» é:'), options: [T('ce homme'), T('cet homme'), T('cette homme')], answer: 1, explanation: T('{homme} é masculino e começa com {h} mudo, por isso {cet}.') },
   exercises: [
     { kind: 'fill', prompt: T('Complete: «Dieu aime ___ qui le cherchent» («Deus ama os que o buscam»).'), answer: 'ceux', hint: T('Masculino plural de {celui}.'), explanation: T('O verbo {cherchent} está no plural, e «os que» é {ceux qui}.') },
-    { kind: 'choose', prompt: T('Complete: «___ un berger» («é um pastor»).'), options: [T('Cet'), T('C’est'), T('Celui')], answer: 1, explanation: T('Antes de artigo + nome se usa {c’est}. {cet} e {celui} não são verbos.') },
+    { kind: 'choose', prompt: T('Complete: «___ un berger» («é um pastor»).'), options: [T('Cet'), T('C’est'), T('Celui')], answer: 1, explanation: T('Antes de artigo + nome se usa {c’est}. {cet} e {celui} não contêm verbo.') },
     { kind: 'match', prompt: T('Ligue o demonstrativo ao nome.'), pairs: [{ a: 'ce', b: 'berger' }, { a: 'cet', b: 'ange' }, { a: 'cette', b: 'eau' }, { a: 'ces', b: 'hommes' }], answer: [0, 1, 2, 3], explanation: T('{berger} é masculino com consoante, {ange} masculino com vogal, {eau} feminino e {hommes} plural.') },
   ],
 };

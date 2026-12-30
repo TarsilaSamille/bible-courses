@@ -109,7 +109,7 @@ _ Complete João 11.35: «耶稣哭___。» («Jesus chorou.») | Complete John 
 
 ## Como verbo
 
-{他在世界} (tā zài shìjiè) «ele estava no mundo». É o nosso «estar em», numa palavra só; não se junta {是} (shì).
+{他在世界} (tā zài shìjiè) «ele estava no mundo» (João 1.10; hoje se diz {在世界上} (zài shìjiè shàng)). É o nosso «estar em», numa palavra só; não se junta {是} (shì).
 
 ## Antes de outro verbo
 
@@ -132,7 +132,7 @@ O nome recebe no fim uma palavra que diz a parte: {里} (lǐ) «dentro», {上} 
 
 ## As a verb
 
-{他在世界} (tā zài shìjiè) "he was in the world". It is "to be in", in a single word; you do not add {是} (shì).
+{他在世界} (tā zài shìjiè) "he was in the world" (John 1:10; today one says {在世界上} (zài shìjiè shàng)). It is "to be in", in a single word; you do not add {是} (shì).
 
 ## Before another verb
 
@@ -155,7 +155,7 @@ The noun takes at its end a word that names the part: {里} (lǐ) "inside", {上
 
 ## Como verbo
 
-{他在世界} (tā zài shìjiè) «él estaba en el mundo». Es nuestro «estar en», en una sola palabra; no se añade {是} (shì).
+{他在世界} (tā zài shìjiè) «él estaba en el mundo» (Juan 1:10; hoy se dice {在世界上} (zài shìjiè shàng)). Es nuestro «estar en», en una sola palabra; no se añade {是} (shì).
 
 ## Antes de otro verbo
 
@@ -286,7 +286,7 @@ v 虚心: humilde, sem orgulho (xūxīn) | humble, free of pride (xūxīn) | hum
 r {因为} (yīnwèi) e {所以} (suǒyǐ) podem aparecer juntos na mesma frase. | {因为} (yīnwèi) and {所以} (suǒyǐ) may appear together in one sentence. | {因为} (yīnwèi) y {所以} (suǒyǐ) pueden aparecer juntos en la misma frase.
 r {但} (dàn) abre a frase; {却} (què) fica depois do sujeito. | {但} (dàn) opens the sentence; {却} (què) stands after the subject. | {但} (dàn) abre la frase; {却} (què) va después del sujeto.
 r {和} (hé) liga nomes, não frases. | {和} (hé) links nouns, not sentences. | {和} (hé) une nombres, no frases.
-n As bem-aventuranças | The Beatitudes | Las bienaventuranzas :: Em Mateus 5.3-10 cada versículo tem o mesmo molde: «… {有福了} {因为} (yīnwèi)…». Primeiro vem quem é feliz, depois a razão. | In Matthew 5:3-10 each verse has the same mould: "… {有福了} {因为} (yīnwèi)…". First comes who is blessed, then the reason. | En Mateo 5:3-10 cada versículo tiene el mismo molde: «… {有福了} {因为} (yīnwèi)…». Primero va quién es dichoso, después la razón.
+n As bem-aventuranças | The Beatitudes | Las bienaventuranzas :: Em Mateus 5.3-10 cada versículo tem o mesmo molde: «… {有福了} (yǒu fú le) {因为} (yīnwèi)…». Primeiro vem quem é feliz, depois a razão. | In Matthew 5:3-10 each verse has the same mould: "… {有福了} (yǒu fú le) {因为} (yīnwèi)…". First comes who is blessed, then the reason. | En Mateo 5:3-10 cada versículo tiene el mismo molde: «… {有福了} (yǒu fú le) {因为} (yīnwèi)…». Primero va quién es dichoso, después la razón.
 x 虚心的人有福了！因为天国是他们的。 [MAT.5.3] :: Xūxīn de rén yǒu fú le! Yīnwèi tiānguó shì tāmen de. :: Felizes os humildes, porque o reino dos céus é deles. | Blessed are the humble, because the kingdom of heaven is theirs. | Dichosos los humildes, porque el reino de los cielos es de ellos.
 x 神是个灵…所以拜他的必须用心灵和诚实拜他。 [JHN.4.24] :: Shén shì gè líng… suǒyǐ bài tā de bìxū yòng xīnlíng hé chéngshí bài tā. :: Deus é espírito; por isso quem o adora deve adorá-lo em espírito e sinceridade. | God is spirit; therefore those who worship him must worship him in spirit and sincerity. | Dios es espíritu; por eso quienes lo adoran deben adorarlo en espíritu y sinceridad.
 x 我这个儿子是死而复活，失而又得的。 [LUK.15.24] :: Wǒ zhège érzi shì sǐ ér fùhuó, shī ér yòu dé de. :: Este meu filho estava morto e voltou a viver, estava perdido e foi achado. | This son of mine was dead and lives again, was lost and is found. | Este hijo mío estaba muerto y volvió a vivir, estaba perdido y fue hallado.
@@ -327,7 +327,7 @@ Se o nome se entende, ele some e {的} (de) fica: {信他的} (xìn tā de) «os
 
 ## Quando falta {的} (de)
 
-Com parentes, é comum omitir: {我父} (wǒ fù) «meu Pai», {他母亲} (tā mǔqīn) «a mãe dele».
+Com parentes, é comum omitir: {我父} (wǒ fù) «meu Pai» (na Bíblia; hoje, {我父亲} (wǒ fùqīn)), {他母亲} (tā mǔqīn) «a mãe dele».
 >
 <en
 {的} (de) ties to the noun everything that describes it. There is one rule: the description comes first, {的} (de) in the middle, the noun last.
@@ -350,7 +350,7 @@ If the noun is understood, it drops and {的} (de) stays: {信他的} (xìn tā 
 
 ## When {的} (de) is missing
 
-With relatives it is commonly left out: {我父} (wǒ fù) "my Father", {他母亲} (tā mǔqīn) "his mother".
+With relatives it is commonly left out: {我父} (wǒ fù) "my Father" (in the Bible; today, {我父亲} (wǒ fùqīn)), {他母亲} (tā mǔqīn) "his mother".
 >
 <es
 {的} (de) une al nombre todo lo que lo describe. La regla es una sola: la descripción va antes, {的} (de) en medio, el nombre al final.
@@ -373,7 +373,7 @@ Si el nombre se entiende, desaparece y {的} (de) se queda: {信他的} (xìn t�
 
 ## Cuando falta {的} (de)
 
-Con parientes es común omitirlo: {我父} (wǒ fù) «mi Padre», {他母亲} (tā mǔqīn) «su madre».
+Con parientes es común omitirlo: {我父} (wǒ fù) «mi Padre» (en la Biblia; hoy, {我父亲} (wǒ fùqīn)), {他母亲} (tā mǔqīn) «su madre».
 >
 v 的: liga a descrição ao nome (de) | links description to noun (de) | une la descripción al nombre (de)
 v 儿子: filho (érzi) | son (érzi) | hijo (érzi)
@@ -480,7 +480,7 @@ r Verbo + {得} (de) + avaliação. | Verb + {得} (de) + judgement. | Verbo + {
 r {的} (de) vai antes de nome, não de verbo. | {的} (de) goes before a noun, not a verb. | {的} (de) va antes de un nombre, no de un verbo.
 n Os mesmos caracteres, outro som | The same characters, another sound | Los mismos caracteres, otro sonido :: Sozinho, {地} (dì) é «terra, chão», como em {天地} (tiāndì). E {得} (dé) é «obter», como em {得生命} (dé shēngmìng) «obter vida». | On its own {地} (dì) is "earth, ground", as in {天地} (tiāndì). And {得} (dé) is "to obtain", as in {得生命} (dé shēngmìng) "to obtain life". | Solo, {地} (dì) es «tierra, suelo», como en {天地} (tiāndì). Y {得} (dé) es «obtener», como en {得生命} (dé shēngmìng) «obtener vida».
 x 快快地听，慢慢地说，慢慢地动怒 [JAS.1.19] :: kuàikuài de tīng, mànmàn de shuō, mànmàn de dòngnù :: prontos para ouvir, lentos para falar, lentos para se irar | quick to listen, slow to speak, slow to get angry | listos para oír, lentos para hablar, lentos para enojarse
-x 你们向来跑得好 [GAL.5.7] :: Nǐmen xiànglái pǎo de hǎo :: Vós sempre correstes bem. | You had always been running well. | Vosotros siempre corríais bien.
+x 你们向来跑得好 [GAL.5.7] :: Nǐmen xiànglái pǎo de hǎo :: Vós sempre correstes bem. | You have always run well. | Vosotros siempre habéis corrido bien.
 x 那门徒比彼得跑得更快，先到了坟墓 [JHN.20.4] :: Nà méntú bǐ Bǐdé pǎo de gèng kuài, xiān dào le fénmù :: Aquele discípulo correu mais rápido que Pedro e chegou primeiro ao sepulcro. | That disciple ran faster than Peter and reached the tomb first. | Aquel discípulo corrió más rápido que Pedro y llegó primero al sepulcro.
 t As três formas de escrever «de» | The three ways of writing "de" | Las tres formas de escribir «de»
 h Caractere | Character | Carácter || Molde | Pattern | Molde || Exemplo | Example | Ejemplo
@@ -607,7 +607,7 @@ A {比} (bǐ) B + adjetivo: {约翰比彼得快} (Yuēhàn bǐ Bǐdé kuài) «J
 
 ## Graus
 
-Do fraco ao forte: {高} (gāo) em comparação, {很高} (hěn gāo) «alto», {更高} (gèng gāo) «mais alto», {最高} (zuì gāo) «o mais alto».
+Do fraco ao forte: {很高} (hěn gāo) «alto», {更高} (gèng gāo) «mais alto ainda», {最高} (zuì gāo) «o mais alto».
 >
 <en
 The Chinese adjective does not change form. The words around it make the comparison.
@@ -630,7 +630,7 @@ A {比} (bǐ) B + adjective: {约翰比彼得快} (Yuēhàn bǐ Bǐdé kuài) "J
 
 ## Degrees
 
-From weak to strong: {高} (gāo) in a comparison, {很高} (hěn gāo) "high", {更高} (gèng gāo) "higher", {最高} (zuì gāo) "the highest".
+From weak to strong: {很高} (hěn gāo) "high", {更高} (gèng gāo) "even higher", {最高} (zuì gāo) "the highest".
 >
 <es
 El adjetivo chino no cambia de forma. Las palabras de alrededor hacen la comparación.
@@ -653,7 +653,7 @@ A {比} (bǐ) B + adjetivo: {约翰比彼得快} (Yuēhàn bǐ Bǐdé kuài) «J
 
 ## Grados
 
-De débil a fuerte: {高} (gāo) en comparación, {很高} (hěn gāo) «alto», {更高} (gèng gāo) «más alto», {最高} (zuì gāo) «el más alto».
+De débil a fuerte: {很高} (hěn gāo) «alto», {更高} (gèng gāo) «aún más alto», {最高} (zuì gāo) «el más alto».
 >
 v 比: do que (comparação) (bǐ) | than (comparison) (bǐ) | que (comparación) (bǐ)
 v 更: mais ainda (gèng) | even more (gèng) | aún más (gèng)
@@ -693,7 +693,7 @@ Duas palavras mudam o foco da frase sem mudar o verbo.
 
 ## {被} (bèi): quem sofre a ação
 
-{被} (bèi) faz a voz passiva. Quem sofre a ação vem primeiro; depois {被} (bèi), quem age, e o verbo: {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě) «Jesus foi levado pelo Espírito ao deserto». Quem age pode faltar: {他被请} (tā bèi qǐng) «ele foi convidado».
+{被} (bèi) faz a voz passiva. Quem sofre a ação vem primeiro; depois {被} (bèi), quem age, e o verbo: {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě) «Jesus foi levado pelo Espírito ao deserto». Quem age pode faltar: {他被请去赴席} (tā bèi qǐng qù fùxí) «ele foi convidado para a festa».
 
 Muitas vezes o fato é ruim para quem sofre: {他被批评了} (tā bèi pīpíng le) «ele foi criticado». Na Bíblia também se usa para fatos bons.
 
@@ -712,7 +712,7 @@ Two words shift the focus of the sentence without changing the verb.
 
 ## {被} (bèi): the one who undergoes the action
 
-{被} (bèi) makes the passive. The one who undergoes the action comes first; then {被} (bèi), the doer, and the verb: {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě) "Jesus was led by the Spirit into the desert". The doer may be missing: {他被请} (tā bèi qǐng) "he was invited".
+{被} (bèi) makes the passive. The one who undergoes the action comes first; then {被} (bèi), the doer, and the verb: {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě) "Jesus was led by the Spirit into the desert". The doer may be missing: {他被请去赴席} (tā bèi qǐng qù fùxí) "he was invited to the feast".
 
 Often the event is bad for the one who undergoes it: {他被批评了} (tā bèi pīpíng le) "he was criticised". In the Bible it is also used for good events.
 
@@ -731,7 +731,7 @@ Dos palabras cambian el foco de la frase sin cambiar el verbo.
 
 ## {被} (bèi): quien sufre la acción
 
-{被} (bèi) hace la voz pasiva. Quien sufre la acción va primero; luego {被} (bèi), quien actúa, y el verbo: {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě) «Jesús fue llevado por el Espíritu al desierto». Quien actúa puede faltar: {他被请} (tā bèi qǐng) «él fue invitado».
+{被} (bèi) hace la voz pasiva. Quien sufre la acción va primero; luego {被} (bèi), quien actúa, y el verbo: {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě) «Jesús fue llevado por el Espíritu al desierto». Quien actúa puede faltar: {他被请去赴席} (tā bèi qǐng qù fùxí) «él fue invitado al banquete».
 
 Muchas veces el hecho es malo para quien lo sufre: {他被批评了} (tā bèi pīpíng le) «él fue criticado». En la Biblia también se usa para hechos buenos.
 
@@ -771,7 +771,7 @@ h Molde | Pattern | Molde || Frase | Sentence | Frase || Sentido | Meaning | Sen
 ? Em {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě), quem guia? | In {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě), who leads? | En {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě), ¿quién guía? :: 圣灵 (Shènglíng) ;; 耶稣 (Yēsū) ;; 旷野 (kuàngyě) :: Quem age vem logo depois de {被} (bèi). Jesus, antes de {被} (bèi), é quem é levado. | The doer comes right after {被} (bèi). Jesus, before {被} (bèi), is the one led. | Quien actúa va justo después de {被} (bèi). Jesús, antes de {被} (bèi), es quien es llevado.
 _ Complete: «他___饼吃了» («ele comeu o pão todo»); use a palavra que põe o objeto antes do verbo na fala comum. | Fill in: "他___饼吃了" ("he ate up the bread"); use the word that puts the object before the verb in ordinary speech. | Completa: «他___饼吃了» («él se comió el pan»); usa la palabra que pone el objeto antes del verbo en el habla común. :: 把 :: A outra palavra com esse papel é da linguagem bíblica. | The other word with this role belongs to biblical language. | La otra palabra con ese papel es del lenguaje bíblico. :: {把} (bǎ) traz o pão para antes do verbo, e {了} (le) fecha a ação. | {把} (bǎ) brings the bread before the verb, and {了} (le) closes the action. | {把} (bǎ) trae el pan antes del verbo, y {了} (le) cierra la acción.
 ? {他被批评了} (tā bèi pīpíng le) quer dizer: | {他被批评了} (tā bèi pīpíng le) means: | {他被批评了} (tā bèi pīpíng le) quiere decir: :: ele foi criticado | he was criticised | él fue criticado ;; ele criticou alguém | he criticised someone | él criticó a alguien ;; ele não foi criticado | he was not criticised | él no fue criticado :: Com {被} (bèi), o sujeito sofre a ação. | With {被} (bèi) the subject undergoes the action. | Con {被} (bèi), el sujeto sufre la acción.
-& Ligue a frase ao sentido. | Match the sentence with its meaning. | Une la frase con su sentido. :: 他请我 (tā qǐng wǒ) = ele me convida | he invites me | él me invita ;; 他被请 (tā bèi qǐng) = ele é convidado | he is invited | él es invitado ;; 他把书给我 (tā bǎ shū gěi wǒ) = ele me dá o livro | he gives me the book | él me da el libro ;; 书被他买了 (shū bèi tā mǎi le) = o livro foi comprado por ele | the book was bought by him | el libro fue comprado por él :: Veja quem está antes do verbo e qual palavra o acompanha. | See who stands before the verb and which word goes with it. | Mira quién está antes del verbo y qué palabra lo acompaña.
+& Ligue a frase ao sentido. | Match the sentence with its meaning. | Une la frase con su sentido. :: 他请我 (tā qǐng wǒ) = ele me convida | he invites me | él me invita ;; 他被请去赴席 (tā bèi qǐng qù fùxí) = ele foi convidado para a festa | he was invited to the feast | él fue invitado al banquete ;; 他把书给我 (tā bǎ shū gěi wǒ) = ele me dá o livro | he gives me the book | él me da el libro ;; 书被他买了 (shū bèi tā mǎi le) = o livro foi comprado por ele | the book was bought by him | el libro fue comprado por él :: Veja quem está antes do verbo e qual palavra o acompanha. | See who stands before the verb and which word goes with it. | Mira quién está antes del verbo y qué palabra lo acompaña.
 
 # Futuro, dever e poder | Future, duty and ability | Futuro, deber y poder
 ~ 要 · 必 · 能 · 可以 · 应当
@@ -944,7 +944,7 @@ v 天: dia (falado) (tiān) | day (spoken) (tiān) | día (hablado) (tiān)
 v 星期: semana (xīngqī) | week (xīngqī) | semana (xīngqī)
 v 点: hora do relógio (diǎn) | o'clock (diǎn) | hora del reloj (diǎn)
 v 小时: hora (duração) (xiǎoshí) | hour (length) (xiǎoshí) | hora (duración) (xiǎoshí)
-v 昨日: ontem (zuórì) | yesterday (zuórì) | ayer (zuórì)
+v 昨日: ontem (literário; na fala, 昨天 zuótiān) (zuórì) | yesterday (literary; in speech, 昨天 zuótiān) (zuórì) | ayer (literario; en el habla, 昨天 zuótiān) (zuórì)
 v 明天: amanhã (míngtiān) | tomorrow (míngtiān) | mañana (míngtiān)
 v 早晨: manhã (zǎochen) | morning (zǎochen) | mañana (parte del día) (zǎochen)
 v 晚上: noite, fim do dia (wǎnshang) | evening, night (wǎnshang) | noche (wǎnshang)
@@ -964,4 +964,4 @@ h Quando | When | Cuándo || Sentido | Meaning | Sentido || Quanto tempo | How l
 ? «Três meses» (duração) é: | "Three months" (a length of time) is: | «Tres meses» (duración) es: :: 三个月 (sān gè yuè) ;; 三月 (sānyuè) ;; 月三个 (yuè sān gè) :: Para contar meses põe-se {个} (gè); sem ele, {三月} (sānyuè) é o mês de março. | To count months use {个} (gè); without it, {三月} (sānyuè) is the month of March. | Para contar meses se pone {个} (gè); sin él, {三月} (sānyuè) es el mes de marzo.
 _ Complete João 4.40 com a palavra «dia» que se usa para contar: «他便在那里住了两___» («ele ficou ali dois dias»). | Complete John 4:40 with the word "day" used for counting: "他便在那里住了两___" ("he stayed there two days"). | Completa Juan 4:40 con la palabra «día» que se usa para contar: «他便在那里住了两___» («él se quedó allí dos días»). :: 天 :: O mesmo caractere significa «céu». | The same character means "heaven". | El mismo carácter significa «cielo». :: {两天} (liǎng tiān) é a duração, e por isso vem depois do verbo {住} (zhù). | {两天} (liǎng tiān) is the length of time, so it comes after the verb {住} (zhù). | {两天} (liǎng tiān) es la duración, y por eso va después del verbo {住} (zhù).
 ? Em que ordem se escreve a data? | In what order is the date written? | ¿En qué orden se escribe la fecha? :: ano, mês, dia | year, month, day | año, mes, día ;; dia, mês, ano | day, month, year | día, mes, año ;; mês, dia, ano | month, day, year | mes, día, año :: Vai do maior para o menor: {年} (nián), {月} (yuè), {日} (rì). | It goes from the largest to the smallest: {年} (nián), {月} (yuè), {日} (rì). | Va de mayor a menor: {年} (nián), {月} (yuè), {日} (rì).
-& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 今天 (jīntiān) = hoje | today | hoy ;; 明天 (míngtiān) = amanhã | tomorrow | mañana ;; 昨日 (zuórì) = ontem | yesterday | ayer ;; 早晨 (zǎochen) = de manhã cedo | early morning | la mañana temprano :: {天} (tiān) e {日} (rì) querem dizer «dia» nas três primeiras. | {天} (tiān) and {日} (rì) mean "day" in the first three. | {天} (tiān) y {日} (rì) quieren decir «día» en las tres primeras.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 今天 (jīntiān) = hoje | today | hoy ;; 明天 (míngtiān) = amanhã | tomorrow | mañana ;; 昨日 (zuórì) = ontem | yesterday | ayer ;; 早晨 (zǎochen) = de manhã cedo | early morning | la mañana (parte del día) :: {天} (tiān) e {日} (rì) querem dizer «dia» nas três primeiras. | {天} (tiān) and {日} (rì) mean "day" in the first three. | {天} (tiān) y {日} (rì) quieren decir «día» en las tres primeras.

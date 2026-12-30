@@ -10,7 +10,7 @@ export default {
 
 ## Los tiempos
 
-Basta cambiar {werden}: {wird gebaut} «es construida», {wurde gebaut} «fue construida», {wird gebaut werden} «será construida». En el {Perfekt}, el participio pierde {ge-} y pasa a {worden}: {ist gebaut worden}.
+Basta cambiar {werden}: {wird gebaut} «es construida», {wurde gebaut} «fue construida», {wird gebaut werden} «será construida». En el {Perfekt}, el participio de {werden} pierde {ge-} y pasa a {worden}: {ist gebaut worden}.
 
 ## Quién lo hizo
 

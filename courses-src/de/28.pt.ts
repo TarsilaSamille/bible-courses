@@ -51,7 +51,7 @@ Se o sujeito é o mesmo, usa-se {zu} com o infinitivo no fim: {Ich hoffe, dich z
   exercise: { kind: 'choose', prompt: T('«Sei que ele vem hoje» é:'), options: [T('Ich weiß, dass kommt er heute.'), T('Ich weiß, dass er heute kommt.'), T('Ich weiß, dass heute kommt er.')], answer: 1, explanation: T('{dass} leva o verbo conjugado para o fim da oração.') },
   exercises: [
     { kind: 'fill', prompt: T('Complete com «porque»: «Ich bleibe, ___ es heute regnet» («Fico porque hoje chove»).'), answer: 'weil', hint: T('Quatro letras; o verbo está no fim, então não é {denn}.'), explanation: T('Com {denn} seria {denn es regnet heute}; o verbo no fim pede {weil}.') },
-    { kind: 'choose', prompt: T('«Espero te ver» é:'), options: [T('Ich hoffe, dich sehen.'), T('Ich hoffe, dich zu sehen.'), T('Ich hoffe, zu dich sehen.')], answer: 1, explanation: T('{zu} fica colado ao infinitivo, no fim.') },
+    { kind: 'choose', prompt: T('«Espero te ver» é:'), options: [T('Ich hoffe, dich sehen.'), T('Ich hoffe, dich zu sehen.'), T('Ich hoffe, zu dich sehen.')], answer: 1, explanation: T('{zu} fica logo antes do infinitivo, no fim.') },
     { kind: 'match', prompt: T('Ligue a palavra ao sentido.'), pairs: [{ a: 'weil', b: T('porque') }, { a: 'damit', b: T('para que') }, { a: 'dass', b: T('que') }, { a: 'ob', b: T('se, na dúvida') }], answer: [0, 1, 2, 3], explanation: T('{ob} cabe depois de «não sei» e «pergunto»; {wenn} é o «se» da condição.') },
   ],
 };

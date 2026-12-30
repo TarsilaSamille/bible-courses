@@ -37,7 +37,7 @@ export default {
     { n: '3', text: T('After a preposition: {me}, {te}, {lui}, {lei}.') },
   ],
   notes: [
-    { label: T('Padre nostro'), text: T('The possessive usually comes first: {il nostro padre}. Here it comes after, with no article, because someone is being addressed.') },
+    { label: T('Padre nostro'), text: T('The possessive usually comes first: {il nostro pane}. Here it comes after, with no article, because someone is being addressed.') },
   ],
   examples: [
     { text: 'venga il tuo regno', gloss: T('Your kingdom come.') },

@@ -10,7 +10,7 @@ export default {
 
 ## The tenses
 
-Just change {werden}: {wird gebaut} "is being built", {wurde gebaut} "was built", {wird gebaut werden} "will be built". In the {Perfekt} the participle loses its {ge-} and becomes {worden}: {ist gebaut worden}.
+Just change {werden}: {wird gebaut} "is being built", {wurde gebaut} "was built", {wird gebaut werden} "will be built". In the {Perfekt} the participle of {werden} loses its {ge-} and becomes {worden}: {ist gebaut worden}.
 
 ## Who did it
 

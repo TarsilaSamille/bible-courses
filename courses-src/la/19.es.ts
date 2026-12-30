@@ -6,7 +6,7 @@ export default {
   subtitle: T('amandi, ad audiendum; amandus est'),
   section: T('Participios, gerundio y condición'),
   bibleRef: ['JAS.1.19', 'GEN.2.10', 'LUK.15.13'],
-  body: C(`El infinitivo sirve de sujeto: {audire bonum est} «oír es bueno». En los demás casos, el latín usa el gerundio, que es el nombre del verbo.
+  body: C(`El infinitivo sirve de sujeto, {audire bonum est} «oír es bueno», y de objeto directo, {audire volo} «quiero oír». En los demás casos, y después de {ad}, el latín usa el gerundio, que es el nombre del verbo.
 
 ## El gerundio
 

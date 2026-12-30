@@ -118,7 +118,7 @@ O verbo muda com quem age: {eu}, {tu}, {ele}, {nós}, {vós}, {eles}. A Almeida 
 
 ## O acento que mostra o plural
 
-{ele tem}, {eles têm}; {ele vem}, {eles vêm}. O som é quase o mesmo no Brasil, e a escrita marca o plural com acento circunflexo.
+{ele tem}, {eles têm}; {ele vem}, {eles vêm}. No Brasil o som é, em geral, o mesmo, e só a escrita marca o plural com acento circunflexo.
 
 ## O pronome pode faltar
 
@@ -141,7 +141,7 @@ Both are "to be". {ser} says what someone is: {Deus é amor} "God is love". {est
 
 ## The accent that shows the plural
 
-{ele tem}, {eles têm}; {ele vem}, {eles vêm}. In Brazil they sound almost the same, and writing marks the plural with a circumflex.
+{ele tem}, {eles têm}; {ele vem}, {eles vêm}. In Brazil they usually sound the same, and only writing marks the plural with a circumflex.
 
 ## The pronoun may be left out
 
@@ -164,7 +164,7 @@ Se reparten el trabajo casi como en español. {ser} dice lo que alguien es: {Deu
 
 ## El acento que muestra el plural
 
-{ele tem}, {eles têm}; {ele vem}, {eles vêm}. En Brasil suenan casi igual, y la escritura marca el plural con acento circunflejo.
+{ele tem}, {eles têm}; {ele vem}, {eles vêm}. En Brasil suenan, en general, igual, y solo la escritura marca el plural con acento circunflejo.
 
 ## El pronombre puede faltar
 
@@ -180,7 +180,7 @@ v dizer: falar, afirmar | to say | decir
 v caminho: via, estrada | way | camino
 v verdade: o que é real e certo | truth | verdad
 v fé: confiança em Deus | faith | fe
-r {ser} para o que se é; {estar} para lugar e estado. | {ser} for what one is; {estar} for place and state. | {ser} para lo que se es; {estar} para lugar y estado.
+r {ser} para o que se é; {estar} para estado e para o lugar em que alguém se acha no momento. | {ser} for what one is; {estar} for a state and for where someone is at the moment. | {ser} para lo que se es; {estar} para el estado y para el lugar en que alguien se halla en ese momento.
 r {você} pede a forma de {ele}; {vocês}, a de {eles}. | {você} takes the form of {ele}; {vocês}, that of {eles}. | {você} pide la forma de {ele}; {vocês}, la de {eles}.
 r {tem}, {vem} no singular; {têm}, {vêm} no plural. | {tem}, {vem} in the singular; {têm}, {vêm} in the plural. | {tem}, {vem} en singular; {têm}, {vêm} en plural.
 n Duas vezes vimos | Two kinds of vimos | Dos veces vimos :: {vimos} é «nós» do verbo {vir} no presente. A mesma forma é o passado de {ver}: em João 1.14, {vimos a sua glória} é «enxergamos». | {vimos} is the "we" form of {vir} in the present. The same form is the past of {ver}: in John 1:14, {vimos a sua glória} is "we saw his glory". | {vimos} es la forma de «nosotros» de {vir} en presente. La misma forma es el pasado de {ver}: en Juan 1.14, {vimos a sua glória} es «vimos su gloria».
@@ -812,7 +812,7 @@ Estes dois tempos nascem do infinitivo inteiro mais um final.
 
 ## A mesóclise
 
-Nesses dois tempos, a língua formal não prende o pronome no fim do verbo. Ele vai para antes com sujeito ou palavra atrativa, {eu lhe direi}, ou entra no meio, entre o infinitivo e o final: {dir-lhe-ei} «direi a ele». Isso se chama mesóclise. Para ler, tire o pronome do meio: {dar-vos-ei} é {darei} + {vos}, «darei a vocês».
+Nesses dois tempos, a língua formal não prende o pronome no fim do verbo. Ele vai para antes com palavra que o atrai e, no Brasil, também com o sujeito, {eu lhe direi}; ou entra no meio, entre o infinitivo e o final: {dir-lhe-ei} «direi a ele». Isso se chama mesóclise. Para ler, tire o pronome do meio: {dar-vos-ei} é {darei} + {vos}, «darei a vocês».
 
 ## Onde aparece
 
@@ -831,7 +831,7 @@ These two tenses are built from the whole infinitive plus an ending.
 
 ## Mesoclisis
 
-In these two tenses, formal Portuguese does not attach the pronoun to the end of the verb. It goes before with a subject or attracting word, {eu lhe direi}, or steps into the middle, between the infinitive and the ending: {dir-lhe-ei} "I will tell him". This is called mesoclisis. To read it, take the pronoun out of the middle: {dar-vos-ei} is {darei} + {vos}, "I will give you".
+In these two tenses, formal Portuguese does not attach the pronoun to the end of the verb. It goes before with a word that attracts it and, in Brazil, also after a subject, {eu lhe direi}; or it steps into the middle, between the infinitive and the ending: {dir-lhe-ei} "I will tell him". This is called mesoclisis. To read it, take the pronoun out of the middle: {dar-vos-ei} is {darei} + {vos}, "I will give you".
 
 ## Where it appears
 
@@ -850,7 +850,7 @@ Estos dos tiempos nacen del infinitivo entero más un final.
 
 ## La mesóclisis
 
-En estos dos tiempos, la lengua formal no une el pronombre al final del verbo. Va antes con sujeto o palabra atractiva, {eu lhe direi}, o entra en medio, entre el infinitivo y el final: {dir-lhe-ei} «le diré». Eso se llama mesóclisis. Para leer, saca el pronombre del medio: {dar-vos-ei} es {darei} + {vos}, «os daré».
+En estos dos tiempos, la lengua formal no une el pronombre al final del verbo. Va antes con una palabra que lo atrae y, en Brasil, también con el sujeto, {eu lhe direi}; o entra en medio, entre el infinitivo y el final: {dir-lhe-ei} «le diré». Eso se llama mesóclisis. Para leer, saca el pronombre del medio: {dar-vos-ei} es {darei} + {vos}, «os daré».
 
 ## Dónde aparece
 

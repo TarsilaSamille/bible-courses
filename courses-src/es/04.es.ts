@@ -41,7 +41,7 @@ Ante {otro}, {medio}, {cien} y {mil} no se pone {un}: {otro día}, {medio pan}. 
     { n: '3', text: T('{unos} + número significa «más o menos».') },
   ],
   notes: [
-    { label: T('Un error frecuente'), text: T('Por influencia de otras lenguas se oye a veces el artículo antes de {otro}. Lo correcto es {otro hombre}, sin él.') },
+    { label: T('Un error frecuente'), text: T('Por influencia de otras lenguas se oye a veces el artículo indefinido antes de {otro}. Lo correcto es {otro hombre}, sin él.') },
   ],
   examples: [
     { text: 'Vino una mujer de Samaria a sacar agua', gloss: T('Una samaritana llegó por agua.') },

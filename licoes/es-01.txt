@@ -385,7 +385,7 @@ v cien: cem | a hundred | diez veces diez
 r {un} antes do nome; {uno} sozinho. | {un} before the noun; {uno} alone. | {un} ante el nombre; {uno} solo.
 r Sem {un} antes de {otro}, {medio}, {cien}, {mil}. | No {un} before {otro}, {medio}, {cien}, {mil}. | Sin {un} ante {otro}, {medio}, {cien}, {mil}.
 r {unos} + número = «mais ou menos». | {unos} + number means "about". | {unos} + número significa «más o menos».
-n Um outro | Another | Un error frecuente :: Em português se pode dizer «um outro homem». Em espanhol é {otro hombre}, sem artigo antes. | English "another" is "an" + "other", but Spanish just says {otro hombre}, with no article before it. | Por influencia de otras lenguas se oye a veces el artículo antes de {otro}. Lo correcto es {otro hombre}, sin él.
+n Um outro | Another | Un error frecuente :: Em português se pode dizer «um outro homem». Em espanhol é {otro hombre}, sem artigo antes. | English "another" is "an" + "other", but Spanish just says {otro hombre}, with no article before it. | Por influencia de otras lenguas se oye a veces el artículo indefinido antes de {otro}. Lo correcto es {otro hombre}, sin él.
 x Vino una mujer de Samaria a sacar agua [JHN.4.7] :: Veio uma mulher de Samaria tirar água. | A woman of Samaria came to draw water. | Una samaritana llegó por agua.
 x Había un hombre de los fariseos [JHN.3.1] :: Havia um homem dentre os fariseus. | There was a man of the Pharisees. | Existía cierto fariseo.
 x y había también con él otras barcas [MRK.4.36] :: E havia também com ele outros barcos. | And there were also other boats with him. | Y lo acompañaban más embarcaciones.

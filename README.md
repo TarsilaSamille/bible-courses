@@ -26,9 +26,9 @@ algo legível.
 
 ```
 manifest.json          índice: id, lang, versão, tamanho, hash
-courses/grc.json       30 lições
-courses/heb.json       24 lições
-courses/pt-gram.json   28 lições
+courses/grc.json       31 lições
+courses/heb.json       31 lições
+courses/pt-gram.json   31 lições
 ...                    cursos publicados
 schema/course.schema.json
 ```

@@ -24,7 +24,7 @@ It is often "to ask for" or "to seek": {غَفَرَ} (ghafara) "he forgave", {�
 
 ## The present
 
-V and VI have a in all the middle vowels: {يَتَعَلَّمُ} (yataʿallamu). VII, VIII and X have i before the last letter: {يَجْتَمِعُ} (yajtamiʿu), {يَسْتَغْفِرُ} (yastaghfiru). The alif at the start just helps pronunciation and disappears after a vowel.
+V and VI have a in all the middle vowels: {يَتَعَلَّمُ} (yataʿallamu). VII, VIII and X have i before the last letter: {يَجْتَمِعُ} (yajtamiʿu), {يَسْتَغْفِرُ} (yastaghfiru). The alif at the start just helps pronunciation and, in speech, disappears after a vowel.
 
 Form IX is rare and serves almost only for colours.`),
   vocab: [

@@ -54,7 +54,7 @@ Without a feminine article there is no crase: before a masculine, {a pé} "on fo
     { text: 'guia-me pelas veredas da justiça por amor do seu nome', gloss: T('He leads me along the paths of righteousness for his name\'s sake.') },
   ],
   tables: [
-    { caption: T('With and without crase'), head: [T('Phrase'), T('Why')], rows: [['voltou à terra', T('a + article a')], ['às três horas', T('a + article as')], ['voltou ao mar', T('masculine: ao')], ['começou a orar', T('no article before this verb')], ['foi a uma casa', T('uma already fills the article\'s place')]] },
+    { caption: T('With and without crase'), head: [T('Phrase'), T('Why')], rows: [['voltou à praia', T('a + article a')], ['às três horas', T('a + article as')], ['voltou ao mar', T('masculine: ao')], ['começou a orar', T('no article before this verb')], ['foi a uma casa', T('uma already fills the article\'s place')]] },
   ],
   exercise: { kind: 'choose', prompt: T('Which sentence is written correctly?'), options: [T('Ele voltou à cidade.'), T('Ele veio à pé.'), T('Ele começou à falar.')], answer: 0, explanation: T('With a masculine noun it would be {ao campo}, so {à cidade}. {pé} is masculine and {falar} is a verb.') },
   exercises: [

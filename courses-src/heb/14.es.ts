@@ -40,7 +40,7 @@ Al final de la palabra, tras una vocal larga que no es «a», {ח} y {ע} ganan 
     { n: '3', text: T('Los tres hatef son {ֲ} «a», {ֱ} «e» y {ֳ} «o», todos muy breves.') },
   ],
   notes: [
-    { label: T('El caso de ר'), text: T('{ר} se comporta como las guturales solo en parte: en general no se duplica y a veces atrae la «a», pero acepta el sheva común, como en {בָּרְכוּ} (barekhu) «bendecid».') },
+    { label: T('El caso de ר'), text: T('{ר} se comporta como las guturales solo en parte: en general no se duplica y a veces atrae la «a», pero acepta el sheva común, como en {יָרְדוּ} (yaredu) «bajaron».') },
   ],
   examples: [
     { text: 'וַיְבָרֶךְ אֹתָם אֱלֹהִים', translit: 'vayevarekh otam elohim', gloss: T('Y Dios los bendijo.') },

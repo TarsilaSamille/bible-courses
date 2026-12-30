@@ -14,7 +14,7 @@ export default {
 
 ## Pares para começar
 
-{put on} «vestir», {take off} «tirar a roupa», {get up} «levantar-se», {wake up} «acordar», {pick up} «apanhar», {go on} «continuar», {look after} «cuidar de».
+{put on} «vestir», {take off} «tirar (uma roupa)», {get up} «levantar-se», {wake up} «acordar», {pick up} «apanhar», {go on} «continuar», {look after} «cuidar de».
 
 O tempo aparece no verbo; a partícula não muda: {she put on the coat}, {he got up} «ele se levantou».
 

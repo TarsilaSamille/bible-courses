@@ -6,7 +6,7 @@ export default {
   subtitle: T('呼ばれる (yobareru), 飲ませる (nomaseru)'),
   section: T('O verbo'),
   bibleRef: ['MAT.5.9', 'MAT.7.7', 'JHN.4.7'],
-  body: C(`Duas terminações mudam quem faz a ação. A passiva diz que alguém recebe a ação. A causativa diz que alguém faz ou deixa outro agir.
+  body: C(`Duas terminações mudam o papel de cada pessoa na ação. A passiva diz que alguém recebe a ação. A causativa diz que alguém faz ou deixa outro agir.
 
 ## A passiva
 

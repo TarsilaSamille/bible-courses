@@ -22,7 +22,7 @@ export default {
 
 ## Outside the indicative
 
-The augment drops: {λαβεῖν} "to receive", {ἐλθεῖν} "to come", {ἰδεῖν} "to see", {εἰπεῖν} "to say". The infinitive has a circumflex at the end.
+The augment drops: {λαβεῖν} "to receive", {ἐλθεῖν} "to come", {ἰδεῖν} "to see", {εἰπεῖν} "to say", where the {ε} belongs to the stem {εἰπ-}. The infinitive has a circumflex at the end.
 
 ## {ἔγνων}
 

@@ -6,7 +6,7 @@ export default {
   subtitle: T('amandi, ad audiendum; amandus est'),
   section: T('Participles, gerund and conditions'),
   bibleRef: ['JAS.1.19', 'GEN.2.10', 'LUK.15.13'],
-  body: C(`The infinitive serves as subject: {audire bonum est} "to hear is good". For the other cases Latin uses the gerund, which is the noun of the verb.
+  body: C(`The infinitive serves as subject, {audire bonum est} "to hear is good", and as direct object, {audire volo} "I want to hear". For the other cases, and after {ad}, Latin uses the gerund, which is the noun of the verb.
 
 ## The gerund
 

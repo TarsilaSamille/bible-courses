@@ -56,6 +56,6 @@ A pergunta mantém a mesma ordem. Só a voz sobe no fim: {친구가 빵을 먹�
   exercises: [
     { kind: 'fill', prompt: T('Escreva «casa» com a partícula do lugar da ação: 저는 ___ 공부해요. («Eu estudo em casa.»)'), answer: '집에서', hint: T('«Casa» é {집} (jip).'), explanation: T('O lugar onde se faz algo leva {에서} (eseo), colado ao nome.') },
     { kind: 'choose', prompt: T('Em {빵을 친구가 먹어요} (ppangeul chinguga meogeoyo), quem come?'), options: [T('o amigo'), T('o pão'), T('não se sabe')], answer: 0, explanation: T('{가} marca o sujeito, mesmo que ele não venha primeiro.') },
-    { kind: 'match', prompt: T('Ligue a palavra ao seu lugar na frase {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo).'), pairs: [{ a: '저는', b: T('tema') }, { a: '집에서', b: T('lugar') }, { a: '책을', b: T('objeto') }, { a: '읽어요', b: T('verbo') }], answer: [0, 1, 2, 3], explanation: T('As partículas {는}, {에서} e {을} dão o papel de cada nome.') },
+    { kind: 'match', prompt: T('Ligue a palavra ao seu papel na frase {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo).'), pairs: [{ a: '저는', b: T('tema') }, { a: '집에서', b: T('lugar') }, { a: '책을', b: T('objeto') }, { a: '읽어요', b: T('verbo') }], answer: [0, 1, 2, 3], explanation: T('As partículas {는}, {에서} e {을} dão o papel de cada nome.') },
   ],
 };

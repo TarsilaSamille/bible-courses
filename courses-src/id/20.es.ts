@@ -55,6 +55,6 @@ export default {
   exercises: [
     { kind: 'fill', prompt: T('Hazlo solemne: «___ gelisah» («no os turbéis»).'), answer: 'Janganlah', hint: T('La palabra que prohíbe, con la partícula solemne.'), explanation: T('{-lah} se une a la palabra que prohíbe, no al verbo.') },
     { kind: 'choose', prompt: T('Ofreces una silla. Dices:'), options: [T('Tolong duduk'), T('Jangan duduk'), T('Silakan duduk')], answer: 2, explanation: T('{silakan} invita. {tolong} parecería pedir un favor.') },
-    { kind: 'match', prompt: T('Une la orden con su sentido.'), pairs: [{ a: 'Mintalah!', b: T('¡Pedid!') }, { a: 'Carilah!', b: T('¡Buscad!') }, { a: 'Pergilah!', b: T('¡Id!') }, { a: 'Datanglah!', b: T('¡Venid!') }], answer: [0, 1, 2, 3], explanation: T('Las dos primeras abren Mateo 7:7.') },
+    { kind: 'match', prompt: T('Une la orden con su sentido.'), pairs: [{ a: 'Mintalah!', b: T('¡Pedid!') }, { a: 'Carilah!', b: T('¡Buscad!') }, { a: 'Pergilah!', b: T('¡Id!') }, { a: 'Datanglah!', b: T('¡Venid!') }], answer: [0, 1, 2, 3], explanation: T('Las dos primeras están en Mateo 7:7.') },
   ],
 };

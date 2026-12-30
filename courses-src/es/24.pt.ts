@@ -54,7 +54,7 @@ Quem usa {usted} usa também {su}, {lo}, {la}, {le}: {usted y su casa}. Com {tú
   exercise: { kind: 'choose', prompt: T('Como se diz «a senhora tem», com respeito?'), options: [T('usted tiene'), T('usted tienes'), T('tú tienes')], answer: 0, explanation: T('{usted} leva o verbo na terceira pessoa. {tú tienes} é familiar.') },
   exercises: [
     { kind: 'fill', prompt: T('Complete: «Vosotros ___ la luz» ({ser}, presente).'), answer: 'sois', hint: T('Termina em {-is}, como {estáis}.'), explanation: T('Com {vosotros}, o presente de {ser} é {sois}.') },
-    { kind: 'choose', prompt: T('No México, a mãe chama os dois filhos. Qual frase é natural?'), options: [T('Ustedes son mis hijos'), T('Vosotros sois mis hijos'), T('Usted es mis hijos')], answer: 0, explanation: T('Na América, o plural de {tú} é {ustedes}. {vosotros} é da Espanha.') },
+    { kind: 'choose', prompt: T('No México, a mãe fala com os dois filhos. Qual frase é natural?'), options: [T('Ustedes son mis hijos'), T('Vosotros sois mis hijos'), T('Usted es mis hijos')], answer: 0, explanation: T('Na América, o plural de {tú} é {ustedes}. {vosotros} é da Espanha.') },
     { kind: 'match', prompt: T('Ligue a forma ao possessivo.'), pairs: [{ a: 'tú', b: 'tu casa' }, { a: 'usted', b: 'su casa' }, { a: 'vosotros', b: 'vuestra casa' }], answer: [0, 1, 2], explanation: T('Cada tratamento tem sua série de palavras.') },
   ],
 };

@@ -22,7 +22,7 @@ export default {
 
 ## Versículos 4 e 5
 
-{dipisahkan-Nyalah} «separou ele»: passiva com {di-}, {-Nya} como autor e {-lah} de destaque. {menamai} «dar nome a» vem de {nama}, com {-i}. No fim, {hari pertama} «o primeiro dia».`),
+{dipisahkan-Nyalah} «ele separou»: passiva com {di-}, {-Nya} como autor e {-lah} de destaque. {menamai} «dar nome a» vem de {nama}, com {-i}. No fim, {hari pertama} «o primeiro dia».`),
   vocab: [
     V('berbentuk', 'bentuk', 'ter forma'),
     V('kosong', 'kosong', 'vazio'),
@@ -43,7 +43,7 @@ export default {
     { label: T('Jadilah'), text: T('A mesma palavra {jadilah} é «haja», em Gênesis, e «faça-se», no Pai-Nosso.') },
   ],
   examples: [
-    { text: 'Bumi belum berbentuk dan kosong', gloss: T('A terra era sem forma e vazia.') },
+    { text: 'Bumi belum berbentuk dan kosong', gloss: T('A terra ainda estava sem forma e vazia.') },
     { text: 'Lalu terang itu jadi.', gloss: T('E houve luz.') },
     { text: 'Dan Allah menamai terang itu siang', gloss: T('Deus chamou à luz dia.') },
   ],

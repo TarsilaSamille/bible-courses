@@ -39,7 +39,7 @@ Busca el verbo al final, después vuelve y mira la partícula de cada nombre.`),
     V('羊', '羊', 'hitsuji, oveja'),
     V('家', '家', 'ie, casa'),
     V('父', '父', 'chichi, padre'),
-    V('捨てる', '捨てる', 'suteru, dejar, entregar'),
+    V('捨てる', '捨てる', 'suteru, tirar, abandonar; dar (la vida)'),
   ],
   rules: [
     { n: '1', text: T('El verbo cierra la frase.') },

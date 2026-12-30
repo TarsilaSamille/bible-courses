@@ -599,7 +599,7 @@ Servem aos dois gêneros: {il pianista}, {la pianista}. No plural se separam: {i
 
 ## Finais que ajudam
 
-{-zione} e {-tà} são sempre femininos: {la benedizione} «a bênção», {la verità}. {-ore} costuma ser masculino: {il Signore} «o Senhor», {l’amore}.
+{-zione} e {-tà} são femininos: {la benedizione} «a bênção», {la verità}. {-ore} costuma ser masculino: {il Signore} «o Senhor», {l’amore}.
 >
 <en
 The rule {-o} masculine and {-a} feminine has three groups that escape it.
@@ -622,7 +622,7 @@ They serve both genders: {il pianista}, {la pianista}. In the plural they part: 
 
 ## Endings that help
 
-{-zione} and {-tà} are always feminine: {la benedizione} "the blessing", {la verità}. {-ore} is usually masculine: {il Signore} "the Lord", {l’amore}.
+{-zione} and {-tà} are feminine: {la benedizione} "the blessing", {la verità}. {-ore} is usually masculine: {il Signore} "the Lord", {l’amore}.
 >
 <es
 La regla {-o} masculino y {-a} femenino tiene tres grupos que se escapan.
@@ -645,7 +645,7 @@ Sirven para los dos géneros: {il pianista}, {la pianista}. En plural se separan
 
 ## Finales que ayudan
 
-{-zione} y {-tà} son siempre femeninos: {la benedizione} «la bendición», {la verità}. {-ore} suele ser masculino: {il Signore} «el Señor», {l’amore}.
+{-zione} y {-tà} son femeninos: {la benedizione} «la bendición», {la verità}. {-ore} suele ser masculino: {il Signore} «el Señor», {l’amore}.
 >
 v profeta: profeta | prophet | profeta
 v mano: mão | hand | mano
@@ -660,7 +660,7 @@ v potenza: poder | power | poder
 r Masculinos em {-a} fazem plural em {-i}. | Masculines in {-a} make their plural in {-i}. | Los masculinos en {-a} hacen plural en {-i}.
 r {-zione} e {-tà}: femininos. | {-zione} and {-tà}: feminine. | {-zione} y {-tà}: femeninos.
 r {la mano}, {le mani}: feminino em {-o}. | {la mano}, {le mani}: feminine in {-o}. | {la mano}, {le mani}: femenino en {-o}.
-n Gênero que não bate | Genders that differ | Géneros que no coinciden :: Alguns mudam em relação ao português: {il latte} «o leite» é igual, mas {il fiore} «a flor», {il colore} e {il dolore} são masculinos; {la domenica} «o domingo» é feminino. | English nouns have no gender, so learn each with its article: {il fiore} "the flower", {il dolore} "the pain", {la domenica} "Sunday". | Algunos cambian respecto al español: {il fiore} «la flor» es masculino, {il latte} «la leche» también, y {la domenica} «el domingo» es femenino.
+n Gênero que não bate | Genders that differ | Géneros que no coinciden :: Muitos coincidem com o português, como {il latte} «o leite», mas {il fiore} «a flor», {il colore} e {il dolore} são masculinos; {la domenica} «o domingo» é feminino. | English nouns have no gender, so learn each with its article: {il fiore} "the flower", {il dolore} "the pain", {la domenica} "Sunday". | Algunos cambian respecto al español: {il fiore} «la flor» es masculino, {il latte} «la leche» también, y {la domenica} «el domingo» es femenino.
 x e non ci esporre alla tentazione [MAT.6.13] :: E não nos exponhas à tentação. | And do not expose us to temptation. | Y no nos expongas a la tentación.
 x il Signore Dio gli darà il trono di Davide [LUK.1.32] :: O Senhor Deus lhe dará o trono de Davi. | The Lord God will give him the throne of David. | El Señor Dios le dará el trono de David.
 x Le mani del profeta sono grandi. :: As mãos do profeta são grandes. | The prophet's hands are big. | Las manos del profeta son grandes.
@@ -841,7 +841,7 @@ r Família próxima no singular: possessivo sem artigo. | Close family in the si
 n Un po’ | Un po’ | Un po’ :: «Um pouco de» é {un po’ di}, com apóstrofo no lugar da sílaba cortada de {poco}. | "A little" is {un po’ di}, with an apostrophe for the clipped syllable of {poco}. | «Un poco de» es {un po’ di}, con apóstrofo en lugar de la sílaba cortada de {poco}.
 x Un uomo aveva due figli [LUK.15.11] :: Um homem tinha dois filhos. | A man had two sons. | Un hombre tenía dos hijos.
 x se il figlio gli chiede un pane, gli dia una pietra [MAT.7.9] :: Se o filho lhe pede um pão, que lhe dê uma pedra | if his son asks him for a loaf, will give him a stone | si el hijo le pide un pan, le dé una piedra
-x Compro del pane e dei pesci. :: Compro pão e uns peixes. | I buy some bread and some fish. | Compro pan y unos pescados.
+x Compro del pane e dei libri. :: Compro pão e uns livros. | I buy some bread and some books. | Compro pan y unos libros.
 t O artigo indefinido | The indefinite article | El artículo indefinido
 h Forma | Form | Forma || Quando | When | Cuándo || Exemplo | Example | Ejemplo
 - un || masculino | masculine | masculino || un libro, un uomo
@@ -1030,6 +1030,6 @@ h Dono | Owner | Dueño || il || la || i || le
 - voi || vostro || vostra || vostri || vostre
 - loro || loro || loro || loro || loro
 ? {la sua casa}, falando de Paulo, é: | {la sua casa}, speaking of Paul, is: | {la sua casa}, hablando de Pablo, es: :: a casa dele | his house | la casa de él ;; a casa deles | their house | la casa de ellos ;; a casa dela, sem dúvida | her house, for certain | la casa de ella, sin duda :: {sua} é feminino por causa de {casa}. O dono pode ser homem ou mulher. | {sua} is feminine because of {casa}. The owner may be a man or a woman. | {sua} es femenino por {casa}. El dueño puede ser hombre o mujer.
-_ Complete com «aquele»: «___ uomini» (como o artigo {gli}). | Fill in with "those": "___ uomini" (like the article {gli}). | Completa con «aquellos»: «___ uomini» (como el artículo {gli}). :: quegli :: que- + artigo | que- + article | que- + artículo :: Antes do nome, {quello} imita o artigo: {gli uomini}, {quegli uomini}. | Before the noun, {quello} imitates the article: {gli uomini}, {quegli uomini}. | Ante el nombre, {quello} imita al artículo: {gli uomini}, {quegli uomini}.
+_ Complete com «aqueles»: «___ uomini» (como o artigo {gli}). | Fill in with "those": "___ uomini" (like the article {gli}). | Completa con «aquellos»: «___ uomini» (como el artículo {gli}). :: quegli :: que- + artigo | que- + article | que- + artículo :: Antes do nome, {quello} imita o artigo: {gli uomini}, {quegli uomini}. | Before the noun, {quello} imitates the article: {gli uomini}, {quegli uomini}. | Ante el nombre, {quello} imita al artículo: {gli uomini}, {quegli uomini}.
 ? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Non vedo niente ;; Vedo niente ;; Niente non vedo :: Depois do verbo, {niente} pede {non}. Antes do verbo, não se põe. | After the verb, {niente} requires {non}. Before the verb it is not used. | Tras el verbo, {niente} pide {non}. Antes del verbo no se pone.
 & Ligue os contrários. | Match the opposites. | Une los contrarios. :: qualcuno = nessuno ;; qualcosa = niente ;; questo = quello :: Os dois primeiros pares opõem algum e nenhum; o último, perto e longe. | The first two pairs oppose some and none; the last, near and far. | Los dos primeros pares oponen alguno y ninguno; el último, cerca y lejos.

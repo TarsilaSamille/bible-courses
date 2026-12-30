@@ -47,7 +47,7 @@ Now the verb goes feminine, with "life": {كَانَتِ الْحَيَاةُ} (
     { text: 'فِي الْبَدْءِ كَانَ الْكَلِمَةُ، وَالْكَلِمَةُ كَانَ عِنْدَ اللهِ', translit: 'fī l-badʾi kāna l-kalimatu, wa-l-kalimatu kāna ʿinda llāhi', gloss: T('In the beginning was the Word, and the Word was with God.') },
     { text: 'كُلُّ شَيْءٍ بِهِ كَانَ', translit: 'kullu shayʾin bihi kāna', gloss: T('All things came into being through him.') },
     { text: 'فِيهِ كَانَتِ الْحَيَاةُ، وَالْحَيَاةُ كَانَتْ نُورَ النَّاسِ', translit: 'fīhi kānati l-ḥayātu, wa-l-ḥayātu kānat nūra n-nāsi', gloss: T('In him was life, and the life was the light of people.') },
-    { text: 'وَالظُّلْمَةُ لَمْ تُدْرِكْهُ', translit: 'wa-ẓ-ẓulmatu lam tudrikhu', gloss: T('And the darkness did not overcome it.') },
+    { text: 'وَالظُّلْمَةُ لَمْ تُدْرِكْهُ', translit: 'wa-ẓ-ẓulmatu lam tudrikhu', gloss: T('And the darkness did not overtake it.') },
   ],
   tables: [
     { caption: T('The verbs of the passage'), head: [T('Verb'), T('Subject'), T('Tense')], rows: [['كَانَ (kāna)', 'الْكَلِمَةُ (al-kalimatu)', T('past')], ['لَمْ يَكُنْ (lam yakun)', 'شَيْءٌ (shayʾun)', T('negated past')], ['كَانَتْ (kānat)', 'الْحَيَاةُ (al-ḥayātu)', T('past, feminine')], ['يُضِيءُ (yuḍīʾu)', 'النُّورُ (an-nūru)', T('present')], ['لَمْ تُدْرِكْ (lam tudrik)', 'الظُّلْمَةُ (aẓ-ẓulmatu)', T('negated past, feminine')]] },

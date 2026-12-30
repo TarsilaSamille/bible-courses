@@ -20,7 +20,7 @@ El femenino singular en {-а} queda fuera de esta división: {сестру} (ses
 
 ## El genitivo plural
 
-Es el más variado. Los masculinos duros tienen {-ов}: {законов} (zakonov) «de las leyes». Muchas palabras blandas, y las en {ж}, {ш}, {щ}, {ч}, tienen {-ей}: {царей} (tsarey) «de los reyes». Los femeninos en {-а} y los neutros en {-о} pierden la vocal: {книг} (knig) «de los libros», {слов} (slov) «de las palabras».
+Es el más variado. Los masculinos duros tienen {-ов}: {законов} (zakonov) «de las leyes». Muchas palabras blandas, y las terminadas en {ж}, {ш}, {щ}, {ч} tienen {-ей}: {царей} (tsarey) «de los reyes». Los femeninos en {-а} y los neutros en {-о} pierden la vocal: {книг} (knig) «de los libros», {слов} (slov) «de las palabras».
 
 ## Los otros casos
 

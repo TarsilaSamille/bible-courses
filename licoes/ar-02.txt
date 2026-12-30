@@ -383,7 +383,7 @@ r Depois de {أَنْ} e {لِكَيْ} o verbo termina em a. | After {أَنْ}
 r {-ūna} vira {-ū} depois de {لَمْ}, {لَنْ} e {أَنْ}. | {-ūna} becomes {-ū} after {لَمْ}, {لَنْ} and {أَنْ}. | {-ūna} pasa a {-ū} después de {لَمْ}, {لَنْ} y {أَنْ}.
 n Presente na forma, passado no sentido | Present in form, past in meaning | Presente en la forma, pasado en el sentido :: João 1:10 diz {لَمْ يَعْرِفْهُ} (lam yaʿrifhu) «não o conheceu». Quem traduz só o verbo lê «conhece»; é o {لَمْ} que leva a ação para o passado. | John 1:10 says {لَمْ يَعْرِفْهُ} (lam yaʿrifhu) "did not know him". Translating the verb alone gives "knows"; it is {لَمْ} that moves the action into the past. | Juan 1:10 dice {لَمْ يَعْرِفْهُ} (lam yaʿrifhu) «no lo conoció». Quien traduce solo el verbo lee «conoce»; es {لَمْ} lo que lleva la acción al pasado.
 x وَلَمْ يَعْرِفْهُ الْعَالَمُ [JHN.1.10] :: wa-lam yaʿrifhu l-ʿālamu :: E o mundo não o conheceu. | And the world did not know him. | Y el mundo no lo conoció.
-x وَلَنْ تَهْلِكَ إِلَى الْأَبَدِ [JHN.10.28] :: wa-lan tahlika ilā l-abadi :: E elas não perecerão para sempre. | And they will never perish. | Y no perecerán para siempre.
+x وَلَنْ تَهْلِكَ إِلَى الْأَبَدِ [JHN.10.28] :: wa-lan tahlika ilā l-abadi :: E elas nunca perecerão. | And they will never perish. | Y no perecerán jamás.
 x لَا أَخَافُ شَرًّا [PSA.23.4] :: lā akhāfu sharran :: Não temo mal algum. | I fear no evil. | No temo ningún mal.
 x لِيَشْهَدَ لِلنُّورِ [JHN.1.7] :: li-yashhada li-n-nūri :: Para dar testemunho da luz. | To bear witness to the light. | Para dar testimonio de la luz.
 t As três formas do presente | The three forms of the present | Las tres formas del presente
@@ -474,9 +474,9 @@ r {لَمْ} + forma cortada conta o que não aconteceu. | {لَمْ} + cut form
 r Um t final sem vogal ganha i antes do artigo: {كَانَتِ الْحَيَاةُ}. | A final t without a vowel gains i before the article: {كَانَتِ الْحَيَاةُ}. | Una t final sin vocal gana i ante el artículo: {كَانَتِ الْحَيَاةُ}.
 n Dois sentidos num verbo | Two senses in one verb | Dos sentidos en un verbo :: {أَدْرَكَ} é «alcançar» e também «compreender». O verso 5 pode dizer que as trevas não venceram a luz ou que não a entenderam. A tradução árabe deixa os dois abertos. | {أَدْرَكَ} is "to reach, overtake" and also "to grasp". Verse 5 may say that the darkness did not overcome the light or did not understand it. The Arabic translation leaves both open. | {أَدْرَكَ} es «alcanzar» y también «comprender». El versículo 5 puede decir que las tinieblas no vencieron la luz o que no la entendieron. La traducción árabe deja abiertos los dos.
 x فِي الْبَدْءِ كَانَ الْكَلِمَةُ، وَالْكَلِمَةُ كَانَ عِنْدَ اللهِ [JHN.1.1] :: fī l-badʾi kāna l-kalimatu, wa-l-kalimatu kāna ʿinda llāhi :: No princípio era o Verbo, e o Verbo estava junto de Deus. | In the beginning was the Word, and the Word was with God. | En el principio era el Verbo, y el Verbo estaba junto a Dios.
-x كُلُّ شَيْءٍ بِهِ كَانَ [JHN.1.3] :: kullu shayʾin bihi kāna :: Tudo foi feito por ele. | All things came into being through him. | Todo fue hecho por él.
+x كُلُّ شَيْءٍ بِهِ كَانَ [JHN.1.3] :: kullu shayʾin bihi kāna :: Tudo veio a existir por ele. | All things came into being through him. | Todo llegó a existir por él.
 x فِيهِ كَانَتِ الْحَيَاةُ، وَالْحَيَاةُ كَانَتْ نُورَ النَّاسِ [JHN.1.4] :: fīhi kānati l-ḥayātu, wa-l-ḥayātu kānat nūra n-nāsi :: Nele estava a vida, e a vida era a luz dos homens. | In him was life, and the life was the light of people. | En él estaba la vida, y la vida era la luz de los hombres.
-x وَالظُّلْمَةُ لَمْ تُدْرِكْهُ [JHN.1.5] :: wa-ẓ-ẓulmatu lam tudrikhu :: E as trevas não a alcançaram. | And the darkness did not overcome it. | Y las tinieblas no la alcanzaron.
+x وَالظُّلْمَةُ لَمْ تُدْرِكْهُ [JHN.1.5] :: wa-ẓ-ẓulmatu lam tudrikhu :: E as trevas não a alcançaram. | And the darkness did not overtake it. | Y las tinieblas no la alcanzaron.
 t Os verbos do trecho | The verbs of the passage | Los verbos del pasaje
 h Verbo | Verb | Verbo || Sujeito | Subject | Sujeto || Tempo | Tense | Tiempo
 - كَانَ (kāna) || الْكَلِمَةُ (al-kalimatu) || passado | past | pasado
@@ -694,7 +694,7 @@ Essa forma não muda para o feminino nem para o plural, e não recebe n.
 
 Para «o maior», a mesma palavra ganha artigo, {النُّورَ الْأَكْبَرَ} (an-nūra l-akbara) «a luz maior», ou se liga ao que vem depois: {أَكْبَرُ مَلِكٍ} (akbaru malikin) «o maior rei», {أَعْظَمَهُنَّ} (aʿẓamahunna) «o maior deles».
 
-Com artigo existe um feminino próprio: {الْعُظْمَى} (al-ʿuẓmā) «a grandiosa, a maior», como em {الْوَصِيَّةُ} (al-waṣiyyatu) «o mandamento», feminino em árabe.
+Com artigo existe um feminino próprio: {الْعُظْمَى} (al-ʿuẓmā) «a grandiosa, a maior», como com {الْوَصِيَّةُ} (al-waṣiyyatu) «o mandamento», feminino em árabe.
 >
 <en
 The adjective comes after the noun and copies it in four things: gender, number, case and article. {الْبَيْتُ الْكَبِيرُ} (al-baytu l-kabīru) "the big house", {بَيْتٌ كَبِيرٌ} (baytun kabīrun) "a big house", {الْمَدِينَةُ الْكَبِيرَةُ} (al-madīnatu l-kabīratu) "the big city".
@@ -774,7 +774,7 @@ A ordem nasce da forma cortada do presente, a mesma que vem depois de {لَمْ}
 
 ## Como se forma
 
-Parte-se de {تَكْتُبْ} (taktub) e tira-se o {تَ}. O que sobra começa com duas consoantes, e por isso ganha um alif com vogal: {اُكْتُبْ} (uktub) «escreve!». A vogal do alif é u quando o meio do verbo tem u, e i nos outros casos: {اِسْمَعْ} (ismaʿ) «ouve!», {اِذْهَبْ} (idhhab) «vai!».
+No verbo simples, parte-se de {تَكْتُبْ} (taktub) e tira-se o {تَ}. O que sobra começa com duas consoantes, e por isso ganha um alif com vogal: {اُكْتُبْ} (uktub) «escreve!». A vogal do alif é u quando o meio do verbo tem u, e i nos outros casos: {اِسْمَعْ} (ismaʿ) «ouve!», {اِذْهَبْ} (idhhab) «vai!».
 
 A uma mulher acrescenta-se {-ī}: {اُكْتُبِي} (uktubī). A vários homens, {-ū}: {اُكْتُبُوا} (uktubū).
 
@@ -799,7 +799,7 @@ The command grows out of the cut form of the present, the same one that follows 
 
 ## How it is made
 
-Start from {تَكْتُبْ} (taktub) and take off {تَ}. What is left begins with two consonants, so it gains an alif with a vowel: {اُكْتُبْ} (uktub) "write!". The vowel of the alif is u when the middle of the verb has u, and i otherwise: {اِسْمَعْ} (ismaʿ) "hear!", {اِذْهَبْ} (idhhab) "go!".
+In the simple verb, start from {تَكْتُبْ} (taktub) and take off {تَ}. What is left begins with two consonants, so it gains an alif with a vowel: {اُكْتُبْ} (uktub) "write!". The vowel of the alif is u when the middle of the verb has u, and i otherwise: {اِسْمَعْ} (ismaʿ) "hear!", {اِذْهَبْ} (idhhab) "go!".
 
 To a woman add {-ī}: {اُكْتُبِي} (uktubī). To several men, {-ū}: {اُكْتُبُوا} (uktubū).
 
@@ -824,7 +824,7 @@ La orden nace de la forma cortada del presente, la misma que va después de {ل�
 
 ## Cómo se forma
 
-Se parte de {تَكْتُبْ} (taktub) y se quita {تَ}. Lo que queda empieza con dos consonantes, y por eso gana un alif con vocal: {اُكْتُبْ} (uktub) «¡escribe!». La vocal del alif es u cuando el medio del verbo tiene u, e i en los otros casos: {اِسْمَعْ} (ismaʿ) «¡oye!», {اِذْهَبْ} (idhhab) «¡ve!».
+En el verbo simple, se parte de {تَكْتُبْ} (taktub) y se quita {تَ}. Lo que queda empieza con dos consonantes, y por eso gana un alif con vocal: {اُكْتُبْ} (uktub) «¡escribe!». La vocal del alif es u cuando el medio del verbo tiene u, e i en los otros casos: {اِسْمَعْ} (ismaʿ) «¡oye!», {اِذْهَبْ} (idhhab) «¡ve!».
 
 A una mujer se añade {-ī}: {اُكْتُبِي} (uktubī). A varios hombres, {-ū}: {اُكْتُبُوا} (uktubū).
 

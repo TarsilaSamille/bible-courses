@@ -57,7 +57,7 @@ With an article and a noun, use {c’est}: {c’est un berger} "he is a shepherd
   exercise: { kind: 'choose', prompt: T('"This man" is:'), options: [T('ce homme'), T('cet homme'), T('cette homme')], answer: 1, explanation: T('{homme} is masculine and begins with a silent {h}, hence {cet}.') },
   exercises: [
     { kind: 'fill', prompt: T('Fill in: "Dieu aime ___ qui le cherchent" ("God loves those who seek him").'), answer: 'ceux', hint: T('Masculine plural of {celui}.'), explanation: T('The verb {cherchent} is plural, and "those who" is {ceux qui}.') },
-    { kind: 'choose', prompt: T('Fill in: "___ un berger" ("he is a shepherd").'), options: [T('Cet'), T('C’est'), T('Celui')], answer: 1, explanation: T('Before an article + noun use {c’est}. {cet} and {celui} are not verbs.') },
+    { kind: 'choose', prompt: T('Fill in: "___ un berger" ("he is a shepherd").'), options: [T('Cet'), T('C’est'), T('Celui')], answer: 1, explanation: T('Before an article + noun use {c’est}. {cet} and {celui} contain no verb.') },
     { kind: 'match', prompt: T('Match the demonstrative with the noun.'), pairs: [{ a: 'ce', b: 'berger' }, { a: 'cet', b: 'ange' }, { a: 'cette', b: 'eau' }, { a: 'ces', b: 'hommes' }], answer: [0, 1, 2, 3], explanation: T('{berger} is masculine with a consonant, {ange} masculine with a vowel, {eau} feminine and {hommes} plural.') },
   ],
 };

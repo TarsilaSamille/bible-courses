@@ -28,7 +28,7 @@ The imperative is not negated. One uses {אַל} (al) with this short form for a
     V('יָרֵא', 'יָרֵא', 'to fear'),
     V('לֵךְ', 'הָלַךְ', 'go!'),
     V('שְׁמֹר', 'שָׁמַר', 'keep!'),
-    V('שָׂמַח', 'שָׂמֵחַ', 'to rejoice'),
+    V('שָׂמַח', 'שָׂמַח', 'to rejoice'),
     V('חָזַק', 'חָזַק', 'to be strong'),
     V('נָא', 'נָא', 'please, now'),
     V('צֶלֶם', 'צֶלֶם', 'image'),
