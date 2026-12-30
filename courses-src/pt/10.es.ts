@@ -5,7 +5,7 @@ export default {
   title: T('El pronombre antes y después del verbo'),
   subtitle: T('me viu, viu-me, para vê-lo'),
   section: T('Los pronombres'),
-  bibleRef: ['JHN.1.11', 'JHN.14.6', 'JHN.14.2', 'LUK.15.20'],
+  bibleRef: ['JHN.1.11', 'JHN.14.6', 'JHN.14.2', 'LUK.15.20', 'LUK.15.22'],
   body: C(`Los pronombres pequeños acompañan al verbo: {me}, {te}, {se}, {o} «lo», {a} «la», {lhe} «le», {nos}, {vos} «os», {os} «los», {as} «las», {lhes} «les».
 
 ## o o lhe

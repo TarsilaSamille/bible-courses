@@ -5,7 +5,7 @@ export default {
   title: T('The future, the conditional and mesoclisis'),
   subtitle: T('falarei, falaria, dir-lhe-ei'),
   section: T('Pronouns'),
-  bibleRef: ['PSA.23.1', 'PSA.23.4', 'LUK.15.18', 'MAT.7.7'],
+  bibleRef: ['PSA.23.1', 'PSA.23.4', 'LUK.15.18', 'MAT.7.7', 'MAT.16.25'],
   body: C(`These two tenses are built from the whole infinitive plus an ending.
 
 ## The future
@@ -18,7 +18,7 @@ export default {
 
 ## Mesoclisis
 
-In these two tenses, formal Portuguese does not attach the pronoun to the end of the verb. It goes before, {lhe direi}, or steps into the middle, between the infinitive and the ending: {dir-lhe-ei} "I will tell him". This is called mesoclisis. To read it, take the pronoun out of the middle: {dar-vos-ei} is {darei} + {vos}, "I will give you".
+In these two tenses, formal Portuguese does not attach the pronoun to the end of the verb. It goes before with a subject or attracting word, {eu lhe direi}, or steps into the middle, between the infinitive and the ending: {dir-lhe-ei} "I will tell him". This is called mesoclisis. To read it, take the pronoun out of the middle: {dar-vos-ei} is {darei} + {vos}, "I will give you".
 
 ## Where it appears
 

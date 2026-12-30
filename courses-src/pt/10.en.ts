@@ -5,7 +5,7 @@ export default {
   title: T('The pronoun before and after the verb'),
   subtitle: T('me viu, viu-me, para vê-lo'),
   section: T('Pronouns'),
-  bibleRef: ['JHN.1.11', 'JHN.14.6', 'JHN.14.2', 'LUK.15.20'],
+  bibleRef: ['JHN.1.11', 'JHN.14.6', 'JHN.14.2', 'LUK.15.20', 'LUK.15.22'],
   body: C(`The small pronouns go with the verb: {me} "me", {te} "you", {se} "himself, itself", {o} "him, it", {a} "her, it", {lhe} "to him, to her", {nos} "us", {vos} "you" plural, {os}, {as} "them", {lhes} "to them".
 
 ## o or lhe

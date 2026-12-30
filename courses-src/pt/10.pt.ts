@@ -5,7 +5,7 @@ export default {
   title: T('O pronome antes e depois do verbo'),
   subtitle: T('me viu, viu-me, para vê-lo'),
   section: T('Os pronomes'),
-  bibleRef: ['JHN.1.11', 'JHN.14.6', 'JHN.14.2', 'LUK.15.20'],
+  bibleRef: ['JHN.1.11', 'JHN.14.6', 'JHN.14.2', 'LUK.15.20', 'LUK.15.22'],
   body: C(`Os pronomes pequenos acompanham o verbo: {me}, {te}, {se}, {o}, {a}, {lhe}, {nos}, {vos}, {os}, {as}, {lhes}.
 
 ## o ou lhe

@@ -5,7 +5,7 @@ export default {
   title: T('El futuro, el condicional y la mesóclisis'),
   subtitle: T('falarei, falaria, dir-lhe-ei'),
   section: T('Los pronombres'),
-  bibleRef: ['PSA.23.1', 'PSA.23.4', 'LUK.15.18', 'MAT.7.7'],
+  bibleRef: ['PSA.23.1', 'PSA.23.4', 'LUK.15.18', 'MAT.7.7', 'MAT.16.25'],
   body: C(`Estos dos tiempos nacen del infinitivo entero más un final.
 
 ## El futuro
@@ -18,7 +18,7 @@ export default {
 
 ## La mesóclisis
 
-En estos dos tiempos, la lengua formal no une el pronombre al final del verbo. Va antes, {lhe direi}, o entra en medio, entre el infinitivo y el final: {dir-lhe-ei} «le diré». Eso se llama mesóclisis. Para leer, saca el pronombre del medio: {dar-vos-ei} es {darei} + {vos}, «os daré».
+En estos dos tiempos, la lengua formal no une el pronombre al final del verbo. Va antes con sujeto o palabra atractiva, {eu lhe direi}, o entra en medio, entre el infinitivo y el final: {dir-lhe-ei} «le diré». Eso se llama mesóclisis. Para leer, saca el pronombre del medio: {dar-vos-ei} es {darei} + {vos}, «os daré».
 
 ## Dónde aparece
 
