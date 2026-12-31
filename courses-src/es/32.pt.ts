@@ -14,7 +14,7 @@ A mais comum é sujeito, verbo, complemento: {Dios ama al mundo}. Mas o sujeito 
 
 ## Sem sujeito à vista
 
-O final do verbo basta: {creo} «creio». {hay} e os verbos de tempo não têm sujeito: {hay luz}, {llueve} «chove».
+O final do verbo basta: {creo} «creio». {hay} e os verbos que falam do clima não têm sujeito: {hay luz}, {llueve} «chove».
 
 ## Perguntar
 

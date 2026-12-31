@@ -215,7 +215,7 @@ Os masculinos de {-n} mantêm essa terminação: {des Menschen}, {des Herrn}. Al
 
 ## Nomes próprios
 
-Ganham {-s} e vêm na frente: {Gottes Wort} «a palavra de Deus», {Davids Sohn} «o filho de Davi». O nome que vem depois perde o artigo.
+Ganham {-s} e costumam vir na frente: {Gottes Wort} «a palavra de Deus», {Davids Sohn} «o filho de Davi». O nome que vem depois perde o artigo.
 
 ## Preposições
 
@@ -236,7 +236,7 @@ The masculines with {-n} keep that ending: {des Menschen}, {des Herrn}. A few ad
 
 ## Proper names
 
-They gain {-s}, without an apostrophe, and come first, as in English: {Gottes Wort} "God's word", {Davids Sohn} "David's son". The noun that follows loses its article.
+They gain {-s}, without an apostrophe, and usually come first, as in English: {Gottes Wort} "God's word", {Davids Sohn} "David's son". The noun that follows loses its article.
 
 ## Prepositions
 
@@ -257,7 +257,7 @@ Los masculinos de {-n} mantienen esa terminación: {des Menschen}, {des Herrn}. 
 
 ## Nombres propios
 
-Ganan {-s} y van delante: {Gottes Wort} «la palabra de Dios», {Davids Sohn} «el hijo de David». El nombre que sigue pierde el artículo.
+Ganan {-s} y suelen ir delante: {Gottes Wort} «la palabra de Dios», {Davids Sohn} «el hijo de David». El nombre que sigue pierde el artículo.
 
 ## Preposiciones
 
@@ -979,7 +979,7 @@ v stehen: estar de pé | to stand | estar de pie
 r No presente, a partícula vai para o fim da oração. | In the present the particle goes to the end of the clause. | En presente, la partícula va al final de la oración.
 r No infinitivo e com o verbo no fim, tudo fica junto. | In the infinitive and with the verb at the end, everything is joined. | En el infinitivo y con el verbo al final, todo va junto.
 r A força cai na partícula: AUFstehen. | The stress falls on the particle: AUFstehen. | La fuerza cae en la partícula: AUFstehen.
-n Procure no dicionário certo | Look up the right word | Busca la palabra correcta :: Antes de procurar o verbo, veja se há uma partícula solta no fim. Em {Er kommt morgen an}, o verbo a procurar é {ankommen}, e não {kommen}. | Before looking up the verb, check for a loose particle at the end. In {Er kommt morgen an} the verb to look up is {ankommen}, not {kommen}. | Antes de buscar el verbo, mira si hay una partícula suelta al final. En {Er kommt morgen an}, el verbo que hay que buscar es {ankommen}, y no {kommen}.
+n Procure a palavra certa | Look up the right word | Busca la palabra correcta :: Antes de procurar o verbo, veja se há uma partícula solta no fim. Em {Er kommt morgen an}, o verbo a procurar é {ankommen}, e não {kommen}. | Before looking up the verb, check for a loose particle at the end. In {Er kommt morgen an} the verb to look up is {ankommen}, not {kommen}. | Antes de buscar el verbo, mira si hay una partícula suelta al final. En {Er kommt morgen an}, el verbo que hay que buscar es {ankommen}, y no {kommen}.
 x ich stehe vor der Tür und klopfe an [REV.3.20] :: Estou à porta e bato. | I stand at the door and knock. | Estoy a la puerta y llamo.
 x Ich hebe meine Augen auf zu den Bergen [PSA.121.1] :: Ergo os meus olhos para os montes. | I lift up my eyes to the mountains. | Alzo mis ojos a los montes.
 x und die Seinen nahmen ihn nicht auf [JHN.1.11] :: E os seus não o receberam. | And his own did not receive him. | Y los suyos no lo recibieron.

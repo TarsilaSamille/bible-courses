@@ -26,7 +26,7 @@ A {比} (bǐ) B + adjetivo: {约翰比彼得快} (Yuēhàn bǐ Bǐdé kuài) «J
 
 ## Grados
 
-De débil a fuerte: {高} (gāo) en comparación, {很高} (hěn gāo) «alto», {更高} (gèng gāo) «más alto», {最高} (zuì gāo) «el más alto».`),
+De débil a fuerte: {很高} (hěn gāo) «alto», {更高} (gèng gāo) «aún más alto», {最高} (zuì gāo) «el más alto».`),
   vocab: [
     V('比', '比', 'que (comparación) (bǐ)'),
     V('更', '更', 'aún más (gèng)'),

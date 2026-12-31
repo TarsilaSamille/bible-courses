@@ -5,7 +5,7 @@ export default {
   title: T('The other pronouns'),
   subtitle: T('meu, teu, seu; este, aquele; alguém; cujo'),
   section: T('Pronouns'),
-  bibleRef: ['JHN.1.6', 'JHN.14.1', 'LUK.15.24', 'JHN.1.12'],
+  bibleRef: ['JHN.1.6', 'JHN.14.1', 'LUK.15.24', 'JHN.1.12', '1CO.13.7'],
   body: C(`Some pronouns say whose, which one and who, without repeating the noun.
 
 ## The possessives
@@ -56,7 +56,7 @@ In the standard, {este} points to what is near the speaker, {esse} to what is ne
   tables: [
     { caption: T('The possessives'), head: [T('Owner'), T('Masculine'), T('Feminine'), 'Plural'], rows: [['eu', 'meu', 'minha', 'meus, minhas'], ['tu', 'teu', 'tua', 'teus, tuas'], ['ele, ela, você', 'seu', 'sua', 'seus, suas'], ['nós', 'nosso', 'nossa', 'nossos, nossas'], ['vós', 'vosso', 'vossa', 'vossos, vossas'], ['eles, elas, vocês', 'seu', 'sua', 'seus, suas']] },
   ],
-  exercise: { kind: 'choose', prompt: T('João speaks of Maria\'s book. Which sentence leaves no doubt?'), options: [T('João leu o seu livro.'), T('João leu o livro dele.'), T('João leu o livro dela.')], answer: 2, explanation: T('{dela} can only refer to a woman. {seu} could be John\'s own or {você}\'s.') },
+  exercise: { kind: 'choose', prompt: T('João speaks of Maria\'s book. Which sentence leaves no doubt?'), options: [T('João leu o seu livro.'), T('João leu o livro dele.'), T('João leu o livro dela.')], answer: 2, explanation: T('{dela} can only refer to a woman. {seu} could be João\'s own or {você}\'s.') },
   exercises: [
     { kind: 'fill', prompt: T('Fill in: "uma mulher ___ filha era doente" (possession: "a woman whose daughter was ill").'), answer: 'cuja', hint: T('Make it agree with {filha}.'), explanation: T('{cujo} agrees with the thing possessed, and {filha} is feminine.') },
     { kind: 'choose', prompt: T('Which sentence uses {tudo} or {todo} correctly?'), options: [T('Deus fez tudo homem.'), T('Deus fez tudos os homens.'), T('Deus fez tudo.')], answer: 2, explanation: T('{tudo} stands alone and does not change. With a noun use {todo}: {todo homem}, {todos os homens}.') },

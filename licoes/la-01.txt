@@ -122,7 +122,7 @@ Quase todos os nomes desta declinação são femininos. Alguns são masculinos, 
 {terræ} pode ser «da terra», «à terra» ou «as terras». As palavras em volta resolvem.
 >
 <en
-In Latin, the ending of a noun shows its role in the sentence. These endings are the cases, and the full set is the declension. Latin has no article: {terra} is "earth", "the earth" or "an earth".
+In Latin, the ending of a noun shows its role in the sentence. These endings are the cases, and the full set is the declension. Latin has no article: {terra} is "land", "the land" or "a land".
 
 ## The cases
 
@@ -211,7 +211,7 @@ Alguns masculinos não têm {-us} no nominativo: {puer, pueri} «menino», {ager
 
 ## As preposições
 
-Cada preposição pede um caso. {ad} «para, até», {per} «por» e {ante} «antes de» pedem acusativo: {ad Dominum}. {cum} «com», {sine} «sem», {de} «de, sobre», {ex} «de dentro de» e {ab} «da parte de» pedem ablativo: {cum Domino}.
+Cada preposição pede um caso. {ad} «para, até», {per} «por» e {ante} «antes de» pedem acusativo: {ad Dominum}. {cum} «com», {sine} «sem», {de} «de, sobre», {ex} «de dentro de» e {ab} «de, da parte de» pedem ablativo: {cum Domino}.
 >
 <en
 The second declension has two groups: nouns in {-us}, nearly all masculine, and nouns in {-um}, neuter. Neuter is a third gender, which Latin uses beside masculine and feminine.
@@ -249,7 +249,7 @@ Algunos masculinos no tienen {-us} en el nominativo: {puer, pueri} «niño», {a
 
 ## Las preposiciones
 
-Cada preposición pide un caso. {ad} «a, hacia», {per} «por» y {ante} «antes de» piden acusativo: {ad Dominum}. {cum} «con», {sine} «sin», {de} «de, sobre», {ex} «de dentro de» y {ab} «de parte de» piden ablativo: {cum Domino}.
+Cada preposición pide un caso. {ad} «a, hacia», {per} «por» y {ante} «antes de» piden acusativo: {ad Dominum}. {cum} «con», {sine} «sin», {de} «de, sobre», {ex} «de dentro de» y {ab} «de, de parte de» piden ablativo: {cum Domino}.
 >
 v dominus: senhor (m.) | lord, master (m.) | señor (m.)
 v Deus: Deus (m.) | God (m.) | Dios (m.)

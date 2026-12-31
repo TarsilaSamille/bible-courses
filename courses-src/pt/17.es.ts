@@ -5,7 +5,7 @@ export default {
   title: T('Los otros pronombres'),
   subtitle: T('meu, teu, seu; este, aquele; alguém; cujo'),
   section: T('Los pronombres'),
-  bibleRef: ['JHN.1.6', 'JHN.14.1', 'LUK.15.24', 'JHN.1.12'],
+  bibleRef: ['JHN.1.6', 'JHN.14.1', 'LUK.15.24', 'JHN.1.12', '1CO.13.7'],
   body: C(`Hay pronombres que dicen de quién es, cuál es y quién es, sin repetir el nombre.
 
 ## Los posesivos

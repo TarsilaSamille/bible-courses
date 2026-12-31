@@ -28,7 +28,7 @@ El Hifil empieza con {הִ} y muchas veces hace actuar a alguien: {הִמְלִ�
 
 Empieza con {הִתְ} y en general devuelve la acción a quien la hace: {הִתְקַדֵּשׁ} (hitqaddesh) «él se consagró».
 
-## Un cuidado
+## Una advertencia
 
 El sentido del molde es una tendencia, no una suma. {דִּבֶּר} (dibber) «habló» es Piel, y no hay en él nada intenso. Consulta el diccionario.`),
   vocab: [

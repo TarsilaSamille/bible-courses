@@ -22,7 +22,7 @@ Essa forma não muda para o feminino nem para o plural, e não recebe n.
 
 Para «o maior», a mesma palavra ganha artigo, {النُّورَ الْأَكْبَرَ} (an-nūra l-akbara) «a luz maior», ou se liga ao que vem depois: {أَكْبَرُ مَلِكٍ} (akbaru malikin) «o maior rei», {أَعْظَمَهُنَّ} (aʿẓamahunna) «o maior deles».
 
-Com artigo existe um feminino próprio: {الْعُظْمَى} (al-ʿuẓmā) «a grandiosa, a maior», como em {الْوَصِيَّةُ} (al-waṣiyyatu) «o mandamento», feminino em árabe.`),
+Com artigo existe um feminino próprio: {الْعُظْمَى} (al-ʿuẓmā) «a grandiosa, a maior», como com {الْوَصِيَّةُ} (al-waṣiyyatu) «o mandamento», feminino em árabe.`),
   vocab: [
     V('كَبِير', 'كبير', '(kabīr) grande'),
     V('صَغِير', 'صغير', '(ṣaghīr) pequeno'),

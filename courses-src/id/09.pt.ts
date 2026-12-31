@@ -10,7 +10,7 @@ export default {
 
 ## Na rua
 
-Com adultos, o mais seguro é não usar pronome, e sim {Bapak} «senhor, pai» ou {Ibu} «senhora, mãe»: {Ibu mau minum?} «a senhora quer beber?». {Anda} é formal e um pouco frio: aparece em anúncios e formulários. {kamu} é para amigos e crianças.
+Com adultos, o mais seguro é não usar pronome, e sim {Bapak} «senhor, pai» ou {Ibu} «senhora, mãe»: {Ibu mau minum?} «a senhora quer beber?». Para chamar a pessoa, usa-se a forma curta: {Pak}, {Bu}. {Anda} é formal e um pouco frio: aparece em anúncios e formulários. {kamu} é para amigos e crianças.
 
 ## Na Bíblia
 
@@ -44,7 +44,7 @@ A Terjemahan Baru usa {engkau} para «tu», inclusive ao falar com Deus, e {kamu
   examples: [
     { text: 'apakah engkau mengasihi Aku', gloss: T('Tu me amas?') },
     { text: 'Engkau tahu, bahwa aku mengasihi Engkau', gloss: T('Tu sabes que eu te amo.') },
-    { text: 'Selamat pagi, Bapak.', gloss: T('Bom dia, senhor.') },
+    { text: 'Selamat pagi, Pak.', gloss: T('Bom dia, senhor.') },
   ],
   tables: [
     { caption: T('Qual «você» usar'), head: [T('Forma'), T('Com quem')], rows: [['kamu', T('amigos, crianças; «vós» na Bíblia')], ['Anda', T('texto formal, anúncios')], ['Bapak, Ibu', T('adultos, autoridades')], ['engkau', T('Deus, poesia, Bíblia')]] },

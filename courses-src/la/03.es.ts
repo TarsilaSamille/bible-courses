@@ -22,7 +22,7 @@ Algunos masculinos no tienen {-us} en el nominativo: {puer, pueri} «niño», {a
 
 ## Las preposiciones
 
-Cada preposición pide un caso. {ad} «a, hacia», {per} «por» y {ante} «antes de» piden acusativo: {ad Dominum}. {cum} «con», {sine} «sin», {de} «de, sobre», {ex} «de dentro de» y {ab} «de parte de» piden ablativo: {cum Domino}.`),
+Cada preposición pide un caso. {ad} «a, hacia», {per} «por» y {ante} «antes de» piden acusativo: {ad Dominum}. {cum} «con», {sine} «sin», {de} «de, sobre», {ex} «de dentro de» y {ab} «de, de parte de» piden ablativo: {cum Domino}.`),
   vocab: [
     V('dominus', 'dominus', 'señor (m.)'),
     V('Deus', 'Deus', 'Dios (m.)'),

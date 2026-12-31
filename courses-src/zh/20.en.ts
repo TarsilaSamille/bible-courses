@@ -35,7 +35,7 @@ export default {
     V('星期', '星期', 'week (xīngqī)'),
     V('点', '点', 'o\'clock (diǎn)'),
     V('小时', '小时', 'hour (length) (xiǎoshí)'),
-    V('昨日', '昨日', 'yesterday (zuórì)'),
+    V('昨日', '昨日', 'yesterday (literary; in speech, 昨天 zuótiān) (zuórì)'),
     V('明天', '明天', 'tomorrow (míngtiān)'),
     V('早晨', '早晨', 'morning (zǎochen)'),
     V('晚上', '晚上', 'evening, night (wǎnshang)'),

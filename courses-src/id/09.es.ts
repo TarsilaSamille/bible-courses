@@ -10,7 +10,7 @@ export default {
 
 ## En la calle
 
-Con adultos lo más seguro es no usar pronombre, sino {Bapak} «señor, padre» o {Ibu} «señora, madre»: {Ibu mau minum?} «¿quiere beber, señora?». {Anda} es formal y algo frío: aparece en anuncios y formularios. {kamu} es para amigos y niños.
+Con adultos lo más seguro es no usar pronombre, sino {Bapak} «señor, padre» o {Ibu} «señora, madre»: {Ibu mau minum?} «¿quiere beber, señora?». Para llamar a la persona se usa la forma corta: {Pak}, {Bu}. {Anda} es formal y algo frío: aparece en anuncios y formularios. {kamu} es para amigos y niños.
 
 ## En la Biblia
 
@@ -44,7 +44,7 @@ La Terjemahan Baru usa {engkau} para «tú», también al hablar con Dios, y {ka
   examples: [
     { text: 'apakah engkau mengasihi Aku', gloss: T('¿Me amas?') },
     { text: 'Engkau tahu, bahwa aku mengasihi Engkau', gloss: T('Tú sabes que te amo.') },
-    { text: 'Selamat pagi, Bapak.', gloss: T('Buenos días, señor.') },
+    { text: 'Selamat pagi, Pak.', gloss: T('Buenos días, señor.') },
   ],
   tables: [
     { caption: T('Qué «tú» usar'), head: [T('Forma'), T('Con quién')], rows: [['kamu', T('amigos, niños; «vosotros» en la Biblia')], ['Anda', T('texto formal, anuncios')], ['Bapak, Ibu', T('adultos, autoridades')], ['engkau', T('Dios, poesía, Biblia')]] },

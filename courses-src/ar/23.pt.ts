@@ -38,12 +38,12 @@ Não é fraqueza, mas também muda: {رَدَّ} (radda) «devolveu», {يَرُ
     V('وَادٍ', 'واد', '(wādin) vale'),
   ],
   rules: [
-    { n: '1', text: T('Fraca no começo: some no presente.') },
+    { n: '1', text: T('{و} no começo: costuma sumir no presente.') },
     { n: '2', text: T('Fraca no meio: a vogal longa encurta antes de final com consoante ou na forma cortada.') },
     { n: '3', text: T('Fraca no fim: a vogal final fica breve na forma cortada.') },
   ],
   notes: [
-    { label: T('Achar a raiz de um ā'), text: T('O passado não diz se o ā de {قَالَ} vem de {و} ou de {ي}. O presente mostra: {يَقُولُ} aponta para {و}, e {يَسِيرُ} para {ي}.') },
+    { label: T('Achar a raiz de um ā'), text: T('A forma {قَالَ} sozinha não diz se o seu ā vem de {و} ou de {ي}. O presente costuma mostrar: {يَقُولُ} aponta para {و}, e {يَسِيرُ} para {ي}.') },
   ],
   examples: [
     { text: 'وَمَنْ يَطْلُبُ يَجِدُ', translit: 'wa-man yaṭlubu yajidu', gloss: T('E quem busca acha.') },

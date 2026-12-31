@@ -55,7 +55,7 @@ En la forma cortada, la ū de {يَكُونُ} (yakūnu) se acorta: {لَمْ ي
   ],
   examples: [
     { text: 'وَلَمْ يَعْرِفْهُ الْعَالَمُ', translit: 'wa-lam yaʿrifhu l-ʿālamu', gloss: T('Y el mundo no lo conoció.') },
-    { text: 'وَلَنْ تَهْلِكَ إِلَى الْأَبَدِ', translit: 'wa-lan tahlika ilā l-abadi', gloss: T('Y no perecerán para siempre.') },
+    { text: 'وَلَنْ تَهْلِكَ إِلَى الْأَبَدِ', translit: 'wa-lan tahlika ilā l-abadi', gloss: T('Y no perecerán jamás.') },
     { text: 'لَا أَخَافُ شَرًّا', translit: 'lā akhāfu sharran', gloss: T('No temo ningún mal.') },
     { text: 'لِيَشْهَدَ لِلنُّورِ', translit: 'li-yashhada li-n-nūri', gloss: T('Para dar testimonio de la luz.') },
   ],

@@ -12,7 +12,7 @@ export default {
 
 La mayoría de los femeninos termina en {ة} (tāʾ marbūṭa): {مَلِك} (malik) «rey», {مَلِكَة} (malika) «reina», {كَلِمَة} (kalima) «palabra». Antes de ella la vocal es a.
 
-Al final del habla suena solo a. Cuando la palabra se une a la siguiente, suena t: {كَلِمَةُ اللهِ} (kalimatu llāhi) «la palabra de Dios».
+En pausa, al final de la frase, suena solo a. Cuando la palabra se une a la siguiente, suena t: {كَلِمَةُ اللهِ} (kalimatu llāhi) «la palabra de Dios».
 
 ## Femeninos sin marca
 

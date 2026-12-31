@@ -787,7 +787,7 @@ O yiqtol fala do que ainda não está completo: o futuro, o que se costuma fazer
 
 ## Os verbos mais usados
 
-Vários dos verbos mais comuns perdem ou mudam uma letra no yiqtol. {הָלַךְ} (halakh) «ir» faz {יֵלֵךְ} (yelekh). {נָתַן} (natan) «dar» faz {יִתֵּן} (yitten). {אָמַר} (amar) «dizer» faz {יֹאמַר} (yomar). {הָיָה} (haya) «ser» faz {יִהְיֶה} (yihye). Como são muito frequentes, vale a pena decorá-los.
+Vários dos verbos mais comuns perdem uma letra ou mudam de vogal no yiqtol. {הָלַךְ} (halakh) «ir» faz {יֵלֵךְ} (yelekh). {נָתַן} (natan) «dar» faz {יִתֵּן} (yitten). {אָמַר} (amar) «dizer» faz {יֹאמַר} (yomar). {הָיָה} (haya) «ser» faz {יִהְיֶה} (yihye). Como são muito frequentes, vale a pena decorá-los.
 >
 <en
 Beside the qatal there is another form, the yiqtol, also called the imperfect. Here the person comes at the beginning of the verb: {יִכְתֹּב} (yikhtov) "he will write".
@@ -802,7 +802,7 @@ The yiqtol speaks of what is not yet complete: the future, what is usually done,
 
 ## The most used verbs
 
-Several of the most common verbs lose or change a letter in the yiqtol. {הָלַךְ} (halakh) "to go" makes {יֵלֵךְ} (yelekh). {נָתַן} (natan) "to give" makes {יִתֵּן} (yitten). {אָמַר} (amar) "to say" makes {יֹאמַר} (yomar). {הָיָה} (haya) "to be" makes {יִהְיֶה} (yihye). Since they are very frequent, they are worth learning by heart.
+Several of the most common verbs lose a letter or change their vowels in the yiqtol. {הָלַךְ} (halakh) "to go" makes {יֵלֵךְ} (yelekh). {נָתַן} (natan) "to give" makes {יִתֵּן} (yitten). {אָמַר} (amar) "to say" makes {יֹאמַר} (yomar). {הָיָה} (haya) "to be" makes {יִהְיֶה} (yihye). Since they are very frequent, they are worth learning by heart.
 >
 <es
 Junto al qatal existe otra forma, el yiqtol, llamado también imperfecto. En él la persona va al comienzo del verbo: {יִכְתֹּב} (yikhtov) «él escribirá».
@@ -817,10 +817,10 @@ El yiqtol habla de lo que aún no está completo: el futuro, lo que se suele hac
 
 ## Los verbos más usados
 
-Varios de los verbos más comunes pierden o cambian una letra en el yiqtol. {הָלַךְ} (halakh) «ir» hace {יֵלֵךְ} (yelekh). {נָתַן} (natan) «dar» hace {יִתֵּן} (yitten). {אָמַר} (amar) «decir» hace {יֹאמַר} (yomar). {הָיָה} (haya) «ser» hace {יִהְיֶה} (yihye). Como son muy frecuentes, vale la pena memorizarlos.
+Varios de los verbos más comunes pierden una letra o cambian de vocal en el yiqtol. {הָלַךְ} (halakh) «ir» hace {יֵלֵךְ} (yelekh). {נָתַן} (natan) «dar» hace {יִתֵּן} (yitten). {אָמַר} (amar) «decir» hace {יֹאמַר} (yomar). {הָיָה} (haya) «ser» hace {יִהְיֶה} (yihye). Como son muy frecuentes, vale la pena memorizarlos.
 >
 v הָלַךְ: ir, andar | to go, walk | ir, andar
-v בָּא: vir, entrar | to come, enter | venir, entrar
+v בָּא=בּוֹא: vir, entrar | to come, enter | venir, entrar
 v נָתַן: dar | to give | dar
 v אָכַל: comer | to eat | comer
 v רָאָה: ver | to see | ver
@@ -938,7 +938,7 @@ El Hifil empieza con {הִ} y muchas veces hace actuar a alguien: {הִמְלִ�
 
 Empieza con {הִתְ} y en general devuelve la acción a quien la hace: {הִתְקַדֵּשׁ} (hitqaddesh) «él se consagró».
 
-## Un cuidado
+## Una advertencia
 
 El sentido del molde es una tendencia, no una suma. {דִּבֶּר} (dibber) «habló» es Piel, y no hay en él nada intenso. Consulta el diccionario.
 >

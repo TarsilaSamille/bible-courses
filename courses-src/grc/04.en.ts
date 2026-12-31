@@ -5,7 +5,7 @@ export default {
   title: T('Nouns in -ος and -ον: the second declension'),
   subtitle: T('λόγος, ἔργον'),
   section: T('Nouns and the article'),
-  bibleRef: ['MRK.2.28', 'MRK.4.4', 'GEN.1.1', 'JHN.6.35'],
+  bibleRef: ['MRK.2.28', 'MRK.4.4', 'GEN.1.1', 'JHN.6.48'],
   body: C(`The second declension has two patterns: nouns in {-ος}, nearly all masculine, and nouns in {-ον}, neuter.
 
 ## The masculine
@@ -14,7 +14,7 @@ export default {
 
 ## The neuter
 
-{ἔργον} (ergon) "work" differs from the masculine in only two cases. Nominative and accusative are the same: {ἔργον} in the singular, {ἔργα} (erga) in the plural.
+{ἔργον} (ergon) "work" differs from the masculine only in the nominative, the accusative and the vocative, which you will see below. In the neuter, nominative and accusative are the same: {ἔργον} in the singular, {ἔργα} (erga) in the plural.
 
 ## Neuter plural with a singular verb
 

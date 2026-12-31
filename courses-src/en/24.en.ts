@@ -26,7 +26,7 @@ Participle in {-en} or {-n}: {give}, {gave}, {given}; {know}, {knew}, {known}.
 
 ## Writing -ing
 
-A silent {e} drops: {make}, {making}. {see} and {be} keep their {e}: {seeing}, {being}. One vowel + one consonant, with the stress at the end, doubles: {run}, {running}. {ie} becomes {y}: {lie}, {lying}.`),
+A silent {e} drops: {make}, {making}. {see} and {be} keep their {e}: {seeing}, {being}. If the verb ends in one vowel + one consonant, with the stress at the end, the consonant doubles: {run}, {running}. {ie} becomes {y}: {lie}, {lying}.`),
   vocab: [
     V('speak', 'speak', 'to say words, to talk'),
     V('sing', 'sing', 'to make music with the voice'),

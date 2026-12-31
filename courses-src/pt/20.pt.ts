@@ -55,7 +55,7 @@ No Brasil ouve-se {não vou não}. O segundo {não} reforça.`),
     { text: 'ninguém lhe dava nada', gloss: T('Nenhuma pessoa dava coisa alguma a ele.') },
     { text: 'Deus nunca foi visto por alguém.', gloss: T('Ninguém jamais viu a Deus.') },
     { text: 'não haverá mais morte, nem pranto, nem clamor, nem dor', gloss: T('Acabarão a morte, o choro, o grito e o sofrimento.') },
-    { text: 'também vosso Pai vos não perdoará as vossas ofensas', gloss: T('Vosso Pai também não perdoará as faltas de vocês.') },
+    { text: 'também vosso Pai vos não perdoará as vossas ofensas', gloss: T('O Pai de vocês também não perdoará as suas faltas.') },
   ],
   tables: [
     { caption: T('Antes ou depois do verbo'), head: [T('Antes'), T('Depois'), T('Sentido')], rows: [['Ninguém veio.', 'Não veio ninguém.', T('nenhuma pessoa veio')], ['Nada faltou.', 'Não faltou nada.', T('tudo estava lá')], ['Nunca menti.', 'Não menti nunca.', T('em tempo nenhum')]] },

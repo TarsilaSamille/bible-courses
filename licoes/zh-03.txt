@@ -9,9 +9,9 @@ O chinês tem duas palavras para «dois» e duas para «quanto». A escolha depe
 
 {二} (èr) serve para contar em voz alta, para números maiores e para a ordem: {十二} (shí'èr), {二十} (èrshí), {第二} (dì-èr). {两} (liǎng) vem antes de classificador: {两个人} (liǎng gè rén), {两条鱼} (liǎng tiáo yú). Com cem, os dois se ouvem: {二百} (èrbǎi) e {两百} (liǎngbǎi).
 
-## {几} (jǐ) e {多少} (duōshǎo)
+## {几} (jǐ) e {多少} (duōshao)
 
-{几} (jǐ) pergunta por um número pequeno e pede classificador: {几个人} (jǐ gè rén) «quantas pessoas?». {多少} (duōshǎo) serve para qualquer quantidade, e o classificador pode faltar: {多少人} (duōshǎo rén), {多少钱} (duōshǎo qián) «quanto dinheiro?».
+{几} (jǐ) pergunta por um número pequeno e pede classificador: {几个人} (jǐ gè rén) «quantas pessoas?». {多少} (duōshao) serve para qualquer quantidade, e o classificador pode faltar: {多少人} (duōshao rén), {多少钱} (duōshao qián) «quanto dinheiro?».
 
 Fora de pergunta, {几} (jǐ) é «alguns»: {几个人} (jǐ gè rén) «algumas pessoas». O contexto e a pontuação mostram qual é.
 
@@ -30,9 +30,9 @@ Chinese has two words for "two" and two for "how many". The choice depends on th
 
 {二} (èr) is for counting aloud, for larger numbers and for order: {十二} (shí'èr), {二十} (èrshí), {第二} (dì-èr). {两} (liǎng) comes before a classifier: {两个人} (liǎng gè rén), {两条鱼} (liǎng tiáo yú). With a hundred both are heard: {二百} (èrbǎi) and {两百} (liǎngbǎi).
 
-## {几} (jǐ) and {多少} (duōshǎo)
+## {几} (jǐ) and {多少} (duōshao)
 
-{几} (jǐ) asks for a small number and takes a classifier: {几个人} (jǐ gè rén) "how many people?". {多少} (duōshǎo) serves for any amount, and the classifier may be missing: {多少人} (duōshǎo rén), {多少钱} (duōshǎo qián) "how much money?".
+{几} (jǐ) asks for a small number and takes a classifier: {几个人} (jǐ gè rén) "how many people?". {多少} (duōshao) serves for any amount, and the classifier may be missing: {多少人} (duōshao rén), {多少钱} (duōshao qián) "how much money?".
 
 Outside a question, {几} (jǐ) is "a few": {几个人} (jǐ gè rén) "a few people". Context and punctuation show which it is.
 
@@ -51,9 +51,9 @@ El chino tiene dos palabras para «dos» y dos para «cuánto». La elección de
 
 {二} (èr) sirve para contar en voz alta, para números mayores y para el orden: {十二} (shí'èr), {二十} (èrshí), {第二} (dì-èr). {两} (liǎng) va antes de clasificador: {两个人} (liǎng gè rén), {两条鱼} (liǎng tiáo yú). Con cien se oyen los dos: {二百} (èrbǎi) y {两百} (liǎngbǎi).
 
-## {几} (jǐ) y {多少} (duōshǎo)
+## {几} (jǐ) y {多少} (duōshao)
 
-{几} (jǐ) pregunta por un número pequeño y pide clasificador: {几个人} (jǐ gè rén) «¿cuántas personas?». {多少} (duōshǎo) sirve para cualquier cantidad, y el clasificador puede faltar: {多少人} (duōshǎo rén), {多少钱} (duōshǎo qián) «¿cuánto dinero?».
+{几} (jǐ) pregunta por un número pequeño y pide clasificador: {几个人} (jǐ gè rén) «¿cuántas personas?». {多少} (duōshao) sirve para cualquier cantidad, y el clasificador puede faltar: {多少人} (duōshao rén), {多少钱} (duōshao qián) «¿cuánto dinero?».
 
 Fuera de pregunta, {几} (jǐ) es «algunos»: {几个人} (jǐ gè rén) «algunas personas». El contexto y la puntuación muestran cuál es.
 
@@ -68,7 +68,7 @@ Dos números seguidos dan una idea aproximada: {两三个人} (liǎng sān gè r
 v 二: dois (número, ordem) (èr) | two (number, order) (èr) | dos (número, orden) (èr)
 v 两: dois (com classificador) (liǎng) | two (with classifier) (liǎng) | dos (con clasificador) (liǎng)
 v 几: quantos; alguns (jǐ) | how many; a few (jǐ) | cuántos; algunos (jǐ)
-v 多少: quanto, quantos (duōshǎo) | how much, how many (duōshǎo) | cuánto, cuántos (duōshǎo)
+v 多少: quanto, quantos (duōshao) | how much, how many (duōshao) | cuánto, cuántos (duōshao)
 v 第: forma o ordinal (dì) | makes ordinals (dì) | forma el ordinal (dì)
 v 第一: primeiro (dì-yī) | first (dì-yī) | primero (dì-yī)
 v 头: cabeça; primeiro (tóu) | head; first (tóu) | cabeza; primero (tóu)
@@ -76,10 +76,10 @@ v 次: vez (cì) | time (occasion) (cì) | vez (cì)
 v 钱: dinheiro (qián) | money (qián) | dinero (qián)
 v 日子: dia, dias (rìzi) | day, days (rìzi) | día, días (rìzi)
 r {两} (liǎng) + classificador; {二} (èr) nos números compostos e na ordem. | {两} (liǎng) + classifier; {二} (èr) in compound numbers and for order. | {两} (liǎng) + clasificador; {二} (èr) en los números compuestos y en el orden.
-r {几} (jǐ) pede classificador; {多少} (duōshǎo) pode dispensá-lo. | {几} (jǐ) takes a classifier; {多少} (duōshǎo) can do without it. | {几} (jǐ) pide clasificador; {多少} (duōshǎo) puede prescindir de él.
+r {几} (jǐ) pede classificador; {多少} (duōshao) pode dispensá-lo. | {几} (jǐ) takes a classifier; {多少} (duōshao) can do without it. | {几} (jǐ) pide clasificador; {多少} (duōshao) puede prescindir de él.
 r {第} (dì) + número + classificador + nome. | {第} (dì) + number + classifier + noun. | {第} (dì) + número + clasificador + nombre.
 n O dia seguinte | The next day | El día siguiente :: {第二天} (dì-èr tiān) é, ao pé da letra, «o segundo dia». Nas narrativas quer dizer muitas vezes «no dia seguinte». | {第二天} (dì-èr tiān) is literally "the second day". In stories it often means "the next day". | {第二天} (dì-èr tiān) es, al pie de la letra, «el segundo día». En los relatos quiere decir muchas veces «al día siguiente».
-x 耶稣说：“你们有多少饼？”他们说：“有七个，还有几条小鱼。” [MAT.15.34] :: Yēsū shuō: "Nǐmen yǒu duōshǎo bǐng?" Tāmen shuō: "Yǒu qī gè, hái yǒu jǐ tiáo xiǎo yú." :: Jesus disse: «Quantos pães tendes?» Eles disseram: «Sete, e ainda alguns peixinhos.» | Jesus said, "How many loaves do you have?" They said, "Seven, and a few small fish." | Jesús dijo: «¿Cuántos panes tenéis?» Ellos dijeron: «Siete, y además unos pececillos.»
+x 耶稣说：“你们有多少饼？”他们说：“有七个，还有几条小鱼。” [MAT.15.34] :: Yēsū shuō: "Nǐmen yǒu duōshao bǐng?" Tāmen shuō: "Yǒu qī gè, hái yǒu jǐ tiáo xiǎo yú." :: Jesus disse: «Quantos pães tendes?» Eles disseram: «Sete, e ainda alguns peixinhos.» | Jesus said, "How many loaves do you have?" They said, "Seven, and a few small fish." | Jesús dijo: «¿Cuántos panes tenéis?» Ellos dijeron: «Siete, y además unos pececillos.»
 x 有两三个人奉我的名聚会 [MAT.18.20] :: yǒu liǎng sān gè rén fèng wǒ de míng jùhuì :: há duas ou três pessoas que se reúnem em meu nome | two or three people gather in my name | hay dos o tres personas que se reúnen en mi nombre
 x 第三日，在加利利的迦拿有娶亲的筵席 [JHN.2.1] :: Dì-sān rì, zài Jiālìlì de Jiāná yǒu qǔqīn de yánxí :: No terceiro dia houve uma festa de casamento em Caná da Galileia. | On the third day there was a wedding feast at Cana in Galilee. | Al tercer día hubo una fiesta de bodas en Caná de Galilea.
 t {二} (èr) ou {两} (liǎng) | {二} (èr) or {两} (liǎng) | {二} (èr) o {两} (liǎng)
@@ -90,8 +90,8 @@ h Uso | Use | Uso || Forma | Form | Forma || Sentido | Meaning | Sentido
 - dezena | tens | decena || 二十 (èrshí) || vinte | twenty | veinte
 ? «Dois peixes» é: | "Two fish" is: | «Dos peces» es: :: 两条鱼 (liǎng tiáo yú) ;; 二条鱼 (èr tiáo yú) ;; 第二条鱼 (dì-èr tiáo yú) :: Antes do classificador {条} (tiáo), «dois» é {两} (liǎng). {第二条鱼} (dì-èr tiáo yú) seria «o segundo peixe». | Before the classifier {条} (tiáo), "two" is {两} (liǎng). {第二条鱼} (dì-èr tiáo yú) would be "the second fish". | Ante el clasificador {条} (tiáo), «dos» es {两} (liǎng). {第二条鱼} (dì-èr tiáo yú) sería «el segundo pez».
 _ Complete João 2.1: «___三日» («o terceiro dia»). | Complete John 2:1: "___三日" ("the third day"). | Completa Juan 2:1: «___三日» («el tercer día»). :: 第 :: Vem antes do número e indica a ordem. | It comes before the number and shows order. | Va antes del número e indica el orden. :: Sem {第} (dì), {三日} (sān rì) seria uma data ou «três dias». | Without {第} (dì), {三日} (sān rì) would be a date or "three days". | Sin {第} (dì), {三日} (sān rì) sería una fecha o «tres días».
-? Qual pergunta está errada? | Which question is wrong? | ¿Qué pregunta es incorrecta? :: 几人个？ (jǐ rén gè) ;; 几个人？ (jǐ gè rén) ;; 多少人？ (duōshǎo rén) :: O classificador fica entre {几} (jǐ) e o nome. | The classifier stands between {几} (jǐ) and the noun. | El clasificador va entre {几} (jǐ) y el nombre.
-& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: 第一 (dì-yī) = primeiro | first | primero ;; 多少钱 (duōshǎo qián) = quanto dinheiro | how much money | cuánto dinero ;; 两三个人 (liǎng sān gè rén) = duas ou três pessoas | two or three people | dos o tres personas ;; 第二 (dì-èr) = segundo | second | segundo :: {第} (dì) marca a ordem; dois números juntos dão uma quantidade aproximada. | {第} (dì) marks order; two numbers together give a rough amount. | {第} (dì) marca el orden; dos números juntos dan una cantidad aproximada.
+? Qual pergunta está errada? | Which question is wrong? | ¿Qué pregunta es incorrecta? :: 几人个？ (jǐ rén gè) ;; 几个人？ (jǐ gè rén) ;; 多少人？ (duōshao rén) :: O classificador fica entre {几} (jǐ) e o nome. | The classifier stands between {几} (jǐ) and the noun. | El clasificador va entre {几} (jǐ) y el nombre.
+& Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: 第一 (dì-yī) = primeiro | first | primero ;; 多少钱 (duōshao qián) = quanto dinheiro | how much money | cuánto dinero ;; 两三个人 (liǎng sān gè rén) = duas ou três pessoas | two or three people | dos o tres personas ;; 第二 (dì-èr) = segundo | second | segundo :: {第} (dì) marca a ordem; dois números juntos dão uma quantidade aproximada. | {第} (dì) marks order; two numbers together give a rough amount. | {第} (dì) marca el orden; dos números juntos dan una cantidad aproximada.
 
 # Perguntar | Asking questions | Preguntar
 ~ 吗 · 谁 · 什么 · 哪里
@@ -563,7 +563,7 @@ Estas quatro palavras vêm do chinês antigo e continuam vivas na escrita formal
 
 ## {之} (zhī): o «de» literário
 
-Faz o trabalho de {的} (de) entre descrição e nome: {天国之子} (tiānguó zhī zǐ) «os filhos do reino». Aparece também em expressões fixas, como {之前} (zhīqián) «antes de».
+Faz o trabalho de {的} (de) entre descrição e nome: {天国之子} (tiānguó zhī zǐ) «os filhos do reino dos céus». Aparece também em expressões fixas, como {之前} (zhīqián) «antes de».
 
 ## {者} (zhě): aquele que
 
@@ -582,7 +582,7 @@ These four words come from ancient Chinese and are still alive in formal writing
 
 ## {之} (zhī): the literary "of"
 
-It does the work of {的} (de) between description and noun: {天国之子} (tiānguó zhī zǐ) "the sons of the kingdom". It also appears in set phrases, such as {之前} (zhīqián) "before".
+It does the work of {的} (de) between description and noun: {天国之子} (tiānguó zhī zǐ) "the sons of the kingdom of heaven". It also appears in set phrases, such as {之前} (zhīqián) "before".
 
 ## {者} (zhě): the one who
 
@@ -601,7 +601,7 @@ Estas cuatro palabras vienen del chino antiguo y siguen vivas en la escritura fo
 
 ## {之} (zhī): el «de» literario
 
-Hace el trabajo de {的} (de) entre descripción y nombre: {天国之子} (tiānguó zhī zǐ) «los hijos del reino». Aparece también en expresiones fijas, como {之前} (zhīqián) «antes de».
+Hace el trabajo de {的} (de) entre descripción y nombre: {天国之子} (tiānguó zhī zǐ) «los hijos del reino de los cielos». Aparece también en expresiones fijas, como {之前} (zhīqián) «antes de».
 
 ## {者} (zhě): el que
 
@@ -630,7 +630,7 @@ r Descrição + {之} (zhī) + nome, em estilo elevado. | Description + {之} (z
 r {者} (zhě) aponta para quem age ou é assim. | {者} (zhě) points to the one who acts or is so. | {者} (zhě) señala a quien actúa o es así.
 r Quem age + {所} (suǒ) + verbo + {的} (de): o objeto da ação. | Doer + {所} (suǒ) + verb + {的} (de): the object of the action. | Quien actúa + {所} (suǒ) + verbo + {的} (de): el objeto de la acción.
 n {所} (suǒ) em outras palavras | {所} (suǒ) in other words | {所} (suǒ) en otras palabras :: Em {所以} (suǒyǐ) «por isso», {所} (suǒ) já faz parte da palavra e não se analisa. Procure o molde {所} (suǒ) + verbo. | In {所以} (suǒyǐ) "therefore", {所} (suǒ) is part of the word and is not analysed. Look for the pattern {所} (suǒ) + verb. | En {所以} (suǒyǐ) «por eso», {所} (suǒ) ya es parte de la palabra y no se analiza. Busca el molde {所} (suǒ) + verbo.
-x 好种就是天国之子 [MAT.13.38] :: Hǎo zhǒng jiù shì tiānguó zhī zǐ :: A boa semente são os filhos do reino. | The good seed is the sons of the kingdom. | La buena semilla son los hijos del reino.
+x 好种就是天国之子 [MAT.13.38] :: Hǎo zhǒng jiù shì tiānguó zhī zǐ :: A boa semente são os filhos do reino dos céus. | The good seed is the sons of the kingdom of heaven. | La buena semilla son los hijos del reino de los cielos.
 x 信就是所望之事的实底 [HEB.11.1] :: Xìn jiù shì suǒ wàng zhī shì de shídǐ :: A fé é o fundamento das coisas que se esperam. | Faith is the foundation of the things hoped for. | La fe es el fundamento de las cosas que se esperan.
 x 这是耶和华所定的日子 [PSA.118.24] :: Zhè shì Yēhéhuá suǒ dìng de rìzi :: Este é o dia que o Senhor determinou. | This is the day that the Lord has set. | Este es el día que el Señor ha fijado.
 x 其中最大的是爱。 [1CO.13.13] :: Qízhōng zuì dà de shì ài. :: O maior deles é o amor. | The greatest of them is love. | El mayor de ellos es el amor.
@@ -640,10 +640,10 @@ h Palavra | Word | Palabra || Papel | Role | Papel || Exemplo | Example | Ejempl
 - 者 (zhě) || quem age | the doer | quien actúa || 使者 (shǐzhě) || 的人 (de rén)
 - 其 (qí) || aponta para algo citado | points back | señala algo nombrado || 其中 (qízhōng) || 他的 (tā de), 他们的 (tāmen de)
 - 所 (suǒ) || o objeto do verbo | the object of the verb | el objeto del verbo || 神所造的 (Shén suǒ zào de) || (pode faltar) | (may be missing) | (puede faltar)
-? «O que eu amo» é: | "The one I love" is: | «Aquel a quien amo» es: :: 我所爱的 (wǒ suǒ ài de) ;; 所我爱的 (suǒ wǒ ài de) ;; 爱我的 (ài wǒ de) :: {所} (suǒ) fica logo antes do verbo, depois de quem age. {爱我的} (ài wǒ de) é «quem me ama». | {所} (suǒ) stands right before the verb, after the doer. {爱我的} (ài wǒ de) is "the one who loves me". | {所} (suǒ) va justo antes del verbo, después de quien actúa. {爱我的} (ài wǒ de) es «quien me ama».
+? «Aquele que eu amo» é: | "The one I love" is: | «Aquel a quien amo» es: :: 我所爱的 (wǒ suǒ ài de) ;; 所我爱的 (suǒ wǒ ài de) ;; 爱我的 (ài wǒ de) :: {所} (suǒ) fica logo antes do verbo, depois de quem age. {爱我的} (ài wǒ de) é «quem me ama». | {所} (suǒ) stands right before the verb, after the doer. {爱我的} (ài wǒ de) is "the one who loves me". | {所} (suǒ) va justo antes del verbo, después de quien actúa. {爱我的} (ài wǒ de) es «quien me ama».
 _ Complete o Salmo 118.24: «这是耶和华___定的日子» («este é o dia que o Senhor determinou»). | Complete Psalm 118:24: "这是耶和华___定的日子" ("this is the day that the Lord has set"). | Completa el Salmo 118:24: «这是耶和华___定的日子» («este es el día que el Señor ha fijado»). :: 所 :: Vem antes do verbo e aponta para o objeto dele, o dia. | It comes before the verb and points to its object, the day. | Va antes del verbo y señala su objeto, el día. :: O dia é aquilo que o Senhor determinou: o objeto de {定} (dìng). | The day is what the Lord has set: the object of {定} (dìng). | El día es lo que el Señor ha fijado: el objeto de {定} (dìng).
 ? Que palavra da fala comum equivale a {之} (zhī) em {天国之子} (tiānguó zhī zǐ)? | Which everyday word equals {之} (zhī) in {天国之子} (tiānguó zhī zǐ)? | ¿Qué palabra del habla común equivale a {之} (zhī) en {天国之子} (tiānguó zhī zǐ)? :: 的 (de) ;; 是 (shì) ;; 在 (zài) :: Os dois ligam a descrição ao nome; {之} (zhī) é mais elevado. | Both link the description to the noun; {之} (zhī) is more elevated. | Los dos unen la descripción al nombre; {之} (zhī) es más elevado.
-& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 牧者 (mùzhě) = quem pastoreia | one who shepherds | quien pastorea ;; 其中 (qízhōng) = entre eles | among them | entre ellos ;; 所造的 (suǒ zào de) = o que foi feito | what was made | lo que fue hecho ;; 天国之子 (tiānguó zhī zǐ) = filhos do reino | sons of the kingdom | hijos del reino :: {者} (zhě) mostra quem age, e {所} (suǒ) mostra o que recebe a ação. | {者} (zhě) shows the doer, and {所} (suǒ) shows what receives the action. | {者} (zhě) muestra a quien actúa, y {所} (suǒ) muestra lo que recibe la acción.
+& Ligue a palavra ao sentido. | Match the word with its meaning. | Une la palabra con su sentido. :: 牧者 (mùzhě) = quem pastoreia | one who shepherds | quien pastorea ;; 其中 (qízhōng) = entre eles | among them | entre ellos ;; 所造的 (suǒ zào de) = o que foi feito | what was made | lo que fue hecho ;; 天国之子 (tiānguó zhī zǐ) = filhos do reino dos céus | sons of the kingdom of heaven | hijos del reino de los cielos :: {者} (zhě) mostra quem age, e {所} (suǒ) mostra o que recebe a ação. | {者} (zhě) shows the doer, and {所} (suǒ) shows what receives the action. | {者} (zhě) muestra a quien actúa, y {所} (suǒ) muestra lo que recibe la acción.
 
 # Advérbios: {都} (dōu), {只} (zhǐ), {才} (cái), {常常} (chángcháng) | Adverbs: {都} (dōu), {只} (zhǐ), {才} (cái), {常常} (chángcháng) | Adverbios: {都} (dōu), {只} (zhǐ), {才} (cái), {常常} (chángcháng)
 ~ 都 · 也 · 只 · 才 · 又 · 常常
@@ -828,7 +828,7 @@ v 岁: anos de idade (suì) | years of age (suì) | años de edad (suì)
 r Número + casa: {五千} (wǔqiān) é 5 × 1.000. | Number + place: {五千} (wǔqiān) is 5 × 1,000. | Número + posición: {五千} (wǔqiān) es 5 × 1000.
 r Casa vazia no meio: um {零} (líng). | Empty place in the middle: one {零} (líng). | Posición vacía en medio: un {零} (líng).
 r Fração: todo + {分之} (fēn zhī) + parte. | Fraction: whole + {分之} (fēn zhī) + part. | Fracción: todo + {分之} (fēn zhī) + parte.
-n Muitos sem conta | Beyond counting | Muchos sin cuenta :: {万} (wàn) também quer dizer «todo tipo de»: em João 1.3, {万物} (wànwù) é «todas as coisas», e {万民} (wànmín) é «todos os povos». | {万} (wàn) also means "all kinds of": in John 1:3, {万物} (wànwù) is "all things", and {万民} (wànmín) is "all peoples". | {万} (wàn) también quiere decir «todo tipo de»: en Juan 1:3, {万物} (wànwù) es «todas las cosas», y {万民} (wànmín) es «todos los pueblos».
+n Incontáveis | Beyond counting | Incontables :: {万} (wàn) também quer dizer «todo tipo de»: em João 1.3, {万物} (wànwù) é «todas as coisas», e {万民} (wànmín) é «todos os povos». | {万} (wàn) also means "all kinds of": in John 1:3, {万物} (wànwù) is "all things", and {万民} (wànmín) is "all peoples". | {万} (wàn) también quiere decir «todo tipo de»: en Juan 1:3, {万物} (wànwù) es «todas las cosas», y {万民} (wànmín) es «todos los pueblos».
 x 亚当共活了九百三十岁就死了。 [GEN.5.5] :: Yàdāng gòng huó le jiǔbǎi sānshí suì jiù sǐ le. :: Adão viveu ao todo novecentos e trinta anos e morreu. | Adam lived nine hundred and thirty years in all, and he died. | Adán vivió en total novecientos treinta años y murió.
 x 吃饼的男人共有五千。 [MRK.6.44] :: Chī bǐng de nánrén gòng yǒu wǔqiān. :: Os homens que comeram os pães eram cinco mil. | The men who ate the loaves were five thousand. | Los hombres que comieron los panes eran cinco mil.
 x 受印的数目有十四万四千。 [REV.7.4] :: Shòu yìn de shùmù yǒu shísì wàn sìqiān. :: O número dos que receberam o selo era cento e quarenta e quatro mil. | The number of those who were sealed was one hundred and forty-four thousand. | El número de los sellados era ciento cuarenta y cuatro mil.

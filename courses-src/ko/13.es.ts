@@ -37,7 +37,7 @@ Año, mes y día van del mayor al menor, en la serie china: {십이월 이십오
     V('살', '살', 'años de edad'),
   ],
   rules: [
-    { n: '1', text: T('Contar con {개}, {명}, {권}, {마리}, {살}: serie nativa.') },
+    { n: '1', text: T('Contar con {개}, {명}, {권}, {마리}, {살}: serie nativa. Ante ellos, {스물} «veinte» pasa a {스무}: {스무 살} «veinte años».') },
     { n: '2', text: T('Fechas, dinero y minutos: serie china.') },
     { n: '3', text: T('Hora nativa + {시}, minuto chino + {분}.') },
   ],

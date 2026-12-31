@@ -22,7 +22,7 @@ En plural puede ser recíproco: {se aman}. Para que quede claro, se añade {unos
 
 ## Verbos que piden se
 
-Algunos solo existen así: {arrepentirse}. {acordarse de} es lo mismo que «recordar», pero este no lleva pronombre ni preposición: {me acuerdo de ti}.
+Algunos solo existen así: {arrepentirse}. {acordarse de}, como en {me acuerdo de ti}, es lo mismo que «recordar», que no lleva pronombre ni preposición.
 
 ## Con se, otro sentido
 
@@ -57,7 +57,7 @@ Algunos solo existen así: {arrepentirse}. {acordarse de} es lo mismo que «reco
   ],
   exercise: { kind: 'choose', prompt: T('{El niño se durmió} quiere decir que él:'), options: [T('empezó a dormir'), T('dejó de dormir'), T('hizo dormir a otro')], answer: 0, explanation: T('{dormirse} marca el momento en que empieza el sueño.') },
   exercises: [
-    { kind: 'fill', prompt: T('Completa: «Yo ___ llamo Juan».'), answer: 'me', hint: T('El pronombre es de la misma persona que el verbo.'), explanation: T('Con {yo}, el reflexivo es {me}: {me llamo Juan} es decir el propio nombre.') },
+    { kind: 'fill', prompt: T('Completa: «Yo ___ llamo Juan» (Juan es mi nombre).'), answer: 'me', hint: T('El pronombre es de la misma persona que el verbo.'), explanation: T('Con {yo}, el reflexivo es {me}: {me llamo Juan} es decir el propio nombre.') },
     { kind: 'choose', prompt: T('¿Qué frase es correcta?'), options: [T('Quiero levantarme'), T('Quiero levantarse'), T('Quiero me levanto')], answer: 0, explanation: T('Quien quiere y quien se levanta es «yo», y el pronombre va unido al infinitivo.') },
     { kind: 'match', prompt: T('Une el verbo con su sentido.'), pairs: [{ a: 'ir', b: T('dirigirse a un lugar') }, { a: 'irse', b: T('dejar el lugar') }, { a: 'dormir', b: T('estar en el sueño') }, { a: 'dormirse', b: T('entrar en el sueño') }], answer: [0, 1, 2, 3], explanation: T('El {se} cambia el punto de vista: muestra la partida o el comienzo.') },
   ],

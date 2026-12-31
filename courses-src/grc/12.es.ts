@@ -40,7 +40,7 @@ Quiere decir «venir, ir». Sus finales son otros: {ἔρχομαι}, {ἔρχ�
     { n: '3', text: T('Finales medios del presente: {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}.') },
   ],
   notes: [
-    { label: T('Palabras que se apoyan'), text: T('En presente, {εἰμί} se apoya en la palabra anterior y muchas veces pierde el acento: {κύριός ἐστιν}. Es lo que se llama enclítica. La forma {εἶ} «eres» no hace esto. Después de {οὐκ}, o cuando quiere decir «existe», se escribe {ἔστιν}.') },
+    { label: T('Palabras que se apoyan'), text: T('En presente, {εἰμί} se apoya en la palabra anterior y muchas veces pierde el acento: {κύριός ἐστιν}. Es lo que se llama enclítica. La forma {εἶ} «eres» no hace esto. Después de {οὐκ}, o cuando quiere decir «existe», la forma de «él» se escribe {ἔστιν}.') },
   ],
   examples: [
     { text: 'ἐν τῷ κόσμῳ ἦν', translit: 'en tō kosmō ēn', gloss: T('Estaba en el mundo.') },

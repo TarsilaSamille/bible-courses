@@ -474,7 +474,7 @@ Os pronomes são poucos e não mudam de forma. {我} (wǒ) serve para «eu» e p
 
 ## O plural
 
-Junta-se {们} (men): {我们} (wǒmen) «nós», {你们} (nǐmen) «vós, vocês», {他们} (tāmen) «eles». {们} (men) vai com pessoas, não com coisas, e não se usa junto de número: {两个人} (liǎng gè rén), sem {们} (men).
+Junta-se {们} (men): {我们} (wǒmen) «nós», {你们} (nǐmen) «vós, vocês», {他们} (tāmen) «eles». Depois de um nome, {们} (men) vai com pessoas, não com coisas, e não se usa junto de número: {两个人} (liǎng gè rén), sem {们} (men).
 
 ## Este e aquele
 
@@ -495,7 +495,7 @@ The pronouns are few and do not change form. {我} (wǒ) serves for "I" and for 
 
 ## The plural
 
-Add {们} (men): {我们} (wǒmen) "we", {你们} (nǐmen) "you" (several), {他们} (tāmen) "they". {们} (men) goes with people, not with things, and is not used together with a number: {两个人} (liǎng gè rén), without {们} (men).
+Add {们} (men): {我们} (wǒmen) "we", {你们} (nǐmen) "you" (several), {他们} (tāmen) "they". After a noun {们} (men) goes with people, not with things, and it is not used together with a number: {两个人} (liǎng gè rén), without {们} (men).
 
 ## This and that
 
@@ -516,7 +516,7 @@ Los pronombres son pocos y no cambian de forma. {我} (wǒ) sirve para «yo» y 
 
 ## El plural
 
-Se añade {们} (men): {我们} (wǒmen) «nosotros», {你们} (nǐmen) «vosotros, ustedes», {他们} (tāmen) «ellos». {们} (men) va con personas, no con cosas, y no se usa junto a un número: {两个人} (liǎng gè rén), sin {们} (men).
+Se añade {们} (men): {我们} (wǒmen) «nosotros», {你们} (nǐmen) «vosotros, ustedes», {他们} (tāmen) «ellos». Después de un nombre, {们} (men) va con personas, no con cosas, y no se usa junto a un número: {两个人} (liǎng gè rén), sin {们} (men).
 
 ## Este y aquel
 
@@ -662,7 +662,7 @@ A ordem básica é a mesma do português: {神爱世人} (Shén ài shìrén) «
 
 ## Tempo e lugar antes do verbo
 
-Quando e onde a ação acontece vêm antes do verbo: {我今天在家看书} (wǒ jīntiān zài jiā kàn shū) «hoje eu leio em casa». A palavra de tempo pode ficar antes ou depois do sujeito: {今天我…} (jīntiān wǒ …) ou {我今天…} (wǒ jīntiān …). Em português essas palavras costumam ir para o fim; em chinês, não.
+Quando e onde a ação acontece vêm antes do verbo: {我今天在家看书} (wǒ jīntiān zài jiā kàn shū) «hoje eu leio em casa». A palavra de tempo pode ficar antes ou depois do sujeito: {今天我…} (jīntiān wǒ …) ou {我今天…} (wǒ jīntiān …). Em português essas palavras vão muitas vezes para o fim; em chinês, não.
 
 Em João 3.2, Nicodemos {夜里来见耶稣} (yèlǐ lái jiàn Yēsū): «de noite», «vem ver», «Jesus».
 
@@ -836,7 +836,7 @@ _ Complete João 14.1 com «crer»: «你们___神» («vós credes em Deus»). 
 # Negar: {不} (bù) e {没} (méi) | Saying no: {不} (bù) and {没} (méi) | Negar: {不} (bù) y {没} (méi)
 ~ 我不怕。他没有来。
 @ verb
-% JHN.1.5, JHN.2.3, PSA.23.1
+% JHN.1.5, JHN.2.3, JHN.2.4, LUK.1.30
 <pt
 O chinês tem duas negações principais, e as duas vêm antes do verbo.
 
@@ -913,7 +913,7 @@ Ante otro verbo, {没} (méi) o {没有} (méiyǒu) dice que algo no ocurrió: {
 {还没有} (hái méiyǒu) es «todavía no»: {时候还没有到} (shíhou hái méiyǒu dào) «la hora todavía no ha llegado».
 >
 v 不: não (bù) | not (bù) | no (bù)
-v 没: não (passado; com {有} (yǒu)) (méi) | not (past; with {有} (yǒu)) (méi) | no (pasado; con {有} (yǒu)) (méi)
+v 没: não (passado; com 有 yǒu) (méi) | not (past; with 有 yǒu) (méi) | no (pasado; con 有 yǒu) (méi)
 v 没有: não ter, não haver (méiyǒu) | not to have, there is not (méiyǒu) | no tener, no haber (méiyǒu)
 v 不要: não (ordem) (bùyào) | do not (bùyào) | no (orden) (bùyào)
 v 不可: não se deve (bùkě) | must not (bùkě) | no se debe (bùkě)

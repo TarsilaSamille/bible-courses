@@ -24,7 +24,7 @@ The KJV has many: {cast out} "drive away", {rise up} "stand", {take up} "lift an
 
 ## Older prepositions
 
-{unto} is today's {to}: {come unto me} is {come to me}. {upon} is {on}, and it is still used in a raised style. In the passive, {of} can stand for {by}: {am known of mine} is "my own know me".`),
+{unto} is today's {to}: {come unto me} is {come to me}. {upon} is {on}, and it is still used in elevated style. In the passive, {of} can stand for {by}: {am known of mine} is "my own know me".`),
   vocab: [
     V('put on', 'put on', 'to dress in'),
     V('take off', 'take off', 'to remove (clothes)'),

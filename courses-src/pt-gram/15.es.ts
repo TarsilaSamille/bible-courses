@@ -51,7 +51,7 @@ Son el infinitivo, {amar}; el gerundio, {amando}; y el participio, {amado}. Sola
   ],
   exercise: { kind: 'choose', prompt: T('En {se me amardes}, {amardes} es:'), options: [T('futuro de subjuntivo'), T('futuro de indicativo'), T('imperfecto de subjuntivo')], answer: 0, explanation: T('Va después de {se} y habla de una condición futura. El imperfecto sería {amásseis}.') },
   exercises: [
-    { kind: 'fill', prompt: T('Completa con el presente de subjuntivo de {amar}: «Deus quer que eu ___ o próximo» («Dios quiere que yo ame al prójimo»).'), answer: 'ame', hint: T('Los verbos en {-ar} cambian la vocal temática por {-e} en este tiempo.'), explanation: T('{querer que} pide subjuntivo, porque expresa voluntad.') },
+    { kind: 'fill', prompt: T('Completa con el presente de subjuntivo de {amar}: «Deus quer que eu ___ o próximo».'), answer: 'ame', hint: T('Los verbos en {-ar} cambian la vocal temática por {-e} en este tiempo.'), explanation: T('{querer que} pide subjuntivo, porque expresa voluntad.') },
     { kind: 'choose', prompt: T('{Ele estava com Deus} «Él estaba con Dios»: ¿en qué tiempo está {estava}?'), options: [T('imperfecto'), T('pretérito perfeito'), T('pluscuamperfecto')], answer: 0, explanation: T('El final {-ava} es del imperfecto: un estado que dura en el pasado.') },
     { kind: 'match', prompt: T('Une la forma con su tiempo.'), pairs: [{ a: 'amei', b: 'pretérito perfeito' }, { a: 'amava', b: T('imperfecto') }, { a: 'amarei', b: T('futuro') }, { a: 'amaria', b: T('condicional') }], answer: [0, 1, 2, 3], explanation: T('{-va-} es del imperfecto, y {-ria} es del condicional.') },
   ],

@@ -21,7 +21,7 @@ After {בְּ}, and with a suffix to say who acts, the infinitive shows the mome
 The other infinitive, such as {זָכוֹר} (zakhor) "to remember", takes neither the prefix {לְ} nor a suffix. Placed next to the same verb, it strengthens the idea: {מוֹת תָּמוּת} (mot tamut), literally "to die you will die", means "you will surely die". On its own it can serve as a command: {זָכוֹר} "remember".`),
   vocab: [
     V('זָכַר', 'זָכַר', 'to remember'),
-    V('מֵת', 'מֵת', 'to die'),
+    V('מֵת', 'מוּת', 'to die'),
     V('שָׁפַט', 'שָׁפַט', 'to judge, govern'),
     V('בָּכָה', 'בָּכָה', 'to weep'),
     V('עֵת', 'עֵת', 'time, moment'),

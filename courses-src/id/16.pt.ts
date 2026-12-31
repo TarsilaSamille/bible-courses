@@ -6,7 +6,7 @@ export default {
   subtitle: T('kebenaran, pekerja, makanan'),
   section: T('Prefixos e sufixos'),
   bibleRef: ['JHN.8.32', 'JHN.11.25'],
-  body: C(`Quatro moldes fazem nomes a partir de verbos e adjetivos. Quem os reconhece adivinha metade do vocabulário da Bíblia.
+  body: C(`Quatro moldes fazem nomes a partir de outras palavras. Quem os reconhece adivinha boa parte do vocabulário da Bíblia.
 
 ## ke-…-an: a ideia
 

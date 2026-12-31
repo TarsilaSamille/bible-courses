@@ -22,7 +22,7 @@ De treinta a noventa, el número parece el plural de la unidad: {שְׁלֹשִ�
 
 ## Singular después del número
 
-De tres a diez, el nombre va en plural. Después de las decenas, palabras comunes de cuenta quedan en singular: {אַרְבָּעִים יוֹם} (arbaʿim yom) «cuarenta días».`),
+De tres a diez, el nombre va en plural. Después de las decenas, palabras comunes de conteo quedan en singular: {אַרְבָּעִים יוֹם} (arbaʿim yom) «cuarenta días».`),
   vocab: [
     V('אֶחָד', 'אֶחָד', 'uno'),
     V('שְׁנַיִם', 'שְׁנַיִם', 'dos'),

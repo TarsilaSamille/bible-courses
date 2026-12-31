@@ -26,7 +26,7 @@ Participio en {-en} o {-n}: {give}, {gave}, {given}; {know}, {knew}, {known}.
 
 ## Escribir -ing
 
-La {e} muda cae: {make}, {making}. {see} y {be} guardan la {e}: {seeing}, {being}. Una vocal + una consonante, con la fuerza al final, se dobla: {run}, {running}. {ie} pasa a {y}: {lie}, {lying}.`),
+La {e} muda cae: {make}, {making}. {see} y {be} guardan la {e}: {seeing}, {being}. Si el verbo termina en una vocal + una consonante, con la fuerza al final, la consonante se dobla: {run}, {running}. {ie} pasa a {y}: {lie}, {lying}.`),
   vocab: [
     V('speak', 'speak', 'hablar'),
     V('sing', 'sing', 'cantar'),

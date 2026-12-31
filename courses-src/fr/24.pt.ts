@@ -56,7 +56,7 @@ Alguns ligam com {à}: {commencer à lire} «começar a ler», {apprendre à}, {
     { text: 'il commença à se trouver dans le besoin', gloss: T('Ele começou a passar necessidade.') },
   ],
   tables: [
-    { caption: T('O verbo e o que o segue'), head: [T('Verbo'), T('Segue'), T('Exemplo')], rows: [['penser', 'à', 'je pense à Marie'], ['parler', 'à, de', 'je parle à Marie de Pierre'], ['croire', 'en', 'je crois en Dieu'], ['écouter', T('nada'), 'j’écoute la parole'], ['commencer', 'à + infinitif', 'je commence à lire'], ['essayer', 'de + infinitif', 'j’essaie de lire']] },
+    { caption: T('O verbo e o que o segue'), head: [T('Verbo'), T('Segue'), T('Exemplo')], rows: [['penser', 'à', 'je pense à Marie'], ['parler', 'à, de', 'je parle à Marie de Pierre'], ['croire', 'en', 'je crois en Dieu'], ['écouter', T('nada'), 'j’écoute la parole'], ['commencer', T('à + infinitivo'), 'je commence à lire'], ['essayer', T('de + infinitivo'), 'j’essaie de lire']] },
   ],
   exercise: { kind: 'choose', prompt: T('«Espero Paulo» é:'), options: [T('J’attends Paul'), T('J’attends à Paul'), T('J’attends pour Paul')], answer: 0, explanation: T('{attendre} leva objeto direto: não há preposição.') },
   exercises: [

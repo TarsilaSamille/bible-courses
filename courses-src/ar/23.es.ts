@@ -38,12 +38,12 @@ No es debilidad, pero también cambia: {رَدَّ} (radda) «devolvió», {يَ
     V('وَادٍ', 'واد', '(wādin) valle'),
   ],
   rules: [
-    { n: '1', text: T('Débil al comienzo: desaparece en presente.') },
+    { n: '1', text: T('{و} al comienzo: suele desaparecer en presente.') },
     { n: '2', text: T('Débil en medio: la vocal larga se acorta ante un final con consonante o en la forma cortada.') },
     { n: '3', text: T('Débil al final: la vocal final queda breve en la forma cortada.') },
   ],
   notes: [
-    { label: T('Hallar la raíz de una ā'), text: T('El pasado no dice si la ā de {قَالَ} viene de {و} o de {ي}. El presente lo muestra: {يَقُولُ} señala a {و}, y {يَسِيرُ} a {ي}.') },
+    { label: T('Hallar la raíz de una ā'), text: T('La forma {قَالَ} sola no dice si su ā viene de {و} o de {ي}. El presente suele mostrarlo: {يَقُولُ} señala a {و}, y {يَسِيرُ} a {ي}.') },
   ],
   examples: [
     { text: 'وَمَنْ يَطْلُبُ يَجِدُ', translit: 'wa-man yaṭlubu yajidu', gloss: T('Y el que busca halla.') },

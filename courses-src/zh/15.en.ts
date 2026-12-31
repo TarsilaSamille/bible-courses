@@ -45,7 +45,7 @@ In {慢慢地说} (mànmàn de shuō) a way of speaking is asked for. In {说得
   ],
   examples: [
     { text: '快快地听，慢慢地说，慢慢地动怒', translit: 'kuàikuài de tīng, mànmàn de shuō, mànmàn de dòngnù', gloss: T('quick to listen, slow to speak, slow to get angry') },
-    { text: '你们向来跑得好', translit: 'Nǐmen xiànglái pǎo de hǎo', gloss: T('You had always been running well.') },
+    { text: '你们向来跑得好', translit: 'Nǐmen xiànglái pǎo de hǎo', gloss: T('You have always run well.') },
     { text: '那门徒比彼得跑得更快，先到了坟墓', translit: 'Nà méntú bǐ Bǐdé pǎo de gèng kuài, xiān dào le fénmù', gloss: T('That disciple ran faster than Peter and reached the tomb first.') },
   ],
   tables: [

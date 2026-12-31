@@ -6,7 +6,7 @@ export default {
   subtitle: T('Dico Petrum venire; scio quia venit'),
   section: T('Pronouns and linked clauses'),
   bibleRef: ['MAT.16.13', 'JHN.4.19', 'JHN.3.7'],
-  body: C(`Latin has more infinitives than we use: one for each voice and one for each tense.
+  body: C(`Latin has more infinitives than we use: there are forms for both voices and for three tenses.
 
 ## The forms
 

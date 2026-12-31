@@ -18,7 +18,7 @@ El presente pide la acción como proceso o hábito; el aoristo la pide como un t
 
 ## La tercera persona
 
-El griego también manda a «él»: {ἀκουέτω} (akouetō) «que oiga», {λυσάτω} (lysatō) «que suelte».
+El griego también da órdenes en tercera persona: {ἀκουέτω} (akouetō) «que oiga», {λυσάτω} (lysatō) «que suelte».
 
 ## Prohibir
 

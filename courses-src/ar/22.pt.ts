@@ -24,7 +24,7 @@ Muitas vezes é «pedir» ou «procurar ter»: {غَفَرَ} (ghafara) «perdoo
 
 ## O presente
 
-V e VI têm a em todas as vogais do meio: {يَتَعَلَّمُ} (yataʿallamu). VII, VIII e X têm i antes da última letra: {يَجْتَمِعُ} (yajtamiʿu), {يَسْتَغْفِرُ} (yastaghfiru). O alif do começo só ajuda a pronunciar e some depois de vogal.
+V e VI têm a em todas as vogais do meio: {يَتَعَلَّمُ} (yataʿallamu). VII, VIII e X têm i antes da última letra: {يَجْتَمِعُ} (yajtamiʿu), {يَسْتَغْفِرُ} (yastaghfiru). O alif do começo só ajuda a pronunciar e, na fala, some depois de vogal.
 
 A forma IX é rara e serve quase só para cores.`),
   vocab: [

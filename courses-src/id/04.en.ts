@@ -44,7 +44,7 @@ The opposite of {sudah} is {belum} "not yet": {dia belum datang} "he has not com
     { text: 'Dia belum percaya.', gloss: T('He does not believe yet.') },
   ],
   tables: [
-    { caption: T('Before the verb'), head: [T('Word'), T('Meaning'), T('Example')], rows: [['sudah', T('already'), 'dia sudah datang'], ['sedang', T('in progress'), 'dia sedang datang'], ['akan', T('future'), 'dia akan datang'], ['belum', T('not yet'), 'dia belum datang']] },
+    { caption: T('Before the verb'), head: [T('Word'), T('Meaning'), T('Example')], rows: [['sudah', T('already'), 'dia sudah datang'], ['sedang', T('in progress'), 'dia sedang berdoa'], ['akan', T('future'), 'dia akan datang'], ['belum', T('not yet'), 'dia belum datang']] },
   ],
   exercise: { kind: 'choose', prompt: T('How do you say "he is not a prophet"?'), options: [T('Dia tidak nabi'), T('Dia bukan nabi'), T('Dia belum tidak nabi')], answer: 1, explanation: T('{nabi} is a noun, and nouns are negated with {bukan}.') },
   exercises: [

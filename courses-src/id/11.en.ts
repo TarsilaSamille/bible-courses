@@ -37,7 +37,7 @@ Look up the root. Faced with {menulis}, think: the nasal n may be hiding a t. Th
     { n: '3', text: T('A verb with {meN-} has a subject that acts.') },
   ],
   notes: [
-    { label: T('One-syllable roots'), text: T('Very short roots take {menge-}: {cek} "check" gives {mengecek}.') },
+    { label: T('One-syllable roots and exceptions'), text: T('Very short roots take {menge-}: {cek} "check" gives {mengecek}. And there are exceptions to the dropped letter: {mempunyai}, from {punya}, keeps its p.') },
   ],
   examples: [
     { text: 'Allah melihat bahwa terang itu baik', gloss: T('God saw that the light was good.') },

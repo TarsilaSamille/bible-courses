@@ -59,6 +59,6 @@ If the main verb is present or future, the present is generally used: {venio ut 
   exercises: [
     { kind: 'fill', prompt: T('Fill in: "Venio ut te ___" ("I come to see you"; use {video}).'), answer: 'videam', hint: T('Present subjunctive, first person singular.'), explanation: T('Purpose calls for {ut} with the subjunctive. Since {venio} is present, the present is used.') },
     { kind: 'choose', prompt: T('{Cum esset in terra} is:'), options: [T('when he was on earth'), T('with him on earth'), T('so that he might be on earth')], answer: 0, explanation: T('{cum} followed by a subjunctive verb is "when". As a preposition it would come with an ablative.') },
-    { kind: 'match', prompt: T('Match the Latin with its meaning.'), pairs: [{ a: 'ut videat', b: T('so that he may see') }, { a: 'ne videat', b: T('so that he may not see') }, { a: 'videamus', b: T('let us see') }, { a: 'cum videret', b: T('when he was seeing') }], answer: [0, 1, 2, 3], explanation: T('{ut} states the purpose, {ne} denies it, {-mus} in the subjunctive invites, and {cum} marks the time.') },
+    { kind: 'match', prompt: T('Match the Latin with its meaning.'), pairs: [{ a: 'ut videat', b: T('so that he may see') }, { a: 'ne videat', b: T('so that he may not see') }, { a: 'videamus', b: T('let us see') }, { a: 'cum videret', b: T('when he saw') }], answer: [0, 1, 2, 3], explanation: T('{ut} states the purpose, {ne} denies it, {-mus} in the subjunctive invites, and {cum} marks the time.') },
   ],
 };

@@ -412,7 +412,7 @@ Todo nome árabe é masculino ou feminino. Não há neutro. O gênero decide a f
 
 A maioria dos femininos termina em {ة} (tāʾ marbūṭa): {مَلِك} (malik) «rei», {مَلِكَة} (malika) «rainha», {كَلِمَة} (kalima) «palavra». Antes dela a vogal é a.
 
-No fim da fala ela soa só a. Quando a palavra se liga à seguinte, soa t: {كَلِمَةُ اللهِ} (kalimatu llāhi) «a palavra de Deus».
+Em pausa, no fim da frase, ela soa só a. Quando a palavra se liga à seguinte, soa t: {كَلِمَةُ اللهِ} (kalimatu llāhi) «a palavra de Deus».
 
 ## Femininos sem marca
 
@@ -431,7 +431,7 @@ Every Arabic noun is masculine or feminine. There is no neuter. Gender decides t
 
 Most feminine nouns end in {ة} (tāʾ marbūṭa): {مَلِك} (malik) "king", {مَلِكَة} (malika) "queen", {كَلِمَة} (kalima) "word". The vowel before it is a.
 
-At the end of speech it sounds just a. When the word is linked to the next, it sounds t: {كَلِمَةُ اللهِ} (kalimatu llāhi) "the word of God".
+In a pause, at the end of a sentence, it sounds just a. When the word is linked to the next, it sounds t: {كَلِمَةُ اللهِ} (kalimatu llāhi) "the word of God".
 
 ## Feminine without a mark
 
@@ -450,7 +450,7 @@ Todo nombre árabe es masculino o femenino. No hay neutro. El género decide la 
 
 La mayoría de los femeninos termina en {ة} (tāʾ marbūṭa): {مَلِك} (malik) «rey», {مَلِكَة} (malika) «reina», {كَلِمَة} (kalima) «palabra». Antes de ella la vocal es a.
 
-Al final del habla suena solo a. Cuando la palabra se une a la siguiente, suena t: {كَلِمَةُ اللهِ} (kalimatu llāhi) «la palabra de Dios».
+En pausa, al final de la frase, suena solo a. Cuando la palabra se une a la siguiente, suena t: {كَلِمَةُ اللهِ} (kalimatu llāhi) «la palabra de Dios».
 
 ## Femeninos sin marca
 
@@ -662,7 +662,7 @@ v قَدْ=قد: (qad) já (antes do verbo) | (qad) already (before a verb) | (q
 r «Eu» {-tu}, «tu» {-ta} ou {-ti}, «ela» {-at}, «nós» {-nā}, «eles» {-ū}. | "I" {-tu}, "you" {-ta} or {-ti}, "she" {-at}, "we" {-nā}, "they" {-ū}. | «Yo» {-tu}, «tú» {-ta} o {-ti}, «ella» {-at}, «nosotros» {-nā}, «ellos» {-ū}.
 r Verbo antes do sujeito: singular. Sujeito antes do verbo: concordam em número. | Verb before the subject: singular. Subject before the verb: they agree in number. | Verbo antes del sujeto: singular. Sujeto antes del verbo: concuerdan en número.
 r A forma do dicionário é «ele», no passado: {كَتَبَ}. | The dictionary form is "he", in the past: {كَتَبَ}. | La forma del diccionario es «él», en pasado: {كَتَبَ}.
-n Um só verso, duas concordâncias | One verse, two agreements | Un verso, dos concordancias :: Mateus 14:20 diz {فَأَكَلَ الْجَمِيعُ وَشَبِعُوا} (fa-akala l-jamīʿu wa-shabiʿū). O primeiro verbo vem antes do sujeito e fica no singular; o segundo vem depois e vai para o plural. | Matthew 14:20 says {فَأَكَلَ الْجَمِيعُ وَشَبِعُوا} (fa-akala l-jamīʿu wa-shabiʿū). The first verb comes before the subject and stays singular; the second comes after it and goes plural. | Mateo 14:20 dice {فَأَكَلَ الْجَمِيعُ وَشَبِعُوا} (fa-akala l-jamīʿu wa-shabiʿū). El primer verbo va antes del sujeto y queda en singular; el segundo va después y pasa al plural.
+n Um só verso, duas concordâncias | One verse, two agreements | Un versículo, dos concordancias :: Mateus 14:20 diz {فَأَكَلَ الْجَمِيعُ وَشَبِعُوا} (fa-akala l-jamīʿu wa-shabiʿū). O primeiro verbo vem antes do sujeito e fica no singular; o segundo vem depois e vai para o plural. | Matthew 14:20 says {فَأَكَلَ الْجَمِيعُ وَشَبِعُوا} (fa-akala l-jamīʿu wa-shabiʿū). The first verb comes before the subject and stays singular; the second comes after it and goes plural. | Mateo 14:20 dice {فَأَكَلَ الْجَمِيعُ وَشَبِعُوا} (fa-akala l-jamīʿu wa-shabiʿū). El primer verbo va antes del sujeto y queda en singular; el segundo va después y pasa al plural.
 x فِي الْبَدْءِ خَلَقَ اللهُ السَّمَاوَاتِ وَالْأَرْضَ [GEN.1.1] :: fī l-badʾi khalaqa llāhu s-samāwāti wa-l-arḍa :: No princípio criou Deus os céus e a terra. | In the beginning God created the heavens and the earth. | En el principio creó Dios los cielos y la tierra.
 x مَا كَتَبْتُ قَدْ كَتَبْتُ [JHN.19.22] :: mā katabtu qad katabtu :: O que escrevi, escrevi. | What I have written, I have written. | Lo que he escrito, he escrito.
 x فَأَكَلَ الْجَمِيعُ وَشَبِعُوا [MAT.14.20] :: fa-akala l-jamīʿu wa-shabiʿū :: Todos comeram e se fartaram. | They all ate and were satisfied. | Todos comieron y se saciaron.
@@ -788,7 +788,7 @@ O nominativo termina em u. É o caso do sujeito e, na frase sem verbo, também d
 
 ## Final a: quem recebe a ação
 
-O acusativo termina em a. É o caso do objeto: em {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) «Deus viu a luz», a luz é o que se vê. Também é o caso do que vem depois de {كَانَ}, e de muitas expressões de tempo.
+O acusativo termina em a. É o caso do objeto: em {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) «Deus viu a luz», a luz é o que se vê. Também é o caso do que se diz do sujeito depois de {كَانَ}, e de muitas expressões de tempo.
 
 ## Final i: depois de preposição
 
@@ -811,7 +811,7 @@ The nominative ends in u. It is the case of the subject and, in the verbless sen
 
 ## Ending a: what receives the action
 
-The accusative ends in a. It is the case of the object: in {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) "God saw the light", the light is what is seen. It is also the case of what follows {كَانَ}, and of many expressions of time.
+The accusative ends in a. It is the case of the object: in {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) "God saw the light", the light is what is seen. It is also the case of what is said of the subject after {كَانَ}, and of many expressions of time.
 
 ## Ending i: after a preposition
 
@@ -834,7 +834,7 @@ El nominativo termina en u. Es el caso del sujeto y, en la frase sin verbo, tamb
 
 ## Final a: lo que recibe la acción
 
-El acusativo termina en a. Es el caso del objeto: en {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) «Dios vio la luz», la luz es lo que se ve. También es el caso de lo que sigue a {كَانَ}, y de muchas expresiones de tiempo.
+El acusativo termina en a. Es el caso del objeto: en {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) «Dios vio la luz», la luz es lo que se ve. También es el caso de lo que se dice del sujeto después de {كَانَ}, y de muchas expresiones de tiempo.
 
 ## Final i: después de preposición
 

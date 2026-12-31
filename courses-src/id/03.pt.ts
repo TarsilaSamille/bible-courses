@@ -54,7 +54,7 @@ O verbo simples já serve de ordem. O sufixo {-lah} suaviza e deixa a frase mais
   exercise: { kind: 'choose', prompt: T('«Dia makan kemarin» significa:'), options: [T('ele comeu ontem'), T('ele come agora'), T('ele vai comer amanhã')], answer: 0, explanation: T('O passado vem de {kemarin}; o verbo {makan} não muda.') },
   exercises: [
     { kind: 'fill', prompt: T('Complete com «dever»: «Kamu ___ pergi» («você tem de ir»).'), answer: 'harus', hint: T('Vem antes do verbo principal.'), explanation: T('{harus} vem direto antes de {pergi}, sem outra palavra.') },
-    { kind: 'choose', prompt: T('O que {-lah} faz em {Tenanglah!}?'), options: [T('reforça a ordem'), T('marca o passado'), T('nega o verbo')], answer: 0, explanation: T('{-lah} dá peso e solenidade à ordem. Ele nunca indica passado.') },
+    { kind: 'choose', prompt: T('O que {-lah} faz em {Tenanglah!}?'), options: [T('torna a ordem mais solene'), T('marca o passado'), T('nega o verbo')], answer: 0, explanation: T('{-lah} suaviza a ordem e a deixa mais solene. Não indica passado.') },
     { kind: 'match', prompt: T('Ligue o verbo ao sentido.'), pairs: [{ a: 'datang', b: T('vir') }, { a: 'pergi', b: T('ir') }, { a: 'duduk', b: T('sentar-se') }, { a: 'tahu', b: T('saber') }], answer: [0, 1, 2, 3], explanation: T('{datang} e {pergi} são opostos: um chega, o outro sai.') },
   ],
 };

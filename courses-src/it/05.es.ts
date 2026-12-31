@@ -44,7 +44,7 @@ La Biblia usa también el {passato remoto}, de una sola palabra: {disse} «dijo�
     { label: T('Partire'), text: T('«Partí» es {sono partito}, con {essere}, porque es un verbo de ir, como {andare}.') },
   ],
   examples: [
-    { text: 'È venuto in casa sua e i suoi non l’hanno ricevuto', gloss: T('Vino a lo suyo, y los suyos no lo recibieron.') },
+    { text: 'È venuto in casa sua e i suoi non l’hanno ricevuto', gloss: T('Vino a su casa, y los suyos no lo recibieron.') },
     { text: 'Perché mi hai visto, tu hai creduto', gloss: T('Porque me has visto, has creído.') },
     { text: 'E la Parola è diventata carne', gloss: T('Y la Palabra se hizo carne.') },
   ],

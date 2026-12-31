@@ -70,7 +70,7 @@ v 분: minuto | minute | minuto
 v 월: mês (em datas) | month (in dates) | mes (en fechas)
 v 년: ano (em datas) | year (in dates) | año (en fechas)
 v 살: anos de idade | years of age | años de edad
-r Contar com {개}, {명}, {권}, {마리}, {살}: série nativa. | Counting with {개}, {명}, {권}, {마리}, {살}: native set. | Contar con {개}, {명}, {권}, {마리}, {살}: serie nativa.
+r Contar com {개}, {명}, {권}, {마리}, {살}: série nativa. Antes delas, {스물} «vinte» vira {스무}: {스무 살} «vinte anos». | Counting with {개}, {명}, {권}, {마리}, {살}: native set. Before them {스물} "twenty" becomes {스무}: {스무 살} "twenty years old". | Contar con {개}, {명}, {권}, {마리}, {살}: serie nativa. Ante ellos, {스물} «veinte» pasa a {스무}: {스무 살} «veinte años».
 r Datas, dinheiro e minutos: série chinesa. | Dates, money and minutes: Chinese set. | Fechas, dinero y minutos: serie china.
 r Hora nativa + {시}, minuto chinês + {분}. | Native hour + {시}, Chinese minute + {분}. | Hora nativa + {시}, minuto chino + {분}.
 n Dois meses fora do padrão | Two irregular months | Dos meses irregulares :: Junho é {유월} (yuwol), e não {육} (yuk) + {월} (wol); outubro é {시월} (siwol), e não {십} (sip) + {월} (wol). Os outros meses são regulares: {일월} (irwol) «janeiro», {삼월} (samwol) «março». | June is {유월} (yuwol), not {육} (yuk) + {월} (wol); October is {시월} (siwol), not {십} (sip) + {월} (wol). The other months are regular: {일월} (irwol) "January", {삼월} (samwol) "March". | Junio es {유월} (yuwol), no {육} (yuk) + {월} (wol); octubre es {시월} (siwol), no {십} (sip) + {월} (wol). Los otros meses son regulares: {일월} (irwol) «enero», {삼월} (samwol) «marzo».
@@ -425,7 +425,7 @@ Ante {ㄴ} (n) o {ㅁ} (m), el sonido final k pasa a ng, t pasa a n y p pasa a m
 
 ## Ante i
 
-{ㄷ} (d) y {ㅌ} (t) ante {이} (i) suenan «j» del inglés y «ch»: {같이} (gachi) «juntos».
+{ㄷ} (d) y {ㅌ} (t) ante {이} (i) suenan como la «j» inglesa y la «ch»: {같이} (gachi) «juntos».
 >
 v 능력: poder | power | poder
 v 같다: ser igual | to be the same | ser igual

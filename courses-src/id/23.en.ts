@@ -18,7 +18,7 @@ export default {
 
 ## Although
 
-{walaupun}, {meskipun} and {sekalipun} mean "although, even though". The second part often has {tetapi} or nothing.
+{walaupun}, {meskipun} and {sekalipun} mean "although, even though". In current standard usage the second part has no {tetapi}, though you will still hear it in speech and find it in the Bible.
 
 ## Time
 
@@ -55,7 +55,7 @@ export default {
   ],
   exercise: { kind: 'choose', prompt: T('"Not the body but the spirit": "Bukan tubuh, ___ roh".'), options: [T('karena'), T('supaya'), T('melainkan')], answer: 2, explanation: T('The second part corrects the denial in the first, and that is {melainkan}.') },
   exercises: [
-    { kind: 'fill', prompt: T('Fill in: "Dia menangis ___ sahabatnya mati" ("he wept because his friend died").'), answer: 'karena', hint: T('Cause; it begins with k (not sebab).'), explanation: T('{karena} gives the reason.') },
+    { kind: 'fill', prompt: T('Fill in: "Dia menangis ___ sahabatnya meninggal" ("he wept because his friend died").'), answer: 'karena', hint: T('Cause; it begins with k (not sebab).'), explanation: T('{karena} gives the reason.') },
     { kind: 'choose', prompt: T('{sebelum makan} means:'), options: [T('after eating'), T('until eating'), T('before eating')], answer: 2, explanation: T('{sebelum} contains {belum} "not yet": when it has not happened yet.') },
     { kind: 'match', prompt: T('Match the word with its meaning.'), pairs: [{ a: 'walaupun', b: T('although') }, { a: 'jika', b: T('if') }, { a: 'ketika', b: T('when') }, { a: 'atau', b: T('or') }], answer: [0, 1, 2, 3], explanation: T('{jika} is about condition; {ketika}, about time.') },
   ],

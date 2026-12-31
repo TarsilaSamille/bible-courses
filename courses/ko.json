@@ -575,7 +575,7 @@
         {
           "n": "3",
           "text": {
-            "pt": "Antes de partícula ou terminação com vogal, a consoante final passa para a sílaba seguinte; só {ㅇ} (ng) fica onde está.",
+            "pt": "Antes de partícula ou terminação com vogal, a consoante final passa para a sílaba seguinte; {ㅇ} (ng) fica onde está.",
             "en": "Before a particle or ending with a vowel, the final consonant moves to the next syllable; {ㅇ} (ng) stays where it is.",
             "es": "Ante partícula o terminación con vocal, la consonante final pasa a la sílaba siguiente; {ㅇ} (ng) se queda donde está."
           }
@@ -885,7 +885,7 @@
         "JHN.8.12"
       ],
       "body": {
-        "pt": "Em coreano, uma sílaba colada no fim do nome mostra o papel dele na frase. Essa sílaba se chama partícula.\n\n## Três papéis\n\n{은/는} (eun/neun) marca o tema, aquilo de que se fala. {이/가} (i/ga) marca o sujeito, quem faz ou quem existe. {을/를} (eul/reul) marca o objeto, aquilo que recebe a ação.\n\n## Por que duas formas\n\nA escolha depende só do som final do nome. Depois de consoante: {은}, {이}, {을}. Depois de vogal: {는}, {가}, {를}. Assim, {물이 있어요} (muri isseoyo) «há água», mas {나무가 있어요} (namuga isseoyo) «há uma árvore». O sentido da partícula é o mesmo.\n\n## Tudo junto\n\nA partícula se escreve colada ao nome. {저는 책을 읽어요} (jeoneun chaegeul ilgeoyo) «eu leio um livro» tem duas: {저는} é o tema e {책을} é o objeto.\n\n## Sem artigo e sem gênero\n\nO coreano não tem «o» nem «um», e os nomes não são masculinos nem femininos. {책} (chaek) pode ser «um livro», «o livro» ou até «livros». O contexto decide.",
+        "pt": "Em coreano, uma sílaba colada no fim do nome mostra o papel dele na frase. Essa sílaba se chama partícula.\n\n## Três papéis\n\n{은/는} (eun/neun) marca o tema, aquilo de que se fala. {이/가} (i/ga) marca o sujeito, quem faz ou o que existe. {을/를} (eul/reul) marca o objeto, aquilo que recebe a ação.\n\n## Por que duas formas\n\nA escolha depende só do som final do nome. Depois de consoante: {은}, {이}, {을}. Depois de vogal: {는}, {가}, {를}. Assim, {물이 있어요} (muri isseoyo) «há água», mas {나무가 있어요} (namuga isseoyo) «há uma árvore». O sentido da partícula é o mesmo.\n\n## Tudo junto\n\nA partícula se escreve colada ao nome. {저는 책을 읽어요} (jeoneun chaegeul ilgeoyo) «eu leio um livro» tem duas: {저는} é o tema e {책을} é o objeto.\n\n## Sem artigo e sem gênero\n\nO coreano não tem «o» nem «um», e os nomes não são masculinos nem femininos. {책} (chaek) pode ser «um livro», «o livro» ou até «livros». O contexto decide.",
         "en": "In Korean, a syllable attached to the end of the noun shows its role in the sentence. That syllable is called a particle.\n\n## Three roles\n\n{은/는} (eun/neun) marks the topic, what we are talking about. {이/가} (i/ga) marks the subject, who acts or what exists. {을/를} (eul/reul) marks the object, what receives the action.\n\n## Why two forms\n\nThe choice depends only on the last sound of the noun. After a consonant: {은}, {이}, {을}. After a vowel: {는}, {가}, {를}. So {물이 있어요} (muri isseoyo) \"there is water\", but {나무가 있어요} (namuga isseoyo) \"there is a tree\". The meaning of the particle is the same.\n\n## All together\n\nThe particle is written attached to the noun. {저는 책을 읽어요} (jeoneun chaegeul ilgeoyo) \"I read a book\" has two: {저는} is the topic and {책을} is the object.\n\n## No article and no gender\n\nKorean has no \"the\" and no \"a\", and nouns are neither masculine nor feminine. {책} (chaek) can be \"a book\", \"the book\" or even \"books\". The context decides.",
         "es": "En coreano, una sílaba pegada al final del nombre muestra su papel en la frase. Esa sílaba se llama partícula.\n\n## Tres papeles\n\n{은/는} (eun/neun) marca el tema, aquello de lo que se habla. {이/가} (i/ga) marca el sujeto, quien actúa o lo que existe. {을/를} (eul/reul) marca el objeto, lo que recibe la acción.\n\n## Por qué dos formas\n\nLa elección depende solo del sonido final del nombre. Tras consonante: {은}, {이}, {을}. Tras vocal: {는}, {가}, {를}. Así, {물이 있어요} (muri isseoyo) «hay agua», pero {나무가 있어요} (namuga isseoyo) «hay un árbol». El sentido de la partícula es el mismo.\n\n## Todo junto\n\nLa partícula se escribe pegada al nombre. {저는 책을 읽어요} (jeoneun chaegeul ilgeoyo) «yo leo un libro» tiene dos: {저는} es el tema y {책을} es el objeto.\n\n## Sin artículo y sin género\n\nEl coreano no tiene «el» ni «un», y los nombres no son masculinos ni femeninos. {책} (chaek) puede ser «un libro», «el libro» o incluso «libros». El contexto decide."
       },
@@ -2760,7 +2760,7 @@
       ],
       "body": {
         "pt": "O tempo entra entre o radical e o final. O final de tom continua o mesmo.\n\n## O passado\n\nJunte {-았-} (-at-) ou {-었-} (-eot-) ao radical, com a mesma escolha de vogal do presente: {앉다} (anda) dá {앉았어요} (anjasseoyo) «sentou-se», {먹다} (meokda) dá {먹었어요} (meogeosseoyo) «comeu». Quando há vogais que se juntam: {가다} (gada) dá {갔어요} (gasseoyo), {오다} (oda) dá {왔어요} (wasseoyo). {하다} (hada) dá {했어요} (haesseoyo). Depois da marca de passado vem sempre {-어요}, nunca {-아요}.\n\n## O futuro\n\nO futuro comum junta {-ㄹ 거예요} (-l geoyeyo) depois de vogal e {-을 거예요} (-eul geoyeyo) depois de consoante: {갈 거예요} (gal geoyeyo) «vou ir», {먹을 거예요} (meogeul geoyeyo) «vou comer».\n\n## A ação em curso\n\n{-고 있어요} (-go isseoyo) mostra o que está acontecendo: {읽고 있어요} (ilgo isseoyo) «estou lendo». O presente simples também pode ter esse sentido.\n\n## Tom formal\n\nBasta trocar o final: {갔습니다} (gatseumnida), {갈 겁니다} (gal geomnida), {읽고 있습니다} (ilgo itseumnida).",
-        "en": "Tense goes between the stem and the ending. The ending that shows the tone stays the same.\n\n## The past\n\nAdd {-았-} (-at-) or {-었-} (-eot-) to the stem, with the same choice of vowel as in the present: {앉다} (anda) gives {앉았어요} (anjasseoyo) \"sat down\", {먹다} (meokda) gives {먹었어요} (meogeosseoyo) \"ate\". When vowels merge: {가다} (gada) gives {갔어요} (gasseoyo), {오다} (oda) gives {왔어요} (wasseoyo). {하다} (hada) gives {했어요} (haesseoyo). After the past marker comes always {-어요}, never {-아요}.\n\n## The future\n\nThe common future adds {-ㄹ 거예요} (-l geoyeyo) after a vowel and {-을 거예요} (-eul geoyeyo) after a consonant: {갈 거예요} (gal geoyeyo) \"will go\", {먹을 거예요} (meogeul geoyeyo) \"will eat\".\n\n## Ongoing action\n\n{-고 있어요} (-go isseoyo) shows what is happening now: {읽고 있어요} (ilgo isseoyo) \"I am reading\". The simple present can also have this meaning.\n\n## Formal tone\n\nJust change the ending: {갔습니다} (gatseumnida), {갈 겁니다} (gal geomnida), {읽고 있습니다} (ilgo itseumnida).",
+        "en": "Tense goes between the stem and the ending. The ending that shows the tone stays the same.\n\n## The past\n\nAdd {-았-} (-at-) or {-었-} (-eot-) to the stem, with the same choice of vowel as in the present: {앉다} (anda) gives {앉았어요} (anjasseoyo) \"sat down\", {먹다} (meokda) gives {먹었어요} (meogeosseoyo) \"ate\". When vowels merge: {가다} (gada) gives {갔어요} (gasseoyo), {오다} (oda) gives {왔어요} (wasseoyo). {하다} (hada) gives {했어요} (haesseoyo). The past marker is always followed by {-어요}, never {-아요}.\n\n## The future\n\nThe common future adds {-ㄹ 거예요} (-l geoyeyo) after a vowel and {-을 거예요} (-eul geoyeyo) after a consonant: {갈 거예요} (gal geoyeyo) \"will go\", {먹을 거예요} (meogeul geoyeyo) \"will eat\".\n\n## Ongoing action\n\n{-고 있어요} (-go isseoyo) shows what is happening now: {읽고 있어요} (ilgo isseoyo) \"I am reading\". The simple present can also have this meaning.\n\n## Formal tone\n\nJust change the ending: {갔습니다} (gatseumnida), {갈 겁니다} (gal geomnida), {읽고 있습니다} (ilgo itseumnida).",
         "es": "El tiempo entra entre la raíz y el final. El final de tono sigue igual.\n\n## El pasado\n\nAñade {-았-} (-at-) o {-었-} (-eot-) a la raíz, con la misma elección de vocal del presente: {앉다} (anda) da {앉았어요} (anjasseoyo) «se sentó», {먹다} (meokda) da {먹었어요} (meogeosseoyo) «comió». Cuando hay vocales que se unen: {가다} (gada) da {갔어요} (gasseoyo), {오다} (oda) da {왔어요} (wasseoyo). {하다} (hada) da {했어요} (haesseoyo). Tras la marca de pasado viene siempre {-어요}, nunca {-아요}.\n\n## El futuro\n\nEl futuro común añade {-ㄹ 거예요} (-l geoyeyo) tras vocal y {-을 거예요} (-eul geoyeyo) tras consonante: {갈 거예요} (gal geoyeyo) «voy a ir», {먹을 거예요} (meogeul geoyeyo) «voy a comer».\n\n## La acción en curso\n\n{-고 있어요} (-go isseoyo) muestra lo que está pasando: {읽고 있어요} (ilgo isseoyo) «estoy leyendo». El presente simple también puede tener ese sentido.\n\n## Tono formal\n\nBasta cambiar el final: {갔습니다} (gatseumnida), {갈 겁니다} (gal geomnida), {읽고 있습니다} (ilgo itseumnida)."
       },
       "vocab": [
@@ -3485,7 +3485,7 @@
         {
           "kind": "match",
           "prompt": {
-            "pt": "Ligue a palavra ao seu lugar na frase {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo).",
+            "pt": "Ligue a palavra ao seu papel na frase {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo).",
             "en": "Match the word with its role in the sentence {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo).",
             "es": "Une la palabra con su papel en la frase {저는 집에서 책을 읽어요} (jeoneun jibeseo chaegeul ilgeoyo)."
           },
@@ -3957,7 +3957,7 @@
         "JHN.14.6"
       ],
       "body": {
-        "pt": "O coreano separa «não quero, não faço» de «não consigo», e tem uma forma própria para proibir.\n\n## O não simples\n\n{안} (an) vem logo antes do verbo: {안 가요} (an gayo) «não vou». Nos verbos de nome + {하다} (hada), ele entra no meio: {공부 안 해요} (gongbu an haeyo) «não estudo».\n\n## Não conseguir\n\n{못} (mot) também vem antes do verbo e diz que não é possível: {못 가요} (mot gayo) «não posso ir».\n\n## A forma longa\n\n{-지 않다} (-ji anta) tem o mesmo sentido de {안}, num tom mais de escrita: {가지 않아요} (gaji anayo) «não vou». Com {못}, a forma longa é {-지 못하다} (-ji motada): {가지 못해요} (gaji motaeyo) «não posso ir».\n\n## Não existir, não ser\n\nO contrário de {있다} (itda) é {없다} (eopda): {물이 없어요} (muri eopseoyo) «não há água». O contrário de {이다} (ida) é {아니다} (anida): {책이 아니에요} (chaegi anieyo) «não é um livro».\n\n## Proibir\n\n{-지 마세요} (-ji maseyo) pede que não se faça: {가지 마세요} (gaji maseyo) «não vá, por favor».",
+        "pt": "O coreano separa «não faço» de «não consigo», e tem uma forma própria para proibir.\n\n## O não simples\n\n{안} (an) vem logo antes do verbo: {안 가요} (an gayo) «não vou». Nos verbos de nome + {하다} (hada), ele entra no meio: {공부 안 해요} (gongbu an haeyo) «não estudo».\n\n## Não conseguir\n\n{못} (mot) também vem antes do verbo e diz que não é possível: {못 가요} (mot gayo) «não posso ir».\n\n## A forma longa\n\n{-지 않다} (-ji anta) tem o mesmo sentido de {안}, num tom mais de escrita: {가지 않아요} (gaji anayo) «não vou». Com {못}, a forma longa é {-지 못하다} (-ji motada): {가지 못해요} (gaji motaeyo) «não posso ir».\n\n## Não existir, não ser\n\nO contrário de {있다} (itda) é {없다} (eopda): {물이 없어요} (muri eopseoyo) «não há água». O contrário de {이다} (ida) é {아니다} (anida): {책이 아니에요} (chaegi anieyo) «não é um livro».\n\n## Proibir\n\n{-지 마세요} (-ji maseyo) pede que não se faça: {가지 마세요} (gaji maseyo) «não vá, por favor».",
         "en": "Korean separates \"I don't\" from \"I can't\", and it has a form of its own for forbidding.\n\n## The simple no\n\n{안} (an) comes right before the verb: {안 가요} (an gayo) \"I am not going\". In verbs made of noun + {하다} (hada) it goes in the middle: {공부 안 해요} (gongbu an haeyo) \"I do not study\".\n\n## Not being able\n\n{못} (mot) also comes before the verb and says that something is not possible: {못 가요} (mot gayo) \"I cannot go\".\n\n## The long form\n\n{-지 않다} (-ji anta) has the same meaning as {안}, in a more written tone: {가지 않아요} (gaji anayo) \"I am not going\". With {못}, the long form is {-지 못하다} (-ji motada): {가지 못해요} (gaji motaeyo) \"I cannot go\".\n\n## Not existing, not being\n\nThe opposite of {있다} (itda) is {없다} (eopda): {물이 없어요} (muri eopseoyo) \"there is no water\". The opposite of {이다} (ida) is {아니다} (anida): {책이 아니에요} (chaegi anieyo) \"it is not a book\".\n\n## Forbidding\n\n{-지 마세요} (-ji maseyo) asks someone not to do something: {가지 마세요} (gaji maseyo) \"please do not go\".",
         "es": "El coreano separa «no lo hago» de «no puedo», y tiene una forma propia para prohibir.\n\n## El no simple\n\n{안} (an) va justo antes del verbo: {안 가요} (an gayo) «no voy». En los verbos de nombre + {하다} (hada) entra en medio: {공부 안 해요} (gongbu an haeyo) «no estudio».\n\n## No poder\n\n{못} (mot) también va antes del verbo y dice que algo no es posible: {못 가요} (mot gayo) «no puedo ir».\n\n## La forma larga\n\n{-지 않다} (-ji anta) tiene el mismo sentido que {안}, en un tono más de escritura: {가지 않아요} (gaji anayo) «no voy». Con {못}, la forma larga es {-지 못하다} (-ji motada): {가지 못해요} (gaji motaeyo) «no puedo ir».\n\n## No existir, no ser\n\nLo contrario de {있다} (itda) es {없다} (eopda): {물이 없어요} (muri eopseoyo) «no hay agua». Lo contrario de {이다} (ida) es {아니다} (anida): {책이 아니에요} (chaegi anieyo) «no es un libro».\n\n## Prohibir\n\n{-지 마세요} (-ji maseyo) pide que no se haga algo: {가지 마세요} (gaji maseyo) «no vaya, por favor»."
       },
@@ -4048,7 +4048,7 @@
           "n": "1",
           "text": {
             "pt": "{안} nega; {못} diz que não é possível.",
-            "en": "{안} denies; {못} says it is not possible.",
+            "en": "{안} negates; {못} says it is not possible.",
             "es": "{안} niega; {못} dice que no es posible."
           }
         },
@@ -4233,7 +4233,7 @@
         "answer": 2,
         "explanation": {
           "pt": "{못} (mot) diz que não é possível. {안 가요} (an gayo) só nega, e {가지 마세요} (gaji maseyo) proíbe.",
-          "en": "{못} (mot) says it is not possible. {안 가요} (an gayo) only denies, and {가지 마세요} (gaji maseyo) forbids.",
+          "en": "{못} (mot) says it is not possible. {안 가요} (an gayo) only negates, and {가지 마세요} (gaji maseyo) forbids.",
           "es": "{못} (mot) dice que no es posible. {안 가요} (an gayo) solo niega, y {가지 마세요} (gaji maseyo) prohíbe."
         }
       },
@@ -4337,7 +4337,7 @@
           ],
           "explanation": {
             "pt": "Cada negação tem seu uso: negar, dizer que é impossível, proibir e dizer que não é.",
-            "en": "Each negation has its use: deny, say it is impossible, forbid, and say that something is not.",
+            "en": "Each negation has its use: negate, say it is impossible, forbid, and say that something is not.",
             "es": "Cada negación tiene su uso: negar, decir que es imposible, prohibir y decir que algo no es."
           }
         }
@@ -4845,9 +4845,9 @@
         {
           "n": "1",
           "text": {
-            "pt": "Contar com {개}, {명}, {권}, {마리}, {살}: série nativa.",
-            "en": "Counting with {개}, {명}, {권}, {마리}, {살}: native set.",
-            "es": "Contar con {개}, {명}, {권}, {마리}, {살}: serie nativa."
+            "pt": "Contar com {개}, {명}, {권}, {마리}, {살}: série nativa. Antes delas, {스물} «vinte» vira {스무}: {스무 살} «vinte anos».",
+            "en": "Counting with {개}, {명}, {권}, {마리}, {살}: native set. Before them {스물} \"twenty\" becomes {스무}: {스무 살} \"twenty years old\".",
+            "es": "Contar con {개}, {명}, {권}, {마리}, {살}: serie nativa. Ante ellos, {스물} «veinte» pasa a {스무}: {스무 살} «veinte años»."
           }
         },
         {
@@ -6338,7 +6338,7 @@
       "body": {
         "pt": "O coreano escreve cada palavra de forma estável, mas os sons vizinhos se ajustam na fala. A romanização entre parênteses mostra o som.\n\n## A consoante passa adiante\n\nAntes de partícula ou terminação com vogal, a consoante final muda de sílaba: {책이} (chaegi), {읽어요} (ilgeoyo).\n\n## Sons nasais\n\nAntes de {ㄴ} (n) ou {ㅁ} (m), o som final k vira ng, t vira n e p vira m: {먹는} (meongneun), {믿는} (minneun), {합니다} (hamnida). É por isso que {합니다} se lê com «m».\n\n## O encontro de n e l\n\n{ㄴ} (n) e {ㄹ} (l) juntos soam em geral «ll»: {진리} (jilli) «verdade». Depois de {ㅇ} (ng) ou {ㅁ} (m), {ㄹ} soa «n»: {능력} (neungnyeok) «poder».\n\n## A letra h\n\n{ㅎ} (h) junto de {ㄱ}, {ㄷ}, {ㅂ} ou {ㅈ} vira sopro: {좋다} (jota), {대답하다} (daedapada). Antes de vogal, no fim do radical, some: {좋아요} (joayo).\n\n## Antes de i\n\n{ㄷ} (d) e {ㅌ} (t) antes de {이} (i) soam «j» e «ch»: {같이} (gachi) «junto».",
         "en": "Korean spells each word in a stable way, but neighboring sounds adjust in speech. The romanization in parentheses shows the sound.\n\n## The consonant moves on\n\nBefore a particle or ending with a vowel, the final consonant changes syllable: {책이} (chaegi), {읽어요} (ilgeoyo).\n\n## Nasal sounds\n\nBefore {ㄴ} (n) or {ㅁ} (m), a final k becomes ng, t becomes n and p becomes m: {먹는} (meongneun), {믿는} (minneun), {합니다} (hamnida). That is why {합니다} is read with an \"m\".\n\n## When n and l meet\n\n{ㄴ} (n) and {ㄹ} (l) together usually sound \"ll\": {진리} (jilli) \"truth\". After {ㅇ} (ng) or {ㅁ} (m), {ㄹ} sounds \"n\": {능력} (neungnyeok) \"power\".\n\n## The letter h\n\n{ㅎ} (h) next to {ㄱ}, {ㄷ}, {ㅂ} or {ㅈ} becomes a puff of air: {좋다} (jota), {대답하다} (daedapada). Before a vowel, at the end of a stem, it disappears: {좋아요} (joayo).\n\n## Before i\n\n{ㄷ} (d) and {ㅌ} (t) before {이} (i) sound \"j\" and \"ch\": {같이} (gachi) \"together\".",
-        "es": "El coreano escribe cada palabra de forma estable, pero los sonidos vecinos se ajustan en el habla. La romanización entre paréntesis muestra el sonido.\n\n## La consonante pasa adelante\n\nAnte partícula o terminación con vocal, la consonante final cambia de sílaba: {책이} (chaegi), {읽어요} (ilgeoyo).\n\n## Sonidos nasales\n\nAnte {ㄴ} (n) o {ㅁ} (m), el sonido final k pasa a ng, t pasa a n y p pasa a m: {먹는} (meongneun), {믿는} (minneun), {합니다} (hamnida). Por eso {합니다} se lee con «m».\n\n## El encuentro de n y l\n\n{ㄴ} (n) y {ㄹ} (l) juntas suenan en general como dos «l» seguidas: {진리} (jilli) «verdad». Tras {ㅇ} (ng) o {ㅁ} (m), {ㄹ} suena «n»: {능력} (neungnyeok) «poder».\n\n## La letra h\n\n{ㅎ} (h) junto a {ㄱ}, {ㄷ}, {ㅂ} o {ㅈ} se vuelve soplo: {좋다} (jota), {대답하다} (daedapada). Ante vocal, al final de la raíz, desaparece: {좋아요} (joayo).\n\n## Ante i\n\n{ㄷ} (d) y {ㅌ} (t) ante {이} (i) suenan «j» del inglés y «ch»: {같이} (gachi) «juntos»."
+        "es": "El coreano escribe cada palabra de forma estable, pero los sonidos vecinos se ajustan en el habla. La romanización entre paréntesis muestra el sonido.\n\n## La consonante pasa adelante\n\nAnte partícula o terminación con vocal, la consonante final cambia de sílaba: {책이} (chaegi), {읽어요} (ilgeoyo).\n\n## Sonidos nasales\n\nAnte {ㄴ} (n) o {ㅁ} (m), el sonido final k pasa a ng, t pasa a n y p pasa a m: {먹는} (meongneun), {믿는} (minneun), {합니다} (hamnida). Por eso {합니다} se lee con «m».\n\n## El encuentro de n y l\n\n{ㄴ} (n) y {ㄹ} (l) juntas suenan en general como dos «l» seguidas: {진리} (jilli) «verdad». Tras {ㅇ} (ng) o {ㅁ} (m), {ㄹ} suena «n»: {능력} (neungnyeok) «poder».\n\n## La letra h\n\n{ㅎ} (h) junto a {ㄱ}, {ㄷ}, {ㅂ} o {ㅈ} se vuelve soplo: {좋다} (jota), {대답하다} (daedapada). Ante vocal, al final de la raíz, desaparece: {좋아요} (joayo).\n\n## Ante i\n\n{ㄷ} (d) y {ㅌ} (t) ante {이} (i) suenan como la «j» inglesa y la «ch»: {같이} (gachi) «juntos»."
       },
       "vocab": [
         {
@@ -10649,7 +10649,7 @@
               "b": {
                 "pt": "ouve do amigo",
                 "en": "hears from a friend",
-                "es": "oye del amigo"
+                "es": "lo oye del amigo"
               }
             }
           ],
@@ -10690,7 +10690,7 @@
         "MAT.4.4"
       ],
       "body": {
-        "pt": "Estas partículas mostram por onde, com quê, desde onde e até onde.\n\n## A forma de ro\n\nDepois de vogal e de {ㄹ} (l) usa-se {로} (ro); depois das outras consoantes, {으로} (euro): {학교로} (hakgyoro), {길로} (gillo), {집으로} (jibeuro).\n\n## Direção e caminho\n\n{집으로 가요} (jibeuro gayo) «vou em direção à casa». É parecido com {집에 가요} (jibe gayo), mas destaca o rumo. No Salmo 23.3, {의의 길로} (uiui gillo) é «pelo caminho da justiça».\n\n## Meio e matéria\n\n{로} mostra também com que se faz algo: {한국어로 말해요} (hangugeoro malhaeyo) «falo em coreano», {버스로 가요} (beoseuro gayo) «vou de ônibus».\n\n## Desde e até\n\n{부터} (buteo) marca o começo e {까지} (kkaji) marca o fim: {아침부터 밤까지} (achimbuteo bamkkaji) «da manhã até a noite». As duas também andam sozinhas: {내일까지} (naeilkkaji) «até amanhã». Quando se trata de dois lugares, o ponto de partida costuma levar {에서} (eseo): {집에서 학교까지} (jibeseo hakgyokkaji) «de casa até a escola».",
+        "pt": "Estas partículas mostram por onde, com quê, desde onde e até onde.\n\n## A forma de ro\n\nDepois de vogal e de {ㄹ} (l) usa-se {로} (ro); depois das outras consoantes, {으로} (euro): {학교로} (hakgyoro), {길로} (gillo), {집으로} (jibeuro).\n\n## Direção e caminho\n\n{집으로 가요} (jibeuro gayo) «vou em direção a casa». É parecido com {집에 가요} (jibe gayo), mas destaca o rumo. No Salmo 23.3, {의의 길로} (uiui gillo) é «pelo caminho da justiça».\n\n## Meio e matéria\n\n{로} mostra também com que se faz algo: {한국어로 말해요} (hangugeoro malhaeyo) «falo em coreano», {버스로 가요} (beoseuro gayo) «vou de ônibus».\n\n## Desde e até\n\n{부터} (buteo) marca o começo e {까지} (kkaji) marca o fim: {아침부터 밤까지} (achimbuteo bamkkaji) «da manhã até a noite». As duas também andam sozinhas: {내일까지} (naeilkkaji) «até amanhã». Quando se trata de dois lugares, o ponto de partida costuma levar {에서} (eseo): {집에서 학교까지} (jibeseo hakgyokkaji) «de casa até a escola».",
         "en": "These particles show along which way, with what, from where and up to where.\n\n## The form of ro\n\nAfter a vowel and after {ㄹ} (l) use {로} (ro); after the other consonants, {으로} (euro): {학교로} (hakgyoro), {길로} (gillo), {집으로} (jibeuro).\n\n## Direction and way\n\n{집으로 가요} (jibeuro gayo) \"I am heading home\". It is close to {집에 가요} (jibe gayo), but stresses the direction. In Psalm 23:3, {의의 길로} (uiui gillo) is \"along the path of righteousness\".\n\n## Means and material\n\n{로} also shows what something is done with: {한국어로 말해요} (hangugeoro malhaeyo) \"I speak in Korean\", {버스로 가요} (beoseuro gayo) \"I go by bus\".\n\n## From and until\n\n{부터} (buteo) marks the start and {까지} (kkaji) marks the end: {아침부터 밤까지} (achimbuteo bamkkaji) \"from morning until night\". Each can also be used alone: {내일까지} (naeilkkaji) \"until tomorrow\". Between two places, the starting point usually takes {에서} (eseo): {집에서 학교까지} (jibeseo hakgyokkaji) \"from home to school\".",
         "es": "Estas partículas muestran por dónde, con qué, desde dónde y hasta dónde.\n\n## La forma de ro\n\nTras vocal y tras {ㄹ} (l) se usa {로} (ro); tras las otras consonantes, {으로} (euro): {학교로} (hakgyoro), {길로} (gillo), {집으로} (jibeuro).\n\n## Dirección y camino\n\n{집으로 가요} (jibeuro gayo) «voy hacia casa». Se parece a {집에 가요} (jibe gayo), pero destaca el rumbo. En el Salmo 23.3, {의의 길로} (uiui gillo) es «por el camino de la justicia».\n\n## Medio y materia\n\n{로} muestra también con qué se hace algo: {한국어로 말해요} (hangugeoro malhaeyo) «hablo en coreano», {버스로 가요} (beoseuro gayo) «voy en autobús».\n\n## Desde y hasta\n\n{부터} (buteo) marca el comienzo y {까지} (kkaji) marca el final: {아침부터 밤까지} (achimbuteo bamkkaji) «de la mañana a la noche». Las dos también van solas: {내일까지} (naeilkkaji) «hasta mañana». Cuando se trata de dos lugares, el punto de partida suele llevar {에서} (eseo): {집에서 학교까지} (jibeseo hakgyokkaji) «de casa a la escuela»."
       },
@@ -11044,7 +11044,7 @@
             {
               "a": "집으로",
               "b": {
-                "pt": "em direção à casa",
+                "pt": "em direção a casa",
                 "en": "toward home",
                 "es": "hacia casa"
               }
@@ -12359,5 +12359,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gefa49f3a"
+  "contentVersion": "1.0.0+g32f3f626"
 }

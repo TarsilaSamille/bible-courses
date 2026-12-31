@@ -55,7 +55,7 @@ English "better" serves both cases. In French, {meilleur} goes with a noun and {
   ],
   exercise: { kind: 'choose', prompt: T('Fill in: "Ce livre est ___" ("this book is better").'), options: [T('meilleur'), T('plus bon'), T('meilleure')], answer: 0, explanation: T('{livre} is a masculine noun: the comparative of {bon} is {meilleur}.') },
   exercises: [
-    { kind: 'fill', prompt: T('Fill in: "Il est ___ sage que moi" ("he is less wise than I am").'), answer: 'moins', hint: T('The opposite of {plus}.'), explanation: T('{moins} … {que} puts the first person below the second.') },
+    { kind: 'fill', prompt: T('Fill in: "Il est ___ sage que moi" ("he is less wise than I am").'), answer: 'moins', hint: T('The opposite of {plus}.'), explanation: T('{moins} … {que} puts the one named before it below the one named after it.') },
     { kind: 'choose', prompt: T('"She sings better" is:'), options: [T('Elle chante mieux'), T('Elle chante meilleure'), T('Elle chante plus bien')], answer: 0, explanation: T('With a verb, "better" is {mieux}, which does not change.') },
     { kind: 'match', prompt: T('Match the French with its meaning.'), pairs: [{ a: 'plus grand que toi', b: T('bigger than you') }, { a: 'moins grand que toi', b: T('less big than you') }, { a: 'aussi grand que toi', b: T('as big as you') }, { a: 'le plus grand de tous', b: T('the biggest of all') }], answer: [0, 1, 2, 3], explanation: T('Only the superlative takes the article and {de}.') },
   ],

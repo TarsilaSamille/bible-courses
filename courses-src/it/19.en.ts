@@ -45,7 +45,7 @@ With {Dio}, with names of cities and in many set phrases: {a casa}, {in terra}.`
   examples: [
     { text: 'Un uomo aveva due figli', gloss: T('A man had two sons.') },
     { text: 'se il figlio gli chiede un pane, gli dia una pietra', gloss: T('if his son asks him for a loaf, will give him a stone') },
-    { text: 'Compro del pane e dei pesci.', gloss: T('I buy some bread and some fish.') },
+    { text: 'Compro del pane e dei libri.', gloss: T('I buy some bread and some books.') },
   ],
   tables: [
     { caption: T('The indefinite article'), head: [T('Form'), T('When'), T('Example')], rows: [['un', T('masculine'), 'un libro, un uomo'], ['uno', T('masculine, s + consonant or z'), 'uno specchio'], ['una', T('feminine'), 'una casa'], ['un’', T('feminine, vowel'), 'un’amica']] },

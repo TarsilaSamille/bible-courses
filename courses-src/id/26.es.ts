@@ -43,7 +43,7 @@ export default {
     { label: T('Jadilah'), text: T('La misma palabra {jadilah} es «sea, haya» en Génesis y «hágase» en el Padrenuestro.') },
   ],
   examples: [
-    { text: 'Bumi belum berbentuk dan kosong', gloss: T('La tierra estaba desordenada y vacía.') },
+    { text: 'Bumi belum berbentuk dan kosong', gloss: T('La tierra todavía estaba sin forma y vacía.') },
     { text: 'Lalu terang itu jadi.', gloss: T('Y hubo luz.') },
     { text: 'Dan Allah menamai terang itu siang', gloss: T('Llamó Dios a la luz día.') },
   ],

@@ -22,7 +22,7 @@ To present a new fact, the verb often comes before the subject: {Пришёл о
 
 ## Out of the usual place
 
-Putting the object at the beginning can give it relief: {Бога не видел никто никогда}. {Бога} opens the sentence as its topic, and the weight falls on {никто никогда} "no one, ever". To find the subject, look for the nominative, not for the first word.`),
+Putting the object at the beginning can make it stand out: {Бога не видел никто никогда}. {Бога} opens the sentence as its topic, and the weight falls on {никто никогда} "no one, ever". To find the subject, look for the nominative, not for the first word.`),
   vocab: [
     V('стол', 'стол', 'table'),
     V('начало', 'начало', 'beginning'),

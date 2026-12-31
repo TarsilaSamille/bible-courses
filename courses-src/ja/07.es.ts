@@ -51,7 +51,7 @@ Son dos verbos. {ある} (aru) sirve para cosas; {いる} (iru), para personas y
   tables: [
     { caption: T('Verbos con su partícula'), head: [T('Frase'), T('Lectura'), T('Sentido')], rows: [['水がある', 'mizu ga aru', T('hay agua')], ['人がいる', 'hito ga iru', T('hay una persona')], ['町に来る', 'machi ni kuru', T('venir a la ciudad')], ['光を見る', 'hikari o miru', T('ver la luz')], ['神を知る', 'Kami o shiru', T('conocer a Dios')]] },
   ],
-  exercise: { kind: 'choose', prompt: T('¿Cómo se dice «hay un niño»?'), options: [T('子供がある (kodomo ga aru)'), T('子供がいる (kodomo ga iru)'), T('子供をいる (kodomo o iru)')], answer: 1, explanation: T('Con personas se usa {いる} (iru), y quien existe lleva {が} (ga).') },
+  exercise: { kind: 'choose', prompt: T('En el japonés de hoy, ¿cómo se dice «hay un niño»?'), options: [T('子供がある (kodomo ga aru)'), T('子供がいる (kodomo ga iru)'), T('子供をいる (kodomo o iru)')], answer: 1, explanation: T('Con personas se usa {いる} (iru), y quien existe lleva {が} (ga).') },
   exercises: [
     { kind: 'fill', prompt: T('«Hay agua»: {水} (mizu) {が} (ga) ___. El verbo en dos letras de hiragana.'), answer: 'ある', hint: T('El agua es una cosa, no una persona.'), explanation: T('Para cosas el verbo es {ある} (aru); {いる} (iru) es para personas y animales.') },
     { kind: 'choose', prompt: T('¿Qué frase quiere decir «comer pan»?'), options: [T('パンに食べる (pan ni taberu)'), T('パンを食べる (pan o taberu)'), T('食べるパンを (taberu pan o)')], answer: 1, explanation: T('El pan recibe la acción, lleva {を} (o), y el verbo cierra la frase.') },

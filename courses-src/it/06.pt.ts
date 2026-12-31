@@ -36,7 +36,7 @@ export default {
     { n: '3', text: T('O pronome segue o gênero da palavra: {la Parola}, {lei}.') },
   ],
   notes: [
-    { label: T('Ogni'), text: T('{ogni} vem sempre com o singular: {ogni cosa}, {ogni giorno}, {ogni uomo}.') },
+    { label: T('Ogni'), text: T('{ogni} vem com o nome no singular: {ogni cosa}, {ogni giorno}, {ogni uomo}.') },
   ],
   examples: [
     { text: 'Nel principio era la Parola', gloss: T('No princípio era a Palavra.') },

@@ -18,7 +18,7 @@ O presente pede a ação como processo ou hábito; o aoristo a pede como um todo
 
 ## A terceira pessoa
 
-O grego também manda em «ele»: {ἀκουέτω} (akouetō) «que ele ouça», {λυσάτω} (lysatō) «que ele solte».
+O grego também dá ordens na terceira pessoa: {ἀκουέτω} (akouetō) «que ele ouça», {λυσάτω} (lysatō) «que ele solte».
 
 ## Proibir
 

@@ -57,7 +57,7 @@ If the sentence is about the future, {quand} takes the future: {quand il viendra
   exercise: { kind: 'choose', prompt: T('"He will come" is:'), options: [T('il viendra'), T('il venira'), T('il vient')], answer: 0, explanation: T('The future root of {venir} is {viendr-}. {il vient} is present.') },
   exercises: [
     { kind: 'fill', prompt: T('Fill in: "Ils ___ libres" (être, future).'), answer: 'seront', hint: T('The root is the same as in {je serai}.'), explanation: T('Root {ser-} plus the "they" ending, {-ont}.') },
-    { kind: 'choose', prompt: T('"When he comes, I will speak" is:'), options: [T('Quand il viendra, je parlerai'), T('Quand il venait, je parlerai'), T('Quand il viendra, je parlais')], answer: 0, explanation: T('Both events are in the future, and {quand} accepts the future.') },
+    { kind: 'choose', prompt: T('"When he comes, I will speak" is:'), options: [T('Quand il viendra, je parlerai'), T('Quand il venait, je parlerai'), T('Quand il viendra, je parlais')], answer: 0, explanation: T('Both events are in the future, and here {quand} takes the future.') },
     { kind: 'match', prompt: T('Match the form with the infinitive.'), pairs: [{ a: 'aurai', b: 'avoir' }, { a: 'irai', b: 'aller' }, { a: 'ferai', b: 'faire' }, { a: 'verrai', b: 'voir' }], answer: [0, 1, 2, 3], explanation: T('The ending {-ai} is regular; what you learn is the root.') },
   ],
 };

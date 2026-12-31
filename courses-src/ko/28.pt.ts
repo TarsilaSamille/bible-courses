@@ -14,7 +14,7 @@ Depois de vogal e de {ㄹ} (l) usa-se {로} (ro); depois das outras consoantes, 
 
 ## Direção e caminho
 
-{집으로 가요} (jibeuro gayo) «vou em direção à casa». É parecido com {집에 가요} (jibe gayo), mas destaca o rumo. No Salmo 23.3, {의의 길로} (uiui gillo) é «pelo caminho da justiça».
+{집으로 가요} (jibeuro gayo) «vou em direção a casa». É parecido com {집에 가요} (jibe gayo), mas destaca o rumo. No Salmo 23.3, {의의 길로} (uiui gillo) é «pelo caminho da justiça».
 
 ## Meio e matéria
 
@@ -56,6 +56,6 @@ Depois de vogal e de {ㄹ} (l) usa-se {로} (ro); depois das outras consoantes, 
   exercises: [
     { kind: 'fill', prompt: T('Escreva «manhã» com a partícula que marca o começo: ___ 밤까지. («Da manhã até a noite.»)'), answer: '아침부터', hint: T('O nome é {아침} (achim); é uma extensão de tempo.'), explanation: T('{부터} (buteo) marca o começo e {까지} (kkaji) marca o fim.') },
     { kind: 'choose', prompt: T('Em {버스로 가요} (beoseuro gayo), o que {로} mostra?'), options: [T('o ponto final'), T('o meio de transporte'), T('o dono')], answer: 1, explanation: T('{로} com um veículo diz como se vai.') },
-    { kind: 'match', prompt: T('Ligue a expressão ao sentido.'), pairs: [{ a: '내일부터', b: T('a partir de amanhã') }, { a: '내일까지', b: T('até amanhã') }, { a: '한국어로', b: T('em coreano') }, { a: '집으로', b: T('em direção à casa') }], answer: [0, 1, 2, 3], explanation: T('{부터} (buteo) abre, {까지} (kkaji) fecha e {로} (ro) mostra meio ou rumo.') },
+    { kind: 'match', prompt: T('Ligue a expressão ao sentido.'), pairs: [{ a: '내일부터', b: T('a partir de amanhã') }, { a: '내일까지', b: T('até amanhã') }, { a: '한국어로', b: T('em coreano') }, { a: '집으로', b: T('em direção a casa') }], answer: [0, 1, 2, 3], explanation: T('{부터} (buteo) abre, {까지} (kkaji) fecha e {로} (ro) mostra meio ou rumo.') },
   ],
 };

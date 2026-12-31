@@ -45,7 +45,7 @@ Ante nombre, {muito} concuerda: {muitas casas} «muchas casas». Ante adjetivo o
     { n: '3', text: T('{muito} ante adjetivo no cambia.') },
   ],
   notes: [
-    { label: T('Mal y mau'), text: T('{mal} es lo contrario de {bem}: {falou mal} «habló mal». {mau} es lo contrario de {bom}: {um homem mau} «un hombre malo». En Brasil suenan casi igual; cambia por {bem} o {bom} para decidir.') },
+    { label: T('Mal y mau'), text: T('{mal} es lo contrario de {bem}: {falou mal} «habló mal». {mau} es lo contrario de {bom}: {um homem mau} «un hombre malo». En Brasil suelen sonar igual; cambia por {bem} o {bom} para decidir.') },
   ],
   examples: [
     { text: 'guia-me mansamente a águas tranquilas', gloss: T('Me guía mansamente a aguas tranquilas.') },

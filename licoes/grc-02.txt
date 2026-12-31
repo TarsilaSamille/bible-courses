@@ -174,7 +174,7 @@ v ἦσαν=εἰμί: eram, estavam | they were | eran, estaban
 r {ἦν} é «era, estava»; {ἔσται} é «será». | {ἦν} is "was"; {ἔσται} is "will be". | {ἦν} es «era, estaba»; {ἔσται} es «será».
 r {οἶδα} tem forma de perfeito e sentido de presente: «sei». | {οἶδα} has a perfect form and a present meaning: "I know". | {οἶδα} tiene forma de perfecto y sentido de presente: «sé».
 r Finais médios do presente: {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}. | Middle endings of the present: {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}. | Finales medios del presente: {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}.
-n Palavras que se apoiam | Words that lean | Palabras que se apoyan :: No presente, {εἰμί} se apoia na palavra anterior e muitas vezes perde o acento: {κύριός ἐστιν}. É o que se chama enclítica. A forma {εἶ} «és» não faz isso. Depois de {οὐκ}, ou quando quer dizer «existe», escreve-se {ἔστιν}. | In the present, {εἰμί} leans on the word before it and often loses its accent: {κύριός ἐστιν}. Such a word is called enclitic. The form {εἶ} "you are" does not do this. After {οὐκ}, or when it means "exists", it is written {ἔστιν}. | En presente, {εἰμί} se apoya en la palabra anterior y muchas veces pierde el acento: {κύριός ἐστιν}. Es lo que se llama enclítica. La forma {εἶ} «eres» no hace esto. Después de {οὐκ}, o cuando quiere decir «existe», se escribe {ἔστιν}.
+n Palavras que se apoiam | Words that lean | Palabras que se apoyan :: No presente, {εἰμί} se apoia na palavra anterior e muitas vezes perde o acento: {κύριός ἐστιν}. É o que se chama enclítica. A forma {εἶ} «és» não faz isso. Depois de {οὐκ}, ou quando quer dizer «existe», a forma de «ele» se escreve {ἔστιν}. | In the present, {εἰμί} leans on the word before it and often loses its accent: {κύριός ἐστιν}. Such a word is called enclitic. The form {εἶ} "you are" does not do this. After {οὐκ}, or when it means "exists", the "he" form is written {ἔστιν}. | En presente, {εἰμί} se apoya en la palabra anterior y muchas veces pierde el acento: {κύριός ἐστιν}. Es lo que se llama enclítica. La forma {εἶ} «eres» no hace esto. Después de {οὐκ}, o cuando quiere decir «existe», la forma de «él» se escribe {ἔστιν}.
 x ἐν τῷ κόσμῳ ἦν [JHN.1.10] :: en tō kosmō ēn :: Ele estava no mundo. | He was in the world. | Estaba en el mundo.
 x ἓν οἶδα, ὅτι τυφλὸς ὢν ἄρτι βλέπω [JHN.9.25] :: hen oida, hoti typhlos ōn arti blepō :: Uma coisa sei: eu era cego e agora vejo. | One thing I know: I was blind and now I see. | Una cosa sé: yo era ciego y ahora veo.
 x οἶδα ὅτι Μεσσίας ἔρχεται [JHN.4.25] :: oida hoti Messias erchetai :: Sei que vem o Messias. | I know that the Messiah is coming. | Sé que viene el Mesías.
@@ -711,7 +711,7 @@ The future active is easy to form: a {σ} between the stem and the endings of th
 
 ## What the middle voice is
 
-In the active voice the subject acts. In the middle the subject acts and is involved in the action: on, for or in the interest of oneself. The endings are {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}. The future middle is {λύσομαι}.
+In the active voice the subject acts. In the middle the subject acts and is involved in it: acting on oneself, for oneself or in one's own interest. The endings are {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}. The future middle is {λύσομαι}.
 
 ## Active in the present, middle in the future
 
@@ -791,7 +791,7 @@ Alguns dos verbos mais usados fazem o aoristo sem {σ}. Eles mudam o radical, co
 
 ## Fora do indicativo
 
-O aumento cai: {λαβεῖν} «receber», {ἐλθεῖν} «vir», {ἰδεῖν} «ver», {εἰπεῖν} «dizer». O infinitivo leva circunflexo no fim.
+O aumento cai: {λαβεῖν} «receber», {ἐλθεῖν} «vir», {ἰδεῖν} «ver», {εἰπεῖν} «dizer», em que o {ε} é do radical {εἰπ-}. O infinitivo leva circunflexo no fim.
 
 ## {ἔγνων}
 
@@ -814,7 +814,7 @@ Some of the most used verbs form the aorist without {σ}. They change the stem, 
 
 ## Outside the indicative
 
-The augment drops: {λαβεῖν} "to receive", {ἐλθεῖν} "to come", {ἰδεῖν} "to see", {εἰπεῖν} "to say". The infinitive has a circumflex at the end.
+The augment drops: {λαβεῖν} "to receive", {ἐλθεῖν} "to come", {ἰδεῖν} "to see", {εἰπεῖν} "to say", where the {ε} belongs to the stem {εἰπ-}. The infinitive has a circumflex at the end.
 
 ## {ἔγνων}
 
@@ -837,7 +837,7 @@ Algunos de los verbos más usados forman el aoristo sin {σ}. Cambian la raíz, 
 
 ## Fuera del indicativo
 
-El aumento cae: {λαβεῖν} «recibir», {ἐλθεῖν} «venir», {ἰδεῖν} «ver», {εἰπεῖν} «decir». El infinitivo lleva circunflejo al final.
+El aumento cae: {λαβεῖν} «recibir», {ἐλθεῖν} «venir», {ἰδεῖν} «ver», {εἰπεῖν} «decir», donde la {ε} es de la raíz {εἰπ-}. El infinitivo lleva circunflejo al final.
 
 ## {ἔγνων}
 

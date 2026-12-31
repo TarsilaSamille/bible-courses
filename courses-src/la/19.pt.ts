@@ -6,7 +6,7 @@ export default {
   subtitle: T('amandi, ad audiendum; amandus est'),
   section: T('Particípios, gerúndio e condição'),
   bibleRef: ['JAS.1.19', 'GEN.2.10', 'LUK.15.13'],
-  body: C(`O infinitivo serve de sujeito: {audire bonum est} «ouvir é bom». Nos outros casos, o latim usa o gerúndio, que é o nome do verbo.
+  body: C(`O infinitivo serve de sujeito, {audire bonum est} «ouvir é bom», e de objeto direto, {audire volo} «quero ouvir». Nos outros casos, e depois de {ad}, o latim usa o gerúndio, que é o nome do verbo.
 
 ## O gerúndio
 

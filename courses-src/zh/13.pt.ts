@@ -44,7 +44,7 @@ A causa pode vir depois, como em 1 João 4.19.
     { n: '3', text: T('{和} (hé) liga nomes, não frases.') },
   ],
   notes: [
-    { label: T('As bem-aventuranças'), text: T('Em Mateus 5.3-10 cada versículo tem o mesmo molde: «… {有福了} {因为} (yīnwèi)…». Primeiro vem quem é feliz, depois a razão.') },
+    { label: T('As bem-aventuranças'), text: T('Em Mateus 5.3-10 cada versículo tem o mesmo molde: «… {有福了} (yǒu fú le) {因为} (yīnwèi)…». Primeiro vem quem é feliz, depois a razão.') },
   ],
   examples: [
     { text: '虚心的人有福了！因为天国是他们的。', translit: 'Xūxīn de rén yǒu fú le! Yīnwèi tiānguó shì tāmen de.', gloss: T('Felizes os humildes, porque o reino dos céus é deles.') },

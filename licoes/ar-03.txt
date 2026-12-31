@@ -118,7 +118,7 @@ Muitas vezes é «pedir» ou «procurar ter»: {غَفَرَ} (ghafara) «perdoo
 
 ## O presente
 
-V e VI têm a em todas as vogais do meio: {يَتَعَلَّمُ} (yataʿallamu). VII, VIII e X têm i antes da última letra: {يَجْتَمِعُ} (yajtamiʿu), {يَسْتَغْفِرُ} (yastaghfiru). O alif do começo só ajuda a pronunciar e some depois de vogal.
+V e VI têm a em todas as vogais do meio: {يَتَعَلَّمُ} (yataʿallamu). VII, VIII e X têm i antes da última letra: {يَجْتَمِعُ} (yajtamiʿu), {يَسْتَغْفِرُ} (yastaghfiru). O alif do começo só ajuda a pronunciar e, na fala, some depois de vogal.
 
 A forma IX é rara e serve quase só para cores.
 >
@@ -141,7 +141,7 @@ It is often "to ask for" or "to seek": {غَفَرَ} (ghafara) "he forgave", {�
 
 ## The present
 
-V and VI have a in all the middle vowels: {يَتَعَلَّمُ} (yataʿallamu). VII, VIII and X have i before the last letter: {يَجْتَمِعُ} (yajtamiʿu), {يَسْتَغْفِرُ} (yastaghfiru). The alif at the start just helps pronunciation and disappears after a vowel.
+V and VI have a in all the middle vowels: {يَتَعَلَّمُ} (yataʿallamu). VII, VIII and X have i before the last letter: {يَجْتَمِعُ} (yajtamiʿu), {يَسْتَغْفِرُ} (yastaghfiru). The alif at the start just helps pronunciation and, in speech, disappears after a vowel.
 
 Form IX is rare and serves almost only for colours.
 >
@@ -164,7 +164,7 @@ Muchas veces es «pedir» o «buscar tener»: {غَفَرَ} (ghafara) «perdon�
 
 ## El presente
 
-V y VI tienen a en todas las vocales del medio: {يَتَعَلَّمُ} (yataʿallamu). VII, VIII y X tienen i antes de la última letra: {يَجْتَمِعُ} (yajtamiʿu), {يَسْتَغْفِرُ} (yastaghfiru). El alif del comienzo solo ayuda a pronunciar y desaparece después de vocal.
+V y VI tienen a en todas las vocales del medio: {يَتَعَلَّمُ} (yataʿallamu). VII, VIII y X tienen i antes de la última letra: {يَجْتَمِعُ} (yajtamiʿu), {يَسْتَغْفِرُ} (yastaghfiru). El alif del comienzo solo ayuda a pronunciar y, en el habla, desaparece después de vocal.
 
 La forma IX es rara y sirve casi solo para colores.
 >
@@ -275,10 +275,10 @@ v بَقِيَ=بقي: (baqiya) ficou | (baqiya) he remained | (baqiya) quedó
 v رَأَى=رأى: (raʾā) viu | (raʾā) he saw | (raʾā) vio
 v رَدَّ=رد: (radda) devolveu | (radda) he gave back | (radda) devolvió
 v وَادٍ=واد: (wādin) vale | (wādin) valley | (wādin) valle
-r Fraca no começo: some no presente. | Weak at the start: it vanishes in the present. | Débil al comienzo: desaparece en presente.
+r {و} no começo: costuma sumir no presente. | {و} at the start: it usually vanishes in the present. | {و} al comienzo: suele desaparecer en presente.
 r Fraca no meio: a vogal longa encurta antes de final com consoante ou na forma cortada. | Weak in the middle: the long vowel shortens before a consonant ending or in the cut form. | Débil en medio: la vocal larga se acorta ante un final con consonante o en la forma cortada.
 r Fraca no fim: a vogal final fica breve na forma cortada. | Weak at the end: the final vowel becomes short in the cut form. | Débil al final: la vocal final queda breve en la forma cortada.
-n Achar a raiz de um ā | Finding the root behind an ā | Hallar la raíz de una ā :: O passado não diz se o ā de {قَالَ} vem de {و} ou de {ي}. O presente mostra: {يَقُولُ} aponta para {و}, e {يَسِيرُ} para {ي}. | The past does not say whether the ā of {قَالَ} comes from {و} or {ي}. The present shows it: {يَقُولُ} points to {و}, and {يَسِيرُ} to {ي}. | El pasado no dice si la ā de {قَالَ} viene de {و} o de {ي}. El presente lo muestra: {يَقُولُ} señala a {و}, y {يَسِيرُ} a {ي}.
+n Achar a raiz de um ā | Finding the root behind an ā | Hallar la raíz de una ā :: A forma {قَالَ} sozinha não diz se o seu ā vem de {و} ou de {ي}. O presente costuma mostrar: {يَقُولُ} aponta para {و}, e {يَسِيرُ} para {ي}. | The form {قَالَ} alone does not say whether its ā comes from {و} or {ي}. The present usually shows it: {يَقُولُ} points to {و}, and {يَسِيرُ} to {ي}. | La forma {قَالَ} sola no dice si su ā viene de {و} o de {ي}. El presente suele mostrarlo: {يَقُولُ} señala a {و}, y {يَسِيرُ} a {ي}.
 x وَمَنْ يَطْلُبُ يَجِدُ [MAT.7.8] :: wa-man yaṭlubu yajidu :: E quem busca acha. | And whoever seeks finds. | Y el que busca halla.
 x يَرُدُّ نَفْسِي [PSA.23.3] :: yaruddu nafsī :: Ele restaura a minha alma. | He restores my soul. | Él restaura mi alma.
 x إِذَا سِرْتُ فِي وَادِي ظِلِّ الْمَوْتِ [PSA.23.4] :: idhā sirtu fī wādī ẓilli l-mawti :: Quando eu andar no vale da sombra da morte. | When I walk in the valley of the shadow of death. | Cuando ande en el valle de sombra de muerte.
@@ -403,7 +403,7 @@ O árabe faz a passiva trocando vogais, sem verbo auxiliar. As consoantes ficam 
 
 ## Passado: u, i
 
-{كَتَبَ} (kataba) «escreveu» vira {كُتِبَ} (kutiba) «foi escrito». Nos derivados vale o mesmo: {أَرْسَلَ} (arsala), {أُرْسِلَ} (ursila) «foi enviado»; {عَلَّمَ} (ʿallama), {عُلِّمَ} (ʿullima) «foi ensinado». As vogais vêm antes da última letra: u no começo, i no fim.
+{كَتَبَ} (kataba) «escreveu» vira {كُتِبَ} (kutiba) «foi escrito». Nos derivados vale o mesmo: {أَرْسَلَ} (arsala), {أُرْسِلَ} (ursila) «foi enviado»; {عَلَّمَ} (ʿallama), {عُلِّمَ} (ʿullima) «foi ensinado». As vogais são u no começo e i antes da última letra.
 
 ## Presente: u, a
 
@@ -428,7 +428,7 @@ Arabic makes the passive by changing vowels, with no helping verb. The consonant
 
 ## Past: u, i
 
-{كَتَبَ} (kataba) "he wrote" becomes {كُتِبَ} (kutiba) "it was written". Derived verbs do the same: {أَرْسَلَ} (arsala), {أُرْسِلَ} (ursila) "he was sent"; {عَلَّمَ} (ʿallama), {عُلِّمَ} (ʿullima) "he was taught". The vowels come before the last letter: u at the start, i at the end.
+{كَتَبَ} (kataba) "he wrote" becomes {كُتِبَ} (kutiba) "it was written". Derived verbs do the same: {أَرْسَلَ} (arsala), {أُرْسِلَ} (ursila) "he was sent"; {عَلَّمَ} (ʿallama), {عُلِّمَ} (ʿullima) "he was taught". The vowels are u at the start and i before the last letter.
 
 ## Present: u, a
 
@@ -453,7 +453,7 @@ El árabe hace la pasiva cambiando vocales, sin verbo auxiliar. Las consonantes 
 
 ## Pasado: u, i
 
-{كَتَبَ} (kataba) «escribió» pasa a {كُتِبَ} (kutiba) «fue escrito». En los derivados vale lo mismo: {أَرْسَلَ} (arsala), {أُرْسِلَ} (ursila) «fue enviado»; {عَلَّمَ} (ʿallama), {عُلِّمَ} (ʿullima) «fue enseñado». Las vocales van antes de la última letra: u al comienzo, i al final.
+{كَتَبَ} (kataba) «escribió» pasa a {كُتِبَ} (kutiba) «fue escrito». En los derivados vale lo mismo: {أَرْسَلَ} (arsala), {أُرْسِلَ} (ursila) «fue enviado»; {عَلَّمَ} (ʿallama), {عُلِّمَ} (ʿullima) «fue enseñado». Las vocales son u al comienzo e i antes de la última letra.
 
 ## Presente: u, a
 
@@ -671,7 +671,7 @@ Si el nombre es el objeto de la frase que sigue, un pronombre suele recordarlo: 
 
 ## {مَنْ} y {مَا}
 
-{مَنْ} (man) es «quien, el que»; {مَا} (mā) es «lo que, aquello que». Sirven para unir y para preguntar.
+{مَنْ} (man) es «quién, el que»; {مَا} (mā) es «qué, lo que». Sirven para unir y para preguntar.
 
 ## Preguntar
 
@@ -800,7 +800,7 @@ n A frase de Marta | Martha's sentence | La frase de Marta :: Em João 11:21 a r
 x إِنْ كُنْتُمْ تُحِبُّونَنِي فَاحْفَظُوا وَصَايَايَ [JHN.14.15] :: in kuntum tuḥibbūnanī fa-ḥfaẓū waṣāyāya :: Se me amais, guardai os meus mandamentos. | If you love me, keep my commandments. | Si me amáis, guardad mis mandamientos.
 x لَوْ كُنْتَ ههُنَا لَمْ يَمُتْ أَخِي [JHN.11.21] :: law kunta hāhunā lam yamut akhī :: Se tivesses estado aqui, meu irmão não teria morrido. | If you had been here, my brother would not have died. | Si hubieras estado aquí, mi hermano no habría muerto.
 x إِنْ كَانَ اللهُ مَعَنَا، فَمَنْ عَلَيْنَا؟ [ROM.8.31] :: in kāna llāhu maʿanā, fa-man ʿalaynā? :: Se Deus está conosco, quem está contra nós? | If God is with us, who is against us? | Si Dios está con nosotros, ¿quién está contra nosotros?
-x لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ [JHN.14.28] :: law kuntum tuḥibbūnanī la-kuntum tafraḥūna :: Se me amásseis, vos alegraríeis. | If you loved me, you would rejoice. | Si me amarais, os alegraríais.
+x لَوْ كُنْتُمْ تُحِبُّونَنِي لَكُنْتُمْ تَفْرَحُونَ [JHN.14.28] :: law kuntum tuḥibbūnanī la-kuntum tafraḥūna :: Se me amásseis, vós vos alegraríeis. | If you loved me, you would rejoice. | Si me amarais, os alegraríais.
 t As três palavras | The three words | Las tres palabras
 h Palavra | Word | Palabra || Ideia | Idea | Idea || Verbo depois dela | Verb after it | Verbo después de ella
 - إِنْ (in) || possível | possible | posible || forma cortada ou passado | cut form or past | forma cortada o pasado
@@ -824,7 +824,7 @@ Contar em árabe pede atenção ao gênero e à forma do nome contado.
 
 ## De três a dez
 
-O número vem antes, e o nome vai para o plural, no genitivo. O gênero se cruza: número com {ة} para nome masculino, sem {ة} para nome feminino. {ثَلَاثَةُ رِجَالٍ} (thalāthatu rijālin) «três homens», {ثَلَاثُ كَلِمَاتٍ} (thalāthu kalimātin) «três palavras». Conta o gênero do singular.
+O número vem antes, e o nome vai para o plural, no genitivo. O gênero se cruza: número com {ة} para nome masculino, sem {ة} para nome feminino. {ثَلَاثَةُ رِجَالٍ} (thalāthatu rijālin) «três homens», {ثَلَاثُ كَلِمَاتٍ} (thalāthu kalimātin) «três palavras». O que conta é o gênero do singular.
 
 ## De onze a noventa e nove
 
@@ -870,7 +870,7 @@ Contar en árabe pide atención al género y a la forma del nombre contado.
 
 ## De tres a diez
 
-El número va antes, y el nombre va en plural, en genitivo. El género se cruza: número con {ة} para nombre masculino, sin {ة} para nombre femenino. {ثَلَاثَةُ رِجَالٍ} (thalāthatu rijālin) «tres hombres», {ثَلَاثُ كَلِمَاتٍ} (thalāthu kalimātin) «tres palabras». Cuenta el género del singular.
+El número va antes, y el nombre va en plural, en genitivo. El género se cruza: número con {ة} para nombre masculino, sin {ة} para nombre femenino. {ثَلَاثَةُ رِجَالٍ} (thalāthatu rijālin) «tres hombres», {ثَلَاثُ كَلِمَاتٍ} (thalāthu kalimātin) «tres palabras». Lo que cuenta es el género del singular.
 
 ## De once a noventa y nueve
 
@@ -897,7 +897,7 @@ v رَغِيف=رغيف: (raghīf) pão (unidade) | (raghīf) loaf | (raghīf) p
 r 3 a 10: nome no plural, genitivo, com o gênero cruzado. | 3 to 10: noun in the plural, genitive, with crossed gender. | 3 a 10: nombre en plural, genitivo, con el género cruzado.
 r 11 a 99: nome no singular, em {-an}. | 11 to 99: noun in the singular, in {-an}. | 11 a 99: nombre en singular, en {-an}.
 r 100 e 1000: nome no singular, genitivo. | 100 and 1000: noun in the singular, genitive. | 100 y 1000: nombre en singular, genitivo.
-n Pães no masculino | Loaves are masculine | Panes en masculino :: Em Mateus 14:17 lemos {خَمْسَةُ أَرْغِفَةٍ} (khamsatu arghifatin). O singular {رَغِيف} (raghīf) é masculino, e por isso o número tem {ة}. O plural {أَرْغِفَة} (arghifa) termina em {ة}, mas não é ele que decide. | In Matthew 14:17 we read {خَمْسَةُ أَرْغِفَةٍ} (khamsatu arghifatin). The singular {رَغِيف} (raghīf) is masculine, so the number has {ة}. The plural {أَرْغِفَة} (arghifa) ends in {ة}, but it is not what decides. | En Mateo 14:17 leemos {خَمْسَةُ أَرْغِفَةٍ} (khamsatu arghifatin). El singular {رَغِيف} (raghīf) es masculino, y por eso el número lleva {ة}. El plural {أَرْغِفَة} (arghifa) termina en {ة}, pero no es él quien decide.
+n Pães no masculino | Loaves are masculine | Panes en masculino :: Em Mateus 14:17 lemos {خَمْسَةُ أَرْغِفَةٍ} (khamsatu arghifatin). O singular {رَغِيف} (raghīf) é masculino, e por isso o número tem {ة}. O plural {أَرْغِفَة} (arghifa) termina em {ة}, mas não é ele que decide. | In Matthew 14:17 we read {خَمْسَةُ أَرْغِفَةٍ} (khamsatu arghifatin). The singular {رَغِيف} (raghīf) is masculine, so the number has {ة}. The plural {أَرْغِفَة} (arghifa) ends in {ة}, but it is not what decides. | En Mateo 14:17 leemos {خَمْسَةُ أَرْغِفَةٍ} (khamsatu arghifatin). El singular {رَغِيف} (raghīf) es masculino, y por eso el número lleva {ة}. El plural {أَرْغِفَة} (arghifa) termina en {ة}, pero no es eso lo que decide.
 x خَمْسَةُ أَرْغِفَةِ شَعِيرٍ وَسَمَكَتَانِ [JHN.6.9] :: khamsatu arghifati shaʿīrin wa-samakatāni :: Cinco pães de cevada e dois peixes. | Five barley loaves and two fish. | Cinco panes de cebada y dos peces.
 x صَامَ أَرْبَعِينَ نَهَارًا وَأَرْبَعِينَ لَيْلَةً [MAT.4.2] :: ṣāma arbaʿīna nahāran wa-arbaʿīna laylatan :: Jejuou quarenta dias e quarenta noites. | He fasted forty days and forty nights. | Ayunó cuarenta días y cuarenta noches.
 x وَفِي الْيَوْمِ الثَّالِثِ كَانَ عُرْسٌ [JHN.2.1] :: wa-fī l-yawmi th-thālithi kāna ʿursun :: E no terceiro dia houve um casamento. | And on the third day there was a wedding. | Y al tercer día hubo una boda.
@@ -917,7 +917,7 @@ h Número | Number | Número || Com masculino | With a masculine | Con masculino
 ? Como se diz «sete palavras»? | How do you say "seven words"? | ¿Cómo se dice «siete palabras»? :: سَبْعُ كَلِمَاتٍ ;; سَبْعَةُ كَلِمَاتٍ ;; سَبْعُ كَلِمَةٍ :: «Palavra» é feminino: o número fica sem {ة}, e o nome vai para o plural. | "Word" is feminine: the number has no {ة}, and the noun goes into the plural. | «Palabra» es femenino: el número queda sin {ة}, y el nombre va en plural.
 _ Complete com «cinco»: «___ رِجَالٍ» («cinco homens») | Fill in "five": "___ رِجَالٍ" ("five men") | Completa con «cinco»: «___ رِجَالٍ» («cinco hombres») :: خمسة :: O gênero se cruza. | Gender crosses over. | El género se cruza. :: «Homem» é masculino, e o número recebe {ة}: {خَمْسَةُ رِجَالٍ}. | "Man" is masculine, and the number takes {ة}: {خَمْسَةُ رِجَالٍ}. | «Hombre» es masculino, y el número lleva {ة}: {خَمْسَةُ رِجَالٍ}.
 ? Em {أَرْبَعِينَ نَهَارًا} «quarenta dias», em que forma está «dia»? | In {أَرْبَعِينَ نَهَارًا} "forty days", what form is "day" in? | En {أَرْبَعِينَ نَهَارًا} «cuarenta días», ¿en qué forma está «día»? :: singular, em -an | singular, in -an | singular, en -an ;; plural, em -in | plural, in -in | plural, en -in ;; dual | dual | dual :: De 11 a 99 o nome contado fica no singular, no acusativo. | From 11 to 99 the noun counted stays in the singular, in the accusative. | De 11 a 99 el nombre contado queda en singular, en acusativo.
-& Ligue o número ao sentido. | Match the number with its meaning. | Une el número con su sentido. :: ثَالِث = terceiro | third | tercero ;; ثَلَاثَة = três | three | tres ;; مِائَة = cem | a hundred | cien ;; أَلْف = mil | a thousand | mil :: {ثَالِث} e {ثَلَاثَة} têm a mesma raiz; o molde com ā no começo dá a ordem. | {ثَالِث} and {ثَلَاثَة} share a root; the pattern with ā at the start gives the order. | {ثَالِث} y {ثَلَاثَة} tienen la misma raíz; el molde con ā al comienzo da el orden.
+& Ligue o número ao sentido. | Match the number with its meaning. | Une el número con su sentido. :: ثَالِث = terceiro | third | tercero ;; ثَلَاثَة = três | three | tres ;; مِائَة = cem | a hundred | cien ;; أَلْف = mil | a thousand | mil :: {ثَالِث} e {ثَلَاثَة} têm a mesma raiz; o molde com ā depois da primeira letra dá a ordem. | {ثَالِث} and {ثَلَاثَة} share a root; the pattern with ā after the first letter gives the order. | {ثَالِث} y {ثَلَاثَة} tienen la misma raíz; el molde con ā después de la primera letra da el orden.
 
 # Quando, onde e como | When, where and how | Cuándo, dónde y cómo
 ~ الْيَوْمَ، هُنَا، أَيْضًا

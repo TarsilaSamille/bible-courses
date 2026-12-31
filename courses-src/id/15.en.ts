@@ -14,7 +14,7 @@ export default {
 
 ## -kan: for someone
 
-{membeli} "buy" gives {membelikan} "buy for": {ibu membelikan anak buku} "mother buys the child a book".
+{membeli} "buy" gives {membelikan} "buy for": {ibu membelikan anaknya buku} "mother buys her child a book".
 
 ## -i: the target is a person or place
 
@@ -51,10 +51,10 @@ With "give": {memberikan buku kepada dia} puts the book first; {memberi dia buku
   tables: [
     { caption: T('-kan and -i with the same root'), head: [T('Root'), '-kan', '-i'], rows: [['kirim', T('mengirimkan surat (send the letter)'), T('mengirimi dia (send him)')], ['datang', T('mendatangkan (bring)'), T('mendatangi (go up to)')], ['naik', T('menaikkan (raise)'), T('menaiki (climb onto)')]] },
   ],
-  exercise: { kind: 'choose', prompt: T('{bersih} is "clean". "To clean" is:'), options: [T('membersihkan'), T('berbersih'), T('terbersih')], answer: 0, explanation: T('{-kan} brings the thing into the state the adjective names.') },
+  exercise: { kind: 'choose', prompt: T('{bersih} is "clean". "To clean" is:'), options: [T('membersihkan'), T('kebersihan'), T('terbersih')], answer: 0, explanation: T('{-kan} brings the thing into the state the adjective names.') },
   exercises: [
     { kind: 'fill', prompt: T('Form "love" with {meN-} + {kasih} + {-i}: ___'), answer: 'mengasihi', hint: T('The k drops.'), explanation: T('{meN-} removes the k, and {-i} makes the loved person the object.') },
-    { kind: 'choose', prompt: T('"Ibu membelikan anak buku": who is the book for?'), options: [T('for the child'), T('for the mother'), T('for the seller')], answer: 0, explanation: T('Here {-kan} means "for someone", and whoever follows the verb is the one who benefits.') },
+    { kind: 'choose', prompt: T('"Ibu membelikan anaknya buku": who is the book for?'), options: [T('for the child'), T('for the mother'), T('for the seller')], answer: 0, explanation: T('Here {-kan} means "for someone", and whoever follows the verb is the one who benefits.') },
     { kind: 'match', prompt: T('Match the verb with its meaning.'), pairs: [{ a: 'menyelamatkan', b: T('to save') }, { a: 'menghidupkan', b: T('to give life') }, { a: 'menaiki', b: T('to climb onto') }, { a: 'mengasihi', b: T('to love') }], answer: [0, 1, 2, 3], explanation: T('The first two cause a state; the last two have a target.') },
   ],
 };

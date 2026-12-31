@@ -18,7 +18,7 @@ export default {
 
 ## Respeitoso
 
-Honra a pessoa de quem se fala. Alguns verbos têm uma palavra própria: {おっしゃる} (ossharu) «dizer», {いらっしゃる} (irassharu) «ir, vir, estar», {くださる} (kudasaru) «dar».
+Honra a pessoa de quem se fala. Alguns verbos têm uma palavra própria: {おっしゃる} (ossharu) «dizer», {いらっしゃる} (irassharu) «ir, vir, estar», {くださる} (kudasaru) «dar a mim, a nós».
 
 Outro caminho é uma terminação: {言われる} (iwareru), {来られる} (korareru).
 
@@ -32,7 +32,7 @@ Muitas traduções honram Deus e Jesus pelo verbo. Em João 14, Jesus {言われ
   vocab: [
     V('おっしゃる', 'おっしゃる', 'ossharu, dizer (respeitoso)'),
     V('いらっしゃる', 'いらっしゃる', 'irassharu, ir, vir, estar (respeitoso)'),
-    V('くださる', 'くださる', 'kudasaru, dar (respeitoso)'),
+    V('くださる', 'くださる', 'kudasaru, dar a mim, a nós (respeitoso)'),
     V('言われた', '言う', 'iwareta, disse (com honra)'),
     V('名前', '名前', 'namae, nome'),
     V('名', '名', 'na, nome (literário)'),

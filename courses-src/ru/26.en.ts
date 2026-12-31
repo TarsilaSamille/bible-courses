@@ -24,7 +24,7 @@ With the instrumental, {за} is "behind": {за домом} "behind the house".
 
 ## Other useful ones
 
-Genitive: {для} "for the good of", {после} "after", {против} "against". Dative: {по} "according to, along". Accusative: {про} "about", more at home in everyday speech. Prepositional: {при} "by, in the time of".`),
+Genitive: {для} "for", {после} "after", {против} "against". Dative: {по} "according to, along". Accusative: {про} "about", more at home in everyday speech. Prepositional: {при} "by, in the time of".`),
   vocab: [
     V('из', 'из', 'out of, from'),
     V('до', 'до', 'until, up to'),

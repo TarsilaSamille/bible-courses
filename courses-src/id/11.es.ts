@@ -37,7 +37,7 @@ Busca la raíz. Ante {menulis}, piensa: la nasal n puede esconder una t. La raí
     { n: '3', text: T('El verbo con {meN-} tiene un sujeto que actúa.') },
   ],
   notes: [
-    { label: T('Raíces de una sílaba'), text: T('Las raíces muy cortas toman {menge-}: {cek} «revisar» da {mengecek}.') },
+    { label: T('Raíces de una sílaba y excepciones'), text: T('Las raíces muy cortas toman {menge-}: {cek} «revisar» da {mengecek}. Y hay excepciones a la caída de la letra: {mempunyai}, de {punya}, conserva la p.') },
   ],
   examples: [
     { text: 'Allah melihat bahwa terang itu baik', gloss: T('Vio Dios que la luz era buena.') },

@@ -10,7 +10,7 @@ export default {
 
 ## {被} (bèi): quem sofre a ação
 
-{被} (bèi) faz a voz passiva. Quem sofre a ação vem primeiro; depois {被} (bèi), quem age, e o verbo: {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě) «Jesus foi levado pelo Espírito ao deserto». Quem age pode faltar: {他被请} (tā bèi qǐng) «ele foi convidado».
+{被} (bèi) faz a voz passiva. Quem sofre a ação vem primeiro; depois {被} (bèi), quem age, e o verbo: {耶稣被圣灵引到旷野} (Yēsū bèi Shènglíng yǐn dào kuàngyě) «Jesus foi levado pelo Espírito ao deserto». Quem age pode faltar: {他被请去赴席} (tā bèi qǐng qù fùxí) «ele foi convidado para a festa».
 
 Muitas vezes o fato é ruim para quem sofre: {他被批评了} (tā bèi pīpíng le) «ele foi criticado». Na Bíblia também se usa para fatos bons.
 
@@ -56,6 +56,6 @@ Na Bíblia, {将} (jiāng) faz muitas vezes o papel de {把} (bǎ). Em João 3.1
   exercises: [
     { kind: 'fill', prompt: T('Complete: «他___饼吃了» («ele comeu o pão todo»); use a palavra que põe o objeto antes do verbo na fala comum.'), answer: '把', hint: T('A outra palavra com esse papel é da linguagem bíblica.'), explanation: T('{把} (bǎ) traz o pão para antes do verbo, e {了} (le) fecha a ação.') },
     { kind: 'choose', prompt: T('{他被批评了} (tā bèi pīpíng le) quer dizer:'), options: [T('ele foi criticado'), T('ele criticou alguém'), T('ele não foi criticado')], answer: 0, explanation: T('Com {被} (bèi), o sujeito sofre a ação.') },
-    { kind: 'match', prompt: T('Ligue a frase ao sentido.'), pairs: [{ a: '他请我 (tā qǐng wǒ)', b: T('ele me convida') }, { a: '他被请 (tā bèi qǐng)', b: T('ele é convidado') }, { a: '他把书给我 (tā bǎ shū gěi wǒ)', b: T('ele me dá o livro') }, { a: '书被他买了 (shū bèi tā mǎi le)', b: T('o livro foi comprado por ele') }], answer: [0, 1, 2, 3], explanation: T('Veja quem está antes do verbo e qual palavra o acompanha.') },
+    { kind: 'match', prompt: T('Ligue a frase ao sentido.'), pairs: [{ a: '他请我 (tā qǐng wǒ)', b: T('ele me convida') }, { a: '他被请去赴席 (tā bèi qǐng qù fùxí)', b: T('ele foi convidado para a festa') }, { a: '他把书给我 (tā bǎ shū gěi wǒ)', b: T('ele me dá o livro') }, { a: '书被他买了 (shū bèi tā mǎi le)', b: T('o livro foi comprado por ele') }], answer: [0, 1, 2, 3], explanation: T('Veja quem está antes do verbo e qual palavra o acompanha.') },
   ],
 };

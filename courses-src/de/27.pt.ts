@@ -10,7 +10,7 @@ export default {
 
 ## Os tempos
 
-Basta mudar {werden}: {wird gebaut} «é construída», {wurde gebaut} «foi construída», {wird gebaut werden} «será construída». No {Perfekt}, o particípio perde o {ge-} e vira {worden}: {ist gebaut worden}.
+Basta mudar {werden}: {wird gebaut} «é construída», {wurde gebaut} «foi construída», {wird gebaut werden} «será construída». No {Perfekt}, o particípio de {werden} perde o {ge-} e vira {worden}: {ist gebaut worden}.
 
 ## Quem fez
 

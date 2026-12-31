@@ -40,7 +40,7 @@ A yes-or-no question comes in with {apakah}: {dia bertanya apakah saya percaya} 
     { label: T('Kata Yesus'), text: T('In the Gospels direct speech comes with {kata Yesus} "Jesus said" or {jawab Yesus} "Jesus answered", using just the root.') },
   ],
   examples: [
-    { text: 'Kita tahu sekarang, bahwa Allah turut bekerja dalam segala sesuatu', gloss: T('We know that God works in all things.') },
+    { text: 'Kita tahu sekarang, bahwa Allah turut bekerja dalam segala sesuatu', gloss: T('We know now that God works in all things.') },
     { text: 'Allah melihat bahwa terang itu baik', gloss: T('God saw that the light was good.') },
     { text: 'Dia bertanya siapa Yesus.', gloss: T('He asked who Jesus is.') },
   ],

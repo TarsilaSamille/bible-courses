@@ -98,7 +98,7 @@ h Uso | Use | Uso || Latim | Latin | Latín || Sentido | Meaning | Sentido
 ? Em {loquebar ut parvulus}, {ut} quer dizer: | In {loquebar ut parvulus}, {ut} means: | En {loquebar ut parvulus}, {ut} quiere decir: :: como | as | como ;; para que | so that | para que ;; quando | when | cuando :: Sem subjuntivo depois dele, {ut} compara: «como uma criança». | With no subjunctive after it, {ut} compares: "as a child". | Sin subjuntivo detrás, {ut} compara: «como un niño».
 _ Complete: «Venio ut te ___» («venho para te ver»; use {video}). | Fill in: "Venio ut te ___" ("I come to see you"; use {video}). | Completa: «Venio ut te ___» («vengo para verte»; usa {video}). :: videam :: Subjuntivo presente, primeira pessoa do singular. | Present subjunctive, first person singular. | Subjuntivo presente, primera persona del singular. :: A finalidade pede {ut} com subjuntivo. Como {venio} é presente, usa-se o presente. | Purpose calls for {ut} with the subjunctive. Since {venio} is present, the present is used. | La finalidad pide {ut} con subjuntivo. Como {venio} es presente, se usa el presente.
 ? {Cum esset in terra} é: | {Cum esset in terra} is: | {Cum esset in terra} es: :: quando estava na terra | when he was on earth | cuando estaba en la tierra ;; com ele na terra | with him on earth | con él en la tierra ;; para que estivesse na terra | so that he might be on earth | para que estuviera en la tierra :: {cum} seguido de verbo no subjuntivo é «quando». Como preposição, viria com um ablativo. | {cum} followed by a subjunctive verb is "when". As a preposition it would come with an ablative. | {cum} seguido de verbo en subjuntivo es «cuando». Como preposición, iría con un ablativo.
-& Ligue o latim ao sentido. | Match the Latin with its meaning. | Une el latín con su sentido. :: ut videat = para que veja | so that he may see | para que vea ;; ne videat = para que não veja | so that he may not see | para que no vea ;; videamus = vejamos | let us see | veamos ;; cum videret = quando via | when he was seeing | cuando veía :: {ut} afirma a finalidade, {ne} a nega, {-mus} no subjuntivo convida, e {cum} marca o tempo. | {ut} states the purpose, {ne} denies it, {-mus} in the subjunctive invites, and {cum} marks the time. | {ut} afirma la finalidad, {ne} la niega, {-mus} en subjuntivo invita, y {cum} marca el tiempo.
+& Ligue o latim ao sentido. | Match the Latin with its meaning. | Une el latín con su sentido. :: ut videat = para que veja | so that he may see | para que vea ;; ne videat = para que não veja | so that he may not see | para que no vea ;; videamus = vejamos | let us see | veamos ;; cum videret = quando via | when he saw | cuando veía :: {ut} afirma a finalidade, {ne} a nega, {-mus} no subjuntivo convida, e {cum} marca o tempo. | {ut} states the purpose, {ne} denies it, {-mus} in the subjunctive invites, and {cum} marks the time. | {ut} afirma la finalidad, {ne} la niega, {-mus} en subjuntivo invita, y {cum} marca el tiempo.
 
 # Comparativo e superlativo | Comparative and superlative | Comparativo y superlativo
 ~ fortis, fortior, fortissimus
@@ -202,7 +202,7 @@ h Adjetivo | Adjective | Adjetivo || Comparativo | Comparative | Comparativo || 
 - parvus || minor, minus || minimus || pequeno | small | pequeño
 ? Em {Pater major me est}, por que {me}? | In {Pater major me est}, why {me}? | En {Pater major me est}, ¿por qué {me}? :: é ablativo, «do que eu» | it is ablative, "than I" | es ablativo, «que yo» ;; é objeto direto | it is the direct object | es objeto directo ;; é sujeito de {est} | it is the subject of {est} | es sujeto de {est} :: Sem {quam}, o segundo termo da comparação vai no ablativo. | Without {quam}, the second term of the comparison goes in the ablative. | Sin {quam}, el segundo término de la comparación va en ablativo.
 _ Complete: «Petrus ___ est quam servus» («Pedro é mais forte do que o servo»; use {fortis}). | Fill in: "Petrus ___ est quam servus" ("Peter is stronger than the servant"; use {fortis}). | Completa: «Petrus ___ est quam servus» («Pedro es más fuerte que el siervo»; usa {fortis}). :: fortior :: Comparativo masculino, nominativo. | Masculine comparative, nominative. | Comparativo masculino, nominativo. :: À base {fort-} junta-se o final do comparativo masculino e feminino. | The masculine and feminine comparative ending is added to the stem {fort-}. | A la base {fort-} se añade el final del comparativo masculino y femenino.
-? «Palavra mais forte» ({verbum}, neutro) é: | "A stronger word" ({verbum}, neuter) is: | «Palabra más fuerte» ({verbum}, neutro) es: :: verbum fortius ;; verbum fortior ;; verbum fortissimum :: O comparativo neutro termina em {-ius}. {fortissimum} é superlativo. | The neuter comparative ends in {-ius}. {fortissimum} is superlative. | El comparativo neutro termina en {-ius}. {fortissimum} es superlativo.
+? «Uma palavra mais forte» ({verbum}, neutro) é: | "A stronger word" ({verbum}, neuter) is: | «Una palabra más fuerte» ({verbum}, neutro) es: :: verbum fortius ;; verbum fortior ;; verbum fortissimum :: O comparativo neutro termina em {-ius}. {fortissimum} é superlativo. | The neuter comparative ends in {-ius}. {fortissimum} is superlative. | El comparativo neutro termina en {-ius}. {fortissimum} es superlativo.
 & Ligue o adjetivo ao comparativo. | Match the adjective with its comparative. | Une el adjetivo con su comparativo. :: bonus = melior ;; malus = pejor ;; magnus = major ;; parvus = minor :: Estes quatro mudam de base, como «bom» e «melhor». | These four change their stem, like "good" and "better". | Estos cuatro cambian de base, como «bueno» y «mejor».
 
 # Leitura: Ave Maria e Magnificat | Reading: Ave Maria and Magnificat | Lectura: Ave María y Magníficat
@@ -715,7 +715,7 @@ h Partícula | Particle | Partícula || Sentido | Meaning | Sentido || Lugar | P
 - enim || pois | for | pues || segundo | second | segundo
 - quoque || também | also | también || depois da palavra destacada | after the word stressed | tras la palabra destacada
 - -que || e | and | y || colada ao fim | attached at the end | unida al final
-? A pergunta {Nonne Petrus venit?} espera a resposta: | The question {Nonne Petrus venit?} expects the answer: | La pregunta {Nonne Petrus venit?} espera la respuesta: :: sim | yes | sí ;; não | no | no ;; nenhuma das duas | neither | ninguna de las dos :: {nonne} contém {non}, como «não é que Pedro veio?», e espera um «sim». | {nonne} contains {non}, like "did not Peter come?", and expects a "yes". | {nonne} contiene {non}, como «¿no vino Pedro?», y espera un «sí».
+? A pergunta {Nonne Petrus venit?} espera a resposta: | The question {Nonne Petrus venit?} expects the answer: | La pregunta {Nonne Petrus venit?} espera la respuesta: :: sim | yes | sí ;; não | no | no ;; nenhuma das duas | neither | ninguna de las dos :: {nonne} contém {non}, como «não é que Pedro veio?», e espera um «sim». | {nonne} contains {non}, like "didn't Peter come?", and expects a "yes". | {nonne} contiene {non}, como «¿no vino Pedro?», y espera un «sí».
 _ Complete: «Petrus ___ negavit» («Pedro negou três vezes»). | Fill in: "Petrus ___ negavit" ("Peter denied three times"). | Completa: «Petrus ___ negavit» («Pedro negó tres veces»). :: ter :: Advérbio de número, não {tres}. | Number adverb, not {tres}. | Adverbio de número, no {tres}. :: {tres} conta coisas; {ter} conta quantas vezes. | {tres} counts things; {ter} counts how many times. | {tres} cuenta cosas; {ter} cuenta cuántas veces.
 ? Qual frase põe a partícula no lugar certo? | Which sentence has the particle in the right place? | ¿Qué frase pone la partícula en su lugar? :: Deus enim bonus est. ;; Enim Deus bonus est. ;; Deus bonus est enim. :: {enim} vem em segundo lugar, depois da primeira palavra. | {enim} comes in second place, after the first word. | {enim} va en segundo lugar, tras la primera palabra.
 & Ligue a partícula ao sentido. | Match the particle with its meaning. | Une la partícula con su sentido. :: enim = pois | for | pues ;; ergo = portanto | therefore | por tanto ;; quoque = também | also | también ;; neque = nem | nor | ni :: {enim} explica, {ergo} conclui, {quoque} acrescenta e {neque} nega de novo. | {enim} explains, {ergo} concludes, {quoque} adds and {neque} denies again. | {enim} explica, {ergo} concluye, {quoque} añade y {neque} niega de nuevo.
@@ -1030,7 +1030,7 @@ Este capítulo reúne quase tudo o que você estudou. Lemos alguns versículos.
 
 ## Versículo 35
 
-{Quis nos separabit}: futuro em {-bit}. {a caritate} é ablativo de separação.
+{Quis ergo nos separabit}: futuro em {-bit}. {a caritate} é ablativo de separação.
 
 ## Versículos 37 a 39
 
@@ -1053,7 +1053,7 @@ This chapter gathers nearly everything you have studied. We read a few verses.
 
 ## Verse 35
 
-{Quis nos separabit}: future in {-bit}. {a caritate} is an ablative of separation.
+{Quis ergo nos separabit}: future in {-bit}. {a caritate} is an ablative of separation.
 
 ## Verses 37 to 39
 
@@ -1076,7 +1076,7 @@ Este capítulo reúne casi todo lo que has estudiado. Leemos algunos versículos
 
 ## Versículo 35
 
-{Quis nos separabit}: futuro en {-bit}. {a caritate} es ablativo de separación.
+{Quis ergo nos separabit}: futuro en {-bit}. {a caritate} es ablativo de separación.
 
 ## Versículos 37 a 39
 

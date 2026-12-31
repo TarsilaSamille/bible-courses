@@ -14,7 +14,7 @@ export default {
 
 ## De tres a diez
 
-El número va antes, y el nombre va en plural, en genitivo. El género se cruza: número con {ة} para nombre masculino, sin {ة} para nombre femenino. {ثَلَاثَةُ رِجَالٍ} (thalāthatu rijālin) «tres hombres», {ثَلَاثُ كَلِمَاتٍ} (thalāthu kalimātin) «tres palabras». Cuenta el género del singular.
+El número va antes, y el nombre va en plural, en genitivo. El género se cruza: número con {ة} para nombre masculino, sin {ة} para nombre femenino. {ثَلَاثَةُ رِجَالٍ} (thalāthatu rijālin) «tres hombres», {ثَلَاثُ كَلِمَاتٍ} (thalāthu kalimātin) «tres palabras». Lo que cuenta es el género del singular.
 
 ## De once a noventa y nueve
 
@@ -45,7 +45,7 @@ El nombre queda en singular, en genitivo: {مِائَةُ رَجُلٍ} (miʾatu
     { n: '3', text: T('100 y 1000: nombre en singular, genitivo.') },
   ],
   notes: [
-    { label: T('Panes en masculino'), text: T('En Mateo 14:17 leemos {خَمْسَةُ أَرْغِفَةٍ} (khamsatu arghifatin). El singular {رَغِيف} (raghīf) es masculino, y por eso el número lleva {ة}. El plural {أَرْغِفَة} (arghifa) termina en {ة}, pero no es él quien decide.') },
+    { label: T('Panes en masculino'), text: T('En Mateo 14:17 leemos {خَمْسَةُ أَرْغِفَةٍ} (khamsatu arghifatin). El singular {رَغِيف} (raghīf) es masculino, y por eso el número lleva {ة}. El plural {أَرْغِفَة} (arghifa) termina en {ة}, pero no es eso lo que decide.') },
   ],
   examples: [
     { text: 'خَمْسَةُ أَرْغِفَةِ شَعِيرٍ وَسَمَكَتَانِ', translit: 'khamsatu arghifati shaʿīrin wa-samakatāni', gloss: T('Cinco panes de cebada y dos peces.') },
@@ -60,6 +60,6 @@ El nombre queda en singular, en genitivo: {مِائَةُ رَجُلٍ} (miʾatu
   exercises: [
     { kind: 'fill', prompt: T('Completa con «cinco»: «___ رِجَالٍ» («cinco hombres»)'), answer: 'خمسة', hint: T('El género se cruza.'), explanation: T('«Hombre» es masculino, y el número lleva {ة}: {خَمْسَةُ رِجَالٍ}.') },
     { kind: 'choose', prompt: T('En {أَرْبَعِينَ نَهَارًا} «cuarenta días», ¿en qué forma está «día»?'), options: [T('plural, en -in'), T('dual'), T('singular, en -an')], answer: 2, explanation: T('De 11 a 99 el nombre contado queda en singular, en acusativo.') },
-    { kind: 'match', prompt: T('Une el número con su sentido.'), pairs: [{ a: 'ثَالِث', b: T('tercero') }, { a: 'ثَلَاثَة', b: T('tres') }, { a: 'مِائَة', b: T('cien') }, { a: 'أَلْف', b: T('mil') }], answer: [0, 1, 2, 3], explanation: T('{ثَالِث} y {ثَلَاثَة} tienen la misma raíz; el molde con ā al comienzo da el orden.') },
+    { kind: 'match', prompt: T('Une el número con su sentido.'), pairs: [{ a: 'ثَالِث', b: T('tercero') }, { a: 'ثَلَاثَة', b: T('tres') }, { a: 'مِائَة', b: T('cien') }, { a: 'أَلْف', b: T('mil') }], answer: [0, 1, 2, 3], explanation: T('{ثَالِث} y {ثَلَاثَة} tienen la misma raíz; el molde con ā después de la primera letra da el orden.') },
   ],
 };

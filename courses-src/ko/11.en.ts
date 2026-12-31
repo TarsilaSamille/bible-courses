@@ -40,7 +40,7 @@ The opposite of {있다} (itda) is {없다} (eopda): {물이 없어요} (muri eo
     V('말다', '말다', 'to not do (in a prohibition)'),
   ],
   rules: [
-    { n: '1', text: T('{안} denies; {못} says it is not possible.') },
+    { n: '1', text: T('{안} negates; {못} says it is not possible.') },
     { n: '2', text: T('{있다} is negated with {없다}, and {이다} with {아니다}.') },
     { n: '3', text: T('To forbid, use {-지 마세요}, not {안}.') },
   ],
@@ -56,10 +56,10 @@ The opposite of {있다} (itda) is {없다} (eopda): {물이 없어요} (muri eo
   tables: [
     { caption: T('Five ways to negate'), head: [T('Idea'), T('Short form'), T('Long form')], rows: [[T('I am not going'), '안 가요 (an gayo)', '가지 않아요 (gaji anayo)'], [T('I cannot go'), '못 가요 (mot gayo)', '가지 못해요 (gaji motaeyo)'], [T('there is none'), '없어요 (eopseoyo)', T('none')], [T('it is not a book'), '책이 아니에요 (chaegi anieyo)', T('none')], [T('do not go!'), T('none'), '가지 마세요 (gaji maseyo)']] },
   ],
-  exercise: { kind: 'choose', prompt: T('"I cannot go" (it is impossible for me) is:'), options: [T('안 가요'), T('가지 마세요'), T('못 가요')], answer: 2, explanation: T('{못} (mot) says it is not possible. {안 가요} (an gayo) only denies, and {가지 마세요} (gaji maseyo) forbids.') },
+  exercise: { kind: 'choose', prompt: T('"I cannot go" (it is impossible for me) is:'), options: [T('안 가요'), T('가지 마세요'), T('못 가요')], answer: 2, explanation: T('{못} (mot) says it is not possible. {안 가요} (an gayo) only negates, and {가지 마세요} (gaji maseyo) forbids.') },
   exercises: [
     { kind: 'fill', prompt: T('Write the opposite of {있어요} (isseoyo), in one word: 물이 ___. ("There is no water.")'), answer: '없어요', hint: T('The dictionary verb is {없다} (eopda).'), explanation: T('{있다} (itda) has an opposite of its own, {없다} (eopda), with {-어요} (-eoyo) in the present.') },
     { kind: 'choose', prompt: T('Where does {안} (an) go in {기도해요} (gidohaeyo) "I pray"?'), options: [T('기도해요 안'), T('기도해 안 요'), T('기도 안 해요')], answer: 2, explanation: T('In verbs made of noun + {하다} (hada), {안} (an) stands between the noun and {하다} (hada).') },
-    { kind: 'match', prompt: T('Match the sentence with its meaning.'), pairs: [{ a: '안 먹어요', b: T('I do not eat') }, { a: '못 먹어요', b: T('I cannot eat') }, { a: '먹지 마세요', b: T('do not eat') }, { a: '빵이 아니에요', b: T('it is not bread') }], answer: [0, 1, 2, 3], explanation: T('Each negation has its use: deny, say it is impossible, forbid, and say that something is not.') },
+    { kind: 'match', prompt: T('Match the sentence with its meaning.'), pairs: [{ a: '안 먹어요', b: T('I do not eat') }, { a: '못 먹어요', b: T('I cannot eat') }, { a: '먹지 마세요', b: T('do not eat') }, { a: '빵이 아니에요', b: T('it is not bread') }], answer: [0, 1, 2, 3], explanation: T('Each negation has its use: negate, say it is impossible, forbid, and say that something is not.') },
   ],
 };

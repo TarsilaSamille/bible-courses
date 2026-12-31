@@ -57,7 +57,7 @@ Se a frase fala do futuro, {quand} leva futuro: {quand il viendra} «quando ele 
   exercise: { kind: 'choose', prompt: T('«Ele virá» é:'), options: [T('il viendra'), T('il venira'), T('il vient')], answer: 0, explanation: T('A raiz do futuro de {venir} é {viendr-}. {il vient} é presente.') },
   exercises: [
     { kind: 'fill', prompt: T('Complete: «Ils ___ libres» (être, futuro).'), answer: 'seront', hint: T('A raiz é a mesma de {je serai}.'), explanation: T('Raiz {ser-} mais o final de «eles», {-ont}.') },
-    { kind: 'choose', prompt: T('«Quando ele vier, falarei» é:'), options: [T('Quand il viendra, je parlerai'), T('Quand il venait, je parlerai'), T('Quand il viendra, je parlais')], answer: 0, explanation: T('Os dois fatos estão no futuro, e {quand} aceita o futuro.') },
+    { kind: 'choose', prompt: T('«Quando ele vier, falarei» é:'), options: [T('Quand il viendra, je parlerai'), T('Quand il venait, je parlerai'), T('Quand il viendra, je parlais')], answer: 0, explanation: T('Os dois fatos estão no futuro, e aqui {quand} pede o futuro.') },
     { kind: 'match', prompt: T('Ligue a forma ao infinitivo.'), pairs: [{ a: 'aurai', b: 'avoir' }, { a: 'irai', b: 'aller' }, { a: 'ferai', b: 'faire' }, { a: 'verrai', b: 'voir' }], answer: [0, 1, 2, 3], explanation: T('O final {-ai} é regular; o que se aprende é a raiz.') },
   ],
 };

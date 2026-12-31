@@ -50,7 +50,7 @@ Son raros: {cornu} «cuerno», {genu} «rodilla». El plural termina en {-ua}: {
   examples: [
     { text: 'Pater, in manus tuas commendo spiritum meum.', gloss: T('Padre, en tus manos encomiendo mi espíritu.') },
     { text: 'Hæc est dies quam fecit Dominus', gloss: T('Este es el día que hizo el Señor.') },
-    { text: 'Nunc autem manent fides, spes, caritas', gloss: T('Ahora, pues, permanecen la fe, la esperanza y el amor.') },
+    { text: 'Nunc autem manent fides, spes, caritas', gloss: T('Pero ahora permanecen la fe, la esperanza y el amor.') },
   ],
   tables: [
     { caption: T('Cuarta y quinta declinación'), head: [T('Caso'), 'Sing.', 'Plur.', 'Sing. n.', 'Plur. n.', 'Sing.', 'Plur.'], rows: [[T('Nominativo'), 'fructus', 'fructus', 'cornu', 'cornua', 'dies', 'dies'], [T('Genitivo'), 'fructus', 'fructuum', 'cornus', 'cornuum', 'diei', 'dierum'], [T('Dativo'), 'fructui', 'fructibus', 'cornu', 'cornibus', 'diei', 'diebus'], [T('Acusativo'), 'fructum', 'fructus', 'cornu', 'cornua', 'diem', 'dies'], [T('Ablativo'), 'fructu', 'fructibus', 'cornu', 'cornibus', 'die', 'diebus']] },

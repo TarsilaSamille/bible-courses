@@ -37,7 +37,7 @@ Procure pela raiz. Diante de {menulis}, pense: a nasal n pode esconder um t. A r
     { n: '3', text: T('Verbo com {meN-} tem sujeito que age.') },
   ],
   notes: [
-    { label: T('Raízes de uma sílaba'), text: T('Raízes muito curtas recebem {menge-}: {cek} «conferir» dá {mengecek}.') },
+    { label: T('Raízes de uma sílaba e exceções'), text: T('Raízes muito curtas recebem {menge-}: {cek} «conferir» dá {mengecek}. E há exceções à queda da letra: {mempunyai}, de {punya}, guarda o p.') },
   ],
   examples: [
     { text: 'Allah melihat bahwa terang itu baik', gloss: T('Deus viu que a luz era boa.') },

@@ -44,7 +44,7 @@ Lo contrario de {sudah} es {belum} «todavía no»: {dia belum datang} «él tod
     { text: 'Dia belum percaya.', gloss: T('Él todavía no cree.') },
   ],
   tables: [
-    { caption: T('Antes del verbo'), head: [T('Palabra'), T('Sentido'), T('Ejemplo')], rows: [['sudah', T('ya'), 'dia sudah datang'], ['sedang', T('en curso'), 'dia sedang datang'], ['akan', T('futuro'), 'dia akan datang'], ['belum', T('todavía no'), 'dia belum datang']] },
+    { caption: T('Antes del verbo'), head: [T('Palabra'), T('Sentido'), T('Ejemplo')], rows: [['sudah', T('ya'), 'dia sudah datang'], ['sedang', T('en curso'), 'dia sedang berdoa'], ['akan', T('futuro'), 'dia akan datang'], ['belum', T('todavía no'), 'dia belum datang']] },
   ],
   exercise: { kind: 'choose', prompt: T('¿Cómo se dice «él no es profeta»?'), options: [T('Dia tidak nabi'), T('Dia bukan nabi'), T('Dia belum tidak nabi')], answer: 1, explanation: T('{nabi} es un nombre, y los nombres se niegan con {bukan}.') },
   exercises: [

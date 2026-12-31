@@ -14,7 +14,7 @@ O nominativo termina em u. É o caso do sujeito e, na frase sem verbo, também d
 
 ## Final a: quem recebe a ação
 
-O acusativo termina em a. É o caso do objeto: em {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) «Deus viu a luz», a luz é o que se vê. Também é o caso do que vem depois de {كَانَ}, e de muitas expressões de tempo.
+O acusativo termina em a. É o caso do objeto: em {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) «Deus viu a luz», a luz é o que se vê. Também é o caso do que se diz do sujeito depois de {كَانَ}, e de muitas expressões de tempo.
 
 ## Final i: depois de preposição
 

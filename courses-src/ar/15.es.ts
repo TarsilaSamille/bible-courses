@@ -45,7 +45,7 @@ Ahora el verbo va en femenino, con «vida»: {كَانَتِ الْحَيَاة�
   ],
   examples: [
     { text: 'فِي الْبَدْءِ كَانَ الْكَلِمَةُ، وَالْكَلِمَةُ كَانَ عِنْدَ اللهِ', translit: 'fī l-badʾi kāna l-kalimatu, wa-l-kalimatu kāna ʿinda llāhi', gloss: T('En el principio era el Verbo, y el Verbo estaba junto a Dios.') },
-    { text: 'كُلُّ شَيْءٍ بِهِ كَانَ', translit: 'kullu shayʾin bihi kāna', gloss: T('Todo fue hecho por él.') },
+    { text: 'كُلُّ شَيْءٍ بِهِ كَانَ', translit: 'kullu shayʾin bihi kāna', gloss: T('Todo llegó a existir por él.') },
     { text: 'فِيهِ كَانَتِ الْحَيَاةُ، وَالْحَيَاةُ كَانَتْ نُورَ النَّاسِ', translit: 'fīhi kānati l-ḥayātu, wa-l-ḥayātu kānat nūra n-nāsi', gloss: T('En él estaba la vida, y la vida era la luz de los hombres.') },
     { text: 'وَالظُّلْمَةُ لَمْ تُدْرِكْهُ', translit: 'wa-ẓ-ẓulmatu lam tudrikhu', gloss: T('Y las tinieblas no la alcanzaron.') },
   ],

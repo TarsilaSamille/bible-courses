@@ -44,7 +44,7 @@ The Bible also uses the {passato remoto}, a single word: {disse} "said", {venne}
     { label: T('Partire'), text: T('"I left" is {sono partito}, with {essere}, because it is a verb of going, like {andare}.') },
   ],
   examples: [
-    { text: 'È venuto in casa sua e i suoi non l’hanno ricevuto', gloss: T('He came to his own, and his own did not receive him.') },
+    { text: 'È venuto in casa sua e i suoi non l’hanno ricevuto', gloss: T('He came to his own home, and his own did not receive him.') },
     { text: 'Perché mi hai visto, tu hai creduto', gloss: T('Because you have seen me, you have believed.') },
     { text: 'E la Parola è diventata carne', gloss: T('And the Word became flesh.') },
   ],

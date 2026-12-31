@@ -55,7 +55,7 @@ export default {
     { text: 'quem é este que até o vento e o mar lhe obedecem?', gloss: T('Who is this, that even the wind and the sea obey him?') },
   ],
   tables: [
-    { caption: T('The forms of the passage'), head: [T('Verse'), T('Form'), T('What it is')], rows: [['35', 'Passemos', T('invitation to "us"')], ['37', 'subiam', T('imperfect, setting')], ['38', 'dormindo', T('gerund, in progress')], ['38', 'pereçamos', T('subjunctive, "we"')], ['39', 'Cala-te', T('command to tu')], ['40', 'sois', T('present, vós')]] },
+    { caption: T('The forms of the passage'), head: [T('Verse'), T('Form'), T('What it is')], rows: [['35', 'Passemos', T('invitation to "us"')], ['37', 'subiam', T('imperfect, setting')], ['38', 'dormindo', T('gerund, in progress')], ['38', 'pereçamos', T('subjunctive, "we"')], ['39', 'Cala-te', T('command to {tu}')], ['40', 'sois', T('present, {vós}')]] },
   ],
   exercise: { kind: 'choose', prompt: T('To whom does Jesus say {Cala-te}?'), options: [T('to the disciples'), T('to the sea'), T('to the crowd')], answer: 1, explanation: T('The verse says {disse ao mar}, and {te} is singular.') },
   exercises: [

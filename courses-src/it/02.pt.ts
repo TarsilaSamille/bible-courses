@@ -51,7 +51,7 @@ No infinitivo em {-are} e {-ire} a força cai no {a} e no {i}: parlÀre, finÌre
   tables: [
     { caption: T('Presente das três famílias'), head: [T('Pessoa'), 'parlare', 'leggere', 'dormire', 'finire'], rows: [['io', 'parlo', 'leggo', 'dormo', 'finisco'], ['tu', 'parli', 'leggi', 'dormi', 'finisci'], ['lui, lei', 'parla', 'legge', 'dorme', 'finisce'], ['noi', 'parliamo', 'leggiamo', 'dormiamo', 'finiamo'], ['voi', 'parlate', 'leggete', 'dormite', 'finite'], ['loro', 'parlano', 'leggono', 'dormono', 'finiscono']] },
   ],
-  exercise: { kind: 'choose', prompt: T('«Nós lemos» é:'), options: [T('leggete'), T('leggono'), T('leggiamo')], answer: 2, explanation: T('{-iamo} é o final de «nós» em todos os verbos.') },
+  exercise: { kind: 'choose', prompt: T('«Nós lemos» é:'), options: [T('leggete'), T('leggono'), T('leggiamo')], answer: 2, explanation: T('No presente, {-iamo} é o final de «nós» em todos os verbos.') },
   exercises: [
     { kind: 'fill', prompt: T('Complete: «Dio ___ il mondo» (amare, presente).'), answer: 'ama', hint: T('«Ele», verbo em -are.'), explanation: T('Nos verbos em {-are}, a terceira pessoa termina em {-a}.') },
     { kind: 'choose', prompt: T('Qual forma de {capire} está certa?'), options: [T('io capo'), T('noi capisciamo'), T('io capisco')], answer: 2, explanation: T('{capire} segue {finire}: {-isc-} em «eu», mas não em «nós» ({capiamo}).') },

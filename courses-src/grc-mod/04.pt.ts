@@ -42,7 +42,7 @@ Com {εσείς} e o verbo no plural fala-se também a uma só pessoa, com respe
   rules: [
     { n: '1', text: T('{είμαι}: είμαι, είσαι, είναι, είμαστε, είστε, είναι.') },
     { n: '2', text: T('{έχω}: έχω, έχεις, έχει, έχουμε, έχετε, έχουν.') },
-    { n: '3', text: T('{δεν} fica logo antes do verbo.') },
+    { n: '3', text: T('{δεν} vem antes do verbo.') },
   ],
   notes: [
     { label: T('Duas formas vivas'), text: T('Para «vós sois» você ouvirá {είστε} e também {είσαστε} (ísaste). Para «eles têm», {έχουν} e, na conversa, {έχουνε} (ékhune). O sentido é o mesmo.') },

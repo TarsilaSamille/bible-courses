@@ -12,7 +12,7 @@ export default {
 
 A maioria dos femininos termina em {ة} (tāʾ marbūṭa): {مَلِك} (malik) «rei», {مَلِكَة} (malika) «rainha», {كَلِمَة} (kalima) «palavra». Antes dela a vogal é a.
 
-No fim da fala ela soa só a. Quando a palavra se liga à seguinte, soa t: {كَلِمَةُ اللهِ} (kalimatu llāhi) «a palavra de Deus».
+Em pausa, no fim da frase, ela soa só a. Quando a palavra se liga à seguinte, soa t: {كَلِمَةُ اللهِ} (kalimatu llāhi) «a palavra de Deus».
 
 ## Femininos sem marca
 

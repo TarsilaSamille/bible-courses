@@ -57,7 +57,7 @@ Some exist only this way: {arrepentirse} "to repent". {acordarse de} is "to reme
   ],
   exercise: { kind: 'choose', prompt: T('{El niño se durmió} means that he:'), options: [T('fell asleep'), T('woke up'), T('put someone to sleep')], answer: 0, explanation: T('{dormirse} marks the moment when sleep begins.') },
   exercises: [
-    { kind: 'fill', prompt: T('Fill in: "Yo ___ llamo Juan".'), answer: 'me', hint: T('The pronoun is the same person as the verb.'), explanation: T('With {yo}, the reflexive is {me}: {me llamo Juan} is giving one\'s own name.') },
+    { kind: 'fill', prompt: T('Fill in: "Yo ___ llamo Juan" ("My name is John").'), answer: 'me', hint: T('The pronoun is the same person as the verb.'), explanation: T('With {yo}, the reflexive is {me}: {me llamo Juan} is giving one\'s own name.') },
     { kind: 'choose', prompt: T('Which sentence is right?'), options: [T('Quiero levantarme'), T('Quiero levantarse'), T('Quiero me levanto')], answer: 0, explanation: T('The one who wants and the one who gets up is "I", and the pronoun is attached to the infinitive.') },
     { kind: 'match', prompt: T('Match the verb with its meaning.'), pairs: [{ a: 'ir', b: T('to go somewhere') }, { a: 'irse', b: T('to leave the place') }, { a: 'dormir', b: T('to be asleep') }, { a: 'dormirse', b: T('to begin to sleep') }], answer: [0, 1, 2, 3], explanation: T('The {se} changes the point of view: it shows the leaving or the beginning.') },
   ],

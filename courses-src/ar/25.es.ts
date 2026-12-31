@@ -10,7 +10,7 @@ export default {
 
 ## Pasado: u, i
 
-{كَتَبَ} (kataba) «escribió» pasa a {كُتِبَ} (kutiba) «fue escrito». En los derivados vale lo mismo: {أَرْسَلَ} (arsala), {أُرْسِلَ} (ursila) «fue enviado»; {عَلَّمَ} (ʿallama), {عُلِّمَ} (ʿullima) «fue enseñado». Las vocales van antes de la última letra: u al comienzo, i al final.
+{كَتَبَ} (kataba) «escribió» pasa a {كُتِبَ} (kutiba) «fue escrito». En los derivados vale lo mismo: {أَرْسَلَ} (arsala), {أُرْسِلَ} (ursila) «fue enviado»; {عَلَّمَ} (ʿallama), {عُلِّمَ} (ʿullima) «fue enseñado». Las vocales son u al comienzo e i antes de la última letra.
 
 ## Presente: u, a
 

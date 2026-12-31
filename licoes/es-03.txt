@@ -394,7 +394,7 @@ h Forma | Form | Forma || Verbo ser | Verb ser | Verbo ser || Possessivo | Posse
 - ustedes || son || su || los, las, les
 ? Como se diz «a senhora tem», com respeito? | How do you say "you have" with respect, to one person? | ¿Qué forma muestra respeto a una sola persona? :: usted tiene ;; usted tienes ;; tú tienes :: {usted} leva o verbo na terceira pessoa. {tú tienes} é familiar. | {usted} takes the verb in the third person. {tú tienes} is familiar. | {usted} lleva el verbo en tercera persona. {tú tienes} es familiar.
 _ Complete: «Vosotros ___ la luz» ({ser}, presente). | Fill in: "Vosotros ___ la luz" ({ser}, present). | Completa: «Vosotros ___ la luz» ({ser}, presente). :: sois :: Termina em {-is}, como {estáis}. | It ends in {-is}, like {estáis}. | Termina en {-is}, como {estáis}. :: Com {vosotros}, o presente de {ser} é {sois}. | With {vosotros}, the present of {ser} is {sois}. | Con {vosotros}, el presente de {ser} es {sois}.
-? No México, a mãe chama os dois filhos. Qual frase é natural? | In Mexico, a mother calls her two sons. Which sentence is natural? | En México, una madre habla a sus dos hijos. ¿Qué frase es natural? :: Ustedes son mis hijos ;; Vosotros sois mis hijos ;; Usted es mis hijos :: Na América, o plural de {tú} é {ustedes}. {vosotros} é da Espanha. | In the Americas the plural of {tú} is {ustedes}. {vosotros} belongs to Spain. | En América el plural de {tú} es {ustedes}. {vosotros} es propio de España.
+? No México, a mãe fala com os dois filhos. Qual frase é natural? | In Mexico, a mother speaks to her two sons. Which sentence is natural? | En México, una madre habla a sus dos hijos. ¿Qué frase es natural? :: Ustedes son mis hijos ;; Vosotros sois mis hijos ;; Usted es mis hijos :: Na América, o plural de {tú} é {ustedes}. {vosotros} é da Espanha. | In the Americas the plural of {tú} is {ustedes}. {vosotros} belongs to Spain. | En América el plural de {tú} es {ustedes}. {vosotros} es propio de España.
 & Ligue a forma ao possessivo. | Match the form with the possessive. | Une la forma con el posesivo. :: tú = tu casa ;; usted = su casa ;; vosotros = vuestra casa :: Cada tratamento tem sua série de palavras. | Each form of address has its own set of words. | Cada trato tiene su serie de palabras.
 
 # Os possessivos | Possessives | Los posesivos
@@ -667,7 +667,7 @@ En plural puede ser recíproco: {se aman}. Para que quede claro, se añade {unos
 
 ## Verbos que piden se
 
-Algunos solo existen así: {arrepentirse}. {acordarse de} es lo mismo que «recordar», pero este no lleva pronombre ni preposición: {me acuerdo de ti}.
+Algunos solo existen así: {arrepentirse}. {acordarse de}, como en {me acuerdo de ti}, es lo mismo que «recordar», que no lleva pronombre ni preposición.
 
 ## Con se, otro sentido
 
@@ -699,7 +699,7 @@ h Pessoa | Person | Persona || Presente | Present | Presente || Pretérito | Pre
 - vosotros || os levantáis || os levantasteis
 - ellos, ustedes || se levantan || se levantaron
 ? {El niño se durmió} quer dizer que ele: | {El niño se durmió} means that he: | {El niño se durmió} quiere decir que él: :: adormeceu | fell asleep | empezó a dormir ;; acordou | woke up | dejó de dormir ;; pôs alguém para dormir | put someone to sleep | hizo dormir a otro :: {dormirse} marca o momento em que o sono começa. | {dormirse} marks the moment when sleep begins. | {dormirse} marca el momento en que empieza el sueño.
-_ Complete: «Yo ___ llamo Juan». | Fill in: "Yo ___ llamo Juan". | Completa: «Yo ___ llamo Juan». :: me :: O pronome é da mesma pessoa que o verbo. | The pronoun is the same person as the verb. | El pronombre es de la misma persona que el verbo. :: Com {yo}, o reflexivo é {me}: {me llamo Juan} é dizer o próprio nome. | With {yo}, the reflexive is {me}: {me llamo Juan} is giving one's own name. | Con {yo}, el reflexivo es {me}: {me llamo Juan} es decir el propio nombre.
+_ Complete: «Yo ___ llamo Juan» («Meu nome é João»). | Fill in: "Yo ___ llamo Juan" ("My name is John"). | Completa: «Yo ___ llamo Juan» (Juan es mi nombre). :: me :: O pronome é da mesma pessoa que o verbo. | The pronoun is the same person as the verb. | El pronombre es de la misma persona que el verbo. :: Com {yo}, o reflexivo é {me}: {me llamo Juan} é dizer o próprio nome. | With {yo}, the reflexive is {me}: {me llamo Juan} is giving one's own name. | Con {yo}, el reflexivo es {me}: {me llamo Juan} es decir el propio nombre.
 ? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: Quiero levantarme ;; Quiero levantarse ;; Quiero me levanto :: Quem quer e quem se levanta é «eu», e o pronome vai preso ao infinitivo. | The one who wants and the one who gets up is "I", and the pronoun is attached to the infinitive. | Quien quiere y quien se levanta es «yo», y el pronombre va unido al infinitivo.
 & Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: ir = dirigir-se a um lugar | to go somewhere | dirigirse a un lugar ;; irse = deixar o lugar | to leave the place | dejar el lugar ;; dormir = estar no sono | to be asleep | estar en el sueño ;; dormirse = entrar no sono | to begin to sleep | entrar en el sueño :: O {se} muda o ponto de vista: mostra a partida ou o começo. | The {se} changes the point of view: it shows the leaving or the beginning. | El {se} cambia el punto de vista: muestra la partida o el comienzo.
 
@@ -905,7 +905,7 @@ h Fala de | About | Habla de || Afirmativo | Affirmative | Afirmativo || Negativ
 ? Qual frase está certa? | Which sentence is right? | ¿Qué frase es correcta? :: No veo a nadie ;; Veo a nadie ;; Nadie no veo :: {nadie} vem depois do verbo, então {no} é necessário antes. | {nadie} comes after the verb, so {no} is needed before it. | {nadie} va detrás del verbo, así que hace falta {no} delante.
 _ Complete com a forma curta de {ninguno}: «___ hombre». | Fill in with the short form of {ninguno}: "___ hombre". | Completa con la forma corta de {ninguno}: «___ hombre». :: ningún :: Cai a última vogal. | The last vowel drops. | Cae la última vocal. :: Antes de nome masculino singular, {ninguno} vira {ningún}, com acento. | Before a masculine singular noun, {ninguno} becomes {ningún}, with an accent. | Ante nombre masculino singular, {ninguno} pasa a {ningún}, con tilde.
 ? {No temeré mal alguno} quer dizer: | {No temeré mal alguno} means: | {No temeré mal alguno} quiere decir: :: Não temerei nenhum mal | I will fear no evil | No temeré ningún mal ;; Temerei algum mal | I will fear some evil | Temeré algún mal ;; Não temerei certo mal, mas outros sim | I will not fear one evil, but I will others | No temeré cierto mal, pero otros sí :: Depois do nome, em frase negativa, {alguno} vale {ninguno}. | After the noun, in a negative sentence, {alguno} means {ninguno}. | Detrás del nombre, en frase negativa, {alguno} vale {ninguno}.
-& Ligue os contrários. | Match the opposites. | Une los contrarios. :: alguien = nadie ;; todo = nada ;; alguno = ninguno ;; también = tampoco :: {nadie} nega pessoas, {nada} nega coisas, {ninguno} nega dentro de um grupo. | {nadie} denies people, {nada} denies things, {ninguno} denies within a group. | {nadie} niega personas, {nada} niega cosas, {ninguno} niega dentro de un grupo.
+& Ligue os contrários. | Match the opposites. | Une los contrarios. :: alguien = nadie ;; todo = nada ;; alguno = ninguno ;; también = tampoco :: {nadie} nega pessoas, {nada} nega coisas, {ninguno} nega dentro de um grupo. | {nadie} negates people, {nada} negates things, {ninguno} negates within a group. | {nadie} niega personas, {nada} niega cosas, {ninguno} niega dentro de un grupo.
 
 # As palavras de pergunta | Question words | Las palabras de pregunta
 ~ ¿quién?, ¿qué?, ¿cuál?, ¿dónde?
@@ -996,7 +996,7 @@ r A preposição abre a pergunta: {¿con quién?}, {¿de dónde?}. | The preposi
 n Pergunta e resposta | Question and answer | Pregunta y respuesta :: {¿por qué?}, duas palavras com acento, pergunta; {porque}, uma palavra sem acento, responde: {¿Por qué lloras? Porque estoy solo}. | {¿por qué?}, two words with an accent, asks; {porque}, one word without it, answers: {¿Por qué lloras? Porque estoy solo} "Why are you crying? Because I am alone". | {¿por qué?}, dos palabras con tilde, pregunta; {porque}, una palabra sin tilde, responde: {¿Por qué lloras? Porque estoy solo}.
 x Mujer, ¿por qué lloras? [JHN.20.13] :: Mulher, por que choras? | Woman, why are you weeping? | ¿Cuál es el motivo de tus lágrimas?
 x ¿Y quién es mi prójimo? [LUK.10.29] :: E quem é o meu próximo? | And who is my neighbor? | ¿A qué persona debo tratar como próxima?
-x ¿Cuál es su nombre? [EXO.3.13] :: Qual é o seu nome? | What is his name? | ¿Cómo se llama?
+x ¿Cuál es su nombre? [EXO.3.13] :: Qual é o nome dele? | What is his name? | ¿Cómo se llama?
 t Perguntar | Asking | Preguntar
 h Palavra | Word | Palabra || Pergunta por | Asks for | Pregunta por
 - ¿quién? || pessoa | person | persona

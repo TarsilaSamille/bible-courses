@@ -58,7 +58,7 @@ O grupo comparado vai no genitivo: {minimus Apostolorum} «o menor dos apóstolo
   exercise: { kind: 'choose', prompt: T('Em {Pater major me est}, por que {me}?'), options: [T('é objeto direto'), T('é ablativo, «do que eu»'), T('é sujeito de {est}')], answer: 1, explanation: T('Sem {quam}, o segundo termo da comparação vai no ablativo.') },
   exercises: [
     { kind: 'fill', prompt: T('Complete: «Petrus ___ est quam servus» («Pedro é mais forte do que o servo»; use {fortis}).'), answer: 'fortior', hint: T('Comparativo masculino, nominativo.'), explanation: T('À base {fort-} junta-se o final do comparativo masculino e feminino.') },
-    { kind: 'choose', prompt: T('«Palavra mais forte» ({verbum}, neutro) é:'), options: [T('verbum fortior'), T('verbum fortius'), T('verbum fortissimum')], answer: 1, explanation: T('O comparativo neutro termina em {-ius}. {fortissimum} é superlativo.') },
+    { kind: 'choose', prompt: T('«Uma palavra mais forte» ({verbum}, neutro) é:'), options: [T('verbum fortior'), T('verbum fortius'), T('verbum fortissimum')], answer: 1, explanation: T('O comparativo neutro termina em {-ius}. {fortissimum} é superlativo.') },
     { kind: 'match', prompt: T('Ligue o adjetivo ao comparativo.'), pairs: [{ a: 'bonus', b: 'melior' }, { a: 'malus', b: 'pejor' }, { a: 'magnus', b: 'major' }, { a: 'parvus', b: 'minor' }], answer: [0, 1, 2, 3], explanation: T('Estes quatro mudam de base, como «bom» e «melhor».') },
   ],
 };

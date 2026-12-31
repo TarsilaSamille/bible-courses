@@ -57,7 +57,7 @@ export default {
   ],
   exercise: { kind: 'choose', prompt: T('En {וַיַּרְא אֱלֹהִים כִּי־טוֹב}, ¿cómo se traduce {כִּי}?'), options: [T('si'), T('o'), T('que')], answer: 2, explanation: T('Después de «vio», {כִּי} introduce lo que se vio: «que era bueno».') },
   exercises: [
-    { kind: 'fill', prompt: T('Escribe la partícula que quiere decir «si», de condición: ___'), answer: 'אִם', hint: T('Dos letras: alef y mem final.'), explanation: T('{אִם} con «i» es «si»; con «e» larga, {אֵם} es «madre».') },
+    { kind: 'fill', prompt: T('Escribe la partícula que quiere decir «si», de condición: ___'), answer: 'אִם', hint: T('Es la palabra que abre el ejemplo de Isaías 1:18.'), explanation: T('{אִם} con «i» es «si»; con «e» larga, {אֵם} es «madre».') },
     { kind: 'choose', prompt: T('¿Qué dice Isaías con {הִנְנִי}?'), options: [T('envíame'), T('¿quién irá?'), T('heme aquí')], answer: 2, explanation: T('Es {הִנֵּה} con el sufijo «yo»; {שְׁלָחֵנִי} (shelaḥeni) es lo que significa «envíame».') },
     { kind: 'match', prompt: T('Une la partícula con su sentido.'), pairs: [{ a: 'גַּם', b: T('también') }, { a: 'אוֹ', b: T('o') }, { a: 'רַק', b: T('solamente') }, { a: 'הִנֵּה', b: T('he aquí') }], answer: [0, 1, 2, 3], explanation: T('De estas cuatro, {הִנֵּה} es la que recibe sufijos.') },
   ],

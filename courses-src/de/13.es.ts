@@ -16,7 +16,7 @@ Los masculinos de {-n} mantienen esa terminación: {des Menschen}, {des Herrn}. 
 
 ## Nombres propios
 
-Ganan {-s} y van delante: {Gottes Wort} «la palabra de Dios», {Davids Sohn} «el hijo de David». El nombre que sigue pierde el artículo.
+Ganan {-s} y suelen ir delante: {Gottes Wort} «la palabra de Dios», {Davids Sohn} «el hijo de David». El nombre que sigue pierde el artículo.
 
 ## Preposiciones
 

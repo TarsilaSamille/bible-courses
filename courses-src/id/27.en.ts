@@ -49,7 +49,7 @@ In verse 4 the psalmist stops speaking about God and starts speaking to him: {En
   ],
   exercise: { kind: 'choose', prompt: T('What is the root of {menuntun}?'), options: [T('tuntun'), T('nuntun'), T('untun')], answer: 0, explanation: T('The t drops after {meN-}, so the root begins with t.') },
   exercises: [
-    { kind: 'fill', prompt: T('Fill in: "Ia menyegarkan jiwa___" ("he refreshes my soul").'), answer: 'ku', hint: T('"My".'), explanation: T('{-ku} joins the word: {jiwaku}.') },
+    { kind: 'fill', prompt: T('Fill in "my soul", from {jiwa}: "Ia menyegarkan ___" ("he refreshes my soul").'), answer: 'jiwaku', hint: T('The owner attaches to the end of the word.'), explanation: T('{-ku} joins the word: {jiwaku}.') },
     { kind: 'choose', prompt: T('What changes in verse 4?'), options: [T('the psalmist starts speaking to God'), T('God starts speaking'), T('the psalmist speaks to the enemy')], answer: 0, explanation: T('{Ia} "he" gives way to {Engkau} "you".') },
     { kind: 'match', prompt: T('Match the word with its meaning.'), pairs: [{ a: 'jiwaku', b: T('my soul') }, { a: 'kepalaku', b: T('my head') }, { a: 'tongkat-Mu', b: T('your staff') }, { a: 'nama-Nya', b: T('his name') }], answer: [0, 1, 2, 3], explanation: T('The end of the word tells whose it is.') },
   ],

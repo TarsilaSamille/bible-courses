@@ -50,7 +50,7 @@ O acento continua: {no sé dónde está} «não sei onde está». As mesmas pala
   examples: [
     { text: 'Mujer, ¿por qué lloras?', gloss: T('Mulher, por que choras?') },
     { text: '¿Y quién es mi prójimo?', gloss: T('E quem é o meu próximo?') },
-    { text: '¿Cuál es su nombre?', gloss: T('Qual é o seu nome?') },
+    { text: '¿Cuál es su nombre?', gloss: T('Qual é o nome dele?') },
   ],
   tables: [
     { caption: T('Perguntar'), head: [T('Palavra'), T('Pergunta por')], rows: [['¿quién?', T('pessoa')], ['¿qué?', T('coisa, definição')], ['¿cuál?', T('escolha')], ['¿dónde?', T('lugar')], ['¿cuándo?', T('tempo')], ['¿cómo?', T('modo')], ['¿cuánto?', T('quantidade')]] },

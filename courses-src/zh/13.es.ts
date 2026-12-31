@@ -44,7 +44,7 @@ La causa puede ir después, como en 1 Juan 4:19.
     { n: '3', text: T('{和} (hé) une nombres, no frases.') },
   ],
   notes: [
-    { label: T('Las bienaventuranzas'), text: T('En Mateo 5:3-10 cada versículo tiene el mismo molde: «… {有福了} {因为} (yīnwèi)…». Primero va quién es dichoso, después la razón.') },
+    { label: T('Las bienaventuranzas'), text: T('En Mateo 5:3-10 cada versículo tiene el mismo molde: «… {有福了} (yǒu fú le) {因为} (yīnwèi)…». Primero va quién es dichoso, después la razón.') },
   ],
   examples: [
     { text: '虚心的人有福了！因为天国是他们的。', translit: 'Xūxīn de rén yǒu fú le! Yīnwèi tiānguó shì tāmen de.', gloss: T('Dichosos los humildes, porque el reino de los cielos es de ellos.') },

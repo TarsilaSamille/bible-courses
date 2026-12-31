@@ -48,7 +48,7 @@ export default {
   ],
   exercise: { kind: 'choose', prompt: T('What does {hatimu} mean?'), options: [T('my heart'), T('his heart'), T('your heart')], answer: 2, explanation: T('{-mu} is second person. "My heart" is {hatiku}.') },
   exercises: [
-    { kind: 'fill', prompt: T('Fill in: "Tuhan adalah gembala___" ("the Lord is my shepherd").'), answer: 'ku', hint: T('It is the attached form of aku.'), explanation: T('{-ku} attaches to the noun: {gembalaku}.') },
+    { kind: 'fill', prompt: T('Fill in "my shepherd", from {gembala}: "Tuhan adalah ___" ("the Lord is my shepherd").'), answer: 'gembalaku', hint: T('Add the attached form of aku to the noun.'), explanation: T('{-ku} attaches to the noun: {gembalaku}.') },
     { kind: 'choose', prompt: T('How do you say "Maria\'s book"?'), options: [T('Maria buku'), T('buku dari Maria'), T('buku Maria')], answer: 2, explanation: T('Just put the owner after the thing. {buku dari Maria} would be "a book that comes from Maria".') },
     { kind: 'match', prompt: T('Match the form with its meaning.'), pairs: [{ a: 'namaku', b: T('my name') }, { a: 'namamu', b: T('your name') }, { a: 'namanya', b: T('his name') }, { a: 'nama mereka', b: T('their name') }], answer: [0, 1, 2, 3], explanation: T('Only {-ku}, {-mu} and {-nya} attach; the others stay separate.') },
   ],

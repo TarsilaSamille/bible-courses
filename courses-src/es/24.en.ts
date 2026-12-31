@@ -54,7 +54,7 @@ With {usted} go {su}, {lo}, {la}, {le}: {usted y su casa} "you and your house". 
   exercise: { kind: 'choose', prompt: T('How do you say "you have" with respect, to one person?'), options: [T('usted tiene'), T('usted tienes'), T('tú tienes')], answer: 0, explanation: T('{usted} takes the verb in the third person. {tú tienes} is familiar.') },
   exercises: [
     { kind: 'fill', prompt: T('Fill in: "Vosotros ___ la luz" ({ser}, present).'), answer: 'sois', hint: T('It ends in {-is}, like {estáis}.'), explanation: T('With {vosotros}, the present of {ser} is {sois}.') },
-    { kind: 'choose', prompt: T('In Mexico, a mother calls her two sons. Which sentence is natural?'), options: [T('Ustedes son mis hijos'), T('Vosotros sois mis hijos'), T('Usted es mis hijos')], answer: 0, explanation: T('In the Americas the plural of {tú} is {ustedes}. {vosotros} belongs to Spain.') },
+    { kind: 'choose', prompt: T('In Mexico, a mother speaks to her two sons. Which sentence is natural?'), options: [T('Ustedes son mis hijos'), T('Vosotros sois mis hijos'), T('Usted es mis hijos')], answer: 0, explanation: T('In the Americas the plural of {tú} is {ustedes}. {vosotros} belongs to Spain.') },
     { kind: 'match', prompt: T('Match the form with the possessive.'), pairs: [{ a: 'tú', b: 'tu casa' }, { a: 'usted', b: 'su casa' }, { a: 'vosotros', b: 'vuestra casa' }], answer: [0, 1, 2], explanation: T('Each form of address has its own set of words.') },
   ],
 };

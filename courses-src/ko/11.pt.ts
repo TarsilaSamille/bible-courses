@@ -6,7 +6,7 @@ export default {
   subtitle: T('안 가요, 못 가요, 가지 마세요'),
   section: T('O verbo'),
   bibleRef: ['ISA.41.10', '1CO.13.4', 'JHN.14.6'],
-  body: C(`O coreano separa «não quero, não faço» de «não consigo», e tem uma forma própria para proibir.
+  body: C(`O coreano separa «não faço» de «não consigo», e tem uma forma própria para proibir.
 
 ## O não simples
 

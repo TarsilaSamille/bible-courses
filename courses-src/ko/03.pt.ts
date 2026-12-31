@@ -10,7 +10,7 @@ export default {
 
 ## Três papéis
 
-{은/는} (eun/neun) marca o tema, aquilo de que se fala. {이/가} (i/ga) marca o sujeito, quem faz ou quem existe. {을/를} (eul/reul) marca o objeto, aquilo que recebe a ação.
+{은/는} (eun/neun) marca o tema, aquilo de que se fala. {이/가} (i/ga) marca o sujeito, quem faz ou o que existe. {을/를} (eul/reul) marca o objeto, aquilo que recebe a ação.
 
 ## Por que duas formas
 

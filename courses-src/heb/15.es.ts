@@ -58,6 +58,6 @@ Piel, Pual, Hifil, Hofal e Hitpael ponen {מ} delante: {מְדַבֵּר} (medab
   exercises: [
     { kind: 'fill', prompt: T('Escribe el participio pasivo de {כָּתַב}: ___ «escrito».'), answer: ['כָּתוּב', 'כָּתֻב'], hint: T('Entre las dos últimas letras entra la vocal «u».'), explanation: T('El pasivo del Qal tiene «a» y después «u»: katuv.') },
     { kind: 'choose', prompt: T('{אֹיֵב} (oyev) «enemigo» tiene la forma de:'), options: [T('un participio activo del Qal'), T('un participio pasivo del Qal'), T('un qatal')], answer: 0, explanation: T('Las vocales son «o» y «e», como en {כֹּתֵב}: «el que odia».') },
-    { kind: 'match', prompt: T('Une el participio con su sentido.'), pairs: [{ a: 'שֹׁמֵר', b: T('que guarda') }, { a: 'כֹּתֵב', b: T('que escribe') }, { a: 'מְדַבֵּר', b: T('que habla') }, { a: 'בָּרוּךְ', b: T('bendito') }], answer: [0, 1, 2, 3], explanation: T('{מְ} delante marca el Piel; «a» y «u» marcan el pasivo.') },
+    { kind: 'match', prompt: T('Une el participio con su sentido.'), pairs: [{ a: 'שֹׁמֵר', b: T('que guarda') }, { a: 'כֹּתֵב', b: T('que escribe') }, { a: 'מְדַבֵּר', b: T('que habla') }, { a: 'בָּרוּךְ', b: T('bendito') }], answer: [0, 1, 2, 3], explanation: T('{מְ} delante, aquí, es del Piel; «a» y «u» marcan el pasivo.') },
   ],
 };

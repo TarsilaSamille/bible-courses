@@ -28,8 +28,8 @@ Nothing can stand between the {וַ} and the verb. If a negative is needed, the 
     V('וַיַּרְא', 'רָאָה', 'and he saw'),
     V('וַיַּעַשׂ', 'עָשָׂה', 'and he made'),
     V('וַיֵּלֶךְ', 'הָלַךְ', 'and he went'),
-    V('וַיָּבֹא', 'בָּא', 'and he came'),
-    V('קָם', 'קָם', 'to rise'),
+    V('וַיָּבֹא', 'בּוֹא', 'and he came'),
+    V('קָם', 'קוּם', 'to rise'),
     V('לָקַח', 'לָקַח', 'to take'),
     V('יָשַׁב', 'יָשַׁב', 'to sit, dwell'),
     V('יָצָא', 'יָצָא', 'to go out'),
@@ -54,8 +54,8 @@ Nothing can stand between the {וַ} and the verb. If a negative is needed, the 
   ],
   exercise: { kind: 'choose', prompt: T('How is {וַיַּרְא} translated in a narrative?'), options: [T('and he will see'), T('may he see'), T('and he saw')], answer: 2, explanation: T('The wayyiqtol tells a past event, although it is formed from the yiqtol.') },
   exercises: [
-    { kind: 'fill', prompt: T('Complete Genesis 12:4 with the wayyiqtol of {הָלַךְ}: ___ {אַבְרָם} "and Abram went".'), answer: 'וַיֵּלֶךְ', hint: T('The first {ה} of the root does not appear.'), explanation: T('{וַ} with dagesh is added to the yiqtol {יֵלֵךְ}, and the last vowel changes.') },
+    { kind: 'fill', prompt: T('Complete Genesis 12:4 with the wayyiqtol of {הָלַךְ}: ___ {אַבְרָם} "and Abram went".'), answer: 'וַיֵּלֶךְ', hint: T('The first letter of the root, {ה}, does not appear.'), explanation: T('{וַ} with dagesh is added to the yiqtol {יֵלֵךְ}, and the last vowel changes.') },
     { kind: 'choose', prompt: T('What happens to the {נ} of {נָתַן} in {וַיִּתֵּן}?'), options: [T('it becomes {ה}'), T('it moves to the front'), T('it merges into the next letter')], answer: 2, explanation: T('This is why the {תּ} has a dagesh: it counts as two.') },
-    { kind: 'match', prompt: T('Match the wayyiqtol with its dictionary verb.'), pairs: [{ a: 'וַיַּעַשׂ', b: 'עָשָׂה' }, { a: 'וַיָּקָם', b: 'קָם' }, { a: 'וַיָּבֹא', b: 'בָּא' }, { a: 'וַיֹּאמֶר', b: 'אָמַר' }], answer: [0, 1, 2, 3], explanation: T('Take off {וַ} and the prefix {י}, and look for the remaining letters.') },
+    { kind: 'match', prompt: T('Match the wayyiqtol with the "he" form of the qatal.'), pairs: [{ a: 'וַיַּעַשׂ', b: 'עָשָׂה' }, { a: 'וַיָּקָם', b: 'קָם' }, { a: 'וַיָּבֹא', b: 'בָּא' }, { a: 'וַיֹּאמֶר', b: 'אָמַר' }], answer: [0, 1, 2, 3], explanation: T('Take off {וַ} and the prefix {י}, and look for the remaining letters.') },
   ],
 };

@@ -399,7 +399,7 @@ v イスラエル: Isuraeru, Israel | Isuraeru, Israel | Isuraeru, Israel
 r Nomes bíblicos vão em geral em {katakana}. | Bible names are usually in {katakana}. | Los nombres bíblicos van en general en {katakana}.
 r Vogal longa em {katakana}: {ー}. | Long vowel in {katakana}: {ー}. | Vocal larga en {katakana}: {ー}.
 r O l estrangeiro vira r: {パウロ} (Pauro). | Foreign l becomes r: {パウロ} (Pauro). | La l extranjera pasa a r: {パウロ} (Pauro).
-n Do português para o japonês | From Portuguese to Japanese | Del portugués al japonés :: {パン} (pan) «pão» e {キリスト} (Kirisuto) «Cristo» chegaram ao Japão pelo português, no século 16. | {パン} (pan) "bread" and {キリスト} (Kirisuto) "Christ" reached Japan through Portuguese, in the 16th century. | {パン} (pan) «pan» y {キリスト} (Kirisuto) «Cristo» llegaron a Japón por el portugués, en el siglo 16.
+n Do português para o japonês | From Portuguese to Japanese | Del portugués al japonés :: {パン} (pan) «pão» e {キリスト} (Kirisuto) «Cristo» chegaram ao Japão pelo português, no século 16. | {パン} (pan) "bread" and {キリスト} (Kirisuto) "Christ" reached Japan through Portuguese, in the 16th century. | {パン} (pan) «pan» y {キリスト} (Kirisuto) «Cristo» llegaron a Japón por el portugués, en el siglo XVI.
 x わたしが命のパンである [JHN.6.35] :: Watashi ga inochi no pan de aru. :: Eu sou o pão da vida. | I am the bread of life. | Yo soy el pan de la vida.
 x 主イエスを信じなさい [ACT.16.31] :: Shu Iesu o shinjinasai. :: Crê no Senhor Jesus. | Believe in the Lord Jesus. | Cree en el Señor Jesús.
 x その名をヨハネと言った [JHN.1.6] :: Sono na o Yohane to itta. :: O nome dele era João. | His name was John. | Su nombre era Juan.
@@ -610,7 +610,7 @@ n O mesmo kanji, «eu» e «servo» | One kanji, "I" and "servant" | El mismo ka
 x わたしはぶどうの木、あなたがたはその枝である [JHN.15.5] :: Watashi wa budō no ki, anatagata wa sono eda de aru. :: Eu sou a videira, vós sois os ramos dela. | I am the vine, you are its branches. | Yo soy la vid, vosotros sois sus ramas.
 x あなたがわたしと共におられる [PSA.23.4] :: Anata ga watashi to tomo ni orareru. :: Tu estás comigo. | You are with me. | Tú estás conmigo.
 x この本はわたしの本です。 :: Kono hon wa watashi no hon desu. :: Este livro é o meu livro. | This book is my book. | Este libro es mi libro.
-t Quatro distâncias | Four distances | Cuatro distancias
+t Três distâncias e a pergunta | Three distances and the question | Tres distancias y la pregunta
 h Uso | Use | Uso || perto de mim | near me | cerca de mí || perto de você | near you | cerca de ti || longe dos dois | far from both | lejos de los dos || pergunta | question | pregunta
 - coisa | thing | cosa || これ (kore) || それ (sore) || あれ (are) || どれ (dore)
 - com nome | with a noun | con nombre || この (kono) || その (sono) || あの (ano) || どの (dono)
@@ -705,7 +705,7 @@ h Frase | Phrase | Frase || Leitura | Reading | Lectura || Sentido | Meaning | S
 - 町に来る || machi ni kuru || vir à cidade | to come to the town | venir a la ciudad
 - 光を見る || hikari o miru || ver a luz | to see the light | ver la luz
 - 神を知る || Kami o shiru || conhecer a Deus | to know God | conocer a Dios
-? Como se diz «há uma criança»? | How do you say "there is a child"? | ¿Cómo se dice «hay un niño»? :: 子供がいる (kodomo ga iru) ;; 子供がある (kodomo ga aru) ;; 子供をいる (kodomo o iru) :: Com pessoas usa-se {いる} (iru), e quem existe leva {が} (ga). | With people you use {いる} (iru), and the one who exists takes {が} (ga). | Con personas se usa {いる} (iru), y quien existe lleva {が} (ga).
+? No japonês de hoje, como se diz «há uma criança»? | In present-day Japanese, how do you say "there is a child"? | En el japonés de hoy, ¿cómo se dice «hay un niño»? :: 子供がいる (kodomo ga iru) ;; 子供がある (kodomo ga aru) ;; 子供をいる (kodomo o iru) :: Com pessoas usa-se {いる} (iru), e quem existe leva {が} (ga). | With people you use {いる} (iru), and the one who exists takes {が} (ga). | Con personas se usa {いる} (iru), y quien existe lleva {が} (ga).
 _ «Há água»: {水} (mizu) {が} (ga) ___. O verbo em duas letras de hiragana. | "There is water": {水} (mizu) {が} (ga) ___. The verb in two hiragana letters. | «Hay agua»: {水} (mizu) {が} (ga) ___. El verbo en dos letras de hiragana. :: ある :: Água é coisa, não pessoa. | Water is a thing, not a person. | El agua es una cosa, no una persona. :: Para coisas o verbo é {ある} (aru); {いる} (iru) é para pessoas e animais. | For things the verb is {ある} (aru); {いる} (iru) is for people and animals. | Para cosas el verbo es {ある} (aru); {いる} (iru) es para personas y animales.
 ? Qual frase quer dizer «comer pão»? | Which phrase means "to eat bread"? | ¿Qué frase quiere decir «comer pan»? :: パンを食べる (pan o taberu) ;; パンに食べる (pan ni taberu) ;; 食べるパンを (taberu pan o) :: O pão recebe a ação, leva {を} (o), e o verbo fecha a frase. | The bread receives the action, takes {を} (o), and the verb closes the phrase. | El pan recibe la acción, lleva {を} (o), y el verbo cierra la frase.
 & Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: 行く (iku) = ir | to go | ir ;; 来る (kuru) = vir | to come | venir ;; 見る (miru) = ver | to see | ver ;; 言う (iu) = dizer | to say | decir :: Os quatro estão na forma de dicionário, que termina em som de u. | All four are in the dictionary form, which ends in a u sound. | Los cuatro están en la forma de diccionario, que termina en sonido de u.
@@ -1011,7 +1011,7 @@ v 地: chi, terra | chi, earth | chi, tierra
 v 羊: hitsuji, ovelha | hitsuji, sheep | hitsuji, oveja
 v 家: ie, casa | ie, house | ie, casa
 v 父: chichi, pai | chichi, father | chichi, padre
-v 捨てる: suteru, deixar, entregar | suteru, to give up, to lay down | suteru, dejar, entregar
+v 捨てる: suteru, jogar fora, abandonar; dar (a vida) | suteru, to throw away, to abandon; to lay down (one's life) | suteru, tirar, abandonar; dar (la vida)
 r O verbo fecha a frase. | The verb closes the sentence. | El verbo cierra la frase.
 r A partícula vem depois do nome e diz o papel dele. | The particle comes after the noun and tells its role. | La partícula va después del nombre y dice su papel.
 r O que descreve vem antes do que é descrito. | What describes comes before what is described. | Lo que describe va antes de lo descrito.

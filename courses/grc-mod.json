@@ -9,9 +9,9 @@
     "es": "Griego moderno"
   },
   "description": {
-    "pt": "Grego demótico em 13 capítulos: artigo, substantivos, verbos, passiva e subjuntivo.",
-    "en": "Demotic Greek in 13 chapters: articles, nouns, verbs, passive and subjunctive.",
-    "es": "Griego demótico en 13 capítulos: artículo, sustantivos, verbos, pasiva y subjuntivo."
+    "pt": "Grego demótico em 31 capítulos: artigo, substantivos, verbos, passiva e subjuntivo.",
+    "en": "Demotic Greek in 31 chapters: articles, nouns, verbs, passive and subjunctive.",
+    "es": "Griego demótico en 31 capítulos: artículo, sustantivos, verbos, pasiva y subjuntivo."
   },
   "lessons": [
     {
@@ -1326,9 +1326,9 @@
         {
           "n": "3",
           "text": {
-            "pt": "{δεν} fica logo antes do verbo.",
-            "en": "{δεν} stands right before the verb.",
-            "es": "{δεν} va justo delante del verbo."
+            "pt": "{δεν} vem antes do verbo.",
+            "en": "{δεν} comes before the verb.",
+            "es": "{δεν} va delante del verbo."
           }
         }
       ],
@@ -7534,9 +7534,9 @@
         "JHN.8.12"
       ],
       "body": {
-        "pt": "O grego de hoje tem quatro casos. Já vimos dois: o nominativo, de quem age, e o acusativo, do objeto e das preposições. Faltam dois.\n\n## O genitivo: de quem\n\nO artigo é {του}, {της}, {του} no singular e {των} no plural. O masculino em {-ος} e o neutro em {-ο} fazem {-ου}: {του κόσμου} «do mundo», {του βιβλίου} «do livro». O feminino ganha {-ς}: {της ζωής} «da vida», {της εκκλησίας}. Os masculinos em {-ας} e {-ης} perdem o {-ς}: {του πατέρα}, {του μαθητή}. O neutro em {-ί} faz {-ιού}: {του παιδιού}.\n\nNo plural o final é {-ων}: {των μαθητών} «dos discípulos», {των παιδιών}.\n\n## O acento anda\n\nEm nomes antigos de três sílabas ele avança: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.\n\n## O vocativo: chamar\n\n{-ος} vira {-ε}: {Κύριε!} «Senhor!», {Πέτρε!}, {φίλε!}. Os outros masculinos só perdem o {-ς}: {Πατέρα!}. Femininos e neutros não mudam: {Μαρία!}\n\n## A quem se dá\n\n«A alguém» se diz com {σε} e acusativo: {Δίνω το ψωμί στον Πέτρο} «dou o pão a Pedro».",
-        "en": "Today's Greek has four cases. We have seen two: the nominative, for the one who acts, and the accusative, for the object and after prepositions. Two are left.\n\n## The genitive: whose\n\nThe article is {του}, {της}, {του} in the singular and {των} in the plural. Masculines in {-ος} and neuters in {-ο} make {-ου}: {του κόσμου} \"of the world\", {του βιβλίου} \"of the book\". Feminines gain {-ς}: {της ζωής} \"of life\", {της εκκλησίας}. Masculines in {-ας} and {-ης} lose {-ς}: {του πατέρα}, {του μαθητή}. Neuters in {-ί} make {-ιού}: {του παιδιού}.\n\nIn the plural the ending is {-ων}: {των μαθητών} \"of the disciples\", {των παιδιών}.\n\n## The stress moves\n\nIn old three-syllable nouns it moves forward: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.\n\n## The vocative: calling\n\n{-ος} becomes {-ε}: {Κύριε!} \"Lord!\", {Πέτρε!}, {φίλε!}. The other masculines just lose {-ς}: {Πατέρα!}. Feminines and neuters do not change: {Μαρία!}\n\n## Giving to someone\n\n\"To someone\" is {σε} with the accusative: {Δίνω το ψωμί στον Πέτρο} \"I give the bread to Peter\".",
-        "es": "El griego de hoy tiene cuatro casos. Ya vimos dos: el nominativo, de quien actúa, y el acusativo, del objeto y de las preposiciones. Faltan dos.\n\n## El genitivo: de quién\n\nEl artículo es {του}, {της}, {του} en singular y {των} en plural. El masculino en {-ος} y el neutro en {-ο} hacen {-ου}: {του κόσμου} «del mundo», {του βιβλίου} «del libro». El femenino gana {-ς}: {της ζωής} «de la vida», {της εκκλησίας}. Los masculinos en {-ας} y {-ης} pierden la {-ς}: {του πατέρα}, {του μαθητή}. El neutro en {-ί} hace {-ιού}: {του παιδιού}.\n\nEn plural el final es {-ων}: {των μαθητών} «de los discípulos», {των παιδιών}.\n\n## El acento se mueve\n\nEn nombres antiguos de tres sílabas avanza: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.\n\n## El vocativo: llamar\n\n{-ος} pasa a {-ε}: {Κύριε!} «¡Señor!», {Πέτρε!}, {φίλε!}. Los otros masculinos solo pierden la {-ς}: {Πατέρα!}. Femeninos y neutros no cambian: {Μαρία!}\n\n## A quién se da\n\n«A alguien» se dice con {σε} y acusativo: {Δίνω το ψωμί στον Πέτρο} «doy el pan a Pedro»."
+        "pt": "O grego de hoje tem quatro casos. Já vimos dois: o nominativo, de quem age, e o acusativo, do objeto e das preposições. Faltam dois.\n\n## O genitivo: de quem\n\nO artigo é {του}, {της}, {του} no singular e {των} no plural. O masculino em {-ος} e o neutro em {-ο} fazem {-ου}: {του κόσμου} «do mundo», {του βιβλίου} «do livro». O feminino ganha {-ς}: {της ζωής} «da vida», {της εκκλησίας}. Os masculinos em {-ας} e {-ης} perdem o {-ς}: {του πατέρα}, {του μαθητή}. O neutro em {-ί} faz {-ιού}: {του παιδιού}.\n\nNo plural o final é {-ων}: {των μαθητών} «dos discípulos», {των παιδιών}.\n\n## O acento anda\n\nEm muitos nomes com acento na antepenúltima sílaba ele avança: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.\n\n## O vocativo: chamar\n\n{-ος} em geral vira {-ε}: {Κύριε!} «Senhor!», {Πέτρε!}, {φίλε!}. Os outros masculinos só perdem o {-ς}: {Πατέρα!}. Femininos e neutros não mudam: {Μαρία!}\n\n## A quem se dá\n\n«A alguém» se diz com {σε} e acusativo: {Δίνω το ψωμί στον Πέτρο} «dou o pão a Pedro».",
+        "en": "Today's Greek has four cases. We have seen two: the nominative, for the one who acts, and the accusative, for the object and after prepositions. Two are left.\n\n## The genitive: whose\n\nThe article is {του}, {της}, {του} in the singular and {των} in the plural. Masculines in {-ος} and neuters in {-ο} make {-ου}: {του κόσμου} \"of the world\", {του βιβλίου} \"of the book\". Feminines gain {-ς}: {της ζωής} \"of life\", {της εκκλησίας}. Masculines in {-ας} and {-ης} lose {-ς}: {του πατέρα}, {του μαθητή}. Neuters in {-ί} make {-ιού}: {του παιδιού}.\n\nIn the plural the ending is {-ων}: {των μαθητών} \"of the disciples\", {των παιδιών}.\n\n## The stress moves\n\nIn many nouns stressed on the third syllable from the end it moves forward: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.\n\n## The vocative: calling\n\n{-ος} usually becomes {-ε}: {Κύριε!} \"Lord!\", {Πέτρε!}, {φίλε!}. The other masculines just lose {-ς}: {Πατέρα!}. Feminines and neuters do not change: {Μαρία!}\n\n## Giving to someone\n\n\"To someone\" is {σε} with the accusative: {Δίνω το ψωμί στον Πέτρο} \"I give the bread to Peter\".",
+        "es": "El griego de hoy tiene cuatro casos. Ya vimos dos: el nominativo, de quien actúa, y el acusativo, del objeto y de las preposiciones. Faltan dos.\n\n## El genitivo: de quién\n\nEl artículo es {του}, {της}, {του} en singular y {των} en plural. El masculino en {-ος} y el neutro en {-ο} hacen {-ου}: {του κόσμου} «del mundo», {του βιβλίου} «del libro». El femenino gana {-ς}: {της ζωής} «de la vida», {της εκκλησίας}. Los masculinos en {-ας} y {-ης} pierden la {-ς}: {του πατέρα}, {του μαθητή}. El neutro en {-ί} hace {-ιού}: {του παιδιού}.\n\nEn plural el final es {-ων}: {των μαθητών} «de los discípulos», {των παιδιών}.\n\n## El acento se mueve\n\nEn muchos nombres con acento en la antepenúltima sílaba avanza: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.\n\n## El vocativo: llamar\n\n{-ος} por lo general pasa a {-ε}: {Κύριε!} «¡Señor!», {Πέτρε!}, {φίλε!}. Los otros masculinos solo pierden la {-ς}: {Πατέρα!}. Femeninos y neutros no cambian: {Μαρία!}\n\n## A quién se da\n\n«A alguien» se dice con {σε} y acusativo: {Δίνω το ψωμί στον Πέτρο} «doy el pan a Pedro»."
       },
       "vocab": [
         {
@@ -7624,9 +7624,9 @@
         {
           "n": "1",
           "text": {
-            "pt": "Genitivo singular: {-ου} para {-ος} e {-ο}; {-ς} a mais no feminino; sem {-ς} para {-ας} e {-ης}.",
-            "en": "Genitive singular: {-ου} for {-ος} and {-ο}; an extra {-ς} in the feminine; no {-ς} for {-ας} and {-ης}.",
-            "es": "Genitivo singular: {-ου} para {-ος} y {-ο}; una {-ς} más en el femenino; sin {-ς} para {-ας} y {-ης}."
+            "pt": "Genitivo singular: {-ου} para o masculino em {-ος} e o neutro em {-ο}; {-ς} a mais no feminino; sem {-ς} para {-ας} e {-ης}.",
+            "en": "Genitive singular: {-ου} for masculines in {-ος} and neuters in {-ο}; an extra {-ς} in the feminine; no {-ς} for {-ας} and {-ης}.",
+            "es": "Genitivo singular: {-ου} para el masculino en {-ος} y el neutro en {-ο}; una {-ς} más en el femenino; sin {-ς} para {-ας} y {-ης}."
           }
         },
         {
@@ -7640,9 +7640,9 @@
         {
           "n": "3",
           "text": {
-            "pt": "Para chamar: {-ος} vira {-ε}, {Κύριε!}.",
-            "en": "For calling: {-ος} becomes {-ε}, {Κύριε!}.",
-            "es": "Para llamar: {-ος} pasa a {-ε}, {Κύριε!}."
+            "pt": "Para chamar: {-ος} em geral vira {-ε}, {Κύριε!}.",
+            "en": "For calling: {-ος} usually becomes {-ε}, {Κύριε!}.",
+            "es": "Para llamar: {-ος} por lo general pasa a {-ε}, {Κύριε!}."
           }
         }
       ],
@@ -11753,5 +11753,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+ge90d15ee"
+  "contentVersion": "1.0.0+gdb8f7626"
 }

@@ -466,7 +466,7 @@ Com instrumental, {за} é «atrás de»: {за домом} «atrás da casa».
 
 ## Outras úteis
 
-Genitivo: {для} «para o bem de», {после} «depois de», {против} «contra». Dativo: {по} «segundo, por». Acusativo: {про} «sobre, acerca de», mais da fala do dia a dia. Prepositivo: {при} «junto de, no tempo de».
+Genitivo: {для} «para, em favor de», {после} «depois de», {против} «contra». Dativo: {по} «segundo, por». Acusativo: {про} «sobre, acerca de», mais da fala do dia a dia. Prepositivo: {при} «junto de, no tempo de».
 >
 <en
 Each preposition takes a case, and some change their meaning with the case.
@@ -487,7 +487,7 @@ With the instrumental, {за} is "behind": {за домом} "behind the house".
 
 ## Other useful ones
 
-Genitive: {для} "for the good of", {после} "after", {против} "against". Dative: {по} "according to, along". Accusative: {про} "about", more at home in everyday speech. Prepositional: {при} "by, in the time of".
+Genitive: {для} "for", {после} "after", {против} "against". Dative: {по} "according to, along". Accusative: {про} "about", more at home in everyday speech. Prepositional: {при} "by, in the time of".
 >
 <es
 Cada preposición pide un caso, y algunas cambian de sentido según el caso.
@@ -508,7 +508,7 @@ Con instrumental, {за} es «detrás de»: {за домом} «detrás de la ca
 
 ## Otras útiles
 
-Genitivo: {для} «para el bien de», {после} «después de», {против} «contra». Dativo: {по} «según, por». Acusativo: {про} «sobre, acerca de», más propio del habla diaria. Prepositivo: {при} «junto a, en tiempos de».
+Genitivo: {для} «para, en favor de», {после} «después de», {против} «contra». Dativo: {по} «según, por». Acusativo: {про} «sobre, acerca de», más propio del habla diaria. Prepositivo: {при} «junto a, en tiempos de».
 >
 v из: de dentro de | out of, from | de dentro de
 v до: até | until, up to | hasta
@@ -580,7 +580,7 @@ To present a new fact, the verb often comes before the subject: {Пришёл о
 
 ## Out of the usual place
 
-Putting the object at the beginning can give it relief: {Бога не видел никто никогда}. {Бога} opens the sentence as its topic, and the weight falls on {никто никогда} "no one, ever". To find the subject, look for the nominative, not for the first word.
+Putting the object at the beginning can make it stand out: {Бога не видел никто никогда}. {Бога} opens the sentence as its topic, and the weight falls on {никто никогда} "no one, ever". To find the subject, look for the nominative, not for the first word.
 >
 <es
 Como el caso ya muestra quién hace qué, el orden queda libre para otra tarea: separar lo conocido de lo nuevo.
@@ -906,7 +906,7 @@ h Texto | Text | Texto || Verbo | Verb | Verbo || Forma | Form | Forma
 - прощаем || прощать || presente, «nós» | present, "we" | presente, «nosotros»
 - избавь || избавить || imperativo perfectivo | perfective imperative | imperativo perfectivo
 ? Em {да святится имя Твое}, o sujeito é: | In {да святится имя Твое}, the subject is: | En {да святится имя Твое}, el sujeto es: :: {имя Твое} ;; {да} ;; um «nós» que não aparece | an unexpressed "we" | un «nosotros» que no aparece :: {имя} está no nominativo, e o verbo concorda com ele na terceira pessoa. | {имя} is in the nominative, and the verb agrees with it in the third person. | {имя} está en nominativo, y el verbo concuerda con él en tercera persona.
-_ Complete com {мы} no dativo: «прости ___ долги наши». | Fill in with {мы} in the dative: "прости ___ долги наши". | Completa con {мы} en dativo: «прости ___ долги наши». :: нам :: A quem se perdoa a dívida? | Whose debt is forgiven? To whom? | ¿A quién se le perdona la deuda? :: {простить} leva a pessoa no dativo. | {простить} takes the person in the dative. | {простить} lleva la persona en dativo.
+_ Complete com {мы} no dativo: «прости ___ долги наши». | Fill in with {мы} in the dative: "прости ___ долги наши". | Completa con {мы} en dativo: «прости ___ долги наши». :: нам :: A quem se perdoa a dívida? | To whom is the debt forgiven? | ¿A quién se le perdona la deuda? :: {простить} leva a pessoa no dativo. | {простить} takes the person in the dative. | {простить} lleva la persona en dativo.
 ? Por que Lucas usa {подавай}, e não {дай}? | Why does Luke use {подавай} and not {дай}? | ¿Por qué Lucas usa {подавай}, y no {дай}? :: o pedido vale para cada dia | the request holds for each day | la petición vale para cada día ;; o pedido fala do passado | the request speaks of the past | la petición habla del pasado ;; o pão está no genitivo | the bread is in the genitive | el pan está en genitivo :: {на каждый день} indica repetição, e a repetição pede o imperfectivo. | {на каждый день} shows repetition, and repetition calls for the imperfective. | {на каждый день} indica repetición, y la repetición pide el imperfectivo.
 & Ligue o trecho ao caso do nome. | Match the phrase with the case of its noun. | Une el fragmento con el caso del nombre. :: на небесах = prepositivo | prepositional | prepositivo ;; должникам = dativo | dative | dativo ;; в искушение = acusativo, destino | accusative, destination | acusativo, destino ;; от лукавого = genitivo | genitive | genitivo :: Os finais {-ах}, {-ам}, {-ого} e o {в} de movimento dão a resposta. | The endings {-ах}, {-ам}, {-ого} and the {в} of movement give the answer. | Los finales {-ах}, {-ам}, {-ого} y el {в} de movimiento dan la respuesta.
 

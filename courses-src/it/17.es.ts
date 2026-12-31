@@ -26,7 +26,7 @@ Sirven para los dos géneros: {il pianista}, {la pianista}. En plural se separan
 
 ## Finales que ayudan
 
-{-zione} y {-tà} son siempre femeninos: {la benedizione} «la bendición», {la verità}. {-ore} suele ser masculino: {il Signore} «el Señor», {l’amore}.`),
+{-zione} y {-tà} son femeninos: {la benedizione} «la bendición», {la verità}. {-ore} suele ser masculino: {il Signore} «el Señor», {l’amore}.`),
   vocab: [
     V('profeta', 'profeta', 'profeta'),
     V('mano', 'mano', 'mano'),

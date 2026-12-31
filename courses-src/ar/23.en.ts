@@ -38,12 +38,12 @@ This is not weakness, but it changes too: {رَدَّ} (radda) "he gave back", {
     V('وَادٍ', 'واد', '(wādin) valley'),
   ],
   rules: [
-    { n: '1', text: T('Weak at the start: it vanishes in the present.') },
+    { n: '1', text: T('{و} at the start: it usually vanishes in the present.') },
     { n: '2', text: T('Weak in the middle: the long vowel shortens before a consonant ending or in the cut form.') },
     { n: '3', text: T('Weak at the end: the final vowel becomes short in the cut form.') },
   ],
   notes: [
-    { label: T('Finding the root behind an ā'), text: T('The past does not say whether the ā of {قَالَ} comes from {و} or {ي}. The present shows it: {يَقُولُ} points to {و}, and {يَسِيرُ} to {ي}.') },
+    { label: T('Finding the root behind an ā'), text: T('The form {قَالَ} alone does not say whether its ā comes from {و} or {ي}. The present usually shows it: {يَقُولُ} points to {و}, and {يَسِيرُ} to {ي}.') },
   ],
   examples: [
     { text: 'وَمَنْ يَطْلُبُ يَجِدُ', translit: 'wa-man yaṭlubu yajidu', gloss: T('And whoever seeks finds.') },

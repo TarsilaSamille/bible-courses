@@ -6,7 +6,7 @@ export default {
   subtitle: T('terra, terræ, terram'),
   section: T('Declensions and the verb sum'),
   bibleRef: ['GEN.1.1', 'LUK.1.28', 'JHN.14.6'],
-  body: C(`In Latin, the ending of a noun shows its role in the sentence. These endings are the cases, and the full set is the declension. Latin has no article: {terra} is "earth", "the earth" or "an earth".
+  body: C(`In Latin, the ending of a noun shows its role in the sentence. These endings are the cases, and the full set is the declension. Latin has no article: {terra} is "land", "the land" or "a land".
 
 ## The cases
 

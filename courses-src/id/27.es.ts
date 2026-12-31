@@ -49,7 +49,7 @@ En el versículo 4 el salmista deja de hablar sobre Dios y pasa a hablar con él
   ],
   exercise: { kind: 'choose', prompt: T('¿Cuál es la raíz de {menuntun}?'), options: [T('tuntun'), T('nuntun'), T('untun')], answer: 0, explanation: T('La t cae tras {meN-}, así que la raíz empieza con t.') },
   exercises: [
-    { kind: 'fill', prompt: T('Completa: «Ia menyegarkan jiwa___» («él renueva mi alma»).'), answer: 'ku', hint: T('«Mi».'), explanation: T('{-ku} se une a la palabra: {jiwaku}.') },
+    { kind: 'fill', prompt: T('Completa con «mi alma», a partir de {jiwa}: «Ia menyegarkan ___» («él renueva mi alma»).'), answer: 'jiwaku', hint: T('El dueño se une al final de la palabra.'), explanation: T('{-ku} se une a la palabra: {jiwaku}.') },
     { kind: 'choose', prompt: T('¿Qué cambia en el versículo 4?'), options: [T('el salmista pasa a hablar con Dios'), T('Dios empieza a hablar'), T('el salmista habla con el enemigo')], answer: 0, explanation: T('{Ia} «él» deja paso a {Engkau} «tú».') },
     { kind: 'match', prompt: T('Une la palabra con su sentido.'), pairs: [{ a: 'jiwaku', b: T('mi alma') }, { a: 'kepalaku', b: T('mi cabeza') }, { a: 'tongkat-Mu', b: T('tu cayado') }, { a: 'nama-Nya', b: T('su nombre') }], answer: [0, 1, 2, 3], explanation: T('El final de la palabra dice de quién es.') },
   ],

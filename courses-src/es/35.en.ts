@@ -6,7 +6,7 @@ export default {
   subtitle: T('Jehová es mi pastor; nada me faltará'),
   section: T('Readings'),
   bibleRef: ['PSA.23.1-6'],
-  body: C(`The psalm is made almost entirely of futures and short possessives. Notice also to whom the poet speaks.
+  body: C(`Futures and short possessives are the most frequent forms in this psalm. Notice also to whom the poet speaks.
 
 ## Verses 1 to 3: he
 
@@ -14,7 +14,7 @@ export default {
 
 ## Verse 4: you
 
-{Aunque ande} "even if I walk": {ande} is the subjunctive of {andar}, a possibility. {No temeré mal alguno}: {alguno} after the noun denies strongly. Then the poet turns to God: {tú estarás conmigo}. {Tu vara y tu cayado} "your rod and your staff" are two subjects, so {infundirán} is plural.
+{Aunque ande} "even if I walk": {ande} is the subjunctive of {andar}, a possibility. {No temeré mal alguno}: {alguno} after the noun negates strongly. Then the poet turns to God: {tú estarás conmigo}. {Tu vara y tu cayado} "your rod and your staff" are two subjects, so {infundirán} is plural.
 
 ## Verse 5: still you
 

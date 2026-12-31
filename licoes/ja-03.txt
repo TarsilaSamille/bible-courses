@@ -141,7 +141,7 @@ For centuries, learned texts came in Chinese. The Japanese reader read them in t
 The old sound is solemn, and many readers already knew these sentences by heart.
 >
 <es
-Hasta la primera mitad del siglo 20, muchos textos formales japoneses usaban una lengua escrita propia, el {文語} (bungo). Las Biblias modernas guardan restos de ella.
+Hasta la primera mitad del siglo XX, muchos textos formales japoneses usaban una lengua escrita propia, el {文語} (bungo). Las Biblias modernas guardan restos de ella.
 
 ## Leer chino en japonés
 
@@ -682,7 +682,7 @@ _ «Até a noite»: {夜} (yoru) ___. Duas letras de hiragana. | "Until night": 
 # Ainda e já | Still and already | Todavía y ya
 ~ まだ (mada), もう (mō)
 @ adv
-% JHN.2.4, ROM.5.8, MAT.28.6
+% JHN.2.4, ROM.5.8, MAT.28.6, REV.21.6
 <pt
 {まだ} (mada) e {もう} (mō) mudam de tradução conforme o verbo é afirmativo ou negativo.
 

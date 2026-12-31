@@ -40,7 +40,7 @@ At the end of a word, after a long vowel other than "a", {ח} and {ע} gain an "
     { n: '3', text: T('The three hatefs are {ֲ} "a", {ֱ} "e" and {ֳ} "o", all very short.') },
   ],
   notes: [
-    { label: T('The case of ר'), text: T('{ר} behaves like the gutturals only in part: it is generally not doubled and sometimes attracts "a", but it accepts the ordinary sheva, as in {בָּרְכוּ} (barekhu) "bless!", said to several people.') },
+    { label: T('The case of ר'), text: T('{ר} behaves like the gutturals only in part: it is generally not doubled and sometimes attracts "a", but it accepts the ordinary sheva, as in {יָרְדוּ} (yaredu) "they went down".') },
   ],
   examples: [
     { text: 'וַיְבָרֶךְ אֹתָם אֱלֹהִים', translit: 'vayevarekh otam elohim', gloss: T('And God blessed them.') },

@@ -13,11 +13,11 @@ No plural o final é {-ων}: {των μαθητών} «dos discípulos», {τω
 
 ## O acento anda
 
-Em nomes antigos de três sílabas ele avança: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.
+Em muitos nomes com acento na antepenúltima sílaba ele avança: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.
 
 ## O vocativo: chamar
 
-{-ος} vira {-ε}: {Κύριε!} «Senhor!», {Πέτρε!}, {φίλε!}. Os outros masculinos só perdem o {-ς}: {Πατέρα!}. Femininos e neutros não mudam: {Μαρία!}
+{-ος} em geral vira {-ε}: {Κύριε!} «Senhor!», {Πέτρε!}, {φίλε!}. Os outros masculinos só perdem o {-ς}: {Πατέρα!}. Femininos e neutros não mudam: {Μαρία!}
 
 ## A quem se dá
 
@@ -34,11 +34,11 @@ In the plural the ending is {-ων}: {των μαθητών} "of the disciples",
 
 ## The stress moves
 
-In old three-syllable nouns it moves forward: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.
+In many nouns stressed on the third syllable from the end it moves forward: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.
 
 ## The vocative: calling
 
-{-ος} becomes {-ε}: {Κύριε!} "Lord!", {Πέτρε!}, {φίλε!}. The other masculines just lose {-ς}: {Πατέρα!}. Feminines and neuters do not change: {Μαρία!}
+{-ος} usually becomes {-ε}: {Κύριε!} "Lord!", {Πέτρε!}, {φίλε!}. The other masculines just lose {-ς}: {Πατέρα!}. Feminines and neuters do not change: {Μαρία!}
 
 ## Giving to someone
 
@@ -55,11 +55,11 @@ En plural el final es {-ων}: {των μαθητών} «de los discípulos», {
 
 ## El acento se mueve
 
-En nombres antiguos de tres sílabas avanza: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.
+En muchos nombres con acento en la antepenúltima sílaba avanza: {ο άνθρωπος}, {του ανθρώπου}, {των ανθρώπων}.
 
 ## El vocativo: llamar
 
-{-ος} pasa a {-ε}: {Κύριε!} «¡Señor!», {Πέτρε!}, {φίλε!}. Los otros masculinos solo pierden la {-ς}: {Πατέρα!}. Femeninos y neutros no cambian: {Μαρία!}
+{-ος} por lo general pasa a {-ε}: {Κύριε!} «¡Señor!», {Πέτρε!}, {φίλε!}. Los otros masculinos solo pierden la {-ς}: {Πατέρα!}. Femeninos y neutros no cambian: {Μαρία!}
 
 ## A quién se da
 
@@ -75,9 +75,9 @@ v μέλλον: futuro | future | futuro
 v δόξα: glória | glory | gloria
 v εντάξει: está bem | all right | está bien
 v Κύριε=κύριος: Senhor!, ao chamar | Lord!, when calling | ¡Señor!, al llamar
-r Genitivo singular: {-ου} para {-ος} e {-ο}; {-ς} a mais no feminino; sem {-ς} para {-ας} e {-ης}. | Genitive singular: {-ου} for {-ος} and {-ο}; an extra {-ς} in the feminine; no {-ς} for {-ας} and {-ης}. | Genitivo singular: {-ου} para {-ος} y {-ο}; una {-ς} más en el femenino; sin {-ς} para {-ας} y {-ης}.
+r Genitivo singular: {-ου} para o masculino em {-ος} e o neutro em {-ο}; {-ς} a mais no feminino; sem {-ς} para {-ας} e {-ης}. | Genitive singular: {-ου} for masculines in {-ος} and neuters in {-ο}; an extra {-ς} in the feminine; no {-ς} for {-ας} and {-ης}. | Genitivo singular: {-ου} para el masculino en {-ος} y el neutro en {-ο}; una {-ς} más en el femenino; sin {-ς} para {-ας} y {-ης}.
 r Genitivo plural: {των} + {-ων}. | Genitive plural: {των} + {-ων}. | Genitivo plural: {των} + {-ων}.
-r Para chamar: {-ος} vira {-ε}, {Κύριε!}. | For calling: {-ος} becomes {-ε}, {Κύριε!}. | Para llamar: {-ος} pasa a {-ε}, {Κύριε!}.
+r Para chamar: {-ος} em geral vira {-ε}, {Κύριε!}. | For calling: {-ος} usually becomes {-ε}, {Κύριε!}. | Para llamar: {-ος} por lo general pasa a {-ε}, {Κύριε!}.
 n O que restou do dativo | What is left of the dative | Lo que quedó del dativo :: O dativo antigo vive em expressões prontas: {εντάξει} «está bem», ao pé da letra «em ordem», e {δόξα τω Θεώ} «glória a Deus, graças a Deus». | The ancient dative lives on in set phrases: {εντάξει} "all right", literally "in order", and {δόξα τω Θεώ} "glory to God, thank God". | El dativo antiguo vive en expresiones hechas: {εντάξει} «está bien», literalmente «en orden», y {δόξα τω Θεώ} «gloria a Dios, gracias a Dios».
 x ἐγώ εἰμι τὸ φῶς τοῦ κόσμου [JHN.8.12] :: eghó imi to fos tu kózmu :: Grego antigo: Eu sou a luz do mundo. | Ancient Greek: I am the light of the world. | Griego antiguo: Yo soy la luz del mundo.
 x Εγώ είμαι το φως του κόσμου. :: eghó íme to fos tu kózmu :: Grego de hoje, com o mesmo genitivo: Eu sou a luz do mundo. | Today's Greek, with the same genitive: I am the light of the world. | Griego de hoy, con el mismo genitivo: Yo soy la luz del mundo.

@@ -45,7 +45,7 @@ Sozinho com {que}, exprime um desejo: {que ton règne vienne} «venha o teu rein
     { n: '3', text: T('{je crois que} e {j’espère que} + indicativo.') },
   ],
   notes: [
-    { label: T('Formas que só se leem'), text: T('João 1.7 diz {afin que tous crussent par lui} «para que todos cressem por meio dele». {crussent} é um subjuntivo passado, de {croire}, que a fala de hoje trocou por {croient}.') },
+    { label: T('Formas que só se leem'), text: T('João 1.7 diz {afin que tous crussent par lui} «para que todos cressem por meio dele». {crussent} é o imperfeito do subjuntivo de {croire}, que a fala de hoje trocou por {croient}.') },
   ],
   examples: [
     { text: 'que ton règne vienne', gloss: T('Venha o teu reino.') },

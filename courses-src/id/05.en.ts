@@ -18,7 +18,7 @@ In the third, {adalah} links two nouns: {Firman itu adalah Allah}, "the Word was
 
 ## Why Firman
 
-{firman} is God's speech. Human speech is {kata} or {perkataan}. The same root gives the verb {berfirman}, used only when God speaks. Capitalized, {Firman} is Christ, and John 1:14 confirms it: the Word "became man", {menjadi manusia}.`),
+{firman} is God's speech. Human speech is {kata} or {perkataan}. The same root gives the verb {berfirman}, used when the speaker is God. Capitalized, {Firman} is Christ, and John 1:14 confirms it: the Word "became man", {menjadi manusia}.`),
   vocab: [
     V('pada', 'pada', 'in, at (time)'),
     V('mula', 'mula', 'beginning'),

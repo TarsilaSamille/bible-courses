@@ -60,6 +60,6 @@ Ele se esconde na preposição: {am Sonntag} «no domingo», {im Sommer} «no ve
   exercises: [
     { kind: 'fill', prompt: T('Complete: «Er ist ___ guter Lehrer» («Ele é um bom professor»).'), answer: 'ein', hint: T('Há um adjetivo antes da profissão.'), explanation: T('Com adjetivo, o artigo volta; no masculino depois de {sein}, ele é {ein}.') },
     { kind: 'choose', prompt: T('Qual destes países leva artigo na frase comum?'), options: [T('Deutschland'), T('Brasilien'), T('Schweiz')], answer: 2, explanation: T('Diz-se {die Schweiz}. Os outros dois vão sem artigo.') },
-    { kind: 'match', prompt: T('Por que não há artigo? Ligue a frase ao motivo.'), pairs: [{ a: 'Er ist Fischer.', b: T('profissão') }, { a: 'Ich trinke Wasser.', b: T('quantidade não medida') }, { a: 'Ich lerne Deutsch.', b: T('idioma') }, { a: 'Gott ist Liebe.', b: T('ideia geral') }], answer: [0, 1, 2, 3], explanation: T('São os quatro usos mais comuns do nome sem artigo.') },
+    { kind: 'match', prompt: T('Por que não há artigo? Ligue a frase ao motivo.'), pairs: [{ a: 'Er ist Fischer.', b: T('profissão') }, { a: 'Ich trinke Wasser.', b: T('quantidade não medida') }, { a: 'Ich lerne Deutsch.', b: T('idioma') }, { a: 'Gott ist Liebe.', b: T('ideia geral') }], answer: [0, 1, 2, 3], explanation: T('São quatro usos muito comuns do nome sem artigo.') },
   ],
 };

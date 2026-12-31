@@ -53,7 +53,7 @@ The same family gives {ここ} (koko) "here", {そこ} (soko) "there, by you", {
     { text: 'この本はわたしの本です。', translit: 'Kono hon wa watashi no hon desu.', gloss: T('This book is my book.') },
   ],
   tables: [
-    { caption: T('Four distances'), head: [T('Use'), T('near me'), T('near you'), T('far from both'), T('question')], rows: [[T('thing'), 'これ (kore)', 'それ (sore)', 'あれ (are)', 'どれ (dore)'], [T('with a noun'), 'この (kono)', 'その (sono)', 'あの (ano)', 'どの (dono)'], [T('place'), 'ここ (koko)', 'そこ (soko)', 'あそこ (asoko)', 'どこ (doko)']] },
+    { caption: T('Three distances and the question'), head: [T('Use'), T('near me'), T('near you'), T('far from both'), T('question')], rows: [[T('thing'), 'これ (kore)', 'それ (sore)', 'あれ (are)', 'どれ (dore)'], [T('with a noun'), 'この (kono)', 'その (sono)', 'あの (ano)', 'どの (dono)'], [T('place'), 'ここ (koko)', 'そこ (soko)', 'あそこ (asoko)', 'どこ (doko)']] },
   ],
   exercise: { kind: 'choose', prompt: T('How do you say "this book"?'), options: [T('この本 (kono hon)'), T('これ本 (kore hon)'), T('ここ本 (koko hon)')], answer: 0, explanation: T('Before a noun you use {この} (kono); {これ} (kore) stands alone.') },
   exercises: [

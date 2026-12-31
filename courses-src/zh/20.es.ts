@@ -35,7 +35,7 @@ export default {
     V('星期', '星期', 'semana (xīngqī)'),
     V('点', '点', 'hora del reloj (diǎn)'),
     V('小时', '小时', 'hora (duración) (xiǎoshí)'),
-    V('昨日', '昨日', 'ayer (zuórì)'),
+    V('昨日', '昨日', 'ayer (literario; en el habla, 昨天 zuótiān) (zuórì)'),
     V('明天', '明天', 'mañana (míngtiān)'),
     V('早晨', '早晨', 'mañana (parte del día) (zǎochen)'),
     V('晚上', '晚上', 'noche (wǎnshang)'),
@@ -61,6 +61,6 @@ export default {
   exercises: [
     { kind: 'fill', prompt: T('Completa Juan 4:40 con la palabra «día» que se usa para contar: «他便在那里住了两___» («él se quedó allí dos días»).'), answer: '天', hint: T('El mismo carácter significa «cielo».'), explanation: T('{两天} (liǎng tiān) es la duración, y por eso va después del verbo {住} (zhù).') },
     { kind: 'choose', prompt: T('¿En qué orden se escribe la fecha?'), options: [T('día, mes, año'), T('mes, día, año'), T('año, mes, día')], answer: 2, explanation: T('Va de mayor a menor: {年} (nián), {月} (yuè), {日} (rì).') },
-    { kind: 'match', prompt: T('Une la palabra con su sentido.'), pairs: [{ a: '今天 (jīntiān)', b: T('hoy') }, { a: '明天 (míngtiān)', b: T('mañana') }, { a: '昨日 (zuórì)', b: T('ayer') }, { a: '早晨 (zǎochen)', b: T('la mañana temprano') }], answer: [0, 1, 2, 3], explanation: T('{天} (tiān) y {日} (rì) quieren decir «día» en las tres primeras.') },
+    { kind: 'match', prompt: T('Une la palabra con su sentido.'), pairs: [{ a: '今天 (jīntiān)', b: T('hoy') }, { a: '明天 (míngtiān)', b: T('mañana') }, { a: '昨日 (zuórì)', b: T('ayer') }, { a: '早晨 (zǎochen)', b: T('la mañana (parte del día)') }], answer: [0, 1, 2, 3], explanation: T('{天} (tiān) y {日} (rì) quieren decir «día» en las tres primeras.') },
   ],
 };

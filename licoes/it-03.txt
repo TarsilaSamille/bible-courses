@@ -91,7 +91,7 @@ _ Forme o advérbio de {vero}: ___ | Form the adverb of {vero}: ___ | Forma el a
 # Onde fica o advérbio | Where the adverb goes | Dónde va el adverbio
 ~ parla lentamente; ho già mangiato
 @ adv
-% JHN.11.26, PHP.4.4
+% JHN.14.1, PHP.4.4
 <pt
 O lugar do advérbio depende do tipo.
 

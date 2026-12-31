@@ -60,7 +60,7 @@ v surat: carta | letter | carta
 r p, t, k, s caem e a nasal fica no lugar: {mem-}, {men-}, {meng-}, {meny-}. | p, t, k, s drop and the nasal replaces them: {mem-}, {men-}, {meng-}, {meny-}. | p, t, k, s caen y la nasal las sustituye: {mem-}, {men-}, {meng-}, {meny-}.
 r Antes de l, m, n, r, w, y o prefixo é só {me-}. | Before l, m, n, r, w, y the prefix is just {me-}. | Ante l, m, n, r, w, y el prefijo es solo {me-}.
 r Verbo com {meN-} tem sujeito que age. | A verb with {meN-} has a subject that acts. | El verbo con {meN-} tiene un sujeto que actúa.
-n Raízes de uma sílaba | One-syllable roots | Raíces de una sílaba :: Raízes muito curtas recebem {menge-}: {cek} «conferir» dá {mengecek}. | Very short roots take {menge-}: {cek} "check" gives {mengecek}. | Las raíces muy cortas toman {menge-}: {cek} «revisar» da {mengecek}.
+n Raízes de uma sílaba e exceções | One-syllable roots and exceptions | Raíces de una sílaba y excepciones :: Raízes muito curtas recebem {menge-}: {cek} «conferir» dá {mengecek}. E há exceções à queda da letra: {mempunyai}, de {punya}, guarda o p. | Very short roots take {menge-}: {cek} "check" gives {mengecek}. And there are exceptions to the dropped letter: {mempunyai}, from {punya}, keeps its p. | Las raíces muy cortas toman {menge-}: {cek} «revisar» da {mengecek}. Y hay excepciones a la caída de la letra: {mempunyai}, de {punya}, conserva la p.
 x Allah melihat bahwa terang itu baik [GEN.1.4] :: Deus viu que a luz era boa. | God saw that the light was good. | Vio Dios que la luz era buena.
 x Lalu aku mendengar suara yang nyaring [REV.21.3] :: Então ouvi uma voz forte. | Then I heard a loud voice. | Entonces oí una voz fuerte.
 x Paulus menulis surat. :: Paulo escreve uma carta. | Paul writes a letter. | Pablo escribe una carta.
@@ -155,7 +155,7 @@ r {ber-} vira {be-} antes de r e em {bekerja}; com {ajar} é {bel-}. | {ber-} be
 r A pessoa atingida entra com preposição: {berkata kepada dia} «dizer a ele». | The person reached takes a preposition: {berkata kepada dia} "say to him". | La persona alcanzada entra con preposición: {berkata kepada dia} «decirle a él».
 n ber- com roupas e idade | ber- with clothes and age | ber- con ropa y edad :: {ber-} também diz o que alguém traz ou tem: {berbaju putih} «de roupa branca», {berumur dua belas tahun} «ter doze anos». | {ber-} also tells what someone wears or has: {berbaju putih} "dressed in white", {berumur dua belas tahun} "to be twelve years old". | {ber-} también dice lo que alguien lleva o tiene: {berbaju putih} «vestido de blanco», {berumur dua belas tahun} «tener doce años».
 x Sekalipun aku berjalan dalam lembah kekelaman [PSA.23.4] :: Ainda que eu ande pelo vale da sombra | Even though I walk through the dark valley | Aunque ande por el valle de sombra
-x Karena itu berdoalah demikian [MAT.6.9] :: Portanto, orai assim. | Pray, then, like this. | Oren, pues, así.
+x Karena itu berdoalah demikian [MAT.6.9] :: Portanto, orai assim. | Pray, then, like this. | Orad, pues, así.
 x Kami belajar bahasa Indonesia. :: Nós estudamos indonésio. | We study Indonesian. | Estudiamos indonesio.
 t Mesma raiz, dois verbos | Same root, two verbs | Misma raíz, dos verbos
 h Raiz | Root | Raíz || ber- || meN-
@@ -349,7 +349,7 @@ Os dois sufixos trabalham junto com {meN-} ou {di-} e mudam quem ou o que recebe
 
 ## -kan: para alguém
 
-{membeli} «comprar» dá {membelikan} «comprar para»: {ibu membelikan anak buku} «a mãe compra um livro para o filho».
+{membeli} «comprar» dá {membelikan} «comprar para»: {ibu membelikan anaknya buku} «a mãe compra um livro para o filho dela».
 
 ## -i: o alvo é uma pessoa ou lugar
 
@@ -368,7 +368,7 @@ Both suffixes work together with {meN-} or {di-} and change who or what receives
 
 ## -kan: for someone
 
-{membeli} "buy" gives {membelikan} "buy for": {ibu membelikan anak buku} "mother buys the child a book".
+{membeli} "buy" gives {membelikan} "buy for": {ibu membelikan anaknya buku} "mother buys her child a book".
 
 ## -i: the target is a person or place
 
@@ -387,7 +387,7 @@ Los dos sufijos trabajan junto con {meN-} o {di-} y cambian quién o qué recibe
 
 ## -kan: para alguien
 
-{membeli} «comprar» da {membelikan} «comprar para»: {ibu membelikan anak buku} «la madre compra un libro para el hijo».
+{membeli} «comprar» da {membelikan} «comprar para»: {ibu membelikan anaknya buku} «la madre compra un libro para su hijo».
 
 ## -i: la meta es una persona o un lugar
 
@@ -419,9 +419,9 @@ h Raiz | Root | Raíz || -kan || -i
 - kirim || mengirimkan surat (enviar a carta) | mengirimkan surat (send the letter) | mengirimkan surat (enviar la carta) || mengirimi dia (enviar a ele) | mengirimi dia (send him) | mengirimi dia (enviarle a él)
 - datang || mendatangkan (trazer) | mendatangkan (bring) | mendatangkan (traer) || mendatangi (ir até) | mendatangi (go up to) | mendatangi (ir hasta)
 - naik || menaikkan (levantar) | menaikkan (raise) | menaikkan (levantar) || menaiki (subir em) | menaiki (climb onto) | menaiki (subirse a)
-? {bersih} é «limpo». «Limpar» é: | {bersih} is "clean". "To clean" is: | {bersih} es «limpio». «Limpiar» es: :: membersihkan ;; berbersih ;; terbersih :: {-kan} faz a coisa ficar no estado que o adjetivo diz. | {-kan} brings the thing into the state the adjective names. | {-kan} lleva la cosa al estado que dice el adjetivo.
+? {bersih} é «limpo». «Limpar» é: | {bersih} is "clean". "To clean" is: | {bersih} es «limpio». «Limpiar» es: :: membersihkan ;; kebersihan ;; terbersih :: {-kan} faz a coisa ficar no estado que o adjetivo diz. | {-kan} brings the thing into the state the adjective names. | {-kan} lleva la cosa al estado que dice el adjetivo.
 _ Forme «amar» com {meN-} + {kasih} + {-i}: ___ | Form "love" with {meN-} + {kasih} + {-i}: ___ | Forma «amar» con {meN-} + {kasih} + {-i}: ___ :: mengasihi :: O k cai. | The k drops. | La k cae. :: {meN-} apaga o k, e {-i} põe a pessoa amada como objeto. | {meN-} removes the k, and {-i} makes the loved person the object. | {meN-} borra la k, y {-i} pone a la persona amada como objeto.
-? «Ibu membelikan anak buku»: para quem é o livro? | "Ibu membelikan anak buku": who is the book for? | «Ibu membelikan anak buku»: ¿para quién es el libro? :: para o filho | for the child | para el hijo ;; para a mãe | for the mother | para la madre ;; para o vendedor | for the seller | para el vendedor :: {-kan} aqui quer dizer «para alguém», e quem vem logo depois do verbo é o beneficiado. | Here {-kan} means "for someone", and whoever follows the verb is the one who benefits. | Aquí {-kan} quiere decir «para alguien», y quien va tras el verbo es el beneficiado.
+? «Ibu membelikan anaknya buku»: para quem é o livro? | "Ibu membelikan anaknya buku": who is the book for? | «Ibu membelikan anaknya buku»: ¿para quién es el libro? :: para o filho | for the child | para el hijo ;; para a mãe | for the mother | para la madre ;; para o vendedor | for the seller | para el vendedor :: {-kan} aqui quer dizer «para alguém», e quem vem logo depois do verbo é o beneficiado. | Here {-kan} means "for someone", and whoever follows the verb is the one who benefits. | Aquí {-kan} quiere decir «para alguien», y quien va tras el verbo es el beneficiado.
 & Ligue o verbo ao sentido. | Match the verb with its meaning. | Une el verbo con su sentido. :: menyelamatkan = salvar | to save | salvar ;; menghidupkan = dar vida | to give life | dar vida ;; menaiki = subir em | to climb onto | subirse a ;; mengasihi = amar | to love | amar :: Os dois primeiros causam um estado; os dois últimos têm um alvo. | The first two cause a state; the last two have a target. | Los dos primeros causan un estado; los dos últimos tienen una meta.
 
 # Nomes com ke-…-an, pe- e -an | Nouns with ke-…-an, pe- and -an | Nombres con ke-…-an, pe- y -an
@@ -429,7 +429,7 @@ _ Forme «amar» com {meN-} + {kasih} + {-i}: ___ | Form "love" with {meN-} + {k
 @ afixo
 % JHN.8.32, JHN.11.25
 <pt
-Quatro moldes fazem nomes a partir de verbos e adjetivos. Quem os reconhece adivinha metade do vocabulário da Bíblia.
+Quatro moldes fazem nomes a partir de outras palavras. Quem os reconhece adivinha boa parte do vocabulário da Bíblia.
 
 ## ke-…-an: a ideia
 
@@ -448,7 +448,7 @@ Quatro moldes fazem nomes a partir de verbos e adjetivos. Quem os reconhece adiv
 {makan} dá {makanan} «comida», {minum} dá {minuman} «bebida», {tulis} dá {tulisan} «texto escrito».
 >
 <en
-Four patterns turn verbs and adjectives into nouns. If you recognize them you can guess half the vocabulary of the Bible.
+Four patterns make nouns from other words. If you recognize them you can guess a good part of the vocabulary of the Bible.
 
 ## ke-…-an: the idea
 
@@ -467,7 +467,7 @@ Four patterns turn verbs and adjectives into nouns. If you recognize them you ca
 {makan} gives {makanan} "food", {minum} gives {minuman} "drink", {tulis} gives {tulisan} "written text".
 >
 <es
-Cuatro moldes hacen nombres a partir de verbos y adjetivos. Quien los reconoce adivina la mitad del vocabulario de la Biblia.
+Cuatro moldes hacen nombres a partir de otras palabras. Quien los reconoce adivina buena parte del vocabulario de la Biblia.
 
 ## ke-…-an: la idea
 
@@ -617,7 +617,7 @@ Parecem irmãs, mas fazem trabalhos diferentes. {ada} diz que algo existe ou est
 
 ## Mais, menos, igual
 
-{lebih besar daripada} «maior que», {kurang besar} «menos grande», {paling besar} «o maior». Para igualdade, {se-} cola no adjetivo: {sebesar rumah} «do tamanho de uma casa». Com «muito» de intensidade, use {sangat} antes ou {sekali} depois: {sangat baik}, {baik sekali}.
+{lebih besar daripada} «maior que», {kurang besar} «menos grande, não grande o bastante», {paling besar} «o maior». Para igualdade, {se-} cola no adjetivo: {sebesar rumah} «do tamanho de uma casa». Com «muito» de intensidade, use {sangat} antes ou {sekali} depois: {sangat baik}, {baik sekali}.
 >
 <en
 {ada} is "there is, exist, be somewhere": {ada masalah} "there is a problem", {dia ada di rumah} "he is at home". The opposite is {tidak ada} "there is not".
@@ -632,7 +632,7 @@ They look like sisters but do different jobs. {ada} says that something exists o
 
 ## More, less, equal
 
-{lebih besar daripada} "bigger than", {kurang besar} "less big", {paling besar} "the biggest". For equality, {se-} attaches to the adjective: {sebesar rumah} "as big as a house". For "very", use {sangat} before or {sekali} after: {sangat baik}, {baik sekali}.
+{lebih besar daripada} "bigger than", {kurang besar} "less big, not big enough", {paling besar} "the biggest". For equality, {se-} attaches to the adjective: {sebesar rumah} "as big as a house". For "very", use {sangat} before or {sekali} after: {sangat baik}, {baik sekali}.
 >
 <es
 {ada} es «haber, existir, estar»: {ada masalah} «hay un problema», {dia ada di rumah} «él está en casa». Lo contrario es {tidak ada} «no hay».
@@ -647,7 +647,7 @@ Parecen hermanas, pero hacen trabajos distintos. {ada} dice que algo existe o es
 
 ## Más, menos, igual
 
-{lebih besar daripada} «más grande que», {kurang besar} «menos grande», {paling besar} «el más grande». Para la igualdad, {se-} se une al adjetivo: {sebesar rumah} «del tamaño de una casa». Para «muy», usa {sangat} antes o {sekali} después: {sangat baik}, {baik sekali}.
+{lebih besar daripada} «más grande que», {kurang besar} «menos grande, no lo bastante grande», {paling besar} «el más grande». Para la igualdad, {se-} se une al adjetivo: {sebesar rumah} «del tamaño de una casa». Para «muy», usa {sangat} antes o {sekali} después: {sangat baik}, {baik sekali}.
 >
 v ada: haver, existir, estar | there is, to exist, to be (somewhere) | haber, existir, estar
 v sedikit: pouco | little, few | poco
@@ -660,7 +660,7 @@ v sangat: muito (antes) | very (before) | muy (antes)
 v sekali: muito (depois) | very (after) | muy (después)
 v masalah: problema | problem | problema
 r {ada} = existe ou está; {adalah} = é, entre nomes. | {ada} = exists or is somewhere; {adalah} = is, between nouns. | {ada} = existe o está; {adalah} = es, entre nombres.
-r «Não há» é sempre {tidak ada}. | "There is not" is always {tidak ada}. | «No hay» es siempre {tidak ada}.
+r «Não há» se diz {tidak ada}. | "There is not" is {tidak ada}. | «No hay» se dice {tidak ada}.
 r Comparar: {lebih} + adjetivo + {daripada}. | Comparing: {lebih} + adjective + {daripada}. | Comparar: {lebih} + adjetivo + {daripada}.
 n Dari pada na Bíblia | Dari pada in the Bible | Dari pada en la Biblia :: A Terjemahan Baru escreve {dari pada} separado. A ortografia atual junta: {daripada}. | The Terjemahan Baru writes {dari pada} as two words. Current spelling joins them: {daripada}. | La Terjemahan Baru escribe {dari pada} separado. La ortografía actual lo une: {daripada}.
 x Dalam Dia ada hidup [JHN.1.4] :: Nele estava a vida. | In him was life. | En él estaba la vida.
@@ -842,4 +842,4 @@ h Função | Function | Función || Palavra | Word | Palabra || Exemplo | Exampl
 ? «Não tenha medo!» é: | "Do not be afraid!" is: | «¡No tengas miedo!» es: :: Jangan takut! ;; Tidak takut! ;; Bukan takut! :: É uma proibição, e proibição pede {jangan}. | It is a prohibition, and that calls for {jangan}. | Es una prohibición, y eso pide {jangan}.
 _ Deixe solene: «___ gelisah» («não vos aflijais»). | Make it solemn: "___ gelisah" ("do not be troubled"). | Hazlo solemne: «___ gelisah» («no os turbéis»). :: Janganlah :: A palavra que proíbe, com a partícula solene. | The word that forbids, with the solemn particle. | La palabra que prohíbe, con la partícula solemne. :: {-lah} se cola à palavra que proíbe, não ao verbo. | {-lah} attaches to the word that forbids, not to the verb. | {-lah} se une a la palabra que prohíbe, no al verbo.
 ? Você oferece uma cadeira. Diz: | You are offering a chair. You say: | Ofreces una silla. Dices: :: Silakan duduk ;; Tolong duduk ;; Jangan duduk :: {silakan} convida. {tolong} pareceria um pedido de favor. | {silakan} invites. {tolong} would sound like asking a favor. | {silakan} invita. {tolong} parecería pedir un favor.
-& Ligue a ordem ao sentido. | Match the command with its meaning. | Une la orden con su sentido. :: Mintalah! = Pedi! | Ask! | ¡Pedid! ;; Carilah! = Buscai! | Seek! | ¡Buscad! ;; Pergilah! = Ide! | Go! | ¡Id! ;; Datanglah! = Vinde! | Come! | ¡Venid! :: As duas primeiras abrem Mateus 7:7. | The first two open Matthew 7:7. | Las dos primeras abren Mateo 7:7.
+& Ligue a ordem ao sentido. | Match the command with its meaning. | Une la orden con su sentido. :: Mintalah! = Pedi! | Ask! | ¡Pedid! ;; Carilah! = Buscai! | Seek! | ¡Buscad! ;; Pergilah! = Ide! | Go! | ¡Id! ;; Datanglah! = Vinde! | Come! | ¡Venid! :: As duas primeiras estão em Mateus 7:7. | The first two are in Matthew 7:7. | Las dos primeras están en Mateo 7:7.

@@ -18,10 +18,10 @@ The yiqtol speaks of what is not yet complete: the future, what is usually done,
 
 ## The most used verbs
 
-Several of the most common verbs lose or change a letter in the yiqtol. {הָלַךְ} (halakh) "to go" makes {יֵלֵךְ} (yelekh). {נָתַן} (natan) "to give" makes {יִתֵּן} (yitten). {אָמַר} (amar) "to say" makes {יֹאמַר} (yomar). {הָיָה} (haya) "to be" makes {יִהְיֶה} (yihye). Since they are very frequent, they are worth learning by heart.`),
+Several of the most common verbs lose a letter or change their vowels in the yiqtol. {הָלַךְ} (halakh) "to go" makes {יֵלֵךְ} (yelekh). {נָתַן} (natan) "to give" makes {יִתֵּן} (yitten). {אָמַר} (amar) "to say" makes {יֹאמַר} (yomar). {הָיָה} (haya) "to be" makes {יִהְיֶה} (yihye). Since they are very frequent, they are worth learning by heart.`),
   vocab: [
     V('הָלַךְ', 'הָלַךְ', 'to go, walk'),
-    V('בָּא', 'בָּא', 'to come, enter'),
+    V('בָּא', 'בּוֹא', 'to come, enter'),
     V('נָתַן', 'נָתַן', 'to give'),
     V('אָכַל', 'אָכַל', 'to eat'),
     V('רָאָה', 'רָאָה', 'to see'),

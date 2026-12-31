@@ -44,7 +44,7 @@ Entre el nombre y el apellido o título va un punto: {イエス・キリスト} 
     { n: '3', text: T('La l extranjera pasa a r: {パウロ} (Pauro).') },
   ],
   notes: [
-    { label: T('Del portugués al japonés'), text: T('{パン} (pan) «pan» y {キリスト} (Kirisuto) «Cristo» llegaron a Japón por el portugués, en el siglo 16.') },
+    { label: T('Del portugués al japonés'), text: T('{パン} (pan) «pan» y {キリスト} (Kirisuto) «Cristo» llegaron a Japón por el portugués, en el siglo XVI.') },
   ],
   examples: [
     { text: 'わたしが命のパンである', translit: 'Watashi ga inochi no pan de aru.', gloss: T('Yo soy el pan de la vida.') },

@@ -6,7 +6,7 @@ export default {
   subtitle: T('kebenaran, pekerja, makanan'),
   section: T('Prefixes and suffixes'),
   bibleRef: ['JHN.8.32', 'JHN.11.25'],
-  body: C(`Four patterns turn verbs and adjectives into nouns. If you recognize them you can guess half the vocabulary of the Bible.
+  body: C(`Four patterns make nouns from other words. If you recognize them you can guess a good part of the vocabulary of the Bible.
 
 ## ke-…-an: the idea
 

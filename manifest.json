@@ -6,171 +6,171 @@
       "id": "grc",
       "lang": "grc",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g86f18c8a",
+      "contentVersion": "1.0.0+g220bec6d",
       "lessons": 31,
       "file": "courses/grc.json",
-      "bytes": 521935,
-      "sha256": "4b65c59621fa59ed"
+      "bytes": 522339,
+      "sha256": "8775963ad3808551"
     },
     {
       "id": "grc-mod",
       "lang": "grc",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+ge90d15ee",
+      "contentVersion": "1.0.0+gdb8f7626",
       "lessons": 31,
       "file": "courses/grc-mod.json",
-      "bytes": 480499,
-      "sha256": "23e876d3812abc28"
+      "bytes": 480694,
+      "sha256": "95a98d01466b3a95"
     },
     {
       "id": "heb",
       "lang": "heb",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gadc37880",
+      "contentVersion": "1.0.0+gc0dedba6",
       "lessons": 31,
       "file": "courses/heb.json",
-      "bytes": 496517,
-      "sha256": "923855f348ede17c"
+      "bytes": 496686,
+      "sha256": "17274de6e7f9291b"
     },
     {
       "id": "la",
       "lang": "la",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g98ab6304",
+      "contentVersion": "1.0.0+ga5288f46",
       "lessons": 31,
       "file": "courses/la.json",
-      "bytes": 487864,
-      "sha256": "ca74de5b16d0a469"
+      "bytes": 488127,
+      "sha256": "9cfa4e0aff22e733"
     },
     {
       "id": "es",
       "lang": "es",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gb8db3aab",
+      "contentVersion": "1.0.0+gbb53cf16",
       "lessons": 35,
       "file": "courses/es.json",
-      "bytes": 475698,
-      "sha256": "1b37389f9508c922"
+      "bytes": 475785,
+      "sha256": "fa629125c73df207"
     },
     {
       "id": "fr",
       "lang": "fr",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g1c5be338",
+      "contentVersion": "1.0.0+g269575a3",
       "lessons": 37,
       "file": "courses/fr.json",
-      "bytes": 516371,
-      "sha256": "35efd1f3aad7c326"
+      "bytes": 516810,
+      "sha256": "e562049ef8cea9cb"
     },
     {
       "id": "de",
       "lang": "de",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gfdd2bbc4",
+      "contentVersion": "1.0.0+gbe799a6a",
       "lessons": 38,
       "file": "courses/de.json",
-      "bytes": 551045,
-      "sha256": "2a4190126a7f8694"
+      "bytes": 551109,
+      "sha256": "56399e3fcb7eac8b"
     },
     {
       "id": "it",
       "lang": "it",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g9d7295bf",
+      "contentVersion": "1.0.0+gba5cc5dc",
       "lessons": 31,
       "file": "courses/it.json",
-      "bytes": 391385,
-      "sha256": "7102fca1ce844891"
+      "bytes": 391395,
+      "sha256": "29a0a2662c5df615"
     },
     {
       "id": "pt",
       "lang": "pt",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+ge8b036a0",
+      "contentVersion": "1.0.0+g50613d5a",
       "lessons": 31,
       "file": "courses/pt.json",
-      "bytes": 455844,
-      "sha256": "8a2c1b7cddec22ff"
+      "bytes": 456139,
+      "sha256": "65fff01f80ab64ef"
     },
     {
       "id": "pt-gram",
       "lang": "pt",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g7de8a3bc",
+      "contentVersion": "1.0.0+g0f0134af",
       "lessons": 31,
       "file": "courses/pt-gram.json",
-      "bytes": 471196,
-      "sha256": "e34f16550ba3364e"
+      "bytes": 471162,
+      "sha256": "b6429cbd51337514"
     },
     {
       "id": "ru",
       "lang": "ru",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g760d1e4e",
+      "contentVersion": "1.0.0+g682fb061",
       "lessons": 31,
       "file": "courses/ru.json",
-      "bytes": 482933,
-      "sha256": "b5ada90d5dc1df09"
+      "bytes": 482932,
+      "sha256": "c8218f660de47c5d"
     },
     {
       "id": "ar",
       "lang": "ar",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g6621337a",
+      "contentVersion": "1.0.0+g9ff115ea",
       "lessons": 31,
       "file": "courses/ar.json",
-      "bytes": 530303,
-      "sha256": "a50dea9eaac31336"
+      "bytes": 530586,
+      "sha256": "9ee12711f72870b2"
     },
     {
       "id": "en",
       "lang": "en",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g79b2d791",
+      "contentVersion": "1.0.0+gdec9fd27",
       "lessons": 31,
       "file": "courses/en.json",
-      "bytes": 448776,
-      "sha256": "a44f001943d7feb0"
+      "bytes": 448957,
+      "sha256": "34e96bfb2163d648"
     },
     {
       "id": "zh",
       "lang": "zh",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g7e276040",
+      "contentVersion": "1.0.0+g66e87280",
       "lessons": 31,
       "file": "courses/zh.json",
-      "bytes": 503908,
-      "sha256": "cd5e298a5a669dee"
+      "bytes": 504637,
+      "sha256": "6564b1e4315dfc25"
     },
     {
       "id": "ja",
       "lang": "ja",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g28f1fddc",
+      "contentVersion": "1.0.0+g20de50ed",
       "lessons": 31,
       "file": "courses/ja.json",
-      "bytes": 473449,
-      "sha256": "241fc78d7077190c"
+      "bytes": 473768,
+      "sha256": "f301f25b3d863eb8"
     },
     {
       "id": "ko",
       "lang": "ko",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gefa49f3a",
+      "contentVersion": "1.0.0+g32f3f626",
       "lessons": 31,
       "file": "courses/ko.json",
-      "bytes": 491383,
-      "sha256": "12e69e816726103d"
+      "bytes": 491624,
+      "sha256": "7d921368d205510b"
     },
     {
       "id": "id",
       "lang": "id",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g2f756b17",
+      "contentVersion": "1.0.0+g30ca46fb",
       "lessons": 31,
       "file": "courses/id.json",
-      "bytes": 400207,
-      "sha256": "56d4a22b4a75a63b"
+      "bytes": 401374,
+      "sha256": "c553c76b3bf70f8b"
     }
   ]
 }

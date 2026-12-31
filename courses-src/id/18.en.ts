@@ -18,7 +18,7 @@ They look like sisters but do different jobs. {ada} says that something exists o
 
 ## More, less, equal
 
-{lebih besar daripada} "bigger than", {kurang besar} "less big", {paling besar} "the biggest". For equality, {se-} attaches to the adjective: {sebesar rumah} "as big as a house". For "very", use {sangat} before or {sekali} after: {sangat baik}, {baik sekali}.`),
+{lebih besar daripada} "bigger than", {kurang besar} "less big, not big enough", {paling besar} "the biggest". For equality, {se-} attaches to the adjective: {sebesar rumah} "as big as a house". For "very", use {sangat} before or {sekali} after: {sangat baik}, {baik sekali}.`),
   vocab: [
     V('ada', 'ada', 'there is, to exist, to be (somewhere)'),
     V('sedikit', 'sedikit', 'little, few'),
@@ -33,7 +33,7 @@ They look like sisters but do different jobs. {ada} says that something exists o
   ],
   rules: [
     { n: '1', text: T('{ada} = exists or is somewhere; {adalah} = is, between nouns.') },
-    { n: '2', text: T('"There is not" is always {tidak ada}.') },
+    { n: '2', text: T('"There is not" is {tidak ada}.') },
     { n: '3', text: T('Comparing: {lebih} + adjective + {daripada}.') },
   ],
   notes: [

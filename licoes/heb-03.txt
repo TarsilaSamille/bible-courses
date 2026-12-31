@@ -151,9 +151,9 @@ Rut habla con Noemí, su suegra. Por eso todo «tú» de este texto está en fem
 v פָּגַע: encontrar; com {בְּ}, insistir com | to meet; with {בְּ}, to press | encontrar; con {בְּ}, insistir con
 v עָזַב: deixar, abandonar | to leave, forsake | dejar, abandonar
 v שׁוּב: voltar | to return | volver
-v לָן: passar a noite | to spend the night | pasar la noche
+v לָן=לוּן: passar a noite | to spend the night | pasar la noche
 v עַם: povo | people | pueblo
-v מֵת: morrer | to die | morir
+v מֵת=מוּת: morrer | to die | morir
 v קָבַר: sepultar | to bury | sepultar
 v מָוֶת: morte | death | muerte
 v שָׁם: ali | there | allí
@@ -693,7 +693,7 @@ No hay forma especial. Se usa el número común, y el contexto muestra que es or
 
 ## Una vez más
 
-El femenino {שֵׁנִית} (shenit) solo quiere decir «por segunda vez».
+El femenino {שֵׁנִית} (shenit), por sí solo, quiere decir «por segunda vez».
 >
 v רִאשׁוֹן: primeiro | first | primero
 v שֵׁנִי: segundo | second | segundo
@@ -826,7 +826,7 @@ h Partícula | Particle | Partícula || Faz | It does | Qué hace || Sentido | M
 - גַּם || soma | adds | suma || também | also | también
 - רַק || limita | limits | limita || somente | only | solamente
 ? Em {וַיַּרְא אֱלֹהִים כִּי־טוֹב}, como se traduz {כִּי}? | In {וַיַּרְא אֱלֹהִים כִּי־טוֹב}, how is {כִּי} translated? | En {וַיַּרְא אֱלֹהִים כִּי־טוֹב}, ¿cómo se traduce {כִּי}? :: que | that | que ;; se | if | si ;; ou | or | o :: Depois de «viu», {כִּי} introduz o que foi visto: «que era bom». | After "saw", {כִּי} introduces what was seen: "that it was good". | Después de «vio», {כִּי} introduce lo que se vio: «que era bueno».
-_ Escreva a partícula que quer dizer «se», de condição: ___ | Write the particle that means "if", for a condition: ___ | Escribe la partícula que quiere decir «si», de condición: ___ :: אִם :: Duas letras: alef e mem final. | Two letters: alef and final mem. | Dos letras: alef y mem final. :: {אִם} com «i» é «se»; com «e» longo, {אֵם} é «mãe». | {אִם} with "i" is "if"; with a long "e", {אֵם} is "mother". | {אִם} con «i» es «si»; con «e» larga, {אֵם} es «madre».
+_ Escreva a partícula que quer dizer «se», de condição: ___ | Write the particle that means "if", for a condition: ___ | Escribe la partícula que quiere decir «si», de condición: ___ :: אִם :: É a palavra que abre o exemplo de Isaías 1:18. | It is the word that opens the example from Isaiah 1:18. | Es la palabra que abre el ejemplo de Isaías 1:18. :: {אִם} com «i» é «se»; com «e» longo, {אֵם} é «mãe». | {אִם} with "i" is "if"; with a long "e", {אֵם} is "mother". | {אִם} con «i» es «si»; con «e» larga, {אֵם} es «madre».
 ? O que diz Isaías com {הִנְנִי}? | What does Isaiah say with {הִנְנִי}? | ¿Qué dice Isaías con {הִנְנִי}? :: eis-me aqui | here I am | heme aquí ;; envia-me | send me | envíame ;; quem irá? | who will go? | ¿quién irá? :: É {הִנֵּה} com o sufixo «eu»; {שְׁלָחֵנִי} (shelaḥeni) é que é «envia-me». | It is {הִנֵּה} with the "I" suffix; it is {שְׁלָחֵנִי} (shelaḥeni) that means "send me". | Es {הִנֵּה} con el sufijo «yo»; {שְׁלָחֵנִי} (shelaḥeni) es lo que significa «envíame».
 & Ligue a partícula ao sentido. | Match the particle with its meaning. | Une la partícula con su sentido. :: גַּם = também | also | también ;; אוֹ = ou | or | o ;; רַק = somente | only | solamente ;; הִנֵּה = eis | behold | he aquí :: Dessas quatro, {הִנֵּה} é a que recebe sufixos. | Of these four, {הִנֵּה} is the one that takes suffixes. | De estas cuatro, {הִנֵּה} es la que recibe sufijos.
 

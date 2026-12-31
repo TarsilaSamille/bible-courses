@@ -14,7 +14,7 @@ A ordem básica é a mesma do português: {神爱世人} (Shén ài shìrén) «
 
 ## Tempo e lugar antes do verbo
 
-Quando e onde a ação acontece vêm antes do verbo: {我今天在家看书} (wǒ jīntiān zài jiā kàn shū) «hoje eu leio em casa». A palavra de tempo pode ficar antes ou depois do sujeito: {今天我…} (jīntiān wǒ …) ou {我今天…} (wǒ jīntiān …). Em português essas palavras costumam ir para o fim; em chinês, não.
+Quando e onde a ação acontece vêm antes do verbo: {我今天在家看书} (wǒ jīntiān zài jiā kàn shū) «hoje eu leio em casa». A palavra de tempo pode ficar antes ou depois do sujeito: {今天我…} (jīntiān wǒ …) ou {我今天…} (wǒ jīntiān …). Em português essas palavras vão muitas vezes para o fim; em chinês, não.
 
 Em João 3.2, Nicodemos {夜里来见耶稣} (yèlǐ lái jiàn Yēsū): «de noite», «vem ver», «Jesus».
 

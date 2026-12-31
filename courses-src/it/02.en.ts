@@ -51,7 +51,7 @@ In infinitives in {-are} and {-ire} the stress falls on the {a} and the {i}: par
   tables: [
     { caption: T('Present of the three families'), head: [T('Person'), 'parlare', 'leggere', 'dormire', 'finire'], rows: [['io', 'parlo', 'leggo', 'dormo', 'finisco'], ['tu', 'parli', 'leggi', 'dormi', 'finisci'], ['lui, lei', 'parla', 'legge', 'dorme', 'finisce'], ['noi', 'parliamo', 'leggiamo', 'dormiamo', 'finiamo'], ['voi', 'parlate', 'leggete', 'dormite', 'finite'], ['loro', 'parlano', 'leggono', 'dormono', 'finiscono']] },
   ],
-  exercise: { kind: 'choose', prompt: T('"We read" is:'), options: [T('leggete'), T('leggono'), T('leggiamo')], answer: 2, explanation: T('{-iamo} is the "we" ending in all verbs.') },
+  exercise: { kind: 'choose', prompt: T('"We read" is:'), options: [T('leggete'), T('leggono'), T('leggiamo')], answer: 2, explanation: T('In the present, {-iamo} is the "we" ending in all verbs.') },
   exercises: [
     { kind: 'fill', prompt: T('Fill in: "Dio ___ il mondo" (amare, present).'), answer: 'ama', hint: T('"He", verb in -are.'), explanation: T('In {-are} verbs the third person ends in {-a}.') },
     { kind: 'choose', prompt: T('Which form of {capire} is right?'), options: [T('io capo'), T('noi capisciamo'), T('io capisco')], answer: 2, explanation: T('{capire} follows {finire}: {-isc-} in "I", but not in "we" ({capiamo}).') },

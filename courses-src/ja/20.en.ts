@@ -6,7 +6,7 @@ export default {
   subtitle: T('呼ばれる (yobareru), 飲ませる (nomaseru)'),
   section: T('The verb'),
   bibleRef: ['MAT.5.9', 'MAT.7.7', 'JHN.4.7'],
-  body: C(`Two endings change who does the action. The passive says that someone receives the action. The causative says that someone makes or lets another act.
+  body: C(`Two endings change the role each person has in the action. The passive says that someone receives the action. The causative says that someone makes or lets another act.
 
 ## The passive
 

@@ -28,8 +28,8 @@ Nada pode ficar entre o {וַ} e o verbo. Se é preciso negar, volta o qatal: {�
     V('וַיַּרְא', 'רָאָה', 'e viu'),
     V('וַיַּעַשׂ', 'עָשָׂה', 'e fez'),
     V('וַיֵּלֶךְ', 'הָלַךְ', 'e foi'),
-    V('וַיָּבֹא', 'בָּא', 'e veio, e entrou'),
-    V('קָם', 'קָם', 'levantar-se'),
+    V('וַיָּבֹא', 'בּוֹא', 'e veio, e entrou'),
+    V('קָם', 'קוּם', 'levantar-se'),
     V('לָקַח', 'לָקַח', 'tomar, pegar'),
     V('יָשַׁב', 'יָשַׁב', 'sentar-se, morar'),
     V('יָצָא', 'יָצָא', 'sair'),
@@ -54,8 +54,8 @@ Nada pode ficar entre o {וַ} e o verbo. Se é preciso negar, volta o qatal: {�
   ],
   exercise: { kind: 'choose', prompt: T('Como se traduz {וַיַּרְא} numa narração?'), options: [T('e verá'), T('que ele veja'), T('e viu')], answer: 2, explanation: T('O wayyiqtol conta um fato passado, embora se forme a partir do yiqtol.') },
   exercises: [
-    { kind: 'fill', prompt: T('Complete Gênesis 12:4 com o wayyiqtol de {הָלַךְ}: ___ {אַבְרָם} «e Abrão foi».'), answer: 'וַיֵּלֶךְ', hint: T('O primeiro {ה} da raiz não aparece.'), explanation: T('Ao yiqtol {יֵלֵךְ} se junta {וַ} com dagesh, e a última vogal muda.') },
+    { kind: 'fill', prompt: T('Complete Gênesis 12:4 com o wayyiqtol de {הָלַךְ}: ___ {אַבְרָם} «e Abrão foi».'), answer: 'וַיֵּלֶךְ', hint: T('A primeira letra da raiz, {ה}, não aparece.'), explanation: T('Ao yiqtol {יֵלֵךְ} se junta {וַ} com dagesh, e a última vogal muda.') },
     { kind: 'choose', prompt: T('O que acontece com o {נ} de {נָתַן} em {וַיִּתֵּן}?'), options: [T('vira {ה}'), T('vai para o começo'), T('funde-se na letra seguinte')], answer: 2, explanation: T('Por isso o {תּ} traz dagesh: ele vale por dois.') },
-    { kind: 'match', prompt: T('Ligue o wayyiqtol ao verbo do dicionário.'), pairs: [{ a: 'וַיַּעַשׂ', b: 'עָשָׂה' }, { a: 'וַיָּקָם', b: 'קָם' }, { a: 'וַיָּבֹא', b: 'בָּא' }, { a: 'וַיֹּאמֶר', b: 'אָמַר' }], answer: [0, 1, 2, 3], explanation: T('Tire {וַ} e o prefixo {י}, e procure as letras que restam.') },
+    { kind: 'match', prompt: T('Ligue o wayyiqtol à forma de «ele» no qatal.'), pairs: [{ a: 'וַיַּעַשׂ', b: 'עָשָׂה' }, { a: 'וַיָּקָם', b: 'קָם' }, { a: 'וַיָּבֹא', b: 'בָּא' }, { a: 'וַיֹּאמֶר', b: 'אָמַר' }], answer: [0, 1, 2, 3], explanation: T('Tire {וַ} e o prefixo {י}, e procure as letras que restam.') },
   ],
 };

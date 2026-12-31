@@ -14,7 +14,7 @@ export default {
 
 ## O nome depois de sein
 
-Com {sein} «ser», os dois lados são a mesma pessoa ou coisa, e os dois ficam no nominativo: {Er ist der Vater} «ele é o pai», nunca {den}. O mesmo acontece com {werden} «tornar-se» e {heißen} «chamar-se»: {Er wird ein König} «ele se torna rei».
+Com {sein} «ser», os dois lados são a mesma pessoa ou coisa, e os dois ficam no nominativo: {Er ist der Vater} «ele é o pai», nunca {den}. O mesmo acontece com {werden} «tornar-se» e {heißen} «chamar-se»: {Er wird ein guter König} «ele se torna um bom rei».
 
 ## O presente de sein
 

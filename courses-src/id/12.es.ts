@@ -45,7 +45,7 @@ Compara {belajar} «aprender» con {mengajar} «enseñar», de la misma raíz. {
   ],
   examples: [
     { text: 'Sekalipun aku berjalan dalam lembah kekelaman', gloss: T('Aunque ande por el valle de sombra') },
-    { text: 'Karena itu berdoalah demikian', gloss: T('Oren, pues, así.') },
+    { text: 'Karena itu berdoalah demikian', gloss: T('Orad, pues, así.') },
     { text: 'Kami belajar bahasa Indonesia.', gloss: T('Estudiamos indonesio.') },
   ],
   tables: [

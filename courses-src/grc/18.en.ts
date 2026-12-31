@@ -14,7 +14,7 @@ export default {
 
 ## What the middle voice is
 
-In the active voice the subject acts. In the middle the subject acts and is involved in the action: on, for or in the interest of oneself. The endings are {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}. The future middle is {λύσομαι}.
+In the active voice the subject acts. In the middle the subject acts and is involved in it: acting on oneself, for oneself or in one's own interest. The endings are {-ομαι}, {-ῃ}, {-εται}, {-όμεθα}, {-εσθε}, {-ονται}. The future middle is {λύσομαι}.
 
 ## Active in the present, middle in the future
 

@@ -43,7 +43,7 @@ El orden más común en la Biblia es verbo, sujeto, objeto. Con el verbo delante
     { n: '3', text: T('La forma del diccionario es «él», en pasado: {كَتَبَ}.') },
   ],
   notes: [
-    { label: T('Un verso, dos concordancias'), text: T('Mateo 14:20 dice {فَأَكَلَ الْجَمِيعُ وَشَبِعُوا} (fa-akala l-jamīʿu wa-shabiʿū). El primer verbo va antes del sujeto y queda en singular; el segundo va después y pasa al plural.') },
+    { label: T('Un versículo, dos concordancias'), text: T('Mateo 14:20 dice {فَأَكَلَ الْجَمِيعُ وَشَبِعُوا} (fa-akala l-jamīʿu wa-shabiʿū). El primer verbo va antes del sujeto y queda en singular; el segundo va después y pasa al plural.') },
   ],
   examples: [
     { text: 'فِي الْبَدْءِ خَلَقَ اللهُ السَّمَاوَاتِ وَالْأَرْضَ', translit: 'fī l-badʾi khalaqa llāhu s-samāwāti wa-l-arḍa', gloss: T('En el principio creó Dios los cielos y la tierra.') },

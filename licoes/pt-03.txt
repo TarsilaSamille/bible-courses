@@ -389,7 +389,7 @@ r {poder} + infinitivo, sem preposição. | {poder} + infinitive, with no prepos
 r {pode} hoje, {pôde} ontem. | {pode} today, {pôde} yesterday. | {pode} hoy, {pôde} ayer.
 n Dar ouvidos | Dar ouvidos | Dar ouvidos :: {dar ouvidos a} é «prestar atenção, crer no que se ouve»: {não deis ouvidos à mentira}. {deis} é «vós» no subjuntivo, usado na proibição. | {dar ouvidos a} is "to listen to, pay heed": {não deis ouvidos à mentira} "do not listen to lies". {deis} is {vós} in the subjunctive, used to forbid. | {dar ouvidos a} es «prestar oídos, hacer caso»: {não deis ouvidos à mentira} «no prestéis oídos a la mentira». {deis} es {vós} en subjuntivo, usado en la prohibición.
 x o bom Pastor dá a sua vida pelas ovelhas [JHN.10.11] :: O bom pastor entrega a vida por seu rebanho. | The good shepherd gives his life for the sheep. | El buen pastor da su vida por las ovejas.
-x sem mim nada podereis fazer [JHN.15.5] :: Longe de mim não conseguireis fazer coisa alguma. | Without me you will be able to do nothing. | Sin mí nada podréis hacer.
+x sem mim nada podereis fazer [JHN.15.5] :: Longe de mim, vocês não conseguirão fazer coisa alguma. | Without me you will be able to do nothing. | Sin mí nada podréis hacer.
 x Dai-lhes vós de comer. [MRK.6.37] :: Vocês mesmos, deem comida a eles. | You yourselves give them something to eat. | Dadles vosotros de comer.
 x Posso todas as coisas naquele que me fortalece. [PHP.4.13] :: Sou capaz de tudo por meio de quem me dá força. | I can do all things in him who strengthens me. | Todo lo puedo en aquel que me fortalece.
 t dar e poder com «ele» | dar and poder with "he" | dar y poder con «él»
@@ -1033,8 +1033,8 @@ h Versículo | Verse | Versículo || Forma | Form | Forma || O que é | What it 
 - 37 || subiam || imperfeito, cenário | imperfect, setting | imperfecto, escenario
 - 38 || dormindo || gerúndio, em curso | gerund, in progress | gerundio, en curso
 - 38 || pereçamos || subjuntivo, «nós» | subjunctive, "we" | subjuntivo, «nosotros»
-- 39 || Cala-te || ordem a tu | command to tu | orden a tu
-- 40 || sois || presente, vós | present, vós | presente, vós
+- 39 || Cala-te || ordem a {tu} | command to {tu} | orden a {tu}
+- 40 || sois || presente, {vós} | present, {vós} | presente, {vós}
 ? A quem Jesus diz {Cala-te}? | To whom does Jesus say {Cala-te}? | ¿A quién dice Jesús {Cala-te}? :: ao mar | to the sea | al mar ;; aos discípulos | to the disciples | a los discípulos ;; à multidão | to the crowd | a la multitud :: O versículo diz {disse ao mar}, e {te} é singular. | The verse says {disse ao mar}, and {te} is singular. | El versículo dice {disse ao mar}, y {te} es singular.
 _ Junte o pronome {o}: «despertaram» + {o} dá «despertaram-___». | Attach the pronoun {o}: "despertaram" + {o} gives "despertaram-___". | Une el pronombre {o}: «despertaram» + {o} da «despertaram-___». :: no :: O verbo termina em som nasal. | The verb ends in a nasal sound. | El verbo termina en sonido nasal. :: Depois de {-m}, {o} vira {no}. | After {-m}, {o} becomes {no}. | Tras {-m}, {o} pasa a {no}.
 ? Por que o texto diz {subiam as ondas}, e não {subiram}? | Why does the text say {subiam as ondas} and not {subiram}? | ¿Por qué el texto dice {subiam as ondas} y no {subiram}? :: para mostrar a ação em andamento | to show the action going on | para mostrar la acción en marcha ;; para falar do futuro | to speak of the future | para hablar del futuro ;; para dar uma ordem | to give a command | para dar una orden :: O imperfeito põe o leitor dentro da cena, enquanto as ondas sobem. | The imperfect puts the reader inside the scene, while the waves are rising. | El imperfecto pone al lector dentro de la escena, mientras suben las olas.

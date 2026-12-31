@@ -26,7 +26,7 @@ O versículo 13 conta: {iman, pengharapan dan kasih}. {iman} é «fé». {pengha
   vocab: [
     V('kasih', 'kasih', 'amor (que se dá)'),
     V('sabar', 'sabar', 'paciente'),
-    V('cemburu', 'cemburu', 'ter ciúme'),
+    V('cemburu', 'cemburu', 'ciumento, com ciúme'),
     V('sombong', 'sombong', 'orgulhoso'),
     V('diri', 'diri', 'si mesmo'),
     V('iman', 'iman', 'fé'),

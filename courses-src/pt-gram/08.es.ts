@@ -52,7 +52,7 @@ Antes del verbo pide plural: {o céu e a terra passarão} «el cielo y la tierra
   ],
   exercise: { kind: 'choose', prompt: T('Completa: «O povo ___ na promessa» («El pueblo creyó en la promesa»).'), options: [T('creram'), T('creste'), T('creu')], answer: 2, explanation: T('{povo} indica muchas personas, pero es un nombre en singular.') },
   exercises: [
-    { kind: 'fill', prompt: T('Pon {santo} en la forma correcta: «as ___ obras» («las santas obras»).'), answer: 'santas', hint: T('El nombre {obras} es femenino plural.'), explanation: T('El adjetivo toma el género y el número de {obras}.') },
+    { kind: 'fill', prompt: T('Pon {santo} en la forma correcta: «as ___ obras».'), answer: 'santas', hint: T('El nombre {obras} es femenino plural.'), explanation: T('El adjetivo toma el género y el número de {obras}.') },
     { kind: 'choose', prompt: T('Completa: «O pai e a mãe estão ___» («El padre y la madre están cansados»).'), options: [T('cansadas'), T('cansada'), T('cansados')], answer: 2, explanation: T('Con un nombre masculino y uno femenino, el adjetivo queda en masculino plural.') },
     { kind: 'match', prompt: T('Une el sujeto con el verbo.'), pairs: [{ a: 'eu', b: 'creio' }, { a: 'tu', b: 'crês' }, { a: 'o povo', b: 'crê' }, { a: 'os discípulos', b: 'creem' }], answer: [0, 1, 2, 3], explanation: T('Cada forma lleva la persona y el número de su sujeto.') },
   ],

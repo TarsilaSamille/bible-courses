@@ -8,9 +8,9 @@
     "es": "Español"
   },
   "description": {
-    "pt": "Gramática espanhola em 34 capítulos: do alfabeto à sintaxe.",
-    "en": "Spanish grammar in 34 chapters: from alphabet to syntax.",
-    "es": "Gramática española en 34 capítulos: del alfabeto a la sintaxis."
+    "pt": "Gramática espanhola em 35 capítulos: do alfabeto à sintaxe.",
+    "en": "Spanish grammar in 35 chapters: from alphabet to syntax.",
+    "es": "Gramática española en 35 capítulos: del alfabeto a la sintaxis."
   },
   "lessons": [
     {
@@ -1268,7 +1268,7 @@
           "text": {
             "pt": "Em português se pode dizer «um outro homem». Em espanhol é {otro hombre}, sem artigo antes.",
             "en": "English \"another\" is \"an\" + \"other\", but Spanish just says {otro hombre}, with no article before it.",
-            "es": "Por influencia de otras lenguas se oye a veces el artículo antes de {otro}. Lo correcto es {otro hombre}, sin él."
+            "es": "Por influencia de otras lenguas se oye a veces el artículo indefinido antes de {otro}. Lo correcto es {otro hombre}, sin él."
           }
         }
       ],
@@ -8578,8 +8578,8 @@
         {
           "kind": "choose",
           "prompt": {
-            "pt": "No México, a mãe chama os dois filhos. Qual frase é natural?",
-            "en": "In Mexico, a mother calls her two sons. Which sentence is natural?",
+            "pt": "No México, a mãe fala com os dois filhos. Qual frase é natural?",
+            "en": "In Mexico, a mother speaks to her two sons. Which sentence is natural?",
             "es": "En México, una madre habla a sus dos hijos. ¿Qué frase es natural?"
           },
           "options": [
@@ -9364,7 +9364,7 @@
       "body": {
         "pt": "O pronome reflexivo mostra que a ação volta para quem a faz: {me lavo} «eu me lavo».\n\n## As formas\n\n{me}, {te}, {se}, {nos}, {os}, {se}. No dicionário, esses verbos levam {se} no fim: {levantarse} «levantar-se», {llamarse} «chamar-se».\n\n## O lugar\n\nAntes do verbo conjugado: {me levanto}. No fim do infinitivo, do gerúndio e da ordem: {quiero levantarme}, {levántate} «levanta-te».\n\n## Um ao outro\n\nNo plural, pode ser recíproco: {se aman} «amam-se». Para deixar claro, junta-se {unos a otros} «uns aos outros».\n\n## Verbos que pedem se\n\nAlguns só existem assim: {arrepentirse} «arrepender-se». {acordarse de} é «lembrar-se de»: {me acuerdo de ti}.\n\n## Com se, outro sentido\n\n{ir} é «ir», {irse} é «ir embora». {dormir} é «dormir», {dormirse} é «adormecer». {volver} é «voltar», {volverse} pode ser «virar-se» ou «tornar-se».",
         "en": "A reflexive pronoun shows that the action comes back to the doer: {me lavo} \"I wash myself\".\n\n## The forms\n\n{me}, {te}, {se}, {nos}, {os}, {se}. In the dictionary these verbs carry {se} at the end: {levantarse} \"to get up\", {llamarse} \"to be called\". Many of them have no \"-self\" in English.\n\n## The place\n\nBefore the conjugated verb: {me levanto} \"I get up\". At the end of an infinitive, a gerund or an order: {quiero levantarme}, {levántate} \"get up\".\n\n## One another\n\nIn the plural it can be mutual: {se aman} \"they love each other\". To make it clear, add {unos a otros} \"one another\".\n\n## Verbs that require se\n\nSome exist only this way: {arrepentirse} \"to repent\". {acordarse de} is \"to remember\": {me acuerdo de ti} \"I remember you\".\n\n## With se, another meaning\n\n{ir} is \"to go\", {irse} is \"to go away\". {dormir} is \"to sleep\", {dormirse} is \"to fall asleep\". {volver} is \"to return\", {volverse} can be \"to turn around\" or \"to become\".",
-        "es": "El pronombre reflexivo muestra que la acción vuelve a quien la hace: {me lavo}.\n\n## Las formas\n\n{me}, {te}, {se}, {nos}, {os}, {se}. En el diccionario, estos verbos llevan {se} al final: {levantarse}, {llamarse}.\n\n## El lugar\n\nDelante del verbo conjugado: {me levanto}. Al final del infinitivo, del gerundio y de la orden: {quiero levantarme}, {levántate}. El pronombre cambia con la persona, también en el infinitivo.\n\n## El uno al otro\n\nEn plural puede ser recíproco: {se aman}. Para que quede claro, se añade {unos a otros}.\n\n## Verbos que piden se\n\nAlgunos solo existen así: {arrepentirse}. {acordarse de} es lo mismo que «recordar», pero este no lleva pronombre ni preposición: {me acuerdo de ti}.\n\n## Con se, otro sentido\n\n{ir} mira al destino; {irse} mira a la partida. {dormir} es el sueño que dura; {dormirse} es el momento en que empieza. {volver} es regresar; {volverse} puede ser girar el cuerpo o cambiar de estado."
+        "es": "El pronombre reflexivo muestra que la acción vuelve a quien la hace: {me lavo}.\n\n## Las formas\n\n{me}, {te}, {se}, {nos}, {os}, {se}. En el diccionario, estos verbos llevan {se} al final: {levantarse}, {llamarse}.\n\n## El lugar\n\nDelante del verbo conjugado: {me levanto}. Al final del infinitivo, del gerundio y de la orden: {quiero levantarme}, {levántate}. El pronombre cambia con la persona, también en el infinitivo.\n\n## El uno al otro\n\nEn plural puede ser recíproco: {se aman}. Para que quede claro, se añade {unos a otros}.\n\n## Verbos que piden se\n\nAlgunos solo existen así: {arrepentirse}. {acordarse de}, como en {me acuerdo de ti}, es lo mismo que «recordar», que no lleva pronombre ni preposición.\n\n## Con se, otro sentido\n\n{ir} mira al destino; {irse} mira a la partida. {dormir} es el sueño que dura; {dormirse} es el momento en que empieza. {volver} es regresar; {volverse} puede ser girar el cuerpo o cambiar de estado."
       },
       "vocab": [
         {
@@ -9607,9 +9607,9 @@
         {
           "kind": "fill",
           "prompt": {
-            "pt": "Complete: «Yo ___ llamo Juan».",
-            "en": "Fill in: \"Yo ___ llamo Juan\".",
-            "es": "Completa: «Yo ___ llamo Juan»."
+            "pt": "Complete: «Yo ___ llamo Juan» («Meu nome é João»).",
+            "en": "Fill in: \"Yo ___ llamo Juan\" (\"My name is John\").",
+            "es": "Completa: «Yo ___ llamo Juan» (Juan es mi nombre)."
           },
           "answer": "me",
           "hint": {
@@ -10438,7 +10438,7 @@
           ],
           "explanation": {
             "pt": "{nadie} nega pessoas, {nada} nega coisas, {ninguno} nega dentro de um grupo.",
-            "en": "{nadie} denies people, {nada} denies things, {ninguno} denies within a group.",
+            "en": "{nadie} negates people, {nada} negates things, {ninguno} negates within a group.",
             "es": "{nadie} niega personas, {nada} niega cosas, {ninguno} niega dentro de un grupo."
           }
         }
@@ -10614,7 +10614,7 @@
         {
           "text": "¿Cuál es su nombre?",
           "gloss": {
-            "pt": "Qual é o seu nome?",
+            "pt": "Qual é o nome dele?",
             "en": "What is his name?",
             "es": "¿Cómo se llama?"
           }
@@ -11235,7 +11235,7 @@
         "1JN.4.8"
       ],
       "body": {
-        "pt": "A frase simples tem um verbo conjugado e, muitas vezes, um sujeito, que é de quem se fala.\n\n## A ordem\n\nA mais comum é sujeito, verbo, complemento: {Dios ama al mundo}. Mas o sujeito pode vir depois do verbo, sobretudo com {venir}, {llegar} e nas falas de um relato: {Vino una mujer}, {Dijo Dios}. O verbo concorda com ele do mesmo jeito.\n\n## Sem sujeito à vista\n\nO final do verbo basta: {creo} «creio». {hay} e os verbos de tempo não têm sujeito: {hay luz}, {llueve} «chove».\n\n## Perguntar\n\nAs palavras podem ser as mesmas: {¿Viene Pedro?}, {¿Pedro viene?}. O sinal {¿} avisa que é pergunta.\n\n## pero e sino\n\n{pero} acrescenta um contraste: {es pobre, pero alegre}. {sino} corrige o que se negou: {no es pobre, sino rico} «não é pobre, e sim rico». Antes de verbo conjugado, {sino que}: {no duerme, sino que ora}.\n\n## Gostar\n\nEm {me gusta el pan}, o sujeito é {el pan}: «o pão me agrada». Por isso o verbo concorda com a coisa: {me gustan los libros}.",
+        "pt": "A frase simples tem um verbo conjugado e, muitas vezes, um sujeito, que é de quem se fala.\n\n## A ordem\n\nA mais comum é sujeito, verbo, complemento: {Dios ama al mundo}. Mas o sujeito pode vir depois do verbo, sobretudo com {venir}, {llegar} e nas falas de um relato: {Vino una mujer}, {Dijo Dios}. O verbo concorda com ele do mesmo jeito.\n\n## Sem sujeito à vista\n\nO final do verbo basta: {creo} «creio». {hay} e os verbos que falam do clima não têm sujeito: {hay luz}, {llueve} «chove».\n\n## Perguntar\n\nAs palavras podem ser as mesmas: {¿Viene Pedro?}, {¿Pedro viene?}. O sinal {¿} avisa que é pergunta.\n\n## pero e sino\n\n{pero} acrescenta um contraste: {es pobre, pero alegre}. {sino} corrige o que se negou: {no es pobre, sino rico} «não é pobre, e sim rico». Antes de verbo conjugado, {sino que}: {no duerme, sino que ora}.\n\n## Gostar\n\nEm {me gusta el pan}, o sujeito é {el pan}: «o pão me agrada». Por isso o verbo concorda com a coisa: {me gustan los libros}.",
         "en": "A simple sentence has a conjugated verb and, often, a subject, the one it is about.\n\n## The order\n\nThe most common is subject, verb, object: {Dios ama al mundo}. But the subject can come after the verb, especially with {venir}, {llegar} and in the speech lines of a story: {Vino una mujer} \"a woman came\", {Dijo Dios} \"God said\". The verb agrees with it in the same way.\n\n## No subject in sight\n\nThe verb ending is enough: {creo} \"I believe\". {hay} and weather verbs have no subject, where English needs \"there\" or \"it\": {hay luz}, {llueve} \"it is raining\".\n\n## Asking\n\nThe words can be the same: {¿Viene Pedro?}, {¿Pedro viene?}. The mark {¿} announces the question.\n\n## pero and sino\n\nBoth are \"but\". {pero} adds a contrast: {es pobre, pero alegre} \"he is poor but cheerful\". {sino} corrects what was denied: {no es pobre, sino rico} \"he is not poor but rich\". Before a conjugated verb, {sino que}: {no duerme, sino que ora}.\n\n## Liking\n\nIn {me gusta el pan} \"I like bread\", the subject is {el pan}: \"bread pleases me\". So the verb agrees with the thing: {me gustan los libros}.",
         "es": "La oración simple tiene un verbo conjugado y, muchas veces, un sujeto, que es de quien se habla.\n\n## El orden\n\nLo más común es sujeto, verbo, complemento: {Dios ama al mundo}. Pero el sujeto puede ir detrás del verbo, sobre todo con {venir}, {llegar} y al introducir lo que alguien dice en un relato: {Vino una mujer}, {Dijo Dios}. El verbo concuerda con él del mismo modo.\n\n## Sin sujeto a la vista\n\nEl final del verbo basta: {creo}. {hay} y los verbos del tiempo atmosférico no tienen sujeto: {hay luz}, {llueve}.\n\n## Preguntar\n\nLas palabras pueden ser las mismas: {¿Viene Pedro?}, {¿Pedro viene?}. El signo {¿} avisa que es pregunta.\n\n## pero y sino\n\n{pero} añade un contraste: {es pobre, pero alegre}. {sino} corrige lo que se negó: {no es pobre, sino rico}. Ante verbo conjugado, {sino que}: {no duerme, sino que ora}. No se confunde con «si no», que pone una condición.\n\n## Gustar\n\nEn {me gusta el pan}, el sujeto es {el pan}: es lo que agrada. Por eso el verbo concuerda con la cosa: {me gustan los libros}."
       },
@@ -12317,9 +12317,9 @@
         "PSA.23.1-6"
       ],
       "body": {
-        "pt": "O salmo é quase todo feito de futuros e de possessivos curtos. Acompanhe também a quem o poeta fala.\n\n## Versículos 1 a 3: ele\n\n{Jehová es mi pastor; nada me faltará}. O sujeito de {faltará} é {nada}, e por vir antes do verbo não há {no}. Seguem futuros de «ele»: {me hará descansar} «me fará descansar», {me pastoreará}, {Confortará}, {Me guiará}. Fala-se de Deus na terceira pessoa.\n\n## Versículo 4: tu\n\n{Aunque ande} «ainda que eu ande»: {ande} é subjuntivo de {andar}, uma hipótese. {No temeré mal alguno}: {alguno} depois do nome nega com força. Então o poeta se volta para Deus: {tú estarás conmigo}. {Tu vara y tu cayado} são dois sujeitos, e por isso {infundirán} está no plural.\n\n## Versículo 5: ainda tu\n\n{Aderezas mesa} «preparas uma mesa» e {Unges mi cabeza} «unges a minha cabeça» estão no presente, com o {-s} de {tú}. {está rebosando} «está transbordando» é {estar} + gerúndio.\n\n## Versículo 6\n\n{el bien y la misericordia me seguirán}: outra vez dois sujeitos e plural. {moraré} «morarei» é «eu».",
-        "en": "The psalm is made almost entirely of futures and short possessives. Notice also to whom the poet speaks.\n\n## Verses 1 to 3: he\n\n{Jehová es mi pastor; nada me faltará}. The subject of {faltará} is {nada}, and since it comes before the verb there is no {no}. Then come futures for \"he\": {me hará descansar} \"he will make me rest\", {me pastoreará}, {Confortará}, {Me guiará}. God is spoken of in the third person.\n\n## Verse 4: you\n\n{Aunque ande} \"even if I walk\": {ande} is the subjunctive of {andar}, a possibility. {No temeré mal alguno}: {alguno} after the noun denies strongly. Then the poet turns to God: {tú estarás conmigo}. {Tu vara y tu cayado} \"your rod and your staff\" are two subjects, so {infundirán} is plural.\n\n## Verse 5: still you\n\n{Aderezas mesa} \"you prepare a table\" and {Unges mi cabeza} \"you anoint my head\" are in the present, with the {-s} of {tú}. {está rebosando} \"is overflowing\" is {estar} + gerund.\n\n## Verse 6\n\n{el bien y la misericordia me seguirán}: two subjects again, and plural. {moraré} \"I will dwell\" is \"I\".",
-        "es": "El salmo está hecho casi por entero de futuros y de posesivos cortos. Fíjate también en a quién habla el poeta.\n\n## Versículos 1 a 3: él\n\n{Jehová es mi pastor; nada me faltará}. El sujeto de {faltará} es {nada}, y como va delante del verbo no hay {no}. Siguen futuros de «él»: {me hará descansar}, {me pastoreará}, {Confortará}, {Me guiará}. Se habla de Dios en tercera persona.\n\n## Versículo 4: tú\n\n{Aunque ande}: {ande} es subjuntivo de {andar}, una hipótesis. {No temeré mal alguno}: {alguno} detrás del nombre niega con fuerza. Entonces el poeta se dirige a Dios: {tú estarás conmigo}. {Tu vara y tu cayado} son dos sujetos, y por eso {infundirán} está en plural.\n\n## Versículo 5: todavía tú\n\n{Aderezas mesa}, es decir, «preparas la mesa», y {Unges mi cabeza} están en presente, con la {-s} de {tú}. {está rebosando} es {estar} + gerundio: la copa se derrama de llena.\n\n## Versículo 6\n\n{el bien y la misericordia me seguirán}: otra vez dos sujetos y plural. {moraré} es de «yo» y quiere decir «viviré»."
+        "pt": "No salmo predominam os futuros e os possessivos curtos. Acompanhe também a quem o poeta fala.\n\n## Versículos 1 a 3: ele\n\n{Jehová es mi pastor; nada me faltará}. O sujeito de {faltará} é {nada}, e por vir antes do verbo não há {no}. Seguem futuros de «ele»: {me hará descansar} «me fará descansar», {me pastoreará}, {Confortará}, {Me guiará}. Fala-se de Deus na terceira pessoa.\n\n## Versículo 4: tu\n\n{Aunque ande} «ainda que eu ande»: {ande} é subjuntivo de {andar}, uma hipótese. {No temeré mal alguno}: {alguno} depois do nome nega com força. Então o poeta se volta para Deus: {tú estarás conmigo}. {Tu vara y tu cayado} são dois sujeitos, e por isso {infundirán} está no plural.\n\n## Versículo 5: ainda tu\n\n{Aderezas mesa} «preparas uma mesa» e {Unges mi cabeza} «unges a minha cabeça» estão no presente, com o {-s} de {tú}. {está rebosando} «está transbordando» é {estar} + gerúndio.\n\n## Versículo 6\n\n{el bien y la misericordia me seguirán}: outra vez dois sujeitos e plural. {moraré} «morarei» é «eu».",
+        "en": "Futures and short possessives are the most frequent forms in this psalm. Notice also to whom the poet speaks.\n\n## Verses 1 to 3: he\n\n{Jehová es mi pastor; nada me faltará}. The subject of {faltará} is {nada}, and since it comes before the verb there is no {no}. Then come futures for \"he\": {me hará descansar} \"he will make me rest\", {me pastoreará}, {Confortará}, {Me guiará}. God is spoken of in the third person.\n\n## Verse 4: you\n\n{Aunque ande} \"even if I walk\": {ande} is the subjunctive of {andar}, a possibility. {No temeré mal alguno}: {alguno} after the noun negates strongly. Then the poet turns to God: {tú estarás conmigo}. {Tu vara y tu cayado} \"your rod and your staff\" are two subjects, so {infundirán} is plural.\n\n## Verse 5: still you\n\n{Aderezas mesa} \"you prepare a table\" and {Unges mi cabeza} \"you anoint my head\" are in the present, with the {-s} of {tú}. {está rebosando} \"is overflowing\" is {estar} + gerund.\n\n## Verse 6\n\n{el bien y la misericordia me seguirán}: two subjects again, and plural. {moraré} \"I will dwell\" is \"I\".",
+        "es": "En el salmo predominan los futuros y los posesivos cortos. Fíjate también en a quién habla el poeta.\n\n## Versículos 1 a 3: él\n\n{Jehová es mi pastor; nada me faltará}. El sujeto de {faltará} es {nada}, y como va delante del verbo no hay {no}. Siguen futuros de «él»: {me hará descansar}, {me pastoreará}, {Confortará}, {Me guiará}. Se habla de Dios en tercera persona.\n\n## Versículo 4: tú\n\n{Aunque ande}: {ande} es subjuntivo de {andar}, una hipótesis. {No temeré mal alguno}: {alguno} detrás del nombre niega con fuerza. Entonces el poeta se dirige a Dios: {tú estarás conmigo}. {Tu vara y tu cayado} son dos sujetos, y por eso {infundirán} está en plural.\n\n## Versículo 5: todavía tú\n\n{Aderezas mesa}, es decir, «preparas la mesa», y {Unges mi cabeza} están en presente, con la {-s} de {tú}. {está rebosando} es {estar} + gerundio: la copa se derrama de llena.\n\n## Versículo 6\n\n{el bien y la misericordia me seguirán}: otra vez dos sujetos y plural. {moraré} es de «yo» y quiere decir «viviré»."
       },
       "vocab": [
         {
@@ -12665,5 +12665,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gb8db3aab"
+  "contentVersion": "1.0.0+gbb53cf16"
 }

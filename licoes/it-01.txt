@@ -172,7 +172,7 @@ h Pessoa | Person | Persona || parlare || leggere || dormire || finire
 - noi || parliamo || leggiamo || dormiamo || finiamo
 - voi || parlate || leggete || dormite || finite
 - loro || parlano || leggono || dormono || finiscono
-? «Nós lemos» é: | "We read" is: | «Leemos» es: :: leggiamo ;; leggete ;; leggono :: {-iamo} é o final de «nós» em todos os verbos. | {-iamo} is the "we" ending in all verbs. | {-iamo} es el final de «nosotros» en todos los verbos.
+? «Nós lemos» é: | "We read" is: | «Leemos» es: :: leggiamo ;; leggete ;; leggono :: No presente, {-iamo} é o final de «nós» em todos os verbos. | In the present, {-iamo} is the "we" ending in all verbs. | En el presente, {-iamo} es el final de «nosotros» en todos los verbos.
 _ Complete: «Dio ___ il mondo» (amare, presente). | Fill in: "Dio ___ il mondo" (amare, present). | Completa: «Dio ___ il mondo» (amare, presente). :: ama :: «Ele», verbo em -are. | "He", verb in -are. | «Él», verbo en -are. :: Nos verbos em {-are}, a terceira pessoa termina em {-a}. | In {-are} verbs the third person ends in {-a}. | En los verbos en {-are}, la tercera persona termina en {-a}.
 ? Qual forma de {capire} está certa? | Which form of {capire} is right? | ¿Qué forma de {capire} es correcta? :: io capisco ;; io capo ;; noi capisciamo :: {capire} segue {finire}: {-isc-} em «eu», mas não em «nós» ({capiamo}). | {capire} follows {finire}: {-isc-} in "I", but not in "we" ({capiamo}). | {capire} sigue a {finire}: {-isc-} en «yo», pero no en «nosotros» ({capiamo}).
 & Ligue o verbo à pessoa. | Match the verb with the person. | Une el verbo con la persona. :: credo = io ;; credi = tu ;; crede = lui, lei ;; credono = loro :: O final do verbo já diz quem age, e por isso o pronome pode faltar. | The verb ending already says who acts, so the pronoun can be left out. | El final del verbo ya dice quién actúa, y por eso el pronombre puede faltar.
@@ -436,7 +436,7 @@ r Passado = {avere} ou {essere} no presente + particípio. | Past = {avere} or {
 r Com {essere}, o particípio concorda com o sujeito. | With {essere}, the participle agrees with the subject. | Con {essere}, el participio concuerda con el sujeto.
 r Ir, vir, nascer, morrer, ficar, tornar-se e reflexivos: {essere}. | Go, come, be born, die, stay, become and reflexives: {essere}. | Ir, venir, nacer, morir, quedarse, llegar a ser y reflexivos: {essere}.
 n Partire | Partire | Partire :: «Partir» faz {sono partito} («eu parti»), com {essere}, porque é um verbo de ir, como {andare}. | "I left" is {sono partito}, with {essere}, because it is a verb of going, like {andare}. | «Partí» es {sono partito}, con {essere}, porque es un verbo de ir, como {andare}.
-x È venuto in casa sua e i suoi non l’hanno ricevuto [JHN.1.11] :: Veio para o que era seu, e os seus não o receberam. | He came to his own, and his own did not receive him. | Vino a lo suyo, y los suyos no lo recibieron.
+x È venuto in casa sua e i suoi non l’hanno ricevuto [JHN.1.11] :: Veio à sua casa, e os seus não o receberam. | He came to his own home, and his own did not receive him. | Vino a su casa, y los suyos no lo recibieron.
 x Perché mi hai visto, tu hai creduto [JHN.20.29] :: Porque me viste, creste. | Because you have seen me, you have believed. | Porque me has visto, has creído.
 x E la Parola è diventata carne [JHN.1.14] :: E a Palavra se fez carne. | And the Word became flesh. | Y la Palabra se hizo carne.
 t avere ou essere | avere or essere | avere o essere
@@ -512,7 +512,7 @@ v uomini=uomo: homens | men | hombres
 r {nel} = {in} + {il}; {nelle} = {in} + {le}. | {nel} = {in} + {il}; {nelle} = {in} + {le}. | {nel} = {in} + {il}; {nelle} = {in} + {le}.
 r {era} descreve um estado que durava. | {era} describes a state that was going on. | {era} describe un estado que duraba.
 r O pronome segue o gênero da palavra: {la Parola}, {lei}. | The pronoun follows the gender of the word: {la Parola}, {lei}. | El pronombre sigue el género de la palabra: {la Parola}, {lei}.
-n Ogni | Ogni | Ogni :: {ogni} vem sempre com o singular: {ogni cosa}, {ogni giorno}, {ogni uomo}. | {ogni} always takes the singular: {ogni cosa}, {ogni giorno}, {ogni uomo}. | {ogni} va siempre con el singular: {ogni cosa}, {ogni giorno}, {ogni uomo}.
+n Ogni | Ogni | Ogni :: {ogni} vem com o nome no singular: {ogni cosa}, {ogni giorno}, {ogni uomo}. | {ogni} goes with a singular noun: {ogni cosa}, {ogni giorno}, {ogni uomo}. | {ogni} va con el nombre en singular: {ogni cosa}, {ogni giorno}, {ogni uomo}.
 x Nel principio era la Parola [JHN.1.1] :: No princípio era a Palavra. | In the beginning was the Word. | En el principio era la Palabra.
 x In lei era la vita, e la vita era la luce degli uomini. [JHN.1.4] :: Nela estava a vida, e a vida era a luz dos homens. | In it was life, and the life was the light of men. | En ella estaba la vida, y la vida era la luz de los hombres.
 x e le tenebre non l’hanno sopraffatta [JHN.1.5] :: E as trevas não a venceram. | And the darkness has not overcome it. | Y las tinieblas no la vencieron.
@@ -677,7 +677,7 @@ v mancare: faltar | to be lacking | faltar
 r {Congiuntivo} sozinho = desejo: {venga}, {sia}. | {Congiuntivo} on its own = a wish: {venga}, {sia}. | {Congiuntivo} solo = deseo: {venga}, {sia}.
 r Na ordem afirmativa com «tu», o pronome se cola no fim: {liberaci}. | In an affirmative "you" command the pronoun attaches at the end: {liberaci}. | En la orden afirmativa con «tú», el pronombre se une al final: {liberaci}.
 r Depois de preposição: {me}, {te}, {lui}, {lei}. | After a preposition: {me}, {te}, {lui}, {lei}. | Tras preposición: {me}, {te}, {lui}, {lei}.
-n Padre nostro | Padre nostro | Padre nostro :: O possessivo costuma vir antes: {il nostro padre}. Aqui vem depois, sem artigo, porque se chama alguém. | The possessive usually comes first: {il nostro padre}. Here it comes after, with no article, because someone is being addressed. | El posesivo suele ir antes: {il nostro padre}. Aquí va después, sin artículo, porque se llama a alguien.
+n Padre nostro | Padre nostro | Padre nostro :: O possessivo costuma vir antes: {il nostro pane}. Aqui vem depois, sem artigo, porque se chama alguém. | The possessive usually comes first: {il nostro pane}. Here it comes after, with no article, because someone is being addressed. | El posesivo suele ir antes: {il nostro pane}. Aquí va después, sin artículo, porque se llama a alguien.
 x venga il tuo regno [MAT.6.10] :: Venha o teu reino. | Your kingdom come. | Venga tu reino.
 x Dacci oggi il nostro pane quotidiano [MAT.6.11] :: Dá-nos hoje o nosso pão de cada dia. | Give us today our daily bread. | Danos hoy nuestro pan de cada día.
 x Il Signore è il mio pastore: nulla mi manca. [PSA.23.1] :: O Senhor é o meu pastor: nada me falta. | The Lord is my shepherd: I lack nothing. | El Señor es mi pastor: nada me falta.

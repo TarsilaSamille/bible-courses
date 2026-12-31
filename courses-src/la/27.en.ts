@@ -62,7 +62,7 @@ export default {
   tables: [
     { caption: T('The place of the particles'), head: [T('Particle'), T('Meaning'), T('Place')], rows: [['sed', T('but'), T('start')], ['autem', T('but, now'), T('second')], ['nam', T('for'), T('start')], ['enim', T('for'), T('second')], ['quoque', T('also'), T('after the word stressed')], ['-que', T('and'), T('attached at the end')]] },
   ],
-  exercise: { kind: 'choose', prompt: T('The question {Nonne Petrus venit?} expects the answer:'), options: [T('yes'), T('no'), T('neither')], answer: 0, explanation: T('{nonne} contains {non}, like "did not Peter come?", and expects a "yes".') },
+  exercise: { kind: 'choose', prompt: T('The question {Nonne Petrus venit?} expects the answer:'), options: [T('yes'), T('no'), T('neither')], answer: 0, explanation: T('{nonne} contains {non}, like "didn\'t Peter come?", and expects a "yes".') },
   exercises: [
     { kind: 'fill', prompt: T('Fill in: "Petrus ___ negavit" ("Peter denied three times").'), answer: 'ter', hint: T('Number adverb, not {tres}.'), explanation: T('{tres} counts things; {ter} counts how many times.') },
     { kind: 'choose', prompt: T('Which sentence has the particle in the right place?'), options: [T('Deus enim bonus est.'), T('Enim Deus bonus est.'), T('Deus bonus est enim.')], answer: 0, explanation: T('{enim} comes in second place, after the first word.') },

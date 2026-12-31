@@ -10,7 +10,7 @@ export default {
 
 ## As a verb
 
-{他在世界} (tā zài shìjiè) "he was in the world". It is "to be in", in a single word; you do not add {是} (shì).
+{他在世界} (tā zài shìjiè) "he was in the world" (John 1:10; today one says {在世界上} (zài shìjiè shàng)). It is "to be in", in a single word; you do not add {是} (shì).
 
 ## Before another verb
 

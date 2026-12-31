@@ -55,6 +55,6 @@ export default {
   exercises: [
     { kind: 'fill', prompt: T('Deixe solene: «___ gelisah» («não vos aflijais»).'), answer: 'Janganlah', hint: T('A palavra que proíbe, com a partícula solene.'), explanation: T('{-lah} se cola à palavra que proíbe, não ao verbo.') },
     { kind: 'choose', prompt: T('Você oferece uma cadeira. Diz:'), options: [T('Tolong duduk'), T('Jangan duduk'), T('Silakan duduk')], answer: 2, explanation: T('{silakan} convida. {tolong} pareceria um pedido de favor.') },
-    { kind: 'match', prompt: T('Ligue a ordem ao sentido.'), pairs: [{ a: 'Mintalah!', b: T('Pedi!') }, { a: 'Carilah!', b: T('Buscai!') }, { a: 'Pergilah!', b: T('Ide!') }, { a: 'Datanglah!', b: T('Vinde!') }], answer: [0, 1, 2, 3], explanation: T('As duas primeiras abrem Mateus 7:7.') },
+    { kind: 'match', prompt: T('Ligue a ordem ao sentido.'), pairs: [{ a: 'Mintalah!', b: T('Pedi!') }, { a: 'Carilah!', b: T('Buscai!') }, { a: 'Pergilah!', b: T('Ide!') }, { a: 'Datanglah!', b: T('Vinde!') }], answer: [0, 1, 2, 3], explanation: T('As duas primeiras estão em Mateus 7:7.') },
   ],
 };

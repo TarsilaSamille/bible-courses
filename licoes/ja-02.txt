@@ -415,7 +415,7 @@ O japonês mostra no verbo a relação entre as pessoas. Há três caminhos prin
 
 ## Respeitoso
 
-Honra a pessoa de quem se fala. Alguns verbos têm uma palavra própria: {おっしゃる} (ossharu) «dizer», {いらっしゃる} (irassharu) «ir, vir, estar», {くださる} (kudasaru) «dar».
+Honra a pessoa de quem se fala. Alguns verbos têm uma palavra própria: {おっしゃる} (ossharu) «dizer», {いらっしゃる} (irassharu) «ir, vir, estar», {くださる} (kudasaru) «dar a mim, a nós».
 
 Outro caminho é uma terminação: {言われる} (iwareru), {来られる} (korareru).
 
@@ -440,7 +440,7 @@ This is the form in {です} (desu) and {ます} (masu): {言います} (iimasu)
 
 ## Respectful
 
-It honors the person you are talking about. Some verbs have a word of their own: {おっしゃる} (ossharu) "to say", {いらっしゃる} (irassharu) "to go, to come, to be", {くださる} (kudasaru) "to give".
+It honors the person you are talking about. Some verbs have a word of their own: {おっしゃる} (ossharu) "to say", {いらっしゃる} (irassharu) "to go, to come, to be", {くださる} (kudasaru) "to give to me, to us".
 
 Another path is an ending: {言われる} (iwareru), {来られる} (korareru).
 
@@ -465,7 +465,7 @@ Es la forma en {です} (desu) y {ます} (masu): {言います} (iimasu). Muest
 
 ## Respetuoso
 
-Honra a la persona de quien se habla. Algunos verbos tienen una palabra propia: {おっしゃる} (ossharu) «decir», {いらっしゃる} (irassharu) «ir, venir, estar», {くださる} (kudasaru) «dar».
+Honra a la persona de quien se habla. Algunos verbos tienen una palabra propia: {おっしゃる} (ossharu) «decir», {いらっしゃる} (irassharu) «ir, venir, estar», {くださる} (kudasaru) «darme, darnos».
 
 Otro camino es una terminación: {言われる} (iwareru), {来られる} (korareru).
 
@@ -479,7 +479,7 @@ Muchas traducciones honran a Dios y a Jesús con el verbo. En Juan 14, Jesús {�
 >
 v おっしゃる: ossharu, dizer (respeitoso) | ossharu, to say (respectful) | ossharu, decir (respetuoso)
 v いらっしゃる: irassharu, ir, vir, estar (respeitoso) | irassharu, to go, to come, to be (respectful) | irassharu, ir, venir, estar (respetuoso)
-v くださる: kudasaru, dar (respeitoso) | kudasaru, to give (respectful) | kudasaru, dar (respetuoso)
+v くださる: kudasaru, dar a mim, a nós (respeitoso) | kudasaru, to give to me, to us (respectful) | kudasaru, darme, darnos (respetuoso)
 v 言われた=言う: iwareta, disse (com honra) | iwareta, said (with honor) | iwareta, dijo (con honra)
 v 名前: namae, nome | namae, name | namae, nombre
 v 名: na, nome (literário) | na, name (literary) | na, nombre (literario)
@@ -905,7 +905,7 @@ _ «Você vai?»: {行きます} (ikimasu) ___. Uma letra de hiragana. | "Are yo
 @ verbo
 % MAT.5.9, MAT.7.7, JHN.4.7
 <pt
-Duas terminações mudam quem faz a ação. A passiva diz que alguém recebe a ação. A causativa diz que alguém faz ou deixa outro agir.
+Duas terminações mudam o papel de cada pessoa na ação. A passiva diz que alguém recebe a ação. A causativa diz que alguém faz ou deixa outro agir.
 
 ## A passiva
 
@@ -922,7 +922,7 @@ Grupo 1: vogal a e {せる} (seru). {飲む} (nomu) «beber» dá {飲ませる}
 A terminação da passiva é também a do respeito. {神は言われた} (Kami wa iwareta) é «Deus disse». Veja quem é o centro da frase: se é alguém honrado que age, é respeito.
 >
 <en
-Two endings change who does the action. The passive says that someone receives the action. The causative says that someone makes or lets another act.
+Two endings change the role each person has in the action. The passive says that someone receives the action. The causative says that someone makes or lets another act.
 
 ## The passive
 
@@ -939,7 +939,7 @@ Group 1: vowel a and {せる} (seru). {飲む} (nomu) "to drink" gives {飲ま�
 The passive ending is also the ending of respect. {神は言われた} (Kami wa iwareta) is "God said". Look at who is at the center of the sentence: if it is an honored person who acts, it is respect.
 >
 <es
-Dos terminaciones cambian quién hace la acción. La pasiva dice que alguien recibe la acción. La causativa dice que alguien hace o deja que otro actúe.
+Dos terminaciones cambian el papel de cada persona en la acción. La pasiva dice que alguien recibe la acción. La causativa dice que alguien hace o deja que otro actúe.
 
 ## La pasiva
 

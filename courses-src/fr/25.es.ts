@@ -18,7 +18,7 @@ Con verbos que piden {à} + persona se usa {lui} «le, a él, a ella» y {leur} 
 
 ## Formas fuertes
 
-Tras preposición, y para destacar: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}. {avec moi} «conmigo», {pour eux} «para ellos», {moi, je crois} «yo sí creo».
+Tras preposición, y para destacar: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}. {avec moi} «conmigo», {pour eux} «para ellos», {moi, je crois} «yo, por mi parte, creo».
 
 ## El lugar
 

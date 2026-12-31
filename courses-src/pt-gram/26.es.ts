@@ -51,7 +51,7 @@ El nominal tiene verbo copulativo, y su núcleo es el predicativo: {a carne é f
   ],
   exercise: { kind: 'choose', prompt: T('En {choveu muito} «llovió mucho», el sujeto es:'), options: [T('indeterminado'), T('oculto'), T('inexistente')], answer: 2, explanation: T('Fenómeno de la naturaleza: nadie realiza el acto, y el verbo es impersonal.') },
   exercises: [
-    { kind: 'fill', prompt: T('Indetermina el sujeto con el presente de {viver}: «___-se bem nesta terra» («Se vive bien en esta tierra»).'), answer: 'Vive', hint: T('El verbo queda en tercera persona del singular.'), explanation: T('Sin objeto directo, {se} hace indeterminado el sujeto, y el verbo no va en plural.') },
+    { kind: 'fill', prompt: T('Indetermina el sujeto con el presente de {viver}: «___-se bem nesta terra».'), answer: 'Vive', hint: T('El verbo queda en tercera persona del singular.'), explanation: T('Sin objeto directo, {se} hace indeterminado el sujeto, y el verbo no va en plural.') },
     { kind: 'choose', prompt: T('El predicado de {os discípulos voltaram alegres} «los discípulos volvieron alegres» es:'), options: [T('verbal'), T('nominal'), T('verbo-nominal')], answer: 2, explanation: T('Tiene dos núcleos: la acción {voltaram} y el predicativo {alegres}.') },
     { kind: 'match', prompt: T('Une la oración con el tipo de sujeto.'), pairs: [{ a: 'Bateram à porta.', b: T('indeterminado') }, { a: 'Houve festa.', b: T('inexistente') }, { a: 'Cremos em Deus.', b: T('oculto') }, { a: 'O pai e o filho voltaram.', b: T('compuesto') }], answer: [0, 1, 2, 3], explanation: T('Pregunta si hay alguien que actúa y si el texto o el verbo muestra quién es.') },
   ],

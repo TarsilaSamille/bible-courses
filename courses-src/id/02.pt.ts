@@ -52,7 +52,7 @@ Adjetivo, dono e demonstrativo vêm depois do nome: {rumah besar} «casa grande�
   exercise: { kind: 'choose', prompt: T('Como se diz «este livro»?'), options: [T('ini buku'), T('buku adalah ini'), T('buku ini')], answer: 2, explanation: T('O demonstrativo vem depois do nome. {ini buku} é uma frase: «isto é um livro».') },
   exercises: [
     { kind: 'fill', prompt: T('Complete: «Allah ___ langit dan bumi» («Deus criou os céus e a terra»).'), answer: 'menciptakan', hint: T('É o verbo de Gênesis 1:1.'), explanation: T('O verbo fica entre o sujeito e o objeto, e não tem marca de passado.') },
-    { kind: 'choose', prompt: T('Qual frase dispensa {adalah}?'), options: [T('«Jesus é o Senhor»'), T('«Davi é rei»'), T('«A casa é grande»')], answer: 2, explanation: T('«Grande» é adjetivo: {rumah itu besar}. {adalah} só liga nome com nome.') },
+    { kind: 'choose', prompt: T('Qual frase não leva {adalah}?'), options: [T('«Jesus é o Senhor»'), T('«Davi é rei»'), T('«A casa é grande»')], answer: 2, explanation: T('«Grande» é adjetivo: {rumah itu besar}. {adalah} só liga nome com nome.') },
     { kind: 'match', prompt: T('Ligue a palavra ao sentido.'), pairs: [{ a: 'langit', b: T('céu') }, { a: 'bumi', b: T('terra') }, { a: 'terang', b: T('luz') }, { a: 'rumah', b: T('casa') }], answer: [0, 1, 2, 3], explanation: T('As três primeiras aparecem em Gênesis 1.') },
   ],
 };

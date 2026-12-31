@@ -8,9 +8,9 @@
     "es": "Francés"
   },
   "description": {
-    "pt": "Gramática francesa em 36 capítulos: do alfabeto à sintaxe.",
-    "en": "French grammar in 36 chapters: from alphabet to syntax.",
-    "es": "Gramática francesa en 36 capítulos: del alfabeto a la sintaxis."
+    "pt": "Gramática francesa em 37 capítulos: do alfabeto à sintaxe.",
+    "en": "French grammar in 37 chapters: from alphabet to syntax.",
+    "es": "Gramática francesa en 37 capítulos: del alfabeto a la sintaxis."
   },
   "lessons": [
     {
@@ -3362,9 +3362,9 @@
             "es": "Lo contrario de {plus}."
           },
           "explanation": {
-            "pt": "{moins} … {que} põe a primeira pessoa abaixo da segunda.",
-            "en": "{moins} … {que} puts the first person below the second.",
-            "es": "{moins} … {que} pone a la primera persona por debajo de la segunda."
+            "pt": "{moins} … {que} põe quem vem antes abaixo de quem vem depois.",
+            "en": "{moins} … {que} puts the one named before it below the one named after it.",
+            "es": "{moins} … {que} pone a quien va antes por debajo de quien va después."
           }
         },
         {
@@ -6816,9 +6816,9 @@
           ],
           "answer": 0,
           "explanation": {
-            "pt": "Os dois fatos estão no futuro, e {quand} aceita o futuro.",
-            "en": "Both events are in the future, and {quand} accepts the future.",
-            "es": "Los dos hechos están en el futuro, y {quand} acepta el futuro."
+            "pt": "Os dois fatos estão no futuro, e aqui {quand} pede o futuro.",
+            "en": "Both events are in the future, and here {quand} takes the future.",
+            "es": "Los dos hechos están en el futuro, y aquí {quand} pide el futuro."
           }
         },
         {
@@ -7770,9 +7770,9 @@
             "es": "Formas que solo se leen"
           },
           "text": {
-            "pt": "João 1.7 diz {afin que tous crussent par lui} «para que todos cressem por meio dele». {crussent} é um subjuntivo passado, de {croire}, que a fala de hoje trocou por {croient}.",
-            "en": "John 1.7 says {afin que tous crussent par lui} \"so that all might believe through him\". {crussent} is a past subjunctive of {croire}, which today's speech has replaced with {croient}.",
-            "es": "Juan 1.7 dice {afin que tous crussent par lui} «para que todos creyeran por medio de él». {crussent} es un subjuntivo pasado, de {croire}, que el habla de hoy ha cambiado por {croient}."
+            "pt": "João 1.7 diz {afin que tous crussent par lui} «para que todos cressem por meio dele». {crussent} é o imperfeito do subjuntivo de {croire}, que a fala de hoje trocou por {croient}.",
+            "en": "John 1.7 says {afin que tous crussent par lui} \"so that all might believe through him\". {crussent} is the imperfect subjunctive of {croire}, which today's speech has replaced with {croient}.",
+            "es": "Juan 1.7 dice {afin que tous crussent par lui} «para que todos creyeran por medio de él». {crussent} es el imperfecto de subjuntivo de {croire}, que el habla de hoy ha cambiado por {croient}."
           }
         }
       ],
@@ -8805,7 +8805,7 @@
       "body": {
         "pt": "Cada verbo escolhe a sua preposição, e nem sempre é a do português. Aprenda o verbo junto com ela.\n\n## Com à\n\n{penser à} «pensar em», {répondre à} «responder a», {obéir à} «obedecer a», {parler à} «falar com».\n\n## Com de\n\n{parler de} «falar de», {avoir besoin de} «precisar de», {se souvenir de} «lembrar-se de».\n\n## Com en\n\n{croire en Dieu} «crer em Deus». Já {croire quelqu’un}, sem preposição, é acreditar no que a pessoa diz.\n\n## Sem preposição\n\n{écouter la parole} «escutar a palavra», {chercher}, {attendre} «esperar», {regarder} «olhar». Ao contrário, {entrer} pede {dans}: {entrer dans la maison}.\n\n## Antes de infinitivo\n\nAlguns ligam com {à}: {commencer à lire} «começar a ler», {apprendre à}, {aider à}. Outros, com {de}: {essayer de lire} «tentar ler», {demander de}, {finir de}.\n\n{demander} tem os dois objetos: {il demande à Pierre de venir} «ele pede a Pedro que venha».",
         "en": "Each verb chooses its preposition, and it is often not the English one. Learn the verb together with it.\n\n## With à\n\n{penser à} \"think about\", {répondre à} \"answer\", {obéir à} \"obey\", {parler à} \"speak to\".\n\n## With de\n\n{parler de} \"speak about\", {avoir besoin de} \"need\", {se souvenir de} \"remember\".\n\n## With en\n\n{croire en Dieu} \"believe in God\". But {croire quelqu’un}, with no preposition, is to believe what the person says.\n\n## With no preposition\n\n{écouter la parole} \"listen to the word\", {chercher} \"look for\", {attendre} \"wait for\", {regarder} \"look at\". Here English needs a preposition and French does not. The reverse happens with {entrer}, which takes {dans}: {entrer dans la maison} \"enter the house\".\n\n## Before an infinitive\n\nSome link with {à}: {commencer à lire} \"begin to read\", {apprendre à}, {aider à}. Others, with {de}: {essayer de lire} \"try to read\", {demander de}, {finir de}.\n\n{demander} has both objects: {il demande à Pierre de venir} \"he asks Peter to come\".",
-        "es": "Cada verbo elige su preposición, y no siempre es la del español. Aprende el verbo junto con ella.\n\n## Con à\n\n{penser à} «pensar en», {répondre à} «responder a», {obéir à} «obedecer a», {parler à} «hablar con».\n\n## Con de\n\n{parler de} «hablar de», {avoir besoin de} «necesitar», {se souvenir de} «acordarse de».\n\n## Con en\n\n{croire en Dieu} «creer en Dios». En cambio, {croire quelqu’un}, sin preposición, es creer lo que la persona dice.\n\n## Sin preposición\n\n{écouter la parole} «escuchar la palabra», {chercher}, {attendre} «esperar», {regarder} «mirar». Con personas tampoco se pone «a»: {je cherche Pierre} «busco a Pedro». En cambio, {entrer} pide {dans}: {entrer dans la maison}.\n\n## Ante infinitivo\n\nUnos enlazan con {à}: {commencer à lire} «empezar a leer», {apprendre à}, {aider à}. Otros, con {de}: {essayer de lire} «intentar leer», {demander de}, {finir de}.\n\n{demander} tiene los dos objetos: {il demande à Pierre de venir} «él pide a Pedro que venga»."
+        "es": "Cada verbo elige su preposición, y no siempre es la del español. Aprende el verbo junto con ella.\n\n## Con à\n\n{penser à} «pensar en», {répondre à} «responder a», {obéir à} «obedecer a», {parler à} «hablar con».\n\n## Con de\n\n{parler de} «hablar de», {avoir besoin de} «necesitar», {se souvenir de} «acordarse de».\n\n## Con en\n\n{croire en Dieu} «creer en Dios». En cambio, {croire quelqu’un}, sin preposición, es creer lo que la persona dice.\n\n## Sin preposición\n\n{écouter la parole} «escuchar la palabra», {chercher}, {attendre} «esperar», {regarder} «mirar». Con personas tampoco se pone «a»: {je cherche Pierre} «busco a Pedro». En cambio, {entrer} pide {dans}: {entrer dans la maison}.\n\n## Ante infinitivo\n\nUnos enlazan con {à}: {commencer à lire} «empezar a leer», {apprendre à}, {aider à}. Otros, con {de}: {essayer de lire} «intentar leer», {demander de}, {finir de}.\n\n{demander} tiene los dos objetos: {il demande à Pierre de venir} «él le pide a Pedro que venga»."
       },
       "vocab": [
         {
@@ -9014,12 +9014,20 @@
             ],
             [
               "commencer",
-              "à + infinitif",
+              {
+                "pt": "à + infinitivo",
+                "en": "à + infinitive",
+                "es": "à + infinitivo"
+              },
               "je commence à lire"
             ],
             [
               "essayer",
-              "de + infinitif",
+              {
+                "pt": "de + infinitivo",
+                "en": "de + infinitive",
+                "es": "de + infinitivo"
+              },
               "j’essaie de lire"
             ]
           ]
@@ -9171,7 +9179,7 @@
       "body": {
         "pt": "O pronome muda conforme o papel na frase: quem age, quem recebe, a quem se dirige.\n\n## Objeto direto\n\n{me}, {te}, {le}, {la}, {nous}, {vous}, {les}. Vem antes do verbo: {je le vois} «eu o vejo», {je la connais} «eu a conheço», {je les aime} «eu os amo». Antes de vogal: {m’}, {t’}, {l’}.\n\n## Objeto indireto\n\nCom verbos que pedem {à} + pessoa, usa-se {lui} «a ele, a ela» e {leur} «a eles, a elas»: {je parle à Marie}, {je lui parle}. {me}, {te}, {nous} e {vous} não mudam.\n\n## Formas fortes\n\nDepois de preposição, e para dar destaque: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}. {avec moi} «comigo», {pour eux} «para eles», {moi, je crois} «eu, eu creio».\n\n## O lugar\n\nO pronome fica antes do auxiliar: {je l’ai vu} «eu o vi». Com infinitivo, fica antes do infinitivo: {je veux le voir} «quero vê-lo». A negação cerca tudo: {je ne le vois pas}.",
         "en": "The pronoun changes with its role in the sentence: who acts, who receives, to whom.\n\n## Direct object\n\n{me}, {te}, {le}, {la}, {nous}, {vous}, {les}. It comes before the verb, unlike English: {je le vois} \"I see him\", {je la connais} \"I know her\", {je les aime} \"I love them\". Before a vowel: {m’}, {t’}, {l’}.\n\n## Indirect object\n\nWith verbs that take {à} + person, use {lui} \"to him, to her\" and {leur} \"to them\": {je parle à Marie}, {je lui parle}. {me}, {te}, {nous} and {vous} do not change.\n\n## Strong forms\n\nAfter a preposition, and for emphasis: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}. {avec moi} \"with me\", {pour eux} \"for them\", {moi, je crois} \"as for me, I believe\".\n\n## The place\n\nThe pronoun stands before the auxiliary: {je l’ai vu} \"I saw him\". With an infinitive, it stands before the infinitive: {je veux le voir} \"I want to see him\". The negative surrounds it all: {je ne le vois pas}.",
-        "es": "El pronombre cambia según su papel en la frase: quién actúa, quién recibe, a quién se dirige.\n\n## Objeto directo\n\n{me}, {te}, {le}, {la}, {nous}, {vous}, {les}. Va antes del verbo: {je le vois} «lo veo», {je la connais} «la conozco», {je les aime} «los amo». Ante vocal: {m’}, {t’}, {l’}.\n\n## Objeto indirecto\n\nCon verbos que piden {à} + persona se usa {lui} «le, a él, a ella» y {leur} «les, a ellos, a ellas»: {je parle à Marie}, {je lui parle}. {me}, {te}, {nous} y {vous} no cambian.\n\n## Formas fuertes\n\nTras preposición, y para destacar: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}. {avec moi} «conmigo», {pour eux} «para ellos», {moi, je crois} «yo sí creo».\n\n## El lugar\n\nEl pronombre va antes del auxiliar: {je l’ai vu} «lo vi». Con infinitivo, va antes del infinitivo: {je veux le voir} «quiero verlo». La negación lo rodea todo: {je ne le vois pas}."
+        "es": "El pronombre cambia según su papel en la frase: quién actúa, quién recibe, a quién se dirige.\n\n## Objeto directo\n\n{me}, {te}, {le}, {la}, {nous}, {vous}, {les}. Va antes del verbo: {je le vois} «lo veo», {je la connais} «la conozco», {je les aime} «los amo». Ante vocal: {m’}, {t’}, {l’}.\n\n## Objeto indirecto\n\nCon verbos que piden {à} + persona se usa {lui} «le, a él, a ella» y {leur} «les, a ellos, a ellas»: {je parle à Marie}, {je lui parle}. {me}, {te}, {nous} y {vous} no cambian.\n\n## Formas fuertes\n\nTras preposición, y para destacar: {moi}, {toi}, {lui}, {elle}, {nous}, {vous}, {eux}, {elles}. {avec moi} «conmigo», {pour eux} «para ellos», {moi, je crois} «yo, por mi parte, creo».\n\n## El lugar\n\nEl pronombre va antes del auxiliar: {je l’ai vu} «lo vi». Con infinitivo, va antes del infinitivo: {je veux le voir} «quiero verlo». La negación lo rodea todo: {je ne le vois pas}."
       },
       "vocab": [
         {
@@ -10590,9 +10598,9 @@
           ],
           "answer": 1,
           "explanation": {
-            "pt": "Antes de artigo + nome se usa {c’est}. {cet} e {celui} não são verbos.",
-            "en": "Before an article + noun use {c’est}. {cet} and {celui} are not verbs.",
-            "es": "Ante artículo + nombre se usa {c’est}. {cet} y {celui} no son verbos."
+            "pt": "Antes de artigo + nome se usa {c’est}. {cet} e {celui} não contêm verbo.",
+            "en": "Before an article + noun use {c’est}. {cet} and {celui} contain no verb.",
+            "es": "Ante artículo + nombre se usa {c’est}. {cet} y {celui} no contienen verbo."
           }
         },
         {
@@ -11038,9 +11046,9 @@
         "JHN.15.3"
       ],
       "body": {
-        "pt": "O relativo junta duas frases e evita repetir o nome. A escolha depende do papel dele na segunda frase, não de ser pessoa ou coisa.\n\n## qui e que\n\n{qui} é o sujeito, e o verbo vem logo depois: {l’homme qui parle} «o homem que fala». {que} é o objeto direto, e depois dele vem outro sujeito: {l’homme que je vois} «o homem que vejo».\n\n{que} vira {qu’} antes de vogal; {qui} nunca perde o {i}. Em português, os dois são «que».\n\n## dont\n\nSubstitui {de} + nome: {l’homme dont je parle} «o homem de quem falo», {la femme dont le fils est malade} «a mulher cujo filho está doente».\n\n## où\n\nServe para lugar e também para tempo: {le pays où il habite} «o país onde ele mora», {le jour où il est né} «o dia em que nasceu».\n\n## Com outras preposições\n\nPessoa: preposição + {qui}: {l’ami avec qui je parle}. Coisa: {lequel}, {laquelle}: {la maison dans laquelle il entre}.\n\n## O que\n\n{ce qui} é sujeito, {ce que} é objeto: {je crois ce que tu dis} «creio no que dizes».",
-        "en": "The relative joins two sentences and avoids repeating the noun. The choice depends on its role in the second sentence, not on whether it is a person or a thing.\n\n## qui and que\n\n{qui} is the subject, and the verb follows at once: {l’homme qui parle} \"the man who speaks\". {que} is the direct object, and another subject follows: {l’homme que je vois} \"the man I see\".\n\n{que} becomes {qu’} before a vowel; {qui} never loses its {i}. English can leave the relative out; French cannot.\n\n## dont\n\nIt replaces {de} + noun: {l’homme dont je parle} \"the man I am speaking of\", {la femme dont le fils est malade} \"the woman whose son is ill\".\n\n## où\n\nIt serves for place and also for time: {le pays où il habite} \"the country where he lives\", {le jour où il est né} \"the day he was born\".\n\n## With other prepositions\n\nPerson: preposition + {qui}: {l’ami avec qui je parle}. Thing: {lequel}, {laquelle}: {la maison dans laquelle il entre}.\n\n## What\n\n{ce qui} is a subject, {ce que} an object: {je crois ce que tu dis} \"I believe what you say\".",
-        "es": "El relativo une dos frases y evita repetir el nombre. La elección depende de su papel en la segunda frase, no de que sea persona o cosa.\n\n## qui y que\n\n{qui} es el sujeto, y el verbo viene enseguida: {l’homme qui parle} «el hombre que habla». {que} es el objeto directo, y detrás viene otro sujeto: {l’homme que je vois} «el hombre que veo».\n\n{que} pasa a {qu’} ante vocal; {qui} nunca pierde la {i}. En español, los dos son «que».\n\n## dont\n\nSustituye a {de} + nombre: {l’homme dont je parle} «el hombre de quien hablo», {la femme dont le fils est malade} «la mujer cuyo hijo está enfermo».\n\n## où\n\nSirve para lugar y también para tiempo: {le pays où il habite} «el país donde vive», {le jour où il est né} «el día en que nació».\n\n## Con otras preposiciones\n\nPersona: preposición + {qui}: {l’ami avec qui je parle}. Cosa: {lequel}, {laquelle}: {la maison dans laquelle il entre}.\n\n## Lo que\n\n{ce qui} es sujeto, {ce que} es objeto: {je crois ce que tu dis} «creo lo que dices»."
+        "pt": "O relativo junta duas frases e evita repetir o nome. A escolha entre {qui} e {que} depende do papel dele na segunda frase, não de ser pessoa ou coisa.\n\n## qui e que\n\n{qui} é o sujeito, e o verbo vem logo depois: {l’homme qui parle} «o homem que fala». {que} é o objeto direto, e depois dele vem outro sujeito: {l’homme que je vois} «o homem que vejo».\n\n{que} vira {qu’} antes de vogal; {qui} nunca perde o {i}. Em português, os dois são «que».\n\n## dont\n\nSubstitui {de} + nome: {l’homme dont je parle} «o homem de quem falo», {la femme dont le fils est malade} «a mulher cujo filho está doente».\n\n## où\n\nServe para lugar e também para tempo: {le pays où il habite} «o país onde ele mora», {le jour où il est né} «o dia em que nasceu».\n\n## Com outras preposições\n\nPessoa: preposição + {qui}: {l’ami avec qui je parle}. Coisa: {lequel}, {laquelle}: {la maison dans laquelle il entre}.\n\n## O que\n\n{ce qui} é sujeito, {ce que} é objeto: {je crois ce que tu dis} «creio no que dizes».",
+        "en": "The relative joins two sentences and avoids repeating the noun. The choice between {qui} and {que} depends on its role in the second sentence, not on whether it is a person or a thing.\n\n## qui and que\n\n{qui} is the subject, and the verb follows at once: {l’homme qui parle} \"the man who speaks\". {que} is the direct object, and another subject follows: {l’homme que je vois} \"the man I see\".\n\n{que} becomes {qu’} before a vowel; {qui} never loses its {i}. English can leave the relative out; French cannot.\n\n## dont\n\nIt replaces {de} + noun: {l’homme dont je parle} \"the man I am speaking of\", {la femme dont le fils est malade} \"the woman whose son is ill\".\n\n## où\n\nIt serves for place and also for time: {le pays où il habite} \"the country where he lives\", {le jour où il est né} \"the day he was born\".\n\n## With other prepositions\n\nPerson: preposition + {qui}: {l’ami avec qui je parle}. Thing: {lequel}, {laquelle}: {la maison dans laquelle il entre}.\n\n## What\n\n{ce qui} is a subject, {ce que} an object: {je crois ce que tu dis} \"I believe what you say\".",
+        "es": "El relativo une dos frases y evita repetir el nombre. La elección entre {qui} y {que} depende de su papel en la segunda frase, no de que sea persona o cosa.\n\n## qui y que\n\n{qui} es el sujeto, y el verbo viene enseguida: {l’homme qui parle} «el hombre que habla». {que} es el objeto directo, y detrás viene otro sujeto: {l’homme que je vois} «el hombre que veo».\n\n{que} pasa a {qu’} ante vocal; {qui} nunca pierde la {i}. En español, los dos son «que».\n\n## dont\n\nSustituye a {de} + nombre: {l’homme dont je parle} «el hombre de quien hablo», {la femme dont le fils est malade} «la mujer cuyo hijo está enfermo».\n\n## où\n\nSirve para lugar y también para tiempo: {le pays où il habite} «el país donde vive», {le jour où il est né} «el día en que nació».\n\n## Con otras preposiciones\n\nPersona: preposición + {qui}: {l’ami avec qui je parle}. Cosa: {lequel}, {laquelle}: {la maison dans laquelle il entre}.\n\n## Lo que\n\n{ce qui} es sujeto, {ce que} es objeto: {je crois ce que tu dis} «creo lo que dices»."
       },
       "vocab": [
         {
@@ -11300,7 +11308,7 @@
           "prompt": {
             "pt": "Complete: «le jour ___ il viendra» («o dia em que ele virá»).",
             "en": "Fill in: \"le jour ___ il viendra\" (\"the day he will come\").",
-            "es": "Completa: «le jour ___ il viendra» («el día en que él vendrá»)."
+            "es": "Completa: «le jour ___ il viendra» («el día en que él venga»)."
           },
           "answer": "où",
           "hint": {
@@ -12460,9 +12468,9 @@
         "MAT.6.9-13"
       ],
       "body": {
-        "pt": "O Pai-Nosso reúne o imperativo, o subjuntivo de desejo e os pronomes. Leia o texto em voz alta antes de seguir.\n\n## A chamada (v. 9)\n\n{Notre Père qui es aux cieux!} {es} está na segunda pessoa, porque {qui} representa aquele a quem se fala. {aux} é {à} + {les}, com {cieux} no plural.\n\n## Três desejos (v. 9-10)\n\n{Que ton nom soit sanctifié}, {que ton règne vienne}, {que ta volonté soit faite}. São três subjuntivos com {que}. O primeiro e o terceiro são passivos: {soit} + particípio. {faite} tem {-e} por causa de {volonté}, feminino.\n\n## Os pedidos (v. 11-13)\n\n{Donne-nous}, {pardonne-nous}, {délivre-nous}: imperativos de {tu}, com o pronome depois. {ne nous induis pas en tentation} é proibição, e o pronome vai para antes do verbo.\n\n{pardonner} leva {à} + pessoa: {à ceux qui nous ont offensés}. O particípio {offensés} está no plural por causa de {nous}, objeto direto que vem antes.\n\n## O final (v. 13)\n\n{c’est à toi qu’appartiennent} põe {à toi} em destaque. O verbo está no plural porque o sujeito vem depois: {le règne, la puissance et la gloire}.",
-        "en": "The Lord's Prayer brings together the imperative, the subjunctive of wish and the pronouns. Read the text aloud before going on.\n\n## The address (v. 9)\n\n{Notre Père qui es aux cieux!} {es} is in the second person, because {qui} stands for the one being spoken to. {aux} is {à} + {les}, with {cieux} in the plural.\n\n## Three wishes (v. 9-10)\n\n{Que ton nom soit sanctifié}, {que ton règne vienne}, {que ta volonté soit faite}. They are three subjunctives with {que}. The first and the third are passive: {soit} + participle. {faite} has {-e} because of {volonté}, feminine.\n\n## The requests (v. 11-13)\n\n{Donne-nous}, {pardonne-nous}, {délivre-nous}: {tu} imperatives, with the pronoun after. {ne nous induis pas en tentation} is a negative command, and the pronoun goes before the verb.\n\n{pardonner} takes {à} + person: {à ceux qui nous ont offensés}. The participle {offensés} is plural because of {nous}, a direct object that comes before.\n\n## The ending (v. 13)\n\n{c’est à toi qu’appartiennent} puts {à toi} in the spotlight. The verb is plural because the subject comes after it: {le règne, la puissance et la gloire}.",
-        "es": "El Padrenuestro reúne el imperativo, el subjuntivo de deseo y los pronombres. Lee el texto en voz alta antes de seguir.\n\n## La invocación (v. 9)\n\n{Notre Père qui es aux cieux!} {es} está en segunda persona, porque {qui} representa a aquel a quien se habla. {aux} es {à} + {les}, con {cieux} en plural.\n\n## Tres deseos (v. 9-10)\n\n{Que ton nom soit sanctifié}, {que ton règne vienne}, {que ta volonté soit faite}. Son tres subjuntivos con {que}. El primero y el tercero son pasivos: {soit} + participio. {faite} lleva {-e} por {volonté}, femenino.\n\n## Las peticiones (v. 11-13)\n\n{Donne-nous}, {pardonne-nous}, {délivre-nous}: imperativos de {tu}, con el pronombre detrás. {ne nous induis pas en tentation} es prohibición, y el pronombre va antes del verbo.\n\n{pardonner} lleva {à} + persona: {à ceux qui nous ont offensés}. El participio {offensés} está en plural por {nous}, objeto directo que va antes.\n\n## El final (v. 13)\n\n{c’est à toi qu’appartiennent} destaca {à toi}. El verbo está en plural porque el sujeto viene detrás: {le règne, la puissance et la gloire}."
+        "pt": "O Pai-Nosso reúne o imperativo, o subjuntivo de desejo e os pronomes. Leia o texto em voz alta antes de seguir.\n\n## A chamada (v. 9)\n\n{Notre Père qui es aux cieux!} {es} está na segunda pessoa, porque {qui} representa aquele a quem se fala. {aux} é {à} + {les}, com {cieux} no plural.\n\n## Três desejos (v. 9-10)\n\n{Que ton nom soit sanctifié}, {que ton règne vienne}, {que ta volonté soit faite}. São três subjuntivos com {que}. O primeiro e o terceiro são passivos: {soit} + particípio. {faite} tem {-e} por causa de {volonté}, feminino.\n\n## Os pedidos (v. 11-13)\n\n{Donne-nous}, {pardonne-nous}, {délivre-nous}: imperativos de {tu}, com o pronome depois. {ne nous induis pas en tentation} é proibição, e o pronome vai para antes do verbo.\n\n{pardonner} leva {à} + pessoa: {à ceux qui nous ont offensés}. O particípio {offensés} está no plural por causa de {nous}, objeto direto que vem antes.\n\n## O final (v. 13)\n\n{c’est à toi qu’appartiennent} põe {à toi} em destaque. O verbo está no plural porque concorda com o sujeito, que vem depois: {le règne, la puissance et la gloire}.",
+        "en": "The Lord's Prayer brings together the imperative, the subjunctive of wish and the pronouns. Read the text aloud before going on.\n\n## The address (v. 9)\n\n{Notre Père qui es aux cieux!} {es} is in the second person, because {qui} stands for the one being spoken to. {aux} is {à} + {les}, with {cieux} in the plural.\n\n## Three wishes (v. 9-10)\n\n{Que ton nom soit sanctifié}, {que ton règne vienne}, {que ta volonté soit faite}. They are three subjunctives with {que}. The first and the third are passive: {soit} + participle. {faite} has {-e} because of {volonté}, feminine.\n\n## The requests (v. 11-13)\n\n{Donne-nous}, {pardonne-nous}, {délivre-nous}: {tu} imperatives, with the pronoun after. {ne nous induis pas en tentation} is a negative command, and the pronoun goes before the verb.\n\n{pardonner} takes {à} + person: {à ceux qui nous ont offensés}. The participle {offensés} is plural because of {nous}, a direct object that comes before.\n\n## The ending (v. 13)\n\n{c’est à toi qu’appartiennent} puts {à toi} in the spotlight. The verb is plural because it agrees with the subject, which comes after it: {le règne, la puissance et la gloire}.",
+        "es": "El Padrenuestro reúne el imperativo, el subjuntivo de deseo y los pronombres. Lee el texto en voz alta antes de seguir.\n\n## La invocación (v. 9)\n\n{Notre Père qui es aux cieux!} {es} está en segunda persona, porque {qui} representa a aquel a quien se habla. {aux} es {à} + {les}, con {cieux} en plural.\n\n## Tres deseos (v. 9-10)\n\n{Que ton nom soit sanctifié}, {que ton règne vienne}, {que ta volonté soit faite}. Son tres subjuntivos con {que}. El primero y el tercero son pasivos: {soit} + participio. {faite} lleva {-e} por {volonté}, femenino.\n\n## Las peticiones (v. 11-13)\n\n{Donne-nous}, {pardonne-nous}, {délivre-nous}: imperativos de {tu}, con el pronombre detrás. {ne nous induis pas en tentation} es prohibición, y el pronombre va antes del verbo.\n\n{pardonner} lleva {à} + persona: {à ceux qui nous ont offensés}. El participio {offensés} está en plural por {nous}, objeto directo que va antes.\n\n## El final (v. 13)\n\n{c’est à toi qu’appartiennent} destaca {à toi}. El verbo está en plural porque concuerda con el sujeto, que viene detrás: {le règne, la puissance et la gloire}."
       },
       "vocab": [
         {
@@ -13710,7 +13718,7 @@
             "es": "que voici"
           },
           "text": {
-            "pt": "{voici} mostra algo próximo: «eis aqui». {mon fils que voici} é «este meu filho, que está aqui». O mais comum hoje seria {mon fils} com um gesto, ou {voici mon fils}.",
+            "pt": "{voici} mostra algo próximo: «eis aqui». {mon fils que voici} é «este meu filho, que está aqui». É mais comum ouvir {voici mon fils} «aqui está o meu filho».",
             "en": "{voici} shows something near: \"here is\". {mon fils que voici} is \"this son of mine, who is here\". You will hear {voici mon fils} \"here is my son\" more often.",
             "es": "{voici} muestra algo cercano: «he aquí, aquí está». {mon fils que voici} es «este hijo mío, que está aquí». Es más frecuente oír {voici mon fils} «aquí está mi hijo»."
           }
@@ -13942,5 +13950,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g1c5be338"
+  "contentVersion": "1.0.0+g269575a3"
 }

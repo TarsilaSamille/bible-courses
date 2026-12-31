@@ -26,7 +26,7 @@ Ante {ㄴ} (n) o {ㅁ} (m), el sonido final k pasa a ng, t pasa a n y p pasa a m
 
 ## Ante i
 
-{ㄷ} (d) y {ㅌ} (t) ante {이} (i) suenan «j» del inglés y «ch»: {같이} (gachi) «juntos».`),
+{ㄷ} (d) y {ㅌ} (t) ante {이} (i) suenan como la «j» inglesa y la «ch»: {같이} (gachi) «juntos».`),
   vocab: [
     V('능력', '능력', 'poder'),
     V('같다', '같다', 'ser igual'),

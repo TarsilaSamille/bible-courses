@@ -637,9 +637,9 @@
         ],
         "answer": 2,
         "explanation": {
-          "pt": "{-iamo} é o final de «nós» em todos os verbos.",
-          "en": "{-iamo} is the \"we\" ending in all verbs.",
-          "es": "{-iamo} es el final de «nosotros» en todos los verbos."
+          "pt": "No presente, {-iamo} é o final de «nós» em todos os verbos.",
+          "en": "In the present, {-iamo} is the \"we\" ending in all verbs.",
+          "es": "En el presente, {-iamo} es el final de «nosotros» en todos los verbos."
         }
       },
       "exercises": [
@@ -1639,9 +1639,9 @@
         {
           "text": "È venuto in casa sua e i suoi non l’hanno ricevuto",
           "gloss": {
-            "pt": "Veio para o que era seu, e os seus não o receberam.",
-            "en": "He came to his own, and his own did not receive him.",
-            "es": "Vino a lo suyo, y los suyos no lo recibieron."
+            "pt": "Veio à sua casa, e os seus não o receberam.",
+            "en": "He came to his own home, and his own did not receive him.",
+            "es": "Vino a su casa, y los suyos no lo recibieron."
           }
         },
         {
@@ -1968,9 +1968,9 @@
             "es": "Ogni"
           },
           "text": {
-            "pt": "{ogni} vem sempre com o singular: {ogni cosa}, {ogni giorno}, {ogni uomo}.",
-            "en": "{ogni} always takes the singular: {ogni cosa}, {ogni giorno}, {ogni uomo}.",
-            "es": "{ogni} va siempre con el singular: {ogni cosa}, {ogni giorno}, {ogni uomo}."
+            "pt": "{ogni} vem com o nome no singular: {ogni cosa}, {ogni giorno}, {ogni uomo}.",
+            "en": "{ogni} goes with a singular noun: {ogni cosa}, {ogni giorno}, {ogni uomo}.",
+            "es": "{ogni} va con el nombre en singular: {ogni cosa}, {ogni giorno}, {ogni uomo}."
           }
         }
       ],
@@ -2664,9 +2664,9 @@
             "es": "Padre nostro"
           },
           "text": {
-            "pt": "O possessivo costuma vir antes: {il nostro padre}. Aqui vem depois, sem artigo, porque se chama alguém.",
-            "en": "The possessive usually comes first: {il nostro padre}. Here it comes after, with no article, because someone is being addressed.",
-            "es": "El posesivo suele ir antes: {il nostro padre}. Aquí va después, sin artículo, porque se llama a alguien."
+            "pt": "O possessivo costuma vir antes: {il nostro pane}. Aqui vem depois, sem artigo, porque se chama alguém.",
+            "en": "The possessive usually comes first: {il nostro pane}. Here it comes after, with no article, because someone is being addressed.",
+            "es": "El posesivo suele ir antes: {il nostro pane}. Aquí va después, sin artículo, porque se llama a alguien."
           }
         }
       ],
@@ -5709,9 +5709,9 @@
         "LUK.1.32"
       ],
       "body": {
-        "pt": "A regra {-o} masculino e {-a} feminino tem três grupos que fogem dela.\n\n## Masculinos em -a\n\nVêm quase todos do grego: {il problema}, {il tema}, {il profeta} «o profeta», {il poeta}. O plural é em {-i}: {i problemi}, {i profeti}.\n\n## Femininos em -o\n\nSão poucos: {la mano} «a mão», plural {le mani}. E formas curtas como {la foto} e {la radio}, que não mudam: {le foto}.\n\n## Nomes em -ista\n\nServem aos dois gêneros: {il pianista}, {la pianista}. No plural se separam: {i pianisti}, {le pianiste}.\n\n## O feminino das pessoas\n\n{-o} vira {-a}: {il figlio}, {la figlia}. {-tore} vira {-trice}: {il pittore}, {la pittrice}. Alguns levam {-essa}: {il profeta}, {la profetessa}.\n\n## Finais que ajudam\n\n{-zione} e {-tà} são sempre femininos: {la benedizione} «a bênção», {la verità}. {-ore} costuma ser masculino: {il Signore} «o Senhor», {l’amore}.",
-        "en": "The rule {-o} masculine and {-a} feminine has three groups that escape it.\n\n## Masculine nouns in -a\n\nNearly all come from Greek: {il problema}, {il tema}, {il profeta} \"the prophet\", {il poeta}. The plural is in {-i}: {i problemi}, {i profeti}.\n\n## Feminine nouns in -o\n\nThey are few: {la mano} \"the hand\", plural {le mani}. And short forms such as {la foto} and {la radio}, which do not change: {le foto}.\n\n## Nouns in -ista\n\nThey serve both genders: {il pianista}, {la pianista}. In the plural they part: {i pianisti}, {le pianiste}.\n\n## The feminine of people\n\n{-o} becomes {-a}: {il figlio}, {la figlia}. {-tore} becomes {-trice}: {il pittore}, {la pittrice}. Some take {-essa}: {il profeta}, {la profetessa}.\n\n## Endings that help\n\n{-zione} and {-tà} are always feminine: {la benedizione} \"the blessing\", {la verità}. {-ore} is usually masculine: {il Signore} \"the Lord\", {l’amore}.",
-        "es": "La regla {-o} masculino y {-a} femenino tiene tres grupos que se escapan.\n\n## Masculinos en -a\n\nVienen casi todos del griego: {il problema}, {il tema}, {il profeta} «el profeta», {il poeta}. El plural es en {-i}: {i problemi}, {i profeti}.\n\n## Femeninos en -o\n\nSon pocos: {la mano} «la mano», plural {le mani}. Y formas cortas como {la foto} y {la radio}, que no cambian: {le foto}.\n\n## Nombres en -ista\n\nSirven para los dos géneros: {il pianista}, {la pianista}. En plural se separan: {i pianisti}, {le pianiste}.\n\n## El femenino de las personas\n\n{-o} pasa a {-a}: {il figlio}, {la figlia}. {-tore} pasa a {-trice}: {il pittore}, {la pittrice}. Algunos llevan {-essa}: {il profeta}, {la profetessa}.\n\n## Finales que ayudan\n\n{-zione} y {-tà} son siempre femeninos: {la benedizione} «la bendición», {la verità}. {-ore} suele ser masculino: {il Signore} «el Señor», {l’amore}."
+        "pt": "A regra {-o} masculino e {-a} feminino tem três grupos que fogem dela.\n\n## Masculinos em -a\n\nVêm quase todos do grego: {il problema}, {il tema}, {il profeta} «o profeta», {il poeta}. O plural é em {-i}: {i problemi}, {i profeti}.\n\n## Femininos em -o\n\nSão poucos: {la mano} «a mão», plural {le mani}. E formas curtas como {la foto} e {la radio}, que não mudam: {le foto}.\n\n## Nomes em -ista\n\nServem aos dois gêneros: {il pianista}, {la pianista}. No plural se separam: {i pianisti}, {le pianiste}.\n\n## O feminino das pessoas\n\n{-o} vira {-a}: {il figlio}, {la figlia}. {-tore} vira {-trice}: {il pittore}, {la pittrice}. Alguns levam {-essa}: {il profeta}, {la profetessa}.\n\n## Finais que ajudam\n\n{-zione} e {-tà} são femininos: {la benedizione} «a bênção», {la verità}. {-ore} costuma ser masculino: {il Signore} «o Senhor», {l’amore}.",
+        "en": "The rule {-o} masculine and {-a} feminine has three groups that escape it.\n\n## Masculine nouns in -a\n\nNearly all come from Greek: {il problema}, {il tema}, {il profeta} \"the prophet\", {il poeta}. The plural is in {-i}: {i problemi}, {i profeti}.\n\n## Feminine nouns in -o\n\nThey are few: {la mano} \"the hand\", plural {le mani}. And short forms such as {la foto} and {la radio}, which do not change: {le foto}.\n\n## Nouns in -ista\n\nThey serve both genders: {il pianista}, {la pianista}. In the plural they part: {i pianisti}, {le pianiste}.\n\n## The feminine of people\n\n{-o} becomes {-a}: {il figlio}, {la figlia}. {-tore} becomes {-trice}: {il pittore}, {la pittrice}. Some take {-essa}: {il profeta}, {la profetessa}.\n\n## Endings that help\n\n{-zione} and {-tà} are feminine: {la benedizione} \"the blessing\", {la verità}. {-ore} is usually masculine: {il Signore} \"the Lord\", {l’amore}.",
+        "es": "La regla {-o} masculino y {-a} femenino tiene tres grupos que se escapan.\n\n## Masculinos en -a\n\nVienen casi todos del griego: {il problema}, {il tema}, {il profeta} «el profeta», {il poeta}. El plural es en {-i}: {i problemi}, {i profeti}.\n\n## Femeninos en -o\n\nSon pocos: {la mano} «la mano», plural {le mani}. Y formas cortas como {la foto} y {la radio}, que no cambian: {le foto}.\n\n## Nombres en -ista\n\nSirven para los dos géneros: {il pianista}, {la pianista}. En plural se separan: {i pianisti}, {le pianiste}.\n\n## El femenino de las personas\n\n{-o} pasa a {-a}: {il figlio}, {la figlia}. {-tore} pasa a {-trice}: {il pittore}, {la pittrice}. Algunos llevan {-essa}: {il profeta}, {la profetessa}.\n\n## Finales que ayudan\n\n{-zione} y {-tà} son femeninos: {la benedizione} «la bendición», {la verità}. {-ore} suele ser masculino: {il Signore} «el Señor», {l’amore}."
       },
       "vocab": [
         {
@@ -5829,7 +5829,7 @@
             "es": "Géneros que no coinciden"
           },
           "text": {
-            "pt": "Alguns mudam em relação ao português: {il latte} «o leite» é igual, mas {il fiore} «a flor», {il colore} e {il dolore} são masculinos; {la domenica} «o domingo» é feminino.",
+            "pt": "Muitos coincidem com o português, como {il latte} «o leite», mas {il fiore} «a flor», {il colore} e {il dolore} são masculinos; {la domenica} «o domingo» é feminino.",
             "en": "English nouns have no gender, so learn each with its article: {il fiore} \"the flower\", {il dolore} \"the pain\", {la domenica} \"Sunday\".",
             "es": "Algunos cambian respecto al español: {il fiore} «la flor» es masculino, {il latte} «la leche» también, y {la domenica} «el domingo» es femenino."
           }
@@ -6570,11 +6570,11 @@
           }
         },
         {
-          "text": "Compro del pane e dei pesci.",
+          "text": "Compro del pane e dei libri.",
           "gloss": {
-            "pt": "Compro pão e uns peixes.",
-            "en": "I buy some bread and some fish.",
-            "es": "Compro pan y unos pescados."
+            "pt": "Compro pão e uns livros.",
+            "en": "I buy some bread and some books.",
+            "es": "Compro pan y unos libros."
           }
         }
       ],
@@ -7420,7 +7420,7 @@
         {
           "kind": "fill",
           "prompt": {
-            "pt": "Complete com «aquele»: «___ uomini» (como o artigo {gli}).",
+            "pt": "Complete com «aqueles»: «___ uomini» (como o artigo {gli}).",
             "en": "Fill in with \"those\": \"___ uomini\" (like the article {gli}).",
             "es": "Completa con «aquellos»: «___ uomini» (como el artículo {gli})."
           },
@@ -7888,7 +7888,7 @@
         "es": "El adverbio"
       },
       "bibleRef": [
-        "JHN.11.26",
+        "JHN.14.1",
         "PHP.4.4"
       ],
       "body": {
@@ -11092,5 +11092,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g9d7295bf"
+  "contentVersion": "1.0.0+gba5cc5dc"
 }
