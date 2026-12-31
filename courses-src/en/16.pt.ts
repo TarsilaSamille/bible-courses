@@ -5,7 +5,7 @@ export default {
   title: T('Quando usar the'),
   subtitle: T('the light, the first day, the poor'),
   section: T('O nome e o artigo'),
-  bibleRef: ['JHN.4.24', 'GEN.1.5', '1JN.4.8'],
+  bibleRef: ['JHN.4.24', 'GEN.1.5', 'PSA.19.1', '1JN.4.8'],
   body: C(`{the} avisa que quem ouve sabe de que se fala. A pergunta útil é: «qual?». Se há resposta, use {the}.
 
 ## Já se sabe qual

@@ -500,7 +500,7 @@ _ Ponha {foot} no plural: «He washed their ___» («Ele lavou os pés deles»).
 # Quando usar the | When to use the | Cuándo usar the
 ~ the light, the first day, the poor
 @ nome
-% JHN.4.24, GEN.1.5, 1JN.4.8
+% JHN.4.24, GEN.1.5, PSA.19.1, 1JN.4.8
 <pt
 {the} avisa que quem ouve sabe de que se fala. A pergunta útil é: «qual?». Se há resposta, use {the}.
 

@@ -5559,6 +5559,7 @@
       "bibleRef": [
         "JHN.4.24",
         "GEN.1.5",
+        "PSA.19.1",
         "1JN.4.8"
       ],
       "body": {
@@ -11464,5 +11465,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gdec9fd27"
+  "contentVersion": "1.0.0+g4b5fe16e"
 }

@@ -5,7 +5,7 @@ export default {
   title: T('When to use the'),
   subtitle: T('the light, the first day, the poor'),
   section: T('Noun and article'),
-  bibleRef: ['JHN.4.24', 'GEN.1.5', '1JN.4.8'],
+  bibleRef: ['JHN.4.24', 'GEN.1.5', 'PSA.19.1', '1JN.4.8'],
   body: C(`{the} signals that the listener knows which one we mean. The useful question is "which one?". If there is an answer, use {the}.
 
 ## We know which one
