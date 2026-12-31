@@ -5,7 +5,7 @@ export default {
   title: T('Los tres casos del nombre'),
   subtitle: T('النُّورُ، النُّورَ، النُّورِ'),
   section: T('El nombre y la frase'),
-  bibleRef: ['GEN.1.4-5', 'JHN.1.5'],
+  bibleRef: ['GEN 1:4-5', 'GEN 1:1'],
   body: C(`La última vocal del nombre muestra su papel en la frase. Esto se llama caso, y son tres.
 
 ## Final u: quien actúa

@@ -5,7 +5,7 @@ export default {
   title: T('Register and forms of address'),
   subtitle: T('engkau, Anda, Bapak, Ibu, beliau'),
   section: T('Sounds and pronouns'),
-  bibleRef: ['JHN.21.15', 'MAT.6.13'],
+  bibleRef: ['JHN.21.15'],
   body: C(`Choosing the right "you" is part of the grammar, because it shows respect.
 
 ## In the street

@@ -5,7 +5,7 @@ export default {
   title: T('How words are born'),
   subtitle: T('pescador, misericordioso, barquinho, desobedecer'),
   section: T('The noun'),
-  bibleRef: ['MAT.4.19', 'MAT.5.7', 'MRK.4.36', 'LUK.15.17'],
+  bibleRef: ['MAT.4.19', 'MAT.5.7', 'MRK.4.36'],
   body: C(`A word can produce others with a piece at the end, the suffix, or at the start, the prefix. Knowing a few of them lets you understand new words without a dictionary.
 
 ## The doer

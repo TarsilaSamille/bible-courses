@@ -365,7 +365,7 @@ v irmãos=irmão: filhos dos mesmos pais | brothers | hermanos
 v pastos=pasto: campos de erva | pastures | pastos
 v rei: quem governa um reino | king | rey
 v palavras=palavra: o que se diz | words | palabras
-r {-r}, {-z}: + {-es}. {-m}: {-ns}. {-l}: {-is}. | {-r}, {-z}: + {-es}. {-m}: {-ns}. {-l}: {-is}. | {-r}, {-z}: + {-es}. {-m}: {-ns}. {-l}: {-is}.
+r {-r}, {-z}: + {-es}. {-m}: {-ns}. {-l}: {-is}.
 r {-ão} faz {-ões}, {-ãos} ou {-ães}; {-ões} é o mais comum. | {-ão} makes {-ões}, {-ãos} or {-ães}; {-ões} is the most common. | {-ão} hace {-ões}, {-ãos} o {-ães}; {-ões} es el más común.
 r O adjetivo segue as mesmas regras: {fiel}, {fiéis}; {verde}, {verdes}. | The adjective follows the same rules: {fiel}, {fiéis}; {verde}, {verdes}. | El adjetivo sigue las mismas reglas: {fiel}, {fiéis}; {verde}, {verdes}.
 n Só no plural | Only in the plural | Solo en plural :: {trevas} «escuridão» e {núpcias} «casamento» se usam no plural, e o verbo acompanha: {as trevas não a compreenderam}. | {trevas} "darkness" and {núpcias} "wedding" are used in the plural, and the verb follows: {as trevas não a compreenderam}. | {trevas} «tinieblas» y {núpcias} «nupcias» se usan en plural, y el verbo acompaña: {as trevas não a compreenderam}.
@@ -494,7 +494,7 @@ _ Complete: «Ele tinha ___ fé» (pouco). | Fill in: "Ele tinha ___ fé" (pouco
 # Como nascem as palavras | How words are born | Cómo nacen las palabras
 ~ pescador, misericordioso, barquinho, desobedecer
 @ sub
-% MAT.4.19, MAT.5.7, MRK.4.36, LUK.15.17
+% MAT.4.19, MAT.5.7, MRK.4.36
 <pt
 Uma palavra pode gerar outras com um pedaço no fim, o sufixo, ou no começo, o prefixo. Quem conhece alguns deles entende palavras novas sem dicionário.
 
@@ -609,7 +609,7 @@ _ Escreva o contrário de {justo}: «Isso é ___». | Write the opposite of {jus
 # Os outros pronomes | The other pronouns | Los otros pronombres
 ~ meu, teu, seu; este, aquele; alguém; cujo
 @ pron
-% JHN.1.6, JHN.14.1, LUK.15.24, JHN.1.12, 1CO.13.7
+% JHN.1.6, JHN.14.1, LUK.15.24, 1CO.13.7
 <pt
 Há pronomes que dizem de quem é, qual é e quem é, sem repetir o nome.
 

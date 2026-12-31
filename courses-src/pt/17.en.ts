@@ -5,7 +5,7 @@ export default {
   title: T('The other pronouns'),
   subtitle: T('meu, teu, seu; este, aquele; alguém; cujo'),
   section: T('Pronouns'),
-  bibleRef: ['JHN.1.6', 'JHN.14.1', 'LUK.15.24', 'JHN.1.12', '1CO.13.7'],
+  bibleRef: ['JHN.1.6', 'JHN.14.1', 'LUK.15.24', '1CO.13.7'],
   body: C(`Some pronouns say whose, which one and who, without repeating the noun.
 
 ## The possessives

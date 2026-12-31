@@ -5,7 +5,7 @@ export default {
   title: T('Registro y tratamiento'),
   subtitle: T('engkau, Anda, Bapak, Ibu, beliau'),
   section: T('Sonidos y pronombres'),
-  bibleRef: ['JHN.21.15', 'MAT.6.13'],
+  bibleRef: ['JHN.21.15'],
   body: C(`Elegir el «tú» correcto es parte de la gramática, porque muestra respeto.
 
 ## En la calle

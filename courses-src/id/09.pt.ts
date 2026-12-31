@@ -5,7 +5,7 @@ export default {
   title: T('Registro e tratamento'),
   subtitle: T('engkau, Anda, Bapak, Ibu, beliau'),
   section: T('Sons e pronomes'),
-  bibleRef: ['JHN.21.15', 'MAT.6.13'],
+  bibleRef: ['JHN.21.15'],
   body: C(`Escolher o «você» certo é parte da gramática, porque mostra respeito.
 
 ## Na rua

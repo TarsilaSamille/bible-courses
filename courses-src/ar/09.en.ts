@@ -5,7 +5,7 @@ export default {
   title: T('The three cases of the noun'),
   subtitle: T('النُّورُ، النُّورَ، النُّورِ'),
   section: T('Noun and sentence'),
-  bibleRef: ['GEN.1.4-5', 'JHN.1.5'],
+  bibleRef: ['GEN 1:4-5', 'GEN 1:1'],
   body: C(`The last vowel of the noun shows its role in the sentence. This is called case, and there are three.
 
 ## Ending u: the one who acts

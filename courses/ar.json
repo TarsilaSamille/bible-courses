@@ -3278,8 +3278,8 @@
         "es": "El nombre y la frase"
       },
       "bibleRef": [
-        "GEN.1.4-5",
-        "JHN.1.5"
+        "GEN 1:4-5",
+        "GEN 1:1"
       ],
       "body": {
         "pt": "A vogal final do nome mostra o papel dele na frase. Chama-se isso de caso, e são três.\n\n## Final u: quem age\n\nO nominativo termina em u. É o caso do sujeito e, na frase sem verbo, também do que se diz dele: {النُّورُ} (an-nūru) «a luz», quando ela age.\n\n## Final a: quem recebe a ação\n\nO acusativo termina em a. É o caso do objeto: em {رَأَى اللهُ النُّورَ} (raʾā llāhu n-nūra) «Deus viu a luz», a luz é o que se vê. Também é o caso do que se diz do sujeito depois de {كَانَ}, e de muitas expressões de tempo.\n\n## Final i: depois de preposição\n\nO genitivo termina em i. Vem depois de preposição, como {فِي} (fī) «em» ou {بَيْنَ} (bayna) «entre»: {بَيْنَ النُّورِ} (bayna n-nūri) «entre a luz». Vem também depois de outro nome, no sentido de «de», tema da próxima lição.\n\n## Com e sem artigo\n\nCom artigo a vogal é simples. Sem artigo ela vem com n: {كِتَابٌ} (kitābun), {كِتَابًا} (kitāban), {كِتَابٍ} (kitābin). No acusativo com n escreve-se um alif de apoio, salvo depois de {ة} e de {اء}: {كَلِمَةً} (kalimatan), {مَسَاءً} (masāʾan).\n\n## Em pausa\n\nNo fim da frase, na fala, a vogal breve e o n de un e in costumam cair. O texto impresso os mostra mesmo assim.",
@@ -3667,10 +3667,9 @@
         "es": "El nombre y la frase"
       },
       "bibleRef": [
-        "GEN.1.2",
-        "JHN.6.35",
-        "PSA.119.105",
-        "JHN.17.17"
+        "GEN 1:2",
+        "PSA 119:105",
+        "JHN 6:35"
       ],
       "body": {
         "pt": "Para dizer «de», o árabe põe dois nomes lado a lado: {بَيْتُ الرَّبِّ} (baytu r-rabbi) «a casa do Senhor». Os gramáticos chamam isso de iḍāfa, «junção».\n\n## Três regras\n\nO primeiro nome não leva artigo nem n final. O segundo vai para o genitivo, com final i. E é o segundo que decide se o conjunto é definido: {كِتَابُ مَلِكٍ} (kitābu malikin) «um livro de um rei», mas {مَلِكُ الْأَرْضِ} (maliku l-arḍi) «o rei da terra».\n\nO primeiro nome muda de caso conforme a frase: u, a ou i. Nada pode entrar entre os dois, nem adjetivo.\n\nA corrente pode crescer: {بَابُ بَيْتِ الْمَلِكِ} (bābu bayti l-maliki) «a porta da casa do rei».\n\n## Meu, teu, dele\n\nO possuidor pode ser um pronome colado ao nome: {كِتَابِي} (kitābī) «meu livro», {كِتَابُكَ} (kitābuka) «teu livro», {كِتَابُهُ} (kitābuhu) «o livro dele». O final {-ī} «meu» engole a vogal do caso. Depois de i, {-hu} soa {-hi}: {فِي بَيْتِهِ} (fī baytihi) «na casa dele».\n\nA letra {ة} vira {ت} antes do pronome: {كَلِمَة} (kalima), {كَلِمَتُهُ} (kalimatuhu) «a palavra dele».\n\n## Pai e irmão\n\n{أَب} (ab) «pai» e {أَخ} (akh) «irmão» alongam a vogal do caso nessa junção: {أَبُو} (abū), {أَبَا} (abā), {أَبِي} (abī). Por isso o Pai-Nosso começa com {أَبَانَا} (abānā).",
@@ -12426,5 +12425,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g9ff115ea"
+  "contentVersion": "1.0.0+gf3de236f"
 }

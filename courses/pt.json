@@ -5691,8 +5691,7 @@
       "bibleRef": [
         "MAT.4.19",
         "MAT.5.7",
-        "MRK.4.36",
-        "LUK.15.17"
+        "MRK.4.36"
       ],
       "body": {
         "pt": "Uma palavra pode gerar outras com um pedaço no fim, o sufixo, ou no começo, o prefixo. Quem conhece alguns deles entende palavras novas sem dicionário.\n\n## Quem faz\n\n{-dor}: {pescar}, {pescador}; {trabalhar}, {trabalhador}; {salvar}, {salvador}. {-eiro}: {carpinteiro}, {pedreiro} «quem trabalha com pedra e cal».\n\n## O nome da ação\n\n{-ção}: {salvar}, {salvação}; {criar}, {criação}. {-mento}: {mandar}, {mandamento}; {nascer}, {nascimento}.\n\n## O nome da qualidade\n\n{-dade}: {bom}, {bondade}; {santo}, {santidade}. {-eza}: {triste}, {tristeza}; {pobre}, {pobreza}.\n\n## Adjetivos\n\n{-oso} é «cheio de»: {misericordioso}, {poderoso}. {-vel} é «que se pode»: {amar}, {amável}; {crer}, {crível}.\n\n## Pequeno\n\n{-inho}: {barco}, {barquinho}; {filho}, {filhinho}. Mostra tamanho e também carinho.\n\n## No começo\n\n{des-} e {in-} negam: {desobedecer}, {injusto}. {in-} muda conforme a letra: {impuro}, {imortal}, {ilegal}, {irregular}. {re-} repete ou traz de volta: {reviver}, {renascer}.",
@@ -6078,7 +6077,6 @@
         "JHN.1.6",
         "JHN.14.1",
         "LUK.15.24",
-        "JHN.1.12",
         "1CO.13.7"
       ],
       "body": {
@@ -11744,5 +11742,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g50613d5a"
+  "contentVersion": "1.0.0+g04a60de3"
 }

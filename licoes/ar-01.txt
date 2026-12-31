@@ -3,6 +3,7 @@
 @@ verbo O verbo | The verb | El verbo
 @@ part As palavras pequenas | The small words | Las palabras pequeñas
 @@ leit Leituras | Readings | Lecturas
+
 # As 28 letras e como se ligam | The 28 letters and how they join | Las 28 letras y cómo se unen
 ~ ا ب ت ث ج ح خ
 @ abc
@@ -115,6 +116,7 @@ h Letra | Letter | Letra || Som | Sound | Sonido || Nome | Name | Nombre || Come
 _ Escreva «porta» (bāb) em árabe: ___ | Write "door" (bāb) in Arabic: ___ | Escribe «puerta» (bāb) en árabe: ___ :: باب :: Três letras; a vogal longa também se escreve. | Three letters; the long vowel is written too. | Tres letras; la vocal larga también se escribe. :: O som ā se escreve com alif, e o alif não se liga à letra que vem depois. | The sound ā is written with alif, and alif does not join the letter after it. | El sonido ā se escribe con alif, y el alif no se une a la letra que sigue.
 ? Qual letra tem três pontos em cima? | Which letter has three dots above? | ¿Qué letra tiene tres puntos encima? :: ث ;; ت ;; ب :: {ث} (th) tem três pontos em cima; {ت} (t) tem dois; {ب} (b) tem um embaixo. | {ث} (th) has three dots above; {ت} (t) has two; {ب} (b) has one below. | {ث} (th) tiene tres puntos encima; {ت} (t) tiene dos; {ب} (b) tiene uno debajo.
 & Ligue a letra ao som. | Match the letter with its sound. | Une la letra con su sonido. :: ن = n ;; ر = r ;; م = m ;; ك = k :: Cada uma destas quatro letras tem um som só, e a transcrição usa um só sinal para ele. | Each of these four letters has a single sound, and the transcription uses a single sign for it. | Cada una de estas cuatro letras tiene un solo sonido, y la transcripción usa un solo signo para él.
+
 # As vogais e os outros sinais | Vowels and the other signs | Las vocales y los demás signos
 ~ بَ، بُ، بِ، بْ، بّ
 @ abc
@@ -380,7 +382,7 @@ v حَيَاة=حياة: (ḥayāh) vida | (ḥayāh) life | (ḥayāh) vida
 v سَمَاء=سماء: (samāʾ) céu | (samāʾ) heaven, sky | (samāʾ) cielo
 v أَرْض=أرض: (arḍ) terra | (arḍ) earth | (arḍ) tierra
 v وَ=و: (wa) e | (wa) and | (wa) y
-v الله=الله: (Allāh) Deus | (Allāh) God | (Allāh) Dios
+v الله: (Allāh) Deus | (Allāh) God | (Allāh) Dios
 r Letra da lua: diz-se al-. Letra do sol: o l vira a letra seguinte. | Moon letter: say al-. Sun letter: the l turns into the next letter. | Letra lunar: se dice al-. Letra solar: la l se convierte en la letra siguiente.
 r O artigo se escreve sempre igual, {ال}, colado à palavra. | The article is written the same way each time, {ال}, attached to the word. | El artículo se escribe siempre igual, {ال}, pegado a la palabra.
 r Depois de vogal, o a inicial do artigo cai na fala. | After a vowel, the initial a of the article drops in speech. | Después de vocal, la a inicial del artículo cae en el habla.
@@ -778,7 +780,7 @@ _ Escreva «ela veio» com o verbo {جَاءَ}: ___ | Write "she came" with the
 # Os três casos do nome | The three cases of the noun | Los tres casos del nombre
 ~ النُّورُ، النُّورَ، النُّورِ
 @ nome
-% GEN.1.4-5, JHN.1.5
+% GEN 1:4-5, GEN 1:1
 <pt
 A vogal final do nome mostra o papel dele na frase. Chama-se isso de caso, e são três.
 
@@ -878,7 +880,7 @@ _ Complete: {قَرَأْتُ ___} («li um livro») | Fill in: {قَرَأْت�
 # «A casa do Senhor»: dois nomes juntos | "The house of the Lord": two nouns together | «La casa del Señor»: dos nombres juntos
 ~ بَيْتُ الرَّبِّ، كِتَابِي
 @ nome
-% GEN.1.2, JHN.6.35, PSA.119.105, JHN.17.17
+% GEN 1:2, PSA 119:105, JHN 6:35
 <pt
 Para dizer «de», o árabe põe dois nomes lado a lado: {بَيْتُ الرَّبِّ} (baytu r-rabbi) «a casa do Senhor». Os gramáticos chamam isso de iḍāfa, «junção».
 

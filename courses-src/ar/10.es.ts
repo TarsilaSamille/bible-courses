@@ -5,7 +5,7 @@ export default {
   title: T('«La casa del Señor»: dos nombres juntos'),
   subtitle: T('بَيْتُ الرَّبِّ، كِتَابِي'),
   section: T('El nombre y la frase'),
-  bibleRef: ['GEN.1.2', 'JHN.6.35', 'PSA.119.105', 'JHN.17.17'],
+  bibleRef: ['GEN 1:2', 'PSA 119:105', 'JHN 6:35'],
   body: C(`Para decir «de», el árabe pone dos nombres uno al lado del otro: {بَيْتُ الرَّبِّ} (baytu r-rabbi) «la casa del Señor». Los gramáticos llaman a esto iḍāfa, «unión».
 
 ## Tres reglas

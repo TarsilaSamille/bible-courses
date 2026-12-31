@@ -628,7 +628,7 @@ _ Complete com «meu pastor», a partir de {gembala}: «Tuhan adalah ___» («o 
 # Registro e tratamento | Register and forms of address | Registro y tratamiento
 ~ engkau, Anda, Bapak, Ibu, beliau
 @ fon
-% JHN.21.15, MAT.6.13
+% JHN.21.15
 <pt
 Escolher o «você» certo é parte da gramática, porque mostra respeito.
 

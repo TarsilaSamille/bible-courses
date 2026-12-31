@@ -322,7 +322,7 @@ v terjadi=jadi: acontecer | to happen | suceder
 r {di-} conta a ação; {ter-} mostra o resultado. | {di-} reports the action; {ter-} shows the result. | {di-} cuenta la acción; {ter-} muestra el resultado.
 r {ter-} + adjetivo = «o mais», igual a {paling}. | {ter-} + adjective = "the most", same as {paling}. | {ter-} + adjetivo = «el más», igual que {paling}.
 r {tidak ter-} = o que não se consegue fazer. | {tidak ter-} = what cannot be done. | {tidak ter-} = lo que no se puede hacer.
-n Terjadi | Terjadi | Terjadi :: {terjadi} «acontecer» se aprende como palavra pronta, sem ideia de acaso. | {terjadi} "happen" is best learned as a ready-made word, with no idea of accident. | {terjadi} «suceder» se aprende como palabra hecha, sin idea de casualidad.
+n Terjadi :: {terjadi} «acontecer» se aprende como palavra pronta, sem ideia de acaso. | {terjadi} "happen" is best learned as a ready-made word, with no idea of accident. | {terjadi} «suceder» se aprende como palabra hecha, sin idea de casualidad.
 x bagi mereka yang terpanggil [ROM.8.28] :: Para os que são chamados | for those who are called | para los que son llamados
 x yang paling besar di antaranya ialah kasih [1CO.13.13] :: O maior deles é o amor. | The greatest of these is love. | El mayor de ellos es el amor.
 x Pintu itu terbuka. :: A porta está aberta. | The door is open. | La puerta está abierta.
@@ -828,7 +828,7 @@ v carilah=cari: buscai! | seek! | ¡buscad!
 r Ordem: verbo simples, com ou sem {-lah}. | Command: plain verb, with or without {-lah}. | Orden: verbo simple, con o sin {-lah}.
 r Proibição: {jangan} + verbo; solene, {janganlah} + verbo. | Prohibition: {jangan} + verb; solemn, {janganlah} + verb. | Prohibición: {jangan} + verbo; solemne, {janganlah} + verbo.
 r {tolong} pede ajuda; {silakan} oferece ou convida. | {tolong} asks for help; {silakan} offers or invites. | {tolong} pide ayuda; {silakan} ofrece o invita.
-n Marilah | Marilah | Marilah :: {marilah} é o {mari} da Bíblia: «vinde». Com {kita} depois, é «façamos». | {marilah} is the Bible's {mari}: "come". With {kita} after it, it is "let us". | {marilah} es el {mari} de la Biblia: «venid». Con {kita} detrás, es «hagamos».
+n Marilah :: {marilah} é o {mari} da Bíblia: «vinde». Com {kita} depois, é «façamos». | {marilah} is the Bible's {mari}: "come". With {kita} after it, it is "let us". | {marilah} es el {mari} de la Biblia: «venid». Con {kita} detrás, es «hagamos».
 x Jangan takut [LUK.2.10] :: Não tenham medo. | Do not be afraid. | No temáis.
 x Marilah kepada-Ku [MAT.11.28] :: Vinde a mim. | Come to me. | Venid a mí.
 x Janganlah kamu menjadi serupa dengan dunia ini [ROM.12.2] :: Não vos conformeis com este mundo. | Do not be conformed to this world. | No os conforméis a este mundo.

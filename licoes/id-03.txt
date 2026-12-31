@@ -145,7 +145,7 @@ v bawah: baixo | below, under | abajo
 r Lugar: {di} parado, {ke} indo, {dari} vindo. | Place: {di} staying, {ke} going, {dari} coming. | Lugar: {di} quieto, {ke} yendo, {dari} viniendo.
 r Pessoa: {kepada}, não {ke}. | Person: {kepada}, not {ke}. | Persona: {kepada}, no {ke}.
 r Preposição se escreve separada; prefixo {di-} se escreve junto. | Prepositions are written apart; the prefix {di-} is attached. | La preposición va separada; el prefijo {di-} va unido.
-n Daripada | Daripada | Daripada :: {daripada} junta {dari} e {pada} e hoje serve para comparar: «do que». Para origem, use {dari}. | {daripada} joins {dari} and {pada} and today is used to compare: "than". For origin, use {dari}. | {daripada} junta {dari} y {pada} y hoy sirve para comparar: «que». Para origen, usa {dari}.
+n Daripada :: {daripada} junta {dari} e {pada} e hoje serve para comparar: «do que». Para origem, use {dari}. | {daripada} joins {dari} and {pada} and today is used to compare: "than". For origin, use {dari}. | {daripada} junta {dari} y {pada} y hoy sirve para comparar: «que». Para origen, usa {dari}.
 x Ia membimbing aku ke air yang tenang [PSA.23.2] :: Guia-me a águas tranquilas. | He leads me to quiet waters. | Me conduce a aguas tranquilas.
 x baptislah mereka dalam nama Bapa dan Anak dan Roh Kudus [MAT.28.19] :: Batizai-os em nome do Pai, do Filho e do Espírito Santo. | Baptize them in the name of the Father, the Son and the Holy Spirit. | Bautizadlos en el nombre del Padre, del Hijo y del Espíritu Santo.
 x Buku itu di atas meja. :: O livro está em cima da mesa. | The book is on the table. | El libro está encima de la mesa.
@@ -235,7 +235,7 @@ v sampai: até | until | hasta
 r {tetapi} opõe; {melainkan} corrige o que foi negado. | {tetapi} contrasts; {melainkan} corrects what was denied. | {tetapi} opone; {melainkan} corrige lo negado.
 r {supaya} e {agar} levam à finalidade. | {supaya} and {agar} lead to the purpose. | {supaya} y {agar} llevan a la finalidad.
 r A ordem das palavras não muda depois da conjunção. | Word order does not change after a conjunction. | El orden de las palabras no cambia tras la conjunción.
-n Maka | Maka | Maka :: {maka} abre a consequência: «então». É muito frequente nas narrativas da Bíblia e muitas vezes nem se traduz. | {maka} opens the consequence: "then". It is very frequent in Bible narrative and often goes untranslated. | {maka} abre la consecuencia: «entonces». Es muy frecuente en las narraciones de la Biblia y a menudo no se traduce.
+n Maka :: {maka} abre a consequência: «então». É muito frequente nas narrativas da Bíblia e muitas vezes nem se traduz. | {maka} opens the consequence: "then". It is very frequent in Bible narrative and often goes untranslated. | {maka} abre la consecuencia: «entonces». Es muy frecuente en las narraciones de la Biblia y a menudo no se traduce.
 x tidak binasa, melainkan beroleh hidup yang kekal [JHN.3.16] :: Não pereça, mas tenha a vida eterna. | not perish but have eternal life | no se pierda, sino que tenga vida eterna
 x ia akan hidup walaupun ia sudah mati [JHN.11.25] :: Ele viverá, ainda que tenha morrido. | He will live, even though he has died. | Vivirá, aunque haya muerto.
 x karena mereka akan melihat Allah [MAT.5.8] :: Porque verão a Deus. | For they will see God. | Porque verán a Dios.
@@ -312,7 +312,7 @@ v bagaimana: como | how | cómo
 r {bahwa} depois de dizer, saber, ver, crer. | {bahwa} after say, know, see, believe. | {bahwa} después de decir, saber, ver, creer.
 r Pergunta indireta de sim ou não: {apakah}. | Indirect yes-or-no question: {apakah}. | Pregunta indirecta de sí o no: {apakah}.
 r O verbo citado não muda de tempo. | The reported verb does not change tense. | El verbo citado no cambia de tiempo.
-n Kata Yesus | Kata Yesus | Kata Yesus :: Nos Evangelhos a fala direta vem com {kata Yesus} «disse Jesus» ou {jawab Yesus} «respondeu Jesus», só com a raiz. | In the Gospels direct speech comes with {kata Yesus} "Jesus said" or {jawab Yesus} "Jesus answered", using just the root. | En los Evangelios el habla directa viene con {kata Yesus} «dijo Jesús» o {jawab Yesus} «respondió Jesús», solo con la raíz.
+n Kata Yesus :: Nos Evangelhos a fala direta vem com {kata Yesus} «disse Jesus» ou {jawab Yesus} «respondeu Jesus», só com a raiz. | In the Gospels direct speech comes with {kata Yesus} "Jesus said" or {jawab Yesus} "Jesus answered", using just the root. | En los Evangelios el habla directa viene con {kata Yesus} «dijo Jesús» o {jawab Yesus} «respondió Jesús», solo con la raíz.
 x Kita tahu sekarang, bahwa Allah turut bekerja dalam segala sesuatu [ROM.8.28] :: Sabemos agora que Deus age em todas as coisas. | We know now that God works in all things. | Sabemos ahora que Dios obra en todas las cosas.
 x Allah melihat bahwa terang itu baik [GEN.1.4] :: Deus viu que a luz era boa. | God saw that the light was good. | Vio Dios que la luz era buena.
 x Dia bertanya siapa Yesus. :: Ele perguntou quem é Jesus. | He asked who Jesus is. | Preguntó quién es Jesús.
@@ -399,7 +399,7 @@ v orang itu=orang: aquela pessoa | that person | aquella persona
 r Ordem neutra: sujeito, verbo, objeto. | Neutral order: subject, verb, object. | Orden neutro: sujeto, verbo, objeto.
 r O que vem primeiro com {-lah} é o que se destaca. | What comes first with {-lah} is what is highlighted. | Lo que va primero con {-lah} es lo que se destaca.
 r {juga} e {pun} seguem a palavra a que se referem. | {juga} and {pun} follow the word they refer to. | {juga} y {pun} siguen a la palabra a la que se refieren.
-n Ingin | Ingin | Ingin :: Nem todo final é sufixo. {ingin} «desejar» é uma palavra inteira, e {dan}, {makan}, {jalan} não têm {-an}. | Not every ending is a suffix. {ingin} "wish" is a whole word, and {dan}, {makan}, {jalan} do not contain {-an}. | No todo final es sufijo. {ingin} «desear» es una palabra entera, y {dan}, {makan}, {jalan} no llevan {-an}.
+n Ingin :: Nem todo final é sufixo. {ingin} «desejar» é uma palavra inteira, e {dan}, {makan}, {jalan} não têm {-an}. | Not every ending is a suffix. {ingin} "wish" is a whole word, and {dan}, {makan}, {jalan} do not contain {-an}. | No todo final es sufijo. {ingin} «desear» es una palabra entera, y {dan}, {makan}, {jalan} no llevan {-an}.
 x Akulah terang dunia [JHN.8.12] :: Eu sou a luz do mundo. | I am the light of the world. | Yo soy la luz del mundo.
 x Maka menangislah Yesus. [JHN.11.35] :: E Jesus chorou. | And Jesus wept. | Y Jesús lloró.
 x Berfirmanlah Allah: “Jadilah terang.” [GEN.1.3] :: Disse Deus: «Haja luz». | God said, "Let there be light". | Dijo Dios: «Sea la luz».
@@ -486,7 +486,7 @@ v menutupi=tutup: cobrir | to cover | cubrir
 r {-Nya} depois de {di-} é o autor: «por ele». | {-Nya} after {di-} is the doer: "by him". | {-Nya} después de {di-} es el autor: «por él».
 r A narrativa bíblica muitas vezes põe o verbo na frente com {-lah}. | Bible narrative often puts the verb first with {-lah}. | La narración bíblica pone muchas veces el verbo delante con {-lah}.
 r {lalu} e {maka} encadeiam os fatos: «então». | {lalu} and {maka} chain events: "then". | {lalu} y {maka} encadenan los hechos: «entonces».
-n Jadilah | Jadilah | Jadilah :: A mesma palavra {jadilah} é «haja», em Gênesis, e «faça-se», no Pai-Nosso. | The same word {jadilah} is "let there be" in Genesis and "be done" in the Lord's Prayer. | La misma palabra {jadilah} es «sea, haya» en Génesis y «hágase» en el Padrenuestro.
+n Jadilah :: A mesma palavra {jadilah} é «haja», em Gênesis, e «faça-se», no Pai-Nosso. | The same word {jadilah} is "let there be" in Genesis and "be done" in the Lord's Prayer. | La misma palabra {jadilah} es «sea, haya» en Génesis y «hágase» en el Padrenuestro.
 x Bumi belum berbentuk dan kosong [GEN.1.2] :: A terra ainda estava sem forma e vazia. | The earth was still formless and empty. | La tierra todavía estaba sin forma y vacía.
 x Lalu terang itu jadi. [GEN.1.3] :: E houve luz. | And there was light. | Y hubo luz.
 x Dan Allah menamai terang itu siang [GEN.1.5] :: Deus chamou à luz dia. | God called the light day. | Llamó Dios a la luz día.
@@ -563,7 +563,7 @@ v minyak: óleo | oil | aceite
 r {-ku} se cola ao que é meu. | {-ku} attaches to what is mine. | {-ku} se une a lo que es mío.
 r {-kan} com estado: fazer ficar assim. | {-kan} with a state: make it so. | {-kan} con estado: hacer que quede así.
 r {takkan} = {tidak akan}, em estilo literário. | {takkan} = {tidak akan}, in literary style. | {takkan} = {tidak akan}, en estilo literario.
-n Beserta | Beserta | Beserta :: {beserta} é «junto com», e {besertaku} é «comigo». Na fala de hoje se diz {bersama saya}. | {beserta} is "together with", and {besertaku} is "with me". In today's speech people say {bersama saya}. | {beserta} es «junto con», y {besertaku} es «conmigo». En el habla de hoy se dice {bersama saya}.
+n Beserta :: {beserta} é «junto com», e {besertaku} é «comigo». Na fala de hoje se diz {bersama saya}. | {beserta} is "together with", and {besertaku} is "with me". In today's speech people say {bersama saya}. | {beserta} es «junto con», y {besertaku} es «conmigo». En el habla de hoy se dice {bersama saya}.
 x Ia menyegarkan jiwaku. [PSA.23.3] :: Ele renova a minha alma. | He refreshes my soul. | Él renueva mi alma.
 x aku tidak takut bahaya, sebab Engkau besertaku [PSA.23.4] :: Não temo o perigo, porque tu estás comigo. | I fear no danger, for you are with me. | No temo peligro, porque tú estás conmigo.
 x aku akan diam dalam rumah Tuhan sepanjang masa [PSA.23.6] :: Habitarei na casa do Senhor para sempre. | I will dwell in the house of the Lord forever. | Habitaré en la casa del Señor para siempre.
@@ -728,7 +728,7 @@ v yaitu: isto é, a saber | namely | es decir
 r Nome + {itu} + adjetivo: frase completa, sem «é». | Noun + {itu} + adjective: a full sentence, with no "is". | Nombre + {itu} + adjetivo: frase completa, sin «es».
 r Adjetivo se nega com {tidak}. | Adjectives are negated with {tidak}. | El adjetivo se niega con {tidak}.
 r {ialah} liga dois nomes, como {adalah}. | {ialah} links two nouns, like {adalah}. | {ialah} une dos nombres, como {adalah}.
-n Diri | Diri | Diri :: {diri} faz o reflexivo: {diri sendiri} «si mesmo», {dirimu} «ti mesmo», como em «ama o próximo como a ti mesmo». | {diri} makes the reflexive: {diri sendiri} "oneself", {dirimu} "yourself", as in "love your neighbor as yourself". | {diri} hace el reflexivo: {diri sendiri} «uno mismo», {dirimu} «ti mismo», como en «ama a tu prójimo como a ti mismo».
+n Diri :: {diri} faz o reflexivo: {diri sendiri} «si mesmo», {dirimu} «ti mesmo», como em «ama o próximo como a ti mesmo». | {diri} makes the reflexive: {diri sendiri} "oneself", {dirimu} "yourself", as in "love your neighbor as yourself". | {diri} hace el reflexivo: {diri sendiri} «uno mismo», {dirimu} «ti mismo», como en «ama a tu prójimo como a ti mismo».
 x Kasih itu sabar; kasih itu murah hati [1CO.13.4] :: O amor é paciente, o amor é bondoso. | Love is patient, love is kind. | El amor es paciente, es bondadoso.
 x yaitu iman, pengharapan dan kasih [1CO.13.13] :: A fé, a esperança e o amor | faith, hope and love | la fe, la esperanza y el amor
 x Allah adalah kasih. :: Deus é amor. | God is love. | Dios es amor.
@@ -808,7 +808,7 @@ v hamba: servo | servant | siervo
 r Adjetivo + {meN-…-kan} = levar a esse estado. | Adjective + {meN-…-kan} = bring to that state. | Adjetivo + {meN-…-kan} = llevar a ese estado.
 r {diri} + {-Nya} = «a si mesmo», referido a Cristo. | {diri} + {-Nya} = "himself", referring to Christ. | {diri} + {-Nya} = «a sí mismo», referido a Cristo.
 r {supaya} introduz a finalidade de tudo o que veio antes. | {supaya} introduces the purpose of all that came before. | {supaya} introduce la finalidad de todo lo anterior.
-n Mengaku | Mengaku | Mengaku :: {mengaku} vem de {aku} «eu»: é dizer «sou eu», assumir, confessar. | {mengaku} comes from {aku} "I": to say "it is I", to own up, to confess. | {mengaku} viene de {aku} «yo»: es decir «soy yo», reconocer, confesar.
+n Mengaku :: {mengaku} vem de {aku} «eu»: é dizer «sou eu», assumir, confessar. | {mengaku} comes from {aku} "I": to say "it is I", to own up, to confess. | {mengaku} viene de {aku} «yo»: es decir «soy yo», reconocer, confesar.
 x dan taat sampai mati [PHP.2.8] :: Obediente até a morte | obedient to the point of death | obediente hasta la muerte
 x Allah sangat meninggikan Dia [PHP.2.9] :: Deus o exaltou soberanamente. | God highly exalted him. | Dios lo exaltó hasta lo sumo.
 x Yesus Kristus adalah Tuhan [PHP.2.11] :: Jesus Cristo é o Senhor. | Jesus Christ is Lord. | Jesucristo es el Señor.

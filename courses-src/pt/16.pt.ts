@@ -5,7 +5,7 @@ export default {
   title: T('Como nascem as palavras'),
   subtitle: T('pescador, misericordioso, barquinho, desobedecer'),
   section: T('O substantivo'),
-  bibleRef: ['MAT.4.19', 'MAT.5.7', 'MRK.4.36', 'LUK.15.17'],
+  bibleRef: ['MAT.4.19', 'MAT.5.7', 'MRK.4.36'],
   body: C(`Uma palavra pode gerar outras com um pedaço no fim, o sufixo, ou no começo, o prefixo. Quem conhece alguns deles entende palavras novas sem dicionário.
 
 ## Quem faz

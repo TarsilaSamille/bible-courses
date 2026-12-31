@@ -3047,8 +3047,7 @@
         "es": "Sonidos y pronombres"
       },
       "bibleRef": [
-        "JHN.21.15",
-        "MAT.6.13"
+        "JHN.21.15"
       ],
       "body": {
         "pt": "Escolher o «você» certo é parte da gramática, porque mostra respeito.\n\n## Na rua\n\nCom adultos, o mais seguro é não usar pronome, e sim {Bapak} «senhor, pai» ou {Ibu} «senhora, mãe»: {Ibu mau minum?} «a senhora quer beber?». Para chamar a pessoa, usa-se a forma curta: {Pak}, {Bu}. {Anda} é formal e um pouco frio: aparece em anúncios e formulários. {kamu} é para amigos e crianças.\n\n## Na Bíblia\n\nA Terjemahan Baru usa {engkau} para «tu», inclusive ao falar com Deus, e {kamu} para «vós». {Engkau} e {Aku} com maiúscula indicam Deus ou Jesus.\n\n## Falar de alguém com respeito\n\n{beliau} é o «ele, ela» de respeito, para um pastor, um professor ou uma autoridade. Para Deus a Bíblia usa {Ia} e {Dia}, não {beliau}.\n\n## Irmãos\n\n{saudara} é «irmão, irmã» e serve de tratamento na igreja: {saudara-saudara} «irmãos».",
@@ -11391,5 +11390,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g30ca46fb"
+  "contentVersion": "1.0.0+g71543240"
 }

@@ -5,7 +5,7 @@ export default {
   title: T('Cómo nacen las palabras'),
   subtitle: T('pescador, misericordioso, barquinho, desobedecer'),
   section: T('El sustantivo'),
-  bibleRef: ['MAT.4.19', 'MAT.5.7', 'MRK.4.36', 'LUK.15.17'],
+  bibleRef: ['MAT.4.19', 'MAT.5.7', 'MRK.4.36'],
   body: C(`Una palabra puede dar otras con una pieza al final, el sufijo, o al principio, el prefijo. Quien conoce algunos entiende palabras nuevas sin diccionario.
 
 ## Quien hace

@@ -5,7 +5,7 @@ export default {
   title: T('"The house of the Lord": two nouns together'),
   subtitle: T('بَيْتُ الرَّبِّ، كِتَابِي'),
   section: T('Noun and sentence'),
-  bibleRef: ['GEN.1.2', 'JHN.6.35', 'PSA.119.105', 'JHN.17.17'],
+  bibleRef: ['GEN 1:2', 'PSA 119:105', 'JHN 6:35'],
   body: C(`To say "of", Arabic puts two nouns side by side: {بَيْتُ الرَّبِّ} (baytu r-rabbi) "the house of the Lord". Grammarians call this iḍāfa, "joining".
 
 ## Three rules
