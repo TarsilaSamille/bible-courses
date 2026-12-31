@@ -5,7 +5,7 @@ export default {
   title: T('El imperativo'),
   subtitle: T('habla, venid, no temas'),
   section: T('Los verbos'),
-  bibleRef: ['MAT.11.28', '1SA.3.10', 'JHN.4.7', 'MAT.6.11'],
+  bibleRef: ['MAT.11.28', '1SA.3.10', 'JHN.4.7'],
   body: C(`El imperativo da una orden, un consejo o hace una petición.
 
 ## tú

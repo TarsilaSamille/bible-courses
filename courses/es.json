@@ -6129,8 +6129,7 @@
       "bibleRef": [
         "MAT.11.28",
         "1SA.3.10",
-        "JHN.4.7",
-        "MAT.6.11"
+        "JHN.4.7"
       ],
       "body": {
         "pt": "O imperativo dá ordem, conselho ou faz pedido.\n\n## tú\n\nÉ igual ao «ele» do presente: {habla} «fala», {cree} «crê», {escribe} «escreve». Oito são curtos: {di} «dize», {haz} «faze», {ve} «vai», {ven} «vem», {pon} «põe», {sal} «sai», {ten} «tem», {sé} «sê».\n\n## vosotros\n\nTroca-se o {-r} do infinitivo por {-d}: {hablad} «falai», {creed} «crede», {venid} «vinde». É a forma do plural na Reina-Valera 1960.\n\n## usted, ustedes, nosotros\n\nTrocam a vogal: {-ar} passa a {e}, {-er} e {-ir} passam a {a}. {hable}, {hablen} «fale, falem»; {coma}, {coman}; {oremos} «oremos».\n\n## A proibição\n\n{no} + essas formas de vogal trocada, também com «tu» e «vós»: {no hables}, {no temas} «não temas», {no temáis} «não temais».\n\n## Os pronomes\n\nNa ordem, grudam no fim: {dame} «dá-me», {dánoslo} «dá-no-lo». Na proibição, vêm antes: {no me des}.",
@@ -12665,5 +12664,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gbb53cf16"
+  "contentVersion": "1.0.0+g78f2d4e2"
 }

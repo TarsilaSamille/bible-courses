@@ -4612,8 +4612,7 @@
       "bibleRef": [
         "MAT.7.8",
         "1CO.13.7",
-        "1JN.4.8",
-        "PSA.23.2"
+        "1JN.4.8"
       ],
       "body": {
         "pt": "O infinitivo mostra a família do verbo: {parler} «falar», {finir} «terminar», {rendre} «devolver».\n\n## Verbos em -er\n\nSão a grande maioria: {je parle}, {tu parles}, {il parle}, {nous parlons}, {vous parlez}, {ils parlent}. {parle}, {parles} e {parlent} soam igual, pois {-es} e {-ent} são mudos.\n\n## Verbos em -ir\n\nMuitos ganham {-iss-} no plural: {je finis}, {tu finis}, {il finit}, {nous finissons}, {vous finissez}, {ils finissent}. Outros não: {dormir} «dormir» faz {je dors}, {nous dormons}.\n\n## Verbos em -re\n\n{je rends}, {tu rends}, {il rend}, {nous rendons}, {vous rendez}, {ils rendent}.\n\n## Um presente só\n\n{je parle} é «falo» e também «estou falando».\n\n## A negação\n\nSão duas palavras em volta do verbo: {je ne parle pas} «não falo», {il n’aime pas} «ele não ama». A Bíblia Segond usa também {point} no lugar de {pas}, com o mesmo sentido.",
@@ -13950,5 +13949,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g269575a3"
+  "contentVersion": "1.0.0+ge082b3b4"
 }

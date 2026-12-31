@@ -5,7 +5,7 @@ export default {
   title: T('The present and "not"'),
   subtitle: T('je parle, je finis, je rends; ne … pas'),
   section: T('Verbs'),
-  bibleRef: ['MAT.7.8', '1CO.13.7', '1JN.4.8', 'PSA.23.2'],
+  bibleRef: ['MAT.7.8', '1CO.13.7', '1JN.4.8'],
   body: C(`The infinitive shows the family of the verb: {parler} "to speak", {finir} "to finish", {rendre} "to give back".
 
 ## Verbs in -er

@@ -281,7 +281,7 @@ v sans: sem | without | sin
 r {être} no tempo desejado + particípio concordado. | {être} in the tense you need + participle with agreement. | {être} en el tiempo deseado + participio concordado.
 r Quem age: {par}; com sentimentos, também {de}. | The one who acts: {par}; with feelings, also {de}. | Quien actúa: {par}; con sentimientos, también {de}.
 r {on} + verbo no singular evita a passiva. | {on} + singular verb avoids the passive. | {on} + verbo en singular evita la pasiva.
-n l’on | l’on | l’on :: A escrita cuidada às vezes põe {l’} antes de {on}, sem mudar o sentido. Mateus 7.7 diz {l’on vous donnera} «vos será dado». | Careful writing sometimes puts {l’} before {on} without changing the meaning. Matthew 7.7 says {l’on vous donnera} "it will be given to you". | La escritura cuidada a veces pone {l’} ante {on}, sin cambiar el sentido. Mateo 7.7 dice {l’on vous donnera} «se os dará».
+n l’on :: A escrita cuidada às vezes põe {l’} antes de {on}, sem mudar o sentido. Mateus 7.7 diz {l’on vous donnera} «vos será dado». | Careful writing sometimes puts {l’} before {on} without changing the meaning. Matthew 7.7 says {l’on vous donnera} "it will be given to you". | La escritura cuidada a veces pone {l’} ante {on}, sin cambiar el sentido. Mateo 7.7 dice {l’on vous donnera} «se os dará».
 x Toutes choses ont été faites par elle [JHN.1.3] :: Todas as coisas foram feitas por ela. | All things were made through it. | Todas las cosas fueron hechas por ella.
 x Tout pouvoir m’a été donné dans le ciel et sur la terre [MAT.28.18] :: Todo o poder me foi dado no céu e na terra. | All authority has been given to me in heaven and on earth. | Todo poder me ha sido dado en el cielo y en la tierra.
 x pour que le monde soit sauvé par lui [JHN.3.17] :: Para que o mundo seja salvo por ele. | So that the world may be saved through him. | Para que el mundo sea salvado por él.
@@ -486,10 +486,10 @@ v besoin: necessidade | need | necesidad
 v se souvenir=souvenir: lembrar-se | to remember | acordarse
 v vent: vento | wind | viento
 v aider: ajudar | to help | ayudar
-r {penser à}, {répondre à}, {obéir à}; {parler de}, {avoir besoin de}. | {penser à}, {répondre à}, {obéir à}; {parler de}, {avoir besoin de}. | {penser à}, {répondre à}, {obéir à}; {parler de}, {avoir besoin de}.
+r {penser à}, {répondre à}, {obéir à}; {parler de}, {avoir besoin de}.
 r {écouter}, {attendre}, {chercher}, {regarder}: objeto direto, sem preposição. | {écouter}, {attendre}, {chercher}, {regarder}: direct object, no preposition. | {écouter}, {attendre}, {chercher}, {regarder}: objeto directo, sin preposición.
 r {commencer à}, {aider à}, {essayer de}, {demander de} + infinitivo. | {commencer à}, {aider à}, {essayer de}, {demander de} + infinitive. | {commencer à}, {aider à}, {essayer de}, {demander de} + infinitivo.
-n Tu me manques | Tu me manques | Tu me manques :: «Sinto tua falta» se diz ao contrário: {tu me manques}, ao pé da letra «tu me faltas». Quem falta é o sujeito. | "I miss you" is said the other way round: {tu me manques}, literally "you are lacking to me". The person who is absent is the subject. | «Te echo de menos» se dice al revés: {tu me manques}, literalmente «tú me faltas». Quien falta es el sujeto.
+n Tu me manques :: «Sinto tua falta» se diz ao contrário: {tu me manques}, ao pé da letra «tu me faltas». Quem falta é o sujeito. | "I miss you" is said the other way round: {tu me manques}, literally "you are lacking to me". The person who is absent is the subject. | «Te echo de menos» se dice al revés: {tu me manques}, literalmente «tú me faltas». Quien falta es el sujeto.
 x Croyez en Dieu, et croyez en moi [JHN.14.1] :: Crede em Deus, e crede em mim. | Believe in God, and believe in me. | Creed en Dios, y creed en mí.
 x à qui obéissent même le vent et la mer [MRK.4.41] :: A quem obedecem até o vento e o mar. | Whom even the wind and the sea obey. | A quien obedecen hasta el viento y el mar.
 x écoutait sa parole [LUK.10.39] :: Escutava a sua palavra. | She was listening to his word. | Escuchaba su palabra.

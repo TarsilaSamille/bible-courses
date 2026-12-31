@@ -173,8 +173,8 @@ v demeure: morada | dwelling | morada
 v plusieurs: vários | several | varios
 v puits: poço | well | pozo
 v ici: aqui | here | aquí
-r {être}: suis, es, est, sommes, êtes, sont. | {être}: suis, es, est, sommes, êtes, sont. | {être}: suis, es, est, sommes, êtes, sont.
-r {avoir}: ai, as, a, avons, avez, ont. | {avoir}: ai, as, a, avons, avez, ont. | {avoir}: ai, as, a, avons, avez, ont.
+r {être}: suis, es, est, sommes, êtes, sont.
+r {avoir}: ai, as, a, avons, avez, ont.
 r {il y a} não muda no plural. | {il y a} does not change in the plural. | {il y a} no cambia en plural.
 n Um som decide | One sound decides | Un sonido decide :: {ils sont} «eles são» se diz com som de «s». {ils ont} «eles têm» se diz com som de «z», por causa da ligação. | {ils sont} "they are" has an "s" sound. {ils ont} "they have" has a "z" sound, because of the linking. | {ils sont} «ellos son» se dice con «s». {ils ont} «ellos tienen» se dice con la «z» francesa, una «s» con vibración, por el enlace.
 x Vous êtes la lumière du monde [MAT.5.14] :: Vós sois a luz do mundo. | You are the light of the world. | Vosotros sois la luz del mundo.
@@ -197,7 +197,7 @@ _ Complete: «Nous ___ enfants de Dieu» (être, presente). | Fill in: "Nous ___
 # O presente e o «não» | The present and "not" | El presente y el «no»
 ~ je parle, je finis, je rends; ne … pas
 @ verbo
-% MAT.7.8, 1CO.13.7, 1JN.4.8, PSA.23.2
+% MAT.7.8, 1CO.13.7, 1JN.4.8
 <pt
 O infinitivo mostra a família do verbo: {parler} «falar», {finir} «terminar», {rendre} «devolver».
 
@@ -278,7 +278,7 @@ v croire: crer | to believe | creer
 v espérer: esperar, ter esperança | to hope | esperar, tener esperanza
 v supporter: suportar | to bear | soportar
 v dormir: dormir | to sleep | dormir
-r {-er}: -e, -es, -e, -ons, -ez, -ent. | {-er}: -e, -es, -e, -ons, -ez, -ent. | {-er}: -e, -es, -e, -ons, -ez, -ent.
+r {-er}: -e, -es, -e, -ons, -ez, -ent.
 r {nous} termina em {-ons} e {vous} em {-ez} em quase todos os verbos. | {nous} ends in {-ons} and {vous} in {-ez} in nearly all verbs. | {nous} termina en {-ons} y {vous} en {-ez} en casi todos los verbos.
 r {ne} + verbo + {pas}; {n’} antes de vogal. | {ne} + verb + {pas}; {n’} before a vowel. | {ne} + verbo + {pas}; {n’} ante vocal.
 n Pequenos ajustes na escrita | Small spelling changes | Pequeños ajustes en la escritura :: Para manter o som, escreve-se {nous mangeons} «comemos» e {nous commençons} «começamos». Em {espérer}, o acento muda: {j’espère}, {nous espérons}. | To keep the sound, you write {nous mangeons} "we eat" and {nous commençons} "we begin". In {espérer} the accent changes: {j’espère}, {nous espérons}. | Para mantener el sonido se escribe {nous mangeons} «comemos» y {nous commençons} «empezamos». En {espérer} el acento cambia: {j’espère}, {nous espérons}.
@@ -663,7 +663,7 @@ x Dieu dit: Que la lumière soit! Et la lumière fut. [GEN.1.3] :: Deus disse: Q
 x Jésus pleura. [JHN.11.35] :: Jesus chorou. | Jesus wept. | Jesús lloró.
 x Il y eut un homme envoyé de Dieu [JHN.1.6] :: Houve um homem enviado por Deus. | There was a man sent from God. | Hubo un hombre enviado por Dios.
 x son père le vit et fut ému de compassion [LUK.15.20] :: Seu pai o viu e se encheu de compaixão. | His father saw him and was moved with compassion. | Su padre lo vio y se conmovió de compasión.
-t Passé simple | Passé simple | Passé simple
+t Passé simple
 h Verbo | Verb | Verbo || il, elle || ils, elles || Sentido, «ele» | Meaning, "he" | Sentido, «él»
 - parler || parla || parlèrent || falou | spoke | habló
 - être || fut || furent || foi | was | fue

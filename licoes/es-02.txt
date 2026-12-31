@@ -698,7 +698,7 @@ _ Complete: «Ellos ___ en paz» ({vivir}, futuro). | Fill in: "Ellos ___ en paz
 # O imperativo | The imperative | El imperativo
 ~ habla, venid, no temas
 @ verb
-% MAT.11.28, 1SA.3.10, JHN.4.7, MAT.6.11
+% MAT.11.28, 1SA.3.10, JHN.4.7
 <pt
 O imperativo dá ordem, conselho ou faz pedido.
 

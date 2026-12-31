@@ -5,7 +5,7 @@ export default {
   title: T('O presente e o «não»'),
   subtitle: T('je parle, je finis, je rends; ne … pas'),
   section: T('Os verbos'),
-  bibleRef: ['MAT.7.8', '1CO.13.7', '1JN.4.8', 'PSA.23.2'],
+  bibleRef: ['MAT.7.8', '1CO.13.7', '1JN.4.8'],
   body: C(`O infinitivo mostra a família do verbo: {parler} «falar», {finir} «terminar», {rendre} «devolver».
 
 ## Verbos em -er
