@@ -5,7 +5,7 @@ export default {
   title: T('Irregular plurals'),
   subtitle: T('uomini, uova, città, amici'),
   section: T('Sentence and noun'),
-  bibleRef: ['JHN.1.4', 'REV.21.4', 'MAT.28.20'],
+  bibleRef: ['JHN.1.4', 'REV.21.4'],
   body: C(`Some plurals do not follow the final vowel. They are few and very common.
 
 ## Those that do not change

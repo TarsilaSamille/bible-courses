@@ -5,7 +5,7 @@ export default {
   title: T('Questions and relative clauses'),
   subtitle: T('מִי, מָה, אֲשֶׁר'),
   section: T('Prepositions, comparison, questions and time'),
-  bibleRef: ['GEN.4.9', 'GEN.24.58', 'ISA.6.8', 'EXO.3.5'],
+  bibleRef: ['GEN.4.9', 'GEN.24.58', 'ISA.6.8', 'PSA.22.2', 'EXO.3.5'],
   body: C(`Biblical Hebrew has no question mark. The reader recognizes a question by its words.
 
 ## Yes or no questions

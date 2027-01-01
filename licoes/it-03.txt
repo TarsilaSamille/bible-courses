@@ -84,7 +84,7 @@ h Adjetivo | Adjective | Adjetivo || Advérbio | Adverb | Adverbio || Sentido | 
 - vero || veramente || verdadeiramente | truly | verdaderamente
 - facile || facilmente || facilmente | easily | fácilmente
 ? «Ele fala bem» é: | "He speaks well" is: | «Él habla bien» es: :: Parla bene ;; Parla buono ;; Parla buona :: Quem descreve o verbo é o advérbio {bene}. | The verb is described by the adverb {bene}. | Quien describe al verbo es el adverbio {bene}.
-_ Forme o advérbio de {vero}: ___ | Form the adverb of {vero}: ___ | Forma el adverbio de {vero}: ___ :: veramente :: Parte do feminino. | Start from the feminine. | Parte del femenino. :: {vero} → {vera} → {veramente}. | {vero} → {vera} → {veramente}. | {vero} → {vera} → {veramente}.
+_ Forme o advérbio de {vero}: ___ | Form the adverb of {vero}: ___ | Forma el adverbio de {vero}: ___ :: veramente :: Parte do feminino. | Start from the feminine. | Parte del femenino. :: {vero} → {vera} → {veramente}.
 ? O advérbio de {facile} é: | The adverb of {facile} is: | El adverbio de {facile} es: :: facilmente ;; facilemente ;; facilamente :: Final {-le} depois de vogal perde o {e}. | The ending {-le} after a vowel loses its {e}. | El final {-le} tras vocal pierde la {e}.
 & Ligue o adjetivo ao advérbio. | Match the adjective with the adverb. | Une el adjetivo con el adverbio. :: buono = bene ;; cattivo = male ;; migliore = meglio ;; peggiore = peggio :: Os quatro são irregulares e muito usados. | All four are irregular and very common. | Los cuatro son irregulares y muy usados.
 
@@ -173,7 +173,7 @@ v poi: depois, então | then | después, luego
 r Modo: depois do verbo. | Manner: after the verb. | Modo: después del verbo.
 r No tempo composto, {già}, {mai}, {sempre}, {ancora} ficam entre o auxiliar e o particípio. | In a compound tense, {già}, {mai}, {sempre}, {ancora} go between auxiliary and participle. | En el tiempo compuesto, {già}, {mai}, {sempre}, {ancora} van entre el auxiliar y el participio.
 r {anche} e {solo}: antes da palavra que destacam. | {anche} and {solo}: before the word they highlight. | {anche} y {solo}: antes de la palabra que destacan.
-n Ancora | Ancora | Ancora :: {ancora} é «ainda» e também «de novo, mais»: {ancora una volta} «mais uma vez». | {ancora} is "still" and also "again, more": {ancora una volta} "one more time". | {ancora} es «todavía» y también «otra vez, más»: {ancora una volta} «una vez más».
+n Ancora :: {ancora} é «ainda» e também «de novo, mais»: {ancora una volta} «mais uma vez». | {ancora} is "still" and also "again, more": {ancora una volta} "one more time". | {ancora} es «todavía» y también «otra vez, más»: {ancora una volta} «una vez más».
 x Rallegratevi sempre nel Signore [PHP.4.4] :: Alegrai-vos sempre no Senhor. | Rejoice in the Lord always. | Alegraos siempre en el Señor.
 x abbiate fede anche in me [JHN.14.1] :: Tende fé também em mim. | Have faith also in me. | Tened fe también en mí.
 x Ho già letto il Vangelo di Marco. :: Já li o Evangelho de Marcos. | I have already read the Gospel of Mark. | Ya leí el Evangelio de Marcos.
@@ -461,7 +461,7 @@ v poiché: já que, pois | since, for | ya que, pues
 v se: se | if | si
 v salvare: salvar | to save | salvar
 v giudicare: julgar | to judge | juzgar
-r {benché}, {affinché}, {prima che} + {congiuntivo}. | {benché}, {affinché}, {prima che} + {congiuntivo}. | {benché}, {affinché}, {prima che} + {congiuntivo}.
+r {benché}, {affinché}, {prima che} + {congiuntivo}.
 r {anche se} costuma ir com indicativo. | {anche se} usually goes with the indicative. | {anche se} suele ir con indicativo.
 r {perché} + {congiuntivo} = «para que»; + indicativo = «porque». | {perché} + {congiuntivo} = "so that"; + indicative = "because". | {perché} + {congiuntivo} = «para que»; + indicativo = «porque».
 n O acento de perché | The accent of perché | El acento de perché :: {perché}, {poiché} e {né} levam acento agudo. {è} e {cioè} levam grave. | {perché}, {poiché} and {né} take an acute accent. {è} and {cioè} take a grave one. | {perché}, {poiché} y {né} llevan acento agudo. {è} y {cioè} llevan grave.
@@ -561,7 +561,7 @@ v sgridare: repreender | to rebuke | reprender
 v vento: vento | wind | viento
 v mare: mar | sea | mar
 v lontano: distante | distant, far | lejano
-r {-are} → {-ando}; {-ere}, {-ire} → {-endo}. | {-are} → {-ando}; {-ere}, {-ire} → {-endo}. | {-are} → {-ando}; {-ere}, {-ire} → {-endo}.
+r {-are} → {-ando}; {-ere}, {-ire} → {-endo}.
 r O sujeito do gerúndio é, em geral, o da frase principal. | The subject of the gerund is usually that of the main clause. | El sujeto del gerundio es, en general, el de la frase principal.
 r O particípio absoluto concorda com o seu nome. | The absolute participle agrees with its noun. | El participio absoluto concuerda con su nombre.
 n Gerúndio não é nome | The gerund is not a noun | El gerundio no es un nombre :: «Ler é bom» é {leggere è bello}, com infinitivo. | "Reading is good" is {leggere è bello}, with the infinitive, not the gerund. | «Leer es bueno» es {leggere è bello}, con infinitivo.

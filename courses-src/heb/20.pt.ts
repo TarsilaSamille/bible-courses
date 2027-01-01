@@ -5,7 +5,7 @@ export default {
   title: T('Perguntas e frases com «que»'),
   subtitle: T('מִי, מָה, אֲשֶׁר'),
   section: T('Preposições, comparação, perguntas e tempo'),
-  bibleRef: ['GEN.4.9', 'GEN.24.58', 'ISA.6.8', 'EXO.3.5'],
+  bibleRef: ['GEN.4.9', 'GEN.24.58', 'ISA.6.8', 'PSA.22.2', 'EXO.3.5'],
   body: C(`O hebraico bíblico não tem ponto de interrogação. Quem lê reconhece a pergunta pelas palavras.
 
 ## Pergunta de sim ou não

@@ -5,7 +5,7 @@ export default {
   title: T('Comparar'),
   subtitle: T('greater than, the greatest, as good as'),
   section: T('El adverbio'),
-  bibleRef: ['1CO.13.13', 'JHN.14.28', 'MAT.10.31'],
+  bibleRef: ['1CO 13:13', 'JHN 14:28', 'PSA 19:10', 'ACT 26:5'],
   body: C(`Para comparar dos se usa el comparativo. Para destacar uno entre muchos, el superlativo.
 
 ## Adjetivos cortos: -er, -est

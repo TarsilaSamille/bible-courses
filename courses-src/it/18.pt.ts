@@ -5,7 +5,7 @@ export default {
   title: T('Plurais irregulares'),
   subtitle: T('uomini, uova, città, amici'),
   section: T('A frase e o nome'),
-  bibleRef: ['JHN.1.4', 'REV.21.4', 'MAT.28.20'],
+  bibleRef: ['JHN.1.4', 'REV.21.4'],
   body: C(`Alguns plurais não seguem a vogal final. São poucos e muito usados.
 
 ## Os que não mudam

@@ -7431,9 +7431,10 @@
         "es": "El adverbio"
       },
       "bibleRef": [
-        "1CO.13.13",
-        "JHN.14.28",
-        "MAT.10.31"
+        "1CO 13:13",
+        "JHN 14:28",
+        "PSA 19:10",
+        "ACT 26:5"
       ],
       "body": {
         "pt": "Para comparar dois, usa-se o comparativo. Para destacar um entre muitos, o superlativo.\n\n## Adjetivos curtos: -er, -est\n\n{old}, {older}, {the oldest} «velho, mais velho, o mais velho». «Do que» é {than}: {he is older than I am}. Se termina em uma vogal + uma consoante, a consoante dobra: {big}, {bigger}. Consoante + {y} vira {i}: {happy}, {happier}, {the happiest}.\n\n## Adjetivos longos: more, most\n\n{beautiful}, {more beautiful}, {the most beautiful}. Advérbios em {-ly} também: {more quickly}. Não se juntam as duas marcas: {more older} está errado.\n\n## Irregulares\n\n{good}, {better}, {the best}; {bad}, {worse}, {the worst}; {far}, {farther} «mais longe»; {much} e {many}, {more}, {the most}; {little}, {less}, {the least}.\n\n## Igual ou menos\n\n{as} + adjetivo + {as} diz que são iguais: {as white as snow} «branco como a neve». {not as} … {as} e {less} … {than} dizem que é menos: {less important than}.\n\n## O superlativo e the\n\nO adjetivo no superlativo costuma levar {the}, mas não depois de possessivo: {my best friend} «meu melhor amigo». O lugar vai com {in}, o grupo com {of}: {the oldest city in the world}, {the greatest of these}.",
@@ -11465,5 +11466,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g4b5fe16e"
+  "contentVersion": "1.0.0+g2b0fd0fb"
 }

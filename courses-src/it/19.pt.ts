@@ -5,7 +5,7 @@ export default {
   title: T('O sistema do artigo'),
   subtitle: T('il, uno, dei, del pane'),
   section: T('O artigo e os pronomes'),
-  bibleRef: ['JHN.1.6', 'LUK.15.11', 'MAT.7.9'],
+  bibleRef: ['LUK.15.11', 'MAT.7.9'],
   body: C(`Além do artigo definido, há o indefinido e o partitivo.
 
 ## O indefinido

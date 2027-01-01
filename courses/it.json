@@ -6068,8 +6068,7 @@
       },
       "bibleRef": [
         "JHN.1.4",
-        "REV.21.4",
-        "MAT.28.20"
+        "REV.21.4"
       ],
       "body": {
         "pt": "Alguns plurais não seguem a vogal final. São poucos e muito usados.\n\n## Os que não mudam\n\nNomes com acento no fim, de uma só sílaba e palavras estrangeiras: {la città}, {le città} «as cidades»; {il re}, {i re}; {il bar}, {i bar}.\n\n## Masculino no singular, feminino no plural\n\n{l’uovo}, {le uova} «ovos»; {il braccio}, {le braccia} «braços»; {il dito}, {le dita} «dedos»; {il ginocchio}, {le ginocchia} «joelhos»; {il paio}, {le paia} «pares». O plural é em {-a} e pede artigo feminino.\n\n## Os únicos\n\n{l’uomo}, {gli uomini} «homens»; {il dio}, {gli dèi} «deuses»; {il bue}, {i buoi} «bois».\n\n## c e g\n\n{-ca} e {-ga} ganham h para guardar o som: {amica}, {amiche}. {-co} varia: {amico}, {amici}, mas {fuoco}, {fuochi} «fogos». {-io} costuma virar um só i: {figlio}, {figli}; {occhio}, {occhi} «olhos».",
@@ -6428,7 +6427,6 @@
         "es": "El artículo y los pronombres"
       },
       "bibleRef": [
-        "JHN.1.6",
         "LUK.15.11",
         "MAT.7.9"
       ],
@@ -11091,5 +11089,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+ge076a36d"
+  "contentVersion": "1.0.0+g7d7de46b"
 }

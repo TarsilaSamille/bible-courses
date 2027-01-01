@@ -5,7 +5,7 @@ export default {
   title: T('Preguntas y oraciones con «que»'),
   subtitle: T('מִי, מָה, אֲשֶׁר'),
   section: T('Preposiciones, comparación, preguntas y tiempo'),
-  bibleRef: ['GEN.4.9', 'GEN.24.58', 'ISA.6.8', 'EXO.3.5'],
+  bibleRef: ['GEN.4.9', 'GEN.24.58', 'ISA.6.8', 'PSA.22.2', 'EXO.3.5'],
   body: C(`El hebreo bíblico no tiene signos de interrogación. Quien lee reconoce la pregunta por las palabras.
 
 ## Pregunta de sí o no

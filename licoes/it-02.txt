@@ -678,7 +678,7 @@ _ Ponha o artigo: «___ mano» («a mão»). | Add the article: "___ mano" ("the
 # Plurais irregulares | Irregular plurals | Plurales irregulares
 ~ uomini, uova, città, amici
 @ sint
-% JHN.1.4, REV.21.4, MAT.28.20
+% JHN.1.4, REV.21.4
 <pt
 Alguns plurais não seguem a vogal final. São poucos e muito usados.
 
@@ -747,9 +747,9 @@ v fuoco: fogo | fire | fuego
 v amica: amiga | friend (female) | amiga
 v bue: boi | ox | buey
 r Acento no fim: plural igual. | Final accent: same plural. | Acento al final: plural igual.
-r {-ca}, {-ga} → {-che}, {-ghe}. | {-ca}, {-ga} → {-che}, {-ghe}. | {-ca}, {-ga} → {-che}, {-ghe}.
+r {-ca}, {-ga} → {-che}, {-ghe}.
 r {le uova}, {le braccia}, {le dita}: feminino só no plural. | {le uova}, {le braccia}, {le dita}: feminine only in the plural. | {le uova}, {le braccia}, {le dita}: femenino solo en plural.
-n I bracci | I bracci | I bracci :: Às vezes existem dois plurais: {le braccia} do corpo, {i bracci} de uma cruz ou de um rio. | Sometimes there are two plurals: {le braccia} of the body, {i bracci} of a cross or a river. | A veces hay dos plurales: {le braccia} del cuerpo, {i bracci} de una cruz o de un río.
+n I bracci :: Às vezes existem dois plurais: {le braccia} do corpo, {i bracci} de uma cruz ou de um rio. | Sometimes there are two plurals: {le braccia} of the body, {i bracci} of a cross or a river. | A veces hay dos plurales: {le braccia} del cuerpo, {i bracci} de una cruz o de un río.
 x e la vita era la luce degli uomini [JHN.1.4] :: E a vida era a luz dos homens. | And the life was the light of men. | Y la vida era la luz de los hombres.
 x ogni lacrima dai loro occhi [REV.21.4] :: Toda lágrima dos olhos deles | every tear from their eyes | toda lágrima de sus ojos
 x Le città sono grandi. :: As cidades são grandes. | The cities are big. | Las ciudades son grandes.
@@ -768,7 +768,7 @@ _ Plural de {l’uomo}: «gli ___». | Plural of {l’uomo}: "gli ___". | Plural
 # O sistema do artigo | The article system | El sistema del artículo
 ~ il, uno, dei, del pane
 @ art
-% JHN.1.6, LUK.15.11, MAT.7.9
+% LUK.15.11, MAT.7.9
 <pt
 Além do artigo definido, há o indefinido e o partitivo.
 
@@ -838,7 +838,7 @@ v mio: meu | my | mi
 r Indefinido: {un}, {uno}, {una}, {un’}. | Indefinite: {un}, {uno}, {una}, {un’}. | Indefinido: {un}, {uno}, {una}, {un’}.
 r Apóstrofo em {un’} só no feminino. | The apostrophe in {un’} is only for the feminine. | El apóstrofo en {un’} es solo para el femenino.
 r Família próxima no singular: possessivo sem artigo. | Close family in the singular: possessive without article. | Familia cercana en singular: posesivo sin artículo.
-n Un po’ | Un po’ | Un po’ :: «Um pouco de» é {un po’ di}, com apóstrofo no lugar da sílaba cortada de {poco}. | "A little" is {un po’ di}, with an apostrophe for the clipped syllable of {poco}. | «Un poco de» es {un po’ di}, con apóstrofo en lugar de la sílaba cortada de {poco}.
+n Un po’ :: «Um pouco de» é {un po’ di}, com apóstrofo no lugar da sílaba cortada de {poco}. | "A little" is {un po’ di}, with an apostrophe for the clipped syllable of {poco}. | «Un poco de» es {un po’ di}, con apóstrofo en lugar de la sílaba cortada de {poco}.
 x Un uomo aveva due figli [LUK.15.11] :: Um homem tinha dois filhos. | A man had two sons. | Un hombre tenía dos hijos.
 x se il figlio gli chiede un pane, gli dia una pietra [MAT.7.9] :: Se o filho lhe pede um pão, que lhe dê uma pedra | if his son asks him for a loaf, will give him a stone | si el hijo le pide un pan, le dé una piedra
 x Compro del pane e dei libri. :: Compro pão e uns livros. | I buy some bread and some books. | Compro pan y unos libros.
@@ -926,8 +926,8 @@ v alcuno: algum | some | alguno
 v abbondanza: fartura | abundance | abundancia
 r Medida + {di} + nome: {un pezzo di pane}. | Measure + {di} + noun: {un pezzo di pane}. | Medida + {di} + nombre: {un pezzo di pane}.
 r {molto} concorda com nome; com adjetivo ou verbo fica fixo. | {molto} agrees with a noun; with an adjective or verb it is fixed. | {molto} concuerda con nombre; con adjetivo o verbo queda fijo.
-r {qualche} + singular; {alcuni} + plural. | {qualche} + singular; {alcuni} + plural. | {qualche} + singular; {alcuni} + plural.
-n Lo zucchero, il sale | Lo zucchero, il sale | Lo zucchero, il sale :: {lo zucchero} «o açúcar» e {il sale} «o sal» são masculinos e se medem. | {lo zucchero} "sugar" and {il sale} "salt" are masculine and are measured. | {lo zucchero} «el azúcar» e {il sale} «la sal» son masculinos y se miden.
+r {qualche} + singular; {alcuni} + plural.
+n Lo zucchero, il sale :: {lo zucchero} «o açúcar» e {il sale} «o sal» são masculinos e se medem. | {lo zucchero} "sugar" and {il sale} "salt" are masculine and are measured. | {lo zucchero} «el azúcar» e {il sale} «la sal» son masculinos y se miden.
 x hanno pane in abbondanza [LUK.15.17] :: Têm pão com fartura. | They have bread in plenty. | Tienen pan en abundancia.
 x Ho bevuto molta acqua e poco vino. :: Bebi muita água e pouco vinho. | I drank a lot of water and little wine. | Bebí mucha agua y poco vino.
 x Resto qui qualche giorno. :: Fico aqui alguns dias. | I am staying here a few days. | Me quedo aquí algunos días.

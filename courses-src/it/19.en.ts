@@ -5,7 +5,7 @@ export default {
   title: T('The article system'),
   subtitle: T('il, uno, dei, del pane'),
   section: T('Article and pronouns'),
-  bibleRef: ['JHN.1.6', 'LUK.15.11', 'MAT.7.9'],
+  bibleRef: ['LUK.15.11', 'MAT.7.9'],
   body: C(`Besides the definite article there are the indefinite and the partitive.
 
 ## The indefinite
