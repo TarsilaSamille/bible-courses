@@ -5,7 +5,7 @@ export default {
   title: T('Los participios'),
   subtitle: T('כֹּתֵב, כָּתוּב'),
   section: T('Otras formas del verbo y guturales'),
-  bibleRef: ['PSA.1.6', 'PSA.118.26', 'EXO.13.21', 'GEN.4.9'],
+  bibleRef: ['PSA.1.6', 'PSA.118.26', 'EXO.13.21'],
   body: C(`El participio es mitad verbo y mitad nombre. No marca persona, solo género y número, como un adjetivo.
 
 ## El activo

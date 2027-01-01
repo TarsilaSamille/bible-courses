@@ -5,7 +5,7 @@ export default {
   title: T('Os particípios'),
   subtitle: T('כֹּתֵב, כָּתוּב'),
   section: T('Outras formas do verbo e guturais'),
-  bibleRef: ['PSA.1.6', 'PSA.118.26', 'EXO.13.21', 'GEN.4.9'],
+  bibleRef: ['PSA.1.6', 'PSA.118.26', 'EXO.13.21'],
   body: C(`O particípio é metade verbo e metade nome. Ele não marca pessoa, só gênero e número, como um adjetivo.
 
 ## O ativo
