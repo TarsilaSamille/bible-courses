@@ -5,7 +5,7 @@ export default {
   title: T('Participles'),
   subtitle: T('כֹּתֵב, כָּתוּב'),
   section: T('Other verb forms and gutturals'),
-  bibleRef: ['PSA.1.6', 'PSA.118.26', 'EXO.13.21'],
+  bibleRef: ['PSA 1:6', 'PSA 118:26', 'EXO 13:21'],
   body: C(`The participle is half verb and half noun. It does not mark person, only gender and number, like an adjective.
 
 ## The active one

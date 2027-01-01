@@ -5826,10 +5826,11 @@
         "es": "Los pronombres"
       },
       "bibleRef": [
-        "JHN.15.16",
-        "1CO.12.5",
-        "1TH.4.16",
-        "JHN.1.5"
+        "JHN 15:16",
+        "1CO 12:5",
+        "1TH 4:16",
+        "JHN 1:5",
+        "1JN 4:19"
       ],
       "body": {
         "pt": "Os pronomes também têm casos.\n\n## Eu e tu\n\n{ἐγώ} «eu» tem {μου} «meu, de mim», {μοι} «a mim», {με} «me». {σύ} «tu» tem {σου}, {σοι}, {σε}. As formas {ἐμοῦ}, {ἐμοί}, {ἐμέ}, e também {σοῦ}, {σοί}, {σέ} com acento, dão mais força e são comuns depois de preposição.\n\n## Nós e vós\n\n{ἡμεῖς} «nós» e {ὑμεῖς} «vós» só diferem na primeira letra. {η} é «nós», {υ} é «vós»: {ἡμῶν} «nosso», {ὑμῶν} «vosso».\n\n## O possessivo\n\nPara «meu pai» o grego diz «o pai de mim»: {ὁ πατήρ μου}.\n\n## Os três usos de {αὐτός}\n\nSozinho, fora do nominativo, {αὐτός} é o nosso «ele, ela»: {αὐτόν} «o», {αὐτῇ} «a ela», {αὐτοῦ} «dele». Junto de um nome, mas sem artigo logo antes, é «mesmo, em pessoa»: {αὐτὸς ὁ κύριος} «o próprio Senhor». Logo depois do artigo, é «o mesmo»: {ὁ αὐτὸς κύριος} «o mesmo Senhor».\n\n## O gênero segue a palavra\n\n{αὐτό} em João 1:5 retoma {τὸ φῶς}, neutro, embora em português se diga «ela», a luz.",
@@ -13009,5 +13010,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g220bec6d"
+  "contentVersion": "1.0.0+g0019897d"
 }

@@ -6,11 +6,11 @@
       "id": "grc",
       "lang": "grc",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g220bec6d",
+      "contentVersion": "1.0.0+g0019897d",
       "lessons": 31,
       "file": "courses/grc.json",
-      "bytes": 522339,
-      "sha256": "8775963ad3808551"
+      "bytes": 522359,
+      "sha256": "b921fc1c9005be64"
     },
     {
       "id": "grc-mod",
@@ -26,11 +26,11 @@
       "id": "heb",
       "lang": "heb",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gedd51173",
+      "contentVersion": "1.0.0+gf25d4033",
       "lessons": 31,
       "file": "courses/heb.json",
       "bytes": 496667,
-      "sha256": "fb1e6d558837e7aa"
+      "sha256": "741da337d35fcb60"
     },
     {
       "id": "la",

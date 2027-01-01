@@ -394,7 +394,7 @@ _ Ponha {πατήρ} no genitivo singular: «ὁ υἱὸς τοῦ ___». | Put
 # Os pronomes pessoais | Personal pronouns | Los pronombres personales
 ~ ἐγώ, σύ, αὐτός
 @ pron
-% JHN.15.16, 1CO.12.5, 1TH.4.16, JHN.1.5
+% JHN 15:16, 1CO 12:5, 1TH 4:16, JHN 1:5, 1JN 4:19
 <pt
 Os pronomes também têm casos.
 

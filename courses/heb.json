@@ -5703,9 +5703,9 @@
         "es": "Otras formas del verbo y guturales"
       },
       "bibleRef": [
-        "PSA.1.6",
-        "PSA.118.26",
-        "EXO.13.21"
+        "PSA 1:6",
+        "PSA 118:26",
+        "EXO 13:21"
       ],
       "body": {
         "pt": "O particípio é metade verbo e metade nome. Ele não marca pessoa, só gênero e número, como um adjetivo.\n\n## O ativo\n\nNo Qal, a primeira vogal é «o»: {כֹּתֵב} (kotev) «escrevendo, que escreve». O feminino costuma ser {כֹּתֶבֶת} (kotevet), e os plurais são {כֹּתְבִים} (kotevim) e {כֹּתְבוֹת} (kotevot).\n\n## O passivo\n\n{כָּתוּב} (katuv) «escrito», feminino {כְּתוּבָה} (ketuva). Dele vem o costume de citar: «está escrito».\n\n## O tempo vem do contexto\n\nO particípio mostra algo em andamento. Quem age precisa ser dito: {אֲנִי הֹלֵךְ} (ani holekh) «eu estou indo», «eu ia». Também pode indicar o que está para acontecer.\n\n## Como nome\n\nCom frequência ele nomeia quem faz: {שֹׁמֵר} (shomer) «guarda, guardador», {רֹעֶה} (roʿe) «pastor». Com artigo, equivale a «aquele que»: {הַבָּא} (habba) «aquele que vem».\n\n## Nos outros moldes\n\nPiel, Pual, Hifil, Hofal e Hitpael põem {מ} na frente: {מְדַבֵּר} (medabber) «falando», {מְבָרֵךְ} (mevarekh) «abençoando», {מַשְׁלִיךְ} (mashlikh) «lançando».",
@@ -12206,5 +12206,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gedd51173"
+  "contentVersion": "1.0.0+gf25d4033"
 }

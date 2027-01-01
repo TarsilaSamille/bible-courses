@@ -5,7 +5,7 @@ export default {
   title: T('Personal pronouns'),
   subtitle: T('ἐγώ, σύ, αὐτός'),
   section: T('Pronouns'),
-  bibleRef: ['JHN.15.16', '1CO.12.5', '1TH.4.16', 'JHN.1.5'],
+  bibleRef: ['JHN 15:16', '1CO 12:5', '1TH 4:16', 'JHN 1:5', '1JN 4:19'],
   body: C(`Pronouns have cases too.
 
 ## I and you

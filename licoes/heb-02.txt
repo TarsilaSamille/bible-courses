@@ -353,7 +353,7 @@ _ Como {יַעֲבֹד}, forme «ele ficará de pé», de {עָמַד}: ___ | Li
 # Os particípios | Participles | Los participios
 ~ כֹּתֵב, כָּתוּב
 @ form
-% PSA.1.6, PSA.118.26, EXO.13.21
+% PSA 1:6, PSA 118:26, EXO 13:21
 <pt
 O particípio é metade verbo e metade nome. Ele não marca pessoa, só gênero e número, como um adjetivo.
 

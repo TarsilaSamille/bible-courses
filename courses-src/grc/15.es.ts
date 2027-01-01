@@ -5,7 +5,7 @@ export default {
   title: T('Los pronombres personales'),
   subtitle: T('ἐγώ, σύ, αὐτός'),
   section: T('Los pronombres'),
-  bibleRef: ['JHN.15.16', '1CO.12.5', '1TH.4.16', 'JHN.1.5'],
+  bibleRef: ['JHN 15:16', '1CO 12:5', '1TH 4:16', 'JHN 1:5', '1JN 4:19'],
   body: C(`Los pronombres también tienen casos.
 
 ## Yo y tú
