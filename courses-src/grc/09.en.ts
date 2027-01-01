@@ -5,7 +5,7 @@ export default {
   title: T('The subjunctive and the optative'),
   subtitle: T('ἵνα πιστεύητε; μὴ γένοιτο'),
   section: T('The verb'),
-  bibleRef: ['JHN.20.31', 'JHN.3.17', '1JN.4.7', 'ROM.6.2', 'LUK.1.38', 'JHN.8.12'],
+  bibleRef: ['JHN 20:31', 'JHN 3:17', '1JN 4:7', 'ROM 6:2', 'LUK 1:38', 'JHN 8:12'],
   body: C(`The subjunctive speaks of what is wanted, expected or possible, as in "so that you may believe".
 
 ## The form

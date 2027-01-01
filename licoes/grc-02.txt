@@ -596,7 +596,7 @@ _ Ponha {λύω} no perfeito ativo, «eu»: ___ | Put {λύω} in the perfect ac
 # Comparar, e uma leitura: Marcos 1:7-8 | Comparing, and a reading: Mark 1:7-8 | Comparar, y una lectura: Marcos 1:7-8
 ~ ἰσχυρός, ἰσχυρότερος; μέγας, μείζων
 @ verbo
-% MRK.1.7-8, JHN.14.28, MAT.11.11
+% MRK 1:7-8, JHN 14:28, MRK 9:34
 <pt
 O comparativo diz «mais forte», «maior».
 

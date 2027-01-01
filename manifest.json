@@ -6,11 +6,11 @@
       "id": "grc",
       "lang": "grc",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g0019897d",
+      "contentVersion": "1.0.0+g44d618cd",
       "lessons": 31,
       "file": "courses/grc.json",
-      "bytes": 522359,
-      "sha256": "b921fc1c9005be64"
+      "bytes": 522358,
+      "sha256": "bc278dc006e3bcc0"
     },
     {
       "id": "grc-mod",

@@ -5,7 +5,7 @@ export default {
   title: T('El subjuntivo y el optativo'),
   subtitle: T('ἵνα πιστεύητε; μὴ γένοιτο'),
   section: T('El verbo'),
-  bibleRef: ['JHN.20.31', 'JHN.3.17', '1JN.4.7', 'ROM.6.2', 'LUK.1.38', 'JHN.8.12'],
+  bibleRef: ['JHN 20:31', 'JHN 3:17', '1JN 4:7', 'ROM 6:2', 'LUK 1:38', 'JHN 8:12'],
   body: C(`El subjuntivo habla de lo que se quiere, se espera o puede pasar, como en «para que creáis».
 
 ## La forma

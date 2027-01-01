@@ -807,7 +807,7 @@ _ Ponha {βαπτίζω} no aoristo, «eu»: ___ | Put {βαπτίζω} in the a
 # O subjuntivo e o optativo | The subjunctive and the optative | El subjuntivo y el optativo
 ~ ἵνα πιστεύητε; μὴ γένοιτο
 @ verbo
-% JHN.20.31, JHN.3.17, 1JN.4.7, ROM.6.2, LUK.1.38, JHN.8.12
+% JHN 20:31, JHN 3:17, 1JN 4:7, ROM 6:2, LUK 1:38, JHN 8:12
 <pt
 O subjuntivo fala do que se quer, se espera ou pode acontecer, como em «para que creiais».
 

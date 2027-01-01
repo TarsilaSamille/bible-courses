@@ -3460,12 +3460,12 @@
         "es": "El verbo"
       },
       "bibleRef": [
-        "JHN.20.31",
-        "JHN.3.17",
-        "1JN.4.7",
-        "ROM.6.2",
-        "LUK.1.38",
-        "JHN.8.12"
+        "JHN 20:31",
+        "JHN 3:17",
+        "1JN 4:7",
+        "ROM 6:2",
+        "LUK 1:38",
+        "JHN 8:12"
       ],
       "body": {
         "pt": "O subjuntivo fala do que se quer, se espera ou pode acontecer, como em «para que creiais».\n\n## A forma\n\nA vogal do final fica longa: {λύομεν} «soltamos», {λύωμεν} (lyōmen) «soltemos»; {λύετε}, {λύητε} (lyēte). No aoristo há {σ}, mas não há aumento: {λύσω}, {λύσῃς}, {λύσῃ} (lysō, lysēs, lysē).\n\n## Presente ou aoristo\n\nAqui a diferença não é de tempo. O presente vê a ação em andamento; o aoristo a vê como um todo.\n\n## Depois de {ἵνα}\n\n{ἵνα} (hina) «para que» pede em geral subjuntivo: {ἵνα πιστεύητε} (hina pisteuēte) «para que creiais».\n\n## Vamos!\n\nNa forma de «nós», ele convida: {ἀγαπῶμεν ἀλλήλους} (agapōmen allēlous) «amemos uns aos outros».\n\n## A negação\n\nCom o subjuntivo é {μή} (mē), não {οὐ}.\n\n## O optativo\n\nExprime desejo e é raro no Novo Testamento. A forma mais comum é {γένοιτο} (genoito) «aconteça», de {γίνομαι} (ginomai). Paulo a usa para rejeitar uma ideia: {μὴ γένοιτο} (mē genoito) «de modo nenhum!».",
@@ -6713,9 +6713,9 @@
         "es": "El verbo"
       },
       "bibleRef": [
-        "MRK.1.7-8",
-        "JHN.14.28",
-        "MAT.11.11"
+        "MRK 1:7-8",
+        "JHN 14:28",
+        "MRK 9:34"
       ],
       "body": {
         "pt": "O comparativo diz «mais forte», «maior».\n\n## A forma\n\nA regular é {-τερος}: {ἰσχυρός} «forte», {ἰσχυρότερος} «mais forte». {μέγας} «grande» tem {μείζων} «maior», {πολύς} «muito» tem {πλείων} «mais», {ἀγαθός} tem {κρείττων} «melhor».\n\n## «Do que»\n\nO segundo termo vai no genitivo: {μείζων μου} «maior do que eu». Também se usa {ἤ} «do que», com o mesmo caso nos dois termos.\n\n## A leitura\n\nJoão Batista fala em Marcos 1:7: {ἔρχεται ὁ ἰσχυρότερός μου ὀπίσω μου}. O verbo {ἔρχεται} vem primeiro. O sujeito é o comparativo com artigo, «o mais forte». O primeiro {μου} é o termo da comparação, «do que eu»; o segundo depende de {ὀπίσω} «depois de».\n\nNo versículo 8 há dois contrastes. {ἐγώ} se opõe a {αὐτός}, e {ἐβάπτισα}, aoristo, se opõe a {βαπτίσει}, futuro: o radical {βαπτι-}, um {σ} e os finais do presente. O meio também muda: {ὕδατι} «com água», dativo sem preposição, e {ἐν πνεύματι ἁγίῳ} «em Espírito Santo».",
@@ -13010,5 +13010,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g0019897d"
+  "contentVersion": "1.0.0+g44d618cd"
 }

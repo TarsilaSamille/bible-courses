@@ -5,7 +5,7 @@ export default {
   title: T('Comparar, y una lectura: Marcos 1:7-8'),
   subtitle: T('ἰσχυρός, ἰσχυρότερος; μέγας, μείζων'),
   section: T('El verbo'),
-  bibleRef: ['MRK.1.7-8', 'JHN.14.28', 'MAT.11.11'],
+  bibleRef: ['MRK 1:7-8', 'JHN 14:28', 'MRK 9:34'],
   body: C(`El comparativo dice «más fuerte», «mayor».
 
 ## La forma

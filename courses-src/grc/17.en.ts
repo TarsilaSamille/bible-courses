@@ -5,7 +5,7 @@ export default {
   title: T('Comparing, and a reading: Mark 1:7-8'),
   subtitle: T('ἰσχυρός, ἰσχυρότερος; μέγας, μείζων'),
   section: T('The verb'),
-  bibleRef: ['MRK.1.7-8', 'JHN.14.28', 'MAT.11.11'],
+  bibleRef: ['MRK 1:7-8', 'JHN 14:28', 'MRK 9:34'],
   body: C(`The comparative says "stronger", "greater".
 
 ## The form
