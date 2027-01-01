@@ -5,7 +5,7 @@ export default {
   title: T('Os sufixos -kan e -i'),
   subtitle: T('membersihkan, memberikan, mengasihi'),
   section: T('Prefixos e sufixos'),
-  bibleRef: ['MAT.22.39', 'JHN.3.16', 'MAT.5.6'],
+  bibleRef: ['MAT.22.39', 'JHN.3.17', 'MAT.5.6'],
   body: C(`Os dois sufixos trabalham junto com {meN-} ou {di-} e mudam quem ou o que recebe a ação.
 
 ## -kan: fazer ficar, fazer acontecer

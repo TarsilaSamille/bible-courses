@@ -5,7 +5,7 @@ export default {
   title: T('Unir frases: {因为} (yīnwèi), {所以} (suǒyǐ), {但} (dàn), {而} (ér)'),
   subtitle: T('因为 · 所以 · 但 · 却 · 而'),
   section: T('La frase'),
-  bibleRef: ['1JN.4.19', 'JHN.4.24', 'LUK.15.24'],
+  bibleRef: ['1JN.4.19', 'JHN.4.24', 'LUK.15.24', 'MAT.5.3'],
   body: C(`En chino dos frases pueden ir una al lado de otra con solo una coma. Cuando se quiere mostrar la relación entre ellas, se usan estas palabras.
 
 ## Causa y resultado

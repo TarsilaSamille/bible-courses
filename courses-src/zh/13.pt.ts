@@ -5,7 +5,7 @@ export default {
   title: T('Ligar frases: {因为} (yīnwèi), {所以} (suǒyǐ), {但} (dàn), {而} (ér)'),
   subtitle: T('因为 · 所以 · 但 · 却 · 而'),
   section: T('A frase'),
-  bibleRef: ['1JN.4.19', 'JHN.4.24', 'LUK.15.24'],
+  bibleRef: ['1JN.4.19', 'JHN.4.24', 'LUK.15.24', 'MAT.5.3'],
   body: C(`Em chinês duas frases podem ficar lado a lado só com uma vírgula. Quando se quer mostrar a relação entre elas, usam-se estas palavras.
 
 ## Causa e resultado

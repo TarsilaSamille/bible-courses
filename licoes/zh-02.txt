@@ -103,7 +103,7 @@ _ Complete João 11.35: «耶稣哭___。» («Jesus chorou.») | Complete John 
 # Lugar: {在} (zài), {从} (cóng) e {里} (lǐ) | Place: {在} (zài), {从} (cóng) and {里} (lǐ) | Lugar: {在} (zài), {从} (cóng) y {里} (lǐ)
 ~ 在世界 · 在山上 · 从天上
 @ sint
-% JHN.1.5, JHN.1.10, JHN.1.14
+% JHN.1.5, JHN.1.10, JHN.1.14, MAT.6.9
 <pt
 {在} (zài) diz onde alguém ou algo está. Pode ser o verbo da frase ou uma preposição.
 
@@ -208,7 +208,7 @@ _ Complete João 1.5: «光照___黑暗里» («a luz brilha nas trevas»). | Co
 # Ligar frases: {因为} (yīnwèi), {所以} (suǒyǐ), {但} (dàn), {而} (ér) | Linking sentences: {因为} (yīnwèi), {所以} (suǒyǐ), {但} (dàn), {而} (ér) | Unir frases: {因为} (yīnwèi), {所以} (suǒyǐ), {但} (dàn), {而} (ér)
 ~ 因为 · 所以 · 但 · 却 · 而
 @ sint
-% 1JN.4.19, JHN.4.24, LUK.15.24
+% 1JN.4.19, JHN.4.24, LUK.15.24, MAT.5.3
 <pt
 Em chinês duas frases podem ficar lado a lado só com uma vírgula. Quando se quer mostrar a relação entre elas, usam-se estas palavras.
 
@@ -305,7 +305,7 @@ _ Complete com «por isso», a palavra que forma par com {因为} (yīnwèi): «
 # A partícula {的} (de) | The particle {的} (de) | La partícula {的} (de)
 ~ 我的羊 · 世界的光 · 信他的人
 @ sint
-% JHN.10.14, JHN.8.12, JHN.3.18
+% JHN.10.14, JHN.8.12, JHN.3.18, MAT.16.16, JHN.17.17
 <pt
 {的} (de) liga ao nome tudo o que o descreve. A regra é uma só: a descrição vem antes, {的} (de) no meio, o nome no fim.
 
@@ -400,7 +400,7 @@ h Descrição | Description | Descripción || Nome | Noun | Nombre || Sentido | 
 - 很高的 (hěn gāo de) || 山 (shān) || um monte muito alto | a very high mountain | un monte muy alto
 - 信他的 (xìn tā de) || 人 (rén) || a pessoa que crê nele | the person who believes in him | la persona que cree en él
 ? «A luz do mundo» é: | "The light of the world" is: | «La luz del mundo» es: :: 世界的光 (shìjiè de guāng) ;; 光的世界 (guāng de shìjiè) ;; 的世界光 (de shìjiè guāng) :: O que descreve vem antes: «mundo» + {的} (de) + «luz». {光的世界} (guāng de shìjiè) seria «o mundo da luz». | What describes comes first: "world" + {的} (de) + "light". {光的世界} (guāng de shìjiè) would be "the world of light". | Lo que describe va antes: «mundo» + {的} (de) + «luz». {光的世界} (guāng de shìjiè) sería «el mundo de la luz».
-_ Complete João 10.14: «我认识我___羊» («conheço as minhas ovelhas»). | Complete John 10:14: "我认识我___羊" ("I know my sheep"). | Completa Juan 10:14: «我认识我___羊» («conozco a mis ovejas»). :: 的 :: Fica entre o dono e a coisa. | It stands between the owner and the thing. | Va entre el dueño y la cosa. :: {我} (wǒ) + {的} (de) é «meu, minha». | {我} (wǒ) + {的} (de) is "my". | {我} (wǒ) + {的} (de) es «mi».
+_ Complete João 10:14: «我认识我___羊» («conheço as minhas ovelhas»). | Complete John 10:14: "我认识我___羊" ("I know my sheep"). | Completa Juan 10:14: «我认识我___羊» («conozco a mis ovejas»). :: 的 :: Fica entre o dono e a coisa. | It stands between the owner and the thing. | Va entre el dueño y la cosa. :: {我} (wǒ) + {的} (de) é «meu, minha». | {我} (wǒ) + {的} (de) is "my". | {我} (wǒ) + {的} (de) es «mi».
 ? Em {我给他的书} (wǒ gěi tā de shū), qual é o nome principal? | In {我给他的书} (wǒ gěi tā de shū), which is the main noun? | En {我给他的书} (wǒ gěi tā de shū), ¿cuál es el nombre principal? :: 书 (shū) ;; 我 (wǒ) ;; 他 (tā) :: É «o livro que eu lhe dei»: {我给他} (wǒ gěi tā) descreve o livro. | It is "the book that I gave him": {我给他} (wǒ gěi tā) describes the book. | Es «el libro que le di»: {我给他} (wǒ gěi tā) describe el libro.
 & Ligue a expressão ao sentido. | Match the phrase with its meaning. | Une la expresión con su sentido. :: 他的书 (tā de shū) = o livro dele | his book | su libro ;; 他给我的书 (tā gěi wǒ de shū) = o livro que ele me deu | the book he gave me | el libro que él me dio ;; 信他的人 (xìn tā de rén) = quem crê nele | the one who believes in him | quien cree en él ;; 他信的人 (tā xìn de rén) = a pessoa em quem ele crê | the person he believes in | la persona en quien él cree :: Nas duas últimas a ordem de {信} (xìn) e {他} (tā) muda quem crê. | In the last two, the order of {信} (xìn) and {他} (tā) changes who believes. | En las dos últimas, el orden de {信} (xìn) y {他} (tā) cambia quién cree.
 

@@ -5,7 +5,7 @@ export default {
   title: T('The two readings of a kanji'),
   subtitle: T('国 (kuni), 天国 (tengoku)'),
   section: T('Kanji'),
-  bibleRef: ['MAT.5.3', 'MAT.6.10', 'GEN.1.1'],
+  bibleRef: ['MAT.5.3', 'MAT.6.10'],
   body: C(`The same kanji can have more than one reading. The word it is in decides.
 
 ## Where they come from
@@ -22,7 +22,7 @@ Two kanji side by side tend to have the on reading: {天国} (tengoku) "kingdom 
 
 ## There are exceptions
 
-{羊飼} (hitsujikai) "shepherd" joins two kun readings. {天} (ten) "heaven" appears alone with an on reading.
+{羊飼い} (hitsujikai) "shepherd" joins two kun readings. {天} (ten) "heaven" appears alone with an on reading.
 
 ## How to learn
 

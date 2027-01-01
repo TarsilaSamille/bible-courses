@@ -45,7 +45,7 @@ Ele nem sempre vem primeiro. Em {Den Sohn liebt der Vater}, {der Vater} é o suj
   examples: [
     { text: 'Ihr seid das Salz der Erde.', gloss: T('Vós sois o sal da terra.') },
     { text: 'Ihr seid das Licht der Welt.', gloss: T('Vós sois a luz do mundo.') },
-    { text: 'und das Wort war Gott', gloss: T('E a Palavra era Deus.') },
+    { text: 'und Gott war das Wort', gloss: T('E a Palavra era Deus.') },
     { text: 'Den König sucht der Mann.', gloss: T('O homem procura o rei.') },
   ],
   tables: [

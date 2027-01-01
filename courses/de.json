@@ -3607,7 +3607,7 @@
           }
         },
         {
-          "text": "und das Wort war Gott",
+          "text": "und Gott war das Wort",
           "gloss": {
             "pt": "E a Palavra era Deus.",
             "en": "And the Word was God.",
@@ -14723,5 +14723,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gbe799a6a"
+  "contentVersion": "1.0.0+g48361676"
 }

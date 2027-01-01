@@ -5,7 +5,7 @@ export default {
   title: T('Prepositions with the article'),
   subtitle: T('del, alla, dal, nel, sul'),
   section: T('Sentence and noun'),
-  bibleRef: ['GEN.1.2', 'MAT.28.19', 'MRK.4.38'],
+  bibleRef: ['GEN.1.2', 'MAT.28.19'],
   body: C(`Five prepositions merge with the definite article: {di}, {a}, {da}, {in}, {su}.
 
 ## How they are formed

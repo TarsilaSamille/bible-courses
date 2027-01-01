@@ -5,12 +5,12 @@ export default {
   title: T('Passado, futuro e ação em curso'),
   subtitle: T('갔어요, 갈 거예요, 가고 있어요'),
   section: T('O verbo'),
-  bibleRef: ['JHN.19.30', 'JHN.8.32', 'GEN.1.3'],
+  bibleRef: ['JHN.19.30', 'JHN.8.32'],
   body: C(`O tempo entra entre o radical e o final. O final de tom continua o mesmo.
 
 ## O passado
 
-Junte {-았-} (-at-) ou {-었-} (-eot-) ao radical, com a mesma escolha de vogal do presente: {앉다} (anda) dá {앉았어요} (anjasseoyo) «sentou-se», {먹다} (meokda) dá {먹었어요} (meogeosseoyo) «comeu». Quando há vogais que se juntam: {가다} (gada) dá {갔어요} (gasseoyo), {오다} (oda) dá {왔어요} (wasseoyo). {하다} (hada) dá {했어요} (haesseoyo). Depois da marca de passado vem sempre {-어요}, nunca {-아요}.
+Junte {-았-} (-at-) ou {-었-} (-eot-) ao radical, com a mesma escolha de vogal do presente: {앉다} (anta) dá {앉았어요} (anjasseoyo) «sentou-se», {먹다} (meokda) dá {먹었어요} (meogeosseoyo) «comeu». Quando há vogais que se juntam: {가다} (gada) dá {갔어요} (gasseoyo), {오다} (oda) dá {왔어요} (wasseoyo). {하다} (hada) dá {했어요} (haesseoyo). Depois da marca de passado vem sempre {-어요}, nunca {-아요}.
 
 ## O futuro
 

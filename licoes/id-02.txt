@@ -339,7 +339,7 @@ _ Forme «o maior» com {ter-} e {besar}: ___ | Form "the biggest" with {ter-} a
 # Os sufixos -kan e -i | The suffixes -kan and -i | Los sufijos -kan e -i
 ~ membersihkan, memberikan, mengasihi
 @ afixo
-% MAT.22.39, JHN.3.16, MAT.5.6
+% MAT.22.39, JHN.3.17, MAT.5.6
 <pt
 Os dois sufixos trabalham junto com {meN-} ou {di-} e mudam quem ou o que recebe a ação.
 

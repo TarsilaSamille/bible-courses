@@ -5,7 +5,7 @@ export default {
   title: T('As duas leituras do kanji'),
   subtitle: T('国 (kuni), 天国 (tengoku)'),
   section: T('Kanji'),
-  bibleRef: ['MAT.5.3', 'MAT.6.10', 'GEN.1.1'],
+  bibleRef: ['MAT.5.3', 'MAT.6.10'],
   body: C(`O mesmo kanji pode ter mais de uma leitura. Quem decide é a palavra em que ele está.
 
 ## De onde vêm
@@ -22,7 +22,7 @@ Dois kanji colados costumam ter leitura on: {天国} (tengoku) «reino dos céus
 
 ## Há exceções
 
-{羊飼} (hitsujikai) «pastor» junta duas leituras kun. {天} (ten) «céu» aparece sozinho com leitura on.
+{羊飼い} (hitsujikai) «pastor» junta duas leituras kun. {天} (ten) «céu» aparece sozinho com leitura on.
 
 ## Como aprender
 

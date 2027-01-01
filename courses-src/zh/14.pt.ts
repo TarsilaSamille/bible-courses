@@ -5,7 +5,7 @@ export default {
   title: T('A partícula {的} (de)'),
   subtitle: T('我的羊 · 世界的光 · 信他的人'),
   section: T('A frase'),
-  bibleRef: ['JHN.10.14', 'JHN.8.12', 'JHN.3.18'],
+  bibleRef: ['JHN.10.14', 'JHN.8.12', 'JHN.3.18', 'MAT.16.16', 'JHN.17.17'],
   body: C(`{的} (de) liga ao nome tudo o que o descreve. A regra é uma só: a descrição vem antes, {的} (de) no meio, o nome no fim.
 
 ## De quem
@@ -58,7 +58,7 @@ Com parentes, é comum omitir: {我父} (wǒ fù) «meu Pai» (na Bíblia; hoje,
   ],
   exercise: { kind: 'choose', prompt: T('«A luz do mundo» é:'), options: [T('光的世界 (guāng de shìjiè)'), T('的世界光 (de shìjiè guāng)'), T('世界的光 (shìjiè de guāng)')], answer: 2, explanation: T('O que descreve vem antes: «mundo» + {的} (de) + «luz». {光的世界} (guāng de shìjiè) seria «o mundo da luz».') },
   exercises: [
-    { kind: 'fill', prompt: T('Complete João 10.14: «我认识我___羊» («conheço as minhas ovelhas»).'), answer: '的', hint: T('Fica entre o dono e a coisa.'), explanation: T('{我} (wǒ) + {的} (de) é «meu, minha».') },
+    { kind: 'fill', prompt: T('Complete João 10:14: «我认识我___羊» («conheço as minhas ovelhas»).'), answer: '的', hint: T('Fica entre o dono e a coisa.'), explanation: T('{我} (wǒ) + {的} (de) é «meu, minha».') },
     { kind: 'choose', prompt: T('Em {我给他的书} (wǒ gěi tā de shū), qual é o nome principal?'), options: [T('我 (wǒ)'), T('他 (tā)'), T('书 (shū)')], answer: 2, explanation: T('É «o livro que eu lhe dei»: {我给他} (wǒ gěi tā) descreve o livro.') },
     { kind: 'match', prompt: T('Ligue a expressão ao sentido.'), pairs: [{ a: '他的书 (tā de shū)', b: T('o livro dele') }, { a: '他给我的书 (tā gěi wǒ de shū)', b: T('o livro que ele me deu') }, { a: '信他的人 (xìn tā de rén)', b: T('quem crê nele') }, { a: '他信的人 (tā xìn de rén)', b: T('a pessoa em quem ele crê') }], answer: [0, 1, 2, 3], explanation: T('Nas duas últimas a ordem de {信} (xìn) e {他} (tā) muda quem crê.') },
   ],

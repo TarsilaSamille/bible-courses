@@ -5,7 +5,7 @@ export default {
   title: T('The suffixes -kan and -i'),
   subtitle: T('membersihkan, memberikan, mengasihi'),
   section: T('Prefixes and suffixes'),
-  bibleRef: ['MAT.22.39', 'JHN.3.16', 'MAT.5.6'],
+  bibleRef: ['MAT.22.39', 'JHN.3.17', 'MAT.5.6'],
   body: C(`Both suffixes work together with {meN-} or {di-} and change who or what receives the action.
 
 ## -kan: make it so

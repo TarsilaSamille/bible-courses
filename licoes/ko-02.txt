@@ -90,13 +90,13 @@ _ Escreva {오다} (oda) «vir» no tom formal: 친구가 ___. («O amigo vem.»
 # Passado, futuro e ação em curso | Past, future and ongoing action | Pasado, futuro y acción en curso
 ~ 갔어요, 갈 거예요, 가고 있어요
 @ verbo
-% JHN.19.30, JHN.8.32, GEN.1.3
+% JHN.19.30, JHN.8.32
 <pt
 O tempo entra entre o radical e o final. O final de tom continua o mesmo.
 
 ## O passado
 
-Junte {-았-} (-at-) ou {-었-} (-eot-) ao radical, com a mesma escolha de vogal do presente: {앉다} (anda) dá {앉았어요} (anjasseoyo) «sentou-se», {먹다} (meokda) dá {먹었어요} (meogeosseoyo) «comeu». Quando há vogais que se juntam: {가다} (gada) dá {갔어요} (gasseoyo), {오다} (oda) dá {왔어요} (wasseoyo). {하다} (hada) dá {했어요} (haesseoyo). Depois da marca de passado vem sempre {-어요}, nunca {-아요}.
+Junte {-았-} (-at-) ou {-었-} (-eot-) ao radical, com a mesma escolha de vogal do presente: {앉다} (anta) dá {앉았어요} (anjasseoyo) «sentou-se», {먹다} (meokda) dá {먹었어요} (meogeosseoyo) «comeu». Quando há vogais que se juntam: {가다} (gada) dá {갔어요} (gasseoyo), {오다} (oda) dá {왔어요} (wasseoyo). {하다} (hada) dá {했어요} (haesseoyo). Depois da marca de passado vem sempre {-어요}, nunca {-아요}.
 
 ## O futuro
 
@@ -115,7 +115,7 @@ Tense goes between the stem and the ending. The ending that shows the tone stays
 
 ## The past
 
-Add {-았-} (-at-) or {-었-} (-eot-) to the stem, with the same choice of vowel as in the present: {앉다} (anda) gives {앉았어요} (anjasseoyo) "sat down", {먹다} (meokda) gives {먹었어요} (meogeosseoyo) "ate". When vowels merge: {가다} (gada) gives {갔어요} (gasseoyo), {오다} (oda) gives {왔어요} (wasseoyo). {하다} (hada) gives {했어요} (haesseoyo). The past marker is always followed by {-어요}, never {-아요}.
+Add {-았-} (-at-) or {-었-} (-eot-) to the stem, with the same choice of vowel as in the present: {앉다} (anta) gives {앉았어요} (anjasseoyo) "sat down", {먹다} (meokda) gives {먹었어요} (meogeosseoyo) "ate". When vowels merge: {가다} (gada) gives {갔어요} (gasseoyo), {오다} (oda) gives {왔어요} (wasseoyo). {하다} (hada) gives {했어요} (haesseoyo). The past marker is always followed by {-어요}, never {-아요}.
 
 ## The future
 
@@ -134,7 +134,7 @@ El tiempo entra entre la raíz y el final. El final de tono sigue igual.
 
 ## El pasado
 
-Añade {-았-} (-at-) o {-었-} (-eot-) a la raíz, con la misma elección de vocal del presente: {앉다} (anda) da {앉았어요} (anjasseoyo) «se sentó», {먹다} (meokda) da {먹었어요} (meogeosseoyo) «comió». Cuando hay vocales que se unen: {가다} (gada) da {갔어요} (gasseoyo), {오다} (oda) da {왔어요} (wasseoyo). {하다} (hada) da {했어요} (haesseoyo). Tras la marca de pasado viene siempre {-어요}, nunca {-아요}.
+Añade {-았-} (-at-) o {-었-} (-eot-) a la raíz, con la misma elección de vocal del presente: {앉다} (anta) da {앉았어요} (anjasseoyo) «se sentó», {먹다} (meokda) da {먹었어요} (meogeosseoyo) «comió». Cuando hay vocales que se unen: {가다} (gada) da {갔어요} (gasseoyo), {오다} (oda) da {왔어요} (wasseoyo). {하다} (hada) da {했어요} (haesseoyo). Tras la marca de pasado viene siempre {-어요}, nunca {-아요}.
 
 ## El futuro
 

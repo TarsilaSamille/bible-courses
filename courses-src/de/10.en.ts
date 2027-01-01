@@ -45,7 +45,7 @@ It does not always come first. In {Den Sohn liebt der Vater}, {der Vater} is the
   examples: [
     { text: 'Ihr seid das Salz der Erde.', gloss: T('You are the salt of the earth.') },
     { text: 'Ihr seid das Licht der Welt.', gloss: T('You are the light of the world.') },
-    { text: 'und das Wort war Gott', gloss: T('And the Word was God.') },
+    { text: 'und Gott war das Wort', gloss: T('And the Word was God.') },
     { text: 'Den König sucht der Mann.', gloss: T('The man is looking for the king.') },
   ],
   tables: [

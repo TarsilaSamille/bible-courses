@@ -5,12 +5,12 @@ export default {
   title: T('Past, future and ongoing action'),
   subtitle: T('갔어요, 갈 거예요, 가고 있어요'),
   section: T('The verb'),
-  bibleRef: ['JHN.19.30', 'JHN.8.32', 'GEN.1.3'],
+  bibleRef: ['JHN.19.30', 'JHN.8.32'],
   body: C(`Tense goes between the stem and the ending. The ending that shows the tone stays the same.
 
 ## The past
 
-Add {-았-} (-at-) or {-었-} (-eot-) to the stem, with the same choice of vowel as in the present: {앉다} (anda) gives {앉았어요} (anjasseoyo) "sat down", {먹다} (meokda) gives {먹었어요} (meogeosseoyo) "ate". When vowels merge: {가다} (gada) gives {갔어요} (gasseoyo), {오다} (oda) gives {왔어요} (wasseoyo). {하다} (hada) gives {했어요} (haesseoyo). The past marker is always followed by {-어요}, never {-아요}.
+Add {-았-} (-at-) or {-었-} (-eot-) to the stem, with the same choice of vowel as in the present: {앉다} (anta) gives {앉았어요} (anjasseoyo) "sat down", {먹다} (meokda) gives {먹었어요} (meogeosseoyo) "ate". When vowels merge: {가다} (gada) gives {갔어요} (gasseoyo), {오다} (oda) gives {왔어요} (wasseoyo). {하다} (hada) gives {했어요} (haesseoyo). The past marker is always followed by {-어요}, never {-아요}.
 
 ## The future
 

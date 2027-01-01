@@ -4396,7 +4396,8 @@
       "bibleRef": [
         "JHN.1.5",
         "JHN.1.10",
-        "JHN.1.14"
+        "JHN.1.14",
+        "MAT.6.9"
       ],
       "body": {
         "pt": "{在} (zài) diz onde alguém ou algo está. Pode ser o verbo da frase ou uma preposição.\n\n## Como verbo\n\n{他在世界} (tā zài shìjiè) «ele estava no mundo» (João 1.10; hoje se diz {在世界上} (zài shìjiè shàng)). É o nosso «estar em», numa palavra só; não se junta {是} (shì).\n\n## Antes de outro verbo\n\nO lugar da ação vem antes do verbo: {他在家吃饭} (tā zài jiā chī fàn) «ele come em casa».\n\n## Depois de alguns verbos\n\nCom verbos de posição, como «morar» e «sentar», {在} (zài) pode vir depois, e mostra onde se fica: {住在我们中间} (zhù zài wǒmen zhōngjiān) «morou entre nós», {坐在地上} (zuò zài dìshàng) «sentado no chão».\n\n## Dentro, em cima, no meio\n\nO nome recebe no fim uma palavra que diz a parte: {里} (lǐ) «dentro», {上} (shàng) «em cima», {下} (xià) «embaixo», {中} (zhōng) «no meio», {前} (qián) «diante», {外} (wài) «fora». {在黑暗里} (zài hēi'àn lǐ) «nas trevas»; {在山上} (zài shānshàng) «no monte». A preposição vem antes e essa palavra vem depois: o nome fica no meio.\n\n## De onde\n\n{从} (cóng) é «de, desde»: {他从山上来} (tā cóng shānshàng lái) «ele vem do monte».",
@@ -4819,7 +4820,8 @@
       "bibleRef": [
         "1JN.4.19",
         "JHN.4.24",
-        "LUK.15.24"
+        "LUK.15.24",
+        "MAT.5.3"
       ],
       "body": {
         "pt": "Em chinês duas frases podem ficar lado a lado só com uma vírgula. Quando se quer mostrar a relação entre elas, usam-se estas palavras.\n\n## Causa e resultado\n\n{因为} (yīnwèi) é «porque» e {所以} (suǒyǐ) é «por isso». Em português se usa só uma das duas; em chinês elas podem vir juntas: {因为他病了，所以他没有来} (yīnwèi tā bìng le, suǒyǐ tā méiyǒu lái) «ele não veio porque adoeceu». Também se pode usar uma só.\n\nA causa pode vir depois, como em 1 João 4.19.\n\n## Contraste\n\n{但} (dàn) e {但是} (dànshì) são «mas» e abrem a segunda frase. {却} (què) é «porém» e tem outro lugar: fica depois do sujeito, junto do verbo. {黑暗却不接受光} (hēi'àn què bù jiēshòu guāng): primeiro «as trevas», depois {却} (què).\n\n## {而} (ér)\n\n{而} (ér) é da língua escrita. Liga verbos ou adjetivos e pode somar ou opor, conforme o sentido. {死而复活} (sǐ ér fùhuó) é «morrer e voltar a viver»: aí há contraste.\n\n## Atenção\n\n{和} (hé) liga nomes. Para ligar frases, não use {和} (hé): use a vírgula ou uma das palavras acima.",
@@ -5235,7 +5237,9 @@
       "bibleRef": [
         "JHN.10.14",
         "JHN.8.12",
-        "JHN.3.18"
+        "JHN.3.18",
+        "MAT.16.16",
+        "JHN.17.17"
       ],
       "body": {
         "pt": "{的} (de) liga ao nome tudo o que o descreve. A regra é uma só: a descrição vem antes, {的} (de) no meio, o nome no fim.\n\n## De quem\n\n{我的羊} (wǒ de yáng) «minhas ovelhas», {世界的光} (shìjiè de guāng) «a luz do mundo». A ordem é contrária à do português: primeiro o dono, depois a coisa.\n\n## Como é\n\nCom adjetivo de duas sílabas ou com {很} (hěn): {很高的山} (hěn gāo de shān) «um monte muito alto». Adjetivo curto e comum dispensa {的} (de): {好牧人} (hǎo mùrén), {新书} (xīn shū) «livro novo».\n\n## Uma frase inteira\n\nO que em português vem depois com «que» vem aqui antes do nome: {信他的人} (xìn tā de rén) «a pessoa que crê nele», {我给他的书} (wǒ gěi tā de shū) «o livro que eu lhe dei».\n\n## Sem o nome\n\nSe o nome se entende, ele some e {的} (de) fica: {信他的} (xìn tā de) «os que creem nele», {是我的} (shì wǒ de) «é meu».\n\n## Quando falta {的} (de)\n\nCom parentes, é comum omitir: {我父} (wǒ fù) «meu Pai» (na Bíblia; hoje, {我父亲} (wǒ fùqīn)), {他母亲} (tā mǔqīn) «a mãe dele».",
@@ -5501,7 +5505,7 @@
         {
           "kind": "fill",
           "prompt": {
-            "pt": "Complete João 10.14: «我认识我___羊» («conheço as minhas ovelhas»).",
+            "pt": "Complete João 10:14: «我认识我___羊» («conheço as minhas ovelhas»).",
             "en": "Complete John 10:14: \"我认识我___羊\" (\"I know my sheep\").",
             "es": "Completa Juan 10:14: «我认识我___羊» («conozco a mis ovejas»)."
           },
@@ -12285,5 +12289,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g66e87280"
+  "contentVersion": "1.0.0+g8bd4e714"
 }

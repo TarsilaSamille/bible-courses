@@ -5,7 +5,7 @@ export default {
   title: T('Lugar: {在} (zài), {从} (cóng) e {里} (lǐ)'),
   subtitle: T('在世界 · 在山上 · 从天上'),
   section: T('A frase'),
-  bibleRef: ['JHN.1.5', 'JHN.1.10', 'JHN.1.14'],
+  bibleRef: ['JHN.1.5', 'JHN.1.10', 'JHN.1.14', 'MAT.6.9'],
   body: C(`{在} (zài) diz onde alguém ou algo está. Pode ser o verbo da frase ou uma preposição.
 
 ## Como verbo

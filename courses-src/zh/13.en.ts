@@ -5,7 +5,7 @@ export default {
   title: T('Linking sentences: {因为} (yīnwèi), {所以} (suǒyǐ), {但} (dàn), {而} (ér)'),
   subtitle: T('因为 · 所以 · 但 · 却 · 而'),
   section: T('The sentence'),
-  bibleRef: ['1JN.4.19', 'JHN.4.24', 'LUK.15.24'],
+  bibleRef: ['1JN.4.19', 'JHN.4.24', 'LUK.15.24', 'MAT.5.3'],
   body: C(`In Chinese two sentences can stand side by side with just a comma. When you want to show the relation between them, you use these words.
 
 ## Cause and result

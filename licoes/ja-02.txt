@@ -197,7 +197,7 @@ _ Transforme {早い} (hayai) no advérbio «cedo, depressa», em hiragana: ___ 
 # As duas leituras do kanji | The two readings of a kanji | Las dos lecturas del kanji
 ~ 国 (kuni), 天国 (tengoku)
 @ kan
-% MAT.5.3, MAT.6.10, GEN.1.1
+% MAT.5.3, MAT.6.10
 <pt
 O mesmo kanji pode ter mais de uma leitura. Quem decide é a palavra em que ele está.
 
@@ -215,7 +215,7 @@ Dois kanji colados costumam ter leitura on: {天国} (tengoku) «reino dos céus
 
 ## Há exceções
 
-{羊飼} (hitsujikai) «pastor» junta duas leituras kun. {天} (ten) «céu» aparece sozinho com leitura on.
+{羊飼い} (hitsujikai) «pastor» junta duas leituras kun. {天} (ten) «céu» aparece sozinho com leitura on.
 
 ## Como aprender
 
@@ -238,7 +238,7 @@ Two kanji side by side tend to have the on reading: {天国} (tengoku) "kingdom 
 
 ## There are exceptions
 
-{羊飼} (hitsujikai) "shepherd" joins two kun readings. {天} (ten) "heaven" appears alone with an on reading.
+{羊飼い} (hitsujikai) "shepherd" joins two kun readings. {天} (ten) "heaven" appears alone with an on reading.
 
 ## How to learn
 
@@ -261,7 +261,7 @@ Dos kanji pegados suelen tener lectura on: {天国} (tengoku) «reino de los cie
 
 ## Hay excepciones
 
-{羊飼} (hitsujikai) «pastor» junta dos lecturas kun. {天} (ten) «cielo» aparece solo con lectura on.
+{羊飼い} (hitsujikai) «pastor» junta dos lecturas kun. {天} (ten) «cielo» aparece solo con lectura on.
 
 ## Cómo aprender
 

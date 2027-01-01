@@ -5,7 +5,7 @@ export default {
   title: T('Las preposiciones con artículo'),
   subtitle: T('del, alla, dal, nel, sul'),
   section: T('La frase y el nombre'),
-  bibleRef: ['GEN.1.2', 'MAT.28.19', 'MRK.4.38'],
+  bibleRef: ['GEN.1.2', 'MAT.28.19'],
   body: C(`Cinco preposiciones se funden con el artículo definido: {di}, {a}, {da}, {in}, {su}.
 
 ## Cómo se forman

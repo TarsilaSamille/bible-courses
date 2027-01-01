@@ -5,7 +5,7 @@ export default {
   title: T('La partícula {的} (de)'),
   subtitle: T('我的羊 · 世界的光 · 信他的人'),
   section: T('La frase'),
-  bibleRef: ['JHN.10.14', 'JHN.8.12', 'JHN.3.18'],
+  bibleRef: ['JHN.10.14', 'JHN.8.12', 'JHN.3.18', 'MAT.16.16', 'JHN.17.17'],
   body: C(`{的} (de) une al nombre todo lo que lo describe. La regla es una sola: la descripción va antes, {的} (de) en medio, el nombre al final.
 
 ## De quién

@@ -5205,7 +5205,7 @@
       },
       "bibleRef": [
         "MAT.22.39",
-        "JHN.3.16",
+        "JHN.3.17",
         "MAT.5.6"
       ],
       "body": {
@@ -11390,5 +11390,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g71543240"
+  "contentVersion": "1.0.0+g0633b295"
 }

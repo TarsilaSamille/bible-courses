@@ -45,7 +45,7 @@ No siempre va primero. En {Den Sohn liebt der Vater}, {der Vater} es el sujeto: 
   examples: [
     { text: 'Ihr seid das Salz der Erde.', gloss: T('Vosotros sois la sal de la tierra.') },
     { text: 'Ihr seid das Licht der Welt.', gloss: T('Vosotros sois la luz del mundo.') },
-    { text: 'und das Wort war Gott', gloss: T('Y la Palabra era Dios.') },
+    { text: 'und Gott war das Wort', gloss: T('Y la Palabra era Dios.') },
     { text: 'Den König sucht der Mann.', gloss: T('El hombre busca al rey.') },
   ],
   tables: [

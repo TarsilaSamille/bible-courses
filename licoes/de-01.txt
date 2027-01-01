@@ -917,7 +917,7 @@ r {sein}: {bin}, {bist}, {ist}, {sind}, {seid}, {sind}.
 n João 1:1 | John 1:1 | Juan 1:1 :: Em {Gott war das Wort}, os dois nomes estão no nominativo por causa de {war} «era». O sujeito é {das Wort}, de quem o versículo vem falando. A Bíblia Schlachter diz na ordem direta: {das Wort war Gott}. | In {Gott war das Wort} both nouns are nominative because of {war} "was". The subject is {das Wort}, which the verse has been speaking about. The Schlachter Bible has the direct order: {das Wort war Gott}. | En {Gott war das Wort}, los dos nombres están en nominativo por {war} «era». El sujeto es {das Wort}, de quien el versículo viene hablando. La Biblia Schlachter lo dice en orden directo: {das Wort war Gott}.
 x Ihr seid das Salz der Erde. [MAT.5.13] :: Vós sois o sal da terra. | You are the salt of the earth. | Vosotros sois la sal de la tierra.
 x Ihr seid das Licht der Welt. [MAT.5.14] :: Vós sois a luz do mundo. | You are the light of the world. | Vosotros sois la luz del mundo.
-x und das Wort war Gott [JHN.1.1 SCH] :: E a Palavra era Deus. | And the Word was God. | Y la Palabra era Dios.
+x und Gott war das Wort [JHN.1.1] :: E a Palavra era Deus. | And the Word was God. | Y la Palabra era Dios.
 x Den König sucht der Mann. :: O homem procura o rei. | The man is looking for the king. | El hombre busca al rey.
 t O presente de sein | The present of sein | El presente de sein
 h Pessoa | Person | Persona || Forma | Form | Forma || Sentido | Meaning | Sentido

@@ -66,21 +66,21 @@
       "id": "de",
       "lang": "de",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gbe799a6a",
+      "contentVersion": "1.0.0+g48361676",
       "lessons": 38,
       "file": "courses/de.json",
       "bytes": 551109,
-      "sha256": "56399e3fcb7eac8b"
+      "sha256": "73aa1288c65cd602"
     },
     {
       "id": "it",
       "lang": "it",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+gba5cc5dc",
+      "contentVersion": "1.0.0+ge076a36d",
       "lessons": 31,
       "file": "courses/it.json",
-      "bytes": 391395,
-      "sha256": "29a0a2662c5df615"
+      "bytes": 391375,
+      "sha256": "f474031fb75b1181"
     },
     {
       "id": "pt",
@@ -136,41 +136,41 @@
       "id": "zh",
       "lang": "zh",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g66e87280",
+      "contentVersion": "1.0.0+g8bd4e714",
       "lessons": 31,
       "file": "courses/zh.json",
-      "bytes": 504637,
-      "sha256": "6564b1e4315dfc25"
+      "bytes": 504717,
+      "sha256": "50256fb03298ede6"
     },
     {
       "id": "ja",
       "lang": "ja",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g20de50ed",
+      "contentVersion": "1.0.0+gdf2816d6",
       "lessons": 31,
       "file": "courses/ja.json",
-      "bytes": 473768,
-      "sha256": "f301f25b3d863eb8"
+      "bytes": 473758,
+      "sha256": "342f2da30ad9ec2f"
     },
     {
       "id": "ko",
       "lang": "ko",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g32f3f626",
+      "contentVersion": "1.0.0+g0b4bb351",
       "lessons": 31,
       "file": "courses/ko.json",
-      "bytes": 491624,
-      "sha256": "7d921368d205510b"
+      "bytes": 491605,
+      "sha256": "e814238e342e6e8f"
     },
     {
       "id": "id",
       "lang": "id",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g71543240",
+      "contentVersion": "1.0.0+g0633b295",
       "lessons": 31,
       "file": "courses/id.json",
       "bytes": 401354,
-      "sha256": "2368df3fab84f591"
+      "sha256": "37ca22fd497fb4a4"
     }
   ]
 }

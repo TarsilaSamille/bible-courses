@@ -5335,8 +5335,7 @@
       },
       "bibleRef": [
         "GEN.1.2",
-        "MAT.28.19",
-        "MRK.4.38"
+        "MAT.28.19"
       ],
       "body": {
         "pt": "Cinco preposições se fundem com o artigo definido: {di}, {a}, {da}, {in}, {su}.\n\n## Como se formam\n\n{di} vira {de-} e {in} vira {ne-}. Antes de {l} o som dobra: {di} + {la} = {della}, {a} + {lo} = {allo}. Com {il} não dobra: {in} + {il} = {nel}.\n\n## O sentido de cada uma\n\n{di} «de», posse e matéria: {la parola di Dio}. {a} «a, em»: {vado a Roma}, {abito a Roma}. {da} «de (origem), por, à casa de»: {vengo dall’Italia}, {vado da Pietro} «vou à casa de Pedro». {in} «em»: {in Italia}. {su} «sobre».\n\n## Lugar: a ou in\n\nCidade usa {a}; país e região usam {in}: {a Roma}, {in Italia}. Para vir: {da Roma}, {dall’Italia}.\n\n## As que não se fundem\n\n{con}, {per}, {tra} e {fra} ficam separadas: {con il padre}, {per la vita}. {tra} e {fra} são «entre», e com tempo «daqui a»: {tra due giorni}.",
@@ -11092,5 +11091,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+gba5cc5dc"
+  "contentVersion": "1.0.0+ge076a36d"
 }

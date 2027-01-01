@@ -5,7 +5,7 @@ export default {
   title: T('Los sufijos -kan e -i'),
   subtitle: T('membersihkan, memberikan, mengasihi'),
   section: T('Prefijos y sufijos'),
-  bibleRef: ['MAT.22.39', 'JHN.3.16', 'MAT.5.6'],
+  bibleRef: ['MAT.22.39', 'JHN.3.17', 'MAT.5.6'],
   body: C(`Los dos sufijos trabajan junto con {meN-} o {di-} y cambian quién o qué recibe la acción.
 
 ## -kan: hacer que sea así

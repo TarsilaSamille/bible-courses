@@ -487,7 +487,7 @@ _ Complete: «Gesù disse a Pietro ___ seguirlo» («Jesus disse a Pedro que o s
 # As preposições com artigo | Prepositions with the article | Las preposiciones con artículo
 ~ del, alla, dal, nel, sul
 @ sint
-% GEN.1.2, MAT.28.19, MRK.4.38
+% GEN.1.2, MAT.28.19
 <pt
 Cinco preposições se fundem com o artigo definido: {di}, {a}, {da}, {in}, {su}.
 
