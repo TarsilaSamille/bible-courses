@@ -5,7 +5,7 @@ export default {
   title: T('O particípio presente'),
   subtitle: T('λύων, λύουσα, λῦον'),
   section: T('O verbo'),
-  bibleRef: ['JHN.3.16', 'MRK.1.16', 'MRK.1.3', 'JHN.9.25'],
+  bibleRef: ['JHN.3.16', 'MRK.1.16', 'MRK.1.3', 'JHN.9.25', 'JHN.1.12'],
   body: C(`O particípio é verbo e adjetivo ao mesmo tempo. Tem tempo e voz, e também gênero, número e caso.
 
 ## As formas

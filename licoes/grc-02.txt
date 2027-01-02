@@ -773,7 +773,7 @@ _ Ponha {γράφω} no futuro ativo, «eu»: ___ | Put {γράφω} in the futu
 # O aoristo segundo | The second aorist | El aoristo segundo
 ~ ἦλθεν, ἔλαβον, εἶδον, ἔγνω
 @ verbo
-% JHN.1.10-11, MAT.2.2, JHN.12.21, MRK.2.17
+% JHN.1.10-11, MAT.2.2, JHN.12.21
 <pt
 Alguns dos verbos mais usados fazem o aoristo sem {σ}. Eles mudam o radical, como «trago» e «trouxe».
 

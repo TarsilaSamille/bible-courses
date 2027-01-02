@@ -5,7 +5,7 @@ export default {
   title: T('El aoristo segundo'),
   subtitle: T('ἦλθεν, ἔλαβον, εἶδον, ἔγνω'),
   section: T('El verbo'),
-  bibleRef: ['JHN.1.10-11', 'MAT.2.2', 'JHN.12.21', 'MRK.2.17'],
+  bibleRef: ['JHN.1.10-11', 'MAT.2.2', 'JHN.12.21'],
   body: C(`Algunos de los verbos más usados forman el aoristo sin {σ}. Cambian la raíz, como «traigo» y «traje».
 
 ## La forma

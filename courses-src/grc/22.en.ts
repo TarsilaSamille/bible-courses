@@ -5,7 +5,7 @@ export default {
   title: T('The present participle'),
   subtitle: T('λύων, λύουσα, λῦον'),
   section: T('The verb'),
-  bibleRef: ['JHN.3.16', 'MRK.1.16', 'MRK.1.3', 'JHN.9.25'],
+  bibleRef: ['JHN.3.16', 'MRK.1.16', 'MRK.1.3', 'JHN.9.25', 'JHN.1.12'],
   body: C(`The participle is verb and adjective at once. It has tense and voice, and also gender, number and case.
 
 ## The forms

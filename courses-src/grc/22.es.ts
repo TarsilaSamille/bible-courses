@@ -5,7 +5,7 @@ export default {
   title: T('El participio presente'),
   subtitle: T('λύων, λύουσα, λῦον'),
   section: T('El verbo'),
-  bibleRef: ['JHN.3.16', 'MRK.1.16', 'MRK.1.3', 'JHN.9.25'],
+  bibleRef: ['JHN.3.16', 'MRK.1.16', 'MRK.1.3', 'JHN.9.25', 'JHN.1.12'],
   body: C(`El participio es verbo y adjetivo a la vez. Tiene tiempo y voz, y también género, número y caso.
 
 ## Las formas

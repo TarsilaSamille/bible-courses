@@ -5,7 +5,7 @@ export default {
   title: T('O aoristo segundo'),
   subtitle: T('ἦλθεν, ἔλαβον, εἶδον, ἔγνω'),
   section: T('O verbo'),
-  bibleRef: ['JHN.1.10-11', 'MAT.2.2', 'JHN.12.21', 'MRK.2.17'],
+  bibleRef: ['JHN.1.10-11', 'MAT.2.2', 'JHN.12.21'],
   body: C(`Alguns dos verbos mais usados fazem o aoristo sem {σ}. Eles mudam o radical, como «trago» e «trouxe».
 
 ## A forma

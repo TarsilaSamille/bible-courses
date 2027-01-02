@@ -7495,8 +7495,7 @@
       "bibleRef": [
         "JHN.1.10-11",
         "MAT.2.2",
-        "JHN.12.21",
-        "MRK.2.17"
+        "JHN.12.21"
       ],
       "body": {
         "pt": "Alguns dos verbos mais usados fazem o aoristo sem {σ}. Eles mudam o radical, como «trago» e «trouxe».\n\n## A forma\n\n{λαμβάνω} «recebo» tem {ἔλαβον} «recebi». Há aumento, um radical novo e finais iguais aos do imperfeito: {ἔλαβον}, {ἔλαβες}, {ἔλαβεν}. O que separa os dois é o radical: {ἐλάμβανον} «recebia», {ἔλαβον} «recebi».\n\n## O sentido é o mesmo\n\n«Primeiro» e «segundo» são dois jeitos de formar, não dois significados.\n\n## Radicais bem diferentes\n\n{ἔρχομαι}, {ἦλθον} «vim»; {ὁράω}, {εἶδον} «vi»; {λέγω}, {εἶπον} «disse»; {ἐσθίω}, {ἔφαγον} «comi».\n\n## Fora do indicativo\n\nO aumento cai: {λαβεῖν} «receber», {ἐλθεῖν} «vir», {ἰδεῖν} «ver», {εἰπεῖν} «dizer», em que o {ε} é do radical {εἰπ-}. O infinitivo leva circunflexo no fim.\n\n## {ἔγνων}\n\n{γινώσκω} tem {ἔγνων}, {ἔγνως}, {ἔγνω}, {ἔγνωμεν}, {ἔγνωτε}, {ἔγνωσαν}, com vogal longa em todas as pessoas.",
@@ -8718,7 +8717,8 @@
         "JHN.3.16",
         "MRK.1.16",
         "MRK.1.3",
-        "JHN.9.25"
+        "JHN.9.25",
+        "JHN.1.12"
       ],
       "body": {
         "pt": "O particípio é verbo e adjetivo ao mesmo tempo. Tem tempo e voz, e também gênero, número e caso.\n\n## As formas\n\n{λύων} é masculino, {λύουσα} feminino, {λῦον} neutro. O masculino e o neutro seguem a terceira declinação, com {-οντ-}: {λύοντος}, {λύοντι}, {λύοντα}. O feminino segue a primeira: {λυούσης}, {λυούσῃ}, {λύουσαν}. O médio-passivo é em {-μενος}: {λυόμενος}, {λυομένη}, {λυόμενον}. De {εἰμί}: {ὤν}, {οὖσα}, {ὄν}.\n\n## Com artigo\n\nDesigna quem faz a ação: {πᾶς ὁ πιστεύων} «todo aquele que crê».\n\n## Sem artigo\n\nEm geral diz as circunstâncias: {παράγων εἶδεν} «passando, viu». O particípio concorda com quem faz a ação: em {παράγων}, com o sujeito de {εἶδεν}.\n\n## O tempo\n\nO particípio presente costuma acompanhar o verbo principal no mesmo momento, seja qual for o tempo desse verbo. O sentido pode ser «enquanto», «porque», «embora»: em {τυφλὸς ὢν ἄρτι βλέπω}, «cego que eu era, agora vejo», quem mostra o contraste é o contexto.",
@@ -13010,5 +13010,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g44d618cd"
+  "contentVersion": "1.0.0+gda3c0c37"
 }

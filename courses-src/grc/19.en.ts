@@ -5,7 +5,7 @@ export default {
   title: T('The second aorist'),
   subtitle: T('ἦλθεν, ἔλαβον, εἶδον, ἔγνω'),
   section: T('The verb'),
-  bibleRef: ['JHN.1.10-11', 'MAT.2.2', 'JHN.12.21', 'MRK.2.17'],
+  bibleRef: ['JHN.1.10-11', 'MAT.2.2', 'JHN.12.21'],
   body: C(`Some of the most used verbs form the aorist without {σ}. They change the stem, like English "take" and "took".
 
 ## The form
