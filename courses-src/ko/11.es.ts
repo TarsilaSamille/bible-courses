@@ -5,7 +5,7 @@ export default {
   title: T('Decir que no'),
   subtitle: T('안 가요, 못 가요, 가지 마세요'),
   section: T('El verbo'),
-  bibleRef: ['ISA.41.10', '1CO.13.4', 'JHN.14.6'],
+  bibleRef: ['ISA.41.10', '1CO.13.4'],
   body: C(`El coreano separa «no lo hago» de «no puedo», y tiene una forma propia para prohibir.
 
 ## El no simple

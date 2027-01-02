@@ -362,7 +362,7 @@ _ Junte {읽다} (ikda) «ler» à terminação que quer dizer «e»: 성경을 
 # Dizer não | Saying no | Decir que no
 ~ 안 가요, 못 가요, 가지 마세요
 @ verbo
-% ISA.41.10, 1CO.13.4, JHN.14.6
+% ISA.41.10, 1CO.13.4
 <pt
 O coreano separa «não faço» de «não consigo», e tem uma forma própria para proibir.
 
@@ -527,7 +527,7 @@ v 계시다: estar (com respeito) | to be, to stay (respectful) | estar (con res
 v 드시다: comer (com respeito) | to eat (respectful) | comer (con respeto)
 v 주무시다: dormir (com respeito) | to sleep (respectful) | dormir (con respeto)
 v 말씀: palavra (com respeito) | word (respectful) | palabra (con respeto)
-v 목사님: pastor | pastor | pastor
+v 목사님: pastor
 v 예수님: Jesus (com respeito) | Jesus (respectful) | Jesús (con respeto)
 v 주님: o Senhor | the Lord | el Señor
 v 할머니: avó | grandmother | abuela

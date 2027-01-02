@@ -1,7 +1,7 @@
 # O prefixo meN- | The prefix meN- | El prefijo meN-
 ~ tulis → menulis, pukul → memukul
 @ afixo
-% GEN.1.1, JHN.21.15
+% GEN.1.4, REV.12.10
 <pt
 {meN-} forma o verbo ativo, aquele em que o sujeito faz a ação: {tulis} «escrita, escrever» dá {menulis} «escrever». O N maiúsculo não é uma letra. Ele avisa que o som nasal muda conforme o começo da raiz.
 

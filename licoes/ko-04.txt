@@ -161,7 +161,7 @@ v 짓다: construir | to build | construir
 v 독생자: filho unigênito | only begotten son | hijo unigénito
 v 구원하다: salvar | to save | salvar
 r Ordem: radical + respeito + tempo + {-겠-} + final. | Order: stem + respect + tense + {-겠-} + ending. | Orden: raíz + respeto + tiempo + {-겠-} + final.
-r {-시-} + {-었-} = {-셨-}. | {-시-} + {-었-} = {-셨-}. | {-시-} + {-었-} = {-셨-}.
+r {-시-} + {-었-} = {-셨-}.
 r Verbos como {듣다} mudam a última letra só antes de vogal. | Verbs like {듣다} change the last letter only before a vowel. | Los verbos como {듣다} cambian la última letra solo ante vocal.
 n Fazer um favor | Doing a favor | Hacer un favor :: Verbo em {-아/-어} (-a/-eo) + {주다} (juda) quer dizer «fazer por alguém»: {읽어 주세요} (ilgeo juseyo) «leia para mim, por favor». É a maneira mais comum de pedir um favor. | A verb in {-아/-어} (-a/-eo) + {주다} (juda) means "do for someone": {읽어 주세요} (ilgeo juseyo) "please read it for me". It is the most common way to ask a favor. | Un verbo en {-아/-어} (-a/-eo) + {주다} (juda) quiere decir «hacer por alguien»: {읽어 주세요} (ilgeo juseyo) «léamelo, por favor». Es la manera más común de pedir un favor.
 x 하나님께서 세상을 창조하셨습니다. :: hananimkkeseo sesangeul changjohasyeotseumnida. :: Deus criou o mundo. | God created the world. | Dios creó el mundo.

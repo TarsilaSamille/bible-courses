@@ -5,7 +5,7 @@ export default {
   title: T('O prefixo meN-'),
   subtitle: T('tulis → menulis, pukul → memukul'),
   section: T('Prefixos e sufixos'),
-  bibleRef: ['GEN.1.1', 'JHN.21.15'],
+  bibleRef: ['GEN.1.4', 'REV.12.10'],
   body: C(`{meN-} forma o verbo ativo, aquele em que o sujeito faz a ação: {tulis} «escrita, escrever» dá {menulis} «escrever». O N maiúsculo não é uma letra. Ele avisa que o som nasal muda conforme o começo da raiz.
 
 ## Quando a raiz perde a primeira letra

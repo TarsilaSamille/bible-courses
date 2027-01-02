@@ -3754,8 +3754,8 @@
         "es": "Prefijos y sufijos"
       },
       "bibleRef": [
-        "GEN.1.1",
-        "JHN.21.15"
+        "GEN.1.4",
+        "REV.12.10"
       ],
       "body": {
         "pt": "{meN-} forma o verbo ativo, aquele em que o sujeito faz a ação: {tulis} «escrita, escrever» dá {menulis} «escrever». O N maiúsculo não é uma letra. Ele avisa que o som nasal muda conforme o começo da raiz.\n\n## Quando a raiz perde a primeira letra\n\nCom {p}, {t}, {k} e {s}, a nasal entra no lugar da letra: {pukul} vira {memukul} «bater», {tulis} vira {menulis}, {kirim} vira {mengirim} «enviar», {sapu} vira {menyapu} «varrer».\n\n## Quando a raiz fica inteira\n\nCom {b}, usa-se {mem-}: {baca}, {membaca}. Com {d}, {c} e {j}, usa-se {men-}: {dengar}, {mendengar} «ouvir»; {cari}, {mencari} «procurar». Com vogal, {g} e {h}, usa-se {meng-}: {ambil}, {mengambil} «pegar». Com {l}, {m}, {n}, {r}, {w} e {y}, só {me-}: {lihat}, {melihat} «ver»; {rasa}, {merasa} «sentir».\n\n## No dicionário\n\nProcure pela raiz. Diante de {menulis}, pense: a nasal n pode esconder um t. A raiz é {tulis}.",
@@ -11390,5 +11390,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g0633b295"
+  "contentVersion": "1.0.0+gb036a2e5"
 }

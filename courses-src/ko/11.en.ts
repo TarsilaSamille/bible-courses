@@ -5,7 +5,7 @@ export default {
   title: T('Saying no'),
   subtitle: T('안 가요, 못 가요, 가지 마세요'),
   section: T('The verb'),
-  bibleRef: ['ISA.41.10', '1CO.13.4', 'JHN.14.6'],
+  bibleRef: ['ISA.41.10', '1CO.13.4'],
   body: C(`Korean separates "I don't" from "I can't", and it has a form of its own for forbidding.
 
 ## The simple no

@@ -3952,8 +3952,7 @@
       },
       "bibleRef": [
         "ISA.41.10",
-        "1CO.13.4",
-        "JHN.14.6"
+        "1CO.13.4"
       ],
       "body": {
         "pt": "O coreano separa «não faço» de «não consigo», e tem uma forma própria para proibir.\n\n## O não simples\n\n{안} (an) vem logo antes do verbo: {안 가요} (an gayo) «não vou». Nos verbos de nome + {하다} (hada), ele entra no meio: {공부 안 해요} (gongbu an haeyo) «não estudo».\n\n## Não conseguir\n\n{못} (mot) também vem antes do verbo e diz que não é possível: {못 가요} (mot gayo) «não posso ir».\n\n## A forma longa\n\n{-지 않다} (-ji anta) tem o mesmo sentido de {안}, num tom mais de escrita: {가지 않아요} (gaji anayo) «não vou». Com {못}, a forma longa é {-지 못하다} (-ji motada): {가지 못해요} (gaji motaeyo) «não posso ir».\n\n## Não existir, não ser\n\nO contrário de {있다} (itda) é {없다} (eopda): {물이 없어요} (muri eopseoyo) «não há água». O contrário de {이다} (ida) é {아니다} (anida): {책이 아니에요} (chaegi anieyo) «não é um livro».\n\n## Proibir\n\n{-지 마세요} (-ji maseyo) pede que não se faça: {가지 마세요} (gaji maseyo) «não vá, por favor».",
@@ -12358,5 +12357,5 @@
       ]
     }
   ],
-  "contentVersion": "1.0.0+g0b4bb351"
+  "contentVersion": "1.0.0+g4051a0b7"
 }

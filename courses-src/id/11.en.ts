@@ -5,7 +5,7 @@ export default {
   title: T('The prefix meN-'),
   subtitle: T('tulis → menulis, pukul → memukul'),
   section: T('Prefixes and suffixes'),
-  bibleRef: ['GEN.1.1', 'JHN.21.15'],
+  bibleRef: ['GEN.1.4', 'REV.12.10'],
   body: C(`{meN-} forms the active verb, the one whose subject does the action: {tulis} "writing, write" gives {menulis} "write". The capital N is not a letter. It warns you that the nasal sound changes with the start of the root.
 
 ## When the root loses its first letter

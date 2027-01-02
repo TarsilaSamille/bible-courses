@@ -156,21 +156,21 @@
       "id": "ko",
       "lang": "ko",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g0b4bb351",
+      "contentVersion": "1.0.0+g4051a0b7",
       "lessons": 31,
       "file": "courses/ko.json",
-      "bytes": 491605,
-      "sha256": "e814238e342e6e8f"
+      "bytes": 491585,
+      "sha256": "a3b0bb265016fd67"
     },
     {
       "id": "id",
       "lang": "id",
       "schemaVersion": 1,
-      "contentVersion": "1.0.0+g0633b295",
+      "contentVersion": "1.0.0+gb036a2e5",
       "lessons": 31,
       "file": "courses/id.json",
       "bytes": 401354,
-      "sha256": "37ca22fd497fb4a4"
+      "sha256": "25829b34e0c9b432"
     }
   ]
 }
